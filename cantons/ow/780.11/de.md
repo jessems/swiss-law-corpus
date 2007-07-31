@@ -3,516 +3,325 @@ jurisdiction: "OW"
 number: "780.11"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/67496/de"
+version: "2007-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/780.11/versions/1763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13157"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.11
-Vollziehungsverordnung
-zum Bundesgesetz über den Umweltschutz
-(kantonale Umweltschutzverordnung)
-vom 16. März 20061
+
+Vollziehungsverordnung<br>zum Bundesgesetz über den Umweltschutz
+
+(kantonale Umweltschutzverordnung, VV USG)
+
+vom 16.03.2006 (Stand 01.08.2007)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über den Umweltschutz (USG) vom
-7. Oktober 19832,
-gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai
-19683,
+
+in Ausführung des Bundesgesetzes über den Umweltschutz (USG) vom 7. Oktober 1983[^1],
+
+gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Zweck
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den Umweltschutz[^3], mit Ausnahme der Chemiewehr und des Strahlenschutzes.
 
-Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über den
-Umweltschutz4, mit Ausnahme der Chemiewehr und des Strahlenschutzes.
-2
+<sup>2</sup> Sie regelt insbesondere die Aufgabenteilung und die Finanzierung der Massnahmen zum Schutz der Umwelt zwischen dem Kanton und den Einwohnergemeinden.
 
-Sie regelt insbesondere die Aufgabenteilung und die Finanzierung der
-Massnahmen zum Schutz der Umwelt zwischen dem Kanton und den Einwohnergemeinden.
+# 2. Organisation
 
-II. Organisation
-A. Allgemeine Massnahmen
-Art. 2
+## 2.1. Allgemeine Massnahmen
 
-Regierungsrat
+###### Art. 2 Regierungsrat
 
-1
+<sup>1</sup> Der Regierungsrat:
 
-Der Regierungsrat:
-a. überprüft die Wirkung der Massnahmen der Umweltschutzgesetzgebung
-des Bundes und dieser Verordnung und ordnet die notwendigen
-Massnahmen an (Art. 44 USG);
-b. kann nach Anhörung der Gemeinden Normen und Richtlinien von
-Behörden und Fachinstanzen als verbindlich erklären.
-2
-Der Regierungsrat kann Vollzugsaufgaben dieser Verordnung durch
-Vereinbarung an Dritte übertragen.
+- a. überprüft die Wirkung der Massnahmen der Umweltschutzgesetzgebung des Bundes und dieser Verordnung und ordnet die notwendigen Massnahmen an (Art. 44 USG);
+- b. kann nach Anhörung der Gemeinden Normen und Richtlinien von Behörden und Fachinstanzen als verbindlich erklären.
 
-Art. 3
+<sup>2</sup> Der Regierungsrat kann Vollzugsaufgaben dieser Verordnung durch Vereinbarung an Dritte übertragen.
 
-Zuständiges Departement
+###### Art. 3 Zuständiges Departement
 
-1
+<sup>1</sup> Das zuständige Departement überwacht den Vollzug der Umweltschutzgesetzgebung sowie dieser Verordnung und koordiniert diesen zwischen den Amtsstellen.
 
-Das zuständige Departement überwacht den Vollzug der Umweltschutzgesetzgebung sowie dieser Verordnung und koordiniert diesen zwischen
-den Amtsstellen.
-2
+<sup>2</sup> Es ordnet in dringenden Fällen die vorsorgliche Sanierung oder die Stilllegung von Anlagen an, die den Vorschriften der Bundesgesetzgebung und dieser Verordnung nicht genügen (Art. 16 USG).
 
-Es ordnet in dringenden Fällen die vorsorgliche Sanierung oder die Stilllegung von Anlagen an, die den Vorschriften der Bundesgesetzgebung und
-dieser Verordnung nicht genügen (Art. 16 USG).
-3
+<sup>3</sup> Es gewährt Erleichterungen, wenn sich eine Massnahme im Einzelfall als unverhältnismässig erweist (Art. 17 USG).
 
-Es gewährt Erleichterungen, wenn sich eine Massnahme im Einzelfall als
-unverhältnismässig erweist (Art. 17 USG).
-4
+<sup>4</sup> Es kann im Rahmen des Staatsvoranschlagskredits Dritte zur Mitwirkung beim Vollzug dieser Verordnung beiziehen (Art. 43 USG).
 
-Es kann im Rahmen des Staatsvoranschlagskredits Dritte zur Mitwirkung
-beim Vollzug dieser Verordnung beiziehen (Art. 43 USG).
-5
+<sup>5</sup> Es kann die Führung von Verzeichnissen, die die erforderlichen Auskünfte zu Umweltbelastungen geben, anordnen (Art. 46 USG).
 
-Es kann die Führung von Verzeichnissen, die die erforderlichen Auskünfte
-zu Umweltbelastungen geben, anordnen (Art. 46 USG).
+###### Art. 4 Zuständiges Amt
 
-Kantonale Umweltschutzverordnung
+<sup>1</sup> Das zuständige Amt vollzieht die Umweltschutzgesetzgebung des Bundes sowie diese Verordnung, soweit durch kantonales Recht keine andere Vollzugsbehörde oder Amtsstelle bezeichnet ist oder Dritte damit beauftragt sind.
 
-Art. 4
+###### Art. 5 Einwohnergemeinden
 
-780.11
+<sup>1</sup> Die Einwohnergemeinden vollziehen die ihnen unmittelbar aus der Gesetzgebung des Bundes und dieser Verordnung zugewiesenen Aufgaben.
 
-Zuständiges Amt
+<sup>2</sup> Sie können von kantonalen Instanzen im Rahmen der Gesetzgebung des Bundes und dieser Verordnung zu Kontrollen, Sachverhaltsabklärungen und dergleichen zugezogen werden.
 
-Das zuständige Amt vollzieht die Umweltschutzgesetzgebung des Bundes
-sowie diese Verordnung, soweit durch kantonales Recht keine andere
-Vollzugsbehörde oder Amtsstelle bezeichnet ist oder Dritte damit beauftragt
-sind.
-Art. 5
+<sup>3</sup> Sie können zur Aufgabenerfüllung mit anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder andere Organisationen gründen oder Private beiziehen.
 
-Einwohnergemeinden
+## 2.2. Umweltverträglichkeit
 
-1
-Die Einwohnergemeinden vollziehen die ihnen unmittelbar aus der
-Gesetzgebung des Bundes und dieser Verordnung zugewiesenen Aufgaben.
-2
+###### Art. 6 Regierungsrat
 
-Sie können von kantonalen Instanzen im Rahmen der Gesetzgebung des
-Bundes und dieser Verordnung zu Kontrollen, Sachverhaltsabklärungen und
-dergleichen zugezogen werden.
-3
+<sup>1</sup> Der Regierungsrat entscheidet über die Umweltverträglichkeit, wenn er im massgeblichen Verfahren über die Anlage zuständig ist; ist im massgeblichen Verfahren eine andere kantonale Behörde zuständig, entscheidet diese über die Umweltverträglichkeit (Art. 9 USG, Art. 5 UVPV). \*
 
-Sie können zur Aufgabenerfüllung mit anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder andere Organisationen
-gründen oder Private beiziehen.
-B. Umweltverträglichkeit
-Art. 6
+<sup>2</sup> Er bestimmt bei Kompetenzkonflikten die zuständige Behörde (Art. 5 UVPV).
 
-Regierungsrat
+###### Art. 7 Einwohnergemeinden
 
-1
-Der Regierungsrat entscheidet über die Umweltverträglichkeit, wenn für
-das massgebliche Verfahren eine kantonale Behörde zuständig ist (Art. 9
-USG, Art. 5 UVPV).
-2
+<sup>1</sup> Die Einwohnergemeinden entscheiden über die Umweltverträglichkeit, wenn das kommunale Baubewilligungs- oder Nutzungsplanungsverfahren das massgebliche Verfahren ist (Art. 9 USG, Art. 5 UVPV).
 
-Er bestimmt bei Kompetenzkonflikten die zuständige Behörde (Art. 5
-UVPV).
-Art. 7
+###### Art. 8 Fristen
 
-Einwohnergemeinden
+<sup>1</sup> Die Frist für die Beurteilung des Pflichtenhefts beträgt in der Regel höchstens zwei Monate (Art. 8 Abs. 5 UVPV).
 
-Die Einwohnergemeinden entscheiden über die Umweltverträglichkeit, wenn
-das kommunale Baubewilligungs- oder Nutzungsplanungsverfahren das
-massgebliche Verfahren ist (Art. 9 USG, Art. 5 UVPV).
-Art. 8
+<sup>2</sup> Die Frist für die Beurteilung des Umweltverträglichkeitsberichts beträgt in der Regel höchstens drei Monate (Art. 12 Abs. 1 UVPV).
 
-Fristen
+## 2.3. Umweltgefährdende Stoffe
 
-1
-
-Die Frist für die Beurteilung des Pflichtenhefts beträgt in der Regel
-höchstens zwei Monate (Art. 8 Abs. 5 UVPV).
-2
+###### Art. 9 Zuständiges Amt
 
-Die Frist für die Beurteilung des Umweltverträglichkeitsberichts beträgt in
-der Regel höchstens drei Monate (Art. 12 Abs. 1 UVPV).
-C. Umweltgefährdende Stoffe
-Art. 9
-
-Zuständiges Amt
-
-Das kantonale Hoch- und Tiefbauamt führt das Verzeichnis für den Einsatz
-von Auftaumitteln im Winterdienst auf National- und Kantonsstrassen
-(Anhang 2.7 Ziff. 3.3 ChemRRV).
-
-Kantonale Umweltschutzverordnung
-
-Art. 10
-
-780.11
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden führen ein Verzeichnis für den Einsatz von
-Auftaumitteln im Winterdienst auf Gemeindestrassen (Anhang 2.7 Ziff. 3.3
-ChemRRV).
-D. Belastungen des Bodens
-Art. 11
-
-Zuständiges Departement
-
-Das zuständige Departement ordnet bei belasteten Böden weitergehende
-Massnahmen zur Verminderung der Bodenbelastung und zum Erhalt der
-Bodenfruchtbarkeit an und schränkt die Bodennutzung ein (Art. 34 USG,
-Art. 8 bis 10 VBBo).
-E. Luftreinhaltung
-Art. 12
-
-Regierungsrat
-
-Der Regierungsrat:
-a. erlässt den Massnahmenplan sowie allgemein-verbindliche Sofortmassnahmen zur Luftreinhaltung und überprüft die Wirksamkeit (Art. 44a
-USG, Art. 31 bis 33 LRV);
-b. stellt dem Bundesrat Anträge, die in die Zuständigkeit des Bundes fallen
-(Art. 34 LRV);
-c. erlässt Ausführungsbestimmungen über die Emissionskontrollen bei
-Feuerungsanlagen (Art. 14 Bst. a dieser Verordnung);
-d. schränkt das Abfallverbrennen im Freien ein (Art. 26a LRV).
-Art. 13
-
-Zuständiges Departement
-
-Das zuständige Departement:
-a. verschärft die Emissionsbegrenzungen bei übermässigen Immissionen
-(Art. 5, 6 und 9 LRV);
-b. gewährt Erleichterungen (Art. 17 USG, Art. 11 LRV).
-Art. 14
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden:
-a. überwachen nach den Vorgaben des Kantons die Einhaltung der
-Emissionsbegrenzungen, führen den Anlagekataster und verfügen die
-Sanierung von Feuerungsanlagen (Art. 8 und 13 LRV) für:
-1. Heizöl extra leicht und Gas bis 350 kW,
-2. Kohle bis 1 MW,
-3. Holz bis 70 kW;
-b. überwachen das Verbot der Abfallverbrennung in Anlagen unter 350 kW
-(Anhang 2, Ziff. 718 und 728 LRV);
-c. überwachen die Einschränkungen der Abfallverbrennung im Freien
-(Art. 26a LRV).
-
-Kantonale Umweltschutzverordnung
-
-780.11
-
-F. Lärm und Erschütterungen
-Art. 15
-
-Regierungsrat
-
-Der Regierungsrat:
-a. erlässt den Lärmkataster bei National- und Kantonsstrassen (Art. 36 und
-37 LSV);
-b. genehmigt die Zuordnung der Empfindlichkeitsstufen mit der Genehmigung der Zonenplanung (Art. 44 LSV).
-Art. 16
-
-Zuständiges Departement
-
-Das zuständige Departement:
-a. erteilt Ausnahmebewilligungen für die Errichtung von Neubauten und
-wesentlichen Änderungen von Gebäuden mit lärmempfindlichen Räumen
-in lärmbelasteten Gebieten (Art. 22 USG, Art. 31 LSV);
-b. gewährt Erleichterungen bei der Errichtung neuer ortsfester Anlagen
-(Art. 25 USG, Art. 7 LSV);
-c. gewährt Erleichterungen bei der Sanierung von bestehenden ortsfesten
-Anlagen (Art. 14 LSV);
-d. erteilt Ausnahmebewilligungen zur Erschliessung der Bauzonen für
-Gebäude mit lärmempfindlichen Räumen (Art. 30 LSV).
-Art. 17
-
-Zuständiges Amt
-
-Das kantonale Hoch- und Tiefbauamt:
-a. verfügt Schallschutzmassnahmen bei bestehenden Gebäuden an
-National- und Kantonsstrassen (Art. 10 und 15 LSV);
-b. erstellt die Mehrjahrespläne für die Sanierungsmassnahmen an Nationalund Kantonsstrassen (Art. 24, 24a und 24b LSV);
-c. reicht dem Bundesamt für Strassen die Abrechnungen zur Beitragszusicherung ein (Art. 26 bis 28 LSV);
-d. kontrolliert die angeordneten Emissionsbegrenzungen und Schallschutzmassnahmen bei National- und Kantonsstrassen (Art. 12, 18 und 35
-LSV);
-e. führt den Lärmkataster für National- und Kantonsstrassen (Art. 37 LSV);
-f. kontrolliert periodisch die Lärmimmissionen bei National- und Kantonsstrassen (Art. 37a LSV).
-Art. 18
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden:
-a. beurteilen die Einhaltung der Immissionsgrenzwerte im Baubewilligungsverfahren (Art. 22 USG, Art. 31 LSV);
-b. prüfen die Lärmimmissionen bei der Ausscheidung neuer Bauzonen
-(Art. 24 USG, Art. 29 LSV);
-c. können bei der Errichtung ortsfester Anlagen Lärmprognosen verlangen
-(Art. 25 USG);
-d. verfügen Schallschutzmassnahmen bei bestehenden Gebäuden an
-Gemeindestrassen (Art. 10 und 15 LSV);
-e. kontrollieren die angeordneten Emissionsbegrenzungen und Schallschutzmassnahmen bei Gemeindestrassen und neuen Gebäuden
-(Art. 12, 18 und 35 LSV);
-f. verschärfen oder erleichtern Schallschutzmassnahmen bei neuen
-Gebäuden (Art. 32 LSV);
-
-Kantonale Umweltschutzverordnung
-
-780.11
-
-g. können Angaben über die Schalldämmung der Aussenbauteile verlangen
-(Art. 34 LSV);
-h. erstellen den Lärmkataster bei Gemeindestrassen (Art. 36 und 37 LSV);
-i. legen bei der Erstellung, Änderung oder Sanierung einer Anlage die
-zulässigen Lärmimmissionen fest (Art. 37a LSV);
-k. legen die Empfindlichkeitsstufen in den Zonenplanungen fest (Art. 44
-LSV).
-G. Schall und Laser
-Art. 19
-
-Kantonspolizei
-
-Die Kantonspolizei:
-a. ermittelt bei der Annahme übermässiger Belastung die Schallimmissionen bei Veranstaltungen und leitet allfällige Massnahmen ein (Art. 5 und
-10 SLV);
-b. gewährt Erleichterungen bei den Emissionsbegrenzungen, wenn diese
-die Veranstaltung unverhältnismässig einschränken (Art. 4 SLV);
-c. bewilligt den Betrieb von Laseranlagen bei Veranstaltungen (Art. 9 SLV).
-H. Abfallbewirtschaftung
-Art. 20
-
-Regierungsrat
-
-Der Regierungsrat:
-a. erlässt die Abfallplanung (Art. 31 USG, Art. 16 TVA);
-b. legt für Siedlungsabfälle und übrige Abfälle Einzugsgebiete fest (Art. 31b
-und 31c USG, Art. 18 TVA);
-c. kann Vorschriften über die weitergehende Trennung der Bauabfälle
-erlassen (Art. 9 TVA);
-d. bestimmt die Standorte von Abfallanlagen und Deponien (Art. 17 TVA);
-e. genehmigt die Reglemente zur Entsorgung der Siedlungsabfälle der
-Einwohnergemeinden (Art. 32a USG);
-f. legt nach Anhörung der Gemeinde ersatzweise kostendeckende und
-verursachergerechte Abgaben fest, wenn die Einwohnergemeinden dem
-Grundsatz nicht nachkommen (Art. 32a USG).
-Art. 21
-
-Zuständiges Departement
-
-Das zuständige Departement:
-a. bewilligt die Errichtung und den Betrieb von Abfallanlagen (Art. 30h
-USG, Art. 19 TVA);
-b. überwacht die Verbrennungspflicht bzw. die thermische Behandlung von
-Abfällen (Art. 11 TVA);
-c. verfügt die Einstellung der Abfallverbrennung (Art. 42 TVA);
-d. verfügt die Schliessung von Kompostierungsanlagen (Art. 45 TVA).
-Art. 22
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden:
-a. entsorgen die Siedlungsabfälle sowie Abfälle aus Industrie und Gewerbe,
-die mit Abfällen aus Haushaltungen vergleichbar sind (Art. 31b USG);
-b. tragen die Kosten der Entsorgung der Abfälle, deren Verursacher nicht
-ermittelt werden können oder deren Verursacher ihre Pflicht nicht erfüllen
-(Art. 32 USG);
-
-Kantonale Umweltschutzverordnung
-
-780.11
-
-c. erlassen ein Reglement zur Entsorgung der Siedlungsabfälle mit kostendeckenden und verursachergerechten Abgaben (Art. 32a USG);
-d. sorgen für die getrennte Sammlung der Siedlungsabfälle und die
-Verwertung der kompostierbaren Abfälle (Art. 6 und 7 TVA);
-e. sorgen für die Verbrennung bzw. die thermische Behandlung der
-Siedlungsabfälle (Art. 11 TVA).
-I. Altlasten
-Art. 235
-
-Regierungsrat
-
-Der Regierungsrat:
-a. erlässt den Kataster der belasteten Standorte (Art. 32c USG, Art. 5
-AltIV);
-b. regelt das Verfahren für die Finanzierung der Untersuchung,
-Überwachung und Sanierung belasteter Standorte in Ausführungsbestimmungen (Art. 27 Abs. 1 dieser Verordnung).
-Art. 246
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden tragen die Kosten der Untersuchung,
-Überwachung und Sanierung belasteter Standorte, wenn deren Verursacher
-nicht ermittelt werden können oder zahlungsunfähig sind (Art. 32d Abs. 3
-USG).
-K. Nichtionisierende Strahlen
-Art. 25
-
-Zuständiges Departement
-
-Das zuständige Departement:
-a. ordnet ergänzende oder verschärfte Emissionsbegrenzungen an und legt
-die Sanierungsfristen fest (Art. 5 und 8 NISV);
-b. bewilligt Ausnahmen bei der Änderung alter Anlagen (Art. 9 NISV).
-Art. 26
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden:
-a. berücksichtigen bei der Ausscheidung der Bauzonen die bestehenden
-Anlagen, die nichtionisierende Strahlen verursachen (Art. 16 NISV);
-b. können die Errichtung und den Betrieb starker Lichtquellen im Freien
-einschränken.
-
-III. Finanzierung
-Art. 27
-
-Kantonsbeiträge
-
-1
-
-Der Kanton beteiligt sich an den anrechenbaren Kosten, die den
-Einwohnergemeinden für die Untersuchung, Überwachung und Sanierung
-belasteter Standorte verbleiben, im Rahmen des Staatsvoranschlagskredits
-mit einem Beitrag von höchstens 30 Prozent.7
-2
-
-Der Kanton kann im Rahmen des Staatsvoranschlagskredits Dritten
-Beiträge ausrichten, wenn diese durch gezielte Massnahmen den
-kantonalen Vollzug unterstützen.
-
-Kantonale Umweltschutzverordnung
-
-780.11
-
-IV. Übergangs- und Schlussbestimmungen
-Art. 28
-
-Übergangsbestimmungen für Abfallbehandlungsanlagen
-
-Die Inhaberinnen oder Inhaber bestehender Abfallanlagen nach Art. 21
-Bst. a dieser Verordnung haben innert sechs Monaten nach Inkrafttreten
-dieser Verordnung um eine Bewilligung ihrer Betriebe nachzusuchen.
-Art. 29
-
-Koordination mit der Änderung des Umweltschutzgesetzes
-vom 16. Dezember 2005
-
-Wenn die Änderung des Umweltschutzgesetzes vom 16. Dezember 2005
-(BBl 2005, 7279) in Kraft tritt8, lauten die Art. 23, 24 und 27 Abs. 1 dieser
-Verordnung wie folgt:
-Art. 23
-
-Regierungsrat
-
-Der Regierungsrat:
-a. erlässt den Kataster der belasteten Standorte (Art. 32c USG, Art. 5
-AltIV);
-b. regelt das Verfahren für die Finanzierung der Untersuchung,
-Überwachung und Sanierung belasteter Standorte in Ausführungsbestimmungen (Art. 27 Abs. 1 dieser Verordnung).
-Art. 24
-
-Einwohnergemeinden
-
-Die Einwohnergemeinden tragen die Kosten der Untersuchung,
-Überwachung und Sanierung belasteter Standorte, wenn deren
-Verursacher nicht ermittelt werden können oder zahlungsunfähig sind
-(Art. 32d Abs. 3 USG).
-Art. 27 Abs. 1
-1
-
-Der Kanton beteiligt sich an den anrechenbaren Kosten, die den
-Einwohnergemeinden für die Untersuchung, Überwachung und
-Sanierung belasteter Standorte verbleiben, im Rahmen des Staatsvoranschlagskredits mit einem Beitrag von höchstens 30 Prozent.
-Art. 30
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a. die Vollziehungsverordnung zur Luftreinhalteverordnung vom 27. Januar
-19959;
-b. die Ausführungsbestimmungen über die Luftreinhaltemassnahmen bei
-Feuerungen vom 12. Februar 198510;
-c. die Ausführungsbestimmungen zum Bundesgesetz über den Umweltschutz vom 3. Juni 198511;
-d. die Ausführungsbestimmungen zur Luftreinhalteverordnung vom 26. Mai
-198712;
-e. die Ausführungsbestimmungen zur Verordnung über die Schadstoffe im
-Boden vom 27. Oktober 198713;
-f. die Ausführungsbestimmungen zur Lärmschutzverordnung vom 26. Februar 199114.
-Art. 31
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt das Inkrafttreten15 nach der Genehmigung
-durch den Bund16.
-
-Kantonale Umweltschutzverordnung
-
-1
-2
-3
-4
-
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
-780.11
-
-ABl 2006, 607
-SR 814.01
-GDB 101
-Bundesgesetz über den Umweltschutz (USG) vom 7. Oktober 1983 (SR 814.01) sowie
-insbesondere Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom
-19. Oktober 1988 (SR 814.011), Verordnung über den Schutz vor Störfällen
-(Störfallverordnung, StFV) vom 27. Februar 1991 (SR 814.012), Verordnung über die
-Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom
-12. November 1997 (SR 814.018), Verordnung über die Bezeichnung der im Bereich
-des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten
-Organisationen (VBO) vom 27. Juni 1990 (SR 814.076), Verordnung über Belastungen
-des Bodens (VBBo) vom 1. Juli 1998 (SR 814.12), Luftreinhalte-Verordnung (LRV)
-vom 16. Dezember 1985 (SR 814.318.142.1), Lärmschutz-Verordnung (LSV) vom
-15. Dezember 1986 (SR 814.41), Verordnung über den Schutz des Publikums von
-Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen
-vom 24. Januar 1996 (SR 814.49), Technische Verordnung über Abfälle (TVA) vom
-10. Dezember 1990 (SR 814.600), Verordnung über den Verkehr mit Abfällen (VeVA)
-vom 22. Juni 2005 (SR 814.610), Verordnung über die Rückgabe, die Rücknahme und
-die Entsorgung elektrischer und elektronischer Geräte (VREG) vom 14. Januar 1998
-(SR 814.620), Verordnung über die Sanierung von belasteten Standorten (AltlastenVerordnung, AltlV) vom 26. August 1998 (SR 814.680), Verordnung über die Abgabe
-zur Sanierung von Altlasten (VASA) vom 5. April 2000 (SR 814.681), Verordnung über
-den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999 (SR
-814.710), Verordnung zur Reduktion von Risiken beim Umgang mit besonders
-gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV) vom 18. Mai 2005 (SR 814.81), Verordnung über den
-Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom
-25. August 1999 (SR 814.911), Verordnung über den Umgang mit Organismen in
-geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 25. August 1999
-(SR 814.912)
-Art. 23 hat seit 1. November 2006 den Wortlaut gemäss Art. 29 dieser Verordnung
-Art. 24 hat seit 1. November 2006 den Wortlaut gemäss Art. 29 dieser Verordnung
-Art. 27 Abs. 1 hat seit 1. November 2006 den Wortlaut gemäss Art. 29 dieser
-Verordnung
-In Kraft seit 1. November 2006 (AS 2006, 2677)
-LB XXIII, 344
-LB XIX, 160, XX, 389, ABl 2004, 1124
-LB XIX, 201
-LB XX, 43
-LB XX, 105
-LB XXI, 191
-Vom Regierungsrat auf 1. Mai 2006 in Kraft gesetzt; Art. 29 in Kraft seit 1. November
-2006
-Art. 37 USG; vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK) genehmigt am 19. April 2006
+<sup>1</sup> Das kantonale Tiefbauamt[^4] führt das Verzeichnis für den Einsatz von Auftaumitteln im Winterdienst auf National- und Kantonsstrassen (Anhang 2.7 Ziff. 3.3 ChemRRV).
+
+###### Art. 10 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden führen ein Verzeichnis für den Einsatz von Auftaumitteln im Winterdienst auf Gemeindestrassen (Anhang 2.7 Ziff. 3.3 ChemRRV).
+
+## 2.4. Belastungen des Bodens
+
+###### Art. 11 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement ordnet bei belasteten Böden weitergehende Massnahmen zur Verminderung der Bodenbelastung und zum Erhalt der Bodenfruchtbarkeit an und schränkt die Bodennutzung ein (Art. 34 USG, Art. 8 bis 10 VBBo).
+
+## 2.5. Luftreinhaltung
+
+###### Art. 12 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat:
+
+- a. erlässt den Massnahmenplan sowie allgemein-verbindliche Sofortmassnahmen zur Luftreinhaltung und überprüft die Wirksamkeit (Art. 44a USG, Art. 31 bis 33 LRV);
+- b. stellt dem Bundesrat Anträge, die in die Zuständigkeit des Bundes fallen (Art. 34 LRV);
+- c. erlässt Ausführungsbestimmungen über die Emissionskontrollen bei Feuerungsanlagen (Art. 14 Bst. a dieser Verordnung);
+- d. schränkt das Abfallverbrennen im Freien ein (Art. 26a LRV).
+
+###### Art. 13 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement:
+
+- a. verschärft die Emissionsbegrenzungen bei übermässigen Immissionen (Art. 5, 6 und 9 LRV);
+- b. gewährt Erleichterungen (Art. 17 USG, Art. 11 LRV).
+
+###### Art. 14 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden:
+
+- a. überwachen nach den Vorgaben des Kantons die Einhaltung der Emissionsbegrenzungen, führen den Anlagekataster und verfügen die Sanierung von Feuerungsanlagen (Art. 8 und 13 LRV) für:
+  -  Heizöl extra leicht und Gas bis 350 kW,
+  -  Kohle bis 1 MW,
+  -  Holz bis 70 kW;
+- b. überwachen das Verbot der Abfallverbrennung in Anlagen unter 350 kW (Anhang 2, Ziff. 718 und 728 LRV);
+- c. überwachen die Einschränkungen der Abfallverbrennung im Freien (Art. 26a LRV).
+
+## 2.6. Lärm und Erschütterungen
+
+###### Art. 15 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat:
+
+- a. erlässt den Lärmkataster bei National- und Kantonsstrassen (Art. 36 und 37 LSV);
+- b. genehmigt die Zuordnung der Empfindlichkeitsstufen mit der Genehmigung der Zonenplanung (Art. 44 LSV).
+
+###### Art. 16 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement:
+
+- a. erteilt Ausnahmebewilligungen für die Errichtung von Neubauten und wesentlichen Änderungen von Gebäuden mit lärmempfindlichen Räumen in lärmbelasteten Gebieten (Art. 22 USG, Art. 31 LSV);
+- b. gewährt Erleichterungen bei der Errichtung neuer ortsfester Anlagen (Art. 25 USG, Art. 7 LSV);
+- c. gewährt Erleichterungen bei der Sanierung von bestehenden ortsfesten Anlagen (Art. 14 LSV);
+- d. erteilt Ausnahmebewilligungen zur Erschliessung der Bauzonen für Gebäude mit lärmempfindlichen Räumen (Art. 30 LSV).
+
+###### Art. 17 Zuständiges Amt
+
+<sup>1</sup> Das kantonale Tiefbauamt:
+
+- a. verfügt Schallschutzmassnahmen bei bestehenden Gebäuden an National- und Kantonsstrassen (Art. 10 und 15 LSV);
+- b. erstellt die Mehrjahrespläne für die Sanierungsmassnahmen an National- und Kantonsstrassen (Art. 24, 24a und 24b LSV);
+- c. reicht dem Bundesamt für Strassen die Abrechnungen zur Beitragszusicherung ein (Art. 26 bis 28 LSV);
+- d. kontrolliert die angeordneten Emissionsbegrenzungen und Schallschutzmassnahmen bei National- und Kantonsstrassen (Art. 12, 18 und 35 LSV);
+- e. führt den Lärmkataster für National- und Kantonsstrassen (Art. 37 LSV);
+- f. kontrolliert periodisch die Lärmimmissionen bei National- und Kantonsstrassen (Art. 37a LSV).
+
+###### Art. 18 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden:
+
+- a. beurteilen die Einhaltung der Immissionsgrenzwerte im Baubewilligungsverfahren (Art. 22 USG, Art. 31 LSV);
+- b. prüfen die Lärmimmissionen bei der Ausscheidung neuer Bauzonen (Art. 24 USG, Art. 29 LSV);
+- c. können bei der Errichtung ortsfester Anlagen Lärmprognosen verlangen (Art. 25 USG);
+- d. verfügen Schallschutzmassnahmen bei bestehenden Gebäuden an Gemeindestrassen (Art. 10 und 15 LSV);
+- e. kontrollieren die angeordneten Emissionsbegrenzungen und Schallschutzmassnahmen bei Gemeindestrassen und neuen Gebäuden (Art. 12, 18 und 35 LSV);
+- f. verschärfen oder erleichtern Schallschutzmassnahmen bei neuen Gebäuden (Art. 32 LSV);
+- g. können Angaben über die Schalldämmung der Aussenbauteile verlangen (Art. 34 LSV);
+- h. erstellen den Lärmkataster bei Gemeindestrassen (Art. 36 und 37 LSV);
+- i. legen bei der Erstellung, Änderung oder Sanierung einer Anlage die zulässigen Lärmimmissionen fest (Art. 37a LSV);
+- k. legen die Empfindlichkeitsstufen in den Zonenplanungen fest (Art. 44 LSV).
+
+## 2.7. Schall und Laser
+
+###### Art. 19 Kantonspolizei
+
+<sup>1</sup> Die Kantonspolizei:
+
+- a. ermittelt bei der Annahme übermässiger Belastung die Schallimmissionen bei Veranstaltungen und leitet allfällige Massnahmen ein (Art. 5 und 10 SLV);
+- b. gewährt Erleichterungen bei den Emissionsbegrenzungen, wenn diese die Veranstaltung unverhältnismässig einschränken (Art. 4 SLV);
+- c. bewilligt den Betrieb von Laseranlagen bei Veranstaltungen (Art. 9 SLV).
+
+## 2.8. Abfallbewirtschaftung
+
+###### Art. 20 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat:
+
+- a. erlässt die Abfallplanung (Art. 31 USG, Art. 16 TVA);
+- b. legt für Siedlungsabfälle und übrige Abfälle Einzugsgebiete fest (Art. 31b und 31c USG, Art. 18 TVA);
+- c. kann Vorschriften über die weitergehende Trennung der Bauabfälle erlassen (Art. 9 TVA);
+- d. bestimmt die Standorte von Abfallanlagen und Deponien (Art. 17 TVA);
+- e. genehmigt die Reglemente zur Entsorgung der Siedlungsabfälle der Einwohnergemeinden (Art. 32a USG);
+- f. legt nach Anhörung der Gemeinde ersatzweise kostendeckende und verursachergerechte Abgaben fest, wenn die Einwohnergemeinden dem Grundsatz nicht nachkommen (Art. 32a USG).
+
+###### Art. 21 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement:
+
+- a. bewilligt die Errichtung und den Betrieb von Abfallanlagen (Art. 30h USG, Art. 19 TVA);
+- b. überwacht die Verbrennungspflicht bzw. die thermische Behandlung von Abfällen (Art. 11 TVA);
+- c. verfügt die Einstellung der Abfallverbrennung (Art. 42 TVA);
+- d. verfügt die Schliessung von Kompostierungsanlagen (Art. 45 TVA).
+
+###### Art. 22 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden:
+
+- a. entsorgen die Siedlungsabfälle sowie Abfälle aus Industrie und Gewerbe, die mit Abfällen aus Haushaltungen vergleichbar sind (Art. 31b USG);
+- b. tragen die Kosten der Entsorgung der Abfälle, deren Verursacher nicht ermittelt werden können oder deren Verursacher ihre Pflicht nicht erfüllen (Art. 32 USG);
+- c. erlassen ein Reglement zur Entsorgung der Siedlungsabfälle mit kostendeckenden und verursachergerechten Abgaben (Art. 32a USG);
+- d. sorgen für die getrennte Sammlung der Siedlungsabfälle und die Verwertung der kompostierbaren Abfälle (Art. 6 und 7 TVA);
+- e. sorgen für die Verbrennung bzw. die thermische Behandlung der Siedlungsabfälle (Art. 11 TVA).
+
+## 2.9. Altlasten
+
+###### Art. 23 \* Regierungsrat
+
+<sup>1</sup> Der Regierungsrat:
+
+- a. erlässt den Kataster der belasteten Standorte (Art. 32c USG, Art. 5 AltIV);
+- b. regelt das Verfahren für die Finanzierung der Untersuchung, Überwachung und Sanierung belasteter Standorte in Ausführungsbestimmungen (Art. 27 Abs. 1 dieser Verordnung).
+
+###### Art. 24 \* Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden tragen die Kosten der Untersuchung, Überwachung und Sanierung belasteter Standorte, wenn deren Verursacher nicht ermittelt werden können oder zahlungsunfähig sind (Art. 32d Abs. 3 USG).
+
+## 2.10. Nichtionisierende Strahlen
+
+###### Art. 25 Zuständiges Departement
+
+<sup>1</sup> Das zuständige Departement:
+
+- a. ordnet ergänzende oder verschärfte Emissionsbegrenzungen an und legt die Sanierungsfristen fest (Art. 5 und 8 NISV);
+- b. bewilligt Ausnahmen bei der Änderung alter Anlagen (Art. 9 NISV).
+
+###### Art. 26 Einwohnergemeinden
+
+<sup>1</sup> Die Einwohnergemeinden:
+
+- a. berücksichtigen bei der Ausscheidung der Bauzonen die bestehenden Anlagen, die nichtionisierende Strahlen verursachen (Art. 16 NISV);
+- b. können die Errichtung und den Betrieb starker Lichtquellen im Freien einschränken.
+
+# 3. Finanzierung
+
+###### Art. 27 Kantonsbeiträge
+
+<sup>1</sup> Der Kanton beteiligt sich an den anrechenbaren Kosten, die den Einwohnergemeinden für die Untersuchung, Überwachung und Sanierung belasteter Standorte verbleiben, im Rahmen des Staatsvoranschlagskredits mit einem Beitrag von höchstens 30 Prozent. \*
+
+<sup>2</sup> Der Kanton kann im Rahmen des Staatsvoranschlagskredits Dritten Beiträge ausrichten, wenn diese durch gezielte Massnahmen den kantonalen Vollzug unterstützen.
+
+# 4. Übergangs- und Schlussbestimmungen
+
+###### Art. 28 Übergangsbestimmungen für Abfallbehandlungsanlagen
+
+<sup>1</sup> Die Inhaberinnen oder Inhaber bestehender Abfallanlagen nach Art. 21 Bst. a dieser Verordnung haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung ihrer Betriebe nachzusuchen.
+
+###### Art. 29 Koordination mit der Änderung des Umweltschutzgesetzes vom 16. Dezember 2005
+
+<sup>1</sup> ...[^5]
+
+###### Art. 30 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. die Vollziehungsverordnung zur Luftreinhalteverordnung vom 27. Januar 1995[^6];
+- b. die Ausführungsbestimmungen über die Luftreinhaltemassnahmen bei Feuerungen vom 12. Februar 1985[^7];
+- c. die Ausführungsbestimmungen zum Bundesgesetz über den Umweltschutz vom 3. Juni 1985[^8];
+- d. die Ausführungsbestimmungen zur Luftreinhalteverordnung vom 26. Mai 1987[^9];
+- e. die Ausführungsbestimmungen zur Verordnung über die Schadstoffe im Boden vom 27. Oktober 1987[^10];
+- f. die Ausführungsbestimmungen zur Lärmschutzverordnung vom 26. Februar 1991[^11].
+
+###### Art. 31 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^12] nach der Genehmigung durch den Bund[^13].
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2006, 29
+
+geändert durch
+
+- bedingte Änderungen gemäss Art. 29 (OGS 2006, 29), in Kraft seit 1. November 2006 (OGS 2006, 29),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25)
+
+OGS 2006, 29
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.03.2006 | 01.05.2006 | Erlass | Erstfassung | OGS 2006, 29 |
+| 16.03.2006 | 01.11.2006 | Art. 23 | totalrevidiert | OGS 2006, 29 |
+| 16.03.2006 | 01.11.2006 | Art. 24 | totalrevidiert | OGS 2006, 29 |
+| 16.03.2006 | 01.11.2006 | Art. 27 Abs. 1 | geändert | OGS 2006, 29 |
+| 15.03.2007 | 01.08.2007 | Art. 6 Abs. 1 | geändert | OGS 2007, 13 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2006 | 01.05.2006 | Erstfassung | OGS 2006, 29 |
+| Art. 6 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 23 | 16.03.2006 | 01.11.2006 | totalrevidiert | OGS 2006, 29 |
+| Art. 24 | 16.03.2006 | 01.11.2006 | totalrevidiert | OGS 2006, 29 |
+| Art. 27 Abs. 1 | 16.03.2006 | 01.11.2006 | geändert | OGS 2006, 29 |
+
+[^1]: SR 814.01
+[^2]: GDB 101.0
+[^3]: Bundesgesetz über den Umweltschutz (USG) vom 7. Oktober 1983 (SR 814.01) sowie insbesondere Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR 814.011), Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 (SR 814.012), Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) vom 12. November 1997 (SR 814.018), Verordnung über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO) vom 27. Juni 1990 (SR 814.076), Verordnung über Belastungen des Bodens (VBBo) vom 1. Juli 1998 (SR 814.12), Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985 (SR 814.318.142.1), Lärmschutz-Verordnung (LSV) vom 15. Dezember 1986 (SR 814.41), Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 24. Januar 1996 (SR 814.49), Technische Verordnung über Abfälle (TVA) vom 10. Dezember 1990 (SR 814.600), Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005 (SR 814.610), Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG) vom 14. Januar 1998 (SR 814.620), Verordnung über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV) vom 26. August 1998 (SR 814.680), Verordnung über die Abgabe zur Sanierung von Altlasten (VASA) vom 5. April 2000 (SR 814.681), Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999 (SR 814.710), Verordnung zur Reduktion von Risiken beim Umgang mit besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV) vom 18. Mai 2005 (SR 814.81), Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 25. August 1999 (SR 814.911), Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 25. August 1999 (SR 814.912)
+[^4]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Januar 2023 angepasst (OGS 2022, 25). Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^5]: Die bedingten Änderungen von Art. 23, 24 und 27 Abs. 1 dieser Vollziehungsverordnung sind mit der Änderung des Umweltschutzgesetzes vom 16. Dezember 2005 (AS 2006, 2677) am 1. November 2006 in Kraft getreten. Die ursprünglichen Fassung der Bestimmungen können unter OGS 2006, 29 konsultiert werden
+[^6]: OGS 1995, 64
+[^7]: OGS 1986, 48, OGS 1989, 140, OGS 2004, 52
+[^8]: OGS 1986, 69
+[^9]: OGS 1989, 20
+[^10]: OGS 1989, 42
+[^11]: OGS 1991, 50
+[^12]: Vom Regierungsrat auf 1. Mai 2006 in Kraft gesetzt; Art. 29 in Kraft seit 1. November 2006
+[^13]: Art. 37 USG; vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 19. April 2006
