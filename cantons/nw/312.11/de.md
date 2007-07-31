@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/181160/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/181166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -311,11 +311,9 @@ Sportlager
 
 Die Schulbehörde kann während der Ferien Sportlager oder Freizeitprogramme anbieten; der Besuch ist freiwillig.
 B.
-
-Kindergarten
-
 § 25
 
+Kindergarten
 Meldung der Kinder
 
 1 Das Einwohneramt meldet auf Verlangen der Schulbehörde die Kinder, welche das Alter für den Besuch des
@@ -345,12 +343,9 @@ Primarstufe
 
 Stundentafel, Unterrichtsfächer
 
-1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert: 17
+1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert: 20
 
 Fach / Klasse
-1. 19
-
-Ethik und Religion
 
 1.
 
@@ -364,7 +359,7 @@ Ethik und Religion
 
 6.
 
-1
+1.
 
 1
 
@@ -375,6 +370,10 @@ Ethik und Religion
 1
 
 1
+
+1
+
+Ethik und Religion
 
 2.
 
@@ -417,39 +416,34 @@ Sprachen:
 
 2
 
-2*
+2
 
-2*
+2
 
 - Englisch
-- Französisch (Wahlpflichtfach)
+- Französisch
 4.
 
 Mathematik
 
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
 5.
 
 Gestalten / Musik / Bewegung
+}6
 
-6.
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-- Bildnerisches Gestalten
-
-6
-
-6
+}6
 
 2
 
@@ -461,10 +455,6 @@ Gestalten / Musik / Bewegung
 
 - Musik
 
-6
-
-6
-
 2
 
 2
@@ -475,10 +465,6 @@ Gestalten / Musik / Bewegung
 
 - Technisches Gestalten
 
-6
-
-6
-
 2
 
 2
@@ -486,6 +472,8 @@ Gestalten / Musik / Bewegung
 3
 
 3
+
+- Bildnerisches Gestalten
 
 - Sport
 
@@ -501,88 +489,55 @@ Gestalten / Musik / Bewegung
 
 3
 
-2*
+24
 
-2*
+24
+
+27
+
+27
 
 28
 
 28
 
+zusätzliche individuelle Förderung gemäss § 2
+28 maximal
+
+2
+
 2
 
 2
 
-Deutsch / Mathematik
-(Wahlpflichtfach)
+zusätzliche konfessioneller
+Religionsunterricht gemäss § 10 maximal
+
+2
+
+2
+
+2
+
+2
+
+2
 
 Lektionen je Woche
 
-24
-
-24
-
-27
-
-27
-
-zusätzliche individuelle Förderung
-gemäss § 28 maximal
-
-2
-
-2
-
-2
-
-2
-
-zusätzlicher konfessioneller
-Religionsunterricht gemäss § 10
-maximal
-
 1
 
-2
-
-2
-
-2
-
-* Wahlpflicht: entweder Französisch oder Deutsch/Mathematik
 2 Die Grundausbildung des Schreibens geschieht in den ersten Schuljahren hauptsächlich im Rahmen des Faches
 Deutsch. Die Pflege der Handschrift findet im Rahmen aller Unterrichtsfächer statt, insbesondere in den Fächern
 Deutsch, Mensch und Umwelt sowie Mathematik.
 
 § 27a
 
-Wahlpflichtfächer 17
-1. Wahl
-
-1 Die Schülerinnen und Schüler der 5. und 6. Klasse besuchen entweder das Wahlpflichtfach Französisch oder
-Deutsch/Mathematik.
-2 Zu Beginn des 2. Semesters der 4. Klasse entscheiden sich die Schülerinnen und Schüler, welches Wahlpflichtfach
-sie in der 5. und 6. Klasse besuchen. Die Klassenlehrperson berät sie dabei.
-3 Ein Verzicht auf den Besuch des Wahlpflichtfachs Französisch ist nach Abschluss der 5. Klasse möglich. Eine
-Aufnahme in das Wahlpflichtfach Französisch im Verlauf der 5. oder 6. Klasse ist von der individuellen Beurteilung des
-Leistungsverhaltens der Schülerin oder des Schülers durch die Klassenlehrperson abhängig.
+... 20
 
 § 27b
 
-2. Gruppengrösse 17
-
-1 Die Schulbehörde hat im Rahmen der Mindest- und Höchstzahlen eine sinnvolle Organisation für die
-Wahlpflichtfächer festzulegen.
-2 Für das Wahlpflichtfach Französisch gelten folgende Gruppengrössen:
-
-1.
-
-mindestens 8 Schülerinnen und Schüler bei einklassigem Unterricht;
-
-2.
-
-mindestens 7 Schülerinnen und Schüler bei zweiklassigem Unterricht.
-3 Die maximale Gruppengrösse entspricht der Klassengrösse gemäss Art. 28 des Volksschulgesetzes.
+... 20
 
 § 28
 
@@ -596,7 +551,9 @@ während denen die Lehrperson mit einzelnen Schülerinnen und Schülern oder mit
 beziehungsweise individueller Förderung in den einzelnen Abteilungen.
 4 Die Lehrperson legt fest, welche Schülerinnen und Schüler jeweils am Individuellen Unterricht teilnehmen und
 informiert die betreffenden Kinder spätestens am Vortag.
+5 Wird der Fremdsprachenunterricht in Doppelklassen erteilt oder beträgt die Abteilungsgrösse mehr als 16 Kinder,
 
+kann vom Schulträger für jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht werden. 20
 D.
 
 Orientierungsschule
@@ -630,27 +587,24 @@ Fachbereich
 
 1.
 
-2.
+1. Klasse
 
-3.
-
-1. Klasse 2. Klasse
-Pflichtfach
-
-Pflichtfach
+2. Klasse
 
 3. Klasse
-Wahlfach
 
-Pflichtfach
+Pflichtfach Pflichtfach Wahlfach
 
-Wahlfach
+Pflichtfach Wahlfach
 
 Mensch und Umwelt
+
+2.
+
 -
 
-Lebenskunde, Beruf
-und Wirtschaft,
+Lebenskunde, Beruf und
+Wirtschaft,
 Klassenstunde
 
 2
@@ -661,9 +615,8 @@ Klassenstunde
 
 -
 
-Geographie,
-Geschichte und
-Naturlehre
+Geographie, Geschichte
+und Naturlehre
 
 6
 
@@ -686,7 +639,6 @@ Informatik
 4
 
 2
-
 4
 
 1
@@ -695,9 +647,14 @@ Informatik
 1
 
 Sprachen:
+
+3.
+
 -
 
 Deutsch
+
+4
 
 4
 
@@ -735,12 +692,12 @@ B: 3*
 
 Italienisch
 
-4
-
 3
 
-Gestalten, Musik und
-Sport
+Gestalten, Musik und Sport
+
+4.
+
 -
 
 Musik
@@ -751,19 +708,19 @@ Musik
 
 2
 
-4.
-
 -
 
-Bildnerisches
-Gestalten
+Bildnerisches Gestalten
+
+2
+
+2**
 
 2
 
 -
 
-Technisches
-Gestalten
+Technisches Gestalten
 
 3
 
@@ -785,10 +742,6 @@ Sport
 
 5
 
-2**
-
-2
-
 3
 
 Mathematik
@@ -798,11 +751,11 @@ Mathematik
 
 -
 
-Technisches
-Zeichnen
+Technisches Zeichnen
+
+minimale Unterrichtszeit
 
 2
-
 A: 33
 
 A: 31
@@ -823,24 +776,23 @@ B: 20
 
 B: 9
 
-konfessioneller
-Religionsunterricht gemäss § 10,
-zusätzlich bis zu
+konfessioneller Religionsunterricht
+gemäss § 10, zusätzlich bis zu
 
 2
 
 2
 
-* Wahlpflicht gemäss § 34
-Abs. 1
+*
+
+Wahlpflicht gemäss § 34 Abs. 1
 
 ***
 
-minimale Unterrichtszeit
-
 **
 
-Wahlpflicht gemäss § 34 Abs. 2
+Wahlpflicht gemäss § 34 Abs. 2 A / B: Unterricht in Stammklasse oder Niveaugruppe A
+beziehungsweise B
 
 § 33
 
@@ -848,13 +800,11 @@ Wahlpflicht gemäss § 34 Abs. 2
 
 Anrechnung zusätzlicher Sportangebote gemäss § 36
 
-A / B: Unterricht in Stammklasse oder Niveaugruppe A
-beziehungsweise B
-
 Förder- und Stützangebote
 
 1 In den Fächern Deutsch, Französisch, Englisch und Mathematik werden bei Bedarf Förder- und Stützangebote
 geschaffen.
+
 2 Diese Angebote stehen Schülerinnen und Schülern offen, die sich auf einen Unterricht mit höheren
 Leistungsanforderungen vorbereiten wollen oder die aus besonderen Gründen vorübergehend spezieller Förderung
 bedürfen.
@@ -890,7 +840,6 @@ Sport
 in der 2. und 3. Klasse der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von
 Turnen und Sport 7 höchstens zur Hälfte an den Unterricht angerechnet werden.
 2 Je Tag können höchstens vier Lektionen angerechnet werden.
-
 3 Zusätzliche Schulsportangebote können nur angerechnet werden, wenn sie vorgängig für alle Schülerinnen und
 Schüler obligatorisch erklärt worden sind.
 
@@ -988,7 +937,6 @@ die Beurteilung des Verhaltens in der Orientierungsschule.
 Zeugnisabgabe
 
 Das Zeugnis wird von der 1. bis zur 4. Klasse am Ende des Schuljahres und von der 5. bis zur 9. Klasse zusätzlich auch
-
 am Ende des 1. Semesters ausgestellt.
 § 43
 
@@ -1091,7 +1039,6 @@ Schülerinnen und Schüler der Primarschule mit besonderen pädagogischen Bedür
 jenen Fächern nach individuellen Massstäben beurteilt werden, in denen sie dem regulären Unterricht der Primarschule
 nicht zu folgen vermögen. Im Zeugnis werden diese Fächer mit dem Vermerk "Die Beurteilung beruht auf persönlichen
 Lernzielen" gekennzeichnet.
-
 2 Bei fremdsprachigen Kindern kann während der ersten zwei Jahre nach ihrem Zuzug in einzelnen Fächern aufgrund
 individueller Massstäbe beurteilt werden. In diesem Fall ist unter Bemerkungen auf die Fremdsprachigkeit und die
 besondere Beurteilung hinzuweisen.
@@ -1175,7 +1122,6 @@ Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik sowie Men
 2. Beförderung in die nächste Klasse
 
 Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei
-
 Promotionsbereiche genügende Beurteilungen vorweisen, steigen in die nächste Klasse auf.
 § 56
 
@@ -1225,8 +1171,8 @@ im Promotionsbereich Deutsch eine genügende Beurteilung erreicht werden;
 2.
 
 im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende
-Beurteilung vorliegen;
 
+Beurteilung vorliegen;
 3.
 
 im Promotionsbereich Mathematik in den Teilfächern Arithmetik / Algebra und Geometrie im Durchschnitt eine
@@ -1365,7 +1311,6 @@ Schuljahresbeginn festgelegt und den Schulgemeinden sowie der Mittelschule mitge
 Elterninformation
 
 1 Die Lehrperson stellt den Eltern zu Beginn der 5. Klasse das Übertrittsverfahren vor.
-
 2 Sie orientiert die Eltern sowie die Schülerinnen und Schüler spätestens bis zum 1. November der 6. Klasse über die
 Anforderungen und Möglichkeiten der weiterführenden Schulen. Die Orientierung der Eltern erfolgt im Rahmen eines
 Elternabends.
@@ -1406,6 +1351,7 @@ Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 1 Für den Eintritt in die Stammklasse A ist in den drei Leistungsbereichen Deutsch mündlich, Deutsch schriftlich sowie
 Mensch und Umwelt im Durchschnitt eine gute Beurteilung erforderlich, wobei der Durchschnitt auf halbe Noten zu
 runden ist.
+
 2 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein. Vorbehalten bleibt §
 
 74.
@@ -1478,7 +1424,7 @@ einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
 
 § 83
 
-Zuweisung zu den Niveaus in einzelnen Fächern
+Zuweisung zu den Niveaus in einzelnen Fächern 20
 
 1 Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
 
@@ -1492,11 +1438,10 @@ Deutsch in der Integrierten Orientierungsschule;
 
 3.
 
-Französisch in der Kooperativen und Integrierten Orientierungsschule.
-2 Für das Fach Englisch erfolgt die Zuweisung bis zum 1. Dezember.
+Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
 
-3 Für die Zuweisung zum Niveau A werden mindestens gute Leistungen vorausgesetzt. Wer diese Voraussetzung
-nicht erfüllt, wird dem Niveau B zugewiesen.
+2 Für die Zuweisung zum Niveau A werden mindestens gute Leistungen vorausgesetzt. Wer diese Leistungen nicht
+erfüllt, wird dem Niveau B zugewiesen.
 
 § 84
 
@@ -1504,6 +1449,7 @@ Rückmeldegespräche
 
 Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse der Orientierungsschule mit den im
 vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung der
+
 Schülerinnen und Schüler.
 D.
 § 85
@@ -1687,6 +1633,7 @@ der Erlass von Honorar- und Spesenrichtlinien.
 Fachstelle für Lehrerinnen- und Lehrerweiterbildung
 
 1 Die Fachstelle für Lehrerinnen- und Lehrerweiterbildung plant und organisiert die Weiterbildung der Lehrpersonen.
+
 2 Sie hat insbesondere folgende Aufgaben:
 
 1.
@@ -1803,6 +1750,7 @@ für freiwillige Kurse mit grossem Materialaufwand.
 Weiterbildung grundsätzlich unentgeltlich nutzen, soweit Plätze vorhanden sind.
 2 Personen, die nicht im öffentlichen Dienst einer Schulgemeinde oder einer kantonalen Schule stehen, tragen die
 Kurskosten selber.
+
 3 Für Kursteilnehmende aus anderen Kantonen werden die Kurskosten über die betreffenden kantonalen Fachstellen
 erhoben.
 
@@ -1848,7 +1796,6 @@ Berufseinführung
 1. Grundsatz
 
 1 Lehrpersonen werden in den ersten beiden Schuljahren nach Abschluss ihrer Grundausbildung in den Beruf
-
 eingeführt.
 2 Die Berufseinführung umfasst insgesamt 80 bis 100 Stunden.
 3 Der Vollzug obliegt den einzelnen Schulen sowie der Fachstelle für Lehrerinnen- und Lehrerweiterbildung.
@@ -1897,6 +1844,7 @@ mitarbeiten.
 
 Die Entschädigung der Mentorinnen und Mentoren für die Berufseinführung richtet sich nach den Bestimmungen der
 Lehrpersonalverordnung 8 .
+
 § 111
 
 Beratung von Lehramtskandidatinnen und –kandidaten
@@ -1945,7 +1893,6 @@ Allgemeine Bestimmungen
 Zweck
 
 Die Arbeit der schulärztlichen und schulzahnärztlichen Dienste bezweckt:
-
 1.
 
 die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Themen sowie die Förderung eines
@@ -2006,6 +1953,7 @@ Schulärztlicher Dienst
 Bezeichnung und Unterstellung
 
 1 Die Schulbehörde bezeichnet eine oder mehrere Schulärztinnen oder Schulärzte.
+
 2 Der schulärztliche Dienst ist der Schulbehörde unterstellt.
 
 § 119
@@ -2055,8 +2003,8 @@ berät die Schulärztinnen und Schulärzte;
 2.
 
 organisiert in Zusammenarbeit mit der Fachstelle Lehrerinnen- und Lehrerweiterbildung die Weiterbildung der
-
 Lehrpersonen in medizinischen Belangen der Schule;
+
 3.
 
 organisiert oder vermittelt Weiterbildungsveranstaltungen für die schulärztlichen Dienste.
@@ -2146,7 +2094,6 @@ bei der Schulärztin oder beim Schularzt an.
 Schulärztliche Gesundheitsberatung im 9. Schuljahr 18
 
 1 Im Verlauf des ersten Semesters des 9. Schuljahres führt die Schulärztin oder der Schularzt in Zusammenarbeit mit
-
 der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durch.
 2 Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder
 dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher Probleme oder persönlicher
@@ -2238,7 +2185,6 @@ Verzicht auf die Untersuchung 18
 Auf die jährliche schulzahnärztliche Untersuchung kann verzichtet werden, wenn der Schüler oder die Schülerin im
 laufenden Schuljahr in zahnärztlicher Behandlung ist. Die Eltern haben die individuelle zahnärztliche Untersuchung
 durch den Privatzahnarzt nachzuweisen und den Verzicht schriftlich zu bestätigen.
-
 § 132a
 
 Kontrolle 18
@@ -2293,6 +2239,7 @@ Untersuchungen und Impfungen 18
 1 Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die
 schulärztlichen Impfungen sind für die Schülerinnen und Schüler unentgeltlich.
 2 Die Kosten für die Untersuchungen tragen die Schulgemeinden.
+
 3 Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen
 gemäss § 125.
 
@@ -2304,10 +2251,10 @@ Zahnbehandlung
 2 ... 18
 3 ... 18
 
-§ 138
-
 Tarife 18
 1. ärztliche und schulärztliche Aufgaben
+
+§ 138
 
 1 Die Vergütung einer halbstündigen ärztlichen Untersuchung im 1. Schuljahr über das Gutschein-System beträgt je
 Schülerin oder Schüler 89 Franken.
@@ -2327,19 +2274,25 @@ Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrpers
 
 Reihenuntersuchung in der Schule
 
-je ¼ Std.: 20 TP;
+je ¼ Std.:
+
+20 TP;
 
 2.
 
 Reihenuntersuchung in der Praxis
 
-je ¼ Std.: 23 TP;
+je ¼ Std.:
+
+23 TP;
 
 3.
 
 Reihenuntersuchung in der Praxis
 
-je Schülerin bzw. Schüler: 6 TP.
+je Schülerin bzw. Schüler:
+
+6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
 3 Der Wert eines Taxpunktes beträgt Fr. 3.10. 18
@@ -2382,24 +2335,13 @@ Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierung
 Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85 - 92.
 § 144a
 
-Stundentafel 17
+Stundentafel 20
 
-§ 27 in der Fassung vom 1. Juli 2003 gilt weiterhin wie folgt:
-1.
-
-im Schuljahr 2005/06 für die 4. - 6. Klasse;
-
-2.
-
-im Schuljahr 2006/07 für die 5. - 6. Klasse;
-
-3.
-
-im Schuljahr 2007/08 für die 6. Klasse.
-
-§ 144b
+§ 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
 
 Ärztliche Untersuchung im 1. Schuljahr 18
+
+§ 144b
 
 Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122 - § 122c wird erst wirksam ab dem Schuljahr 2006/07.
 § 145
@@ -2518,3 +2460,7 @@ Fassung gemäss Regierungsratsbeschluss vom 14. Juni 2005, A 2005, 973; in Kraft
 19
 
 Fassung gemäss Regierungsratsbeschluss vom 16. August 2005, A 2005, 1296; in Kraft seit 1. September 2005
+
+20
+
+Fassung gemäss Regierungsratsbeschluss vom 27. März 2007, A 2007, 501; in Kraft seit 1. August 2007
