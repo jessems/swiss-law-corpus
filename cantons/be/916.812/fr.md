@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/100670/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/100678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -193,6 +193,84 @@ police locale [Abrogé par L du 8. 6. 1997 sur la police; RSB 551.1] .
 2 Les animaux et les objets qui peuvent constituer un moyen de preuve pour l'enquête, doivent être mis
 
 en sûreté.
+Ia. Chiens dangereux [Introduit le 23. 5. 2007]
+Art. 9a [Introduit le 23. 5. 2007]
+Obligation d’annoncer et d’informer
+1 L’obligation d’annoncer selon l’article 34a, alinéa 1 de l’ordonnance du 27 mai 1981 sur la protection des
+
+animaux (OPAn) [RS 455.1] est aussi valable pour les organes de police du canton et des communes.
+2 Le Service vétérinaire et les communes s’informent mutuellement de leurs décisions concernant des
+
+chiens dangereux.
+Art. 9b [Introduit le 23. 5. 2007]
+Mesures en particulier
+
+1 En vertu de l’article 34b OPAn [RS 455.1], le Service vétérinaire ordonne en particulier les mesures
+
+suivantes:
+a
+
+faire examiner le comportement du chien par des experts,
+
+b
+
+obliger le détenteur ou la détentrice à suivre des cours de formation avec ou sans son chien,
+
+c
+
+obliger le détenteur ou la détentrice à faire suivre une thérapie comportementale à son chien,
+
+d
+
+interdire de dresser le chien à la défense ou de l’utiliser à cette fin,
+
+e
+
+obliger, sur le domaine public, le détenteur ou la détentrice à tenir le chien en laisse, à lui mettre
+une muselière ou les deux,
+
+f
+
+désigner nommément les personnes autorisées à promener le chien,
+
+g
+
+obliger le détenteur ou la détentrice à prendre des mesures d’ordre architectural ou autre
+empêchant le chien de quitter le terrain privé,
+
+h
+
+placer temporairement le chien pour observation dans un refuge pour animaux ou dans un autre
+lieu approprié,
+
+i
+
+séquestrer le chien,
+
+k
+
+interdire, pour une durée déterminée ou indéterminée, la détention de chiens de manière
+générale ou de chiens de certaines races, y compris leurs croisements,
+
+l
+
+interdire l’élevage ou le grever de charges,
+
+m faire stériliser ou castrer le chien,
+n
+
+faire euthanasier le chien.
+
+2 Les mesures peuvent être ordonnées à titre préventif.
+
+Art. 9c [Introduit le 23. 5. 2007]
+Coordination
+Les communes voisines coordonnent leurs prescriptions concernant l’obligation de tenir les chiens en
+laisse dans les zones de délassement intercommunales et le long des eaux.
+Art. 9d [Introduit le 23. 5. 2007]
+Coûts
+Les coûts pour les enquêtes ou les mesures ordonnées par le Service vétérinaire sont à la charge du
+détenteur ou de la détentrice du chien.
 II. Formation de chiens de chasse
 Art. 10
 Le Service vétérinaire [Teneur du 30. 6. 1993] agrée, d'entente avec l'Inspection cantonale de la chasse,
@@ -202,7 +280,6 @@ III. Commerce d'animaux et publicité au moyen d'animaux; détention d'animaux s
 Art. 11
 Autorisations
 Le Service vétérinaire [Teneur du 30. 6. 1993] accorde les autorisations
-
 a
 
 de détenir professionnellement ou non des animaux sauvages; s'il s'agit d'animaux protégés et
@@ -219,6 +296,7 @@ de faire le commerce des singes, des lémuriens et des félins sauvages aux jard
 zoologiques.
 
 Art. 12
+
 Registre de contrôle de l'effectif des animaux
 1 Un registre de contrôle de l'effectif des animaux doit être tenu pour la détention d'animaux subordonnée
 
@@ -270,7 +348,6 @@ prévoit le versement d'une caution appropriée.
 2 La caution est affectée au paiement d'indemnités pour des dommages causés à des personnes ou à des
 
 choses, ainsi qu'au paiement de frais administratifs qui ne sont pas couverts d'une autre manière.
-
 Art. 18
 ... [Abrogé le 22. 2. 1995]
 VI. Voies de recours
@@ -278,6 +355,7 @@ Art. 19
 1 Les décisions du Service vétérinaire [Teneur du 30. 6. 1993] sont susceptibles de recours devant la
 
 Direction de l'économie publique [Teneur du 30. 6. 1993] . Les décisions de cette dernière peuvent faire
+
 l'objet d'un recours devant le Conseil-exécutif.
 2 ... [Abrogé le 18. 10. 1995]
 
@@ -296,18 +374,18 @@ le président: Krähenbühl
 le chancelier: Nuspliger
 Approuvée par le Conseil fédéral le 21 juin 1985
 Appendice
-24.4.1985 O
+24.4.1985 Oi
 BL 1985/172; en vigueur dès le 11. 7. 1985
 Modifications
-23.3.1988 O
+23.3.1988 Oi
 BL 1988/74; en vigueur dès le 23. 3. 1988
-28.6.1989 O
+28.6.1989 Oi
 BL 1989/346; en vigueur dès le 1. 7. 1989
-2.12.1992 O
+2.12.1992 Oi
 BL 1992/461; en vigueur dès le 31. 12. 1992
-9.6.1993 O
+9.6.1993 Oi
 BL 1993/424; en vigueur dès le 1. 7. 1993
-30.6.1993 O
+30.6.1993 Oi
 BL 1993/504; en vigueur dès le 1. 1. 1993
 22.2.1995 O
 ROB 95–24 (art. 37); O fixant les émoluments de l'administration cantonale; en vigueur dès le 1. 5. 1995
@@ -316,3 +394,5 @@ ROB 95–93 (art. 13); O sur l'organisation et les tâches de la Direction de l'
 dès le 1. 1. 1996
 23.10.1996 O
 ROB 96–96 (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 1997
+23.5.2007 Oi
+ROB 07–68; en vigueur dès le 1. 8. 2007
