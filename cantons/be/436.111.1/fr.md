@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/114165/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/114176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -72,14 +72,14 @@ l
 
 la Commission de recours. [Anciennes lettres g à i]
 
-Art. 2
+Art. 2 [Teneur du 28. 6. 2006]
 Année universitaire, semestres
-1 L'année universitaire commence le 1er septembre et se termine le 31 août de l'année suivante. Elle se
+1 L'année universitaire commence le 1er août et se termine le 31 juillet de l'année suivante. Elle se
 
 décompose en deux semestres.
-2 Le semestre d'hiver dure du 1er septembre au 28 ou 29 février et le semestre d'été du 1er mars au 31
+2 Le semestre d'automne dure du 1er août au 31 janvier et le semestre de printemps du 1er février au 31
 
-août.
+juillet.
 Art. 3
 Information sur les résultats de recherche
 1 La recherche reste en principe confidentielle jusqu'au moment où les résultats sont communiqués au
@@ -847,17 +847,6 @@ permanents.
 conditions de paiement.
 Art. 52c [Introduit le 4. 7. 2001]
 Part des recettes revenant à l'unité administrative
-1 Une part des recettes provenant des services peut être mise à la disposition de l'unité administrative.
-
-Cette part est fixée dans le mandat de prestations et considérée comme une contribution de tiers.
-2 Cette part correspond au plus à la somme globale de l'excédent dépassant le degré de couverture des
-
-coûts fixé dans le mandat de prestations.
-3 Elle doit être utilisée exclusivement dans le cadre du mandat de prestations de l'unité administrative et
-
-pour la rémunération de prestations.
-Art. 52c [Introduit le 4. 7. 2001]
-Part des recettes revenant à l'unité administrative
 1 Le mandat de prestations des unités administratives qui fournissent des services permanents fixe le
 
 niveau de marge contributive par rapport auquel il faut viser un excédent. [Teneur du 30. 10. 2002]
@@ -865,6 +854,17 @@ niveau de marge contributive par rapport auquel il faut viser un excédent. [Ten
 
 disposition de l'unité administrative qui fournit le service permanent et qu'elle pourra gérer de manière
 autonome. [Teneur du 30. 10. 2002]
+3 Elle doit être utilisée exclusivement dans le cadre du mandat de prestations de l'unité administrative et
+
+pour la rémunération de prestations.
+Art. 52c [Introduit le 4. 7. 2001]
+Part des recettes revenant à l'unité administrative
+1 Une part des recettes provenant des services peut être mise à la disposition de l'unité administrative.
+
+Cette part est fixée dans le mandat de prestations et considérée comme une contribution de tiers.
+2 Cette part correspond au plus à la somme globale de l'excédent dépassant le degré de couverture des
+
+coûts fixé dans le mandat de prestations.
 3 Elle doit être utilisée exclusivement dans le cadre du mandat de prestations de l'unité administrative et
 
 pour la rémunération de prestations.
@@ -1940,17 +1940,17 @@ Art. 132
 Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés:
 
-1. Ordonnance du 12 mai 1993 sur le statut général de la fonction publique (Ordonnance sur
-le personnel, OPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01;
-actuellement O du 18. 5. 2005 sur le personnel (OPers); RSB 153.011.1]
+1. Ordonnance du 12 mai 1993 sur le statut général de la fonction publique (Ordonnance sur le
+personnel, OPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01; actuellement
+O du 18. 5. 2005 sur le personnel (OPers); RSB 153.011.1]
 
 2. Ordonnance du 26 juin 1996 sur les traitements (OTr) [Abrogée par L du 16. 9. 2004 sur le
 personnel (LPers); RSB 153.01]
 
-3. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de
-l'instruction publique (Ordonnance d'organisation INS, OO INS) [Abrogée par O du 27. 11.
-2002 sur l'organisation et les tâches de la Direction de l'instruction publique (O d'organisation INS, OO
-INS); RSB 152.221.181]
+3. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de l'instruction
+publique (Ordonnance d'organisation INS, OO INS) [Abrogée par O du 27. 11. 2002 sur
+l'organisation et les tâches de la Direction de l'instruction publique (O d'organisation INS, OO INS); RSB
+152.221.181]
 
 Art. 133
 Abrogation de textes législatifs
