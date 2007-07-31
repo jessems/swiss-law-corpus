@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.151"
 title: "Verordnung über die Promotion, die Maturitätsprüfung und die Erlangung der Maturität an der Aargauischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/808/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/227"
 format: "pdf"
 ---
@@ -111,39 +111,32 @@ Selbsteinschätzung der Studierenden.
 Die Lernberichte dienen den Studierenden zur Standortbestimmung.
 
 B. Maturitätsprüfung
-§ 8
-1
-Die Aargauische Maturitätsschule für Erwachsene bildet für sich einen Organisation 2)
-Prüfungskreis. 3)
-2
-Die Ernennung und Aufgaben der Maturitätsprüfungskommission sowie
-die Bildung und Aufgaben des Koordinationsausschusses – ausgenommen
-das Festlegen der Art und Dauer der Prüfung im Ergänzungsfach – richtet
-sich nach den Bestimmungen der Verordnung über die Promotion und die
-Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni
-1999 4). 5)
+§ 8 2)
+Die Organisation der Maturitätsprüfungen richtet sich nach den einschlä- Organisation
+gigen Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 3).
 § 9
 Die Maturitätsprüfung findet am Ende des dritten Jahres des Aufbau- Zeitpunkt
 kurses statt.
 § 10
-Die folgenden fünf Fächer werden schriftlich und mündlich geprüft:
-
 1
-
 Prüfungsfächer
+Die folgenden fünf Fächer werden schriftlich und mündlich geprüft:
+Deutsch, Französisch oder Italienisch, Mathematik, das Schwerpunktfach und das Ergänzungsfach.
+2
+Das Fach Englisch wird mündlich geprüft.
+3
+Im Ergänzungsfach dauert die schriftliche Prüfung 3 Stunden, in den
+übrigen Fächern 4 Stunden. Im Schwerpunktfach Physik und Anwen-
 
 1) Fassung
 
 gemäss Ziff. 64 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 413).
-2) Fassung gemäss Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
-(AGS 2004 S. 39).
-3) Fassung gemäss Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
-(AGS 2004 S. 39).
-4) SAR 423.152
-5) Eingefügt durch Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
-(AGS 2004 S. 39).
+2) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 73).
+3) SAR 423.152
 
 3
 
@@ -151,13 +144,10 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
 
-Deutsch, Französisch oder Italienisch, Mathematik, das Schwerpunktfach und das Ergänzungsfach.
-2
-Das Fach Englisch wird mündlich geprüft.
-3
-Im Ergänzungsfach dauert die schriftliche Prüfung 3 Stunden, in den
-übrigen Fächern 4 Stunden. Im Schwerpunktfach Physik und Anwendungen der Mathematik dauert die mündliche Prüfung 30 Minuten, in den
+dungen der Mathematik dauert die mündliche Prüfung 30 Minuten, in den
 übrigen Fächern 15 Minuten. 1)
+4
+Die schriftlichen Prüfungen sind kantonal einheitlich. 2)
 
 Prüfungsnoten
 
@@ -181,31 +171,34 @@ die Prüfungsnote dem Mittel der beiden Noten.
 
 § 12
 1
-Bei nachgewiesener unselbstständiger Arbeitsweise oder Benützung
-unerlaubter Hilfsmittel wird die Maturitätsprüfung durch den Erziehungsrat für ungültig erklärt.
+Bei nachgewiesener unselbständiger Arbeitsweise oder Benützung unerlaubter Hilfsmittel wird die Maturitätsprüfung durch das Departement
+Bildung, Kultur und Sport für ungültig erklärt. 3)
 2
 Die Kandidatinnen und Kandidaten sind vor Beginn der Prüfung vom
 Rektorat auf die Folgen von Unredlichkeit und unselbstständiger Arbeitsweise hinzuweisen.
 § 13
-Kandidatinnen bzw. Kandidaten, deren Maturitätsprüfung vom Erziehungsrat für ungültig erklärt worden ist, können diese einmal am nächsten
-ordentlichen Prüfungstermin wiederholen.
+Kandidatinnen beziehungsweise Kandidaten, deren Maturitätsprüfung
+vom Departement Bildung, Kultur und Sport für ungültig erklärt worden
+ist, können diese einmal am nächsten ordentlichen Prüfungstermin wiederholen. 4)
 2
 Die Betroffenen können das dritte Jahr des Aufbaukurses repetieren. In
 diesen Fällen sind die Zeugnisnoten am Ende des Wiederholungsjahres
 die Vorschlagsnoten für die Wiederholungsprüfung.
 1
 
-C. Maturität
-
-Maturitätsfächer
-
-§ 14
-Maturitätsfächer sind die sieben Grundlagenfächer, das Schwerpunktfach
-und das Ergänzungsfach.
-
 1) Fassung gemäss Verordnung vom 25. Februar 2004, in Kraft seit 1. Mai 2004
 
 (AGS 2004 S. 39).
+durch Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 73).
+3) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 73).
+4) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 73).
+2) Eingefügt
 
 4
 
@@ -213,6 +206,10 @@ V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
 
 453.151
 
+C. Maturität
+§ 14
+Maturitätsfächer sind die sieben Grundlagenfächer, das Schwerpunktfach Maturitätsfächer
+und das Ergänzungsfach.
 § 15
 1
 Die Studierenden müssen im dritten Ausbildungsjahr des Aufbaukurses Maturaarbeit
@@ -246,53 +243,77 @@ a) die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben und
 b) nicht mehr als drei Noten unter 4 erteilt wurden.
-§ 18
-1
-Die Maturitätsprüfungskommission legt anlässlich der Maturitätskonfe- Notengebung
-renz die Maturitätsnoten fest und erstellt den Antrag auf Bestehen oder und Antrag
-Nichtbestehen der Maturität zuhanden des Erziehungsrates.
-2
-Die Expertinnen und Experten sowie sämtliche Lehrkräfte, die Prüfungen abgenommen oder den abschliessenden Unterricht in den nicht
-geprüften Fächern erteilt haben, nehmen an der Maturitätskonferenz mit
-beratender Stimme teil.
 
 5
 
 453.151
 
-V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
+Notengebung
+und Antrag
 
 Mitteilung bei
 Antrag auf
 Nichtbestehen
 
-§ 19
-Der Antrag der Maturitätsprüfungskommission an den Erziehungsrat auf
-Nichtbestehen der Maturität wird der betroffenen Kandidatin bzw. dem
-betroffenen Kandidaten mit dem Hinweis der Möglichkeit zur Stellungnahme an den Erziehungsrat schriftlich eröffnet.
-
 Maturitätsentscheid
 
-§ 20
-Der Erziehungsrat entscheidet über das Bestehen der Maturität.
+V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
+
+§ 18 1)
+1
+Die Maturitätskonferenz setzt die Maturitätsnoten fest und stellt dem
+Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen der Maturität.
+2
+Die fünfköpfige Maturitätskonferenz setzt sich jeweils aus drei oder vier
+Mitgliedern der Maturitätsprüfungskommission und einem oder zwei
+Mitgliedern der Schulleitung zusammen.
+3
+An den Sitzungen der Maturitätskonferenz nehmen die Expertinnen und
+Experten sowie alle Lehrkräfte, die Prüfungen abgenommen oder den
+abschliessenden Unterricht in den nicht geprüften Fächern erteilt haben,
+nach Bedarf mit beratender Stimme teil.
+§ 19 2)
+Der Antrag der Maturitätskonferenz an das Departement Bildung, Kultur
+und Sport auf Nichtbestehen der Maturität wird der betroffenen Kandidatin beziehungsweise dem betroffenen Kandidaten mit dem Hinweis der
+Möglichkeit zur Stellungnahme schriftlich eröffnet.
+§ 20 3)
+Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der Maturität.
 
 § 21
-Wiederholung bei 1 Kandidatinnen und Kandidaten, welche die Maturität im ersten Versuch
+Wiederholung bei
+Kandidatinnen und Kandidaten, welche die Maturität im ersten Versuch
 Nichtbestehen
 nicht bestehen, müssen bei einem zweiten Versuch das dritte Ausbildungsjahr des Aufbaukurses und die Maturitätsprüfung wiederholen.
 2
 Ein dritter Versuch zur Erlangung der Maturität ist nicht gestattet.
+1
 
 Maturitätsauswei
 s
 
-6
-
 § 22
 1
-Der Maturitätsausweis wird vom Erziehungsrat ausgestellt, wenn die
-Maturität bestanden und die Maturaarbeit erstellt und präsentiert worden
-ist.
+Der Maturitätsausweis wird vom Departement Bildung, Kultur und Sport
+ausgestellt, wenn die Maturität bestanden und die Maturaarbeit erstellt
+und präsentiert worden ist. 1)
+1) Fassung
+
+gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 73).
+2) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 74).
+3) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 74).
+
+6
+
+V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
+
+453.151
+
 2
 Der Maturitätsausweis enthält:
 a) die Hauptaufschrift «Schweizerische Eidgenossenschaft» und den
@@ -308,13 +329,9 @@ Aargauische Maturitätsschule für Erwachsene besucht hat;
 f) die Maturitätsnoten der neun Maturitätsfächer nach § 14;
 g) das Thema und die Bewertung der Maturaarbeit;
 h) die Zeugnisnote des letzten Ausbildungsjahres im Fach Philosophie/Pädagogik/Psychologie;
-i) die Unterschrift der Erziehungsdirektorin bzw. des Erziehungsdirektors, der Sekretärin bzw. des Sekretärs des Erziehungsrates und der
-Rektorin bzw. des Rektors der Aargauischen Maturitätsschule für
-Erwachsene.
-
-V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
-
-453.151
+i) 2) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des
+Departements und der Rektorin beziehungsweise des Rektors der
+Schule.
 
 D. Übergangs- und Schlussbestimmungen
 § 23
@@ -325,7 +342,7 @@ mit der Publikation in Kraft.
 bisherigen Rechts
 2
 Die Verordnung über die Promotion und die Maturitätsprüfung an der
-Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 1)
+Aargauischen Maturitätsschule für Erwachsene vom 9. September 1991 3)
 ist aufgehoben.
 § 24
 1
@@ -333,13 +350,27 @@ Für die vor Februar 1998 gebildeten Klassen gilt betreffend Promotion, Übergan
 Maturitätsprüfung und Erlangung der Maturität das bisherige Recht.
 2
 Für Studierende des Kurses mit Beginn im Februar 1997, die vor
-Beendigung des 6. Semesters repetieren müssen, gilt betreffend Promotion, Maturitätsprüfung und Erlangung der Maturität bei der Wiederholung und für die weitere Ausbildung das neue Recht. Für Studierende
+Beendigung des 6. Semesters repetieren müssen, gilt betreffend Promo1) Fassung
+
+gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 74).
+2) Fassung gemäss Ziff. II. 3. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 74).
+3) AGS Bd. 13 S. 610; 1995 S. 5 (SAR 453.151)
+
+7
+
+453.151
+
+V Promotion, Maturitätsprüfung und Maturität AME (VPAME)
+
+tion, Maturitätsprüfung und Erlangung der Maturität bei der Wiederholung und für die weitere Ausbildung das neue Recht. Für Studierende
 dieses Kurses, die am Ende des 6. Semesters repetieren müssen oder die
 Maturitätsprüfung nicht bestehen, gilt bei der Repetition und für die weitere Ausbildung betreffend Promotion, Maturitätsprüfung und Erlangung
 der Maturität das bisherige Recht.
 
 Veröffentlichung: 16. Februar 1998
 
-1) AGS Bd. 13 S. 610; 1995 S. 5 (SAR 453.151)
-
-7
+8
