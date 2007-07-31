@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/114603/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/114622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -516,7 +516,7 @@ Les organisations du monde du travail compétentes doivent avoir la possibilité
 de façon apppropriée dans les écoles professionnelles.
 Art. 38
 Règlement de l’école
-1 Le règlement de l’école règle en particulier
+1 La direction d’école édicte un règlement de l’école qui règle en particulier [Teneur du 28. 3. 2007]
 
 a
 
@@ -545,11 +545,15 @@ l’organisation du corps enseignant,
 
 g
 
-le droit de participation du corps enseignant et des personnes en formation et
+le droit de participation du corps enseignant et des personnes en formation,
 
 h
 
-la gestion et le développement de la qualité.
+la gestion et le développement de la qualité,
+
+i
+
+l’édiction d’autres règlements. [Introduite le 28. 3. 2007]
 
 2 Il est approuvé par la Direction de l’instruction publique.
 
@@ -566,19 +570,31 @@ objectifs.
 
 institutions et elle est habilitée à consulter les dossiers tenus par les écoles professionnelles et les
 institutions.
-Art. 40
+Art. 40 [Teneur du 28. 3. 2007]
 Conseil d’école
-1. Composition et organisation
-1 La Direction de l’instruction publique nomme le conseil d’école. Il se compose de cinq à neuf membres,
+1. Nomination, composition et organisation [Teneur du 28. 3. 2007]
+1 La Direction de l’instruction publique peut nommer un conseil d’école. La direction et le conseil d’école
 
-qui, en règle générale, représentent en majorité les organisations du monde du travail et les communessièges. La représentation des hommes et des femmes doit être équilibrée. Les organisations du monde du
-travail et les communes-sièges disposent d’un droit de proposition
-2 Le conseil d’école se constitue lui-même. Il désigne le président ou la présidente ainsi que le vice-
+disposent d’un droit de proposition. L’institution d’un conseil d’école procède des critères suivants:
+a
 
-président ou la vice-présidente.
-3 La direction d’école et une représentation appropriée du corps enseignant participent aux séances avec
+intérêt d’un conseil d’école pour l’ancrage souhaité dans le monde du travail et
 
-voix consultative
+b
+
+intérêt d’un conseil d’école pour l’ancrage souhaité dans la région.
+
+2 Le conseil d’école se compose de cinq à neuf membres nommés par la Direction de l’instruction
+
+publique. En règle générale, ces membres représentent en majorité les organisations du monde du travail
+et la région. La représentation des hommes et des femmes doit être équilibrée. Les organisations du
+monde du travail et les communes-sièges disposent d’un droit de proposition.
+3 Il se constitue lui-même. Il désigne le président ou la présidente ainsi que le vice-président ou la vice-
+
+présidente.
+4 La direction d’école et une représentation appropriée du corps enseignant participent aux séances avec
+
+voix consultative.
 Art. 41
 2. Tâches
 1 Le conseil d’école
@@ -590,9 +606,9 @@ proposition;
 
 b
 
-propose à l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
-l’engagement du directeur ou de la directrice de l’école selon la législation cantonale sur le
-personnel,
+propose, pour les écoles cantonales, à l’Office de l’enseignement secondaire du 2e degré et de la
+formation professionnelle l’engagement du directeur ou de la directrice de l’école; [Teneur du 28.
+3. 2007]
 
 c
 
@@ -626,9 +642,9 @@ analogie.
 
 Art. 43
 Conseil d’école des écoles d’agriculture et d’économie familiale rurale
-1 L’Office de l’agriculture et de la nature (OAN) nomme un conseil d’école pour chaque école d’agriculture
+1 L’Office de l’agriculture et de la nature (OAN) nomme un conseil d’école pour l’école d’agriculture et
 
-et d’économie familiale rurale
+d’économie familiale rurale. [Teneur du 28. 3. 2007]
 2 Le conseil d’école se compose de représentants et de représentantes des organisations agricoles et
 
 d’économie familiale rurale ainsi que d’organisations professionnelles apparentées, d’agriculteurs et
@@ -643,11 +659,11 @@ représentantes.
 
 conseille la Direction de l’économie publique et l’OAN pour toute question fondamentale concernant la
 formation en agriculture et en économie familiale rurale et la vulgarisation agricole.
-Art. 44
+Art. 44 [Teneur du 28. 3. 2007]
 Conseil d’école des écoles non cantonales
-L’organe responsable d’écoles professionnelles non cantonales nomme les membres de leurs conseils
-d’école. Il fixe les détails de l’organisation de ces derniers et leurs tâches selon l’article 41 dans le
-règlement d’école.
+L’organe responsable d’écoles professionnelles non cantonales décide d’instituer des conseils d’école
+selon les critères visés à l’article 40, alinéas 1 et 2 et nomme leurs membres. Il fixe dans le règlement
+d’école les détails de l’organisation des conseils d’école et leurs tâches au sens de l’article 41.
 Art. 45
 Direction d'école
 1 La direction d’école est l’organe dirigeant de l’école professionnelle. Elle assure la direction
@@ -658,16 +674,16 @@ pour toutes les affaires qui ne sont pas attribuées expressément à un autre o
 3 La Direction de l’instruction publique définit les tâches et les compétences de la direction d’école par
 
 voie d’ordonnance.
-Art. 46
-Administration d’école
-La direction de l’école définit les tâches spécifiques de l’administration d’école selon l’article 29a de
-l’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) [RSB 430.251.0] en
-fonction des besoins de l’école. Elle décrit ces tâches spécifiques dans les descriptifs de poste.
+Art. 46 [Teneur du 28. 3. 2007]
 
+Administration d’école
+La direction de l’école définit les tâches spécifiques de l’administration d’école selon l’article 90 de
+l’ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) [RSB 430.251.0] en fonction des
+besoins de l’école. Elle décrit ces tâches spécifiques dans les descriptifs de poste.
 Art. 47
 Pools
-Les détails concernant le pool de direction, le pool général et le pool informatique visés aux articles 30 à
-32 OSE sont fixés dans l’annexe 1.
+Les détails concernant le pool de direction, le pool général et le pool informatique visés aux articles 91 à
+93 [Teneur du 28. 3. 2007] OSE [RSB 430.251.0] sont fixés dans l’annexe 1.
 Art. 48
 Conférence des écoles professionnelles du canton de Berne, CEPB
 1 Les directions des écoles professionnelles et des écoles supérieures ayant conclu une convention ou un
@@ -797,6 +813,7 @@ l’ordonnance du 22 février 1995 fixant les émoluments de l’administration 
 
 Art. 56
 7. Service médical scolaire et service social
+
 1 Les personnes qui, pendant leur formation, souhaitent subir un examen médical gratuit ou obtenir un
 
 avis médical mettant l’accent sur la médecine du travail peuvent bénéficier de ces prestations au service
@@ -804,7 +821,6 @@ médical scolaire aux frais de l’école professionnelle.
 2 Les personnes en formation ont accès aux prestations des services psychologiques pour enfants et du
 
 Service pédopsychiatrique.
-
 3 La direction d’école informe les personnes en formation sur ces prestations
 
 Art. 57
@@ -860,12 +876,12 @@ La Direction de l’instruction publique détermine l’offre cantonale dans la 
 ainsi que les écoles qui en sont responsables.
 Art. 62
 Droit applicable
+
 Les dispositions relatives aux écoles professionnelles s’appliquent par analogie aux formations à plein
 temps
 Art. 63
 Formations et admissions
 1. Ecoles supérieures de commerce
-
 1 Les écoles supérieures de commerce dispensent en collaboration avec les milieux économiques la
 
 formation à la pratique professionnelle, la formation scolaire et les contenus de formation des cours
@@ -922,6 +938,7 @@ qualifications préalables requises.
 
 les dispenses et l’examen de maturité professionnelle par voie d’ordonnance.
 Art. 69
+
 Commission cantonale de maturité professionnelle (CCMP)
 1. Composition
 1 La Commission cantonale de maturité professionnelle est constituée de treize membres. La Direction de
@@ -929,7 +946,6 @@ Commission cantonale de maturité professionnelle (CCMP)
 l’instruction publique les nomme sur proposition des organisations concernées et désigne le président ou
 la présidente. Les représentants et les représentantes de la partie francophone du canton sont nommés
 sur proposition du Conseil du Jura bernois.
-
 2 La CCMP se compose de:
 
 a
@@ -1011,12 +1027,12 @@ organisent l’engagement des experts et des expertes pour les examens de maturi
 professionnelle.
 
 2.5 Ecoles professionnelles privées non subventionnées
+
 Art. 73
 Autorisation de formation
 1 Les demandes d’autorisation de formation sont présentées à l’Office de l’enseignement secondaire du
 
 2e degré et de la formation professionnelle.
-
 2 La demande est assortie:
 
 a
@@ -1100,6 +1116,7 @@ Procédure de qualification
 
 formation professionnelle est responsable de la procédure de qualification dans le cadre de la formation
 initiale. Elle
+
 a
 
 organise les examens;
@@ -1190,9 +1207,9 @@ Art. 81
 2 Des enseignants et des enseignantes sont appelés, dans le cadre de leur mandat d’enseignement, à
 
 jouer le rôle d’experts ou d’expertes pour des examens organisés par l’école professionnelle.
+
 Art. 82
 6. Dispense pour les personnes suivant la formation professionnelle initiale
-
 Sur demande, la Section de la formation en entreprise de l’Office de l’enseignement secondaire du 2e
 degré et de la formation professionnelle peut dispenser des candidats et des candidates des examens
 dans certaines branches, s’ils peuvent prouver qu’ils disposent d’une formation préparatoire équivalente
@@ -1261,10 +1278,10 @@ ces compétences ont été examinées et reconnues institutionnellement (évalua
 service désigné (entreprise, institution de formation, association professionnelle).
 
 Art. 87
+
 Délégation
 La Direction de l’instruction publique règle par voie d’ordonnance les modalités de détail concernant
 l’organisation des examens, les dispenses, la répétition et les allégements ainsi que la procédure de
-
 qualification en cas de formation acquise par des voies informelles. Elle définit en particulier des critères
 de qualité pour la conduite de la procédure de reconnaissance et de validation.
 3. Formation professionnelle supérieure
@@ -1348,9 +1365,9 @@ aux examens profes-sionnels fédéraux supérieurs.
 2 Ils peuvent être proposés par des écoles professionnelles cantonales ou subventionnées ou par d’autres
 
 institutions appropriées et revêtir la forme de formations à plein temps, en cours d’emploi ou modulaires
+
 3.3 Filières de formation en école supérieure
 Art. 92
-
 Droit applicable
 Les dispositions générales des articles 37 à 42, 44 à 49 et 55 à 59 régissant les écoles professionnelles
 s’appliquent aussi aux écoles supérieures, pour autant que le règlement d’études n’en dispose pas
@@ -1403,6 +1420,7 @@ filières de formation des écoles supérieures s’appliquent par analogie, pou
 ordonnance n’en dispose pas autrement dans les dispositions ci-après.
 Art. 99
 Soutien
+
 1 Les coûts des formations proposées sont en principe à la charge des personnes qui les suivent.
 2 Exceptionnellement, le canton peut soutenir des formations qui
 
@@ -1574,8 +1592,8 @@ des cycles secondaires I et II, du degré tertiaire et de la formation continue.
 avec celles qui sont financées par d’autres autorités et institutions dans le domaine de l’intégration
 professionnelle.
 Art. 108
-Organisation
 
+Organisation
 1 La Section de l’orientation professionnelle et personnelle de l’Office de l’enseignement préscolaire et
 
 obligatoire, du conseil et de l’orientation gère un Service cantonal de l’orientation professionnelle (SCOP)
@@ -1675,7 +1693,6 @@ dans la vie professionnelle.
 2 L’orientation scolaire et professionnelle peut être associée à la procédure d’admission en année scolaire
 
 de préparation professionnelle.
-
 3 La Direction de l’instruction publique règle les modalités de détail par voie d’ordonnance.
 
 Art. 112
@@ -1838,6 +1855,7 @@ Prestataires cantonaux
 1 Le canton assume les coûts de l’offre de prestations après déduction des subventions d’autres cantons,
 
 des émoluments de formation et de cours et d’autres recettes.
+
 2 Si une subvention maximale est fixée ci-après sous forme de pourcentage pour les prestataires
 
 subventionnés, un degré de couverture minimal fixé en conséquence s’applique aux prestataires
@@ -1902,8 +1920,8 @@ degré et de la formation professionnelle.
 2 Les subventions ne peuvent être utilisées qu’au cours de l’exercice concerné. Les revenus attendus et
 
 les engagements dus qui ne peuvent pas être décomptés jusqu’à la fin de l’année font l’objet d’une
-comptabilisation transitoire.
 
+comptabilisation transitoire.
 7.2 Financement des différentes prestations des prestataires subventionnés
 Art. 126
 Formation de formateurs et de formatrices
@@ -2069,9 +2087,11 @@ Art. 136
 Exemption d’émoluments
 1 Si les personnes assujetties aux émoluments apportent la preuve qu’elles sont dans le besoin,
 
-conformément aux concepts et normes de calcul de l’aide sociale (normes CSIAS) ), la direction d’école
-peut, sur demande, les exempter partiellement ou totalement des émoluments dus pour la fréquentation
-de formations transitoires payantes.
+conformément aux concepts et normes de calcul de l’aide sociale (normes CSIAS) [Les normes CSIAS
+peuvent être commandées à la Confédération suisse des institutions d'action sociale, Mühleplatz 3, case postale,
+3000 Berne 13], la direction d’école peut, sur demande, les exempter partiellement ou totalement des
+
+émoluments dus pour la fréquentation de formations transitoires payantes.
 2 Les personnes en formation qui perçoivent des subsides de formation cantonaux ne sont pas
 
 exemptées d’émoluments.
@@ -2214,9 +2234,9 @@ Jusqu’à l’édiction des dispositions fédérales qui conduiront les personn
 supérieures de commerce au CFC, la formation est sanctionnée par un diplôme cantonal.
 Art. 144
 Formation professionnelle supérieure
-
 Les prestataires de filières de formation professionnelle supérieure ne bénéficiant pas d’une
 reconnaissance fédérale ou équivalente et qui sont soutenus par le canton selon l’ancien droit doivent
+
 déposer une demande de reconnaissance jusqu’au 31 décembre 2010.
 Art. 145
 Conventions de prestations
@@ -2271,8 +2291,8 @@ sur les émoluments; OEmo) [RSB 154.21]:
 3. Ordonnance du 8 juin 1994 concernant le service médical scolaire (OSMS) [RSB 430.41]:
 4. Ordonnance du 5 novembre 1997 sur la formation professionnelle en agriculture et en économie
 familiale rurale et la vulgarisation agricole (OFPV) [RSB 915.11]:
-
 5. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) [RSB 921.111]:
+
 Art. 152
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -2325,12 +2345,12 @@ degré d’occupation attribués au pool général sont fixés dans le cadre des
 prestations conclues entre l’Office de l’enseignement secondaire du 2e degré et de la formation
 professionnelle et les écoles.
 2.2 Le pool général représente les trois quarts du pool de direction.
-
 2.3 La direction d’école peut utiliser les ressources attribuées au pool général à d’autres fins et sous
 une forme autre que les pourcentages de degré d’occupation. Tout transfert dans le pool de
 direction est exclu. Une telle redistribution des ressources peut être autorisée ou annulée pour le
 début d’un semestre. Sont réservés les droits prévus dans la législation sur le statut du personnel
 enseignant pour les titulaires des degrés d’occupation concernés.
+
 2.4 La direction d’école statue sur la répartition des pourcentages de degré d’occupation disponibles
 entre les enseignants et les enseignantes.
 2.5 Pour rétribuer le maître ou la maîtresse de classe, le pool général est augmenté du pourcentage
@@ -2350,3 +2370,6 @@ direction et le pool général peuvent être augmentés de 50 pour cent au plus.
 Appendice
 9.11.2005 O
 ROB 05–136, en vigueur dès le 1. 1. 2006
+Modification
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
