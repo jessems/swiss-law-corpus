@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2006-11-09"
-source: "https://www.lexfind.ch/tolv/66408/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12898"
 format: "pdf"
 ---
@@ -33,12 +33,11 @@ Art. 2
 
 Unterstellung und Aufsicht
 
-Die Kantonspolizei ist dem Polizeidepartement unterstellt.
+Die Kantonspolizei ist dem Sicherheits- und Justizdepartement3 unterstellt.
 
 2
 
-Die direkte Aufsicht hat der Polizeidirektor. Der Regierungsrat übt die
-Oberaufsicht aus.
+Die direkte Aufsicht hat der Vorsteher des Sicherheits- und Justizdepartements. Der Regierungsrat übt die Oberaufsicht aus.
 Art. 3
 
 Bestand
@@ -53,9 +52,9 @@ Der Bestand der Kantonspolizei wird durch den Kantonsrat festgesetzt.
 
 3
 
-Der Regierungsrat und in dringenden Fällen die Polizeidirektion sind
-befugt, Personen als Hilfspolizei und andere Organisationen zu bestimmten
-Dienstleistungen heranzuziehen.
+Der Regierungsrat und in dringenden Fällen das Sicherheits- und
+Justizdepartement sind befugt, Personen als Hilfspolizei und andere
+Organisationen zu bestimmten Dienstleistungen heranzuziehen.
 Art. 4
 
 Aufgabenbereich
@@ -72,7 +71,7 @@ und Verordnungen bestimmt oder zu ihrem Vollzug erforderlich ist;
 
 Gesetz über die Kantonspolizei
 
-Art. 4a3
+Art. 4a4
 
 510.1
 
@@ -90,7 +89,7 @@ Der Regierungsrat kann andere Kantone um Einsatz von Polizeikräften im
 Kanton Obwalden ersuchen oder auf Gesuch hin den Einsatz von
 Polizeikräften ausserhalb des Kantons anordnen. In Fällen von zeitlicher
 Dringlichkeit oder untergeordneter Bedeutung ist das Sicherheits- und
-Gesundheitsdepartement zuständig.
+Justizdepartement zuständig.
 Art. 5
 
 Dienstzweige
@@ -130,25 +129,25 @@ und Geräte und das Korpsmaterial.
 
 Er erlässt generelle Weisungen über den Gebrauch der Waffen. Das
 Nähere regelt das Dienstreglement.
-Art. 8
+Art. 85
 1
 
-Beamtenverhältnis
+Dienstverhältnis
 
-Die Mitglieder des Polizeikorps sind kantonale Beamte.
+Die Mitglieder des Polizeikorps sind kantonale Angestellte.
 
 2
 
 Vorbehältlich besonderer Bestimmungen des Dienstreglementes gilt für sie
-die Beamtenordnung.
+das kantonale Personalrecht.
 Art. 9
 
 Dienstreglement
 
 Näheres über den Dienstbetrieb regelt der Regierungsrat in einem
 Dienstreglement.
-II. Kostenträger4
-Art. 105
+II. Kostenträger6
+Art. 107
 
 Kostenträger
 
@@ -168,36 +167,36 @@ Art. 11
 
 Verantwortlichkeit
 
-Die Polizeibeamten sind für ihre Handlungen im Rahmen der Gesetzgebung
-verantwortlich.
+Die Polizeiangehörigen8 sind für ihre Handlungen im Rahmen der
+Gesetzgebung verantwortlich.
 Art. 12
 
 Schadenansprüche
 
 1
 
-Der Kanton hält die Polizeibeamten schadlos für Schäden, die sie in
+Der Kanton hält die Polizeiangehörigen schadlos für Schäden, die sie in
 Ausübung ihrer amtlichen Tätigkeit durch Dritte unverschuldet erleiden.
 2
 
-Der Beamte hat dem Kanton Ansprüche gegenüber Dritten, die für den
-Schaden haften, abzutreten.
+Der Polizeiangehörige hat dem Kanton Ansprüche gegenüber Dritten, die
+für den Schaden haften, abzutreten.
 Art. 13
 
 Rechtsschutz
 
 1
 
-Der Kanton gewährt den Polizeibeamten für Anwalts- und
+Der Kanton gewährt den Polizeiangehörigen für Anwalts- und
 Verfahrenskosten Rechtsschutz, wenn gegen sie im Zusammenhang mit der
 Ausübung des Polizeidienstes Strafklage eingereicht wird.
 2
 Im Falle einer Schuldigsprechung kann der Kanton vom fehlbaren
-Polizeibeamten die Kosten des Rechtsschutzes zurückfordern.
+Polizeiangehörigen die Kosten des Rechtsschutzes zurückfordern.
 3
-Bei Straf- und Zivilklagen der Polizeibeamten gegen Dritte ist für die
-Zuerkennung des Rechtsschutzes die Zustimmung des Polizeidirektors
-erforderlich.
+Bei Straf- und Zivilklagen der Polizeiangehörigen gegen Dritte ist für die
+Zuerkennung des Rechtsschutzes die Zustimmung des Vorstehers des
+Sicherheits- und Justizdepartements erforderlich.
 
 Art. 14
 
@@ -224,14 +223,14 @@ Art. 16
 Inkrafttreten
 
 Das Inkrafttreten dieses Gesetzes wird nach Annahme durch das Volk vom
-Regierungsrat festgelegt.6
+Regierungsrat festgelegt.9
 Art. 17
 
 Aufhebung bisheriger Erlasse
 
 Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über das
-Polizeiwesen vom 6. April 19407 mit den Abänderungen vom 30. Juli 19538,
-14. November 19599 und 2. April 196310 aufgehoben.
+Polizeiwesen vom 6. April 194010 mit den Abänderungen vom 30. Juli 195311,
+14. November 195912 und 2. April 196313 aufgehoben.
 
 Gesetz über die Kantonspolizei
 
@@ -247,6 +246,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 2
 3
+
 4
 5
 6
@@ -254,20 +254,31 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 8
 9
 10
+11
+12
+13
 
 LB XIV, 70; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton und
 Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und den
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), den
 Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die interkantonalen
 Polizeieinsätze (IKAPOL) vom 30. November 2006, in Kraft rückwirkend seit
-9. November 2006 (ABl 2006, 1761; ABl 2007, 29)
+9. November 2006 (ABl 2006, 1761; ABl 2007, 29), und das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 GDB 101
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
 Eingefügt durch Ziff. 3 des KRB über den Beitritt zur Vereinbarung über die
 interkantonalen Polizeieinsätze (IKAPOL) vom 30. November 2006
+Fassung gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 8.)
 Geändert durch Art. 3 Bst. a des Gesetzes über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001
 Fassung gemäss Art. 3 Bst. b des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 8., Abs. 3);
+diese Änderung ist in Art. 11, 12 und 13 berücksichtigt
 Vom Regierungsrat auf 1. Januar 1973 in Kraft gesetzt
 LB VII, 331
 LB IX, 167
