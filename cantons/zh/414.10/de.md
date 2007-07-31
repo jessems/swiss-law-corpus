@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/131821/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/131824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ c. ordnet Zulassungsbeschränkungen und Höchststudiendauern an,
 d. trifft im Bereich der nichtstaatlichen Hochschulen die Entscheidungen gemäss §§ 34 f.
 
 2. Abschnitt: Fachhochschulrat
-§ 9.9 1 Der Fachhochschulrat setzt sich aus dem für das Bildungs- Zusammenwesen zuständigen Mitglied des Regierungsrates und sechs bis acht setzung und
+§ 9.10 1 Der Fachhochschulrat setzt sich aus dem für das Bildungs- Zusammenwesen zuständigen Mitglied des Regierungsrates und sechs bis acht setzung und
 vom Regierungsrat gewählten Persönlichkeiten aus Wissenschaft, Kul- Wahl
 tur, Wirtschaft, Sozialwesen und Politik zusammen.
 2 Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Die
@@ -167,7 +167,7 @@ beratender Stimme teil.
 A. Hochschulpersonal
 Zusammensetzung
 
-§ 12.9 1 Angehörige des Hochschulpersonals sind:
+§ 12.10 1 Angehörige des Hochschulpersonals sind:
 die Dozierenden,
 die Lehrbeauftragten mit befristeter Anstellung,
 die Assistierenden und die wissenschaftlichen Mitarbeitenden,
@@ -187,21 +187,22 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
-§ 13.9 1 Die Dozierenden sowie die Lehrbeauftragten bilden den Aufgaben
+§ 13.10 1 Die Dozierenden sowie die Lehrbeauftragten bilden den Aufgaben
 Lehrkörper und sind verantwortlich für Lehre, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen. Sie wirken bei administrativen Aufgaben mit.
 2 Die Assistierenden und die wissenschaftlichen Mitarbeitenden
 bilden den Mittelbau und unterstützen den Lehrkörper in seinen
 Aufgaben.
 3 Das administrative und technische Personal stellt den Betrieb
 sicher.
-§ 14.9 1 Das Hochschulpersonal untersteht dem Personalrecht der Rechtsstellung
-Staatsangestellten. Die Verordnung kann abweichende Bestimmungen vorsehen, soweit es die Verhältnisse an den Hochschulen erfordern.
+§ 14.10 1 Das Hochschulpersonal untersteht dem Personalrecht Rechtsstellung
+der Staatsangestellten. Die Verordnung kann abweichende Bestimmungen vorsehen, soweit es die Verhältnisse an den Hochschulen
+erfordern.
 2 Das Hochschulpersonal hat ein Recht auf Mitwirkung.
 3 Die Verordnung kann privatrechtliche Anstellungen vorsehen.
-§ 15.9 Die Verordnung regelt:
+§ 15.10 Die Verordnung regelt:
 Nebena. die Bewilligungspflicht für Nebentätigkeiten und öffentliche Ämter, tätigkeiten
 b. die Abgaben für die Beanspruchung von Einrichtungen oder Personal der Hochschule bei Nebentätigkeiten.
-§ 16.9 1 Bei Erfindungen, Designs und urheberrechtlich geschütz- Rechte an
+§ 16.10 1 Bei Erfindungen, Designs und urheberrechtlich geschütz- Rechte an
 ten Werken, die das Hochschulpersonal in Ausübung seiner dienst- Immaterialgütern
 lichen Tätigkeit geschaffen hat, gelten folgende Regelungen:
 a. Erfindungen und Designs stehen im Eigentum der Hochschule.
@@ -281,7 +282,7 @@ Design, das Computerprogramm oder ein anderes urheberrechtlich
 geschütztes Werk im Rahmen des Studiums an einer Hochschule entstanden ist.
 
 2. Abschnitt: Organe der Hochschulen
-§ 23.9 1 Die Rektorin oder der Rektor leitet die Hochschule. Sie Rektorin oder
+§ 23.10 1 Die Rektorin oder der Rektor leitet die Hochschule. Sie Rektorin oder
 oder er führt den Vorsitz in der Hochschulleitung und vertritt die Rektor
 Hochschule gegen aussen.
 2 Die Rektorin oder der Rektor
@@ -299,7 +300,7 @@ c.
 d.
 e.
 
-§ 24.9 1 Die Hochschulleitung setzt sich zusammen aus
+§ 24.10 1 Die Hochschulleitung setzt sich zusammen aus
 Hochschulleitung
 der Rektorin oder dem Rektor,
 den Departementsleiterinnen und Departementsleitern,
@@ -328,7 +329,7 @@ g. stellt das Personal an und nimmt die Personalführung wahr. Sie
 kann diese Aufgabe ganz oder teilweise an die Departementsleitungen delegieren.
 Departementsleitung
 
-§ 25.9 1 Die Departementsleiterinnen und Departementsleiter
+§ 25.10 1 Die Departementsleiterinnen und Departementsleiter
 führen ihr Departement und vertreten es gegen aussen.
 2 Sie bereiten die ihr Departement betreffenden Geschäfte zuhanden der Hochschulleitung vor und nehmen zu Fragen Stellung, die für
 das Departement oder die Hochschule von grundlegender Bedeutung
@@ -338,7 +339,7 @@ Direktors.
 
 Hochschulversammlung
 
-§ 26.9 1 Die Hochschulversammlung setzt sich zusammen aus
+§ 26.10 1 Die Hochschulversammlung setzt sich zusammen aus
 Delegierten
 a. der Dozierenden und Lehrbeauftragten,
 b. der Assistierenden und wissenschaftlichen Mitarbeitenden sowie
@@ -375,7 +376,7 @@ Fachhochschulgesetz (FaHG)
 Dritte und die Erbringung von Dienstleistungen zu Gunsten Dritter und Dienstdürfen die Freiheit und Verantwortung von Lehre und Forschung nicht leistungen
 gefährden.
 2 Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zu Gunsten Dritter.
-§ 30.9 1 Der Regierungsrat legt folgende Gebühren fest:
+§ 30.10 1 Der Regierungsrat legt folgende Gebühren fest:
 Gebühren
 a. Ordentliche
 Einschreibgebühren von Fr. 100 bis Fr. 200,
@@ -395,7 +396,7 @@ b.
 c.
 d.
 
-§ 31.9 1 Der Regierungsrat kann von Studierenden mit stipen- b. Zusätzliche
+§ 31.10 1 Der Regierungsrat kann von Studierenden mit stipen- b. Zusätzliche
 dienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr
 Gebühr verlangen, sofern sich der entsprechende Wohnsitzkanton
 nicht im Rahmen einer Vereinbarung an den Kosten der Hochschulen
@@ -408,7 +409,7 @@ c.
 d.
 e.
 
-§ 32.9 1 Die Hochschulleitung regelt in einer Gebührenordnung: c. Von der Hochschulleitung
+§ 32.10 1 Die Hochschulleitung regelt in einer Gebührenordnung: c. Von der Hochschulleitung
 Gebühren für Weiterbildungsveranstaltungen,
 festgesetzte
 Gebühren
@@ -506,7 +507,7 @@ Namen Zürcher Hochschule für Angewandte Wissenschaften zusammenzuführen.
 3 Der Regierungsrat ist ermächtigt, die Hochschule für Musik und
 Theater Zürich mit der Hochschule für Gestaltung und Kunst unter
 dem Namen Zürcher Hochschule der Künste zusammenzuführen.
-§ 40.9 Das Fachhochschulgesetz vom 27. September 1998 wird Aufhebung bisherigen Rechts
+§ 40.10 Das Fachhochschulgesetz vom 27. September 1998 wird Aufhebung bisherigen Rechts
 aufgehoben.
 
 1. 10. 07 - 58
@@ -534,7 +535,8 @@ ABl 2006, 268.
 6 LS 415.11.
 7 LS 611.
 8 Text siehe OS 62, 189.
-9 Noch nicht in Kraft.
+9 In Kraft seit 1. August 2007 (OS 62, 271).
+10 In Kraft seit 1. Januar 2008 (OS 62, 271).
 2
 
 12
