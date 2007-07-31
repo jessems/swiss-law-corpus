@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen (RSA 2000) zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/2206/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/2208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -514,8 +514,8 @@ Anhang 1)
 Der Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und
 bezogen werden.
 
-1) Fassung gemäss Änderung vom 28. Juni 2006, in Kraft seit 1. August 2006
+1) Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit 1. August 2007
 
-(AGS 2006 S. 46).
+(AGS 2007 S. 114).
 
 11
