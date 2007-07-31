@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/7383/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/7385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -79,7 +79,7 @@ b. der Schulrat bei Anlässen im Einzugsgebiet der Schule;
 
 GS 29.276, SGS 100
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 d.
 
@@ -106,8 +106,7 @@ Hauswarts einzuholen.
 §7
 Anmeldung für weiterführende Schulen
 Die Schulleitung meldet die Schülerinnen und Schüler, welche ins Gymnasium,
-in die Diplom- oder die Handelsmittelschule übertreten wollen, bei den dortigen
-Schulleitungen an.
+in die Diplom- oder die Wirtschaftsmittelschule übertreten wollen, bei den dortigen Schulleitungen an.2
 2
 Schülerinnen und Schüler, welche in ein Brückenangebot übertreten wollen,
 werden durch die Schulleitung beim Amt für Berufsbildung und Berufsberatung
@@ -117,8 +116,10 @@ angemeldet.
 §8
 Schul- und Büromaterialverwaltung
 Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen ins1
+2
 
 Ergänzung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
+Fassung vom 22. August 2006 (GS 35.966), in Kraft seit 1. August 2007.
 
 642.11
 
@@ -194,7 +195,7 @@ ergänzendes Angebot
 
 Fassung vom 9. November 2004 (GS 35.292), in Kraft seit 1. August 2005.
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 13
 6
@@ -371,7 +372,7 @@ Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Aufgehoben am 10. Januar 2006 (GS 35.863), mit Wirkung ab 1. August 2006.
 Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 1
 2
@@ -401,8 +402,6 @@ In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelf�
 Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
 nach oben begrenzen.
 § 201
-§ 21
-
 Förderung besonderer kognitiver oder musischer
 Leistungsfähigkeit
 1
@@ -415,29 +414,6 @@ Fachstelle, die mit der entsprechenden Abklärung beauftragt wird.
 3
 Bei bestätigter spezieller Leistungsfähigkeit richten die Erziehungsberechtigten
 ein Gesuch für eine besondere Form des Schulbesuchs an das Amt für Volksschulen, das auch über eine allfällige Kostengutsprache entscheidet.
-§ 222
-Förderung besonderer sportlicher Leistungsfähigkeit
-Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
-August 20043 über die spezielle Förderung von sportbegabten Jugendlichen vom
-Anwendung.
-
-D.
-
-Integration von fremdsprachigen Schülerinnen und Schülern
-
-§ 23
-
-Anspruch
-
-1
-2
-3
-
-Aufgehoben am 9. November 2004 (GS 35.271), rückwirkend ab 1. August 2004.
-Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
-GS 35.233, SGS 640.51
-
-77 - 1.9.2006
 
 642.11
 
@@ -464,6 +440,32 @@ Die Schulleitung kann im Einzelfall Einzelunterricht bewilligen.
 Pro Kurs stehen pro Schulwoche 2 Lektionen zur Verfügung.
 
 1
+
+§ 21
+
+§ 222
+Förderung besonderer sportlicher Leistungsfähigkeit
+Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
+August 20043 über die spezielle Förderung von sportbegabten Jugendlichen vom
+Anwendung.
+
+D.
+
+Integration von fremdsprachigen Schülerinnen und Schülern
+
+§ 23
+
+Anspruch
+
+1
+2
+3
+
+Aufgehoben am 9. November 2004 (GS 35.271), rückwirkend ab 1. August 2004.
+Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
+GS 35.233, SGS 640.51
+
+79 - 1.9.2007
 
 § 25
 Intensivkurs in Deutsch als Zweitsprache
@@ -587,7 +589,7 @@ Interne Evaluation
 
 Aufgehoben am 9. November 2004 (GS 35.290), mit Wirkung ab 1. August 2005.
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 C.
 
@@ -714,7 +716,7 @@ c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
 
 Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
 für eine einheitliche Praxis innerhalb der Schule.
-77 - 1.9.2006
+79 - 1.9.2007
 
 § 41
 Aufgaben des Lehrerinnen- und Lehrerkonvents
@@ -779,7 +781,7 @@ Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheit
 
 Organisation, Zusammensetzung, Konstituierung
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 14
 
@@ -931,7 +933,7 @@ c. er unterstützt die Lehrkräfte in ihrem Auftrag.
 
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 1
 
@@ -1025,7 +1027,7 @@ Fassungung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 Ergänzung vom 10. Januar 2006 (GS 35.863), in Kraft seit 1. August 2006.
 
-77 - 1.9.2006
+79 - 1.9.2007
 
 1
 2
