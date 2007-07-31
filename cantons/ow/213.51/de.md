@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.51"
 title: "Verordnung über die Bereinigung der dinglichen Rechte und die Einführung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66681/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12968"
 format: "pdf"
 ---
@@ -464,16 +464,15 @@ Wegrechte
 
 1
 
-Die Einwohner- bzw. Bezirksgemeinden haben dem zuständigen
-Bereinigungsamt ein Verzeichnis der öffentlichen Strassen und Wege
-(Kantonsstrassen, Gemeindestrassen, öffentliche Güterstrassen) sowie
-jener privaten Strassen und Wege, die öffentlich begangen werden,
-einzureichen.
+Die Einwohnergemeinden haben dem zuständigen Bereinigungsamt ein
+Verzeichnis der öffentlichen Strassen und Wege (Kantonsstrassen,
+Gemeindestrassen, öffentliche Güterstrassen) sowie jener privaten Strassen
+und Wege, die öffentlich begangen werden, einzureichen.26
 2
-
 Wege über Privatgrundstücke, die von jedermann benutzt werden dürfen,
 sind als Popularservitut (Gemeindedienstbarkeiten) im Sinne von Art. 781
 des Zivilgesetzbuches einzutragen.
+
 Art. 28
 
 Altrechtliche Servituten
@@ -532,11 +531,11 @@ des Zivilgesetzbuches zu verfügen, wenn die Titel mit den bereinigten
 grundbuchlichen Eintragungen nicht mehr übereinstimmen oder wenn dies
 aus Gründen der Klarheit wünschbar ist, insbesondere wenn die
 Zirkulationsfähigkeit eines Titels beeinträchtigt sein könnte.
-Art. 3426
+Art. 3427
 
 Art. 35
 
-Kraftloserklärung durch den Richter27
+Kraftloserklärung durch den Richter 28
 
 1
 
@@ -549,12 +548,12 @@ Anwendung von Art. 870 des Zivilgesetzbuches kraftlos erklärt.
 Für nach 1912 errichtete Pfandtitel, deren Gläubiger seit zehn Jahren
 unbekannt ist, veranlasst das Bereinigungsamt die Durchführung des
 Kraftloserklärungsverfahrens nach Art. 871 des Zivilgesetzbuches auf
-Kosten des Schuldners. 28
+Kosten des Schuldners. 29
 3
 
 Zur Kostenersparnis soll das Kraftloserklärungsverfahren für mehrere Titel
 gemeinsam durchgeführt werden.
-Art. 35a29
+Art. 35a30
 
 Kraftloserklärung durch das Bereinigungsamt
 
@@ -589,7 +588,7 @@ Art. 36
 
 Der Regierungsrat lässt die neu angelegten Hauptbücher und Hilfsregister
 durch einen ausgewiesenen Fachmann überprüfen.
-Art. 3730
+Art. 3731
 
 Öffentliche Auflage
 
@@ -640,12 +639,12 @@ Abschluss
 des
 Bereinigungsverfahrens sowie der öffentlichen Auflage den Zeitpunkt der
 Inkraftsetzung des eidgenössischen Grundbuches für die betroffenen
-Grundstücke fest.31
+Grundstücke fest.32
 2
 
 Es veröffentlicht seinen Beschluss im Amtsblatt und gibt
 Eidgenössischen Justiz- und Polizeidepartement hievon Kenntnis.
-Art. 4032
+Art. 4033
 
 dem
 
@@ -654,7 +653,7 @@ Bereinigungsdossiers
 
 Auf den Tag der Inkraftsetzung des eidgenössischen Grundbuches sind das
 kantonale Grundbuch, das alte Gültenprotokoll und die Bereinigungsdossiers zu schliessen und zu archivieren.
-Art. 4133
+Art. 4134
 
 Folgen der Nichteintragung
 
@@ -680,8 +679,8 @@ Grundlagen
 
 Die Anlage des Grundbuches erfolgt nach Massgabe von Art. 942 ff. des
 Zivilgesetzbuches und Art. 38 ff. des Schlusstitels des Zivilgesetzbuches,
-unter Einhaltung der Vorschriften der eidgenössischen Grundbuchverordnung34 sowie der nachfolgenden Vorschriften.
-Art. 4335
+unter Einhaltung der Vorschriften der eidgenössischen Grundbuchverordnung35 sowie der nachfolgenden Vorschriften.
+Art. 4336
 
 Verweisung
 
@@ -871,7 +870,7 @@ Das Stockwerkeigentum und die Mutationsakten für die Grenzbereinigung
 bilden eine Einheit; sie dürfen nur zusammen im Grundbuch eingetragen
 werden.
 2
-Für das weitere gilt die Instruktion für die Vermarkung und Parzellenvermessung36.
+Für das weitere gilt die Instruktion für die Vermarkung und Parzellenvermessung37.
 
 Art. 55
 
@@ -885,7 +884,7 @@ Eintragung dem Grundbuchamt vorzulegen.
 2
 
 Die in den Art. 33b und Art. 33c der Verordnung betreffend das
-Grundbuch37 vorgesehene Bestätigung wird von dem für Baubewilligungen
+Grundbuch38 vorgesehene Bestätigung wird von dem für Baubewilligungen
 zuständigen Gemeinderat ausgestellt.
 3
 
@@ -905,10 +904,10 @@ Gebühr
 1
 Nach Abschluss des Bereinigungsverfahrens einzelner Grundstücke
 werden beim Grundeigentümer vom zuständigen Bereinigungsamt folgende
-Gebühren zuhanden der Staatskasse erhoben: 38
+Gebühren zuhanden der Staatskasse erhoben: 39
 a. 1 ‰ der Pfandsumme der vor dem 1. Januar 1912 errichteten und im
 Bereinigungsverfahren gelöschten Pfandtitel, mindestens aber Fr. 40.– je
-Grundstück; 39
+Grundstück; 40
 
 Bereinigungsverordnung
 
@@ -916,15 +915,15 @@ Bereinigungsverordnung
 
 b. ½ ‰ der Grundstückschätzung (Steuerwert), mindestens aber Fr. 40.–
 und höchstens Fr. 1 000.– je Grundstück, das im Sinne dieser
-Verordnung neu bereinigt wurde; 40
+Verordnung neu bereinigt wurde; 41
 c. eine Pauschalgebühr von Fr. 40.– je Grundstück, welches ohne neue
 Bereinigung vom bisherigen kantonalen ins eidgenössische Grundbuch
-übertragen wurde. 41
+übertragen wurde. 42
 2
 
 Für Grundbuchgeschäfte, die sich im Rahmen der Bereinigung ergeben,
 aber nicht unmittelbar mit dieser zusammenhängen, sind die ordentlichen
-Grundbuchgebühren zu entrichten. 42
+Grundbuchgebühren zu entrichten. 43
 
 VI. Schlussbestimmungen
 Art. 58
@@ -958,8 +957,8 @@ Aufhebung bisherigen Rechts
 Die dieser Verordnung widersprechenden Bestimmungen werden
 aufgehoben, insbesondere:
 a. Art. 20 bis 42 der Verordnung zum kantonalen Einführungsgesetz des
-Schweizerischen Zivilgesetzbuches vom 16. Dezember 191143;
-b. der Regierungsratsbeschluss über den Abschluss des Grundbuchbereinigungsverfahrens vom 13. Oktober 197544.
+Schweizerischen Zivilgesetzbuches vom 16. Dezember 191144;
+b. der Regierungsratsbeschluss über den Abschluss des Grundbuchbereinigungsverfahrens vom 13. Oktober 197545.
 Art. 61
 
 Ausführungsbestimmungen
@@ -970,28 +969,29 @@ Art. 62
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat45,
-wann diese Verordnung in Kraft tritt. 46
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat46,
+wann diese Verordnung in Kraft tritt.47
 
 1
 
 2
 3
-4
-5
 
 LB XIX, 237; geändert durch Nachtrag vom 25. März 1993, in Kraft seit 1. Juli 1993
-(LB XXII, 220), und Nachtrag vom 11. September 1997, vom Eidgenössischen Justizund Polizeidepartement genehmigt am 3. November 1997, in Kraft seit 1. Januar 1998
-(LB XXIV, 387); und das Einführungsgesetz zur Änderung des Strafgesetzbuches und
-des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in
-Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+(LB XXII, 220), Nachtrag vom 11. September 1997, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 3. November 1997, in Kraft seit 1. Januar 1998
+(LB XXIV, 387); das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
+Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
+seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über die Bereinigung der
+amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
+1. August 2007 (ABl 2007, 420)
 SR 210
 SR 210 und AS 1964, 993
-GDB 210.1
-GDB 101
 
 Bereinigungsverordnung
 
+4
+5
 6
 7
 8
@@ -1033,7 +1033,10 @@ Bereinigungsverordnung
 44
 45
 46
+47
 
+GDB 210.1
+GDB 101
 Aufgehoben durch Nachtrag vom 11. September 1997
 Eingefügt durch Nachtrag vom 11. September 1997
 Eingefügt durch Nachtrag vom 11. September 1997
@@ -1054,6 +1057,7 @@ Geändert durch Nachtrag vom 11. September 1997
 Aufgehoben durch Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 7.)
 Aufgehoben durch Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
