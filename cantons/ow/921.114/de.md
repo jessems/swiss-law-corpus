@@ -3,20 +3,19 @@ jurisdiction: "OW"
 number: "921.114"
 title: "Ausführungsbestimmungen über Starthilfebeiträge zur Absatzförderung in der Landwirtschaft"
 lang: "de"
-version: "2001-09-24"
-source: "https://www.lexfind.ch/tolv/65371/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12654"
 format: "pdf"
 ---
 
 921.114
-
 Ausführungsbestimmungen
 über Starthilfebeiträge zur Absatzförderung in der
 Landwirtschaft
 vom 24. September 20011
-Der Regierungsrat des Kantons Obwalden,
 
+Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 Absatz 1 Buchstabe h des kantonalen Landwirtschaftsgesetzes vom 26. Januar 20012,
 beschliesst:
 Art. 1
@@ -39,10 +38,10 @@ Absatzförderung für Landwirtschaftsprodukte3:
 a. verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
 b. lebende Zucht- und Nutztiere.
 2
-
 Ausgenommen sind Erzeugnisse des produzierenden Gartenbaus und der
 Tierzucht, der Berufsfischerei, der Fischzucht sowie Betäubungs- und
 Suchtmittel (wie Tabak und Spirituosen).
+
 Art. 3
 
 Bedingungen und Auflagen
@@ -51,12 +50,10 @@ Bedingungen und Auflagen
 
 Die Mehrheit der Gesuchstellerinnen oder Gesuchsteller muss Wohnsitz im
 Kanton haben.
-
 2
 
 Die Gesuchstellerinnen oder Gesuchsteller haben sich mit wenigstens
 einem Viertel an den Projektkosten zu beteiligen.
-
 3
 
 Bedingungen für die Beitragsgewährung sind, dass:
@@ -76,7 +73,6 @@ Starthilfebeitrag
 
 Beiträge werden im Rahmen des jährlichen Voranschlags als Starthilfe
 ausgerichtet.
-
 2
 
 Die Starthilfe wird in der Regel jährlich auf höchstens zwei Gesuchsteller
@@ -84,7 +80,10 @@ oder Gesuchstellerinnen aufgeteilt und wird für das gleiche Projekt nur
 einmal gewährt. Der Kantonsbeitrag darf höchstens einen Drittel der
 Projektkosten decken.
 
-AB über Starthilfebeiträge zur Absatzförderung in der Landwirtschaft 921.114
+Ausführungsbestimmungen über Starthilfebeiträge zur
+Absatzförderung in der Landwirtschaft
+
+921.114
 
 3
 
@@ -105,11 +104,10 @@ Anforderungen an die Gesuchsunterlagen
 
 Die Gesuchsunterlagen müssen zumindest eine Projektbeschreibung
 sowie ein Budget und einen Finanzierungsplan enthalten.
-
 2
 
-Das Landwirtschaftsamt erlässt Weisungen über die Form und den
-weiteren Inhalt der Gesuche.
+Das Amt für Landwirtschaft und Umwelt4 erlässt Weisungen über die Form
+und den weiteren Inhalt der Gesuche.
 Art. 7
 
 Beurteilung der Gesuchsunterlagen
@@ -122,17 +120,17 @@ Art. 8
 
 Rückerstattung
 
-Werden die Bedingungen und Auflagen nach Art. 4 dieser Ausführungsbestimmungen nach der Ausrichtung der Starthilfe nicht eingehalten, so ist
-diese zurückzuerstatten.
+Werden die Bedingungen und Auflagen nach Art. 3 dieser
+Ausführungsbestimmungen nach der Ausrichtung der Starthilfe nicht
+eingehalten, so ist diese zurückzuerstatten.5
 Art. 9
 
 Anmeldeverfahren
 
 1
 
-Die Gesuche sind jeweils bis 30. September beim Landwirtschaftsamt
-einzureichen.
-
+Die Gesuche sind jeweils bis 30. September beim Amt für Landwirtschaft
+und Umwelt einzureichen.
 2
 
 Der Starthilfebeitrag wird bis zum 31. Dezember des Gesuchsjahres
@@ -150,9 +148,20 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten sofort in Kraft.
 
 1
+
 2
 3
+4
 
-ABl 2001, 1206
+5
+
+ABl 2001, 1206; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
 GDB 921.1
 SR 916.010
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 26.);
+diese Änderung ist in Art. 6 und 9 berücksichtigt
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 26.)
