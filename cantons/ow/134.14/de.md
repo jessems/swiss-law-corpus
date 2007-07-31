@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.14"
 title: "Verordnung über das Verwaltungsgerichtsverfahren"
 lang: "de"
-version: "1997-02-15"
-source: "https://www.lexfind.ch/tolv/66262/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12863"
 format: "pdf"
 ---
@@ -30,9 +30,9 @@ A. Klageerhebung
 Die verwaltungsgerichtliche Klage ist zulässig in den im Gesetz über die
 Gerichtsorganisation genannten Fällen.5
 2
+
 Richtet sich der Anspruch gegen ein Gemeinwesen, kann die Klage erst
 erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde den Anspruch abgelehnt hat.
-
 Art. 2
 
 B. Klageschrift
@@ -86,7 +86,7 @@ In der Regel findet eine Parteiverhandlung statt.
 Der Präsident kann von der Vorladung der Parteien absehen, wenn die
 Parteien damit einverstanden sind und ein umfassender Rechtsschriftenwechsel stattgefunden hat.
 
-V über das Verwaltungsgerichtsverfahren
+Verordnung über das Verwaltungsgerichtsverfahren
 
 Art. 6
 
@@ -131,7 +131,13 @@ Art. 8a10
 Beschwerdefrist
 
 Die Verwaltungsgerichtsbeschwerde ist innert 30 Tagen seit Zustellung des
-Entscheides schriftlich und begründet beim Verwaltungsgericht einzureichen.
+Entscheides
+schriftlich
+und
+begründet
+beim
+Verwaltungsgericht
+einzureichen.
 Art. 9
 
 B. Inhalt der Beschwerde
@@ -158,7 +164,7 @@ Obligatorische Vertretung
 Bei Kollektivbeschwerden und gleichlautenden Einzelbeschwerden ist ein
 Vertreter anzugeben. Erfolgt dies nicht innert angemessener Frist, so
 
-V über das Verwaltungsgerichtsverfahren
+Verordnung über das Verwaltungsgerichtsverfahren
 
 134.14
 
@@ -172,12 +178,13 @@ C. Vernehmlassung, Aktenauflage
 Die Beschwerdeschrift wird der beschwerdebeklagten Behörde sowie den
 weiteren Beteiligten zur Vernehmlassung zugestellt.
 2
+
 Replik und Duplik sind nur zulässig, soweit sie vom Präsidenten
 angeordnet oder den Parteien auf Gesuch hin bewilligt werden.
 3
 
-Die beschwerdebeklagte Behörde hat mit der Vernehmlassung sämtliche
-in der Sache ergangenen Akten dem Gericht aufzulegen.
+Die beschwerdebeklagte Behörde hat mit der Vernehmlassung sämtliche in
+der Sache ergangenen Akten dem Gericht aufzulegen.
 4
 
 Bei Bedarf kann der Präsident weitere Akten einverlangen oder direkt von
@@ -213,8 +220,9 @@ Art. 1313
 F. Feststellung des Sachverhalts
 
 1
-Das Verwaltungsgericht ist an die Feststellung des Sachverhaltes durch
-die Vorinstanz gebunden, es sei denn, eine Feststellung erweise sich als
+
+Das Verwaltungsgericht ist an die Feststellung des Sachverhaltes durch die
+Vorinstanz gebunden, es sei denn, eine Feststellung erweise sich als
 unrichtig oder unvollständig, oder sie sei unter Verletzung wesentlicher
 Verfahrensbestimmungen zustandegekommen.
 2
@@ -243,7 +251,7 @@ Vorinstanz zurück; hat diese als Beschwerdeinstanz entschieden, kann es
 die Sache an die Behörde zurückweisen, die in erster Instanz entschieden
 hat.
 
-V über das Verwaltungsgerichtsverfahren
+Verordnung über das Verwaltungsgerichtsverfahren
 
 134.14
 
@@ -253,8 +261,7 @@ Die Entscheide betreffend sozialversicherungsrechtliche Streitigkeiten
 werden, mit Begründung und Rechtsmittelbelehrung versehen, den Parteien
 und dem Bundesamt für Sozialversicherung, in Streitigkeiten gemäss
 Arbeitslosenversicherungsgesetz der kantonalen Amtsstelle sowie dem
-Bundesamt für Industrie, Gewerbe und Arbeit innert 30 Tagen schriftlich
-eröffnet.15
+Staatssekretariat für Wirtschaft (seco) innert 30 Tagen schriftlich eröffnet.15
 Art. 1516
 
 H. Verweisung auf Zivilprozessordnung
@@ -275,19 +282,26 @@ Art. 1617
 A. In Klagesachen
 
 1
+
 Für die verwaltungsgerichtlichen Klagen gelten die Bestimmungen der
 Zivilprozessordnung über die Prozesskosten sinngemäss.
 2
-Art. 17 Abs. 3 und 4 dieser Verordnung gelten im Versicherungsklageverfahren sinngemäss.
 
+Art. 17 Abs. 3 und Art. 20 Abs. 2 dieser
+Versicherungsklageverfahren sinngemäss.18
 Art. 17
+
+Verordnung
+
+gelten
+
+im
 
 B. In Beschwerdesachen
 1. Gerichtskostentragung
 a. im allgemeinen
 
 1
-
 Im Beschwerdeverfahren vor Verwaltungsgericht sind in der Regel dem
 Unterliegenden Kosten, bestehend aus einer Gebühr und den Barauslagen,
 aufzuerlegen. Bei teilweiser Gutheissung der Beschwerde sind die Kosten
@@ -298,16 +312,13 @@ Vom beschwerdebeklagten Gemeinwesen werden keine Kosten erhoben.
 
 3
 
-In sozialversicherungsrechtlichen Streitigkeiten ist das Verfahren
-kostenlos. Bei leichtsinniger oder mutwilliger Prozessführung kann das
-Gericht einer Partei eine Spruchgebühr und die Verfahrenskosten
-auferlegen.18
+In sozialversicherungsrechtlichen Streitigkeiten ist das Verfahren kostenlos.
+Bei leichtsinniger oder mutwilliger Prozessführung kann das Gericht einer
+Partei eine Spruchgebühr und die Verfahrenskosten auferlegen.19
 4
 
-Der obsiegende Beschwerdeführer hat gegenüber der Versicherung
-Anspruch auf Ersatz der Parteikosten. Diese werden vom Gericht ohne
-Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt und
-der Schwierigkeit des Prozesses festgesetzt.19
+...20
+
 Art. 18
 
 b. in besonderen Fällen
@@ -331,12 +342,8 @@ Für kostspielige Expertisen kann ein Vorschuss verlangt werden.
 
 Wird der Vorschuss nicht geleistet, sind Expertisen nur durchzuführen,
 soweit es das öffentliche Interesse erfordert.
-
-V über das Verwaltungsgerichtsverfahren
-
 Art. 20
-
-134.14
+1
 
 3. Parteientschädigung
 
@@ -345,6 +352,17 @@ Beschwerdeführer eine angemessene Entschädigung für die Kosten der
 Vertretung, Verbeiständung oder Beratung durch Anwälte und weitere
 Sachverständige zugesprochen werden, namentlich wenn die angefochtene
 Verfügung offensichtlich unbegründet war.
+
+Verordnung über das Verwaltungsgerichtsverfahren
+
+134.14
+
+2
+
+Der obsiegende Beschwerdeführer hat gegenüber der Versicherung
+Anspruch auf Ersatz der Parteikosten. Diese werden vom Gericht ohne
+Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt und
+der Schwierigkeit des Prozesses festgesetzt.21
 Art. 21
 
 4. Hinweis auf Gebührenverordnung
@@ -362,7 +380,7 @@ Die Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat setzt das Inkrafttreten fest.20
+Der Regierungsrat setzt das Inkrafttreten fest.22
 
 Art. 23
 
@@ -375,13 +393,16 @@ Gerichtsorganisationsgesetz bezeichneten Fällen auch dann erhoben
 werden, wenn der ihr zugrunde liegende Sachverhalt vor Inkrafttreten dieser
 Verordnung eingetreten ist.
 2
+
 Die Bestimmungen dieser Verordnung finden Anwendung auf alle
-Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind.21
+Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind.23
 3
+
 Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
-Wirkung.22
+Wirkung.24
 
 1
+
 2
 3
 4
@@ -403,11 +424,15 @@ Wirkung.22
 20
 21
 22
+23
+24
 
 LB XIII, 268; geändert durch Nachtrag vom 22. November 1996, in Kraft seit
-15. Februar 1997 (LB XXIV, 146)
-LB XIII, 1
-LB XIII, 61
+15. Februar 1997 (LB XXIV, 146), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
+GDB 101
+LB XIII, 61 (heute GOG vom 22. September 1996, GDB 134.1)
 Geändert durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
@@ -419,11 +444,13 @@ Eingefügt durch Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
 Fassung gemäss Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
 Eingefügt durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
 Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
 Geändert durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
