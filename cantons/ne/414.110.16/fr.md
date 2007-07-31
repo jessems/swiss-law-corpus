@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement des études, admission, promotion, examens, option santé, option socio-pédagogique de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/53966/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/53968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ des études, admission, promotion, examens,
 option santé, option socio-pédagogique
 de l'Ecole du secteur tertiaire du Centre interrégional
 de formation des Montagnes neuchâteloises
+
+Etat en
+août 2007
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -64,6 +67,7 @@ conditions énoncées aux articles 3 et 4 du présent règlement mais pour
 lesquel-le-s une équivalence de niveau scolaire peut être reconnue. Les élèves
 peuvent être astreint-e-s à un examen d'admission qui porte sur le français,
 l'allemand et les mathématiques.
+
 FO 2006 No 6
 
 1
@@ -103,11 +107,11 @@ la norme reconnue pour un degré scolaire déterminé ne peuvent être admis-es.
 III. Durée des études et fréquentation des cours
 Durée
 
-Art. 8
+Art. 81)
 
 1
 
-La durée des études est de trois ans.
+La durée des études est de trois ans à plein temps.
 
 2
 
@@ -140,16 +144,20 @@ classe au plus tard dans les trois jours qui suivent le retour à l'école.
 
 En cas d'absences répétées ou de longue durée, un certificat médical est
 exigé.
-Demandes de
-congé
+
+1)
 
 2
+
+Teneur selon A du 23 mai 2007 (FO 2008 N° 28)
+
+414.110.16
+Demandes de
+congé
 
 Art. 10 1Une demande de congé, signée des parents ou des représentants
 légaux ou représentantes légales, est adressée à la direction pour toute
 absence dont la maladie n'est pas le motif. Si la demande n'a pu être
-
-414.110.16
 présentée à temps, l'élève avisera la direction. Dans tous les cas une
 justification est exigée.
 2
@@ -216,17 +224,19 @@ suffisant, bien, très bien).
 Les branches facultatives ne font l'objet de l'attribution d'une note que dans
 les disciplines pour lesquelles une appréciation chiffrée est possible (italien,
 espagnol, par exemple). Cette note entre dans la moyenne générale.
+
+3
+
+414.110.16
 Notes
 semestrielles
 
 Art. 15 Dans chaque discipline, la note semestrielle est la moyenne établie
 sur l'ensemble des résultats obtenus par l'élève au cours du semestre. Elle est
-3
-
-414.110.16
 exprimée en entiers et en demis. Elle est indicative. Elle prend une valeur
 décisionnelle pour les élèves admis-e-s ou promu-e-s conditionnellement et
 pour ceux-celles qui répètent l'année scolaire.
+
 Notes annuelles
 
 Art. 16 1Dans chaque discipline, la note annuelle est la moyenne établie sur
@@ -259,11 +269,12 @@ VI. Conditions de promotion
 Conditions de
 promotion
 
-Art. 18 1Pour être promu-e de première en deuxième année ou de deuxième
+Art. 182) 1Pour être promu-e de première en deuxième année ou de deuxième
 en troisième année, un-e élève doit satisfaire aux conditions cumulatives
 suivantes:
 – une moyenne générale de 4.0 au moins;
-– pas plus de deux moyennes ou appréciations insuffisantes;
+– pas plus de deux moyennes de discipline ou appréciations insuffisantes
+avant les combinaisons prévues à l'article 16;
 – la somme de tous les écarts vers le bas par rapport à la note 4.0 égale ou
 inférieure à 2 points.
 2
@@ -287,15 +298,20 @@ indépendantes de sa volonté.
 L'élève, au bénéfice d'une promotion conditionnelle, doit remplir les conditions
 de promotion à la fin du premier semestre. Si tel n'est pas le cas, il-elle
 retourne dans une classe du degré inférieur ou quitte la formation.
-Pouvoir de
-décision
+
+2)
 
 4
+
+Teneur selon A du 23 mai 2007 (FO 2008 N° 28)
+
+414.110.16
+Pouvoir de
+décision
 
 Art. 20 Sur préavis du Conseil de classe, la direction décide de la promotion
 ou de la non-promotion en se référant au présent règlement.
 
-414.110.16
 Répétition d'une
 classe
 
@@ -364,8 +380,6 @@ option santé
 –
 –
 –
-–
-–
 
 langue 2;
 langue 3;
@@ -378,12 +392,11 @@ histoire-géographie-civisme / économie-droit-société;
 psychologie / philosophie-éthique;
 dessin / créativité / histoire de l'art / éducation musicale;
 expression corporelle;
-éducation physique et sportive;
-travail personnel.
-
 5
 
 414.110.16
+– éducation physique et sportive;
+– travail personnel.
 Disciplines figurant Art. 26 Pour le certificat de culture générale option socio-pédagogique sont
 sur le certificat de pris en compte les résultats suivants:
 culture générale
@@ -422,31 +435,47 @@ expression corporelle;
 éducation physique et sportive;
 travail personnel.
 
-Art. 27 Les matières suivantes font l'objet d'un examen de certificat de culture
-générale, option santé:
-– français: écrit et oral;
-– langue 2: écrit et oral;
-– langue 3: écrit et oral;
-– mathématiques: écrit;
-– biologie: écrit;
-– chimie ou physique (selon le choix du-de la candidat-e): écrit;
+Art. 273) 1Les matières suivantes font l'objet d'un examen de certificat de
+culture générale, option santé:
+– français;
+– langue 2;
+– langue 3;
+– mathématiques;
+– biologie;
+– chimie ou physique (selon le choix du-de la candidat-e);
 – psychologie ou histoire, géographie, civisme (selon le choix du-de la
-candidat-e): oral.
+candidat-e).
+2
+
+L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
 
 Branches
-Art. 28 Les matières suivantes font l'objet d'un examen de culture générale
+Art. 284) 1Les matières suivantes font l'objet d'un examen de certificat de
 d'examens option
-option socio-pédagogique:
+culture générale option socio-pédagogique:
 socio-pédagogique
 
-– français: écrit et oral;
-– langue 2: écrit et oral;
-– langue 3: écrit et oral;
-– mathématiques: écrit;
-– psychologie: oral;
+– français;
+– langue 2;
+– langue 3;
+– mathématiques;
+– psychologie;
 – philosophie ou histoire, géographie, civisme (selon le choix du-de la
-candidat-e): oral;
-– créativité: épreuve pratique.
+candidat-e);
+– créativité.
+2
+
+L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
+
+3)
+4)
+
+6
+
+Teneur selon A du 23 mai 2007 (FO 2008 N° 28)
+Teneur selon A du 23 mai 2007 (FO 2008 N° 28)
+
+414.110.16
 Admission
 
 Art. 29 1Seul-e-s les élèves régulier-ère-s de troisième année sont admis et
@@ -459,10 +488,6 @@ Tout retrait avant ou pendant la session d'examens est considéré comme un
 
 Si un-e candidat-e est empêché-e par la maladie de se présenter aux
 examens de la session ordinaire, la direction peut l'autoriser à les passer lors
-
-6
-
-414.110.16
 d'une session spéciale. Un certificat médical est exigé. D'autres cas de force
 majeure peuvent être pris en considération.
 Jury
@@ -527,6 +552,10 @@ n'excède pas un quart de point.
 
 S'il y a le choix, les arrondis sont déterminés de manière à s'approcher au
 mieux des critères de réussite définis à l'article 37.
+
+7
+
+414.110.16
 Moyenne générale Art. 36
 
 1
@@ -540,10 +569,6 @@ la note sanctionnant le résultat du travail personnel.
 L'éducation physique et sportive et l'expression corporelle, qui font l'objet
 d'une appréciation, ne sont pas prises en compte dans le calcul de la moyenne
 générale.
-
-7
-
-414.110.16
 3
 
 La moyenne est arrondie au dixième supérieur à partir de cinq centièmes.
@@ -616,7 +641,7 @@ Recours
 Art. 44 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19791).
+(LPJA), du 27 juin 19795).
 
 Entrée en vigueur
 
@@ -630,7 +655,7 @@ Recueil de la législation neuchâteloise.
 Les élèves de deuxième et de troisième années restent soumis-e-s à l'ancien
 règlement.
 
-1)
+5)
 
 RSN 152.130
 
