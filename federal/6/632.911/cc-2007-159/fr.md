@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070401-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er avril 2007)
+du 16 mars 2007 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -232,7 +232,7 @@ La présente ordonnance entre en vigueur le 1er avril 2007.
 
 Ordonnance sur les préférences tarifaires
 
-Annexe 1
+Annexe 19
 (art. 2, 6, al. 1 et 2)
 
 Liste des pays et des territoires en développement bénéficiaires
@@ -280,7 +280,6 @@ BT
 BV
 BW
 BY
-BZ
 
 Afghanistan
 Antigua-et-Barbuda
@@ -302,16 +301,16 @@ Bahreïn
 Burundi
 Bénin
 Bolivie
-Brésil9
+Brésil10
 Bhoutan
 Ile Bouvet
 Botswana
 Bélarus
-Belize
 
 X
 
 9
+10
 
 D
 
@@ -326,6 +325,7 @@ X
 
 X
 
+Mise à jour selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3529).
 Les droits de douane préférentiels des numéros 0901.1200/2200 (café) du tarif des
 douanes suisses ne sont pas applicables aux marchandises originaires de ce pays.
 Les droits de douane préférentiels de la position 1701 du tarif des douanes suisses
@@ -343,10 +343,7 @@ A
 
 B
 
-C
-
-D
-
+BZ
 CD
 CF
 CG
@@ -363,7 +360,6 @@ DM
 DO
 DZ
 EC
-EG
 EH
 ER
 ET
@@ -385,13 +381,14 @@ GW
 GY
 HN
 
+Belize
 République démocratique du Congo
 République centrafricaine
 République du Congo
 Côte d’Ivoire
 Iles Cook
 Cameroun
-Chine (République populaire)10
+Chine (République populaire)11
 Colombie
 Costa Rica
 Cuba
@@ -401,7 +398,6 @@ Dominique
 République dominicaine
 Algérie
 Equateur
-Egypte
 Sahara occidental
 Erythrée
 Ethiopie
@@ -423,17 +419,21 @@ Guinée-Bissau
 Guyana
 Honduras
 
-X
-X
-
-X
-X
-X
-X
-
-10
+11
 
 6
+
+C
+
+D
+
+X
+X
+
+X
+X
+X
+X
 
 X
 X
@@ -536,7 +536,7 @@ Cambodge
 Kiribati
 Comores
 Saint-Kitts-et-Nevis
-Corée du Nord10
+Corée du Nord11
 Kazakhstan
 Laos
 Sainte-Lucie
@@ -551,7 +551,7 @@ Iles Marshall
 Mali
 Myanmar
 Mongolie
-Macao10
+Macao11
 Iles Mariannes du Nord
 Mauritanie
 Montserrat
@@ -787,7 +787,7 @@ Annexe 2
 
 Liste des préférences pour les marchandises en provenance
 de pays en développement
-N° du tarif11
+N° du tarif12
 
 0101. 1011
 9091
@@ -812,7 +812,7 @@ exempt
 exempt
 exempt
 
-11
+12
 
 10
 
@@ -949,10 +949,10 @@ exempt
 0403. 1010/1020
 9031, 9041
 
-12
 13
 14
 15
+16
 
 taux normal moins
 
@@ -979,27 +979,27 @@ exempt
 
 30.00
 15.00
-12
-
-75.00
-75.00
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 13
+
+75.00
+75.00
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 14
-14
+15
+15
 
 25.00
 5.00
-exempt + em15
+exempt + em16
 exempt + em
 
 0208.9090: cuisses de grenouilles = taux normal moins fr. 15.00; autres = exempt
@@ -1063,8 +1063,8 @@ applicable
 1080
 9010/9011
 
-16
 17
+18
 
 12
 
@@ -1081,9 +1081,9 @@ exempt + em
 3.00
 16.00
 8.00
-16
+17
 
-15
+16
 
 exempt
 exempt
@@ -1091,7 +1091,7 @@ exempt
 exempt
 exempt
 exempt
-17
+18
 
 17.00
 20.00
@@ -1305,8 +1305,8 @@ applicable
 2010/2011
 4012/4013
 
-18
 19
+20
 
 14
 
@@ -1327,13 +1327,13 @@ taux normal moins
 5.00
 
 exempt + em
-18
-
-18
-
 19
 
 19
+
+20
+
+20
 
 10.00
 
@@ -1425,11 +1425,11 @@ applicable
 2010
 3010
 
-20
 21
 22
 23
 24
+25
 
 taux normal moins
 
@@ -1450,12 +1450,12 @@ exempt
 8.00
 22.50
 
-20
+21
 
 50 %
-21
 22
 23
+24
 
 46.75
 15.40
@@ -1483,7 +1483,7 @@ exempt
 
 1.00
 
-24
+25
 
 0812.9080: fraises = taux normal moins fr. 2.00; autres = taux normal moins fr. 5.00
 ex 0813.4081: fruits tropicaux = taux normal moins fr. 2.00
@@ -1544,7 +1544,7 @@ applicable
 1501. 0018/0019
 0028/0029
 
-25
+26
 
 16
 
@@ -1592,8 +1592,8 @@ exempt
 0.50
 
 exempt
-25
-25
+26
+26
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1659,55 +1659,55 @@ applicable
 1082, 1087
 1092, 1097
 9062, 9067
-26
+27
 
 taux normal moins
 
-25
-25
-25
-25
+26
+26
+26
+26
 
 exempt
 
 1.00
 10.00
 
+27
 26
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
 
 exempt + em
 exempt + em
@@ -1749,7 +1749,7 @@ applicable
 1690, 1999
 2090
 1701. 1100/1200
-9999
+999928
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1772,12 +1772,13 @@ applicable
 9020
 9098
 
-27
 28
+29
+30
 
 18
 
-25
+26
 
 exempt
 exempt
@@ -1805,7 +1806,7 @@ exempt
 exempt
 22.00
 
-27
+29
 
 exempt
 exempt
@@ -1826,8 +1827,9 @@ exempt + em
 exempt + em
 exempt
 exempt + em
-28
+30
 
+N’est pas applicable depuis le 1er sept. jusqu’au 31 déc. 2007 (RS 632.912, art. 1, al. 1).
 ex 1701.9999: sucre cristallisé, non travaillé = taux normal moins fr. 22.00
 ex 2001.9098: câpres, en récipients n’excédant pas 5 kg = exempt
 
@@ -1879,36 +1881,36 @@ applicable
 9099
 2101. 1100
 1211
-29
-
-30
 31
+
 32
 33
 34
 35
+36
+37
 
 taux normal moins
-29
-
-exempt + em
-exempt + em
-exempt + em
-exempt + em
-exempt + em
-
-30 %
-30 %
-
-exempt
-
-30
-
 31
+
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+exempt + em
+
+30 %
+30 %
+
+exempt
+
+32
+
+33
 exempt
 exempt
 
-30
+32
 
 exempt
 exempt
@@ -1918,12 +1920,12 @@ exempt
 7.50
 12.50
 
-32
+34
 
 exempt
 exempt + em
-33
-33
+35
+35
 
 14.00
 14.00
@@ -1932,22 +1934,22 @@ exempt
 50.00
 exempt
 
-34
+36
 
 exempt
 
-34
+36
 
 exempt
 
-35
+37
 
 exempt
 
-35
+37
 
-35
-35
+37
+37
 
 127.50
 exempt + em
@@ -2022,9 +2024,9 @@ applicable
 2309. 1021/1029
 2402. 2010/2020
 
-36
-37
 38
+39
+40
 
 20
 
@@ -2053,8 +2055,8 @@ exempt
 10.00
 5.00
 
-36
-37
+38
+39
 
 exempt
 exempt + em
@@ -2080,7 +2082,7 @@ exempt
 40.00
 50 %
 
-38
+40
 
 ex 2106.9021/9023: autres que ceux à base de fruits à pépins = exempt + em
 ex 2106.9024: autres que ceux à base de fruits à pépins = exempt
@@ -2139,7 +2141,7 @@ applicable
 3811. 9090/
 3813.0000
 
-39
+41
 
 taux normal moins
 
@@ -2172,9 +2174,9 @@ exempt
 6.00
 
 exempt
-39
+41
 
-39
+41
 
 exempt
 4.50
@@ -2238,8 +2240,8 @@ applicable
 5702. 3100/
 5704.9000
 5705. 0000
-40
-41
+42
+43
 
 22
 
@@ -2274,12 +2276,12 @@ exempt
 
 50 %
 50 %
-40
+42
 
 50 %
 exempt
 50 %
-41
+43
 
 5608.9000: de jute = taux normal moins 75 %; autres = taux normal moins 50 %
 5705.0000: de fibres de coco = taux normal moins 75 %; autres = taux normal moins
@@ -2305,7 +2307,7 @@ applicable
 6602. 0000/
 9706.0000
 
-42
+44
 
 taux normal moins
 
@@ -2313,9 +2315,9 @@ taux normal moins
 exempt
 50 %
 exempt
-42
+44
 
-42
+44
 
 exempt
 
