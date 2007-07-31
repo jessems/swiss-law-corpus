@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/114603/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/114622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -501,7 +501,7 @@ Den zuständigen Organisationen der Arbeitswelt ist an den Berufsfachschulen in 
 Gelegenheit zur Information über die eigene Tätigkeit zu geben.
 Art. 38
 Schulreglement
-1 Das Schulreglement regelt insbesondere
+1 Die Schulleitung erlässt ein Schulreglement. Dieses regelt insbesondere [Fassung vom 28. 3. 2007]
 
 a
 
@@ -535,7 +535,11 @@ die Mitsprache der Lehrkräfte und der Lernenden sowie
 
 h
 
-das Qualitätsmanagement und die Qualitätsentwicklung.
+das Qualitätsmanagement und die Qualitätsentwicklung,
+
+i
+
+den Erlass weiterer Reglemente. [Eingefügt am 28. 3. 2007]
 
 2 Es wird von der Erziehungsdirektion genehmigt.
 
@@ -550,16 +554,28 @@ Institutionen der Berufsbildung vor und ist für die periodische Zielüberprüfu
 3 Als Aufsichtsbehörde hat sie jederzeit Zutritt zu den Berufsfachschulen und Institutionen und ist
 
 berechtigt, in die von den Berufsfachschulen und Institutionen geführten Akten Einsicht zu nehmen.
-Art. 40
+Art. 40 [Fassung vom 28. 3. 2007]
 Schulrat
-1. Zusammensetzung und Organisation
-1 Die Erziehungsdirektion ernennt den Schulrat. Er setzt sich aus fünf bis neun Mitgliedern zusammen, die
+1. Ernennung, Zusammensetzung und Organisation
+1 Die Erziehungsdirektion kann einen Schulrat einsetzen. Die Schulleitung und der Schulrat haben ein
 
-in der Regel mehrheitlich die Organisationen der Arbeitswelt sowie die Standortgemeinden vertreten. Die
-Geschlechter sollen ausgewogen vertreten sein. Die Organisationen der Arbeitswelt und die
-Standortgemeinden haben ein Vorschlagsrecht.
-2 Der Schulrat konstituiert sich selbst. Er bestimmt das Präsidium und das Vizepräsidium.
-3 Die Schulleitung und eine angemessene Vertretung der Lehrkräfte nehmen mit beratender Stimme an
+Antragsrecht. Bei der Beurteilung über die Einsetzung eines Schulrats werden folgende Kriterien
+berücksichtigt:
+a
+
+Nutzen des Schulrats für die gewünschte Verankerung in der Arbeitswelt und
+
+b
+
+Nutzen des Schulrats für die gewünschte Verankerung in der Region.
+
+2 Der Schulrat setzt sich aus fünf bis neun Mitgliedern zusammen, die von der Erziehungsdirektion
+
+ernannt werden. Die Mitglieder vertreten in der Regel mehrheitlich die Organisationen der Arbeitswelt
+sowie die Region. Die Geschlechter sollen ausgewogen vertreten sein. Die Organisationen der Arbeitswelt
+und die Standortgemeinden haben ein Vorschlagsrecht.
+3 Er konstituiert sich selbst. Er bestimmt das Präsidium und das Vizepräsidium.
+4 Die Schulleitung und eine angemessene Vertretung der Lehrkräfte nehmen mit beratender Stimme an
 
 den Sitzungen teil.
 Art. 41
@@ -572,8 +588,8 @@ berät die Schulleitung in der strategischen Ausrichtung der Schule und hat ein 
 
 b
 
-beantragt dem Mittelschul- und Berufsbildungsamt die Anstellung der Schulleitung nach der
-kantonalen Anstellungsgesetzgebung,
+beantragt bei kantonalen Schulen dem Mittelschul- und Berufsbildungsamt die Anstellung der
+Schulleitung, [Fassung vom 28. 3. 2007]
 
 c
 
@@ -596,6 +612,7 @@ Schulleitung dafür verantwortlich ist.
 2 Das Schulreglement kann dem Schulrat weitere Aufgaben übertragen.
 
 Art. 42
+
 3. Fachkommissionen
 1 An grossen Berufsfachschulen mit komplexen Strukturen kann das Schulreglement Fachkommissionen
 
@@ -605,9 +622,9 @@ vorsehen.
 
 Art. 43
 Schulrat landwirtschaftlicher und bäuerlich-hauswirtschaftlicher Schulen
-1 Das Amt für Landwirtschaft und Natur (LANAT) ernennt für jede landwirtschaftliche und bäuerlich-
+1 Das Amt für Landwirtschaft und Natur (LANAT) ernennt für die landwirtschaftliche und bäuerlich-
 
-hauswirtschaftliche Schule einen Schulrat.
+hauswirtschaftliche Schule einen Schulrat. [Fassung vom 28. 3. 2007]
 2 Der Schulrat setzt sich zusammen aus Vertreterinnen und Vertretern der landwirtschaftlichen und
 
 bäuerlich-hauswirtschaftlichen sowie verwandten Berufsorganisationen, aktiven Landwirtinnen und
@@ -620,10 +637,11 @@ Lehrkräfte nehmen mit beratender Stimme teil.
 
 Trägerschaft berät die Volkswirtschaftsdirektion und das LANAT in grundsätzlichen Fragen der
 landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildung und Beratung.
-Art. 44
+Art. 44 [Fassung vom 28. 3. 2007]
 Schulrat nicht kantonaler Schulen
-Die Trägerschaft nicht kantonaler Berufsfachschulen ernennt die Mitglieder ihres Schulrats. Sie regelt die
-weitere Organisation und die Aufgaben nach Artikel 41 im Schulreglement.
+Die Trägerschaft nicht kantonaler Berufsfachschulen beschliesst unter Beachtung der Kriterien von Artikel
+40 Absätzen 1 und 2 über die Einsetzung eines Schulrats und ernennt die Mitglieder. Sie regelt die weitere
+Organisation und die Aufgaben nach Artikel 41 im Schulreglement.
 Art. 45
 Schulleitung
 1 Die Schulleitung ist das Führungsorgan der Berufsfachschule. Ihr obliegt die pädagogische, personelle
@@ -635,13 +653,14 @@ zugeordnet sind.
 
 Art. 46
 Schuladministration
-Die Spezialaufgaben der Schuladministration gemäss Artikel 29a der Verordnung vom 21. Dezember
-1994 über die Anstellung der Lehrkräfte (LAV) [BSG 430.251.0]definiert die Schulleitung aufgrund der
-Bedürfnisse der Schule. Sie umschreibt die zu verrichtenden Spezialaufgaben in Stellenbeschreibungen.
+Die Spezialaufgaben der Schuladministration gemäss Artikel 90 der Verordnung vom 28. März 2007 über
+die Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) [Fassung vom 28. 3. 2007] definiert die Schulleitung
+aufgrund der Bedürfnisse der Schule. Sie umschreibt die zu verrichtenden Spezialaufgaben in
+Stellenbeschreibungen.
 Art. 47
 Pools
-Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikel 30 bis 32
-LAV wird im Anhang 1 geregelt.
+Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikel 91 bis 93
+LAV [Fassung vom 28. 3. 2007] wird im Anhang 1 geregelt.
 Art. 48
 Konferenz der Berufsfachschulen des Kantons Bern (KBB)
 1 Die Schulleitungen von Berufsfachschulen und höheren Fachschulen mit Leistungsvereinbarung oder
@@ -658,7 +677,6 @@ Lehrerkonferenz
 Fragen der Schulentwicklung, haben ein Mitsprache- und Mitgestaltungsrecht, insbesondere bezüglich des
 Unterrichts, und können entsprechende Anträge an die Schulleitung stellen.
 2 Organisation, Aufgaben und Kompetenzen der Lehrerkonferenz sind im Schulreglement festgelegt.
-
 3 Die Teilnahme an den Sitzungen der Lehrerkonferenz ist obligatorisch. Lehrkräfte, insbesondere mit
 
 kleinen Pensen, können von der Teilnahme befreit werden.
@@ -721,6 +739,7 @@ gesetzlichen Vertretung der Lernenden und zieht die Aufsichtsbehörde der berufl
 beantragen.
 Art. 54
 5. Disziplin, Massnahmen
+
 1 Die Schulleitung und die Lehrkräfte ergreifen zur Aufrechterhaltung eines geordneten Schulbetriebs in
 
 erster Linie pädagogische Massnahmen. Sie benachrichtigen spätestens bei wiederholten
@@ -730,7 +749,6 @@ Berufsbildungsamts sowie die gesetzliche Vertretung der Lernenden.
 
 schriftlichen Verweis erteilen und bei Beeinträchtigung des Schulbetriebs den vorübergehenden
 Ausschluss vom Unterricht oder den Ausschluss von der Schule androhen.
-
 3 Bei erheblicher Beeinträchtigung des Schulbetriebs kann die Schulleitung Lernende bis zu zwölf
 
 Wochen vom Unterricht ausschliessen. Die Betroffenen arbeiten in dieser Zeit im Lehrbetrieb. In
@@ -797,7 +815,6 @@ Art. 59
 Die Erziehungsdirektion regelt das Nähere zur Schulorganisation, zu den Absenzen, zu den
 Dispensationen, zur Leistungsbeurteilung und zum ausserkantonalen Schulbesuch durch Verordnung.
 2.4.2 Vollzeitschulen und Lehrwerkstätten
-
 Art. 60
 Bedarf
 Ein Bedarf an Vollzeitangeboten kann insbesondere vorliegen
@@ -861,7 +878,6 @@ nach Erwerb des eidgenössischen Fähigkeitszeugnisses in einem voll- oder teilz
 Unterricht (BMS 2).
 
 Art. 67
-
 Eidgenössiche Anerkennung
 Die Berufsmaturitätslehrgänge bedürfen einer eidgenössischen Anerkennung. Entsprechende Gesuche
 sind dem Mittelschul- und Berufsbildungsamt einzureichen.
@@ -941,7 +957,6 @@ Art. 72
 1 Die KBMK ernennt die Hauptexpertinnen und Hauptexperten aus den Kreisen der Fachhochschulen und
 
 der Universität.
-
 2 Die Hauptexpertinnen und Hauptexperten
 
 a
@@ -1122,6 +1137,7 @@ Reglement.
 
 ernennt eine Kantonsvertretung in die Prüfungskommissionen.
 Art. 80
+
 4. Chefexpertinnen und Chefexperten
 1 Die Chefexpertinnen und Chefexperten sind verantwortlich für die Rekrutierung, die Aus- und
 
@@ -1190,10 +1206,10 @@ Qualifikationsverfahren bei nicht formal erworbener Bildung
 
 zuständigen Organisation der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die
 Zulassung zum Qualifikationsverfahren.
+
 2 Das Mittelschul- und Berufsbildungsamt erteilt einen Ausweis für die nicht formal erworbene Bildung
 
 (Validierung), wenn
-
 a
 
 die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche
@@ -1281,7 +1297,6 @@ Förderung von beruflichem Wiedereinstieg und Umstieg.
 2 Die Finanzkompetenzen der Erziehungsdirektion bleiben vorbehalten.
 
 3.2 Vorbereitende Kurse
-
 Art. 91
 1 Vorbereitende Kurse bereiten die Lernenden auf die eidgenössischen Berufsprüfungen und die
 
@@ -1337,8 +1352,8 @@ aufgrund der Eignung der Lernenden.
 
 3.4 Nachdiplomstudiengänge
 Art. 98
-Angebot
 
+Angebot
 Die höheren Fachschulen können Nachdiplomstudiengänge anbieten. Die Bestimmungen zu den
 Bildungsgängen an höheren Fachschulen gelten analog, soweit nachfolgend nichts Abweichendes
 geregelt wird.
@@ -1413,7 +1428,6 @@ c
 zum Ausgleich regionaler Unterschiede.
 
 4.2 Geförderte Angebote
-
 Art. 104
 1 Die Erziehungsdirektion fördert gemäss Artikel 31 BerG [BSG 435.11]
 
@@ -1510,7 +1524,6 @@ der Sekundarstufen I und II, der Tertiärstufe und der Weiterbildung zusammen.
 
 Massnahmen, die von anderen Behörden und Institutionen im Bereich der beruflichen Integration getragen
 werden.
-
 Art. 108
 Organisation
 1 Die Abteilung Berufs-, Studien- und Laufbahnberatung des Amtes für Kindergarten, Volksschule und
@@ -1609,7 +1622,6 @@ spezifische Begleitangebote bei Personen mit erschwerten Bedingungen beim Berufs
 2 Die Berufs-, Studien- und Laufbahnberatung kann beim Aufnahmeverfahren in die berufsvorbereitenden
 
 Schuljahre beigezogen werden.
-
 3 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 Art. 112
@@ -1771,6 +1783,7 @@ Schul- und Kursgebühren und weiterer Erlöse.
 2 Wird nachfolgend für subventionierte Anbieterinnen und Anbieter ein prozentualer Höchstbeitrag
 
 festgelegt, gilt für die kantonalen Anbieterinnen und Anbieter ein entsprechender minimaler
+
 Kostendeckungsgrad.
 3 Für einzelne Angebote können Pauschalen vereinbart werden.
 
@@ -1832,10 +1845,10 @@ transitorisch verbucht.
 7.2 Finanzierung einzelner Leistungen von subventionierten Anbietern
 Art. 126
 Ausbildung von Berufsbildnerinnen und Berufsbildnern
+
 Es wird eine Pauschale pro Kursstunde ausgerichtet. Die Pauschalbeiträge decken höchstens 30 Prozent
 der Kosten.
 Art. 127
-
 Lehraufsicht durch Dritte
 Werden Aufgaben der Lehraufsicht von Organisationen der Arbeitswelt wahrgenommen, dürfen die
 Beiträge des Kantons nicht höher sein als die Kosten bei einer Durchführung durch den Kanton.
@@ -1901,11 +1914,11 @@ d
 höchstens 80 Prozent für Massnahmen gemäss Artikel 104 Absatz 1 Buchstaben e und f.
 
 2 Die Finanzierung erfolgt in Form von Pauschalen.
+
 3 Die Erziehungsdirektion legt durch Verordnung die jeweiligen Pauschalen fest.
 
 Art. 132
 Mensen und Internate
-
 1 Der Kanton leistet Beiträge an die Infrastrukturkosten von Mensen und Internaten, wenn keine
 
 vergleichbaren Angebote in zumutbarer Nähe vorhanden sind.
@@ -1983,13 +1996,12 @@ gebührenfrei.
 2 Der Besuch von Vorlehren ist gebührenfrei.
 
 Art. 136
+
 Gebührenerlass
 1 Wenn die Gebührenpflichtigen nachweisen, dass sie gemäss den von der Schweizerischen Konferenz
 
 für Sozialhilfe erlassenen Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOSRichtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Mühleplatz 3,
-
 Postfach, 3000 Bern 13, bezogen werden. ]bedürftig sind, kann die Schulleitung auf Gesuch hin die Gebühren
-
 für den Besuch von kostenpflichtigen Brückenangeboten ganz oder teilweise erlassen.
 2 Lernenden, die kantonale Ausbildungsbeiträge erhalten, werden die Gebühren nicht erlassen.
 
@@ -2150,7 +2162,6 @@ Ende Schuljahr 2005/06.
 
 Art. 147
 Vorkurse für Gesundheitsberufe
-
 1 Zur Vorbereitung auf altrechtliche Ausbildungsgänge für Gesundheitsberufe kann der Kanton Vorkurse
 
 für Gesundheitsberufe anbieten oder Dritte mit der Durchführung beauftragen.
@@ -2193,9 +2204,9 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang 1
+
 zu Artikel 47
 1. Ressourcen für Schulleitungen
-
 1.1 Der Schulleitungspool stellt einen Bestandteil des Globalbudgets der Schulen dar. Die
 Festlegung der Beschäftigungsgradprozente für den Schulleitungspool erfolgt im Rahmen der
 Leistungsvereinbarungen zwischen dem Mittelschul- und Berufsbildungsamt und den Schulen.
@@ -2254,5 +2265,9 @@ Reporting/Controlling Rechenschaft abzulegen.
 4.2 Für besonders komplexe Schulstrukturen (z. B. zweisprachige Schulen) können der
 Schulleitungs- und der Schulpool um höchstens 50 Prozent vergrössert werden.
 Anhang 2
+
 9.11.2005 V
 BAG 05–136, in Kraft am 1. 1. 2006
+Änderungen
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
