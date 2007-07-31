@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.111"
 title: "Ausführungsbestimmungen über Ausbildungsbeiträge"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/68048/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ Art. 3
 Mitteilung des Entscheids
 
 Die Fachstelle teilt den Entscheid über die Gewährung des Ausbildungsbeitrages dem Bewerber und der betroffenen Einwohnergemeinde mit. Nach
-Ablauf der Einsprachefrist beauftragt die Fachstelle die Staatskasse mit der
-Auszahlung der Ausbildungsbeiträge.
+Ablauf der Einsprachefrist beauftragt die Fachstelle die Finanzverwaltung3
+mit der Auszahlung der Ausbildungsbeiträge.
 
 II. Voraussetzungen für Ausbildungsbeiträge
 Art. 4
@@ -56,9 +56,10 @@ Ausbildungsbeiträge werden nur für die im Anhang 1 aufgeführten
 Ausbildungen gewährt. Der Anhang 1 bildet Bestandteil dieser Ausführungsbestimmungen.
 2
 
-Das Erziehungsdepartement ist für die Anerkennung der Ausbildungsstätten zuständig. Die Fachstelle führt über die Anerkennung ein
+Das Bildungs- und Kulturdepartement4 ist für die Anerkennung der
+Ausbildungsstätten zuständig. Die Fachstelle führt über die Anerkennung ein
 Verzeichnis.
-Art. 53
+Art. 55
 
 Teilzeitausbildungen sowie Vollzeitausbildungen
 mit Praktika mit Verdienstmöglichkeit
@@ -84,12 +85,12 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 Für Vollzeitausbildungen, welche Praktika mit Verdienstmöglichkeit
 beinhalten, wird während der Zeit des Praktikums kein Stipendium
 ausgerichtet.
-Art. 5a4
+Art. 5a6
 
 Finanzielle Leistungsfähigkeit der Eltern
 
 Die finanzielle Leistungsfähigkeit der Eltern im Sinne von Art. 9 Abs. 2 der
-Stipendienverordnung5 wird berücksichtigt, wenn der Bewerber die
+Stipendienverordnung7 wird berücksichtigt, wenn der Bewerber die
 massgebende Altersgrenze im Zeitpunkt des Eingabetermins für Gesuche
 um Ausbildungsbeiträge im Herbst bzw. Frühling noch nicht erreicht hat. Er
 wird dann für die zwei darauffolgenden Semester elternabhängig eingestuft.
@@ -109,10 +110,10 @@ höchstens + 25 Punkte
 c. Geschwister/Kinder
 – vor- und schulpflichtig
 je
-+ 10 Punkte6
++ 10 Punkte8
 – in Ausbildung
 je
-+ 20 Punkte7
++ 20 Punkte9
 d. Fahrkosten für zuhause Wohnende
 (je Fr. 100.– = 2 Punkte)
 höchstens + 10 Punkte
@@ -136,14 +137,14 @@ i. Zuschlag für verheiratete Stipendiaten
 je
 + 15 Punkte
 k. Zuschlag für Studierende auf der Tertiärstufe an ausserregionalen Hochschulen,
-+ 15 Punkte8
++
 Fachhochschulen und höheren Fachschulen
+15 Punkte10
 2
 
 Die ermittelte Punktzahl, multipliziert mit einem Prozent der anerkannten
 Ausbildungskosten gemäss Anhang 1, ergibt das Stipendium.
 3
-
 Bei der Berechnung werden die tatsächlichen, vom
 angegebenen Kosten bis höchstens zum Betrag der
 Ausbildungskosten gemäss Anhang 1 angerechnet.
@@ -152,25 +153,24 @@ Stipendiaten
 anerkannten
 
 4
+
 Bei der Berechnung der Stipendien wird auf die letzte Veranlagung der
 Steuerbehörden abgestützt.
-
 Art. 7
 
 Steuerbares Einkommen
 
 1
-
 Das steuerbare satzbestimmende Einkommen der Eltern des Stipendiaten
 bzw. des Stipendiaten selber und allenfalls seines Ehegatten wird gemäss
 folgender Tabelle in Punkte umgesetzt:
+
 Fr.
 –.–
 1 000.–
 2 000.–
 3 000.–
 4 000.–
-5 000.–
 
 Fr.
 + 25
@@ -178,17 +178,14 @@ Fr.
 + 23
 + 22
 + 21
-+ 20
 
 20 000.–
 21 000.–
 22 000.–
 23 000.–
 24 000.–
-25 000.–
 
 Fr.
-+
 +
 +
 +
@@ -200,24 +197,22 @@ Fr.
 3
 2
 1
-0
 
 40 000.–
 41 000.–
 42 000.–
 43 000.–
 44 000.–
-45 000.–
 
 – 15
 – 16
 – 17
 – 18
 – 19
-– 20
 
 Ausführungsbestimmungen über Ausbildungsbeiträge
 
+5 000.–
 6 000.–
 7 000.–
 8 000.–
@@ -233,6 +228,7 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 18 000.–
 19 000.–
 
++ 20
 + 19
 + 18
 + 17
@@ -248,6 +244,7 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 + 7
 + 6
 
+25 000.–
 26 000.–
 27 000.–
 28 000.–
@@ -263,6 +260,7 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 38 000.–
 39 000.–
 
++ 0
 – 1
 – 2
 – 3
@@ -280,6 +278,8 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 
 419.111
 
+45 000.–
+– 20
 46 000.–
 – 21
 47 000.–
@@ -310,34 +310,34 @@ je weitere Fr. 1 000.–
 je – 4 Punkte
 
 2
-
 Bei den Lehrlingen sind vom errechneten Stipendium 30 Prozent des
 Jahreslohnes in Abzug zu bringen.
 3
-
 Werden die Eltern des Stipendiaten steuerlich getrennt erfasst, so wird ihr
 zusammengerechnetes steuerbares Einkommen, abzüglich Fr. 20 000.–,
 angerechnet; das steuerbare Einkommen der Stiefeltern kann angemessen
-mitberücksichtigt werden.9
+mitberücksichtigt werden.11
+
 Art. 8
 
 Anrechnung steuerbares Vermögen
 
 1
+
 Vom gesamten steuerbaren Vermögen werden für die Eltern des
 Stipendiaten Fr. 30 000.–, für den Stipendiaten selber und für jedes seiner
 Geschwister, welches in Ausbildung ist, je weitere Fr. 10 000.– freigestellt.
 Vom Rest werden zehn Prozent zum steuerbaren satzbestimmenden
-Einkommen geschlagen.10
+Einkommen geschlagen.12
 2
+
 Vom steuerbaren Vermögen des Stipendiaten wird die Hälfte zum
 steuerbaren satzbestimmenden Einkommen geschlagen.
-
 Art. 9
 
 Behandlung ausserhalb des Punktesystems
 
-Das Erziehungsdepartement kann ein Gesuch ausserhalb des
+Das Bildungs- und Kulturdepartement kann ein Gesuch ausserhalb des
 Punktesystems behandeln, wenn aufgrund der aufgeführten Kriterien eine
 den Verhältnissen entsprechende Bemessung des Stipendiums nicht
 möglich ist.
@@ -380,11 +380,10 @@ Darlehensvertrag
 1
 
 Die Fachstelle hat für jedes Studiendarlehen einen Darlehensvertrag
-auszufertigen und nach dessen Unterzeichnung diesen der Staatskasse zur
-Auszahlung der Beträge weiterzuleiten.
+auszufertigen und nach dessen Unterzeichnung diesen der Finanzverwaltung zur Auszahlung der Beträge weiterzuleiten.
 2
 Der Darlehensvertrag wird dreifach ausgefertigt, je ein Exemplar für den
-Darlehensnehmer, die Staatskasse und die Fachstelle.
+Darlehensnehmer, die Finanzverwaltung und die Fachstelle.
 
 Art. 14
 
@@ -393,7 +392,7 @@ Verzinsung
 Studiendarlehen sind vom Darlehensnehmer vom Zeitpunkt seines Eintritts
 ins Erwerbsleben an, spätestens aber sechs Monate nach Abschluss der
 Ausbildung, zu verzinsen, und zwar zum Zinssatz der Obwaldner
-Kantonalbank für Kredite an öffentlich-rechtliche Körperschaften.11
+Kantonalbank für Kredite an öffentlich-rechtliche Körperschaften.13
 Art. 15
 
 Rückzahlung
@@ -410,8 +409,9 @@ Die jährliche Rückzahlungspflicht beträgt mindestens Fr. 4 000.–.
 3
 
 In Härtefällen und bei selbstverschuldetem Abbruch des Studiums können
-die Verzinsungs- und Rückzahlungsbedingungen durch das Erziehungsdepartement im Einvernehmen mit dem Finanzdepartement abgeändert
-werden.
+die Verzinsungs- und Rückzahlungsbedingungen durch das Bildungs- und
+Kulturdepartement im Einvernehmen mit dem Finanzdepartement
+abgeändert werden.
 
 V. Schlussbestimmungen
 Art. 16
@@ -425,8 +425,8 @@ den darin enthaltenen Bestimmungen zu erfüllen.
 2
 
 Für die Verzinsung von Darlehen, deren Verträge vor dem 1. Februar 2000
-abgeschlossen wurden, gilt die darin vereinbarte Regelung weiter.12
-Art. 16a13
+abgeschlossen wurden, gilt die darin vereinbarte Regelung weiter.14
+Art. 16a15
 
 Übergangsbestimmung zum Nachtrag vom 22. März 2005
 
@@ -443,7 +443,7 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 
 419.111
 
-Anhang 114
+Anhang 116
 zu den Ausführungsbestimmungen über Ausbildungsbeiträge vom 30. Juni
 1992
 Anerkannte Ausbildungen und Höchststipendien
@@ -533,7 +533,7 @@ mehrere Stufen dauert und bis zum Abschluss und Erreichen eines
 ersten anerkannten Berufsziels verläuft.
 Beispiele von Erstausbildungen:
 – Kaufmännischer oder gewerblicher Abschluss,
-– Berufsmatura (lehrbegleitend, berufsbegleitend, Vollzeitmodell),15
+– Berufsmatura (lehrbegleitend, berufsbegleitend, Vollzeitmodell),17
 – Diplomhandelsschule gemäss Bundesgesetz über die Berufsbildung,
 – Diplom eines Lehrerseminars,
 
@@ -632,7 +632,9 @@ Beruf und in eine Verdienstmöglichkeit zu schaffen.
 
 2
 3
+
 4
+
 5
 6
 7
@@ -644,15 +646,25 @@ Beruf und in eine Verdienstmöglichkeit zu schaffen.
 13
 14
 15
+16
+17
 
 LB XXII, 94; geändert durch Nachtrag vom 30. September 1997, in Kraft seit
 1. Oktober 1997 (LB XXIV, 408), Nachtrag vom 21. April 1998, in Kraft seit 1. Mai 1998
 (LB XXV, 76), Nachtrag vom 15. Februar 2000, in Kraft seit 1. Februar 2000 (ABl 2000,
 221), Nachtrag vom 14. September 2004, in Kraft rückwirkend seit 1. September 2004
 (ABl 2004, 1122), Nachtrag vom 22. März 2005, in Kraft seit 1. April 2005 (ABl 2005,
-378), und Nachtrag vom 29. August 2006, in Kraft rückwirkend seit 1. August 2006
-(ABl 2006, 1284)
+378), Nachtrag vom 29. August 2006, in Kraft rückwirkend seit 1. August 2006
+(ABl 2006, 1284), und die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
 GDB 419.11
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 6.,
+Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 6.,
+Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
 Fassung gemäss Nachtrag vom 14. September 2004
 Eingefügt durch Nachtrag vom 21. April 1998
 GDB 419.11
