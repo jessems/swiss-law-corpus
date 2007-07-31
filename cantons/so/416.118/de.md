@@ -1,191 +1,248 @@
 ---
 jurisdiction: "SO"
 number: "416.118"
-title: "Beitritt zur Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung (Berufsschulvereinbarung)"
+title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2002-09-10"
-source: "https://www.lexfind.ch/tolv/80276/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/80281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16232"
 format: "pdf"
 ---
 
 416.118
-Beitritt zur Interkantonalen
-Vereinbarung über Beiträge der Kantone
-an Schul- und Ausbildungskosten in der
-Berufsbildung
-(Berufsschulvereinbarung)
-RRB vom 10. September 2002
+Interkantonale Vereinbarung über die
+Beiträge an die Ausbildungskosten in
+der beruflichen Grundbildung
+(Berufsfachschulvereinbarung, BFSV)
+vom 22. Juni 2006
 
-Gestützt auf § 5 Absatz 1 des Gesetzes über die Berufsbildung und die
-1
-Erwachsenenbildung vom 1. Dezember 1985 ) wird
-beschlossen:
-Der Kanton Solothurn tritt der Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung
-(Berufschulvereinbarung) vom 30. August 2001 bei.
-Publiziert im Amtsblatt vom 20. September 2002.
-
-________________
-1
-
-)
-
-BGS 416.111.
-
-1
-
-416.118
-Interkantonale Vereinbarung über
-Beiträge der Kantone an Schul- und
-Ausbildungskosten in der Berufsbildung
-(Berufsschulvereinbarung)
-Vom 30. August 2001
-
-Die unterzeichnenden Kantone
-gestützt auf die Bundesgesetzgebung über die Berufsbildung sowie auf
-das Konkordat über die Schulkoordination vom 29. Oktober 1970
-vereinbaren:
-Art 1
-
+I. Allgemeine Bestimmungen
+Art. 1
 Zweck
-
 1
-
 Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an die
 Kosten des beruflichen Unterrichts sowie an die Kosten der beruflichen
 Vollzeitausbildungen.
 2
-Sie trägt damit zu einer koordinierten Berufsschulpolitik bei.
+Sie benennt die Bereiche, für die gesonderte Verfahren gelten und regelt
+die Zuständigkeit.
+3
+Sie trägt damit zu einer koordinierten Berufsbildungspolitik bei.
 Art. 2
-
 Geltungsbereich
-
 1
-
-Die Vereinbarung gilt für den Bereich der beruflichen Grundausbildung.
+Die Vereinbarung gilt für den Bereich der beruflichen Grundbildung
+gemäss Artikel 12 bis 25 des Bundesgesetzes über die Berufsbildung vom
+13. Dezember 2002 (Berufsbildungsgesetz, BBG)1).
 2
-Sie umfasst den gesamten beruflichen Unterricht sowie die beruflichen
-Vollzeitausbildungen. Von dieser Vereinbarung nicht erfasst werden Ausbildungen, die nicht mindestens einen Schultag pro Woche umfassen,
-interkantonale Fachkurse sowie Vorbereitungskurse auf Lehrabschlussprüfungen für Erwachsene ohne Lehrvertrag.
+Sie umfasst die Vorbereitung auf die berufliche Grundbildung, den gesamten schulischen Unterricht sowie die beruflichen Vollzeitausbildungen
+der dem Bundesgesetz über die Berufsbildung unterstellten Ausbildungsgänge.
 3
 Zwei oder mehrere Kantone können von dieser Vereinbarung abweichende Regelungen treffen.
 Art. 3
-
 Grundsätze
-
 1
-
-Die Vereinbarungskantone entrichten für Schülerinnen und Schüler an
-ausserkantonalen Ausbildungsstätten für den beruflichen Unterricht sowie
-für berufliche Vollzeitausbildungen je einheitliche Beiträge, welche auch
-die schulische Abschlussprüfung mit einschliessen.
+Die Vereinbarungskantone entrichten für Lernende an ausserkantonalen
+Ausbildungsstätten für den beruflichen Unterricht sowie für berufliche
+Vollzeitausbildungen je einheitliche Beiträge.
 2
+Die Zuordnung von Ausbildungsgängen zu den Bereichen Vollzeitschulen
+oder beruflichen Unterricht im dualen System wird im Anhang vermerkt.
+3
+Die Standortkantone gewähren den Lernenden, deren Schulbesuch dieser
+Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen
+Lernenden.
+4
 Die Vereinbarungskantone sorgen dafür, dass die Bestimmungen dieser
-Vereinbarung sinngemäss angewendet werden, wenn Schülerinnen und
-Schüler der Vereinbarungskantone Schulen besuchen, die von Gemeinden,
-Gemeindeverbänden, Berufsverbänden, Betrieben oder gemeinnützigen
-Organisationen geführt werden.
-Art. 4
+Vereinbarung sinngemäss angewendet werden, wenn Lernende der Vereinbarungskantone Schulen besuchen, die von Gemeinden, Gemeindever________________
+
 1
 
-Zahlungspflichtiger Kanton
+)
 
-Für den beruflichen Unterricht an Berufsschulen ist der Lehrortskanton
-zahlungspflichtig. Dieser entscheidet im Einvernehmen mit dem Schulortskanton über eine Zuweisung zu einer ausserkantonalen Berufsschule. Die
-Anmeldung erfolgt gemäss Praxis des Schulortskantons.
+SR 412.10.
+
+1
+
+416.118
+bänden, Berufsverbänden, Betrieben oder gemeinnützigen Organisationen
+geführt werden.
+Art. 4
+Zahlungspflichtiger Kanton
+1
+Für den beruflichen Unterricht an Berufsfachschulen ist der Lehrortskanton zahlungspflichtig. Dieser entscheidet im Einvernehmen mit
+dem Schulortskanton über eine Zuweisung zu einer ausserkantonalen
+Berufsfachschule. Die Anmeldung erfolgt gemäss Praxis des Schulortskantons.
+2
+Bei Lernenden von Vollzeitschulen und von Berufsmaturitätsschulen nach
+der Lehre ist der Wohnsitzkanton zum Zeitpunkt des Ausbildungsbeginns
+zahlungspflichtig, sofern er den Besuch einer ausserkantonalen Ausbildungsstätte bewilligt. Die Bewilligung hat mit der Anmeldung vorzuliegen.
+3
+Als Wohnsitzkanton von Lernenden gilt:
+a) der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im
+Ausland wohnen oder die elternlos im Ausland wohnen: bei mehreren
+Heimatkantonen gilt das zuletzt erworbene Bürgerrecht, vorbehalten
+bleibt litera d,
+b) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die
+elternlos sind oder deren Eltern im Ausland wohnen, vorbehalten
+bleibt litera d,
+c) der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt litera d,
+d) der Kanton, in dem mündige Lernende mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu
+sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten
+auch die Führung eines Familienhaushaltes und das Leisten von Militärdienst, und
+e) in allen übrigen Fällen der Kanton, in dem sich der zivilrechtliche
+Wohnsitz der Eltern befindet beziehungsweise der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
+
+II. Beiträge
+Art. 5
+Festsetzung der Beiträge
+1
+Für die Abgeltung gelten Pauschalbeiträge, abgestuft nach dem Ausbildungsmodell (Vollzeit/Teilzeit/Einzellektion).
+2
+Für die Festlegung der Höhe der Beiträge gelten folgende Grundsätze:
+a) Es werden die durchschnittlichen Ausbildungskosten pro Lernenden
+und Jahr ermittelt. Massgeblich für die Festlegung der Beiträge sind
+die durchschnittlichen Netto-Ausbildungskosten, das heisst die Betriebs- und Infrastrukturkosten abzüglich allfälliger Schulgelder und
+allfälliger Beiträge Dritter. Bei Vollzeitschulen werden zudem die Bundesbeiträge abgezogen.
+b) Für den Infrastrukturaufwand wird ein pauschaler Prozentsatz der
+Summe der Nettobetriebskosten gemäss litera a angerechnet. Dieser
+wird im Anhang festgelegt.
 2
 
 416.118
-2
-
-Bei Schülerinnen und Schülern von Vollzeitschulen ist der Wohnsitzkanton zahlungspflichtig, sofern er den Besuch einer ausserkantonalen Ausbildungsstätte bewilligt. Die Bewilligung hat mit der Anmeldung vorzuliegen. Für die Bestimmung des Wohnsitzkantons gelten dabei die stipendienrechtlichen Regelungen.
-Art. 5
-
-Beiträge - Modalitäten
-
-1
-
-Die Beiträge für den beruflichen Unterricht an Berufsschulen betragen je
-Schülerin und Schüler pro Schuljahr Fr. 4'000.--.
-2
-Bei einem beruflichen Unterricht, der über die gesamte Ausbildungszeit
-durchschnittlich mehr als zwei Schultage pro Woche umfasst, jedoch gemäss Absatz 3 nicht vollzeitlich ist, betragen die Beiträge je Schülerin und
-Schüler pro Schuljahr Fr. 5'000.--.
+c) Die Beiträge im Rahmen der Vereinbarung liegen bei 90 Prozent der
+ermittelten durchschnittlichen Netto-Ausbildungskosten pro Lernenden und pro Jahr.
 3
-Die Beiträge für Ausbildungen von mindestens 22 Lektionen pro Woche
-in Vollzeitschulen sowie für die Ausbildung an Berufsmaturitätsschulen
-nach absolvierter Grundausbildung betragen je Schülerin und Schüler pro
-Jahr Fr. 9'000.--. Für die zwei Jahre dauernde berufsbegleitende Berufsmaturitätsschule wird pro Jahr Fr. 4'500.-- verrechnet.
+Die Anpassung der Beiträge erfolgt jährlich, mit Wirkung auf das übernächste Jahr.
 4
-Die Beiträge werden angepasst, wenn sich der Landesindex der Konsumentenpreise, ausgehend vom Indexstand per 1. Januar 2001 (148.3), um 5
-Indexpunkte verändert. Für die Berechnung massgebend ist jeweils der
-Stand am 1. Januar des Erhebungsjahres.
-5
-Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Stichdatum für
-die Ermittlung der Schülerzahl ist der 31. Dezember.
-6
-Die Vereinbarungskantone stellen spätestens bis Ende März des der Erhebung folgenden Jahres Rechnung für die gemäss Abkommen aufgenommenen Schülerinnen und Schüler.
+Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Das Stichdatum
+für die Ermittlung der Schülerzahl wird im Anhang festgelegt.
+
+III. Abgeltung weiterer Leistungen
 Art. 6
-
-Fürstentum Liechtenstein
-
+Verfahren für weitere Leistungen
 1
-
-Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und
-Pflichten eines Vereinbarungskantons zu.
+Die schweizerische Berufsbildungsämter-Konferenz (SBBK) ist als Fachkonferenz der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) zuständig für die Antragstellung an die Konferenz der
+Vereinbarungskantone bezüglich weiterer Leistungen gemäss Absatz 2.
 2
-Nach liechtensteinischem Recht anerkannte Schulen und/oder Studiengänge sind wie die entsprechenden, nach schweizerischem Recht anerkannten Schulen und/oder Studiengänge zu behandeln.
+Weitere Leistungen, die zwischen den Kantonen abgegolten werden,
+sind insbesondere
+a) überbetriebliche Kurse,
+b) interkantonale Fachkurse,
+c) Qualifikationsverfahren,
+d) Nachholbildung,
+e) individuelle Begleitung in der zweijährigen Grundbildung.
+3
+Die Konferenz der Vereinbarungskantone legt Grundsätze und Beiträge
+für die Abgeltung der Leistungen gemäss Absatz 2 fest. Diese werden im
+Anhang aufgeführt. Vorbehalten bleibt Absatz 4.
+4
+Die Vereinbarungskantone können die Abgeltung der Leistungen gemäss
+Absatz 2 auf die im eigenen Kanton geltenden Grundsätze beschränken.
+
+IV. Vollzug
 Art. 7
-
-Geschäftsstelle
-
+Konferenz der Vereinbarungskantone
 1
-
-Das Generalsekretariat der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK), Bern, in Zusammenarbeit mit der Schweizerischen Berufsbildungsämterkonferenz (SBBK) ist Geschäftsstelle der Vereinbarung.
+Die Konferenz der Vereinbarungskantone setzt sich aus je einer Vertretung der Kantone zusammen, die der Vereinbarung beigetreten sind. Der
+Bund kann sich mit beratender Stimme vertreten lassen.
 2
-Ihm obliegen insbesondere als Aufgaben
-- die jährliche Überprüfung und allfällige Anpassung der Beiträge an den
-Landesindex,
-- die Information der Vereinbarungskantone,
-- Koordinationsaufgaben und
-- die Regelung von Verfahrensfragen.
+Ihr obliegen die Aufgaben
+a) die Beiträge gemäss Artikel 5 festzulegen, und
+b) Regelungen und Höhe der Beiträge für die Abgeltung von Leistungen
+nach Artikel 6 Absatz 2 festzulegen.
+3
+Beschlüsse gemäss Absatz 2 literae a und b bedürfen der Mehrheit von
+zwei Dritteln der Konferenzmitglieder.
+4
+Die Vorbereitung der Geschäfte für die Konferenz der Vereinbarungskantone obliegt dem Vorstand der EDK.
 
 3
 
 416.118
 Art. 8
-
-Schiedsgerichtsbarkeit
-
+Geschäftsstelle
 1
-
-Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebenden Streitigkeiten zwischen Vereinbarungskantonen wird ein
-Schiedsgericht eingesetzt.
+Die Geschäftsstelle wird vom Generalsekretariat der EDK geführt.
 2
-Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das
-Schiedsgericht durch den Vorstand der EDK bestimmt.
+Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
+a) die regelmässige Erhebung der Kosten,
+b) die Überprüfung und Ausarbeitung von Vorschlägen für die Anpassung
+der Beiträge,
+c) die Information der Vereinbarungskantone,
+d) Koordinationsaufgaben und
+e) die Regelung von Verfahrensfragen.
+3
+Für die Beratung der Geschäftsstelle sowie für die Erarbeitung der Anträge an die Konferenz der Vereinbarungskantone setzt der Vorstand der
+EDK eine Arbeitsgruppe ein.
+4
+Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind
+durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu
+tragen. Sie werden ihnen jährlich in Rechnung gestellt.
+Art. 9
+Schiedsinstanz
+1
+Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen
+wird ein Schiedsgericht eingesetzt.
+2
+Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird
+das Schiedsgericht durch den Vorstand der EDK bestimmt.
 3
 Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom
-27. März 1969, genehmigt durch den Bundesrat am 27. August 1969 (SR
-279), finden Anwendung.
+27. März 19691) finden Anwendung.
 4
 Das Schiedsgericht entscheidet endgültig.
-Art. 9
+
+V. Übergangs- und Schlussbestimmungen
+Art. 10 In-Kraft-Treten
+1
+Die Vereinbarung tritt in Kraft, wenn ihr 15 Kantone beigetreten sind,
+frühestens aber auf den Beginn des Schuljahres 2007/2008.
+Art. 11 Ausserkraftsetzung der Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der
+Berufsbildung vom 30. August 2001
+Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in
+der Berufsbildung vom 30. August 2001 entscheidet über den Zeitpunkt
+der Ausserkraftsetzung dieser genannten Vereinbarung.
+
+________________
+
 1
 
-Übergangs- und Schlussbestimmungen
-
-Die Vereinbarung tritt in Kraft, wenn ihr 14 bisherige Vereinbarungskantone zugestimmt haben, frühestens aber auf den Beginn des Schuljahres
-2002/2003.
-2
-Auf den Zeitpunkt des Inkrafttretens wird die Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des beruflichen Unterrichts
-vom 21. Februar 1991 durch Beschluss der an dieser Vereinbarung beteiligten Kantone aufgehoben.
-3
-Der Austritt ist mit einer dreijährigen Kündigungsfrist jeweils auf den
-Beginn eines neuen Schuljahres möglich. Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus dieser Vereinbarung bezüglich
-der zum Zeitpunkt des Austritts geschulten Schülerinnen und Schüler bestehen.
-4
-Die Vereinbarung kann mit Zustimmung einer 2/3 Mehrheit der Vereinbarungskantone revidiert werden.
+)
 
 4
+
+SR 279.
+
+416.118
+Art. 12 Kündigung
+Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf den 30. September durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitrittsjahren.
+Art. 13 Weiterdauer der Verpflichtungen
+Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus
+dieser Vereinbarung für die zum Zeitpunkt des Austritts in Ausbildung
+befindlichen Personen bestehen.
+Art. 14 Fürstentum Liechtenstein
+Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
+seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
+Bern, 22. Juni 2006
+Im Namen der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren
+Der Präsident:
+Hans Ulrich Stöckling
+Der Generalsekretär:
+Hans Ambühl
+
+Anhang
+Der Anhang der Interkantonalen Vereinbarung über die Beiträge an die
+Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) wird in der Solothurnischen Gesetzessammlung (BGS)
+nicht im Volltext publiziert.
+Der Anhang für die entsprechenden Schuljahre ist einsehbar unter
+http://www.edk.ch -> Offizielle Texte -> Rechtssammlung der EDK
+
+Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren am 22. Juni 2006.
+Beitritt des Kantons Solothurn mit RRB Nr. 2007/1572 vom 18. September
+2007.
+Inkrafttreten des Beitritts des Kantons Solothurn 1. August 2007.
+Publiziert im Amtsblatt vom 5. Oktober 2007.
+
+5
