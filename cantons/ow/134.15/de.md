@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.15"
 title: "Gebührenordnung für die Rechtspflege"
 lang: "de"
-version: "2007-01-15"
-source: "https://www.lexfind.ch/tolv/67991/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13255"
 format: "pdf"
 ---
@@ -415,9 +415,8 @@ Stehen bedeutende wirtschaftliche Interessen auf dem Spiel, kann die
 Gebühr bis auf höchstens Fr. 20 000.– erhöht werden.40
 3
 
-Im Schiedsverfahren (Art. 64 Abs. 3 GOG) berechnet sich die Gebühr nach
-Art. 13 dieser Verordnung. Es kann ein angemessener Vorschuss verlangt
-werden.41
+...41
+
 Art. 2542
 
 Verwaltungsgerichtspräsidium
@@ -488,27 +487,33 @@ Die Gebühr für andere Verrichtungen wie die Erteilung der Praktikumsbewilligun
 Anwaltsregister oder die Entbindung vom Anwaltsgeheimnis beträgt
 Fr. 100.– bis Fr. 500.–.52
 
+Art. 25f53
+
+Schiedsgericht in Versicherungsstreitigkeiten
+
+Im Schiedsverfahren (Art. 67a GOG) berechnet sich die Gebühr nach Art. 13
+dieser Verordnung. Es kann ein angemessener Vorschuss verlangt werden.
 V. Schreibgebühren und Auslagen
 Art. 26
+1
 
 Schreibgebühren
 
-1
-
 Die Schreibgebühren betragen je angefangene Seite:
-1. zehn Franken für die Originalausfertigung von Entscheidungen;53
-2. zwei Franken für nachträglich zuhanden der Parteien hergestellte
-Ausfertigungen von Entscheidungen sowie Abschriften, Auszüge und
-Kopien.54
-2
-Keine Schreibgebühren werden berechnet für Ausfertigungen, die bei den
-Akten bleiben oder für Behörden und Amtsstellen bestimmt sind.
+1. zehn Franken für die Originalausfertigung von Entscheidungen;54
 
 Gebührenordnung für die Rechtspflege
 
-Art. 27
-
 134.15
+
+2. zwei Franken für nachträglich zuhanden der Parteien hergestellte
+Ausfertigungen von Entscheidungen sowie Abschriften, Auszüge und
+Kopien.55
+2
+
+Keine Schreibgebühren werden berechnet für Ausfertigungen, die bei den
+Akten bleiben oder für Behörden und Amtsstellen bestimmt sind.
+Art. 27
 
 Auslagen
 
@@ -525,11 +530,13 @@ Zeugen
 
 Die Zeugen erhalten ein Zeugengeld von 30 Franken. Zudem werden
 Verdienstausfälle und Reiseauslagen, die durch die Zeugnispflicht
-entstanden sind, ersetzt.55
+entstanden sind, ersetzt.56
 2
+
 Die Entschädigung für Verdienstausfall darf in der Regel 500 Franken je
-Tag nicht übersteigen.56
+Tag nicht übersteigen.57
 3
+
 Als Reiseauslagen ist der Preis des Bahnbillettes 2. Klasse zu berechnen.
 Bei Benützung des eigenen Fahrzeuges kann die vom Regierungsrat für
 kantonale Beamte festgesetzte Kilometerentschädigung ausgerichtet
@@ -541,7 +548,7 @@ er die Aussage, so kann die Auszahlung der Entschädigung abgelehnt
 werden.
 Art. 29
 
-Sachverständige und Übersetzer57
+Sachverständige und Übersetzer58
 
 1
 
@@ -550,8 +557,8 @@ Honorarrechnung nach Ermessen festgesetzt.
 2
 
 Die Entschädigung des Übersetzers wird aufgrund der aufgewendeten Zeit
-und der Schwierigkeit des Auftrages nach Ermessen festgesetzt.58
-Art. 29a59
+und der Schwierigkeit des Auftrages nach Ermessen festgesetzt.59
+Art. 29a60
 
 Prozessbeistand
 
@@ -570,8 +577,8 @@ müssen, werden wie Zeugen entschädigt.
 
 Drittpersonen, die nach Art. 47a Abs. 1 ZPO die Anhörung eines Kindes
 durchführen, werden auf Grund der aufgewendeten Zeit und der
-Schwierigkeit des Auftrags nach Ermessen entschädigt.60
-Art. 30a61
+Schwierigkeit des Auftrags nach Ermessen entschädigt.61
+Art. 30a62
 
 Parteien
 
@@ -649,51 +656,40 @@ Anwaltsgebühr und allfälliger Zuschläge berechnet.
 
 Dasselbe gilt bei Entzug oder Niederlegung des Mandates vor Schluss des
 Verfahrens.
-Art. 3562
+Art. 3563
 1
 
 Im Zivilprozess, erste Instanz
 
 Im Zivilprozess vor erster oder einziger Instanz beträgt die ordentliche
 Anwaltsgebühr bei einem Streitwert von
+Fr.
+Fr.
+bis
+20 000.–
+500.– bis 7 000.–
+über
+20 000.– bis
+50 000.–
+1 000.– bis 9 000.–
+über
+50 000.– bis 100 000.–
+3 000.– bis 11 000.–
+über 100 000.– bis 200 000.–
+5 000.– bis 13 500.–
+über 200 000.– bis 500 000.–
+6 000.– bis 17 500.–
 
 Gebührenordnung für die Rechtspflege
 
-Fr.
-bis
-über
-über
-über
-über
 über
 
-20 000.–
-20 000.–
-50 000.–
-100 000.–
-200 000.–
-500 000.–
-
-bis
-bis
-bis
-bis
-
-50 000.–
-100 000.–
-200 000.–
 500 000.–
 
 134.15
 
-Fr.
-500.– bis 7 000.–
-1 000.– bis 9 000.–
-3 000.– bis 11 000.–
-5 000.– bis 13 500.–
-6 000.– bis 17 500.–
 10 000.– bis 3,5 %
-des Streitwerts63
+des Streitwerts64
 
 2
 
@@ -701,12 +697,12 @@ In Ehestreitigkeits- oder Vaterschaftsprozessen sowie in Prozessen
 betreffend Änderung von Ehescheidungs- und Ehetrennungsurteilen beträgt
 die Anwaltsgebühr Fr. 1 200.– bis Fr. 10 000.–. Werden güterrechtliche
 Ansprüche über Fr. 20 000.– geltend gemacht, so sind die höheren Ansätze
-von Absatz 1 anzuwenden.64
+von Absatz 1 anzuwenden.65
 3
 
-...65
+...66
 
-Art. 35a66
+Art. 35a67
 
 Im summarischen Verfahren
 
@@ -714,7 +710,7 @@ Im summarischen Verfahren vor dem Gerichtspräsidium beträgt die
 Anwaltsgebühr Fr. 400.– bis Fr. 4 000.–. Bei einem sehr hohen Streit- oder
 Interessenwert kann die Gebühr bis auf höchstens Fr. 10 000.– erhöht
 werden.
-Art. 3667
+Art. 3668
 
 Im Appellationsverfahren
 
@@ -722,13 +718,13 @@ Im Appellationsverfahren beträgt die ordentliche Anwaltsgebühr 20 bis
 100 Prozent der für das Verfahren vor erster Instanz zulässigen Gebühr,
 bemessen nach dem in zweiter Instanz noch streitigen Betrag, jedenfalls
 nicht weniger als Fr. 500.–.
-Art. 3768
+Art. 3769
 
 Im schriftlichen Verfahren
 
 Im schriftlichen Verfahren ist das Anwaltshonorar von der betreffenden
 Instanz nach den in Art. 32 genannten Gesichtspunkten festzulegen.
-Art. 3869
+Art. 3870
 1
 
 Im Strafverfahren
@@ -754,13 +750,13 @@ Fr.
 200.– bis 3 000.–
 
 2
-
 In besonders aufwendigen Fällen erfolgt die Entschädigung gemäss dem
 erforderlichen Aufwand, sofern eine angemessene Vertretung auch bei
 Berücksichtigung von Art. 41 nicht gewährleistet wäre. In Fällen amtlicher
 Verteidigung oder bei Bewilligung der unentgeltlichen Rechtspflege hat der
 Anwalt oder die Anwältin rechtzeitig die Genehmigung des Obergerichtspräsidiums einzuholen, wenn der Aufwand den Gebührenrahmen von Art. 38
 und Art. 41 zu überschreiten droht.
+
 Art. 39
 
 Verwaltungsgerichtliche Streitigkeiten
@@ -768,28 +764,27 @@ Verwaltungsgerichtliche Streitigkeiten
 1
 
 Bei Vertretung verwaltungsgerichtlicher Klagen berechnet sich die
-Anwaltsgebühr nach den Artikeln 32 und 35.70
+Anwaltsgebühr nach den Artikeln 32 und 35.71
 2
 
 In verwaltungsgerichtlichen Beschwerdesachen beträgt die Anwaltsgebühr
 Fr. 500.– bis Fr. 10 000.–. Stehen bedeutende wirtschaftliche Interessen auf
-dem Spiel, kann die Gebühr bis auf höchstens Fr. 20 000.– erhöht werden.71
-
-Gebührenordnung für die Rechtspflege
-
-134.15
-
+dem Spiel, kann die Gebühr bis auf höchstens Fr. 20 000.– erhöht werden.72
 3
 
 In sozialversicherungsrechtlichen Streitigkeiten werden die Parteikosten
 ohne Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt
-und der Schwierigkeit des Prozesses bemessen.72
-Art. 4073
+und der Schwierigkeit des Prozesses bemessen.73
+
+Gebührenordnung für die Rechtspflege
+Art. 4074
+
+134.15
 
 Verfahren vor dem Verwaltungsgerichtspräsidium
 
 Im Verfahren vor dem Verwaltungsgerichtspräsidium beträgt die Anwaltsgebühr Fr. 100.– bis Fr. 3 000.–.
-Art. 4174
+Art. 4175
 
 Zuschläge
 
@@ -804,9 +799,9 @@ und Beweismittel oder verwickelte tatsächliche oder rechtliche Verhältnisse ei
 Gutachten nötig waren oder eine Mehrzahl von Personen vertreten
 wurde.
 2
-
 Die Erhöhung der Anwaltsgebühren gemäss Ziff. 1 und 2 darf gesamthaft
 nicht mehr als 60 Prozent betragen.
+
 Art. 42
 1
 
@@ -822,7 +817,7 @@ Kilometerentschädigung, wie sie den kantonalen Beamten ausgerichtet wird.
 
 Reiseauslagen sind zu vergüten, soweit die Reise sachdienlich und die
 Wahl des Verkehrsmittels zweckmässig ist.
-Art. 4375
+Art. 4376
 
 Unentgeltliche Rechtspflege
 
@@ -844,7 +839,7 @@ Diese Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.76
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.77
 
 Art. 45
 
@@ -854,18 +849,15 @@ Diese Verordnung wird auf alle im Zeitpunkt des Inkrafttretens noch nicht
 beurteilten Rechtsfälle angewendet. Für das in einer Instanz
 abgeschlossene Verfahren gelten noch die bisherigen Bestimmungen.
 Massgebend ist das Datum des Entscheides.
-
-Gebührenordnung für die Rechtspflege
-
 Art. 46
-
-134.15
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die
-Gebühren im Zivil- und Strafrechtsverfahren vom 9. März 195777 mit der
-Änderung vom 2. Juli 196678 aufgehoben.
+Gebühren im Zivil- und Strafrechtsverfahren vom 9. März 195778 mit der
+Änderung vom 2. Juli 196679 aufgehoben.
+
+Gebührenordnung für die Rechtspflege
 
 1
 
@@ -919,6 +911,12 @@ Gebühren im Zivil- und Strafrechtsverfahren vom 9. März 195777 mit der
 49
 50
 51
+52
+53
+54
+55
+
+134.15
 
 LB XIII, 291; geändert durch Nachtrag vom 18. Oktober 1985, in Kraft seit 1. Januar
 1986 (LB XIX, 257), Nachtrag vom 10. November 1988, in Kraft seit 1. Januar 1989
@@ -932,7 +930,8 @@ seit 1. Juli 2002 (ABl 2002, 655), den Nachtrag zum Gesetz über die öffentlich
 Beurkundung (Beurkundungsgesetz) vom 24. Mai 2002, in Kraft seit 1. Juli 2002
 (ABl 2002, 663), das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (ABl 2004, 1486),
-und Nachtrag vom 30. November 2006, in Kraft seit 15. Januar 2007 (ABl 2006, 1769)
+Nachtrag vom 30. November 2006, in Kraft seit 15. Januar 2007 (ABl 2006, 1769), und
+das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 GDB 101
 LB XIII, 61 (heute: GOG vom 22. September 1996, GDB 134.1)
 Fassung gemäss Nachtrag vom 30. November 2006
@@ -972,7 +971,7 @@ Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 15. Oktober 1999
 Geändert durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 30. November 2006
-Eingefügt durch Nachtrag vom 22. November 1996
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 4.)
 Fassung gemäss Nachtrag vom 30. November 2006
 Eingefügt durch Nachtrag vom 25. März 1993
 Fassung gemäss Nachtrag vom 30. November 2006
@@ -987,13 +986,14 @@ Geändert durch Art. 26 Bst. c des Gesetzes über die Ausübung des Anwaltsberuf
 vom 24. Mai 2002
 Eingefügt durch Art. 26 Bst. c des Gesetzes über die Ausübung des Anwaltsberufes
 vom 24. Mai 2002
+Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
+Staatshaushalt (Ziff. II. 1.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 4.)
+Geändert durch Nachtrag vom 25. März 1993
+Geändert durch Nachtrag vom 25. März 1993
 
 Gebührenordnung für die Rechtspflege
 
-52
-53
-54
-55
 56
 57
 58
@@ -1017,13 +1017,8 @@ Gebührenordnung für die Rechtspflege
 76
 77
 78
+79
 
-134.15
-
-Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 1.)
-Geändert durch Nachtrag vom 25. März 1993
-Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 18. Oktober 1985
@@ -1048,3 +1043,5 @@ Fassung gemäss Nachtrag vom 25. März 1993
 Vom Regierungsrat auf den 1. Januar 1974 in Kraft gesetzt
 LB IX, 448
 LB XI, 417
+
+134.15
