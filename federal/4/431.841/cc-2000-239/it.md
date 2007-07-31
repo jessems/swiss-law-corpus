@@ -4,8 +4,8 @@ sr: "431.841"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Ordinanza del 31 maggio 2000 sul Registro federale degli edifici e delle abitazioni"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20050801-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro federale degli edifici e delle abitazioni
 
 431.841
 
-del 31 maggio 2000 (Stato 26 luglio 2005)
+del 31 maggio 2000 (Stato 1° agosto 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3bis della legge federale del 9 ottobre 19921
@@ -81,9 +81,10 @@ Definizione di edificio
 1 Per edificio s’intende una costruzione duratura, ben ancorata al terreno, che serve
 
 per l’abitazione oppure per il lavoro, la formazione, la cultura o lo sport.
-2 Ogni costruzione dotata di un’entrata indipendente e separata dalle altre da un
+2 Se si tratta di case abbinate, a gruppi o a schiera è considerata un edificio indipen-
 
-muro divisorio è considerata un edificio indipendente.
+dente ogni costruzione dotata di una propria entrata dall’esterno e separata dalle altre
+costruzioni da un muro divisorio verticale portante dal piano terra al tetto.2
 Art. 4
 
 Edifici ed abitazioni registrati
@@ -100,13 +101,18 @@ zioni, l’Ufficio federale registra nel REA tutti gli edifici che vi sono conte
 quanto i rispettivi dati gli siano messi a disposizione conformemente all’articolo 8.
 4 Gli oggetti, le costruzioni e le installazioni militari che sottostanno all’ordinanza
 
-del 2 maggio 19902 concernente la protezione delle opere militari non possono
+del 2 maggio 19903 concernente la protezione delle opere militari non possono
 essere considerati e trattati nel REA.
 Art. 5
 
 Caratteristiche registrate
 
 1 L’Ufficio federale registra nel REA le seguenti caratteristiche degli edifici:
+
+2
+3
+
+2
 
 a.
 
@@ -152,19 +158,19 @@ k.
 
 anno o epoca dell’ultima ristrutturazione;
 
-l.
-
-anno della demolizione dell’edificio;
-
-m. superficie al suolo;
-2
-
-2
-
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
 RS 510.518.1
 
 Registro federale degli edifici e delle abitazioni
 
+l.
+
+431.841
+
+anno della demolizione dell’edificio;
+
+m. superficie al suolo;
 n.
 
 numero di piani;
@@ -185,10 +191,8 @@ r.
 
 fonti energetiche per la produzione di acqua calda;
 
-431.841
-
-s.3 dati sulla statistica delle costruzioni e dell’edilizia abitativa conformemente
-all’allegato dell’ordinanza del 30 giugno 19934 sulla statistica.
+s.4 dati sulla statistica delle costruzioni e dell’edilizia abitativa conformemente
+all’allegato dell’ordinanza del 30 giugno 19935 sulla statistica.
 2 L’Ufficio federale registra nel REA le seguenti caratteristiche delle abitazioni:
 
 a.
@@ -207,10 +211,7 @@ d.
 
 piano;
 
-e.
-
-ubicazione (numero dell’entrata e altre indicazioni);
-
+e.6 ubicazione (numero fisico dell’abitazione e altre indicazioni);
 f.
 
 tipo di utilizzazione (permanente / temporanea);
@@ -251,8 +252,9 @@ Fonti
 
 fonti:
 
-3
 4
+5
+6
 
 a.
 
@@ -263,6 +265,17 @@ b.
 
 registri amministrativi della Confederazione, dei Cantoni e dei Comuni;
 
+Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3367).
+RS 431.012.1
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
+
+3
+
+431.841
+
+Statistica
+
 c.
 
 dati di base della misurazione ufficiale;
@@ -270,15 +283,6 @@ dati di base della misurazione ufficiale;
 d.
 
 registri amministrativi delle assicurazioni immobiliari cantonali;
-
-Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3367).
-RS 431.012.1
-
-3
-
-431.841
-
-Statistica
 
 e.
 
@@ -346,14 +350,23 @@ d.
 
 numero dell’abitazione del Cantone o del Comune;
 
-e.
-
-ubicazione dell’abitazione (numero dell’entrata e altre indicazioni).
-
+e.7 ubicazione (numero fisico dell’abitazione e altre indicazioni).
 5 L’Ufficio federale sostiene i Comuni in questo compito e definisce, d’intesa con i
 
 Cantoni, in quale forma vanno forniti i dati.
+
+7
+
+4
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
+
+Registro federale degli edifici e delle abitazioni
+
 Art. 8
+
+431.841
 
 Interfacce
 
@@ -361,13 +374,6 @@ Interfacce
 
 zioni tecniche generali per lo scambio elettronico dei dati e l’allestimento delle
 rispettive interfacce.
-
-4
-
-Registro federale degli edifici e delle abitazioni
-
-431.841
-
 2 L’Ufficio federale definisce i necessari controlli e standard di qualità per la ripresa
 
 elettronica dei dati dai registri degli edifici e delle abitazioni riconosciuti ai sensi
@@ -380,8 +386,8 @@ Principi
 
 1 L’utilizzazione e la comunicazione dei dati contenuti nel Registro sottostanno alle
 
-disposizioni della LStat5 e della legge federale del 19 giugno 19926 sulla protezione
-dei dati.
+disposizioni della legge federale del 9 ottobre 19928 sulla statistica federale (LStat) e
+della legge federale del 19 giugno 19929 sulla protezione dei dati.
 2 L’utilizzazione e la comunicazione dei dati contenuti nel REA federale soggiac-
 
 ciono alle disposizioni degli articoli 10–16, a prescindere dalla fonte iniziale da cui
@@ -419,15 +425,10 @@ e di pianificazione
 pure agli uffici cantonali e comunali di statistica l’esecuzione di lavori statistici,
 l’Ufficio federale può rendere noti, conformemente all’articolo 19 della LStat, i dati
 contenuti nel REA o consentirne l’accesso in linea, ad eccezione delle caratteristiche
-ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c della presente ordinanza.7
-2 L’Ufficio federale può comunicare i dati contenuti nel REA, ad eccezione delle
-
-caratteristiche ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c , agli altri
-servizi pubblici della Confederazione, dei Cantoni e dei Comuni come pure a privati
-
-5
-6
-7
+ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c della presente ordinanza.10
+8
+9
+10
 
 RS 431.01
 RS 235.1
@@ -440,8 +441,12 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 200
 
 Statistica
 
+2 L’Ufficio federale può comunicare i dati contenuti nel REA, ad eccezione delle
+
+caratteristiche ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c , agli altri
+servizi pubblici della Confederazione, dei Cantoni e dei Comuni come pure a privati
 per scopi di statistica, di ricerca e di pianificazione, conformemente all’articolo 19
-della LStat.8
+della LStat.11
 3 Al termine dei lavori, gli utilizzatori dei dati dei registri di cui al capoverso 2 sono
 tenuti a restituire all’Ufficio federale i dati messi a loro disposizione o a certificarne
 per scritto la distruzione.
@@ -454,12 +459,12 @@ Comunicazione dei dati per l’esecuzione di compiti legali
 
 facilitare ai servizi pubblici cantonali e comunali l’esecuzione di compiti
 legali, l’Ufficio federale può comunicare loro i dati del REA che riguardano il loro
-territorio o consentire loro l’accesso in linea, ad eccezione delle caratteristiche ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c.9
+territorio o consentire loro l’accesso in linea, ad eccezione delle caratteristiche ausiliarie ai sensi dell’articolo 5 capoverso 3 lettera a e c.12
 
 2 Le caratteristiche degli edifici e delle abitazioni di tipo E conformemente all’alle-
 
 gato possono essere utilizzate per la tenuta dei registri cantonali o comunali degli
-abitanti.10
+abitanti.13
 3 I servizi pubblici autorizzati a utilizzare dati dei registri garantiscono, mediante
 adeguate misure organizzative e tecniche, che:
 
@@ -487,7 +492,15 @@ Comunicazione dei dati per altri scopi
 1 L’Ufficio federale può comunicare ai servizi pubblici della Confederazione, dei
 
 Cantoni e dei Comuni come pure a privati dati concernenti le seguenti caratteristiche
-degli edifici allo scopo di armonizzare e coordinare i registri:
+degli edifici e delle abitazioni allo scopo di armonizzare e coordinare i registri:14
+
+11
+12
+13
+14
+
+6
+
 a.
 
 numero dell’edificio dell’Ufficio federale (EGID);
@@ -498,30 +511,27 @@ numero dell’edificio dell’Ufficio federale e nome del Comune;
 
 c.
 
-indirizzo dell’edificio, inclusi il numero postale d’avviamento e il luogo.
-
-2 Con l’accordo esplicito degli uffici cantonali o comunali delle misurazioni catastali
-
-e conformemente alle loro disposizioni, l’Ufficio federale può comunicare ai servizi
-pubblici della Confederazione, dei Cantoni e dei Comuni come pure a privati dati
-
-8
-9
-10
-
-6
-
+indirizzo dell’edificio, inclusi il numero postale d’avviamento e il luogo;
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3381).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
 
 Registro federale degli edifici e delle abitazioni
 
 431.841
 
+d.15 numero dell’abitazione dell’Ufficio federale (EWID);
+e.16 piano;
+f.17 ubicazione (numero fisico dell’abitazione e altre indicazioni).
+2 Con l’accordo esplicito degli uffici cantonali o comunali delle misurazioni catastali
+
+e conformemente alle loro disposizioni, l’Ufficio federale può comunicare ai servizi
+pubblici della Confederazione, dei Cantoni e dei Comuni come pure a privati dati
 concernenti le seguenti caratteristiche degli edifici per scopi diversi da quelli menzionati negli articoli 11 e 12:
 a.
 
@@ -531,13 +541,14 @@ b.
 
 punto di riferimento dell’edificio (coordinate dell’edificio).
 
-3 La scelta di edifici, i cui dati sono resi noti conformemente all’articolo 13, può
+3 La scelta degli edifici i cui dati sono resi noti conformemente ai capoversi 1 e 2
 
-essere limitata unicamente con l’ausilio delle caratteristiche menzionate nel capoverso 1.
+può essere limitata unicamente con l’ausilio delle caratteristiche menzionate nel
+capoverso 1 e della categoria dell’edificio (residenziale/non residenziale).18
 4 L’utilizzazione e la comunicazione degli altri dati del registro per scopi diversi da
-
 quelli menzionati negli articoli 11 e 12, in particolare per il commercio di indirizzi o
 per altri scopi commerciali, sono vietate.
+
 Art. 14
 
 Comunicazione di nomenclature ed elenchi
@@ -551,30 +562,26 @@ Servizi pubblici autorizzati ad accedere ai dati
 1 I seguenti servizi pubblici possono essere collegati al REA, per scopi di statistica,
 
 di ricerca e di pianificazione conformemente all’articolo 11 capoverso 1, con le
-seguenti modalità di accesso secondo l’Allegato:11
-a.12 Ufficio del registro fondiario del diritto fondiario: Tipo B;
-b.13 Ufficio federale di topografia: Tipo B
-c.14 Ufficio federale dello sviluppo territoriale: Tipo A;
-d.15 Ufficio federale delle abitazioni: Tipo A;
-e.16 Ufficio federale dell’energia: Tipo A;
-f.17 Ufficio federale dell’ambiente, delle foreste e del paesaggio: Tipo A;
+seguenti modalità di accesso secondo l’Allegato:19
+a.20 Ufficio del registro fondiario del diritto fondiario: Tipo B;
+b.21 Ufficio federale di topografia: Tipo B
 
-11
-12
-13
-14
 15
 16
 17
+18
+19
+20
+21
 
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
+Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
@@ -588,29 +595,23 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 200
 
 Statistica
 
-g.18 Ufficio federale dell’agricoltura: Tipo A;
-h.19 Ufficio federale di veterinaria: Tipo B.20
+c.22 Ufficio federale dello sviluppo territoriale: Tipo A;
+d.23 Ufficio federale delle abitazioni: Tipo A;
+e.24 Ufficio federale dell’energia: Tipo A;
+f.25 Ufficio federale dell’ambiente26: Tipo A;
+g.27 Ufficio federale dell’agricoltura: Tipo A;
+h.28 Ufficio federale di veterinaria: Tipo B.29
 2 I seguenti servizi pubblici possono essere collegati al REA, per l’esecuzione di
 
 compiti legali, conformemente all’articolo 12 capoverso 1, con le seguenti modalità
-di accesso secondo l’Allegato:21
-a.22 uffici cantonali e comunali di statistica: Tipo F;
-b.23 uffici cantonali e comunali delle costruzioni e della pianificazione: Tipo F;
-c.24 uffici cantonali e comunali del controllo degli abitanti: Tipo E;
-d.25 uffici cantonali e comunali delle misurazioni catastali: Tipo C;
-e.26 uffici cantonali e comunali del registro fondiario: Tipo C;
-f.27 uffici cantonali e comunali di stima: Tipo D;
-g.28 uffici cantonali e comunali per la protezione dell’ambiente: Typ D;
-h.29 uffici cantonali e comunali dell’agricoltura: Tipo D;
-i.30 assicurazioni immobiliari cantonali: Tipo D.31
-3 L’estensione dell’accesso in linea e il diritto di consultare i dati sono disciplinati
+di accesso secondo l’Allegato:30
+a.31 uffici cantonali e comunali di statistica: Tipo F;
+b.32 uffici cantonali e comunali delle costruzioni e della pianificazione: Tipo F;
+c.33 uffici cantonali e comunali del controllo degli abitanti: Tipo E;
+d.34 uffici cantonali e comunali delle misurazioni catastali, compresi tutti i servizi incaricati dell’aggiornamento dai Comuni: Tipo C;
+e.35 uffici cantonali e comunali del registro fondiario: Tipo C;
+f.36 uffici cantonali e comunali di stima: Tipo D;
 
-dettagliatamente nell’allegato.
-
-18
-19
-20
-21
 22
 23
 24
@@ -621,9 +622,24 @@ dettagliatamente nell’allegato.
 29
 30
 31
+32
+33
+34
+35
+36
 
 8
 
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3381).
 Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
@@ -638,31 +654,30 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 200
 (RU 2004 3367).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3399).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3367).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3381).
-Introdotta dal n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3381).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3367).
 
 Registro federale degli edifici e delle abitazioni
 
-Art. 16
-
 431.841
+
+g.37 uffici cantonali e comunali per la protezione dell’ambiente: Typ D;
+h.38 uffici cantonali e comunali dell’agricoltura: Tipo D;
+i.39 assicurazioni immobiliari cantonali: Tipo D.40
+3 L’estensione dell’accesso in linea e il diritto di consultare i dati sono disciplinati
+
+dettagliatamente nell’allegato.
+Art. 16
 
 Emolumenti
 
 1 Per la comunicazione dei dati, l’Ufficio federale riscuote, fatto salvo l’articolo 13
 
-capoverso 2, un emolumento conformemente all’ordinanza del 30 giugno 199332
+capoverso 2, un emolumento conformemente all’ordinanza del 30 giugno 199341
 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative
 della Confederazione.
 2 La comunicazione dei dati e l’accesso in linea al REA sono gratuiti per:
@@ -694,26 +709,24 @@ amministrativi.
 
 Sezione 4: Sicurezza dei dati
 Art. 17
-La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 199333 relativa alla
-legge federale sulla protezione dei dati e dall’ordinanza del 10 giugno 199134 concernente la protezione dei sistemi e delle applicazioni informatiche nell’Amministrazione federale.
+La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 199342 relativa alla
+legge federale sulla protezione dei dati e dall’ordinanza del 10 giugno 199143 concernente la protezione dei sistemi e delle applicazioni informatiche nell’Amministrazione federale.
+37
+38
+39
+40
+41
 
-Disposizioni finali
-Art. 18
+42
+43
 
-Modifica del diritto vigente
-
-L’ordinanza del 30 giugno 199335 sugli emolumenti per le prestazioni di servizi
-statistici delle unità amministrative della Confederazione è modificata come segue:
-Art. 1 cpv. 2
-...
-
-32
-
-33
-34
-
-35
-
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
+(RU 2005 3381).
+Introdotta dal n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3381).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
+(RU 2004 3367).
 [RU 1993 2243, 1995 153 all .1 n. 3, 2000 667. RU 2003 2197 art. 23]. Vedi ora: l’O del
 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle
 unità amministrative della Confederazione (RS 431.09).
@@ -721,26 +734,39 @@ RS 235.11
 [RU 1991 1288, 1993 1962 art. 36 n. 2, 1997 2779 n. II 3, 1999 704 n. II 1.
 AS 2000 1227 all. n. I 2]. Vedi ora: l’O del 26 set. 2003 sull’informatica
 nell’Amministrazione federale (RS 172.010.58 ).
-[RU 1993 2243, 1995 153 all .1 n. 3, 2000 667. RU 2003 2197 art. 23].
 
 9
 
 431.841
-Art. 19
 
 Statistica
+
+Disposizioni finali
+Art. 18
+
+Modifica del diritto vigente
+
+L’ordinanza del 30 giugno 199344 sugli emolumenti per le prestazioni di servizi
+statistici delle unità amministrative della Confederazione è modificata come segue:
+Art. 1 cpv. 2
+...
+Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2000.
 
+44
+
 10
+
+[RU 1993 2243, 1995 153 all .1 n. 3, 2000 667. RU 2003 2197 art. 23].
 
 431.841
 
 Registro federale degli edifici e delle abitazioni
 
-Allegato36
+Allegato45
 (art. 12 e 15)
 
 Accesso in linea ai dati del Registro federale degli edifici
@@ -961,7 +987,7 @@ X
 – = accesso in linea impossibile
 X = accesso in linea
 L’accesso in linea per l’esecuzione di compiti legali è limitato al rispettivo territorio cantonale.
-36
+45
 
 Nuovo testo giusta il n. II dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3381).
@@ -1024,15 +1050,3 @@ X = accesso in linea
 L’accesso in linea per l’esecuzione di compiti legali è limitato al rispettivo territorio cantonale.
 
 12
-
-Registro federale degli edifici e delle abitazioni
-
-431.841
-
-13
-
-431.841
-
-14
-
-Statistica

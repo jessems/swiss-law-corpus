@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und Wohnungsregister"
 short: "GWR-VO"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20050801-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 431.841
 
-vom 31. Mai 2000 (Stand am 26. Juli 2005)
+vom 31. Mai 2000 (Stand am 1. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3bis des Bundesstatistikgesetzes vom
@@ -84,9 +84,11 @@ Gebäudedefinition
 1 Gebäude sind auf Dauer angelegte, mit dem Boden fest verbundene Bauten, die
 
 Wohnzwecken oder Zwecken der Arbeit, der Ausbildung, der Kultur oder des Sportes dienen.
-2 Jeder Gebäudeteil zählt als selbstständiges Gebäude, wenn ein eigener Zugang von
+2 Bei Doppel-, Gruppen- und Reihenhäusern zählt jedes Gebäude als selbständig,
 
-aussen und eine Brandmauer zwischen den Gebäudeteilen existiert.
+wenn es einen eigenen Zugang von aussen hat und wenn zwischen den Gebäuden
+eine senkrechte, vom Erdgeschoss bis zum Dach reichende tragende Trennmauer
+besteht.2
 Art. 4
 
 Registrierte Gebäude und Wohnungen
@@ -102,12 +104,17 @@ sowie projektierte Bauwerke im GWR führen.
 Bundesamt im GWR alle Gebäude, soweit ihm die entsprechenden Daten nach Artikel 8 verfügbar gemacht werden.
 4 Militärische Objekte, Bauten und Einrichtungen, die der Anlageschutzverordnung
 
-vom 2. Mai 19902 unterstehen, dürfen im GWR nicht erfasst und bearbeitet werden.
+vom 2. Mai 19903 unterstehen, dürfen im GWR nicht erfasst und bearbeitet werden.
 Art. 5
 
 Registrierte Merkmale
 
 1 Das Bundesamt führt im GWR die folgenden Gebäudemerkmale:
+
+2
+3
+
+2
 
 a.
 
@@ -150,6 +157,12 @@ j.
 
 Baujahr oder Bauperiode;
 
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+SR 510.518.1
+
+Eidgenössisches Gebäude- und Wohnungsregister
+
 k.
 
 Jahr oder Periode der letzten Renovation;
@@ -158,15 +171,9 @@ l.
 
 Abbruchjahr des Gebäudes;
 
+431.841
+
 m. Fläche des Gebäudegrundrisses;
-2
-
-2
-
-SR 510.518.1
-
-Eidgenössisches Gebäude- und Wohnungsregister
-
 n.
 
 Anzahl Geschosse;
@@ -187,9 +194,7 @@ r.
 
 Energieträger für die Warmwasseraufbereitung;
 
-431.841
-
-s.3 Angaben für die Bau- und Wohnbaustatistik gemäss Anhang zur Verordnung vom 30. Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes.
+s.4 Angaben für die Bau- und Wohnbaustatistik gemäss Anhang zur Verordnung vom 30. Juni 19935 über die Durchführung von statistischen Erhebungen des Bundes.
 2 Das Bundesamt führt im GWR die folgenden Wohnungsmerkmale:
 
 a.
@@ -208,10 +213,8 @@ d.
 
 Stockwerk der Wohnung;
 
-e.
-
-Lokalisierung der Wohnung (Eingangsnummer und andere Angaben);
-
+e.6 Lokalisierung der Wohnung (physische Wohnungsnummer und andere
+Angaben);
 f.
 
 Nutzungsart der Wohnung (dauernd/zeitweise);
@@ -230,6 +233,10 @@ Fixe Kocheinrichtung in der Wohnung.
 
 3 Im Weiteren kann das Bundesamt folgende Hilfsmerkmale im GWR führen:
 
+4
+5
+6
+
 a.
 
 Gebäude- und Wohnungsidentifikatoren von öffentlichen und privaten Verwaltungsstellen;
@@ -243,17 +250,24 @@ c.
 Kennzeichen für statistische Erhebungen und Zusatzdaten für die Führung
 des GWR.
 
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+SR 431.012.1
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+
+3
+
+431.841
 Art. 6
+
+Statistik
 
 Quellen
 
 1 Für die Erhebung der im GWR gespeicherten Daten dürfen die folgenden Quellen
 
 verwendet werden:
-
-3
-4
-
 a.
 
 Baubewilligungs- und Bauabnahmedossiers der Kantone und Gemeinden;
@@ -270,16 +284,7 @@ d.
 
 Verwaltungsregister der kantonalen Gebäudeversicherungen;
 
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
-SR 431.012.1
-
-3
-
-431.841
 e.
-
-Statistik
 
 Datensammlungen der Post, der Fernmeldedienste und der industriellen
 Werke;
@@ -319,13 +324,16 @@ Stelle.
 
 GWR notwendigen Angaben, soweit diese dem Bundesamt nicht aus einem im
 Sinne von Artikel 2 anerkannten Register oder aus anderen Quellen bekannt sind.
-3 Angaben zu Neubauten, Umbauten und Abbrüchen werden aufgrund der Baube-
+3 Angaben zu Neubauten, Umbauten und Abbrüchen werden aufgrund der Bau-
 
-willigungs- und Bauabnahmeverfahren in den Kantonen und Gemeinden in Koordination mit der Bau- und Wohnbaustatistik des Bundesamtes erhoben.
+bewilligungs- und Bauabnahmeverfahren in den Kantonen und Gemeinden in Koordination mit der Bau- und Wohnbaustatistik des Bundesamtes erhoben.
 4 Unter Berücksichtigung der Datenlage in den Kantonen und Gemeinden kann das
 
 Bundesamt die Nachführung folgender Gebäude- und Wohnungsmerkmale als
 fakultativ erklären:
+
+4
+
 a.
 
 Gebäudenummer des Kantons oder der Gemeinde;
@@ -343,10 +351,12 @@ d.
 
 Wohnungsnummer des Kantons oder der Gemeinde;
 
-e.
+Eidgenössisches Gebäude- und Wohnungsregister
 
-Lokalisierung der Wohnung (Eingangsnummer und andere Angaben).
+431.841
 
+e.7 Lokalisierung der Wohnung (physische Wohnungsnummer und andere
+Angaben).
 5 Das
 
 Bundesamt unterstützt die Gemeinden bei ihrer Aufgabe und definiert in
@@ -359,13 +369,6 @@ Schnittstellen
 
 technischen Rahmenbedingungen für den elektronischen Austausch von Daten
 sowie den Aufbau entsprechender Schnittstellen.
-
-4
-
-Eidgenössisches Gebäude- und Wohnungsregister
-
-431.841
-
 2 Das Bundesamt definiert die notwendigen Überprüfungen und Qualitätsstandards
 
 für die elektronische Datenübernahme aus den im Sinne von Artikel 2 anerkannten
@@ -378,7 +381,7 @@ Grundsätze
 
 1 Die Verwendung und Weitergabe der Registerdaten richtet sich nach den Bestim-
 
-mungen des BStatG sowie des Bundesgesetzes vom 19. Juni 19925 über den Datenschutz.
+mungen des BStatG sowie des Bundesgesetzes vom 19. Juni 19928 über den Datenschutz.
 2 Für die Verwendung und Weitergabe der in das eidgenössische GWR übernomme-
 
 nen Daten gelten die Bestimmungen der Artikel 10–16, unabhängig davon, aus welcher Datenquelle die Daten in das GWR übernommen worden sind.
@@ -405,7 +408,20 @@ Hochrechnungen im Rahmen statistischer Teilerhebungen durchführen.
 3 Das Bundesamt kann ferner nach Artikel 4 des BStatG statistische Informationen
 
 mit Daten des GWR ergänzen.
+
+7
+8
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+SR 235.1
+
+5
+
+431.841
 Art. 11
+
+Statistik
 
 Weitergabe der Daten für Zwecke der Statistik, Forschung
 und Planung
@@ -416,27 +432,13 @@ den Statistik- und Forschungsstellen des Bundes sowie den statistischen
 Ämtern der Kantone und Gemeinden die Durchführung von statistischen Arbeiten
 zu ermöglichen, kann das Bundesamt die im GWR erfassten Daten, mit Ausnahme
 der Hilfsmerkmale nach Artikel 5 Absatz 3 Buchstaben a und c dieser Verordnung,
-nach Artikel 19 des BStatG bekannt geben oder für diese Daten einen OnlineZugriff erlauben.6
+nach Artikel 19 des BStatG bekannt geben oder für diese Daten einen OnlineZugriff erlauben.9
 
 2 Das Bundesamt kann die im GWR erfassten Daten, mit Ausnahme der Hilfsmerk-
 
 male nach Artikel 5 Absatz 3 Buchstaben a und c, übrigen Amtsstellen des Bundes,
-
-5
-6
-
-SR 235.1
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
-
-5
-
-431.841
-
-Statistik
-
 der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung
-und Planung nach Artikel 19 des BStatG bekannt geben.7
+und Planung nach Artikel 19 des BStatG bekannt geben.10
 3 Die Benutzerinnen und Benutzer von Registerdaten nach Absatz 2 sind verpflich-
 
 tet, nach Beendigung der Arbeiten die zur Verfügung gestellten Daten dem Bundesamt zurückzugeben oder deren Vernichtung dem Bundesamt schriftlich zu bestätigen.
@@ -448,11 +450,11 @@ Weitergabe der Daten zum Vollzug gesetzlicher Aufgaben
 
 zu erleichtern, kann das Bundesamt die für ihr Gebiet im GWR erfassten Daten, mit
 Ausnahme der Hilfsmerkmale nach Artikel 5 Absatz 3 Buchstaben a und c, bekannt
-geben oder für diese Daten einen Online-Zugriff erlauben.8
+geben oder für diese Daten einen Online-Zugriff erlauben.11
 2 Zur Führung kantonaler oder kommunaler Einwohnerregister können die Gebäude-
 
 und Wohnungsmerkmale des Typs E gemäss Anhang in die Einwohnerregister
-übernommen werden.9
+übernommen werden.12
 3 Die zur Verwendung von Registerdaten befugten Amtsstellen stellen durch geeig-
 
 nete organisatorische und technische Massnahmen sicher, dass:
@@ -474,7 +476,28 @@ die Anforderungen des Datenschutzes gewährleistet sind.
 
 Verwendung der Daten richtet sich im Übrigen nach den massgebenden
 Bestimmungen der Kantone und Gemeinden.
+
+9
+10
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3381).
+
+Eidgenössisches Gebäude- und Wohnungsregister
+
 Art. 13
+
+431.841
 
 Weitergabe der Daten zu anderen Zwecken
 
@@ -491,28 +514,15 @@ Gemeindenummer des Bundesamtes und Gemeindename;
 
 c.
 
-Adresse des Gebäudes inklusive Postleitzahl und Ort.
+Adresse des Gebäudes inklusive Postleitzahl und Ort;
 
+d.13 Wohnungsnummer des Bundesamtes (EWID);
+e.14 Stockwerk der Wohnung;
+f.15 Lokalisierung der Wohnung (physische Wohnungsnummer und andere
+Angaben).
 2 Das Bundesamt kann mit ausdrücklicher Einwilligung der kantonalen bzw. kom-
 
-munalen Vermessungsämtern und entsprechend deren Bestimmungen den Amtsstellen des Bundes, der Kantone und der Gemeinden sowie Privaten Daten von fol7
-8
-9
-
-6
-
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3381).
-
-Eidgenössisches Gebäude- und Wohnungsregister
-
-431.841
-
-genden Gebäudemerkmalen für andere als die in den Artikeln 11 und 12 genannten
+munalen Vermessungsämtern und entsprechend deren Bestimmungen den Amtsstellen des Bundes, der Kantone und der Gemeinden sowie Privaten Daten von folgenden Gebäudemerkmalen für andere als die in den Artikeln 11 und 12 genannten
 Zwecke bekannt geben:
 a.
 
@@ -522,9 +532,11 @@ b.
 
 Referenzpunkt des Gebäudes (Gebäudekoordinaten).
 
-3 Die Auswahl von Gebäuden, von welchen Daten nach Artikel 13 bekannt gegeben
+3 Die Auswahl von Gebäuden, von welchen Daten nach den Absätzen 1 und 2
 
-werden, darf nur unter Zuhilfenahme der in Absatz 1 genannten Merkmale eingeschränkt werden.
+bekannt gegeben werden, darf nur unter Zuhilfenahme der in Absatz 1 genannten
+Merkmale sowie der Gebäudekategorie (Wohnen/Nicht-Wohnen) eingeschränkt
+werden.16
 4 Die Verwendung und Weitergabe der übrigen Registerdaten für andere als die in
 
 den Artikeln 11 und 12 genannten Zwecke, insbesondere für den Adresshandel oder
@@ -536,7 +548,27 @@ Weitergabe von Nomenklaturen und Verzeichnissen
 Das Bundesamt kann Amtsstellen des Bundes, der Kantone und der Gemeinden
 sowie Privaten die im GWR verwendeten Nomenklaturen und Verzeichnisse auf
 Papier oder Datenträger abgeben.
+
+13
+14
+15
+16
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+
+7
+
+431.841
 Art. 15
+
+Statistik
 
 Zugriffsberechtigte Amtsstellen
 
@@ -566,19 +598,14 @@ Bundesamt für Energie: Typ A;
 
 f.
 
-Bundesamt für Umwelt, Wald und Landschaft: Typ A;
+Bundesamt für Umwelt17: Typ A;
 
-g.10 Bundesamt für Landwirtschaft: Typ A;
-h.11 Bundesamt für Veterinärwesen: Typ A.12
+g.18 Bundesamt für Landwirtschaft: Typ A;
+h.19 Bundesamt für Veterinärwesen: Typ A.20
 2 Zum Vollzug gesetzlicher Aufgaben nach Artikel 12 Absatz 1 können folgende
 
 Amtsstellen mit folgenden Zugriffsmöglichkeiten gemäss Anhang an das GWR
 angeschlossen werden:
-
-10
-11
-12
-
 a.
 
 kantonale und kommunale statistische Ämter: Typ F;
@@ -587,26 +614,13 @@ b.
 
 kantonale und kommunale Bau- und Planungsämter: Typ F;
 
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3381).
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3381).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
-
-7
-
-431.841
-
-Statistik
-
 c.
 
 kantonale und kommunale Einwohnerkontrollen: Typ E;
 
-d.
+d.21
 
-kantonale und kommunale Vermessungsämter: Typ C;
+kantonale und kommunale Vermessungsämter sowie die für die Nachführung durch die Gemeinden beauftragten Stellen: Typ C;
 
 e.
 
@@ -620,8 +634,41 @@ g.
 
 kantonale und kommunale Umweltschutzämter: Typ D;
 
-h.13 kantonale und kommunale Landwirtschaftsämter: Typ D;
-i.14 kantonale Gebäudeversicherungen: Typ D.15
+h.22 kantonale und kommunale Landwirtschaftsämter: Typ D;
+i.23 kantonale Gebäudeversicherungen: Typ D.24
+
+17
+18
+19
+20
+21
+22
+23
+24
+
+8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3381).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3381).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3399).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3381).
+Eingefügt durch Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 3381).
+Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3367).
+
+Eidgenössisches Gebäude- und Wohnungsregister
+
+431.841
+
 3 Der Umfang des Online-Zugriffs und der Berechtigung zur Dateneinsicht im Ein-
 
 zelnen sind im Anhang festgelegt.
@@ -631,7 +678,7 @@ Gebühren
 
 1 Für die Weitergabe von Daten erhebt das Bundesamt unter Vorbehalt von Arti-
 
-kel 13 Absatz 2 eine Gebühr nach der Verordnung vom 30. Juni 199316 über die
+kel 13 Absatz 2 eine Gebühr nach der Verordnung vom 30. Juni 199325 über die
 Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 2 Die Weitergabe von Daten und der Online-Zugriff auf das GWR sind kostenlos
 
@@ -663,39 +710,34 @@ wenn sie zur Harmonisierung und Koordination von Verwaltungsregistern verwendet 
 4. Abschnitt: Datensicherheit
 Art. 17
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199317 zum Bundesgesetz über den Datenschutz und der Verordnung vom 10. Juni
-13
-14
-15
-16
+199326 zum Bundesgesetz über den Datenschutz und der Verordnung vom 10. Juni
+199127 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung.
 
-17
+25
 
-8
+26
+27
 
-Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3381).
-Eingefügt durch Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
-(AS 2005 3381).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3367).
 [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667]. Siehe heute: die V vom
 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen
 von Verwaltungseinheiten des Bundes (SR 431.09).
 SR 235.11
+[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1997 2779 Ziff. II 3, 1999 704 Ziff. II 1,
+2000 1227 Anhang Ziff. I 2]. Siehe heute die V vom 26. Sept. 2003 über
+die Informatik und Telekommunikation in der Bundesverwaltung (SR 172.010.58).
 
-Eidgenössisches Gebäude- und Wohnungsregister
+9
 
 431.841
 
-199118 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung.
+Statistik
 
 5. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 30. Juni 199319 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird wie folgt geändert:
+Die Verordnung vom 30. Juni 199328 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 19
@@ -704,22 +746,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2000 in Kraft.
 
-18
+28
 
-19
+10
 
-[AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1997 2779 Ziff. II 3, 1999 704 Ziff. II 1,
-2000 1227 Anhang Ziff. I 2]. Siehe heute die V vom 26. Sept. 2003 über
-die Informatik und Telekommunikation in der Bundesverwaltung (SR 172.010.58).
 [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667, 2003 2197 Art. 23].
-
-9
 
 431.841
 
-Statistik
+Eidgenössisches Gebäude- und Wohnungsregister
 
-Anhang20
+Anhang29
 (Art. 12 und 15)
 
 Online-Zugriff auf die Daten
@@ -938,22 +975,22 @@ X
 X = Online-Zugriff
 Der Online-Zugriff zum Vollzug gesetzlicher Aufgaben ist begrenzt auf das jeweilige
 Kantonsgebiet.
-20
-
-10
+29
 
 Fassung gemäss Ziff. II der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3381).
 
-431.841
+11
 
-Eidgenössisches Gebäude- und Wohnungsregister
+431.841
 
 Zweck des Zugriffes
 
 Anzahl Zimmer
 Fläche der Wohnung
 Fixe Kocheinrichtung
+
+Statistik
 
 Statistik, Forschung
 und Planung (Art. 11)
@@ -1001,10 +1038,4 @@ X = Online-Zugriff
 Der Online-Zugriff zum Vollzug gesetzlicher Aufgaben ist begrenzt auf das jeweilige
 Kantonsgebiet.
 
-11
-
-431.841
-
 12
-
-Statistik
