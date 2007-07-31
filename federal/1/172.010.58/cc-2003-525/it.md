@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/525"
 title: "Ordinanza del 26 settembre 2003 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20031001-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 26 settembre 2003 (Stato 21 ottobre 2003)
+del 26 settembre 2003 (Stato 1° agosto 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -39,11 +39,10 @@ Campo d’applicazione
 1 La presente ordinanza si applica alle unità amministrative dell’Amministrazione
 
 federale centrale di cui all’articolo 2 capoversi 1 e 2 LOGA.
-2 Fatte salve disposizioni di diverso tenore previste dal diritto federale in materia
+2 Fatte salve disposizioni di diverso tenore previste dal diritto federale in materia di
 
-di organizzazione, le autorità e i servizi seguenti possono impegnarsi mediante
-un accordo a rispettare la presente ordinanza e le prescrizioni e direttive che ne
-derivano:
+organizzazione, le autorità e i servizi seguenti possono impegnarsi mediante un
+accordo a rispettare la presente ordinanza e le prescrizioni e direttive che ne derivano:
 a.
 
 unità amministrative decentrate dell’Amministrazione federale (art. 2 cpv. 3
@@ -61,8 +60,7 @@ all’Amministrazione federale, ma a cui sono affidati compiti amministrativi
 
 d.
 
-istituzioni con scopi pubblici vicine all’amministrazione, che intendono
-usufruire di prestazioni di servizio di fornitori interni di cui all’articolo 20.
+istituzioni con scopi pubblici vicine all’amministrazione, che intendono usufruire di prestazioni di servizio di fornitori interni di cui all’articolo 20.
 
 RU 2003 3687
 1
@@ -74,9 +72,10 @@ RS 172.010
 
 Organizzazione dell’Amministrazione federale
 
-3 Le direttive informatiche definite dalla presente ordinanza non si applicano
-all’informatica dei sistemi d’arma, né ai sistemi di condotta e d’impiego dell’esercito.
+3 Le
 
+direttive informatiche definite dalla presente ordinanza non si applicano
+all’informatica dei sistemi d’arma, né ai sistemi di condotta e d’impiego dell’esercito.
 Art. 3
 
 Definizioni
@@ -107,9 +106,7 @@ il controlling informatico.
 
 metodi per l’impiego della TIC nell’Amministrazione federale sulla base delle linee
 direttrici informatiche dell’Amministrazione federale.
-3 I processi informatici stabiliscono le modalità di svolgimento dei compiti informa-
-
-tici.
+3 I processi informatici stabiliscono le modalità di svolgimento dei compiti informatici.
 4 Le architetture e norme in materia informatica, comprese l’architettura e le norme
 
 di sicurezza, determinano il quadro tecnico e organizzativo dei sistemi informatici,
@@ -119,12 +116,14 @@ in particolare i requisiti posti ai fini della loro interoperatività ed economi
 sicurezza informatica comprende misure di protezione dell’integrità e
 dell’accessibilità dei sistemi informatici, nonché misure di protezione del carattere
 confidenziale, dell’integrità, dell’accessibilità e della verificabilità dei dati memorizzati, elaborati e trasferiti in questi sistemi.
+
 6 Il controlling informatico comprende l’acquisizione, la preparazione, l’esame e
 l’interpretazione di informazioni atte a gestire l’impiego della TIC.
 7 Per prestazione interdipartimentale s’intende una prestazione TIC designata come
 tale dal Consiglio informatico della Confederazione (CIC), che viene offerta dallo
 stesso fornitore a tutti i beneficiari di prestazioni.
 8 Un programma informatico comprende diversi progetti informatici coordinati fra
+
 loro e dotati di una finalità comune.
 9 La sicurezza delle informazioni comprende misure di protezione delle infrastrutture
 
@@ -149,8 +148,8 @@ Obiettivi
 
 strazione federale.
 2 L’impiego della TIC è conforme ai principi d’opportunità, economicità e facilità
-d’uso per l’utente.
 
+d’uso per l’utente.
 Art. 5
 
 Gestione dell’impiego della TIC
@@ -205,7 +204,6 @@ misure di sicurezza.
 3
 
 172.010.58
-
 Art. 9
 
 Organizzazione dell’Amministrazione federale
@@ -229,10 +227,12 @@ Stato maggiore speciale per la sicurezza delle informazioni
 
 per la sicurezza delle informazioni, composto di rappresentanti dell’Amministrazione federale, dei Cantoni e dell’economia.
 2 Lo stato maggiore speciale coadiuva gli organi direttivi supremi della politica e
+
 dell’economia nella gestione di crisi dovute a gravi perturbazioni dell’infrastruttura
 delle informazioni.
 3 Esso è diretto dal delegato per la strategia informatica.
 4 Lo stato maggiore speciale adotta un proprio regolamento interno, nel quale sono
+
 disciplinati i dettagli della sua organizzazione e del suo lavoro.
 
 Capitolo 2: Organizzazione e competenze
@@ -244,8 +244,7 @@ Art. 11
 
 Consiglio informatico della Confederazione (CIC)
 
-Il CIC ha la responsabilità strategica globale della TIC nell’Amministrazione
-federale.
+Il CIC ha la responsabilità strategica globale della TIC nell’Amministrazione federale.
 Art. 12
 
 Organizzazione del CIC
@@ -263,9 +262,9 @@ il segretario generale del DFF.
 
 2 Il segretario generale del DFF ne assume la presidenza.
 3 Il CIC decide se altre unità, che si impegnano a rispettare la presente ordinanza e le
+
 prescrizioni e direttive che ne derivano, possono designare un rappresentante con
 diritto di voto in seno al CIC.
-
 4
 
 Informatica e telecomunicazione
@@ -363,8 +362,8 @@ istituire una Conferenza dei beneficiari di prestazioni.
 Organizzazione dell’Amministrazione federale
 
 5 Esso può delegare decisioni di secondaria importanza, in particolare riguardanti
-deroghe alle direttive informatiche, requisiti per l’esercizio della TIC o lo svolgimento di progetti e programmi, ai seguenti organi o servizi:
 
+deroghe alle direttive informatiche, requisiti per l’esercizio della TIC o lo svolgimento di progetti e programmi, ai seguenti organi o servizi:
 a.
 
 al Comitato per la sicurezza informatica (C-SI);
@@ -426,8 +425,7 @@ sicurezza concrete da adottare;
 
 b.
 
-accertare, quale organo peritale incaricato da un dipartimento, dalla Cancelleria federale o dal CIC, i fatti legati a incidenti presunti o avvenuti in
-relazione alla sicurezza.
+accertare, quale organo peritale incaricato da un dipartimento, dalla Cancelleria federale o dal CIC, i fatti legati a incidenti presunti o avvenuti in relazione alla sicurezza.
 
 4 L’OSIC collabora con servizi esterni all’Amministrazione federale.
 
@@ -443,14 +441,18 @@ Organizzazione del C-SI
 1 Sono membri con diritto di voto del C-SI gli incaricati della sicurezza informatica
 
 dei dipartimenti e della Cancelleria federale.
+
+6
+
+Informatica e telecomunicazione
+
+172.010.58
+
 2 Sono membri con voto consultivo i rappresentanti:
 
 a.
-6
 
 del Controllo federale delle finanze;
-
-Informatica e telecomunicazione
 
 b.
 
@@ -474,9 +476,12 @@ dell’Ufficio federale delle costruzioni e della logistica (UFCL);
 
 g.
 
-dell’Incaricato federale della protezione dei dati.
+dell’Incaricato federale della protezione dei dati e della trasparenza2;
 
-172.010.58
+h.3
+
+dell’organo di coordinamento per la protezione delle informazioni in seno
+alla Confederazione.
 
 3 Il C-SI è diretto dall’Incaricato della sicurezza informatica della Confederazione.
 4 Il C-SI si riunisce periodicamente o per ordine del CIC o su richiesta di uno dei
@@ -489,20 +494,40 @@ votazione.
 
 Egli decide in caso di parità.
 7 Ogni membro votante e l’OSIC possono sottoporre le decisioni del C-SI al CIC.
-Quest’ultimo le può modificare o annullare.
 
+Quest’ultimo le può modificare o annullare.
 Art. 17
 
 Compiti del C-SI
 
 1 Il C-SI consiglia il CIC in materia di sicurezza informatica.
 2 Esso prende posizione, all’indirizzo del CIC, su direttive in materia di sicurezza
+
 informatica.
 3 Esso decide sulle richieste dei dipartimenti, della Cancelleria federale e delle unità
 
 amministrative in relazione all’attribuzione di diritti e mandati rilevanti dal profilo
 della sicurezza, in particolare riguardo a firewall, diritti d’accesso e privilegi.
+3bis Esso coordina le proprie attività con l’organo di coordinamento per la protezione
+delle informazioni in seno alla Confederazione.4
 4 Esso comunica senza indugio le sue decisioni al CIC.
+
+2
+3
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotta dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
+(RS 510.411).
+Introdotto dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
+(RS 510.411).
+
+7
+
+172.010.58
+
+Organizzazione dell’Amministrazione federale
 
 Sezione 2: Beneficiari di prestazioni
 Art. 18
@@ -523,27 +548,24 @@ Compiti dei beneficiari di prestazioni
 1 I beneficiari di prestazioni impiegano la TIC in maniera economica e allestiscono
 
 un preventivo corrispondente.
-
-7
-
-172.010.58
-
-Organizzazione dell’Amministrazione federale
-
 2 Essi concludono con i fornitori di prestazioni accordi di progetti e prestazioni e
+
 approntano un portafoglio dei loro studi, progetti e applicazioni (portafoglio informatico).
-3 Essi assicurano mediante un adeguato controlling che i servizi superiori dispongano in ogni momento delle necessarie informazioni in materia di direzione e gestione.
+Essi assicurano mediante un adeguato controlling che i servizi superiori dispongano in ogni momento delle necessarie informazioni in materia di direzione e gestione.
+
+3
 
 Sezione 3: Fornitori di prestazioni interni
 Art. 20
-1 Ogni
 
 Principi
-dipartimento dispone al massimo di un proprio fornitore di prestazioni
 
-interno.
-2 I fornitori di prestazioni interni sono responsabili del rispetto delle direttive informatiche e delle decisioni del CIC e dei dipartimenti nel loro settore di competenza.
+1 Ogni dipartimento dispone al massimo di un proprio fornitore di prestazioni inter-
 
+no.
+2 I fornitori di prestazioni interni sono responsabili del rispetto delle direttive infor-
+
+matiche e delle decisioni del CIC e dei dipartimenti nel loro settore di competenza.
 Art. 21
 
 Compiti dei fornitori di prestazioni interni
@@ -553,10 +575,11 @@ Compiti dei fornitori di prestazioni interni
 zioni TIC conformemente ai relativi accordi di prestazioni e progetti.
 2 Essi tengono una contabilità analitica (CA).
 3 D’intesa con il loro dipartimento, essi possono offrire le loro prestazioni anche ad
+
 altre unità amministrative e istituzioni con scopi pubblici vicine all’amministrazione.
 4 I fornitori di prestazioni interni tengono un inventario dei mezzi TIC e lo mettono a
-disposizione dell’OSIC.
 
+disposizione dell’OSIC.
 Art. 22
 
 Organizzazione della Conferenza dei gestori informatici (CGI)
@@ -565,9 +588,16 @@ Organizzazione della Conferenza dei gestori informatici (CGI)
 
 fornitori di prestazioni interni dei dipartimenti e della Cancelleria federale, designati
 appositamente quali membri con diritto di voto.
+8
+
+Informatica e telecomunicazione
+
+172.010.58
+
 2 Il direttore dell’Ufficio federale dell’informatica e della telecomunicazione (UFIT)
 ne assume la presidenza.
 3 La CGI decide se altre unità, che si impegnano a rispettare la presente ordinanza e
+
 le prescrizioni e direttive che ne derivano, possono designare un rappresentante con
 diritto di voto in seno alla CGI.
 4 Sono membri con voto consultivo i rappresentanti:
@@ -584,15 +614,9 @@ dell’UFCL.
 
 diritto di voto.
 6 Essa decide a maggioranza semplice dei membri presenti. Il presidente non vota.
+
 Egli decide in caso di parità.
-
-8
-
-Informatica e telecomunicazione
-
 Art. 23
-
-172.010.58
 
 Compiti della CGI
 
@@ -613,18 +637,31 @@ Procedura
 
 1 La procedura d’acquisizione di prestazioni TIC da fornitori esterni è retta dalla
 
-legge federale del 16 dicembre 19942 sugli acquisti pubblici (LAPub) e dalla relativa
-ordinanza, come pure dall’ordinanza del 14 dicembre 19983 sulla gestione immobiliare e la logistica della Confederazione. L’UFCL emana, d’intesa con l’OSIC,
+legge federale del 16 dicembre 19945 sugli acquisti pubblici (LAPub) e dalla relativa
+ordinanza, come pure dall’ordinanza del 14 dicembre 19986 sulla gestione immobiliare e la logistica della Confederazione. L’UFCL emana, d’intesa con l’OSIC,
 direttive specifiche.
 2 I fornitori di prestazioni interni non sono considerati offerenti ai sensi della legisla-
 
 zione in materia di acquisti. Essi possono tuttavia essere invitati a presentare pure
 un’offerta nell’ambito di una procedura d’acquisto. Il committente specifica questa
 possibilità nel bando di concorso.
-3 I committenti scelgono la variante con il rapporto più conveniente costi-utilitàrischi. Se la commessa è aggiudicata a un fornitore di prestazioni interno, sono
+3 I committenti scelgono la variante con il rapporto più conveniente costi-utilità-
+
+rischi. Se la commessa è aggiudicata a un fornitore di prestazioni interno, sono
 applicabili per analogia gli articoli 27–35 LAPub sui rimedi giuridici.
 
+5
+6
+
+RS 172.056.1
+RS 172.010.21
+
+9
+
+172.010.58
 Art. 25
+
+Organizzazione dell’Amministrazione federale
 
 Contratti modello
 
@@ -640,17 +677,6 @@ Confederazione.
 3 Il CIC, i dipartimenti e la Cancelleria federale possono proporre al Controllo delle
 
 finanze singoli oggetti ai fini della revisione informatica.
-2
-3
-
-RS 172.056.1
-RS 172.010.21
-
-9
-
-172.010.58
-
-Organizzazione dell’Amministrazione federale
 
 Capitolo 3: Disposizioni finali
 Art. 27
@@ -669,7 +695,6 @@ La presente ordinanza entra in vigore il 1° ottobre 2003.
 Informatica e telecomunicazione
 
 172.010.58
-
 Allegato
 (art. 27)
 
@@ -678,16 +703,16 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-ordinanza del 23 febbraio 20004 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
+ordinanza del 23 febbraio 20007 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
 
 2.
 
-istruzioni del Consiglio federale del 23 febbraio 20005 concernenti l’informatica e la telecomunicazione nell’Amministrazione federale.
+istruzioni del Consiglio federale del 23 febbraio 20008 concernenti l’informatica e la telecomunicazione nell’Amministrazione federale.
 
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza dell’11 dicembre 20006 sull’organizzazione
+1. Ordinanza dell’11 dicembre 20009 sull’organizzazione
 del Dipartimento federale delle finanze
 Art. 8
 ...
@@ -696,20 +721,20 @@ Art. 21
 Art. 22
 ....
 
-2. Ordinanza del 30 giugno 19937 sull’organizzazione
+2. Ordinanza del 30 giugno 199310 sull’organizzazione
 della statistica federale
 Art. 10 cpv. 2
 ...
 
-4
-5
-6
 7
+8
+9
+10
 
 [RU 2000 1227]
 [FF 2000 2549]
-RS 172.215.1. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-RS 431.011. La modificazione qui appresso è stata inserita nell'O menzionata.
+RS 172.215.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 431.011. La modifica qui appresso è inserita nell’O menzionata.
 
 11
 
@@ -717,33 +742,34 @@ RS 431.011. La modificazione qui appresso è stata inserita nell'O menzionata.
 
 Organizzazione dell’Amministrazione federale
 
-3. Ordinanza del 13 gennaio 19998 sul censimento federale della
+3. Ordinanza del 13 gennaio 199911 sul censimento federale della
 popolazione del 2000
 Art. 25 cpv. 3
 ...
 
-4. Ordinanza del 30 giugno 19939 sul registro delle imprese
+4. Ordinanza del 30 giugno 199312 sul registro delle imprese
 e degli stabilimenti
 Art. 15
 ...
 
-5. Ordinanza del 7 dicembre 199810 sui dati agricoli
+5. Ordinanza del 7 dicembre 199813 sui dati agricoli
 Art. 19
 ...
 
-6. Ordinanza del 16 marzo 199811 sull’Ufficio di comunicazione
+6. Ordinanza del 16 marzo 199814 sull’Ufficio di comunicazione
 in materia di riciclaggio di denaro (OURD)
 Art. 17 cpv. 1
 ...
 
-8
-9
-10
 11
+12
+13
+14
 
 12
 
-RS 431.112.1. La modificazione qui appresso è stata inserita nell'O menzionata.
-RS 431.903. La modificazione qui appresso è stata inserita nell'O menzionata.
-RS 919.117.71. La modificazione qui appresso è stata inserita nell'O menzionata.
-RS 955.23. La modificazione qui appresso è stata inserita nell'O menzionata.
+RS 431.112.1. La modifica qui appresso è inserita nell’O menzionata.
+RS 431.903. La modifica qui appresso è inserita nell’O menzionata.
+RS 919.117.71. La modifica qui appresso è inserita nell’O menzionata.
+[RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362.
+RU 2004 4181 art. 30].
