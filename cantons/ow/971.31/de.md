@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "971.31"
 title: "Tourismusverordnung"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/64952/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/64953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12559"
 format: "pdf"
 ---
@@ -157,31 +157,34 @@ Tourismusabgaben beauftragten Organe kann innert 20 Tagen schriftlich
 und begründet beim Einwohnergemeinderat Beschwerde erhoben werden.
 2
 
-Gegen Verfügungen oder Entscheide des Einwohnergemeinderates oder
-des zuständigen Departementes kann innert 20 Tagen beim Regierungsrat
-Beschwerde erhoben werden. Die Beschwerde muss schriftlich erfolgen und
-einen Antrag mit einer Begründung enthalten.
+...4
+
 Art. 8
 
 Aufhebung bisherigen Rechts
 
 Art. 16a bis 16f der Vollziehungsverordnung zum Gastwirtschaftsgesetz vom
-27. Oktober 19714 werden aufgehoben.
+27. Oktober 19715 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.5 Sie
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.6 Sie
 unterliegt dem fakultativen Referendum.
 
 1
+
 2
 3
 4
 5
+6
 
-LB XXIV, 369
-LB XXIV, 361
-Art. 76 Steuergesetz (LB XXIII, 155)
+LB XXIV, 369; geändert durch das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
+GDB 971.3
+Art. 76 Steuergesetz (GDB 641.4)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 47.)
 LB XIII, 399, XV, 169, und XIX, 345
 Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
