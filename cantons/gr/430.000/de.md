@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung im Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46747/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/46749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -149,7 +149,7 @@ die kantonale Berufsberatungskommission. Sie berät das Departement in Fragen de
 
 2 Die Regierung kann bei Bedarf weitere Kommissionen bestellen.
 3 Näheres bestimmt die Regierung in den Ausführungsbestimmungen. 11
-4 ... 12
+4 .... 12
 
 III.
 Art.
@@ -798,23 +798,17 @@ Grundsatz
 Ein Kantonsbeitrag wird in der Regel nur gewährt, wenn auch der Bund einen Beitrag ausrichtet.
 Art.
 
-48
-
-Stipendien
-
-1 Der Kanton gewährt Stipendien für die Aus- und Weiterbildung. Er kann auch Beiträge an die Ausbildung in Berufen
-
-gewähren, die dem Bundesgesetz nicht unterstellt sind sowie an Ausbildungsgänge im Rahmen der Vorlehrinstitutionen.
-2 Die Regierung erlässt eine Verordnung über das Stipendienwesen und setzt die Stipendien im Einzelfall fest.
+48 58
 
 Art.
-1
 
-49 58
+49 59
+
+1
 
 Baubeiträge, Miete
 
-59 Beiträge des Kantons an den Neubau, den Umbau, die Erweiterung sowie an die damit verbundenen Einrichtungen
+60 Beiträge des Kantons an den Neubau, den Umbau, die Erweiterung sowie an die damit verbundenen Einrichtungen
 
 von Vorlehrinstitutionen, Berufsschulen, Technikerschulen, anderen Höheren Fachschulen, Lehrwerkstätten sowie von
 Lokalitäten für die Durchführung von Kursen betragen 50 Prozent der anrechenbaren Kosten.
@@ -826,12 +820,11 @@ geführt werden.
 
 Miete wesentlich geringere Kosten als ein Neu- oder Erweiterungsbau verursacht. Massgebend ist der
 Subventionsansatz für Bauten.
-
 4 Näheres regelt die Regierung in einer besonderen Verordnung.
 
-50 60
-
 Art.
+
+50 61
 
 Andere Beiträge
 
@@ -854,11 +847,11 @@ die Durchführung anerkannter Einführungskurse;
 
 5.
 
-... 61
+.... 62
 
 6.
 
-... 62
+.... 63
 
 7.
 
@@ -868,27 +861,24 @@ die Durchführung von Zwischenprüfungen;
 
 den Betrieb von Lehrwerkstätten;
 
-9. 63
+9. 64
 
 die Durchführung von Umschulungs- und Vorbereitungskursen auf Berufsprüfungen, höhere Fachprüfungen und
 Aufnahmeprüfungen an Technikerschulen und anderen Höheren Fachschulen;
 
 10.
 
-... 64
+.... 65
 
-11.
-
-65 den Betrieb von Technikerschulen und anderen Höheren Fachschulen;
-
+11. 66 den Betrieb von Technikerschulen und anderen Höheren Fachschulen;
 12.
 
-66 den Betrieb von Berufswahlklassen, Werkjahrklassen, Haushaltungsklassen, Haushaltungskursen
+67 den Betrieb von Berufswahlklassen, Werkjahrklassen, Haushaltungsklassen, Haushaltungskursen und
 
-und ähnlichen Institutionen gemäss Artikel 14 Absatz 6;
+ähnlichen Institutionen gemäss Artikel 14 Absatz 6;
 13.
 
-67 den Betrieb von Lehrlingsheimen und Wohnheimen von Vorlehrinstitutionen und von Haushaltungs- und
+68 den Betrieb von Lehrlingsheimen und Wohnheimen von Vorlehrinstitutionen und von Haushaltungs- und
 
 Bäuerinnenschulen, die auf gemeinnütziger Grundlage geführt werden.
 14.
@@ -903,7 +893,7 @@ Art.
 
 Beitragsansätze
 
-68 Es gelten folgende Beitragsansätze:
+69 Es gelten folgende Beitragsansätze:
 
 65
 
@@ -930,26 +920,25 @@ Prozentpunkte herabsetzen.
 
 2
 
-69 Weichen die Ansätze von Lehrlingsheimen und Wohnheimen von Vorlehrinstitutionen und von Haushaltungs- und
+70 Weichen die Ansätze von Lehrlingsheimen und Wohnheimen von Vorlehrinstitutionen und von Haushaltungs- und
 
 Bäuerinnenschulen für Kost und Logis wesentlich von den ortsüblichen Tarifen gleicher oder ähnlicher Institutionen ab,
 kann die Regierung den Beitragsansatz angemessen reduzieren.
 3
 
-70 Für weitere der Berufsbildung dienende Massnahmen und Einrichtungen kann die Regierung Beiträge bis 40
+71 Für weitere der Berufsbildung dienende Massnahmen und Einrichtungen kann die Regierung Beiträge bis 40
 
 Prozent gewähren. Beiträge bis 10 000 Franken kann sie pauschal sprechen.
 Art.
 
-51bis 71 Anrechenbare Kosten und Ansätze
+51bis 72 Anrechenbare Kosten und Ansätze
 a) Grundsatz
 
 Anrechenbar sind ausschliesslich die bei zweckmässiger wirtschaftlicher Betriebsorganisation tatsächlich angefallenen
 und in unmittelbarem Zusammenhang mit der beruflichen Aus- und Weiterbildung stehenden Kosten.
-
 Art.
 
-51ter 72
+51ter 73
 
 b) Aufwand-gruppe und höchstanrechen-bare Ansätze
 
@@ -968,28 +957,27 @@ Anpassung dieser Ansätze in der Regel die Lohnentwicklung des kantonalen Person
 Klassenrichtgrössen erlassen.
 Art.
 
-51quater 73
+51quater 74
 
 Festsetzung der Beiträge und Vorschusszahlungen
 
 1 Das Departement setzt die Beiträge fest und regelt das Abrechnungsverfahren.
-
-74 Es werden schulhalbjährlich Vorschusszahlungen bis zu 80 Prozent des voraussichtlichen kantonalen Beitrages und
-des Restkostenbeitrages der Gemeinden an Berufsschulen und Vorlehrinstitutionen ausgerichtet.
 2
 
+75 Es werden schulhalbjährlich Vorschusszahlungen bis zu 80 Prozent des voraussichtlichen kantonalen Beitrages und
+
+des Restkostenbeitrages der Gemeinden an Berufsschulen und Vorlehrinstitutionen ausgerichtet.
 Art.
 
-51quinquies 75
-
-Beitragskürzungen oder -verweigerung
+51quinquies 76 Beitragskürzungen oder
+-verweigerung
 
 1 Für ausserkantonale Schüler, die nur die Berufsschule oder eine Vorlehrinstitution im Kanton Graubünden besuchen,
 
 werden die Betriebsbeiträge in der Regel gekürzt. Näheres regelt die Regierung.
 2
 
-76 Studierende an Höheren Fachschulen aus dem Fürstentum Liechtenstein werden Studierenden aus andern
+77 Studierende an Höheren Fachschulen aus dem Fürstentum Liechtenstein werden Studierenden aus andern
 
 Kantonen gleichgestellt. Bei den Höheren Fachschulen bestimmt die Regierung die höchstzulässige Anzahl und das
 anrechenbare Studiengeld der Studierenden mit Wohnsitz im Ausland.
@@ -999,7 +987,7 @@ anrechenbare Studiengeld der Studierenden mit Wohnsitz im Ausland.
 wiederholt oder in schwerer Weise verletzt.
 Art.
 
-52 77
+52 78
 
 Restkosten, Sonderbeiträge
 
@@ -1014,7 +1002,7 @@ werden, kann der Grosse Rat bei nachgewiesener finanzieller Notlage im Rahmen de
 Beiträge beschliessen.
 Art.
 
-52bis 78
+52bis 79
 
 Bedingungen und Auflagen für die Übernahme von Restkosten
 
@@ -1035,39 +1023,37 @@ Rechtspflege
 
 Art.
 
-53 79
-
-1
+53 80
 
 Rechtsweg
 
-80 Beschwerden gegen Semesternoten an Berufsschulen, die für die Lehrabschlussprüfungen übernommen werden,
-
+81 Beschwerden gegen Semesternoten an Berufsschulen, die für die Lehrabschlussprüfungen übernommen werden,
 kann der unmittelbar Betroffene oder der gesetzliche Vertreter innert zehn Tagen an den zuständigen Schulrat richten.
 Der Entscheid des Schulrates ist endgültig.
+1
 
 2
 
-81 Entscheide betreffend Nichtzulassung an Berufsschulen, Höheren Fachschulen und Fachhochschulen sowie
+82 Entscheide betreffend Nichtzulassung an Berufsschulen, Höheren Fachschulen und Fachhochschulen sowie
 
 Entscheide betreffend Nichtbestehen der Lehrabschlussprüfung und der Berufsmaturitätsprüfung sowie der
 Abschlussprüfung an Höheren Fachschulen und Fachhochschulen können innert zehn Tagen an das
 Departement weitergezogen werden. Dieses entscheidet endgültig.
-3 … 82
-4 .. 83
+3 … 83
+4 .. 84
 
 Art.
 
-53a 84
+53a 85
 
 Art.
 
-54 85
+54 86
 
 Strafinstanz
 
-Übertretungen der Vorschriften des Bundesgesetzes über die Berufsbildung 86 werden vom Erziehungs-, Kultur- und
-Umweltschutzdepartement geahndet. Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 87
+Übertretungen der Vorschriften des Bundesgesetzes über die Berufsbildung 87 werden vom Erziehungs-, Kultur- und
+Umweltschutzdepartement geahndet. Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 88
 über das Strafverfahren vor Verwaltungsbehörden.
 IX.
 
@@ -1080,10 +1066,10 @@ Art.
 
 Abschluss von Vereinbarungen
 
-88 Die Regierung wird ermächtigt, im Rahmen dieses Gesetzes mit andern Kantonen und dem Ausland
+89 Die Regierung wird ermächtigt, im Rahmen dieses Gesetzes mit andern Kantonen und dem Ausland
 
-verwaltungsrechtliche Vereinbarungen abzuschliessen 89 .
-2 Für die Gewährung von Baubeiträgen bleiben die Finanzkompetenzen gemäss Kantonsverfassung 90 vorbehalten.
+verwaltungsrechtliche Vereinbarungen abzuschliessen 90 .
+2 Für die Gewährung von Baubeiträgen bleiben die Finanzkompetenzen gemäss Kantonsverfassung 91 vorbehalten.
 
 Art.
 
@@ -1091,25 +1077,25 @@ Art.
 
 Vollzug
 
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 91
+Der Grosse Rat erlässt eine Vollziehungsverordnung. 92
 Art.
 
 57
 
 Inkrafttreten
 
-1 Die Regierung bestimmt nach Annahme des Gesetzes durch das Volk das Datum des Inkrafttretens. 92
+1 Die Regierung bestimmt nach Annahme des Gesetzes durch das Volk das Datum des Inkrafttretens. 93
 2 Auf diesen Zeitpunkt werden alle mit diesem Gesetz in Widerspruch stehenden kantonalen Vorschriften ausser Kraft
 
 gesetzt, insbesondere das Ausführungsgesetz des Kantons Graubünden vom 4. April 1965 zum Bundesgesetz über die
-Berufsbildung 93 und das Gesetz über die Berufsberatung und die Lehrlingsfürsorge 94 im Kanton Graubünden vom 22.
+Berufsbildung 94 und das Gesetz über die Berufsberatung und die Lehrlingsfürsorge 95 im Kanton Graubünden vom 22.
 Oktober 1961.
-... 95
+... 96
 
 X.
 Art.
 
-58 96
+58 97
 
 Endnoten
 1
@@ -1346,19 +1332,19 @@ Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 58
 
-Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Aufgehoben gemäss Artikel 25 Stipendigengesetz; BR 450.200; auf das Schuljahr 2007/2008 in Kraft getreten
 
 59
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 60
 
-Fassung gemäss Volksbeschluss vom 3. März 1991; siehe FN zu Art. 2
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 61
 
-Aufhebung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 3. März 1991; siehe FN zu Art. 2
 
 62
 
@@ -1366,20 +1352,20 @@ Aufhebung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 63
 
-Fassung gemäss Volksbeschluss vom 30. November 2003; B vom 11. März 2003 zur Struktur- und
-Leistungsüberprüfung zur Sanierung des Kantonshaushalts, 3; GRP 2003/2004, 252; tritt am 1. August 2004 in Kraft
+Aufhebung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 64
 
-Aufhebung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 30. November 2003; B vom 11. März 2003 zur Struktur- und
+Leistungsüberprüfung zur Sanierung des Kantonshaushalts, 3; GRP 2003/2004, 252; tritt am 1. August 2004 in Kraft
 
 65
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Aufhebung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 66
 
-Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 67
 
@@ -1387,23 +1373,23 @@ Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 68
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 69
 
-Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 70
 
-Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 71
 
-Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 72
 
-Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 73
 
@@ -1411,50 +1397,49 @@ Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 74
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 75
 
-Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 76
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 77
 
-Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 78
 
-Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+Fassung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
 
 79
+
+Einfügung gemäss Volksbeschluss vom 12. März 1995; siehe FN zu Art. 1bis
+
+80
 
 Fassung gemäss GRB vom 20. April 2004, 741; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 560; GRP 2003/2004, 760; Mit RB vom 10. August 2004 auf den 15. August
 2004 in Kraft gesetzt
 
-80
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar 2007
-in Kraft getreten.
-
 81
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar 2007
-in Kraft getreten.
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar
+2007 in Kraft getreten.
 
 82
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar
+2007 in Kraft getreten.
+
+83
 
 Aufgehoben gemäss GRB vom 20. April 2004, 741; B zur Struktur- und Leistungsüberprüfung zur Sanierung des
 Kantonshaushalts vom 13. Januar 2004, 560; GRP 2003/2004, 760; Mit RB vom 10. August 2004 auf den 15. August
 2004 in Kraft gesetzt
-
-83
-
-Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar
-2007 in Kraft getreten.
 
 84
 
@@ -1463,50 +1448,55 @@ Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AG
 
 85
 
-Fassung gemäss Revision durch Art. 1 Ziff. 7 Gesetz über die Anpassung von Gesetzen an Art. 6 Ziff. 1 EMRK und Art.
-98a OG; AGS 1995, 3408
+Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3316, am 1. Januar
+2007 in Kraft getreten.
 
 86
 
-SR 412.10
+Fassung gemäss Revision durch Art. 1 Ziff. 7 Gesetz über die Anpassung von Gesetzen an Art. 6 Ziff. 1 EMRK und Art.
+98a OG; AGS 1995, 3408
 
 87
 
-BR 350.000
+SR 412.10
 
 88
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
+BR 350.000
 
 89
 
-Interkantonale Fachhochschulvereinbarung, AGS 2000, 4901; Interkantonale Fachschulvereinbarung, AGS 2000, 4907
+Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
 90
 
-BR 110.100
+Interkantonale Fachhochschulvereinbarung, AGS 2000, 4901; Interkantonale Fachschulvereinbarung, AGS 2000, 4907
 
 91
 
-BR 430.010
+BR 110.100
 
 92
+
+BR 430.010
+
+93
 
 Gemäss RB vom 21. Juni 1982 auf 1. Januar 1983 bzw. auf Beginn des Schuljahres 1982/83 in Kraft gesetzt. Publiziert
 im KA Nr. 25/82
 
-93
+94
 
 AGS 1965, 37 und Änderungen gemäss Register
 
-94
+95
 
 AGS 1961, 292
 
-95
+96
 
 Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
 
-96
+97
 
 Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 2
