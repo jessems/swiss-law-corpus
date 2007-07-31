@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.51"
 title: "Diplommittelschulgesetz"
 lang: "fr"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/115350/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21139"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 sur l'Ecole du degré diplôme
 Le Grand Conseil du canton de Berne,
 vu l'article 87 de la Constitution cantonale [Abrogée par la Constitution du canton de Berne du 6. 6. 1993; RSB
-101.1] , sur proposition du Conseil-exécutif,
+101.1], sur proposition du Conseil-exécutif,
 arrête:
 I. Champ d'application
 Article premier
@@ -27,12 +27,16 @@ Art. 2
 Objectif
 L'école du degré diplôme (abrégée EDD ci-après) a comme objectif:
 –
-–
-–
 
 de dispenser à l'élève les connaissances préalables à une formation professionnelle, qui
 nécessitent une préformation scolaire vaste, un certain âge et une certaine maturité;
+
+–
+
 de conseiller l'élève dans son orientation et de le préparer au choix d'une profession;
+
+–
+
 d'élargir et d'approfondir ses connaissances générales et de l'aider à développer sa personnalité.
 
 Art. 3
@@ -59,7 +63,6 @@ Admission
 3 La perméabilité doit être garantie pour les élèves ayant suivi un enseignement secondaire de deuxième
 
 degré. Des solutions particulières, applicables aux adultes, sont réservées.
-
 Art. 8
 Prescription sur les promotions
 La prescription sur les promotions règle l'admission définitive, les promotions ainsi que les diverses
@@ -111,25 +114,23 @@ scolaire de l'école.
 Art. 13
 Discipline
 Les absences inexcusées et les autres infractions à la discipline sont punies. Les infractions légères sont
+
 sanctionnées par un avertissement de la direction de l'école, les infractions répétées ou graves par une
 menace d'exclusion ou une exclusion, prononcées par la commission d'école du degré diplôme (appelée
-
 ci-après commission d'école).
 Art. 13a [Introduit le 21. 1. 1998]
 Exemption de l'obligation d'informer
-Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le personnel
-enseignant et leurs autorités de surveillance ne sont pas tenus d'informer l'autorité d'instruction
-conformément à l'article 201 du Code de procédure pénale du 15 mars 1995 [RSB 321.1] , en cas de
-crimes poursuivis d'office.
+Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le corps
+enseignant [Teneur du 25. 9. 2005] et leurs autorités de surveillance ne sont pas tenus d'informer l'autorité
+d'instruction conformément à l'article 201 du Code de procédure pénale du 15 mars 1995 [RSB 321.1], en
+cas de crimes poursuivis d'office.
 IV. Corps enseignant
 Art. 14
-Enseignement
-Les maîtresses et maîtres dispensent leurs cours de manière autonome dans les limites des dispositions
-légales.
+... [Abrogé le 25. 9. 2005]
 Art. 15 [Teneur du 20. 1. 1993]
 Engagement et traitement
 L'engagement et le traitement des directeurs et directrices et des enseignants et enseignantes des EDD
-sont régis par la législation sur le statut du personnel enseignant.
+sont régis par la législation sur le statut du corps enseignant [Teneur du 25. 9. 2005] .
 V. Organisation
 Art. 16
 Lieux d'implantation
@@ -152,9 +153,11 @@ Art. 19
 Compétences du Grand Conseil
 Le Grand Conseil règle:
 a
-b
 
 l'ouverture ou la fermeture d'EDD;
+
+b
+
 la reprise d'EDD existantes.
 
 Art. 20
@@ -163,35 +166,51 @@ Compétences du Conseil-exécutif
 2 Il procède à
 
 a
+
+... [Abrogée le 20. 1. 1993]
+
 b
 
 ... [Abrogée le 20. 1. 1993]
-... [Abrogée le 20. 1. 1993]
 
 c
-d
 
 la nomination des membres de la commission cantonale des examens;
+
+d
+
 la nomination des membres des diverses commissions d'écoles, le cas échéant il décide de
-soumettre une EDD à une commission d'école en vertu de l'article 17, 2 e alinéa.
+soumettre une EDD à une commission d'école en vertu de l'article 17, 2e alinéa.
 
 3 Il réglemente notamment:
 
 a
-b
-c
-d
-e
-f
-g
 
 la durée de la formation dans les limites des dispositions légales;
+
+b
+
 l'ampleur du programme de cours;
+
+c
+
 la procédure d'admission et de promotion ainsi que l'examen de diplôme;
+
+d
+
 le détail de l'organisation de l'EDD et son fonctionnement;
+
+e
+
 le droit d'intervention des élèves et des parents;
+
+f
+
 les tâches et les compétences de la commission d'école, de la direction ainsi que des maîtresses
 et maîtres;
+
+g
+
 les rapports de travail des membres du corps enseignant.
 
 Art. 21
@@ -200,19 +219,25 @@ Haute surveillance, compétences de la Direction de l'instruction publique
 2 Elle décide notamment de
 
 a
-b
-c
 
 la promulgation des plans d'études cadres;
+
+b
+
 la création et la suppression de postes d'enseignants;
+
+c
+
 ... [Abrogée le 29. 11. 2000]
 
 3 Elle approuve:
 
 a
-b
 
 ... [Abrogée le 20. 1. 1993]
+
+b
+
 le règlement d'école édicté par la commission d'école dans les limites de la présente loi.
 
 VII. Voies de recours
@@ -229,10 +254,10 @@ administratif à la Direction de l'instruction publique.
 Direction de l'instruction publique.
 4 Les décisions sur recours de la Direction de l'instruction publique peuvent être attaquées conformément
 
-aux dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] .
-5 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives [RSB
+aux dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21].
+5 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
 
-155.21] .
+[RSB 155.21].
 
 VIII. Disposition particulière
 Art. 23
@@ -241,20 +266,26 @@ En ce qui concerne les écoles d'administration et des transports, qui sont des 
 les dispositions spéciales fédérales et cantonales des lois sur la formation professionnelle sont
 applicables.
 IX. Disposition finale
+
 Art. 24
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1986] de la présente loi.
 Berne, 17 février 1986
-
 Au nom du Grand Conseil,
 le président: Rentsch
 le chancelier: Nuspliger
 Appendice
-17. 2. 1986 L BL 1986/106; en vigueur dès le 1. 11. 1986
+17.2.1986 L
+BL 1986/106; en vigueur dès le 1. 11. 1986
 Modifications
-17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
-20. 1. 1993 L ROB 94–47; L sur le statut du personnel enseignant (art. 32), en vigueur dès le 1. 8. 1994
-21. 1. 1998 L ROB 00–136 (art. 73); L sur la formation et l'orientation professionnelles; en vigueur dès le 1.
-1. 2001
-29. 11. 2000 L ROB 01–43; L sur la modification des dispositions concernant les écolages et les taxes
-d'études; en vigueur dès le 1. 8. 2001
+17.9.1992 D
+BL 1992/346; en vigueur dès le 15. 12. 1992
+20.1.1993 L
+ROB 94–47; L sur le statut du personnel enseignant (art. 32), en vigueur dès le 1. 8. 1994
+21.1.1998 L
+ROB 00–136 (art. 73); L sur la formation et l'orientation professionnelles; en vigueur dès le 1. 1. 2001
+29.11.2000 L
+ROB 01–43; L sur la modification des dispositions concernant les écolages et les taxes d'études; en
+vigueur dès le 1. 8. 2001
+25.9.2005 L
+ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2007
