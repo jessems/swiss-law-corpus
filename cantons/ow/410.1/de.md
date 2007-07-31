@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/65006/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12572"
 format: "pdf"
 ---
@@ -1977,21 +1977,20 @@ Strafbestimmungen
 1
 
 Vorsätzliche Widerhandlungen gegen dieses Gesetz sowie darauf
-gestützte Erlasse und Verfügungen werden mit Haft oder Busse bestraft.
-Strafbar ist insbesondere das unerlaubte Fernbleiben vom obligatorischen
-Schulunterricht.
+gestützte Erlasse und Verfügungen werden mit Busse bestraft. Strafbar ist
+insbesondere das unerlaubte Fernbleiben vom obligatorischen Schulunterricht.10
 2
 
 Strafbar sind die Erziehungsberechtigten, die selber gegen das Gesetz
 verstossen oder das Kind zu einer Widerhandlung veranlasst haben.
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung10.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung11.
 
 4
 
 Von jedem rechtskräftigen Strafurteil gestützt auf Art. 62 oder 63 des
-Berufsbildungsgesetzes11 ist dem zuständigen Departement eine Kopie
+Berufsbildungsgesetzes12 ist dem zuständigen Departement eine Kopie
 zuzustellen.
 
 IX. Übergangs- und Schlussbestimmungen
@@ -1999,7 +1998,7 @@ Art. 130
 
 Änderung des Finanzausgleichsgesetzes
 
-Das Finanzausgleichsgesetz vom 26. September 199312 wird wie folgt
+Das Finanzausgleichsgesetz vom 26. September 199313 wird wie folgt
 geändert:
 a. Art. 1
 Grundsatz
@@ -2052,7 +2051,7 @@ Art. 131
 
 Änderung der Finanzausgleichsverordnung
 
-Die Finanzausgleichsverordnung vom 15. Oktober 199313 wird wie folgt
+Die Finanzausgleichsverordnung vom 15. Oktober 199314 wird wie folgt
 geändert:
 a. Art. 3a
 Normaufwand und Normsteuerertrag
@@ -2122,26 +2121,26 @@ Schuljahr 2006/2007 Aufgabe der Einwohnergemeinde.
 Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch
 Ausführungsbestimmungen gemäss diesem Gesetz abgelöst und ausser
 Kraft gesetzt werden:
-a. die Verordnung über die Kantonsschule vom 11. Oktober 198414,
+a. die Verordnung über die Kantonsschule vom 11. Oktober 198415,
 b. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung vom 8. September 199515,
+Berufsbildung vom 8. September 199516,
 c. die Verordnung über den kantonalen Sprachheildienst vom 21. Juli
-197216,
+197217,
 d. die Verordnung über den schulpsychologischen Dienst vom 26. März
-198717,
-e. die Verordnung über die Kantonsbibliothek vom 7. September 197818.
+198718,
+e. die Verordnung über die Kantonsbibliothek vom 7. September 197819.
 Art. 133
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über Schule und Bildung vom 28. Mai 197819 wird aufgehoben.
+Das Gesetz über Schule und Bildung vom 28. Mai 197820 wird aufgehoben.
 Art. 134
 
 Inkrafttreten und Referendum
 
 Das Gesetz, ausgenommen Art. 30 Abs. 2, tritt am 1. August 2006 in Kraft.
 Der Regierungsrat bestimmt, wann Art. 30 Abs. 2 in Kraft tritt. Das Gesetz
-unterliegt dem fakultativen Referendum.20
+unterliegt dem fakultativen Referendum.21
 
 Bildungsgesetz
 
@@ -2191,6 +2190,7 @@ Sonderschule
 Musikschule
 
 1
+
 2
 3
 4
@@ -2210,8 +2210,12 @@ Musikschule
 18
 19
 20
+21
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 37) und 806
+ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 37) und 806; geändert
+durch das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420)
 GDB 101
 SR 210
 GDB 410.4
@@ -2220,6 +2224,7 @@ SR 413.11
 SR 412.10
 GDB 130.1
 GDB 133.21
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 7.)
 GDB 320.11
 SR 412.10
 GDB 630.1
