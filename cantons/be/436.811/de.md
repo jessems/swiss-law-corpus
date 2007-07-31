@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/113720/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/113739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -1110,9 +1110,10 @@ Art. 84
 
 2. Verordnung vom 26. Juni 1996 über das Gehalt (GehV) [Aufgehoben durch Personalgesetz vom 16.
 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]:
-3. Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV) [BSG 430.251.0]:
-Art. 85
+3. Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV [Aufgehoben durch
+V vom 28. 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0 ]):
 
+Art. 85
 Aufhebung eines Erlasses
 Folgender Erlass wird aufgehoben:
 Verordnung vom 13. Januar 1999 über die Berner Fachhochschule (BSG 435.411.11)
@@ -1179,6 +1180,8 @@ Automechaniker/in
 
 Baumaschinenmechaniker/in
 
+teilweise verwandte Berufe
+
 47302
 
 Fahrzeug-Elektriker/inElektroniker/in
@@ -1186,8 +1189,6 @@ Fahrzeug-Elektriker/inElektroniker/in
 44902
 
 Fahrzeugschlosser/in
-
-teilweise verwandte Berufe
 
 64205
 
@@ -1490,6 +1491,9 @@ Biologielaborant/in
 
 Buchbinder/in
 
+Studiengang Informatik
+verwandte Berufe
+
 43101
 
 Büchsenmacher/in
@@ -1501,9 +1505,6 @@ Chemielaborant/in
 37003
 
 Chemikant/in
-
-Studiengang Informatik
-verwandte Berufe
 
 70200
 
@@ -1800,6 +1801,11 @@ Mikrozeichner/in
 
 Motorgerätemechaniker/in
 
+Studiengang Maschinentechnik
+verwandte Berufe
+
+teilweise verwandte Berufe
+
 46203
 
 Motorradmechaniker/in
@@ -1811,11 +1817,6 @@ Physiklaborant/in
 45702
 
 Polymechaniker/in
-
-Studiengang Maschinentechnik
-verwandte Berufe
-
-teilweise verwandte Berufe
 
 47702
 
@@ -1957,6 +1958,11 @@ Elektromonteur/in
 
 Elektroniker/in
 
+Studiengang Mikrotechnik
+verwandte Berufe
+
+teilweise verwandter Beruf
+
 64503
 
 Elektrozeichner/in
@@ -1969,11 +1975,6 @@ Radiologie, dipl. SRK
 44902
 
 Fahrzeugschlosser/in
-
-Studiengang Mikrotechnik
-verwandte Berufe
-
-teilweise verwandter Beruf
 
 40311
 
@@ -2109,12 +2110,12 @@ Studiengang Betriebsökonomie
 Verwandt sind alle Berufsabschlüsse mit einer kaufmännischen Berufsmatur. Für Kandidatinnen und
 Kandidaten ohne kaufmännische Berufsmatur ist ein Jahr Berufserfahrung im kaufmännischen Berufsfeld
 erforderlich.
+
 Studiengang Wirtschaftsinformatik
 Verwandt sind alle Berufsabschlüsse mit einer kaufmännischen oder technischen Berufsmatur. Für
 Kandidatinnen und Kandidaten mit einer gymnasialen Matur ist ein Jahr Berufserfahrung erforderlich.
 DEPARTEMENT ARCHITEKTUR, BAU UND HOLZ
 Studiengang Architektur
-
 verwandter Beruf
 
 64004
@@ -2243,10 +2244,10 @@ Verwandt ist kein Berufsabschluss. Alle Kandidatinnen und Kandidaten müssen ein
 erworben haben sowie ein einjähriges geregeltes und qualifizierendes Fachpraktikum absolvieren.
 Eignungsabklärung obligatorisch.
 Studiengang Konservierung
+
 Verwandt sind Berufsabschlüsse in einem für die Konservierung relevanten Handwerk. Andere
 Kandidatinnen und Kandidaten absolvieren ein einjähriges geregeltes und qualifizierendes Fachpraktikum.
 Eignungsabklärung obligatorisch.
-
 Studiengang Kunst
 Verwandt sind alle Berufsabschlüsse. Eignungsabklärung obligatorisch.
 Studiengänge in Musik
@@ -2357,6 +2358,10 @@ Gärtner/in Baumschule
 
 Gärtner/in Stauden
 
+teilweise verwandte Berufe
+
+Studiengang Forstwirtschaft
+
 17010
 
 Gärtner/in Garten- und
@@ -2370,14 +2375,8 @@ Säger/in
 
 Zimmermann / Zimmerin
 
-teilweise verwandte Berufe
-
-Studiengang Forstwirtschaft
-
 Studiengang Lebensmitteltechnologie
 verwandte Berufe
-
-teilweise verwandter Beruf
 
 21502
 
@@ -2495,6 +2494,8 @@ Fleischwirtschaft, Kiosk); übrige
 Detailhandelsangestellte gelten
 als teilweise verwandter Beruf
 
+teilweise verwandter Beruf
+
 78704
 
 Restaurationsfachfrau/-fachmann
@@ -2503,7 +2504,6 @@ Anhang 2
 Zu Artikel 52 Absatz 2 Fachhochschulverordnung
 Gleichwertige schulische Vorbildung und Berufsausbildung / mit der Berufs-, gymnasialen oder
 Fachmaturität vergleichbare Abschlüsse
-
 1. Anerkennung schulischer Vorbildungen
 1.1 Als gleichwertig mit dem von der EDK anerkannten Fachmaturitätszeugnis gelten auch
 Abschlüsse einer von der EDK anerkannten 3-jährigen Diplom- sowie Fachmittelschule.
@@ -2534,6 +2534,6 @@ BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 13.4.2005 V
 über die deutschsprachige Pädagogische Hochschule, BAG 05-34 (Art. 63), in Kraft am 1. 9. 2005
 28.6.2006 V
-BAG 06–78, in Kraft am 1. 9. 2006 bzw. 1. 8. 2007 (Art. 66 Absätze 1 und 2
+BAG 06–78, in Kraft am 1. 9. 2006 bzw. 1. 8. 2007 (Art. 66 Absätze 1 und 2)
 13.9.2006 V
 Personalverordnung, BAG 06–100 (II.), in Kraft am 1. 1. 2007
