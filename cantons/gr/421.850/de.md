@@ -3,255 +3,185 @@ jurisdiction: "GR"
 number: "421.850"
 title: "Verordnung über die Schulzahnpflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47494/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/47499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8920"
 format: "pdf"
 ---
 
-421.850 Verordnung über die Schulzahnpflege
-Gestützt auf Art. 6 des Kindergartengesetzes vom 17. Mai 1992, 1 Art. 9 des Schulgesetzes vom 26. November 2000 2
-und Art. 5 des Behindertengesetzes vom 18. Februar 1979 3
-von der Regierung erlassen am 5. September 1995
+421.850
+
+Verordnung über die Schulzahnpflege
+Gestützt Art. 6 des Kindergartengesetzes vom 17. Mai 1992 1), Art. 9 des
+Schulgesetzes vom 26. November 2000 2) und Art. 5a des Behindertengesetzes vom 18. Februar 1979 3)
+von der Regierung erlassen am 3. Juli 2007
+
 I.
 
 Allgemeines
 
-Art.
+Art. 1
+Der Schulzahnpflege unterstehen die Kinder des Kindergartens und die Geltungsbereich
+Schülerinnen und Schüler während der Dauer der Schulpflicht.
+Art. 2
+Die Schulzahnpflege umfasst:
+a) Massnahmen zur Erhaltung der Mundgesundheit;
+b) die jährliche Kontrolle des Gebisses.
+
+Gegenstand
+
+Art. 3
+Das Gesundheitsamt ist für die Aufsicht über die Durchführung der Kanton
+Schulzahnpflege zuständig.
+Art. 4
+Die Trägerschaften bezeichnen die Schulzahnärztinnen beziehungsweise SchulzahnSchulzahnärzte und beauftragen diese mit der jährlichen Kontrolle des Ge- ärztinnen/-ärzte
+bisses. Sie können eine eigene Schulzahnklinik führen.
+Art. 5
+Die Graubündner Zahnärztegesellschaft beziehungsweise die Gemeinden Instruktorinnen/
+mit einer eigenen Schulzahnklinik bezeichnen die für die Durchführung Instruktoren
+der Massnahmen zur Erhaltung der Mundgesundheit notwendige Anzahl
+Instruktorinnen beziehungsweise Instruktoren. Sie sorgen für eine adäquate Aus- und Weiterbildung der Instruktorinnen beziehungsweise Instruktoren.
+
+1) BR 420.500
+2) BR 421.000
+3) BR 440.000
+
+1.01.2008
 
 1
 
-Geltungsbereich
+421.850
 
-1 Der Schulzahnpflege unterstehen die Kinder der Kindergärten und die Schüler der Volksschule und der Sonderschule
+Koordinatorinnen/Koordinatoren
 
-während der Dauer der Schulpflicht.
-2 In den privaten Kindergärten und Schulen übernimmt die Trägerschaft die in dieser Verordnung festgelegten Pflichten.
+Reglemente,
+Verträge
 
-Art.
+Verordnung über die Schulzahnpflege
 
-2
-
-Gleichstellung der Geschlechter
-
-Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter, soweit
-sich aus dem Sinn der Verordnung nichts anderes ergibt.
-Art.
-
-3
-
-Aufgaben
-
-Die Schulzahnpflege umfasst:
-a)
-
-die Anleitung zu richtiger Ernährung und zweckmässiger Zahnpflege;
-
-b)
-
-die Durchführung von Prophylaxe-Aktionen;
-
-c)
-
-die genaue jährliche Untersuchung des Gebisses inklusive Bissflügel-Röntgenaufnahmen (Bite-Wing-Aufnahme) in
-den Abschlussklassen;
-
-d)
-
-die zahnärztliche Behandlung nach den Richtlinien der Graubündnerischen Zahnärzte-Gesellschaft mit Ausnahme
-der kieferorthopädischen Behandlung.
+Art. 6
+Die Trägerschaften bezeichnen in der Regel für jeden Kindergarten beziehungsweise für jedes Schulhaus eine für die Koordination der Schulzahnpflege zuständige Person.
+Art. 7
+Reglemente über die Schulzahnpflege und Verträge mit Schulzahnärztinnen beziehungsweise Schulzahnärzten sind von den Trägerschaften in je
+einer Ausfertigung dem Gesundheitsamt zuzustellen.
 
 II.
+Massnahmen zur
+Erhaltung der
+Mundgesundheit
 
-Organisation
+Kontrolle des
+Gebisses
 
-Art.
-
-4 4
-
-Kantonale Schulzahnpflegekommission
-
-Das Departement für Justiz, Sicherheit und Gesundheit setzt zur Einführung und Überwachung der Schulzahnpflege und
-zur Begutachtung von Fachfragen eine beratende Kommission ein.
-Art.
-
-5
-
-Zuständigkeit
-
-1 Die zuständigen Organe der Kindergärten und Schulen bestimmen die Organisation der Schulzahnpflege. Sie können
-
-damit die Kindergartenkommission und den Schulrat, eine besondere Kommission oder eine gemeinnützige Institution
-betrauen.
-2 Die zuständigen Organe der Kindergärten und Schulen bezeichnen einen oder mehrere Schulzahnärzte und
-
-übertragen diesen durch Vertrag die Besorgung des zahnärztlichen Dienstes im Kindergarten und in den Schulen. Die
-Trägerschaft kann eine eigene Schulzahnklinik führen.
-Art.
-
-6
-
-Schulzahnpflege-Helfer
-
-1 In der Regel ist für jeden Kindergarten bzw. für jedes Schulhaus mindestens eine Kindergärtnerin bzw. eine Lehrkraft
-
-als Helfer für die Schulzahnpflege zu bestimmen.
 2
-
-5 Der Helfer sorgt dafür, dass die Kinder des ihm zugeteilten Kindergartens bzw. Schulhauses nach den Weisungen
-
-des Schulzahnarztes oder des Departementes für Justiz, Sicherheit und Gesundheit über richtige Ernährung und
-Zahnpflege aufgeklärt werden, organisiert die Kontrolluntersuchungen im Benehmen mit dem Schulzahnarzt und
-erstattet den zuständigen Organen der Kindergärten und Schulen Bericht über die Durchführung der Schulzahnpflege.
-Art.
-
-7
-
-Zahnpflegeheft
-
-1 Jedes Kind erhält beim Eintritt in den Kindergarten bzw. in die Schule ein Schulzahnpflegeheft, in welches
-
-Untersuchungen und Behandlungen eingetragen werden.
-2 Das Schulzahnpflegeheft kann beim kantonalen Lehrmittelverlag bezogen werden.
-
-III.
 
 Durchführung
 
-Art.
-
-8
-
-Untersuchung
-
-1 Der Schulzahnarzt untersucht das Gebiss der Schüler einmal jährlich. Die Untersuchung ist obligatorisch.
+Art. 8
+1
+Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die
+Durchführung der Massnahmen zur Erhaltung der Mundgesundheit.
 2
-
-6 Die zuständigen Organe der Schulen können den Eltern gestatten, die obligatorische Untersuchung auf eigene
-
-Kosten durch den Privatzahnarzt vornehmen zu lassen. Die Trägerschaft hat diesfalls sicherzustellen, dass die jährliche
-Untersuchung bis zum Ende des Schuljahres vorgenommen wird.
+Die Instruktorinnen beziehungsweise Instruktoren halten in jeder Klasse
+des Kindergartens und der Primarschule zweimal pro Schuljahr eine Lektion zur Erhaltung der Mundgesundheit.
 3
+Sie sorgen für die Aufklärung der Erziehungsberechtigten über zweckmässige Massnahmen zur Erhaltung der Mundgesundheit.
+4
+Die Lehrpersonen beziehungsweise die von den Trägerschaften beauftragten Schulzahnpflege-Helferinnen beziehungsweise SchulzahnpflegeHelfer führen gemäss den Vorgaben der Instruktorinnen beziehungsweise
+Instruktoren zusätzlich viermal pro Schuljahr eine Zahnbürstübung durch.
+Art. 9
+Die Koordinatorinnen beziehungsweise Koordinatoren sorgen für die
+Durchführung der jährlichen Kontrolle des Gebisses.
+2
+Die Schulzahnärztinnen beziehungsweise Schulzahnärzte kontrollieren
+das Gebiss der Kinder und Jugendlichen einmal pro Schuljahr. Im letzten
+obligatorischen Schuljahr ist zusätzlich eine Bissflügel-Röntgenaufnahme
+(Bite-Wing-Aufnahme) durchzuführen.
+3
+Jedes Kind erhält beim Eintritt in den Kindergarten beziehungsweise in
+die Schule ein Schulzahnpflegeheft, in welches Befunde eingetragen werden.
+4
+Die Trägerschaften können den Erziehungsberechtigten gestatten, die
+Kontrolle des Gebisses auf eigene Kosten durch die Privatzahnärztin beziehungsweise den Privatzahnarzt vornehmen zu lassen. Die Trägerschaften haben diesfalls sicherzustellen, dass die Kontrolle des Gebisses jeweils
+bis zum Ende des Schuljahres und die Bissflügel-Röntgenaufnahmen bis
+zum Ende des letzten Schuljahres der obligatorischen Schulzeit vorgenommen werden.
+1
 
-7 Im Kindergarten findet eine Untersuchung in dem der Einschulung vorausgehenden Kindergartenjahr statt. Die
+1.01.2008
 
-Untersuchung ist für Kinder obligatorisch, welche während des Kindergartenbesuches nicht bereits privatzahnärztlich
-untersucht worden sind.
-Art.
+Verordnung über die Schulzahnpflege
 
-9
+421.850
 
-Behandlung
+Art. 10
+Eine Behandlung der Kinder und Jugendlichen durch die Schulzahnärz- Behandlung
+tinnen beziehungsweise Schulzahnärzte bedarf der Zustimmung der Erziehungsberechtigten. Letztere sind vorgängig über die Behandlungskosten
+zu orientieren.
+2
+Den Erziehungsberechtigten steht es frei, die Kinder oder Jugendlichen
+bei der Privatzahnärztin beziehungsweise dem Privatzahnarzt behandeln
+zu lassen.
+1
 
-1 Eine Behandlung der Kinder bedarf der Zustimmung ihrer gesetzlichen Vertreter. Letztere sind auf Wunsch über die
-
-Behandlungskosten zu orientieren.
-2 Den gesetzlichen Vertretern steht es frei, die Kinder bei einem Zahnarzt eigener Wahl behandeln zu lassen.
-
-Art.
-
-10
-
-Tarif
-
-Der Schulzahnarzt wird nach dem Schulzahnpflegetarif der Schweizerischen Zahnärzte-Gesellschaft für seine
-Leistungen honoriert. Dieser Tarif ist ebenfalls von den Schulzahnkliniken für die Berechnung der Kostenanteile der
-Eltern anzuwenden.
-Art.
-
-11
-
-Anleitung zur Prophylaxe
-
-Der Schulzahnarzt sorgt für die Aufklärung der Eltern, der Lehrerschaft und der Kinder über Zahnmängel, ihre Ursachen
-und Folgen und die Möglichkeit der Verhütung.
-IV.
+III.
 
 Finanzierung
 
-Art.
-
-12
-
-Kostentragung
-
-1 Die Kosten der obligatorischen Kontrolluntersuchungen gehen zu Lasten der Trägerschaft.
-2 Die Kosten der Zahnbehandlung gehen zu Lasten der Eltern. Die Trägerschaft kann Beiträge leisten, soweit die
-
-Behandlung durch den Schulzahnarzt erfolgt.
-Art.
-
-13
-
-Rechnungsstellung
-
-Der Schulzahnarzt stellt der zuständigen Rechnungsstelle spätestens auf Ende des Schuljahres für Untersuchungen und
-Behandlungen getrennt Rechnung. Der Träger der Schulzahnpflege besorgt den Einzug der Kostenanteile der Eltern.
-Nicht einbringbare Kosten gehen zu Lasten des Trägers.
-Art.
-
-14
-
-Prophylaxe-Aktionen
-
-Der Kanton kann die Kosten der von ihm veranlassten besonderen Prophylaxe-Aktionen ganz oder teilweise
-übernehmen.
-Art.
-
-15 8
-
-Reglemente, Verträge
-
-Reglemente über die Schulzahnpflege und Verträge mit Schulzahnärzten sind von den Trägerschaften in je einer
-Ausfertigung dem Gesundheitsamt zuzustellen.
-V.
-
-Schlussbestimmungen
-
-Art.
-
-16
-
-Inkrafttreten
-
-1 Diese Verordnung tritt auf den 1. September 1995 in Kraft und findet erstmals für das Kindergartenjahr bzw. das
-
-Schuljahr 1995/96 Anwendung.
-2 Die Verordnung über die Schulzahnpflege vom 18. Dezember 1990 9 wird damit aufgehoben.
-
-Endnoten
+Art. 11
 1
-
-BR 420.500
-
+Die Kosten für die Schulung und den Einsatz der Instruktorinnen bezie- Kostentragung
+hungsweise Instruktoren einschliesslich der Lehrmittel gehen zu Lasten 1. Kanton
+des Kantons.
 2
+Die Regierung regelt in einem Leistungsauftrag die von der Graubündner
+Zahnärztegesellschaft beziehungsweise den Gemeinden mit einer eigenen
+Schulzahnklinik zu erbringenden Leistungen und deren Entschädigung.
+Art. 12
+1
+Die Kosten des Einsatzes der Koordinatorinnen beziehungsweise Koor- 2. Trägerschaften
+dinatoren, der Zahnbürstübungen und des für die Durchführung der Massnahmen zur Erhaltung der Mundgesundheit notwendigen Materials gehen
+zu Lasten der Trägerschaften.
+2
+Die Kosten für die Kontrolle des Gebisses durch die Schulzahnärztinnen
+beziehungsweise Schulzahnärzte gehen zu Lasten der Trägerschaften.
+Art. 13
+Behandlungskosten gehen zu Lasten der Erziehungsberechtigten.
 
-BR 421.000
+3. Erziehungsberechtigte
+
+Art. 14
+Die Schulzahnärztinnen beziehungsweise Schulzahnärzte werden nach Tarif
+dem Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft
+(Auszug aus dem allgemeinen Zahnarzt-Tarif für Kinderzahnmedizin und
+Schulprophylaxe) entschädigt. Dieser Tarif ist ebenfalls für die Berechnung der Kostenanteile der Erziehungsberechtigten anzuwenden.
+Art. 15
+Die Schulzahnärztinnen beziehungsweise Schulzahnärzte stellen den Trä- Rechnungsgerschaften spätestens auf Ende des Schuljahres für Kontrollen und Be- stellung
+handlungen getrennt Rechnung. Die Trägerschaften besorgen den Einzug
+der Kostenanteile der Erziehungsberechtigten. Nicht einbringbare Kosten
+gehen zu Lasten der Trägerschaften.
+1.01.2008
 
 3
 
-BR 440.000
+421.850
+
+Verordnung über die Schulzahnpflege
+
+IV.
+Inkrafttreten
+
+Schlussbestimmungen
+
+Art. 16
+1
+Diese Verordnung tritt auf den 1. August 2007 in Kraft und findet erstmals für das Kindergartenjahr beziehungsweise das Schuljahr 2007/2008
+Anwendung.
+2
+Die Verordnung über die Schulzahnpflege vom 5. September 1995 1)
+wird aufgehoben.
+
+1) AGS 1995, 3440 und AGS 2003, KA 482
 
 4
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
-
-5
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
-
-6
-
-Fassung gemäss RB vom 21. Mai 2002
-
-7
-
-Einfügung gemäss RB vom 21. Mai 2002
-
-8
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4286; am 1. Januar 2007 in Kraft getreten
-
-9
-
-AGS 1990, 2429 und AGS 1991, 2485
+1.01.2008
