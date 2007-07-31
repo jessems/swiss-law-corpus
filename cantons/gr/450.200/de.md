@@ -1,221 +1,340 @@
 ---
 jurisdiction: "GR"
 number: "450.200"
-title: "Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden"
+title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "1966-03-27"
-source: "https://www.lexfind.ch/tolv/46374/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/46385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8686"
 format: "pdf"
 ---
 
-450.200 Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden (Stipendiengesetz)
-Vom Volke angenommen am 1. März l959 1
-Art.
+450.200
 
-1 2
+Gesetz über Ausbildungsbeiträge (Stipendiengesetz, StipG)
+Vom 5. Dezember 2006 (Stand 1. August 2007)
 
+Der Grosse Rat des Kantons Graubünden1),
+gestützt auf Art. 31 der Kantonsverfassung2),
+nach Einsicht in die Botschaft der Regierung vom 5. September 20063),
+beschliesst:
+
+1. Allgemeine Bestimmungen
+Art. 1
 Zweck
-
-1 Um die Ausbildung zu erleichtern und zu fördern, gewährt der Kanton Graubünden unverzinsliche Studiendarlehen und
-
-Stipendien für den Besuch von:
-1.
-
-Mittelschulen (Gymnasien, Oberrealschulen und Handelsmittelschulen);
-
-2.
-
-Lehrerbildungsanstalten (Lehrer-, Arbeitslehrerinnen-, Hauswirtschaftslehrerinnen- und
-Kindergärtnerinnenseminarien);
-
-3.
-
-Schulen für medizinisches Hilfspersonal;
-
-4.
-
-Schulen für soziale Arbeit;
-
-5.
-
-höheren technischen Lehranstalten;
-
-6.
-
-Schulen für künstlerische Berufe (Hochschulen oder Akademien für bildende Künste, für Musik, Konservatorien und
-Schulen für bühnenkünstlerische Berufe);
-
-7.
-
-heilpädagogische Seminarien;
-
-8.
-
-Hochschulen einschliesslich Institute für die Ausbildung von Geistlichen.
-
-2 In der Regel werden die Studienbeihilfen nur für den Besuch von Schulen in der Schweiz ausgerichtet. Die Regierung
-
-kann Ausnahmen bewilligen.
-3 Schülerinnen sind Schülern, Studentinnen Studenten gleichgestellt.
-4 Vorbehalten bleiben die Stipendien nach dem kantonalen Berufsbildungsgesetz 3 sowie Leistungen aus Legaten und
-
-Stiftungen.
-Art.
-
-2 4
-
-Voraussetzungen
-a) Wohnsitz, Bürgerort
-
-Darlehen und Stipendien werden ausgerichtet an:
-1.
-
-Schweizer Bürger mit Wohnsitz im Kanton;
-
-2.
-
-Kantonsbürger mit Wohnsitz ausserhalb des Kantons, wenn ihnen dort keine Studienbeihilfen gewährt werden;
-
-3.
-
-Ausländer mit Niederlassung im Kanton.
-
-Art.
-
+1
+Dieses Gesetz soll innerkantonal und interkantonal die Chancengleichheit für das
+Absolvieren einer Ausbildung fördern, indem der Kanton unter bestimmten Voraussetzungen Ausbildungsbeiträge gewährt.
+Art. 2
+Ausbildungsbeiträge, Arten
+1
+Unter Ausbildungsbeiträgen sind Stipendien und Darlehen zu verstehen.
+2
+An Gesuchstellende in Erstausbildung werden in der Regel Stipendien ausgerichtet. Die Gewährung von Darlehen ist ergänzend zu Stipendien möglich.
 3
+An Gesuchstellende in Zweitausbildung oder Weiterbildung können in der Regel
+nur Darlehen gewährt werden.
 
-b) Eignung, Leumund, finanzielle Lage
+1)
+2)
+3)
 
-Der Bewerber muss sich über Begabung und Fleiss ausweisen, einen einwandfreien Lebenswandel führen und den
-Nachweis erbringen, dass er und seine Eltern nicht in der Lage sind, die Kosten der Ausbildung voll zu übernehmen.
-Art.
+GRP 2006/2007, 655
+BR 110.100
+Seite 1505
 
-4
+* Änderungstabellen am Schluss des Erlasses
 
-Kredit
-
-Die Vollziehungsverordnung 5 setzt den Kredit für Darlehen und Stipendien fest und bestimmt deren Anzahl und Höhe.
-Art.
-
-5
-
-Zuständige Instanz, Festsetzung der Höhe, Auswahl
-
-1 Über die Gewährung von Darlehen und Stipendien entscheidet die Regierung.
-2 Bei der Zuteilung und Bemessung der einzelnen Darlehen und Stipendien werden die finanziellen Verhältnisse des
-
-Gesuchstellers oder seiner Eltern, die Kosten der Ausbildung, allfällige andere Stipendien und Studienbeiträge sowie
-Charakter und Leistung des Gesuchstellers berücksichtigt.
-3 Kann nicht allen Gesuchen entsprochen werden, so erhält von finanziell gleichgestellten Bewerbern der nach
-
-Begabung, Fleiss und Charakter besser Geeignete den Vorzug.
-Art.
-
-6
-
-Rückerstattung
-a) Darlehen
-
-Darlehen sind vom Darlehensnehmer nach Abschluss der Ausbildung zu erstatten.
-
-Art.
-
-7
-
-b) Stipendien
-
-Stipendien müssen erstattet werden, wenn sie unter falschen Angaben erwirkt worden sind oder wenn die Ausbildung
-aus eigenem Verschulden des Stipendiaten nicht beendet wird.
-Art.
-
-8 6
-
-Art.
-
-9
-
-Auflagen
-Ausnahmen von der Rückerstattung
-
-Die Vollziehungsverordnung 7 regelt die Ausnahmen von der Rückerstattungspflicht für Darlehen und die
-Rückerstattungspflicht für Stipendien.
-Art.
-
-10
-
-Vollziehungsverordnung
-
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 8
-Art.
-
-11
-
-Aufhebung von Erlassen
-
-Dieses Gesetz hebt alle ihm widersprechenden Bestimmungen auf, namentlich:
-1.
-
-das Regulativ der Regierung vom 4. Oktober 1907 betreffend die Stipendien für Sekundarlehrer; 9
-
-2.
-
-Artikel 15 Absatz 1 der Verordnung vom 30. November 1940 für die Bündner Sekundarschulen; 10
-
-3.
-
-Artikel 11 bis 15 der Verordnung vom 18. Februar 1955 über Bildung und Patentierung von Volksschullehrern des
-Kantons Graubünden. 11
-
-Art.
-
-12
-
-Inkrafttreten
-
-Dieses Gesetz tritt mit Annahme durch das Volk in Kraft.
-Endnoten
 1
 
-B vom 9. April 1958, 106; GRP 1958, l78, 188, 314, 362
+450.200
+2. Voraussetzungen für die Gewährung von
+Ausbildungsbeiträgen
+Art. 3
+Grundsatz
+1
+Die Ausbildungsfinanzierung obliegt in erster Linie den betroffenen Personen und
+deren Eltern.
+Art. 4
+Beitragsberechtigte Personen
+1
+Ausbildungsbeiträge werden ausgerichtet an:
+a)
+in der Schweiz wohnhafte Schweizer Bürgerinnen und Bürger, Bürgerinnen
+und Bürger von Mitgliedstaaten der Europäischen Gemeinschaft, Ausländerinnen und Ausländer mit Niederlassungsbewilligung oder mit mindestens fünfjähriger Jahresaufenthaltsbewilligung in der Schweiz und von ihr anerkannte
+Flüchtlinge oder Staatenlose;
+b)
+Personen, die im Kanton Graubünden stipendienrechtlichen Wohnsitz haben;
+c)
+Personen, die bis zum vollendetem 40. Altersjahr eine Ausbildung beginnen.
+2
+In Ausnahmefällen können an weitere Personen Ausbildungsbeiträge ausgerichtet
+werden.
+Art. 5
+Ausbildungsstufen
+1
+Die Beitragsberechtigung gilt für Ausbildungen auf der Sekundarstufe II und dieser
+nachgelagerten Stufen.
+2
+Für die an einem Gymnasium im Rahmen des Ausbildungsgangs gemäss den gesamtschweizerischen Vorgaben absolvierte Ausbildung werden ebenfalls Ausbildungsbeiträge ausgerichtet.
+Art. 6
+Ausbildungsgänge
+1
+Die Ausbildung muss zu einem von einem Staat, vom Bund oder von einem
+Kanton anerkannten Abschluss führen.
+Art. 7
+Dauer der Beitragsleistung
+1
+Bei mehrjährigen Ausbildungen werden Ausbildungsbeiträge für die ordentliche
+Ausbildungsdauer gewährt. Innerhalb dieser Ausbildungszeit werden nur für ein Repetitionsjahr Ausbildungsbeiträge gewährt.
+2
+Bei einjährigen Ausbildungen werden für Verlängerungen oder Repetitionen keine
+Beiträge ausgerichtet.
 
 2
 
-Fassung gemäss Volksbeschluss vom 27. März 1966; B vom 30. August 1965, 287; GRP 1965, 283, 286
+450.200
+Art. 8
+Besonders ausgestaltete Ausbildungsgänge
+1
+Zeitlich und inhaltlich besonders ausgestalteten Ausbildungsgängen trägt die Fachstelle bei der Ausrichtung von Ausbildungsbeiträgen im konkreten Einzelfall Rechnung.
+Art. 9
+Wechsel der Ausbildung
+1
+Erfolgt ein Wechsel der Ausbildung aus wichtigem Grund, werden auch für die neu
+in Angriff genommene Ausbildung Ausbildungsbeiträge ausgerichtet.
+2
+Die Dauer der neuen Ausbildung ist für die Beitragsgewährung massgebend. Die
+Dauer, während der vor dem Wechsel Ausbildungsbeiträge bezogen wurden, kann
+angemessen angerechnet werden.
+
+3. Stipendien
+Art. 10
+Finanzielle Leistungsfähigkeit und Subsidiarität des Kantons
+1
+Der Kanton leistet Stipendien an Personen, welche den Nachweis erbringen, dass
+die eigene finanzielle Leistungsfähigkeit sowie jene der Eltern oder anderer zur Erbringung von Unterhaltsleistungen verpflichteter Personen für die Deckung der Ausbildungs- und Lebenshaltungskosten nicht ausreichen.
+2
+Der Kanton leistet Stipendien grundsätzlich subsidiär zu Leistungen Dritter. Subsidiaritätsklauseln Dritter, welche keine gesetzliche Leistungspflicht haben, sind zu
+berücksichtigen.
+Art. 11
+Bemessung
+1
+Stipendien decken die für die Lebenshaltung und die Ausbildung notwendigen
+Kosten, sofern diese Kosten die zumutbaren Leistungen der gesuchstellenden Person, ihrer Eltern, anderer gesetzlich Verpflichteter und die Leistungen anderer Dritter übersteigen. Als Bemessungsgrundlage dienen unter anderem die Werte der Steuerveranlagungen.
+2
+Der anrechenbare Aufwand für die Lebenshaltung und Ausbildung ist nach oben
+begrenzt. Ebenso sind für die Einnahmen Freibeträge und Höchstlimiten festzulegen.
+3
+Die zumutbare Leistung der Eltern reduziert sich, wenn die gesuchstellende Person:
+a)
+eine erste Ausbildung abgeschlossen hat, die zur Berufsausübung befähigt,
+und entweder mindestens 25 Jahre alt ist oder vor Beginn der neuen Ausbildung während mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell unabhängig war;
+b)
+verheiratet ist oder in eingetragener Partnerschaft lebt;
+c)
+Kinder hat.
 
 3
 
-Art. 33, BR 430.000; vgl. dazu Reglement über die Stipendien für die berufliche Aus- und Weiterbildung, BR 450.300,
-sowie Richtlinien für die Ausrichtung von Stipendien, BR 450.350
+450.200
+Art. 12
+Maximalstipendien
+1
+Der Maximalbetrag für ein Jahresstipendium beträgt:
+a)
+für eine in Ausbildung stehende Person 16 000 Franken;
+b)
+für Personen, die für den Unterhalt von Kindern aufkommen müssen, erhöht
+sich der Maximalbetrag um 5000 Franken pro Kind.
+2
+Für Schul- und Studiengelder werden bei der Berechnung der Stipendien maximal
+1500 Franken pro Jahr angerechnet. Die Regierung kann höhere Schul- und Studiengelder berücksichtigen und bestimmen, dass sich der Maximalbetrag für ein Jahresstipendium im Umfang der entsprechenden Differenz erhöht.
+Art. 13
+Rückerstattung
+1
+Stipendien müssen erstattet werden, wenn sie unter falschen Angaben erwirkt worden sind.
+2
+Bei Abbruch der Ausbildung sind die für den nicht absolvierten Ausbildungsabschnitt bereits ausbezahlten Beiträge zurückzuerstatten.
+3
+Stirbt die Stipendiatin oder der Stipendiat, verzichtet der Kanton auf die Rückforderung bereits ausbezahlter Stipendien.
+
+4. Darlehen
+Art. 14
+Höchstansätze und Ausrichtungsmodalitäten
+1
+Die Regierung legt Höchstansätze pro Ausbildungsjahr und im Total fest.
+2
+Die Fachstelle entscheidet über die Gewährung von Darlehen unter Berücksichtigung des Bedarfs der gesuchstellenden Person. Sie schliesst Verträge ab.
+3
+Die Fachstelle kann für die Darlehensbewirtschaftung die Dienste Dritter in Anspruch nehmen.
+Art. 15
+Rückzahlung und Verzinsung
+1
+Darlehen sind zinslos.
+2
+Darlehen sind vom Abschluss der Ausbildung an innert längstens zwölf Jahren
+zurückzuzahlen. Die Fachstelle kann einen Abzahlungsplan festlegen.
+3
+Die Regierung kann Darlehensnehmerinnen und Darlehensnehmern die Schuld erlassen, wenn diese nach Ausbildungsabschluss mindestens fünf Jahre im Kanton
+steuerpflichtig sind.
+Art. 16
+Forderungsverzicht
+1
+Aus wichtigem Grund kann die Regierung einen teilweisen oder vollständigen Verzicht auf die Darlehensrückzahlung beschliessen.
 
 4
 
-Fassung gemäss Volksbeschluss vom 27. März 1966; B vom 30. August 1965, 287; GRP 1965, 283, 286
+450.200
+5. Organisations- und Verfahrensbestimmungen
+Art. 17
+Zuständigkeit
+1
+Ausbildungsbeiträge werden auf Gesuch hin zugesprochen und ausgerichtet. Die
+Gesuchsbehandlung und die Zusprechung von Ausbildungsbeiträgen nach Vorgaben
+dieses Gesetzes und der Verordnung obliegen der Fachstelle.
+Art. 18
+Datenbearbeitung und Amtshilfe
+1
+Die Fachstelle und die Behörden von Kanton, Bezirken, Kreisen und Gemeinden,
+welche Daten gemäss Absatz 2 bearbeiten, geben Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sind.
+2
+Es sind folgende Daten von gesuchstellenden Personen und von diesen gegenüber
+eine Unterhalts- oder Unterstützungspflicht treffenden Personen weiterzugeben:
+a)
+Personalien;
+b)
+Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, die Aufenthaltsbewilligung und die Einkommens- sowie Vermögensverhältnisse;
+c)
+Leistungen des Gemeinwesens.
+3
+Die Daten können einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt und insbesondere mittels Abrufverfahren zugänglich gemacht werden. Diese
+Amtshilfe ist kostenlos.
+4
+Die Fachstelle stellt dem Bund ihre Daten zur Auslösung des Bundesbeitrages und
+für die Erstellung einer jährlichen gesamtschweizerischen Statistik zur Verfügung.
+Art. 19
+Dienstleistungen, Fonds für Härtefälle und besondere Leistungen
+1
+Die Regierung kann mit Dritten vertraglich vereinbaren, dass die Fachstelle gegen
+Entschädigung der Vollkosten Aufgaben übernimmt, welche dem Aufgabenbereich
+der Fachstelle entsprechen.
+2
+Die daraus fliessenden Entschädigungen an den Kanton sind einem Fonds für Härtefälle und für besondere Leistungen zuzuführen. Die Regierung erlässt die notwendigen Bestimmungen.
+Art. 20
+Pflichten der gesuchstellenden Person
+1
+Die gesuchstellende Person hat das Gesuch wahrheitsgemäss und vollständig auszufüllen, rechtsgültig zu unterzeichnen und mit den verlangten Unterlagen innert der
+von der Regierung festgelegten Frist der Fachstelle einzureichen. Sie ist zur Auskunftserteilung und zur unverzüglichen Mitteilung von Änderungen verpflichtet, die
+für die Ausrichtung von Ausbildungsbeiträgen bedeutsam sind.
+2
+Die Verletzung dieser Pflichten kann den Widerruf bereits erlassener Verfügungen
+oder Nichteintreten auf ein hängiges Gesuch zur Folge haben.
 
 5
 
-BR 450.210
+450.200
+6. Schlussbestimmungen
+Art. 21
+Vollzug
+1
+Der Vollzug dieses Gesetzes obliegt der Fachstelle, soweit Gesetz oder Verordnung
+nichts anderes bestimmen.
+Art. 22
+Teuerung
+1
+Die Regierung kann die Ansätze für den anrechenbaren Aufwand und die zumutbaren Leistungen, die Freibeträge und Höchstlimiten für Einnahmen, die pauschalierten Ansätze sowie die Maximalbeträge für ein Jahresstipendium auf das folgende
+Ausbildungsjahr an die eingetretene Teuerung anpassen. Massgebend ist jeweils der
+Stand des Landesindexes der Konsumentenpreise per Ende November.
+Art. 23
+Ausführungsbestimmungen
+1
+Die Regierung erlässt Ausführungsbestimmungen in einer Verordnung und regelt
+insbesondere:
+a)
+die Anerkennung und Aberkennung von Ausbildungsgängen;
+b)
+die Behandlung von verspätet eingereichten Gesuchen;
+c)
+die Einzelheiten bezüglich Ausbildungsdauer und die Ausnahmen bezüglich
+Repetitionsjahr;
+d)
+die Gründe und die Dauer, die zur Beitragsberechtigung im Zusammenhang
+mit dem Ausbildungswechsel führen;
+e)
+die anrechenbaren Kosten, den höchstanrechenbaren Aufwand für Lebenshaltung und Ausbildung, die zumutbaren Leistungen, die Freibeträge und Höchstlimiten für die Einnahmen, wobei Pauschalierungen möglich sind.
+Art. 24
+Aufhebung bisherigen Rechts
+1
+Das Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden vom
+1. März 1959 (BR 450.200) wird aufgehoben.
+Art. 25
+
+Änderung bisherigen Rechts1)
+
+Art. 26
+Übergangsbestimmung
+1
+Ausbildungsbeiträge für Schuljahre vor Inkrafttreten dieses Gesetzes unterstehen
+bisherigem Recht.
+Art. 27
+Referendum, Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum.
+
+1)
 
 6
 
-Gestrichen durch Volksbeschluss vom 27. März 1966 (bezüglich Materialien siehe FN zu Art. 1 hievor)
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+450.200
+2
+
+2)
+
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+
+Mit RB vom 19. Juni 2007 auf das Schuljahr 2007/2008 in Kraft gesetzt.
 
 7
 
-BR 450.210
+450.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+05.12.2006
 
 8
 
-BR 450.210
+Inkrafttreten
+01.08.2007
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+450.200
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+05.12.2006
+
+Inkrafttreten
+01.08.2007
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
 
 9
-
-aRB 633
-
-10
-
-aRB 663
-
-11
-
-aRB 714
