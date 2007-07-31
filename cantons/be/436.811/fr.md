@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/113720/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/113739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -944,21 +944,17 @@ bernoise.
 
 membres des commissions cantonales est applicable [RSB 152.256]. [Teneur du 28. 6. 2006]
 4.3 Année d'études
-Art. 66
-1 L’année d’études commence le 1er septembre et se termine le 31 août de l’année suivante. Elle se
+Art. 66 [Teneur du 28. 6. 2006]
+1 L’année d’études commence le 1er août et se termine le 31 juillet de l’année suivante. Elle se compose
 
-décompose en deux semestres.
-2 Au sein de la Haute école spécialisée bernoise, la structure de l’année d’études est en principe uniforme
+de deux semestres.
+2 Le premier semestre couvre la période du 1er août au 31 janvier, le second celle du 1er février au 31
 
-et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
-peuvent néanmoins être pris en considération. La direction de la haute école spécialisée fixe la structure
-de l’année d’études.
+juillet.
 3 Au sein de la Haute école spécialisée bernoise, la structure de l’année d’études est en principe uniforme
 
 et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
-peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études. [Introduit
-le 28. 6. 2006]
-
+peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études.
 5. Plan de développement et financement
 5.1 Dispositions générales
 Art. 67
@@ -998,6 +994,7 @@ Taxe d’inscription et taxe d’immatriculation
 
 Art. 71
 Examen d’admission
+
 1 La taxe d’inscription aux examens d’admission s’élève à 50 francs.
 2 La taxe d’examen s’élève à 150 francs.
 3 Si le candidat ou la candidate réussit l’examen, la taxe d’inscription est déduite de la taxe d’examen.
@@ -1057,9 +1054,9 @@ compris les coûts indirects.
 3 Le ou la responsable du cours de formation continue fixe le montant de la taxe avec le ou la
 
 responsable de département.
-
 Art. 77
 Auditeurs et auditrices
+
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours pour lesquels elles
 manifestent un intérêt. Elles s’acquittent de 100 francs par heure de cours hebdomadaire sur un semestre.
 Art. 78
@@ -1117,10 +1114,10 @@ l’approbation de la Direction de l’instruction publique. Celui-ci fixe en pa
 commission ainsi que l’indemnisation du président ou de la présidente et des autres membres.
 7. Dispositions transitoires et dispositions finales
 Art. 83
-
 1 Le transfert de l’ancien au nouveau système de rémunération conformément à l’article 18 en corrélation
 
 avec l’article 66, alinéas 1 à 3 LHESB [RSB 435.411] s’applique à tous les rapports de service au 1er
+
 décembre 2004.
 2 Ce transfert ainsi que la garantie nominale des droits acquis visée à l’article 66 LHESB interviennent
 
@@ -1132,7 +1129,9 @@ Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 12 mai 1993 sur les statut général de la fonction publique (Ordonnance sur le
 personnel, OPers) [RSB 153.011.1]
 2. Ordonnance du 26 juin 1996 sur les traitements (OTr) [RSB 153.311.1]
-3. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) [RSB 430.251.0]
+3. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE) [Abrogée par O
+du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
+
 Art. 85
 Abrogation d’un acte législatif
 L’acte législatif suivant est abrogé:
@@ -2627,6 +2626,6 @@ Modifications
 ROB 05–34 (art. 63); O sur la Haute école pédagogique germanophone (OHEP); en vigueur dès le 1. 9.
 2005
 28.6.2006 O
-ROB 06–78; en vigueur dès le 1. 9. 2006
+ROB 06–78; en vigueur dès le 1. 9. 2006 et le 1. 8. 2007 [article 66, alinéas 1 et 2]
 13.9.2006 O
 ROB 06–100 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2007
