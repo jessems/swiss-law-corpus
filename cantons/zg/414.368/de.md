@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.368"
 title: "Verordnung über Weiterbildung und Zusatzbildungen an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/113996/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/113999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21013"
 format: "pdf"
 ---
@@ -40,15 +40,15 @@ BGS 414.365
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 414.368
 3
-Zusatzausbildungen bauen auf eine abgeschlossene pädagogische Ausbildung oder einen gleichwertigen Hochschulabschluss und führen zu einer
-Kader- oder Spezialfunktion.
+Zusatzausbildungen bauen auf einer abgeschlossenen pädagogischen
+Ausbildung oder einem gleichwertigen Hochschulabschluss auf.
 4
-Zusatzausbildungen mit dem Ziel einer Ausweitung der Unterrichtsberechtigung nach Fächern und Stufen sind gemäss Art. 1 des PHZ-Statuts dem
-Kompetenzbereich Ausbildung zugewiesen und nicht Gegenstand dieser Verordnung.
+Ausbildungen mit dem Ziel einer Ausweitung der Unterrichtsberechtigung nach Fächern und Stufen sind gemäss Artikel 1 des PHZ-Statuts dem
+Kompetenzbereich Ausbildung zugewiesen und stellen keine Zusatzausbildungen gemäss dieser Verordnung dar.1)
 5
 Zusatzausbildungen können modularisiert und mit ECTS-Punkten bewertet werden.
 6
@@ -67,8 +67,8 @@ Entwicklung von Angeboten
 Die Angebote an Weiterbildung und an Zusatzausbildungen werden entwickelt und realisiert:
 a) auf Initiative der Direktionskonferenz PHZ,
 b) im Auftrag der BKZ oder des Konkordatsrats oder
-c) im Auftrag einzelner Kantone der Bildungsregion Zentralschweiz, anderer Kantone, Gemeinden, weiterer Schulträger, Einzelschulen und weiterer Institutionen. Die Aufträge können direkt an eine Teilschule erteilt
-werden.
+c) im Auftrag einzelner Kantone der Bildungsregion Zentralschweiz, anderer
+Kantone, Gemeinden, weiterer Schulträger, Einzelschulen und weiterer Institutionen. Die Aufträge können direkt an eine Teilschule erteilt werden.
 2
 Die von der PHZ oder einer ihrer Teilschulen im Rahmen von Abs.1
 lit. c erbrachten Leistungen müssen von den Auftraggebern finanziell abgegolten werden.
@@ -76,7 +76,11 @@ Art. 4
 Organisation von Angeboten
 1
 Weiterbildungs- und Zusatzangebote werden von den Teilschulen der
-PHZ, den von der Direktionskonferenz PHZ oder von den Teilschulen beauf2
+PHZ, den von der Direktionskonferenz PHZ oder von den Teilschulen beauf1)
+
+2
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
 
 414.368
 tragten Institutionen oder von den Teilschulen in gemeinsamer Trägerschaft
@@ -90,9 +94,12 @@ Art. 5
 Beschränkte Platzzahl
 1
 Bei beschränkter Platzzahl haben Teilnehmerinnen und Teilnehmer aus
-den Konkordatskantonen Vorrang.
+den Konkordatskantonen Vorrang. Absatz 3 wird vorbehalten.1)
 2
 Die Direktionskonferenz PHZ legt entsprechende Auswahlkriterien fest.
+3
+Bei Zusatzausbildungen, die nicht gestützt auf Artikel 30 von den Konkordatskantonen finanziert oder mitfinanziert werden, finden die Absätze 1
+und 2 keine Anwendung.1)
 Art. 6
 Studierende der PHZ
 Studierende der Diplomausbildungsgänge der PHZ können, soweit hinsichtlich des Platzangebots möglich, bestimmte Veranstaltungen des Kompetenzbereichs Weiterbildung/Zusatzausbildungen besuchen.
@@ -105,13 +112,17 @@ Weiterbildung/Zusatzausbildungen.
 Art. 8
 Koordinationskonferenz
 Die Koordinationskonferenz Weiterbildung/Zusatzausbildungen setzt
-sich zusammen aus den Leiterinnen und Leitern der Weiterbildungs-/Zusatzausbildungs-Organisationseinheiten der drei Teilschulen sowie einem Vertreter / einer Vertreterin der PHZ-Direktion. Sie stellt die Koordination zwischen
-den Teilschulen sowie die Berücksichtigung der regionalen und kantonalen
-Anliegen und Vorgaben sicher.
+sich zusammen aus den Leiterinnen und Leitern der Weiterbildungs-/Zusatzausbildungs-Organisationseinheiten der drei Teilschulen sowie einem Vertre1)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
+
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 414.368
+ter / einer Vertreterin der PHZ-Direktion. Sie stellt die Koordination zwischen
+den Teilschulen sowie die Berücksichtigung der regionalen und kantonalen
+Anliegen und Vorgaben sicher.
 Art. 9
 Studienleitung Zusatzausbildung
 Die Leitung einer Zusatzausbildung
@@ -136,157 +147,127 @@ Expertinnen und Experten Zusatzausbildung
 Die Expertinnen und Experten wirken bei den Abschlussprüfungen in
 Zusatzausbildungen mit. Insbesondere überwachen sie den ordnungsgemässen Verlauf der mündlichen Prüfungen.
 
+4
+
+414.368
 III. Weiterbildung
 Art. 12
 Zulassungsvoraussetzungen
 1
-In ein Angebot der Weiterbildung gemäss Art. 1 Abs. 2 und 3 wird aufgenommen, wer über eine abgeschlossene anerkannte Ausbildung als Lehrperson verfügt.
+In ein Angebot der Weiterbildung gemäss Art. 1 Abs. 1 und 2 wird aufgenommen, wer über eine abgeschlossene anerkannte Ausbildung als Lehrperson verfügt.1)
 2
 Über Ausnahmen entscheiden die Organisationseinheiten der Teilschulen.
-4
-
-414.368
 Art. 13
 Teilnahmebescheinigung
 Die Teilnahme an einem Weiterbildungsangebot kann bescheinigt werden.
 
 IV. Zusatzausbildungen
 1. Allgemeine Bestimmungen
-Art. 14
+Art. 141)
 Grundsatz
 1
-Zusatzausbildungen werden in der Regel als Nachdiplomstudiengänge
-oder Nachdiplomkurse angeboten.
+Die Zusatzausbildungen an der PHZ sind in der Regel
+a) Master of Advanced Studies (MAS);
+b) Diploma of Advanced Studies (DAS) oder
+c) Certificate of Advanced Studies (CAS).
 2
-Master of Advanced Studies (MAS)-Studiengänge gelten als Nachdiplomstudien.
-Art. 15
+Sie werden in der Regel in modularer Form angeboten.
+3
+Die Direktionskonferenz PHZ erlässt Weisungen, die unter Berücksichtigung des Reglements der EDK über die Anerkennung der Abschlüsse von
+Zusatzausbildungen für den Lehrberuf Grundsätze und Minimalanforderungen für die Angebote von Zusatzausbildungen an den Teilschulen festlegen.
+Die Weisungen werden vom Konkordatsrat genehmigt. Sie sind verbindlich.
+Art. 151)
 Zulassungsvoraussetzungen
 1
-Voraussetzungen für die Aufnahme in eine Zusatzausbildung sind in der
-Regel:
+Voraussetzungen für die Aufnahme in eine Zusatzausbildung sind:
 a) der Abschluss einer Grundausbildung als Lehrperson und
 b) mindestens zwei Jahre Berufserfahrung nach Abschluss der Grundausbildung.
+1)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
+
+5
+2. A. – 1. 1. 2008 – 3
+
+414.368
 2
 Die Direktionskonferenz PHZ kann in Anwendung der massgebenden
-Profile der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren1) für bestimmte Zusatzausbildungen zusätzliche ausbildungsorientierte
-Zulassungsvoraussetzungen festlegen.
+Profile der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) zusätzliche ausbildungsorientierte Zulassungsvoraussetzungen festlegen.
 3
+In begründeten Fällen, insbesondere, wenn die Zusatzausbildung nicht
+auf unterrichtsbezogene Fächer ausgerichtet ist und es sich zudem nicht um
+eine Zusatzausbildung gemäss dem Reglement der EDK über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf handelt,
+kann von den Voraussetzungen gemäss Absatz 1 abgewichen werden. Zwingende Voraussetzung in solchen Fällen ist:
+a) ein Hochschulabschluss beziehungsweise eine als gleichwertig beurteilte
+Qualifikation oder
+b) ein von der EDK anerkanntes Lehrdiplom.
+4
 Über die Aufnahme von Teilnehmerinnen und Teilnehmern entscheidet
-die Studienleitung «sur dossier» unter Berücksichtigung der Vorgaben im
-Leistungsauftrag des Konkordatsrats.
+die Studienleitung.
+
 Art. 16
 Leistungsbewertungen
 Die Leistungen werden in Anwendung von Art. 3 und 4 des PHZ-Prüfungsreglements vom 6. Februar 2004 bewertet.
 Art. 17
 Präsenzpflicht
 Die Studienleitung legt die Präsenzpflicht fest.
-1)
-
-Reglement über die Anerkennung von Abschlüssen von Zusatzausbildungen für den Lehrberuf der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2004
-
-5
-2. A. – 1. 1. 2007 – 0
-
-414.368
 Art. 18
 Qualifikationsschritte
 Im Rahmen der Qualifikationsschritte weisen die Studierenden nach, dass
 sie den Unterrichtsstoff verstehen und in die Praxis umsetzen können. Qualifikationsschritte sind Prüfungen, Fallstudien, kleinere schriftliche Arbeiten
 oder andere Leistungsnachweise.
-Art. 19
+Art. 191)
 Wiederholung
-Die Qualifikationsschritte, die Diplomarbeit, die Diplomprüfung oder die
-Abschlussarbeit können bei Nichtbestehen je einmal wiederholt werden. Bei
-der Diplomarbeit und der Abschlussarbeit kann an Stelle der Wiederholung
-eine einmalige Nachbesserung verlangt werden.
+Die Qualifikationsschritte und die Abschlussarbeit können bei Nichtbestehen je einmal wiederholt werden. Bei der Abschlussarbeit kann an Stelle
+der Wiederholung eine einmalige Nachbesserung verlangt werden.
+1)
 
-2. Nachdiplomstudien
-Art. 20
-Studienumfang
-1
-Ein Nachdiplomstudium umfasst mindestens 600 Lektionen (Präsenzunterricht, einschliesslich Übungen) sowie eine Diplomarbeit und andere
-selbstständige Arbeitsleistungen im Umfang von 200 Stunden.
-2
-Ein MAS-Studium gemäss Art. 14 Abs. 2 umfasst mindestens 60 ECTSPunkte.
-Art. 21
-Diplomvoraussetzungen
-Voraussetzungen zur Erlangung eines Diploms sind:
-a) das Erfüllen der Präsenzpflicht gemäss Art. 17,
-b) das Bestehen der Qualifikationsschritte gemäss Art. 18,
-c) eine angenommene Diplomarbeit gemäss Art. 22,
-d) eine bestandene Diplomprüfung gemäss Art. 23.
-Art. 22
-Diplomarbeit
-1
-Mit der Diplomarbeit weisen die Studierenden nach, dass sie in einem
-festgelegten Zeitraum eine anspruchsvolle praktische Problemstellung aus
-dem Fachbereich des Nachdiplomstudiums lösen können.
-2
-Die Diplomarbeit kann als Einzel- oder Gruppenarbeit verfasst werden.
-Bei einer Gruppenarbeit muss die Leistung der einzelnen Gruppenmitglieder
-erkennbar sein.
 6
 
-414.368
-Art. 23
-Diplomprüfung
-Im Rahmen der Diplomprüfung weisen die Studierenden nach, dass sie
-das erworbene Wissen anhand praktischer Problemstellungen umsetzen können.
-Art. 24
-Diplom und Diplomzeugnis
-1
-Das Diplom bestätigt den erfolgreichen Abschluss eines Nachdiplomstudiums. Es wird von der PHZ ausgestellt und von der Rektorin oder dem
-Rektor der Teilschule und von der Studienleitung unterzeichnet.
-2
-Sind andere anerkannte tertiäre Bildungsinstitutionen an der Organisation und Durchführung eines Nachdiplomstudiums beteiligt, kann eine gemeinsame Diplomurkunde ausgestellt werden. Sie wird von der Rektorin
-oder dem Rektor der Teilschule und den zuständigen Organen der beteiligten
-Bildungsinstitutionen sowie der Studienleitung unterzeichnet.
-3
-Das Diplom enthält die Bezeichnung «Nachdiplom PHZ in (Bezeichnung des NDS)» sowie Angaben zu den Ausbildungsinhalten, zu den Ausbildungszielen und zur Ausbildungsdauer.
-4
-Zusätzlich zum Diplom wird ein Diplomzeugnis erstellt, welches die
-Bewertung der einzelnen Qualifikationsschritte, der Diplomarbeit, der Diplomprüfung sowie die erreichten ECTS-Punkte festhält. Es wird von der
-Studienleitung ausgestellt.
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
 
-3. Nachdiplomkurse
-Art. 25
-Kursumfang
+414.368
+2. Diplome und Titel 1)
+Art. 19bis 1)
+Urkunde und Urkundenzusatz
 1
-Ein Nachdiplomkurs umfasst in der Regel mindestens 200 betreute Lektionen im Umfang von 45 bis 60 Minuten im Präsenzunterricht sowie eine
-praxisbezogene Abschlussarbeit.
+Die Absolventinnen und Absolventen eines MAS, DAS oder CAS erhalten
+a) eine Urkunde sowie
+b) einen Urkundenzusatz.
 2
-Wird der Nachdiplomkurs nach dem European Credit Transfer System
-(ECTS) ausgewiesen, hat er insgesamt mindestens 15 ECTS-Kreditpunkte zu
-umfassen.
-Art. 26
-Zertifikatsvoraussetzungen
-Voraussetzungen zur Erlangung eines Zertifikats sind:
-a) das Erfüllen der Präsenzpflicht gemäss Art. 17,
+Die Urkunde gilt als Ausweis über den bestandenen Studienabschluss
+und enthält den mit der Zusatzausbildung verbundenen Titel. Sie wird von der
+PHZ ausgestellt und von der Rektorin oder dem Rektor der Teilschule und
+von der Studienleitung unterzeichnet. Sind andere anerkannte Hochschulen
+oder Bildungsinstitutionen an der Organisation und Durchführung einer
+Zusatzausbildung beteiligt, kann eine gemeinsame Diplomurkunde ausgestellt werden. Sie wird von der Rektorin oder dem Rektor der Teilschule
+und den zuständigen Organen der beteiligten Hochschulen sowie der Studienleitung unterzeichnet.
+3
+Der Urkundenzusatz ist eine standardisierte Erläuterung des Studienabschlusses und enthält die für das Weiterbildungsprogramm anrechenbaren
+Module. Er wird von der Studienleitung ausgestellt.
+Art. 19ter 1)
+Titel
+Die verliehenen Titel lauten
+a) für ein MAS: «Master of Advanced Studies Pädagogische Hochschule
+Zentralschweiz in [Bezeichnung der Richtung]» (Abkürzung: MAS
+PHZ);
+b) für ein DAS: «Diploma of Advanced Studies Pädagogische Hochschule
+Zentralschweiz in [Bezeichnung der Richtung]» (Abkürzung: DAS PHZ);
+c) für ein CAS: «Certificate of Advanced Studies Pädagogische Hochschule
+Zentralschweiz in [Bezeichnung der Richtung]» (Abkürzung: CAS PHZ).
+Art. 20 – 28 …2)
+
+1)
+2)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
+Aufgehoben durch Änderung vom 4. Juli 2007.
+
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 414.368
-b) das Bestehen der Qualifikationsschritte gemäss Art. 18 und
-c) das Bestehen einer schriftlichen Abschlussarbeit gemäss Art. 27.
-Art. 27
-Abschlussarbeit
-1
-Im Rahmen der schriftlichen Abschlussarbeit haben die Studierenden
-eine praxisbezogene Problemstellung aus dem Fachbereich des Nachdiplomkurses zu bearbeiten.
-2
-Die Abschlussarbeit kann als Einzel- oder Gruppenarbeit verfasst werden.
-Art. 28
-Zertifikat
-1
-Das Zertifikat bestätigt den erfolgreichen Abschluss eines Nachdiplomkurses. Es wird von der PHZ ausgestellt und von der Rektorin oder dem Rektor der Teilschule und von der Studienleitung unterzeichnet.
-2
-Sind andere anerkannte Hochschulen an der Organisation und Durchführung eines Nachdiplomkurses beteiligt, kann ein gemeinsames Zertifikat
-ausgestellt werden. Es wird von der Rektorin oder dem Rektor der Teilschule, den zuständigen Organen der beteiligten Hochschulen ausgestellt und der
-Kursleitung unterzeichnet.
-3
-Das Zertifikat enthält die Bezeichnung «Zertifikat PHZ in (Bezeichnung
-des NDK)» sowie Angaben zu den Ausbildungsinhalten, zu den Ausbildungszielen und zur Ausbildungsdauer.
-
 V. Finanzielles
 Art. 29
 Weiterbildung
@@ -298,9 +279,6 @@ Zusatzausbildungen
 Nachdiplomstudien und Nachdiplomkurse sind von den Teilnehmenden
 zu finanzieren. Sie sind kostendeckend aufgrund einer Vollkostenrechnung
 anzubieten. Die Kantone oder Gemeinden können die Übernahme eines Finanzierungsanteils für im Kanton beziehungsweise in der Gemeinde angestellte Lehrpersonen beschliessen.
-8
-
-414.368
 2
 Der Konkordatsrat bestimmt, bei welchen Zusatzausbildungen die
 Finanzierung über eine Kostenabgeltungspauschale gemäss Art. 21 Abs. 1
@@ -319,10 +297,14 @@ Art. 33
 Kantonale Organisationseinheiten unterstehen bis zur Integration ins
 Statut und bis zu ihrem Einbau in die PHZ den rechtlichen und finanziellen
 Bestimmungen ihres Standortkantons. Sie können innerhalb des Leistungsauftrags des Konkordatsrats regionale Aufgaben der Weiterbildung/Zusatzausbildungen übernehmen.
+8
+
+414.368
 2
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen
 gilt kantonal luzernisches Recht. Die Finanzierung erfolgt gemäss Regionalem Schulabkommen Zentralschweiz (RSZ) beziehungsweise Regionalem
-Schulabkommen NWEDK (RSA). Der Konkordatsrat bestimmt den Zeitpunkt, ab welchem diese Verordnung auch für die heilpädagogischen Zusatzausbildungen gilt.
+Schulabkommen NWEDK (RSA).1)
+
 Art. 34
 Rechtsmittel
 1
@@ -331,12 +313,13 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons
 Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
 Die Beschwerdefrist beträgt 20 Tage.
-9
-2. A. – 1. 1. 2007 – 0
-
-414.368
 Art. 35
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2006 in Kraft. Sie ist zu veröffentlichen.
 
-10
+1)
+
+Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 299); in Kraft am 1. Aug. 2007.
+
+9
+2. A. – 1. 1. 2008 – 3
