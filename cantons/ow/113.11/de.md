@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.11"
 title: "Einwohnerkontrollverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66251/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12857"
 format: "pdf"
 ---
@@ -184,8 +184,11 @@ c. über die Kontrollführung und die Einwohnerzahl am 31. Dezember an
 das zuständige Departement bis spätestens am 31. Januar des
 folgenden Jahres Bericht zu erstatten;
 d. eine Kontrolle über die ausgestellten Interimsausweise zu führen;
-e. die Identitätskarten4 sowie die Einheimischenausweise auszustellen;
-f. die hinterlegten Schriften aufzubewahren.
+e. die Einheimischenausweise auszustellen;4
+f. die hinterlegten Schriften aufzubewahren;
+g. die Anträge für Pässe und Identitätskarten entgegenzunehmen und die
+vollständig ausgefüllten Antragsformulare an die ausstellende Behörde
+weiterzuleiten5. 6
 Art. 13
 
 Regierungsrat
@@ -228,8 +231,9 @@ sind.
 2
 
 Die Daten der Einwohnerkontrolle stehen unentgeltlich für die
-Adressdateien der Amtsstellen des Kantons, welche im Rahmen des
-Rechenzentrums Obwalden bearbeitet werden, zur Verfügung.
+Adressdateien der Amtsstellen des Kantons, welche im Rahmen der
+Vereinbarung über das Informatikleistungszentrum der Kantone Obwalden
+und Nidwalden7 bearbeitet werden, zur Verfügung.8
 
 IV. Schluss- und Übergangsbestimmungen
 Art. 16
@@ -241,27 +245,27 @@ Gebühren
 Für Bescheinigungen, Ausweise und andere Verrichtungen der
 Einwohnergemeinden werden Gebühren bis höchstens Fr. 500.– erhoben.
 2
-
 Der Regierungsrat erlässt nach Anhören der Einwohnergemeinden einen
-Gebührentarif 5.
-Art. 17
-1
-
-Strafbestimmungen
-
-Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder darauf
-gestützte Verfügungen oder Ausführungsbestimmungen verstösst, wird mit
-Busse bestraft.6
+Gebührentarif 9.
 
 Einwohnerkontrollverordnung
 
+Art. 17
+
 113.11
 
-2
+Strafbestimmungen
 
+1
+
+Wer vorsätzlich oder fahrlässig gegen diese Verordnung oder darauf
+gestützte Verfügungen oder Ausführungsbestimmungen verstösst, wird mit
+Busse bestraft.10
+2
 Insbesondere wird bestraft, wer gegen die Meldepflicht verstösst, die
 erforderlichen Ausweise oder Bescheinigungen nicht beibringt oder
 unrichtige Angaben macht.
+
 Art. 18
 
 Rechtsmittel
@@ -290,62 +294,8 @@ b. Hinterlegung des Heimatscheins
 Für Kantonsbürgerinnen und Kantonsbürger, die nach bisherigem Recht von
 der Pflicht zur Hinterlegung des Heimatscheins befreit waren, gilt diese
 Pflicht erst ab dem nächsten Wohnortswechsel.
-Art. 21
+Art. 2111
 
-c. Datenschutz
-
-Bis zum Erlass besonderer kantonaler Bestimmungen über den Datenschutz
-gelten für die Bekanntgabe von Daten der Einwohnerkontrolle folgende
-Vorschriften:
-1
-
-Unter
-Vorbehalt
-besonderer
-Geheimhaltungspflichten
-dürfen
-Personendaten an Organe, die öffentliche Aufgaben wahrnehmen,
-weitergegeben werden, wenn:
-a. hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht, oder
-b. das empfangende Organ glaubhaft macht, dass es die Personendaten
-zur Erfüllung seiner öffentlichen Aufgaben benötigt, oder
-c. die betroffene Person im Einzelfall eingewilligt hat oder die Einwilligung
-nach den Umständen vorausgesetzt werden darf.
-2
-Unter
-Vorbehalt
-besonderer
-Geheimhaltungspflichten
-dürfen
-Personendaten privaten Personen oder Organisationen bekanntgegeben
-werden, wenn:
-a. hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht, oder
-b. die betroffene Person im Einzelfall eingewilligt hat oder die Einwilligung
-nach den Umständen vorausgesetzt werden darf, oder
-c. die gesuchstellende Person oder Organisation glaubhaft macht, dass die
-betroffene Person die Einwilligung verweigert, um ihr die Durchsetzung
-von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger
-Interessen zu verwehren; der betroffenen Person ist vorher, nach
-Möglichkeit, Gelegenheit zur Stellungnahme zu geben.
-3
-
-Zudem kann die Einwohnerkontrolle einer privaten Person oder
-Organisation im Einzelfall auf Anfrage hin Name, Vorname, Geschlecht,
-Adresse, Beruf, Geburtsdatum sowie die Wohnortsanmeldung und -abmeldung einer Person bekanntgeben, wenn ein berechtigtes Interesse
-glaubhaft gemacht wird.
-4
-Der Einwohnergemeinderat kann die Bekanntgabe von Personendaten für
-Adressbücher und ähnliche Nachschlagewerke bewilligen.
-
-Einwohnerkontrollverordnung
-
-113.11
-
-5
-
-Werden Daten ausschliesslich für schützenswerte ideelle Zwecke
-verwendet und nicht an Dritte weitergegeben, so können sie nach
-bestimmten Gesichtspunkten geordnet bekanntgegeben werden.
 Art. 22
 
 Aufhebung bisherigen Rechts
@@ -353,16 +303,16 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a. Art. 1 bis 13, Art. 18 Abs. 1 und 3, Art. 20 Abs. 1 sowie Art. 21 und 22 der
 Verordnung über Einwohnerkontrolle, Niederlassung und Aufenthalt vom
-19. Dezember 19747;
+19. Dezember 197412;
 b. die Vollziehungsverordnung zum Bundesgesetz betreffend die
 zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter vom
-21. April 18928.
+21. April 189213.
 Art. 23
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat9,
-wann diese Verordnung in Kraft tritt.10 Sie unterliegt dem fakultativen
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat14,
+wann diese Verordnung in Kraft tritt.15 Sie unterliegt dem fakultativen
 Referendum.
 
 1
@@ -372,20 +322,38 @@ Referendum.
 4
 5
 6
+
+LB XXIV, 121; geändert durch das Einführungsgesetz zur Änderung des
+Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über
+die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+GDB 101
+Art. 1 Verordnung über den Heimatschein, SR 143.12
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 1.)
+Art. 9 ff. Ausweisverordnung (VAwG), SR 143.11
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 1.)
+
+Einwohnerkontrollverordnung
+
 7
 8
 9
 10
+11
+12
+13
+14
+15
 
-LB XXIV, 121; geändert durch das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
-GDB 101
-Art. 1 Verordnung über den Heimatschein, SR 143.12
-Art. 12 Verordnung über die schweizerische Identitätskarte, SR 143.3
+113.11
+
+GDB 138.2
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 1.)
 Ausführungsbestimmungen über die Gebühren für die Einwohnerkontrolle vom
 20. Dezember 1994 (GDB 113.123)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 1.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 1.)
 LB XV, 120, und XX, 236
 LB III, 32
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 25. März 1997
