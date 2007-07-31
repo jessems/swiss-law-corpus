@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/115694/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Bundes und der Stadt Bern eine Schule französischer Sprache.
 Schülerinnen und Schülern.
 3 Der Regierungsrat regelt das Weitere durch Verordnung.
 
-Art. 6 a [Eingefügt am 12. 9. 1995]
+Art. 6a [Eingefügt am 12. 9. 1995]
 Kantonale Klassen
 1 Der Kanton kann an seinen Maturitätsschulen neunte Schuljahre mit gymnasialem Unterricht führen.
 2 Der Regierungsrat regelt das Weitere durch Verordnung.
@@ -544,22 +544,7 @@ benachrichtigt es die zuständige Vormundschaftsbehörde; hievon gibt es der zus
 Kenntnis.
 VII. Die Lehrerinnen und Lehrer
 Art. 34
-Der Lehrerauftrag
-1 Die Lehrerschaft unterrichtet und erzieht die Schülerinnen und Schüler nach den in Artikel 2 festgelegten
-
-Grundsätzen. Sie achtet die Persönlichkeit des Kindes.
-2 Sie hat den Unterricht im Rahmen der gesetzlichen Bestimmungen, insbesondere des Lehrplanes,
-
-vorzubereiten, zu gestalten und auszuwerten sowie an der Organisation und Verwaltung der Schule
-teilzunehmen. Im übrigen ist sie in der Ausübung ihrer Lehrtätigkeit selbständig.
-3 Die Lehrkräfte arbeiten mit Kolleginnen und Kollegen, Eltern, Behörden und weiteren Personen im
-
-Umfeld der Schule zusammen.
-4 Die Lehrerschaft hat das Recht und die Pflicht, sich für ihren Beruf regelmässig fortzubilden.
-
-5 Sie steht unter der unmittelbaren Aufsicht der Schulkommission. Innerhalb der gesetzlichen Erlasse hat
-
-sie die Weisungen der Schulbehörden zu befolgen.
+... [Aufgehoben am 25. 9. 2005]
 Art. 35 [Fassung vom 5. 9. 2001]
 Teilnahme an Schulkommissionssitzungen
 1 Eine durch die Lehrerkonferenz gewählte Abordnung der Lehrerschaft nimmt mit beratender Stimme
@@ -568,6 +553,7 @@ und Antragsrecht an den Verhandlungen der Schulkommission teil. Die Kommission k
 der gesamten Lehrerschaft oder einzelner Lehrerinnen und Lehrer verlangen. Jede Lehrkraft ist berechtigt,
 ihre persönlichen Anliegen vor der Kommission zu vertreten. Werden Befugnisse einer zentralen Behörde
 zugewiesen, gilt die Regelung sinngemäss.
+
 2 Die Lehrerinnen und Lehrer treten in den Ausstand bei Verhandlungen, die sie, eine Kollegin oder einen
 
 Kollegen persönlich betreffen, sowie bei Anstellungen, wenn die Schulkommission ihre Anwesenheit nicht
@@ -617,7 +603,6 @@ unterbreiten.
 3 Die zuständige Stelle der Erziehungsdirektion erhebt für die Vorprüfung eine Gebühr nach Zeitaufwand.
 
 Art. 46
-
 Primar-, Real- und Sekundarklassen
 1 Die Schülerinnen und Schüler werden in Primarklassen sowie in Real- und Sekundarklassen
 
@@ -689,7 +674,6 @@ abschliessend. [Fassung vom 5. 9. 2001]
 
 X. Behörden
 1. Gemeindebehörden
-
 Art. 50
 Schulkommission
 1 Unmittelbare Aufsichts- und Verwaltungsbehörden der Schulen sind die Schulkommissionen. Jede
@@ -780,6 +764,7 @@ Die Erziehungsdirektion gibt ein amtliches Publikationsorgan für das Bildungswe
 Art. 55
 ... [Aufgehoben am 8. 9. 2004]
 Art. 56
+
 Schulversuche
 1 Die Erziehungsdirektion kann Schulversuche gestatten oder veranlassen, so insbesondere mit neuen
 
@@ -907,9 +892,9 @@ Klassenlektüre, Klassenaustausch unterstützen.
 3 Er fördert insbesondere den Unterrichtsbesuch von Schülerinnen und Schülern des deutschsprachigen
 
 Sprachgebiets im französischsprachigen und umgekehrt. [Fassung vom 5. 9. 2001]
-
 5. Schweizerschulen im Ausland
 Art. 63
+
 Der Kanton kann Schweizerschulen im Ausland, für die er das Patronat übernommen hat, unterstützen,
 insbesondere mit Beiträgen und Beratung.
 XII. Private Schulung
@@ -963,10 +948,10 @@ Eltern, einzusenden.
 2 Wenn sie im Laufe des Schuljahres schulpflichtige Kinder aufnehmen oder entlassen, haben sie dies
 
 innert einer Woche der betreffenden Schulkommission schriftlich mitzuteilen.
-
 3 Die Inhaber der Privatschulen sind für die Folgen der Nichtbeachtung dieser Vorschriften verantwortlich.
 
 Art. 70
+
 Führung und Besuch einer nicht bewilligten Schule
 1 Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis zu 20 000 Franken bestraft. [Fassung
 
@@ -1048,10 +1033,7 @@ nach Artikel 46 Absatz 3 für gemeinsamen Unterricht von Real- und Sekundarschü
 
 e
 
-Bisher definitiv an Sekundarschulen gewählte Sekundarlehrerinnen und -lehrer, die nach
-Einführung der neuen Schulstruktur ganz oder teilweise am 5. und 6. Schuljahr der Primarschule
-oder an Realklassen unterrichten, werden im Rahmen des bisherigen Beschäftigungsgrades
-weiterhin als Sekundarlehrkräfte besoldet. [Fassung vom 20. 1. 1993]
+... [Aufgehoben am 25. 9. 2005]
 
 2 Die Sekundarschulkommissionen setzen sich in Zusammenarbeit mit den betroffenen
 
@@ -1084,8 +1066,8 @@ Bern, 19. März 1992
 Im Namen des Grossen Rates
 Der Präsident: Suter
 Der Staatsschreiber: Nuspliger
-
 RRB Nr. 1940 vom 19. Mai 1993:
+
 1. Das Volksschulgesetz vom 19. März 1992 (VSG) wird wie folgt in Kraft gesetzt:
 a
 
@@ -1203,3 +1185,5 @@ Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+25.9.2005 G
+über die Anstellung der Lehrkräfte, BAG 07–53 (II.), in Kraft am 1. 8. 2007

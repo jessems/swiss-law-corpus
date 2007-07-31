@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/115694/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115704/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -408,7 +408,8 @@ Art. 23 [Teneur du 5. 9. 2001]
 Possibilité de sauter des années scolaires
 Si l'enfant est avancé et doué d'aptitudes particulières, la commission scolaire peut exceptionnellement
 l'autoriser à sauter des années scolaires sur présentation d'une demande des parents et d'une proposition
-d'un service psychologique cantonal pour enfants. Le personnel enseignant sera préalablement consulté.
+d'un service psychologique cantonal pour enfants. Le corps enseignant [Teneur du 25. 9. 2005] sera
+préalablement consulté.
 Art. 24
 Libération de l'obligation scolaire avant la fin de la scolarité obligatoire, année scolaire supplémentaire
 1 Si des raisons impérieuses l'exigent, l'inspection scolaire peut libérer l'élève de l'obligation scolaire dès
@@ -421,8 +422,8 @@ psychologique pour enfants seront préalablement consultés.
 fait neuf années de scolarité et qui souhaite aller jusqu'au bout de la formation dispensée dans la scolarité
 obligatoire peut être autorisé à suivre gratuitement l'enseignement de la neuvième année à l'école qu'il
 fréquentait jusqu'alors. S'il n'est pas apte à suivre cet enseignement ou si son comportement pose des
-problèmes particuliers, la commission scolaire peut le renvoyer ou lui refuser l'autorisation de faire une
 
+problèmes particuliers, la commission scolaire peut le renvoyer ou lui refuser l'autorisation de faire une
 année supplémentaire.
 3 Exceptionnellement, l'inspection scolaire peut autoriser l'élève qui le demande à redoubler sa neuvième
 
@@ -486,8 +487,8 @@ Discipline, mesures disciplinaires
 1 L'école veille à assurer le bon fonctionnement de l'enseignement et à créer un climat favorisant le
 
 développement des élèves. Les élèves doivent se soumettre aux règles en vigueur à l'école pour la vie en
-communauté ainsi qu'aux instructions du personnel enseignant et des autorités scolaires. [Teneur du 5. 9.
-2001]
+communauté ainsi qu'aux instructions du corps enseignant [Teneur du 25. 9. 2005] et des autorités
+scolaires. [Teneur du 5. 9. 2001]
 2 L'enseignant ou l'enseignante a le droit de prendre à l'encontre de l'élève en faute les mesures
 
 disciplinaires qu'exige la bonne marche de l'école.
@@ -566,32 +567,16 @@ commission scolaires. Les amendes perçues sont versées à la commune.
 tutélaire et signale sa démarche à l'autorité scolaire compétente.
 VII. Enseignants et enseignantes
 Art. 34
-Mandat
-1 Les enseignants et enseignantes instruisent et éduquent les élèves conformément aux principes fixés à
-
-l'article 2 et dans le respect de la personnalité de l'enfant.
-2 Ils préparent, organisent et évaluent leur enseignement et participent à l'organisation et à
-
-l'administration de l'école dans les conditions définies par les dispositions légales, notamment par le plan
-d'études. Au surplus, ils exercent leur activité de façon indépendante.
-3 Les enseignants et les enseignantes collaborent avec leurs collègues, avec les parents, avec les
-
-autorités et avec les autres personnes qui font partie de l'environnement scolaire.
-4 Ils ont le droit et le devoir de se livrer régulièrement au perfectionnement nécessaire à leur activité
-
-professionnelle.
-5 Ils sont placés sous la surveillance directe de la commission scolaire. Ils sont tenus de respecter les
-
-directives des autorités scolaires conformément aux textes législatifs.
+... [Abrogé le 25. 9. 2005]
 Art. 35
 Participation aux séances de la commission scolaire
 1 Une délégation désignée par la conférence des maîtres prend part aux discussions de la commission
 
 scolaire avec voix consultative et droit de proposition. La commission peut exiger la présence de tous les
-enseignants et enseignantes ou de certains membres du personnel enseignant. Chaque enseignant ou
-enseignante est autorisée à défendre ses intérêts personnels devant la commission. Si des attributions
-sont déléguées à une autorité centrale, la réglementa-tion est applicable par analogie. [Teneur du 5. 9.
-2001]
+enseignants et enseignantes ou de certains membres du corps enseignant [Teneur du 25. 9. 2005] . Chaque
+enseignant ou enseignante est autorisée à défendre ses intérêts personnels devant la commission. Si des
+attributions sont déléguées à une autorité centrale, la réglementation est applicable par analogie. [Teneur
+du 5. 9. 2001]
 2 L'enseignant ou l'enseignante se retire si les délibérations le ou la concernent personnellement, si elles
 
 concernent l'un ou l'une de ses collègues ou si la commission scolaire procède à l'engagement de
@@ -609,7 +594,7 @@ un droit de proposition, dans la mesure où elle n'est pas personnellement conce
 Art. 36 [Teneur du 20. 1. 1993]
 Engagement et traitement
 L'engagement et le traitement des enseignants et des enseignantes sont régis par la législation fixant le
-statut du personnel enseignant.
+statut du corps enseignant [Teneur du 25. 9. 2005] .
 Art. 37 à 42
 ... [Abrogés le 20. 1. 1993]
 Art. 43
@@ -621,7 +606,6 @@ des enseignants. [Teneur du 20. 1. 1993]
 
 un acte législatif [Teneur du 23. 6. 2004] communal qui la complète. Sa rémunération est régie par les
 dispositions applicables en la matière.
-
 3 ... [Abrogé le 5. 9. 2001]
 
 Art. 44
@@ -634,6 +618,7 @@ problème intéressant l'école dans son ensemble.
 
 vote des membres de la conférence et leur droit d'émettre une proposition.
 VIII. Organisation
+
 Art. 45 [Teneur du 23. 6. 2004]
 Actes législatifs communaux, examen préalable [Teneur du 23. 6. 2004]
 1 Les communes organisent le fonctionnement de l'école dans les limites fixées par la loi et désignent en
@@ -694,7 +679,6 @@ en vertu du premier alinéa ne sont pas conformes aux directives.
 
 la mise en place ou la suppression de cours d'approfondissement ou de cours à niveaux dans
 l'enseignement secondaire du premier degré.
-
 6 Aucune école ne peut être ouverte ou supprimée sans l'approbation du Conseil-exécutif.
 
 Art. 48
@@ -757,7 +741,6 @@ commission scolaire centrale. [Teneur du 23. 6. 2004]
 conseil communal et de la direction de l'école aux séances de la commission scolaire centrale; la
 participation du corps enseignant est régie par l'article 35.
 2. Autorités cantonales
-
 Art. 52
 Inspections scolaires
 1 Les inspections scolaires régionales exercent la surveillance du canton sur l'école obligatoire et
@@ -770,6 +753,7 @@ canton est équitablement représentée. [Teneur du 16. 6. 1997]
 3 Le Conseil-exécutif nomme les inspecteurs et les inspectrices et fixe toutes les dispositions de détail
 
 dans une ordonnance qui définit en particulier
+
 a
 
 les régions d'inspection, [Teneur du 5. 9. 2001]
@@ -838,7 +822,6 @@ publique.
 4 La Direction de l'instruction publique suit les expériences pédagogiques et en évalue les résultats.
 
 XI. Divers
-
 1. Collaboration avec des tiers
 Art. 57
 1 Le canton peut adhérer à des conventions intercantonales contribuant à l'harmonisation des conditions
@@ -850,6 +833,7 @@ pour la partie francophone du canton des dérogations aux dispositions de la pr�
 2001]
 
 2. Conclusion de conventions administratives avec d'autres cantons
+
 Art. 58
 1 Le canton peut conclure avec d'autres cantons des conventions administratives régissant la
 
@@ -910,12 +894,13 @@ visant à améliorer les conditions d'éducation, de scolarisation et de dévelo
 pédopsychiatrie privés.
 4 Les services psychologiques pour enfants et le service de pédopsychiatrie épaulent, par des conseils et
 
-des instructions, les parents, les familles, le personnel enseignant, d'autres personnes assumant des
-tâches éducatives, les autorités et les institutions.
+des instructions, les parents, les familles, le corps enseignant [Teneur du 25. 9. 2005] , d'autres personnes
+assumant des tâches éducatives, les autorités et les institutions.
 5 Les consultations, les examens et les traitements des services psychologiques pour enfants et du
 
 service de pédopsychiatrie sont gratuits pour les parents. Les franchises usuelles ou celles éventuellement
 convenues entre les parents et les caisses maladie sont exceptées.
+
 6 Le Conseil-exécutif institue, dans chaque région linguistique, une commission en tant qu'organe
 
 consultatif des services psychologiques pour enfants.
@@ -941,9 +926,10 @@ enfants.
 
 Art. 61a [Introduit le 16. 6. 1997]
 Exemption de l'obligation d'informer
-Lorsque le bien de l'enfant l'exige, les services de santé et les services de conseil ainsi que le personnel
-enseignant et ses autorités de surveillance sont exemptés de l'obligation d'informer l'autorité d'instruction
-prévue par l'article 201 du Code de procédure pénale en cas de crimes poursuivis d'office.
+Lorsque le bien de l'enfant l'exige, les services de santé et les services de conseil ainsi que le corps
+enseignant [Teneur du 25. 9. 2005] et ses autorités de surveillance sont exemptés de l'obligation d'informer
+l'autorité d'instruction prévue par l'article 201 du Code de procédure pénale en cas de crimes poursuivis
+d'office.
 4. Actions de formation périscolaires
 Art. 62
 1 Le canton peut appuyer les actions de formation périscolaires telles que les manifestations culturelles
@@ -970,17 +956,17 @@ Autorisation
 
 gérées qu'avec l'autorisation du service compétent de la Direction de l'instruction publique. Elles sont
 placées sous la surveillance du canton au même titre que les écoles publiques.
-
 2 L'autorisation de gérer une école privée est accordée pour autant que le requérant ou la requérante
 
-jouisse d'une réputation irréprochable, que le personnel enseignant justifie des qualifications requises, que
-l'établissement scolaire soit doté d'équipements suffisants et soit en mesure de transmettre les contenus
-et d'atteindre les objectifs d'enseignement assignés aux classes primaires ou aux classes générales
-publiques dans les niveaux d'enseignement appropriés.
+jouisse d'une réputation irréprochable, que le corps enseignant [Teneur du 25. 9. 2005] justifie des
+qualifications requises, que l'établissement scolaire soit doté d'équipements suffisants et soit en mesure
+de transmettre les contenus et d'atteindre les objectifs d'enseignement assignés aux classes primaires ou
+aux classes générales publiques dans les niveaux d'enseignement appropriés.
 3 Si ces conditions ne sont plus remplies et que la mise en demeure adressée à l'école privée reste sans
 
 effet, l'autorisation est retirée.
 Art. 66
+
 Langue d'enseignement
 1 Le choix de la langue d'enseignement des écoles privées qui offrent un enseignement relevant de la
 
@@ -1040,6 +1026,7 @@ XIII. Procédure
 Art. 72
 Recours administratif
 1 Un recours peut être formé à l'inspection scolaire contre une décision de la commission scolaire.
+
 2 Un recours peut être formé à la Direction de l'instruction publique contre une décision émanant de
 
 l'inspection scolaire ou d'un service de la Direction de l'instruction publique.
@@ -1104,11 +1091,7 @@ formation de l'enseignant ou de l'enseignante.
 
 e
 
-Les enseignants et enseignantes d'école secondaire au bénéfice d'une nomination définitive, qui,
-après la mise en place du nouveau système scolaire, délivreront tout ou partie de leur
-enseignement dans des classes générales ou dans les 5e et 6e années de l'école primaire
-continueront de percevoir un salaire d'enseignant d'école secondaire pour le degré d'occupation
-que représentait leur ancien poste. [Teneur du 20. 1. 1993]
+... [Abrogée le 25. 9. 2005]
 
 2 Les commissions d'école secondaire font le nécessaire, en concertation avec les commissions d'école
 
@@ -1117,6 +1100,7 @@ dans une école secondaire puissent continuer à enseigner dans une autre école
 la Direction de l'instruction publique prend les mesures de nature à assurer une activité professionnelle
 aux enseignants et enseignantes qui ne peuvent plus enseigner.
 Art. 76
+
 Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés comme il suit:
 1. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée par L du 12. 9. 1995 sur les écoles de
@@ -1190,6 +1174,7 @@ c
 le 1er août 1996: les articles 1, 10, 14c, 14d, 20, 21, 23 à 26, 33 à 36, 68, 69, 71 à 74.
 
 Appendice
+
 19.3.1992 L
 BL 1992/82; en vigueur dès le 1. 8. 1993
 Modifications
@@ -1226,7 +1211,6 @@ Pour les demandes de subventions qui ont été déposées avant l'abrogation du 
 scolaires, le montant de la subvention est calculé selon les dispositions légales qui ont été abrogées.
 ACE no 1051 du 27 mars 2002:
 Les modifications du 5 septembre 2001 de la loi du 19 mars 1992 sur l'école obligatoire entrent en vigueur
-
 comme suit:
 1. rétroactivement au 1er janvier 2002:
 articles 48, 49, 60, 61, 74, section II (abrogation de l'article 15 de la loi sur les jardins d'enfants),
@@ -1243,8 +1227,11 @@ ROB 02–70 (art. 14); L sur la société anonyme Editions scolaires bernoises (
 7. 2002 (art. 14b) et le 1. 1. 2003
 23.6.2004 L
 ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
+
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+25.9.2005 L
+ROB 07–53 (II.); L sur le statut du personnel enseignant (LSE); en vigueur dès le 1. 8. 2007
