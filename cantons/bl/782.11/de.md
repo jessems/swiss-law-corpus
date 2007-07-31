@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782.11"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/15126/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/15127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3585"
 format: "pdf"
 ---
@@ -734,62 +734,76 @@ Fassung vom 20. März 2007 (GS 36.49), in Kraft seit 1. April 2007.
 782.11
 
 15
-Anhang 4 (§ 18 kGSchV)
-4
+Anhang 41 (§ 18 kGSchV)
+4.
 
 Ermittlung der Regenwassermenge
 
 4.1 Bestimmung über die Abschätzung der versiegelten Fläche
-a. Methode
+a) Methode
 Die versiegelte Gesamtfläche pro Gemeinde, von der Regenwasser abfliesst,
 setzt sich zusammen aus:
-– Strassenflächen
-– Gebäudeflächen
-– Anteil der versiegelten Freiflächen.
+- Strassenflächen
+- versiegelte Flächen in Industrie- und Gewerbezonen
+- versiegelte Flächen in Zonen öffentlicher Werke und Anlagen
+- Gebäudeflächen der übrigen Zonen
+- Anteil der versiegelten Freiflächen.
 Die versiegelte Gesamtfläche minus die Flächen, von denen das Regenwasser
 versickert oder getrennt abgeleitet wird, ergibt die Fläche, die an die Mischwasserkanalisation angeschlossen ist. Diese Fläche, multipliziert mit der jährlichen Regenmenge von 1'000 mm pro Jahr, ergibt die in die Mischwasserkanalisation eingeleitete Regenwassermenge.
+b) Erstellung
+Der ARA-Betreiber erstellt pro Gemeinde eine Zusammenstellung aller Parzellen
+mit Parzellennummer, Parzellenfläche und Gebäudefläche aus der Grundbuchvermessung. Die Zusammenstellung ist in drei Klassen unterteilt:
+- Strassenparzellen
+- Parzellen in Industrie- und Gewerbezonen sowie in Zonen für öffentliche
+Werke und Anlagen
+- übrige Parzellen.
+Bei den Strassenflächen (Gemeinde-, Kantonsstrassen) wird grundsätzlich die
+gesamte Fläche als versiegelte Fläche angenommen. Die Gemeinden können
+bei den einzelnen Strassenflächen deklarieren, wie gross die tatsächlich an die
+Mischwasserkanalisation angeschlossene Fläche ist.
+Die Flächen der Industrie- und Gewerbezonen und der Zonen der öffentlichen
+Werke werden mit einem Faktor für die Berechnung der versiegelten Fläche
+vorbelegt. Die Gemeinden können bei den einzelnen Parzellen deklarieren, wie
+gross die tatsächlich an die Mischwasserkanalisation angeschlossenen Flächen
+sind.
+Für alle übrigen Parzellen berechnet sich die versiegelte Fläche aus der bekann1
 
 16
 
-782.11
-
-– mehr als 1/8 der Gesamtfläche Sickerflächen aus Splitt oder unbelebtem
+ten Gebäudefläche multipliziert mit der Faktor 1.72 (Verhältnis der versiegelten
+Fläche zur Gebäudefläche). Die Gemeinden können angeben, bei welchen
+Parzellen die tatsächlich angeschlossenen versiegelten Flächen kleiner als 30%
+der berechneten Fläche sind (Gebäude mit Versickerung, getrennter Ableitung,
+nicht abflusswirksame Freiflächen etc.). Bei diesen Parzellen, bei denen somit
+weniger als die Hälfte der effektiven Gebäudefläche angeschlossen ist, wird als
+versiegelte Fläche Null anstelle des berechneten Wertes eingesetzt.
+Als nicht versiegelt gelten:
+a. befestigte Beläge auf natürlichem Untergrund, wenn sie aus wasserdurchlässigen Materialien bestehen (z.B. Sickersteine aus Kunststoff oder Beton)
+- mehr als 1/4 der Gesamtfläche Sickerflächen aus Sand oder natürlichem
+belebtem Boden sind
+- mehr als 1/8 der Gesamtfläche Sickerflächen aus Splitt oder unbelebtem
 Boden sind.
-b) Dachbegrünungen, wenn die Substratmächtigkeit grösser als 120 cm ist. Für
+b. Dachbegrünungen, wenn die Substratmächtigkeit grösser als 120 cm ist. Für
 Flächen mit Regenwasserableitung zu einer Dachbegrünung berechnet sich
 die Substratmächtigkeit nach der gesamten Einzugsfläche.
-Aus der erfolgten Deklaration der Gemeinde berechnet der ARA Betreiber für
+Aus der erfolgten Deklaration der Gemeinde berechnet der ARA-Betreiber für
 jede Parzelle die an die Mischwasserkanalisation angeschlossene Fläche. Aus
 der Addition der einzelnen Parzellenflächen ergibt sich die massgebende Gesamtfläche. Diese Fläche, multipliziert mit der Regenmenge von 1'000 mm, ergibt
 die jährliche eingeleitete Regenwassermenge.
-c. Mutation
+c) Mutation
 Die Mutation erfolgt jährlich. Auf Basis der letztjährigen Deklaration geben die
 Gemeinden die Veränderungen an.
 
 4.2 Bestimmung über die Vermessung der versiegelten Fläche
-b. Erstellung
-Der ARA-Betreiber erstellt pro Gemeinde eine Zusammenstellung aller Parzellen
-mit Parzellennummer, Parzellenfläche und Gebäudefläche aus der Grundbuchvermessung.
-Die Gemeinden geben an, bei welchen Parzellen es sich um Strassenflächen
-handelt. Bei den Strassenflächen (Gemeinde-, Kantonsstrassen) wird grundsätzlich die gesamte Fläche als versiegelte Fläche angenommen. Die Gemeinden
-können bei den einzelnen Strassenflächen deklarieren, wie gross die tatsächlich
-an die Mischwasserkanalisation angeschlossene Fläche ist.
-Für alle übrigen Parzellen berechnet sich die versiegelte Fläche aus der bekannten Gebäudefläche multipliziert mit der Faktor 1.72 (Verhältnis der versiegelten
-Fläche zur Gebäudefläche). Die Gemeinden können angeben, bei welchen
-Parzellen die tatsächlich angeschlossenen versiegelten Flächen kleiner als 30%
-der berechneten Fläche sind (Gebäude mit Versickerung, getrennter Ableitung,
-nicht abflusswirksame Freiflächen etc.). Bei diesen Parzellen wird als versiegelte
-Fläche Null anstelle des berechneten Wertes eingesetzt.
-Als nicht versiegelt gelten:
-a. befestigte Beläge auf natürlichem Untergrund, wenn sie aus wasserdurchlässigen Materialien bestehen (z.B. Sickersteine aus Kunststoff oder Beton)
-– mehr als 1/4 der Gesamtfläche Sickerflächen aus Sand oder natürlichem
-belebtem Boden sind
-
-79 - 1.9.2007
-
 Die Gemeinde liefert die durch Vermessungen parzellenweise ermittelten versiegelten Flächen, welche an die Mischwasserkanalisation angeschlossen sind. Die
 Vermessungen müssen flächendeckend alle durch die Misch- oder Trennkanalisation erschlossenen Parzellen erfassen. Die Ergebnisse sind numerisch und
 kartografisch darzustellen.
+
+Fassung vom 10. Juli 2007 (GS 36.233), in Kraft seit 1. August 2007.
+
+79 - 1.9.2007
+
+782.11
 
 79 - 1.9.2007
 
