@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.132"
 title: "Règlement sur la reconnaissance des certificats de maturité gymnasiale"
 lang: "fr"
-version: "1995-08-01"
-source: "https://www.lexfind.ch/tolv/56804/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/56805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10758"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ janvier
 Règlement
 sur la reconnaissance des certificats de maturité
 gymnasiale (RRM)
+
+Etat au
+er
+1 août 2007
 
 La Conférence suisse des directeurs cantonaux de l'instruction publique
 (CDIP),
@@ -136,16 +140,19 @@ venant d'autres types d'écoles. Ces élèves doivent y effectuer en principe le
 deux dernières années d'études précédant la maturité.
 Corps enseignant
 
+Art. 72) 1Dans le cursus préparant à la maturité (art. 6, al. 2 et 3),
+l'enseignement doit être dispensé par des titulaires d'un diplôme
+d'enseignement pour les écoles de maturité gymnasiale ou des personnes au
+bénéfice d'une formation scientifique et pédagogique équivalente. Dans les
+2)
+
 2
 
-Art. 7 1Dans le cursus préparant à la maturité (art. 6, al. 2 et 3),
-l'enseignement doit être dispensé par des titulaires d'un diplôme secondaire
-supérieur ou des personnes au bénéfice d'une formation scientifique et
-pédagogique équivalente. En outre, dans les disciplines où la qualification à
-l'enseignement s'acquiert dans des universités, un titre universitaire
-correspondant est exigé.
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
 
 410.132
+disciplines où la qualification peut s'acquérir à l'université, le titre exigé est le
+master universitaire.
 2
 
 Au degré secondaire I, l'enseignement peut être confié à des titulaires de ce
@@ -160,24 +167,29 @@ directeurs cantonaux de l'instruction publique pour l'ensemble de la Suisse.
 Disciplines de
 maturité
 
-Art. 9 1Les sept disciplines fondamentales, l'option spécifique et l'option
-complémentaire constituent l'ensemble des disciplines de la maturité.
+Art. 93) 1Les disciplines fondamentales, l'option spécifique, l'option
+complémentaire et le travail de maturité constituent l'ensemble des disciplines
+de la maturité.
 2
 
 Les disciplines fondamentales sont:
 
 a) la langue première;
 b) une deuxième langue nationale;
-c) une troisième langue, qui peut être soit une troisième langue nationale, soit
-l'anglais, soit une langue ancienne;
+c) une troisième langue (une langue nationale, l'anglais ou une langue
+ancienne);
 d) les mathématiques;
-e) le domaine des sciences expérimentales, comprenant obligatoirement un
-enseignement en biologie, chimie et physique;
-f) le domaine des sciences humaines, comprenant obligatoirement un
-enseignement en histoire et géographie ainsi qu'une introduction à
-l'économie et au droit;
-g) les arts visuels et/ou la musique.
+e) la biologie;
+f) la chimie;
+g) la physique;
+h) l'histoire;
+i) la géographie;
+j) les arts visuels et / ou la musique.
 3
+
+Les cantons ont la possibilité d'offrir la philosophie comme discipline
+fondamentale supplémentaire.
+4
 
 L'option spécifique est à choisir parmi les disciplines ou groupes de
 disciplines suivants:
@@ -190,39 +202,49 @@ e) économie et droit;
 f) philosophie/pédagogie/psychologie;
 g) arts visuels;
 h) musique.
-4
+5
 
 L'option complémentaire est à choisir parmi les disciplines suivantes:
 
 a) physique;
-b) chimie;
-c) biologie;
-d) applications des mathématiques;
-e) histoire;
-f) géographie;
-g) philosophie;
-h) enseignement religieux;
-i) économie et droit;
-j) pédagogie/psychologie;
-k) arts visuels;
+
+3)
+
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+
 3
 
 410.132
-l) musique;
-m) sport.
-5
+b) chimie;
+c) biologie;
+d) applications des mathématiques;
+e) informatique;
+f) histoire;
+g) géographie;
+h) philosophie;
+i) enseignement religieux;
+j) économie et droit;
+k) pédagogie / psychologie;
+l) arts visuels;
+m) musique;
+n) sport.
+6
 
 Une langue étudiée comme discipline fondamentale ne peut être choisie
 comme option spécifique. Il est également exclu que la même discipline soit
 choisie au titre d'option spécifique et option complémentaire. Le choix de la
 musique ou des arts visuels comme option spécifique exclut celui de la
 musique, des arts visuels ou du sport comme option complémentaire.
-6
+7
+
+Tous les élèves suivent obligatoirement un cours d'introduction à l'économie
+et au droit.
+8
 
 Le canton décide quels enseignements sont offerts dans le cadre de cet
 éventail de disciplines (disciplines fondamentales, options spécifiques et
 complémentaires).
-7
+9
 
 Dans la discipline fondamentale "deuxième langue nationale", un choix entre
 deux langues au moins est offert. Dans les cantons plurilingues, une deuxième
@@ -237,22 +259,28 @@ Proportions
 respectives des
 domaines d'étude
 
-Art. 11 Proportions des enseignements:
-a) disciplines fondamentales:
-1. domaines des langues ........................................................
+Art. 114) Le temps total consacré à l'enseignement des disciplines
+mentionnées à l'article 9 doit être réparti en respectant les proportions
+suivantes:
+a) disciplines fondamentales et obligatoires:
+1. langues
+(langues premières, deuxième et troisième langue) ...........
 
 30 – 40%
 
-2. domaine des mathématiques et des sciences
-expérimentales ....................................................................
+2. mathématiques et sciences expérimentales
+(biologie, chimie et physique) ..............................................
 
-20 – 30%
+25 – 35%
 
-3. domaine des sciences humaines ........................................
+3. sciences humaines
+(histoire, géographie, introduction à l'économie et au droit
+et le cas échéant philosophie) .............................................
 
 10 – 20%
 
-4. domaine des arts .................................................................
+4. domaine des arts
+(arts visuels et/ou musique) ................................................
 
 5 – 10%
 
@@ -260,6 +288,18 @@ b) options: option spécifique, option complémentaire et travail
 de maturité ...............................................................................
 
 15 – 25%
+
+4)
+
+4
+
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+
+410.132
+Interdisciplinarité
+
+Art. 11a5) Chaque école pourvoit à ce que les élèves soient familiarisés aux
+approches interdisciplinaires.
 
 Troisième langue
 nationale
@@ -290,15 +330,12 @@ b) une deuxième langue nationale; si le canton est plurilingue, il peut se limi
 à une de ses autres langues cantonales;
 c) les mathématiques;
 d) l'option spécifique;
-4
-
-410.132
 e) une autre discipline, conformément aux dispositions cantonales.
 Notes de maturité
 et évaluation du
 travail de maturité
 
-Art. 15
+Art. 156)
 
 1
 
@@ -308,7 +345,9 @@ a) dans les disciplines qui font l'objet d'un examen, sur la base des résultats
 de la dernière année enseignée et des résultats obtenus à l'examen. Ces
 deux éléments ont le même poids;
 b) dans les autres disciplines, sur la base des résultats de la dernière année
-enseignée.
+enseignée;
+c) au travail de maturité, sur la base de la mise en œuvre du projet, du
+document déposé et de la présentation orale.
 2
 
 Le travail de maturité est évalué sur la base des prestations écrites et orales.
@@ -316,16 +355,28 @@ Le travail de maturité est évalué sur la base des prestations écrites et ora
 Critères de
 réussite
 
-Art. 16 1Les prestations dans les disciplines de maturité sont exprimées en
+Art. 167) 1Les prestations dans les disciplines de maturité sont exprimées en
 notes et demi-notes. La meilleure note est 6, la plus mauvaise 1. Les notes audessous de 4 sanctionnent des prestations insuffisantes.
 2
 
-Le certificat est obtenu si pour l'ensemble des neufs disciplines de maturité:
-
+Le certificat est obtenu si pour l'ensemble des neufs disciplines de maturité
+définies à l'article 9, alinéa 1:
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4
 n'est pas supérieur à la somme simple de tous les écarts vers le haut par
 rapport à cette même note;
-b) trois notes au plus sont inférieures à 4.
+b) quatre notes au plus sont inférieures à 4.
+
+5)
+6)
+7)
+
+Introduit par A du 14 juin 2007 (FO 2008 N° 39)
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+
+5
+
+410.132
 3
 
 Deux tentatives d'obtention du certificat sont autorisées.
@@ -346,14 +397,19 @@ réglementation peut être reconnue.
 Expériences
 pilotes
 
-Art. 19 Pour permettre des expériences pilotes, les dispositions de ce
-règlement peuvent faire l'objet de dérogations.
+Art. 198) 1Les dispositions de ce règlement peuvent faire l'objet de
+dérogations pour permettre des expériences pilotes et pour les écoles suisses
+à l'étranger.
+2
 
+Pour les expériences pilotes, l'octroi de dérogations relève de la commission
+suisse de maturité du Département fédéral de l'Intérieur et pour les écoles
+suisses à l'étranger du comité de la CDIP.
 Exigences quant à
 la forme du
 certificat
 
-Art. 20
+Art. 209)
 
 1
 
@@ -368,12 +424,8 @@ d) les nom, prénom, lieu d'origine (pour les étrangers: nationalité et lieu d
 naissance) et date de naissance du titulaire;
 e) la période pendant laquelle le titulaire a fréquenté l'établissement qui délivre
 le certificat;
-f) les 9 notes obtenues dans les disciplines mentionnées à l'article 9;
-g) le titre du travail de maturité ainsi que son évaluation;
-
-5
-
-410.132
+f) les notes obtenues dans les disciplines mentionnées à l'article 9, alinéa 1;
+g) le titre du travail de maturité;
 h) le cas échéant, la mention "maturité bilingue" avec indication de la
 deuxième langue;
 i) les signatures des autorités cantonales et de la direction de l'école.
@@ -389,6 +441,15 @@ sont réglées dans la convention administrative du 16 janvier/15 février 1995
 passée entre le Conseil fédéral suisse et la Conférence suisse des directeurs
 de l'instruction publique.
 
+8)
+9)
+
+6
+
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+
+410.132
 Section 5: Procédure
 Compétences
 
@@ -427,8 +488,41 @@ Art. 25 Le canton doit faire preuve, dans les huit années qui suivent l'entrée
 en vigueur, que ses certificats de maturité, ou ceux qu'il reconnaît lui-même,
 sont conformes à ce règlement.
 
+Dispositions
+transitoires
+concernant les
+modifications du
+14 juin 2007
+
+Art. 25a10) 1Les demandes de reconnaissance déposées pour le régime
+juridique antérieur sont évaluées selon le même régime.
+2
+
+Les demandes de reconnaissance déposées après l'entrée en vigueur des
+modifications du 14 juin 2007 sont évaluées selon le nouveau régime juridique.
+3
+
+Les formations dont les certificats (certificats de maturité) ont été reconnus
+selon le régime juridique antérieur doivent être adaptées au nouveau régime
+en l'espace d'une année après l'entrée en vigueur des modifications du 14 juin
+2007. Les adaptations effectuées sont à soumettre à la commission suisse de
+maturité pour vérification.
 Entrée en vigueur
 
-Art. 26 Le présent règlement entre en vigueur le 1er août 1995.
+Art. 2611)
 
-6
+1
+
+Le présent règlement entre en vigueur le 1er août 1995.
+
+2
+
+Les modifications du 14 juin 2007 prennent effet le 1er août 2007.
+
+10)
+11)
+
+Introduit par A du 14 juin 2007 (FO 2008 N° 39)
+Teneur selon A du 14 juin 2007 (FO 2008 N° 39)
+
+7
