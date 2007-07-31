@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.3"
 title: "Haftungsgesetz"
 lang: "de"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/66324/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12877"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ Dieses Gesetz findet auf private Schadenverursacher keine Anwendung.
 Wenn Privaten die Erfüllung einer hoheitlichen Aufgabe übertragen wurde,
 haftet das Gemeinwesen. Vorbehalten bleiben besondere gesetzliche
 Bestimmungen sowie der Rückgriff auf die schadenverursachenden Auftragnehmer.6
-
 Art. 4
 
 c. Andere Haftungsbestimmungen
@@ -58,7 +57,6 @@ c. Andere Haftungsbestimmungen
 
 Dieses Gesetz findet keine Anwendung, soweit die Haftung durch
 Bundesrecht oder besonderen kantonalen Erlass geregelt ist.
-
 2
 
 Das Gemeinwesen haftet nach Massgabe dieses Gesetzes jedoch
@@ -85,7 +83,6 @@ Haftung aus rechtswidriger Tätigkeit
 
 Das Gemeinwesen haftet für den Schaden, den seine Organe Dritten in
 Ausübung hoheitlicher Tätigkeit widerrechtlich zufügen.8
-
 2
 
 Dem Geschädigten steht kein Anspruch gegen den Schädiger zu.
@@ -108,12 +105,10 @@ Einschränkung der Haftung
 
 Die Rechtmässigkeit formell rechtskräftiger Entscheide kann nicht in einem
 Haftungsverfahren überprüft werden.
-
 2
 
 Für Schaden aus falscher Auskunft haftet das Gemeinwesen nur bei
 Vorsatz oder grober Fahrlässigkeit der handelnden Person.11
-
 Art. 9
 
 Haftung mehrerer Gemeinwesen
@@ -123,7 +118,6 @@ Haftung mehrerer Gemeinwesen
 Hat eine im Dienst mehrerer Gemeinwesen stehende Person Schaden
 zugefügt, so haften diese solidarisch, wenn die amtliche Tätigkeit nicht
 ausschliesslich einzelnen Gemeinwesen zuzurechnen ist.12
-
 2
 
 Die beteiligten Gemeinwesen tragen den Schaden nach Massgabe ihres
@@ -138,16 +132,13 @@ Die Schadenersatzforderung gegen das Gemeinwesen verjährt mit Ablauf
 von zwei Jahren seit Kenntnis des Schadens und des haftpflichtigen
 Gemeinwesens, spätestens aber zehn Jahre nach der schädigenden
 Handlung.
-
 2
-
 Stellt die schädigende Handlung ein strafbares Verhalten dar, für welches
 das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
-
 3
-
 Die Verjährung kann auch durch schriftliche Geltendmachung der
 Schadenersatzforderung beim Gemeinwesen unterbrochen werden.
+
 Art. 11
 
 Verwirkung
@@ -179,7 +170,6 @@ Die Behördemitglieder oder Angestellten haften für den Schaden, den sie
 dem Gemeinwesen direkt oder indirekt durch vorsätzliche oder
 grobfahrlässige Verletzung ihrer Amtspflichten zugefügt haben, und zwar
 auch nach Ende des Dienstverhältnisses.
-
 2
 
 Haben mehrere Behördemitglieder oder Angestellte den Schaden
@@ -196,12 +186,11 @@ Rückgriff
 Hat das Gemeinwesen einem Geschädigten Ersatz geleistet, so kann es
 auf die Behördemitglieder oder Angestellten Rückgriff nehmen, die den
 Schaden vorsätzlich oder grobfahrlässig verschuldet haben.
-
 2
-
 Haben mehrere Behördemitglieder oder Angestellte den Schaden
 nachweisbar gemeinsam verschuldet, so sind sie anteilmässig nach der
 Grösse des Verschuldens zu belangen.
+
 Art. 1517
 
 Verzicht
@@ -218,7 +207,6 @@ Benachrichtigung
 
 Das Gemeinwesen benachrichtigt die Behördemitglieder oder Angestellten,
 gegen die ein Rückgriff in Frage steht, sobald jemand von ihm Schadenersatz begehrt.
-
 2
 
 Versäumt das Gemeinwesen die Benachrichtigung, so werden die
@@ -242,7 +230,6 @@ Der Schadenersatz- bzw. Rückgriffsanspruch des Gemeinwesens verjährt
 mit Ablauf von zwei Jahren seit Kenntnis des Schadens und der
 haftpflichtigen Behördemitglieder oder Angestellten, spätestens aber zehn
 Jahre nach der schädigenden Handlung.
-
 2
 
 Lehnen die Behördemitglieder oder Angestellten den Schadenersatz- bzw.
@@ -258,18 +245,16 @@ Art. 19
 Geltendmachung
 
 1
-
 Schadenersatz- und Rückgriffsansprüche gegen Behördemitglieder oder
 Angestellte werden durch deren Wahlbehörde geltend gemacht.23
-
 2
 
 Abweichend sind zur Geltendmachung zuständig:
 a. der Kantonsrat, wenn sich die Ansprüche gegen einen Regierungsrat
 richten;
-b. der Regierungsrat, wenn die Wahl durch die Landsgemeinde oder den
-Kantonsrat erfolgt oder wenn sich die Ansprüche gegen einen Kantonsrat
-oder Gemeinderat richten;
+b. der Regierungsrat, wenn die Wahl durch das Volk oder den Kantonsrat
+erfolgt oder wenn sich die Ansprüche gegen einen Kantonsrat oder
+Gemeinderat richten;24
 c. der Gemeinderat, wenn die Wahl durch die Gemeindeversammlung
 erfolgt.
 
@@ -279,27 +264,26 @@ Art. 20
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Verantwortlichkeitsgesetz
-vom 13. Wintermonat 186924 aufgehoben.
+vom 13. Wintermonat 186925 aufgehoben.
 Art. 21
 
 Übergangsregelung
 
 1
-
 Dieses Gesetz findet Anwendung auf Haftungsansprüche, die nach seinem
 Inkrafttreten entstehen.
-
 2
-
 Für die Verjährung von Ansprüchen sind in jedem Fall die Bestimmungen
 des vorliegenden Gesetzes anwendbar.
+
 Art. 22
 
 Inkrafttreten
 
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
+Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.26
 
 1
+
 2
 3
 4
@@ -325,9 +309,11 @@ Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
 24
 
 LB XX, 353; geändert durch Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft seit
-1. Juli 1997 (LB XXIV, 320)
+1. Juli 1997 (LB XXIV, 320), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 220
-LB XIII, 1
+GDB 101
 Geändert durch Art. 77 Bst. a des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. b des Staatsverwaltungsgesetzes
 Geändert durch Art. 77 Bst. c des Staatsverwaltungsgesetzes
@@ -337,15 +323,25 @@ SR 220
 Fassung gemäss Art. 77 Bst. e des Staatsverwaltungsgesetzes
 Geändert durch Art. 77 Bst. f des Staatsverwaltungsgesetzes
 Geändert durch Art. 77 Bst. g des Staatsverwaltungsgesetzes
-LB XIII, 61, und XVIII, 164
+LB XIII, 61, und XVIII, 164 (heute GOG vom 22. September 1996, GDB 134.1)
 Geändert durch Art. 77 Bst. h des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
-LB XIII, 88
+GDB 240.11
 Fassung gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
-LB XIII, 61, und XVIII, 164
+LB XIII, 61, und XVIII, 164 (heute GOG vom 22. September 1996, GDB 134.1)
 Geändert gemäss Art. 77 Bst. h des Staatsverwaltungsgesetzes
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 2.)
+
+Haftungsgesetz
+
+25
+26
+
 LB I, 112
+An der Volksabstimmung vom 24. September 1989 angenommen
+
+130.3
