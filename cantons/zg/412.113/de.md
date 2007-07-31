@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/101475/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/101477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Reglement
 über die Promotion an den öffentlichen Schulen1)
 vom 5. Juni 19822)
-Der Erziehungsrat des Kantons Zug
-gestützt auf § 17 des Schulgesetzes vom 27. September 19903) und § 2 Abs. 1
-des Gesetzes über die kantonalen Schulen vom 27. September 19904) 5),
+Der Bildungsrat des Kantons Zug,
+gestützt auf § 17 Abs. 2 des Schulgesetzes vom 27. September 19903) und § 5
+Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 19904),
 beschliesst:
 1. Abschnitt
 Allgemeine Bestimmungen
@@ -54,13 +54,13 @@ Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 20
 3)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.113
 2
 Die Leistungsnoten werden in ganzen und halben Noten mit den Ziffern
-6 bis 1 bewertet, wobei im Zeugnis für die halben Noten die Schreibweise
-5–6, 4–5 usw. gilt.
+6 bis 1 bewertet, wobei im Zeugnis für die halben Noten die Schreibweise 5–
+6, 4–5 usw. gilt.
 3
 Im Religionsunterricht richtet sich die Pflicht zur Notengebung nach den
 Weisungen des römisch-katholischen Dekanats bzw. der evangelisch-reformierten Kirchgemeinde.
@@ -147,7 +147,7 @@ Technik, Lebenskunde, Bibel)
 Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.113
 Mathematik
@@ -169,15 +169,15 @@ Die massgebliche Promotionsnote wird wie folgt berechnet: Deutsch
 mündlich und schriftlich (Durchschnitt) plus Mathematik plus Mensch und
 Umwelt geteilt durch drei.
 3
-Für die übrigen Schüler erfolgt der Übertritt unbedingt. Eine Rückversetzung während des Schuljahres kann nur nach Anhören des Schulpsychologischen Dienstes auf Antrag des Lehrers von der Schulkommission verfügt
-werden.
+Für die übrigen Schüler erfolgt der Übertritt unbedingt. Eine Rückversetzung während des Schuljahres kann nur nach Anhören des Schulpsychologischen Dienstes auf Antrag des Lehrers vom Rektor verfügt werden.2)
 4
 Wenn die Promotion gefährdet ist, hat der Klassenlehrer die Eltern spätestens bis Ende April zu informieren.
-3. Abschnitt2)
+
+3. Abschnitt3)
 §§ 11–21
 4. Abschnitt
-Sekundarstufe I der gemeindlichen Schulen 3)
-§ 223)
+Sekundarstufe I der gemeindlichen Schulen 4)
+§ 224)
 Notengebung
 1
 In den nachstehenden Pflichtfächern sind Noten zu erteilen:
@@ -185,8 +185,10 @@ Deutsch mündlich
 (Sprechen, Hörverständnis, Lese- und Sprechtechnik,
 Grammatik)
 Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
-Aufgehoben durch § 16 der V betr. das Übertrittsverfahren vom 17. Dez. 1991 (GS 23, 895).
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 287); in Kraft am 1. Aug. 2007.
 3)
+Aufgehoben durch § 16 der V betr. das Übertrittsverfahren vom 17. Dez. 1991 (GS 23, 895).
+4)
 Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
 1)
 2)
@@ -239,13 +241,13 @@ Deutsch Förderstunde
 Informatik
 Studium
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.113
 § 231)
 Erfahrungsnote
-Die für den Wechsel von der Sekundarschule an die Fachmittelschule2),
-an die Handelsmittelschule sowie ans Gymnasium massgebliche Erfahrungsnote wird wie folgt berechnet:
+Die für den Wechsel von der Sekundarschule an die Fachmittelschule,
+an die Wirtschaftsmittelschule sowie ans Gymnasium massgebliche Erfahrungsnote wird wie folgt berechnet:2)
 Deutsch mündlich und schriftlich (Durchschnitt) plus Französisch mündlich und schriftlich (Durchschnitt) plus Englisch mündlich und schriftlich
 (Durchschnitt), plus Arithmetik/Algebra plus Geometrie plus Welt- und Umweltkunde und Naturlehre (Durchschnitt) geteilt durch sechs.
 § 241)
@@ -260,54 +262,45 @@ können in der Regel in die nächste Klasse der Sekundarschule wechseln.
 3
 Sekundarschüler, die in den Pflichtfächern im Durchschnitt ungenügende Leistungen erbringen und in einem Fach den tieferen Niveaukurs besuchen, wechseln in der Regel in die nächste Klasse der Realschule.
 4
-Das Lehrerteam der betreffenden Klasse und die Eltern entscheiden gemeinsam. Wenn sie sich nicht einigen können, entscheidet die Schulkommission.
+Das Lehrerteam der betreffenden Klasse und die Eltern entscheiden gemeinsam. Wenn sie sich nicht einigen können, entscheidet der Rektor.2)
 § 251)
 Repetition
 Die Repetition einer Klasse ist nur in besonderen Fällen mit Bewilligung
-der Schulkommission möglich, wenn die Gesamtbeurteilung durch das Lehrerteam der betreffenden Klasse und eine allfällige Stellungnahme des Schulpsychologischen Dienstes dies als angezeigt erscheinen lassen.
+des Rektors2) möglich, wenn die Gesamtbeurteilung durch das Lehrerteam der
+betreffenden Klasse und eine allfällige Stellungnahme des Schulpsychologischen Dienstes dies als angezeigt erscheinen lassen.
 § 261)
 Zuweisung in die Niveaukurse
 1
 Schüler, die Ende der sechsten Primarklasse in Mathematik eine Zeugnisnote von mindestens 4,50 erreichen, werden dem höheren Niveaukurs zugewiesen. Werden drei Niveaus geführt, erfolgt bei einer Zeugnisnote von
-mindestens 4,00 die Zuweisung in den mittleren Niveaukurs.
-Schüler der Kleinklassen B werden in der Regel dem tiefsten Niveau zugewiesen.
+mindestens 4,00 die Zuweisung in den mittleren Niveaukurs. Schüler der
+Kleinklassen für lernbehinderte Kinder werden in der Regel dem tiefsten
+Niveau zugewiesen.2)
 1)
 2)
 
 6
 
 Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
-Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 287); in Kraft am 1. Aug. 2007.
 
 412.113
 2
 Das Lehrerteam der betreffenden Klasse und die Eltern entscheiden über
 die Zuweisung in den Niveaukurs Französisch in der Regel bis Ende November, spätestens aber bis Ende des 1. Semesters der 1. Klasse. Wenn sie sich
-nicht einigen können, entscheidet das Rektorat.
+nicht einigen können, entscheidet der Rektor.1)
 
-§ 271)
+§ 272)
 Wechsel der Niveaukurse
 1
 Für den Wechsel des Niveaukurses auf Beginn eines Semesters sind die
 Leistungen und die mutmassliche Entwicklung des Schülers massgebend.
 2
 Das Lehrerteam der betreffenden Klasse und die Eltern entscheiden unter Berücksichtigung der Wünsche des Schülers. Wenn sie sich nicht einigen
-können, entscheidet das Rektorat.
-§ 27bis 2)
-Berufsvorbereitungsschule
-1
-Schüler, die in die Berufsvorbereitungsschule eintreten wollen, haben
-sich einem Aufnahmeverfahren zu unterziehen.
-2
-Zum Aufnahmeverfahren zugelassen sind Schüler, die die 3. Klasse der
-Sekundarstufe I abgeschlossen und keine der Werkschule entsprechende heilpädagogische Förderung beansprucht haben.
-3
-Im Aufnahmeverfahren werden Eignung und Motivation abgeklärt.
-4
-Die Durchführung des Aufnahmeverfahrens ist Sache der Berufsvorbereitungsschule.
+können, entscheidet der Rektor.1)
+§ 27bis …3)
 5. Abschnitt
 Übertritt Sekundarstufe I – kantonale Schulen
-§ 283)
+§ 284)
 Gymnasium
 1
 Schüler, die im ersten Semester der 2. oder 3. Sekundarklasse einer
@@ -319,17 +312,6 @@ Schüler, die im ersten Semester der 2. oder 3. Sekundarklasse einer
 Niveaukurs zugewiesen sind und im Zeugnis die Erfahrungsnote von mindestens 4,80 erreichen, werden zur Aufnahmeprüfung zugelassen. Für das
 Bestehen der Aufnahmeprüfung wird die Erfahrungsnote mit einem Drittel
 und die Prüfung mit zwei Dritteln gewichtet.
-Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
-Fassung gemäss Änderung vom 13. Dez. 2001 (GS 27, 465); in Kraft am 1. Aug. 2002.
-3)
-Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 2005.
-1)
-2)
-
-7
-2. A. – 1. 1. 2007 – 0
-
-412.113
 3
 Für Schüler aus Privatschulen, die in den Fächern Deutsch, Französisch,
 Englisch und Mathematik die Lehrpläne und Lehrmittel des Kantons Zug verwenden und in Französisch und Mathematik Niveaukurse führen, gelten die
@@ -337,7 +319,19 @@ Bestimmungen der Abs. 1 und 2.
 4
 Schüler aus Privatschulen, die die Bedingungen von Abs. 3 nicht erfüllen, werden zu den Aufnahmeprüfungen zugelassen, wenn die Schule bestätigt, dass ein gleichwertiges Niveau erreicht worden ist. Die Erfahrungsnote
 wird für das Bestehen der Prüfung nicht gezählt.
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 287); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
+3)
+Aufgehoben durch Änderung vom 9. Juli 2007 (GS 29, 287); in Kraft am 1. Aug. 2007.
+4)
+Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 2005.
+1)
+2)
 
+7
+2. A. – 1. 8. 2007 – 2
+
+412.113
 § 291)
 Fachmittelschule
 1
@@ -366,6 +360,12 @@ wird für das Bestehen der Prüfung nicht gezählt.
 Wirtschaftsmittelschule
 1
 Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule dem höchsten Niveaukurs in Französisch und Mathematik
+zugewiesen sind, können unter folgenden Bedingungen prüfungsfrei übertreten:
+– in die Abteilung Berufsmatura mit einer Erfahrungsnote von 5,00
+– in die Abteilung Handel mit einer Erfahrungsnote von 4,80
+2
+Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule in Französisch und Mathematik dem höchsten Niveaukurs
+zugewiesen sind, werden unter folgenden Bedingungen zur Aufnahmeprüfung zugelassen:
 1)
 2)
 
@@ -375,12 +375,6 @@ Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 20
 Fassung gemäss Änderung vom 8. Juni 2006 (GS 28, 719); in Kraft am 1. Aug. 2006.
 
 412.113
-zugewiesen sind, können unter folgenden Bedingungen prüfungsfrei übertreten:
-– in die Abteilung Berufsmatura mit einer Erfahrungsnote von 5,00
-– in die Abteilung Handel mit einer Erfahrungsnote von 4,80
-2
-Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule in Französisch und Mathematik dem höchsten Niveaukurs
-zugewiesen sind, werden unter folgenden Bedingungen zur Aufnahmeprüfung zugelassen:
 – in die Abteilung Berufsmatura: mit einer Erfahrungsnote von 4,50
 – in die Abteilung Handel: mit einer Erfahrungsnote von 4,30
 Für das Bestehen der Aufnahmeprüfung wird die Erfahrungsnote mit einem
@@ -402,21 +396,11 @@ Schulisches Brückenangebot
 Für den Übertritt in das Schulische Brückenangebot ist ein Aufnahmeverfahren zu absolvieren. Zugelassen sind Schüler, die die 3. Klasse der
 Sekundarstufe I abgeschlossen und keine der Werkschule entsprechende
 heilpädagogische Förderung beansprucht haben.
-§ 302)
+302)
 Anforderungen
 1
 Für das Gymnasium umfasst die Aufnahmeprüfung für Schüler der
 2. Sekundarklasse den Unterrichtsstoff der ersten drei Semester, für Schüler
-Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); Numerierung durch Änderung vom 8. Juni 2006
-(GS 28, 719).
-2)
-Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
-1)
-
-9
-2. A. – 1. 1. 2007 – 0
-
-412.113
 der 3. Sekundarklasse den Unterrichtsstoff der ersten fünf Semester. Die
 Stoffabgrenzung erfolgt durch das Rektorat und das Amt für gemeindliche
 Schulen.
@@ -428,6 +412,16 @@ die Schulkommission geregelt.
 4
 Die Durchführung der Aufnahmeprüfungen ist Sache der einzelnen
 Schule.
+Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); Numerierung durch Änderung vom 8. Juni 2006
+(GS 28, 719).
+2)
+Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
+1)
+
+9
+2. A. – 1. 8. 2007 – 2
+
+412.113
 6. Abschnitt
 Schlussbestimmungen
 § 31
