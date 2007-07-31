@@ -1,25 +1,25 @@
 ---
 jurisdiction: "UR"
 number: "10.2921"
-title: "PRÜFUNGSREGLEMENT der Pädagogischen Hochschule Zentralschweiz"
+title: "STUDIEN- UND PRÜFUNGSREGLEMENT der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/87487/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/87489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17748"
 format: "pdf"
 ---
 
 10.2921
-PRÜFUNGSREGLEMENT
+STUDIEN- UND PRÜFUNGSREGLEMENT
 der Pädagogischen Hochschule Zentralschweiz
-(PHZ-Prüfungsreglement)
-(vom 3. Juli 2006 1 ; Stand am 1. Januar 2007)
+(PHZ-Prüfungsreglement)1
+(vom 3. Juli 20062; Stand am 1. August 2007)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Artikel 11 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 2 sowie auf das
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20003 sowie auf das
 Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom
-13. September 2002 3 ,
+13. September 20024,
 beschliesst:
 I.
 
@@ -32,33 +32,42 @@ Geltungsbereich
 1 Das Reglement regelt die Voraussetzungen für den Abschluss der Ausbil-
 
 dungen an der Pädagogischen Hochschule Zentralschweiz (PHZ), die Zuständigkeiten für Studienentscheide sowie die Modalitäten von Promotionsund Prüfungsverfahren.
-2 Das Reglement gilt für die folgenden Ausbildungsgänge:
+2 Das Reglement gilt für die folgenden Ausbildungsgänge:5
 a) Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der
 Primarschule;
 b) Ausbildung zur Lehrperson für die Primarschule;
-c) Ausbildung zur Lehrperson für die Sekundarstufe I.
-Artikel 2
-
-Anerkennung von Studienleistungen
-
-1 Die Rektorin oder der Rektor einer Teilschule entscheidet über die Aner-
-
-kennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen
-Rechts.
-2 Die Direktionskonferenz erlässt entsprechende Richtlinien.
+c) Ausbildung zur Lehrperson für die Sekundarstufe I;
+d) Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.
 
 ___________
 1
-2
-3
 
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+2
 AB vom 20. Oktober 2006
+3
 RB 10.2917
+4
 RB 10.2918
+5
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
 
 1
 
 10.2921
+Artikel 26
+
+Anerkennung von Studienleistungen
+
+1 Die Direktorin oder der Direktor entscheidet über die Anerkennung bereits
+
+erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts, in Zweifelsfällen unter Anhörung der Verantwortlichen der betreffenden Teilschule.
+Mindestens 60 ECTS-Punkte eines Studiengangs müssen in jedem Fall an
+der PHZ absolviert werden.
+2 Der Entscheid über die Anerkennung von Vorleistungen bereits immatrikulierter Studierender kann an die Leitung des Studiengangs delegiert werden.
+3 Die Direktionskonferenz erlässt entsprechende Richtlinien.
 Artikel 3
 
 Leistungsbeurteilungen und -bewertungen
@@ -70,31 +79,34 @@ der Bewertungsskala im European Credit Transfer System (ECTS) bewertet
 werden.
 2 Die Bachelor- und die Masterprüfung sowie die Bachelor- und die Masterarbeit sind in jedem Fall nach der Bewertungsskala im ECTS zu bewerten.
 3 Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach folgenden Standards:
-A
-Hervorragend:
+A Hervorragend:
 ausgezeichnete Leistungen, nur wenige unbedeutende Fehler
-B
-Sehr gut:
+B Sehr gut:
 überdurchschnittliche Leistungen, aber einige Fehler
-C
-Gut:
-insgesamt gute und solide Arbeit, jedoch mit einigen grundlegenden Fehlern
-D
-Befriedigend:
+C Gut:
+insgesamt gute und solide Arbeit, jedoch mit einigen
+grundlegenden Fehlern
+D Befriedigend:
 mittelmässig, jedoch deutliche Mängel
-E
-Ausreichend:
+E Ausreichend:
 die gezeigten Leistungen entsprechen den Mindestanforderungen
-FX
-Nicht bestanden: das heisst, es sind Verbesserungen erforderlich,
-bevor die Leistungen anerkannt werden
-F
-Nicht bestanden: es sich erhebliche Verbesserungen erforderlich
+FX Nicht bestanden: das heisst, es sind Verbesserungen erforderlich, bevor die Leistungen anerkannt werden
+F Nicht bestanden: es sind erhebliche Verbesserungen erforderlich
 Artikel 4
 
 ECTS-Punkte
 
 Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelor- und Masterprüfungselement sowie für die Bachelor- und die Masterarbeit ist im jeweiligen Studienplan festgelegt.
+
+___________
+6
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+
+2
+
+10.2921
 II. ORGANE
 Artikel 5
 
@@ -107,18 +119,13 @@ b) legt sie das bei einer Ausbildung geltende Beurteilungs- und Bewertungssystem
 c) erlässt sie Richtlinien für die Anerkennung bereits erbrachter Studienleistungen;
 d) beschliesst sie über eine Verteilung der Bachelor- und Masterprüfung auf
 verschiedene Zeitpunkte während der Ausbildung, und
-2
-
-10.2921
 e) erlässt sie Richtlinien in Fällen, wo der einheitliche Vollzug des Prüfungsreglements eine Koordination unter den Teilschulen erfordert.
-Artikel 6
+Artikel 67
 
 Rektorat
 
-Im Rahmen der operativen Leitung der Teilschule obliegt der Rektorin oder
-dem Rektor einer Teilschule bezüglich der Ausbildungen insbesondere:
-a) die Anerkennung bereits erbrachter Studienleistungen, und
-b) der Ausschluss von Studierenden von der Ausbildung.
+Im Rahmen der operativen Leitung trägt die Rektorin oder der Rektor einer
+Teilschule die Gesamtverantwortung über die an der Teilschule angebotenen Ausbildungen.
 Artikel 7
 
 Leiterinnen und Leiter eines Studiengangs
@@ -136,6 +143,15 @@ ist für sämtliche Belange der Ausbildung im Rahmen des Moduls zuständig,
 soweit das übergeordnete Recht keine anderen Zuständigkeiten vorsieht.
 Insbesondere
 a) legt sie oder er das Anspruchsniveau der Prüfungen, der Qualifikationsschritte oder anderer im Rahmen des Moduls zu erbringenden Leistungsnachweise fest;
+___________
+7
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+
+3
+
+10.2921
 b) legt sie oder er die Voraussetzungen für das Bestehen des Moduls fest;
 c) entscheidet sie oder er über das Bestehen des Moduls, und
 d) ist sie oder er für die Informationen der Studierenden gemäss Artikel 12
@@ -150,10 +166,6 @@ vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der
 Teilschule zusammensetzt.
 2 Sie entscheidet:
 a) am Ende des Grundstudiums über die Zulassung zum Hauptstudium;
-
-3
-
-10.2921
 b) bei der Ausbildung zur Lehrperson der Sekundarstufe I am Ende des
 dritten Studienjahrs über das Bestehen der Bachelorprüfung gemäss
 den Artikeln 16 und 17 und die Zulassung zur Masterausbildung, und
@@ -165,10 +177,12 @@ Examinierende
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor-
 
 und die Masterprüfung ab.
+
 2 Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachex-
 
 pertinnen und -experten die von den Studierenden erbrachten Leistungen.
 Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+
 Artikel 11
 
 Fachexpertinnen und -experten
@@ -188,21 +202,21 @@ Studium
 1 Die Ausbildungen werden in modularer Form durchgeführt, wobei die Stu-
 
 dienpläne das Nähere über Inhalt und Dauer der einzelnen Module regeln
-und festlegen, welche Module fakultativ und welche obligatorisch zu besuchen sind.
-2 Die Dozentin oder der Dozent eines Moduls legt die für das Modul geltenden Anforderungen sowie die Voraussetzungen für dessen erfolgreichen
-Abschluss fest und gibt sie den Studierenden im Voraus bekannt.
-3 Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
 4
 
 10.2921
-Artikel 13
+und festlegen, welche Module fakultativ und welche obligatorisch zu besuchen sind.
+2 Die Dozentin oder der Dozent eines Moduls legt die für das Modul geltenden Anforderungen sowie die Voraussetzungen für dessen erfolgreichen
+Abschluss fest und gibt sie den Studierenden im Voraus bekannt.
+3 Die Studierenden führen eine Lern- und Leistungsdokumentation.
+Artikel 138
 
 Schlussprüfungen
 
-Die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe wird mit der Bachelorprüfung, die Ausbildung zur Lehrperson für
-die Sekundarstufe I mit der Masterprüfung abgeschlossen.
-2. Grundstudium
+Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die
+Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen.
+2. …9
 Artikel 14
 
 Grundsatz
@@ -223,6 +237,19 @@ nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die
 Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des
 Grundjahrs wiederholt werden.
+
+___________
+8
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+9
+Aufgehoben durch Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+
+5
+
+10.2921
 3. Bachelorprüfung bei der Ausbildung zur Lehrperson
 der Sekundarstufe I
 Artikel 16
@@ -240,10 +267,7 @@ Artikel 17
 
 Bestehen der Bachelorprüfung
 
-Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leis5
-
-10.2921
-tungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen
+Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen
 können bei der Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung berücksichtigt werden.
 4. Bachelor- und Masterprüfung bei Studienabschluss
 Artikel 18
@@ -266,11 +290,21 @@ Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten
 und in schriftlicher Form dokumentieren sowie die Ergebnisse präsentieren
 und in einem kritischen Diskurs begründen können. Die Bachelor- oder
 Masterarbeit ist Bestandteil der Bachelor- oder Masterprüfung.
-2 Die Bachelor- oder Masterarbeit kann als Einzel- oder als Gruppenarbeit
-verfasst werden. Bei einer Gruppenarbeit muss die Leistung der einzelnen
-Gruppenmitglieder erkennbar sein.
-3 Die Bachelor- oder Masterarbeit wird von den betreuenden Dozierenden
-und einer weiteren Fachexpertin oder einem weiteren Fachexperten bewertet.
+2 Die Bachelor- oder Masterarbeit kann als Einzel- oder Gruppenarbeit verfasst werden.10
+
+___________
+10
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+
+6
+
+10.2921
+3 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden
+
+Dozierenden unter Beizug einer weiteren Fachexpertin oder einem weiteren
+Fachexperten bewertet.11
 4 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht bestanden.
 Artikel 20
 
@@ -278,27 +312,20 @@ Bachelor- oder Masterprüfung
 
 1 Die Bachelor- oder Masterprüfung besteht aus schriftlichen, mündlichen
 
-oder praktischen Teilprüfungen:
+oder praktischen Teilprüfungen:12
 a) in den vier Fächern des Studienbereichs «Fach und Unterricht» für die
 Sekundarstufe I;
 b) im Fach Deutsch sowie in den drei Fächern des Studienbereichs «Fach
 und Unterricht» mit Vertiefung für die Primarstufe;
 c) im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs
-«Fach und Unterricht» gemäss Vorgaben der Schulleitung für die Ausbildung Kindergarten/Unterstufe;
-d) in Berufspraxis, und
-e) in einem Bereich der Bildungs- und Sozialwissenschaften.
-6
-
-10.2921
-2 Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiede-
-
-ne Zeitpunkte während der Ausbildung zu verteilen.
-Die weiteren Fächer des Studienbereichs «Fach und Unterricht» werden
+«Fach und Unterricht» gemäss Vorgaben der Schulleitung für die Kindergarten/Unterstufe;
+d) in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische Heilpädagogik;
+e) in Berufspraxis, und
+f) in einem Bereich der Bildungs- und Sozialwissenschaften.
+2 Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiedene Zeitpunkte während der Ausbildung zu verteilen.
+3 Die weiteren Fächer des Studienbereichs «Fach und Unterricht» werden
 mit einem qualifizierten und gemäss ECTS differenzierten Leistungsausweis
 abgeschlossen.
-
-3
-
 Artikel 21
 
 Bestehen der Bachelor- oder Masterprüfung
@@ -313,32 +340,31 @@ Diplom, Diplomzusatz und Diplomzeugnis
 1 Das Diplom bestätigt das Bestehen der Bachelor- oder Masterprüfung in
 
 einem Studiengang der Pädagogischen Hochschule Zentralschweiz und die
-damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe,
-für die Primarstufe oder für die Sekundarstufe I. Die Urkunde wird von der
-PHZ ausgestellt und von der Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin
-oder dem Rektor der Teilschule unterzeichnet.
+damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe
+und für die Primarstufe, für die Sekundarstufe I oder in Schulischer Heilpädagogik. Die Urkunde wird von der PHZ ausgestellt und von der Präsidentin
+___________
+
+11
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+12
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+
+7
+
+10.2921
+oder dem Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor
+der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.13
 2 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
-Anerkennungsreglementen 4 sowie dem Titelreglement 5 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+Anerkennungsreglementen14 sowie dem Titelreglement15 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
 3 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 a) ein Diplomzeugnis, welches die Prüfungsleistungen der Bachelor- oder
 Masterprüfung, das Thema und die Bewertung der Bachelor- oder Masterarbeit enthält;
 b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt und mit Bezug auf die Lern- und Leistungsdokumentation eine
 Fremd- und Selbstevaluation im Hinblick auf die Ausbildungsziele enthält, und
 c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
-
-___________
-4
-
-Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK);
-Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK)
-5
-Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich
-der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom
-28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK)
-
-7
-
-10.2921
 IV. SCHLUSSBESTIMMUNGEN
 Artikel 23
 
@@ -360,6 +386,22 @@ sich während der Ausbildung herausstellt, dass die persönliche Eignung für
 die Berufsausübung fehlt, von der Ausbildung ausschliessen.
 2 Der Ausschluss ist mündlich zu eröffnen und zu begründen und im Sinn
 eines Entscheids schriftlich zu bestätigen.
+
+___________
+13
+
+Fassung gemäss Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
+14
+Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK);
+Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK)
+15
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement)
+vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK)
+
+8
+
+10.2921
 Artikel 25
 
 Unredlichkeiten
@@ -389,10 +431,9 @@ Rechtsmittel
 den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3.
 Juli 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 20 Tage.
-
-8
-
-10.2921
+Artikel 27bis16 Übergangsregelung
+Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt
+bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 Artikel 28
 
 Inkrafttreten
@@ -400,17 +441,23 @@ Inkrafttreten
 1 Dieses Reglement tritt rückwirkend auf den 1. August 2006 in Kraft. Es ist
 
 zu veröffentlichen.
+
 2 Mit dem Inkrafttreten dieses Reglements wird das Prüfungsreglement der
 
-Pädagogischen Hochschule Zentralschweiz vom 6. Februar 2004 6 aufgehoben.
+Pädagogischen Hochschule Zentralschweiz vom 6. Februar 200417 aufgehoben.
+
+___________
 
 Im Namen des Konkordatsrats
 Der Präsident: Walter Stählin
 Der Sekretär: Christoph Mylaeus-Renggli
 
-___________
-6
+16
 
+Eingefügt durch Beschluss des Konkordatsrats der PHZ vom 4. Juli 2007, in Kraft
+gesetzt auf den 1. August 2007 (AB vom 10. August 2007).
 RB 10.2921
+
+17
 
 9
