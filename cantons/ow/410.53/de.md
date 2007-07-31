@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.53"
 title: "Verordnung über den schulpsychologischen Dienst"
 lang: "de"
-version: "1987-08-01"
-source: "https://www.lexfind.ch/tolv/68297/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13324"
 format: "pdf"
 ---
@@ -76,20 +76,11 @@ Unterstellung
 
 1
 
-Dienst
-
+Der schulpsychologische Dienst ist dem Bildungs- und Kulturdepartement3
+unterstellt.
 2
 
 Die Therapiestelle ist dem schulpsychologischen Dienst unterstellt.
-
-Der schulpsychologische
-unterstellt.
-
-ist
-
-dem
-
-Erziehungsdepartement
 
 Verordnung über den schulpsychologischen Dienst
 
@@ -100,7 +91,7 @@ Art. 6
 Wahl
 
 Die Wahl des Schulpsychologen sowie des Therapeuten erfolgt auf Antrag
-des Erziehungsdepartementes durch den Regierungsrat.
+des Bildungs- und Kulturdepartementes durch den Regierungsrat.
 Art. 7
 
 Wählbarkeit
@@ -117,15 +108,16 @@ Art. 8
 
 Praktikanten
 
-Das Erziehungsdepartement kann dem schulpsychologischen Dienst sowie
-der Stelle für psychomotorische Therapie Praktikanten zuteilen. Die
-Entschädigung wird durch den Regierungsrat festgelegt.
+Das Bildungs- und Kulturdepartement kann dem schulpsychologischen
+Dienst sowie der Stelle für psychomotorische Therapie Praktikanten
+zuteilen. Die Entschädigung wird durch den Regierungsrat festgelegt.
 Art. 9
 
 Stellenbeschreibung
 
 Aufgaben und Pflichten des schulpsychologischen Dienstes sowie der Stelle
-für psychomotorische Therapie werden im einzelnen vom Erziehungsdepartement umschrieben.
+für psychomotorische Therapie werden im einzelnen vom Bildungs- und
+Kulturdepartement umschrieben.
 
 III. Kostentragung
 Art. 10
@@ -137,19 +129,19 @@ Kostenträger
 Die nach Abzug von allfälligen Beiträgen der Invalidenversicherung oder
 Dritter verbleibenden Kosten für den schulpsychologischen Dienst sowie für
 die kantonale Stelle für psychomotorische Therapie werden vom Kanton
-getragen.3
+getragen.4
 2
 Die Einrichtungskosten für den schulpsychologischen Dienst sowie für die
 kantonale Stelle für psychomotorische Therapie übernimmt der Kanton.
 
-Art. 114
+Art. 115
 
 Art. 12
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung über den schulpsychologischen Dienst vom 7. September
-19785 wird aufgehoben.
+19786 wird aufgehoben.
 
 IV. Schlussbestimmungen
 Art. 13
@@ -158,30 +150,32 @@ Inkrafttreten und Vollzug
 
 1
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.6
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.7
 
 2
 
 Er wird mit dem Vollzug beauftragt.
 
+Verordnung über den schulpsychologischen Dienst
+
 1
 
 2
-
-LB XX, 18; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-GDB 410.1
-
-Verordnung über den schulpsychologischen Dienst
-
 3
 4
 5
 6
+7
 
 410.53
 
+LB XX, 18; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+LB XVI, 121 (heute Art. 41 Bildungsgesetz, GDB 410.1)
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 19.);
+diese Änderung ist im ganzen Erlass berücksichtigt
 Geändert durch Art. 20 Bst. a des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Aufgehoben durch Art. 20 Bst. b des Gesetzes über die Aufgabenteilung zwischen
