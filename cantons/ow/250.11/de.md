@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "250.11"
 title: "Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/65312/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12639"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ vom 26. Mai 19131
 
 Der Kantonsrat des Kantons Unterwalden ob dem Wald,
 in Abänderung der Vollziehungsvorschriften zum Bundesgesetz über
-Schuldbetreibung und Konkurs vom 23. April 18912
+Schuldbetreibung und Konkurs vom 23. April 18912,
 verordnet:
 
 Organisation
@@ -29,17 +29,9 @@ Jede Gemeinde bildet einen Betreibungskreis.
 
 2
 
-Der
-Regierungsrat
-kann
-mit
-Zustimmung
-des
-betreffenden
-Einwohnergemeinderates Betreibungskreise zusammenlegen und/oder ein
-kantonales Betreibungsamt errichten.
+Der Regierungsrat kann mit Zustimmung des betreffenden Einwohnergemeinderates Betreibungskreise zusammenlegen und/oder ein kantonales
+Betreibungsamt errichten.
 Art. 24
-
 1
 
 Die Betreibungsbeamten und ihre Stellvertreter werden vom Regierungsrat
@@ -50,19 +42,17 @@ Für die Bestellung eines Beamten eines Gemeindebetreibungskreises
 macht der betroffene Einwohnergemeinderat einen Vorschlag.
 3
 
-Der Regierungsrat ist berechtigt, für das kantonale Amt hauptamtliche
-Beamte zu bestellen. Er stellt auch das erforderliche Hilfspersonal an.
-Art. 36
-
+Der Regierungsrat ist berechtigt, das für das kantonale Amt notwendige
+Personal anzustellen.6
+Art. 37
 1
 
 Der Kanton besteht aus zwei Konkurskreisen. Der erste Kreis besteht aus
 den sechs Gemeinden des alten Landes, der zweite aus der Gemeinde
 Engelberg.
-
 2
 
-Der Regierungsrat stellt die Konkursbeamten und ihre Stellvertreter an.7
+Der Regierungsrat stellt die Konkursbeamten und ihre Stellvertreter an.8
 
 3
 
@@ -71,13 +61,13 @@ Regierungsrat zusammengelegt werden. Für die Zusammenlegung des
 Konkursamtes Engelberg mit dem Konkursamt der sechs Gemeinden des
 alten Landes ist die Zustimmung des Einwohnergemeinderates Engelberg
 erforderlich.
-Art. 48
-
-Art. 59
+Art. 49
+Art. 510
 Der Kanton schliesst für die Betreibungs- und Konkursämter eine
 einheitliche Haftpflichtversicherung ab.
 
-VV zum BG über Schuldbetreibung und Konkurs
+Vollziehungsverordnung zum Bundesgesetz über
+Schuldbetreibung und Konkurs
 
 250.11
 
@@ -89,7 +79,6 @@ von Betreibungsurkunden und überhaupt für formelle Verrichtungen, sofern
 sie hiefür nicht die Post benützen können, zuverlässige Drittpersonen
 verwenden. Für regelmässige Verwendung solcher Vertrauenspersonen
 bedarf es der Genehmigung der Aufsichtsbehörde.
-
 2
 
 Der
@@ -105,50 +94,42 @@ hat ihn auch im Falle anderweitiger Verhinderung wie überhaupt dann zu
 vertreten, wenn die Geschäfte während der gesetzlichen Frist sonst nicht
 bewältigt werden können.
 Art. 7
-
 1
-
 Die Gemeinden haben den nebenamtlichen Betreibungsbeamten ein
 zweckmässiges Lokal als amtliches Büro unentgeltlich zur Verfügung zu
 stellen oder allenfalls ein zweckmässiges, vom häuslichen Gebrauch
-abgesondertes Lokal als Büro zu entschädigen.10
-
+abgesondertes Lokal als Büro zu entschädigen.11
 2
 
 Die Konkurs- und Betreibungsbeamten dürfen keine Wirtschaft betreiben
 oder durch mit ihnen in gleicher Haushaltung lebende Familienangehörige
 betreiben lassen. Dringend notwendige Ausnahmen kann der Regierungsrat
 gestatten.
-
 3
 
 Die Konkurs- und Betreibungsbeamten haben für tunlichst sichern Verwahr
 der Schriften, Bücher und Wertsachen besorgt zu sein. Die erforderlichen
 Schränke bezahlt für die Konkursämter der Staat, für die Betreibungsämter
 die betreffende Gemeinde.
-
 4
 
 Die Kosten für die Anschaffung der Formulare und das Einbinden der
 Bücher trägt der Kanton.
 Aufsichtsbehörde
 Art. 8
-
 1
 
-...11
+...12
 
 2
 
-Die Aufsichtsbehörde12 wird die Geschäftsführung jedes Amtes alljährlich
+Die Aufsichtsbehörde wird die Geschäftsführung jedes Amtes alljährlich
 wenigstens einmal einer gründlichen Prüfung unterstellen und sich hierüber
-schriftlichen Bericht erstatten lassen.
+schriftlichen Bericht erstatten lassen.13
 3
-
 Die Aufsichtsbehörde wird im allgemeinen und einzelnen für den richtigen
 Vollzug des Betreibungs- und Konkursgesetzes die notwendige Wegleitung
 erteilen.
-
 4
 
 Im Falle der Beschwerdeführung sorgt sie je nach Umständen entweder
@@ -157,13 +138,13 @@ stattgehabtem Untersuche dafür, dass mit notwendiger Sachkunde und
 ohne überflüssige Verzögerung dem Bundesgesetze und dessen
 eidgenössischen und kantonalen Ausführungsverordnungen Vollzug
 verliehen werde.
-
 5
 
 Ordnungsstrafen, welche die Aufsichtsbehörde nach Massgabe von Art. 14
 des Bundesgesetzes ausfällt, unterliegen keinem Weiterzug an die Gerichte.
 
-VV zum BG über Schuldbetreibung und Konkurs
+Vollziehungsverordnung zum Bundesgesetz über
+Schuldbetreibung und Konkurs
 
 250.11
 
@@ -173,14 +154,13 @@ Art. 9
 Wo nichts Besonderes vorgesehen ist, gelten bezüglich des Instanzenzuges
 und des Verfahrens die Vorschriften der Kantonsverfassung und der
 Zivilprozessordnung.
-Art. 10 bis 1813
+Art. 10 bis 1814
 f. Öffentliches Inventar
 Art. 19
 1
 
 Die Auskündung des öffentlichen Inventars erfolgt durch Veröffentlichung
 im Amtsblatt.
-
 2
 
 Der Grundbesitz des Ausgekündeten ist in dieser Veröffentlichung
@@ -192,19 +172,24 @@ Veröffentlichung beizufügen. Ferner ist anzugeben, ob der Ausgekündigte
 während der letzten zwei Jahre Eigentümer einer von ihm veräusserten
 Liegenschaft gewesen ist.
 Art. 20
-
 1
-
 Pfandtitel und Marchzinse sind nicht einzugeben, sondern hiefür gilt der
 Auszug aus dem Grundbuch. Die unterpfändlich versicherten, verfallenen
 Zinse müssen hingegen möglichst postenweise angemeldet werden.
-
 2
 
-Innert der anberaumten Frist sind die Besitzer von Vermögensgegenständen und die Schuldner des Ausgekündeten unter Strafe
-verpflichtet, ihre Verbindlichkeiten beim Konkursbeamten anzumelden.
+Innert
+der
+anberaumten
+Frist
+sind
+die
+Besitzer
+von
+Vermögensgegenständen und die Schuldner des Ausgekündeten unter
+Strafe verpflichtet, ihre Verbindlichkeiten beim Konkursbeamten
+anzumelden.
 Art. 21
-
 1
 
 Die Aufrechnung wird durch das Konkursamt durchgeführt.
@@ -216,27 +201,23 @@ Die Rechtswohltat des Inventars ist der Ehre des Schuldners unnachteilig.
 Geschäftsagenten
 Art. 22
 1
-
 Die gewerbsmässige Vertretung der Gläubiger bedarf der Bewilligung des
 Regierungsrates.
-
 2
-
 Diese Bewilligung wird nur erteilt an ehrenhafte, hiefür taugliche
 Persönlichkeiten (Art. 27 des Bundesgesetzes).
-
 3
 
 Die Beamten und Angestellten des Konkursamtes und der
 Betreibungsämter dürfen nicht zugleich den Beruf gewerbsmässiger
-Vertreter der Gläubiger ausüben.14
-
+Vertreter der Gläubiger ausüben.15
 4
 
 Der Kantonsrat behält sich vor, die Gebühren für die Geschäftsagenten
 durch den Regierungsrat bestimmen zu lassen oder selber festzusetzen.
 
-VV zum BG über Schuldbetreibung und Konkurs
+Vollziehungsverordnung zum Bundesgesetz über
+Schuldbetreibung und Konkurs
 
 250.11
 
@@ -245,28 +226,22 @@ Art. 23
 
 Das Patent für Ausübung einer Geschäftsagentur wird vom Regierungsrate
 jeweilen auf eine Dauer von höchstens vier Jahren erteilt.
-
 2
 
 Der Regierungsrat kann auch vor Ablauf der Konzessionsdauer auf
 begründete Klage hin das Patent entziehen.
-
 3
-
 Die Verweigerung oder der Entzug des Patentes bedarf keiner nähern
 Begründung.
-
 4
 
-...15
+...16
 
 5
 
 Für allseitige getreue Pflichterfüllung leisten die Geschäftsagenten dem
 Staate in sicheren Wertschriften eine Kaution von 1000 bis 3000 Franken.
-
 6
-
 Die Höhe der Hinterlage innert obiger Grenzlinie sowie den Zeitpunkt ihres
 Rückfalles bestimmt jeweilen der Regierungsrat.
 
@@ -286,14 +261,12 @@ weitern Massnahmen, welche des Betreibungsgesetz Seitens des
 Gläubigers vorsieht, jeweilen spätestens zehn Tage nach deren
 Statthaftigkeit erfolgen.
 Art. 27
-Bezüglich der unterpfändlichen Versicherung der KorrektionsWuhrlasten sind massgebend die Bestimmungen des Art. 70
-Wasserbaupolizeigesetzes.
-
-und
-des
+Bezüglich der unterpfändlichen Versicherung der Korrektions- und
+Wuhrlasten sind die Bestimmungen von Art. 25 des Wasserbaugesetzes17
+massgebend.18
 
 Gebühren
-Art. 2816
+Art. 2819
 1
 
 Den nebenamtlichen Betreibungsbeamten und Konkursbeamten sowie
@@ -302,16 +275,15 @@ festgesetzten Gebühren zu. Sofern für den Konkursbeamten ohne sein
 Verschulden die Gebühren nicht erhältlich sind, wird der Staat den
 fehlenden Betrag ersetzen.
 2
-
 Der Regierungsrat kann dem Konkursamt Engelberg eine jährliche Zulage
 bis zu Fr. 500.– bewilligen, die vom Kanton getragen wird.
-
 3
 
 Die Betreibungsbeamten erhalten für jede Betreibung eine Zulage von
 Fr. 20.–, die vom Staat und von den Einwohnergemeinden je zur Hälfte
 
-VV zum BG über Schuldbetreibung und Konkurs
+Vollziehungsverordnung zum Bundesgesetz über
+Schuldbetreibung und Konkurs
 
 250.11
 
@@ -319,12 +291,11 @@ getragen wird. Der Betrag wird auf Rechnungstellung durch die
 Betreibungsbeamten in halbjährlichen Raten von der Staatskasse
 ausbezahlt, die ihrerseits den Einwohnergemeinden Rechnung stellt. Die
 Zulagen der Gemeinden für die Betreibungen, die vom kantonalen
-Betreibungsamt durchgeführt werden, fallen in die Staatskasse.17
+Betreibungsamt durchgeführt werden, fallen in die Staatskasse.20
 4
-
 Der Regierungsrat kann die Entschädigung der Konkurs- und
 Betreibungsbeamten sowie ihrer Stellvertreter im Einzelfall oder generell
-abweichend regeln.18
+abweichend regeln.21
 
 Art. 29
 Wo die Gebühren für die Gerichte nicht durch den bundesrätlichen Tarif
@@ -339,15 +310,12 @@ Art. 31
 Für den Mühewalt wegen Durchführung des öffentlichen Inventars bezieht
 der Konkursbeamte, sofern in Haben und Sollen eingetreten wird, auf die
 Stunde Fr. 1.–.
-
 2
 
 Wenn dagegen die konkursamtliche Liquidation erfolgt, so sind auch
 bezüglich des öffentlichen Inventars die entsprechenden eidgenössischen
 Gebühren zu verrechnen.
-
 3
-
 Die Reisevergütung erfolgt in
 bundesrätlichen Gebührentarifes.
 
@@ -370,15 +338,14 @@ Art. 33
 1
 
 Diese Verordnung tritt nach Genehmigung durch den Bundesrat sofort in
-Kraft.19
-
+Kraft.22
 2
 
 Mit Inkrafttreten derselben tritt die Vollziehungsverordnung vom 23. April
-189120, mit Ausnahme Titel III, Strafrechtliche Bestimmungen, soweit dessen
+189123, mit Ausnahme Titel III, Strafrechtliche Bestimmungen, soweit dessen
 Vorschriften nicht durch den Landsgemeindebeschluss vom 26. April 1908
-über teilweise Abänderung des Strafrechtes21 modifiziert sind, sowie das
-Vollziehungsdekret zum eidgenössischen Gebührentarif für Schuldbetreibung und Konkurs vom 16. Februar 189222 ausser Kraft.
+über teilweise Abänderung des Strafrechtes24 modifiziert sind, sowie das
+Vollziehungsdekret zum eidgenössischen Gebührentarif für Schuldbetreibung und Konkurs vom 16. Februar 189225 ausser Kraft.
 
 1
 
@@ -389,7 +356,8 @@ rückwirkend ab 1. Januar 1974) (LB XV, 99); die Gebührenordnung für die
 Staatsverwaltung (GebOStV) vom 26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII,
 8); Nachtrag vom 3. Juli 1981, in Kraft seit 1. Juli 1981 (LB XVIII, 55); Nachtrag vom
 
-VV zum BG über Schuldbetreibung und Konkurs
+Vollziehungsverordnung zum Bundesgesetz über
+Schuldbetreibung und Konkurs
 
 2
 3
@@ -412,25 +380,33 @@ VV zum BG über Schuldbetreibung und Konkurs
 20
 21
 22
+23
+24
+25
 
 250.11
 
-15. Dezember 1988, in Kraft seit 1. Januar 1989 (LB XX, 278); und die
-Personalverordnung vom 29. Januar 1998, in Kraft seit 1. Januar 1999 (LB XXV, 5)
+15. Dezember 1988, in Kraft seit 1. Januar 1989 (LB XX, 278); die Personalverordnung
+vom 29. Januar 1998, in Kraft seit 1. Januar 1999 (LB XXV, 5), und das Gesetz über
+die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 LB III, 153
 Fassung gemäss Nachtrag vom 22. November 1974
 Fassung gemäss Nachtrag vom 22. November 1974
 Geändert durch Art. 44 Abs. 2 der Personalverordnung vom 29. Januar 1998
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 13.)
 Fassung gemäss Nachtrag vom 22. November 1974
 Geändert durch Art. 44 Abs. 2 der Personalverordnung vom 29. Januar 1998
 Aufgehoben durch Nachtrag vom 22. November 1974
 Fassung gemäss Nachtrag vom 22. November 1974
 Geändert durch Nachtrag vom 22. November 1974
 Aufgehoben durch Art. 77 Bst. m GOG vom 4. März 1973
-Angepasst gestützt auf Art. 69 GOG vom 4. März 1973
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 13.)
 Aufgehoben durch Art. 77 Bst. m GOG vom 4. März 1973
 Ergänzung vom 5. Juli 1969 mit Nachtrag vom 22. November 1974 wieder aufgehoben
 Aufgehoben durch Art. 34 Bst. d GebOStV vom 26. Januar 1979
+GDB 740.1
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 13.)
 Fassung gemäss Nachtrag vom 22. November 1974
 Geändert durch Nachtrag vom 3. Juli 1981
 Eingefügt durch Nachtrag vom 15. Dezember 1988
