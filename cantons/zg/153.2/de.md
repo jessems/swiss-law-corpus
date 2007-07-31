@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108318/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/108319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -44,21 +44,18 @@ Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 77
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 153.2
-§3
+§ 31)
 Direktion für Bildung und Kultur
 Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Amt für gemeindliche Schulen
-3. Berufsvorbereitungsschule
-4. Diplommittelschule
-5. Kantonsschule
-6. Kantonales Gymnasium Menzingen1)
-7. Amt für Berufsberatung
-8. Amt für Sport1)
-9. Amt für Kultur
+3. Amt für Mittelschulen
+4. Amt für Berufsberatung
+5. Amt für Sport
+6. Amt für Kultur
 §4
 Volkswirtschaftsdirektion
 1
@@ -67,15 +64,15 @@ Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
 2. Amt für Wirtschaft und Arbeit
 3. Landwirtschaftsamt
 4. Amt für Berufsbildung
-5. Gewerblich-industrielles Bildungszentrum1)
-6. Kaufmännisches Bildungszentrum1)
+5. Gewerblich-industrielles Bildungszentrum2)
+6. Kaufmännisches Bildungszentrum2)
 7. Landwirtschaftliches Bildungs- und Beratungszentrum
 8. Arbeitslosenkasse
 9. Amt für Wohnungswesen
 10. Amt für öffentlichen Verkehr
 11. Handelsregisteramt
 12. Amt für wirtschaftliche Landesversorgung
-13. Berufsschule für Gesundheits- und Krankenpflege2)
+13. Berufsschule für Gesundheits- und Krankenpflege3)
 2
 Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
 §5
@@ -86,13 +83,14 @@ Die Baudirektion gliedert sich in folgende Ämter:
 3. Tiefbauamt
 4. Hochbauamt
 5. Amt für Umweltschutz
+Fassung gemäss Änderung vom 10. Juli 2007 (GS 29, 279); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
+3)
+Fassung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan. 2004.
 1)
 2)
 
 2
-
-Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
-Fassung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan. 2004.
 
 153.2
 §6
@@ -148,7 +146,7 @@ Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004
 3)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 153.2
 2
