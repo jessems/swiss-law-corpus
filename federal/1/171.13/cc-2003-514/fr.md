@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20031201-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 14 octobre 2003)
+du 3 octobre 2003 (Etat le 1er août 2007)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -84,7 +84,6 @@ FF 2003 3062
 1
 
 171.13
-
 Art. 2
 
 Assemblée fédérale
@@ -131,8 +130,7 @@ Attributions du bureau provisoire
 
 a.
 
-vérifie que l’élection de la majorité des députés n’a fait l’objet d’aucun
-recours ou a été validée, et, si tel est le cas, propose au conseil de constater
+vérifie que l’élection de la majorité des députés n’a fait l’objet d’aucun recours ou a été validée, et, si tel est le cas, propose au conseil de constater
 qu’il est constitué;
 
 b.
@@ -323,8 +321,7 @@ membres des commissions;
 
 h.
 
-établit le résultat des votes et des élections; si les scrutateurs et les scrutateurs suppléants sont empêchés, le président peut faire appel à d’autres
-députés;
+établit le résultat des votes et des élections; si les scrutateurs et les scrutateurs suppléants sont empêchés, le président peut faire appel à d’autres députés;
 
 i.
 
@@ -343,6 +340,7 @@ est compétent pour toute autre question touchant l’organisation et les règle
 de procédure du conseil.
 
 2 Le bureau entend les présidents des commissions avant de prendre une décision sur
+
 les points visés à l’al. 1, let. b, c et e.
 
 Section 3
@@ -401,11 +399,12 @@ Sous-commissions
 
 en son sein.
 2 Lorsqu’elle institue une sous-commission, la commission lui confie un mandat
+
 précis et lui fixe un délai pour la remise de son rapport.
 3 La Commission des finances et la Commission de gestion peuvent instituer des
+
 sous-commissions permanentes, auxquelles elles confient une partie de leur domaine
 de compétences.
-
 Art. 15
 
 Répartition des sièges
@@ -434,8 +433,8 @@ de plein droit à un siège au sein d’une commission permanente, il lui est at
 nombre de sièges total proportionnel à son importance relative par rapport à
 l’ensemble des sièges à pourvoir au sein des commissions visées à l’art. 10.
 3 Sauf exception, un député ne peut être membre simultanément de plus de deux des
-commissions visées à l’art. 10, ch. 1 à 11.
 
+commissions visées à l’art. 10, ch. 1 à 11.
 Art. 16
 
 Présidence
@@ -460,6 +459,7 @@ représente la commission à l’extérieur.
 
 2 Si le président est empêché, l’art. 7, al. 2 et 3, est applicable par analogie.
 3 Le président prend part aux votes de la commission. Il départage en cas d’égalité
+
 des voix.
 
 4
@@ -483,13 +483,15 @@ mandat prend fin au plus tard avec le renouvellement intégral de la commission,
 intervient au cours de la première session de la législature suivante. Le mandat peut
 être renouvelé.
 2 Les présidents et les vice-présidents des commissions permanentes sont nommés
+
 pour deux ans. Leur mandat prend fin au plus tard avec le renouvellement intégral de
 la commission, qui intervient au cours de la première session de la législature suivante. Ils ne peuvent être reconduits immédiatement dans la même fonction.
 3 Les membres de commissions spéciales sont nommés pour la durée des travaux de
+
 cette commission.
 4 Si une vacance intervient en cours de mandat au sein d’une commission, le siège
-est repourvu pour la durée restante.
 
+est repourvu pour la durée restante.
 Art. 18
 
 Remplacement
@@ -499,6 +501,7 @@ Remplacement
 commission ou de sous-commission. Le groupe auquel ils appartiennent désigne leur
 remplaçant.
 2 Si un membre d’une commission quitte le conseil, le groupe auquel il appartient
+
 peut désigner un remplaçant, qui restera en fonction tant que le bureau n’aura pas
 repourvu le siège.
 3 Dans les cas visés aux al. 1 et 2, le groupe communique immédiatement le nom du
@@ -518,6 +521,7 @@ de faire rapport au conseil et de défendre devant celui-ci les propositions de 
 pour un même objet. Sauf exception, le président de la commission n’exerce pas la
 fonction de rapporteur.
 2 S’il y a plusieurs rapporteurs pour un même objet, ils se répartissent le travail par
+
 thèmes. Sauf en ce qui concerne les dossiers de portée majeure ou particulièrement
 complexes, ils ne reviennent pas sur une partie déjà traitée dans une autre langue.
 L’exposé d’entrée en matière est limité aux points principaux de l’affaire.
@@ -529,7 +533,6 @@ a été décidé que celle-ci ferait l’objet d’une procédure écrite (art. 
 7
 
 171.13
-
 Art. 20
 
 Assemblée fédérale
@@ -539,9 +542,7 @@ Information du public
 1 Le président ou les membres de la commission mandatés à cet effet par celle-ci
 
 rendent compte oralement ou par écrit aux médias des principaux résultats des délibérations de la commission.
-2 Sauf exception, les principales décisions prises, les résultats des votes et les argu-
-
-ments majeurs présentés au cours des délibérations sont communiqués aux médias.
+2 Sauf exception, les principales décisions prises, les résultats des votes et les arguments majeurs présentés au cours des délibérations sont communiqués aux médias.
 3 Les personnes ayant assisté à la séance ne donnent pas d’informations avant que la
 
 commission se soit exprimée officiellement.
@@ -619,7 +620,8 @@ des interventions déposées par les députés ou par les groupes.
 2 En ce qui concerne les autres objets soumis à délibération au sens de l’art. 71
 
 LParl, le président examine, sur demande, leur recevabilité dès leur dépôt. Si un
-objet est pendant à l’Assemblée fédérale, le président consulte le président du Conseil des Etats.
+objet est pendant à l’Assemblée fédérale, le président consulte le président du
+Conseil des Etats.
 3 Si le président déclare un objet irrecevable, son auteur peut saisir le bureau, qui
 
 tranche.
@@ -635,6 +637,7 @@ adressés aux députés deux semaines au moins avant leur premier examen au cons
 cette règle ne s’applique pas aux projets d’acte examinés par les deux conseils au
 cours de la même session (art. 85 LParl).
 2 Si pour un objet donné les documents n’ont pas été envoyés à temps aux députés,
+
 le bureau décide de l’opportunité de le retirer du programme de la session.
 
 Section 2
@@ -662,7 +665,6 @@ facultatif pour les motions, les postulats et les interpellations.
 9
 
 171.13
-
 Art. 27
 
 Assemblée fédérale
@@ -682,7 +684,6 @@ Examen par le conseil
 consacrées à l’examen préalable des initiatives parlementaires et à l’examen des
 interventions déposées par les députés ou les groupes.
 2 Les interventions déposées par les députés, par les groupes et concernant un même
-
 sujet ou un sujet de nature analogue, sont examinées dans l’ordre de leur dépôt.
 3 Les initiatives parlementaires qui, en commission, ont été appuyées par moins d’un
 
@@ -699,14 +700,15 @@ Cosignataires
 
 députés. Le premier signataire en est considéré l’auteur.
 2 L’auteur d’une initiative ou d’une intervention peut la retirer sans le consentement
-des cosignataires.
 
+des cosignataires.
 Art. 30
 
 Procédure d’urgence
 
 1 Une interpellation ou une question peuvent être déclarées urgentes.
 2 La déclaration d’urgence est prononcée, pour les interpellations, par le bureau,
+
 pour les questions, par le président. Si le président refuse la déclaration d’urgence, le
 bureau tranche.
 3 Une interpellation urgente doit avoir été déposée au plus tard au début de la troi-
@@ -728,6 +730,7 @@ Règlement du Conseil national
 b. Heure des questions
 Art. 31
 1 La deuxième et la troisième semaines de la session débutent par une heure des
+
 questions, de 90 minutes au plus, consacrée à l’actualité.
 2 Les questions doivent avoir été déposées par écrit avant la fin de la séance du con-
 
@@ -752,11 +755,10 @@ Déclarations du Conseil national
 1 Sur proposition de la majorité d’une commission, le conseil peut faire une déclara-
 
 tion sur un événement ou un problème important de politique extérieure ou intérieure.
-2 Le conseil peut décider de débattre d’un projet de déclaration. Il peut adopter celui-
+2 Le conseil peut décider de débattre d’un projet de déclaration. Il peut adopter celuici, le rejeter ou le renvoyer à la commission.
+3 Un projet de déclaration est classé d’office s’il n’a pas été examiné pendant la ses-
 
-ci, le rejeter ou le renvoyer à la commission.
-3 Un projet de déclaration est classé d’office s’il n’a pas été examiné pendant la session en cours ou la session suivante.
-
+sion en cours ou la session suivante.
 Art. 33
 
 Déclarations du Conseil fédéral
@@ -772,6 +774,41 @@ un problème important de politique extérieure ou intérieure.
 
 Assemblée fédérale
 
+d.5 Programme de la législature
+Art. 33a
+
+Avis des groupes
+
+La commission chargée de l’examen préalable invite les groupes à rendre un avis sur
+le programme de la législature avant qu’elle entame l’examen du projet d’arrêté.
+Art. 33b
+
+Propositions
+
+1 Lors de l’examen du programme de la législature, le conseil se prononce unique-
+
+ment sur les propositions déposées par la majorité ou par une minorité de la commission chargée de l’examen préalable.
+2 Les autres propositions doivent être déposées au moins 24 heures avant le début de
+
+la discussion par article à la commission chargée de l’examen préalable.
+3 Le délai de dépôt des propositions est communiqué aux groupes et à tous les dépu-
+
+tés au moins trois semaines avant son échéance.
+4 Tout membre de la commission ainsi que le Conseil fédéral peut proposer à la
+
+commission de rejeter ou de modifier les propositions déposées.
+Art. 33c
+
+Débat organisé
+
+1 L’examen du programme de la législature (débat d’entrée en matière et discussion
+
+par article) doit faire l’objet d’un débat organisé, conformément à l’art. 47.
+2 Le temps de parole total et sa répartition sont fixés avant que la commission char-
+
+gée de l’examen préalable commence l’examen du projet d’arrêté.
+3 Chacun des groupes dispose d’un temps de parole d’au moins dix minutes.
+
 Section 3
 
 Organisation des séances du conseil
@@ -781,6 +818,10 @@ Art. 34
 Horaire des séances
 
 1 Sauf exception, le conseil siège:
+
+5
+
+12
 
 a.
 
@@ -803,6 +844,13 @@ le jeudi: de 8 h 00 à 13 h 00, et, pour la dernière semaine de la session, de
 e.
 
 le vendredi de la dernière semaine de la session: de 8 h 00 à 11 h 00.
+
+Introduite par le ch. I de l'A du 22 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3773; FF 2006 1803 1825).
+
+Règlement du Conseil national
+
+171.13
 
 2 Le conseil se réunit en séance de nuit (de 19 h 00 à 22 h 00) si le nombre et
 
@@ -828,8 +876,8 @@ ainsi que les interventions des députés et des groupes peuvent être indiquée
 autre précision sous un titre générique.
 3 Le président peut annoncer quand aura lieu un vote ou une élection.
 4 Le président peut modifier l’ordre du jour en cours de séance, notamment pour
-permettre l’élimination de divergences, ou l’examen d’objets ajournés ou le traitement d’interventions.
 
+permettre l’élimination de divergences, ou l’examen d’objets ajournés ou le traitement d’interventions.
 Art. 36
 
 Procès-verbal
@@ -837,9 +885,6 @@ Procès-verbal
 1 Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la langue
 
 du président. Ce procès-verbal indique:
-
-12
-
 a.
 
 les objets traités ou retirés de l’ordre du jour;
@@ -855,10 +900,6 @@ les propositions déposées;
 d.
 
 le résultat des votes et des élections;
-
-Règlement du Conseil national
-
-171.13
 
 e.
 
@@ -888,11 +929,18 @@ Art. 38
 Quorum
 
 Le président vérifie que le quorum est atteint:
+
+13
+
+171.13
+
+Assemblée fédérale
+
 a.
 
 avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur
 une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution5;
+députés, conformément à l’art. 159, al. 3, de la Constitution6;
 
 b.
 
@@ -924,17 +972,9 @@ Art. 40
 Députés absents
 
 1 Les députés s’inscrivent sur la liste des présences chaque jour de session.
-2 Le député qui est empêché en informe le secrétaire général de l’Assemblée fédérale, si possible avant la séance.
+2 Le député qui est empêché en informe le secrétaire général de l’Assemblée fédé-
 
-5
-
-RS 101
-
-13
-
-171.13
-
-Assemblée fédérale
+rale, si possible avant la séance.
 
 Section 4
 
@@ -955,9 +995,20 @@ toutefois grouper les interventions se rapportant à un même sujet ou faire alt
 positions.
 5 Nul ne prend la parole plus de deux fois sur le même sujet.
 6 La parole est donnée aux rapporteurs des commissions et aux représentants du
+
 Conseil fédéral dès qu’ils la demandent.
 
+6
+
+14
+
+RS 101
+
+Règlement du Conseil national
+
 Art. 42
+
+171.13
 
 Questions aux orateurs
 
@@ -966,10 +1017,11 @@ Questions aux orateurs
 fédéral peuvent chacun lui poser une question brève et précise concernant un point
 particulier de sa déclaration; ils ne peuvent développer leur point de vue.
 2 La question ne peut être posée qu’après que l’orateur, interrogé par le président, y
+
 a consenti.
 3 L’orateur répond immédiatement et de manière succincte à la question qui lui a été
-posée.
 
+posée.
 Art. 43
 
 Déclarations personnelles et déclarations des groupes
@@ -977,17 +1029,17 @@ Déclarations personnelles et déclarations des groupes
 1 Tout député peut faire une brève déclaration personnelle, afin de répondre à une
 
 affirmation se rapportant à sa personne ou de rectifier ses dires.
-2 Un député qui souhaite faire une déclaration personnelle peut s’exprimer immédiatement.
-3 Tout groupe peut faire une brève déclaration avant le vote final, afin de défendre sa
-position.
+2 Un député qui souhaite faire une déclaration personnelle peut s’exprimer immé-
 
+diatement.
+3 Tout groupe peut faire une brève déclaration avant le vote final, afin de défendre sa
+
+position.
 Art. 44
 
 Temps de parole
 
 1 Dans le débat d’entrée en matière, le temps de parole est de:
-
-14
 
 a.
 
@@ -1004,10 +1056,6 @@ c.
 d.
 
 5 minutes pour chacun des autres orateurs.
-
-Règlement du Conseil national
-
-171.13
 
 2 Dans les autres débats, le temps de parole est de 5 minutes pour les porte-parole
 
@@ -1026,13 +1074,19 @@ Entrée en matière et discussion par article
 
 non-entrée en matière n’est déposée.
 2 Il peut décider de procéder à l’examen d’un objet article par article, chapitre par
-chapitre ou en bloc.
 
+chapitre ou en bloc.
 Art. 46
 
 Mode de traitement des objets
 
 1 Les objets soumis à délibération sont classés dans l’une des catégories suivantes:
+
+15
+
+171.13
+
+Assemblée fédérale
 
 I:
 
@@ -1053,9 +1107,9 @@ gories dans lesquelles classer les objets qui seront soumis à délibération.
 s’exprimer sur tout objet soumis à délibération, quelle que soit la catégorie dans
 laquelle il a été classé.
 4 Les auteurs d’une initiative parlementaire, d’une motion ou d’un postulat peuvent
+
 développer oralement leur intervention, quelle que soit la catégorie dans laquelle elle
 a été classée. L’auteur d’une interpellation peut s’exprimer s’il a été décidé de consacrer un débat à cette dernière.
-
 Art. 47
 
 Débat organisé
@@ -1072,14 +1126,8 @@ l’examen d’une interpellation ou d’un rapport.
 
 2 Le temps de parole total est limité.
 3 Le président répartit équitablement le temps de parole entre les rapporteurs des
+
 commissions, les représentants du Conseil fédéral et les groupes.
-
-15
-
-171.13
-
-Assemblée fédérale
-
 4 Les groupes indiquent suffisamment tôt comment ils entendent répartir entre leurs
 
 membres le temps de parole qui leur a été attribué.
@@ -1090,9 +1138,9 @@ Art. 48
 
 Débat réduit et bref débat
 
-1 En débat réduit, seuls ont droit à la parole les porte-parole des groupes et les
+1 En débat réduit, seuls ont droit à la parole les porte-parole des groupes et les dépu-
 
-députés ayant déposé une proposition.
+tés ayant déposé une proposition.
 2 En bref débat, seuls ont droit à la parole les porte-parole des minorités de commis-
 
 sion.
@@ -1105,7 +1153,13 @@ Procédure écrite
 1 Il n’y a pas de droit à la parole en procédure écrite.
 2 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
+16
+
+Règlement du Conseil national
+
 Art. 50
+
+171.13
 
 Propositions
 
@@ -1114,6 +1168,7 @@ Propositions
 président par écrit, autant que possible avant le début des débats portant sur l’objet
 concerné.
 2 Lorsqu’une délibération s’annonce longue et difficile, le président peut fixer une
+
 échéance pour le dépôt des propositions.
 3 Dès qu’une proposition est déposée, il vérifie qu’elle est recevable.
 4 Une proposition est soumise à l’examen préalable de la commission compétente si
@@ -1137,14 +1192,7 @@ sion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’
 3 Lorsque le conseil approuve une proposition de réexamen, il examine ultérieure-
 
 ment l’article ou le chapitre concerné.
-
-16
-
-Règlement du Conseil national
-
 Art. 52
-
-171.13
 
 Clôture de la discussion
 
@@ -1154,14 +1202,22 @@ que le temps de parole total (art. 47) est écoulé.
 2 Il peut proposer de clore la liste des orateurs lorsque les porte-parole des groupes
 
 se sont exprimés et que toutes les propositions ont été développées.
-3 Une fois que tous les orateurs se sont exprimés, les représentants du Conseil fédéral, puis les rapporteurs des commissions peuvent répondre brièvement aux interventions qui ont été faites.
+3 Une fois que tous les orateurs se sont exprimés, les représentants du Conseil fédé-
 
+ral, puis les rapporteurs des commissions peuvent répondre brièvement aux interventions qui ont été faites.
 Art. 53
 
 Seconde lecture
 
 Tout projet de modification du présent règlement fait l’objet de deux lectures, sauf si
 la modification concernée est de portée mineure. Après vérification par la Commission de rédaction, le texte fait l’objet d’un vote final.
+
+17
+
+171.13
+
+Assemblée fédérale
+
 Art. 54
 
 Mise au net du texte
@@ -1199,13 +1255,6 @@ Publication des données relatives aux votes
 que scrutin. Les suffrages des députés et le résultat du vote sont affichés sur des
 panneaux électroniques.
 2 Le président communique le résultat du vote.
-
-17
-
-171.13
-
-Assemblée fédérale
-
 3 Le résultat du vote est publié sous la forme d’une liste nominative:
 
 a.
@@ -1220,7 +1269,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution6;
+la Constitution7;
 
 d.
 
@@ -1234,7 +1283,17 @@ l’art. 60 LParl, ce motif sera indiqué sur la liste précitée.
 5 Les autres résultats de vote sont publiés sous la forme d’une liste nominative
 
 accessible au public.
+7
+
+18
+
+RS 101
+
+Règlement du Conseil national
+
 Art. 58
+
+171.13
 
 Exceptions à l’utilisation du système de vote électronique
 
@@ -1261,7 +1320,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution7.
+la Constitution8.
 
 Art. 60
 
@@ -1271,21 +1330,10 @@ Vote par appel nominal
 
 d’ordre approuvée par 30 députés au moins. Sauf en cas de délibération à huis-clos,
 le résultat du vote est publié selon les modalités prévues à l’art. 57.
-2 Lorsqu’un vote a lieu par appel nominal, les députés répondent dans l’ordre alphabétique et de leur place par «oui», «non» ou «abstention» à la question posée par le
+2 Lorsqu’un vote a lieu par appel nominal, les députés répondent dans l’ordre alpha-
+
+bétique et de leur place par «oui», «non» ou «abstention» à la question posée par le
 président.
-
-6
-7
-
-18
-
-RS 101
-RS 101
-
-Règlement du Conseil national
-
-171.13
-
 3 Après chaque réponse, le secrétaire général de l’Assemblée fédérale indique le
 
 total des voix que réunit la dernière opinion exprimée.
@@ -1302,6 +1350,9 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes (anti-
 
 chambres et salles des pas perdus) est réservé:
+
+8
+
 a.
 
 aux membres des conseils;
@@ -1317,6 +1368,14 @@ au membre du Tribunal fédéral qui représente les tribunaux de la Confédérat
 d.
 
 aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
+
+RS 101
+
+19
+
+171.13
+
+Assemblée fédérale
 
 e.
 
@@ -1353,14 +1412,9 @@ Comportement des personnes non membres du conseil
 d’approbation ou de désapprobation. Les prises de vues et les prises de son sont
 soumises à l’autorisation des Services du Parlement.
 2 Le président fait sortir de la salle du conseil toute personne non autorisée.
+3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du con-
 
-19
-
-171.13
-
-Assemblée fédérale
-
-3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du conseil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
+seil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
 de manière inconvenante ou à troubler les débats.
 4 Le président interrompt la séance s’il est impossible de rétablir l’ordre immédiate-
 
@@ -1374,14 +1428,26 @@ Art. 63
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 19908 est abrogé.
+Le règlement du Conseil national du 22 juin 19909 est abrogé.
+
+9
+
+20
+
+[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
+1999 161 2612]
+
+Règlement du Conseil national
+
 Art. 64
+
+171.13
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 20009, le conseil, sur proposition du bureau provisoire, se prononce
+sion du 12 mars 200010, le conseil, sur proposition du bureau provisoire, se prononce
 sur les recours déposés contre une décision prise par un gouvernement cantonal
 portant sur la validité de l’élection d’un député.
 2 Le conseil se prononce:
@@ -1406,11 +1472,14 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-8
-9
+10
 
-20
+RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
 
-[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-RS 101; RO 2002 3148
+21
+
+171.13
+
+22
+
+Assemblée fédérale
