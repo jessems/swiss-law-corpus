@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66381/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12890"
 format: "pdf"
 ---
@@ -32,13 +32,15 @@ die Bewährungshilfe, soweit der Kanton Obwalden Vollzugskanton ist oder
 ihm der Vollzug übertragen wurde.
 Art. 27
 
-Dienststelle Straf- und Massnahmenvollzug
+Abteilung8 Straf- und Massnahmenvollzug
 
 1
-Der Dienststelle Straf- und Massnahmenvollzug obliegt, vorbehältlich
+
+Der Abteilung Straf- und Massnahmenvollzug obliegt, vorbehältlich
 abweichender Bestimmungen, der Vollzug von Strafen und der in
 Anwendung des Schweizerischen Strafgesetzbuchs angeordneten
 Massnahmen.
+
 2
 
 Sie sorgt ferner für die Durchführung der Bewährungshilfe.
@@ -54,7 +56,7 @@ oder dem Staat verfallener Gegenstände.
 2
 
 Die Verwertung soll
-Versteigerung8 erfolgen.
+Versteigerung9 erfolgen.
 
 zum
 
@@ -72,8 +74,8 @@ Der nach Deckung der Verfahrenskosten verbleibende Verwertungserlös
 ist an den Berechtigten herauszugeben. Ist dies nicht möglich, so wird er bei
 der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren verfällt er dem
 Kanton.
-Art. 49
-Art. 4a10
+Art. 410
+Art. 4a11
 
 Art. 5
 
@@ -82,27 +84,27 @@ Inkassostelle
 1
 
 Geldstrafen, Bussen und Kosten rechtskräftiger Entscheide werden durch
-die kantonale Inkassostelle eingezogen.11
+die kantonale Inkassostelle eingezogen.12
 2
 
-Diese erlässt die damit in Zusammenhang stehenden Verfügungen12.
+Diese erlässt die damit in Zusammenhang stehenden Verfügungen13.
 
 Strafvollzugsverordnung
 
-Art. 613
+Art. 614
 
 330.11
 
-Sicherheits- und Gesundheitsdepartement
+Sicherheits- und Justizdepartement 15
 
 1
 
-Dem Sicherheits- und Gesundheitsdepartement obliegt die unmittelbare
-Aufsicht über den Straf- und Massnahmenvollzug und die Bewährungshilfe.
+Dem Sicherheits- und Justizdepartement obliegt die unmittelbare Aufsicht
+über den Straf- und Massnahmenvollzug und die Bewährungshilfe.
 2
 
-Der Vorsteher des Sicherheits- und Gesundheitsdepartements kann durch
-Weisung an die Dienststelle Straf- und Massnahmenvollzug anordnen, dass
+Der Vorsteher des Sicherheits- und Justizdepartements kann durch
+Weisung an die Abteilung Straf- und Massnahmenvollzug anordnen, dass
 die Verfügung einzelner Vollzugshandlungen ihm vorbehalten ist.
 Art. 7
 
@@ -124,7 +126,7 @@ Konkordat
 1
 Die vom Konkordat über den Vollzug von Strafen und Massnahmen nach
 dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der
-Nordwest- und Innerschweiz14 erlassenen Richtlinien und Weisungen über
+Nordwest- und Innerschweiz16 erlassenen Richtlinien und Weisungen über
 den Straf- und Massnahmenvollzug sind verbindlich.
 2
 
@@ -136,20 +138,21 @@ Rechtsmittel
 
 1
 
-Gegen Verfügungen der Dienststelle Straf- und Massnahmenvollzug kann
+Gegen Verfügungen der Abteilung Straf- und Massnahmenvollzug kann
 innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und
-Gesundheitsdepartement Beschwerde erhoben werden.15
+Justizdepartement Beschwerde erhoben werden.17
 2
 
-Gegen Verfügungen des Vorstehers des Sicherheits- und Gesundheitsdepartements kann innert 20 Tagen schriftlich und mit Begründung beim
-Regierungsrat Beschwerde erhoben werden.16
+Gegen Verfügungen des Vorstehers des Sicherheits- und Justizdepartements kann innert 20 Tagen schriftlich und mit Begründung beim
+Regierungsrat Beschwerde erhoben werden.18
+
 3
 Die verfügende Instanz kann der Beschwerde die aufschiebende Wirkung
 entziehen.
 
-II. Straf- und Massnahmenvollzug bei Jugendlichen17
+II. Straf- und Massnahmenvollzug bei Jugendlichen19
 A. Strafen
-Art. 1018
+Art. 1020
 
 Art. 11
 1
@@ -161,11 +164,11 @@ Der Verweis wird durch die urteilende Behörde erteilt.
 2
 
 Für den Vollzug der persönlichen Leistung ist die Jugendanwaltschaft
-zuständig.19
+zuständig.21
 3
 
 Der Regierungsrat regelt
-Ausführungsbestimmungen.20
+Ausführungsbestimmungen.22
 
 den
 
@@ -178,7 +181,7 @@ Freiheitsentzugs
 in
 
 Strafvollzugsverordnung
-Art. 1221
+Art. 1223
 
 330.11
 
@@ -190,6 +193,7 @@ Dem Jugendlichen ist eine seiner Leistungsfähigkeit angepasste, sinnvolle
 Arbeit, wenn möglich zugunsten öffentlicher Dienste, einer gemeinnützigen
 privaten Institution oder zugunsten des Geschädigten, zuzuweisen.
 2
+
 Wird die persönliche Leistung vom Arbeitgeber entschädigt, so ist die
 Entschädigung der Staatskasse zuzuweisen.
 
@@ -199,27 +203,28 @@ Kosten
 
 Die Kosten des Strafvollzugs trägt der Staat, sofern die Einkommens- und
 Vermögensverhältnisse der Eltern oder des Jugendlichen eine Überbindung
-nicht rechtfertigen.22
+nicht rechtfertigen.24
 B. Massnahmen
-Art. 1423
+Art. 1425
 
 Jugendanwaltschaft
 
 1
 
 Die Jugendanwaltschaft vollzieht die Massnahme gegenüber einem
-Jugendlichen. Sie kann die Dienststelle Straf- und Massnahmenvollzug
-damit beauftragen.24
+Jugendlichen. Sie kann die Abteilung Straf- und Massnahmenvollzug damit
+beauftragen.26
 2
 
 Sie kann überdies eine vom zuständigen Departement bezeichnete
 Fachperson aus dem Sozialbereich zur Beratung beiziehen oder ihr einzelne
 Vollzugsfälle vollständig übertragen.
+
 3
 Zum betroffenen Jugendlichen ist der persönliche Kontakt aufrecht zu
-erhalten.25
+erhalten.27
 
-Art. 1526
+Art. 1528
 
 Art. 16
 
@@ -228,13 +233,13 @@ Verfahren
 1
 
 Vor der Anordnung einer Schutzmassnahme hört die Jugendanwaltschaft
-die Eltern und den betroffenen Jugendlichen an.27
+die Eltern und den betroffenen Jugendlichen an.29
 2
 
 Erscheinen Kindesschutz- oder Vormundschaftsmassnahmen angezeigt,
 so stellt die Jugendanwaltschaft der zuständigen Behörde die
-entsprechenden Anträge.28
-Art. 1729
+entsprechenden Anträge.30
+Art. 1731
 
 Kosten
 
@@ -244,7 +249,7 @@ nach zivilrechtlichen Grundsätzen zu tragen. Sind sie nicht oder nur teilweise
 erhältlich, werden sie von den nach kantonalem oder Konkordatsrecht
 unterstützungspflichtigen Gemeinwesen getragen. Es ist sinngemäss die
 Verordnung über Beiträge an Kinder- und Jugendheime sowie an
-Behinderteneinrichtungen30 anwendbar.
+Behinderteneinrichtungen32 anwendbar.
 2
 
 Zu den Kosten der Unterbringung zählen insbesondere das Kostgeld, das
@@ -257,16 +262,15 @@ Strafvollzugsverordnung
 
 III. Straf- und Massnahmenvollzug bei jungen Erwachsenen und
 Erwachsenen
-Art. 1831
+Art. 1833
 
 Verfahren
 a. Allgemeines
 
 1
 
-Nach Eingang des Urteils trifft die Dienststelle Straf- und
-Massnahmenvollzug die für die Durchführung des Vollzugs erforderlichen
-Abklärungen.
+Nach Eingang des Urteils trifft die Abteilung Straf- und Massnahmenvollzug
+die für die Durchführung des Vollzugs erforderlichen Abklärungen.
 2
 
 Sie erlässt die für den Vollzug notwendigen Verfügungen.
@@ -293,24 +297,17 @@ c. Zwangsmassnahmen
 
 1
 
-Die Dienststelle Straf- und Massnahmenvollzug
-Massnahmen zur Sicherstellung des Vollzugs.32
-
-trifft
-
-die
-
-nötigen
-
+Die Abteilung Straf- und Massnahmenvollzug trifft die nötigen Massnahmen
+zur Sicherstellung des Vollzugs.34
 2
 
 Sofern es die öffentliche Sicherheit erfordert, kann ein Verurteilter bis zum
 Eintritt der Rechtskraft des Strafurteils auf Beschluss des Gerichtes in
 Gewahrsam behalten werden.
 3
+
 Nach Eintritt der Rechtskraft des Strafurteils entscheiden
 Strafvollzugsbehörden über die Aufrechterhaltung des Gewahrsams.
-
 Art. 21
 
 die
@@ -318,37 +315,36 @@ die
 Vollzugsort bei Freiheitsstrafen
 
 1
+
 Kurze Freiheitsstrafen und Halbgefangenschaften werden in der Regel im
 Gefängnis in Sarnen vollzogen.
 2
+
 Längere Freiheitsstrafen sind in einer Konkordatsanstalt oder in einer
 anderen Anstalt zu vollziehen.
-
-Art. 2233
+Art. 2235
 
 Besondere Vollzugsformen
 a. Allgemeines
 
 1
-
 Freiheitsstrafen können in Form des tageweisen Vollzugs, der
 Halbgefangenschaft und der gemeinnützigen Arbeit erstanden werden. Die
-Dienststelle Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen
-für den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind.34
+Abteilung Straf- und Massnahmenvollzug prüft, ob die Voraussetzungen für
+den tageweisen Vollzug oder die Halbgefangenschaft gegeben sind.36
 2
 
 Vorbehältlich der nachfolgenden Bestimmungen erfolgt die Durchführung
 des tageweisen Vollzugs, der Halbgefangenschaft und der gemeinnützigen
-Arbeit nach den Konkordatsrichtlinien35.
+Arbeit nach den Konkordatsrichtlinien37.
 3
-
 Bei Missbrauch der besonderen Vollzugsformen (mit Ausnahme der
 gemeinnützigen Arbeit) oder bei Wegfall der Voraussetzungen werden die
 Vergünstigungen der Halbgefangenschaft oder des tageweisen Vollzugs von
-der Dienststelle Straf- und Massnahmenvollzug widerrufen.36
+der Abteilung Straf- und Massnahmenvollzug widerrufen.38
 
 Strafvollzugsverordnung
-Art. 22a37
+Art. 22a39
 
 330.11
 
@@ -357,7 +353,7 @@ b. tageweiser Vollzug
 Der tageweise Vollzug ist auf Gesuch hin nur für Strafen von nicht mehr als
 vier Wochen zulässig. Die Freiheitsstrafe wird in mehrere Vollzugsabschnitte
 aufgeteilt, die auf Ruhe- oder Ferientage der verurteilten Person fallen.
-Art. 22b38
+Art. 22b40
 
 c. Halbgefangenschaft
 
@@ -370,68 +366,70 @@ verurteilte Person ihre Arbeit oder Ausbildung ausserhalb der
 Vollzugseinrichtung fort und verbringt ihre Ruhe- und Freizeit in der
 Vollzugseinrichtung.
 2
+
 Freiheitsstrafen von weniger als sechs Monaten und nach Anrechnung der
 Untersuchungshaft verbleibende Reststrafen von weniger als sechs
 Monaten werden in der Regel in der Form der Halbgefangenschaft
 vollzogen.
 
-Art. 22c39
+Art. 22c41
 
 d. Gemeinnützige Arbeit
 1. Allgemeines
 
-Die Dienststelle Straf- und Massnahmenvollzug ist für die Durchführung der
+Die Abteilung Straf- und Massnahmenvollzug ist für die Durchführung der
 gemeinnützigen Arbeit zuständig und regelt die Art und Form der vom
 Gericht angeordneten gemeinnützigen Arbeit.
-Art. 22d40
-Art. 22e41
+Art. 22d42
+Art. 22e43
 
 3. Frist, Umwandlung
 
 1
 
-Die Dienststelle Straf- und Massnahmenvollzug bestimmt die Frist, innert
+Die Abteilung Straf- und Massnahmenvollzug bestimmt die Frist, innert
 welcher die gemeinnützige Arbeit zu leisten ist. Diese Frist dauert höchstens
 zwei Jahre.
 2
 
 Leistet die verurteilte Person die gemeinnützige Arbeit trotz Mahnung nicht
 entsprechend dem Urteil oder den von der zuständigen Behörde
-festgelegten Bedingungen und Auflagen, so beantragt die Dienststelle Strafund Massnahmenvollzug dem zuständigen Gericht die Umwandlung der
+festgelegten Bedingungen und Auflagen, so beantragt die Abteilung Strafund Massnahmenvollzug dem zuständigen Gericht die Umwandlung der
 gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe.
-Art. 22f 42
+Art. 22f 44
 
 4. Durchführung des Vollzugs
 
 1
 
-Die Dienststelle Straf- und Massnahmenvollzug regelt die Einzelheiten mit
+Die Abteilung Straf- und Massnahmenvollzug regelt die Einzelheiten mit
 dem Einsatzbetrieb in einem Vertrag.
+
 2
 
 Der Einsatzbetrieb überwacht und kontrolliert die Ausführung der
 gemeinnützigen Arbeit und erstattet nach Beendigung der gemeinnützigen
-Arbeit der Dienststelle Straf- und Massnahmenvollzug Bericht.
-Unregelmässigkeiten sind unverzüglich der Dienststelle Straf- und
+Arbeit
+der
+Abteilung
+Strafund
+Massnahmenvollzug
+Bericht.
+Unregelmässigkeiten sind unverzüglich der Abteilung Straf- und
 Massnahmenvollzug zu melden.
 3
 
-Die Dienststelle Straf- und Massnahmenvollzug kann der betroffenen
-Person Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen
-durchführen.
+Die Abteilung Straf- und Massnahmenvollzug kann der betroffenen Person
+Weisungen erteilen. Sie kann am Arbeitsplatz Kontrollen durchführen.
+
 4
 
 Die betroffene Person leistet die Arbeit unentgeltlich. Sie trägt allfällige
 Kosten für Arbeitsweg oder Mahlzeiten selbst.
-
-Strafvollzugsverordnung
-Art. 22g43
-
-330.11
+Art. 22g45
+1
 
 5. Haftpflicht, Unfallversicherung
-
-1
 
 Der Kanton haftet für Schäden, die eine Person während der Dauer der
 gemeinnützigen
@@ -440,7 +438,12 @@ verursacht
 im
 Rahmen
 des
-Haftungsgesetzes44, soweit keine anderweitige Versicherungsdeckung
+
+Strafvollzugsverordnung
+
+330.11
+
+Haftungsgesetzes46, soweit keine anderweitige Versicherungsdeckung
 besteht. Bei vorsätzlich oder grobfahrlässig verschuldetem Schaden kann
 der Kanton auf die betroffene Person Rückgriff nehmen.
 2
@@ -448,7 +451,7 @@ der Kanton auf die betroffene Person Rückgriff nehmen.
 Die verurteilte Person ist während der Verrichtung der gemeinnützigen
 Arbeit einschliesslich des Arbeitsweges durch die Vollzugsbehörde gegen
 Unfall versichert, soweit keine anderweitige Versicherungsdeckung besteht.
-Art. 22h45
+Art. 22h47
 
 Halbfreiheit
 
@@ -456,11 +459,11 @@ Halbfreiheit
 
 Die Gewährung und Durchführung der Halbfreiheit richtet sich nach den
 bundesrechtlichen Vorschriften, nach den Konkordatsrichtlinien sowie
-allfälligen Weisungen des Sicherheits- und Gesundheitsdepartements.
+allfälligen Weisungen des Sicherheits- und Justizdepartements.
 2
-Über die Gewährung der Halbfreiheit entscheidet die Dienststelle Straf- und
-Massnahmenvollzug auf Antrag der Anstaltsleitung.
 
+Über die Gewährung der Halbfreiheit entscheidet die Abteilung Straf- und
+Massnahmenvollzug auf Antrag der Anstaltsleitung.
 Art. 23
 
 Vollzug von Massnahmen
@@ -484,11 +487,11 @@ das
 
 3
 
-Die Dienststelle Straf- und Massnahmenvollzug beantragt dem jeweils
+Die Abteilung Straf- und Massnahmenvollzug beantragt dem jeweils
 zuständigen Gericht gemäss Art. 59 Abs. 4, Art. 60 Abs. 4, Art. 62 Abs. 4,
 Art. 62a Abs. 3, Art. 62c Abs. 4, Art. 63 Abs. 4, Art. 64a Abs. 2 und 3 sowie
-Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs46 die zu treffenden
-Anordnungen.47
+Art. 87 Abs. 3 des Schweizerischen Strafgesetzbuchs48 die zu treffenden
+Anordnungen.49
 Art. 24
 
 Kosten des Strafvollzugs
@@ -500,8 +503,8 @@ Vermögensverhältnisse eine Überbindung auf den Verurteilten nicht
 rechtfertigen.
 2
 
-Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 383 des
-Schweizerischen Strafgesetzbuchs.48
+Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des
+Schweizerischen Strafgesetzbuchs.50
 Art. 25
 
 Kosten des Massnahmenvollzugs
@@ -522,8 +525,8 @@ Uneinbringliche Kosten trägt die unterstützungspflichtige Gemeinde, soweit
 nicht interkantonale Vereinbarungen eine Kostenteilung vorsehen.
 3
 
-Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 383 des
-Schweizerischen Strafgesetzbuchs.49
+Der Regierungsrat regelt in Ausführungsbestimmungen die Kostenbeteiligung der verurteilten Person im Sinne von Art. 380 des
+Schweizerischen Strafgesetzbuchs.51
 
 Strafvollzugsverordnung
 
@@ -554,8 +557,8 @@ g. die damit zusammenhängenden Transporte.
 Die unterstützungspflichtige Gemeinde trägt die Kosten des Aufenthaltes
 und der ärztlichen Betreuung in einem Spital, soweit nicht die Kranken- oder
 Unfallversicherung dafür aufkommt.
-IV. Bewährungshilfe50
-Art. 2751
+IV. Bewährungshilfe52
+Art. 2753
 
 Bewährungshilfe
 
@@ -568,8 +571,8 @@ Begnadigung,
 wird durch die Sozialbehörde am Wohnsitz der betreuten Person ausgeübt.
 2
 
-Die Dienststelle Straf- und Massnahmenvollzug organisiert und überwacht
-die Bewährungshilfe.
+Die Abteilung Straf- und Massnahmenvollzug organisiert und überwacht die
+Bewährungshilfe.
 3
 
 Die Bewährungshilfe kann geeigneten Personen übertragen werden. Von
@@ -578,27 +581,27 @@ der Aufsichtsperson können Berichte einverlangt werden.
 
 Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation
 und Ausübung der Bewährungshilfe.
-V. Soziale Betreuung52
-Art. 27a53
+V. Soziale Betreuung54
+Art. 27a55
 
 Freiwillige soziale Betreuung
 
 Der Regierungsrat regelt in Ausführungsbestimmungen die Organisation und
 Ausübung der sozialen Betreuung im Sinne von Art. 96 des Schweizerischen
 Strafgesetzbuchs.
-VI. Schlussbestimmungen54
+VI. Schlussbestimmungen56
 Art. 28
 
 Aufhebung bisherigen Rechts
 
 Art. 182, 184 bis 192, 197 und Art. 236 bis 239 sowie Art. 241 und 242 der
-Strafprozessordnung vom 9. März 197355 werden aufgehoben.
+Strafprozessordnung vom 9. März 197357 werden aufgehoben.
 Art. 29
 1
 
 Änderung bisherigen Rechts
 
-Die Strafprozessordnung vom 9. März 197356 wird wie folgt geändert:
+Die Strafprozessordnung vom 9. März 197358 wird wie folgt geändert:
 
 Strafvollzugsverordnung
 
@@ -615,15 +618,15 @@ Art. 276 ff. ZGB bezeichneten Personen zu übernehmen sind.
 2
 
 Die Verordnung über die Strafrechtspflege (Strafprozessordnung) vom
-9. März 197357 wird wie folgt geändert:
+9. März 197359 wird wie folgt geändert:
 Art. 230
 
 2. Massnahmeentscheid
 
 Ergibt sich, dass der Jugendliche erzieherischer oder fürsorgerischer
 Massnahmen oder einer besonderen Behandlung bedarf, beauftragt das
-Jugendgericht die Jugendanwaltschaft mit dem Vollzug der Massnahmen.58
-Art. 29a59
+Jugendgericht die Jugendanwaltschaft mit dem Vollzug der Massnahmen.60
+Art. 29a61
 
 Übergangsrecht
 
@@ -635,12 +638,12 @@ Art. 30
 Genehmigungsvorbehalt
 
 Diese Verordnung bedarf der Genehmigung durch das Eidgenössische
-Justiz- und Polizeidepartement.60
+Justiz- und Polizeidepartement.62
 Art. 31
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.63
 
 1
 2
@@ -651,6 +654,7 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
 6
 7
 8
+
 9
 10
 11
@@ -658,6 +662,7 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
 13
 14
 15
+
 16
 17
 18
@@ -665,32 +670,34 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
 20
 21
 22
-23
-24
-25
-26
-27
-28
 
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. a.)
 LB XXI, 121, ABl 1989, 972; geändert durch Nachtrag vom 19. Oktober 1990, in Kraft
 seit 1. Mai 1991 (ABl 1990, 1112), Nachtrag zur Verordnung über die Strafrechtspflege
 (Strafprozessordnung) vom 19. Dezember 1996, in Kraft seit 15. Februar 1997
 (LB XXIV, 181), Nachtrag vom 26. Mai 2000, in Kraft seit 1. September 2000
-(ABl 2000, 673 und 1239), und das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+(ABl 2000, 673), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
+Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
+seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über die Bereinigung der
+amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
+1. August 2007 (ABl 2007, 420)
 GDB 101
 GDB 134.1
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. b.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. c.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. d.)
+Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
 Versteigerungsverordnung vom 4. September 1987, GDB 220.21
 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. e.)
 Aufgehoben durch Nachtrag vom 26. Mai 2000
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. f.)
 Art. 49 StGB, SR 311.0
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. g.)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
 GDB 330.3
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. h.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. h.)
@@ -698,17 +705,15 @@ Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. i.)
 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. k.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. l.)
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. l.)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. m.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. n.)
-Fassung gemäss Nachtrag vom 26. Mai 2000
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. o.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. o.)
-Aufgehoben durch Nachtrag vom 26. Mai 2000
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. p.)
-Geändert durch Nachtrag vom 26. Mai 2000
 
 Strafvollzugsverordnung
 
+23
+24
+25
+26
+27
+28
 29
 30
 31
@@ -742,9 +747,19 @@ Strafvollzugsverordnung
 59
 60
 61
+62
+63
 
 330.11
 
+Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. m.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. n.)
+Fassung gemäss Nachtrag vom 26. Mai 2000
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. o.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. o.)
+Aufgehoben durch Nachtrag vom 26. Mai 2000
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. p.)
+Geändert durch Nachtrag vom 26. Mai 2000
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. q.)
 GDB 874.41
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. r.)
@@ -764,8 +779,10 @@ GDB 130.3
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. aa.)
 SR 311.0
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. bb.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. cc.)
-Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. dd.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. cc.) und das
+Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 15.)
+Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. dd.), geändert
+durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 15.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. ee.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. ff.)
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 6. gg.)
