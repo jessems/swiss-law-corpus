@@ -4,8 +4,8 @@ sr: "431.841"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/239"
 title: "Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20050801-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/239/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-239-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et des logements
 
 431.841
 
-du 31 mai 2000 (Etat le 26 juillet 2005)
+du 31 mai 2000 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3bis, de la loi fédérale du 9 octobre 1992 sur la statistique
@@ -88,10 +88,11 @@ Définition du terme de «bâtiment»
 1 Les bâtiments sont des constructions durables, bien ancrées dans le sol et utilisées
 
 pour l’habitat, le travail, la formation, la culture ou le sport.
-2 Dans les maisons contiguës, chaque partie de bâtiment ayant son propre accès
+2 Dans le cas de maisons jumelées, en groupe ou en rangée, chaque construction
 
-depuis l’extérieur et séparée d’une autre par un mur mitoyen est considérée comme
-un bâtiment indépendant.
+ayant son propre accès depuis l’extérieur et séparée des autres par un mur mitoyen
+porteur vertical allant du rez-de-chaussée au toit est considérée comme un bâtiment
+indépendant.2
 Art. 4
 
 Bâtiments et logements enregistrés
@@ -109,7 +110,7 @@ logements, l’office enregistre dans le RegBL tous les bâtiments pour autant q
 données correspondantes lui soient communiquées conformément à l’art. 8.
 4 Les objets, constructions et installations militaires assujettis à l’ordonnance du
 
-2 mai 1990 sur la protection des ouvrages2 ne peuvent être considérés et traités dans
+2 mai 1990 sur la protection des ouvrages3 ne peuvent être considérés et traités dans
 le RegBL.
 Art. 5
 
@@ -118,6 +119,7 @@ Caractères enregistrés
 1 L’office enregistre dans le RegBL les caractères suivants concernant les bâtiments:
 
 2
+3
 
 2
 
@@ -160,20 +162,21 @@ catégorie de bâtiment (habitation/sans usage d’habitation);
 j.
 
 année ou période de construction;
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+RS 510.518.1
+
+Registre fédéral des bâtiments et des logements
 
 k.
 
 année ou période de la dernière rénovation;
 
-RS 510.518.1
-
-Registre fédéral des bâtiments et des logements
-
 l.
 
-431.841
-
 année de démolition du bâtiment;
+
+431.841
 
 m. surface au sol;
 n.
@@ -196,8 +199,8 @@ r.
 
 agents énergétiques pour l’eau chaude;
 
-s.3 indications pour la statistique annuelle de la construction et des logements
-conformément à l’annexe de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux4.
+s.4 indications pour la statistique annuelle de la construction et des logements
+conformément à l’annexe de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux5.
 2 L’office enregistre dans le RegBL les caractères suivants concernant les loge-
 
 ments:
@@ -217,10 +220,7 @@ d.
 
 étage;
 
-e.
-
-localisation du logement (numéro de l’entrée et autres indications);
-
+e.6 localisation du logement (numéro physique du logement et autres indications);
 f.
 
 type d’utilisation du logement (usage permanent ou temporaire);
@@ -239,6 +239,10 @@ dispositif de cuisine fixe dans le logement.
 
 3 L’office peut en outre enregistrer dans le RegBL les caractères auxiliaires suivants:
 
+4
+5
+6
+
 a.
 
 les numéros de bâtiment ou de logement attribués par des administrations
@@ -253,7 +257,18 @@ c.
 les codes ou les indications supplémentaires nécessaires à la tenue du
 RegBL.
 
+Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3367).
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+
+3
+
+431.841
 Art. 6
+
+Statistique
 
 Sources
 
@@ -262,20 +277,9 @@ Sources
 dans le RegBL:
 a.
 
-3
-4
-
 les dossiers d’autorisation de construire et de réception des travaux des cantons et des communes;
-Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3367).
-RS 431.012.1
 
-3
-
-431.841
 b.
-
-Statistique
 
 les registres administratifs de la Confédération, des cantons et des communes;
 
@@ -334,6 +338,9 @@ tions sont relevées en coordination avec la statistique de la construction et d
 4 Selon l’état des données dans les cantons et les communes, l’office peut déclarer
 
 facultative la mise à jour des caractères de bâtiment et de logement suivants:
+
+4
+
 a.
 
 numéro de bâtiment du canton ou de la commune;
@@ -350,21 +357,15 @@ d.
 
 numéro de logement du canton ou de la commune;
 
-e.
+Registre fédéral des bâtiments et des logements
 
-localisation du logement (numéro de l’entrée et autres indications).
+431.841
 
+e. 7 localisation du logement (numéro physique du logement et autres indications).
 5 L’office soutient les communes dans leur tâche et définit, de concert avec les can-
 
 tons, sous quelle forme les informations nécessaires doivent être transmises.
-
-4
-
-Registre fédéral des bâtiments et des logements
-
 Art. 8
-
-431.841
 
 Interfaces
 
@@ -388,7 +389,7 @@ Principes
 
 1 L’utilisation et la communication des données du registre s’appuient sur les dispo-
 
-sitions de la LSF ainsi que de la loi du 19 juin 1992 sur la protection des données5.
+sitions de la LSF ainsi que de la loi du 19 juin 1992 sur la protection des données8.
 2 L’utilisation et la communication des données cantonales ou communales enregis-
 
 trées dans le RegBL sont régies par les dispositions des art. 10 à 16, quelle que soit
@@ -416,7 +417,20 @@ procéder à des extrapolations dans le cadre d’enquêtes statistiques partiel
 3 L’office peut par ailleurs compléter des informations statistiques au moyen des
 
 données du RegBL, conformément à l’art. 4 LSF.
+
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+RS 235.1
+
+5
+
+431.841
 Art. 11
+
+Statistique
 
 Communication des données à des fins statistiques, de recherche
 et de planification
@@ -426,26 +440,13 @@ et de planification
 dération ainsi qu’aux offices cantonaux et communaux de statistique de réaliser des
 travaux statistiques, l’office peut communiquer, conformément à l’art. 19 LSF, les
 données enregistrées dans le RegBL, à l’exception des caractères auxiliaires mentionnés à l’art. 5, al. 3, let. a et c, de la présente ordonnance, ou permettre l’accès à
-ces données en ligne.6
-5
-6
-
-RS 235.1
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3367).
-
-5
-
-431.841
-
-Statistique
-
+ces données en ligne.9
 2 L’office peut communiquer les données enregistrées dans le RegBL, à l’exception
 
 des caractères auxiliaires mentionnés à l’art. 5, al. 3, let. a et c, aux autres services
 publics de la Confédération, des cantons et des communes ainsi qu’à des particuliers
 à des fins statistiques, de recherche et de planification, conformément à l’art. 19
-LSF.7
+LSF.10
 3 Au terme de leurs travaux, les utilisateurs sont tenus de restituer les données mises
 à leur disposition conformément à l’al. 2 ou d’en confirmer par écrit la destruction à
 l’office.
@@ -459,10 +460,10 @@ par la loi
 
 tâches que leur assigne la loi en leur communiquant les données du RegBL qui se
 rapportent à leur territoire, à l’exception des caractères auxiliaires mentionnés à
-l’art. 5, al. 3, let. a et c, ou en leur permettant d’avoir accès à ces données en ligne.8
+l’art. 5, al. 3, let. a et c, ou en leur permettant d’avoir accès à ces données en ligne.11
 2 Les caractères de bâtiment et de logement du type E selon l’annexe peuvent être
 
-utilisés pour la tenue des registres des habitants des cantons ou des communes.9
+utilisés pour la tenue des registres des habitants des cantons ou des communes.12
 3 Les services publics habilités à utiliser les données du registre prennent les mesu-
 
 res organisationnelles et techniques propres à garantir que:
@@ -483,21 +484,35 @@ les exigences générales en matière de protection des données seront satisfai
 4 L’utilisation des données est régie au demeurant par les dispositions déterminantes
 
 des cantons et des communes.
-Art. 13
-
-Communication des données à d’autres fins
-
-1 L’office peut communiquer les données concernant les caractères de bâtiment sui-
-
-vants aux services publics de la Confédération, des cantons et des communes ainsi
-qu’à des particuliers, en vue d’harmoniser et de coordonner des registres:
-
-7
-8
 9
+10
+11
+12
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3367).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3367).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3367).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3381).
+
+Registre fédéral des bâtiments et des logements
+
+Art. 13
+
+431.841
+
+Communication des données à d’autres fins
+
+1 L’office peut communiquer les données concernant les caractères de bâtiment et de
+
+logement suivants aux services publics de la Confédération, des cantons et des
+communes ainsi qu’à des particuliers, en vue d’harmoniser et de coordonner des
+registres:13
 a.
 
 numéro de bâtiment attribué par l’office (EGID);
@@ -508,19 +523,14 @@ numéro de la commune attribué par l’office et nom de la commune;
 
 c.
 
-adresse du bâtiment, numéro postal d’acheminement et lieu inclus.
+adresse du bâtiment, numéro postal d’acheminement et lieu inclus;
 
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3367).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3367).
-Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3381).
+d.14
 
-Registre fédéral des bâtiments et des logements
+numéro de logement attribué par l’office (EWID);
 
-431.841
-
+e.15 étage;
+f.16 localisation du logement (numéro physique et autres indications).
 2 Avec
 
 l’accord exprès des offices cantonaux ou communaux des mensurations
@@ -534,9 +544,12 @@ b.
 
 point de référence du bâtiment (coordonnées du bâtiment).
 
-3 Les seuls critères de sélection autorisés pour la communication des données con-
+3 Les
 
-cernant les bâtiments au sens de l’art. 13 sont les caractères mentionnés à l’al. 1.
+seuls critères de sélection autorisés pour la communication des données
+concernant les bâtiments au sens des al. 1 et 2 sont les caractères mentionnés à l’al. 1
+et la catégorie de bâtiment (habitation/sans usage d’habitation).17
+
 4 L’utilisation et la communication des autres données du registre à d’autres fins que
 
 celles mentionnées aux art. 11 et 12, notamment le commerce des adresses ou
@@ -548,7 +561,30 @@ Communication des nomenclatures et des répertoires
 L’office peut communiquer, sur papier ou sur support de données, les nomenclatures
 et les répertoires utilisés dans le RegBL à des services publics de la Confédération,
 des cantons et des communes ainsi qu’à des particuliers.
+
+13
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+
+7
+
+431.841
 Art. 15
+
+Statistique
 
 Services publics ayant accès aux données du RegBL
 
@@ -579,29 +615,21 @@ l’Office fédéral de l’énergie: type A;
 
 f.
 
-l’Office fédéral de l’environnement, des forêts et du paysage: type A;
+l’Office fédéral de l’environnement18: type A;
 
-g.10 l’Office fédéral de l’agriculture: type A;
-h.11 l’Office vétérinaire fédéral: type A.12
+g.19 l’Office fédéral de l’agriculture: type A;
+h.20 l’Office vétérinaire fédéral: type A.21
 2 Conformément à l’art. 12, al. 1, les services publics suivants peuvent, pour exécu-
 
 ter des tâches que leur assigne la loi, être raccordés au RegBL et accéder aux données de ce dernier aux conditions définies dans l’annexe:
-10
-11
-12
 
-Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3381).
-Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3381).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3367).
+18
+19
+20
+21
+22
 
-7
-
-431.841
-
-Statistique
+8
 
 a.
 
@@ -616,9 +644,11 @@ c.
 
 les offices cantonaux et communaux du contrôle des habitants: type E;
 
-d.
+d.22
 
-les offices cantonaux de la mensuration cadastrale: type C;
+les offices cantonaux et communaux de la mensuration cadastrale ainsi que
+les services compétents pour la mise à jour mandatés par les communes:
+type C;
 
 e.
 
@@ -633,8 +663,23 @@ g.
 les offices cantonaux et communaux de la protection de l’environnement:
 type D;
 
-h.13 les offices cantonaux et communaux de l’agriculture: type D;
-i.14 les assurances immobilières cantonales: type D.15
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3381).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
+(RO 2005 3381).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3367).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3399).
+
+Registre fédéral des bâtiments et des logements
+
+431.841
+
+h.23 les offices cantonaux et communaux de l’agriculture: type D;
+i.24 les assurances immobilières cantonales: type D.25
 3 L’étendue et les modalités de l’accès aux données sont déterminées en détail dans
 
 l’annexe.
@@ -645,7 +690,7 @@ Emoluments
 1 L’office perçoit un émolument pour les données communiquées, sous réserve de
 
 l’art. 13, al. 2, en se basant sur les dispositions de l’ordonnance du 30 juin 1993 sur
-les émoluments pour les prestations de services statistiques des unités administratives fédérales16.
+les émoluments pour les prestations de services statistiques des unités administratives fédérales26.
 2 La communication des données et l’accès en ligne au système du RegBL sont gra-
 
 tuits pour:
@@ -674,16 +719,26 @@ l’exécution de tâches assignées par la loi conformément à l’art. 12.
 gratuitement pour autant qu’elles servent à l’harmonisation et à la coordination des
 registres administratifs.
 
-13
-14
-15
-16
+Section 4
 
-8
+Sécurité des données
 
-Nouvelle teneur selon le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+Art. 17
+La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
+1993 relative à la loi fédérale sur la protection des données27 et par l’ordonnance du
+10 juin 1991 concernant la protection des applications et des systèmes informatiques
+dans l’administration fédérale28.
+23
+24
+25
+26
+
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 3381).
-Introduite par le ch. I de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+Introduite par le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 3381).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
 (RO 2004 3367).
@@ -691,20 +746,16 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour
 les prestations de services statistiques des unités administratives de la Confédération
 (RS 431.09).
+RS 235.11
+[RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1, 2000 1227 annexe ch. I 2].
+Voir actuellement l’O du 26 sept. 2003 sur l’informatique dans l’administration fédérale
+(RS 172.010.58).
 
-Registre fédéral des bâtiments et des logements
-
-Section 4
+9
 
 431.841
 
-Sécurité des données
-
-Art. 17
-La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données17 et par l’ordonnance du
-10 juin 1991 concernant la protection des applications et des systèmes informatiques
-dans l’administration fédérale18.
+Statistique
 
 Section 5
 
@@ -715,7 +766,7 @@ Art. 18
 Modification du droit en vigueur
 
 L’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services
-statistiques des unités administratives fédérales19 est modifiée comme suit:
+statistiques des unités administratives fédérales29 est modifiée comme suit:
 Art. 1, al. 2
 ...
 Art. 19
@@ -724,24 +775,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2000.
 
-17
-18
+29
 
-19
+10
 
-RS 235.11
-[RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1, 2000 1227 annexe ch. I 2].
-Voir actuellement l’O du 26 sept. 2003 sur l’informatique dans l’administration fédérale
-(RS 172.010.58 ).
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667, 2003 2197 art. 23].
-
-9
 
 431.841
 
-Statistique
+Registre fédéral des bâtiments et des logements
 
-Annexe20
+Annexe30
 (art. 12 et 15)
 
 Accès en ligne aux données du Registre fédéral des bâtiments
@@ -774,13 +818,6 @@ Caractères des logements
 Numéro fédéral du bâtiment (EGID)
 Numéro fédéral du logement (EWID)
 Numéro officiel du logement
-Etage
-Localisation
-Type d’utilisation
-
-20
-
-10
 
 Statistique, recherche
 et planification
@@ -936,13 +973,7 @@ X
 X
 X
 X
-X
-X
-X
 
-–
-–
-–
 –
 –
 –
@@ -950,13 +981,7 @@ X
 –
 –
 –
-–
-–
-–
 
-X
-X
-X
 X
 X
 X
@@ -964,86 +989,100 @@ X
 X
 X
 X
-X
-X
-X
 
 X
 X
 X
-X
-X
-X
 
-Nouvelle teneur selon le ch. II de l'O du 22 juin 2005, en vigueur depuis le 1er août 2005
+– = pas d’accès en ligne
+X = accès en ligne
+L’accès en ligne pour l’exécution de tâches assignées par la loi est limité au territoire du canton
+concerné.
+
+30
+
+Nouvelle teneur selon le ch. II de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005
 (RO 2005 3381).
-
-431.841
-
-Registre fédéral des bâtiments et des logements
-
-But de l’accès
-
-Statistique, recherche
-et planification
-(art. 11)
-
-Exécution de tâches assignées par la loi
-(art. 12)
-
-Type A
-
-Type C
-
-Type B
-
-Type D
-
-Type E
-
-Type F
-
-– = pas d’accès en ligne
-X = accès en ligne
-L’accès en ligne pour l’exécution de tâches assignées par la loi est limité au territoire du canton
-concerné.
-Nombre de pièces
-Surface du logement
-Dispositif de cuisine fixe
-
-X
-X
-X
-
-–
-–
-–
-
-–
-–
-–
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-– = pas d’accès en ligne
-X = accès en ligne
-L’accès en ligne pour l’exécution de tâches assignées par la loi est limité au territoire du canton
-concerné.
 
 11
 
 431.841
 
-12
+But de l’accès
+
+Localisation
+Etage
+Type d’utilisation
+Nombre de pièces
+Surface du logement
+Dispositif de cuisine fixe
 
 Statistique
+
+Statistique, recherche
+et planification
+(art. 11)
+
+Exécution de tâches assignées par la loi
+(art. 12)
+
+Type A
+
+Type B
+
+Type C
+
+Type D
+
+Type E
+
+Type F
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+
+– = pas d’accès en ligne
+X = accès en ligne
+L’accès en ligne pour l’exécution de tâches assignées par la loi est limité au territoire du canton
+concerné.
+
+12
