@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/126740/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/126747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -614,12 +614,8 @@ du canton
 2.7 Commission de formation des conseillers/conseillères en éducation et psychologues scolaires
 2.8 Commission d'orientation professionnelle
 2.9 Conférence des inspecteurs et des inspectrices scolaires - CI
-2.10 Commission d’examen des congés de formation pour la partie germanophone du canton
-[Introduit le 12. 4. 2006]
-
-2.11 Commission d’examen des congés de formation pour la partie francophone du canton [Introduit
-le 12. 4. 2006]
-
+2.10 ... [Abrogé le 28. 3. 2007]
+2.11 ... [Abrogé le 28. 3. 2007]
 3.
 
 Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
@@ -629,8 +625,8 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 3.3 Commission du gymnase français de Bienne
 3.4 Commission cantonale de maturité - CCM
 3.5 Commission cantonale de maturité spécialisée – CCMS [Teneur du 5. 4. 2005]
-
 3.6 Kommission für das deutsprachige Gymnasium in Biel [Teneur du 9. 11. 2005]
+
 3.7 Commission du Gymnase de la Rue des Alpes de Bienne
 3.8 ... [Abrogé le 9. 11. 2005]
 3.9 Kommission für das Gymnasium Burgdorf
@@ -681,32 +677,27 @@ Office de l'enseignement secondaire du 2e degré et de la formation professionne
 4.1 Conférence de coordination Haute école spécialisée bernoise - Direction de l'instruction
 publique - HES-BE/INS
 4.2 Conférence de coordination Université - Direction de l'instruction publique - BEDUNI
-4.3 Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für die
-Sekundarstufe I
-4.4 Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für den
-Kindergarten und die Primarstufe Bern-Marzili
-4.5 Aufsichtskommission des Institutes für Schulische Heilpädagogik
-4.6 Aufsichtskommission des Institutes für Allgemeinbildende Studien
-4.7 Conférence cantonale des institutions de formation du personnel enseignant (CIPE)
-4.8 Kantonale Diplomprüfungs- und Diplomanerkennungskommission
-4.9 Kommission für das Höhere Lehramt - KHL
-4.10 Äquivalenzkommission
-4.11 Commission de la formation et des examens des maîtres et maîtresses des branches
-économiques
+4.3 ... [Abrogés le 28. 3. 2007]
+à
+4.11
 4.12 ... [Abrogé le 30. 6. 2004]
 4.13 ... [Abrogé le 30. 6. 2004]
-4.14 Prüfungskommission (für die Patentprüfungen der Sekundarlehrerinnen und Sekundarlehrer)
-4.15 Commission des examens du brevet d'enseignement secondaire pour la partie francophone du
-canton
+4.14 ... [Abrogés le 28. 3. 2007]
+et
+4.15
 4.16 ... [Abrogé le 30. 6. 2004]
 4.17 ... [Abrogé le 30. 6. 2004]
 4.18 ... [Abrogé le 30. 6. 2004]
-4.19 Prüfungskommission für das Sonderpädagogische Seminar
+4.19 ... [Abrogé le 28. 3. 2007]
 4.20 ... [Abrogé le 30. 6. 2004]
 4.21 ... [Abrogé le 30. 6. 2004]
-4.22 Prüfungskommission für Zeichnungslehrkräfte
-4.23 ... [Abrogé le 12. 4. 2006]
-4.24 ... [Abrogé le 12. 4. 2006]
+4.22 ... [Abrogé le 28. 3. 2007]
+4.23 Commission des congés de formation pour la partie germanophone du canton [Teneur du 28. 3.
+2007]
+
+4.24 Commission des congés de formation pour la partie francophone du canton [Teneur du 28. 3.
+2007]
+
 4.25 ... [Abrogé le 30. 6. 2004]
 4.26 ... [Abrogé le 30. 6. 2004]
 4.27 Koordinationskonferenz Pädagogische Hochschule — Erziehungsdirektion — PÄDHERZ
@@ -723,7 +714,6 @@ Office de la culture
 5.5 Commission du théâtre et de la danse
 5.6 Commission des beaux-arts et de l'architecture
 5.7 Commission de musique
-
 5.8 Commission de photographie et de cinéma
 5.9 Commission des arts appliqués
 5.10 Commission d'experts pour l'archéologie
@@ -774,3 +764,5 @@ ROB 05–136 (art. 151); O sur la formation professionnelle, la formation contin
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 12.4.2006 O
 ROB 06–47 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2006
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
