@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.12"
 title: "Dienstordnung des Generalsekretariats der Justiz-, Polizei- und Militärdirektion"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/12496/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/12497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3113"
 format: "pdf"
 ---
@@ -35,10 +35,12 @@ Zivilrechtsabteilung 1, bestehend aus den Ressorts
 2. Bürgerrechtswesen
 3. Kantonales Vormundschaftsamt und Amtsvormundschaften
 4. Zivilstandswesen, einschliesslich Zivilstandsämter
+5.1 Integrationsfragen
 Zivilrechtsabteilung 2, bestehend aus den Ressorts
 1. Inspektorat der Bezirksschreibereien
 2. Handelsregisteramt
 3. Amt für Stiftungen und berufliche Vorsorge, einschliesslich Konsumkreditbewilligungen
+4.2 Fundbüro und Verwertungsdienst
 Bewilligungen, Freiheitsentzug und Soziales, bestehend aus den Ressorts
 1. Ausweisschriften für Schweizerbürgerinnen und -bürger
 2. Gastgewerbe und Alkoholverkauf, Lotteriewesen sowie Spielautomaten
@@ -65,6 +67,9 @@ GS 33.1454
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 2 und § 6 des Dekrets vom 6.
 Juni 1983 3 zum Verwaltungsorganisationsgesetz, beschliesst:
+
+e.
+
 §1
 Unterstellung, Leitung
 1
@@ -72,26 +77,18 @@ Das Generalsekretariat untersteht der Vorsteherin oder dem Vorsteher der
 Justiz-, Polizei- und Militärdirektion (kurz: Direktion).4
 2
 Es wird von der Generalsekretärin oder dem Generalsekretär5 geleitet.
-
-e.
-
 f.
-
 §2
 Aufgaben
+1
 Das Generalsekretariat ist6
 a. Stabsstelle der Direktionsvorsteherin oder des Direktionsvorstehers;
 b. Koordinations- und Kontrollstelle der Direktion;
 c. federführende Instanz bei allen der Direktion zugewiesenen oder in deren
 Vollzugsbereich fallenden Geschäften, soweit die Federführung nicht einer
 anderen Dienststelle der Direktion übertragen ist.
-
-1
-
 2
 Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen der Bereichsleiterinnen und Bereichsleiter statt.7
-
-g.
 
 § 38
 Organisation
@@ -115,20 +112,51 @@ Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 Ergänzung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
+g.
+
+1
 2
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Ressorts
-anders ordnen und zuweisen.
 
-§4
-
-Selbständige Aufgabenerledigung
+Ergänzung vom 29. Mai 2007 (GS 36.124), in Kraft seit 1. August 2007.
+Ergänzung vom 17. Juli 2007 (GS 36.242), in Kraft seit 1. August 2007.
 
 145.12
 
 3
 
+4
+
+145.12
+
+c.
+
+4. Weisungen über die Amtsführung der Bezirksschreibereien (Notariate,
+Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter)
+sowie der privaten Notariate
+5. Verfügungen betreffend die Aufsicht über Stiftungen und Einrichtungen
+der beruflichen Vorsorge
+6. Verfügungen betreffend Erteilung und Entzug von Bewilligungen zur
+gewerbsmässigen Kreditvergabe oder Kreditvermittlung
+7. Verfügungen betreffend die Führung des Handelsregisters
+8.1 Verfügungen des Fundbüros und des Verwertungsdienstes
+Im Bereich Bewilligungen, Freiheitsentzug und Soziales 2
+1.3 Verfügungen betreffend die Ausweisschriften für Schweizerbürgerinnen
+und -bürger
+2.4 Verfügungen gemäss § 3 Absatz 1 Buchstabe f Ziffern 2- 4
+3. Verfügungen betreffend den Straf- und Massnahmenvollzug
+4. Verfügungen betreffend das Gefängniswesen
+5. Verfügungen betreffend die Bewährungshilfe
+6. Verfügungen betreffend den Vollzug zivil- und verwaltungsrechtlicher
+Entscheide5
+
+2
+
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Ressorts
+anders ordnen und zuweisen.
+§4
+Selbständige Aufgabenerledigung
 Dem Generalsekretariat werden die folgenden Aufgaben der Justiz-, Polizei- und
 Militärdirektion zur selbständigen Erledigung übertragen:1
 a.2 Im Bereich Zivilrechtsabteilung 1
@@ -157,10 +185,6 @@ b. Im Bereich Zivilrechtsabteilung 2 9
 bäuerliche Bodenrecht
 3. Verfügung über den Beschwerdeverzicht bei Bewilligungen betreffend
 Grundstückserwerb durch Personen im Ausland
-4. Weisungen über die Amtsführung der Bezirksschreibereien (Notariate,
-Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter)
-sowie der privaten Notariate
-
 1
 2
 3
@@ -181,38 +205,17 @@ GS 33.140, SGS 211.1A
 GS 31.262, SGS 110
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
-145.12
-
-4
-
-5. Verfügungen betreffend die Aufsicht über Stiftungen und Einrichtungen
-der beruflichen Vorsorge
-6. Verfügungen betreffend Erteilung und Entzug von Bewilligungen zur
-gewerbsmässigen Kreditvergabe oder Kreditvermittlung
-7. Verfügungen betreffend die Führung des Handelsregisters
-Im Bereich Bewilligungen, Freiheitsentzug und Soziales 1
-1.2 Verfügungen betreffend die Ausweisschriften für Schweizerbürgerinnen
-und -bürger
-2.3 Verfügungen gemäss § 3 Absatz 1 Buchstabe f Ziffern 2- 4
-3. Verfügungen betreffend den Straf- und Massnahmenvollzug
-4. Verfügungen betreffend das Gefängniswesen
-5. Verfügungen betreffend die Bewährungshilfe
-6. Verfügungen betreffend den Vollzug zivil- und verwaltungsrechtlicher
-Entscheide4
-
-c.
-
-§ 55
+§ 56
 §6
 Schlussbestimmungen
 1
-Die Dienstordnung des Direktionssekretariates der Justiz-, Polizei- und Militärdirektion und des Rechtsdienstes des Regierungsrates vom 7. Januar 1986 6
+Die Dienstordnung des Direktionssekretariates der Justiz-, Polizei- und Militärdirektion und des Rechtsdienstes des Regierungsrates vom 7. Januar 1986 7
 wird aufgehoben.
 2
 Die Dienstordnung der Justiz-, Polizei- und Militärdirektion vom 23. Oktober
-1984 7 wird wie folgt geändert: ...8
+1984 8 wird wie folgt geändert: ...9
 3
 Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
 
@@ -224,7 +227,9 @@ Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
 6
 7
 8
+9
 
+Ergänzung vom 17. Juli 2007 (GS 36.242), in Kraft seit 1. August 2007.
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 Fassung vom 15. Juli 2003 (GS 34.1116), in Kraft seit 1. September 2003.
 Fassung vom 15. Juli 2003 (GS 34.1116), in Kraft seit 1. September 2003.
