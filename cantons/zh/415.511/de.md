@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.511"
-title: "Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern"
+title: "Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern der Theologischen und der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-11-01"
-source: "https://zh.odat.ch/cc/415.511-055.html"
+version: "2007-08-01"
+source: "https://zh.odat.ch/cc/415.511-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23358"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern
+Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern der Theologischen und der Philosophischen Fakultät der Universität Zürich[^1]
 
-(vom 23. Oktober 2006)[^1]
+(vom 23. Oktober 2006)[^2]
 
 Der Universitätsrat beschliesst:
 
@@ -44,7 +44,7 @@ Der Universitätsrat beschliesst:
 
 ###### § 4 Zulassung zum Bachelor-Studium
 
-<sup>1</sup> Für die Zulassung zum Bachelor-Studium unter den Bedingungen der vorliegenden Rahmenordnung ist grundsätzlich das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^2] massgebend.
+<sup>1</sup> Für die Zulassung zum Bachelor-Studium unter den Bedingungen der vorliegenden Rahmenordnung ist grundsätzlich das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^3] massgebend.
 
 <sup>2</sup> Ein Übertritt von einem bestehenden Lizenziatsstudiengang zu einem Bachelor-Studium unter den Bedingungen der vorliegenden Rahmenordnung ist möglich, sofern die durch die Rahmenordnungen und Ausführungsbestimmungen beider Fakultäten für die jeweiligen Hauptfächer bestimmten Voraussetzungen erfüllt sind.
 
@@ -130,5 +130,6 @@ Als Abschlussnote für das Bachelor- und das Master-Diplom gilt jeweils die gewi
 
 Die vorliegende Rahmenordnung tritt am 1. November 2006 in Kraft.
 
-[^1]: OS 61, 384.
-[^2]: LS 415.31.
+[^1]: Fassung gemäss URB vom 5. März 2007 (OS 62, 242). In Kraft seit 1. August 2007.
+[^2]: OS 61, 384.
+[^3]: LS 415.31.
