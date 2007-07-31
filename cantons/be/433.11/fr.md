@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.11"
 title: "Gesetz über die Maturitätsschulen"
 lang: "fr"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/115569/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21162"
 format: "pdf"
 ---
@@ -158,10 +158,10 @@ Service de conseil sur les études et les carrières universitaires
 
 Art. 17a [Introduit le 21. 1. 1998]
 Exemption de l'obligation d'informer
-Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le personnel
-enseignant et leurs autorités de surveillance ne sont pas tenus d'informer l'autorité d'instruction
-conformément à l'article 201 du Code de procédure pénale du 15 mars 1995 [RSB 321.1], en cas de
-crimes poursuivis d'office.
+Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le corps
+enseignant [Teneur du 25. 9. 2005] et leurs autorités de surveillance ne sont pas tenus d'informer l'autorité
+d'instruction conformément à l'article 201 du Code de procédure pénale du 15 mars 1995 [RSB 321.1], en
+cas de crimes poursuivis d'office.
 Art. 18
 Assurance-accidents, services de santé, services de conseil
 1 Les élèves sont tenus de souscrire une assurance contre les accidents. La direction de l'école les rend
@@ -182,27 +182,18 @@ collaborer.
 
 V. Corps enseignant
 Art. 20
-Mandat
-1 Le corps enseignant instruit les élèves dans le respect des objectifs définis à l'article 2 et les aide à se
-
-former de manière autonome et responsable.
-2 Au surplus, le mandat du corps enseignant est défini dans la législation sur le statut du personnel
-
-enseignant.
-3 Les enseignants et enseignantes exercent leurs fonctions en toute indépendance dans les limites fixées
-
-par la loi.
+... [Abrogé le 25. 9. 2005]
 Art. 21
 Statut
 Les conditions d'emploi des enseignants et des enseignantes sont définies dans la législation sur le statut
-du personnel enseignant.
+du corps enseignant [Teneur du 25. 9. 2005] .
 Art. 22
-Conférence du personnel enseignant
+Conférence du corps enseignant [Teneur du 25. 9. 2005]
 a Dispositions générales
-1 La Conférence du personnel enseignant comprend l'ensemble des enseignants et enseignantes de
+1 La Conférence du corps enseignant [Teneur du 25. 9. 2005] comprend l'ensemble des enseignants et
 
-l'école de maturité ainsi que les représentants et représentantes des élèves.
-2 La Conférence du personnel enseignant examine notamment les questions relatives
+enseignantes de l'école de maturité ainsi que les représentants et représentantes des élèves.
+2 La Conférence du corps enseignant [Teneur du 25. 9. 2005] examine notamment les questions relatives
 
 a
 
@@ -248,7 +239,6 @@ commission.
 VI. Direction et surveillance de l'école
 Art. 25
 Direction de l'école
-
 1 La direction de l'école a les attributions suivantes:
 
 a
@@ -280,9 +270,9 @@ Commission scolaire
 
 maturité et des classes secondaires qui lui sont rattachées sur le plan organisationnel. Une même
 commission peut être en charge de plusieurs écoles de maturité.
-2 La commission scolaire édicte le règlement scolaire, établit le plan d'études, engage le personnel
+2 La commission scolaire édicte le règlement scolaire, établit le plan d'études, engage le corps enseignant
 
-enseignant et désigne le recteur ou la rectrice de l'école.
+[Teneur du 25. 9. 2005] et désigne le recteur ou la rectrice de l'école.
 3 Le Conseil-exécutif définit par voie d'ordonnance le nombre de commissions ainsi que la composition,
 
 les tâches et les attributions de ces commissions.
@@ -317,7 +307,6 @@ formation continue et l'orientation professionnelle (LFOP), RSB 435.11].
 
 subsides de formation est situé dans le canton est de 2000 à 4000 francs par semestre. [Teneur du 29. 11.
 2000]
-
 4 Les taxes de scolarité prélevées auprès des élèves dont le domicile légal en matière de subsides de
 
 formation est situé en dehors du canton sont conformes aux tarifs fixés dans la Convention scolaire
@@ -325,6 +314,7 @@ régionale de la Conférence des Directeurs de l'instruction publique du Nord-Ou
 conventions scolaires intercantonales sont réservées. [Teneur du 29. 11. 2000]
 Art. 30a [Introduit le 29. 11. 2000]
 Dispositions d'application
+
 Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance.
 IX. Ecoles privées
 Art. 31
@@ -415,6 +405,7 @@ n
 les taxes de scolarité et les contributions. [Teneur du 29. 11. 2000]
 
 Art. 35
+
 Attributions de la Direction de l'instruction publique
 1 La Direction de l'instruction publique exerce la surveillance sur les commissions scolaires et la haute
 
@@ -483,7 +474,6 @@ Haute école pédagogique germanophone (LHEP); RSB 436.91] restent applicables j
 de la loi du 9 mai 1995 sur la formation du personnel enseignant [Abrogée par L du 8. 9. 2004 sur la Haute
 école pédagogique germanophone (LHEP); RSB 436.91].
 Art. 38
-
 Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés:
 1. loi du 9 novembre 1981 sur la formation professionnelle: [Abrogée; actuellement L du 14. 6. 2005
@@ -492,6 +482,7 @@ sur la formation professionnelle, la formation continue et l'orientation profess
 
 2. loi du 7 février 1954 sur l'Université: [RSB 436.11]
 3. loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE): [RSB 430.250]
+
 4. loi du 19 mars 1992 sur l'école obligatoire: [RSB 432.210]
 Art. 39
 Abrogation de textes législatifs
@@ -539,7 +530,6 @@ ROB 96–52; en vigueur dès le 1. 7. 1996
 Modifications
 29.10.1997 O
 ROB 97–99; en vigueur dès le 1. 1. 1998
-
 21.1.1998 L
 ROB 00–136 (art. 73); L sur la formation et l'orientation professionnelles; en vigueur dès le 1. 1. 2001
 1.12.1999 L
@@ -548,4 +538,7 @@ ROB 00–131; en vigueur dès le 1. 1. 2001
 ROB 01–43; L sur la modification des dispositions concernant les écolages et les taxes d'études; en
 vigueur dès le 1. 8. 2001
 5.9.2001 L
+
 ROB 02–14; en vigueur dès le 1. 4. 2002
+25.9.2005 L
+ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le 1. 8. 2007
