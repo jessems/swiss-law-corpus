@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/517_517_517"
 title: "Ordinanza del DATEC del 22 dicembre 1997 sulle tasse amministrative nel settore delle telecomunicazioni"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20070401-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle telecomunicazioni
 
 784.106.12
 
-del 22 dicembre 1997 (Stato 1° aprile 2007)
+del 22 dicembre 1997 (Stato 1° agosto 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -29,7 +29,8 @@ Art. 12
 
 oraria indicata comprende la quota dei costi globali imputabile all’oggetto della tassa
 amministrativa; questi ultimi includono, se del caso, le spese della Commissione
-federale delle comunicazioni (ComCom3) e le spese dell’Ufficio federale delle comunicazioni (UFCOM4) legate alla gestione delle frequenze.
+federale delle comunicazioni (ComCom3) e le spese dell’Ufficio federale delle
+comunicazioni (UFCOM4) legate alla gestione delle frequenze.
 2 Per le sue decisioni e prestazioni, l’autorità competente riscuote una tassa ammini-
 
 strativa calcolata in funzione del tempo impiegato in base ad una tariffa oraria di
@@ -45,19 +46,19 @@ RS 784.10
 2
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 3
-Nuova denominazione giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuova denominazione giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 4
-Nuova denominazione giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuova denominazione giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Di detta modifica è stato tenuto conto in tutto il presente testo.
 5
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 6
 RS 172.041.1
 7
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 8
 Introdotto dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Agrogato dal n. I
-dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 1
 
@@ -116,13 +117,13 @@ l’UFCOM riscuote una tassa amministrativa annua di 960 franchi.17
 
 Introdotta dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Agrogato dal n. I
-dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Nuovo testo giusta
 il n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001 (RU 2001 2885).
-Espr. agrogata dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053). Di detta
-modifica è stato tenuto conto in tutto il presente testo fatto salvo l'art. 1 cpv. 2.
+Espr. agrogata dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053). Di detta
+modifica è stato tenuto conto in tutto il presente testo fatto salvo l’art. 1 cpv. 2.
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Abrogato dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
@@ -183,15 +184,15 @@ tassa amministrativa minima di 260 franchi ... .26
 26
 
 Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Nuovo testo giusta
-il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Nuovo testo giusta
-il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Introdotto dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273). Nuovo testo
-giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 RS 784.101.1
 Originario avanti art. 4.
 Introdotta dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Introdotto dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 
@@ -231,18 +232,6 @@ concessionario una tassa amministrativa minima di 260 franchi.
 2 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’UFCOM
 
 riscuote annualmente dal concessionario:
-a.
-
-per una concessione a livello nazionale, una tassa amministrativa di
-100 franchi per canale attribuito con una larghezza di banda ad alta frequenza inferiore o uguale a 25 kHz;
-
-b.
-
-per una concessione regionale, una tassa amministrativa di 20 franchi per
-regione e canale attribuito con una larghezza di banda ad alta frequenza inferiore o uguale a 25 kHz.
-
-3 Nel caso di un canale con una larghezza di banda ad alta frequenza pari a un multiplo di 25 kHz, le tasse amministrative secondo il capoverso 2 sono moltiplicate per
-lo stesso coefficiente.
 
 27
 28
@@ -255,8 +244,18 @@ lo stesso coefficiente.
 
 4
 
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007, in vigore dal 1° gen. 2007
+a.
+
+per una concessione a livello nazionale, una tassa amministrativa di
+100 franchi per canale attribuito con una larghezza di banda ad alta frequenza inferiore o uguale a 25 kHz;
+
+b.
+
+per una concessione regionale, una tassa amministrativa di 20 franchi per
+regione e canale attribuito con una larghezza di banda ad alta frequenza inferiore o uguale a 25 kHz.
+
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007, in vigore dal 1° gen. 2007
 (RU 2007 1053).
 Introdotto dal n. I dell’O del DATEC del 12 mag. 1999 (RU 1999 1844). Nuovo testo
 giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
@@ -264,13 +263,16 @@ Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 2005 (RU 2005 5037)
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 2005 (RU 2005 5037).
 Abrogato dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 2005 (RU 2005 5037).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 Tasse amministrative
 
-Art. 635
-
 784.106.12
+
+3 Nel caso di un canale con una larghezza di banda ad alta frequenza pari a un multiplo di 25 kHz, le tasse amministrative secondo il capoverso 2 sono moltiplicate per
+lo stesso coefficiente.
+
+Art. 635
 
 Concessioni per le radiocomunicazioni via satellite36
 
@@ -306,9 +308,6 @@ Concessioni attribuite mediante una vendita all’asta
 In aggiunta alle tasse amministrative riscosse nell’ambito di una vendita all’asta in
 virtù l’articolo 39 capoverso 4 LTC, l’autorità competente riscuote tasse per la
 sorveglianza, la modifica e l’annullamento della concessione, per la gestione e il
-controllo tecnico dello spettro delle frequenze, nonché delle posizioni orbitali dei
-satelliti.
-
 35
 36
 37
@@ -322,18 +321,18 @@ satelliti.
 44
 
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 Introdotto dal n. I dell’O del DATEC del 18 dic. 1998 (RU 1999 386). Abrogato dal n. I
 dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° gen. 1998
 (RU 1999 386). Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000
 (RU 2000 3036).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Abrogato dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 5
 
@@ -341,6 +340,8 @@ Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 Telecomunicazioni
 
+controllo tecnico dello spettro delle frequenze, nonché delle posizioni orbitali dei
+satelliti.
 Art. 8 e 945
 Art. 9a46
 
@@ -350,37 +351,33 @@ Per le sue decisioni in materia di rifiuto d’attribuire o di modificare le con
 l’autorità concedente riscuote dal richiedente una tassa amministrativa ... .
 
 Capitolo 2a:48
-Concessioni di radiocomunicazione per la diffusione digitale
-di programmi radiofonici e televisivi
+Concessioni di radiocomunicazione per la diffusione di programmi
+radiofonici e televisivi49
 Art. 9c
 1 Per il rilascio, la modifica o l’annullamento di una concessione di radiocomunica-
 
-zione per la diffusione digitale di programmi radiofonici e televisivi, l’autorità
-concedente riscuote una tassa amministrativa minima di 260 franchi. Se la tassa
-riguarda le emittenti radiofoniche e televisive con diritto di accesso, l’autorità riduce
-del 60 percento la tassa per la parte della capacità trasmissiva che, secondo la concessione di radiocomunicazione, è utilizzata per la diffusione di programmi con
-diritto di accesso.
+zione per la diffusione di programmi radiofonici e televisivi, l’autorità concedente
+riscuote una tassa amministrativa minima di 260 franchi. Se la tassa riguarda le
+emittenti radiofoniche e televisive con diritto di accesso, l’autorità riduce del 60 per
+cento la tassa per la parte della capacità trasmissiva che, secondo la concessione di
+radiocomunicazione, è utilizzata per la diffusione di programmi con diritto di accesso.50
 2 Quando una concessione di radiocomunicazione per la diffusione digitale di pro-
 
 grammi radiofonici e televisivi con diritto d’accesso ai sensi dell’art. 53 della legge
-federale del 24 marzo 200649 sulla radiotelevisione è messa a concorso, l'autorità
-riduce del 60 per cento l'emolumento di cui all’articolo 3e per la parte della capacità
+federale del 24 marzo 200651 sulla radiotelevisione è messa a concorso, l’autorità
+riduce del 60 per cento l’emolumento di cui all’articolo 3e per la parte della capacità
 trasmissiva utilizzata per la diffusione di programmi con diritto d’accesso.
 3 Per la gestione e il controllo tecnico dello spettro delle frequenze, l’UFCOM
 
-riscuote, per ogni singola zona prevista per la diffusione con un blocco di frequenze
-(allotment), una tassa amministrativa annua pari a 4560 franchi per ogni larghezza di
-banda ad alta frequenza di 1 Mhz richiesta. Se la tassa riguarda le emittenti radiofoniche e televisive con diritto di accesso, l’UFCOM riduce del 60 percento la tassa
-per la parte della capacità trasmissiva utilizzata per la diffusione di programmi con
-diritto di accesso.
-4 L’autorità competente può ridurre ulteriormente la tassa amministrativa se si tratta
-
-di un’emittente con diritto di accesso:
+riscuote, per ogni singola zona prevista per la diffusione digitale con un blocco di
+frequenze (allotment), una tassa amministrativa annua pari a 4560 franchi per ogni
 45
 46
 47
 48
 49
+50
+51
 
 6
 
@@ -388,13 +385,24 @@ Abrogati dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 18 dic. 1999, in vigore dal 1° feb. 1999
 (RU 1999 386). Abrogato dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotta dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Introdotto dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Introdotto dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 29 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3459).
+Nuovo testo giusta il n. I dell’O del DATEC del 29 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3459).
 RS 784.40
 
 Tasse amministrative
 
 784.106.12
 
+larghezza di banda ad alta frequenza di 1 Mhz richiesta. Se la tassa riguarda le
+emittenti radiofoniche e televisive con diritto di accesso, l’UFCOM riduce del 60 per
+cento la tassa per la parte della capacità trasmissiva utilizzata per la diffusione di
+programmi con diritto di accesso.52
+4 L’autorità competente può ridurre ulteriormente la tassa amministrativa se si tratta
+
+di un’emittente con diritto di accesso:
 a.
 
 cui è stata rilasciata una concessione per la diffusione di un programma senza pubblicità; oppure
@@ -417,9 +425,9 @@ della navigazione interna
 
 1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
 
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.50
+chi. La tassa per la modifica della concessione ammonta a 25 franchi.53
 2 La tassa amministrativa mensile ammonta a 6 franchi.
-3 ...51
+3 ...54
 
 Art. 11
 
@@ -427,24 +435,37 @@ Impianti di ricerca persone
 
 1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
 
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.52
-2 La tassa amministrativa mensile ammonta a 3 franchi.53
+chi. La tassa per la modifica della concessione ammonta a 25 franchi.55
+2 La tassa amministrativa mensile ammonta a 3 franchi.56
 
+52
+53
+54
+55
+56
+
+Nuovo testo giusta il n. I dell’O del DATEC del 29 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3459).
+Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+7
+
+784.106.12
 Art. 12
+
+Telecomunicazioni
 
 Altre concessioni per radiocomunicazioni a scopo professionale
 
 1 La tassa amministrativa unica per il rilascio della concessione ammonta a:
 
-a.54 200 franchi per impianti di radiocomunicazione che devono essere utilizzati
+a.57 200 franchi per impianti di radiocomunicazione che devono essere utilizzati
 su frequenze esclusive;
-
-50
-51
-52
-53
-54
-
 b.
 
 150 franchi per impianti di radiocomunicazione che devono essere utilizzati
@@ -455,22 +476,8 @@ c.
 50 franchi per impianti di radiocomunicazione che devono essere utilizzati
 su frequenze collettive.
 
-Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-
-7
-
-784.106.12
-
-Telecomunicazioni
-
 1bis La tassa amministrativa dovuta per la modifica della concessione ammonta alla
-metà della tassa amministrativa unica di cui al capoverso 1.55
+metà della tassa amministrativa unica di cui al capoverso 1.58
 2 Se un impianto di radiocomunicazione secondo il capoverso 1 è utilizzato su fre-
 
 quenze di diverse classi, deve essere pagata la tassa più alta.
@@ -488,11 +495,11 @@ b.
 
 c.
 
-1,80 franchi (area limitrofa) e a 2,60 franchi (area discosta) per ogni impianto esercitato nella classe di frequenze 3.56
+1,80 franchi (area limitrofa) e a 2,60 franchi (area discosta) per ogni impianto esercitato nella classe di frequenze 3.59
 
 4 Per un trasmettitore o un ricevitore gli importi riscossi sono pari alla metà delle
 
-tasse amministrative di cui al capoverso 3.57
+tasse amministrative di cui al capoverso 3.60
 5 Le tasse amministrative di cui al capoverso 3 per il traffico limitrofo e il traffico
 
 discosto si distinguono nel modo seguente in funzione della potenza irradiata equivalente (ERP) del trasmettitore:
@@ -507,50 +514,44 @@ b.
 
 area discosta: le frequenze fino a 400 MHz con una ERP superiore a
 2,5 Watt e le frequenze superiori a 400 MHz con una ERP superiore a
-25 Watt.58
+25 Watt.61
 
 6 Per
 
 un impianto di radiocomunicazione con una ERP inferiore o uguale a
 0,25 Watt, il concessionario paga la metà delle tasse amministrative dovute per il
-traffico limitrofo.59
+traffico limitrofo.62
 
-7 Per collegamenti in ponte radio le tasse amministrative sono calcolate in base
-
-all’articolo 4.60
-8 Per
-
-i collegamenti via satellite le tasse amministrative sono calcolate in base
-all’articolo 6.61
-
-55
-
-56
 57
 58
+
 59
 60
 61
 
 8
 
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386). Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007
+(RU 1999 386). Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007
 (RU 2007 1053).
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Nuovo testo giusta
-il n. I dell'O del DATEC del 9 mar. 2007, in vigore dal 1° gen. 2007 (RU 2007 1053).
-Introdotto dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Nuovo testo giusta
-il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 Tasse amministrative
 
 784.106.12
 
-Art. 13 e 1462
+7 Per collegamenti in ponte radio le tasse amministrative sono calcolate in base
+
+all’articolo 4.63
+8 Per
+
+i collegamenti via satellite le tasse amministrative sono calcolate in base
+all’articolo 6.64
+Art. 13 e 1465
+
 Art. 15
 
 Concessioni per radiocomunicazioni a scopo professionale
@@ -573,7 +574,7 @@ Concessione per radioamatori
 
 1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
 
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.63
+chi. La tassa per la modifica della concessione ammonta a 25 franchi.66
 2 La tassa amministrativa mensile ammonta a 8 franchi.
 3 Per una concessione per radioamatori limitata a tre mesi, l’UFCOM riscuote una
 
@@ -584,19 +585,9 @@ Concessione per prove di impianti di radiocomunicazione
 
 1 La tassa amministrativa per il rilascio o la modifica della concessione ammonta ad
 
-almeno 260 franchi .64
-2 La tassa amministrativa mensile ammonta a 16 franchi.65
-3 ...66
-
-Art. 18
-
-Concessioni di radiocomunicazione per dimostrazioni e controlli
-delle funzioni67
-
-1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
-
-chi. La tassa per la modifica della concessione ammonta a 25 franchi.68
-2 La tassa amministrativa mensile ammonta a 6 franchi.
+almeno 260 franchi .67
+2 La tassa amministrativa mensile ammonta a 16 franchi.68
+3 ...69
 
 62
 63
@@ -605,32 +596,45 @@ chi. La tassa per la modifica della concessione ammonta a 25 franchi.68
 66
 67
 68
+69
 
+Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036). Nuovo testo giusta
+il n. I dell’O del DATEC del 9 mar. 2007, in vigore dal 1° gen. 2007 (RU 2007 1053).
+Introdotto dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Nuovo testo giusta
+il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Abrogati dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 386).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 9
 
 784.106.12
-Art. 19
+Art. 18
 
 Telecomunicazioni
 
-Concessioni per le radiocomunicazioni ad uso generale69
+Concessioni di radiocomunicazione per dimostrazioni e controlli
+delle funzioni70
+
+1 La tassa amministrativa unica per il rilascio della concessione ammonta a 50 fran-
+
+chi. La tassa per la modifica della concessione ammonta a 25 franchi.71
+2 La tassa amministrativa mensile ammonta a 6 franchi.
+
+Art. 19
+
+Concessioni per le radiocomunicazioni ad uso generale72
 
 1 La tassa amministrativa unica per il rilascio della concessione ammonta a 30 fran-
 
-chi. La tassa per la modifica della concessione ammonta a 20 franchi.70
+chi. La tassa per la modifica della concessione ammonta a 20 franchi.73
 2 La tassa amministrativa mensile ammonta a 5 franchi.
 
-Art. 19a71
+Art. 19a74
 
 Registrazione di radiofari d’emergenza
 
@@ -640,24 +644,14 @@ va unica di 50 franchi.
 2 Non è riscossa alcuna tassa amministrativa per la registrazione di un radiofaro
 
 d’emergenza utilizzato in mare, se quest’ultimo è parte integrante di una concessione
-per radiocomunicazioni a scopo professionale per un impianto di radiocomunicazione marittima.72
+per radiocomunicazioni a scopo professionale per un impianto di radiocomunicazione marittima.75
 
-Sezione 3: Altre decisioni73
-Art. 19b74
+Sezione 3: Altre decisioni76
+Art. 19b77
 Per le sue decisioni in materia di tasse eluse, di rifiuto d’attribuire o modificare la
 concessione e di annullamento della concessione, l’UFCOM riscuote una tassa
 amministrativa ... .
 
-Capitolo 4: Elementi d’indirizzo75
-Art. 19c76
-
-Assoggettamento
-
-1 L’assoggettamento al pagamento della tassa amministrativa scade l’ultimo giorno
-
-del mese in cui:
-
-69
 70
 71
 72
@@ -665,18 +659,13 @@ del mese in cui:
 74
 75
 76
+77
 
 10
 
-a.
-
-una decisione di revoca di un’attribuzione di elementi d’indirizzo cresce in
-giudicato;
-
-b.
-
-il titolare restituisce volontariamente i suoi elementi d’indirizzo.
-
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 386).
@@ -686,35 +675,49 @@ Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 Introdotta dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 Introdotto dal n. I dell’O del DATEC del 20 ago. 2001 (RU 2001 2885). Nuovo testo
 giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Originario avanti art. 19b.
-Introdotto dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Nuovo testo giusta
-il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 
 Tasse amministrative
 
 784.106.12
 
+Capitolo 4: Elementi d’indirizzo78
+Art. 19c79
+
+Assoggettamento
+
+1 L’assoggettamento al pagamento della tassa amministrativa scade l’ultimo giorno
+
+del mese in cui:
+a.
+
+una decisione di revoca di un’attribuzione di elementi d’indirizzo cresce in
+giudicato;
+
+b.
+
+il titolare restituisce volontariamente i suoi elementi d’indirizzo.
+
 2 Le tasse amministrative annue riscosse anticipatamente non sono rimborsate in
 
 caso di revoca degli elementi d’indirizzo giusta gli articoli 11 capoverso 1 lettere b–
-d e 24 capoversi 8 e 8bis dell’ordinanza del 6 ottobre 199777 concernente gli elementi
+d e 24 capoversi 8 e 8bis dell’ordinanza del 6 ottobre 199780 concernente gli elementi
 d’indirizzo nel settore delle telecomunicazioni.
-Art. 19d78
+Art. 19d81
 
 Riattribuzione immediata di elementi d’indirizzo
 
 Per la riattribuzione immediata di elementi d’indirizzo in casi eccezionali ai sensi
-dell’articolo 7 capoverso 2 dell’ordinanza del 6 ottobre 199779 concernente gli
+dell’articolo 7 capoverso 2 dell’ordinanza del 6 ottobre 199782 concernente gli
 elementi d’indirizzo nel settore delle telecomunicazioni, l’UFCOM riscuote dal
 richiedente una tassa amministrativa ..., se le tasse amministrative minime calcolate
 conformemente alle disposizioni del presente capitolo risultano eccessive.
-Art. 19e80
+Art. 19e83
 
 Rifiuto d’attribuzione
 
 Per le sue decisioni in materia di rifiuto d’attribuzione di elementi d’indirizzo,
 l’UFCOM riscuote dal richiedente una tassa amministrativa ... .
-Art. 2081
+Art. 2084
 
 Indicativi
 
@@ -725,7 +728,29 @@ amministrativa minima di 520 franchi ... .
 annua di 600 franchi.
 3 Per la revoca di un indicativo, esso riscuote dal titolare una tassa amministrativa ...
 
-Art. 2182
+78
+79
+80
+81
+82
+83
+84
+
+Originario avanti art. 19b.
+Introdotto dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Nuovo testo giusta
+il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
+RS 784.104
+Introdotto dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
+RS 784.104
+Introdotto dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+11
+
+784.106.12
+Art. 2185
+
+Telecomunicazioni
 
 Serie di numeri
 
@@ -734,33 +759,11 @@ Serie di numeri
 tassa amministrativa minima di 520 franchi ... .
 2 Per la gestione delle serie di numeri, esso riscuote dal titolare una tassa ammini-
 
-strativa annua pari a 200 franchi per ogni serie.83
+strativa annua pari a 200 franchi per ogni serie.86
 3 Per la revoca di una serie di numeri, esso riscuote dal titolare una tassa ammini-
 
 strativa ... .
-
-77
-78
-79
-80
-81
-82
-83
-
-RS 784.104
-Introdotto dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-RS 784.104
-Introdotto dal n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 2005 (RU 2005 5037).
-
-11
-
-784.106.12
-Art. 21a84
-
-Telecomunicazioni
+Art. 21a87
 
 Numeri individuali
 
@@ -778,7 +781,7 @@ dell’anno civile.
 3 Per la revoca di un numero individuale, l’UFCOM riscuote dal titolare una tassa
 
 amministrativa ... .
-Art. 2285
+Art. 2288
 
 Numeri brevi
 
@@ -791,27 +794,14 @@ tiva annua pari a 1500 franchi.
 3 Per la revoca di un numero breve, esso riscuote dal titolare una tassa amministra-
 
 tiva ... .
-Art. 22a86
+Art. 22a89
 
 Codice CS
 
 1 Per l’attribuzione di un codice CS, l’UFCOM riscuote dal richiedente una tassa
 
 amministrativa minima di 520 franchi ... .
-2 Per la gestione di un codice CS, esso riscuote dal titolare una tassa amministrativa
 
-annua pari a 750 franchi.
-3 Per la revoca di un codice CS, esso riscuote dal titolare una tassa amministrativa
-
-...87
-Art. 2388
-
-DNIC89
-
-1 Per l’attribuzione di un decimo di un DNIC, l’UFCOM riscuote dal richiedente una
-
-tassa amministrativa ... .90
-84
 85
 86
 87
@@ -820,78 +810,67 @@ tassa amministrativa ... .90
 
 12
 
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC dell’11 nov. 2005 (RU 2005 5037).
 Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Nuovo testo
 giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Introdotto dal n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
-(RU 2001 2885).
-Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-I termini e le abbreviazioni utilizzati in questo cap. sono spiegati nell’all. all’O del
-6 ott. 1997 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni
-(RS 784.104).
 
 Tasse amministrative
 
 784.106.12
 
+2 Per la gestione di un codice CS, esso riscuote dal titolare una tassa amministrativa
+
+annua pari a 750 franchi.
+3 Per la revoca di un codice CS, esso riscuote dal titolare una tassa amministrativa
+
+...90
+Art. 2391
+
+DNIC92
+
+1 Per l’attribuzione di un decimo di un DNIC, l’UFCOM riscuote dal richiedente una
+
+tassa amministrativa ... .93
 2 Per la gestione di un decimo di un DNIC, esso riscuote dal titolare una tassa
 
 amministrativa annua di 1000 franchi.
 3 Per la revoca di un decimo di un DNIC, esso riscuote dal titolare una tassa ammi-
 
-nistrativa ... .91
+nistrativa ... .94
 Art. 24
 
 Nomi ADMD
 
 1 Per l’attribuzione di un nome ADMD, l’UFCOM riscuote dal richiedente una tassa
 
-amministrativa minima di 520 franchi ... .92
+amministrativa minima di 520 franchi ... .95
 2 Per la gestione di un nome ADMD, esso riscuote dal titolare una tassa amministra-
 
 tiva annua di 500 franchi.
 3 Per la revoca di un nome ADMD, esso riscuote dal titolare una tassa amministra-
 
-tiva ... .93
+tiva ... .96
 Art. 25
 
 Nomi PRMD
 
 1 Per l’attribuzione di un nome PRMD, l’UFCOM riscuote dal richiedente una tassa
 
-amministrativa minima di 520 franchi ... .94
+amministrativa minima di 520 franchi ... .97
 2 Per la gestione di un nome PRMD, esso riscuote dal titolare una tassa amministra-
 
 tiva annua di 100 franchi.
 3 Per la revoca di un nome PRMD, esso riscuote dal titolare una tassa amministrativa
 
-... .95
-Art. 26
-
-Nomi RDN
-
-1 Per l’attribuzione di un nome RDN, l’UFCOM riscuote dal richiedente una tassa
-
-amministrativa minima di 520 franchi ... .96
-2 Per la gestione di un nome RDN, esso riscuote dal titolare una tassa amministrativa
-
-annua di 100 franchi.
-3 Per la revoca di un nome RDN, esso riscuote dal titolare una tassa amministrativa
-
-... .97
-Art. 27
-
-Indirizzi NSAP
-
-1 Per l’attribuzione di un indirizzo NSAP, l’UFCOM riscuote dal richiedente una
-
-tassa amministrativa minima di 520 franchi ... .98
+... .98
 
 90
 91
 92
+
 93
 94
 95
@@ -899,9 +878,13 @@ tassa amministrativa minima di 520 franchi ... .98
 97
 98
 
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
+(RU 2001 2885).
+Nuovo testo giusta il n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+I termini e le abbreviazioni utilizzati in questo cap. sono spiegati nell’all. all’O del
+6 ott. 1997 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni
+(RS 784.104).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
@@ -912,16 +895,35 @@ Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 13
 
 784.106.12
+Art. 26
 
 Telecomunicazioni
 
+Nomi RDN
+
+1 Per l’attribuzione di un nome RDN, l’UFCOM riscuote dal richiedente una tassa
+
+amministrativa minima di 520 franchi ... .99
+2 Per la gestione di un nome RDN, esso riscuote dal titolare una tassa amministrativa
+
+annua di 100 franchi.
+3 Per la revoca di un nome RDN, esso riscuote dal titolare una tassa amministrativa
+
+... .100
+Art. 27
+
+Indirizzi NSAP
+
+1 Per l’attribuzione di un indirizzo NSAP, l’UFCOM riscuote dal richiedente una
+
+tassa amministrativa minima di 520 franchi ... .101
 2 Per la gestione di un indirizzo NSAP, esso riscuote dal richiedente una tassa
 
 amministrativa annua di 100 franchi.
 3 Per la revoca di un indirizzo NSAP, esso riscuote dal titolare una tassa ammini-
 
-strativa ... .99
-Art. 28100
+strativa ... .102
+Art. 28103
 
 ICD
 
@@ -930,7 +932,7 @@ ICD
 strativa ... .
 2 Per la revoca di un ICD, esso riscuote dal titolare una tassa amministrativa ... .
 
-Art. 29101
+Art. 29104
 
 Identificatore d’oggetto
 
@@ -943,7 +945,7 @@ amministrativa annua di 100 franchi.
 3 Per la revoca di un identificatore d’oggetto, esso riscuote dal titolare una tassa
 
 amministrativa ... .
-Art. 30102
+Art. 30105
 
 IIN
 
@@ -952,7 +954,29 @@ IIN
 strativa minima di 520 franchi ... .
 2 Per la revoca di un IIN, esso riscuote dal titolare una tassa amministrativa ... .
 
-Art. 31103
+99
+100
+101
+102
+103
+104
+105
+
+14
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+Tasse amministrative
+
+Art. 31106
+
+784.106.12
 
 ISPC
 
@@ -970,59 +994,66 @@ NSPC
 
 1 Per l’attribuzione di un NSPC, l’UFCOM riscuote dal richiedente una tassa ammi-
 
-nistrativa minima di 520 franchi ... .104
-
-99
-100
-101
-102
-103
-104
-
-14
-
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-
-Tasse amministrative
-
-784.106.12
-
+nistrativa minima di 520 franchi ... .107
 2 Per la gestione di un NSPC, esso riscuote dal titolare una tassa amministrativa
 
 annua di 100 franchi.
-3 Per la revoca di un NSPC, esso riscuote dal titolare una tassa amministrativa ... .105
+3 Per la revoca di un NSPC, esso riscuote dal titolare una tassa amministrativa ... .108
 
-Art. 32a106
+Art. 32a109
 
 MNC
 
 1 Per l’attribuzione di un MNC, l’UFCOM riscuote dal richiedente una tassa ammi-
 
-nistrativa minima di 520 franchi ... .107
+nistrativa minima di 520 franchi ... .110
 2 Per la gestione di un MNC, esso riscuote dal titolare una tassa amministrativa
 
 annua di 100 franchi.
-3 Per la revoca di un MNC, esso riscuote dal titolare una tassa amministrativa ... .108
+3 Per la revoca di un MNC, esso riscuote dal titolare una tassa amministrativa ... .111
 
-Art. 32b109
+Art. 32b112
 
 Codice Interlock CUG
 
 1 Per l’attribuzione di un sedicesimo del codice Interlock CUG, l’UFCOM riscuote
 
-dal richiedente una tassa amministrativa minima di 520 franchi ... .110
+dal richiedente una tassa amministrativa minima di 520 franchi ... .113
 2 Per la gestione di un sedicesimo del codice Interlock CUG, esso riscuote dal tito-
 
 lare una tassa amministrativa annua di 100 franchi.
 3 Per la revoca di un sedicesimo del codice Interlock CUG, esso riscuote dal titolare
 
-una tassa amministrativa ... .111
-Art. 32c112
+una tassa amministrativa ... .114
+
+106
+107
+108
+109
+110
+111
+112
+113
+114
+
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
+(RU 1999 386).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+
+15
+
+784.106.12
+Art. 32c115
+
+Telecomunicazioni
 
 T-MNC
 
@@ -1036,41 +1067,17 @@ amministrativa minima di 520 franchi ... .
 annua di 100 franchi.
 3 Per la revoca di un T-MNC, esso riscuote dal titolare una tassa amministrativa ... .
 
-105
-106
-107
-108
-109
-110
-111
-112
-
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 18 dic. 1998, in vigore dal 1° feb. 1999
-(RU 1999 386).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Nuovo testo giusta il n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
-(RU 2001 2885).
-
-15
-
-784.106.12
-Art. 32d113
-
-Telecomunicazioni
+Art. 32d116
 
 Atti in relazione alla delega di compiti in materia di gestione
 d’elementi d’indirizzo
 
 1 Per l’ammissione dei richiedenti nell’ambito della messa a concorso di un compito
 
-delegato mediante aggiudicazione al miglior offerente, l’UFCOM riscuote dai richiedenti, in parti uguali, una tassa amministrativa ... . Per la procedura d’aggiudicazione al miglior offerente, l’UFCOM riscuote dai richiedenti ammessi, in parti
-uguali, una tassa amministrativa calcolata secondo le spese effettive e il tempo impiegato.
+delegato mediante aggiudicazione al miglior offerente, l’UFCOM riscuote dai
+richiedenti, in parti uguali, una tassa amministrativa ... . Per la procedura d’aggiudicazione al miglior offerente, l’UFCOM riscuote dai richiedenti ammessi, in parti
+uguali, una tassa amministrativa calcolata secondo le spese effettive e il tempo
+impiegato.
 2 Per il trattamento delle offerte nell’ambito della messa a concorso di un compito
 
 delegato mediante aggiudicazione secondo determinati criteri, l’UFCOM riscuote
@@ -1100,28 +1107,28 @@ Codice del fabbricante
 
 1 Per l’attribuzione di un codice del fabbricante, l’UFCOM riscuote dal richiedente
 
-una tassa amministrativa minima di 520 franchi ... .114
-2 Per la gestione di un codice del fabbricante, esso riscuote dal titolare una tassa
+una tassa amministrativa minima di 520 franchi ... .117
+115
 
-amministrativa annua di 100 franchi.
-3 Per la revoca di un codice del fabbricante, esso riscuote dal titolare una tassa
-
-amministrativa ... .115
-
-113
-
-Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° apr. 2002
+Nuovo testo giusta il n. I dell’O del DATEC del 20 ago. 2001, in vigore dal 1° ott. 2001
+(RU 2001 2885).
+116 Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° apr. 2002
 (RU 2002 211).
-114 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-115 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+117 Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
 16
 
 Tasse amministrative
 
-Art. 34116
-
 784.106.12
+
+2 Per la gestione di un codice del fabbricante, esso riscuote dal titolare una tassa
+
+amministrativa annua di 100 franchi.
+3 Per la revoca di un codice del fabbricante, esso riscuote dal titolare una tassa
+
+amministrativa ... .118
+Art. 34119
 
 Codice d’esercente
 
@@ -1136,58 +1143,60 @@ nistrativa annua di 100 franchi.
 strativa ... .
 
 Capitolo 5: Impianti di telecomunicazione
-Art. 35117
-Art. 36118
+Art. 35120
+Art. 36121
 
 Notifica degli impianti di radiocomunicazione
 
 Per la notifica di un impianto di radiocomunicazione, l’UFCOM riscuote dall’autore
 della notifica una tassa amministrativa di 300 franchi per impianto.
-Art. 37 e 38119
-Art. 39120
-Art. 40121
+Art. 37 e 38122
+Art. 39123
+Art. 40124
 
 Perizia sulla conformità degli impianti di telecomunicazione
 
 Per una perizia sulla conformità degli impianti di telecomunicazione, l’UFCOM
 riscuote dal richiedente una tassa amministrativa minima di 520 franchi ... .
-Art. 41122
+Art. 41125
 
 Controllo ulteriore
 
 1 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è con-
 
 forme alle esigenze di cui agli articoli 9–11 e 21 dell’ordinanza del 14 giugno
-2002123 sugli impianti di telecomunicazioni, l’UFCOM riscuote dalla persona controllata una tassa amministrativa minima di 130 franchi ... .
-2 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è con-
 
-forme, esso riscuote dalla persona controllata una tassa amministrativa minima di
-520 franchi ... , per l’esame della conformità e la decisione di non conformità. È
-fatto salvo l’articolo 45b.
-116
-117
 118
 119
 120
 121
 122
 123
+124
+125
 
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Agrogati dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Agrogati dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 Abrogato dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 vo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
-RS 784.101.2
 
 17
 
 784.106.12
-Art. 42124
 
 Telecomunicazioni
+
+2002126 sugli impianti di telecomunicazioni, l’UFCOM riscuote dalla persona controllata una tassa amministrativa minima di 130 franchi ... .
+2 Se il controllo ulteriore stabilisce che l’impianto di telecomunicazione non è con-
+
+forme, esso riscuote dalla persona controllata una tassa amministrativa minima di
+520 franchi ... , per l’esame della conformità e la decisione di non conformità. È
+fatto salvo l’articolo 45b.
+Art. 42127
 
 Decisione in vista dell’eliminazione delle interferenze
 
@@ -1195,38 +1204,27 @@ Per una decisione in vista dell’eliminazione delle interferenze nel traffico d
 telecomunicazioni o nella radiodiffusione, l’UFCOM riscuote dall’esercente
 dell’impianto di telecomunicazione che è all’origine dell’interferenza una tassa
 amministrativa minima di 520 franchi ... .
-Art. 43125
+Art. 43128
 
 Partecipazione alla valutazione di domande di accreditamento
 
 Per le perizie svolte nell’ambito della valutazione delle domande di accreditamento,
 l’UFCOM riscuote dal Servizio d’accreditamento svizzero una tassa amministrativa,
-... ...126.
-Art. 44127
+... ...129.
+Art. 44130
 
 Determinazione delle serie di prove radio essenziali
 
 Per la determinazione delle serie di prove radio essenziali nell’ambito della procedura del controllo di fabbricazione interno, e per le prove specifiche, l’UFCOM
 riscuote dal richiedente una tassa amministrativa ... .
-Art. 44a128
-Art. 45129
+Art. 44a131
+Art. 45132
 
-...130
+...133
 
 Per il rilascio di un certificato di garanzia qualità totale, l’UFCOM riscuote dal
 richiedente una tassa amministrativa ... .
 
-Capitolo 5a:131 Informazioni e altri atti amministrativi132
-Art. 45a133
-
-Informazioni e altre prestazioni dell’UFCOM
-
-1 L’UFCOM può riscuotere tasse amministrative, calcolate secondo il tempo impie-
-
-gato, per:
-
-124
-125
 126
 127
 128
@@ -1238,6 +1236,29 @@ gato, per:
 
 18
 
+RS 784.101.2
+Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Espr. soppressa dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Di detta mod.
+é stato tenuto conto in tutto il presente documento.
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Agrogato dal n. I
+dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
+Agrogata dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
+
+Tasse amministrative
+
+784.106.12
+
+Capitolo 5a:134 Informazioni e altri atti amministrativi135
+Art. 45a136
+
+Informazioni e altre prestazioni dell’UFCOM
+
+1 L’UFCOM può riscuotere tasse amministrative, calcolate secondo il tempo impie-
+
+gato, per:
 a.
 
 la redazione di pareri legali e la fornitura d’informazioni giuridiche;
@@ -1249,24 +1270,8 @@ la fornitura d’informazioni economiche o tecniche;
 c.
 
 la messa a disposizione e la riproduzione di risultati statistici;
-Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Espr. soppressa dal n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781). Di detta mod.
-é stato tenuto conto in tutto il presente documento.
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100). Agrogato dal n. I
-dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
-Agrogata dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
-Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
-Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
-Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 
-Tasse amministrative
-
-784.106.12
-
-d.134 altre prestazioni, in particolare concernenti la consultazione di documenti e
+d.137 altre prestazioni, in particolare concernenti la consultazione di documenti e
 l’obbligo d’informazione giusta l’articolo 13 LTC.
 2 Se le informazioni comportano un carico rilevante di lavoro, l’UFCOM informa
 
@@ -1278,7 +1283,7 @@ mente.
 
 ni sono esonerate dal pagamento della tassa amministrativa di cui al capoverso 1 se
 la prestazione è destinata a un loro proprio uso.
-Art. 45b135
+Art. 45b138
 
 Provvedimenti e sanzioni amministrative
 
@@ -1291,36 +1296,45 @@ Art. 46
 Esecuzione e delega
 
 1 L’UFCOM è incaricato dell’esecuzione della presente ordinanza.
-2 Esso fissa le tasse per gli esami per operatore delle radiocomunicazioni.136
+2 Esso fissa le tasse per gli esami per operatore delle radiocomunicazioni.139
 
 Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFTCE del 17 settembre 1993137 sugli impianti d’utente è abrogata.
-Art. 48138
-Art. 49
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 1998.
+L’ordinanza del DFTCE del 17 settembre 1993140 sugli impianti d’utente è abrogata.
 
 134
 135
 136
 137
 138
+139
+140
 
+Introdotto dal n. I dell’O del DATEC del 13 apr. 2000 (RU 2000 1100).
+Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
+Nuovo testo giusta il n. I dell’O del DATEC del 4 dic. 2000 (RU 2000 3036).
 Nuovo testo giusta il n. I dell’O del DATEC del 21 set. 2004 (RU 2004 4273).
 Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2003 (RU 2003 4781).
-Nuovo testo giusta il n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).
 [RU 1993 2796, 1995 5504]
-Agrogato dal n. I dell'O del DATEC del 9 mar. 2007 (RU 2007 1053).
 
 19
 
 784.106.12
 
+Telecomunicazioni
+
+Art. 48141
+Art. 49
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+141
+
 20
 
-Telecomunicazioni
+Agrogato dal n. I dell’O del DATEC del 9 mar. 2007 (RU 2007 1053).

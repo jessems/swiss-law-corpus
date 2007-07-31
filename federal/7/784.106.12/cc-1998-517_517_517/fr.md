@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/517_517_517"
 title: "Ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le domaine des télécommunications"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20070401-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/517_517_517/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-517_517_517-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des télécommunications
 
 784.106.12
 
-du 22 décembre 1997 (Etat le 1er avril 2007)
+du 22 décembre 1997 (Etat le 1er août 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -50,8 +50,8 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 4
 Nouvelle expression selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 5
-Nouvelle expression selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053). Il a
-été tenu compte de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Il a été tenu compte de cette modification dans tout le présent texte.
 6
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 7
@@ -102,8 +102,8 @@ Fournisseurs soumis à l’obligation d’annoncer
 1 Pour l’enregistrement, la modification ou l’annulation d’un enregistrement d’un
 
 fournisseur de services de télécommunication soumis à l’obligation d’annoncer,
-l’OFCOM perçoit auprès du fournisseur un émolument d’au moins 260 francs, ...15
-.16
+l’OFCOM perçoit auprès du fournisseur un émolument d’au moins 260 francs,
+...15.16
 2 ...17
 3 Pour la surveillance d’un fournisseur de services de télécommunication enregistré,
 
@@ -186,6 +186,7 @@ Concessions pour faisceaux hertziens
 
 hertziens, l’autorité concédante perçoit auprès du concessionnaire un émolument
 d’au moins 260 francs,27
+2 ...28
 
 19
 20
@@ -196,6 +197,7 @@ d’au moins 260 francs,27
 25
 26
 27
+28
 
 Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036). Nouvelle teneur
 selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
@@ -209,6 +211,7 @@ Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Introduit par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 
 3
 
@@ -216,7 +219,6 @@ Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 
 Télécommunications
 
-2 ...28
 3 Pour la gestion et le contrôle technique du spectre des fréquences, l’OFCOM
 
 perçoit auprès du concessionnaire un émolument annuel de 84 francs par liaison.29
@@ -260,8 +262,14 @@ largeur de bande haute fréquence assignée inférieure ou égale à 25 kHz.
 3 Lorsque la largeur de bande haute fréquence assignée est un multiple de 25 kHz,
 
 les émoluments indiqués à l’al. 2 sont multipliés par le même facteur.
+Art. 636
 
-28
+Concessions pour les radiocommunications par satellite37
+
+1 Pour l’octroi, la modification ou l’annulation d’une concession pour les radiocom-
+
+munications par satellite, l’autorité concédante perçoit auprès du concessionnaire un
+émolument d’au moins 260 francs.38
 29
 30
 31
@@ -269,10 +277,12 @@ les émoluments indiqués à l’al. 2 sont multipliés par le même facteur.
 33
 34
 35
+36
+37
+38
 
 4
 
-Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007, en vigueur depuis le
 1er janv. 2007 (RO 2007 1053).
 Introduit par le ch. I de l’O du DETEC du 12 mai 1999 (RO 1999 1844). Nouvelle teneur
@@ -282,19 +292,14 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 11 nov. 2005 (RO 2005 5037).
 Abrogé par le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 11 nov. 2005 (RO 2005 5037).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 
 784.106.12
 
 Emoluments
 
-Art. 636
-
-Concessions pour les radiocommunications par satellite37
-
-1 Pour l’octroi, la modification ou l’annulation d’une concession pour les radiocom-
-
-munications par satellite, l’autorité concédante perçoit auprès du concessionnaire un
-émolument d’au moins 260 francs.38
 2 Pour la gestion et le contrôle technique du spectre de fréquences et des positions
 orbitales des satellites, l’OFCOM perçoit annuellement auprès du concessionnaire
 un émolument de 36 francs par largeur de bande haute fréquence de 100 kHz, à
@@ -325,10 +330,9 @@ En plus des émoluments perçus dans le cadre de l’octroi de concessions au pl
 offrant au sens de l’art. 39, al. 4, LTC, l’autorité compétente perçoit des émoluments
 pour la surveillance, la modification et l’annulation des concessions, ainsi que pour
 la gestion et le contrôle technique du spectre des fréquences et des positions orbitales des satellites.
+Art. 8 et 946
+Art. 9a47
 
-36
-37
-38
 39
 40
 41
@@ -336,10 +340,9 @@ la gestion et le contrôle technique du spectre des fréquences et des positions
 43
 44
 45
+46
+47
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
 Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Abrogé par le
 ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
@@ -349,17 +352,17 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Abrogé par le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Abrogés par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Abrogé par le
+ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 5
 
 784.106.12
 
-Télécommunications
-
-Art. 8 et 946
-Art. 9a47
-
 Section 348
+
+Télécommunications
 
 Autres décisions
 
@@ -368,52 +371,55 @@ Pour ses décisions en matière de refus d’octroi ou de modification de conces
 l’autorité concédante perçoit auprès du requérant un émolument.
 
 Chapitre 2a49
-Concessions de radiocommunication pour la diffusion numérique
-de programmes de radio ou de télévision
+Concessions de radiocommunication pour la diffusion de programmes
+de radio ou de télévision50
 Art. 9c
-1 Pour l’octroi, la modification ou l’annulation d’une concession de radiocommunication pour la diffusion numérique de programmes de radio ou de télévision, l’autorité concédante perçoit un émolument d’au moins 260 francs. Si l’émolument touche
-des diffuseurs au bénéfice d’un droit d’accès, l’autorité réduit cet émolument de
-60 % pour la partie de la capacité de transmission requise, conformément à la
-concession de radiocommunication, pour la diffusion de programmes avec un droit
-d’accès.
+1 Pour l’octroi, la modification ou l’annulation d’une concession de radiocommunication pour la diffusion de programmes de radio ou de télévision, l’autorité concédante perçoit un émolument d’au moins 260 francs. Si l’émolument touche des
+diffuseurs au bénéfice d’un droit d’accès, l’autorité réduit cet émolument de 60 %
+pour la partie de la capacité de transmission requise, conformément à la concession
+de radiocommunication, pour la diffusion de programmes avec un droit d’accès.51
 2 Lorsqu’une concession de radiocommunication est mise au concours pour la diffu-
 
 sion numérique de programmes de radio ou de télévision avec droit d’accès selon
-l’art. 53 de la loi fédérale du 24 mars 2006 sur la radio et la télévision50, l’autorité
+l’art. 53 de la loi fédérale du 24 mars 2006 sur la radio et la télévision52, l’autorité
 réduit de 60 % les émoluments selon l’art. 3e pour la partie de la capacité de transmission requise pour la diffusion de programmes avec un droit d’accès.
 3 Pour la gestion et le contrôle technique du spectre des fréquences, l’OFCOM
 
-perçoit pour chaque zone prévue pour la desserte avec un bloc de fréquences (allotment) un émolument annuel de 4560 francs par largeur de bande haute fréquence
-requise de 1 MHz. Si l’émolument touche des diffuseurs de radio et de télévision au
-bénéfice d’un droit d’accès, l’OFCOM réduit cet émolument de 60 % pour la partie
-de la capacité de transmission requise pour la diffusion de programmes avec un droit
-d’accès.
+perçoit pour chaque zone prévue pour la desserte numérique avec un bloc de fréquences (allotment) un émolument annuel de 4560 francs par largeur de bande haute
+fréquence requise de 1 MHz. Si l’émolument touche des diffuseurs de radio et de
+télévision au bénéfice d’un droit d’accès, l’OFCOM réduit cet émolument de 60 %
+pour la partie de la capacité de transmission requise pour la diffusion de programmes
+avec un droit d’accès.53
 4 L’autorité compétente peut encore réduire davantage l’émolument lorsqu’il s’agit
 
 d’un diffuseur au bénéfice d’un droit d’accès:
-46
-47
+a.
+
 48
 49
 50
+51
+52
+53
 
 6
 
-Abrogés par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998 (RO 1999 386). Abrogé par le
-ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+qui a reçu une concession pour la diffusion d’un programme sans publicité,
+ou
+
 Introduit par le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
 Introduit par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 29 juin 2007, en vigueur depuis le
+1er août 2007 (RO 2007 3459).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 29 juin 2007, en vigueur depuis le
+1er août 2007 (RO 2007 3459).
 RS 784.40
+Nouvelle teneur selon le ch. I de l'O du DETEC du 29 juin 2007, en vigueur depuis le
+1er août 2007 (RO 2007 3459).
 
 784.106.12
 
 Emoluments
-
-a.
-
-qui a reçu une concession pour la diffusion d’un programme sans publicité,
-ou
 
 b.
 
@@ -435,9 +441,9 @@ servant à la navigation intérieure
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.51
+L’émolument à payer pour la modification de la concession est de 25 francs.54
 2 L’émolument mensuel est de 6 francs.
-3 ...52
+3 ...55
 
 Art. 11
 
@@ -445,8 +451,8 @@ Installations de recherche de personnes
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.53
-2 L’émolument mensuel s’élève à 3 francs.54
+L’émolument à payer pour la modification de la concession est de 25 francs.56
+2 L’émolument mensuel s’élève à 3 francs.57
 
 Art. 12
 
@@ -454,15 +460,8 @@ Autres concessions de radiocommunication à usage professionnel
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à:
 
-a.55 200 francs pour les installations de radiocommunication prévues pour
+a.58 200 francs pour les installations de radiocommunication prévues pour
 l’utilisation sur des fréquences exclusives;
-
-51
-52
-53
-54
-55
-
 b.
 
 150 francs pour les installations de radiocommunication prévues pour
@@ -472,6 +471,15 @@ c.
 
 50 francs pour les installations de radiocommunication prévues pour
 l’utilisation sur des fréquences collectives.
+
+1bis L’émolument à payer pour la modification de la concession s’élève à la moitié de
+l’émolument unique mentionné à l’al. 1.59
+
+54
+55
+56
+57
+58
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
 1er fév. 1999 (RO 1999 386).
@@ -487,8 +495,6 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 Télécommunications
 
-1bis L’émolument à payer pour la modification de la concession s’élève à la moitié de
-l’émolument unique mentionné à l’al. 1.56
 2 Si une installation de radiocommunication au sens de l’al. 1 doit être utilisée sur
 
 des fréquences de différentes classes, l’émolument plus élevé est applicable.
@@ -508,11 +514,11 @@ exploitée dans la classe de fréquences 2;
 c.
 
 à 1 fr. 80 (zone locale) et à 2 fr. 60 (zone interurbaine) par installation
-exploitée dans la classe de fréquences 3.57
+exploitée dans la classe de fréquences 3.60
 
 4 L’émolument pour un émetteur ou un récepteur seul s’élève à la moitié des émo-
 
-luments prévus l’al. 3.58
+luments prévus l’al. 3.61
 5 Les émoluments prévus à l’al. 3 pour le trafic local et le trafic interurbain se distin-
 
 guent de la manière suivante en fonction de la puissance apparente rayonnée (ERP)
@@ -528,25 +534,25 @@ b.
 
 zone interurbaine: les fréquences jusqu’à 400 MHz avec une ERP de plus de
 2,5 watts et les fréquences supérieures à 400 MHz avec une ERP de plus de
-25 watts.59
+25 watts.62
 
 6 Pour une installation de radiocommunication ayant une ERP de 0,25 watt au plus,
 
 le concessionnaire s’acquitte de la moitié du montant des émoluments dus pour le
-trafic local.60
+trafic local.63
 7 Pour les liaisons par faisceaux hertziens, les émoluments sont calculés sur la base
 
-de l’art. 4.61
-8 Pour les liaisons par satellite, les émoluments sont calculés sur la base de l’art. 6.62
+de l’art. 4.64
+8 Pour les liaisons par satellite, les émoluments sont calculés sur la base de l’art. 6.65
 
-56
-57
-58
 59
 60
 61
-
 62
+63
+64
+
+65
 
 8
 
@@ -567,7 +573,7 @@ selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 
 Emoluments
 
-Art. 13 et 1463
+Art. 13 et 1466
 Art. 15
 
 Concessions de radiocommunication à usage professionnel
@@ -595,7 +601,7 @@ Concessions de radioamateur
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.64
+L’émolument à payer pour la modification de la concession est de 25 francs.67
 2 L’émolument mensuel s’élève à 8 francs.
 3 L’OFCOM perçoit une redevance forfaitaire unique pour une concession de radio-
 
@@ -606,15 +612,15 @@ Concessions d’essai de radiocommunication
 
 1 Pour l’octroi ou la modification de la concession, l’émolument s’élève au moins à
 
-260 francs.65
-2 L’émolument mensuel s’élève à 16 francs.66
-3 ... 67
+260 francs.68
+2 L’émolument mensuel s’élève à 16 francs.69
+3 ...70
 
-63
-64
-65
 66
 67
+68
+69
+70
 
 Abrogés par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
@@ -631,11 +637,11 @@ Art. 18
 Télécommunications
 
 Concessions de radiocommunication pour des présentations
-et des contrôles de fonctionnement68
+et des contrôles de fonctionnement71
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 50 francs.
 
-L’émolument à payer pour la modification de la concession est de 25 francs.69
+L’émolument à payer pour la modification de la concession est de 25 francs.72
 2 L’émolument mensuel s’élève à 6 francs.
 
 Art. 19
@@ -644,12 +650,12 @@ Concessions de radiocommunication à usage général
 
 1 L’émolument unique à payer lors de l’octroi de la concession s’élève à 30 francs.
 
-L’émolument à payer pour la modification de la concession est de 20 francs.70
+L’émolument à payer pour la modification de la concession est de 20 francs.73
 2 L’émolument mensuel s’élève à 5 francs.
 
-Art. 19a71
+Art. 19a74
 
-Enregistrement des balises de détresse72
+Enregistrement des balises de détresse75
 
 1 Pour l’enregistrement d’une balise de détresse, un émolument unique de 50 francs
 
@@ -661,23 +667,23 @@ une installation de radiocommunication maritime.
 
 Section 3
 
-Autres décisions73
+Autres décisions76
 
-Art. 19b74
+Art. 19b77
 
 Assujettissement
 
 Pour ses décisions en matière de taxes éludées, de refus d’octroi et de modification
 de concession, ainsi que d’annulation de concession, l’OFCOM perçoit un émolument.
 
-68
-69
-70
 71
-
 72
 73
 74
+
+75
+76
+77
 
 10
 
@@ -700,9 +706,9 @@ Emoluments
 
 Chapitre 4
 
-Ressources d’adressage75
+Ressources d’adressage78
 
-Art. 19c76
+Art. 19c79
 
 Assujettissement
 
@@ -722,23 +728,23 @@ des ressources d’adressage ont été restituées volontairement par leur titul
 
 cation des ressources d’adressage au sens des art. 11, al. 1, let. b à d, et 24b, al. 8 et
 8bis, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le
-domaine des télécommunications77.
-Art. 19d78
+domaine des télécommunications80.
+Art. 19d81
 
 Réattribution immédiate de ressources d’adressage
 
 Pour la réattribution immédiate de ressources d’adressage dans des cas exceptionnels
 au sens de l’art. 7, al. 2, de l’ordonnance du 6 octobre 1997 sur les ressources
-d’adressage dans le domaine des télécommunications79, l’OFCOM perçoit auprès du
+d’adressage dans le domaine des télécommunications82, l’OFCOM perçoit auprès du
 requérant, si les émoluments minimums calculés conformément aux dispositions du
 présent chapitre s’avèrent excessifs, un émolument.
-Art. 19e80
+Art. 19e83
 
 Refus d’attribution
 
 Pour ses décisions en matière de refus d’attribution de ressources d’adressage,
 l’OFCOM perçoit auprès du requérant un émolument.
-Art. 2081
+Art. 2084
 
 Indicatifs
 
@@ -752,13 +758,13 @@ ment d’au moins 520 francs.
 
 culé fonction du temps consacré.
 
-75
-76
-77
 78
 79
 80
 81
+82
+83
+84
 
 Anciennement avant art. 19b.
 Introduit par le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781). Nouvelle teneur
@@ -772,7 +778,7 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 11
 
 784.106.12
-Art. 2182
+Art. 2185
 
 Télécommunications
 
@@ -783,11 +789,11 @@ Blocs de numéros
 émolument d’au moins 520 francs.
 2 Pour la gestion des blocs de numéros, il perçoit auprès du titulaire un émolument
 
-annuel de 200 francs par bloc.83
+annuel de 200 francs par bloc.86
 3 Pour la révocation d’un bloc de numéros, il perçoit auprès du titulaire un émolu-
 
 ment.
-Art. 21a84
+Art. 21a87
 
 Numéros d’appel individuels
 
@@ -800,11 +806,11 @@ requérant un émolument de 60 francs.
 l’attribution, l’OFCOM perçoit de plus auprès de chaque titulaire un émolument
 annuel de base de 42 francs pour la gestion des données et les frais occasionnés par
 la facturation. Lors d’une renonciation au numéro en cours d’année, l’émolument
-perçu pour la gestion et l’émolument de base ne sont pas restitués.85
+perçu pour la gestion et l’émolument de base ne sont pas restitués.88
 3 Pour la révocation d’un numéro d’appel individuel, il perçoit auprès du titulaire un
 
 émolument.
-Art. 2286
+Art. 2289
 
 Numéros courts
 
@@ -816,20 +822,24 @@ Numéros courts
 annuel de 1500 francs.
 3 Pour la révocation d’un numéro court, il perçoit auprès du titulaire un émolument.
 
-Art. 22a87
+Art. 22a90
 
 Codes CS
 
 1 Pour l’attribution d’un code CS, l’OFCOM perçoit auprès du requérant un émolu-
 
 ment d’au moins 520 francs.
+2 Pour la gestion d’un code CS, il perçoit auprès du titulaire un émolument annuel de
 
-82
-83
-84
+750 francs.
+3 Pour la révocation d’un code CS, il perçoit auprès du titulaire un émolument.91
+
 85
 86
 87
+88
+89
+90
 
 12
 
@@ -846,107 +856,102 @@ Introduit par le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 
 Emoluments
 
-2 Pour la gestion d’un code CS, il perçoit auprès du titulaire un émolument annuel de
-750 francs.
-3 Pour la révocation d’un code CS, il perçoit auprès du titulaire un émolument.88
+Art. 2392
 
-Art. 2389
-
-DNIC90
+DNIC93
 
 1 Pour l’attribution d’un dixième de DNIC, l’OFCOM perçoit auprès du requérant un
 
-émolument.91
+émolument.94
 2 Pour la gestion d’un dixième de DNIC, il perçoit annuellement auprès du titulaire
 
 un émolument de 1000 francs.
 3 Pour la révocation d’un dixième de DNIC, il perçoit auprès du titulaire un émolu-
 
-ment.92
+ment.95
 Art. 24
 
 Noms d’ADMD
 
 1 Pour l’attribution d’un nom d’ADMD, l’OFCOM perçoit auprès du requérant un
 
-émolument d’au moins 520 francs.93
+émolument d’au moins 520 francs.96
 2 Pour la gestion d’un nom d’ADMD, il perçoit annuellement auprès du titulaire un
 
 émolument de 500 francs.
 3 Pour la révocation d’un nom d’ADMD, il perçoit auprès du titulaire un émolu-
 
-ment.94
+ment.97
 Art. 25
 
 Noms de PRMD
 
 1 Pour l’attribution d’un nom de PRMD, l’OFCOM perçoit auprès du requérant un
 
-émolument d’au moins 520 francs.95
+émolument d’au moins 520 francs.98
 2 Pour la gestion d’un nom de PRMD, il perçoit annuellement auprès du titulaire un
 
 émolument de 100 francs.
 3 Pour la révocation d’un nom de PRMD, il perçoit auprès du titulaire un émolu-
 
-ment.96
-
-88
-89
-90
-
-91
-92
-93
-94
-95
-96
-
-Introduit par le ch. I de l’O du DETEC du 20 août 2001, en vigueur depuis le
-1er oct. 2001 (RO 2001 2885).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
-1er fév. 1999 (RO 1999 386).
-Les termes et abréviations utilisés dans le présent chapitre sont explicités dans l’annexe de
-l’O du 6 oct. 1997 sur les ressources d’adressage dans le domaine des
-télécommunications (RS 784.104).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-13
-
-784.106.12
+ment.99
 Art. 26
-
-Télécommunications
 
 Noms de RDN
 
 1 Pour l’attribution d’un nom de RDN, l’OFCOM perçoit auprès du requérant un
 
-émolument d’au moins 520 francs.97
+émolument d’au moins 520 francs.100
 2 Pour la gestion d’un nom de RDN, il perçoit annuellement auprès du titulaire un
 
 émolument de 100 francs.
-3 Pour la révocation d’un nom de RDN, il perçoit auprès du titulaire un émolu-
+91
 
-ment.98
+Introduit par le ch. I de l’O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+92
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+93
+Les termes et abréviations utilisés dans le présent chapitre sont explicités dans l’annexe de
+l’O du 6 oct. 1997 sur les ressources d’adressage dans le domaine des
+télécommunications (RS 784.104).
+94
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+95
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+96
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+97
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+98
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+99
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+100 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+
+13
+
+784.106.12
+
+Télécommunications
+
+3 Pour la révocation d’un nom de RDN, il perçoit auprès du titulaire un émolument.101
+
 Art. 27
 
 Adresses NSAP
 
 1 Pour l’attribution d’une adresse NSAP, l’OFCOM perçoit auprès du requérant un
 
-émolument d’au moins 520 francs.99
+émolument d’au moins 520 francs.102
 2 Pour la gestion d’une adresse NSAP, il perçoit annuellement auprès du titulaire un
 
 émolument de 100 francs.
 3 Pour la révocation d’une adresse NSAP, il perçoit auprès du titulaire un émolu-
 
-ment.100
-Art. 28101
+ment.103
+Art. 28104
 
 Codes ICD
 
@@ -961,14 +966,14 @@ Identificateurs d’objet
 
 1 Pour l’attribution d’un identificateur d’objet, l’OFCOM perçoit auprès du requé-
 
-rant un émolument d’au moins 520 francs.102
+rant un émolument d’au moins 520 francs.105
 2 Pour la gestion d’un identificateur d’objet, il perçoit annuellement auprès du titu-
 
 laire un émolument de 100 francs.
 3 Pour la révocation d’un identificateur d’objet, il perçoit auprès du titulaire un
 
-émolument.103
-Art. 30104
+émolument.106
+Art. 30107
 
 Codes IIN
 
@@ -976,14 +981,23 @@ Codes IIN
 
 ment d’au moins 520 francs.
 2 Pour la révocation d’un code IIN, il perçoit auprès du titulaire un émolument.
-97
-98
-99
-100
+
+Art. 31108
+
+ISPC
+
+1 Pour l’attribution d’un ISPC, l’OFCOM perçoit auprès du requérant un émolument
+
+d’au moins 520 francs.
+
 101
 102
 103
 104
+105
+106
+107
+108
 
 14
 
@@ -994,25 +1008,18 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
 
 784.106.12
 
 Emoluments
 
-Art. 31105
-
-ISPC
-
-1 Pour l’attribution d’un ISPC, l’OFCOM perçoit auprès du requérant un émolument
-
-d’au moins 520 francs.
 2 Pour la gestion d’un ISPC, il perçoit auprès du titulaire un émolument annuel de
 
 750 francs.
 3 Pour la révocation d’un ISPC, il perçoit auprès du titulaire un émolument.
 
-Art. 32106
+Art. 32109
 
 NSPC
 
@@ -1024,58 +1031,32 @@ ment d’au moins 520 francs.
 ment de 100 francs.
 3 Pour la révocation d’un NSPC, il perçoit auprès du titulaire un émolument.
 
-Art. 32a107
+Art. 32a110
 
 MNC
 
 1 Pour l’attribution d’un MNC, l’OFCOM perçoit auprès du requérant un émolument
 
-d’au moins 520 francs.108
+d’au moins 520 francs.111
 2 Pour la gestion d’un MNC, il perçoit annuellement auprès du titulaire un émolu-
 
 ment de 100 francs.
-3 Pour la révocation d’un MNC, il perçoit auprès du titulaire un émolument.109
+3 Pour la révocation d’un MNC, il perçoit auprès du titulaire un émolument.112
 
-Art. 32b110
+Art. 32b113
 
 Code de verrouillage CUG
 
 1 Pour l’attribution d’un seizième de code de verrouillage CUG, l’OFCOM perçoit
 
-auprès du requérant un émolument d’au moins 520 francs.111
+auprès du requérant un émolument d’au moins 520 francs.114
 2 Pour la gestion d’un seizième de code de verrouillage CUG, il perçoit annuelle-
 
 ment auprès du titulaire un émolument de 100 francs.
 3 Pour la révocation d’un seizième de code de verrouillage CUG, il perçoit auprès du
 
-titulaire un émolument.112
-
-105
-106
-107
-108
-109
-110
-111
-112
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
-1er fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
-1er fév. 1999 (RO 1999 386).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-15
-
-784.106.12
-Art. 32c113
-
-Télécommunications
+titulaire un émolument.115
+Art. 32c116
 
 T-MNC
 
@@ -1085,9 +1066,36 @@ ment d’au moins 520 francs.
 2 Pour la gestion d’un T-MNC, il perçoit annuellement auprès du titulaire un émo-
 
 lument de 100 francs.
+109
+110
+111
+112
+113
+114
+115
+116
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 21 sept. 2004 (RO 2004 4273).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 18 déc. 1998, en vigueur depuis le
+1er fév. 1999 (RO 1999 386).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 20 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2885).
+
+15
+
+784.106.12
+
+Télécommunications
+
 3 Pour la révocation d’un T-MNC, il perçoit auprès du titulaire un émolument.
 
-Art. 32d114
+Art. 32d117
 
 Actes en relation avec la délégation de tâches de gestion
 de ressources d’adressage
@@ -1124,17 +1132,27 @@ Codes de prestataire
 
 1 Pour l’attribution d’un code de prestataire, l’OFCOM perçoit auprès du requérant
 
-un émolument d’au moins 520 francs.115
+un émolument d’au moins 520 francs.118
 2 Pour la gestion d’un code de prestataire, il perçoit annuellement auprès du titulaire
 
 un émolument de 100 francs.
-113
+3 Pour la révocation d’un code de prestataire, il perçoit auprès du titulaire un émo-
 
-Introduit par le ch. I de l’O du DETEC du 20 août 2001, en vigueur depuis le
-1er oct. 2001 (RO 2001 2885).
-114 Introduit par le ch. I de l’O du DETEC du 19 déc. 2001, en vigueur depuis le
+lument.119
+Art. 34120
+
+Code d’exploitant
+
+1 Pour l’attribution d’un code d’exploitant, l’OFCOM perçoit auprès du requérant un
+
+émolument d’au moins 520 francs.121
+117
+
+Introduit par le ch. I de l’O du DETEC du 19 déc. 2001, en vigueur depuis le
 1er avril 2002 (RO 2002 211).
-115 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+118 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+119 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+120 Nouvelle teneur selon le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
 
 16
 
@@ -1142,56 +1160,57 @@ Introduit par le ch. I de l’O du DETEC du 20 août 2001, en vigueur depuis le
 
 Emoluments
 
-3 Pour la révocation d’un code de prestataire, il perçoit auprès du titulaire un émo-
-
-lument.116
-Art. 34117
-
-Code d’exploitant
-
-1 Pour l’attribution d’un code d’exploitant, l’OFCOM perçoit auprès du requérant un
-
-émolument d’au moins 520 francs.118
 2 Pour la gestion d’un code d’exploitant, il perçoit auprès du titulaire un émolument
 
 annuel de 100 francs.
 3 Pour la révocation d’un code d’exploitant, il perçoit auprès du titulaire un émolu-
 
-ment.119
+ment.122
 
 Chapitre 5
 
 Installations de télécommunication
 
-Art. 35120
-Art. 36121
+Art. 35123
+Art. 36124
 
 Notification d’installations de radiocommunication
 
 Pour la notification d’une installation de radiocommunication, l’OFCOM perçoit
 auprès de son auteur un émolument de 300 francs par installation de radiocommunication.
-Art. 37 et 38122
-Art. 39123
-Art. 40124
+Art. 37 et 38125
+Art. 39126
+Art. 40127
 
 Expertises en vue de déterminer la conformité d’installations
 de télécommunication
 
 Pour une expertise en vue de déterminer la conformité d’une installation de télécommunication, l’OFCOM perçoit auprès du requérant un émolument d’au moins
 520 francs.
+Art. 41128
 
-116
-117
-118
-119
-120
+Contrôle ultérieur
+
+1 Lorsque le contrôle ultérieur établit que l’installation de télécommunication ne
+
+remplit pas les exigences fixées aux art. 9 à 11 et 21 de l’ordonnance du 14 juin
+2002 sur les installations de télécommunication129, l’OFCOM perçoit auprès de la
+personne contrôlée un émolument d’au moins 130 francs.
+2 Lorsque le contrôle ultérieur établit que l’installation de télécommunication n’est
+
+pas conforme, il perçoit auprès de la personne contrôlée un émolument d’au moins
+520 francs, pour l’examen de la conformité et la décision de non-conformité.
+L’art. 45b est réservé.
 121
 122
 123
 124
+125
+126
+127
+128
+129
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
@@ -1199,87 +1218,83 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Abrogés par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Abrogé par le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
+RS 784.101.2
 
 17
 
 784.106.12
-Art. 41125
+Art. 42130
 
 Télécommunications
-
-Contrôle ultérieur
-
-1 Lorsque le contrôle ultérieur établit que l’installation de télécommunication ne
-
-remplit pas les exigences fixées aux art. 9 à 11 et 21 de l’ordonnance du 14 juin
-2002 sur les installations de télécommunication126, l’OFCOM perçoit auprès de la
-personne contrôlée un émolument d’au moins 130 francs.
-2 Lorsque le contrôle ultérieur établit que l’installation de télécommunication n’est
-
-pas conforme, il perçoit auprès de la personne contrôlée un émolument d’au moins
-520 francs, pour l’examen de la conformité et la décision de non-conformité. L’art.
-45b est réservé.
-Art. 42127
 
 Décision en vue de mettre fin à des perturbations
 
 Pour une décision rendue en vue de mettre fin aux perturbations des télécommunications ou de la radiodiffusion, l’OFCOM perçoit auprès de l’exploitant de
 l’installation de télécommunication qui est à l’origine de la perturbation un émolument d’au moins 520 francs.
-Art. 43128
+Art. 43131
 
 Participation à l’évaluation d’organismes accrédités
 
 Pour les activités d’expertise dans le cadre d’une évaluation, l’OFCOM perçoit
-auprès du Service d’accréditation suisse un émolument, ...129.
-Art. 44130
+auprès du Service d’accréditation suisse un émolument, ...132.
+Art. 44133
 
 Détermination des séries d’essais radio essentielles
 
 Pour la détermination des séries d’essais radio essentielles dans le cadre de la procédure du contrôle interne de la fabrication plus essais spécifiques, l’OFCOM perçoit
 auprès du requérant un émolument.
-Art. 44a131
+Art. 44a134
 
 Examen du dossier de construction technique
 
 Pour l’examen du dossier de construction technique, l’OFCOM perçoit auprès du
 requérant un émolument.
-Art. 45132
+Art. 45135
 
 Certificat d’assurance qualité complète
 
 Pour la délivrance d’un certificat d’assurance qualité complète, l’OFCOM perçoit
 auprès du requérant un émolument.
 
-125
-126
-127
-128
-129
+Chapitre 5a136 Mesures et sanctions administratives137
+Art. 45a138
+Art. 45b139
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
-RS 784.101.2
+...140
+
+Lorsqu’elle prend des mesures ou des sanctions administratives, l’autorité compétente perçoit auprès du contrevenant un émolument.
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+
+18
+
 Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
 Expression biffée par le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781). Il a été
 tenu compte de cette modification dans tout le présent texte.
-130 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-131 Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100). Nouvelle teneur
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100). Nouvelle teneur
 selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-132 Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
-
-18
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 déc. 2000 (RO 2000 3036).
+Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
+Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 
 784.106.12
 
 Emoluments
-
-Chapitre 5a133 Mesures et sanctions administratives134
-Art. 45a135
-Art. 45b136
-
-...137
-
-Lorsqu’elle prend des mesures ou des sanctions administratives, l’autorité compétente perçoit auprès du contrevenant un émolument.
 
 Chapitre 6
 
@@ -1290,35 +1305,25 @@ Art. 46
 Exécution et délégation
 
 1 L’OFCOM est chargé de l’exécution de la présente ordonnance.
-2 Il fixe le montant des émoluments pour les examens de radiocommunication.138
+2 Il fixe le montant des émoluments pour les examens de radiocommunication.141
 
 Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFTCE du 17 septembre 1993139 sur les installations d’usagers est
+L’ordonnance du DFTCE du 17 septembre 1993142 sur les installations d’usagers est
 abrogée.
-Art. 48140
+Art. 48143
 Art. 49
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-133
-134
-135
-136
-137
-138
-139
-140
+141
+142
+143
 
-Introduit par le ch. I de l’O du DETEC du 13 avril 2000 (RO 2000 1100).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
-Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2003 (RO 2003 4781).
-Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
 [RO 1993 2796, 1995 5504]
 Abrogé par le ch. I de l’O du DETEC du 9 mars 2007 (RO 2007 1053).
