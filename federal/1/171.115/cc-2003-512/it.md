@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20040701-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e all’amministrazione parlamentare
 171.115
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
-del 3 ottobre 2003 (Stato 29 giugno 2004)
+del 3 ottobre 2003 (Stato 1° agosto 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 4 capoverso 1, 5 capoverso 2 e 70 capoverso 1 della legge del
@@ -447,7 +447,7 @@ b.
 
 indirizzo;
 
-Introdotta dal n. I dell’O dell'AF del 18 giu. 2004 (RU 2004 2993; FF 2004 1415 1421).
+Introdotta dal n. I dell’O dell’AF del 18 giu. 2004 (RU 2004 2993; FF 2004 1415 1421).
 
 Amministrazione parlamentare
 
@@ -532,7 +532,8 @@ Vigila sulla loro gestione e sulle loro finanze.
 
 a.
 
-l’elaborazione dei progetti di preventivo e di consuntivo dell’Assemblea ferale;
+l’elaborazione dei progetti di preventivo e di consuntivo dell’Assemblea
+ferale;
 
 b.
 
@@ -610,18 +611,19 @@ Segretario del Consiglio degli Stati
 1 Il segretario del Consiglio degli Stati ne dirige la segreteria. È nel contempo segre-
 
 tario generale aggiunto dell’Assemblea federale.
-2 Assume la supplenza del segretario generale nell’Assemblea federale plenaria.
+2 Assume la supplenza del segretario generale nell’Assemblea federale plenaria e
 
+nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.6
 Art. 24
 
 Direzione
 
-1 La Direzione si compone del segretario generale dell’Assemblea federale e dei
+1 La composizione della Direzione è definita nel regolamento interno dei Servizi del
 
-segretari generali aggiunti.
-2 In seno alla Direzione i segretari generali aggiunti coadiuvano il segretario genera-
+Parlamento.7
+2 La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adem-
 
-le dell’Assemblea federale nell’adempimento dei compiti seguenti:
+pimento dei compiti seguenti:8
 a.
 
 emanazione del regolamento relativo all’organizzazione e ai compiti dei
@@ -649,7 +651,7 @@ Art. 25
 
 Principio
 
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 20006 sul
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 20009 sul
 personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono
 pure applicabili le disposizioni emanate in esecuzione di tale legge.
 Art. 26
@@ -659,6 +661,28 @@ Segretario generale dell’Assemblea federale
 1 La Conferenza di coordinamento nomina il segretario generale dell’Assemblea
 
 federale. La nomina necessita della ratifica dell’Assemblea federale plenaria.
+
+6
+
+7
+8
+9
+
+Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007
+(RU 2007 3475 3476; FF 2007 3917).
+Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.1
+
+9
+
+171.115
+
+Assemblea federale
+
 2 Il mandato del segretario generale dura quattro anni. Decorre dal 1° gennaio che
 
 segue l’inizio della legislatura del Consiglio nazionale e termina il 31 dicembre che
@@ -666,17 +690,7 @@ segue l’inizio della legislatura seguente.
 3 Il mandato è prorogato di altri quattro anni se entro il 30 giugno dell’ultimo anno
 
 del mandato la Conferenza di coordinamento non scioglie il rapporto di lavoro.
-
-6
-
-RS 172.220.1
-
-9
-
-171.115
 Art. 27
-
-Assemblea federale
 
 Assunzione del personale dei Servizi del Parlamento
 
@@ -685,13 +699,14 @@ Assunzione del personale dei Servizi del Parlamento
 risoluzione dei rapporti di lavoro:
 a.
 
-dei segretari generali aggiunti;
+...10
 
 b.
 
 del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è
 previamente sentito;
 
+bbis.11 dei capisettore;
 c.
 
 del segretario delle Commissioni della gestione e della Delegazione della
@@ -699,7 +714,8 @@ gestione;
 
 d.
 
-del segretario delle Commissioni delle finanze e della Delegazione delle finanze; l’assunzione dev’essere confermata dalla Delegazione delle finanze.
+del segretario delle Commissioni delle finanze e della Delegazione delle
+finanze; l’assunzione dev’essere confermata dalla Delegazione delle finanze.
 
 2 Il segretario generale è competente per la costituzione, la modifica e la risoluzione
 dei rapporti di lavoro del personale rimanente.
@@ -723,11 +739,29 @@ b.
 
 il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
-2 Nei casi in cui l’ordinanza del 3 luglio 20017 sul personale federale (Opers) subor-
+2 Nei casi in cui l’ordinanza del 3 luglio 200112 sul personale federale (Opers)
 
-dini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si
+subordini una decisione in materia di personale all’accordo o all’informazione del
+Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si
 rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
+
+10
+11
+12
+
+10
+
+Abrogata n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+Introdotta dal n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.111.3
+
+Amministrazione parlamentare
+
 Art. 29
+
+171.115
 
 Commissione del personale
 
@@ -746,16 +780,6 @@ Eccezioni riguardo ai colloqui con i collaboratori
 personale non sono applicabili ai collaboratori dei Servizi del Parlamento con un
 grado di occupazione uguale o inferiore al 25 per cento o con un contratto di lavoro
 a tempo determinato.
-7
-
-10
-
-RS 172.220.111.3
-
-Amministrazione parlamentare
-
-171.115
-
 2 Con i collaboratori di cui al capoverso 1 si tiene almeno una volta ogni due anni un
 
 colloquio sulle reciproche aspettative; questo colloquio non incide sullo stipendio.
@@ -775,7 +799,7 @@ segretario generale dell’Assemblea federale;
 
 b.
 
-segretari generali aggiunti;
+...13
 
 c.
 
@@ -783,7 +807,8 @@ segretario del Consiglio degli Stati;
 
 d.
 
-segretario delle Commissioni della gestione e della Delegazione della gestione;
+segretario delle Commissioni della gestione e della Delegazione della
+gestione;
 
 e.
 
@@ -799,10 +824,23 @@ la assegna a una classe di stipendio.
 2 Il servizio competente in materia di personale elabora una raccomandazione in
 
 merito.
-3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers8 e le direttive
+3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers14 e le direttive
 
 del Dipartimento federale delle finanze. Possono essere consultati gli organi di
 valutazione competenti secondo l’articolo 53 lettere a e b Opers.
+13
+14
+
+Abrogata n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.111.3
+
+11
+
+171.115
+
+Assemblea federale
+
 4 Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione
 
 amministrativa consulta la Delegazione delle finanze.
@@ -820,23 +858,13 @@ Altre prestazioni del datore di lavoro
 
 Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale
 dell’Assemblea federale può adeguare o completare le disposizioni esecutive del
-8
-
-RS 172.220.111.3
-
-11
-
-171.115
-
-Assemblea federale
-
 Dipartimento federale delle finanze concernenti le altre prestazioni del datore di
 lavoro.
 Art. 35
 
 Limitazione del diritto di sciopero
 
-1 I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers9,
+1 I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers15,
 
 adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo
 svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
@@ -854,20 +882,39 @@ Art. 37
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 7 ottobre 198810 sui Servizi del Parlamento
+L’ordinanza dell’Assemblea federale del 7 ottobre 198816 sui Servizi del Parlamento
 è abrogata.
 Art. 38
 
 Entrata in vigore
 
-Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il
-1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore
+Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore
 dell’articolo 23 capoverso 2.
 
-9
-10
+15
+16
 
 12
 
 RS 172.220.111.3
 [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+
+Amministrazione parlamentare
+
+171.115
+
+Disposizione transitoria della modifica del 22 giugno 200717
+Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del
+rapporto di lavoro.
+
+17
+
+RU 2007 3475; FF 2007 3917
+
+13
+
+171.115
+
+14
+
+Assemblea federale

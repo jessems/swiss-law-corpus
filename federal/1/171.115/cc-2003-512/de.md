@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV)"
 short: "ParlVV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20040701-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ zum Parlamentsgesetz und
 171.115
 
 (Parlamentsverwaltungsverordnung, ParlVV)
-vom 3. Oktober 2003 (Stand am 29. Juni 2004)
+vom 3. Oktober 2003 (Stand am 1. August 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 4 Absatz 1, 5 Absatz 2 und 70 Absatz 1 des
-Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
+gestützt auf die Artikel 4 Absatz 1, 5 Absatz 2 und 70 Absatz 1
+des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
 nach Einsicht in den Bericht des Büros des Ständerates vom 16. Mai 20032
 und in die Stellungnahme des Bundesrates vom 6. Juni 20033,
 beschliesst:
@@ -228,7 +228,8 @@ Bundesversammlung
 Art. 10
 1 Die
 
-Parlamentarische Verwaltungskontrolle (PVK) erfüllt im Auftrag der Geschäftsprüfungskommissionen folgende Aufgaben:
+Parlamentarische Verwaltungskontrolle (PVK) erfüllt im Auftrag der
+Geschäftsprüfungskommissionen folgende Aufgaben:
 a.
 
 Sie führt Evaluationen im Rahmen der parlamentarischen Oberaufsicht
@@ -266,9 +267,10 @@ gelten auch für die Bundesversammlung.
 2 Die Parlamentsdienste können für Medienschaffende Tagesakkreditierungen aus-
 
 stellen.
-3 Die Akkreditierungs-Verordnung vom 21. Dezember 19904 ist sinngemäss an-
+3 Die
 
-wendbar.
+Akkreditierungs-Verordnung vom 21. Dezember 19904 ist sinngemäss
+anwendbar.
 4 Die Verwaltungsdelegation kann Medienschaffenden die durch die Akkreditierung
 
 gewährten Vergünstigungen im Zuständigkeitsbereich der Bundesversammlung
@@ -449,8 +451,8 @@ b.
 
 Adresse;
 
-Eingefügt durch Ziff. I der V der BVers vom 18. Juni 2004 (AS 2004 2993; BBl 2004
-1633 1639).
+Eingefügt durch Ziff. I der V der BVers vom 18. Juni 2004 (AS 2004 2993;
+BBl 2004 1633 1639).
 
 Parlamentsverwaltungsverordnung
 
@@ -475,8 +477,8 @@ im Falle des Tagesausweises: ein Jahr lang.
 5 Zugang zu den Datensammlungen hat nur der für die Sicherheit zuständige Dienst.
 6 Die Daten über Personenbewegungen im Parlamentsgebäude werden nicht ausge-
 
-wertet, es sei denn im Falle einer Notsituation. Sie werden spätestestens 30 Tage
-nach ihrer Erhebung gelöscht.
+wertet, es sei denn im Falle einer Notsituation. Sie werden spätestens 30 Tage nach
+ihrer Erhebung gelöscht.
 7 Die Generalsekretärin oder der Generalsekretär der Bundesversammlung kann für
 
 das Personal der Parlamentsdienste eine anderweitige Nutzung des Dauerausweises
@@ -556,7 +558,8 @@ die Ausübung des Hausrechts nach Artikel 69 Absatz 1 ParlG; in Abwesenheit der 
 f.
 
 alle weiteren Verwaltungsgeschäfte der Bundesversammlung und der Parlamentsdienste, die nicht anderen Organen der Bundesversammlung oder der
-Generalsekretärin oder dem Generalsekretär vorbehalten sind oder an sie delegiert werden.
+Generalsekretärin oder dem Generalsekretär vorbehalten sind oder an sie
+delegiert werden.
 
 Art. 21
 
@@ -587,20 +590,20 @@ Parlamentsdienste und stellt entsprechende Anträge.
 3 In dringenden Fällen kann die oder der Delegierte nach Rücksprache mit der
 
 Präsidentin oder dem Präsidenten die Befugnisse wahrnehmen, die der Verwaltungsdelegation bei Personalgeschäften zustehen. Ausgenommen sind die Befugnisse nach Artikel 27 Absatz 1.
+
+8
+
+Parlamentsverwaltungsverordnung
+
 Art. 22
+
+171.115
 
 Generalsekretärin oder Generalsekretär der Bundesversammlung
 
 1 Die Generalsekretärin oder der Generalsekretär der Bundesversammlung führt die
 
 Parlamentsdienste und steht deren Geschäftsleitung vor.
-
-8
-
-Parlamentsverwaltungsverordnung
-
-171.115
-
 2 Sie oder er leitet das Sekretariat des Nationalrates und der Vereinigten Bundesver-
 
 sammlung.
@@ -611,16 +614,16 @@ Sekretärin oder Sekretär des Ständerates
 1 Die Sekretärin oder der Sekretär des Ständerates leitet das Sekretariat des Stände-
 
 rates. Sie oder er ist zugleich stellvertretende Generalsekretärin oder stellvertretender Generalsekretär der Bundesversammlung.
-2 Sie oder er nimmt die Stellvertretung der Generalsekretärin oder des General-
+2 Sie oder er nimmt die Stellvertretung der Generalsekretärin oder des Generalsekre-
 
-sekretärs in der Vereinigten Bundesversammlung wahr.
+tärs in der Vereinigten Bundesversammlung und bei der Führung der Parlamentsdienste gemäss Artikel 22 Absatz 1 wahr.6
 Art. 24
 
 Geschäftsleitung
 
-1 Die Geschäftsleitung setzt sich zusammen aus der Generalsekretärin oder dem
+1 Die Zusammensetzung der Geschäftsleitung wird in der Geschäftsordnung der
 
-Generalsekretär der Bundesversammlung und den stellvertretenden Generalsekretärinnen und Generalsekretären.
+Parlamentsdienste festgelegt.7
 2 Die Geschäftsleitung unterstützt die Generalsekretärin oder den Generalsekretär
 
 der Bundesversammlung insbesondere bei folgenden Aufgaben:
@@ -653,9 +656,24 @@ Art. 25
 Grundsatz
 
 Das Personal der Parlamentsdienste untersteht dem Bundespersonalgesetz vom
-24. März 20006. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden
+24. März 20008. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden
 angewendet, sofern diese Verordnung nichts anderes bestimmt.
+6
+7
+8
+
+Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
+Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475 3476; BBl 2007 4273).
+Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der
+Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475 3476; BBl 2007 4273).
+SR 172.220.1
+
+9
+
+171.115
 Art. 26
+
+Bundesversammlung
 
 Wahl der Generalsekretärin oder des Generalsekretärs
 der Bundesversammlung
@@ -664,16 +682,6 @@ der Bundesversammlung
 
 der Bundesversammlung. Die Wahl bedarf der Bestätigung durch die Vereinigte
 Bundesversammlung.
-6
-
-SR 172.220.1
-
-9
-
-171.115
-
-Bundesversammlung
-
 2 Die Amtsdauer beträgt vier Jahre. Sie beginnt am 1. Januar nach Beginn der Legis-
 
 laturperiode des Nationalrates und endet mit dem 31. Dezember nach Beginn der
@@ -690,13 +698,14 @@ Anstellung des Personals der Parlamentsdienste
 digung der Arbeitsverhältnisse:
 a.
 
-der stellvertretenden Generalsekretärinnen und Generalsekretären;
+...9
 
 b.
 
 der Sekretärin oder des Sekretärs des Ständerates; das Büro des Ständerates
 ist vorher anzuhören;
 
+bbis.10 der Bereichsleiterinnen und der Bereichsleiter;
 c.
 
 der Sekretärin oder des Sekretärs der Geschäftsprüfungskommissionen und
@@ -722,30 +731,37 @@ Zuständigkeit bei anderen Personalangelegenheiten
 dig:
 a.
 
-die oder der Delegierte der Verwaltungsdelegation, wenn der Entscheid betrifft:
-1. die Generalsekretärin oder den Generalsekretär der Bundesversammlung,
-2. das Personal, für dessen Anstellung die Verwaltungsdelegation zuständig ist;
+9
+10
 
+10
+
+die oder der Delegierte der Verwaltungsdelegation, wenn der Entscheid
+betrifft:
+
+Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007(Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475 3476; BBl 2007 4273).
+Eingefügt durch Ziff. I der V der BVers vom 22. Juni 2007(Änderung der
+Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475 3476; BBl 2007 4273).
+
+Parlamentsverwaltungsverordnung
+
+1.
+2.
 b.
+
+171.115
+
+die Generalsekretärin oder den Generalsekretär der Bundesversammlung,
+das Personal, für dessen Anstellung die Verwaltungsdelegation zuständig ist;
 
 die Generalsekretärin oder der Generalsekretär der Bundesversammlung in
 allen übrigen Fällen.
 
-2 Schreibt die Bundespersonalverordnung vom 3. Juli 20017 (BPV) für einen Personalentscheid das Einvernehmen mit dem Eidgenössischen Finanzdepartement oder
+2 Schreibt die Bundespersonalverordnung vom 3. Juli 200111 (BPV) für einen Personalentscheid das Einvernehmen mit dem Eidgenössischen Finanzdepartement oder
 die Orientierung desselben vor, so holt die Generalsekretärin oder der Generalsekretär der Bundesversammlung die Zustimmung der Verwaltungsdelegation ein
 oder informiert diese.
 
-7
-
-10
-
-SR 172.220.111.3
-
-Parlamentsverwaltungsverordnung
-
 Art. 29
-
-171.115
 
 Personalkommission
 
@@ -778,21 +794,35 @@ Art. 31
 Erfordernis der Schweizer Staatsangehörigkeit
 
 Folgende Ämter sind Personen mit Schweizer Staatsangehörigkeit vorbehalten:
+
+11
+12
+
 a.
 
 Generalsekretärin oder Generalsekretär der Bundesversammlung;
 
 b.
 
-stellvertretende Generalsekretärinnen oder Generalsekretäre;
+...12
 
 c.
 
 Sekretärin oder Sekretär des Ständerates;
 
+SR 172.220.111.3
+Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475 3476; BBl 2007 4273).
+
+11
+
+171.115
+
+Bundesversammlung
+
 d.
 
-Sekretärin oder Sekretär der Geschäftsprüfungskommissionen und der Geschäftsprüfungsdelegation;
+Sekretärin oder Sekretär der Geschäftsprüfungskommissionen und der
+Geschäftsprüfungsdelegation;
 
 e.
 
@@ -806,22 +836,13 @@ Funktionsbewertung
 
 bewertet und einer Lohnklasse zugewiesen.
 2 Die für das Personalwesen zuständige Fachstelle arbeitet eine Empfehlung aus.
-3 Die Bewertungskriterien gemäss BPV8 und die Richtlinien des Eidgenössischen
+3 Die Bewertungskriterien gemäss BPV13 und die Richtlinien des Eidgenössischen
+
 Finanzdepartements sind sinngemäss anwendbar. Die Bewertungsstellen nach Artikel 53 Buchstaben a und b BPV können konsultiert werden.
 4 Weist die Verwaltungsdelegation eine Funktion den Lohnklassen 32–38 zu, so
 
 konsultiert sie die Finanzdelegation.
-
-8
-
-SR 172.220.111.3
-
-11
-
-171.115
 Art. 33
-
-Bundesversammlung
 
 Arbeitszeit, Ferien und Urlaub
 
@@ -842,11 +863,23 @@ Einschränkung des Streikrechts
 
 1 Die Mitarbeitenden der Parlamentsdienste dürfen nicht streiken, soweit sie im
 
-Rahmen von Artikel 96 BPV9 wesentliche Aufgaben für die Sicherstellung der
+Rahmen von Artikel 96 BPV14 wesentliche Aufgaben für die Sicherstellung der
 Funktionsfähigkeit des Kommissions- und Sessionsbetriebs der Bundesversammlung wahrnehmen.
 2 Die oder der Delegierte der Verwaltungsdelegation bezeichnet im konkreten Fall
 
 die Personen, denen die Ausübung des Streikrechts untersagt ist.
+
+13
+14
+
+12
+
+SR 172.220.111.3
+SR 172.220.111.3
+
+Parlamentsverwaltungsverordnung
+
+171.115
 
 3. Kapitel: Schlussbestimmungen
 Art. 36
@@ -859,7 +892,7 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der Bundesversammlung vom 7. Oktober 198810 über die Parlamentsdienste wird aufgehoben.
+Die Verordnung der Bundesversammlung vom 7. Oktober 198815 über die Parlamentsdienste wird aufgehoben.
 Art. 38
 
 Inkrafttreten
@@ -867,10 +900,19 @@ Inkrafttreten
 Diese Verordnung der Bundesversammlung tritt mit Ausnahme von Artikel 23 Absatz
 2 am 1. Dezember 2003 in Kraft. Die Koordinationskonferenz bestimmt das Inkrafttreten von Artikel 23 Absatz 2.
 
-9
-10
+Übergangsbestimmung zur Änderung vom 22. Juni 200716
+Die bisherigen stellvertretenden Generalsekretärinnen oder Generalsekretäre behalten diesen Titel bis zur Beendigung ihres Arbeitsverhältnisses.
 
-12
+15
+16
 
-SR 172.220.111.3
 [AS 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+AS 2007 3475; BBl 2007 4273
+
+13
+
+171.115
+
+14
+
+Bundesversammlung
