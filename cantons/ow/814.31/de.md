@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "814.31"
-title: "Verordnung zum Bundesgesetz über die Betäubungsmittel"
+title: "Verordnung zum Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/68187/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13299"
 format: "pdf"
 ---
@@ -12,14 +12,15 @@ format: "pdf"
 814.31
 Verordnung
 zum Bundesgesetz über die Betäubungsmittel
-(Betäubungsmittelverordnung)
-vom 25. November 19521
+und die psychotropen Stoffe
+(Betäubungsmittelverordnung)1
+vom 25. November 19522
 
 Der Kantonsrat des Kantons Unterwalden ob dem Wald
 erlässt,
 in Anwendung von Artikel 31 Absatz 2 der Kantonsverfassung vom 27. April
-19022, unter Berufung auf Artikel 34 des Bundesgesetzes über die
-Betäubungsmittel vom 3. Oktober 19513,
+19023, unter Berufung auf Artikel 34 des Bundesgesetzes über die
+Betäubungsmittel vom 3. Oktober 19514,
 auf Antrag des Regierungsrates,
 folgende Verordnung:
 
@@ -27,10 +28,10 @@ I. Allgemeines
 Art. 1
 1
 
-Der Vollzug des Bundesgesetzes über die Betäubungsmittel vom
-3. Oktober 1951 und der dazugehörenden Ausführungsvorschriften obliegt
-der Sanitätsdirektion mit beratender Mitwirkung des Sanitätsrates unter der
-Aufsicht des Regierungsrates.
+Der Vollzug des Bundesgesetzes über die Betäubungsmittel und die
+psychotropen Stoffe vom 3. Oktober 19515 und der dazugehörenden
+Ausführungsvorschriften obliegt dem Finanzdepartement6 unter der Aufsicht
+des Regierungsrates.7
 2
 
 Der Regierungsrat berichtet alljährlich dem Bundesrat über die Ausführung
@@ -41,27 +42,27 @@ Art. 2
 1
 
 Die Bewilligung, Betäubungsmittel herzustellen, zu verarbeiten oder damit
-Handel zu treiben, wird von der Sanitätsdirektion erteilt, wenn sich der
+Handel zu treiben, wird vom Finanzdepartement erteilt, wenn sich der
 Geschäftsbetrieb im Kanton Obwalden befindet, wenn ein Gesuch mit den
 erforderlichen Ausweisen gestellt wird und wenn für die Erteilung der
 Bewilligung die Voraussetzungen gemäss den Vorschriften des Bundes
 erfüllt sind.
 2
+
 Die Bewilligung lautet auf den Namen der gesuchstellenden Person oder
 Firma und bezeichnet die für den Betrieb oder Handel verantwortliche
 Person und die in Betracht fallenden Betäubungsmittel.
-
 Art. 3
 1
+
 Einer Krankenanstalt kann die Bewilligung, Betäubungsmittel nach
 Massgabe des Bedarfes ihres Betriebes zu beziehen, zu lagern und zu
-verwenden, von der Sanitätsdirektion erteilt werden, wenn eine der in Art. 9
+verwenden, vom Finanzdepartement erteilt werden, wenn eine der in Art. 9
 des Bundesgesetzes genannten Personen für die Lagerung und
 Verwendung verantwortlich ist und wenn ein von ihr unterzeichnetes Gesuch
-vorliegt. Die Sanitätsdirektion kann hierüber allgemein oder im Einzelfall
+vorliegt. Das Finanzdepartement kann hierüber allgemein oder im Einzelfall
 Weisungen erlassen.
 2
-
 Die Bewilligung lautet auf den Namen der Krankenanstalt und denjenigen
 der verantwortlichen Person.
 
@@ -76,20 +77,20 @@ Kalenderjahr.
 Art. 5
 1
 
-Der Inhaber der Bewilligung hat der Sanitätsdirektion jede Änderung in
+Der Inhaber der Bewilligung hat dem Finanzdepartement jede Änderung in
 bezug auf die für die Bewilligung massgebenden Verhältnisse zu melden.
 2
 
 Jede Amtsstelle, die von solchen Änderungen Kenntnis erlangt, ist
-verpflichtet, diese der Sanitätsdirektion mitzuteilen.
+verpflichtet, diese dem Finanzdepartement mitzuteilen.
 Art. 6
-Die Sanitätsdirektion kann eine erteilte Bewilligung vorübergehend oder
+Das Finanzdepartement kann eine erteilte Bewilligung vorübergehend oder
 dauernd entziehen, wenn die verantwortliche Person wegen vorsätzlicher
 oder wegen wiederholter fahrlässiger Zuwiderhandlung gegen das Gesetz
 oder die dazugehörigen Verordnungen bestraft wurde.
 Art. 7
 Beim Erlöschen, bei der Aufhebung oder beim Entzug einer Bewilligung
-überwacht die Sanitätsdirektion die Aufnahme des Bestandes und die
+überwacht das Finanzdepartement die Aufnahme des Bestandes und die
 Liquidierung der Betäubungsmittel und nimmt die Vorräte nötigenfalls in
 amtliche Verwahrung.
 
@@ -108,19 +109,18 @@ Art. 9
 
 Ärzte und Apotheker sind ermächtigt, Fälle von Betäubungsmittelsucht, bei
 denen sie behördliche Massnahmen als notwendig erachten, oder Fälle von
-Verdacht auf missbräuchliche Verwendung von Betäubungsmitteln der
-Sanitätsdirektion zu melden.
+Verdacht auf missbräuchliche Verwendung von Betäubungsmitteln dem
+Finanzdepartement zu melden.
 2
 
-Die Sanitätsdirektion trifft die dem Süchtigen gegenüber notwendigen
+Das Finanzdepartement trifft die dem Süchtigen gegenüber notwendigen
 Massnahmen unter Mitteilung an das eidgenössische Gesundheitsamt.
 Art. 10
-Die Sanitätsdirektion kann einem Arzt, Zahnarzt, Tierarzt oder
+Das Finanzdepartement kann einem Arzt, Zahnarzt, Tierarzt oder
 verantwortlichen Leiter einer öffentlichen oder Spitalapotheke, der
 betäubungsmittelsüchtig ist oder der eine Widerhandlung gemäss den
-Strafbestimmungen des Gesetzes begangen hat, die Befugnis,
-Betäubungsmittel zu beziehen, zu lagern, zu verwenden und abzugeben, für
-bestimmte Zeit oder dauernd entziehen.
+Strafbestimmungen des Gesetzes begangen hat, die Befugnis, Betäubungsmittel zu beziehen, zu lagern, zu verwenden und abzugeben, für bestimmte
+Zeit oder dauernd entziehen.
 
 Betäubungsmittelverordnung
 
@@ -129,28 +129,23 @@ Betäubungsmittelverordnung
 Art. 11
 1
 
-Die Sanitätsdirektion hat über die Einhaltung
+Das Finanzdepartement hat über die Einhaltung der gesetzlichen
 Bestimmungen regelmässig Inspektionen anzuordnen.
-
-der
-
-gesetzlichen
-
 2
 
-Sie ist ermächtigt, von den Medizinalpersonen, die Betäubungsmittel zu
+Es ist ermächtigt, von den Medizinalpersonen, die Betäubungsmittel zu
 beziehen, zu lagern, zu verwenden und abzugeben befugt sind, Angaben
-über den Bestand der vorhandenen Betäubungsmittel zu verlangen.
+über den Bestand der vorhandenen Betäubungsmittel zu verlangen.8
 Art. 12
 1
 Die durch das Gesetz den Kantonen übertragenen Kontrollen werden
-durch die Sanitätsdirektion durchgeführt.
+durch das Finanzdepartement durchgeführt.
 2
-Die Beamten, denen die Kontrolle des Verkehrs mit Betäubungsmitteln
+Die Angestellten, denen die Kontrolle des Verkehrs mit Betäubungsmitteln
 übertragen ist, sind zur Geheimhaltung der dabei erlangten Kenntnis
-verpflichtet.
+verpflichtet.9
 
-Art. 134
+Art. 1310
 
 IV. Straf- und Schlussbestimmungen
 Art. 14
@@ -167,8 +162,8 @@ Bundesgesetzes und dieser Verordnung obliegt den ordentlichen Strafbehörden.
 Art. 15
 1
 
-Die Sanitätsdirektion kann, wenn eine Widerhandlung gemeldet wird, die
-Einziehung von Betäubungsmitteln verfügen. Die Durchführung ihrer
+Das Finanzdepartement kann, wenn eine Widerhandlung gemeldet wird,
+die Einziehung von Betäubungsmitteln verfügen. Die Durchführung seiner
 Verfügungen und von richterlichen Anordnungen ist nötigenfalls von den
 Polizeiorganen durch sichernde Massnahmen (Beschlagnahme) zu
 ermöglichen.
@@ -183,35 +178,45 @@ Die strafgerichtlichen Behörden haben in Strafverfolgungen gemäss
 Bundesgesetz alle Urteile, Strafbescheide und Einstellungsbeschlüsse sofort
 nach deren Erlass in vollständiger Ausführung der Bundesanwaltschaft
 zuhanden des Bundesrates mitzuteilen.
-Art. 16
-1
+Art. 1611
 
-Gegen Verfügungen der Sanitätsdirektion kann binnen dreissig Tagen seit
-ihrer Eröffnung beim Regierungsrat Beschwerde geführt werden.
-2
-Gegen Verfügungen und Entscheide des Regierungsrates im Sinne des
-Bundesgesetzes ist binnen 30 Tagen die Verwaltungsbeschwerde an den
-Bundesrat zulässig.
+Art. 17
+Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.12
+Allfällige ihr widersprechende Vorschriften sind aufgehoben.
 
 Betäubungsmittelverordnung
 
-814.31
-
-Art. 17
-Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.5
-Allfällige ihr widersprechende Vorschriften sind aufgehoben.
-
 1
-
 2
+
 3
 4
 5
+6
 
+7
+8
+9
+10
+11
+12
+
+814.31
+
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 37.)
 LB IX, 111; geändert durch die Gebührenordnung für die Staatsverwaltung vom
-26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII, 8), und das Allgemeine
-Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553)
+26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII, 8), das Allgemeine
+Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 LB VI, 105
 SR 812.121
+SR 812.121
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 37.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 37.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 37.)
 Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 8.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 37.)
 Vom Bundesrat am 13. Dezember 1952 genehmigt
