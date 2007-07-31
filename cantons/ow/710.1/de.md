@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68318/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ b. Organisation
 
 1
 In diesem Gesetz und seinen Ausführungserlassen werden unter dem
-Begriff Gemeinde die Einwohner- bzw. die Bezirksgemeinden verstanden.
+Begriff Gemeinde die Einwohnergemeinden verstanden.5
 2
 Dem Gemeinderat obliegt die kommunale Nutzungsplanung. Er ist
 insbesondere zuständig für:
@@ -241,7 +241,7 @@ Art. 14
 
 1
 
-Als überlagerte Nutzung gelten insbesondere Kleinsiedlungen5, Erholung
+Als überlagerte Nutzung gelten insbesondere Kleinsiedlungen6, Erholung
 und Tourismus, temporärer Abbau und Materialablagerungen.
 2
 
@@ -300,14 +300,7 @@ Berechnung.
 möglich, sofern sie aneinander angrenzen und der gleichen
 Grundnutzungszone zugeordnet sind. Solche Nutzungsumlagerungen sind
 im Grundbuch bei den beteiligten Grundstücken anzumerken oder
-einzutragen.
-Die
-Löschung
-bedarf
-der
-Zustimmung
-der
-Baubewilligungsbehörde.
+einzutragen. Die Löschung bedarf der Zustimmung der Baubewilligungsbehörde.
 Art. 16
 
 Mindestnutzung
@@ -600,7 +593,7 @@ Entschädigungspflichtige Eingriffe und Heimschlagsrecht
 1
 
 Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung
-gleichkommen, so wird nach Massgabe des Enteignungsrechts6 voll
+gleichkommen, so wird nach Massgabe des Enteignungsrechts7 voll
 entschädigt.
 2
 Kommt die auf einem Grundstück lastende Grünzone oder Zone für
@@ -625,7 +618,7 @@ Der Nachteilsausgleich wird vom Gemeinwesen geleistet, welches die
 Planänderung auslöst.
 3
 
-Das Verfahren richtet sich nach dem Enteignungsrecht7.
+Das Verfahren richtet sich nach dem Enteignungsrecht8.
 
 Art. 28
 
@@ -662,13 +655,18 @@ verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu
 dulden, sofern dies zumutbar und für eine landsparende oder technisch
 zweckmässige Lösung notwendig ist. Können sich die beteiligten
 Grundeigentümer nach dem Entscheid des Gemeinderates nicht einigen, so
-wird die Entschädigung nach Massgabe des Enteignungsrechts8 festgelegt.
+wird die Entschädigung nach Massgabe des Enteignungsrechts9 festgelegt.
 6
 
 Die Bestimmungen über die Bodenverbesserungen nach Art. 114 ff. des
-Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches9
-finden auch auf die Grob- und Feinerschliessung von Baugebiet
-Anwendung.10
+Gesetzes
+betreffend
+die
+Einführung
+des
+Schweizerischen
+Zivilgesetzbuches10 finden auch auf die Grob- und Feinerschliessung von
+Baugebiet Anwendung.11
 Art. 29
 
 Kostentragung bei Erschliessungen
@@ -722,7 +720,7 @@ Ergänzendes Recht
 
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die
 Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der
-Wohnbau- und Eigentumsförderungsgesetzgebung11.
+Wohnbau- und Eigentumsförderungsgesetzgebung12.
 2
 Der Kantonsrat kann durch Verordnung Bestimmungen über
 Erschliessungskosten erlassen, die für jene Gemeinden verbindlich sind, die
@@ -898,7 +896,7 @@ auch grössere Waldabstände vorschreiben oder in begründeten Fällen
 für ein- bis zweigeschossige Bauten unter Vorbehalt der Genehmigung
 des zuständigen Departementes einen verminderten Waldabstand
 bewilligen. Der bundesrechtliche Mindestabstand ist in jedem Fall
-einzuhalten12.
+einzuhalten13.
 
 Baugesetz
 
@@ -953,7 +951,7 @@ Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlichrechtl
 7
 
 Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst
-sich nach den Bestimmungen des Bundesrechts13.
+sich nach den Bestimmungen des Bundesrechts14.
 Art. 42
 
 e. Berechnung der Abstände
@@ -1284,7 +1282,7 @@ Bauten und Anlagen ausserhalb der Bauzone
 1
 Für die Errichtung neuer und die vollständige Zweckänderung bestehender
 Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der
-Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften14.
+Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften15.
 2
 
 Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert,
@@ -1418,10 +1416,10 @@ Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
 Gesetzes sowie darauf gestützter Erlasse und Verfügungen werden mit
 Busse bis Fr. 20 000.– bestraft. Strafbar sind insbesondere auch die
 Ausführung von Bauten ohne Bewilligung, die Abweichung von bewilligten
-Plänen sowie die Missachtung von Bedingungen und Auflagen.15
+Plänen sowie die Missachtung von Bedingungen und Auflagen.16
 2
 In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit der
-Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.16
+Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.17
 
 Baugesetz
 
@@ -1429,7 +1427,7 @@ Baugesetz
 
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung17.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung18.
 
 4
 
@@ -1493,7 +1491,7 @@ Art. 65
 
 Änderung bisherigen Rechts
 
-Das Gesetz über die Volksabstimmungen18 wird wie folgt ergänzt:
+Das Gesetz über die Volksabstimmungen19 wird wie folgt ergänzt:
 «Art. 16a
 
 Äusserungsrecht bei Ortsplanungen
@@ -1522,18 +1520,18 @@ Art. 67
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni
-197219 aufgehoben.
+197220 aufgehoben.
 Art. 68
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.20
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.21
 
 2
 
 Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
-bedürfen der Genehmigung des Bundes.21
+bedürfen der Genehmigung des Bundes.22
 
 1
 
@@ -1557,14 +1555,18 @@ bedürfen der Genehmigung des Bundes.21
 19
 20
 21
+22
 
 LB XXIII, 61; geändert durch Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar
-2004 (ABl 2003, 1517), und das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+2004 (ABl 2003, 1517), das Einführungsgesetz zur Änderung des Strafgesetzbuches
+und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005,
+in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 SR 700
 GDB 101
 Art. 24 RPG, SR 700
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 10.)
 Art. 23 RPV, SR 700.1
 GDB 760.1
 GDB 760.1
