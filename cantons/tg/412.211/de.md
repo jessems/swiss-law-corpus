@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Berufsbildung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/91183/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/91185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Departement
 
 2) Fassung gemäss RRV vom 10. Dezember 2002.
 
-1/2007
+2/2007
 
 1
 
@@ -101,7 +101,7 @@ von Zwischenlösungen.
 
 2
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -153,7 +153,7 @@ Inhalt
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 
-1/2007
+2/2007
 
 3
 
@@ -210,7 +210,7 @@ Zivilrichter.
 
 4
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -234,6 +234,7 @@ kaufmännischen Berufsschule in Weinfelden werden Berufsmaturitätsschulen gefü
 untersteht dem Departement für Inneres und Volkswirtschaft. Vorbehalten
 bleibt die Weisungsbefugnis des Departementes für Erziehung und Kultur
 im Bereich Bildung.
+3)4 An den Berufsschulen in Frauenfeld, Kreuzlingen und Weinfelden werden Brückenangebote geführt.
 § 17 1)
 1
 Für jede Berufsschule gemäss § 16 ernennt der Regierungsrat eine Berufsschulkommission, die auch für die Belange der Berufsmaturitätsschule
@@ -254,7 +255,11 @@ Berufsschulkommission
 
 2007.
 
-1/2007
+3) Fassung gemäss RRV vom 3. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
+
+2/2007
 
 5
 
@@ -306,7 +311,7 @@ Das Sekretariat wird durch das Amt geführt.
 
 6
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -365,7 +370,7 @@ Schulleitung
 des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und
 Mittelschulen, in Kraft gesetzt auf den 1. August 2006.
 
-1/2007
+2/2007
 
 7
 
@@ -414,7 +419,7 @@ Angelegenheiten sowie zu den Arbeitsbedingungen;
 
 8
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -472,7 +477,7 @@ Schulmaterial
 
 1) SR 412.10
 
-1/2007
+2/2007
 
 9
 
@@ -529,7 +534,7 @@ nicht übersteigen.
 
 10
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -537,11 +542,12 @@ Berufsbildung - RRV
 
 Für praktische Übungen können die Rektorate abweichende Regelungen
 treffen.
-3
-Anlehrklassen und Vorlehrklassen sollen in der Regel 10 bis 14 Lehrlinge und Lehrtöchter aufweisen.
+1)3 Anlehrklassen sollen in der Regel 10 bis 14 Lehrlinge und Lehrtöchter
+aufweisen.
 2
 
 § 34
+1
 Am Ende des Semesters wird ein Zeugnis abgegeben. Darin werden
 eingetragen:
 1. Noten für die Leistungen in den Pflicht- und Freifächern;
@@ -553,7 +559,6 @@ erfolgen.
 Im Fach Turnen und Sport wird nur der Besuch des Unterrichts bestätigt.
 4
 Das Zeugnis ist durch den Lehrmeister oder die Lehrmeisterin zu unterschreiben.
-1
 
 Zeugnisse
 
@@ -575,17 +580,24 @@ soweit sie die Anwesenheit des Lehrlings oder der Lehrtochter erfordern;
 Schäden, wenn das übrige Personal ebenfalls dafür eingesetzt wird;
 5. Betriebsferien bis zu zwei Wochen, die nicht in die Berufsschulferien
 fallen;
-6. Teilnahme an besonderen Anlässen oder Veranstaltungen.
-
-1/2007
 
 Präsenzkontrolle
 
 Entschuldigungsgründe
 
+1) Fassung gemäss RRV vom 3. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
+
+2/2007
+
 11
 
 412.211
+
+Berufsbildung - RRV
+
+6.
 
 Disziplinarmassnahmen
 
@@ -593,7 +605,7 @@ Sanktionen
 gegenüber Lehrmeistern und
 Lehrmeisterinnen
 
-Berufsbildung - RRV
+Teilnahme an besonderen Anlässen oder Veranstaltungen.
 
 § 37
 1)1 Der Rektor oder die Rektorin kann gegen Lehrlinge und Lehrtöchter,
@@ -630,7 +642,7 @@ Antrag auf vorübergehenden oder dauernden Entzug der Ausbildungsbewilligung.
 
 12
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -677,7 +689,7 @@ Ernennung
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 
-1/2007
+2/2007
 
 13
 
@@ -740,7 +752,7 @@ oder wo besondere Erleichterungen gewährt werden.
 Es weist die Prüfungskandidaten und -kandidatinnen den einzelnen
 Prüfungskommissionen zu.
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -781,7 +793,7 @@ Aufzeichnungen über die Durchführung und den Ablauf der Prüfung und
 die Notengebung sind während mindestens sechs Monaten aufzubewahren.
 1
 
-1/2007
+2/2007
 
 412.211
 
@@ -852,7 +864,7 @@ Departementes.
 
 16
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -894,7 +906,7 @@ den 1. April 2006.
 3) 221.253
 4) Fassung gemäss RRV vom 10. Dezember 2002.
 
-1/2007
+2/2007
 
 17
 
@@ -944,7 +956,7 @@ Waldgesetz, in Kraft getreten am 30. Oktober 2004.
 
 18
 
-1/2007
+2/2007
 
 Berufsbildung - RRV
 
@@ -959,7 +971,123 @@ Das Departement kann ihnen die Durchführung von Kursen für Arbeitslose übertr
 Aufgaben der
 Berufsschulen
 
+IIa. Brückenangebote 1)
 § 66 1)
+1
+Der Kanton unterhält Brückenangebote mit Schwerpunkt allgemeine
+Berufswahl und Berufsfindung (Typ A) sowie Angebote mit Schwerpunkt
+zielgerichteter praktischer Arbeit in verschiedenen Berufsfeldern (Typ P).
+2
+Mit den Angeboten werden ausgehend von den individuellen Bedürfnissen die Fach-, Methoden-, Sozial- und Selbstkompetenzen gestärkt,
+damit ein angemessener Übertritt in die berufliche Bildung möglich wird.
+3
+Der Regierungsrat legt den Umfang der Angebote aufgrund der Verhältnisse auf dem Lehrstellenmarkt und der Entwicklung der Schülerzahlen
+fest.
+4
+Standorte von Brückenangeboten sind Frauenfeld, Kreuzlingen, Romanshorn und Weinfelden.
+§ 66a 1)
+Für die Brückenangebote gilt:
+1. Sie dauern ein Jahr und umfassen 42 Wochen Unterricht und Praxiseinsätze, davon zwei Praxiswochen während der Schulferien;
+2. In der Regel beginnen sie am 1. August und enden am 31. Juli;
+3. Sie enthalten Unterricht, Projekte, Praxiseinsätze, Schnupperlehren
+und ergänzende Lernzeit im Gesamtumfang von in der Regel 1 800
+Stunden;
+4. Die Unterrichtsorganisation trägt den individuellen Bedürfnissen
+Rechnung;
+5. Die Richtgrösse liegt für Klassen des Typs A bei 20 Schülern und
+Schülerinnen, für Klassen des Typs P bei 16 Schülern und Schülerinnen.
+1
+
+Angebote
+
+Organisation
+
+1) Fassung gemäss RRV vom 3. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
+
+2/2007
+
+19
+
+412.211
+
+Berufsbildung - RRV
+
+Es wird ein Materialgeld von bis Fr. 1 000.– pro Jahr und eine Anmeldegebühr von Fr. 250.– erhoben. In Härtefällen kann teilweise oder ganz
+auf die Erhebung verzichtet werden. Zuständig für den Verzicht ist beim
+Materialgeld die Schulleitung, bei Anmeldegebühren das Amt.
+2
+
+Aufnahme
+
+Praxiseinsätze
+
+§ 66b 1)
+1
+Voraussetzungen sind namentlich:
+1. abgeschlossene obligatorische Schule;
+2. Alter in der Regel zwischen 15 und 17 Jahre, ausnahmsweise bis
+höchstens 20 Jahre;
+3. Nachweis genügender Berufswahlbemühungen;
+4. ausgewiesener individueller Unterstützungsbedarf;
+5. genügender Lern- und Leistungswille;
+6. Aussicht auf Erfolg;
+7. fristgerechter Eingang von Anmeldegebühr und vollständiger Bewerbung.
+2
+Die Aufnahme wird zentral geführt. Die Klassenlehrkraft der Sekundarschule und die Berufsberatung stellen Antrag. Der Aufnahmeentscheid
+wird durch eine vom Departement einzusetzende Aufnahmekommission
+getroffen.
+3
+Das Departement legt die weiteren Erfordernisse der Aufnahme und das
+Verfahren fest.
+§ 66c 1)
+1
+Die Schulen sorgen für Praxisplätze. Die Schüler und Schülerinnen
+sowie die Erziehungsberechtigten sind verpflichtet, bei der Suche nach
+Praxisplätzen mitzuhelfen. Der Besuch von Praxisplätzen ohne Zustimmung der Schule ist ausgeschlossen.
+2
+Mit Praxisanbietern, die gute Bedingungen für eine einwandfreie Durchführung und einen guten Lernerfolg bieten, werden kantonal vorgegebene
+Einsatzverträge abgeschlossen.
+3
+Die Schüler und Schülerinnen besuchen die Praxiseinsätze lückenlos.
+Die Schulen begleiten sie während der Einsätze.
+4
+Das Amt ist berechtigt, für Praxiseinsätze Qualitätsnachweise zu verlangen, insbesondere eine bestimmte Vorbildung bei der verantwortlichen
+Person.
+
+1) Fassung gemäss RRV vom 3. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
+
+20
+
+2/2007
+
+Berufsbildung - RRV
+
+§ 66d 1)
+1
+Ergeben sich in Schule oder am Praxisplatz Streitfälle, kann die Lehraufsicht um Vermittlung angerufen werden.
+2
+Bei schlechtem Verhalten in Schule oder am Praxisplatz, bei ungenügender Leistungsbereitschaft oder wenn keine Aussicht mehr auf Erreichen der Ziele besteht, kann die Schule einen vorzeitigen Austritt aus
+dem Brückenangebot anordnen.
+§ 66e 1)
+1
+Der Abschluss wird mit einer Beurteilung festgehalten. Bei vorzeitigem
+Austritt wird eine Teilbeurteilung vorgenommen.
+2
+Die Beurteilung umfasst die Messung von Leistungen und Kompetenzen. Berichte über Praxiseinsätze sind in die Beurteilung einzubeziehen.
+3
+Das Departement stellt ein Zeugnis bereit und gewährleistet dessen einheitliche Verwendung.
+
+412.211
+
+Vermittlung und
+Ausschluss
+
+Abschluss und
+Beurteilung
 
 III. Finanzielles
 A. Kantonsbeiträge
@@ -978,10 +1106,37 @@ nicht eingehalten wurde.
 § 68
 1
 Abrechnungsperiode ist das Kalenderjahr.
+
+Allgemeine
+Voraussetzungen
+
+Auszahlung
+
+1) Fassung gemäss RRV vom 3. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
+
+2/2007
+
+21
+
+412.211
+
+Berufsbildung - RRV
+
 2
 Kantonsbeiträge werden aufgrund einer vom Amt geprüften Abrechnung
 ausbezahlt, in der Regel in dem dem Rechnungsjahr folgenden Jahr.
 1)3 ...
+
+Anrechenbare
+Aufwendungen
+
+Bauten und
+Anlagen
+
+Gebäudemieten
+
 § 69
 1
 Der Kanton leistet Beiträge an:
@@ -989,36 +1144,11 @@ Der Kanton leistet Beiträge an:
 2. Gebäudemieten;
 3. Besoldungen von Lehrkräften, Instruktoren, Instruktorinnen und
 Referenten und Referentinnen;
-
-Allgemeine
-Voraussetzungen
-
-Auszahlung
-
-Anrechenbare
-Aufwendungen
-
-1) Fassung gemäss RRV vom 10. Dezember 2002.
-
-1/2007
-
-19
-
-412.211
-
-Berufsbildung - RRV
-
 4. Allgemeine Lehrmittel;
 5. den schulärztlichen Dienst.
 2
 Für weitere Aufwendungen werden Kantonsbeiträge nur ausgerichtet,
 sofern davon die Auszahlung eines Bundesbeitrages abhängig ist.
-
-Bauten und
-Anlagen
-
-Gebäudemieten
-
 § 70
 1
 Beiträge an die Erstellung von Bauten und Anlagen, die der Berufsbildung dienen, werden gewährt, wenn das Raumprogramm, die Projektpläne und der Kostenvoranschlag vom Regierungsrat genehmigt wurden.
@@ -1033,9 +1163,6 @@ oder der Durchführung von Einführungskursen dienen.
 
 Einführungskurse
 
-Kursgeld für
-kantonale Kurse
-
 § 73
 1
 Anrechenbar sind die vom Bund anerkannten Aufwendungen für
@@ -1046,6 +1173,14 @@ Gehälter, Lehrmittel und Gebäudemieten die anrechenbaren Kosten und
 Beitragssätze des Standortkantons bis zu 40 % übernommen. An die
 Erstellung ausserkantonaler Bauten für Einführungskurse werden keine
 Beiträge ausgerichtet.
+1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+22
+
+2/2007
+
+Berufsbildung - RRV
+
 § 74 1)
 1
 Die Kurskosten sind so festzulegen, dass sie den Betrag decken, der
@@ -1054,19 +1189,13 @@ nicht durch den Kanton oder den Bund gedeckt ist.
 Der Kanton trägt in der Regel 40 % der für die Bemessung der Bundesbeiträge massgeblichen Aufwendungen für Besoldungen und Lehrmittel.
 3
 Das Departement erlässt dazu die notwendigen Richtlinien.
-
-1) Fassung gemäss RRV vom 10. Dezember 2002.
-
-20
-
-1/2007
-
-Berufsbildung - RRV
-
 § 75 1)
 Das Departement regelt die Beiträge an Kurse, die nicht an einer kantonalen Berufsschule angeboten werden.
 
 412.211
+
+Kursgeld für
+kantonale Kurse
 
 Beiträge an nicht
 kantonale Weiterbildungskurse
@@ -1098,7 +1227,24 @@ Lehrtöchter mit
 ausserkantonalem
 Lehrort
 
+1) Fassung gemäss RRV vom 10. Dezember 2002.
+2) Jetzt Berufsschulvereinbarung; 412.611.
+
+2/2007
+
+23
+
+412.211
+
+Berufsbildung - RRV
+
 C. Beiträge der Lehrmeister
+Einführungskurse
+
+Lehrmeisterkurse
+
+Lehrabschlussprüfungen
+
 § 80
 Sofern Nichtmitgliedern höhere Kursbeiträge als Verbandsmitgliedern
 verrechnet werden, können sie eine Überprüfung der entsprechenden
@@ -1106,24 +1252,6 @@ Kalkulation durch das Amt verlangen.
 § 81
 Das Amt legt den Lehrmeisterbeitrag für obligatorische Lehrmeisterkurse
 fest.
-
-Einführungskurse
-
-Lehrmeisterkurse
-
-1) Fassung gemäss RRV vom 10. Dezember 2002.
-2) Jetzt Berufsschulvereinbarung; 412.611.
-
-1/2007
-
-21
-
-412.211
-
-Lehrabschlussprüfungen
-
-Berufsbildung - RRV
-
 § 82
 Der Lehrmeister oder die Lehrmeisterin trägt die Mehrkosten, sofern der
 gesamte Prüfungsaufwand (Teilprüfungen, praktische Prüfung, Schulprüfung) mehr als fünf Expertentage pro Prüfling ausmacht. Beträge von
@@ -1134,12 +1262,6 @@ IV. Schlussbestimmungen
 
 Übergangsbestimmung
 
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
 § 83a 2)
 1
 Die Landwirtschaftliche Berufsbildungskommission und die Aufsichtskommission gemäss Verordnung des Regierungsrates über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Berufsbildung
@@ -1148,18 +1270,41 @@ bisherigen Aufgaben und Kompetenzen bis 31. Dezember 2007 bestehen.
 2
 Das Departement kann für die Überführung der landwirtschaftlichen
 Berufe und Kommissionen den Übergang regeln.
-§ 83b 2)
-Die Verordnung des Regierungsrates über die landwirtschaftliche und die
-bäuerlich-hauswirtschaftliche Berufsbildung (Berufsbildungsverordnung
-II) vom 10. Dezember 1996 wird aufgehoben.
-§ 84
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 1) Änderung bisherigen Rechtes, ABl. 2006, Seite 533 f.
 2) Fassung gemäss RRV vom 7. März 2006, in Kraft gesetzt auf den 1. Januar
 
 2007.
 
-22
+24
 
-1/2007
+2/2007
+
+Berufsbildung - RRV
+
+§ 83b 1)
+Die Verordnung des Regierungsrates über die landwirtschaftliche und die
+bäuerlich-hauswirtschaftliche Berufsbildung (Berufsbildungsverordnung
+II) vom 10. Dezember 1996 wird aufgehoben.
+
+412.211
+
+Aufhebung
+bisherigen
+Rechtes
+
+§ 83c 2)
+§ 84
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+Inkrafttreten
+
+1) Fassung gemäss RRV vom 7. März 2006, in Kraft gesetzt auf den 1. Januar
+
+2007.
+
+2) Änderung bisherigen Rechtes, ABl. 2007, Seite 806.
+
+2/2007
+
+25
