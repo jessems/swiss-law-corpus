@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2001-09-01"
-source: "https://www.lexfind.ch/tolv/126811/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/126813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Der Regierungsrat beschliesst:
 I. Tierseuchenbekämpfung
 § 1. Die Gesundheitsdirektion vollzieht unter Mithilfe der Voll- Grundsatz
 zugsorgane die Tierseuchengesetzgebung.
-§ 2. Vollzugsorgane sind:
+§ 2. 1 Vollzugsorgane sind:
 Vollzugsorgane
 1. Die Kantonstierärztin oder der Kantonstierarzt als Leiterin oder
 als Leiter des Veterinäramtes,
@@ -32,23 +32,20 @@ Bezirksbieneninspektorinnen und -inspektoren,
 6. Die Wasenmeisterinnen und Wasenmeister,
 7. Behörden, Organe und Personen, welche seuchenpolizeiliche
 Spezialaufgaben erfüllen.
-Das Veterinäramt kann die Bezirkstierärztinnen und -tierärzte, die
-Bieneninspektorinnen und -inspektoren sowie deren Stellvertreterinnen und Stellvertreter zur Weiterbildung verpflichten.
-§ 3. Der Regierungsrat wählt die Kantonstierärztin oder den Wahl
+2 Das Veterinäramt kann die Bezirkstierärztinnen und -tierärzte,
+die Bieneninspektorinnen und -inspektoren sowie deren Stellvertreterinnen und Stellvertreter zur Weiterbildung verpflichten.
+§ 3. 1 Der Regierungsrat wählt die Kantonstierärztin oder den Wahl
 Kantonstierarzt sowie die Bezirkstierärztinnen und -tierärzte und deren
 Stellvertretungen.
-Das Veterinäramt wählt die kantonalen Bieneninspektorinnen und
--inspektoren sowie die Bezirksbieneninspektorinnen und -inspektoren
-und deren Stellvertretungen, die Kontrolltierärztinnen und -tierärzte
-sowie die Schätzungsexpertinnen und -experten. Es setzt bei Bedarf
-Personen und Organe für Spezialaufgaben ein.
-Die Gemeinden wählen die Wasenmeisterin oder den Wasenmeister
-unter Meldung an das Veterinäramt.
+2 Das Veterinäramt wählt die kantonalen Bieneninspektorinnen
+und -inspektoren sowie die Bezirksbieneninspektorinnen und -inspektoren und deren Stellvertretungen, die Kontrolltierärztinnen und -tierärzte sowie die Schätzungsexpertinnen und -experten. Es setzt bei
+Bedarf Personen und Organe für Spezialaufgaben ein.
+3 Die Gemeinden wählen die Wasenmeisterin oder den Wasenmeister unter Meldung an das Veterinäramt.
 § 4. Das Veterinäramt vollzieht unter Mitwirkung der weiteren Veterinäramt
 tierseuchenpolizeilichen Organe die Tierseuchengesetzgebung. Es
 kann den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -inspektoren Weisungen erteilen.
 
-1. 10. 01 - 34
+1. 10. 07 - 58
 
 1
 
@@ -56,8 +53,8 @@ kann den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen u
 
 Kantonale Tierseuchenverordnung
 
-Bezirkstierärztinnen und
--tierärzte
+Bezirkstierärztinnen
+und -tierärzte
 
 § 5. Die Bezirkstierärztinnen und -tierärzte sowie ihre Stellvertreterinnen und Stellvertreter sind amtliche Tierärzte im Sinne von
 Art. 302 der Eidgenössischen Tierseuchenverordnung (TSV)3 und
@@ -65,8 +62,8 @@ Kontrolltierärzte für Betriebe mit mehr als 50 Haushühnern im Sinne
 von Art. 304 Abs. 1 TSV3. Das Veterinäramt kann ihnen insbesondere
 im Bereich des Tierschutzes weitere Aufgaben zuweisen.
 
-Kontrolltierärztinnen und
--tierärzte
+Kontrolltierärztinnen
+und -tierärzte
 
 § 6. Die Kontrolltierärztinnen und -tierärzte für Klauentiere
 erfüllen die Aufgaben im Sinne von Art. 304 TSV3 und stellen die
@@ -76,9 +73,9 @@ Aufgaben zuweisen.
 Bieneninspektionskreise und
 -regionen
 
-§ 7. Jeder Bezirk bildet einen Bieneninspektionskreis. Diesem ist
-eine Bezirksbieneninspektorin oder ein -inspektor sowie eine Stellvertreterin oder ein Stellvertreter zugeteilt.
-Die Bezirke Zürich, Affoltern, Horgen, Bülach, Dielsdorf und
+§ 7. 1 Jeder Bezirk bildet einen Bieneninspektionskreis. Diesem
+ist eine Bezirksbieneninspektorin oder ein -inspektor sowie eine Stellvertreterin oder ein Stellvertreter zugeteilt.
+2 Die Bezirke Zürich, Affoltern, Horgen, Bülach, Dielsdorf und
 Dietikon bilden die Bieneninspektionsregion I, die Bezirke Meilen,
 Hinwil, Uster, Pfäffikon, Winterthur und Andelfingen die Bieneninspektionsregion II. Jeder Region ist eine kantonale Bieneninspektorin oder ein -inspektor zugeteilt, die sich gegenseitig vertreten.
 
@@ -86,11 +83,11 @@ Bieneninspektorinnen
 und
 -inspektoren
 
-§ 8. Die kantonalen Bieneninspektorinnen und -inspektoren
+§ 8. 1 Die kantonalen Bieneninspektorinnen und -inspektoren
 überwachen und koordinieren die Tätigkeit der Bezirksbieneninspektorinnen und -inspektoren. Sie beantragen dem Veterinäramt die
 Anordnung der notwendigen seuchenpolizeilichen Massnahmen und
 können den Bezirksbieneninspektorinnen und -inspektoren Weisungen erteilen.
-Die Bezirksbieneninspektorinnen und -inspektoren sowie ihre
+2 Die Bezirksbieneninspektorinnen und -inspektoren sowie ihre
 Stellvertreterinnen und Stellvertreter sind Bieneninspektoren im
 Sinne von Art. 309 TSV3.
 
@@ -98,12 +95,12 @@ Mitwirkung
 von Behörden
 und Organen
 
-§ 9. Die Gemeinden sind im Rahmen von Art. 295 Abs. 4 TSV3
+§ 9. 1 Die Gemeinden sind im Rahmen von Art. 295 Abs. 4 TSV3
 zur Mitwirkung bei der Tierseuchenbekämpfung verpflichtet.
-Die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure
+2 Die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure
 können vom Veterinäramt in Absprache mit dem Kantonalen Laboratorium zur Kontrolle von tierseuchenpolizeilichen Einschränkungen
 im Verkehr mit Lebensmitteln beigezogen werden.
-Die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure
+3 Die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure
 melden dem Veterinäramt im Sinne von Art. 41 Abs. 2 TSV3 Betreiberinnen und Betreiber von Gaststätten und kollektiven Haushaltungen,
 die Küchen- und Speiseabfälle als Tierfutter an Betriebe ohne gültige
 Bewilligung des Veterinäramtes abgeben.
@@ -114,9 +111,12 @@ Kantonale Tierseuchenverordnung
 
 916.22
 
-Die im Amt für Landschaft und Natur zuständige Stelle für die
+4 Die im Amt für Landschaft und Natur zuständige Stelle für die
 Fischerei informiert das Veterinäramt umgehend, falls bei ihr Meldungen über den Verdacht oder Ausbruch einer Fischseuche eingehen.
-Die Strafuntersuchungs- und Gerichtsinstanzen melden dem Veterinäramt Erledigungsentscheide aus Verfahren wegen Verstössen gegen die Tierseuchengesetzgebung.
+5 Die Strafuntersuchungs- und Gerichtsinstanzen melden dem
+Veterinäramt Erledigungsentscheide aus Verfahren wegen Verstössen
+gegen die Tierseuchengesetzgebung.
+
 § 10. Wer einen Markt, eine Ausstellung oder eine ähnliche Ver- Meldepflicht
 anstaltung mit Tieren wie Klauentiere, Pferde, Hunde, Katzen, Kanin- für Märkte und
 chen oder Geflügel durchführen will, meldet dies dem Veterinäramt Ausstellungen
@@ -126,25 +126,21 @@ von wenigen Tieren, sofern die Tiere einer Art aus dem gleichen Betrieb stammen.
 den Art. 246 und 247 TSV3. Das Veterinäramt kann die Sanierung ein- der Schweine
 zelner Bestände anordnen.
 
-II. Tierische Abfälle
-§ 12. Eine Vereinbarung im Sinne von § 8 des Kantonalen Tier- Entsorgung
-seuchengesetzes2 ist auch für die Gemeinden und für Inhaberinnen
-und Inhaber von tierischen Abfällen, die diese nicht selber entsorgen,
-verbindlich.
-§ 13. Wer als Inhaberin oder Inhaber von tierischen Abfällen Einlieferung
-nicht selbst zur Entsorgung verpflichtet ist, liefert diese in die von der
-Gemeinde bezeichnete Sammelstelle ein. Grosstierkörper ab 200 kg
-können der vom Veterinäramt bezeichneten Stelle zur Abholung
-gemeldet werden.
-§ 14. Die Gemeinden erstellen und betreiben allein oder gemein- Zuständigkeit
-sam Sammelstellen für tierische Abfälle und weisen diesen eine Wasen- der Gemeinden
-meisterin oder einen Wasenmeister zur Betreuung zu. Sie können einen
-Sammeldienst für tierische Abfälle einrichten.
-Sie sorgen für den Bau, Erhalt und Betrieb von regionalen Sammelstellen sowie für den ordnungsgemässen Transport der gesammelten tierischen Abfälle in die regionalen Sammelstellen.
-§ 15. Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchen- Kostentragung
-gesetzes2 dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
-
-1. 10. 01 - 34
+II. Sömmerungsvorschriften5
+§ 11 a.5 1 Alle Klauentiere, die zum Zweck der Sömmerung auf GesundheitsWeiden und Alpen getrieben werden, müssen gesund und frei von zustand
+ansteckenden Krankheiten sein.
+2 Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder
+klinische Anzeichen von infektiöser Augenentzündung aufweisen.
+Herden mit hinkenden Schafen sind in den Herkunftsbestand zurückzuweisen, bevor sie sich mit anderen Herden mischen können.
+§ 11 b.5 1 Die auf der Alp verantwortliche Tierhalterin oder der Krankheitsauf der Alp verantwortliche Tierhalter (Alptierhalterin bzw. Alptier- verdacht
+halter) sowie das weitere Alppersonal sind verpflichtet, die Sömmerungstiere gewissenhaft zu beobachten und bei Krankheitsverdacht
+die zuständige Kontrolltierärztin oder den zuständigen Kontrolltierarzt beizuziehen.
+2 Das Alppersonal trifft alle zumutbaren Vorsichtsmassnahmen
+gegen eine Weiterverbreitung von infektiösen Krankheiten.
+§ 11 c.5 Zusätzlich zur Meldepflicht nach Art. 129 TSV3 sind Tiere Absonderungsder Rindergattung, die Anzeichen von Verwerfen zeigen oder ver- pflicht
+worfen haben, sofort von der Herde abzusondern und so lange von der
+Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist.
+1. 10. 07 - 58
 
 3
 
@@ -152,48 +148,52 @@ gesetzes2 dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massg
 
 Kantonale Tierseuchenverordnung
 
-Die Gemeinden verrechnen die ihnen gemäss Absatz 1 anfallenden
-Kosten und diejenigen zur Erhaltung und zum Betrieb der lokalen und
-regionalen Infrastruktur den Inhaberinnen und Inhabern von tierischen
-Abfällen. Sie können auf die vollständige Überwälzung der Entsorgungskosten verzichten, soweit dies im öffentlichen Interesse liegt
-oder wenn daraus ein unverhältnismässiger administrativer Aufwand
-entsteht. Die Kosten für das Abholen von tierischen Abfällen bei
-deren Inhaberinnen und Inhabern werden in jedem Fall verrechnet.
+Transport
 
-III. Entschädigung und Beiträge
-Entschädigung
-für Tierverluste
+§ 11 d.5 Werden Klauentiere mit Fahrzeugen ins Sömmerungsgebiet gebracht, dürfen sie nicht mit Schlacht- oder Handelsvieh aus
+anderen Betrieben zusammen befördert werden. Der Transport darf
+nur in gereinigten und desinfizierten Tiertransportfahrzeugen erfolgen.
 
-§ 16. Tierverluste werden zu 90 Prozent des Schätzungswertes
-abgegolten, soweit der Kanton entschädigungspflichtig ist.
+Begleitdokumente
+und Tierlisten
 
-Schätzung
+§ 11 e.5 1 Die beim Auftrieb der Tiere erhaltenen Begleitdokumente gemäss Art. 12 TSV3 können auch für die Rückführung verwendet werden, sofern die Alptierhalterin oder der Alptierhalter auf dem
+Dokument bestätigt, dass
+a. die Tiere wieder in den Herkunftsbetrieb zurückgehen,
+b. die Aussagen gemäss Ziff. 4 und 5 des Begleitdokuments unverändert zutreffen.
+2 Die beim Auftrieb erhaltenen Tierlisten werden von der Alptierhalterin oder dem Alptierhalter nachgeführt, unterzeichnet und mit
+den Tieren an den Herkunftsbetrieb zurückgegeben.
 
-§ 17. Das Veterinäramt trifft den Schätzungsentscheid. Es kann
-sich dabei auf die Beurteilung der Schätzungsexpertinnen und -experten
-abstützen. Die Eigentümerin oder der Eigentümer der Tiere wird angehört.
-Bienenvölker und Wabenmaterial werden durch die kantonalen
-Bieneninspektorinnen und -inspektoren oder die Bezirksbieneninspektorinnen und -inspektoren geschätzt.
-Ein Rekurs gegen den Schätzungsentscheid hat keine aufschiebende Wirkung auf die Ausmerzung verseuchter oder verdächtiger
-Tiere.
+Tierverkehrsdatenbank
 
-Übernahme
-der Kosten für
-Laboruntersuchungen
+§ 11 f.5 1 Tierbewegungen zum und vom Sömmerungsbetrieb müssen an die Tierverkehrsdatenbank nach Art. 14 TSV3 gemeldet werden, wenn
+a. der Sömmerungsbetrieb auch eine ganzjährige Tierhaltung betreibt
+oder
+b. es sich um Bewegungen von Rindern wegen Verkäufen, Zukäufen,
+Schlachtungen oder Verenden handelt.
+2 Diese Meldepflichten gelten auch für die Sömmerung von Tieren
+im Ausland.
 
-§ 18. Das Veterinäramt übernimmt die Kosten für amtlich angeordnete Untersuchungen sowie für Verdachtsabklärungen im Rahmen
-von bekämpfungspflichtigen Tierseuchen. Es bestimmt im Einzelfall
-oder für einzelne Seuchen generell, ob auch die Kosten für die Untersuchung von zu überwachenden Tierseuchen übernommen werden.
-Das Veterinäramt bestimmt die Laboratorien, in welche die Proben zur Untersuchung auf Tierseuchenerreger einzusenden sind,
-soweit es die Kosten der Untersuchungen trägt.
+Empfehlungen
+des Veterinäramtes
 
-Weitere
-Kostentragung
+§ 11 g.5 Das Veterinäramt veröffentlicht regelmässig und in geeigneter Form Empfehlungen und Hinweise auf die bei der Sömmerung
+und dem Grenzweidegang zu beachtenden gesetzlichen Vorschriften.
 
-§ 19. Das Veterinäramt übernimmt die Kosten für sämtliche von
-ihm erteilten Aufträge wie Probenerhebungen, tierärztliche und andere Untersuchungen, Verrichtungen und Massnahmen im Interesse
-der Prophylaxe und der Bekämpfung von Tierseuchen und anderen
-übertragbaren Krankheiten.
+III. Tierische Abfälle6
+Entsorgung
+
+§ 12. Eine Vereinbarung im Sinne von § 8 des Kantonalen Tierseuchengesetzes2 ist auch für die Gemeinden und für Inhaberinnen
+und Inhaber von tierischen Abfällen, die diese nicht selber entsorgen,
+verbindlich.
+
+Einlieferung
+
+§ 13. Wer als Inhaberin oder Inhaber von tierischen Abfällen
+nicht selbst zur Entsorgung verpflichtet ist, liefert diese in die von der
+Gemeinde bezeichnete Sammelstelle ein. Grosstierkörper ab 200 kg
+können der vom Veterinäramt bezeichneten Stelle zur Abholung
+gemeldet werden.
 
 4
 
@@ -201,17 +201,70 @@ Kantonale Tierseuchenverordnung
 
 916.22
 
-Für die weiteren Aufwendungen im Sinne der Prophylaxe, der
+§ 14. 1 Die Gemeinden erstellen und betreiben allein oder gemein- Zuständigkeit
+sam Sammelstellen für tierische Abfälle und weisen diesen eine der Gemeinden
+Wasenmeisterin oder einen Wasenmeister zur Betreuung zu. Sie können einen Sammeldienst für tierische Abfälle einrichten.
+2 Sie sorgen für den Bau, Erhalt und Betrieb von regionalen Sammelstellen sowie für den ordnungsgemässen Transport der gesammelten tierischen Abfälle in die regionalen Sammelstellen.
+§ 15. 1 Die nicht nach § 10 Abs. 1 des Kantonalen Tierseuchen- Kostentragung
+gesetzes2 dem Tierseuchenfonds belasteten Kosten werden den Gemeinden nach Massgabe der anfallenden Mengen verrechnet.
+2 Die Gemeinden verrechnen die ihnen gemäss Absatz 1 anfallenden Kosten und diejenigen zur Erhaltung und zum Betrieb der lokalen
+und regionalen Infrastruktur den Inhaberinnen und Inhabern von
+tierischen Abfällen. Sie können auf die vollständige Überwälzung der
+Entsorgungskosten verzichten, soweit dies im öffentlichen Interesse
+liegt oder wenn daraus ein unverhältnismässiger administrativer Aufwand entsteht. Die Kosten für das Abholen von tierischen Abfällen bei
+deren Inhaberinnen und Inhabern werden in jedem Fall verrechnet.
+
+IV. Entschädigung und Beiträge6
+§ 16. Tierverluste werden zu 90 Prozent des Schätzungswertes Entschädigung
+für Tierverluste
+abgegolten, soweit der Kanton entschädigungspflichtig ist.
+§ 17. 1 Das Veterinäramt trifft den Schätzungsentscheid. Es kann Schätzung
+sich dabei auf die Beurteilung der Schätzungsexpertinnen und -experten
+abstützen. Die Eigentümerin oder der Eigentümer der Tiere wird angehört.
+2 Bienenvölker und Wabenmaterial werden durch die kantonalen
+Bieneninspektorinnen und -inspektoren oder die Bezirksbieneninspektorinnen und -inspektoren geschätzt.
+3 Ein Rekurs gegen den Schätzungsentscheid hat keine aufschiebende Wirkung auf die Ausmerzung verseuchter oder verdächtiger
+Tiere.
+§ 18. 1 Das Veterinäramt übernimmt die Kosten für amtlich ange- Übernahme
+ordnete Untersuchungen sowie für Verdachtsabklärungen im Rahmen der Kosten für
+von bekämpfungspflichtigen Tierseuchen. Es bestimmt im Einzelfall Laboruntersuchungen
+oder für einzelne Seuchen generell, ob auch die Kosten für die Untersuchung von zu überwachenden Tierseuchen übernommen werden.
+
+1. 10. 07 - 58
+
+5
+
+916.22
+
+Kantonale Tierseuchenverordnung
+
+2 Das Veterinäramt bestimmt die Laboratorien, in welche die Proben
+zur Untersuchung auf Tierseuchenerreger einzusenden sind, soweit es
+die Kosten der Untersuchungen trägt.
+
+Weitere
+Kostentragung
+
+§ 19. 1 Das Veterinäramt übernimmt die Kosten für sämtliche von
+ihm erteilten Aufträge wie Probenerhebungen, tierärztliche und andere Untersuchungen, Verrichtungen und Massnahmen im Interesse
+der Prophylaxe und der Bekämpfung von Tierseuchen und anderen
+übertragbaren Krankheiten.
+2 Für die weiteren Aufwendungen im Sinne der Prophylaxe, der
 Diagnostik, der Behandlung und der Tilgung von Tierseuchen und
 anderen übertragbaren Krankheiten wie Mittel und Verbrauchsmaterialien, Geräte, Fahrzeuge und Aufträge an Dritte, bestimmt das Veterinäramt im Einzelnen, welche Kosten ganz oder teilweise übernommen werden.
-Die Kosten für die tierseuchenpolizeilichen Aufwendungen im
+3 Die Kosten für die tierseuchenpolizeilichen Aufwendungen im
 Zusammenhang mit Importen, Exporten, der Sömmerung, der Winterung, mit Märkten und Ausstellungen sowie mit ähnlichen Vorhaben
 und Veranstaltungen werden nicht vom Veterinäramt übernommen.
-§ 20. Bei Selbstverschulden können die Kosten für tierseuchen- Kostenpolizeiliche Massnahmen den Betroffenen ganz oder teilweise über- übernahme
+
+Kostenübernahme
 der Betroffenen
-bunden werden.
-§ 21. Tierhalterinnen und Tierhalter leisten jährlich folgende Bei- Beiträge
-träge in den Tierseuchenfonds:4
+
+§ 20. Bei Selbstverschulden können die Kosten für tierseuchenpolizeiliche Massnahmen den Betroffenen ganz oder teilweise überbunden werden.
+
+Beiträge
+
+§ 21. 1 Tierhalterinnen und Tierhalter leisten jährlich folgende
+Beiträge in den Tierseuchenfonds:4
 1. Für Haustiere der Rindergattung, Büffel und Bisons,
 älter als 2-jährig
 Fr. 1.80
@@ -232,45 +285,46 @@ Paarhufer, ausgenommen Zootiere
 Fr. –.40
 7. Für Bienen, pro Volk
 Fr. 1.—
-Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
-Berechnungsgrundlage für Klauentiere bildet die Stückzahl am
-Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere
-halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes gemäss Art. 7 TSV3 berechnet.
-Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern Rechnung. Im Einverständnis mit der Tierhalterin oder dem Tierhalter werden die Beiträge von den landwirtschaftlichen Direktzahlungen abgezogen. Die Unkosten, die durch nicht fristgerecht bezahlte Beiträge
-entstehen, werden zusätzlich verrechnet.
+2 Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
 
-1. 10. 01 - 34
-
-5
-
-916.22
+6
 
 Kantonale Tierseuchenverordnung
 
-Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker
-ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
+916.22
 
-IV. Schlussbestimmungen
-Ausführungsbestimmungen
+3 Berechnungsgrundlage für Klauentiere bildet die Stückzahl am
+Stichtag gemäss der jährlichen koordinierten landwirtschaftlichen Betriebsdatenerhebung. Für Betriebe, die am Stichtag keine Klauentiere
+halten und für landwirtschaftlich nicht erfasste Betriebe wird der jährliche Betrag auf Grund des Bestandesregisters des Veterinäramtes
+gemäss Art. 7 TSV3 berechnet.
+4 Das Veterinäramt stellt den Tierhalterinnen und Tierhaltern
+Rechnung. Im Einverständnis mit der Tierhalterin oder dem Tierhalter
+werden die Beiträge von den landwirtschaftlichen Direktzahlungen
+abgezogen. Die Unkosten, die durch nicht fristgerecht bezahlte Beiträge entstehen, werden zusätzlich verrechnet.
+5 Die Bienenzüchtervereine ziehen die Beträge für die Bienenvölker ein und erhalten dafür eine Entschädigung von Fr. –.15 pro Volk.
 
-§ 22. Die Gesundheitsdirektion regelt die Entschädigung der
+V. Schlussbestimmungen6
+§ 22. Die Gesundheitsdirektion regelt die Entschädigung der Ausführungsbestimmungen
 nebenamtlichen Vollzugsorgane der Tierseuchenbekämpfung.
-
-Inkrafttreten
-
-§ 23. Diese Verordnung tritt mit Ausnahme von § 21 Abs. 1–3 am
-1. September 2000 in Kraft. Auf denselben Zeitpunkt werden die Verordnung über die Bekämpfung von Tierseuchen vom 19. Dezember
-1973, die Verordnung über die Entschädigung der Veterinärfunktionäre vom 11. Juli 1990 und die Vollziehungsverordnung zum Gesetz
+§ 23. 1 Diese Verordnung tritt mit Ausnahme von § 21 Abs. 1–3 Inkrafttreten
+am 1. September 2000 in Kraft. Auf denselben Zeitpunkt werden die
+Verordnung über die Bekämpfung von Tierseuchen vom 19. Dezember 1973, die Verordnung über die Entschädigung der Veterinärfunktionäre vom 11. Juli 1990 und die Vollziehungsverordnung zum Gesetz
 über die Viehversicherung und über die Leistungen des Staates an die
 Bekämpfung von Tierseuchen vom 2. Dezember 1973 vom 19. Dezember 1973 aufgehoben.
-§ 21 Abs. 1–3 treten am 1. Januar 2001 in Kraft.
+2 § 21 Abs. 1–3 treten am 1. Januar 2001 in Kraft.
 
 1
 
 OS 56, 246.
-916.21.
+LS 916.21.
 3 SR 916.401.
 4 Fassung gemäss RRB vom 18. Juli 2001 (OS 56, 619). In Kraft seit 1. September 2001.
+5 Eingefügt durch RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
+seit 1. August 2007.
+6 Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
+seit 1. August 2007.
 2
 
-6
+1. 10. 07 - 58
+
+7
