@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/91920/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/91933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
 format: "pdf"
 ---
 
-Adopté le 07.05.1997, entrée en vigueur le 01.08.1997 - Etat au 01.08.2004 (en vigueur)
+Adopté le 07.05.1997, entrée en vigueur le 01.08.1997 - Etat au 01.08.2007 (en vigueur)
 
 RÈGLEMENT
 des gymnases
@@ -21,11 +21,11 @@ du 7 mai 1997
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985, modifiée le 25 juin 1996 A (ci-après: la loi)
+vu la loi sur l'enseignement secondaire supérieur du 17 septembre 1985, modifiée le 25 juin 1996 A(ci-après : la loi)
 vu la loi scolaire du 12 juin 1984, modifiée le 25 juin 1996 B
 vu la loi fédérale sur la formation professionnelle du 19 avril 1978 C
 vu le règlement sur la reconnaissance des certificats de maturité gymnasiale du 16 janvier 1995 D
-vu le préavis du Département de l'instruction publique et des cultes E (ci-après: le département )
+vu le préavis du Département de l'instruction publique et des cultes E(ci-après : le département )
 arrête
 
 Chapitre I
@@ -37,8 +37,7 @@ Champ d'application
 1
 Le présent règlement constitue le règlement d'application de la loi sur l'enseignement secondaire supérieur (ci-après: la loi
 B
-A) ainsi que de la loi scolaire
-pour leurs dispositions applicables aux gymnases.
+A) ainsi que de la loi scolaire pour leurs dispositions applicables aux gymnases.
 2
 
 Les fonctions et les titres qu'il mentionne s'appliquent aussi bien à une femme qu'à un homme.
@@ -77,7 +76,7 @@ Directeur
 a) compétences générales
 1
 Le directeur de l'établissement (ci-après: le directeur) exerce les compétences qui lui sont dévolues par la loi A, la loi
-scolaire B et le présent règlement.
+scolaire Bet le présent règlement.
 2
 
 Il peut déléguer, sous sa responsabilité, une partie de ses compétences à ses collaborateurs.
@@ -149,8 +148,7 @@ La conférence est présidée par le directeur ou un doyen.
 b) attributions
 Art. 11
 1
-La conférence des maîtres exerce les compétences qui lui sont dévolues par la loi A, la loi scolaire B et le présent
-règlement.
+La conférence des maîtres exerce les compétences qui lui sont dévolues par la loi A, la loi scolaire Bet le présent règlement.
 2
 
 Dans ce cadre, elle est l'autorité de décision en matière de promotions, de transferts et d'attribution de titres.
@@ -229,7 +227,7 @@ Conférence des directeurs:
 a) composition
 1
 La conférence des directeurs réunit les directeurs de tous les gymnases, sous la présidence du chef du Service de
-l'enseignement secondaire supérieur et de la formation A ou, par délégation, de l'un d'entre eux.
+l'enseignement secondaire supérieur et de la formation Aou, par délégation, de l'un d'entre eux.
 b) compétences 5
 Art. 19
 1
@@ -338,8 +336,7 @@ L'activité du maître de classe donne lieu à une rétribution ou une décharge
 Art. 29
 Conseil de classe
 1
-Le conseil de classe exerce les compétences qui lui sont dévolues par l'article 95 de la loi scolaire A et le présent
-règlement.
+Le conseil de classe exerce les compétences qui lui sont dévolues par l'article 95 de la loi scolaire Aet le présent règlement.
 2
 
 Il assure au besoin la coordination de l'enseignement et de la discipline dans la classe.
@@ -500,17 +497,17 @@ Les modalités générales sont fixées par la conférence des directeurs.
 
 L'organisation de la session est attribuée à un ou plusieurs établissements.
 
-412.11.1
-
-R. gymnases
-
 Art. 45
 Auditeurs
 1
 Le directeur peut admettre à titre d'auditeur un élève non admissible sans examens aux conditions suivantes:
 – il doit remplir les mêmes conditions d'âge que les autres élèves;
 – l'effectif de la classe permet de le recevoir.
+
+412.11.1
 2
+
+R. gymnases
 
 L'élève auditeur est soumis aux mêmes règles de discipline que les autres élèves.
 
@@ -596,11 +593,6 @@ Notes des bulletins intermédiaires et notes annuelles 5
 Les notes des bulletins intermédiaires établis à la fin du premier et du deuxième trimestre sont les moyennes des notes
 obtenues depuis le début de l'année, dans une discipline, un domaine ou une option pluridisciplinaire. Elles sont exprimées
 au demi-point.
-
-Enseignement secondaire supérieur
-
-412.11.1
-
 2
 
 La note annuelle par discipline, par domaine ou par option pluridisciplinaire est la moyenne des notes obtenues durant
@@ -609,6 +601,11 @@ Art. 55
 Domaines et options pluridisciplinaires 5
 1
 Plusieurs disciplines peuvent être groupées en domaines ou en options pluridisciplinaires.
+
+Enseignement secondaire supérieur
+
+412.11.1
+
 2
 
 Dans ces cas, les moyennes calculées pour les notes des bulletins intermédiaires et les notes annuelles tiennent compte du
@@ -693,10 +690,7 @@ Dans les cas limites ou au vu de circonstances particulières, la conférence de
 la troisième année malgré un redoublement de la première ou de la deuxième année si l'élève n'a pas déjà trois ans de
 retard.
 
-412.11.1
 Chapitre VI
-
-R. gymnases
 
 Travail de maturité, examens finals et titres
 
@@ -705,6 +699,11 @@ Travail de maturité 5
 1
 Selon le calendrier fixé par le directeur, les élèves effectuent un travail de maturité entre le début de la deuxième année et
 la fin du deuxième trimestre de troisième année.
+
+412.11.1
+
+R. gymnases
+
 Art. 65
 Evaluation 5
 1
@@ -777,11 +776,6 @@ normes suivantes:
 – pour les disciplines qui font l'objet d'un examen, la note annuelle et les résultats obtenus à l'examen ont le même poids
 dans le calcul de la note définitive;
 – les notes d'examen et la note définitive sont exprimées au demi-point.
-
-Enseignement secondaire supérieur
-
-412.11.1
-
 Art. 75
 Obtention de la maturité
 1
@@ -794,19 +788,25 @@ Pour obtenir son baccalauréat et sa maturité, le candidat doit avoir:
 
 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
 
+Enseignement secondaire supérieur
+
+412.11.1
+
 Art. 76
-Obtention du diplôme 3, 5
+Obtention du diplôme 3, 5, 7
 1
 Pour obtenir son diplôme, le candidat doit avoir :
-– un total des notes définitives au moins égal à autant de fois 4 points qu'il y a de notes;
-– pas plus de 3 notes définitives inférieures à 4;
-– une somme des écarts à 4 des notes définitives insuffisantes n'excédant pas 3 points (points négatifs), une note
-définitive 1 étant à elle seule éliminatoire;
-– un total des notes d'examen au moins égal à autant de fois 3,5 points qu'il y a d'examens écrits et oraux.
+–
+–
+–
+–
+
+un total des notes définitives au moins égal à autant de fois 4 points qu'il y a de notes ;
+pas plus de 3 notes définitives inférieures à 4 ;
+une somme des écarts à 4 des notes définitives insuffisantes n'excédant pas 2 points (points négatifs) ;
+un total des notes d'examen au moins égal à autant de fois 3,5 points qu'il y a d'examens écrits et oraux.
 2
-
 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
-
 Art. 77
 Echec à l'examen
 1
@@ -873,10 +873,7 @@ L'évaluation finale pour l'obtention du titre est basée sur
 
 Les modalités de prise en compte de ces divers éléments sont fixées par le département.
 
-412.11.1
 SECTION II
-
-R. gymnases
 
 MATURITÉ SPÉCIALISÉE, MENTION SOCIO-PÉDOGOGIQUE 2
 
@@ -893,6 +890,10 @@ délivrés par un établissement reconnu.
 2
 
 Le département peut fixer des conditions supplémentaires relatives à la maîtrise de l'allemand.
+
+412.11.1
+
+R. gymnases
 
 3
 
@@ -967,11 +968,7 @@ Aide financière 2
 Les gymnases allouent une aide financière aux candidats pour les frais occasionnés par le séjour linguistique dans une
 région de langue allemande. Le département en fixe le montant et les modalités d'octroi.
 
-Enseignement secondaire supérieur
-
 Chapitre VIII
-
-412.11.1
 
 Corps enseignant
 
@@ -992,6 +989,11 @@ définissant ces exigences supplémentaires sont fixées par le service.
 
 Une attestation d'équivalence peut être délivrée par le département pour remplacer un titre requis, sur la base d'une
 détermination de sa commission d'équivalence aux titres professionnels pour l'enseignement.
+
+Enseignement secondaire supérieur
+
+412.11.1
+
 Art. 83a
 Titres et conditions exigés pour les directeurs de gymnase 6
 1
@@ -1006,7 +1008,7 @@ Une attestation d'équivalence délivrée par le département peut remplacer un 
 Dans des cas exceptionnels, le département peut accepter des candidatures de personnes dont la pratique professionnelle
 équivaut aux exigences mentionnées à l'alinéa premier.
 Art. 84
-Maîtres auxiliaires et chargés de cours A 5
+Maîtres auxiliaires et chargés de cours A5
 1
 Le département fixe les conditions d'engagement, en tant que maîtres auxiliaires, de personnes non pourvues des titres
 requis.
@@ -1051,24 +1053,20 @@ Lorsqu'un poste est vacant dans un établissement, le directeur demande au servi
 (ci-après : le service) l'ouverture d'un concours, avec l'accord de la conférence des directeurs.
 2
 
-Avant de mettre un poste au concours, le service vérifie que l'article 35a de la loi A a été appliqué.
+Avant de mettre un poste au concours, le service vérifie que l'article 35a de la loi Aa été appliqué.
 
 3
 
 Le service annonce le concours dans la «Feuille des avis officiels du Canton de Vaud», en précisant la nature du poste, les
 titres exigés, les conditions requises (au sens de l'article 83 du présent règlement) et le délai de postulation.
 4
-5
 
 Le service reçoit les dossiers de candidature, les étudie du point de vue de la recevabilité et les transmet au directeur.
 
+5
+
 Le directeur examine les candidatures et propose ou non au service l'engagement d'un candidat après consultation des
 doyens et du chef de file concerné.
-
-412.11.1
-
-R. gymnases
-
 Art. 86a
 
 Premier engagement par contrat de durée déterminée d'une année, puis désignation par contrat de
@@ -1091,6 +1089,11 @@ Art. 88
 Démission des maîtres
 1
 Les démissions sont adressées au département par l'intermédiaire du directeur.
+
+412.11.1
+
+R. gymnases
+
 Art. 88a
 Affectation principale 6
 1
@@ -1146,7 +1149,7 @@ Les dispositions relatives à l'octroi des décharges en fin de carrière sont r
 règlement d'application de la loi scolaire A.
 2
 
-Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a de la loi scolaire B sont réglées par un
+Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a de la loi scolaire Bsont réglées par un
 règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
 Art. 92
 Séances et conférences
@@ -1157,13 +1160,8 @@ précédant la rentrée d'août.
 Art. 92a
 Organisation d'épreuves complémentaires 6
 1
-La possibilité de convoquer les maîtres au sens de l'article 36a de la loi A est limitée aux 10 jours ouvrables précédant la
+La possibilité de convoquer les maîtres au sens de l'article 36a de la loi Aest limitée aux 10 jours ouvrables précédant la
 rentrée scolaire d'août.
-
-Enseignement secondaire supérieur
-
-412.11.1
-
 Art. 93
 Assemblées de maîtres
 1
@@ -1183,13 +1181,17 @@ Dossier personnel 6
 1
 Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet d'un bordereau.
 2
+3
 
 Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité d'engagement.
 
-3
-
 De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il émet; un bordereau
 en est tenu à jour.
+
+Enseignement secondaire supérieur
+
+412.11.1
+
 Art. 95a
 Formation continue personnelle 6
 1
@@ -1257,10 +1259,9 @@ Trimestres et bulletins 5
 1
 L'année scolaire est divisée en trois trimestres. Les bulletins intermédiaires établis à la fin du premier trimestre et à la fin
 du deuxième trimestre et le bulletin annuel sont transmis aux parents.
+2
 
-412.11.1
-
-R. gymnases
+…
 
 Art. 100
 Relations avec les parents
@@ -1280,6 +1281,11 @@ Art. 103
 Période d'enseignement
 1
 La période d'enseignement dure 45 minutes.
+
+412.11.1
+
+R. gymnases
+
 Art. 104
 Journée d'enseignement
 1
@@ -1351,11 +1357,6 @@ Responsabilité de l'établissement
 1
 Le directeur, les doyens et les maîtres assurent le maintien de l'ordre et de la discipline en classe et dans l'établissement.
 Ils sont tenus de faire respecter les règles en vigueur.
-
-Enseignement secondaire supérieur
-
-412.11.1
-
 Art. 114
 Fréquentation 5
 1
@@ -1378,6 +1379,11 @@ Art. 115
 Contrôle
 1
 Les établissements tiennent un contrôle régulier des absences et des arrivées tardives des élèves.
+
+Enseignement secondaire supérieur
+
+412.11.1
+
 Art. 116
 Justification d'absence
 1
@@ -1442,10 +1448,7 @@ au représentant légal.
 
 Une première sanction est suivie, en cas de récidive, d'une sanction plus forte.
 
-412.11.1
 Chapitre XI
-
-R. gymnases
 
 Dispositions financières
 
@@ -1472,6 +1475,11 @@ Art. 126
 Paiement
 1
 L'écolage se paie avant le 30 novembre. Il est en principe dû même si l'élève interrompt ses études.
+
+412.11.1
+
+R. gymnases
+
 Art. 127
 Recouvrement
 1
@@ -1509,18 +1517,24 @@ Entrée en vigueur
 1
 Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 1997.
 
-Historique des modifications (RGY)
+Retour
+
+Table des matières > Aucun résultat
+
+Aucun résultat
+
+Tableau des modifications (RGY)
 
 412.11.1
 
 en vigueur
-Etat au 01.08.2004
+Etat au 01.08.2007
 
-lien vers arborescence systématique
-actes liés
+lien vers actes liés
 
 Règlement des gymnases (RGY)
 lien vers acte en vigueur
+(RA/FAO 1997 176)
 
 du 07.05.1997
 
@@ -1528,92 +1542,7 @@ du 07.05.1997
 Art.
 47
 
-(RA/FAO 1999 555)
-
-(RA/FAO 1997 176)
-
-ev le 01.08.2000
-
-(RA/FAO 1999 555)
-
-modif. en bloc le 30.04.2001
-
-(RA/FAO 2001 175)
-
-historique article
-
-ev le 01.08.2001
-
-(RA/FAO 2001 175)
-
-Alinéa(s)
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-412.11.1-03
-
-modif. en bloc le 18.06.2001
-
-(RA/FAO 2001 271)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.08.2001
-
-(RA/FAO 2001 271)
-
-Alinéa(s)
-Modification
-Modification
-Modification
-Modification
-Modification
-
-412.11.1-04
-
-modif. en bloc le 19.02.2003
-
-(RA/FAO 2003 134)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.03.2003
-
-(RA/FAO 2003 134)
-
-Alinéa(s)
-Introduction
-
-412.11.1-05
-Art.
-14
-19
-19
-35
-
-modif. en bloc le 22.09.1999
-
-Modification
-
+412.11.1-02
 Art.
 C7, S2
 C7, S1
@@ -1626,15 +1555,42 @@ C7, S1
 82f
 82g
 
-Art.
-91a
-
-Entrée en vigueur le 01.08.1997
+modif. en bloc le 30.04.2001
 
 Alinéa(s)
 
-412.11.1-02
+Alinéa(s)
+1
+2
+1
 
+En vigueur le
+
+modif. en bloc le 19.02.2003
+
+412.11.1-05
+Art.
+14
+19
+19
+35
+36
+
+En vigueur le
+
+modif. en bloc le 18.06.2001
+
+Alinéa(s)
+
+412.11.1-04
+Art.
+91a
+
+En vigueur le
+
+Alinéa(s)
+
+412.11.1-03
 Art.
 41
 58
@@ -1642,33 +1598,107 @@ Art.
 60
 76
 
-(RA/FAO 1997 176)
+modif. en bloc le 22.09.1999
+
+Alinéa(s)
+
+En vigueur le
 
 modif. diff. le 12.03.2003
 
+En vigueur le
+
+(RA/FAO 1997 176)
+
+Entrée en vigueur le 01.08.1997
+
+(RA/FAO 1999 555)
+
+ev le 01.08.2000
+
+Etat
+Modification
+
+historique article
+
+(RA/FAO 2001 175)
+
+ev le 01.08.2001
+
+Etat
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+(RA/FAO 2001 271)
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+
+(RA/FAO 2003 134)
+
+Etat
+Introduction
+
 (RA/FAO 2003 173)
+
+Etat
+Modification
+Modification
+Introduction
+Modification
+Modification
+
+(RA/FAO 1999 555)
+
+(RA/FAO 2001 175)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.08.2001
+
+(RA/FAO 2001 271)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.03.2003
+
+(RA/FAO 2003 134)
 
 historique article
 
 ev le 01.08.2003
 
-Alinéa(s)
-1
-2
-
-Modification
-Modification
-Introduction
-Modification
-
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 2003 173)
 
-36
+historique article
+historique article
+historique article
+historique article
+historique article
+
 36
 41
 42
@@ -1702,6 +1732,9 @@ historique article
 99
 99
 114
+
+2,3
+
 120
 120
 
@@ -1720,93 +1753,104 @@ historique article
 1
 2
 
+12.03.2003
+12.03.2003
+12.03.2003
+
 1
 2
 1
 2
-1
-2,3
 
 412.11.1-06
-lien vers version 6
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Introduction
 
 modif. diff. le 17.11.2004
 
-Art. Alinéa(s)
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Introduction
+
+historique article
+historique article
+
+(RA/FAO 2004 843)
+
+ev le 01.08.2004
+
+(RA/FAO 2004 843)
+
+lien vers version 6
+
+Art. Alinéa(s) En
+Etat
+vigueur le
 Modification
 3
 21
@@ -1829,38 +1873,9 @@ Modification
 
 Modification
 
-(RA/FAO 2004 843)
-
-ev le 01.08.2004
-
-(RA/FAO 2004 843)
-
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-
 83a
 
 Introduction
-
-lien historique
-vers article
-article
 
 84a
 
@@ -1870,25 +1885,35 @@ Introduction
 
 Introduction
 
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+historique
+article
+
+30.11.0002 Modification L'entrée en vigueur de cette modification sera fixée ultérieurement et, historique
+dans l'intervalle, le Département de la formation et de la jeunesse et article
+chargé de prendre les mesures transitoires nécessaires (art.3 du
+règlement du 17.11.2004)
+
 84
 
 86
 
-Modification L'entrée en vigueur de cette modification sera fixée ultérieurement et, dans
-l'intervalle, le Département de la formation et de la jeunesse et chargé de
-prendre les mesures transitoires nécessaires (art.3 du règlement du
-17.11.2004)
 Modification
-
-lien historique
-vers article
-article
-lien historique
-vers article
-article
-lien historique
-vers article
-article
 
 86a
 
@@ -1938,132 +1963,150 @@ Introduction
 
 Introduction
 
-lien historique
-vers article
+412.11.1-07
+
+modif. en bloc le 06.02.2008
+
+lien vers version 7
+
+Art.
+
+Alinéa(s)
+
+76
+
+1-2
+
+En vigueur le
+
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
-lien historique
-vers article
+historique
 article
+
+(RA/FAO 15.02.2008)
+lien vers texte FAO
+
+ev le 01.08.2007
+
+(RA/FAO 15.02.2008)
+
+Etat
+Modification
+
+historique article
+historique article
 
 412.11.1
 
 Tableau des commentaires (RGY)
+
+en vigueur
 
 lien vers acte en vigueur
 
 Règlement des gymnases (RGY)
 du 07.05.1997
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
+Comm. C : Abrogée par la loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+Comm. D : Règlement du 16.01.1995 sur la reconnaissance des certiﬁcats de maturité gymnasiale (FAO
+1995, p.3829)
+Comm. E : Actuellement Département de la formation et de la jeunesse
 
 Art. 1
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
+Comm. C : Actuellement Service de l'enseignement secondaire supérieur, de la transition et de l'insertion
 
 Art. 5
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Service de l'enseignement secondaire supérieur, de la transition et de l'insertion
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Service de l'enseignement secondaire supérieur, de la transition et de l'insertion
 
 Art. 23
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 25
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Service de l'enseignement secondaire supérieur, de la transition et de l'insertion
+
 Art. 27
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 29
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 82b
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
 
 Art. 84
 
@@ -2075,66 +2118,66 @@ Art. 86
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
 
 Art. 86a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 
 Art. 88a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 89
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 89b
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 91a
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Règlement du 25.06.1997 d'application de la loi scolaire du 12.06.1984 ( RSV 400.01.1)
+Comm. B : Loi scolaire du 12.06.1984 ( RSV 400.01)
 
 Art. 92a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
 
 Art. 94
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
 
 Art. 95a
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 02.07.2001 de la Haute Ecole Pédagogique ( RSV 419.11.1)
 
 Art. 95b
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
 
 Art. 105
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 17.09.1985 sur l'enseignement secondaire supérieur ( RSV 412.11)
