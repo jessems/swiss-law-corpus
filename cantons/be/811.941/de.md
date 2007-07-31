@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.941"
 title: "Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/105626/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/105632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20160"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 Absatz 1 des Tierschutzgesetzes [SR 455] (TSchG) sowie Artikel 3 Absatz 2 des
 Gesetzes vom 20. Januar 1994 über die Tierseuchenkasse [Aufgehoben durch Kantonales
-Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1] ,
+Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1],
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 Art. 1
@@ -37,56 +37,52 @@ Bernischer Tierärzte festgelegt.
 Art. 3
 Tarife
 Für die tierärztlichen Verrichtungen gelten folgende Tarife:
-1. [Fassung vom
-3. 11. 1999]
+1. [Fassung vom 3. 11. 1999]
 
-Zeit- und Wegentschädigungen der amtlichen Tierärztinnen Taxpunkte
-und Tierärzte
+Zeit- und Wegentschädigungen
+der amtlichen Tierärztinnen und
+Tierärzte
 
-1.1. [Fassung vom Stunde
+Taxpunkte
+
+1.1. [Fassung vom 3. 11. 1999]
+
+Stunde
 
 110
 
-3. 11. 1999]
+1.2. [Fassung vom 3. 11. 1999 .]
 
-1.2. [Fassung vom Kilometer
+Kilometer
 
 0,6
 
-3. 11. 1999 .]
+2. [Fassung vom 3. 11. 1999]
 
-2. [Fassung vom
+Verrichtungen der
+Kontrolltierärztinnen und -tierärzte
 
-Verrichtungen der Kontrolltierärztinnen und -tierärzte
+2.1. [Fassungvom 3. 11. 1999]
 
-3. 11. 1999]
-
-2.1. [Fassungvom Einzelverrichtung
-3. 11. 1999]
--Tuberkulose
+Einzelverrichtung
+–Tuberkulose
 
 21
 42
 
-2.1.1. [Fassung
+2.1.1. [Fassung vom 3. 11. 1999] Marschzeit pro Stunde zusätzlich 100
+2.2. [Fassung vom 3. 11. 1999]
 
-100
-
-Marschzeit pro Stunde zusätzlich
-
-vom 3. 11. 1999]
-
-2.2. [Fassung vom Reihenverrichtungen
-3. 11. 1999]
-- Tuberkulose
-3. [Fassung vom
+Reihenverrichtungen
+– Tuberkulose
 
 16
 32
 
-Amtliche Tätigkeiten, Instruktionskurse
+3. [Fassung vom 3. 11. 1999]
 
-3. 11. 1999]
+Amtliche Tätigkeiten,
+Instruktionskurse
 
 3.1.
 
@@ -106,14 +102,17 @@ Ganztag
 
 350
 
-Bei Beanspruchung ausserhalb der ordentlichen Arbeitszeit
-(20.00 bis 07.00 Uhr sowie an Sonn- und Feiertagen) wird
-ein Zuschlag von 50 Prozent gewährt.
-4. [Fassung vom
+Bei Beanspruchung ausserhalb
+der ordentlichen Arbeitszeit
+(20.00 bis 07.00 Uhr sowie an
+Sonn- und Feiertagen) wird ein
+Zuschlag von 50 Prozent
+gewährt.
+4. [Fassung vom 3. 11. 1999]
 
 Zeugnisse und Berichte
 
-8-15
+8–15
 
 5.
 
@@ -129,17 +128,32 @@ Spezielle Verrichtungen
 
 Blutentnahme
 
-3. 11. 1999]
-
 6.2.
 
+–
+
 erstes Tier
+
+–
+
 jedes weitere
+
+–
+
 Zuchtstier
+
+–
+
 in Schlachtbetrieben
 
 Einzelmilchprobe
--
+–
+
+erstes Tier
+
+–
+
+jedes weitere
 
 11
 6
@@ -148,9 +162,6 @@ Einzelmilchprobe
 
 5
 4
-
-erstes Tier
-jedes weitere
 
 6.3.
 
@@ -179,18 +190,25 @@ Kotentnahme/Tupferproben
 10
 10
 
--
+–
 
 erstes Tier
+
+–
+
 jedes weitere
+
+–
+
 Sammelkotproben
+
+–
+
 Schlepptupfer
 
 6.7.
 
-Tuberkulinisierung inkl. Kontrolle
-
-7
+Tuberkulinisierung inkl. Kontrolle 7
 
 6.8.
 
@@ -202,7 +220,7 @@ Injektion
 
 Sektion
 
-25-70
+25–70
 
 6.10.
 
@@ -211,16 +229,26 @@ Sektionsbericht
 6
 nach Aufwand
 
-6.11. [Eingefügt
+–
 
 Formular
+
+–
+
 ausführlich
+
+6.11. [Eingefügt am 3. 11. 1999]
 
 Euthanasie Grosstiere
 
 25
 
-am 3. 11. 1999]
+7. [Eingefügt am 23. 5. 2007]
+
+Verhaltensüberprüfung von
+Hunden pro Stunde
+
+110
 
 Art. 4
 Aufhebung eines Erlasses
@@ -229,11 +257,15 @@ Art. 5
 Inkrafttreten
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1994 in Kraft.
 Bern, 24. August 1994
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang
-24. 8. 1994 V BAG 94-87, in Kraft am 1. 1. 1994
-
+24.8.1994 V
+BAG 94–87, in Kraft am 1. 1. 1994
 Änderungen
-3. 11. 1999 V Kantonale Tierseuchenverordnung, BAG 99-96 (Art. 33), in Kraft am 1. 1. 2000
+3.11.1999 V
+Kantonale Tierseuchenverordnung, BAG 99–96 (Art. 33), in Kraft am 1. 1. 2000
+23.5.2007 EV
+zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
