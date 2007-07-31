@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.330"
 title: "Ordnung für das Bachelorstudium Medizin an der Medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/15572/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/15574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3655"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Einzelheiten der Vertiefungsrichtungen sind in der Wegleitung geregelt.
 SG 440.110.
 
 1
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.330
 
@@ -127,18 +127,20 @@ Alle Studienangelegenheiten, die nicht in diesen speziellen Verordnungen geregel
 Bestehen des Bachelorstudiums Medizin
 § 9. Das Bachelorstudium Medizin ist bestanden, wenn im Studiengang 180 Kreditpunkte erworben sind.
 
+iii. leistungsüberprüfungen
+Erwerb von Kreditpunkten
+§ 10. Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
+einmal Kreditpunkte vergeben werden.
+
 3
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.330
 
 Fakultäten
 
-iii. leistungsüberprüfungen
-Erwerb von Kreditpunkten
-§ 10. Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
-einmal Kreditpunkte vergeben werden.
 2
+
 Kreditpunkte werden vergeben für:
 a) Schriftliche Prüfung
 b) Objektiv strukturiertes klinisches Examen (OSCE)
@@ -153,18 +155,26 @@ Für den Übertritt in das nächste Studienjahr ist der Erwerb von
 6
 Näheres zu den Prüfungsangelegenheiten regeln die in § 1 Abs. 3 genannten eidgenössischen Erlasse.
 Leistungsbewertung
-§ 11. Studentische Leistungen werden entweder mit bestanden /
+§ 11.2) Studentische Leistungen werden entweder mit bestanden /
 nicht bestanden («pass»/«fail») oder mit einer Note bewertet.
 2
 Die Notenskala reicht von 1,0 bis 6,0. Die Noten 4,0 bis 6,0 bezeichnen genügende, die Noten 1,0 bis 3 ungenügende Leistungen.
 3
 Die einzelnen Noten entsprechen den folgenden Wertungen:
+ECTS Note A
 6,0 ausgezeichnet
+ECTS Note B
+5,5 sehr gut
+ECTS Note C
 5,0 gut
+ECTS Note D
+4,5 befriedigend
+ECTS Note E
 4,0 genügend
+ECTS Note F
 3,0 ungenügend
-2,0 schlecht
-1,0 sehr schlecht
+ECTS Note FX 2,0 schlecht
+ECTS Note FX 1,0 sehr schlecht
 Bachelorurkunde
 § 12. Wer das Bachelorstudium Medizin erfolgreich abgeschlossen
 hat, erhält nach Vorlage der Eidg. Prüfungsausweise der 3 Studienjahre
@@ -179,7 +189,12 @@ sowie die erzielten Noten.
 Diploma Supplement
 § 13. Die Heimfakultät stellt den Studierenden ein Diploma Supplement aus.
 
+2)
+
 4
+
+§ 11 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 23. 4. 2007 (wirksam
+seit 1. 8. 2007, publiziert am 8. 8. 2007).
 
 Med. Fakultät: BachelorO
 
@@ -208,7 +223,7 @@ dass das Gesamtergebnis der Beurteilungen eines Studienjahres von
 der Ortspräsidentin bzw. dem Ortspräsidenten mittels Verfügung mitgeteilt wird. Gegen diese Verfügung kann beim Bundesamt für Gesundheit, Sektion Medizinalprüfungen, 3003 Bern, Beschwerde eingereicht werden.
 
 5
-1. 10. 2006 74
+1. 10. 2007 77
 
 446.330
 
