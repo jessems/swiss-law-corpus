@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.515"
 title: "Verordnung über die kantonalen Fachmittelschulen mit Fachmaturität"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/115308/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21135"
 format: "pdf"
 ---
@@ -288,10 +288,10 @@ Art. 28
 Tâches de la direction de l’école
 1 Les tâches et les compétences de la direction d’école sont régies par l’article 18 de la loi du 17 février
 
-1986 sur l’Ecole du degré diplôme et par l’ordonnance du 21 décembre 1994 sur le statut du personnel
-enseignant (OSE) [RSB 430.251.0] . Les attributions, les compétences et les domaines de responsabilité
-individuels doivent être définis dans le règlement scolaire ainsi que dans les descriptifs de poste des
-directions d’école. [Teneur du 15. 6. 2005]
+1986 sur l’Ecole du degré diplôme et par l’ordonnance du 28 mars 2007 sur le statut du corps enseignant
+(OSE) [RSB 430.251.0] . Les attributions, les compétences et les domaines de responsabilité individuels
+doivent être définis dans le règlement scolaire ainsi que dans les descriptifs de poste des directions
+d’école. [Teneur du 28. 3. 2007]
 2 La direction de l’école
 
 a
@@ -320,12 +320,12 @@ veille à la protection et à la sécurité des données dans l’école.
 Art. 28a [Introduit le 15. 6. 2005]
 Administration d’école
 La direction d’école définit en fonction des besoins de l’école les tâches spéciales relevant de
-l’administration de l’école selon l’article 29a OSE. Elle définit les tâches spéciales à accomplir dans des
-descriptifs de poste.
+l’administration de l’école selon l’article 90 [Teneur du 28. 3. 2007] OSE [RSB 430.251.0] . Elle définit les
+tâches spéciales à accomplir dans des descriptifs de poste.
 Art. 28b [Introduit le 15. 6. 2005]
 Pools
 Les détails relatifs au pool de direction d’école, au pool général et au pool informatique visés aux articles
-30 à 32 OSE [RSB 430.251.0] sont réglés dans l’annexe.
+91 à 93 [Teneur du 28. 3. 2007] OSE [RSB 430.251.0] sont réglés dans l’annexe.
 8. Commissions scolaires
 Art. 29
 Composition, formation et perfectionnement
@@ -585,7 +585,7 @@ Art. 46
 Emolument d’examen
 1 L’émolument d’examen est fixé dans l’ordonnance du 22 février 1995 fixant les émoluments de
 
-l’administration cantonale (ordonnance sur les émoluments; OEmo)[RSB 154.21].
+l’administration cantonale (ordonnance sur les émoluments; OEmo) [RSB 154.21].
 2 L’émolument d’examen est remboursé si le candidat ou la candi-date a retiré son inscription au moins
 
 deux semaines avant le début des épreuves écrites en présentant un certificat médical ou d’autres justes
@@ -1101,3 +1101,5 @@ ROB 06–85; en vigueur dès le 1. 8. 2006
 Dispostions transitoires
 Les dispositions légales en vigueur sont applicables aux élèves dont la formation a débuté en été 2004 ou
 2005.
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
