@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/525"
 title: "Verordnung vom 26. September 2003 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV)"
 short: "BinfV"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20031001-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Bundesverwaltung
 172.010.58
 
 (Bundesinformatikverordnung, BinfV)
-vom 26. September 2003 (Stand am 21. Oktober 2003)
+vom 26. September 2003 (Stand am 1. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -54,7 +54,8 @@ andere Bundesbehörden;
 c.
 
 Organisationen und Personen des öffentlichen oder privaten Rechts, die
-nicht der Bundesverwaltung angehören, aber mit Verwaltungsaufgaben betraut sind (Art. 2 Abs. 4 RVOG);
+nicht der Bundesverwaltung angehören, aber mit Verwaltungsaufgaben
+betraut sind (Art. 2 Abs. 4 RVOG);
 
 d.
 
@@ -71,7 +72,6 @@ SR 172.010
 1
 
 172.010.58
-
 Art. 3
 
 Organisation der Bundesverwaltung
@@ -105,31 +105,39 @@ das Informatikcontrolling.
 waltung die mittelfristigen Ziele, Grundsätze und Methoden für den Einsatz der IKT
 in der Bundesverwaltung fest.
 3 Die Informatikprozesse legen fest, wie Informatikaufgaben erfüllt werden.
-4 Die Informatikarchitekturen und –standards, einschliesslich der Sicherheitsarchi-
-
-tektur und der Sicherheitsstandards, bestimmen den technischen und organisatorischen Rahmen für die Informatiksysteme, insbesondere die Anforderungen an deren
+4 Die Informatikarchitekturen und –standards, einschliesslich der Sicherheitsarchitektur und der Sicherheitsstandards, bestimmen den technischen und organisatorischen Rahmen für die Informatiksysteme, insbesondere die Anforderungen an deren
 Interoperabilität und Wirtschaftlichkeit.
-5 Die Informatiksicherheit umfasst Massnahmen zum Schutz der Integrität und
+5 Die
+
+Informatiksicherheit umfasst Massnahmen zum Schutz der Integrität und
 Verfügbarkeit der Informatiksysteme sowie zum Schutz der Vertraulichkeit, Integrität, Verfügbarkeit und Nachweisbarkeit der Daten, die in diesen Systemen gespeichert, verarbeitet und übertragen werden.
+
 6 Das Informatikcontrolling umfasst die Beschaffung, Aufbereitung, Prüfung und
 
 Interpretation von Informationen zur Steuerung des IKT-Einsatzes.
 7 Eine Querschnittsleistung ist eine vom Informatikrat des Bundes (IRB) als solche
 
 bezeichnete IKT-Leistung, die allen Leistungsbezügern vom gleichen Leistungserbringer erbracht wird.
-8 Ein Informatikprogramm umfasst mehrere koordinierte Informatikprojekte mit
+8 Ein
+
+Informatikprogramm umfasst mehrere koordinierte Informatikprojekte mit
 gemeinsamer Zielsetzung.
-9 Die Informationssicherung umfasst Massnahmen zum Schutz der kritischen Infrastrukturen wie Energieversorgung, Logistik, Gesundheitswesen.
-10 Ein Informatik-Kompetenzzentrum ist eine Stelle, die zu einem bestimmten Fachoder Sachgebiet überdepartemental umfassende IKT-Leistungen (Beratung, Konzeption, Realisierung, Betrieb und Support) anbietet.
+
+9 Die Informationssicherung umfasst Massnahmen zum Schutz der kritischen Infra-
+
+strukturen wie Energieversorgung, Logistik, Gesundheitswesen.
+10 Ein Informatik-Kompetenzzentrum ist eine Stelle, die zu einem bestimmten Fach-
+
+oder Sachgebiet überdepartemental umfassende IKT-Leistungen (Beratung, Konzeption, Realisierung, Betrieb und Support) anbietet.
 
 2. Abschnitt: Grundsätze des IKT-Managements
 Art. 4
 
 Ziele
 
-1 Die IKT wird so eingesetzt, dass sie die Geschäftsprozesse der Verwaltungsein-
+1 Die IKT wird so eingesetzt, dass sie die Geschäftsprozesse der Verwaltungseinhei-
 
-heiten optimal unterstützt.
+ten optimal unterstützt.
 2 Der IKT-Einsatz orientiert sich an den Grundsätzen der Zweckmässigkeit, Wirt-
 
 schaftlichkeit und Benutzerorientierung.
@@ -198,6 +206,7 @@ Berichts- und Meldewesen
 ser Verordnung melden dem Informatikstrategieorgan des Bundes (ISB) Ereignisse,
 welche die Sicherheit von Schutzobjekten betreffen.
 2 Die Departemente und die Bundeskanzlei berichten dem ISB zum Jahresende über
+
 den Stand der Umsetzung von Sicherheitsmassnahmen.
 3 Das ISB orientiert den IRB.
 
@@ -221,7 +230,6 @@ in Krisen, die durch schwerwiegende Störungen der Informationsstruktur ausgelö
 werden.
 3 Der oder die Delegierte für die Informatikstrategie führt den Vorsitz.
 4 Der Sonderstab gibt sich ein Geschäftsreglement, in dem die Einzelheiten seiner
-
 Organisation und seiner Arbeit geregelt sind.
 
 2. Kapitel: Organisation und Zuständigkeiten
@@ -258,6 +266,7 @@ entsenden können.
 
 send ist.
 5 Er entscheidet mit einfachem Mehr der anwesenden stimmberechtigten Mitglieder.
+
 Der oder die Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gibt er oder sie
 den Stichentscheid.
 6 Mitglieder des IRB mit beratender Stimme sind:
@@ -373,7 +382,6 @@ an Programm- oder Projektorganisationen.
 5
 
 172.010.58
-
 Art. 14
 
 Organisation der Bundesverwaltung
@@ -435,6 +443,8 @@ Organisation des A-IS
 der Departemente und der Bundeskanzlei.
 2 Mitglieder mit beratender Stimme sind der Vertreter oder die Vertreterin:
 
+6
+
 a.
 
 der Eidgenössischen Finanzkontrolle;
@@ -459,25 +469,22 @@ f.
 
 des Bundesamtes für Bauten und Logistik (BBL);
 
-g.
-
-des Eidgenössischen Datenschutzbeauftragten.
-
-3 Der A-IS wird von dem oder der Informatiksicherheitsbeauftragten des Bundes
-
-geleitet.
-
-6
-
 Bundesinformatikverordnung
+
+g.
 
 172.010.58
 
+des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten2;
+
+h.3 der Koordinationsstelle für den Informationsschutz im Bund.
+3 Der A-IS wird von dem oder der Informatiksicherheitsbeauftragten des Bundes
+
+geleitet.
 4 Er tritt periodisch oder nach Weisung des IRB oder auf Antrag eines Mitglieds
 
 zusammen. Er kann auch auf dem Korrespondenzweg (auch elektronisch) entscheiden.
 5 Die Beschlüsse des A-IS sind gültig, wenn sich die Mehrheit der Mitglieder an der
-
 Abstimmung beteiligt.
 6 Der A-IS entscheidet mit einfachem Mehr der stimmenden Mitglieder. Der oder
 
@@ -491,9 +498,10 @@ Aufgaben des A-IS
 
 1 Der A-IS berät den IRB in Fragen der Informatiksicherheit.
 2 Er nimmt zuhanden des IRB Stellung zu Weisungen über die Informatiksicherheit.
-3 Er entscheidet über Anträge der Departemente, der Bundeskanzlei und der Verwaltungseinheiten bezüglich der Vergabe von sicherheitsrelevanten Rechten und
-Mandaten, insbesondere im Zusammenhang mit Firewalls, Zugriffsrechten und
-Privilegien.
+3 Er entscheidet über Anträge der Departemente, der Bundeskanzlei und der Verwal-
+
+tungseinheiten bezüglich der Vergabe von sicherheitsrelevanten Rechten und Mandaten, insbesondere im Zusammenhang mit Firewalls, Zugriffsrechten und Privilegien.
+3bis Er koordiniert seine Tätigkeit mit der Koordinationsstelle für den Informationsschutz im Bund.4
 4 Er bringt dem IRB seine Entscheide umgehend zur Kenntnis.
 
 2. Abschnitt: Leistungsbezüger
@@ -506,7 +514,24 @@ Grundsätze
 
 Beschlüsse des IRB und der Departemente beziehungsweise der Bundeskanzlei in
 ihrem Zuständigkeitsbereich verantwortlich.
+
+2
+3
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
+(SR 510.411).
+Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
+(SR 510.411).
+
+7
+
+172.010.58
 Art. 19
+
+Organisation der Bundesverwaltung
 
 Aufgaben der Leistungsbezüger
 
@@ -519,12 +544,6 @@ ab und erstellen ein Portfolio ihrer Studien, Projekte und Anwendungen (Informat
 3 Sie gewährleisten durch ein geeignetes Controlling, dass den übergeordneten Stel-
 
 len jederzeit die erforderlichen Führungs- und Steuerungsinformationen zur Verfügung stehen.
-
-7
-
-172.010.58
-
-Organisation der Bundesverwaltung
 
 3. Abschnitt: Interne Leistungserbringer
 Art. 20
@@ -546,7 +565,9 @@ Aufgaben der internen Leistungserbringer
 
 tungen gemäss den entsprechenden Projekt- und Leistungsvereinbarungen.
 2 Sie führen eine Kosten- und Leistungsrechnung (KLR).
-3 Sie können im Einverständnins mit ihrem Departement ihre Leistungen auch anderen Verwaltungseinheiten und bundesnahen Institutionen mit öffentlicher Zweckbestimmung anbieten.
+3 Sie können im Einverständnis mit ihrem Departement ihre Leistungen auch ande-
+
+ren Verwaltungseinheiten und bundesnahen Institutionen mit öffentlicher Zweckbestimmung anbieten.
 4 Die internen Leistungserbringer führen ein Sachinventar der IKT-Mittel. Sie stel-
 
 len dieses dem ISB zur Verfügung.
@@ -554,11 +575,13 @@ Art. 22
 
 Organisation der Informatikbetreiberkonferenz (IBK)
 
-1 Die Informatikbetreiberkonferenz (IBK) setzt sich aus je einem namentlich be-
+1 Die
 
-zeichneten Vertreter oder einer namentlich bezeichneten Vertreterin der internen
+Informatikbetreiberkonferenz (IBK) setzt sich aus je einem namentlich
+bezeichneten Vertreter oder einer namentlich bezeichneten Vertreterin der internen
 Leistungserbringer der Departemente und der Bundeskanzlei als stimmberechtigten
 Mitgliedern zusammen.
+
 2 Der Direktor oder die Direktorin des Bundesamtes für Informatik und Telekom-
 
 munikation (BIT) führt den Vorsitz.
@@ -567,6 +590,12 @@ munikation (BIT) führt den Vorsitz.
 Verordnung und die darauf gestützten Vorschriften und Vorgaben einzuhalten, einen
 stimmberechtigten Vertreter oder eine stimmberechtigte Vertreterin in die IBK
 entsenden können.
+8
+
+Bundesinformatikverordnung
+
+172.010.58
+
 4 Mitglieder mit beratender Stimme sind der Vertreter oder die Vertreterin:
 
 a.
@@ -580,15 +609,10 @@ des BBL.
 5 Die IBK ist beschlussfähig, wenn die Mehrheit der stimmberechtigten Mitglieder
 
 anwesend ist.
-6 Sie entscheidet mit einfachem Mehr der anwesenden Mitglieder. Der oder die Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gibt er oder sie den Stichentscheid.
+6 Sie entscheidet mit einfachem Mehr der anwesenden Mitglieder. Der oder die Vor-
 
-8
-
-Bundesinformatikverordnung
-
+sitzende stimmt nicht mit. Bei Stimmengleichheit gibt er oder sie den Stichentscheid.
 Art. 23
-
-172.010.58
 
 Aufgaben der IBK
 
@@ -608,9 +632,9 @@ Verfahren
 
 1 Das Verfahren zum externen Bezug von IKT-Leistungen richtet sich nach dem
 
-Bundesgesetz vom 16. Dezember 19942 über das öffentliche Beschaffungswesen
+Bundesgesetz vom 16. Dezember 19945 über das öffentliche Beschaffungswesen
 (BoeB) und der zugehörigen Verordnung sowie nach der Verordnung vom
-14. Dezember 19983 über das Immobilienmanagement und die Logistik des Bundes.
+14. Dezember 19986 über das Immobilienmanagement und die Logistik des Bundes.
 Das BBL erlässt in Absprache mit dem ISB spezifische Weisungen.
 2 Interne Leistungserbringer sind keine Anbieter im beschaffungsrechtlichen Sinn.
 
@@ -627,16 +651,8 @@ Musterverträge
 Der Auftraggeber orientiert sich für den externen Bezug von IKT-Leistungen an den
 bestehenden Musterverträgen.
 
-5. Abschnitt: Die Informatikrevision
-Art. 26
-1 Die Informatikrevision erfolgt nach den Grundsätzen der Finanzaufsicht im Bund.
-2 Sie wird von der Eidgenössischen Finanzkontrolle wahrgenommen.
-3 Der IRB, die Departemente und die Bundeskanzlei können der Finanzkontrolle
-
-einzelne Gegenstände zur Informatikrevision vorschlagen.
-
-2
-3
+5
+6
 
 SR 172.056.1
 SR 172.010.21
@@ -646,6 +662,13 @@ SR 172.010.21
 172.010.58
 
 Organisation der Bundesverwaltung
+
+5. Abschnitt: Die Informatikrevision
+Art. 26
+1 Die Informatikrevision erfolgt nach den Grundsätzen der Finanzaufsicht im Bund.
+2 Sie wird von der Eidgenössischen Finanzkontrolle wahrgenommen.
+3 Der IRB, die Departemente und die Bundeskanzlei können der Finanzkontrolle
+einzelne Gegenstände zur Informatikrevision vorschlagen.
 
 3. Kapitel: Schlussbestimmungen
 Art. 27
@@ -664,7 +687,6 @@ Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 Bundesinformatikverordnung
 
 172.010.58
-
 Anhang
 (Art. 27)
 
@@ -673,17 +695,17 @@ I
 Die nachstehenden Erlasse werden aufgehoben:
 1.
 
-Bundesinformatikverordnung vom 23. Februar 20004;
+Bundesinformatikverordnung vom 23. Februar 20007;
 
 2.
 
-Weisungen des Bundesrates vom 23. Februar 20005 über die Informatik und
+Weisungen des Bundesrates vom 23. Februar 20008 über die Informatik und
 Telekommunikation in der Bundesverwaltung.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 11. Dezember 20006 für
+1. Organisationsverordnung vom 11. Dezember 20009 für
 das Eidgenössische Finanzdepartement
 Art. 8
 ...
@@ -692,15 +714,15 @@ Art. 21
 Art. 22
 ...
 
-2. Verordnung vom 30. Juni 19937 über die Organisation
+2. Verordnung vom 30. Juni 199310 über die Organisation
 der Bundesstatistik
 Art. 10 Abs. 2
 ...
 
-4
-5
-6
 7
+8
+9
+10
 
 [AS 2000 1227]
 [BBl 2000 2853]
@@ -713,33 +735,34 @@ SR 431.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Organisation der Bundesverwaltung
 
-3. Verordnung vom 13. Januar 19998
+3. Verordnung vom 13. Januar 199911
 über die Eidgenössische Volkszählung 2000
 Art. 25 Abs. 3
 ...
 
-4. Verordnung vom 30. Juni 19939 über das Betriebs- und
+4. Verordnung vom 30. Juni 199312 über das Betriebs- und
 Unternehmensregister
 Art. 15
 ...
 
-5. Landwirtschaftliche Datenverordnung vom 7. Dezember 199810
+5. Landwirtschaftliche Datenverordnung vom 7. Dezember 199813
 Art. 19
 ...
 
-6. Verordnung vom 16. März 199811 über die Meldestelle
+6. Verordnung vom 16. März 199814 über die Meldestelle
 für Geldwäscherei
 Art. 17 Abs. 1
 ...
 
-8
-9
-10
 11
+12
+13
+14
 
 12
 
 SR 431.112.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 431.903. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 919.117.71. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1998 905, 2000 1227 Anhang Ziff. II 18, 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111
+Art. 19 Ziff. 2 4362. AS 2004 4181 Art. 30]
