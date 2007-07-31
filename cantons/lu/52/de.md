@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/52980/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/52981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -1614,12 +1614,11 @@ Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienstst
 keinen Anspruch auf Vergütung der Überstunden. 23
 3
 
-Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe,
-Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen vom 23. März 1999 24 , darf die
-zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4
-bewilligen. § 15 Absatz 5 gilt sinngemäss. 23
-4
+4 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe,
 
+Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der
+schulischen Dienste vom 2. Mai 2005 24 , darf die zuständige Behörde die Vergütung eines positiven
+Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss. 24a
 § 80
 
 Entlastungen
@@ -1766,6 +1765,7 @@ Dienste auf den 1. August 2006 in Kraft.
 23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze
 3 und 4 wurden eingefügt.
 24 SRL Nr. 74
+24a Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 25 SRL Nr. 497
 26 SRL Nr. 854a
 27 K 1989 1378 und G 1990 77 (SRL Nr. 52)
@@ -1805,14 +1805,28 @@ Lehrpersonen für das Fach Sport
 
 –
 
-Lehrpersonen in Halbklassen-,
-Gruppen- und Einzelunterricht für
-die Fächer Technisches Gestalten
-und Hauswirtschaft
-Lehrpersonen in Halbklassen-,
-Gruppen- und Einzelunterricht
+29 Lektionen zu 45
+Minuten
+29 Lektionen zu 45
+Minuten
+28 Lektionen zu 45
+Minuten
+
+29 Lektionen zu 45
+Minuten
+Lehrpersonen in
+29 Lektionen zu 45
+Halbklassenunterricht für die Fächer Minuten 2
+Technisches Gestalten und
+Hauswirtschaft
+Lehrpersonen in Gruppen- und
+29 Lektionen zu 45
+Einzelunterricht
+Minuten 2
 Lehrpersonen für Integrative
+29 Lektionen zu 45
 Förderung auf Primar- und
+Minuten
 Kindergartenstufe und auf
 Sekundarstufe I
 Für Fachpersonen der schulischen
@@ -1822,21 +1836,6 @@ Bezugspersonen 75 Prozent der
 Normalarbeitszeit.
 
 Entlastung für Klassenlehrpersonen
-
-29 Lektionen zu 45
-Minuten
-29 Lektionen zu 45
-Minuten
-28 Lektionen zu 45
-Minuten
-29 Lektionen zu 45
-Minuten
-29 Lektionen zu 45
-Minuten 2
-29 Lektionen zu 45
-Minuten
-29 Lektionen zu 45
-Minuten
 
 1 Lektion pro Woche
 
@@ -1881,33 +1880,28 @@ C. Kantonale Schulen der Sekundarstufe II 4
 
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
-–
-
-–
-–
-–
-–
-–
 
 Lehrpersonen in den Fächern
 Instrumentalunterricht und
 Sologesang an Gymnasien
+–
 Lehrpersonen in den Fächern
 Instrumentalunterricht und
-Sologesang an Seminaren, an
-Gymnasien mit Schwerpunkt-,
-Ergänzungs- oder Grundlagenfach
-Musik im Hinblick auf die
-Musikmatura
+Sologesang an Gymnasien mit
+Schwerpunkt-, Ergänzungs- oder
+Grundlagenfach Musik im Hinblick
+auf die Musikmatura
+–
 Lehrpersonen für den Unterricht in
 Brückenangeboten
+–
 Lehrpersonen für das Fach Sport an
 Gymnasien, Fachmittelschulen und
 Berufsfachschulen
-Lehrpersonen für die Fächer Sport
-und Werken an Seminaren
+5. Strich 5
+–
 Lehrpersonen an Berufsfachschulen
-
+–
 –
 
 Lehrpersonen an
@@ -1918,35 +1912,27 @@ Lehrpersonen an Fachmittelschulen
 
 Lehrpersonen an Gymnasien
 
+10. Strich 5
 –
-
-Lehrpersonen an Seminaren für
-Primarlehrpersonen
 Lehrpersonen an der
 Maturitätsschule für Erwachsene
-
-–
 
 331/2 Lektionen zu 45
 Minuten
 311/2 Lektionen zu 45
-Minuten
+Minuten 5
 
-271/2 Lektionen zu 45
-Minuten
+28 Lektionen zu 45
+Minuten 5
 251/2 Lektionen zu 45
 Minuten
 241/2 Lektionen zu 45
 Minuten
-241/2 Lektionen zu 45
-Minuten
 231/2 Lektionen zu 45
 Minuten
 231/2 Lektionen zu 45
 Minuten
 231/2 Lektionen zu 45
-Minuten
-221/2 Lektionen zu 45
 Minuten
 201/2 Lektionen zu 45
 Minuten
@@ -1987,11 +1973,14 @@ Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt f�
 Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für
 die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 2
-Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
 3
 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 4
 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+5
+Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173), wurden die Striche 2
+und 3 neu gefasst und die Striche 5 und 10 aufgehoben.
 
 Anhang 2
 
@@ -2204,7 +2193,8 @@ Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).
 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 
-Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002 (G 2002 342)
+Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24.
+September 2002 (G 2002 342)
 Nr. der
 Änderung
 
@@ -2267,18 +2257,23 @@ G 2006 91
 
 7.
 8.
+9.
 
+Änderung
 Änderung
 Änderung
 
 1. 12. 06
 15. 5. 07
+29. 5. 07
 
+—
 —
 —
 
 G 2006 377
 G 2007 57
+G 2007 173
 
 §5
 Ingress
@@ -2290,6 +2285,7 @@ Ingress
 § 9a
 § 41
 §§ 44, 45
+§ 79, Anhang 1
 
 geändert
 geändert
@@ -2299,6 +2295,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
