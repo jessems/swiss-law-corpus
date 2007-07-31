@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.112"
 title: "Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten"
 lang: "de"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/68655/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13398"
 format: "pdf"
 ---
@@ -37,7 +37,6 @@ Die Schutzbestimmungen gelten für das ganze Kantonsgebiet.
 
 Der Pflanzenschutz nach Art. 4 und 5 dieser Ausführungsbestimmungen
 gilt nicht für Gärten und Parkanlagen.
-
 3
 
 Ergänzende Schutzbestimmungen in
@@ -56,14 +55,12 @@ Vollständig geschützte Tierarten
 
 In Ergänzung zu den durch die Jagd- und Fischereigesetzgebung
 geschützten Tiere dürfen die im Anhang 1 aufgeführten Tierarten weder
-vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven, sowie
+vernichtet noch aus ihrem Lebensraum entfernt werden. Eier, Larven sowie
 Nester sind in den Schutz eingeschlossen.
-
 2
 
 Ist das Entfernen geschützter Tierarten unumgänglich, so hat dies in
-Absprache mit der kantonalen Fachstelle für Natur- und Landschaftsschutz
-zu erfolgen.
+Absprache mit dem Amt für Wald und Raumentwicklung5 zu erfolgen.
 Art. 4
 
 Vollständig geschützte Pflanzenarten
@@ -75,33 +72,31 @@ Art. 5
 Teilweise geschützte Pflanzenarten
 
 1
-
 Von den im Anhang 3 aufgeführten Pflanzenarten dürfen ausserhalb von
 Pflanzenschutzgebieten höchstens Sträusse von fünf Stück gesammelt
 werden, wenn die Art am betreffenden Standort häufig vorkommt.
-
 2
 
 Das Ausgraben der im Anhang 3 aufgeführten Arten ist untersagt.
 
 Art. 6
-1
 
 Besondere Schutzvorschriften
 
+1
 Schilf, See- und Teichrosen im Ufer- beziehungsweise Wasserbereich von
 Gewässern dürfen weder ausgegraben, überschüttet noch bedeckt, bedüngt
 oder auf andere Weise vernichtet werden.
-
-AB über geschützte Tier- und Pflanzenarten
-
-786.112
-
 2
 
 Das Befahren dieser Pflanzenbestände mit Booten oder Sportgeräten ist
 verboten.
+
+AB über geschützte Tier- und Pflanzenarten
+
 Art. 7
+
+786.112
 
 Übergangsbestimmung
 
@@ -114,7 +109,7 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss betreffend den Schutz der Weinbergschnecke
-vom 8. Mai 19675 wird aufgehoben.
+vom 8. Mai 19676 wird aufgehoben.
 Art. 9
 
 Inkrafttreten
@@ -179,6 +174,8 @@ Araschnia levana
 Argynnis paphia
 Boloria aquilonaris
 Eurodryas aurinia
+Maculinea arion
+Maculinea alcon
 
 Schmetterlingshaft
 Apollo
@@ -196,16 +193,14 @@ Landkärtchen
 Kaisermantel
 Hochmoor-Perlmutterfalter
 Skabiosenscheckenfalter
+Schwarzgefleckter Bläuling
+Kleiner Moorbläuling
 
 AB über geschützte Tier- und Pflanzenarten
 
-Schwarzgefleckter Bläuling
-Kleiner Moorbläuling
 Grosser Moorbläuling
 Dunkler Moorbläuling
 
-Maculinea arion
-Maculinea alcon
 Maculinea teleius
 Maculinea nausithous
 
@@ -322,10 +317,6 @@ Saxifraga androsaceae
 Saxifraga seguieri
 Saxifraga moschata
 
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
 Sonnentaugewächse:
 Langblättriger Sonnentau
 Rundblättriger Sonnentau
@@ -335,6 +326,10 @@ Droseraceae:
 Drosera anglica
 Drosera rotundifolia
 Dorsera obovata
+
+786.112
+
+AB über geschützte Tier- und Pflanzenarten
 
 Rosengewächse:
 Blutauge
@@ -460,10 +455,6 @@ Artemisia genipi
 Aster alpinus
 Hieracium aurantiacum
 
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
 Froschlöffelgewächse:
 Gemeiner Froschlöffel
 Lanzettblättriger Froschlöffel
@@ -475,6 +466,15 @@ Alisma lanceolatum
 Liliengewächse:
 Paradieslilie
 Türkenbund
+
+Liliaceae:
+Paradisea liliastrum
+Lilium martagon
+
+786.112
+
+AB über geschützte Tier- und Pflanzenarten
+
 Feuerlilie
 Faltenlilie
 Aestige Graslilie
@@ -482,9 +482,6 @@ Astlose Graslilie
 Maiglöckchen
 Bisamhyazinthe
 
-Liliaceae:
-Paradisea liliastrum
-Lilium martagon
 Lilium bulbiferum croceum
 Lloydia serotina
 Anthericum ramosum
@@ -594,10 +591,6 @@ Hammarbya monophyllos
 Liparis loeselii
 Corallorhiza trifida
 
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
 Rohrkolbengewächse:
 Breitblättriger Rohrkolben
 Schuttleworths Rohrkolben
@@ -607,6 +600,10 @@ Typhaceae:
 Thypha latifolia
 Thypha shuttleworthii
 Thypha minima
+
+786.112
+
+AB über geschützte Tier- und Pflanzenarten
 
 Igelkolbengewächse:
 Ästiger Igelkolben
@@ -727,33 +724,42 @@ Polygonatum multiflorum
 Polygonatum odoratum
 Scilla bifolia
 
-786.112
-
-AB über geschützte Tier- und Pflanzenarten
-
 Scheingräser:
 Scheiden-Wollgras
 Scheuchzers Wollgras
-Schmalblättriges Wollgras
-Breitblättriges Wollgras
-Einteilung nach BINZ/HEITZ (1986)
-
-1
-2
-3
-4
-5
-
-LB XXI, 158
-SR 451
-LB XIII, 1
-LB XXI, 13
-LB XII, 34
 
 Cyperaceae:
 Eriophorum vaginatum
 Eriophorum scheuchzeri
+
+786.112
+
+AB über geschützte Tier- und Pflanzenarten
+
+Schmalblättriges Wollgras
+Breitblättriges Wollgras
+
+786.112
+
 Eriophorum angustifolium
 Eriophorum latifolium
 
-786.112
+Einteilung nach BINZ/HEITZ (1986)
+
+1
+
+2
+3
+4
+5
+6
+
+LB XXI, 158; geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
+SR 451
+GDB 101
+GDB 786.11
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 19.)
+LB XII, 34
