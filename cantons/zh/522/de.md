@@ -1,73 +1,238 @@
 ---
 jurisdiction: "ZH"
 number: "522"
-title: "Gesetz über den Zivilschutz"
+title: "Zivilschutzgesetz"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/522-022.html"
+version: "2007-08-01"
+source: "https://zh.odat.ch/cc/522-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22261"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über den Zivilschutz
+Zivilschutzgesetz (ZSG)
 
-(vom 16. März 1986)[^1]
+(vom 19. März 2007)[^1]
 
-###### § 1 Beiträge
+Der Kantonsrat,
 
-Der Staat leistet Beiträge an die vom Bund vorgeschriebenen Zivilschutzmassnahmen, soweit dieser selber Beiträge leistet.
+nach Einsichtnahme in die Anträge des Regierungsrates vom 14. Juni 2006[^2] und der Kommission für Justiz und öffentliche Sicherheit vom 14. November 2006,
 
-###### § 2[^2]
+beschliesst:
 
-###### § 3 Massnahmen
+# A. Allgemeines
 
-Der Staat leistet an die übrigen Massnahmen nach Abzug des Bundesbeitrags folgende Beiträge:
+###### § 1 Gegenstand
 
-- a) den Gemeinden 0–70% nach deren finanziellen Leistungsfähigkeit;
-- b) [^3] den Krankenhäusern nach den Ansätzen, die für die Leistungen an diese Krankenhäuser gelten;
-- c) [^3] den Krankenhäusern, die keine Beiträge gemäss lit. b erhalten, 15%.
+Dieses Gesetz regelt
 
-###### § 4 d) Notspitäler
+- a. den Vollzug der dem Kanton im Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (BZG)[^3] übertragenen Aufgaben,
+- b. die Erfüllung der dem Zivilschutz als Partnerorganisation des Bevölkerungsschutzes im Bevölkerungsschutzgesetz (BSG) zugewiesenen Aufgaben,
+- c. die Kostenteilung zwischen Kanton und Gemeinden.
 
-Die zugewiesenen Gemeinden beteiligen sich am Ausbau der Sanitätshilfsstellen zu Notspitälern nach ihrer Einwohnerzahl, gewichtet mit dem Kehrwert der massgeblichen Steuerbelastung.
+###### § 2 Kanton – a. Grundsatz
 
-Die zugewiesenen Gemeinden können einstimmig einen andern Verteiler vereinbaren, welcher der Genehmigung des Regierungsrates bedarf.
+<sup>1</sup> Der Kanton vollzieht das BZG[^3] und überwacht die Aufgabenerfüllung durch die Gemeinden. Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 
-###### § 5 e) geschützte Operationsstellen
+<sup>2</sup> Er bezeichnet die für den Zivilschutz zuständige Stelle des Kantons.
 
-Der Staatsbeitrag an die nach Abzug des Bundesbeitrags verbleibenden Kosten für die Erstellung und Einrichtung der geschützten Operationsstellen und der Pflegeräume in Spitälern bemisst sich nach den Ansätzen für die Leistungen des Staates an Krankenhäuser.
+###### § 3 b. Kantonale Zivilschutzorganisation
 
-Die Gemeinden verteilen die Restkosten gemäss § 4.
+<sup>1</sup> Der Kanton bildet und betreibt eine kantonale Zivilschutzorganisation und regelt deren Einsatz.
 
-###### § 6 f) Bauten des Staates
+<sup>2</sup> Die kantonale Zivilschutzorganisation hat insbesondere folgende Aufgaben:
 
-Der Staatsbeitrag für bauliche Schutzmassnahmen in Bauten des Staates beträgt 50% der nach Abzug des Bundesbeitrags verbleibenden beitragsberechtigten Kosten.
+- a. Sicherstellung der Führungsunterstützung,
+- b. Unterstützung des Flughafens Zürich.
 
-###### § 7 Beitragssatz
+###### § 4 c. Alarmierung der Bevölkerung
 
-Bei baulichen Massnahmen richtet sich der Beitragssatz nach der finanziellen Leistungsfähigkeit der Standortgemeinde im Zeitpunkt der vollständigen Eingabe des Projekts beim Kontrollorgan der Gemeinde.
+Der Kanton stellt die Alarmierung der Bevölkerung sicher.
 
-###### § 8 Versicherungspflicht
+###### § 5 Gemeinde
 
-Der Regierungsrat kann Gemeinden, Krankenhäuser und Betriebe verpflichten, sich gegen die Haftung für Schäden gemäss Art. 7–81 des Zivilschutzgesetzes[^4] zu versichern.
+Die Gemeinde bildet eine Zivilschutzorganisation und regelt deren Einsatz.
 
-###### § 9 Schadenersatzansprüche
+# B. Zivilschutzorganisationen
 
-Der Regierungsrat ist im Sinne von Art. 79 des Zivilschutzgesetzes[^4] für die Behandlung von Schadenersatzansprüchen zuständig.
+###### § 6 Bereiche
 
-###### § 10 Strafverfolgung
+<sup>1</sup> Die Zivilschutzorganisationen verfügen namentlich über folgende Bereiche:
 
-Zur Untersuchung und Beurteilung von Übertretungen sind die Statthalterämter zuständig. Für Verwarnungen sind die für das Zivilschutzwesen zuständige Direktion[^5] und der Gemeinderat zuständig.
+- a. Führungsunterstützung,
+- b. Schutz und Betreuung,
+- c. Unterstützung,
+- d. Kulturgüterschutz,
+- e. Logistik.
 
-Strafentscheide und Einstellungsverfügungen sind dem Amt für Zivilschutz zuzustellen.
+<sup>2</sup> Der Kanton legt nach Anhörung der betroffenen Gemeinden für die einzelnen Zivilschutzorganisationen fest:
 
-###### § 11 Aufhebung bisherigen Rechts
+- a. die Bestände,
+- b. die sicherzustellenden Bereiche.
 
-Das Gesetz über die Leistung von Staatsbeiträgen im Zivilschutz vom 11. September 1966 wird aufgehoben.
+###### § 7 Führung
 
-[^1]: OS 49, 605.
-[^2]: Aufgehoben durch G vom 1. Dezember 1996 (OS 54, 34). In Kraft seit 1. Januar 1997 (OS 54, 35).
-[^3]: Fassung gemäss G vom 1. Dezember 1996 (OS 54, 34). In Kraft seit 1. Januar 1997 (OS 54, 35).
-[^4]: SR 520.1.
-[^5]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+<sup>1</sup> Jede Zivilschutzorganisation wird durch eine Kommandantin oder einen Kommandanten geführt. Diese oder dieser wird durch die zuständige Behörde bestimmt.
+
+<sup>2</sup> Die Kommandantinnen und Kommandanten beraten die Behörden in allen Zivilschutzbelangen. Dazu gehören insbesondere:
+
+- a. Planung und Vollzug der Zivilschutzmassnahmen sowie Ausbildung der Angehörigen des Zivilschutzes,
+- b. Einsatzkoordination und Sicherstellung der Zusammenarbeit mit den Partnerorganisationen des Bevölkerungsschutzes.
+
+###### § 8 Zusammenschlüsse
+
+<sup>1</sup> Die Gemeinden können sich zur Erfüllung der Aufgaben des Zivilschutzes zusammenschliessen. Zusammenschlüsse mit Gemeinden ausserhalb des Kantons sind zulässig.
+
+<sup>2</sup> Vertragliche Regelungen müssen durch den Kanton genehmigt werden.
+
+<sup>3</sup> Der Kanton kann Zusammenschlüsse anordnen.
+
+# C. Aufgebot und Kontrollführung
+
+###### § 9 Organisation der Aufgebote
+
+<sup>1</sup> Der Kanton schafft die organisatorischen und technischen Voraussetzungen für das Aufgebot bei Einsätzen.
+
+<sup>2</sup> Kanton und Gemeinden stellen in ihrem Zuständigkeitsbereich die Organisation des Aufgebots sicher.
+
+###### § 10 Erlass der Aufgebote
+
+<sup>1</sup> Die für den Zivilschutz zuständige Stelle des Kantons erlässt die Aufgebote für die Grundausbildung, die Kaderausbildung und die Weiterbildung aller Angehörigen des Zivilschutzes sowie für die Einsätze der kantonalen Zivilschutzorganisation.
+
+<sup>2</sup> Die Zivilschutzorganisationen erlassen die Aufgebote zu den Wiederholungskursen.
+
+<sup>3</sup> Die Gemeinden können Schutzdienstpflichtige für Einsätze aufbieten:
+
+- a. bei Katastrophen und in Notlagen,
+- b. für Instandstellungsarbeiten,
+- c. für Einsätze zu Gunsten der Gemeinschaft.
+
+###### § 11 Zuteilung der Schutzdienstpflichtigen
+
+Die für den Zivilschutz zuständige Stelle des Kantons ermittelt in Zusammenarbeit mit den Gemeinden den jährlichen Rekrutierungsbedarf nach Grundfunktionen. Sie teilt die rekrutierten Schutzdienstpflichtigen den Zivilschutzorganisationen zu.
+
+###### § 12 Personalreserve
+
+<sup>1</sup> Schutzdienstpflichtige ohne Einteilung in eine Zivilschutzorganisation werden der Personalreserve zugeteilt.
+
+<sup>2</sup> Die für den Zivilschutz zuständige Stelle des Kantons entscheidet über diese Zuteilung.
+
+###### § 13 Vorzeitige Entlassung
+
+<sup>1</sup> Auf Antrag der Zivilschutzorganisation oder der Partnerorganisation des Bevölkerungsschutzes entscheidet die für den Zivilschutz zuständige Stelle des Kantons über
+
+- a. die vorzeitige Entlassung aus dem Zivilschutz in eine Partnerorganisation des Bevölkerungsschutzes,
+- b. eine Wiedereinteilung.
+
+<sup>2</sup> Sie hört die Zivilschutzkommandantin oder den Zivilschutzkommandanten und den Schutzdienstpflichtigen an.
+
+<sup>3</sup> Die Partnerorganisationen melden der für den Zivilschutz zuständigen Stelle des Kantons den Wegfall des Entlassungsgrundes.
+
+###### § 14 Kontrollführung
+
+<sup>1</sup> Die Gemeinden stellen der für den Zivilschutz zuständigen Stelle des Kantons die zur Erfüllung der Vollzugsaufgaben erforderlichen Daten kostenlos zur Verfügung.
+
+<sup>2</sup> Der Kanton darf die zur Auftragserfüllung erforderlichen Daten elektronisch bearbeiten und speichern.
+
+<sup>3</sup> Die Gemeinden bezeichnen die Stelle, die für die Besorgung der administrativen Belange der kommunalen Zivilschutzorganisationen verantwortlich ist.
+
+# D. Ausbildung
+
+###### § 15 Zuständigkeiten
+
+<sup>1</sup> Der Kanton ist zuständig für die Ausbildung der Schutzdienstpflichtigen seiner Zivilschutzorganisation. Bei den Zivilschutzorganisationen der Gemeinden ist er zuständig für die
+
+- a. Grund- und Zusatzausbildung,
+- b. Kaderausbildung,
+- c. Weiterbildung.
+
+<sup>2</sup> Die Gemeinden sind zuständig für die Wiederholungskurse der Schutzdienstpflichtigen ihrer Zivilschutzorganisationen.
+
+<sup>3</sup> Der Kanton sorgt für eine einheitliche Ausbildung.
+
+###### § 16 Dauer
+
+<sup>1</sup> Die Grundausbildung dauert zwei Wochen.
+
+<sup>2</sup> Der Regierungsrat kann die Grundausbildung auf drei Wochen verlängern.
+
+###### § 17 Personal und Infrastruktur
+
+<sup>1</sup> Der Kanton stellt für die Ausbildung in seinem Zuständigkeitsbereich die Infrastruktur und das Personal sicher und betreibt die Ausbildungsplätze.
+
+<sup>2</sup> Er kann den Gemeinden und Partnerorganisationen des Bevölkerungsschutzes Personal und Infrastruktur zu kostendeckenden Preisen zur Verfügung stellen.
+
+<sup>3</sup> Er kann mit den Gemeinden Vereinbarungen über die Inanspruchnahme und Entschädigung von kommunalen oder regionalen Ausbildungszentren und Instruktoren treffen.
+
+# E. Material und Fahrzeuge
+
+###### § 18 Ausrüstung
+
+Der Kanton legt Art und Umfang der Mindestausrüstung der Zivilschutzorganisationen für Katastrophen und Notlagen fest und beschafft die notwendige Ausrüstung. Er hört dabei die Gemeinden an.
+
+###### § 19 Unterhalt
+
+<sup>1</sup> Die Gemeinden lagern und unterhalten die von Bund und Kanton zugeteilte Ausrüstung und stellen deren Einsatzbereitschaft sicher.
+
+<sup>2</sup> Der Kanton betreibt eine Reparaturstelle.
+
+# F. Finanzierung
+
+###### § 20 Kostentragung
+
+<sup>1</sup> Der Kanton trägt die Kosten für
+
+- a. die kantonale Zivilschutzorganisation,
+- b. den Betrieb und den Unterhalt seiner Ausbildungsinfrastruktur,
+- c. die Grund- und Zusatzausbildung, die Kaderausbildung sowie die Weiterbildung der Schutzdienstpflichtigen der Zivilschutzorganisationen der Gemeinden,
+- d. die Einrichtungen für das Aufgebot bei Einsätzen,
+- e. die ihm vom Bund übertragenen Verwaltungsaufgaben,
+- f. den Betrieb der übergeordneten Systeme zur Alarmierung der Bevölkerung,
+- g. den Ersatz von verbrauchter, verlorener oder defekter Ausrüstung der kantonalen Zivilschutzorganisation,
+- h. den Unterhalt der geschützten kantonalen Anlagen sowie der geschützten Spitäler des Kantons.
+
+<sup>2</sup> Die Gemeinde trägt die Kosten für
+
+- a. die Zivilschutzorganisation der Gemeinde,
+- b. die Wiederholungskurse ihrer Zivilschutzorganisation,
+- c. die Mindestausrüstung für Katastrophen und Notlagen,
+- d. den Unterhalt und den Betrieb der Systeme zur Alarmierung der Bevölkerung auf ihrem Gebiet,
+- e. die ihr übertragenen Verwaltungsaufgaben,
+- f. den Ersatz von verbrauchter, verlorener oder defekter Ausrüstung ihrer Zivilschutzorganisation,
+- g. den Unterhalt ihrer geschützten Anlagen sowie der öffentlichen Schutzräume.
+
+###### § 21 Kostentragung für Einsätze
+
+<sup>1</sup> Die aufbietende Stelle trägt die Kosten.
+
+<sup>2</sup> Der Kanton kann sich an den von den Gemeinden zu tragenden Kosten beteiligen.
+
+<sup>3</sup> Kanton und Gemeinden können für Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft die Kosten dem Veranstalter bzw. dem Nutzniesser ganz oder teilweise auferlegen.
+
+###### § 22 Gebühren
+
+Der Kanton kann für Dienstleistungen und Kontrollen im Bereich des baulichen Zivilschutzes Gebühren erheben.
+
+# G. Schadenersatzansprüche und Strafverfolgung
+
+###### § 23 Schadenersatzansprüche
+
+Der Regierungsrat behandelt Schadenersatzansprüche im Sinne von Art. 60 ff. und Art. 66 f. BZG[^3].
+
+###### § 24 Strafverfolgung
+
+<sup>1</sup> Die Statthalterämter untersuchen und beurteilen Übertretungen im Sinne von Art. 69 und 70 BZG[^3].
+
+<sup>2</sup> Die zuständige Direktion des Regierungsrates und der Gemeinderat sind für Verwarnungen zuständig.
+
+<sup>3</sup> Strafentscheide und Einstellungsverfügungen sind der für den Zivilschutz zuständigen Stelle des Kantons unentgeltlich zuzustellen.
+
+# H. Schlussbestimmung
+
+###### § 25 Aufhebung bisherigen Rechts
+
+Das Gesetz über den Zivilschutz vom 16. März 1986 wird aufgehoben.
+
+[^1]: OS 62, 219. Inkrafttreten: 1. August 2007.
+[^2]: ABl 2006, 652.
+[^3]: SR 520.1.
