@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/124452/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/124457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
 Gesetz
-über die Pädagogische Hochschule
+über die Pädagogische Hochschule (PHG)
 (vom 25. Oktober 1999)1, 2
 Der Kantonsrat,
 nach Einsichtnahme in den Antrag des Regierungsrates vom 29. Juli
@@ -32,7 +32,8 @@ lebenslanges Lernen vorzubereiten.
 § 2. 1 Der Kanton führt für die Aus- und Weiterbildung der Lehr- Pädagogische
 Hochschule
 kräfte eine Pädagogische Hochschule.
-2 Die Pädagogische Hochschule gehört dem kantonalen Fachhochschulverbund gemäss Fachhochschulgesetz5 an.
+2 Die Pädagogische Hochschule ist eine Hochschule der Zürcher
+Fachhochschule.10
 3 Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das
 Fachhochschulgesetz5.
 § 3. 1 Die Pädagogische Hochschule bietet in Verbindung von Auftrag
@@ -43,13 +44,13 @@ didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisz
 Team und die Entwicklung der Persönlichkeit.
 3 Die Pädagogische Hochschule kann Aufgaben für die pädagogisch-didaktische Ausbildung von Lehrkräften an andern Hochschulen
 übernehmen.
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
 414.41
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
 4 Die Pädagogische Hochschule kann auch Aufgaben im Bereich
 und in der Lehre der Erwachsenenbildung wahrnehmen.
@@ -76,30 +77,34 @@ Allgemeine
 Voraussetzungen
 für die Kindergartenstufe9
 
-§ 6. Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:9
+§ 6.10 Voraussetzungen der Zulassung für die Lehrkräfte der Kindergartenstufe sind:
 1. Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
-2. Besitz eines anerkannten Diploms einer dreijährigen Diplommittelschule oder
+2. Besitz eines anerkannten Abschlusses einer dreijährigen Fachmittelschule oder
 3. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-4. eine eidgenössisch anerkannte Berufsmaturität, ein anerkanntes
-Diplom einer dreijährigen Handelsdiplommittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung. Mängel in der Allgemeinbildung müssen im Verlaufe des Studiums behoben werden.
+4. eine eidgenössisch anerkannte Berufsmaturität, ein anerkannter
+Abschluss einer dreijährigen Handelsmittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsbildung
+mit mehrjähriger Berufserfahrung. Mängel in der Allgemeinbildung müssen vor dem Beginn des Studiums behoben werden.
 
 Allgemeine
 Voraussetzungen
-für die Volksschule
+für die Primarstufe und die
+Sekundarstufe I
 
-§ 7. 1 Voraussetzungen der Zulassung für die Lehrkräfte der
-Volksschule sind:
+§ 7.10 Voraussetzungen für die Zulassung für die Lehrkräfte der
+Primarstufe und der Sekundarstufe I sind:
 1. Besitz eines eidgenössisch anerkannten gymnasialen Maturitätsausweises oder
 2. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
-3. ein bestandenes Aufnahmeverfahren, das eine Allgemeinbildung
-auf Maturitätsniveau gewährleistet; dabei sind vorhandene Qualifikationen wie eine eidgenössisch anerkannte Berufsmaturität, ein
+
 2
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
-anerkanntes Diplom einer dreijährigen Diplom- oder Handelsdiplommittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu berücksichtigen.
+3. ein bestandenes Aufnahmeverfahren, das eine Allgemeinbildung
+auf Maturitätsniveau gewährleistet; dabei sind vorhandene Qualifikationen wie eine eidgenössisch anerkannte Berufsmaturität, ein
+anerkannter Abschluss einer dreijährigen Fachmittel- oder Handelsmittelschule oder ein Abschluss einer mindestens dreijährigen
+anerkannten Berufsausbildung mit einer mehrjährigen Berufserfahrung angemessen zu berücksichtigen.
 2 Wird der Bedarf an Lehrkräften nicht gedeckt, kann der Regierungsrat ein besonderes Aufnahmeverfahren und das Mindestalter für
 die Zulassung festlegen.7
 3 Der Kanton kann Kurse anbieten, die auf das Aufnahmeverfahren gemäss Ziffer 3 vorbereiten.
@@ -109,9 +114,8 @@ Universität.
 § 8. 1 Die Zulassung zum Studium setzt einen guten Leumund Persönliche
 und Vertrauenswürdigkeit sowie persönliche und gesundheitliche Eig- Voraussetzungen
 nung zum Lehrberuf voraus.
-2 Fehlen diese Voraussetzungen, kann der Schulrat die Zulassung
-zum Studium mit Auflagen verbinden oder ganz verweigern, Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend
-oder definitiv vom Studium ausschliessen.
+2 Fehlen diese Voraussetzungen, kann die Schulleitung die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern,
+Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.10
 3 Strafverfahren gegen Studierende infolge eines Verbrechens oder
 Vergehens sowie Verurteilungen zu Freiheitsstrafen sind der für das
 Bildungswesen zuständigen Direktion zu melden.
@@ -126,18 +130,20 @@ sowie der Stufenorientierung und schliesst mit einer Prüfung ab. Das
 Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
 4 Die Ausbildung der Lehrkräfte für die Sekundarstufe II richtet
 sich nach § 20.
-§ 10. 1 Die schulpraktische Ausbildung für die Lehrkräfte der Praktika
-Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die
-Lehrkräfte der Sekundarstufe II an Mittel- und Berufsschulen.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 3
 
 414.41
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
+Praktika
+
+§ 10. 1 Die schulpraktische Ausbildung für die Lehrkräfte der
+Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die
+Lehrkräfte der Sekundarstufe II an Mittel- und Berufsschulen.
 2 Für Praktika, die als Lernvikariate absolviert werden, besteht
 kein Lohnanspruch.
 3 Für die Erlangung des Lehrdiploms ist der Nachweis eines ausserschulischen Praktikums von mindestens drei Monaten Dauer zu
@@ -178,34 +184,26 @@ Berufseinführung
 
 § 14. Die Pädagogische Hochschule sorgt für die Berufseinführung. Sie umfasst obligatorische und fakultative Teile.
 
-C. Ausbildungsgänge
-Lehrkräfte für
-die Kindergartenstufe
-
-§ 15.9 1 Die Studiendauer für Lehrkräfte der Kindergartenstufe
-beträgt sechs Semester.
-2 Das Diplomstudium umfasst die Bildungsinhalte, welche für die
-Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der Bildungsrat legt die Studienfächer gemäss dem Lehrplan der Volksschule fest.
 4
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
-§ 16. 1 Die Studiendauer für die Lehrkräfte der Primarstufe Lehrkräfte
-für die
-beträgt sechs Semester.
-Primarstufe
-2 Das Diplomstudium umfasst die Bildungsinhalte, welche für die
-Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bildungsrat
-legt die Unterrichtsfächer gemäss dem Lehrplan der Volksschule fest.
-Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
-3 Im Rahmen der Ausbildung bildet das vertiefte Studium in einem
+C. Ausbildungsgänge
+§ 15.10 Das Diplomstudium umfasst die Bildungsinhalte, welche Lehrkräfte für
+für die Lehrtätigkeit an der Kindergartenstufe erforderlich sind. Der die KinderBildungsrat legt die Studienfächer gemäss dem Lehrplan der Volks- gartenstufe
+schule fest.
+§ 16.10 1 Das Diplomstudium umfasst die Bildungsinhalte, welche Lehrkräfte
+für die Lehrtätigkeit an der Primarstufe erforderlich sind. Der Bil- für die
+dungsrat legt die Unterrichtsfächer gemäss dem Lehrplan der Volks- Primarstufe
+schule fest. Er bezeichnet die für eine breite Lehrbefähigung notwendigen obligatorischen und frei wählbaren Fächer.
+2 Im Rahmen der Ausbildung bildet das vertiefte Studium in einem
 ausgewählten Fachbereich einen Schwerpunkt.
-§ 17. 1 Die Studiendauer für die Lehrkräfte der Sekundarstufe I Lehrkräfte
-beträgt acht Semester. Die fachwissenschaftliche Ausbildung findet in für die
+§ 17. 1 Die fachwissenschaftliche Ausbildung findet in der Regel Lehrkräfte
+für die
+an der Universität statt.10
 Sekundarstufe I
-der Regel an der Universität statt.
 2 Das Diplomstudium umfasst die Bildungsinhalte, welche für die
 Lehrtätigkeit als Stufenlehrkraft an der Sekundarstufe I erforderlich
 sind. Es berücksichtigt die verschiedenen Anforderungsstufen.
@@ -227,18 +225,19 @@ berufspraktische Kenntnisse zur Ausübung der Lehrtätigkeit an Mit- Sekundarstu
 tel- und Berufsschulen.
 2 Diese Ausbildung entspricht einem Vollzeitstudium von zwei
 Semestern. Sie gewährleistet die Eignungsbeurteilung.
-3 Die berufspraktische Ausbildung findet in Zusammenarbeit mit
-den Mittel- und Berufsschulen statt.
-4 Voraussetzung für die Zulassung zur Diplomprüfung ist in der
-Regel ein anerkanntes, abgeschlossenes Hochschulstudium.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 5
 
 414.41
 
-Gesetz über die Pädagogische Hochschule
+Gesetz über die Pädagogische Hochschule (PHG)
+
+3 Die berufspraktische Ausbildung findet in Zusammenarbeit mit
+den Mittel- und Berufsschulen statt.
+4 Voraussetzung für die Zulassung zur Diplomprüfung ist in der
+Regel ein anerkanntes, abgeschlossenes Hochschulstudium.
 
 3. Teil: Weiterbildung
 Weiterbildung
@@ -278,8 +277,18 @@ aufgehoben.
 OS 56, 99.
 In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 56, 167).
 3 ABl 1998, 1107.
-4 LS 410.4.
-5 LS 414.11.
+2
+
+6
+
+Gesetz über die Pädagogische Hochschule (PHG)
+
+414.41
+
+4
+
+LS 410.4.
+LS 414.11.
 6 LS 414.415.
 7 Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In
 Kraft seit 1. Juli 2002 (OS 57, 233).
@@ -287,6 +296,10 @@ Kraft seit 1. Juli 2002 (OS 57, 233).
 Kraft seit 1. Juli 2003 (OS 58, 153).
 9 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
-2
+10 Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
+2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+5
 
-6
+1. 10. 07 - 58
+
+7
