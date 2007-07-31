@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.3"
 title: "Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68889/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13457"
 format: "pdf"
 ---
@@ -170,8 +170,8 @@ h. bei Beamten mit dem Ausscheiden aus dem Amt.
 
 Die Befugnis ist suspendiert:
 a. mit ihrem Entzug für begrenzte Zeit,
-b. bei Beamten überdies mit der nach Beamtenordnung verfügten
-Einstellung im Amt.
+b. bei Beamten und öffentlich-rechtlichen Angestellten überdies mit der
+nach dem Personalrecht7 verfügten Einstellung im Amt.8
 Art. 9
 
 b. Verfahren
@@ -189,7 +189,7 @@ Dritte jedoch erst mit dem Tage, welcher der Veröffentlichung folgt.
 
 Erlöschen oder Suspendierung der Beurkundungsbefugnis sind im
 Amtsblatt zu veröffentlichen.
-Art. 9a7
+Art. 9a9
 
 Notariatskommission
 a. Wahl
@@ -215,13 +215,13 @@ und fertigt Entscheide aus. Sie oder er hat beratende Stimme.
 
 Das Sekretariat wird durch das zuständige Departement bestimmt.
 
-Art. 9b8
+Art. 9b10
 
 b. Zuständigkeit
 
 Die Notariatskommission ist Prüfungskommission sowie Aufsichtsbehörde
 über die Urkundspersonen.
-Art. 9c9
+Art. 9c11
 
 Rechtsschutz
 
@@ -648,12 +648,12 @@ Für die vermögensrechtliche Verantwortlichkeit der Urkundsperson finden
 die Vorschriften des Obligationenrechtes sinngemäss Anwendung.
 2
 
-Steht die Urkundsperson in einem Beamtenverhältnis mit dem Kanton oder
-einer Gemeinde, so haftet das Gemeinwesen gemäss den kantonalen
-Verantwortlichkeitsbestimmungen.
+Steht die Urkundsperson in einem Beamten- oder Dienstverhältnis mit dem
+Kanton oder einer Gemeinde, so haftet das Gemeinwesen gemäss den
+kantonalen Verantwortlichkeitsbestimmungen.12
 
 V. Aufsicht
-Art. 3310
+Art. 3313
 
 Weisungen
 
@@ -726,14 +726,14 @@ Recht verlangte Sicherheit auszuweisen.
 
 Rechtsanwälte, die im Zeitpunkt des Inkrafttretens des Gesetzes in einem
 Beamtenverhältnis stehen, können diese Erklärung auch noch innert
-Jahresfrist nach Beendigung ihrer Beamtentätigkeit abgeben.
+Jahresfrist nach ihrem Ausscheiden aus dem Staatsdienst abgeben.14
 Art. 37
 
 Aufhebung bisherigen Rechts
 
 Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben,
 insbesondere Art. 7 bis 15 des Gesetzes betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches vom 30. April 191111.
+Schweizerischen Zivilgesetzbuches vom 30. April 191115.
 Art. 38
 
 Vollzugsverordnung
@@ -744,7 +744,7 @@ Art. 39
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.12
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.16
 
 1
 
@@ -759,20 +759,30 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.12
 10
 11
 12
+13
+14
+15
+16
 
 LB XVII, 300; geändert durch das Staatsverwaltungsgesetz vom 8. Juni 1997, in Kraft
 seit 1. Juli 1997 (LB XXIV, 320), Nachtrag vom 24. Mai 2002, in Kraft seit 1. Juli 2002
-(ABl 2002, 663), und das Einführungsgesetz zur Änderung des Strafgesetzbuches und
-des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in
-Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+(ABl 2002, 663), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des
+Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft
+seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 SR 210
 Geändert durch Art. 75 des Staatsverwaltungsgesetzes vom 8. Juni 1997
 Geändert durch Nachtrag vom 24. Mai 2002
 Aufgehoben durch Nachtrag vom 24. Mai 2002
 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 3.)
+GDB 130.1 und 141
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 5.)
 Eingefügt durch Nachtrag vom 24. Mai 2002
 Eingefügt durch Nachtrag vom 24. Mai 2002
 Eingefügt durch Nachtrag vom 24. Mai 2002
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 5.)
 Fassung gemäss Nachtrag vom 24. Mai 2002
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 5.)
 LB V, 17
 Vom Regierungsrat auf 1. März 1981 in Kraft gesetzt
