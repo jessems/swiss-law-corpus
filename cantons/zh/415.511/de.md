@@ -1,25 +1,25 @@
 ---
 jurisdiction: "ZH"
 number: "415.511"
-title: "Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern"
+title: "Rahmenordnung für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Master-Studiengang mit zwei Hauptfächern der Theologischen und der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/131317/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/131320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23358"
 format: "pdf"
 ---
 
-Fakultätsübergreifender Bachelor- und Master-Studiengang
+Studiengang Theologische/Philosophische Fakultät
 
 415.511
 
 Rahmenordnung
 für den fakultätsübergreifenden Bachelor- und den
-fakultätsübergreifenden Master-Studiengang mit zwei
-Hauptfächern
+fakultätsübergreifenden Master-Studiengang
+mit zwei Hauptfächern der Theologischen und
+der Philosophischen Fakultät der Universität Zürich3
 (vom 23. Oktober 2006)1
 Der Universitätsrat beschliesst:
-
 1. Allgemeines
 § 1. 1 Die vorliegende Rahmenordnung regelt die allgemeinen RegelungsBedingungen für Bachelor- und Master-Studiengänge mit zwei Haupt- bereich
 fächern, von denen eines an der Theologischen Fakultät und eines an
@@ -41,14 +41,13 @@ in jedem der beiden Hauptfächer.
 § 3. 1 Im Rahmen des fakultätsübergreifenden Studiums mit zwei KombinationsHauptfächern sind grundsätzlich alle Hauptfächer der beiden Fakul- möglichkeiten
 täten kombinierbar, die konsekutiv im Umfang von 90 Kreditpunkten
 (Bachelor-Studium) und 45+30 Kreditpunkten (Curriculum und Masterarbeit im Master-Studium) studiert werden können.
-
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 1
 
 415.511
 
-Fakultätsübergreifender Bachelor- und Master-Studiengang
+Studiengang Theologische/Philosophische Fakultät
 
 2 Module, die sowohl Bestandteil des Hauptfachs der einen wie
 auch Bestandteil des Hauptfachs der anderen Fakultät sind, werden in
@@ -88,7 +87,7 @@ betreffende Studienordnung dies vorsieht.
 
 2
 
-Fakultätsübergreifender Bachelor- und Master-Studiengang
+Studiengang Theologische/Philosophische Fakultät
 
 415.511
 
@@ -126,7 +125,7 @@ begleitet und das Erstgutachten erstellt. Durchführung und Benotung
 der Masterarbeit richten sich im Übrigen nach der Studienordnung der
 Fakultät, der die hauptverantwortliche Person angehört.
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 3
 
@@ -134,7 +133,7 @@ Fakultät, der die hauptverantwortliche Person angehört.
 Modulübergreifende
 Abschlussprüfungen
 
-Fakultätsübergreifender Bachelor- und Master-Studiengang
+Studiengang Theologische/Philosophische Fakultät
 
 § 10. 1 Modulübergreifende Prüfungen gelten als Module. Die
 Buchungs- und Prüfungsvorschriften gelten sinngemäss.
@@ -175,7 +174,7 @@ Supplement» und im «Academic Record» ausgewiesen.
 
 4
 
-Fakultätsübergreifender Bachelor- und Master-Studiengang
+Studiengang Theologische/Philosophische Fakultät
 
 415.511
 
@@ -190,11 +189,13 @@ dem Dekanat der Theologischen Fakultät.
 in Kraft.
 
 1
-2
 
 OS 61, 384.
 LS 415.31.
+3 Fassung gemäss URB vom 5. März 2007 (OS 62, 242). In Kraft seit 1. August
+2007.
+2
 
-1. 1. 07 - 55
+1. 10. 07 - 58
 
 5
