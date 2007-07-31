@@ -1,63 +1,66 @@
 ---
 jurisdiction: "SH"
 number: "412.103"
-title: "Verordnung über Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung"
+title: "Verordnung über die Beiträge an das Schul- bzw. Studiengeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung"
 lang: "de"
-version: "1995-08-01"
-source: "https://www.lexfind.ch/tolv/73409/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/73410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14518"
 format: "pdf"
 ---
 
 Verordnung
-über Beiträge an das Schulgeld
-für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung
-(Schulgeldbeitragsverordnung)
-vom 30. Mai 1995
+über die Beiträge an das Schul- bzw. Studiengeld für den Besuch ausserkantonaler Schulen und
+Kurse im Bereich der Berufsbildung (Schulgeldbeitragsverordnung)
+vom 10. Juli 2007
 
-Der Regierungsrat des Kantons Schaffhausen
-gestützt auf Art. 39 und 40 des Einführungsgesetzes zum Berufsbildungsgesetz (EG zum BBG) vom 26. März 1983 1) und §§ 55
-ff. der Verordnung zum EG zum BBG vom 24. Januar 1984 2),
+Der Regierungsrat des Kantons Schaffhausen,
+gestützt auf Art. 34 Abs. 1 des Einführungsgesetzes zum Berufsbildungsgesetz vom 8. Mai 2006 und § 52 Abs. 1 der Verordnung zum
+Einführungsgesetz zum Berufsbildungsgesetz vom 28. November 2006,
 verordnet:
 §1
-Für die nachfolgend aufgeführten Ausbildungsgänge wird an das Schulgeld für Personen, die gemäss Art. 23 ff. ZGB seit
-mindestens sechs Monaten ihren Wohnsitz im Kanton Schaffhausen haben, grundsätzlich die Hälfte des Schulgeldes
-übernommen:
-- Schule für Gestaltung, Zürich (Vorkurs);
-- Schule für Gestaltung, St. Gallen (Vorkurs);
-- Schweizerische Fachschule für Betriebstechnik, Zürich (Ausbildung zum Techniker TS);
-- Berufsschulen zur Ausbildung von Kleinkindererzieherinnen, Zürich;
-- Gehilfinnenschule der Zahnärzte-Gesellschaft Zürich, Winterthur;
-- Schule für Kinder- und Wochenpflege, Zürich;
-- Vorbereitungskurse auf die Berufs- oder Höhere Fachprüfung, für die nicht bereits Staatsbeiträge gemäss Art. 37 des EG zum
-BBG geleistet werden.
+Grundsätze der Beitragsleistung
+1 Für Lernende bzw. Studierende gemäss § 2 und § 4 dieser Verordnung mit Wohnort bzw. gemäss § 3 dieser Verordnung mit Lehrort im
+
+Kanton wird das Schul- bzw. Studiengeld für den Besuch eines ausserkantonalen Bildungsangebotes an öffentlichen Institutionen ganz oder
+teilweise gemäss den nachfolgenden Bestimmungen übernommen, wenn kein entsprechendes Bildungsangebot im Kanton Schaffhausen besteht.
+In Einzelfällen kann die Bewilligung für den Besuch eines ausserkantonalen Bildungsangebotes auch aus anderen gewichtigen Gründen erteilt
+werden.
+2 Lernende bzw. Studierende gemäss Abs. 1 dürfen durch die Beitragsleistung des Kantons nicht besser gestellt werden als Lernende bzw.
+
+Studierende aus dem Standortkanton.
+3 Zuständig für die Beitragsleistungen ist das Berufsbildungsamt.
+
 §2
-Für die Ausbildung an nachfolgend aufgeführten Schulen wird pro anspruchsberechtigte Person die Hälfte des anerkannten
-Defizitanteils der anfallenden Betriebskosten übernommen:
-- Schulen für Ergotherapie, Biel;
-- Schule für Ergotherapie, Zürich.
+Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
+
+Das Schulgeld für den Besuch von anerkannten Vorkursen für Gestaltung wird in der Höhe des kostengünstigsten Angebotes übernommen. Über
+Ausnahmen entscheidet auf begründetes Gesuch hin das Berufsbildungsamt.
 §3
-Mit den nachfolgenden Schulen oder Schulträgern bestehen spezielle Vereinbarungen über die Leistungen an die Betriebskosten:
-- Höhere Wirtschafts- und Verwaltungsschule, Zürich;
-- Dentalhygiene-Schule, Zürich;
-- Schule für Betagtenbetreuung, St. Gallen;
-- Interdisziplinäres Spitex-Bildungszentrum (ISB), Zürich.
+Berufliche Grundbildung
+1 Für Lernende mit ausserkantonalem Berufsfachschulort wird das vom Schulortskanton in Rechnung gestellte Schulgeld übernommen.
+2 Für die Festlegung des ausserkantonalen Berufsfachschulortes ist das Berufsbildungsamt zuständig.
+
 §4
-1 Das Erziehungsdepartement kann in begründeten Fällen gesuchstellenden Personen, die nicht in dieser Verordnung aufgeführte
+Höhere Berufsbildung
+1 Für Ausbildungsgänge der Höheren Berufsbildung wird den Trägern der Fachschulen die Abgeltung gemäss den Ansätzen der jeweils
 
-anerkannte Ausbildungsgänge im Sinne von §§ 55 ff. der Verordnung zum EG zum BBG besuchen, Beiträge an die Ausbildung
-bis maximal 50% der effektiven Kosten leisten.
-2 Keine Beiträge im Sinne von Abs. 1 werden beim Besuch von Schulen ausgerichtet, an welche der Kanton Schaffhausen bereits
-Beiträge aufgrund von regionalen oder interregionalen Vereinbarungen bezahlt.
+geltenden interkantonalen Vereinbarung geleistet, sofern der Kanton Zahlungsbereitschaft erklärt hat.
+2 Ist ein anerkannter Ausbildungsgang nicht von einer interkantonalen Vereinbarung erfasst, wird auf Gesuch hin ein Beitrag an das Studiengeld
+
+geleistet, der sich nach der Leistung des kostengünstigsten Standortkantons richtet. Das Berufsbildungsamt entscheidet auf begründetes Gesuch
+hin in Einzelfällen über Ausnahmen.
 §5
-1 Diese Verordnung tritt auf den 1. August 1995 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale
+Aufhebung bisherigen Rechts
 
-Gesetzessammlung aufzunehmen.
-2 Sie ersetzt die Verordnung betreffend Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich
-der Berufsbildung (Verzeichnis der beitragsberechtigten Schulen und Kurse) vom 5. Juni 1990.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und
+Kurse im Bereich der Berufsbildung (Schulgeldbeitragsverordnung) vom 30. Mai 1995 aufgehoben.
+§6
+Inkrafttreten
+1 Diese Verordnung tritt am 1. August 2007 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+
 Fussnoten:
+Amtsblatt 2007, S. 102
 
-Amtsblatt 1995, S. 773; Rechtsbuch 1964, Nr. 203a
-1) SHR 412.100.
-2) SHR 412.101.
-3) Amtsblatt 1995, S. 773.
+1) Amtsblatt 2007, S. 1023.
