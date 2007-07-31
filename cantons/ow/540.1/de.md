@@ -3,288 +3,182 @@ jurisdiction: "OW"
 number: "540.1"
 title: "Bevölkerungsschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/66730/de"
+version: "2007-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/540.1/versions/1718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12977"
-format: "pdf"
+format: "lexwork"
 ---
 
 540.1
+
 Bevölkerungsschutzgesetz
-vom 22. Oktober 20041
+
+(kBSG)
+
+vom 22.10.2004 (Stand 01.08.2007)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung der Bundesgesetzgebung über den Bevölkerungsschutz und
-den Zivilschutz (Bevölkerungsschutz- und Zivilschutzgesetz, BZG) vom
-4. Oktober 20022,
-gestützt auf Artikel 24, 44 und 60 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungsschutz- und Zivilschutzgesetz, BZG) vom 4. Oktober 2002[^1],
+
+gestützt auf Artikel 24, 44 und 60 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Zweck des Bevölkerungsschutzes
+###### Art. 1 Zweck des Bevölkerungsschutzes
 
-1
+<sup>1</sup> Polizei, Feuerwehr, Gesundheitswesen, technische Betriebe und Zivilschutz gewährleisten den Bevölkerungsschutz durch Zusammenarbeit in einem zivilen Verbundsystem.
 
-Polizei, Feuerwehr, Gesundheitswesen, technische Betriebe und Zivilschutz gewährleisten den Bevölkerungsschutz durch Zusammenarbeit in
-einem zivilen Verbundsystem.
+<sup>2</sup> Die Partnerorganisationen des Bevölkerungsschutzes:
 
-2
+- a. schützen die Bevölkerung und ihre Lebensgrundlagen primär vor und bei grossen Schadenereignissen, Katastrophen und in Notlagen;
+- b. stellen die Rettung und Hilfe sicher;
+- c. tragen zur Bewältigung der Folgen bei;
+- d. arbeiten mit den anderen sicherheitspolitischen Bereichen zusammen.
 
-Die Partnerorganisationen des Bevölkerungsschutzes:
-a. schützen die Bevölkerung und ihre Lebensgrundlagen primär vor und bei
-grossen Schadenereignissen, Katastrophen und in Notlagen;
-b. stellen die Rettung und Hilfe sicher;
-c. tragen zur Bewältigung der Folgen bei;
-d. arbeiten mit den anderen sicherheitspolitischen Bereichen zusammen.
+<sup>3</sup> Eine kantonale Führungsorganisation stellt den zeitgerechten und koordinierten Einsatz der Mittel sicher.
 
-3
+# 2. Aufgaben und Organisation
 
-Eine kantonale Führungsorganisation
-koordinierten Einsatz der Mittel sicher.
+###### Art. 2 Aufgaben und Zuständigkeiten des Kantons a. Aufgaben
 
-stellt
+<sup>1</sup> Der Kanton regelt, steuert und koordiniert die Massnahmen im Bevölkerungsschutz, soweit diese sich nicht auf eine Gemeinde allein beschränken.
 
-den
+###### Art. 3 b. Regierungsrat
 
-zeitgerechten
+<sup>1</sup> Der Regierungsrat regelt in Ausführungsbestimmungen:
 
-und
+- a. Aufgaben, Befugnisse, Grundgliederung, personelle Zusammensetzung, Logistik, Aufgebot und Einsatz sowie Entschädigung des kantonalen Führungsstabes (KFS);
+- b. die Massnahmen und Vorgaben gemäss Art. 5 Abs. 1 und Art. 6 Bst. b dieses Gesetzes;
+- c. das Verfahren und die Entschädigung für die Requisition nach Art. 8 dieses Gesetzes;
+- d. die Kostenzuordnung bei Einsätzen nach Art. 10 dieses Gesetzes.
 
-II. Aufgaben und Organisation
-Art. 2
+<sup>2</sup> Der Regierungsrat:
 
-Aufgaben und Zuständigkeiten des Kantons
-a. Aufgaben
+- a. ernennt den Stabschef oder die Stabschefin des kantonalen Führungsstabes sowie deren Stellvertretung;
+- b. kann den kantonalen Führungsstab auch ausserhalb des Aufgabenbereichs des Bevölkerungsschutzes einsetzen;
+- c. genehmigt Verträge der Gemeinden nach Art. 5 Abs. 4 dieses Gesetzes;
+- d. verpflichtet und entschädigt private Organisationen und Fachkräfte nach Art. 7 dieses Gesetzes;
+- e. erstattet dem Kantonsrat Bericht über die Massnahmen und Kosten im Zusammenhang mit Einsätzen bei Katastrophen und in Notlagen.
 
-Der Kanton regelt, steuert und koordiniert die Massnahmen im
-Bevölkerungsschutz, soweit diese sich nicht auf eine Gemeinde allein
-beschränken.
-Art. 3
+###### Art. 4 c. Zuständiges Departement
 
-b. Regierungsrat
+<sup>1</sup> Das zuständige Departement vollzieht die Bundesgesetzgebung über den Bevölkerungsschutz sowie dieses Gesetz und die Ausführungsbestimmungen, sofern keine andere kantonale Vollzugsbehörde oder Dritte damit beauftragt sind.
 
-1
+<sup>2</sup> Das Departement:
 
-Der Regierungsrat regelt in Ausführungsbestimmungen:
-a. Aufgaben, Befugnisse, Grundgliederung, personelle Zusammensetzung,
-Logistik, Aufgebot und Einsatz sowie Entschädigung des kantonalen
-Führungsstabes (KFS);
-b. die Massnahmen und Vorgaben gemäss Art. 5 Abs. 1 und Art. 6 Bst. b
-dieses Gesetzes;
-c. das Verfahren und die Entschädigung für die Requisition nach Art. 8
-dieses Gesetzes;
-d. die Kostenzuordnung bei Einsätzen nach Art. 10 dieses Gesetzes.
+- a. stellt die Warnung der Behörden und die Alarmierung der Bevölkerung sicher;
+- b. stellt die Einsatzbereitschaft des kantonalen Führungsstabs sicher;
+- c. kann den kantonalen Führungsstab aufbieten und bis zu drei Tagen einsetzen;
+- d. regelt die Schadenplatzorganisation und stellt deren Einsatzbereitschaft sicher;
+- e. unterstützt die Gemeindeführungsorgane in der Ausbildung;
+- f. ist verantwortlich für die Koordination von Vorbereitung und Einsatz der Partnerorganisationen.
 
-2
+###### Art. 5 Aufgaben und Zuständigkeiten der Einwohnergemeinden a. Aufgaben
 
-Der Regierungsrat:
-a. ernennt den Stabschef oder die Stabschefin des kantonalen Führungsstabes sowie deren Stellvertretung;
-b. kann den kantonalen Führungsstab auch ausserhalb des Aufgabenbereichs des Bevölkerungsschutzes einsetzen;
+<sup>1</sup> Die Einwohnergemeinden (nachfolgend Gemeinden genannt) sind gemäss den Vorgaben des Kantons zuständig für die Vorbereitung und den Vollzug von Massnahmen, soweit sie innerhalb des Gemeindegebiets oder für nachbarliche Hilfe getroffen bzw. geleistet werden müssen. Sie werden vom Kanton unterstützt.
 
-Bevölkerungsschutzgesetz
+<sup>2</sup> Massnahmen gemäss Absatz 1 richten sich nach den Möglichkeiten der Gemeinden.
 
-540.1
+<sup>3</sup> Die Gemeinden können bei drohender Gefährdung räumlich und zeitlich begrenzte Sicherheitsmassnahmen beschliessen.
 
-c. genehmigt Verträge der Gemeinden nach Art. 5 Abs. 4 dieses Gesetzes;
-d. verpflichtet und entschädigt private Organisationen und Fachkräfte nach
-Art. 7 dieses Gesetzes;
-e. erstattet dem Kantonsrat Bericht über die Massnahmen und Kosten im
-Zusammenhang mit Einsätzen bei Katastrophen und in Notlagen.
-Art. 4
+<sup>4</sup> Sie können mit Gemeinden ausserhalb des Kantons zusammenarbeiten. Verträge erfordern die Zustimmung des Kantons.
 
-c. Zuständiges Departement
+###### Art. 6 b. Einwohnergemeinderat
 
-1
+<sup>1</sup> Der Einwohnergemeinderat:
 
-Das zuständige Departement vollzieht die Bundesgesetzgebung über den
-Bevölkerungsschutz sowie dieses Gesetz und die Ausführungsbestimmungen, sofern keine andere kantonale Vollzugsbehörde oder Dritte
-damit beauftragt sind.
+- a. bestellt ein Führungsorgan;
+- b. legt Aufgaben, Befugnisse, Gliederung, personelle Zusammensetzung, Logistik, Ausbildung, Aufgebot und Einsatz sowie Entschädigung seines Führungsorgans im Rahmen der kantonalen Vorgaben fest;
+- c. sorgt für die Einsatzbereitschaft seines Führungsorgans;
+- d. kann sein Führungsorgan ausserhalb des Aufgabenbereichs des Bevölkerungsschutzes einsetzen.
 
-2
+# 3. Rechte und Pflichten von Personen und Organisationen
 
-Das Departement:
-a. stellt die Warnung der Behörden und die Alarmierung der Bevölkerung
-sicher;
-b. stellt die Einsatzbereitschaft des kantonalen Führungsstabs sicher;
-c. kann den kantonalen Führungsstab aufbieten und bis zu drei Tagen
-einsetzen;
-d. regelt die Schadenplatzorganisation und stellt deren Einsatzbereitschaft
-sicher;
-e. unterstützt die Gemeindeführungsorgane in der Ausbildung;
-f. ist verantwortlich für die Koordination von Vorbereitung und Einsatz der
-Partnerorganisationen.
-Art. 5
+###### Art. 7 Organisationen und Fachkräfte
 
-Aufgaben und Zuständigkeiten der Einwohnergemeinden
-a. Aufgaben
+<sup>1</sup> Bei Katastrophen und in Notlagen können private Organisationen zur Zusammenarbeit verpflichtet werden.
 
-1
+<sup>2</sup> Kann der Bedarf an Fachpersonal auf dem ordentlichen Weg nicht zeitgerecht gedeckt werden, so können Fachkräfte zum Einsatz verpflichtet werden.
 
-Die Einwohnergemeinden (nachfolgend Gemeinden genannt) sind gemäss
-den Vorgaben des Kantons zuständig für die Vorbereitung und den Vollzug
-von Massnahmen, soweit sie innerhalb des Gemeindegebiets oder für
-nachbarliche Hilfe getroffen bzw. geleistet werden müssen. Sie werden vom
-Kanton unterstützt.
+<sup>3</sup> Verpflichtete Organisationen und Fachkräfte werden für den Einsatz entschädigt.
 
-2
+###### Art. 8 Requisition
 
-Massnahmen gemäss Absatz 1 richten sich nach den Möglichkeiten der
-Gemeinden.
+<sup>1</sup> Der Kanton kann bei Katastrophen und in Notlagen alle für die Hilfeleistung notwendigen beweglichen und unbeweglichen Sachen gegen Entschädigung requirieren, sofern die öffentlichen Mittel nicht ausreichen.
 
-3
+# 4. Kostentragung
 
-Die Gemeinden können bei drohender Gefährdung räumlich und zeitlich
-begrenzte Sicherheitsmassnahmen beschliessen.
+###### Art. 9 Führungsorgane
 
-4
+<sup>1</sup> Die Kosten für Ausbildung und Einsatz des kantonalen Führungsstabs trägt der Kanton, jene für das Gemeinde-Führungsorgan die Gemeinde.
 
-Sie können mit Gemeinden ausserhalb des Kantons zusammenarbeiten.
-Verträge erfordern die Zustimmung des Kantons.
-Art. 6
+###### Art. 10 Hilfeleistung
 
-b. Einwohnergemeinderat
+<sup>1</sup> Bei der Kostenzuteilung sind Kriterien wie Verursachung, Zuständigkeit von Kanton und Gemeinden sowie Solidarität (Billigkeit) zu beachten.
 
-Der Einwohnergemeinderat:
-a. bestellt ein Führungsorgan;
-b. legt Aufgaben, Befugnisse, Gliederung, personelle Zusammensetzung,
-Logistik, Ausbildung, Aufgebot und Einsatz sowie Entschädigung seines
-Führungsorgans im Rahmen der kantonalen Vorgaben fest;
-c. sorgt für die Einsatzbereitschaft seines Führungsorgans;
-d. kann sein Führungsorgan ausserhalb des Aufgabenbereichs des
-Bevölkerungsschutzes einsetzen.
+<sup>2</sup> Der Kanton kann die Gemeinden und Dritte verpflichten, sich an den Kosten zu beteiligen.
 
-Bevölkerungsschutzgesetz
+###### Art. 11 Partnerorganisationen
 
-540.1
+<sup>1</sup> Die Partnerorganisationen tragen die Kosten für die Ausbildung, Ausrüstung und Einsätze gemäss der jeweiligen Spezialgesetzgebung.
 
-III. Rechte und Pflichten von Personen und Organisationen
-Art. 7
+<sup>2</sup> Die Kosten für die Vorbereitung des sanitätsdienstlichen Rettungswesens trägt der Kanton.
 
-Organisationen und Fachkräfte
+# 5. Rechtspflege
 
-1
+###### Art. 12 Rechtsweg
 
-Bei Katastrophen und in Notlagen können private Organisationen zur
-Zusammenarbeit verpflichtet werden.
+<sup>1</sup> Bei Katastrophen und in Notlagen kann der Regierungsrat das Beschwerdeverfahren vereinfachen, Beschwerdefristen verkürzen und Beschwerden die aufschiebende Wirkung entziehen.
 
-2
+###### Art. 13 Strafbestimmung
 
-Kann der Bedarf an Fachpersonal auf dem ordentlichen Weg nicht
-zeitgerecht gedeckt werden, so können Fachkräfte zum Einsatz verpflichtet
-werden.
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf gestützter Erlasse und Verfügungen werden mit Haft oder Busse bestraft; vorbehalten bleiben die Strafbestimmungen der Bundesgesetzgebung.
 
-3
+<sup>2</sup> Strafbar ist insbesondere, wer den Weisungen und Verfügungen der zuständigen Behörden, namentlich einem Aufgebot zur Hilfeleistung, nicht nachkommt.
 
-Verpflichtete Organisationen und Fachkräfte werden für den Einsatz
-entschädigt.
-Art. 8
+# 6. Übergangs- und Schlussbestimmungen
 
-Requisition
+###### Art. 14 \* Änderung bisherigen Rechts
 
-Der Kanton kann bei Katastrophen und in Notlagen alle für die Hilfeleistung
-notwendigen beweglichen und unbeweglichen Sachen gegen Entschädigung requirieren, sofern die öffentlichen Mittel nicht ausreichen.
+<sup>1</sup> ...[^3]
 
-IV. Kostentragung
-Art. 9
+###### Art. 15 Aufhebung bisherigen Rechts
 
-Führungsorgane
+<sup>1</sup> Das Gesetz über Massnahmen für den Krisen-, Katastrophen- und Kriegsfall (Notstandsgesetz) vom 31. Oktober 1976[^4] wird aufgehoben.
 
-Die Kosten für Ausbildung und Einsatz des kantonalen Führungsstabs trägt
-der Kanton, jene für das Gemeinde-Führungsorgan die Gemeinde.
-Art. 10
+###### Art. 16 Inkrafttreten
 
-Hilfeleistung
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^5] Es unterliegt dem fakultativen Referendum.
 
-1
+**Informationen zum Erlass**
 
-Bei der Kostenzuteilung sind Kriterien wie Verursachung, Zuständigkeit von
-Kanton und Gemeinden sowie Solidarität (Billigkeit) zu beachten.
+Ursprüngliche Fundstelle: OGS 2004, 66
 
-2
+geändert durch:
 
-Der Kanton kann die Gemeinden und Dritte verpflichten, sich an den
-Kosten zu beteiligen.
-Art. 11
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13)
 
-Partnerorganisationen
+OGS 2004, 66
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Die Partnerorganisationen tragen die Kosten für die Ausbildung,
-Ausrüstung und Einsätze gemäss der jeweiligen Spezialgesetzgebung.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.10.2004 | 01.01.2005 | Erlass | Erstfassung | OGS 2004, 66 |
+| 15.03.2007 | 01.08.2007 | Art. 14 | totalrevidiert | OGS 2007, 13 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Die Kosten für die Vorbereitung des sanitätsdienstlichen Rettungswesens
-trägt der Kanton.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2004 | 01.01.2005 | Erstfassung | OGS 2004, 66 |
+| Art. 14 | 15.03.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 13 |
 
-V. Rechtspflege
-Art. 12
-
-Rechtsweg
-
-Bei Katastrophen und in Notlagen kann der Regierungsrat
-Beschwerdeverfahren vereinfachen, Beschwerdefristen verkürzen
-Beschwerden die aufschiebende Wirkung entziehen.
-Art. 13
-
-das
-und
-
-Strafbestimmung
-
-1
-
-Widerhandlungen gegen Vorschriften dieses Gesetzes sowie darauf
-gestützter Erlasse und Verfügungen werden mit Haft oder Busse bestraft;
-vorbehalten bleiben die Strafbestimmungen der Bundesgesetzgebung.
-
-2
-
-Strafbar ist insbesondere, wer den Weisungen und Verfügungen der
-zuständigen Behörden, namentlich einem Aufgebot zur Hilfeleistung, nicht
-nachkommt.
-
-Bevölkerungsschutzgesetz
-
-540.1
-
-VI. Übergangs- und Schlussbestimmungen
-Art. 14
-
-Änderung bisherigen Rechts
-
-Das Gesundheitsgesetz vom 20. Oktober 19914 wird wie folgt geändert:
-Art. 5 Bst. f:
-1
-Dem Kanton obliegen in Hauptverantwortung folgende Aufgaben der
-öffentlichen Gesundheitspflege:
-f. das sanitätsdienstliche Rettungswesen.
-Art. 15
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz über Massnahmen für den Krisen-, Katastrophen- und Kriegsfall
-(Notstandsgesetz) vom 31. Oktober 19765 wird aufgehoben.
-Art. 16
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. Es unterliegt
-dem fakultativen Referendum.6
-
-1
-2
-3
-4
-5
-6
-
-ABl 2004, 1286
-SR 520.1
-GDB 101
-GDB 810.1
-LB XV, 389
-Vom Regierungsrat auf 1. Januar 2005 in Kraft gesetzt (ABl 2004, 1506)
+[^1]: SR 520.1
+[^2]: GDB 101.0
+[^3]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2004, 66 bzw. OGS 2007, 13 konsultiert werden
+[^4]: OGS 1976, 93
+[^5]: Vom Regierungsrat auf 1. Januar 2005 in Kraft gesetzt (OGS 2004, 80)
