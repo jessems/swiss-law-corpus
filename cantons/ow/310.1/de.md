@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "310.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67169/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13081"
 format: "pdf"
 ---
@@ -186,27 +186,7 @@ beaufsichtigt.
 
 Auch die fahrlässige Begehung ist strafbar.
 
-Art. 11
-
-Gefährdung durch Waffen oder Munition
-
-1
-
-Wer Waffen oder Munition einem Jugendlichen unter 18 Jahren verkauft
-oder ohne pflichtgemässe Beaufsichtigung überlässt.
-2
-
-Wer Waffen oder Munition nicht pflichtgemäss verwahrt.
-
-3
-
-Wer Waffen oder Munition unvorsichtig oder mutwillig, insbesondere an
-allgemein zugänglichen Orten oder an Orten, wo Unbeteiligte oder fremdes
-Eigentum gefährdet werden können, gebraucht.
-4
-
-Auch die fahrlässige Begehung ist strafbar.
-
+Art. 1111
 IV. Übertretungen gegen die öffentliche Ordnung
 Art. 12
 
@@ -235,14 +215,14 @@ Wer sich in angetrunkenem oder berauschtem Zustand öffentlich in einer
 Ruhe und Ordnung grob verletzenden Weise aufführt.
 2
 
-...11
+...12
 
 3
+
 Die Polizei kann einen Berauschten, wenn dieser in seinem Zustand nicht
 sich selbst überlassen werden kann, oder, um weitere Störungen zu
 vermeiden, nach Hause oder in Spitalpflege bringen oder bis zu 18 Stunden
 in Gewahrsam nehmen.
-
 Art. 15
 1
 
@@ -251,35 +231,34 @@ Bettel
 Wer aus Arbeitsscheu oder Gewinnsucht bettelt.
 
 2
-
 Wer Kinder oder Personen, die von ihm abhängig sind, zum Betteln
 ausschickt.
+
 Art. 16
 
 Falscher Alarm
 
 Wer wider besseres Wissen Organe der öffentlichen oder gemeinnützigen
 Dienste oder Medizinalpersonen alarmiert.
-
-Gesetz über das kantonale Strafrecht
-
 Art. 17
-
-310.1
 
 Störung des Polizeidienstes
 
 1
 
-Wer einem Polizeibeamten oder einem anderen öffentlichen Angestellten
-mit polizeilicher Aufsichtspflicht, sofern er sich gehörig ausweist, die
-Ausübung seines Dienstes erschwert oder verunmöglicht.
+Wer einem Polizeiangehörigen oder einem anderen öffentlichen
+Angestellten mit polizeilicher Aufsichtspflicht, sofern er sich gehörig
+ausweist, die Ausübung seines Dienstes erschwert oder verunmöglicht.13
 2
 Wer einer polizeilichen Anordnung nicht nachkommt, insbesondere die
 Nennung seiner Personalien und seiner Adresse verweigert oder hierüber
 falsche Angaben macht.
 
+Gesetz über das kantonale Strafrecht
+
 Art. 18
+
+310.1
 
 Verkehr mit Gefangenen
 
@@ -297,6 +276,7 @@ Art. 19
 Unerlaubte Selbsthilfe
 
 1
+
 Wer unter Umgehung des Rechtsweges eigenmächtig Handlungen
 vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen.
 2
@@ -340,11 +320,6 @@ Produktionen und die Spiele
 
 Die Verordnung betreffend Theater, Konzerte und andere Produktionen und
 die Spiele vom 22. Dezember 1924 (LB VI, 60) wird wie folgt ergänzt:
-
-Gesetz über das kantonale Strafrecht
-
-310.1
-
 «Art. 12
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrecht
@@ -355,6 +330,11 @@ d. Verordnung über die öffentlichen Versteigerungen
 
 Die Verordnung über die öffentlichen Versteigerungen vom 20. Juni 1921
 (LB V, 477) wird wie folgt ergänzt:
+
+Gesetz über das kantonale Strafrecht
+
+310.1
+
 «Art. 28
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
@@ -371,27 +351,27 @@ wird wie folgt ergänzt:
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
 bestraft.»
-Art. 25a12
+Art. 25a14
 
 Übergangsbestimmung
 
 Als Übergangsrecht für die durch das Gesetz über die Änderung des
 Strafgesetzbuches und des Jugendstrafrechts geänderten Bestimmungen
-sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches13 als kantonales Recht anwendbar.
+sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches15 als kantonales Recht anwendbar.
 Art. 26
 
 Aufhebung bisherigen Rechts
 
 Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben,
 insbesondere:
-a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195814;
+a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195816;
 b. der Regierungsratsbeschluss betreffend den Schutz der öffentlichen
-Sittlichkeit vom 6. Juni 195215.
+Sittlichkeit vom 6. Juni 195217.
 Art. 27
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.16
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.18
 
 1
 
@@ -406,9 +386,17 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.16
 10
 11
 12
+13
+14
+15
+16
+17
+18
 
 LB XVIII, 47; geändert durch das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
-2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und das Gesetz
+über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 SR 311.0
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. a.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. b.)
@@ -418,19 +406,11 @@ Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. d.)
 SR 311.0
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. e.)
 GDB 101
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. f.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. g.)
-
-Gesetz über das kantonale Strafrecht
-
-13
-14
-15
-16
-
 SR 311.0
 LB IX, 457
 LB IX, 156
 Vom Regierungsrat auf 1. Oktober 1981 in Kraft gesetzt
-
-310.1
