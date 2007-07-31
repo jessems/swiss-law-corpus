@@ -1,56 +1,56 @@
 ---
 jurisdiction: "ZG"
 number: "412.114"
-title: "Verordnung betreffend das Übertrittsverfahren"
+title: "Reglement betreffend das Übertrittsverfahren"
 lang: "de"
-version: "2003-03-01"
-source: "https://www.lexfind.ch/tolv/107695/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/107697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20367"
 format: "pdf"
 ---
 
 412.114
 
-Verordnung
+Reglement1)
 betreffend das Übertrittsverfahren
-vom 17. Dezember 19911)
-Der Regierungsrat des Kantons Zug,
-gestützt auf § 30 des Schulgesetzes vom 27. September 19902),
+vom 17. Dezember 19912)
+Der Bildungsrat des Kantons Zug,
+gestützt auf § 30 Abs. 5 des Schulgesetzes vom 27. September 19903),
 beschliesst:
-
 1. Abschnitt
 Allgemeine Bestimmungen
-§1
+§ 11)
 Geltungsbereich
 1
-Diese Verordnung regelt die Zuweisung der Schülerinnen und Schüler
-(nachstehend Schüler genannt) von der 6. Klasse der Primarstufe, inkl. Kleinklassen C und D in die 1. Klasse der Sekundarstufe I und den Wechsel von der
-1. Sekundarklasse ins Gymnasium.3)
+Dieses Reglement regelt die Zuweisung der Schülerinnen und Schüler
+(nachstehend Schüler genannt) von der 6. Klasse der Primarstufe, inkl. Kleinklassen für lernbehinderte oder verhaltensauffällige Kinder in die 1. Klasse
+der Sekundarstufe I und den Wechsel von der 1. Sekundarklasse ins Gymnasium.
 2
-Für die Schüler der Kleinklassen B gilt diese Verordnung sinngemäss.
+Für die Schüler der Kleinklassen für lernbehinderte Kinder gilt diese
+Verordnung sinngemäss.
 §2
 Grundsatz
 1
 Ziel des Übertrittsverfahrens ist es, die Schüler am Ende der Primarstufe entsprechend ihren Fähigkeiten und ihrer mutmasslichen Entwicklung
 derjenigen Schulart der Sekundarstufe I zuzuweisen, in der sie am besten gefördert werden können.
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 289); in Kraft am 1. Aug. 2007.
 GS 23, 895
-BGS 412.11
 3)
-Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 393); in Kraft am 1. Aug. 2000.
+BGS 412.11
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.114
 2
 Zentrales Element des Verfahrens ist der von der Lehrperson und den Eltern, unter Berücksichtigung der Wünsche und Vorstellungen des Schülers,
 gemeinsam getroffene Zuweisungsentscheid.
 3
-Bei der Zuweisung der Schüler an die verschiedenen Schularten der Sekundarstufe I wird im kantonalen Durchschnitt von folgenden Planungsgrössen ausgegangen:
-Untergymnasium
-12 %
+Bei der Zuweisung der Schüler an die verschiedenen Schularten der
+Sekundarstufe I wird im kantonalen Durchschnitt von folgenden Planungsgrössen ausgegangen:
+Gymnasium Unterstufe 12 %
 Sekundarschule
 55 %
 Realschule
@@ -58,13 +58,12 @@ Realschule
 
 §3
 Übertrittskommission
-Der Erziehungsrat wählt eine Übertrittskommission. Diese hat folgende
-Aufgaben:
+Die von der Direktion für Bildung und Kultur eingesetzte Übertrittskommission1) hat folgende Aufgaben:
 a) sie trifft den Zuweisungsentscheid bei Uneinigkeit zwischen Eltern und
 Lehrperson nach eingehender Prüfung der Vorakten und aufgrund eigener
 Abklärungen;
 b) sie begleitet und überwacht das Übertrittsverfahren.
-§ 41)
+§ 42)
 Zuweisung
 1
 Die Zuweisung richtet sich nach den Leistungen und der mutmasslichen
@@ -77,36 +76,38 @@ b) die Fähigkeiten und das Arbeitsverhalten des Schülers in allen Fächern;
 c) die Neigungen und Interessen des Schülers.
 3
 Die diesbezüglichen Feststellungen sind von der Lehrperson in den Beobachtungs- und Beurteilungsunterlagen festzuhalten.
-§ 4bis 1)
+§ 4bis 2)
 Standardaufgaben
 1
 Den Lehrpersonen stehen im Sinne einer Hilfestellung Standardaufgaben zur Überprüfung der Lernziele und der eigenen Notengebung zur Verfügung.
-2
-Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der
-Zeugnisnoten verwendet werden.
 1)
+2)
 
 2
 
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 289); in Kraft am 1. Aug. 2007.
 Fassung gemäss Änderung vom 18. Febr. 2003 (GS 27, 653); in Kraft am 1. März 2003.
 
 412.114
+2
+Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der
+Zeugnisnoten verwendet werden.
+
 §5
-Meldung an die Direktion für Bildung und Kultur 1)
+Meldung an die Direktion für Bildung und Kultur
 1
 Die gemeindlichen Rektorate melden der Direktion für Bildung und
-Kultur1) bis Ende Januar die voraussichtliche zahlenmässige Verteilung der
+Kultur bis Ende Januar die voraussichtliche zahlenmässige Verteilung der
 Schüler auf die Schularten der Sekundarstufe I.
 2
-Zu Beginn des Schuljahres melden die Rektorate der Direktion für Bildung und Kultur1) die zahlenmässige Verteilung der Schüler auf die Schularten der Sekundarstufe I.
+Zu Beginn des Schuljahres melden die Rektorate der Direktion für Bildung und Kultur die zahlenmässige Verteilung der Schüler auf die Schularten der Sekundarstufe I.
 §6
 Wiederholung der 6. Primarklasse
 1
-In Ausnahmefällen kann die Schulkommission die Repetition der
-6. Klasse bewilligen, insbesondere aufgrund der familiären Situation oder
-eines länger dauernden Schulausfalles.
+In Ausnahmefällen kann der Rektor1) die Repetition der 6. Klasse bewilligen, insbesondere aufgrund der familiären Situation oder eines länger
+dauernden Schulausfalles.
 2
-Das Gesuch für die Repetition muss von den Eltern bis zu den Sportferien an die Schulkommission gestellt werden.1)
+Das Gesuch für die Repetition muss von den Eltern bis zu den Sportferien an die Schulkommission gestellt werden.2)
 §7
 Spezialfälle
 1
@@ -119,20 +120,19 @@ zu berücksichtigen.
 
 2. Abschnitt
 Verfahren
-§ 81)
+§ 82)
 Orientierung der Eltern und Schüler
 Spätestens bis zu den Herbstferien stellt die Lehrperson der 5. Klasse der
 Primarstufe den Schülern und den Eltern anlässlich einer Zusammenkunft das
 Übertrittsverfahren vor und orientiert sie über die Anforderungen und Möglichkeiten der Schularten der Sekundarstufe I.
-
 1)
 2)
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 289); in Kraft am 1. Aug. 2007.
 Fassung gemäss Änderung vom 18. Febr. 2003 (GS 27, 653); in Kraft am 1. März 2003.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.114
 § 91)
@@ -190,22 +190,21 @@ Rückmeldegespräche
 1
 Im Verlaufe des ersten Semesters (bis Ende Januar) führen die Lehrpersonen der 1. Real- und Sekundarklassen mit den im vorangegangenen Schuljahr unterrichtenden Klassenlehrern ein Rückmeldegespräch. Das Schulrektorat ist über den Inhalt der erfolgten Gespräche zu orientieren.
 2
-Der Rektor des Untergymnasiums organisiert eine gemeinsame Konferenz der Klassenlehrer der 1. Klasse der Kantonsschule und der Lehrpersonen
-der 6. Primarklassen. Anlässlich dieser Konferenz werden die Beobachtungen
-ausgetauscht. Die Konferenz wird vom Präsidenten der Übertrittskommission
-geleitet.
+Der Rektor der Unterstufe des Gymnasiums der Kantonsschule3) organisiert eine gemeinsame Konferenz der Klassenlehrer der 1. Klasse der Kantonsschule und der Lehrpersonen der 6. Primarklassen. Anlässlich dieser
+Konferenz werden die Beobachtungen ausgetauscht. Die Konferenz wird
+vom Präsidenten der Übertrittskommission geleitet.
 3
 In besonderen Fällen kann der Klassenlehrer der 1. Gymnasialklasse ein
 Einzelgespräch mit der Lehrperson der 6. Primarklasse führen.
 
 3. Abschnitt
-Wechsel von der Sekundarschule ins Gymnasium3)
-§ 133)
+Wechsel von der Sekundarschule ins Gymnasium4)
+§ 134)
 Wechsel während der 1. Sekundarklasse
 Bis spätestens zum 1. Dezember kann ein Schüler in die 1. Klasse des
 Gymnasiums wechseln, sofern eine deutliche Unterforderung feststellbar ist
 und er unter sinngemässer Anwendung von § 4 vom Klassenlehrer in Absprache mit den anderen Lehrpersonen dafür empfohlen wird. Der Zuweisungsentscheid ist der Übertrittskommission mitzuteilen.
-§ 143)
+§ 144)
 Wechsel am Ende der 1. Sekundarklasse
 1
 Ein Schüler kann auf Beginn des neuen Schuljahres in die 1. Klasse des
@@ -214,12 +213,14 @@ Leistungen und die mutmassliche Entwicklung des Schülers.
 BGS 412.11
 BGS 162.1
 3)
+Fassung gemäss Änderung vom 9. Juli 2007 (GS 29, 289); in Kraft am 1. Aug. 2007.
+4)
 Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 393); in Kraft am 1. Aug. 2000.
 1)
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 412.114
 2
@@ -246,7 +247,7 @@ Reglementes über die Promotion an den öffentlichen Schulen vom 5. Juni
 19824) Anwendung.
 § 18
 Inkrafttreten
-Diese Verordnung tritt auf den 1. August 1992 in Kraft.
+Dieses Reglement tritt am 1. August 1992 in Kraft.
 
 Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 393); in Kraft am 1. Aug. 2000.
 Aufgehoben durch Änderung vom 31. Aug. 1999 (GS 26, 393); in Kraft am 1. Aug. 2000.
@@ -258,5 +259,3 @@ GS 22, 291
 2)
 
 6
-
-2. A. – 1. 1. 2007 – 0
