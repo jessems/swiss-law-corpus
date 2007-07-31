@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125771/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/125783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -149,7 +149,8 @@ les postes dont la durée n’excède pas un an;
 
 b
 
-les postes pourvus par recrutement interne au sein de l'unité administrative;
+les postes pourvus par recrutement interne au sein de l’unité administrative, pour autant que
+l’autorité de nomination ne soit pas le Conseil-exécutif; [Teneur du 28. 11. 2007]
 
 c
 
@@ -195,8 +196,8 @@ des postes sur un système informatique mis à leur disposition par l’Office d
 3. Création, modification et fin des rapports de travail
 3.1 Rapports de travail des employés et employées
 Art. 13
-Principe
 
+Principe
 1 Les employés et employées sont nommés pour une durée indéterminée par voie de décision.
 2 Ils sont engagés en règle générale à l’essai.
 3 La période probatoire dure six mois au plus. Si aucune résiliation des rapports de travail n’intervient
@@ -294,7 +295,6 @@ personne concernée le droit d’être entendue (art. 25 et 26 LPers).
 3 L’autorité de nomination ou l’unité administrative désignée par celle-ci informe l’Office du personnel de
 
 la fin des rapports de travail.
-
 Art. 17
 Fin des rapports de travail pour d’autres motifs
 Les rapports de travail prennent fin lorsque la limite d’âge prévue à l’article 14, alinéa 1 LPers [RSB
@@ -360,7 +360,6 @@ une élection ou une nomination pour une période de fonction.
 2 Si l'élection ou la nomination intervient pendant la période de fonction, les rapports de travail prennent
 
 fin avec celle-ci.
-
 Art. 23
 Organes d'élection ou de nomination
 Les organes d'élection ou de nomination sont le peuple, le Grand Conseil ou la Cour suprême. S’agissant
@@ -425,8 +424,8 @@ Lorsque des indemnités au sens de l’article 27 sont versées, les Directions,
 unités administratives par elles habilitées peuvent considérer une partie de la durée nécessaire pour
 parcourir le trajet jusqu’au lieu de travail comme faisant partie du temps de travail.
 3.5 Libération des fonctions pendant le délai de résiliation
-Art. 29
 
+Art. 29
 Durée
 1 L’autorité de nomination peut libérer un agent ou une agente de ses fonctions pendant le délai ordinaire
 
@@ -485,8 +484,8 @@ privé.
 
 modifications de l’annexe.
 Art. 34a [Introduit le 22. 2. 2006]
-Suivi de nouvelles fonctions
 
+Suivi de nouvelles fonctions
 1 Le Conseil-exécutif peut demander à la commission d’évaluation d’assurer le suivi de nouvelles
 
 fonctions. Ces fonctions sont mises en évidence dans l’annexe I.
@@ -560,6 +559,11 @@ cas d'écart par rapport aux valeurs définies à l’annexe II, l’accord de l
 école spécialisée bernoise et de la Haute école pédagogique relève de la législation spéciale. En cas
 d’écart par rapport aux montants du traitement de départ fixés à l’annexe II, l’accord de l’Office du
 personnel est nécessaire. [Teneur du 13. 9. 2006]
+6 Le traitement de départ du personnel de nettoyage au sens de l’article 49 est fixé selon les valeurs de
+
+l’annexe IV. En cas d’écart par rapport à ces valeurs, l’accord de l’Office du personnel est nécessaire.
+[Introduit le 28. 11. 2007]
+
 Art. 39
 Traitement de départ
 1 Le traitement de départ correspond au traitement de base de la classe de traitement prévue dans l’état
@@ -612,6 +616,7 @@ peut être provisoirement affectée à un échelon inférieur à celui que pourr
 remplies.
 4.3 Changement de classe de traitement
 Art. 42
+
 Affectation à une classe de traitement supérieure
 1 Si les exigences et les charges d’un poste ont nettement augmenté, celui-ci est affecté à une classe de
 
@@ -684,8 +689,8 @@ d’occupation, au niveau hiérarchique, au lieu de travail ni au sexe de la per
 
 mise en œ uvre de la progression individuelle des traitements. Le Conseil-exécutif adopte le cas échéant
 les mesures nécessaires pour atteindre les objectifs fixés à l’alinéa 2.
-Art. 46
 
+Art. 46
 Exécution
 1 Le Conseil-exécutif définit les moyens disponibles pour la progression individuelle des traitements et les
 
@@ -846,8 +851,9 @@ droit de bénéficier d’indemnités journalières plus élevées en cas de mal
 3 L’allocation pour enfant et l’allocation d’entretien sont exclues de la réduction du traitement durant la
 
 deuxième année.
-4 Les allocations de fonction cessent d’être versées.
+4 Les allocations de fonction cessent d’être versées lorsque l’empêchement de travailler dure plus d’un
 
+mois. [Teneur du 28. 11. 2007]
 Art. 52a [Introduit le 13. 9. 2006]
 Agents et agentes auxiliaires
 1 Sauf convention contractuelle divergente, en cas d’empêchement de travailler pour cause de maladie ou
@@ -861,9 +867,9 @@ par l’article 52.
 
 travail à durée déterminée.
 Art. 52b [Introduit le 13. 9. 2006]
+
 Personnes en formation
 En cas d’empêchement de travailler pour cause de maladie ou d’accident des personnes en formation, un
-
 mois complet de traitement leur est versé pour chaque année d’apprentissage accomplie et pour l’année
 d’apprentissage en cours.
 Art. 53
@@ -923,7 +929,6 @@ travail. Le service en question informe immédiatement l’Office du personnel p
 2 L’Office du personnel peut exiger le cas échéant que la personne concernée se soumette à l’examen
 
 d’un médecin-conseil dans le but de clarifier la situation.
-
 3 Si l’absence se prolonge ou s’il est incertain que la personne puisse reprendre son travail, le service
 
 désigné par l’Office du personnel engage, d’entente avec le service désigné par le chef ou la cheffe
@@ -982,8 +987,8 @@ Autres services de la formation militaire de base; service dans la protection ci
 Le traitement est versé intégralement pendant les autres services de la formation militaire de base et les
 services dans la protection civile prescrits par la loi.
 Art. 64
-Militaires en service long
 
+Militaires en service long
 1 Les militaires en service long touchent pendant leurs 120 premiers jours de service 50 pour cent du
 
 traitement ordinaire, ou 75 pour cent de celui-ci s’ils sont soumis à une obligation d’entretien.
@@ -1051,8 +1056,8 @@ Personnel auxiliaire
 Les agents et agentes auxiliaires engagés pour moins de trois mois n’ont pas droit au traitement pendant
 les périodes de service.
 Art. 70
-Objecteurs de conscience
 
+Objecteurs de conscience
 Les objecteurs de conscience qui ont fait l’objet d’une condamnation pour refus d’accomplir le service
 militaire, le service civil ou le service dans la protection civile bénéficient d’un congé non payé pour la
 durée nécessaire pour accomplir un travail d’intérêt général ou purger une peine privative de liberté.
@@ -1140,9 +1145,10 @@ enfant. Le mariage et l’adoption doivent être reconnus en Suisse.
 5.1.2 Allocation de fonction
 Art. 80
 Attribution de tâches supplémentaires
-1 L’attribution temporaire de tâches supplémentaires pendant une période de trois mois ou plus peut
+1 L’attribution temporaire de tâches supplémentaires pendant une période de trois mois au moins peut
 
-donner lieu au versement d’une allocation de fonction unique ou mensuelle. [Teneur du 13. 9. 2006]
+donner lieu au versement d’une allocation de fonction unique ou mensuelle conformément aux valeurs
+indicatives de l’article 81, alinéa 1. [Teneur du 28. 11. 2007]
 2 Cette allocation est fixée par la Direction concernée ou la Chancellerie d’Etat, d’entente avec l’Office du
 
 personnel.
@@ -1431,10 +1437,14 @@ L’agent ou l’agente qui est hébergée gratuitement ou qui prend gratuitemen
 établissement cantonal, un établissement subventionné par le canton ou tout autre type d’établissement
 ou qui perçoit du canton un montant forfaitaire couvrant le logement, les repas et les boissons n’a droit à
 aucune indemnité.
+Art. 106a [Introduit le 28. 11. 2007]
+Repas pris dans les établissements cantonaux
+Les agents et agentes d’établissements cantonaux qui ne font pas partie des personnes bénéficiant de
+
+prestations en nature paient un montant couvrant les frais des repas qui leur sont servis.
 Art. 107
 Réglementation spéciale
 Si le montant des indemnités prévues à l’article 103 est insuffisant, la Direction, la Chancellerie d'Etat ou
-
 les unités administratives par elles habilitées peuvent exceptionnellement, dans des cas motivés, accorder
 des prestations plus élevées.
 Art. 108
@@ -1483,13 +1493,13 @@ d’entretien du véhicule automobile privé.
 3 Les frais de stationnement sont remboursés en plus sur justificatif.
 
 Art. 114
+
 Couverture des dommages subis par le véhicule privé
 1 Lorsqu’un agent ou une agente utilise un véhicule automobile privé en ayant reçu l’autorisation
 
 nécessaire, le canton assume les dommages matériels subis par le véhicule qui ne sont pas couverts par
 un tiers, à condition que l’agent ou l’agente ne soit pas fautive ou n'assume qu'une faute concomitante
 légère.
-
 2 En cas de faute de la part de l’agent ou l’agente, le canton peut assumer la totalité ou une partie des
 
 dommages matériels non couverts subis par le véhicule, si cela semble justifié compte tenu de toutes les
@@ -1502,6 +1512,20 @@ circonstances de l'accident.
 4 Les demandes portant sur la prise en charge de la totalité ou d’une partie des dommages seront
 
 adressées, par la voie de service, à l’Office du personnel.
+5.3.4 Frais d'infrastructure [Introduit le 28. 11. 2007]
+Art. 114a [Introduit le 28. 11. 2007]
+1 Les agents et agentes qui utilisent pour des besoins de service impératifs leur infrastructure privée,
+
+notamment leurs bureau, moyens informatiques, équipements téléphonique et de télécopie, reçoivent une
+indemnisation. Les Directions et la Chancellerie d’Etat décident de la nécessité d’utiliser l’infrastructure
+privée et de l’ampleur de l’utilisation en fonction de l’intérêt du service.
+2 Quiconque utilise l’infrastructure cantonale à des fins privées verse une indemnité couvrant les frais (art.
+
+53, al. 3 LPers [RSB 153.01]).
+5.3.5 Réglementations spéciales des frais [Introduit le 28. 11. 2007]
+Art. 114b [Introduit le 28. 11. 2007]
+Les Directions règlent d’entente avec l’Office du personnel le remboursement d’autres frais pour certaines
+fonctions dont le type de service particulier nécessite une réglementation spéciale.
 5.4 Service de garde
 Art. 115
 Service de garde
@@ -1587,6 +1611,7 @@ l’annexe III, sur la base du traitement mensuel brut selon l’âge et le nomb
 complètes, au maximum toutefois jusqu’à concurrence du nombre de mois restant jusqu’à la retraite
 ordinaire de la personne concernée. Le traitement mensuel brut est déterminé en tenant compte du degré
 d’occupation moyen pondéré des cinq années précédentes. [Teneur du 13. 9. 2006]
+
 3 Le 13e mois de traitement et les éventuelles allocations pour enfant et d’entretien ne sont pas pris en
 
 compte dans le calcul de l’indemnité de départ.
@@ -1609,7 +1634,6 @@ le 13. 9. 2006]
 Art. 124
 Horaire de travail ordinaire
 L’horaire hebdomadaire de travail de l’ensemble du personnel est de 42 heures pour un degré
-
 d’occupation de 100 pour cent.
 Art. 125
 Cadre de l’horaire de travail
@@ -1653,6 +1677,7 @@ déléguer cette compétence aux unités administratives fonctionnant 24 heures 
 4 Les dispositions particulières concernant certaines catégories professionnelles conformément à l’article
 
 1, alinéa 3 sont réservées. [Ancien alinéa 2]
+
 Art. 127
 Pauses
 Les agents et agentes ont droit à une pause rémunérée de 15 minutes le matin et l’après-midi.
@@ -1673,7 +1698,6 @@ Solde annuel d’heures de travail
 être reporté sur la nouvelle période de décompte. Les Directions, la Chancellerie d’Etat et les unités
 administratives par elles habilitées peuvent, pour des raisons inhérentes au service, relever ou abaisser ce
 solde.
-
 2 La partie du solde positif qui, à la fin de la période de décompte, dépasse le nombre maximum d’heures
 
 autorisé ne peut pas être transférée sur un compte d’épargne-temps conformément aux articles 160a ss et
@@ -1683,7 +1707,8 @@ d’heures autorisé peut, d’entente entre l’agent ou l’agente et son sup�
 3 à 5 ... [Abrogés le 13. 9. 2006]
 
 Art. 129a [Introduit le 13. 9. 2006]
-Soldes d’heures de travail lors d’un changement de poste ou d’un départ
+Soldes d’heures de travail lors d’un changement de poste ou de la cessation des rapports de travail
+[Teneur du 28. 11. 2007]
 1 Tout solde d’heures de travail positif ou négatif doit, dans la mesure du possible, être compensé avant
 
 que l’agent ou l’agente concernée entre en fonction dans une autre unité administrative ou quitte le service
@@ -1692,12 +1717,13 @@ du canton.
 
 13e mois de traitement ni les allocations éventuelles, si l’agent ou l’agente n’a pas pu, pour des raisons de
 service ou pour cause de maladie ou d’accident, compenser les heures en plus avant d’entrer en fonction
-dans une autre unité administrative ou de quitter le service du canton.
-3 En cas de solde négatif au moment où l’agent ou l’agente entre en fonction dans une autre unité
+dans une autre unité administrative ou avant la cessation de ses rapports de travail [Teneur du 28. 11.
+2007].
+3 En cas de solde négatif au moment de l’entrée en fonction dans une autre unité administrative ou de la
 
-administrative ou quitte le service du canton, le dernier traitement est réduit ou les montants versés en trop
-doivent être remboursés, et ce sur la base du traitement mensuel brut additionné de la part au 13e mois de
-traitement et des allocations éventuelles.
+cessation des rapports de travail, le dernier traitement est réduit. Le montant versé en trop est remboursé
+sur la base du traitement mensuel brut additionné de la part au 13e mois de traitement et des allocations
+éventuelles. [Teneur du 28. 11. 2007]
 Art. 129b [Introduit le 13. 9. 2006]
 Indemnisation exceptionnelle des soldes de vacances et soldes horaires par une prestation financière
 1 Les soldes de vacances et autres soldes horaires peuvent être exceptionnellement indemnisés par une
@@ -1731,7 +1757,6 @@ Il n’existe pas de droit à la modification du degré d’occupation.
 Art. 139
 Degré d’occupation maximal
 Les agents et agentes travaillant à temps partiel peuvent être engagés à titre d’appoint à des postes
-
 d’auxiliaire dont la création a été autorisée ou à des parties de postes vacantes. Les différents
 engagements ne peuvent totaliser un degré d’occupation supérieur à 100 pour cent.
 6.1.3 Partage de poste
@@ -1766,14 +1791,16 @@ Art. 143
 Compétence
 Les chefs ou cheffes d’office ou les supérieurs ou supérieures hiérarchiques qu’ils ont désignés sont
 compétents pour approuver les dates des vacances.
+
 Art. 144
 Durée
-1 Les agents et agentes travaillant à plein temps pendant toute une année ont droit par année civile à des
+1 Les agents et agentes des classes de traitement 1 à 18 ont droit par année civile à des vacances d’une
 
-vacances d’une durée de
+durée de: [Teneur du 28. 11. 2007]
 a
 
-22 jours ouvrés jusqu’à la fin de l’année civile au cours de laquelle ils atteignent l’âge de 49 ans;
+23 jours ouvrés [Teneur du 28. 11. 2007] jusqu’à la fin de l’année civile au cours de laquelle ils
+atteignent l’âge de 49 ans;
 
 b
 
@@ -1783,20 +1810,34 @@ ans ou jusqu’à la fin de l’année civile au cours de laquelle ils atteignen
 c
 
 32 jours ouvrés à partir du début de l’année civile au cours de laquelle ils atteignent l’âge de 60
-ans, et le personnel en apprentissage également.
+ans. [Teneur du 28. 11. 2007]
 
-2 Pour les agents et agentes publics des classes de traitement 19 et supérieures, les limites d’âge de
+2 Les agents et agentes des classes de traitement 19 à 30 ont droit par année civile à des vacances d’une
 
-l'alinéa 1 sont abaissées de cinq ans.
-3 Toute année de travail entamée donne droit à des vacances d’une durée proportionnelle au temps de
+durée de: [Alinéa 2 selon teneur du 28. 11. 2007]
+a
 
-travail au service du canton.
+23 jours ouvrés jusqu’à la fin de l’année civile au cours de laquelle ils atteignent l’âge de 44 ans;
+
+b
+
+27 jours ouvrés à partir du début de l’année civile au cours de laquelle ils atteignent l’âge de 45
+ans et jusqu’à la fin de l’année civile durant laquelle ils atteignent l’âge de 20 ans;
+
+c
+
+32 jours ouvrés à partir du début de l’année civile au cours de laquelle ils atteignent l’âge de 55
+ans.
+
+3 Les personnes en formation ont droit à des vacances de 32 jours ouvrés. [Teneur du 28. 11. 2007]
+4 Les agents et agentes qui ne restent pas au service du canton pendant toute une année civile ont droit à
+
+des vacances d’une durée proportionnelle à leur temps de travail. [Introduit le 28. 11. 2007]
 Art. 145
 Occupation à temps partiel
 Les agents et agentes publics qui travaillent à temps partiel ont droit à des vacances d’une durée
 identique à celles du reste du personnel à raison de leur degré d’occupation.
 Art. 146
-
 Réduction des vacances
 1 L’agent ou l’agente qui interrompt son travail pendant plus de deux mois au cours d’une année civile a
 
@@ -1823,6 +1864,7 @@ congé de maladie d’une durée équivalente. D’entente avec le supérieur ou
 vacances peuvent être prises soit directement à la suite de ce congé soit à une date ultérieure. L’agent ou
 l’agente présentera un certificat médical.
 Art. 149 [Teneur du 13. 9. 2006]
+
 Jours de repos au choix [Teneur du 13. 9. 2006]
 1 Il est possible de prendre des jours de repos à sa convenance en les prélevant sur
 
@@ -1842,19 +1884,20 @@ vacances à laquelle ils ont droit conformément à l’article 144, alinéa 1, 
 suivante au maximum à concurrence de la durée annuelle des vacances auxquelles ont droit les agents et
 agentes. Les soldes de vacances restants sont le cas échéant transférés au compte d’épargne-temps
 conformément aux articles 160a ss.
-Art. 150
-Indemnité pour vacances non prises
-1 Avec l’autorisation de la Direction concernée ou de la Chancellerie d’Etat, les vacances peuvent être
+Art. 150 [Teneur du 28. 11. 2007]
+Compensation des soldes de vacances [Teneur du 28. 11. 2007]
+1 Les avoirs de vacances doivent, dans la mesure du possible, être compensés avant le départ pour une
 
-remplacées par une prestation financière si des raisons de service, une maladie ou un accident ont
-empêché la personne concernée de les prendre jusqu’au jour où elle quitte le service du canton ou entre
-en fonction dans une autre unité administrative. [Teneur du 13. 9. 2006]
-2 L’indemnité est déterminée sur la base du traitement mensuel brut actuel, sans le 13e mois de
+autre unité organisationnelle ou la cessation des rapports de travail.
+2 Ils sont indemnisés sur la base du traitement mensuel brut actuel, sans la part au 13e mois de traitement
 
-traitement ni les allocations éventuelles. [Teneur du 13. 9. 2006]
-3 Lorsque les rapports de travail cessent pour cause de décès, les vacances non prises ne sont pas
+ni les allocations éventuelles, si pour des raisons de service, pour cause de maladie, d’accident ou de
+décès la personne concernée n’a pas pu les compenser avant son départ pour une autre unité
+administrative ou la fin de ses rapports de travail.
+3 Lors du départ pour une autre unité administrative ou de la cessation des rapports de travail, les
 
-indemnisées et les vacances prises en trop ne donnent pas lieu à remboursement.
+vacances prises en trop sont imputées sur le dernier salaire sur la base du traitement mensuel brut sans la
+part au 13e mois de traitement ni les allocations éventuelles.
 6.3 Jours fériés et jours chômés
 Art. 151
 Principe
@@ -1862,7 +1905,6 @@ Principe
 
 lundi de Pâques, le jeudi de l’Ascension, le lundi de Pentecôte, le 1er août, Noël et le 26 décembre. Les
 après-midi des 24 et 31 décembre sont chômés.
-
 2 Le Conseil-exécutif peut déclarer chômés certains jours ouvrés. Il peut en imposer la compensation.
 3 La veille de Vendredi saint et du jeudi de l'Ascension, la durée de travail obligatoire est réduite d'une
 
@@ -1968,6 +2010,7 @@ verser des cotisations aux assurances.
 et la reprise du versement du traitement.
 Art. 158
 Assurance pendant les congés non payés
+
 1 Les agents et agentes qui désirent conserver leur couverture d’assurance intégrale (caisse de pension,
 
 assurance-accidents) pendant un congé non payé sont tenus de verser les prestations suivantes:
@@ -2006,7 +2049,6 @@ administratives, dans le cadre des systèmes d’enregistrement du temps de trav
 2 Il est ouvert aux agents et agentes qui sont engagés pour une durée indéterminée conformément à la loi
 
 sur le personnel et qui perçoivent un traitement mensuel. Leur CET leur permet de bénéficier de congés
-
 payés sous l’une des formes prévues à l’article 160c.
 Art. 160b [Introduit le 13. 9. 2006]
 Alimentation du CET
@@ -2038,6 +2080,7 @@ ou devient invalide, bénéficie de la rémunération, sur la base du traitement
 restant sur son CET.
 Art. 160d [Introduit le 13. 9. 2006]
 Maladie et accident
+
 En cas de maladie ou d’accident survenant pendant une période d’utilisation du CET, l’article 148
 s’applique par analogie.
 Art. 160e [Introduit le 13. 9. 2006]
@@ -2068,7 +2111,6 @@ spécifiques de certains domaines ou fonctions, en respectant les consignes fix�
 
 Art. 163
 Evaluation des performances et du comportement
-
 1 L’évaluation des performances et du comportement se fonde en particulier sur les objectifs convenus et
 
 sur les normes de performance et de qualité (exigences de prestations) fixées pour l’accomplissement des
@@ -2109,6 +2151,7 @@ Résultats
 1 Les résultats de l’évaluation des performances et du comportement ainsi que les nouveaux objectifs et
 
 mesures convenus sont consignés par écrit, signés par les participants et participantes à l’entretien pour
+
 confirmer qu’ils en ont pris connaissance, et conservés dans le dossier personnel.
 2 Les agents et agentes reçoivent une copie des documents conservés dans le dossier personnel.
 
@@ -2159,6 +2202,7 @@ Principe
 1 Le perfectionnement des agents ou des agentes est soutenu par l’octroi de contributions ou de congés
 
 selon l’intérêt du service. [Teneur du 13. 9. 2006]
+
 2 ... [Abrogé le 13. 9. 2006]
 
 Art. 173
@@ -2231,6 +2275,7 @@ pris par écrit conformément à l'alinéa 1.
 3 Cet engagement n’est pas nécessaire lorsque la fréquentation du cours est expressément ordonnée par
 
 écrit.
+
 Art. 177
 Préparation et remise de l’engagement
 L’unité administrative qui présente la demande établit le contrat portant sur l’octroi d’une contribution ou
@@ -2298,6 +2343,7 @@ Réglementation dérogatoire
 Le Conseil-exécutif peut édicter, à l’intention de catégories de personnel ou de catégories
 professionnelles déterminées, des réglementations dérogatoires quant aux compétences en matière
 d’autorisation et de remboursement.
+
 8. Autres aspects des rapports de travail
 8.1 Couverture d’assurance
 8.1.1 Assurance-accidents
@@ -2330,7 +2376,6 @@ Art. 187
 Perception des indemnités journalières
 Les indemnités journalières de l’assurance-accidents sont perçues par le canton aussi longtemps qu’il
 verse le traitement au sens de l’article 52 et jusqu’à concurrence du montant du traitement versé. La
-
 cotisation AVS/AI/APG/AC/AA calculée en trop durant la période donnant droit aux indemnités journalières
 n’est pas remboursée.
 Art. 188
@@ -2353,6 +2398,7 @@ Adhésion
 Tout agent ou agente est libre d'adhérer ou non à l'assurance-maladie complémentaire.
 Art. 191
 Administration et exécution
+
 L'administration du contrat d’assurance-maladie complémentaire et l'exécution des mesures qui en
 découlent incombent à l'Office du personnel.
 8.1.3 Assurance collective pour indemnités journalières en cas de maladie [Introduit le 13. 9. 2006]
@@ -2385,7 +2431,6 @@ cent du traitement brut de leur occupant ou occupante.
 
 Art. 194
 Modification de la valeur des logements de service
-
 1 Une modification générale de la valeur des logements de service et des frais accessoires intervient
 
 périodiquement par l'adaptation du facteur de valeur locative. Elle est arrêtée par le Conseil-exécutif sur
@@ -2412,6 +2457,7 @@ des frais accessoires par écrit.
 9.1 Commission du personnel
 Art. 195
 Composition, constitution
+
 1 La Commission du personnel se compose de quatre représentants ou représentantes du canton et de
 
 quatre représentants ou représentantes du personnel, ainsi que d'un ou d'une secrétaire, nommés par le
@@ -2475,6 +2521,7 @@ de droit public.
 2 Est également considéré comme exercice d'une charge publique l'engagement ou l'instruction ordinaire
 
 dans un corps de sapeurs-pompiers au niveau local ou régional, y compris pour des cours de formation de
+
 cadre.
 Art. 200
 Réserve
@@ -2508,7 +2555,6 @@ devoirs de service. Tel est le cas lorsqu’il y a conflit d’intérêts ou que
 l’agente concernée est mise à contribution durablement et considérablement. L’interdiction vaut également
 pour les activités annexes qui sont incompatibles avec la fonction de l’agent ou de l’agente concernée.
 [Teneur du 13. 9. 2006]
-
 2 Les agents et agentes doivent aviser les chefs et cheffes d’office et les collaborateurs et collaboratrices
 
 directes d’un membre du Conseilexécutif doivent aviser celui-ci de toutes les activités annexes
@@ -2582,7 +2628,6 @@ Art. 208
 Obligation d’aviser l’Office du personnel
 Lorsque la présente ordonnance prescrit l'obligation d'aviser l’Office du personnel, cela concerne
 uniquement les cas où celui-ci est compétent pour modifier les données relatives aux traitements.
-
 12. Voies de droit
 Art. 209
 Principe
@@ -2605,6 +2650,7 @@ est pour le canton partie contractuelle aux rapports de travail rend une décisi
 4 Au surplus, les articles 106 à 108 LPers sont applicables.
 
 Art. 210
+
 Litiges concernant la progression individuelle du traitement
 1 S'il ou elle n’est pas d’accord avec la décision concernant la détermination des échelons de traitement
 
@@ -2659,7 +2705,6 @@ contre les discriminations dans les rapports de travail.
 7 La signature d'un arrangement (art. 16, al. 2 LiLEg) requiert l'accord de l'Office du personnel ou, lorsqu'il
 
 est conclu par une Direction, par la Chancellerie d’Etat ou par une autorité judiciaire, l'accord de la
-
 Direction des finances.
 Art. 212
 Copie de la décision à l’Office du personnel
@@ -2676,6 +2721,7 @@ Primes de fidélité
 1 Les personnes dont les rapports de travail ont été établis entre le 1er juillet 1980 et le 30 juin 1985
 
 reçoivent après 25 ans de service une prime de fidélité s’élevant à 1/13e du traitement annuel.
+
 2 Les personnes dont les rapports de travail ont été établis entre le 1er juillet 1985 et le 30 juin 1990
 
 reçoivent, après 20 ans de service et après 25 ans de service, une prime de fidélité s’élevant à 1/13e du
@@ -2714,7 +2760,6 @@ si l'ancien droit prévoit une réglementation plus favorable.
 2 Le cumul des prestations selon l'ancien droit avec l’indemnité de départ prévue à l’article 123 est exclu.
 
 Art. 219
-
 Personnel de nettoyage
 Les échelons de traitement octroyés avant le 1er juillet 2005 qui dépassent la valeur de 40 échelons de
 traitement en vertu du nouveau droit restent acquis aux personnes concernées même après le 1er juillet
@@ -2730,6 +2775,7 @@ Les obligations de rembourser contractées en vertu de l'ancien droit sont reven
 droit. Les réglementations spéciales accordées en vertu de l'ancien droit sont réservées.
 Art. 222
 Imputation des échelons de traitement
+
 Le nombre d'échelons de traitement et d'échelons préliminaires selon le nouveau droit équivaut au
 nombre d'échelons de traitement acquis avant l’entrée en vigueur de la présente ordonnance multiplié par
 deux. Cette opération n’entraîne pas de modification du montant nominal du traitement.
@@ -2776,12 +2822,11 @@ Les arrêtés suivants du Conseil-exécutif sont abrogés:
 Art. 226
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2005.
-
 Berne, le 18 mai 2005
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
-Annexe I [Teneur du 22. 2. 2006]
+Annexe I [Teneur du 28. 11. 2007]
 Classement des postes dans les classes de traitement
 Les fonctions repérées par * sont suivies par la commission d’évaluation conformément à l’article 34a.
 CT Intitulé du poste
@@ -2791,6 +2836,7 @@ CT Intitulé du poste
 30 Professeur(e) ordinaire
 30 Commandant(e) de la Police cantonale
 30 Chef(fe) du Contrôle des finances
+
 29 Directeur(trice) du Centre psychiatrique de Münsingen
 29 Directeur(trice) des Services psychiatriques du Jura bernois-Bienne-Seelandl
 29 Recteur/trice de la Haute école spécialisée bernoise (HESB)
@@ -2819,7 +2865,6 @@ CT Intitulé du poste
 28 Chef(fe) de l’Office de la protection des eaux et de la gestion des déchets
 28 Chef(fe) de l’Office de l’enseignement supérieur
 28 Chef(fe) de l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation
-
 28 Chef(fe) de l’Office de l’agriculture et de la nature
 28 Chef(fe) de l’Office de la population et des migrations
 28 Chef(fe) de l’Office des transports publics
@@ -2834,6 +2879,7 @@ CT Intitulé du poste
 28 Chef(fe) de l’Office des hôpitaux
 28 Chef(fe) de l’Office de la circulation routière et de la navigation
 28 Chef(fe) de l’Office de l’économie hydraulique [Teneur du 26. 10. 2005]
+
 28 Chef(fe) de projet l *
 27 Chef(fe) de division de clinique
 27 Chef(fe) de projet Il *
@@ -2860,9 +2906,10 @@ CT Intitulé du poste
 27 Chef(fe) de l’Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
 27 Secrétaire du parlement
 27 Chef(fe) de l’Office de l’information géographique
+27 Chargé-e de communication du Conseil-exécutif [Introduit le 16. 5. 2007]
+27 Planificateur/trice des finances
 26 Chef(fe) de projet IlI *
 26 Chef(fe) de section I
-
 26 Chef(fe) de section I Police
 26 Délégué(e) aux affaires ecclésiastiques
 26 Directeur/trice d’établissement II
@@ -2872,8 +2919,10 @@ CT Intitulé du poste
 26 Greffier/greffière de la Cour suprême/du Tribunal administratif
 26 Directeur/trice de l’Ecole cantonale de logopédie
 26 Spécialiste la *
+26 Chef(fe) des finances la
 25 Chef(fe) de projet IV *
 25 Chef(fe) de projet de construction l *
+
 25 Chef(fe) de section II
 25 Chef(fe) de section II Police
 25 Directeur/trice d’établissement III
@@ -2890,6 +2939,8 @@ CT Intitulé du poste
 25 Chef(fe) d’office régional des poursuites et des faillites I
 25 Directeur/trice de foyer scolaire
 25 Spécialiste l *
+25 Chef(fe) des finances l
+25 Chef(fe) des ressources humaines l
 24 Secrétaire général(e) de la Commission des recours en matière fiscale
 24 Chef(fe) de projet V*
 24 Chef(fe) de projet de construction ll *
@@ -2897,25 +2948,24 @@ CT Intitulé du poste
 24 Chef(fe) de section III Information, Police
 24 Délégué(e) / coordinateur/trice
 24 Directeur/trice d'institut de formation du corps enseignant IV
-24 Enseignant(e) HESB
-24 Enseignant(e) I HEP
 24 Responsable de secteur spécialisé d'un Inforama Il
 24 Conservateur/trice du registre foncier d'arrondissement I
 24 Psychologue-chef(fe) I
 24 Directeur/trice des soins infirmiers I
-24 Chef(fe) de centre d’expertises et d’examens Ia
-
 24 Chef(fe) de clinique II
 24 Inspecteur/trice scolaire
 24 Médecin hospitalier
-24 Chef(fe) des finances et de la comptabilité I
-24 Chef(fe) de section informatique I
 24 Chef(fe) du Bureau cantonal de l’égalité entre la femme et l’homme
 24 Chef(fe) d’office régional des poursuites et faillites II
 24 Spécialiste ll *
 24 Personne déléguée à la protection de l'enfant [Introduit le 24. 5. 2006]
+24 Chef(fe) des finances ll
+24 Chef(fe) des ressources humaines ll
+24 Chef(fe) de centre d’expertises et d’examens l
+24 Enseignant(e) ll
 23 Chef(fe) de division / enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg I
 23 Chef(fe) de projet VI *
+
 23 Chef(fe) de section IV
 23 Chef(fe) de section IV Police
 23 Chef(fe) de section IV de la Brigade spéciale, Police
@@ -2927,8 +2977,6 @@ CT Intitulé du poste
 23 Responsable de secteur de la protection de la nature I
 23 Préposé(e) aux poursuites et faillites I
 23 Directeur/trice d’institut de formation du corps enseignant V
-23 Enseignant(e) II
-23 Enseignant(e) II HEP
 23 Responsable de secteur spécialisé d’un Inforama III
 23 Greffier/greffière
 23 Greffier/greffière du tribunal des mineurs
@@ -2936,20 +2984,22 @@ CT Intitulé du poste
 23 Psychologue-chef(fe) II
 23 Educateur/trice spécialisé(e) en chef I
 23 Directeur/trice des soins infirmiers II
-23 Chef(fe) de centre d’expertises et d’examens I
 23 Inspecteur/trice forestier/forestière
 23 Pasteur(e)/Curé
 23 Praticien formateur/praticienne formatrice avec mandat élargi I HEP
-23 Pasteur(e) de région I
 23 Expert(e) fiscal(e) en chef
 23 Expert(e) fiscal(e) I
 23 Chef(fe) d’une équipe d’expert(e)s fiscaux
 23 Suppléant(e) du/de la chef(fe) de clinique
 23 Directeur/trice de l’Ecole préparant aux soins infirmiers en psychiatrie
-23 Chef(fe) de section informatique II
-
 23 Chef(fe) de Caisse de l’Etat I
 23 Collaborateur/trice scientifique I
+23 Chef(fe) des finances lll
+23 Chef(fe) des ressources humaines lll
+23 Informaticien(ne) I
+23 Chef(fe) de centre d’expertises et d’examens ll
+23 Enseignant(e) llI
+23 Pasteur(e) de région
 22 Chef(fe) de division/enseignant(e) spécialisé(e) de l’Ecole d’horticulture d’Oeschberg II
 22 Chef(fe) de projet VIl *
 22 Chef(fe) de section V
@@ -2957,16 +3007,15 @@ CT Intitulé du poste
 22 Architecte II / Ingénieur(e) II
 22 Responsable de secteur d’établissement II
 22 Responsable de secteur de la pêche II
+
 22 Responsable de secteur de la protection de la nature II
 22 Préposé(e) aux poursuites et faillites II
-22 Enseignant(e) III
 22 Responsable de secteur spécialisé d’un Inforama IV
 22 Chef(fe) d’une équipe d’expert(e)s fiscaux spécialisés
 22 Enseignant(e)/ Conseiller/ère en agriculture I
 22 Réviseur/euse en chef / Responsable du controlling en chef
 22 Chef(fe) de l’économie de la pêche
 22 Directeur/trice d’école d’enseignement ménager I
-22 Chef(fe) de centre d’expertises et d’examens II
 22 Maître-assistant(e)
 22 Praticien formateur/praticienne formatrice avec mandat élargi II HEP
 22 Psychologue I
@@ -2974,10 +3023,14 @@ CT Intitulé du poste
 22 Expert(e) fiscal(e) II
 22 Inspecteur/trice des routes
 22 Administrateur/trice d’école I
-22 Chef(fe) des finances et de la comptabilité II
-22 Chef(fe) de section informatique III
 22 Chef(fe) de Caisse de l’Etat II
 22 Collaborateur/trice scientifique II
+22 Chef(fe) des finances lV
+22 Responsable du controlling l
+22 Chef(fe) du service du personnel l
+22 Spécialiste des ressources humaines l
+22 Informaticien(ne) II
+22 Enseignant(e) IV
 21 Chef(fe) de projet VIlI*
 21 Chef(fe) de section VI
 21 Chef(fe) de section VI Police
@@ -2988,25 +3041,26 @@ CT Intitulé du poste
 21 Chef(fe) de service I de la Police de sûreté
 21 Chef(fe) de service I de la Police territoriale/Police mobile
 21 Chef(fe) de service Ia
-21 Enseignant(e) IV
 21 Expert(e) fiscal(e) spécialisé(e) I
-
-21 Coordinateur/trice informatique I
 21 Enseignant(e)/Conseiller/ère en agriculture II
 21 Inspecteur/trice des denrées alimentaires
 21 Directeur/trice d’école d’enseignement ménager II
 21 Chef(fe) d’hôtellerie I
-21 Chef(fe) de service informatique I
-21 Chef(fe) de la comptabilité I
-21 Chef(fe) de centre d’expertises et d’examens III
 21 Chef(fe) du Service central de terminologie
 21 Chef(fe) du Service central de traduction
 21 Desservant(e) I
+
 21 Psychologue II
 21 Suppléant(e) du directeur/de la directrice des soins infirmiers
 21 Chef(fe) de Caisse d’Etat III
 21 Directeur/trice de bibliothèque
 21 Collaborateur/trice scientifique III
+21 Chef(fe) des finances V
+21 Responsable du controlling ll
+21 Chef(fe) du service du personnel ll
+21 Spécialiste des ressources humaines ll
+21 Informaticien(ne) Ill
+21 Enseignant(e) V
 20 Chef(fe) de projet IX *
 20 Chef(fe) de section VII
 20 Architecte III / Ingénieur(e) III
@@ -3016,7 +3070,6 @@ CT Intitulé du poste
 20 Chef(fe) d'exploitation agricole / enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg
 I
 20 Chef(fe) de l’administration, Police
-20 Instructeur/trice en chef de la protection civile
 20 Chef(fe) de service Formation et perfectionnement, Police
 20 Chef(fe) de service I
 20 Chef(fe) de service I d’établissement
@@ -3028,25 +3081,25 @@ I
 20 Expert(e) fiscal(e) spécialisé(e) II
 20 Auxiliaire ecclésiastique I
 20 Collaborateur/trice spécialisé(e) supérieur(e) I
-20 Coordinateur/trice informatique II
 20 Enseignant(e)/Conseiller/ère en agriculture III
 20 Educateur/trice spécialisé(e) en chef II
 20 Directeur/trice d’ateliers protégés I
 20 Directeur/trice d’école d’enseignement ménager III
-
-20 Chef(fe) de service informatique II
-20 Chef(fe) de la comptabilité II
 20 Infirmier/ère chef(fe) de service
 20 Desservant(e) II
 20 Psychologue III
 20 Urbaniste d’arrondissement
-20 Pasteur(e) de région II
 20 Réviseur(euse) I / Responsable du controlling I
 20 Assistant(e) social(e) Ia
 20 Assistant(e) social(e)-thérapeute
+
 20 Traducteur/trice-terminologue I
 20 Administrateur/trice d’école II
 20 Collaborateur/trice scientifique IV HESB
+20 Chef(fe) de la comptabilité l
+20 Spécialiste des finances et de la comptabilité l
+20 Spécialiste des ressources humaines lll
+20 Informaticien(ne) IV
 19 Assistant(e) II
 19 Médecin-assistant(e) III
 19 Enseignant(e) dans une école professionnelle du domaine sanitaire II
@@ -3060,9 +3113,7 @@ II
 19 Secrétaire de tribunal I
 19 Chef(fe) de groupe de la Police de sûreté
 19 Collaborateur/trice spécialisé(e) supérieur(e) II
-19 Coordinateur/trice informatique III
 19 Enseignant(e)/Conseiller/ère en économie familiale I
-19 Expert(e) de la circulation en chef
 19 Directeur/trice d'ateliers protégés II
 19 Chef(fe) d'hôtellerie II
 19 Infirmier/ère clinicien(ne) I
@@ -3076,11 +3127,15 @@ II
 19 Terminologue-traducteur/trice
 19 Traducteur/trice-terminologue II
 19 Administrateur/trice d'école III
-
-19 Responsable d'arrondissement de la protection civile
 19 Collaborateur/trice scientifique V HESB
+19 Chef(fe) de la comptabilité ll
+19 Spécialiste des finances et de la comptabilité ll
+19 Chef(fe) du service du personnel lll
+19 Informaticien(ne) V
+19 Responsable de secteur de centre d’expertises et d’examens
 18 Assistant/assistante I HESB
 18 Assistant(e) III
+
 18 Enseignant(e) dans une école professionnelle du domaine sanitaire III
 18 Chef(fe) d'exploitation agricole I
 18 Responsable du controlling II
@@ -3096,13 +3151,11 @@ II
 18 Auxiliaire ecclésiastique II
 18 Collaborateur/trice spécialisé(e) supérieur(e) III
 18 Infirmier/ère spécialisé(e)
-18 Responsable informatique I
 18 Chef(fe) de laboratoire I
 18 Conseiller/ère en agriculture/en économie familiale I
 18 Enseignant(e)/Conseiller/ère en agriculture IV
 18 Chef(fe) ergothérapeute
 18 Chef(fe) physiothérapeute
-18 Chef(fe) de la comptabilité III
 18 Sous-chef(fe) d'hôtellerie I
 18 Chef(fe) de secteur administratif d'école
 18 Inspecteur/trice laitier/ère
@@ -3115,14 +3168,17 @@ II
 18 Educateur/trice spécialisé(e) II
 18 Infirmier/ère chef(fe) d'unité de soins
 18 Inspecteur/trice des routes suppléant(e) II
-18 Expert(e) de la circulation I
 18 Chef(fe) d'atelier I
-18 Instructeur/trice de la protection civile
 18 Officier/officière de l'état civil
-
+18 Spécialiste des finances et de la comptabilité lll
+18 Spécialiste du personnel l
+18 Informaticien(ne) VI
+18 Expert(e) de la circulation l
+18 Médecin-assistant(e) lV
 17 Chef(fe) d'atelier
 17 Chef(fe) d'exploitation agricole II
 17 Chef(fe) de service IV
+
 17 Chef(fe) de service V Police
 17 Chef(fe) de service V de la Police territoriale/Police mobile
 17 Infirmier/ère de santé publique DN II
@@ -3137,11 +3193,9 @@ d'opération, etc.
 17 Chef(fe) de groupe Circulation, Police
 17 Auxiliaire ecclésiastique III
 17 Collaborateur/trice spécialisé(e) supérieur(e) IV
-17 Responsable informatique II
 17 Chef(fe) de cuisine I
 17 Chef(fe) de laboratoire IIa
 17 Enseignant(e)/Conseiller/ère en économie familiale II
-17 Chef(fe) de la comptabilité IV
 17 Sous-chef(fe) d'hôtellerie II
 17 Collaborateur/trice II de la Police de sûreté
 17 Collaborateur/trice de la Centrale d'engagement régionale, Police
@@ -3160,10 +3214,14 @@ d'opération, etc.
 17 Inspecteur/trice technique II
 17 Chef(fe) d'atelier II
 17 Garde-faune I
+17 Comptable l
+17 Spécialiste du personnel ll
+17 Informaticien(ne) VII
+17 Expert(e) de la circulation ll
 16 Assistant/assistante II HESB
 16 Assistant(e) social(e) chef(fe) d'équipe dans un établissement pénitentiaire
-
 16 Responsable de bibliothèque I
+
 16 Préparateur/trice en chef
 16 Chef(fe) de service V
 16 Infirmier/ère DN II, chef(fe) d'équipe
@@ -3172,7 +3230,6 @@ d'opération, etc.
 16 Surveillant(e) de la pêche II
 16 Secrétaire de tribunal II
 16 Chef(fe) de groupe de la Police territoriale/Police mobile
-16 Responsable informatique III
 16 Chef(fe) de cuisine II
 16 Chef(fe) de laboratoire II
 16 Conseiller/ère en agriculture/en économie familiale II
@@ -3195,18 +3252,19 @@ d'opération, etc.
 16 Collaborateur/trice spécialisé(e) technique Ia
 16 Préparateur/trice
 16 Maître/sse de formation en hygiène dentaire à l’Université
-16 Expert(e) de la circulation II
 16 Garde-faune II
+16 Comptable lI
+16 Spécialiste du personnel lll
+16 Informaticien(ne) VIII
+16 Expert(e) de la circulation lll
 15 Assistant(e) social(e) dans un établissement pénitentiaire I
-15 Comptable I
 15 Infirmier/ère DN II
 15 Infirmier/ère diplômé(e) ayant 3 années de formation SIG, Psy, HMP
 15 Diététicien(ne)
 15 Forestier/ère-bûcheron(ne) en chef
 15 Chef(fe) d'équipe I
-15 Responsable informatique IV
-
 15 Directeur/trice de crèche I
+
 15 Chef(fe) de cuisine III
 15 Laborantin(e) Ia
 15 Technicien(ne)-dentiste en chef
@@ -3223,12 +3281,14 @@ d'opération, etc.
 15 Assistant(e) technique en salle d'opération
 15 Collaborateur/trice technique spécialisé(e) I
 15 Traducteur/trice-terminologue III
-15 Expert(e) de la circulation III
 15 Responsable de secteur agricole I
+15 Comptable lII
+15 Assistant(e) du personnel l
+15 Informaticien(ne) IX
+15 Expert(e) de la circulation lV
 14 Thérapeute d'animation I
 14 Assistant(e) social(e) dans un établissement pénitentiaire II
 14 Responsable de bibliothèque II
-14 Comptable II
 14 Infirmier/ère diplômé(e) DN I
 14 Infirmier/ère dont le diplôme n'est pas reconnu par la CRS
 14 Assistant(e) EEG I
@@ -3247,11 +3307,14 @@ d'opération, etc.
 14 Agent(e) de taxation II
 14 Responsable de secrétariat II
 14 Artisan(e) spécialisé(e) I
-14 Ouvrier/ère spécialisé(e) dans l'entretien des routes I
 
-14 Responsable système I
+14 Ouvrier/ère spécialisé(e) dans l'entretien des routes I
 14 Technicien(ne) II
 14 Responsable de secteur agricole II
+14 Collaborateur/trice de comptabilité l
+14 Assistant(e) du personnel ll
+14 Informaticien(ne) X
+14 Expert(e) de la circulation V
 13 Thérapeute d'animation II
 13 Collaborateur/trice qualifié(e) d'hôtellerie I
 13 Assistant(e) social(e) dans un établissement pénitentiaire III
@@ -3261,7 +3324,6 @@ d'opération, etc.
 13 Chef(fe) de conciergerie II
 13 Laborantin(e) II
 13 Télé-opérateur/trice en chef Ia
-13 Collaborateur/trice de comptabilité I
 13 Surveillant(e) I
 13 Aide-éducateur/trice I
 13 Infirmier/ère-assistant(e) CC CRS II
@@ -3272,10 +3334,11 @@ d'opération, etc.
 13 Responsable de secrétariat III
 13 Artisan(e) spécialisé(e) II
 13 Ouvrier/ère spécialisé(e) dans l'entretien des routes II
-13 Responsable système II
 13 Collaborateur/trice technique spécialisé(e) II
 13 Responsable de secteur agricole III
 13 Technicien(ne)-dentiste I
+13 Collaborateur/trice de comptabilité lI
+13 Assistant(e) du personnel lll
 12 Collaborateur/trice qualifié(e) d'hôtellerie II
 12 Ouvrier/ère qualifié(e) I
 12 Chef(fe) de conciergerie III
@@ -3287,16 +3350,14 @@ d'opération, etc.
 12 Télé-opérateur/trice en chef I
 12 Assistant(e) dentaire chef(fe)
 12 Assistant(e) médical(e) I
-12 Collaborateur/trice de comptabilité II
+
 12 Surveillant(e) II
 12 Aide-éducateur/trice II
-
 12 Collaborateur/trice spécialisé(e) Ie
 12 Secrétaire d'école spécialisé(e)
 12 Agent(e) de taxation III
 12 Secrétaire I
 12 Cantonnier/ère I
-12 Responsable système III
 12 Inspecteur/trice technique IV
 12 Collaborateur/trice technique spécialisé(e) III
 12 Hygiéniste dentaire
@@ -3318,7 +3379,6 @@ d'opération, etc.
 11 Assistant(e) dentaire
 10 Ouvrier/ère qualifié(e) III
 10 Employé(e) de bibliothèque
-10 Collaborateur/trice de comptabilité III
 10 Surveillant(e) III
 10 Collaborateur/trice spécialisé(e) IIb
 10 Secrétaire III
@@ -3348,10 +3408,6 @@ Animateur/trice de la petite enfance
 9
 
 Ouvrier/ère agricole qualifié(e) II
-
-9
-
-Collaborateur/trice de comptabilité IV
 
 9
 
@@ -3493,6 +3549,10 @@ Collaborateur/trice artisan(e) V
 
 Collaborateur/trice d'hôtellerie IIId
 
+2
+
+Collaborateur/trice du service de nettoyage
+
 1
 
 Employé(e) de bureau III
@@ -3505,11 +3565,20 @@ L’accord de l’Office du personnel est nécessaire pour fixer la composante i
 lorsque les échelons octroyés par les Directions, la Chancellerie d’Etat ou les unités administratives par
 elles habilitées s'écartent des plages de valeurs suivantes:
 
+Annexe IV [Introduite le 28. 11. 2007]
+Compétence pour les engagements par contrat conformément à l’article 19, alinéa 1, lettres b à d et pour
+la détermination de la composante individuelle du traitement lors de la fixation du traitement de départ
+conformément à l’article 38, alinéa 6:
+L’accord de l’Office du personnel est nécessaire pour fixer la composante individuelle du traitement du
+
+personnel de nettoyage avec progression du traitement au sens de l’article 49 lorsque les échelons
+octroyés par la Direction ou les unités administratives par elle habilitées s’écartent des plages de valeurs
+suivantes:
+
 Appendice
 18.5.2005 O
 ROB 05–42; en vigueur dès le 1. 7. 2005
 Modifications
-
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
@@ -3526,9 +3595,15 @@ ROB 06–100; en vigueur dès le 1. 1. 2007
 et des agentes doivent tous être résorbés dans les trois ans par le biais d’une rémunération ou
 d’une compensation, ou transférés sur le compte épargne-temps.
 2. Ces soldes sont représentés individuellement au 31 décembre 2006.
+
 3. Les personnes concernées ont jusqu’au 31 mars 2007 pour communiquer définitivement à leur
 unité administrative la solution (ch. 1) qu’elles ont choisie pour résorber leur solde.
 4. Les chefs et les cheffes d’office déterminent en dernier ressort, en tenant raisonnablement
 compte des besoins personnels du collaborateur ou de la collaboratrice et de l’intérêt du service,
 la façon dont le solde doit être résorbé.
 5. La présente modification entre en vigueur le 1er janvier 2007.
+16.5.2007 O
+ROB 07–61 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 8. 2007
+28.11.2007 O
+ROB 08–10; en vigueur dès le 1. 3. 2008

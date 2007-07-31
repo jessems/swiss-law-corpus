@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125771/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/125783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -2775,6 +2775,7 @@ GK Stellenbezeichnung
 27 Direktor(in) Anstalt I
 27 Direktor(in) Lehrerinnen- und Lehrerbildung II
 27 Gerichtspräsident(in)
+27 Kommunikationsbeauftragte(r) des Regierungsrates [Eingefügt am 16. 5. 2007]
 27 Institutsleiter(in) I PH
 27 Leiter(in) Recht Direktion I
 27 Leiter(in) Ressourcen Direktion II
@@ -2788,8 +2789,8 @@ GK Stellenbezeichnung
 27 Vorsteher(in) Alters- und Behindertenamt
 27 Vorsteher(in) Amt für Information
 27 Vorsteher(in) Amt für Kultur
-27 Vorsteher(in) Amt für zentrale Dienste der Erziehungsdirektion
 
+27 Vorsteher(in) Amt für zentrale Dienste der Erziehungsdirektion
 27 Vorsteher(in) Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
 27 Vorsteher(in) Ratssekretariat
 27 Vorsteher(in) Amt für Geoinformationen
@@ -2831,8 +2832,8 @@ GK Stellenbezeichnung
 24 Direktor(in) Lehrerinnen- und Lehrerbildung IV
 24 Dozent(in) BFH
 24 Dozent(in) I PH
-24 Fachbereichsleiter(in) Inforama II
 
+24 Fachbereichsleiter(in) Inforama II
 24 Fachspezialist(in) ll *
 24 Kreisgrundbuchverwalter(in) I
 24 Leitende(r) Psychologe, Psychologin I
@@ -2874,8 +2875,8 @@ GK Stellenbezeichnung
 23 Projektleiter(in) Vl *
 23 Regionalpfarrer(in) I
 23 Steuerchefexperte, -expertin
-23 Steuerexperte, -expertin I
 
+23 Steuerexperte, -expertin I
 23 Steuerexperten-Gruppenchef, -chefin
 23 Stv. Oberarzt, -ärztin
 23 Vorsteher(in) Berufsschule für Pflege, Schwerpunkt Psychiatrie
@@ -2916,8 +2917,8 @@ GK Stellenbezeichnung
 21 Assistenzarzt, -ärztin I
 21 Bereichsleiter III Anstalt
 21 Betreibungs- und Konkursbeamte, -beamtin III
-21 Dienstchef(in) I Fahndung Polizei
 
+21 Dienstchef(in) I Fahndung Polizei
 21 Dienstchef(in) I Stationierte / Mobile Polizei
 21 Dienstchef(in) Ia
 21 Dozent(in) IV
@@ -2959,8 +2960,8 @@ GK Stellenbezeichnung
 20 Hilfsgeistliche(r) I
 20 Höhere(r) Sachbearbeiter(in) I
 20 Informatikkoordinator(in) II
-20 Landwirtschaftslehrer(in) / -berater(in) III
 
+20 Landwirtschaftslehrer(in) / -berater(in) III
 20 Leitende(r) Sozialpädagoge, -pädagogin II
 20 Leiter(in) geschützte Werkstätten I
 20 Leiter(in) Haushaltungsschule III
@@ -3002,8 +3003,8 @@ GK Stellenbezeichnung
 19 Sozialpädagoge, -pädagogin I
 19 Strasseninspektor-Stellvertreter(in) I
 19 Stv. Oberschwester, -pfleger
-19 Technische(r) Inspektor(in) I
 
+19 Technische(r) Inspektor(in) I
 19 Terminolog(in)-Übersetzer(in)
 19 Übersetzer(in)-Terminologe / -Terminologin II
 19 Verwalter(in) Schule III
@@ -3044,8 +3045,8 @@ GK Stellenbezeichnung
 18 Sozialarbeiter(in) II
 18 Sozialpädagoge, -pädagogin II
 18 Stationsschwester, -pfleger
-18 Strasseninspektor-Stellvertreter(in) II
 
+18 Strasseninspektor-Stellvertreter(in) II
 18 Verkehrsexperte, -expertin I
 18 Werkstattleiter(in) I
 18 Zivilschutz-Instruktor(in)
@@ -3087,8 +3088,8 @@ GK Stellenbezeichnung
 17 Stv. Stationsschwester, -pfleger
 17 Techniker(in) I
 17 Technische(r) Inspektor(in) II
-17 Werkstattleiter(in) II
 
+17 Werkstattleiter(in) II
 17 Wildhüter(in) I
 16 Assistent(in) II BFH
 16 Betreuer(in) Gruppenleiter(in)
@@ -3130,8 +3131,8 @@ GK Stellenbezeichnung
 15 Buchhalter(in) I
 15 Dipl. Krankenschwester, -pfleger DN II
 15 Dipl. Krankenschwester, -pfleger mit dreijähriger Ausbildung AKP, Psy. KP, KWS
-15 Ernährungsberater(in)
 
+15 Ernährungsberater(in)
 15 Forstwart-Vorarbeiter(in)
 15 Gruppenchef(in) I
 15 Informatikbetreuer(in) IV
@@ -3173,8 +3174,8 @@ GK Stellenbezeichnung
 14 Pfleger(in) FA SRK I
 14 Radiologieassistent(in) I
 14 Sachbearbeiter(in) Ic
-14 Sachbearbeiter(in) Taxation II
 
+14 Sachbearbeiter(in) Taxation II
 14 Sekretariatsleiter(in) II
 14 Spezialhandwerker(in) I
 14 Spezialhandwerker(in) Strassenunterhalt I
@@ -3215,8 +3216,8 @@ GK Stellenbezeichnung
 12 Landwirtschaftliche(r) Berufsmitarbeiter(in) I
 12 Leitende(r) Telefonist(in) I
 12 Leitende(r) Zahnmedizinische(r) Assistent(in)
-12 Medizinische(r) Praxisassistent(in) I
 
+12 Medizinische(r) Praxisassistent(in) I
 12 Mitarbeiter(in) Rechnungswesen II
 12 Mitarbeiter(in) Sicherheitsdienst II
 12 Miterzieher(in) II
@@ -3429,16 +3430,16 @@ Büromitarbeiter(in) III
 Anhang II
 Zuständigkeit für vertragliche Anstellungen nach Artikel 19 Absatz 1 Buchstaben b bis d und zur
 Bestimmung des individuellen Gehaltsbestandteils bei der Festlegung des Anfangsgehalts nach Artikel 38
+
 Absatz 1: [Fassung vom 13. 9. 2006]
 Die Zustimmung des Personalamts zur Festsetzung des individuellen Gehaltsbestandteils ist erforderlich,
-
 wenn die Direktionen oder die von ihnen ermächtigten Organisationseinheiten mit der Gewährung von
 Gehaltsstufen ausserhalb der folgenden Bandbreite liegen:
 
 Anhang IV
+
 18.5.2005 V
 BAG 05–42, in Kraft am 1. 7. 2005
-
 Änderungen
 2.11.2005 V
 BAG 05–132, in Kraft am 1. 7. 2005
@@ -3461,3 +3462,5 @@ Weise (Ziff. 1) sie ihr Guthaben abzubauen wünschen.
 4. Die Amtsvorsteherinnen und Amtsvorsteher legen unter angemessener Berücksichtigung der
 persönlichen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter sowie der dienstlichen Interessen
 abschliessend fest, auf welche Art der Abbau zu erfolgen hat.
+16.5.2007 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 07–61 (II.), in Kraft am 1. 8. 2007
