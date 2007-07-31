@@ -3,104 +3,101 @@ jurisdiction: "OW"
 number: "841.311"
 title: "Ausführungsbestimmungen zum Bundesgesetz über die Heimarbeit"
 lang: "de"
-version: "1983-10-18"
-source: "https://www.lexfind.ch/tolv/64999/de"
+version: "2007-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/841.311/versions/738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12570"
-format: "pdf"
+format: "lexwork"
 ---
 
 841.311
-Ausführungsbestimmungen
-zum Bundesgesetz über die Heimarbeit
-vom 18. Oktober 19831
 
-Der Regierungsrat des Kantons Obwalden
-erlässt,
-in Ausführung des Bundesgesetzes über die Heimarbeit (HArG) vom
-20. März 19812,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
+Ausführungsbestimmungen<br>zum Bundesgesetz über die Heimarbeit
+
+vom 18.10.1983 (Stand 01.08.2007)
+
+Der Regierungsrat des Kantons Obwalden erlässt,
+
+in Ausführung des Bundesgesetzes über die Heimarbeit (HArG) vom 20. März 1981[^1],
+
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 als Ausführungsbestimmungen:
-Art. 1
 
-Zuständige Behörden
+###### Art. 1 Zuständige Behörden
 
-1
+<sup>1</sup> Zuständig für den Vollzug des Heimarbeitsgesetzes im Kanton sind die Technischen Inspektorate und die Einwohnergemeinderäte. \*
 
-Zuständig für den Vollzug des Heimarbeitsgesetzes im Kanton sind das
-Gewerbedepartement und die Einwohnergemeinderäte.
+<sup>2</sup> Die Aufsicht über den Vollzug des Heimarbeitsgesetzes übt der Regierungsrat aus.
 
-2
+<sup>3</sup> Der Regierungsrat ist gleichzeitig Beschwerdeinstanz.
 
-Die Aufsicht über den Vollzug des Heimarbeitsgesetzes übt der Regierungsrat aus.
+###### Art. 2 Vollzugsmassnahmen der Technischen Inspektorate \*
 
-3
+<sup>1</sup> Die Technischen Inspektorate vollziehen das Heimarbeitsgesetz, soweit keine andere Behörde zuständig ist. Sie treffen namentlich folgende Massnahmen: \*
 
-Der Regierungsrat ist gleichzeitig Beschwerdeinstanz.
+- a. den Entscheid in Zweifelsfällen über die Anwendung des Gesetzes (Art. 2 HArG[^3]);
+- b. die Kontrollen bei den Arbeitgebern und Heimarbeitnehmern (Art. 11 Abs. 2 HArGV[^4]);
+- c. die Führung des Arbeitgeberregisters und das Bescheinigen der Registereintragung (Art. 10 HArG);
+- d. die Beratung der Arbeitgeber und Heimarbeitnehmer (Art. 11 Abs. 2 HArGV);
+- e. die Bewilligungen um Ausnahme von der zeitlichen Begrenzung der Ausgabe von Heimarbeit (Art. 7 HArG);
+- f. \* die jährlichen Berichte an das Staatssekretariat für Wirtschaft (seco) (Art. 11 Abs. 3 HArGV);
+- g. die Koordination der Vollzugsmassnahmen mit den Vollzugsbehörden anderer Kantone bei Ausgabe von Heimarbeit über die Kantonsgrenze hinaus.
 
-Art. 2
+###### Art. 3 Vollzugsmassnahmen des Einwohnergemeinderates
 
-Vollzugsmassnahmen des Gewerbedepartementes
+<sup>1</sup> Der Einwohnergemeinderat ermittelt die in das Arbeitgeberregister einzutragenden Arbeitgeber und die Eintragsänderungen.
 
-Das Gewerbedepartement vollzieht das Heimarbeitsgesetz, soweit keine
-andere Behörde zuständig ist. Es trifft namentlich folgende Massnahmen:
-a. den Entscheid in Zweifelsfällen über die Anwendung des Gesetzes
-(Art. 2 HArG);
-b. die Kontrollen bei den Arbeitgebern und Heimarbeitnehmern (Art. 11
-Abs. 2 HArGV);
-c. die Führung des Arbeitgeberregisters und das Bescheinigen der
-Registereintragung (Art. 10 HArG);
-d. die Beratung der Arbeitgeber und Heimarbeitnehmer (Art. 11 Abs. 2
-HArGV);
-e. die Bewilligungen um Ausnahme von der zeitlichen Begrenzung der
-Ausgabe von Heimarbeit (Art. 7 HArG);
-f. die jährlichen Berichte an das Bundesamt für Industrie, Gewerbe und
-Arbeit (Art. 11 Abs. 3 HArGV);
-g. die Koordination der Vollzugsmassnahmen mit den Vollzugsbehörden
-anderer Kantone bei Ausgabe von Heimarbeit über die Kantonsgrenze
-hinaus.
-Art. 3
+###### Art. 4 \* Rechtsmittel
 
-Vollzugsmassnahmen des Einwohnergemeinderates
+<sup>1</sup> Gegen Verfügungen und Entscheide der Technischen Inspektorate kann innert 20 Tagen seit Zustellung beim Volkswirtschaftsdepartement schriftlich und begründet Beschwerde erhoben werden.
 
-Der Einwohnergemeinderat ermittelt die in das Arbeitgeberregister einzutragenden Arbeitgeber und die Eintragsänderungen.
-Art. 4
+###### Art. 5 Gebühren
 
-Rechtsmittel
+<sup>1</sup> Für Bewilligungen nach Art. 7 Abs. 1 des Heimarbeitsgesetzes wird vom Arbeitgeber eine Gebühr von Fr. 30.– erhoben.[^5]
 
-Gegen Verfügungen und Entscheide des Gewerbedepartementes kann
-innert 20 Tagen seit Zustellung beim Regierungsrat schriftlich und begründet
-Beschwerde erhoben werden.
+###### Art. 6 Aufhebung bisherigen Rechts
 
-AB zum Bundesgesetz über die Heimarbeit
+<sup>1</sup> Die Ausführungsverordnung vom 19. Februar 1942[^6] zum Bundesgesetz über die Heimarbeit vom 12. Dezember 1940 wird aufgehoben.
 
-Art. 5
+###### Art. 7 Inkrafttreten
 
-841.311
+<sup>1</sup> Diese Ausführungsbestimmungen treten sofort in Kraft.
 
-Gebühren
+**Informationen zum Erlass**
 
-Für Bewilligungen nach Art. 7 Abs. 1 des Heimarbeitsgesetzes wird vom
-Arbeitgeber eine Gebühr von Fr. 30.– erhoben.4
-Art. 6
+Ursprüngliche Fundstelle: OGS 1983, 108
 
-Aufhebung bisherigen Rechts
+geändert durch
 
-Die Ausführungsverordnung vom 19. Februar 19425 zum Bundesgesetz über
-die Heimarbeit vom 12. Dezember 1940 wird aufgehoben.
-Art. 7
+- die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (OGS 2007, 26 und 35)
 
-Inkrafttreten
+OGS 1983, 108
 
-Diese Ausführungsbestimmungen treten sofort in Kraft.
+# Änderungstabelle - Nach Beschluss
 
-1
-2
-3
-4
-5
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.10.1983 | 18.10.1983 | Erlass | Erstfassung | OGS 1983, 108 |
+| 01.05.2007 | 01.08.2007 | Art. 1 Abs. 1 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 2 | Titel geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 2 Abs. 1 | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 2 Abs. 1, f. | geändert | OGS 2007, 26 |
+| 01.05.2007 | 01.08.2007 | Art. 4 | totalrevidiert | OGS 2007, 26 |
 
-LB XVIII, 256
-SR 822.31
-LB XIII, 1
-Vom Bundesamt für Industrie, Gewerbe und Arbeit am 29. November 1983 genehmigt
-LB VII, 377
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.10.1983 | 18.10.1983 | Erstfassung | OGS 1983, 108 |
+| Art. 1 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 2 | 01.05.2007 | 01.08.2007 | Titel geändert | OGS 2007, 26 |
+| Art. 2 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 2 Abs. 1, f. | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 |
+| Art. 4 | 01.05.2007 | 01.08.2007 | totalrevidiert | OGS 2007, 26 |
+
+[^1]: SR 822.31
+[^2]: GDB 101.0
+[^3]: SR 822.31
+[^4]: SR 822.311
+[^5]: Vom Bundesamt für Industrie, Gewerbe und Arbeit am 29. November 1983 genehmigt
+[^6]: OGS 1943, 97
