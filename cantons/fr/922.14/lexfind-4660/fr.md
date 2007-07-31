@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Reglement über die Ausübung der Jagd"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/20243/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/20246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4660"
 format: "pdf"
 ---
@@ -67,14 +67,10 @@ vendredis des mois de novembre, décembre, janvier et février pour la
 chasse avec le permis C, D, E, E cormoran ou H ;
 d) hors des périodes fixées pour les différentes chasses.
 Art. 4
-
 b) Heures de chasse
-
 1 Par visibilité suffisante, il est permis de tirer les animaux aux heures
-
 suivantes :
 – en septembre :
-
 de 6 h 30 à 20 h 00 (heure d’été)
 de 5 h 30 à 19 h 00 (heure d’hiver)
 – en octobre :
@@ -110,6 +106,7 @@ article.
 4 En dehors des heures indiquées dans le présent article, les armes doivent
 
 être déchargées.
+
 Art. 5
 c) Déplacements en dehors de la période de chasse
 Il est permis de se rendre, par les voies habituelles, dans les territoires de
@@ -165,10 +162,15 @@ lieu où la chasse est interdite doivent l’y poursuivre, mais sans porter
 d’autre arme que le pistolet mentionné à l’article 23 du présent règlement
 pour achever l’animal.
 Art. 9
+
 Chasse en montagne et en plaine
+
 1 Il est interdit de pratiquer le même jour la chasse en montagne et la
+
 chasse en plaine.
+
 2 Durant la période de la chasse au chamois, le chasseur doit, chaque jour
+
 où il chasse et dès qu’il se trouve sur le terrain de chasse, inscrire dans son
 carnet de contrôle la date du jour et, dans la colonne prévue à cet effet, la
 lettre A s’il chasse en montagne ou la lettre B s’il chasse en plaine.
@@ -357,9 +359,8 @@ réducteur pour canon lisse ne doit pas dépasser 90 millimètres.
 3 Les cartouches à percussion annulaire et les balles blindées pour armes de
 poing peuvent être utilisées à cet effet.
 Art. 24
-
 d) Sécurité
-les armes utilisées pour la chasse doivent être munies d’un
+1 Toutes les armes utilisées pour la chasse doivent être munies d’un
 dispositif de sécurité.
 2 En dehors de l’action de chasse, toute arme doit être déchargée.
 3 En période de chasse, y compris durant les jours où la chasse est interdite,
@@ -368,7 +369,6 @@ dans une housse fermée et placée à l’arrière du véhicule. Conformément �
 la législation fédérale sur les armes, les armes et les munitions doivent être
 entreposées séparément ; les magasins ne doivent pas contenir de
 munitions.
-1 Toutes
 
 8
 
@@ -404,8 +404,8 @@ Les chiens utilisés à la chasse doivent être vaccinés contre la rage,
 conformément à la législation en la matière.
 Art. 28
 d) Utilisation et interdictions
-1 Les personnes qui remplissent les conditions mentionnées à l’article 26 al.
-1 et 2 du présent règlement peuvent laisser chasser des chiens tous les
+1 Les personnes qui remplissent les conditions mentionnées à l’article 26
+al. 1 et 2 du présent règlement peuvent laisser chasser des chiens tous les
 jours de chasse et durant les heures de chasse.
 2 Les personnes qui remplissent les conditions mentionnées à l’article 26
 al. 1, 2 et 3 du présent règlement peuvent laisser chasser des chiens durant
@@ -430,11 +430,8 @@ limité en nombre, des dommages-intérêts sont dus. Si l’incident a lieu en
 dehors de la période où cet animal peut être chassé ou s’il s’agit d’une
 espèce protégée, des dommages-intérêts sont également dus.
 Art. 29
-
 e) Chiens de rouge
-
 1 Celui qui utilise un chien de rouge pour la recherche du gibier blessé ou
-
 mort doit être porteur d’un certificat attestant la réussite des épreuves y
 relatives organisées par les associations cynologiques et cynégétiques
 reconnues.
@@ -464,7 +461,6 @@ h) Chiens pour la chasse du gibier à plume
 
 leveurs de gibier (broussailleurs) est obligatoire.
 2 Pour la chasse des oiseaux d’eau, l’emploi d’un chien dressé au rapport
-
 sur terre et dans l’eau est obligatoire, sauf pour la chasse depuis un bateau.
 
 10
@@ -489,6 +485,7 @@ récupérés immédiatement.
 d’arme.
 CHAPITRE 4
 Obligations
+
 Art. 34
 Recherche des animaux blessés (art. 29 LCha)
 1 Tout animal sur lequel le chasseur a tiré doit être recherché.
@@ -508,7 +505,7 @@ Animaux abattus, viscères, mutilation (art. 29 LCha)
 1 Tout animal abattu doit être emporté ; il est interdit de l’abandonner sur le
 
 terrain.
-viscères ne pouvant être acheminés vers un centre collecteur de
+2 Les viscères ne pouvant être acheminés vers un centre collecteur de
 déchets animaux ne peuvent pas être laissés sur le terrain à moins de 20
 mètres des routes, chemins forestiers, sentiers pédestres, lacs, cours d’eau,
 marais, fontaines ou grottes ; ils doivent être recouverts de feuilles ou
@@ -518,8 +515,6 @@ principe de recouvrir les viscères avec des pierres.
 contrôle ou de rendre celui-ci impossible, notamment d’enlever les
 mamelles des chamois et des chevreuils sur le terrain de chasse ainsi que
 des cerfs et des sangliers avant leur présentation aux organes de contrôle.
-2 Les
-
 11
 
 Exercice de la chasse – R
@@ -635,14 +630,19 @@ Animaux inutilisables (art. 29 LCha)
 contingent de la personne qui les a tirés. Ils doivent être inscrits dans son
 carnet et, le cas échéant, munis de la marque de contrôle ; la formule de
 contrôle doit être remplie.
-2 Lorsqu’il s’agit d’animaux en mauvais état, le garde-faune peut remplacer
-la marque et la formule de contrôle. Dans ce cas, les animaux, y compris
-leur trophée, sont confisqués.
+2 Lorsqu’il s’agit d’animaux en mauvais état, le garde-faune peut
+remplacer la marque et la formule de contrôle. Dans ce cas, les animaux, y
+compris leur trophée, sont confisqués.
 Art. 43
+
 Animaux marqués (art. 29 LCha)
-Le chasseur qui abat un animal muni d’une marque distinctive (marque
+
+1 Le chasseur qui abat un animal muni d’une marque distinctive (marque
+
 auriculaire, bague, etc.) doit remettre cette marque au Service ou à un
 garde-faune.
+2 Il est interdit de tirer tout animal muni d’un appareil émetteur ou de
+localisation.
 CHAPITRE 5
 Sanctions administratives et dispositions pénales
 Art. 44
@@ -656,8 +656,6 @@ d) article 36 concernant les marques de contrôle ;
 e) article 37 al. 1 et 3 concernant les formules de contrôle ;
 f) article 38 concernant le carnet de contrôle et de statistique ;
 g) article 39 concernant le tir pour le compte d’un autre chasseur.
-2 Le tir par erreur d’un animal entraîne son séquestre, sauf si les conditions
-suivantes sont remplies :
 
 14
 
@@ -665,6 +663,9 @@ Exercice de la chasse – R
 
 922.14
 
+2 Le tir par erreur d’un animal entraîne son séquestre, sauf si les conditions
+
+suivantes sont remplies :
 a) le chasseur est titulaire d’un permis qui lui donne le droit de tirer cette
 espèce ;
 b) le chasseur n’a pas épuisé son contingent, pour le cas où il s’agirait
@@ -678,8 +679,8 @@ l’exercice de la chasse.
 Art. 45
 Saisie du permis (art. 20 LCha)
 En cas de non-respect des articles 36, 37 al. 1 et 3, 38 et 39 du présent
-règlement, le permis est saisi conformément aux dispositions de l’article 20
-al. 3 et 4 LCha.
+règlement, le permis est saisi conformément aux dispositions de l’article
+20 al. 3 et 4 LCha.
 Art. 46
 Négligence
 En cas de négligence de peu de gravité, il peut être renoncé au séquestre
