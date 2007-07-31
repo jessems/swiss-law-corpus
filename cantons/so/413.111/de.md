@@ -3,21 +3,22 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80312/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/80317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "pdf"
 ---
 
 413.111
 Volksschulgesetz
-Vom 14. September 1969 (Stand 1. Januar 2007)
+Vom 14. September 1969 (Stand 1. August 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47 der Kantonsverfassung vom 23. Oktober 1887
 nach Kenntnisnahme von Bericht und Antrag des Regierungsrates vom
 7. Juni 1968
 beschliesst:
+
 I. Teil
 
 Allgemeine Bestimmungen
@@ -47,7 +48,6 @@ d) die Bezirksschule;
 1
 e) die Kleinklassen; )
 f) die Sonderschule.
-
 ________________
 1
 
@@ -163,27 +163,26 @@ obligatorisch. )
 Die Verteilung der wöchentlichen Unterrichtsstunden (Stundenplan) erfolgt auf Grund der Bildungspläne durch den zuständigen Schulleiter in
 Verbindung mit der Lehrerschaft. Sie unterliegt der Genehmigung der
 kantonalen Aufsichtsbehörde.
-5
+bis 5
 
-§ 11. ) Lehrmittel
-Das Departement für Bildung und Kultur bestimmt auf Vorschlag der
-kantonalen Lehrmittelkommission, welche Lehrmittel in den Schulen zu
-verwenden sind.
+§ 10 . ) Blockzeiten
+Alle Kinder im ersten Kindergartenjahr stehen an mindestens drei Vormittagen unter der Obhut des Kindergartens. Im zweiten Kindergartenjahr
+sowie in der Primarschule stehen alle Kinder an fünf Vormittagen während dreieinhalb Stunden unter der Obhut des Kindergartens bzw. der
+Schule.
+2
+Die kommunale Aufsichtsbehörde entscheidet aufgrund lokaler Verhältnisse über die Gestaltung der Obhutszeit.
+3
+Die kantonale Aufsichtsbehörde entscheidet namens des Departementes
+für Bildung und Kultur über Ausnahmen.
 1
 
 6
 
-§ 12. ) Schülerzahlen
-Das Departement für Bildung und Kultur setzt Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige fest.
-§ 13. Änderungen
-Die Bildung neuer und die Aufhebung bestehender Schulen bedürfen der
-7
-Bewilligung des Departements für Bildung und Kultur. )
-2
-Über die Bildung und die Aufhebung von Abteilungen für Werken und
-für Hauswirtschaft entscheidet das Departement für Bildung und Kul8 9
-tur ). )
+§ 11. ) Lehrmittel
 1
+Das Departement für Bildung und Kultur bestimmt auf Vorschlag der
+kantonalen Lehrmittelkommission, welche Lehrmittel in den Schulen zu
+verwenden sind.
 
 ________________
 1
@@ -197,12 +196,6 @@ ________________
 )
 6
 )
-7
-)
-8
-)
-9
-)
 2
 3
 
@@ -210,16 +203,28 @@ ________________
 § 8 Absatz 3 Fassung vom 24. April 2005.
 § 9 Absatz 2 beigefügt am 7. Dezember 1986.
 § 10 Fassung vom 24. April 2005.
+bis
+§ 10 eingefügt am 22. März 2006.
 § 11 Fassung vom 4. Juli 2000.
-§ 12 Fassung vom 24. April 2005.
-§ 13 Absatz 1 Fassung vom 24. April 2005.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 13 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 643.
 
 3
 
 413.111
-bis 1
+1
+
+§ 12. ) Schülerzahlen
+Das Departement für Bildung und Kultur setzt Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige fest.
+§ 13. Änderungen
+Die Bildung neuer und die Aufhebung bestehender Schulen bedürfen der
+2
+Bewilligung des Departements für Bildung und Kultur. )
+2
+Über die Bildung und die Aufhebung von Abteilungen für Werken und
+für Hauswirtschaft entscheidet das Departement für Bildung und Kul3 4
+tur ). )
+1
+
+bis 5
 
 § 13 . ) Schule als pädagogisches Dienstleistungsunternehmen
 1
@@ -238,7 +243,7 @@ Jede Schulgemeinde hat für geeignete Schulräume und -anlagen und
 deren Unterhalt zu sorgen. Die Baupläne sind dem zuständigen Amt zur
 Genehmigung zu unterbreiten. Leistet der Kanton Beiträge oder handelt
 es sich um Bauten für Sonderschulen, so obliegt die Genehmigung dem
-2
+6
 Regierungsrat. )
 2
 Werden nicht genehmigte Räume und Anlagen zu Schulzwecken benützt
@@ -259,37 +264,45 @@ Der Kanton unterhält einen Schulpsychologischen Dienst und sorgt für
 die kinderpsychiatrische Betreuung.
 2
 Die Gemeinden sorgen für den schulärztlichen Dienst und die regelmässige Schulzahnpflege.
-3
-Die Organisation wird in der Spezialgesetzgebung geregelt. Die Verteilung der Kosten wird durch den Regierungsrat festgelegt.
-§ 17. Musikunterricht
-Der Kanton gewährt den Schulgemeinden Beiträge an die Besoldungen für
-den Musikunterricht.
-3
-
-§ 18. ) Kindergärten
-1. Grundsatz
-Die Gemeinden sind verpflichtet, den Besuch des Kindergartens während
-der letzten zwei Jahre vor Beginn der Schulpflicht zu ermöglichen.
-
 ________________
 1
 
 )
 )
-3
+)
+4
+)
+5
+)
+6
 )
 2
+3
 
 4
 
+§ 12 Fassung vom 24. April 2005.
+§ 13 Absatz 1 Fassung vom 24. April 2005.
+neue Departementsbezeichnung ab 1. August 2000.
+§ 13 Absatz 2 beigefügt am 7. Dezember 1986; GS 90, 643.
 bis
-
 § 13 eingefügt am 24. April 2005.
 § 14 Absatz 1 Fassung vom 7. Februar 1999.
-§ 18 Fassung vom 7. Juni 1998.
 
 413.111
-bis 1
+3
+
+Die Organisation wird in der Spezialgesetzgebung geregelt. Die Verteilung der Kosten wird durch den Regierungsrat festgelegt.
+§ 17. Musikunterricht
+Der Kanton gewährt den Schulgemeinden Beiträge an die Besoldungen für
+den Musikunterricht.
+1
+
+§ 18. ) Kindergärten
+1. Grundsatz
+Die Gemeinden sind verpflichtet, den Besuch des Kindergartens während
+der letzten zwei Jahre vor Beginn der Schulpflicht zu ermöglichen.
+bis 2
 
 § 18 . ) 2. Staatsbeiträge
 Der Kanton fördert kommunale und private Kindergärten durch Beiträge
@@ -299,49 +312,6 @@ Der Regierungsrat legt die Voraussetzungen für die Ausrichtung dieser
 Beiträge fest.
 1
 
-II. Teil
-
-Schüler
-§ 19.
-
-Schulpflicht
-a) allgemein
-1
-Bei Beginn des Schuljahres im Frühling werden die Kinder schulpflichtig,
-2
-die bis 31. Oktober das siebente Altersjahr vollenden. )
-2
-Bei Beginn des Schuljahres im Herbst werden die Kinder schulpflichtig,
-3
-die bis 31. Dezember das siebente Altersjahr vollenden. )
-3
-Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet
-die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams,
-gestützt auf das Gesuch der Eltern, ob der Eintritt in die Primarschule um
-4
-ein Jahr vorverlegt wird. )
-4
-Bei Kindern, deren Schulreife fraglich ist, entscheidet die kommunale
-Aufsichtsbehörde auf Antrag des Einschulungsteams, ob der Eintritt in die
-Primarschule um ein Jahr hinausgeschoben wird oder eine Aufnahme in
-5
-die Einführungsklasse erfolgt. )
-5
-Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
-§ 20. b) für gebrechliche Kinder
-1
-Über die Zuweisung körperlich oder geistig behinderter oder verhaltensauffälliger Kinder in die entsprechenden Schularten entscheidet die kommunale Aufsichtsbehörde nach Begutachtung durch den Schulpsychologi6
-schen Dienst und gegebenenfalls nach Anhören des Lehrers. )
-2
-Für die Befreiung von der Schulpflicht ist das Departement für Bildung
-7
-und Kultur ) zuständig.
-§ 21. c) Dauer
-Die Schulpflicht dauert 9 Jahre.
-2
-Die Gemeinden können ein fakultatives zehntes Schuljahr einführen.
-1
-
 ________________
 1
 
@@ -350,23 +320,87 @@ ________________
 
 2
 
+§ 18 Fassung vom 7. Juni 1998.
+bis
+§ 18 eingefügt am 7. Juni 1998.
+
+5
+
+413.111
+II. Teil
+
+Schüler
+§ 19.
+
+Schulpflicht
+a) allgemein
+Bei Beginn des Schuljahres im Frühling werden die Kinder schulpflichtig,
+1
+die bis 31. Oktober das siebente Altersjahr vollenden. )
+2
+Bei Beginn des Schuljahres im Herbst werden die Kinder schulpflichtig,
+2
+die bis 31. Dezember das siebente Altersjahr vollenden. )
+3
+Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet
+die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams,
+gestützt auf das Gesuch der Eltern, ob der Eintritt in die Primarschule um
+3
+ein Jahr vorverlegt wird. )
+4
+Bei Kindern, deren Schulreife fraglich ist, entscheidet die kommunale
+Aufsichtsbehörde auf Antrag des Einschulungsteams, ob der Eintritt in die
+Primarschule um ein Jahr hinausgeschoben wird oder eine Aufnahme in
+4
+die Einführungsklasse erfolgt. )
+5
+Der Kantonsrat kann zur Koordination mit andern Kantonen die Bestimmungen über den Beginn der Schulpflicht abändern.
+1
+
+§ 20. b) für gebrechliche Kinder
+1
+Über die Zuweisung körperlich oder geistig behinderter oder verhaltensauffälliger Kinder in die entsprechenden Schularten entscheidet die kommunale Aufsichtsbehörde nach Begutachtung durch den Schulpsychologi5
+schen Dienst und gegebenenfalls nach Anhören des Lehrers. )
+2
+Für die Befreiung von der Schulpflicht ist das Departement für Bildung
+6
+und Kultur ) zuständig.
+§ 21. c) Dauer
+Die Schulpflicht dauert 9 Jahre.
+2
+Die Gemeinden können ein fakultatives zehntes Schuljahr einführen.
+1
+
+7
+
+§ 22. ) Begründete Schulversäumnisse
+Kein schulpflichtiges Kind darf ohne wichtigen Grund dem Unterricht
+fernbleiben. Ist ein solcher Grund vorauszusehen, muss vorher für das
+Versäumnis eine Bewilligung eingeholt werden. Diese wird bis zu 4 aufeinanderfolgenden Halbtagen von den Lehrern, bis zu 2 Wochen vom
+zuständigen Schulleiter und für eine längere Dauer durch die kantonale
+________________
+1
+
+)
+
+2
+
+)
+
 3
 
 )
-
-4
-
 )
 )
+6
 )
 7
 )
+4
 5
+
 6
 
-bis
-
-§ 18 eingefügt am 7. Juni 1998.
 § 19 Absatz 1 hinfällig. Das Schuljahr beginnt gemäss KRB vom 17. September
 1986 (BGS 411.215.1 ) ab 1989 nach den Sommerferien.
 Schulpflichtig werden die Kinder, die bis zum vorangehenden 30. April das
@@ -375,20 +409,12 @@ sechste Altersjahr vollendet haben.
 § 19 Absatz 4 Fassung vom 24. April 2005.
 § 20 Absatz 1 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
-
-5
+§ 22 Fassung vom 24. April 2005.
 
 413.111
-1
-
-§ 22. ) Begründete Schulversäumnisse
-Kein schulpflichtiges Kind darf ohne wichtigen Grund dem Unterricht
-fernbleiben. Ist ein solcher Grund vorauszusehen, muss vorher für das
-Versäumnis eine Bewilligung eingeholt werden. Diese wird bis zu 4 aufeinanderfolgenden Halbtagen von den Lehrern, bis zu 2 Wochen vom
-zuständigen Schulleiter und für eine längere Dauer durch die kantonale
 Aufsichtsbehörde erteilt. Ist das Schulversäumnis nicht vorauszusehen, soll
 es dem Lehrer möglichst bald gemeldet werden.
-2
+1
 
 § 23. ) Unbegründete Schulversäumnisse
 Bleiben Schüler erstmals unbegründet dem Unterricht fern, sind die Eltern durch den Lehrer zu ermahnen.
@@ -401,10 +427,10 @@ a) den Schulbesuch vom Oberamt vollstrecken lassen
 b) die Eltern mit einer Busse bis zu 1‘000 Franken bestrafen
 1
 
-3
+2
 
 § 24. ... )
-bis 4
+bis 3
 
 § 24 . ) Disziplin
 a) Verantwortlichkeiten
@@ -421,13 +447,18 @@ d) halten ihre Kinder an, die Regeln und Weisungen der Schule einzuhalten und de
 3
 Inhaber der elterlichen Sorge, die ihren Pflichten der Schule gegenüber
 nicht nachkommen, werden von der Schulkommission schriftlich mit Bussenandrohung ermahnt. Sie können von der Schulkommission nach erfolgloser Ermahnung mit einer Busse bis zu 1'000 Franken bestraft werden.
-ter 5
+ter 4
 
 § 24 . ) b) Massnahmen
 1
 Die Lehrperson ergreift gegenüber Schülern, deren Verhalten zu Beanstandungen Anlass gibt, diejenigen Massnahmen nach Absatz 2, die zur
 Aufrechterhaltung des Schulbetriebes nötig sind. Die Lehrperson orientiert
 bei Disziplinarproblemen frühzeitig die Schulkommission und zieht Fachstellen bei.
+2
+Die Lehrperson kann folgende Massnahmen ergreifen:
+a) zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtszeit;
+b) Wegweisung aus der Lektion oder aus einer Veranstaltung;
+c) Aussprache mit den Inhabern der elterlichen Sorge bzw. den Erziehungsberechtigten;
 ________________
 1
 
@@ -436,14 +467,9 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
-6
-
-§ 22 Fassung vom 24. April 2005.
 § 23 Fassung vom 24. April 2005.
 § 24 aufgehoben am 24. April 2005.
 bis
@@ -451,13 +477,9 @@ bis
 ter
 § 24 eingefügt am 31. August 2004.
 
-413.111
-2
+7
 
-Die Lehrperson kann folgende Massnahmen ergreifen:
-a) zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtszeit;
-b) Wegweisung aus der Lektion oder aus einer Veranstaltung;
-c) Aussprache mit den Inhabern der elterlichen Sorge bzw. den Erziehungsberechtigten;
+413.111
 d) schriftliche Ermahnung an die Inhaber der elterlichen Sorge bzw. die
 Erziehungsberechtigten;
 e) Ausschluss von einer Veranstaltung;
@@ -503,6 +525,14 @@ quinquies 2
 1
 Bei einem Ausschluss sorgen die Inhaber der elterlichen Sorge, nötigenfalls unter Beizug von Fachstellen, für eine angemessene Betreuung und
 Beschäftigung, mit dem Ziel der Wiedereingliederung und ordentlichen
+Beendigung der obligatorischen Schulzeit. Die Lehrperson plant rechtzeitig die Wiedereingliederung.
+2
+ter
+Bei einem Ausschluss von der Schule (§ 24 Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
+3
+Die Kostentragung für die Betreuung und Beschäftigung der von der
+Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des
+zivilrechtlichen Kindesschutzes.
 ________________
 1
 
@@ -510,6 +540,8 @@ ________________
 )
 
 2
+
+8
 
 quater
 
@@ -519,17 +551,7 @@ quinquies
 § 24
 eingefügt am 31. August 2004.
 
-7
-
 413.111
-Beendigung der obligatorischen Schulzeit. Die Lehrperson plant rechtzeitig die Wiedereingliederung.
-2
-ter
-Bei einem Ausschluss von der Schule (§ 24 Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
-3
-Die Kostentragung für die Betreuung und Beschäftigung der von der
-Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des
-zivilrechtlichen Kindesschutzes.
 sexies 1
 
 § 24 . ) e) Prävention
@@ -572,8 +594,6 @@ ________________
 )
 2
 
-8
-
 sexies
 
 § 24
@@ -582,6 +602,8 @@ eingefügt am 31. August 2004.
 neue Departementsbezeichnung ab 1. August 2000.
 § 25 Absatz 4 Fassung vom 7. Februar 1999.
 § 26 aufgehoben am 29. November 1998.
+
+9
 
 413.111
 III. Teil
@@ -623,10 +645,10 @@ ________________
 
 2
 
+10
+
 § 32 Absatz 2 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
-
-9
 
 413.111
 § 34. Besondere Aufgabe der Bezirksschule
@@ -687,13 +709,13 @@ ________________
 2
 3
 
-10
-
 § 34 Absatz 4 angefügt am 29. Juni 2005 Mittelschulgesetz.
 § 35 Absatz 2 Fassung vom 24. April 2005.
 Fassung vom 19. September 1983; GS 89, 317.
 Fassung vom 19. September 1983; GS 89, 317.
 Fassung vom 19. September 1983; GS 89, 317.
+
+11
 
 413.111
 1
@@ -760,6 +782,8 @@ ________________
 
 )
 
+12
+
 5. Titel aufgehoben am 24. April 2005.
 § 38 aufgehoben am 24. April 2005.
 § 39 aufgehoben am 7. Dezember 1986.
@@ -768,8 +792,6 @@ beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 Wo gegen Beschlüsse des RR Beschwerde an den KR geführt werden kann,
 beträgt die Frist, im Gegensatz zu § 32 VRG, 30 Tage.
 § 42 Absatz 1 Fassung vom 24. April 2005.
-
-11
 
 413.111
 § 43. c) Zweckverband
@@ -817,11 +839,11 @@ ________________
 2
 3
 
-12
-
 § 45 Absatz 2 Fassung vom 24. April 2005.
 neue Departementsbezeichnung ab 1. August 2000.
 § 48 Fassung vom 7. Juni 1998.
+
+13
 
 413.111
 V. Teil
@@ -829,45 +851,93 @@ V. Teil
 Lehrer
 1
 
-1. Lehrberechtigung )
-§ 49. Grundsatz
+1. Voraussetzungen für die Ausübung des Lehrberufes )
+2
+
+§ 49. ) Grundsatz
 1
-In den Schuldienst wird aufgenommen, wer die erforderliche Ausbildung
-im Sinne der nachfolgenden Bestimmungen und die für einen Erzieher
-erforderlichen Charaktereigenschaften besitzt.
+Die vom Departement erteilte Unterrichtsberechtigung (Berufsausübungsbewilligung) ist Voraussetzung für die Ausübung des Lehrberufs.
+Diese wird erteilt, wenn kumulativ folgende Voraussetzungen erfüllt sind:
+a) die für die Ausübung des Lehrberufs notwendige persönliche Eignung;
+b) die für die entsprechende Lehrtätigkeit erforderliche fachliche Qualifikation (Lehrberechtigung);
 2
-Vorbehalten bleiben die Vorschriften der Sanitätsgesetzgebung.
-2
+Vorbehalten bleibt § 50 Absatz 3.
+3
 
 § 50. ) Lehrberechtigung
 1
-Als Lehrkraft für die entsprechende Schulart und Schulstufe kann angestellt werden, wer ein vom Kanton anerkanntes schweizerisches Lehrdiplom erworben hat.
+Die Lehrberechtigung bestätigt die fachliche Qualifikation einer Lehrperson und wird von der Schweizerischen Konferenz der kantonalen Erziebis
+hungsdirektoren (EDK) erteilt und entzogen. Vorbehalten bleibt § 95 .
 2
-Lehrkräfte, deren Ausweise nicht anerkannt sind, können bis zum Erwerb
-des Lehrberechtigungsausweises wie folgt angestellt werden:
-a) befristet auf längstens vier Jahre;
-b) als Stellvertreter oder Stellvertreterin.
+Als Lehrperson für die entsprechende Schulart und Schulstufe kann angestellt werden, wer über ein von der EDK anerkanntes Lehrdiplom (Lehrberechtigung) verfügt.
 3
+Lehrpersonen, deren Lehrdiplome nicht anerkannt sind, können bis zum
+Erwerb des Lehrdiploms wie folgt angestellt werden:
+c) befristet bis längstens vier Jahre;
+d) als Stellvertreter oder als Stellvertreterin.
+bis 4
+
+§ 50 . ) Unterrichtsberechtigung
+1
+Die Unterrichtsberechtigung ist eine Berufsausübungsbewilligung. Sie
+wird vom Departement für Bildung und Kultur erteilt und entzogen.
+2
+Die Unterrichtsberechtigung wird erteilt, wenn eine Lehrperson die in
+§ 49 genannten Anstellungsvoraussetzungen erfüllt.
+3
+Die Unterrichtsberechtigung wird entzogen, wenn die persönliche oder
+fachliche Eignung der Lehrperson für eine genügende Berufsausübung
+nicht mehr gewährleistet ist, insbesondere, wenn:
+a) sie ihre Handlungsfähigkeit verloren hat;
+b) sie wegen eines Delikts verurteilt worden ist, das sie nach Art und
+Schwere der Tat und dem Verschulden nach als nicht vertrauenswürdig
+bzw. zur Ausübung des Lehrberufes ungeeignet erscheinen lässt;
+c) sie wiederholt durch ihr Verhalten die Sicherstellung des ordentlichen
+Schulbetriebes ernsthaft gefährdet hat;
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+14
+
+Titel Fassung vom 27. Juni 2006.
+§ 49 Fassung vom 27. Juni 2006.
+§ 50 Fassung vom 27. Juni 2006.
+bis
+§ 50 eingefügt am 27. Juni 2006.
+
+413.111
+d) sie sonst offensichtlich unfähig geworden ist, ihren Beruf auszuüben.
+4
+Der Regierungsrat regelt die Einzelheiten und das Verfahren.
+1
 
 § 51. ... )
 
 2. Begründung
 des Anstellungsverhältnisses von
-4
+2
 Lehrkräften )
-5
+3
 
 § 52. ) Entstehung des Anstellungsverhältnisses
 Das Anstellungsverhältnis wird mit schriftlichem öffentlich-rechtlichem
 Vertrag begründet.
-6
+4
 
 § 53. ) Anstellungsbehörden
-7
+5
 Die Anstellung der Lehrer erfolgt durch den zuständigen Schulleiter. )
 2
 Eine freie Lehrerstelle, für welche die Schulgemeinde keine Anstellung
-vornehmen konnte, besetzt die kantonale Aufsichtsbehörde durch Verfü8
+vornehmen konnte, besetzt die kantonale Aufsichtsbehörde durch Verfü6
 gung. )
 1
 
@@ -883,15 +953,9 @@ ________________
 )
 6
 )
-7
-)
-8
-)
 2
 3
 
-Titel Fassung vom 8. November 2000.
-§ 50 Fassung vom 8. November 2000.
 § 51 aufgehoben am 8. November 2000.
 Titel Fassung vom 8. November 2000.
 § 52 Fassung vom 8. November 2000.
@@ -899,7 +963,7 @@ Titel Fassung vom 8. November 2000.
 § 53 Absatz 1 Fassung vom 24. April 2005.
 § 53 Absatz 2 Fassung vom 24. April 2005.
 
-13
+15
 
 413.111
 1
@@ -980,7 +1044,7 @@ ________________
 2
 3
 
-14
+16
 
 § 54 Fassung vom 8. November 2000.
 § 55 Fassung vom 8. November 2000.
@@ -1039,13 +1103,17 @@ ren. )
 Für voraussehbaren Ausfall des Unterrichts hat der Lehrer beim Schulleiter
 um Urlaub nachzusuchen. Dieser wird bis zu zwei Wochen von ihm, für
 eine längere Dauer vom Departement für Bildung und Kultur gewährt.
+4
 
+§ 64. ... )
 ________________
 1
 
 )
 )
 3
+)
+4
 )
 2
 
@@ -1054,20 +1122,15 @@ bis
 § 59 Fassung vom 21. Februar 2001.
 § 62 Absatz 2 Fassung vom 24. April 2005.
 § 63 Fassung vom 24. April 2005.
+§ 64 aufgehoben am 27. Juni 2006.
 
-15
+17
 
 413.111
 1
 
-§ 64. ) Entzug der Lehrberechtigung
-Erfüllt eine Lehrkraft die Anforderungen des Lehrerberufes nicht mehr,
-hat ihr das Departement für Bildung und Kultur die Lehrberechtigung zu
-entziehen. Der Entzug kann vorübergehend oder dauernd sein.
-2
-
 § 65. ... )
-3
+2
 
 § 66. ) Weiterbildung
 a) Begriff und Leitung
@@ -1081,7 +1144,7 @@ c) der Erneuerung und Vertiefung der Unterrichtskompetenz;
 d) der Qualitätssicherung.
 2
 Die Weiterbildung der Lehrer der Volksschule und der Kindergärtnerinnen wird der Pädagogischen Fachhochschule übertragen.
-4
+3
 
 § 67. ) b) Durchführung
 1
@@ -1101,12 +1164,12 @@ Der Regierungsrat kann Formen der Intensivweiterbildung einführen.
 § 68. Lehrervereine
 1
 Die Lehrervereine und die Stufen- und Fachkonferenzen dienen dem
-5
+4
 Departement für Bildung und Kultur ) als Organe der Vernehmlassung und
 der Lehrerfortbildung.
 2
 Der Kanton unterstützt ihre Tätigkeit durch Beiträge.
-6
+5
 
 § 69. ... )
 
@@ -1120,14 +1183,11 @@ ________________
 )
 5
 )
-6
-)
 2
 3
 
-16
+18
 
-§ 64 Fassung vom 8. November 2000.
 § 65 aufgehoben am 8. November 2000.
 § 66 Fassung vom 24. April 2005.
 § 67 Fassung vom 24. April 2005.
@@ -1196,7 +1256,7 @@ Titel Fassung vom 24. April 2005.
 § 71 Fassung vom 24. April 2005.
 § 72 Fassung vom 24. April 2005.
 
-17
+19
 
 413.111
 j)
@@ -1241,7 +1301,13 @@ tember 1969 ) und § 53 des Gesetzes über das Staatspersonal vom
 4. ... )
 9
 §§ 76. - 77. ... )
+10
 
+5. Schulleiter )
+11
+
+§ 78. ) Zuständigkeit
+Der Schulleiter ist verantwortlich für das Erreichen der von der Gesetzgebung vorgegebenen und im Leistungsauftrag festgelegten Wirkungsziele.
 ________________
 1
 
@@ -1260,10 +1326,14 @@ ________________
 )
 99
 )
+10
+)
+11
+)
 2
 3
 
-18
+20
 
 § 73 Fassung vom 24. April 2005.
 BGS 413.111.
@@ -1274,21 +1344,16 @@ BGS 126.1.
 § 75 aufgehoben am 24. April 2005.
 4. Titel aufgehoben am 24. April 2005.
 §§ 76 - 77 aufgehoben am 24. April 2005.
+5. Titel Fassung vom 24. April 2005.
+§ 78 Fassung vom 24. April 2005.
 
 413.111
-1
-
-5. Schulleiter )
-2
-
-§ 78. ) Zuständigkeit
-Der Schulleiter ist verantwortlich für das Erreichen der von der Gesetzgebung vorgegebenen und im Leistungsauftrag festgelegten Wirkungsziele.
-bis 3
+bis 1
 
 § 78 . ) Aufgaben
 a) im Allgemeinen
 Der Schulleiter führt die Schule im operativen Bereich. Er hat die Führungsverantwortung im Bereich der Zielbildungs-, Organisations-, Informations-, Kontroll- und Förderungsverantwortung.
-ter 4
+ter 2
 
 § 78 . ) im Besonderen
 Der Schulleiter hat insbesondere folgende Aufgaben:
@@ -1303,22 +1368,36 @@ h) Vertretung der Schule gegen aussen sowie Zusammenarbeit mit Institutionen aus
 i) Erfüllung weiterer Aufgaben, die ihm von der kommunalen Aufsichtsbehörde zugewiesen werden.
 1
 
-quater 5
+quater 3
 
 . ) Ausführungsbestimmungen
 § 78
 Der Regierungsrat erlässt Ausführungsbestimmungen über Anstellung,
 Arbeitspensum, Aufgaben und Kompetenzen, Aus- und Weiterbildung
 sowie Entlöhnung.
-6
+4
 
 6. ... )
 
+B. Behörden des Kantons5)
+6
+
+1. Regierungsrat )
+7
+
+§ 79. ) Aufgaben
+1
+Der Regierungsrat ist die oberste kantonale Führungs- und Aufsichtsbehörde, soweit nicht der Kantonsrat zuständig ist.
+2
+Er delegiert die kantonale Führungs- und Aufsichtsfunktion dem Departement für Bildung und Kultur. Vorbehalten bleiben die §§ 9, 14 bis 16, 18,
+ter
+34, 40 bis 42, 45, 47, 62, 67 und 79 sowie die Spezialgesetzgebung.
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -1326,12 +1405,12 @@ ________________
 )
 6
 )
+7
+)
 2
-3
 
-5. Titel Fassung vom 24. April 2005.
-§ 78 Fassung vom 24. April 2005.
 bis
+
 § 78 eingefügt am 24. April 2005.
 ter
 § 78 eingefügt am 24. April 2005.
@@ -1339,33 +1418,23 @@ quater
 § 78
 eingefügt am 24. April 2005.
 6. Titel aufgehoben am 24. April 2005.
+Titel eingefügt am 24. April 2005.
+Titel eingefügt am 24. April 2005.
+§ 79 Fassung vom 24. April 2005.
 
-19
+21
 
 413.111
-B. Behörden des Kantons1)
-2
-
-1. Regierungsrat )
 3
 
-§ 79. ) Aufgaben
-Der Regierungsrat ist die oberste kantonale Führungs- und Aufsichtsbehörde, soweit nicht der Kantonsrat zuständig ist.
-2
-Er delegiert die kantonale Führungs- und Aufsichtsfunktion dem Departement für Bildung und Kultur. Vorbehalten bleiben die §§ 9, 14 bis 16, 18,
-ter
-34, 40 bis 42, 45, 47, 62, 67 und 79 sowie die Spezialgesetzgebung.
-3
 Der Regierungsrat ist befugt, bei wiederholtem Nichterreichen der Wirkungsziele die Staatsbeiträge an die Gemeinden zu kürzen.
-1
-
-bis 4
+bis 1
 
 § 79 . ) Schulversuche und ausserordentliche Fälle
 Der Regierungsrat ist befugt, für Schulversuche und in ausserordentlichen
 Fällen Abweichungen von diesem Gesetz zu gestatten.
 2. Departement für Bildung und Kultur
-ter 5
+ter 2
 
 § 79 . ) Aufgaben
 Das Departement für Bildung und Kultur leitet und beaufsichtigt das
@@ -1390,36 +1459,13 @@ e) weitere Bereiche, soweit sie nicht einer anderen kantonalen Behörde
 übertragen sind.
 1
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
 3
 
-20
-
-Titel eingefügt am 24. April 2005.
-Titel eingefügt am 24. April 2005.
-§ 79 Fassung vom 24. April 2005.
-bis
-§ 79 eingefügt am 24. April 2005.
-ter
-§ 79 eingefügt am 24. April 2005.
-
-413.111
-1
-
 3. Amt für Volksschule und Kindergarten )
-2
+4
 
 § 80. ) Kantonale Aufsichtsbehörde
+1
 Die allgemeine Aufsicht über die gesamte Volksschule und die vom Kanton subventionierten Kindergärten obliegt dem Amt für Volksschule und
 Kindergarten.
 2
@@ -1428,6 +1474,28 @@ Es ist zuständig für die Vollzugsmassnahmen, die durch Gesetz und Verordnung n
 Dem Amt für Volksschule und Kindergarten obliegt insbesondere die
 Bearbeitung der pädagogischen, didaktischen, organisatorischen und
 personaladministrativen Belange der Volksschule und des Kindergartens
+________________
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+22
+
+bis
+
+§ 79 eingefügt am 24. April 2005.
+ter
+§ 79 eingefügt am 24. April 2005.
+Titel Fassung vom 24. April 2005.
+§ 80 Fassung vom 24. April 2005.
+
+413.111
 im Hinblick auf eine optimale Unterstützung, Koordination und Weiterentwicklung der Angebote für Volksschule und Kindergarten.
 4
 Die kantonale Aufsichtsbehörde schliesst mit der kommunalen Aufsichtsbehörde die fachliche Leistungsvereinbarung für das kommunale Volksschul- und Kindergartenangebot ab..
@@ -1436,23 +1504,21 @@ Das Amt für Volksschule und Kindergarten überwacht die Einhaltung der
 kantonalen Vorgaben.
 1
 
-3
-
 §§ 81. - 82. ... )
-4
+2
 
 8. ... )
-5
+3
 §§ 83. - 84. ... )
-6
+4
 
 9. ... )
-7
+5
 § 85. ... )
-8
+6
 
 10. ... )
-9
+7
 §§ 86. - 87. ... )
 
 ________________
@@ -1469,15 +1535,9 @@ ________________
 )
 7
 )
-8
-)
-9
-)
 2
 3
 
-Titel Fassung vom 24. April 2005.
-§ 80 Fassung vom 24. April 2005.
 §§ 81 - 82 aufgehoben am 8. November 2000.
 8. Titel aufgehoben am 24. April 2005.
 §§ 83 - 84 aufgehoben am 4. Juli 2000.
@@ -1486,7 +1546,7 @@ Titel Fassung vom 24. April 2005.
 10. Titel aufgehoben am 24. April 2005.
 §§ 86 - 87 aufgehoben am 24. April 2005.
 
-21
+23
 
 413.111
 VII. Teil
@@ -1536,7 +1596,7 @@ ________________
 
 )
 
-22
+24
 
 § 89 aufgehoben durch § 113 Absatz 2 litera e BerufsbildungsG vom 1. Dezember 1985; GS 90, 284.
 GS 64, 484; heute Gesetz über die Kantonsschule Solothurn.
@@ -1619,7 +1679,7 @@ GS 82, 461.
 Lehrerbesoldungsgesetzes vom 2. Dezember 1973 ersetzt.
 § 94 eingefügt am 8. November 2000.
 
-23
+25
 
 413.111
 bis
@@ -1629,11 +1689,9 @@ verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
 bis
 §18 des Gesetzes über das Staatspersonal. § 28 des Gesetzes über das
 Staatspersonal bleibt vorbehalten.
-§ 95.
-
 1
 
-2. Weiterführung von Anstellungen als Lehrbeauftragte von vier
+§ 95. ) 2. Weiterführung von Anstellungen als Lehrbeauftragte von vier
 und mehr Jahren
 Alle am 31. Juli 2001 bestehenden Anstellungsverhältnisse als Verweser
 oder Verweserinnen von vier und mehr Jahren, werden am 1. August 2001
@@ -1641,6 +1699,20 @@ in befristete Anstellungsverhältnisse als Lehrbeauftragte überführt. Die
 Anstellungsbehörde entscheidet bis am 30. April 2002, ob die befristeten
 Anstellungsverhältnisse ab 1. August 2002 in unbefristete Anstellungsverhältnisse überführt werden können. Wenn eine Überführung in ein unbefristetes Anstellungsverhältnis abgelehnt wird, ist dieses spätestens am 30.
 April 2002 mit Wirkung per 1. August 2002 zu kündigen.
+bis 2
+
+§ 95 . ) Übergangsbestimmung zur Teilrevision vom 27. Juni 2006;
+Aufhebung von § 64
+1
+Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung
+der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur
+Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsver3
+ordnung PFH) vom 17. Juni 2002 ) erteilt worden ist, sowie Lehrpersonen,
+deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerken4
+nung von Lehrdiplomen vom 4. Juli 2000 als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
+2
+Für den Entzug vor dem 1. August 2000 erteilter Lehrberechtigungen ist
+das Departement zuständig.
 
 Übergangsbestimmungen der Teilrevision vom 24. April
 2005
@@ -1652,8 +1724,32 @@ die geltenden Organisationsstrukturen der Volksschule aufgehoben, soweit sie den
 Der Regierungsrat kann zur Überführung der geltenden in die neuen
 Organisationsstrukturen eine Frist von höchstens 5 Jahren festlegen.
 a) Das Gesetz über die Besoldungen der Lehrkräfte an der Volksschule
-2
+5
 (Lehrerbesoldungsgesetz) vom 8. Dezember 1963 ) wird wie folgt geändert:
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+26
+
+§ 95 eingefügt am 8. November 2000.
+bis
+§ 95 eingefügt am 27. Juni 2006.
+GS 97, 140.
+BGS 411.256.
+GS 82, 461 (BGS 126.515.851.1).
+
+413.111
 § 1 lautet neu:
 Dieses Gesetz ordnet die Besoldungen der Lehrkräfte an der Volksschule,
 der Kindergärtnerinnen und Schulleitungen der Volksschule sowie die
@@ -1664,20 +1760,6 @@ Grundsatz
 Die Besoldungskosten (Lehrerbesoldungskosten für subventionsberechtigten Unterricht einschliesslich Entschädigungen für Mitglieder von Schulleitungen und Kosten für die Besoldung der Kindergärtnerinnen sowie Besoldungsersatzaufwendungen) sind von den Einwohnergemeinden unter
 Beteiligung des Kantons aufzubringen. In Schulkreisen jeder Rechtsform
 sind diese Kosten auf Kreisgemeinden nach den Einwohnerzahlen aufzuteilen.
-________________
-1
-
-)
-)
-
-2
-
-24
-
-§ 95 eingefügt am 8. November 2000.
-GS 82, 461 (BGS 126.515.851.1).
-
-413.111
 § 4 Absatz 1 lautet neu:
 1
 Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden beträgt 43.75 %.
@@ -1688,20 +1770,29 @@ die Entschädigung für Schulleiter
 Als § 36 wird eingefügt:
 § 36. Übergangsbestimmung der Teilrevision vom 24. April 2005;
 Absenkung Beitragssatz
-Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden wird bis zum Jahr 2010 stufenweise im Verhältnis der tatsächlich anfallenden Kantonsbeiträge an die Besoldungskosten der kommunalen Schulleitungen gemäss § 3 auf den in § 4 Absatz 1 festgelegten
-Prozentwert abgesenkt.
-b) Inkrafttreten
+a) Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden wird bis zum Jahr 2010 stufenweise im Verhältnis
+der tatsächlich anfallenden Kantonsbeiträge an die Besoldungskosten
+der kommunalen Schulleitungen gemäss § 3 auf den in § 4 Absatz 1
+festgelegten Prozentwert abgesenkt.
+b) Inkrafttreten.
 Die flächendeckende Einführung "Geleiteter Schulen" wird bis ins Jahr
 2010 umgesetzt. Die Gesetzesänderungen treten am 1. August 2006 in
 Kraft. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+27
+
+413.111
 1
 
 Inkrafttreten am 15. April 1970. )
 § 53 Absatz 2 am 16. September 1969.
+
 ________________
 1
 
 )
+
+28
 
 Inkrafttreten der Änderungen:
 - durch DelG am 1. Januar 1982;
@@ -1727,6 +1818,6 @@ Zeitpunkt fest.
 - 23. Juni 2004 am 1. Januar 2005;
 - 31. August 2004 am 1. Januar 2005;
 - 24. April 2005 am 1. August 2006;
-- 29. Juni 2005 am 1. Januar 2007.
-
-25
+- 29. Juni 2005 am 1. Januar 2007;
+- 22. März 2006 am 1. August 2007;
+- 27. Juni 2006 am 1. August 2007.
