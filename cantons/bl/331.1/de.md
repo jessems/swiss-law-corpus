@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.1"
 title: "Dekret zum Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/9992/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/9994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2759"
 format: "pdf"
 ---
@@ -15,31 +15,7 @@ format: "pdf"
 
 Dekret
 zum Steuergesetz1
-
-331.1
-
-2
-B.
-
-Staats- und Gemeindesteuer
-
-1.
-
-Einkommenssteuer
-
 Vom 19. September 1974
-§4
-Mietwert selbstgenutzter Liegenschaften (§ 23 11)
-Der Regierungsrat setzt zu Beginn jeder Veranlagungsperiode den Mietwert
-selbstgenutzter Liegenschaften fest.
-2
-Für die Dauer der Geltung der Katasterschätzung 1983 gemäss § 31, d.h. bis
-zum Inkrafttreten der nächsten allgemeinen Katasterneuschätzung, längstens
-aber bis zum 31. Dezember 1988, dürfen die für die Veranlagungsperiode
-1981/82 geltenden Mietwerte nicht erhöht werden. Davon ausgenommen sind
-geringfügige Erhöhungen, die sich durch erforderliche Anpassung der Mietwertansätze an den neuen Katasterwert ergeben.1
-
-1
 
 GS 25.541
 
@@ -69,6 +45,41 @@ Die Berücksichtigung des Geldwertes bei den Grundstück- und Kapitalgewinnen3
 erfolgt aufgrund des durchschnittlichen Jahresindex. Die Steuerverwaltung
 erstellt alljährlich eine Tabelle der massgebenden Umrechnungsfaktoren.
 
+1
+2
+3
+
+Fassung vom 2. November 2006 (GS 36.11), in Kraft seit 1. Januar 2007.
+GS 25.427, SGS 331
+Materiell aufgehoben. Durch die Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes wurde die
+Kapitalgewinnsteuer abgeschafft.
+
+79 - 1.9.2007
+
+331.1
+
+2
+B.
+
+Staats- und Gemeindesteuer
+
+1.
+
+Einkommenssteuer
+
+§4
+Mietwert selbstgenutzter Liegenschaften (§ 23 11)
+Der Regierungsrat setzt zu Beginn jeder Veranlagungsperiode den Mietwert
+selbstgenutzter Liegenschaften fest.
+2
+Für die Dauer der Geltung der Katasterschätzung 1983 gemäss § 31, d.h. bis
+zum Inkrafttreten der nächsten allgemeinen Katasterneuschätzung, längstens
+aber bis zum 31. Dezember 1988, dürfen die für die Veranlagungsperiode
+1981/82 geltenden Mietwerte nicht erhöht werden. Davon ausgenommen sind
+geringfügige Erhöhungen, die sich durch erforderliche Anpassung der Mietwertansätze an den neuen Katasterwert ergeben.1
+
+1
+
 §5
 Abzug für Lohnausweis (§ 29 la)
 Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig,
@@ -94,16 +105,7 @@ Die Finanzdirektion kann für den Spesenabzug Pauschalansätze festlegen.
 §9
 Aufwendungen für den Unterhalt von Liegenschaften (§ 29 II)
 Als Aufwendungen für den Unterhalt von Liegenschaften gelten insbesondere
-1
-2
-3
-
-Fassung vom 2. November 2006 (GS 36.11), in Kraft seit 1. Januar 2007.
-GS 25.427, SGS 331
-Materiell aufgehoben. Durch die Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und Finanzgesetzes wurde die
-Kapitalgewinnsteuer abgeschafft.
-
-78 - 1.1.2007
+a. die Reparaturkosten;
 
 1
 2
@@ -115,10 +117,8 @@ Aufgehoben am 8. Januar 1998 (GS 33.1), mit Wirkung ab 1. Juli 1998 (GS 33.213).
 
 331.1
 
-a.
 b.
 
-die Reparaturkosten;
 die Prämien für Sachversicherungen, soweit sie sich auf das Gebäude oder
 seine Umgebung beziehen (Brand-, Haushaftpflicht-, Wasserschaden-, Glasschadenversicherung usw.);
 die Verwaltungskosten.
@@ -131,7 +131,7 @@ Wertvermehrende, der Energieeinsparung dienende Aufwendungen auf Liegenschaften 
 steuerbaren Einkünften abgezogen werden.
 § 10
 Kinder (§ 33 Ia und b)2
-Unter Kinder im Sinne von § 33 Absatz 1 Buchstaben a und b 3 des Steuer- und
+Unter Kinder im Sinne von § 33 Absatz 1 Buchstaben a und b3 des Steuer- und
 Finanzgesetzes sind auch Stief- und unentgeltlich gehaltene Pflegekinder zu
 verstehen.
 § 114
@@ -146,19 +146,19 @@ Vermögenssteuer
 
 § 13
 Begriff der landwirtschaftlichen Nutzung (§ 43)
-1
 Als landwirtschaftliche Nutzung gilt auch der Anbau von Früchten, Gemüsen
 und Medizinalpflanzen.
 2
 Nicht als landwirtschaftliche Nutzung gilt der für den Handel bestimmte Anbau
 von Blumen, Zierpflanzen und Bäumen.
+
+1
+
 § 14
 Begriff des landwirtschaftlichen Betriebes (§ 43)
-Als landwirtschaftlicher Betrieb gilt eine aus Land und Gebäulichkeiten beste-
-
 1
-
-1
+Als landwirtschaftlicher Betrieb gilt eine aus Land und Gebäulichkeiten bestehende Einheit, die geeignet ist, einem Landwirt (Eigentümer oder Pächter) und
+seiner Familie als Lebenszentrum und Grundlage für den Betrieb eines landwirt1
 2
 3
 4
@@ -170,17 +170,18 @@ Heute: § 34 Absatz 1. Änderung vom 25. Juni 1986 (GS 29.316) des Steuer- und F
 Aufgehoben am 8. Januar 1998 (GS 33.1), mit Wirkung ab 1. Juli 1998 (GS 33.213).
 Aufgehoben am 2. November 2006 (GS 36.11), mit Wirkung ab 1. Januar 2007.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 331.1
 
 4
 
-hende Einheit, die geeignet ist, einem Landwirt (Eigentümer oder Pächter) und
-seiner Familie als Lebenszentrum und Grundlage für den Betrieb eines landwirtschaftlichen Gewerbes zu dienen.
-2
+schaftlichen Gewerbes zu dienen.
 Als landwirtschaftlich genutzt gelten auch Grundstücke, aus deren Bewirtschaftung der Steuerpflichtige einen erheblichen Teil seines Erwerbseinkommens
 erzielt. Das Nähere bestimmt der Regierungsrat.
+
+2
+
 § 15
 Ertragswert von Grund und Boden (§ 43)
 Als Ertragswert der nicht landwirtschaftlich genutzten Grundstücke gilt derjenige
@@ -216,17 +217,17 @@ Das Nähere1 bestimmt der Regierungsrat.
 Verkehrswert von Grund und Boden (§ 43)
 Als Verkehrswert von Grund und Boden gilt der in der Flur unter normalen Umständen im Durchschnitt erzielte Preis der ersten 15 der letzten 17 Jahre vor der
 Neuschätzung. Auf die Lage und auf die Verwendungs- und Verkaufsmöglichkeiten ist Rücksicht zu nehmen.
-
+§ 18
 1
 
 SGS 331.11
+
+Verkehrswert der Gebäude (§ 43)
 
 331.1
 
 6
 
-§ 18
-Verkehrswert der Gebäude (§ 43)
 Als Verkehrswert der Gebäude gilt grundsätzlich der durchschnittliche Brandversicherungswert der ersten 15 der letzten 17 Jahre vor der Neuschätzung.
 
 4.
@@ -250,7 +251,25 @@ so ist er verpflichtet, die erforderlichen Angaben für die proportionale Schuld
 
 3.
 
-331.1
+Steuern der juristischen Personen
+
+§ 21
+Verdeckte Gewinnausschüttungen (§ 53 Ib)
+Als verdeckte Gewinnausschüttungen gelten namentlich
+a. Kapital-, Miet- und Pachtzinse, soweit sie von den landesüblichen Ansätzen
+abweichen;
+b. der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen
+oder anderen Leistungen;
+c. übersetzte Entschädigungen für Arbeitsleistungen;
+d. vom Unternehmen ausgerichtete übersetzte Ruhegehälter;
+in allen Fällen jedoch nur, wenn der Begünstigte oder eine diesem nahestehende
+Person am Unternehmen massgeblich finanziell beteiligt ist.
+§ 22
+Buchgewinne auf Grundstücken (§§ 53 Ia und 23 IV)
+Buchgewinne, die bei der Veräusserung von zum Geschäftsbetrieb gehörenden
+Grundstücken entstehen, unterliegen in der Höhe der steuerlich anerkannten
+Abschreibungen der ordentlichen Einkommens- bzw. Ertragssteuer.
+
 Quellensteuer1
 
 § 22 bis 2 Festlegung des Anteils (§ 68s II)
@@ -271,26 +290,6 @@ Verteilen sich die zusammengerechneten Gewinne und Verluste auf mehrere
 Gemeinden, so hat die Steuerverwaltung den sich aus der Zusammenrechnung
 ergebenden Steuerbetrag im Verhältnis zu den Steuerbeträgen aufzuteilen, die
 sich für jede Gemeinde bei getrennter Besteuerung ergeben würden.
-
-Steuern der juristischen Personen
-
-§ 21
-Verdeckte Gewinnausschüttungen (§ 53 Ib)
-Als verdeckte Gewinnausschüttungen gelten namentlich
-a. Kapital-, Miet- und Pachtzinse, soweit sie von den landesüblichen Ansätzen
-abweichen;
-b. der Verzicht auf die übliche Gegenleistung bei Gewährung von Darlehen
-oder anderen Leistungen;
-c. übersetzte Entschädigungen für Arbeitsleistungen;
-d. vom Unternehmen ausgerichtete übersetzte Ruhegehälter;
-in allen Fällen jedoch nur, wenn der Begünstigte oder eine diesem nahestehende
-Person am Unternehmen massgeblich finanziell beteiligt ist.
-§ 22
-Buchgewinne auf Grundstücken (§§ 53 Ia und 23 IV)
-Buchgewinne, die bei der Veräusserung von zum Geschäftsbetrieb gehörenden
-Grundstücken entstehen, unterliegen in der Höhe der steuerlich anerkannten
-Abschreibungen der ordentlichen Einkommens- bzw. Ertragssteuer.
-
 § 25
 Berechnung der Besitzesdauer (§ 80 III)
 Bei der Bestimmung der Besitzesdauer ist für den Erwerb und die Veräusserung
@@ -313,7 +312,9 @@ des Steuer- und Finanzgesetzes;
 3
 4
 
-78 - 1.1.2007
+79 - 1.9.2007
+
+331.1
 
 Ergänzung vom 11. Januar 2001 (GS 34.11), rückwirkend in Kraft seit 1. Januar 2001.
 Ergänzung vom 11. Januar 2001 (GS 34.11), rückwirkend in Kraft seit 1. Januar 2001.
@@ -377,7 +378,7 @@ der kantonalen Steuerverwaltung zu bearbeiten sind.
 Ergänzung vom 23. Juni 1994 (GS 31.683), in Kraft seit 1. Januar 1995.
 Ergänzung vom 23. Juni 1994 (GS 31.683), in Kraft seit 1. Januar 1995.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 331.1
 
@@ -398,9 +399,9 @@ a. Veranlagung und Bezug (§§ 120 und 136)
 Die Fertigungs- bzw. Grundbuchbehörden haben die Grundstückgewinn- und
 die Handänderungssteuer zu veranlagen. Die betreffenden Informationen übermitteln sie mit Datenträger an die Steuerverwaltung.
 2
-Die Steuerverwaltung überprüft die Veranlagung, nimmt nötigenfalls Korekturen
+Die Steuerverwaltung überprüft die Veranlagung, nimmt nötigenfalls Korrekturen
 selber vor und eröffnet die Veranlagung dem Steuerpflichtigen unter Mitteilung an
-die zuständige Urkundsperson.
+die zuständige Notarin oder den zuständigen Notar.3
 3
 Der Bezug der Grundstückgewinn- und der Handänderungssteuer erfolgt durch
 die Fertigungs- bzw. Grundbuchbehörden.
@@ -409,7 +410,7 @@ b. Ablieferung (§ 182)
 Die Staats- und Gemeindeanteile an der Grundstückgewinn- und an der Handänderungssteuer sind vierteljährlich nach den Weisungen der Staatskassenverwaltung abzuliefern.
 § 30
 Voraussetzungen der Neuschätzung (§ 121 III)
-1 3
+1 4
 Eine erhebliche Veränderung des Verkehrswertes liegt vor
 a. bei Grund und Boden
 wenn die Differenz zwischen dem durchschnittlichen Verkehrswert gemäss
@@ -425,9 +426,11 @@ Eine allgemeine Neuschätzung aufgrund erheblicher Veränderung des Ver-
 1
 2
 3
+4
 
 Fassung vom 30. Januar 1978 (GS 26.681), in Kraft seit 1. Januar 1978.
 Fassung vom 8. Januar 1998 (GS 33.1), in Kraft seit 1. Juli 1998 (GS 33.213).
+Fassung vom 16. November 2006 (GS 36.213), in Kraft seit 1. August 2007.
 Fassung vom 30. Januar 1978 (GS 26.681), in Kraft seit 1. Januar 1978.
 
 331.1
@@ -518,7 +521,7 @@ GS 28.20, SGS 331.13
 Aufgehoben am 19. Oktober 1981 (GS 27.772), mit Wirkung ab 1. Januar 1982.
 Aufgehoben am 23. Juni 1982 (GS 28.169), mit Wirkung ab 1. Januar 1983.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 43
 b. an die Gemeinden
@@ -602,7 +605,7 @@ GS 23.51, SGS 1150 (§ 17 Absatz 1)
 GS 21.731, SGS 1190 (§ 1 Absatz 3)
 GS 20.614, SGS 1254 (§ 10)
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 1
 2
