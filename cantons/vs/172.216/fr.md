@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "172.216"
-title: "Reglement betreffend die Lehrlinge in der Zentralverwaltung und den kantonalen Anstalten"
+title: "Reglement betreffend die Lernenden der Kantonsverwaltung"
 lang: "fr"
-version: "1982-05-19"
-source: "https://www.lexfind.ch/tolv/181981/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/181983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32188"
 format: "pdf"
 ---
@@ -13,91 +13,350 @@ format: "pdf"
 -1-
 
 Règlement
-concernant les apprentis de l'administration
-centrale et des établissements cantonaux
-du 19 mai 1982
-
+sur les apprentis de l'Administration cantonale
+du 20 juin 2007
 Le Conseil d'Etat du canton du Valais
-vu les dispositions de la loi fédérale du 19 avril 1978 sur la formation professionnelle et l'ordonnance fédérale du 7 novembre 1979 sur la formation professionnelle;
-vu la loi cantonale d'exécution du 10 mai 1967 sur la formation professionnelle;
-vu le règlement d'exécution du 2 avril 1969 fixant, entre autres, les prestations
-dont doit bénéficier l'apprenti en matière d'assurance contre les risques d'accidents professionnels et non professionnels, d'assurance maladie et d'indemnités de déplacements;
-vu le rapport commun du Service de la formation professionnelle, de l'Administration cantonale des finances et de l'Office du personnel;
-sur la proposition du Département des finances,
+vu les articles 344 à 346a du Code des obligations (CO);
+vu les articles 29 à 32 de la loi fédérale du 13 mars 1964 sur le travail dans
+l'industrie, l'artisanat et le commerce (LTr);
+vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
+(LFPr);
+vu l'ordonnance fédérale du 19 novembre 2003 sur la formation
+professionnelle (OFPr);
+vu la loi du14 novembre 1984 concernant l'exécution de la loi fédérale sur la
+formation professionnelle (LFP);
+vu le règlement d'exécution du 20 février 1985 de la loi concernant l'exécution
+de la loi fédérale sur la formation professionnelle (RFP);
+sur la proposition du Département des finances, des institutions et de la
+sécurité,
 arrête:
 
-Article premier Champ d'application
-Sont soumis au présent règlement toutes les catégories d'apprentis de l'administration cantonale, à l'exception des apprentis bibliothécaires et des élèves
-infirmiers, qui eux sont régis par des décisions spécifiques du Conseil d'Etat.
-Le droit d'engager un apprenti appartient au Conseil d'Etat ou à d'autres organes autorisés par celui-ci. Il sera annexé au dossier de toute proposition, en
-vue de l'engagement d'un apprenti par les services et les établissements, une
-déclaration de santé délivrée par un médecin du canton ainsi qu'un préavis du
-Service de la formation professionnelle.
+Section 1:
+
+Dispositions générales
+
+Art. 1
+Principe et buts
+1
+La formation des jeunes est une mission essentielle à toute société et il
+importe que l'Administration cantonale valaisanne puisse se montrer
+exemplaire dans ce domaine.
+2
+La formation professionnelle initiale constituant un investissement en vue
+d'assurer une relève optimale tant pour l'économie cantonale que pour la
+société en général, l'Etat veut dispenser une formation de qualité et offrir des
+places d'apprentissage diversifiées et actualisées en concordance avec le
+marché de l'emploi.
+3
+La dimension formatrice de l'Etat du Valais, en tant qu'institution publique,
+doit s'intégrer pleinement dans sa mission politique et économique afin de
+répondre aux attentes du citoyen et du marché.
 Art. 2
-Entrée en fonctions
-Un avis d'entrée en fonctions, mentionnant les dates du début et de la fin d'apprentissage, devra être remis, sans retard, par les chefs de services et d'établissements intéressés à l'Office du personnel, avec copie à l'administration des
-finances.
+Champ d'application
+1
+Le présent règlement est applicable aux apprentis de l'Administration
+cantonale ainsi qu'aux apprentis des tribunaux, des établissements de l'Etat et
+des écoles cantonales.
+2
+Sont exclues du présent règlement toutes les formations professionnelles
+initiales requérant des dispositions spécifiques. La gestion administrative de
+ces formations est réglée par des dispositions du Conseil d'Etat en la matière.
 
 172.216
 -2Art. 3
-Contrôle
-Les apprentis sont tenus, comme les employés, à un contrôle de présence.
-Toutes les justifications d'absences (service extérieur, vacances, maladies,
-accidents et de service militaire, etc.) seront transmises à l'Office du personnel. Les cas de maladie, d'accidents et de service militaire devront être immédiatement signalés à l'administration des finances. Les chefs de service et
-d'établissements sont responsables de l'accomplissement de ces obligations.
+Egalité entre hommes et femmes
+Toute désignation de personne, de statut, de fonction ou de profession utilisée
+dans le présent règlement s'applique indifféremment aux femmes et aux
+hommes.
 Art. 4
-Traitements
-Tous les traitements des apprentis de l'administration centrale et des établissements cantonaux sont versés sur la base du barème suivant:
-Première année:
-400 francs par mois
-Deuxième année: 550 francs par mois
-Troisième année: 700 francs par mois
-Quatrième année: 850 francs par mois
-Les traitements ci-dessus correspondent à l'indice du coût de la vie de 118,2
-points.
+Définitions
+1
+Est considéré comme apprenti toute personne engagée en cette qualité, en
+vue d'accomplir une formation professionnelle initiale.
+2
+La formation professionnelle initiale transmet les connaissances et les
+compétences nécessaires à l'exercice d'une profession. Les diplômes obtenus
+lors de ce cursus sont, soit une attestation fédérale de formation
+professionnelle, soit un certificat fédéral de capacité.
+
+Section 2:
+
+Modalités d'engagement et de résiliation
+
 Art. 5
-Service militaire
-En cas de service militaire obligatoire ou non obligatoire, l'apprenti ne touche
-pas de salaire. Il perçoit, par contre, les allocations pour perte de gain allouées
-par la Caisse cantonale de compensation.
+Compétences
+1
+La décision d'engagement et de résiliation relève de la compétence du
+Conseil d'Etat.
+2
+La compétence du Conseil d'Etat peut être déléguée subsidiairement aux
+départements ou aux services.
 Art. 6
-Accidents
-L'administration des finances assure les apprentis contre les risques d'accidents professionnels et non professionnels, selon les normes fixées à l'article
-10 du règlement d'exécution du 2 avril 1969 de la loi cantonale sur la formation professionnelle du 10 mai 1967 ou conformément aux prescriptions de la
-Caisse nationale suisse d'assurance en cas d'accidents, pour les personnes
-soumises à cette institution.
-La prime d'assurance accidents professionnels et non professionnels est prise
-en charge par l'Etat.
-En cas d'accident, il n'est plus servi de salaire à l'apprenti. Par contre, les indemnités de chômage versées par l'assurance lui sont acquises.
+Mise au concours - exigences d'engagement
+1
+L'engagement des apprentis doit faire l'objet d'une mise au concours publique
+par insertion notamment dans l'organe officiel cantonal.
+2
+Si le résultat de cette mise au concours s'avère insuffisant, un poste d'apprenti
+peut être repourvu par des offres tardives ou spontanées, pour autant que
+l'appelé remplisse les exigences du poste mis au concours.
+3
+Les apprentis ne pourront être engagés à un poste où il existe des rapports de
+subordination immédiate avec des parents ou alliés des premier et deuxième
+degrés.
+4
+L'apprenti est tenu de fournir un certificat de santé délivré par un médecin
+agréé.
 Art. 7
-Assurance maladie
-Les apprentis doivent être assurés contre les risques de maladie, selon les
-normes prévues à l'article 11, lettres a et b du règlement d'exécution du 2 avril
-1969 pour les frais médicaux et pharmaceutiques et l'hospitalisation.
-La prime pour l'assurance maladie est entièrement à la charge de l'apprenti.
-Le contrôle des contrats d'assurance maladie est assumé par les chefs de services et d'établissements responsables de l'engagement de l'apprenti.
-En cas de maladie, l'apprenti touche une indemnité correspondant aux quatre
-cinquièmes du traitement prévu à l'article 4 du présent règlement.
+Contrat d'apprentissage
+1
+Le contrat d'apprentissage n'est valable que s'il est passé par écrit.
+2
+Le contrat règle notamment la nature, la durée de la formation
+professionnelle, le salaire convenu pour toute la période de formation, la durée
+du temps d'essai, la durée du travail et le droit aux vacances.
+3
+Dans le contrat d'apprentissage, l'Etat du Valais est désigné comme
+l'employeur et non pas le service.
+4
+Restent applicables subsidiairement les dispositions relatives aux
+fonctionnaires.
+Art. 8
+Temps d'essai
+1
+Le temps d'essai est de trois mois.
 
 172.216
--3Art. 8
-Déplacements
-L'arrêté du Conseil d'Etat du 27 août 1980 fixant les indemnités de déplacements des employés d'Etat du Valais est également applicable aux apprentis
-pour le service extérieur. Pour le voyage journalier de son domicile à celui de
-son travail, l'apprenti est mis au bénéfice des mêmes prestations que les employés et fonctionnaires.
+-3Avant l'expiration du temps d'essai, ce dernier peut exceptionnellement être
+prolongé de trois mois supplémentaires jusqu'à six mois, d'entente entre les
+parties et sur approbation du Service de la formation professionnelle.
+3
+Pendant le temps d'essai, chacune des parties peut résilier le contrat
+d'apprentissage en tout temps moyennant un délai de congé de sept jours.
+2
+
 Art. 9
-Vacances
-L'apprenti a droit à quatre semaines de vacances par année.
+Durée de l'engagement
+1
+La durée d'engagement est définie par les modalités du contrat
+d'apprentissage conclu entre la personne en formation ou son représentant
+légal et l'Etat du Valais.
+2
+L'engagement de l'apprenti prend fin au terme de la durée fixée par le contrat
+d'apprentissage.
+3
+Sur proposition des parties au contrat d'apprentissage ou de l'Ecole
+professionnelle, le Service de la formation professionnelle peut réduire la
+durée de l'apprentissage dans des cas particuliers, notamment lorsque
+l'apprenti a des connaissances préliminaires ou a accompli avec succès un
+apprentissage dans une autre profession.
+4
+En cas de redoublement de l'année scolaire voire d'échec au certificat fédéral
+de capacité, l'autorité d'engagement peut prolonger l'engagement sur préavis
+du Service de la formation professionnelle.
+5
+Demeure réservée la résiliation en tout temps pour justes motifs par l'autorité
+d'engagement.
+
+Section 3:
+
+Obligations et droits de l'apprenti
+
 Art. 10
-Divers
-Les cas d'application non prévus par le présent règlement seront réglés par
-décision du Conseil d'Etat sur la base d'un préavis de l'Office du personnel, du
-Service de la formation professionnelle et de l'administration des finances.
-Le traitement de l'apprenti actuellement en fonction ne doit subir aucune réduction du fait de l'entrée en vigueur du présent règlement.
+Obligations
+1
+L'apprenti doit atteindre le but de l'apprentissage.
+2
+Il doit non seulement fournir une prestation de travail, mais également
+s'engager en personne dans la formation professionnelle.
+3
+Il doit suivre assidûment les cours professionnels et interentreprises et doit
+acquérir les connaissances pratiques.
 Art. 11
-Entrée en vigueur
-Le présent règlement entre en vigueur dès sa publication dans le Bulletin officiel.
-Le Département des finances est chargé de son application.
-Ainsi arrêté en séance du Conseil d'Etat, le 19 mai 1982.
-Le président du Conseil d'Etat: G. Genoud
-Le chancelier d'Etat: G. Moulin
+Droit au traitement
+L'apprenti a droit à un traitement. Celui-ci, à l'exception du treizième salaire,
+est versé à la fin de chaque mois.
+Art. 12
+Traitements
+1
+Tous les traitements des apprentis sont versés sur la base du barème fixé par
+le Conseil d'Etat.
+2
+Ces montants sont adaptés au renchérissement dans la même mesure que
+pour l'ensemble de l'Administration cantonale.
+Art. 13
+Traitement versé en cas de répétition d'une année d'apprentissage
+En cas de répétition d‘une année d'apprentissage, la rémunération versée
+correspond au traitement de l'année qui doit être répétée.
+
+172.216
+-4Art. 14
+Absences en cas de maladie
+1
+En principe, les absences pour cause de maladie ou d'accident doivent être
+justifiées par un certificat médical après trois jours successifs.
+2
+Exceptionnellement, le chef de service peut réclamer un certificat médical
+dès le premier jour d'absence pour autant qu'il en ait préalablement informé
+l'apprenti.
+3
+En cas de maladie ou d'accident survenant durant les vacances, le certificat
+médical doit être établi dès le premier jour de maladie ou d'accident pour
+permettre la récupération des jours de vacances.
+4
+En cas d'absence prolongée, l'apprenti doit présenter chaque mois un
+nouveau certificat médical.
+5
+L'avis du médecin-conseil peut en tout temps être requis.
+Art. 15
+Traitement versé en cas de maladie
+1
+En cas d'absence pour cause de maladie ou d'accident, l'apprenti reçoit un
+salaire mensuel à 100 pour cent et dès le deuxième mois d'absence le 80 pour
+cent du dernier salaire mensuel jusqu'à 720 jours.
+2
+Le droit au salaire en cas d'absence pour cause de maladie ou d'accident reste
+inchangé pendant toute la durée de l'apprentissage et s'éteint quand le contrat
+de formation prend fin.
+Art. 16
+Assurance maladie
+1
+L'apprenti doit s'assurer contre les risques de maladie; la prime est
+entièrement à sa charge.
+2
+Le contrôle du contrat d'assurance maladie est assumé par le responsable de
+la formation de l'apprenti.
+Art. 17
+Accidents
+1
+L'apprenti doit être assuré obligatoirement selon les dispositions de la loi sur
+l'assurance accidents (LAA).
+2
+L'employeur assure les apprentis contre les risques d'accidents professionnels
+et non professionnels.
+3
+Les primes d'assurance accidents professionnels et non professionnels sont à
+la charge de l'Etat.
+Art. 18
+Traitement versé en cas de maternité
+1
+Sont applicables les dispositions arrêtées en la matière dans la loi fixant le
+traitement des fonctionnaires et employés de l'Etat du Valais, ceci pour autant
+que l'apprenti suive les cours professionnels.
+2
+Si les rapports de service cessent dans les six mois qui suivent
+l'accouchement, le droit au traitement prend fin à l'échéance du contrat
+d'apprentissage.
+Art. 19
+Service militaire et protection civile
+1
+En cas de service militaire obligatoire ou non obligatoire, l'apprenti n'a pas
+droit au salaire. Il perçoit, par contre, les allocations pour perte de gain
+
+172.216
+-5allouées par la Caisse cantonale de compensation.
+2
+L'apprenti est tenu de remettre à l'administration des finances la carte
+d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement
+de chaque service obligatoire ou non.
+Art. 20
+Jeunesse et sport
+Sont applicables les dispositions arrêtées en la matière dans l'ordonnance
+concernant le traitement des fonctionnaires et employés de l'Etat du Valais.
+Art. 21
+Activités de jeunesse extrascolaires
+1
+Le service formateur, sur décision de l'autorité d'engagement, peut accorder à
+l'apprenti jusqu'à l'âge de 30 ans révolus un congé jeunesse représentant au
+plus et en tout cinq jours de travail, lorsque ce dernier se livre bénévolement à
+des activités de jeunesse extrascolaires pour le compte d'une organisation du
+domaine culturel ou social, en y exerçant des fonctions de direction,
+d'encadrement ou de conseil, ou qu'il suit la formation et les cours de
+perfectionnement nécessaires à l'exercice de ces activités.
+2
+L'apprenti n'a pas droit a un salaire pendant le congé jeunesse et est astreint à
+suivre les cours interentreprises de l'administration ainsi que les cours
+professionnels.
+3
+A la demande du service, l'apprenti apportera la preuve des tâches et des
+fonctions qui lui ont été attribuées dans le cadre des activités de jeunesse
+extrascolaires.
+Art. 22
+Déplacements
+1
+L'apprenti n'a droit à aucune indemnité pour le voyage journalier de son
+domicile à son lieu de travail.
+2
+Lors de la fréquentation des cours internes à l'Administration cantonale et
+des cours interentreprises (exceptés les cours professionnels), les indemnités
+sont versées aux apprentis si le lieu de cours diffère du lieu de travail.
+3
+Le règlement sur les indemnités de déplacements du 9 septembre 1987 est
+également applicable aux apprentis pour le service extérieur.
+Art. 23
+Droit aux vacances
+Indépendamment de son âge, l'apprenti a droit à cinq semaines de vacances
+payées par année d'apprentissage.
+Art. 24
+Formation
+1
+La formation professionnelle se décline sur trois niveaux: la formation sur la
+place de travail, les cours dispensés par l'école professionnelle et les cours
+interentreprises relatifs à chaque branche professionnelle.
+2
+L'apprenti s'engage tout au long de sa formation à s'investir afin d'acquérir
+toutes les compétences nécessaires à l'accomplissement de son certificat
+fédéral de capacité.
+3
+En contre partie, les différentes instances s'engagent à fournir les conditions
+nécessaires au bon déroulement de la formation professionnelle initiale.
+
+172.216
+-6Art. 25
+Assurance qualité
+Afin d'assurer une formation de qualité répondant aux besoins des différentes
+parties impliquées et aux exigences de la formation professionnelle,
+différentes procédures sont précisées dans les directives en la matière.
+
+Section 4:
+
+Conséquences des violations des devoirs de service
+
+Art. 26
+Cas disciplinaires
+En cas de violation intentionnelle ou par négligence des devoirs de service,
+l'apprenti engage sa responsabilité.
+Art. 27
+Mesures disciplinaires
+1
+Sont notamment applicables les mesures disciplinaires suivantes :
+a) réprimande écrite
+b) diminution du traitement
+c) transfert
+d) résiliation du contrat d'apprentissage
+2
+L'autorité de nomination est compétente pour prononcer les mesures
+disciplinaires, sur proposition du service formateur concerné et sur préavis du
+Service du personnel et de l'organisation.
+3
+Demeurent réservées les procédures pénales et civiles
+
+Section 6:
+
+Dispositions finales
+
+Art. 28
+Entrée en vigueur et abrogation du droit antérieur
+1
+Le présent règlement est publié dans le Bulletin officiel du canton du Valais
+et entre en vigueur le 1er août 2007.
+2
+Avec l'entrée en vigueur du présent règlement sont abrogées toutes les
+dispositions antérieures qui lui sont contraires, notamment le règlement du 19
+mai 1982 concernant les apprentis de l'administration centrale et des
+établissements cantonaux.
+Ainsi arrêté en Conseil d'Etat à Sion, le 20 juin 2007.
+Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
+Le chancelier d'Etat: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
