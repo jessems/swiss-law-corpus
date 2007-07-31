@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1111"
 title: "GESETZ über Schule und Bildung"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/88113/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/88117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17854"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 10.1111
 GESETZ
 über Schule und Bildung (Schulgesetz)
-(vom 2. März 1997 1 ; Stand am 1. Januar 2007)
+(vom 2. März 19971; Stand am 1. August 2007)
 
 Das Volk des Kantons Uri, gestützt auf Artikel 43 und 90 Absatz 1 der
-Kantonsverfassung 2 , beschliesst:
+Kantonsverfassung2, beschliesst:
 1. Kapitel:
 
 ALLGEMEINE BESTIMMUNGEN
@@ -27,7 +27,7 @@ Geltungsbereich
 1 Dieses Gesetz regelt die Ausbildung und Erziehung an den öffentlichen
 
 Schulen, die Privatschulen sowie andere Bildungsbereiche.
-bleibt die Gesetzgebung über das berufliche und landwirtschaftliche Bildungswesen 3 .
+bleibt die Gesetzgebung über das berufliche und landwirtschaftliche Bildungswesen.
 
 2 Vorbehalten
 
@@ -38,9 +38,8 @@ Bildungsziele
 1 Die Schule dient der Bildung und Erziehung der Schülerinnen und Schüler.
 2 Sie unterstützt und fördert die ganzheitliche Entwicklung der Schülerinnen
 
-und Schüler und bemüht sich, diese zu selbstständigen und toleranten Menschen zu erziehen, die der Gemeinschaft und der Umwelt gegenüber
-verantwortungsbewusst handeln. Sie ist der christlich-abendländischen
-Kultur und den demokratischen Grundsätzen verpflichtet.
+und Schüler und bemüht sich, diese zu selbstständigen und toleranten Menschen zu erziehen, die der Gemeinschaft und der Umwelt gegenüber verantwortungsbewusst handeln. Sie ist der christlich-abendländischen Kultur
+und den demokratischen Grundsätzen verpflichtet.
 3 Sie vermittelt den Schülerinnen und Schülern eine zeitgemässe und ihrer
 Begabung entsprechende Ausbildung.
 4 Um diese Ziele zu erreichen, arbeitet die Schule mit Eltern, öffentlichrechtlich anerkannten Kirchen, sozialen Institutionen und weiteren Fachgremien zusammen.
@@ -51,16 +50,15 @@ Begriffe
 1 Als öffentliche Schulen gelten die von den Einwohnergemeinden, den Ge-
 
 meindeverbänden oder dem Kanton geführten Schulen.
+
 2 Als private Schulen gelten alle nicht öffentlichen Schulen.
 
 ___________
 1
 2
-3
 
 AB vom 24. Januar 1997
 RB 1.1101
-RB 70.1111; 60.1121
 
 1
 
@@ -81,22 +79,20 @@ Kindern mit Schul- oder Lernschwierigkeiten sowie mit ausserordentlichen
 Begabungen als unzweckmässig, so hat die Gemeinde den Besuch durch
 Zusammenschluss mit einer andern Schule oder durch Vereinbarung sicherzustellen. Der Regierungsrat kann Gemeinden zur Zusammenarbeit verpflichten.
 3 Der Landrat entscheidet abschliessend über die Eröffnung und Schliessung von Primarschulen oder Filialschulen.
-Artikel 5
+Artikel 53
 
 Kanton
 
 1 Der Kanton führt eine eigene Mittelschule.
-2 Er führt die Weiterbildungsschule.
-3 Bei Bedarf kann er das 10. Schuljahr führen. 4
-4 Der Landrat regelt durch Verordnung:
+2 Der Landrat regelt durch Verordnung:
 
-a) die Organisation der Mittelschule 5 , der Weiterbildungsschule und des
-10. Schuljahres;
-b) das Dienstverhältnis und die Besoldung an der Mittelschule 6 , der Weiterbildungsschule und für das 10. Schuljahr.
-5 Der Regierungsrat bestimmt die Höhe der Schulgelder.
-6 Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um
+a) die Organisation der Mittelschule;
+b) das Anstellungsverhältnis der Lehrpersonen an der Mittelschule.
+3 Der Regierungsrat bestimmt die Höhe der Schulgelder.
+4 Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um
 Schülerinnen und Schülern den Zugang zu ausserkantonalen Mittelschulen
-sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu bewilligen. Artikel 26 ist sinngemäss anzuwenden.
+und anderen allgemein bildenden Schulen sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu bewilligen. Artikel 26
+ist sinngemäss anzuwenden.
 Artikel 6
 
 Privatschulen
@@ -104,19 +100,6 @@ Privatschulen
 1 Wer eine Privatschule führt, bedarf einer Bewilligung des Erziehungsrates.
 2 Privatschulen unterliegen der Aufsicht des Erziehungsrates.
 
-___________
-4
-
-Eingeführt mit Landratsbeschluss vom 16. November 1999; rückwirkend in Kraft gesetzt
-auf den 1. August 1999 (AB vom 26. November 1999)
-5
-RB 10.2401
-6
-RB 10.2421
-
-2
-
-10.1111
 3. Kapitel:
 
 EINZELNE SCHULEN
@@ -131,6 +114,15 @@ Gliederung
 
 Die Volksschule umfasst:
 a) die Kindergartenstufe;
+___________
+3
+
+Fassung gemäss VA vom 26. November 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Oktober 2006).
+
+2
+
+10.1111
 b) die Primarstufe;
 c) die Sekundarstufe I ohne Gymnasialklassen;
 d) besondere Organisationsformen zur Förderung von Schülerinnen und
@@ -166,10 +158,6 @@ Sekundarstufe l: Gliederung
 a) die dreijährige Oberstufe;
 b) die ersten zwei Klassen des Gymnasiums.
 2 Oberstufe und Gymnasium schliessen an die sechste Klasse der Primarstufe an.
-
-3
-
-10.1111
 Artikel 11
 
 Zweck der Sekundarstufe I
@@ -184,6 +172,9 @@ Sie schafft die Voraussetzungen für die Berufsausbildung sowie für den Eintrit
 3 Für Schülerinnen und Schüler mit ausreichenden Fähigkeiten ist die
 Durchlässigkeit zwischen Oberstufe und Gymnasium im 7. und 8. Schuljahr
 zu gewährleisten.
+3
+
+10.1111
 Artikel 12
 
 Sonderschulen und Heime
@@ -221,28 +212,20 @@ Die Sekundarstufe II umfasst:
 a) die Maturitätsschulen;
 b) die der eidgenössischen Gesetzgebung unterstehenden berufsorientierten Schulen;
 c) andere berufsorientierte und allgemeinbildende Schulen.
-4
-
-10.1111
 Artikel 15
+1 Die
 
 Maturitätsschule
-
-1 Die
 
 Maturitätsschule vermittelt eine umfassende Allgemeinbildung nach
 humanistischen, sozialen und demokratischen Grundsätzen.
 2 Sie bereitet auf das Hochschulstudium vor und ermöglicht den Zutritt zu
 höheren Bildungslehrgängen.
-Artikel 16
 
-Weiterbildungsschule und 10. Schuljahr
+4
 
-1 Die Weiterbildungsschule, die an das 9. Schuljahr anschliesst, dient der
-
-vertieften Allgemeinbildung. Sie bereitet auf Berufsbildungen vor, die eine
-besondere Vorbildung erfordern.
-2 Das 10. Schuljahr gleicht Ausbildungsrückstände aus, um den Schülerinnen und Schülern den Zugang zu einer Berufslehre zu erleichtern.
+10.1111
+Artikel 164
 3. Abschnitt:
 
 Tertiärstufe
@@ -254,36 +237,14 @@ Sekundarstufe II an. Dazu gehören Höhere Fachschulen, Fachhochschulen
 und Hochschulen.
 2 Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um für
 Studierende aus dem Kanton Uri den Zugang zu ausserkantonalen Höheren
-Fachschulen, Fachhochschulen und Hochschulen sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu beschliessen. 7
+Fachschulen, Fachhochschulen und Hochschulen sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu beschliessen.5
 3 Der Landrat kann durch Verordnung die Studierenden zur Kostenbeteiligung verpflichten.
 4. Abschnitt:
 
 Erwachsenenbildung
 
-Artikel 18
-
-Zweck
-
-Die Erwachsenenbildung vermittelt im Sinne des lebenslangen Lernens
-Kenntnisse, Fähigkeiten und Fertigkeiten, die zur Bewältigung der sich wandelnden Anforderungen in Gesellschaft und Wirtschaft sowie zur Übernahme neuer Aufgaben notwendig sind.
-Artikel 19
-
-Gemeinsame Aufgabe
-
-1 Kanton und Gemeinden fördern die Erwachsenenbildung. Sie können die-
-
-se durch Beiträge unterstützen.
-___________
-7
-
-Vom Regierungsrat in Kraft gesetzt auf den 1. August 1997 (AB vom 14. August 1997)
-
-5
-
-10.1111
-2 Kanton und Gemeinden können Kurse veranstalten und stellen nach Mög-
-
-lichkeit öffentliche Räume zur Verfügung.
+Artikel 186
+Artikel 197
 4. Kapitel:
 
 SCHULPFLICHT
@@ -301,9 +262,29 @@ Rückstellung, vorzeitiger Schuleintritt
 
 schaft verfügen, ordnet der Schulrat einen späteren Schuleintritt oder geeignete Massnahmen an.
 2 In besonderen Fällen kann der Schulrat für Kinder, die über die erforderliche Schulfähigkeit und Schulbereitschaft verfügen, einen früheren Schuleintritt bewilligen.
+___________
+4
+
+Aufgehoben durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Oktober 2006).
+5
+Vom Regierungsrat in Kraft gesetzt auf den 1. August 1997 (AB vom 14. August 1997).
+6
+Aufgehoben durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Oktober 2006).
+7
+Aufgehoben durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Oktober 2006).
+
+5
+
+10.1111
 3 Der Schulrat trifft seine Anordnungen in der Regel unter Beizug der Eltern
+
 und von Sachverständigen.
+
 4 Die Bestimmungen von Artikel 20 und 21 sind sinngemäss auch für den
+
 Eintritt in den Kindergarten anzuwenden.
 Artikel 22
 
@@ -330,10 +311,6 @@ Schülerinnen und Schüler, die wenigstens acht Schuljahre abgeschlossen
 haben, können vom Schulrat aus wichtigen Gründen vorzeitig aus der
 Schulpflicht entlassen werden. Bei seinem Entscheid zieht er die Eltern und
 Sachverständige bei.
-
-6
-
-10.1111
 Artikel 25
 
 Erfüllungsort
@@ -341,6 +318,7 @@ Erfüllungsort
 1 Die Schulpflicht ist am Ort zu erfüllen, an dem sich das Kind ständig auf-
 
 hält.
+
 2 Gemeinden,
 
 deren Schulen von Kindern und Jugendlichen aus Heimen
@@ -361,6 +339,9 @@ Artikel 27
 Besondere Massnahmen
 
 Zeigen sich bei Schülerinnen oder Schülern körperliche, geistige oder psychische Defizite, sodass sie an der Volksschule nicht genügend gefördert
+6
+
+10.1111
 werden können, so hat der Schulrat geeignete Massnahmen anzuordnen.
 Er zieht bei seinem Entscheid die Eltern und Sachverständige bei.
 5. Kapitel:
@@ -380,6 +361,7 @@ Lehrpläne
 1 Der Erziehungsrat erlässt die Lehrpläne, die sich an den Bildungszielen
 
 dieses Gesetzes ausrichten.
+
 2 Die Lehrpläne sind so zu gestalten, dass das Unterrichtsangebot für Schü-
 
 lerinnen und Schüler gleich ist.
@@ -392,10 +374,6 @@ Lehrmittel
 Erziehungsrat bestimmt, welche Lehrmittel im Unterricht der Volksschule zu verwenden sind.
 2 Der Kanton kann einen Lehrmittelverlag führen oder ihn durch Dritte
 führen lassen.
-
-7
-
-10.1111
 Artikel 31
 
 Religionsunterricht
@@ -408,13 +386,21 @@ Artikel 32
 
 Zeugnis, Promotion und Übertrittsverfahren
 
-Der Erziehungsrat erlässt ein Reglement über die Beurteilung, die Promotion, den Übertritt der Schülerinnen und Schüler an die Sekundarstufe I 8 und
-den Wechsel innerhalb derselben.
+Der Erziehungsrat erlässt ein Reglement über die Beurteilung, die Promotion, den Übertritt der Schülerinnen und Schüler an die Sekundarstufe I und
+den Wechsel innerhalb derselben8.
 Artikel 33
 
 Schulversuche
 
 Der Erziehungsrat bewilligt im Einvernehmen mit den betreffenden Schulbehörden zeitlich befristete Schulversuche, die der Erprobung neuer Unterrichtsmethoden, Unterrichtsformen und Unterrichtsfächer sowie der Schulentwicklung dienen.
+___________
+8
+
+RB 10.1711
+
+7
+
+10.1111
 6. Kapitel:
 
 SCHULDIENSTE
@@ -440,19 +426,7 @@ Schulpsychologischer Dienst
 
 Der Kanton führt einen Schulpsychologischen Dienst, der den Schulbehörden, Lehrpersonen, Eltern sowie Schülerinnen und Schülern zur Verfügung
 steht.
-Artikel 37
-
-Berufsberatungsdienst
-
-Der Kanton sorgt für einen zweckmässigen Berufsberatungsdienst.
-___________
-8
-
-RB 10.1711
-
-8
-
-10.1111
+Artikel 379
 Artikel 38
 
 Schulmedizinischer Dienst
@@ -475,13 +449,23 @@ Artikel 40
 Transport, Verpflegung und Unterkunft
 
 Die Gemeinden sorgen für den Transport, die Verpflegung und die Unterkunft von Schülerinnen und Schülern mit weitem oder gefährlichem Schulweg.
+
+___________
+9
+
+Aufgehoben durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Oktober 2006).
+
+8
+
+10.1111
 Artikel 41
 
 Schulversicherung
 
 1 Die Versicherung für Lehrpersonen gegen die wirtschaftlichen Folgen von
 
-Unfällen richtet sich nach dem Bundesgesetz über die Unfallversicherung 9 .
+Unfällen richtet sich nach dem Bundesgesetz über die Unfallversicherung10.
 2 Die Gemeinden schliessen für die Schule eine Betriebshaftpflichtversicherung ab.
 Artikel 42
 
@@ -493,7 +477,7 @@ Kanton leistet Personen, deren finanzielle Leistungsfähigkeit nicht
 ausreicht, Beiträge an die Ausbildungs- und Lebenshaltungskosten während
 der Ausbildung nach der Volksschulzeit.
 2 Der Landrat regelt die Art und die Höhe der Ausbildungsbeiträge sowie die
-Voraussetzungen für den Bezug durch Verordnung 10 .
+Voraussetzungen für den Bezug durch Verordnung11.
 8. Kapitel:
 
 SCHULANLAGEN UND SCHULEINRICHTUNGEN
@@ -504,18 +488,6 @@ Schulanlagen
 
 Die Gemeinden errichten und unterhalten die für den Volksschulunterricht
 erforderlichen Räumlichkeiten und Einrichtungen.
-
-___________
-9
-
-SR 832.2
-RB 10.2201
-
-10
-
-9
-
-10.1111
 Artikel 44
 
 Schulbibliotheken
@@ -537,7 +509,19 @@ MUSIKUNTERRICHT
 
 Artikel 46
 Der Kanton und die Gemeinden fördern den freiwilligen Musikunterricht für
-Schülerinnen und Schüler der Volksschule durch Beiträge 11 .
+Schülerinnen und Schüler der Volksschule durch Beiträge12.
+___________
+10
+11
+12
+
+SR 832.2
+RB 10.2201
+RB 10.1462
+
+9
+
+10.1111
 10. Kapitel:
 
 ELTERN, SCHÜLERINNEN UND SCHÜLER
@@ -553,9 +537,11 @@ Zusammenarbeit zwischen Eltern und Schule
 1 Die Eltern sind für die Erziehung und Ausbildung ihrer Kinder erstverant-
 
 wortlich.
+
 2 Eltern und Schule arbeiten in der Erziehung und der Ausbildung der Schü-
 
 lerinnen und Schüler zusammen.
+
 3 Die Eltern sind in den Schulräten und im Erziehungsrat vertreten.
 4 Die Eltern werden direkt oder über ihre Vereinigungen zu Rechtserlassen,
 
@@ -566,20 +552,12 @@ Verletzung der Schulpflichten
 
 1 Wer vorsätzlich oder fahrlässig ein Kind:
 
-a) ohne Bewilligung vom Unterricht fernhält oder
-b) dieses nicht in die Schule oder Klasse schickt, in die es
-eingeteilt ist oder
-c) in eine nicht bewilligte Privatschule schickt oder
+a) ohne Bewilligung vom Unterricht fernhält, oder
+b) dieses nicht in die Schule oder Klasse schickt, in die es eingeteilt ist,
+oder
+c) in eine nicht bewilligte Privatschule schickt, oder
 d) ohne Bewilligung privat unterrichten lässt,
-___________
-11
-
-RB 10.1462
-
-10
-
-10.1111
-wird vom Schulrat mit Busse von 100 bis 5'000 Franken bestraft.
+wird vom Schulrat mit Busse von 100 bis 5 000 Franken bestraft.
 2 In leichten Fällen kann von einer Strafe abgesehen und eine Verwarnung
 ausgesprochen werden.
 2. Abschnitt:
@@ -597,6 +575,10 @@ gebots das Recht auf einen Unterricht, der seinem Alter und seinen Fähigkeiten 
 zu besuchen.
 3 Mädchen und Knaben sind dieselben Ausbildungsmöglichkeiten anzubieten.
 4 Die Schule hilft Schülerinnen und Schülern in Schwierigkeiten durch geeignete Massnahmen.
+
+10
+
+10.1111
 Artikel 50
 
 Pflichten der Schülerinnen und Schüler
@@ -616,10 +598,6 @@ Unterricht fernbleiben, die Anordnungen der Lehrpersonen oder Schulinstanzen nic
 Während den ersten acht Jahren der obligatorischen Schulzeit ist der Ausschluss aus der Schule mit der Anordnung einer anderen geeigneten Schulung zu verbinden.
 4 Der Landrat regelt durch Verordnung die Massnahmen, die Zuständigkeit
 und das Verfahren in Disziplinarfragen.
-
-11
-
-10.1111
 11. Kapitel:
 
 LEHRPERSONEN
@@ -644,17 +622,27 @@ Zulassung zum Schuldienst
 
 1 Zum Schuldienst an den Volksschulen wird zugelassen, wer die Lehrbewil-
 
-ligung der zuständigen Direktion 12 besitzt.
+ligung der zuständigen Direktion13 besitzt.
 2 Die Lehrbewilligung wird nur Personen erteilt, die über eine ausreichende
 Ausbildung, genügende Gesundheit und die für die Unterrichtstätigkeit erforderliche charakterliche Eignung verfügen.
+___________
+13
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+11
+
+10.1111
 Artikel 54
 
 Entzug der Zulassung
 
-1 Die zuständige Direktion 13 kann Lehrpersonen aus wichtigen Gründen die
+1 Die zuständige Direktion14 kann Lehrpersonen aus wichtigen Gründen die
 
 Lehrbewilligung entziehen.
+
 2 Als wichtige Gründe gelten namentlich ungenügende Lehrfähigkeit, grobe
+
 Pflichtvernachlässigung oder ein Verhalten, das sich mit der Stellung als
 Lehr- und Erziehungsperson nicht verträgt.
 Artikel 55
@@ -667,26 +655,11 @@ Artikel 56
 
 Fort- und Weiterbildung
 
-1 Die zuständige Direktion 14 kann Lehrpersonen während der Schulzeit und
+1 Die zuständige Direktion15 kann Lehrpersonen während der Schulzeit und
 
 während der unterrichtsfreien Arbeitszeit zur obligatorischen Fortbildung
 verpflichten.
-
-___________
-12
-13
-14
-
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-12
-
-10.1111
-2 Der Kanton trägt die Kosten der obligatorischen Fortbildung der Lehrper-
-
-sonen. An die übrige Fort- und Weiterbildung der Lehrkräfte kann er den
+2 Der Kanton trägt die Kosten der obligatorischen Fortbildung der Lehrpersonen. An die übrige Fort- und Weiterbildung der Lehrkräfte kann er den
 Gemeinden Beiträge leisten.
 3 Der Erziehungsrat regelt in einem Reglement die Voraussetzungen für die
 Intensivfortbildung der Lehrpersonen.
@@ -697,9 +670,11 @@ Anhörung der Lehrpersonen
 1 Die Lehrpersonen werden direkt oder über ihre Vereinigung in wichtigen
 
 Angelegenheiten von den Schulinstanzen angehört.
+
 2 Eine Vertretung der Lehrerschaft ist mit beratender Stimme zu den Sitzun-
 
 gen des Schulrates beizuziehen.
+
 3 Eine Vertretung der Lehrerschaft hat Einsitz im Erziehungsrat.
 
 12. Kapitel:
@@ -716,7 +691,17 @@ Schulrat
 a) Wahl und Zusammensetzung
 
 Wahl und Zusammensetzung des Schulrates richten sich im Rahmen der
-Kantonsverfassung 15 nach der Gemeindesatzung.
+Kantonsverfassung nach der Gemeindesatzung.
+___________
+14
+15
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+12
+
+10.1111
 Artikel 59
 
 b) Zuständigkeiten
@@ -736,15 +721,6 @@ der Schulverwaltung zu beaufsichtigen;
 f) die Erfüllung der Schulpflicht zu beaufsichtigen;
 g) die Bewilligung für den Besuch von Privatunterricht an Schulpflichtige zu
 erteilen;
-___________
-
-15
-
-RB 1.1101
-
-13
-
-10.1111
 h) für die Durchführung und Koordination der Schuldienste zu sorgen und
 die gemeindlichen Schuldienste zu beaufsichtigen;
 i) die dem Schulwesen dienenden Bauten, Anlagen und Einrichtungen zu
@@ -756,11 +732,10 @@ Artikel 60
 
 Kreisschulrat
 
-1 Gemeinden,
+1 Gemeinden, die sich zur gemeinsamen Führung einer Schule, einer Schul-
 
-die sich zur gemeinsamen Führung einer Schule, einer
-Schulart oder Schulstufe zusammengeschlossen haben, können einen
-Kreisschulrat wählen, in dem die angeschlossenen Gemeinden angemessen vertreten sind.
+art oder Schulstufe zusammengeschlossen haben, können einen Kreisschulrat wählen, in dem die angeschlossenen Gemeinden angemessen
+vertreten sind.
 2 Die Aufgabe des Kreisschulrates richtet sich im einzelnen sinngemäss
 nach den für den Schulrat geltenden Bestimmungen.
 2. Abschnitt:
@@ -774,17 +749,24 @@ Regierungsrat
 1 Der Regierungsrat übt die Oberaufsicht über das gesamte Schul- und Er-
 
 ziehungswesen im Kanton aus.
+
 2 Er nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen Behör-
 
 de zugewiesen sind.
+
+13
+
+10.1111
 Artikel 62
 
 Zuständige Direktion
 
-1 Die zuständige Direktion 16 leitet das gesamte Schul- und Bildungswesen
+1 Die zuständige Direktion16 leitet das gesamte Schul- und Bildungswesen
 
 des Kantons.
+
 2 Sie hat:
+
 a) für die Planung und Koordination im Schul- und Bildungsbereich zu sorgen;
 b) die vom Regierungsrat und Erziehungsrat erlassenen Beschlüsse zu
 vollziehen und
@@ -795,15 +777,7 @@ Erziehungsrat
 a) Wahl und Zusammensetzung
 
 Wahl und Zusammensetzung des Erziehungsrates richten sich nach der
-Kantonsverfassung 17 .
-___________
-16
-
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-14
-
-10.1111
+Kantonsverfassung.
 Artikel 64
 
 b) Zuständigkeiten
@@ -812,7 +786,7 @@ b) Zuständigkeiten
 
 Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare
 Aufsicht über das gesamte Schul- und Erziehungswesen aus.
-2 Er unterstützt die zuständige Direktion 18 bei der Planung und Koordination
+2 Er unterstützt die zuständige Direktion17 bei der Planung und Koordination
 im Schul- und Bildungswesen.
 3 Er hat insbesondere für die Volksschule und das 10. Schuljahr:
 a) die Lehrpläne und die Stundentafel zu erlassen;
@@ -827,9 +801,23 @@ h) über Beschwerden gegen Verfügungen des Schulrates zu entscheiden;
 i) allgemeine Weisungen gegenüber den Schulen und den Lehrpersonen
 zu erlassen;
 k) Rahmenbedingungen zur Qualitätsförderung der Schulen festzulegen.
-4 Er ist vom Regierungsrat und der zuständigen Direktion 19 vor wichtigen
+4 Er ist vom Regierungsrat und der zuständigen Direktion18 vor wichtigen
 Entscheidungen, die die Schule betreffen, anzuhören.
-5 Er kann zur Vorbereitung und Durchführung bestimmter Aufgaben Kommissionen einsetzen.
+___________
+16
+17
+18
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+
+14
+
+10.1111
+5 Er kann zur Vorbereitung und Durchführung bestimmter Aufgaben Kom-
+
+missionen einsetzen.
 Artikel 65
 
 Kantonale Schulaufsicht
@@ -851,18 +839,6 @@ Grundsatz
 
 Kanton und Gemeinden tragen die Kosten der Schule, soweit sie Träger der
 Schule sind und die Gesetzgebung keine Ausnahmen vorsieht.
-
-17
-18
-19
-
-RB 1.1101
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-
-15
-
-10.1111
 Artikel 67
 
 Kantonsbeiträge
@@ -870,21 +846,28 @@ Kantonsbeiträge
 1 Der Kanton leistet den Gemeinden Beiträge an:
 
 a) die besonderen Förderungsmassnahmen an der Volksschule;
-b) die Schuldienste der Gemeinden 20 ;
-c) den Transport-, den Verpflegungs- und Unterkunftsdienst 21 ;
-d) die Schulversicherung 22 ;
-e) die Schulanlagen und Einrichtungen 23 ;
+b) die Schuldienste der Gemeinden;
+c) den Transport-, den Verpflegungs- und Unterkunftsdienst;
+d) die Schulversicherung;
+e) die Schulanlagen und Einrichtungen;
 f) die Schulbibliotheken;
 g) die Schulleitung;
-h) die Besoldung der Lehrpersonen 24 ;
+h) die Besoldung der Lehrpersonen;
 i) die Fort- und Weiterbildung der Lehrpersonen;
 k) die Schulversuche.
 2 Der Landrat regelt die Voraussetzungen und die Höhe der Beitragsleistung
-durch Verordnung. Er kann die Beitragsleistung von einer Kostenbeteiligung
-der Gemeinde oder Dritten abhängig machen.
+durch Verordnung19. Er kann die Beitragsleistung von einer Kostenbeteiligung der Gemeinde oder Dritten abhängig machen.
 3 Der Kanton kann Privatschulen Beiträge leisten, wenn sie dem öffentlichen
 Interesse entsprechen und dem Gemeinwesen erhebliche Schullasten abnehmen.
 4 Der Landrat kann durch Verordnung weitere Beitragsleistungen des Kantons vorsehen.
+___________
+19
+
+RB 10.1222
+
+15
+
+10.1111
 14. Kapitel:
 
 RECHTSSCHUTZ
@@ -903,22 +886,6 @@ Vorspracherecht
 bei den Schulinstanzen vorzusprechen, wenn sie sich durch ihre Handlungen oder Unterlassungen benachteiligt oder in ihren Rechten verletzt fühlen.
 2 Sie können von der betreffenden Schulinstanz eine anfechtbare Verfügung
 verlangen.
-___________
-20
-
-RB 10.1421; 10.1425; 10.1621
-RB 10.1435
-22
-RB 10.1441
-23
-RB 10.1312
-24
-RB 10.1222
-21
-
-16
-
-10.1111
 Artikel 70
 
 Weiterzug von Verwaltungsverfügungen
@@ -927,15 +894,15 @@ Weiterzug von Verwaltungsverfügungen
 
 des Schulrates und der Schulaufsicht können mit Verwaltungsbeschwerde beim Erziehungsrat angefochten werden.
 2 Erstinstanzliche Verfügungen des Erziehungsrates beziehungsweise der
-zuständigen Direktion 25 können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden.
+zuständigen Direktion20 können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden.
 3 Gegen Beschwerdeentscheide des Erziehungsrates kann beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden.
-4 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 26 .
+4 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege21.
 Artikel 71
 
 Weiterzug von Strafverfügungen
 
 Der Weiterzug von Strafverfügungen des Schulrates zur gerichtlichen Beurteilung richtet sich nach den Bestimmungen der Verordnung über die
-Verwaltungsrechtspflege 27 .
+Verwaltungsrechtspflege22.
 15. Kapitel:
 
 SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
@@ -949,6 +916,18 @@ Ausführungsrecht
 Landrat ergänzt dieses Gesetz durch Verordnung und führt dieses
 näher aus.
 2 Er erlässt insbesondere Vorschriften über:
+___________
+20
+21
+22
+
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+RB 2.2345
+RB 2.2345
+
+16
+
+10.1111
 a) die Ausgestaltung der Kindergartenstufe, der Primar- sowie der Sekundarstufe I und II;
 b) die besonderen Unterrichtsformen zur Förderung von Schülerinnen und
 Schülern mit Lernschwierigkeiten und ausserordentlichen Begabungen;
@@ -961,31 +940,17 @@ Artikel 73
 
 Änderung des bisherigen Rechts
 
-28
+23
 
-___________
-25
-
-Erziehungsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-RB 2.2345
-27
-RB 2.2345
-28
-Die Änderung wurde in den entsprechenden Erlass eingefügt.
-26
-
-17
-
-10.1111
 Artikel 74
 
 Aufhebung des bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-1. Schulordnung des Kantons Uri vom 21. April 1971 29
-2. Gesetz vom 16. Oktober 1966 über die Beitragsleistung an die Besoldung der Lehrerschaft 30
-3. Gesetz vom 5. Mai 1968 über das Lehrerseminar Uri 31
-4. Gesetz vom 28. September 1986 über die Förderung der Hochschulbildung 32
+1. Schulordnung des Kantons Uri vom 21. April 197124,
+2. Gesetz vom 16. Oktober 1966 über die Beitragsleistung an die Besoldung der Lehrerschaft25,
+3. Gesetz vom 5. Mai 1968 über das Lehrerseminar Uri26,
+4. Gesetz vom 28. September 1986 über die Förderung der Hochschulbildung27.
 Artikel 75
 
 Übergangsbestimmung
@@ -993,6 +958,7 @@ Artikel 75
 1 Mit dem Inkrafttreten dieses Gesetzes gehen alle hängigen Verfahren auf
 
 die neu zuständigen Behörden über.
+
 2 Das Verfahren richtet sich nach dem neuen Recht.
 
 Artikel 76
@@ -1002,34 +968,41 @@ Volksabstimmung
 1 Dieses Gesetz wird dem Volk gleichzeitig mit der Vorlage zur Änderung
 
 der Artikel 34 und 37 der Kantonsverfassung unterbreitet.
+
 2 Wird die Vorlage zur Änderung der Artikel 34 und 37 der Kantonsverfas-
 
-sung 33 abgelehnt, treten Artikel 7 Buchstabe a und Artikel 8 des Gesetzes
+sung abgelehnt, treten Artikel 7 Buchstabe a und Artikel 8 des Gesetzes
 nicht in Kraft.
+___________
+
+23
+
+Die Änderung wurde in den entsprechenden Erlass eingefügt.
+RB 10.1111
+25
+RB 10.1221
+26
+RB 10.2501
+27
+RB 10.2912
+24
+
+17
+
+10.1111
 Artikel 77
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt 34 . Er kann es
+Der Regierungsrat bestimmt, wann das Gesetz in Kraft tritt28. Er kann es
 schrittweise in Kraft setzen.
-
 Im Namen des Volkes
 Der Landammann: Dr. Hansruedi Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-29
+28
 
-RB 10.1111
-RB 10.1221
-RB 10.2501
-32
-RB 10.2912
-33
-RB 1.1101
-34
-Vom RR in Kraft gesetzt auf den 1. August 1998 (AB vom 28. August 1998)
-30
-31
+Vom Regierungsrat in Kraft gesetzt auf den 1. August 1998 (AB vom 28. August 1998).
 
 18
