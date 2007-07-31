@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3323"
 title: "REGLEMENT über die Koordination im Verwaltungsverfahren"
 lang: "de"
-version: "1996-10-01"
-source: "https://www.lexfind.ch/tolv/88733/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/88737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17951"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 2.3323
 REGLEMENT
 über die Koordination im Verwaltungsverfahren
-(vom 7. März 1994; Stand am 1. Januar 2007)
+(vom 7. März 19941; Stand am 1. August 2007)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 66b Absatz 2 der Organisationsverordnung 1 und auf Artikel 94 der Kantonsverfassung 2 ,
+gestützt auf Artikel 66b Absatz 2 der Organisationsverordnung2 und auf Artikel 94 der Kantonsverfassung3,
 beschliesst:
 Artikel 1
 
@@ -24,7 +24,7 @@ Geltungsbereich
 1 Dieses Reglement gilt für alle bewilligungspflichtigen Bauten und Anlagen.
 2 Für Vorhaben, die zwar keiner Baubewilligung bedürfen, die aber nach der
 
-Organisationsverordnung 3 koordiniert werden müssen, gelten die Bestimmungen dieses Reglements sinngemäss.
+Organisationsverordnung koordiniert werden müssen, gelten die Bestimmungen dieses Reglements sinngemäss.
 3 Verfügungen, die für die Verwirklichung der Bauten und Anlagen nicht notwendig sind, die aber damit eng zusammenhängen, wie Subventionsverfügungen und dergleichen, sollen erst getroffen werden, wenn feststeht, dass
 das Vorhaben rechtskräftig bewilligt ist. Werden sie vorher erlassen, sollen
 sie jedenfalls mit dem entsprechenden Vorbehalt verbunden werden.
@@ -51,9 +51,9 @@ ___________
 2
 3
 
+AB vom 18. März 1994
 RB 2.3321
 RB 1.1101
-RB 2.3321
 
 1
 
@@ -64,7 +64,7 @@ Bestimmung des Leitverfahrens
 
 1 Ist für ein Vorhaben eine Umweltverträglichkeitsprüfung im Sinne der Ver-
 
-ordnung über die Umweltverträglichkeitsprüfung 4 nötig, gilt das massgebliche Verfahren im Sinne dieser bundesrätlichen Verordnung als Leitverfahren.
+ordnung über die Umweltverträglichkeitsprüfung4 nötig, gilt das massgebliche Verfahren im Sinne dieser bundesrätlichen Verordnung als Leitverfahren.
 2 Das für ein Vorhaben geltende Leitverfahren wird im Anhang bestimmt.
 Der Anhang ist Bestandteil des Reglements.
 3 Die Behörde, bei der ein Gesuch zuerst eingereicht wird, bestimmt das
@@ -90,7 +90,7 @@ ohne weiteres ab.
 Leitbehörde nicht zuständig ist, leitet sie das Gesuch den zuständigen Behörden weiter.
 4 Die zuständigen Behörden treffen die notwendigen Verfügungen und
 schicken sie der Leitbehörde. Allenfalls können sie eine verbindliche Stellungnahme abgeben, wenn die Voraussetzungen nach Artikel 66a Absatz 3
-der Organisationsverordnung 5 erfüllt sind.
+der Organisationsverordnung erfüllt sind.
 5 Die Leitbehörde sichtet sämtliche Verfügungen und Stellungnahmen und
 vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit den betroffenen Behörden Verbindung auf, um die
 Widersprüche möglichst zu beseitigen. Die gesetzliche Zuständigkeitsordnung bleibt dadurch unberührt.
@@ -98,14 +98,17 @@ Widersprüche möglichst zu beseitigen. Die gesetzliche Zuständigkeitsordnung b
 
 ___________
 4
-5
 
 SR 814.011
-RB 2.3321
 
 2
 
 2.3323
+7 Vorbehalten
+
+bleiben insbesondere Bestimmungen des Reglements über
+die Umweltverträglichkeitsprüfung5.6
+
 Artikel 6
 
 b) gemeindliche Leitbehörde
@@ -113,7 +116,7 @@ b) gemeindliche Leitbehörde
 1 Ist die Leitbehörde eine Behörde der Gemeinde und zeigt sich, dass zur
 
 Verwirklichung des Vorhabens kantonale oder Verfügungen des Bundes erforderlich sind, hat die Leitbehörde das Gesuch der Koordinationsstelle des
-Kantons (Artikel 7c des kant. Baugesetzes 6 ) weiterzuleiten.
+Kantons (Artikel 7c des kant. Baugesetzes7) weiterzuleiten.
 2 Die Koordinationsstelle übernimmt das Koordinationsverfahren für die Verfügungen und Stellungnahmen des Kantons und des Bundes. Ist dieses
 Verfahren abgeschlossen, schickt sie diese Verfügungen und Stellungnahmen der Leitbehörde.
 3 Die Leitbehörde sichtet diese Verfügungen und Stellungnahmen und vergleicht sie mit jenen, die sie selbständig treffen kann. Zeigen sich Widersprüche, nimmt sie mit der Koordinationsstelle des Kantons Verbindung auf,
@@ -137,23 +140,31 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. März 1994 in Kraft.
 
+___________
+5
+
+RB 40.7017
+Eingefügt durch RRB vom 10. Juli 2007, in Kraft gesetzt auf den 1. August 2007
+(AB vom 20. Juli 2007).
+7
+RB 40.1111
+6
+
+3
+
+2.3323
 Im Namen des Regierungsrates
 Der Landammann: Dr. Hansruedi Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 Anhang nach Artikel 4
 
-___________
-6
-
-RB 40.1111
-
-3
+4
 
 2.3323
 Anhang
 nach Artikel 4 Absatz 2
-Art der Baute oder Anlage 7
+Art der Baute oder Anlage8
 1. Strassen
 Kantonsstrassen,
 Gemeindestrassen,
@@ -162,7 +173,7 @@ Korporationsstrassen
 Leitverfahren
 Genehmigungsverfahren nach
 Artikel 15 des Strassenbaugesetzes (RB 50.1111) in Verbindung mit Artikel 20 des Enteignungsgesetzes (RB 3.3211)
-1a 8
+1a9
 übrige Strassen und
 Baubewilligungsverfahren
 Wege
@@ -216,15 +227,16 @@ Gemeindebehörde
 Regierungsrat
 
 ___________
-7
+8
 
 Nicht aufgenommen sind jene Bauten und Anlagen, die gemäss Anhang zur Verordnung
 über die Umweltverträglichkeitsprüfung (SR 814.011) der Umweltverträglichkeitsprüfung
 unterliegen.
-8
-Fassung gemäss RRB vom 23. September 1996, in Kraft seit 1. Oktober 1996
+9
+Fassung gemäss RRB vom 23. September 1996, in Kraft gesetzt auf den
+1. Oktober 1996 (AB vom 4. Oktober 1996).
 
-4
+5
 
 2.3323
 6.
@@ -270,6 +282,8 @@ Industrielle Betriebe
 15.
 
 Reklamen
+
+6
 
 Baubewilligungsverfahren
 nach Artikel 12 ff. des
@@ -331,8 +345,6 @@ Volkswirtschaftsdirektion
 zuständige
 Gemeinde-
 
-5
-
 2.3323
 
 16.
@@ -351,19 +363,12 @@ Waldbauprojekte
 
 Rodungen
 
-___________
-9
-
-SR 822.11
-
-6
-
 das Reklamewesen
 (RB 70.1411)
 Baubewilligungsverfahren
 nach Artikel 12 ff. des Baugesetzes (RB 40.1111)
 oder, falls es sich um eine
-Anlage im Sinne des Arbeitsgesetzes 9 handelt, das
+Anlage im Sinne des Arbeitsgesetzes10 handelt, das
 Genehmigungsverfahren nach
 Artikel 3 der kantonalen
 Vollziehungsverordnung (RB
@@ -408,8 +413,17 @@ Regierungsrat
 
 Regierungsrat
 
+___________
+10
+
+SR 822.11
+
+7
+
 2.3323
 20.
+
+8
 
 andere, nicht speziell
 erwähnte Bauten und
@@ -423,5 +437,3 @@ geltende Leitverfahren
 
 zuständige
 Gemeindebehörde
-
-7
