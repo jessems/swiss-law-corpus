@@ -5,17 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Ordinanza del DATEC del 23 novembre 1973 concernente le norme d'esercizio per il traffico aereo commerciale (ONE I)"
 short: "ONE I"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20040401-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 748.127.1
-Ordinanza
-concernente le norme d’esercizio
-per il traffico aereo commerciale
+Ordinanza del DATEC
+concernente le norme d’esercizio per il traffico aereo commerciale
 (ONE I)1
-del 23 novembre 1973 (Stato 6 aprile 2004)
+del 23 novembre 1973 (Stato 1° agosto 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni2,
@@ -34,6 +33,10 @@ AFM:
 Vedi Manuale di volo dell’aeromobile.
 Altitudine pressione:
 Pressione atmosferica tradotta nell’altitudine corrispondente a tale pressione in atmosfera tipo.
+CAME (Continuing Airworthiness Management Exposition):
+Vedi «Manuale per la gestione del mantenimento della navigabilità».
+CAMO (Continuing Airworthiness Management Organisation):
+Vedi «Impresa di gestione del mantenimento della navigabilità».
 Certificato di manutenzione («maintenance release»):
 Conferma che i lavori di manutenzione intrapresi su un aeromobile sono
 stati eseguiti e terminati conformemente ai documenti di manutenzione
@@ -41,12 +44,12 @@ determinanti.
 
 RU 1973 1919
 1
-Testo aggiornato giusta il n. I delle O del DFTCE del 10 nov. 1975 (RU 1975 2196),
+Testo aggiornato dal n. I delle O del DFTCE del 10 nov. 1975 (RU 1975 2196),
 dell’8 lug. 1985 (RU 1985 1545), del 26 giu. 1986 (RU 1986 1252), del 23 giu. 1992,
 in vigore dal 1° ago. 1992 (RU 1992 1366), giusta l’art. 8 dell’O del DATEC
-dell’8 set. 1997, in vigore dal 1° nov. 1997 (RS 748.127.8) e giusta il n. 1
-dell'all. 2 all'O 2 del 19 mar. 2004 concernente le imprese di manutenzione di aeromobili
-(RS 748.127.4).
+dell’8 set. 1997 (RS 748.127.8), giusta il n. 1 dell’all. 2 all’O 2 del 19 mar. 2004
+concernente le imprese di manutenzione di aeromobili (RS 748.127.4) e giusta il n. I
+dell’O del DATEC del 20 lug. 2007 (RU 2007 3653).
 2
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 3
@@ -60,36 +63,37 @@ RS 748.0
 
 Aviazione
 
-Cicli di servizio dell’equipaggio:
-Termine generico inclusivo di periodo di servizio di volo, tempo di volo
-e periodo di riposo.
 Comandante (PIC):
 Pilota responsabile della condotta e della sicurezza dell’aeromobile
 durante il tempo di volo.
+EMS (Emergency Medical Service):
+Operazioni con velivoli o elicotteri effettuate allo scopo di assicurare
+l’assistenza medica in caso di emergenze.
 Esercente:
 Titolare di una concessione o di un’autorizzazione per il trasporto commerciale di persone e di cose.
 Esercizio (flight operations):
 Preparazione, esecuzione e termine di un volo o di una serie di voli.
-FOM:
-Vedi Manuale d’esercizio.
+FOM/OM:
+Vedi «Manuale d’esercizio».
+Giorno locale:
+Periodo di tempo compreso fra le 00.00 e le 24.00 ora locale, che il
+membro d’equipaggio può trascorrere presso il domicilio di servizio.
 IFR:
 Abbreviazioni per regole di volo strumentale.
+Impresa di gestione del mantenimento della navigabilità (CAMO):
+Organizzazione creata dall’esercente al proprio interno per il mantenimento della navigabilità dei suoi aeromobili.
 Informazioni meteorologiche (meteorological information):
 Termine generico per messaggi contenenti osservazioni, analisi e previsioni meteorologiche (meteorological reports, analysis and forecasts).
 Lavori di manutenzione:
 Lavori di controllo, revisione, modificazione e di riparazione nonché la
 sostituzione di parti d’aeromobile. I lavori di preparazione non sono
 considerati come lavori di manutenzione.
-Le direttive emanate dall’Ufficio federale dell’aviazione civile (ufficio)
+Le direttive emanate dall’Ufficio federale dell’aviazione civile (UFAC)
 permettono di distinguere i grandi lavori di manutenzione da quelli
 piccoli ed i lavori di manutenzione da quelli di preparazione.
-Manuale d’esercizio (FOM):
+Manuale d’esercizio (FOM/OM):
 Raccolta di documenti nei quali l’esercente regola in particolare l’organizzazione, lo svolgimento e la sorveglianza dell’esercizio, segnatamente
 i compiti del personale operativo e le procedure che esso deve applicare.
-Manuale dell’organizzazione di manutenzione (MOM):
-Raccolta di documenti nei quali l’esercente stabilisce l’organizzazione,
-lo svolgimento cronologico e la sorveglianza della manutenzione e
-dell’approntamento degli aeromobili.
 
 2
 
@@ -101,20 +105,47 @@ Manuale di volo dell’aeromobile (AFM):
 Prescrizioni di servizio allegate al certificato di navigabilità in cui sono
 prescritti i limiti entro i quali un aeromobile è da considerarsi in condizioni di navigabilità, nonché le informazioni e le prescrizioni necessarie
 all’equipaggio di volo per garantire la sicurezza d’impiego dell’aeromobile.
+Manuale per la gestione del mantenimento della navigabilità (CAME):
+Raccolta di documenti nei quali l’esercente stabilisce l’organizzazione,
+lo svolgimento cronologico e la sorveglianza della manutenzione per il
+mantenimento della navigabilità.
 Membro d’equipaggio:
 Persona incaricata da un esercente di compiti a bordo di un aeromobile
 durante il tempo di volo.
 Membro dell’equipaggio di volo:
 Membro dell’equipaggio provvisto delle licenze richieste, incaricato di
-compiti essenziali alla condotta dell’aeromobile durante il tempo di volo.
+compiti essenziali alla condotta dell’aeromobile durante il tempo di
+volo.
 Minimi meteorologici d’aerodromo (aerodrome operating minima):
 Valori minimi quali visibilità o portata ottica della pista, altezza di decisione, condizioni d’annuvolamento, prescritte allo scopo di determinare
 la possibilità di usare un aerodromo per il decollo o l’atterramento.
-MOM:
-Vedi manuale dell’organizzazione di manutenzione.
+OM (Operations Manual):
+Vedasi «Manuale d’esercizio».
+Orario di lavoro:
+Periodo durante il quale il membro d’equipaggio è a disposizione
+dell’esercente e nell’esercizio della sua attività o delle sue funzioni.
+È considerato orario di lavoro il periodo di riserva, ma non il servizio di
+picchetto.
+Pausa:
+Periodo di tempo considerato tempo di lavoro, libero da obblighi di
+servizio ma più breve di un periodo di riposo.
 Periodo di riposo:
 Periodo di tempo trascorso a terra, durante il quale un membro dell’equipaggio è liberato dall’esercente dell’aeromobile da qualsiasi obbligo e
 può riposarsi in modo ininterrotto in un luogo adatto.
+
+3
+
+748.127.1
+
+Aviazione
+
+Periodo di riserva (Standby):
+Periodo nel quale il membro d’equipaggio, su ordine dell’esercente, si
+mantiene a disposizione per l’immediato svolgimento di un servizio di
+volo.
+Periodo di servizio dell’equipaggio:
+Termine generale comprendente il periodo di servizio di volo, il tempo
+di volo dai blocchi e il periodo di riposo.
 Periodo di servizio di volo:
 Tempo totale dall’istante in cui un membro dell’equipaggio entra in
 servizio dopo un riposo, fino al momento in cui termina il volo o una
@@ -127,13 +158,6 @@ volo.
 Piano di volo (ATC-PLN):
 Informazioni specifiche concernenti un volo progettato o una parte di un
 volo, trasmessi agli organi dei servizi della circolazione aerea.
-
-3
-
-748.127.1
-
-Aviazione
-
 Piano di volo d’esercizio (operational flight plan):
 Piano stabilito dall’esercente nell’intento di garantire la sicurezza di un
 volo in funzione delle caratteristiche dell’aereo ed altre restrizioni
@@ -147,8 +171,30 @@ l’addestramento del personale d’esercizio.
 Rotazioni:
 Voli ripetuti con elicotteri con lo scopo di trasportare persone o cose tra
 due punti con ritorno al punto di partenza.
-Tempo di volo (block to block time):
-Tempo totale dall’istante in cui l’aeromobile inizia a muoversi per decollare, fino al momento in cui si ferma al termine del volo.
+
+4
+
+Norme d’esercizio I
+
+748.127.1
+
+Servizio di picchetto:
+Periodo in cui il membro d’equipaggio, su ordine dell’esercente, deve
+essere costantemente raggiungibile e mantenersi a disposizione per il
+servizio di volo. Il membro d’equipaggio trascorre questo periodo a casa
+o in un altro luogo appropriato in cui sia possibile svolgere attività
+private e riposarsi. Il servizio di picchetto può essere calcolato come
+periodo di riposo.
+Split duty:
+Periodo di servizio di volo prolungato comprendente una pausa.
+Tempo di volo dai blocchi (Block time):
+Periodo complessivo dall’istante in cui l’aeromobile inizia a muoversi
+dalla sua area di parcheggio per decollare fino al momento in cui si
+ferma nella posizione di parcheggio stabilita e tutti i motori vengono
+spenti.
+Per gli elicotteri, il tempo di volo dai blocchi è il periodo complessivo
+dal momento in cui l’elicottero comincia a muoversi per effettuare il
+decollo fino al momento dell’arresto al termine del volo.
 Tempo di volo effettivo:
 Periodo tra l’istante in cui l’aeromobile decolla e quello in cui atterra.
 VFR:
@@ -161,19 +207,19 @@ Velivolo grande:
 Aeroplano con un peso massimo ammissibile in volo di 5700 kg e oltre,
 che è classificato nella categoria di navigabilità standard, sottocategoria
 degli aeroplani da trasporto, o che dispone di più di dieci sedili, compresi quelli dell’equipaggio.
-
-4
-
-Norme d’esercizio I
-
-748.127.1
-
 Velivolo piccolo:
 Aeroplano con un peso massimo ammissibile in volo minore di 5700 kg
 o che non è stato classificato nella categoria di navigabilità standard,
 sottocategoria degli aeroplani da trasporto o che dispone di meno di undici sedili, compresi quelli dell’equipaggio.
 Volo IFR:
 Volo effettuato conformemente alle regole del volo strumentale.
+
+5
+
+748.127.1
+
+Aviazione
+
 Volo VFR:
 Volo effettuato conformemente alle regole del volo a vista.
 
@@ -196,13 +242,16 @@ tassativamente applicabili prescrizioni contrarie.
 
 Fatta salva l’ordinanza dell’8 settembre 19976 concernente l’esercizio di
 aeromobili nel trasporto aereo commerciale, la presente ordinanza disciplina anche l’esercizio di aeromobili non immatricolati in Svizzera ma
-che un’impresa di trasporti aerei svizzera adibisce al trasporto commerciale di persone e di beni in virtù di una concessione o di un’autorizzazione. L’ufficio può, riservandosi la reciprocità, rinunciare alle
-presenti direttive d’esercizio, finché l’esercizio degli aeromobili si
-svolge conformemente alle direttive d’esercizio dello Stato
-d’immatricolazione, in quanto le stesse concordino con le norme e le
-pratiche internazionali raccomandate, riconosciute in Svizzera.
+che un’impresa di trasporti aerei svizzera adibisce al trasporto commerciale di persone e di beni in virtù di una concessione o di un’autorizzazione. L’UFAC può, riservandosi la reciprocità, rinunciare alle
+presenti direttive d’esercizio,
+finché l’esercizio degli aeromobili si svolge conformemente alle direttive d’esercizio dello Stato d’immatricolazione, in quanto le stesse concordino con le norme e le pratiche internazionali raccomandate, riconosciute in Svizzera.
 
 2.1.3
+
+5
+6
+
+6
 
 Per gli aeromobili non immatricolati in Svizzera e che sono impiegati da
 un esercente straniero per il trasporto professionale di persone o cose da
@@ -210,22 +259,17 @@ e per la Svizzera, sono applicabili le direttive d’esercizio dello Stato
 d’immatricolazione, in quanto le stesse concordino con le norme e le
 pratiche internazionali raccomandate, riconosciute in Svizzera.
 
-5
-6
-
 RS 748.127.8
 RS 748.127.8
 
-5
-
-748.127.1
+Norme d’esercizio I
 
 2.2
 
-Aviazione
+748.127.1
 
 Deroghe
-In singoli casi motivati, l’ufficio può autorizzare deroghe alle disposizioni della presente ordinanza, in particolare per evitare casi di rigore o
+In singoli casi motivati, l’UFAC può autorizzare deroghe alle disposizioni della presente ordinanza, in particolare per evitare casi di rigore o
 per tener conto del progresso tecnico. Esso può limitare la durata delle
 deroghe e imporre condizioni o oneri. Le deroghe devono essere definite
 nel regolamento d’esercizio.
@@ -247,7 +291,7 @@ questo scopo nomina i servizi responsabili adeguati.
 3.1.2
 
 Il regolamento d’esercizio prima dell’apertura dell’esercizio deve essere
-approvato dall’ufficio, al quale deve essere trasmesso in tre esemplari.
+approvato dall’UFAC, al quale deve essere trasmesso in tre esemplari.
 
 3.1.3
 
@@ -262,15 +306,15 @@ debbono essere redatte in una lingua facilmente comprensibile al personale d’e
 3.1.5
 
 Le modificazioni del regolamento d’esercizio debbono essere approvate
-dall’ufficio.
+dall’UFAC.
 
 3.1.6
 
-L’ufficio può ordinare in qualsiasi momento certe modificazioni del regolamento d’esercizio qualora lo giudicasse necessario per motivi di sicurezza.
+L’UFAC può ordinare in qualsiasi momento certe modificazioni del regolamento d’esercizio qualora lo giudicasse necessario per motivi di sicurezza.
 
 3.1.7
 
-L’ufficio può stabilire, in casi particolari, procedure d’approvazione differenti per le modificazioni del regolamento d’esercizio.
+L’UFAC può stabilire, in casi particolari, procedure d’approvazione differenti per le modificazioni del regolamento d’esercizio.
 
 3.2
 
@@ -285,13 +329,13 @@ L’esercente o un servizio da questi designato sono responsabili della direzion
 Il genere e l’estensione della vigilanza dell’esercizio saranno stabiliti nel
 regolamento d’esercizio.
 
-6
+7
 
-Norme d’esercizio I
+748.127.1
 
 3.3
 
-748.127.1
+Aviazione
 
 Applicazione delle prescrizioni estere
 L’esercente è responsabile che il suo personale all’estero sia istruito
@@ -302,7 +346,9 @@ sulle prescrizioni e le procedure colà in vigore e vi si adegui.
 Conoscenze delle prescrizioni e delle procedure
 della navigazione aerea
 L’esercente dell’aeromobile vigila affinché i suoi piloti siano a conoscenza delle prescrizioni e delle procedure valide per i territori sorvolati,
-gli aerodromi utilizzati e i servizi corrispondenti. Gli altri membri dell’equipaggio debbono conoscere le prescrizioni e le procedure per l’adempimento dei loro doveri.
+gli aerodromi utilizzati e i servizi corrispondenti. Gli altri membri
+dell’equipaggio debbono conoscere le prescrizioni e le procedure per
+l’adempimento dei loro doveri.
 
 3.5
 
@@ -319,7 +365,7 @@ scritto.
 3.5.2
 
 L’esercente trasmetterà immediatamente un doppio di questo rapporto
-all’ufficio.
+all’UFAC.
 
 3.6
 
@@ -337,13 +383,13 @@ dell’aeromobile di tutte le informazioni indispensabili riguardanti i servizi 
 
 7
 
+8
+
 RS 748.411
 
-7
+Norme d’esercizio I
 
 748.127.1
-
-Aviazione
 
 4
 4.1
@@ -372,7 +418,8 @@ sua conoscenza.
 4.1.2.2
 
 Le deficienze e i difetti tecnici degli aeromobili o delle parti di aeromobili, nonché i casi particolari avvenuti durante l’esercizio, eccetto quelli
-di poca importanza, debbono essere immediatamente notificati all’ufficio.
+di poca importanza, debbono essere immediatamente notificati
+all’UFAC.
 
 4.1.2.3
 
@@ -409,11 +456,11 @@ Liste di controllo (check list)
 Per ogni aeromobile l’esercente deve allestire liste di controllo, che i
 membri d’equipaggio utilizzano prima del decollo, al momento del decollo, in volo, all’atterramento, dopo l’atterramento e in casi d’emergenza. Le liste di controllo garantiscono il rispetto delle procedure d’esercizio contenute nel FOM e nel manuale di volo dell’aeromobile (AFM).
 
-8
+9
 
 748.127.1
 
-Norme d’esercizio I
+Aviazione
 
 4.3.2
 
@@ -427,7 +474,7 @@ Determinazione delle altitudini di volo
 4.4.1
 
 Nel FOM l’esercente deve prevedere, per ogni rotta percorsa regolarmente, le altitudini minime di volo e, per le rotte percorse irregolarmente, la procedura atta a determinare queste altitudini. Esse non saranno inferiori a quelle prescritte dai diversi Stati, salvo se sono autorizzate da
-questi Stati e dall’ufficio.
+questi Stati e dall’UFAC.
 
 4.4.2
 
@@ -435,7 +482,8 @@ Per la determinazione delle altitudini minime di volo, si deve tener conto
 particolarmente dei fattori seguenti:
 a.
 
-precisione con la quale può essere determinata la posizione dell’aeromobile;
+precisione con la quale può essere determinata la posizione
+dell’aeromobile;
 
 b.
 
@@ -470,13 +518,16 @@ Determinazione dei minimi meteorologici d’aerodromo
 4.5.1
 
 Nel FOM l’esercente deve prevedere, per ogni aerodromo utilizzato regolarmente, i minimi meteorologici e, per ogni aerodromo utilizzato irregolarmente, la procedura atta a determinare questi minimi. Essi non saranno inferiori a quelli stabiliti dai diversi Stati, salvo se sono autorizzati
-da questi Stati e dall’ufficio. Per gli aerodromi di dirottamento i minimi
+da questi Stati e dall’UFAC. Per gli aerodromi di dirottamento i minimi
 meteorologici debbono essere aumentati in modo adeguato.
 
 4.5.2
 
 Per la determinazione dei minimi meteorologici, si deve tener conto in
 particolare dei seguenti fattori:
+
+10
+
 a.
 
 qualità di volo e prestazioni dell’aeromobile utilizzato;
@@ -490,11 +541,9 @@ c.
 lunghezza, larghezza, inclinazione e stato delle piste di decollo e
 d’atterramento;
 
-9
+Norme d’esercizio I
 
 748.127.1
-
-Aviazione
 
 d.
 
@@ -531,85 +580,155 @@ state rispettate per ogni volo.
 
 4.6.2
 
-L’ufficio può emanare prescrizioni sul modo di procedere a tale controllo.
+L’UFAC può emanare prescrizioni sul modo di procedere a tale controllo.
 
 4.6.3
 
 Le annotazioni di controllo debbono essere conservate per tre mesi.
 
 4.7
-
-Periodo di servizio dell’equipaggio
-
 4.7.1
 
-In generale
+Organizzazione dell’orario di lavoro
+Diritto applicabile e eccezioni
 
 4.7.1.1
 
-L’esercente deve stabilire nel FOM i periodi di servizio di volo, di volo e
-di riposo entro i limiti delle disposizioni che seguono.
+L’organizzazione dell’orario di lavoro è conforme alla Direttiva
+2000/79/CE del Consiglio, del 27 novembre 20008, relativa all’attuazione dell’accordo europeo sull’organizzazione dell’orario di lavoro del
+personale di volo nell’aviazione civile concluso da Association of
+European Airlines (AEA), European Transport Workers’Federation
+(ETF), European Cockpit Association (ECA), European Regions Airline
+Association (ERA) e International Air Carrier Association (IACA)
+(Direttiva 2000/79/CE). Si applica la versione della Direttiva più aggiornata e valida per la Svizzera.9
+
+8
+9
+
+GU L 302 del 1.12.2000, pag. 57; la Direttiva può essere ottenuta presso l’Ufficio
+federale dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).
+La versione della Direttiva più aggiornata e valida per la Svizzera è indicata nell’all.
+all’Acc. tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo
+(RS 0.748.127.192.68).
+
+11
+
+748.127.1
+
+Aviazione
 
 4.7.1.2
+
+L’UFAC può prevedere deroghe dalle disposizioni del presente numero 4.7 per gli esercenti che svolgono compiti nel settore EMS, dell’aiuto
+in caso di emergenza e di catastrofe nonché attività a distanza, a condizione che le loro regolamentazioni siano equivalenti.
+
+4.7.1.3
+
+L’esercente disciplina eventuali deroghe dalle disposizioni del presente
+numero 4.7 nell’OM.
+
+4.7.2
+
+Tempo di lavoro
+
+4.7.2.1
+
+Il tempo di lavoro massimo in un anno di calendario è limitato a 2000
+ore.
+
+4.7.2.2
+
+Nel calcolo si deve tenere conto del tempo di lavoro accumulato
+nell’ambito di altre attività professionali.
+
+4.7.2.3
+
+Il tempo di lavoro massimo deve essere ripartito in modo per quanto
+possibile uniforme sull’arco di tutto l’anno di calendario.
+
+4.7.2.4
+
+Per le attività a terra possono essere utilizzati valori standard.
+
+4.7.3
+
+Disposizioni generali sui periodi di servizio dell’equipaggio
+
+4.7.3.1
+
+L’esercente regola i periodi di servizio di volo, i tempi di volo dai blocchi e i periodi di riposo (tempi d’equipaggio) nel manuale d’esercizio
+entro i limiti delle disposizioni che seguono.
+
+4.7.3.2
 
 I periodi di servizio dell’equipaggio debbono essere stabiliti per ogni
 membro dell’equipaggio in modo tale da non compromettere la sicurezza a causa di affaticamento eccessivo né durante un singolo volo, né
 durante una serie di voli, né durante un lungo periodo di servizio di volo.
 
-4.7.1.3
-
-I periodi di servizio dell’equipaggio che si sono accumulati presso altri
-esercenti devono essere compresi nel calcolo.
-
-4.7.1.4
+4.7.3.3
 
 Sia l’esercente, sia il rispettivo membro dell’equipaggio sono responsabili per l’osservanza dei periodi di servizio dell’equipaggio.
 
-4.7.1.5
+4.7.3.4
 
 È vietato iniziare qualsiasi volo se si può prevedere che le disposizioni
 sui periodi di servizio dell’equipaggio saranno violate.
 
-10
+4.7.3.5
+
+Un membro dell’equipaggio deve rifiutare una nuova missione di un
+servizio di volo se sente una fatica tale che la sicurezza del volo può
+essere compromessa.
+
+4.7.3.6
+
+Quando durante un volo sopravvengono ritardi imprevisti che possono
+causare un’inosservanza dei periodi di servizio massimi dell’equipaggio,
+il comandante decide se il volo sarà continuato, tenendo conto delle
+condizioni fisiche dell’equipaggio. Se sono violate prescrizioni sui
+periodi di servizio dell’equipaggio, l’esercente deve annunciarlo immediatamente per scritto all’UFAC.
+
+12
 
 748.127.1
 
 Norme d’esercizio I
 
-4.7.2
+4.7.3.7
 
-Casi particolari
+L’esercente è tenuto a dimostrare all’UFAC, sulla base dell’esperienza
+d’esercizio e tenendo conto di altri fattori di rilievo quali, per esempio,
+conoscenze scientifiche attuali, che con un periodo di servizio di volo
+prolungato si raggiunge un livello di sicurezza equivalente. Esso deve
+regolamentare nell’OM il periodo di servizio di volo prolungato con
+l’inclusione di una pausa (split duty). I casi particolari sono soggetti ad
+autorizzazione da parte dell’UFAC.
 
-4.7.2.1
-
-Un membro dell’equipaggio deve rifiutare una nuova missione di un servizio di volo se sente una fatica tale che la sicurezza del volo può essere
-compromessa.
-
-4.7.2.2
-
-Quando durante un volo sopravvengono ritardi imprevisti che possono
-causare un’inosservanza dei periodi di servizio massimi dell’equipaggio,
-il comandante decide se il volo sarà continuato, tenendo conto delle condizioni fisiche dell’equipaggio. Se sono violate prescrizioni sui periodi
-di servizio dell’equipaggio, l’esercente deve annunciarlo immediatamente per scritto all’ufficio.
-
-4.7.3
+4.7.4
 
 Periodi di servizio di volo
 
-4.7.3.1.18 Con riserva dei numeri 4.7.1.2, 4.7.3.1.2 e 4.7.3.2–4.7.3.10, i periodi di
-servizio di volo dei membri d’equipaggio di condotta sono limitati come
-segue:
-Equipaggio minimo
-di volo secondo l’AFM
+4.7.4.1
 
-Numero
-di atterramenti
+Fatte salve le disposizioni di cui ai numeri 4.7.3.2 e 4.7.4.2 – 4.7.4.11, i
+periodi di servizio di volo dei membri dell’equipaggio di volo sono
+limitati nel modo seguente:
+Equipaggio minimo di volo
+secondo AFM e OM
 
-Periodo di servizio
-di volo (n. di ore)
+Numero di
+atterramenti
+
+Periodo di
+servizio di
+volo in ore
 
 1 pilota
 
+fino a 4
+fino a 5
+fino a 6
+fino a 7
 fino a 4
 fino a 5
 fino a 6
@@ -619,207 +738,236 @@ fino a 7
 11
 10
 9
-
-2 piloti oppure
-2 piloti e
-1 meccanico di bordo
-
-fino a 4
-fino a 5
-fino a 6
-fino a 7
-
 14
 13
 12
 11
 
-Numero
-di atterramenti
-
-Periodo di servizio
-di volo (n. di ore)
-
-2 piloti
-
-fino a 4
-fino a 5
-fino a 6
-fino a 7
-
-20
-18
-16
-14
-
-3 piloti oppure
-3 piloti e
-2 meccanici di bordo
-
-fino a 4
-fino a 5
-fino a 6
-fino a 7
-
-20
-18
-16
-14
-
 Equipaggio di volo
 con effettivo aumentato
 
-4.7.3.1.2
+Numero di
+atterramenti
 
-8
+Periodo di
+servizio di
+volo in ore
 
-Qualora un elicottero sia occupato da un solo pilota, il periodo di servizio di volo non può superare le dodici ore giornaliere.
+3 piloti oppure
+3 piloti e
+2 tecnici di bordo
 
-RU 2001 2609
+fino a 3
+fino a 4
 
-11
+20
+18
+
+2 piloti oppure
+2 piloti e
+1 tecnico di bordo
+
+4.7.4.2
+
+In caso di impiego di elicottero con un pilota, il periodo di servizio
+di volo di quest’ultimo durante un giorno è limitato a un massimo di
+12 ore.
+
+4.7.4.3
+
+Per i navigatori e i membri dell’equipaggio di cabina, il periodo di
+servizio di volo può ammontare al massimo a 20 ore; in questo arco di
+tempo un navigatore non può restare in attività per più di 12 ore.
+
+4.7.4.4
+
+Per i lavori di preparazione del volo e per quelli al termine dello stesso
+devono essere conteggiate almeno un’ora prima del volo e mezz’ora
+dopo il volo; per i voli di elicottero devono essere conteggiate almeno
+mezz’ora prima del volo e mezz’ora dopo il volo.
+
+13
 
 748.127.1
 
 Aviazione
 
-4.7.3.2
+4.7.4.5
 
-Per i navigatori e i membri dell’equipaggio di cabina il periodo di servizio di volo non deve superare le 20 ore. Durante questo lasso di tempo
-un navigatore non deve essere impiegato per più di 12 ore.
+Si deve tenere adeguatamente conto di ulteriori aggravi delle condizioni
+di lavoro, quali servizi notturni, cambi di fuso orario, condizioni climatiche inusuali, provvedendo ad accorciare i periodi di servizio di volo o
+ad allungare i periodi di riposo.
 
-4.7.3.3
+4.7.4.6
 
-Per i lavori di preparazione e completamento del volo occorre contare
-una durata di almeno un’ora prima del volo e d’almeno mezz’ora dopo il
-volo.
+La durata del viaggio dal luogo di soggiorno al luogo di lavoro che
+supera le tre ore è considerata periodo di servizio di volo.
 
-4.7.3.4
+4.7.4.7
 
-Occorre tener equamente conto degli impieghi supplementari, come i
-servizi notturni, il divario degli orari, le condizioni climatiche non abituali, riducendo i periodi di servizio di volo o aumentando i periodi di riposo.
+La durata di un viaggio di servizio ordinato dall’esercente prima di un
+volo è considerata periodo di servizio di volo.
 
-4.7.3.5
+4.7.4.8
 
-Il tempo di viaggio dal luogo di soggiorno a quello di lavoro che supera
-le 3 ore è considerato come periodo di servizio di volo.
+La durata di un’attività professionale principale o accessoria nei dieci
+giorni precedenti un volo è considerata periodo di servizio di volo.
 
-4.7.3.6
+4.7.4.9
 
-La durata di un viaggio di servizio ordinato dall’esercente prima del volo
-è considerata come periodo di servizio di volo.
+Un pilota di elicottero può effettuare in un giorno al massimo 160 rotazioni. Eccezionalmente, il numero di rotazioni effettuate può ammontare
+a 200 al massimo in un giorno per ogni mese di calendario.
 
-4.7.3.7
+4.7.4.10
 
-La durata di un’attività professionale principale o accessoria nei 10
-giorni che precedono un volo è considerata come periodo di servizio di
-volo.
+Un pilota di elicottero che effettua voli consecutivi ciascuno di durata
+inferiore a 30 minuti deve interrompere la sua attività per almeno un’ora
+al più tardi dopo quattro ore di tempo di volo dai blocchi.
 
-4.7.3.8
+4.7.4.11
 
-Un pilota d’elicottero può effettuare al massimo 160 rotazioni giornaliere.
+Un pilota di elicottero che effettua voli consecutivi ciascuno di durata
+inferiore a 10 minuti deve interrompere la sua attività per almeno
+10 minuti al più tardi dopo due ore e ½ di tempo di volo dai blocchi.
 
-4.7.3.9
-
-Qualora un pilota d’elicottero effettui voli successivi di una durata ogni
-volta inferiore ai trenta minuti, deve interrompere il suo lavoro al più
-tardi dopo quattro ore di volo e almeno per sessanta minuti.
-
-4.7.3.10
-
-Qualora un pilota d’elicottero effettui voli successivi di una durata ogni
-volta inferiore ai dieci minuti, deve interrompere il suo lavoro al più
-tardi dopo due ore e trenta minuti di volo e al minimo per dieci minuti;
-durante la pausa, il pilota non deve occupare l’elicottero.
-
-4.7.4
+4.7.5
 
 Periodi di riposo
 
-4.7.4.1
+4.7.5.1
 
-Fra due periodi di servizio di volo ogni membro d’equipaggio deve disporre di un periodo di riposo, che deve precedere immediatamente il
-periodo di servizio di volo. Il periodo di riposo è calcolato secondo il più
-lungo dei due periodi di servizio di volo ed ammonta, sotto riserva dei
-numeri 4.7.1.2 e 4.7.3.4, ad almeno:
-Periodo di servizio di volo
+Fra due periodi di servizio di volo, ogni membro d’equipaggio ha diritto
+a un periodo di riposo che deve precedere immediatamente il periodo di
+servizio di volo. Il periodo di riposo si calcola in base al più lungo dei
+due periodi di servizio di volo e, fatto salvo quanto disposto ai numeri 4.7.3.2 e 4.7.4.5, ha almeno la seguente durata:
 
-fino a 12 ore
-dal 12 al 14 ore
-oltre 14 ore
+14
 
-12
+Durata del periodo di servizio di volo
+in ore
 
-Periodo di riposo
+Durata del periodo di riposo
+in ore
 
-8 ore
-10 ore
-12 ore
+fino a 12
+da 12 a 14
+oltre 14
+
+almeno 8
+almeno 10
+almeno 12
 
 748.127.1
 
 Norme d’esercizio I
 
-4.7.4.2
+4.7.5.2
 
-Ad eccezione dell’intervento di un elicottero con un solo pilota, ogni
-membro d’equipaggio deve, durante un lasso di tempo di dieci giorni, disporre di un periodo di riposo di due volte 36 ore o di una volta 54 ore
-con la possibilità di includere il periodo di riposo conformemente al numero 4.7.4.1.
+Inoltre ogni membro d’equipaggio, oltre al numero minimo di giorni di
+vacanza sanciti dall’articolo 329a del Codice delle obbligazioni10, ha
+diritto ad almeno:
+a.
 
-4.7.4.3
+sette giorni locali liberi da tempo di lavoro e servizio di picchetto
+per mese di calendario, comunicati in anticipo, al più tardi al
+momento della pubblicazione del piano di servizio per il mese
+corrispondente;
 
-Al momento dell’intervento di un elicottero con un solo pilota, il periodo
-di riposo è disciplinato nel modo seguente:
-Giorni di servizio di volo
-successivi del pilota
+b.
 
-Durata minima in ore di riposo interrotto
-dopo il periodo di servizio di volo
+96 giorni locali liberi da tempo di lavoro e servizio di picchetto
+per anno di calendario.
+
+4.7.5.3
+
+Il periodo di riposo di cui al numero 4.7.5.1 può essere incluso nei giorni
+locali liberi da tempo di lavoro e servizio di picchetto di cui al numero 4.7.5.2.
+
+4.7.5.4
+
+Il diritto di cui al numero 4.7.5.2 diminuisce pro rata temporis in caso di
+vacanze, lavoro a tempo parziale o servizio militare.
+
+4.7.5.5
+
+Ogni membro d’equipaggio, in un arco di tempo di 10 giorni, ha diritto a
+un periodo di riposo di due volte 36 ore oppure di una volta 54 ore,
+considerando che vi può essere incluso il periodo di riposo di cui al
+numero 4.7.5.1. Questa regola non si applica ai piloti d’elicottero.
+
+4.7.5.6
+
+In caso di impiego di elicottero con un pilota, il periodo di riposo di
+quest’ultimo è disciplinato come segue:
+Giorni consecutivi in cui il pilota svolge
+servizio di volo
+
+Durata in ore del periodo di
+riposo ininterrotto dopo il
+periodo di servizio di volo
 
 4
 5
 6
 
-36
-60
-84
-
-4.7.5
-
-Tempi di volo
-
-4.7.5.1
-
-Il totale dei tempi di volo dei membri d’equipaggio è limitato come segue:
-durante mezzo mese civile
-60 ore
-durante un mese civile
-110 ore
-durante tre mesi civili consecutivi
-280 ore
-durante un anno civile
-1000 ore
-
-4.7.5.2
-
-Inoltre, in caso di impiego di un elicottero con un solo pilota, il tempo di
-volo di quest’ultimo è limitato al massimo a sette ore giornaliere; eccezionalmente il tempo di volo può ammontare a otto ore al massimo in ragione di un giorno ogni mese civile.
+almeno 36
+almeno 60
+almeno 84
 
 4.7.6
 
-Registrazioni
+Tempi di volo dai blocchi
 
 4.7.6.1
 
-L’esercente deve annotare costantemente i tempi di servizio dell’equipaggio.
+Per i membri d’equipaggio, la somma dei tempi di volo dai blocchi è
+limitata nel modo seguente:
+in mezzo mese di calendario
+60 ore
+in due mezzi mesi di calendario consecutivi
+110 ore
+in tre mesi di calendario consecutivi
+280 ore
+in un anno di calendario
+900 ore
 
 4.7.6.2
 
-L’ufficio può emanare norme sul modo di procedere a tale annotazione.
+In caso di impiego di elicottero con un pilota, il tempo di volo dai blocchi di quest’ultimo è limitato a un massimo di sette ore al giorno; eccezionalmente, il tempo di volo dai blocchi può ammontare a un massimo
+di otto ore per un giorno ogni mese di calendario.
 
-4.7.6.3
+10
 
-Le annotazioni vanno conservate per 2 anni.
+RS 220
+
+15
+
+748.127.1
+
+Aviazione
+
+4.7.7
+
+Registrazioni
+
+4.7.7.1
+
+L’esercente deve registrare costantemente i tempi di lavoro e i periodi di
+servizio dell’equipaggio.
+
+4.7.7.2
+
+L’UFAC può emanare norme sul modo di procedere a tale registrazione.
+
+4.7.7.3
+
+Le registrazioni devono essere conservate due anni.
+
+4.7.7.4
+
+Su richiesta, l’UFAC deve essere informato in merito ai tempi di lavoro
+e ai periodi di servizio dell’equipaggio nonché a specifici ritmi di lavoro
+per i membri d’equipaggio.
 
 4.8
 
@@ -829,9 +977,6 @@ Istruzioni di sicurezza ai passeggeri
 
 L’esercente deve vigilare affinché i passeggeri siano messi al corrente
 circa l’ubicazione e l’impiego di:
-
-4.8.2
-
 a.
 
 cinture d’attacco;
@@ -852,13 +997,10 @@ e.
 
 ogni altro dispositivo di salvataggio.
 
+4.8.2
+
 In caso d’emergenza i passeggeri riceveranno le istruzioni adeguate alle
 circostanze.
-13
-
-748.127.1
-
-Aviazione
 
 4.9
 
@@ -867,7 +1009,7 @@ Uso delle cinture d’attacco
 4.9.1
 
 L’esercente deve vigilare affinché, durante il decollo, in caso di turbolenza e d’emergenza, nonché durante l’atterramento, tutte le persone a
-bordo siano allacciate con le loro cinture. Sono esentati da questo obbligo gli ispettori dell’ufficio, nonché i piloti esaminatori dell’esercente.
+bordo siano allacciate con le loro cinture. Sono esentati da questo obbligo gli ispettori dell’UFAC, nonché i piloti esaminatori dell’esercente.
 È riservato il numero 4.12.4.3.
 
 4.9.2
@@ -876,6 +1018,12 @@ Durante il decollo, in caso di turbolenza e d’emergenza, nonché durante
 l’atterramento i bambini di età inferiore ai 2 anni, per i quali conformemente al numero 4.10.2.1 non è previsto alcun sedile individuale con
 cintura d’attacco, debbono essere tenuti sulle ginocchia di una persona
 adulta, davanti alla sua cintura.
+
+16
+
+Norme d’esercizio I
+
+748.127.1
 
 4.10
 
@@ -929,12 +1077,6 @@ essere allestito un elenco sul computo del peso dal quale risultino il peso
 e la posizione del centro di gravità al decollo e all’atterramento; per i
 piccoli aeroplani a elica, i pesi e la posizione dei centri di gravità debbono essere verificati almeno con l’aiuto di diagrammi o di tabella.
 
-14
-
-748.127.1
-
-Norme d’esercizio I
-
 4.10.3.2
 
 Se il calcolo viene eseguito sulla base di pesi unitari essi debbono essere
@@ -942,7 +1084,7 @@ stabiliti nel FOM.
 
 4.10.3.3
 
-L’ufficio può emanare direttive sul calcolo del peso per gli elicotteri.
+L’UFAC può emanare direttive sul calcolo del peso per gli elicotteri.
 
 4.10.3.4
 
@@ -956,6 +1098,12 @@ a conoscenza del calcolo.
 4.10.3.6
 
 I calcoli devono essere conservati per tre mesi.
+
+17
+
+748.127.1
+
+Aviazione
 
 4.11
 
@@ -1023,12 +1171,6 @@ avviso di volo. In questo caso le indicazioni corrispondenti debbono essere cont
 4.11.2.3
 
 Una copia del piano di volo d’esercizio sarà conservata al luogo di partenza, finché il volo non sia regolarmente terminato, eccettuato:
-15
-
-748.127.1
-
-Aviazione
-
 a.
 
 durante l’utilizzazione di un piano di volo d’esercizio standard;
@@ -1049,6 +1191,12 @@ Aerodromi di dirottamento
 4.11.3.1
 
 Tanto il piano di volo quanto il piano di volo d’esercizio debbono menzionare almeno un aerodromo di dirottamento per ogni volo.
+
+18
+
+748.127.1
+
+Norme d’esercizio I
 
 4.11.3.2
 
@@ -1099,12 +1247,6 @@ di lubrificante che, tenendo conto delle condizioni meteorologiche e dei
 prevedibili ritardi di volo, garantiscono di portarlo sicuramente a termine.
 4.11.5.1.2 Bisogna inoltre che venga fatta una scorta supplementare, secondo il
 numero 4.11.5.4 per far fronte a circostanze impreviste.
-16
-
-748.127.1
-
-Norme d’esercizio I
-
 4.11.5.1.3 Se avviene una modificazione del piano di volo d’esercizio durante il
 volo, bisogna poter adempiere le condizioni del numero 4.11.5.2 lettere a
 a c o del numero 4.11.5.3 lettere a a c, già all’inizio della modificazione.
@@ -1113,13 +1255,17 @@ a c o del numero 4.11.5.3 lettere a a c, già all’inizio della modificazione.
 Aeromobili a elica
 Sugli aeromobili a elica la riserva di carburante e di lubrificante sarà
 sufficiente da permettere all’aeromobile:
-
-4.11.5.3
-
 a.
 
 se non deve essere previsto un aerodromo di dirottamento, secondo il numero 4.11.3.2 lettera a, di raggiungere l’aerodromo
 previsto, serbando 45 minuti di autonomia;
+19
+
+748.127.1
+
+4.11.5.3
+
+Aviazione
 
 b.
 
@@ -1148,12 +1294,6 @@ se non deve essere previsto un aerodromo di dirottamento, secondo il numero 4.11
 atterramento previsto, di atterrarvi serbando un’autonomia di 30
 minuti per una velocità di attesa a 1500 ft al di sopra dell’aerodromo d’arrivo, con condizioni di temperatura standard;
 
-17
-
-748.127.1
-
-Aviazione
-
 b.
 
 se deve essere previsto un aerodromo di dirottamento, sia di raggiungere l’aerodromo d’atterramento previsto, di effettuarvi un
@@ -1165,12 +1305,18 @@ d’attesa a 1500 ft al di sopra di questo aerodromo, con condizioni di temperat
 d’atterramento previsto, serbando un’autonomia di 2 ore alla
 normale velocità di crociera;
 
-c.
+20
 
-4.11.5.4
+Norme d’esercizio I
+
+748.127.1
+
+c.
 
 se non può essere previsto alcun aerodromo di dirottamento, secondo il numero 4.11.3.2 lettera b, di raggiungere l’aerodromo di destinazione, serbando un’autonomia di 2 ore alla normale velocità di
 crociera.
+
+4.11.5.4
 
 Scorte supplementari di carburante e di lubrificante
 Il calcolo delle scorte supplementari di carburante e di lubrificante deve,
@@ -1211,11 +1357,7 @@ Un volo non deve essere intrapreso se la pressione atmosferica negli
 scompartimenti dell’equipaggio e dei passeggeri è inferiore a 700 mb
 (altitudine pressione 10 000 ft), a meno che non vi sia sufficiente ossigeno per alimentare:
 
-18
-
-Norme d’esercizio I
-
-748.127.1
+4.11.6.2
 
 a.
 
@@ -1228,10 +1370,14 @@ b.
 i membri dell’equipaggio ed i passeggeri durante il periodo in
 cui la pressione atmosferica degli scompartimenti da essi occupati sarà inferiore a 620 mb (altitudine pressione 13 000 ft).
 
-4.11.6.2
-
 Un volo con un aeromobile pressurizzato non deve essere intrapreso se
 non v’è ossigeno sufficiente per alimentare, in caso di caduta di pressione, i membri dell’equipaggio, nonché, in misura ragionevole, i passeggeri, durante il periodo in cui la pressione atmosferica negli scompartimenti che essi occupano sarà inferiore a 700 mb (altitudine pressione 10 000 ft).
+
+21
+
+748.127.1
+
+Aviazione
 
 4.12
 
@@ -1260,13 +1406,7 @@ FOM per l’aerodromo in questione o almeno per un aerodromo di dirottamento son
 Osservazioni meteorologiche
 Le osservazioni meteorologiche a bordo di un aeromobile saranno effettuate e trasmesse secondo le norme e le pratiche internazionali consigliate.
 
-19
-
-748.127.1
-
 4.12.3
-
-Aviazione
 
 Annuncio di condizioni di volo pericolose
 Le condizioni di volo pericolose costatate durante il volo saranno annunciate alla competente stazione radio di terra, con tutti i dettagli che possono essere utili alla sicurezza degli altri aeromobili.
@@ -1290,6 +1430,12 @@ posto.
 Al loro posto di lavoro i membri dell’equipaggio di volo debbono essere
 attaccati durante il tempo di volo, salvo se l’esecuzione di compiti particolari lo impedisce.
 
+22
+
+748.127.1
+
+Norme d’esercizio I
+
 4.12.5
 
 Impiego dell’ossigeno da parte dell’equipaggio di volo
@@ -1309,7 +1455,7 @@ trovano a un’altitudine alla quale la pressione atmosferica è inferiore a
 376 mb (altitudine pressione 25 000 ft) debbono poter disporre al loro
 posto di lavoro di una maschera ad ossigeno a posa rapida, capace di fornire immediatamente l’ossigeno in caso di bisogno. Quando un solo
 pilota si trova ai comandi deve utilizzare la maschera ad ossigeno a
-un’altitudine alla quale la pressione atmosferica è inferiore a 2399 mb
+un’altitudine alla quale la pressione atmosferica è inferiore a 23911 mb
 (altitudine pressione 35 000 ft).
 
 4.12.6
@@ -1328,16 +1474,6 @@ Istruzioni d’esercizio comunicate in volo
 Le istruzioni d’esercizio comunicate in volo che comportano una modificazione del piano di volo valevole prima di essere trasmesse all’aeromobile saranno, secondo possibilità, discusse con il competente organo di
 controllo della circolazione aerea.
 
-9
-
-20
-
-RU 1977 1458
-
-748.127.1
-
-Norme d’esercizio I
-
 4.12.7.2
 
 Le istruzioni e le informazioni dell’esercente, in particolare quelle del
@@ -1350,19 +1486,22 @@ Trasporto nella cabina di pilotaggio
 4.12.8.1
 
 Le persone che beneficiano di un’autorizzazione d’accesso («Cockpit
-permit») rilasciata dall’ufficio possono, con riserva dei numeri 4.9.1 e
+permit») rilasciata dall’UFAC possono, con riserva dei numeri 4.9.1 e
 4.10.2.1, essere trasportate nella cabina di pilotaggio.
 
 4.12.8.2
 
 Le persone seguenti non hanno bisogno di un’autorizzazione d’accesso:
+
+11
+
 a.
 
-gli ispettori dell’ufficio nell’esercizio della loro funzione;
+gli ispettori dell’UFAC nell’esercizio della loro funzione;
 
 b.
 
-gli esperti delegati o approvati dall’ufficio;
+gli esperti delegati o approvati dall’UFAC;
 
 c.
 
@@ -1372,6 +1511,14 @@ d.
 
 il personale di manutenzione necessario al volo.
 
+RU 1977 1458
+
+23
+
+748.127.1
+
+Aviazione
+
 4.12.8.3
 
 L’accesso alla cabina di pilotaggio non può aver luogo senza il permesso
@@ -1379,7 +1526,7 @@ del comandante.
 
 4.12.8.4
 
-L’ufficio può attribuire all’esercente la competenza di rilasciare autorizzazioni d’accesso per talune categorie di persone. Le modalità devono
+L’UFAC può attribuire all’esercente la competenza di rilasciare autorizzazioni d’accesso per talune categorie di persone. Le modalità devono
 essere disciplinate nel FOM.
 
 4.12.9
@@ -1416,12 +1563,6 @@ f.
 
 i voli di rimorchiamento.
 
-21
-
-748.127.1
-
-Aviazione
-
 4.14
 
 Misure di precauzione a terra
@@ -1433,6 +1574,72 @@ Occorre prevenire qualsiasi rullio non intenzionale di un aeromobile.
 4.14.2
 
 Quando il motore è in moto ai comandi deve esservi un responsabile.
+
+4.15
+
+Protezione della salute e sicurezza dei membri d’equipaggio
+
+4.15.1
+
+La protezione della salute e della sicurezza dei membri dell’equipaggio
+di volo è conforme alla Direttiva 2000/79/CE12.
+
+4.15.2
+
+L’esercente adotta tutte le misure necessarie a garantire una protezione
+della salute e della sicurezza dei membri d’equipaggio adeguata al tipo
+di attività. A tale scopo, l’esercente mette in ogni momento a disposizione dei membri d’equipaggio servizi e mezzi di protezione e prevenzione appropriati.
+
+12
+
+24
+
+GU L 302 del 1.12.2000, pag. 57; la Direttiva può essere ottenuta presso l’Ufficio
+federale dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).
+
+748.127.1
+
+Norme d’esercizio I
+
+4.15.3
+
+L’esercente che intende organizzare il lavoro secondo un determinato
+ritmo tiene conto del principio generale secondo cui il lavoro deve essere
+adattato al membro d’equipaggio.
+
+4.15.4
+
+Se un membro d’equipaggio soffre di problemi di salute che dipendono,
+in modo riconosciuto, dal fatto di lavorare anche di notte, alla persona in
+questione viene assegnata, per quanto possibile, un’attività come membro d’equipaggio o come membro del personale di terra adeguata alle
+sue attitudini e che si svolge solo di giorno.
+
+4.15.5
+
+Ogni membro d’equipaggio ha diritto a un esame gratuito dello stato di
+salute prima di prendere per la prima volta servizio presso l’esercente.
+
+4.15.6
+
+Le altre visite mediche si svolgono:
+a.
+
+per i membri dell’equipaggio di volo: secondo le scadenze prescritte dal regolamento JAR-FCL-313;
+
+b.
+
+per gli altri membri d’equipaggio: fino al 41esimo anno d’età,
+ogni cinque anni, in seguito ogni due anni e dal 51 esimo anno
+d’età ogni anno.
+
+4.15.7
+
+In presenza di problemi di salute riconducibili all’attività di volo, i
+membri d’equipaggio hanno diritto ad una visita medica annuale.
+
+4.15.8
+
+I costi dell’esame dello stato di salute sono a carico dell’esercente.
 
 5
 5.1
@@ -1449,10 +1656,24 @@ Un aeromobile monomotore non può essere utilizzato che secondo le regole del vo
 caso d’avaria al motore, un atterramento forzato senza che gli occupanti
 o terze persone si trovino esposti a un pericolo particolare.
 
+13
+
+Joint Aviation Requirements, Flight Crew Licensing Medical. Il JAR-FCL-3 può essere
+consultato sul sito Internet della Joint Aviation Authorities
+(http://www.jaa.nl/publications/publications.html).
+
+25
+
+748.127.1
+
+Aviazione
+
 5.3
-5.3.1
 
 Aeromobili multimotori
+
+5.3.1
+
 Avaria a un motore al decollo
 In caso d’avaria a un motore al decollo, l’aeromobile deve essere in
 grado di fermarsi sulla pista di decollo oppure di continuare il decollo.
@@ -1473,13 +1694,8 @@ e di atterrarvi conformemente alle norme del numero 5.3.4.
 Avaria ad un secondo motore durante il volo
 Per un aeromobile dotato di 3 o più motori, il volo deve, in caso d’avaria
 a un secondo motore durante il volo, poter essere proseguito in modo da
-rispettare l’altitudine minima e da poter atterrare con l’aeromobile sull’aerodromo adatto più vicino, sotto riserva del numero 5.3.4.
-
-22
-
-748.127.1
-
-Norme d’esercizio I
+rispettare l’altitudine minima e da poter atterrare con l’aeromobile
+sull’aerodromo adatto più vicino, sotto riserva del numero 5.3.4.
 
 5.3.4
 
@@ -1498,13 +1714,19 @@ In generale
 6.1.1
 
 Secondo le caratteristiche di un aeromobile o di un volo, l’equipaggiamento minimo prescritto dalle esigenze di navigabilità deve essere completato secondo i numeri 6.2 a 6.10 o in conformità delle disposizioni
-speciali dell’ufficio.
+speciali dell’UFAC.
 
 6.1.2
 
 L’esercente fissa nel FOM a quali condizioni un volo può essere effettuato
 o proseguito quando strumenti, sistemi o parti dell’equipaggiamento non
 sono più utilizzabili conformemente all’impiego cui sono destinati.
+
+26
+
+748.127.1
+
+Norme d’esercizio I
 
 6.2
 
@@ -1543,11 +1765,6 @@ mezzi adeguati per avvertire i passeggeri circa:
 – l’ubicazione e l’uso delle vesti di salvataggio;
 – l’ubicazione ed il modo di apertura delle uscite di soccorso;
 – il divieto di impiegare a bordo apparecchi elettronici privati;
-23
-
-748.127.1
-
-Aviazione
 
 e.
 
@@ -1563,10 +1780,11 @@ di una porta che può essere chiusa dal posto di pilotaggio.
 6.2.2
 
 Documenti di bordo
-A bordo di ogni aeromobile devono trovarsi oltre che i documenti di cui
-all’articolo 26 dell’ordinanza dell’8 luglio 198510 concernente l’ammissione e la manutenzione degli aeromobili (OAM) i documenti seguenti:
+Oltre ai documenti di bordo prescritti all’articolo 22 dell’ordinanza del
+18 settembre 199514 concernente la navigabilità degli aeromobili
+(ODNA), devono essere tenuti a bordo i seguenti documenti:
 
-6.2.3
+14
 
 a.
 
@@ -1582,7 +1800,16 @@ c.
 calcolo del peso e centro di gravità (load sheet) giusta il numero
 4.10.3;
 
+RS 748.215.1
+
+27
+
+748.127.1
+
+Aviazione
+
 d.
+6.2.3
 
 documenti di navigazione appropriati e aggiornati per la rotta
 prevista ed i cambiamenti possibili di rotta.
@@ -1597,7 +1824,7 @@ Registratore di bordo (Flight recorder)
 
 6.2.4.1
 
-Conformemente alle norme e raccomandazioni internazionali riconosciute, i grandi aerei con motori a turbina11 devono essere provvisti di:
+Conformemente alle norme e raccomandazioni internazionali riconosciute, i grandi aerei con motori a turbina15 devono essere provvisti di:
 a.
 
 un registratore dei dati di volo (flight data recorder);
@@ -1614,21 +1841,6 @@ Il registratore dei dati di volo deve essere in grado di conservare le informazi
 6.2.4.3
 
 Il registratore di conversazioni deve essere in grado di conservare le informazioni registrate durante almeno gli ultimi 30 minuti del suo funzionamento.
-
-10
-
-11
-
-24
-
-[RU 1985, 1567, 1993 2322, 1994 3076 art. 22 n. 2, 1995 125; RU 1995 4897 art. 53].
-Vedi attualmente l’O del 18 set. 1995 concernete la navigabilità degli aeromobili
-(RS 748.215.1).
-RU 1980 155
-
-748.127.1
-
-Norme d’esercizio I
 
 6.2.4.4
 
@@ -1650,14 +1862,21 @@ Equipaggiamento supplementare per voli sopra l’acqua
 In generale
 Durante i voli sopra l’acqua occorre avere a disposizione per ogni persona a bordo una veste di salvataggio o un equipaggiamento equivalente,
 facilmente accessibile da ogni sedile o cuccetta. Sono eccettuati:
-
-6.3.2
-
 a.
+
+15
+
+28
+
+RU 1980 155
 
 i voli con aeromobili che sono impiegati secondo le cifre 5.3.2 e
 5.3.3 e non si allontanano a più di 50 miglia nautiche (NM) dalla
 terra;
+
+Norme d’esercizio I
+
+748.127.1
 
 b.
 
@@ -1665,6 +1884,8 @@ i voli con altri aeromobili che sorvolano l’acqua solo durante il
 decollo, la salita iniziale o l’avvicinamento da un terreno adatto
 ad un atterramento d’emergenza ad una distanza superiore a
 quella del volo planato.
+
+6.3.2
 
 Voli a grande raggio al di sopra dell’acqua
 Gli aeromobili impiegati secondo le cifre 5.3.2 e 5.3.3.e che si allontanano a più di 120 minuti di volo alla velocità di crociera o a più di
@@ -1686,12 +1907,6 @@ almeno due radio trasmittenti in VHF portatili di soccorso adeguate, impermeabil
 indipendentemente dall’aeromobile da personale non specializzato. Queste trasmittenti di soccorso devono essere sistemate in
 modo da poter essere immediatamente usate in caso d’emergenza.
 
-25
-
-748.127.1
-
-Aviazione
-
 6.3.3
 
 Vesti di salvataggio
@@ -1709,7 +1924,13 @@ Le cinture di salvataggio non sono considerate equivalenti alle vesti.
 
 Per i bambini con meno di 2 anni si devono impiegare vesti di salvataggio oppure equipaggiamenti speciali equivalenti.
 
+29
+
+748.127.1
+
 6.4
+
+Aviazione
 
 Equipaggiamento complementare per il sorvolo
 di regioni segnalate in modo speciale
@@ -1760,17 +1981,17 @@ Gli aeromobili a cabina pressurizzata che devono volare ad altitudini alle
 quali la pressione atmosferica può cadere al di sotto di 376 mb (altitudine pressione 25 000 ft) saranno muniti di un dispositivo d’allarme atto a
 segnalare all’equipaggio di volo una caduta di pressione pericolosa.
 
-26
-
-748.127.1
-
-Norme d’esercizio I
-
 6.6
 
 Equipaggiamento supplementare per i voli con rischio di gelo
 Gli aeromobili che effettuano voli durante i quali vi è il pericolo di gelo
 debbono essere provvisti di dispositivi antighiaccio.
+
+30
+
+748.127.1
+
+Norme d’esercizio I
 
 6.7
 
@@ -1843,7 +2064,8 @@ Gli strumenti menzionati alla cifra 6.7.1, e più particolarmente alle lettere a
 Tutti gli strumenti, segnatamente quelli che sono menzionati alla cifra 6.7.1, lettere a a c, devono essere montati in modo che, in caso di
 servizio normale e di guasto di uno strumento, il funzionamento degli
 altri strumenti non venga ostacolato.
-27
+
+31
 
 748.127.1
 
@@ -1906,7 +2128,7 @@ Impianti di trasmissione
 Un aeromobile deve essere equipaggiato con impianti di trasmissione
 tali da permettere di:
 
-28
+32
 
 a.
 
@@ -1976,7 +2198,7 @@ stabilite al numero 7.3.1.
 7.4
 
 Impianti di trasmissione e di navigazione supplementari
-Secondo l’utilizzazione e la rotta, l’ufficio può prescrivere il montaggio
+Secondo l’utilizzazione e la rotta, l’UFAC può prescrivere il montaggio
 di impianti di trasmissione e di navigazione supplementari.
 
 7.5
@@ -1984,7 +2206,7 @@ di impianti di trasmissione e di navigazione supplementari.
 Montaggio degli impianti di trasmissione e di navigazione
 Tutti gli impianti devono essere montati in modo da non essere ostacolati nel funzionamento se uno di essi subisce un’avaria.
 
-29
+33
 
 748.127.1
 
@@ -1994,48 +2216,46 @@ Aviazione
 8.1
 
 Manutenzione degli aeromobili
-In generale
+Disposizioni generali
 
 8.1.1
 
-L’esercente farà in modo che vengano messi in servizio unicamente aeromobili muniti di un certificato di manutenzione valido.
+L’esercente è tenuto ad esercitare un’impresa di gestione del mantenimento della navigabilità (CAMO) conformemente all’Allegato 1, Sezione A, Capitolo G del Regolamento (CE) n. 2042/2003 della Commissione, del 20 novembre 200316 sul mantenimento della navigabilità di
+aeromobili e di prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del personale autorizzato a tali mansioni
+(Regolamento (CE) n. 2042/2003). Si applica la versione del Regolamento (CE) più aggiornata e valida per la Svizzera.17
 
 8.1.2
 
-Per il rimanente, alla manutenzione degli aeromobili e delle parti
-d’aeromobile si applicano le disposizioni dell’ordinanza 1 del 20 ottobre
-199512 concernente le imprese di manutenzione d’aeromobili,
-l’ordinanza 2 del 19 marzo 200413 concernente le imprese di manutenzione di aeromobili, l’ordinanza del 18 settembre 199514 concernente la
-navigabilità degli aeromobili, l’ordinanza del 25 agosto 200015 concernente il personale di manutenzione d’aeromobili e l’ordinanza del
-25 agosto 200016 sulle licenze per il personale di manutenzione
-d’aeromobili (OJAR-66).
+Per il resto, per la manutenzione di aeromobili e di parti di aeromobili si
+applicano:
+a.
+
+l’ordinanza del 18 settembre 199518 concernente la navigabilità
+degli aeromobili (ODNA);
+
+b.
+
+l’ordinanza 2 del 19 marzo 200419 concernente le imprese di
+manutenzione di aeromobili (O 2 IMA);
+
+c.
+
+l’ordinanza del 25 agosto 200020 concernente il personale di
+manutenzione d’aeromobili.
 
 8.2
 
-Manuale dell’organizzazione di manutenzione (MOM)
+Manuale per la gestione del mantenimento della navigabilità
+(CAME)
 
 8.2.1
 
-Come documento di base per l’organizzazione della manutenzione e
-dell’approntamento degli aeromobili, l’esercente deve redigere un manuale dell’organizzazione di manutenzione (MOM).
+L’esercente allestisce un CAME.
 
 8.2.2
 
-Il MOM deve contenere almeno le indicazioni menzionate alla cifra 11.2
-ed essere adattato continuamente alle esigenze del momento. L’esercente
-può introdurre nel MOM istruzioni ed indicazioni complementari.
-
-8.2.3
-
-L’esercente deve consegnare il MOM o parti del MOM al personale
-d’esercizio e a tutti i servizi che devono utilizzarlo e, all’occorrenza,
-all’impresa di manutenzione d’aeromobili; egli fornirà un servizio
-d’emendamenti.
-
-8.2.4
-
-Nel caso in cui un aeromobile venga utilizzato da più esercenti, torna opportuno disciplinare nel MOM la responsabilità in materia di manutenzione e di preparazione degli aeromobili nonché l’aggiornamento
-dell’incarto tecnico.
+Il CAME deve soddisfare i requisiti di cui all’Allegato 1, Sezione A,
+Capitolo G del Regolamento (CE) n. 2042/200321.
 
 9
 9.1
@@ -2048,28 +2268,35 @@ In generale
 L’esercente stabilisce nel FOM le esigenze minime d’esperienza di rotta
 e di volo dei membri dell’equipaggio di volo.
 
-12
-13
-14
-15
+9.1.2
+
+L’esercente deve impiegare soltanto equipaggi di volo menzionati nella
+lista degli equipaggi di volo approvata dall’UFAC.
+
 16
+17
 
-30
+18
+19
+20
+21
 
-RS 748.127.3
-RS 748.127.4
+34
+
+GU L 315 del 28.11.2003, pag. 1; il Reg. può essere ottenuto presso l’Ufficio federale
+dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).
+La versione del Reg. più aggiornata e valida per la Svizzera è indicata nell’all. all’Acc. tra
+la Confederazione Svizzera e la Comunità europea sul trasporto aereo
+(RS 0.748.127.192.68).
 RS 748.215.1
+RS 748.127.4
 RS 748.127.2
-RS 748.127.22
+GU L 315 del 28.11.2003, pag. 1; il Reg. può essere ottenuto presso l’Ufficio federale
+dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).
 
 Norme d’esercizio I
 
 748.127.1
-
-9.1.2
-
-L’esercente deve impiegare soltanto equipaggi di volo menzionati nella
-lista degli equipaggi di volo approvata dall’ufficio.
 
 9.1.3
 
@@ -2088,7 +2315,7 @@ Principî
 9.2.1.1
 
 La composizione dell’equipaggio di volo deve corrispondere almeno a
-quella prevista dall’AFM o dalle direttive supplementari dell’ufficio.
+quella prevista dall’AFM o dalle direttive supplementari dell’UFAC.
 
 9.2.1.2
 
@@ -2108,7 +2335,7 @@ Responsabilità a bordo
 9.2.2.1
 
 Per ogni volo deve essere designato un pilota come comandante che è responsabile durante il tempo di volo, conformemente all’ordinanza del 22
-gennaio 196017 sui diritti e i doveri del comandante d’aeromobile.
+gennaio 196022 sui diritti e i doveri del comandante d’aeromobile.
 
 9.2.2.2
 
@@ -2148,11 +2375,11 @@ L’esercente regola nel FOM l’impiego dei navigatori sui diversi segmenti di 
 
 I documenti di navigazione devono essere conservati almeno per 3 mesi.
 
-17
+22
 
 RS 748.225.1
 
-31
+35
 
 748.127.1
 
@@ -2231,7 +2458,7 @@ un programma d’esami composto di una parte teorica e di una parte in
 volo comprendente in modo particolare le materie citate alla cifra 9.4.2
 lettere a a g, questi esami saranno disciplinati nel manuale d’addestramento o in altri documenti facenti parte del regolamento d’esercizio.
 
-32
+36
 
 Norme d’esercizio I
 
@@ -2242,8 +2469,8 @@ aeromobile almeno una volta ogni 20 mesi. I tipi d’aeromobile che figurano nel
 di 2500 kg, sono considerati come un solo tipo.
 9.4.5
 
-L’ufficio può autorizzare lo svolgimento dell’addestramento e l’esame
-nell’ambito dell’esercizio18 interamente o parzialmente per mezzo di dispositivi d’istruzione adeguati.
+L’UFAC può autorizzare lo svolgimento dell’addestramento e l’esame
+nell’ambito dell’esercizio23 interamente o parzialmente per mezzo di dispositivi d’istruzione adeguati.
 
 9.4.6
 
@@ -2286,11 +2513,11 @@ superare il volo di controllo IFR (proficiency check) secondo il numero 9.7.
 I membri dell’equipaggio di volo possono essere impiegati soltanto ai
 posti di lavoro e alle funzioni per i quali essi sono stati istruiti ed esaminati.
 
-18
+23
 
 RU 1986 496
 
-33
+37
 
 748.127.1
 
@@ -2334,7 +2561,7 @@ su una rotta determinata, l’esercente deve essere certo che il pilota disponga
 atta a permettergli di procurarsi in tempo utile le conoscenze sufficienti
 su:
 
-34
+38
 
 a.
 
@@ -2413,7 +2640,7 @@ pilota, oppure;
 
 b.
 
-un margine approvato dall’ufficio è aggiunto ai minimi meteorologici d’aerodromo, eccetto se esiste una ragionevole certezza
+un margine approvato dall’UFAC è aggiunto ai minimi meteorologici d’aerodromo, eccetto se esiste una ragionevole certezza
 che l’avvicinamento possa avvenire in condizioni di volo a vista,
 oppure;
 
@@ -2454,8 +2681,8 @@ esercenti, ciascuno di essi aggiorna queste annotazioni.
 
 9.6.5.3
 
-Le annotazioni debbono essere conservate per cinque anni oppure trasmesse all’ufficio.
-35
+Le annotazioni debbono essere conservate per cinque anni oppure trasmesse all’UFAC.
+39
 
 748.127.1
 
@@ -2468,8 +2695,8 @@ Volo di controllo IFR (proficiency check)
 9.7.1
 
 L’esercente vigila affinché i piloti impiegati per il volo strumentale siano
-esaminati dall’ufficio. Il pilota deve dimostrare di saper condurre un aeromobile in volo strumentale e di conoscere a fondo le procedure
-d’emergenza. L’ufficio può permettere che il volo di controllo sia eseguito interamente o parzialmente per mezzo di un dispositivo d’istruzione da esso approvato.
+esaminati dall’UFAC. Il pilota deve dimostrare di saper condurre un aeromobile in volo strumentale e di conoscere a fondo le procedure
+d’emergenza. L’UFAC può permettere che il volo di controllo sia eseguito interamente o parzialmente per mezzo di un dispositivo d’istruzione da esso approvato.
 
 9.7.2
 
@@ -2484,24 +2711,24 @@ sono considerati come un solo tipo.
 
 9.7.4
 
-L’ufficio può stabilire su quali rotte, aerodromi e tipi d’aeromobile avverrà il volo di controllo.
+L’UFAC può stabilire su quali rotte, aerodromi e tipi d’aeromobile avverrà il volo di controllo.
 
 9.7.5
 
-L’ufficio può affidare l’esecuzione parziale o totale del volo di controllo
-all’esercente. Tuttavia soltanto piloti di controllo approvati dall’ufficio
+L’UFAC può affidare l’esecuzione parziale o totale del volo di controllo
+all’esercente. Tuttavia soltanto piloti di controllo approvati dall’UFAC
 su proposta dell’esercente sono autorizzati a fare eseguire questi voli di
 controllo.
 
 9.7.6
 
-L’esercente deve comunicare all’ufficio i risultati dei voli di controllo.
+L’esercente deve comunicare all’UFAC i risultati dei voli di controllo.
 Gli incarti concernenti gli esami debbono essere conservati per la durata
-dell’impiego e alla fine di questo ancora per 5 anni oppure essere consegnati all’ufficio.
+dell’impiego e alla fine di questo ancora per 5 anni oppure essere consegnati all’UFAC.
 
 9.7.7
 
-Valgono inoltre le disposizioni del regolamento 25 marzo 197519
+Valgono inoltre le disposizioni del regolamento 25 marzo 197524
 concernente le licenze del personale aeronavigante.
 
 9.8
@@ -2510,7 +2737,7 @@ Qualifiche dei membri dell’equipaggio di volo
 L’esercente deve allestire una volta all’anno una qualifica per ogni membro dell’equipaggio di volo. Le qualifiche debbono fornire informazioni
 d’ordine generale sull’attitudine alle funzioni di membro dell’equipaggio
 di volo. Esse devono essere conservate per la durata dell’impiego ed alla
-fine di questo ancora per 5 anni oppure essere consegnate all’ufficio.
+fine di questo ancora per 5 anni oppure essere consegnate all’UFAC.
 
 9.9
 
@@ -2518,9 +2745,9 @@ Occhiali di riserva
 Un membro dell’equipaggio di volo la cui licenza è condizionata dal
 porto degli occhiali o delle lenti a contatto è obbligato durante l’esercizio delle sue funzioni ad avere occhiali o lenti a contatto di riserva.
 
-19
+24
 
-36
+40
 
 RS 748.222.1
 
@@ -2607,7 +2834,7 @@ h.
 
 l’equipaggiamento di navigazione da prendere a bordo;
 
-37
+41
 
 748.127.1
 
@@ -2627,9 +2854,6 @@ l.
 i documenti di rotta necessari al volo (route guide);
 
 m. le condizioni che impongono l’impiego dell’ossigeno;
-
-11.2
-
 n.
 
 il comportamento del comandante quando è testimonio di un incidente, conformemente alle norme e raccomandazioni internazionali;
@@ -2662,33 +2886,32 @@ t.
 
 le procedure applicabili alle operazioni particolari di cui alla cifra 4.13.
 
-Manuale dell’organizzazione di manutenzione (MOM)
-Nel manuale dell’organizzazione di manutenzione (MOM), l’esercente
-deve disciplinare segnatamente:
+11.2
+
+Manuale per la gestione del mantenimento della navigabilità
+(CAME)
+
+11.2.1
+
+L’esercente allestisce un CAME.
+
+11.2.2
+
+Il CAME deve soddisfare i requisiti di cui all’Allegato 1, Sezione A,
+Capitolo G del Regolamento (CE) n. 2042/200325.
 
 11.3
-...
-
-38
-
-a.
-
-l’organizzazione, lo svolgimento cronologico e la sorveglianza
-della manutenzione e dell’approntamento degli aeromobili;
-
-b.
-
-i limiti delle responsabilità circa la manutenzione e l’approntamento degli aeromobili;
-
-c.
-
-i limiti delle responsabilità circa la tenuta dell’incarto tecnico;
-
-d.
-
-il nome dell’impresa di manutenzione alla quale affida regolarmente la manutenzione dei suoi aeromobili.
 
 Libro di rotta (journey log book)
+
+...
+
+25
+
+42
+
+GU L 315 del 28.11.2003, pag. 1; il Reg. può essere ottenuto presso l’Ufficio federale
+dell’aviazione civile, 3003 Berna (www.aviation.admin.ch).
 
 Norme d’esercizio I
 
@@ -2712,7 +2935,7 @@ In generale
 
 12.1.1
 
-L’ufficio può stabilire per ogni tipo d’aeromobile il numero e le funzioni
+L’UFAC può stabilire per ogni tipo d’aeromobile il numero e le funzioni
 dei membri del personale di cabina.
 
 12.1.2
@@ -2726,7 +2949,8 @@ membri dell’equipaggio di cabina.
 
 12.1.4
 
-L’esercente impiegherà soltanto membri dell’equipaggio di cabina menzionati nell’elenco dei membri d’equipaggio di cabina approvato dall’ufficio.
+L’esercente impiegherà soltanto membri dell’equipaggio di cabina menzionati nell’elenco dei membri d’equipaggio di cabina approvato
+dall’UFAC.
 
 12.2
 
@@ -2752,7 +2976,7 @@ Addestramento
 
 Ogni membro dell’equipaggio di cabina deve, una volta ogni anno civile,
 seguire un addestramento riguardante in modo particolare le materie citate al numero 12.3.3.2.
-39
+43
 
 748.127.1
 
@@ -2833,7 +3057,7 @@ dell’equipaggio di cabina
 
 L’esercente aggiorna le annotazioni riguardanti la competenza dei membri dell’equipaggio di cabina, che permettono di constatare se le disposizioni della cifra 12.3 sono rispettate.
 
-40
+44
 
 Norme d’esercizio I
 
@@ -2847,7 +3071,7 @@ esercenti, ciascuno di essi aggiornerà queste annotazioni.
 12.5.3
 
 Le annotazioni devono essere conservate per 5 anni oppure trasmesse
-all’ufficio.
+all’UFAC.
 
 13
 13.1
@@ -2857,7 +3081,7 @@ Disposizioni transitorie
 
 13.1.1
 
-L’ufficio concede ad ogni esercente un termine per l’adattamento
+L’UFAC concede ad ogni esercente un termine per l’adattamento
 dell’esercizio e del regolamento d’esercizio alle disposizioni della presente ordinanza.
 
 13.1.2
@@ -2866,41 +3090,42 @@ Il vecchio regolamento resta in vigore fino all’approvazione del regolamento d
 
 13.2
 
-Abrogazione di disposizioni in vigore
-L’ordinanza del Dipartimento federale delle poste e delle ferrovie del 16
-novembre 196220 concernente le norme d’esercizio per il traffico aereo
-commerciale è abrogata.
+Disposizioni finali della modifica del 20 luglio 2007
+
+13.2.1
+
+Gli esercenti sono tenuti ad adeguarsi entro il 31 dicembre 2007 alla
+modifica del 1° agosto 2007 della presente ordinanza.
+
+13.2.2
+
+Entro il 31 ottobre 2007 essi trasmettono all’UFAC, per approvazione, i
+regolamenti d’esercizio adattati.
 
 13.3
 
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1974.
 
-Disposizione finale della modificazione
-del 10 novembre 197521
-L’ufficio concede a ogni esercente un termine per l’adattamento
+Disposizione finale della modifica del 10 novembre 197526
+L’UFAC concede a ogni esercente un termine per l’adattamento
 dell’esercizio e del regolamento d’esercizio alla presente modificazione.
 Il precedente regolamento resta in vigore fino all’approvazione del regolamento d’esercizio adattato.
 
-20
-21
+Disposizione finale della modifica del 23 giugno 199227
+I regolamenti d’esercizio devono essere adattati alla presente modificazione e sottoposti all’approvazione dell’UFAC entro il 31 dicembre
+1992. Il vecchio regolamento resta applicabile fintanto che quello nuovo
+non sia adattato e approvato.
+26
+27
 
-[RU 1962 1648, 1965 942, 1968 590].
 RU 1975 2196
+RU 1992 1366
 
-41
+45
 
 748.127.1
 
+46
+
 Aviazione
-
-Disposizione finale della modificazione del 23 giugno 199222
-I regolamenti d’esercizio devono essere adattati alla presente modificazione e sottoposti all’approvazione dell’ufficio entro il 31 dicembre
-1992. Il vecchio regolamento resta applicabile fintanto che quello nuovo
-non sia adattato e approvato.
-
-22
-
-42
-
-RU 1992 1366
