@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Reglement über die Ausübung der Jagd"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/20243/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/20246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4660"
 format: "pdf"
 ---
@@ -150,6 +150,7 @@ Ausübung der Jagd – R
 3 Die Jagd auf Wasservögel vom Ufer aus und auf gefrorenen Seen und
 
 Weihern ist verboten, sobald mehr als die Hälfte der Fläche gefroren ist.
+
 Art. 7
 b) Durchquerung von Gebieten, in denen die Jagd verboten ist
 Bei der Jagdausübung dürfen die Personen, die sich aktiv an der Jagd
@@ -364,14 +365,15 @@ glatte Läufe dürfen höchstens 90 mm lang sein.
 diesem Zweck verwendet werden.
 Art. 24
 d) Sicherheit
-1 Alle
-für die Jagd verwendeten Waffen müssen mit einem
+Alle für die Jagd verwendeten Waffen müssen mit einem
 Sicherheitsdispositiv versehen sein.
 2 Ausserhalb der Jagdhandlung muss jede Waffe entladen sein.
 3 Während der Jagdsaison, einschliesslich der Tage, an denen die Jagd
 verboten ist, muss jede in einem Fahrzeug transportierte Waffe entladen
 und in einem geschlossenen Futteral hinten im Wagen mitgeführt werden.
 Gemäss der Gesetzgebung des Bundes über die Waffen müssen Waffen
+1
+
 8
 
 Ausübung der Jagd – R
@@ -416,7 +418,6 @@ erfüllt, kann während den 4 Wochen vor der Eröffnung der Herbstjagd,
 ausser an Dienstagen und Freitagen, Hunde jagen lassen.
 3 Es ist jedoch verboten, Hunde jagen zu lassen:
 a) an Orten, wo die Jagd verboten ist;
-
 9
 
 Ausübung der Jagd – R
@@ -434,11 +435,8 @@ ausgeschöpft, so wird Schadenersatz geschuldet. Findet das Ereignis
 ausserhalb der Zeit statt, in der das Tier gejagt werden darf, oder handelt es
 sich um eine geschützte Art, so wird ebenfalls Schadenersatz geschuldet.
 Art. 29
-
 e) Schweisshunde
-
 1 Wer einen Schweisshund einsetzt, muss einen Ausweis bei sich tragen,
-
 der belegt, dass er die entsprechenden von den anerkannten kynologischen
 und Jägervereinigungen organisierten Prüfungen bestanden hat.
 2 Die Verbote nach Artikel 28 Abs. 3 dieses Reglements gelten nicht für
@@ -476,12 +474,10 @@ Ausübung der Jagd – R
 In den in diesem Artikel vorgesehenen Fällen können zwei Jäger
 denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander
 entfernt sind.
+
 Art. 33
-
 i) Nachsuche der Hunde
-
 1 Jagdhunde, die Tieren in ein mit einem Jagdverbot belegtes Gebiet oder
-
 ins Gebirge nachfolgen, müssen unverzüglich eingefangen werden.
 2 Wer diese Hunde sucht, darf keine Waffe tragen.
 4. KAPITEL
@@ -616,7 +612,6 @@ Tag bis 20.30 Uhr einem Wildhüter-Fischereiaufseher vorgewiesen
 werden. Kann der Hirsch nicht sofort transportiert werden, so muss der
 Abschuss unverzüglich einem Wildhüter-Fischereiaufseher desjenigen
 Bezirks gemeldet werden, in dem das Tier erlegt wurde.
-
 13
 
 Ausübung der Jagd – R
@@ -646,35 +641,36 @@ Wildhüter-Fischereiaufseher die Kontrollmarke und das Kontrollformular
 ersetzen. In diesem Fall werden die Tiere einschliesslich der Trophäen
 beschlagnahmt.
 Art. 43
+
 Markierte Tiere (Art. 29 JaG)
-Ein Jäger, der ein mit einer besonderen Marke (Ohrmarke, Ring usw.)
+
+1 Ein Jäger, der ein mit einer besonderen Marke (Ohrmarke, Ring usw.)
+
 versehenes Tier erlegt, muss diese dem Amt oder einem
 Wildhüter-Fischereiaufseher übergeben.
+2 Tiere, die mit einem Sender oder Ortungsgerät versehen sind, dürfen
+nicht erlegt werden.
 5. KAPITEL
 Verwaltungsstrafen und Strafbestimmungen
 Art. 44
-
 Beschlagnahmung (Art. 3 und 46 JaG)
-Tiere werden im Falle eines Verstosses gegen die folgenden
+1 Erlegte Tiere werden im Falle eines Verstosses gegen die folgenden
 Bestimmungen dieses Reglements beschlagnahmt:
 a) Artikel 20, 21 und 22 über die Munition;
 b) Artikel 35 Abs. 1 über das Liegenlassen eines erlegten Tiers;
 c) Artikel 35 Abs. 3 über die Verstümmelung eines erlegten Tiers;
 d) Artikel 36 über die Kontrollmarken;
 e) Artikel 37 Abs. 1 und 3 über die Kontrollformulare;
-f) Artikel 38 über das Kontroll- und Statistikheft;
-g) Artikel 39 über den Abschuss für einen anderen Jäger.
-
-1 Erlegte
 
 14
 
 922.14
 
 Ausübung der Jagd – R
-2
 
-Ein versehentlich erlegtes Tier wird beschlagnahmt, ausser wenn
+f) Artikel 38 über das Kontroll- und Statistikheft;
+g) Artikel 39 über den Abschuss für einen anderen Jäger.
+2 Ein versehentlich erlegtes Tier wird beschlagnahmt, ausser wenn
 folgende Bedingungen erfüllt sind:
 a) Der Jäger ist Inhaber eines Patentes, das ihn zum Abschuss dieser
 Tierart berechtigt.
@@ -682,8 +678,8 @@ b) Der Jäger hat sein Kontingent nicht ausgeschöpft, sofern es sich um ein
 Tier handelt, dessen Abschuss beschränkt ist.
 c) Das Tier wurde während der für die betreffende Tierart festgesetzten
 Jagdsaison und an einem Ort erlegt, wo die Jagd gestattet ist.
-d) Der Jäger erledigt die Formalitäten nach den Artikeln 36, 37, 38 und 41
-dieses Reglements.
+d) Der Jäger erledigt die Formalitäten nach den Artikeln 36, 37, 38 und
+41 dieses Reglements.
 e) Der Jäger bezahlt eine Entschädigung, deren Höhe im Beschluss über
 die Ausübung der Jagd festgesetzt wird.
 Art. 45
@@ -720,3 +716,9 @@ die
 Amtliche
 
 15
+
+Ausübung der Jagd – R
+
+922.14
+
+16
