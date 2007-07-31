@@ -4,8 +4,8 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/165_165_165"
 title: "Ordonnance du 14 décembre 1987 concernant l'attribution de bourses à des étudiants et artistes étrangers en Suisse"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/165_165_165/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-165_165_165-20011001-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/165_165_165/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-165_165_165-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ et artistes étrangers en suisse
 
 416.21
 
-du 14 décembre 1987 (Etat le 20 mars 2001)
+du 14 décembre 1987 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 10 de la loi fédérale du 19 juin 19871 concernant l’attribution de bourses
 à des étudiants et artistes étrangers en Suisse,
 arrête:
-
 Art. 1
 
 Répartition des bourses
@@ -34,7 +33,8 @@ Offre de bourses
 
 1 Après avoir entendu la commission, le DFI fixe l’offre annuelle de bourses à sou-
 
-mettre aux pays proposés par le Département fédéral des affaires étrangères (DFAE).
+mettre aux pays proposés par le Secrétariat d’Etat à l’éducation et à la recherche et
+les services compétents du Département fédéral des affaires étrangères (DFAE).2
 2 La liste des pays distingue entre pays industrialisés et pays en développement et
 
 précise le nombre de bourses à la disposition de chaque pays ou groupe de pays. Le
@@ -46,8 +46,7 @@ Art. 3
 Nouvelles bourses
 
 Les nouvelles bourses destinées à des étudiants de niveau universitaire doivent être
-réparties en parts approximativement égales entre pays industrialisés et pays en développement. Une part appropriée du contingent réservé aux pays industrialisés doit
-être utilisée pour le programme de bourses du Conseil de l’Europe.
+réparties en parts approximativement égales entre pays industrialisés et pays en développement. ...3
 Art. 4
 
 Renouvellement des bourses
@@ -55,16 +54,16 @@ Renouvellement des bourses
 1 Les bourses universitaires attribuées à des candidats provenant de pays en dévelop-
 
 pement sont en principe renouvelables.
-2 Les bourses universitaires attribuées à des candidats provenant de pays industriali-
 
-sés ne peuvent être renouvelées que dans certains cas particuliers et pour un an tout
-au plus.2 Sur le nombre total des bourses destinées chaque année à des étudiants
-provenant de pays industrialisés, un quart au maximum peuvent être renouvelées.
 RO 1988 165
 1
 RS 416.2
 2
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 1990 (RO 1990 1541).
+Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le 1er août 2007
+(RO 2007 2413).
+3
+Phrase abrogée par le ch. I de l’O du 18 avril 2007, avec effet au 1er août 2007
+(RO 2007 2413).
 
 1
 
@@ -72,6 +71,9 @@ Nouvelle teneur selon le ch. I de l’O du 24 sept. 1990 (RO 1990 1541).
 
 Bourses d'études
 
+2 Les bourses attribuées à des candidats provenant de pays industrialisés ne peuvent
+
+être renouvelées que pour un an au plus.4
 3 Les bourses attribuées à des artistes peuvent être renouvelées au maximum deux
 
 fois pour un an. Sur le nombre total des bourses destinées chaque année à des artistes, un quart au maximum peuvent être renouvelées.
@@ -83,81 +85,89 @@ La commission examine les demandes d’attribution ou de renouvellement de bours
 et d’allocations universitaires; l’Office fédéral de la culture examine les demandes
 d’attribution ou de renouvellement de bourses et d’allocations destinées aux artistes.
 Les deux organismes s’informent réciproquement du résultat de leurs examens.
-Art. 63
+Art. 65
 
 Montants des bourses
 
-Les montants de base mensuels des bourses s’élèvent à:
+Les montants de base mensuels s’élèvent à:
 a.
 
-1500 francs pour les élèves des cours préparatoires et des cours de langues;
+1600 francs pour les élèves des cours préparatoires et des cours de langues;
 
 b.
 
-1600 francs pour les étudiants sans titre universitaire;
+1700 francs pour les étudiants sans titre universitaire;
 
 c.
 
-1820 francs pour les postgradués I, c’est-à-dire pour les étudiants titulaires
-d’une licence ou d’un titre équivalent;
+1920 francs pour les postgradués I, c’est-à-dire les étudiants titulaires d’une
+licence ou d’un titre équivalent;
 
 d.
 
-2200 francs pour les postgradués II, c’est-à-dire pour les étudiants qui ont
-obtenu le titre de docteur ou un titre jugé équivalent et qui ont effectué une
-période d’enseignement ou de recherche de deux ans au moins dans un institut universitaire, ainsi que les médecins occupant un poste de médecinassistant dans une clinique universitaire;
+2320 francs pour les postgradués II, c’est-à-dire les étudiants qui ont obtenu
+le titre de docteur ou un titre jugé équivalent et qui ont effectué une période
+d’enseignement ou de recherche de deux ans au moins dans un institut universitaire, ainsi que les médecins occupant un poste de médecin-assistant
+dans une clinique universitaire;
 
 e.
 
-2200 francs pour les jeunes professeurs sans charge d’enseignement auprès
+2320 francs pour les jeunes professeurs sans mandat d’enseignement auprès
 d’une université suisse;
 
 f.
 
-3300 francs pour les jeunes professeurs avec charge d’enseignement auprès
+3500 francs pour les jeunes professeurs avec mandat d’enseignement auprès
 d’une université suisse;
 
 g.
 
-1820 francs pour les jeunes artistes.
+1920 francs pour les jeunes artistes.
 
 Art. 7
 
 Genres et montants des allocations
 
-1 Le DFI peut, sur demande, accorder aux boursiers les allocations suivantes:
+1 le DFI peut, sur demande, accorder aux boursiers les allocations suivantes:
 
-a.4 Une allocation mensuelle de ménage de 1000 francs;
-b.5 Une allocation familiale mensuelle de 350 francs par enfant;
-c.
-
-Une allocation de 600 francs pour l’achat de vêtements d’hiver.
-
-2 Il peut en outre leur verser, sur demande, d’autres allocations pour des frais extra-
-
-ordinaires (p. ex. frais d’impression de thèses, frais de dentiste et d’opticien, frais de
-voyages des boursiers provenant de pays en développement).
-3
 4
 5
+6
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 2001, en vigueur depuis le 1er oct. 2001
-(RO 2001 839).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 2001, en vigueur depuis le 1er oct. 2001
-(RO 2001 839).
-Nouvelle teneur selon le ch. I de l’O du 14 fév. 2001, en vigueur depuis le 1er oct. 2001
-(RO 2001 839).
+a.
+
+une allocation mensuelle de ménage de 1060 francs;
+
+b.
+
+une allocation familiale mensuelle de 380 francs.6
+
+Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le 1er août 2007
+(RO 2007 2413).
+Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le 1er août 2007
+(RO 2007 2413).
+Nouvelle teneur selon le ch. I de l’O du 18 avril 2007, en vigueur depuis le 1er août 2007
+(RO 2007 2413).
 
 Etudiants et artistes étrangers en Suisse
 
 416.21
 
-3 Il fixe les conditions d’octroi des allocations.
-4 Les services d’accueil des universités reçoivent un montant de 600 francs par année
-académique et par boursier.6
+2 Il peut en outre leur verser, sur demande, d’autres allocations pour des frais extra-
 
+ordinaires (p. ex. frais d’impression de thèses, frais de dentiste et d’opticien, frais de
+voyages des boursiers provenant de pays en développement).
+3 Il fixe les conditions d’octroi des allocations.
+4 ...7
+
+Art. 7a8
+
+Contributions aux services d’accueil des hautes écoles
+
+Les services d’accueil des hautes écoles reçoivent 650 francs par année académique
+et par boursier.
 Art. 8
 
 Contributions aux cours préparatoires
@@ -173,21 +183,25 @@ des étudiants étrangers. Les subventions annuelles ne doivent pas excéder 70 
 frais de cours non couverts (frais totaux moins les taxes de cours et autres recettes
 éventuelles).
 3 La participation de la Confédération est réglée dans une convention. Le DFI alloue
-
 les subventions à la fondation si celle-ci le demande.
+
 Art. 9
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance du 25 juin 19867 concernant l’octroi de bourses à des étudiants
+1 L’ordonnance du 25 juin 19869 concernant l’octroi de bourses à des étudiants étran-
 
-étrangers en Suisse est abrogée.
+gers en Suisse est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-6
 7
+8
+9
 
-Introduit par le ch. I de l’O du 24 sept. 1990 (RO 1990 1541).
+Introduit par le ch. I de l’O du 24 sept. 1990 (RO 1990 1541). Abrogé par le ch. I de l’O
+du 18 avril 2007, avec effet au 1er août 2007 (RO 2007 2413).
+Introduit par le ch. I de l’O du 18 avril 2007, en vigueur depuis le 1er août 2007
+(RO 2007 2413).
 [RO 1986 1360]
 
 3
