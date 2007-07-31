@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "925.111"
 title: "Ausführungsbestimmungen zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68088/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13276"
 format: "pdf"
 ---
@@ -27,7 +27,6 @@ a. Zusammensetzung
 1
 
 Die Bodenrechtskommission besteht aus einem Mitglied je Einwohnergemeinde.
-
 2
 
 Der Regierungsrat bezeichnet aus den Mitgliedern das Präsidium.
@@ -49,7 +48,7 @@ d. erlässt Feststellungsverfügungen (Art. 84 BGBB);
 e. veranlasst Anmerkungen im Grundbuch (Art. 86 BGBB).
 Art. 3
 
-Amt für Landschaft und Umwelt
+Amt für Landwirtschaft und Umwelt 4
 
 Das Amt für Landwirtschaft und Umwelt vollzieht die Vorschriften über das
 bäuerliche Bodenrecht, soweit Bundesrecht oder kantonale Vorschriften
@@ -69,14 +68,20 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
 2
 
 Sie sind dem Eidgenössischen Justiz- und Polizeidepartement zur Kenntnis
-zu bringen.4
+zu bringen.5
 
 1
+
 2
 3
 4
+5
 
-ABl 2004, 1609
+ABl 2004, 1609; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
 SR 211.412.11
 GDB 101
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 27.)
 Art. 90 Abs. 2 BGBB
