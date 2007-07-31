@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/70671/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/70673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -155,14 +155,13 @@ Allgemeine Rechte und Pflichten im Arbeitsverhältnis
 Personalgespräch
 
 Der Regierungsrat regelt das Personalgespräch mit Lehrpersonen in speziellen Verordnungen.
-§ 15
+§ 15 2)
 Beginn und Ende des Besoldungsanspruchs
 1 Lehrpersonen, die auf Beginn des Schuljahres oder des zweiten Semesters auf unbestimmte Zeit oder für mindestens ein Semester angestellt
 
-werden, beziehen ihre Besoldung ab 1. August oder ab 1. Februar bzw. an der Pädagogischen Hochschule ab 1. Oktober oder ab 1. April.
-2 Bei Kündigung auf Ende des ersten oder des zweiten Semesters wird die Besoldung bis 31. Januar oder bis 31. Juli bzw. an der Pädagogischen
+werden, beziehen ihre Besoldung ab 1. August oder ab 1. Februar.
+2 Bei Kündigung auf Ende des ersten oder des zweiten Semesters wird die Besoldung bis 31. Januar oder bis 31. Juli ausgerichtet.
 
-Hochschule bis 31. März oder bis 30. September ausgerichtet.
 § 16
 Anfangsbesoldung
 1 Die Lehrpersonen werden bei der Anstellung in der Regel in ein Lohnband eingereiht.
@@ -470,3 +469,5 @@ In-Kraft-Treten
 Fussnoten:
 Amtsblatt 2005, S. 1401
 1) Amtsblatt 2005, S. 1401.
+2) Fassung gemäss RRB vom 12. Juni 2007, in Kraft getreten am 1. August 2007
+(Amtsblatt 2007, S. 855).
