@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070701-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2007)
+del 4 aprile 2007 (Stato 1° agosto 2007)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -765,9 +765,9 @@ e il pollame domestico)
 
 —.10
 
-Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691) e della DGD dei
-6 giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413) e 30 giu. 2007 (RU 2007
-3415).
+Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD dei
+6 giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007 3415)
+e 24 lug. 2007 (RU 2007 3721).
 RS 632.10, All.
 
 631.012
@@ -1167,7 +1167,7 @@ per il foraggiamento
 2.—
 1.85
 —.50
-2. —
+1.––
 
 —.60
 
@@ -1179,7 +1179,7 @@ per il foraggiamento
 
 4.50
 
-5. —
+3.50
 
 20.—
 20.—
@@ -1522,7 +1522,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-9.60
+8.40
 
 10.—
 10.—
@@ -2375,11 +2375,11 @@ dei loro esteri e di acido
 gluconico
 per la raffinazione
 
-16.29
+19.39
 
 per usi tecnici
 
-4.94
+5.63
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -2389,7 +2389,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.70
+––.80
 
 per l’ulteriore
 lavorazione industriale
@@ -2472,7 +2472,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
-25.68
+30.08
 
 6.—
 

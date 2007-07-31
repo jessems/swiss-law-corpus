@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070701-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2007)
+vom 4. April 2007 (Stand am 1. August 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -732,8 +732,8 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom
-29. Juni 2007 (AS 2007 3413) und Ziff. I der V der Oberzolldirektion vom 30. Juni 2007
-(AS 2007 3415).
+29. Juni 2007 (AS 2007 3413), Ziff. I der V der Oberzolldirektion vom 30. Juni 2007
+(AS 2007 3415) und vom 24. Juli 2007 (AS 2007 3721).
 SR 632.10 Anhang
 
 631.012
@@ -1099,13 +1099,13 @@ Futtermittelanfall
 2.—
 1.85
 —.50
-2. ––
+1.––
 ––.60
 4.50
 0.50
 6. ––
 4.50
-5. ––
+3.50
 
 13
 
@@ -1437,7 +1437,7 @@ Zollordnung im Allgemeinen
 
 3.—
 10.—
-9.60
+8.40
 10.—
 10.—
 10.—
@@ -2353,9 +2353,9 @@ Kristallzucker, fest, unbearbeitet, ohne
 12 00
 99 99
 1701.
-Rohzucker, fest,
-11 00 unbearbeitet, ohne
-12 00 Zusatz von Aroma- oder Farbstoffen
+Rohzucker, fest, unbearbeitet, ohne
+11 00 Zusatz von Aroma- oder Farbstoffen
+12 00
 1702.
 Glukose, fest, chemisch rein oder nicht
 30 29
@@ -2397,16 +2397,16 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-16.29
+19.39
 
 zur Raffinierung
 
-25.68
+30.08
 
 zu technischen
 Zwecken
 
-4.94
+5.63
 
 als Nährstoff für
 Bakterien bei der
@@ -2415,7 +2415,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.70
+––.80
 
 zur industriellen
 Weiterverarbeitung
