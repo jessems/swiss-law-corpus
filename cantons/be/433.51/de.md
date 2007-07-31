@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.51"
 title: "Diplommittelschulgesetz"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/115350/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21139"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Diplommittelschulgesetz
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung [Aufgehoben durch Verfassung des Kantons Bern vom 6. 6. 1993;
-BSG 101.1] ,
+BSG 101.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Geltungsbereich
@@ -28,13 +28,16 @@ Ziel
 Die Diplommittelschule hat zum Ziel,
 –
 
-–
-–
-
 Schülerinnen und Schüler für die Ausbildung in Berufen vorzubereiten, die eine erweiterte
 schulische Vorbildung, ein bestimmtes Alter und eine fortgeschrittene persönliche Entwicklung
 verlangen,
+
+–
+
 sie über die Möglichkeiten der Berufswahl zu orientieren und sie auf diese vorzubereiten sowie
+
+–
+
 ihre Allgemeinbildung zu erweitern und zu vertiefen und sie in ihrer Persönlichkeitsentwicklung zu
 fördern.
 
@@ -59,9 +62,10 @@ Aufnahme
 
 der Aufnahmemöglichkeiten entschieden.
 2 Zum Aufnahmeverfahren wird zugelassen, wer bei der Aufnahme die Schulpflicht erfüllt haben wird.
-3 Die Durchlässigkeit aus Bildungsgängen der Sekundarstufe II ist zu gewährleisten. Besondere Lösungen
 
-für Erwachsene bleiben vorbehalten.
+3 Die Durchlässigkeit aus Bildungsgängen der Sekundarstufe II ist zu gewährleisten. Besondere
+
+Lösungen für Erwachsene bleiben vorbehalten.
 Art. 8
 Promotionsordnung
 Die Promotionsordnung regelt die definitive Aufnahme und die Promotionen sowie allfällige
@@ -81,11 +85,11 @@ Schulgebühren, andere Kosten [Fassung vom 29. 11. 200]
 gehen zu Lasten der Schülerin oder des Schülers.
 Art. 10a [Eingefügt am 29. 11. 2000]
 Interkantonaler Schulbesuch
-1 Die zuständige Stelle der Erziehungsdirektion kann Schülerinnen und Schülern mit stipendienrechtlichem
+1 Die zuständige Stelle der Erziehungsdirektion kann Schülerinnen und Schülern mit
 
-Wohnsitz ausserhalb des Kantons im Rahmen der verfügbaren Plätze den Besuch einer kantonalen
-Diplommittelschule bewilligen. Die Schulgebühren richten sich nach den Tarifen des Regionalen
-Schulabkommens der Nordwestschweizerischen Erziehungsdirektorenkonferenz.
+stipendienrechtlichem Wohnsitz ausserhalb des Kantons im Rahmen der verfügbaren Plätze den Besuch
+einer kantonalen Diplommittelschule bewilligen. Die Schulgebühren richten sich nach den Tarifen des
+Regionalen Schulabkommens der Nordwestschweizerischen Erziehungsdirektorenkonferenz.
 2 Der Kanton kann bei Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz im Kanton, die aus
 
 besonderen Gründen keine kantonale Diplommittelschule besuchen können, die Kosten für den Besuch
@@ -111,8 +115,8 @@ Art. 13
 Disziplin
 Unentschuldigte Abwesenheiten und andere Verstösse gegen die Disziplin werden geahndet, leichtere
 Verstösse durch Verwarnung seitens der Schulleitung, wiederholte oder schwerere seitens der
-Diplommittelschulkommission durch Androhung der Wegweisung bzw. durch Wegweisung.
 
+Diplommittelschulkommission durch Androhung der Wegweisung bzw. durch Wegweisung.
 Art. 13a [Eingefügt am 21. 1. 1998]
 Befreiung von der Mitteilungspflicht
 Die Beratungs- und Gesundheitsdienste sowie die Lehrkräfte und ihre Aufsichtsbehörden sind von der
@@ -121,8 +125,7 @@ Artikel 201 des Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1]
 der Schülerinnen und Schüler dies erfordert.
 IV. Lehrkräfte
 Art. 14
-Unterricht
-Lehrerinnen und Lehrer erteilen ihren Unterricht im Rahmen der gesetzlichen Bestimmungen selbständig.
+... [Aufgehoben am 25. 9. 2005]
 Art. 15 [Fassung vom 20. 1. 1993]
 Anstellung und Gehalt
 Anstellung und Gehalt der Schulleitungen und der Lehrkräfte werden in der
@@ -151,9 +154,11 @@ Art. 19
 Befugnisse des Grossen Rates
 Der Grosse Rat beschliesst über:
 a
-b
 
 die Errichtung neuer und die Aufhebung bestehender Diplommittelschulen;
+
+b
+
 die Übernahme bestehender Diplommittelschulen.
 
 Art. 20
@@ -162,11 +167,15 @@ Befugnisse des Regierungsrates
 2 Er wählt
 
 a
-b
-c
 
 ... [Aufgehoben am 20. 1. 1993]
+
+b
+
 ... [Aufgehoben am 20. 1. 1993]
+
+c
+
 die Mitglieder der kantonalen Prüfungskommission;
 
 d
@@ -177,20 +186,32 @@ Unterstellung einer Diplommittelschule nach Artikel 17 Absatz 2.
 3 Im übrigen ordnet der Regierungsrat insbesondere
 
 a
-b
-c
-d
-e
-f
-g
 
 die Dauer der Ausbildung im Rahmen der gesetzlichen Bestimmungen;
+
+b
+
 die Umschreibung des Unterrichtsangebotes;
+
+c
+
 das Aufnahme- und das Promotionsverfahren sowie die Diplomprüfung;
+
+d
+
 die nähere Organisation und den Betrieb der Diplommittelschule;
+
+e
+
 die Mitsprache der Schülerinnen und Schüler sowie der Eltern;
+
+f
+
 die Aufgaben und Befugnisse der Diplommittelschulkommission, der Schulleitung sowie der
 Lehrerinnen und Lehrer;
+
+g
+
 das Arbeitsverhältnis der Lehrerinnen und Lehrer.
 
 Art. 21
@@ -199,19 +220,25 @@ Oberaufsicht, Kompetenzen der Erziehungsdirektion
 2 Sie beschliesst insbesondere
 
 a
-b
-c
 
 die Rahmenlehrpläne;
+
+b
+
 die Errichtung und Aufhebung von Lehrstellen.
+
+c
+
 ... [Aufgehoben am 29. 11. 2000]
 
 3 Sie genehmigt
 
 a
-b
 
 ... [Aufgehoben am 20. 1. 1993]
+
+b
+
 die von der Diplommittelschulkommission im Rahmen dieses Gesetzes zu erlassende
 Schulordnung.
 
@@ -227,9 +254,9 @@ Verwaltungsbeschwerde bei der Erziehungsdirektion geführt werden.
 3 Beschwerdeentscheide der Diplommittelschulkommission unterliegen der Verwaltungsbeschwerde an
 
 die Erziehungsdirektion.
-4 Beschwerdeentscheide der Erziehungsdirektion können nach den Bestimmungen des Gesetzes über die
+4 Beschwerdeentscheide der Erziehungsdirektion können nach den Bestimmungen des Gesetzes über
 
-Verwaltungsrechtspflege [BSG 155.21] angefochten werden.
+die Verwaltungsrechtspflege [BSG 155.21] angefochten werden.
 5 Das Verfahren richtet sich nach den Bestimmungen über die Verwaltungsrechtspflege. [Entspricht dem
 
 bisherigen Absatz 4]
@@ -241,19 +268,26 @@ Für die Verkehrsschulen, als spezielle Diplommittelschulen, gelten die besonder
 kantonalen Bestimmungen der Berufsbildungsgesetzgebung.
 IX. Schlussbestimmung
 Art. 24
-Inkrafttreten
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 11. 1986] .
-Bern, 17. Februar 1986
 
+Inkrafttreten
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 11. 1986].
+Bern, 17. Februar 1986
 Im Namen des Grossen Rates
 Der Präsident: Rentsch
 Der Staatsschreiber: Nuspliger
 Anhang
-17. 2. 1986 G GS 1986/102, in Kraft am 1. 11. 1986
+17.2.1986 G
+GS 1986/102, in Kraft am 1. 11. 1986
 Änderungen
-17. 9. 1992 D GS 1992/332, in Kraft am 15. 12. 1992
-20. 1. 1993 G über die Anstellung der Lehrkräfte, BAG 94–47 (Art. 32), in Kraft am 1. 8. 1994
-29. 10. 1997 V BAG 97–99, in Kraft am 1. 1. 1998
-21. 1. 1998 G über die Berufsbildung und die Berufsberatung, BAG 00–136 (Art. 73), in Kraft am 1. 1.
-2001
-29. 11. 2000 G BAG 01–43, in Kraft am 1. 8. 2001
+17.9.1992 D
+GS 1992/332, in Kraft am 15. 12. 1992
+20.1.1993 G
+über die Anstellung der Lehrkräfte, BAG 94–47 (Art. 32), in Kraft am 1. 8. 1994
+29.10.1997 V
+BAG 97–99, in Kraft am 1. 1. 1998
+21.1.1998 G
+über die Berufsbildung und die Berufsberatung, BAG 00–136 (Art. 73), in Kraft am 1. 1. 2001
+29.11.2000 G
+BAG 01–43, in Kraft am 1. 8. 2001
+25.9.2005 G
+über die Anstellung der Lehrkräfte, BAG 07–53 (II.), in Kraft am 1. 8. 2007
