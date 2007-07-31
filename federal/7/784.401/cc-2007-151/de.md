@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070401-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 9. März 2007 (Stand am 1. April 2007)
+vom 9. März 2007 (Stand am 1. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 20061 über Radio und Fernsehen
@@ -561,16 +561,15 @@ Andere Sendungen dürfen höchstens alle 20 Minuten unterbrochen werden.
 2 Bei der Übertragung von Anlässen, die Pausen enthalten, ist zusätzlich zu Absatz 1
 
 das Einfügen von Werbung in den Pausen erlaubt.
+3 In Sendungen, die aus eigenständigen Teilen bestehen, ist das Einfügen von Wer-
 
+bung nach Absatz 1 nur zwischen diesen Teilen zulässig.
 8
 
 Radio- und Fernsehverordnung
 
 784.401
 
-3 In Sendungen, die aus eigenständigen Teilen bestehen, ist das Einfügen von Wer-
-
-bung nach Absatz 1 nur zwischen diesen Teilen zulässig.
 4 Die
 
 Übertragung von Gottesdiensten darf nicht durch Werbung unterbrochen
@@ -636,17 +635,16 @@ Produkteplatzierung
 
 Sendung integriert werden (Produkteplatzierung). Die Produkteplatzierung gilt als
 Sponsoring. Sie darf keine Werbewirkung für den Sponsor oder für Dritte erzeugen.
+2 Sendungen mit Produkteplatzierung müssen am Anfang der Sendung entsprechend
 
+gekennzeichnet sein. Insbesondere ist in der Sponsornennung darauf hinzuweisen,
+welche Produkte die Sponsoren zur Verfügung stellen.
 9
 
 784.401
 
 Fernmeldeverkehr
 
-2 Sendungen mit Produkteplatzierung müssen am Anfang der Sendung entsprechend
-
-gekennzeichnet sein. Insbesondere ist in der Sponsornennung darauf hinzuweisen,
-welche Produkte die Sponsoren zur Verfügung stellen.
 3 In Kindersendungen ist die Produkteplatzierung unzulässig.
 
 Art. 22
@@ -702,10 +700,6 @@ Sponsoring unzulässig, mit folgenden Ausnahmen:
 
 10
 
-Radio- und Fernsehverordnung
-
-784.401
-
 a.
 
 Im Programm ausgestrahlte gesponserte Sendungen, die zum Abruf bereitgehalten werden, müssen mit der dazugehörigen Sponsornennung angeboten
@@ -716,6 +710,10 @@ b.
 Sendungen, die zum Abruf bereitgehalten werden und Werbung auf geteiltem
 Bildschirm oder virtuelle Werbung enthalten, dürfen unverändert angeboten
 werden.
+
+Radio- und Fernsehverordnung
+
+784.401
 
 c.
 
@@ -764,13 +762,7 @@ Beteiligungen.
 4 Ausgenommen von der Meldepflicht nach diesem Artikel sind nicht konzessionierte
 
 Veranstalter mit einem jährlichen Betriebsaufwand von höchstens 200 000 Franken.
-
-11
-
-784.401
 Art. 26
-
-Fernmeldeverkehr
 
 Auskunftspflicht
 (Art. 17 Abs. 2 Bst. a RTVG)
@@ -778,6 +770,13 @@ Auskunftspflicht
 Der Auskunftspflicht nach Artikel 17 Absatz 2 Buchstabe a RTVG unterliegen auch
 juristische und natürliche Personen, die im Radio- und Fernsehmarkt oder in einem
 verwandten Markt tätig sind, und:
+
+11
+
+784.401
+
+Fernmeldeverkehr
+
 a.
 
 von denen ein konzessionierter Veranstalter mindestens 20 Prozent bzw. ein
@@ -802,9 +801,6 @@ beträgt.
 2 Der Jahresbericht eines konzessionieren Veranstalters muss namentlich folgende
 
 Angaben enthalten:
-
-12
-
 a.
 
 den Namen und den Wohnsitz bzw. Sitz des Veranstalters;
@@ -862,17 +858,19 @@ l.
 den Gesamtertrag sowie die Teilerträge in den Bereichen Werbung und
 Sponsoring.
 
-Radio- und Fernsehverordnung
-
-784.401
-
 3 Der
 
 Jahresbericht eines nicht konzessionierten Veranstalters muss namentlich
 folgende Angaben enthalten:
 a.
 
+12
+
 die Angaben nach Absatz 2 Buchstaben a, b und f–l;
+
+Radio- und Fernsehverordnung
+
+784.401
 
 b.
 
@@ -924,15 +922,18 @@ Organisation
 Das Bundesamt stellt die Erhebung und Bearbeitung der Daten und die weiteren
 statistischen Arbeiten sicher, die für die Erstellung der Statistik nach Artikel 19
 Absatz 1 RTVG (Rundfunkstatistik) erforderlich sind. Es koordiniert die Arbeiten in
+Anwendung der Verordnung vom 30. Juni 19933 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+
+3
+
+SR 431.011
 
 13
 
 784.401
+Art. 30
 
 Fernmeldeverkehr
-
-Anwendung der Verordnung vom 30. Juni 19933 über die Organisation der Bundesstatistik mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
-Art. 30
 
 Beschaffung der Daten
 (Art. 19 RTVG)
@@ -984,21 +985,16 @@ resse sind. Es kann sie durch ein Abrufverfahren zugänglich machen.
 zierung einer natürlichen oder juristischen Person ausschliesst, es sei denn, die
 bearbeiteten Daten seien vom Bundesamt oder von der betroffenen Person selbst der
 Öffentlichkeit zugänglich gemacht worden oder die Person stimme der Veröffentlichung zu.
-
-3
-
-14
-
-SR 431.011
-
-Radio- und Fernsehverordnung
-
-784.401
-
 3 Die
 
 Verwendung oder die Reproduktion von statistischen Ergebnissen nach
 Absatz 1 ist unter Quellenangabe gestattet. Das Bundesamt kann Ausnahmen vorsehen.
+
+14
+
+Radio- und Fernsehverordnung
+
+784.401
 
 6. Abschnitt: Erhaltung von Programmen
 Art. 33
@@ -1079,15 +1075,33 @@ Verbreitung ausserhalb des Versorgungsgebiets
 
 Drahtlos-terrestrisch verbreitete Radioprogramme von Veranstaltern mit einer Konzession mit Gebührenanteil können auch ausserhalb ihres Versorgungsgebiets über
 Leitungen verbreitet werden.
-Art. 38
+Art. 384
 
 Versorgungsgebiete
 (Art. 39 Abs. 1 RTVG)
 
 Die Anzahl und die Ausdehnung der Versorgungsgebiete, in denen Konzessionen
-erteilt werden, sowie die Verbreitungsart wird der Bundesrat im Anhang zu dieser
-Verordnung festlegen.
+erteilt werden, sowie die Verbreitungsart sind festgelegt:
+
+4
+
+16
+
+a.
+
+in Anhang 1 für Radioveranstalter;
+
+b.
+
+in Anhang 2 für Fernsehveranstalter.
+
+Fassung gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3555).
+
+Radio- und Fernsehverordnung
+
 Art. 39
+
+784.401
 
 Festlegung des Gebührenanteils
 (Art. 40 RTVG)
@@ -1096,13 +1110,6 @@ Festlegung des Gebührenanteils
 
 Betriebskosten ausmachen. Für Fernsehveranstalter, in deren Versorgungsgebiet die
 Erfüllung des Leistungsauftrags mit einem besonders hohen Aufwand verbunden ist,
-
-16
-
-Radio- und Fernsehverordnung
-
-784.401
-
 kann dieser Wert bis höchstens 70 Prozent betragen. Der für einen Veranstalter
 verbindliche Höchstwert wird in der Konzession festgehalten.
 2 Das Departement überprüft die Gebührenanteile der Veranstalter in der Regel nach
@@ -1119,13 +1126,13 @@ teile nach Artikel 40 Absatz 1 RTVG wird auf einem Konto in der Bilanz des Bunde
 ausgewiesen.
 2 Die Verzinsung richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung
 
-vom 5. April 20064.
+vom 5. April 20065.
 3 Das Bundesamt veröffentlicht den Ertrag und die Verwendung der Gebührenanteile
 
 nach Absatz 1.
 4 Die Eidgenössische Finanzkontrolle nimmt die Finanzaufsicht nach dem Finanz-
 
-kontrollgesetz vom 28. Juni 19675 wahr.
+kontrollgesetz vom 28. Juni 19676 wahr.
 Art. 41
 
 Pflichten des Konzessionärs
@@ -1157,16 +1164,9 @@ Gebieten mit nur einem Veranstalter mit Gebührenanteil eine repräsentative Tr�
 3
 
 Das Departement kann in der Konzession die Ausstrahlung bestimmter Sendungsarten untersagen, welche der Erfüllung des Leistungsauftrages zuwiderlaufen.
-Art. 42
 
-Programmproduktion des Konzessionärs
-(Art. 44 Abs. 1 Bst. a RTVG)
-
-Das während der Hauptsendezeit ausgestrahlte Programm eines Veranstalters mit
-Leistungsauftrag muss in der Regel überwiegend im Versorgungsgebiet produziert
-werden.
-4
 5
+6
 
 SR 611.01
 SR 614.0
@@ -1174,9 +1174,17 @@ SR 614.0
 17
 
 784.401
-Art. 43
+Art. 42
 
 Fernmeldeverkehr
+
+Programmproduktion des Konzessionärs
+(Art. 44 Abs. 1 Bst. a RTVG)
+
+Das während der Hauptsendezeit ausgestrahlte Programm eines Veranstalters mit
+Leistungsauftrag muss in der Regel überwiegend im Versorgungsgebiet produziert
+werden.
+Art. 43
 
 Konzessionierungsverfahren
 (Art. 45 Abs. 1 RTVG)
@@ -1317,7 +1325,7 @@ Fernsehprogrammen
 
 1 Der Bundesrat erlässt Richtlinien für die Nutzung von Funkfrequenzen, welche nach
 
-dem nationalen Frequenzzuweisungsplan (Art. 25 FMG6) ganz oder teilweise für die
+dem nationalen Frequenzzuweisungsplan (Art. 25 FMG7) ganz oder teilweise für die
 Verbreitung von Radio- und Fernsehprogrammen vorgesehen sind, und für die
 Erteilung von Funkkonzessionen für solche Frequenzen.
 2 Vor dem Erlass der Richtlinien werden die Eidgenössische Kommunikationskom-
@@ -1352,7 +1360,7 @@ Gemeinkosten.
 Festlegung der Kosten nach Absatz 1 muss nach folgenden Grundsätzen
 geschehen:
 
-6
+7
 
 20
 
@@ -1574,16 +1582,15 @@ Offene Schnittstellen und technische Ausgestaltung
 als der Veranstalter, so sind die Programme und die daran gekoppelten Dienste so
 auszustrahlen, dass das Publikum sie in einer den Anforderungen von Artikel 45
 entsprechenden Qualität nutzen kann.
+2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
 
+bereitung von Programmen dienen oder bezüglich offener Schnittstellen, kann das
 23
 
 784.401
 
 Fernmeldeverkehr
 
-2 Bestehen internationale Standards für Vorrichtungen oder Dienste, die der Auf-
-
-bereitung von Programmen dienen oder bezüglich offener Schnittstellen, kann das
 Departement diese Standards für verbindlich erklären, soweit dies für die Sicherung
 der Meinungsvielfalt erforderlich ist.
 3 Die Fernmeldedienstanbieterin hat dem Veranstalter die Verwaltung seiner Kun-
@@ -1793,7 +1800,7 @@ b.
 
 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher der dritten oder vierten Pflegebedarfsstufe nach den
 Artikeln 9 Absatz 4 und 9a Absatz 2 der Krankenpflege-Leistungsverordnung
-des EDI vom 29. September 19957 entspricht;
+des EDI vom 29. September 19958 entspricht;
 
 c.
 
@@ -1819,7 +1826,7 @@ Befreiung von der Gebührenpflicht auf Gesuch hin
 
 schriftliches Gesuch hin befreit die Gebührenerhebungsstelle AHV- oder
 IV-Berechtigte von der Gebührenpflicht, die jährliche Leistungen nach Artikel 3
-Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 19658 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
+Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 19659 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
 rechtskräftigen Entscheid über den Anspruch auf Ergänzungsleistung einreichen.
 2 Wird das Gesuch gutgeheissen, so endet die Gebührenpflicht am letzten Tag des
 
@@ -1833,8 +1840,8 @@ Entscheid über das Gesuch um Ergänzungsleistung vorliegt.
 Gebührenerhebungsstelle kontrolliert in regelmässigen Abständen, ob die
 Voraussetzungen für eine Gebührenbefreiung noch gegeben sind.
 
-7
 8
+9
 
 26
 
@@ -1896,7 +1903,7 @@ Zugriff auf Daten
 
 Datenbearbeitung der Gebührenerhebungsstelle und die Aufsicht darüber
 richten sich nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes
-vom 19. Juni 19929 über den Datenschutz.
+vom 19. Juni 199210 über den Datenschutz.
 
 2 Die Gebührenerhebungsstelle kann die im Rahmen von Artikel 65 Absatz 2 bear-
 
@@ -1917,7 +1924,7 @@ Gebührenerhebung notwendigen Daten unentgeltlich übergeben und rechtzeitig in
 elektronischer Form zugänglich machen. Sie ist insbesondere verpflichtet, der Nachfolgerin gegen angemessenes Entgelt die für die Weiterführung der übertragenen
 Aufgabe unerlässliche personelle und organisatorische Unterstützung zu leisten und
 
-9
+10
 
 SR 235.1
 
@@ -2192,14 +2199,14 @@ Anwendbarkeit der Allgemeinen Gebührenverordnung
 (Art. 100 RTVG)
 
 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-8. September 200410.
+8. September 200411.
 
 8. Titel: Schlussbestimmungen
 Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 199711 wird aufgehoben.
+Die Radio- und Fernsehverordnung vom 6. Oktober 199712 wird aufgehoben.
 Art. 82
 
 Übergangsbestimmungen
@@ -2214,8 +2221,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-10
 11
+12
 
 32
 
@@ -2226,7 +2233,978 @@ SR 172.041.1
 Radio- und Fernsehverordnung
 
 784.401
-Anhang
+Anhang 113
+(Art. 38 Bst. a)
+
+Radioveranstalter mit Leistungsauftrag; Versorgungsgebiete
+für die Verbreitung im UKW-Band
+1
+
+Begriffe
+
+In diesem Anhang bedeuten:
+a.
+
+UKW: Ultrakurzwellen (Band II; 87.6–108.0 MHz);
+
+b.
+
+Kernzone: Zone mit signifikantem Hörerpotenzial innerhalb eines lokalen
+oder regionalen Versorgungsgebietes;
+
+c.
+
+Agglomerationen: zusammenhängende Gebiete mehrerer Gemeinden mit
+einer Kernzone; Definition und Umfang auf der Basis der Volkszählung 2000
+gemäss Bundesamt für Statistik;
+
+d.
+
+stationärer Empfang: Empfang mit einem fest installierten Heimempfangsgerät, das an eine Empfangsantenne, eine Gemeinschaftsempfangsantenne
+oder an eine grössere Kabelverteilanlage angeschlossen ist;
+
+e.
+
+portabler Empfang: Empfang mit einem tragbaren Gerät innerhalb oder
+ausserhalb von Gebäuden;
+
+f.
+
+mobiler Empfang: Empfang mit einem Gerät im fahrenden Fahrzeug mit
+geeigneter Aussenantenne (rund 1,5 m über Grund).
+
+2
+
+Planungs- und Messmethoden
+
+1 Das
+
+Bundesamt für Kommunikation (BAKOM) nimmt die Frequenzplanung
+gemäss dem internationalen Wellenplan (Genfer Abkommen 84), den massgebenden
+Empfehlungen der internationalen Fernmeldeunion (ITU) sowie schweizerischen
+Vorgaben vor. Bei der Frequenzkoordination sind für das BAKOM die Artikel 4 und
+5 des Genfer Abkommens 84 massgebend.
+
+2 Die Versorgungsqualität wird durch das OBB-System (automatische Registrierung
+
+der objektiven Beurteilung) gemessen. Die OBB-Messungen erfolgen für den mobilen Empfang. Sie gelten auch für den stationären und den portablen Empfang.
+3 Das BAKOM legt die technischen Parameter des OBB-Systems und den Umfang
+
+der Messungen fest. Es unterteilt die Empfangsqualität in fünf Stufen: sehr gut, gut,
+genügend, schlecht und sehr schlecht.
+
+13
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
+
+33
+
+784.401
+
+3
+3.1
+
+Fernmeldeverkehr
+
+Allgemeine Planungsgrundsätze
+Allgemeines
+
+1 Das BAKOM sorgt für eine frequenzschonende Verwendung des UKW-Spektrums
+
+und für die Wahrung der bestehenden Empfangsqualität. Es vermeidet bei Neu- und
+Umplanungen technische Massnahmen, die eine allfällige spätere Digitalisierung des
+UKW-Spektrums erschweren.
+2 Das BAKOM legt die Versorgungsplanung auf einen befriedigenden Empfang der
+
+konzessionierten Radioprogramme mittels Empfangsgeräten der mittleren bis günstigen Preiskategorie aus. Ein befriedigender Empfang mit portablen Geräten der
+untersten Preiskategorie ist nichtzu gewährleisten.
+3 Als Grundlage für seine Frequenzplanung geht das BAKOM aus von einem maximalen Frequenzhub von +/– 75 kHz bei einem maximalen Hubanteil von 10 Prozent
+im Bereich zwischen +/– 75 kHz und +/– 85 kHz sowie einer Modulationsleistung
+(Multiplexleistung) von maximal + 3 dBr. Es legt die Einzelheiten des Messverfahrens in einer Richtlinie fest.
+4 Das BAKOM überprüft, ob die Veranstalter diese Grenzwerte einhalten.
+
+3.2
+
+Radioprogramme der SRG in ihren Sprachregionen
+
+1 Die ersten sprachregionalen Senderketten sowie, nach Massgabe der frequenztech-
+
+nischen Möglichkeiten, die zweiten und dritten sprachregionalen Senderketten
+werden bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und
+Einwohnern ausgebaut.
+2 Die vierte Senderkette im Kanton Graubünden zur Verbreitung des Radiopro-
+
+grammes der SRG in rätoromanischer Sprache wird nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und Einwohnern ausgebaut.
+3 In ihren Sprachregionen gewährleistet die SRG den stationären, portablen und
+
+mobilen Empfang der sprachregionalen Programme in der Regel in guter oder genügender Qualität.
+
+3.3
+1 In
+
+Radioprogramme lokaler oder regionaler Veranstalter
+
+der Kernzone eines lokalen oder regionalen Versorgungsgebietes wird der
+stationäre, portable und mobile Empfang in der Regel in guter oder genügender
+Qualität gewährleistet. Im gesamten lokalen oder regionalen Versorgungsgebiet ist
+möglichst flächendeckend eine genügende Versorgungs- und Empfangsqualität zu
+gewährleisten.
+
+34
+
+Radio- und Fernsehverordnung
+
+784.401
+
+2 Das
+
+Radioprogramm eines lokalen oder regionalen Veranstalters muss in der
+Kernzone seines Versorgungsgebietes in mindestens so guter Qualität zu empfangen
+sein wie das bestempfangbare Radioprogramm eines konzessionierten lokalen oder
+regionalen Veranstalters aus einem benachbarten Versorgungsgebiet.
+
+3 Erhalten mehrere Veranstalter dasselbe lokale oder regionale Versorgungsgebiet
+
+zugeteilt, so sind signifikante Unterschiede der Empfangsqualität in der gemeinsamen
+Kernzone nach Möglichkeit zu vermeiden.
+4 In der Kernzone des Versorgungsgebietes eines lokalen oder regionalen Veranstal-
+
+ters ist eine den Radioprogrammen der SRG gleichwertige Empfangsqualität anzustreben.
+5 Der Empfang ausserhalb des Versorgungsgebietes als Folge technischer Über-
+
+reichweiten geniesst bezüglich Ausdehnung und Qualität keinen Schutz. Er ist nicht
+Gegenstand der Frequenzplanung.
+
+3.4
+
+Sprachregionale Radioprogramme der SRG
+in den anderen Sprachregionen
+
+1 UKW-Frequenzen, die nach Erfüllung der in den Ziffern 3.2 und 3.3 aufgezählten
+
+Aufgaben verbleiben, werden für die Verbreitung je eines sprachregionalen Radioprogramms der SRG in den anderen Sprachregionen eingesetzt.
+2 Die vierte und die fünfte Senderkette in der italienischsprachigen Schweiz werden
+
+für die Verbreitung je eines sprachregionalen Radioprogramms der SRG aus der
+deutsch- und der französischsprachigen Schweiz nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit über 200 Einwohnerinnen und Einwohnern ausgebaut.
+3 Im Kanton Wallis wird eine vierte Senderkette für die Verbreitung eines Radioprogramms der SRG aus der französischsprachigen Schweiz im deutschsprachigen
+Teil des Kantons sowie für die Verbreitung eines Radioprogramms der SRG aus der
+deutschsprachigen Schweiz im französischsprachigen Teil des Kantons nach Massgabe der frequenztechnischen Möglichkeiten bis zur Bedienung aller Ortschaften mit
+über 200 Einwohnerinnen und Einwohnern ausgebaut.
+
+3.5
+
+Überregionale Radioprogramme
+
+Für die Verbreitung von überregionalen Radioprogrammen werden keine
+UKW-Frequenzen ausgeschieden.
+
+3.6
+
+Veranstaltungen von kurzer Dauer
+
+Für die Verbreitung von Veranstaltungen von kurzer Dauer werden keine
+UKW-Frequenzen ausgeschieden.
+
+35
+
+784.401
+
+4
+
+Fernmeldeverkehr
+
+Versorgungsgebiete für die Verbreitung im UKW-Band
+
+Konzessionen für die Verbreitung im UKW-Band werden an Radioveranstalter mit
+Leistungsauftrag in folgenden Versorgungsgebieten erteilt:
+1.
+
+Region Genf
+Veranstalter:
+1 komplementäres, nicht gewinnorientiertes Programm
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Agglomeration Genf
+Kernzone:
+Agglomeration Genf
+
+2.
+
+Region Arc Lémanique
+Veranstalter:
+4
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Genf und Waadt (ohne Bezirke Pays-d’Enhaut
+und Aigle); Bezirk La Broye (FR); Gemeinde Villeneuve
+(VD)
+Kernzone:
+Agglomerationen Genf, Lausanne und Yverdon-les-Bains; Bezirk Vevey; Gemeinden Payerne und
+Villeneuve; Autobahnen A1 Nyon – Yverdons-les-Bains
+und A9 Vevey – Vallorbe
+
+3.
+
+Region Chablais
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke Monthey, Aigle, Pays d’Enhaut und Vevey;
+Autobahn A9 Ardon – Lausanne-Belmont
+Kernzone:
+Agglomeration Monthey-Aigle; Gemeinde St-Maurice;
+Autobahn A9 St-Maurice – Vevey
+
+4.
+
+Region Unterwallis
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Unterwallis zwischen Siders und St-Maurice; Autobahn
+A9 Visp – Aigle
+Kernzone:
+Agglomerationen Sitten und Siders; Gemeinden
+Martigny, Orsières und Verbier; Autobahn A9 Sitten –
+Evionnaz
+
+5.
+
+Region Oberwallis
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Oberwallis bis Siders, Autobahn A9 Salgesch – Sitten
+Kernzone:
+Rhonetal von Fiesch bis Salgesch; Gemeinden Stalden,
+Zermatt, Saas-Fee und Leukerbad
+
+36
+
+Radio- und Fernsehverordnung
+
+784.401
+
+6.
+
+Region Arc Jurassien
+Veranstalter:
+2
+Konzession 1:
+mit Leistungsauftrag und Gebührenanteil;
+Auflage:
+der Veranstalter wird konzessionsrechtlich verpflichtet,
+für die drei Regionen Kanton Neuenburg, Kanton Jura
+sowie die Bezirke im Kanton Bern je ein in den
+Regionen produziertes und auf die Region ausgerichtetes,
+tägliches Fensterprogramm auszustrahlen.
+Konzession 2:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Neuenburg und Jura; Bezirke Neuenstadt,
+Courtelary, Moutier und Biel (BE); Agglomeration
+Yverdon; Gemeinden rund um den Neuenburgersee,
+Gemeinden am linken Bielerseeufer zwischen Biel und
+Neuenstadt
+Kernzone 1:
+Agglomeration Neuenburg; Gemeinden Le Locle und
+LaChaux-de-Fonds; Val-de-Travers und Val-de-Ruz;
+Strecken LaChaux-de-Fonds – St.Imier, LaChauxde-Fonds – Les Bois
+Kernzone 2:
+Gemeinden Pruntrut und Delsberg, Autobahn A16 im
+Kanton Jura, Strecken Delsberg – LaChaux-de-Fonds,
+Delsberg – Moutier
+Kernzone 3:
+Gemeinden St-Imier, Tramelan, Tavannes und Moutier;
+Autobahn A16 Moutier – Péry-Reuchenette; Strecken
+Sonceboz – La Chaux-de-Fonds, Moutier – Delsberg
+
+7.
+
+Region Freiburg (französischsprachiges Programm)
+Veranstalter:
+1 (integrierter Bestandteil eines zweisprachigen Radios)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke La Broye, La Sarine, La Glâne, La Veveyse,
+La Gruyère (FR), Payerne und Avenches (VD);
+Agglomeration Freiburg; Bezirk See westlich der Linie
+Muntelier – Barberêche
+Kernzone:
+Agglomeration Freiburg, Autobahn A12 Düdingen
+–Châtel-St-Denis
+
+8.
+
+Region Freiburg (deutschsprachiges Programm)
+Veranstalter:
+1 (integraler Bestandteil eines zweisprachigen Radios)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke La Sarine, See und Sense; Autobahn A 12
+Thörishaus – Bern-Forsthaus, Autobahn A1 Kerzers –
+Bern-Forsthaus
+Kernzone:
+Agglomeration Freiburg; Gemeinden Murten und
+Kerzers; Autobahn A1 Murten – Bern-Brünnen, Autobahn A12 Freiburg – Thörishaus
+
+37
+
+784.401
+
+9.
+
+Fernmeldeverkehr
+
+Region Biel
+Veranstalter:
+
+1 (zwei parallele Programme in deutscher und
+französischer Sprache)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Agglomerationen Biel und Grenchen; Bezirke Nidau,
+Büren, Aarberg (ohne Gemeinde Meikirch), Neuenstadt
+und Erlach; Gemeinden Kerzers und Fräschels
+Kernzone:
+Agglomeration Biel; Gemeinde Lyss; Strecke Biel –
+Neuenstadt
+10.
+
+Region Bern
+Veranstalter:
+2
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Bezirke Bern, Fraubrunnen, Konolfingen, Seftigen,
+Schwarzenburg und Laupen; Gemeinde Meikirch; Autobahn A1 Bern – Koppigen, Autobahn A6 Bern –
+Thun-Nord
+Kernzone:
+Agglomeration Bern
+
+11.
+
+Region Bern-Stadt
+Veranstalter:
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke Bern und Fraubrunnen; Gemeinden Meikirch,
+Frauenkappelen und Kehrsatz; Autobahn A1 Bern –
+Koppigen, Autobahn A 6 Bern – Thun-Nord
+Kernzone:
+Agglomeration Bern nordöstlich bis Münchenbuchsee
+und Schönbühl, südlich bis Köniz/Kehrsatz
+
+12.
+
+Region Berner Oberland
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke Thun, Niedersimmental, Obersimmental,
+Saanen, Frutigen, Interlaken und Oberhasli; Autobahn A6
+Thun – Bern-Ostring, Gürbetal bis Belp
+Kernzone:
+Agglomerationen Thun und Interlaken, Gemeinden rund
+um den Thuner- und Brienzersee; Gemeinden Saanen,
+Gstaad, Schönried, Zweisimmen, Lenk, Adelboden,
+Frutigen, Kandersteg, Lauterbrunnen, Wengen, Mürren,
+Grindelwald und Meiringen
+
+38
+
+Radio- und Fernsehverordnung
+
+784.401
+
+13.
+
+Region Emmental
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke Fraubrunnen, Burgdorf, Trachselwald,
+Konolfingen, Signau und Entlebuch; Bezirke Wangen
+und Aarwangen südlich der Kantonsstrasse Herzogenbuchsee – Langenthal; südlicher Teil des Bezirks
+Willisau, begrenzt durch die Kantonsstrasse Huttwil –
+Ettiswil; Gemeinde Wolhusen; Autobahn A6/A1
+Thun-Nord – Bern-Wankdorf – Schönbühl sowie die
+östlich davon liegenden Gemeinden im Bezirk Bern
+Kernzone:
+Bezirke Entlebuch, Signau und Trachselwald;
+Gemeinden Rohrbach, Burgdorf und Oberburg; Strecke
+Signau – Oberdiessbach
+
+14.
+
+Region Solothurn-Olten
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kanton Solothurn ohne Bezirke Thierstein und Dorneck;
+Bezirke Wangen a. A. und Büren (ohne Gemeinden
+südwestlich von Büren a. A.); Bezirke Aarwangen und
+Fraubrunnen nördlich der Linie Langenthal – Fraubrunnen; Gemeinden Aarau, Aarburg, Rothrist,
+Oftringen und Zofingen; Autobahn A1 Bern-Wankdorf –
+Suhr
+Kernzone:
+Jurasüdfuss von Grenchen bis Olten; Gemeinden
+Herzogenbuchsee, Langenthal, Aarburg, Rothrist,
+Oftringen und Zofingen; Autobahn A1 Oftringen –
+Rüdtligen
+
+15.
+
+Region Aargau
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kanton Aargau; Bezirke Gösgen, Olten (SO) und
+Dietikon (ZH); Raum Zürich-Höngg/Altstetten; Strecke
+Sursee – Zofingen
+Kernzone:
+Agglomerationen Aarau, Lenzburg, Wohlen, Baden
+–Brugg und Olten – Zofingen (ohne Gemeinden westlich
+der Linie Trimbach – Rothrist); Gemeinden im Limmattal
+von Neuenhof bis Spreitenbach; Autobahn A3 von der
+Verzweigung Birrfeld bis Stein AG
+
+39
+
+784.401
+
+Fernmeldeverkehr
+
+16.
+
+Region Aargau-Mitte
+Veranstalter:
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Agglomerationen Aarau, Lenzburg, Baden –Brugg und
+Olten – Zofingen (ohne Gemeinden westlich der Linie
+Trimbach – Rothrist); Autobahn A1 Aarburg –
+Wettingen/Baden; Strecke Lenzburg – Wohlen
+Kernzone:
+Agglomerationen Aarau, Lenzburg, Baden – Brugg und
+Olten – Zofingen (ohne Gemeinden westlich der Linie
+Trimbach – Rothrist); Autobahn A1 Aarburg –
+Wettingen/Baden
+
+17.
+
+Region Basel
+Veranstalter:
+2
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Basel-Stadt und Basel-Landschaft; Bezirke
+Dorneck, Thierstein (SO), Rheinfelden und Laufenburg
+(AG)
+Kernzone:
+Agglomeration Basel, südlich bis Aesch, östlich bis
+Rheinfelden; Gemeinden Liestal, Sissach und Gelterkinden; Autobahn A 2 Basel bis und mit Belchentunnel
+
+18.
+
+Region Basel-Stadt
+Veranstalter:
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet Agglomeration Basel ohne Gemeinden südlich der Linie
+Dornach – Liestal; ohne Gemeinden östlich der Linie
+Rheinfelden – Gelterkinden; Autobahn A 2 Basel bis und
+mit Belchentunnel
+Kernzone:
+Agglomeration Basel, südlich bis Aesch, südöstlich bis
+Liestal, östlich bis Kaiseraugst
+
+19.
+
+Region Innerschweiz West
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Luzern, Ob- und Nidwalden und Zug;
+Agglomeration Schwyz; Bezirke Küssnacht a. R. und
+Gersau (SZ); Gemeinden Arth, Lauerz und Steinerberg;
+Autobahn A2 Beckenried – Altdorf, Strecke Brunnen –
+Altdorf
+Kernzone:
+Kanton Zug; Agglomerationen Luzern und Schwyz;
+Autobahn A2 Dagmersellen – Altdorf; Strecken Brunnen
+– Altdorf, Hergiswil – Brünigpass, Stans – Sarnen, Stans
+– Engelberg
+
+40
+
+Radio- und Fernsehverordnung
+
+784.401
+
+20.
+
+Region Luzern
+Veranstalter:
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Agglomeration Luzern; Kanton Obwalden (ohne
+Gemeinde Lungern)
+Kernzone:
+Agglomeration Luzern
+
+21.
+
+Region Innerschweiz Nord
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Zug, Nidwalden und Schwyz (ohne Bezirke
+Höfe und March); Ämter Luzern, Willisau, Sursee und
+Hochdorf (LU); Bezirke Affoltern (ZH) und Muri (AG);
+Gemeinde Engelberg; Autobahn A2 Beckenried –
+Altdorf; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
+Stans – Sarnen, Sihlbrugg – Adliswil
+Kernzone:
+Kanton Zug; Ämter Luzern und Hochdorf; Bezirke
+Affoltern, Küssnacht a. R. und Einsiedeln;
+Agglomeration Schwyz; Autobahn A2 Dagmersellen –
+Altdorf; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
+Stans – Sarnen, Stans – Wolfenschiessen
+
+22.
+
+Region Innerschweiz Süd
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Zug, Schwyz, Glarus, Uri; Nidwalden und
+Obwalden; Ämter Luzern, Sursee, Willisau und Hochdorf
+(LU); Wahlkreis See-Gaster (SG)
+Kernzone:
+Kantone Zug und Schwyz; Amt Luzern; Gemeinde
+Glarus; Autobahn A2 von Luzern bis und mit Gotthardtunnel; Strecken Brunnen – Altdorf, Hergiswil – Giswil,
+Stans – Sarnen, Stans – Wolfenschiessen, Ziegelbrücke –
+Linthal, Schwanden – Elm
+
+23.
+
+Region Zürich-Glarus
+Veranstalter:
+3
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Kantone Zürich und Glarus; Bezirke Höfe und March
+(SZ); Wahlkreis See-Gaster; Autobahn A1 Zürich –
+Neuenhof; südliches Freiamt zwischen Bünzen und Auw
+Kernzone:
+Bezirke Zürich, Dietikon, Horgen, Meilen, Uster und
+Pfäffikon; Bezirke Bülach und Dielsdorf südlich der Linie
+Steinmaur – Neerach – Teufen; Gemeinden
+Winterthur, Rapperswil-Jona und Glarus, Autobahn
+A3/A53 Wollerau – Tuggen – Ziegelbrücke, Strecke
+Ziegelbrücke – Linthal
+
+41
+
+784.401
+
+24.
+
+Fernmeldeverkehr
+
+Region Zürich
+Veranstalter:
+Konzession 1:
+Konzession 2:
+
+2
+mit Leistungsauftrag
+komplementäres, nicht gewinnorientiertes Programm mit
+Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirke Zürich, Dietikon, Dielsdorf (ohne Gemeinden
+nördlich der Linie Otelfingen – Steinmaur – Neerach),
+Bülach (ohne Gemeinden nördlich von Hochfelden und
+Bülach bzw. nordöstlich der Linie Bülach – Winkel –
+Nürensdorf), Pfäffikon (nur Gemeinden Lindau und
+Effretikon-Illnau), Uster, Meilen (ohne Gemeinden
+südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich von Hirzel und Horgen) und Affoltern (ohne
+Gemeinden südlich der Linie Affoltern – Aeugst);
+Limmattal bis Neuenhof; Autobahn A1 Zürich – Neuenhof
+Kernzone:
+Bezirke Zürich (sowie die umliegenden Gemeinden
+begrenzt durch Rümlang, Kloten, Bassersdorf, Lindau,
+Effretikon), Dietikon, Meilen (ohne Gemeinden südöstlich von Meilen), Horgen (ohne Gemeinden südöstlich
+von Hirzel und Horgen) und Affoltern (ohne Gemeinden
+südlich der Linie Affoltern – Aeugst); Limmattal bis
+Neuenhof
+25.
+
+Region Stadt Zürich
+Veranstalter:
+1 Jugendradio
+Konzession:
+mit Leistungsauftrag
+Versorgungsgebiet: Stadt Zürich
+Kernzone:
+Stadt Zürich
+
+26.
+
+Region Winterthur
+Veranstalter
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Bezirk Winterthur
+Kernzone:
+Stadt Winterthur
+
+27.
+
+Region Schaffhausen
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Kanton Schaffhausen; Bezirke Diessenhofen (TG) und
+Andelfingen (ZH); Gemeinden nördlich von Eglisau;
+Strecke Rheinklingen – Eschenz; Autobahn A4 Andelfingen – Winterthur-Wülflingen
+Kernzone:
+Agglomeration Schaffhausen; Bezirk Diessenhofen;
+Strecke Rheinklingen – Eschenz; Autobahn A4 Schaffhausen – Winterthur-Wülflingen
+
+42
+
+Radio- und Fernsehverordnung
+
+784.401
+
+28.
+
+Region Stadt Schaffhausen
+Veranstalter
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Agglomeration Schaffhausen
+Kernzone:
+Stadt Schaffhausen
+
+29.
+
+Region Ostschweiz West
+Veranstalter
+1
+Konzession:
+mit Leistungsauftrag
+Auflage:
+der Veranstalter wird konzessionsrechtlich verpflichtet,
+für die bedienten Regionen in den Kantonen Zürich/
+Schaffhausen, Thurgau sowie St. Gallen je ein in der
+entsprechenden Region produziertes, tägliches Fensterprogramm auszustrahlen.
+Versorgungsgebiet: Kanton Thurgau; Bezirke Winterthur, Bülach (ohne
+Gemeinden nördlich der Linie Eglisau – Glattfelden),
+Andelfingen, Pfäffikon, Uster und Hinwil (ZH); Wahlkreise Toggenburg, St. Gallen, Wil, Rorschach,
+See-Gaster (SG); Agglomeration Schaffhausen; Stadt
+Zürich
+Kernzone:
+Agglomerationen Winterthur, Frauenfeld und
+Kreuzlingen; Bezirke Pfäffikon, Bülach (ohne
+Gemeinden nördlich der Linie Eglisau – Glattfelden),
+Uster (ZH), Münchwilen (TG); Wahlkreis Wil (SG);
+Gemeinden Weinfelden, Amriswil, Bischofszell, Arbon
+und Romanshorn; Strecken Winterthur – Andelfingen,
+Frauenfeld – Kreuzlingen, Frauenfeld – Amriswil,
+Weinfelden – Kreuzlingen – Amriswil
+
+30.
+
+Region Ostschweiz Ost
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag
+Auflage
+der Veranstalter wird konzessionsrechtlich verpflichtet,
+für das Rheintal ein in der Region produziertes, tägliches
+Fensterprogramm auszustrahlen.
+Versorgungsgebiet: Kanton St. Gallen; Halbkantone Appenzell; Bezirke
+Arbon, Bischofszell (TG) und Landquart (GR); Kreise
+Seewis und Schiers (GR); Strecke Walenstadt – Weesen –
+Amden
+Kernzone:
+Agglomerationen St. Gallen und Arbon-Rorschach;
+Wahlkreise Sarganserland, Werdenberg und Rheintal;
+Strecke St. Gallen – Appenzell; Gemeinden am linken
+Ufer des Walensees
+
+43
+
+784.401
+
+Fernmeldeverkehr
+
+31.
+
+Region Stadt St. Gallen
+Veranstalter:
+1 (komplementäres, nicht gewinnorientiertes Programm)
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Auflage:
+der Veranstalter wird konzessionsrechtlich verpflichtet,
+einen besonderen Beitrag zur Ausbildung von Medienschaffenden nach Art. 33 Abs. 2 RTVV zu leisten.
+Versorgungsgebiet: Stadt St. Gallen
+Kernzone:
+Stadt St. Gallen
+
+32.
+
+Region Südostschweiz
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Auflagen:
+a. der Veranstalter wird konzessionsrechtlich
+verpflichtet, für die Bezirke Maloja, Bernina und Inn
+ein in der Region produziertes, tägliches Fensterprogramm auszustrahlen;
+b. der Veranstalter wird konzessionsrechtlich verpflichtet, einen bestimmten Mindestanteil von Sendungen in
+rätoromanischer und italienischer Sprache zu verbreiten sowie die Zusammenarbeit mit den sprachlich-kulturellen Organisationen Lia Rumantscha und
+Pro Grigioni Italiano zu pflegen.
+Versorgungsgebiet: Kantone Graubünden und Glarus (ohne Gemeinde
+Bilten); Autobahn A 13 Landquart – Sargans, Autobahn
+A3 Sargans – Walenstadt – Walensee
+Kernzone:
+Agglomerationen Chur und St. Moritz; Surselva von
+Disentis bis Tamins; Hinterrheintal von Thusis bis
+Tamins; Gemeinden Langwies, Arosa, Klosters, Davos,
+Lenzerheide, Zernez, Scuol, Tarasp, Samnaun,
+Poschiavo und Glarus; Strecken Ardez – Ramosch und
+Tschierv – Müstair
+
+33.
+
+Region Sopraceneri
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Sopraceneri, Bezirke Lugano und Moesa (GR); Autobahn
+A2 Lugano – Chiasso
+Kernzone:
+Agglomerationen Locarno und Bellinzona; Gemeinden
+rund um den Lago Maggiore bis Landesgrenze; Autobahn
+A2 Airolo – Monte Ceneri
+
+34.
+
+Region Sottoceneri
+Veranstalter:
+1
+Konzession:
+mit Leistungsauftrag und Gebührenanteil
+Versorgungsgebiet: Sottoceneri; Agglomerationen Locarno und Bellinzona;
+Autobahn A2 Airolo – Bellinzona
+Kernzone:
+Agglomerationen Lugano und Chiasso-Mendrisio; Autobahn A2 Monte Ceneri – Chiasso
+
+44
+
+784.401
+
+Radio- und Fernsehverordnung
+
+Anhang 214
+(Art. 38 Bst. b)
+
+Regionale Fernsehveranstalter mit Gebührenanteil;
+Versorgungsgebiete
+1
+
+Allgemeine Verbreitungsgrundsätze
+
+1 Die
+
+Verbreitung der Programme von Fernsehveranstaltern mit Gebührenanteil
+erfolgt über Leitungen nach Artikel 59 Absatz 1 Buchstabe b RTVG. In den in
+Ziffer 2 ausdrücklich vermerkten Fällen erfolgt die Verbreitung ausserdem nach
+Artikel 53 Buchstabe b RTVG drahtlos-terrestrisch im digitalen DVB-T-Standard
+(Digital Video Broadcasting – Terrestrial).
+
+2 Wird das Programm in ein Leitungsnetz eingespeist, das die Grenzen des Versor-
+
+gungsgebietes überschreitet, so sorgt der Programmveranstalter dafür, dass sich die
+effektive Verbreitung auf das Versorgungsgebiet beschränkt.
+3 Wird der Programmveranstalter durch eine solche Beschränkung wirtschaftlich
+
+erheblich belastet, so kann er auf die Verbreitung des Programms durch das betreffende Leitungsnetz verzichten, sofern dadurch nicht wesentliche Teile des Versorgungsgebietes unversorgt bleiben.
+
+2
+
+Versorgungsgebiete
+
+Konzessionen werden an Fernsehveranstalter mit Gebührenanteil in folgenden
+Versorgungsgebieten erteilt:
+1.
+
+Region Genf
+Versorgungsgebiet: Kanton Genf, Bezirk Nyon (VD)
+Verbreitung:
+über Leitungen und digital drahtlos-terrestrisch
+
+2.
+
+Region Waadt – Freiburg
+Versorgungsgebiet: Kantone Waadt und Freiburg; Bezirk Monthey (VS);
+Gemeinde Céligny (GE)
+Auflagen:
+Der Veranstalter wird konzessionsrechtlich verpflichtet,
+für den Kanton Freiburg ein Informationsfenster zu
+erbringen, das sich auf die politischen, wirtschaftlichen
+und kulturellen Besonderheiten dieses Gebietes bezieht.
+Dieses Programm ist im entsprechenden Kanton zu
+produzieren.
+
+14
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
+
+45
+
+784.401
+
+Fernmeldeverkehr
+
+3.
+
+Region Wallis
+Versorgungsgebiet: Kanton Wallis, Bezirk Aigle (VD)
+Verbreitung:
+über Leitungen und digital drahtlos-terrestrisch
+Auflagen:
+Der Veranstalter wird konzessionsrechtlich verpflichtet,
+je für den deutsch- und den französischsprachigen Teil
+des Versorgungsgebietes Informationsleistungen zu
+erbringen, die sich auf die politischen, wirtschaftlichen
+und kulturellen Besonderheiten des Teilgebietes
+beziehen. Die Programme sind im entsprechenden Teilgebiet zu produzieren.
+
+4.
+
+Region Arc Jurassien
+Versorgungsgebiet: Kantone Jura und Neuenburg; Bezirke La Neuveville,
+Courtelary, Moutier (BE), Grandson und Yverdon (VD)
+
+5.
+
+Region Bern
+Versorgungsgebiet: Kanton Bern (ohne Bezirke La Neuveville, Courtelary
+und Moutier); Bezirke Solothurn, Lebern, Wasseramt;
+Bucheggberg (SO), See, Sense, Greyerz, Saane und La
+Broye (FR), Avenches und Payerne (VD); Amt Entlebuch
+(LU)
+
+6.
+
+Region Biel/Bienne
+Versorgungsgebiet: Bezirke Biel/Bienne, Nidau, Erlach, Aarberg, Büren,
+La Neuveville, Courtelary, Moutier (BE), See (FR);
+Agglomeration Grenchen
+Auflagen:
+Der Veranstalter wird konzessionsrechtlich verpflichtet,
+je für den deutsch- und den französischsprachigen Teil
+des Versorgungsgebietes Informationsleistungen zu
+erbringen, welche sich auf die politischen, wirtschaftlichen und kulturellen Besonderheiten des Teilgebietes beziehen.
+
+7.
+
+Region Basel
+Versorgungsgebiet: Kantone Basel-Stadt und Basel-Landschaft; Bezirke
+Rheinfelden und Laufenburg (AG), Thierstein und
+Dorneck (SO)
+
+8.
+
+Region Aargau – Solothurn
+Versorgungsgebiet: Kantone Aargau und Solothurn; Bezirke Wangen, Aarwangen (BE), Willisau, Sursee (LU), Dielsdorf und
+Dietikon (ZH)
+
+9.
+
+Region Innerschweiz
+Versorgungsgebiet: Kantone Luzern, Zug, Ob- und Nidwalden, Schwyz und
+Uri; Bezirke Zofingen, Kulm, Muri (AG) und Affoltern
+(ZH)
+
+46
+
+Radio- und Fernsehverordnung
+
+784.401
+
+10.
+
+Region Zürich-Nordostschweiz
+Versorgungsgebiet: Kantone Zürich, Schaffhausen und Thurgau; Wahlkreis
+Wil (SG)
+Auflagen:
+Der Veranstalter wird konzessionsrechtlich verpflichtet,
+für die Kantone Schaffhausen und Thurgau je ein
+Informationsfenster zu verbreiten, das sich auf die
+politischen, wirtschaftlichen und kulturellen Besonderheiten dieser Kantone bezieht. Die Programme sind je in
+den entsprechenden Kantonen zu produzieren.
+
+11.
+
+Region Ostschweiz
+Versorgungsgebiet: Kantone St. Gallen, Appenzell Ausserrhoden und
+Appenzell Innerrhoden; Bezirke Arbon und Bischofszell
+(TG)
+
+12.
+
+Region Südostschweiz
+Versorgungsgebiet: Kantone Graubünden und Glarus; Wahlkreise Sarganserland und Werdenberg (SG)
+Auflagen
+Der Veranstalter wird konzessionsrechtlich verpflichtet,
+für den Kanton Glarus ein Informationsfenster zu
+erbringen, das sich auf die politischen, wirtschaftlichen
+und kulturellen Besonderheiten dieses Kantons bezieht.
+Dieses Programm ist im entsprechenden Kanton zu
+produzieren.
+Verbreitung:
+über Leitungen und drahtlos-terrestrisch
+
+13.
+
+Region Tessin
+Versorgungsgebiet: Kanton Tessin; Bezirk Moesa (GR)
+Verbreitung:
+über Leitungen und drahtlos-terrestrisch
+
+47
+
+784.401
+
+Fernmeldeverkehr
+
+Anhang 315
 (Art. 52 Abs. 2)
 
 Liste der über Leitungen zu verbreitenden
@@ -2263,12 +3241,10 @@ Rai Uno
 In der Sprache der jeweiligen Sprachregion:
 –
 
+15
+
+48
+
 Euronews
 
-33
-
-784.401
-
-34
-
-Fernmeldeverkehr
+Ursprünglich Anhang.
