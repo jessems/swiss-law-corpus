@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/115884/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -290,9 +290,9 @@ Art. 7
 Alle Lehrerinnen und Lehrer sind verpflichtet, die zur Förderung der pädagogischen und didaktischen
 Zusammenarbeit sowie zur Schulentwicklung beschlossenen Massnahmen zu befolgen.
 2. Die Schulleitung
-Art. 8 [Fassung vom 15. 6. 2005]
-Die Aufgaben und Kompetenzen der Schulleitung sind in der Verordnung vom 21. Dezember 1994 über
-die Anstellung der Lehrkräfte (Lehreranstellungsverordnung; LAV [bsg 430.251.0]) geregelt.
+Art. 8 [Fassung vom 28. 3. 2007]
+Die Aufgaben und Kompetenzen der Schulleitung sind in der Verordnung vom 28. März 2007 über die
+Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) geregelt.
 
 Art. 9
 ... [Aufgehoben am 28. 2. 2001]
@@ -698,8 +698,10 @@ Mittelschulen durch bernische Schülerinnen und Schüler in andern Kantonen sowi
 ausserkantonale Schülerinnen und Schüler im Kanton Bern [Aufgehoben durch SchulgeldV
 vom 23. 5. 2001; BSG 430.171.1](Schulgeldverordnung):
 3. Kindergartenverordnung vom 30. Januar 1985 [BSG 432.111]:
-4. Verordnung vom 28. März 1973 über die besonderen Klassen der Primarschule [BSG
-432.271.1]:
+
+4. Verordnung vom 28. März 1973 über die besonderen Klassen der Primarschule
+[Aufgehoben, jetzt V vom 19. 9. 2007 über die besonderen Massnahmen im Kindergarten und in der
+Volksschule, BSG 432.271.1]:
 
 5. Mittelschulverordnung vom 19. Dezember 1984 [Aufgehoben durch MaturitätsschulV vom 27. 11.
 1996; BSG 433.111]:
@@ -760,10 +762,10 @@ GS 1993/511, in Kraft am 1. 8. 1994
 BAG 96–84, in Kraft am 1. 1. 1997
 29.10.1997 V
 BAG 97–86, in Kraft am 1. 1. 1998
+
 16.12.1998 V
 Gemeindeverordnung, BAG 99–7 (Art. 150), in Kraft am 1. 1. 1999
 28.2.2001 V
-
 über die Anstellung der Lehrkräfte, BAG 01–27 (II.), in Kraft am 1. 8. 2001
 III.
 Übergangsbestimmungen
@@ -795,3 +797,5 @@ Artikel 5, 13, Titel V, Artikel 16, 17, 18 und 21.
 BAG 03–27, in Kraft am 1. 8. 2003
 15.6.2005 V
 über die Anstellung der Lehrkräfte, BAG 05–61 (II.), in Kraft am 1. 8. 2005
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007

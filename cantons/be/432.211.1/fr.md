@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/115884/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -291,9 +291,9 @@ Tous les enseignants et enseignantes sont tenus de respecter les mesures adopté
 la collaboration pédagogique et didactique et les innovations scolaires.
 2. Direction de l'école
 
-Art. 8 [Teneur du 15. 6. 2005]
-Les attributions et les compétences de la direction d’école sont définies dans l’ordonnance du 21
-décembre 1994 sur le statut du personnel enseignant (OSE) [RSB 430.251.0] .
+Art. 8 [Teneur du 28. 3. 2007]
+Les attributions et les compétences de la direction d’école sont définies dans l’ordonnance du 28 mars
+2007 sur le statut du corps enseignant (OSE) [RSB 430.251.0] .
 Art. 9
 ... [Abrogé le 28. 2. 2001]
 3. Conférence du personnel enseignant
@@ -713,8 +713,10 @@ et des jardins d'enfants, écoles primaires et écoles moyennes publics du canto
 par les élèves d'autres cantons (ordonnance sur les écolages) [Abrogée par O du 23. 5. 2001
 sur les écolages (OE); RSB 430.171.1]:
 3. Ordonnance du 30 janvier 1985 sur les jardins d'enfants [RSB 432.111]:
-4. Ordonnance du 28 mars 1973 concernant les classes spéciales de l'école primaire [RSB
-432.271.1]:
+4. Ordonnance du 28 mars 1973 concernant les classes spéciales de l'école primaire
+[Abrogée par O du 19. 9. 2007 régissant les mesures pédagogiques particulières à l'école enfantine et à
+l'école obligatoire (OMPP); RSB 432.271.1]:
+
 5. Ordonnance du 19 décembre 1984 sur les écoles moyennes [Abrogée par O du 27. 11. 1996
 sur les écoles de maturité; RSB 433.111]:
 6. Ordonnance du 14 mars 1984 sur la préparation au choix professionnel des élèves
@@ -801,3 +803,5 @@ ROB 04–55 (II.); O sur l'organisation et les tâches de la Direction de l’in
 INS, OO INS); en vigueur dès le 1. 9. 2004
 15.6.2005 O
 ROB 05–61 (II.); O sur le statut du personnel enseignant (OSE); en vigueur dès le 1. 8. 2005
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
