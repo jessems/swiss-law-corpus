@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "783.11"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/66846/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12999"
 format: "pdf"
 ---
@@ -115,7 +115,7 @@ i. ordnet zusätzliche Massnahmen bei erhöhtem Risiko von
 Gewässerverunreinigungen durch Abwasser an (Art. 16 GSchV);
 k. bezeichnet Einwohnergemeinden, die einzeln oder zusammen regionale
 Werkhöfe für die Trinkwasserversorgung in Notlagen führen müssen
-(Art. 7 VTN6).
+(Art. 5 VTN).6
 3
 
 Das zuständige Departement kann im Rahmen des Staatsvoranschlagskredits Dritte zur Mitwirkung beim Vollzug dieser Verordnung beiziehen.
@@ -205,6 +205,7 @@ Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 Kantonale Gewässerschutzverordnung
 
 1
+
 2
 3
 4
@@ -213,13 +214,15 @@ Kantonale Gewässerschutzverordnung
 7
 8
 
-ABl 2006, 446
+783.11
+
+ABl 2006, 446; geändert durch das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 814.20
 SR 814.201
 SR 531.32
 GDB 101
-Richtig: Art. 5 VTN
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 34.)
 LB XV, 328, XVII, 8, XVIII, 125, und ABl 2001, 109
 GDB 546.21
-
-783.11
