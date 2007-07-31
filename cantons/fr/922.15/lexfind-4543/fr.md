@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2006, 2007 und 2008"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/19634/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/19638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -281,24 +281,23 @@ bois), mesurée à la base de la meule, ne dépasse pas 16 centimètres («
 brocard à boutons ») peut être considéré comme chevreuil sans bois.
 4 Les chevreuils ne peuvent être abattus qu’en dehors des territoires de
 montagne définis à l’article 4. Un seul chevreuil par chasseur peut être
-abattu dans l’ensemble des secteurs de faune Nos 0202 (Burgerwald et
-environs), 0505 (Plasselbschlund et environs), 0506 (Höllbach et
-environs), 0704 (Estavannens, Broc et environs), 0801 (Crésuz, Cerniat et
-environs), 0802 (vallée du Javroz, rive droite et rive gauche entre le Javroz
-et la route Charmey–Les Reposoirs) et 1005 (Montbovon, Grandvillard et
-environs).
+abattu dans l’ensemble des secteurs de faune Nos 0505 (Plasselbschlund et
+environs), 0506 (Höllbach et environs), 0704 (Estavannens, Broc et
+environs), 0801 (Crésuz, Cerniat et environs), 0802 (vallée du Javroz, rive
+droite et rive gauche entre le Javroz et la route Charmey–Les Reposoirs) et
+1005 (Montbovon, Grandvillard et environs).
 5 Les plans de tir sont établis par le Service et portés à la connaissance des
 chasseurs avant l’ouverture de la chasse d’automne. Durant la chasse, un
-
+numéro de téléphone spécial (026 305 23 53) renseigne sur la réalisation
+des plans de tir.
 6
 
 Exercice de la chasse en 2006, 2007 et 2008 – O
 
 922.15
 
-numéro de téléphone spécial (026 305 23 53) renseigne sur la réalisation
-des plans de tir.
 6 Le permis B confère en outre à son titulaire le droit de tirer en dehors des
+
 territoires de montagne définis à l’article 4 :
 – les sangliers (à l’exception des laies qui conduisent des marcassins
 rayés) ;
@@ -332,6 +331,7 @@ Delley, Portalban, Gletterens), 1406 (Forel, Autavaux, Estavayer) et 1407
 (Morens, Montbrelloz, Sévaz), les miradors de type « échelle-siège »
 peuvent être installés trois jours avant l’ouverture de cette chasse et rester
 sur place jusqu’à trois jours après la fermeture de cette chasse.
+
 7
 
 Exercice de la chasse en 2006, 2007 et 2008 – O
@@ -702,12 +702,12 @@ Exercice de la chasse en 2006, 2007 et 2008 – O
 –
 
 150 francs pour un chevreuil de 13 kg ou plus tiré à la place d’un
-chevreuil de moins de 13 kg ;
-– 100 francs pour un brocard tiré à la place d’une chevrette ou l’inverse ;
-en outre, le trophée du brocard est séquestré ;
+chevreuil de moins de 13 kg ou pour un brocard tiré à la place d’une
+chevrette ou l’inverse ; en outre, le trophée du brocard est séquestré ;
+– …
 – 20 francs pour une deuxième poule de faisan.
-2 En cas de tir d’une laie conduisant des marcassins rayés, l’animal est
-séquestré.
+2 En cas de tir d’une laie conduisant des marcassins rayés ou d’un sanglier
+muni d’un appareil émetteur ou de localisation, l’animal est séquestré.
 3 En cas de tir d’un harle bièvre ou d’un canard protégé selon le droit
 cantonal (notamment sarcelle d’été, canard chipeau, canard siffleur, canard
 pilet, canard souchet, garrot à œil d’or), l’animal doit être remis à un

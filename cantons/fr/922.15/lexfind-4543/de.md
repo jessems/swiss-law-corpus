@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2006, 2007 und 2008"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/19634/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/19638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -302,12 +302,11 @@ Stangen), von der Basis der Rosenstöcke gemessen, 16 cm nicht übersteigt
 («Knopfbock»), gilt als Reh ohne Gehörn.
 4 Die Rehe dürfen nur ausserhalb der Gebirgsgegenden nach Artikel 4
 erlegt werden. Jeder Jäger darf insgesamt nur ein Reh in den Wildsektoren
-Nr. 0202 (Burgerwald und Umgebung), 0505 (Plasselbschlund und
-Umgebung), 0506 (Höllbach und Umgebung), 0704 (Estavannens, Broc
-und Umgebung), 0801 (Crésuz, Cerniat und Umgebung), 0802 (Tal des
-Javroz, rechtes Ufer und linkes Ufer zwischen dem Javroz und der Strasse
-Charmey–Les Reposoirs) und 1005 (Montbovon, Grandvillard und
-Umgebung) abschiessen.
+Nr. 0505 (Plasselbschlund und Umgebung), 0506 (Höllbach und
+Umgebung), 0704 (Estavannens, Broc und Umgebung), 0801 (Crésuz,
+Cerniat und Umgebung), 0802 (Tal des Javroz, rechtes Ufer und linkes
+Ufer zwischen dem Javroz und der Strasse Charmey–Les Reposoirs) und
+1005 (Montbovon, Grandvillard und Umgebung) abschiessen.
 5 Die Abschusspläne werden vom Amt erstellt und den Jägern vor der
 Eröffnung der Herbstjagd zur Kenntnis gebracht. Auskünfte über die
 Ausführung der Abschusspläne können während der Jagd über eine
@@ -332,6 +331,7 @@ gestattet:
 – vom 1. bis 15. September 2007,
 – vom 1. bis 20. September 2008,
 mit Ausnahme der Dienstage und der Freitage.
+
 7
 
 Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
@@ -722,12 +722,12 @@ beschlagnahmt;
 – 300 Franken für eine führende Hirschkuh;
 – 200 Franken für eine führende Rehgeiss;
 – 150 Franken für ein Reh von 13 kg oder mehr anstatt eines Rehs von
-weniger als 13 kg;
-– 100 Franken für einen Rehbock anstatt einer Rehgeiss oder das
-Gegenteil; die Trophäe des Rehbocks wird beschlagnahmt;
+weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder
+umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt;
+– …
 – 20 Franken für eine zweite Fasanenhenne.
-2 Wird eine Bache, die gestreifte Frischlinge führt, erlegt, wird das Tier
-beschlagnahmt.
+2 Wird eine Bache, die gestreifte Frischlinge führt oder ein Wildschwein
+mit einem Sender oder Ortungsgerät erlegt, wird das Tier beschlagnahmt.
 3 Wird ein Gänsesäger oder eine nach dem kantonalen Recht geschützte
 Ente erlegt (namentlich: Knäckente, Schnatterente, Pfeiffente, Spiessente,
 Löffelente, Schellente), so muss das Tier einem WildhüterFischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
