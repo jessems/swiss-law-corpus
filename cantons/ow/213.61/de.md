@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.61"
 title: "Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68717/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13416"
 format: "pdf"
 ---
@@ -63,13 +63,13 @@ Depotkosten,
 3
 Bei amtlichen Verrichtungen ausserhalb des Amtslokales werden die
 Entschädigungen zusätzlich in Rechnung gestellt, wie sie sich gemäss den
-Bestimmungen über die Reise- und Verpflegungsentschädigung der
-kantonalen Beamten und Angestellten ergeben.
+Bestimmungen über die Spesenregelung für die kantonale Verwaltung
+ergeben.7
 4
 
 Entschädigungen für amtliche Tätigkeiten, die im vorliegenden Tarif nicht
 aufgeführt sind, werden nach Zeitaufwand, die Stunde zu Fr. 80.– bis 120.–,
-berechnet.7
+berechnet.8
 Art. 4
 
 Rechnung
@@ -83,7 +83,8 @@ Rechnungsstellung.
 Die Rechnungsstellung hat detailliert auf einheitlichem Formular zu
 erfolgen.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 
 Art. 5
 
@@ -107,7 +108,7 @@ Art. 6
 Depots
 
 Depots von Bargeld oder Wertpapieren sind bei der Obwaldner Kantonalbank zu errichten.
-II. Gebühren der Urkundspersonen8
+II. Gebühren der Urkundspersonen9
 Art. 7
 
 Gegenstand der Gebühr
@@ -127,8 +128,8 @@ Art. 8
 Anspruch auf die Gebühren
 
 Die Gebühren für die amtlichen Verrichtungen und der Auslagenersatz
-kommen den betreffenden Beamten zu, sofern keine andere Regelung
-besteht.
+kommen den betreffenden Urkundspersonen zu, sofern keine andere
+Regelung besteht.10
 Art. 9
 
 Bemessung der Gebühr
@@ -137,13 +138,13 @@ Bemessung der Gebühr
 Bei Gebühren innerhalb eines Rahmens bemisst sich die Gebühr nach
 angemessener Bewertung des Arbeitsaufwandes und Umfanges, der
 Bedeutung und Schwierigkeit des Geschäftes und der damit verbundenen
-Verantwortlichkeit des Urkundsbeamten.
+Verantwortlichkeit der Urkundsperson.11
 2
 
 Werden mehrere Rechtsgeschäfte in einer Beurkundung zusammengefasst, so ist die Gebühr grundsätzlich vom Rechtsgeschäft mit dem
 höchsten Ansatz zu berechnen. Zusätzlich kann für Nebengeschäfte eine
 Errichtungsgebühr von insgesamt Fr. 20.– bis 300.– in Rechnung gestellt
-werden.9
+werden.12
 3
 
 Die Gebühr ist um einen Drittel herabzusetzen, wenn die Beurkundung
@@ -155,8 +156,9 @@ vorbehalten.
 Bei Nichtzustandekommen der Beurkundung ist die aufgewendete Zeit zu
 berechnen.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-Art. 1010
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
+Art. 1013
 
 Gebührentarif
 
@@ -292,15 +294,15 @@ ZGB 682
 
 150.– bis 400.–
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-
-12.11 Begründungsakt für Stockwerkeigentum (Vertrag oder Erklärung)
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
+12.14 Begründungsakt für Stockwerkeigentum (Vertrag oder Erklärung)
 Gebühr nach Ziffer 9 (Eigentumsübertragung) aufgrund von Bodenwert und Baukosten
 13.
 14.
 15.
 
-12
+15
 
 213.61
 
@@ -390,13 +392,13 @@ OR 216/2
 
 gemäss Ziffer 9
 
-20.13 a. Grundstückkauf
+20.16 a. Grundstückkauf
 b. Vorverträge
 c. Kaufs- und Rückkaufsrechte
 über Grundstücke
 21.
 
-14
+17
 
 Tausch
 
@@ -406,7 +408,7 @@ gemäss Ziffer 9
 
 22.
 
-15
+18
 
 Schenkung von Grundstücken
 
@@ -436,8 +438,8 @@ OR 522
 
 400.–
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 25.
 
 a. Gründung einer Aktiengesellschaft
@@ -471,7 +473,7 @@ Protokolle anderer Beschlüsse
 
 150.– bis 700.–
 
-26.16 a. Gesellschaft mit beschränkter
+26.19 a. Gesellschaft mit beschränkter
 Haftung
 b. Abtretung eines Gesellschaftsanteils
 27.
@@ -517,7 +519,7 @@ Gebührenbezug
 Die Grundbuchämter beziehen für ihre Verrichtungen zuhanden des Staates
 die in dieser Verordnung festgesetzten Gebühren sowie die Vergütung der
 Auslagen.
-Art. 1217
+Art. 1220
 
 Eigentum
 
@@ -526,7 +528,7 @@ Eigentum
 Für die Übertragung des Eigentums und die Eintragung oder Übertragung
 eines selbständigen und dauernden Rechts beträgt die Gebühr eineinhalb
 Promille bis Fr. 1 000 000.– plus ein Promille vom Mehrbetrag über
-Fr. 1 000 000.–, mindestens jedoch Fr. 50.– pro Grundstück.18
+Fr. 1 000 000.–, mindestens jedoch Fr. 50.– pro Grundstück.21
 2
 Die Gebühr wird nach der Vertragssumme ohne Wert der Fahrnis
 berechnet. Wenn periodische Leistungen vereinbart sind, gilt als Wert die
@@ -538,7 +540,8 @@ wenn die Vertragssumme niedriger oder nicht angegeben ist.
 Bei Tauschverträgen und Baulandumlegungen ist die Gebühr für jedes
 beteiligte Grundstück gesondert zu beziehen.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 
 213.61
 
@@ -548,25 +551,25 @@ Bei Namensänderungen natürlicher Personen ohne Eigentumsübertragung
 beträgt die Gebühr Fr. 30.– je Eintrag. Bei Namensänderungen und
 Sitzverlegungen von Kollektiv- und Kommanditgesellschaften und
 juristischen Personen beträgt die Gebühr Fr. 60.– je Eintrag. Bei der Fusion
-von Kapitalgesellschaften ist die Gebühr nach Absatz 1 zu beziehen.19
+von Kapitalgesellschaften ist die Gebühr nach Absatz 1 zu beziehen.22
 5
 Bei der Änderung im Personenbestand von Gesamthandverhältnissen ist
 die Gebühr gemäss Absatz 1 anteilmässig zu beziehen, mindestens Fr. 20.–
-pro Person und Eintrag.20
+pro Person und Eintrag.23
 6
 
 Bei der Umwandlung von Gesamteigentum in ein anderes
 Gesamthandverhältnis oder in Miteigentum ohne Veränderung im
 Personenbestand ist die Hälfte der Gebühr gemäss Absatz 1 zu beziehen,
-mindestens Fr. 40.–.21
+mindestens Fr. 40.–.24
 7
 Bei der Begründung von unselbständigem Miteigentum beträgt die Gebühr
-Fr. 40.–.22
+Fr. 40.–.25
 
 Art. 13
 
 Stockwerkeigentum (eingeschlossen selbständiges
-Miteigentum) 23
+Miteigentum) 26
 
 1
 Für die Begründung von Stockwerkeigentum beträgt die Gebühr
@@ -574,14 +577,14 @@ Für die Begründung von Stockwerkeigentum beträgt die Gebühr
 
 Für Gebäude, die sich noch im Bau befinden, errechnet sich der
 massgebende Wert aus dem Steuerwert der Liegenschaft oder des
-Baurechtsgrundstückes und 80 Prozent des Gebäudewerts (Baukostenvoranschlag).24
+Baurechtsgrundstückes und 80 Prozent des Gebäudewerts (Baukostenvoranschlag).27
 2
 Für die Löschung eines Stockwerkeigentumsverhältnisses beträgt die
-Gebühr Fr. 100.–.25
+Gebühr Fr. 100.–.28
 3
 
 Für die Änderung der Wertquoten (Art. 712e Abs. 2 ZGB) beträgt die
-Gebühr Fr. 60.–.26
+Gebühr Fr. 60.–.29
 4
 
 Für die Übertragung von Stockwerkeigentum wird die Gebühr gemäss
@@ -592,24 +595,24 @@ Konzessionen
 
 1
 Für die Eintragung einer Wasserrechtskonzession (Art. 8 GBV) oder eines
-Bergwerks (Art. 10 GBV) beträgt die Gebühr Fr. 200.– bis 1500.–.27
+Bergwerks (Art. 10 GBV) beträgt die Gebühr Fr. 200.– bis 1500.–.30
 2
 
 Für die Übertragung eines in Absatz 1 genannten Rechts wird die Gebühr
 gemäss Art. 12 bezogen.
 3
 
-Für die Löschung eines solchen Rechts beträgt die Gebühr Fr. 100.–.28
+Für die Löschung eines solchen Rechts beträgt die Gebühr Fr. 100.–.31
 
-Art. 1529
+Art. 1532
 
 Dienstbarkeiten und Grundlasten
-a. Eintragungen und Änderungen30
+a. Eintragungen und Änderungen33
 
 1
 
 Für die Eintragung, Ergänzung oder Änderung einer Dienstbarkeit beträgt
-die Gebühr Fr. 80.–.31
+die Gebühr Fr. 80.–.34
 2
 
 Für die Eintragung, Ergänzung oder Änderung einer Grundlast beträgt die
@@ -621,21 +624,22 @@ Grundbuchblatt, bei Grunddienstbarkeiten in mehr als zwei Grundbuchblättern, so
 Art. 16
 1
 
-b. Löschungen32
+b. Löschungen35
 
 Für die Löschung einer Dienstbarkeit oder Grundlast beträgt die Gebühr
 Fr. 20.–.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 
 213.61
 
 Erfolgt die Löschung in mehr als einem Grundbuchblatt, bei
 Grunddienstbarkeiten in mehr als zwei Grundbuchblättern, zusätzlich
-Fr. 10.– pro Blatt.33
+Fr. 10.– pro Blatt.36
 2
 
-...34
+...37
 
 Art. 17
 
@@ -647,26 +651,26 @@ a. Eintragung und Löschung
 Für die Eintragung eines Grundpfandrechts beträgt die Gebühr 2 Promille
 von der Pfandsumme bis Fr. 500 000.– plus 1,5 Promille vom Mehrbetrag
 bis Fr. 1 000 000.– plus 1 Promille vom Mehrbetrag über Fr. 1 000 000.–,
-mindestens jedoch Fr. 40.–.35
+mindestens jedoch Fr. 40.–.38
 2
 Für die Eintragung eines Bauhandwerkerpfandrechts nach Art. 837 Ziff. 3
 ZGB wird die Hälfte der Gebühr gemäss Absatz 1 berechnet.
 3
 Für die Eintragung der Erhöhung der Pfandsumme wird die Gebühr
-gemäss Absatz 1 bezogen, jedoch mindestens Fr. 40.–.36
+gemäss Absatz 1 bezogen, jedoch mindestens Fr. 40.–.39
 4
 
 Für die Löschung eines Pfandrechts beträgt die Gebühr Fr. 30.–.
 
 Werden gleichzeitig mehrere Pfandrechte gelöscht, so beträgt die Gebühr
-höchstens Fr. 300.–.37
+höchstens Fr. 300.–.40
 5
 
 Bei der Umwandlung einer Pfandart in eine andere und bei der
 Auswechslung der Pfandforderung beträgt die Gebühr einen Viertel des
 Ansatzes gemäss Absatz 1. Allfällige Löschungsgebühren sind zusätzlich
 gemäss Absatz 4 zu berechnen.
-Art. 1838
+Art. 1841
 1
 
 b. Verschiedene Verrichtungen
@@ -707,16 +711,17 @@ Pfandrecht Fr. 20.–.
 
 Für die Angabe eines neuen Gläubigers im Gläubigerregister (Art. 66 GBV)
 und die Angabe des Bevollmächtigten bei Schuldbrief und Gült (Art. 51
-GBV) beträgt die Gebühr je Fr. 40.–. Die Löschung ist gebührenfrei.39
+GBV) beträgt die Gebühr je Fr. 40.–. Die Löschung ist gebührenfrei.42
 In den Gebühren für die Eintragungen im Hauptbuch sind die
 entsprechenden Änderungen im Pfandtitel oder die Entkräftung des Titels
 inbegriffen.
 9
 
-...40
+...43
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-Art. 1941
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
+Art. 1944
 
 213.61
 
@@ -733,7 +738,7 @@ Grundpfandverschreibung (Art. 825 ZGB) beträgt die Gebühr Fr. 40.–.
 Umfasst der Auszug mehr als zwei Seiten des amtlichen Formulars, so ist
 für jede weitere volle oder angefangene Seite ein Zuschlag von Fr. 10.– zu
 erheben.
-Art. 2042
+Art. 2045
 1
 
 Vormerkungen
@@ -766,7 +771,7 @@ Absatz 2 bezogen.
 Grundlage für die Berechnung bildet die vereinbarte Gegenleistung. Bei
 zeitlich wiederkehrenden Leistungen wird die Gebühr von der Summe der
 Entschädigungen, jedoch höchstens vom zwanzigfachen Betrag einer
-Jahresleistung, berechnet.43
+Jahresleistung, berechnet.46
 4
 
 Für die Vormerkung des Gewinnanteilsrechts nach Art. 619 ZGB bzw.
@@ -780,11 +785,11 @@ Eintragungen beträgt die Gebühr Fr. 20.–.
 Die Löschung ist gebührenfrei.
 6
 
-...44
+...47
 
 7
 
-Für die übrigen Vormerkungen beträgt die Gebühr Fr. 40.–.45
+Für die übrigen Vormerkungen beträgt die Gebühr Fr. 40.–.48
 
 8
 Muss eine Vormerkung auf mehr als drei Grundbuchblättern gemacht
@@ -800,10 +805,10 @@ die Hälfte der Gebühr gemäss Absatz 2 bezogen.
 10
 
 Bei der Übertragung eines Kaufsrechts wird die Gebühr gemäss Absatz 1
-bezogen.46
+bezogen.49
 11
 Für übrige Änderungen einer
-Vormerkungsgebühren bezogen.47
+Vormerkungsgebühren bezogen.50
 12
 
 Vormerkung
@@ -821,8 +826,9 @@ Für die Löschung einer Vormerkung beträgt die Gebühr Fr. 10.–.
 Löschungen, die der Grundbuchverwalter von Amtes wegen vornimmt, sind
 gebührenfrei.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-Art. 2148
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
+Art. 2151
 
 213.61
 
@@ -836,7 +842,7 @@ Ist die Anmerkung der Zugehör in die Pfandtitel einzutragen, so ist für jeden
 Titel ein Zuschlag von Fr. 5.– zu erheben.
 2
 
-Für alle übrigen Anmerkungen beträgt die Gebühr Fr. 40.–.49
+Für alle übrigen Anmerkungen beträgt die Gebühr Fr. 40.–.52
 
 3
 
@@ -849,7 +855,7 @@ Fr. 10.–.
 
 Löschungen, die der Grundbuchverwalter von Amtes wegen vornimmt, sind
 gebührenfrei.
-Art. 2250
+Art. 2253
 
 Verschiedene Eintragungen und Verrichtungen
 
@@ -886,13 +892,13 @@ eine halbe Stunde, so ist die Gebühr nach Art. 3 Abs. 4 zu berechnen.
 2
 
 Bei Grundbuchauszügen beträgt die Gebühr pro Auszug Fr. 30.–. Ab dritter
-Seite ist ein Zuschlag von Fr. 10.– pro Seite zu berechnen.51
+Seite ist ein Zuschlag von Fr. 10.– pro Seite zu berechnen.54
 3
 
 Für Schreiben, Bescheinigungen und Abschriften, je nach Zeit- und
 Arbeitsaufwand, beträgt die Gebühr Fr. 10.– bis 200.–.
 Mitteilungen und Auskünfte, welche die kantonalen Amtsstellen und die
-Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.52
+Gemeinden für die Erledigung ihrer Aufgaben benötigen, sind gebührenfrei.55
 Art. 24
 
 Aufbewahrung von Geld und Pfandtiteln
@@ -911,7 +917,7 @@ bis
 Fr. 10 000.–
 über Fr. 10 000.– bis 200 000.–
 über Fr. 200 000.–
-Bei Titellöschung entfällt die Gebühr.53
+Bei Titellöschung entfällt die Gebühr.56
 
 Fr. 10.–
 Fr. 20.–
@@ -923,8 +929,8 @@ Pfandtiteln
 
 und
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
-
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 Art. 25
 
 213.61
@@ -938,17 +944,17 @@ a. für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zur Ab
 (Art. 954 Abs. 2 ZGB) und für Eintragungen von Grundpfandrechten zur
 Sicherung von Investitionskrediten sowie Betriebshilfedarlehen und
 -bürgschaften (Art. 24 der Verordnung über Investitionskredite und
-Betriebshilfe in der Landwirtschaft54);55
+Betriebshilfe in der Landwirtschaft57);58
 b. für Eintragungen, die infolge einer Kantons- oder Gemeindegrenzenregulierung notwendig werden;
 c. für Rechtsgeschäfte des Kantons und der Gemeinden;
 d. für Eintragungen betreffend Umkartierungen, Flächenkorrekturen durch
-Geometer, Grundstückschätzungen usw.56
+Geometer, Grundstückschätzungen usw.59
 2
 
 Bei einer Enteignung nach eidgenössischem Recht dürfen für den
 Eigentumsübergang nur Kanzleigebühren bezogen werden.
-IV. Gebühren für Grundstückschätzungen57
-Art. 2658
+IV. Gebühren für Grundstückschätzungen60
+Art. 2661
 
 Schätzungsgebühren
 
@@ -981,7 +987,7 @@ Objekte zu 50 Prozent erhoben.
 
 Besondere Aufträge werden gemäss den tatsächlichen Kosten berechnet.
 
-Art. 2759
+Art. 2762
 
 Rechnungstellung
 
@@ -989,12 +995,13 @@ Die Rechnungstellung erfolgt durch die kantonale Steuerverwaltung
 zugunsten der Finanzverwaltung, welche das Inkasso besorgt und die
 Rechnung führt.
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 
 213.61
 
 V. Schlussbestimmungen
-Art. 2860
+Art. 2863
 
 Beschwerderecht
 
@@ -1019,19 +1026,19 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a. der Gebührentarif für Urkundsbeamte, Grundbuchverwalter und
 Landwürdiger vom 3. Januar 1921 mit den Änderungen vom 26. Oktober
-1922 und 21. Juni 195861;
+1922 und 21. Juni 195864;
 b. Art. 4 der Verordnung über die Einführung des neuen eidgenössischen
-Bürgschaftsrechts vom 22. Juni 194262;
+Bürgschaftsrechts vom 22. Juni 194265;
 c. Art. 53 bis 63 der Verordnung zum kantonalen Einführungsgesetz des
-schweizerischen Zivilgesetzbuches vom 16. Dezember 191163;
+schweizerischen Zivilgesetzbuches vom 16. Dezember 191166;
 d. Art. 37 Abs. 3 der Verordnung über die Einführung des Bundesgesetzes
-über das Obligationenrecht vom 4. April 193864.
+über das Obligationenrecht vom 4. April 193867.
 Art. 31
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.65
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.68
 
 2
 
@@ -1053,40 +1060,40 @@ Die Gebührenansätze dieser Verordnung gelten für alle neuen Rechtsgeschäfte.
 13
 14
 15
-16
-17
 
 Geändert durch Art. 28 Bst. a der Schätzungs- und Grundpfandverordnung vom 3. Juli
 1986
 LB XVII, 232; geändert durch die Beurkundungsverordnung vom 19. Dezember 1980,
-in Kraft seit 1. März 1981 (LB XVII, 313), den Nachtrag vom 18. Oktober 1985, in Kraft
-seit 1. Januar 1986 (LB XIX, 263), die Schätzungs- und Grundpfandverordnung vom
-3. Juli 1986, in Kraft seit 1. Januar 1989 (LB XIX, 326), den Nachtrag vom 25. März
-1993, in Kraft seit 1. Juli 1993 (LB XXII, 222), den Nachtrag vom 19. Oktober 1995, in
-Kraft seit 1. Januar 1996 (LB XXIII, 446), das Gesetz über das Entlastungsprogramm
-(GAP) für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005
-(ABl 2004, 1486), und die Verordnung über die amtliche Schätzung der Grundstücke
-und das Grundpfandrecht (Schätzungs- und Grundpfandverordnung) vom 26. Oktober
-2006, in Kraft seit 1. Januar 2007 (ABl 2006, 1574)
+in Kraft seit 1. März 1981 (LB XVII, 313), Nachtrag vom 18. Oktober 1985, in Kraft seit
+1. Januar 1986 (LB XIX, 263), die Schätzungs- und Grundpfandverordnung vom 3. Juli
+1986, in Kraft seit 1. Januar 1989 (LB XIX, 326), Nachtrag vom 25. März 1993, in Kraft
+seit 1. Juli 1993 (LB XXII, 222), Nachtrag vom 19. Oktober 1995, in Kraft seit 1. Januar
+1996 (LB XXIII, 446), das Gesetz über das Entlastungsprogramm (GAP) für den
+Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (ABl 2004, 1486),
+die Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandverordnung) vom 26. Oktober 2006, in Kraft seit
+1. Januar 2007 (ABl 2006, 1574), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 GDB 101
 SR 210
 GDB 210.1
 Fassung gemäss Art. 28 Bst. a der Schätzungs- und Grundpfandverordnung vom
 26. Oktober 2006
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 8.)
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 18. Oktober 1985
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 8.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 8.)
 Geändert durch Nachtrag vom 25. März 1993
 Fassung gemäss Nachtrag vom 25. März 1993
 Fassung gemäss Nachtrag vom 18. Oktober 1985
 Fassung gemäss Nachtrag vom 18. Oktober 1985
-Fassung vom 29. Februar 1980
-Fassung vom 29. Februar 1980
-Fassung vom 29. Februar 1980
-Fassung vom 29. Februar 1980
-Fassung gemäss Nachtrag vom 18. Oktober 1985
 
-V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
+Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren
 
+16
+17
 18
 19
 20
@@ -1135,9 +1142,17 @@ V über die Beurkundungs-, Grundbuch- und Schätzungsgebühren
 63
 64
 65
+66
+67
+68
 
 213.61
 
+Fassung vom 29. Februar 1980
+Fassung vom 29. Februar 1980
+Fassung vom 29. Februar 1980
+Fassung vom 29. Februar 1980
+Fassung gemäss Nachtrag vom 18. Oktober 1985
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
