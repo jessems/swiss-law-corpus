@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/11457/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/11459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2976"
 format: "pdf"
 ---
@@ -113,7 +113,7 @@ In der Volksabstimmung vom 25. September 1988 angenommen.
 GS 29.276, SGS 100
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
@@ -180,7 +180,7 @@ SGS 170
 Fassung vom 22. Februar 2001 (GS 34.186), in Kraft seit 1. April 2002.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 175
 
@@ -331,7 +331,7 @@ einzutreten.2
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 19
 Eröffnung
@@ -441,7 +441,7 @@ GS 32.1008, SGS 150
 GS 33.289, SGS 400
 GS 33.289, SGS 400
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 21
 Kostenvorschuss
@@ -516,12 +516,12 @@ der nach dem Grundsatz der Gesamtkostendeckung zu berechnen ist.
 Die nach dem Kostendeckungsprinzip berechnete Gebührenhöhe kann innerhalb des Gebührenrahmens, unter Berücksichtigung des privaten sowie des öffentlichen Interesses an der Verwaltungshandlung, erhöht oder ermässigt werden. In ausserordentlichen Fällen kann eine Gebühr erhoben werden, die den
 Gebührenrahmen um höchstens die Hälfte überschreitet.
 5
-Aufwandgebühren und Auslagen können ganz oder teilweise erlassen werden,
-wenn ein finanzieller Härtefall vorliegt, oder wenn diese unter Würdigung der
-gesamten Umstände als zu hoch erscheinen.2
+Aufwandgebühren und Auslagen über 500 Fr. können bis maximal auf diesen
+Betrag erlassen werden, wenn ein finanzieller Härtefall vorliegt oder wenn diese
+unter Würdigung der gesamten Umstände als zu hoch erscheinen.2
 6
-Promillegebühren können ganz oder teilweise erlassen werden, wenn ein
-finanzieller Härtefall vorliegt.3
+Das Gesuch muss innert 60 Tagen seit Erlass der Verfügung, bei Weiterzug
+innert 30 Tagen seit Rechtskraft der Verfügung gestellt werden.3
 1
 
 175
@@ -584,10 +584,10 @@ Dem Begehren um Erlass einer Verfügung ist zu entsprechen, wenn ein schutz1
 3
 
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
-Ergänzung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
+Fassung vom 16. November 2006 (GS 36.203), in Kraft seit 1. August 2007.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 28
 Beschwerde gegen Zwischenverfügungen
@@ -673,7 +673,7 @@ Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 Fassung vom 7. Februar 2002 (GS 34.511), in Kraft seit 1. Januar 2003.
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 175
 
@@ -786,7 +786,7 @@ Zusammen mit ihrer Vernehmlassung reicht die Vorinstanz die Akten ein.
 
 Fassung vom 10. Juni 2004 (GS 35.295), in Kraft seit 1. Januar 2005.
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 175
 
@@ -922,7 +922,7 @@ Zur Beschwerde ist berechtigt, wer durch die Untätigkeit der Behörde berührt 
 und ein schutzwürdiges Interesse am Erlass der Verfügung hat.
 3
 Die Beschwerde wegen Rechtsverweigerung und Rechtsverzögerung ist an
-keine Frist gebunden; im übrigen sind die Vorschriften über das Beschwerde78 - 1.1.2007
+keine Frist gebunden; im übrigen sind die Vorschriften über das Beschwerde79 - 1.9.2007
 
 1
 
@@ -1073,7 +1073,7 @@ GS 24.293, SGS 180
 GS 29.690
 GS 25.427, SGS 331
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 1 GS 29.694
 2 GS 27.690, SGS 350
@@ -1151,7 +1151,7 @@ Das Gesetz vom 21. Mai 195315 über die Beitragsleistungen an Umbauten und
 14 GS 29.699
 15 GS 20.620, SGS 843
 
-78 - 1.1.2007
+79 - 1.9.2007
 
 § 66
 Änderung des Feuerschutzgesetzes
@@ -1223,4 +1223,4 @@ GS 29.702
 GS 21.303
 Vom Regierungsrat am 4. Oktober 1988 auf den 1. Januar 1989 in Kraft gesetzt.
 
-78 - 1.1.2007
+79 - 1.9.2007
