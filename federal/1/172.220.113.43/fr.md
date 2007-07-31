@@ -4,8 +4,8 @@ sr: "172.220.113.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/245"
 title: "Ordonnance du Conseil des EPF du 11 avril 2002 concernant le remboursement des frais dans le domaine des EPF"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/245/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-245-20020501-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/245/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-245-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dans le domaine des EPF
 
 172.220.113.43
 
-du 11 avril 2002 (Etat le 9 juillet 2002)
+du 11 avril 2002 (Etat le 1er août 2007)
 
 Le Conseil des écoles polytechniques fédérales (Conseil des EPF),
 vu les art. 15 et 37, al. 3, de la loi du 24 mars 2000 sur le personnel
@@ -24,20 +24,19 @@ vu l’art. 2, al. 2, de l’ordonnance-cadre LPers du 20 décembre 20002,
 vu l’art. 44, al. 2, de l’ordonnance du 15 mars 2001 sur le personnel pour
 le domaine des EPF3,
 arrête:
-
 Art. 1
 
 Principes
 
-1 Les collaborateurs du domaine des EPF peuvent se faire rembourser les frais at-
+1 Les collaborateurs du domaine des EPF peuvent se faire rembourser les frais
 
-testés qu’ils engagent pour les besoins de leur activité professionnelle, en particulier
-en dehors de leur lieu de travail habituel.
+attestés qu’ils engagent pour les besoins de leur activité professionnelle, en particulier en dehors de leur lieu de travail habituel.
 2 Le remboursement est opéré selon les critères suivants: dépense raisonnable, souci
+
 d’économie, temps investi, respect de l’environnement.
 3 Les principes du remboursement des frais s’appliquent quelle que soit l’origine des
-fonds.
 
+fonds.
 Art. 2
 
 Repas
@@ -81,9 +80,11 @@ Art. 4
 
 Transport
 
-1 En règle générale, le collaborateur en déplacement doit utiliser les transports pu-
+1 En
 
-blics.
+règle générale, le collaborateur en déplacement doit utiliser les transports
+publics.
+
 2 Les frais de transport sont remboursés au coût réel, sur la base de l’offre la plus
 
 avantageuse.
@@ -120,15 +121,18 @@ Compétences
 
 l’exécution de la présente ordonnance.
 2 Ils en fixent au besoin les modalités d’application.
-3 Les
+3 Les organes de contrôle internes des EPF et des établissements de recherche veil-
 
-organes de contrôle internes des EPF et des établissements de recherche
-veillent à l’application correcte des présentes règles. L’inspection des finances du
-Conseil des EPF procède à un contrôle subsidiaire.
+lent à l’application correcte des présentes règles. L'audit interne4 du Conseil des EPF
+procède à un contrôle subsidiaire.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2002.
+4
 
 2
+
+Nouvelle expression selon le ch. II let. c de l'O du Conseil des EPF du 4 juillet 2007
+(RO 2007 3481).
