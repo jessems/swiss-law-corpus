@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.111"
 title: "Ausführungsbestimmungen über die Ehe- und Familienberatungsstelle"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/67759/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13208"
 format: "pdf"
 ---
@@ -29,13 +29,11 @@ Als Ehe- und Familienberatungsstelle des Kantons Obwalden im Sinne von
 Art. 171 ZGB5 werden die Beratungsstellen des interkonfessionellen Vereins
 für Ehe- und Lebensberatung Luzern bezeichnet.
 2
-
 Diese Stellen sind gleichzeitig auch Schwangerschaftsberatungsstellen des
 Kantons Obwalden im Sinne des Bundesgesetzes über Schwangerschaftsberatungsstellen6.
-
 3
 
-Als kantonale Verbindungsstelle wird das Fürsorgedepartement bezeichnet.
+Als kantonale Verbindungsstelle wird das Sicherheits- und Gesundheitsdepartement bezeichnet.7
 Art. 2
 
 Kostenlose Beratung
@@ -53,7 +51,7 @@ Art. 3
 Geheimhaltungspflicht
 
 Die im Zusammenhang mit der Ehe- und Familienberatung tätigen Personen
-unterstehen der Geheimhaltungspflicht nach Art. 4 der Sozialhilfeverordnung7.
+unterstehen der Geheimhaltungspflicht nach Art. 4 der Sozialhilfeverordnung8.
 Art. 4
 
 Inkrafttreten
@@ -62,17 +60,23 @@ Die Ausführungsbestimmungen treten rückwirkend ab 1. Januar 1988 in
 Kraft.
 
 1
+
 2
 3
 4
 5
 6
 7
+8
 
-LB XX, 184
+LB XX, 184; geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
 SR 210 (AS 1986, 122)
 SR 857.5
-LB XVIII, 273
+GDB 870.11
 SR 210
 SR 857.5
-LB XVIII, 273
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 23.)
+GDB 870.11
