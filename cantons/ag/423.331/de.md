@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.331"
 title: "Verordnung über die Promotion und den Abschluss an den Fachmittelschulen"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/4063/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/4065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1184"
 format: "pdf"
 ---
@@ -283,9 +283,9 @@ Verstösse gegen
 die Prüfungsordnung
 
 § 18
-Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung auf Antrag der Abschlussprüfungskommission durch den Erziehungsrat für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor
-Beginn der Prüfung von der Schulleitung darauf aufmerksam zu
-machen. 1)
+Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung auf Antrag der Abschlussprüfungskommission durch das Departement Bildung, Kultur und Sport für ungültig erklärt. Die Kandidatinnen
+und Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf
+aufmerksam zu machen. 1)
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden,
 sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch
@@ -313,21 +313,18 @@ Stimme.
 2
 Die Prüfungskommission ist insbesondere zuständig für:
 a) die Leitung und Überwachung der Prüfungen;
-b) die Ernennung der Fachexpertinnen und Fachexperten;
-1) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
+1) Fassung
 
-2006 (AGS 2006 S. 8).
+gemäss Ziff. II. 2. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 72).
 2) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
 2006 (AGS 2006 S. 8).
 3) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
 2006 (AGS 2006 S. 8).
 4) Fassung des Einleitungssatzes gemäss Verordnung vom 21. Dezember 2005, in
-
 Kraft seit 1. März 2006 (AGS 2006 S. 8).
 5) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
 2006 (AGS 2006 S. 8).
 
 6
@@ -336,10 +333,12 @@ V Promotion und Abschluss FMS
 
 423.331
 
+b)
 c)
 d)
 e)
 
+die Ernennung der Fachexpertinnen und Fachexperten;
 das Festlegen der Anlage der Prüfungen;
 die Genehmigung der Themen und Aufgaben der Fachprüfungen;
 das Festlegen der zulässigen Hilfsmittel für die schriftlichen und
@@ -396,17 +395,17 @@ und Antrag
 
 V Promotion und Abschluss FMS
 
-§ 23
+§ 23 1)
 1
-Die Abschlussprüfungskommission setzt die Abschlussnoten fest und
-stellt dem Erziehungsrat Antrag auf Bestehen bzw. Nichtbestehen des
-Abschlusses. 1)
+Die Abschlussprüfungskommission setzt die Prüfungsnoten fest und
+stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen
+beziehungsweise Nichtbestehen des Abschlusses.
 2
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet
-mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an den
-Erziehungsrat haben.
-§ 24
+mit dem Hinweis, dass sie die Möglichkeit einer Stellungnahme an das
+Departement haben.
 
+§ 24
 Bestehensnormen
 
 Der Abschluss ist bestanden, wenn in den Abschlussfächern 2)
@@ -418,8 +417,7 @@ b) nicht mehr als 3 Noten unter 4 erzielt wurden.
 Entscheid
 
 § 25 3)
-Der Erziehungsrat entscheidet über das Bestehen des Abschlusses und
-stellt den Fachmittelschulausweis aus.
+Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des Abschlusses und stellt den Fachmittelschulausweis aus.
 
 Übertritt ans
 Gymnasium
@@ -436,24 +434,22 @@ Dispensation
 Schülerinnen und Schüler, welche den Abschluss im ersten Versuch
 nicht bestehen, müssen bei einem zweiten Versuch das letzte Schuljahr
 und die Abschlussprüfung wiederholen. 5)
-2
-Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen
-Fächern dispensieren lassen, in welchen sie beim ersten Versuch min1
 
-1) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
+1
 
-2006 (AGS 2006 S. 8).
+1) Fassung
+
+gemäss Ziff. II. 2. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 72).
 2) Fassung des Einleitungssatzes gemäss Verordnung vom 21. Dezember 2005, in
-
 Kraft seit 1. März 2006 (AGS 2006 S. 8).
-3) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
-2006 (AGS 2006 S. 8).
+3) Fassung gemäss Ziff. II. 2. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 72).
 4) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
 2006 (AGS 2006 S. 8).
 5) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
-
 2006 (AGS 2006 S. 8).
 
 8
@@ -462,14 +458,17 @@ V Promotion und Abschluss FMS
 
 423.331
 
-destens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten
+2
+Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen
+Fächern dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten
 Versuch.
 3
 Eine dritte Abschlussprüfung ist nicht gestattet. 1)
+
 § 28 2)
 1
-Der Fachmittelschulausweis wird vom Erziehungsrat ausgestellt, wenn Fachmittelschulder Abschluss bestanden und die selbständige Arbeit erstellt und präsen- ausweis
-tiert worden ist.
+Der Fachmittelschulausweis wird vom Departement Bildung, Kultur und FachmittelschulSport ausgestellt, wenn der Abschluss bestanden und die selbständige ausweis
+Arbeit erstellt und präsentiert worden ist. 3)
 2
 Der Fachmittelschulausweis enthält:
 a) die Überschrift «Kanton Aargau» und die Bezeichnung der Schule;
@@ -480,19 +479,10 @@ d) die Angabe der Zeit, während der die Absolventin bzw. der Absolvent die aarg
 e) das Berufsfeld;
 f) die Abschlussnoten der Abschlussfächer nach § 21;
 g) das Thema und die Bewertung der selbständigen Arbeit;
-h) den Ort, das Datum und die Unterschrift der Präsidentin bzw. des
-Präsidenten des Erziehungsrates, der Sekretärin bzw. des Sekretärs
-des Erziehungsrates und der Rektorin bzw. des Rektors der Schule.
+h) 4) den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des Departements und der Rektorin beziehungsweise des Rektors der Schule.
 3
 Zusätzlich werden im Fachmittelschulausweis die Noten der in der
 3. Klasse besuchten Freifächer aufgeführt.
-
-E. Übergangs- und Schlussbestimmungen
-§ 29
-Die Verordnung über die Diplomprüfung der Abteilung Administra- Aufhebung
-tion/Verkehr der Diplommittelschule Aarau vom 21. September 1992 3) bisherigen Rechts
-und die Verordnung über die Diplomprüfung der Abteilung Administration/Verkehr der Diplommittelschule Wettingen vom 21. September
-1992 4) werden aufgehoben.
 
 1) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
 
@@ -500,22 +490,35 @@ und die Verordnung über die Diplomprüfung der Abteilung Administration/Verkehr
 2) Fassung gemäss Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
 
 2006 (AGS 2006 S. 8).
-3) AGS Bd. 14 S. 127, 395 (SAR 423.351)
-4) AGS Bd. 14 S. 134, 395 (SAR 423.352)
+gemäss Ziff. II. 2. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 72).
+4) Fassung gemäss Ziff. II. 2. der Verordnung über die Promotion und die
+Maturität an den Mittelschulen (Maturitätsverordnung) vom 2. Mai 2007, in
+Kraft seit 1. August 2007 (AGS 2007 S. 72).
+3) Fassung
 
 9
 
 423.331
+
+V Promotion und Abschluss FMS
+
+E. Übergangs- und Schlussbestimmungen
+
+Aufhebung
+bisherigen Rechts
 
 Übergangsbestimmungen
 
 Publikation und
 Inkrafttreten
 
-V Promotion und Abschluss FMS
-
+§ 29
+Die Verordnung über die Diplomprüfung der Abteilung Administration/Verkehr der Diplommittelschule Aarau vom 21. September 1992 1)
+und die Verordnung über die Diplomprüfung der Abteilung Administration/Verkehr der Diplommittelschule Wettingen vom 21. September
+1992 2) werden aufgehoben.
 § 30
-1
 Für Schülerinnen und Schüler, die vor dem Inkrafttreten dieser Verordnung die Ausbildung begonnen haben, gelten die Bestimmungen des
 bisherigen Rechts. Vorbehalten bleiben die Absätze 2–4.
 2
@@ -534,13 +537,23 @@ ersten Versuch mindestens die Note 5 erzielt haben.
 5
 Schülerinnen und Schülern, welche bis zum Schuljahr 2006/2007 die
 Ausbildung im altrechtlichen Bereich Gesundheit und Soziales abschliessen, wird ein Diplomausweis nach bisherigem Recht und zusätzlich ein
-Fachmittelschulausweis für den Bereich Gesundheit ausgestellt. 1)
+Fachmittelschulausweis für den Bereich Gesundheit ausgestellt. 3)
+1
+
 § 31
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. August 2001 in Kraft.
 
-1) Eingefügt durch Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
+1) AGS Bd. 14 S. 127, 395 (SAR 423.351)
+2) AGS Bd. 14 S. 134, 395 (SAR 423.352)
+3) Eingefügt durch Verordnung vom 21. Dezember 2005, in Kraft seit 1. März
 
 2006 (AGS 2006 S. 8).
 
 10
+
+V Promotion und Abschluss FMS
+
+423.331
+
+11
