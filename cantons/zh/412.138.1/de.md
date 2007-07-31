@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.138.1"
 title: "Reglement über den Abschluss Sekundarstufe I für Erwachsene"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/412.138.1-048.html"
+version: "2007-08-01"
+source: "https://zh.odat.ch/cc/412.138.1-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23127"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,60 +18,66 @@ Der Bildungsrat beschliesst:
 
 ###### § 1 Prüfung
 
-Für den Nachweis eines auf dem zweiten Bildungsweg erworbenen Abschlusses Sekundarstufe I für Erwachsene werden Prüfungen durchgeführt.
+<sup>1</sup> Für den Nachweis eines auf dem zweiten Bildungsweg erworbenen Abschlusses Sekundarstufe I für Erwachsene werden Prüfungen durchgeführt.
 
-Die Prüfungen finden in der Regel einmal jährlich statt.
+<sup>2</sup> Die Prüfungen finden in der Regel einmal jährlich statt.
 
-###### § 2 Zulassung
+###### § 2[^2] Zulassung
 
-Die Kandidatinnen und Kandidaten müssen das 18. Altersjahr im Jahr der Prüfung vollendet haben.
+Die Kandidatinnen und Kandidaten müssen in der Regel das achtzehnte Altersjahr im Jahr der Prüfung vollendet haben.
 
-###### § 3 Leistungsstufen
+###### § 3[^2] Leistungsstufen
 
-Die Prüfungen basieren auf dem System der gegliederten Sekundarschule.
+<sup>1</sup> Die Prüfungen basieren auf dem System der Oberstufe. Sie können auf zwei verschiedenen Leistungsstufen abgelegt werden, den Leistungsstufen A und B.
 
-Die Prüfungen können auf zwei verschiedenen Leistungsstufen, entweder auf der Leistungsstufe E (erweiterte Anforderungsstufe) oder der Leistungsstufe G (grundlegende Anforderungsstufe) abgelegt werden. Dazu können zwei der drei Fächer Mathematik, Französisch oder Englisch auf der anderen Leistungsstufe abgelegt werden.
+<sup>2</sup> Bei zwei der drei Fächer Mathematik, Französisch und Englisch kann die Leistungsstufe frei gewählt werden.
 
-###### § 4 Prüfungsfächer Leistungsstufe E
+###### § 4[^2] Prüfungsfächer Leistungsstufe A
 
-Die Prüfungen auf der Leistungsstufe E für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
+Die Prüfungen der Leistungsstufe A für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
 
 - Arithmetik/Algebra, schriftlich,
 - Geometrie, schriftlich,
 - Deutsch, schriftlich und mündlich,
 - Geografie, mündlich,
 - Geschichte, mündlich,
-- Naturkunde, mündlich (Biologie oder Physik oder Chemie),
+- Naturkunde, mündlich (zwei der drei Fächer Biologie, Physik, Chemie),
 - Französisch, schriftlich und mündlich,
 - Englisch, schriftlich und mündlich.
 
-###### § 5 Prüfungsfächer Leistungsstufe G
+###### § 5[^2] Prüfungsfächer Leistungsstufe B
 
-Die Prüfungen auf der Leistungsstufe G für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
+Die Prüfungen der Leistungsstufe B für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
 
-- Arithmetik und Algebra, schriftlich,
+- Arithmetik/Algebra, schriftlich,
 - Geometrie, schriftlich,
 - Deutsch, schriftlich und mündlich,
 - Geografie, mündlich,
 - Geschichte, mündlich,
-- Naturkunde, mündlich (Biologie oder Physik oder Chemie),
-- Französisch und Englisch: Wahlpflicht einer der vier nachfolgenden Varianten Variante 1: Französisch schriftlich, Englisch schriftlich Variante 2: Französisch mündlich, Englisch mündlich Variante 3: Französisch schriftlich, Englisch mündlich Variante 4: Französisch mündlich, Englisch schriftlich Jede Variante kann freiwillig mit zusätzlichen Prüfungen in Französisch und Englisch (mündlich und schriftlich) ergänzt werden.
+- Naturkunde, mündlich (zwei der drei Fächer Biologie, Physik, Chemie),
+- Französisch und Englisch: Wahlpflicht einer der vier nachfolgenden Varianten
+- Variante 1: Französisch schriftlich, Englisch schriftlich
+- Variante 2: Französisch mündlich, Englisch mündlich
+- Variante 3: Französisch schriftlich, Englisch mündlich
+- Variante 4: Französisch mündlich, Englisch schriftlich Jede Variante kann freiwillig mit zusätzlichen Prüfungen in Französisch und Englisch (mündlich oder schriftlich) ergänzt werden.
 
 ###### § 6 Dauer der Prüfungen
 
-Die schriftliche Prüfung in Arithmetik/Algebra dauert 80 Minuten, in Geometrie 40 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.
+<sup>1</sup> Die schriftliche Prüfung in Arithmetik/Algebra dauert 80 Minuten, in Geometrie 40 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.
 
-Die mündlichen Prüfungen dauern je 20 Minuten.
+<sup>2</sup> Die mündlichen Prüfungen dauern je 20 Minuten.
 
-###### § 7 Ermittlung der Noten
+###### § 7[^2] Ermittlung der Noten
 
-Die Leistungen in den Prüfungen werden mit ganzen und halben Noten bewertet.
+<sup>1</sup> Die Leistungen in den Prüfungen werden mit ganzen und halben Noten bewertet.
 
-Das Gesamtergebnis ist das ungerundete Mittel aus den nachfolgend aufgezählten acht Fachnoten: Arithmetik/Algebra; Geometrie; Deutsch; Französisch; Englisch; Geografie; Geschichte; Naturkunde (Biologie oder Physik oder Chemie).
+<sup>2</sup> Das Gesamtergebnis ist das ungerundete Mittel aus den nachfolgend aufgezählten neun Fachnoten: Arithmetik/Algebra, Geometrie, Deutsch, Französisch, Englisch, Geografie, Geschichte, Naturkunde (zwei Noten).
 
-Die Fachnote ist der ungerundete Mittelwert der Noten in den schriftlichen und mündlichen Prüfungen jedes Fachs.
+<sup>3</sup> Die Fachnote ist der ungerundete Mittelwert der Noten in den schriftlichen und mündlichen Prüfungen jedes Fachs.
 
-In Fächern, die nur entweder schriftlich oder mündlich geprüft wurden, gilt die erteilte Prüfungsnote als Fachnote.
+<sup>4</sup> In Fächern, die nur entweder schriftlich oder mündlich geprüft wurden, gilt die erteilte Prüfungsnote als Fachnote.
+
+<sup>5</sup> Werden auf der Leistungsstufe B gemäss § 3 Abs. 2 Prüfungen aus der Leistungsstufe A abgelegt, werden diese Noten für die zu einem späteren Zeitpunkt in der Leistungsstufe A abgelegten Prüfungen angerechnet.
 
 ###### § 8 Gewichtung der Noten
 
@@ -85,90 +91,106 @@ Der Nachweis über den Abschluss Sekundarstufe I für Erwachsene gilt als erbrac
 - die Summe der Notenabweichungen aller Fachnoten von 4 nach unten nicht grösser ist als 2,5 und
 - keine Prüfungsnote unter 2,0 erteilt wurde.
 
-###### § 10 Teilprüfung
+###### § 10[^2] Teilprüfung
 
-Die Prüfung kann in zwei Teilen abgelegt werden.
+<sup>1</sup> Die Prüfung kann in zwei Teilen abgelegt werden.
 
-Die Kandidatinnen und Kandidaten können die Fächeraufteilung für die Teilprüfungen frei wählen. Diese Aufteilung gilt auch bei der Wiederholung von Prüfungen.
+<sup>2</sup> Die Kandidatinnen und Kandidaten können die Fächeraufteilung für die Teilprüfungen frei wählen. Die gewählte Aufteilung gilt auch bei der Wiederholung von Prüfungen.
 
-###### § 11 Wiederholung
+<sup>3</sup> Ganz absolvierte Prüfungen können bei der Wiederholung aufgeteilt werden.
 
-Die Prüfungen in den Fächern mit ungenügenden Noten können frühestens am nächsten ordentlichen Prüfungstermin einmal wiederholt werden. Ein Wechsel der Leistungsstufe oder der Fächeraufteilung bei der Wiederholung ist nicht möglich.
+###### § 11[^2] Wiederholung
 
-###### § 12 Abwesenheit
+<sup>1</sup> Die Prüfungen in den Fächern mit ungenügenden Noten können frühestens am nächsten ordentlichen Prüfungstermin einmal wiederholt werden. Ein Wechsel der Leistungsstufe oder der Fächeraufteilung bei der Wiederholung ist nicht möglich.
 
-Wegen entschuldigter Abwesenheit nicht abgelegte Prüfungen können am nächsten ordentlichen Prüfungstermin absolviert werden.
+<sup>2</sup> Es gilt die Note der Wiederholung.
 
-###### § 13 Unregelmässigkeiten
+###### § 11a[^3] Prüfungserleichterungen
 
-Wenn jemand unentschuldigt nicht zur Prüfung erscheint oder unerlaubte Hilfsmittel verwendet, gilt dessen bzw. deren Prüfung als nicht bestanden. Die Prüfungen können frühestens am nächsten ordentlichen Prüfungstermin wiederholt werden.
+Anträge auf Prüfungserleichterungen (beispielsweise bei Dyskalkulie oder Legasthenie) sind bei der Anmeldung schriftlich zu stellen und mit einem ärztlichen Zeugnis oder einer anderen Bestätigung zu belegen. Nachträglich geltend gemachte Gründe werden nicht berücksichtigt.
 
-###### § 14 Ausweis
+###### § 12[^2] Abwesenheit
 
-Die erfolgreichen Absolventinnen und Absolventen erhalten von der Bildungsdirektion den Ausweis über den Abschluss auf Sekundarstufe I.
+<sup>1</sup> Wegen entschuldigter Abwesenheit nicht abgelegte Prüfungen können am nächsten ordentlichen Prüfungstermin abgelegt werden.
 
-Der Ausweis enthält die einzelnen Prüfungsnoten nach Leistungsstufen E und G aufgeteilt.
+<sup>2</sup> Die Abwesenheit von jeder Prüfung ist dem Prüfungskoordinator unverzüglich mündlich und innert 10 Tagen schriftlich zu melden. Arztzeugnisse oder andere Bestätigungen sind beizulegen.
 
-Die Absolventinnen und Absolventen von Teilprüfungen erhalten eine Bestätigung über die erzielten Noten mit Angabe der Leistungsstufen E oder G.
+###### § 13[^2] Unregelmässigkeiten
+
+Wenn jemand unentschuldigt nicht zu den Prüfungen erscheint, die Prüfungen ohne zwingende Gründe vorzeitig abbricht oder unerlaubte Hilfsmittel verwendet, gelten die Prüfungen als nicht bestanden.
+
+###### § 14[^2] Ausweis
+
+<sup>1</sup> Die erfolgreichen Absolventinnen und Absolventen erhalten von der Bildungsdirektion den Ausweis über den Abschluss auf der Sekundarstufe I.
+
+<sup>2</sup> Der Ausweis enthält die einzelnen Prüfungsnoten nach Leistungsstufen aufgeteilt.
+
+<sup>3</sup> Die Absolventinnen und Absolventen von Teilprüfungen erhalten eine Bestätigung über die erzielten Noten mit Angabe der Leistungsstufe.
 
 ###### § 15 Durchführung der Prüfungen
 
-Der Bildungsdirektion obliegt die Verantwortung für die Durchführung der Prüfungen.
+<sup>1</sup> Der Bildungsdirektion obliegt die Verantwortung für die Durchführung der Prüfungen.
 
-Sie kann eine geeignete Stelle mit der Durchführung beauftragen.
+<sup>2</sup> Sie kann eine geeignete Stelle mit der Durchführung beauftragen.
 
-Die mit der Durchführung beauftragte Stelle ist verantwortlich für das Erstellen des Organisationsplans sowie der Prüfungsaufgaben.
+<sup>3</sup> Die mit der Durchführung beauftragte Stelle ist verantwortlich für das Erstellen des Organisationsplans sowie der Prüfungsaufgaben.
 
-Die Prüfungen werden von Examinatorinnen und Examinatoren unter Beizug von Expertinnen und Experten abgenommen.
+<sup>4</sup> Die Prüfungen werden von Examinatorinnen und Examinatoren unter Beizug von Expertinnen und Experten abgenommen.
 
-Die Prüfungsnote wird gemeinsam festgesetzt.
+<sup>5</sup> Die Prüfungsnote wird gemeinsam festgesetzt.
 
-###### § 16 Aufsichtskommission
+###### § 16[^2] Aufsichtskommission
 
-Die Bildungsdirektion bestellt eine Aufsichtskommission.
-
-Die Aufsichtskommission umfasst 7 Mitglieder. Sie besteht aus mindestens je einer Vertretung
+Die Bildungsdirektion bestellt eine Aufsichtskommission. Die Aufsichtskommission umfasst 7 Mitglieder. Sie besteht aus mindestens je einer Vertretung
 
 - des Mittelschul- und Berufsbildungsamtes,
 - des Volksschulamtes,
-- der Schulsynode (je eine Vertretung der Abteilung A der dreiteiligen Sekundarschule bzw. der Stammklasse E der gegliederten Sekundarschule und der Abteilung B der dreiteiligen Sekundarschule bzw. der Stammklasse G der gegliederten Sekundarschule),
+- der Schulsynode (je eine Lehrperson der Abteilungen A und B),
 - einer Weiterbildungsinstitution,
 - einer vorbereitenden Schule,
-- einer kantonalen oder kantonal anerkannten Berufsschule/Abnehmerschule.
+- einer kantonalen oder kantonal anerkannten Berufsfachschule/ Abnehmerschule.
 
-###### § 17 Präsidium und Geschäftsordnung
+###### § 17[^2] Präsidium und Geschäftsordnung
 
-Das dem Mittelschul- und Berufsbildungsamt angehörende Mitglied übernimmt das Präsidium.
+<sup>1</sup> Das dem für die Durchführung der Prüfungen verantwortliche Amt angehörende Mitglied übernimmt das Präsidium.
 
-Im Übrigen konstituiert sich die Aufsichtskommission selbst und erlässt eine Geschäftsordnung zur Regelung ihrer Tätigkeit.
+<sup>2</sup> Im Übrigen konstituiert sich die Aufsichtskommission selbst und erlässt eine Geschäftsordnung zur Regelung ihrer Tätigkeit.
 
 ###### § 18 Aufgaben
 
-Die Aufsichtskommission legt die Prüfungsanforderungen auf der Grundlage des gültigen Lehrplanes der Volksschule fest. Die Prüfungsanforderungen werden im Lauf von zwei Jahren nach einer allfälligen Lehrplanänderung angepasst.
+<sup>1</sup> Die Aufsichtskommission legt die Prüfungsanforderungen auf der Grundlage des gültigen Lehrplanes der Volksschule fest. Die Prüfungsanforderungen werden im Lauf von zwei Jahren nach einer allfälligen Lehrplanänderung angepasst.
 
-Die Aufsichtskommission beaufsichtigt die Organisation und Durchführung der Prüfungen und entscheidet über das Bestehen der Prüfung.
+<sup>2</sup> Die Aufsichtskommission beaufsichtigt die Organisation und Durchführung der Prüfungen und entscheidet über das Bestehen der Prüfung.
 
-Die Aufsichtskommission genehmigt den Organisationsplan und die Prüfungsaufgaben.
+<sup>3</sup> Die Aufsichtskommission genehmigt den Organisationsplan und die Prüfungsaufgaben.
 
-Die Aufsichtskommission ernennt auf Antrag der mit der Durchführung beauftragten Stelle die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten.
+<sup>4</sup> Die Aufsichtskommission ernennt auf Antrag der mit der Durchführung beauftragten Stelle die Examinatorinnen und Examinatoren sowie die Expertinnen und Experten.
 
-Die Aufsichtskommission ist für die geeignete Bekanntmachung der Prüfungsdaten verantwortlich.
+<sup>5</sup> Die Aufsichtskommission ist für die geeignete Bekanntmachung der Prüfungsdaten verantwortlich.
 
-###### § 19 Gebühren
+###### § 19[^2] Gebühren
 
-Die Prüfungsgebühren für Kandidatinnen und Kandidaten mit Wohnsitz im Kanton Zürich betragen Fr. 200 für die ganze Prüfung, für eine Teilprüfung Fr. 100. Für Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz gelten die doppelten Ansätze.
+<sup>1</sup> Die Prüfungsgebühren für Kandidatinnen und Kandidaten mit Wohnsitz im Kanton Zürich betragen Fr. 300 für die ganze Prüfung und Fr. 150 für eine Teilprüfung. Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz bezahlen Fr. 500 bzw. Fr. 250.
+
+<sup>2</sup> Die Prüfungsgebühren werden bei Abwesenheit grundsätzlich nicht zurückerstattet.
+
+<sup>3</sup> Bei Abmeldung aus wichtigen Gründen bis zwei Wochen vor Prüfungsbeginn werden die eingezahlten Prüfungsgebühren zurückerstattet, abzüglich eines Unkostenbeitrages von Fr. 100.
 
 ###### § 20 Rechtspflege
 
-Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] dem Rekurs an die Bildungsdirektion.
+Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^4] dem Rekurs an die Bildungsdirektion.
 
-###### § 21 Übergangsbestimmung
+###### § 21[^2] Übergangsbestimmungen
 
-Prüfungsabsolventinnen und -absolventen sowie Repetentinnen und Repetenten, die die Prüfungen nach dem Reglement vom 6. September 1988 begonnen haben, schliessen nach diesem Reglement ab. Prüfungen nach dem Reglement vom 6. September 1988 finden letztmals im Jahr 2005 statt.
+<sup>1</sup> Die mit Beschluss des Bildungsrates vom 12. Februar 2007 geänderten §§ 3, 4, 5 und 7 werden erstmals im Jahr 2008 angewendet.
+
+<sup>2</sup> Für die Prüfungsabsolventinnen und -absolventen sowie Repetentinnen und Repetenten, welche die Ausbildung nach dem Reglement vom 20. Oktober 2003 begonnen haben, gelten bis Ende 2009 die Regelungen gemäss jenem Reglement. Die Kandidatinnen und Kandidaten können jedoch bei der Anmeldung zur Prüfung 2008 bzw. bei der Anmeldung zur Wiederholungsprüfung 2009 verlangen, dass die Regelungen gemäss Abs. 1 angewendet werden.
 
 ###### § 22 Inkrafttreten
 
 Das Reglement tritt auf den 1. Januar 2004 in Kraft und ersetzt das Reglement vom 6. September 1988.
 
 [^1]: OS 60, 1.
-[^2]: 175.2.
+[^2]: Fassung gemäss B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
+[^3]: Eingefügt durch B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
+[^4]: LS 175.2.
