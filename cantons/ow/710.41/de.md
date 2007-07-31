@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.41"
 title: "Regierungsratsbeschluss über die Anpassung des kantonalen Richtplans"
 lang: "de"
-version: "2001-03-15"
-source: "https://www.lexfind.ch/tolv/68947/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13471"
 format: "pdf"
 ---
@@ -26,19 +26,18 @@ Richtplan-Text vom 12. Dezember 2000 der kantonale Richtplan
 angepasst. Dazu werden erlassen:
 a. die als "Beschlüsse" bezeichneten grau unterlegten Texte zu den
 Sachbereichen Industrie- und Gewerbezonen sowie Luftverkehr;
-b. die in der Legende zur "Richtplan-Teilkarte Industrie- und
-Gewerbestandorte regionaler Bedeutung" als "Richtplanaussage"
-bezeichneten Vorhaben.
-2. Die Unterlagen über die Richtplananpassung können beim Amt für
-Raumordnung und Verkehr oder über das Internet eingesehen werden.
+b. die in der Legende zur "Richtplan-Teilkarte Industrie- und Gewerbestandorte regionaler Bedeutung" als "Richtplanaussage" bezeichneten Vorhaben.
+2. Die Unterlagen über die Richtplananpassung können beim kantonalen
+Amt für Wald und Raumentwicklung4 oder über das Internet eingesehen
+werden.5
 3. Dieser Beschluss tritt mit der Genehmigung durch den Kantonsrat in
 Kraft.
 
-Kantonsratsbeschluss vom 15. März 20014
+Kantonsratsbeschluss vom 15. März 20016
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 3 Buchstabe a des Baugesetzes vom 12. Juni 19945
+gestützt auf Artikel 3 Buchstabe a des Baugesetzes vom 12. Juni 19947
 sowie Artikel 2 und 3 Absatz 1 der Verordnung zum Baugesetz vom 7. Juli
-19946,
+19948,
 beschliesst:
 1. Von den Erläuterungen zur Anpassung des kantonalen Richtplans
 (Grundlagen) vom 16. Januar 2001 wird Kenntnis genommen.
@@ -48,15 +47,23 @@ beschliesst:
 Unterlagen zur Genehmigung durch den Bund beauftragt.
 
 1
+
 2
 3
 4
 5
 6
+7
+8
 
-ABl 2001, 333
-LB XXIII, 61
-LB XXIII, 88
+ABl 2001, 333; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
+GDB 710.1
+GDB 710.11
+Ursprünglich Amt für Raumordnung und Verkehr
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Regierungsratsbeschlüsse, 1.)
 ABl 2001, 334
-LB XXIII, 61
-LB XXIII, 88
+GDB 710.1
+GDB 710.11
