@@ -1,42 +1,36 @@
 ---
 jurisdiction: "BS"
 number: "446.710"
-title: "Rahmenordnung für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
+title: "Ordnung für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/10252/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/10254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2791"
 format: "pdf"
 ---
 
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
+Phil.-Nat. Fakultät: Bachelor, Master und Doktorat. O
 
 446.710
 
-Rahmenordnung für die Bachelor- und Masterstudiengänge
-sowie die Doktoratsstudien
-an der Philosophisch-Naturwissenschaftlichen Fakultät
-der Universität Basel1)
-Vom 15. Januar 2002
-Vom Universitätsrat genehmigt am 7. Februar 2002
+Ordnung für die Bachelor- und Masterstudiengänge
+sowie die Doktoratsstudien an der PhilosophischNaturwissenschaftlichen Fakultät der Universität Basel
+Vom 13. Februar 2007
+Vom Universitätsrat genehmigt am 22. März 2007
 Die Philosophisch-Naturwissenschaftliche Fakultät der Universität
-Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 15 lit. d des Universitätsstatuts vom 6. März 19962),
-die folgende Rahmenordnung3).
+Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 15 lit. d des Universitätsstatuts vom 6. März 19961),
+die folgende Ordnung.
 
-i. allgemeines
+I. Allgemeines
 Zweck und Geltungsbereich
-§ 1.4) Diese Ordnung regelt die Rahmenbedingungen für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät (im Folgenden: Fakultät)
-der Universität Basel.
+§ 1. Diese Ordnung regelt die in § 5 genannten Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät (im Folgenden: Fakultät) der Universität
+Basel.2)
 2
-Die Fakultät erlässt für jeden Studiengang eine Studienordnung.
-Diese Ordnungen werden im Kantonsblatt publiziert.
+Die Fakultät erlässt in Ergänzung zu dieser Ordnung für jeden Studiengang eine Studienordnung. Diese Ordnungen werden im Kantonsblatt publiziert.
 3
 Die Fakultät erlässt für die Doktoratsstudien eine Promotionsordnung. Diese Ordnung wird im Kantonsblatt publiziert.
-4
-Diese Ordnung gilt nicht für den gemeinsam mit der Medizinischen
-Fakultät angebotenen Doktoratsstudiengang. Dieser wird in einer separaten Ordnung geregelt.
-Verliehe Grade
-§ 2.5) Die Fakultät verleiht für ein bestandenes Bachelorstudium den
+Verliehene Grade
+§ 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium den
 Grad «Bachelor of Science».
 2
 Die Fakultät verleiht für ein bestandenes Masterstudium den Grad
@@ -48,38 +42,31 @@ Die Fakultät verleiht für ein bestandenes Doktoratsstudium den
 Grad «Doktor der Philosophie» (Dr. phil., engl. PhD).
 
 1)
-
-Titel und § 1 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam
-seit 29. 2. 2004).
-SG 440.110.
-3)
-Diese O wird nach Erlass der Richtlinien der SUK zur Umsetzung der Bologna-Deklaration an den Schweizer Universitäten entsprechend angepasst.
-4)
-§ 1: Siehe Fussnote 1.
-5)
-§ 2: Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003
-(wirksam seit 29. 2. 2004); Abs. 4 beigefügt durch denselben Beschluss.
 2)
 
+SG 440.110.
+Ausgenommen sind die in § 5 ebenfalls genannten Spezialisierten Masterstudiengänge.
+
 1
-1. 10. 2005 71
+1. 10. 2007 77
 
 446.710
 
 Fakultäten
 
 Umfang der Studiengänge
-§ 3.6) Für das Bestehen des Bachelorstudiums sind insgesamt 180
-Kreditpunkte zu erwerben, davon mindestens 12 Kreditpunkte aus
-Modulen und Lehrveranstaltungen anderer Disziplinen. Dies entspricht einer Regelstudienzeit von drei Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+§ 3. Für das Bestehen des Bachelorstudiums sind insgesamt 180 Kreditpunkte zu erwerben. Dies entspricht einer Regelstudienzeit von drei
+Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer
+entsprechend.
 2
 Für das Bestehen des Masterstudiums sind zusätzlich zum Bachelor
-je nach jeweiligem Studiengang zwischen 90 und 120 Kreditpunkte zu
-erwerben. Dies entspricht einer Regelstudienzeit von eineinhalb bis
-zwei Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+je nach Studiengang zwischen 90 und 120 Kreditpunkte zu erwerben.
+Dies entspricht einer Regelstudienzeit von eineinhalb bis zwei Jahren.
+Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
 3
-Die Berechnung der Kreditpunkte richtet sich nach dem europäischen European Credit Transfer System ECTS. Die Anzahl Kreditpunkte (KP) pro Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden
-studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
+Die Berechnung der Kreditpunkte richtet sich nach dem European
+Credit Transfer System ECTS. Die Anzahl Kreditpunkte (KP) pro
+Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
 4
 Der Erwerb der anrechenbaren Kreditpunkte ist in der jeweiligen
 Studienordnung geregelt.
@@ -91,61 +78,55 @@ Für das Bestehen des Doktoratsstudiums sind der Abschluss von individuell verei
 von der Fakultät angenommenen Dissertation und ein bestandenes
 mündliches Doktoratsexamen vorzuweisen. Näheres regelt die Promotionsordnung.
 Zulassung zum Studium
-§ 4.7) Die Voraussetzungen und das Verfahren für die Zulassung zum
+§ 4. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind in der Studierenden-Ordnung der Universität Basel geregelt.
 2
-Die Zulassung zu Masterstudiengängen erfordert grundsätzlich den
-Nachweis eines Bachelorgrades von 180 Kreditpunkten.
+Die Zulassung zum Masterstudium setzt grundsätzlich einen Bachelorabschluss im Umfang von 180 Kreditpunkten voraus, welche an
+einer von der Universität Basel anerkannten Hochschule erworben
+wurden.
 3
-Die Zulassung zu den Doktoratsstudien erfordert grundsätzlich den
-Nachweis eines Mastergrades von mindestens 270 Kreditpunkten bzw.
-ein Fachdiplom.
+Die Zulassung zu den Doktoratsstudien setzt grundsätzlich den
+Nachweis eines anerkannten universitären Mastergrades im Umfang
+von mindestens 270 Kreditpunkten voraus, welche an einer von der
+Universität Basel anerkannten Hochschule erworben wurden.
 4
 Zuständig für die Anerkennung von auswärtigen Studienabschlüssen
 ist die Prüfungskommission.
 5
 Zuständig für die Anrechnung einzelner Studienleistungen sind die
 für den jeweiligen Studiengang zuständigen Gremien.
-
-6)
-
-7)
+6
+Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen universitären Hochschule werden zu den universitären konsekutiven Master-Studiengängen in der entsprechenden Studienrichtung ohne zusätzliche Anforderungen zugelassen.
 
 2
 
-§ 3: Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003
-(wirksam seit 29. 2. 2004); Abs. 6 beigefügt durch denselben Beschluss.
-§ 4: Abs. 3–9 in der Fassung des Fakultätsbeschlusses resp. eingefügt durch den
-Fakultätsbeschluss vom 16. 12. 2003 (wirksam seit 29. 2. 2004); dadurch wurden
-die bisherigen Abs. 6 und 7 zu Abs. 10 und 11.
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
 446.710
 
-6
-
-Die Zulassung zu den Master- und Doktoratsstudien erfolgt auf Antrag der Prüfungskommission durch das Rektorat. Die generelle Anerkennung von Studienabschlüssen ist in den jeweiligen Studienordnungen bzw. in der Promotionsordnung geregelt.
 7
-Bei der Zulassung von Studierenden mit ausländischen Universitätsabschlüssen sind übergeordnete Bestimmungen zu berücksichtigen.
+
+Die Zulassung zu den Master- und Doktoratsstudien erfolgt auf Antrag der Prüfungskommission durch das Rektorat. Nähere Zulassungskriterien sind in den jeweiligen Studienordnungen bzw. in der Promotionsordnung geregelt.
 8
-Die Prüfungskommission der Fakultät kann dem Rektorat beantragen, Studierende unter dem Vorbehalt in das Masterstudium aufzunehmen, dass sie die Lehrveranstaltungen und Kreditpunkte aus einem Bachelorstudiengang, welche ihnen für die Zulassung zum Masterstudium
-an der Universität Basel fehlen, während ihres Masterstudiums nachholen.
+Bei der Zulassung von Studierenden mit ausländischen Universitätsabschlüssen sind übergeordnete Bestimmungen zu berücksichtigen.
 9
+Wird ein Bachelorabschluss von der Fakultät nur teilweise als äquivalent anerkannt, kann die Zulassung zum Masterstudium mit der Auflage erfolgen, Kreditpunkte aus dem Bachelorstudiengang nachzuholen. Eine Zulassung zum Masterstudium mit Auflagen gemäss § 16
+Abs. 4 der Studierenden-Ordnung ist nur möglich, wenn im Studiengang insgesamt nicht mehr als 30 Kreditpunkte fehlen.
+10
 Die Prüfungskommission der Fakultät kann dem Rektorat beantragen, Studierende unter dem Vorbehalt in das Doktoratsstudium aufzunehmen, dass sie die Lehrveranstaltungen und Kreditpunkte aus einem
 Masterstudiengang, welche ihnen für die Zulassung zum Doktoratsstudium an der Universität Basel fehlen, während ihres Doktoratsstudiums nachholen.
-10
+11
 Studierende, die an einer anderen Universität oder Hochschule vom
 Studium eines bestimmten Studiengangs ausgeschlossen worden sind,
 sind vom Bachelor- und Masterstudium in demselben oder einem vergleichbaren Studiengang an der Universität Basel grundsätzlich ausgeschlossen.
-11
+12
 Den Betroffenen wird der Zulassungsentscheid mittels Verfügung
 mitgeteilt. Die Zulassungsverfügung wird aufgrund der allgemeinen
 universitären Zulassungsbestimmungen vom Rektorat erlassen.
-Studiengänge8)
-§ 5.9) Die Fakultät bietet folgende Bachelorabschlüsse an:10)
-a) Bachelor of Science (Nanoscience)
-b) Bachelor of Science (Informatik)
+Studiengänge
+§ 5. Die Fakultät bietet folgende Bachelorabschlüsse an (B Sc):
+a) Bachelor of Science in Nanosciences
+b) Bachelor of Science in Computer Science
 c) Bachelor of Science in Biology
 d) Bachelor of Science in Chemistry
 e) Bachelor of Science in Geosciences
@@ -153,100 +134,96 @@ f) Bachelor of Science in Mathematics
 g) Bachelor of Science in Pharmaceutical Sciences
 h) Bachelor of Science in Physics
 i) Bachelor of Science in Prehistory and Archaeological Science
-
-8)
-
-§ 5: Im Anhang zu dieser Rahmenordnung wird eine Liste der Studienordnungen abgedruckt.
-9)
-§ 5: Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 11. 2. 2003 (wirksam seit 15. 6. 2003) und geändert durch Fakultätsbeschluss vom 16. 12. 2003
-(wirksam seit 29. 2. 2004); Abs. 3 beigefügt durch den letztgenannten Beschluss.
-10)
-Interdisziplinär ausgerichtete Studiengänge: Abs. 1 lit. a und b; Disziplinär
-ausgerichtete Studiengänge: Abs. 1 lit. c bis i (Fussnote, in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003, wirksam seit 29. 2. 2004, ist Bestandteil des
-Erlasses).
+j) Bachelor of Science in Vertiefungsrichtungen der Computational
+Sciences
 
 3
-1. 10. 2005 71
+1. 10. 2007 77
 
 446.710
+2
 
 Fakultäten
 
-2
-
-Die Fakultät bietet folgende Masterabschlüsse an:
+Die Fakultät bietet folgende Masterabschlüsse an (M Sc):
 a) Master of Science in Animal Biology
-b) 10a)
-c) Master of Science in Chemistry
-d) Master of Science in Computer Science
-e) Master of Science in Earth Sciences
-f) Master of Science in Ecology
-g) Master of Science in Environmental Geosciences
-h) Master of Science in Geography
-i) Master of Science in Infection Biology and Epidemiology
-j) Master of Science in Mathematics
-k) Master of Science in Molecular Biology
-l) Master of Science in Nanosciences
-m) Master of Science in Physics
-n) Master of Science in Plant Science
-o) Master of Science in Prehistory and Archaeological Science
+b) Master of Science in Chemistry
+c) Master of Science in Computer Science
+d) Master of Science in Earth Sciences
+e) Master of Science in Ecology
+f) Master of Science in Environmental Geosciences
+g) Master of Science in Geography
+h) Master of Science in Infection Biology and Epidemiology
+i) Master of Science in Mathematics
+j) Master of Science in Molecular Biology
+k) Master of Science in Nanosciences
+l) Master of Science in Pharmacy
+m) Master of Science in Pharmaceutical Sciences
+n) Master of Science in Physics
+o) Master of Science in Plant Science
+p) Master of Science in Prehistory and Archaeological Science
+q) Master of Science in Infection Biology, Epidemiology, Infectious
+Diseases, Vaccinology and Drug Discovery.3)
 3
 Die Fakultät bietet folgende Doktorabschlüsse an:
-1. Astronomie
-2. Biochemie
-3. Bioinformatik
-4. Biophysik
-5. Botanik
-6. Chemie
-7. Erdwissenschaften
-8. Experimentalphysik
-9. Genetik
-10. Geographie
-11. Informatik
-12. Neurobiologie
-13. Mathematik
-14. Meteorologie
-15. Mikrobiologie
-16. Pharmazeutische Wissenschaften
-17. Strukturbiologie
-18. Ur- und Frühgeschichte
-19. Versicherungswissenschaften
-20. Theoretische Physik
-21. Zellbiologie
-22. Zoologie
-23. Epidemiologie
-24. Medizinisch-biologische Forschung
-25. Pharmakologie
-26. Geschichte der Naturwissenschaften
-Die Promotionsfächer Epidemiologie, Medizinisch-biologische Forschung, Pharmakologie, bzw. Geschichte der Naturwissenschaften
-werden gemeinsam mit der Medizinischen bzw. der PhilosophischHistorischen Fakultät betreut.
-10a)
+a) Astronomie
+b) Biochemie
+c) Bioinformatik
+d) Biophysik
+e) Botanik
+f) Chemie
+g) Erdwissenschaften
+h) Experimentalphysik
+i) Genetik
+j) Geographie
+k) Informatik
+l) Neurobiologie
+m) Mathematik
+n) Meteorologie
+o) Mikrobiologie
+p) Pharmazeutische Wissenschaften
+q) Strukturbiologie
+r) Ur- und Frühgeschichte
+s) Versicherungswissenschaften
+t) Theoretische Physik
+u) Zellbiologie
+v) Zoologie
+w) Epidemiologie
+x) Medizinisch-biologische Forschung
+y) Pharmakologie
+z) Geschichte der Naturwissenschaften
 
-10a)
+3)
 
 4
 
-§ 5 Abs. 2 lit. b aufgehoben durch Fakultätsbeschluss vom 5. 7. 2005 (wirksam
-seit 1. 10. 2005).
+Spezialisierter Masterstudiengang.
 
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
 446.710
 
-Studienordnungen und Promotionsordnung11)
-§ 6.11) Die Fakultät erlässt für jeden Studiengang eine Studienordnung sowie für die Doktoratsstudien eine Promotionsordnung. Diese
-werden vom Universitätsrat genehmigt.
+aa) Umweltwissenschaften
+bb) Geowissenschaften
+cc) Nanowissenschaften
+Die Promotionsfächer Epidemiologie, Medizinisch-biologische Forschung, Pharmakologie, bzw. Geschichte der Naturwissenschaften werden gemeinsam mit der Medizinischen bzw. der Philosophisch-Historischen Fakultät betreut.
+Studienordnungen und Promotionsordnung
+§ 6. Die Fakultät erlässt für jeden Studiengang eine Studienordnung
+sowie für die Doktoratsstudien eine Promotionsordnung. Diese werden vom Universitätsrat genehmigt.
 2
 Die Studienordnungen regeln:
-a) den Aufbau des Studiengangs in Modulen. Ein Modul versteht sich
+a) nähere Zulassungsregeln,
+b) den Aufbau des Studiengangs in Modulen. Ein Modul versteht sich
 als Zusammenfassung einer oder mehrerer Lehrveranstaltungen,
-deren innere Kohärenz sich aus den Studienzielen ergibt;
-b) die konkrete Ausgestaltung der Leistungsüberprüfungen gemäss
-dieser Ordnung.
+deren innere Kohärenz sich aus den Studienzielen ergibt,
+c) die konkrete Ausgestaltung der Leistungsüberprüfungen gemäss
+dieser Ordnung,
+d) Anforderungen zum Bestehen des Studiums.
 3
 Einzelheiten des Studiums, insbesondere die Bezeichnung der
-Pflicht- und Wahllehrveranstaltungen innerhalb der Module, sind in
-der Wegleitung des jeweiligen Studienganges ausgeführt. Die Wegleitungen werden von der Fakultät genehmigt.
+Pflicht- und Wahllehrveranstaltungen innerhalb der Module, werden in
+der Wegleitung des jeweiligen Studienganges bekannt gegeben. Die
+Wegleitungen werden von der Fakultät genehmigt.
 4
 Die Promotionsordnung regelt:
 a) das Promotionsverfahren,
@@ -260,346 +237,344 @@ Die Wegleitungen der Studiengänge und Doktoratsstudien dürfen
 keine Auswahlkriterien oder -verfahren einführen, die über die dieser
 Rahmenordnung, der jeweiligen Studienordnung bzw. der Promotionsordnung hinausgehen.
 
-ii. leistungsüberprüfungen
+5
+1. 10. 2007 77
+
+446.710
+
+Fakultäten
+
+II. Leistungsüberprüfungen
 Erwerb von Kreditpunkten
-§ 7. Kreditpunkte werden durch genügende studentische Leistungen
-erworben. Sie werden vergeben für:
-a) benotete mündliche und schriftliche Prüfungen zu Vorlesungen
-b) benotete Projekte
-c)12) Leistungsüberprüfungen in Lehrveranstaltungen
-d) Bachelorarbeit
-e) Masterprüfung
-f) Masterarbeit
-g) Ausseruniversitäre Praktika
-h) Tutorielle Tätigkeit und Tätigkeit in der studentischen Selbstverwaltung
-
-11)
-
-§§ 6 und 10 jeweils samt Titel in der Fassung des Fakultätsbeschlusses vom
-16. 12. 2003 (wirksam seit 29. 2. 2004).
-12)
-§ 7 Abs. 1 lit. c in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam seit 29. 2. 2004).
-
-5
-1. 10. 2005 71
-
-446.710
-
-Fakultäten
-
+§ 7. Kreditpunkte werden durch studentische Leistungen mit genügender Bewertung erworben, wobei für gleiche und ähnliche Studienleistungen nur einmal Kreditpunkte vergeben werden.
 2
-
-Die Anzahl von Kreditpunkten, die bei genügender Leistung in den
-jeweiligen Leistungsüberprüfungen gemäss Abs. 1 lit. a–c erworben
-werden, wird im Vorlesungsverzeichnis bekanntgegeben. Der Erwerb
-aller übrigen Kreditpunkte wird in der Studienordnung geregelt.
+Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang nach für
+alle gleichen Prüfungsmodalitäten. Die Überprüfung studentischer
+Leistungen erfolgt somit durch anbieterbezogene Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.4).
 3
-Die Leistungsüberprüfungen, insbesondere Dauer, Prüfende und allfälliger Beisitz, Anzahl Wiederholungen und Wiederholungstermine
-sind, soweit nicht in dieser Ordnung geregelt, in der Studienordnung
-festgehalten. Einzelheiten regelt die Wegleitung.
-Benotete mündliche oder schriftliche Prüfungen zu Vorlesungen
-§ 8. Die Leistungsüberprüfung zu Vorlesungen kann von der Studienordnung durch benotete mündliche und/oder schriftliche Prüfungen vorgesehen werden.
-2
-Benotete mündliche und schriftliche Prüfungen finden halbjährlich
-oder jährlich, jeweils am Ende der Vorlesungszeit oder vor Ende der
-Semesterferien statt.
-3
-Die Dauer der benoteten schriftlichen Prüfungen beträgt zwischen
-30 bis 180 Minuten, diejenige der benoteten mündlichen Prüfungen
-zwischen 20 bis 60 Minuten.
-4
-Benotete mündliche Prüfungen werden von den für die Vorlesung
-zuständigen Dozierenden in Gegenwart einer fachlich qualifizierten
-Beisitzerin bzw. eines Beisitzers abgenommen und benotet.
-5
-Benotete schriftliche Prüfungen werden von den für die entsprechenden Vorlesungen zuständigen Dozierenden gestellt und benotet.
-6
-Die Wiederholungsprüfungen finden in der Regel halbjährlich statt.
-7
-Nicht bestandene, benotete schriftliche oder mündliche Prüfungen
-können einmal wiederholt werden. Das wiederholte Nichtbestehen
-einer benoteten mündlichen oder schriftlichen Prüfung zu einer Pflichtvorlesung führt in der Regel zum Ausschluss vom Studium im jeweiligen Studiengang. Ausnahmen hierzu sind in der jeweiligen Studienordnung geregelt.
-Benotete Projekte
-§ 9. Das Thema des Projektes wird von der verantwortlichen Dozentin bzw. dem verantwortlichen Dozenten in Absprache mit den Studierenden festgelegt.
-2
-Die schriftliche Ausarbeitung des Projektes (Projektbericht) wird
-von der verantwortlichen Dozentin bzw. dem verantwortlichen Dozenten beurteilt und benotet.
-3
-Form, Umfang und Zeitpunkt des Projekts sowie allfällige Überarbeitungsmöglichkeiten des Projektberichts werden im kommentierten
-Vorlesungsverzeichnis des Studiengangs sowie zu Beginn der Veranstaltung bekannt gegeben.
-4
-Eine nicht bestandene Projektarbeit kann einmal mit einem neuen
-Thema wiederholt werden. Das wiederholte Nichtbestehen von Leistungsüberprüfungen in Pflichtlehrveranstaltungen führt in der Regel
-zum Ausschluss vom Studium im jeweiligen Studiengang. Ausnahmen
-hierzu sind in der jeweiligen Studienordnung geregelt.
-
-6
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
-
-446.710
-
-Leistungsüberprüfungen in Lehrveranstaltungen13)
-§ 10.13) Die Überprüfung studentischer Leistungen in Lehrveranstaltungen besteht insbesondere aus:
-a) einer benoteten oder nicht benoteten, mündlichen oder schriftlichen Prüfung,
-b) der Bewertung einer mündlichen, schriftlichen oder praktischen
-Leistung im Rahmen der betreffenden Lehrveranstaltung,
-c) der Überprüfung mehrerer Teilleistungen gemäss lit. a und/oder b.
-2
-Die Leistungsüberprüfungen liegen in der Verantwortung der für die
-Lehrveranstaltung zuständigen Dozierenden.
-3
-Form, Umfang und Zeitpunkt der Leistungsüberprüfungen sowie allfällige Überarbeitungsmöglichkeiten bei Arbeiten im Rahmen von
-Abs. 1 lit. b werden frühzeitig vor Beginn der Lehrveranstaltungen bekannt gegeben.
-4
-Mündliche Prüfungen werden von einer bzw. einem oder mehreren
-für die Lehrveranstaltung zuständigen Dozierenden in Gegenwart
-einer bzw. eines fachlich qualifizierten Beisitzerin bzw. Beisitzers abgenommen und bewertet.
-5
-Alle Leistungsüberprüfungen in Lehrveranstaltungen müssen am
-Ende der auf die Lehrveranstaltung unmittelbar folgenden Semesterferien abgeschlossen sein.
-6
-Bei Nichtbestehen von Teilleistungen gemäss Abs. 1 lit. c kann die jeweilige Studienordnung vorsehen:
-a) eine Kompensationsregelung,
-b) Nachprüfungen für nicht bestandene Teilleistungen. Werden diese
-nicht bestanden, gilt die gesamte Leistungsüberprüfung der Lehrveranstaltung als nicht bestanden.
-7
-Bei Nichtbestehen der gesamten Leistungsüberprüfung in einer
-Lehrveranstaltung kann diese als Ganzes einmal wiederholt werden.
-Im Falle einer Pflichtlehrveranstaltung führt das wiederholte Nichtbestehen in der Regel zum Ausschluss vom Studium im entsprechenden
-Studiengang. Ausnahmen hierzu sind in den jeweiligen Studienordnungen geregelt.
-8
-Die Wiederholung einer nicht bestandenen Leistungsüberprüfung in
-einer Wahllehrveranstaltung ist in der Regel nur möglich, sofern die
-Lehrveranstaltung nochmals durchgeführt wird.
-
-13)
-
-§ 10 samt Titel: Siehe Fussnote 11.
-
-7
-1. 10. 2005 71
-
-446.710
-
-Fakultäten
-
-Bachelorarbeit
-§ 11. Die Bachelorarbeit kann in der jeweiligen Studienordnung als
-Bestandteil des Bachelorstudiums vorgesehen werden.
-2
-Das Thema der Arbeit wird von der verantwortlichen Dozentin bzw.
-dem verantwortlichen Dozenten in Absprache mit den Studierenden
-festgelegt.
-3
-Die Bachelorarbeit wird von der Dozentin bzw. dem Dozenten, die
-bzw. der das Thema der Arbeit gestellt hat, beurteilt und benotet. Die
-verantwortliche Dozentin bzw. der Dozent entscheidet bis spätestens
-vier Wochen nach Abgabe der Bachelorarbeit über die Annahme der
-Arbeit und macht allfällige Auflagen für eine Überarbeitung.
-4
-Eine nicht angenommene Bachelorarbeit kann einmal mit einem
-neuen Thema wiederholt werden. Das wiederholte Nichtbestehen
-führt zum Ausschluss vom Studium im jeweiligen Studiengang.
-Masterprüfungen
-§ 12. In den Masterprüfungen werden vertiefte wissenschaftliche
-Kenntnisse auf dem Gebiet des Masterstudiums geprüft, welche über
-den Stoff einzelner Lehrveranstaltungen hinausgehen.
-2
-Der Zeitpunkt der Prüfung, ihre Gestaltung sowie die persönliche
-Besetzung des dafür zuständigen Gremiums werden in der jeweiligen
-Studienordnung geregelt.
-3
-Nicht bestandene Masterprüfungen können einmal wiederholt werden. Das wiederholte Nichtbestehen einer Masterprüfung führt zum
-Ausschluss vom Studium im jeweiligen Studiengang.
-Masterarbeit
-§ 13. Das Thema der Masterarbeit wird von der verantwortlichen
-Dozentin bzw. dem verantwortlichen Dozenten in Absprache mit den
-Studierenden festgelegt.
-2
-Die Masterarbeit wird von der Dozentin bzw. dem Dozenten, die
-bzw. der das Thema der Arbeit gestellt hat, beurteilt und benotet. Allfällige ergänzende Gutachten werden in der jeweiligen Studienordnung geregelt.
-3
-Die schriftlichen Gutachten sind spätestens sechs Wochen nach Abgabe der Arbeit vorzulegen.
-4
-Eine nicht bestandene Masterarbeit kann einmal mit einem neuen
-Thema wiederholt werden. Das wiederholte Nichtbestehen führt zum
-Ausschluss vom Studium im jeweiligen Studiengang.
-
-8
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
-
-446.710
-
-Ausseruniversitäre Praktika
-§ 14. Ausseruniversitäre Praktika können in der jeweiligen Studienordnung als Pflicht- oder Wahlstudienleistung vorgesehen werden.
-2
-Sie dauern mehrere Wochen aber höchstens sechs Monate und finden in staatlichen oder privaten Institutionen statt, welche von den Studierenden in Absprache mit den Dozierenden ausgewählt werden.
-3
-Dozierende und Studierende definieren vor dem Praktikum gemeinsam mit den Verantwortlichen der ausseruniversitären Institution die
-Art und die Dauer der praktischen Arbeit.
-4
-Der Erwerb der Kreditpunkte wird in der jeweiligen Studienordnung
-festgelegt.
-5
-Die Leistungsüberprüfung erfolgt durch die ausseruniversitäre Institution in Absprache mit dem für den Studiengang zuständigen Gremium.
-6
-Ein nicht bestandenes ausseruniversitäres Praktikum kann einmal
-wiederholt werden.
-Tutorielle Tätigkeit und Tätigkeit in der studentischen Selbstverwaltung
-§ 15. Für eine Tätigkeit im tutorialen Bereich (oder in der studentischen Selbstverwaltung) können pro Jahr maximal 3 KP, für das Bachelor- und Masterstudium zusammen maximal 6 KP angerechnet werden.
-2
-Der Entscheid über die Anrechnung erfolgt durch das für den Studiengang zuständige Gremium.
-Dissertationsschrift
-§ 15a.14) Die Dissertation muss die Fähigkeit der Doktorandin bzw.
-des Doktoranden zu selbständiger wissenschaftlicher Arbeit nachweisen und den wissenschaftlichen Anforderungen des Faches genügen.
-Sie muss eine in sich geschlossene Darstellung der Forschungsarbeiten
-und ihrer Ergebnisse enthalten.
-2
-Form, Ausgestaltung, Bewertung sowie Publikationspflicht der Dissertation sind in der Promotionsordnung geregelt.
-3
-Mit der Dissertationsschrift werden keine Kreditpunkte erworben.
-Doktoratsexamen
-§ 15b.15) Das Doktoratsexamen hat den Zweck, die Fähigkeit der
-Kandidatin bzw. des Kandidaten zur mündlichen Darstellung und
-Erörterung wissenschaftlicher Probleme nachzuweisen.
-2
-Form, Bewertung sowie Zusammensetzung des Prüfungsgremiums
-sind in der Promotionsordnung geregelt.
-3
-Mit dem Doktoratsexamen werden keine Kreditpunkte erworben.
-
-14)
-
-§§ 15a, 15b und 21a eingefügt durch Fakultätsbeschluss vom 16. 12. 2003 (wirksam seit 29. 2. 2004).
-15)
-§ 5b: Siehe Fussnote 14.
-
-9
-1. 10. 2005 71
-
-446.710
-
-Fakultäten
-
-Einsichtsrecht
-§ 16.16) Nach Abschluss der schriftlichen Leistungsüberprüfung wird
-der Kandidatin bzw. dem Kandidaten auf Verlangen Einsicht gewährt.
+Die Überprüfung studentischer Leistungen erfolgt durch folgende
+Arten der Leistungsüberprüfung:
+a) Examina
+b) Lehrveranstaltungsbegleitende Leistungsüberprüfungen
+c) Bachelor- und Masterprüfungen
+d) Bachelor- und Masterarbeiten
+e) Leistungsüberprüfungen gemäss Studienvertrag
 Leistungsbewertung
-§ 17.16a) Studentische Leistungen werden durch die Dozierenden
-nach dem Prinzip «bestanden»/«nicht bestanden» (pass/fail) oder mit
-einer Note bewertet.
+§ 8. Studentische Leistungen werden durch die Dozierenden nach
+dem Prinzip «bestanden» / «nicht bestanden» (pass / fail) oder mit einer
+Note bewertet.
 2
 Die Notenskala reicht von 6 bis 1, wobei für das Bestehen mindestens
 die Note 4 erreicht werden muss.
 3
 Die Benotung einer Leistungsüberprüfung erfolgt in ganzen oder
-halben Noten. Dabei ist folgender Notenschlüssel zu verwenden:
+halben Noten. Dabei wird folgender Notenschlüssel verwendet:
+6 «hervorragend»
+5,5 «sehr gut»
+5 «gut»
+4,5 «befriedigend»
+4 «genügend»
+3,5 «knapp ungenügend»
+3 «ungenügend»
+2,5 «schlecht»
+2 «sehr schlecht»
+1,5 «keine erkennbare Leistung»
+1 «keine Leistung»
+
+4)
+
 6
-hervorragend
-5,5 sehr gut
-5
-gut
-4,5 befriedigend
-4
-genügend
-< 4 ungenügend
-4
-Notendurchschnitte werden auf zwei Kommastellen gerundet. Halbe
-Hundertstel werden aufgerundet.
-5
-Die Errechnung der Bachelor- oder Masternote ist in der jeweiligen
-Studienordnung geregelt. Die Bachelor- oder Masternote wird auf eine
-Kommastelle gerundet. Halbe Zehntel werden aufgerundet.
-6
-Die Errechnung des Promotionsprädikats ist in der Promotionsordnung geregelt. Das Promotionsprädikat wird wie folgt nach unteren
-Grenzen abgestuft:
-5,8 summa cum laude
-5,5 magna cum laude
-5,0 cum laude
-4,5 bene
-4,0 rite
-< 4,0 non sufficit
 
-16)
+Eine studiengangseigene Leistungsüberprüfung kommt bei derjenigen Lehrveranstaltung zum Zuge, die aus dem eigenen Angebot des betreffenden
+Studiengangs stammt und deren Modalitäten die eigene Studienordnung
+bestimmt. Die anbieterbezogene Leistungsüberprüfung kommt bei Lehrveranstaltungen anderer Anbieter zum Zuge. Ihre Modalitäten bestimmt der
+jeweilige Anbieter.
 
-§§ 16 und 19 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam seit 29. 2. 2004).
-16a)
-§ 17 in der Fassung des Fakultätsbeschlusses vom 5. 7. 2005 (wirksam seit 1. 10.
-2005).
-
-10
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
 446.710
 
-Verschiebung, Verhinderung und Fernbleiben
-§ 18. Studierende müssen sich für Prüfungen anmelden, sofern diese
-nicht innerhalb einer Lehrveranstaltung stattfinden. Ein Antrag auf
-Verschiebung von Prüfungen oder Abgabeterminen ist unter Geltendmachung des Vorliegens triftiger Gründe schriftlich spätestens drei
-Wochen vor dem jeweiligen Prüfungs- bzw. Abgabetermin bei der Prüfungskommission einzureichen.17)
+4
+
+Notendurchschnitte werden auf zwei Kommastellen gerundet. Halbe
+Hundertstel werden aufgerundet. Ein Durchschnitt kleiner als 4 ist ungenügend.
+5
+Die Errechnung der Abschlussnote des Studiums ist in der jeweiligen
+Studienordnung geregelt. Die Abschlussnote wird auf eine Kommastelle gerundet. Halbe Zehntel werden aufgerundet.
+6
+Bei Prüfungswiederholungen gemäss § 9 Abs. 8, § 12 Abs. 5 und § 13
+Abs. 5 zählt die bessere Note.
+Examen
+§ 9. Die Leistungsüberprüfung zu einer oder mehreren Hauptvorlesungen, Hauptvorlesungen mit Übungen oder Hauptvorlesungen mit
+Praktikum innerhalb eines Moduls findet durch ein Examen statt.
 2
-Bei Verhinderung aus gesundheitlichen Gründen ist der Prüfungskommission ein ärztliches Zeugnis vorzulegen. Diese legt möglichst
-bald einen Termin für die Nachprüfung fest.
+Die Studierenden müssen sich für Examen bei dem für ihren Studiengang zuständigen Sekretariat schriftlich anmelden. Eine Abmeldung
+ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich. Sie hat schriftlich zu erfolgen.
 3
-Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von Abs. 1 oder 2 einer Prüfung fern, so gilt die Prüfung als nicht
-bestanden (fail) bzw. wird mit der Note 1.0 bewertet.
-Unlauteres Prüfungsverhalten
-§ 19.18) Falls eine Studentin bzw. ein Student, eine Doktorandin bzw.
-ein Doktorand eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als
-nicht bestanden (fail) bzw. wird mit der Note 1.0 bewertet.
-2
-Das Einreichen eines Plagiats, insbesondere die unbefugte Verwertung unter Anmassung der Autorenschaft, führt zum Nichtbestehen.
-3
-Wird das Plagiat gemäss Abs. 2 erst nach der Verleihung eines Doktorgrades festgestellt, so kann die Fakultät den Doktorgrad entziehen.
-Anrechnung von Studien- und Prüfungsleistungen
-§ 20. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen sowie den damit erworbenen Kreditpunkten, welche
-an der Universität Basel in einem anderen Studiengang bzw. an einer
-anderen Hochschule erworben werden bzw. wurden, entscheidet das
-für den jeweiligen Studiengang zuständige Gremium auf Antrag, unter
-Berücksichtigung übergeordneter Bestimmungen.
-2
-Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
-Anrechnungsverfügung ergeht von der Fakultät auf Antrag des für den
-Studiengang zuständigen Gremiums.
-
-17)
-
-§ 18 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam
-seit 29. 2. 2004).
-18)
-§ 19: Siehe Fussnote 16.
-
+Examen werden benotet.
+4
+Examen finden mündlich oder schriftlich statt.
+5
+Die Dauer der mündlichen Examen beträgt zwischen 20 und 60 Minuten, diejenige der schriftlichen Examen zwischen 30 und 210 Minuten.
+6
+Examen finden halbjährlich oder jährlich, jeweils am Ende der Vorlesungszeit oder ausserhalb der Vorlesungszeit statt.
+7
+Mündliche Examen werden von einem oder mehreren für die Vorlesung zuständigen Dozierenden in Gegenwart einer fachlich qualifizierten Beisitzerin bzw. eines Beisitzers abgenommen und benotet. Schriftliche Examen werden von den für die entsprechenden Vorlesungen zuständigen Dozierenden gestellt und benotet.
+8
+Bei ungenügender Note kann pro Examen innerhalb eines Jahres
+eine Wiederholungsmöglichkeit wahrgenommen werden. Die Form
+der Wiederholung ist in der Regel dieselbe wie diejenige des ersten
+Versuchs. Das Nichterscheinen zu einer Wiederholung gilt als Verzicht
+auf diese und wird bei der Bewertung mit «nicht erschienen» vermerkt.
+9
+Ein zweites Nichtbestehen eines Examens führt, vorbehältlich
+Abs. 10, zum Ausschluss von den Studiengängen, in denen dieses Examen obligatorischer Bestandteil ist. Das zweite Nichtbestehen wird
+von der Fakultät verfügt und ergeht getrennt von einer allfälligen Ausschlussverfügung.
+10
+Studienordnungen können Kompensationsregeln vorsehen. Wo
+Kompensation möglich ist, erfolgt diese erst nach Wahrnehmung der
+Wiederholungsmöglichkeit oder nach Verzicht auf dieselbe.
 11
-1. 10. 2005 71
+Einzelheiten zu Anmeldefrist, Form, Dauer und Zeitpunkt des Examens sowie zum Zeitpunkt der Wiederholung werden den Studierenden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
+
+7
+1. 10. 2007 77
 
 446.710
 
 Fakultäten
 
-iii. zuständigkeiten
-Zuständige Gremien für die Bachelor- und Masterstudiengänge19)
-§ 21. Die Zusammensetzung des für den jeweiligen Studiengang zuständigen Gremiums ist in der Studienordnung geregelt.
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen
+§ 10. Lehrveranstaltungsbegleitende Leistungsüberprüfungen finden für folgende Lehrveranstaltungstypen statt:
+a) Vorlesung
+b) Vorlesung mit Übungen
+c) Vorlesung mit Praktikum
+d) Übungen
+e) Praktikum
+f) Seminar
+g) Proseminar
+h) Projekt
+i) Blockkurs
+j) Feldstudien
+k) Exkursionen
+2
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen werden mit
+bestanden/nicht bestanden (pass/fail) bewertet oder benotet.
+3
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen finden
+während der Lehrveranstaltung oder im Anschluss daran statt.
+4
+Die lehrveranstaltungsbegleitenden Leistungsüberprüfungen liegen
+in der Verantwortung der für die Lehrveranstaltung zuständigen Dozierenden.
+5
+Die lehrveranstaltungsbegleitende Leistungsüberprüfung kann erfolgen durch
+a) mündliche Tests von 20 bis 60 Minuten, in Anwesenheit einer Besitzerin, bzw. eines Beisitzers,
+b) schriftliche Tests von 30 bis 180 Minuten,
+c) computerunterstützte Tests von 30 bis 180 Minuten,
+d) Übungsblätter,
+e) Berichte,
+f) Referate,
+g) Seminararbeiten,
+h) Proseminararbeiten,
+i) Projektarbeiten
+sowie, für Feldstudien und Exkursionen, durch
+j) aktive Beteiligung,
+k) Führungen.
+6
+Studierende sind mit dem Belegen der Lehrveranstaltung automatisch zur lehrveranstaltungsbegleitenden Leistungsüberprüfung angemeldet. Sollten sie diese nicht absolvieren wollen, ist eine Abmeldung
+der bzw. dem zuständigen Dozierenden mitzuteilen. Die Abmeldung
+wird bei der Bewertung mit dem Eintrag «nicht erschienen» vermerkt.
+7
+Studienordnungen können für Blockkurse Teilnahmevoraussetzungen vorsehen.
+8
+Form, Umfang, Bewertungsform und Zeitpunkt der lehrveranstaltungsbegleitenden Leistungsüberprüfungen werden frühzeitig im Vorlesungsverzeichnis bekannt gegeben.
+
+8
+
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
+
+446.710
+
+Leistungsüberprüfungen gemäss Studienvertrag
+§ 11. Studentische Leistungen können ausserhalb von Lehrveranstaltungen erbracht werden, insbesondere durch Projekte ausserhalb von
+Lehrveranstaltungen, ausseruniversitäre Praktika, tutorielle Tätigkeit
+oder Tätigkeit in der studentischen Selbstverwaltung.
+2
+Die Anmeldung zu einer studentischen Leistung ausserhalb von
+Lehrveranstaltungen erfolgt durch einen Studienvertrag.
+3
+Der Studienvertrag legt den verantwortlichen Dozenten bzw. die verantwortliche Dozentin, das Thema, den Inhalt und Umfang, den Beginn sowie die Dauer, allfällige Überarbeitungs- und Wiederholungsmöglichkeiten, die Anzahl erwerbbarer Kreditpunkte sowie die Anrechnung in einem bestimmten Modul fest. Er wird vom Studierenden,
+dem verantwortlichen Dozenten bzw. der verantwortlichen Dozentin
+sowie vom bzw. von der Vorsitzenden der Unterrichtskommission vor
+Beginn unterschrieben.
+4
+Studentische Leistungen ausserhalb von Lehrveranstaltungen werden mit bestanden/nicht bestanden (pass/fail) bewertet oder benotet.
+Bachelor und Masterprüfungen
+§ 12. In den Bachelor- bzw. Masterprüfungen werden vertiefte
+Kenntnisse aus dem Gebiet des Bachelor- bzw. Masterstudiums geprüft, welche über den Stoff einzelner Lehrveranstaltungen hinausgehen.
+2
+Die Studierenden müssen sich für Bachelor- und Masterprüfungen
+bei dem für ihren Studiengang zuständigen Sekretariat schriftlich anmelden. Eine schriftliche Abmeldung ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich.
+3
+Bachelor- und Masterprüfungen finden mündlich statt und dauern
+zwischen 30 und 90 Minuten. Finden mehrere Bachelor- bzw. Masterprüfungen statt, so beträgt ihre Gesamtdauer nicht mehr als 90 Minuten.
+4
+Bachelor- und Masterprüfungen werden von einer bzw. einem zuständigen Dozierenden in Anwesenheit eines bzw. einer fachlich qualifizierten Beisitzenden abgenommen und benotet.
+5
+Eine nicht bestandene Bachelor- bzw. Masterprüfung kann einmal
+wiederholt werden. Ein zweites Nichtbestehen einer Bachelor- bzw.
+Masterprüfung führt zum Ausschluss vom entsprechenden Studiengang. Der Ausschluss wird von der Fakultät mittels Verfügung mitgeteilt.
+6
+Einzelheiten zu Dauer, Prüfende und Beisitzende, sowie Zeitpunkt
+der Bachelor- bzw. Masterprüfungen sind in der Studienordnung geregelt.
+
+9
+1. 10. 2007 77
+
+446.710
+
+Fakultäten
+
+Bachelor- und Masterarbeiten
+§ 13. Vor Beginn der Erarbeitung einer Bachelor- bzw. Masterarbeit
+wird ein Studienvertrag (für Bachelor- und Masterarbeiten) abgeschlossen.
+2
+Die verantwortlichen Dozierenden vereinbaren mit den Studierenden das Thema, den Umfang und den Beginn der Bachelor- bzw. Masterarbeit. Der Studienvertrag wird vom Studierenden und der verantwortlichen Dozentin bzw. dem verantwortlichen Dozenten vor Beginn
+der Bachelor- bzw. Masterarbeit unterschrieben.
+3
+Die Bachelor- und Masterarbeiten werden benotet.
+4
+Die Bachelor- und Masterarbeiten werden von den verantwortlichen
+Dozierenden bewertet.
+5
+Bei Nichtbestehen kann eine zweite Bachelor- bzw. Masterarbeit mit
+einem neuen Thema erstellt werden.
+6
+Ein zweites Nichtbestehen einer Bachelor- bzw. Masterarbeit führt
+zum Ausschluss vom entsprechenden Studiengang. Der Ausschluss
+wird von der Fakultät mittels Verfügung mitgeteilt.
+Bachelor- und Masterurkunde
+§ 14. Wer das Bachelor- bzw. das Masterstudium gemäss der jeweiligen Studienordnung bestanden hat, erhält eine von der Dekanin bzw.
+vom Dekan unterzeichnete Urkunde, aus welcher der studierte Studiengang hervorgeht. Die Urkunde wird mit dem Siegel der Fakultät
+versehen. Damit wird der entsprechende Grad eines Bachelor bzw.
+Master of Science gemäss § 5 Abs. 1 und 2 verliehen.
+Zeugnis und Diploma Supplement
+§ 15. Die erbrachten Studienleistungen werden in einem Zeugnis
+aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür
+erworbenen Kreditpunkte und Noten, der Titel der Bachelor- bzw. der
+Masterarbeit sowie die Bachelor- bzw. Masternote detailliert ausgewiesen sind.
+2
+Den Studierenden wird zusätzlich ein Diploma Supplement ausgehändigt.
+Dissertationsschrift
+§ 16. Die Dissertation muss die Fähigkeit der Doktorandin bzw. des
+Doktoranden zu selbständiger wissenschaftlicher Arbeit nachweisen
+und den wissenschaftlichen Anforderungen des Faches genügen. Sie
+muss eine in sich geschlossene Darstellung der Forschungsarbeiten und
+ihrer Ergebnisse enthalten.
+2
+Form, Ausgestaltung, Bewertung sowie Publikationspflicht der Dissertation sind in der Promotionsordnung geregelt.
+3
+Mit der Dissertationsschrift werden keine Kreditpunkte erworben.
+
+10
+
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
+
+446.710
+
+Doktoratsexamen
+§ 17. Das Doktoratsexamen hat den Zweck, die Fähigkeit der Kandidatin bzw. des Kandidaten zur mündlichen Darstellung und Erörterung
+wissenschaftlicher Probleme nachzuweisen.
+2
+Form, Bewertung sowie Zusammensetzung des Prüfungsgremiums
+sind in der Promotionsordnung geregelt.
+3
+Mit dem Doktoratsexamen werden keine Kreditpunkte erworben.
+Promotionsprädikat
+§ 18. Die Errechnung des Promotionsprädikats ist in der Promotionsordnung geregelt. Das Promotionsprädikat wird wie folgt nach unteren
+Grenzen abgestuft:
+5,8
+summa cum laude
+5,5
+magna cum laude
+5,0
+cum laude
+4,5
+bene
+4,0
+rite
+unter 4 non sufficit
+Hilfsmittel für Leistungsüberprüfungen
+§ 19. Wenn für Leistungsüberprüfungen Hilfsmittel vorgesehen sind,
+müssen diese von den jeweiligen Prüfenden frühzeitig vor Beginn der
+Leistungsüberprüfung angegeben werden.
+2
+Sind aus medizinischen Gründen besondere Hilfsmittel oder Massnahmen erforderlich, müssen diese bei der Anmeldung zur Leistungsüberprüfung angegeben werden.
+Verschiebung, Krankheitsfall und Fernbleiben
+§ 20. Ein Antrag auf Verschiebung von Examen, Bachelor- oder
+Masterprüfungen ist unter Geltendmachung des Vorliegens triftiger
+Gründe schriftlich beim Prüfungssekretariat des Dekanats zu Handen
+der Prüfungskommission einzureichen.
+2
+Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungssekretariat des Dekanats ein ärztliches Zeugnis vorzulegen.
+3
+Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einem Examen, einer Bachelor- oder einer
+Masterprüfung fern, so gilt diese als nicht bestanden und wird mit der
+Note 1,0 bewertet.
+
+11
+1. 10. 2007 77
+
+446.710
+
+Fakultäten
+
+Unlauteres Prüfungsverhalten
+§ 21. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
+bei schriftlichen Arbeiten insbesondere durch die unbefugte Verwertung unter Anmassung der Autorenschaft, gilt die betreffende Prüfung
+als nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im jeweiligen
+Studiengang beschliessen. Der Ausschluss wird von der Fakultät verfügt.
+Einsichtsrecht
+§ 22. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
+Kandidatin bzw. dem Kandidaten auf Verlangen Einblick in die schriftlichen Prüfungsunterlagen gewährt.
+Anrechnung von Studien- und Prüfungsleistungen
+§ 23. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang der Universität
+Basel bzw. einer anderen Hochschule erbracht wurden bzw. werden,
+sowie über die Anrechnung von Kreditpunkten, welche in einem anderen Studiengang der Universität Basel bzw. einer anderen Hochschule
+erworben wurden bzw. werden, entscheidet die Prüfungskommission
+auf Antrag des für den jeweiligen Studiengang zuständigen Gremiums
+unter Berücksichtigung übergeordneter Bestimmungen.
+2
+Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
+Anrechnungsverfügung ergeht von der Fakultät.
+
+III. Zuständigkeiten
+Zuständige Gremien für die Bachelor- und Masterstudiengänge
+§ 24. Die Zusammensetzung des für den jeweiligen Studiengang zuständigen Gremiums ist in der Studienordnung geregelt.
 2
 Das für den jeweiligen Studiengang zuständige Gremium hat die in
 dieser Ordnung genannten sowie die ihm in der Studienordnung zugewiesenen Aufgaben.
 Dissertationskomitee für die Doktoratsstudien
-§ 21a.20) Für die Doktoratsstudien wird jeweils ein Dissertationskomitee gebildet. Die Zusammensetzung ist in der Promotionsordnung
-geregelt.
+§ 25. Für die Doktoratsstudien wird jeweils ein Dissertationskomitee
+gebildet. Die Zusammensetzung ist in der Promotionsordnung geregelt.
 2
 Das Dissertationskomitee hat die ihm in der Promotionsordnung zugewiesenen Aufgaben.
+
+12
+
+Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
+
+446.710
+
 Prüfungskommission
-§ 22. Die Prüfungskommission besteht aus fünf Mitgliedern der Fakultät (drei Mitglieder der Gruppierung I, je ein Mitglied der Gruppierungen II und III). Den Vorsitz führt ein Mitglied der Gruppierung I.
+§ 26. Die Prüfungskommission besteht aus fünf Mitgliedern der Fakultät (drei Mitglieder der Gruppierung I, je ein Mitglied der Gruppierungen II und III). Den Vorsitz führt ein Mitglied der Gruppierung I.
 2
 Die Kommissionsmitglieder werden von der Fakultätsversammlung
 gewählt.
 3
-Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, beaufsichtigt alle weiteren in dieser Ordnung
-genannten Aufgaben und entscheidet in Rücksprache mit den zuständigen Gremien der Studiengänge bzw. dem jeweiligen Dissertationskomitee in allen Fragen der Leistungsüberprüfung, für welche diese
-Ordnung, die jeweilige Studienordnung bzw. die Promotionsordnung
-keine Bestimmungen enthalten. Darüber hinaus trägt sie die Verantwortung für die Organisation und den korrekten Ablauf der Leistungsüberprüfungen.21)
+Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, beaufsichtigt alle weiteren in dieser Ordnung genannten Aufgaben und entscheidet in Rücksprache mit den zuständigen Gremien der Studiengänge bzw. dem jeweiligen Dissertationskomitee in allen Fragen der Leistungsüberprüfung, für welche diese Ordnung, die jeweilige Studienordnung bzw. die Promotionsordnung keine
+Bestimmungen enthalten. Darüber hinaus trägt sie die Verantwortung
+für die Organisation und den korrekten Ablauf der Leistungsüberprüfungen.
 4
 Die Fakultät kann auf Antrag der Prüfungskommission bestimmte
 Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission delegieren.
@@ -607,131 +582,42 @@ Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission dele
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen sowie
 auf Einsitz bei der Abnahme von Leistungsüberprüfungen.
 Härtefälle
-§ 23. In Härtefällen kann die Dekanin bzw. der Dekan begründete
-Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, so weit diese grundsätzlich in die Kompetenz der Fakultät fallen.
-19)
+§ 27. In Härtefällen kann die Dekanin bzw. der Dekan begründete
+Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, soweit diese grundsätzlich in die Kompetenz der Fakultät fallen.
 
-§ 21: Titel in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam
-seit 29. 2. 2004).
-§ 21a: Siehe Fussnote 14.
-21)
-§ 22 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 16. 12. 2003 (wirksam
-seit 29. 2. 2004).
-20)
-
-12
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
-
-446.710
-
-iv. rechtsmittel
+IV. Rechtsmittel
 Verfügungen und Rekurse
-§ 24. Verfügungen gemäss dieser Ordnung bzw. der jeweiligen Studienordnung sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen, mitzuteilen. Sie
-können gemäss § 27 des Universitätsgesetzes bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
-
-v. übergangs- und schlussbestimmungen
-Übergangsbestimmungen
-§ 25. Studierende, die ihr Studium vor dem 1. Oktober 2002 begonnen haben, können dieses gemäss der «Diplomprüfungsordnung der
-Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel» vom 6. April 1999 absolvieren.
-2
-Studierende, die in einem Fach mit einer Studienordnung gemäss der
-«Diplomprüfungsordnung der Philosophisch-Naturwissenschaftlichen
-Fakultät der Universität Basel» vom 6. April 199922) studieren, können
-beim Dekanat schriftlich beantragen, ihr Studium in einem Studiengang gemäss dieser Ordnung nach Massgabe der entsprechenden Studienordnung fortzusetzen. Die jeweiligen Studienordnungen legen die
-Frist für die Antragstellung und die Bedingungen für den Übertritt fest.
-Die Studierenden geniessen dabei jedoch keine Vorrechte.
-Inkrafttreten
-§ 26. Diese Ordnung ist zu publizieren. Sie wird sofort wirksam.23)
-
-22)
-23)
-
-SG 446.720.
-Wirksam seit 24. 5. 2002.
+§ 28. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
+der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
+versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
+Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
 13
-1. 10. 2005 71
+1. 10. 2007 77
 
 446.710
 
 Fakultäten
 
-Anhang
-Für die von der Fakultät angebotenen Bachelorabschlüsse gemäss
-§ 5 der Rahmenordnung für die Bachelor- und Masterstudiengänge an
-der Naturwissenschaftlichen Fakultät der Universität Basel vom 15. Januar 2002 gelten folgende Studienordnungen24):
-a) Provisorische Ordnung für das Bachelorstudium Naturwissenschaften, mit der Vertiefungsrichtung Nanowissenschaften an der
-Philosophisch-Naturwissenschaftlichen Fakultät der Universität
-Basel vom 12. Februar 2002
-b) Ordnung für das Bachelorstudium in Naturwissenschaften in Vertiefungsrichtungen der Informatik an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 11. Februar
-2003
-c) Ordnung für das Bachelorstudium Biologie an der PhilosophischNaturwissenschaftlichen Fakultät der Universität Basel vom
-11. Februar 2003
-d) Ordnung für das Studium der Chemie an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 12. Februar
-2002
-e) Ordnung für das Bachelorstudium Geowissenschaften an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität
-Basel vom 12. Februar 2002
-f) Ordnung für das Studium der Mathematik an der PhilosophischNaturwissenschaftlichen Fakultät der Universität Basel vom
-15. Januar 2002
-g) Ordnung für das Bachelorstudium Pharmazeutische Wissenschaften an der Philosophisch-Naturwissenschaftlichen Fakultät der
-Universität Basel vom 18. November 2003
-h) Ordnung für das Studium der Physik an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 15. Januar
-2002
-i) Ordnung für das Studium in Prehistory and Archaeological
-Science / Prähistorische und Naturwissenschaftliche Archäologie
-an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 16. Dezember 2003
-
-24)
+V. Übergangs- und Schlussbestimmungen
+Übergangsbestimmungen
+§ 29. Diese Ordnung ersetzt die Rahmenordnung für die Bachelorund Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom
+15. Januar 2002. Sie gilt für alle Studierenden, die ihr Studium gemäss
+§ 5 dieser Ordnung am 1. August 2007 oder später beginnen oder die
+zum Zeitpunkt des Inkrafttretens dieser Ordnung nach einer in der
+Rahmenordnung für die Bachelor- und Masterstudiengänge sowie die
+Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 15. Januar 2002 genannten Studienordnung studieren.
+2
+Die in dieser Ordnung geregelten Leistungsüberprüfungsmodalitäten gemäss dem Abschnitt «II. Leistungsüberprüfungen» gelten in gleicher Weise für Studierende, die vor dem 1. August 2007 ihr Studium begonnen haben und nach einer alten Studienordnung beenden.
+3
+Studierende, die ihr Studium vor dem 1. Oktober 2002 begonnen
+haben, können dieses gemäss der «Diplomprüfungsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel» vom
+6. April 1999 absolvieren.
+Wirksamkeit
+§ 30. Diese Ordnung ist zu publizieren. Sie wird am 1. August 2007
+wirksam. Zum gleichen Zeitpunkt wird die Rahmenordnung für die
+Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der
+Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
+vom 15. Januar 2002 aufgehoben.
 
 14
-
-Die Studienordnungen können auf der Homepage der Universität www.unibas.ch abgerufen oder beim Dekanat der Philosophisch-Naturwissenschaftlichen Fakultät bzw. dem Departement oder Institut, welches den Studiengang
-anbietet, eingesehen werden.
-
-Phil.-Naturw. Fakultät: RahmenO Bachelor, Master und Doktorat
-
-446.710
-
-Für die von der Fakultät angebotenen Masterabschlüsse gemäss § 5
-der Rahmenordnung für die Bachelor- und Masterstudiengänge an der
-Naturwissenschaftlichen Fakultät der Universität Basel vom 15. Januar
-2002 gelten folgende Studienordnungen25):
-a) Ordnung für das Masterstudium Biologie der Tiere an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
-vom 11. Februar 2003
-b) Ordnung für das Masterstudium Astronomie an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
-vom 17. Dezember 2002
-c) Ordnung für das Studium der Chemie an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 12. Februar
-2002
-d) Ordnung für das Masterstudium Computer Science (Informatik)
-an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 11. Februar 2003
-e) Ordnung für das Masterstudium Erdwissenschaften an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
-vom 12. Februar 2002
-f) Ordnung für das Masterstudium Ökologie an der PhilosophischNaturwissenschaftlichen Fakultät der Universität Basel vom
-11. Februar 2003
-g) Noch nicht erlassen
-h) Ordnung für das Masterstudium Geographie an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
-vom 12. Februar 2002
-i) Ordnung für das Masterstudium Infektionsbiologie/Epidemiologie an der Philosophisch-Naturwissenschaftlichen Fakultät der
-Universität Basel vom 11. Februar 2003
-j) Ordnung für das Studium der Mathematik an der PhilosophischNaturwissenschaftlichen Fakultät der Universität Basel vom
-15. Januar 2002
-k) Ordnung für das Masterstudium Molekularbiologie an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel
-vom 11. Februar 2003
-l) Ordnung für das Masterstudium Nanowissenschaften an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität
-Basel vom 12. Februar 2002
-m) Ordnung für das Studium der Physik an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 15. Januar
-2002
-n) Ordnung für das Masterstudium Pflanzenwissenschaften an der
-Philosophisch-Naturwissenschaftlichen Fakultät der Universität
-Basel vom 11. Februar 2003
-o) Ordnung für das Studium in Prehistory and Archaeologigal
-Science / Prähistorische und Naturwissenschaftliche Archäologie
-an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel vom 16. Dezember 2003
-
-25)
-
-Siehe Fussnote 24.
-
-15
-1. 10. 2005 71
