@@ -3,21 +3,21 @@ jurisdiction: "AI"
 number: "412.002"
 title: "Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/187592/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/5429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1452"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-463.5
+412.002
 
 Weisung des Erziehungsdepartements
 über die Kostentragung für Leistungen
 am Gymnasium Appenzell
-vom 25. Mai 19991
+vom 9. August 2007
 
 Das Erziehungsdepartement des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 35 und Art. 37 der Gymnasialverordnung vom 30. November
@@ -33,48 +33,48 @@ Zur teilweisen Deckung der durch den Schulbetrieb verursachten Kosten wird ein
 Schulgeld erhoben.
 2
 
-Das Schulgeld wird pro Schuljahr in zwei Raten in Rechnung gestellt.
+Das Schulgeld wird pro Schulsemester in Rechnung gestellt.
 Art. 2
 
 1
 
 Für Schüler der 1. - 3. Gymnasialklasse mit Wohnsitz im Kanton Appenzell I.Rh.
-tragen die Schulgemeinden des entsprechenden Wohnsitzes ein Schulgeld im Betrage von Fr. 13’000.— pro Schüler und Jahr.
+bezahlen die Schulgemeinden des entsprechenden Wohnsitzes ein Schulgeld im
+Betrage von Fr. 13'000.-- pro Schüler und Jahr.
 2
 
 Für Schüler der 4. - 6. Gymnasialklasse mit Wohnsitz im Kanton Appenzell I.Rh.
-tragen der Kanton und die Bezirke des entsprechenden Wohnsitzes ein Schulgeld
-im Betrage von je Fr. 6’500.— pro Schüler und Jahr.
-Art. 32
+bezahlen der Kanton und die Bezirke des entsprechenden Wohnsitzes je ein Schulgeld im Betrage von Fr. 6'500.-- pro Schüler und Jahr.
+Art. 3
 1
 
-Für externe Schüler der 1. - 2. Gymnasialklasse, die ausserhalb des Kantons Appenzell I.Rh. wohnen, tragen die Eltern das Schulgeld gemäss Anhang I.
+Für Schüler der 1. und 2. Gymnasialklasse mit Wohnsitz im Kanton Appenzell
+A.Rh. bezahlen die Inhaber der elterlichen Sorge das Schulgeld von Fr. 13'000.--.
 2
 
 Für Schüler der 3. - 6. Gymnasialklasse mit Wohnsitz im Kanton Appenzell A.Rh.
-trägt der Kanton Appenzell A.Rh. ein Schulgeld von Fr. 13’000.— pro Schüler und
-Jahr gemäss der Vereinbarung der Kantone Appenzell Ausserrhoden und Appenzell
-Innerrhoden sowie des Vereins "Schweizerische Kapuziner-Provinz" über die Zusammenarbeit im Mittelschulbereich vom 18. Dezember 1995.
-
-1 Mit Revisionen vom 20. Februar 2002, 9. September 2003 und 1. März 2006.
-2 Neue Fassung (Abs. 1) durch Beschluss des Erziehungsdepartementes vom 20. Februar 2002.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-463.5
-
-2
-
+bezahlen der Kanton Appenzell A.Rh. gemäss der Vereinbarung der Kantone Appenzell A.Rh. und Appenzell I.Rh. über die Zusammenarbeit auf dem Gebiet der
+Mittelschulen vom Oktober 1996, oder die Inhaber der elterlichen Sorge ein Schulgeld von Fr. 13'000.-- pro Schüler und Jahr.
 Art. 4
 1
 
-Für interne Schüler mit Wohnsitz ausserhalb der Kantone Appenzell I.Rh. und Appenzell A.Rh. tragen die Eltern ein Schulgeld von Fr. 7’200.— pro Schüler und Jahr,
-ein Betrag von Fr. 5’800.— verbleibt zu Lasten des Kantons.
+Für interne Schüler mit Wohnsitz ausserhalb des Kantons Appenzell I.Rh. bezahlen
+die Inhaber der elterlichen Sorge ein Schulgeld, das im Internatspreis inbegriffen ist.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.002
+
 2
 
-Die Verpflichtung zur Bezahlung des Schuldgeldes ist auch bei Mündigkeit des
-Schülers von den Eltern, bzw. den bis zum Eintritt der Mündigkeit mit der elterlichen
-Gewalt Betrauten zu übernehmen.
+2
+
+Diese Verpflichtung zur Bezahlung des Schulgeldes bleibt auch bei Mündigkeit des
+Schülers weiterhin bestehen.
+3
+
+Das Departement legt zusammen mit dem Stiftungsrat das der Schule zu überführende Schulgeld fest.
+
 II. Kosten des Internats
 
 Art. 5
@@ -84,93 +84,284 @@ III. Kosten des Tagesinternats
 Art. 6
 1
 
-Für die Mittagsverpflegung von externen Schülern bezahlt das Gymnasium St. Antonius der Trägerschaft des Internates ein Kostgeld, dessen Höhe zwischen dem
-Kanton und der Trägerschaft des Internats im Rahmen des Internatsauftrages geregelt wird.
+Für die Mittagsverpflegung von externen Schülern bezahlt das Gymnasium Appenzell der Trägerschaft des Internats ein Kostgeld, dessen Höhe zwischen dem Kanton und der Trägerschaft des Internats im Rahmen des Internatauftrages geregelt
+wird.
 2
 
-Das Gymnasium St. Antonius erhebt einen Beitrag von rund 60% des Kostgeldes
-bei den die Mittagsverpflegung im Gymnasium St. Antonius einnehmenden Schülern, bzw. deren Eltern oder Inhabern der elterlichen Gewalt.
+Das Gymnasium Appenzell erhebt für die Mittagsverpflegung bei den Schülern,
+2
+bzw. deren Inhabern der elterlichen Sorge einen Beitrag von /3 des Kostgeldes.
 3
 
-Bei Schülern der 1. - 3. Gymnasialklasse mit Wohnsitz im Kanton Appenzell I.Rh.
-tragen die Schulgemeinden des entsprechenden Wohnsitzes einen Beitrag von 2/3
-des Kostgeldes, die Eltern einen Beitrag von 1/3 des Kostgeldes.
-IV. Übrige Kosten
+Bei Schülern der 1. - 3. Gymnasialklassen mit Wohnsitz im Kanton Appenzell I.Rh.
+bezahlen die Schulgemeinden des entsprechenden Wohnsitzes einen Beitrag von
+2
+1
+½ - /3 des Kostgeldes, die Inhaber der elterlichen Sorge einen Beitrag von ½ - /3
+des Kostgeldes.
+IV. Kosten der akademischen Berufsberatung
 
-Art. 71
+Art. 7
 1
 
-Ab dem 4. Schuljahr wird pro Freifach, Schüler und Semester ein Kursgeld von Fr.
-50.-- beim Schüler bzw. dessen Inhabern der elterlichen Sorge erhoben.
+Die Kosten für das normierte Angebot werden durch das Gymnasium übernommen.
+
 2
 
-Prüfungsgebühren für Sprachfächer (wie z.B. DELF etc.) gehen ab dem 4. Schuljahr zu Lasten der Inhaber der elterlichen Sorge.
-
-1 Neue Fassung durch Beschluss des Erziehungsdepartementes vom 1. März 2006 (Inkrafttreten: 1.
-August 2006).
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
-
-463.5
+Die über das normierte Angebot hinaus beanspruchte Zeit der Beratungsstelle wird
+den Inhabern der elterlichen Sorge in Rechnung gestellt.
+V. Lehrmittel
 
 Art. 8
-Die Kosten von Ausflügen, Exkursionen, Sporttagen und dergleichen sind durch die
-Schüler, bzw. deren Eltern oder deren Inhaber der elterlichen Gewalt zu tragen.
+Die Kosten für persönliche Materialien wie Schreibzeug, Taschenrechner, usw. sowie allgemeines Verbrauchsmaterial sind von den Schülern zu tragen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+3
+
+412.002
+
 Art. 9
-Die Überwälzung der Kosten für die Lehrmittel wird durch die Landesschulkommission geregelt.
+1
+
+An Schüler der 1. - 3. Gymnasialklassen werden die Lehrmittel in der Regel leihweise abgegeben.
+2
+
+Lehrmittel, welche auch nach der dritten Klasse Verwendung finden, werden den
+Schülern in Rechnung gestellt.
+3
+
+Schüler ab der 4. Gymnasialklasse tragen die Kosten für sämtliche Lehrmittel, sofern diese nicht ausdrücklich leihweise durch die Schule zur Verfügung gestellt werden.
+4
+
+Werden bei der Rückgabe von leihweise überlassenen Lehrmitteln Schäden festgestellt, die auf unsorgfältige Behandlung schliessen lassen, werden die Lehrmittel
+den entsprechenden Schülern in Rechnung gestellt.
+
+VI. Prüfungsgebühren
+
 Art. 10
-Diese Weisung tritt auf den 1. August 1999 in Kraft.
+Mit der Anmeldung zur Maturaprüfung haben Schüler bzw. deren Inhaber der elterlichen Sorge eine Prüfungsgebühr von Fr. 400.-- zu bezahlen.
+VII. Fächergebühren
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Art. 11
+1
 
-463.5
+Ab dem 4. Schuljahr wird pro Frei- resp. Wahlpflichtfach ein Kursgeld von Fr. 50.-pro Semester beim Schüler bzw. deren Inhabern der elterlichen Sorge erhoben.
+2
+
+Schülern, welche ein Wahlpflichtfach besuchen, wird das im Fach verwendete
+Verbrauchsmaterial semesterweise in Rechnung gestellt.
+Art. 12
+Prüfungsgebühren für Diplome in Sprachfächern (Französisch, Englisch u.a.m.) und
+Buchhaltung/Informatik gehen zu Lasten der Inhaber der elterlichen Sorge.
+VIII. Besondere Kosten
+
+Art. 13
+1
+
+Die Kosten für Ausflüge, Exkursionen, Sporttage und dergleichen mehr sind durch
+die Schüler bzw. die Inhaber der elterlichen Sorge zu bezahlen.
+2
+
+An die Kosten der Projekttage und Maturareise leistet die Schule einen Beitrag gemäss Anhang I.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.002
 
 4
 
-Anhang I1
-Für externe Schüler der 1. und 2. Gymnasialklasse, die ausserhalb des Kantons
-Appenzell I.Rh. wohnen, zahlen die Eltern pro Schuljahr folgendes Schulgeld:
+IX. Weitere Gebühren
 
-Schuljahr 2003/2004
+Art. 14
+1
+
+Für das Ausstellen eines Schülerausweises bezahlt der betroffene Schüler Fr. 1.--.
+
+2
+
+Für das Erstellen von Zeugniskopien bezahlt der betroffene Schüler pro Semesterzeugnis Fr. 5.--.
+3
+
+Nach dem Ablauf der Ausleihfristen für Medien aus der Bibliothek werden Mahngebühren erhoben. Diese betragen:
+- 1. Mahnung Fr. 1.-- 2. Mahnung Fr. 5.-- 3. Mahnung Fr. 10.-4
+
+Die Mahngebühren werden auf Antrag der Bibliothekarin in die nächste ordentliche
+Semesterrechnung aufgenommen.
+5
+
+Verloren gegangene Bücher oder Medien sind vollwertig zu ersetzen. Die Wiederbeschaffung erfolgt durch die Bibliothekarin. Sie stellt Antrag zur Rechnungsstellung
+an den betreffenden Schüler bzw. dessen Inhaber der elterlichen Sorge.
+X. Raumvermietungen
+
+Art. 15
+Für die Benützung von Räumlichkeiten erhebt das Gymnasium Mietgebühren gemäss Anhang II.
+XI. Inkrafttreten
+Dieser Beschluss tritt auf den Beginn des Schuljahres 2007/08 in Kraft.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.002
+
+5
+
+Anhang I
+
+Finanzregelung für die Projekttage und Maturareise
+
+1.
+
+Projekttage
+
+1.1
+
+Beitrag des Gymnasiums pro Schüler
 
 1. Klasse
 2. Klasse
+3. Klasse
+4. Klasse
+5. Klasse
 
-Fr.
-Fr.
+1.2
 
-Schuljahr 2004/2005
+3 Tage Dauer
+Fr. 25.-Fr. 50.-Fr. 50.-Fr. 80.-Fr. 80.--
 
-1. Klasse
-2. Klasse
+5 Tage Dauer
+Fr. 100.-Fr. 100.-Fr. 150.-Fr. 150.-Fr. 150.--
 
-Fr. 10'000.-Fr. 9'000.--
+Schülerbeiträge
 
-Schuljahr 2005/2006
+Schülerbeiträge dürfen nicht höher sein als der maximale Schulbeitrag.
 
-1. / 2. Klasse
+2.
 
-Fr. 10'000.--
+Maturareise
 
-Schuljahr 2006/2007
+Die Schüler der 6. Klasse erhalten an die Kosten ihrer Maturareise einen Beitrag
+des Gymnasiums von Fr. 150.--. Die Ziffer 1.2 findet sinngemässe Anwendung.
 
-1. / 2. Klasse
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-Fr. 11'000.--
+412.002
 
-Schuljahr 2007/2008
+6
 
-1. / 2. Klasse
+Anhang I
+Benützung von Räumlichkeiten
 
-Fr. 12'000.--
+Raumbezeichnung
 
-Schuljahr 2008/2009
+Einzelbelegung
 
-1. / 2. Klasse
+Kursbelegung
 
-Fr. 13'000.--
+Ortsansässige Auswärtige
 
-1 Anhang I: Neue Fassung vom 20. Februar 2002 und 9. September 2003.
+Dauerbenutzung
+nur Ortsansässige
 
-9'000.-8'500.--
+Theatersaal ohne Empore
+Theatersaal mit Empore
+
+300.00
+350.00
+
+450.00
+500.00
+
+Singsaal, pro Lektion 1 1/2 h
+
+*35.00
+
+*35.00
+
+*25.00
+
+Harmoniesaal, pro Lektion 1 1/2
+h
+
+*35.00
+
+*35.00
+
+*25.00
+
+Schulzimmer, max. 4 h
+
+*35.00
+
+*35.00
+
+*25.00
+
+Informatikzimmer, max. 4 h
+
+100.00
+
+150.00
+
+100.00
+
+Jazzkeller, pro Lektion 1 1/2 h
+
+25.00
+
+25.00
+
+15.00
+
+Musikkoje, pro Lektion 1 1/2 h
+
+10.00
+
+15.00
+
+10.00
+
+Turnhalle inkl. Garderobe
+Halbtagesnutzung
+
+50.00
+
+75.00
+
+Tagesnutzung
+
+100.00
+
+150.00
+
+Zusatzproben Theatersaal
+
+50.00
+
+50.00
+
+Mehraufwand Hauswart
+pro Stunde
+
+60.00
+
+60.00
+
+60.00
+
+60.00
+
+Abfallbeseitigung
+pro Container
+
+50.00
+
+50.00
+
+50.00
+
+50.00
+
+300.00 bei 1
+Lekt.
+300.00
+
+*inkl. Benützung der vorhandenen technischen Hilfsmittel (Beamer, Hellraumprojektor, etc.)
