@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070601-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° giugno 2007)
+del 27 gennaio 2005 (Stato 1° agosto 2007)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -120,7 +120,7 @@ latte
 
 82,0 %
 
-2. Per il calcolo delle aliquote dei contributi all’esportazione6 fanno stato le differenze di prezzo e gli aiuti interni qui appresso:
+2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso6:
 
 (cUE )
 
@@ -161,52 +161,52 @@ MMP
 VMP
 BUT
 
-52.00
-154.15
-496.05
+26.90
+146.65
+498.00
 
 0.00
-67.00
-209.00
+53.00
+80.00
 
-52.00
-221.15
-705.05
+26.90
+199.65
+578.00
 
-137.75
-348.65
-892.95
-
-137.75
-281.65
-683.95
-
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
+57.00
+250.20
+731.80
 
 4
 
 5
 6
+
 7
 
 2
 
+57.00
+197.20
+651.80
+
 Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
-(RU 2006 4131), del 27 mar. 2007 (RU 2007 1303), del 14 mag. 2007 (RU 2007 2415) e
-del 6 giu. 2007 (RU 2007 2889).
+(RU 2006 4131), del 27 mar. 2007 (RU 2007 1303), del 14 mag. 2007 (RU 2007 2415),
+del 6 giu. 2007 (RU 2007 2889) e del 31 lug. 2007 (RU 2007 3779).
 RS 632.10, All.
-N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
-e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
+N. 1 dell’all. dell’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per
+i latticini e le prescrizioni relative all’importazione di latte intero in polvere
+(RS 916.350.21).
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
 il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
-taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
-Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2) risp. le
-verifiche dei prezzi dell’UFA (periodo di verifica: da ottobre a dicembre 2006).
+taluni prodotti agricoli trasformati (RS 0.632.401.2) risp. le verifiche dei prezzi dell’UFA
+(periodo di verifica: da feb. a apr. 2007).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -235,11 +235,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-711.40
+699.10
 
 =
 
-144.80
+71.50
 
 Altre esportazioni
 
@@ -270,13 +270,13 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-963.20
+810.00
 
 =
 
-392.90
+158.40
 
-4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
+4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -303,11 +303,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-859.90
+704.10
 
 =
 
-0.00
+66.40
 Aliquota
 (fr./100 kg)
 
@@ -335,14 +335,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1085.70
+891.50
 
 =
 
-265.40
-
-5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
-interni.
+73.60
 
 3
 
@@ -350,6 +347,8 @@ interni.
 
 Tariffa doganale svizzera
 
+5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
+interni.
 6. In deroga alle cifre 3–5 di cui sopra, per le seguenti materie prime del latte sono
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
@@ -376,7 +375,7 @@ riduzione delle aliquote del
 
 B
 
-B Aliquote dei contributi all’esportazione
+Aliquote dei contributi all’esportazione
 delle materie prime diverse da quelle del latte
 
 Le aliquote dei contributi all’esportazione dei seguenti prodotti agricoli di base
@@ -413,9 +412,6 @@ ex
 4021
 4029
 6010
-6021
-6028
-9019
 ex
 
 4
@@ -431,16 +427,13 @@ verso altri Paesi
 82.95
 156.73
 43.23
-42.20b
-42.20b
-42.20b
-42.20b
-42.20b
-42.20b
+47.25b
+47.25b
+47.25b
+47.25b
+47.25b
+47.25b
 28.80b
-0
-0
-0
 0
 0
 0
@@ -461,31 +454,28 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-56.30
-56.30
-56.30
-56.30
-56.30
-56.30
+56.10
+56.10
+56.10
+56.10
+56.10
+56.10
 28.80
-30.30c
-30.30c
-30.15c
+35.35c
+35.35c
+35.18c
 14.65c, d
 18.89c
-0c
-10.89c
+0.00
+12.43c
 61.61c
-13.33c
-30.36c
-9.35c
+15.15c
+34.54c
+9.90c
 61.61c
 53.55c
-30.36c
+34.54c
 18.89c
-53.55c
-11.00c
-30.30c
 
 632.111.723.1
 
@@ -497,6 +487,9 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+6021
+6028
+9019
 9022
 9023
 9028
@@ -522,16 +515,22 @@ gli Stati membri dell’UE
 0
 0
 0
+0
+0
+0
 
 Per le esportazioni
 verso altri Paesi
 
+53.55c
+11.00c
+35.35c
+18.08c
 15.15c
-13.33c
 18.89c
 53.55c
-20.41c
-9.08c
+23.87c
+11.00c
 11.00c
 11.00c
 53.55c
@@ -548,9 +547,9 @@ d
 
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione corrisponde alla
-differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta la verifica dei prezzi dell’UFA (periodo di verifica: da
-ottobre a dicembre 2006).
+differenza di prezzo tra la Svizzera e l'UE per la farina di
+grano tenero giusta la verifica dei prezzi dell’UFA (periodo di
+verifica: da feb. a apr. 2007).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo
