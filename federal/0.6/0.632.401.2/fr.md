@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 1er février 2007)
+(Etat le 1er août 2007)
 
 Art. 1
 
@@ -729,11 +729,11 @@ Lait entier en poudre
 Lait écrémé en poudre
 Beurre
 Sucre blanc
-Œufsa
+Œufs1
 Pommes de terre fraîches
-Graisse végétaleb
-a
-b
+Graisse végétale2
+1
+2
 
 8
 
@@ -755,41 +755,41 @@ CHF. pour
 CHF. pour
 100 kg net
 
-51,36
-34,12
-45,04
-27,61
-30,46
+54,41
+42,16
+48,84
+44,16
+37,25
 95,50
-653,33
+586,90
 457,33
 905,00
-0,00
+–
 255,00
 42,00
 390,00
 
-23,54
-28,22
-23,16
-20,78
-24,85
+25,80
+32,38
+26,29
+34,60
+26,82
 48,26
 354,29
 304,39
 406,98
-0,00
+–
 205,50
 21,00
 160,00
 
-27,80
-5,90
-21,90
-6,85
-5,60
+28,60
+9,80
+22,55
+9,55
+10,45
 47,25
-299,05
+232,60
 152,95
 498,00
 0,00
@@ -802,8 +802,8 @@ facteur 0,85.
 Prix pour les graisses végétales (destinées à la boulangerie et à l’industrie alimentaire)
 avec une teneur en graisse de 100 %.
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2007 du Comité mixte CE-Suisse
-du 31 janv. 2007 (RO 2007 4125).
+Nouvelle teneur selon l’art. 1 de la D no 3/2007 du Comité mixte CE-Suisse
+du 23 août 2007 (RO 2007 4627).
 
 0.632.401.2
 
@@ -823,6 +823,12 @@ Montants de base des matières premières agricoles pris en considération
 pour le calcul des éléments agricoles:
 Matière première agricole
 
+Montant de base
+à compter de l’entrée
+en vigueur
+CHF. pour
+100 kg net
+
 Blé tendre
 Blé dur
 Seigle
@@ -839,6 +845,10 @@ Graisse végétale
 
 c)
 
+Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
+égal à zéro.
+N° du tarif douanier suisse10
+
 1901.9099
 1904.9020
 1905.9040
@@ -854,57 +864,23 @@ ex 2103.9000
 ex 2202.9090
 2208.9010
 2208.9099
+9
 
 10
 
-Montant de base
-après trois années
-à compter de l’entrée
-en vigueur
-
-CHF. pour
-100 kg net
-
-CHF. pour
-100 kg net
-
-25,00
-5,00
+26,00
+9,00
 20,00
-6,00
-5,00
+9,00
+9,00
 43,00
-269,00
+209,00
 138,00
 473,00
 0,00
 36,00
 19,00
 207,00
-
-24,00
-5,00
-19,00
-6,00
-5,00
-40,00
-254,00
-130,00
-448,00
-0,00
-36,00
-18,00
-196,00
-
-Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
-égal à zéro.
-N° du tarif douanier suisse10
-
-9
-
-Montant de base
-à compter de l’entrée
-en vigueur
 
 Observations
 
@@ -913,8 +889,9 @@ Autres que chutney de mangue liquide
 Contenant des composants laitiers des no 0401 et 0402
 
 Mis à jour selon l’art. 1 des D no 1/2006 du Comité mixte du 31 janv. 2006
-(RO 2006 1159), n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 1/2007 du Comité
-mixte CE-Suisse du 31 janv. 2007 (RO 2007 4125).
+(RO 2006 1159), n° 2/2006 du 31 janv. 2006 (RO 2006 1163), no 1/2007 du Comité
+mixte CE-Suisse du 31 janv. 2007 (RO 2007 4125) et no 3/2007 du Comité mixte
+CE-Suisse du 23 août 2007 (RO 2007 4627).
 RS 632.10 annexe
 
 11

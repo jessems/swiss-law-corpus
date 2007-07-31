@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° febbraio 2007)
+(Stato 1° agosto 2007)
 
 Art. 1
 
@@ -705,11 +705,11 @@ Latte intero in polvere
 Latte scremato in polvere
 Burro
 Zucchero bianco
-Uovaa
+Uova1
 Patate fresche
-Grasso vegetaleb
-a
-b
+Grasso vegetale2
+1
+2
 
 8
 
@@ -730,41 +730,41 @@ CHF per 100 kg netti
 
 CHF per 100 kg netti
 
-51,36
-34,12
-45,04
-27,61
-30,46
+54,41
+42,16
+48,84
+44,16
+37,25
 95,50
-653,33
+586,90
 457,33
 905,00
-0,00
+–
 255,00
 42,00
 390,00
 
-23,54
-28,22
-23,16
-20,78
-24,85
+25,80
+32,38
+26,29
+34,60
+26,82
 48,26
 354,29
-304,39
+304,29
 406,98
-0,00
+–
 205,50
 21,00
 160,00
 
-27,80
-5,90
-21,90
-6,85
-5,60
+28,60
+9,80
+22,55
+9,55
+10,45
 47,25
-299,05
+232,60
 152,95
 498,00
 0,00
@@ -777,14 +777,14 @@ il coefficiente 0,85.
 Prezzi dei grassi vegetali (destinati all’industria dei prodotti da forno e alimentare) aventi
 un tenore di materia grassa pari al 100 %.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2007 del Comitato misto del 31 gen. 2007
-(RU 2007 4125).
+Nuovo testo giusta l’art. 1 della Dec. n. 3/2007 del Comitato misto del 23 ago. 2007
+(RU 2007 4627).
 
 0.632.401.2
 
 Prot. n. 2
 
-Tabella IV 9
+Tabella IV9
 Regime d’importazione svizzero
 a)
 
@@ -798,11 +798,9 @@ Importi di base per le materie prime di origine agricola presi in considerazione
 per il calcolo degli elementi agricoli:
 Materia prima agricola
 
-Importo di base applicato Importo di base
+Importo di base applicato
 dall’entrata in vigore
-applicato tre anni
-dopo l’entrata in
-vigore
+CHF per 100 kg netti
 
 Frumento tenero
 Frumento duro
@@ -820,6 +818,9 @@ Grasso vegetale
 
 c)
 
+Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
+Voce tariffaria svizzera10
+
 1901.9099
 1904.9020
 1905.9040
@@ -836,44 +837,23 @@ ex 2202.9090
 2208.9010
 2208.9099
 
+9
+
 10
 
-CHF per 100 kg netti
-
-25,00
-5,00
+26,00
+9,00
 20,00
-6,00
-5,00
+9,00
+9,00
 43,00
-269,00
+209,00
 138,00
 473,00
 0,00
 36,00
 19,00
 207,00
-
-24,00
-5,00
-19,00
-6,00
-5,00
-40,00
-254,00
-130,00
-448,00
-0,00
-36,00
-18,00
-196,00
-
-Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
-Voce tariffaria svizzera10
-
-9
-
-CHF per 100 kg netti
 
 Osservazioni
 
@@ -882,8 +862,9 @@ Diverse dal «chutney» di mango liquido
 Contenenti componenti del latte delle voci 0401 e 0402
 
 Aggiornata dall’art. 1 delle Dec. n. 1/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1159), n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006 1163) e n.
-1/2007 del Comitato misto del 31 gen. 2007 (RU 2007 4125).
+(RU 2006 1159), n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006 1163), n. 1/2007
+del Comitato misto del 31 gen. 2007 (RU 2007 4125) e n. 3/2007 del 23 ago. 2007
+(RU 2007 4627).
 RS 632.10, All.
 
 11

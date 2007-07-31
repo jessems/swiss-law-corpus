@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070201-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. Februar 2007)
+(Stand am 1. August 2007)
 
 Art. 1
 
@@ -721,7 +721,7 @@ Speiseessig
 2209
 
 Tabelle III8
-Referenzpreise der Gemeinschaft und der Schweiz auf dem Inlandsmarkt
+Referenzpreise der Gemeinschaft und der Schweiz auf dem Inlandmarkt
 Landwirtschaftlicher
 Rohstoff
 
@@ -735,11 +735,11 @@ Vollmilchpulver
 Magermilchpulver
 Butter
 Weisszucker
-Eiera
+Eier1
 Kartoffeln, frisch
-Pflanzliche Fetteb
-a
-b
+Pflanzliche Fette2
+1
+2
 
 8
 
@@ -766,13 +766,13 @@ CHF je
 CHF je
 100 kg Eigengewicht
 
-51,36
-34,12
-45,04
-27,61
-30,46
+54,41
+42,16
+48,84
+44,16
+37,25
 95,50
-653,33
+586,90
 457,33
 905,00
 0,00
@@ -780,11 +780,11 @@ CHF je
 42,00
 390,00
 
-23,54
-28,22
-23,16
-20,78
-24,85
+25,80
+32,38
+26,29
+34,60
+26,82
 48,26
 354,29
 304,39
@@ -794,13 +794,13 @@ CHF je
 21,00
 160,00
 
-27,80
-5,90
-21,90
-6,85
-5,60
+28,60
+9,80
+22,55
+9,55
+10,45
 47,25
-299,05
+232,60
 152,95
 498,00
 0,00
@@ -813,8 +813,8 @@ Faktor 0,85.
 Preise für pflanzliche Fette (zum Backen und für die Nahrungsmittelindustrie) mit einem
 Fettgehalt von 100 GHT.
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2007 des Gemischten Ausschusses
-vom 31. Jan. 2007 (AS 2007 4125).
+Fassung gemäss Art. 1 des Beschlusses Nr. 3/2007 des Gemischten Ausschusses
+vom 23. Aug. 2007 (AS 2007 4627).
 
 Prot. Nr. 2
 
@@ -833,6 +833,11 @@ Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
 
+Grundbetrag
+ab Inkrafttreten
+CHF je 100 kg
+Eigengewicht
+
 Weichweizen
 Hartweizen
 Roggen
@@ -849,6 +854,9 @@ Pflanzliche Fette
 
 c)
 
+Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
+Schweizerische Zollposition10
+
 1901.9099
 1904.9020
 1905.9040
@@ -864,54 +872,23 @@ ex 2103.9000
 ex 2202.9090
 2208.9010
 2208.9099
+9
 
 10
 
-Grundbetrag
-ab Inkrafttreten
-+ 3 Jahre
-
-CHF je 100 kg
-Eigengewicht
-
-CHF je 100 kg
-Eigengewicht
-
-25,00
-5,00
+26,00
+9,00
 20,00
-6,00
-5,00
+9,00
+9,00
 43,00
-269,00
+209,00
 138,00
 473,00
 0,00
 36,00
 19,00
 207,00
-
-24,00
-5,00
-19,00
-6,00
-5,00
-40,00
-254,00
-130,00
-448,00
-0,00
-36,00
-18,00
-196,00
-
-Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
-Schweizerische Zollposition10
-
-9
-
-Grundbetrag
-ab Inkrafttreten
 
 Anmerkungen
 
@@ -921,8 +898,8 @@ Milcherzeugnisse der Positionen 0401 und 0402
 enthaltend
 
 Bereinigt durch Art. 1 der Beschlüsse Nr. 1 /2006 und Nr. 2/2006 des Gemischten
-Ausschusses vom 31. Jan. 2006 (AS 2006 1159 1163) und Nr. 1/2007 des Gemischten
-Ausschusses vom 31. Jan. 2007 (AS 2007 4125).
+Ausschusses vom 31. Jan. 2006 (AS 2006 1159 1163), Nr. 1/2007 des Gemischten Ausschusses vom 31. Jan. 2007 (AS 2007 4125) und Nr. 3/2007 des Gemischten Ausschusses
+vom 23. Aug. 2007 (AS 2007 4627).
 SR 632.10 Anhang
 
 11
