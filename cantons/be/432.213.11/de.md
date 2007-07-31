@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/115599/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -127,8 +127,6 @@ bezeichnen ungenügende Leistungen. [Eingefügt am 28. 5. 2004]
 
 Sehr gut
 
-Die Lernziele wurden erreicht.
-
 5
 
 Gut
@@ -149,7 +147,10 @@ Schwach
 
 Sehr schwach
 
-Die Lernziele wurden nicht erreicht.
+Die Lernziele wurden erreicht.
+
+Die Lernziele wurden nicht
+erreicht.
 
 6 Den Noten kommt im französischsprachigen Kantonsteil folgende Bedeutung zu: [Eingefügt am 28. 5.
 
@@ -157,35 +158,40 @@ Die Lernziele wurden nicht erreicht.
 
 6
 
-Die Schülerin oder der Schüler übertrifft die definierten Lernziele bei
-weitem und erfüllt deutlich mehr als die festgelegten
+Die Schülerin oder der Schüler übertrifft die
+definierten Lernziele bei weitem und erfüllt
+deutlich mehr als die festgelegten
 Grundanforderungen.
 
 5
 
-Die Schülerin oder der Schüler übertrifft die definierten Lernziele und
-erfüllt mehr als die festgelegten Grundanforderungen.
+Die Schülerin oder der Schüler übertrifft die
+definierten Lernziele und erfüllt mehr als die
+festgelegten Grundanforderungen.
 
 4
 
-Die Schülerin oder der Schüler erreicht die definierten Lernziele und
-erfüllt die Grundanforderungen.
+Die Schülerin oder der Schüler erreicht die
+definierten Lernziele und erfüllt die
+Grundanforderungen.
 
 3
 
-Die Schülerin oder der Schüler erreicht die definierten Lernziele nur
-teilweise und erfüllt die Grundanforderungen knapp nicht.
+Die Schülerin oder der Schüler erreicht die
+definierten Lernziele nur teilweise und erfüllt die
+Grundanforderungen knapp nicht.
 
 2
 
-Die Schülerin oder der Schüler erreicht die meisten der definierten
-Lernziele nicht und erfüllt die Grundanforderungen deutlich nicht.
+Die Schülerin oder der Schüler erreicht die
+meisten der definierten Lernziele nicht und erfüllt
+die Grundanforderungen deutlich nicht.
 
 1
 
-Die Schülerin oder der Schüler erreicht praktisch keines der
-definierten Lernziele und erfüllt die Grundanforderungen bei weitem
-nicht.
+Die Schülerin oder der Schüler erreicht praktisch
+keines der definierten Lernziele und erfüllt die
+Grundanforderungen bei weitem nicht.
 
 Art. 7 [Fassung vom 28. 5. 2004]
 2. Beurteilung während des Semesters
@@ -296,6 +302,7 @@ jede weitere im Lehrplan ausgewiesene Fremdsprache.
 
 beurteilt.
 Art. 9
+
 Arbeits-, Lern- und Sozialverhalten
 1. Beurteilungsbericht [Fassung vom 28. 5. 2004]
 1 Das Arbeits- und Lernverhalten wird beurteilt: [Absatz 1 Fassung vom 28. 5. 2004]
@@ -389,7 +396,8 @@ erheblich mehr leisten, als die Lernziele verlangen.
 5 Die Bestimmungen des Dekretes vom 21. September 1971 über die besonderen Klassen und den
 
 Spezialunterricht der Volksschule [BSG 432.271] und der Verordnung vom 28. März 1973 über die
-besonderen Klassen und den Spezialunterricht der Volksschule [BSG 432.271.1] bleiben vorbehalten.
+besonderen Klassen und den Spezialunterricht der Volksschule [Aufgehoben, jetzt V vom 19. 9. 2007 über
+die besonderen Massnahmen im Kindergarten und in der Volksschule, BSG 432.271.1] bleiben vorbehalten.
 Art. 13 [Fassung vom 28. 5. 2004]
 Beurteilung der Sachkompetenz bei ILZ
 Die Beurteilung erfolgt nach Artikel 6 und 7 und hat sich im betreffenden Fach oder Teilgebiet oder in den
@@ -437,6 +445,7 @@ Selbstbeurteilungen der Schülerin oder des Schülers sowie allenfalls der Beurt
 Art. 18
 Zeitpunkt
 1 Im 1. bis 5. Schuljahr findet das Gespräch in der zweiten Hälfte des ersten Semesters statt.
+
 2 6. Schuljahr findet das Gespräch vor Ende Februar statt.
 3 Im 7. bis 9. Schuljahr ist der Zeitpunkt des Gesprächs frei wählbar.
 
@@ -476,8 +485,13 @@ bezogen auf das vergangene Semester, [Fassung vom 28. 5. 2004]
 
 g
 
-zum Schullaufbahnentscheid oder zu den Schullaufbahnentscheiden. [Entspricht dem bisherigen
+zum Schullaufbahnentscheid oder zu den Schullaufbahnentscheiden, [Entspricht dem bisherigen
 Buchstaben f]
+
+h
+
+zu den Absenzen und Dispensationen gemäss Artikel 11 der Direktionsverordnung über
+Absenzen und Dispensationen in der Volksschule. [Eingefügt am 16. 3. 2007]
 
 3 Die Schulkommission beschliesst den Beurteilungsbericht auf Antrag der Lehrerinnen- und
 
@@ -518,6 +532,7 @@ der jeweiligen Stufe.
 Stufe, bewahrt die Daten ab Schulaustritt während 15 Jahren auf.
 5. Schullaufbahnentscheide
 5.1 Allgemeines
+
 Art. 22
 Gegenstand
 1 Schullaufbahnentscheide betreffen insbesondere
@@ -605,6 +620,7 @@ Ziel des Übertrittsverfahrens ist es, Schülerinnen und Schüler entsprechend i
 mutmasslichen Entwicklung demjenigen Schultyp und gegebenenfalls denjenigen Niveaufächern der
 Sekundarstufe I zuzuweisen, in denen sie am besten gefördert werden.
 Art. 26
+
 Zeitplan und Zuständigkeiten
 Anhang 3 gibt einen Überblick über den Ablauf und die Zuständigkeiten des Übertrittsverfahrens.
 Art. 27
@@ -612,7 +628,6 @@ Abweichung vom Übertrittsverfahren
 Die Schulkommission kann von den Vorschriften zum Übertrittsverfahren abweichen, wenn wichtige
 Gründe vorliegen und die Eltern einverstanden sind.
 Art. 28
-
 Objektivierung der Beurteilung
 1 Die Lehrkräfte des 6. Schuljahres im Einzugsgebiet einer Schule der Sekundarstufe I führen während
 
@@ -756,6 +771,7 @@ oder Schüler des entsprechenden Schultyps.
 7 Im französischsprachigen Kantonsteil ist der Entscheid den Eltern bis Ende Februar zu eröffnen.
 
 Art. 37
+
 Probesemester im deutschsprachigen Kantonsteil
 1 Das erste Semester der 7. Klasse gilt als Probesemester für Schülerinnen und Schüler in Sekundar-
 
@@ -765,7 +781,6 @@ Sekundarschul- oder im speziellen Sekundarschulniveau besuchen. [Fassung vom 28.
 
 Übrigen gelten die Voraussetzungen für die Schullaufbahnentscheide auf der Sekundarstufe I sinngemäss.
 Art. 38
-
 Probesemester
 im französischsprachigen
 Kantonsteil
@@ -811,8 +826,9 @@ Artikel 8 Absatz 2 definierten Fächer und Teilgebiete keine genügende Note, so
 beiden letzten Semester.
 Art. 42
 Wechsel in höheren Schultyp
-Eine Schülerin oder ein Schüler wechselt in den nächst- höheren Schultyp, wenn die begründete Annahme
-besteht, dass sie oder er den Anforderungen zu genügen vermag.
+Eine Schülerin oder ein Schüler wechselt in den nächst- höheren Schultyp, wenn die begründete
+
+Annahme besteht, dass sie oder er den Anforderungen zu genügen vermag.
 Art. 43
 Niveauwechsel und Schultypwechsel in den Schulen mit Zusammenarbeitsformen [Fassung vom 28. 5.
 2004]
@@ -820,7 +836,6 @@ Niveauwechsel und Schultypwechsel in den Schulen mit Zusammenarbeitsformen [Fass
 
 in zwei aufeinander folgenden Semestern keine genügende Note, wechselt sie oder er im betreffenden
 Fach [Absatz 1 Fassung vom 28. 5. 2004]
-
 a
 
 vom speziellen Sekundarschulniveau in das Sekundarschulniveau oder
@@ -853,8 +868,9 @@ Art. 47 [Fassung vom 28. 5. 2004]
 Handelsmittelschule, Berufsmaturitätsschule und Fachmittelschule mit Fachmaturität
 1 Der Übertritt in eine Handelsmittelschule oder in eine Berufsmaturitätsschule wird in der
 
-Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die Berufsberatung (BerDV [BSG
-435.111.1]) geregelt.
+Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die Berufsberatung (BerDV)
+[Aufgehoben durch DirektionsV vom 6. 4. 2006 über die Berufsbildung, die Weiterbildung und die Berufsberatung,
+BSG 435.111.1] geregelt.
 2 Der Übertritt in eine Fachmittelschule mit Fachmaturität wird in der Gesetzgebung über die kantonalen
 
 Fachmittelschulen mit Fachmaturität geregelt.
@@ -879,6 +895,7 @@ Zuweisung
 1 Die Schülerinnen und Schüler werden in den Niveaufächern Deutsch, Französisch und Mathematik je
 
 dem Niveau A, B oder C zugewiesen.
+
 2 Eine Schülerin oder ein Schüler gehört
 
 a
@@ -895,7 +912,6 @@ c
 zur section g, wenn sie oder er in zwei Niveaufächern dem Niveau C zugewiesen ist.
 
 Art. 50
-
 Niveau (niveau)
 1 Grundsätzlich treten Schülerinnen und Schüler in das folgende Semester mit dem gleichen Niveau pro
 
@@ -1037,7 +1053,6 @@ Art. 60
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Direktionsverordnung vom 3. Juli 1997 über den gymnasialen Unterricht im 9. Schuljahr und den
-
 Unterricht an Maturitätsschulen (MaSDV): [BSG 433.111.1]
 2. Die Weisungen vom 1. Juli 1993 über die Zusammenarbeitsformen an der Sekundarstufe I:
 Ziffer 2.3 Aufgehoben.
@@ -1070,24 +1085,27 @@ was
 
 Anfang des 1. Schuljahres
 
-Grundsätze der Beurteilung, Beurteilungsformen und
-Schullaufbahnentscheide im 1. und 2. Schuljahr
+Grundsätze der Beurteilung, Beurteilungsformen
+und Schullaufbahnentscheide im 1. und 2.
+Schuljahr
 
 Anfang des 3. Schuljahres
 
-Grundsätze der Beurteilung, Beurteilungsformen und
-Schullaufbahnentscheide im 3. bis 6. Schuljahr
+Grundsätze der Beurteilung, Beurteilungsformen
+und Schullaufbahnentscheide im 3. bis 6.
+Schuljahr
 
 Anfang des 5. Schuljahres
 
-Übertrittsverfahren und mögliche Bildungsgänge in der
-Sekundarstufe I
+Übertrittsverfahren und mögliche Bildungsgänge
+in der Sekundarstufe I
 
 Anfang des 7. Schuljahres
 
-Grundsätze der Beurteilung, Beurteilungsformen und
-Schullaufbahnentscheide im 7. bis 9. Schuljahr sowie weitere
-berufliche und schulische Bildungsgänge
+Grundsätze der Beurteilung, Beurteilungsformen
+und Schullaufbahnentscheide im 7. bis 9.
+Schuljahr sowie weitere berufliche und schulische
+Bildungsgänge
 
 Anfang des 8. Schuljahres
 
@@ -1186,27 +1204,32 @@ Was
 
 Wer
 
-5. Schuljahr
-1. Semester
-
-Information über das Übertrittsverfahren Lehrkräfte der abgebenden Schule
-und die möglichen Bildungsgänge in der
+Information über das
+Übertrittsverfahren und die
+möglichen Bildungsgänge in der
 Sekundarstufe I
 
-6. Schuljahr
+Lehrkräfte der abgebenden
+Schule
+
 1. Semester
 
 Orientierungsarbeiten
 
-Lehrkräfte der abgebenden und der
-aufnehmenden Schule
+Lehrkräfte der abgebenden und
+der aufnehmenden Schule
 
-Ende 1. Semester Abgabe des Übertrittsberichts und des
-Übertrittsprotokolls an die Eltern
+Ende 1. Semester
+
+Abgabe des Übertrittsberichts
+und des Übertrittsprotokolls an
+die Eltern
 
 Klassenlehrkraft
 
-vor Ende Februar Übertrittsgespräch
+vor Ende Februar
+
+Übertrittsgespräch
 
 Klassenlehrkraft
 
@@ -1214,7 +1237,8 @@ bis Ende März
 
 allfälliges Einigungsgespräch
 
-Klassenlehrkraft und Schulkommission
+Klassenlehrkraft und
+Schulkommission
 
 bis Ende März
 
@@ -1222,51 +1246,68 @@ bis Ende März
 
 Schulkommission
 
+5. Schuljahr
+1. Semester
+
+6. Schuljahr
+
 Übersicht Übertrittsverfahren von der Primar- zur Sekundarstufe I im französischsprachigen
 Kantonsteil
 Wann
+5. Schuljahr
 
 Was
 
 Wer
 
-5. Schuljahr
 1. Semester
 
-Information über das Übertrittsverfahren Lehrkräfte der abgebenden Schule
-und die möglichen Bildungsgänge in der
+Information über das
+Übertrittsverfahren und die
+möglichen Bildungsgänge in der
 Sekundarstufe I
 
-6. Schuljahr
+Lehrkräfte der abgebenden
+Schule
+
 1. Semester
 
 Orientierungsarbeiten
 
-Lehrkräfte der abgebenden und der
-aufnehmenden Schule
+Lehrkräfte der abgebenden und
+der aufnehmenden Schule
 
 Ende Januar
 
-Abgabe des Übertrittsberichts und des
-Übertrittsprotokolls an die Eltern
+Abgabe des Übertrittsberichts
+und des Übertrittsprotokolls an
+die Eltern
 
 Klassenlehrkraft
 
-bis Mitte Februar Übertrittsgespräch
+bis Mitte Februar
+
+Übertrittsgespräch
 
 Klassenlehrkraft
 
-bis Ende Februar allfälliges Einigungsgespräch
+bis Ende Februar
 
-Klassenlehrkraft und Schulkommission
+allfälliges Einigungsgespräch
 
-bis Ende Februar Übertrittsentscheid
+Klassenlehrkraft und
+Schulkommission
+
+bis Ende Februar
+
+Übertrittsentscheid
 
 Schulkommission
 
+6. Schuljahr
+
 Anhang 4
 7.5.2002 DV
-
 BAG 02–34, in Kraft am 1. 8. 2003
 Änderung
 28.5.2004 DV
@@ -1280,3 +1321,5 @@ Semesters des Schuljahrs 2004/05 die unter Artikel 40 oder Artikel 43 beschriebe
 Promotionsbedingungen nicht, wechselt sie oder er in einen tieferen Schultyp oder wiederholt die
 letzten beiden Semester desselben Schultyps, falls sie oder er im 2. Semester des Schuljahrs
 2003/04 die bisherigen Promotionsbestimmungen nicht erfüllt hat.
+16.3.2007 DV
+über Absenzen und Dispensationen in der Volksschule, BAG 07–56 (Art. 12), in Kraft am 1. 8. 2007
