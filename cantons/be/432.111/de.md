@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.111"
 title: "Kindergartenverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/115943/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21198"
 format: "pdf"
 ---
@@ -42,17 +42,17 @@ Kindergartenkommission an.
 schriftlich mit; eine Nichtaufnahme ist zu begründen.
 Art. 5
 Zu besuchender Kindergarten
-1 Das zuständige Gemeindeorgan bestimmt, wo das Kind den Kindergarten besuchen kann. [Fassung vom
+1 Das zuständige Gemeindeorgan bestimmt, wo das Kind den Kindergarten besuchen kann. [Fassung
 
-2. 5. 1990]
+vom 2. 5. 1990]
 2 Besondere Lösungen im Sinne von Artikel 12 Absatz 1 des Kindergartengesetzes [BSG 432.11] bleiben
 
 vorbehalten.
 Art. 6
 Verantwortung der Eltern, Abwesenheiten, Zurückweisung
-1 Die Eltern sorgen für den regelmässigen Kindergartenbesuch ihres in den Kindergarten aufgenommenen
+1 Die Eltern sorgen für den regelmässigen Kindergartenbesuch ihres in den Kindergarten
 
-Kindes.
+aufgenommenen Kindes.
 2 Abwesenheiten des Kindes sind von den Eltern der Lehrkraft für den Kindergarten vor Beginn der im
 
 Zeitplan festgelegten Kindergartenzeit zu melden. [Fassung vom 9. 5. 2001]
@@ -75,9 +75,9 @@ selbstständig.
 430.250] geregelt.
 
 IIIa. Die Kindergartenleitung [Eingefügt am 9. 5. 2001]
-Art. 8 [Fassung vom 9. 5. 2001]
-Die Aufgaben und Kompetenzen der Kindergartenleitung sind in der Verordnung vom 21. Dezember 1994
-über die Anstellung der Lehrkräfte [BSG 430.251.0] (LAV), insbesondere in Anhang 4, geregelt.
+Art. 8 [Fassung vom 28. 3. 2007]
+Die Aufgaben und Kompetenzen der Kindergartenleitung sind in der Verordnung vom 28. März 2007 über
+die Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) geregelt.
 Art. 9
 ... [Aufgehoben am 17. 11. 1993]
 Art. 10
@@ -119,44 +119,65 @@ b
 
 Vollzug der ihr durch die Lehreranstellungsgesetzgebung übertragenen Aufgaben und
 Befugnisse; [Fassung vom 9. 5. 2001]
+
 c– ... [Aufgehoben am 17. 11. 1993]
 e
 f
 Erstellen von Voranschlag und Abrechnung über die Betriebskosten nach Weisung und
 zuhanden des Trägers des Kindergartens;
-g Anschaffungen im Rahmen des ihr zur Verfügung stehenden Kredites, im Einvernehmen mit der
+g
+
+Anschaffungen im Rahmen des ihr zur Verfügung stehenden Kredites, im Einvernehmen mit der
 Lehrkraft für den Kindergarten. Die Kommission hat für den nötigen Unterhalt und für die
 Ausrüstung des Kindergartens besorgt zu sein und das Kindergarteninventar zu überwachen. Der
 Lehrkraft für den Kindergarten ist für laufende Ausgaben für Spiel-, Beschäftigungs- und
 Verbrauchsmaterial der nötige Betrag zur Verfügung zu stellen; [Fassung vom 9. 5. 2001]
-h Entscheid über die Aufnahme der Kinder und deren Einteilung in Klassen bzw. Gruppen;
+
+h
+
+Entscheid über die Aufnahme der Kinder und deren Einteilung in Klassen bzw. Gruppen;
+
 i
+
 Entscheid über die Umteilung einzelner Kinder;
-k Zuteilung der Klassen bzw. Gruppen an die Lehrkraft für den Kindergarten; [Fassung vom 9. 5.
+
+k
+
+Zuteilung der Klassen bzw. Gruppen an die Lehrkraft für den Kindergarten; [Fassung vom 9. 5.
 2001]
 
 l
 
 Genehmigung der Unterrichtsorganisation (Zeitplan, jährliche, wöchentliche und tägliche
 Kindergartenzeit); [Fassung vom 9. 5. 2001]
+
 m Entscheid über die Dispensation von Kindern;
-n Festsetzen der Ferien (diese richten sich in der Regel nach denjenigen der Schule); [Fassung vom
-9. 5. 2001]
+n
+
+Festsetzen der Ferien (diese richten sich in der Regel nach denjenigen der Schule); [Fassung
+vom 9. 5. 2001]
 
 o
-p
-q
-
-r
-s
 
 ... [Aufgehoben am 9. 5. 2001]
+
+p
+
 ... [Aufgehoben am 29. 10. 1997]
+
+q
+
 Benachrichtigung der Vormundschaftsbehörde, sofern Anzeichen für schwere Mängel in der
 Pflege oder Erziehung eines Kindes durch die Eltern oder für eine anderweitige Gefährdung
 vorliegen;
+
+r
+
 Entscheid über die Veranstaltungen des Kindergartens im Einvernehmen mit der Lehrkraft für
 den Kindergarten. [Fassung vom 9. 5. 2001]
+
+s
+
 ... [Aufgehoben am 9. 5. 2001]
 
 2 Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und Fortbildung der
@@ -181,10 +202,10 @@ Primarschulverordnung [BSG 432.211.1] genannten Versicherungssummen wird eine Fr
 Schuljahres 1986/87 gewährt. Auf Gesuch hin kann die Erziehungsdirektion einzelnen Trägern in
 begründeten Fällen diese Frist bis Beginn des Schuljahres 1991/92 verlängern.
 Art. 18
-Änderung eines Erlasses
-Die Verordnung vom 5. September 1973 über die Pflichtlektionen der Lehrer [Aufgehoben durch V vom 21.
-12. 1994 über die Anstellung der Lehrkräfte; BSG 430.251.0] wird wie folgt geändert:
 
+Änderung eines Erlasses
+Die Verordnung vom 5. September 1973 über die Pflichtlektionen der Lehrer [Aufgehoben, jetzt V vom 28.
+3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0] wird wie folgt geändert:
 Art. 19
 Aufhebung eines Erlasses
 Das Reglement vom 26. November 1969 für die Kindergärten im Kanton Bern wird aufgehoben.
@@ -196,12 +217,21 @@ Im Namen des Regierungsrates
 Der Präsident: Krähenbühl
 Der Staatsschreiber: Josi
 Anhang
-30. 1. 1985 V GS 1985/19, in Kraft am 1. 8. 1985
+30.1.1985 V
+GS 1985/19, in Kraft am 1. 8. 1985
 Änderungen
-2. 5. 1990 V GS 1990/252, in Kraft am 1. 8.1990
-4. 8. 1993 V Volksschulverordnung, GS 1993/511 (Art. 29), in Kraft am 1. 8. 1994
-17. 11. 1993 V über die Anstellung der Lehrkräfte (LAV), BAG 94–24 (Art. 49), in Kraft am 1. 8. 1994
-29. 10. 1997 V Volksschulverordnung, BAG 97–86(III.), in Kraft am 1. 1. 1998
-9. 5. 2001 V BAG 01–37, in Kraft am 1. 8. 2001
-27. 11. 2002 V über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in
-Kraft am 1. 1. 2003
+2.5.1990 V
+GS 1990/252, in Kraft am 1. 8.1990
+4.8.1993 V
+Volksschulverordnung, GS 1993/511 (Art. 29), in Kraft am 1. 8. 1994
+17.11.1993 V
+über die Anstellung der Lehrkräfte (LAV), BAG 94–24 (Art. 49), in Kraft am 1. 8. 1994
+29.10.1997 V
+Volksschulverordnung, BAG 97–86(III.), in Kraft am 1. 1. 1998
+9.5.2001 V
+BAG 01–37, in Kraft am 1. 8. 2001
+27.11.2002 V
+über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
+2003
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
