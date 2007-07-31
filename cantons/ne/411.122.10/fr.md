@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/58127/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/58128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ janvier
 Règlement
 de la filière du certificat de culture générale de
 l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget
+
+Etat en
+août 2007
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -68,7 +71,6 @@ dispensé-e-s de cet examen.
 Les élèves venant de la section de préapprentissage du Centre professionnel
 du Littoral neuchâtelois (CPLN) ou du Centre interrégional de formation des
 Montagnes neuchâteloises (CIFOM) peuvent être admis-e-s sur dossier.
-
 FO 2006 No 6
 
 1
@@ -103,11 +105,11 @@ peuvent être admis-e-s. La direction étudie et juge chaque cas pour lui-même.
 III. Durée des études et fréquentation des cours
 Durée
 
-Art. 7
+Art. 71)
 
 1
 
-La durée des études est de trois ans.
+La durée des études est de trois ans à plein temps.
 
 2
 
@@ -147,14 +149,18 @@ représentantes légaux-ales en aient fourni l'autorisation, les élèves mineur
 sont habilité-e-s à rédiger et signer eux-elles-mêmes les excuses justifiant
 leurs absences. La direction peut retirer ce droit à un élève lorsque les
 circonstances l'exigent.
+
+1)
+
+2
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+411.122.10
 3
 
 En cas d'absences répétées ou de longue durée, un certificat médical peut
 être exigé.
-
-2
-
-411.122.10
 Demandes de
 congé
 
@@ -215,13 +221,13 @@ semaines et interdiction de se présenter aux examens;
 – exclusion de l'élève, sur préavis de la conférence de classe et du Conseil
 de direction.
 
+3
+
+411.122.10
 Dispenses
 
 Art. 15 1La direction peut dispenser de certains cours les candidat-e-s qui
 sont en mesure de justifier d'une formation de base étendue dans les
-3
-
-411.122.10
 disciplines inscrites au plan d'études. Les élèves au bénéfice d'une telle
 dispense doivent néanmoins subir les épreuves d'évaluation.
 2
@@ -301,10 +307,12 @@ V. Conditions de promotion de première et de deuxième années
 Conditions de
 promotion
 
-Art. 20 1Pour être promu-e de première en deuxième année ou de deuxième
-en troisième année, il faut remplir les conditions suivantes:
+Art. 202) 1Pour être promu-e de première en deuxième année ou de deuxième
+en troisième année, un-e élève doit satisfaire aux conditions cumulatives
+suivantes:
 – une moyenne générale de 4,0 au moins;
-– pas plus de deux moyennes ou appréciations insuffisantes;
+– pas plus de deux moyennes de discipline ou appréciations insuffisantes
+avant les combinaisons prévues à l'article 18;
 – la somme de tous les écarts vers le bas par rapport à la note 4 égale ou
 inférieure à 2 points.
 2
@@ -362,15 +370,18 @@ Art. 24 En première et en deuxième années, un-e élève qui répète l'année
 doit satisfaire aux conditions de promotion dès la fin du premier semestre de
 l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
 
+2)
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+5
+
+411.122.10
 VI. Conditions d'obtention du certificat de culture générale
 Travail personnel
 
 Art. 25 1Dans le courant des deux années qui précèdent l'examen, chaque
 élève doit effectuer, seul-e ou en équipe, un travail autonome d'une certaine
-
-5
-
-411.122.10
 importance. Ce travail fait l'objet d'un rapport écrit ou d'un commentaire rédigé
 et d'une présentation orale devant un jury d'au moins deux membres.
 2
@@ -454,34 +465,45 @@ expression;
 éducation physique et sportive;
 travail personnel.
 
-Art. 28 Les matières suivantes font l'objet de l'examen de certificat de culture
-générale – option santé:
-– français: écrit et oral;
-– langue 2: écrit et oral;
-– langue 3: écrit et oral;
-– mathématiques: écrit;
-– biologie: écrit;
-– chimie ou physique (selon le choix du-de la candidat-e): écrit;
+Art. 283) 1Les matières suivantes font l'objet d'un examen de certificat de
+culture générale, option santé:
+– français;
+– langue 2;
+3)
 
 6
 
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
 411.122.10
-– psychologie ou histoire – géographie – civisme (selon le choix du-de la
-candidat-e): oral.
+– langue 3;
+– mathématiques;
+– biologie;
+– chimie ou physique (selon le choix du-de la candidat-e);
+– psychologie ou histoire, géographie, civisme (selon le choix du-de la
+candidat-e).
+2
+
+L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
+
 Disciplines
-Art. 29 Les matières suivantes font l'objet de l'examen de certificat de culture
+Art. 294) 1Les matières suivantes font l'objet d'un examen de certificat de
 d'examen option
-générale – option socio-pédagogique:
+culture générale, option socio-pédagogique:
 socio-pédagogique
 
-– français: écrit et oral;
-– langue 2: écrit et oral;
-– langue 3: écrit et oral;
-– mathématiques: écrit;
-– psychologie: oral;
-– philosophie ou histoire – géographie – civisme (selon le choix du-de la
-candidat-e): oral;
-– créativité: épreuve pratique.
+– français;
+– langue 2;
+– langue 3;
+– mathématiques;
+– psychologie;
+– philosophie ou histoire, géographie, civisme (selon le choix du-de la
+candidat-e);
+– créativité.
+2
+
+L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
+
 Admission aux
 examens
 
@@ -520,6 +542,14 @@ examens
 Art. 34 1Les épreuves écrites ont une durée de deux heures au minimum et
 de quatre heures au maximum, excepté l'épreuve pratique des activités
 créatrices qui a une durée plus longue selon la nature de l'examen.
+
+4)
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+7
+
+411.122.10
 2
 
 Les épreuves orales individuelles ont une durée de quinze ou vingt minutes.
@@ -534,10 +564,6 @@ et d'examen
 Art. 35 1Dans chaque discipline qui n'est pas soumise à un examen, la note
 finale de certificat est établie sur la base des résultats de la dernière année
 enseignée.
-
-7
-
-411.122.10
 2
 
 Pour les disciplines qui font l'objet d'un examen, la note finale de certificat est
@@ -591,9 +617,22 @@ une insuffisance intervenant dans les conditions de réussite.
 Répétition de
 l'examen
 
-Art. 39 L'examen final ne peut être répété qu'une seule fois et pour autant
+Art. 395) 1L'examen final ne peut être répété qu'une seule fois et pour autant
 que l'année terminale soit elle aussi répétée.
+2
 
+En cas de répétition de l'année terminale, l'élève peut demander, sous
+réserve de l'aval du Conseil de classe, à être dispensé-e des disciplines dans
+lesquelles il-elle a acquis une moyenne de 5 au moins, pour autant que ces
+dernières ne fassent pas l'objet d'un examen. L'éducation physique et sportive
+ne peut faire l'objet d'une telle dispense.
+5)
+
+8
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+
+411.122.10
 Mention
 
 Art. 40 La mention "très bien" est décernée aux candidat-e-s obtenant le
@@ -613,10 +652,6 @@ certificat
 Art. 42 1Les élèves de la classe de raccordement qui obtiennent 5 dans
 chaque discipline avant la fin du mois d'octobre peuvent être transféré-e-s en
 classe de première année de certificat de culture générale.
-
-8
-
-411.122.10
 2
 
 Les élèves des classes de première année de certificat de culture générale
@@ -655,7 +690,7 @@ Recours
 Art. 46 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19791).
+(LPJA), du 27 juin 19796).
 
 Entrée en vigueur
 
@@ -666,7 +701,7 @@ Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-1)
+6)
 
 RSN 152.130
 
