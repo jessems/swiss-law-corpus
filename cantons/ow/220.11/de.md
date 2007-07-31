@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "220.11"
 title: "Verordnung über die Einführung des Bundesgesetzes über das Obligationenrecht"
 lang: "de"
-version: "1997-02-15"
-source: "https://www.lexfind.ch/tolv/68824/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13441"
 format: "pdf"
 ---
@@ -61,22 +61,21 @@ Ausfällung von Ordnungsbussen wegen unberechtigter Ausstellung von Warenpapiere
 
 Art. 2
 1
-
 Kantonale Depositenstelle für Bareinzahlungen auf das Aktienkapital
 neugegründeter Gesellschaften (Art. 633 Abs. 3 OR), für Bareinzahlungen
 bei Aktienkapitalerhöhungen bestehender Gesellschaften (Art. 650 OR)
 sowie für die Ausstellung der Bescheinigungen über erfolgte Einzahlungen
 (Art. 635 Abs. 1, Art. 650 in Verbindung mit Art. 635 Abs. 1 OR) ist die
 Obwaldner Kantonalbank.
-
 2
-
 Die Aushändigung der Einzahlungen auf das Aktienkapital an die
 Verwaltung (Art. 633 Abs. 1 bzw. Art. 650 OR) darf durch die Depositenstelle
 erst nach schriftlicher Ermächtigung durch das kantonale Handelsregisteramt erfolgen.
+
 Art. 3 und 45
 
-Einführung des Bundesgesetzes über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -84,7 +83,7 @@ Art. 5
 1
 
 Zur Feststellung von Tatbeständen und Verhältnissen sind, sofern diese
-Verordnung nicht anders verfügt, die öffentlichen Schreiber zuständig.
+Verordnung nicht anders verfügt, die Notare6 zuständig.
 Insbesondere besteht diese Zuständigkeit für folgende Fälle:
 Art. 204,
 
@@ -116,67 +115,51 @@ Frachtgut.
 
 2
 
-Der Mitwirkung des öffentlichen Schreibers bei der Verwertung einer Sache
-hat die Verfügung des Kantonsgerichtspräsidenten gemäss Art. 9 dieser
+Der Mitwirkung des Notars bei der Verwertung einer Sache hat die
+Verfügung des Kantonsgerichtspräsidenten gemäss Art. 9 dieser
 Verordnung vorauszugehen.
-
 3
 
 Ist Gefahr wegen schnellen Verderbens einer Sache vorhanden, so kann
 die Verfügung zur Verwertung telegraphisch eingeholt und erteilt werden
 unter nachheriger schriftlicher Bestätigung.
 Art. 6
-
 1
 
 Gesuche und Anträge in den in Art. 5 hievor angeführten Fällen sind
-mündlich oder schriftlich beim öffentlichen Schreiber anzubringen. Dieser
-kann, wo es ihm angebracht erscheint und keine Gefahr im Verzuge ist, eine
-schriftliche Eingabe verlangen.
-
+mündlich oder schriftlich beim Notar anzubringen. Dieser kann, wo es ihm
+angebracht erscheint und keine Gefahr im Verzuge ist, eine schriftliche
+Eingabe verlangen.
 2
 
 In allen Fällen ist ein Protokoll aufzunehmen, das enthalten soll: Ort und
 Zeit der Behandlung, den Antragsteller, den Gegenstand des Antrages,
 Angabe der vorgelegten Urkunden, die allfällige Mitteilung an die Beteiligten
 und deren Erklärung, die erlassene Verfügung.
-
 3
-
-Der öffentliche Schreiber ist befugt, zur Feststellung eines Tatbestandes
-nötigenfalls Sachverständige beizuziehen.
-
+Der Notar ist befugt, zur Feststellung eines Tatbestandes nötigenfalls
+Sachverständige beizuziehen.
 4
 
-Die Verfügung des öffentlichen Schreibers ist endgültig.
+Die Verfügung des Notars ist endgültig.
 
-Art. 76
+Art. 77
 2. Betreibungs- und Gerichtsbehörden
 Art. 8
-Die obergerichtliche Justizkommission hat die Aufsicht über die Organe der
-Hinterlegung
-(Art. 15
-dieser
-Verordnung)
-und
-über
-die
-Wechselprotestbeamten. Sie lässt die Geschäftsführung alljährlich prüfen
-und erstattet über den Befund Bericht im ordentlichen gerichtlichen
-Rechenschaftsbericht.
-
-Einführung des Bundesgesetzes über das Obligationenrecht
-
-220.11
-
+Die Obergerichtskommission hat die Aufsicht über die Organe der
+Hinterlegung (Art. 15 dieser Verordnung). Sie lässt die Geschäftsführung
+alljährlich prüfen und erstattet über den Befund Bericht im ordentlichen
+gerichtlichen Rechenschaftsbericht.8
 Art. 9
 1
 
 Die Anordnung von Massnahmen und der Erlass von Verfügungen auf
 einseitigen Antrag, die im Obligationenrecht vorgesehen sind, erfolgen,
-soweit diese Verordnung nichts anderes bestimmt, durch den
-Kantonsgerichtspräsidenten.
 
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
+soweit diese Verordnung
+Kantonsgerichtspräsidenten.
 2
 
 Es
@@ -184,10 +167,22 @@ betrifft
 dies
 Obligationenrechtes:
 
+nichts
+
 insbesondere
+
+anderes
+
+220.11
+
+bestimmt,
 
 folgende
 der
+
+durch
+
+den
 
 Bestimmungen
 
@@ -222,7 +217,8 @@ Ort übersandten Sache,
 
 Art. 330,
 
-Bezeichnung eines Vertrauensmannes für die Feststellung des Reingewinnes,
+Bezeichnung eines Vertrauensmannes
+Feststellung des Reingewinnes,
 
 Art. 366,
 
@@ -301,10 +297,6 @@ Art. 775 Abs. 2,
 vorsorgliche Massnahmen bei Klagen auf Auflösung
 der Gesellschaft mit beschränkter Haftung,
 
-Einführung des Bundesgesetzes über das Obligationenrecht
-
-220.11
-
 Art. 809 Abs. 3,
 
 Einberufung der Generalversammlung auf Begehren
@@ -314,6 +306,15 @@ Art. 814 Abs. 2,
 
 vorläufige Entziehung der Vertretungsbefugnis bei der
 Gesellschaft mit beschränkter Haftung,
+
+für
+
+die
+
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
+
+220.11
 
 Art. 831 Abs. 2,
 
@@ -341,23 +342,17 @@ Der Kantonsgerichtspräsident ist ferner zuständig für die Anordnung von
 Massnahmen und den Erlass von Verfügungen auf einseitigen Antrag in
 nachfolgenden Fällen der Kraftloserklärung von Wertpapieren: Art. 971, 972,
 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziff. 19 OR.
-Art. 117
+Art. 119
 
 Art. 12
 1
-
 Der Kantonsgerichtspräsident ist der zuständige erstinstanzliche Richter in
 folgenden Fällen:
+
 Art. 583 Abs. 2,
 
 Ernennung und Abberufung
 Kollektivgesellschaft,
-
-von
-
-Liquidatoren
-
-der
 
 Art. 585 Abs. 3,
 
@@ -375,9 +370,17 @@ Ernennung und Abberufung von Liquidatoren der
 Kommanditgesellschaft, Art der Veräusserung von
 Grundstücken der Kommanditgesellschaft,
 
-Art. 697 Abs. 3,
+Art. 697 Abs. 4,
 
-Verfügung über die Auskunfterteilung der Aktiengesellschaft an den Aktionär,
+Verfügung über die Auskunftserteilung der Aktiengesellschaft an den Aktionär,10
+
+Art. 697a ff.,
+
+Einsetzung eines Sonderprüfers,11
+
+Art. 740 Abs. 3,
+
+Ernennung eines Liquidators,12
 
 Art. 741,
 
@@ -386,23 +389,30 @@ Aktiengesellschaft (gilt nach Art. 823 und 913 Abs. 1
 sinngemäss auch für die Gesellschaft mit beschränkter
 Haftung und für die Genossenschaft),
 
+Art. 743 Abs. 2,
+
+Benachrichtigung des Richters bei Überschuldung,13
+
 Art. 857 Abs. 3,
 
 Kontrollrechte des Genossenschafters.
 
 2
-
-Die Entscheide des Kantonsgerichtspräsidenten können innert zehn Tagen
-seit der Zustellung auf dem Rekurswege an das Kantonsgericht
-weitergezogen werden. Das Kantonsgericht entscheidet ohne weitern
-Schriftenwechsel nach Anhörung der Parteien endgültig.
-
 3
+
+von
+
+Liquidatoren
+
+der
+
+...14
 
 Dem Rekurs kommt keine aufschiebende Wirkung zu, sofern sie von der
 Rekursbehörde nicht ausdrücklich verfügt wird.
 
-Einführung des Bundesgesetzes über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -412,34 +422,27 @@ Art. 13
 Der Kantonsgerichtspräsident leitet gemäss Art. 202 OR das Vorverfahren
 nach Massgabe der bundesrätlichen Verordnung betreffend das Verfahren
 bei der Gewährleistung im Viehhandel vom 14. November 1911.
-
 2
-
 Im Hauptverfahren kommen für die Gewährleistungsprozesse die
 Vorschriften der Zivilprozessordnung über das beschleunigte Verfahren zur
 Anwendung.
-
 3
 
 Die Klage muss innert zehn Tagen nach Zustellung des Gutachtens der
 Sachverständigen beim Kantonsgericht eingereicht werden.
-
 4
 
 Wird die Klage innert der gesetzten Frist nicht oder wird sie verspätet
 eingereicht, so ist der Anspruch verwirkt.
 Art. 14
-
 1
 
 Gesuche und Anträge nach Art. 12 und 13 dieser Verordnung sind dem
 Kantonsgerichtspräsidenten in der Regel schriftlich einzureichen.
-
 2
 
 Die Streitigkeiten werden vom Einzelrichter im summarischen Verfahren
 behandelt.
-
 3
 
 In allen Fällen ist ein Protokoll zu führen.
@@ -500,7 +503,8 @@ unverzüglich bei der Obwaldner Kantonalbank anzulegen bzw. ihr zur
 Aufbewahrung zu übergeben. Die aus dieser Anlage erwachsenden Zinse
 sind dem Hinterleger gutzuschreiben.
 
-Einführung des Bundesgesetzes über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -529,13 +533,13 @@ Zivilprozessverfahrens.
 II. Abschnitt
 Ortsgebrauch
 Art. 20
-Als ortsübliche Ziele bei Kündigung von Mietverträgen (Art. 267 Ziff. 1 OR)
+Als ortsübliche Ziele bei Kündigung von Mietverträgen (Art. 266b ff. OR)
 gelten für je ein Jahr Mitte März, für je ein halbes Jahr Mitte März und Mitte
-September.
+September.15
 Art. 21
 Als ortsübliche Ziele bei der Kündigung von Pachtverträgen um
 landwirtschaftliche Grundstücke werden der 1. März und der 1. November
-verurkundet (Art. 290 Abs. 2 OR).
+verurkundet (Art. 16 Abs. 3 LPG16). 17
 
 III. Abschnitt
 Das Handelsregister
@@ -554,35 +558,23 @@ Ordnungsbussen nach Art. 943 OR werden erstinstanzlich vom
 Registerführer ausgefällt. Das Bussenerkanntnis kann innert zehn Tagen
 nach der Zustellung an die Aufsichtsbehörde weitergezogen werden.
 Art. 24
-
 1
-
-Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren den
-Registerführer und einen Stellvertreter.
-
-Einführung des Bundesgesetzes über das Obligationenrecht
-
 2
 
-Die
-Geschäftsführung
-des
-Justizdepartement unterstellt.
+Der Regierungsrat bestimmt den Registerführer und einen Stellvertreter.18
 
-Handelsregisteramtes
+Die Geschäftsführung des Handelsregisteramtes wird dem Volkswirtschaftsdepartement unterstellt.19
+
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
-
-wird
-
-dem
 
 Art. 25
 1
 
 Der Registerführer besorgt das Register gemäss den hiefür geltenden
 Gesetzen, Verordnungen, Instruktionen und Weisungen.
-
 2
 
 Er ist für seine Amtsverrichtungen verantwortlich.
@@ -593,83 +585,16 @@ Er hat für getreue Pflichterfüllung beim Landammannamt das Handgelübde
 abzulegen.
 Art. 26
 Die Ausstandsverhältnisse der Mitglieder der Aufsichtsbehörde und des
-Registerführers regeln sich nach den Vorschriften für öffentlichen Schreiber
-(Art. 14 des EG zum ZGB).
+Registerführers regeln sich nach den Vorschriften für Urkundspersonen
+(Art. 11 Beurkundungsgesetz20). 21
 Art. 27
 Der Handelsregisterführer hat sich nach Weisung der Aufsichtsbehörde an
 bestimmten Werktagen und Stunden dem Publikum zur Verfügung zu
 stellen. Die Bürozeiten sind im Amtsblatt zu veröffentlichen.
-Art. 28
+Art. 28 bis 3222
 
-1
-
-Wer ein Handels-, Fabrikations- oder ein anderes nach kaufmännischer Art
-geführtes Gewerbe betreibt, ist bei einer Ordnungsbusse von Fr. 10.– bis
-Fr. 500.– verpflichtet, sich am Orte seiner Hauptniederlassung in das
-Handelsregister eintragen zu lassen (Art. 934 Abs. 1 und Art. 943 OR und
-Art. 52 der eidgenössischen Verordnung).
-
-2
-
-Wer unter einer Firma ein Geschäft betreibt, das nicht eintragspflichtig ist,
-hat das Recht, sich am Orte der Hauptniederlassung in das Handelsregister
-eintragen zu lassen (Art. 934 Abs. 2 OR).
-Art. 29
-
-1
-
-Der Registerführer ist verpflichtet, die Inhaber eintragungspflichtiger
-Gewerbe zu ermitteln und ihre Eintragung herbeizuführen (Art. 63 Abs. 1
-und 2 der eidgenössischen Verordnung).
-
-2
-
-Die Gerichts- und Gemeindebehörden sind verpflichtet, dem Registerführer
-und der Aufsichtsbehörde die zur Erfüllung ihrer Aufgabe nötigen
-Aufschlüsse zu erteilen (Art. 63 Abs. 3 und 5 der eidgenössischen
-Verordnung).
-Art. 30
-
-1
-
-Beschwerden gegen die Verfügungen des Registerführers oder bei
-Säumnis desselben entscheidet die Aufsichtsbehörde.
-
-2
-
-Die Frist für Beschwerden gegen Verfügungen beträgt vierzehn Tage von
-der Zustellung an gerechnet (Art. 3 Abs. 4 der eidgenössischen
-Verordnung).
-
-3
-
-Mit Ausnahme blosser Ermächtigungen sind alle Entscheide der
-Aufsichtsbehörde dem eidgenössischen Justiz- und Polizeidepartement
-mitzuteilen (Art. 3 Abs. 5 der eidgenössischen Verordnung).
-
-4
-
-Der Weiterzug an das Bundesgericht gemäss Art. 5 der eidgenössischen
-Verordnung bleibt vorbehalten.
-
-Einführung des Bundesgesetzes über das Obligationenrecht
-
-220.11
-
-Art. 31
-Wer verpflichtet ist, seine Firma in das Handelsregister eintragen zu lassen,
-hat diejenigen Bücher ordnungsgemäss zu führen, die nach Art und Umfang
-seines Geschäftes nötig sind, um die Vermögenslage des Geschäftes und
-die mit dem Geschäftsbetriebe zusammenhängenden Schuld- und
-Forderungsverhältnisse sowie die Betriebsergebnisse der einzelnen
-Geschäftsjahre festzustellen (Art. 957 OR).
-Art. 32
-Wer zur Führung von Geschäftsbüchern verpflichtet ist, hat diese während
-zehn Jahren vom Tage der letzten Eintragung an aufzubewahren. Die
-eingegangenen und die Kopien der ausgegangenen Geschäftskorrespondenzen sind während zehn Jahren aufzubewahren (Art. 962 OR).
 Art. 33
-Verletzungen der Pflicht
-zur geordneten Buchführung sowie zur
+Verletzungen der Pflicht zur geordneten Buchführung sowie zur
 Aufbewahrung von Geschäftsbüchern und Geschäftskorrespondenzen
 werden, wenn nicht die Strafbestimmungen des Konkursrechtes oder des
 allgemeinen Strafrechtes zutreffen, mit Busse von Fr. 20.– bis Fr. 500.–
@@ -691,19 +616,18 @@ Art. 36
 Die Besoldung des Registerführers besteht in den gemäss bundesrätlichen
 Vorschriften bezogenen Gebühren, soweit diese nicht an die Bundeskasse
 abzuliefern sind. Es wird keine besondere Büroentschädigung ausgerichtet.
-
 2
 
 Wird die Führung des Registers einem kantonalen Kanzleibeamten
 übertragen, so regelt der Regierungsrat die Besoldungsverhältnisse.
-
 3
 
 Über alle Gebühren sowie Ordnungsbussen hat der Registerführer
 zuhanden der kantonalen Finanzdirektion bzw. Bundeskasse genaue
 Rechnung zu führen.
 
-Einführung des Bundesgesetzes über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -711,23 +635,19 @@ IV. Abschnitt
 Gebührenwesen
 Art. 37
 1
-
 Die gemäss vorstehender Verordnung amtierenden Gerichtsbehörden
-werden nach den Grundsätzen des Sporteltarifs über den Zivilprozess
-entschädigt.
-
+werden nach der Gebührenordnung für die Rechtspflege23 entschädigt.24
 2
 
-Ebenso beziehen die öffentlichen Schreiber die Gebühren nach dem für sie
-bestehenden Tarife. Beanstandungen entscheidet der Regierungsrat.
-
+Ebenso beziehen die Urkundspersonen die Gebühren nach der
+Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren25. 26
 3
 
-...8
+...27
 
 4
 
-...9
+...28
 
 Art. 38
 Die Entgegennahme von Hinterlegungen wird wie folgt entschädigt:
@@ -745,8 +665,8 @@ e. für Vieh ist nebst den Fütterungs- und Wartungskosten zu bezahlen: für
 ein Stück Grossvieh pro Tag 30 Cts. und für ein Stück Kleinvieh 20 Cts.
 Art. 39
 Die Behörden, die um eine Amtshandlung angegangen werden, sind
-allgemein berechtigt, Vorschüsse für die Kosten zu verlangen. Auslagen
-sind stets besonders zu vergüten.
+allgemein berechtigt, Vorschüsse für die Kosten zu verlangen. Auslagen sind
+stets besonders zu vergüten.
 
 V. Abschnitt
 Schlussbestimmungen
@@ -754,13 +674,14 @@ Art. 40
 Mit dem Inkrafttreten dieser Einführungsverordnung werden alle mit ihr im
 Widerspruch stehenden Bestimmungen aufgehoben. Insbesondere werden
 aufgehoben die Vollziehungsverordnung zum Obligationenrecht vom
-20. Hornung 188310, diejenige vom 23. Januar 191211, ebenso die
-Abänderung vom 5. Juni 192612, die Verordnung über Einführung der
-Handelsregister vom 23. Wintermonat 188213.
+20. Hornung 188329, diejenige vom 23. Januar 191230, ebenso die
+Abänderung vom 5. Juni 192631, die Verordnung über Einführung der
+Handelsregister vom 23. Wintermonat 188232.
 Art. 41
-Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.14
+Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.33
 
-Einführung des Bundesgesetzes über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 1
 
@@ -777,6 +698,25 @@ Einführung des Bundesgesetzes über das Obligationenrecht
 12
 13
 14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
 
 220.11
 
@@ -786,16 +726,38 @@ Beurkundungs-, Grundbuch- und Schatzungsgebühren vom 29. Februar 1980, in Kraft
 seit 1. Januar 1981 (LB XVII, 232), die Verordnung über die öffentliche Beurkundung
 (Beurkundungsverordnung) vom 19. Dezember 1980, in Kraft seit 1. März 1981
 (LB XVII, 313), die Versteigerungsverordnung vom 4. September 1987, in Kraft seit
-1. Januar 1988 (LB XX, 63), und den Nachtrag zur Verordnung über den Zivilprozess
+1. Januar 1988 (LB XX, 63), den Nachtrag zur Verordnung über den Zivilprozess
 (Zivilprozessordnung) vom 22. November 1996, in Kraft seit 15. Februar 1997
-(LB XXIV, 150)
+(LB XXIV, 150), und das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420)
 SR 220
 SR 210
 SR 220
 Aufgehoben durch Art. 30 der Beurkundungsverordnung vom 19. Dezember 1980
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.);
+diese Änderung ist in Art. 5 und 6 berücksichtigt
 Aufgehoben durch Art. 14 der Versteigerungsverordnung vom 4. September 1987
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 Aufgehoben durch Ziff. II des Nachtrags zur Zivilprozessordnung vom 22. November
 1996
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+SR 221.213.2
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+GDB 210.3
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+GDB 134.15
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
+GDB 213.61
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 Aufgehoben durch Art. 30 Bst. d der Verordnung über die Beurkundungs-, Grundbuchund Schatzungsgebühren vom 29. Februar 1980
 Aufgehoben durch Art. 34 Bst. c der Gebührenordnung für die Staatsverwaltung vom
 26. Januar 1979
