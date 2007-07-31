@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/74971/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/74972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ socialas;
 6 University of St.Gallen - Graduate School of Business, Economics, Law and
 Social Sciences.»
 Organe, Amtsdauer und Verwaltungsrechtspflege
-Art. 3.
+Art. 3.3
 1 Organe der Universität sind:
 a) Universitätsrat;
 b) Akademische Organe:
@@ -53,16 +53,11 @@ c) Mittelbau;
 d) Studentenschaft;
 e) Universitätsverwaltung;
 f) Kontrollstelle.
-2
-Die Amtsdauer der Akademischen Organe beträgt zwei Jahre. Sie beginnt
-am 1. April. Abweichende Regelungen sind vorbehalten.
-3 Das Verfahren in den Organen der Universität richtet sich nach dem Gesetz
-über die Verwaltungsrechtspflege (sGS 951.1), soweit dieses Statut keine
-abweichenden Bestimmungen aufstellt.
+2 Die Amtsdauer der Akademischen Organe beträgt zwei Jahre. Sie beginnt
+am 1. Februar. Abweichende Regelungen sind vorbehalten.
 Abteilungen
 Art. 4.
-1
-Abteilungen sind selbständige Körperschaften ohne eigene
+1 Abteilungen sind selbständige Körperschaften ohne eigene
 Rechtspersönlichkeit.
 2 Die Universität führt eine:
 a) Betriebswirtschaftliche Abteilung;
@@ -71,18 +66,20 @@ c) Juristische Abteilung;
 d) Kulturwissenschaftliche Abteilung.
 Institute und Forschungsstellen
 Art. 5.
-1 Wissenschaftliche Institute und Forschungsstellen sind gesondert geleitete
-
+1
+Wissenschaftliche Institute und Forschungsstellen sind gesondert geleitete
 und verwaltete Lehr- und Forschungsstätten ohne eigene
 Rechtspersönlichkeit. Sie sind der Universität angegliedert.
+
 2 Sie betätigen sich in Lehre, Forschung sowie Weiterbildung und erbringen
+
 Dienstleistungen.
 
 Semesterbeginn
-Art. 6.
+Art. 6.4
 1
-Das Wintersemester beginnt am 1. Oktober, das Sommersemester am 1.
-April.
+Das Herbstsemester beginnt am 1. August, das Frühjahrssemester am
+1. Februar.
 
 II. Aufgaben
 Grundsatz
@@ -96,7 +93,7 @@ Sie fördert die kulturelle und sportliche Betätigung an der Universität.
 
 1. Lehre
 Ausbildungsstufen
-Art. 8.3
+Art. 8.5
 1
 Ausbildungsstufen sind:
 a)
@@ -114,7 +111,7 @@ Doktoratsstufe;
 Weiterbildungsstufe.
 
 Lehrgänge und Studienrichtungen
-Art. 9.4
+Art. 9.6
 1 Lehrgänge der Bachelor- und Master-Stufe sind:
 a) wirtschaftswissenschaftliche Lehrgänge;
 b) staatswissenschaftlicher Lehrgang;
@@ -125,7 +122,7 @@ Lehramt» beschliesst der Universitätsrat auf Antrag des Senats.
 3
 Einzelheiten regeln die Studienvorschriften und Studienpläne.
 Unterrichtssprache
-Art. 9bis.5
+Art. 9bis.7
 1 Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen und
 Lehrgängen kann der Unterricht gemäss Lehrplan ab dem fünften Semester in
 einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und
@@ -144,7 +141,8 @@ b) ein- oder mehrtägige Kurse und Seminare.
 gestalten. In Ausnahmefällen kann der Universitätsrat Beiträge sprechen.
 b) Koordination und Lehraufträge
 Art. 11.
-1 Der Senat setzt eine Weiterbildungskommission ein. Diese koordiniert
+1
+Der Senat setzt eine Weiterbildungskommission ein. Diese koordiniert
 zusammen mit dem Delegierten des Rektors für Weiterbildung das
 Weiterbildungsangebot.
 2
@@ -152,19 +150,18 @@ Der jeweilige Veranstalter erteilt die Lehraufträge für Weiterbildung und
 regelt die organisatorischen Einzelheiten.
 c) Aufbau- und Ergänzungsstudiengänge
 Art. 12.
-
-1 Der Universitätsrat beschliesst auf Antrag des Senats über die Studiengänge
-
+1
+Der Universitätsrat beschliesst auf Antrag des Senats über die Studiengänge
 der Weiterbildungsstufe.
-2
-Er erlässt die Satzung und wählt auf Antrag des Senats den Präsidenten des
+
+2 Er erlässt die Satzung und wählt auf Antrag des Senats den Präsidenten des
+
 Leitungsgremiums sowie die Direktion. Die übrigen leitenden und beratenden
 Organe werden durch die Satzung bestimmt.
 
 Öffentliche Lehrveranstaltungen
 Art. 13.
-1
-Die Universität führt für die Öffentlichkeit kulturelle und wissenschaftliche
+1 Die Universität führt für die Öffentlichkeit kulturelle und wissenschaftliche
 Veranstaltungen durch.
 
 2. Forschung
@@ -173,32 +170,32 @@ Art. 14.
 1
 Die Universität betreibt Grundlagenforschung wie auch angewandte
 Forschung.
-2 Der Senat kann auf Antrag der Abteilungen Forschungsschwerpunkte in
+2
+Der Senat kann auf Antrag der Abteilungen Forschungsschwerpunkte in
 ausgewählten Gebieten festsetzen. Er wahrt dabei die Forschungsfreiheit.
 
 3. Dienstleistungen
 Angebot
 Art. 15.
-1 Die Universität erbringt Dienstleistungen, insbesondere durch Berater- und
+1
+Die Universität erbringt Dienstleistungen, insbesondere durch Berater- und
 Gutachtertätigkeit.
-2
-Die angebotenen Dienstleistungen sind grundsätzlich entgeltlich.
+2 Die angebotenen Dienstleistungen sind grundsätzlich entgeltlich.
 
 III. Grade, Ehrungen und Diplome
 Grade: Bachelor, Master, Doktor und Privatdozent
-Art. 16.6
-1
-Die Universität kann in den angebotenen Lehrgängen folgende Grade
+Art. 16.8
+1 Die Universität kann in den angebotenen Lehrgängen folgende Grade
 verleihen:
 a) Bachelor;
 b) Master (Lizentiat);
 c) Doktor (Doctor of Philosophy; PhD);
 d) Privatdozent.
-2 Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und
+2
+Wer über ein Doktorat sowie über die erforderliche wissenschaftliche und
 didaktische Eignung verfügt, kann habilitiert werden und den Grad eines
 Privatdozenten erlangen.
-3
-Der Universitätsrat kann die Anerkennung eines Abschlusses in einem
+3 Der Universitätsrat kann die Anerkennung eines Abschlusses in einem
 Nachdiplomstudiengang als akademischen Grad beschliessen.
 4
 Einzelheiten regeln die Prüfungsordnungen sowie die Promotions- und
@@ -232,6 +229,7 @@ e) übrigen Teilnehmer an Lehrveranstaltungen;
 f) Mitarbeiter der Universitätsverwaltung.
 
 A. Rechte und Pflichten
+
 Mitwirkungsrecht
 Art. 20.
 1
@@ -310,8 +308,8 @@ Art. 27.
 Mitglieder des Lehrkörpers können als Titel führen:
 a) ordentlicher Professor;
 b) ausserordentlicher Professor;
-
 c) Titularprofessor;
+
 d) Assistenzprofessor;
 e) (Ständiger) Gastprofessor;
 f) (Ständiger) Gastdozent;
@@ -319,8 +317,7 @@ g) Honorarprofessor.
 
 b) Erwerb, Aberkennung und Wirkung
 Art. 28.
-1
-Ordentliche und ausserordentliche Professoren erhalten ihren Titel mit der
+1 Ordentliche und ausserordentliche Professoren erhalten ihren Titel mit der
 Wahl.
 2
 Die übrigen Titel verleiht der Senat; die Aberkennung erfolgt durch den
@@ -328,20 +325,19 @@ Senatsausschuss.
 3
 Titel können aberkannt werden, wenn der Inhaber des Titels Interessen oder
 Ansehen der Universität in schwerwiegender Weise gefährdet.
-4
-Die Verleihung des Titels verändert die Anstellungsbedingungen nicht.
+4 Die Verleihung des Titels verändert die Anstellungsbedingungen nicht.
 c) Dauer der Titelberechtigung
 Art. 29.
-1
-Titel werden für die Dauer der Zugehörigkeit zum Lehrkörper geführt,
+1 Titel werden für die Dauer der Zugehörigkeit zum Lehrkörper geführt,
 soweit dieses Statut nichts anderes bestimmt.
 d) Emeritierung und Honorarprofessor
-Art. 30.7
+Art. 30.9
 1
 Inhaber eines Professorentitels, die nach Erreichen der Altersgrenze oder
 wegen Invalidität in den Ruhestand treten, führen den bisherigen Titel mit
 dem Zusatz «emeritiert» (em.).
-2 Ordentliche und ausserordentliche Professoren, die vor Erreichen der
+2
+Ordentliche und ausserordentliche Professoren, die vor Erreichen der
 Altersgrenze als Dozenten ausgeschieden sind, können mit Wirkung auf
 Lebenszeit zu Honorarprofessoren ernannt werden, wenn besondere Gründe
 die Belassung des Titels rechtfertigen.
@@ -355,7 +351,8 @@ Titel kann mit Wirkung auf Lebenszeit verliehen werden, wenn die
 Lehrtätigkeit ununterbrochen mehr als acht Jahre gedauert hat.
 e) Titularprofessor
 Art. 31.
-1 Zum Titularprofessor kann ernannt werden:
+1
+Zum Titularprofessor kann ernannt werden:
 a) wer sich als Privatdozent durch mehrjährige erfolgreiche Lehrtätigkeit an
 der Universität und durch wissenschaftliche Leistungen ausgezeichnet hat;
 b) wer sich als nicht habilitiertes Mitglied des Lehrkörpers durch
@@ -365,14 +362,14 @@ erfolgreiche Lehrtätigkeit an der Universität ausgezeichnet hat.
 Erteilt die Universität einem Titularprofessor während fünf Jahren keinen
 Lehrauftrag, erlischt das Recht, den Titel zu führen.
 f) Assistenzprofessor
-Art. 32.8
-1 Zum Assistenzprofessor kann für die Dauer der Tätigkeit als
+Art. 32.10
+1
+Zum Assistenzprofessor kann für die Dauer der Tätigkeit als
 Nachwuchsdozent ernannt werden, wer habilitiert oder durch gleichwertige
 wissenschaftliche Leistungen ausgewiesen ist oder wer sich im Tenure-TrackVerfahren befindet sowie erfolgreich in Lehre und Forschung wirkt.
 g) Gastprofessor und Gastdozent
 Art. 33.
-1
-An einer anderen Hochschule als Dozenten tätige Lehrbeauftragte können
+1 An einer anderen Hochschule als Dozenten tätige Lehrbeauftragte können
 für die Dauer der Lehrverpflichtung zu Gastprofessoren oder Gastdozenten
 ernannt werden.
 2
@@ -383,10 +380,11 @@ Wird eine Lehrverpflichtung für die Dauer von wenigstens zwei Jahren
 a) Allgemeine Bestimmungen
 Anstellungsbedingungen und Besoldung
 Art. 34.
-1 Die Anstellungsbedingungen der Dozenten sind im jeweiligen
+1
+Die Anstellungsbedingungen der Dozenten sind im jeweiligen
 Wahlbeschluss festgelegt. Sie richten sich nach den Regelungen in diesem
-
 Statut, sofern der Universitätsrat keine besonderen Vorschriften erlassen hat.
+
 Im übrigen sind die Bestimmungen für das Staatspersonal des Kantons
 St.Gallen anwendbar.
 2
@@ -399,19 +397,20 @@ eine Anstellung mit einem Beschäftigungsgrad von 75 Prozent und mehr.
 
 Aufgaben, Lehrdeputat und Überprüfung der Leistungen
 Art. 35.
-1 Dozenten sind im Rahmen ihres Beschäftigungsgrades in Lehre, Forschung
+1
+Dozenten sind im Rahmen ihres Beschäftigungsgrades in Lehre, Forschung
 sowie im Dienstleistungsbereich an der Universität tätig.
 2
 Den Umfang der Lehrverpflichtung (Deputat) regelt der Wahlbeschluss.
 Diese kann durch Wahrnehmung von Aufgaben in der Selbstverwaltung
 erfüllt werden. Der Rektor entscheidet dabei über den Umfang der
 Deputatsanrechnung.
-3 Der Universitätsrat kann periodisch die Leistungen der Dozenten in Lehre
+3
+Der Universitätsrat kann periodisch die Leistungen der Dozenten in Lehre
 und Forschung überprüfen.
 Altersgrenze und Rücktritt
 Art. 36.
-1
-Dozenten sind an der Universität tätig bis längstens zum Schluss des
+1 Dozenten sind an der Universität tätig bis längstens zum Schluss des
 Semesters, in dem sie das 65. Lebensjahr vollenden. Sie können ab
 vollendetem 60. Altersjahr vorzeitig in den Ruhestand treten. In besonderen
 Fällen können ihnen bis zum 70. Lebensjahr Lehraufträge erteilt werden.
@@ -422,8 +421,7 @@ schriftlich auszusprechen.
 b) Ordentliche und ausserordentliche Professoren
 Aufgaben und Beschäftigungsgrad
 Art. 37.
-1
-Ordentliche und ausserordentliche Professoren tragen die
+1 Ordentliche und ausserordentliche Professoren tragen die
 Hauptverantwortung in Lehre und Forschung.
 2 Ordentliche Professoren sind in der Regel vollzeitlich angestellt.
 3
@@ -437,10 +435,12 @@ Art. 38.
 1 Der Universitätsrat kann als ordentlichen oder ausserordentlichen Professor
 wählen, wer habilitiert oder wer gleichwertig ausgewiesen ist und vom Senat
 oder durch die Berufungskommission vorgeschlagen ist.
-2 Die Wahl erfolgt auf eine Amtsdauer von acht Jahren. Die Wiederwahl
+2
+Die Wahl erfolgt auf eine Amtsdauer von acht Jahren. Die Wiederwahl
 eines ordentlichen oder ausserordentlichen Professors erfolgt nach
 Überprüfung seiner Eignung in Lehre und Forschung.
-3 Schadet ein ordentlicher oder ausserordentlicher Professor in Erfüllung
+3
+Schadet ein ordentlicher oder ausserordentlicher Professor in Erfüllung
 seiner Amtspflicht oder in seinem sonstigen Verhalten dem Ansehen der
 Universität in schwerwiegender Weise, kann er auch während der Amtsdauer
 entlassen werden. Im übrigen werden die Bestimmungen des
@@ -459,56 +459,51 @@ kann durch die Universität unter Einhaltung einer Frist von sechs Monaten
 auf ein Semesterende aufgelöst werden.
 Ständige Dozenten
 Art. 40.
-
 1
-
 Als Ständiger Dozent ist wählbar, wer über eine abgeschlossene
+
 akademische Ausbildung verfügt und sich in Lehre oder Forschung bewährt
 hat.
 
 Nachwuchsdozenten
 Art. 41.
-1
-Als Nachwuchsdozent ist wählbar, wer über eine abgeschlossene
+1 Als Nachwuchsdozent ist wählbar, wer über eine abgeschlossene
 akademische Ausbildung verfügt und eine wissenschaftliche Laufbahn
 anstrebt.
 2 Das Anstellungsverhältnis ist jeweils zu befristen und kann längstens zehn
 Jahre dauern.
 Tenure-Track-Verfahren
-Art. 41bis.9
-1 Nachwuchskräfte mit hohem Entwicklungspotential können bei
+Art. 41bis.11
+1
+Nachwuchskräfte mit hohem Entwicklungspotential können bei
 hervorragenden Qualifikationen über ein mehrstufiges Tenure-TrackVerfahren auf eine ausserordentliche Professur gewählt werden.
-2 Der Senat erlässt Richtlinien, die der Universitätsrat genehmigt.
+2
+Der Senat erlässt Richtlinien, die der Universitätsrat genehmigt.
 3. Lehrbeauftragte
 
 Aufgaben, Auftragserteilung und Entschädigung
 Art. 42.
-1
-Lehrbeauftragte wirken in der Lehre mit.
-2 Der Universitätsrat erteilt die Lehraufträge auf Antrag des Senats
+1 Lehrbeauftragte wirken in der Lehre mit.
+2
+Der Universitätsrat erteilt die Lehraufträge auf Antrag des Senats
 semesterweise, an Ständige Gastprofessoren und Gastdozenten für höchstens
 vier Jahre.
-3
-Lehraufträge können bis zur Vollendung des 65. Lebensjahres, in
+3 Lehraufträge können bis zur Vollendung des 65. Lebensjahres, in
 besonderen Fällen bis höchstens zur Vollendung des 70. Lebensjahres
 wahrgenommen werden.
-4
-Der Universitätsrat regelt die Entschädigung.
-3bis. Lehrstuhlvertretung10
+4 Der Universitätsrat regelt die Entschädigung.
+3bis. Lehrstuhlvertretung12
 
 Aufgaben, Auftragserteilung und Entschädigung
-Art. 42bis.11
-1
-Bei Vakanz einer ordentlichen oder ausserordentlichen Professur kann eine
+Art. 42bis.13
+1 Bei Vakanz einer ordentlichen oder ausserordentlichen Professur kann eine
 Lehrstuhlvertretung eingesetzt werden. Als Vakanzen gelten insbesondere die
 Rektoratsübernahme, die Emeritierung, die krankheitsbedingte Abwesenheit
 und der unbezahlte Urlaub.
-2
-Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und erteilt
+2 Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und erteilt
 auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreter tragen ihren
 angestammten Titel.
-3
-Die Aufgaben des Lehrstuhlvertreters entsprechen denjenigen der zu
+3 Die Aufgaben des Lehrstuhlvertreters entsprechen denjenigen der zu
 vertretenden Professur. Sie ergeben sich aus einem separaten Pflichtenheft,
 das vom Universitätsrat genehmigt wird.
 4 Der Universitätsrat regelt die Befristung und die Entschädigung.
@@ -516,30 +511,33 @@ das vom Universitätsrat genehmigt wird.
 
 Antrittsvorlesung
 Art. 43.
-1
-Ordentliche und ausserordentliche Professoren sowie Privatdozenten halten
+1 Ordentliche und ausserordentliche Professoren sowie Privatdozenten halten
 eine öffentliche Antrittsvorlesung.
 2 Die Antrittsvorlesung findet in der Regel innert eines Jahres nach
 Amtsantritt oder nach Verleihung des Grades statt.
 Lehrveranstaltungen
 Art. 44.
-1 Mitglieder des Lehrkörpers führen persönlich die ihnen übertragenen
+1
+Mitglieder des Lehrkörpers führen persönlich die ihnen übertragenen
 Lehrveranstaltungen gemäss Lehrplan durch. Der Senatsausschuss bewilligt
 ausserplanmässige Änderungen oder die Absetzung von Lehrveranstaltungen.
-2 Ordentliche und ausserordentliche Professoren haben wie die
+2
+Ordentliche und ausserordentliche Professoren haben wie die
 Privatdozenten auch nach Erreichen der Altersgrenze das Recht, ohne
 Lehrauftrag und ohne Entschädigung Lehrveranstaltungen aus ihrem
 Fachgebiet zu halten.
 Prüfungen und Gutachten
 Art. 45.
-1 Die Mitglieder des Lehrkörpers nehmen Prüfungen ab und beurteilen
+1
+Die Mitglieder des Lehrkörpers nehmen Prüfungen ab und beurteilen
 Diplom- sowie Seminararbeiten.
 2 Ordentliche und ausserordentliche Professoren sowie andere habilitierte
-
 Dozenten sind überdies verpflichtet, Studierende der Doktoratsstufe zu
+
 betreuen und Dissertationen zu begutachten. Der Rektor kann diese Aufgaben
 auch den übrigen Dozenten übertragen.
-3 Bei Meinungsverschiedenheiten oder bei übermässiger Belastung trifft der
+3
+Bei Meinungsverschiedenheiten oder bei übermässiger Belastung trifft der
 Rektor nach Rücksprache mit den Betroffenen und dem Abteilungsvorstand
 die erforderlichen Anordnungen.
 4
@@ -548,8 +546,7 @@ Der Rektor und der Abteilungsvorstand können Dozenten mit Gutachten
 
 Urlaub
 Art. 46.
-1
-Dozenten kann zusätzlicher bezahlter Urlaub gewährt werden für eine
+1 Dozenten kann zusätzlicher bezahlter Urlaub gewährt werden für eine
 Tätigkeit, die im Interesse der Universität liegt.
 2 Werden weder die Interessen der Universität noch der Betrieb in Lehre und
 Forschung beeinträchtigt, können Dozenten auf begründeten Antrag hin ohne
@@ -566,16 +563,19 @@ beeinträchtigen. Sie melden Nebenbeschäftigungen von Belang und alle
 Organfunktionen in Organisationen, die einen wirtschaftlichen Zweck
 verfolgen, dem Rektor. Dieser kann die Betätigung im Fall eines Konfliktes
 mit den Interessen der Universität untersagen.
-2 Hauptamtlich tätige Dozenten stellen ihre volle Arbeitskraft der Lehre und
+2
+Hauptamtlich tätige Dozenten stellen ihre volle Arbeitskraft der Lehre und
 Forschung sowie der akademischen Selbstverwaltung zur Verfügung. Der
 Universitätsrat genehmigt auf Antrag des Rektors zeitraubende
 Nebenbeschäftigungen.
-3 Hauptamtlich tätige Dozenten tragen bei der Festlegung ihres Wohnsitzes
+3
+Hauptamtlich tätige Dozenten tragen bei der Festlegung ihres Wohnsitzes
 dem Gebot der Verfügbarkeit Rechnung.
 Forschungssemester
 a) Grundsatz
 Art. 48.
-1 Dozenten mit einem dauernden Beschäftigungsgrad von 50 Prozent und
+1
+Dozenten mit einem dauernden Beschäftigungsgrad von 50 Prozent und
 mehr sind grundsätzlich berechtigt, innerhalb von jeweils sieben Jahren
 besoldet während eines Semesters von Lehrveranstaltungen, Prüfungen sowie
 akademischer Selbstverwaltung befreit zu werden, um sich vermehrt
@@ -584,8 +584,7 @@ wissenschaftlichen Aufgaben zu widmen.
 ausserplanmässiger Forschungssemester vorsehen oder die Berechtigung zu
 einem Forschungssemester von den gezeigten Lehr- und
 Forschungsanstrengungen abhängig machen.
-3
-Bei der zeitlichen Festsetzung der Forschungssemester ist auf die Interessen
+3 Bei der zeitlichen Festsetzung der Forschungssemester ist auf die Interessen
 der Universität Rücksicht zu nehmen.
 b) Handhabung
 Art. 49.
@@ -598,19 +597,20 @@ Forschungssemesters. Wird das Anstellungsverhältnis vor Ablauf der
 Anspruchsperiode aufgelöst, ist das während des bereits bezogenen
 Forschungssemesters bezahlte Salär anteilsmässig zurückzuerstatten. Der
 Universitätsrat entscheidet im Einzelfall auf Antrag des Rektors.
-3
-Der Absolvent eines Forschungssemesters erstattet dem Rektor zuhanden
+3 Der Absolvent eines Forschungssemesters erstattet dem Rektor zuhanden
 des Universitätsrates Bericht über seine Aktivitäten und die erzielten
 Ergebnisse.
 
 C. Assistenten und wissenschaftliche Mitarbeiter
 Grundsatz
 Art. 50.
-1 Assistenten und wissenschaftliche Mitarbeiter der Universität stehen den
+1
+Assistenten und wissenschaftliche Mitarbeiter der Universität stehen den
 Mitgliedern des Lehrkörpers in Lehre und Forschung zur Seite und werden
-
 von diesen in ihrer Ausbildung gefördert.
+
 2 Der Verwaltungsdirektor stellt sie auf Vorschlag der Dozenten in der Regel
+
 für die Dauer von längstens fünf Jahren an.
 3
 Die Anstellungsbedingungen richten sich nach den Bestimmungen für das
@@ -625,17 +625,16 @@ a) Studierende;
 b) Hospitanten;
 c) Teilnehmer an Lehrveranstaltungen der Weiterbildung;
 d) Besucher öffentlicher Lehrveranstaltungen.
-2
-Der Senatsausschuss kann Vollzugsbestimmungen über Rechte und
+2 Der Senatsausschuss kann Vollzugsbestimmungen über Rechte und
 Pflichten der Teilnehmer an Lehrveranstaltungen erlassen.
 1. Studierende
 
 Immatrikulation
 a) Bachelor-Stufe
-Art. 52.12
-1
-Studierender an der Universität ist, wer immatrikuliert ist.
-2 Zur Immatrikulation werden auf der Bachelor-Stufe zugelassen:
+Art. 52.14
+1 Studierender an der Universität ist, wer immatrikuliert ist.
+2
+Zur Immatrikulation werden auf der Bachelor-Stufe zugelassen:
 a)
 
 Inhaber eines:
@@ -651,22 +650,24 @@ Für Bewerber mit nur teilweise als gleichwertig im Sinn von Art. 52 Abs. 2
 lit. a Ziff. 4 anerkanntem schweizerischem oder ausländischem Ausweis kann
 die Zulassung vom Bestehen einer Aufnahmeprüfung abhängig gemacht
 werden. Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
-4 Der Senatsausschuss erlässt Vollzugsbestimmungen. Der Rektor entscheidet
+4
+Der Senatsausschuss erlässt Vollzugsbestimmungen. Der Rektor entscheidet
 im Einzelfall.
 
 b) Doktoratsstufe
 Art. 53.
-1
-Die Zulassung zum Doktorat richtet sich nach der Promotionsordnung für
+1 Die Zulassung zum Doktorat richtet sich nach der Promotionsordnung für
 das Doktorat.
 c) Ausländerzahlbeschränkung
 Art. 54.
 1 Die Zahl der neu zur Immatrikulation zugelassenen ausländischen
 Studierenden mit Wohnsitz im Ausland ist beschränkt.
-2 Zulassungen erfolgen im Rahmen des vom Universitätsrat festgesetzten
+2
+Zulassungen erfolgen im Rahmen des vom Universitätsrat festgesetzten
 Anteils an der Gesamtzahl immatrikulierter Studierender. Der Universitätsrat
 legt das Auswahlverfahren fest.
-3 Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
+3
+Einzelheiten regelt ein vom Universitätsrat erlassenes Reglement.
 Exmatrikulation
 Art. 55.
 1 Exmatrikuliert werden Studierende, die
@@ -679,20 +680,18 @@ Der Senatsausschuss erlässt Vollzugsbestimmungen. Der Rektor entscheidet
 im Einzelfall.
 Studienbetrieb
 Art. 56.
-1
-Der Studienbetrieb wird durch die Studienvorschriften geregelt. Die
+1 Der Studienbetrieb wird durch die Studienvorschriften geregelt. Die
 Studienpläne legen die Lehrveranstaltungen fest, die in Lehrgängen und
 Studienrichtungen zu besuchen sind.
 2 Studierende haben das Recht, alle Lehrveranstaltungen ihrer
 Ausbildungsstufe zu besuchen. Die Abteilungen können für die Zulassung zu
-
 Übungen und Seminaren aus organisatorischen Gründen Regeln aufstellen.
 
 Prüfungen
 Art. 57.
-1
-Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist.
-2 Die Zulassung zu Prüfungen kann abhängig gemacht werden von:
+1 Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist.
+2
+Die Zulassung zu Prüfungen kann abhängig gemacht werden von:
 a) der Dauer des Studiums;
 b) der Teilnahme an Übungen und Seminaren;
 c) dem Bestehen früherer Prüfungen;
@@ -716,8 +715,7 @@ Prüfungsadministration, der Rektor in den ihm zugewiesenen Fällen.
 2 Prüfungsergebnisse werden vom die Prüfung durchführenden Mitglied des
 Lehrkörpers festgesetzt und vom Studiensekretär eröffnet. Die formelle
 Eröffnung ist im Rekursfall Anfechtungsobjekt.
-3
-Disziplinarische Entscheidungen an schriftlichen Prüfungen trifft der
+3 Disziplinarische Entscheidungen an schriftlichen Prüfungen trifft der
 Studiensekretär, an mündlichen Prüfungen das die Prüfung durchführende
 Mitglied des Lehrkörpers.
 2. Hospitanten
@@ -734,8 +732,7 @@ Hospitanten können keine Prüfungen ablegen.
 
 Grundsatz
 Art. 61.
-1
-Weiterbildungsveranstaltungen kann besuchen, wer über die vom
+1 Weiterbildungsveranstaltungen kann besuchen, wer über die vom
 Veranstalter festgesetzte Vorbildung verfügt.
 2
 Die in den Satzungen der Studiengänge der Weiterbildung aufgestellten
@@ -745,7 +742,8 @@ besonderen Anforderungen sind vorbehalten.
 
 Grundsatz
 Art. 62.
-1 Öffentliche Lehrveranstaltungen stehen jedermann offen, soweit die
+1
+Öffentliche Lehrveranstaltungen stehen jedermann offen, soweit die
 Zulassung nicht aus organisatorischen Gründen beschränkt ist.
 
 V. Universitätsorgane
@@ -761,10 +759,10 @@ Die Geschäfte werden vom Rektorat vorbereitet. An den Sitzungen des
 Universitätsrates haben Rektor, Prorektoren, Verwaltungsdirektor und
 Generalsekretär beratende Stimme.
 Aufgaben und Delegation
-
 Art. 64.
-1
-Der Universitätsrat erfüllt die ihm durch Gesetz, Statut oder gestützt darauf
+
+1 Der Universitätsrat erfüllt die ihm durch Gesetz, Statut oder gestützt darauf
+
 ergangene Erlasse zugewiesenen Aufgaben.
 2 Insbesondere:
 a) entscheidet er die ihm zugewiesenen Personalgeschäfte,
@@ -779,6 +777,7 @@ entsprechenden Antrag, holt er vorgängig die Stellungnahme des Senats oder
 des Rektors ein.
 4 Der Universitätsrat kann Aufgaben, die nicht durch Gesetz festgelegt sind,
 an andere Organe der Universität delegieren.
+
 Aufsichtspflicht und Antragsrecht
 Art. 65.
 1
@@ -792,16 +791,17 @@ Universitätsangelegenheiten.
 B. Akademische Organe
 Aufgaben
 Art. 66.
-1 Die Akademischen Organe erfüllen die ihnen durch Gesetz, Statut oder
+1
+Die Akademischen Organe erfüllen die ihnen durch Gesetz, Statut oder
 gestützt darauf ergangene Erlasse zugewiesenen Aufgaben.
 Geschäftsreglement
 Art. 67.
 1 Die Akademischen Organe geben sich ein Geschäftsreglement. Dieses wird
 vom Senatsausschuss genehmigt; das Reglement von Senat und
 Senatsausschuss genehmigt der Universitätsrat.
-2 Das Geschäftsreglement des Senates gilt subsidiär.
-3
-Besondere Verfahrensbestimmungen dieses Statuts gehen den Vorschriften
+2
+Das Geschäftsreglement des Senates gilt subsidiär.
+3 Besondere Verfahrensbestimmungen dieses Statuts gehen den Vorschriften
 des Geschäftsreglements vor.
 Ausschluss und Suspendierung
 Art. 68.
@@ -822,7 +822,8 @@ Studentenschaft.
 2 Der Rektor oder bei Verhinderung ein von ihm bezeichneter Prorektor führt
 den Vorsitz, der Generalsekretär das Sekretariat. Verwaltungsdirektor und
 Generalsekretär haben beratende Stimme.
-3 Der Senat wird einberufen:
+3
+Der Senat wird einberufen:
 a) vom Rektor;
 b) vom Senatsausschuss;
 c) auf Antrag von wenigstens sechs Mitgliedern.
@@ -832,8 +833,8 @@ Art. 70.
 a) stellt Anträge an den Universitätsrat in den in Gesetz oder Statut
 vorgesehenen Fällen. Er kann im Bereich Lehre und Forschung dem
 Universitätsrat weitere Angelegenheiten zum Entscheid vorlegen und
-
 nimmt Stellung zu dessen Geschäften, wenn er dazu aufgefordert ist;
+
 b) überweist dem Universitätsrat die Wahlvorschläge der
 Berufungskommission, die nicht mit mehr als zwei Drittel der Stimmen
 abgelehnt worden sind;
@@ -859,12 +860,12 @@ Aufgaben beauftragen.
 
 Aufsicht
 Art. 71.
-1 Der Senat hat die Aufsicht über Lehre und Forschung an der Universität.
+1
+Der Senat hat die Aufsicht über Lehre und Forschung an der Universität.
 Abstimmungen
 a) Geheime Durchführung
 Art. 72.
-1
-Wenigstens sechs Senatsmitglieder können für bestimmte Geschäfte die
+1 Wenigstens sechs Senatsmitglieder können für bestimmte Geschäfte die
 Durchführung einer geheimen Abstimmung verlangen.
 2 Der Senat stimmt über den Antrag auf Wahl von Rektor und Prorektoren
 sowie über die Verleihung des Doktorgrades ehrenhalber und die Ernennung
@@ -876,7 +877,8 @@ der Mehrheit der gültigen Stimmen. Im zweiten Durchgang kann nur noch für
 die drei, im dritten Durchgang nur noch für die zwei Kandidaten gestimmt
 werden, die im vorangegangenen am meisten Stimmen erhalten haben. Im
 dritten Durchgang obsiegt der Kandidat mit den meisten Stimmen.
-2 Bei der Verleihung des Ehrendoktorates oder der Ernennung eines
+2
+Bei der Verleihung des Ehrendoktorates oder der Ernennung eines
 Ehrensenators sind wenigstens zwei Drittel der stimmberechtigten Mitglieder
 anwesend. Der Senat beschliesst in diesen Fällen mit drei Vierteln der
 gültigen Stimmen.
@@ -884,7 +886,8 @@ gültigen Stimmen.
 
 Zusammensetzung und Einberufung
 Art. 74.
-1 Dem Senatsausschuss gehören an:
+1
+Dem Senatsausschuss gehören an:
 a) der Rektor als Vorsitzender;
 b) die Prorektoren;
 c) die Abteilungsvorstände;
@@ -892,7 +895,8 @@ d) der Verwaltungsdirektor;
 e) Präsident des Mittelbaus und der Studentenschaft.
 2 Der Senatsausschuss kann weitere Angehörige der Universität mit
 beratender Stimme beiziehen.
-3 Ist der Angehörige von Mittelbau oder Studentenschaft oder ein
+3
+Ist der Angehörige von Mittelbau oder Studentenschaft oder ein
 Abteilungsvorstand an der Amtsausübung verhindert, tritt der gewählte
 Vertreter an dessen Stelle. Der Rektor ist rechtzeitig zu orientieren.
 4 Ausserordentliche Sitzungen des Senatsausschusses werden auf Antrag von
@@ -902,8 +906,8 @@ Art. 75.
 1 Der Senatsausschuss:
 a) koordiniert die Tätigkeit der Akademischen Organe und berät den Rektor;
 b) erarbeitet auf Vorarbeit der Studienkommission hin neue oder ändert
-
 bestehende Promotions-, Prüfungs- und Studienvorschriften zuhanden von
+
 Universitätsrat oder Senat und erlässt weitere den Studien- und
 Prüfungsbetrieb betreffende allgemeinverbindliche Regeln, insbesondere:
 1. Bestimmungen über die Rechte und Pflichten von Teilnehmern an
@@ -946,9 +950,9 @@ veröffentlicht und in die Rechtssammlung der Universität aufgenommen.
 Rektor
 a) Aufgaben
 Art. 77.
-1 Der Rektor leitet die Universität.
-2
-Insbesondere:
+1
+Der Rektor leitet die Universität.
+2 Insbesondere:
 a) hat er den Vorsitz in Senat und Senatsausschuss;
 b) vertritt er den Senat wie die übrigen Akademischen Organe und
 Institutionen der Universität im Universitätsrat;
@@ -975,8 +979,8 @@ er nicht selbst abschliessend zuständig ist;
 k) kann er einzelnen Dozenten gegenüber:
 1. über den Umfang der Deputatsanrechnung bei Wahrnehmung von
 Aufgaben in der Selbstverwaltung entscheiden;
-
 2. im Zusammenhang mit Verpflichtungen in der Lehre Anordnungen geben
+
 und ihnen Aufgaben übertragen,
 3. bis einem Monat Urlaub bewilligen;
 4. Gutachten in Auftrag geben;
@@ -1004,11 +1008,9 @@ a) der Rektor;
 b) die Prorektoren;
 c) der Verwaltungsdirektor;
 d) der Generalsekretär.
-2
-Der Rektor kann weitere Angehörige der Universität zu den
+2 Der Rektor kann weitere Angehörige der Universität zu den
 Rektoratssitzungen beiziehen.
-3
-Der Universitätsrat bestimmt die Zahl der Prorektoren. Der Rektor bestimmt
+3 Der Universitätsrat bestimmt die Zahl der Prorektoren. Der Rektor bestimmt
 seine Stellvertretung aus ihrem Kreis.
 b) Aufgaben
 Art. 80.
@@ -1018,8 +1020,7 @@ Aufgaben.
 
 Gliederung
 Art. 81.
-1
-Organe der Abteilungen sind:
+1 Organe der Abteilungen sind:
 a) Abteilungsvorstand;
 b) Abteilungsausschuss;
 c) Abteilungskonferenz;
@@ -1029,7 +1030,8 @@ vorsehen.
 a) Abteilungsvorstand
 Aufgaben
 Art. 82.
-1 Der Abteilungsvorstand leitet die Abteilung.
+1
+Der Abteilungsvorstand leitet die Abteilung.
 2 Insbesondere:
 a) hat er den Vorsitz in den Abteilungsorganen mit Ausnahme des
 Promotionsausschusses;
@@ -1046,20 +1048,20 @@ Art. 83.
 a) die ordentlichen und ausserordentlichen Professoren der Abteilung;
 b) in der Betriebswirtschaftlichen und Volkswirtschaftlichen Abteilung je
 vier Mitglieder des Mittelbaus und vier Studierende einer der Abteilung
-
 entsprechenden Studienrichtung, darunter zwei Assistenten;
+
 c) in der Juristischen Abteilung zwei Mitglieder des Mittelbaus und drei
 Studierende des Juristischen oder Staatswissenschaftlichen Lehrgangs,
 darunter ein Assistent;
 d) in der Kulturwissenschaftlichen Abteilung zwei Mitglieder des Mittelbaus
 und zwei Studierende, darunter ein Assistent.
-2 Die Vertreter der Studentenschaft müssen wenigstens im vierten Semester
+2
+Die Vertreter der Studentenschaft müssen wenigstens im vierten Semester
 stehen.
 
 Aufgaben
 Art. 84.
-1
-Der Abteilungsausschuss:
+1 Der Abteilungsausschuss:
 a) bestimmt die Aufgaben der Abteilung gestützt auf ein Leitbild für Lehre
 und Forschung. Er berücksichtigt dabei den Fortschritt der Wissenschaft in
 Inhalt und Methoden der Lehre wie auch die personelle Seite der
@@ -1086,13 +1088,13 @@ Organen zugewiesen sind.
 c) Abteilungskonferenz
 Zusammensetzung
 Art. 85.
-1
-Der Abteilungskonferenz gehören an:
+1 Der Abteilungskonferenz gehören an:
 a) die Mitglieder des Lehrkörpers der Abteilung;
 b) die Assistenten sowie die wissenschaftlichen Mitarbeiter der Abteilung
 und der Dozenten;
 c) die Vertreter der Studentenschaft im Abteilungsausschuss.
-2 Die Abteilungskonferenz ist in jedem Fall beschlussfähig.
+2
+Die Abteilungskonferenz ist in jedem Fall beschlussfähig.
 Aufgaben
 Art. 86.
 1 Die Abteilungskonferenz:
@@ -1116,9 +1118,10 @@ Verfahrensvorschriften erlassen. Die Aufgaben des Promotionsausschusses
 richten sich nach der Promotionsordnung für das Doktorat.
 e) Vorbereitender Ausschuss
 Zusammensetzung und Aufgaben
-
 Art. 88.
+
 1 Der Abteilungsausschuss kann einen Vorbereitenden Ausschuss bestellen.
+
 Er bestimmt die Amtsdauer.
 2 Dem Vorbereitenden Ausschuss gehören an:
 a) der Abteilungsvorstand;
@@ -1131,14 +1134,14 @@ Abteilungsausschusses.
 
 Gliederung
 Art. 89.
-1 Der Senat bestellt folgende Akademische Kommissionen:
+1
+Der Senat bestellt folgende Akademische Kommissionen:
 a) Forschungskommission;
 b) Berufungskommissionen;
 c) Studienkommission;
 d) Kommission für Dissertationen und Diplomarbeiten;
 e) Frauenkommission.
-2
-Die Akademischen Kommissionen konstituieren sich selbst, wenn dieses
+2 Die Akademischen Kommissionen konstituieren sich selbst, wenn dieses
 Statut nichts anderes bestimmt.
 Weitere Kommissionen
 Art. 90.
@@ -1147,8 +1150,7 @@ einsetzen.
 a) Forschungskommission
 Zusammensetzung
 Art. 91.
-1
-Der Forschungskommission gehören an:
+1 Der Forschungskommission gehören an:
 a) der Rektor oder ein von ihm bestimmter Prorektor;
 b) sieben ordentliche oder ausserordentliche Professoren, davon einer als
 Präsident;
@@ -1171,7 +1173,8 @@ Bedingungen und Auflagen verbunden sind.
 b) Berufungskommissionen
 Zusammensetzung und Aufgaben
 Art. 93.
-1 Die Zusammensetzung der Berufungskommissionen richtet sich nach dem
+1
+Die Zusammensetzung der Berufungskommissionen richtet sich nach dem
 Universitätsgesetz.
 2 Die Berufungskommissionen bereiten im Rahmen der Vorschriften von
 Universitätsgesetz und Universitätsstatut die Wahl der ordentlichen und
@@ -1179,8 +1182,7 @@ ausserordentlichen Professoren vor und stellen entsprechenden Antrag.
 c) Studienkommission
 Zusammensetzung
 Art. 94.
-1
-Der Studienkommission gehören an:
+1 Der Studienkommission gehören an:
 a) der Rektor oder ein von ihm bestimmter Vertreter;
 b) ein ordentlicher oder ausserordentlicher Professor je Abteilung, davon
 einer als Präsident;
@@ -1242,7 +1244,7 @@ b) Rekurskommission.
 Verwaltungsrechtspflegegesetz (sGS 951.1).
 a) Disziplinarkommission
 Zusammensetzung und Aufgaben
-Art. 100.13
+Art. 100.15
 1 Der Disziplinarkommission gehören an:
 a) ein Präsident, der weder zur Universität in einem Dienstverhältnis steht
 noch immatrikuliert ist;
@@ -1353,7 +1355,7 @@ Studierenden.
 2 Er verfügt in Studien- und Prüfungsangelegenheiten. Insbesondere eröffnet
 er die Prüfungsergebnisse.
 Verwaltungssprache
-Art. 111bis.14
+Art. 111bis.16
 1
 Die Verwaltungssprache ist deutsch. Offizielle schriftliche oder
 elektronische Veröffentlichungen können zusätzlich in einer anderen
@@ -1415,7 +1417,7 @@ Art. 118.
 Dieses Statut wird nach Genehmigung der Regierung ab 1. September 1998
 angewendet.
 
-Schlussbestimmungen des II. Nachtrags vom 11. Dezember 200015
+Schlussbestimmungen des II. Nachtrags vom 11. Dezember 200017
 II.
 1. Die neue Studienordnung nach Art. 8, 9, 16 und 52 des Universitätsstatuts
 vom 3. November 1997 in der Fassung gemäss Abschnitt I dieses
@@ -1433,18 +1435,21 @@ Wintersemester 2002/2003 in Kraft setzen.
 1. September 1998. Geändert durch Nachtrag vom 22. Mai 2000, nGS 35-55;
 II. Nachtrag vom 11. Dezember 2000, nGS 36-51; III. Nachtrag vom 14. Mai
 2002, nGS 37-37; IV. Nachtrag vom 28. August 2003, nGS 38-96; V.
-Nachtrag vom 20. September 2006, nGS 41-69.
+Nachtrag vom 20. September 2006, nGS 41-69; VI. Nachtrag vom 21. Mai
+2007, nGS 42-88.
 2 sGS 217.11.
-3 Fassung gemäss II. Nachtrag.
-4 Fassung gemäss II. Nachtrag.
-5 Eingefügt durch V. Nachtrag.
+3 Fassung gemäss VI. Nachtrag.
+4 Fassung gemäss VI. Nachtrag.
+5 Fassung gemäss II. Nachtrag.
 6 Fassung gemäss II. Nachtrag.
-7 Fassung gemäss III. Nachtrag.
-8 Fassung gemäss III. Nachtrag.
-9 Eingefügt durch III. Nachtrag.
-10 Eingefügt durch III. Nachtrag.
+7 Eingefügt durch V. Nachtrag.
+8 Fassung gemäss II. Nachtrag.
+9 Fassung gemäss III. Nachtrag.
+10 Fassung gemäss III. Nachtrag.
 11 Eingefügt durch III. Nachtrag.
-12 Fassung gemäss II. Nachtrag.
-13 Fassung gemäss IV. Nachtrag.
-14 Eingefügt durch V. Nachtrag.
-15 nGS 36-51.
+12 Eingefügt durch III. Nachtrag.
+13 Eingefügt durch III. Nachtrag.
+14 Fassung gemäss II. Nachtrag.
+15 Fassung gemäss IV. Nachtrag.
+16 Eingefügt durch V. Nachtrag.
+17 nGS 36-51.
