@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über das Zahlungsanweisungs- und Bestellverfahren"
 lang: "de"
-version: "2000-05-01"
-source: "https://www.lexfind.ch/tolv/68302/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ vom 25. April 20001
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 76 Absatz 2 Ziffer 1 der Kantonsverfassung vom 19. Mai
-19682 sowie Artikel 38 Buchstabe i und Artikel 44 der Finanzhaushaltsverordnung, Fassung vom 25. November 19993,
+19682 sowie Artikel 38 Buchstabe i und Artikel 44 der Finanzhaushaltsverordnung3,
 beschliesst:
 Art. 1
 
@@ -36,12 +36,11 @@ ermächtigt, in ihrem Zuständigkeitsbereich Zahlungen im Rahmen ihrer
 Ausgabenbefugnis für gebundene und frei bestimmbare Ausgaben
 zuhanden der Finanzverwaltung anzuweisen. Vorbehalten bleibt Art. 3
 dieser Ausführungsbestimmungen.
-
 2
-
 Die Departemente melden dem Finanzdepartement für sich und zuhanden
 der Finanzkontrolle eine namentliche Liste der Anweisungsberechtigten und
 ihrer von diesen Ausführungsbestimmungen abweichenden Anweisungsbefugnis.
+
 Art. 2
 
 Prüfung
@@ -62,14 +61,11 @@ ordnungsgemäss erstellt sind;
 d. vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die
 Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen
 worden sind.
-
 2
-
 Fällt die Zahlungsanweisung unmittelbar mit der Verfügung über einen
 Kantonsbeitrag zusammen, so ist der Kantonsbeitrag auch in materieller
 Hinsicht auf die Rechtmässigkeit, Wirtschaftlichkeit und Sparsamkeit sowie
 Wirksamkeit zu prüfen.
-
 3
 
 Die materielle, formelle und rechnerische Richtigkeit wird von den
@@ -100,7 +96,6 @@ b. Zahlungsanweisungen betreffend Ehrenkosten;
 c. Zahlungsanweisungen für gebundene und frei bestimmbare Ausgaben
 über Fr. 10 000.– im Einzelfall; vorbehalten bleiben weitergehende
 Ermächtigungen durch die Departementsvorsteherin oder den Departementsvorsteher, welche dem Finanzdepartement zu melden sind.
-
 2
 
 Der Amtsleiterin oder dem Amtsleiter sind zum Endvisum vorzulegen:
@@ -115,26 +110,23 @@ Büromaterial und -mobiliar, Druckaufträge sowie
 Informatikbeschaffung
 
 1
-
 Vor der Bestellung von Büromaterial oder Büromaschinen und vor der
 Erteilung von Druckaufträgen ist die Zustimmung der Materialzentrale
 einzuholen.
-
 2
 
 Für die Bestellung von Büromobiliar ist die Zustimmung der Abteilung
 Hochbau erforderlich.
-
 3
 
 Für die Informatikbeschaffung, ausgenommen diejenige der Schulen, ist
-das Amt für Informatik zuständig.
+das Informatikleistungszentrum Obwalden/Nidwalden zuständig.4
 Art. 5
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
-Ausführungsbestimmungen über das verwaltungsinterne Zahlungsanweisungsverfahren vom 18. April 19894 aufgehoben.
+Ausführungsbestimmungen über das verwaltungsinterne Zahlungsanweisungsverfahren vom 18. April 19895 aufgehoben.
 Art. 6
 
 Inkrafttreten
@@ -142,11 +134,17 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten ab 1. Mai 2000 in Kraft.
 
 1
+
 2
 3
 4
+5
 
-ABl 2000, 541
-LB XIII, 1
-LB XX, 155, XXII, 246, XXIV, 221, und XXV, 384
+ABl 2000, 541; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
+GDB 101
+GDB 610.11
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 10.)
 LB XX, 314, XXIII, 444
