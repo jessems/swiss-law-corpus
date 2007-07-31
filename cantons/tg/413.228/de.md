@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.228"
 title: "Verordnung des Regierungsrates über die Informatikmittelschule der Kantonsschule Frauenfeld"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/89067/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/89068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18005"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Aufnahmeverfahren
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2007
 
 1
 
@@ -77,8 +77,7 @@ Jahre dauernden schulischen und aus einer einjährigen praktischen Ausbildung zu
 1
 Der Unterricht im schulischen Teil setzt sich aus obligatorischen Fächern
 und Projekten, Wahlfächern sowie Sonderveranstaltungen zusammen.
-2
-Es werden folgende Fachbereiche beziehungsweise Fächer unterrichtet:
+1)2 Es werden folgende Fachbereiche beziehungsweise Fächer unterrichtet:
 01. Informatikfächer
 02. Wirtschaftsfächer
 03. Deutsch
@@ -88,36 +87,35 @@ Es werden folgende Fachbereiche beziehungsweise Fächer unterrichtet:
 07. Mathematik
 08. Physik
 09. Chemie
-10. Visuelles Gestalten
+10. Interdisziplinäre Projektarbeit
 11. Turnen und Sport
-3
-Die Schülerinnen und Schüler haben ab der 2. Klasse pro Semester im
-Umfang von mindestens zwei Lektionen pro Woche Wahlfächer aus dem
-Freikursangebot der Schule zu belegen.
+1)3 Die Schülerinnen und Schüler haben ab der 2. Klasse pro Semester
+einen Pflichtwahlkurs zu besuchen. Es werden zwei Kurse aus den Bereichen gemäss Stundentafel angeboten. Kurse mit wenigen Anmeldungen
+werden nicht durchgeführt.
 4
 Im Laufe der Ausbildung ist eine selbstständige Arbeit zu verfassen.
 
-III. Promotion
-Zeugnis
+1) Fassung gemäss RRV vom 30. April 2007, in Kraft gesetzt auf den 1. August
+
+2007.
 
 2
 
-§ 6
-1
-Am Ende eines Semesters erhalten die Schülerinnen und Schüler ein
-Zeugnis.
-
-1/2006
+2/2007
 
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
 
 413.228
 
+III. Promotion
+§ 6
+1
+Am Ende eines Semesters erhalten die Schülerinnen und Schüler ein
+Zeugnis.
+2
 Die in § 5 Absatz 2 aufgeführten Fächer und die selbstständige Arbeit
 gemäss § 5 Absatz 4 sind durch Noten zu bewerten. Bei den übrigen
 Fächern sind auch andere Bewertungsformen gestattet.
-2
-
 § 7
 1
 Die Leistungen werden in jedem Fach wie folgt bewertet:
@@ -152,13 +150,10 @@ werden,
 2. höchstens zwei Promotionsnoten ungenügend sind,
 3. und die Summe der Differenzen der ungenügenden Promotionsnoten
 zur Note 4 den Wert 2 nicht übersteigt.
-§ 10
-Eine Schülerin oder ein Schüler, die oder der die Bedingungen für eine
-definitive Promotion nicht erfüllt, wird für das nächste Semester provisorisch promoviert, sofern sie oder er für das vorhergehende Semester
-definitiv promoviert wurde und an der Kantonsschule nicht mehr als
-einmal provisorisch promoviert worden ist.
 
-1/2006
+2/2007
+
+Zeugnis
 
 Bewertung
 
@@ -168,14 +163,20 @@ und -fächer
 Definitive
 Promotion
 
-Provisorische
-Promotion
-
 3
 
 413.228
 
+Provisorische
+Promotion
+
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
+
+§ 10
+Eine Schülerin oder ein Schüler, die oder der die Bedingungen für eine
+definitive Promotion nicht erfüllt, wird für das nächste Semester provisorisch promoviert, sofern sie oder er für das vorhergehende Semester
+definitiv promoviert wurde und an der Kantonsschule nicht mehr als
+einmal provisorisch promoviert worden ist.
 
 Nichtpromotion,
 Repetition
@@ -202,8 +203,6 @@ Organisation
 
 Einsichtsrecht
 
-Dispensation
-
 4
 
 § 14
@@ -219,16 +218,19 @@ Prüfungsergebnisse Einsicht in ihre Prüfungsarbeiten zu nehmen.
 2
 Die Resultate vorgezogener Prüfungen gemäss § 14 Absatz 2 werden den
 Schülerinnen und Schülern nach der Genehmigung per Entscheid mitgeteilt.
+
+2/2007
+
+Informatikmittelschule der Kantonsschule Frauenfeld - RRV
+
 § 16
 Einzelne Teile der Lehrabschlussprüfung können erlassen werden, wenn
 die kaufmännische Berufsmaturitätsprüfung über den schulischen Teil
 bestanden wurde.
 
-1/2006
-
-Informatikmittelschule der Kantonsschule Frauenfeld - RRV
-
 413.228
+
+Dispensation
 
 V. Kaufmännische Berufsmaturitätsprüfung über den
 schulischen Teil
@@ -263,11 +265,8 @@ schriftlich
 Die schriftlichen und praktischen Prüfungen dauern in jedem Fach
 mindestens zwei Stunden. Die Schulleitung entscheidet nach Anhören der
 Fachlehrkräfte über die Dauer in den einzelnen Fächern.
-2
-Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder
-Schüler eine Viertelstunde.
 
-1/2006
+2/2007
 
 Organisation
 
@@ -285,11 +284,12 @@ Prüfungsdauer
 
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
 
-Hilfsmittel
+Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder
+Schüler eine Viertelstunde.
 
-§ 22
-Die Schulleitung bezeichnet auf Antrag der Fachlehrkräfte die erlaubten
-Hilfsmittel.
+2
+
+Hilfsmittel
 
 Prüfungsnoten
 
@@ -299,6 +299,9 @@ Prüfungskommission
 
 6
 
+§ 22
+Die Schulleitung bezeichnet auf Antrag der Fachlehrkräfte die erlaubten
+Hilfsmittel.
 § 23
 Es gilt die Notenskala von § 7.
 2
@@ -336,16 +339,19 @@ Die Prüfungskommission besteht aus den beteiligten Lehrkräften sowie
 den Expertinnen und Experten.
 2
 Den Vorsitz führt ein Mitglied der Schulleitung.
-3
-Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das Bestehen der Prüfung. Sie kann unter Würdigung aller
-Umstände eine Berufsmaturanote verändern.
 
-1/2006
+2/2007
 
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
 
+413.228
+
+Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das Bestehen der Prüfung. Sie kann unter Würdigung aller
+Umstände eine Berufsmaturanote verändern.
+
+3
+
 § 26
-1
 Für das Bestehen der Prüfung über den schulischen Teil sind die Berufsmaturanoten gemäss § 24 massgebend.
 2
 Die Prüfung über den schulischen Teil ist bestanden, wenn
@@ -358,6 +364,8 @@ Notendurchschnitts und der Differenzen zur Note 4 doppelt.
 4
 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte
 Vorteile verschafft, hat die Prüfung nicht bestanden.
+1
+
 § 27
 Wer die Prüfung nicht bestanden hat, kann das letzte Schuljahr und
 anschliessend die Prüfung einmal wiederholen.
@@ -370,8 +378,6 @@ noch absolvieren.
 § 28
 Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der
 Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
-
-413.228
 
 Bestehen
 der Prüfung
@@ -387,23 +393,16 @@ praktische Berufstätigkeit
 Zur Erlangung der Kaufmännischen Berufsmatura ist eine kaufmännische
 Berufspraxis von mindestens 44 Wochen Dauer zu absolvieren. Darin sind
 5 Ferienwochen enthalten.
-§ 30
-1
-Die Prüfung über den praktischen Teil gliedert sich in zwei Teile: Das
-selbstständige Abfassen einer Maturaarbeit und eine mündliche Prüfung.
-2
-Die Prüfung ist spätestens zwei Jahre nach Bestehen der Prüfung über
-den schulischen Teil zu absolvieren.
 
-1/2006
+2/2007
 
 Berufspraxis
-
-Berufsmaturaprüfung
 
 7
 
 413.228
+
+Berufsmaturaprüfung
 
 Prüfungsthema
 
@@ -414,21 +413,24 @@ Abgabezeitpunkt
 Bewertung der
 Maturaarbeit
 
-Durchführung
-der mündlichen
-Prüfung
-
 8
 
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
 
+§ 30
+Die Prüfung über den praktischen Teil gliedert sich in zwei Teile: Das
+selbstständige Abfassen einer Maturaarbeit und eine mündliche Prüfung.
+2
+Die Prüfung ist spätestens zwei Jahre nach Bestehen der Prüfung über
+den schulischen Teil zu absolvieren.
+1
+
 § 31
+1
 Das Thema der Maturaarbeit wird vom Arbeitgeber vorgeschlagen und
 mit der Kandidatin beziehungsweise dem Kandidaten besprochen.
 2
 Das Thema muss der betreuenden Lehrkraft der Kantonsschule Frauenfeld bis spätestens Ende Oktober des Praxisjahres zur Genehmigung vorgelegt werden.
-1
-
 § 32
 1
 Nach Bekanntgabe des Themas ist die Kandidatin beziehungsweise der
@@ -450,6 +452,11 @@ Die Maturaarbeit wird von der Expertin oder vom Experten und der
 betreuenden Lehrkraft anhand eines gewichteten Kriterienkatalogs zahlenmässig bewertet. Die Note wird gemeinsam gemäss §7 festgelegt.
 2
 Der gewichtete Kriterienkatalog wird den Kandidatinnen und Kandidaten vor dem Abfassen der Maturaarbeit vorgelegt.
+
+2/2007
+
+Informatikmittelschule der Kantonsschule Frauenfeld - RRV
+
 § 35
 1
 Die mündliche Prüfung dauert in der Regel 30 Minuten und gliedert sich
@@ -459,20 +466,11 @@ den Kandidaten sowie ein Fachgespräch.
 Die Kandidatin oder der Kandidat ist in der Form der Präsentation frei.
 Es soll eine möglichst interessante und zweckmässige Form gewählt
 werden.
-
-1/2006
-
-Informatikmittelschule der Kantonsschule Frauenfeld - RRV
-
-413.228
-
+3
 Das Fachgespräch wird zu dritt zwischen Kandidatin oder Kandidaten,
 Expertin oder Experte und Lehrkraft geführt. Inhaltlich bezieht sich dieses
 auf den Gegenstand der Maturaarbeit, die Arbeitgeberfirma sowie das
 Branchenumfeld der Arbeitgeberfirma.
-
-3
-
 § 36
 Expertin oder Experte und Lehrkraft setzen die Note der mündlichen
 Prüfung gemäss § 7 gemeinsam fest.
@@ -488,6 +486,12 @@ Die Berufsmaturität hat bestanden, wer
 1. die Prüfung über den schulischen Teil gemäss § 26,
 2. die Prüfung über den praktischen Teil gemäss § 37, und
 3. die Lehrabschlussprüfung bestanden hat.
+
+413.228
+
+Durchführung
+der mündlichen
+Prüfung
 
 Bewertung der
 mündlichen
@@ -514,17 +518,7 @@ Berufspraxis in welcher Form zu wiederholen sind.
 Wiederholen
 der Prüfung
 
-VII. Schlussbestimmungen
-§ 41
-Die Verordnung des Regierungsrates über die Aufnahme und Promotion in
-die Informatikmittelschule der Kantonsschule Frauenfeld vom 29. August
-2000 wird aufgehoben.
-
-1/2006
-
-Aufhebung
-bisherigen
-Rechtes
+2/2007
 
 9
 
@@ -532,15 +526,24 @@ Rechtes
 
 Informatikmittelschule der Kantonsschule Frauenfeld - RRV
 
+VII. Schlussbestimmungen
+Aufhebung
+bisherigen
+Rechtes
+
 Inkrafttreten
 
+10
+
+§ 41
+Die Verordnung des Regierungsrates über die Aufnahme und Promotion in
+die Informatikmittelschule der Kantonsschule Frauenfeld vom 29. August
+2000 wird aufgehoben.
 § 42
 Diese Verordnung tritt am 1. März 2003 in Kraft. Sie gilt auch für die
 bereits vor diesem Termin eingetretenen Schülerinnen und Schüler.
 
-10
-
-1/2006
+2/2007
 
 413.228
 
@@ -551,17 +554,17 @@ Anhang
 1)
 
 Stundentafel gemäss § 5
-1H
+1HS
 
-1F
+1FS
 
-2H
+2HS
 
-2F
+2FS
 
-3H
+3HS
 
-3F
+3FS
 
 Deutsch
 
@@ -586,10 +589,10 @@ Französisch
 3
 2
 
-3
+2
 2
 
-2
+3
 2
 
 3
@@ -627,22 +630,31 @@ Chemie
 
 3
 
+2
+3
+2
+
+2
+3
+2
+
+2
+2
+4
+2
+
+2
+2
+
+Interdisziplinäre Projektarbeit
 Wirtschaft und Recht RW
 BWL und Recht
 VWL
 
-3
-2
-
-2
-2
-
 2
 3
-2
 
 2
-3
 2
 
 Informatik
@@ -658,13 +670,6 @@ Informatik
 2
 2
 2
-2
-
-2
-2
-4
-2
-
 2
 
 Office
@@ -697,7 +702,7 @@ ProjM
 
 2
 
-überbetriebliche Kurse in den Herbstferien
+Überbetriebliche Kurse in den Herbstferien
 
 1Wo
 
@@ -733,29 +738,29 @@ Schülerwochenstunden
 
 34
 
-34
+35
 
-34
+35
 
 34
 
 34
 
 Pflichtwahl:
-Visuelles Gestalten - am PC oder Freihand (2H)
-Hörspiel/Zeitgeschichte/Physiklabor/ ... (2F)
-Selbständige Semesterarbeit (3H)
-1 Hardware- oder Sofware-Modul (3F)
+Visuelles Gestalten - am PC oder Freihand (2HS)
+Hörspiel/Zeitgeschichte/Physiklabor/ ... (2FS)
+Selbständige Semesterarbeit (3HS)
+1 Hardware- oder Software-Modul (3FS)
 
 2
 2
 2
 2
 
-1) Fassung gemäss Regierungsratsbeschluss vom 5. Juli 2005, in Kraft gesetzt auf
+1) Fassung gemäss RRV vom 30. April 2007, in Kraft gesetzt auf den 1. August
 
-den 1. August 2005.
+2007.
 
-1/2006
+2/2007
 
 11
