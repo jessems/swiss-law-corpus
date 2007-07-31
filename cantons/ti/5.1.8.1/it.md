@@ -1,136 +1,208 @@
 ---
 jurisdiction: "TI"
 number: "5.1.8.1"
-title: "Convenzione intercantonale sui contributi dei Cantoni alle spese per l’insegnamento professionale"
+title: "Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base"
 lang: "it"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/125594/it"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/125597/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22497"
 format: "pdf"
 ---
 
 5.1.8.1
-Convenzione intercantonale
-sui contributi dei Cantoni alle spese per l’insegnamento professionale
-(Convenzione sulle tasse scolastiche)
-I Cantoni sottoscritti, sulla base della Legge federale per la formazione professionale del 19 aprile 1978
-(LFP), art. 32, cpv. 2 e 3, art. 65, cpv. 1 e sul Concordato del 29 ottobre 1970 sul coordinamento scolastico,
-convengono:
+Accordo intercantonale
+sui contributi alle spese di formazione nelle scuole professionali di base
+(Accordo sulle scuole professionali di base, ASPr)
+(del 22 giugno 2006)
+I. Disposizioni generali
 Obiettivi
 1
 Art. 1
-Questa convenzione disciplina il contributo dei Cantoni convenzionati alle spese per
-l’insegnamento professionale così come alle spese delle formazioni professionali a tempo pieno.
+L’accordo regola il contributo dei cantoni ﬁrmatari alle spese dell’insegnamento professionale,
+nonché alle spese delle formazioni professionali a tempo pieno.
 2
-Essa contribuisce in tal modo al coordinamento della politica dell’insegnamento professionale.
+Indica i settori oggetto d’una procedura separata e regola le competenze.
+3
+Contribuisce in tal modo alla coordinazione della politica in materia di formazione professionale.
 Campo d’applicazione
 1
 Art. 2
-La convenzione è valida per la formazione professionale di base.
+L’accordo vale per la formazione professionale di base in conformità agli articoli da 12 a 25 della
+Legge federale sulla formazione professionale del 13 dicembre 2002 (LFPr).
 2
-Essa comprende l’intero insegnamento professionale così come le formazioni professionali a tempo pieno.
-Da essa sono escluse le formazioni che non contemplano almeno una giornata di scuola la settimana, i
-corsi specializzati intercantonali così come i corsi di preparazione agli esami ﬁnali di tirocinio per adulti
-senza contratto di tirocinio.
+Comprende la preparazione alla formazione professionale di base, l’insieme dell’insegnamento scolastico
+e le formazioni professionali a tempo pieno dei cicli di formazione sottoposti alla Legge federale sulla
+formazione professionale.
 3
-Due o più Cantoni possono concludere regolamentazioni che divergono da questa convenzione.
-Principi fondamentali
+Due o più cantoni firmatari possono adottare disposizioni divergenti da quelle del presente accordo.
+Principi
 1
 Art. 3
-Per allieve e allievi che frequentano l’insegnamento professionale o una formazione a tempo
-pieno in una sede di un altro Cantone, i Cantoni convenzionati versano un contributo unitario che
-comprende anche gli esami finali scolastici.
+Per persone in formazione che frequentano un istituto di formazione in un altro cantone, i
+cantoni firmatari versano contributi unici per l’insegnamento professionale e per formazioni a tempo pieno.
 2
-Nel caso in cui la scuola frequentata è gestita da comuni, da consorzi di comuni, da associazioni
-professionali, da aziende o da organizzazioni di pubblica utilità, i Cantoni convenzionati vigilano su
-un’applicazione delle disposizioni nello spirito della presente convenzione.
+La classiﬁcazione di cicli di formazione nella categoria delle scuole a tempo pieno o nella categoria
+dell’insegnamento professionale all’interno del sistema duale è indicata nell’allegato.
+3
+I cantoni dove le scuole hanno la loro sede concedono alle persone in formazione, la cui frequenza
+scolastica sottostà al presente accordo, gli stessi diritti riconosciuti alle proprie persone in formazione.
+4
+Nel caso in cui persone in formazione di cantoni ﬁrmatari frequentano scuole gestite da comuni, da
+associazioni di comuni, da associazioni professionali, da aziende o organizzazioni d’utilità pubblica, i
+cantoni firmatari provvedono affinché le disposizioni del presente accordo siano applicate per analogia.
 Cantone debitore
 1
 Art. 4
-Per l’insegnamento nelle scuole professionali, Cantone debitore è il Cantone sede del tirocinio.
-Questo decide, d’accordo con il Cantone in cui ha sede la scuola, l’assegnazione dell’apprendista a una
-scuola professionale fuori Cantone. Le iscrizioni avvengono nel rispetto della procedura in vigore nel
-Cantone in cui si effettua il tirocinio.
-2
-Nel caso di allieve e di allievi di scuole a tempo, il Cantone di domicilio è debitore nella misura in cui ha
-autorizzato la frequenza di un istituto di formazione fuori Cantone. L’autorizzazione deve essere allegata
-all’iscrizione. Per la determinazione del Cantone di domicilio valgono le disposizioni vigenti per le borse di
-studio.
-Contributi
-1
-Art. 5
-I contributi per l’insegnamento professionale in scuole professionali ammontano a 4000.-franchi per allieva e allievo e per anno scolastico.
-2
-Per un insegnamento professionale che supera in media due giorni di frequenza alla settimana durante
-l’intera durata della formazione ma non è a tempo pieno secondo il cpv. 3, i contributi ammontano a 5'000.-franchi per allieva e allievo e per anno scolastico.
+Per l’insegnamento professionale nelle scuole professionali di base, cantone debitore è il
+cantone dove si svolge il tirocinio. Quest’ultimo decide sulla destinazione di una persona in formazione a
+una scuola di formazione professionale situata fuori dalle frontiere cantonali, in accordo con il cantone nel
+quale questa si situa. L’iscrizione avviene in conformità alla procedura in vigore in quest’ultimo cantone.
+2Nel caso di persone in formazione in scuole a tempo pieno o in scuole di maturità professionale dopo il
+tirocinio, cantone debitore è il cantone di domicilio al momento dell’avvio della formazione a condizione che
+abbia autorizzato la frequenza di un istituto di formazione fuori dal cantone. L’autorizzazione deve essere
+allegata al formulario d’iscrizione.
 3
-I contributi per formazioni di almeno 22 lezioni la settimana in scuole professionali a tempo pieno, così
-come per la formazione in corsi di preparazione alla maturità per professionisti qualiﬁcati, ammontano a
-9'000 franchi per allieva e allievo e per anno scolastico. Per i corsi di preparazione alla maturità paralleli
-all’attività professionale che durano due anni sono calcolati 4'500 franchi l’anno.
-4
-I contributi vengono adeguati quando l’indice svizzero dei prezzi al consumo varia, prendendo come base
-quello stabilito il 1° gennaio 2001 (148,3), di 5 punti. Per il calcolo fa stato l’indice del 1° gennaio dell’anno
-di competenza.
-5
-Il contributo è dovuto per un anno intero di formazione. Il 31 dicembre è la data che fa stato per stabilire gli
-effettivi delle allieve e degli allievi interessati.
-6
-I Cantoni convenzionati emettono la fattura per le allieve e gli allievi rilevati, ai sensi della presente
-convenzione, entro la fine del mese di marzo successivo al rilevamento.
-Principato del Liechtenstein
+È considerato cantone di domicilio:
+a.
+il cantone d’attinenza per le persone in formazione di nazionalità svizzera, i cui genitori risiedono
+all’estero o che, orfani di padre e di madre, vivono all’estero. Nel caso ci fossero più cantoni
+d’attinenza, è presa in considerazione l’attinenza più recente, su riserva della lettera d,
+b. il cantone di assegnazione per i rifugiati e gli apolidi maggiorenni che sono orfani di padre e di madre o
+i cui genitori risiedono all’estero, su riserva della lettera d,
+c. il cantone di domicilio civile per gli stranieri maggiorenni, orfani di padre e di madre, oppure i cui genitori
+risiedono all’estero, su riserva della lettera d,
+d. il cantone nel quale le persone in formazione maggiorenni hanno risieduto senza interruzione durante
+almeno due anni e dove hanno svolto, senza essere contemporaneamente in formazione, un’attività
+lucrativa che ha permesso loro d’essere indipendenti; la gestione di una economia domestica familiare
+e l’adempimento di servizio militare sono considerati come attività lucrative,
+e. in tutti gli altri casi, il cantone di domicilio civile dei genitori o dove ha sede l’autorità tutoria con la più
+recente competenza.
+Il. Contributi
+Determinazione dell’importo dei contributi
 1
 
 1
 
-Art. 6
-Anche il Principato del Liechtenstein può aderire a questa convenzione sulla base della sua
-legislazione. Valgono per esso gli stessi diritti e doveri dei Cantoni convenzionati.
+Art. 5
+Per l’indennizzo valgono contributi forfetari, graduati in funzione del tipo di formazione (tempo
+pieno / tempo parziale / singole lezioni).
 2
-Scuole e cicli di studio riconosciuti secondo il diritto del Principato sono da trattare alla stessa stregua delle
-scuole o dei cicli di studio corrispondenti riconosciuti secondo il diritto svizzero.
-Segretariato della Convenzione
+La definizione dell’importo dei contributi si basa sui seguenti principi:
+a.
+Sono rilevate le spese medie di formazione per persona e per anno. Determinante per il calcolo dei
+contributi sono le spese medie nette di formazione, cioè le spese d’esercizio e d’infrastruttura meno
+eventuali tasse di frequenza e contributi di terzi. Per le scuole a tempo pieno si deducono anche i
+sussidi federali.
+b.
+Per le spese d’infrastruttura è computata una percentuale forfetaria dell’importo netto delle spese
+d’esercizio, secondo la lettera a. La percentuale forfetaria è indicata nell’allegato.
+c.
+I contributi versati nel quadro dell’accordo coprono il 90% delle spese medie nette di formazione
+rilevate per persona e per anno.
+3
+L’adattamento dei contributi si esegue annualmente e ha effetto due anni più tardi.
+4
+Il contributo è dovuto per un anno scolastico completo. La data di riferimento per stabilire gli eﬀettivi delle
+persone in formazione da tenere in considerazione è determinata nell’allegato.
+III. Contributi versati per altre prestazioni
+Procedura da seguire per altre prestazioni
+1
+Art. 6
+La Conferenza svizzera degli uﬃci di formazione professionale (CSFP), in qualità di conferenza
+specializzata della Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE), è
+competente per avanzare proposte alla Conferenza dei cantoni ﬁrmatari in relazione alle altre prestazioni
+citate al capoverso 2.
+2
+Fra le altre prestazioni indennizzate tra i cantoni, figurano in particolare:
+a. i corsi interaziendali,
+b. i corsi specializzati intercantonali,
+c. le procedure di qualificazione,
+d. le formazioni di ricupero per adulti,
+e. il sostegno individuale specializzato nella formazione di base di due anni.
+3
+La Conferenza dei cantoni ﬁrmatari stabilisce i principi e i contributi per l’indennizzo delle prestazioni
+secondo il capoverso 2. Gli importi sono indicati nell’allegato. Resta riservato il capoverso 4.
+4
+I Cantoni ﬁrmatari possono limitare l’indennizzo per le prestazioni secondo il capoverso 2 ai principi in
+vigore nella loro legislazione cantonale.
+IV. Esecuzione
+Conferenza dei cantoni firmatari
 1
 Art. 7
-La segreteria della Conferenza svizzera dei direttori cantonali della pubblica educazione
-(CDPE) a Berna svolge le funzioni amministrative della convenzione, in collaborazione con la Conferenza
-svizzera degli uffici di formazione professionale.
+La Conferenza dei cantoni ﬁrmatari è composta di un rappresentante per ogni cantone che ha
+aderito all’accordo. La Confederazione può parteciparvi a titolo consultivo.
 2
-I compiti affidatile sono in particolare i seguenti:
-vigilanza annuale e eventuale adeguamento del contributo all’indice svizzero dei prezzi al consumo,
-informazioni ai consociati alla convenzione,
-coordinamento e
-regolamentazione delle questioni procedurali.
-Commissione arbitrale
+La Conferenza dei cantoni firmatari ha i seguenti compiti:
+a. definire l’importo dei contributi secondo l’articolo 5,
+b. deﬁnire le regole e l’importo dei contributi versati per l’indennizzo delle prestazioni secondo l’articolo 6,
+capoverso 2.
+3
+Decisioni secondo il capoverso 2, lettere a e b, richiedono la maggioranza dei due terzi dei membri della
+Conferenza.
+4
+Il Comitato della CDPE prepara le pratiche per la Conferenza dei cantoni firmatari.
+Segretariato
 1
 Art. 8
-Per dirimere eventuali dissidi che dovessero sorgere tra i Cantoni nell’applicazione e
-nell’interpretazione della presente convenzione è istituita una commissione arbitrale.
+Il segretariato è condotto dal Segretariato generale della CDPE.
 2
-La commissione arbitrale è composta di tre membri nominati dalle parti interessate. Se queste non
-riescono ad accordarsi la commissione è nominata dal Comitato della CDPE.
-3
-Possono essere applicate anche le disposizioni del Concordato sulla giurisdizione arbitrale del 27 marzo
-1969, approvato il 27 agosto 1969 dal Consiglio federale (SR 279).
-4
-Le decisioni della commissione arbitrale sono inappellabili.
-Disposizioni transitorie e finali
+Il segretariato svolge in particolare i seguenti compiti:
+a. procedere regolarmente al rilevamento delle spese,
+b. esaminare ed elaborare proposte di adattamento dell’importo dei contributi,
+c. informare i cantoni firmatari,
+d. disporre la coordinazione, e
+e. regolare le questioni di procedura.
+3Il Comitato della CDPE costituisce un gruppo di lavoro per la consulenza al segretariato e per
+l’elaborazione delle proposte da sottoporre alla Conferenza dei cantoni firmatari.
+4Le spese di segretariato derivanti dall’applicazione del presente accordo sono a carico dei cantoni ﬁrmatari
+e ripartite proporzionalmente al numero d’abitanti. La fatturazione avviene annualmente.
+Istanza d’arbitrato
 1
 Art. 9
-La convenzione entra in vigore quando ne hanno dato il consenso 14 dei Cantoni che già ora vi
-aderiscono, al più presto con l’inizio dell’anno scolastico 2002/2003.
-2
-Nel momento dell’entrata in vigore, la Convenzione intercantonale sui contributi dei Cantoni alle spese per
-l’insegnamento professionale, del 21 febbraio 1991, decade mediante decisione dei Cantoni partecipanti
-alla presente convenzione.
-3
-La rescissione è possibile all’inizio di un nuovo anno scolastico con un periodo di disdetta di 3 anni. Se un
-Cantone disdice la Convenzione, si mantengono i suoi doveri derivanti dalla convenzione nei confronti delle
-allieve e degli allievi scolarizzati al momento della disdetta.
-4
-La convenzione può essere modiﬁcata se sussiste l’accordo della maggioranza dei 2/3 dei Cantoni
-convenzionati.
+Una commissione arbitrale è istituita per dirimere eventuali controversie che dovessero sorgere
 
-Berna, 30 agosto 2001
+tra i cantoni firmatari circa l’interpretazione e l’applicazione del presente accordo.
+2La commissione è composta di tre membri designati dalle parti. In caso di disaccordo delle parti sulla
+scelta dei membri, la commissione arbitrale è nominata dal Comitato della CDPE.
+3Sono applicabili le disposizioni del Concordato sulla giurisdizione arbitrale del 27 marzo 1969.
+4Le decisioni della commissione arbitrale sono definitive.
+V. Disposizioni transitorie e finali
+Entrata in vigore
+Art. 10
+Il presente accordo entra in vigore al momento in cui vi hanno aderito 15 cantoni, ma al più
+presto all’inizio dell’anno scolastico 2007/2008.
+Abrogazione dell’Accordo intercantonale
+del 30 agosto 2001 sui contributi dei
+cantoni alle spese scolastiche e di
+formazione nel campo
+della formazione professionale
+Art. 11
+La Conferenza dei cantoni ﬁrmatari dell’Accordo intercantonale sui contributi dei cantoni alle
+spese scolastiche e di formazione nel campo della formazione professionale, del 30 agosto 2001, stabilisce
+la data di abrogazione del citato accordo.
+Disdetta
+Art. 12
+L’accordo può essere disdetto, mediante disdetta scritta da inviare al segretariato, con un
+preavviso di due anni per il 30 settembre, non prima tuttavia di cinque anni dopo l’entrata in vigore
+dell’accordo o di adesione.
+Rispetto degli obblighi
+Art. 13
+In caso di disdetta del presente accordo da parte di un cantone, quest’ultimo mantiene, verso le
+persone che seguono la formazione al momento dell’uscita, gli obblighi derivanti dall’accordo.
+Principato del Liechtenstein
+Art. 14
+Il Principato del Liechtenstein può aderire al presente accordo sulla base della propria
+legislazione. Gli competono gli stessi diritti e gli stessi obblighi dei cantoni firmatari.
 
-Pubblicata nel BU 2005, 101.
+Berna, 22 giugno 2006
+
+In nome della Conferenza svizzera dei
+direttori cantonali della pubblica educazione
+Il presidente: Hans Ulrich Stöckling
+Il segretario generale: Hans Ambühl
+
+Preso atto dell’adesione di 15 Cantoni, la Conferenza svizzera dei direttori cantonali della pubblica
+educazione ha decretato l’entrata in vigore del presente Accordo con eﬀetto all’inizio dell’anno scolastico
+2007/2008.
+
+Pubblicato nel BU 2007, 599.
