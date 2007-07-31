@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "750.211"
 title: "Ausführungsbestimmungen über die Wärmegewinnung mittels Erdsonden"
 lang: "de"
-version: "1984-10-25"
-source: "https://www.lexfind.ch/tolv/66371/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12888"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Art. 1
 Zuständigkeit
 
 Die Erstellung von Erdsonden für die Wärmegewinnung bedarf einer
-Bewilligung des kantonalen Gewässerschutzamtes.
+Bewilligung des Amtes für Landwirtschaft und Umwelt.4
 Art. 2
 
 Verfahren
@@ -50,30 +50,40 @@ Art. 4
 
 Gebühren
 
-Die einmalige Bewilligungsgebühr richtet sich nach Art. 27
-Gebührenordnung für die Staatsverwaltung vom 26. Januar 19794.
+Die einmalige Bewilligungsgebühr richtet sich nach der Verwaltungsverfahrensverordnung5. 6
 Art. 5
-
-der
 
 Kataster
 
-Das Gewässerschutzamt führt einen Kataster über die Erdsonden.
+Das Amt für Landwirtschaft und Umwelt führt einen Kataster über die
+Erdsonden.7
 Art. 6
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten nach der Genehmigung durch den
-Bundesrat in Kraft.5
+Bundesrat in Kraft.8
 
 1
+
 2
 3
 4
 5
+6
+7
+8
 
-LB XIX, 46
-SR 814.226.21
-LB XIII, 1
-LB XVII, 8
+LB XIX, 46; geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
+AS 1981, 1644
+GDB 101
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
+GDB 133.21
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 13.)
 Vom Bundesrat genehmigt am 25. Oktober 1984
