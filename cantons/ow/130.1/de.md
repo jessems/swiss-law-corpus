@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2006-06-30"
-source: "https://www.lexfind.ch/tolv/66802/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "pdf"
 ---
@@ -42,9 +42,8 @@ angewendet, soweit sie nicht richterlich handeln und die Gesetzgebung über
 die Gerichtsorganisation4 keine abweichenden Vorschriften enthält.
 4
 
-Die Vorschriften über den Datenschutz und über das Verwaltungsverfahren
-gelten auch für die Gemeinden und andern öffentlich-rechtlichen
-Körperschaften.
+Die Vorschriften über den Datenschutz und über das Verwaltungsverfahren, ausgenommen die Verfahrenskosten, gelten auch für die
+Gemeinden und andern öffentlich-rechtlichen Körperschaften.5
 Art. 2
 
 Leistungsauftrag und Arbeitsweise
@@ -97,11 +96,11 @@ Sekretariats- und im Einzelfall Sachbearbeiterdienste für die vorberatenden
 Kommissionen leisten.
 2
 
-...5
+...6
 
 3
 
-...6
+...7
 
 Art. 7
 
@@ -110,7 +109,7 @@ Stabsstellen
 1
 
 Die Staatskanzlei ist allgemeine Stabsstelle des Kantonsrates. Das
-Kantonsratsgesetz bestimmt die Aufgaben der Staatskanzlei im einzelnen.7
+Kantonsratsgesetz bestimmt die Aufgaben der Staatskanzlei im einzelnen.8
 2
 
 Die Finanzkontrolle steht als fachlich unabhängiges Fachorgan der
@@ -309,7 +308,7 @@ Der Regierungsrat kann für bestimmte Organisationseinheiten Leistungsaufträge 
 bestimmen. Er kann die Erfüllung öffentlicher Aufgaben Dritten übertragen
 oder hiefür eine privatrechtliche Trägerschaft gründen, wenn eine
 wirtschaftliche und wirksame Aufgabenerfüllung gewährleistet ist und die
-öffentlichen Interessen gewahrt sind.8
+öffentlichen Interessen gewahrt sind.9
 4
 
 Der Regierungsrat sorgt für eine geeignete Verwaltungssteuerung, um die
@@ -366,9 +365,9 @@ Art. 23
 Befugnisse
 
 Das zuständige Departement:
-a. nimmt die ihm zustehenden Anstellungen vor,
+a. nimmt die ihm zustehenden Anstellungen vor;
 b. erlässt Verfügungen und Entscheide im Verwaltungsverfahren, soweit
-keine andere Behörde zuständig ist,
+keine andere Behörde zuständig ist;
 c. vertritt den Regierungsrat in Verwaltungsverfahren und in Verfahren der
 Verwaltungsrechtspflege.
 Art. 24
@@ -412,7 +411,7 @@ der Rechnungsführung öffentlicher Haushalte geführt.
 
 Die Rechnungslegung des Kantons soll mit den Rechnungen anderer
 Gemeinwesen vergleichbar sein.
-Art. 26a9
+Art. 26a10
 1
 
 Haushaltsgleichgewicht
@@ -455,7 +454,7 @@ Voraussetzungen für die ausnahmsweise Kreditüberschreitung, insbesondere bei z
 
 Bei allen finanzwirksamen Vorlagen an den Kantonsrat weist der
 Regierungsrat auf deren wirtschaftlichen und finanziellen Folgen hin. Er
-schlägt die Art der Finanzierung vor.10
+schlägt die Art der Finanzierung vor.11
 4
 
 Beschlüsse des Kantonsrats über frei bestimmbare, für den gleichen
@@ -467,7 +466,7 @@ Gesetzesund
 Verordnungserlassen
 sowie
 interkantonalen
-Vereinbarungen, die Ausgaben in dieser Höhe zur Folge haben.11
+Vereinbarungen, die Ausgaben in dieser Höhe zur Folge haben.12
 Art. 28
 
 Gebundene und freie Ausgaben
@@ -584,17 +583,17 @@ schaden könnte.
 Art. 34
 1
 
-...12
+...13
 
 2
 
-...13
+...14
 
 3
 
-...14
+...15
 
-Art. 3515
+Art. 3516
 
 Art. 36
 1
@@ -707,12 +706,12 @@ Das Dienstverhältnis untersteht im übrigen den Vorschriften über den
 Staatsdienst.
 2. Dienstverhältnis
 a. Regierungsrat
-Art. 4316
+Art. 4317
 
 Vollamt
 
 Die Mitglieder des Regierungsrates üben ihr Amt als Vollamt aus.
-Art. 4417
+Art. 4418
 
 Unvereinbarkeiten
 
@@ -795,7 +794,7 @@ Die kündigende Partei muss die Kündigung schriftlich begründen, wenn die
 andere Partei dies verlangt.
 4
 
-Die Bestimmungen des Schweizerischen Obligationenrechts18 über den
+Die Bestimmungen des Schweizerischen Obligationenrechts19 über den
 Schutz bei missbräuchlicher Kündigung und bei Kündigung zur Unzeit gelten
 sinngemäss.
 Art. 49
@@ -1044,11 +1043,11 @@ Ausstand
 
 Personen, die eine Verfügung zu treffen haben, treten in den Ausstand,
 wenn ein Ausstandsgrund gemäss den einschlägigen Bestimmungen des
-Gesetzes über die Gerichtsorganisation19 vorliegt.
+Gesetzes über die Gerichtsorganisation20 vorliegt.
 2
 Für Personen, die eine Verfügung vorzubereiten haben, gelten die
 Ausschlussgründe gemäss den Bestimmungen des Gesetzes über die
-Gerichtsorganisation20.
+Gerichtsorganisation21.
 
 Staatsverwaltungsgesetz
 
@@ -1074,8 +1073,8 @@ Fristen
 
 Für die Berechnung von Fristen, deren Erstreckung, den Fristenstillstand
 sowie die Wiederherstellung gelten die Bestimmungen des Gesetzes über
-die Gerichtsorganisation21 sinngemäss.
-Art. 6522
+die Gerichtsorganisation22 sinngemäss.
+Art. 6523
 
 Art. 66
 
@@ -1166,7 +1165,7 @@ Art. 71
 1
 
 Der Landsgemeindebeschluss über Beiträge an die berufliche Vorsorge der
-Arbeitnehmer des Kantons vom 29. April 198423 gilt bis zur Neuregelung der
+Arbeitnehmer des Kantons vom 29. April 198424 gilt bis zur Neuregelung der
 Beiträge an die berufliche Vorsorge durch Verordnung.
 2
 Der Kantonsrat trifft durch Verordnung für die im Amt stehenden Mitglieder
@@ -1178,15 +1177,15 @@ Art. 72
 Änderung bisherigen Rechts
 a. Steuergesetz
 
-Art. 186 des Steuergesetzes vom 30. Oktober 199424 wird wie folgt geändert:
+Art. 186 des Steuergesetzes vom 30. Oktober 199425 wird wie folgt geändert:
 Für die Berechnung von Fristen, deren Erstreckung, den Fristenstillstand
 sowie die Wiederherstellung gelten die Bestimmungen des Gesetzes über
-die Gerichtsorganisation25 sinngemäss.
+die Gerichtsorganisation26 sinngemäss.
 Art. 73
 
 b. Schulgesetz
 
-Das Schulgesetz vom 28. Mai 197826 wird wie folgt geändert:
+Das Schulgesetz vom 28. Mai 197827 wird wie folgt geändert:
 a. Art. 28 Überschrift: Dienstverhältnis
 b. Art. 28 Abs. 2, 3 und 5
 2
@@ -1312,7 +1311,7 @@ Art. 74
 
 c. Gesundheitsgesetz
 
-Das Gesundheitsgesetz vom 20. Oktober 199127 wird wie folgt geändert:
+Das Gesundheitsgesetz vom 20. Oktober 199128 wird wie folgt geändert:
 a. Art. 7 Bst. d
 Der Kantonsrat ist insbesondere zuständig für:
 d. die Wahl der Spitalkommission und ihres Präsidenten;
@@ -1326,7 +1325,7 @@ Art. 75
 
 d. Beurkundungsgesetz
 
-Art. 2 Abs. 2 Bst. c des Beurkundungsgesetzes vom 30. November 198028
+Art. 2 Abs. 2 Bst. c des Beurkundungsgesetzes vom 30. November 198029
 wird wie folgt geändert:
 2
 
@@ -1338,7 +1337,7 @@ Art. 76
 e. Tierseuchengesetz
 
 Das Einführungsgesetz zum eidgenössischen Tierseuchengesetz vom
-14. September 196929 wird wie folgt geändert:
+14. September 196930 wird wie folgt geändert:
 a. Art. 4
 Der Kantonstierarzt wird vom Regierungsrat gewählt.
 
@@ -1357,7 +1356,7 @@ Art. 77
 
 f. Haftungsgesetz
 
-Das Haftungsgesetz vom 24. September 198930 wird wie folgt geändert:
+Das Haftungsgesetz vom 24. September 198931 wird wie folgt geändert:
 a. Art. 1
 Dieses Gesetz regelt die Haftung für Schaden, den Organe des
 Gemeinwesens (Kanton, Gemeinden und andere öffentlich-rechtliche
@@ -1408,7 +1407,7 @@ Art. 78
 
 g. Einführungsgesetz Zivilgesetzbuch
 
-Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191131 wird wie folgt geändert:
+Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 191132 wird wie folgt geändert:
 Art. 60 Beschwerde
 Die Entscheidungen der Vormundschaftsbehörde sind den Beteiligten
 schriftlich zuzustellen und es kann dagegen innert zehn (420) Tagen
@@ -1423,7 +1422,7 @@ Art. 79
 h. Wasserbaupolizeigesetz
 
 Art. 18 Abs. 2 des Gesetzes über Wasserbaupolizei, Wasserrechte und
-Gewässerkorrektionen vom 9. April 187732 wird wie folgt geändert:
+Gewässerkorrektionen vom 9. April 187733 wird wie folgt geändert:
 2
 
 Gegen Verfügungen des Gemeinderates, welche seiner Aufsichtsgewalt
@@ -1437,18 +1436,18 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a. das Gesetz über die Zuteilung der Aufgaben der Departemente und
 Festsetzung der Entschädigungen der nebenamtlichen Behörden vom
-6. Juni 197133,
-b. das Besoldungsgesetz vom 25. April 192034,
+6. Juni 197134,
+b. das Besoldungsgesetz vom 25. April 192035,
 c. das Gesetz über die Abänderung des Besoldungsgesetzes vom 24. Mai
-195935,
+195936,
 d. der Kantonsratsbeschluss über die Interpretation von Art. 50 der
 Kantonsverfassung (passives Wahlrecht der hauptamtlichen kantonalen
-Beamten und Angestellten) vom 16. Dezember 199336.
+Beamten und Angestellten) vom 16. Dezember 199337.
 Art. 81
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.37
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.38
 
 1
 
@@ -1475,8 +1474,6 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.37
 21
 22
 23
-24
-25
 
 LB XXIV, 320; geändert durch Nachtrag zur Kantonsverfassung vom 29. November
 1998, in Kraft seit 29. November 1998 (LB XXV, 150), Nachtrag zur Kantonsverfassung
@@ -1486,17 +1483,20 @@ vom 2. Dezember 2001, S. 72), Nachtrag zum Gesetz über die Ausübung der
 politischen Rechte (Abstimmungsgesetz) vom 23. Oktober 2003, in Kraft seit 1. Januar
 2004 (ABl 2003, 1230), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft
 seit 1. Juli 2005 (ABl 2005, 553), Nachtrag vom 1. Dezember 2005, in Kraft seit
-1. Januar 2006 (ABl 2005, 1520), und das Gesetz über den Kantonsrat
-(Kantonsratsgesetz) vom 21. April 2005, in Kraft seit 30. Juni 2006 (ABl 2005, 516)
+1. Januar 2006 (ABl 2005, 1520), das Gesetz über den Kantonsrat (Kantonsratsgesetz)
+vom 21. April 2005, in Kraft seit 30. Juni 2006 (ABl 2005, 516), und das Gesetz über
+die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 GDB 101
-Gesetz über die Obwaldner Kantonalbank vom 2. Dezember 1973 (LB XIV, 318);
-Gesetz über das Elektrizitätswerk Obwalden vom 29. November 1981 (LB XVIII, 76);
-Gesundheitsgesetz vom 20. Oktober 1991 (LB XXI, 248) und Spitalverordnung vom
-24. Oktober 1991 (LB XXI, 267); Gesetz betreffend die Einführung des
-Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 11. Mai 1952
-(LB VIII, 213, IX, 75, und XI, 365); Verordnung zum Bundesgesetz über die
-Invalidenversicherung vom 19. November 1993 (LB XXII, 358)
-Gesetz über die Gerichtsorganisation vom 22. September 1996 (LB XXIV, 76)
+Gesetz über die Obwaldner Kantonalbank (Kantonalbankgesetz) vom 27. Januar 2006
+(GDB 661.1); Gesetz über das Elektrizitätswerk Obwalden vom 22. September 2004
+(GDB 663.1); Gesundheitsgesetz vom 20. Oktober 1991 (GDB 810.1) und
+Spitalverordnung vom 24. Oktober 1991 (GDB 830.11); Einführungsgesetz zum
+Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002
+(GDB 853.1); Verordnung zum Bundesgesetz über die Invalidenversicherung vom
+19. November 1993 (GDB 853.31)
+Gesetz über die Gerichtsorganisation vom 22. September 1996 (GDB 134.1)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 1.)
 Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
 Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
 Geändert durch Art. 66 Bst. b des Kantonsratsgesetzes vom 21. April 2005
@@ -1515,12 +1515,11 @@ GDB 134.1
 GDB 134.1
 GDB 134.1
 Aufgehoben durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.1.)
-LB XIX, 21
-GDB 641.4
-GDB 134.1
 
 Staatsverwaltungsgesetz
 
+24
+25
 26
 27
 28
@@ -1533,10 +1532,14 @@ Staatsverwaltungsgesetz
 35
 36
 37
+38
 
 130.1
 
-GDB 410.1
+LB XIX, 21
+GDB 641.4
+GDB 134.1
+LB XVI, 121
 GDB 810.1
 GDB 210.3
 LB XII, 173, und XVIII, 162
