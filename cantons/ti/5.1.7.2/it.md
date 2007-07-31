@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.1.7.2"
 title: "Regolamento degli studi liceali"
 lang: "it"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/116903/it"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/116906/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21296"
 format: "pdf"
 ---
@@ -65,8 +65,12 @@ i) pedagogia/psicologia,
 l) arti visive,
 m) musica,
 n) sport.
-Lavoro di maturità
+5
+A partire dalla prima classe sono istituiti due corsi di francese disciplina fondamentale: francese 1, per gli
 
+allievi che alla scuola media non hanno seguito il corso opzionale di francese e francese 2 per gli allievi che
+hanno concluso il corso opzionale di francese in quarta media indipendentemente dalla nota conseguita.1)
+Lavoro di maturità
 Art. 3
 Ogni allievo deve eﬀettuare, da solo o in gruppo, un lavoro autonomo di una certa importanza,
 scritto o commentato per iscritto e presentato oralmente.
@@ -75,14 +79,14 @@ Art. 4
 Le materie cantonali sono: la ﬁlosoﬁa, l'educazione ﬁsica e sportiva (obbligatorie per tutti gli
 allievi) e l'insegnamento religioso cattolico o evangelico.
 Materie facoltative
-Art. 5
-In conformità con le prescrizioni dell'O/RRM sono istituiti i corsi facoltativi di francese e di
-tedesco e un corso di base di inglese.
-Gli istituti, nell'ambito della dotazione di ore per sede, possono istituire altri corsi.
+Art. 52)
+In conformità con le prescrizioni dell’O/RRM sono istituiti i corsi facoltativi di francese, di tedesco
+e di inglese.
+Gli istituti, nell’ambito della dotazione di ore per sede, possono istituire altri corsi.
 CAPITOLO II
 Lezioni settimanali
 Piano delle lezioni settimanali
-Art. 61)
+Art. 63)
 Il piano delle lezioni settimanali obbligatorie è stabilito come segue:
 Opzione specifica:
 Greco
@@ -207,6 +211,8 @@ Vedi art. 34
 
 Opzioni specifiche:
 
+Italiano
+
 Latino
 Francese
 Tedesco
@@ -214,13 +220,6 @@ Inglese
 Spagnolo
 I
 4
-
-Italiano
-II lingua:
-Francese o Tedesco
-3
-III lingua:
-Francese o Tedesco o Inglese 3
 
 II
 4
@@ -231,18 +230,11 @@ III
 IV
 4
 
+II lingua:
+Francese o Tedesco
 3
-
-3
-
-3
-
-3
-
-3
-
-3
-
+III lingua:
+Francese o Tedesco o Inglese 3
 o Latino
 4
 1
@@ -295,6 +287,15 @@ Insegnamento religioso
 
 3
 
+3
+
+3
+3
+
+3
+3
+
+3
 3
 
 3
@@ -414,16 +415,11 @@ Geografia
 –
 Introduzione all’economia
 e al diritto
-1
 Arti:
 Musica o Arti visive
 Introduzione alla storia
 dell’arte
 Opzione specifica
-Opzione complementare
-2
-Lavoro di maturità
-Filosofia
 
 3
 
@@ -467,6 +463,8 @@ Filosofia
 2
 2
 
+1
+
 –
 
 –
@@ -483,44 +481,48 @@ Filosofia
 
 –
 –
-–
-–
-–
 
 2
-–
-–
-–
 –
 
 –
 6*
-2
-1
-2
 
 –
 6*
-2
-1
-2
 
+Opzione complementare
+2
+Lavoro di maturità
+Filosofia
 Educazione fisica e sportiva
 Totale ore
 Insegnamento religioso
 
+–
+–
+–
 3
 30
 (1)
 
+–
+–
+–
 3
 35
 (1)
 
+2
+1
+2
 3
 34
 (1)
 
+2
+1
+2
 2
 34
 (1)
@@ -695,21 +697,24 @@ a) discipline fondamentali
 Art. 7
 seconda lingua nazionale tra francese e tedesco; una terza lingua tra francese, tedesco, inglese, latino; le
 arti visive o la musica.
-2Il latino come terza o quarta lingua può essere scelto solo dagli allievi che hanno seguito il corso di latino
-nella scuola media.
+2
+Il francese 2 è offerto come seconda o terza lingua; il francese 1 è offerto soltanto come terza lingua. 4)
+3
+Il latino come terza o quarta lingua può essere scelto solo dagli allievi che hanno concluso il corso di latino
+nella scuola media indipendentemente dalla nota conseguita.5)
+
 b) opzione specifica
 1L'allievo, al momento dell'iscrizione alla seconda liceo, sceglie l'opzione specifica.
 Art. 8
 2Possono scegliere l'opzione speciﬁca greco gli allievi che hanno seguito il corso di latino nella scuola
 media e il corso di greco e latino in prima liceo.
-
 3Possono scegliere l'opzione speciﬁca latino gli allievi che hanno seguito il corso di latino nella scuola
-
 media e in prima liceo.
-4Possono scegliere l'opzione speciﬁca inglese gli allievi che hanno seguito il corso di inglese nella scuola
-media e in prima liceo.
-5Possono scegliere l'opzione speciﬁca spagnolo con inglese o latino come terza lingua gli allievi che hanno
-seguito il corso di inglese o latino nella scuola media e i corsi di spagnolo e inglese o latino in prima liceo.
+4
+Possono scegliere l’opzione specifica francese gli allievi che hanno seguito francese 2 in prima liceo. 6)
+5
+Possono scegliere l’opzione speciﬁca spagnolo con francese 2 seconda o terza lingua o latino come terza
+lingua gli allievi che hanno seguito i corsi di spagnolo e francese 2 o latino in prima liceo.7)
 6La scelta dell'opzione speciﬁca ﬁsica e applicazioni della matematica o biologia e chimica comporta un
 corso di matematica di livello approfondito e la diﬀerenziazione dell'insegnamento nelle scienze
 sperimentali a partire dalla seconda.
@@ -760,11 +765,11 @@ cambiare la seconda e/o la terza lingua.
 2Nelle materie non seguite in prima o seguite con una dotazione oraria inferiore, i cambiamenti sono
 possibili a condizione che l'allievo superi un esame integrativo scritto e orale.
 3La scelta tra arti visive e musica come disciplina fondamentale non può essere modificata.
+
 b) dal secondo al terzo anno
 Art. 15
 Passando dal secondo al terzo anno, i cambiamenti dell'opzione speciﬁca, della seconda o della
 terza lingua sono possibili a condizione che l'allievo superi un esame integrativo scritto e orale nelle materie
-
 non seguite o seguite con una dotazione oraria inferiore.
 c) dal terzo al quarto anno
 Art. 16
@@ -813,7 +818,7 @@ unica di scienze umane.
 Insegnamento della civica e
 dell’educazione alla cittadinanza
 1
-Art. 21a2)
+Art. 21a8)
 Le materie comprese nelle scienze umane e la ﬁlosoﬁa assumono parzialmente anche
 l’insegnamento della civica e dell’educazione alla cittadinanza.
 2
@@ -826,10 +831,12 @@ d) nel quarto anno: alla storia, alla geografia, all’introduzione all’econom
 La valutazione attestante il raggiungimento degli obiettivi stabiliti per l’insegnamento della civica e
 dell’educazione alla cittadinanza è inserita nelle note semestrali e finali delle materie indicate al cpv. 2.
 4
+
+4
+
 L’insegnamento della civica e dell’educazione alla cittadinanza si completa, in particolare in seconda liceo,
 con l’organizzazione di alcune giornate o mezze giornate riservate a queste tematiche in base alle
 disposizioni dell’art. 32 e per un onere complessivo di 36 ore annue.
-
 Insegnamento delle arti
 1Le arti comprendono in prima e seconda liceo un insegnamento di arti visive o di musica e in
 Art. 22
@@ -858,9 +865,10 @@ e fondato, nei limiti dei margini d'autonomia riconosciuti, su scelte considerat
 3Al ﬁne di coordinare e sviluppare le attività deﬁnite nei capoversi precedenti, la direzione organizza le
 riunioni degli organi dell'istituto e dei gruppi di materia.
 Dotazione di ore per sede
-1Il Dipartimento dell'istruzione e della cultura 3), sentito il Collegio dei direttori delle scuole medie
+1
 Art. 26
-superiori, definisce annualmente la dotazione di ore per sede.
+Il Dipartimento dell’educazione, della cultura e dello sport, sentito il Collegio dei direttori delle
+scuole medie superiori, definisce annualmente la dotazione di ore per sede.9)
 2La dotazione di ore per sede è destinata all'organizzazione degli insegnamenti e delle attività previsti dal
 presente regolamento.
 CAPITOLO II
@@ -885,13 +893,13 @@ materie.
 complessiva prevista dal piano delle lezioni settimanali delle diverse materie.
 b) opzioni specifiche greco e spagnolo
 1
-Art. 304)
+Art. 3010)
 L’insegnamento delle discipline greco, spagnolo in prima liceo e come opzione speciﬁca, è
+
 oﬀerto nei licei cantonali di Bellinzona, Locarno, Lugano 1, Mendrisio con un numero minimo di iscritti in
 prima liceo di 5 allievi per il greco, rispettivamente di 15 allievi per lo spagnolo.
 2
 Se il numero degli iscritti è inferiore a quanto prescritto al cpv. 1 le direzioni dei licei hanno la facoltà di
-
 organizzare gli insegnamenti di greco e di spagnolo facendo capo alla dotazione di ore per sede. Le ore
 assegnate al docente possono essere inferiori al numero di ore di lezione indicate nel piano delle lezioni
 settimanali all’art. 6, dalla prima alla quarta classe.
@@ -915,20 +923,23 @@ Insegnamenti particolari
 1
 Art. 34
 La direzione organizza corsi intensivi di informatica per gli allievi che non hanno avuto una
-formazione adeguata.5)
+formazione adeguata.11)
 2I corsi di esercitazioni pratiche di laboratorio nella disciplina fondamentale scienze sperimentali sono
 integrati nell'insegnamento della singola materia e si svolgono, di regola, con metà classe. Il totale delle ore
 di laboratorio per disciplina deve essere equivalente a un'ora settimanale per un anno scolastico.
 3Le esercitazioni pratiche di laboratorio nelle opzioni speciﬁche ﬁsica e applicazioni della matematica,
 biologia e chimica sono organizzate nell'ambito delle ore previste nel piano delle lezioni settimanali.
 Corsi facoltativi
-1Gli allievi che, al termine della prima liceo, abbandonano l'insegnamento obbligatorio del
+1
 Art. 35
-francese o del tedesco possono iscriversi al corrispondente corso facoltativo in seconda.
-2I corsi del secondo anno sono di due ore settimanali se programmati separatamente dai corsi obbligatori.
-3Nel secondo biennio è oﬀerto un corso base di inglese di due ore settimanali agli allievi che non hanno
-seguito l'inglese nei due anni precedenti.
-4La frequenza dei corsi facoltativi scelti dall'allievo è obbligatoria per tutto l'anno scolastico.
+Gli allievi che, al termine della prima liceo, abbandonano l’insegnamento del francese, del
+tedesco o dell’inglese possono iscriversi al corrispondente corso facoltativo in seconda.12)
+2
+I corsi del secondo anno sono di due ore settimanali se programmati separatamente dai corsi obbligatori.
+3 13)
+…
+4
+La frequenza dei corsi facoltativi scelti dall’allievo è obbligatoria per tutto l’anno scolastico.
 Corsi complementari di musica
 1Sono istituiti corsi complementari facoltativi di musica strumentale di un'ora settimanale per i
 Art. 36
@@ -938,7 +949,8 @@ seguito il corso di musica.
 3Sono istituiti i corsi complementari facoltativi di attività corali e di musica d'insieme di due ore settimanali
 per tutti gli studenti.
 4Le direzioni definiscono il numero dei corsi tenendo conto della dotazione di ore per sede.
-Corsi complementari di educazione fisica e sportiva
+Corsi complementari di
+educazione fisica e sportiva
 Art. 37
 Sono istituiti corsi complementari facoltativi di educazione fisica e sportiva di due ore settimanali.
 Le direzioni definiscono il numero dei corsi tenendo conto della dotazione di ore per sede.
@@ -949,11 +961,11 @@ partecipazione degli allievi a corsi linguistici, a scambi individuali o di clas
 Svizzera e all'estero e sostengono altre iniziative che perseguono lo stesso scopo.
 CAPITOLO III
 Insegnamento religioso
+
 Insegnamento religioso
 Art. 39
 L'insegnamento della religione cattolica e della religione evangelica è impartito secondo le
 disposizioni della Legge della scuola, in ragione di un'ora settimanale.
-
 TITOLO III
 Ammissione
 Ammissione alla prima liceo senza esami
@@ -979,33 +991,48 @@ pariﬁcate del cantone, da scuole pubbliche o private di altri cantoni o svizze
 riconosciute ai sensi dell'O/RRM.
 2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle scuole medie superiori.
 Esami e condizioni
-a) allievi licenziati dalla scuola media senza i requisiti
-1Gli allievi di cui all'art. 41 cpv 1 lettera a) devono sostenere un esame di ammissione scritto e
+a) allievi licenziati dalla
+scuola media senza i requisiti
+1
 Art. 42
-orale in italiano, francese, tedesco, matematica.
-2L'esame è superato con la sufficienza in tutte le materie o con al massimo una insufficienza non inferiore al
+Gli allievi di cui all’art. 41 cpv. 1 lettera a) devono sostenere un esame di ammissione scritto e
+orale in italiano, tedesco, scienze, matematica.14)
+2
+L’esame è superato con la sufficienza in tutte le materie o con al massimo una insufficienza non inferiore al
 3.
-3Gli allievi che intendono seguire il latino devono inoltre superare un esame scritto e orale di latino.
-4Gli allievi che intendono seguire l'opzione speciﬁca inglese o spagnolo, con inglese terza lingua, devono
-inoltre superare un esame scritto e orale di inglese.
-5Sono esonerati dall'esame di latino e di inglese gli allievi che hanno seguito con successo il rispettivo
-corso nella scuola media.
+3
+Gli allievi che intendono seguire il latino devono inoltre superare un esame scritto e orale di latino.
+4
+Gli allievi che intendono seguire l’opzione speciﬁca francese o spagnolo con francese seconda o terza
+lingua, devono inoltre superare un esame scritto e orale di francese.15)
+5
+Sono esonerati dall’esame di latino e di francese 2 gli allievi che hanno seguito il latino rispettivamente il
+corso opzionale di francese nella scuola media ottenendo la sufficienza.16)
 b) allievi provenienti da altre scuole
-1Gli allievi di cui all'articolo 41 cpv 1 lettera b) devono sostenere un esame di ammissione scritto
+1
 Art. 43
-e orale in italiano, francese, tedesco, matematica e un esame orale in scienze, storia, geografia.
-2L'esame è superato con la suﬃcienza in tutte le materie o con al massimo due insuﬃcienze non inferiori al
-3, di cui non più di una nelle quattro materie con esame scritto.
-3Gli allievi che intendono seguire il latino come disciplina fondamentale o come opzione speciﬁca devono
-inoltre sostenere e superare un esame scritto e orale di latino.
+Gli allievi di cui all’articolo 41 cpv. 1 lettera b) devono sostenere un esame di ammissione scritto
+e orale in italiano, in due altre lingue di cui almeno una lingua nazionale, matematica e un esame orale in
+scienze, storia; la direzione dell’istituto, d’intesa con la Divisione della scuola, deﬁnisce per ogni caso gli
+esami di lingue che il candidato deve sostenere a dipendenza delle scelte curricolari e tenuto conto del
+precedente percorso scolastico.17)
+2
+L’esame è superato con la suﬃcienza in tutte le materie o con al massimo due insuﬃcienze non inferiori al
+3, di cui non più di una nelle materie con esame scritto.18)
+3
+Gli allievi che intendono seguire un’opzione speciﬁca lingue devono inoltre sostenere e superare un esame
+scritto e orale in un’altra lingua scelta tra francese 1 o francese 2, se il francese è scelto come opzione
+specifica, tedesco, inglese, latino.19)
 4Gli allievi che intendono seguire l'opzione speciﬁca inglese o spagnolo, con inglese terza lingua, devono
 inoltre sostenere e superare un esame scritto e orale di inglese.
 5In casi eccezionali il Dipartimento può esonerare dall'esame di una lingua nazionale (francese o tedesco)
 un allievo proveniente da una scuola estera che, per il precedente curricolo scolastico, non è in grado di
 affrontarlo.
 Ammissione alla seconda e alla terza liceo
-a) allievi provenienti dalla scuola cantonale di commercio e da
-scuole conformi alle prescrizioni O/RRM
+a) allievi provenienti dalla scuola cantonale
+di commercio e da scuole conformi
+
+alle prescrizioni O/RRM
 1Possono iscriversi al secondo e al terzo anno del liceo gli allievi promossi dalla prima
 Art. 44
 rispettivamente dalla seconda classe della Scuola cantonale di commercio e gli allievi provenienti da scuole
@@ -1016,7 +1043,6 @@ l'undicesimo anno scolastico.
 2Sono riservate le disposizioni degli articoli 5 e 13 della Legge sulle Scuole medie superiori.
 3La direzione dell'istituto, d'intesa con la Divisione della scuola, deﬁnisce per ogni caso gli esami scritti e
 orali che il candidato deve sostenere, a dipendenza dell'orientamento scelto e del precedente curricolo
-
 scolastico.
 b) altri casi
 Art. 45
@@ -1063,10 +1089,11 @@ della disciplina fondamentale scienze umane.
 computo della media.
 4La nota della materia seguita in prima liceo come quarta lingua conta, ai ﬁni della promozione, unicamente
 per il computo della media.
-5Le note dell'insegnamento religioso, del corso base di inglese e degli altri corsi facoltativi non contano ai
-fini della promozione.
+5
+Le note dell’insegnamento religioso e dei corsi facoltativi non contano ai fini della promozione. 20)
 6La mancata assegnazione della nota ﬁnale in una materia obbligatoria comporta la non promozione. Fa
 eccezione il caso in cui sia stata concessa la dispensa dall'educazione fisica e sportiva.
+
 Provvedimento eccezionale di promozione
 a) condizioni
 Art. 50
@@ -1079,7 +1106,6 @@ dall'allievo, manca al massimo un punto al totale corrispondente alla media del 
 b)
 quando, sussistendo al massimo tre insuﬃcienze nelle materie obbligatorie seguite dall'allievo, si
 verifica almeno la media del 4.
-
 b) decisione
 1Il docente di classe introduce la discussione nel Consiglio di classe e redige il verbale della
 Art. 51
@@ -1130,9 +1156,10 @@ Le note iscritte nell'attestato di maturità sono espresse con punti interi e me
 migliore è 6, la peggiore 1. Il 4 indica la sufficienza.
 b) note di maturità delle materie con esame
 1
-Art. 566)
+Art. 5621)
 Nel calcolo della nota di maturità delle materie con esame, i risultati dell’ultimo anno
 d’insegnamento e quelli ottenuti all’esame hanno il medesimo peso. La nota di maturità è la media
+
 aritmetica tra la nota di ﬁne anno, assegnata secondo i disposti dell’art. 48, e la nota dell’esame,
 arrotondata verso l’alto se la sua parte decimale è eguale o superiore rispettivamente a 0.25 o 0.75.
 2
@@ -1142,7 +1169,6 @@ Art. 57
 La nota di maturità delle altre materie è assegnata sulla base dei risultati dell'ultimo anno
 d'insegnamento tenendo conto delle note semestrali e dei progressi dell'allievo.
 d) note delle materie insegnate da più docenti
-
 Art. 58
 Se l'insegnamento viene impartito da più docenti, le note semestrali, ﬁnali e di maturità vengono
 da loro concordate tenendo conto dei risultati conseguiti dall'allievo nelle rispettive discipline.
@@ -1176,7 +1202,7 @@ dopo aver ripetuto l'ultimo anno come allievo regolare.
 scolastico precedente.
 TITOLO VI
 Disposizioni transitorie, finali e abrogative
-Art. 63-65 …7)
+Art. 63-65 …22)
 Art. 66
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
 Cantone Ticino ed entra in vigore a partire dall'anno scolastico 1997/98, per le prime classi, in seguito per le
@@ -1184,30 +1210,137 @@ seconde nell'anno 1998/99, per le terze nel 1999/2000 e per le quarte nel 2000/2
 
 Pubblicato nel BU 1997, 309.
 
+Norme previgenti, applicabili agli allievi non ripetenti dei curricoli scolastici liceali
+iniziati prima dell’anno scolastico 2007/08
+Materie facoltative
+Art. 5
+In conformità con le prescrizioni dell’O/RRM sono istituiti i corsi facoltativi di francese e di
+tedesco e un corso di base di inglese.
+Gli istituti, nell’ambito della dotazione di ore per sede, possono istituire altri corsi.
+Scelte dell’allievo
+
+a) discipline fondamentali
+Art. 7
+2
+Il latino come terza o quarta lingua può essere scelto solo dagli allievi che hanno seguito il corso di latino
+nella scuola media.
+b) opzione specifica
+Art. 8
+4
+Possono scegliere l’opzione speciﬁca inglese gli allievi che hanno seguito il corso di inglese nella scuola
+media e in prima liceo.
+5
+Possono scegliere l’opzione speciﬁca spagnolo con inglese o latino come terza lingua gli allievi che hanno
+seguito il corso di inglese o latino nella scuola media e i corsi di spagnolo e inglese o latino in prima liceo.
+Dotazione di ore per sede
+1
+Art. 26
+Il Dipartimento dell’istruzione e della cultura, sentito il Collegio dei direttori delle scuole medie
+superiori, definisce annualmente la dotazione di ore per sede.
+Corsi facoltativi
+1
+Art. 35
+Gli allievi che, al termine della prima liceo, abbandonano l’insegnamento obbligatorio del
+francese o del tedesco possono iscriversi al corrispondente corso facoltativo in seconda.
+3
+Nel secondo biennio è oﬀerto un corso base di inglese di due ore settimanali agli allievi che non hanno
+seguito l’inglese nei due anni precedenti.
+Condizioni per la promozione
+Art. 49
+5
+Le note dell’insegnamento religioso, del corso base di inglese e degli altri corsi facoltativi non contano ai
+fini della promozione.
 Note:
 1)
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+2)
+Art. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi; in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+3)
 
 Art. modificato dal R 17.5.2005; in vigore dall’anno scolastico 2005/2006 - BU 2005, 168.
 
-2)
+4)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+5)
+Cpv. introdotto dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+6)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+7)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 -
+
+BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+8)
 
 Art. introdotto dal R 25.6.2002; in vigore dal 1.7.2002 - BU 2002, 166.
 
-3)
-Denominazione modiﬁcata in «Dipartimento dell’educazione. della cultura e dello sport» DE del
-9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
-4)
+9)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+10)
 
 Art. modificato dal R 28.3.2006; in vigore dal 1.9.2006 - BU 2006, 128.
 
-5)
+11)
 
 Cpv. modificato dal R 17.5.2005; in vigore dall’anno scolasico 2005/2006 - BU 2005, 168.
 
-6)
+12)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+13)
+Cpv. abrogato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+14)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+15)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+16)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+17)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+18)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+19)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+20)
+Cpv. modiﬁcato dal R 7.11.2006; in vigore a partire dall’anno scolastico 2007/08 per le prime
+classi, in seguito per le seconde nell’anno 2008/09, per le terze nel 2009/10 e per le quarte nel 2010/11 BU 2006, 468.
+Le norme previgenti, applicabili ai curricoli scolastici iniziati prima dell’anno scolastico 2007/2008 sono
+pubblicati in calce.
+21)
 
 Art. modificato dal R 10.12.2002; in vigore dal 1.9.2002 - BU 2002, 456.
 
-7)
+22)
 
 Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 387.
