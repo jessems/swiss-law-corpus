@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "930.11"
 title: "Forstverordnung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/68780/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13430"
 format: "pdf"
 ---
@@ -26,9 +26,7 @@ Art. 1
 Wald im Sinne dieser Verordnung sind Bestände und Gruppen von
 Bäumen und Sträuchern, die zum Zwecke der Holzerzeugung bewirtschaftet
 werden oder eine Schutzaufgabe zu erfüllen haben.
-
 2
-
 Als Wald gilt bei der Handhabung dieser Verordnung der tatsächliche
 Naturzustand, unbeschadet der Eigentumsverhältnisse an Grund und
 Boden. Im Wald ist forstwirtschaftlich der Boden inbegriffen.4
@@ -38,15 +36,12 @@ Der staatlichen Aufsicht sind alle im Gebiet des Kantons Obwalden
 gelegenen Wälder nach Massgabe dieser Verordnung unterworfen.
 Art. 3
 1
-
 Öffentliche Wälder sind die Waldungen im Eigentum öffentlich-rechtlicher
 Körperschaften und Anstalten, namentlich die Staats- und Korporationswaldungen.
-
 2
 
 Privatwaldungen sind alle übrigen Wälder mit Einschluss der Gemeinschaftswaldungen.
 Art. 45
-
 Alle im Gebiet des Kantons Obwalden gelegenen Wälder sind Schutzwaldungen.
 
 II. Aufsicht und Verwaltung
@@ -54,98 +49,79 @@ Art. 5
 1
 
 Die Aufsicht über das Forstwesen wird vom Regierungsrat und unmittelbar
-durch das Staatswirtschaftsdepartement ausgeübt.
-
+durch das Bau- und Raumentwicklungsdepartement ausgeübt.6
 2
 
-Der Regierungsrat bestellt aus seiner Mitte aus dem Vorsteher des
-Staatswirtschaftsdepartementes und zwei weiteren Mitgliedern eine
-kantonale Forstkommission, die wichtige, das Forstwesen betreffende
-Geschäfte zuhanden des Regierungsrates vorzuberaten hat.
+...7
+
+Art. 6
+Die Leitung des Forstwesens obliegt dem Oberforstamt. Vorsteher des
+Oberforstamtes ist der Oberförster.
 
 Forstverordnung
 
 930.11
 
-Art. 6
-Die Leitung des Forstwesens obliegt dem Oberforstamt. Vorsteher des
-Oberforstamtes ist der Oberförster.
-Art. 7
+Art. 78
 1
 
 Der Oberförster wird aus den Bewerbern, die das eidgenössische
-Wählbarkeitszeugnis besitzen, durch die Landsgemeinde gewählt.6
+Wählbarkeitszeugnis besitzen, vom Regierungsrat angestellt.
 2
 
 Der Oberförster leitet und überwacht das gesamte Forstwesen. Er sorgt für
 den Vollzug der Bundesgesetzgebung und dieser Verordnung, berät das
-Staatswirtschaftsdepartement, die kantonale Forstkommission und den
-Regierungsrat in forstlichen Fragen und stellt ihnen Anträge, erteilt im
-Rahmen seiner Zuständigkeit den Waldbesitzern Weisungen, erstattet ihnen
-Gutachten und stellt ihnen Anträge.
+Bau- und Raumentwicklungsdepartement und den Regierungsrat in
+forstlichen Fragen und stellt ihnen Anträge, erteilt im Rahmen seiner
+Zuständigkeit den Waldbesitzern Weisungen, erstattet ihnen Gutachten und
+stellt ihnen Anträge.
 Art. 8
 1
 
 Der Regierungsrat wählt für das Oberforstamt die erforderlichen
 Forstingenieure und ordnet deren Anstellungsbedingungen. Er ist berechtigt,
 Forstpraktikanten einzustellen.
-
 2
 
 Die Aufgaben des Oberforstamtes können durch den Regierungsrat in
 Arbeits- und Fachgebiete aufgeteilt werden.
-
 3
-
 Für die Erfüllung besonderer Aufgaben kann der Regierungsrat vorübergehend Forstingenieure anstellen.
-Art. 9
 
+Art. 9
 1
 
 Alle im Kanton gelegenen Waldungen werden in Forstreviere unter der
 Leitung eines Revierförsters eingeteilt.
-
 2
-
 Jede Gemeinde bildet mindestens ein Forstrevier. Die Aufteilung in
 mehrere Forstreviere muss bestehenden Korporationsgrenzen entsprechen
 und bedarf in jedem Fall der Genehmigung durch den Regierungsrat.
+
 Art. 10
-
 1
-
 Die Bürgergemeinden und Korporationen verwalten die in ihrem Eigentum
 stehenden Wälder selbständig, jedoch im Rahmen dieser Verordnung und
 nach Massgabe wirtschaftlicher Gesichtspunkte.
-
 2
 
 Sie erlassen über die Verwaltung, Bewirtschaftung und Nutzung ihrer
 Wälder eine Verordnung, die, ebenso wie deren Abänderung, der
 Genehmigung durch den Regierungsrat bedarf.
 Art. 11
-
 1
 
 Revierförster sind Beamte der Bürgergemeinden oder Korporationen. Sie
 werden auf Vorschlag der zuständigen Gemeinde- oder Korporationsbehörde vom Regierungsrat gewählt. Wählbar ist nur, wer nach bestandener
-Ausbildung den kantonalen Wählbarkeitsausweis erlangt hat.7
-
+Ausbildung den kantonalen Wählbarkeitsausweis erlangt hat.9
 2
-
 Die von den Gemeinde- oder Korporationsbehörden mit den Revierförstern
 abgeschlossenen Anstellungsverträge bedürfen der Genehmigung durch
 den Regierungsrat.
-
 3
 
 Die Gemeinde- oder Korporationsbehörden können auf Vorschlag des
 Oberförsters nach Bedürfnis Unterförster anstellen.
-
-Forstverordnung
-
-930.11
-
 Art. 12
 1
 
@@ -153,6 +129,10 @@ Die vertraglich verpflichteten Beamten und Angestellten und die Arbeiter
 des Forstdienstes des Kantons und der Korporationen dürfen weder
 Holzhandel noch ein holzverarbeitendes Gewerbe betreiben noch mittelbar
 oder unmittelbar dabei beteiligt sein.
+
+Forstverordnung
+
+930.11
 
 2
 
@@ -162,7 +142,7 @@ verfassungsmässiger Amtszwang besteht, vom gewählten Amt zurückzutreten oder 
 Art. 13
 Der Oberförster wird vom Regierungsrat, die Revierförster werden von der
 zuständigen Gemeinde- oder Korporationsbehörde vereidigt. Der Regierungsrat setzt die Eidesformel fest.
-Art. 13a8
+Art. 13a10
 1
 
 Das Oberforstamt organisiert die Fortbildung des Forstpersonals. Es
@@ -171,7 +151,7 @@ bestimmt die obligatorischen und freiwilligen Fortbildungsveranstaltungen.
 
 Es organisiert Fach- und Spezialkurse für Waldarbeiter.
 
-Art. 13b9
+Art. 13b11
 1
 
 Das Land- und Forstwirtschaftsdepartement informiert die Behörden und
@@ -182,7 +162,7 @@ Naturgefahren sowie über die Wald- und Holzwirtschaft.
 Das Oberforstamt berät die Waldeigentümer.
 
 III. Erhaltung, Nutzung und Verbesserung der Wälder, Schutz vor
-Naturgefahren10
+Naturgefahren12
 1. Erhaltung der Waldfläche
 Art. 14
 Das Waldareal des Kantons darf nicht vermindert werden.
@@ -190,24 +170,21 @@ Art. 15
 1
 
 Ausnahmebewilligungen für Rodungen bis 5000 m² erteilt das Land- und
-Forstwirtschaftsdepartement.11
-
+Forstwirtschaftsdepartement.13
 2
 
 Für Ausreutungen ist durch entsprechende Wiederaufforstung oder durch
 Leistung eines Beitrages Ersatz zu leisten.
-
 3
 
 Die Bewilligungsbehörde entscheidet, ob und inwieweit für eine solche
 Verminderung des Waldareals Ersatz durch Neuaufforstung zu leisten sei.
-Art. 15a12
+Art. 15a14
 1
-
-2
 
 Die Waldfeststellung obliegt dem Land- und Forstwirtschaftsdepartement.
 
+2
 Der Regierungsrat regelt
 Ausführungsbestimmungen.
 
@@ -217,28 +194,28 @@ Waldfeststellungsverfahren
 
 durch
 
-Forstverordnung
-
-930.11
-
-Art. 15b13
+Art. 15b15
 1
-
 Die Durchführung grosser Veranstaltungen, die ganz oder teilweise im
 Wald stattfinden, bedarf einer Bewilligung des Land- und Forstwirtschaftsdepartementes. Die Veranstalter holen vorgängig die Stellungnahme der
 Waldeigentümer ein. Für wiederkehrende Anlässe kann die Bewilligung
 einmalig erteilt werden.
+
+Forstverordnung
+
+930.11
+
 2
 
 Als grosse Veranstaltungen gelten organisierte Anlässe, bei denen die Zahl
 der zu erwartenden Teilnehmer und Zuschauer voraussichtlich 200 überschreitet oder bei denen andere grosse Beeinträchtigungen zu erwarten
 sind.
-Art. 15c14
+Art. 15c16
 1
+
 Das Polizeidepartement sorgt auf Antrag des Land- und Forstwirtschaftsdepartementes sowie nach Anhörung der Strasseneigentümer für die
 Verkehrsbeschränkung und die Signalisation der Waldstrassen; es kann von
 den Strasseneigentümern das Anbringen von Barrieren verlangen.
-
 2
 
 Das Befahren von Waldstrassen kann vom Polizeidepartement auf Antrag
@@ -260,45 +237,40 @@ Revierförster haben zu diesem Zwecke mindestens alle zwei Jahre
 sämtliche Punkte einer Revision zu unterziehen und dem Oberforstamt den
 Befund hierüber schriftlich mitzuteilen. Das Oberforstamt sorgt für die
 Wiederherstellung verlorengegangener Punkte.
-1a. Schutz vor Naturgefahren15
-
-Art. 18a16
+1a. Schutz vor Naturgefahren17
+Art. 18a18
 1
-
 Der Regierungsrat sorgt nach Anhörung der Einwohner- bzw. Bezirksgemeinden für die Erstellung und Nachführung von Gefahrenkatastern und
 Gefahrenkarten. Die Koordination liegt beim Amt für Wald und Landschaft.
 Die nach Abzug des Bundesbeitrages verbleibenden Restkosten werden
 vom Kanton getragen.
 2
-
 Das Amt für Wald und Landschaft sorgt bei Massnahmen zur Sicherheit
 von Gefahrengebieten für eine koordinierte und integrale Planung.
+
+2. Behandlung und Nutzung des Waldes
+Art. 19
+1
+Die Wälder sind nachhaltig zu bewirtschaften, um ihre Schutzwirkung und
+ihr Ertragsvermögen zu steigern und dauernd zu erhalten.
+2
+In jungen Beständen sind regelmässig entsprechende Kulturmassnahmen,
+wie Jungwuchspflege, Dickungspflege und Auslesedurchforstungen, vorzu-
 
 Forstverordnung
 
 930.11
 
-2. Behandlung und Nutzung des Waldes
-Art. 19
-1
-
-Die Wälder sind nachhaltig zu bewirtschaften, um ihre Schutzwirkung und
-ihr Ertragsvermögen zu steigern und dauernd zu erhalten.
-
-2
-
-In jungen Beständen sind regelmässig entsprechende Kulturmassnahmen,
-wie Jungwuchspflege, Dickungspflege und Auslesedurchforstungen, vorzunehmen. Ziel der Behandlung ist die Schaffung stufiger und gemischter
+nehmen. Ziel der Behandlung ist die Schaffung stufiger und gemischter
 Bestände aus standortgemässen Holzarten. Entblösste Waldflächen sind
 durch geeignete Mittel wieder einzugliedern.
-
 3
 
 Bei Massnahmen oder Unterlassungen, die einer geordneten Waldwirtschaft widersprechen, kann nach vorheriger vergeblicher Mahnung der
 Regierungsrat einem Waldbesitzer auf bestimmte Dauer besondere
 Bedingungen für die Bewirtschaftung auferlegen oder ihm eine besondere
 forstwirtschaftliche Aufsieht auf dessen Kosten bestellen.
-Art. 19a17
+Art. 19a19
 1
 
 Die Nutzung des Waldes wird gestützt auf Grundlagenpläne durch die
@@ -309,14 +281,13 @@ Die überbetrieblichen Waldentwicklungspläne regeln flächendeckend und
 eigentumsunabhängig die verschiedenen Ansprüche an den Wald. Sie
 beinhalten insbesondere die Waldfunktionen, deren Gewichtung sowie
 generelle Massnahmenplanungen. Sie sind behördenverbindlich.
-
 3
-
 Die betrieblichen Wirtschaftspläne regeln die Waldbewirtschaftung. Die
 Vorgaben der Waldentwicklungspläne sind dabei zu berücksichtigen und zu
 konkretisieren. Die Wirtschaftspläne sind eigentümerverbindlich bezüglich
 der Nachhaltigkeit der Waldfunktionen sowie der überbetrieblichen Vorgaben.
-Art. 19b18
+
+Art. 19b20
 1
 
 Die Erstellung und Revision der Grundlagenpläne ist Sache des Kantons.
@@ -325,17 +296,16 @@ Die Erstellung und Revision der Grundlagenpläne ist Sache des Kantons.
 
 Die Erstellung der Waldentwicklungspläne ist gemeinsame Aufgabe des
 Kantons und der Gemeinden. Die nach Abzug des Bundesbeitrages
-verbleibenden Restkosten werden vom Kanton getragen.19
-
+verbleibenden Restkosten werden vom Kanton getragen.21
 3
-
 Die Erstellung der Wirtschaftspläne ist Sache der Waldeigentümer. Der
 Kanton und die Einwohnergemeinden leisten Beiträge.
-Art. 19c20
+
+Art. 19c22
 1
+
 Die Grundlagenpläne werden vom Oberforstamt ausgearbeitet und vom
 Regierungsrat festgelegt.
-
 2
 
 Die Ausarbeitung der Waldentwicklungspläne erfolgt durch das
@@ -343,50 +313,45 @@ Oberforstamt. Es sorgt dafür, dass die Bevölkerung und die Waldeigentümer
 über Ziele und Ablauf der forstlichen Planung unterrichtet werden und in
 geeigneter Weise mitwirken können. Der betroffenen Gemeinde wird das
 Mitspracherecht eingeräumt. Der Erlass erfolgt durch den Regierungsrat.
-
 3
 
 Die Wirtschaftspläne werden vom Oberforstamt oder unter dessen Leitung
 in Zusammenarbeit mit den Waldeigentümern ausgearbeitet und vom Landund Forstwirtschaftsdepartement erlassen.
-
 4
-
 Waldentwicklungsplan und Wirtschaftsplan sind nach Bedarf zu überarbeiten.
 
-Forstverordnung
-
-930.11
-
-Art. 19d21
+Art. 19d23
 Der Regierungsrat regelt in Ausführungsbestimmungen die Einzelheiten
 bezüglich forstlicher Planung und Nutzung des Waldes.
 Art. 20
 1
 
 Dem Oberforstamt obliegt die Organisation der Samen- und Pflanzenversorgung. Die Samenerntebestände sind durch das Oberforstamt
+
+Forstverordnung
+
+930.11
+
 auszuwählen und zu bezeichnen. Über die Erntebestände ist ein Kataster zu
 führen.
-
 2
 
 Die Nachzucht von Sämlingen wird in regionalen Saatgärten vorgenommen. Aus diesen Gärten gelangen die Sämlinge an die Verschulungsgärten oder zur direkten Pflanzung. Das Oberforstamt ist für den Ausgleich
 von Saatgut, Sämlingen und Verschulpflanzen besorgt.
-
 3
-
 Der Regierungsrat kann über die Saatgut- und Pflanzenbeschaffung die
 notwendigen Vorschriften erlassen.
+
 Art. 21
 Die Nutzung der Wälder hat so häufig und pfleglich zu erfolgen, dass
 Aushiebe vermieden werden, die den Boden blossstellen, das Waldklima
 stören, Nachbargrundstücke nachteilig beeinflussen, die Bodenfruchtbarkeit
 vermindern oder Lawinen und Erdrutsche begünstigen.
-Art. 2222
+Art. 2224
 1
 Die Waldeigentümer haben sicherzustellen, dass entstandene Waldblössen, welche die Stabilität und die Schutzfunktion des Waldes gefährden,
 möglichst bald wieder mit standortgerechten Baum- und Straucharten
 bestockt sind.
-
 2
 
 Führen die Waldeigentümer die Arbeiten nicht innert der festgesetzten Frist
@@ -396,12 +361,10 @@ Jedes Stück Nutzholz, das aus dem Wald abgeführt wird, muss mit dem
 Waldhammer des Waldbesitzers und den Initialen oder anderen
 Kennzeichen des Käufers bezeichnet werden.
 Art. 24
-
 1
 
 Das Reisten ist, besondere privatrechtliche Verhältnisse vorbehalten, von
 Allerheiligen bis zum 30. April gestattet.
-
 2
 
 Das Rücken und Reisten des Holzes vom Schlagort bis zum Abfuhrweg hat
@@ -410,41 +373,37 @@ Boden ist das Reisten nur gestattet, wenn dafür gesorgt ist, dass das Holz
 die vorgesehene Bahn nicht verlässt und eine Beschädigung des
 Waldbestandes ausgeschlossen ist. Das Oberforstamt ist berechtigt, im
 Einzelfall besondere Massnahmen vorzuschreiben.
-
 3
 
 Beim Reisten sind die zum Schutz von Personen und Eigentum
 erforderlichen Vorkehrungen zu treffen. Wer Reistarbeiten ausführt, ist dafür
 verantwortlich, dass Signale angebracht und Wachen aufgestellt werden, um
 Mensch und Tier zu schützen und vom Gefahrenbereich fernzuhalten.
-
-Forstverordnung
-
-930.11
-
 Art. 25
 1
 
 Es ist darnach zu trachten, anstelle natürlicher Riesen für die Beförderung
 von Holz die Erschliessung des Waldes durch Wege und andere
 Transporteinrichtungen zu fördern.
-
 2
 
 Die Aufhebung von Reistrechten richtet sich nach den Bestimmungen des
 schweizerischen Zivilgesetzbuches über die Ablösung von Dienstbarkeiten.
+
+Forstverordnung
+
+930.11
+
 Art. 26
 Das Oberforstamt oder die zuständigen Gemeinde- oder Korporationsbehörden verfügen die Einstellung jedes verbotenen Holzschlages. Sie
 können das Holz vorübergehend beschlagnahmen und für den Vollzug ihrer
 Verfügungen die Hilfe der Polizei in Anspruch nehmen.
 3. Forstschutz
 Art. 27
-
 1
 
 Der forstliche Pflanzenschutz bezweckt den Schutz der Wälder und
 forstlichen Kulturen vor gemeingefährlichen Krankheiten und Schädlingen.
-
 2
 
 Das Oberforstamt trifft die notwendigen Massnahmen zur Bekämpfung von
@@ -460,39 +419,30 @@ Nadelholz, das ausser der Saftzeit geschlagen wird, muss bis zum 1. Mai,
 während der Saftzeit geschlagenes oder allenfalls vom Sturm geworfenes
 Holz muss sofort entrindet werden.
 Art. 30
-
 1
 
 Die Wälder sind sauber zu halten. Es ist untersagt, ohne Erlaubnis des
 Besitzers im Walde Ablagerungen vorzunehmen. Gemeinden und Ortseinwohnergemeinden, die Kehrichtablagerungsplätze im Walde anlegen,
 sorgen für Ordnung auf diesen Plätzen und decken sie regelmässig mit einer
 Erdschicht zu.
-
 2
-
 Unnötiges und unvorsichtiges Feuern in Wäldern und in deren Nähe ist
 untersagt. Wer im Walde oder in dessen Nähe Feuer anfacht, ist verpflichtet,
 die erforderlichen Massnahmen zur Verhütung von Schäden zu treffen. Er
 darf das Feuer nicht verlassen, bevor es vollständig ausgelöscht ist. Jeder
 Waldbesitzer kann das Anfachen von Feuer auf seinem Grunde verbieten.
-Art. 31
 
+Art. 31
 1
 
 Stockrodungen, Streuenutzungen, Gewinnung von Knospen im Walde und
 das Mähen in Aufforstungen sind verboten.
-
-Forstverordnung
-
-930.11
-
 2
 
 Ausnahmen bedürfen der Genehmigung des Regierungsrates. Die
 Streuenutzung kann nur in den Wegen, im Innern der Bestände nur
 ausnahmsweise an Stellen ohne Verjüngung bewilligt werden.
 Art. 32
-
 1
 
 Der Weidgang von Vieh in Wäldern und Aufforstungen ist untersagt. In
@@ -500,12 +450,15 @@ besonderen Verhältnissen kann das Oberforstamt Ausnahmen bewilligen.
 An geschlossenen Wald grenzende Weiden sind einzuzäunen, um den
 Weidgang im Walde zu verhindern.
 
+Forstverordnung
+
+930.11
+
 2
 
 Der Waldbesitzer übernimmt die Kosten der Erstellung und des Unterhalts
 der Einzäunung. Eine anderweitig privatrechtliche Kostenverteilung bleibt
 vorbehalten.
-
 3
 
 Es ist verboten, Zäune an Waldrändern zu befestigen.
@@ -520,16 +473,13 @@ insbesondere in den obersten Waldgrenzen, darf ohne Bewilligung des
 Oberforstamtes nicht entfernt werden.
 Art. 34
 1
-
 Dienstbarkeiten und Rechte auf Nebennutzungen in öffentlichen und
 privaten Wäldern, die sich mit einer guten Waldwirtschaft nicht vertragen,
 sind nach Möglichkeit, nötigenfalls auf dem Wege der Zwangsenteignung,
-abzulösen.23
-
+abzulösen.25
 2
 
-Über die Ablösungspflicht entscheidet das Land- und Forstwirtschaftsdepartement.24
-
+Über die Ablösungspflicht entscheidet das Land- und Forstwirtschaftsdepartement.26
 3
 
 Berechtigungen, die einem dringenden Bedürfnis des Berechtigten
@@ -537,38 +487,28 @@ entsprechen und für die nach den Umständen kein hinreichender Ersatz
 geboten werden kann, sind von der Ablösungspflicht ausgenommen. Deren
 Ausübung ist jedoch genau zu ordnen und auf das unerlässliche Mass
 einzuschränken.
-
 4
 
 Ausnahmebewilligungen für nachteilige Nutzungen, welche die Funktion
 oder die Bewirtschaftung des Waldes gefährden oder beeinträchtigen,
-werden durch das Land- und Forstwirtschaftsdepartement erteilt.25
-
+werden durch das Land- und Forstwirtschaftsdepartement erteilt.27
 4. Waldverbesserungen
 Art. 35
 1
-
 Der Kanton fördert die Erschliessung von Waldungen durch Wege und
 andere zweckmässige Transporteinrichtungen.
-
 2
-
 Die Anschaffung beweglicher Seilanlagen und Transportmittel wird nur
 unterstützt, wenn deren Einsatz im Hinblick auf ein genehmigtes
 allgemeines Erschliessungsnetz vorgesehen ist.
-Art. 36
 
+Art. 36
 1
 
 Auf Waldboden oder anstossenden Gütern und Alpen festgestellte
 ausgedehnte Versumpfungen, die als Ursache von Rutschungen zu
 betrachten sind, sollen durch zweckmässige Entwässerungsanlagen
 behoben werden.
-
-Forstverordnung
-
-930.11
-
 2
 
 Die Entwässerungsarbeiten können, wenn es zur Erreichung ihres
@@ -580,25 +520,27 @@ wurden, an einen anderen Eigentümer über, so obliegen diesem ohne
 weiteres die seinem Vorgänger auferlegten Verpflichtungen. Bei Verkauf hat
 der Veräusserer den Erwerber davon in Kenntnis zu setzen.
 
+Forstverordnung
+
+930.11
+
 IV. Öffentliche Wälder
 Art. 38
 1
 
 Waldungen öffentlich-rechtlicher Eigentümer dürfen nur mit Bewilligung des
 Regierungsrates und innerhalb der Schranken von Art. 57 der Kantonsverfassung veräussert werden.
-
 2
 
 Eine Teilung öffentlicher Waldungen zu Eigentum oder zur Nutzniessung
 darf nur mit Bewilligung des Regierungsrates und nur zu öffentlicher Hand
 erfolgen. Gegen den Entscheid des Regierungsrates ist der Rekurs an den
 Bundesrat zulässig.
-
 3
 
 Handänderungen sind vom neuen Eigentümer innert Monatsfrist dem
 Oberforstamt und dem Revierförster mitzuteilen.
-Art. 3926
+Art. 3928
 1
 
 Die öffentlichen Wälder sind auf der Grundlage von Wirtschaftsplänen zu
@@ -608,11 +550,11 @@ Nutzung der Wälder und den Hiebsatz nach dem Grundsatz der
 ökologischen Nachhaltigkeit.
 2
 
-...27
+...29
 
 3
 
-...28
+...30
 
 Art. 40
 Der festgelegte Abgabesatz darf ohne Bewilligung des Regierungsrates
@@ -620,42 +562,39 @@ nicht überschritten werden. Überschreitungen sind innerhalb einer vom
 Regierungsrat zu bestimmenden Frist wieder einzusparen.
 Art. 41
 1
-
 Alle zu fällenden Bäume, die in einer Höhe von 1.30 m über Boden einen
 Durchmesser von mindestens 16 cm aufweisen, sind am Stock anzuzeichnen. Das Zeichen des Waldhammers muss nach dem Schlag stehen
 bleiben.
-
 2
-3
 
 Bäume mit kleinem Durchmesser werden mit dem Reisser angezeichnet.
+
+3
 
 Die Anzeichnung erfolgt durch die kantonalen Forstbeamten unter
 Mitwirkung des Revierförsters, ausnahmsweise durch den Revierförster
 allein. Der Revierförster ist zum Anzeichnen von Dürr- und Fallholz
 berechtigt.
-
-Forstverordnung
-
-930.11
-
 Art. 42
 1
 
 Die Fällung, Aufarbeitung und Förderung des Holzes bis an die
 Abfuhrwege soll unter forstamtlicher Leitung in Regie, im Akkord,
 gemeinschaftlich oder in Abteilungen vorgenommen werden.
-
 2
 
 Die Fällung von Bau- und Losholz muss vom Forstpersonal ausgeführt
 werden. Die Aufarbeitung und Förderung des Holzes kann auf Anweisung
 des Revierförsters von den Eigentümern vorgenommen werden.
-
 3
 
 Das gerüstete Holz wird durch einen vereidigten Forstbeamten anerkannt
 und eingemessen.
+
+Forstverordnung
+
+930.11
+
 Art. 43
 Über die Messung und Sortierung des Holzes kann der Regierungsrat, wenn
 sie nicht durch besondere Vereinbarungen geregelt sind, Weisungen
@@ -677,51 +616,47 @@ Art. 47
 Der Regierungsrat ist ermächtigt, über die Anlage, Verwaltung und
 Verwendung von Forstreservekassen des öffentlichen Waldbesitzes
 Vorschriften zu erlassen.
-Art. 47bis29
+Art. 47bis31
 1
+
 Die öffentlichen Waldeigentümer haben der Staatskasse nach Massgabe
 der Nutzungshöhe eine jährliche Schlaggebühr zu entrichten. Mit dieser
 Gebühr sind die Arbeitsaufwendungen des Oberforstamtes für die
 Holzanzeichnung, die Betriebsberatung und die Waldpflanzenvermittlung
 abgegolten.
-
 2
 
 Das Oberforstamt setzt jeweils den Ansatz pro Kubikmeter Holznutzung
 fest und stellt die Rechnungen aus. Der Ansatz darf ein Prozent des
 aktuellen, durchschnittlichen Nadel-Nutzholzpreises nicht überschreiten.
-
 3
 
 Weitergehende Leistungen, wie Gutachten und Schatzungen sowie
 Material-, Saatgut- oder Pflanzenlieferungen, sind nach dem tatsächlichen
 Aufwand zu berechnen.
 
-Forstverordnung
-
-930.11
-
 V. Privatwälder
 Art. 48
 1
 
 Schläge in den Privatwaldungen dürfen erst nach forstamtlicher
-Anzeichnung und Vorliegen einer Bewilligung des Oberforstamtes erfolgen.30
-
+Anzeichnung und Vorliegen einer Bewilligung des Oberforstamtes erfolgen.32
 2
 
 Die Anzeichnung hat durch das Forstpersonal mit dem Waldhammer am
 Stamm und am Wurzelstock zu erfolgen.
-
 3
 
 Keiner Bewilligung bedarf das Fällen von Bäumen, deren Durchmesser
 1.30 m über Boden weniger als 16 cm beträgt, zum Zwecke der Säuberung
 oder Durchforstung.
-
 4
 
-...31
+...33
+
+Forstverordnung
+
+930.11
 
 Art. 49
 Schlaggesuche privater Waldbesitzer sind bis Ende Oktober dem
@@ -733,45 +668,37 @@ Art. 50
 Bei der Erteilung oder Verweigerung einer Schlagbewilligung sind die
 örtliche Lage und der Zustand des Waldes sowie der Schutz des Bodens
 und der Nachbarbestände zu berücksichtigen.
-
 2
 
 Die zulässige Grösse des Holzschlages richtet sich nach der Fläche, dem
 Vorrat je Flächeneinheit, der Bestandesverfassung und dem Schutzzweck
 des Waldes.
-
 3
 
 Eine Schlagbewilligung gilt nur für die Dauer des Forstjahres, für das sie
 erteilt wurde, wenn ihre Geltungsdauer vom Oberforstamt nicht auf Gesuch
 hin verlängert wurde.
-
 4
 
 Das Oberforstamt setzt bei Erteilung einer Bewilligung die Schlaggebühr
 zuhanden der Staatskasse fest. Die Höhe richtet sich nach dem geschätzten
 Nutzholzanteil. Der Ansatz pro m³ entspricht dem doppelten Betrag gemäss
-Art. 47bis.32
-
+Art. 47bis.34
 Art. 51
 1
 
 Der Waldeigentümer ist für die Einhaltung der Schlagbedingungen
 verantwortlich, und zwar auch dann, wenn er das Holz auf dem Stock
 verkauft hat.
-
 2
 
 Wenn ein Waldeigentümer die Bedingungen einer früheren Schlagbewilligung nicht erfüllt hat, kann ihm die Erteilung einer neuen Bewilligung
 verweigert werden.
-
 3
-
 Wechselt ein Privatwald den Eigentümer, bevor die Bedingungen einer
 Schlagbewilligung erfüllt sind, so haftet für die Einhaltung der Bedingungen
 der frühere Eigentümer, wenn sich nicht der neue Eigentümer dazu
 ausdrücklich verpflichtet hat.
-
 4
 
 Für Holzschläge in Privatwaldungen ist vom Waldeigentümer der
@@ -780,20 +707,20 @@ Art. 52
 Privatwaldbesitzer können die Dienste des Revierförsters in Anspruch
 nehmen, sofern die zuständige Gemeinde- oder Korporationsbehörde damit
 einverstanden ist und unter den von dieser festzusetzenden Bedingungen.
-
-Forstverordnung
-
-930.11
-
-Art. 5333
+Art. 5335
 Auf private Waldungen sind im übrigen die Vorschriften dieser Verordnung,
 insbesondere des Abschnittes III (Erhaltung, Nutzung und Verbesserung der
 Wälder) entsprechend anwendbar.
 
 VI. Staatsbeiträge
-Art. 5434
+Art. 5436
 Der Kanton leistet Kantonsbeiträge (Finanzhilfen) an:
 a. befristete waldbauliche Massnahmen, wie Pflege, Holznutzung und -bringung, wenn die Gesamtkosten nicht gedeckt sind;
+
+Forstverordnung
+
+930.11
+
 b. Massnahmen zum Schutz und Unterhalt von Waldreservaten und befristete waldbauliche Massnahmen, wie Pflege, Holznutzung und -bringung, wenn diese aus Gründen des Naturschutzes besonders aufwendig
 sind;
 c. Massnahmen der forstlichen Planung;
@@ -813,7 +740,7 @@ Weidganges;
 i. die Fort- und Weiterbildung des forstlichen Personals, Fach- und
 Spezialkurse für Waldarbeiter sowie an den Bau und Betrieb forstlicher
 Ausbildungsstätten.
-Art. 54a35
+Art. 54a37
 Der Kanton leistet Abgeltungen unter den Voraussetzungen des Bundesrechts an:
 a. Pflege und Erhaltung von Schutzwäldern mit nicht kostendeckender
 Bewirtschaftung;
@@ -830,12 +757,7 @@ Entwässerungen sowie Erosionsschutz,
 – Einrichtung von Messstellen und Frühwarndiensten,
 – Wiederherstellung beschädigter Schutzbauten und -anlagen;
 d. die Begründung und Wiederherstellung von Schutzwäldern.
-
-Forstverordnung
-
-930.11
-
-Art. 5536
+Art. 5538
 Die Höhe der Kantonsbeiträge (Finanzhilfen) wird im Einzelfall von der
 verfassungsmässig zuständigen Behörde festgesetzt. Sie beträgt:
 a. 10 bis 30 Prozent für Pflege, Holznutzung und -bringung bei nicht
@@ -845,15 +767,19 @@ Waldreservaten, sowie für Massnahmen, die aus Gründen des
 Naturschutzes besonders aufwendig sind;
 c. 20 bis 40 Prozent für Massnahmen der forstlichen Planung;
 d. 10 bis 30 Prozent an die Gewinnung von forstlichem Vermehrungsgut;
+
+Forstverordnung
+
+930.11
+
 e. 10 bis 30 Prozent für befristete Massnahmen der Wald- und Holzwirtschaft;
 f. 10 bis 50 Prozent für Untersuchungen und Regeneration von Schadenflächen;
 g. 10 bis 30 Prozent für Erschliessungsmassnahmen;
 h. 10 bis 30 Prozent an Verbesserungen der Bewirtschaftungsbedingungen;
 i. 10 bis 30 Prozent an die Aus-, Weiter- und Fortbildung;
 k. 10 bis 30 Prozent für übrige Massnahmen.
-Art. 55a37
+Art. 55a39
 1
-
 Die Höhe der Abgeltungen wird im Einzelfall von der verfassungsmässig
 zuständigen Behörde festgesetzt. Sie beträgt:
 a. 10 bis 30 Prozent für Pflege und Erhaltung von Schutzwäldern;
@@ -865,7 +791,6 @@ d. 15 bis 30 Prozent für die Begründung und Wiederherstellung von Schutzwälde
 An dringende ausserordentliche Massnahmen zum Schutz des Waldes
 kann der Regierungsrat Beiträge von 10 bis 50 Prozent ausrichten.
 Art. 56
-
 1
 
 Für die Festsetzung der Staatsbeiträge sind massgebend:
@@ -875,43 +800,37 @@ c. die finanziellen Verhältnisse des Gesuchstellers,
 d. die Schwierigkeiten und besondere Kosten des Unternehmens,
 e. der unmittelbare Nutzen, den der Waldbesitzer aus dem Unternehmen
 zieht.
-
 2
 
 Die Gewährung eines Kantonsbeitrages setzt voraus, dass auch die
 Einwohnergemeinde, in der das Unternehmen liegt, einen Beitrag von
 mindestens der Hälfte des Kantonsbeitrages leistet. Auf den Beitrag der
 Einwohnergemeinde werden Beiträge von nicht unmittelbar beteiligten
-Dritten angerechnet.38
-
+Dritten angerechnet.40
 Art. 57
 1
 
 Gesuche um Staatsbeiträge sind rechtzeitig vor Beginn der Arbeiten mit
 den nötigen Unterlagen schriftlich dem Oberforstamt einzureichen.
-
 2
 
 Der Regierungsrat kann für die Einreichung von Beitragsgesuchen eine
 Frist ansetzen.
+Art. 58
+1
+Die Beiträge werden ausgerichtet für forstliche Projekte, die durch das
+Oberforstamt oder unter dessen Leitung gemäss den Vorschriften und
+Normen des Eidgenössischen Departementes des Innern, der Eidgenössischen Forstdirektion und des Oberforstamtes ausgearbeitet werden.41
+2
+
+Das Oberforstamt stellt für diese Arbeiten seinem Aufwand entsprechend
+Rechnung.42
 
 Forstverordnung
 
 930.11
 
-Art. 58
-1
-
-Die Beiträge werden ausgerichtet für forstliche Projekte, die durch das
-Oberforstamt oder unter dessen Leitung gemäss den Vorschriften und
-Normen des Eidgenössischen Departementes des Innern, der Eidgenössischen Forstdirektion und des Oberforstamtes ausgearbeitet werden.39
-
-2
-
-Das Oberforstamt stellt für diese Arbeiten seinem Aufwand entsprechend
-Rechnung.40
-
-Art. 58a41
+Art. 58a43
 1
 
 Für die Vermittlung der forstlichen Investitionskredite des Bundes ist das
@@ -927,36 +846,30 @@ Der Kanton bürgt für die Rückzahlung der Bundesdarlehen.
 VII. Strafbestimmungen
 Art. 59
 1
-
 Alle Beamten, Angestellten und Arbeiter des Forstwesens des Kantons, der
 Bürgergemeinden und Korporationen sind zur Anzeige eines Waldfrevels
 oder einer Übertretung der Vorschriften des Bundes, des Kantons, der
 Bürgergemeinden oder Korporationen verpflichtet.
-
 2
 
 Anzeigen und Aussagen der Forstbeamten über eigene Wahrnehmungen
 haben volle Beweiskraft.
-
 3
 
 Die Polizei hat dem Forstpersonal bei der Ermittlung von Übertretungsfällen und der Täterschaft behilflich zu sein und eigene Feststellungen auf
 dem Dienstweg zu melden.
 Art. 60
-
 1
 
 Festgestellte Frevel- und Übertretungsfälle sind in der Regel dem Revierförster zu melden.
-
 2
-
 Der Revierförster führt die Voruntersuchung, ermittelt den angerichteten
 Schaden oder den Wert des gefrevelten Gutes und erstattet, vermittelst
 einer Frevelliste der Gemeinde- oder Korporationsbehörde, wenn diese
 zuständig ist, in allen anderen Fällen dem kantonalen Verhöramt Anzeige
 unter Übermittlung eines Doppels an das Oberforstamt.
-Art. 61
 
+Art. 61
 1
 
 Strafbar sind:
@@ -966,19 +879,13 @@ Kantonsverfassung und der kantonalen Forstverordnung von den
 Gemeinden oder Korporationen erlassenen Vorschriften;
 c. Frevel am Waldbesitz des Kantons, der Gemeinden oder Korporationen
 und privater Eigentümer.
-
 2
 
 Die allgemeinen Bestimmungen des Gesetzes über das kantonale
-Strafrecht42 sind anwendbar.43
-
+Strafrecht44 sind anwendbar.45
 3
 
 Gehilfenschaft ist strafbar.
-
-Forstverordnung
-
-930.11
 
 Art. 62
 Als erschwerende Umstände gelten:
@@ -988,6 +895,11 @@ b. Zuwiderhandlungen zur Nachtzeit oder an Sonn- und Feiertagen;
 c. die Entwendung von Holz, das mit dem Waldhammer bezeichnet ist;
 d. der Missbrauch des Waldhammers, dessen unberechtigte Anfertigung,
 Nachahmung oder Entfernung des Hammerzeichens;
+
+Forstverordnung
+
+930.11
+
 e. der Verkauf entwendeten Gutes oder dessen Aufrüstung für den Handel;
 f. das Ausmass des Schadens, der dem Wald zugefügt wurde.
 Art. 63
@@ -995,38 +907,32 @@ Art. 63
 
 Unter Vorbehalt der in der Bundesgesetzgebung vorgesehenen Strafen
 und unbeschadet der Verpflichtung zum Schadenersatz werden Übertretungen dieser Verordnung mit Busse bis zu Fr. 200.– bestraft.
-
 2
 
 Bei Rückfall innert fünf Jahren seit einer gleichartigen Verfehlung und beim
 Vorliegen erschwerender Umstände kann die Busse bis zum doppelten
 Betrag erhöht werden.
 Art. 64
-
 1
 
 Zur Untersuchung nach Eingang einer Anzeige der Polizei oder des
 Revierförsters und zur Strafabwandlung sind die ordentlichen kantonalen
 Strafbehörden zuständig.
-
 2
 
 Frevel am Korporationsgut und Übertretungen von Korporationsverordnungen werden nach Massgabe der Kantonsverfassung nach gehöriger
 Untersuchung von Korporationsbehörden geahndet.
-Art. 64a44
-
+Art. 64a46
 Gegen Verfügungen und Entscheide des Land- und Forstwirtschaftsdepartementes und Oberforstamtes kann innert 20 Tagen schriftlich und
 begründet beim Regierungsrat Beschwerde erhoben werden.
 
 VIII. Schlussbestimmungen
 Art. 65
 1
-
-Diese Verordnung tritt am 1. Juli 1960 in Kraft.45 Sie ist vorher zu
+Diese Verordnung tritt am 1. Juli 1960 in Kraft.47 Sie ist vorher zu
 veröffentlichen und unterliegt, soweit ihre Bestimmungen nicht vom
 Bundesrecht erfordert sind, nach Massgabe von Art. 31 Abs. 3 der
 Kantonsverfassung dem Referendum.
-
 2
 
 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden die
@@ -1034,6 +940,14 @@ Vollziehungsverordnung zum eidgenössischen Forstgesetz vom 13. Februar
 1906 und deren seitherige Abänderungen und Ergänzungen aufgehoben.
 
 1
+
+2
+3
+4
+5
+6
+7
+8
 
 LB X, 145; geändert durch Nachtrag vom 29. März 1961, vom Bundesrat genehmigt
 am 22. April 1961, in Kraft seit 1. Juli 1961 (LB X, 328), die Gebührenordnung für die
@@ -1044,16 +958,20 @@ Staatsverwaltung (GebOStV) vom 26. Januar 1979, in Kraft seit 1. April 1979 (LB 
 25. März 1993, in Kraft seit 1. Juli 1993 (LB XXII, 268), Nachtrag vom 20. Oktober
 1994, Art. 19a bis 19d sowie Art. 34 Abs. 2 und 4 vom Eidgenössischen Departement
 des Innern genehmigt am 22. Dezember 1994, in Kraft rückwirkend seit 1. Juli 1994
+(LB XXIII, 140), das Gesetz über die Aufgabenteilung zwischen Kanton und
+Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+LB VI, 105
+SR 921.0
+Letzter Satz geändert durch Nachtrag vom 29. März 1961
+Fassung gemäss Nachtrag vom 29. März 1961
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 45.)
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 45.)
+Fassung gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 45.)
 
 Forstverordnung
 
-2
-3
-4
-5
-6
-7
-8
 9
 10
 11
@@ -1091,17 +1009,11 @@ Forstverordnung
 43
 44
 45
+46
+47
 
 930.11
 
-(LB XXIII, 140), und das Gesetz über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-LB VI, 105
-SR 921.0
-Letzter Satz geändert durch Nachtrag vom 29. März 1961
-Fassung gemäss Nachtrag vom 29. März 1961
-Geändert durch Nachtrag vom 29. März 1961
 Letzter Satz geändert durch Nachtrag vom 29. März 1961
 Eingefügt durch Nachtrag vom 20. Oktober 1994
 Eingefügt durch Nachtrag vom 20. Oktober 1994
@@ -1139,7 +1051,7 @@ Geändert durch Nachtrag vom 28. Juni 1984
 Geändert durch Nachtrag vom 20. Oktober 1994
 Geändert durch Nachtrag vom 25. März 1993
 Eingefügt durch Nachtrag vom 20. Oktober 1994
-LB XVIII, 47
+GDB 310.1
 Geändert durch Nachtrag vom 20. Oktober 1994
 Eingefügt durch Nachtrag vom 20. Oktober 1994
 Vom Bundesrat genehmigt am 22. April 1961
