@@ -4,15 +4,15 @@ sr: "172.220.113.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/245"
 title: "Verordnung des ETH-Rates vom 11. April 2002 über den Ersatz von Auslagen im ETH-Bereich"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/245/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-245-20020501-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/245/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-245-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.113.43
 Verordnung
 über den Ersatz von Auslagen im ETH-Bereich
-vom 11. April 2002 (Stand am 9. Juli 2002)
+vom 11. April 2002 (Stand am 1. August 2007)
 
 Der ETH-Rat,
 gestützt auf die Artikel 15 und 37 Absatz 3 des Bundespersonalgesetzes vom
@@ -20,7 +20,6 @@ gestützt auf die Artikel 15 und 37 Absatz 3 des Bundespersonalgesetzes vom
 sowie Artikel 2 Absatz 2 der Rahmenverordnung BPG vom 20. Dezember 20002,
 und Artikel 44 Absatz 2 der Personalverordnung ETH-Bereich vom 15. März 20013,
 verordnet:
-
 Art. 1
 
 Grundsätze
@@ -71,7 +70,6 @@ SR 172.220.113
 1
 
 172.220.113.43
-
 Art. 4
 
 Bundespersonal
@@ -112,13 +110,18 @@ Zuständigkeiten
 
 die Forschungsanstalten.
 2 Soweit angezeigt, erlassen sie die weiteren Ausführungsbestimmungen.
-3 Die internen Kontrollorgane der ETH und der Forschungsanstalten prüfen die ord-
+3 Die
 
-nungsgemässe Anwendung. Die Prüfung durch das Finanzinspektorat des ETHRates erfolgt subsidiär.
+internen Kontrollorgane der ETH und der Forschungsanstalten prüfen die
+ordnungsgemässe Anwendung. Die Prüfung durch das Interne Audit4 des ETHRates erfolgt subsidiär.
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
+4
+
 2
+
+Ausdruck gemäss Ziff. II Bst. c der V des ETH-Rates vom 4. Juli 2007 (AS 2007 3481).
