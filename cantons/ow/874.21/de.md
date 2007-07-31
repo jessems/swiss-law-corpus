@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "874.21"
 title: "Verordnung über die kantonale Jugendberatungsstelle"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/68430/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13348"
 format: "pdf"
 ---
@@ -51,11 +51,10 @@ Unentgeltlichkeit
 
 Die Inanspruchnahme der kantonalen Jugendberatung ist im üblichen
 Rahmen unentgeltlich.
-
 2
 
 Für die weitergehende Inanspruchnahme kann eine Gebühr im Rahmen
-der Gebührenordnung für die Staatsverwaltung5 erhoben werden.
+der Allgemeinen Gebührengesetzgebung5 erhoben werden.6
 
 Art. 5
 
@@ -81,46 +80,51 @@ Art. 7
 
 Unterstellung
 
-Die kantonale Jugendberatungsstelle ist dem Erziehungsdepartement
-unterstellt.
+Die kantonale Jugendberatungsstelle ist dem Sicherheits- und Justizdepartement7 unterstellt.
 Art. 8
 
 Praktikanten
 
-Das Erziehungsdepartement kann der kantonalen Jugendberatungsstelle
-Praktikanten zuteilen. Die Entschädigung wird durch den Regierungsrat
-festgelegt.
+Das Sicherheits- und Justizdepartement kann der kantonalen Jugendberatungsstelle Praktikanten zuteilen. Die Entschädigung wird durch den
+Regierungsrat festgelegt.
 Art. 9
 
 Stellenbeschreibung
 
 Aufgaben und Pflichten des kantonalen Jugendberaters werden im
-einzelnen vom Erziehungsdepartement in Zusammenarbeit mit der
-kantonalen
-Jugendhilfekommission
-in
-einer
-Stellenbeschreibung
+einzelnen vom Sicherheits- und Justizdepartement in Zusammenarbeit mit
+der kantonalen Jugendhilfekommission in einer Stellenbeschreibung
 umschrieben.
-Art. 10
+Art. 108
 
-Anwendung der Beamtenordnung
+Personalrecht
 
-Für den Jugendberater gelten die Bestimmungen der kantonalen Beamtenordnung.6
+Für den Jugendberater
+Personalrechts9.
+
+gelten
+
+die
+
+Bestimmungen
+
+des
+
+kantonalen
 
 III. Kostentragung
 Art. 11
 
 Kostenträger
 
-Die kantonale Jugendberatungsstelle wird vom Kanton finanziert.7
+Die kantonale Jugendberatungsstelle wird vom Kanton finanziert.10
 Art. 12
 
 Einrichtungen
 
 Die Einrichtungskosten für die kantonale Jugendberatungsstelle übernimmt
 der Kanton.
-Art. 138
+Art. 1311
 
 IV. Schlussbestimmungen
 Art. 14
@@ -137,19 +141,34 @@ wird mit dem Vollzug beauftragt.
 4
 5
 6
-7
-8
 
 LB XIX, 81; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton und
 Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-LB XIII, 1
-LB XIV, 330
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+GDB 101
+GDB 874.1
 Geändert durch Art. 30 Bst. a des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
-LB XVII, 8
-LB XII, 380, XV, 76, und XIX, 75; ersetzt durch Personalverordnung vom 29. Januar
-1998 (LB XXV, 5)
+GDB 643
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 41.)
+
+Verordnung über die kantonale Jugendberatungsstelle
+
+7
+
+8
+9
+10
+11
+
+874.21
+
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
+Fassung gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 41.)
+GDB 141.11
 Geändert durch Art. 30 Bst. b des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Aufgehoben durch Art. 30 Bst. c des Gesetzes über die Aufgabenteilung zwischen
