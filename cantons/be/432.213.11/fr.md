@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/115599/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -400,7 +400,9 @@ permanence des résultats nettement supérieurs aux objectifs d’apprentissage.
 5 Les dispositions du décret du 21 septembre 1971 [RSB 432.271] et de l'ordonnance du 28 mars 1973
 
 régissant les classes spéciales et l'enseignement spécialisé dans les classes de la scolarité obligatoire
-[RSB 432.271.1] sont réservées.
+[Abrogée par O du 19. 9. 2007 régissant les mesures pédagogiques particulières à l'école enfantine et à l'école
+obligatoire (OMPP); RSB 432.271.1] sont réservées.
+
 Art. 13 [Teneur du 28. 5. 2004]
 Evaluation des compétences à partir d'OAI
 L’évaluation est effectuée conformément aux articles 6 et 7 et porte sur la maîtrise des objectifs
@@ -494,6 +496,11 @@ g
 
 la décision ou les décisions d'orientation. [Ancienne lettre f]
 
+h
+
+les absences et les dispenses énoncées à l’article 11 de l’ordonnance de Direction sur les
+absences et les dispenses à l’école obligatoire [RSB 432.213.12]. [Introduite le 16. 3. 2007]
+
 3 La commission scolaire arrête le rapport d'évaluation sur proposition de la Conférence du corps
 
 enseignant.
@@ -532,9 +539,9 @@ premier degré.
 fréquentée par l'élève à la fin de chaque cycle conserve les données pendant 15 ans à compter de son
 départ.
 5. Décisions d'orientation
+
 5.1 Généralités
 Art. 22
-
 Objet
 1 Les décisions d'orientation concernent en particulier
 
@@ -620,9 +627,9 @@ Objectif
 L'objectif de la procédure de passage est d'orienter les élèves vers la section et, le cas échéant, le niveau
 du cycle secondaire du premier degré correspondant à leurs aptitudes et à leur développement présumé
 et dans lesquels ils pourront le mieux progresser.
+
 Art. 26
 Calendrier et compétences
-
 L'annexe 3 récapitule le déroulement de la procédure de passage et les compétences des différents
 intervenants.
 Art. 27
@@ -1320,7 +1327,7 @@ Commission scolaire
 Appendice
 7.5.2002 OD
 ROB 02–34; en vigueur dès le 1. 8. 2003
-Modification
+Modifications
 28.5.2004 OD
 ROB 04–45; en vigueur dès le 1. 8. 2004
 Dispositions transitoires pour la partie germanophone du canton
@@ -1331,3 +1338,6 @@ Dispositions transitoires pour la partie germanophone du canton
 il ou elle passe dans un type d’école inférieur ou redouble les deux derniers semestres du même
 type d’école s’il ou si elle n’a pas rempli les anciennes conditions de promotion à la fin du
 deuxième semestre de l’année scolaire 2003/04.
+16.3.2007 OD
+ROB 07–56 (art. 12); O de Direction sur les absences et les dispenses à l'école obligatoire (ODAD); en
+vigueur dès le 1. 8. 2007
