@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.21"
 title: "Gefängnisordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66533/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12928"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Art. 44
 
 Aufsichtsbehörde
 
-Das Gefängnis untersteht dem Sicherheits- und Gesundheitsdepartement.
+Das Gefängnis untersteht dem Sicherheits- und Justizdepartement5.
 Art. 5
 
 Einweisende Behörde
@@ -54,7 +54,7 @@ Die Einweisung erfolgt aufgrund der massgebenden gesetzlichen
 Bestimmungen durch:
 a. den Jugendanwalt, die Strafkommission oder den Verhörrichter,
 b. die Gerichte oder deren Präsidenten,
-c. das Sicherheits- und Gesundheitsdepartement,5
+c. das Sicherheits- und Justizdepartement6,
 d. die Polizeiorgane,
 e. die eidgenössischen zivilen und militärischen Untersuchungsbehörden.
 2
@@ -161,7 +161,7 @@ Pflicht zur Unterordnung
 
 Die Insassen haben die
 Aufsichtspersonals zu befolgen.
-Art. 126
+Art. 127
 
 Anordnungen
 
@@ -173,9 +173,8 @@ und
 
 Disziplinarsanktionen
 
-Der Regierungsrat erlässt Ausführungsbestimmungen über das
-Disziplinarrecht für den Straf- und Massnahmenvollzug gemäss Art. 91 des
-Schweizerischen Strafgesetzbuchs7.
+Der Regierungsrat erlässt Ausführungsbestimmungen über das Disziplinarrecht für den Straf- und Massnahmenvollzug gemäss Art. 91 des
+Schweizerischen Strafgesetzbuchs8 sowie für die übrigen Haftarten.9
 
 Gefängnisordnung
 
@@ -352,12 +351,12 @@ Verhörrichter beziehungsweise Jugendanwalt überwacht.
 Der schriftliche Verkehr der anderen Insassen ist nicht beschränkt. Er kann
 jedoch durch die einweisende Behörde kontrolliert und zum Schutz der
 Ordnung und Sicherheit des Gefängnisses beschränkt oder untersagt
-werden.8
+werden.10
 3
 
 Die Korrespondenz mit der Aufsichtsbehörde und dem Verteidiger
 unterliegt keiner Beschränkung. Bei Missbrauch kann der Kontakt mit dem
-Verteidiger beschränkt oder untersagt werden.9
+Verteidiger beschränkt oder untersagt werden.11
 4
 
 Die Post ist nach der Kontrolle wieder zu verschliessen.
@@ -409,7 +408,7 @@ Besuche besonderer Art
 
 Die Insassen können sich mit Geistlichen, Ärzten, Rechtsanwälten,
 Notaren und Vormündern sowie Personen mit vergleichbaren Aufgaben
-unbeschränkt besprechen.10
+unbeschränkt besprechen.12
 2
 Bei dringendem Verdacht auf Missbrauch dieses Rechts kann die
 einweisende Behörde die Besprechungen durch Kontrollmassnahmen
@@ -418,10 +417,10 @@ beschränken.
 
 Der Besuch von Verteidigern ist gestattet und darf beaufsichtigt werden.
 Die Gespräche dürfen jedoch nicht mit angehört werden. Bei Missbrauch
-kann der Kontrakt mit dem Verteidiger beschränkt oder untersagt werden.11
+kann der Kontrakt mit dem Verteidiger beschränkt oder untersagt werden.13
 4
 
-Der Verkehr mit den Aufsichtsbehörden darf nicht kontrolliert werden.12
+Der Verkehr mit den Aufsichtsbehörden darf nicht kontrolliert werden.14
 
 Art. 27
 
@@ -474,7 +473,7 @@ Art. 30
 Aufhebung bisherigen Rechts
 
 Die Weisungen der Justizdirektion für das Gefängnis Sarnen vom 3. Januar
-197113 werden aufgehoben.
+197115 werden aufgehoben.
 
 Gefängnisordnung
 
@@ -484,7 +483,7 @@ Art. 31
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.14
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.16
 
 1
 
@@ -501,16 +500,24 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.14
 12
 13
 14
+15
+16
 
 LB XIX, 133; geändert durch das Einführungsgesetz zur Änderung des
 Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
-LB XVIII, 164
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249), und das Gesetz über
+die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+LB XVIII, 164 (heute GOG vom 22. September 1996, GDB 134.1)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. a.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. b.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. c.)
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. d.)
 SR 311.0
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 16.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. e.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. e.)
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. II. 7. f.)
