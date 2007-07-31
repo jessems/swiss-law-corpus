@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.111"
 title: "Ausführungsbestimmungen über ökologische Ausgleichszahlungen"
 lang: "de"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/69123/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/69124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13509"
 format: "pdf"
 ---
@@ -54,7 +54,6 @@ Art. 3
 Extensiv genutzte Wiesen und Weiden
 
 1
-
 Extensiv
 genutzte
 Wiesen
@@ -67,7 +66,6 @@ pflanzensoziologischen Einheiten aufweisen: Trespen-Halbtrockenrasen
 (Seslerion), Rostseggenrasen (Caricetum ferrugineae), artenreiche
 Borstgrasrasen (Nardion), artenreiche Rotschwingel-Straussgraswiesen
 (Agrostio-Festucetum).
-
 2
 
 Magerweiden müssen ausserhalb des Sömmerungsgebietes liegen.
@@ -76,11 +74,9 @@ Magerweiden müssen ausserhalb des Sömmerungsgebietes liegen.
 
 Pflegebeiträge setzen eine Parzelle von mindestens fünf Aren voraus.
 
-AB über ökologische Ausgleichszahlungen
+Ausführungsbestimmungen über ökologische Ausgleichszahlungen 786.111
 
 Art. 4
-
-786.111
 
 Feuchtgebiete
 
@@ -99,7 +95,6 @@ Waldsimsenflur
 Trollblumen-Bachdistelwiese
 (Trollio-Cirsietum), Knöterich-Hahnenfusswiese (Polygono-Ranunculetum),
 Pfeifengraswiesen (Molinion).
-
 2
 
 Pflegebeiträge setzen eine Parzelle von mindestens fünf Aren voraus.
@@ -112,7 +107,6 @@ Hochstämmige Obstbäume
 
 Als hochstämmige
 Nussbäume.
-
 2
 
 Obstbäume
@@ -166,16 +160,12 @@ Minimalanforderung.
 Abweichungen sind im Rahmen von Vereinbarungen nach Art. 19 dieser
 Ausführungsbestimmungen zulässig, sofern die faunistische oder floristische
 Vielfalt dadurch erhalten oder gefördert werden kann.
-
 3
-
-Das Amt für Wald und Landschaft sowie die gemäss Art. 17 dieser
+Das Amt für Wald und Raumentwicklung8 sowie die gemäss Art. 17 dieser
 Ausführungsbestimmungen zuständigen Ämter können im Einzelfall
 weitergehende Bewirtschaftungsauflagen verfügen.
 
-AB über ökologische Ausgleichszahlungen
-
-786.111
+Ausführungsbestimmungen über ökologische Ausgleichszahlungen 786.111
 
 III. Abgeltungsbeiträge
 Art. 10
@@ -186,7 +176,6 @@ Grundsatz
 
 Abgeltungsbeiträge werden
 Bewirtschaftern ausbezahlt.
-
 2
 
 jährlich
@@ -202,13 +191,11 @@ Die Höhe der Abgeltung wird nach dem Mass der Mindererträge abgestuft.
 3
 
 Ökobeiträge nach DZV und ÖQV sowie gestützt auf weitere Rechtsgrundlagen werden an die kantonalen Abgeltungsbeiträge angerechnet.
-
 4
 
 Abgeltungsbeiträge werden höchstens während zehn Jahren ausbezahlt.
 Nach Ablauf sind sie den veränderten Verhältnissen anzupassen, oder wenn
 die Voraussetzungen erfüllt sind, durch Pflegebeiträge zu ersetzen.
-
 5
 
 Flächen im Sömmerungsgebiet erhalten keine Abgeltungsbeiträge.
@@ -222,7 +209,6 @@ Bemessung
 Grundlage für die Festlegung bildet der mutmassliche Ertragsrückgang. Für
 die Berechnung der Ertragspotenziale der Naturwiesen gelten die Richtwerte
 langjähriger Versuche der eidgenössischen Forschungsanstalten.
-
 2
 
 Die Entschädigung entspricht der Differenz der Deckungsbeiträge gemäss
@@ -237,12 +223,9 @@ Grundsatz
 
 Pflegebeiträge werden Bewirtschafterinnen und Bewirtschaftern ausgerichtet wenn die Pflegearbeiten fachgerecht ausgeführt sind und
 entsprechend gemeldet werden.
-
 2
-
 Die Beurteilung der unterstützungsberechtigten Flächen und ökologischen
 Ausgleichselemente erfolgt jeweils auf Grund des aktuellen Pflanzenbestandes oder auf Grund der aktuellen Situation.
-
 3
 
 Die Höhe des Pflegebeitrages wird in einer Vereinbarung nach Art und
@@ -261,7 +244,6 @@ b. erschwerten Erntegutabtransport bei Wiesen,
 c. die Verminderung der übermässigen Verbuschung bei Weiden, sofern
 die entsprechende Bewilligung des Amtes für Wald und Landschaft
 vorliegt; dieser Zuschlag ist einmalig.
-
 2
 
 Der Grundbeitrag beträgt:
@@ -272,14 +254,10 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn für die beantragte Fläche
 Beiträge nach ÖQV und/oder flächenbezogene ökologische Direktzahlungen
 nach DZV ausbezahlt werden.
 
+Ausführungsbestimmungen über ökologische Ausgleichszahlungen 786.111
 3
 
 Der Zuschlag für Mähhindernisse beträgt:
-
-AB über ökologische Ausgleichszahlungen
-
-786.111
-
 a. Fr. 150.– pro ha bei leichten Mäherschwernissen (5 bis 50 Hindernisse
 pro ha);
 b. Fr. 300.– pro ha bei mittleren Mäherschwernissen (über 50 Hindernisse
@@ -292,13 +270,12 @@ Der Zuschlag für erschwerten Erntegutabtransport beträgt Fr. 300.– bis
 Fr. 500.– pro ha; der Erntegutabtransport ist erschwert, wenn das Erntegut
 über eine Distanz von mindestens 50 m von Hand, mit Heuplane oder mit
 dem Heuseil befördert werden muss. Massgebend ist die Luftlinie.
-
 5
-
 Der Zuschlag für die Verminderung einer übermässigen Verbuschung
 beträgt einmalig Fr. 200.– pro ha. Als übermässige Verbuschung gilt ein
 Bestand von kleinen Bäumen, Sträuchern und Adlerfarn, der zwischen 3 und
 20 Prozent der Fläche bedeckt.
+
 Art. 14
 
 Pflegebeiträge für hochstämmige Obstbäume
@@ -307,15 +284,14 @@ Pflegebeiträge für hochstämmige Obstbäume
 
 Pro Baum werden Fr. 150.– nach dem 5., 10. und 15. Standjahr
 ausgerichtet, sofern die Obstbäume in gepflegtem Zustand sind.
-
 2
 
-Die Pflegebeiträge werden von Kanton und Einwohner- bzw. Bezirksgemeinden je hälftig getragen.
-
+Die Pflegebeiträge werden von Kanton und Einwohnergemeinden9 je hälftig
+getragen.
 3
 
-Neupflanzungen sind dem Amt für Wald und Landschaft innert Jahresfrist
-zu melden.
+Neupflanzungen sind dem Amt für Wald und Raumentwicklung innert
+Jahresfrist zu melden.
 Art. 15
 
 Pflegebeiträge für Hecken, Feld- und Ufergehölze,
@@ -328,7 +304,7 @@ Art. 16
 Weitere Pflegebeiträge
 
 Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden, wenn
-der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden.
+der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Raumentwicklung angeordnet werden.
 Darunter fallen insbesondere Beiträge für den Schutz von Hochmooren, die
 Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum
 Erhalt von Lebensräumen seltener Pflanzen- und Tierarten.
@@ -353,23 +329,22 @@ den
 2
 
 Für den Vollzug der ÖQV im Bereich der biologischen Qualität gemäss
-Art. 3 ÖQV ist das Landwirtschaftsamt unter Mitwirkung des Amtes für Wald
-und Landschaft zuständig. Die Vernetzung gemäss Art. 4 ÖQV vollzieht das
-Amt für Wald und Landschaft unter Mitwirkung des Landwirtschaftsamtes.
-
+Art. 3 ÖQV ist das Amt für Landwirtschaft und Umwelt10 unter Mitwirkung des
+Amtes für Wald und Raumentwicklung zuständig. Die Vernetzung gemäss
+Art. 4 ÖQV vollzieht das Amt für Wald und Raumentwicklung unter
+Mitwirkung des Amtes für Landwirtschaft und Umwelt.
 3
-
 Die Mindestanforderungen des Bundes können unter Berücksichtigung der
 Bundesvorgaben den kantonalen Gegebenheiten angepasst werden. Für die
 Definition der biologischen Qualität nach Art. 3, Art. 20 sowie Anhang 1 der
 ÖQV ist das Volkswirtschaftsdepartement unter Mitwirkung des Bau- und
-Umweltdepartementes zuständig. Für die Umschreibung der Anforderungen
-an die Vernetzung nach Art. 4 und Anhang 2 der ÖQV ist das Bau- und
-Umweltdepartement unter Mitwirkung des Volkswirtschaftsdepartementes
-zuständig.
+Raumentwicklungsdepartementes11 zuständig. Für die Umschreibung der
 
-AB über ökologische Ausgleichszahlungen
+Ausführungsbestimmungen über ökologische Ausgleichszahlungen 786.111
 
+Anforderungen an die Vernetzung nach Art. 4 und Anhang 2 der ÖQV ist
+das Bau- und Raumentwicklungsdepartement unter Mitwirkung des
+Volkswirtschaftsdepartementes zuständig.
 Art. 18
 
 Beitragshöhe
@@ -385,8 +360,6 @@ Sie betragen:
 a.
 b.
 c.
-
-786.111
 
 Fr.
 
@@ -414,7 +387,6 @@ Vereinbarung
 
 Die Ausrichtung von Abgeltungs- und Pflegebeiträgen wird in einer
 Vereinbarung nach Art. 18 Naturschutzverordnung geregelt.
-
 2
 
 Die Geltungsdauer der Vereinbarungen beträgt höchstens:
@@ -422,7 +394,6 @@ a. für Abgeltungsbeiträge zehn Jahre,
 b. für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige
 Obstbäume fünf Jahre,
 c. für Pflegebeiträge für hochstämmige Obstbäume 15 Jahre.
-
 3
 
 Die Kündigung einer Vereinbarung kann auf das Ende der
@@ -437,7 +408,6 @@ Meldung
 
 Die Bewirtschafterinnen oder Bewirtschafter melden die Ausführung der
 Pflegearbeiten bis spätestens Mitte Oktober.
-
 2
 
 Vertragsflächen, die erst nach diesem Datum geschnitten werden, werden
@@ -446,12 +416,12 @@ Art. 21
 
 Auszahlung und Abrechnung
 
-Das Landwirtschaftsamt führt die Zahlungen an direktzahlungsberechtigte
-Bewirtschafter und Bewirtschafterinnen aus. Alle übrigen veranlasst das Amt
-für Wald und Landschaft. Die Auszahlungen erfolgen bis spätestens
-31. Januar des folgenden Jahres. Die jährlichen Abrechnungen zwischen
-Bund, Kanton und Gemeinden bzw. Bezirksgemeinden erstellt das Amt für
-Wald und Landschaft.
+Das Amt für Landwirtschaft und Umwelt führt die Zahlungen an
+direktzahlungsberechtigte Bewirtschafter und Bewirtschafterinnen aus. Alle
+übrigen veranlasst das Amt für Wald und Raumentwicklung. Die
+Auszahlungen erfolgen bis spätestens 31. Januar des folgenden Jahres. Die
+jährlichen Abrechnungen zwischen Bund, Kanton und Einwohnergemeinden
+erstellt das Amt für Wald und Raumentwicklung.
 Art. 22
 
 Kontrolle
@@ -461,15 +431,12 @@ Kontrolle
 Die Kontrolle obliegt jener Behörde, welche die Vereinbarungen abschliesst
 bzw. den gemäss Art. 17 dieser Ausführungsbestimmungen zuständigen
 Ämtern.
-
 2
 
 Sie kann Dritte beiziehen, die für eine sachgemässe und unabhängige
 Kontrolle Gewähr bieten.
 
-AB über ökologische Ausgleichszahlungen
-
-786.111
+Ausführungsbestimmungen über ökologische Ausgleichszahlungen 786.111
 
 VII. Schlussbestimmungen
 Art. 23
@@ -477,7 +444,7 @@ Art. 23
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über ökologische Ausgleichszahlungen für
-Trockenstandorte, Feuchtgebiete und Obstbäume vom 18. Oktober 19908
+Trockenstandorte, Feuchtgebiete und Obstbäume vom 18. Oktober 199012
 werden aufgehoben.
 Art. 24
 
@@ -487,6 +454,7 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. September
 2002 in Kraft.
 
 1
+
 2
 3
 4
@@ -495,11 +463,33 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. September
 7
 8
 
-ABl 2002, 1082
+9
+
+10
+
+11
+
+12
+
+ABl 2002, 1082; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
 GDB 101
 GDB 921.1
 GDB 786.11
 SR 910.14
 GDB 786.112
 SR 910.13
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 18.,
+Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 18.,
+Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 18.,
+Abs. 4); diese Änderung ist im ganzen Erlass berücksichtigt
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 18.,
+Abs. 3; diese Änderung ist im ganzen Erlass berücksichtigt
 LB XXI, 147, XXII, 92
