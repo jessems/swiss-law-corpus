@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "220.414"
 title: "Ausführungsbestimmungen zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68665/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13400"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Pacht
 vom 21. Dezember 20041
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 58 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 19852,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
+in Ausführung von Artikel 53 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 19852, 3
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19684,
 beschliesst:
 Art. 1
 
@@ -56,14 +56,19 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
 2
 
 Sie sind dem Eidgenössischen Justiz- und Polizeidepartement zur Kenntnis
-zu bringen.4
+zu bringen.5
 
 1
+
 2
 3
 4
+5
 
-ABl 2004, 1610
+ABl 2004, 1610; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (ABl 2007, 810 und 1003)
 SR 221.213.2
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 4.)
 GDB 101
 Art. 58 Abs. 1 LPG
