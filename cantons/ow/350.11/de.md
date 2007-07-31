@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "350.11"
 title: "Vollziehungsverordnung zum Opferhilfegesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67807/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13216"
 format: "pdf"
 ---
@@ -46,16 +46,13 @@ Die Kosten gemäss Art. 3 des Opferhilfegesetzes werden nach Abzug der
 Finanzhilfe des Bundes vom Kanton getragen.5
 2
 Die Abrechnung mit den Beratungsstellen erfolgt über das kantonale
-Sozialamt, welches die entsprechenden Beträge den Einwohnergemeinden
-in Rechnung stellt.
-
+Sozialamt.6
 3
-
 Das zuständige Departement kann den Beratungsstellen Kostenvorschüsse gewähren.
 
 II. Entschädigung und Genugtuung
-Art. 36
-Art. 47
+Art. 37
+Art. 48
 
 Verfahren
 
@@ -65,11 +62,11 @@ Das Verhöramt entscheidet aufgrund des Gesuchs des Opfers, der Akten
 des Strafverfahrens und seiner eigenen Abklärungen sowie der Berichte von
 Experten. Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuchs
 erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
-
 2
-3
 
 Das Verfahren ist kostenlos.
+
+3
 
 Benötigt das Opfer sofortige finanzielle Hilfe, oder können die Folgen der
 Straftat nicht kurzfristig mit hinreichender Sicherheit festgestellt werden, so
@@ -77,14 +74,13 @@ entscheidet das Verhöramt innert vier Wochen über die Ausrichtung eines
 Vorschusses. Übersteigt der Vorschuss die Entschädigung, so ist der
 Mehrbetrag zurückzuerstatten. Für die Rückforderung ist das Verhöramt
 zuständig.
+Art. 59
 
 Vollziehungsverordnung zum Opferhilfegesetz
 
-350.11
-
-Art. 58
-
 Art. 6
+
+350.11
 
 Kostentragung
 
@@ -98,13 +94,11 @@ Ansprüche gegenüber dem Täter
 Wird eine Entschädigung oder Genugtuung geleistet, so macht der
 Regierungsrat die Ansprüche des Kantons gegenüber dem Täter auf dem
 Verfügungsweg geltend.
-
 2
 
 Das Verhöramt oder die Obergerichtskommission teilt den rechtskräftigen
 Entscheid betreffend der Ausrichtung einer Entschädigung oder Genugtuung
-dem zuständigen Departement mit.9
-
+dem zuständigen Departement mit.10
 3
 
 Die Verfügungen des Regierungsrates können mit der verwaltungsgerichtlichen Beschwerde beim kantonalen Verwaltungsgericht angefochten
@@ -116,19 +110,19 @@ Art. 8
 Änderung bisherigen Rechts
 
 Die Verordnung über die Strafrechtspflege (Strafprozessordnung) vom
-9. März 197310 wird wie folgt geändert:
+9. März 197311 wird wie folgt geändert:
 a. Art. 17a
 c.bis Opferhilfe
 1
-Über die Zivilansprüche des Opfers gemäss Opferhilfegesetz11 entscheidet das Strafgericht nach Massgabe von Art. 9 des Opferhilfegesetzes, sofern sich das Opfer als Zivilkläger am Strafverfahren
+Über die Zivilansprüche des Opfers gemäss Opferhilfegesetz12 entscheidet das Strafgericht nach Massgabe von Art. 9 des Opferhilfegesetzes, sofern sich das Opfer als Zivilkläger am Strafverfahren
 beteiligt.
 2
 Im Strafbefehls- und Jugendstrafverfahren werden die Zivilansprüche
-der Opfer gemäss Opferhilfegesetz12 nach Massgabe von Art. 17
+der Opfer gemäss Opferhilfegesetz13 nach Massgabe von Art. 17
 beurteilt.
 b. Art. 37 Abs. 3
 3
-Wird der Angeschuldigte gestützt auf das Opferhilfegesetz13 von der
+Wird der Angeschuldigte gestützt auf das Opferhilfegesetz14 von der
 Teilnahme an der Einvernahme des Opfers ausgeschlossen, so ist ihm
 entweder Gelegenheit zu geben, ihr durch Übertragung in einen andern
 Raum zu folgen oder es ist ihm das Befragungsprotokoll zuzustellen. Er
@@ -143,30 +137,30 @@ auferlegt.
 d. Art. 202a Verwendungen zugunsten des Geschädigten
 Die Bestimmungen über nachträgliche richterliche Verfügungen gelten
 auch für das Verfahren gemäss Art. 60 Abs. 3 des Schweizerischen
-Strafgesetzbuches14.
+Strafgesetzbuches15.
 Art. 9
-1
 
 Hängige Strafverfahren
 
+1
 Strafverfahren, die bei Inkrafttreten dieser Vollziehungsverordnung hängig
 sind, werden nach den neuen Bestimmungen der Strafprozessordnung
 beendet.
-
-Vollziehungsverordnung zum Opferhilfegesetz
-
-350.11
-
 2
 
 Prozesshandlungen, die aufgrund der bisherigen Bestimmungen erfolgten,
 bleiben gültig.
+
+Vollziehungsverordnung zum Opferhilfegesetz
+
 Art. 10
+
+350.11
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in Kraft
-tritt.15
+tritt.16
 
 1
 
@@ -184,22 +178,25 @@ tritt.15
 13
 14
 15
+16
 
 LB XXII, 193; geändert durch Nachtrag vom 19. Dezember 1996, in Kraft seit
-15. Februar 1997 (LB XXIV, 219), und das Gesetz über die Aufgabenteilung zwischen
+15. Februar 1997 (LB XXIV, 219), das Gesetz über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar
-2002 (ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
+2002 (ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und
+das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 SR 312.5
-LB XIII, 1
+GDB 101
 Geändert durch Art. 31 Bst. a des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Geändert durch Art. 31 Bst. b des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 17.)
 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 Fassung gemäss Nachtrag vom 19. Dezember 1996
 Aufgehoben durch Nachtrag vom 19. Dezember 1996
 Geändert durch Nachtrag vom 19. Dezember 1996
-LB XIII, 185
+GDB 320.11
 SR 312.5
 SR 312.5
 SR 312.5
