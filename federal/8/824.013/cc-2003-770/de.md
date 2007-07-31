@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/770"
 title: "Verordnung vom 5. Dezember 2003 über die Kommissionen des Zivildienstes (VKZD)"
 short: "VKZD"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20040101-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 824.013
 
 (VKZD)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 1. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 2 und 4, 43 Absatz 3 und 79 Absatz 1 des
@@ -190,34 +190,40 @@ Entscheidungsfähigkeit.
 
 4 Als Mitglied ist wählbar, wer das Schweizer Bürgerrecht hat.
 
-Art. 10
+Art. 104
 
 Ausschluss, Suspendierung und Nichtwiederwahl
 
-1 Das Departement kann Mitglieder aus der Kommission ausschliessen oder nicht
+1 Das Departement kann Mitglieder aus der Kommission ausschliessen, von ihrer
 
-mehr wieder wählen, welche:
+Aufgabe vorläufig suspendieren oder nicht mehr wieder wählen:
 a.
 
-offensichtlich nicht in der Lage sind, ihre Aufgaben als Mitglied entsprechend den einschlägigen Bestimmungen zu erfüllen;
+welche offensichtlich nicht in der Lage sind, ihre Aufgaben als Mitglied entsprechend den einschlägigen Bestimmungen zu erfüllen;
 
 b.
 
-infolge einer Straftat, welche ihre moralische Integrität in Frage stellt,
-rechtskräftig verurteilt wurden; oder
+gegen welche ein Strafverfahren eingeleitet wurde, falls bei einer Verurteilung ihre moralische Integrität in Frage gestellt ist; oder
 
 c.
 
-nicht im vorgeschriebenen Ausmass (Art. 18 Abs. 3 und 4) an den Arbeiten
-der Kommission mitwirken.
+welche nicht im vorgeschriebenen Ausmass (Art. 18 Abs. 3 und 4) an den
+Arbeiten der Kommission mitwirken.
 
-2 Es kann Mitglieder vorübergehend von ihrer Tätigkeit in der Kommission aus-
+2 Die Leiterin oder der Leiter der Vollzugsstelle stellt den Antrag auf Ausschluss
 
-schliessen, gegen welche ein Strafverfahren eingeleitet wurde.
-3 Die Leiterin oder der Leiter der Vollzugsstelle stellt den Antrag auf Ausschluss
+eines Mitglieds oder Suspendierung seiner Mitgliedschaft im Einvernehmen mit der
+Präsidentin oder dem Präsidenten der Kommission.
+3 Das
 
-oder Suspendierung eines Mitglieds im Einvernehmen mit der Präsidentin oder dem
-Präsidenten der Kommission.
+Departement entscheidet, in welchem Umfang ein Mitglied während der
+Dauer der Suspendierung seiner Mitgliedschaft an den Veranstaltungen nach Artikel 18 Absatz 4 teilzunehmen hat und durch welche Massnahmen es wieder in die
+Lage versetzt werden soll, seine Aufgaben entsprechend den einschlägigen Bestimmungen zu erfüllen.
+
+4
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3465).
 
 3
 
@@ -326,8 +332,7 @@ ausschliessen;
 
 g.
 
-zuhanden des Departementes Antrag auf Ausschluss oder Suspendierung des
-Mitglieds stellen (Art. 10).
+...5
 
 Art. 13
 
@@ -377,6 +382,8 @@ Mitglieder der Regionalgruppen. Sie organisieren und leiten die Foren und unters
 der Leiterinnen und Leiter der Regionalzentren des Zivildienstes.
 2 Sie nehmen insbesondere die folgenden Aufgaben wahr:
 
+5
+
 a.
 
 Sie sorgen dafür, dass die Vorgaben des Departementes, des Präsidiums und
@@ -387,15 +394,18 @@ b.
 
 Sie beurteilen, ob die Mitglieder der Regionalgruppen ihre Aufgaben entsprechend den einschlägigen Bestimmungen erfüllen, und erstatten der Präsidentin oder dem Präsidenten wo nötig Bericht.
 
-c.
-
-Sie entscheiden, ob auf Gesuche um Wiedererwägung nach einem rechtskräftigen ablehnenden Entscheid eingetreten wird.
+Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007
+(AS 2007 3465).
 
 5
 
 824.013
 
 Arbeitsleistung im öffentlichen Interesse
+
+c.
+
+Sie entscheiden, ob auf Gesuche um Wiedererwägung nach einem rechtskräftigen ablehnenden Entscheid eingetreten wird.
 
 d.
 
@@ -484,16 +494,16 @@ c.
 Sie machen den Mitarbeitenden der Vollzugsstelle, die den Ausschuss unterstützen, inhaltliche Vorgaben betreffend alle Schriftstücke, für welche die
 Kommission im Rahmen der Gesuchsbehandlung zuständig ist.
 
+Kommissionen des Zivildienstes
+
 d.
+
+824.013
 
 Sie leiten die Erarbeitung der Stellungnahmen zu Beschwerden gegen ihre
 Entscheide und unterschreiben die Stellungnahmen.
 
-Kommissionen des Zivildienstes
-
 Art. 17
-
-824.013
 
 Foren
 
@@ -526,10 +536,11 @@ erfüllen die ihnen zugewiesenen Aufgaben in eigener Verantwortung und
 befolgen keine Instruktionen Dritter. Sie nehmen keine Weisungen des Departementes oder von Organen der Kommission betreffend die Entscheidung eines Einzelfalles entgegen. Die Artikel 14 Absatz 2 Buchstabe c und 15 Absatz 2 Buchstabe f
 bleiben vorbehalten.
 
-3 Sie verpflichten sich, während mindestens zwölf Tagen im Jahr an persönlichen
+3 Sie verpflichten sich, während mindestens sechs Tagen im Jahr an persönlichen
 
-Anhörungen von gesuchstellenden Personen teilzunehmen. Das Departement und
-das Präsidium können die Mindestzahl der Tage in Abhängigkeit vom Bedarf erhöhen.
+Anhörungen von gesuchstellenden Personen teilzunehmen. Das Departement kann
+im Einvernehmen mit der Präsidentin oder dem Präsidenten der Kommission die
+Mindestzahl der Tage in Abhängigkeit vom Bedarf verändern.6
 4 Die Mitglieder haben zudem an der Aus- und Weiterbildung und an den Foren
 
 teilzunehmen.
@@ -546,6 +557,8 @@ Unterstützung der Kommission durch die Vollzugsstelle
 
 1 Die Vollzugsstelle:
 
+6
+
 a.
 
 leitet die Geschäfte der Kommission an das Departement weiter und nimmt
@@ -555,6 +568,15 @@ b.
 
 schliesst mit der Kommission jährlich eine Vereinbarung über die zu erbringenden Dienstleistungen und über die finanziellen Mittel ab, die sie der
 Kommission zur Verfügung stellt;
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3465).
+
+7
+
+824.013
+
+Arbeitsleistung im öffentlichen Interesse
 
 c.
 
@@ -569,12 +591,6 @@ informiert die Kommission über Gegenstände von gemeinsamem Interesse.
 
 ronisch. Das Departement regelt den Umfang der Kostenübernahme durch den
 Bund.
-7
-
-824.013
-
-Arbeitsleistung im öffentlichen Interesse
-
 3 Über Differenzen zwischen der Präsidentin oder dem Präsidenten der Kommission
 
 und der Leiterin oder dem Leiter der Vollzugsstelle entscheidet das Departement.
@@ -634,18 +650,18 @@ Vollzugsstelle mit.
 3 Eine Vertreterin oder ein Vertreter der Vollzugsstelle organisiert und leitet die
 
 Arbeiten des Regelkreises.
+8
+
+Kommissionen des Zivildienstes
+
+824.013
+
 4 Die im Regelkreis Mitwirkenden nehmen insbesondere die folgenden Aufgaben
 
 wahr:
 a.
 
-8
-
 Sie evaluieren die Entscheidungspraxis im Zulassungsverfahren und verfassen Berichte.
-
-Kommissionen des Zivildienstes
-
-824.013
 
 b.
 
@@ -702,20 +718,19 @@ Arbeitsmarktes und über umfassende Kenntnisse betreffend den durch sie vertrete
 
 sie die Interessen des gesamten Tätigkeitsbereichs und nicht nur diejenigen
 bestimmter Einsatzbetriebe vertreten.
+
+9
+
+824.013
 Art. 24
+
+Arbeitsleistung im öffentlichen Interesse
 
 Aufgaben
 
 1 Die Kommission berät die Vollzugsstelle in Grundsatzfragen der Anerkennung
 
 (Art. 2 Abs. 2, Art. 3, Art. 4 Abs. 1, 2 und 4, Art. 6 sowie Art. 46 ZDG).
-
-9
-
-824.013
-
-Arbeitsleistung im öffentlichen Interesse
-
 2 Sie nimmt diese Beratungstätigkeit insbesondere in folgenden Zusammenhängen
 
 wahr:
@@ -777,7 +792,14 @@ oder dem Präsidenten auf und stellt die Sitzungsunterlagen bereit.
 4 Eine Vertretung der Vollzugsstelle nimmt ohne Stimmrecht an den Beratungen der
 
 Kommission teil.
+
+10
+
+Kommissionen des Zivildienstes
+
 Art. 27
+
+824.013
 
 Schweigepflicht
 
@@ -785,18 +807,12 @@ Die Mitglieder unterstehen der Schweigepflicht bezüglich der Daten, die ihnen
 betreffend einzelne Einsatzbetriebe sowie im Einsatz stehende zivildienstpflichtige
 Personen zur Kenntnis gelangen.
 
-10
-
-Kommissionen des Zivildienstes
-
-824.013
-
 5. Abschnitt: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Mai 19964 über die Kommissionen des Zivildienstes wird
+Die Verordnung vom 22. Mai 19967 über die Kommissionen des Zivildienstes wird
 aufgehoben.
 Art. 29
 
@@ -804,7 +820,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-4
+7
 
 [AS 1996 2131, 1998 2527, 2003 255]
 
