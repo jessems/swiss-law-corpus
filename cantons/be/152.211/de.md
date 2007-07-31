@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/127641/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/127657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -273,6 +273,7 @@ Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, sow
 3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und dezentralisierten
 
 Zweigstellen.
+IV. Aufgaben der Stabsabteilung und der Ämter [Fassung vom 15. 11. 2006]
 Art. 10a [Eingefügt am 15. 11. 2006]
 Stabsabteilung
 Die Stabsabteilung
@@ -319,7 +320,6 @@ k
 
 führt die Kanzlei und beglaubigt amtliche und notarielle Unterschriften.
 
-IV. Aufgaben der Stabsabteilung und der Ämter [Fassung vom 15. 11. 2006]
 Art. 11 [Fassung vom 15. 11. 2006]
 Amt für Zentrale Dienste (AZD STA)
 Das Amt für Zentrale Dienste
@@ -642,7 +642,11 @@ eine Ratssekretärin oder einen Ratssekretär,
 
 e
 
-eine Leiterin oder einen Leiter des Dienstes für Aussenbeziehungen.
+eine Leiterin oder einen Leiter des Dienstes für Aussenbeziehungen,
+
+f
+
+eine Kommunikationsbeauftragte oder einen Kommunikationsbeauftragten des Regierungsrates. [Eingefügt am 16. 5. 2007]
 
 2 Für die Wahl der Staatsschreiberin oder des Staatsschreibers und die Ernennung der Vizestaatsschreiberinnen und der
 
@@ -695,3 +699,5 @@ BAG 04–96, in Kraft am 1. 1. 2005
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 15.11.2006 V
 BAG 07–10, in Kraft am 1. 1. 2007
+16.5.2007 V
+BAG 07–61, in Kraft am 1. 8. 2007

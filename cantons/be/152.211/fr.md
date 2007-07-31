@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/127641/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/127657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -639,7 +639,11 @@ un ou une secrétaire du parlement, [Teneur du 15. 11. 2006]
 
 e
 
-un chef ou une cheffe du Service des relations extérieures. [Introduite le 15. 11. 2006]
+un chef ou une cheffe du Service des relations extérieures, [Introduite le 15. 11. 2006]
+
+f
+
+un chargé ou une chargée de communication du Consil-exécutif. [Introduite le 16. 5. 2007]
 
 2 L'élection du chancelier ou de la chancelière et la nomination des vice-chanceliers ou vice-chancelières doivent répondre aux
 
@@ -695,3 +699,5 @@ ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la mi
 sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
 15.11.2006 O
 ROB 07–10; en vigueur dès le 1. 1. 2007
+16.5.2007 O
+ROB 07–61; en vigueur dès le 1. 8. 2007
