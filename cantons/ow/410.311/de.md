@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.311"
 title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/65893/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12773"
 format: "pdf"
 ---
@@ -34,6 +34,8 @@ Emmen:
 Sekundarstufe I, 8. und 9. Schuljahr (nur wenn Kostengutsprache der
 betroffenen Einwohnergemeinde vorliegt),
 – Brückenangebote: Schulische Brückenangebote, Integrations-Brückenangebote, Kombinierte Brückenangebote,
+– Fachkundige individuelle Begleitung an Berufsfachschulen bei
+Attestausbildungen,3
 – Langzeitgymnasien: Kantonsschule Beromünster, Kantonale Mittelschule
 Seetal, Baldegg, Kantonsschule Luzern, Kantonsschule Reussbühl,
 Kantonsschule Sursee, Kantonsschule Willisau (nur für Schüler und
@@ -66,26 +68,24 @@ Berufsmatura
 –
 universitäre
 Hochschule,
-– Lehrerinnen- und Lehrerseminare: Pädagogisches Ausbildungszentrum
-Musegg, Luzern (bis Sommer 2007), Kantonale Mittelschule Seetal (bis
-Sommer 2007),
 – Handelsmittelschulen: Wirtschaftsmittelschule Luzern, Wirtschaftsmittelschule Willisau,
 – Berufsmaturitätsschulen nach der Lehre: berufsbegleitend, 4 Semester
 und Vollzeit, 2 Semester: Gewerbliche Berufsschulen technische
 Richtung, gestalterische Richtung, Kaufmännische Richtung,
 – Höhere Fachschule für Wirtschaft HFW Luzern,
 
-AB über die gemäss Regionalem Schulabkommen Innerschweiz
-anerkannten Vertragsschulen
+Ausführungsbestimmungen über die gemäss Regionalem
+Schulabkommen Innerschweiz anerkannten Vertragsschulen
 
 410.311
 
-– Akademie für Erwachsenenbildung Luzern, Diplomlehrgang kompakt,
+– Akademie für Erwachsenenbildung Luzern, dipl. Erwachsenenbildner/in
+HF,4
 – Höhere Schweizerische Hotelfachschule Luzern: Fachkurse 1 bis 3,
 Kaderkurse 1 und 2,
 – MAZ – Die Journalistenschule Luzern: Diplomlehrgang Journalismus,
-Diplomlehrgang Journalismus Masterstufe, Lehrgang Pressefotografie,
-Lehrgang Bildredaktion,
+Diplomlehrgang Master of Arts in Journalism, Lehrgang Pressefotografie,
+Lehrgang Bildredaktion,5
 – Curaviva sbt, Schule für Betagtenbetreuung Luzern: Grundausbildung
 mit Fähigkeitsausweis, Zusatzausbildung mit Diplom-Abschluss,
 Fachfrau/Fachmann Betreuung (Fachrichtung Behindertenbetreuung,
@@ -100,16 +100,20 @@ Kirchenmusik B Chorleitung/Orgel, L-Kurs Chorleitung, Kinder- und
 Jugendchorleitung, Elektronische Tasteninstrumente, Theorie Nebenfachausbildung,
 Hochschule für Wirtschaft: Höhere Fachschule für Tourismus,
 – Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
-Aufnahme in die PHZ,
+Aufnahme in die PHZ I, Vorbereitungskurs zur Aufnahme in die PHZ II,
 Zusatzausbildung in schulischer Heilpädagogik, Zusatzausbildung in
-schulischer Heilpädagogik für die Sekundarstufe I.
+schulischer Heilpädagogik für die Sekundarstufe I.6
 Kanton Uri:
+– Fachkundige individuelle Begleitung an Berufsfachschulen bei
+Attestausbildungen,7
 – Kantonale Mittelschule Uri: Fachmittelschule,
 – Kantonale Berufsschule Uri: Technische Berufsmaturität (vorbehältlich
 der Genehmigung durch das kantonale Amt für Berufsbildung),
 – Damenschneiderinnenatelier Altdorf: Lehrwerkstätte (vorbehältlich der
 Genehmigung durch das kantonale Amt für Berufsbildung).
 Kanton Schwyz:
+– Fachkundige individuelle Begleitung an Berufsfachschulen bei
+Attestausbildungen,8
 – Theresianum Ingenbohl: Fachmittelschule, Maturitätsschule bilingual (nur
 für Schülerinnen und Schüler, welche die Aufnahmebedingungen der
 Kantonsschule Obwalden sowie die Promotionsbestimmungen der
@@ -120,6 +124,8 @@ Aufnahme in die PHZ.
 Kanton Nidwalden:
 – Berufs- und Weiterbildungszentrum Stans: Schulisches Brückenangebot,
 Kombiniertes Brückenangebot,
+– Fachkundige individuelle Begleitung an Berufsfachschulen bei
+Attestausbildungen,9
 – Mittelschule Kollegium St. Fidelis, Stans, Maturitätsschule (nur für
 Schülerinnen und Schüler mit Schwerpunktfächern, die an der
 Kantonsschule Obwalden nicht angeboten werden und nur für
@@ -127,18 +133,20 @@ Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
 Kantonsschule Obwalden sowie die Promotionsbestimmungen der
 Kantonsschule Obwalden erfüllen),
 – Damenschneiderinnenatelier Stans, Lehrwerkstätte.
+
+Ausführungsbestimmungen über die gemäss Regionalem
+Schulabkommen Innerschweiz anerkannten Vertragsschulen
+
+410.311
+
 Kanton Zug:
+– Fachkundige individuelle Begleitung an Berufsfachschulen bei
+Attestausbildungen,10
 – Berufsmaturitätsschulen nach der Lehre: Berufsbegleitend: Gewerbliche
 Berufsschule Zug und Kaufmännische Berufsschule Zug, Vollzeit:
 Kaufmännische Berufsschule Zug,
 – Fachmittelschule Zug, Profil Gesundheit und Soziales,
 – Schreiner-Technikerschule Zug,
-
-AB über die gemäss Regionalem Schulabkommen Innerschweiz
-anerkannten Vertragsschulen
-
-410.311
-
 – Zuger Techniker- und Informatikerschule: Elektronik und technische
 Informatik TS, Haustechnik Technikerschule TS, Informatik- und
 Netzwerktechnik TS, Techniker TS Elektrotechnik, TS Informatik, TS
@@ -150,14 +158,8 @@ Art. 2
 
 Aufhebung bisherigen Rechts
 
-Die
-Ausführungsbestimmungen
-über
-die
-gemäss
-Regionalem
-Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 13. Mai
-20023 werden aufgehoben.
+Die Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 13. Mai 200211
+werden aufgehoben.
 Art. 3
 
 Inkrafttreten
@@ -167,7 +169,24 @@ Diese Ausführungsbestimmungen treten am 1. August 2006 in Kraft.
 1
 2
 3
+4
+5
+6
+7
+8
+9
+10
+11
 
-ABl 2006, 807
+ABl 2006, 807; geändert durch Nachtrag vom 4. Juni 2007, in Kraft seit 1. August 2007
+(ABl 2007, 1001)
 GDB 410.31
+Eingefügt durch Nachtrag vom 4. Juni 2007
+Geändert durch Nachtrag vom 4. Juni 2007
+Geändert durch Nachtrag vom 4. Juni 2007
+Geändert durch Nachtrag vom 4. Juni 2007
+Eingefügt durch Nachtrag vom 4. Juni 2007
+Eingefügt durch Nachtrag vom 4. Juni 2007
+Eingefügt durch Nachtrag vom 4. Juni 2007
+Eingefügt durch Nachtrag vom 4. Juni 2007
 ABl 2002, 600, 2003, 934, 2004, 766 und 2005, 781
