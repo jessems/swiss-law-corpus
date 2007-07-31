@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/72403/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/72407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -268,7 +268,7 @@ Die Kantonsschule
 Aufnahme allgemein
 
 1 Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der Schulleitung
-zur Aufnahmeprüfung in die Maturitätsschule und die Diplommittelschule zugelassen. 7)
+zur Aufnahmeprüfung in die Maturitätsschule und die Fachmittelschule zugelassen. 37)
 2 Die Einzelheiten der Aufnahmeverfahren für die verschiedenen Abteilungen der Kantonsschule werden durch Verordnung des Erziehungsrates
 8) geregelt.
 
@@ -284,10 +284,21 @@ Die Unterrichtsbelastung der Schüler an der Kantonsschule darf in den obligator
 § 20 7)
 Prüfungen
 1 Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
-2 Der Umfang, die Durchführung und die Bestehensbedingungen der Abschlussprüfungen werden unter Berücksichtigung der Maturitäts-
+2 Der Umfang, die Durchführung und die Bestehensbedingungen der Abschlussprüfungen werden unter Berücksichtigung des Maturitäts-
 
-Anerkennungsverordnung des Bundesrates (MAV) und des Maturitäts-Anerkennungsreglements der Erziehungsdirektorenkonferenz (MAR)
-durch Verordnung des Erziehungsrates geregelt.
+Anerkennungsreglements (MAR) bzw. des Reglements über die Anerkennung
+Erziehungsdirektorenkonferenz durch Verordnung des Erziehungsrates geregelt. 37)
+
+der
+
+Abschlüsse
+
+von
+
+Fachmittelschulen
+
+der
+
 3 Die Abschlussprüfungen stehen unter der Aufsicht besonderer Prüfungskommissionen.
 
 § 21
@@ -301,8 +312,8 @@ vertreten sein.
 Schulleitung
 1 Die Kantonsschule ist der Leitung eines Rektors unterstellt. Der Rektor wird von mindestens zwei Prorektoren, vom Leiter der
 
-Diplommittelschule und vom Leiter der Schuladministration unterstützt. Sie bilden die Rektoratskommission, die wichtige Fragen der
-Schulführung behandelt und die Geschäfte der Kantonsschulkonferenz vorbereitet. 23)
+Fachmittelschule und vom Leiter der Schuladministration unterstützt. Sie bilden die Rektoratskommission, die wichtige Fragen der
+Schulführung behandelt und die Geschäfte der Kantonsschulkonferenz vorbereitet. 37)
 2 Ihre Aufgaben, ihre Stellung und die Unterrichtsverpflichtungen sowie die weiteren Kommissionen, die ihr unterstellt sind, werden durch
 
 Verordnung des Regierungsrates auf Antrag des Erziehungsrates geregelt.
@@ -327,24 +338,29 @@ Der Unterricht an der Maturitätsschule umfasst vier Schuljahre und schliesst mi
 
 2.
 
-Die Diplommittelschule
+Die Fachmittelschule 37)
 
 § 26
 Aufgabe
-1 Die Diplommittelschule vermittelt den Schülern eine vertiefte Allgemeinbildung. Sie ermöglicht vor allem die Vorbereitung auf erzieherische
-
-und soziale Berufe sowie Pflege und medizinische Hilfsberufe, die eine höhere Vorbildung erfordern, als die Sekundarschule zu bieten vermag.
+1 Die Fachmittelschule vermittelt den Schülern eine vertiefte Allgemeinbildung. Sie ermöglicht vor allem die Vorbereitung auf soziale,
+paramedizinische, pädagogische und mediale Berufe, die eine höhere Vorbildung erfordern, als die Sekundarschule zu bieten vermag. 37)
 2 Die Lehrpläne sind so zu gestalten, dass der Anschluss an weiterführende Bildungsgänge gesichert ist.
 
-§ 27
+§ 27 37)
 Eintritt
 
-Die Diplommittelschule schliesst an die dritte Klasse der Sekundarschule an. Voraussetzung für den Eintritt in höhere Klassen ist die
-Beherrschung des Stoffes der vorausgehenden Klasse.
-§ 28
-Dauer
+Die Fachmittelschule schliesst an die dritte Klasse der Sekundarschule an. Voraussetzung für den Eintritt in höhere Klassen ist die Beherrschung
 
-Der Unterricht an der Diplommittelschule umfasst drei Schuljahre.
+des Stoffes der vorausgehenden Klasse.
+§ 28 37)
+Dauer und Abschluss 37)
+1 Der Unterricht an der Fachmittelschule umfasst drei Schuljahre und wird mit einer Abschlussprüfung beendet. Es wird ein
+
+Fachmittelschulausweis abgegeben.
+2 Nach dem Fachmittelschulabschluss kann nach einem Praktikum, einer Fachmaturitätsarbeit und einer Prüfung die Fachmaturität erworben
+
+werden.
+3 Das Nähere regelt der Erziehungsrat durch Verordnung.
 
 E.
 
@@ -516,10 +532,10 @@ Pädagogische Hochschule 24)
 Altersentlastung
 1 Lehrer, die das 57. Altersjahr vollendet haben, werden in ihrer wöchentlichen Unterrichtsverpflichtung um zwei, solche, die das 60. Altersjahr
 erreicht haben, um drei Lektionen entlastet. Entlastete Lehrer dürfen keine Überstunden erteilen. 26)
-
 2 Lehrer, die auf die Altersentlastung verzichten, haben ein entsprechendes Gesuch an die Schulbehörde zu richten.
 
 § 48
+
 Lehrfreiheit
 
 Die Freiheit in der Wahl des Lehrstoffes und der Lehrverfahren gilt, wenn die Gewähr besteht, dass die Erreichung der Lehrziele gesichert ist,
@@ -590,11 +606,11 @@ Schulbehörden
 1 Die Schulbehörde ist gegenüber den Lehrern, den Schülern und deren Eltern im Rahmen der gesetzlichen Bestimmungen über die Befugnisse
 
 der Schulbehörden weisungsberechtigt.
-
 2 Die Schulbehörde hat im wesentlichen folgende Aufgaben und Befugnisse:
 
 a) sie beaufsichtigt die allgemeine Schulführung sowie das Schulverhalten der Schüler;
 b) sie ist dafür besorgt, dass die Verordnungen über Zeugnisse, Promotionen, Prüfungen und Stundenpläne eingehalten werden und dass die
+
 Schüler vorschriftsgemäss ihre Schulpflicht erfüllen;
 c) sie entscheidet, auf Gesuch der Eltern oder des Lehrers, über den Aufschub der Schulpflicht, über den vorzeitigen Eintritt in die Schule und
 beantragt dem Erziehungsrat die vorzeitige Entlassung aus der Schulpflicht;
@@ -660,9 +676,9 @@ Schullasten
 Beitragsleistung des Kantons
 
 Der Anteil des Kantons an den Ausgaben für die Kindergärten, die Primar- und die Orientierungsschulen, deren Träger die Gemeinden sind,
-
 beträgt 43,5 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen 32) , eingeschlossen die Arbeitgeberbeiträge für
 Sozialversicherungen.
+
 § 62
 Berechnung der Schulgelder
 
@@ -726,8 +742,8 @@ August 1997 (Amtsblatt 1996, S. 1609).
 1998 (Amtsblatt 1998, S. 669).
 13) SHR 410.302, 413.105.
 14) SHR 413.102.
-
 15) SHR 410.303.
+
 17) SHR 180.110.
 18) SHR 410.100.
 19) SHR 410.111.
@@ -773,4 +789,6 @@ November 2004 und für die Primarschule Modell P2+ gemäss Vorlage der
 Spezialkommission vom 24. Februar 2005 zur Einführung von umfassenden
 Blockzeiten am Kindergarten und an der Primarschule.
 36) Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. Januar 2007
+(Amtsblatt 2006, S. 1157).
+37) Fassung gemäss KRB vom 8. Mai 2006, in Kraft getreten am 1. August 2007
 (Amtsblatt 2006, S. 1157).
