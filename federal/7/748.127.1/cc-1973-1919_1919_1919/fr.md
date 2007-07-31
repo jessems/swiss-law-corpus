@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919"
 title: "Ordonnance du DETEC du 23 novembre 1973 sur les règles d'exploitation dans le trafic aérien commercial (ORE I)"
 short: "ORE I"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20040401-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1919_1919_1919/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1919_1919_1919-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur les règles d’exploitation
-dans le trafic aérien commercial
+Ordonnance du DETEC
+sur les règles d’exploitation dans le trafic aérien
+commercial
 
 748.127.1
 
 (ORE I)1
-du 23 novembre 1973 (Etat le 6 avril 2004)
+du 23 novembre 1973 (Etat le 1er août 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication2,
@@ -28,7 +28,7 @@ arrête:
 1
 
 Définitions
-Aérodrome de dégagement
+Aérodrome de dégagement:
 Aérodrome spécifié dans le plan de vol vers lequel le vol peut être poursuivi lorsqu’il apparaît inopportun d’atterrir à l’aérodrome d’atterrissage
 prévu.
 AFM:
@@ -44,9 +44,10 @@ RO 1973 1919
 1
 Texte mis à jour selon le ch. I des O du DFTCE du 10 nov. 1975 (RO 1975 2196),
 du 8 juillet 1985 (RO 1985 1545), du 26 juin 1986 (RO 1986 1252), du 23 juin 1992
-(RO 1992 1366), l’art. 8 de l’O du DETEC du 8 sept. 1997 (RS 748.127.8) et le ch. 1
-de l'annexe 2 de l'O 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs
-(RS 748.127.4).
+(RO 1992 1366), l’art. 8 de l’O du DETEC du 8 sept. 1997 (RS 748.127.8), le ch. 1
+de l’annexe 2 de l’O 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs
+(RS 748.127.4), le ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653) et le
+ch. I de l’O du DETEC du 20 juillet 2007 (RO 2007 3653).
 2
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 3
@@ -63,9 +64,16 @@ Aviation
 Avion:
 Aérodyne muni d’un organe moteur et dont la sustentation en vol est assurée principalement par des réactions aérodynamiques sur des surfaces
 qui restent fixes dans les conditions données de vol.
+CAME (Continuing Airworthiness Management Exposition):
+Voir «Spécifications de gestion du maintien de la navigabilité»
+CAMO (Continuing Airworthiness Management Organisation):
+Voir «Organisme de gestion du maintien de la navigabilité».
 Commandant (PIC):
 Pilote responsable de la conduite et de la sécurité de l’aéronef pendant le
 temps de vol.
+EMS (Emergency Medical Service):
+Interventions par avion et par hélicoptère destinées à répondre à des
+urgences médicales.
 Enregistreur de vol:
 Enregistreur de données de vol, enregistreur de conversations et autres
 appareils d’enregistrement qui sont montés dans des aéronefs en vue de
@@ -74,21 +82,14 @@ Exploitant:
 Titulaire d’une concession ou d’une autorisation pour le transport commercial de personnes et de biens.
 Exploitation («Flight operations»):
 Préparation, exécution et achèvement d’un vol ou d’une série de vols.
-FOM:
-Voir manuel d’exploitation.
+FOM/OM:
+Voir «Manuel d’exploitation».
 Grand avion:
 Avion qui a un poids maximum admissible au décollage de 5700 kg et
 plus ou qui est rangé dans la catégorie de navigabilité standard, souscatégorie des avions de transport, ou qui dispose de plus de dix sièges, y
 compris ceux de l’équipage.
 IFR:
 Abréviation pour règles de vol aux instruments.
-Manuel d’exploitation (FOM):
-Recueil de documents dans lesquels l’exploitant règle en particulier
-l’organisation, le déroulement et la surveillance de l’exploitation, notamment les tâches du personnel d’exploitation et les procédures qu’il doit
-appliquer.
-Manuel de l’organisation de l’entretien (MOM):
-Recueil de documents dans lesquels l’exploitant fixe l’organisation, le
-déroulement et la surveillance de l’entretien et de la préparation des aéronefs.
 
 2
 
@@ -96,6 +97,13 @@ Règles d’exploitation I
 
 748.127.1
 
+Jour local:
+Période allant de 00 h 00 à 24 h 00 heures locales que le membre d’équipage peut passer sur son lieu de résidence en service.
+Manuel d’exploitation (FOM/OM):
+Recueil de documents dans lesquels l’exploitant règle en particulier
+l’organisation, le déroulement et la surveillance de l’exploitation,
+notamment les tâches du personnel d’exploitation et les procédures qu’il
+doit appliquer.
 Manuel de vol de l’aéronef (AFM):
 Instructions de service associées au certificat de navigabilité où sont
 consignées les limites d’emploi dans lesquelles l’aéronef doit être considéré comme étant en état de navigabilité, ainsi que les renseignements et
@@ -110,10 +118,22 @@ fonctions essentielles à la conduite de l’aéronef pendant le temps de vol.
 Minima météorologiques d’aérodrome («Aerodrome operating minima»):
 Valeurs limites telles que visibilité ou portée visuelle de piste, hauteur de
 décision, conditions nuageuses, établies en vue de déterminer si un aérodrome peut être utilisé pour le décollage ou l’atterrissage.
-MOM:
-Voir Manuel de l’organisation de l’entretien.
+OM (Operations Manual):
+Voir «Manuel d’exploitation».
+Organisme de gestion du maintien de la navigabilité (CAMO):
+Organisme d’un exploitant chargé de maintenir la navigabilité de ses
+aéronefs.
+Pause:
+Période exempte de tout service, qui est comptée comme temps de
+travail, étant inférieure à un temps de repos.
 Période de repos:
 Période de temps au sol pendant laquelle un membre d’équipage est libéré de tout service par l’exploitant et peut se reposer de façon ininterrompue en un endroit approprié.
+3
+
+748.127.1
+
+Aviation
+
 Période de service de vol:
 Temps total depuis le moment où un membre d’équipage de conduite
 prend son service après une période de repos jusqu’au moment où il a
@@ -125,13 +145,6 @@ Petit avion:
 Avion qui a un poids maximum admissible au décollage de moins de
 5700 kg ou qui n’est pas classé dans la catégorie de navigabilité standard, sous-catégorie des avions de transport, ou qui dispose de moins de
 onze sièges, y compris ceux de l’équipage.
-
-3
-
-748.127.1
-
-Aviation
-
 Plan de vol (ATC-PLN):
 Renseignements spécifiés au sujet d’un vol projeté ou d’une partie d’un
 vol, transmis aux organes des services de la circulation aérienne.
@@ -144,25 +157,11 @@ Recueil de documents dans lesquels l’exploitant règle notamment l’organisat
 Renseignements météorologiques («Meteorological information»):
 Terme générique pour les messages d’observations météorologiques, les
 analyses météorologiques et les prévisions météorologiques («Meteorological reports, analysis and forecasts»).
+Réserve (Standby):
+Période durant laquelle, sur l’ordre de l’exploitant, le membre d’équipage se tient immédiatement à disposition pour un service de vol.
 Rotations:
 Vols répétés avec hélicoptères dans le but de transporter des personnes
 ou des choses entre deux points avec retour au point de départ.
-Temps de service d’équipage:
-Terme générique pour la période de service de vol, le temps de vol et la
-période de repos.
-Temps de vol («Block to block time»):
-Total du temps compté depuis le moment où l’aéronef commence à se
-déplacer en vue du décollage jusqu’au moment où il s’immobilise à la
-fin du vol.
-Temps de vol effectif:
-Temps qui s’écoule entre le moment où un aéronef quitte le sol et le
-moment où il reprend contact avec le sol.
-Travaux d’entretien:
-Les travaux de contrôle, de révision, de modification et de réparation
-ainsi que l’échange de parties d’aéronef. Les travaux de préparation ne
-sont pas considérés comme travaux d’entretien.
-La distinction entre travaux de gros entretien et d’entretien courant, ainsi
-qu’entre travaux d’entretien et travaux de préparation est régie par les directives de l’Office fédéral de l’aviation civile (office).
 
 4
 
@@ -170,6 +169,49 @@ Règles d’exploitation I
 
 748.127.1
 
+Service d’astreinte:
+Période durant laquelle, sur l’ordre de l’exploitant, le membre d’équipage est en permanence joignable et à disposition pour un service de vol.
+Durant cette période, le membre d’équipage se trouve à son domicile ou
+dans un autre lieu approprié lui permettant de s’adonner à une activité
+privée ou de se reposer. Le service d’astreinte peut être comptabilisé
+comme période de repos.
+Service fractionné (Split duty):
+Temps de service de vol prolongé comprenant une pause.
+Spécifications de gestion du maintien de la navigabilité (CAME):
+Recueil de documents dans lesquels l’exploitant règle en particulier
+l’organisation, le déroulement chronologique et la surveillance de la
+maintenance des aéronefs en vue d’en maintenir la navigabilité.
+Temps de service d’équipage:
+Terme générique pour la période de service de vol, le temps de vol cale à
+cale et la période de repos.
+Temps de travail:
+Temps durant lequel le membre d’équipage est à la disposition de
+l’exploitant et dans l’exercice de son activité ou de ses fonctions.
+A la différence du service d’astreinte, le temps de réserve est considéré
+comme du temps de travail.
+Temps de vol cale à cale (Block time):
+Temps s’écoulant entre l’heure à laquelle l’aéronef quitte son emplacement de stationnement en vue de décoller jusqu’à l’heure à laquelle il
+s’arrête à l’emplacement de stationnement désigné, une fois que tous les
+moteurs sont éteints.
+Dans le cas des hélicoptères, le temps de vol cale à cale correspond au
+temps s’écoulant entre le moment où l’aéronef commence à se déplacer
+en vue du décollage et celui de l’arrêt complet à la fin du vol.
+Temps de vol effectif:
+Temps qui s’écoule entre le moment où un aéronef quitte le sol et le
+moment où il reprend contact avec le sol.
+Travaux d’entretien:
+Les travaux de contrôle, de révision, de modification et de réparation
+ainsi que l’échange de parties d’aéronef. Les travaux de préparation ne
+sont pas considérés comme travaux d’entretien.
+
+5
+
+748.127.1
+
+Aviation
+
+La distinction entre travaux de gros entretien et d’entretien courant, ainsi
+qu’entre travaux d’entretien et travaux de préparation est régie par les directives de l’Office fédéral de l’aviation civile (OFAC).
 VFR:
 Abréviation pour règles de vol à vue.
 Vol IFR:
@@ -204,33 +246,32 @@ d’avions dans le transport aérien commercial6, la présente ordonnance
 s’applique aux aéronefs qui ne sont pas immatriculés en Suisse mais qui
 sont employés par une entreprise de transport aérien suisse en vertu
 d’une concession ou d’une autorisation pour le transport commercial de
-personnes et de biens. Sous réserve de réciprocité, l’office peut renoncer
-à l’application des présentes règles d’exploitation aussi longtemps que
-les aéronefs sont employés conformément aux règles d’exploitation de
-l’Etat d’immatriculation, en tant qu’elles concordent avec les normes et
-pratiques recommandées internationales reconnues par la Suisse.
+personnes et de biens. Sous réserve de réciprocité, l’OFAC peut renoncer à l’application des présentes règles d’exploitation aussi longtemps
+que les aéronefs sont employés conformément aux règles d’exploitation
+de l’Etat d’immatriculation, en tant qu’elles concordent avec les normes
+et pratiques recommandées internationales reconnues par la Suisse.
+
+5
+6
+
+6
+
+RS 748.127.8
+RS 748.127.8
+
+Règles d’exploitation I
+
+748.127.1
 
 2.1.3
 
 Pour les aéronefs qui ne sont pas immatriculés en Suisse et qui sont employés par un exploitant étranger pour le transport commercial de personnes et de biens à destination ou en provenance de la Suisse, sont applicables les règles d’exploitation de l’Etat d’immatriculation, en tant
 qu’elles concordent avec les normes et pratiques recommandées internationales reconnues par la Suisse.
 
-5
-6
-
-RS 748.127.8
-RS 748.127.8
-
-5
-
-748.127.1
-
 2.2
 
-Aviation
-
 Exceptions
-Dans des cas dûment motivés, l’office peut accorder des exceptions aux
+Dans des cas dûment motivés, l’OFAC peut accorder des exceptions aux
 dispositions de la présente ordonnance, notamment pour prévenir les cas
 de rigueur ou tenir compte de l’évolution de la technique. Il peut limiter
 la durée des exceptions et les assortir de conditions ou d’obligations. Ces
@@ -256,7 +297,7 @@ responsables appropriés.
 3.1.2
 
 Avant l’ouverture de l’exploitation, le règlement d’exploitation doit être
-approuvé par l’office. Il doit lui être remis en trois exemplaires.
+approuvé par l’OFAC. Il doit lui être remis en trois exemplaires.
 
 3.1.3
 
@@ -271,16 +312,16 @@ doivent être rédigées dans une langue qu’il puisse aisément comprendre.
 3.1.5
 
 Les modifications du règlement d’exploitation doivent être approuvées
-par l’office.
+par l’OFAC.
 
 3.1.6
 
 S’il le juge nécessaire pour des raisons de sécurité d’exploitation,
-l’office peut en tout temps prescrire certaines modifications du règlement d’exploitation.
+l’OFAC peut en tout temps prescrire certaines modifications du règlement d’exploitation.
 
 3.1.7
 
-Dans des cas spéciaux, l’office peut soumettre les modifications du règlement d’exploitation à des procédures d’approbation différentes.
+Dans des cas spéciaux, l’OFAC peut soumettre les modifications du règlement d’exploitation à des procédures d’approbation différentes.
 
 3.2
 
@@ -295,20 +336,20 @@ L’exploitant ou un service désigné par lui ont la responsabilité de la dire
 Le genre et l’étendue de la surveillance de l’exploitation seront fixés
 dans le règlement d’exploitation.
 
+7
+
+748.127.1
+
 3.3
+
+Aviation
 
 Application des prescriptions étrangères
 L’exploitant veillera à ce que son personnel soit informé, qu’il doit, à
 l’étranger, se conformer aux prescriptions et procédures en vigueur dans
 l’Etat dont il s’agit.
 
-6
-
-Règles d’exploitation I
-
 3.4
-
-748.127.1
 
 Connaissance des prescriptions et procédures
 de la navigation aérienne
@@ -329,7 +370,7 @@ l’exige, il lui adressera un rapport écrit.
 
 3.5.2
 
-L’exploitant enverra immédiatement un double de ce rapport à l’office.
+L’exploitant enverra immédiatement un double de ce rapport à l’OFAC.
 
 3.6
 
@@ -362,13 +403,13 @@ l’aéronef et à la protection des passagers.
 
 7
 
+8
+
 RS 748.411
 
-7
+Règles d’exploitation I
 
 748.127.1
-
-Aviation
 
 4.1.2
 
@@ -384,7 +425,7 @@ qui ont été constatés pendant l’exploitation par le personnel d’exploitat
 
 Les perturbations et les défauts techniques d’aéronefs ou de parties
 d’aéronef ainsi que les incidents particuliers survenant pendant l’exploitation, excepté ceux de peu d’importance, doivent être immédiatement
-annoncés à l’office.
+annoncés à l’OFAC.
 
 4.1.2.3
 
@@ -435,15 +476,15 @@ Fixation des altitudes de vol
 4.4.1
 
 L’exploitant doit prévoir dans le FOM, pour chaque route parcourue régulièrement, les altitudes minima de vol et, pour les routes parcourues
-non régulièrement, la procédure propre à fixer ces altitudes. Elles ne seront pas inférieures à celles prescrites par les différents Etats, sauf si elles sont autorisées par ces Etats et par l’office.
+non régulièrement, la procédure propre à fixer ces altitudes. Elles ne seront pas inférieures à celles prescrites par les différents Etats, sauf si elles sont autorisées par ces Etats et par l’OFAC.
 
-8
+9
 
-Règles d’exploitation I
+748.127.1
 
 4.4.2
 
-748.127.1
+Aviation
 
 Pour fixer les altitudes minima de vol, il y a lieu de tenir compte en particulier des facteurs suivants:
 a.
@@ -486,13 +527,16 @@ L’exploitant doit prévoir dans le FOM, pour chaque aérodrome utilisé
 régulièrement, les minima météorologiques et, pour chaque aérodrome
 utilisé non régulièrement, la procédure propre à fixer ces minima. Ils ne
 seront pas inférieurs à ceux prescrits par les différents Etats, sauf s’ils
-sont autorisés par ces Etats et par l’office. Pour les aérodromes de dégagement les minima météorologiques doivent être augmentés de façon
+sont autorisés par ces Etats et par l’OFAC. Pour les aérodromes de dégagement les minima météorologiques doivent être augmentés de façon
 appropriée.
 
 4.5.2
 
 Pour fixer les minima météorologiques, il y a lieu de tenir compte en
 particulier des facteurs suivants:
+
+10
+
 a.
 
 Qualités de vol et performances de l’aéronef utilisé;
@@ -526,11 +570,10 @@ météorologique;
 h.
 
 Obstacles dans l’aire de montée au décollage et marges de franchissement nécessaires.
-9
+
+Règles d’exploitation I
 
 748.127.1
-
-Aviation
 
 4.6
 
@@ -543,174 +586,72 @@ observées pour chaque vol.
 
 4.6.2
 
-L’office peut édicter des règles sur la manière de procéder à ce contrôle.
+L’OFAC peut édicter des règles sur la manière de procéder à ce contrôle.
 
 4.6.3
 
 Les relevés de contrôle doivent être conservés pendant trois mois.
 
 4.7
-
-Temps de service d’équipage
-
 4.7.1
 
-Généralités
+Organisation du temps de travail
+Droit applicable et exceptions
 
 4.7.1.1
 
-L’exploitant doit régler les périodes de service de vol, de vol et de repos
-dans le FOM, dans les limites des dispositions ci-après.
+L’organisation du temps de travail est régie par la directive 2000/79/CE
+du Conseil du 27 novembre 20008 concernant la mise en oeuvre de
+l’accord européen relatif à l’aménagement du temps de travail du
+personnel mobile dans l’aviation civile, conclu par l’Association des
+compagnies européennes de navigation aérienne (AEA), la Fédération
+européenne des travailleurs des transports (ETF), l’Association européenne des personnels navigants techniques (ECA), l’Association européenne des compagnies d’aviation des régions d’Europe (ERA) et
+l’Association internationale des charters aériens (AICA) (Directive
+2000/79/CE). A cet égard, la version la plus récente de la directive
+applicable en Suisse fait foi.9
 
 4.7.1.2
 
-Les temps de service d’équipage doivent être fixés pour chaque membre
-d’équipage de telle manière que la sécurité ne soit compromise pour
-cause de surmenage ni lors d’un vol isolé, ni lors d’une série de vols, ni
-lors d’une longue période de service de vol.
+L’OFAC peut prévoir des exceptions aux dispositions du présent ch. 4.7
+pour les entreprises de transport aérien qui assurent des tâches liées à un
+EMS, à l’aide d’urgence et en cas de catastrophe ainsi qu’aux opérations
+éloignées, pour autant que leurs réglementations soient équivalentes.
 
 4.7.1.3
 
-Les temps de service d’équipage qui se sont accumulés auprès d’autres
-exploitants doivent être compris dans le calcul.
-
-4.7.1.4
-
-Tant l’exploitant que le membre d’équipage en cause répondent de l’observation des temps de service d’équipage.
-
-4.7.1.5
-
-Aucun vol ne doit être commencé s’il est à prévoir que les dispositions
-sur les temps de service d’équipage seraient violées.
+L’exploitant règle d’éventuelles exceptions aux dispositions du présent
+ch. 4.7 dans l’OM.
 
 4.7.2
 
-Cas particuliers
+Temps de travail
 
 4.7.2.1
 
-Un membre d’équipage doit refuser une nouvelle affectation à un service
-en vol s’il ressent une fatigue telle que la sécurité de vol puisse être compromise.
+Le temps de travail sur une année civile est limité à 2000 heures.
 
 4.7.2.2
 
-Lorsque surviennent, au cours d’un vol, des retards imprévus qui peuvent entraîner un dépassement des temps maximaux de service d’équipage, le commandant décide si le vol sera poursuivi, compte tenu de
-l’état physique des membres d’équipage. Si les prescriptions sur les
-temps de service d’équipage sont violées, l’exploitant doit immédiatement l’annoncer par écrit à l’office.
+Le temps de travail qui s’est accumulé dans le cadre d’une autre activité
+professionnelle doit être compris dans le calcul.
 
-4.7.3
+4.7.2.3
 
-Périodes de service de vol
+Le temps de travail annuel maximal doit être réparti aussi uniformément
+que possible sur l’année civile.
 
-4.7.3.1.1
+4.7.2.4
 
-Sous réserve des chiffres 4.7.1.2, 4.7.3.1.2 et 4.7.3.2 à 4.7.3.10, les périodes de service de vol des membres d’équipage de conduite sont limitées comme il suit:
+Des valeurs standard peuvent être utilisées pour les activités au sol.
 
-10
+8
+9
 
-748.127.1
-
-Règles d’exploitation I
-
-Equipage minimum
-de conduite selon L’AFM
-
-Nombre
-d’atterrissages
-
-Période de service de
-vol (Nombre d’heures)
-
-1 pilote
-
-2 pilotes ou
-2 pilotes et
-un mécanicien
-navigant
-
-jusqu’à
-4
-5
-6
-7
-4
-5
-6
-7
-
-12
-11
-10
-09
-14
-13
-12
-11
-
-Equipage de conduite
-à effectif augmenté
-
-Nombre
-d’atterrissages
-
-Période de service de
-vol (Nombre d’heures)
-
-2 pilotes
-
-jusqu’à
-4
-5
-6
-7
-4
-5
-6
-7
-
-20
-18
-16
-14
-20
-18
-16
-14
-
-3 pilotes ou
-3 pilotes
-et 2 mécaniciens
-navigants
-4.7.3.1.2
-
-Lors de l’engagement d’un hélicoptère avec un seul pilote, la période de
-service de vol ne peut dépasser 12 heures par jour.
-
-4.7.3.2
-
-Pour les navigateurs et les membres de l’équipage de cabine, la période
-de service de vol ne doit pas dépasser 20 heures, un navigateur ne devant
-pas être en fonction plus de 12 heures pendant ce laps de temps.
-
-4.7.3.3
-
-Pour les travaux de préparation et d’achèvement de vol, il faut compter
-une période d’au moins une heure avant le vol et d’au moins une demiheure après le vol.
-
-4.7.3.4
-
-Il y a lieu de tenir équitablement compte des mises à contribution supplémentaires, telles que services de nuit, décalages horaires, conditions
-climatiques inhabituelles, en réduisant les périodes de service de vol ou
-en prolongeant les périodes de repos.
-
-4.7.3.5
-
-La durée du voyage depuis le lieu de séjour au lieu de travail allant audelà de 3 heures est considérée comme période de service de vol.
-
-4.7.3.6
-
-La durée d’un voyage de service ordonné par l’exploitant avant un vol
-est considérée comme période de service de vol.
+Journal officiel no L 302 du 1.12.2000 p. 57. Le texte de la directive peut être obtenu
+auprès de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
+La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
+de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
+aérien (RS 0.748.127.192.68).
 
 11
 
@@ -718,70 +659,279 @@ est considérée comme période de service de vol.
 
 Aviation
 
+4.7.3
+
+Dispositions générales relatives au temps de service
+d’équipage
+
+4.7.3.1
+
+L’exploitant doit régler les périodes de service de vol, de vol cale à cale
+et de repos (temps de service d’équipage) dans le FOM, dans les limites
+des dispositions ci-après.
+
+4.7.3.2
+
+Les temps de service d’équipage doivent être fixés pour chaque membre
+d’équipage de telle manière que la sécurité ne soit compromise pour
+cause de surmenage ni lors d’un vol isolé, ni lors d’une série de vols, ni
+lors d’une longue période de service de vol.
+
+4.7.3.3
+
+Tant l’exploitant que le membre d’équipage en cause répondent de
+l’observation des temps de service d’équipage.
+
+4.7.3.4
+
+Aucun vol ne doit être commencé s’il est à prévoir que les dispositions
+sur les temps de service d’équipage seraient violées.
+
+4.7.3.5
+
+Un membre d’équipage doit refuser une nouvelle affectation à un service
+en vol s’il ressent une fatigue telle que la sécurité de vol ne peut être
+garantie.
+
+4.7.3.6
+
+Lorsque surviennent, au cours de la période de service de vol, des retards
+imprévus qui peuvent entraîner un dépassement des temps maximaux de
+service d’équipage, le commandant décide si le vol sera poursuivi,
+compte tenu de l’état physique des membres d’équipage. Si les prescriptions sur les temps de service d’équipage sont violées, l’exploitant doit
+immédiatement l’annoncer par écrit à l’OFAC.
+
 4.7.3.7
+
+Tout exploitant est tenu de démontrer à l’OFAC, sur la base de son
+expérience opérationnelle et en tenant compte d’autres facteurs pertinents, tels que les connaissances scientifiques actuelles, que la prolongation du temps de service de vol permet d’atteindre un niveau de sécurité
+équivalent. Il est tenu de régler dans l’OM le temps de service de vol
+prolongé comprenant une pause (service fractionné). Les cas particuliers
+sont soumis à l’approbation de l’OFAC.
+
+4.7.4
+
+Périodes de service de vol
+
+4.7.4.1
+
+Sous réserve des ch. 4.7.3.2 et 4.7.4.2 à 4.7.4.11, les périodes de service
+de vol des membres d’équipage de conduite sont limitées comme suit:
+Equipage minimum de conduite Nombre
+selon l’AFM et l’OM
+d’atterrissages
+
+1 pilote
+
+2 pilotes ou
+2 pilotes et
+12
+
+jusqu’à
+4
+5
+6
+7
+4
+5
+
+Période de
+service de vol
+(Nombre
+d’heures)
+
+12
+11
+10
+9
+14
+13
+
+748.127.1
+
+Règles d’exploitation I
+
+Equipage minimum de conduite Nombre
+selon l’AFM et l’OM
+d’atterrissages
+
+Période de
+service de vol
+(Nombre
+d’heures)
+
+un mécanicien
+navigant
+
+12
+11
+
+6
+7
+
+Equipage de conduite à effectif Nombre
+augmenté
+d’atterrissages
+
+Période de
+service de vol
+(Nombre
+d’heures)
+
+3 pilotes ou
+3 pilotes et
+2 mécaniciens
+navigants
+
+20
+18
+
+jusqu’à 3
+jusqu’à 4
+
+4.7.4.2
+
+Lors de l’engagement d’un hélicoptère avec un seul pilote, la période de
+service de vol ne peut dépasser 12 heures par jour.
+
+4.7.4.3
+
+Pour les navigateurs et les membres de l’équipage de cabine, la période
+de service de vol ne doit pas dépasser 20 heures, un navigateur ne devant
+pas être en fonction plus de 12 heures pendant ce laps de temps.
+
+4.7.4.4
+
+Pour les travaux de préparation et d’achèvement de vol, il faut compter
+une période d’au moins une heure avant le vol et d’au moins une demiheure après le vol et, dans le cas des vols d’hélicoptères, une période
+d’au moins une demi-heure avant le vol et d’au moins une demi-heure
+après le vol.
+
+4.7.4.5
+
+Il y a lieu de tenir équitablement compte des mises à contribution supplémentaires, telles que services de nuit, décalages horairesou conditions
+climatiques inhabituelles, en réduisant les périodes de service de vol ou
+en prolongeant les périodes de repos.
+
+4.7.4.6
+
+La durée du voyage depuis le lieu de séjour au lieu de travail allant
+au-delà de 3 heures est considérée comme période de service de vol.
+
+4.7.4.7
+
+La durée d’un voyage de service ordonné par l’exploitant avant un vol
+est considérée comme période de service de vol.
+
+4.7.4.8
 
 La durée d’une activité professionnelle principale ou accessoire dans les
 dix jours précédant un vol est considérée comme période de service de
 vol.
 
-4.7.3.8
+4.7.4.9
 
-Un pilote d’hélicoptère peut exécuter en un jour 160 rotations au maximum.
+Un pilote d’hélicoptère ne doit pas exécuter plus de 160 rotations en un
+jour. Exceptionnellement, le nombre de rotations peut, à raison d’un jour
+par mois civil, s’élever à 200 au maximum.
 
-4.7.3.9
+4.7.4.10
 
 Dans la mesure où un pilote d’hélicoptère effectue des vols successifs
 d’une durée à chaque fois inférieure à 30 minutes, il doit interrompre son
-engagement au plus tard après 4 heures de vol et au moins pour l’heure.
+engagement au plus tard après 4 heures de vol cale à cale et au moins
+pour 1 heure.
 
-4.7.3.10
+13
+
+748.127.1
+
+Aviation
+
+4.7.4.11
 
 Dans la mesure où un pilote d’hélicoptère effectue des vols successifs
 d’une durée à chaque fois inférieure à 10 minutes, il doit interrompre son
-engagement au plus tard après 21/2 heures de vol et au moins pour
-10 minutes; durant l’interruption, le pilote doit se tenir hors de l’hélicoptère.
+engagement au plus tard après 2½ heures de vol cale à cale et au moins
+pour 10 minutes.
 
-4.7.4
+4.7.5
 
 Périodes de repos
 
-4.7.4.1
+4.7.5.1
 
 Entre deux périodes de service de vol, chaque membre d’équipage doit
-disposer d’une période de repos, qui doit précéder immédiatement la période de service de vol. La période de repos est calculée d’après la plus
-longue des deux périodes de service de vol et comprend, sous réserve
-des chiffres 4.7.1.2 et 4.7.3.4. au moins:
+disposer d’une période de repos, qui doit précéder immédiatement la
+période de service de vol. La période de repos est calculée d’après la
+plus longue des deux périodes de service de vol et comprend, sous
+réserve des ch. 4.7.3.2 et 4.7.4.5 au moins:
 Période de service de vol
-
-Période de repos
 
 jusqu’à 12 heures
 de 12 heures jusqu’à 14 heures
 plus de 14 heures
+4.7.5.2
+
+Période de repos
 
 8 heures
 10 heures
 12 heures
 
-4.7.4.2
+De plus, sans préjudice de la durée minimale des vacances figurant à
+l’art. 329a du code des obligations10, tout membre d’équipage bénéficiera de:
+a.
 
-Hormis lors de l’engagement d’un hélicoptère avec un seul pilote, chaque membre d’équipage doit, durant un laps de temps de dix jours, disposer d’une période de repos de deux fois 36 heures ou d’une fois
-54 heures, la période de repos prévue au chiffre 4.7.4.1 pouvant y être
-incluse.
+7 jours locaux par mois civil libres de tout travail ou service
+d’astreinte et notifiés à l’avance au plus tard au moment de la
+publication du plan de service pour le mois correspondant;
 
-4.7.4.3
+b.
+
+96 jours locaux par année civile libres de tout travail ou service
+d’astreinte.
+
+4.7.5.3
+
+La période de repos visée au ch. 4.7.5.1 peut être incluse dans les jours
+locaux libres de tout travail ou service d’astreinte prévus au
+ch. 4.7.5.2.
+
+4.7.5.4
+
+Le droit aux périodes de repos prévu au ch. 4.7.5.2 diminue prorata
+temporis en cas de vacances, de travail à temps partiel ou de service
+militaire.
+
+4.7.5.5
+
+Chaque membre d’équipage doit, durant un laps de temps de 10 jours,
+disposer d’une période de repos de deux fois 36 heures ou d’une fois
+54 heures, la période de repos prévue au ch. 4.7.5.1 pouvant y être
+incluse. Cette règle ne s’applique pas à l’engagement de pilotes d’hélicoptère.
+
+4.7.5.6
 
 Lors de l’engagement d’un hélicoptère avec un seul pilote, la période de
 repos est réglée de la façon suivante:
 
-12
+10
 
-Jours de service de vol successifs du pilote
+14
 
-Durée minimale en heures
-de repos ininterrompu
-après la période de service
-de vol
+RS 220
+
+748.127.1
+
+Règles d’exploitation I
+
+Jours de service de vol consécutifs
+du pilote
+
+Durée minimale en heures de
+repos ininterrompu après la
+période de service de vol
 
 4
 5
@@ -791,18 +941,14 @@ de vol
 60
 84
 
-Règles d’exploitation I
+4.7.6
 
-748.127.1
+Temps de vol cale à cale
 
-4.7.5
+4.7.6.1
 
-Temps de vol
-
-4.7.5.1
-
-Le total des temps de vol des membres d’équipage est limité comme il
-suit:
+Le total des temps de vol cale à cale des membres d’équipage est limité
+comme suit:
 pendant un demi-mois civil:
 60 heures
 pendant deux demi-mois civils consécutifs:
@@ -810,28 +956,36 @@ pendant deux demi-mois civils consécutifs:
 pendant trois mois civils consécutifs:
 280 heures
 pendant une année civile:
-1000 heures
-
-4.7.5.2
-
-De plus, lors de l’engagement d’un hélicoptère avec un seul pilote, le
-temps de vol de celui-ci est limité à 7 heures maximum par jour; exceptionnellement, le temps de vol peut, à raison d’un jour par mois du calendrier, s’élever à 8 heures au maximum.
-
-4.7.6
-
-Relevés
-
-4.7.6.1
-
-L’exploitant doit relever au fur et à mesure les temps de service d’équipage.
+900 heures
 
 4.7.6.2
 
-L’office peut prescrire la manière de tenir ces relevés.
+De plus, lors de l’engagement d’un hélicoptère avec un seul pilote, le
+temps de vol cale à cale de celui-ci est limité à 7 heures maximum par
+jour; exceptionnellement, le temps de vol cale à cale peut, à raison d’un
+jour par mois civil, s’élever à 8 heures au maximum.
 
-4.7.6.3
+4.7.7
+
+Relevés
+
+4.7.7.1
+
+L’exploitant doit relever au fur et à mesure les temps de travail et les
+temps de service d’équipage.
+
+4.7.7.2
+
+L’OFAC peut prescrire la manière de tenir ces relevés.
+
+4.7.7.3
 
 Les relevés doivent être conservés pendant deux ans.
+
+4.7.7.4
+
+L’OFAC sera informé, à sa demande, des temps de travail, des temps de
+service d’équipage ainsi que des rythmes de travail spécifiques aménagés pour les membres d’équipage.
 
 4.8
 
@@ -841,6 +995,9 @@ Instructions de sécurité aux passagers
 
 L’exploitant doit veiller à ce que les passagers soient mis au courant de
 l’emplacement et du mode d’utilisation:
+
+4.8.2
+
 a.
 
 Des ceintures de sécurité;
@@ -861,10 +1018,14 @@ e.
 
 De tout autre équipement de secours.
 
-4.8.2
-
 En cas d’urgence, les passagers recevront des instructions appropriées
 aux circonstances.
+
+15
+
+748.127.1
+
+Aviation
 
 4.9
 
@@ -873,19 +1034,14 @@ Usage des ceintures de sécurité
 4.9.1
 
 L’exploitant doit veiller à ce que, pendant le décollage, en cas de turbulence et d’urgence ainsi que pendant l’atterrissage, toutes les personnes à
-bord soient attachées avec des ceintures. Sont exemptés de cette obligation les inspecteurs de l’office ainsi que les pilotes examinateurs de l’exploitant. Le chiffre 4.12.4.3 est réserve.
+bord soient attachées avec des ceintures. Sont exemptés de cette obligation les inspecteurs de l’OFAC ainsi que les pilotes examinateurs de
+l’exploitant. Le chiffre 4.12.4.3 est réserve.
 
 4.9.2
 
 Pendant le décollage, en cas de turbulence et d’urgence ainsi que pendant l’atterrissage, les enfants de moins de 2 ans, pour lesquels, conformément au chiffre 4.10.2.1, il n’est prévu aucun siège individuel avec
 ceinture de sécurité, doivent être tenus sur les genoux d’une personne
 adulte, devant sa ceinture.
-
-13
-
-748.127.1
-
-Aviation
 
 4.10
 
@@ -945,9 +1101,15 @@ avions à hélices, les poids et la position des centres de gravité doivent
 Si le calcul se fait sur la base de poids unitaires, ceux-ci doivent être
 fixés dans le FOM.
 
+16
+
+Règles d’exploitation I
+
 4.10.3.3
 
-L’office peut édicter des directives sur le calcul du poids pour les hélicoptères.
+748.127.1
+
+L’OFAC peut édicter des directives sur le calcul du poids pour les hélicoptères.
 
 4.10.3.4
 
@@ -960,12 +1122,6 @@ Le commandant attestera par sa signature, avant l’envol, qu’il a pris connai
 4.10.3.6
 
 Les calculs doivent être conservés pendant trois mois.
-
-14
-
-Règles d’exploitation I
-
-748.127.1
 
 4.11
 
@@ -1037,16 +1193,21 @@ déposé. Dans ce cas les indications correspondantes doivent être vérifiées 
 
 Une copie du plan de vol exploitation sera conservée au lieu de départ
 jusqu’à ce que le vol ait régulièrement pris fin, excepté:
-
-4.11.2.4
-
 a.
 
 Lors de l’utilisation d’un plan de vol exploitation standard;
 
+17
+
+748.127.1
+
+Aviation
+
 b.
 
 Lorsqu’un plan de vol-ATC ou un avis de vol a été déposé.
+
+4.11.2.4
 
 Le plan de vol exploitation tenu à jour pendant le vol doit être conservé
 pendant au moins trois mois.
@@ -1063,12 +1224,6 @@ moins un aérodrome de dégagement pour chaque vol.
 4.11.3.2
 
 Il n’est pas nécessaire de mentionner des aérodromes de dégagement si:
-15
-
-748.127.1
-
-Aviation
-
 a.
 
 D’après la durée du vol, les conditions météorologiques existantes et les derniers renseignements météorologiques à disposition,
@@ -1096,8 +1251,9 @@ permettent de l’effectuer.
 
 Vols IFR
 Un vol IFR ne doit être commencé que si les derniers renseignements
-météorologiques à disposition laissent prévoir que les conditions météorologiques sur l’aérodrome de départ et au moment de l’atterrissage prévu sur l’aérodrome de destination et, sous réserve du chiffre 4.11.3.2, sur
-au moins un aérodrome de dégagement répondent aux minima météorologiques d’aérodrome fixés dans le FOM.
+météorologiques à disposition laissent prévoir que les conditions météorologiques sur l’aérodrome de départ et au moment de l’atterrissage
+prévu sur l’aérodrome de destination et, sous réserve du chiffre 4.11.3.2,
+sur au moins un aérodrome de dégagement répondent aux minima météorologiques d’aérodrome fixés dans le FOM.
 
 4.11.5
 
@@ -1110,6 +1266,13 @@ Principes
 4.11.5.1.1 Un vol ne doit être entrepris qu’avec une quantité de carburant et de lubrifiant qui, pour les conditions météorologiques données et pour les retards prévisibles survenant pendant le vol, en garantisse l’achèvement
 sûr.
 4.11.5.1.2 Il y a en outre lieu d’emporter une réserve supplémentaire selon le chiffre 4.11.5.4 pour parer aux circonstances imprévues.
+
+18
+
+Règles d’exploitation I
+
+748.127.1
+
 4.11.5.1.3 Lors d’une modification du plan de vol exploitation en cours de vol, il
 faut pouvoir satisfaire aux conditions du chiffre 4.11.5.2 lettres a à c, ou
 du chiffre 4.11.5.3 lettres a à c, dès le début du changement.
@@ -1118,18 +1281,13 @@ du chiffre 4.11.5.3 lettres a à c, dès le début du changement.
 Aéronefs à hélices
 Sur les aéronefs à hélices, la réserve de carburant et de lubrifiant sera
 suffisante pour permettre à l’aéronef:
-a.
-
-16
-
-Si aucun aérodrome de dégagement ne doit être prévu, en application du chiffre 4.11.3.2 lettre a, d’atteindre l’aérodrome
-d’atterrissage prévu, puis de voler pendant 45 minutes;
-
-Règles d’exploitation I
 
 4.11.5.3
 
-748.127.1
+a.
+
+Si aucun aérodrome de dégagement ne doit être prévu, en application du chiffre 4.11.3.2 lettre a, d’atteindre l’aérodrome
+d’atterrissage prévu, puis de voler pendant 45 minutes;
 
 b.
 
@@ -1157,6 +1315,14 @@ Si aucun aérodrome de dégagement ne doit être prévu, en application du chiff
 d’atterrissage prévu, d’y atterrir et en outre de voler pendant 30
 minutes à la vitesse d’attente à 1500 ft au-dessus de cet aérodrome, dans les conditions de température standard;
 
+19
+
+748.127.1
+
+4.11.5.4
+
+Aviation
+
 b.
 
 Si un aérodrome de dégagement doit être prévu, soit d’atteindre
@@ -1176,14 +1342,6 @@ c.
 
 Si aucun aérodrome de dégagement ne peut être prévu, en application du chiffre 4.11.3.2 lettre b, d’atteindre l’aérodrome de
 destination, puis de voler pendant 2 heures avec une consommation normale de croisière.
-
-17
-
-748.127.1
-
-4.11.5.4
-
-Aviation
 
 Réserves supplémentaires de carburant et de lubrifiant
 Le calcul des réserves supplémentaires de carburant et de lubrifiant doit
@@ -1223,29 +1381,30 @@ Réserve d’oxygène
 Un vol ne doit pas être commencé si la pression atmosphérique dans les
 compartiments de l’équipage et des passagers est inférieure à 700 mb
 (altitude théorique 10 000 ft), à moins qu’il n’y ait suffisamment d’oxygène pour alimenter:
-
-4.11.6.2
-
-18
-
 a.
+
+20
 
 Les membres de l’équipage et au moins 10 pour cent des passagers pendant toute période au cours de laquelle la pression atmosphérique des compartiments qu’ils occupent sera comprise plus
 de 30 minutes entre 700 mb (altitude théorique 10 000 ft) et
 620 mb (altitude théorique 13 000 ft);
 
+Règles d’exploitation I
+
 b.
+
+748.127.1
 
 Les membres de l’équipage et les passagers pendant la période
 au cours de laquelle la pression atmosphérique des compartiments qu’ils occupent sera inférieure à 620 mb (altitude théorique 13 000 ft).
+
+4.11.6.2
 
 Un vol avec un aéronef pressurisé ne doit pas être commencé s’il n’y a
 pas suffisamment d’oxygène pour alimenter en cas de chute de pression
 les membres d’équipage comme aussi, dans une mesure raisonnable, les
 passagers pendant la période au cours de laquelle la pression atmosphérique dans les compartiments qu’ils occupent sera inférieure à 700 mb
 (altitude théorique 10 000 ft).
-
-Règles d’exploitation I
 
 4.12
 
@@ -1258,12 +1417,10 @@ Minima météorologiques
 4.12.1.1
 
 Vols VFR
-
-748.127.1
-
 Un vol VFR ne sera poursuivi en direction de l’aérodrome de destination
 que si les conditions météorologiques existantes et les derniers renseignements météorologiques à disposition laissent prévoir que les conditions météorologiques le long de la route, sur l’aérodrome de destination
 ou au moins un aérodrome de dégagement permettent de l’effectuer.
+
 4.12.1.2
 
 Vols IFR
@@ -1296,6 +1453,12 @@ Membres d’équipage de conduite à leur poste
 Pendant le temps de vol, chaque membre d’équipage de conduite sera à
 son poste.
 
+21
+
+748.127.1
+
+Aviation
+
 4.12.4.2
 
 Exceptionnellement, le commandant peut en vol de croisière, autoriser
@@ -1306,12 +1469,6 @@ laps de temps; un siège de pilote doit être constamment occupé.
 
 A leur poste de travail, les membres d’équipage de conduite doivent être
 attachés pendant le temps de vol, sauf si l’exécution de tâches particulières l’empêche.
-
-19
-
-748.127.1
-
-Aviation
 
 4.12.5
 
@@ -1330,7 +1487,7 @@ Tous les membres d’équipage de conduite d’aéronefs pressurisés se trouvan
 d’un masque à oxygène à pose rapide, capable de fournir immédiatement
 de l’oxygène en cas de besoin. Lorsqu’un seul pilote se trouve aux
 commandes, il doit utiliser le masque à oxygène à une altitude où la
-pression atmosphérique est inférieure à 2398 mb (altitude théorique
+pression atmosphérique est inférieure à 23911 mb (altitude théorique
 35 000 ft).
 
 4.12.6
@@ -1365,24 +1522,29 @@ Transport dans le poste de pilotage
 4.12.8.1
 
 Les personnes au bénéfice d’une autorisation d’accès («Cockpit permit»)
-établie par l’office peuvent, sous réserve des chiffres 4.9.1 et 4.10.2.1,
+établie par l’OFAC peuvent, sous réserve des chiffres 4.9.1 et 4.10.2.1,
 voyager dans le poste de pilotage.
+
+11
+
+22
+
+RO 1977 1458
+
+Règles d’exploitation I
 
 4.12.8.2
 
+748.127.1
+
 Les personnes suivantes n’ont pas besoin d’autorisation d’accès:
-
-8
-
-20
-
 a.
 
-Les inspecteurs de l’office dans l’exercice de leurs fonctions;
+Les inspecteurs de l’OFAC dans l’exercice de leurs fonctions;
 
 b.
 
-Les experts mandatés ou approuvés par l’office;
+Les experts mandatés ou approuvés par l’OFAC;
 
 c.
 
@@ -1393,12 +1555,6 @@ d.
 
 Le personnel d’entretien nécessaire au vol.
 
-RO 1977 1458
-
-Règles d’exploitation I
-
-748.127.1
-
 4.12.8.3
 
 L’accès au poste de pilotage ne peut avoir lieu sans le consentement du
@@ -1406,7 +1562,7 @@ commandant.
 
 4.12.8.4
 
-L’office peut attribuer à l’exploitant la compétence d’établir les autorisations d’accès pour certaines catégories de personnes. Les modalités
+L’OFAC peut attribuer à l’exploitant la compétence d’établir les autorisations d’accès pour certaines catégories de personnes. Les modalités
 doivent être réglées dans le FOM.
 
 4.12.9
@@ -1458,6 +1614,86 @@ Il y a lieu de prévenir tout roulement inopportun d’un aéronef.
 Lorsque le moteur est en marche, une personne responsable doit être
 assise aux commandes.
 
+23
+
+748.127.1
+
+Aviation
+
+4.15
+
+Protection de la santé et de la sécurité des membres
+d’équipage
+
+4.15.1
+
+La protection de la santé et de la sécurité des membres d’équipage est
+régie par la directive 2000/79/CE12.
+
+4.15.2
+
+L’exploitant prend toutes les mesures requises propres à assurer aux
+membres d’équipage une protection en matière de sécurité et de santé
+adaptée à la nature de son travail. A cet effet, il met en tout temps à la
+disposition des membres d’équipage les services et moyens appropriés
+de protection et de prévention en matière de sécurité et de santé.
+
+4.15.3
+
+L’exploitant qui envisage d’organiser le travail selon un certain rythme
+tient compte du principe général de l’adaptation du travail au membre
+d’équipage.
+
+4.15.4
+
+Un membre d’équipage souffrant de problèmes de santé reconnus
+comme étant liés au fait qu’il travaille également de nuit, est transféré,
+chaque fois que cela est possible, à une activité de jour en qualité de
+membre d’équipage ou de membre du personnel au sol pour laquelle il
+est apte.
+
+4.15.5
+
+Tout membre d’équipage bénéficie d’un examen de santé gratuit préalablement à son embauche.
+
+4.15.6
+
+Les examens successifs ont lieu:
+a.
+
+pour les membres d’équipage de conduite: aux intervalles prescrits par le règlement JAR-FCL 313;
+
+b.
+
+pour les autres membres d’équipage: tous les cinq ans jusqu’à
+l’âge de 41 ans, tous les deux ans jusqu’à l’âge de 51 ans et tous
+les ans au-delà.
+
+4.15.7
+
+En cas de problèmes de santé dus à l’activité aéronautique, les membres
+d’équipage bénéficient d’un examen de santé tous les ans.
+
+4.15.8
+
+Les frais des examens de santé sont à la charge de l’exploitant.
+
+12
+
+13
+
+24
+
+Journal officiel n° L 302 du 1er décembre 2000 p. 57. Le texte de la directive peut
+être obtenu auprès de l’Office fédéral de l’aviation civile, 3003 Berne
+(www.aviation.admin.ch).
+Le texte du règlement Joint Aviation Requirements, Flight Crew Licensing Medical.
+JAR-FCL-3 peut être consulté sur le site Internet des Autorités conjointes de l’aviation civile (http://www.jaa.nl/publications/publications.html).
+
+Règles d’exploitation I
+
+748.127.1
+
 5
 
 Limites de performances et d’emploi des aéronefs
@@ -1473,12 +1709,9 @@ les conditions de vol données.
 Aéronefs monomoteurs
 Un aéronef monomoteur ne peut être utilisé que selon les règles de vol à
 vue, de jour, et que si les routes et les conditions météorologiques pour
-le vol prévu permettent d’exécuter en tout temps, en cas de panne de moteur, un atterrissage forcé sans que les occupants ou des tiers soient exposés à un danger particulier.
-21
-
-748.127.1
-
-Aviation
+le vol prévu permettent d’exécuter en tout temps, en cas de panne de
+moteur, un atterrissage forcé sans que les occupants ou des tiers soient
+exposés à un danger particulier.
 
 5.3
 
@@ -1516,6 +1749,12 @@ Sur l’aérodrome de destination et sur chaque aérodrome de dégagement,
 l’aéronef doit pouvoir franchir les obstacles situés le long de la trajectoire d’approche avec une marge de sécurité suffisante et s’immobiliser
 sur la distance d’atterrissage utilisable.
 
+25
+
+748.127.1
+
+Aviation
+
 6
 
 Equipement des aéronefs
@@ -1528,17 +1767,13 @@ Généralités
 
 Selon les particularités d’un aéronef ou d’un vol, l’équipement minimum
 prescrit dans les exigences de navigabilité doit être complété conformément aux chiffres 6.2 à 6.10 ou conformément aux dispositions spéciales
-de l’office.
+de l’OFAC.
 
 6.1.2
 
 L’exploitant fixe dans le FOM à quelles conditions un vol peut être effectué ou poursuivi lorsque des instruments, des systèmes ou des parties
 de l’équipement de l’aéronef ne sont plus utilisables conformément à
 leur destination.
-
-22
-
-Règles d’exploitation I
 
 6.2
 
@@ -1552,7 +1787,9 @@ Généralités
 
 Chaque aéronef doit être muni de:
 
-748.127.1
+6.2.1.2
+
+26
 
 a.
 
@@ -1588,17 +1825,19 @@ Une réserve suffisante de chaque genre de fusibles installés dans
 l’aéronef et accessibles en cours de vol, mais au moins trois
 exemplaires de chaque genre de fusibles.
 
-6.2.1.2
-
 Sur les grands avions affectés au transport de passagers, le poste de pilotage doit être séparé du compartiment des passagers par une porte pouvant être verrouillée depuis le poste de pilotage.
+
+Règles d’exploitation I
 
 6.2.2
 
-Papiers de bord
-Doivent se trouver dans chaque aéronef, outre les papiers de bord prescrits à l’article 26 de l’ordonnance du 8 juillet 1985 concernant
-l’admission et l’entretien des aéronefs9 (OAE), les documents suivants:
+748.127.1
 
-9
+Papiers de bord
+Doivent se trouver dans chaque aéronef, outre les papiers de bord prescrits à l’art. 22 de l’ordonnance du 18 septembre 1995 sur la navigabilité
+des aéronefs (ONAE)14 les documents suivants:
+
+6.2.3
 
 a.
 
@@ -1614,17 +1853,7 @@ c.
 Calcul du poids et du centrage (load sheet) selon le chiffre
 4.10.3;
 
-[RO 1985 1567, 1993 2322, 1994 3076 art. 22 ch. 2, 1995 125. RO 1995 4897 art. 53].
-Voir actuellement l’O du 18 sept. 1995 sur la navigabilité des aéronefs (RS 748.215.1).
-
-23
-
-748.127.1
-
-Aviation
-
 d.
-6.2.3
 
 Documents de navigation appropriés et tenus à jour pour la route
 prévue et les changements de route possibles.
@@ -1639,7 +1868,7 @@ Enregistreurs de bord («Flight recorder»)
 
 6.2.4.1
 
-En conformité avec les normes et recommandations reconnues internationales, les grands avions avec moteurs à turbine10 doivent être équipés:
+En conformité avec les normes et recommandations reconnues internationales, les grands avions avec moteurs à turbine15 doivent être équipés:
 a.
 
 D’un enregistreur de données de vol («Flight data recorder»);
@@ -1670,6 +1899,18 @@ du temps de vol.
 Rampes d’évacuation et dispositifs analogues
 Les aéronefs ayant des sorties dont le seuil est à plus de 2 m du sol doivent être dotés de rampes d’évacuation ou de dispositifs équivalents.
 
+14
+15
+
+RS 748.215.1
+RO 1980 156
+
+27
+
+748.127.1
+
+Aviation
+
 6.3
 
 Equipement supplémentaire pour vols au-dessus de l’eau
@@ -1679,25 +1920,16 @@ Equipement supplémentaire pour vols au-dessus de l’eau
 Généralités
 Pour les vols au-dessus de l’eau, il y a lieu d’emporter pour chaque personne à bord un gilet de sauvetage ou un équipement équivalent aisé à
 saisir depuis tout siège ou couchette. Font exception:
+
+6.3.2
+
 a.
-
-10
-
-24
-
-RO 1980 156
 
 Les vols avec des aéronefs qui sont employés selon les chiffres
 5.3.2 et 5.3.3 et qui ne s’éloignent pas de la terre à plus de 50
 milles marins (50 NM);
 
-Règles d’exploitation I
-
 b.
-
-6.3.2
-
-748.127.1
 
 Les vols avec d’autres aéronefs qui ne survolent l’eau que pour
 le décollage, la montée initiale et l’approche ou qui ne
@@ -1746,7 +1978,13 @@ Les ceintures de sauvetage ne sont pas considérées comme équipements
 Pour les enfants de moins de 2 ans, il y a lieu d’emporter des gilets de
 sauvetage ou équipements spéciaux équivalents.
 
+28
+
+Règles d’exploitation I
+
 6.4
+
+748.127.1
 
 Equipement complémentaire pour les vols en-dessus
 de régions spécialement désignées
@@ -1761,12 +1999,6 @@ Les aéronefs utilisés au-dessus de régions spécialement désignées où les
 recherches et le sauvetage sont particulièrement difficiles doivent être
 équipés d’au moins un émetteur VHF de secours portatif approprié, pouvant être utilisé indépendamment de l’aéronef par des personnes non
 spécialisées. Cet émetteur sera placé de manière à pouvoir être immédiatement utilisé en cas d’urgence.
-
-25
-
-748.127.1
-
-Aviation
 
 6.4.1.2
 
@@ -1811,9 +2043,6 @@ Equipement supplémentaire pour les vols IFR
 6.7.1
 
 Pour les vols IFR, les aéronefs doivent être munis de:
-
-26
-
 a.
 
 Un indicateur de virage combiné avec un instrument indiquant
@@ -1822,6 +2051,12 @@ l’accélération parallèle à l’axe de tangage de l’aéronef ou un instru
 b.
 
 Un horizon artificiel;
+
+29
+
+748.127.1
+
+Aviation
 
 c.
 
@@ -1843,10 +2078,6 @@ Un instrument indiquant à l’intérieur du poste de pilotage la température e
 g.
 
 Un chronomètre avec compte-secondes à grande aiguille;
-
-Règles d’exploitation I
-
-748.127.1
 
 h.
 
@@ -1885,7 +2116,7 @@ soient pas perturbés.
 Equipement supplémentaire pour les vols de nuit
 Les aéronefs volant de nuit seront équipés avec:
 
-6.9
+30
 
 a.
 
@@ -1909,6 +2140,12 @@ e.
 
 Un dispositif d’éclairage des compartiments de passagers;
 
+Règles d’exploitation I
+
+6.9
+
+748.127.1
+
 f.
 
 Une torche électrique indépendante du réseau de bord au poste
@@ -1922,13 +2159,7 @@ Radar météorologique
 Pour les vols IFR avec transport de passagers, les grands avions ainsi
 que les petits avions pressurisés doivent être équipés d’un radar météorologique.
 
-27
-
-748.127.1
-
 6.10
-
-Aviation
 
 Machmètre
 Les avions à turboréacteurs doivent être équipés d’un machmètre.
@@ -1985,6 +2216,12 @@ Les aéronefs exploités selon les règles de vol aux instruments ou de vol
 à vue sur des routes où la navigation ne peut pas être effectuée exclusivement au moyen de repères au sol, seront dotés d’un équipement de navigation qui permette à l’aéronef de naviguer conformément à son plan
 de vol exploitation et aux exigences des organes de contrôle de la circulation aérienne.
 
+31
+
+748.127.1
+
+Aviation
+
 7.2.2
 
 En cas de panne d’une partie de l’équipement de navigation en un point
@@ -2001,12 +2238,6 @@ Pour les atterrissages dans les conditions de vol aux instruments, l’aéronef 
 tous les aérodromes d’atterrissage et de dégagement prévus, les signaux
 propres à le guider jusqu’à un point d’où il pourra effectuer un atterrissage à vue.
 
-28
-
-Règles d’exploitation I
-
-748.127.1
-
 7.3.2
 
 En cas de panne d’une partie de l’équipement de navigation d’approche
@@ -2017,7 +2248,7 @@ au chiffre 7.3.1.
 7.4
 
 Equipements de communications et de navigation supplémentaires
-Selon l’utilisation et la route, l’office peut prescrire le montage d’équipements de communications et de navigation supplémentaires.
+Selon l’utilisation et la route, l’OFAC peut prescrire le montage d’équipements de communications et de navigation supplémentaires.
 
 7.5
 
@@ -2027,69 +2258,67 @@ Tous les équipements doivent être montés de telle manière que si l’un
 d’eux tombe en panne, les autres n’en soient pas affectés.
 
 8
-
-Entretien des aéronefs
-
 8.1
 
-Généralités
+Entretien des aéronefs
+Dispositions générales
 
 8.1.1
 
-L’exploitant veillera à ce que seuls soient mis en service des aéronefs
-munis d’une attestation d’entretien valable.
+L’exploitant est tenu d’exploiter un organisme de gestion du maintien de
+la navigabilité (CAMO) conformément au règlement (CE) no 2042/2003
+de la Commission du 20 novembre 200316 relatif au maintien de la
+navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches (règlement (CE) no 2042/2003), annexe 1, partie A,
+sous-partie G. A cet égard, la version la plus récente du règlement CE
+applicable en Suisse fait foi.17
+
+16
+17
+
+32
+
+Journal officiel L 315 du 28.11.2003, p.1. Le texte du règlement peut être obtenu auprès
+de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
+La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
+de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
+aérien (RS 0.748.127.192.68)
+
+Règles d’exploitation I
 
 8.1.2
 
-Par ailleurs, l’ordonnance 1 du 20 octobre 1995 sur les entreprises
-d’entretien d’aéronefs11, l’ordonnance 2 du 19 mars 2004 sur les entreprises d’entretien d’aéronefs12, l’ordonnance du 18 septembre 1995 sur
-la navigabilité des aéronefs13, l’ordonnance du 25 août 2000 sur le personnel préposé à l’entretien des aéronefs14 et l’ordonnance du 25 août
-2000 sur les licences du personnel préposé à l’entretien des aéronefs
-(OJAR-66)15 sont applicables à l’entretien des aéronefs et des éléments
-d’aéronef.
+748.127.1
+
+S’appliquent par ailleurs à l’entretien des aéronefs et des éléments
+d’aéronef:
+a.
+
+l’ordonnance du 18 septembre 1995 sur la navigabilité des
+aéronefs (ONAE)18;
+
+b.
+
+l’ordonnance 2 du 19 mars 2004 sur les entreprises d’entretien
+d’aéronefs (O 2 EEA)19;
+
+c.
+
+l’ordonnance du 25 août 2000 sur le personnel préposé à
+l’entretien des aéronefs20.
 
 8.2
 
-Manuel de l’organisation de l’entretien (MOM)
+Spécifications de gestion du maintien de la navigabilité
+(CAME)
 
 8.2.1
 
-Comme document de base pour l’organisation de l’entretien et de la préparation des aéronefs, l’exploitant doit établir un manuel de l’organisation de l’entretien (MOM).
+L’exploitant doit tenir un CAME.
 
 8.2.2
 
-Le MOM doit contenir pour le moins les indications figurant au chiffre
-11.2 et être adapté en permanence aux exigences du moment. L’exploitant peut insérer dans le MOM des instructions et indications supplémentaires.
-
-11
-12
-13
-14
-15
-
-RS 748.127.3
-RS 748.127.4
-RS 748.215.1
-RS 748.127.2
-RS 748.127.22
-
-29
-
-748.127.1
-
-Aviation
-
-8.2.3
-
-L’exploitant doit remettre le MOM ou des parties de celui-ci au personnel d’exploitation et à tous les services devant l’utiliser ainsi que, le cas
-échéant, à l’entreprise d’entretien d’aéronefs; il assurera un service
-d’amendement.
-
-8.2.4
-
-Au cas où un aéronef est mis en service par plusieurs exploitants, il y a
-lieu de régler dans le MOM la responsabilité en matière d’entretien et de
-préparation des aéronefs ainsi que de tenue du dossier technique.
+Le CAME doit respecter les exigences du règlement (CE) no 2042/2003,
+annexe I, partie A, sous-partie G.21.
 
 9
 
@@ -2107,7 +2336,7 @@ route et de vol des membres d’équipage de conduite.
 9.1.2
 
 L’exploitant ne doit employer que des équipages de conduite mentionnés
-dans la liste des équipages de conduite approuvée par l’office.
+dans la liste des équipages de conduite approuvée par l’OFAC.
 
 9.1.3
 
@@ -2126,7 +2355,7 @@ Principes
 
 La composition de l’équipage de conduite doit correspondre au moins à
 celle prévue dans l’AFM ou dans des directives additionnelles de
-l’office.
+l’OFAC.
 
 9.2.1.2
 
@@ -2134,6 +2363,23 @@ Si les conditions d’exploitation posent des exigences spéciales à l’équip
 Si le nombre des pilotes est augmenté selon le chiffre 4.7.3, deux pilotes
 au moins doivent pouvoir assumer la fonction de commandant. Les
 membres d’équipage de conduite doivent être occupés le plus uniformément possible.
+
+18
+19
+20
+21
+
+RS 748.215.1
+RS 748.127.4
+RS 748.127.2
+Journal officiel L 315 du 28.11.2003, p.1; Le texte du règlement peut être obtenu auprès
+de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
+
+33
+
+748.127.1
+
+Aviation
 
 9.2.1.3
 
@@ -2149,23 +2395,13 @@ Responsabilités à bord
 Pour chaque vol, il y a lieu de désigner un pilote comme commandant;
 celui-ci est responsable pendant le temps de vol, conformément à
 l’ordonnance du 22 janvier 1960 sur les droits et devoirs du commandant
-d’aéronef16.
+d’aéronef22.
 
 9.2.2.2
 
 Le commandant peut confier la conduite de l’aéronef à un pilote qualifié.
 
-16
-
-30
-
-RS 748.225.1
-
-Règles d’exploitation I
-
 9.2.2.3
-
-748.127.1
 
 Pour un équipage de conduite à effectif augmenté, le commandant est
 compétent pour attribuer les postes.
@@ -2206,7 +2442,7 @@ trois mois.
 9.3
 
 Tâches à exécuter dans des situations d’urgence
-L’exploitant fixe dans le FOM ou dans d’autres documents dont l’utilisation est autorisée par l’office, pour chaque type d’aéronef et pour chaque membre d’équipage, les tâches à exécuter dans des situations
+L’exploitant fixe dans le FOM ou dans d’autres documents dont l’utilisation est autorisée par l’OFAC, pour chaque type d’aéronef et pour chaque membre d’équipage, les tâches à exécuter dans des situations
 d’urgence.
 
 9.4
@@ -2226,6 +2462,15 @@ de conduite.
 L’exploitant doit fixer un programme d’entraînement théorique et de vol
 dans le manuel d’entraînement ou dans d’autres documents faisant partie
 du règlement d’exploitation. Le programme comprend notamment:
+
+22
+
+34
+
+RS 748.225.1
+
+Règles d’exploitation I
+
 a.
 
 Procédures de vol;
@@ -2242,6 +2487,8 @@ d.
 
 Prescriptions de chargement;
 
+748.127.1
+
 e.
 
 Collaboration avec les autres membres d’équipage;
@@ -2257,12 +2504,6 @@ Exercice systématique des procédures d’urgence;
 h.
 
 Exercice systématique des procédures de sauvetage;
-
-31
-
-748.127.1
-
-Aviation
 
 i.
 
@@ -2293,15 +2534,26 @@ comme un seul type.
 
 9.4.5
 
-L’office peut autoriser l’accomplissement de l’entraînement et l’examen
-interne en tout ou partie au moyen de dispositifs d’instruction appropriés.
+L’OFAC peut autoriser l’accomplissement de l’entraînement et
+l’examen interne en tout ou partie au moyen de dispositifs d’instruction
+appropriés.
 
 9.4.6
 
-L’entraînement en vol selon le chiffre 9.4.3 est considéré comme accompli et l’examen de vol17 interne selon le chiffre 9.4.4 comme réussi en
+L’entraînement en vol selon le chiffre 9.4.3 est considéré comme accompli et l’examen de vol23 interne selon le chiffre 9.4.4 comme réussi en
 tant que, dans les délais fixés au chiffre 9.4.4, les pilotes ont réussi un
 vol de contrôle IFR («Proficiency check»), les navigateurs et les mécaniciens navigants le vol de contrôle requis pour le renouvellement de leur
 licence.
+
+23
+
+RO 1981 1760
+
+35
+
+748.127.1
+
+Aviation
 
 9.4.7
 
@@ -2313,16 +2565,6 @@ ans.
 Vols avec passagers à bord
 L’exploitant veillera à ce qu’aucun passager ne soit transporté lors de
 vols au cours desquels sont simulées des situations d’urgence.
-
-17
-
-32
-
-RO 1981 1760
-
-Règles d’exploitation I
-
-748.127.1
 
 9.6
 
@@ -2377,7 +2619,13 @@ Avant qu’un pilote fonctionne comme commandant, l’exploitant doit
 s’assurer qu’il remplit les conditions prescrites aux chiffres 9.6.4.2 à
 9.6.4.4.
 
+36
+
+Règles d’exploitation I
+
 9.6.4.2
+
+748.127.1
 
 Connaissances requises
 Avant qu’un pilote fonctionne pour la première fois comme commandant sur une route déterminée, l’exploitant doit s’assurer, soit que le pilote dispose des connaissances suffisantes, soit qu’il possède la documentation nécessaire lui permettant de se procurer dans un délai approprié les connaissances suffisantes sur:
@@ -2388,11 +2636,6 @@ La route prévue et les aérodromes entrant en ligne de compte;
 b.
 
 La topographie et les altitudes minimales de vol;
-33
-
-748.127.1
-
-Aviation
 
 c.
 
@@ -2451,7 +2694,7 @@ difficile et ces procédures de navigation et d’approche sont identiques ou an
 
 b.
 
-Une marge approuvée par l’office doit être ajoutée aux minima
+Une marge approuvée par l’OFAC doit être ajoutée aux minima
 météorologiques d’aérodrome, excepté s’il existe une certitude
 raisonnable que l’approche puisse se faire dans les conditions de
 vol à vue, ou
@@ -2464,6 +2707,12 @@ de jour dans les conditions de vol à vue, ou
 d.
 
 L’exploitant met le commandant en mesure d’atterrir sur l’aérodrome en question à l’aide d’une représentation visuelle convenable ou de documents analogues.
+
+37
+
+748.127.1
+
+Aviation
 
 9.6.4.3.3
 
@@ -2479,12 +2728,6 @@ Validité de la qualification à être affecté sur certaines routes
 La qualification à être affecté comme commandant sur une route déterminée est valable douze mois à partir du jour où le pilote en question a
 été affecté en dernier lieu sur cette route en tant que membre d’équipage,
 pilote de contrôle ou observateur.
-
-34
-
-Règles d’exploitation I
-
-748.127.1
 
 9.6.5
 
@@ -2503,7 +2746,7 @@ Lorsqu’un membre d’équipage de conduite est employé par plusieurs exploita
 
 9.6.5.3
 
-Les relevés doivent être conservés pendant cinq ans ou remis à l’office.
+Les relevés doivent être conservés pendant cinq ans ou remis à l’OFAC.
 
 9.7
 
@@ -2512,10 +2755,9 @@ Vol de contrôle IFR («Proficiency check»)
 9.7.1
 
 L’exploitant doit veiller à ce que la compétence des pilotes affectés au
-vol aux instruments soit contrôlée par l’office. Le pilote doit prouver
-qu’il maîtrise la conduite de l’aéronef en vol aux instruments et connaisse à fond les procédures d’urgence. L’office peut autoriser que le vol
-de contrôle soit effectué en tout ou en partie au moyen d’un dispositif
-d’instruction approprié et qu’il aura approuvé.
+vol aux instruments soit contrôlée par l’OFAC. Le pilote doit prouver
+qu’il maîtrise la conduite de l’aéronef en vol aux instruments et connaisse à fond les procédures d’urgence. L’OFAC peut autoriser que le
+vol de contrôle soit effectué en tout ou en partie au moyen d’un dispositif d’instruction approprié et qu’il aura approuvé.
 
 9.7.2
 
@@ -2529,37 +2771,33 @@ vingt mois. Les types d’aéronef figurant dans la licence sous une inscription
 
 9.7.4
 
-L’office peut fixer sur quels routes, aérodromes et types d’aéronef le vol
-de contrôle aura lieu.
+L’OFAC peut fixer sur quels routes, aérodromes et types d’aéronef le
+vol de contrôle aura lieu.
 
 9.7.5
 
-L’office peut confier l’exécution du vol de contrôle en tout ou partie à
-l’exploitant. Seuls des pilotes de contrôle admis par l’office sur proposition de l’exploitant sont cependant autorisés à faire passer ces vols de
+L’OFAC peut confier l’exécution du vol de contrôle en tout ou partie à
+l’exploitant. Seuls des pilotes de contrôle admis par l’OFAC sur proposition de l’exploitant sont cependant autorisés à faire passer ces vols de
 contrôle.
+
+38
+
+Règles d’exploitation I
+
+748.127.1
 
 9.7.6
 
 L’exploitant doit communiquer les résultats des vols de contrôle à
-l’office. Les documents des vols de contrôle doivent être conservés pendant la durée de l’engagement, et lors de sa résiliation ils doivent être
-conservés encore pendant cinq ans ou remis à l’office.
+l’OFAC. Les documents des vols de contrôle doivent être conservés pendant la durée de l’engagement, et lors de sa résiliation ils doivent être
+conservés encore pendant cinq ans ou remis à l’OFAC.
 
 9.7.7
 
 Sont en outre applicables les dispositions du règlement du 25 mars 1975
-concernant les licences du personnel navigant de l’aéronautique18.
-
-18
-
-RS 748.222.1
-
-35
-
-748.127.1
+concernant les licences du personnel navigant de l’aéronautique24.
 
 9.8
-
-Aviation
 
 Qualifications des membres d’équipage de conduite
 L’exploitant doit établir une fois par année une qualification pour chaque
@@ -2567,7 +2805,7 @@ membre d’équipage de conduite. Les qualifications doivent fournir des
 renseignements d’ordre général sur l’aptitude aux fonctions de membre
 d’équipage de conduite. Elles doivent être conservées pendant la durée
 de l’engagement, et lors de sa résiliation elles doivent être conservées
-encore pendant cinq ans ou remises à l’office.
+encore pendant cinq ans ou remises à l’OFAC.
 
 9.9
 
@@ -2591,6 +2829,9 @@ agent technique d’exploitation, qui les assumera de façon indépendante.
 Tâches de l’agent technique d’exploitation
 Les tâches de l’agent technique d’exploitation seront fixées dans le
 FOM, il doit notamment:
+
+24
+
 a.
 
 Etablir les documents de préparation de vol;
@@ -2618,6 +2859,14 @@ f.
 Dans les cas d’urgence, engager les procédures prévues dans le
 FOM.
 
+RS 748.222.1
+
+39
+
+748.127.1
+
+Aviation
+
 11
 
 Manuels et états
@@ -2626,9 +2875,6 @@ Manuels et états
 
 Manuel d’exploitation (FOM)
 L’exploitant fixera notamment dans le FOM:
-
-36
-
 a.
 
 Les droits et les obligations du personnel d’exploitation;
@@ -2641,10 +2887,6 @@ c.
 
 Les périodes de service de vol, les temps de vol et les périodes
 de repos des membres d’équipage;
-
-Règles d’exploitation I
-
-748.127.1
 
 d.
 
@@ -2688,10 +2930,9 @@ l.
 Les documents de route nécessaires au vol («Route guide»);
 
 m. Les conditions dans lesquelles l’oxygène sera utilisé;
-
-11.2
-
 n.
+
+40
 
 Le comportement à adopter par le commandant lorsqu’il est témoin d’un accident, conformément aux normes et pratiques recommandées internationales;
 
@@ -2712,6 +2953,10 @@ r.
 Les prescriptions de sécurité à observer lors du ravitaillement en
 carburant des aéronefs pendant l’embarquement et le débarquement des passagers, ainsi que lorsque des passagers sont à bord;
 
+Règles d’exploitation I
+
+748.127.1
+
 s.
 
 Les mesures propres à maintenir l’aptitude physique et mentale
@@ -2723,35 +2968,21 @@ t.
 Les procédures applicables aux opérations particulières selon le
 chiffre 4.13.
 
-Manuel de l’organisation de l’entretien (MOM)
-L’exploitant fixera notamment dans le manuel de l’organisation de l’entretien (MOM):
+11.2
 
-37
+Spécifications de gestion du maintien de la navigabilité
+(CAME)
 
-748.127.1
+11.2.1
+
+L’exploitant doit tenir un CAME.
+
+11.2.2
+
+Le CAME doit respecter les exigences du règlement (CE) no 2042/2003,
+annexe I, partie A, sous-partie G.25
 
 11.3
-
-Aviation
-
-a.
-
-L’organisation, le déroulement et la surveillance de l’entretien et
-de la préparation des aéronefs;
-
-b.
-
-La délimitation des responsabilités en ce qui concerne l’entretien
-et la préparation des aéronefs;
-
-c.
-
-La délimitation des responsabilités en ce qui concerne la tenue
-du dossier technique;
-
-d.
-
-Le nom de l’entreprise d’entretien auprès de laquelle il fait exécuter l’entretien régulier de ses aéronefs.
 
 Carnet de route («Journey log book»)
 ...
@@ -2776,8 +3007,7 @@ Généralités
 
 12.1.1
 
-L’office peut fixer pour chaque type d’aéronef le nombre et les fonctions
-des membres du personnel de cabine.
+L’OFAC peut fixer pour chaque type d’aéronef le nombre et les fonctions des membres du personnel de cabine.
 
 12.1.2
 
@@ -2792,20 +3022,23 @@ les membres d’équipage de cabine.
 12.1.4
 
 L’exploitant n’emploiera que des membres d’équipage de cabine mentionnés dans la liste des membres d’équipage de cabine approuvée par
-l’office.
+l’OFAC.
+
+25
+
+Journal officiel L 315 du 28.11.2003, p.1. Le texte du règlement peut être obtenu auprès
+de l’Office fédéral de l’aviation civile, 3003 Berne (www.aviation.admin.ch).
+
+41
+
+748.127.1
 
 12.2
 
+Aviation
+
 Tâches à effectuer dans des situations d’urgence
-L’exploitant fixe dans le FOM ou dans d’autres documents dont l’utilisation est autorisée par l’office, pour chaque type d’aéronef et pour chaque
-membre d’équipage de cabine, les tâches à effectuer dans des situations
-d’urgence.
-
-38
-
-Règles d’exploitation I
-
-748.127.1
+L’exploitant fixe dans le FOM ou dans d’autres documents dont l’utilisation est autorisée par l’OFAC, pour chaque type d’aéronef et pour chaque membre d’équipage de cabine, les tâches à effectuer dans des situations d’urgence.
 
 12.3
 
@@ -2850,6 +3083,11 @@ fixés par l’exploitant dans le manuel d’entraînement ou dans d’autres do
 12.3.3.2
 
 Les programmes comprennent notamment les points suivants:
+
+12.3.3.3
+
+42
+
 a.
 
 Obligations générales du personnel de cabine en cas d’urgence;
@@ -2882,22 +3120,18 @@ h.
 
 Pour les membres d’équipage de cabine des grands avions: procédures à suivre lors d’actes illicites survenant à bord.
 
-12.3.3.3
-
 Pour le chef du chargement («Loadmaster»), les programmes comprennent en outre l’application des prescriptions de chargement conformément au chiffre 4.10.
 
+Règles d’exploitation I
+
 12.4
+
+748.127.1
 
 Affectation des membres d’équipage de cabine
 L’exploitant veillera à ce que seuls des membres d’équipage de cabine
 ayant accompli la formation, l’examen et l’entraînement selon le chiffre
 12.3 sur le type d’aéronef concerné soient employés.
-
-39
-
-748.127.1
-
-Aviation
 
 12.5
 
@@ -2914,7 +3148,7 @@ Lorsqu’un membre d’équipage de cabine est employé par plusieurs exploitant
 
 12.5.3
 
-Les relevés doivent être conservés pendant cinq ans ou remis à l’office.
+Les relevés doivent être conservés pendant cinq ans ou remis à l’OFAC.
 
 13
 
@@ -2926,7 +3160,7 @@ Dispositions transitoires
 
 13.1.1
 
-L’office fixe à chaque exploitant un délai durant lequel il doit adapter
+L’OFAC fixe à chaque exploitant un délai durant lequel il doit adapter
 l’exploitation et le règlement d’exploitation aux dispositions de la présente ordonnance.
 
 13.1.2
@@ -2935,33 +3169,44 @@ Jusqu’à l’approbation du règlement d’exploitation adapté, l’ancien r�
 
 13.2
 
-Abrogation de dispositions en vigueur
-L’ordonnance du Département fédéral des postes et des chemins de fer
-du 16 novembre 1962 concernant les règles applicables à l’exploitation
-des aéronefs employés dans le trafic commercial19 est abrogée.
+Dispositions finales de la modification du 20 juillet 2007
+
+13.2.1
+
+Les exploitants ont jusqu’au 31 décembre 2007 pour mettre en conformité leur exploitation avec la modification de la présente ordonnance du
+1er août 2007.
+
+13.2.2
+
+Ils ont jusqu’au 31 octobre 2007 pour soumettre les règlements d’exploitation modifiés à l’approbation de l’OFAC.
 
 13.3
 
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janv. 1974.
 
-Disposition finale de la modification du 10 novembre 197520
-L’office fixe à chaque exploitant un délai durant lequel il doit adapter l’exploitation
+Disposition finale de la modification du 10 novembre 197526
+L’OFAC fixe à chaque exploitant un délai durant lequel il doit adapter l’exploitation
 et le règlement d’exploitation à la présente modification. L’ancien règlement reste
 applicable jusqu’à ce que le règlement d’exploitation adapté ait été approuvé.
 
-Disposition finale de la modification du 23 juin 199221
-Les règlements d’exploitation doivent être adaptés à la présente modification et
-soumis à l’approbation de l’office jusqu’au 31 décembre 1992 au plus tard. L’ancien
-règlement reste applicable jusqu’à ce que le règlement d’exploitation adapté ait été
-approuvé.
+26
 
-19
-20
-21
-
-40
-
-[RO 1962 1627, 1965 950, 1968 598]
 RO 1975 2196
+
+43
+
+748.127.1
+
+Aviation
+
+Disposition finale de la modification du 23 juin 199227
+Les règlements d’exploitation doivent être adaptés à la présente modification et
+soumis à l’approbation de l’OFAC jusqu’au 31 décembre 1992 au plus tard. L’ancien règlement reste applicable jusqu’à ce que le règlement d’exploitation adapté ait
+été approuvé.
+
+27
+
+44
+
 RO 1992 1366
