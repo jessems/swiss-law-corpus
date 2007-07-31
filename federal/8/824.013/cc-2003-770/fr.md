@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/770"
 title: "Ordonnance du 5 décembre 2003 sur les commissions du service civil (OCSC)"
 short: "OCSC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20040101-fr-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20070801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les commissions du service civil
 824.013
 
 (OCSC)
-du 5 décembre 2003 (Etat le 30 décembre 2003)
+du 5 décembre 2003 (Etat le 1er août 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 2 et 4, 43, al. 3, et 79, al. 1, de la loi fédérale du 6 octobre 1995
@@ -110,9 +110,11 @@ Formation et échange d’expériences
 1 L’organe d’exécution forme les membres à l’accomplissement de leurs tâches et
 
 encourage l’échange d’expériences.
-2 Concernant les membres de la commission d’admission, il remplit ces tâches en-
+2 Concernant
 
-semble avec la commission (cercle de qualité; art. 21).
+les membres de la commission d’admission, il remplit ces tâches
+ensemble avec la commission (cercle de qualité; art. 21).
+
 3 La participation aux journées de formation et d’échange d’expériences est indem-
 
 nisée conformément à l’art. 4. La Confédération prend les frais à sa charge.
@@ -131,9 +133,9 @@ Art. 8
 
 Nombre de membres
 
-1 La commission d’admission se compose d’au moins neuf membres par centre ré-
+1 La commission d’admission se compose d’au moins neuf membres par centre
 
-gional du service civil.
+régional du service civil.
 2 Le département élit autant de membres qu’il en faut pour assurer que les demandes
 
 d’admission des personnes astreintes au service militaire puissent être traitées en
@@ -158,9 +160,9 @@ Sélection des membres
 1 Le président de la commission et le chef de l’organe d’exécution procèdent ensem-
 
 ble à la sélection des membres.
-2 Ils proposent des personnalités qui sont en mesure d’apprécier si une personne dé-
+2 Ils proposent des personnalités qui sont en mesure d’apprécier si une personne
 
-montre de manière crédible qu’elle ne peut concilier le service militaire avec sa
+démontre de manière crédible qu’elle ne peut concilier le service militaire avec sa
 conscience; ils s’efforcent d’assurer le plus possible une composition équilibrée de
 la commission eu égard aux langues nationales, à l’âge, au sexe, à la profession,
 ainsi qu’à la provenance géographique des membres.
@@ -201,33 +203,46 @@ la capacité de décider.
 
 4 Est éligible comme membre, la personne qui est de nationalité suisse.
 
-Art. 10
+Art. 104
 
 Exclusion, suspension et non-réélection
 
-1 Le département peut exclure de la commission ou ne plus réélire les membres:
+1 Le département peut exclure, suspendre provisoirement de sa fonction ou ne pas
 
+réélire un membre lorsque:
 a.
 
-qui ne sont pas manifestement en mesure de remplir leurs tâches de membre
-conformément aux prescriptions correspondantes;
+il n’est manifestement pas en mesure de remplir sa fonction conformément
+aux dispositions applicables;
 
 b.
 
-qui ont été condamnés par un jugement entré en force suite à un délit qui remet en cause leur intégrité morale ou
+il fait l’objet d’une procédure pénale et que sa condamnation pourrait remettre en cause son intégrité morale, ou
 
 c.
 
-qui ne collaborent pas aux tâches de la commission dans les proportions
-prescrites (art. 18, al. 3 et 4).
+il ne collabore pas aux travaux de la commission dans la mesure prescrite
+(art. 18, al. 3 et 4).
 
-2 Il peut suspendre temporairement de leur activité dans la commission les membres
+2 Il revient au chef de l’organe d’exécution de proposer, d’entente avec le président
 
-contre lesquels une procédure pénale est ouverte.
-3 Le chef de l’organe d’exécution propose l’exclusion ou la suspension d’un membre
+de la commission, l’exclusion ou la suspension d’un membre.
+3 Le département décide dans quelle mesure un membre suspendu doit participer à la
 
-d’entente avec le président de la commission.
+formation et aux forums en vertu de l’art. 18, al. 4, pendant la durée de sa suspension et par quels moyens il devra à nouveau être en mesure de remplir ses fonctions
+conformément aux dispositions applicables.
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3465).
+
+3
+
+824.013
 Art. 11
+
+Travail d'intérêt général
 
 Structure de la commission
 
@@ -244,11 +259,6 @@ la présidence (art. 13);
 c.
 
 les responsables des groupes régionaux (art. 14);
-3
-
-824.013
-
-Travail d'intérêt général
 
 d.
 
@@ -321,6 +331,8 @@ d.
 
 obliger ce membre à suivre une formation;
 
+Commissions du service civil
+
 e.
 
 limiter le nombre d’auditions de ce membre;
@@ -331,10 +343,7 @@ suspendre ce membre des auditions pendant six mois au maximum;
 
 g.
 
-proposer au département l’exclusion ou la suspension de ce membre
-(art. 10).
-
-Commissions du service civil
+...5
 
 Art. 13
 
@@ -387,6 +396,8 @@ liaison entre les membres et la présidence et sont les interlocuteurs des chefs
 centres régionaux du service civil.
 2 Ils accomplissent notamment les tâches suivantes:
 
+5
+
 a.
 
 ils veillent à l’application des prescriptions du département, de la présidence
@@ -404,8 +415,16 @@ l’entrée en force d’une décision de rejet;
 
 d.
 
-ils règlent et statuent sur les différends entre les sous-commissions et les
-collaborateurs de l’organe d’exécution ensemble avec le chef du centre régional du service civil;
+ils règlent et statuent sur les différends entre les sous-commissions et les collaborateurs de l’organe d’exécution ensemble avec le chef du centre régional
+du service civil;
+
+Abrogée par le ch. I de l’O du 27 juin 2007, avec effet au 1er août 2007 (RO 2007 3465).
+
+5
+
+824.013
+
+Travail d'intérêt général
 
 e.
 
@@ -420,12 +439,7 @@ g.
 ils représentent les intérêts des groupes régionaux et de leurs membres
 auprès de la présidence.
 
-5
-
-824.013
 Art. 15
-
-Travail d'intérêt général
 
 Sous-commissions
 
@@ -473,6 +487,9 @@ tion de l’organe d’exécution.
 2 Les présidents dirigent les travaux des sous-commissions et accomplissent notam-
 
 ment les tâches suivantes:
+
+6
+
 a.
 
 ils conduisent l’entretien dans le cadre de l’audition personnelle du requérant;
@@ -484,27 +501,23 @@ ils signent et notifient les décisions de la sous-commission;
 c.
 
 ils donnent aux collaborateurs de l’organe d’exécution qui assistent la souscommission des instructions concernant le contenu, s’agissant de tous les
-documents pour lesquels la commission est compétente dans le cadre du
-traitement des demandes;
+documents pour lesquels la commission est compétente dans le cadre du traitement des demandes;
 
 d.
 
 ils dirigent l’élaboration des prises de position relatives aux recours interjetés contre leurs décisions et les signent.
 
-Art. 17
-
-Forums
-
-1 Les membres des groupes régionaux se rassemblent deux fois par an dans les fo-
-
-rums.
-
-6
-
 Commissions du service civil
+
+Art. 17
 
 824.013
 
+Forums
+
+1 Les membres des groupes régionaux se rassemblent deux fois par an dans les
+
+forums.
 2 Les forums servent:
 
 a.
@@ -532,10 +545,10 @@ civil.
 buées et ne suivent aucune instruction de tiers. Ils n’acceptent aucune instruction du
 département ou d’organes de la commission concernant la prise de décision d’un cas
 particulier. Les art. 14, al. 2, let. c, et 15, al. 2, let. f, demeurent réservés.
-3 Ils s’engagent à prendre part à douze journées d’auditions personnelles de requé-
+3 Ils s’engagent à participer à au moins six journées d’auditions personnelles de
 
-rants par année au minimum. Le département et la présidence peuvent augmenter le
-nombre minimal de journées, selon les besoins.
+requérants par an. D’entente avec le président de la commission, le département peut
+modifier le nombre minimal de journées en fonction des besoins.6
 4 Les membres sont tenus de participer à la formation, ainsi qu’aux forums.
 5 Ils ont un droit de proposition concernant l’élection du responsable de leur groupe
 
@@ -548,6 +561,8 @@ Art. 19
 Soutien de la commission par l’organe d’exécution
 
 1 L’organe d’exécution:
+
+6
 
 a.
 
@@ -570,6 +585,15 @@ d.
 
 informe la commission concernant des sujets d’intérêt commun.
 
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3465).
+
+7
+
+824.013
+
+Travail d'intérêt général
+
 2 La circulation des pièces des dossiers entre l’organe d’exécution et la commission
 
 s’effectue par voie électronique. Le département règle le dédommagement financier
@@ -577,13 +601,7 @@ pris en charge par la Confédération.
 3 Le département décide en cas de différends entre le président de la commission et
 
 le chef de l’organe d’exécution.
-
-7
-
-824.013
 Art. 20
-
-Travail d'intérêt général
 
 Organe d’exécution
 
@@ -633,7 +651,8 @@ Cercle de qualité
 
 1 Le cercle de qualité élabore des instruments et des mesures pour assurer la qualité
 
-des décisions relatives à la procédure d’admission. Il transmet pour décision les résultats de son travail au président de la commission et au chef de l’organe d’exécution.
+des décisions relatives à la procédure d’admission. Il transmet pour décision les
+résultats de son travail au président de la commission et au chef de l’organe d’exécution.
 2 Dans le cercle de qualité, collaborent des représentants de la commission, de
 
 l’organe du département responsable pour les recours (art. 64, al. 1bis, LSC), ainsi
@@ -646,6 +665,10 @@ qualité.
 suivantes:
 
 8
+
+Commissions du service civil
+
+824.013
 
 a.
 
@@ -663,10 +686,6 @@ elles élaborent des projets de directives;
 d.
 
 elles élaborent des instruments d’application;
-
-Commissions du service civil
-
-824.013
 
 e.
 
@@ -714,7 +733,13 @@ les domaines d’activité qu’elles représentent.
 3 Le département nomme comme membres des personnes qui offrent la garantie de
 
 représenter les intérêts de l’ensemble de leur domaine d’activité et non pas seulement les intérêts de certains établissements d’affectation.
+
+9
+
+824.013
 Art. 24
+
+Travail d'intérêt général
 
 Tâches
 
@@ -733,11 +758,6 @@ b.
 
 elle évalue les projets relatifs aux programmes prioritaires et donne des
 recommandations à cet effet;
-9
-
-824.013
-
-Travail d'intérêt général
 
 c.
 
@@ -789,6 +809,12 @@ Méthode de travail
 3 L’organe d’exécution convoque la commission après consultation du président et
 
 met à disposition les documents de la séance.
+10
+
+Commissions du service civil
+
+824.013
+
 4 Une représentation de l’organe d’exécution prend part sans droit de vote aux déli-
 
 bérations de la commission.
@@ -800,10 +826,6 @@ Les membres sont soumis au secret de fonction concernant les données dont ils o
 eu connaissance s’agissant des établissements d’affectations eux-mêmes, ainsi que
 des personnes astreintes y exerçant une affectation.
 
-10
-
-Commissions du service civil
-
 Section 5
 
 Dispositions finales
@@ -812,16 +834,14 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-824.013
-
-L’ordonnance du 22 mai 1996 sur les commissions du service civil4 est abrogée.
+L’ordonnance du 22 mai 1996 sur les commissions du service civil7 est abrogée.
 Art. 29
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
+7
 
 [RO 1996 2131, 1998 2527, 2003 255]
 

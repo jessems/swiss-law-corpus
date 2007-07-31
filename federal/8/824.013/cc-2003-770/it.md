@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/770"
 title: "Ordinanza del 5 dicembre 2003 sulle commissioni del servizio civile (OCSC)"
 short: "OCSC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20040101-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/770/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-770-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle commissioni del servizio civile
 824.013
 
 (OCSC)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 1° agosto 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoversi 2 e 4, 43 capoverso 3 e 79 capoverso 1 della legge del
@@ -61,8 +61,7 @@ gli altri membri della presidenza della commissione d’ammissione.
 
 3 L’organo d’esecuzione del servizio civile (organo d’esecuzione) propone le nomi-
 
-ne al Dipartimento d’intesa con il presidente della commissione. Le proposte
-concernenti la nomina del presidente possono essere sottoposte da ognuno.
+ne al Dipartimento d’intesa con il presidente della commissione. Le proposte concernenti la nomina del presidente possono essere sottoposte da ognuno.
 
 RU 2003 5251
 1
@@ -193,12 +192,13 @@ la capacità decisionale.
 
 4 Quali membri sono eleggibili le persone di nazionalità svizzera.
 
-Art. 10
+Art. 104
 
 Esclusione, sospensione e non rielezione
 
-1 Il Dipartimento può escludere o non rieleggere i membri che:
+1 Il Dipartimento può escludere dalla commissione, sospendere provvisoriamente
 
+dalla loro funzione o non rieleggere i membri quando:
 a.
 
 non sono manifestamente in grado di svolgere i loro compiti di membro
@@ -206,22 +206,32 @@ secondo le relative prescrizioni;
 
 b.
 
-in seguito a reato sono stati condannati da una sentenza penale che rimette in
-causa la loro integrità morale; o
+sono stati oggetto di un procedimento penale e una condanna potrebbe mettere in dubbio la loro integrità morale; o
 
 c.
 
 non collaborano ai lavori della commissione nella misura prescritta (art. 18
 cpv. 3 e 4).
 
-2 Esso può sospendere temporaneamente dalle loro funzioni nella commissione i
+2 Il capo dell’organo d’esecuzione propone, d’intesa con il presidente della commissione, l’esclusione di un membro o la sua sospensione dalla funzione.
+3 Il Dipartimento decide in quale misura un membro che è stato sospeso deve parte-
 
-membri contro i quali è stata avviata una procedura penale.
-3 Il
+cipare ai forum, alla formazione e all’aggiornamento, conformemente all’articolo 18
+capoverso 4, durante il periodo di sospensione dalle sue funzioni e mediante quali
+provvedimenti egli deve di nuovo essere messo in grado di svolgere i suoi compiti
+secondo le prescrizioni corrispondenti.
 
-capo dell’organo d’esecuzione propone l’esclusione o la sospensione di un
-membro, d’intesa con il presidente della commissione.
+4
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3465).
+
+3
+
+824.013
 Art. 11
+
+Prestazione di lavoro di pubblico interesse
 
 Struttura della commissione
 
@@ -238,12 +248,6 @@ la presidenza (art. 13);
 c.
 
 i responsabili dei gruppi regionali (art. 14);
-
-3
-
-824.013
-
-Prestazione di lavoro di pubblico interesse
 
 d.
 
@@ -288,8 +292,7 @@ d’intesa con il capo dell’organo d’esecuzione;
 
 e.
 
-autorizza le spese nell’ambito dei crediti finanziari messi a disposizione
-della commissione dall’organo d’esecuzione.
+autorizza le spese nell’ambito dei crediti finanziari messi a disposizione della commissione dall’organo d’esecuzione.
 
 3 Nel quadro delle competenze della commissione, il presidente può formare gruppi
 
@@ -297,6 +300,9 @@ di lavoro e dare loro mandati.
 4 Se un membro non svolge i suoi compiti conformemente alle prescrizioni corri-
 
 spondenti, il presidente può:
+
+4
+
 a.
 
 avvertire e ammonire il membro;
@@ -318,13 +324,17 @@ e.
 
 limitare il numero di audizioni del membro;
 
+Commissioni del servizio civile
+
+824.013
+
 f.
 
 sospendere il membro dalle audizioni per una durata massima di sei mesi;
 
 g.
 
-proporre al Dipartimento l’esclusione o la sospensione del membro (art. 10).
+...5
 
 Art. 13
 
@@ -332,15 +342,8 @@ Presidenza
 
 1 La presidenza si compone di nove persone al massimo. Oltre al presidente e al
 
-vicepresidente, comprende i responsabili dei gruppi regionali nonché una sola
-persona supplementare al massimo. La vicepresidenza può essere esercitata da un
+vicepresidente, comprende i responsabili dei gruppi regionali nonché una sola persona supplementare al massimo. La vicepresidenza può essere esercitata da un
 responsabile di un gruppo regionale.
-4
-
-Commissioni del servizio civile
-
-824.013
-
 2 La presidenza coordina il lavoro dei gruppi regionali e, in particolare, cura i compiti seguenti:
 
 a.
@@ -376,6 +379,8 @@ Organizzano e presiedono i forum e sostengono le sottocommissioni e i membri
 nello svolgimento dei loro compiti; fungono da intermediari tra i membri e la presidenza e sono gli interlocutori dei capi dei gruppi regionali del servizio civile.
 2 In particolare svolgono i compiti seguenti:
 
+5
+
 a.
 
 vegliano all’applicazione delle prescrizioni del Dipartimento, della presidenza e del presidente, all’interno dei gruppi regionali;
@@ -392,8 +397,7 @@ decisione sfavorevole cresciuta in giudicato;
 
 d.
 
-compongono e decidono delle controversie tra sottocommissioni e collaboratori dell’organo d’esecuzione, d’intesa con i capi dei centri regionali del
-servizio civile;
+compongono e decidono delle controversie tra sottocommissioni e collaboratori dell’organo d’esecuzione, d’intesa con i capi dei centri regionali del servizio civile;
 
 e.
 
@@ -403,14 +407,19 @@ civile;
 f.
 
 informano sulle attività della presidenza;
+Abrogata dal n. I dell’O del 27 giu. 2007, con effetto dal 1° ago. 2007 (RU 2007 3465).
 
+5
+
+824.013
 g.
-
-rappresentano gli interessi dei gruppi regionali e dei loro membri presso la
-presidenza.
 
 Art. 15
 
+Prestazione di lavoro di pubblico interesse
+
+rappresentano gli interessi dei gruppi regionali e dei loro membri presso la
+presidenza.
 Sottocommissioni
 
 1 Le sottocommissioni si compongono di tre membri ciascuna. L’organo d’esecu-
@@ -419,13 +428,6 @@ zione decide della loro composizione per ogni audizione.
 2 Alle sottocommissioni vengono attribuiti i compiti della procedura d’ammissione
 
 che seguono l’inizio dell’audizione, in particolare i compiti seguenti:
-
-5
-
-824.013
-
-Prestazione di lavoro di pubblico interesse
-
 a.
 
 preparano le audizioni personali dei richiedenti e le effettuano;
@@ -491,6 +493,8 @@ Forum
 1 I membri dei gruppi regionali si riuniscono in forum due volte l’anno.
 2 I forum servono:
 
+6
+
 a.
 
 alla coordinazione del lavoro, all’interno dei gruppi regionali e con i centri
@@ -504,7 +508,11 @@ c.
 
 allo scambio di punti di vista con la presidenza e l’organo d’esecuzione.
 
+Commissioni del servizio civile
+
 Art. 18
+
+824.013
 
 Membri della commissione
 
@@ -514,17 +522,10 @@ Membri della commissione
 non seguono le istruzioni di terzi. Non accettano alcuna direttiva dal Dipartimento o
 dall’organo d’esecuzione relativa alla decisione di un caso particolare. Restano
 riservati gli articoli 14 capoverso 2 lettera c e 15 capoverso 2 lettera f.
-
-6
-
-Commissioni del servizio civile
-
-824.013
-
 3 Si impegnano a partecipare alle audizioni personali dei richiedenti per un minimo
 
-di dodici giorni l’anno. Il Dipartimento e la presidenza possono aumentare il numero
-minimo di giorni secondo le necessità.
+di sei giorni l’anno. D’intesa con il presidente della commissione, il Dipartimento
+può modificare il numero minimo di giorni secondo le necessità.6
 4 I membri devono partecipare ai forum, alla formazione e all’aggiornamento.
 5 Hanno un diritto di proposta per quanto riguarda la nomina del responsabile del
 
@@ -573,6 +574,18 @@ Organo d’esecuzione
 
 servizio assicurate dall’organo d’esecuzione e a mettere a disposizione le risorse
 necessarie a questo riguardo.
+
+6
+
+Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3465).
+
+7
+
+824.013
+
+Prestazione di lavoro di pubblico interesse
+
 2 L’organo d’esecuzione sostiene le sottocommissioni nell’adempimento dei loro
 
 compiti, tratta le domande d’ammissione fino all’audizione e sgrava le sottocommissioni dai compiti amministrativi e redazionali.
@@ -591,11 +604,6 @@ c.
 
 emana le decisioni relative alla procedura, alla non entrata in materia e alla
 classificazione, per le quali è competente;
-7
-
-824.013
-
-Prestazione di lavoro di pubblico interesse
 
 d.
 
@@ -629,6 +637,8 @@ dell’organo d’esecuzione.
 di qualità.
 4 I collaboratori al circolo di qualità svolgono in particolare i compiti seguenti:
 
+8
+
 a.
 
 valutano la pratica delle decisioni nella procedura d’ammissione e redigono i
@@ -656,6 +666,10 @@ f.
 
 collaborano al trattamento delle questioni di principio concernenti l’ammissione e in particolare ai progetti di legislazione relativi a questo argomento.
 
+Commissioni del servizio civile
+
+824.013
+
 5 Qualora i collaboratori al circolo di qualità non trovino un accordo, la persona che
 
 dirige i lavori del circolo di qualità sottopone le questioni di controversia al presidente della commissione e al capo dell’organo d’esecuzione per una decisione. Se
@@ -670,11 +684,6 @@ vengono a conoscenza nell’esercizio delle loro funzioni.
 2 Prendono le misure necessarie per evitare che terzi vengano a conoscenza dei loro
 
 documenti di lavoro.
-8
-
-Commissioni del servizio civile
-
-824.013
 
 Sezione 4: Commissione di riconoscimento
 Art. 23
@@ -723,6 +732,12 @@ concorrenza nella misura in cui ciò abbia un interesse per l’esecuzione del
 servizio civile; valuta le probabilità nonché i rischi e dà all’organo
 d’esecuzione le indicazioni necessarie alla realizzazione;
 
+9
+
+824.013
+
+Prestazione di lavoro di pubblico interesse
+
 d.
 
 prende posizione relativamente ai cambiamenti di pratica concernenti il
@@ -743,12 +758,6 @@ a.
 
 esigere dall’organo d’esecuzione dei rapporti relativi ai valori di riferimento
 della pratica di riconoscimento nonché della prassi delle ispezioni;
-
-9
-
-824.013
-
-Prestazione di lavoro di pubblico interesse
 
 b.
 
@@ -780,23 +789,35 @@ Art. 27
 Segreto professionale
 
 I membri sono sottoposti al segreto professionale per quanto riguarda i dati di cui
-vengono a conoscenza relativi agli istituti d’impiego stessi e alle persone che
-soggiaciono al servizio civile e che vi esercitano un impiego.
+vengono a conoscenza relativi agli istituti d’impiego stessi e alle persone che soggiaciono al servizio civile e che vi esercitano un impiego.
 
 Sezione 5: Disposizioni finali
 Art. 28
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 22 maggio 19964 sulle commissioni del servizio civile è abrogata.
+L’ordinanza del 22 maggio 19967 sulle commissioni del servizio civile è abrogata.
+
+7
+
+10
+
+[RU 1996 2131, 1998 2527, 2003 255]
+
+Commissioni del servizio civile
+
 Art. 29
+
+824.013
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-4
+11
 
-10
+824.013
 
-[RU 1996 2131, 1998 2527, 2003 255]
+12
+
+Prestazione di lavoro di pubblico interesse
