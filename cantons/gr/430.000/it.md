@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung im Kanton Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46747/it"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/46749/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -791,23 +791,15 @@ Principio
 Di regola un sussidio viene concesso solo se anche la Confederazione versa un sussidio.
 Art.
 
-48
-
-Borse di studio
-
-1 Il Cantone concede borse di studio per la formazione e il perfezionamento professionali. Esso può anche accordare
-
-sussidi per la formazione in professioni non soggette alla legge federale nonché a corsi di formazione nell'ambito delle
-istituzioni di pretirocinio.
-2 Il Governo emana un'ordinanza sulle borse di studio e le stabilisce nei singoli casi.
+48 56
 
 Art.
 
-49 56 ,
+49 57 ,
 
 Sussidi edilizi, affitto
 
-1 57 Il Cantone versa sussidi pari al 50 percento delle spese computabili per nuove costruzioni, trasformazioni,
+1 58 Il Cantone versa sussidi pari al 50 percento delle spese computabili per nuove costruzioni, trasformazioni,
 
 ampliamenti nonché per le relative attrezzature di istituzioni di pretirocinio, di scuole professionali, scuole per tecnici,
 altre scuole superiori specializzate, laboratori per apprendisti e di locali adibiti allo svolgimento di corsi.
@@ -822,7 +814,7 @@ per le costruzioni.
 
 Art.
 
-50 58
+50 59
 
 Altri sussidi
 
@@ -845,11 +837,11 @@ l'organizzazione di corsi d'introduzione riconosciuti;
 
 5.
 
-59
+60
 
 6.
 
-60
+61
 
 7.
 
@@ -861,25 +853,25 @@ l'esercizio di laboratori per apprendisti;
 
 9.
 
-61 lo svolgimento di corsi di riqualificazione professionale e di preparazione agli esami professionali, agli esami
+62 lo svolgimento di corsi di riqualificazione professionale e di preparazione agli esami professionali, agli esami
 
 professionali superiori e agli esami d’ammissione a scuole per tecnici e ad altre scuole superiori specializzate.
 10.
 
-62
+63
 
 11.
 
-63 l'esercizio di scuole per tecnici e di altre scuole superiori specializzate;
+64 l'esercizio di scuole per tecnici e di altre scuole superiori specializzate;
 
 12.
 
-64 l'esercizio di classi di opzione professionale, di classi di anno di pratica, di classi di economia domestica, di
+65 l'esercizio di classi di opzione professionale, di classi di anno di pratica, di classi di economia domestica, di
 
 corsi di economia domestica e di simili istituzioni ai sensi dell'articolo 14 capoverso 6.
 13.
 
-65 l'esercizio di case dell'apprendista e di pensionati di istituzioni di pretirocinio e di scuole di economia domestica
+66 l'esercizio di case dell'apprendista e di pensionati di istituzioni di pretirocinio e di scuole di economia domestica
 
 e per contadine gestiti su basi di utilità pubblica.
 14.
@@ -888,13 +880,13 @@ altre attrezzature e provvedimenti al servizio della formazione professionale.
 
 Art.
 
-51 66
+51 67
 
 1
 
 Aliquote di sussidio
 
-67 Valgono le seguenti aliquote di sussidio:
+68 Valgono le seguenti aliquote di sussidio:
 
 65
 
@@ -925,19 +917,19 @@ scuole d'economia domestica e per contadine differiscono sostanzialmente dalle t
 uguali o simili, il Governo può ridurre adeguatamente l'aliquota di sussidio.
 3
 
-68 Per ulteriori misure e istituzioni che servono alla formazione professionale il Governo può concedere sussidi fino al
+69 Per ulteriori misure e istituzioni che servono alla formazione professionale il Governo può concedere sussidi fino al
 
 40 percento. Esso può stanziare sussidi forfettari fino a 10‘000 franchi.
 Art.
 
-51bis 69 Spese e aliquote computabili
+51bis 70 Spese e aliquote computabili
 a) Principio
 
 Sono computabili esclusivamente le spese effettivamente causate dall'organizzazione aziendale opportuna ed
 economica e direttamente connesse con la formazione e il perfezionamento professionali.
 Art.
 
-51ter 70
+51ter 71
 
 b) Gruppi di spese e aliquote massime computabili
 
@@ -956,31 +948,30 @@ esso tiene conto di regola dell'evoluzione degli stipendi del personale dello St
 del preventivo, l'organico e le grandezze indicative delle classi.
 Art.
 
-51quater 71
+51quater 72
 
 Determinazione dei sussidi e anticipi
 
 1 Il dipartimento fissa i sussidi e disciplina la procedura di computo.
 2
 
-72 Vengono versati anticipi semestrali scolastici fino all'80 percento del presumibile sussidio cantonale e del sussidio
+73 Vengono versati anticipi semestrali scolastici fino all'80 percento del presumibile sussidio cantonale e del sussidio
 
 alle spese residue dei comuni alle scuole professionali e alle istituzioni di pretirocinio.
 Art.
 
-51quinquies 73
+51quinquies 74
 
 Riduzioni o rifiuto del versamento
 
 1 Per gli allievi extracantonali che frequentano unicamente la scuola professionale o un'istituzione di pretirocinio nel
 
 Cantone dei Grigioni i sussidi d'esercizio vengono di regola ridotti. Il Governo regola i particolari.
-2
-
-74 Gli studenti delle scuole superiori specializzati provenienti dal Principato del Liechtenstein sono parificati agli
-
+75 Gli studenti delle scuole superiori specializzati provenienti dal Principato del Liechtenstein sono parificati agli
 studenti provenienti da altri cantoni. Nel caso delle scuole superiori specializzate è il Governo a stabilire il numero
 massimo ammesso e le rette scolastiche computabili degli studenti domiciliati all'estero.
+2
+
 3 I sussidi d'esercizio a pensionati vengono decurtati in rapporto agli allievi extracantonali rispetto al numero complessivo
 
 degli allievi.
@@ -989,7 +980,7 @@ degli allievi.
 della presente legge.
 Art.
 
-52 75
+52 76
 
 Sussidi speciali ai costi residui
 
@@ -1004,7 +995,7 @@ del preventivo a favore di istituzioni per la formazione professionale situate s
 d'esercizio non sono coperte da contributi pubblici.
 Art.
 
-52bis 76
+52bis 77
 
 Condizioni e oneri per l'assunzione di costi residui
 
@@ -1025,42 +1016,42 @@ Contenzioso
 
 Art.
 
-53 77
+53 78
 
 Vie legali
 
-1
-
-78 Il diretto interessato o il suo rappresentante legale possono inoltrare ricorso al consiglio scolastico competente entro
-
+79 Il diretto interessato o il suo rappresentante legale possono inoltrare ricorso al consiglio scolastico competente entro
 dieci giorni contro i voti semestrali delle scuole professionali, dei quali si tiene conto per gli esami di fine tirocinio. La
 decisione del consiglio scolastico è definitiva.
-79 Decisioni concernenti la non ammissione a scuole professionali, scuole professionali superiori e scuole universitarie
+1
+
+2
+
+80 Decisioni concernenti la non ammissione a scuole professionali, scuole professionali superiori e scuole universitarie
+
 professionali, nonché decisioni concernenti il mancato superamento dell'esame di fine tirocinio, dell'esame di maturità
 professionale e dell'esame finale di scuole professionali superiori e scuole universitarie professionali possono essere
 impugnate entro dieci giorni presso il Dipartimento. Quest'ultimo decide in via definitiva.
-2
-
-3 ... 80
-4 ... 81
+3 ... 81
+4 ... 82
 
 Art.
 
-53a 82
+53a 83
 
 Art.
 
-54 83
+54 84
 
 Autorità penale
 
-Le contravvenzioni alle norme della legge federale sulla formazione professionale 84 vengono punite dal Dipartimento
+Le contravvenzioni alle norme della legge federale sulla formazione professionale 85 vengono punite dal Dipartimento
 dell'educazione, della cultura e della protezione dell'ambiente. La procedura si conforma alle disposizioni della legge
-sulla giustizia penale 85 sulla procedura penale dinanzi ad autorità amministrative.
+sulla giustizia penale 86 sulla procedura penale dinanzi ad autorità amministrative.
 IX.
 
 Disposizioni finali
-55 86
+55 87
 
 Art.
 
@@ -1071,31 +1062,31 @@ Stipulazione di convenzioni
 cantoni o con l'estero.
 2 Per la concessione di sussidi edilizi restano riservate le competenze finanziarie ai sensi della Costituzione
 
-cantonale. 87
+cantonale. 88
 Art.
 
 56
 
 Esecuzione
 
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 88
+Il Gran Consiglio emana un'ordinanza d'esecuzione. 89
 Art.
 
 57
 
 Entrata in vigore
 
-1 Il Governo stabilisce la data d'entrata in vigore della presente legge una volta accettata dal Popolo. 89
+1 Il Governo stabilisce la data d'entrata in vigore della presente legge una volta accettata dal Popolo. 90
 2 A tal data vengono abrogate tutte le norme cantonali in contraddizione con la presente legge e in modo particolare la
 
-legge cantonale di attuazione della legge federale sulla formazione professionale 90 del 4 aprile 1965 e la legge
-sull'orientamento professionale e l'assistenza 91 agli apprendisti nel Cantone dei Grigioni del 22 ottobre 1961.
-... 92
+legge cantonale di attuazione della legge federale sulla formazione professionale 91 del 4 aprile 1965 e la legge
+sull'orientamento professionale e l'assistenza 92 agli apprendisti nel Cantone dei Grigioni del 22 ottobre 1961.
+... 93
 
 X.
 Art.
 
-58 93
+58 94
 
 Note finali
 1
@@ -1324,40 +1315,41 @@ Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 56
 
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Abrogazione giusta l'art. 25 della legge sulle borse di studio; CSC 450.200; entrata in vigore con l'anno scolastico
+2007/2008
 
 57
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 58
 
-Testo giusta decreto popolare del 3 mar. 1991; vedi nota 4 all'art. 2
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 59
 
-Abrogazione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 3 mar. 1991; vedi nota 4 all'art. 2
 
 60
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Abrogazione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 61
+
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+
+62
 
 Testo giusta decisione popolare del 30 nov. 2003; M dell'11 mar. 2003 sul riesame delle strutture e delle prestazioni
 per il risanamento delle finanze cantonali, 3; PGC 2003/2004; 252 entra in vigore il 1° ago. 2004
 
-62
+63
 
 Abrogazione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
-63
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
 64
 
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 65
 
@@ -1365,7 +1357,7 @@ Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 66
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 67
 
@@ -1373,15 +1365,15 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 68
 
-Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 69
 
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 70
 
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 71
 
@@ -1389,33 +1381,32 @@ Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 72
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 73
 
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 74
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 75
 
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
 76
 
-Introduzione 12 mar. 1995; vedi nota all'art. 1bis
+Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
 
 77
 
-Testo giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posto in vigore il 15 ago. 2004 con DG del 10 ago. 2004
+Introduzione 12 mar. 1995; vedi nota all'art. 1bis
 
 78
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrato in vigore il
-1° gen. 2007.
+Testo giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posto in vigore il 15 ago. 2004 con DG del 10 ago. 2004
 
 79
 
@@ -1424,13 +1415,13 @@ Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 20
 
 80
 
-Abrogazione giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posta in vigore il 15 ago. 2004 con DG del 10 ago. 2004
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrato in vigore il
+1° gen. 2007.
 
 81
 
-Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
-il 1° gen. 2007.
+Abrogazione giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posta in vigore il 15 ago. 2004 con DG del 10 ago. 2004
 
 82
 
@@ -1439,46 +1430,51 @@ il 1° gen. 2007.
 
 83
 
-Testo giusta revisione tramite art. 1 cif. 7 della legge sull'adeguamento di leggi all'art. 6 cif. 1 CEDU e art. 98a OG
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
+il 1° gen. 2007.
 
 84
 
-RS 412.10
+Testo giusta revisione tramite art. 1 cif. 7 della legge sull'adeguamento di leggi all'art. 6 cif. 1 CEDU e art. 98a OG
 
 85
 
-CSC 350.000
+RS 412.10
 
 86
+
+CSC 350.000
+
+87
 
 Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2; convenzione intercantonale sulle università
 professionali, vedi AGS 2000, 4901 (in tedesco)
 
-87
+88
 
 CSC 110.100
 
-88
+89
 
 CSC 430.010
 
-89
+90
 
 Dichiarata in vigore con DG 21 giu. 1982 il 1o gen. 1983 e per l'inizio dell'anno scolastico 1982/83. Pubblicata nel FU
 no. 25/82
 
-90
+91
 
 RC 1965, 37 e modifiche secondo l'indice
 
-91
+92
 
 RC 1961, 292
 
-92
+93
 
 Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
 
-93
+94
 
 Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
