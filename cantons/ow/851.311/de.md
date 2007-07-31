@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.311"
 title: "Ausführungsbestimmungen über die Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung"
 lang: "de"
-version: "1998-10-20"
-source: "https://www.lexfind.ch/tolv/65423/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/65425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12664"
 format: "pdf"
 ---
@@ -27,7 +27,6 @@ Art. 1
 Zweck
 
 1
-
 Diese Ausführungsbestimmungen regeln, unter welchen Voraussetzungen
 der Kanton die Kosten nach Art. 41 Abs. 3 KVG übernimmt, wenn eine im
 Kanton wohnhafte versicherte Person die Leistungen eines ausserkantonalen öffentlichen oder öffentlich subventionierten Spitals beansprucht.4
@@ -48,9 +47,7 @@ erfordern;
 b. die Verfahrensvorschriften dieser Ausführungsbestimmungen eingehalten sind;
 c. die fragliche Einrichtung über eine Vereinbarung mit dem Kanton
 Obwalden verfügt.5
-
 2
-
 Eine Kostengutsprache an eine Einrichtung, mit welcher keine Vereinbarung besteht, ist nur möglich, wenn keine der Vertragskliniken die
 notwendige Behandlung anbieten kann.6
 
@@ -66,8 +63,8 @@ b. bei Notfällen, bei welchen sich die Patientin oder der Patient ausserhalb
 des Wohnkantons aufhält oder wenn die ausserkantonale Hospitalisation
 zwingend nötig ist.
 
-Ausführungsbestimmungen über die Kostenübernahme bei
-ausserkantonaler stationärer Spitalbehandlung
+Ausführungsbestimmungen über die Kostenübernahme
+bei ausserkantonaler stationärer Spitalbehandlung
 
 851.311
 
@@ -86,12 +83,10 @@ mittels des offiziellen Formulars um Kostengutsprache nachzusuchen. Für
 Engelberger Patientinnen und Patienten, welche sich zur Behandlung im
 Kantonsspital Stans befinden, erfolgt die Überprüfung des Kostengutsprachegesuchs bis auf weiteres durch die dortigen Chefärzte bzw.
 Chefärztinnen.
-
 2
 
 Das Gesuch kann anstelle der versicherten Person auch von deren Arzt
 oder Ärztin oder dem entsprechenden Spital eingereicht werden.
-
 3
 
 Das Gesuch muss folgende Angaben enthalten:
@@ -102,15 +97,14 @@ c. Datum des Eintritts,
 d. Personalien des Arztes bzw. der Ärztin, welche das Gesuch stellt,
 e. Name des Zielspitals,
 f. Name und Adresse der Versicherung.
-
 4
-
 Kann die Behandlung, für welche die Kostengutsprache erteilt wurde,
 voraussichtlich innert der Dauer von sieben Tagen, für welche die
 Genehmigung erteilt wurde, nicht abgeschlossen werden und ist die
 Verlegung ins Kantonsspital Sarnen nicht möglich oder nicht zumutbar, so
 hat das ausserkantonale Spital rechtzeitig und begründet um Verlängerung
 der Kostengutsprache nachzusuchen.
+
 Art. 5
 
 Notfalleinweisungen
@@ -121,7 +115,6 @@ Bei Notfalleinweisungen gibt das ausserkantonale Spital oder die
 einweisende Stelle dem Kantonsarzt bzw. der Kantonsärztin von der
 Einweisung unverzüglich Kenntnis und ersucht innert drei Tagen um
 Kostengutsprache.
-
 2
 
 Die Mitteilung muss folgende Angaben enthalten:
@@ -140,8 +133,8 @@ Chefarzt bzw. die zuständige Chefärztin des Kantonsspitals oder der
 zuständige Belegarzt bzw. die zuständige Belegärztin die medizinische
 Indikation für die ausserkantonale stationäre Spitalbehandlung.
 
-Ausführungsbestimmungen über die Kostenübernahme bei
-ausserkantonaler stationärer Spitalbehandlung
+Ausführungsbestimmungen über die Kostenübernahme
+bei ausserkantonaler stationärer Spitalbehandlung
 Art. 7
 
 851.311
@@ -157,25 +150,21 @@ Einsprache
 
 1
 
-Gegen den Entscheid kann innert 30 Tagen seit Erhalt beim Gewerbe- und
-Fürsorgedepartement schriftlich und begründet Einsprache erhoben
-werden.7
+Gegen den Entscheid kann innert 30 Tagen seit Erhalt beim
+Finanzdepartement7 schriftlich und begründet Einsprache erhoben werden.8
 2
+Das Finanzdepartement überprüft den Entscheid aufgrund der Einsprache.
+Es kann weitere Abklärungen veranlassen. Anschliessend erlässt es einen
+begründeten Einspracheentscheid mit Rechtsmittelbelehrung.
 
-Das Gewerbe- und Fürsorgedepartement überprüft den Entscheid aufgrund
-der Einsprache. Es kann weitere Abklärungen veranlassen. Anschliessend
-erlässt es einen begründeten Einspracheentscheid mit Rechtsmittelbelehrung.
 Art. 9
 
 Rechnungsstellung
 
 1
-
 Das ausserkantonale Spital stellt seine detaillierte Rechnung dem
-kantonalen Gesundheits- und Sozialamt zu.
-
+kantonalen Gesundheitsamt9 zu.
 2
-
 Dieses überprüft, ob die Voraussetzungen der Kostenübernahme erfüllt
 sind und weist gegebenenfalls den geschuldeten Beitrag zur Zahlung an.
 
@@ -187,11 +176,10 @@ Rechtsmittel
 1
 
 Gegen Einspracheentscheide gemäss Art. 8 dieser Ausführungsbestimmungen kann innert 30 Tagen beim kantonalen Verwaltungsgericht
-Beschwerde erhoben werden.8
-
+Beschwerde erhoben werden.10
 2
 
-...9
+...11
 
 Art. 11
 
@@ -207,19 +195,31 @@ Diese Ausführungsbestimmungen treten am 1. Oktober 1996 in Kraft.
 5
 6
 7
+
 8
 9
+
+10
+11
 
 LB XXIV, 69; geändert durch die Ausführungsbestimmungen über die Inkraftsetzung
 der Gerichtsorganisationsgesetzgebung vom 4. Februar 1997, in Kraft seit 15. Februar
 1997 (LB XXIV, 255), Nachtrag vom 9. Dezember 1997, in Kraft seit 1. Januar 1998
-(LB XXIV, 441), und Nachtrag vom 20. Oktober 1998, in Kraft seit 20. Oktober 1998
-(LB XXV, 130)
+(LB XXIV, 441), Nachtrag vom 20. Oktober 1998, in Kraft seit 20. Oktober 1998
+(LB XXV, 130), und die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
+(ABl 2007, 810 und 1003)
 SR 832.10
-LB XIII, 1
+GDB 101
 Geändert durch Nachtrag vom 20. Oktober 1998
 Eingefügt durch Nachtrag vom 9. Dezember 1997
 Eingefügt durch Nachtrag vom 9. Dezember 1997
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst; diese Anpassung wurde
+auch in Art. 8 Abs. 2 vorgenommen
 Geändert durch Nachtrag vom 9. Dezember 1997
+Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 21.,
+Abs. 2)
 Geändert durch Art. 1 Abs. 4 Bst. a der Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung vom 4. Februar 1997
 Aufgehoben durch Art. 1 Abs. 4 Bst. b der Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung vom 4. Februar 1997
