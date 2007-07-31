@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/114165/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/114176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -76,14 +76,14 @@ l
 
 die Rekurskommission. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben g bis i]
 
-Art. 2
+Art. 2 [Fassung vom 28. 6. 2006]
 Akademisches Jahr, Semester
-1 Das akademische Jahr dauert vom 1. September bis zum 31. August des jeweils folgenden Jahres. Es
+1 Das akademische Jahr dauert vom 1. August bis zum 31. Juli des jeweils folgenden Jahres. Es unterteilt
 
-unterteilt sich in zwei Semester.
-2 Das Wintersemester dauert vom 1. September bis 28. beziehungsweise 29. Februar, das
+sich in zwei Semester.
+2 Das Herbstsemester dauert vom 1. August bis 31. Januar, das Frühjahrssemester vom 1. Februar bis
 
-Sommersemester vom 1. März bis 31. August.
+31. Juli.
 Art. 3
 Information über Forschungsergebnisse
 1 Forschung bleibt bis zum Zeitpunkt, in dem die Ergebnisse der Öffentlichkeit, namentlich durch
