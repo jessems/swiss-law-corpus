@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.111"
 title: "Kindergartenverordnung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/115943/fr"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/115956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21198"
 format: "pdf"
 ---
@@ -75,10 +75,10 @@ pour les jardins d'enfants en particulier.
 
 du 20 janvier 1993 sur le statut du personnel enseignant [RSB 430.250].
 IIIa. Direction du jardin d'enfants [Introduit le 9. 5. 2001]
-Art. 8 [Teneur du 9. 5. 2001]
-Les tâches et les compétences de la direction du jardin d'enfants sont définies dans l'ordonnance du 21
-décembre 1994 sur le statut du personnel enseignant (OSE) [RSB 430.251.0] , notamment dans l'annexe 4.
-Art. 9–10
+Art. 8 [Teneur du 28. 3. 2007]
+Les tâches et les compétences de la direction du jardin d’enfants sont définies dans l’ordonnance du 28
+mars 2007 sur le statut du corps enseignant (OSE) [RSB 430.251.0] .
+Art. 9 et 10
 ... [Abrogés le 17. 11. 1993]
 IV. Autorités
 1. La commission du jardin d'enfants
@@ -202,8 +202,9 @@ l'année scolaire 1991/92 sur présentation d'une demande.
 Art. 18
 
 Modification d'un texte législatif
-L'ordonnance du 5 septembre 1973 fixant le nombre de leçons obligatoires des enseignants [Abrogée par
-O du 21. 12. 1994 sur le statut du personnel enseignant; RSB 430.251.0] est modifiée comme suit:
+L'ordonnance du 5 septembre 1973 fixant le nombre de leçons obligatoires des enseignants [Abrogée,
+actuellement O du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0] est modifiée comme
+suit:
 Art. 19
 Abrogation d'un texte législatif
 Le règlement du 26 novembre 1969 concernant les écoles enfantines est abrogé.
@@ -234,3 +235,5 @@ d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
 30.6.2004 O
 ROB 04–55 (II.); O sur l'organisation et les tâches de la Direction de l’instruction publique (O d'organisation
 INS, OO INS); en vigueur dès le 1. 9. 2004
+28.3.2007 O
+ROB 07–57 (art. 104); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2007
