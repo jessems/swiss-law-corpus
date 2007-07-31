@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.411"
 title: "Promotionsreglement für die Volksschule"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78951/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/78953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15872"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 413.411
 Promotionsreglement für die
 Volksschule
-Verfügung des Departements für Bildung und Kultur vom 13. November
-2006
+Verfügung des Departements für Bildung und Kultur
+vom 13. November 2006 (Stand 1. August 2007)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -95,14 +95,14 @@ sind.
 § 6.
 Termine
 Zeugnisse werden erteilt:
-a) In der 1.–5. Klasse der Primarschule: am Ende des zweiten Semesters; es
-gibt Auskunft über das erste und zweite Semester. Wird ein Schüler
+a) In der 1.–5. Klasse der Primarschule: am Ende des zweiten Semesters;
+es gibt Auskunft über das erste und zweite Semester. Wird ein Schüler
 bzw. eine Schülerin am Ende des ersten Semesters ins Provisorium versetzt, so wird ein Zeugnis für das erste Semester ausgestellt; die nächste Beurteilungsperiode umfasst ausschliesslich das zweite Semester;
 vorbehalten bleibt Buchstabe b;
 b) in der 5. Klasse der Primarschule, sofern anschliessend der Übertritt in
 die Sekundarstufe I erfolgt: am Ende jedes Semesters;
-c) in der 6. Klasse der Primarschule und auf der Oberstufe: am Ende jedes
-Semesters.
+c) in der 6. Klasse der Primarschule und auf der Oberstufe: am Ende
+jedes Semesters.
 § 7.
 Bestätigung der Einsichtnahme
 Die Eltern bestätigen durch ihre Unterschrift die Einsichtnahme in das
@@ -112,12 +112,13 @@ Besonderer Bericht und Beurteilungsgespräch
 1
 Geben Leistungen, Fleiss und Betragen eines Schülers bzw. einer Schülerin zu Beanstandungen Anlass, so sind die Eltern rechtzeitig, in der Regel
 zwei Monate vor dem Zeugnistermin, schriftlich zu informieren.
-2
-Das Beurteilungsgespräch findet statt:
 
 2
 
 413.411
+2
+
+Das Beurteilungsgespräch findet statt:
 a) In der 1.-3. Klasse der Primarschule gegen Ende des zweiten Semesters;
 sofern der Schüler oder die Schülerin am Schluss des ersten Semesters
 ins Provisorium oder zurückversetzt werden soll, auch gegen Ende dieses Semesters.
@@ -160,7 +161,6 @@ Departements für Bildung und Kultur zuständig.
 § 11. Mitteilung von Rückversetzung und Nichtbeförderung
 Die zuständige Instanz hat Rückversetzung oder Nichtbeförderung den
 Eltern durch besonderes Schreiben mitzuteilen. Dieses hat die Rechtsmittelbelehrung zu enthalten.
-
 3
 
 413.411
@@ -168,19 +168,22 @@ Eltern durch besonderes Schreiben mitzuteilen. Dieses hat die Rechtsmittelbelehr
 Promotionsfächer der Primarschule sind:
 a) 1.-3. Klasse: Deutsche Sprache und Mathematik;
 b) 4.-6. Klasse: Deutsche Sprache, Mathematik und Sachunterricht.
-§ 13. Promotionsfächer an der Sekundarstufe I
+1
+
+§ 13. ) Promotionsfächer an der Sekundarstufe I
 Promotionsfächer der Sekundar- und Bezirksschule sind:
-Deutsche Sprache, Fremdsprachen (ungerundeter Durchschnitt der Zeugnisnoten in Französischer Sprache und Englischer Sprache), Mathematik,
-Geschichte/Geographie, Naturlehre (ungerundeter Durchschnitt der Zeugnisnoten aus den Fächern Biologie, Physik, Chemie).
+Deutsche Sprache, Fremdsprachen (ungerundeter Durchschnitt der Zeugnisnoten in Französischer Sprache und Englischer Sprache), Mathematik
+(doppelt gezählt), Geschichte/Geographie, Naturlehre (ungerundeter
+Durchschnitt der Zeugnisnoten aus den Fächern Biologie, Physik, Chemie).
 § 14. Promotionsbedingungen
 Als Voraussetzungen für die Promotion gelten die folgenden Bestimmungen, wobei allein die jeweiligen Promotionsfächer nach §§ 12 und 13
 zählen:
-a) In der Primarschule müssen Ende Schuljahr in der 1.–3. Klasse die Lernziele erreicht werden.
-b) In der 4.–6. Klasse der Primarschule sowie in der 1.-3. Klasse der Sekundarstufe I muss der Durchschnitt der Zeugnisnoten in den Promotionsfächern mindestens 4,0 (Mittelwert ohne Rundung) betragen.
-c) In der 1. - 3. Klasse der Sekundarstufe I darf die Summe der Abweichungen von 4 bei den ungenügenden Noten in den Promotionsfächern Deutsche Sprache, Fremdsprachen und Mathematik einen Punkt
+c) In der Primarschule müssen Ende Schuljahr in der 1.–3. Klasse die
+Lernziele erreicht werden.
+d) In der 4.–6. Klasse der Primarschule sowie in der 1.-3. Klasse der Sekundarstufe I muss der Durchschnitt der Zeugnisnoten in den Promotionsfächern mindestens 4,0 (Mittelwert ohne Rundung) betragen.
+e) In der 1. - 3. Klasse der Sekundarstufe I darf die Summe der Abweichungen von 4 bei den ungenügenden Noten in den Promotionsfächern Deutsche Sprache, Fremdsprachen und Mathematik einen Punkt
 nicht überschreiten.
-d) In der Oberschule, in den Kleinklassen und in der Sonderschule werden
-Schüler und Schülerinnen weder zurückversetzt noch von der Beförderung ausgenommen.
+f) In der Oberschule, in den Kleinklassen und in der Sonderschule werden Schüler und Schülerinnen weder zurückversetzt noch von der Beförderung ausgenommen.
 § 15. Promotionstermine
 Die Anordnung eines Provisoriums oder einer Rückversetzung kann am
 Ende jedes Semesters erfolgen.
@@ -197,17 +200,25 @@ Für die Verlängerungsdauer sind geklärte Förderziele zu vereinbaren.
 Schüler im Definitivum werden am Schluss des Schuljahres definitiv befördert, wenn sie die Bedingungen nach § 14 erfüllen. Sie werden am Ende
 jedes Semesters ins Provisorium versetzt, wenn sie die Bedingungen nach
 § 14 nicht erfüllen.
-§ 18. Schüler und Schülerinnen im Provisorium
+
+________________
 1
-Die Klassenlehrperson orientiert die Eltern der Schüler und Schülerinnen
-im Provisorium in der Mitte des Semesters über deren Leistungsstand.
+
+)
+
 4
 
+§ 13 Fassung vom 19. März 2007.
+
 413.411
+§ 18. Schüler und Schülerinnen im Provisorium
+Die Klassenlehrperson orientiert die Eltern der Schüler und Schülerinnen
+im Provisorium in der Mitte des Semesters über deren Leistungsstand.
 Schüler und Schülerinnen im Provisorium werden am Ende des Semesters
 definitiv befördert, wenn sie die Bedingungen nach § 14 erfüllen.
-Sie werden am Ende des Semesters nicht befördert, wenn sie die Bedingungen nach § 14 nicht erfüllen.
 2
+Sie werden am Ende des Semesters nicht befördert, wenn sie die Bedingungen nach § 14 nicht erfüllen.
+1
 
 § 19. Repetenten und Repetentinnen
 1
@@ -223,8 +234,7 @@ aufgenommen.
 1
 Anstelle einer Repetition können ohne Verlust eines Jahres Schüler und
 Schülerinnen:
-a) vom Unter- bzw. Progymnasium oder vom Sonderzug der Bezirksschule
-in den Normalzug der Bezirksschule,
+a) vom Unter- bzw. Progymnasium oder vom Sonderzug der Bezirksschule in den Normalzug der Bezirksschule,
 b) von der Bezirksschule in die Sekundarschule,
 c) von der Sekundarschule in die Oberschule
 übertreten.
@@ -253,7 +263,6 @@ Schüler bzw. Schülerinnen, die ein freiwilliges 10. Schuljahr absolvieren,
 kann die zuständige Schulleitung von der Schule weisen, wenn schwerwiegende disziplinarische Gründe vorliegen. Die Eltern sind, wenn das
 Verhalten des Schülers bzw. der Schülerin zu Beanstandungen Anlass gibt,
 rechtzeitig in angemessener Weise zu orientieren.
-
 5
 
 413.411
@@ -265,125 +274,32 @@ schriftlich und begründet beim Departement für Bildung und Kultur Beschwerde e
 Das Amt für Volksschule und Kindergarten kann namens des Departementes für Bildung und Kultur Gesuche der zuständigen Schulleitung um Abweichungen vom vorliegenden Reglement in besonderen Fällen bewilligen.
 § 26. Aufhebung geltenden Rechts
 Es werden aufgehoben:
+a) das Promotionsreglement für die Volksschule vom 24. Dezember
 1
-a) das Promotionsreglement für die Volksschule vom 24. Dezember 1974 )
-mit Ausnahme der §§ 9-11**; §§ 9-11 werden auf den 31. Juli 2007
-aufgehoben;
+1974 ) mit Ausnahme der §§ 9-11**; §§ 9-11 werden auf den 31. Juli
+2007 aufgehoben;
 b) das Kreisschreiben vom 7. März 1977 betreffend Übertritt von Gymnasiasten an die Bezirksschule ;
 c) das Kreisschreiben vom Juli 2003 betreffend Notengebung an der
 Volksschule.
 § 27. Inkrafttreten
 1
 Dieses Reglement tritt mit Ausnahme der §§ 13 und 14 am 1. Januar 2007
-in Kraft.
+2
+in Kraft. )
 2
 Die §§ 13 und 14 treten am 1. August 2007 in Kraft.
 Publiziert im Amtsblatt vom 1. Dezember 2006.
 
-** Die noch bis am 31. Juli 2007 geltenden §§ 9-11 des Promotionsreglementes für die Volksschule vom 24. Dezember 1974 siehe Seiten 7-8.
-
 ________________
 1
 
 )
+)
+
+2
 
 6
 
 GS 86, 524 (BGS 413.411).
-
-413.411
-§§ 9-11 des Promotionsreglementes für die Volksschule
-vom 24. Dezember 1974
-Gültig bis am 31. Juli 2007
-
-1
-
-§ 9. ) 2. Sekundarschule
-Promotionsfächer der Sekundarschule sind:
-Deutsche Sprache, Fremdsprachen (Durchschnitt aus Französischer Sprache
-und Englischer Sprache), Mathematik und in der 3. Klasse, sofern das Fach
-besucht wird, Ergänzungsmathematik, Geschichte/Geografie (wenn zwei
-Noten gesetzt werden, deren Durchschnitt), Naturlehre (Durchschnitt aus
-den Fächern Physik, Chemie, Biologie).
-2
-
-§ 10. ) Bezirksschule
-Promotionsfächer der Bezirksschule sind:
-- für alle Schülerinnen und Schüler:
-- Deutsche Sprache, Fremdsprachen (Durchschnitt aus Französischer Sprache und Englischer Sprache), Geschichte/Geografie (wenn zwei Noten
-gesetzt werden, deren Durchschnitt), Naturlehre (Durchschnitt aus den
-Fächern Physik, Chemie, Biologie).
-- für Schülerinnen und Schüler der 1. und der 2. Klasse:
-- Arithmetik/Algebra, Geometrie;
-- für Schülerinnen und Schüler der 3. Klasse:
-- Mathematik und, sofern das Fach besucht wird, Ergänzungsmathematik.
-bis 3
-
-§ 10 . ) Rundungsregeln
-Wo in den Promotionsfächern nach §§ 8–10 Durchschnitte zu ermitteln
-sind, gelten die anerkannten Rundungsregeln (0,25 und 0,75 sind aufzurunden).
-§ 11. Promotionsbedingungen
-Als Voraussetzungen für die Promotion gelten die folgenden Bestimmungen, wobei allein die jeweiligen Promotionsfächer nach §§ 8–10 zäh4
-len: )
-a) In der Primarschule müssen Ende Schuljahr in der 1.–3. Klasse die Lernziele erreicht werden, in der 4.–6. Klasse muss der Notendurchschnitt
-5
-mindestens 4,0 betragen. )
-b) In der 1.–5. Klasse der Primarschule müssen die bisherigen Lernfortschritte nach dem ersten Semester die Prognose erlauben, dass das
-1
-
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-5
-
-)
-
-§ 9 Fassung vom 14. Juli 2003.
-§ 10 Fassung vom 14. Juli 2003.
-bis
-§ 10 eingefügt am 15. Oktober 1975; GS 86, 703.
-§ 11 Abs. 1 Fassung vom 9. Juli 1990, lit. b a.F. wird zu lit. c; lit. c a.F. wird zu
-lit. d (GS 90, 691).
-§ 11 Abs. 1 lit. a Fassung vom 16. Dezember 1993; GS 92, 1035.
-
-7
-
-413.411
-Kind am Ende des Schuljahres die Lernziele beziehungsweise den No1
-tendurchschnitt 4,0 erreichen wird. )
-c) Zusätzlich in der 1. und 2. Klasse der Sekundarschule:
-die Summe der Abweichungen von 4 bei den ungenügenden Noten in
-den Fächern Deutsch, Französisch und Mathematik darf einen Punkt
-nicht überschreiten.
-d) Zusätzlich in der Bezirksschule und in der 3. Klasse der Sekundarschule:
-In den Fächern Deutsch, Französisch, Arithmetik/Algebra und Geometrie bzw. Grundmathematik und Ergänzungsmathematik darf die
-Summe der Abweichungen von 4 bei den ungenügenden Noten 1,5
-Punkte oder, sofern Ergänzungsmathematik nicht besucht wird, einen
-Punkt nicht überschreiten.
-2
-2
-... )
-3
-In der Oberschule, in den Kleinklassen und in der Sonderschule werden
-Schüler weder zurückversetzt noch von der Beförderung ausgenommen.
-
-________________
-1
-
-)
-)
-
-2
-
-8
-
-§ 11 Abs. 1 lit. b Fassung vom 16. Dezember 1993.
-§ 11 Abs. 2 (eingefügt am 18. Mai 1983; GS 89, 284), aufgehoben am 13. Dezember 1990; GS 91, 912.
+Inkrafttreten der Änderungen vom:
+- 19. März 2007 am 1. August 2007.
