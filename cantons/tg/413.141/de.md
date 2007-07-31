@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und Mittelschulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/89385/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/89386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ das Thurgauer Bildungszentrum für Gesundheitsberufe, in Kraft gesetzt auf den
 2006.
 3) 177.112
 
-1/2007
+2/2007
 
 1
 
@@ -109,7 +109,7 @@ die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildun
 
 2
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -159,7 +159,7 @@ Schuljahres
 
 2006.
 
-1/2007
+2/2007
 
 3
 
@@ -218,7 +218,7 @@ Rechtsstellungs- und Besoldungsverordnung gilt das Obligationenrecht.
 
 4
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -270,7 +270,7 @@ für Berufsschullehrkräfte
 
 1) 412.211
 
-1/2007
+2/2007
 
 5
 
@@ -321,7 +321,7 @@ dies im Interesse der Schule liegt, wobei es zu befristen ist;
 
 6
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -380,7 +380,7 @@ Kündigungsfristen und -termine
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2007
+2/2007
 
 7
 
@@ -435,7 +435,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 
 8
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -486,7 +486,7 @@ Unzeit
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2007
+2/2007
 
 9
 
@@ -544,7 +544,7 @@ Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gr
 Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub
 bis zu fünf Tagen pro Kalenderjahr gewährt.
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -591,7 +591,7 @@ Bildungsurlaub
 
 2006.
 
-1/2007
+2/2007
 
 11
 
@@ -669,7 +669,7 @@ zwei Tagen bezahlter Urlaub. Auf Verlangen ist ein ärztliches Zeugnis
 
 12
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -723,7 +723,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 2) 177.22
 3) 177.223
 
-1/2007
+2/2007
 
 13
 
@@ -779,7 +779,7 @@ Kanton sie zur Mitwirkung bei.
 
 14
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -818,7 +818,7 @@ die Stelle auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die
 Stelle auf Ende des Frühlingssemesters verlässt.
 1
 
-1/2007
+2/2007
 
 Einreihung
 
@@ -886,7 +886,7 @@ des Grossen Rates über die Besoldung der Lehrkräfte 2).
 
 16
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -944,7 +944,7 @@ Beiträge
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2007
+2/2007
 
 17
 
@@ -1001,7 +1001,7 @@ Mitarbeitergespräche geführt.
 Zuständig für die Durchführung der Standortbestimmung ist der Rektor
 oder die Rektorin.
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1041,7 +1041,7 @@ Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der
 Rektorin, die auch der Lehrkraft mitgeteilt wird.
 1
 
-1/2007
+2/2007
 
 Beurteilung und
 Folgen
@@ -1071,45 +1071,49 @@ Weisungen der zuständigen Organe.
 2
 Das Departement erlässt Berufsaufträge sowie Pflichtenhefte für besondere Aufgaben.
 § 55
-1
-Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
-1. 26 an Berufsfachschulen;
-2. 23 an Berufsmaturitätsschulen.
+2)1 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
+1. 29 an Brückenangeboten;
+2. 26 an Berufsfachschulen;
+3. 23 an Berufsmaturitätsschulen.
 2
 Das Pflichtpensum kann in Form von Berufsschulunterricht oder Weiterbildungskursen erteilt werden.
 § 56
 1
 Das Pflichtpensum an Lektionen zu 45 Minuten beträgt
-1. 2) 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion, Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
-2. 2) 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und
+1. 3) 23 für Deutsch, Alte Sprachen, moderne Fremdsprachen, Mathematik, naturwissenschaftliche sowie geistes- und sozialwissenschaftliche Fächer, Religion, Lebenskunde, Informatik, Allgemeine Didaktik, Schwerpunkt- und Ergänzungsfächer ohne Anteil Instrumentalunterricht;
+2. 3) 26 für Sport, Bildnerisches Gestalten, Gestaltungslehre, Textiles und
 Nichttextiles Werken, Musik, Chor, Orchester, Rhythmik, Musik im
 Klassenunterricht, Bürokommunikation, Schreiben;
 3. 28 für Instrumentalunterricht an der Pädagogischen Maturitätsschule;
 4. 29 für Instrumentalunterricht an den übrigen Mittelschulen, für Hauswirtschaft und Bürotechnik.
-2
-Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primarund Realschulstufe die gleichen Pflichtpensen wie an der Volksschule.
 1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
 2006.
 
-2) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August
+2) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
+
+die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
+
+3) Fassung gemäss RRV vom 15. März 2005, in Kraft gesetzt auf den 1. August
 
 2005.
 
 20
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
 413.141
 
+Für den Unterricht an der Übungsschule Kreuzlingen gelten auf Primarund Realschulstufe die gleichen Pflichtpensen wie an der Volksschule.
+3
 Für andere Unterrichtsbereiche legt die Rektorin oder der Rektor die
 Pflichtstundenzahl fest.
 4
 Für Lektionenanrechnungen wird von einem Pflichtpensum von 23
 Lektionen ausgegangen.
-3
+2
 
 § 57
 Bei Lehrkräften, die Fächer mit unterschiedlicher Pflichtlektionenzahl
@@ -1119,19 +1123,18 @@ den verschiedenen Bereichen ermittelt.
 1
 Mittelschullehrkräften mit Klassenlehrerfunktion wird eine Lektion an
 das Pensum angerechnet.
-2
-Berufsschullehrkräften mit Klassenlehrerfunktion für drei Klassen wird
-in der Regel eine Lektion an das Pensum angerechnet. Das Departement
-erlässt ergänzende Richtlinien, insbesondere für die Anrechnung bei Klassen mit mehr als einem Schultag pro Woche.
+1)2 Berufsschullehrkräften mit Klassenlehrerfunktion für drei Klassen wird
+in der Regel eine Lektion an das Pensum angerechnet; das Departement
+erlässt ergänzende Richtlinien, insbesondere für die Anrechnung bei Klassen mit mehr als einem Schultag pro Woche. Klassenlehrkräfte an
+Brückenangeboten erhalten eine Anrechnung von drei Lektionen.
 § 59
+1
 Der Rektor oder die Rektorin nimmt die Pensenzuteilung vor und legt
 bei Lehrkräften mit variablem Beschäftigungsgrad den Umfang des Pensums fest.
 2
 Abweichungen von den im Stundenplan festgelegten Unterrichtszeiten
 bedürfen der Bewilligung durch den Rektor oder die Rektorin. Die
 Bewilligung kann mit Bedingungen verbunden werden.
-1
-
 § 60
 1
 Können an einer Schule nicht genügend Lektionen zugeteilt werden,
@@ -1139,13 +1142,6 @@ kann das Departement Lehrkräfte vorübergehend verpflichten, die fehlenden Lekt
 2
 Sie haben Anspruch auf Spesenentschädigung im Rahmen der für das
 Staatspersonal geltenden Bestimmungen.
-§ 61
-1
-Lehrkräfte mit einem Pensum ab 50 % können verpflichtet werden, bis
-zu vier Lektionen pro Woche mehr oder weniger als im Anstellungsentscheid vorgesehen zu erteilen, bei einem Pensum unter 50 % beträgt
-der Umfang zwei Lektionen.
-
-1/2007
 
 Lehrkräfte mit
 unterschiedlichen
@@ -1158,15 +1154,36 @@ Pensenfestlegung
 Unterricht an
 anderen Schulen
 
-Abweichung
-vom Pensum
+1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
+
+die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
+
+2/2007
 
 21
 
 413.141
 
+Abweichung
+vom Pensum
+
+Anrechnung
+für leitende
+Funktionen
+
+Zusatzleistungen
+
+Weiterbildung
+
+22
+
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
+§ 61
+Lehrkräfte mit einem Pensum ab 50 % können verpflichtet werden, bis
+zu vier Lektionen pro Woche mehr oder weniger als im Anstellungsentscheid vorgesehen zu erteilen, bei einem Pensum unter 50 % beträgt
+der Umfang zwei Lektionen.
+2
 Die Plus- oder Minuslektionen werden mit einer Lektionenbuchhaltung
 geführt. Der Ausgleich erfolgt durch Kompensation. Das Departement erlässt die dazu notwendigen Ausführungsbestimmungen und kann Ausnahmen bewilligen.
 3
@@ -1181,17 +1198,7 @@ Bei Lehrkräften mit Altersentlastung gilt:
 Pensum unter Berücksichtigung der Altersentlastung;
 2. während der Zeit der Altersentlastung angeordnete Mehrlektionen
 müssen kompensiert werden.
-2
-
-Anrechnung
-für leitende
-Funktionen
-
-Zusatzleistungen
-
-Weiterbildung
-
-22
+1
 
 § 62
 Für leitende Funktionen wird einer Hauptlehrkraft eine vom Departement
@@ -1211,19 +1218,21 @@ einer Entlastung Entschädigungen vorsehen.
 § 64
 1
 Die Lehrkraft ist verpflichtet, sich entsprechend den wechselnden Anforderungen im Beruf und den Vorgaben im Berufsauftrag weiterzubilden.
-2
+
+2/2007
+
+Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
+413.141
+
 Die Weiterbildung hat in erster Linie in der unterrichtsfreien Zeit stattzufinden.
 3
 Der Rektor oder die Rektorin kann den Besuch von Kursen und anderen
 der Weiterbildung dienenden Veranstaltungen in der unterrichtsfreien Zeit
 anordnen.
-
-1/2007
-
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+2
 
 § 65 1)
-1
 Bei Werken, die im Rahmen des Arbeitsverhältnisses geschaffen wurden,
 steht dem Kanton das alleinige Recht auf entgeltliche Verwertung sowie
 ein Gebrauchsrecht für seine Schulen zu.
@@ -1231,8 +1240,7 @@ ein Gebrauchsrecht für seine Schulen zu.
 Das Eigentum an Werkexemplaren steht dem Kanton zu, wenn er
 überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann er
 auf seine Kosten Kopien erstellen.
-
-413.141
+1
 
 Urheberrecht
 
@@ -1250,37 +1258,21 @@ Jahr;
 3. in § 46 gilt statt eines Schuljahres ein Jahr, die Einschränkung mit
 dem Semester entfällt;
 4. die §§ 59 und 60 gelten sinngemäss.
-§ 67
-1
-Für Lehrkräfte, die gleichzeitig am Bildungszentrum für Gesundheit und
-an einer anderen kantonalen Schule unterrichten, wird der Anstellungsumfang am Bildungszentrum für die Berechnung der Altersentlastung
-dazugezählt. Die Entlastung wird im Verhältnis des Beschäftigungsrades
-an der anderen kantonalen Schule gewährt.
-2
-Zur Klärung der Eignung können Fachpersonen ohne pädagogische Ausbildung als Lehrbeauftragte 1 eingesetzt werden. Für diese gilt:
-1. Sie durchlaufen eine Assistenzzeit von fünf Jahren, sofern das Arbeitsverhältnis als Lehrkraft nicht vorher endet.
-2. Die Ausbildung zur Lehrkraft kann während der Assistenzzeit erfolgen.
 
 Geltung der
 Verordnung
-
-Anstellung
 
 1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
 2006.
 
-1/2007
+2/2007
 
 23
 
 413.141
 
-Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
-
-3.
-4.
-5.
+Anstellung
 
 Überstunden
 und pauschale
@@ -1292,20 +1284,31 @@ Qualifikationsverfahren
 Besoldung und
 Besoldungsanpassung
 
-Bei Abschluss der Ausbildung als Lehrkraft mit erforderlichem
+Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
+§ 67
+Für Lehrkräfte, die gleichzeitig am Bildungszentrum für Gesundheit und
+an einer anderen kantonalen Schule unterrichten, wird der Anstellungsumfang am Bildungszentrum für die Berechnung der Altersentlastung
+dazugezählt. Die Entlastung wird im Verhältnis des Beschäftigungsrades
+an der anderen kantonalen Schule gewährt.
+2
+Zur Klärung der Eignung können Fachpersonen ohne pädagogische Ausbildung als Lehrbeauftragte 1 eingesetzt werden. Für diese gilt:
+1. Sie durchlaufen eine Assistenzzeit von fünf Jahren, sofern das Arbeitsverhältnis als Lehrkraft nicht vorher endet.
+2. Die Ausbildung zur Lehrkraft kann während der Assistenzzeit erfolgen.
+3. Bei Abschluss der Ausbildung als Lehrkraft mit erforderlichem
 Diplom endet die Assistenzzeit, wenn sie bereits mehr als drei Jahre
 dauerte.
-Im Übrigen gelten für die Assistenzzeit § 15 Absätze 2 und 3.
-Während der Ausbildung erfolgt eine Anpassung des Anstellungsgrades.
+4. Im Übrigen gelten für die Assistenzzeit § 15 Absätze 2 und 3.
+5. Während der Ausbildung erfolgt eine Anpassung des Anstellungsgrades.
+1
 
 § 68
+1
 Anordnung, Kompensation und Auszahlung von Überstunden richten
 sich nach den Regelungen für das Staatspersonal. Die Auszahlung ist vom
 Departement zu bewilligen.
 2
 Das Departement kann für die Zeiterfassung bestimmter Lehrveranstaltungen Pauschalen festlegen.
-1
-
 § 69
 Das Departement kann für Teilzeitlehrkräfte Richtlinien für ein vereinfachtes Qualifikationsverfahren erlassen.
 § 70
@@ -1313,32 +1316,32 @@ Das Departement kann für Teilzeitlehrkräfte Richtlinien für ein vereinfachtes
 Die Besoldung richtet sich nach Anhang 1, nach der Verordnung des
 Grossen Rates über die Besoldung der Lehrkräfte 1), nach den §§ 6 und 10
 bis 17 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals 2) sowie nach den §§ 4 und 6 bis 18 der Verordnung des Regierungsrates über die Besoldung des Staatspersonals 3).
-2
-Das Departement kann Richtlinien zur Anfangsbesoldung erlassen.
-3
-Jedes Lohnband umfasst vier Leistungszonen gemäss Anhang 3.
 
-IX. Übergangs- und Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechtes
-
-§ 71
-Die Verordnung des Regierungsrates über die Rechtsstellung der
-Lehrkräfte an den Thurgauer Kantonsschulen und Seminaren vom 24. Juni
-1997 wird auf den 1. Juni 2004 aufgehoben, die Verordnung des
-Regierungsrates über die Rechtsstellung der Lehrkräfte an den Thurgauer
-Berufsschulen vom 14. Dezember 1999 auf den 1. August 2005.
 1) 177.250
 2) 177.22
 3) 177.223
 
 24
 
-1/2007
+2/2007
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
+2
+3
+
+413.141
+
+Das Departement kann Richtlinien zur Anfangsbesoldung erlassen.
+Jedes Lohnband umfasst vier Leistungszonen gemäss Anhang 3.
+
+IX. Übergangs- und Schlussbestimmungen
+§ 71
+Die Verordnung des Regierungsrates über die Rechtsstellung der
+Lehrkräfte an den Thurgauer Kantonsschulen und Seminaren vom 24. Juni
+1997 wird auf den 1. Juni 2004 aufgehoben, die Verordnung des
+Regierungsrates über die Rechtsstellung der Lehrkräfte an den Thurgauer
+Berufsschulen vom 14. Dezember 1999 auf den 1. August 2005.
 § 72
 1
 Unter Vorbehalt der nachstehenden Bestimmungen gilt nach Inkrafttreten
@@ -1369,20 +1372,12 @@ Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Verordnung bereits
 gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 9
 Für Lehrkräfte am Bildungszentrum für Gesundheit gilt:
-1. Unter Vorbehalt der Genehmigung durch den Grossen Rat legt der
-Regierungsrat bis 2007 jährlich mit dem Budget den zur Verfügung
-stehenden Anpassungsbetrag für die Überführung der Besoldungen
-aus den Lohnklassen in die Lohnbänder fest, erstmals per 1. Januar
-2004. Die Bereitstellung der Anpassungsbeträge bezweckt die Angleichung des Besoldungsstandes per Ende 2003 an die Anfang 2004
-festgelegten Zielwerte in vier Schritten.
-2. Die vom Regierungsrat jährlich festgelegte Anpassungssumme wird
-im Verhältnis der individuellen Differenz zwischen Besoldung Ende
-2003 und Zielwert auf alle Lehrkräfte verteilt. Die maximale Anpassung pro Jahr und Person umfasst ein Viertel dieser Differenz.
-3. Lohnerhöhungen im Rahmen dieser Überführung gelten als individuelle Besoldungserhöhungen im Sinne von § 12 der Verordnung
 
-1/2007
+2/2007
 
-413.141
+Aufhebung
+bisherigen
+Rechtes
 
 Übergangsrecht
 
@@ -1391,6 +1386,12 @@ im Verhältnis der individuellen Differenz zwischen Besoldung Ende
 413.141
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
+1.
+
+2.
+
+3.
 
 4.
 
@@ -1403,6 +1404,16 @@ Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 Änderungen per
 1. Januar 2006
 
+Unter Vorbehalt der Genehmigung durch den Grossen Rat legt der
+Regierungsrat bis 2007 jährlich mit dem Budget den zur Verfügung
+stehenden Anpassungsbetrag für die Überführung der Besoldungen
+aus den Lohnklassen in die Lohnbänder fest, erstmals per 1. Januar
+2004. Die Bereitstellung der Anpassungsbeträge bezweckt die Angleichung des Besoldungsstandes per Ende 2003 an die Anfang 2004
+festgelegten Zielwerte in vier Schritten.
+Die vom Regierungsrat jährlich festgelegte Anpassungssumme wird
+im Verhältnis der individuellen Differenz zwischen Besoldung Ende
+2003 und Zielwert auf alle Lehrkräfte verteilt. Die maximale Anpassung pro Jahr und Person umfasst ein Viertel dieser Differenz.
+Lohnerhöhungen im Rahmen dieser Überführung gelten als individuelle Besoldungserhöhungen im Sinne von § 12 der Verordnung
 des Grossen Rates über die Besoldung des Staatspersonals 1), die ordentlichen individuellen Besoldungsanpassungen nach § 11 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals
 bleiben vorbehalten.
 Lehrkräfte, die vor 2007 beim Bildungszentrum für Gesundheit eintreten, werden gemäss bisherigem System eingestuft, unter Hinzurechnung der Differenz, die ihnen bei einer Anstellung auf Ende 2003
@@ -1420,38 +1431,51 @@ Personen mit einer Mehrfachanstellung und einem Beschäftigungsgrad
 über den Grenzen von § 8a haben eine Reduktion auf das zulässige Mass
 in der Regel bis 30. Juni 2006 einzuleiten. Kommen sie dieser Verpflichtung nicht nach, kann der Kanton die Kündigung einer Teilbeschäftigung
 mit einer Kündigungsfrist von einem Monat aussprechen.
-2
-Die Länge von Sperrfristen nach § 26 Absatz 3, die im Januar 2006 offen
-sind, richtet sich nach bisherigem Recht.
-§ 73 3)
-
-Inkraftsetzung
-
-§ 74
-1
-Diese Verordnung tritt für die Mittelschullehrkräfte am 1. Juni 2004, für
-die Berufsschullehrkräfte am 1. August 2005 in Kraft.
-2
-Das Departement nimmt für Lehrkräfte, die in beiden Bereichen tätig
-sind, die erforderlichen Detailanpassungen im Übergang vor.
 
 1) 177.22
 2) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
 
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
-3) Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite
-1200 ff.
 
 26
 
-1/2007
+2/2007
+
+Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
+413.141
+
+Die Länge von Sperrfristen nach § 26 Absatz 3, die im Januar 2006 offen
+sind, richtet sich nach bisherigem Recht.
+2
+
+§ 73 1)
+§ 74
+Diese Verordnung tritt für die Mittelschullehrkräfte am 1. Juni 2004, für
+die Berufsschullehrkräfte am 1. August 2005 in Kraft.
+2
+Das Departement nimmt für Lehrkräfte, die in beiden Bereichen tätig
+sind, die erforderlichen Detailanpassungen im Übergang vor.
+1
+
+Inkraftsetzung
+
+1) Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite
+
+1200 ff.
+
+2/2007
+
+27
 
 413.141
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
 Anhang 1
+
+1)
 
 Einreihung der Lehrkräfte an den Thurgauer Berufsschulen
 Hauptlehrkräfte
@@ -1493,18 +1517,22 @@ Berufsmaturitätsschule, Kaufmännische Berufsfachschule
 (exklusive Turnen
 und IKA), Detailhandel (Handelsrecht und Rechnungswesen)
 
-Ohne anrechenbaren
-Abschluss
-
-1/2007
-
 Lehrbeauftragte 1
 
 6
 
+Ohne anrechenbaren
+Abschluss
+
 5
 
-27
+1) Fassung gemäss RRV vom 3. April 2007 betreffend die Änderung der RRV über
+
+die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
+
+28
+
+2/2007
 
 413.141
 
@@ -1538,6 +1566,10 @@ Sprachunterricht)
 Abschluss Fachhochschule
 oder höhere Fachschule
 ohne SIBP-Diplom
+Ohne anrechenbaren
+Abschluss
+
+2/2007
 
 Hauptlehrkräfte
 
@@ -1553,14 +1585,9 @@ Lehrbeauftragte 2
 
 Lehrbeauftragte 1
 
-Ohne anrechenbaren
-Abschluss
-
-28
-
 4
 
-1/2007
+29
 
 413.141
 
@@ -1590,20 +1617,28 @@ Lehrbeauftragte 2
 
 5–6
 
+Lehrbeauftragte 1
+
 Ohne anrechenbaren
 Abschluss
-Hauswirtschaft alle
-Stufen
+Brückenangebote
+
+30
 
 4
 
-Erforderlicher Abschluss:
+Patent als Oberstufenlehrkraft
+
+6
+
+5
+
 SIBP-Lehrdiplom für
 Hauswirtschaft
 
-7
-
 6
+
+5
 
 Patent als Lehrkraft für
 Hauswirtschaft
@@ -1612,13 +1647,24 @@ Hauswirtschaft
 
 4
 
-Ohne anrechenbaren
-Abschluss
+Patent als Primarlehrkraft,
+Abschluss Fachhochschule
+oder höhere Fachschule
+ohne SIBP-Diplom
+
+4
+
+Ohne anrechenbaren Abschluss
+
+1–3
+
+2/2007
+
+413.141
+
+Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
+
 Turnen alle Stufen
-
-1/2007
-
-3
 
 Erforderlicher Abschluss:
 Eidgenössisches Turn- und
@@ -1638,11 +1684,11 @@ Sportlehrerdiplom I
 Ohne anrechenbaren
 Abschluss
 
-Lehrbeauftragte 1
+2/2007
 
 3
 
-29
+31
 
 413.141
 
@@ -1718,9 +1764,9 @@ Studenten
 
 2005.
 
-30
+32
 
-1/2007
+2/2007
 
 413.141
 
@@ -1747,7 +1793,7 @@ Lehrpatent für Textilarbeit/
 Werken und Hauswirtschaft
 Fähigkeitsausweis für Berufe
 
-1/2007
+2/2007
 
 Hauptlehrkräfte
 
@@ -1774,7 +1820,7 @@ Studenten
 
 2
 
-31
+33
 
 413.141
 
@@ -1833,6 +1879,6 @@ Sonderzone
 
 *Diese Beträge basieren auf dem Indexstand von 109,2 (Basis 1993).
 
-32
+34
 
-1/2007
+2/2007
