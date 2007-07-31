@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2006-08-21"
-source: "https://zh.odat.ch/cc/175.2-055.html"
+version: "2007-08-01"
+source: "https://zh.odat.ch/cc/175.2-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -555,7 +555,7 @@ Für Beschwerde, Rekurs und Revision sowie für deren Wirkung, Verfahren und Ent
 
 ###### § 74 I. Beschwerde – 1. Anfechtbare Anordnungen
 
-<sup>1</sup> Mit Beschwerde können personalrechtliche Anordnungen des Regierungsrates, der obersten kantonalen Gerichte, des Bildungsrates, des Kirchenrats und der römisch-katholischen Zentralkommission, der Ombudsperson, des Leiters der Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen anderer Organe angefochten werden.[^36]
+<sup>1</sup> Mit Beschwerde können personalrechtliche Anordnungen des Regierungsrates, der obersten kantonalen Gerichte, des Universitätsrates, des Fachhochschulrates, des Kirchenrates und der römisch-katholischen Zentralkommission, der Ombudsperson, des Leiters der Finanzkontrolle sowie erstinstanzliche Rekursentscheide über personalrechtliche Anordnungen anderer Organe angefochten werden.[^36]
 
 <sup>2</sup> Die Beschwerde ist unzulässig in Disziplinarsachen sowie gegen Anordnungen und Rekursentscheide über die Begründung von Dienstverhältnissen und die Einreihung und Beförderung in Besoldungsklassen und -stufen.
 
@@ -837,7 +837,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^33]: Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57, 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
 [^34]: §§ 95–103 und 121–200 des Gerichtsverfassungsgesetzes vom 13. Juni 1976 (LS 211.1).
 [^35]: LS 631.1; LS 632.1.
-[^36]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^36]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 [^37]: Fassung gemäss G vom 29. November 1998 (OS 55, 71). In Kraft seit 1. Juli 1999 (OS 55, 231).
 [^38]: Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49, 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
 [^39]: Eingefügt durch G Aufgabenteilung und Lastenausgleich (Trägerschaft der Berufsschulen) vom 2. Dezember 1984 (OS 49, 232). In Kraft seit 1. Januar 1986 (OS 49, 404).
