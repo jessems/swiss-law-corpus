@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/67963/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13250"
 format: "pdf"
 ---
@@ -227,15 +227,8 @@ Art. 12
 
 Alpwirtschaft
 
-Der
-Kanton
-fördert
-insbesondere
-durch
-Beratung
-und
-Strukturverbesserungsmassnahmen eine sachgerechte, umweltschonende
-und nachhaltige Bewirtschaftung der Alpen.
+Der Kanton fördert insbesondere durch Beratung und Strukturverbesserungsmassnahmen eine sachgerechte, umweltschonende und
+nachhaltige Bewirtschaftung der Alpen.
 Art. 13
 
 Qualität
@@ -429,25 +422,29 @@ Gebühren
 1
 
 Die Vollzugsorgane erheben für ihre Tätigkeit im Rahmen des Allgemeinen
-Gebührengesetzes14 Gebühren. Vorbehalten bleiben bundesrechtliche
-Gebührenansätze bzw. Gebührenbefreiungen.15
+Gebührengesetzes14
+bzw.
+der
+Verwaltungsverfahrensverordnung15
+Gebühren. Vorbehalten bleiben bundesrechtliche Gebührenansätze bzw.
+Gebührenbefreiungen.16
 2
 
 Gebühren, die im Zusammenhang mit der Ausrichtung
 Direktzahlungen stehen, können mit diesen verrechnet werden.
-Art. 27
 
 von
+
+Landwirtschaftsgesetz
+
+Art. 27
+
+921.1
 
 Einsichts- und Zutrittsrecht
 
 Wer öffentliche Mittel nach diesem Gesetz beansprucht oder erhalten hat,
 hat den zuständigen Behörden und Kontrollorganen alle erforderlichen
-
-Landwirtschaftsgesetz
-
-921.1
-
 Unterlagen offen zu legen und Kontrollen auf den Betrieben und im Feld
 zuzulassen.
 Art. 28
@@ -463,7 +460,7 @@ Art. 29
 
 1
 
-Art. 1 Abs. 2 der Vollziehungsverordnung zum eidgenössischen Gewässerschutzgesetz vom 27. Februar 197616 wird wie folgt ergänzt:
+Art. 1 Abs. 2 der Vollziehungsverordnung zum eidgenössischen Gewässerschutzgesetz vom 27. Februar 197617 wird wie folgt ergänzt:
 2
 Er ist insbesondere zuständig für:
 h. den Erlass von Ausführungsbestimmungen über den Gewässerschutz
@@ -471,22 +468,14 @@ in der Landwirtschaft.
 2
 
 Die Verordnung über die Berufsbildung des Landwirts und der Bäuerin vom
-30. Juni 197817 wird wie folgt geändert:
+30. Juni 197818 wird wie folgt geändert:
 a. Art. 1 Bst. c wird aufgehoben.
 b. Art. 3 Zuständiges Departement
 Das zuständige Departement vollzieht die Vorschriften über die
 Berufsbildung des Landwirts und der Bäuerin, sofern weder Bundesrecht
 noch kantonales Recht ausdrücklich eine andere Behörde oder
 Amtsstelle als zuständig bezeichnen.
-c. Art. 4 Abs. 2
-2
-Die Aufsichtskommission überwacht die gesamte Ausbildung der
-Landwirte und der Bäuerinnen. Sie überwacht im Besonderen:
-a. die landwirtschaftliche Berufslehre,
-b. die landwirtschaftliche Berufsschule und Fachschule,
-c. die Ausbildung der Bäuerin,
-d. die Weiterbildungskurse,
-e. die Prüfungen.
+c. ...19
 d. Art. 12 bis 14a werden aufgehoben.
 Art. 30
 
@@ -494,57 +483,59 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a. das Gesetz über die Investitionshilfe und Betriebshilfe in der
-Landwirtschaft vom 12. Mai 196318;
+Landwirtschaft vom 12. Mai 196320;
 b. die Vollzugsbestimmungen zum Gesetz über die Investitionskredite und
-Betriebshilfe in der Landwirtschaft vom 10. Juni 196319;
+Betriebshilfe in der Landwirtschaft vom 10. Juni 196321;
 c. die Vollziehungsverordnung über Bewirtschaftungsbeiträge an die
-Landwirtschaft vom 24. Oktober 199120;
+Landwirtschaft vom 24. Oktober 199122;
 d. die Verordnung betreffend die Beitragsleistung an die Anschaffung
-landwirtschaftlicher Maschinen vom 23. April 196421;
+landwirtschaftlicher Maschinen vom 23. April 196423;
 e. die Verordnung über Beiträge an Hofdüngeranlagen im Talgebiet und in
-der voralpinen Hügelzone vom 23. April 198722;
+der voralpinen Hügelzone vom 23. April 198724;
 f. der Landsgemeindebeschluss über die Krediterteilung für die Ausrichtung
 von Kantonsbeiträgen an die Kosten der Anschaffung landwirtschaftlicher
-Maschinen in Berggebieten vom 30. April 197223;
+Maschinen in Berggebieten vom 30. April 197225;
 g. die Verordnung betreffend die Unfallversicherung und Unfallverhütung in
-der Landwirtschaft vom 27. Oktober 195524;
+der Landwirtschaft vom 27. Oktober 195526;
 h. die Verordnung über die Staatsbeiträge an Bodenverbesserungen und
-landwirtschaftliche Hochbauten (Kantonale Bodenverbesserungsverordnung) vom 15. Oktober 197625;
-i. das Gesetz über die Förderung der Tierzucht vom 27. Mai 196226;
+landwirtschaftliche Hochbauten (Kantonale Bodenverbesserungsverordnung) vom 15. Oktober 197627;
+i. das Gesetz über die Förderung der Tierzucht vom 27. Mai 196228;
+k. die Vollziehungsverordnung zum Gesetz über die Förderung der
+Tierzucht (Tierzuchtverordnung) vom 26. Januar 197929;
+l. die Ausführungsbestimmungen über die Förderung des Viehabsatzes
+vom 29. November 199430;
 
 Landwirtschaftsgesetz
 
 921.1
 
-k. die Vollziehungsverordnung zum Gesetz über die Förderung der
-Tierzucht (Tierzuchtverordnung) vom 26. Januar 197927;
-l. die Ausführungsbestimmungen über die Förderung des Viehabsatzes
-vom 29. November 199428;
 m. die Verordnung über den milchwirtschaftlichen Kontroll- und
-Beratungsdienst vom 24. Oktober 197429;
+Beratungsdienst vom 24. Oktober 197431;
 n. die Vollziehungsverordnung zum Bundesgesetz über das bäuerliche
-Bodenrecht vom 16. Dezember 199330;
+Bodenrecht vom 16. Dezember 199332;
 o. die
 Vollziehungsverordnung
 zum
 Bundesgesetz
 über
 die
-landwirtschaftliche Pacht vom 21. November 198631;
+landwirtschaftliche Pacht vom 21. November 198633;
 p. die Verordnung über den Verkauf giftiger Pflanzenschutzmittel vom
-29. April 194232;
+29. April 194234;
 q. der Regierungsratsbeschluss betreffend den Vollzug der Vorschriften des
-Bundes über den Pastmilchverkauf vom 12. Juli 196533.
+Bundes über den Pastmilchverkauf vom 12. Juli 196535.
 Art. 31
 
 Inkrafttreten
 
 1
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.34 Es
+
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.36 Es
 unterliegt dem fakultativen Referendum.
 2
+
 Dieses Gesetz ist dem eidgenössischen Volkswirtschaftsdepartement zur
-Kenntnis zu bringen.35
+Kenntnis zu bringen.37
 
 1
 
@@ -582,12 +573,16 @@ Kenntnis zu bringen.35
 33
 34
 35
+36
+37
 
 ABl 2001, 109; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das
 Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005,
-553)
+553), und das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420)
 SR 910.1
 SR 211.412.11
 GDB 101
@@ -607,9 +602,11 @@ Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Art. 25 durch das Eidgenössische Justiz- und Polizeidepartement genehmigt am
 28. Mai 2001
 GDB 643.1
-Geändert durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. I.4.)
+GDB 133.21
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 18.)
 LB XV, 328, XVII, 8, XVIII, 125
 LB XVI, 180, und XXII, 235
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 18.)
 LB XI, 28
 LB XI, 44
 LB XXI, 319
