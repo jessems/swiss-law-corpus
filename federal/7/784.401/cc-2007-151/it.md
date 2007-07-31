@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070401-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1071,7 +1071,7 @@ dell’emittente e se del caso le fissa nuovamente.
 
 16
 
-Nuovo testo giusta il n. I dell’O del 4 lug. 2007 (RU 2007 3555).
+Nuovo testo giusta il n. I dell'O del 4 lug. 2007 (RU 2007 3555).
 
 Radiotelevisione – O
 
@@ -1597,7 +1597,7 @@ c.
 
 Categoria III:
 
-51 o più apparecchi di ricezione.8
+più di 51 apparecchi di ricezione.
 
 Art. 59
 
@@ -1607,10 +1607,6 @@ Importo del canone
 1 Il canone mensile per la ricezione privata, esclusa l’imposta sul valore aggiunto,
 
 ammonta a:
-
-8
-
-24
 
 franchi
 
@@ -1626,16 +1622,12 @@ per la ricezione televisiva
 
 23.84
 
-RU 2007 4289
-
-784.401
-
-Radiotelevisione – O
-
 2 Il canone mensile per la ricezione nell’ambito dell’attività professionale, esclusa
 
 l’imposta sul valore aggiunto, ammonta a:
 franchi
+
+24
 
 a.
 
@@ -1648,6 +1640,10 @@ b.
 per la ricezione televisiva
 
 31.59
+
+784.401
+
+Radiotelevisione – O
 
 3 Il canone mensile per la ricezione per utilizzo commerciale, esclusa l’imposta sul
 
@@ -1724,13 +1720,7 @@ esazione forzata giustificata
 2 L’organo di riscossione del canone ne informa previamente per scritto le persone
 
 sottoposte all’obbligo di pagare il canone.
-
-25
-
-784.401
 Art. 63
-
-Telecomunicazioni
 
 Esenzione dall’obbligo di pagare il canone
 e dall’obbligo di annuncio
@@ -1742,11 +1732,17 @@ a.
 le persone domiciliate all’estero che soggiornano in Svizzera al massimo
 90 giorni durante un anno civile o 90 giorni senza interruzione;
 
+25
+
+784.401
+
+Telecomunicazioni
+
 b.
 
 gli ospiti delle case di cura che abbisognano di cure corrispondenti al terzo o
 quarto livello conformemente agli articoli 9 capoverso 4 e 9a capoverso 2
-dell’ordinanza del DFI del 29 settembre 19959 sulle prestazioni;
+dell’ordinanza del DFI del 29 settembre 19958 sulle prestazioni;
 
 c.
 
@@ -1771,7 +1767,7 @@ Esenzione su domanda dall’obbligo di pagare il canone
 
 domanda scritta, l’organo di riscossione del canone esenta dall’obbligo di
 pagare il canone i beneficiari di rendite AVS o AI che ricevono prestazioni annue
-secondo l’articolo 3 capoverso 1 lettera a della legge federale del 19 marzo 196510
+secondo l’articolo 3 capoverso 1 lettera a della legge federale del 19 marzo 19659
 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e
 l’invalidità e presentano una decisione passata in giudicato relativa al diritto alle
 prestazioni complementari.
@@ -1795,19 +1791,12 @@ Organo di riscossione del canone
 
 di riscuotere il canone. La designazione ufficiale di tale organo è «Ufficio svizzero
 di riscossione dei canoni radiotelevisivi».
+2 L’organo di riscossione del canone è incaricato di svolgere i seguenti compiti:
+
+8
 9
-10
 
 26
-
-RS 832.112.31
-RS 831.30
-
-Radiotelevisione – O
-
-784.401
-
-2 L’organo di riscossione del canone è incaricato di svolgere i seguenti compiti:
 
 a.
 
@@ -1821,6 +1810,12 @@ forzate;
 c.
 
 procedere in via d’esecuzione forzata contro i debitori in mora;
+RS 832.112.31
+RS 831.30
+
+Radiotelevisione – O
+
+784.401
 
 d.
 
@@ -1846,7 +1841,7 @@ Accesso ai dati
 
 1 Il trattamento dei dati da parte dell’organo di riscossione del canone e la relativa
 
-sorveglianza sono retti dalle disposizioni della legge federale del 19 giugno 199211
+sorveglianza sono retti dalle disposizioni della legge federale del 19 giugno 199210
 sulla protezione dei dati, per quanto applicabili agli organi federali.
 2 L’organo di riscossione del canone, nell’ambito dei compiti di cui all’articolo 65
 capoverso 2, può:
@@ -1877,8 +1872,14 @@ Conti e vigilanza
 1 L’organo di riscossione del canone tiene un conto indipendente dei proventi del
 
 canone e delle spese risultanti dall’esame degli annunci e dalla riscossione del
+canone. Eventuali altre attività devono essere separate contabilmente dalla riscossione del canone.
+2 L’organo
 
-11
+di riscossione del canone consente all’Ufficio federale di consultare
+gratuitamente tutti i documenti necessari per svolgere la sua attività di vigilanza. Tra
+questi figura in particolare la contabilità dei conteggi.
+
+10
 
 RS 235.1
 
@@ -1887,13 +1888,6 @@ RS 235.1
 784.401
 
 Telecomunicazioni
-
-canone. Eventuali altre attività devono essere separate contabilmente dalla riscossione del canone.
-2 L’organo
-
-di riscossione del canone consente all’Ufficio federale di consultare
-gratuitamente tutti i documenti necessari per svolgere la sua attività di vigilanza. Tra
-questi figura in particolare la contabilità dei conteggi.
 
 3 Il conteggio annuo del canone deve essere presentato per approvazione all’Ufficio
 
@@ -1941,16 +1935,17 @@ Fornitura del segnale per la sintesi
 
 prima diffusione o dei diritti d’esclusiva mettono senza indugio il segnale a disposizione di altre emittenti che ne fanno domanda per allestire una sintesi. La domanda
 deve essere presentata al più tardi 48 ore prima dell’avvenimento.
+2 L’emittente terza assume i costi causati dall’accesso al segnale. Questi costi com-
+
+prendono le spese per gli oneri tecnici e in materia di personale, nonché un indennizzo per i costi supplementari connessi alla concessione del diritto alla sintesi.
+
 28
 
 Radiotelevisione – O
 
-784.401
-
-2 L’emittente terza assume i costi causati dall’accesso al segnale. Questi costi com-
-
-prendono le spese per gli oneri tecnici e in materia di personale, nonché un indennizzo per i costi supplementari connessi alla concessione del diritto alla sintesi.
 Art. 71
+
+784.401
 
 Libero accesso ad avvenimenti di grande importanza sociale
 (art. 73 cpv. 1 LRTV)
@@ -2138,14 +2133,14 @@ Applicabilità dell’ordinanza generale sugli emolumenti
 (art. 100 LRTV)
 
 Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre
-200412 sugli emolumenti.
+200411 sugli emolumenti.
 
 Titolo ottavo: Disposizioni finali
 Art. 81
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 199713 sulla radiotelevisione è abrogata.
+L’ordinanza del 6 ottobre 199712 sulla radiotelevisione è abrogata.
 Art. 82
 
 Disposizione transitoria
@@ -2160,8 +2155,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
+11
 12
-13
 
 32
 
@@ -2172,7 +2167,7 @@ RS 172.041.1
 Radiotelevisione – O
 
 784.401
-Allegato 114
+Allegato 113
 (art. 38 lett. a)
 
 Emittenti radiofoniche con mandato di prestazioni;
@@ -2227,9 +2222,9 @@ mobile. Valgono anche per la ricezione stazionaria e quella portatile.
 
 zioni. Suddivide la qualità di ricezione in cinque livelli: molto buona, buona, sufficiente, insufficiente, molto insufficiente.
 
-14
+13
 
-Introdotto dal n. II cpv. 1dell’O del 4 lug. 2007 (RU 2007 3555).
+Introdotto dal n. II cpv. 1dell'O del 4 lug. 2007 (RU 2007 3555).
 
 33
 
@@ -2964,7 +2959,7 @@ A2 Monte Ceneri – Chiasso
 
 Radiotelevisione – O
 
-Allegato 215
+Allegato 214
 (art. 38 lett. b)
 
 Emittenti televisive regionali con partecipazione al canone;
@@ -2995,7 +2990,7 @@ nelle seguenti zone di copertura:
 
 2.
 
-15
+14
 
 Regione Ginevra
 Zona di copertura:
@@ -3014,7 +3009,7 @@ conto delle caratteristiche politiche, economiche e
 culturali di questa regione. Il programma deve essere
 prodotto nel Cantone stesso.
 
-Introdotto dal n. II cpv. 1 dell’O del 4 lug. 2007 (RU 2007 3555).
+Introdotto dal n. II cpv. 1 dell'O del 4 lug. 2007 (RU 2007 3555).
 
 45
 
@@ -3143,7 +3138,7 @@ su linee e in digitale via etere
 
 Telecomunicazioni
 
-Allegato 316
+Allegato 315
 (art. 52 cpv. 2)
 
 Elenco dei programmi esteri che devono essere diffusi su linea
@@ -3179,7 +3174,7 @@ Rai Uno
 Nella lingua della rispettiva regione linguistica:
 –
 
-16
+15
 
 48
 
