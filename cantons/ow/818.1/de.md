@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.1"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/68167/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/68168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13293"
 format: "pdf"
 ---
@@ -45,7 +45,6 @@ Tierkrankheiten, auch wenn diese in Art. 2 bis 4 TSV nicht genannt sind, die
 Vorschriften der Tierseuchengesetzgebung vorübergehend ganz oder
 teilweise als anwendbar erklären und die Entschädigung für Tierverluste
 ergänzend zu diesem Gesetz regeln.
-
 3
 
 Er ist überdies zuständig:
@@ -129,26 +128,23 @@ Art. 5
 Nichtamtliche Tierärzte und Tierärztinnen
 
 1
-
 Die nichtamtlichen praktizierenden Tierärzte und Tierärztinnen sind
 verpflichtet, alle tierseuchenpolizeilichen Aufträge des Kantonstierarztes
 oder der Kantonstierärztin auszuführen.
-
 2
 
 Sie handeln dabei in amtlicher Funktion.
 
 Art. 6
-1
 
 Bieneninspektor oder Bieneninspektorin
 
+1
 Der Bieneninspektor oder die Bieneninspektorin vollzieht unter Leitung des
 Kantonstierarztes oder der Kantonstierärztin die Vorschriften zur
 Bekämpfung der Bienenseuchen.
 
 Einführungsgesetz zum Tierseuchengesetz
-
 2
 
 818.1
@@ -167,27 +163,24 @@ Schätzungen im Rahmen der Tierseuchengesetzgebung vor.
 die
 
 2
-
 Wählbar sind Personen, die auf Grund der beruflichen Ausbildung oder
 Tätigkeit die notwendigen Kenntnisse über landwirtschaftliche Nutztiere
 besitzen.
+
 Art. 8
 
 Einwohnergemeinden
 
 1
-
 Die Einwohnergemeinden haben die angeordneten tierseuchenpolizeilichen Massnahmen zu überwachen und im Rahmen ihrer Möglichkeiten
 dafür zu sorgen, dass das für deren Durchführung erforderliche Personal
 und Material zur Verfügung steht (Art. 295 Abs. 4 TSV).
-
 2
 
 Sie vollziehen die ihnen durch die Vorschriften des Bundes und des
 Kantons übertragenen Aufgaben, insbesondere bei der Durchführung der
 Viehmärkte, bei der Tierkörperbeseitigung und bei der Bekämpfung von
 Tierseuchen.
-
 3
 
 Sie bestimmen einen Wasenmeister oder eine Wasenmeisterin sowie die
@@ -218,24 +211,9 @@ Die Registrierung und Kennzeichnung von Tieren richtet sich nach den
 Bestimmungen der Tierseuchengesetzgebung und nach den Weisungen des
 Kantonstierarztes oder der Kantonstierärztin über die Kennzeichnung der
 einzelnen Tierarten.
-Art. 12
-
-Hundekontrollmarke
-
-1
-
-Die Hundekontrollmarke ist jährlich bei der vom Einwohnergemeinderat
-bezeichneten Stelle zu lösen (Art. 11 Abs. 2 TSV).
-
-2
-
-Die Höhe der Gebühr wird durch den Regierungsrat in Ausführungsbestimmungen festgelegt. Der Gebührenertrag fällt in die Tierseuchenkasse.
-
-Einführungsgesetz zum Tierseuchengesetz
+Art. 1212
 
 Art. 13
-
-818.1
 
 Tiertransporte
 
@@ -244,12 +222,15 @@ Tiertransporte
 Das für den Strassenverkehr zuständige Amt prüft Strassenfahrzeuge für
 den regelmässigen Transport von Klauentieren nach Art. 25 Abs. 1 TSV und
 entscheidet über deren Zulassung.
-
 2
-
 Die Kantonspolizei und die übrigen Organe der Tierseuchenpolizei
 überprüfen die Transportmittel stichprobenweise.
+
+Einführungsgesetz zum Tierseuchengesetz
+
 Art. 14
+
+818.1
 
 Veranstaltungen
 
@@ -258,12 +239,11 @@ Veranstaltungen
 Viehmärkte, Viehausstellungen, Auktionen sowie ähnliche Veranstaltungen
 mit Tieren sind dem Kantonstierarzt oder der Kantonstierärztin spätestens
 zwei Wochen vor deren Durchführung schriftlich zu melden (Art. 27 TSV).
-
 2
-
 Der Kantonstierarzt oder die Kantonstierärztin kann Tierärzte und
 Tierärztinnen zur Überwachung der Veranstaltungen beiziehen. Die Kosten
 gehen zu Lasten der Tierseuchenkasse.
+
 Art. 15
 
 Viehhandel
@@ -272,7 +252,6 @@ Viehhandel
 
 Für den Viehhandel gelten die Bestimmungen des Viehhandelskonkordats
 und der Tierseuchengesetzgebung.
-
 2
 
 Die Viehhandelskontrollhefte sind von den Viehhändlern
@@ -296,7 +275,7 @@ Entsorgung der tierischen Abfälle
 1
 
 Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung
-tierischer Abfälle12, die nicht durch die Inhaber oder Inhaberinnen selbst
+tierischer Abfälle13, die nicht durch die Inhaber oder Inhaberinnen selbst
 entsorgt werden dürfen, sind durch diese in eine Tierkörpersammelstelle zu
 bringen. Ausgenommen davon sind tote Tiere mit einem Gewicht von mehr
 als 200 kg, die direkt ab Ort entsorgt werden.
@@ -305,37 +284,28 @@ als 200 kg, die direkt ab Ort entsorgt werden.
 Die zweckdienliche Tierkörperbeseitigung obliegt den Einwohnergemeinden, soweit dieses Gesetz nicht einzelne Befugnisse ausdrücklich
 dem Kanton zuweist. Die Einwohnergemeinden können sich zu einem
 öffentlich-rechtlichen Gemeindeverband zusammenschliessen.
-
 3
-
 Die Schlacht- und Verarbeitungsbetriebe weisen dem Kantonstierarzt oder
 der Kantonstierärztin die langfristig gesicherte Entsorgung der tierischen
 Abfälle nach (Art. 16 VETA).
+
 Art. 17
 
 Sammelstellen
 
 1
-
 Jede Einwohnergemeinde betreibt und unterhält eine Sammelstelle für
 tierische Abfälle. Über Ausnahmen entscheidet das zuständige
 Departement.
-
 2
 
 Die Einwohnergemeinden bzw. der Gemeindeverband betreiben und
 unterhalten eine regionale Tierkörpersammelstelle.
-
 3
 
 Die zu verbrennenden gefährlichen tierischen Abfälle sind in den
 Sammelstellen getrennt von den übrigen tierischen Abfällen, wie Schlachtund Metzgereiabfällen oder Knochen, abzuliefern und zu lagern.
-
-Einführungsgesetz zum Tierseuchengesetz
-
 Art. 18
-
-818.1
 
 Kosten
 
@@ -343,12 +313,15 @@ Kosten
 
 Der Inhaber oder die Inhaberin der tierischen Abfälle trägt grundsätzlich die
 Kosten der Entsorgung (Art. 22 VETA).
-
 2
 
 Jede Einwohnergemeinde trägt die Kosten für den Bau und Unterhalt der
 Gemeindesammelstelle und beteiligt sich an den Aufwendungen des
 Gemeindeverbandes nach Massgabe der Wohnbevölkerung.
+
+Einführungsgesetz zum Tierseuchengesetz
+
+818.1
 
 3
 
@@ -359,14 +332,12 @@ b. kann auf die Überwälzung der Entsorgungskosten auf den Inhaber oder
 die Inhaberin der tierischen Abfälle verzichten, soweit dies im öffentlichen
 Interesse liegt oder aus der Überwälzung ein unverhältnismässiger
 administrativer Aufwand entsteht.
-
 4
 
 Die Tierseuchenkasse trägt:
 a. die Bereitstellungskosten für Transport und Vernichtung,
 b. die Entsorgungskosten für die aus seuchenpolizeilichen Gründen
 beschlagnahmten gefährlichen tierischen Abfälle (Art. 3 VETA).
-
 5
 
 Die Aufteilung der Kosten nach Bereitstellung und Entsorgung ab
@@ -402,22 +373,15 @@ Art. 22
 Seuchenbekämpfung
 
 1
-
 Im Seuchenfall sind erkrankte und verdächtige Tiere nach Anordnung des
 Kantonstierarztes oder der Kantonstierärztin zu behandeln, zu schlachten
 oder zu töten und unschädlich zu beseitigen.
-
 2
 
 Bei hochansteckenden Seuchen kann der Kantonstierarzt oder die
 Kantonstierärztin spezialisierte Unternehmen mit der Reinigung und
 Desinfektion beauftragen.
-
-Einführungsgesetz zum Tierseuchengesetz
-
 Art. 23
-
-818.1
 
 Zusätzliche Massnahmen
 
@@ -427,7 +391,12 @@ bei:
 a. der Brucellose der Widder nach Art. 235 TSV,
 b. der ansteckenden Pferdemetritis nach Art. 242 Abs. 3 Bst. b TSV,
 c. den Lungenentzündungen der Schweine nach Art. 246 bis 248 TSV.
+
+Einführungsgesetz zum Tierseuchengesetz
+
 Art. 24
+
+818.1
 
 Seuchen des Wildes und der Fische
 
@@ -437,7 +406,6 @@ Treten beim Wild oder bei Fischen Seuchen oder Krankheiten auf, die
 staatlichen Bekämpfungsmassnahmen unterliegen, trifft der Kantonstierarzt
 oder die Kantonstierärztin die seuchenpolizeilichen Massnahmen nach
 Absprache mit den für die Jagd- und Fischerei zuständigen Amtsstellen.
-
 2
 
 Verantwortlich für die Durchführung dieser Massnahmen sind die für Jagdund Fischerei zuständigen Amtsstellen.
@@ -451,23 +419,18 @@ Die Schätzung von Tieren der Rindergattung nehmen Schätzungsexperten
 und Schätzungsexpertinnen vor. Für die Schätzung anderer Tierarten kann
 das zuständige Departement Fachleute beiziehen. Bienenschäden sind
 durch den Bieneninspektor oder die Bieneninspektorin zu schätzen.
-
 2
 
 Die Schätzung wird auf Anordnung des Kantonstierarztes oder der
 Kantonstierärztin durchgeführt.
-
 3
 
 Die Schätzung erfolgt in Anwesenheit des Tiereigentümers oder der
 Tiereigentümerin oder einer bevollmächtigten Vertretung.
-
 4
-
 Das Ergebnis der Schätzung ist sogleich schriftlich bekanntzugeben und
 das Protokoll bei Annahme der Schätzung durch den Tiereigentümer oder
 die Tiereigentümerin zu unterzeichnen.
-
 5
 
 Das Schätzungsverfahren
@@ -514,14 +477,9 @@ Beiträge von Kanton und Einwohnergemeinden
 Der Kanton und die Einwohnergemeinden haben je gleich grosse Beiträge
 zu Gunsten der Tierseuchenkasse zu leisten. Bei einem Fondsbestand über
 Fr. 250 000.– wird mit der Beitragsleistung ausgesetzt.
-
 2
 
 Der Kantonsrat legt deren Höhe fest.
-
-Einführungsgesetz zum Tierseuchengesetz
-
-818.1
 
 3
 
@@ -536,10 +494,15 @@ In die Tierseuchenkasse fallen:
 a. die Kantons- und Gemeindebeiträge gemäss Art. 27 dieses Gesetzes,
 b. die Beiträge der Tiereigentümer und Tiereigentümerinnen gemäss Art. 31
 dieses Gesetzes,
+
+Einführungsgesetz zum Tierseuchengesetz
+
+818.1
+
 c. der Gebührenertrag der Hundekontrollmarken gemäss Art. 12 dieses
 Gesetzes,
 d. die Bussen aus dem Vollzug der Tierseuchengesetzgebung und die
-Erträge aus dem Vollzug des Viehhandelskonkordats,13
+Erträge aus dem Vollzug des Viehhandelskonkordats,14
 e. die Zinsen,
 f. die Bundesbeiträge an die Tierseuchenbekämpfung.
 Art. 29
@@ -558,13 +521,11 @@ e. die Aus- und Weiterbildung des seuchenpolizeilichen Personals,
 f. die Verwaltungskosten für die Tierseuchenbekämpfung,
 g. die Kantonsbeiträge an die Durchführung von Gesundheitsdiensten und
 die Erstellung von Tierkörperbeseitigungsanlagen.
-
 2
 
 Der Regierungsrat bestimmt, in welchem Umfang die Kosten der
 seuchenpolizeilichen Massnahmen durch die Tierseuchenkasse zu tragen
 sind.
-
 3
 
 Die Kosten der seuchenpolizeilichen Massnahmen im Zusammenhang mit
@@ -584,17 +545,15 @@ b. bei zu bekämpfenden Tierseuchen gemäss Art. 4 TSV richten sich die
 Entschädigungen nach den Bestimmungen der TSV;
 c. bei Faulbrut und Sauerbrut der Bienen sowie Salmonellose der Rinder
 richtet sich die Entschädigung nach Art. 32 Abs. 1 TSG.
-
 2
-
 Die Entschädigungen betragen unter Anrechnung des Verwertungserlöses
 90 Prozent des Schätzungswertes.
-Art. 31
 
-1
+Art. 31
 
 Beiträge der Tiereigentümer und Tiereigentümerinnen
 
+1
 Die Eigentümer bzw. Eigentümerinnen haben für folgende Tiergattungen
 zu Gunsten der Tierseuchenkasse Beiträge zu leisten:
 Höchstens Fr.
@@ -604,41 +563,36 @@ je Tier
 b. Schafe:
 je Tier
 2.–
-
-Einführungsgesetz zum Tierseuchengesetz
-
-818.1
-
 c. Ziegen:
-d. Schweine:
-
-2.–
-1.–
-1.–
-–.08
-–.08
-1.50
-
 je Tier
+2.–
+d. Schweine:
 je Zuchtschwein
+1.–
+1.–
 je Mastschweineplatz
-ab 50 Leghennen je Tier
-je Mastplatz
-je Volk
-
 e. Geflügel:
+ab 50 Leghennen je Tier
+–.08
+je Mastplatz
+–.08
 f. Bienen:
+je Volk
+1.50
 2
 
 Die Beitragssätze für die einzelnen Tierarten sowie der Freibetrag bei
 unbedeutenden Gesamterträgen werden durch den Regierungsrat nach
 Anhörung der Betroffenen in Ausführungsbestimmungen festgelegt.
 
+Einführungsgesetz zum Tierseuchengesetz
+
+818.1
+
 3
 
 Für die Beitragsleistung ist das Ergebnis der alljährlichen Viehzählung
 massgebend.
-
 4
 
 Die Beiträge der Tiereigentümer und Tiereigentümerinnen können mit den
@@ -650,13 +604,11 @@ Art. 32
 Gebühren
 
 1
-
 Die Vollzugsorgane erheben für ihre Tätigkeit Gebühren bis zu Fr. 2 000.–.
 Vorbehalten bleiben bundesrechtliche Gebührenansätze.
-
 2
-
 Der Regierungsrat regelt die Gebühren im Einzelnen in Ausführungsbestimmungen.
+
 Art. 33
 
 Aufschiebende Wirkung
@@ -677,9 +629,7 @@ wird
 nach
 den
 Strafbestimmungen der Tierseuchengesetzgebung bestraft.
-
 2
-
 Widerhandlungen gegen die Bestimmungen der Tierseuchengesetzgebung
 sind von den seuchenpolizeilichen Organen dem Kantonstierarzt oder der
 Kantonstierärztin zu melden.
@@ -691,43 +641,43 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a. das Einführungsgesetz zum eidgenössischen Tierseuchengesetz vom
-14. September 196914,
+14. September 196915,
 b. die Ausführungsbestimmungen über die Ausübung des Viehhandels vom
-5. Januar 194415,
+5. Januar 194416,
 c. der Kantonsratsbeschluss betreffend Entnahme aus dem Fonds für
 Viehversicherung
 zur
 Finanzierung
 des
-RindertuberkuloseBekämpfungsverfahrens vom 17. Juni 194816,
+RindertuberkuloseBekämpfungsverfahrens vom 17. Juni 194817,
 d. die Verordnung über die Gebühren im Tierverkehr sowie über die
 Leistungen und Entschädigungen aus der Tierseuchenkasse vom
-25. November 198217,
+25. November 198218,
 e. der Regierungsratsbeschluss über die Verwendung von Abfallfutter für
-Schweine vom 9. Februar 197018,
-
-Einführungsgesetz zum Tierseuchengesetz
-
-818.1
-
+Schweine vom 9. Februar 197019,
 f. der Regierungsratsbeschluss über besondere Massnahmen zur
-Bekämpfung der Tollwut vom 21. Mai 196819,
-g. die Ausführungsbestimmungen über die Bekämpfung der IBR-IPVRinderseuche vom 5. April 198320.
+Bekämpfung der Tollwut vom 21. Mai 196820,
+g. die Ausführungsbestimmungen über die Bekämpfung der IBR-IPVRinderseuche vom 5. April 198321.
 Art. 36
 
 Fonds für Viehversicherung
 
-Der Fonds für Viehversicherung21 wird aufgelöst. Ein Ertrag fällt in die
+Der Fonds für Viehversicherung22 wird aufgelöst. Ein Ertrag fällt in die
 Tierseuchenkasse.
+
+Einführungsgesetz zum Tierseuchengesetz
+
 Art. 37
+
+818.1
 
 Änderung bisherigen Rechts
 
-Art. 13 der Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 198422 wird wie folgt geändert:
+Art. 13 der Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 198423 wird wie folgt geändert:
 a. die Gebühren für Verfügungen, Bewilligungen, Genehmigungen und
 andere Verrichtungen in Ausführung der eidgenössischen Tierschutzgesetzgebung richten sich nach den Ausführungsbestimmungen über die
-Entschädigungen und Gebühren im Veterinärwesen23;
-b. ergänzend ist die Gebührenordnung für die Staatsverwaltung24
+Entschädigungen und Gebühren im Veterinärwesen24;
+b. ergänzend ist die Gebührenordnung für die Staatsverwaltung25
 anwendbar.
 Art. 38
 
@@ -735,14 +685,14 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.25 Es
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.26 Es
 unterliegt dem fakultativen Referendum.
 
 2
 
 Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement, dem
 Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats
-zur Kenntnis zu bringen26.
+zur Kenntnis zu bringen27.
 
 1
 
@@ -761,8 +711,8 @@ zur Kenntnis zu bringen26.
 14
 15
 16
-
 17
+
 18
 19
 20
@@ -772,15 +722,18 @@ zur Kenntnis zu bringen26.
 24
 25
 26
+27
 
 LB XXV, 295; geändert durch Anhang zum Kantonsratsbeschluss über einen Nachtrag
 zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) vom
-27. November 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1421)
+27. November 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1421), und das Gesetz
+über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 SR 916.40
 SR 916.401
 SR 916.441.22
-SR 916.438.5 und GDB 818.4
-LB XIII, 1, und XXV, 150
+GDB 818.4
+LB XIII, 1, und XXV, 150 (GDB 101)
 Aufgehoben durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend
 das Laboratorium der Urkantone vom 27. November 2003
 Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
@@ -789,6 +742,7 @@ SR 916.314.1 und 916.405.4
 Einleitungssatz geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat
 betreffend das Laboratorium der Urkantone vom 27. November 2003
 VV zum LMG, GDB 816.11
+Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 14.)
 SR 916.441.22
 Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
 Laboratorium der Urkantone vom 27. November 2003
