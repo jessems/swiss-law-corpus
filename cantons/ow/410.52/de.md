@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.52"
 title: "Verordnung über den kantonalen Sprachheildienst"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/67734/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/67736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13205"
 format: "pdf"
 ---
@@ -52,9 +52,9 @@ Unentgeltlichkeit
 1
 
 Der Besuch und die Inanspruchnahme des Sprachheildienstes ist für die
-Kinder bzw. die Inhaber der elterlichen Gewalt unentgeltlich. Die
-Reisespesen gehen, soweit sie nicht von der IV übernommen werden, zu
-Lasten des Inhabers der elterlichen Gewalt.
+Kinder bzw. die Inhaber der elterlichen Sorge unentgeltlich. Die
+Reisespesen gehen, soweit sie nicht von der Invalidenversicherung
+übernommen werden, zu Lasten des Inhabers der elterlichen Sorge.6
 2
 
 Für die Unterbringung und Behandlung in einem Heim für
@@ -86,22 +86,14 @@ Art. 6
 
 Unterstellung
 
-Der Sprachheildienst ist dem Erziehungsdepartement unterstellt.
+Der Sprachheildienst ist dem Bildungs- und Kulturdepartement7 unterstellt.
 Art. 7
 
 Wahl
 
-Die Wahl des kantonalen Logopäden
-Erziehungsdirektion durch den Regierungsrat.
+Die Wahl des kantonalen Logopäden erfolgt auf Antrag des Bildungs- und
+Kulturdepartements durch den Regierungsrat.
 Art. 8
-
-erfolgt
-
-auf
-
-Antrag
-
-der
 
 Wählbarkeit
 
@@ -111,15 +103,15 @@ Art. 9
 
 Praktikanten
 
-Dem Sprachheildienst können im Einvernehmen mit der Erziehungsdirektion
-Praktikanten zugeteilt werden. Ihre Entschädigung wird durch den
-Regierungsrat festgesetzt.
+Dem Sprachheildienst können im Einvernehmen mit dem Bildungs- und
+Kulturdepartement Praktikanten zugeteilt werden. Ihre Entschädigung wird
+durch den Regierungsrat festgesetzt.
 Art. 10
 
 Reglemente
 
-Die Befugnisse und Pflichten des Logopäden sind vom Erziehungsrat in
-einem Reglement zu umschreiben.
+Die Befugnisse und Pflichten des Logopäden sind vom Bildungs- und
+Kulturdepartement in einem Reglement zu umschreiben.8
 
 III. Kostendeckung
 Art. 11
@@ -127,7 +119,7 @@ Art. 11
 Kostenträger
 
 Die nach Abzug der Beiträge der Invalidenversicherung verbleibenden
-Kosten für den Sprachheildienst werden vom Kanton getragen.6
+Kosten für den Sprachheildienst werden vom Kanton getragen.9
 Art. 12
 
 Einrichtung
@@ -139,13 +131,13 @@ Beiträge der Invalidenversicherung
 
 Die Beiträge der Invalidenversicherung an die Behandlung schwerer
 Sprachstörungen fliessen in die Staatskasse.
-Art. 147
+Art. 1410
 
 IV. Inkrafttreten
 Art. 15
 1
 
-Diese Verordnung unterliegt gemäss Artikel 73 der Kantonsverfassung8
+Diese Verordnung unterliegt gemäss Artikel 73 der Kantonsverfassung11
 dem fakultativen Referendum.
 
 Verordnung über den kantonalen Sprachheildienst
@@ -154,7 +146,7 @@ Verordnung über den kantonalen Sprachheildienst
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.9 Er wird mit dem Vollzug
+Der Regierungsrat bestimmt das Inkrafttreten.12 Er wird mit dem Vollzug
 beauftragt.
 
 1
@@ -167,14 +159,22 @@ beauftragt.
 7
 8
 9
+10
+11
+12
 
 LB XIV, 110; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
 GDB 101
-LB VIII, 137, XI, 235
+LB VIII, 137 (heute Art. 41 Bildungsgesetz, GDB 410.1)
 SR 831.20
 SR 831.201
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 18.)
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 18.);
+diese Änderung ist im ganzen Erlass berücksichtigt
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 18.)
 Geändert durch Art. 19 Bst. a des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Aufgehoben durch Art. 19 Bst. b des Gesetzes über die Aufgabenteilung zwischen
