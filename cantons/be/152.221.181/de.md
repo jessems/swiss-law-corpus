@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/126740/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/126747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -653,12 +653,8 @@ Berufsberatungskommission
 
 Konferenz der Schulinspektorinnen und Schulinspektoren - IK
 
-2.10 Kommission für die Beurteilung von Bildungsurlauben für den deutschsprachigen Kantonsteil
-[Eingefügt am 12. 4. 2006]
-
-2.11 Commission d’examen des congés de formation pour la partie francophone du canton
-[Eingefügt am 12. 4. 2006]
-
+2.10 ... [Aufgehoben am 28. 3. 2007]
+2.11 ... [Aufgehoben am 28. 3. 2007]
 3.
 
 Mittelschul- und Berufsbildungsamt
@@ -736,12 +732,12 @@ Kommission für das Gymnasium Burgdorf
 3.44 Kantonale Prüfungskommission Emmental/Oberaargau - KPK III
 3.45 Kantonale Prüfungskommission Biel/Bienne-Seeland - KPK IV
 3.46 Commission d'examen cantonal Jura bernois - CEC V
-
 3.47 ... [Aufgehoben am 9. 11. 2005]
 –
 3.75
 4.
 Amt für Hochschulen
+
 4.1
 
 Koordinationskonferenz Berner Fachhochschule Erziehungsdirektion - BEFHERZ
@@ -750,52 +746,25 @@ Koordinationskonferenz Berner Fachhochschule Erziehungsdirektion - BEFHERZ
 
 Koordinationskonferenz Universität - Erziehungsdirektion - BEDUNI
 
-4.3
-
-Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für die
-Sekundarstufe I
-
-4.4
-
-Aufsichtskommission des Institutes für die Grundausbildung der Lehrpersonen für den
-Kindergarten und die Primarstufe Bern-Marzili
-
-4.5
-
-Aufsichtskommission des Institutes für Schulische Heilpädagogik
-
-4.6
-
-Aufsichtskommission des Institutes für Allgemeinbildende Studien
-
-4.7
-
-Kantonale Konferenz der Lehrerinnen- und Lehrerbildung - KL
-
-4.8
-
-Kantonale Diplomprüfungs- und Diplomanerkennungskommission
-
-4.9
-
-Kommission für das Höhere Lehramt - KHL
-
-4.10 Äquivalenzkommission
-4.11 Kommission für die Ausbildung und Prüfung von Handelslehrerinnen und Handelslehrern
+4.3– ... [Aufgehoben am 28. 3. 2007]
+4.11
 4.12 ... [Aufgehoben am 30. 6. 2004]
 4.13 ... [Aufgehoben am 30. 6. 2004]
-4.14 Prüfungskommission (für die Patentprüfungen der Sekundarlehrerinnen und Sekundarlehrer)
-4.15 Commission des examens du brevet d'enseignement secondaire pour la partie francophone du
-canton
+4.14 ... [Aufgehoben am 28. 3. 2007]
+4.15 ... [Aufgehoben am 28. 3. 2007]
 4.16 ... [Aufgehoben am 30. 6. 2004]
 bis
 4.18
-4.19 Prüfungskommission für das Sonderpädagogische Seminar
+4.19 ... [Aufgehoben am 28. 3. 2007]
 4.20 ... [Aufgehoben am 30. 6. 2004]
 4.21 ... [Aufgehoben am 30. 6. 2004]
-4.22 Prüfungskommission für Zeichnungslehrkräfte
-4.23 ... [Aufgehoben am 12. 4. 2006]
-4.24 ... [Aufgehoben am 12. 4. 2006]
+4.22 ... [Aufgehoben am 28. 3. 2007]
+4.23 Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil [Fassung vom 28. 3.
+2007]
+
+4.24 Commission des congés de formation pour la partie francophone du canton [Fassung vom 28. 3.
+2007]
+
 4.25 ... [Aufgehoben am 30. 6. 2004]
 4.26 ... [Aufgehoben am 30. 6. 2004]
 4.27 Koordinationskonferenz Pädagogische Hochschule – Erziehungsdirektion – PÄDHERZ
@@ -857,6 +826,7 @@ Ausbildungsstätten
 
 Anhang III
 27.11.2002 V
+
 BAG 03-5, in Kraft am 1. 1. 2003
 Änderungen
 13.8.2003 V
@@ -884,3 +854,5 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 1. 2006
 12.4.2006 V
 über die Anstellung der Lehrkräfte, BAG 06–47 (II.), in Kraft am 1. 8. 2006
+28.3.2007 V
+über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
