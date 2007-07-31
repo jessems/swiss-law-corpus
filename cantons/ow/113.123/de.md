@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.123"
 title: "Ausführungsbestimmungen über die Gebühren für die Einwohnerkontrolle"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/66356/de"
+version: "2007-08-01"
+source: "https://www.lexfind.ch/tolv/66357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12884"
 format: "pdf"
 ---
@@ -21,78 +21,55 @@ beschliesst:
 Art. 1
 1
 
-Bescheinigungen
-
-Durch die Einwohnergemeinden werden folgende Gebühren erhoben:
-Fr.
+Durch die Einwohnergemeinden werden folgende Gebühren erhoben: 3
 
 a.
-
-Niederlassungsbewilligung
-
-10.–
-
 b.
 
-Aufenthaltsbewilligung gemäss Interimsausweis
-Verlängerung einer Aufenthaltsbewilligung
-
-20.–
-10.–
-
 c.
-
-Leumundszeugnis
-
-10.–
-
 d.
-
-Handlungsfähigkeitsausweis
-
-10.–
-
 e.
-
-Wohnsitzbescheinigung, je nach Aufwand
-
 f.
-
-Interimsausweis
-Verlängerung eines Interimsausweises
-
-10.–
-5.–
-
 g.
-
-Einheimischenausweis
-Verlängerung eines Einheimischenausweises
-
-10.–
-2.–
-
 h.
-
-Lernfahrausweisbescheinigung
-
-10.–
-
 i.
-
-Lebensbescheinigung
-
-10.–
-
-10.– bis 30.–
-
 2
 
-Für das Ausstellen des Schriftenempfangsscheins an Kantonsbürger wird
-keine Gebühr erhoben.
-Art. 2
+Niederlassungsbewilligung
+Aufenthaltsausweis gemäss Interimsausweis,
+je nach Aufwand
+Verlängerung eines Aufenthaltsausweises,
+je nach Aufwand
+Leumundszeugnis
+Handlungsfähigkeitsausweis
+Wohnsitzbescheinigung, je nach Aufwand
+Interimsausweis
+Verlängerung eines Interimsausweises
+Einheimischenausweis
+Verlängerung eines Einheimischenausweises
+Lernfahrausweisbescheinigung
+Lebensbescheinigung
 
+Fr.
+gebührenfrei
+30.– bis 60.–
+20.– bis 30.–
+10.–
+10.–
+10.– bis 30.–
+gebührenfrei
+gebührenfrei
+10.–
+2.–
+gebührenfrei
+gebührenfrei
+
+...4
+
+Art. 2
 1
+
+Bescheinigungen
 
 Auskünfte
 
@@ -103,28 +80,26 @@ Auskünfte werden im üblichen Rahmen kostenlos gewährt.
 Für schriftliche Auskünfte, besondere Bescheinigungen oder die Abgabe
 von Verzeichnissen an Private können Aufwand und Auslagen in Rechnung
 gestellt werden.
-Art. 3
+Art. 35
 
 Mahnungen und Zustellungen
 
 Für die Mahnung oder Postzustellung sowie für die Nachbehandlung
 vernachlässigter Meldungen oder für die Nachsendung hinterlegter Schriften
-kann eine dem Aufwand entsprechende zusätzliche Gebühr von Fr. 10.– bis
-Fr. 30.– erhoben werden. Porto und Nachnahmegebühren gehen zu Lasten
+kann eine dem Aufwand entsprechende zusätzliche Gebühr von Fr. 20.– bis
+Fr. 100.– erhoben werden. Porto und Nachnahmegebühren gehen zu Lasten
 der Schriftenempfänger.
 Art. 4
 
 Änderung bisherigen Rechts
 
 Die Ausführungsbestimmungen zur Verordnung über den Heimatschein vom
-9. Juni 19813 werden wie folgt geändert:
+9. Juni 19816 werden wie folgt geändert:
+«Art. 5 Gebühren
+Durch die Zivilstandsämter werden folgende Gebühren erhoben:
 
 AB über die Gebühren für die Einwohnerkontrolle
 
-113.123
-
-«Art. 5 Gebühren
-Durch die Zivilstandsämter werden folgende Gebühren erhoben:
 a.
 b.
 c.
@@ -135,6 +110,8 @@ Kraftloserklärung eines Heimatscheins
 
 Art. 5
 
+113.123
+
 Fr.
 20.–
 30.–
@@ -143,7 +120,7 @@ Fr.
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen wird der
-Gebührentarif für die Einwohnerkontrolle vom 25. November 19754
+Gebührentarif für die Einwohnerkontrolle vom 25. November 19757
 aufgehoben.
 Art. 6
 
@@ -155,8 +132,16 @@ Diese Ausführungsbestimmungen treten am 1. Januar 1995 in Kraft.
 2
 3
 4
+5
+6
+7
 
-LB XXIII, 303
-LB XV, 120, und XX, 236
-LB XVIII, 45
+LB XXIII, 303; geändert durch Nachtrag vom 10. Juli 2007, in Kraft seit 1. August 2007
+(ABl 2007, 1199)
+LB XV, 120, und XX, 236 (heute Art. 16 Abs. 2 der Einwohnerkontrollverordnung vom
+22. November 1996, GDB 113.11)
+Fassung von Abs. 1 gemäss Nachtrag vom 10. Juli 2007
+Aufgehoben durch Nachtrag vom 10. Juli 2007
+Fassung gemäss Nachtrag vom 10. Juli 2007
+GDB 113.121
 LB XV, 259, XVI, 100, sowie XVIII, 45 und 168
