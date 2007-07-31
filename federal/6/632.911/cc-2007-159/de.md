@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070401-de-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. April 2007)
+vom 16. März 2007 (Stand am 1. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -230,7 +230,7 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 
 Zollpräferenzenverordnung
 
-Anhang 1
+Anhang 19
 (Art. 2, 6 Abs. 1 und 2)
 
 Liste der Entwicklungsländer und -gebiete,
@@ -279,7 +279,6 @@ BT
 BV
 BW
 BY
-BZ
 
 Afghanistan
 Antigua und Barbuda
@@ -301,16 +300,16 @@ Burundi
 Bahrain
 Benin
 Bolivien
-Brasilien9
+Brasilien10
 Bhutan
 Bouvet-Insel
 Botsuana
 Belarus
-Belize
 
 X
 
 9
+10
 
 D
 
@@ -325,6 +324,7 @@ X
 X
 X
 
+Bereinigt gemäss Ziff. I der V vom 4. Juli 2007 (AS 2007 3529).
 Die Präferenzansätze der Nrn. 0901.1200/2200 (Kaffee) des schweizerischen Zolltarifs
 sind auf Waren mit Ursprung in diesem Land nicht anwendbar.
 Der Präferenzansatz der Position 1701 des schweizerischen Zolltarifs (Rohr- und Rübenzucker sowie chemisch reine Saccharose, fest) ist auf Waren mit Ursprung in diesem
@@ -340,10 +340,7 @@ A
 
 B
 
-C
-
-D
-
+BZ
 CD
 CF
 CG
@@ -360,7 +357,6 @@ DM
 DO
 DZ
 EC
-EG
 EH
 ER
 ET
@@ -382,13 +378,14 @@ GY
 HN
 HT
 
+Belize
 Kongo, Demokratische Republik
 Zentralafrikanische Republik
 Kongo, Republik
 Côte d’Ivoire
 Cook-Inseln
 Kamerun
-China (Volksrepublik)10
+China (Volksrepublik)11
 Kolumbien
 Costa Rica
 Kuba
@@ -398,7 +395,6 @@ Dominica
 Dominikanische Republik
 Algerien
 Ecuador
-Ägypten
 Westsahara
 Eritrea
 Äthiopien
@@ -420,17 +416,21 @@ Guyana
 Honduras
 Haiti
 
-X
-X
-
-X
-X
-X
-X
-
-10
+11
 
 6
+
+C
+
+D
+
+X
+X
+
+X
+X
+X
+X
 
 X
 X
@@ -530,7 +530,7 @@ Kambodscha
 Kiribati
 Komoren
 St Kitts and Nevis
-Korea (Nord-)10
+Korea (Nord-)11
 Kasachstan
 Laos
 St. Lucia
@@ -545,7 +545,7 @@ Marshallinseln
 Mali
 Myanmar
 Mongolei
-Macau10
+Macau11
 Nördliche Marianen
 Mauretanien
 Montserrat
@@ -780,7 +780,7 @@ Anhang 2
 (Art. 4)
 
 Liste der Präferenzen für Waren aus Entwicklungsländern
-Tarif-Nr.11
+Tarif-Nr.12
 
 0101. 1011
 9091
@@ -805,7 +805,7 @@ frei
 frei
 frei
 
-11
+12
 
 10
 
@@ -929,10 +929,10 @@ frei
 0402.
 0403.
 
-12
 13
 14
 15
+16
 
 3610
 3691
@@ -988,27 +988,27 @@ frei
 
 30.00
 15.00
-12
-
-75.00
-75.00
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 13
+
+75.00
+75.00
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 14
-14
+15
+15
 
 25.00
 5.00
-frei + bT15
+frei + bT16
 frei + bT
 frei + bT
 frei + bT
@@ -1074,8 +1074,8 @@ anwendbar
 9020/9021
 9090
 
-16
 17
+18
 
 12
 
@@ -1090,9 +1090,9 @@ frei + bT
 3.00
 16.00
 8.00
-16
+17
 
-16
+17
 
 frei
 frei
@@ -1100,7 +1100,7 @@ frei
 frei
 frei
 frei
-17
+18
 
 17.00
 20.00
@@ -1282,8 +1282,8 @@ anwendbar
 
 0809.
 
-18
 19
+20
 
 14
 
@@ -1348,13 +1348,13 @@ Normalansatz minus
 5.00
 
 frei + bT
-18
-
-18
-
 19
 
 19
+
+20
+
+20
 
 10.00
 
@@ -1446,11 +1446,11 @@ anwendbar
 3010
 1107. 1019, 2019
 
-20
 21
 22
 23
 24
+25
 
 Normalansatz minus
 
@@ -1469,12 +1469,12 @@ frei
 8.00
 22.50
 
-20
+21
 
 50 %
-21
 22
 23
+24
 
 46.75
 15.40
@@ -1502,7 +1502,7 @@ frei
 
 1.00
 
-24
+25
 
 frei
 
@@ -1566,7 +1566,7 @@ anwendbar
 0028/0029
 1502. 0091/0099
 
-25
+26
 
 16
 
@@ -1613,9 +1613,9 @@ Normalansatz minus
 0.50
 
 frei
-25
-25
-25
+26
+26
+26
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1681,54 +1681,54 @@ anwendbar
 1092, 1097
 9062, 9067
 
-26
+27
 
 Normalansatz minus
 
-25
-25
-25
+26
+26
+26
 
 frei
 
 1.00
 10.00
 
+27
 26
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
 
 frei + bT
 frei + bT
@@ -1770,7 +1770,7 @@ anwendbar
 1690, 1999
 2090
 1701. 1100/1200
-9999
+999928
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1793,12 +1793,13 @@ anwendbar
 9020
 9098
 
-27
 28
+29
+30
 
 18
 
-25
+26
 
 frei
 frei
@@ -1826,7 +1827,7 @@ frei
 frei
 22.00
 
-27
+29
 
 frei
 frei
@@ -1848,8 +1849,9 @@ frei + bT
 frei
 frei + bT
 
-28
+30
 
+Nicht anwendbar vom 1. Sept. 2007 bis am 31. Dez. 2007 (SR 632.912, Art. 1 Abs. 1).
 ex 1701.9999: Kristallzucker, unbearbeitet = Normal-Ansatz minus Fr. 22.00
 ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 
@@ -1900,36 +1902,37 @@ anwendbar
 9098
 9099
 
-29
-
-30
 31
+
 32
 33
 34
 35
+36
+37
 
 Normalansatz minus
-29
 
-frei + bT
-frei + bT
-frei + bT
-frei + bT
-frei + bT
-
-30 %
-30 %
-
-frei
-
-30
 31
 
+frei + bT
+frei + bT
+frei + bT
+frei + bT
+frei + bT
+
+30 %
+30 %
+
+frei
+
+32
+33
+
 frei
 frei
 
-30
+32
 
 frei
 frei
@@ -1939,12 +1942,12 @@ frei
 7.50
 12.50
 
-32
+34
 
 frei
 frei + bT
-33
-33
+35
+35
 
 14.00
 14.00
@@ -1953,22 +1956,22 @@ frei
 50.00
 frei
 
-34
+36
 
 frei
 
-34
+36
 
 frei
 
-35
+37
 
 frei
 
-35
+37
 
-35
-35
+37
+37
 
 ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht
 verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen
@@ -2038,8 +2041,8 @@ anwendbar
 9022
 9099
 
-36
-37
+38
+39
 
 20
 
@@ -2070,8 +2073,8 @@ frei
 10.00
 5.00
 
-36
-37
+38
+39
 
 frei
 frei + bT
@@ -2150,14 +2153,13 @@ anwendbar
 3808.9900
 3809. 1010
 3809. 1090/
-3811.2900
-38
-39
+40
+41
 
 Normalansatz minus
 
 50 %
-38
+40
 
 frei
 frei
@@ -2188,13 +2190,12 @@ frei
 6.00
 
 frei
-39
+41
 
-39
+41
 
 frei
 4.50
-frei
 
 ex 2402.2010/2020: «Beedies» = frei
 3604.1000/9000: aus China = Normal-Ansatz minus 30 %; aus den übrigen Entwicklungsländern = frei
@@ -2210,6 +2211,7 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+3811.2900
 3811. 9090/
 3813.0000
 3814. 0090/
@@ -2253,13 +2255,13 @@ anwendbar
 5702.1000
 5702. 2000
 5702. 3100/
-5704.9000
-40
+42
 
 22
 
 Normalansatz minus
 
+frei
 frei
 frei
 frei
@@ -2290,11 +2292,10 @@ frei
 
 50 %
 50 %
-40
+42
 
 50 %
 frei
-50 %
 
 5608.9000: aus Jute = Normal-Ansatz minus 75 %; andere = Normal-Ansatz minus
 50 %
@@ -2308,6 +2309,7 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+5704.9000
 5705. 0000
 5801. 1000/
 6304.9990
@@ -2320,19 +2322,21 @@ anwendbar
 6602. 0000/
 9706.0000
 
-41
-42
+43
+44
 
 Normalansatz minus
-41
+
+50 %
+43
 
 50 %
 frei
 50 %
 frei
-42
+44
 
-42
+44
 
 frei
 

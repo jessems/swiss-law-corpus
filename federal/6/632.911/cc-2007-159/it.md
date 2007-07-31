@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070401-it-pdf-a.pdf"
+version: "2007-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° aprile 2007)
+del 16 marzo 2007 (Stato 1° agosto 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -241,7 +241,7 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 O sulle preferenze tariffali
 
-Allegato 1
+Allegato 19
 (art. 2 e 6 cpv. 1 e 2)
 
 Elenco dei Paesi e territori in sviluppo cui sono accordate le
@@ -312,7 +312,7 @@ Bahrain
 Burundi
 Benin
 Bolivia
-Brasile9
+Brasile10
 Bhutan
 Isola Bouvet
 Botswana
@@ -322,6 +322,7 @@ Belize
 X
 
 9
+10
 
 D
 
@@ -336,6 +337,7 @@ X
 
 X
 
+Aggiornato dal n. I dell'O del 4 lug. 2007 (RU 2007 3529).
 Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) della tariffa
 doganale svizzera non sono applicabili alle merci originarie di questo Paese.
 L’aliquota di dazio preferenziale della voce di tariffa 1701 della tariffa doganale svizzera
@@ -372,7 +374,6 @@ DM
 DO
 DZ
 EC
-EG
 EH
 ER
 ET
@@ -394,7 +395,7 @@ Repubblica del Congo
 Costa d’Avorio
 Isole Cook
 Camerun
-Cina (Repubblica Popolare Cinese)10
+Cina (Repubblica Popolare Cinese)11
 Colombia
 Costa Rica
 Cuba
@@ -404,7 +405,6 @@ Dominica
 Repubblica Dominicana
 Algeria
 Ecuador
-Egitto
 Sahara Occidentale
 Eritrea
 Etiopia
@@ -425,6 +425,7 @@ Guam
 Guinea-Bissau
 Guyana
 Honduras
+Haiti
 
 X
 X
@@ -439,7 +440,8 @@ GU
 GW
 GY
 HN
-10
+HT
+11
 
 6
 
@@ -456,6 +458,10 @@ X
 X
 
 X
+X
+
+X
+
 X
 
 X
@@ -479,11 +485,6 @@ A
 
 B
 
-C
-
-D
-
-HT
 ID
 IN
 IO
@@ -529,8 +530,8 @@ NP
 NR
 NU
 OM
+PA
 
-Haiti
 Indonesia
 India
 Territori Britannici dell’Oceano Indiano
@@ -543,7 +544,7 @@ Cambogia
 Kiribati
 Comore
 Saint Kitts e Nevis
-Corea del Nord10
+Corea del NordFehler! Textmarke nicht definiert.
 Kazakistan
 Laos
 Santa Lucia
@@ -558,7 +559,7 @@ Isole Marshall
 Mali
 Myanmar
 Mongolia
-Macao10
+MacaoFehler! Textmarke nicht definiert.
 Isole Marianne Settentrionali
 Mauritania
 Montserrat
@@ -576,10 +577,11 @@ Nepal
 Nauru
 Niue
 Oman
+Panama
 
-X
+C
 
-X
+D
 
 X
 X
@@ -616,7 +618,6 @@ A
 
 B
 
-PA
 PE
 PF
 PG
@@ -662,8 +663,8 @@ VC
 VE
 VG
 VI
+VN
 
-Panama
 Perù
 Polinesia Francese
 Papua Nuova Guinea
@@ -709,6 +710,7 @@ Saint Vincent e Grenadine
 Venezuela
 Isole Vergini Britanniche
 Isole Vergini Americane
+Vietnam
 
 8
 
@@ -754,7 +756,8 @@ A
 
 B
 
-VN
+C
+
 VU
 WF
 WS
@@ -764,7 +767,6 @@ ZA
 ZM
 ZW
 
-Vietnam
 Vanuatu
 Wallis e Futuna
 Samoa
@@ -774,11 +776,10 @@ Sudafrica
 Zambia
 Zimbabwe
 
-C
+X
 
 D
 
-X
 X
 X
 X
@@ -793,7 +794,7 @@ Allegato 2
 (art. 4)
 
 Elenco delle preferenze per merci provenienti da Paesi in sviluppo
-Voce di tariffa11
+Voce di tariffa12
 
 0101. 1011
 9091
@@ -818,7 +819,7 @@ esente
 esente
 esente
 
-11
+12
 
 10
 
@@ -942,10 +943,10 @@ esente
 0402.
 0403.
 
-12
 13
 14
 15
+16
 
 3610
 3691
@@ -1001,27 +1002,27 @@ esente
 
 30.00
 15.00
-12
-
-75.00
-75.00
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 13
+
+75.00
+75.00
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 14
-14
+15
+15
 
 25.00
 5.00
-esente + em15
+esente + em16
 esente + em
 esente + em
 esente + em
@@ -1087,8 +1088,8 @@ applicabile
 9020/9021
 9090
 
-16
 17
+18
 
 12
 
@@ -1103,9 +1104,9 @@ esente + em
 3.00
 16.00
 8.00
-16
+17
 
-16
+17
 
 esente
 esente
@@ -1113,7 +1114,7 @@ esente
 esente
 esente
 esente
-17
+18
 
 17.00
 20.00
@@ -1296,8 +1297,8 @@ applicabile
 
 0809.
 
-18
 19
+20
 
 14
 
@@ -1362,13 +1363,13 @@ Aliquota normale meno
 5.00
 
 esente + em
-18
-
-18
-
 19
 
 19
+
+20
+
+20
 
 10.00
 
@@ -1461,11 +1462,11 @@ applicabile
 3010
 1107. 1019, 2019
 
-20
 21
 22
 23
 24
+25
 
 Aliquota normale meno
 
@@ -1484,12 +1485,12 @@ esente
 8.00
 22.50
 
-20
+21
 
 50 %
-21
 22
 23
+24
 
 46.75
 15.40
@@ -1517,7 +1518,7 @@ esente
 
 1.00
 
-24
+25
 
 esente
 
@@ -1581,7 +1582,7 @@ applicabile
 0028/0029
 1502. 0091/0099
 
-25
+26
 
 16
 
@@ -1628,9 +1629,9 @@ Aliquota normale meno
 0.50
 
 esente
-25
-25
-25
+26
+26
+26
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1696,54 +1697,54 @@ applicabile
 1092, 1097
 9062, 9067
 
-26
+27
 
 Aliquota normale meno
 
-25
-25
-25
+26
+26
+26
 
 esente
 
 1.00
 10.00
 
+27
 26
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
-25
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
+26
 
 esente + em
 esente + em
@@ -1784,7 +1785,7 @@ applicabile
 1690, 1999
 2090
 1701. 1100/1200
-9999
+999928
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1807,12 +1808,13 @@ applicabile
 9020
 9098
 
-27
 28
+29
+30
 
 18
 
-25
+26
 
 esente
 esente
@@ -1840,7 +1842,7 @@ esente
 esente
 22.00
 
-27
+29
 
 esente
 esente
@@ -1861,8 +1863,9 @@ esente + em
 esente + em
 esente
 esente + em
-28
+30
 
+Non è applicabile dal 1° set. 2007 fino al 31 dic. 2007 (RS 632.912 art. 1 cpv. 1).
 ex 1701.9999: zucchero cristallizzato, non lavorato = aliquota normale meno Fr. 22.00
 ex 2001.9098: capperi in recipienti non eccedenti 5 kg = esente
 
@@ -1913,35 +1916,35 @@ applicabile
 9098
 9099
 
-29
-
-30
 31
+
 32
 33
 34
 35
+36
+37
 
 Aliquota normale meno
-29
-
-esente + em
-esente + em
-esente + em
-esente + em
-esente + em
-
-30 %
-30 %
-
-esente
-30
 31
 
+esente + em
+esente + em
+esente + em
+esente + em
+esente + em
+
+30 %
+30 %
+
+esente
+32
+33
+
 esente
 esente
 
-30
+32
 
 esente
 esente
@@ -1951,12 +1954,12 @@ esente
 7.50
 12.50
 
-32
+34
 
 esente
 esente + em
-33
-33
+35
+35
 
 14.00
 14.00
@@ -1965,22 +1968,22 @@ esente
 50.00
 esente
 
-34
+36
 
 esente
 
-34
+36
 
 esente
 
-35
+37
 
 esente
 
-35
+37
 
-35
-35
+37
+37
 
 ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
 il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
@@ -2052,8 +2055,8 @@ applicabile
 9022
 9099
 
-36
-37
+38
+39
 
 20
 
@@ -2084,8 +2087,8 @@ esente
 10.00
 5.00
 
-36
-37
+38
+39
 
 esente
 esente + em
@@ -2165,13 +2168,13 @@ applicabile
 3809. 1010
 3809. 1090/
 3811.2900
-38
-39
+40
+41
 
 Aliquota normale meno
 
 50 %
-38
+40
 
 esente
 esente
@@ -2202,9 +2205,9 @@ esente
 6.00
 
 esente
-39
+41
 
-39
+41
 
 esente
 4.50
@@ -2270,7 +2273,7 @@ applicabile
 5702. 3100/
 5704.9000
 5705. 0000
-40
+42
 
 22
 
@@ -2306,12 +2309,12 @@ esente
 
 50 %
 50 %
-40
+42
 
 50 %
 esente
 50 %
-41
+43
 
 5608.9000: di juta = aliquota normale meno 75 %; altri = aliquota normale meno 50 %
 
@@ -2335,8 +2338,8 @@ applicabile
 6602. 0000/
 9706.0000
 
-41
-42
+43
+44
 
 Aliquota normale meno
 
@@ -2344,9 +2347,9 @@ Aliquota normale meno
 esente
 50 %
 esente
-42
+44
 
-42
+44
 
 esente
 
