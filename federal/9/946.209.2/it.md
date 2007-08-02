@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20050906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20050906-it-pdf-a.pdf"
+version: "2007-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 6 settembre 2005)
+del 19 marzo 2002 (Stato 3 agosto 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -126,8 +126,8 @@ te all’articolo 9 della legge sugli embarghi.
 
 2
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3976).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
@@ -291,61 +291,71 @@ Allegato 210
 
 Elenco delle persone interessate dalle sanzioni finanziarie
 e dal divieto di entrata e transito in Svizzera
-(**: aggiunte a partire dal 6 settembre 2005)
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
 1.
+
+Mugabe, Robert
+Gabriel
+
+Presidente, data di nascita
+21.2.1924
+
 2.
 
-Mugabe, Robert Gabriel
-Bonyongwe, Happyton
+Bonyongwe,
+Happyton
 
-Presidente, data di nascita 21.2.1924
-Direttore generale dell’Organizzazione centrale di
-intelligence, data di nascita 6.11.1960
-Ministro degli affari speciali incaricato delle
-questioni fondiarie, della riforma agraria e dei
-reinsediamenti (ex ministro aggiunto presso
-l’Ufficio del Vice presidente e ex ministro
-aggiunto incaricato del programma di riforma
-agraria presso l’Ufficio del presidente), data di
-nascita 25.2.1968
-Commissario aggiunto di polizia, Portavoce della
-polizia
-Vice Ministro delle finanze (ex Vice ministro
-delle finanze e dello sviluppo economico), data di
-nascita 7.4.1957
-Segretario permanente – Ministro dell’informazione e della propaganda, data di nascita 4.4.1963
-ex Vice Ministro degli enti locali, dei lavori
-pubblici e dell’edilizia abitativa, data di nascita
-10.6.1962
-Governatore della provincia di Manicaland
-Ministro dell’istruzione, dello sport e della
-cultura, data di nascita 25.11.1939
-Vice Ministro dell’industria e del commercio
-internazionale
-Capo della polizia, data di nascita 10.3.1953
-Membro del Comitato del Politburo dello ZANU
-(PF)
-Ministro aggiunto per gli affari pubblici e interattivi (ex ministro delle poste e delle telecomunicazioni), data di nascita 28.8.1943
-Ministro della giustizia, degli affari giuridici e
-parlamentari, data di nascita 25.1.1947
-ex Ministro delle attività minerarie e dello
-sviluppo minerario, data di nascita 14.3.1955
-ex Vice Ministro dell’interno, data di nascita
-10.10.1946
-Membro del Comitato del Politburo dello ZANU
-(PF), data di nascita 27.3.1928
+Capo del governo e, come tale,
+responsabile di attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Legami con il governo e partecipazione alla definizione o
+all’attuazione della sua politica
+repressiva.
+Membro del governo e, come
+tale, coinvolta in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
 
 3.
 
-Buka (alias Bhuka), Flora
-
 4.
 
-**Bvudzijena, Wayne
+Direttore generale
+dell’Organizzazione
+centrale di intelligence,
+data di nascita 6.11.1960
+Buka (alias Bhuka), Ufficio del Presidente e ex
+Flora
+Ministro aggiunto degli
+affari speciali incaricato
+delle questioni fondiarie e
+dei programmi di reinsediamento (ex Ministro
+aggiunto presso l’Ufficio
+del Vice Presidente ed ex
+Ministro aggiunto
+incaricato della riforma
+agraria presso l’Ufficio del
+Presidente), data di nascita
+25.2.1968
+Bvudzijena, Wayne Vice Capo della polizia,
+portavoce della polizia
 
 5.
 
 Chapfika, David
+
+Vice Ministro
+dell’agricoltura (ex Vice
+Ministro delle finanze),
+data di nascita 7.4.1957
 
 6.
 
@@ -353,687 +363,1720 @@ Charamba, George
 
 7.
 
-Charumbira, Fortune Zefanaya
+Charumbira,
+Fortune Zefanaya
 
 8.
-9.
 
-**Chigudu, Tinaye
-Chigwedere, Aeneas Soko
+Chigudu, Tinaye
 
-10.
-
-**Chihota, Phineas
-
-11.
-12.
-
-Chihuri, Augustine
-**Chimbudzi, Alice
-
-13.
-
-**Chimutengwende, Chen
-
-14.
-
-Chinamasa, Patrick Anthony
-
-15.
-16.
-
-Chindori-Chininga,
-Edward Takaruza
-Chipanga, Tongesai Shadreck
-
-17.
-
-**Chitepo, Victoria
+Segretario permanente,
+Ministero
+dell’informazione e della
+propaganda, data di nascita
+4.4.1963
+Ex Vice Ministro degli enti
+locali, dei lavori pubblici e
+dell’edilizia abitativa, data
+di nascita 10.6.1962
+Governatore della provincia di Manicaland
 
 10
 
-Nuovo testo giusta il n. I dell’O del DFE del 25 ago. 2005 (RU 2005 4433).
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+dei diritti umani.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex membro del governo, con cui
+mantiene legami.
+Ha legami con il governo ed è
+responsabile di gravi violazioni
+dei diritti umani.
+
+Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3797).
 
 7
 
 946.209.2
 
+Commercio con l’estero
+
+Nome
+
+Carica, altre informazioni
+
+9.
+
+Chigwedere,
+Aeneas Soko
+
+Ministro dell’istruzione,
+dello sport e della cultura,
+data di nascita 25.11.1939
+
+10.
+
+Chihota, Phineas
+
+11.
+
+Chihuri, Augustine
+
+12.
+
+Chimbudzi, Alice
+
+13.
+
+Chimutengwende,
+Chen
+
+14.
+
+Chinamasa, Patrick
+Anthony
+
+15.
+
+Chindori-Chininga,
+Edward Takaruza
+
+16.
+
+Chipanga,
+Tongesai Shadreck
+
+17.
+
+Chitepo, Victoria
+
 18.
 
-Chiwenga, Constantine
+Chiwenga,
+Constantine
 
 19.
 
-**Chiweshe, George
+Chiweshe, George
+
+8
+
+Motivi dell’inserimento nell’elenco
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Vice Ministro dell’industria Membro del governo e, come
+e del commercio intertale, coinvolto in attività che
+nazionale
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Capo della polizia, data di
+Membro delle forze di sicurezza e
+nascita 10.3.1953
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
+Membro del Comitato del
+Membro del Politburo e, come
+Politburo dello ZANU (PF) tale, strettamente legata al governo e alla sua politica.
+Ministro aggiunto per gli
+Membro del governo e, come
+affari pubblici e interattivi
+tale, coinvolto in attività che
+(ex Ministro delle poste e
+costituiscono una seria minaccia
+telecomunicazioni), data di per la democrazia, il rispetto dei
+nascita 28.8.1943
+diritti umani e lo stato di diritto.
+Ministro della giustizia e
+Membro del governo e, come
+degli affari giuridici e
+tale, coinvolto in attività che
+parlamentari, data di
+costituiscono una seria minaccia
+nascita 25.1.1947
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex Ministro delle attività
+Ex membro del governo, con cui
+minerarie e dello sviluppo
+mantiene legami.
+minerario, data di nascita
+14.3.1955
+Ex Vice Ministro
+Ex membro del governo, con cui
+dell’interno, data di nascita mantiene legami.
+10.10.1946
+Membro del Comitato del
+Membro del Politburo e, come
+Politburo dello ZANU
+tale, strettamente legata al
+(PF), data di nascita
+governo e alla sua politica.
+27.3.1928
+Comandante delle forze di È membro delle forze di
+difesa dello Zimbabwe,
+sicurezza e partecipa alla definiGenerale (ex comandante
+zione o all’attuazione della
+dell’esercito, generale di
+politica repressiva del governo.
+divisione), data di nascita
+25.8.1956
+Presidente della commisHa legami con il governo e
+sione elettorale dello
+partecipa alla definizione o
+Zimbabwe (giudice della
+all’attuazione della sua politica
+Corte suprema e presidente repressiva.
+del comitato per la delimitazione controversa), data
+di nascita 4.6.1953
+
+Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
 
 20.
 
 Chiwewe, Willard
 
+Ex membro del governo, con cui
+mantiene legami, e responsabile
+di gravi violazioni dei diritti
+umani.
+
 21.
 
-Chombo, Ignatius Morgan Chininya
+Chombo, Ignatius
+Morgan Chininya
+
+Governatore della provincia di Masvingo (ex Segretario principale incaricato
+degli affari speciali presso
+l’Ufficio del Presidente),
+data di nascita 19.3.1949
+Ministro degli enti locali,
+dei lavori pubblici e dello
+sviluppo urbano, data di
+nascita 1.8.1952
 
 22.
 
-Dabengwa, Dumiso
+Dabengwa, Dumiso Membro del «Senior
+Committee» del Politburo
+dello ZANU (PF), data di
+nascita 1939
+Damasane, Abigail Vice Ministro incaricato
+della condizione femminile, delle questioni di genere
+e dello sviluppo sociale
 
 23.
 
-**Damasane, Abigail
-
 24.
 
-Goche, Nicholas Tasunungurwa
+Dokora, Lazarus
+
+Vice Ministro
+dell’istruzione superiore e
+terziaria, data di nascita
+3.11.1957
 
 25.
 
-**Gombe, G
+Georgias, Aguy
+
+Vice Ministro dello
+sviluppo economico, data
+di nascita 22.6.1935
 
 26.
 
-Gula-Ndebele, Sobuza
+Goche, Nicholas
+Tasunungurwa
 
 27.
 
-Gumbo, Rugare Eleck Ngidi
+Gombe, G
 
 28.
 
-Hove, Richard
+Gula-Ndebele,
+Sobuza
 
-29.
-30.
-
-Hungwe, Josaya (alias Josiah)
-Dunira
-**Jokonya, Tichaona
-
-31.
-
-Kangai, Kumbirai
-
-32.
-
-Karimanzira, David Ishemunyoro
-Godi
-
-33.
-
-Kasukuwere, Saviour
-
-34.
-
-**Kaukonde, Ray
-
-35.
-
-Kuruneri, Christopher Tichaona
-
-8
-
-Commercio con l’estero
-
-Comandante delle forze di difesa dello Zimbabwe, Generale (ex comandante dell’esercito,
-generale di divisione), data di nascita 25.8.1956
-Presidente della commissione elettorale dello
-Zimbabwe (giudice della Corte suprema e
-presidente del controverso comitato per la delimitazione dei circondari elettorali), data di nascita
-4.6.1953
-Governatore della provincia di Masvingo
-(già segretario principale incaricato degli affari
-speciali presso l’Ufficio del presidente), data di
-nascita 19.3.1949
-Ministro degli enti locali, dei lavori pubblici e
-dell’edilizia abitativa, data di nascita 1.8.1952
-Membro del «Senior Committee» del Politburo
-dello ZANU (PF), data di nascita 1939
-Vice Ministro incaricato della condizione
-femminile, delle questioni di genere e dello
-sviluppo sociale
-Ministro della funzione pubblica, del lavoro e
-della previdenza sociale (ex ministro aggiunto
-della sicurezza nazionale presso l’Ufficio del
-presidente), data di nascita 1.8.1946
+Ministro della funzione
+pubblica, del lavoro e della
+previdenza sociale (ex
+Ministro aggiunto della
+sicurezza nazionale presso
+l’Ufficio del Presidente),
+data di nascita 1.8.1946
 Presidente della commissione per la supervisione
 delle elezioni
-ex Presidente della commissione per la supervisione delle elezioni
-Ministro dello sviluppo economico (ex ministro
-aggiunto delle imprese pubbliche e delle attività
-parastatali presso l’Ufficio del presidente), data di
-nascita 8.3.1940
-Segretario del Politburo dello ZANU (PF),
-incaricato degli affari economici, data di nascita
-1935
-ex Governatore della provincia di Masvingo, data
-di nascita 7.11.1935
-Ministro dell’informazione e della propaganda,
-data di nascita 27.12.1938
-Membro del Comitato del Politburo dello ZANU
-(PF), data di nascita 17.2.1938
-Governatore del distretto di Harare segretario del
-Politburo dello ZANU (PF), incaricato degli affari
-finanziari, data di nascita 25.5.1947
-Vice Ministro della gioventù, delle questioni di
-genere e dell’occupazione e Vice segretario del
-Politburo dello ZANU (PF), incaricato degli affari
-della gioventù, data di nascita 23.10.1970
-Governatore della provincia del Mashonaland
-orientale, data di nascita 4.3.1963
-ex Ministro delle finanze e dello sviluppo economico, data di nascita 4.4.1949. NB: attualmente in
-custodia cautelare
+Ex Presidente della commissione per la supervisione delle elezioni
 
-Provvedimenti nei confronti dello Zimbabwe
+29.
 
-36.
+Gumbo, Rugare
+Eleck Ngidi
 
-Langa, Andrew
+Ministro dell’agricoltura
+(ex Ministro dello sviluppo
+economico), data di nascita
+8.3.1940
 
-37.
+30.
 
-Lesabe, Thenjiwe V.
+Hove, Richard
 
-38.
-39.
+Segretario del Politburo
+dello ZANU (PF), incaricato degli affari economici, data di nascita 1935
 
-Machaya, Jason (alias Jaison) Max
-Kokerai
-Made, Joseph Mtakwese
-
-40.
-
-Madzongwe, Edna (alias Edina)
-
-41.
-
-Mahofa, Shuvai Ben
-
-42.
-
-Mahoso, Tafataona
-
-43.
-
-Makoni, Simbarashe
-
-44.
-45.
-
-**Makwavarara, Sekesai
-Malinga, Joshua
-
-46.
-
-Mangwana, Paul Munyaradzi
-
-47.
-
-Manyika, Elliot Tapfumanei
-
-48.
-
-Manyonda, Kenneth Vhundukai
-
-49.
-
-Marumahoko, Rueben
-
-50.
-
-Masawi, Ephrahim Sango
-
-51.
-
-Masuku, Angeline
-
-52.
-53.
-
-Mathema, Cain
-Mathuthu, Thokozile
-
-54.
-
-**Matiza, Joel Biggie
-
-55.
-
-**Matonga, Brighton
-
-946.209.2
-
-Vice Ministro dell’ambiente e del turismo e ex
-Vice ministro dei trasporti e delle comunicazioni
-Segretario del Politburo dello ZANU (PF),
-incaricato della condizione femminile, data di
-nascita 1933
-ex Vice Ministro delle attività minerarie e dello
-sviluppo minerario, data di nascita 13.6.1952
-Ministro dell’agricoltura e dello sviluppo rurale
-(ex ministro delle questioni fondiarie e del
-reinsediamento agricolo e rurale), data di nascita
-21.11.1954
-Vice Segretario del Politburo dello ZANU (PF),
-incaricata della produzione e del lavoro, data di
-nascita 11.7.1943
-ex Vice Ministro della gioventù, delle questioni
-di genere e dell’occupazione, data di nascita
-4.4.1941
-Presidente della commissione per l’informazione
-dei media
-Vice Segretario generale del Politburo dello
-ZANU (PF), incaricato degli affari economici (ex
-ministro delle finanze), data di nascita 22.3.1950
-Vice Sindaco di Harare (ZANU-PF)
-Vice Segretario del Politburo dello ZANU (PF),
-incaricato delle persone disabili e svantaggiate,
-data di nascita 28.4.1944
-Ministro aggiunto (ex Ministro della funzione
-pubblica, del lavoro e della previdenza sociale),
-data di nascita 10.8.1961
-Ministro senza portafoglio (ex Ministro della
-gioventù, delle questioni di genere e
-dell’occupazione), data di nascita 30.7.1955
-ex Vice Ministro dell’industria e del commercio
-internazionale, data di nascita 10.8.1934
-Vice Ministro dell’interno (ex Vice Ministro
-dell’energia e dello sviluppo energetico), data di
-nascita 4.4.1948
-Governatore della provincia del Mashonaland
-centrale
-Governatore della provincia del Matabeleland
-meridionale, Segretario del Politburo dello ZANU
-(PF), incaricata delle persone disabili e
-svantaggiate, data di nascita 14.10.1936
-Governatore del distretto di Bulawayo
-Governatore della provincia del Matabeleland
-settentrionale e Vice Segretario del Politburo
-dello ZANU (PF), incaricato dei trasporti e della
-previdenza sociale
-Vice Ministro degli insediamenti rurali e delle
-infrastrutture sociali, data di nascita 17.8.1960
-Vice Ministro dell’informazione e della
-propaganda, data di nascita 1969
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Membro del governo e, come
+tale, coinvolta in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Corresponsabile delle elezioni
+fraudolente del 2005.
+Ha legami con il governo e
+partecipa alla definizione o
+all’attuazione della sua politica
+repressiva.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
 
 9
 
 946.209.2
 
-56.
-57.
-58.
-59.
-60.
-61.
-62.
-63.
+Nome
 
-64.
-65.
+31.
+32.
 
-66.
-67.
-68.
+33.
 
-69.
+34.
 
-70.
-71.
-72.
-73.
-74.
+35.
+
+36.
+
+37.
+
+38.
+39.
+
+Carica, altre informazioni
+
+Hungwe, Josaya
+(alias Josiah)
+Dunira
+Kangai, Kumbirai
+
+Ex Governatore della
+provincia di Masvingo,
+data di nascita 7.11.1935
+Membro del Comitato del
+Politburo dello ZANU
+(PF), data di nascita
+17.2.1938
+Karimanzira, David Governatore del distretto di
+Ishemunyoro Godi Harare e Segretario del
+Politburo dello ZANU
+(PF), incaricato degli affari
+finanziari, data di nascita
+25.5.1947
+Kasukuwere,
+Vice Ministro della giovenSaviour
+tù, delle questioni di genere
+e dell’occupazione e Vice
+Segretario del Politburo
+dello ZANU (PF),
+incaricato degli affari della
+gioventù, data di nascita
+23.10.1970
+Kaukonde, Ray
+Governatore della
+provincia del Mashonaland
+orientale, data di nascita
+4.3.1963
+Kuruneri,
+Ex Ministro delle finanze e
+Christopher
+dello sviluppo economico,
+Tichaona
+data di nascita 4.4.1949.
+NB: attualmente in
+custodia cautelare
+Langa, Andrew
+Vice Ministro
+dell’ambiente e del turismo
+e ex Vice ministro dei
+trasporti e delle comunicazioni
+Lesabe, Thenjiwe
+Membro del Comitato del
+V.
+Politburo dello ZANU
+(PF), data di nascita 1933
+Mabunda,
+Commissario aggiunto di
+Musarahana
+polizia
+
+40.
+
+Machaya, Jason
+(alias Jaison) Max
+Kokerai
+
+41.
+
+Made, Joseph
+Mtakwese
 
 10
 
-**Matshalaga, Obert
-**Matshiya, Melusi (Mike)
-**Mbiriri, Partson
-
 Commercio con l’estero
 
-Vice Ministro degli esteri
-Segretario permanente, Ministero dell’interno
-Segretario permanente, Ministero degli enti locali,
-dei lavori pubblici e dello sviluppo urbano
-Midzi, Amos Bernard (Mugenva)
-Ministro delle attività minerarie e dello sviluppo
-minerario (ex Ministro dell’energia e dello
-sviluppo energetico), data di nascita 4.7.1952
-Mnangagwa, Emmerson Dambudzo Ministro degli insediamenti rurali e delle infrastrutture sociali (ex Presidente del Parlamento),
-data di nascita 15.9.1946
-Mohadi, Kembo Campbell Dugishi Ministro dell’interno (ex Vice Ministro degli enti
-locali, dei lavori pubblici e dell’edilizia abitativa),
-data di nascita 15.11.1949
-Moyo, Jonathan
-ex Ministro aggiunto dell’informazione e della
-propaganda presso l’Ufficio del presidente, data
-di nascita 12.1.1957
-Moyo, July Gabarari
-ex Ministro dell’energia e dello sviluppo
-energetico (ex Ministro della funzione pubblica,
-del lavoro e della previdenza sociale), data di
-nascita 7.5.1950
-Moyo, Simon Khaya
-Vice Segretario del Politburo dello ZANU (PF),
-incaricato degli affari giuridici, data di nascita
-1945
-Mpofu, Obert Moses
-Ministro dell’industria e del commercio internazionale (ex Governatore della provincia del
-Matabeleland settentrionale Vice Segretariao del
-Politburo dello ZANU (PF), incaricato della
-sicurezza nazionale), data di nascita 12.10.1951
-Msika, Joseph W.
-Vice Presidente, data di nascita 6.12.1923
-Msipa, Cephas George
-Governatore della provincia di Midlands, data di
-nascita 7.7.1931
-Muchena, Olivia Nyembesi (alias
-Ministro aggiunto della scienza e della tecnologia
-Nyembezi)
-presso l’Ufficio del Presidente (ex Ministro
-aggiunto presso l’Ufficio del Vice Presidente
-Msika), data di nascita 18.8.1946
-Muchinguri, Oppah Chamu
-Ministro della condizione femminile, delle
-Zvipange
-questioni di genere e dello sviluppo sociale,
-Segretario del Politburo dello ZANU (PF),
-incaricato delle questioni di genere e della
-cultura, data di nascita 14.12.1958
-Mudede, Tobaiwa (Tonneth)
-Conservatore generale dello stato civile, data di
-nascita 22.12.1942
-Mudenge, Isack Stanilaus Gorerazvo Ministro dell’istruzione superiore e terziaria (ex
-Ministro degli esteri), data di nascita 17.12.1941
-Mugabe, Grace
-Moglie di Robert Gabriel Mugabe, data di nascita
-23.7.1965
-Mugabe, Sabina
-Membro del «Senior Committee» del Politburo
-dello ZANU (PF), data di nascita 14.10.1934
-**Muguti, Edwin
-Vice Ministro della salute e dell’infanzia, data di
-nascita 1965
+Ex Vice Ministro delle
+attività minerarie e dello
+sviluppo minerario, data di
+nascita 13.6.1952
+Ministro aggiunto
+dell’ingegneria e della
+meccanizzazione agricola
+(ex Ministro
+dell’agricoltura e dello
+sviluppo rurale), data di
+nascita 21.11.1954
+
+Motivi dell’inserimento nell’elenco
+
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Ex membro del governo, con cui
+mantiene legami.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al governo e alla sua politica.
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
+Ex membro del governo, con cui
+mantiene legami.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
 
 Provvedimenti nei confronti dello Zimbabwe
 
-75.
-
-Mujuru, Joyce Teurai Ropa
-
-76.
-
-Mujuru, Solomon T.R.
-
-77.
-
-Mumbengegwi, Samuel Creighton
-
-78.
-79.
-
-**Mumbengegwi, Simbarashe
-Murerwa, Herbert Muchemwa
-
-80.
-81.
-
-**Musariri, Munyaradzi
-Mushohwe, Christopher Chindoti
-
-82.
-
-Mutasa, Didymus Noel Edwin
-
-83.
-
-**Mutezo, Munacho
-
-84.
-
-Mutinhiri, Ambros (alias Ambrose)
-
-85.
-
-Mutiwekuziva, Kenneth Kaparadza
-
-86.
-
-Muzenda, Tsitsi V.
-
-87.
-
-Muzonzini, Elisha
-
-88.
-
-Ncube, Abedinico
-
-89.
-
-Ndlovu, Naison K.
-
-90.
-
-**Ndlovu, Richard
-
-91.
-
-Ndlovu, Sikhanyiso
-
-92.
-
-**Nguni, Sylvester
-
-93.
-
-Nhema, Francis
-
 946.209.2
 
-Vice Presidente (ex Ministro delle risorse idriche
-e dello sviluppo infrastrutturale), data di nascita
-15.4.1955
-Membro del «Senior Committee» del Politburo
-dello ZANU (PF), data di nascita 1.5.1949
-ex Ministro dell’industria e del commercio
-internazionale, data di nascita 23.10.1942
-Ministro degli esteri, data di nascita 20.7.1945
-Ministro delle finanze (ex Ministro dell’istruzione
-superiore e terziaria), data di nascita 31.7.1941
-Commissario aggiunto di polizia
-Ministro dei trasporti e delle comunicazioni
-(ex Vice Ministro dei trasporti e delle comunicazioni), data di nascita 6.2.1954
-Ministro della sicurezza (ex Ministro degli affari
-speciali presso l’Ufficio del Presidente, incaricato
-del programma anticorruzione e antimonopoli)
-(e Segretario del Politburo dello ZANU (PF),
-incaricato delle relazioni esterne), data di nascita
-27.7.1935
-Ministro delle risorse idriche e dello sviluppo
-infrastrutturale
-Ministro della gioventù, delle questioni di genere
-e dell’occupazione, generale di brigata in
-pensione
-Vice ministro dello sviluppo delle piccole e medie
-imprese e dell’occupazione (ex Vice Ministro
-dello sviluppo delle piccole e medie imprese),
-data di nascita 27.5.1948
-Membro del «Senior Committee» del Politburo
-dello ZANU (PF), data di nascita 28.10.1922
-Generale di brigata (ex Direttore generale
-dell’Organizzazione centrale di intelligence), data
-di nascita 24.6.1957
-Vice Ministro della funzione pubblica, del lavoro
-e della previdenza sociale (ex Vice Ministro degli
-esteri), data di nascita 13.10.1954
-Segretario del Politburo dello ZANU (PF),
-incaricato della produzione e del lavoro, data di
-nascita 22.10.1930
-Vice Segretario del Politburo dello ZANU (PF)
-incaricato della logistica, data di nascita
-26.6.1942
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+42.
+
+Madzongwe, Edna
+(alias Edina)
+
+43.
+
+Mahofa, Shuvai
+Ben
+
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Ex membro del governo, con cui
+mantiene legami.
+
+44.
+
+Mahoso, Tafataona
+
+45.
+
+Makoni,
+Simbarashe
+
+46.
+
+Makwavarara,
+Sekesai
+
+Presidente del Senato dello
+ZANU (PF), data di nascita
+11.7.1943
+Ex Vice Ministro della
+gioventù, delle questioni di
+genere e dell’occupazione,
+data di nascita 4.4.1941
+Presidente della commissione per l’informazione
+dei media
+Vice Segretario generale
+del Politburo dello ZANU
+(PF), incaricato degli affari
+economici (ex Ministro
+delle finanze), data di
+nascita 22.3.1950
+Sindaco facente funzioni di
+Harare
+
+47.
+
+Malinga, Joshua
+
+48.
+
+Maluleke, Titus
+
+49.
+
+Mangwana, Paul
+Munyaradzi
+
+50.
+
+Manyika, Elliot
+Tapfumanei
+
+51.
+
+Manyonda,
+Kenneth
+Vhundukai
+
+52.
+
+Marumahoko,
+Reuben
+
+53.
+
+Masawi, Ephrahim
+Sango
+
+Legato al governo e responsabile
+di gravi violazioni della libertà di
+espressione e dei media.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+
 Vice Segretario del Politburo dello ZANU (PF),
-incaricato della logistica, data di nascita
-20.9.1949
-Vice Ministro dell’agricoltura, data di nascita
-4.8.1955
-Ministro dell’ambiente e del turismo, data di
-nascita 17.4.1959
+incaricato delle persone
+disabili e svantaggiate, data
+di nascita 28.4.1944
+Vice Ministro
+Membro del governo e, come
+dell’istruzione, dello sport
+tale, coinvolto in attività che
+e della cultura
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ministro aggiunto
+Membro del governo e, come
+dell’indigenizzazione e
+tale, coinvolto in attività che
+dell’emancipazione, data di costituiscono una seria minaccia
+nascita 10.8.1961
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ministro senza portafoglio Membro del governo e, come
+(ex Ministro della gioventù, tale, coinvolto in attività che
+delle questioni di genere e
+costituiscono una seria minaccia
+dell’occupazione), data di
+per la democrazia, il rispetto dei
+nascita 30.7.1955
+diritti umani e lo stato di diritto.
+Ex Vice Ministro
+Ex membro del governo, con cui
+dell’industria e del commantiene legami.
+mercio internazionale, data
+di nascita 10.8.1934
+Ministro degli esteri (ex
+Membro del governo e, come
+Vice Ministro dell’interno), tale, coinvolto in attività che
+data di nascita 4.4.1948
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Governatore della provinLegato al governo e responsabile
+cia del Mashonaland
+di gravi violazioni dei diritti
+centrale
+umani.
 
 11
 
 946.209.2
 
-94.
+Commercio con l’estero
 
-Nkomo, John Landa
+Nome
 
-95.
+Carica, altre informazioni
 
-Nyambuya, Michael Reuben
+Motivi dell’inserimento nell’elenco
 
-96.
-97.
+54.
 
-**Nyanhongo, Magadzire Hubert
-**Nyathi, George
+Masuku, Angeline
 
-98.
+Legata al governo e responsabile
+di gravi violazioni dei diritti
+umani.
 
-Nyoni, Sithembiso Gile Glad
+55.
 
-99.
+Mathema, Cain
 
-Parirenyatwa, David Pagwese
+Governatore della provincia del Matabeleland
+meridionale [Segretario del
+Politburo dello ZANU
+(PF), incaricata delle
+persone disabili e svantaggiate], data di nascita
+14.10.1936
+Governatore del distretto di
+Bulawayo
 
-100. **Patel, Khantibhal
-101. Pote, Selina M.
-102. Rusere, Tino
+56.
 
-103. **Sakabuya, Morris
-104. Sakupwanya, Stanley
-105. Samkange, Nelson Tapera Crispen
-106. **Sandi ovvero Sachi, E.
-107. **Savanhu, Tendai
-108. Sekeramayi, Sydney (alias Sidney)
-Tigere
-109. **Sekeremayi, Lovemore
-110. Shamu, Webster
+Mathuthu,
+Thokozile
 
-111. Shamuyarira, Nathan Marwirakuwa
-112. Shiri, Perence
-113. Shumba, Isaiah Masvayamwando
-114. Sibanda, Jabulani
+57.
+
+Matiza, Joel Biggie
+
+58.
+
+Matonga, Brighton
+
+Vice Ministro
+dell’informazione e della
+propaganda, data di nascita
+1969
+
+59.
+
+Matshalaga, Obert
+
+60.
+
+Matshiya, Melusi
+(Mike)
+
+Vice Ministro dell’interno
+(ex Ministro degli esteri),
+data di nascita 21.4.1951,
+luogo di nascita Mhute
+Kraal — Zvishavane
+Segretario permanente,
+Ministero dell’interno
+
+61.
+
+Mavhaire,
+Dzikamai
+
+Membro del Comitato del
+Politburo dello ZANU (PF)
+
+62.
+
+Mbiriri, Partson
+
+Segretario permanente,
+Ministero degli enti locali,
+dei lavori pubblici e dello
+sviluppo urbano.
+
+63.
+
+Midzi, Amos
+Ministro delle attività
+Bernard (Mugenva) minerarie e dello sviluppo
+minerario (ex Ministro
+dell’energia e dello
+sviluppo energetico), data
+di nascita 4.7.1952
 
 12
 
-Commercio con l’estero
+Governatore della provincia del Matabeleland
+settentrionale e Vice
+Segretario del Politburo
+dello ZANU (PF),
+incaricato dei trasporti e
+della previdenza sociale.
+Vice Ministro degli insediamenti rurali e delle
+infrastrutture sociali, data
+di nascita 17.8.1960
 
-Presidente del Parlamento (ex Ministro degli
-affari speciali presso l’Ufficio del Presidente),
-data di nascita 22.8.1934
-Ministro dell’energia e dello sviluppo energetico
-(ex Tenente generale, Governatore della provincia
-di Manicaland), data di nascita 23.7.1955
-Vice Ministro dei trasporti e delle comunicazioni
-Vice Segretario del Politburo dello ZANU (PF),
-incaricato della scienza e della tecnologia
-Ministro dello sviluppo delle piccole e medie
-imprese e dell’occupazione (ex Ministro dello
-sviluppo delle piccole e medie imprese), data di
-nascita 20.9.1949
-Ministro della salute e dell’infanzia (ex Vice
-Ministro), data di nascita 2.8.1950
-Vice Segretario del Politburo dello ZANU (PF),
-incaricato degli affari finanziari, data di nascita
-28.10.1928
-Vice Segretario del Politburo dello ZANU (PF),
-incaricata dellen questioni di genere e della
-cultura
-Vice Ministro delle attività minerarie e dello
-sviluppo minerario (ex Vice Ministro delle risorse
-idriche e dello sviluppo infrastrutturale), data di
-nascita 10.5.1945
-Vice Ministro degli enti locali, dei lavori pubblici
-e dell’edilizia abitativa
-Vice Segretario del Politburo dello ZANU (PF),
-incaricato della sanità e dell’infanzia
-Governatore della provincia del Mashonaland
-occidentale
-Vice segretario del Politburo dello ZANU (PF),
-incaricato della condizione femminile
-Vice Segretario dello ZANU (PF), incaricato dei
-trasporti e della previdenza sociale, data di nascita
-21.3.1968
-Ministro della difesa, data di nascita 30.3.1944
-Commissario elettorale
-Ministro aggiunto incaricato dell’attuazione delle
-politiche (ex ministro aggiunto incaricato
-dell’attuazione delle politiche presso l’Ufficio del
-presidente), data di nascita 6.6.1945
-Segretario del Politburo dello ZANU (PF),
-incaricato dell’informazione e della propaganda,
-data di nascita 29.9.1928
-Generale dell’aviazione, data di nascita 1.11.1955
-Vice Ministro dell’istruzione, dello sport e della
-cultura, data di nascita 3.1.1949
-ex Presidente dell’Associazione nazionale dei
-veterani di guerra, data di nascita 31.12.1970
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
 
 Provvedimenti nei confronti dello Zimbabwe
 
-115. Sibanda, Misheck Julius Mpande
-116. Sibanda, Phillip Valerio (alias
-Valentine)
-117. Sikosana, Absolom
-118. Stamps, Timothy
-119. Tawengwa, Solomon Chirume
-120. Tungamirai, Josiah T.
-
-121. **Udenge, Samuel
-122. Utete, Charles
-123. **Veterai, Edmore
-124. Zimonte, Paradzai
-125. **Zhuwao, Patrick
-126. Zvinavashe, Vitalis
-
 946.209.2
 
-Capo di gabinetto (successore del n. 122 Charles
-Utete), data di nascita 3.5.1949
-Comandante dell’esercito nazionale dello
-Zimbabwe, Generale di divisione, data di nascita
-25.8.1956
-Segretario del Politburo dello ZANU (PF),
-incaricato degli affari della gioventù
-Consigliere per la sanità presso l’Ufficio del
-presidente, data di nascita 15.10.1936
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+64.
+
+Mnangagwa,
+Emmerson
+Dambudzo
+
+65.
+
+Mohadi, Kembo
+Campbell Dugishi
+
+66.
+
+Moyo, Jonathan
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex membro del governo
+coinvolto in attività che costituiscono una seria minaccia per le
+libertà fondamentali.
+
+67.
+
+Moyo, July
+Gabarari
+
+68.
+
+Moyo, Simon
+Khaya
+
+69.
+
+Mpofu, Obert
+Moses
+
+70.
+
+Msika, Joseph W.
+
+Ministro degli insediamenti
+rurali e delle infrastrutture
+sociali (ex Presidente del
+Parlamento), data di nascita
+15.9.1946
+Ministro dell’interno (ex
+Vice Ministro degli enti
+locali, dei lavori pubblici e
+dell’edilizia abitativa), data
+di nascita 15.11.1949
+Ex Ministro aggiunto
+dell’informazione e della
+propaganda presso
+l’Ufficio del Presidente,
+data di nascita 12.1.1957
+Ex Ministro dell’energia e
+dello sviluppo energetico
+(ex Ministro della funzione
+pubblica, del lavoro e della
+previdenza sociale), data di
+nascita 7.5.1950
 Vice Segretario del Politburo dello ZANU (PF),
-incaricato degli affari finanziari, data di nascita
-15.6.1940
-Ministro aggiunto dell’indigenizzazione e
-dell’emancipazione, generale dell’aviazione in
-pensione [già Segretario del Politburo dello
-ZANU (PF) incaricato dell’emancipazione e
-dell’indigenizzazione], data di nascita 8.10.1948
-Vice Ministro dello sviluppo economico
-Presidente della commissione presidenziale
-d’esame sulla riforma agraria (ex Capo di
-gabinetto), data di nascita 30.10.1938
-Commissario superiore aggiunto di polizia, Capo
-della polizia di Harare
-Direttore dell’amministrazione penitenziaria, data
-di nascita 4.3.1947
-Vice Ministro della scienza e della tecnologia
-(N.B. nipote di Robert Gabriel Mugabe)
-Generale in pensione (ex capo di Stato maggiore
-della difesa), data di nascita 27.9.1943
+incaricato degli affari
+giuridici, data di nascita
+1945. NB: Ambasciatore in
+Sudafrica
+Ministro dell’industria e
+del commercio internazionale (ex Governatore
+della provincia del Matabeleland settentrionale) [Vice
+Segretario del Politburo
+dello ZANU (PF), incaricato della sicurezza
+nazionale], data di nascita
+12.10.1951
+Vice Presidente, data di
+nascita 6.12.1923
+
+71.
+
+Msipa, Cephas
+George
+
+72.
+
+Muchena, Olivia
+Nyembesi (alias
+Nyembezi)
+
+Ex membro del governo, con cui
+mantiene legami.
+
+Ex membro del Politburo, che
+mantiene legami con il governo e
+con la sua politica.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Governatore della
+Legato al governo e responsabile
+provincia di Midlands, data di gravi violazioni dei diritti
+di nascita 7.7.1931
+umani.
+Ministro aggiunto della
+Membro del governo e, come
+scienza e della tecnologia
+tale, coinvolta in attività che
+presso l’Ufficio del Presicostituiscono una seria minaccia
+dente (ex Ministro aggiunto per la democrazia, il rispetto dei
+presso l’Ufficio del Vice
+diritti umani e lo stato di diritto.
+Presidente Msika), data di
+nascita 18.8.1946
 
 13
 
 946.209.2
 
+Nome
+
+73.
+
+74.
+75.
+
+Commercio con l’estero
+
+Carica, altre informazioni
+
+Muchinguri, Oppah Ministro della condizione
+Chamu Zvipange
+femminile, delle questioni
+di genere e dello sviluppo
+sociale [Segretario del
+Politburo dello ZANU
+(PF), incaricato delle
+questioni di genere e della
+cultura], data di nascita
+14.12.1958
+Mudede, Tobaiwa
+Conservatore generale
+(Tonneth)
+dello stato civile, data di
+nascita 22.12.1942
+Mudenge, Isack
+Ministro dell’istruzione
+Stanilaus
+superiore e terziaria (ex
+Gorerazvo
+Ministro degli esteri), data
+di nascita 17.12.1941
+
+76.
+
+Mugabe, Grace
+
+Data di nascita 23.7.1965
+
+77.
+
+Mugabe, Sabina
+
+78.
+
+Mugariri, Bothwell
+
+Membro del «Senior
+Committee» del Politburo
+dello ZANU (PF), data di
+nascita 14.10.1934
+Commissario superiore
+aggiunto di polizia
+
+79.
+
+Muguti, Edwin
+
+80.
+
+Mujuru, Joyce
+Teurai Ropa
+
+81.
+
+Mujuru, Solomon
+T.R.
+
+82.
+
+Mumbengegwi,
+Samuel Creighton
+
 14
+
+Motivi dell’inserimento nell’elenco
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+È legato al governo e partecipa
+alla definizione o all’attuazione
+della sua politica.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Moglie del capo del governo e,
+come tale, coinvolta in attività
+che costituiscono una seria
+minaccia per la democrazia, il
+rispetto dei diritti umani e lo stato
+di diritto.
+Membro del Politburo e, come
+tale, strettamente legata al
+governo e alla sua politica.
+
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
+Vice Ministro della salute e Membro del governo e, come
+dell’infanzia, data di
+tale, coinvolto in attività che
+nascita 1965
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Vice presidente (ex MiniMembro del governo e, come
+stro delle risorse idriche e
+tale, coinvolta in attività che
+dello sviluppo infrastruttu- costituiscono una seria minaccia
+rale), data di nascita
+per la democrazia, il rispetto dei
+15.4.1955
+diritti umani e lo stato di diritto.
+Membro del «Senior
+Membro del Politburo e, come
+Committee» del Politburo
+tale, strettamente legato al
+dello ZANU (PF), data di
+governo e alla sua politica.
+nascita 1.5.1949
+Ministro delle finanze (ex
+Membro del governo e, come
+Ministro aggiunto
+tale, coinvolto in attività che
+dell’indigenizzazione e
+costituiscono una seria minaccia
+dell’emancipazione), data
+per la democrazia, il rispetto dei
+di nascita 23.10.1942
+diritti umani e lo stato di diritto.
+
+Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+83.
+
+Mumbengegwi,
+Simbarashe
+
+Ministro degli esteri, data
+di nascita 20.7.1945
+
+84.
+
+Murerwa, Herbert
+Muchemwa
+Musariri,
+Munyaradzi
+
+Ex Ministro delle finanze,
+data di nascita 31.7.1941
+Vice capo della polizia
+
+86.
+
+Mushohwe,
+Christopher
+Chindoti
+
+87.
+
+Mutasa, Didymus
+Noel Edwin
+
+88.
+
+Mutezo, Munacho
+
+Ministro dei trasporti e
+delle comunicazioni (ex
+Vice Ministro dei trasporti
+e delle comunicazioni),
+data di nascita 6.2.1954
+Ministro aggiunto della
+sicurezza nazionale, della
+riforma agraria e dei
+reinsediamenti presso
+l’Ufficio del Presidente,
+Segretario per
+l’amministrazione dello
+ZANU (PF), data di nascita
+27.7.1935
+Ministro delle risorse
+idriche e dello sviluppo
+infrastrutturale
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex membro del governo, con cui
+mantiene legami.
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+89.
+
+Mutinhiri, Ambros
+(alias Ambrose)
+
+Ministro della gioventù,
+delle questioni di genere e
+dell’occupazione, generale
+di brigata in pensione
+
+90.
+
+Mutinhiri, Tracey
+
+Vice Ministro
+dell’indigenizzazione e
+dell’emancipazione (ex
+Vicepresidente del Senato)
+
+91.
+
+Mutiwekuziva,
+Vice Ministro dello
+Kenneth Kaparadza sviluppo delle piccole e
+medie imprese e
+dell’occupazione, data di
+nascita 27.5.1948
+Muzenda, Tsitsi V. Membro del «Senior
+Committee» del Politburo
+dello ZANU (PF), data di
+nascita 28.10.1922
+Muzonzini, Elisha
+Generale di brigata (ex
+Direttore generale
+dell’Organizzazione
+centrale di intelligence),
+data di nascita 24.6.1957
+
+85.
+
+92.
+
+93.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolta in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Ex membro delle forze di sicurezza e responsabile di gravi
+violazioni della libertà di riunione
+pacifica.
+
+15
+
+946.209.2
+
+94.
+
+95.
+
+96.
+
+97.
+
+98.
+
+99.
+
+100.
+
+101.
+
+102.
+
+103.
+
+16
+
+Commercio con l’estero
+
+Nome
+
+Carica, altre informazioni
+
+Mzembi, Walter
+
+Vice Ministro delle risorse
+idriche e dello sviluppo
+infrastrutturale, data di
+nascita 16.3.1964
+
+Motivi dell’inserimento nell’elenco
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ncube, Abedinico
+Vice Ministro della funzio- Membro del governo e, come
+ne pubblica, del lavoro e
+tale, coinvolto in attività che
+della previdenza sociale (ex costituiscono una seria minaccia
+Vice Ministro degli esteri), per la democrazia, il rispetto dei
+data di nascita 13.10.1954
+diritti umani e lo stato di diritto.
+Ndlovu, Naison K. Segretario del Politburo
+Membro del Politburo e, come
+dello ZANU (PF),
+tale, strettamente legato al
+incaricato della produzione governo e alla sua politica.
+e del lavoro, data di nascita
+22.10.1930
+Ndlovu, Richard
+Vice Segretario del PolitMembro del Politburo e, come
+buro dello ZANU (PF)
+tale, strettamente legato al
+incaricato della logistica,
+governo e alla sua politica.
+data di nascita 26.6.1942
+Ndlovu, Sikhanyiso Ministro dell’informazione Membro del governo e, come
+e della propaganda (ex
+tale, coinvolto in attività che
+Vice Ministro
+costituiscono una seria minaccia
+dell’istruzione superiore e
+per la democrazia, il rispetto dei
+terziaria), data di nascita
+diritti umani e lo stato di diritto.
+20.9.1949
+Nguni, Sylvester
+Ministro dello sviluppo
+Membro del governo e, come
+economico (ex Vice
+tale, coinvolto in attività che
+Ministro dell’agricoltura),
+costituiscono una seria minaccia
+data di nascita 4.8.1955
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Nhema, Francis
+Ministro dell’ambiente e
+Membro del governo e, come
+del turismo, data di nascita tale, coinvolto in attività che
+7.4.1959
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Nkomo, John
+Presidente del Parlamento
+Membro del governo e, come
+Landa
+(ex Ministro degli affari
+tale, coinvolto in attività che
+speciali presso l’Ufficio del costituiscono una seria minaccia
+Presidente), data di nascita per la democrazia, il rispetto dei
+22.8.1934
+diritti umani e lo stato di diritto.
+Nyambuya,
+Ministro dell’energia e
+Membro del governo e, come
+Michael Reuben
+dello sviluppo energetico
+tale, coinvolto in attività che
+(ex Tenente generale,
+costituiscono una seria minaccia
+Governatore della provinper la democrazia, il rispetto dei
+cia di Manicaland), data di diritti umani e lo stato di diritto.
+nascita 23.7.1955
+Nyanhongo,
+Vice Ministro dei trasporti Membro del governo e, come
+Magadzire Hubert
+e delle comunicazioni
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+104.
+
+Nyathi, George
+
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+
+105.
+
+Nyoni, Sithembiso
+Gile Glad
+
+106.
+
+Parirenyatwa,
+David Pagwese
+
+Vice Segretario del Politburo dello ZANU (PF),
+incaricato della scienza e
+della tecnologia
+Ministro dello sviluppo
+delle piccole e medie
+imprese e
+dell’occupazione, data di
+nascita 20.9.1949
+Ministro della salute e
+dell’infanzia (ex Vice
+Ministro), data di nascita
+2.8.1950
+
+107.
+
+Patel, Khantibhal
+
+108.
+
+Pote, Selina M.
+
+109.
+
+Sakabuya, Morris
+
+110.
+
+Sakupwanya,
+Stanley
+
+111.
+
+Samkange, Nelson
+Tapera Crispen
+
+112.
+
+Sandi or Sachi, E.
+(?)
+
+113.
+
+Savanhu, Tendai
+
+114.
+
+Sekeramayi,
+Sydney (alias
+Sidney) Tigere
+
+115.
+
+Sekeremayi,
+Lovemore
+
+Vice Segretario del Politburo dello ZANU (PF),
+incaricato degli affari
+finanziari, data di nascita
+28.10.1928
+Vice Segretario del Politburo dello ZANU (PF),
+incaricata delle questioni di
+genere e della cultura
+Vice Ministro degli enti
+locali, dei lavori pubblici e
+dell’edilizia abitativa
+Vice Segretario del Politburo dello ZANU (PF),
+incaricato della sanità e
+dell’infanzia
+Governatore della provincia del Mashonaland
+occidentale
+Vice Segretario del Politburo dello ZANU (PF),
+incaricato della condizione
+femminile
+Vice Segretario dello
+ZANU (PF), incaricato dei
+trasporti e della previdenza
+sociale, data di nascita
+21.3.1968
+Ministro della difesa, data
+di nascita 30.3.1944
+
+Commissario elettorale
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Membro del Politburo e, come
+tale, strettamente legata al
+governo e alla sua politica.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+È legato al governo e partecipa
+alla definizione o all’attuazione
+della sua politica di oppressione.
+
+17
+
+946.209.2
+
+Commercio con l’estero
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+116.
+
+Shamu, Webster
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+
+117.
+
+Shamuyarira,
+Nathan
+Marwirakuwa
+
+118.
+
+Shiri, Perence
+
+Ministro aggiunto incaricato dell’attuazione delle
+politiche (ex Ministro
+aggiunto incaricato
+dell’attuazione delle
+politiche presso l’Ufficio
+del Presidente), data di
+nascita 6.6.1945
+Segretario del Politburo
+dello ZANU (PF),
+incaricato dell’informazione e della propaganda,
+data di nascita 29.9.1928
+Generale dell’aviazione,
+data di nascita 1.11.1955
+
+119.
+
+Shumba, Isaiah
+Masvayamwando
+
+120.
+
+Sibanda, Jabulani
+
+121.
+
+Sibanda, Misheck
+Julius Mpande
+
+122.
+
+Sibanda, Phillip
+Valerio (alias
+Valentine)
+
+123.
+
+Sikosana, Absolom
+
+124.
+
+Stamps, Timothy
+
+125.
+
+Tawengwa,
+Solomon Chirume
+
+18
+
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
+
+È membro delle forze di
+sicurezza e partecipa alla definizione o all’attuazione della politica di oppressione del governo.
+Vice Ministro
+Membro del governo e, come
+dell’istruzione, dello sport
+tale, coinvolto in attività che
+e della cultura, data di
+costituiscono una seria minaccia
+nascita 3.1.1949
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex Presidente dell’Associa- È legato al governo e partecipa
+zione nazionale dei
+alla definizione o all’attuazione
+veterani di guerra, data di
+della sua politica di oppressione.
+nascita 31.12.1970
+Capo di gabinetto (succes- Membro del governo e, come
+sore del n. 126 Charles
+tale, coinvolto in attività che
+Utete), data di nascita
+costituiscono una seria minaccia
+3.5.1949
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Comandante dell’esercito
+È membro delle forze di
+nazionale dello Zimbabwe, sicurezza e partecipa alla definiGenerale di divisione, data zione o all’attuazione della
+di nascita 25.8.1956
+politica di oppressione del
+governo.
+Segretario del Politburo
+Membro del Politburo e, come
+dello ZANU (PF),
+tale, strettamente legato al
+incaricato degli affari della governo e alla sua politica.
+gioventù
+Consigliere per la sanità
+È legato al governo e partecipa
+presso l’Ufficio del Presialla definizione o all’attuazione
+dente, data di nascita
+della sua politica di oppressione.
+15.10.1936
+Vice Segretario del PolitMembro del Politburo e, come
+buro dello ZANU (PF),
+tale, strettamente legato al
+incaricato degli affari
+governo e alla sua politica.
+finanziari, data di nascita
+15.6.1940
+
+Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
+
+Nome
+
+Carica, altre informazioni
+
+Motivi dell’inserimento nell’elenco
+
+126.
+
+Udenge, Samuel
+
+Ministro aggiunto delle
+imprese pubbliche (ex Vice
+Ministro dello sviluppo
+economico)
+
+127.
+
+Utete, Charles
+
+128.
+
+Veterai, Edmore
+
+129.
+
+Zimonte, Paradzai
+
+Presidente della commissione presidenziale
+d’esame sulla riforma
+agraria (ex Capo di gabinetto), data di nascita
+30.10.1938
+Vice capo della polizia di
+grado superiore, responsabile del comando di Harare
+Direttore
+dell’amministrazione
+penitenziaria, data di
+nascita 4.3.1947
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+È legato al governo e partecipa
+alla definizione o all’attuazione
+della sua politica di oppressione.
+
+130.
+
+Zhuwao, Patrick
+
+Vice Ministro della scienza
+e della tecnologia (NB:
+nipote di Mugabe)
+
+131.
+
+Zvinavashe, Vitalis
+
+Politburo, Comitato per
+l’indigenizzazione e
+l’emancipazione, data di
+nascita 27.9.1943
+
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
+È membro delle forze di
+sicurezza e partecipa alla definizione o all’attuazione della
+politica di oppressione del
+governo.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo stato di diritto.
+Ex membro delle forze di
+sicurezza; partecipa alla definizione o all’attuazione della
+politica repressiva del governo ed
+è membro del Politburo.
+
+19
+
+946.209.2
+
+20
 
 Commercio con l’estero

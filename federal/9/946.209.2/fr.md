@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20050906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20050906-fr-pdf-a.pdf"
+version: "2007-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 6 septembre 2005)
+du 19 mars 2002 (Etat le 3 août 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -129,8 +129,8 @@ Contrôles
 
 2
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
 
@@ -298,99 +298,273 @@ Commerce extérieur
 Mesures à l’encontre du Zimbabwe
 
 Annexe 210
-(art. 2, al. 1 et 2, art. 4, al. 1)
+(art. 2, al. 1 et 2, et art. 4, al. 1)
 
 Liste des personnes soumises aux sanctions financières et
 à l’interdiction d’entrée et de transit
-(**: Nouvelles inscriptions prenant effet le 6 septembre 2005)
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
 1.
+
+Mugabe, Robert
+Gabriel
+
+Président, né le 21.2.1924
+
 2.
+
+Bonyongwe,
+Happyton
+
+Chef du gouvernement et
+responsable en tant que tel
+d’activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Est lié au gouvernement et
+complice de l’élaboration ou de la
+mise en œuvre de la politique de
+répression menée par l’Etat.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
 3.
 
 4.
+
+Directeur général des
+services centraux de
+renseignement, né le
+6.11.1960
+Buka (alias Bhuka), Cabinet du président et
+Flora
+anciennement: ministre
+d’Etat chargée des affaires
+spéciales, responsable de la
+question agraire et de la
+redistribution des terres
+(anciennement: ministre
+d’Etat au cabinet du viceprésident et ministre d’Etat
+chargée du programme de
+réforme agraire au cabinet
+du président), née le
+25.2.1968
+Bvudzijena, Wayne «Assistant Police
+Commissioner», porteparole de la police
+
 5.
+
+Chapfika, David
+
 6.
+
+Charamba, George
+
 7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
+
+Charumbira,
+Fortune Zefanaya
 
 10
 
-Mugabe, Robert Gabriel
-Bonyongwe, Happyton
+Membre des forces de sécurité et
+portant une large responsabilité
+dans les graves violations des
+droits de l’homme.
+Vice-ministre de
+Membre du gouvernement et
+l’agriculture (ancienneparticipant, en tant que tel, à des
+ment: vice-ministre des
+activités portant gravement
+finances), né le 7.4.1957
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Secrétaire permanent,
+Membre du gouvernement et
+département de
+participant, en tant que tel, à des
+l’information et de la
+activités portant gravement
+communication, né le
+atteinte à la démocratie, au
+4.4.1963
+respect des droits de l’homme et
+à l’Etat de droit.
+Anciennement: viceAncien membre du gouvernement
+ministre de l’administration ayant gardé des liens avec ce
+locale, des travaux publics dernier.
+et du logement, né le
+10.6.1962
 
-Président, né le 21.2.1924
-Directeur général des services centraux de
-renseignement, né le 6.11.1960
-Buka (alias Bhuka), Flora
-Ministre des affaires spéciales, chargée des
-programmes agraires et de réinstallation
-(anciennement: «Minister of State» au cabinet du
-vice-président et «Minister of State» chargée du
-programme de réforme agraire au cabinet du
-président), née le 25.2.1968
-** Bvudzijena, Wayne
-commissaire de police adjoint
-Chapfika, David
-Vice-ministre des finances (anciennement: viceministre des finances et du développement
-économique), né le 7.4.1957
-Charamba, George
-Secrétaire permanent, département de
-l’information et de la publicité, né le 4.4.1963
-Charumbira, Fortune Zefanaya
-Anciennement: vice-ministre des collectivités
-locales, des travaux publics et du logement, né
-le 10.6.1962
-**Chigudu, Tinaye
-Gouverneur de la province de Manicaland
-Chigwedere, Aeneas Soko
-Ministre de l’éducation, des sports et de la
-culture, né le 25.11.1939
-**Chihota, Phineas
-Vice-ministre de l’industrie et du commerce
-international
-Chihuri, Augustine
-Préfet de police, né le 10.3.1953
-**Chimbudzi, Alice
-Membre du Comité du Politburo de la ZANU-PF
-**Chimutengwende, Chen
-«Minister of State» aux affaires publiques et
-interactives (anciennement: ministre de la poste et
-des télécommunications), né le 28.8.1943
-Chinamasa, Patrick Anthony
-Ministre de la justice et des affaires
-parlementaires, né le 25.1.1947
-Chindori-Chininga, Edward Takaruza Anciennement: ministre des mines et du
-développement minier, né le 14.3.1955
-Chipanga, Tongesai Shadreck
-Anciennement: vice-ministre de l’intérieur,
-né le 10.10.1946
-**Chitepo, Victoria
-Membre du Comité du Politburo de la ZANU-PF,
-née le 27.3.1928
-Chiwenga, Constantine
-Commandant des forces de défense
-zimbabwéennes, général (anciennement: général
-de corps d’armée, armée de terre), né le 25.8.1956
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 25 août 2005 (RO 2005 4433).
+Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3797).
 
 7
 
 946.209.2
 
+Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+8.
+
+Chigudu, Tinaye
+
+Gouverneur de la province
+du Manicaland
+
+9.
+
+Chigwedere,
+Aeneas Soko
+
+10.
+
+Chihota, Phineas
+
+11.
+
+Chihuri, Augustine
+
+12.
+
+Chimbudzi, Alice
+
+13.
+
+Chimutengwende,
+Chen
+
+14.
+
+Chinamasa, Patrick
+Anthony
+
+15.
+
+Chindori-Chininga,
+Edward Takaruza
+
+16.
+
+Chipanga, Tongesai Shadreck
+
+17.
+
+Chitepo, Victoria
+
+18.
+
+Chiwenga,
+Constantine
+
+8
+
+Raison de leur présence sur la liste
+
+Est lié au gouvernement et porte
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Ministre de l’éducation, des Membre du gouvernement et
+sports et de la culture, né le participant, en tant que tel, à des
+25.11.1939
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Vice-ministre de l’industrie Membre du gouvernement et
+et du commerce interparticipant, en tant que tel, à des
+national
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+«Police Commissioner»,
+Membre des forces de sécurité et
+né le 10.3.1953
+portant une large responsabilité
+dans les graves violations de la
+liberté de réunion pacifique.
+Membre du comité du
+Membre du Politburo et étroitePolitburo de la ZANU-PF
+ment lié, en tant que tel, au
+gouvernement et à sa politique.
+Ministre d’Etat aux affaires Membre du gouvernement et
+publiques et interactives
+participant, en tant que tel, à des
+(anciennement: ministre de activités portant gravement
+la poste et des téléatteinte à la démocratie, au
+communications), né le
+respect des droits de l’homme et
+28.8.1943
+à l’Etat de droit.
+Ministre de la justice, des
+Membre du gouvernement et
+affaires juridiques et
+participant, en tant que tel, à des
+parlementaires, né le
+activités portant gravement
+25.1.1947
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Anciennement: ministre
+Ancien membre du gouvernement
+des mines et du
+ayant gardé des liens avec ce
+développement minier, né
+dernier.
+le 14.3.1955
+Anciennement: viceAncien membre du gouvernement
+ministre de l’intérieur, né le ayant gardé des liens avec ce
+10.10.1946
+dernier.
+Membre du comité du
+Membre du Politburo et
+Politburo de la ZANU-PF, étroitement lié, en tant que tel, au
+né le 27.3.1928
+gouvernement et à sa politique.
+Commandant des forces de Membre des forces de sécurité et
+défense zimbabwéennes,
+complice de l’élaboration ou de la
+général (anciennement:
+mise en œuvre de la politique de
+général de corps d’armée,
+répression menée par l’Etat.
+armée de terre), né le
+25.8.1956
+
+Mesures à l’encontre du Zimbabwe
+
+946.209.2
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
 19.
 
-**Chiweshe, George
+Chiweshe, George
+
+Est lié au gouvernement et
+complice de l’élaboration ou de la
+mise en œuvre de la politique de
+répression menée par l’Etat.
 
 20.
 
@@ -398,608 +572,1579 @@ Chiwewe, Willard
 
 21.
 
-Chombo, Ignatius Morgan Chininya
+Chombo, Ignatius
+Morgan Chininya
+
+Président, commission
+électorale du Zimbabwe
+(juge à la Cour suprême et
+président du comité chargé
+des délimitations controversées), né le 4.6.1953
+Gouverneur de la province
+de Masvingo (anciennement: secrétaire principal
+chargé des affaires spéciales au cabinet du président), né le 19.3.1949
+Ministre de
+l’administration locale, des
+travaux publics et du
+développement urbain,
+né le 1.8.1952
 
 22.
-
-Dabengwa, Dumiso
-
 23.
-
-**Damasane, Abigail
 
 24.
 
-Goche, Nicholas Tasunungurwa
-
 25.
-
-**Gombe, G
 
 26.
 
-Gula-Ndebele, Sobuza
-
 27.
-
-Gumbo, Rugare Eleck Ngidi
-
 28.
 
-Hove, Richard
+Ancien membre du gouvernement
+ayant gardé des liens avec ce
+dernier et portant une large
+responsabilité dans les graves
+violations des droits de l’homme.
 
-29.
-30.
-
-Hungwe, Josaya (alias Josiah)
-Dunira
-**Jokonya, Tichaona
-
-31.
-
-Kangai, Kumbirai
-
-32.
-
-Karimanzira, David Ishemunyoro
-Godi
-
-33.
-
-Kasukuwere, Saviour
-
-34.
-
-**Kaukonde, Ray
-
-35.
-
-Kuruneri, Christopher Tichaona
-
-36.
-
-Langa, Andrew
-
-37.
-
-Lesabe, Thenjiwe V.
-
-8
-
-Commerce extérieur
-
-Président, Commission électorale du Zimbabwe
-(Juge à la Cour suprême et président du comité
-chargé des délimitations controversées),
-né le 4.6.1953
-Gouverneur de la province de Masvingo
-(anciennement: secrétaire principal chargé des
-affaires spéciales au cabinet du président),
-né le 19.3.1949
-Ministre des collectivités locales, des travaux
-publics et du logement, né le 1.8.1952
-Membre du Senior Committee du Politburo de la
-ZANU-PF, né en 1939
-Vice-ministre à la condition féminine, à l’égalité
-entre les sexes et au développement
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Dabengwa, Dumiso Cadre du comité du PolitMembre du Politburo et étroiteburo de la ZANU-PF, né en ment lié, en tant que tel, au
+1939
+gouvernement et à sa politique.
+Damasane, Abigail Vice-ministre de la
+Membre du gouvernement et
+condition féminine, de la
+participant, en tant que tel, à des
+parité et du développement activités portant gravement
 communautaire
-Ministre de la fonction publique, du travail et des
-affaires sociales (anciennement: «Minister of
-State» chargé de la sécurité nationale au cabinet
-du Président), né le 1.8.1946
-Président de la Commission de surveillance
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Dokora, Lazarus
+Vice-ministre de
+Membre du gouvernement et
+l’enseignement supérieur,
+participant, en tant que tel, à des
+né le 3.11.1957
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Georgias, Aguy
+Vice-ministre du
+Membre du gouvernement et
+développement
+participant, en tant que tel, à des
+économique, né le
+activités portant gravement
+22.6.1935
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Goche, Nicholas
+Ministre de la fonction
+Membre du gouvernement et
+Tasunungurwa
+publique, du travail et des
+participant, en tant que tel, à des
+affaires sociales (ancienactivités portant gravement
+nement: ministre d’Etat
+atteinte à la démocratie, au
+chargé de la sécurité
+respect des droits de l’homme et
+nationale au cabinet du
+à l’Etat de droit.
+président), né le 1.8.1946
+Gombe, G
+Président de la CommisPartage la responsabilité des
+sion de surveillance
+élections frauduleuses de 2005.
 électorale
-Anciennement: président de la Commission
-de surveillance électorale
-Ministre du développement économique
-(anciennement: «Minister of State» chargé des
-entreprises publiques et des organismes semipublics au cabinet du Président), né le 8.3.1940
-Secrétaire du Politburo de la ZANU-PF, chargé
-des affaires économiques, né en 1935
-Anciennement: gouverneur de la province
-de Masvingo, né le 7.11.1935
-Ministre de l’information et de la publicité,
-né le 27.12.1938
-Membre du comité du Politburo de la ZANU-PF,
-né le 17.2.1938
-Gouverneur de la province de Harare et secrétaire
-du Politburo de la ZANU-PF, chargé des finances,
-né le 25.5.1947
-Vice-ministre de la jeunesse et de la création
-d’emplois, et secrétaire adjoint du Politburo
-de la ZANU-PF, chargé de la jeunesse,
-né le 23.10.1970
-Gouverneur de la province du Mashonaland
-oriental, né le 4.3.1963
-Anciennement: ministre des finances et du
-développement économique, né le 4.4.1949. NB:
-actuellement en détention
-Vice-ministre de l’environnement et du tourisme;
-anciennement: vice-ministre des transports et des
-communications
-Secrétaire du Politburo de la ZANU-PF, chargée
-de la condition féminine, née en 1933
-
-Mesures à l’encontre du Zimbabwe
-
-38.
-39.
-
-Machaya, Jason (alias Jaison) Max
-Kokerai
-Made, Joseph Mtakwese
-
-40.
-
-Madzongwe, Edna (alias Edina)
-
-41.
-
-Mahofa, Shuvai Ben
-
-42.
-
-Mahoso, Tafataona
-
-43.
-
-Makoni, Simbarashe
-
-44.
-45.
-
-**Makwavarara, Sekesai
-Malinga, Joshua
-
-46.
-
-Mangwana, Paul Munyaradzi
-
-47.
-
-Manyika, Elliot Tapfumanei
-
-48.
-
-Manyonda, Kenneth Vhundukai
-
-49.
-
-Marumahoko, Rueben
-
-50.
-
-Masawi, Ephrahim Sango
-
-51.
-
-Masuku, Angeline
-
-52.
-53.
-
-Mathema, Cain
-Mathuthu, Thokozile
-
-54.
-
-**Matiza, Joel Biggie
-
-55.
-
-**Matonga, Brighton
-
-56.
-57.
-
-**Matshalaga, Obert
-**Matshyia, Melusi (Mike)
-
-58.
-
-**Mbiriri, Partson
-
-946.209.2
-
-Anciennement: vice-ministre des mines et
-du développement minier, né le 13.6.1952
-Ministre de l’agriculture et du développement
-rural (anciennement: ministre de l’agriculture et
-de la redistribution des terres), né le 21.11.1954
-Secrétaire adjointe du Politburo de la ZANU-PF,
-chargée de la production et du travail,
-née le 11.7.1943
-Anciennement: vice-ministre de la jeunesse,
-de l’égalité entre les sexes et de la création
-d’emplois, née le 4.4.1941
-Président de la Commission des médias et
-de l’information
-Secrétaire général adjoint du Politburo de la
-ZANU-PF, chargé des affaires économiques
-(anciennement: ministre des finances),
-né le 22.3.1950
-Maire faisant fonction de Harare (ZANU-PF).
-Secrétaire adjoint du Politburo de la ZANU-PF,
-secrétaire adjoint aux personnes handicapées et
-défavorisées, né le 28.4.1944
-«Minister of State» (anciennement: ministre
-de la fonction publique, du travail et des affaires
-sociales), né le 10.8.1961
-Ministre sans portefeuille (anciennement: ministre
-de la jeunesse, de l’égalité entre les sexes et
-de la création d’emplois), né le 30.7.1955
-Anciennement: vice-ministre de l’industrie et
-du commerce international, né le 10.8.1934
-Vice-ministre de l’intérieur (anciennement:
-vice-ministre de l’énergie et du développement
-énergétique), né le 4.4.1948
-Gouverneur de la province du Mashonaland
-Central
-Gouverneur de la province du Matabeleland-Sud
-(Secrétaire du Politburo de la ZANU-PF, chargée
-des personnes handicapées et défavorisées),
-née le 14.10.1936
-Gouverneur de la province de Bulawayo
-Gouverneur de la province du Matabeleland-Nord
-et secrétaire adjointe du Politburo de la ZANUPF, chargée des transports et des services sociaux
-Vice-ministre du logement rural et des infrastructures sociales, né le 17.8.1960
-Vice-ministre de l’information et de la publicité,
-né en 1969
-Vice-ministre des affaires étrangères
-Secrétaire permanent, ministre des affaires
-intérieures
-Secrétaire permanent, ministre de l’administration
-locale, des travaux publics et du développement
+Gula-Ndebele,
+Anciennement: président
+Est lié au gouvernement et
+Sobuza
+de la Commission de
+complice de l’élaboration ou de la
+surveillance électorale
+mise en œuvre de la politique de
+répression menée par l’Etat.
 
 9
 
 946.209.2
 
-59.
-60.
-61.
-62.
-63.
+29.
 
-64.
-65.
+30.
 
-66.
-67.
-68.
+31.
 
-69.
+32.
+33.
 
-70.
-71.
-72.
-73.
-74.
-75.
-76.
+34.
+
+35.
+
+36.
+
+37.
+
+38.
+39.
 
 10
 
-Midzi, Amos Bernard (Mugenva)
-
 Commerce extérieur
 
-Ministre des mines et du développement minier
-(anciennement: ministre de l’énergie et du
-développement énergétique), né le 4.7.1952
-Mnangagwa, Emmerson Dambudzo Ministre du logement rural et des infrastructures
-sociales (anciennement: président du Parlement),
-né le 15.9.1946
-Mohadi, Kembo Campbell Dugishi Ministre de l’intérieur (anciennement: viceministre des collectivités locales, des travaux
-publics et du logement), né le 15.11.1949
-Moyo, Jonathan
-Anciennement: «Minister of State» chargé de
-l’information et de la publicité au cabinet du
-Président, né le 12.1.1957
-Moyo, July Gabarari
-Anciennement: ministre de l’énergie et du
-développement énergétique (anciennement:
-ministre de la fonction publique, du travail et des
-affaires sociales), né le 7.5.1950
-Moyo, Simon Khaya
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé des affaires juridiques, né en 1945.
-NB: ambassadeur en Afrique du Sud
-Mpofu, Obert Moses
-Ministre de l’industrie et du commerce international (anciennement: gouverneur de la
-province du Matabeleland-Nord) (Secrétaire
-adjoint du Politburo de la ZANU-PF, chargé de la
-sécurité nationale), né le 12.10.1951
-Msika, Joseph W.
-Vice-président, né le 6.12.1923
-Msipa, Cephas George
-Gouverneur de la province des Midlands,
-né le 7.7.1931
-Muchena, Olivia Nyembesi (alias
-«Minister of State» chargée des sciences et de la
-Nyembezi)
-technologie au cabinet du Président (anciennement: «Minister of State» auprès du viceprésident Msika), née le 18.8.1946
-Muchinguri, Oppah Chamu Zvipange Ministre de la condition féminine, de l’égalité
-entre les sexes et du développement
-communautaire; secrétaire du Politburo de la
-ZANU-PF, chargée de l’égalité entre les sexes et
-de la culture, née le 14.12.1958
-Mudede, Tobaiwa (Tonneth)
-«Registrar General», né le 22.12.1942
-Mudenge, Isack Stanilaus Gorerazvo Ministre de l’enseignement supérieur (anciennement: ministre des affaires étrangères),
-né le 17.12.1941
-Mugabe, Grace
-Epouse de Robert Gabriel Mugabe,
-née le 23.7.1965
-Mugabe, Sabina
-Membre du Senior Committee du Politburo
-de la ZANU-PF, née le 14.10.1934
-**Muguti, Edwin
-Vice-ministre de la santé et de l’enfance,
-né en 1965
-Mujuru, Joyce Teurai Ropa
-Vice-présidente (anciennement: ministre
-des ressources hydriques et du développement
-des infrastructures), née le 15.4.1955
-Mujuru, Solomon T.R.
-Membre du Senior Committee du Politburo
-de la ZANU-PF, né le 1.5.1949
+Nom
+
+Fonction, autres informations
+
+Gumbo, Rugare
+Eleck Ngidi
+
+Ministre de l’agriculture
+(anciennement: ministre du
+développement économique), né le 8.3.1940
+
+Raison de leur présence sur la liste
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Hove, Richard
+Secrétaire du Politburo de
+Membre du Politburo et
+la ZANU-PF, chargé des
+étroitement lié, en tant que tel, au
+affaires économiques, né en gouvernement et à sa politique.
+1935
+Hungwe, Josaya
+Anciennement: gouverneur Est lié au gouvernement et porte
+(alias Josiah)
+de la province de
+une large responsabilité dans les
+Dunira
+Masvingo, né le 7.11.1935 graves violations des droits de
+l’homme.
+Kangai, Kumbirai
+Membre du comité du
+Membre du Politburo et étroitePolitburo de la ZANU-PF, ment lié, en tant que tel, au
+né le 17.2.1938
+gouvernement et à sa politique.
+Karimanzira, David Gouverneur de la province Est lié au gouvernement et porte
+Ishemunyoro Godi de Harare et secrétaire du
+une large responsabilité dans les
+Politburo de la ZANU-PF, graves violations des droits de
+chargé des finances, né le
+l’homme.
+25.5.1947
+Kasukuwere,
+Vice-ministre de la jeuMembre du gouvernement et
+Saviour
+nesse et de la création
+participant, en tant que tel, à des
+d’emplois et secrétaire
+activités portant gravement
+adjoint du Politburo de la
+atteinte à la démocratie, au
+ZANU-PF, chargé de la
+respect des droits de l’homme et
+jeunesse, né le 23.10.1970 à l’Etat de droit.
+Kaukonde, Ray
+Gouverneur de la province Est lié au gouvernement et porte
+du Mashonaland oriental,
+une large responsabilité dans les
+né le 4.3.1963
+graves violations des droits de
+l’homme.
+Kuruneri,
+Anciennement: ministre
+Ancien membre du gouvernement
+Christopher
+des finances et du
+ayant gardé des liens avec ce
+Tichaona
+développement
+dernier.
+économique, né le
+4.4.1949. NB: actuellement
+en détention
+Langa, Andrew
+Vice-ministre de
+Membre du gouvernement et
+l’environnement et du
+participant, en tant que tel, à des
+tourisme; anciennement:
+activités portant gravement
+vice-ministre des transports atteinte à la démocratie, au
+et des communications
+respect des droits de l’homme et
+à l’Etat de droit.
+Lesabe, Thenjiwe
+Membre du comité du
+Membre du Politburo et
+V.
+Politburo de la ZANU-PF, étroitement lié, en tant que tel, au
+née en 1933
+gouvernement et à sa politique.
+Mabunda, Musara- «Assistant Police
+Membre des forces de sécurité et
+hana
+Commissioner»
+portant une large responsabilité
+dans les graves violations de la
+liberté de réunion pacifique.
 
 Mesures à l’encontre du Zimbabwe
 
-77.
-
-Mumbengegwi, Samuel Creighton
-
-78.
-79.
-
-**Mumbengegwi, Simbarashe
-Murerwa, Herbert Muchemwa
-
-80.
-81.
-
-**Musariri, Munyaradzi
-Mushohwe, Christopher Chindoti
-
-82.
-
-Mutasa, Didymus Noel Edwin
-
-83.
-
-**Mutezo, Munacho
-
-84.
-
-Mutinhiri, Ambros (alias Ambrose)
-
-85.
-
-Mutiwekuziva, Kenneth Kaparadza
-
-86.
-
-Muzenda, Tsitsi V.
-
-87.
-
-Muzonzini, Elisha
-
-88.
-
-Ncube, Abedinico
-
-89.
-
-Ndlovu, Naison K.
-
-90.
-
-**Ndlovu, Richard
-
-91.
-
-Ndlovu, Sikhanyiso
-
-92.
-93.
-
-**Nguni, Sylvester
-Nhema, Francis
-
-94.
-
-Nkomo, John Landa
-
-95.
-
-Nyambuya, Michael Reuben
-
-96.
-97.
-
-**Nyanhongo, Magadzire Hubert
-**Nyathi, George
-
 946.209.2
 
-Anciennement: ministre de l’industrie et du
-commerce international, né le 23.10.1942
-Ministre des affaires étrangères, né le 20.7.1945
-Ministre des finances (anciennement: ministre
-de l’enseignement supérieur), né le 31.7.1941
-Commissaire de police adjoint
-Ministre des transports et des communications
-(anciennement: Vice-ministre des transports et
-des communications), né le 6.2.1954
-Ministre de la sécurité nationale (anciennement:
-ministre au cabinet du Président, chargé des
-affaires spéciales, responsable du programme de
-lutte contre la corruption et les monopoles et
-Secrétaire du Politburo de la ZANU-PF, chargé
-des relations extérieures), né le 27.7.1935
-Ministre des ressources hydriques et du
-développement des infrastructures
-Ministre de la jeunesse, de l’égalité entre les sexes
-et de la création d’emplois, général de brigade à la
-retraite
-Vice-ministre du développement des petites et
-moyennes entreprises et de la création d’emplois
-(anciennement: vice-ministre du développement
-des petites et moyennes entreprises),
-né le 27.5.1948
-Membre du Senior Committee du Politburo
-de la ZANU-PF, né le 28.10.1922
-Général de brigade (anciennement: directeur
-général des services de renseignement),
-né le 24.6.1957
-Vice-ministre de la fonction publique, du travail
-et des affaires sociales (anciennement: viceministre des affaires étrangères), né le 13.10.1954
-Secrétaire du Politburo de la ZANU-PF, chargé
-de la production et du travail, né le 22.10.1930
-Adjoint au Politburo de la ZANU-PF pour
-l’intendance, né le 26.6.1942
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé de l’intendance, né le 20.9.1949
-Vice-ministre de l’agriculture, né le 4.8.1955
-Ministre de l’environnement et du tourisme,
-né le 17.4.1959
-Président du Parlement (anciennement: ministre
-au cabinet du Président, chargé des affaires
-spéciales), né le 22.8.1934
-Ministre de l’énergie et du développement
-énergétique (anciennement: général de corps
-d’armée, gouverneur de la province de
-Manicaland), né le 23.7.1955
-Vice-ministre du transport et des communications
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé des sciences et de la technologie
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+40.
+
+Machaya, Jason
+(alias Jaison) Max
+Kokerai
+
+Ancien membre du gouvernement
+ayant gardé des liens avec ce
+dernier.
+
+41.
+
+Made, Joseph
+Mtakwese
+
+42.
+
+Madzongwe, Edna
+(alias Edina)
+
+Anciennement: viceministre des mines et du
+développement minier, né
+le 13.6.1952
+Ministre d’Etat chargé de
+l’ingénierie agricole et de
+la mécanisation (anciennement: ministre de
+l’agriculture et du développement rural), né le
+21.11.1954
+Présidente ZANU-PF du
+Sénat, née le 11.7.1943
+
+43.
+
+Mahofa, Shuvai
+Ben
+
+44.
+
+Mahoso, Tafataona
+
+45.
+
+Makoni, Simbarashe
+
+46.
+
+Makwavarara,
+Sekesai
+
+47.
+
+Malinga, Joshua
+
+48.
+
+Maluleke, Titus
+
+49.
+
+Mangwana, Paul
+Munyaradzi
+
+Anciennement: viceministre de la jeunesse, de
+la parité et de la création
+d’emplois, née le 4.4.1941
+Président de la Commission des médias et de
+l’information
+Secrétaire général adjoint
+du Politburo de la ZANUPF, chargé des affaires
+économiques (anciennement: ministre des
+finances), né le 22.3.1950
+Maire ad interim de Harare
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Ancien membre du gouvernement
+ayant gardé des liens avec ce
+dernier.
+Est lié au gouvernement et porte
+une large responsabilité dans les
+graves violations de la liberté
+d’expression et de l’indépendance
+des médias.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+
+Est lié au gouvernement et porte
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargé des personnes
+handicapées et défavorisées, né le 28.4.1944
+Vice-ministre de
+Membre du gouvernement et
+l’éducation, des sports et de participant, en tant que tel, à des
+la culture
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Ministre d’Etat chargé de
+Membre du gouvernement et
+l’indigénisation et de
+participant, en tant que tel, à des
+l’émancipation, né le
+activités portant gravement
+10.8.1961
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
 
 11
 
 946.209.2
 
-98.
+Commerce extérieur
 
-Nyoni, Sithembiso Gile Glad
+Nom
 
-99.
+Fonction, autres informations
 
-Parirenyatwa, David Pagwese
+50.
 
-100. **Patel, Khantibhal
-101. Pote, Selina M.
-102. Rusere, Tino
+Manyika, Elliot
+Tapfumanei
 
-103. **Sakabuya, Morris
-104. Sakupwanya, Stanley
-105. Samkange, Nelson Tapera Crispen
-106. **Sandi oder Sachi, E.
-107. **Savanhu, Tendai
-108. Sekeramayi, Sydney (alias Sidney)
-Tigere
-109. **Sekeremayi, Lovemore
-110. Shamu,Webster
+Ministre sans portefeuille
+(anciennement: ministre de
+la jeunesse, de la parité et
+de la création d’emplois),
+né le 30.7.1955
 
-111. Shamuyarira, Nathan Marwirakuwa
-112. Shiri, Perence
-113. Shumba, Isaiah Masvayamwando
-114. Sibanda, Jabulani
-115. Sibanda, Misheck Julius Mpande
-116. Sibanda, Phillip Valerio
-(alias Valentine)
-117. Sikosana, Absolom
-118. Stamps, Timothy
-119. Tawengwa, Solomon Chirume
+51.
+
+Manyonda,
+Kenneth
+Vhundukai
+
+52.
+
+Marumahoko,
+Reuben
+
+53.
+
+Masawi, Ephrahim
+Sango
+
+54.
+
+Masuku, Angeline
+
+55.
+
+Mathema, Cain
+
+56.
+
+Mathuthu, Thokozile
+
+57.
+
+Matiza, Joel Biggie
+
+58.
+
+Matonga, Brighton
 
 12
 
-Commerce extérieur
+Raison de leur présence sur la liste
 
-Ministre du développement des petites et
-moyennes entreprises et de la création d’emplois
-(anciennement: ministre du développement des
-petites et moyennes entreprises), née le 20.9.1949
-Ministre de la santé et de l’enfance (anciennement: vice-ministre), né le 2.8.1950
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé des finances, né le 28.10.1928
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargée de l’égalité entre les sexes et de la culture
-Vice-ministre des mines et du développement
-minier (anciennement: Vice-ministre des
-ressources hydriques et du développement des
-infrastructures), né le 10.5.1945
-Vice-ministre des collectivités locales,
-des travaux publics et du développement urbain
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé de la santé et de l’enfance
-Gouverneur de la province de Mashonaland Ouest
-Secrétaire adjoint du Politburo de la ZANU-PF
-pour la condition féminine
-Secrétaire adjoint de la ZANU-PF pour les
-transports et les affaires sociales, né le 21.3.1968
-Ministre de la défense, né le 30.3.1944
-Responsable en chef des élections
-«Minister of State» chargé de la mise en œuvre
-des politiques (anciennement: «Minister of State»
-chargé de la mise en oeuvre des politiques au
-cabinet du Président), né le 6.6.1945
-Secrétaire du Politburo de la ZANU-PF, chargé
-de l’information et de la publicité, né le 29.9.1928
-Général de corps aérien (armée de l’air),
-né le 1.11.1955
-Vice-ministre de l’éducation, des sports et de la
-culture, né le 3.1.1949
-Anciennement: président de l’association
-nationale des anciens combattants, né le
-31.12.1970
-Chef de cabinet (successeur de Charles Utete,
-no 122), né le 3.5.1949
-Commandant de l’armée nationale du Zimbabwe,
-général de corps d’armée, né le 25.8.1956
-Secrétaire du Politburo de la ZANU-PF, chargé
-de la jeunesse
-Conseiller pour la santé au cabinet du Président,
-né le 15.10.1936
-Secrétaire adjoint du Politburo de la ZANU-PF,
-chargé des finances, né le 15.6.1940
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Anciennement: viceAncien membre du gouvernement
+ministre de l’industrie et du ayant gardé des liens avec ce
+commerce international, né dernier.
+le 10.8.1934
+Vice-ministre des affaires
+Membre du gouvernement et
+étrangères (anciennement:
+participant, en tant que tel, à des
+vice-ministre de
+activités portant gravement
+l’intérieur), né le 4.4.1948
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Gouverneur de la province Est lié au gouvernement et porte
+du Mashonaland central
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Gouverneur de la province Est lié au gouvernement et porte
+du Matabeleland sud
+une large responsabilité dans les
+(secrétaire du Politburo de graves violations des droits de
+la ZANU-PF, chargée des
+l’homme.
+personnes handicapées et
+défavorisées), née le
+14.10.1936
+Gouverneur de la province Est lié au gouvernement et porte
+de Bulawayo
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Gouverneur de la province Est lié au gouvernement et porte
+du Matabeleland nord et
+une large responsabilité dans les
+secrétaire adjoint du
+graves violations des droits de
+Politburo de la ZANU-PF, l’homme.
+chargée des transports et
+des services sociaux
+Vice-ministre du logement Membre du gouvernement et
+rural et des équipements
+participant, en tant que tel, à des
+sociaux, né le 17.8.1960
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Vice-ministre de
+Membre du gouvernement et
+l’information et de la
+participant, en tant que tel, à des
+communication, né en 1969 activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
 
 Mesures à l’encontre du Zimbabwe
 
-120. Tungamirai, Josiah T.
+59.
 
-121. **Udenge, Samuel
-122. Utete, Charles
-123. **Veterai, Edmore
-124. Zimonte, Paradzai
-125. **Zhuwao, Patrick
-126. Zvinavashe, Vitalis
+60.
+
+61.
+62.
+
+63.
+
+64.
+
+65.
+
+66.
+
+67.
+
+Nom
+
+Fonction, autres informations
+
+Matshalaga, Obert
+
+Vice-ministre de l’intérieur
+(anciennement: viceministre des affaires
+étrangères), né le 21.4.1951
+à Mhute Kraal –
+Zvishavane
+Secrétaire permanent,
+Ministère de l’intérieur
 
 946.209.2
 
-«Minister of State», chargé de l’indigénisation et
-de l’autonomisation, général de corps aérien à la
-retraite (anciennement: Secrétaire du Politburo de
-la ZANU-PF, chargé de l’autonomisation et de
-l’indigénisation), né le 8.10.1948
-Vice-ministre du développement économique
-Président du comité présidentiel de révision
-foncière (anciennement: chef de cabinet),
-né le 30.10.1938
-commissaire de police adjoint en chef, officier
-commandant Harare
-Directeur de l’administration pénitentiaire,
-né le 4.3.1947
-Vice-ministre des sciences et de la technologie
-(NB: neveu de Robert Gabriel Mugabe)
-Général à la retraite (anciennement: chef d’étatmajor des armées), né le 27.9.1943
+Raison de leur présence sur la liste
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Matshiya, Melusi
+Membre du gouvernement et
+(Mike)
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Mavhaire,
+Membre du comité du
+Membre du Politburo et étroiteDzikamai
+Politburo de la ZANU-PF
+ment lié, en tant que tel, au
+gouvernement et à sa politique.
+Mbiriri, Partson
+Secrétaire permanent,
+Membre du gouvernement et
+Ministère de
+participant, en tant que tel, à des
+l’administration locale, des activités portant gravement
+travaux publics et du
+atteinte à la démocratie, au
+développement urbain
+respect des droits de l’homme et
+à l’Etat de droit.
+Midzi, Amos
+Ministre des mines et du
+Membre du gouvernement et
+Bernard (Mugenva) développement minier
+participant, en tant que tel, à des
+(anciennement: ministre de activités portant gravement
+l’énergie et de l’électricité), atteinte à la démocratie, au
+né le 4.7.1952
+respect des droits de l’homme et
+à l’Etat de droit.
+Mnangagwa,
+Ministre du logement rural Membre du gouvernement et
+Emmerson
+et des équipements sociaux participant, en tant que tel, à des
+Dambudzo
+(anciennement: président
+activités portant gravement
+du parlement), né le
+atteinte à la démocratie, au
+15.9.1946
+respect des droits de l’homme et
+à l’Etat de droit.
+Mohadi, Kembo
+Ministre de l’intérieur
+Membre du gouvernement et
+Campbell Dugishi
+(anciennement: viceparticipant, en tant que tel, à des
+ministre de l’administration activités portant gravement
+locale, des travaux publics atteinte à la démocratie, au
+et du logement), né le
+respect des droits de l’homme et
+15.11.1949
+à l’Etat de droit.
+Moyo, Jonathan
+Anciennement: ministre
+Ancien membre du gouvernement
+d’Etat chargé de
+participant à des activités portant
+l’information et de la
+gravement atteinte aux libertés
+communication au cabinet
+fondamentales.
+du président, né le
+12.1.1957
+Moyo, July
+Ancien ministre de
+Ancien membre du gouvernement
+Gabarari
+l’énergie et de l’électricité
+ayant gardé des liens avec ce
+(anciennement: ministre de dernier.
+la fonction publique, du
+travail et des affaires
+sociales), né le 7.5.1950
 
 13
 
 946.209.2
 
+Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+68.
+
+Moyo, Simon
+Khaya
+
+Ancien membre du Politburo
+ayant gardé des liens avec le
+gouvernement et sa politique.
+
+69.
+
+Mpofu, Obert
+Moses
+
+70.
+
+Msika, Joseph W.
+
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargé des affaires
+juridiques, né en 1945. NB:
+ambassadeur en Afrique du
+Sud
+Ministre de l’industrie et du
+commerce international
+(anciennement: gouverneur
+de la province du Matabeleland nord) (Secrétaire
+adjoint du Politburo de la
+ZANU-PF, chargé de la
+sécurité nationale), né le
+12.10.1951
+Vice-président, né le
+6.12.1923
+
+71.
+
+Msipa, Cephas
+George
+
+72.
+
+Muchena, Olivia
+Nyembesi
+
+73.
+
+74.
+
+75.
+
 14
 
+Gouverneur de la province
+du Mashonaland oriental,
+né le 7.7.1931
+
+Ministre d’Etat chargé des
+sciences et de la technologie (alias Nyembezi) au
+cabinet du président
+(anciennement: ministre
+d’Etat au cabinet du viceprésident Msika), né le
+18.8.1946
+Muchinguri, Oppah Ministre de la condition
+Chamu Zvipange
+féminine, de la parité et du
+développement communautaire, secrétaire du Politburo de la ZANU-PF,
+chargée de la parité et de la
+culture, née le 14.12.1958
+Mudede, Tobaiwa
+«Registrar General», né le
+(Tonneth)
+22.12.1942
+Mudenge, Isack
+Stanilaus
+Gorerazvo
+
+Ministre de l’enseignement
+supérieur (anciennement:
+ministre des affaires
+étrangères), né le
+17.12.1941
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Est lié au gouvernement et porte
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Est lié au gouvernement et
+complice de l’élaboration ou de la
+mise en œuvre de la politique
+menée par l’Etat.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+Mesures à l’encontre du Zimbabwe
+
+946.209.2
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+76.
+
+Mugabe, Grace
+
+Née le 23.7.1965
+
+77.
+
+Mugabe, Sabina
+
+78.
+
+Mugariri, Bothwell
+
+Cadre du comité du Politburo de la ZANU-PF, née
+le 14.10.1934
+«Senior Assistant Police
+Commissioner»
+
+79.
+
+Muguti, Edwin
+
+Vice-ministre de la santé et
+de la protection de
+l’enfance, né en 1965
+
+80.
+
+Mujuru, Joyce
+Teurai Ropa
+
+Vice-président
+(anciennement: ministre
+des ressources en eau et du
+développement des infrastructures), né le 15.4.1955
+
+81.
+
+Mujuru, Solomon
+T.R.
+
+82.
+
+Mumbengegwi,
+Samuel Creighton
+
+83.
+
+Mumbengegwi,
+Simbarashe
+
+Cadre du comité du Politburo de la ZANU-PF, née
+le 1.5.1949
+Ministre des finances
+(anciennement: ministre
+d’Etat chargé de
+l’indigénisation et de
+l’émancipation), né le
+23.10.1942
+Ministre des affaires
+étrangères, né le 20.7.1945
+
+84.
+
+Murerwa, Herbert
+Muchemwa
+
+85.
+
+Musariri,
+Munyaradzi
+
+86.
+
+Mushohwe,
+Christopher
+Chindoti
+
+Epouse du chef du gouvernement
+et participant, en tant que telle,
+à des activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre des forces de sécurité et
+portant une large responsabilité
+dans les graves violations de la
+liberté de réunion pacifique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Ancien membre du gouvernement
+ayant gardé des liens avec ce
+dernier.
+Membre des forces de sécurité et
+portant une large responsabilité
+dans les graves violations de la
+liberté de réunion pacifique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+Anciennement: ministre
+des finances, né le
+31.7.1941
+«Assistant Police
+Commissioner»
+Ministre des transports et
+des communications
+(anciennement: viceministre des transports et
+des communications), né le
+6.2.1954
+
+15
+
+946.209.2
+
 Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+87.
+
+Mutasa, Didymus
+Noel Edwin
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+88.
+
+Mutezo, Munacho
+
+Ministre d’Etat chargé de la
+sécurité nationale, de la
+réforme agraire et de la
+redistribution des terres au
+cabinet du président, et
+secrétaire de la ZANU-PF,
+chargé de l’administration,
+né le 27.7.1935
+Ministre des ressources en
+eau et du développement
+des infrastructures
+
+89.
+
+Mutinhiri, Ambros
+(alias Ambrose)
+
+Ministre de la jeunesse, de
+la parité et de la création
+d’emplois, général de
+brigade à la retraite
+
+90.
+
+Mutinhiri, Tracey
+
+Vice-ministre de
+l’indigénisation et de
+l’émancipation (anciennement: vice-présidente du
+Sénat)
+
+91.
+
+Mutiwekuziva,
+Vice-ministre du dévelopKenneth Kaparadza pement des petites et
+moyennes entreprises et de
+la création d’emplois, né le
+27.5.1948
+
+92.
+
+Muzenda, Tsitsi V.
+
+93.
+
+Muzonzini, Elisha
+
+94.
+
+Mzembi, Walter
+
+95.
+
+Ncube, Abedinico
+
+16
+
+Cadre du comité du Politburo de la ZANU-PF, née
+le 28.10.1922
+Général de brigade
+(anciennement: directeur
+général des services de
+renseignement), né le
+24.6.1957
+Vice-ministre des
+ressources hydriques et du
+développement des infrastructures, né le 16.3.1964
+Vice-ministre de la
+fonction publique, du
+travail et des affaires
+sociales (anciennement:
+vice-ministre des affaires
+étrangères), né le
+13.10.1954
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Ancien membre des forces de
+sécurité et portant une large
+responsabilité dans les graves
+violations de la liberté de réunion
+pacifique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+Mesures à l’encontre du Zimbabwe
+
+Nom
+
+96.
+
+97.
+
+98.
+
+Fonction, autres informations
+
+Ndlovu, Naison K.
+
+Secrétaire du Politburo de
+la ZANU-PF, chargé de la
+production et du travail, né
+le 22.10.1930
+Ndlovu, Richard
+Adjoint au Politburo de la
+ZANU-PF pour
+l’intendance, né le
+26.6.1942
+Ndlovu, Sikhanyiso Ministre de l’information et
+de la communication
+(anciennement: viceministre de l’enseignement
+supérieur), né le 20.9.1949
+
+99.
+
+Nguni, Sylvester
+
+Ministre du développement
+économique (anciennement: vice-ministre de
+l’agriculture), né le
+4.8.1955
+
+100.
+
+Nhema, Francis
+
+Ministre de
+l’environnement et du
+tourisme, né le 7.4.1959
+
+101.
+
+Nkomo, John
+Landa
+
+Président du parlement
+(anciennement: ministre au
+cabinet du président,
+chargé des affaires
+spéciales), né le 22.8.1934
+
+102.
+
+Nyambuya,
+Michael Reuben
+
+103.
+
+Nyanhongo,
+Magadzire Hubert
+
+Ministre de l’énergie et de
+l’électricité (anciennement:
+général de corps d’armée,
+gouverneur de la province
+du Manicaland), né le
+23.7.1955
+Vice-ministre des
+transports et des
+communications
+
+104.
+
+Nyathi, George
+
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargé des sciences et de la
+technologie
+
+946.209.2
+
+Raison de leur présence sur la liste
+
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+
+17
+
+946.209.2
+
+Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+105.
+
+Nyoni, Sithembiso
+Gile Glad
+
+Ministre du développement
+des petites et moyennes
+entreprises et de la création
+d’emploi, né le 20.9.1949
+
+106.
+
+Parirenyatwa,
+David Pagwese
+
+Ministre de la santé et de la
+protection de l’enfance
+(anciennement: viceministre), né le 2.8.1950
+
+107.
+
+Patel, Khantibhal
+
+108.
+
+Pote, Selina M.
+
+109.
+
+Sakabuya, Morris
+
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargé des finances, né le
+28.10.1928
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargée de l’égalité entre
+les sexes et de la culture
+Vice-ministre de
+l’administration locale, des
+travaux publics et du
+développement urbain
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+
+110.
+
+Sakupwanya,
+Stanley
+
+111.
+
+Samkange, Nelson
+Tapera Crispen
+
+112.
+
+Sandi or Sachi, E.
+(?)
+
+113.
+
+Savanhu, Tendai
+
+114.
+
+Sekeramayi,
+Sydney (alias
+Sidney) Tigere
+
+115.
+
+Sekeremayi,
+Lovemore
+
+18
+
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargé de la santé et de la
+protection de l’enfance
+Gouverneur de la province
+du Mashonaland occidental
+Secrétaire adjoint du
+Politburo de la ZANU-PF,
+chargée de la condition
+féminine
+Secrétaire adjoint de la
+ZANU-PF, chargé des
+transports et de la
+protection sociale, né le
+21.3.1968
+Ministre de la défense,
+né le 30.3.1944
+
+Responsable en chef des
+élections
+
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Est lié au gouvernement et porte
+une large responsabilité dans les
+graves violations des droits de
+l’homme.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Est lié au gouvernement et
+complice de l’élaboration ou de la
+mise en œuvre de la politique de
+répression menée par l’Etat.
+
+Mesures à l’encontre du Zimbabwe
+
+946.209.2
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+116.
+
+Shamu, Webster
+
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+
+117.
+
+Shamuyarira,
+Nathan
+Marwirakuwa
+
+118.
+
+Shiri, Perence
+
+Ministre d’Etat chargé de la
+mise en œuvre des
+politiques (anciennement:
+ministre d’Etat chargé de la
+mise en œuvre des
+politiques au cabinet du
+président), né le 6.6.1945
+Secrétaire du Politburo de
+la ZANU-PF, chargé de
+l’information et de la
+communication, né le
+29.9.1928
+Général de corps aérien
+(armée de l’air), né le
+1.11.1955
+
+119.
+
+Shumba, Isaiah
+Masvayamwando
+
+120.
+
+Sibanda, Jabulani
+
+121.
+
+Sibanda, Misheck
+Julius Mpande
+
+122.
+
+Sibanda, Phillip
+Valerio (alias
+Valentine)
+
+123.
+
+Sikosana, Absolom
+
+124.
+
+Stamps, Timothy
+
+125.
+
+Tawengwa,
+Solomon Chirume
+
+126.
+
+Udenge, Samuel
+
+Membre du Politburo et
+étroitement lié, en tant que tel, au
+gouvernement et à sa politique.
+
+Membre des forces de sécurité et
+complice de l’élaboration ou de la
+mise en œuvre de la politique de
+répression menée par l’Etat.
+Vice-ministre de
+Membre du gouvernement et
+l’éducation, des sports et de participant, en tant que tel, à des
+la culture, né le 3.1.1949
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Anciennement: président
+Est lié au gouvernement et
+de l’association nationale
+complice de l’élaboration ou de la
+des anciens combattants, né mise en œuvre de la politique de
+le 31.12.1970
+répression menée par l’Etat.
+Chef de cabinet (successeur Membre du gouvernement et
+de Charles Utete), né le
+participant, en tant que tel, à des
+3.5.1949
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Commandant de l’armée
+Membre des forces de sécurité et
+nationale du Zimbabwe,
+complice de l’élaboration ou la
+général de corps d’armée,
+mise en œuvre de la politique de
+né le 25.8.1956
+répression menée par l’Etat.
+Secrétaire du Politburo de
+Membre du Politburo et
+la ZANU-PF, chargé de la
+étroitement lié, en tant que tel, au
+jeunesse
+gouvernement et à sa politique.
+Conseiller pour la santé au Est lié au gouvernement et
+cabinet du président, né le
+complice de l’élaboration ou de la
+15.10.1936
+mise en œuvre de la politique de
+répression menée par l’Etat.
+Secrétaire adjoint du
+Membre du Politburo et
+Politburo de la ZANU-PF, étroitement lié, en tant que tel, au
+chargé des finances, né le
+gouvernement et à sa politique.
+15.6.1940
+Ministre d’Etat chargé des Membre du gouvernement et
+entreprises publiques
+participant, en tant que tel, à des
+(anciennement: viceactivités portant gravement
+ministre du développement atteinte à la démocratie, au
+économique)
+respect des droits de l’homme et
+à l’Etat de droit.
+
+19
+
+946.209.2
+
+Commerce extérieur
+
+Nom
+
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+127.
+
+Utete, Charles
+
+Est lié au gouvernement et
+complice de l’élaboration ou de la
+mise en œuvre de la politique de
+répression menée par l’Etat.
+
+128.
+
+Veterai, Edmore
+
+129.
+
+Zimonte, Paradzai
+
+Président du comité
+présidentiel de révision
+foncière (anciennement:
+chef de cabinet), né le
+30.10.1938
+«Senior Assistant Police
+Commissioner», commandant des forces de police de
+Harare
+Directeur de
+l’administration pénitentiaire, né le 4.3.1947
+
+130.
+
+Zhuwao, Patrick
+
+Vice-ministre des sciences
+et de la technologie (NB:
+neveu de Mugabe)
+
+131.
+
+Zvinavashe, Vitalis
+
+Politburo de la ZANU-PF,
+comité chargé de
+l’indigénisation et de
+l’émancipation, né le
+27.9.1943
+
+20
+
+Membre des forces de sécurité et
+portant une large responsabilité
+dans les graves violations de la
+liberté de réunion pacifique.
+Membre des forces de sécurité et
+complice de l’élaboration ou la
+mise en œuvre de la politique de
+répression menée par l’Etat.
+Membre du gouvernement et
+participant, en tant que tel, à des
+activités portant gravement
+atteinte à la démocratie, au
+respect des droits de l’homme et
+à l’Etat de droit.
+Ancien membre des forces de
+sécurité et complice de
+l’élaboration ou de la mise en
+œuvre de la politique de
+répression menée par l’Etat et
+membre du Politburo.
