@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20050906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20050906-de-pdf-a.pdf"
+version: "2007-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20070803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20070803-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 6. September 2005)
+vom 19. März 2002 (Stand am 3. August 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -51,11 +51,11 @@ Sperrung von Geldern und Zahlungsverkehr
 befinden, sind gesperrt.
 2 Es ist verboten, den in Absatz 1 erwähnten Personen Gelder zu überweisen oder
 
-sonstwie direkt oder indirekt zur Verfügung zu stellen.
+sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 Zahlungen aus gesperrten Konten und Übertragungen aus gesperrten Vermögens-
 
 werten können zum Schutze schweizerischer Interessen ausnahmsweise bewilligt
-werden. Das Staatssekretariat für Wirtschaft (seco) entscheidet nach Rücksprache
+werden. Das Staatssekretariat für Wirtschaft (SECO) entscheidet nach Rücksprache
 mit der Politischen Direktion des Eidgenössischen Departementes für auswärtige
 Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche Ausnahmen.
 
@@ -82,7 +82,7 @@ Meldepflicht
 1 Personen und Institutionen, die Gelder halten oder verwalten, von denen anzuneh-
 
 men ist, dass sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem
-seco unverzüglich melden.
+SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Höhe
 
 der gesperrten Gelder enthalten.
@@ -122,7 +122,7 @@ Art. 5a6
 
 Kontrolle
 
-1 Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
 5
@@ -130,7 +130,7 @@ Kontrolle
 
 2
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3976).
@@ -151,7 +151,7 @@ des Embargogesetzes bestraft.
 gegen Artikel 3 dieser Verordnung verstösst, wird nach Artikel 10 des
 Embargogesetzes bestraft.
 
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
@@ -304,91 +304,165 @@ Anhang 210
 
 Liste der Personen, gegen die sich die Finanzsanktionen
 und Reiserestriktionen richten
-(**: Neue Einträge per 6. September 2005)
 1.
+
 2.
-
-Mugabe, Robert Gabriel
-Bonyongwe, Happyton
-
-Präsident, geb. 21.2.1924
-Generaldirektor des Zentralen Nachrichtendienstes, geb. 6.11.1960
-Ministerin für Sonderaufgaben mit Zuständigkeit
-für Landentwicklungs- und Wiederansiedlungsprogramme (früher Staatsministerin im Amt des
-Vize-Präsidenten und Staatsministerin für das
-Landreformprogramm im Amt des Präsidenten),
-geb. 25.2.1968
-Stellvertretender Polizeikommissar, Polizeisprecher
-Stellvertretender Minister für Finanzen (früher
-Stellvertretender Minister für Finanzen und
-Wirtschaftsentwicklung), geb. 7.4.1957
-Ständiger Sekretär im Amt für Information und
-Öffentlichkeitsarbeit, geb. 4.4.1963
-ehemalige Stellvertretende Ministerin für die
-Lokalverwaltungen, öffentliche Arbeiten und das
-nationale Wohnungswesen, geb. 10.6.1962
-Gouverneur der Provinz von Manicaland
-Minister für Bildung, Sport und Kultur,
-geb. 25.11.1939
-Stellvertretender Minister für Industrie und
-internationalen Handel
-Polizeichef, geb. 10.3.1953
-Ausschussmitglied im Politbüro der ZANU (PF)
-Staatsminister für öffentliche und interaktive
-Angelegenheiten (früher Minister für Post und
-Telekommunikation), geb. 28.8.1943
-Minister für Justiz-, Rechts- und Parlamentsangelegenheiten, geb. 25.1.1947
-ehemaliger Minister für Bergbau und
-Entwicklung der Bergbauindustrie,
-geb. 14.3.1955
-ehemaliger Stellvertretender Minister des Inneren,
-geb. 10.10.1946
-Ausschussmitglied im Politbüro der ZANU (PF),
-geb. 27.3.1928
-Befehlshaber der Streitkräfte Simbabwes, General
-(früher Befehlshaber der Armee, Generalleutnant), geb. 25.8.1956
 
 3.
 
-Buka (alias Bhuka), Flora
-
 4.
-
-**Bvudzijena, Wayne
 
 5.
 
-Chapfika, David
-
 6.
 
-Charamba, George
+10
+
+Name
+
+Amt, sonstige Angaben
+
+Mugabe, Robert
+Gabriel
+
+Präsident, geboren am
+21.2.1924
+
+Gründe für die Eintragung
+
+Regierungschef und als solcher
+für Handlungen verantwortlich,
+die die Demokratie, die Achtung
+der Menschenrechte und die
+Rechtsstaatlichkeit ernsthaft
+untergraben.
+Bonyongwe,
+Generaldirektor des
+Beziehungen zur Regierung und
+Happyton
+Zentralen NachrichtenMittäterschaft bei der Planung
+dienstes, geb. am 6.11.1960 und Ausführung repressiver
+staatlicher Massnahmen
+Buka (auch
+Staatsministerin im Amt
+Regierungsmitglied und als
+bekannt als
+des Präsidenten und ehesolches für Handlungen mitBhuka), Flora
+malige Ministerin für
+verantwortlich, die die
+Sonderaufgaben mit
+Demokratie, die Achtung der
+Zuständigkeit für Landent- Menschenrechte und die Rechtswicklungs- und Wiederan- staatlichkeit ernsthaft untersiedlungsprogramme
+graben.
+(ehemalige Staatsministerin
+im Amt des Vizepräsidenten und Staatsministerin für
+das Landreformprogramm
+im Amt des Präsidenten),
+geb. 25.2.1968
+Bvudzijena, Wayne Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
+chef, Polizeisprecher
+und einer der Hauptverantwortlichen für die Rechtfertigung schwerwiegender
+Menschenrechtsverletzungen
+Chapfika, David
+Stellvertretender Minister
+Regierungsmitglied und als
+für Landwirtschaft
+solches für Handlungen mitver(ehemaliger Stellvertreten- antwortlich, die die Demokratie,
+der Minister für Finanzen), die Achtung der Menschenrechte
+geb. am 7.4.1957
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Charamba, George Ständiger Sekretär im Amt Regierungsmitglied und als
+für Information und
+solches für Handlungen mitverÖffentlichkeitsarbeit,
+antwortlich, die die Demokratie,
+geb. am 4.4.1963
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+Fassung gemäss Ziff. I der V des EVD vom 2. Aug. 2007 (AS 2007 3797).
+
+7
+
+946.209.2
+
+Aussenhandel
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
 
 7.
 
-Charumbira, Fortune Zefanaya
+Charumbira,
+Fortune Zefanaya
+
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
 
 8.
+
+Chigudu, Tinaye
+
+ehemalige Stellvertretende
+Ministerin für die Lokalverwaltungen, öffentliche
+Arbeiten und das nationale
+Wohnungswesen, geb. am
+10.6.1962
+Gouverneur der Provinz
+von Manicaland
+
 9.
 
-**Chigudu, Tinaye
-Chigwedere, Aeneas Soko
+Chigwedere,
+Aeneas Soko
+
+Minister für Bildung, Sport
+und Kultur, geb. am
+25.11.1939
 
 10.
 
-**Chihota, Phineas
+Chihota, Phineas
+
+Stellvertretender Minister
+für Industrie und internationalen Handel
 
 11.
-12.
-13.
 
 Chihuri, Augustine
-**Chimbudzi, Alice
-**Chimutengwende, Chen
+
+Polizeichef, geb. am
+10.3.1953
+
+12.
+
+Chimbudzi, Alice
+
+Ausschussmitglied im
+Politbüro der ZANU (PF)
+
+13.
+
+Chimutengwende,
+Chen
 
 14.
 
-Chinamasa, Patrick Anthony
+Chinamasa, Patrick
+Anthony
+
+Staatsminister für öffentliche und interaktive
+Angelegenheiten (ehemaliger Minister für Post
+und Telekommunikation),
+geb. am 28.8.1943
+Minister für Justiz-,
+Rechts- und Parlamentsangelegenheiten, geb. am
+25.1.1947
 
 15.
 
@@ -401,23 +475,81 @@ Chipanga, Tongesai Shadreck
 
 17.
 
-**Chitepo, Victoria
+Chitepo, Victoria
 
-18.
+8
 
-Chiwenga, Constantine
+ehemaliger Minister für
+Bergbau und Entwicklung
+der Bergbauindustrie,
+geb. am 14.3.1955
+ehemaliger Stellvertretender Minister des Inneren,
+geb. am 10.10.1946
+Ausschussmitglied im
+Politbüro der ZANU (PF),
+geb. am 27.3.1928
 
-10
-
-Fassung gemäss Ziff. I der V des EVD vom 25. Aug. 2005 (AS 2005 4433).
-
-7
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Angehöriger der Sicherheitskräfte
+und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die Versammlungsfreiheit
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
 
 946.209.2
 
+Massnahmen gegenüber Simbabwe
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+18.
+
+Chiwenga,
+Constantine
+
+Mitglied der Sicherheitskräfte
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+
 19.
 
-**Chiweshe, George
+Chiweshe, George
 
 20.
 
@@ -425,597 +557,1521 @@ Chiwewe, Willard
 
 21.
 
-Chombo, Ignatius Morgan Chininya
+Chombo, Ignatius
+Morgan Chininya
+
+Befehlshaber der
+Verteidigungskräfte
+Simbabwes, General
+(ehemaliger Befehlshaber
+der Armee, Generalleutnant), geb. 25.8.1956
+Vorsitzender der
+simbabwischen Wahlkommission (Richter am
+Obersten Gerichtshof und
+Vorsitzender der
+umstrittenen Wahlkreisgrenzenkommission),
+geb. am 4.6.1953
+Gouverneur der Provinz
+Masvingo (ehemaliger
+Erster Sekretär im Amt des
+Präsidenten, zuständig für
+Sonderaufgaben), geb. am
+19.3.1949
+Minister für die Lokalverwaltungen, öffentliche
+Arbeiten und städtebauliche Entwicklung, geb. am
+1.8.1952
 
 22.
 
-Dabengwa, Dumiso
+Dabengwa,
+Dumiso
 
 23.
 
-**Damasane, Abigail
+Damasane, Abigail
 
 24.
 
-Goche, Nicholas Tasunungurwa
+Dokora, Lazarus
+
+Stellvertretender Minister
+für höhere Bildung und
+Hochschulen, geb. am
+3.11.1957
 
 25.
+
+Georgias, Aguy
+
+Stellvertretender Minister
+für Wirtschaftsentwicklung, geb. am 22.6.1935
+
 26.
-27.
 
-**Gombe, G
-Gula-Ndebele, Sobuza
-Gumbo, Rugare Eleck Ngidi
+Goche, Nicholas
+Tasunungurwa
 
-28.
+Minister für den öffentlichen Dienst, Arbeit und
+soziale Wohlfahrt (ehemaliger Staatsminister für
+nationale Sicherheit im
+Amt des Präsidenten), geb.
+am 1.8.1946
 
-Hove, Richard
-
-29.
-30.
-
-Hungwe, Josaya (alias Josiah)
-Dunira
-**Jokonya, Tichaona
-
-31.
-
-Kangai, Kumbirai
-
-32.
-
-Karimanzira, David Ishemunyoro
-Godi
-
-33.
-
-Kasukuwere, Saviour
-
-34.
-
-**Kaukonde, Ray
-
-35.
-
-Kuruneri, Christopher Tichaona
-
-36.
-
-Langa, Andrew
-
-37.
-
-Lesabe, Thenjiwe V.
-
-38.
-
-Machaya, Jason (alias Jaison) Max
-Kokerai
-
-8
-
-Aussenhandel
-
-Vorsitzender der Simbabwischen Wahlkommission (Richter am Obersten Gerichtshof
-und Vorsitzender der umstrittenen Wahlkreisgrenzenkommission), geb. 4.6.1953
-Gouverneur der Provinz Masvingo (früher Erster
-Sekretär im Amt des Präsidenten, zuständig für
-Sonderaufgaben), geb. 19.3.1949
-Minister für die Lokalverwaltungen, öffentliche
-Arbeiten und das nationale Wohnungswesen,
-geb. 1.8.1952
 Hochrangiges Ausschussmitglied im Politbüro der
 ZANU (PF), geb. 1939
-Stellvertretende Ministerin für Frauen, Gleichstellungsfragen und Gemeinschaftsentwicklung
-Minister für den öffentlichen Dienst, Arbeit und
-soziale Wohlfahrt (früher Staatsminister für
-nationale Sicherheit im Amt des Präsidenten),
-geb. 1.8.1946
-Leiter der Wahlaufsichtskommission
-ehemaliger Leiter der Wahlaufsichtskommission
-Minister für Wirtschaftsentwicklung (früher
-Staatsminister für staatliche Unternehmen und
-halbstaatliche Einrichtungen im Amt des
-Präsidenten), geb. 8.3.1940
-Sekretär für Wirtschaftsfragen im Politbüro der
-ZANU (PF), geb. 1935
-ehemaliger Gouverneur der Provinz Masvingo,
-geb. 7.11.1935
-Minister für Information und Öffentlichkeitsarbeit, geb. 27.12.1938
-Ausschussmitglied im Politbüro der ZANU (PF),
-geb. 17.2.1938
-Gouverneur der Provinz Harare und Sekretär für
-Finanzen im Politbüro der ZANU (PF),
-geb. 25.5.1947
-Stellvertretender Minister für Jugendentwicklung
-und Schaffung von Arbeitsplätzen und Stellvertretender Sekretär für Jugendfragen im Politbüro der ZANU (PF), geb. 23.10.1970
-Gouverneur der Provinz Mashonaland-Ost,
-geb. 4.3.1963
-ehemaliger Minister für Finanzen und
-Wirtschaftsentwicklung, geb. 4.4.1949,
-Anm.: derzeit in Untersuchungshaft
-Stellvertretender Minister für Umwelt und
-Tourismus (früher Stellvertretender Minister für
-Verkehr und Kommunikation)
-Sekretärin für Frauenfragen im Politbüro der
-ZANU (PF), geb. 1933
-ehemaliger Stellvertretender Minister für Bergbau
-und Entwicklung der Bergbauindustrie,
-geb. 13.6.1952
+Stellvertretende Ministerin
+für Frauen, Gleichstellungsfragen und Gemeinschaftsentwicklung
 
-Massnahmen gegenüber Simbabwe
+Beziehungen zur Regierung und
+Mittäterschaft bei der Planung
+und Ausführung repressiver
+staatlicher Massnahmen
 
-39.
-
-Made, Joseph Mtakwese
-
-40.
-
-Madzongwe, Edna (alias Edina)
-
-41.
-
-Mahofa, Shuvai Ben
-
-42.
-43.
-
-Mahoso, Tafataona
-Makoni, Simbarashe
-
-44.
-
-**Makwavarara, Sekesai
-
-45.
-
-Malinga, Joshua
-
-46.
-
-Mangwana, Paul Munyaradzi
-
-47.
-
-Manyika, Elliot Tapfumanei
-
-48.
-
-Manyonda, Kenneth Vhundukai
-
-49.
-
-Marumahoko, Rueben
-
-50.
-51.
-
-Masawi, Ephrahim Sango
-Masuku, Angeline
-
-52.
-53.
-
-Mathema, Cain
-Mathuthu, Thokozile
-
-54.
-
-**Matiza, Joel Biggie
-
-55.
-
-**Matonga, Brighton
-
-56.
-57.
-58.
-
-**Matshalaga, Obert
-**Matshiya, Melusi (Mike)
-**Mbiriri, Partson
-
-946.209.2
-
-Minister für Landwirtschaft und ländliche
-Entwicklung (früher Minister für Land, Landwirtschaft und Wiederansiedlung im ländlichen
-Raum), geb. 21.11.1954
-Stellvertretende Sekretärin für Produktion und
-Arbeit im Politbüro der ZANU (PF),
-geb. 11.7.1943
-ehemalige Stellvertretende Ministerin für Jugendentwicklung, Gleichstellungsfragen und
-Schaffung von Arbeitsplätzen, geb. 4.4.1941
-Vorsitzender des Medieninformationsausschusses
-Stellvertretender Generalsekretär für Wirtschaftsfragen im Politbüro der ZANU (PF) (früher
-Finanzminister), geb. 22.3.1950
-Stellvertretender Bürgermeister von Harare
-(ZANU-PF)
-Stellvertretender Sekretär für Behinderte und
-Benachteiligte im Politbüro der ZANU (PF),
-geb. 28.4.1944
-Staatsminister (früher Minister für den
-öffentlichen Dienst, Arbeit und soziale Wohlfahrt), geb. 10.8.1961
-Minister ohne Geschäftsbereich (früher Minister
-für Jugendentwicklung, Gleichstellungsfragen
-und Schaffung von Arbeitsplätzen),
-geb. 30.7.1955
-ehemaliger Stellvertretender Minister für
-Industrie und internationalen Handel,
-geb. 10.8.1934
-Stellvertretender Minister des Inneren (früher
-Stellvertretender Minister für die Entwicklung im
-Bereich Energie und Strom), geb. 4.4.1948
-Gouverneur der Provinz Mashonaland-Zentral
-Gouverneurin der Provinz Matabeleland-Süd,
-Sekretärin für Behinderte und Benachteiligte im
-Politbüro der ZANU (PF), geb. 14.10.1936
-Gouverneur der Provinz Bulawayo
-Gouverneur der Provinz Matabeleland-Nord und
-Stellvertretender Sekretär für Verkehr und soziale
-Wohlfahrt im Politbüro der ZANU (PF)
-Stellvertretender Minister für ländliches Wohnen
-und soziale Einrichtungen, geb. 17.8.1960
-Stellvertretender Minister für Information und
-Öffentlichkeitsarbeit, geb. 1969
-Stellvertretender Aussenminister
-Staatssekretär, Ministerium des Inneren
-Staatssekretär, Ministerium für die Lokalverwaltungen, öffentliche Arbeiten und städtebauliche Entwicklung
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung und einer der
+Hauptverantwortlichen für
+schwere Verstösse gegen die
+Menschenrechte
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 9
 
 946.209.2
 
-59.
+27.
+28.
 
-60.
-61.
+29.
 
-62.
-63.
+30.
+31.
 
-64.
-65.
+32.
+33.
 
-66.
-67.
-68.
+34.
 
-69.
+35.
 
-70.
-71.
-72.
-73.
-74.
-75.
-76.
+36.
+
+37.
 
 10
 
-Midzi, Amos Bernard (Mugenva)
-
 Aussenhandel
 
-Minister für Bergbau und Entwicklung der
-Bergbauindustrie (früher Minister für die
-Entwicklung im Bereich Energie und Strom),
-geb. 4.7.1952
-Mnangagwa, Emmerson Dambudzo Minister für ländliches Wohnen und soziale
-Einrichtungen (früher Parlamentssprecher),
-geb. 15.9.1946
-Mohadi, Kembo Campbell Dugishi Minister des Inneren (früher Stellvertretender
-Minister für die Lokalverwaltungen, öffentliche
-Arbeiten und das nationale Wohnungswesen),
-geb. 15.11.1949
-Moyo, Jonathan
-ehemaliger Staatsminister für Information und
-Öffentlichkeitsarbeit im Amt des Präsidenten,
-geb. 12.1.1957
-Moyo, July Gabarari
-ehemaliger Minister für die Entwicklung im
-Bereich Energie und Strom (früher Minister für
-den öffentlichen Dienst, Arbeit und soziale
-Wohlfahrt), geb. 7.5.1950
-Moyo, Simon Khaya
-Stellvertretender Sekretär für Rechtsangelegenheiten im Politbüro der ZANU (PF), geb. 1945,
-Anm.: Botschafter in Südafrika
-Mpofu, Obert Moses
-Minister für Industrie und internationalen Handel
-(früher Gouverneur der Provinz MatabelelandNord) (Stellvertretender Sekretär für Nationale
-Sicherheit im Politbüro der ZANU (PF)),
-geb. 12.10.1951
-Msika, Joseph W.
-Vizepräsident, geb. 6.12.1923
-Msipa, Cephas George
-Gouverneur der Provinz Midlands, geb. 7.7.1931
-Staatsministerin für Wissenschaft und
-Muchena, Olivia Nyembesi
-(alias Nyembezi)
-Technologie im Amt des Präsidenten (früher
-Staatsministerin im Amt des Vizepräsidenten
-Msika), geb. 18.8.1946
-Muchinguri, Oppah Chamu
-Ministerin für Frauen, Gleichstellungsfragen und
-Zvipange
-Gemeinschaftsentwicklung, Sekretärin für Gleichstellungsfragen und Kultur im Politbüro der
-ZANU (PF), geb. 14.12.1958
-Mudede, Tobaiwa (Tonneth)
-Leiter der zentralen Registerbehörde (Registrar
-General), geb. 22.12.1942
-Mudenge, Isack Stanilaus Gorerazvo Minister für höhere Bildung und Hochschulen
-(früher Aussenminister), geb. 17.12.1941
-Mugabe, Grace
-Ehefrau von Robert Gabriel Mugabe,
-geb. 23.7.1965
-Mugabe, Sabina
-Hochrangiges Ausschussmitglied im Politbüro
-der ZANU (PF), geb. 14.10.1934
-**Muguti, Edwin
-Stellvertretender Minister für Gesundheitsfragen
-und Wohlfahrt der Kinder, geb. 1965
-Mujuru, Joyce Teurai Ropa
-Vize-Präsidentin (früher Ministerin für Wasserwirtschaft und Infrastrukturentwicklung),
-geb. 15.4.1955
-Mujuru, Solomon T.R.
-Hochrangiges Ausschussmitglied im Politbüro
-der ZANU (PF), geb. 1.5.1949
+Name
 
-Massnahmen gegenüber Simbabwe
+Amt, sonstige Angaben
 
-77.
+Gombe, G
 
-Mumbengegwi, Samuel Creighton
+Leiter der Wahlaufsichtskommission
+Ehemaliger Leiter der
+Wahlaufsichtskommission
 
-78.
-79.
+Gründe für die Eintragung
 
-**Mumbengegwi, Simbarashe
-Murerwa, Herbert Muchemwa
-
-80.
-81.
-
-**Musariri, Munyaradzi
-Mushohwe, Christopher Chindoti
-
-82.
-
-Mutasa, Didymus Noel Edwin
-
-83.
-
-**Mutezo, Munacho
-
-84.
-
-Mutinhiri, Ambros (alias Ambrose)
-
-85.
-
-Mutiwekuziva, Kenneth Kaparadza
-
-86.
-
-Muzenda, Tsitsi V.
-
-87.
-
-Muzonzini, Elisha
-
-88.
-
-Ncube, Abedinico
-
-89.
-
-Ndlovu, Naison K.
-
-90.
-
-**Ndlovu, Richard
-
-91.
-
-Ndlovu, Sikhanyiso
-
-92.
-
-**Nguni, Sylvester
-
-93.
-
-Nhema, Francis
-
-94.
-
-Nkomo, John Landa
-
-95.
-
-Nyambuya, Michael Reuben
-
-96.
-
-**Nyanhongo, Magadzire Hubert
+Mitverantwortlich für Wahlbetrug
+bei den Wahlen im Jahr 2003
+Gula-Ndebele,
+Beziehungen zur Regierung und
+Sobuza
+Mittäterschaft bei der Planung
+und Ausführung repressiver
+staatlicher Massnahmen
+Gumbo, Rugare
+Minister für Landwirtschaft Regierungsmitglied und als
+Eleck Ngidi
+(ehemaliger stellvertreten- solches für Handlungen mitverder Minister für Finanzen), antwortlich, die die Demokratie,
+geb. am 8.3.1940
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Hove, Richard
+Sekretär für WirtschaftsIst als Mitglied des Politbüros der
+fragen im Politbüro der
+Regierung und ihrer Politik eng
+ZANU (PF), geb. 1935
+verbunden
+Hungwe, Josaya
+ehemaliger Gouverneur der Enge Beziehungen zur Regierung
+(auch bekannt als
+Provinz Masvingo, geb. am und einer der HauptverantwortJosiah) Dunira
+7.11.1935
+lichen für schwere Verstösse
+gegen die Menschenrechte
+Kangai, Kumbirai
+Ausschussmitglied im
+Ist als Mitglied des Politbüros der
+Politbüro der ZANU (PF), Regierung und ihrer Politik eng
+geb. am 17.2.1938
+verbunden
+Karimanzira, David Gouverneur der Provinz
+Enge Beziehungen zur Regierung
+Ishemunyoro Godi Harare und Sekretär für
+und einer der HauptverantwortFinanzen im Politbüro der
+lichen für schwere Verstösse
+ZANU (PF), geb. am
+gegen die Menschenrechte
+25.5.1947
+Kasukuwere,
+Stellvertretender Minister
+Regierungsmitglied und als
+Saviour
+für Jugendentwicklung und solches für Handlungen mitverSchaffung von Arbeitsantwortlich, die die Demokratie,
+plätzen und Stelldie Achtung der Menschenrechte
+vertretender Sekretär für
+und die Rechtsstaatlichkeit
+Jugendfragen im Politbüro ernsthaft untergraben.
+der ZANU (PF), geb. am
+23.10.1970
+Kaukonde, Ray
+Gouverneur der Provinz
+Enge Beziehungen zur Regierung
+Mashonaland-Ost, geb. am und einer der Hauptverantwort4.3.1963
+lichen für schwere Verstösse
+gegen die Menschenrechte
+Kuruneri,
+ehemaliger Minister für
+Ehemaliges Regierungsmitglied
+Christopher
+Finanzen und Wirtschafts- mit weiterhin engen Beziehungen
+Tichaona
+entwicklung, geb. am
+zur Regierung
+4.4.1949 (Anm.: derzeit in
+Untersuchungshaft)
+Langa, Andrew
+Stellvertretender Minister
+Regierungsmitglied und als
+für Umwelt und Tourismus solches für Handlungen mitver(ehemaliger stellvertreten- antwortlich, die die Demokratie,
+der Minister für Verkehr
+die Achtung der Menschenrechte
+und Kommunikation)
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 
 946.209.2
 
-ehemaliger Minister für Industrie und
-Internationalen Handel, geb. 23.10.1942
-Aussenminister, geb. 20.7.1945
-Minister für Finanzen (früher Minister für höhere
-Bildung und Hochschulen), geb. 31.7.1941
-Stellvertretender Polizeikommissar
-Minister für Verkehr und Kommunikation
-(früher Stellvertretender Minister für Verkehr und
-Kommunikation), geb. 6.2.1954
-Minister für nationale Sicherheit (früher Minister
-für Sonderaufgaben im Amt des Präsidenten,
-zuständig für das Programm zur Korruptions- und
-Monopolbekämpfung und Sekretär für Aussenbeziehungen im Politbüro der ZANU (PF)),
-geb. 27.7.1935
-Minister für Wasserwirtschaft und Infrastrukturentwicklung
-Minister für Jugendförderung, Gleichstellungsfragen und Beschäftigung, Brigade-Kommandeur
-a.D.
-Stellvertretender Minister für die Entwicklung
-kleiner und mittlerer Unternehmen und
-Beschäftigung (früher Stellvertretender Minister
-für die Entwicklung kleiner und mittlerer Unternehmen), geb. 27.5.1948
-Hochrangiges Ausschussmitglied im Politbüro
-der ZANU (PF), geb. 28.10.1922
-Brigadegeneral (früher Generaldirektor des
-Zentralen Nachrichtendienstes), geb. 24.6.1957
-Stellvertretender Minister für den öffentlichen
-Dienst, Arbeit und soziale Wohlfahrt (früher
-Stellvertretender Aussenminister),
-geb. 13.10.1954
-Sekretär für Produktion und Arbeit im Politbüro
-der ZANU (PF), geb. 22.10.1930
-Stellvertreter für Kommissariat im Politbüro der
-ZANU (PF), geb. 26.6.1942
-Stellvertretender Sekretär für Kommissariat im
-Politbüro der ZANU (PF), geb. 20.9.1949
-Stellvertretender Minister für Landwirtschaft,
-geb. 4.8.1955
-Minister für Umwelt und Tourismus,
-geb. 17.4.1959
-Parlamentssprecher (früher Minister für
-Sonderaufgaben im Amt des Präsidenten),
-geb. 22.8.1934
-Minister für die Entwicklung im Bereich Energie
-und Strom (früher Generalleutnant, Gouverneur
-der Provinz Manicaland), geb. 23.7.1955
-Stellvertretender Minister für Verkehr und
-Kommunikation
+Massnahmen gegenüber Simbabwe
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+38.
+
+Lesabe, Thenjiwe
+V.
+
+39.
+
+Mabunda,
+Musarahana
+
+Ausschussmitglied im
+Politbüro der ZANU (PF),
+geb. 1933
+Stellvertretender Polizeichef
+
+40.
+
+Machaya, Jason
+(auch bekannt als
+Jaison) Max
+Kokerai
+
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+Angehöriger der Sicherheitskräfte
+und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
+Versammlungsfreiheit
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+
+41.
+
+Made, Joseph
+Mtakwese
+
+42.
+
+Madzongwe, Edna
+(auch bekannt als
+Edina)
+Mahofa, Shuvai
+Ben
+
+43.
+
+44.
+
+Mahoso, Tafataona
+
+45.
+
+Makoni,
+Simbarashe
+
+46.
+
+Makwavarara,
+Sekesai
+
+47.
+
+Malinga, Joshua
+
+ehemaliger stellvertretender Minister für Bergbau
+und Entwicklung der
+Bergbauindustrie, geb. am
+13.6.1952
+Staatsminister für Agrartechnik und Mechanisierung (ehemaliger Minister
+für Landwirtschaft und
+ländliche Entwicklung),
+geb. am 21.11.1954
+Präsidentin des Senats,
+Mitglied der ZANU (PF),
+geb. am 11.7.1943
+ehemalige Stellvertretende
+Ministerin für Jugendentwicklung, Gleichstellungsfragen und Beschäftigungsförderung,
+geb. am 4.4.1941
+Vorsitzender des Medieninformationsausschusses
+
+Stellvertretender Generalsekretär für Wirtschaftsfragen im Politbüro der
+ZANU (PF) (ehemaliger
+Finanzminister), geb. am
+22.3.1950
+Amtierender Bürgermeister
+von Harare
+Stellvertretender Sekretär
+für behinderte Menschen
+und benachteiligte Bevölkerungsgruppen im Politbüro der ZANU (PF), geb.
+am 28.4.1944
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Meinungs- und
+Medienfreiheit
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
 
 11
 
 946.209.2
 
-97.
+Aussenhandel
 
-**Nyathi, George
+Name
 
-98.
+Amt, sonstige Angaben
 
-Nyoni, Sithembiso Gile Glad
+Gründe für die Eintragung
 
-99.
+48.
 
-Parirenyatwa, David Pagwese
+Maluleke, Titus
 
-100. **Patel, Khantibhal
-101. Pote, Selina M.
-102. Rusere, Tino
+Stellvertretender Minister
+für Bildung, Sport und
+Kultur
 
-103. **Sakabuya, Morris
-104. Sakupwanya, Stanley
-105. Samkange, Nelson Tapera Crispen
-106. **Sandi oder Sachi, E.
-107. **Savanhu, Tendai
-108. Sekeramayi, Sydney (alias Sidney)
-Tigere
-109. **Sekeremayi, Lovemore
-110. Shamu, Webster
+49.
 
-111. Shamuyarira, Nathan Marwirakuwa
-112. Shiri, Perence
-113. Shumba, Isaiah Masvayamwando
-114. Sibanda, Jabulani
-115. Sibanda, Misheck Julius Mpande
-116. Sibanda, Phillip Valerio
-(alias Valentine)
-117. Sikosana, Absolom
-118. Stamps, Timothy
+Mangwana, Paul
+Munyaradzi
+
+Staatsminister für Einheimischenförderung
+(Indigenisation and
+Empowerment), geb. am
+10.8.1961
+
+50.
+
+Manyika, Elliot
+Tapfumanei
+
+51.
+
+Manyonda,
+Kenneth
+Vhundukai
+
+52.
+
+Marumahoko,
+Reuben
+
+Minister ohne Geschäftsbereich (ehemaliger
+Minister für Jugendentwicklung, Gleichstellungsfragen und
+Beschäftigungsförderung),
+geb. am 30.7.1955
+ehemaliger stellvertretender Minister für Industrie
+und Internationalen Handel, geb. am 10.8.1934
+Stellvertretender Aussenminister (ehemaliger
+Stellvertretender Minister
+des Inneren), geb. 4.4.1948
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+53.
+
+Masawi, Ephrahim
+Sango
+
+Gouverneur der Provinz
+Mashonaland-Zentral
+
+54.
+
+Masuku, Angeline
+
+55.
+
+Mathema, Cain
+
+Gouverneurin der Provinz
+Matabeleland-Süd,
+Sekretärin für behinderte
+Menschen und benachteiligte Bevölkerungsgruppen im Politbüro der
+ZANU (PF), geb.
+14.10.1936
+Gouverneur der Provinz
+Bulawayo
+
+56.
+
+Mathuthu,
+Thokozile
 
 12
 
-Aussenhandel
-
-Stellvertretender Sekretär für Wissenschaft und
-Technologie im Politbüro der ZANU (PF)
-Ministerin für die Entwicklung kleiner und
-mittlerer Unternehmen und Beschäftigung (früher
-Ministerin für die Entwicklung kleiner und
-mittlerer Unternehmen), geb. 20.9.1949
-Minister für Gesundheitsfragen und Wohlfahrt
-der Kinder (früher Stellvertretender Minister),
-geb. 2.8.1950
-Stellvertretender Sekretär für Finanzen im Politbüro der ZANU (PF), geb. 28.10.1928
-Stellvertretende Sekretärin für Gleichstellungsfragen und Kultur im Politbüro der ZANU (PF)
-Stellvertretender Minister für Bergbau und
-Entwicklung der Bergbauindustrie (früher Stellvertretender Minister für Wasserwirtschaft und
-Infrastrukturentwicklung), geb. 10.5.1945
-Stellvertretender Minister für die Lokalverwaltungen, öffentliche Arbeiten und
-Stadtentwicklung
-Stellvertretender Sekretär für Gesundheitsfragen
-und Wohlfahrt der Kinder im Politbüro der
+Gouverneur der Provinz
+Matabeleland-Nord und
+Stellvertretender Sekretär
+für Verkehr und soziale
+Wohlfahrt im Politbüro der
 ZANU (PF)
-Gouverneur der Provinz Mashonaland-West
-Stellvertretende Sekretärin für Frauenfragen im
-Politbüro der ZANU (PF)
-Stellvertretender Sekretär für Verkehr und soziale
-Wohlfahrt der ZANU (PF), geb. 21.3.1968
-Minister für Verteidigung, geb. 30.3.1944
-Wahlleiter
-Staatsminister für Umsetzung politischer
-Entscheidungen (früher Staatsminister für
-Umsetzung politischer Entscheidungen im Amt
-des Präsidenten), geb. 6.6.1945
-Sekretär für Information und Öffentlichkeitsarbeit
-im Politbüro der ZANU (PF), geb. 29.9.1928
-Marschall der Luftwaffe, geb. 1.11.1955
-Stellvertretender Minister für Bildung, Sport und
-Kultur, geb. 3.1.1949
-ehemaliger Vorsitzender des Nationalen
-Verbandes der Kriegsveteranen, geb. 31.12.1970
-Kabinettschef (Nachfolger von Charles Utete –
-Nr. 122), geb. 3.5.1949
-Befehlshaber der Nationalen Armee Simbabwes,
-Generalleutnant, geb. 25.8.1956
-Sekretär für Jugendfragen im Politbüro der
-ZANU (PF)
-Berater für Gesundheitsfragen im Amt des
-Präsidenten, geb. 15.10.1936
 
-Massnahmen gegenüber Simbabwe
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
 
 946.209.2
 
-119. Tawengwa, Solomon Chirume
+Massnahmen gegenüber Simbabwe
 
-Stellvertretender Sekretär für Finanzen im Politbüro der ZANU (PF), geb. 15.6.1940
-Staatsminister für Einheimischenförderung
-(Indigenisation and Empowerment), Marschall
-der Lufwaffe a.D. (früher Sekretär für
-Einheimischenförderung im Politbüro der ZANU
-(PF)), geb. 8.10.1948
-Stellvertretender Minister für Wirtschaftsentwicklung
-Vorsitzender des Präsidialausschusses für die
-Grundbesitzüberprüfung (früher Kabinettschef),
-geb. 30.10.1938
-Hauptstellvertreter des Polizeikommissars,
-Polizeichef von Harare
-Leiter der Strafvollzugsanstalten, geb. 4.3.1947
-Stellvertretender Minister für Wissenschaft und
-Technologie (Anm.: Neffe Robert Gabriel
-Mugabes)
-General a. D. (früher Generalstabschef),
-geb. 27.9.1943
+57.
 
-120. Tungamirai, Josiah T.
+58.
 
-121. **Udenge, Samuel
-122. Utete, Charles
-123. **Veterai, Edmore
-124. Zimonte, Paradzai
-125. **Zhuwao, Patrick
-126. Zvinavashe, Vitalis
+59.
+
+60.
+
+61.
+62.
+
+63.
+
+64.
+
+65.
+
+Name
+
+Amt, sonstige Angaben
+
+Matiza, Joel Biggie
+
+Stellvertretender Minister
+für ländliches Wohnen und
+soziale Einrichtungen,
+geb. 17.8.1960
+
+Gründe für die Eintragung
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Matonga, Brighton Stellvertretender Minister
+Regierungsmitglied und als
+für Information und Öffent- solches für Handlungen mitverlichkeitsarbeit, geb. 1969
+antwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Matshalaga, Obert Stellvertretender Minister
+Regierungsmitglied und als
+des Inneren (ehemaliger
+solches für Handlungen mitverStellvertretender Aussenantwortlich, die die Demokratie,
+minister), geb. am
+die Achtung der Menschenrechte
+21.4.1951 in Mhute Kraal
+und die Rechtsstaatlichkeit
+— Zvishavane
+ernsthaft untergraben.
+Matshiya, Melusi
+Staatssekretär, Ministerium Regierungsmitglied und als
+(Mike)
+des Inneren
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Mavhaire,
+Ausschussmitglied im
+Ist als Mitglied des Politbüros der
+Dzikamai
+Politbüro der ZANU (PF)
+Regierung und ihrer Politik eng
+verbunden
+Mbiriri, Partson
+Staatssekretär, Ministerium Regierungsmitglied und als
+für Lokalverwaltungen,
+solches für Handlungen mitveröffentliche Arbeiten und
+antwortlich, die die Demokratie,
+städtebauliche Entwicklung die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Midzi, Amos
+Minister für Bergbau und
+Regierungsmitglied und als
+Bernard (Mugenva) Entwicklung der Bergsolches für Handlungen mitverbauindustrie (ehemaliger
+antwortlich, die die Demokratie,
+Minister für die Entdie Achtung der Menschenrechte
+wicklung im Bereich
+und die Rechtsstaatlichkeit
+Energie und Strom),
+ernsthaft untergraben.
+geb. am 4.7.1952
+Mnangagwa,
+Minister für ländliches
+Regierungsmitglied und als
+Emmerson
+Wohnen und soziale
+solches für Handlungen mitverDambudzo
+Einrichtungen (ehemaliger antwortlich, die die Demokratie,
+Parlamentssprecher),
+die Achtung der Menschenrechte
+geb. am 15.9.1946
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Mohadi, Kembo
+Innenminister (ehemaliger Regierungsmitglied und als
+Campbell Dugishi
+stellvertretender Minister
+solches für Handlungen mitverfür die Lokalverwaltungen, antwortlich, die die Demokratie,
+öffentliche Arbeiten und
+die Achtung der Menschenrechte
+das nationale Wohnungsund die Rechtsstaatlichkeit
+wesen) geb. am 15.11.1949 ernsthaft untergraben.
 
 13
 
 946.209.2
 
+Aussenhandel
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+66.
+
+Moyo, Jonathan
+
+67.
+
+Moyo, July
+Gabarari
+
+Ehemaliges Regierungsmitglied
+und als solches mitverantwortlich
+für Handlungen, die die Grundfreiheiten massiv beschnitten
+haben.
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung
+
+68.
+
+Moyo, Simon
+Khaya
+
+69.
+
+Mpofu, Obert
+Moses
+
+70.
+
+Msika, Joseph W.
+
+ehemaliger Staatsminister
+für Information und
+Öffentlichkeitsarbeit im
+Amt des Präsidenten,
+geb. am 12.1.1957
+ehemaliger Minister für die
+Entwicklung im Bereich
+Energie und Strom (sowie
+ehemaliger Minister für
+den öffentlichen Dienst,
+Arbeit und soziale Wohlfahrt), geb. am 7.5.1950
+Stellvertretender Sekretär
+für Wirtschaftsfragen im
+Politbüro der ZANU (PF),
+geb. 1945 (Anmerkung:
+Botschafter in Südafrika)
+Minister für Industrie und
+internationalen Handel
+(ehemaliger Gouverneur
+der Provinz MatabelelandNord) (Stellvertretender
+Sekretär für Nationale
+Sicherheit im Politbüro der
+ZANU (PF)), geb. am
+12.10.1951
+Vizepräsident, geboren am
+6.12.1923
+
+71.
+
+Msipa, Cephas
+George
+
+72.
+
+Muchena, Olivia
+Nyembesi
+
+73.
+
 14
+
+Gouverneur der Provinz
+Midlands geb. am 7.7.1931
+
+Staatsministerin für
+Wissenschaft und Technologie (auch bekannt als
+Nyembezi) im Amt des
+Präsidenten (ehemalige
+Staatsministerin im Amt
+des Vizepräsidenten
+Msika), geb. am 18.8.1946
+Muchinguri, Oppah Ministerin für Frauen,
+Chamu Zvipange
+Gleichstellungsfragen und
+Gemeinschaftsentwicklung,
+Sekretärin für Gleichstellungsfragen und Kultur im
+Politbüro der ZANU (PF),
+geb. am 14.12.1958
+
+Ist als ehemaliges Mitglied des
+Politbüros der Regierung und
+ihrer Politik weiterhin eng verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+946.209.2
+
+Massnahmen gegenüber Simbabwe
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+74.
+
+Mudede, Tobaiwa
+(Tonneth)
+
+75.
+
+Mudenge, Isack
+Stanilaus
+Gorerazvo
+
+Leiter der zentralen
+Registerbehörde (Registrar
+General), geb. am
+22.12.1942
+Minister für höhere Bildung und Hochschulen
+(ehemaliger Aussenminister), geb. am 17.12.1941
+
+76.
+
+Mugabe, Grace
+
+geboren am 23.7.1965
+
+77.
+
+Mugabe, Sabina
+
+78.
+
+Mugariri, Bothwell
+
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU (PF), geb. am
+14.10.1934.
+Stellvertretender Polizeichef
+
+Beziehungen zur Regierung und
+Mittäterschaft bei der Planung
+und Ausführung repressiver
+staatlicher Massnahmen
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ehefrau des Regierungschefs und
+als solche für Handlungen mitverantwortlich, die die
+Demokratie, die Achtung der
+Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+
+79.
+
+Muguti, Edwin
+
+Stellvertretender Minister
+für Gesundheitsfragen und
+Wohlfahrt der Kinder,
+geb. 1965
+
+80.
+
+Mujuru, Joyce
+Teurai Ropa
+
+Vizepräsidentin (ehemalige
+Ministerin für Wasserwirtschaft und Infrastrukturentwicklung), geb.
+15.4.1955
+
+81.
+
+Mujuru, Solomon
+T.R.
+
+82.
+
+Mumbengegwi,
+Samuel Creighton
+
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU (PF), geb. am
+1.5.1949
+Finanzminister (ehemaliger
+Staatsminister für Einheimischenförderung
+(Indigenisation and
+Empowerment) geb. am
+23.10.1942
+
+Angehöriger der Sicherheitskräfte
+und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
+Versammlungsfreiheit
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros der
+Regierung und ihrer Politik eng
+verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+15
+
+946.209.2
+
+Aussenhandel
+
+Name
+
+Amt, sonstige Angaben
+
+83.
+
+Mumbengegwi,
+Simbarashe
+
+Aussenminister, geb. am
+20.7.1945
+
+84.
+
+Murerwa, Herbert
+Muchemwa
+
+85.
+
+Musariri,
+Munyaradzi
+
+86.
+
+Mushohwe,
+Christopher
+Chindoti
+
+87.
+
+Mutasa, Didymus
+Noel Edwin
+
+88.
+
+Mutezo, Munacho
+
+89.
+
+Mutinhiri, Ambros
+(alias Ambrose)
+
+90.
+
+Mutinhiri, Tracey
+
+91.
+
+Mutiwekuziva,
+Kenneth
+Kaparadza
+
+16
+
+Gründe für die Eintragung
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ehemaliger Finanzminister, Ehemaliges Regierungsmitglied
+geb. am 31.7.1941
+mit weiterhin engen Beziehungen
+zur Regierung
+Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
+chef
+und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
+Versammlungsfreiheit
+Minister für Verkehr und
+Regierungsmitglied und als
+Kommunikation (ehesolches für Handlungen mitvermaliger Stellvertretender
+antwortlich, die die Demokratie,
+Minister für Verkehr und
+die Achtung der Menschenrechte
+Kommunikation), geb. am
+und die Rechtsstaatlichkeit
+6.2.1954
+ernsthaft untergraben.
+Staatsminister für nationale Regierungsmitglied und als
+Sicherheit, Bodenreform
+solches für Handlungen mitverund Wiederansiedlung im
+antwortlich, die die Demokratie,
+Amt des Präsidenten,
+die Achtung der Menschenrechte
+Sekretär für Verwaltung in und die Rechtsstaatlichkeit
+der ZANU (PF), geb. am
+ernsthaft untergraben.
+27.7.1935
+Minister für WasserwirtRegierungsmitglied und als
+schaft und Infrastruktursolches für Handlungen mitverentwicklung
+antwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Minister für JugendRegierungsmitglied und als
+förderung, Gleichstellungs- solches für Handlungen mitverfragen und Beschäftigung, antwortlich, die die Demokratie,
+Brigade-Kommandeur a. D. die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Stellvertretende Ministerin Regierungsmitglied und als
+für Einheimischenfördesolches für Handlungen mitverrung (Indigenisation and
+antwortlich, die die Demokratie,
+Empowerment) (ehemalige die Achtung der Menschenrechte
+Sprecherin des Senats)
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Stellvertretender Minister
+Regierungsmitglied und als
+für die Entwicklung kleiner solches für Handlungen mitverund mittlerer Unternehmen antwortlich, die die Demokratie,
+und Beschäftigung, geb.
+die Achtung der Menschenrechte
+am 27.5.1948
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+946.209.2
+
+Massnahmen gegenüber Simbabwe
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+92.
+
+Muzenda, Tsitsi V.
+
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+
+93.
+
+Muzonzini, Elisha
+
+94.
+
+Mzembi, Walter
+
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU (PF), geb. am
+28.10.1922
+Brigadegeneral (ehemaliger
+Generaldirektor des
+Zentralen Nachrichtendienstes), geb. am
+24.6.1957
+Stellvertretender Minister
+für Wasserwirtschaft und
+Infrastrukturentwicklung,
+geb. am 16.3.1964
+
+95.
+
+Ncube, Abedinico
+
+96.
+
+Ndlovu, Naison K.
+
+97.
+
+Ndlovu, Richard
+
+98.
+
+Ndlovu,
+Sikhanyiso
+
+99.
+
+Nguni, Sylvester
+
+100.
+
+Nhema, Francis
+
+Angehöriger der Sicherheitskräfte
+und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die
+Versammlungsfreiheit
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Stellvertretender Minister
+Regierungsmitglied und als
+für den öffentlichen Dienst, solches für Handlungen mitverArbeit und soziale Wohlantwortlich, die die Demokratie,
+fahrt (ehemaliger Stelldie Achtung der Menschenrechte
+vertretender Aussenund die Rechtsstaatlichkeit
+minister), geb. am
+ernsthaft untergraben.
+13.10.1954
+Sekretär für Produktion
+Ist als Mitglied des Politbüros in
+und Arbeit im Politbüro der der Regierung und ihrer Politik
+ZANU (PF), geb. am
+eng verbunden
+22.10.1930
+Stellvertreter für Kommis- Ist als Mitglied des Politbüros in
+sariat im Politbüro der
+der Regierung und ihrer Politik
+ZANU (PF), geb. am
+eng verbunden
+26.6.1942
+Minister für Information
+Regierungsmitglied und als
+und Öffentlichkeitsarbeit
+solches für Handlungen mitver(ehemaliger Stellvertreten- antwortlich, die die Demokratie,
+der Minister für höhere
+die Achtung der Menschenrechte
+Bildung und Hochschulen), und die Rechtsstaatlichkeit
+geb. am 20.9.1949
+ernsthaft untergraben.
+Minister für WirtschaftsRegierungsmitglied und als
+entwicklung (ehemaliger
+solches für Handlungen mitverStellvertretender Minister
+antwortlich, die die Demokratie,
+für Landwirtschaft),
+die Achtung der Menschenrechte
+geb. am 4.8.1955
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Minister für Umwelt und
+Regierungsmitglied und als
+Tourismus, geb. am
+solches für Handlungen mitver7.4.1959
+antwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+17
+
+946.209.2
+
+Aussenhandel
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+101.
+
+Nkomo, John
+Landa
+
+Parlamentssprecher (ehemaliger Minister für
+Sonderaufgaben im Amt
+des Präsidenten), geb. am
+22.8.1934
+
+102.
+
+Nyambuya,
+Michael Reuben
+
+103.
+
+Nyanhongo,
+Magadzire Hubert
+
+Minister für die Entwicklung im Bereich
+Energie und Strom
+(ehemaliger Generalleutnant, Gouverneur der
+Provinz Manicaland),
+geb. am 23.7.1955
+Stellvertretender Minister
+für Verkehr und Kommunikation
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+104.
+
+Nyathi, George
+
+105.
+
+Nyoni, Sithembiso
+Gile Glad
+
+106.
+
+Parirenyatwa,
+David Pagwese
+
+Minister für Gesundheitsfragen und Wohlfahrt der
+Kinder (ehemaliger Stellvertretender Minister),
+geb. am 2.8.1950
+
+107.
+
+Patel, Khantibhal
+
+108.
+
+Pote, Selina M.
+
+109.
+
+Sakabuya, Morris
+
+Stellvertretender Sekretär
+für Finanzen im Politbüro
+der ZANU (PF),
+geb. 28.10.1928
+Stellvertretende Sekretärin
+für Gleichstellungsfragen
+und Kultur im Politbüro der
+ZANU (PF)
+Stellvertretender Minister
+für die Lokalverwaltungen,
+öffentliche Arbeiten und
+Stadtentwicklung
+
+110.
+
+Sakupwanya,
+Stanley
+
+18
+
+Stellvertretender Sekretär
+für Wissenschaft und
+Technologie im Politbüro
+der ZANU (PF)
+Ministerin für die Entwicklung kleiner und
+mittlerer Unternehmen und
+Beschäftigung, geb. am
+20.9.1949
+
+Stellvertretender Sekretär
+für Gesundheitsfragen und
+Wohlfahrt der Kinder im
+Politbüro der ZANU (PF)
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+
+946.209.2
+
+Massnahmen gegenüber Simbabwe
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+111.
+
+Samkange, Nelson
+Tapera Crispen
+
+Gouverneur der Provinz
+Mashonaland-West
+
+112.
+
+Sandi oder Sachi,
+E. (?)
+
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse gegen
+die Menschenrechte
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+Ist als Mitglied des Politbüros in
+der Regierung und ihrer Politik
+eng verbunden
+
+113.
+
+114.
+
+115.
+
+116.
+
+117.
+
+118.
+
+119.
+
+120.
+
+Stellvertretende Sekretärin
+für Frauenfragen im Politbüro der ZANU (PF)
+Savanhu, Tendai
+Stellvertretender Sekretär
+für Verkehr und soziale
+Wohlfahrt der ZANU (PF),
+geb. am 21.3.1968
+Sekeramayi,
+Verteidigungsminister, geb. Regierungsmitglied und als
+Sydney (auch
+am 30.3.1944
+solches für Handlungen mitverbekannt als Sidney)
+antwortlich, die die Demokratie,
+Tigere
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Sekeremayi,
+Wahlleiter
+Enge Beziehungen zur Regierung
+Lovemore
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Shamu, Webster
+Staatsminister für UmRegierungsmitglied und als
+setzung politischer Entsolches für Handlungen mitverscheidungen (ehemaliger
+antwortlich, die die Demokratie,
+Staatsminister für Umdie Achtung der Menschenrechte
+setzung politischer Entund die Rechtsstaatlichkeit
+scheidungen im Amt des
+ernsthaft untergraben.
+Präsidenten), geb. am
+6.6.1945
+Shamuyarira,
+Sekretär für Information
+Ist als Mitglied des Politbüros in
+Nathan
+und Öffentlichkeitsarbeit
+der Regierung und ihrer Politik
+Marwirakuwa
+im Politbüro der ZANU
+eng verbunden
+(PF), geb. am 29.9.1928
+Shiri, Perence
+Marschall der Luftwaffe,
+Mitglied der Sicherheitskräfte
+geb. am 1.11.1955
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Shumba, Isaiah
+Stellvertretender Minister
+Regierungsmitglied und als
+Masvayamwando
+für Bildung, Sport und
+solches für Handlungen mitverKultur, geb. am 3.1.1949
+antwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Sibanda, Jabulani
+ehemaliger Vorsitzender
+Enge Beziehungen zur Regierung
+des Nationalen Verbandes
+und Mittäterschaft bei der
+der Kriegsveteranen,
+Planung und Ausführung
+geb. am 31.12.1970
+repressiver staatlicher Massnahmen
+
+19
+
+946.209.2
+
+Aussenhandel
+
+Name
+
+Amt, sonstige Angaben
+
+121.
+
+Sibanda, Misheck
+Julius Mpande
+
+Kabinettschef (Nachfolger
+von Charles Utete –
+Nr. 126), geb. am 3.5.1949
+
+122.
+
+Sibanda, Phillip
+Valerio (auch
+bekannt als
+Valentine)
+
+123.
+
+Sikosana, Absolom
+
+124.
+
+Stamps, Timothy
+
+125.
+
+Tawengwa, Solomon Chirume
+
+126.
+
+Udenge, Samuel
+
+127.
+
+Utete, Charles
+
+128.
+
+Veterai, Edmore
+
+129.
+
+Zimonte, Paradzai
+
+130.
+
+Zhuwao, Patrick
+
+20
+
+Gründe für die Eintragung
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Befehlshaber der
+Mitglied der Sicherheitskräfte
+Nationalen Armee
+und Mittäterschaft bei der
+Simbabwes, GeneralPlanung und Ausführung
+leutnant, geb. am 25.8.1956 repressiver staatlicher Massnahmen
+Sekretär für Jugendfragen
+Ist als Mitglied des Politbüros in
+im Politbüro der ZANU
+der Regierung und ihrer Politik
+(PF)
+eng verbunden
+Berater für GesundheitsEnge Beziehungen zur Regierung
+fragen im Amt des
+und Mittäterschaft bei der
+Präsidenten, geb. am
+Planung und Ausführung
+15.10.1936
+repressiver staatlicher Massnahmen
+Stellvertretender Sekretär
+Ist als Mitglied des Politbüros in
+für Finanzen im Politbüro
+der Regierung und ihrer Politik
+der ZANU (PF), geb. am
+eng verbunden
+15.6.1940
+Staatsminister für staatliche Regierungsmitglied und als
+Unternehmen (ehemaliger
+solches für Handlungen mitverStellvertretender Minister
+antwortlich, die die Demokratie,
+für Wirtschaftsentwickdie Achtung der Menschenrechte
+lung)
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Vorsitzender des Präsidial- Enge Beziehungen zur Regierung
+ausschusses für die Grund- und Mittäterschaft bei der
+eigentumsüberprüfung
+Planung und Ausführung
+(ehemaliger Kabinettschef), repressiver staatlicher Massgeb. am 30.10.1938
+nahmen
+Hauptstellvertreter des
+Angehöriger der Sicherheitskräfte
+Polizeikommissars, Poliund einer der Hauptzeichef von Harare
+verantwortlichen für schwerwiegende Verstösse gegen die
+Versammlungsfreiheit
+Leiter der Strafvollzugsan- Mitglied der Sicherheitskräfte
+stalten, geb. am 4.3.1947
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+Stellvertretender Minister
+Regierungsmitglied und als
+für Wissenschaft und
+solches für Handlungen mitverTechnologie (Anm.: Neffe antwortlich, die die Demokratie,
+Mugabes)
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+946.209.2
+
+Massnahmen gegenüber Simbabwe
+
+131.
+
+Name
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
+Zvinavashe, Vitalis
+
+Mitglied des Politbüros der
+ZANU (PF), Ausschuss für
+Einheimischenförderung
+(Indigenisation and
+Empowerment), geb. am
+27.9.1943
+
+Mitglied der Sicherheitskräfte
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen
+
+21
+
+946.209.2
+
+22
 
 Aussenhandel
