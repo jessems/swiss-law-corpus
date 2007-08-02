@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2007-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070703-it-pdf-a.pdf"
+version: "2007-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070803/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 3 luglio 2007)
+del 2 ottobre 2000 (Stato 3 agosto 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -273,14 +273,14 @@ C. Elenco di persone fisiche appartenenti o associate all’organizzazione
 D. Elenco di enti appartenenti o associati all’organizzazione «Al-Qaïda»
 (124 enti)
 E. Persone fisiche ed enti eliminati dall’elenco (9 persone e 11 enti)
-Un codice permanente è assegnato ad ogni persona fisica ed ente menzionato nell'elenco. Tale codice si compone di tre lettere e due cifre. La prima lettera, T oppure
+Un codice permanente è assegnato ad ogni persona fisica ed ente menzionato nell’elenco. Tale codice si compone di tre lettere e due cifre. La prima lettera, T oppure
 Q, indica Talebani o Al-Qaida. La seconda lettera, I oppure E, indica persona fisica
-(I) o ente (E). L'elenco di nomi è strutturato secondo un ordine alfabetico. La terza
+(I) o ente (E). L’elenco di nomi è strutturato secondo un ordine alfabetico. La terza
 lettera del codice permanente corrisponde alla prima lettera del cognome di una
 persona fisica, rispettivamente alla lettera iniziale del nome di un ente. La prima
-cifra rappresenta l’ordine nel quale la persona o l’ente è stato aggiunto nell'elenco,
+cifra rappresenta l’ordine nel quale la persona o l’ente è stato aggiunto nell’elenco,
 mentre la seconda cifra rappresenta l’anno in cui il nome della persona o dell’ente
-è stato menzionato nell'elenco. Nella misura del possibile, il nome delle persone
+è stato menzionato nell’elenco. Nella misura del possibile, il nome delle persone
 fisiche è menzionato anche nella grafia originale (in genere, caratteri arabi o cirillici).
 
 29
@@ -288,6 +288,7 @@ fisiche è menzionato anche nella grafia originale (in genere, caratteri arabi o
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 26 giu. 2007 (RU 2007 3271).
+Vedi anche la modifica del 2 ago. 2007 (RU 2007 3787).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono essere
 ottenuti presso la Segreteria di Stato dell’economia (SECO), Settore Politica dei controlli
