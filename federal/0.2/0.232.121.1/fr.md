@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Arrangement de La Haye concernant le dépôt international des dessins ou modèles industriels, révisé à Londres le 2 juin 1934"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-fr-pdf-a.pdf"
+version: "2007-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20070804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20070804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 19392
 Instrument d’adhésion déposé par la Suisse le 24 octobre 1939
 Entré en vigueur pour la Suisse le 24 novembre 1939
 
-(Etat le 24 août 2004)
+(Etat le 4 août 2007)
 
 Les Soussignés, dûment autorisés à cet effet, ont, d’un commun accord, arrêté le
 texte suivant, qui remplacera l’Arrangement de La Haye du 6 novembre 19253,
@@ -113,7 +113,7 @@ du dépôt au Bureau international; ce délai est divisé en deux périodes, sav
 période de 5 ans et une période de 10 ans.
 Art. 8
 Pendant la première période de protection, les dépôts seront admis soit sous pli
-ouvert, soit sous pli cacheté-, pendant la deuxième période ils ne seront admis qu’à
+ouvert, soit sous pli cacheté, pendant la deuxième période ils ne seront admis qu’à
 découvert.
 Art. 9
 Au cours de la première période, les dépôts sous pli cacheté pourront être ouverts sur
@@ -161,20 +161,20 @@ Les taxes du dépôt international, et de sa prolongation, à payer avant qu’i
 être procédé à l’inscription du dépôt, ou de la prolongation, sont ainsi fixées:
 1.
 
-Pour un seul dessin ou modèle et pour la première période de 5 ans: 5 francs;
+pour un seul dessin ou modèle et pour la première période de 5 ans: 5 francs;
 
 2.
 
-Pour un seul dessin ou modèle, à l’expiration de la première période et pour
+pour un seul dessin ou modèle, à l’expiration de la première période et pour
 la durée de la deuxième période de 10 ans: 10 francs;
 
 3.
 
-Pour un dépôt multiple et pour la première période de 5 ans: 10 francs;
+pour un dépôt multiple et pour la première période de 5 ans: 10 francs;
 
 4.
 
-Pour un dépôt multiple, à l’expiration de la première période et pour la durée
+pour un dépôt multiple, à l’expiration de la première période et pour la durée
 de la deuxième période de 10 ans: 50 francs.
 
 Art. 16
@@ -224,10 +224,10 @@ Art. 209
 Les détails d’application du présent Arrangement seront déterminés par un Règlement d’exécution dont les prescriptions pourront être, à toute époque, modifiées
 d’un commun accord par les Administrations des pays contractants.
 Art. 21
-Les dispositions du présent Arrangement ne comportent qu’un minimum de protection-, elles n’empêchent pas de revendiquer l’application des prescriptions plus larges qui seraient édictées par la législation intérieure d’un pays contractant; elles
-laissent également subsister l’application des dispositions de la Convention de Berne
-revisée en 192810 relatives à la protection des œuvres artistiques et des œuvres d’art
-appliqué à l’industrie.
+Les dispositions du présent Arrangement ne comportent qu’un minimum de protection, elles n’empêchent pas de revendiquer l’application des prescriptions plus larges
+qui seraient édictées par la législation intérieure d’un pays contractant; elles laissent
+également subsister l’application des dispositions de la Convention de Berne revisée
+en 192810 relatives à la protection des œuvres artistiques et des œuvres d’art appliqué à l’industrie.
 Art. 22
 (1) Les pays membres de l’Union qui n’ont pas pris part au présent Arrangement
 seront admis à y adhérer sur leur demande et dans la forme prescrite par les art. 16 et
@@ -287,15 +287,15 @@ RS 11 983
 Dépôt international des dessins ou modèles industriels –
 Arrangement de La Haye revisé à Londres
 
-Champ d’application de l’arrangement le 14 juin 2004
+Champ d’application de l’arrangement le 4 août 2007
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Allemagne
 Bénin
@@ -309,7 +309,6 @@ Maroc
 Monaco
 Pays-Bas
 Antilles néerlandaises
-Saint-Siège
 Sénégal
 Suisse
 Suriname
@@ -360,28 +359,24 @@ Tunisie
 1956
 
 13 juin
-3 août
 30 mai
 24 octobre
 16 novembre
 18 août
 
 1948 A
-1960 A
 1984 A
 1939 A
 1976 S
 1942 A
 
 5 août
-29 septembre
 30 juin
 24 novembre
 25 novembre
 4 octobre
 
 1948
-1960
 1984
 1939
 1975

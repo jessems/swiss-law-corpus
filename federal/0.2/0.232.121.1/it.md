@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali, riveduto a Londra il 2 giugno 1934"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-it-pdf-a.pdf"
+version: "2007-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20070804/it/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20070804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 giugno 19393
 Istrumento d’adesione depositato dalla Svizzera il 24 ottobre 1939
 Entrato in vigore per la Svizzera il 24 novembre 1939
 
-(Stato 24 agosto 2004)
+(Stato 4 agosto 2007)
 
 I Sottoscritti plenipotenziari debitamente autorizzati a questo scopo, hanno, di
 comune accordo, stabilito l’Accordo seguente che sostituisce quello dell’Aja del
@@ -102,7 +102,7 @@ determinate dal Regolamento d’esecuzione.
 
 RS 0.232.01/.04
 
-Deposito internazionale dei disegni o modelli industriali –
+Deposito internazionale dei disegni o modelli industriali.
 Acc. dell’Aja riveduto a Londra
 
 0.232.121.1
@@ -182,8 +182,7 @@ del presente Accordo.
 Art. 17
 (1) L’Ufficio internazionale iscriverà nei suoi registri tutti i cambiamenti riguardanti
 la proprietà di disegni o modelli di cui avrà ricevuto notificazione da parte degli
-interessati; esso li pubblicherà nel suo giornale e li comunicherà a tutte le
-Amministrazioni rimettendo loro il numero richiesto di copie di detto giornale.
+interessati; esso li pubblicherà nel suo giornale e li comunicherà a tutte le Amministrazioni rimettendo loro il numero richiesto di copie di detto giornale.
 (2) Queste operazioni possono essere soggette ad una tassa che sarà fissata dal
 Regolamento d’esecuzione.
 (3) Il titolare di un deposito internazionale può trasferirne la proprietà per una
@@ -197,7 +196,7 @@ sotto piego suggellato, l’Ufficio internazionale dovrà procedere, prima dell�
 Abrogato per gli Stati partecipanti all’atto complementare di Stoccolma del 14 lug. 1967
 (RS 0.232.121.12 art. 6 cpv. 1 lett. b).
 
-Deposito internazionale dei disegni o modelli industriali –
+Deposito internazionale dei disegni o modelli industriali.
 Acc. dell’Aja riveduto a Londra
 
 0.232.121.1
@@ -281,19 +280,21 @@ RS 0.232.01/.04
 
 0.232.121.1
 
-Deposito internazionale dei disegni o modelli industriali –
+Deposito internazionale dei disegni o modelli industriali.
 Acc. dell’Aja riveduto a Londra
 
-Campo d’applicazione dell’accordo il 14 giugno 2005
+Campo di applicazione il 4 agosto 2007
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Successione (S)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 Benin
-Città del Vaticano
-Côte d’Ivoire
+Côte d'Ivoire
 Egitto
 Francia
 Germania
@@ -301,16 +302,15 @@ Indonesia
 Liechtenstein
 Marocco
 Monaco
-Paesi Bassi*
+Paesi Bassi
 Antille olandesi
 Senegal
 Spagna
-Surinam
+Suriname
 Svizzera
 Tunisia
 
 2 ottobre
-3 agosto
 26 aprile
 6 marzo
 16 maggio
@@ -321,18 +321,16 @@ Tunisia
 9 febbraio
 
 1986 A
-1960 A
 1993 A
 1951 A
 1939 A
-1939
+1937
 1950 S
 1950 A
 1940 A
 1956 A
 
 2 novembre
-29 settembre
 30 maggio
 1° luglio
 25 giugno
@@ -343,7 +341,6 @@ Tunisia
 29 aprile
 
 1986
-1960
 1993
 1952
 1939
@@ -380,13 +377,6 @@ Tunisia
 1975
 1939
 1942
-
-*
-
-Entrata in vigore
-
-I Paesi Bassi hanno denunciato, con effetto dal 1° gen. 1975, l’accordo per il Regno in
-Europa, ma non per le Antille olandesi.
 
 7
 
