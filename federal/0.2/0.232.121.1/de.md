@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Haager Abkommen betreffend die internationale Hinterlegung der gewerblichen Muster oder Modelle, revidiert in London am 2. Juni 1934"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-de-pdf-a.pdf"
+version: "2007-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20070804/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20070804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19393
 Schweizerische Beitrittsurkunde hinterlegt am 24. Oktober 1939
 In Kraft getreten für die Schweiz am 24. November 1939
 
-(Stand am 24. August 2004)
+(Stand am 4. August 2007)
 
 Die zu diesem Zweck mit gehöriger Vollmacht versehenen Unterzeichneten haben in
 gemeinschaftlichem Einverständnis die folgende Vertragsfassung beschlossen, welche an die Stelle des Haager Abkommens vom 6. November 19254 tritt, nämlich:
@@ -277,10 +277,10 @@ SR 0.232.01/.04. Für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarun
 14. Juli 1967 siehe jedoch Art. 6 Abs. 1 Bst. e jener Vereinbarung (SR 0.232.121.12).
 SR 0.232.01/.04
 
-0.232.121.1
-
 Internationale Hinterlegung der gewerblichen Muster und Modelle –
 Haager Abkommen, revidiert in London
+
+0.232.121.1
 
 (3) Dieser Vertrag ersetzt im Verhältnis unter den Ländern, welche ihn ratifiziert
 haben, das Haager Abkommen von 192515 . Das letztere bleibt jedoch in Kraft in
@@ -288,7 +288,17 @@ den Beziehungen zu den Ländern, welche den gegenwärtigen Vertrag nicht ratifiz
 Geschehen in London, in einem einzigen Exemplar, am 2. Juni 1934.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Abkommens am 14. Juni 2004
+15
+
+[BS 11 1039]
+
+7
+
+0.232.121.1
+
+Gewerblicher Rechtsschutz
+
+Geltungsbereich des Abkommens am 4. Aug. 200716
 Vertragsstaaten
 
 Ratifikation
@@ -300,7 +310,6 @@ Benin
 Côte d’Ivoire
 Deutschland
 Frankreich
-Heiliger Stuhl
 Indonesien
 Liechtenstein
 Marokko
@@ -318,7 +327,6 @@ Tunesien
 26. April
 10. August
 16. Mai
-3. August
 15. August
 10. Dezember
 26. November
@@ -329,7 +337,6 @@ Tunesien
 1993 B
 1937
 1939 B
-1960 B
 1950 N
 1950 B
 1940 B
@@ -340,7 +347,6 @@ Tunesien
 30. Mai
 13. Juni
 25. Juni
-29. September
 27. Dezember
 28. Januar
 21. Januar
@@ -351,7 +357,6 @@ Tunesien
 1993
 1939
 1939
-1960
 1949
 1951
 1941
@@ -385,16 +390,11 @@ Tunesien
 1975
 1942
 
-15
-
-In-Kraft-Treten
-
-[BS 11 1039]
-
-7
-
-0.232.121.1
+16
 
 8
 
-Gewerblicher Rechtsschutz
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
