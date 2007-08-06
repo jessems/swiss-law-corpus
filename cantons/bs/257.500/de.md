@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.500"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/10952/de"
+version: "2007-08-07"
+source: "https://www.lexfind.ch/tolv/10953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2910"
 format: "pdf"
 ---
@@ -122,7 +122,7 @@ Abwendung des Haftbefehls . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 12
 
 1
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -279,7 +279,7 @@ Vorbehalten bleiben die Verfahrensbestimmungen des Bundesgesetzes über das Juge
 SR 311.1.
 
 3
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -347,7 +347,7 @@ c) gemäss Art. 20 Abs. 2 JStG die Anordnung von Schutzmassnahmen übertragen un
 d) die Akten zur Einsicht vorlegen.
 
 5
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -406,7 +406,7 @@ b) eine freiheitsentziehende Sanktion erwartet werden muss, welche
 nicht mehr in die Kompetenz der Jugendanwältin oder des Jugendanwalts gemäss § 28 fällt.
 
 7
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -492,7 +492,7 @@ zur Einleitung des Strafverfahrens gegen sie mündig geworden ist.
 Sofern es sich als nötig erweist, können auch Institutionen und Personen, die in einem besonderen Verhältnis zur unmündigen Person stehen und ein schutzwürdiges Interesse haben, in Kenntnis gesetzt werden.
 
 9
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -545,16 +545,15 @@ oder Begutachtung entsprechen sinngemäss den Vorschriften über den
 Haftbefehl gemäss § 70 StPO und enthalten zudem die Anordnung, wo
 die angeschuldigte Person untergebracht wird.
 Dauer und Vollzug des Haftbefehls
-§ 23. Die erstmalige Anordnung des Haftbefehls sowie seine jeweilige Verlängerung kann auf höchstens vier Wochen erfolgen, bei Unterbringung in einer geschlossenen Einrichtung auf höchstens zwei Wochen.
+§ 23.2) Die erstmalige Anordnung des Haftbefehls sowie seine jeweilige Verlängerung kann auf höchstens vier Wochen erfolgen, bei Unterbringung in einer geschlossenen Einrichtung auf höchstens zwei Wochen.
 2
 Die Verfahrensleiterin oder der Verfahrensleiter entscheidet über
 die Bewilligung von Besuchen und über den Briefverkehr. Der Kontakt mit der eigenen Familie darf nur bei Vorliegen besonderer Umstände eingeschränkt werden.
 3
 Die Jugendlichen unterstehen den für ihren Unterbringungsort geltenden Vollzugsvorschriften.
 4
-Jugendliche dürfen nur ausnahmsweise in Einrichtungen für Erwachsene untergebracht werden, und nur dann wenn der Zweck der Untersuchungshaft nicht anders erreicht werden kann. Sie unterstehen in diesem Fall besonderen Vollzugsvorschriften, die auf ihre Bedürfnisse
-Rücksicht nehmen. Eine geeignete Betreuung ist sicherzustellen.
 5
+
 Die Präsidentin oder der Präsident des Jugendstrafgerichts führt regelmässig Visitationen bei inhaftierten Unmündigen durch. Klagen
 über deren Behandlung oder deren Gesundheitszustand übermittelt
 sie oder er der zuständigen Behörde.
@@ -562,8 +561,12 @@ sie oder er der zuständigen Behörde.
 Jugendliche in Untersuchungshaft oder ihre gesetzliche Vertretung
 können jederzeit ein Entlassungsgesuch stellen.
 
+2)
+
+§ 23 Abs. 4 aufgehoben durch Urteil des Bundesgerichts vom 7. 8. 2007.
+
 11
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -653,7 +656,7 @@ von nicht mehr als Fr. 500.– oder eine persönliche Leistung
 (Art. 23–25 JStG) angemessen erscheint.
 
 13
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -732,7 +735,7 @@ wird, oder dass eine Befragung des Opfers vorgängig zur Hauptverhandlung im Bei
 durchgeführt wird.
 
 15
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -816,7 +819,7 @@ hat überdies die Begründung des Entscheides zu enthalten.
 § 28 Abs. 3 und 4 gelten sinngemäss.
 
 17
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -901,7 +904,7 @@ e) zur Umwandlung der Busse in persönliche Leistung (Art. 24 Abs. 3
 JStG) und in Freiheitsentzug (Art. 24 Abs. 5 JStG).
 
 19
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -982,7 +985,7 @@ Zustellung an die Jugendanwaltschaft zu richten. Wird Einsprache erhoben, so fä
 Ein späterer Entscheid gemäss § 28 ist durch eine andere Jugendanwältin oder durch einen andern Jugendanwalt zu treffen.
 
 21
-1. 1. 2007 75
+1. 10. 2007 77
 
 257.500
 
@@ -1035,12 +1038,12 @@ Jugendstrafprozessordnung
 
 Schlussbestimmung
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.2) Auf den gleichen Zeitpunkt wird das Gesetz
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.3) Auf den gleichen Zeitpunkt wird das Gesetz
 über die Jugendstrafrechtspflege vom 20. Mai 1999 aufgehoben.
 
-2)
+3)
 
 Wirksam seit 1. 1. 2007.
 
 23
-1. 1. 2007 75
+1. 10. 2007 77
