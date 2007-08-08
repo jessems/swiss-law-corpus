@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2005-01-27"
-source: "https://www.lexfind.ch/tolv/17478/de"
+version: "2007-08-09"
+source: "https://www.lexfind.ch/tolv/17479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ seit 29. 12. 1996); lit. g beigefügt durch Universitätsratsbeschluss vom 27. 3
 2003 (wirksam seit 1. 4. 2003, publiziert am 26. 1. 2005).
 
 1
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -152,7 +152,7 @@ lit. i in der Fassung des Universitätsratsbeschlusses vom 5. 7. 2001 (wirksam s
 vom 11. 11. 2004 (wirksam seit 27. 1. 2005); Abs. 4 in der Fassung des Universitätsratsbeschlusses vom 5. 7. 2001 (wirksam seit 11. 11. 2001).
 
 3
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -231,11 +231,11 @@ des Rektors in der Regel einmal im Monat zusammen.
 
 8)
 
-§ 9a samt Titel eingefügt durch Unversitätsratsbeschluss vom 11. 11. 2004
+§ 9a samt Titel eingefügt durch Universitätsratsbeschluss vom 11. 11. 2004
 (wirksam seit 27. 1. 2005).
 
 5
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -254,8 +254,7 @@ Mitarbeitern pro Fakultät,
 – 4 technischen und administrativen Mitarbeiterinnen und Mitarbeitern.
 2
 Die Regenz wählt als Vorsitzende bzw. Vorsitzenden eine Person aus
-ihrem Kreis für eine einmalige Amtszeit von zwei Jahren. Das Rektorat
-stellt das Regenzsekretariat.
+ihrem Kreis. Das Rektorat stellt das Regenzsekretariat.
 3
 Die Mitglieder werden, soweit sie der Regenz nicht ex officio angehören, von ihren Gruppierungen gewählt.
 § 11.10) Die Regenz
@@ -277,20 +276,20 @@ i) wählt die Vertretungen der Universität in externe Gremien,
 
 9)
 
+§ 10: Abs. 1 in der Fassung des Universitätsratsbeschlusses vom 11. 11. 2004
+(wirksam seit 27. 1. 2005); Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 21. 6. 2007 (wirksam seit 9. 8. 2007).
 10)
+§ 11: lit. d in der Fassung des Universitätsratsbeschlusses vom 29. 4. 1997 (wirksam seit 25. 4. 1999); lit. e in der Fassung des Universitätsratsbeschlusses vom
+11. 11. 2004 (wirksam seit 27. 1. 2005); lit. k aufgehoben durch Universitätsratsbeschluss vom 27. 4. 2007 (wirksam seit 27. 5. 2007); lit. o und p aufgehoben
+durch den vorgenannten Beschluss vom 11. 11.2004.
 
 6
-
-§ 10 Abs. 1 und 2 in der Fassung des Universitätsratsbeschlusses vom 11. 11.
-2004 (wirksam seit 27. 1. 2005).
-§ 11: lit. d in der Fassung des Universitätsratsbeschlusses vom 29. 4. 1997 (wirksam seit 25. 4. 1999); lit. e in der Fassung des Universitätsratsbeschlusses vom
-11. 11. 2004 (wirksam seit 27. 1. 2005); lit. o und p aufgehoben durch den letztgenannten Beschluss.
 
 Universitätsstatut
 
 440.110
 
-k) genehmigt die Statuten der Studentischen Körperschaft der Universität Basel,
+k)
 l) gibt sich ein Geschäftsreglement, welches die weiteren Organe, die
 Verfahrensabläufe und das Wahlprozedere regelt,
 m) erlässt eine Ordnung für die immatrikulierten Studierenden, die
@@ -335,7 +334,7 @@ Rektorat informieren. Die Planungskommission befasst sich schwergewichtig mit st
 seit 27. 1. 2005).
 
 7
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -382,7 +381,7 @@ Universitätsstatut
 440.110
 
 6. Aufgaben und Kompetenzen der universitären Gliederungseinheiten
-Fakultät
+6.1. Fakultät
 § 15.13) Die Fakultät
 a) verleiht akademische Grade,
 b) stellt der Regenz Antrag auf Erteilung und Entzug der Venia docendi und auf Verleihung des Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfahren,
@@ -407,13 +406,13 @@ Departemente.
 (wirksam seit 27. 1. 2005); lit. k beigefügt durch denselben Beschluss.
 
 9
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
 Universität und Universitätsgut
 
-Departement
+6.2. Departement
 § 16.14) Das Departement ist die Zusammenfassung von Instituten,
 Seminaren und Abteilungen zu einer Budgetierungs- und Verwaltungseinheit und ist organisatorisch der Fakultät unterstellt. Es
 a) stimmt die Planungen der Institute aufeinander ab und integriert
@@ -431,7 +430,7 @@ i) beantragt der Fakultät zuhanden des Rektorats unter Berücksichtigung von §
 Departemente können sich im Einverständnis mit der Fakultät und
 mit Genehmigung des Rektorats erweitern, neu formieren oder anders
 gruppieren.
-Institut
+6.3. Institut
 § 17. Das Institut (z.T. auch Seminar genannt)
 a) ist zuständig für seine Programmplanung,
 b) erarbeitet die Personal- und Sachmittelbudgets,
@@ -472,7 +471,7 @@ Rektor, einzelnen Vizerektoraten, der Verwaltungsdirektion oder einzelnen Lehr- 
 dritter teil: personal der universität, mitbestimmung,
 studentische körperschaft, gebühren17)
 1. Personal der Universität
-Geltungsbereich der §§ 20–25
+1.1. Geltungsbereich der §§ 20–2518)
 § 20.18) Die §§ 20–25 des Universitätsstatuts gelten für alle an der Universität tätigen Mitarbeiterinnen und Mitarbeiter, unabhängig von der
 Finanzierung dieser Tätigkeit.
 2
@@ -496,13 +495,13 @@ Dritter Teil mit den §§ 20–25 eingefügt durch Universitätsratsbeschluss vo
 16)
 
 11
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
 Universität und Universitätsgut
 
-Personalkategorien
+1.2. Personalkategorien19)
 § 20a.19) Das Personal der Universität gliedert sich im Hinblick auf
 Wahl- und Vertretungsrecht in vier Gruppierungen gemäss § 4 des Universitätsstatuts. Die Gruppierungen umfassen die nachfolgenden Personalkategorien.
 2
@@ -549,7 +548,7 @@ oder den zentralen Personaldienst angestellt werden. Sie erfüllen Aufgaben im a
 Unterstützung von Lehre und Forschung sowie bei der Betreuung der
 Studierenden.
 2. Anstellungs- und Dienstverhältnisse
-Grundsätze der Personalpolitik
+2.1. Grundsätze der Personalpolitik21)
 § 21.21) Die Universität ist selbständig in der Festlegung ihrer Personalpolitik, insbesondere betreffend Personalbedarfsplanung und Personaleinsatz.
 2
 Die Personalpolitik soll
@@ -576,13 +575,13 @@ ist Bestandteil des Erlasses).
 § 21 samt Titel: Siehe Fussnote 17.
 
 13
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
 Universität und Universitätsgut
 
-Gehalts- und Pensionskassenordnung
+2.2. Gehalts- und Pensionskassenordnung22)
 § 22.22) Die Universität handelt als Arbeitgeberin marktkonform, leistungsorientiert und sozial verantwortungsbewusst. Der Universitätsrat regelt sowohl das Gehalts- wie das Pensionskassenwesen in separaten Ordnungen.
 2
 Die Gehaltsordnung regelt insbesondere:
@@ -595,7 +594,7 @@ c) allfällige Anpassungen von Gehältern, Zulagen und Sozialleistungen an die K
 d) die Treueprämien.
 3
 Die Pensionskassenordnung regelt insbesondere: (die genaue Regelung wird später eingefügt).
-Art und Dauer des Anstellungsverhältnisses
+2.3. Art und Dauer des Anstellungsverhältnisses23)
 § 23.23) Die Universität begründet mit ihren Mitarbeiterinnen und
 Mitarbeitern öffentlich-rechtliche Arbeitsverhältnisse. Soweit die
 §§ 20–25 des Universitätsstatuts sowie die Personalordnung keine Regelung enthalten, gelten die Bestimmungen des Obligationenrechts
@@ -608,7 +607,7 @@ privatrechtliche Arbeitsverhältnisse begründen. Diese unterstehen
 den Bestimmungen des Obligationenrechts über das Arbeitsverhältnis.
 3
 Die Anstellung erfolgt auf unbestimmte oder bestimmte Dauer.
-Beendigung des Anstellungsverhältnisses
+2.4. Beendigung des Anstellungsverhältnisses24)
 § 23a.24) Die Universität kann das Arbeitsverhältnis aus wichtigen
 Gründen kündigen. Diese sind in der Kündigung anzugeben. Als wichtige Gründe gelten abschliessend:
 a) dauernde Verhinderung an der Aufgabenerfüllung,
@@ -650,7 +649,7 @@ bei Vorliegen eines Kündigungsgrundes nach Abs. 1 lit. c jederzeit fristlos auf
 Glauben nicht zumutbar ist.
 6
 Die zuständige Stelle kann das Arbeitsverhältnis jederzeit im gegenseitigen Einvernehmen mit der Stelleninhaberin oder dem Stelleninhaber auflösen.
-Ordentliche Kündigungsfristen und -termine
+2.5. Ordentliche Kündigungsfristen und -termine25)
 § 23b.25) Das Arbeitsverhältnis der Inhaberin oder des Inhabers einer
 Professur kann jeweils auf das Ende eines Semesters gekündigt werden:
 a) seitens der Universität mit einer Frist von vier Semestern,
@@ -666,7 +665,7 @@ Die andern Arbeitsverhältnisse können unter Vorbehalt einer längeren vertragl
 folgt jeweils auf ein Monatsende gekündigt werden:
 a) im ersten Anstellungsjahr mit einer Frist von einem Monat,
 b) ab dem zweiten Anstellungsjahr mit einer Frist von drei Monaten.
-Ansprüche bei der Beendigung des Arbeitsverhältnisses
+2.6. Ansprüche bei der Beendigung des Arbeitsverhältnisses26)
 § 23c.26) Kündigt die Universität das Arbeitsverhältnis ohne Verschulden der Mitarbeiterin oder des Mitarbeiters, so hat die betroffene
 Person nach 10 Anstellungsjahren und nach Erreichen des 50. Altersjahres Anspruch auf eine Abfindung. Die Details werden in der Personalordnung geregelt.
 2
@@ -683,13 +682,13 @@ kann die Universität eine angemessene Abgangsentschädigung zusprechen.
 § 23c samt Titel: Siehe Fussnote 17.
 
 15
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
 Universität und Universitätsgut
 
-Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
+2.7. Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter27)
 § 24.27) Die Mitarbeiterinnen und Mitarbeiter haben insbesondere
 Anspruch auf:
 a) Schutz der Persönlichkeit,
@@ -718,7 +717,7 @@ dies im betrieblichen Interesse geboten und für die betroffenen Personen zumutb
 6
 Die Mitarbeiterinnen und Mitarbeiter sind für ihr Verhalten im Sinne
 der Bestimmungen über die Staatshaftung verantwortlich.
-Mitwirkung
+2.8. Mitwirkung28)
 § 25.28) Die Mitarbeiterinnen und Mitarbeiter haben ein Mitwirkungsrecht in allen sie betreffenden Belangen. Sie nehmen dieses
 Recht individuell, mit Unterstützung der Personalverbände oder durch
 ihre Vertretungen in den Organen der Universität wahr.
@@ -757,36 +756,37 @@ eigenes Wahlverfahren durchgeführt.
 Steht bei einer Wahl nur eine einzige Kandidatin bzw. nur ein einziger Kandidat zur Verfügung, so gilt diese bzw. dieser als in stiller Wahl
 gewählt.
 4. Studentische Körperschaft
-§ 27.30) Im Sinne von § 21 des Universitätsgesetzes besteht unter dem
-Namen «Studentische Körperschaft der Universität Basel» eine öffentlich-rechtliche Körperschaft. Immatrikulierte Studierende, die dieser
-Körperschaft nicht angehören wollen, teilen dies dem Rektorat schriftlich mit. Sie verzichten damit auf ihre Mitwirkungsrechte.
+§ 27.30) Unter dem Namen Studentische Körperschaft der Universität
+Basel («skuba») besteht eine studentische Körperschaft. Sie organisiert sich nach dem Vereinsrecht (Art. 60 ZGB).
 2
-Assistierende, die als Doktorandinnen und Doktoranden immatrikuliert bleiben, sind nicht Mitglieder der Studentischen Körperschaft.
+Mit ihrer Immatrikulation werden die Studierenden der Universität
+Basel automatisch Mitglied der «skuba». Hierauf werden die Studierenden im Immatrikulationsprozess explizit hingewiesen.
 3
-Die Studentische Körperschaft vertritt studentinnen- und studenten-, universitäts- und bildungspolitische Interessen gegenüber den Behörden und der Öffentlichkeit auf kantonaler, regionaler, nationaler
-und internationaler Ebene. Weitere Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat festgelegt.
+Immatrikulierte Studierende, die der «skuba» nicht angehören wollen, teilen dies dem Rektorat schriftlich mit. Sie verzichten damit auf
+ihre Mitwirkungsrechte.
 4
-Die Studentische Körperschaft bietet auf privatrechtlicher Basis
-Dienstleistungen für die Studierenden an.
+Die «skuba» vertritt studierenden-, universitäts- und bildungspolitische Interessen gegenüber den Behörden und der Öffentlichkeit auf
+kantonaler, regionaler, nationaler und internationaler Ebene. Weitere
+Aufgaben werden in einer Leistungsvereinbarung mit dem Rektorat
+festgelegt.
 5
-Die Studentische Körperschaft verfügt zur Erfüllung ihrer Aufgaben
-über Mittel aus dem Globalbudget der Universität, aus den Beiträgen
-ihrer Mitglieder sowie sonstigen Einnahmen.
+Die «skuba» bietet Dienstleistungen für die Studierenden an.
 6
-Die Höhe der Mitgliederbeiträge sowie die Fristen und Modalitäten
-für den Austritt werden auf Antrag der Studentischen Körperschaft
-von der Regenz festgelegt.
+Die «skuba» verfügt zur Erfüllung ihrer Aufgaben über Mittel aus
+dem Globalbudget der Universität, aus den Beiträgen ihrer Mitglieder
+sowie aus sonstigen Einnahmen.
+7
+Assistierende, die als Doktorandinnen und Doktoranden immatrikuliert bleiben, sind nicht Mitglieder der «skuba».
 
 29)
 
 § 26a samt Titel eingefügt durch Universitätsratsbeschluss vom 11. 11. 2004
 (wirksam seit 27. 1. 2005).
 30)
-§ 27: Abs. 3–6 in der Fassung des Universitätsratsbeschlusses vom 27. 11. 1996
-(wirksam seit 29. 12. 1996).
+§ 27 in der Fassung des Universitätsratsbeschlusses vom 27. 4. 2007.
 
 17
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -829,7 +829,7 @@ Universitätsrat resp. (im Falle von Professuren verbunden
 mit Spitalfunktion) Universitätsrat und Regierungsrat
 
 19
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
@@ -919,7 +919,7 @@ Bei Änderungen in der prozentualen Verteilung darf eine Minimalgrenze von 10% p
 Der Studentenrat erlässt die erste Fassung der Statuten der Studentischen Körperschaft der Universität Basel. Spätere Änderungen erfolgen durch die dafür in den Statuten vorgesehenen Organe der Studentischen Körperschaft.
 
 21
-1. 5. 2005 70
+1. 10. 2007 77
 
 440.110
 
