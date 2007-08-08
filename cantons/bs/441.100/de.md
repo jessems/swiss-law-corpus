@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.100"
 title: "Personalordnung der Universität Basel"
 lang: "de"
-version: "1998-10-22"
-source: "https://www.lexfind.ch/tolv/10141/de"
+version: "2007-08-09"
+source: "https://www.lexfind.ch/tolv/10143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2779"
 format: "pdf"
 ---
@@ -15,8 +15,10 @@ Personalordnung
 
 Personalordnung der Universität Basel
 Vom 22. Oktober 1998
-Der Universitätsrat, gestützt auf § 18 des Gesetzes über die Universität Basel (Universitätsgesetz) vom 8. November 19951) und in Ausführung der §§ 20–25 des Statuts der Universität Basel (Universitätsstatut)
-vom 6. März 19962), beschliesst:
+Der Universitätsrat der Universität Basel, gestützt auf § 25 lit. i des
+Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt
+über die gemeinsame Trägerschaft der Universität Basel von 27. Juni
+20061), beschliesst:2)
 
 i. allgemeine bestimmungen
 Geltungsbereich
@@ -46,10 +48,10 @@ Ausschreibung
 2)
 
 SG 440.100.
-SG 440.110.
+Ingress in der Fassung des Universitätsratsbeschlusses vom 24. 5. 2007 (wirksam seit 9. 8. 2007).
 
 1
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -73,7 +75,7 @@ Zusammenarbeit mit dem Personaldienst durch das Departement.
 6
 Alle übrigen Anstellungen erfolgen in Zusammenarbeit mit dem
 Personaldienst durch das Departement oder Institut bzw. die zuständige Direktion oder Leitung.
-Form und Enstehung der Anstellung
+Form und Entstehung der Anstellung
 § 4. Die Anstellung erfolgt mittels öffentlich-rechtlichen Vertrages
 auf unbefristete oder befristete Dauer.
 2
@@ -122,7 +124,7 @@ Kündigungsform
 § 8. Die Kündigung hat schriftlich zu erfolgen.
 
 3
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -131,6 +133,7 @@ Organisation · Behörden · Personal
 Ordentliche Kündigung
 § 9. Die Mitarbeitenden können das Arbeitsverhältnis ohne Angabe
 von Gründen kündigen.
+2
 Die Anstellungs- bzw. Ernennungsinstanz kann das Arbeitsverhältnis nach Ablauf der Probezeit kündigen, wenn wichtige Gründe vorliegen.
 3
 Wichtige Gründe liegen abschliessend vor,
@@ -151,8 +154,6 @@ bleibt § 10 Abs. 2.
 Die Kündigung ist schriftlich zu begründen. Im Falle der Kündigung
 einer Inhaberin oder eines Inhabers einer Professur muss ein Antrag
 bzw. eine befürwortende Stellungnahme der Fakultät vorliegen.
-2
-
 Fristlose Kündigung
 § 10. Die Mitarbeiterin oder der Mitarbeiter kann das Arbeitsverhältnis jederzeit fristlos auflösen, wenn dessen Fortsetzung nach Treu
 und Glauben nicht zumutbar ist.
@@ -216,7 +217,7 @@ angemessene Abgangsentschädigung zusprechen.
 Allfällige Rentenleistungen aus der Pensionskasse können zur Vermeidung von Überversicherungen an die Abfindung angerechnet werden.
 
 5
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -305,7 +306,7 @@ Entschädigung ohne Zuschlag. Erfolgt die Anordnung nicht mind.
 Mitarbeitende des Lehrkörpers und in mittleren und höheren Kaderfunktionen können keine Überstunden geltend machen.
 
 7
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -398,7 +399,7 @@ Die Fakultäten können für Funktionen in der Selbstverwaltung, die
 eine erhebliche Arbeitsbelastung mit sich bringen, weitere Entlastungen von bis zu 2 Stunden im Einzelfall beim Rektorat beantragen.
 
 9
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -506,7 +507,7 @@ verfallen jedoch nicht nach diesem Zeitraum. Ist der Bezug der zusätzlichen Url
 Berechnungsbasis das aktuelle Gehalt im Zeitpunkt der Geschenkauszahlung gilt.
 
 11
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -566,7 +567,7 @@ betreffen oder zur Durchführung des Arbeitsvertrages notwendig sind.
 Nicht dauernd aufzubewahrende und nicht aktuelle Personaldaten
 sind nach Ablauf einer Aufbewahrungsfrist von zehn Jahren zu vernichten.
 Wohnsitzfreiheit
-§ 43. Die Mitarbeitenden sind unter Vorbehalt der Erreich- und Verfügbarbarkeit bei der Wahl ihres Wohnsitzes frei.
+§ 43. Die Mitarbeitenden sind unter Vorbehalt der Erreich- und Verfügbarkeit bei der Wahl ihres Wohnsitzes frei.
 Arbeitszeugnis
 § 44. Die Mitarbeitenden erhalten auf Verlangen jederzeit ein Zwischenzeugnis.
 2
@@ -587,7 +588,7 @@ lassen.
 Davon ausgenommen ist die Annahme von Geschenken von geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
 
 13
-1. 10. 2004 68
+1. 10. 2007 77
 
 441.100
 
@@ -607,11 +608,12 @@ entsprechende Richtlinien.
 Nebentätigkeiten und Rechte an Immaterialgütern
 § 49. Die Nebentätigkeiten und Rechte an Immaterialgütern werden
 in der «Ordnung betreffend die Nebentätigkeit und die Zusammenarbeit mit Dritten im Rahmen der Haupttätigkeit»3) geregelt.
-Übernahme von Ämtern
-§ 50. Zur Übernahme eines öffentlichen Amtes ist die Bewilligung
+Übernahme von öffentlichen Ämtern
+§ 50.4) Zur Übernahme eines öffentlichen Amtes ist die Bewilligung
 des Rektorates erforderlich.
 2
-Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen erteilt werden.
+Die Bewilligung kann mit Auflagen betreffend Reduktion des
+Anstellungsgrades an der Universität erteilt werden.
 3
 Das Rektorat erlässt die detaillierten Richtlinien.
 
@@ -620,17 +622,13 @@ Grundsatz
 § 51. In Bezug auf die Haftung der Universität für ihre Mitarbeitenden gegenüber Dritten und die Haftung der Mitarbeitenden gegenüber
 der Universität gelten sinngemäss die Bestimmungen des Kantons Basel-Stadt über die Staats- und Beamtenhaftung.
 
-xii. rechtsmittel
-Anhörung
-§ 52. Die Mitarbeitenden sind vor Erlass einer sie belastenden Verfügung anzuhören. In schwerwiegenden Fällen kann auf Verlangen der/
-des Betroffenen ein Beistand beigezogen werden.
-2
-Von der vorherigen Anhörung kann abgesehen werden, wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist. Die Anhörung ist so rasch als möglich nachzuholen.
-
 3)
 
 § 49: Diese O ist aufgehoben. Massgebend ist jetzt die O über Nebentätigkeiten, Vereinbarungen mit Dritten und die Verwertung von geistigem Eigentum
 im Rahmen der universitären Tätigkeit vom 18. 8. 2004 (SG 441.200).
+4)
+§ 50 Titel und Abs. 2 in der Fassung des Universitätsratsbeschlusses vom 24. 5.
+2007 (wirksam seit 9. 8. 2007).
 
 14
 
@@ -638,6 +636,12 @@ Personalordnung
 
 441.100
 
+xii. rechtsmittel
+Anhörung
+§ 52. Die Mitarbeitenden sind vor Erlass einer sie belastenden Verfügung anzuhören. In schwerwiegenden Fällen kann auf Verlangen der/
+des Betroffenen ein Beistand beigezogen werden.
+2
+Von der vorherigen Anhörung kann abgesehen werden, wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist. Die Anhörung ist so rasch als möglich nachzuholen.
 Universitätsinterne Rechtsmittel
 § 53. Die Mitarbeitenden können gegen Verfügungen der Anstellungsbehörde innert zehn Tagen seit Erhalt der Verfügung Beschwerde
 bei der Rekurskommission des Universitätsrates erheben.
@@ -663,6 +667,14 @@ Für Beamtenverhältnisse, die von der Umwandlung ausgenommen
 sind, gelten die Bestimmungen des kantonalen Dienstrechts über das
 Disziplinarrecht sowie über die disziplinarische und administrative
 Entlassung sinngemäss.
+
+15
+1. 10. 2007 77
+
+441.100
+
+Organisation · Behörden · Personal
+
 Angestelltenverhältnisse
 § 55. Per 1. Januar 1999 werden die bisherigen Angestelltenverhältnisse (mit Ausnahme der in § 1 Abs. 3 dieser Ordnung geregelten Fälle)
 in unbefristete oder befristete öffentlich-rechtliche Dienstverhältnisse
@@ -673,14 +685,6 @@ Die zuständigen Instanzen schliessen die entsprechenden öffentlichrechtlichen 
 3
 Bisherige privatrechtliche Anstellungsverhältnisse können auf
 Wunsch der Angestellten oder des Angestellten beibehalten werden.
-
-15
-1. 10. 2004 68
-
-441.100
-
-Organisation · Behörden · Personal
-
 Dienstjubiläen
 § 56. Mitarbeitende, die am 1. Januar 1996 mehr als zwanzig Dienstjahre im Staatsdienst waren, erhalten ihr Dienstaltersgeschenk weiterhin nach altem Recht, analog der Besitzstandsregelung beim Staat.
 Anwendung bisherigen Rechts
