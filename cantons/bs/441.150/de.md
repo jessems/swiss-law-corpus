@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.150"
 title: "Gehaltsordnung der Universität Basel"
 lang: "de"
-version: "2003-06-15"
-source: "https://www.lexfind.ch/tolv/19031/de"
+version: "2007-08-09"
+source: "https://www.lexfind.ch/tolv/19032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4421"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Der Universitätsrat passt den Einreihungsplan veränderten Verhältnissen an, i
 SG 440.100.
 
 1
-1. 5. 2005 70
+1. 10. 2007 77
 
 441.150
 
@@ -64,6 +64,7 @@ Organisation / Behörden / Personal
 Klassen
 § 3. Für die Einreihung der Mitarbeitenden stehen 28 Lohnklassen
 zur Verfügung.
+2
 Für die Lohnansätze ist der Anhang 12) massgebend. Er ist Bestandteil dieser Ordnung.
 3
 Für die Lohnansätze der Assistierenden ist Anhang 33) massgebend.
@@ -72,8 +73,6 @@ Er ist Bestandteil dieser Ordnung.
 Für die Lohnansätze der Lehrbeauftragten ist Anhang 44) massgebend. Er ist Bestandteil dieser Ordnung.
 5
 Der Universitätsrat überprüft periodisch das universitäre Lohngefüge auf die aktuelle Marktkonformität und nimmt allfällige Anpassungen vor.
-2
-
 Stufen
 § 4. Jede Lohnklasse hat 3 Anlauf-, 18 Jahres- und 6 Zweijahresstufen.
 2
@@ -145,7 +144,7 @@ eine Frankenstufe, sofern damit nicht eine Lohneinbusse verbunden
 ist.
 
 3
-1. 5. 2005 70
+1. 10. 2007 77
 
 441.150
 
@@ -227,7 +226,7 @@ Kinderzulagen
 Anspruch auf Kinderzulagen im Rahmen der jeweils geltenden allgemeinen Gesetzgebung und der Regelungen des Kantons Basel-Stadt.
 
 5
-1. 5. 2005 70
+1. 10. 2007 77
 
 441.150
 
@@ -244,24 +243,7 @@ bzw. der Ehegattin.
 Im übrigen gelten sinngemäss die jeweiligen rechtlichen Regelungen
 des Kantons Basel-Stadt.
 Nebeneinkünfte
-§ 17. Nebentätigkeiten sind zulässig, sofern sie den Interessen der
-Universität nicht zuwiderlaufen; sie müssen mit der vorgesetzten Stelle
-abgesprochen und dem zentralen Personaldienst der Universität gemeldet werden. Vorbehalten bleiben in jedem Fall die Bestimmungen
-der Ordnung über Nebentätigkeiten und Zusammenarbeit mit Dritten
-im Rahmen der Haupttätigkeit an der Universität Basel6a).
-2
-Einkünfte aus Nebentätigkeiten, insbesondere auch aus Tätigkeiten
-in Behörden, Kommissionen oder anderen Institutionen, haben die
-Mitarbeitenden an die Universität abzuliefern, soweit diese den Betrag
-von insgesamt Fr. 30 000.– pro Jahr übersteigen. Bei Nebeneinkünften
-von mehr als Fr. 30 000.– pro Jahr verbleibt dem Mitarbeiter bzw. der
-Mitarbeiterin ein Freibetrag im Umfang von 5% der den Betrag von
-Fr. 30 000.– übersteigenden Einkünfte.
-3
-Die Ablieferungspflicht besteht nicht für Entschädigungen, die für
-die Mitwirkung in einer vom Volk oder vom Parlament gewählten Behörde des Wohnkantons, der Wohngemeinde oder des Bundes ausgerichtet werden.
-4
-Speziell geregelt werden Einkünfte aus privatärztlicher Tätigkeit.
+§ 17.6a)
 Auszahlung des Lohnes
 § 18. Der Jahreslohn wird in dreizehn gleichen Teilbeträgen ausbezahlt. Ein Dreizehntel des Lohnes (ausgenommen Sozialzulagen) wird
 monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausgerichtet.
@@ -272,7 +254,8 @@ Beginnt oder endet das Anstellungsverhältnis während des Kalenderjahres, so wi
 
 6
 
-§ 17 Abs. 1: Diese O ist aufgehoben. Massgebend ist jetzt die O über Nebentätigkeiten, Vereinbarungen mit Dritten und die Verwertung von geistigem Eigentum im Rahmen der universitären Tätigkeit vom 18. 8. 2004 (SG 441.200).
+§ 17 aufgehoben durch Universitätsratsbeschluss vom 24. 5. 2007 (wirksam seit
+9. 8. 2007).
 
 Gehaltsordnung
 
@@ -309,7 +292,7 @@ drei Monaten über den Tod hinaus das volle Gehalt aus.
 (wirksam seit 15. 6. 2003).
 
 7
-1. 5. 2005 70
+1. 10. 2007 77
 
 441.150
 
