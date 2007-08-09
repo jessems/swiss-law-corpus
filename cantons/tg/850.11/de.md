@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/91549/de"
+version: "2007-08-10"
+source: "https://www.lexfind.ch/tolv/91550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -42,8 +42,6 @@ Betreuung
 1) 850.1
 2) Vom Bundesrat genehmigt am 30. Dezember 1985.
 3) Fassung gemäss RRV vom 2. November 1999.
-
-1/2006
 
 1
 
@@ -104,19 +102,18 @@ wird voll angerechnet.
 
 2
 
-1/2006
-
 850.11
 
 Sozialhilfe - RRV
 
 § 2c 1)
-1
 Situationsbedingte Leistungen stehen in direktem Zusammenhang zu den
 besonderen gesundheitlichen, wirtschaftlichen oder familiären Verhältnissen der unterstützungsbedürftigen Person.
 2
 Sie werden soweit ausgerichtet, als sie ausgewiesen und zwingend
 notwendig sind.
+1
+
 § 2d 1)
 1
 Personen, die sich besonders um ihre soziale und/oder berufliche Integration bemühen, haben Anspruch auf eine Integrationszulage zwischen
@@ -180,8 +177,6 @@ Integrationsbemühungen
 
 2006.
 
-1/2006
-
 3
 
 850.11
@@ -233,8 +228,6 @@ Leistungsbezug, Arbeitsverweigerung sowie wiederholte grobe Pflichtverletzung.
 2006.
 
 4
-
-1/2006
 
 Sozialhilfe - RRV
 
@@ -288,8 +281,6 @@ Kostengutsprache
 2006.
 
 2) Fassung gemäss RRV vom 2. November 1999.
-
-1/2006
 
 5
 
@@ -351,8 +342,6 @@ kann die Führung dieser Unterkünfte Dritten übertragen.
 
 6
 
-1/2006
-
 Sozialhilfe - RRV
 
 850.11
@@ -401,8 +390,6 @@ Behörden vom 3. Dezember 1991 (211.241); wieder eingefügt durch RRV vom
 4) Fassung gemäss RRV vom 26. Februar 1991.
 2) Aufgehoben
 
-1/2006
-
 7
 
 850.11
@@ -450,8 +437,6 @@ Hinterlassenen- und Invalidenversicherung und die berufliche Vorsorge;
 
 8
 
-1/2006
-
 Sozialhilfe - RRV
 
 850.11
@@ -489,8 +474,6 @@ Unterstützungsanzeige nach
 Bundesrecht
 
 1) SR 831.30 ff.
-
-1/2006
 
 9
 
@@ -544,14 +527,11 @@ werden kann, sind die rückerstattungspflichtigen Kosten von den Heimatgemeinden
 
 10
 
-1/2006
-
 850.11
 
 Sozialhilfe - RRV
 
 § 24a 1)
-1
 Zur Berechnung des gemäss § 20a des Gesetzes 2) auszugleichenden
 Lastenanteils werden die jährlich anrechenbaren Ausgaben für anerkannte
 Flüchtlinge während fünf Jahren nach Erlangung der Niederlassungsbewilligung auf die Einwohnerzahl aller Gemeinden umgelegt und der
@@ -561,6 +541,8 @@ Gemeinden multipliziert.
 Das Departement bestimmt den Termin für die jährliche Meldung der
 anrechenbaren Ausgaben und legt den jährlichen Durchschnittswert sowie
 den Zeitpunkt der Ablieferung der Ausgleichsbeträge fest.
+1
+
 § 25
 Die Fürsorgebehörde einer beteiligten Gemeinde kann eine Richtigstellung verlangen, wenn eine Unterstützung offensichtlich unrichtig
 geregelt oder beurteilt worden ist.
@@ -598,8 +580,6 @@ Absatz 3 des Gesetzes 2).
 3) Aufgehoben durch § 26 RRV über die Tätigkeit
 
 Behörden vom 3. Dezember 1991; 211.241.
-
-1/2006
 
 Geltendmachung
 
@@ -655,8 +635,6 @@ Als Aufenthaltskosten werden anerkannt:
 
 12
 
-1/2006
-
 Sozialhilfe - RRV
 
 850.11
@@ -689,13 +667,6 @@ Kostengutsprache entscheidet die Fürsorgebehörde.
 Kantonsarzt. Verfahren und Voraussetzungen richten sich nach den kantonalen Ausführungsbestimmungen zum Bundesgesetz über die Krankenversicherung.
 1
 
-§ 28f 1)
-1
-Macht die Fürsorgebehörde für die Heimplazierung Kantonsbeiträge
-geltend, hat sie vor dem Beschluss über die Heimplazierung oder die
-Zusprechung einer Kostengutsprache beim kantonalen Fürsorgeamt ein
-Gesuch zur Genehmigung einzureichen.
-
 Anrechenbare
 Beiträge
 
@@ -704,19 +675,28 @@ Beiträge
 
 Zuständigkeit
 
-Kantonsbeiträge
-
 1) Eingefügt durch RRV vom 29. August 1995.
 2) Fassung gemäss RRV vom 2. November 1999.
-
-1/2006
 
 13
 
 850.11
 
+Kantonsbeiträge
+
+Abrechnung
+
+Nicht versicherte
+Ausländer
+
 Sozialhilfe - RRV
 
+§ 28f 1)
+1
+Macht die Fürsorgebehörde für die Heimplazierung Kantonsbeiträge
+geltend, hat sie vor dem Beschluss über die Heimplazierung oder die
+Zusprechung einer Kostengutsprache beim kantonalen Fürsorgeamt ein
+Gesuch zur Genehmigung einzureichen.
 2
 Dem Gesuch sind die erforderlichen Unterlagen wie Fachbericht,
 Beschreibung der Institution, Tageskosten, voraussichtliche Aufenthaltsdauer und der Beschluss der Fürsorgebehörde über die anrechenbaren
@@ -725,12 +705,6 @@ Leistungen Dritter beizulegen.
 3
 Können die erforderlichen Unterlagen nicht rechtzeitig beigebracht werden, kann das Kantonale Fürsorgeamt die Kantonsbeiträge provisorisch
 zusichern.
-
-Abrechnung
-
-Nicht versicherte
-Ausländer
-
 § 28g 1)
 1
 Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt für die Kantonsbeiträge quartalsweise Rechnung zu stellen. Die Rechnung muss innert 60
@@ -756,14 +730,11 @@ dem Kantonalen Fürsorgeamt zur Genehmigung einzureichen.
 4
 Ist die Kostenpflicht ungewiss, hat die Fürsorgebehörde vorsorglich ein
 Gesuch zu stellen.
-
 1) Eingefügt durch RRV vom 29. August 1995.
 2) 850.1
 3) SR 851.1
 
 14
-
-1/2006
 
 Sozialhilfe - RRV
 
@@ -815,8 +786,6 @@ wird.
 Rückerstattung
 
 1) Aufgehoben durch RRV vom 29. August 1995.
-
-1/2006
 
 15
 
@@ -874,8 +843,6 @@ Dieses regelt das Verfahren.
 
 16
 
-1/2006
-
 Sozialhilfe - RRV
 
 850.11
@@ -911,39 +878,39 @@ IV. Übergangs- und Schlussbestimmungen
 Die Kostenpflicht oder Rückerstattungspflicht für Hilfsbedürftige, die bei
 Inkrafttreten des Gesetzes unterstützt werden, geht nach Ablauf von sechs
 Monaten auf die nach neuem Recht zuständige Gemeinde über.
-
-Kostenpflicht,
-Rückerstattungspflicht
-
-1) Fassung gemäss RRV vom 2. November 1999.
-2) 850.1
-
-1/2006
-
-17
-
-850.11
-
-Bisherige
-Unterstützungen,
-anwendbares
-Recht
-
-Fürsorgerische
-Freiheitsentziehung, anwendbares Recht
-
-Sozialhilfe - RRV
-
 § 39
 1
 Die Rückerstattung von Unterstützungen, die auf Grund des Gesetzes
 über die öffentliche Fürsorge ausgerichtet worden sind, erfolgt nach
 neuem Recht, sofern das bisherige Recht für den Betroffenen nicht
 günstiger ist.
-2
+
+Kostenpflicht,
+Rückerstattungspflicht
+
+Bisherige
+Unterstützungen,
+anwendbares
+Recht
+
+1) Fassung gemäss RRV vom 2. November 1999.
+2) 850.1
+
+17
+
+850.11
+
+Sozialhilfe - RRV
+
 Dasselbe gilt im Rekursverfahren vor Bezirksrat 1) für die Beurteilung
 von Art und Mass der Unterstützungen, die noch nach bisherigem Recht
 festgelegt worden sind.
+
+2
+
+Fürsorgerische
+Freiheitsentziehung, anwendbares Recht
+
 § 40
 Für die bei Inkrafttreten des Gesetzes hängigen gerichtlichen Verfahren
 der fürsorgerischen Freiheitsentziehung gilt bisheriges Recht.
@@ -954,6 +921,9 @@ Inkrafttreten
 
 Übergangsbestimmung
 
+Intertemporale
+Regelung
+
 § 43
 Das Gesetz über die öffentliche Sozialhilfe vom 29. März 1984 und diese
 Verordnung treten nach Genehmigung durch den Bundesrat am 1. Januar
@@ -962,6 +932,13 @@ Verordnung treten nach Genehmigung durch den Bundesrat am 1. Januar
 Für Personen, denen bei Inkrafttreten der neuen Verordnung bereits
 Unterstützung gewährt wird, richtet sich der Anspruch bis zum 31. März
 2006 nach bisherigem Recht.
+§ 43b 5)
+Gegenüber Kantonen, die der Interkantonalen Vereinbarung für soziale
+Einrichtungen (IVSE) in den Bereichen A und B beigetreten sind, gelten
+für die Zeit ab Inkrafttreten der IVSE bis zum Beitritt des Kantons
+Thurgau dieselben Rechte und Pflichten wie gegenüber Vereinbarungskantonen der Interkantonalen Vereinbarung über Vergütungen an
+Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und
+Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) 6).
 
 1) Jetzt Departement für Finanzen und Soziales.
 2) Fassung gemäss RRV vom 2. November 1999.
@@ -970,6 +947,7 @@ Unterstützung gewährt wird, richtet sich der Anspruch bis zum 31. März
 
 2006.
 
-18
+5) Fassung gemäss RRV vom 6. August 2007.
+6) 850.6
 
-1/2006
+18
