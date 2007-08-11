@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2007-03-04"
-source: "https://www.lexfind.ch/tolv/16794/de"
+version: "2007-08-12"
+source: "https://www.lexfind.ch/tolv/16795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -46,8 +46,7 @@ Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens nicht oh
 sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -118,17 +117,15 @@ Redaktion der
 Systematischen Gesetzessammlung
 
 III
+1. 10. 2007 77
 
-1. 5. 2007 76
+leere Seite
 
 Spezielle Bauvorschriften / Bebauungspläne: Inhaltsverzeichnis
 
 730.150
 
-leere
-Inhaltsverzeichnis
-Seite
-(Originaltitel der Erlasse)
+Inhaltsverzeichnis (Originaltitel der Erlasse)
 Nr.
 
 7
@@ -205,8 +202,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 15
 
 V
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -358,8 +354,7 @@ Seite
 45
 
 VII
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -379,8 +374,8 @@ Gebiet zwischen der Elsässerstrasse, der Mülhauserstrasse und der Wasserstrass
 82 GRB betreffend Festsetzung neuer Bau- und Strassenlinien für den Talweg, die Strasse «Im Speckler» und den
 Girenhaldenweg, in Bettingen, sowie Erlass spezieller
 Bauvorschriften. Vom 8. November 1962 . . . . . . . . . . . . .
-82a V betreffend Bauvorschriften für das Gebiet «Im Schlipf»
-in Riehen. Vom 15. Januar 1963 . . . . . . . . . . . . . . . . . . . . . .
+82a RRB betreffend Bauvorschriften für das Gebiet «Im
+Schlipf» in Riehen. Vom 15. Januar 1963 . . . . . . . . . . . . . .
 83 GRB betreffend Ergänzung der speziellen Bauvorschriften für den Gellert vom 16. März 1945.
 Vom 17. Januar 1963 (siehe auch Nr. 18 und 60) . . . . . . . .
 84 GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen der Kohlenberggasse und dem Steinenbachgässlein1). Vom 1. Februar 1963 . . . . . . . . . . . . . . . . . . . . . .
@@ -408,6 +403,7 @@ Vom 9. April 1964 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 für den Chrischonaweg und den Leimgrubenweg in Riehen sowie Festsetzung der Zoneneinteilung und Erlass
 spezieller Bauvorschriften für das Gebiet «Auf dem
 Rücken». Vom 21. Mai 1964 . . . . . . . . . . . . . . . . . . . . . . . .
+
 1)
 
 Titel in der Fassung des GRB vom 22. 10. 1987.
@@ -493,8 +489,7 @@ Seite
 72
 
 IX
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -662,8 +657,7 @@ Bahnareal (spezielle Bauvorschriften Binninger-, Gartenstrasse). Vom 17. Dezembe
 Titel gekürzt.
 
 XI
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -836,7 +830,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1011,8 +1005,7 @@ Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 186
 
 XV
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1022,6 +1015,10 @@ Nr.
 
 178
 
+179
+
+180
+
 XVI
 
 Seite
@@ -1029,8 +1026,17 @@ Seite
 GRB betreffend Festsetzung eines Bebauungsplans für
 die Liegenschaft Zwingerstrasse 25.
 Vom 17. Januar 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+GB betreffend Erlass des Bebauungsplans Liegenschaften Lörracherstrasse 153–163.
+Vom 17, April 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+GRB betreffend Areal Sevogelpark, Festsetzung eines
+Bebauungsplans im Bereich Sevogelstrasse 104.
+Vom 27. Juni 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 187
+
+188
+
+189
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
@@ -1094,8 +1100,7 @@ Nr.
 160
 
 XVII
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1233,8 +1238,7 @@ Nr.
 124
 
 XIX
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1372,8 +1376,7 @@ Nr.
 57
 
 XXI
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1512,8 +1515,7 @@ Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
 XXIII
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1664,7 +1666,7 @@ Nr.
 157
 XXV
 
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -1806,9 +1808,9 @@ Nr.
 97a
 
 Siehe Fussnote 5.
-XXVII
 
-1. 5. 2007 76
+XXVII
+1. 10. 2007 77
 
 730.150
 
@@ -1899,6 +1901,8 @@ Vorderer Jakobsberg (Gebiet) / Birseckstrasse / Birseckweglein / Hofweglein / B�
 Giornicostrasse / Hochwaldstrasse / Im Spitzacker . . . . . . . . .
 Seltisbergerweglein / Zur Gempenfluh / Vorderer Jakobsberg
 (Gebiet) / Birseckstrasse / Birseckweglein / Hofweglein / Bürenfluhstrasse / Emil Angst-Strasse / Giornicostrasse / Hochwaldstrasse / Im Spitzacker / Seltisbergerstrasse . . . . . . . . . . .
+Sevogelpark (Areal) / Sevogelstrasse . . . . . . . . . . . . . . . . . . . . . .
+Sevogelstrasse 104 / Sevogelpark (Areal) . . . . . . . . . . . . . . . . . . .
 Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse / St. Alban-Teich . . . . . . . . . . .
 Sevogelstrasse / St. Alban-Anlage (Südseite) / Hardstrasse . . . .
 SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse . . . . . . . . .
@@ -1915,8 +1919,7 @@ Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse /
 Hauensteinstrasse / Im Sesselacker . . . . . . . . . . . . . . . . . . . . . .
 Spitalstrasse / Schanzenstrasse / Hebelstrasse / Universitätsspital9) / Petersgraben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 9)
-Stadion
-/ St. Jakob-Turm und Stadion-Garage / Birsstrasse / St.
+Stadion / St. Jakob-Turm und Stadion-Garage / Birsstrasse / St.
 Jakobs-Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 St. Alban-Anlage / Malzgasse / Aeschenplatz / Pax-Areal . . . . .
 St. Alban-Anlage (Südseite) / Hardstrasse / Sevogelstrasse . . . .
@@ -1924,8 +1927,6 @@ St. Alban-Graben / Dufourstrasse / St. Alban-Vorstadt . . . . . . .
 St. Alban-Rheinweg / Mühlegraben / Weidengasse / St. AlbanTal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
 Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
-St. Alban-Teich / Sevogelstrasse / Hardstrasse . . . . . . . . . . . . .
 9)
 
 730.150
@@ -1937,6 +1938,8 @@ Nr.
 
 149
 149
+180
+180
 18
 38
 128
@@ -1953,17 +1956,18 @@ Nr.
 33
 49
 132
-18
 
 Siehe Fussnote 5.
-XXIX
 
-1. 5. 2007 76
+XXIX
+1. 10. 2007 77
 
 730.150
 
 Hochbauten
 
+St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
+St. Alban-Teich / Sevogelstrasse / Hardstrasse . . . . . . . . . . . . .
 St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse . . . . . . . . . . . . . . . . . . .
 St. Alban-Ring / Grosspeter (Areal) / Grosspeterstrasse / Münchensteinerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1996,12 +2000,12 @@ Stänzlergasse / Birsig-Parkplatz / Theaterstrasse . . . . . . . . . . . . .
 Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Steinenbachgässlein / Steinenvorstadt . . . . . . . . . . . . . . . . . . . . .
 Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbachgässlein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse . .
 
 XXX
 
 Nr.
 
+18
 57
 168
 49
@@ -2027,10 +2031,10 @@ Nr.
 84
 47
 84
-118
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Basel
 
+Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse . .
 Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse
 / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse /
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2068,11 +2072,13 @@ Waldighoferstrasse / Theodor Herzl-Strasse / Burgfelderstrasse
 Wallstrasse / Bollwerk-Promenade / Steinentorstrasse . . . . . . . .
 Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
 Alemannengasse / Fischerweg . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
 10)
 
 730.150
 Nr.
+
+118
 
 130
 173
@@ -2100,18 +2106,17 @@ Nr.
 140
 44
 142
-81
 
 Siehe Fussnote 5.
 
 XXXI
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
 Hochbauten
 
+Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Weidengasse / St. Alban-Teich / Zürcherstrasse (Sägeberg) . . . .
 Wettsteinallee / Rührbergerstrasse . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2136,6 +2141,7 @@ XXXII
 
 Nr.
 
+81
 49
 68
 150
@@ -2221,8 +2227,7 @@ Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
 66
 
 XXXIII
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -2336,8 +2341,7 @@ Nr.
 86
 
 XXXV
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -2449,8 +2453,7 @@ Nr.
 117
 
 XXXVII
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -2525,6 +2528,7 @@ Leimgrubenweg / Chrischonaweg / Auf dem Rücken . . . . . . . . .
 Lerchengsangweg / Hungerbachhalde / Auf der Bischoffhöhe /
 Steingrubenweg / . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lörracherstrasse / Wiesentalbahn / Landesgrenze BRD . . . . . .
+Lörracherstrasse 153–163 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere
 Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf WackernagelStrasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im
 Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse
@@ -2555,6 +2559,7 @@ Nr.
 92
 111
 32
+179
 
 117
 86
@@ -2570,8 +2575,7 @@ Nr.
 117
 
 XXXIX
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -2685,8 +2689,7 @@ Nr.
 172
 
 XLI
-
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -2787,12 +2790,11 @@ Nr.
 153
 
 XLIII
-
-1. 5. 2007 76
-
-Spezielle Bauvorschriften
+1. 10. 2007 77
 
 730.150
+
+Hochbauten
 
 7
 Riehen
@@ -2828,7 +2830,7 @@ Ziff. V: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam
 seit 30. 8. 1990).
 
 1
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -2846,7 +2848,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 Ziff. VI in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -2883,7 +2885,7 @@ Jetzt: SNCF.
 Ziff. 2 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 3
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -2924,7 +2926,7 @@ Ziff. 2 Abs. 4 eingefügt durch GRB vom 15. 12. 1955.
 
 4
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -2942,8 +2944,7 @@ folgenden speziellen Bauvorschriften fest:
 Gundeldingerrains und der alten Hauensteinstrasse gelegenen
 Areals soll
 a) die Bebauung den Nord-Süd gerichteten Strassen folgen;
-b) die Dachneigung überall grösser als 25° sein, jedoch 35° nicht
-überschreiten;
+b) die Dachneigung überall grösser als 25° sein, jedoch 35° nicht überschreiten;
 c) zwischen den Punkten A, B, C kein Bauteil irgendwelcher Art die
 Höhenkote 350 m ü/Meer überschreiten.
 2. Das zuständige Departement wird ermächtigt, Abweichungen von
@@ -2956,7 +2957,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 5
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3012,7 +3013,7 @@ Abs. 9 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 6
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3036,7 +3037,7 @@ Durch Neuparzellierung entstanden aus der Parzelle 15436 die Parzellen 1948,
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 7
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3074,7 +3075,7 @@ Ziff. 3 lit. b: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 
 8
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3090,7 +3091,7 @@ Ziff. 5 dahingefallen durch die Revision der §§ 3 (in der Fassung des G vom
 20. 10. 1977), 3a (in der Fassung des GRB vom 17. 10 1985) und 4 (in der Fassung des GRB vom 17. 10 1985) des Anhangs zum Hochbautengesetz.
 
 9
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3134,7 +3135,7 @@ Ziff. 5 dahingefallen durch die Revision der §§ 3 (in der Fassung des G vom
 
 10
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3156,8 +3157,7 @@ c) Gebäude und Gebäudegruppen sind in diesem Gebiet auf die
 Länge von drei Doppelwohnhäusern beschränkt. Jede Gebäudegruppe ist nach einheitlichen Plänen auszuführen.
 d) In den Gärten dürfen nur Bauten errichtet werden, die nicht mehr
 als 4 m Wandhöhe und 5 m Gesamthöhe aufweisen und nicht mehr
-als 20% der Gartenfläche beanspruchen. Für Anbauten gelten
-dieselben Beschränkungen.
+als 20% der Gartenfläche beanspruchen. Für Anbauten gelten dieselben Beschränkungen.
 e) Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.4)
 2)3)4)
@@ -3176,7 +3176,7 @@ Ziff. 3 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 11
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3209,7 +3209,7 @@ wurde die bisherige Ziff. 3 zu Ziff. 4.
 
 12
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3240,7 +3240,7 @@ Bd. 48, 1966–1968, S. 918).
 Ziff. 3 lit. d in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 13
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3273,7 +3273,7 @@ Ziff. 4 lit. d in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 14
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3307,7 +3307,7 @@ und der einheitlichen breiten Vorgärten gewährleistet bleibt.
 Dieser Beschluss ist zu publizieren.
 
 15
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3330,7 +3330,7 @@ In der Fassung des GRB vom 22. 10. 1987.
 
 16
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3364,7 +3364,7 @@ Heute: Bollwerk-Promenade.
 2)
 
 17
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3390,7 +3390,7 @@ Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 18
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3415,7 +3415,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 19
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3441,7 +3441,7 @@ Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 20
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3473,7 +3473,7 @@ Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 21
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3523,7 +3523,7 @@ Abs. 2 Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 22
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3558,7 +3558,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 23
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3597,7 +3597,7 @@ Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 24
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3635,7 +3635,7 @@ vom 29. 4. 2003).
 Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 25
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3670,7 +3670,7 @@ Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 26
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3703,7 +3703,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 27
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3740,7 +3740,7 @@ Abs. 1: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 
 28
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3756,9 +3756,7 @@ von § 8 des Hochbautengesetzes folgende spezielle Bauvorschriften:
 1. Die im Plan Nr. 5737 in der Fassung vom 8. Mai 1956 grün angelegte
 Fläche darf nicht überbaut werden.
 2. Auf der parallel zur Kirschgartenstrasse verlaufenden Grenze zwischen den Parzellen 7363 und 27302 darf keine Einfriedigung erstellt
-werden. Auf dem Areal der heutigen Parzelle 7363 dürfen nur mit
-Zustimmung des zuständigen Departements die Terrainverhältnisse
-geändert und Bäume gefällt werden.1)
+werden. Auf dem Areal der heutigen Parzelle 7363 dürfen nur mit Zustimmung des zuständigen Departements die Terrainverhältnisse geändert und Bäume gefällt werden.1)
 3. Die gelb angelegte Fläche darf nur eingeschossig mit einer maximalen Wandhöhe auf Kote 275,8 und einer maximalen Firsthöhe auf
 Kote 278,2 überbaut werden.
 4. Wird auf Parzelle 21782 entlang der Henric Petri-Strasse ein fünfgeschossiger Bau erstellt, so ist das fünfte Geschoss an der Hinterfassade um mindestens 2,5 m zurückzustaffeln.
@@ -3773,7 +3771,7 @@ Abs. 2 Ziff. 2: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 Abs. 2 Ziff. 5 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 29
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3797,7 +3795,7 @@ Dieser Beschluss ist zu publizieren; er tritt sofort in Wirksamkeit.
 
 30
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3844,7 +3842,7 @@ Ziff. 1 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 2 in der Fassung des GRB vom 22. 10. 1986.
 
 31
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3860,7 +3858,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 32
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3898,7 +3896,7 @@ Abs. 2 Ziff. 7 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 33
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -3939,7 +3937,7 @@ den Natur- und Landschaftsschutz vom 25. 1. 1995 (SG 789.100).
 
 34
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -3949,9 +3947,9 @@ Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich
 GRB vom 9. Januar 1958
 1
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, genehmigt den
-Überbauungsplan Nr. 7638 des Amtes für Kantons- und Stadtplanung
-vom 13. Juni 1957 für das Gebiet zwischen der Zürcherstrasse (Sägeberg) und der Weidengasse und erlässt die folgenden speziellen Bauvorschriften:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, genehmigt den Überbauungsplan Nr. 7638 des Amtes für Kantons- und Stadtplanung vom
+13. Juni 1957 für das Gebiet zwischen der Zürcherstrasse (Sägeberg)
+und der Weidengasse und erlässt die folgenden speziellen Bauvorschriften:
 2
 Für eine Neuüberbauung sind die Vorschriften der Bauzone 4 massgebend mit folgenden Abweichungen:
 1. Gemäss dem Überbauungsplan Nr. 7638 des Amtes für Kantonsund Stadtplanung vom 13. Juni 1957 dürfen nur zur Zürcherstrasse
@@ -3971,7 +3969,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 20. 8. 1990).
 
 35
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4018,7 +4016,7 @@ Ziff. IV in der Fassung des RRB vom 14. 8. 1973.
 
 36
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4059,7 +4057,7 @@ vom 30. 3. 1972 beziehen (CG 50, 1972–1974, S. 149).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 37
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4077,7 +4075,7 @@ Ziff. 2 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 38
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4121,7 +4119,7 @@ KtBl 1987 I 425).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 39
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4159,7 +4157,7 @@ Ziff. 3 neu eingefügt durch GRB vom 26. 3. 1987.
 
 40
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4183,7 +4181,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 41
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4198,7 +4196,7 @@ Aufgehoben durch Ziff. 4 des GRB Nr. 137 vom 11. 12. 1991.
 
 42
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4249,7 +4247,7 @@ Ziff. 2 lit. d neu eingefügt durch GRB vom 11. 2. 1988.
 2)
 
 43
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4267,7 +4265,7 @@ Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 44
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4286,7 +4284,8 @@ b) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erst
 deren Firsthöhe nicht mehr als 10 m betragen darf; als Ausgangspunkt der Messung gilt das natürliche Terrain an der bergseitigen
 Fassade der Bauten; für die auf der talseitigen Baulinie gelegenen
 Bauten gilt als Ausgangspunkt der Messung die Strassenhöhe.
-c) Bei zweigeschossiger Bauweise darf maximal 17%, bei eingeschossiger Bauweise maximal 25% der Grundstücksfläche überbaut werden.
+c) Bei zweigeschossiger Bauweise darf maximal 17%, bei eingeschossiger Bauweise maximal 25% der Grundstücksfläche überbaut
+werden.
 d) Eine spätere Parzellierung darf nur vorgenommen werden, wenn
 das unter lit. a vorgeschriebene Flächenmass und die prozentuale
 Überbauung gemäss lit. c eingehalten werden.
@@ -4306,7 +4305,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 45
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4339,7 +4338,7 @@ Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 46
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4347,8 +4346,7 @@ Spezielle Bauvorschriften
 Basel
 Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein / Wasserstrasse
 GRB vom 8. November 1962
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst, gestützt auf § 8 des Hochbautengesetzes, die
-folgenden speziellen Bauvorschriften:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst, gestützt auf § 8 des Hochbautengesetzes, die folgenden speziellen Bauvorschriften:
 Für die Überbauung des Gevierts Elsässerstrasse–Mülhauserstrasse–
 Fussweg1)–Wasserstrasse ist der Überbauungsplan Nr. 8278 des Amtes
 für Kantons- und Stadtplanung vom 22. Mai 1962 verbindlich, wobei
@@ -4383,7 +4381,7 @@ Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 47
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4437,7 +4435,7 @@ Ziff. 3 neu eingefügt durch GRB vom 26. 3. 1987.
 
 48
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4454,7 +4452,7 @@ Das Bauinspektorat kann ausnahmsweise nach Anhörung des Vermessungsamtes eine �
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 49
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4464,7 +4462,7 @@ Hochbauten
 Riehen
 Im Schlipf / Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg /
 Ritterweg / Nägeliweg / Heissensteinweg / Petrisweg
-V vom 15. Januar 1963
+RRB vom 15. Januar 1963
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 4 des Anhangs zum Hochbautengesetz vom 11. Mai 1939, erlässt für das in der
 Grünzone gelegene Gebiet «Im Schlipf», Riehen, folgende Bauvorschriften:
 § 1.1) Geräteschuppen bis zu 4 m2 überdachter Grundfläche, 2 m
@@ -4500,7 +4498,7 @@ Der Anbau von offenen Terrassen ist nur bis zu einem Ausmass von
 
 50
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4531,7 +4529,7 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 § 12 eingefügt durch V vom 26. 4. 1969.
 
 51
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4557,32 +4555,12 @@ In der Fassung von § 53 Ziff. 34 B des Organisationsgesetzes vom 22. 4. 1976.
 
 52
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-84
-Basel
-Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich)
-GRB vom 1. Februar 1963
-1
-
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und mit Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des Steinenmühlesteges) die Überbauungspläne
-Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom
-14. Dezember 1961 als verbindlich.1)
-2
-Das zuständige Departement wird ermächtigt, Abweichungen von
-diesen Überbauungsplänen zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
-1)
-2)
-
-Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
-Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-
 53
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4600,8 +4578,7 @@ A. Spezielle Bauvorschriften
 1. Für die Liegenschaften Engelgasse 81–97, Grellingerstrasse 60–92
 und Angensteinerstrasse 10–381) ist bezüglich der Lage, Höhe und
 Bautiefe der Gebäude der Überbauungsplan Nr. 8534 des Amtes für
-Kantons- und Stadtplanung verbindlich. Auf den darin grün angelegten Flächen dürfen keine weiteren oberirdischen Bauten erstellt
-werden. Dieses Bauverbot zugunsten des Kantons Basel-Stadt ist im
+Kantons- und Stadtplanung verbindlich. Auf den darin grün angelegten Flächen dürfen keine weiteren oberirdischen Bauten erstellt werden. Dieses Bauverbot zugunsten des Kantons Basel-Stadt ist im
 Grundbuch einzutragen. Die mit diesem Bauverbot belegten Freiflächen müssen als Grünflächen ausgebildet werden.
 2. Allfällige unterirdische Garagen müssen mit einer genügend tiefen
 Erdschicht überdeckt und bepflanzt werden.
@@ -4630,7 +4607,7 @@ Abschn. A Ziff. 5 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 
 54
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4672,7 +4649,7 @@ Ziff. 3 lit. f eingefügt durch GRB vom 21. 12. 1972.
 Ziff. 3 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 55
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4721,7 +4698,7 @@ Ziff. 5 neu eingefügt durch GRB vom 26. 3. 1987.
 
 56
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4755,7 +4732,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 57
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4799,7 +4776,7 @@ Ziff. 1 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 58
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4817,9 +4794,8 @@ Nr. 11 010 des Amtes für Kantons-und Stadtplanung vom 15. Februar
 a) Das Ausmass der Parzelle unter Ausschluss des Vorgartenareals
 muss mindestens 400 m2 betragen.
 b) Es dürfen nur Ein- und Zweifamilienhäuser erstellt werden, wobei
-höchstens zwei Einfamilienhäuser aneinander gebaut werden
-können. Für jedes Haus ist der Nachweis zu erbringen, dass eine
-bzw. zwei Garagen plaziert werden können.
+höchstens zwei Einfamilienhäuser aneinander gebaut werden können. Für jedes Haus ist der Nachweis zu erbringen, dass eine bzw.
+zwei Garagen plaziert werden können.
 c) Die überbaute Fläche darf bei zweigeschossiger Bauweise maximal 17%, bei eingeschossiger Bauweise maximal 25% der Grundstückfläche betragen. Garagen, die für den Eigenbedarf bestimmt
 sind, werden nicht in die Überbauungsziffer von 17% bzw. 25%
 eingerechnet.
@@ -4842,7 +4818,7 @@ Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit «Nr. 91 neu» bezeichn
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 59
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4873,7 +4849,7 @@ Ziff. 3 neu eingefügt durch GRB vom 26. 3. 1987.
 
 60
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4914,7 +4890,7 @@ KtBl 1987 I 425).
 Ziff. 3 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 61
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -4948,7 +4924,7 @@ Ziff. 4 neu eingefügt durch GRB vom 26. 3. 1987.
 
 62
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -4978,7 +4954,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 63
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5009,7 +4985,7 @@ Baudepartement» redaktionell eingesetzt.
 
 64
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5030,7 +5006,7 @@ Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 1990).
 
 65
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5060,7 +5036,7 @@ Ziff. 4 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 66
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5084,8 +5060,8 @@ diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Beba
 3.
 2
 Die Promenade längs des Bahndammes, zwischen der Rankstrasse
-und der Allmendstrasse, wird dem Fahrverkehr entzogen; sie gilt
-deshalb nicht als befahrbare Verbindung der angrenzenden Parzellen mit dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes.2)
+und der Allmendstrasse, wird dem Fahrverkehr entzogen; sie gilt deshalb nicht als befahrbare Verbindung der angrenzenden Parzellen
+mit dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes.2)
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 1)
@@ -5095,7 +5071,7 @@ Ziff. 2 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 Abs. 2 redaktionell ergänzt.
 
 67
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5126,7 +5102,7 @@ Abschn. I Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990
 
 68
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5152,7 +5128,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 69
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5200,7 +5176,7 @@ Ziff. 3 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 70
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5224,7 +5200,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 71
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5261,7 +5237,7 @@ Ziff. 3 lit. a: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 
 72
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5274,11 +5250,15 @@ GRB vom 10. April 1969
 Aufgehoben durch Ziff. 1 des GRB Nr. 149 vom 17. 4. 1996.
 
 73
-1. 5. 2005 70
+1. 10. 2007 77
 
-leer
+730.150
 
-Spezielle Bauvorschriften
+74
+
+Hochbauten
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5305,7 +5285,7 @@ Ziff. 1: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 75
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5342,7 +5322,7 @@ Ziff. 2 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 76
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5368,7 +5348,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 77
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5399,7 +5379,7 @@ Ziff. 1 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 78
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5434,7 +5414,7 @@ k) Einfriedigungen und Hecken dürfen das Landschaftsbild nicht beeinträchtigen
 übersteigen.
 
 79
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5442,7 +5422,6 @@ Hochbauten
 
 2. Für die im Plan Nr. 9635 des Amtes für Kantons- und Stadtplanung
 einfach schraffierten Flächen werden folgende speziellen Bauvorschriften erlassen:
-
 a) Es dürfen nur freistehende Einzelhäuser erstellt werden.
 b) Die überbaute Fläche darf bei zweigeschossiger Bauweise höchstens 17% und bei eingeschossiger Bauweise höchstens 25% der
 Grundstücksfläche betragen.
@@ -5469,12 +5448,12 @@ m) Einfriedigungen und Hecken dürfen das Landschaftsbild nicht beeinträchtigen
 n) Eine Parzellierung darf nur vorgenommen werden, wenn das Ausmass der überbaubaren Fläche eingehalten ist.
 3. Auf der Parzelle 8461 des Grundbuches der Gemeinde Bettingen ist
 die Erstellung eines Kindergartens vorgesehen.
-
 4. Auf dem im Plan Nr. 9635 grün angelegten Freihaltestreifen entlang
 des Waldrandes dürfen keine oberirdischen Bauten erstellt werden.
+
 80
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5489,7 +5468,7 @@ Ziff. 5: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 81
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5504,9 +5483,8 @@ GRB vom 29. Juni 1972
 
 Der Grosse Rat des Kantons Basel Stadt, auf Antrag des Regierungsrates, erklärt, gestützt auf § 8 des Hochbautengesetzes1), für die Überbauung des Areals zwischen Hungerbachhalde, Auf der Bischoffhöhe,
 Steingrubenweg und Lerchengsangweg in Riehen den Überbauungsplan Nr. 9837 des Amtes für Kantons- und Stadtplanung vom 30. März
-1972 sowie den Plan Nr. 11 821 des Amtes für Kantons- und Stadtplanung vom 21. Oktober 1993 als verbindlich und hebt die speziellen
-Bauvorschriften vom 26. Juni 1958 und vom 30. Juni 1967 auf, soweit sie
-sich auf das Gebiet des Überbauungsplanes beziehen.2)
+1972 sowie den Plan Nr. 11 821 des Amtes für Kantons- und Stadtplanung vom 21. Oktober 1993 als verbindlich und hebt die speziellen Bauvorschriften vom 26. Juni 1958 und vom 30. Juni 1967 auf, soweit sie sich
+auf das Gebiet des Überbauungsplanes beziehen.2)
 2
 Sämtliche Gebäude im Gebiet des Überbauungsplanes sind an eine
 Gemeinschaftsantenne anzuschliessen.
@@ -5522,15 +5500,15 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
 vom 17. 11. 1999 (SG 730.100).
-2)
 Abs. 1 in der Fassung des GRB vom 13. 9. 2000 (wirksam seit 29. 10. 2000).
 3)
 Abs. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
+2)
 
 82
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5541,7 +5519,7 @@ GRB vom 18. Mai 1972
 Aufgehoben durch Ziff. 4 des GRB Nr. 144 vom 15. 12. 1994.
 
 83
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5566,7 +5544,7 @@ den Natur- und Landschaftsschutz vom 25. 1. 1995 (SG 789.100).
 
 84
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5604,7 +5582,7 @@ acht Geschosse festgesetzt (CG Bd. 52, 1978–1980, S. 440).
 Ziff. 1 lit. b: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 85
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5654,7 +5632,7 @@ Ziff. 2 neu eingefügt durch GRB vom 26. 3. 1987.
 
 86
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5672,7 +5650,7 @@ nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 87
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5717,7 +5695,7 @@ KtBl. 1987 I S. 425), durch GRB Nr. 152 (Areal Gehrhalde) und GRB Nr. 153
 
 88
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5755,7 +5733,7 @@ nicht für die Gebiete zwischen Grenzacherweg / Unterm Schellenberg und
 Mühlestieg inklusive Fortsetzung bis Wenkenstrasse.
 
 89
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5780,7 +5758,7 @@ Dieser Beschluss ist zu publizieren; er tritt sofort in Wirksamkeit.
 
 90
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5793,8 +5771,8 @@ Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestüt
 und § 6 des Allmendgesetzes vom 24. März 19273), beschliesst:
 1.
 2. Der Regierungsrat wird ermächtigt, im Gebiet Aeschengraben,
-St. Jakobs-Strasse, Nauenstrasse und Gartenstrasse Ausnahmebewilligungen für eine grössere Gebäudehöhe und Geschosszahl sowie
-für kleinere Freiflächen zu erteilen, sofern die im Plan Nr. 10 467 des
+St. Jakobs-Strasse, Nauenstrasse und Gartenstrasse Ausnahmebewilligungen für eine grössere Gebäudehöhe und Geschosszahl sowie für
+kleinere Freiflächen zu erteilen, sofern die im Plan Nr. 10 467 des
 Amtes für Kantons- und Stadtplanung angegebene, maximal zulässige Ausnützungsziffer nicht überschritten wird. Im übrigen gelten
 die §§ 28– 40 des Anhangs zum HBG.
 3.
@@ -5811,7 +5789,7 @@ SG 724.100.
 2)
 
 91
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5852,7 +5830,7 @@ Dachaufbauten gegen den Chrischonarain sind nicht zugelassen.
 
 92
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5862,7 +5840,7 @@ Die bereits erstellten zwei Gruppen von aneinandergebauten Einfamilienhäusern a
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 93
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5905,7 +5883,7 @@ Baudepartement» redaktionell eingesetzt.
 
 94
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5915,7 +5893,7 @@ Durchführung einer Landumlegung überbaut werden. Ausnahmsweise kann das Bauins
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 95
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5930,7 +5908,7 @@ Ersetzt durch Einwohnerratsbeschluss Nr. 161 vom 24. 10. 2001.
 
 96
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -5947,7 +5925,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 97
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -5979,7 +5957,7 @@ worden.
 
 98
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6013,7 +5991,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 99
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6030,8 +6008,7 @@ Für das im Plan 11 460 des Amtes für Kantons- und Stadtplanung
 vom 30. Juli 1986 festgelegte Gebiet gelten folgende spezielle Bauvorschriften:
 1. Grundsatz
 Der von aussen sichtbare typische Charakter der Siedlung «Gartenfreund» darf durch Um-, An- und Aufbauten sowie durch Neu- und
-Nebenbauten nicht beeinträchtigt werden, insbesondere sind als wesentliche Aspekte die Doppeleinfamilienhäuser mit den charakteristischen Dachformen sowie die Stellung der Bauten mit Orientierung der Wohnräume auf die Gärten nach Westen und Süden zu
-wahren (Ausnahmen: Roggenstrasse 1 und 3).
+Nebenbauten nicht beeinträchtigt werden, insbesondere sind als wesentliche Aspekte die Doppeleinfamilienhäuser mit den charakteristischen Dachformen sowie die Stellung der Bauten mit Orientierung der Wohnräume auf die Gärten nach Westen und Süden zu wahren (Ausnahmen: Roggenstrasse 1 und 3).
 2. Neubau- und Erweiterungsmöglichkeiten
 Die einzelnen Häuser dürfen ohne Zustimmung der Nachbarn auf
 der Gartenseite um 3,0 m und auf der Gegenseite um 1,5 m gegenüber der ursprünglichen Hauptfassade – ohne Rücksicht auf die Baulinie – vergrössert werden. Weitergehende Erker und Risalite sind
@@ -6052,7 +6029,7 @@ und wird mit Eintritt der Rechtskraft wirksam.
 
 100
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6085,7 +6062,7 @@ Dabei sind die Grundsätze des «Konzeptes 86» streng anzuwenden. Die günstige
 nördliche und die südliche Zonengrenze sowie die Bau- und Strassenlinien in geringem Umfang anzupassen.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 101
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6125,7 +6102,7 @@ und wird mit Eintritt seiner Rechtskraft wirksam.
 
 102
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6154,7 +6131,7 @@ der Viaduktstrasse und der Margarethenbrücke eine Änderung der Zonengrenzen be
 17. 12. 1987 den neuen Zonengrenzen angepasst (KtBl 1989 I 742).
 
 103
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6193,7 +6170,7 @@ und wird mit Eintritt seiner Rechtskraft wirksam.
 
 104
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6238,7 +6215,7 @@ SG 724.100.
 2)
 
 105
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6262,7 +6239,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 106
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6280,8 +6257,8 @@ spezielle Bauvorschriften erlassen:
 a) Innerhalb der Zonenprofile sowie an den Baulinien der Feldbergstrasse und der Sperrstrasse darf die Wandhöhe bis zur Firsthöhe
 überschritten werden.
 b) An der Isteinerstrasse, im Abschnitt zwischen der Erlenstrasse
-und der Bleichestrasse, sowie an der Bleichestrasse gilt strassenseitig das Profil der Zone 5a mit Verlängerung der Dachprofillinie
-bis zur Firsthöhe von 25 m.
+und der Bleichestrasse, sowie an der Bleichestrasse gilt strassenseitig das Profil der Zone 5a mit Verlängerung der Dachprofillinie bis
+zur Firsthöhe von 25 m.
 c) In der Isteinerstrasse, im Abschnitt zwischen der Feldbergstrasse
 und der Sperrstrasse, ist die Bauflucht gegenüber der Strassenlinie
 um mindestens 2 m zurückzuversetzen. Dieses Mass darf stellenweise unterschritten werden, sofern die gesamte, durch die einheitliche Zurückverlegung um 2 m zu schaffende Freifläche nicht
@@ -6295,7 +6272,7 @@ e) Das zuständige Departement kann ausnahmsweise Abweichungen von diesen Vorsch
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 107
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6327,7 +6304,7 @@ Vgl. GRB Nr. 104.
 
 108
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6362,7 +6339,7 @@ nicht übersteigen; sie ist dauernd dem Gemeingebrauch offenzuhalten. Das zustä
 wird.
 
 109
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6394,9 +6371,9 @@ Gemeint ist die eidgenössische Lärmschutzverordung (SR 814.41).
 
 110
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
 
-Spezielle Bauvorschriften
+730.150
 
 136
 Basel
@@ -6429,7 +6406,7 @@ Wirksam seit 8. 12. 1991.
 2)
 
 111
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6474,7 +6451,7 @@ Ziff. 4: Mit dem Überbauungsplan Nr. 7925 wird zugleich auch der GRB Nr. 74
 
 730.150
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 5. Dem Lindenhofareal wird die Empfindlichkeitsstufe III gemäss
 Lärmschutzverordnung (LSV) vom 15. Dezember 19863) zugeordnet.
@@ -6487,7 +6464,7 @@ Ziff. 5: Gemeint ist die eidgenössische Lärmschutzverordnung (SR 814.4).
 Wirksam seit 26. 1. 1992.
 
 113
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6537,7 +6514,7 @@ SG 730.150. Nr. 135.
 
 114
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 2.
 
@@ -6574,16 +6551,14 @@ sobald Klarheit auf der Stufe des Vorprojekts besteht.
 Vor der Durchführung eines für diesen Teil notwendigen städtebaulichen Wettbewerbs dürfen nur die für den Bahn- und Postbetrieb unabdingbaren Anlagen erstellt werden.
 3
 Weitere Bauten können ausnahmsweise zugelassen werden, sofern sie die Durchführung des genannten Wettbewerbs nicht erschweren.
+Dieser Beschluss ist zu publizieren; er wird sofort wirksam.2)
 
 2)
 
-Wirksam
-seit 19. 1. 1992.
-Dieser Beschluss
-ist zu publizieren; er wird sofort wirksam.2)
+Wirksam seit 19. 1. 1992.
 
 115
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6611,7 +6586,7 @@ Wirksam seit 3. 1. 1993.
 
 116
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6637,7 +6612,7 @@ SG 730.100.
 Wirksam seit 21. 2. 1993.
 
 117
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6675,7 +6650,7 @@ Wirksam seit 28. 3. 1993.
 
 118
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6725,7 +6700,7 @@ einzureichen.
 SG 730.100.
 
 119
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6766,30 +6741,32 @@ Wirksam seit 25. 7. 1993.
 
 120
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-143
+84
 Basel
-Dreirosen-Schulhaus (Anlage), Breisacherstrasse, Klybeckstrasse,
-Dreirosen-Anlage
-Vom 29. Juni 1994
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
-19391), beschliesst:
-Innerhalb des im Plan Nr. 11 881 des Hochbau- und Planungsamtes
-vom 19. Januar 1994 dargestellten Perimeters ist eine Wohnnutzung
-von maximal 3500 m2 Bruttogeschossfläche zulässig.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.2)
+Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich)
+GRB vom 1. Februar 1963
+1
+
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und mit Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des Steinenmühlesteges) die Überbauungspläne
+Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom
+14. Dezember 1961 als verbindlich.1)
+2
+Das zuständige Departement wird ermächtigt, Abweichungen von
+diesen Überbauungsplänen zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 1)
 2)
 
-SG 730.100.
-Wirksam seit 14. 8. 1994.
+Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
+Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 121
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6834,7 +6811,7 @@ SG 739.100.
 
 122
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6882,7 +6859,7 @@ maximale Gebäudehöhe wird auf Kote 333,50 m ü. M. festgesetzt
 287,00 m ü. M. festgesetzt.
 
 123
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6912,7 +6889,7 @@ Wirksam seit 29. 1. 1995.
 
 124
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -6940,7 +6917,7 @@ SG 730.100.
 Wirksam seit 30. 4. 1995.
 
 125
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6955,12 +6932,12 @@ Aufgehoben durch Ziff. II.1. des GRB Nr. 160 vom 17. 1. 2001.
 
 126
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
 127
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -6987,7 +6964,7 @@ Wirksam seit 29. 10. 1995.
 
 128
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7045,7 +7022,7 @@ Ziff. 2.3.: Siehe Fussnote 5.
 3)
 
 129
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -7103,7 +7080,7 @@ Wirksam seit 5. 11. 1995.
 
 130
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7149,7 +7126,7 @@ SG 730.100.
 GRB Nr. 105.
 
 131
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -7171,7 +7148,7 @@ Wirksam seit 3. 6. 1996.
 
 132
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7202,7 +7179,7 @@ SG 730.100.
 Wirksam seit 3. 6. 1996.
 
 133
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -7248,7 +7225,7 @@ SG 730.100.
 
 134
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7265,7 +7242,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.2)
 Wirksam seit 21. 7. 1996.
 
 135
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -7310,7 +7287,7 @@ Wirksam seit 27. 4. 1997.
 
 136
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7318,6 +7295,7 @@ Spezielle Bauvorschriften
 Riehen
 Zur Hoffnung (Areal), Wenkenstrasse, Sandreuterweg, Gehrhalde
 GRB vom 12. März 1997
+
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 19391), beschliesst:
 1. Für das im Plan Nr. 12 044 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom 22. Mai 1996 mit Areal «Zur Hoffnung» bezeichnete Gebiet gelten folgende spezielle Bauvorschriften:
 a) Zulässig sind Wohn- und/oder Heimbauten.
@@ -7345,7 +7323,7 @@ SG 730.100.
 Wirksam seit 27. 4. 1997.
 
 137
-1. 5. 2005 70
+1. 10. 2007 77
 
 730.150
 
@@ -7380,7 +7358,7 @@ Wirksam seit 26. 10. 1997.
 
 138
 
-Spezielle Bauvorschriften
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
@@ -7420,7 +7398,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7490,7 +7468,7 @@ Wirksam seit 3. 2. 2000.
 3)
 
 141
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7555,8 +7533,12 @@ diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebau
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam.2)
 
+2)
+
+Wirksam seit 25. 6. 2000.
+
 143
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7631,7 +7613,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7705,7 +7687,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7770,7 +7752,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7860,7 +7842,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7917,7 +7899,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -7982,7 +7964,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8060,7 +8042,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8119,7 +8101,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8185,7 +8167,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8273,7 +8255,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8340,7 +8322,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8398,7 +8380,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8474,7 +8456,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8541,7 +8523,7 @@ und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 
 171
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8612,7 +8594,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8686,7 +8668,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8732,7 +8714,6 @@ IV.
 V. Publikation und Referendum3)
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam.4)
-
 3)
 4)
 
@@ -8740,7 +8721,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8793,7 +8774,7 @@ unterliegt dem fakultativen Referendum.2)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8854,7 +8835,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8935,7 +8916,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -8993,7 +8974,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 5. 2007 76
+1. 10. 2007 77
 
 730.150
 
@@ -9037,9 +9018,9 @@ Wirksam seit 10. 12. 2006.
 
 186
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
 
-Hochbauten
+730.150
 
 178
 Basel
@@ -9078,4 +9059,104 @@ SG 730.100.
 Wirksam seit 4. 3. 2007.
 
 187
-1. 5. 2007 76
+1. 10. 2007 77
+
+730.150
+
+Hochbauten
+
+179
+Basel
+Lörracherstrasse Nr. 153–163
+Gemeinderatsbeschluss vom 17. April 2007
+Vom Baudepartement genehmigt am 30. Mai 2007
+Der Gemeinderat der Gemeinde Riehen beschliesst gestützt auf
+§§ 101 und 106 des Bau- und Planungsgesetzes vom 17. November
+19991):
+1. Der Bebauungsplan Nr. 111.01.001 vom 13. Februar 2007 betreffend
+das Areal zwischen der Lörracherstrasse in Riehen wird festgesetzt.
+2. Zum Bebauungsplan werden folgende Bauvorschriften erlassen:
+2.1 Auf den Parzellen sind Wohnnutzungen und gewerbliche Nutzungen, die nur mässig stören, zulässig.
+2.2 Das zulässige Mass der baulichen Nutzung wird auf den einzelnen Parzellen gemäss Vergleichsprojekt der Zone 3 bestimmt.
+Im Übrigen gelten im Baubereich A die Bauvorschriften der
+Zone 4.
+2.3 Im Bereich B sind eingeschossige Bauten mit Flachdach bis zu
+einer Höhe von 3,5 m auf der ganzen Fläche zulässig. Soweit
+deren Dachflächen eine zweckmässige Form ergeben, sind sie
+als begehbare Grünflächen zu gestalten. Der unüberbaute Bereich B ist als Garten oder Grünfläche anzulegen.
+2.4 Die Bebauung ist an das Fernwärmenetz der Gemeinde anzuschliessen.
+2.5 Bei sämtlichen Wohnungen ist sicherzustellen, dass sie ohne zusätzlichen baulichen Aufwand an das Kommunikationsnetz der
+Gemeinde angeschlossen werden können.
+2.6. Der Gemeinderat kann ausnahmsweise Abweichungen von den
+Bauvorschriften zulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
+Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert; er
+unterliegt der Genehmigung durch das Baudepartement.2)
+
+1)
+2)
+
+SG 730.100.
+Wirksam seit 30. 5. 2007.
+
+188
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+180
+Basel
+Sevogelstrasse 104 / Sevogelpark (Areal)
+GRB vom 27. Juni 2007
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und
+106 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991)
+und nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 07.0187.01 vom 14. Februar 2007 sowie in den Bericht der Bauund Raumplanungskommission Nr. 07.0187.02 vom 29. Mai 2007, beschliesst:
+I. Bebauungsplan
+1. Der Bebauungsplan Nr. 13'191 des Hochbau- und Planungsamts vom
+8. Mai 2006 (Rev. 26. Oktober 2006) wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+a) Im Baubereich A darf ein 6-geschossiges Gebäude mit einer
+Bruttogeschossfläche von maximal 2'310 m2 erstellt werden. Im
+Baubereich B darf ein 9-geschossiges Gebäude mit einer Bruttogeschossfläche von maximal 6'580 m2 erstellt werden. Die zulässigen
+Höhen ergeben sich aus den im Bebauungsplan dargestellten Profilen. Technisch notwendige, unbeachtliche Bauteile sind davon
+ausgenommen.
+b) Das im Baubereich B zulässige Volumen ist in Anlehnung an die
+im Situationsplan und in den Profilen dargestellte Volumenstudie
+zu realisieren.
+c) Die Gestaltung des Aussenraums hat erhöhten Ansprüchen zu genügen. Die Bodenbeschaffenheit und die Pflanzenwahl müssen
+nach naturschützerischen Kriterien erfolgen, insbesondere im Bereich der Böschung.
+d) Die Blutbuche ist zu schützen. Im Umfeld der Blutbuche dürfen
+keinerlei Eingriffe erfolgen, insbesondere keine Bauten erstellt
+oder Bodenverdichtungen, Belagsflächen oder anderweitige Eingriffe erfolgen, welche die Blutbuche schädigen könnten. Zur Gewährleistung des Schutzes, insbesondere während der Bauphase,
+ist eine entsprechende Fachperson beizuziehen.
+e) Der bestehende Buchenhain ist zu schützen. Allfällige bauliche
+Eingriffe und Veränderungen im Bereich des Buchenhains sind
+nur nach Absprache mit den zuständigen Stellen und unter Einbezug einer entsprechenden Fachperson zulässig.
+
+1)
+
+SG 730.100.
+
+189
+1. 10. 2007 77
+
+730.150
+
+Hochbauten
+
+f) Die Erschliessung des Areals, insbesondere des unterirdischen
+Parkings hat über die bestehende Rampe auf der Parzelle 5/0847
+zu erfolgen. Das Parking selbst muss in seiner Ausdehnung kompakt realisiert werden.
+g) Für die Bebauung ist mit dem Baubegehren der Minergie-P-Standard nachzuweisen.
+3. Das zuständige Departement kann geringfügige Abweichungen vom
+Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+II.
+III. Publikation
+Der Beschluss I. ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
+
+2)
+
+Wirksam seit 12. 8. 2007.
+
+190
