@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.310"
 title: "Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/15216/de"
+version: "2007-08-13"
+source: "https://www.lexfind.ch/tolv/15217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3599"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Titel geändert durch RRB vom 7. 12. 2004 (wirksam seit 1. 1. 2005).
 SG 410.100.
 
 1
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
@@ -162,7 +162,7 @@ Die Pflichtwahlfächer entfallen.
 § 3b: Siehe Fussnote 6
 
 3
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
@@ -252,7 +252,7 @@ Notenabweichungen von 4 nach oben.
 Die Eintragung im Zeugnis lautet: Umstufung in A-Zug.
 
 5
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
@@ -343,7 +343,7 @@ Juni, statt im ersten Semester der 2. Klasse durchgeführt (Fussnote, eingefügt
 durch RRB vom 7. 12. 2004, wirksam seit 1. 1. 2005, ist Bestandteil des Erlasses).
 
 7
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
@@ -419,11 +419,10 @@ Mündliche Prüfungen
 § 28.11) Im A- und E-Zug werden Schülerinnen und Schüler einzeln in
 einem Pflichtfach (ohne Deutsch, Mathematik und die Fächer der
 praktischen Prüfungen) oder – wo vorhanden – einem Pflichtwahlfach
-ihrer Wahl von der in ihrer Klasse unterrichtenden Fachlehrperson
-mündlich geprüft.
+ihrer Wahl oder im A-Zug im Freiwahlfach Englisch von der in ihrer
+Klasse unterrichtenden Fachlehrperson mündlich geprüft.
 2
 Eine mündliche Prüfung dauert max. 20 Minuten.
-
 10)
 
 § 26 Abs. 2 2. Satz geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
@@ -431,12 +430,14 @@ Eine mündliche Prüfung dauert max. 20 Minuten.
 Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
 übertreten, gelten die bisherigen Bestimmungen fort.
 11)
-§ 28: Abs. 1 in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
-Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten, gelten die bisherigen Bestimmungen fort. Abs. 2 aufgehoben durch
-denselben RRB, dadurch wurde der bisherige Abs. 3 zu Abs. 2.
+§ 28: Abs. 1 in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006)
+und geändert durch RRB vom 17. 4. 2007 (wirksam seit 13. 8. 2007). Abschn. II
+des RRB vom 24. 1. 2006 enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten, gelten die bisherigen Bestimmungen fort. Abs. 2 aufgehoben durch den
+erstgenannten RRB vom 24. 1. 2006, dadurch wurde der bisherige Abs. 3 zu
+Abs. 2.
 
 9
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
@@ -523,7 +524,7 @@ Die Schulleitung der Kleinklassen und der WBS I legen die Modifikationen in enge
 Lehrpersonen fest, welche in Klassen mit besonderem Lehrplan unterrichten.
 
 11
-1. 10. 2006 74
+1. 10. 2007 77
 
 413.310
 
