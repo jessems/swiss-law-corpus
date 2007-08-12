@@ -3,24 +3,26 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187534/de"
+version: "2007-08-13"
+source: "https://www.lexfind.ch/tolv/1979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-422
+411.010
 
 Schulverordnung (SchV)
-vom 21. Juni 20041
+vom 21. Juni 2004 1
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 71 Abs. 2 des Schulgesetzes vom 25. April 2004 (SchG),
 beschliesst:
+
 I. Öffentliche Schulen
+
 Art. 1
 Es bestehen folgende Schulgemeinden, deren Gebiete im Grossratsbeschluss über
 Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I.Rh. vom 29. November 1921 umschrieben sind:
@@ -70,7 +72,7 @@ Steinegg.
 
 Schulgemeinden
 
-Art. 22
+Art. 2
 1
 
 Die Schulgemeinden des inneren Landesteils beteiligen sich mit jährlichen Beiträgen an den Kosten, welche der Schulgemeinde Appenzell aus der Führung der Vorschul-, Einführungs- und Kleinklassen sowie der Real- und Sekundarschule nach
@@ -80,21 +82,21 @@ Abzug der Grundbeiträge gemäss Art. 26 dieser Verordnung entstehen.
 Die massgebenden Kosten setzen sich zusammen aus den Betriebskosten- und
 den Mietanteilen und werden für die Vorschulklassen, die Einführungsklassen, die
 Kleinklassen, die Realschule und die Sekundarschule separat ermittelt.
-1 Mit Revisionen vom 8. Februar 2006 und 23. Oktober 2006.
-2 Abs. 3 mit Fussnote ergänzt durch GrRB vom 23. Oktober 2006.
+
+1 Mit Revisionen vom 8. Februar 2006, 23. Oktober 2006 und 13. August 2007.
 
 Kostenbeteiligung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-422
+411.010
 
 2
 
 3
 
 Die Schulgemeinden werden nur für jene Klassen kostenpflichtig, in welche sie
-Schüler* entsandt haben. Ihre Kostenpflicht entspricht dem Anteil ihrer Schüler an
+Schüler * entsandt haben. Ihre Kostenpflicht entspricht dem Anteil ihrer Schüler an
 der Gesamtheit der Schüler der entsprechenden Klassen oder zur Entlastung von
 finanzschwachen Schulgemeinden einer Jahrespauschale.
 4
@@ -112,6 +114,7 @@ Zu diesem Zwecke kann der Kanton mit ausserkantonalen Institutionen sachdienlich
 Inhabern der elterlichen Sorge zu tragenden Schulgelder. Die Standeskommission
 regelt die Kostenbeteiligung des Kantons.
 II. Rechtsstellung der Schüler
+
 Art. 4
 Kindergartenund Schuleintritt,
 Stichtag
@@ -138,34 +141,29 @@ Im ersten Semester des ersten Kindergarten-, bzw. Schuljahres kann die Rückstel
 
 Der Schulrat kann Kinder, die das 6. Altersjahr im Laufe des Kalenderjahres nach
 dem Stichtag vollenden, auf Gesuch der Eltern in die erste Primarklasse aufnehmen, sofern die Schulreife glaubhaft gemacht wird.
-Art. 61
-Disziplinarmassnahmen der
-Lehrkräfte
 
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+3
+
+411.010
+
+Art. 6 1
 1
 
 Die Lehrkraft kann als Disziplinarmassnahmen verfügen:
 a) zusätzliche Hausaufgaben oder Arbeit in der Schule ausserhalb der Unterrichtszeit;
 b) Wegweisen aus der Lektion oder aus einer anderen schulischen Veranstaltung;
-1 Abs. 2 und 3 ergänzt durch GrRB vom 23. Oktober 2006.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
-
-c)
-d)
-e)
-f)
-
-422
-
-schriftliche Beanstandung an die Eltern mit Kopie an den Schulrat. Die Beanstandung kann im Zeugnis angemerkt werden.
-Ausschluss von einer anderen schulischen Veranstaltung, die nicht länger als
+c) schriftliche Beanstandung an die Eltern mit Kopie an den Schulrat. Die Beanstandung kann im Zeugnis angemerkt werden.
+d) Ausschluss von einer anderen schulischen Veranstaltung, die nicht länger als
 einen Tag dauert;
-Ausschluss vom Unterricht für den laufenden Tag;
-mit Zustimmung des Präsidenten des Schulrates Ausschluss vom Unterricht bis
+e) Ausschluss vom Unterricht für den laufenden Tag;
+f) mit Zustimmung des Präsidenten des Schulrates Ausschluss vom Unterricht bis
 drei Tage, längstens bis zum Wochenende.
+
+Disziplinarmassnahmen der
+Lehrkräfte
 
 2
 
@@ -173,7 +171,7 @@ Ergreift die Lehrkraft eine Disziplinarmassnahme nach Abs. 1 lit. d - f dieses A
 3
 
 Ein Ausschluss nach Abs. 1 lit. d - f dieses Artikels ist durch sinnvolle Beschäftigungsmassnahmen zu begleiten.
-Art. 71
+Art. 7 2
 1
 
 Der Schulrat kann als Disziplinarmassnahmen verfügen:
@@ -190,7 +188,7 @@ Schulrates
 
 Er muss einen Ausschluss gemäss Abs. 1 lit. b und c dieses Artikels mit sinnvollen
 Beschäftigungsmassnahmen begleiten.
-Art. 82
+Art. 8 3
 1
 
 Zusätzliche Hausaufgaben, Arbeit in der Schule ausserhalb der Unterrichtszeit
@@ -202,21 +200,22 @@ Bei längerer Arbeit in der Schule ausserhalb der Unterrichtszeit sowie Ausschlu
 von einer schulischen Veranstaltung oder vom Unterricht werden die Eltern benachrichtigt.
 Eine Disziplinarmassnahme nach Art. 6 Abs. 1 lit. f und Art. 7 dieser Verordnung
 wird den Eltern durch Verfügung eröffnet.
-
 3
 
-1 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
+1 Ergänzt (Abs. 2 und 3) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 2) durch GrRB vom 23. Oktober 2006.
+3 Ergänzt (Abs. 3) durch GrRB vom 23. Oktober 2006.
 
 Form der Eröffnung von Disziplinarmassnahmen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-422
+411.010
 
 4
 
 III. Rechtsstellung der Lehrkräfte
+
 Art. 9
 Lehrkräfte an
 Privatschulen
@@ -247,8 +246,8 @@ der Lehrkräfte
 
 Der Ferienanspruch der Lehrkräfte wird durch die Standeskommission festgelegt.
 IV. Schulbetrieb
-Art. 12
 
+Art. 12
 Klassengrösse
 
 1
@@ -280,12 +279,13 @@ Schulrat entsprechende Massnahmen ein.
 Für Schüler, die den ganzen Tag Unterricht haben und die Anspruch auf einen
 Transport hätten, kann die Schulgemeinde anstelle des Mittagstransportes eine Mittagsverpflegung anbieten, wenn dies kostengünstiger ist.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-422
+411.010
 
 V. Subventionierung der baulichen Aufwendungen
+
 Art. 14
 1
 
@@ -312,7 +312,7 @@ c) über Fr. 250'000.— der Grosse Rat.
 
 Zuständigkeit
 
-Art. 161
+Art. 16 1
 1
 
 Grundlage für die Berechnung der Bausubvention ist die Steuerkraft pro Einwohner
@@ -330,8 +330,8 @@ Der Bausubventionssatz richtet sich nach den Ansätzen, wie sie im Anhang dieser
 Verordnung aufgeführt sind.
 4
 
-Sofern verschiedene Schulgemeinden an einem Bauvorhaben beteiligt oder interessiert sind, kann die für die Subventionierung zuständige Behörde andere Prozentsätze
-festlegen.Art. 17
+Sofern verschiedene Schulgemeinden an einem Bauvorhaben beteiligt oder interessiert sind, kann die für die Subventionierung zuständige Behörde andere Prozentsätze festlegen.
+Art. 17
 1
 
 Die Beitragsgesuche sind mit ausführungsreifen Plänen, Kostenberechnungen und
@@ -341,14 +341,13 @@ Baubeschrieb an das Erziehungsdepartement zu richten.
 Nachträgliche Projektänderungen, die nicht reine Detailsausführungen betreffen,
 sind der Subventionsbehörde zu melden. Bei Kostenüberschreitungen ist rechtzeitig
 eine neue Beitragszusicherung einzuholen.
-
-1 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
+1 Ergänzt (Abs. 3) durch GrRB vom 23. Oktober 2006.
 
 Beitragsgesuch
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-422
+411.010
 
 6
 
@@ -395,8 +394,8 @@ Auslagen, die mehr als 15 % der Steuereinnahmen des Vorjahres ausmachen, sind
 in der Regel der Investitionsrechnung zu belasten. Die jährlichen Abschreibungs1
 quoten betragen /12 der Investitionskosten.
 VI. Übrige Beiträge
-Art. 23
 
+Art. 23
 Getrennte Rechnungsführung
 
 Bestehen in einer Schulgemeinde nebst dem Kindergarten und der Primarschule
@@ -409,10 +408,10 @@ Vorschulklasse, Einführungsklasse und Kleinklassen;
 Realschule;
 Sekundarschule.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
-422
+411.010
 
 Art. 24
 1
@@ -448,7 +447,8 @@ Bedingungen (Rationalisierung usw.) geknüpft werden.
 Ausserordentliche Beiträge
 
 VII. Behörden
-Art. 281
+
+Art. 28 1
 1
 
 Der Schulrat ist verpflichtet, nebst den in Gesetz und Verordnung genannten Meldungen, dem Erziehungsdepartement zuhanden der Landesschulkommission wie
@@ -465,47 +465,33 @@ Der Schulrat sorgt dafür, dass die ihm unterstellten Schulklassen jährlich wen
 
 Delegiert der Schulrat Aufgaben an besondere Kommissionen (Art. 65 Abs. 4
 SchG), hat er deren Zusammensetzung, Pflichten und Zuständigkeiten in einem
-Schulreglement festzulegen. Dieses bedarf der Genehmigung durch die Landesschulkommission.
-1 Abs. 1 lit. a abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 1 lit. a) durch GrRB vom 23. Oktober 2006.
 
 Schulrat
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-422
+411.010
 
 8
 
+Schulreglement festzulegen. Dieses bedarf der Genehmigung durch die Landesschulkommission.
 4
 
 Der Schulrat kann vor Entscheidungen die Schuldienste beiziehen.
-VIII. Schlussbestimmungen
-Art. 291
+VIII. Schlussbestimmung
 
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+Art. 29 1
+Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig mit dem
 Schulgesetz vom 25. April 2004 am 1. August 2004 in Kraft.
-2
 
-Der Art. 4 dieser Verordnung wird in einer zeitlichen Staffelung eingeführt; der
-Stichtag für den Beginn der Kindergarten- bzw. der Schulpflicht wird festgesetzt:
-a) für das Schuljahr 2005/2006 auf den 1. Februar
-b) für das Schuljahr 2006/2007 auf den 1. März
-c) für das Schuljahr 2007/2008 auf den 1. April.
-Die Landesschulkommission kann aus wichtigen Gründen Abweichungen von dieser
-Staffelung beschliessen.
-3
+1 Abgeändert durch StKB vom 8. Februar 2005 und 13. August 2007.
 
-Die Abs. 2 und 3 dieses Artikels werden nach deren Vollzug durch die Standeskommission aufgehoben.
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-1 Bisheriger Abs. 2 aufgehoben und bisherige Abs. 3 und 4 werden Abs. 2 und 3 durch StKB vom 8.
-Februar 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-422
+411.010
 
 9
 
