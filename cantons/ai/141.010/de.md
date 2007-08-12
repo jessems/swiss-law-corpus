@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "141.010"
 title: "Verordnung über das Landrecht und das Gemeindebürgerrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3690/de"
+version: "2007-08-13"
+source: "https://www.lexfind.ch/tolv/3691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1097"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 141.010
@@ -67,7 +67,7 @@ Appenzell vom Grossen Rat verliehen.
 Das Landrecht erteilt der Grosse Rat.
 
 1 Mit Revisionen vom 22. Februar 1999, 1. Oktober 2001, 23. Juni 2003, 25. Oktober 2004,
-31. Oktober 2005 und 20. November 2006.
+31. Oktober 2005, 20. November 2006 und 13. August 2007.
 2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
 3 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004. Ergänzt (Marginalie) durch GrRB vom
 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
@@ -75,7 +75,7 @@ Das Landrecht erteilt der Grosse Rat.
 Zuständigkeit
 a. Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 141.010
 
@@ -131,7 +131,7 @@ Ehepaare, eingetragene Partner
 3 Aufgehoben und ersetzt durch GrRB vom 1. Oktober 2001. Abgeändert Abs. 1 und 2 durch GrRB
 vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 141.010
 
@@ -203,7 +203,7 @@ Gebühr zurückerstattet. Bei Ablehnung des Gesuches durch den Bezirksrat Obereg
 
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 141.010
 
@@ -268,30 +268,16 @@ statt.
 2 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
 3 Eingefügt durch GrRB vom 23. Juni 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 141.010
 
 Art. 17a 1
-1
-
-Bei den hängigen Gesuchen, welche im Zeitpunkt des Inkrafttretens der Revision
-vom 31. Oktober 2005 von der Kommission des Grossen Rates bereits vorberaten
-worden sind, werden die Gebühren weiterhin nach den bisherigen Bestimmungen
-erhoben, es sei denn, das neue Recht ist für die Bewerber das Günstigere. Bei allen
-übrigen im Zeitpunkt des Inkrafttretens der Revision vom 31. Oktober 2005 hängigen Gesuchen um Erteilung des Landrechts werden die Gebühren nach dem neuen
-Recht festgelegt.
-
-Übergangsbestimmung
-
-2
-
-Die Standeskommission hebt den Art. 17a dieser Verordnung nach dessen Vollzug
-auf.
 Art. 18
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006).
+1 Eingefügt durch GrRB vom 31. Oktober 2005 (Inkrafttreten: 1. Januar 2006). Aufgehoben durch StKB
+vom 13. August 2007.
 
 Inkrafttreten
