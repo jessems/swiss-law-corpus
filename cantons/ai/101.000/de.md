@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2007-04-29"
-source: "https://www.lexfind.ch/tolv/4189/de"
+version: "2007-08-13"
+source: "https://www.lexfind.ch/tolv/4190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ III 17);
 27. April 1941 (Art. 27, 38, 39, 40, 41, 42 und 43), Gewährleistungsbeschluss vom 30. September
 1941 (BBl 1941 505);
 28. April 1946 (Art. 18), Gewährleistungsbeschluss vom 28. Juni 1946 (BBl 1946 II 704);
-24. April 1949 (Art. 6, 28, 33, 38, 39, 40, 41, 42, 43, 44 und 45), Gewährleistungsbeschluss vom
+24. April 1949 (Art. 6, 28, 30, 33, 38, 39, 40, 41, 42, 43, 44 und 45), Gewährleistungsbeschluss vom
 29. September 1949 (BBl 1949 II 587, 353);
 24. April 1960 (Art. 4), Gewährleistungsbeschluss vom 29. Juni 1960 (BBl 1960 II 4, 224);
 24. April 1966 (Art. 1 und 7), Gewährleistungsbeschluss vom 6. Oktober 1966 (BBl 1966 II 471, 325);
@@ -50,7 +50,6 @@ III 854, 1153);
 765, 1150);
 27. April 1986 (Art. 40 und 43), Gewährleistungsbeschluss vom 18. Juni 1987 (BBl 1987 I 1, 1987 II
 964);
-30. April 1991 (Art. 30)
 26. April 1992 (Art. 7ter, 16, 30 und 40), Gewährleistungsbeschluss vom 14. Dezember 1993 (BBl
 1993 II 180; 1993 IV 599);
 25. April 1993 (Art. 13, 21 und Üb.), Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1993 IV 465;
@@ -61,6 +60,7 @@ III 854, 1153);
 März 2001 (BBl 2001 1374);
 30. April 2000 (Art. 2 Abs. 3), Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374);
 29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
+28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
@@ -100,14 +100,13 @@ Die Freiheit des Handels, des Verkehrs und der Gewerbe ist nach Inhalt der einsc
 Das Lotteriemonopol steht, soweit es nicht von Bundesrechts wegen eingeschränkt
 ist, dem Kanton zu.
 
-28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
 27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
 2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) BBl 2005 2355);
 25. April 2004 (Art. 12 Abs. 1, Art. 47 Abs. 2), Gewährleistungsbeschluss vom 14. März 2005 (BBl
 2005 2355);
 24. April 2005 (Art. 29bis, 33, 39 und Üb.), Gewährleistungsbeschluss vom 12 Juni 2006 (BBl 2006
 6127);
-30. April 2006 (Art. 30 Abs. 9).
+30. April 2006 (Art. 30 Abs. 9), Gewährleistungsbeschluss vom 18. Juni 2007 (BBI 2007 4933);
 29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3).
 1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
@@ -595,10 +594,10 @@ auf;
 – Verwandte in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
 –
 
-1 Ergänzt (Abs. 8) durch LdsgB vom 24. April 1949. Abgeändert (Abs. 9) durch LdsgB vom 26. April
-1992. Ergänzt (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert
-(Abs. 8) durch LdsgB vom 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1, 3 und 7
-- 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007.
+1 Abgeändert (Abs. 9 -11) durch LdsgB vom 24. April 1949. Abgeändert (Abs. 9) durch LdsgB vom 26.
+April 1992. Ergänzt (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 8) durch LdsgB vom 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1, 3
+und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vom 30. April 2006
+(Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
@@ -880,20 +879,8 @@ allgemeinverbindlichem Inhalt sind in die Gesetzessammlung aufzunehmen. Sie
 gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
 Art. 2 2
 Art. 3 3
-1
-
-Für ausscheidende Mitglieder der Bezirksgerichte findet keine Ersatzwahl statt, bis
-die Anzahl gemäss Art. 33 Abs. 3 im Bezirk unterschritten wird.
-2
-
-Der Präsident des Bezirksgerichtes Oberegg sowie der Präsident und der Vizepräsident des Bezirksgerichtes Appenzell werden mit dem Amtsantritt des im Jahre
-2005 gewählten Präsidenten zu dessen Stellvertretern bis zur nächsten ordentlichen
-Konstituierung.
-3
-
-Die Standeskommission hebt diesen Artikel nach dessen Vollzug auf.
 
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
 27. April 2003.
 2 Aufgehoben durch LdsgB vom 27. April 2003.
-3 Angefügt durch LdsgB vom 24. April 2005.
+3 Angefügt durch LdsgB vom 24. April 2005. Aufgehoben durch StKB vom 13. August 2007.
