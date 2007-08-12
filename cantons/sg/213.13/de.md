@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.13"
 title: "Schulzahnpflegeverordnung"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/77689/de"
+version: "2007-08-13"
+source: "https://www.lexfind.ch/tolv/77690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15602"
 format: "pdf"
 ---
@@ -223,30 +223,28 @@ b) Behandlungskosten
 Art. 32bis.31
 1
 Die Eltern tragen die Behandlungskosten.
-2
-Der Schulzahnarzt stellt den Eltern Rechnung. Schulgemeinde und
-Schulzahnarzt können eine abweichende Regelung treffen.
-2. Vorfinanzierung durch die Schulgemeinde
+2. Übernahme der Behandlungskosten durch die Schulgemeinde
 Art. 32ter.32
 1
-Die Schulgemeinde bezahlt die Behandlungskosten, wenn:
-a) der Schulzahnarzt eine unbezahlte Rechnung nach zweimaliger erfolgloser
-Mahnung der Schulgemeinde übermittelt hat;
-b) die Schulgemeinde mit dem Schulzahnarzt eine entsprechende Regelung
-getroffen hat. Mit der Bezahlung tritt die Schulgemeinde in die
-Rechtsstellung des Schulzahnarztes ein.
-3. Rückvergütung durch die Eltern
-Art. 33.33
-1
-Die Eltern vergüten der Schulgemeinde die Behandlungskosten zurück.
-2 Die Schulgemeinde kann auf eine Rückvergütung ganz oder teilweise
-verzichten. Vorbehalten bleiben die Vorschriften über den Finanzausgleich.
+Die Schulgemeinde erteilt den Eltern für die Behandlung Kostengutsprache,
+wenn:
+a) die Eltern das Gesuch um Kostengutsprache vor Beginn der Behandlung
+stellen;
+b) die Eltern nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln für
+die Behandlungskosten aufkommen können;
+c) ein Schulzahnarzt sie durchführt.
+2
+Für die Übernahme der Behandlungskosten durch die Schulgemeinde und
+die Rückerstattung gelten die Bestimmungen des Sozialhilfegesetzes vom
+27. September 199833 sachgemäss.
+Art. 33.34
 
 VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 34.
-1 Die Verordnung über die Schulzahnpflege in der Volksschule vom 24. April
-195634 wird aufgehoben.
+1
+Die Verordnung über die Schulzahnpflege in der Volksschule vom 24. April
+195635 wird aufgehoben.
 Vollzugsbeginn
 Art. 35.
 1
@@ -255,7 +253,7 @@ Diese Verordnung wird ab Beginn des Schuljahres 1982/83 angewendet.
 1 nGS 17-2. Im Amtlichen Schulblatt veröffentlicht am 15. Februar 1982,
 SchBl 1982, Nr. 2; in Vollzug ab Beginn des Schuljahres 1982/83. Geändert
 durch Nachtrag vom 13. November 1995, nGS 30-111; II. Nachtrag vom
-31. Mai 2005, nGS 40-54.
+31. Mai 2005, nGS 40-54; III. Nachtrag vom 15. Mai 2007, nGS 42-86.
 2 sGS 311.1.
 3 Art. 5 ff. KGG, sGS 212.1.
 4 Fassung gemäss II. Nachtrag.
@@ -280,9 +278,9 @@ durch Nachtrag vom 13. November 1995, nGS 30-111; II. Nachtrag vom
 23 Fassung gemäss II. Nachtrag.
 24 Fassung gemäss II. Nachtrag.
 25 Fassung gemäss II. Nachtrag.
+26 Aufgehoben durch II. Nachtrag.
+27 RRB über den Schulzahnpflegetarif, sGS 213.131.
 
-26
-27
 28
 29
 30
@@ -290,13 +288,13 @@ durch Nachtrag vom 13. November 1995, nGS 30-111; II. Nachtrag vom
 32
 33
 34
+35
 
 Aufgehoben durch II. Nachtrag.
-RRB über den Schulzahnpflegetarif, sGS 213.131.
-Aufgehoben durch II. Nachtrag.
 Aufgehoben durch II. Nachtrag.
 Fassung gemäss II. Nachtrag.
-Eingefügt durch II. Nachtrag.
-Eingefügt durch II. Nachtrag.
-Fassung gemäss II. Nachtrag.
+Fassung gemäss III. Nachtrag.
+Fassung gemäss III. Nachtrag.
+sGS 381.1.
+Aufgehoben durch III. Nachtrag.
 nGS 1, 12 (sGS 213.13).
