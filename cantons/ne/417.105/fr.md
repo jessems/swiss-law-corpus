@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.105"
 title: "Règlement du sport scolaire facultatif"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53177/fr"
+version: "2007-08-15"
+source: "https://www.lexfind.ch/tolv/53179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10002"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du sport scolaire facultatif
 
 Etat au
-24 mai 2006
+15 août 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'éducation physique et les sports, du 27 février 19731);
@@ -108,11 +108,8 @@ activités de sport scolaire facultatif sont organisées.
 
 Assuranceaccidents
 
-Art. 9 1L'école est tenue d'assurer, à ses frais, les moniteurs et les
+Art. 93) L'école est tenue d'assurer, à ses frais, les moniteurs et les
 monitrices.
-2
-
-L'élève est assuré par l'assurance scolaire contre les accidents.
 
 Frais
 
@@ -152,11 +149,7 @@ Les subventions cantonales sont versées chaque années après la fin de
 l'année scolaire, sur la base des décomptes présentés.
 Directives
 
-Art. 13 Le département édicte les directives nécessaires. Ces directives
-décident en particulier:
-– du choix des disciplines;
-– de l'organisation;
-– de l'administration.
+Art. 134)
 
 Abrogation de
 textes
@@ -167,16 +160,15 @@ contraires.
 Entrée en vigueur
 
 Art. 15 Le présent règlement entre en vigueur le 1er janvier 1988.
+Art. 165) Le département est chargé de l'application du présent règlement qui
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+3)
+4)
+5)
 
 2
 
-417.105
-Art. 163) Le département est chargé de l'application du présent règlement qui
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3)
-
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+Abrogé par A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
