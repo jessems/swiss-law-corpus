@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/53051/fr"
+version: "2007-08-15"
+source: "https://www.lexfind.ch/tolv/53052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-er
-1 juillet 2005
+15 août 2007
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -60,12 +59,13 @@ Armoiries du
 canton
 
 Art. 3 Les armoiries du canton sont:
-Tiercé en pal de sinople, d’argent et de gueules,
-une croisette du second au canton senestre du chef.
 
 Langue officielle
 
 Art. 4 La langue officielle du canton est le français.
+
+Tiercé en pal de sinople, d’argent et de gueules,
+une croisette du second au canton senestre du chef.
 
 Tâches de l'Etat et Art. 5
 des communes
@@ -190,6 +190,7 @@ La liberté personnelle est garantie.
 
 Sont en particulier garantis le droit à la vie, le droit à l'intégrité physique,
 mentale et psychique, ainsi que la liberté de mouvement.
+
 Droit au respect de Art. 11 1Toute personne a droit au respect de sa vie privée et familiale, de
 la vie privée et
 son domicile, de sa correspondance et de ses télécommunications.
@@ -335,12 +336,19 @@ La propriété est garantie.
 
 En cas d'expropriation ou de restriction de la propriété équivalant à une
 expropriation, une pleine indemnité est due.
+1
+
 Liberté
 économique
 
 Art. 26
 
-1
+Liberté syndicale
+
+Art. 27 1Les travailleuses et les travailleurs, les employeuses et les
+employeurs, ainsi que leurs organisations, ont le droit de se syndiquer pour
+défendre leurs intérêts, de créer des associations et d'y adhérer. Ils ne peuvent
+pas y être contraints.
 
 La liberté économique est garantie.
 
@@ -348,12 +356,7 @@ La liberté économique est garantie.
 
 Sont en particulier garantis le libre choix de la profession et de l'emploi ainsi
 que le libre exercice de l'activité économique.
-Liberté syndicale
 
-Art. 27 1Les travailleuses et les travailleurs, les employeuses et les
-employeurs, ainsi que leurs organisations, ont le droit de se syndiquer pour
-défendre leurs intérêts, de créer des associations et d'y adhérer. Ils ne peuvent
-pas y être contraints.
 2
 
 Les conflits collectifs de travail sont, autant que possible, réglés par la
@@ -552,7 +555,7 @@ députation au Conseil national suisse. Sont réservées les élections
 complémentaires pour le cas de vacance pendant la période de quatre ans.
 Initiative populaire
 
-Art. 40 1L’initiative populaire appartient à 6000 électrices ou électeurs, dont
+Art. 401) 1L’initiative populaire appartient à 4500 électrices ou électeurs, dont
 les signatures doivent être réunies dans un délai de six mois.
 2
 
@@ -577,10 +580,15 @@ ses membres.
 Référendum
 populaire facultatif
 
-Art. 42 1La faculté de demander le vote populaire appartient à 4500 électrices
-ou électeurs, dont les signatures doivent être réunies dans un délai de
-quarante jours à compter de la publication de l’acte attaqué.
+Art. 422) 1La faculté de demander le vote populaire appartient à 4500
+électrices ou électeurs, dont les signatures doivent être réunies dans un délai
+de nonante jours à compter de la publication de l'acte attaqué.
 2
+
+La demande de vote populaire doit faire l'objet d'une annonce préalable dans
+les vingt jours à compter de la publication de l'acte attaqué; la loi règle la
+procédure d’annonce.
+3
 
 La demande de vote populaire peut avoir pour objet un acte du Grand Conseil
 parmi les suivants:
@@ -595,17 +603,24 @@ le contenu équivaut à l'un des actes mentionnés aux lettres a et b du
 présent alinéa;
 f) les décrets d’approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
-g) d’autres actes du Grand Conseil, si trente-cinq de ses membres en décident
-ainsi.
-3
+1)
+2)
 
-Sont toutefois exclus du référendum le budget, les comptes, les élections,
-l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de
-procédure.
+Modifié par D accepté en votation popuiaire le 17 juin 2007, promulgué le 15 août 2007 (FO
+2007 N° 60)
+Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO
+2007 N° 60)
 
 7
 
 101
+g) d’autres actes du Grand Conseil, si trente-cinq de ses membres en décident
+ainsi.
+4
+
+Sont toutefois exclus du référendum le budget, les comptes, les élections,
+l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de
+procédure.
 Clause d’urgence
 
 Art. 43 1Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être
@@ -673,6 +688,10 @@ d’incompatibilité
 Art. 48 1Nul ne peut être membre simultanément du Grand Conseil, du
 Conseil d’Etat ou d’une autorité judiciaire. Toutefois, les membres non
 permanents d'une autorité judiciaire peuvent être membres du Grand Conseil.
+
+8
+
+101
 2
 
 Les membres du personnel de l’administration cantonale ne peuvent être
@@ -683,9 +702,6 @@ personnel qui disposent d'un pouvoir décisionnel ou de police, du personnel
 des autorités judiciaires et des services du Grand Conseil, ainsi que des
 collaboratrices et des collaborateurs de l’entourage immédiat du Conseil d’Etat
 et de la chancellerie d’Etat; la loi définit ces catégories.
-8
-
-101
 3
 
 La loi peut prévoir d’autres cas d’incompatibilité.
@@ -753,6 +769,9 @@ Législation
 
 Art. 55 Le Grand Conseil adopte les lois.
 
+9
+
+101
 Traités
 
 Art. 56 1Le Grand Conseil approuve les traités internationaux et les traités
@@ -762,13 +781,9 @@ d’Etat.
 
 Il peut inviter le Conseil d'Etat à engager des négociations en vue de la
 conclusion d'un traité, ainsi qu'à dénoncer un traité existant.
-
-9
-
-101
 Finances
 
-Art. 571) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
+Art. 573) 1Le Grand Conseil arrête le budget et approuve les comptes. Il
 autorise le recours à l’emprunt et fixe la limite de l’endettement.
 2
 
@@ -824,6 +839,15 @@ f) décrète l’amnistie et accorde la grâce;
 g) tranche les conflits de compétence qui surgissent entre les autorités
 cantonales;
 h) exerce les autres compétences que lui attribuent les lois.
+
+3)
+
+10
+
+Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO
+2005 N°34)
+
+101
 2
 
 Il assume en outre les tâches qui incombent à l'Etat et qui ne sont pas
@@ -834,14 +858,6 @@ Sessions
 
 Art. 62 1Le Grand Conseil se réunit de plein droit quatre fois par an. La loi
 peut prévoir d’autres sessions.
-
-1)
-
-10
-
-Accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005
-
-101
 2
 
 Le Grand Conseil se réunit également à la demande de trente-cinq de ses
@@ -912,7 +928,9 @@ Art. 69
 1
 
 Le Conseil d’Etat prépare, en règle générale, les projets de lois.
+11
 
+101
 2
 
 Il édicte des ordonnances dans le cadre de la Constitution et des lois.
@@ -925,10 +943,6 @@ et les traités intercantonaux.
 
 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou un traité
 approuvé par le Grand Conseil n’en dispose autrement.
-
-11
-
-101
 3
 
 Le Conseil d'Etat informe en temps utile le Grand Conseil de ses intentions en
@@ -986,16 +1000,18 @@ C. Organisation
 Autonomie du
 Conseil d’Etat
 
+12
+
 Art. 76
+2
 
 1
 
 Le Conseil d’Etat s’organise de manière autonome.
 
-2
-
 Il élit chaque année sa présidente ou son président.
 
+101
 Administration
 cantonale et
 système
@@ -1015,10 +1031,6 @@ Conseil d’Etat dirige un ou plusieurs départements.
 
 Le Conseil d’Etat nomme le personnel de l’administration, qui est soumis à
 ses instructions et à sa surveillance.
-
-12
-
-101
 Chancellerie d’Etat Art. 78
 
 La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses
@@ -1096,6 +1108,9 @@ l’ordre judiciaire
 
 Art. 84 1Les magistrats de l’ordre judiciaire sont élus pour une période de six
 ans. Ils sont rééligibles.
+13
+
+101
 2
 
 Dans l’exercice de leur charge, les juges doivent se comporter de manière
@@ -1108,9 +1123,6 @@ jugements
 Art. 85 Les audiences des tribunaux sont publiques. Les jugements doivent
 être motivés par écrit. La loi règle les exceptions.
 
-13
-
-101
 Droit applicable
 
 Art. 86 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils
@@ -1160,6 +1172,12 @@ territoire
 
 Art. 90
 
+Garantie de
+l’existence des
+communes
+
+Art. 91
+
 1
 
 La loi fixe le nombre des communes et les énumère.
@@ -1168,12 +1186,6 @@ La loi fixe le nombre des communes et les énumère.
 
 Le territoire de chaque commune est défini conformément aux actes
 cadastraux.
-Garantie de
-l’existence des
-communes
-
-Art. 91
-
 1
 
 L’existence des communes et leur territoire sont garantis.
@@ -1196,28 +1208,23 @@ syndicats ou d’autres types de regroupements.
 
 La collaboration peut être imposée dans certains domaines, lorsqu’elle est
 nécessaire à l'accomplissement des tâches des communes.
+
+14
+
+101
 3
 
 Dans son fonctionnement, la collaboration intercommunale doit ménager les
 procédures démocratiques.
+1
+
 Pouvoir fiscal et
 péréquation
 financière
 intercommunale
 
-14
-
 Art. 93
-2
 
-1
-
-Le pouvoir fiscal des communes est déterminé par la loi.
-
-La loi institue une péréquation financière qui atténue l’inégalité des capacités
-financières des communes.
-
-101
 Garantie de
 l’autonomie des
 communes
@@ -1229,6 +1236,14 @@ Organisation
 
 Art. 95 1Chaque commune a un Conseil général, qui est l’autorité législative,
 et un Conseil communal, qui est l’autorité exécutive.
+
+Le pouvoir fiscal des communes est déterminé par la loi.
+
+2
+
+La loi institue une péréquation financière qui atténue l’inégalité des capacités
+financières des communes.
+
 2
 
 Les deux Conseils sont élus pour quatre ans.
@@ -1294,6 +1309,9 @@ Eglises reconnues demandent à leurs membres.
 
 Les services que les Eglises reconnues rendent à la collectivité donnent lieu à
 une participation financière de l'Etat ou des communes.
+15
+
+101
 4
 
 Les Eglises reconnues sont exemptes d'impôts sur les biens affectés à leurs
@@ -1302,9 +1320,6 @@ activités religieuses et aux services qu'elles rendent à la collectivité.
 
 L’Etat peut passer des concordats avec les Eglises reconnues.
 
-15
-
-101
 Autres
 communautés
 religieuses
@@ -1384,11 +1399,11 @@ Abrogations
 
 Art. 105 Sont abrogés:
 a) la Constitution de la République et Canton de Neuchâtel, du 21 novembre
-18582);
-b) le décret concernant les couleurs cantonales, du 11 avril 18483);
+18584);
+b) le décret concernant les couleurs cantonales, du 11 avril 18485);
 c) le décret constitutionnel concernant l'application de la loi fédérale sur
 l'utilisation pacifique de l'énergie atomique et la protection contre les
-radiations, du 29 janvier 19794).
+radiations, du 29 janvier 19796).
 
 Adaptations
 formelles
@@ -1422,9 +1437,9 @@ Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en
 vigueur est fixée au 1er janvier 2002.
 
-2)
-3)
 4)
+5)
+6)
 
 RLN I 6
 RLN I 28
