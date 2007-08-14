@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.1"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/415.415.1-054.html"
+version: "2007-08-15"
+source: "https://zh.odat.ch/cc/415.415.1-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,12 +50,12 @@ Das Lehrangebot ist auf den Studienbeginn im Wintersemester ausgerichtet.
 
 <sup>3</sup> Die Zulassung zu einem Modul kann von der Erfüllung von Vorbedingungen abhängig gemacht werden.
 
-###### § 6 Modultypen
+###### § 6[^2] Modultypen
 
 Es wird unterschieden zwischen
 
 - Pflichtmodul: Modul, das für alle Studierenden eines Studiengangs obligatorisch ist.
-- Wahlpflichtmodul: Modul, das aus einer vorgegebenen Liste auszuwählen ist.
+- Wahlpflichtmodul: Modul, das aus einer vorgegebenen Liste (Wahlpflichtpool) auszuwählen ist.
 - Wahlmodul: Modul, das aus dem gesamten Angebot der Universität frei wählbar ist.
 
 ###### § 7 Modulverantwortliche
@@ -132,7 +132,7 @@ Im Bachelor-Studiengang werden den Studierenden Grundlagenwissen und die Fähigk
 
 ###### § 17 Zulassung zum Bachelor-Studiengang
 
-<sup>1</sup> Für die Zulassung zum Bachelor-Studiengang ist das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^2] massgebend.
+<sup>1</sup> Für die Zulassung zum Bachelor-Studiengang ist das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^3] massgebend.
 
 <sup>2</sup> § 49 Abs. 3 bleibt vorbehalten.
 
@@ -155,10 +155,10 @@ Der Bachelorgrad wird verliehen, wenn nach Massgabe der Studienordnung 180 Kredi
 
 <sup>2</sup> Gestützt auf bilaterale Vereinbarungen können die Fakultät und die Partnerfakultät für einen Master-Studiengang je einen oder einen gemeinsamen Mastertitel verleihen (Doppelmaster oder gemeinsamer Master).
 
-<sup>3</sup> Der Master of Law kann entweder ohne oder mit einer der folgenden Spezifikationen abgelegt werden:
+<sup>3</sup> Der Master of Law kann entweder ohne oder mit einer der folgenden Spezifikationen abgelegt werden:[^2]
 
 - Rechtspraxis (Legal Practice),
-- Wirtschaftsrecht (Business and Economic Law),
+- Wirtschaftsrecht (Business Law),
 - Recht und Staat (Public Law).
 
 <sup>4</sup> Alle Titel werden mit dem Zusatz «Universität Zürich (UZH)» bzw. «University of Zurich (UZH)» gekennzeichnet.
@@ -176,7 +176,7 @@ In den Master-Studiengängen werden den Studierenden eine vertiefte wissenschaft
 
 <sup>2</sup> Die Studienordnungen können die Zulassung zu den Master-Studiengängen mit Spezifikation und/oder deren Abschluss von besonderen Qualifikationen abhängig machen.
 
-<sup>3</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 und 2 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz[^3].
+<sup>3</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 und 2 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz[^4].
 
 ###### § 23 Weitere Zulassungsmöglichkeiten zu den Master-Studiengängen
 
@@ -192,7 +192,7 @@ Die Master-Studiengänge setzen sich in der Regel aus Wahlpflicht- und Wahlmodul
 
 <sup>1</sup> Der Mastergrad wird verliehen, wenn nach Massgabe der Studienordnung 90 Kreditpunkte erworben worden sind, davon mindestens 60 an der Universität Zürich.
 
-<sup>2</sup> Der Doppelmaster oder der gemeinsame Master wird verliehen, wenn insgesamt 120 Kreditpunkte erworben worden sind, mindestens je 54 an der Universität Zürich und an der auswärtigen Rechtsfakultät.
+<sup>2</sup> Der Doppelmaster oder der gemeinsame Master wird verliehen, wenn insgesamt 90 oder 120 Kreditpunkte erworben worden sind, mindestens je 30 bzw. je 54 an der Universität Zürich und an der auswärtigen Rechtsfakultät.[^2]
 
 # 3. Teil: Prüfungen und andere Leistungsnachweise
 
@@ -259,15 +259,23 @@ Die Master-Studiengänge setzen sich in der Regel aus Wahlpflicht- und Wahlmodul
 
 <sup>2</sup> In Zweifelsfällen entscheidet die Dekanin oder der Dekan.
 
-###### § 32 Wiederholung und Substitution
+###### § 32[^2] Wiederholung und Substitution
 
-<sup>1</sup> Bestandene Modulprüfungen können nicht wiederholt werden.
+<sup>1</sup> Bestandene Modulprüfungen gemäss § 26 Abs. 2 lit. a können nicht wiederholt werden.
 
-<sup>2</sup> Nicht bestandene Prüfungen in Pflichtmodulen können einmal wiederholt werden.
+<sup>2</sup> Jeder als ungenügend bewertete Leistungsnachweis gilt als Fehlversuch.
 
-<sup>3</sup> Die Modulprüfungen in den Wahlpflicht- und Wahlmodulen können entweder einmal wiederholt oder durch den Leistungsnachweis in einem anderen Modul substituiert werden. Andere Leistungsnachweise können nur substituiert werden.
+<sup>3</sup> Nicht bestandene Modulprüfungen können unter Einhaltung der Anzahl zulässiger Fehlversuche höchstens zweimal wiederholt werden.
 
-<sup>4</sup> Jeder als ungenügend bewertete Leistungsnachweis gilt als Fehlversuch. In der Aufbaustufe des Bachelor-Studiengangs sind in den Wahlpflicht- und Wahlmodulen insgesamt maximal acht, in den Master-Studiengängen in den Wahlpflicht- und Wahlmodulen insgesamt maximal vier Fehlversuche gestattet. Nicht bestandene Fallbearbeitungen gelten nicht als Fehlversuch.
+<sup>4</sup> Nicht bestandene Wahlpflichtmodule können unter Einhaltung der Anzahl zulässiger Fehlversuche durch andere Module des gleichen Wahlpflichtpools substituiert werden.
+
+<sup>5</sup> Nicht bestandene Wahlmodule können unter Einhaltung der Anzahl zulässiger Fehlversuche durch andere Wahlmodule substituiert werden.
+
+<sup>6</sup> Andere Leistungsnachweise gemäss § 26 Abs. 2 lit. b können nur substituiert werden. Substitution ist unter Einhaltung der Anzahl zulässiger Fehlversuche uneingeschränkt möglich.
+
+<sup>7</sup> Die Anzahl der erlaubten Fehlversuche in der Assessment- und Aufbaustufe sowie in den Masterstudiengängen wird in den Studienordnungen festgelegt. Sie entspricht der Anzahl Modulprüfungen gemäss § 26 Abs. 2 lit. a der betreffenden Stufe.
+
+<sup>8</sup> Fehlversuche bei Wahlmodulen aus nicht juristischen Fakultäten sowie Fallbearbeitungen werden bei der Berechnung der Anzahl zulässiger Fehlversuche nicht berücksichtigt.
 
 ###### § 33 Überzählige Kreditpunkte
 
@@ -289,9 +297,9 @@ Die Master-Studiengänge setzen sich in der Regel aus Wahlpflicht- und Wahlmodul
 
 Bei mündlichen Prüfungen ist eine Beisitzerin oder ein Beisitzer anwesend, die oder der mindestens einen akademischen Abschluss auf Stufe Lizenziat oder Master besitzt.
 
-###### § 36 Dauer
+###### § 36[^2] Dauer
 
-Schriftliche Modulprüfungen dauern zwei bis drei Stunden, mündliche mindestens 15 Minuten.
+Die Dauer der Modulprüfungen wird in den entsprechenden Studienordnungen geregelt.
 
 ###### § 37 Prüfungstermine
 
@@ -301,27 +309,17 @@ Schriftliche Modulprüfungen dauern zwei bis drei Stunden, mündliche mindestens
 
 <sup>3</sup> Für einzelne Module, insbesondere Blockkurse, sind zeitliche Ausnahmen möglich.
 
-###### § 38 Verfahren bei Misserfolg
+###### § 38[^2] Verfahren bei Misserfolg
 
-<sup>1</sup> Wer eine Prüfung in einem Pflichtmodul nicht bestanden hat, erhält mit dem Prüfungsbescheid die Einladung zur Repetition für den nächsten Prüfungstermin. Er oder sie gilt automatisch als angemeldet.
+Wer eine Modulprüfung nicht bestanden hat, kann den Termin für die Wiederholungs- oder Substitutionsprüfung wählen und muss sich dafür selbst anmelden.
 
-<sup>2</sup> Bei Wahlpflicht- und Wahlmodulen wird die Einladung zur Repetition verbunden mit dem Hinweis auf das Wahlrecht, entweder die Prüfung zu wiederholen oder auf die Repetition zu verzichten und ein anderes Modul zu wählen.
+###### § 39[^2] Assessmentprüfungen im Besonderen
 
-<sup>3</sup> Die Repetitionsprüfung gilt bei Wahlpflicht- und Wahlmodulen als gewählt, sofern sich die Kandidatin oder der Kandidat nicht bis zu einem von der Fakultät bestimmten Zeitpunkt für den Verzicht auf die Repetition entscheidet.
+<sup>1</sup> Die Modulprüfungen der Assessmentstufe können nur im Block absolviert werden.
 
-<sup>4</sup> Entscheidet sich die Kandidatin oder der Kandidat für die Repetitionsprüfung und meldet sie oder er sich von der Prüfung in der nächsten Prüfungsperiode ab, so gilt sie oder er automatisch für die Wiederholungsprüfung im übernächsten Semester als angemeldet. Eine erneute Abmeldung ist nicht zulässig, unter Vorbehalt von § 28 Abs. 4.
+<sup>2</sup> Sie müssen vor dem Eintritt in die Aufbaustufe abgelegt werden.
 
-<sup>5</sup> Abs. 4 gilt auch für Prüfungen in Pflichtmodulen unter Vorbehalt von § 39.
-
-###### § 39 Assessmentprüfungen im Besonderen
-
-<sup>1</sup> Die Modulprüfungen der Assessmentstufe nach dem 1. und 2. Semester können nur im Block absolviert werden.
-
-<sup>2</sup> Nicht bestandene Pflichtmodulprüfungen können einmal wiederholt werden. Bei den Wahlpflichtmodulen dürfen die Studierenden entweder die Modulprüfung einmal repetieren oder einmal ein anderes Modul wählen. Ein ersatzweise gewähltes Modul kann nicht repetiert werden.
-
-<sup>3</sup> Die Wiederholungs- und Ersatzprüfungen finden zwingend in der nächsten Prüfungsperiode im Block statt. Vorbehalten bleibt § 28 Abs. 4.
-
-<sup>4</sup> Das Studium kann fortgesetzt, aber nicht abgeschlossen werden, bevor nicht bestandene Assessmentprüfungen erfolgreich wiederholt oder substituiert worden sind.
+<sup>3</sup> Das Studium kann fortgesetzt, aber nicht abgeschlossen werden, bevor nicht bestandene Assessmentprüfungen erfolgreich wiederholt oder substituiert worden sind.
 
 ## 3. Abschnitt: Andere Leistungsnachweise
 
@@ -333,7 +331,7 @@ Die Modulverantwortlichen sind zuständig für die Leistungsnachweise bei Module
 
 <sup>1</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Frist einmalig überarbeitet werden können.
 
-<sup>2</sup> Bei ungenügenden Leistungsnachweisen gilt § 32 Abs. 3 und 4.
+<sup>2</sup> Bei ungenügenden Leistungsnachweisen gilt § 32.[^2]
 
 ###### § 42 Fallbearbeitungen
 
@@ -373,25 +371,25 @@ Wird ein derartiges Verhalten nachträglich aufgedeckt, so kann die Fakultät ei
 
 <sup>2</sup> Die Erteilung des Bachelor- bzw. des Mastergrades sowie endgültige Abweisungen erfolgen durch Beschluss der Fakultätsversammlung.
 
+<sup>3</sup> Der Beschluss der Fakultätsversammlung unterliegt dem Rekurs.[^5]
+
 ###### § 48 Mitteilung der Studienresultate und Einsprache
 
 <sup>1</sup> Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten Noten (Kreditpunktejournal, Transcript of records).
 
-<sup>2</sup> Die Mitteilung unterliegt bezüglich der neuen Leistungsausweise der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert 30 Tagen dem Dekanat einzureichen.
+<sup>2</sup> Die Mitteilung unterliegt bezüglich der neuen Leistungsnachweise der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert 30 Tagen dem Dekanat einzureichen.6
 
 <sup>3</sup> Der Einspracheentscheid des Fakultätsvorstands unterliegt dem Rekurs.
 
-###### § 49 Endgültige Abweisung
+###### § 49[^2] Endgültige Abweisung
 
-<sup>1</sup> Wer bei einem Pflichtmodul die Wiederholungsprüfung oder im Rahmen der Assessmentprüfung bei einem Wahlpflichtmodul eine Wiederholungs- oder Ersatzprüfung nicht besteht, wird endgültig abgewiesen.
+<sup>1</sup> Wer bei einem Pflichtmodul die zweite Wiederholungsprüfung nicht besteht oder wer die gestützt auf § 32 Abs. 7 zulässige Anzahl Fehlversuche überschreitet, wird endgültig abgewiesen.
 
-<sup>2</sup> Wer bei Wahlpflicht- und Wahlmodulprüfungen oder bei anderen Leistungsnachweisen die maximal zulässige Anzahl Fehlversuche überschreitet, wird endgültig abgewiesen.
+<sup>2</sup> Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen schweizerischen Rechtsfakultät endgültig abgewiesen worden ist, wird nicht mehr zum Studium der Rechtswissenschaft zugelassen.
 
-<sup>3</sup> Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen schweizerischen Rechtsfakultät endgültig abgewiesen worden ist, wird nicht mehr zum Studium der Rechtswissenschaft zugelassen.
+<sup>3</sup> Vorbehalten bleibt eine allenfalls abweichende Regelung in einer Vereinbarung zwischen den schweizerischen Rechtsfakultäten.
 
-<sup>4</sup> Vorbehalten bleibt eine allenfalls abweichende Regelung in einer Vereinbarung zwischen den schweizerischen Rechtsfakultäten.
-
-<sup>5</sup> Bei endgültigen Abweisungen von ausländischen Rechtsfakultäten entscheidet die Dekanin oder der Dekan.
+<sup>4</sup> Bei endgültigen Abweisungen von ausländischen Rechtsfakultäten entscheidet die Dekanin oder der Dekan.
 
 # 4. Teil: Diplome
 
@@ -421,13 +419,13 @@ Vorzügliche und sehr gute Gesamtleistungen beim Bachelor und beim Master werden
 
 <sup>2</sup> Sie tragen die Unterschriften der Dekanin bzw. des Dekans und der Rektorin bzw. des Rektors sowie die Siegel der Universität und der Fakultät.
 
-###### § 54 Inhalt
+###### § 54[^2] Inhalt
 
-Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote, die ECTS-Note sowie das Prädikat.
+Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote sowie gegebenenfalls das Prädikat.
 
 ###### § 55 Diplomzusatz und Notenblatt
 
-<sup>1</sup> Zu jedem Diplom wird ein Diplomzusatz mit Angaben über den Studiengang (Diploma Supplement) sowie ein Notenblatt (Academic record) in deutscher und englischer Sprache ausgestellt.
+<sup>1</sup> Zu jedem Diplom werden ein Diplomzusatz mit Angaben über den Studiengang (Diploma Supplement) sowie ein Notenblatt (Academic Record) ausgestellt.[^2]
 
 <sup>2</sup> Das Notenblatt enthält die Liste sämtlicher im betreffenden Studiengang absolvierten Module sowie Bewertung und Titel der benoteten schriftlichen Arbeiten. Bei Leistungsnachweisen, die nicht an der Universität Zürich erworben worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
 
@@ -437,11 +435,15 @@ Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote, die ECTS-Note
 
 <sup>1</sup> Die vorliegende Rahmenordnung tritt am 1. September 2006 (Beginn Wintersemester 2006/07) in Kraft.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt wird die Promotionsordnung vom 30. August 1994[^4] aufgehoben. Davon ausgenommen sind die Bestimmungen über das Doktorat. Vorbehalten bleibt überdies § 57.
+<sup>2</sup> Auf den gleichen Zeitpunkt wird die Promotionsordnung vom 30. August 1994[^6] aufgehoben. Davon ausgenommen sind die Bestimmungen über das Doktorat. Vorbehalten bleibt überdies § 57.
+
+<sup>3</sup> Die Änderungen der Rahmenordnung vom 25. Juni 2007 treten auf den 15. August 2007 in Kraft.[^5]
+
+<sup>4</sup> Sie gelten auch für Studierende, welche im Studienjahr 2006/2007 in den Bachelor-Studiengang eingeschrieben waren, in Bezug auf die noch nicht abgelegten Prüfungen.[^5]
 
 ###### § 57 Prüfungen nach alter Ordnung
 
-<sup>1</sup> Soweit Prüfungen nach diesem Datum noch nach alter Ordnung stattfinden, sind die Bestimmungen der Promotionsordnung vom 30. August 1994[^4] auf sie anwendbar.
+<sup>1</sup> Soweit Prüfungen nach diesem Datum noch nach alter Ordnung stattfinden, sind die Bestimmungen der Promotionsordnung vom 30. August 1994[^6] auf sie anwendbar.
 
 <sup>2</sup> Der erste Teil der Lizenziatsprüfung nach alter Ordnung findet letztmals nach dem Sommersemester 2008 statt. Die Klausuren des Lizenziats II nach alter Ordnung finden letztmals nach dem Wintersemester 2010/11 statt. Mündliche Lizenziatsprüfungen nach alter Ordnung finden letztmals im Sommersemester 2012 statt.
 
@@ -451,12 +453,14 @@ Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote, die ECTS-Note
 
 <sup>1</sup> Studierende, welche vor dem Wintersemester 2006/07 ihr Rechtsstudium in Zürich begonnen haben, können in den Bachelor-Studiengang übertreten.
 
-<sup>2</sup> Bisherige Studienleistungen werden unter Vorbehalt von § 12 wie folgt angerechnet:
+<sup>2</sup> Bisherige Studienleistungen werden unter Vorbehalt von § 12 wie folgt angerechnet:[^2]
 
-- Wer den ersten Teil der Lizenziatsprüfung noch nicht abgelegt oder nicht bestanden hat, kann ohne weitere Auflagen in die Assessmentstufe wechseln. Maximal eine genügende Fallbearbeitung oder eine Semesterklausur nach alter Ordnung wird als eine Fallbearbeitung im Sinne von § 26 Abs. 2 lit. b angerechnet. Weitere Anrechnungen sind ausgeschlossen.
+- Wer den ersten Teil der Lizenziatsprüfung noch nicht abgelegt oder einmal nicht bestanden hat, kann ohne weitere Auflagen in die Assessmentstufe wechseln. Maximal eine genügende Fallbearbeitung oder eine Semesterklausur nach alter Ordnung wird als eine Fallbearbeitung im Sinne von § 26 Abs. 2 lit. b angerechnet. Weitere Anrechnungen sind ausgeschlossen.
 - Wer den ersten Teil der Lizenziatsprüfung bestanden hat, kann prüfungsfrei in die Bachelor-Aufbaustufe (3. Semester) wechseln. Maximal zwei genügende Fallbearbeitungen oder eine Semesterklausur und eine Fallbearbeitung, welche nach dem Lizenziat I verfasst worden sind, werden als zwei Fallbearbeitungen im Sinne von § 26 Abs. 2 lit. b angerechnet. Seminararbeiten werden als Bachelorarbeiten angerechnet.
 
 [^1]: OS 61, 85.
-[^2]: LS 415.31.
-[^3]: SR 414.205.1.
-[^4]: LS 415.413.
+[^2]: Fassung gemäss URB vom 25. Juni 2007 (OS 62, 238). In Kraft seit 15. August 2007.
+[^3]: LS 415.31.
+[^4]: SR 414.205.1.
+[^5]: Eingefügt durch URB vom 25. Juni 2007 (OS 62, 238). In Kraft seit 15. August 2007.
+[^6]: LS 415.413.
