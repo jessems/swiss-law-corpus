@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2006-02-20"
-source: "https://www.lexfind.ch/tolv/61073/fr"
+version: "2007-08-15"
+source: "https://www.lexfind.ch/tolv/61074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ aux établissements spécialisés
 pour enfants et adolescents du canton
 
 Etat au
-20 février 2006
+15 août 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -52,12 +52,11 @@ e) remplissent les autres conditions prévues par le présent règlement.
 Reconnaissance
 
 Art. 24) La décision de reconnaissance est rendue par le Conseil d'Etat, sur
-requête de l'établissement ou service, après enquête du service des mineurs
-et des tutelles (ci-après: le service) et préavis:
+requête de l'établissement ou service, après enquête du service des
+établissements spécialisés (ci-après: SDES) et préavis:
 – de la commission cantonale des établissements spécialisés pour enfants et
 adolescents, pour les établissements spécialisés pour enfants et
 adolescents et les services d'action éducative en milieu ouvert;
-
 RLN XIV 113
 1)
 RSN 832.10
@@ -66,7 +65,7 @@ RLN VI 265
 3)
 RLN XIII 35
 4)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 1
 
@@ -81,8 +80,12 @@ traitement et d'information pour toxicomanes est fixée:
 a) conformément à la loi et au présent règlement, s'il s'agit de frais de
 construction, d'agrandissement ou de rénovation;
 b) conformément à la loi, au présent règlement et aux directives du
-département des finances et des affaires sociales (ci-après: département)
-et du service, s'il s'agit de frais d'exploitation.
+Département de la santé et des affaires sociales (ci-après: le département)
+et du SDES, s'il s'agit de frais d'exploitation.
+2
+
+L’aide financière s’étend également aux placements ordonnés par voie
+judiciaire.
 
 TITRE II
 Personnel
@@ -108,10 +111,10 @@ si
 
 3
 
-En cas de nécessité, le service des mineurs et des tutelles peut déroger
-exceptionnellement aux dispositions du présent article; il peut subordonner sa
-décision à l'accomplissement de certaines conditions, notamment à la
-fréquentation de cours.
+En cas de nécessité, le SDES peut déroger exceptionnellement aux
+dispositions du présent article; il peut subordonner sa décision à
+l'accomplissement de certaines conditions, notamment à la fréquentation de
+cours.
 Enseignants
 
 Art. 5 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -130,21 +133,20 @@ Sont considérés comme possédant la formation nécessaire:
 a) les porteurs d'un diplôme d'éducateur spécialisé;
 b) les porteurs d'un diplôme ou d'un certificat de pédagogie délivré par une
 école non spécialisée;
-c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
-socioprofessionnel ou d'une formation reconnue équivalente par le service
 5)
 6)
 7)
 
 2
 
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 832.101
-des mineurs et des tutelles, après consultation des organes paritaires
-compétents.
+c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
+socioprofessionnel ou d'une formation reconnue équivalente par le SDES,
+après consultation des organes paritaires compétents.
 Engagement
 a) personnel
 
@@ -176,8 +178,7 @@ médicaux
 psychologues,
 
 b) les porteurs d'un diplôme d'éducateur spécialisé ou d'assistant social;
-c) les porteurs d'une formation reconnue équivalente par le service des
-mineurs et des tutelles.
+c) les porteurs d'une formation reconnue équivalente par le SDES.
 
 C. Dispositions communes
 Secret de fonction
@@ -204,7 +205,7 @@ TITRE III
 Pensionnaires ou personnes suivies
 Dossier
 
-Art. 11 1Les établissements et services doivent constituer, pour chacun de
+Art. 1111) 1Les établissements et services doivent constituer, pour chacun de
 leurs pensionnaires ou personnes suivies, un dossier contenant les
 informations nécessaires sur la situation personnelle et familiale, et l'évolution
 de l'intéressé.
@@ -214,37 +215,38 @@ Il peut être dérogé à cette disposition pour les centres d'information pour
 toxicomanes.
 3
 
-Les demandes d'admission de pensionnaires ou de jeunes dans les
-établissements spécialisés pour enfants et adolescents qui n'émanent pas d'un
-service officiel de placement (autorité tutélaire, office cantonal des mineurs et
+Les demandes d’admission de pensionnaires ou de jeunes dans les
+établissements spécialisés pour enfants et adolescents doivent être soumises
 8)
 
 Abrogé par A du 20 février 2006 (FO 2006 N° 15)
 Abrogé par A du 20 février 2006 (FO 2006 N° 15)
 10)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 20 février 2006 (FO 2006 N°
-15)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 20 février 2006 (FO 2006 N° 15)
+et A du 15 août 2007 (FO 2007 N° 61)
+11)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 9)
 
 3
 
 832.101
-des tutelles, office médico-pédagogique) doivent préalablement être soumises
-à l'office cantonal des mineurs et des tutelles.
+à l'office des mineurs, lorsqu'elles n'émanent pas d'un autre service officiel de
+placement tel que l'autorité tutélaire ou le service médico-psychologique pour
+enfants et adolescents.
 
 TITRE IV
 Gestion
 Documents
 
-Art. 1211)
+Art. 1212)
 
 1
 
 Les établissements et services doivent établir chaque année:
 
-a) un budget, lequel fait l'objet d'un examen par le service des mineurs et des
-tutelles et est dûment approuvé par le département des finances et des
-affaires sociales;
+a) un budget, lequel fait l'objet d'un examen par le SDES et est dûment
+approuvé par le département;
 b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
 établissements spécialisés pour enfants et adolescents, et s'en inspirant
 largement pour les services d'action éducative en milieu ouvert et les
@@ -261,8 +263,8 @@ commune de domicile légal et période;
 e) un rapport d'activité.
 2
 
-Un exemplaire de ces documents doit être adressé au service des mineurs et
-des tutelles.
+Un exemplaire de ces documents doit être adressé au SDES.
+
 3
 
 La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
@@ -270,56 +272,55 @@ l'importance de l'établissement ou service.
 Obligation de
 renseigner
 
-Art. 1312) 1Les établissements ou services sont tenus de fournir en tout temps
-au service des mineurs et des tutelles tous renseignements et tous documents
-sur leur activité, leur personnel et leurs pensionnaires.
+Art. 1313) 1Les établissements ou services sont tenus de fournir en tout temps
+au SDES tous renseignements et tous documents sur leur activité, leur
+personnel et leurs pensionnaires.
 2
 
-Ils doivent informer le service des mineurs et des tutelles de tout changement
-apporté à leurs statuts, à leur organisation ou à leur activité.
+Ils doivent informer le SDES de tout changement apporté à leurs statuts, à
+leur organisation ou à leur activité.
 
 TITRE V
 Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-Art. 1413) 1Les frais d'exploitation pris en charge par l'Etat et les communes
-représentent la différence entre:
+Art. 1414) 1Les frais d'exploitation pris en charge par l'Etat représentent la
+différence entre:
 – la part du prix de pension facturée aux parents, subsidiairement à
 l'assistance publique ou à d'autres répondants, fixée selon les directives du
-département des finances et des affaires sociales,
-11)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-13)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+département
+et
 12)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+14)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+13)
 
 4
 
 832.101
-et
 – l'excédent de dépenses calculé conformément aux articles 16 à 20 du
 présent règlement.
 2
 
 Si une personne morale ou une corporation de droit public exploite plusieurs
-établissements, la participation de l'Etat et des communes fait l'objet d'un
-calcul spécial pour chacun d'eux.
+établissements, la participation de l'Etat fait l'objet d'un calcul spécial pour
+chacun d'eux.
 Aide au-delà de
 l'âge de 20 ans
 
-Art. 1514) Le subside d'exploitation est versé pour chaque pensionnaire en
+Art. 1515) Le subside d'exploitation est versé pour chaque pensionnaire en
 principe jusqu'à l'âge de 20 ans révolus. Sur demande dûment motivée,
-renouvelable annuellement, le service des mineurs et des tutelles peut déroger
-à ce principe pour autant que le pensionnaire poursuive notamment un
-apprentissage ou des études.
+renouvelable annuellement, le SDES peut déroger à ce principe pour autant
+que le pensionnaire poursuive notamment un apprentissage ou des études.
 
 Charges prises en
 considération
 
-Art. 1615) 1Sont prises en considération les charges réelles occasionnées par
+Art. 1616) 1Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
 couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 2
@@ -333,13 +334,12 @@ collective de travail dûment approuvée par lui;
 égales, à son personnel pour les mêmes fonctions, dans les autres cas;
 b) les prestations ordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
-de 20% des salaires pris en considération; exceptionnellement, le service
-des mineurs et des tutelles peut élever ce taux lorsque les salaires sont
-particulièrement bas;
+de 20% des salaires pris en considération; exceptionnellement, le SDES
+peut élever ce taux lorsque les salaires sont particulièrement bas;
 c) les prestations extraordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel sous la forme de contribution d'entrée
 ou de rappels de cotisations, dans la mesure où ces prestations ont été
-préalablement admises par le service des mineurs et des tutelles;
+préalablement admises par le SDES;
 d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
@@ -353,34 +353,33 @@ dont les immeubles ne sont pas ou plus hypothéqués;
 – jusqu'à concurrence de l'amortissement effectif des hypothèques, dans
 les autres cas. Toutefois, est alors également compris dans ce montant
 l'amortissement des biens mobiliers autres que les véhicules à moteur;
-14)
+– jusqu'à concurrence du montant annuel convenu avec le SDES en
+s'inspirant des normes précitées pour les établissements dépendant de
+collectivités publiques;
 15)
+16)
 
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 3 septembre 1997 ( FO 1997
-N° 68)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 ( FO 1997 N°
+68) et A du 15 août 2007 (FO 2007 N° 61)
 
 5
 
 832.101
-– jusqu'à concurrence du montant annuel convenu avec le service des
-mineurs et des tutelles en s'inspirant des normes précitées pour les
-établissements dépendant de collectivités publiques;
 i) les frais d'entretien des bâtiments nécessaires au bon maintien des
 immeubles, mais jusqu'à concurrence de 2% de la valeur d'assurance
 incendie, y compris le supplément d'un avenant éventuel.
 Les frais occasionnés par des travaux de réparation et d'entretien
 extraordinaire dépassant les normes admises peuvent, moyennant entente
-préalable avec le service des mineurs et des tutelles, être amortis sur un
-nombre d'exercices limité (5 ans par exemple), ou être activés au bilan dans
-la mesure où ils entraînent une plus-value des bâtiments;
+préalable avec le SDES, être amortis sur un nombre d'exercices limité (5
+ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
+une plus-value des bâtiments;
 j) les frais d'aménagement extérieurs des bâtiments, dans la mesure où ils
 n'ont pas un caractère luxueux.
 k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
 prix d'acquisition, déduction faite des subventions fédérales ou cantonales
 éventuelles, des dons et du montant de reprise des anciens véhicules;
-Demeurent réservés les cas spéciaux qui sont négociés avec le service des
-mineurs et des tutelles;
+Demeurent réservés les cas spéciaux qui sont négociés avec le SDES;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret;
@@ -410,20 +409,21 @@ capital investi, sous réserve de l'article 16, lettre o;
 g) les pertes sur débiteurs;
 h) les pertes subies lors de la vente de titres;
 i) l'amortissement des immeubles non bâtis;
+j) les sommes dont est débité le compte d'exploitation pour la constitution de
+fonds de réserve, en dehors des cas prévus à l'article 19 du présent
+règlement.
 
 6
 
 832.101
-j) les sommes dont est débité le compte d'exploitation pour la constitution de
-fonds de réserve, en dehors des cas prévus à l'article 19 du présent
-règlement.
-Recettes prises en Art. 18
+Recettes prises en Art. 1817)
 considération
 
 1
 
-En principe, toutes les recettes sont prises en considération, qu'elles
-soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
+En principe, toutes les recettes sont prises en considération,
+qu'elles soient réalisées par l'établissement lui-même ou par un fonds qui en
+dépend.
 
 2
 
@@ -432,8 +432,8 @@ Sont notamment pris en considération:
 a) les contributions aux frais de pension versées par les parents des
 pensionnaires, subsidiairement par l'assistance publique ou par d'autres
 répondants;
-b) les sommes versées par le canton et les communes à titre de participation
-aux frais d'instruction publique;
+b) les sommes versées par le canton à titre de participation aux frais
+d'instruction publique;
 c) le rendement de la fortune;
 d) le produit de la vente commerciale d'objets fabriqués dans l'établissement;
 e) les remboursements effectués par ou pour le personnel en contrepartie de
@@ -473,9 +473,9 @@ a) Services
 éducatifs en
 milieu ouvert
 
-Art. 2116) 1Les frais d'exploitation pris en charge par l'Etat et les communes
-sont basés sur une participation mensuelle. Celle-ci se calcule en divisant les
-charges d'exploitation moins les recettes éventuelles par le nombre de mois
+Art. 2118) 1Les frais d'exploitation pris en charge par l'Etat sont basés sur une
+participation mensuelle. Celle-ci se calcule en divisant les charges
+d'exploitation moins les recettes éventuelles par le nombre de mois
 d'intervention.
 2
 
@@ -484,13 +484,16 @@ Aucune participation financière n'est demandée aux parents ou répondants.
 b) Maisons des
 Jeunes
 
-Art. 21a17) 1La subvention aux frais d'exploitation est calculée annuellement
+Art. 21a19) 1La subvention aux frais d'exploitation est calculée annuellement
 sur la base des comptes approuvés par le Conseil d'Etat.
-16)
+
 17)
 
-Teneur selon A du 11 novembre 1992 (RLN XVI 584)
-Teneur selon A du 11 novembre 1992 (RLN XVI 584)
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+19)
+Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
+18)
 
 7
 
@@ -503,19 +506,20 @@ parents ou des répondants.
 3
 
 Pour les pensionnaires domiciliés légalement dans un autre canton, le déficit
-d'exploitation ne fait pas l'objet d'une facturation au sens de la Convention
-intercantonale relative à la couverture des frais entraînés par l'accueil dans les
-institutions spécialisées d'enfants, d'adolescents et d'adultes placés hors de
-leur canton de domicile.
+d'exploitation ne fait pas l'objet d'une facturation au sens de la convention
+intercantonale relative aux institutions sociales (CIIS), du 13 décembre 2002,
+relative à la couverture des frais entraînés par l'accueil dans les institutions
+spécialisées d'enfants, d'adolescents et d'adultes placés hors de leur canton
+de domicile.
 Durée
 
-Art. 2218) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
+Art. 2220) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
 d'entente avec le service des mineurs et des tutelles, et en principe jusqu'à
 l'âge de 20 ans révolus.
 2
 
 Sur demande dûment motivée, renouvelable selon les modalités définies par
-le service des mineurs et des tutelles, celui-ci peut accorder des prolongations.
+le SDES, celui-ci peut accorder des prolongations.
 Charges et
 recettes prises en
 considération
@@ -526,7 +530,7 @@ analogie.
 C. Pour les centres de traitement et d'information pour toxicomanes
 Montant
 
-Art. 2419)
+Art. 2421)
 
 1
 
@@ -538,8 +542,8 @@ facturée aux toxicomanes ou répondants et l'excédent de charges
 d'exploitation annuel.
 2
 
-Le département des finances et des affaires sociales est compétent pour
-déterminer la participation des toxicomanes à leur frais de pension.
+Le département est compétent pour déterminer la participation des
+toxicomanes à leur frais de pension.
 3
 
 Si une personne morale ou une corporation de droit public exploite plusieurs
@@ -557,11 +561,11 @@ analogie.
 Demande
 a) ordinaire
 
-Art. 2620) 1Les établissements, services d'action éducative en milieu ouvert et
+Art. 2622) 1Les établissements, services d'action éducative en milieu ouvert et
 centres de traitement ou d'information pour toxicomanes ne peuvent prétendre
 à une participation aux frais d'exploitation enregistrés pendant un exercice
-déterminé que s'ils adressent à cet effet une requête au service des mineurs et
-des tutelles dans les six mois qui suivent la clôture de cet exercice.
+déterminé que s'ils adressent à cet effet une requête au SDES dans les six
+mois qui suivent la clôture de cet exercice.
 
 TITRE VI
 Procédure
@@ -569,46 +573,59 @@ Procédure
 2
 
 La demande de participation doit être rédigée sur une formule spéciale
-délivrée par le service des mineurs et des tutelles et être accompagnées de
-toutes les pièces justificatives exigées.
-18)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+délivrée par le SDES et être accompagnées de toutes les pièces justificatives
+exigées.
 20)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-19)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+22)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+21)
 
 8
 
 832.101
 b) extraordinaire
 
-Art. 2721) Si un établissement, service d'action éducative en milieu ouvert,
+Art. 2723) Si un établissement, service d'action éducative en milieu ouvert,
 centre de traitement ou d'information pour toxicomanes, éprouve des difficultés
-de trésorerie et qu'il est à même de l'établir, il peut obtenir du service des
-mineurs et des tutelles un ou des acomptes provisoires.
+de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
+acomptes provisoires.
 
 Recours
 
-Art. 2822) Les décisions du service des mineurs et des tutelles peuvent faire
-l'objet d'un recours au département des finances et des affaires sociales, puis
-au Tribunal administratif, conformément à la loi sur l'organisation du Conseil
-d'Etat et de l'administration cantonale, du 22 mars 198323), et à la loi sur la
-procédure et la juridiction administratives, du 27 juin 197924).
+Art. 2824) Les décisions du SDES peuvent faire l'objet d'un recours au
+département, puis au Tribunal administratif, conformément à la loi sur
+l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
+198325), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+197926).
 
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou prise en charge par des services extérieurs au canton
-Art. 2925) 1En cas de placement dans un établissement ou prise en charge
-par un service extérieur au canton, les dispositions des articles 14, 15, 21, 22
-et 24 sont applicables.
+Art. 2927) 1Les placements hors canton sont régis par la CIIS ainsi que par le
+concordat sur l’exécution de la détention pénale des personnes mineures des
+cantons romands (et partiellement du Tessin)), du 24 mars 2005, (ci-après: le
+concordat) en cas de placement ordonné par voie judiciaire.
 2
 
-La demande de garantie financière doit, conformément la convention
-intercantonale, parvenir au service des mineurs et des tutelles par
-l'intermédiaire de l'office de liaison compétent du canton dans lequel se trouve
-l'établissement.
+La demande de garantie financière doit, conformément à la CIIS, parvenir au
+SDES par l’intermédiaire de l’office de liaison compétent du canton dans lequel
+se trouve l’établissement.
+3
+
+Les dispositions des articles 14, 15, 21, 22 et 24 sont applicables.
+
+4
+
+Le Conseil d’Etat peut reconnaître par voie d’arrêté des établissements
+spécialisés pour enfants et adolescents, des services d’action éducative en
+milieu ouvert ou des centres de traitement et d’information pour toxicomanes
+sis hors du canton qui ne font pas partie de la liste établie par la CIIS ou du
+concordat, mais pour lesquels un subside cantonal est versé en cas de
+placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
+voie judiciaire ou, à défaut, agréé au préalable par le SDES.
 
 TITRE VIII
 Frais de construction
@@ -624,32 +641,31 @@ b) l'acquisition et l'équipement d'immeubles;
 c) les travaux préparatoires et les aménagements extérieurs;
 d) les installations sportives et de loisirs;
 e) l'acquisition initiale des équipements d'exploitation et de l'ameublement.
+23)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+25)
+RSN 152.100
+26)
+RSN 152.130
+27)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+24)
+
+9
+
+832.101
 2
 
 Sont en outre applicables, par analogie et lorsque les projets sont également
 subventionnés par la Confédération, les directives de l'Office des constructions
 fédérales concernant le calcul de la part du coût de construction à considérer
 dans l'octroi des subventions fédérales.
-
-21)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-23)
-RSN 152.100
-24)
-RSN 152.130
-25)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-22)
-
-9
-
-832.101
 Procédure
 
-Art. 3126) 1Les demandes de subventions à la construction doivent parvenir
-au service des mineurs et des tutelles avant d'engager les dépenses.
+Art. 3128) 1Les demandes de subventions à la construction doivent parvenir
+au SDES avant d'engager les dépenses.
 
 Documents
 accompagnant la
@@ -695,22 +711,21 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 
 Il abroge le règlement d'exécution de la loi sur l'aide financière aux
 établissements spécialisés pour enfants et adolescents du canton, du 1er
-novembre 196827).
+novembre 196829).
 Exécution
 
-Art. 3528) 1Le département des finances et des affaires sociales est chargé de
-veiller à l'exécution du présent règlement.
+Art. 3530) 1Le département est chargé de veiller à l'exécution du présent
+règlement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-26)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-RLN IV 108
 28)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
-27)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+RLN IV 108
+30)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+29)
 
 10
