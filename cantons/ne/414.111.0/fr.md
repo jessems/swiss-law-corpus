@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60001/fr"
+version: "2007-08-15"
+source: "https://www.lexfind.ch/tolv/60003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement d'exécution
 de la loi concernant la création d'un fonds
 pour la formation et le perfectionnement professionnels
 
-Etat au
-24 mai 2006
+Etat en
+août 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -164,9 +164,7 @@ Cas particulier
 Art. 126) 1L'allocation d'une indemnité forfaitaire au sens de l'article 3, lettre a,
 de la loi bénéficie d'une procédure simplifiée. Aucune demande n'est
 nécessaire.
-
 4)
-
 5)
 6)
 
@@ -175,7 +173,8 @@ nécessaire.
 Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) avec effet rétroactif au 1er janvier
 2001 et A du 22 décembre 2004 (FO 2004 N° 101)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) avec effet au 1er janvier 2002
+Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) avec effet au 1er janvier 2002 et A du 7
+février 2007 (FO 2007 N° 12) avec effet au début de l'année scolaire 2007/2008
 
 414.111.0
 2
@@ -184,8 +183,11 @@ L'administrateur procède au versement à l'entreprise formatrice sans décision
 du conseil.
 3
 
-L'indemnité forfaitaire est fixée initialement à 400 francs pour l'engagement
-d'un-e apprenti-e.
+L'indemnité forfaitaire est fixée à Fr. 150.- par année de formation et par
+apprenant.
+4
+
+L'indemnité forfaitaire est versée annuellement.
 
 lII. Demande de participation aux actions
 Procédure de
@@ -246,7 +248,6 @@ dispositions légales et réglementaires.
 2
 
 Ils peuvent constituer un organe de liaison.
-
 3
 
 414.111.0
@@ -303,28 +304,28 @@ Tous les membres ont un droit de vote égal.
 2
 
 Le conseil prend ses décisions à l'unanimité des membres présents.
+1
 
 Présidence et
 vice-présidence
 
 Art. 24
 
-1
+Indemnités
 
-Le conseil se constitue lui-même.
+Art. 25 Les membres du conseil reçoivent une indemnité.
 
 2
 
 Il désigne pour un an son président et son vice-président choisis
 successivement parmi les représentants des employeurs, des travailleurs et de
 l'Etat.
-Indemnités
-
-Art. 25 Les membres du conseil reçoivent une indemnité.
 
 7)
 
 4
+
+Le conseil se constitue lui-même.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
