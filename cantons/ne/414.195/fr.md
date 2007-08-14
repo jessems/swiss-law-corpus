@@ -1,213 +1,160 @@
 ---
 jurisdiction: "NE"
 number: "414.195"
-title: "Arrêté concernant l'apprentissage et l'examen de fin d'apprentissage de forestier-bûcheron"
+title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2007-02-19"
-source: "https://www.lexfind.ch/tolv/61518/fr"
+version: "2007-08-15"
+source: "https://www.lexfind.ch/tolv/61519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
 
 414.195
-19
-février
-1997
+15
+août
+2007
 
 Arrêté
-concernant l'apprentissage et l'examen
-de fin d'apprentissage de forestier-bûcheron
-
-Etat au
-19 février 2007
+concernant la formation professionnelle initiale
+de forestier-bûcheron/forestière-bûcheronne
+avec certificat fédéral de capacité (CFC)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
 vu la loi fédérale sur les forêts, du 4 octobre 19912);
-vu le règlement d'apprentissage et d'examen de fin d'apprentissage de
-forestier-bûcheron, du 14 février 19833);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19814);
-vu l'article 63 de la loi cantonale sur les forêts, du 6 février 19965);
-vu l'article 46 du règlement d'exécution de la loi cantonale sur les forêts, du 27
-novembre 19966);
-sur la proposition des conseillers d'Etat, chefs du Département de la gestion
-du territoire et du Département de l'instruction publique et des affaires
-culturelles,
+vu l'ordonnance sur la formation professionnelle initiale de forestièrebûcheronne/forestier-bûcheron avec certificat fédéral de capacité (CFC), du
+1er décembre 20063);
+vu la loi cantonale sur la formation professionnelle, du 22 février 20054);
+vu la loi cantonale sur les forêts, du 6 février 19965);
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation, de la culture et des sports,
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du
+territoire,
 arrête:
-
 Autorité
 
-Article premier7) Le Département de l'éducation, de la culture et des sports
-est l'autorité chargée de la formation de la profession de forestier-bûcheron.
+Article premier Le Département de l'éducation, de la culture et des sports
+est l'autorité chargée de la formation de la profession de forestierbûcheron/forestière-bûcheronne avec CFC.
 
-Droit applicable
+Partage de
+compétences
 
-Art. 28) 1Les dispositions des législations fédérale et cantonale concernant la
-formation professionnelle s'appliquent à l'apprentissage de forestier-bûcheron.
-2
+Art. 2 L'application des dispositions légales relève de la compétence du
+service de la formation professionnelle et des lycées s'agissant de la gestion
+administrative et de celle du service des forêts s'agissant de la gestion
+technique.
 
-L'application des dispositions légales relève de la compétence du service de
-la formation professionnelle s'agissant de la gestion administrative et de celle
-du service des forêts s'agissant de la gestion technique.
 Visites
 d'entreprises
 
-Art. 39) Le service des forêts assume les visites d'entreprises destinées à
-s'assurer que les conditions pour former des apprentis sont réalisées. Il
-décide, d'entente avec le service de la formation professionnelle, de la
-capacité d'une entreprise à former des apprentis.
+Art. 3 Le service des forêts assume les visites d'entreprises destinées à
+s'assurer que les conditions pour former des apprenants sont réalisées. Il
+décide, d'entente avec le service de la formation professionnelle et des lycées,
+de la capacité d'une entreprise à former des apprenants.
 
-FO 1997 No 16
+Contrat de
+formation
+
+Art. 4 Le contrat de formation professionnelle initiale, muni des signatures
+requises, doit être déposé avant le début de la formation auprès du service des
+forêts, qui le transmet avec son préavis au service de la formation
+professionnelle et des lycées.
+
+Visites aux
+apprenants
+
+Art. 5 Le service des forêts assume les visites aux apprenants.
+FO 2007 No 61
 1)
-RS 412.10
+RS 411.10
 2)
 RS 921.0
 3)
-non publié
+RS 412.101.220.36
 4)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+RSN 414.10
 5)
 RSN 921.1
-6)
-RSN 921.10
-7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 414.195
-Approbation des
-contrats
+Cours
+interentreprises
 
-Art. 410) Le contrat d'apprentissage muni des signatures requises doit être
-déposé avant le début de l'apprentissage auprès du service des forêts, qui le
-transmet avec son préavis au service de la formation professionnelle.
+Art. 6 Les apprenants sont tenus de suivre les cours interentreprises
+suivants:
+1re année
 
-Visites d'apprentis
+Récolte des bois I
+Sylviculture et écologie I
+Premiers secours
 
-Art. 5 Le service des forêts assume les visites d'apprentis.
+2e année
 
-Cours obligatoires
-a) contenu
+Récolte des bois II
+Sylviculture et écologie II
+Génie forestier
 
-Art. 6 1Les apprentis sont tenus de suivre les cours d'introduction énumérés
-ci-après:
-en première année:
+5e semestre
 
-cours de bûcheronnage (durée: 2 semaines);
+Récolte des bois III.
 
-en deuxième année:
+Commission
+responsable de la
+procédure de
+qualification et
+experts
 
-cours de bûcheronnage (durée: 2 semaines);
-cours de soins culturaux (durée: 7 jours);
+Art. 7 Le Département de l'éducation, de la culture et des sports, sur
+proposition du Département de la gestion du territoire, nomme au début de
+chaque période administrative la commission responsable de la procédure de
+qualification et le collège d'experts.
 
-en troisième année:
+Examen médical
 
-cours de débardage et bûcheronnage (durée: 2
-semaines);
-cours de soins culturaux (durée: 3 jours);
-cours de génie forestier (durée: 5 jours).
+Art. 8 Les frais de l'examen médical obligatoire sont supportés par
+l'apprenant-e, ses représentants légaux ou son employeur.
 
-2
+Frais des cours
+interentreprises
 
-Il sont en outre tenus de suivre un cours supplémentaire de premiers secours
-en forêt (durée: 2 jours) en deuxième ou troisième année.
-b) organisation
+Art. 9 Le financement du solde des frais des cours interentreprises est
+supporté, après déduction des subventions de la Confédération et du fonds
+cantonal pour la formation et le perfectionnement professionnels, en totalité
+par l'Etat de Neuchâtel.
 
-Art. 7 L'organisation des cours de bûcheronnage, débardage et premiers
-secours en forêt est confiée à "Economie forestière association suisse".
+Recours
 
-Enseignement
+Art. 10 Les décisions rendues en application du présent arrêté peuvent faire
+l'objet d'un recours, dans un délai de 20 jours, au Département de l'éducation,
+de la culture et des sports, puis dans le même délai au Tribunal administratif,
+conformément à la loi cantonale sur la procédure et la juridiction
+administratives, du 27 juin 19796).
 
-Art. 8 1L'enseignement obligatoire des branches de culture générale et de
-connaissances professionnelles est assuré par l'Ecole cantonale des métiers
-de la terre et de la nature.
-2
-
-Le contrôle des connaissances incombe à ladite école.
-
-Examens
-
-Art. 911) 1L'organisation des examens de fin d'apprentissage incombe au
-service de la formation professionnelle.
-2
-
-Le Département de l'éducation, de la culture et des sports, sur proposition du
-Département de la gestion du territoire, nomme au début de chaque période
-administrative la commission d'examens de fin d'apprentissage et le collège
-d'experts.
-Certificat fédéral
-de capacité
-
-Art. 1012) L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
-reçoit le certificat fédéral de capacité délivré par le Département de l'éducation,
-de la culture et des sports.
-
-Frais des examens Art. 1113)
-médicaux
-
-Les frais de l'examen médical obligatoire sont supportés par
-l'apprenant-e, ses représentants légaux ou par l'employeur.
-
-Frais de cours
-
-Art. 12 Le financement du solde des frais de cours d'introduction est
-supporté, après déduction des subsides fédéraux, en totalité par l'Etat de
-Neuchâtel. Le financement du solde des frais du cours supplémentaire est
-10)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-13)
-Teneur selon A du 19 février 2007 (FO 2007 N° 15)
-11)
-
-2
-
-414.195
-supporté, après déduction des subsides fédéraux et autres participations, à
-raison de 50% par l'Etat et 50% par l'entreprise d'apprentissage.
-Autorité de recours Art. 1314)
-
-1
-
-Les décisions rendues en application du présent règlement
-peuvent faire l'objet d'un recours, dans les vingt jours, en deux exemplaires, au
-Département de l'éducation, de la culture et des sports, puis au Tribunal
-administratif, conformément à la loi cantonale sur la procédure et la juridiction
-administratives, du 27 juin 197915).
-
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels.
 Abrogation
 
-Art. 14 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 août 198716), est abrogé.
+Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
+de forestier-bûcheron, du 19 février 19977), ainsi que l'arrêté portant
+modification de l'arrêté concernant l'apprentissage et l'examen de fin
+d'apprentissage de forestier-bûcheron, du 19 février 20078), sont abrogés.
 
-Dispositions
-finales
+Entrée en vigueur
 
-Art. 1517) Le Département de l'éducation, de la culture et des sports et le
+Art. 12 1Le Département de l'éducation, de la culture et des sports et le
 Département de la gestion du territoire sont chargés de l'exécution du présent
-arrêté qui entre en vigueur immédiatement. Il sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+arrêté qui entre en vigueur immédiatement.
+2
 
-14)
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+6)
+7)
+8)
+
+2
+
 RSN 152.130
-16)
-RLN XIII 26
-17)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-15)
-
-3
+FO 1997 N° 16
+FO 2007 N° 15
