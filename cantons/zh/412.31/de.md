@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Gesetz über das Arbeitsverhältnis der Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2006-08-16"
-source: "https://www.lexfind.ch/tolv/130345/de"
+version: "2007-08-16"
+source: "https://www.lexfind.ch/tolv/130349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
 
 412.31
 
@@ -22,11 +22,10 @@ Der Kantonsrat,
 nach Einsichtnahme in den Antrag des Regierungsrates vom 8. Juli
 1998,
 beschliesst:
-
 I. Allgemeine Bestimmungen
-§ 1. Diesem Gesetz unterstehen die mit kantonaler Beteiligung Geltungsbereich
-entlöhnten Lehrpersonen an der Volksschule. Sie werden von den
-Gemeinden gemäss kantonalem Recht beschäftigt.
+§ 1.12 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
+Lehrpersonen, die im Lehrplan vorgesehene Fächer mit einem Mindestpensum gemäss § 6 unterrichten. Sie werden von den Gemeinden
+gemäss kantonalem Recht beschäftigt.
 § 2. Enthält dieses Gesetz keine ausdrückliche Regelung, richtet Verhältnis zum
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
@@ -42,14 +41,13 @@ zugewiesenen Vollzeiteinheiten überschreitet.
 nung, die Gemeinden übernehmen zwei Drittel. Im gleichen Verhält- der Löhne
 nis beteiligen sich die Gemeinden an den Aufwendungen für berufliche
 Vorsorge, Versicherungen, gesetzliche Zulagen und Abfindungen.
-
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
 412.31
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
 
 2 Der Regierungsrat teilt die Gemeinden durch Verordnung6 nach
 ihrer finanziellen Leistungsfähigkeit in Beitragsklassen ein.
@@ -61,8 +59,10 @@ Anstellungsverhältnis
 
 Pensen
 
-§ 6. 1 Die Lehrpersonen werden auf ein festes Pensum angestellt.
-Die Verordnung5 regelt den Mindestumfang.
+§ 6. 1 Die Lehrpersonen und die Schulleitungen werden auf ein
+festes Pensum angestellt. Die Verordnung5 regelt das Mindestpensum
+für Lehrpersonen sowie den Mindestumfang und die Entlastung der
+Schulleitungen von der Unterrichtstätigkeit.12
 2 Für Lehrpersonen der Handarbeit und Hauswirtschaft können
 jährlich ändernde Pensen geschaffen werden. Die Anstellungsverfügung enthält die minimale und maximale Lektionenzahl des Pensums.
 3 Änderungen des Pensums können nur auf Beginn eines Schuljahres vorgenommen werden. Sie sind der Lehrperson spätestens zwei
@@ -70,9 +70,10 @@ Monate vor Beginn des Schuljahres mitzuteilen.
 
 Anstellung
 
-§ 7. 1 Die Gemeindeschulpflege stellt die Lehrpersonen an.
+§ 7.12 1 Die Schulpflege stellt die Lehrpersonen und die Schulleitung an.
 2 Die Anstellung setzt insbesondere die Zulassung zum Schuldienst
-gemäss den gesetzlichen Bestimmungen über die Lehrerbildung voraus.
+gemäss den gesetzlichen Bestimmungen über die Lehrerbildung und
+für die Schulleitungen eine entsprechende Zusatzausbildung voraus.
 3 Eine Probezeit ist ausgeschlossen.
 
 Kündigung
@@ -87,18 +88,15 @@ gemäss Abs. 2.
 4 Im ersten Anstellungsjahr an einem Schulort besteht kein Anspruch auf Einräumung einer Bewährungsfrist.
 5 Der Anspruch auf eine Abfindung im Sinne von § 26 des Personalgesetzes3 entfällt, wenn die Lehrperson unter gleichen Bedingungen ohne zeitlichen Unterbruch wieder angestellt wird.8
 
-Stellenvermittlung
-
-§ 9. 1 Die Gemeinden melden der für das Bildungswesen zuständigen Direktion die Besetzung und das Freiwerden von Stellen der
-Volksschule.
-2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
-
 2
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
 
 412.31
 
+§ 9. 1 Die Gemeinden melden der für das Bildungswesen zustän- Stellendigen Direktion die Besetzung und das Freiwerden von Stellen der vermittlung
+Volksschule.
+2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
 § 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeits- Rechtsweg
 verhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 2 Den Rechtsmitteln gegen die Freistellung kommt keine aufschiebende Wirkung zu.
@@ -115,30 +113,36 @@ und Beratung
 Beratungsangebot.
 2 Sie können an die von Dritten angebotenen Weiterbildungen und
 Beratungen Beiträge ausrichten.10
-§ 13. 1 Die Verordnung5 regelt die Entlöhnung der Lehrpersonen. Lohn
+§ 13. 1 Die Verordnung5 regelt die Entlöhnung der Lehrpersonen Lohn
+und der Schulleitungen.12
 2 Der ortsübliche Mietwert einer von der Gemeinde zur Verfügung
 gestellten Dienstwohnung und andere Vergünstigungen durch die
 Gemeinde werden an die Entlöhnung angerechnet.
-§ 14. 1 Die für das Bildungswesen zuständige Direktion nimmt Einstufung bei
-der Anstellung
-die Lohneinstufung der einzelnen Lehrperson vor.
+§ 14. 1 Die für das Bildungswesen zuständige Direktion nimmt die Einstufung bei
+Lohneinstufung der einzelnen Lehrpersonen und Schulleitungen vor.12 der Anstellung
 2 Die Direktion kann den Vollzug der Einstufung an die Gemeinden delegieren.
 3 Die Verordnung5 regelt die Grundsätze der Einstufung im Sinne
 möglichster Gleichbehandlung durch die Gemeinden.
 § 15. 1 Die Löhne und Zulagen werden vom Staat ausgerichtet. Lohnauszahlung
 2 Für die Lohnadministration leisten die Gemeinden eine jährliche
 Pauschale. Die Verordnung5 regelt deren Höhe.9
-§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der Niederlassungsfreiheit
-Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
-§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3 Mitsprache
-stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 3
 
 412.31
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
+
+Niederlassungsfreiheit
+
+§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der
+Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
+
+Mitsprache
+
+§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3
+stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
 
 B. Pflichten
 Berufsauftrag
@@ -176,18 +180,19 @@ Schulpflege
 § 21.11 1 Die Schulpflege und die Schulleitung üben die Aufsicht
 über die Erfüllung der Berufspflichten der Lehrpersonen aus. Die
 Schulpflege bestimmt überdies den Umfang der administrativen Arbeiten und der Zusammenarbeit der Schulen.
+
+4
+
+Lehrpersonalgesetz
+
+412.31
+
 2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
 Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
 die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
 3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
 sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
 darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
-
-4
-
-Lehrerpersonalgesetz
-
-412.31
 
 § 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- 2. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
 öffentliche
@@ -214,17 +219,18 @@ Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes3 treten.
 Gefährdung von Schülerinnen und Schülern zu befürchten ist, kann
 die für das Bildungswesen zuständige Direktion eine Lehrperson vom
 Schuldienst freistellen und ein Vikariat errichten.
-4 Wird während der Freistellung die Besoldung ausgerichtet, kann
-sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
-anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 5
 
 412.31
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
+
+4 Wird während der Freistellung die Besoldung ausgerichtet, kann
+sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
+anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
 
 III. Besondere Bestimmungen für Vikariate
 Anstellung
@@ -264,15 +270,16 @@ des Gesetzes.
 Angestelltenverhältnis
 
 § 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
-2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
-3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
-sind auf diese Kündigungen anwendbar.
 
 6
 
-Lehrerpersonalgesetz
+Lehrpersonalgesetz
 
 412.31
+
+2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
+3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
+sind auf diese Kündigungen anwendbar.
 
 § 30. Die nachstehenden Gesetze werden wie folgt geändert:
 a.
@@ -309,8 +316,10 @@ In Kraft seit 1. Februar 2000 (OS 56, 53).
 412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
 11 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
+12 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+412). In Kraft seit 16. August 2007 (OS 61, 219; LS 412.100.1).
 2
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 7
