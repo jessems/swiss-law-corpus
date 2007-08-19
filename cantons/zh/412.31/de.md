@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "412.31"
-title: "Gesetz über das Arbeitsverhältnis der Lehrpersonen an der Volksschule"
+title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2007-08-16"
-source: "https://www.lexfind.ch/tolv/130349/de"
+version: "2007-08-20"
+source: "https://www.lexfind.ch/tolv/130352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -13,15 +13,13 @@ Lehrpersonalgesetz
 
 412.31
 
-Gesetz
-über das Arbeitsverhältnis der Lehrpersonen
-an der Volksschule
-(Lehrerpersonalgesetz)
+Lehrpersonalgesetz14
 (vom 10. Mai 1999)1
 Der Kantonsrat,
 nach Einsichtnahme in den Antrag des Regierungsrates vom 8. Juli
 1998,
 beschliesst:
+
 I. Allgemeine Bestimmungen
 § 1.12 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
 Lehrpersonen, die im Lehrplan vorgesehene Fächer mit einem Mindestpensum gemäss § 6 unterrichten. Sie werden von den Gemeinden
@@ -41,6 +39,9 @@ zugewiesenen Vollzeiteinheiten überschreitet.
 nung, die Gemeinden übernehmen zwei Drittel. Im gleichen Verhält- der Löhne
 nis beteiligen sich die Gemeinden an den Aufwendungen für berufliche
 Vorsorge, Versicherungen, gesetzliche Zulagen und Abfindungen.
+2 Der Regierungsrat teilt die Gemeinden durch Verordnung6 nach
+ihrer finanziellen Leistungsfähigkeit in Beitragsklassen ein.
+
 1. 10. 07 - 58
 
 1
@@ -48,9 +49,6 @@ Vorsorge, Versicherungen, gesetzliche Zulagen und Abfindungen.
 412.31
 
 Lehrpersonalgesetz
-
-2 Der Regierungsrat teilt die Gemeinden durch Verordnung6 nach
-ihrer finanziellen Leistungsfähigkeit in Beitragsklassen ein.
 
 Anstellungsverhältnis
 
@@ -88,15 +86,19 @@ gemäss Abs. 2.
 4 Im ersten Anstellungsjahr an einem Schulort besteht kein Anspruch auf Einräumung einer Bewährungsfrist.
 5 Der Anspruch auf eine Abfindung im Sinne von § 26 des Personalgesetzes3 entfällt, wenn die Lehrperson unter gleichen Bedingungen ohne zeitlichen Unterbruch wieder angestellt wird.8
 
+Stellenvermittlung
+
+§ 9. 1 Die Gemeinden melden der für das Bildungswesen zuständigen Direktion die Besetzung und das Freiwerden von Stellen der
+Volksschule.
+
 2
 
 Lehrpersonalgesetz
 
 412.31
 
-§ 9. 1 Die Gemeinden melden der für das Bildungswesen zustän- Stellendigen Direktion die Besetzung und das Freiwerden von Stellen der vermittlung
-Volksschule.
 2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
+
 § 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeits- Rechtsweg
 verhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 2 Den Rechtsmitteln gegen die Freistellung kommt keine aufschiebende Wirkung zu.
@@ -126,20 +128,16 @@ möglichster Gleichbehandlung durch die Gemeinden.
 § 15. 1 Die Löhne und Zulagen werden vom Staat ausgerichtet. Lohnauszahlung
 2 Für die Lohnadministration leisten die Gemeinden eine jährliche
 Pauschale. Die Verordnung5 regelt deren Höhe.9
+§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der Niederlassungsfreiheit
+Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
 1. 10. 07 - 58
 
 3
 
 412.31
+Mitsprache
 
 Lehrpersonalgesetz
-
-Niederlassungsfreiheit
-
-§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der
-Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
-
-Mitsprache
 
 § 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3
 stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
@@ -169,9 +167,11 @@ Lektionenzahl
 Periodische
 Beurteilung
 
-§ 20. Die für das Bildungswesen zuständige Direktion schafft für
-die Gemeinden verbindliche und einheitliche Instrumente für die
+§ 20. 1 Die für das Bildungswesen zuständige Direktion schafft
+für die Gemeinden verbindliche und einheitliche Instrumente für die
 periodische Beurteilung der Lehrpersonen.
+2 Die Beurteilung bezweckt insbesondere, die fachliche und soziale
+Kompetenz der Lehrpersonen zu fördern.13
 
 Aufsicht der
 Schulpflege
@@ -318,6 +318,10 @@ In Kraft seit 1. Februar 2000 (OS 56, 53).
 412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
 12 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 16. August 2007 (OS 61, 219; LS 412.100.1).
+13 Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft
+seit 20. August 2007.
+14 Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft
+seit 20. August 2007.
 2
 
 1. 10. 07 - 58
