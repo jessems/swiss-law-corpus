@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse an der Volksschule"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/121343/de"
+version: "2007-08-20"
+source: "https://www.lexfind.ch/tolv/121346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "pdf"
 ---
@@ -26,28 +26,28 @@ Durchführung des Elterngesprächs bestätigt.
 § 3. In der Sonderklasse A (Kleinklasse A, Einschulungsklasse) Sonderklasse A
 werden keine Noten erteilt. Statt einer Benotung erfolgt ein Elterngespräch. Im Zeugnis wird die Durchführung des Elterngesprächs
 bestätigt.
-§ 4.3 In den Zeugnissen erfolgt die Notengebung in den Fächern Benotete
+§ 4.3 1 In den Zeugnissen erfolgt die Notengebung in den Fächern Benotete
 Fächer
 des Lehrplans (Pflicht-, Wahl- und Freifächer).
-In der Primarschule werden keine Noten erteilt:
-– Gesamte Primarschule: Lebenskunde,
-– 1.–3. Klasse: Realien, Englisch, Handarbeit, Zeichnen, Musik, Sport,
-– 5. und 6. Klasse: Französisch.
+2 In der Primarstufe werden keine Noten erteilt:
+– Gesamte Primarstufe: Lebenskunde.
+– 1.–3. Klasse: Englisch, Realien, Handarbeit, Zeichnen, Musik,
+Sport.
 Bei erfolgtem Besuch des Unterrichts in Biblischer Geschichte
 wird anstelle einer Note die Bemerkung «besucht» eingetragen.
-An der Oberstufe wird die Notengebung in Mathematik und in
-Realien differenziert. In Sprachen wird je eine Gesamtnote erteilt.
+3 In der 4.–6. Klasse der Primarstufe wird in Sprachen (Deutsch,
+Englisch, Französisch) je eine Gesamtnote erteilt. Diese beruht auf der
+Beurteilung von vier Kernkompetenzen.
+4 In der Sekundarstufe wird die Notengebung in Mathematik und
+in Realien differenziert. In Sprachen wird je eine Gesamtnote erteilt.
 Diese beruht auf der Beurteilung von vier Kernkompetenzen. Bei
-erfolgtem Besuch des Religionsunterrichts wird an Stelle einer Note
-die Bemerkung «besucht» eingetragen.
-In der dritten Klasse der Oberstufe werden Pflicht- und Wahlfächer benotet. Die Wahlfächer werden, soweit dies notwendig ist, im
-Zeugnis näher umschrieben.
-§ 5. Fremdsprachige Ausländerkinder, welche die von den Kon- Kurse in heimatsulaten organisierten freiwilligen Kurse in heimatlicher Sprache und licher Sprache
-Kultur besuchen, erhalten eine Note für ihre Leistungen in diesen und Kultur
-Kursen. Die durch den Lehrer des Kurses erteilte Note wird vom
-Klassenlehrer ins Zeugnis eingetragen.
+erfolgtem Besuch des Religionsunterrichts wird anstelle einer Note die
+Bemerkung «besucht» eingetragen.
+5 In der dritten Klasse der Sekundarstufe werden Pflicht- und
+Wahlfächer benotet. Die Wahlfächer werden, soweit dies notwendig
+ist, im Zeugnis näher umschrieben.
 
-1. 10. 05 - 50
+1. 10. 07 - 58
 
 1
 
@@ -55,15 +55,23 @@ Klassenlehrer ins Zeugnis eingetragen.
 
 Zeugnisreglement
 
+Kurse in heimatlicher Sprache
+und Kultur
+
+§ 5. Fremdsprachige Ausländerkinder, welche die von den Konsulaten organisierten freiwilligen Kurse in heimatlicher Sprache und
+Kultur besuchen, erhalten eine Note für ihre Leistungen in diesen
+Kursen. Die durch den Lehrer des Kurses erteilte Note wird vom
+Klassenlehrer ins Zeugnis eingetragen.
+
 Benotung
 
-§ 6. Die Beurteilung der Gesamtleistungen in den einzelnen
+§ 6. 1 Die Beurteilung der Gesamtleistungen in den einzelnen
 Fächern wird mit den Noten 6–1 ausgedrückt. Diese haben folgende
 Bedeutung: 6 = sehr gut, 5 = gut, 4 = befriedigend, 3 = ungenügend, 2 =
 schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung
 über die Leistungen der Schüler in den einzelnen Fächern können
 auch Halbnoten verwendet werden (5–6, 4–5 usw.). Andere Notenbezeichnungen sind unzulässig.
-Einzelne Noten und auffällige Veränderungen in den Leistungen
+2 Einzelne Noten und auffällige Veränderungen in den Leistungen
 eines Schülers können in einer besonderen Rubrik näher begründet
 werden.
 
@@ -83,23 +91,19 @@ die Leistungen, die Fortschritte und das Verhalten des Schülers.
 
 Schülerverhalten
 
-§ 9.3 An der Primarschule wird die Bewertung von Fleiss, Ordnung
-und Betragen in den Worten «gut», «genügend» und «ungenügend»
-ausgedrückt.
-An der Oberstufe wird das Arbeits- und Lernverhalten sowie das
-Sozialverhalten bewertet.
-Anmerkungen über die Charaktereigenschaften eines Schülers
+§ 9.3 1 Das Arbeits- und Lernverhalten sowie das Sozialverhalten
+werden bewertet.
+2 Anmerkungen über die Charaktereigenschaften eines Schülers
 dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten des Schülers können in einem separaten
 Bericht festgehalten werden.
 § 10.2
 
-Zwischenzeugnis
 Zeugniseintrag
 
-§ 11. Alle Eintragungen im Zeugnis müssen dokumentenecht
+§ 11. 1 Alle Eintragungen im Zeugnis müssen dokumentenecht
 sein. Ein fehlerhaft ausgestelltes Zeugnis ist zu korrigieren oder neu
 auszustellen. Die Korrekturen sind als solche zu bezeichnen.
-Die Zeugnisnoten werden für die allfällige Rekonstruktion eines
+2 Die Zeugnisnoten werden für die allfällige Rekonstruktion eines
 Zeugnisses gemeinsam mit der Absenzenliste archiviert.3
 
 Zeugnisform
@@ -139,10 +143,10 @@ Schulzeugnisse und Promotionen an der Volksschule vom 11. Januar
 
 OS 60, 286. Vom Erziehungsrat erlassen.
 Aufgehoben durch B des Erziehungsrates vom 11. Juni 1992.
-3 Fassung gemäss B des Bildungsrates vom 11. Juli 2005 (OS 60, 289). In Kraft
-seit 15. August 2005.
+3 Fassung gemäss B des Bildungsrates vom 12. Februar 2007 (OS 62, 327). In
+Kraft seit 20. August 2007.
 2
 
-1. 10. 05 - 50
+1. 10. 07 - 58
 
 3
