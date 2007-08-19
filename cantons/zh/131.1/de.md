@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gesetz über das Gemeindewesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126150/de"
+version: "2007-08-20"
+source: "https://www.lexfind.ch/tolv/126161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ zugeteilt werden soll.
 der Gemeindeeinteilung oder wird durch sie die Zahl der Gemeinden
 vermehrt, so erfolgt sie durch Gesetz.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 1
 
@@ -137,7 +137,7 @@ dahin zurückkehren und dieses Entscheidungsrecht innerhalb Jahresfrist vom Tage
 2 Auswärts wohnende Bürger, deren Bürgergemeinde gänzlich unter andere Gemeinden aufgeteilt wird, haben das Recht, zu erklären,
 welcher dieser Gemeinden sie angehören wollen. Machen sie von
 diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 3
 
@@ -234,7 +234,7 @@ aufheben. Ebenso sind die Oberbehörden befugt, ihre Genehmigung
 zu widerrufen, sofern sich Übelstände zeigen, insbesondere wenn die
 Zivilgemeinden die ihnen übertragenen Aufgaben nicht in angemessener Weise erfüllen oder wenn sie ungebührlich belastet werden.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 5
 
@@ -330,7 +330,7 @@ dem Gemeinderat zurückgegeben werden.
 wenn die Zurückhaltung der Ausweisschriften bundesrechtlich zulässig
 oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 7
 
@@ -415,7 +415,7 @@ anderen schweizerischen Gemeinde niederlassen, einen Heimatschein der Schriften
 aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
 erhält von dieser einen Heimatausweis.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 9
 
@@ -506,7 +506,7 @@ Akten sind den Stimmberechtigten zwei Wochen vor der Versammlung zur Einsicht au
 2 Die Gemeindeversammlung soll zeitlich so angesetzt werden,
 dass der Besuch dem grössten Teil der Stimmberechtigten möglich ist
 und dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 11
 
@@ -600,7 +600,7 @@ Antrag verbleibt. Über diesen wird gemäss Absatz 4 abgestimmt.
 4 Ein Antrag gilt als angenommen, wenn er mehr zustimmende als
 ablehnende Stimmen auf sich vereinigt.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 13
 
@@ -701,7 +701,7 @@ den Antrag mündlich in der Versammlung.
 4 Die Gemeindevorsteherschaft kann der Versammlung einen Gegenvorschlag in der Form des ausgearbeiteten Entwurfes unterbreiten.
 5 Der Initiant oder die Mehrheit der Mitglieder des Initiativkomitees können die Initiative bis zum Beschluss der Gemeindeversammlung über das Initiativbegehren zurückziehen.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 15
 
@@ -790,7 +790,7 @@ Gemeindebeamten in ihre Aufgaben eingeführt werden.
 oder seines Vertreters, des neuen Beamten und eines Vertreters der
 Gemeindevorsteherschaft. Erfolgt ein Wechsel im Amt des Gemeindeschreibers oder des leitenden Beamten für den Gemeindehaushalt,
 wirkt auch ein Vertreter des Bezirksrats mit.26
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 17
 
@@ -888,7 +888,7 @@ besondere Protokolle führen.26
 Sitzung und über die in der Zwischenzeit getroffenen Präsidialverfügungen und Zirkularbeschlüsse zum Zwecke der Genehmigung verlesen oder aufgelegt.
 3 . . .23
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 19
 
@@ -983,7 +983,7 @@ miteinander vereinigt, so wird nur eine Schulpflege gewählt.
 3 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, bestellt die politische Gemeinde eine Schulpflege, der ein vom
 Gemeinderat bezeichnetes Mitglied des Gemeinderates von Amtes
 wegen angehören muss.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 21
 
@@ -1067,7 +1067,7 @@ wohner zählen, können durch die Gemeindeordnung im Rahmen der Gemeinden
 folgenden Bestimmungen die Gemeindeversammlung aufheben und
 deren Befugnisse einem Grossen Gemeinderat übertragen, soweit sie
 nicht den Stimmberechtigten vorbehalten bleiben.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 23
 
@@ -1169,7 +1169,7 @@ a. die Abstimmung über eine Grundsatzfrage, die für die Behörden Abstimmungsg
 verbindlich sind,
 b. die zusätzliche Abstimmung über einzelne Punkte einer Vorlage,
 c. die zusätzliche Abstimmung über eine Variante zu einzelnen Punkten der Vorlage,
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 25
 
@@ -1254,7 +1254,7 @@ Prüfung der Rechnung und des Geschäftsberichtes.
 § 106.26 Die Verhandlungen des Grossen Gemeinderates sind III. Öffentöffentlich, und die Beschlüsse werden öffentlich bekanntgemacht. Aus lichkeit
 wichtigen Gründen kann die Öffentlichkeit der Verhandlungen aufgehoben werden.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 27
 
@@ -1348,7 +1348,7 @@ Bezirksschulpflege zu richten.
 § 115.19 Die Anträge der Fürsorgebehörde, welche der Grosse D. FürsorgeGemeinderat zu behandeln hat, gehen an den Gemeinderat, der sie mit behörde
 seinem Antrag weiterleitet.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 29
 
@@ -1436,7 +1436,7 @@ Referendums, und durch die Gemeindebehörden bewilligt werden.
 2 Die §§ 24−26 und 28 des Finanzhaushaltsgesetzes11 finden sinngemäss Anwendung.
 § 120.26 1 Übersteigt eine Ausgabe den bewilligten Betrag, ohne C. Kreditüberdass sich dies notwendig aus der Sache ergibt, ist eine Ergänzung der schreitung
 Bewilligung einzuholen.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 31
 
@@ -1530,7 +1530,7 @@ tenrahmen gegliedert. Die Gemeinden können den Voranschlag überdies gemäss de
 wenn der Ausfall durch Eigenkapital oder durch Vorfinanzierungen
 gedeckt ist.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 33
 
@@ -1608,7 +1608,8 @@ bindungen stehen unter der Aufsicht des Bezirksrates.28
 2 Der Bezirksrat wacht darüber, dass die Gemeindebehörden I. Bezirksrat
 und -beamten ihre Pflichten gewissenhaft und den gesetzlichen Vor- 1. Aufgabe
 schriften gemäss erfüllen.
-3 Vorbehalten bleiben die den Schul- und Kirchenbehörden des Bezirkes und des Kantons zugewiesenen besonderen Aufsichtsbefugnisse.
+3 Vorbehalten bleiben abweichende spezialgesetzliche Bestimmungen sowie die den Kirchenbehörden des Bezirkes und des Kantons
+zugewiesenen besonderen Aufgaben.62
 § 142. 1 Der Bezirksrat hat, sobald er in einer Gemeindeverwal- 2. Massnahmen
 tung Unordnung, Missbräuche, Gesetzes- oder Pflichtverletzungen
 wahrnimmt, unverzüglich mit den zur Abhilfe geeigneten Mitteln einzuschreiten und hievon der für das Gemeindewesen zuständigen
@@ -1616,7 +1617,7 @@ Direktion48 Kenntnis zu geben.
 2 Bei Wahrnehmung pflichtwidrigen oder saumseligen Verhaltens
 hat der Bezirksrat über die fehlbaren Behördemitglieder oder Gemeindebeamten Ordnungsstrafen zu verhängen und nötigenfalls gegen sie Strafanzeige zu erstatten.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 35
 
@@ -1708,7 +1709,7 @@ Folge haben oder wenn sie Rücksichten der Billigkeit in ungebührlicher Weise v
 3 Im Übrigen richtet sich die Beschwerde nach den Bestimmungen
 des zweiten Abschnittes des Verwaltungsrechtspflegegesetzes6.
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 37
 
@@ -1800,7 +1801,7 @@ das Aufsichtsrecht über die in Betracht kommenden Schulen eingeräumt werden so
 erproben, sind die Gemeinden ermächtigt, in der Gemeindeordnung Verwaltungsführung
 für befristete Versuchsprojekte Kompetenzzuweisungen vorzunehmen, die von den Bestimmungen des vierten und fünften Titels des
 Gemeindegesetzes abweichen.
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 39
 
@@ -1892,7 +1893,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 41
 
@@ -2061,7 +2062,7 @@ Aussersihl
 Enge
 Fraumünster
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 Friesenberg
 Hard
@@ -2245,7 +2246,7 @@ Berg a. I.
 Buch a. I.
 Dorf
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 45
 
@@ -2394,7 +2395,7 @@ Küsnacht-Erlenbach42 Zollikon
 Die christkatholische Kirchgemeinde Zürich
 umfassend den ganzen Kanton
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 47
 
@@ -2542,7 +2543,7 @@ WangenBrüttisellen
 
 Bezirk Uster
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 49
 
@@ -2665,7 +2666,7 @@ Trüllikon
 Truttikon
 Volken
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 51
 
@@ -2790,7 +2791,7 @@ OetwilWeiningen
 Geroldswil
 Unterengstringen
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 53
 
@@ -2806,7 +2807,7 @@ Gossau, Tann, Unter-Dürnten
 Bezirk Uster
 Brüttisellen
 Bezirk Pfäffikon
-Bauma, Neschwil
+Neschwil
 Bezirk Winterthur
 Wiesendangen
 Bezirk Andelfingen
@@ -2878,7 +2879,7 @@ seit 1. Januar 1991 (OS 51, 350).
 51, 851). In Kraft seit 1. Juli 1992 (OS 52, 23).
 10
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 55
 
@@ -2946,8 +2947,10 @@ seit 1. April 2005 (OS 60, 67).
 60 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
 2004 (OS 60, 71; ABl 2003, 2219). In Kraft seit 1. April 2005 (OS 60, 73).
 61 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
-412). In Kraft seit 21. August 2006 (OS 61, 219; LS 412.100.1).
+412). In Kraft seit 21. August 2006 (OS 61, 219).
+62 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+412). In Kraft seit 20. August 2007 (OS 61, 219).
 
-1. 4. 07 - 56
+1. 10. 07 - 58
 
 57
