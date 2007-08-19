@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse an der Volksschule"
 lang: "de"
-version: "2005-08-15"
-source: "https://zh.odat.ch/cc/412.121.31-050.html"
+version: "2007-08-20"
+source: "https://zh.odat.ch/cc/412.121.31-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,19 +28,21 @@ In der Sonderklasse A (Kleinklasse A, Einschulungsklasse) werden keine Noten ert
 
 ###### § 4[^2] Benotete Fächer
 
-In den Zeugnissen erfolgt die Notengebung in den Fächern des Lehrplans (Pflicht-, Wahl- und Freifächer).
+<sup>1</sup> In den Zeugnissen erfolgt die Notengebung in den Fächern des Lehrplans (Pflicht-, Wahl- und Freifächer).
 
-In der Primarschule werden keine Noten erteilt:
+<sup>2</sup> In der Primarstufe werden keine Noten erteilt:
 
-- Gesamte Primarschule: Lebenskunde,
-
--
-
-  - 1.–3. Klasse: Realien, Englisch, Handarbeit, Zeichnen, Musik, Sport,
+- Gesamte Primarstufe: Lebenskunde.
 
 -
 
-  - 5. und 6. Klasse: Französisch. Bei erfolgtem Besuch des Unterrichts in Biblischer Geschichte wird anstelle einer Note die Bemerkung «besucht» eingetragen. An der Oberstufe wird die Notengebung in Mathematik und in Realien differenziert. In Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von vier Kernkompetenzen. Bei erfolgtem Besuch des Religionsunterrichts wird an Stelle einer Note die Bemerkung «besucht» eingetragen. In der dritten Klasse der Oberstufe werden Pflicht- und Wahlfächer benotet. Die Wahlfächer werden, soweit dies notwendig ist, im Zeugnis näher umschrieben.
+  - 1.–3. Klasse: Englisch, Realien, Handarbeit, Zeichnen, Musik, Sport. Bei erfolgtem Besuch des Unterrichts in Biblischer Geschichte wird anstelle einer Note die Bemerkung «besucht» eingetragen.
+
+<sup>3</sup> In der 4.–6. Klasse der Primarstufe wird in Sprachen (Deutsch, Englisch, Französisch) je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von vier Kernkompetenzen.
+
+<sup>4</sup> In der Sekundarstufe wird die Notengebung in Mathematik und in Realien differenziert. In Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von vier Kernkompetenzen. Bei erfolgtem Besuch des Religionsunterrichts wird anstelle einer Note die Bemerkung «besucht» eingetragen.
+
+<sup>5</sup> In der dritten Klasse der Sekundarstufe werden Pflicht- und Wahlfächer benotet. Die Wahlfächer werden, soweit dies notwendig ist, im Zeugnis näher umschrieben.
 
 ###### § 5 Kurse in heimatlicher Sprache und Kultur
 
@@ -48,9 +50,9 @@ Fremdsprachige Ausländerkinder, welche die von den Konsulaten organisierten fre
 
 ###### § 6 Benotung
 
-Die Beurteilung der Gesamtleistungen in den einzelnen Fächern wird mit den Noten 6–1 ausgedrückt. Diese haben folgende Bedeutung: 6 = sehr gut, 5 = gut, 4 = befriedigend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (5–6, 4–5 usw.). Andere Notenbezeichnungen sind unzulässig.
+<sup>1</sup> Die Beurteilung der Gesamtleistungen in den einzelnen Fächern wird mit den Noten 6–1 ausgedrückt. Diese haben folgende Bedeutung: 6 = sehr gut, 5 = gut, 4 = befriedigend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (5–6, 4–5 usw.). Andere Notenbezeichnungen sind unzulässig.
 
-Einzelne Noten und auffällige Veränderungen in den Leistungen eines Schülers können in einer besonderen Rubrik näher begründet werden.
+<sup>2</sup> Einzelne Noten und auffällige Veränderungen in den Leistungen eines Schülers können in einer besonderen Rubrik näher begründet werden.
 
 ###### § 7 Verzicht auf Benotung
 
@@ -60,21 +62,19 @@ Ist eine Benotung des Schülers in einzelnen Fächern aus besonderen Gründen ni
 
 In der Sonderklasse B werden keine Noten erteilt. Stattdessen erstellt der Lehrer zweimal jährlich einen schriftlichen Bericht über die Leistungen, die Fortschritte und das Verhalten des Schülers.
 
-###### § 9[^2] Schülerverhalten
+###### § 9[^2] Schüler-verhalten
 
-An der Primarschule wird die Bewertung von Fleiss, Ordnung und Betragen in den Worten «gut», «genügend» und «ungenügend» ausgedrückt.
+<sup>1</sup> Das Arbeits- und Lernverhalten sowie das Sozialverhalten werden bewertet.
 
-An der Oberstufe wird das Arbeits- und Lernverhalten sowie das Sozialverhalten bewertet.
+<sup>2</sup> Anmerkungen über die Charaktereigenschaften eines Schülers dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten des Schülers können in einem separaten Bericht festgehalten werden.
 
-Anmerkungen über die Charaktereigenschaften eines Schülers dürfen nicht im Zeugnis eingetragen werden. Ausserordentliche Bemerkungen zum Verhalten des Schülers können in einem separaten Bericht festgehalten werden.
-
-###### § 10[^3] Zwischenzeugnis
+###### § 10[^3]
 
 ###### § 11 Zeugniseintrag
 
-Alle Eintragungen im Zeugnis müssen dokumentenecht sein. Ein fehlerhaft ausgestelltes Zeugnis ist zu korrigieren oder neu auszustellen. Die Korrekturen sind als solche zu bezeichnen.
+<sup>1</sup> Alle Eintragungen im Zeugnis müssen dokumentenecht sein. Ein fehlerhaft ausgestelltes Zeugnis ist zu korrigieren oder neu auszustellen. Die Korrekturen sind als solche zu bezeichnen.
 
-Die Zeugnisnoten werden für die allfällige Rekonstruktion eines Zeugnisses gemeinsam mit der Absenzenliste archiviert.[^2]
+<sup>2</sup> Die Zeugnisnoten werden für die allfällige Rekonstruktion eines Zeugnisses gemeinsam mit der Absenzenliste archiviert.[^2]
 
 ###### § 12 Zeugnisform
 
@@ -93,5 +93,5 @@ Das Zeugnis wird dem Schüler am Ende der Primarschule bzw. beim Schulaustritt a
 Dieses Reglement tritt auf den 15. August 1989 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement über die Ausstellung der Schulzeugnisse und Promotionen an der Volksschule vom 11. Januar 1966 aufgehoben.
 
 [^1]: OS 60, 286. Vom Erziehungsrat erlassen.
-[^2]: Fassung gemäss B des Bildungsrates vom 11. Juli 2005 (OS 60, 289). In Kraft seit 15. August 2005.
+[^2]: Fassung gemäss B des Bildungsrates vom 12. Februar 2007 (OS 62, 327). In Kraft seit 20. August 2007.
 [^3]: Aufgehoben durch B des Erziehungsrates vom 11. Juni 1992.
