@@ -1,9 +1,9 @@
 ---
 jurisdiction: "ZH"
 number: "412.31"
-title: "Gesetz über das Arbeitsverhältnis der Lehrpersonen an der Volksschule"
+title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2007-08-16"
+version: "2007-08-20"
 source: "https://zh.odat.ch/cc/412.31-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
