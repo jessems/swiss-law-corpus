@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "361.850"
-title: "Beschluss des Regierungsrates betreffend die Prämiensätze der Viehversicherungskasse pro 2006 und der Aufstellung von Wertklassen der Kantonalen Viehversicherung für das Jahr 2006"
+title: "Beschluss des Regierungsrates betreffend die Prämiensätze der Viehversicherungskasse pro 2007 und der Aufstellung von Wertklassen der Kantonalen Viehversicherung für das Jahr 2007"
 lang: "de"
-version: "2006-06-27"
-source: "https://www.lexfind.ch/tolv/19553/de"
+version: "2007-08-21"
+source: "https://www.lexfind.ch/tolv/19554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4529"
 format: "pdf"
 ---
@@ -14,27 +14,25 @@ format: "pdf"
 Prämiensätze und Wertklassen der Viehversicherung: RRB
 
 Beschluss des Regierungsrates betreffend die Prämiensätze
-der Viehversicherungskasse pro 2006 und der Aufstellung
+der Viehversicherungskasse pro 2007 und der Aufstellung
 von Wertklassen der Kantonalen Viehversicherung
-für das Jahr 2006
-Vom 27. Juni 2006
+für das Jahr 2007
+Vom 21. August 2007
 Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 
 1. Gestützt auf § 15 des Viehversicherungsgesetzes vom 14. Oktober
 19711) sowie auf die §§ 3 und 42 der entsprechenden Verordnung vom
-21. Dezember 19712) werden die Prämiensätze der Kantonalen Viehversicherungskasse für das Jahr 2006 unverändert wie folgt festgesetzt:
+21. Dezember 19712) werden die Prämiensätze der Kantonalen Viehversicherungskasse für das Jahr 2007 neu wie folgt festgesetzt:
 Viehversicherungsklasse
 
 pro versichertes Tier
 
-Rinderklasse . . . . . . . . . . . . . . . . . . . . . CHF 16
-III. Klasse . . . . . . . . . . . . . . . . . . . . . . . CHF 26
-III. Klasse . . . . . . . . . . . . . . . . . . . . . . . CHF 28
-2. Gestützt auf § 4 Abs. 2 des Viehversicherungsgesetzes vom 14. Oktober 19713) werden für das Jahr 2006 folgende Wertklassen aufgestellt,
+Rinderklasse . . . . . . . . . . . . . . . . . . . . . CHF 18
+III. Klasse . . . . . . . . . . . . . . . . . . . . . . . CHF 30
+III. Klasse . . . . . . . . . . . . . . . . . . . . . . . CHF 33
+2. Gestützt auf § 4 Abs. 2 des Viehversicherungsgesetzes vom 14. Oktober 19713) werden für das Jahr 2007 folgende Wertklassen aufgestellt,
 in welchen die versicherungspflichtigen Viehbesitzerinnen und -besitzer des Kantons Basel-Stadt ihre Viehbestände versichern lassen
 können:
-Wertklasse
-
 Höchste Entschädigungsmöglichkeit
 für ein Tier
 
@@ -49,6 +47,8 @@ CHF 2'900
 CHF 3'400
 CHF 3'900
 
+Wertklasse
+
 Dieser Beschluss ist zu publizieren.4)
 
 1)
@@ -58,9 +58,9 @@ SG 361.810.
 3)
 SG 361.800.
 4)
-Publiziert am 1. 7. 2006.
+Publiziert am 25. 8. 2007.
 2)
 
-1. 5. 2006 73
+1. 10. 2007 77
 
 1
