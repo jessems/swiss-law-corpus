@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976"
 lang: "it"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20050210/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20050210-it-pdf-a.pdf"
+version: "2007-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 1o aprile 1988
 
-(Stato 5 aprile 2005)
+(Stato 21 agosto 2007)
 
 Gli Stati Parti della presente Convenzione,
 Avendo riconosciuto l’opportunità di definire, tramite accordo, alcune norme uniformi relative alla limitazione della responsabilità in materia di rivendicazioni marittime,
@@ -297,6 +297,7 @@ per ogni tonnellata dalle 3001 alle 30 000 tonnellate, 5000 unità monetarie;
 per ogni tonnellata dalle 30 001 alle 70 000 tonnellate, 3750 unità monetarie; e
 per ogni tonnellata superiore alle 70 000 tonnellate, 2500 unità monetarie;
 e
+
 5
 
 0.747.331.53
@@ -742,7 +743,7 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione il 10 febbraio 2005
+Campo di applicazione il 21 agosto 20078
 Stati partecipanti
 
 Ratifica
@@ -758,6 +759,7 @@ Bahamas
 Barbados
 Belgio*
 Benin
+Bulgaria
 Cina*
 Hong Kong* a
 Congo (Brazzaville)
@@ -768,7 +770,7 @@ Emirati Arabi Uniti
 Estonia
 Francia*
 Georgia
-Giappone*
+Giamaica
 Grecia
 Guinea equatoriale
 Guyana
@@ -777,20 +779,16 @@ Irlanda*
 Isole Marshall
 Lettonia
 Liberia
+Lituania
+Lussemburgo
 Maurizio
 Messico
 Nigeria
 Norvegia*
-Nuova Zelanda
-Paesi Bassi*
+Nuova Zelandab
+Paesi Bassi*c
 Polonia*
 Saint Lucia
-Samoa
-Sierra Leone
-Spagna
-Svizzera*
-Tonga
-Trinidad e Tobago
 
 7 giugno
 2004 A
@@ -807,6 +805,8 @@ Trinidad e Tobago
 15 giugno
 1989 A
 1° novembre 1985 A
+4 luglio
+2005 A
 
 1° ottobre
 2004
@@ -819,6 +819,7 @@ Trinidad e Tobago
 1° ottobre
 1989
 1° dicembre 1986
+1° novembre 2005
 
 5 giugno
 7 settembre
@@ -829,7 +830,7 @@ Trinidad e Tobago
 23 ottobre
 1° luglio
 20 febbraio
-4 giugno
+17 agosto
 3 luglio
 24 aprile
 10 dicembre
@@ -838,6 +839,8 @@ Trinidad e Tobago
 29 novembre
 13 luglio
 17 febbraio
+3 marzo
+21 novembre
 17 dicembre
 13 maggio
 24 febbraio
@@ -846,12 +849,6 @@ Trinidad e Tobago
 15 maggio
 28 aprile
 20 maggio
-18 maggio
-26 luglio
-13 novembre
-15 dicembre
-18 settembre
-6 marzo
 
 1° luglio
 1997
@@ -867,7 +864,7 @@ Trinidad e Tobago
 1° dicembre 1986
 1° giugno
 1996
-1° dicembre 1986
+1° dicembre 2005
 1° novembre 1991
 1° agosto
 1996
@@ -880,6 +877,10 @@ Trinidad e Tobago
 1995
 1° novembre 1999
 1° dicembre 1986
+1° luglio
+2004
+1° marzo
+2006
 1° aprile
 2003
 1° settembre 1994
@@ -890,15 +891,9 @@ Trinidad e Tobago
 1994
 1° settembre 1990
 1° dicembre 1986
-1° settembre 2004
-1° settembre 2004
-1° novembre 2001
-1° dicembre 1986
-1° aprile
-1988
-1° gennaio 2004
-1° luglio
-2000
+1° settembre
+
+8
 
 14
 
@@ -911,7 +906,7 @@ Trinidad e Tobago
 2002 A
 1981
 1996 A
-1982 A
+2005 A
 1991 A
 1996 A
 1997 A
@@ -920,6 +915,8 @@ Trinidad e Tobago
 1994 A
 1999 A
 1981 A
+2004 A
+2005
 2002 A
 1994 A
 2004 A
@@ -928,12 +925,9 @@ Trinidad e Tobago
 1990 A
 1986 A
 2004 A
-2004 A
-2001 A
-1981
-1987 A
-2003 A
-2000 A
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.747.331.53
 
@@ -945,36 +939,81 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Samoa
+Sierra Leone
+Singapore*
+Siria
+Spagna
+Svizzera*
+Tonga
+Trinidad e Tobago
 Turchia
 Vanuatu
-Yemen
+Yemend
 
+18 maggio
+26 luglio
+24 gennaio
+2 settembre
+13 novembre
+15 dicembre
+18 settembre
+6 marzo
 6 marzo
 14 settembre
 6 marzo
 
+*
+
+a
+
+b
+c
+d
+
 Entrata in vigore
 
+2004 A
+2001 A
+2005 A
+2005 A
+1981
+1987 A
+2003 A
+2000 A
 1998 A
 1992 A
 1979 A
 
+1° settembre 2004
+1° novembre 2001
+1° maggio
+2005
+1° giugno
+2006
+1° dicembre 1986
+1° aprile
+1988
+1° gennaio 2004
+1° luglio
+2000
 1° luglio
 1998
 1° gennaio 1993
 1° dicembre 1986
-
-*
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazione, ad eccezione di quella della Svizzera, non sono pubblicate nella
 RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale
 per la navigazione marittima (IMO): http://www.imo.org/ od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Dal 1 dic. 1986 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+Dal 1 dic. 1986 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
 1° lug. 1997.
+Non si applica a Tokelau.
+Per il regno in Europa.
+22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
 
 Riserve e dichiarazioni
 Svizzera
