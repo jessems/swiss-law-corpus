@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976"
 lang: "de"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20050210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20050210-de-pdf-a.pdf"
+version: "2007-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 1. April 1988
 
-(Stand am 5. April 2005)
+(Stand am 21. August 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung einheitlicher
@@ -640,8 +640,7 @@ anderen Staaten, die diesem Übereinkommen beitreten, beglaubigte Abschriften de
 
 b)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
 i) von jeder weiteren Unterzeichnung und von jeder Hinterlegung einer
 Urkunde und von jedem dabei gemachten Vorbehalt unter Angabe des
 Zeitpunkts,
@@ -682,11 +681,13 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 10. Februar 2005
+Geltungsbereich am 21. August 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -698,7 +699,8 @@ Bahamas
 Barbados
 Belgien*
 Benin
-China
+Bulgarien
+China*
 Hongkong* a
 Dominica
 Estland
@@ -708,231 +710,225 @@ Griechenland
 Guyana
 Indien
 Irland*
-Japan*
-Jemen
+Jamaika
+Jemenb
 Kongo (Brazzaville)
 Kroatien
 Lettland
 Liberia
+Litauen
+Luxemburg
 Marshallinseln
 Mauritius
 Mexiko
-Neuseeland
-Niederlande*
+Neuseelandc
+Niederlande*d
 Nigeria
 Norwegen*
 Polen*
 Samoa
 Schweiz*
 Sierra Leone
-Spanien
-St. Lucia
-Tonga
-Trinidad und Tobago
 
 30. März
-7. Juni
-4. August
-24. April
-16. Juli
-20. Februar
-7. Juni
-6. Mai
-15. Juni
-1. November
-
 1988 B
+7. Juni
 2004 B
+4. August
 2004 B
+24. April
 1996 B
+16. Juli
 2004 B
+20. Februar
 1991 B
+7. Juni
 1983 B
+6. Mai
 1994 B
+15. Juni
 1989 B
-1985 B
+1. November 1985 B
+4. Juli
+2005 B
 
 1. Juli
-1. Oktober
-1. Dezember
-1. August
-1. November
-1. Juni
-1. Dezember
-1. September
-1. Oktober
-1. Dezember
-
 1988
+1. Oktober
 2004
-2004
+1. Dezember 2004
+1. August
 1996
-2004
+1. November 2004
+1. Juni
 1991
-1986
-1994
+1. Dezember 1986
+1. September 1994
+1. Oktober
 1989
-1986
+1. Dezember 1986
+1. November 2005
 
 5. Juni
+1997
 31. August
+2001 B
 23. Oktober
+2002 B
 1. Juli
+1981
 20. Februar
-3. Juli
-10. Dezember
-20. August
-24. Februar
-4. Juni
-6. März
-7. September
-2. März
-13. Juli
-17. Februar
-29. November
-17. Dezember
-13. Mai
-14. Februar
-15. Mai
-24. Februar
-30. März
-28. April
-18. Mai
-15. Dezember
-26. Juli
-13. November
-20. Mai
-18. September
-6. März
-
-1997
-2001 B
-2002 B
-1981
 1996 B
+3. Juli
 1991 B
-1997 B
+10. Dezember 1997 B
+20. August
 2002 B
+24. Februar
 1998 B
-1982 B
+17. August
+2005 B
+6. März
 1979 B
-2004 B
+7. September 2004 B
+2. März
 1993 B
+13. Juli
 1999 B
+17. Februar
 1981 B
+3. März
+2004 B
+21. November 2005
+29. November 1994 B
+17. Dezember 2002 B
+13. Mai
 1994 B
-2002 B
+14. Februar
 1994 B
-1994 B
+15. Mai
 1990 B
+24. Februar
 2004 B
+30. März
 1984
+28. April
 1986 B
+18. Mai
 2004 B
-1987 B
+15. Dezember 1987 B
+26. Juli
 2001 B
-1981
-2004 B
-2003 B
-2000 B
 
 1. Juli
-4. Dezember
-1. Februar
-1. Dezember
-1. Juni
-1. November
-1. April
-1. Dezember
-1. Juni
-1. Dezember
-1. Dezember
-1. Januar
-1. Juni
-1. November
-1. Dezember
-1. März
-1. April
-1. September
-1. Juni
-1. September
-1. Juni
-1. Dezember
-1. Dezember
-1. September
-1. April
-1. November
-1. Dezember
-1. September
-1. Januar
-1. Juli
-
 1997
-2001
+4. Dezember 2001
+1. Februar
 2002
-1986
+1. Dezember 1986
+1. Juni
 1996
-1991
+1. November 1991
+1. April
 1998
-2002
+1. Dezember 2002
+1. Juni
 1998
-1986
-1986
+1. Dezember 2005
+1. Dezember 1986
+1. Januar
 2005
+1. Juni
 1993
-1999
-1986
+1. November 1999
+1. Dezember 1986
+1. Juli
+2004
+1. März
+2006
+1. März
 1995
+1. April
 2003
+1. September 1994
+1. Juni
 1994
-1994
-1990
+1. September 1990
+1. Juni
 2004
-1986
-1986
-2004
+1. Dezember 1986
+1. Dezember 1986
+1. September 2004
+1. April
 1988
-2001
-1986
-2004
-2004
-2000
+1. November 2001
+
+8
 
 14
 
-In-Kraft-Treten
-
-0.747.331.53
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Beschränkung der Haftung für Seeforderungen
+
+0.747.331.53
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Singapur*
+Spanien
+St. Lucia
+Syrien
+Tonga
+Trinidad und Tobago
 Türkei
-6. März
 Vanuatu
-14. September
-Vereinigte Arabische Emirate 19. November
+Vereinigte Arabische Emirate
+
+24. Januar
+2005 B
+13. November 1981
+20. Mai
+2004 B
+2. September 2005 B
+18. September 2003 B
+6. März
+2000 B
+6. März
+1998 B
+14. September 1992 B
+19. November 1997 B
+
+1. Mai
+2005
+1. Dezember 1986
+1. September 2004
+1. Juni
+2006
+1. Januar
+2004
+1. Juli
+2000
+1. Juli
+1998
+1. Januar
+1993
+1. März
+1998
+
 *
 
 a
 
-In-Kraft-Treten
-
-1998 B
-1992 B
-1997 B
-
-1. Juli
-1. Januar
-1. März
-
-1998
-1993
-1998
+b
+c
+d
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
@@ -943,6 +939,9 @@ Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit d
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.
+Nicht anwendbar auf Tokelau.
+Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Schweiz

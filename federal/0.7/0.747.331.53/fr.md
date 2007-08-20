@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976"
 lang: "fr"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20050210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20050210-fr-pdf-a.pdf"
+version: "2007-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20070821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20070821-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 1er avril 1988
 
-(Etat le 5 avril 2005)
+(Etat le 21 août 2007)
 
 Les Etats Parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles uniformes relatives à la limitation de la responsabilité en matière de créances maritimes;
@@ -296,9 +296,8 @@ pour chaque tonneau de 30 001 à 70 000 tonneaux, 1850 unités monétaires;
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 1250 unités monétaires; et
 c)
 
-en ce qui concerne le par. 1 de l’art. 7 à un montant de 700 000 unités
-monétaires multiplié par le nombre de passagers que le navire est autorisé à
-transporter conformément à son certificat, mais ne dépassant pas 375 millions d’unités monétaires.
+en ce qui concerne le par. 1 de l’art. 7 à un montant de 700 000 unités monétaires multiplié par le nombre de passagers que le navire est autorisé à transporter conformément à son certificat, mais ne dépassant pas 375 millions
+d’unités monétaires.
 
 Les par. 2 et 3 de l’art. 6 s’appliquent en conséquence aux al. a) et b) du présent paragraphe.
 3. L’unité monétaire visée au par. 2 correspond à soixante-cinq milligrammes et
@@ -698,11 +697,13 @@ RS 0.120
 
 Navigation
 
-Champ d’application le 10 février 2005
+Champ d'application le 21 août 20077
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Albanie
 Algérie
@@ -712,8 +713,9 @@ Bahamas
 Barbade
 Belgique*
 Bénin
-Chine
-Hong Konga
+Bulgarie
+Chine*
+Hong Kong* a
 Congo (Brazzaville)
 Croatie
 Dominique
@@ -728,58 +730,50 @@ Guinée équatoriale
 Guyana
 Iles Marshall
 Inde
-Irlande
-Japon*
+Irlande*
+Jamaïque
 Lettonie
 Libéria
+Lituanie
+Luxembourg
 Maurice
 Mexique
 Nigéria
 Norvège*
-Nouvelle-Zélande
-Pays-Bas*
+Nouvelle-Zélandeb
+Pays-Basc
 Pologne*
 Sainte-Lucie
 Samoa
-Sierra Leone
-Suisse*
-Tonga
 
 7 juin
+2004 A
 4 août
+2004 A
 20 février
-16 juillet
-7 juin
-6 mai
-15 juin
-1er novembre
-
-2004 A
-2004 A
 1991 A
+16 juillet
 2004 A
+7 juin
 1983 A
+6 mai
 1994 A
+15 juin
 1989 A
-1985 A
+1er novembre 1985 A
+4 juillet
+2005 A
 
-1er octobre
-1er décembre
+1er octobre 2004
+1er décembre 2004
 1er juin
-1er novembre
-1er décembre
-1er septembre
-1er octobre
-1er décembre
-
-2004
-2004
 1991
-2004
-1986
-1994
-1989
-1986
+1er novembre 2004
+1er décembre 1986
+1er septembre 1994
+1er octobre 1989
+1er décembre 1986
+1er novembre 2005
 
 5 juin
 7 septembre
@@ -797,9 +791,11 @@ Tonga
 29 novembre
 20 août
 24 février
-4 juin
+17 août
 13 juillet
 17 février
+3 mars
+21 novembre
 17 décembre
 13 mai
 24 février
@@ -809,9 +805,57 @@ Tonga
 28 avril
 20 mai
 18 mai
-26 juillet
-15 décembre
-18 septembre
+
+1er juillet
+1997
+1er janvier
+2005
+1993
+1er juin
+4 décembre 2001
+1er juillet
+1988
+1998
+1er mars
+1er décembre 1986
+1er février
+2002
+1er décembre 1986
+1er juin
+1996
+1er novembre 1991
+1996
+1er août
+1er avril
+1998
+1er mars
+1995
+1er décembre 2002
+1er juin
+1998
+1er décembre 2005
+1er novembre 1999
+1er décembre 1986
+1er juillet
+2004
+1er mars
+2006
+1er avril
+2003
+1er septembre 1994
+1er juin
+2004
+1er décembre 1986
+1er juin
+1994
+1er septembre 1990
+1er décembre 1986
+1er septembre 2004
+1er septembre 2004
+
+7
+
+14
 
 1997
 2004 A
@@ -829,9 +873,11 @@ Tonga
 1994 A
 2002 A
 1998 A
-1982 A
+2005 A
 1999 A
 1981 A
+2004 A
+2005
 2002 A
 1994 A
 2004 A
@@ -841,77 +887,9 @@ Tonga
 1986 A
 2004 A
 2004 A
-2001 A
-1987 A
-2003 A
 
-1er juillet
-1er janvier
-1er juin
-4 décembre
-1er juillet
-1er mars
-1er décembre
-1er février
-1er décembre
-1er juin
-1er novembre
-1er août
-1er avril
-1er mars
-1er décembre
-1er juin
-1er décembre
-1er novembre
-1er décembre
-1er avril
-1er septembre
-1er juin
-1er décembre
-1er juin
-1er septembre
-1er décembre
-1er septembre
-1er septembre
-1er novembre
-1er avril
-1er janvier
-
-1997
-2005
-1993
-2001
-1988
-1998
-1986
-2002
-1986
-1996
-1991
-1996
-1998
-1995
-2002
-1998
-1986
-1999
-1986
-2003
-1994
-2004
-1986
-1994
-1990
-1986
-2004
-2004
-2001
-1988
-2004
-
-14
-
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Limitation de la responsabilité en matière de créances maritimes
 
@@ -920,11 +898,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sierra Leone
+Singapour*
+Suisse*
+Syrie
+Tonga
 Trinité-et-Tobago
 Turquie
 Vanuatu
-Yémen
+Yémend
 
+26 juillet
+24 janvier
+15 décembre
+2 septembre
+18 septembre
 6 mars
 6 mars
 14 septembre
@@ -934,36 +922,55 @@ Yémen
 
 a
 
+b
+c
+d
+
 0.747.331.53
 
 Entrée en vigueur
 
+2001 A
+2005 A
+1987 A
+2005 A
+2003 A
 2000 A
 1998 A
 1992 A
 1979 A
 
-1er juillet
-1er juillet
+1er novembre 2001
+1er mai
+2005
+1er avril
+1988
+1er juin
+2006
 1er janvier
-1er décembre
-
+2004
 2000
+1er juillet
+1er juillet
 1998
+1er janvier
 1993
-1986
+1er décembre 1986
 
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
 l’Organisation maritime internationale (OMI): http://www.imo.org ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-Du 1er déc. 1986 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 1er decembre 1986 au 30 juin 1997, la Convention était applicable à Hong Kong sur
+la base d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet
+1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention
+est également applicable à la RAS Hong Kong à partir du 1er juillet 1997
+Pas applicable à Tokelau.
+Pour le Royaume en Europe.
+22.05.1990: Unification de la République Arabe du Yémen et la République
+démocratique populaire du Yémen en la République du Yémen.
 
 Réserves et déclarations
 Suisse
