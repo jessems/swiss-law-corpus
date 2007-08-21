@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/59608/fr"
+version: "2007-08-22"
+source: "https://www.lexfind.ch/tolv/59609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études des lycées cantonaux
 (admission, promotion et examens)
 
 Etat au
-21 août 2006
+22 août 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
