@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/5548/de"
+version: "2007-08-22"
+source: "https://www.lexfind.ch/tolv/5549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 Landesschulkommissionsbeschluss
 zur Gymnasialverordnung
-vom 29. November 2006
+vom 29. November 2006 1
 
 Die Landesschulkommission des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 16 Abs. 2, Art. 18, Art. 19 Abs. 2, Art. 24 Abs. 2, Art. 28 und
@@ -59,10 +59,8 @@ Art. 3
 
 Schulstunden, welche infolge einer Fortbildungsveranstaltung von einer Lehrperson
 nicht gehalten werden können, sollen wenn immer möglich von einer anderen Lehrperson übernommen werden, worauf ein Stundenabtausch zu erfolgen hat.
-2
 
-Die organisatorischen Absprachen werden von den beteiligten Lehrpersonen direkt
-vorgenommen.
+1 Mit Revision vom 22. August 2007.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
@@ -70,6 +68,10 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 2
 
+2
+
+Die organisatorischen Absprachen werden von den beteiligten Lehrpersonen direkt
+vorgenommen.
 3
 
 Die getroffene Regelung ist der Schulleitung mitzuteilen.
@@ -119,13 +121,17 @@ der Grundsatzentscheid über einen beantragten Urlaub zu fällen; spätestens ei
 halbes Jahr vor Antritt des Urlaubs muss der Landesschulkommission das konkrete
 Programm vorliegen. Es hat zu enthalten:
 a) die Stellvertretungsregelung;
-b) das Programm;
-c) die Stellungnahme der Schulleitung.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
+b)
+c)
+
 412.012
+
+das Programm;
+die Stellungnahme der Schulleitung.
 
 5
 
@@ -873,43 +879,11 @@ den fehlbaren Schülern in Rechnung gestellt.
 Art. 64
 Das Gymnasium hat die Lehrmittel, welche diesen Bestimmungen unterliegen, bei
 der kantonalen Lehrmittelverwaltung zu beziehen.
-IX. Schlussbestimmungen
+IX. Schlussbestimmung
 
-Art. 65
+Art. 65 1
 1
 
 Dieser Beschluss tritt am 1. August 2007 in Kraft.
 
-2
-
-Mit Inkrafttreten dieses Beschlusses werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
-–
-–
-–
-
-–
-
-Landesschulkommissionsbeschluss betreffend die Fortbildung der Lehrer am
-Gymnasium Appenzell vom 23. Dezember 1998 (GS 462.1),
-Landesschulkommissionsbeschluss betreffend die Aufnahme von Schülern in
-das Gymnasium Appenzell vom 23. Dezember 1998 (GS 462.2),
-Landesschulkommissionsbeschluss betreffend die Absenzen, Dispensationen
-und Urlaube der Schüler am Gymnasium Appenzell vom 23. Dezember 1998
-(GS 462.3),
-Landesschulkommissionsbeschluss betreffend die Festlegung der wöchentlichen Schultage am Gymnasium Appenzell vom 23. Dezember 1998 (GS
-462.4),
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-17
-
-–
-–
-–
-
-412.012
-
-Landesschulkommissionsbeschluss betreffend die Promotionsordnung am
-Gymnasium Appenzell vom 23. Dezember 1998 (GS 462.6),
-Landesschulkommissionsbeschluss betreffend die Maturitätsordnung am Gymnasium Appenzell vom 23. Dezember 1998 (GS 462.7),
-Landesschulkommissionsbeschluss betreffend die Abgabe von Lehrmitteln am
-Gymnasium Appenzell vom 23. Dezember 1998 (GS 462.8).
+1 Abgeändert durch LdsgB vom 22. August 2007.
