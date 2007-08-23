@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "416.11"
 title: "Verordnung des Regierungsrates zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/92290/de"
+version: "2007-08-24"
+source: "https://www.lexfind.ch/tolv/92294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18464"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
 1. August 1999.
 3) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
 
-2/2005
+1/2008
 
 1
 
@@ -101,19 +101,19 @@ Die Anerkennung kann entzogen werden, wenn eine verhältnismässig
 grosse Anzahl Absolventen das Ausbildungsziel nicht erreicht.
 1
 
-§ 5 3)
-
 1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
 2) Fassung gemäss RRV vom 4. Juli 1995.
-3) Aufgehoben durch RRV vom 4. Juli 1995.
 
 2
 
-2/2005
+1/2008
 
 Stipendienverordnung - RRV
 
-§ 6 1)
+416.11
+
+§ 5 1)
+§ 6 2)
 Eine Zweitausbildung ist stipendienberechtigt, wenn die Erstausbildung
 des Bewerbers aus gesundheitlichen Gründen oder wegen des Verschwindens von Berufsfeldern infolge dauerhafter Veränderungen in der Arbeitswelt nicht mehr ökonomisch verwertet werden kann.
 § 7
@@ -129,8 +129,6 @@ Der Nachweis für das Vorliegen wichtiger Gründe bei Überschreitung
 der üblichen Ausbildungsdauer obliegt dem Bewerber.
 1
 
-416.11
-
 Voraussetzung
 der Stipendienberechtigung
 von Zweitausbildungen
@@ -140,23 +138,24 @@ Beitragsberechtigung
 
 II. Art, Höhe und Rückerstattung der Ausbildungsbeiträge
 § 8
-1)1 Die Höhe der Stipendien und Ausbildungsdarlehen wird unter Anwendung der gleichen Berechnungsgrundsätze aufgrund eines Voranschlags
+2)1 Die Höhe der Stipendien und Ausbildungsdarlehen wird unter Anwendung der gleichen Berechnungsgrundsätze aufgrund eines Voranschlags
 ermittelt, in welchem die anrechenbaren Ausbildungskosten und die vorausgesetzten Einnahmen einander gegenübergestellt werden.
-2)2 Massgebend sind die Einkommens- und Vermögensverhältnisse zu
+3)2 Massgebend sind die Einkommens- und Vermögensverhältnisse zu
 Beginn des jeweiligen Studiensemesters.
-1)3 Beiträge für ein bestimmtes Semester werden nur ausgerichtet, wenn
+2)3 Beiträge für ein bestimmtes Semester werden nur ausgerichtet, wenn
 das Gesuch spätestens am letzten Unterrichtstag vor den Semesterferien
 eingereicht wurde.
 
 Berechnung
 der Beiträge
 
-1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
-2) Fassung gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
+1) Aufgehoben durch RRV vom 4. Juli 1995.
+2) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+3) Fassung gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
 
 1. August 1999.
 
-2/2005
+1/2008
 
 3
 
@@ -173,12 +172,12 @@ des Vermögens
 
 Stipendienverordnung - RRV
 
-§ 9
-1)1 Die anrechenbaren Ausbildungskosten für Verheiratete und Bewerber
-mit einem oder mehreren unterstützungsberechtigten Kindern werden auf
-der Grundlage des sozialen Existenzminimums sowie den anrechenbaren
-Versicherungs- und übrigen Ausbildungskosten gemäss Anhang 1 berechnet. Für andere Bewerber gelten die Ansätze gemäss Anhang 1.
+§ 9 1)
+1
+Die anrechenbaren Ausbildungskosten richten sich nach Anhang 1.
 2
+Für Verheiratete und Bewerber mit mindestens einem unterstützungsberechtigten Kind im eigenen Haushalt gelten das soziale Existenzminimum sowie die anrechenbaren Versicherungs- und übrigen Ausbildungskosten gemäss Anhang 1.
+3
 Entstehen dem Bewerber aus triftigen Gründen nachweisbar höhere oder
 tiefere Kosten, kann von den Pauschalansätzen abgewichen werden.
 § 10 2)
@@ -189,9 +188,8 @@ Als zumutbare Eigenleistungen pro Jahr gelten:
 Vollzeitpraktikum absolvieren,
 3. bei allen übrigen Bewerbern sowie Praktikanten die effektiven
 Verdienstmöglichkeiten.
-2
-Eine allfällige Halb- oder Vollwaisenrente beziehungsweise Invalidenkinderrente wird zur Eigenleistung hinzugezählt, sofern sie nicht im
-anrechenbaren Elterneinkommen gemäss § 12 enthalten ist.
+1)2 Eine allfällige Halb- oder Vollwaisenrente beziehungsweise Invalidenkinderrente wird zur Eigenleistung hinzugezählt, bei Bewerbern, die zu
+Hause wohnen, im Umfang, in dem die Rente das Existenzminimum übersteigt.
 3
 Die vorausgesetzten pauschalierten Eigenleistungen können herabgesetzt
 werden, wenn sie wegen besonderer Anforderungen der Ausbildung nachweisbar nicht erzielbar sind.
@@ -200,37 +198,35 @@ Für Bewerber, die eine erste Ausbildung abgeschlossen haben und
 während mindestens zwei Jahren erwerbstätig waren, erhöht sich die
 pauschalierte Eigenleistung um Fr. 1000.– pro Jahr.
 § 11
-1
-Der nach Abzug der nachstehenden Freigrenze verbleibende Rest des
-Vermögens des Bewerbers wird durch die Anzahl der bevorstehenden
-Ausbildungsjahre geteilt und den Einnahmen zugeschlagen.
-3)2 Die Freigrenze beträgt:
-1. Fr. 20 000.– für nicht verheiratete Bewerber, bei denen ein Elternbeitrag nach § 12 Absatz 1 der Verordnung vorausgesetzt wird;
-1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
-2) Fassung gemäss RRV vom 2. Oktober 2001.
-3) Fassung gemäss RRV vom 7. September 1993, in Kraft gesetzt auf den
+1)1 Der nach Abzug der nachstehenden Freigrenze verbleibende Rest des
+Vermögens wird durch die Anzahl der bevorstehenden Ausbildungsjahre
+geteilt und jährlich als gleichbleibender Betrag den Einnahmen zugeschlagen.
 
-1. August 1993.
+1) Fassung gemäss RRV vom 20. August 2007.
+2) Fassung gemäss RRV vom 2. Oktober 2001.
 
 4
 
-2/2005
+1/2008
 
 Stipendienverordnung - RRV
 
-2.
-
 416.11
 
-Fr. 25 000.–
+1)2 Die Freigrenze beträgt:
 
-für verheiratete Bewerber ohne Kinder und für nicht
-verheiratete Bewerber, bei denen nur unter Voraussetzung von § 7 Absatz 2 des Gesetzes 1) ein Elternbeitrag vorausgesetzt wird;
+1.
+
+Fr. 20 000.–
+
+für nicht verheiratete Bewerber, bei denen ein Elternbeitrag nach § 12 Absatz 1 der Verordnung vorausgesetzt wird;
+2. Fr. 25 000.– für verheiratete Bewerber ohne Kinder und für nicht
+verheiratete Bewerber, bei denen nur unter Voraussetzung von § 7 Absatz 2 des Gesetzes 2) ein Elternbeitrag vorausgesetzt wird;
 3. Fr. 10 000.– zusätzlich für jedes Kind, sofern der Bewerber für
 dessen Unterhalt aufzukommen hat.
-2)3 Massgebend sind die Vermögensverhältnisse zu Beginn der Ausbildung.
-
-§ 12 3)
+3)3 Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung
+wird der Betrag nach Absatz 1 für die restliche Ausbildungszeit unter Berücksichtigung des Zuwachses neu festgelegt.
+§ 12 4)
 1
 Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss
 Veranlagungsprotokoll zur Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100 000.– übersteigenden Reinvermögens gemäss Veranlagung zur Staatssteuer. Das Einkommen und Vermögen eines
@@ -242,30 +238,26 @@ Die folgenden steuerrechtlich zulässigen Abzüge werden zum Reineinkommen hinzu
 2. Einkäufe bei Vorsorgeeinrichtungen der 2. Säule;
 3. Schuldzinsen, welche die Summe aus Nettovermögenserträgnissen
 und 5 % des Nettoeinkommens übersteigen.
-3
-Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares
+3)3 Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares
 Einkommen zusammengerechnet. Von diesem Einkommen werden
-Fr. 20 000.– in Abzug gebracht, sofern sie getrennt wohnen.
+Fr. 30 000.– in Abzug gebracht, sofern die Eltern örtlich getrennte Haushalte führen.
 4
 Der vorausgesetzte Elternbeitrag wird gemäss Anhang 2 aufgrund des
 nach diesem Paragraphen ermittelten anrechenbaren Einkommens festgesetzt.
-4)5 Bei Eltern mit Wohnsitz im Ausland kann das anrechenbare Einkommen ermessensweise festgesetzt werden.
-4)6 Aus triftigen Gründen kann von der Anrechnung eines Elternbeitrags
-abgesehen werden.
 
 Elternbeitrag
 nach § 7 Absatz 1
 des Gesetzes
 
-1) 416.1
-2) Fassung
+1) Fassung
 
-gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
-1. August 1999.
-3) Fassung gemäss RRV vom 2. Oktober 2001.
-4) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+gemäss RRV vom 7. September 1993, in Kraft gesetzt auf den
+1. August 1993.
+2) 416.1
+3) Fassung gemäss RRV vom 20. August 2007.
+4) Fassung gemäss RRV vom 2. Oktober 2001.
 
-2/2005
+1/2008
 
 5
 
@@ -273,16 +265,13 @@ gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
 
 Stipendienverordnung - RRV
 
+1)5 Bei Eltern mit Wohnsitz im Ausland kann das anrechenbare Einkommen ermessensweise festgesetzt werden.
+1)6 Aus triftigen Gründen kann von der Anrechnung eines Elternbeitrags
+abgesehen werden.
+
 Elternbeitrag bei
 mehreren
 Kindern
-
-§ 12a 1)
-1
-Für jedes vorschulpflichtige oder in der obligatorischen Schulpflicht
-stehende Kind wird ein Abzug von Fr. 3000.– gewährt.
-2
-Stehen mehrere Kinder gleichzeitig in Ausbildung, wird der Elternbeitrag kostenanteilmässig auf die einzelnen Ausbildungen verteilt.
 
 Elternbeitrag
 nach § 7 Absatz 2
@@ -295,9 +284,14 @@ Bewerber in
 eheähnlichen
 Verhältnissen
 
+§ 12a 2)
+3)1 Für jedes vorschulpflichtige oder in obligatorischer Schulpflicht
+stehende Kind wird ein Abzug von Fr. 4 000.– gewährt.
+2
+Stehen mehrere Kinder gleichzeitig in Ausbildung, wird der Elternbeitrag kostenanteilmässig auf die einzelnen Ausbildungen verteilt.
 § 13
-2)1 Bei Bewerbern, welche die Voraussetzungen von § 7 Absatz 2 des
-Gesetzes 3) erfüllen, wird ein Elternbeitrag angerechnet, wenn das gemäss
+4)1 Bei Bewerbern, welche die Voraussetzungen von § 7 Absatz 2 des
+Gesetzes 5) erfüllen, wird ein Elternbeitrag angerechnet, wenn das gemäss
 § 12 der Verordnung ermittelte Einkommen Fr. 50 000.– übersteigt.
 2
 Die ersten Fr. 50 000.– fallen bei der Berechnung des Elternbeitrages
@@ -319,33 +313,35 @@ Umfang von 10 % zum Einkommen des Bewerbers geschlagen.
 § 15
 1
 Bewerber, die in eheähnlichen Verhältnissen leben, werden wie Verheiratete behandelt.
-2
+1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+2) Fassung gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
+
+1. August 1999.
+
+3) Fassung gemäss RRV vom 20. August 2007.
+4) Fassung gemäss RRV vom 2. Oktober 2001.
+5) 416.1
+
+6
+
+1/2008
+
+Stipendienverordnung - RRV
+
+416.11
+
 Eheähnliche Verhältnisse liegen vor, wenn jemand mit einem Partner
 anderen Geschlechts in einer gemeinsamen Wohnung zusammenlebt.
 1)3 Führt die Anrechnung des Einkommens des Lebenspartners zu einem
 unbilligen Ergebnis, wird der Bewerber wie ein Alleinstehender behandelt.
+2
 
-1) Fassung
-
-gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
-1. August 1999.
-2) Fassung gemäss RRV vom 2. Oktober 2001.
-3) 416.1
-
-6
-
-2/2005
-
-Stipendienverordnung - RRV
-
-§ 16 1)
+§ 16 2)
 1
 Die Beiträge werden für die ganze Ausbildungsdauer zugesprochen.
-2
-Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen
-Semesters anzupassen. Neue Steuerveranlagungen werden erst zu Beginn
-des Herbst- oder Wintersemesters berücksichtigt.
-2)3 Beiträge unter Fr. 200.– im Jahr werden nicht ausgerichtet.
+3)2 Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen
+Semesters anzupassen, unter Vorbehalt von § 11. Neue Steuerveranlagungen werden erst zu Beginn des Herbst- oder Wintersemesters berücksichtigt.
+4)3 Beiträge unter Fr. 200.– im Jahr werden nicht ausgerichtet.
 § 17
 1
 Die Empfänger von Beiträgen haben dem Amt Änderungen in den persönlichen Verhältnissen, die einen Einfluss auf die Beitragsberechnung
@@ -357,18 +353,13 @@ Namentlich mitzuteilen sind:
 3. jeweiliger Stand der Ausbildung nach Schluss eines Semesters oder
 Kurses,
 4. Beendigung oder Abbruch der Ausbildung.
-§ 18 3)
+§ 18 5)
 1
 Die Zusprechung von Ausbildungsdarlehen setzt voraus, dass die Ausbildung den Anforderungen von § 4 genügt.
 2
 Ausbildungsdarlehen an Erstausbildungen werden gewährt, wenn die
 Höhe des Stipendiums den ausgewiesenen Bedarf nicht zu decken vermag, die vorausgesetzten Einnahmen aus wichtigen Gründen nicht erzielt
 werden können oder der Bewerber kurz vor der Beendigung der Ausbildung steht, die übliche Ausbildungsdauer aber bereits überschritten hat.
-§ 19 1)
-Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag
-zwischen dem Bewerber und dem Amt für Mittel- und Hochschulen abzuschliessen. Dieser hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln.
-
-416.11
 
 Zusprache
 der Beiträge
@@ -377,20 +368,24 @@ Meldepflicht
 
 Ausbildungsdarlehen
 
-Darlehensvertrag
-
 1) Fassung
 
+gemäss RRV vom 3. August 1999, in Kraft gesetzt auf den
+1. August 1999.
 gemäss RRV vom 8. Januar 2001, in Kraft gesetzt auf den
 1. Januar 2001.
-2) Fassung gemäss RRV vom 26. April 2005.
-3) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+3) Fassung gemäss RRV vom 20. August 2007.
+4) Fassung gemäss RRV vom 26. April 2005.
+5) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+2) Fassung
 
-2/2005
+1/2008
 
 7
 
 416.11
+
+Darlehensvertrag
 
 Rückerstattung,
 Zinsen
@@ -399,15 +394,18 @@ Vollzug
 
 Stipendienverordnung - RRV
 
+§ 19 1)
+Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag
+zwischen dem Bewerber und dem Amt für Mittel- und Hochschulen abzuschliessen. Dieser hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln.
 § 20
 1
-Die Rückerstattung von Beiträgen nach § 12 Absatz 2 des Gesetzes 1) hat
+Die Rückerstattung von Beiträgen nach § 12 Absatz 2 des Gesetzes 2) hat
 innert zwei Jahren ab Entscheid des Amtes zu erfolgen. Innert dieser Frist
 werden keine Zinsen berechnet.
 2
 Soweit das Gesetz eine Verzinsung vorsieht, wird der gleiche Zins wie in
 Steuersachen erhoben.
-§ 20a 2)
+§ 20a 1)
 1
 Für den Vollzug dieser Verordnung ist das Amt für Mittel- und Hochschulen zuständig.
 3)2 Die Gemeindesteuerämter erteilen dem Amt für Mittel- und Hochschulen Auskunft über sämtliche für die Ermittlung von Stipendienansprüchen notwendigen Steuerdaten gemäss den Veranlagungsprotokollen
@@ -428,34 +426,45 @@ eines neuen Semesters den geänderten Bestimmungen anzupassen.
 1
 Für die Ermittlung des Stipendiums für das Herbst- oder Wintersemester
 1999 und das Frühjahrs- oder Sommersemester 2000 wird auf die Veranlagung 1997/98 der Staats- und Bundessteuer abgestützt.
-2
-Weicht die rechtskräftige Steuerveranlagung 1999 erheblich von der
-verwendeten Veranlagung ab, wird der Stipendienanspruch neu berechnet.
-Eine Rückforderung oder Nachzahlung bleibt vorbehalten.
 
-1) 416.1
-2) Fassung
+1) Fassung gemäss RRV vom 8. Januar 2001, in Kraft gesetzt auf den 1. Ja-
 
-gemäss RRV vom 9. Januar 2001, in Kraft gesetzt auf den
-1. Januar 2001.
+nuar 2001.
+
+2) 416.1
 3) Fassung gemäss RRV vom 2. Oktober 2001.
 4) Fassung gemäss RRV vom 28. Mai 1996.
-5) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 1464; § wieder eingefügt
+5) Aufhebung bisherigen Rechtes, ABl. 1990, Seite
+
+1464; § wieder eingefügt
 durch RRV vom 3. August 1999, in Kraft gesetzt auf den 1. August 1999.
 
 8
 
-2/2005
+1/2008
+
+Stipendienverordnung - RRV
 
 416.11
 
-Stipendienverordnung - RRV
+Weicht die rechtskräftige Steuerveranlagung 1999 erheblich von der
+verwendeten Veranlagung ab, wird der Stipendienanspruch neu berechnet.
+Eine Rückforderung oder Nachzahlung bleibt vorbehalten.
+2
 
 § 23
 Das Gesetz und die Verordnung treten rückwirkend auf den 1. September
 1990 in Kraft.
 
+1/2008
+
 Inkrafttreten
+
+9
+
+416.11
+
+Stipendienverordnung - RRV
 
 Anhang 1
 
@@ -533,9 +542,9 @@ pauschale Beträge
 
 1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
 
-2/2005
+10
 
-9
+1/2008
 
 416.11
 
@@ -547,103 +556,174 @@ Anhang 2
 
 Elternbeitrag pro Jahr
 Anrechenbares
-Einkommen
+Einkommen:
+53 000
 
-Elternbeitrag
+Elternbeitrag:
+300
 
 Anrechenbares
-Einkommen
+Einkommen:
+73 000
 
-Elternbeitrag
+Elternbeitrag:
+8 600
 
-52 000
-53 000
 54 000
+
+600
+
+74 000
+
+9 200
+
 55 000
+
+900
+
+75 000
+
+9 800
+
 56 000
+
+1 200
+
+76 000
+
+10 400
+
 57 000
+
+1 500
+
+77 000
+
+11 000
+
 58 000
+
+1 800
+
+78 000
+
+11 600
+
 59 000
+
+2 200
+
+79 000
+
+12 200
+
 60 000
+
+2 600
+
+80 000
+
+12 800
+
 61 000
+
+3 000
+
+81 000
+
+13 400
+
 62 000
+
+3 400
+
+82 000
+
+14 000
+
 63 000
+
+3 800
+
+83 000
+
+14 700
+
 64 000
+
+4 200
+
+84 000
+
+15 400
+
 65 000
+
+4 600
+
+85 000
+
+16 100
+
 66 000
+
+5 100
+
+86 000
+
+16 800
+
 67 000
+
+5 600
+
+87 000
+
+17 500
+
 68 000
+
+6 100
+
+88 000
+
+18 200
+
 69 000
+
+6 600
+
+89 000
+
+18 900
+
 70 000
+
+7 100
+
+90 000
+
+19 600
+
 71 000
 
-00300
-00600
-00900
-1 200
-1 500
-1 800
-2 200
-2 600
-3 000
-3 400
-3 800
-4 200
-4 600
-5 100
-5 600
-6 100
-6 600
-7 100
 7 600
-8 100
 
-72 000
-73 000
-74 000
-75 000
-76 000
-77 000
-78 000
-79 000
-80 000
-81 000
-82 000
-83 000
-84 000
-85 000
-86 000
-87 000
-88 000
-89 000
-90 000
 91 000
 
-08 600
-09 200
-09 800
-10 400
-11 000
-11 600
-12 200
-12 800
-13 400
-14 000
-14 700
-15 400
-16 100
-16 800
-17 500
-18 200
-18 900
-19 600
 20 300
+
+72 000
+
+8 100
+
+92 000
+
 21 000
 
 Je weitere Fr. 1 000.– anrechenbares Einkommen erhöht sich der Elternbeitrag um Fr. 700.–.
+1) Fassung gemäss RRV vom 20. August 2007.
 
-1) Fassung gemäss RRV vom 7. Juli 2004, in Kraft gesetzt auf den 1. August 2004.
+1/2008
 
-10
-
-2/2005
+11
