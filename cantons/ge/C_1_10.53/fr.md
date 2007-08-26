@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre d'enseignement professionnel technique et artisanal"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/172226/fr"
+version: "2007-08-27"
+source: "https://www.lexfind.ch/tolv/172228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
 
 Règlement du centre d'enseignement
 professionnel technique et artisanal
+(REPTA)
 
 C 1 10.53
 
@@ -19,7 +20,7 @@ du 18 août 1997
 (Entrée en vigueur : 25 août 1997)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 (ci-après : loi fédérale);
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 (ci‑après : loi fédérale);
 vu l'ordonnance sur la formation professionnelle, du 7 novembre 1979;
 vu l'ordonnance concernant l'organisation, les conditions d'admission, la promotion et l'examen final de l'école professionnelle supérieure, du 8 février 1983;
 vu l'ordonnance concernant les conditions minimales de reconnaissance des écoles techniques, du 25 novembre 1982;
@@ -32,7 +33,7 @@ arrête :
 
 Chapitre I Définition et but
 Art. 1 Définition
-1 Le centre d'enseignement professionnel technique et artisanal (CEPTA - ci-après : centre) est un établissement de l'enseignement secondaire postobligatoire au sens de l'article 44A
+1 Le centre d'enseignement professionnel technique et artisanal (CEPTA - ci‑après : centre) est un établissement de l'enseignement secondaire postobligatoire au sens de l'article 44A
 de la loi sur l'instruction publique, du 6 novembre 1940. (1)
 2 Il comprend :
 a) une école professionnelle au sens de l'article 27 de la loi fédérale qui dispense aux apprentis en entreprise, dans le cadre de l'enseignement obligatoire, des connaissances
@@ -106,9 +107,9 @@ f) les commissions d'études mandatées par la direction.
 Art. 8 Coordination externe
 La coordination externe du centre est assumée par la direction en collaboration avec :
 a) pour l'apprentissage : l'office, la direction de l'école supérieure de commerce, de l'école des arts décoratifs, de l'école de culture générale, du centre de formation
+
 professionnelle santé-social, du centre horticole; (2)
 b) pour la maturité professionnelle : la direction de l'école d'ingénieurs de Genève, de l'école supérieure de commerce, de l'école des arts décoratifs, du centre horticole;
-
 c) pour les formations et perfectionnements pour adultes : l'office.
 
 Chapitre V Participation de l'ensemble du corps enseignant
@@ -195,8 +196,8 @@ Art. 21 Fraude
 Toute fraude ou tentative de fraude entraîne la note 1 pour le travail au cours duquel elle a eu lieu et le cas échéant, une sanction disciplinaire.
 
 Chapitre IX Résultats scolaires et promotion
-Art. 22 Promotion
 
+Art. 22 Promotion
 1 Un élève est promu lorsque sa moyenne générale de travail est égale ou supérieure à 4 et qu'il n'a pas plus d'une note inférieure à 3.
 Redoublement
 
@@ -287,9 +288,9 @@ Art. 34 Sanctions disciplinaires
 1 Les sanctions disciplinaires sont énumérées de façon exhaustive aux articles 19 et 20 du règlement de l'enseignement secondaire, ainsi qu'à l'article 71 de la loi fédérale.
 2 Demeurent réservées les compétences du département selon l'article 155 de la loi sur la formation professionnelle.
 3 Sont de la compétence du maître :
+
 a) l'avertissement;
 b) la diminution de la note de conduite;
-
 c) un travail de punition;
 d) le renvoi de la leçon;
 e) une retenue en classe.
@@ -323,7 +324,7 @@ Seule la violation d'une prescription formelle de la loi ou d'un règlement peut
 2 Demeurent réservées les dispositions particulières relatives aux sanctions disciplinaires prévues dans le règlement de l'enseignement secondaire ainsi que celles qui figurent dans la
 loi fédérale.
 
-Chapitre XIV Dispositions finales
+Chapitre XIV Dispositions finales et transitoires(3)
 Art. 40 Dispositions internes
 Sont approuvées par le conseiller ou la conseillère d'Etat chargé du département, sur préavis de la direction générale de l'enseignement secondaire postobligatoire :
 a) le règlement interne du centre qui précise le présent règlement;
@@ -335,6 +336,15 @@ a) le règlement du centre d'enseignement professionnel pour l'industrie et l'ar
 b) le règlement des écoles techniques et de métiers, du 20 août 1986.
 Art. 42 Entrée en vigueur
 Le présent règlement entre en vigueur le 25 août 1997.
+Art. 43(3) Dispositions transitoires
+Modification du 19 septembre 2007
+
+1 Le département de l'instruction publique est autorisé à prendre, à titre transitoire, les dispositions internes nécessaires, jusqu'à la mise en œuvre complète de la réorganisation des
+filières de formation du centre d'enseignement professionnel technique et artisanal en :
+a) centre de formation professionnelle - construction;
+b) centre de formation professionnelle - services et hôtellerie/restauration;
+c) centre de formation professionnelle - technique.
+2 Les dispositions transitoires internes édictées à cet effet par le département de l'instruction publique sont approuvées par le conseiller d'Etat en charge du département.
 
 RSG
 
@@ -354,12 +364,13 @@ Entrée en vigueur
 
 18.06.2003
 18.05.2005
+19.09.2007
 
 26.06.2003
 26.05.2005
+27.08.2007
 
 Modifications :
 1. n.t. : 7° cons., 1/1, 3/4, 13/2-4
 2. n.t. : 8/a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n. : 43; n.t. : chap. XIV
