@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "C 1 10.27"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2005-08-22"
-source: "https://www.lexfind.ch/tolv/173344/fr"
+version: "2007-08-27"
+source: "https://www.lexfind.ch/tolv/173346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31231"
 format: "pdf"
 ---
 
 Règlement du cycle d'orientation
+(RCO)
 
 C 1 10.27
 
@@ -59,7 +60,7 @@ l'enseignement secondaire, du 14 octobre 1998.
 Art. 5 Conseil de direction
 1 Les directrices et les directeurs de collège sont réunis en conseil de direction sous la présidence de la directrice ou du directeur général.
 2 Le conseil de direction préavise toutes les questions qui lui sont soumises par la direction générale et émet des propositions concernant le fonctionnement et l'évolution de l'école,
-notammentdans les domaines de l'enseignement, des programmes, des manuels, des méthodes et de l'administration.
+notamment dans les domaines de l'enseignement, des programmes, des manuels, des méthodes et de l'administration.
 
 Chapitre III Corps enseignant
 Art. 6 Statut et missions de la maîtresse ou du maître
@@ -96,12 +97,12 @@ l'ensemble des maîtresses ou maîtres concernés. La direction générale fixe 
 2 Dans chaque établissement du cycle d'orientation, les enseignantes et les enseignants d'une même discipline ou d'un groupe de disciplines élisent une représentante ou un
 représentant de discipline du collège. Elle ou il participe aux réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit
 avec la direction du collège, elle ou il développe les actions nécessaires à l'évolution de sa discipline. La directrice ou le directeur peut réunir une assemblée des représentantes et des
+
 représentants de discipline du collège.
 3 La présidence de groupe réunit les représentantes et les représentants de discipline du collège ou des commissions désignées dans ce groupe, ou l'ensemble des maîtresses et
-
 maîtres de la discipline pour discuter des questions qui lui sont soumises par la direction générale ou pour étudier spontanément toute question touchant à la discipline concernée.
 4 Les groupes peuvent être appelés à préaviser des questions touchant à l'enseignement, aux plans d'études, aux méthodes et aux moyens d'enseignement. En collaboration avec la
-direction générale,les groupes sont chargés de définir les modalités de l'évaluation commune dans les disciplines concernées et de l'élaboration des tests et des épreuves.
+direction générale, les groupes sontchargés de définir les modalités de l'évaluation commune dans les disciplines concernées et de l'élaboration des tests et des épreuves.
 5 Les présidences de groupe peuvent se réunir en conférence pour examiner les problèmes concernant une ou plusieurs disciplines.
 6 Le mode de désignation et le cahier des charges de la présidence de la conférence, des présidences de groupe et des représentantes et représentants de discipline du collège sont
 définis dans le règlement interne du cycle d'orientation.
@@ -119,7 +120,7 @@ professionnelle et de l'infirmière ou de l'infirmier collaborent à la mission 
 des élèves en difficulté. L'équipe travaille en lien étroit avec les enseignantes, les enseignants et les membres de la direction.
 2 La conseillère ou le conseiller social intervient à la fois en tant qu'assistant social, éducateur, animateur ou médiateur sur toutes les questions qui lui sont soumises qu'elles soient
 d'ordre social, scolaire, personnel ou familial.
-3 La ou le psychologue détaché par le service médico-pédagogique assure les fonctions d'assistance psychologique etpsychothérapeutique et d'aide à l'orientation auprès des élèves,
+3 La ou le psychologue détaché par le service médico-pédagogique assure les fonctions d'assistance psychologique et psychothérapeutique et d'aide à l'orientation auprès des élèves,
 de leurs parents et des autres partenaires de l'école. Ses prestations sont définies par un accord entre le cycle d'orientation et le service.
 4 La ou le psychologue conseiller d'orientation scolaire et professionnelle détaché par l'office pour l'orientation, la formation professionnelle et continue assure la fonction d'aide à
 l'élaboration des projets d'études ou de formation professionnelle auprès des élèves, de leurs parents et des autres partenaires de l'école. Ses prestations sont définies par un accord
@@ -181,23 +182,23 @@ Tout changement de nom, de prénom, de nationalité (de même que tout changemen
 du collège.
 
 Chapitre VIII Normes d'admission
-Art. 25 Admission au 7 e degré
 
+Art. 25 Admission au 7 e degré
 1 L'admission au 7 e degré des élèves promus de 6 e primaire prend en compte :
 a) l'évaluation en français et en mathématiques;
 b) les objectifs atteints en 6 e primaire;
 c) les résultats aux épreuves cantonales organisées par la direction de l'enseignement primaire;
 d) l'avis de l'enseignant de 6 e primaire;
 e) l'avis de l'élève et de ses parents.
-2 Les élèves admis au 7 e degré sont répartis dans les groupements suivants :
-a) Regroupement A : pour l'élève qui a obtenu, en fin de cycle moyen II, une note au moins égale à 4 dans chacune des disciplines français structuration, français communication
-et mathématiques;
-b) Regroupement B : pour l'élève qui a obtenu, en fin de cycle moyen II, l'une des notes au moins égale à 4 et les deux autres au moins égales à 3 dans chacune des disciplines
-français structuration, français communication et mathématiques;
-c) Regroupement C : pour l'élève qui a obtenu, en fin de cycle moyen II, des notes inférieures à 4 mais au moins égales à 3 dans chacune des disciplines français structuration,
-français communication et mathématiques.
-Dans les établissements à niveaux et à options, les élèves admis au 7 e degré sont inscrits dans des classes hétérogènes. (3)
-3 L'article 43, alinéa 2, du règlement de l'enseignement primaire, du 7 juillet 1993, est réservé. (3)
+2 Les élèves admis au 7 e degré sont répartis dans les regroupements suivants :
+a) Regroupement A : pour l'élève qui a obtenu, en fin de cycle moyen, une note au moins égale à 4,0 dans chacune des disciplines français I (communication), français II
+(grammaire, vocabulaire, conjugaison, orthographe) et mathématiques;
+b) Regroupement B : pour l'élève qui a obtenu, en fin de cycle moyen, l'une des notes au moins égale à 4,0 et les deux autres au moins égales à 3,0 dans chacune des
+disciplines français I, français II et mathématiques;
+c) Regroupement C : pour l'élève qui a obtenu, en fin de cycle moyen, des notes inférieures à 4,0 mais au moins égales à 3,0 dans chacune des disciplines français I, français II
+et mathématiques.
+Dans les établissements à niveaux et à options, les élèves admis au 7 e degré sont inscrits dans des classes hétérogènes. (4)
+3 L'article 53, alinéa 2, du règlement de l'enseignement primaire, du 7 juillet 1993, est réservé. (3)
 Art. 26 Cas particuliers
 Les directions des collèges peuvent accorder, à la demande des parents, des dérogations dans les cas limites en tenant compte notamment du rapport de l'institutrice ou de l'instituteur
 et du résultat aux tests de raisonnement.
@@ -206,7 +207,7 @@ Les élèves non francophones, inscrits à leur arrivée à Genève au cycle d'o
 attentifs aux conséquences que peut entraîner cette dispense sur leurs études ultérieures.
 Art. 28 Ecoles privées
 Les élèves provenant des écoles privées passent en principe des épreuves d'orientation. Pour les admissions en 7 e , il est tenu compte, de manière adéquate, des préavis
-circonstanciés des directions des écoles privées. Pour les admissions en 8e et 9 e année, il est tenu compte, de manière adéquate,des demandes motivées des écoles de provenance
+circonstanciés des directions des écoles privées. Pour les admissions en 8e et 9 e année, il est tenu compte, de manière adéquate, des demandes motivées des écoles de provenance
 portant sur les dispenses d'épreuves d'orientation.
 
 Chapitre IX Evaluation et travail scolaire
@@ -265,9 +266,9 @@ c) les classes « sport et art » destinées à des élèves qui ont atteint un 
 Art. 38 Promotion et admission au 10 e degré
 1 La promotion de l'élève est soumise aux conditions suivantes :
 a) Norme de base : une moyenne annuelle de 3,5 est requise pour chaque discipline.
+
 b) Tolérances : l'élève qui ne remplit pas la norme de base est néanmoins promu à condition que sa moyenne générale annuelle soit au moins égale à 4,0 et qu'il n'ait pas plus de
 trois notes entre 3 et 3,4 ou pas plus de deux notes entre 2,5 et 3,4.
-
 c) La note minimum de 3 est exigée en français et en mathématiques.
 2 Tout élève qui remplit les conditions de l'alinéa 1 est admis au 10 e degré dans une filière de formation de l'enseignement secondaire II.
 3 Pour le surplus, les conditions d'admission dans les filières de formation du secondaire II, établies en accord avec le cycle d'orientation, sont fixées dans les règlements de formation
@@ -356,9 +357,9 @@ légal et en informer la direction.
 l'article 13 de la loi sur l'instruction publique.
 Art. 50 Participation à des manifestations ou séjours pendant les heures et les périodes scolaires.
 1 Les élèves peuvent exceptionnellement participer à des célébrations, à des manifestations ou à des séjours organisés pendant le temps réservé à l'enseignement s'ils y sont
+
 expressément autorisés par la direction du collège, la direction générale ou le chef du département.
 2 Les demandes, écrites et motivées par les parents, doivent être adressées au moins 15 jours à l'avance :
-
 a) à la direction du collège, s'il s'agit d'un seul élève ou d'un groupe d'élèves de la même classe ou de la même école;
 b) à la direction générale du cycle d'orientation, s'il s'agit d'un groupe d'élèves répartis dans plusieurs écoles différentes;
 c) à la présidence du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs ordres d'enseignement.
@@ -432,14 +433,15 @@ Entrée en vigueur
 12.06.2002
 23.03.2005
 17.08.2005
+04.04.2007
 
 01.09.2002
 02.04.2005
 22.08.2005
+27.08.2007
 
 Modifications :
 1. n.t. : 6/1
 2. n.t. : 13/4
 3. n. : 25/3; n.t. : 25/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 25/2
