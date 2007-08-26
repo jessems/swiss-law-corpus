@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.247"
 title: "Arrêté réglant l'organisation et le fonctionnement des structures \"Sports-Arts-Etudes\" dans les écoles secondaires 1"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59576/fr"
+version: "2007-08-27"
+source: "https://www.lexfind.ch/tolv/59577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11278"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ réglant l'organisation et le fonctionnement des structures
 "Sports-Arts-Etudes" dans les écoles secondaires 1
 
 Etat au
-24 mai 2006
+27 août 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -62,14 +62,6 @@ Art. 4 Le GP SAE coordonne et évalue les activités proposées dans les
 structures "Sports-Arts-Etudes" (ci-après: SAE) locales et propose des
 adaptations nécessaires le cas échéant.
 
-Composition
-
-Art. 5
-
-1
-
-Le GP SAE est composé:
-
 FO 2004 No 23
 1)
 RSN 410.10
@@ -81,14 +73,22 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 410.247
-– d'un-e représentant-e du service de l'enseignement obligatoire (président),
-– d'un-e représentant-e du service cantonal des sports;
-– de deux représentant-e-s d’une direction secondaire 1;
-– d'un-e représentant-e du Conservatoire neuchâtelois;
-– d’un médecin scolaire;
-– d’un-e délégué-e cantonal-e à l’éducation physique et sportive;
-– d'un-e représentant-e du service de l’enseignement universitaire;
-– d'un-e délégué-e de chaque commission technique en activité.
+Composition
+
+Art. 54)
+
+1
+
+Le GP SAE est composé:
+
+a) d'un-e représentant-e du service de l'enseignement obligatoire (président);
+b) d'un-e représentant-e du service des sports;
+c) de deux représentant-e-s d’une direction secondaire 1;
+d) d'un-e représentant-e du Conservatoire de musique neuchâtelois;
+e) d’un médecin scolaire;
+f) d’un-e délégué-e cantonal-e à l’éducation physique et sportive;
+g) d'un-e représentant-e du service des hautes écoles et de la recherche;
+h) d'un-e délégué-e de chaque commission technique en activité.
 2
 
 Il assume en particulier les tâches suivantes:
@@ -146,7 +146,11 @@ scolaire ou commission scolaire) est formée en principe au moins:
 
 Des expert-e-s peuvent être convoqué-e-s par la commission technique.
 
+4)
+
 2
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
 
 410.247
 IV. Elèves
