@@ -4,8 +4,8 @@ sr: "916.443.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/492"
 title: "Verordnung des BVET (1/07) vom 7. August 2007 über Massnahmen zur Bekämpfung der Maul- und Klauenseuche"
 lang: "de"
-version: "2007-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20070811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20070811-de-pdf-a.pdf"
+version: "2007-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20070828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20070828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Maul- und Klauenseuche
 
 916.443.105.1
 
-vom 7. August 2007 (Stand am 11. August 2007)
+vom 7. August 2007 (Stand am 28. August 2007)
 
 Das Bundesamt für Veterinärwesen (BVET),
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -26,16 +26,10 @@ Art. 13
 
 Massnahmen zum Schutz gegen die Maul- und Klauenseuche
 
-Zur Verhinderung einer Seuchenverschleppung im Zusammenhang mit der Maulund Klauenseuche im Vereinigten Königreich sind die Massnahmen gemäss Entscheidung 2007/554/EG der Kommission der Europäischen Gemeinschaft vom
-9. August 20074 mit bestimmten Massnahmen zum Schutz gegen die Maul- und
-Klauenseuche im Vereinigten Königreich und zur Aufhebung der Entscheidung
-2007/552/EG5 für die Schweiz anwendbar.
-Art. 2
-
-Reiseverkehr
-
-Im Reiseverkehr ist das Einführen von Tierprodukten von Rindern, Schafen, Ziegen
-und Schweinen sowie von anderen Paarhufern aus Grossbritannien verboten.
+Zur Verhinderung einer Seuchenverschleppung im Zusammenhang mit der Maulund Klauenseuche im Vereinigten Königreich sind die Massnahmen gemäss Entscheidung 2007/588/EG der Kommission der Europäischen Gemeinschaft vom
+24. August 20074 zur Änderung der Entscheidung 2007/554/EG5 mit bestimmten
+Massnahmen zum Schutz gegen die Maul- und Klauenseuche im Vereinigten Königreich für die Schweiz anwendbar.
+Art. 26
 Art. 3
 
 Inkrafttreten
@@ -48,13 +42,15 @@ SR 916.40
 2
 SR 916.443.10
 3
-Fassung gemäss Ziff. I der V des BVET vom 10. Aug. 2007 (AS 2007 3893).
+Fassung gemäss Ziff. I der V des BVET vom 27. Aug. 2007 (AS 2007 4137).
 4
-ABl. L 210 vom 9.08.2007, S. 36;
-http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_210/l_21020070810de00360047.pdf
+ABl. L 220 vom 25.08.2007, S. 27;
+http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_220/l_22020070825de00270029.pdf
 5
-ABl. L 206 vom 7.08.2007, S. 10;
-http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_206/l_20620070807de00100021.pdf
+ABl. L 210 vom 10.08.2007, S. 36;
+http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_210/l_21020070810de00360047.pdf
+6
+Aufgehoben durch Ziff. I der V des BVET vom 27. Aug. 2007 (AS 2007 4137).
 
 1
 
