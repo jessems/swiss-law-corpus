@@ -1,27 +1,57 @@
 ---
 jurisdiction: "SH"
 number: "412.107"
-title: "Beschluss des Regierungsrates des Kantons Schaffhausen über den Beitritt zur Berufsschulvereinbarung vom 30. August 2001"
+title: "Beschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/71148/de"
+version: "2007-08-28"
+source: "https://www.lexfind.ch/tolv/71150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14089"
 format: "pdf"
 ---
 
-Beschluss
-des Regierungsrates des Kantons Schaffhausen über den Beitritt zur Berufsschulvereinbarung vom 30.
-August 2001
-vom 12. März 2002
+412.107
 
-Der Regierungsrat des Kantons Schaffhausen
+Beschluss über den
+Beitritt zur Interkantonalen Vereinbarung über
+die Beiträge an die Ausbildungskosten in der
+beruflichen Grundbildung
+(Berufsfachschulvereinbarung, BFSV)
+vom 28. August 2007
+
+Der Regierungsrat des Kantons Schaffhausen,
+gestützt auf Art. 2 Abs. 4 des Einführungsgesetzes zum Berufsbildungsgesetz vom 8. Mai 2006,
 beschliesst:
-1. Der Kanton Schaffhausen tritt der neuen interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der
-Berufsbildung (Berufsschulvereinbarung) vom 30. August 2001 bei.
-2. Dieser Beschluss ist zusammen mit der Vereinbarung nach deren Zustandekommen im Amtsblatt zu veröffentlichen 1) und in die kantonale
-Gesetzessammlung aufzunehmen.
+1.
+
+2.
+
+Der Kanton Schaffhausen tritt der Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom
+22. Juni 2006 bei.
+Dieser Beschluss ist zusammen mit der Vereinbarung im
+Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Schaffhausen, 28. August 2007
+
+Im Namen des Regierungsrates
+Der Präsident:
+Dr. Erhard Meister
+Der Staatsschreiber:
+Dr. Reto Dubach
 
 Fussnoten:
-Amtsblatt 2002, S. 1212
+1) Amtsblatt 2007, S. 1276.
 
-1) Amtsblatt 2002, S. 1212.
+Amtsblatt 2007, S. 1276
+Schaffhauser Rechtsbuch 1997
+
+1/2008
+
+1
+
+412.107
+
+2
+
+Berufsfachschulvereinbarung
+
+Schaffhauser Rechtsbuch 1997
