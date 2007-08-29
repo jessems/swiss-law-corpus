@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-fr-pdf-a.pdf"
+version: "2007-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20070830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20070830-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 11 octobre 2005)
+(Etat le 30 août 2007)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -62,19 +62,19 @@ RS 0.632.290.13
 Tarifs douaniers
 
 Art. 2
-Afin que soit considérée comme suisse une montre dont le mouvement est de fabrication suisse pour 50% au moins de la valeur de toutes les pièces constitutives y
-compris le coût de l’assemblage en vertu de l’article 2, alinéa 2 b, de l’Ordonnance
-du Conseil fédéral suisse du 23 décembre 19715 réglant l’utilisation du nom
-«Suisse» pour les montres, une procédure de certification est établie entre la Suisse
-et la Communauté selon les règles suivantes:
+Afin que soit considérée comme suisse une montre dont le mouvement est de fabrication suisse pour 50 % au moins de la valeur de toutes les pièces constitutives y
+compris le coût de l’assemblage en vertu de l’art. 2, al. 2 b, de l’Ordonnance du
+Conseil fédéral suisse du 23 décembre 19715 réglant l’utilisation du nom «Suisse»
+pour les montres, une procédure de certification est établie entre la Suisse et la
+Communauté selon les règles suivantes:
 1. Les ébauches de mouvements de montres fabriquées dans la Communauté dont la
 liste figure en annexe à l’Accord, ainsi que les parties réglantes et autres pièces
 constitutives de mouvements de montres fabriquées dans la Communauté et complémentaires des ébauches de fabrication suisse ou communautaire, sont considérées
 de qualité équivalente à celle des ébauches et pièces de fabrication suisse ayant des
 caractéristiques techniques comparables. Il est entendu que les montres et mouvements de montres assemblés à partir de ces ébauches et pièces doivent satisfaire aux
 exigences du contrôle technique légal en Suisse.
-2. La liste des ébauches fabriquées dans la Communauté prévue au paragraphe 1 du
-présent article sera régulièrement mise à jour selon les modalités suivantes:
+2. La liste des ébauches fabriquées dans la Communauté prévue au par. 1 du présent
+article sera régulièrement mise à jour selon les modalités suivantes:
 
 5
 
@@ -88,7 +88,7 @@ d’ébauches. La Chambre Suisse de l’Horlogerie inscrit sans délai le ou les
 nouveaux calibres sur ladite liste. Dans les cas où l’inscription serait demandée pour un calibre d’ébauches ayant déjà été utilisé en Suisse et ayant subi
 des échecs au contrôle technique légal en Suisse, la Chambre Suisse de
 l’Horlogerie peut contester l’inscription. Dans cette éventualité, le requérant
-peut recourir à la procédure prévue au paragraphe 3 du présent article.
+peut recourir à la procédure prévue au par. 3 du présent article.
 
 b)
 
@@ -97,26 +97,26 @@ Chambre Suisse de l’Horlogerie par les organisations horlogères communautaire
 
 c)
 
-Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
-radiation des calibres d’ébauches concernés figurant sur la liste et notifie
+Dans le cas où les exigences du contrôle technique légal en Suisse ne
+seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander
+la radiation des calibres d’ébauches concernés figurant sur la liste et notifie
 cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
-peut recourir à la procédure prévue au paragraphe 3 du présent article dans
-un délai de deux mois.
+peut recourir à la procédure prévue au par. 3 du présent article dans un délai
+de deux mois.
 
 d)
 
-Toute demande portant sur la modification de la liste selon les lettres a, b et
-c ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
+Toute demande portant sur la modification de la liste selon les let. a, b et c
+ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
 Suisse de l’Horlogerie.
 
 RS 232.119
 
-Produits horlogers - Ac. complémentaire avec la CEE
+Produits horlogers – Ac. complémentaire avec la CEE
 
 0.632.290.131
 
-3. En cas de contestation de l’équivalence de la qualité, la Commission Mixte prévue
-à l’article 9 de l’Accord du 30 juin 19676 est saisie sans délai par toute partie intéressée.
+3. En cas de contestation de l’équivalence de la qualité, la Commission Mixte prévue à l’art. 9 de l’Accord du 30 juin 19676 est saisie sans délai par toute partie intéressée.
 De sa propre initiative, la partie la plus diligente demande une expertise conjointe à
 l’Institut pour le contrôle officiel de la qualité dans l’industrie horlogère suisse et à
 un Institut correspondant qualifié de la Communauté désigné par la partie intéressée
@@ -134,11 +134,15 @@ L’Accord ainsi que la liste y annexée sont publiés dans les journaux officie
 Parties Contractantes et communiqués aux fabricants d’horlogerie par les organisations professionnelles intéressées.
 Les modifications de la liste annexée font l’objet des mêmes publications et communications.
 Tous les trois ans au moins, à compter de l’entrée en vigueur de l’Accord, la Commission Mixte procède à la refonte de la liste pour tenir compte des inscriptions et
-radiations intervenues entre-temps. La liste ainsi refondue fait l’objet des mêmes publications et communications.
+radiations intervenues entre-temps. La liste ainsi refondue fait l’objet des mêmes
+publications et communications.
 Tous renseignements complémentaires peuvent être obtenus auprès des organisations professionnelles intéressées.
 Art. 4
 L’Accord peut être dénoncé par chaque Partie Contractante moyennant un préavis de
 douze mois.
+Art. 5
+L’Accord sera conclu et ratifié par les Parties Contractantes en conformité de leurs
+règles constitutionnelles respectives.
 
 6
 
@@ -150,14 +154,12 @@ RS 0.632.290.13
 
 Tarifs douaniers
 
-Art. 5
-L’Accord sera conclu et ratifié par les Parties Contractantes en conformité de leurs
-règles constitutionnelles respectives.
 Le présent Accord entre en vigueur le 1er janvier 1973 à condition que les instruments de ratification des Parties Contractantes aient été échangés avant cette date.
-Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le 30
-novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois suivant
-cet échange.
+Au cas où l’échange des instruments de ratification a lieu entre le 1er janvier et le
+30 novembre 1973, l’Accord entre en vigueur le premier jour du deuxième mois
+suivant cet échange.
 Fait à Bruxelles le 20 juillet 1972 en double exemplaire.
+
 Pour le
 Conseil fédéral suisse:
 
@@ -170,15 +172,15 @@ Th. C. Hijzen
 
 4
 
-Produits horlogers - Ac. complémentaire avec la CEE
+Produits horlogers – Ac. complémentaire avec la CEE
 
 0.632.290.131
 Annexe7
 
-Liste prévue à l’article 2
+Liste prévue à l’art. 2
 Calibres équivalents
 Société Cattin
-63/4 ×8 C 81
+63/4×8 C 81
 83/4 C 86–800
 83/4 C 86–810
 101/2 C 86–1000
@@ -233,7 +235,6 @@ France ébauches
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
-63/4–8 FE 6130
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -263,16 +264,19 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
-Quartz analogique, seconde au centre
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
-(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du 30 août 2005 (RO 2005 4391)
-de 2005 (RO 2005 4683) et la modification entrée en vigueur le 11 oct. 2005
-(RO 2005 4701).
+(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866),
+la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999
+(RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du
+30 août 2005 (RO 2005 4391) du 4 oct. 2005 (RO 2005 4683), la modification entrée en
+vigueur le 11 oct. 2005 (RO 2005 4701) et la modification entrée en vigueur le
+30 août 2007 (RO 2007 4123).
 
 5
 
 0.632.290.131
+63/4–8 FE 6130
 63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
@@ -328,12 +332,12 @@ de 2005 (RO 2005 4683) et la modification entrée en vigueur le 11 oct. 2005
 111/2 FE 11522
 111/2 FE 11536
 111/2 FE 11539
-111/2 FE 11549
 
 6
 
 Tarifs douaniers
 
+Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
@@ -391,11 +395,10 @@ Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date et phases de lune
-Quartz analogique, seconde au centre, jour, date, mois et phases de
-lune
 
-Produits horlogers - Ac. complémentaire avec la CEE
+Produits horlogers – Ac. complémentaire avec la CEE
 
+111/2 FE 11549
 111/2 FE 11599
 13 FE 7321
 13 FE 7322
@@ -407,6 +410,8 @@ FE 3 DA
 
 0.632.290.131
 
+Quartz analogique, seconde au centre, jour, date, mois et phases de
+lune
 Quartz analogique, seconde au centre, phases de lune, heure marée
 et amplitude marée
 Quartz analogique, seconde au centre, date
@@ -417,14 +422,14 @@ Ancre, automatique, seconde au centre, date, 28 800 A/h
 Ancre, automatique, seconde au centre, date, 28 800 A/h
 
 Société ISA SA
-ISA - 138/103 - 83/4’’’
+ISA–138/103–83/4’’’
 ISA 268/310, 63/4×8
 ISA 268/320, 63/4×8
 ISA K62/10 et 20/6,
 63/4×8
 ISA K62/310, 63/4×8
 ISA K62/320, 63/4×8
-ISA - K 63/302 - 13"
+ISA - K 63/302–13"
 ISA 369/11, 63/4×8
 ISA 389/11, 83/4
 ISA 389/31, 83/4
@@ -436,26 +441,25 @@ ISA 307/80, 101/2
 ISA 317/30, 111/2
 ISA 317/40, 111/2
 ISA 317/80, 111/2
-ISA 8162 - 111/2’’’
-ISA 125 – 7 ¾ 5 ½
-ISA 127 – 7 ¾
-122/133 – 7 ¾
-128/1331 – 8 ¾
-138/101 – 8 ¾
-120/1331 – 10 ½
-130/103 – 10 ½
-8153 – 11 ½
-8155 – 11 ½
-8154/220 – 11 ½
-8161/201 – 11 ½
-8161/202 – 11 ½
-8161/204 – 11 ½
-257/130 – 5 ½
-J326/101 – 6 ¾ 8
-J326/130 – 6 ¾ 8
-J328/103 – 8 ¾
-J320/103 – 10 ½
-J321/103 – 11 ½
+ISA 8162–111/2’’’
+ISA 125–73/4 51/2
+ISA 127–73/4
+122/133–73/4
+128/1331–83/4
+138/101–83/4
+120/1331–101/2
+130/103–101/2
+8153–111/2
+8155–111/2
+8154/220–111/2
+8161/201–111/2
+8161/202–111/2
+8161/204–111/2
+257/130–51/2
+J326/101–63/4 8
+J326/130–63/4 8
+J328/103–83/4
+J320/103–101/2
 
 Quartz analogique avec seconde au centre et date Hauteur 1,95 mm sur pont.
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
@@ -501,20 +505,172 @@ Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
-Quartz analogique, 3 aiguilles date
 
 7
 
 0.632.290.131
-638 – 6 ¾ 8
-2320/103 – 10 ½
-2321/103 – 11 ½
 
 Tarifs douaniers
 
+J321/103–111/2
+638–63/4 8
+2320/103–101/2
+2321/103–111/2
+267-130 6 ¾ 8
+326-101 6 ¾ 8
+326-130 6 ¾ 8
+326-168 6 ¾ 8
+336-101 6 ¾ 8
+336-130 6 ¾ 8
+336-168 6 ¾ 8
+638-1011 6 ¾ 8
+638-1301 6 ¾ 8
+K62-131 6 ¾ 8
+K62-132 6 ¾ 8
+
+Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
+Quartz analogique, 2 aiguilles
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, mise à l’heure par poussoir latéral.
+Quartz analogique, 2 aiguilles, mise à l’heure électronique par le
+fond.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 3 aiguilles, date
+Chronographe quartz analogique, date
+Chronographe quartz analogique, date à aiguille
+Chronographe quartz analogique, date, phase de lune
+Chronographe quartz analogique, jour, date
+Chronographe quartz analogique, 4 aiguilles, date, jour à aiguille,
+alarme
+Chronographe quartz analogique, date, alarme
+Chronographe quartz analogique, jour, date, alarme
+Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
+Chronographe quartz analogique, régate, date, alarme.
+Chronographe quartz analogique football, date.
+Chronographe quartz analogique marée, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
+
+222-130
+222-1332
+228-130
+228-1332
+238-101
+238-103
+338-103
+338-133
+K83-103
+K83-104
+220-130
+220-1332
+230-103
+330-103
+330-133
+2330-103
+331-103
+331-133
+1198-101
+1198-103
+1198-104
+2331-103
+8171-201
+8171-202
+8171-204
+8172-220
+8173
+
+7¾
+7¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+
+8174-201 11 ½
+8174-220 11 ½
+8175
+11 ½
+8270
+11 ½
+8271
+11 ½
+8272
+11 ½
+1198-105 13
+9001-1300 14
+9001-7300 14
+9002-1300 14
+9002-7300 14
+9003-1300 14
+
+8
+
+Produits horlogers – Ac. complémentaire avec la CEE
+
+9003-7300 14
+
+0.632.290.131
+
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -609,8 +765,6 @@ PUW
 101/2 PUW 242
 101/2 PUW 243
 
-8
-
 Quartz analog., ohne Sekunde, Höhe 1,90 mm
 Quartz analog., ohne Sekunde, Höhe 1,20 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
@@ -627,7 +781,11 @@ Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
 
-Produits horlogers - Ac. complémentaire avec la CEE
+9
+
+0.632.290.131
+
+Tarifs douaniers
 
 111/2 PUW 250
 111/2 PUW 251
@@ -639,8 +797,6 @@ Produits horlogers - Ac. complémentaire avec la CEE
 63/4×8 PUW 300
 63/4×8 PUW 310
 111/2 PUW 255
-
-0.632.290.131
 
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
@@ -678,26 +834,28 @@ quartz analogique sans seconde et avec date
 quartz analogique sans seconde et avec date
 
 Société TECHNOTIME
-TT 5820 – 5 ½ x 6 ¾
-TT 7024 – 8 ¾
-TT 8310 – 9 x 10 ½
-TT 7532 – 11 ½
-TT 75210 – 11 ½
-TT 7524 – 11 ½
-TT 75240 – 11 ½
-TT 7536 – 11 ½
-TT 7529 – 11 ½
-TT 7539 – 11 ½
-TT 7549 – 11 ½
-TT 7591 – 11 ½
-TT 7599 – 11 ½
-TT 7334 – 13
-TT 7331 – 13
-TT 73310 – 13
-TT 7335 – 13
-TT 73350 – 13
-TT 731 – 13 ¼
-TT 741 – 13 ¼
+TT 5820–51/2 x 63/4
+TT 7024–83/4
+TT 8310–9 x 101/2
+TT 7532–111/2
+TT 75210–111/2
+TT 7524–111/2
+TT 75240–111/2
+TT 7536–111/2
+TT 7529–111/2
+TT 7539–111/2
+TT 7549–111/2
+TT 7591–111/2
+TT 7599–111/2
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
+
+10
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -727,32 +885,28 @@ automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
 
-9
+Produits horlogers – Ac. complémentaire avec la CEE
 
 0.632.290.131
 
-Tarifs douaniers
-
 Société FRALSEN
-13 ½
-13 ½
-14 ¼
-14 ¼
+131/2
+131/2
+141/4
+141/4
 
 M.918 EL
 M.919 EL
 M.301 EL
 M.360
 
-14 ¼
+141/4
 
 M.365
 
-14 ¼
+141/4
 
 M.366
-
-10
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
@@ -766,3 +920,11 @@ automatique de la déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures, minutes,
 secondes dans 24 villes du monde, date à guichet et
 heure d’été avec réglage des saisons
+
+11
+
+0.632.290.131
+
+12
+
+Tarifs douaniers
