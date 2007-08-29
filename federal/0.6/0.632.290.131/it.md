@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-it-pdf-a.pdf"
+version: "2007-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20070830/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20070830-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 11 ottobre 2005)
+(Stato 30 agosto 2007)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -64,7 +64,7 @@ Tariffa doganale
 
 Art. 2
 Al fine di poter considerare svizzero l’orologio il cui movimento è di fabbricazione
-svizzera per almeno il 50% del valore di tutti i pezzi costitutivi, ivi comprese le spese
+svizzera per almeno il 50 % del valore di tutti i pezzi costitutivi, ivi comprese le spese
 di assiematura in virtù dell’articolo 2 capoverso 2 lett. b dell’ordinanza del Consiglio
 federale svizzero del 23 dicembre 19716 concernente l’utilizzazione della designazione «Svizzera» per gli orologi, fra la Svizzera e la Comunità si è stabilita una
 procedura di autenticazione secondo le seguenti norme:
@@ -115,7 +115,7 @@ Ogni domanda di modifica dell’elenco, secondo le lettere a), b) e c) summenzio
 
 RS 232.119
 
-Prodotti orologieri - Acc. complementare con la CEE
+Prodotti orologieri – Acc. complementare con la CEE
 
 0.632.290.131
 
@@ -178,7 +178,7 @@ Th. C. Hijzen
 
 4
 
-Prodotti orologieri - Acc. complementare con la CEE
+Prodotti orologieri – Acc. complementare con la CEE
 
 0.632.290.131
 Allegato8
@@ -195,8 +195,8 @@ Società Cattin
 111/2 C 80
 111/2 C 86–1100
 111/2 C 86–1110
-63/4 × 8 C 64
-63/4 × 8 C 64
+63/4×8 C 64
+63/4×8 C 64
 101/2–111/2 C 66
 101/2–111/2 C 56
 
@@ -220,7 +220,7 @@ France Ebauches
 63/4–8 FE163.3
 83/4 FE 163.1
 83/4 FE 163.4
-101/2 –111/2 263/68 E 21
+101/2–111/2 263/68 E 21
 101/2 FE 233/72 E 21
 111/2 FE 233/69 E 21
 111/2 FE 140 C
@@ -241,6 +241,8 @@ France Ebauches
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
+63/4–8 FE 6130
+63/4–8 FE 6220
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -270,17 +272,18 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
+Quartz analogique, seconde au centre
+Quartz analogique, sans seconde
 
-Nuovo testo giusta il n. I 1 della D della Commissione mista orologiera del 4 mag. 1994
-(RU 1994 3149). Aggiornato giusta la modificazione del 1996 (RU 1996 2866), la modificazione del 1999 (RU 1999 1405), la modificazione del 1999 (RU 2000 82), le modificazioni (RU 2002 81 454), le modificazione entrate in vigore il 30 ago. 2005 (RU 2005
-4391), la modificazione entrata in vigore il 4 ott. 2005 (RU 2005 4683) e la modificazione
-entrata in vigore l'11 ott. 2005 (RU 2005 4701).
+Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4 mag. 1994
+(RU 1994 3149). Aggiornato dalle modifiche del 1996 (RU 1996 2866), del 1999 (RU 1999
+1405), del 1° lug. 1999 (RU 2000 82), del 2002 (RU 2002 81 454), del 30 ago. 2005
+(RU 2005 4391), del 4 ott. 2005 (RU 2005 4683), dalla modifica in vigore dal 11 ott. 2005
+(RU 2005 4701) e dalla modifica in vigore dal 30 ago. 2007 (RU 2007 4123).
 
 5
 
 0.632.290.131
-63/4–8 FE 6130
-63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
 63/4–8 FE 6380
@@ -335,13 +338,12 @@ entrata in vigore l'11 ott. 2005 (RU 2005 4701).
 111/2 FE 11032
 111/2 FE 11522
 111/2 FE 11536
+111/2 FE 11539
 
 6
 
 Tariffa doganale
 
-Quartz analogique, seconde au centre
-Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde, mise à l’heure électrique
@@ -398,17 +400,16 @@ Quartz analogique, seconde au centre, date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
+Quartz analogique, seconde au centre, jour, date et
+phases de lune
 
-Prodotti orologieri - Acc. complementare con la CEE
+Prodotti orologieri – Acc. complementare con la CEE
 
 0.632.290.131
 
-111/2 FE 11539
-
-Quartz analogique, seconde au centre, jour, date et
-phases de lune
-Quartz analogique, seconde au centre, jour, date, mois et
 111/2 FE 11549
+
+Quartz analogique, seconde au centre, jour, date, mois et
 phases de lune
 Quartz analogique, seconde au centre, phases de lunes, heure
 111/2 FE 11599
@@ -423,18 +424,18 @@ Quartz analogique, seconde au centre, jour et date
 DA
 Ancre, automatique, seconde au centre, date, 28 800 A/h
 111/2 FE 41131
-Ancre, automatique, seconde au centre, date, 28 800 A/h
 111/2 FE 42131
+Ancre, automatique, seconde au centre, date, 28 800 A/h
 
 Société ISA SA
-ISA - 138/103 - 83/4’’’
+ISA–138/103–83/4’’’
 ISA 268/310 63/4×8
 ISA 268/320 63/4×8
 ISA K62/10 63/4×8
 et 20/6
 ISA K62/310 63/4×8
 ISA K62/320 63/4×8
-ISA - K63/302 - 13″
+ISA–K63/302–13″
 ISA 369/11 63/4×8
 ISA 389/11 83/4
 ISA 389/31 83/4
@@ -447,17 +448,22 @@ ISA 317/30 111/2
 ISA 317/40 111/2
 ISA 317/80 111/2
 ISA 8162 111/2’’’
-ISA 125 – 7 ¾ 5 ½
-ISA 127 – 7 ¾
-122/133 – 7 ¾
-128/1331 – 8 ¾
-138/101 – 8 ¾
-120/1331 – 10 ½
-130/103 – 10 ½
-8153 – 11 ½
-8155 – 11 ½
-8154/220 – 11 ½
-8161/201 – 11 ½
+ISA 125–73/4 51/2
+ISA 127–73/4
+122/133–73/4
+128/1331–83/4
+138/101–83/4
+120/1331–101/2
+130/103–101/2
+8153–111/2
+8155–111/2
+8154/220–111/2
+8161/201–111/2
+8161/202–111/2
+8161/204–111/2
+257/130–51/2
+J326/101–63/4 8
+J326/130–63/4 8
 
 Quartz analogique avec seconde au centre et date - Hauteur 1,95
 mm sur pont
@@ -497,25 +503,6 @@ Chronographe quartz alarme analogique avec compteur 1/5 de
 seconde et 30 minutes date et jour par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date
-
-7
-
-0.632.290.131
-
-8161/202 – 11 ½
-8161/204 – 11 ½
-257/130 – 5 ½
-J326/101 – 6 ¾ 8
-J326/130 – 6 ¾ 8
-J328/103 – 8 ¾
-J320/103 – 10 ½
-J321/103 – 11 ½
-638 – 6 ¾ 8
-2320/103 – 10 ½
-2321/103 – 11 ½
-
-Tariffa doganale
-
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
@@ -523,12 +510,176 @@ Chronographe quartz analogique avec compteur 1/5 de seconde et
 Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
+
+7
+
+0.632.290.131
+
+Tariffa doganale
+
+J328/103–83/4
+J320/103–101/2
+J321/103–111/2
+638–63/4 8
+2320/103–101/2
+2321/103–111/2
+267-130 63/4 8
+326-101 63/4 8
+326-130 63/4 8
+326-168 63/4 8
+336-101 63/4 8
+336-130 63/4 8
+336-168 63/4 8
+638-1011 63/4 8
+638-1301 63/4 8
+K62-131 63/4 8
+K62-132 63/4 8
+
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
+Quartz analogique, 2 aiguilles
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, mise à l’heure par poussoir latéral.
+Quartz analogique, 2 aiguilles, mise à l’heure électronique par le
+fond.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 3 aiguilles, date
+Chronographe quartz analogique, date
+Chronographe quartz analogique, date à aiguille
+Chronographe quartz analogique, date, phase de lune
+Chronographe quartz analogique, jour, date
+Chronographe quartz analogique, 4 aiguilles, date, jour à aiguille,
+alarme
+Chronographe quartz analogique, date, alarme
+Chronographe quartz analogique, jour, date, alarme
+Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
+Chronographe quartz analogique, régate, date, alarme.
+Chronographe quartz analogique football, date.
+Chronographe quartz analogique marée, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+
+222-130
+222-1332
+228-130
+228-1332
+238-101
+238-103
+338-103
+338-133
+K83-103
+K83-104
+220-130
+220-1332
+230-103
+330-103
+330-133
+2330-103
+331-103
+331-133
+1198-101
+1198-103
+1198-104
+2331-103
+8171-201
+8171-202
+8171-204
+8172-220
+8173
+
+73/4
+73/4
+83/4
+83/4
+83/4
+83/4
+83/4
+83/4
+83/4
+83/4
+101/2
+101/2
+101/2
+101/2
+101/2
+101/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+111/2
+
+8174-201 111/2
+8174-220 111/2
+8175
+111/2
+8270
+111/2
+8271
+111/2
+8272
+111/2
+1198-105 13
+9001-1300 14
+9001-7300 14
+9002-1300 14
+9002-7300 14
+
+8
+
+0.632.290.131
+
+Prodotti orologieri – Acc. complementare con la CEE
+
+9003-1300 14
+9003-7300 14
+
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
 
 Société Parrerin
 51/2–63/4 HP 6553
@@ -590,8 +741,6 @@ Hanhart GmbH
 19’’135
 19’’137
 
-8
-
 Compteur simple capacité
 Compteur simple capacité
 Compteur simple capacité
@@ -640,10 +789,6 @@ Echap. ancre
 Echap. ancre
 Echap. ancre
 
-Prodotti orologieri - Acc. complementare con la CEE
-
-0.632.290.131
-
 PUW
 33/4×6 PUW 211
 51/2×8 PUW 111
@@ -658,18 +803,6 @@ PUW
 83/4 PUW 931
 83/4 PUW 932
 101/2 PUW 241
-101/2 PUW 242
-101/2 PUW 243
-111/2 PUW 250
-111/2 PUW 251
-111/2 PUW 253
-111/2 PUW 256
-111/2 PUW 257
-111/2 PUW 258
-111/2 PUW 259
-63/4×8 PUW 300
-63/4×8 PUW 310
-111/2 PUW 255
 
 Quarz analog. ohne Sekunde, Höhe 1,90 mm
 Quarz analog. ohne Sekunde, Höhe 1,20 mm
@@ -684,6 +817,25 @@ Quarz analog. Mittelsekunde, Höhe 2,50 mm
 Quarz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 Quarz analog. ohne Sekunde, Kalender, Höhe 2,50 mm
 Quarz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
+
+9
+
+0.632.290.131
+101/2 PUW 242
+101/2 PUW 243
+111/2 PUW 250
+111/2 PUW 251
+111/2 PUW 253
+111/2 PUW 256
+111/2 PUW 257
+111/2 PUW 258
+111/2 PUW 259
+63/4×8 PUW 300
+63/4×8 PUW 310
+111/2 PUW 255
+
+Tariffa doganale
+
 Quarz analog. ohne Sekunde, Höhe 2,50 mm
 Quarz analog. Mittelsekunde, Day-Date, Höhe 3,00 mm
 Quarz analog. Mittelsekunde, Höhe 2,50 mm
@@ -703,13 +855,13 @@ Glashütte
 Ancre automatique, hauteur 4,2 mm, 22 rubis
 
 Società Comexhor Feba
-6¾× 8’’ 6235
-6¾× 8’’ 62351
-7¾’’ 2721
-8¾’’ 2831
-8¾’’ 2821
-10½’’ 2021
-11½’’ 2121
+63/4×8’’ 6235
+63/4×8’’ 62351
+73/4’’ 2721
+83/4’’ 2831
+83/4’’ 2821
+101/2’’ 2021
+111/2’’ 2121
 
 Quartz analogique avec seconde au centre entraînée à 120 pas/min.
 avec couple renforcé
@@ -722,16 +874,26 @@ Quartz analogique sans seconde et avec date
 Quartz analogique sans seconde et avec date»
 
 Société TECHNOTIME
-TT 5820 – 5 ½ x 6 ¾
-TT 7024 – 8 ¾
-TT 8310 – 9 x 10 ½
-TT 7532 – 11 ½
-TT 75210 – 11 ½
-TT 7524 – 11 ½
-TT 75240 – 11 ½
-TT 7536 – 11 ½
-TT 7529 – 11 ½
-TT 7539 – 11 ½
+TT 5820–51/2 x 63/4
+TT 7024–83/4
+TT 8310–9 x 101/2
+TT 7532–111/2
+TT 75210–111/2
+TT 7524–111/2
+TT 75240–111/2
+TT 7536–111/2
+TT 7529–111/2
+TT 7539–111/2
+TT 7549–111/2
+TT 7591–111/2
+TT 7599–111/2
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+
+10
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -745,24 +907,6 @@ Quartz analogique, seconde au centre, jour, date, mois
 Quartz analogique, seconde au centre, deuxième fuseau, phase de
 lune, date
 Quartz analogique, seconde au centre, jour, date, phase de lune
-
-9
-
-0.632.290.131
-
-TT 7549 – 11 ½
-TT 7591 – 11 ½
-TT 7599 – 11 ½
-TT 7334 – 13
-TT 7331 – 13
-TT 73310 – 13
-TT 7335 – 13
-TT 73350 – 13
-TT 731 – 13 ¼
-TT 741 – 13 ¼
-
-Tariffa doganale
-
 Quartz analogique, seconde au centre, jour, date, mois, phase de
 lune
 Quartz analogique, seconde au centre, date, marée
@@ -775,31 +919,37 @@ Quartz analogique, petite seconde, grande date à 12h
 Quartz analogique, seconde au centre, jour, date, grand semainier
 à 12h
 Quartz analogique, petite seconde, jour, date, grand semainier à 12h
+
+Prodotti orologieri – Acc. complementare con la CEE
+
+TT 731–131/4
+TT 741–131/4
+
+0.632.290.131
+
 Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
 
 Société FRALSEN
-13 ½
-13 ½
-14 ¼
-14 ¼
+131/2
+131/2
+141/4
+141/4
 
 M.918 EL
 M.919 EL
 M.301 EL
 M.360
 
-14 ¼
+141/4
 
 M.365
 
-14 ¼
+141/4
 
 M.366
-
-10
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
@@ -810,7 +960,16 @@ mois et jours
 Quartz 6 aiguilles, avec affichage des heures,
 minutes, secondes, date à guichet, chronographe
 avec «retour à la volée», boussole électronique
-avec compensation automatique de la déclinaison et 2e fuseau horaire
+avec compensation automatique de la
+déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures,
 minutes, secondes dans 24 villes du monde, date
 à guichet et heure d’été avec réglage des saisons
+
+11
+
+0.632.290.131
+
+12
+
+Tariffa doganale
