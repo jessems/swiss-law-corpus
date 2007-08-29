@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen"
 lang: "de"
-version: "2004-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20040123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20040123-de-pdf-a.pdf"
+version: "2007-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20070830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20070830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. Juni 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976
 In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 16. März 2004)
+(Stand am 30. August 2007)
 
 Die Vertragsstaaten dieses Übereinkommens
 entschlossen zu handeln, um wirksame Fortschritte auf dem Wege zur allgemeinen
@@ -227,12 +227,15 @@ Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
 
 0.515.07
 
-Geltungsbereich des Übereinkommens am 23. Januar 2004
+Geltungsbereich am 30. August 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Albanien
@@ -262,7 +265,6 @@ Burkina Faso
 Chile
 China
 Hongkong
-China (Taiwan)
 Costa Rica
 Dänemark
 Deutschland
@@ -273,183 +275,151 @@ Estland
 Fidschi
 Finnland
 Frankreich
-Gambia
-Georgien
-Ghana
 
 26. März
-3. Juni
-28. September
-29. Januar
-16. Januar
-27. November
-7. Juni
-26. Mai
-5. Oktober
-26. November
-28. Oktober
-12. März
-16. Februar
-26. März
-15. März
-20. Oktober
-25. April
-8. Juni
-30. Oktober
-15. August
-5. Februar
-27. Februar
-31. Januar
-2. August
-17. April
-22. April
-15. November
-20. Juni
-9. Februar
-17. Dezember
-1. März
-7. April
-23. Februar
-12. März
-31. Dezember
-7. Juni
-4. September
-4. Februar
-27. September
-7. Mai
-22. Mai
-6. Juni
-
-In-Kraft-Treten
-
 1975
+3. Juni
 1992 B
-2001 B
-2003
-1989 B
-1979
-1994 B
-1975
-1977
-1986 B
-1988 B
-1985 B
-1973
-1975
-1979
-1986 N
-1975
-1978 B
-1975
-1994 N
-1992
-1973
-1991 B
-1972
-1991 B
-1980
-1984 B
-1997
-1973
-1973
-1973
-1983
-1973
-1975
-1991
-1993 B
-1973
-1974
-1984 B
-1997
-1996 B
-1975
-
-26. März
-3. Juni
-28. September
+28. September 2001 B
 29. Januar
-16. Januar
-27. November
-7. Juni
-26. Mai
-5. Oktober
-26. November
-28. Oktober
-13. März
-26. März
-26. März
-15. März
-21. September
-25. April
-8. Juni
-30. Oktober
-6. März
-5. Februar
-26. März
-31. Januar
-26. März
-17. April
-22. April
-15. November
-26. März
-26. März
-26. März
-26. März
-7. April
-26. März
-12. März
-31. Dezember
-7. Juni
-26. März
-26. März
-27. September
-7. Mai
-22. Mai
-6. Juni
-
-1975
-1992
-2001
 2003
-1989
-1979
-1994
+16. Januar
+1989 B
+27. November 1979
+7. Juni
+1994 B
+26. Mai
 1975
+5. Oktober
 1977
-1986
-1988
-1985
+26. November 1986 B
+28. Oktober
+1988 B
+12. März
+1985 B
+16. Februar
+1973
+26. März
 1975
-1975
+15. März
 1979
-1981
+20. Oktober
+1986 N
+25. April
 1975
-1978
+8. Juni
+1978 B
+30. Oktober
 1975
+15. August
+1994 N
+5. Februar
 1992
-1992
-1975
-1991
-1975
-1991
+27. Februar
+1973
+31. Januar
+1991 B
+2. August
+1972
+17. April
+1991 B
+22. April
 1980
-1984
-1975
-1975
-1975
-1975
-1983
-1975
-1975
-1991
-1993
-1975
-1975
-1984
+15. November 1984 B
+20. Juni
 1997
-1996
+17. Dezember 1973
+1. März
+1973
+7. April
+1983
+23. Februar
+1973
+12. März
 1975
+31. Dezember 1991
+7. Juni
+1993 B
+4. September 1973
+4. Februar
+1974
+27. September 1984 B
+
+26. März
+1975
+3. Juni
+1992
+28. September 2001
+29. Januar
+2003
+16. Januar
+1989
+27. November 1979
+7. Juni
+1994
+26. Mai
+1975
+5. Oktober
+1977
+26. November 1986
+28. Oktober
+1988
+13. März
+1985
+26. März
+1975
+26. März
+1975
+15. März
+1979
+21. September 1981
+25. April
+1975
+8. Juni
+1978
+30. Oktober
+1975
+6. März
+1992
+5. Februar
+1992
+26. März
+1975
+31. Januar
+1991
+26. März
+1975
+17. April
+1991
+22. April
+1980
+15. November 1984
+26. März
+1975
+26. März
+1975
+26. März
+1975
+7. April
+1983
+26. März
+1975
+12. März
+1975
+31. Dezember 1991
+7. Juni
+1993
+26. März
+1975
+26. März
+1975
+27. September 1984
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 7
 
 0.515.07
@@ -460,8 +430,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Gabun
+Gambia
+Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -471,7 +448,7 @@ Honduras
 Indien
 Indonesien
 Iran
-Irland*
+Irland
 Island
 Italien
 Jamaika
@@ -481,6 +458,7 @@ Jordanien
 Kambodscha
 Kanada
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kolumbien
@@ -501,430 +479,399 @@ Litauen
 Luxemburg
 Malaysia
 Malediven
-Mali
-Malta
-Marokko
-Mauritius
-Mazedonien
 
+16. August
+2007
+7. Mai
+1997
+22. Mai
+1996 B
+6. Juni
+1975
 22. Oktober
-10. Dezember
-19. September
+1986 B
+10. Dezember 1975
+19. September 1973
 20. August
+1976 B
 7. Januar
+2002 B
 14. März
+1979
 15. Juli
+1974
 19. Februar
+1992
 22. August
+1973
 27. Oktober
+1972
 15. Februar
+1973
 30. Mai
+1975
 13. August
+1975 B
 8. Juni
+1982
 1. Juni
+1979
 30. Mai
+1975
 9. März
-18. September
+1983
+18. September 1972
 20. Oktober
+1977 B
+15. Juni
+2007 B
 17. April
+1975
 7. Januar
-19. Dezember
+1976 B
+19. Dezember 1983
 23. Oktober
-16. September
+1978 B
+16. September 1975
 13. März
+1987 B
 25. Juni
+1987
 28. April
+1993 N
 21. April
+1976
 18. Juli
+1972
 20. März
-6. September
+1973
+6. September 1977
 6. Februar
+1997 B
 26. März
+1975
 19. Januar
+1982 B
 30. Mai
+1991 B
 10. Februar
+1998 B
 23. März
-6. September
+1976
+6. September 1991
 1. Juli
-25. November
-7. April
-21. März
-7. August
-26. Dezember
+1993 B
+
+16. August
+2007
+7. Mai
+1997
+22. Mai
+1996
+6. Juni
+1975
+22. Oktober
+1986
+10. Dezember 1975
+26. März
+1975
+20. August
+1976
+7. Januar
+2002
+14. März
+1979
+26. März
+1975
+19. Februar
+1992
+26. März
+1975
+26. März
+1975
+26. März
+1975
+30. Mai
+1975
+13. August
+1975
+8. Juni
+1982
+1. Juni
+1979
+30. Mai
+1975
+9. März
+1983
+26. März
+1975
+20. Oktober
+1977
+15. Juni
+2007
+17. April
+1975
+7. Januar
+1976
+19. Dezember 1983
+23. Oktober
+1978
+16. September 1975
+13. März
+1987
+25. Juni
+1987
+8. Oktober
+1991
+21. April
+1976
+26. März
+1975
+26. März
+1975
+6. September 1977
+6. Februar
+1997
+26. März
+1975
+19. Januar
+1982
+30. Mai
+1991
+10. Februar
+1998
+23. März
+1976
+6. September 1991
+1. Juli
+1993
 
 8
 
-In-Kraft-Treten
-
-1986 B
-1975
-1973
-1976 B
-2002 B
-1979
-1974
-1992
-1973
-1972
-1973
-1975
-1975 B
-1982
-1979
-1975
-1983
-1972
-1977 B
-1975
-1976 B
-1983
-1978 B
-1975
-1987 B
-1987
-1993 N
-1976
-1972
-1973
-1977
-1997 B
-1975
-1982 B
-1991 B
-1998 B
-1976
-1991
-1993 B
-2002
-1975
-2002
-1972
-1996 N
-
-22. Oktober
-10. Dezember
-26. März
-20. August
-7. Januar
-14. März
-26. März
-19. Februar
-26. März
-26. März
-26. März
-30. Mai
-13. August
-8. Juni
-1. Juni
-30. Mai
-9. März
-26. März
-20. Oktober
-17. April
-7. Januar
-19. Dezember
-23. Oktober
-16. September
-13. März
-25. Juni
-8. Oktober
-21. April
-26. März
-26. März
-6. September
-6. Februar
-26. März
-19. Januar
-30. Mai
-10. Februar
-23. März
-6. September
-1. Juli
-25. November
-7. April
-21. März
-26. März
-17. September
-
-1986
-1975
-1975
-1976
-2002
-1979
-1975
-1992
-1975
-1975
-1975
-1975
-1975
-1982
-1979
-1975
-1983
-1975
-1977
-1975
-1976
-1983
-1978
-1975
-1987
-1987
-1991
-1976
-1975
-1975
-1977
-1997
-1975
-1982
-1991
-1998
-1976
-1991
-1993
-2002
-1975
-2002
-1975
-1991
-
 Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer Waffen
+
+0.515.07
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Mali
+Malta
+Marokko
+Mauritius
+Mazedonien
 Mexiko
-8. April
+Moldau
 Monaco
-30. April
 Mongolei
-5. September
+Montenegro
 Neuseeland
-13. Dezember
 Nicaragua
-7. August
 Niederlande
-22. Juni
 Niger
-23. Juni
 Nigeria
-3. Juli
 Norwegen
-1. August
 Oman
-31. März
 Österreich*
-10. August
 Pakistan
-25. September
 Panama
-20. März
 Papua-Neuguinea
-27. Oktober
 Paraguay
-9. Juni
 Peru
-5. Juni
 Philippinen
-21. Mai
 Polen
-25. Januar
 Portugal
-15. Mai
 Ruanda
-20. Mai
 Rumänien
-25. Juli
 Russland
-26. März
 Salomoninseln
-17. Juni
 San Marino
-11. März
-St. Kitts und Nevis
-2. April
-St. Lucia
-26. November
-St. Vincent und die Grenadinen 13. Mai
 São Tomé und Príncipe
-24. August
 Saudi-Arabien
-24. Mai
 Schweden
-5. Februar
-Schweiz* **
-4. Mai
+Schweiz*
 Senegal
-26. März
-Serbien und Montenegro
-25. Oktober
+Serbien
 Seychellen
-11. Oktober
 Sierra Leone
-29. Juni
 Simbabwe
-5. November
 Singapur
-2. Dezember
 Slowakei
-17. Mai
 Slowenien
-7. April
 Spanien
-20. Juni
-Sri Lanka
-18. November
-Südafrika
-3. November
-Sudan
-17. Oktober
-Suriname
-6. Januar
 
-0.515.07
-
-In-Kraft-Treten
-
-1974
-1999 N
-1972
-1972
+25. November 2002
+7. April
 1975
-1981
-1972
-1973
-1973
-1992 B
-1973
-1974
-1974
-1980 B
-1976 B
-1985
-1973
-1973
-1975
-1975
-1979
-1975
-1981 N
-1975
-1991 B
-1986 N
-1999 N
-1979 B
-1972
-1976
-1976
-1975
-1973
-1979 B
-1976
-1990 B
-1975
-1993 N
-1992 N
-1979
-1986
-1975
-2003 B
-1993 B
-
-26. März
-30. April
-26. März
-26. März
+21. März
+2002
 7. August
+1972
+26. Dezember 1996 N
+8. April
+1974
+28. Januar
+2005 B
+30. April
+1999 N
+5. September 1972
+9. Januar
+2007 N
+13. Dezember 1972
+7. August
+1975
 22. Juni
-26. März
-26. März
-26. März
-31. März
-26. März
-26. März
-26. März
-27. Oktober
-9. Juni
-5. Juni
-26. März
-26. März
-15. Mai
-20. Mai
-26. Juli
-26. März
-7. Juli
-26. März
-2. April
-22. Februar
-27. Oktober
-24. August
-26. März
-5. Februar
-4. Mai
-26. März
-26. März
-11. Oktober
-29. Juni
-5. November
-2. Dezember
-1. Januar
-25. Juni
-20. Juni
-18. November
-3. November
-17. Oktober
-6. Januar
-
-1975
-1999
-1975
-1975
-1975
 1981
-1975
-1975
-1975
-1992
-1975
-1975
-1975
-1980
-1976
+23. Juni
+1972
+3. Juli
+1973
+1. August
+1973
+31. März
+1992 B
+10. August
+1973
+25. September 1974
+20. März
+1974
+27. Oktober
+1980 B
+9. Juni
+1976 B
+5. Juni
 1985
+21. Mai
+1973
+25. Januar
+1973
+15. Mai
 1975
+20. Mai
 1975
-1975
-1975
+25. Juli
 1979
+26. März
 1975
+17. Juni
+1981 N
+11. März
+1975
+24. August
+1979 B
+24. Mai
+1972
+5. Februar
+1976
+4. Mai
+1976
+26. März
+1975
+13. Juni
+2001
+11. Oktober
+1979 B
+29. Juni
+1976
+5. November 1990 B
+2. Dezember 1975
+17. Mai
+1993 N
+7. April
+1992 N
+20. Juni
+1979
+
+25. November 2002
+7. April
+1975
+21. März
+2002
+26. März
+1975
+17. September 1991
+26. März
+1975
+28. Januar
+2005
+30. April
+1999
+26. März
+1975
+3. Juni
+2006
+26. März
+1975
+7. August
+1975
+22. Juni
+1981
+26. März
+1975
+26. März
+1975
+26. März
+1975
+31. März
+1992
+26. März
+1975
+26. März
+1975
+26. März
+1975
+27. Oktober
+1980
+9. Juni
+1976
+5. Juni
+1985
+26. März
+1975
+26. März
+1975
+15. Mai
+1975
+20. Mai
+1975
+26. Juli
+1979
+26. März
+1975
+7. Juli
 1978
+26. März
 1975
-1991
+24. August
 1979
-1979
-1979
+26. März
 1975
+5. Februar
 1976
+4. Mai
 1976
+26. März
 1975
-1975
+27. April
+1992
+11. Oktober
 1979
+29. Juni
 1976
-1990
-1975
+5. November 1990
+2. Dezember 1975
+1. Januar
 1993
+25. Juni
 1991
+20. Juni
 1979
-1986
-1975
-2003
-1993
 9
 
 0.515.07
@@ -935,129 +882,157 @@ Kriegsverhütung
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Sri Lanka
+18. November 1986
+St. Kitts und Nevis
+2. April
+1991 B
+St. Lucia
+26. November 1986 N
+St. Vincent und die Grenadinen
+13. Mai
+1999 N
+Südafrika
+3. November 1975
+Sudan
+17. Oktober
+2003 B
+Suriname
+6. Januar
+1993 B
 Swasiland
 18. Juni
+1991 B
+Tadschikistan
+27. Juni
+2005
+Taiwan (Chinesisches Taipei)
+9. Februar
+1973
 Thailand
 28. Mai
+1975
 Timor-Leste
 5. Mai
+2003 B
 Togo
-10. November
+10. November 1976
 Tonga
-28. September
+28. September 1976 B
+Trinidad und Tobago
+19. Juli
+2007 B
 Tschechische Republik
 24. März
+1993 N
 Tunesien
 18. Mai
+1973
 Türkei
 25. Oktober
+1974
 Turkmenistan
 11. Januar
+1996 B
 Uganda
 12. Mai
+1992 B
 Ukraine
 26. März
+1975
 Ungarn
-27. Dezember
+27. Dezember 1972
 Uruguay
 6. April
+1981 B
 Usbekistan
 2. Januar
+1996 B
 Venezuela
 18. Oktober
+1978
 Vereinigte Staaten
 26. März
+1975
 Vereinigtes Königreich
 26. März
-Dominica
+1975
+Gebiete unter territorialer Souveränität des Vereinigten Königreichs
 26. März
-Gebiete unter territorialer
-Souveränität des Vereinigten Königreichs
+1975 B
+Neue Hebriden (Kondominium
+Frankreichs und des Vereinigten Königreichs)
 26. März
-Neue Hebriden (Kondominium Frankreichs und des
-Vereinigten Königreichs) 26. März
+1975 B
 Vietnam
 20. Juni
+1980 B
 Zypern
-6. November
+6. November 1973
 *
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-** Einwendungen siehe hiernach.
 
 10
 
-In-Kraft-Treten
+Vorbehalte und Erklärungen siehe hiernach.
 
-1991 B
-1975
-2003 B
-1976
-1976 B
-1993 N
-1973
-1974
-1996 B
-1992 B
-1975
-1972
-1981 B
-1996 B
-1978
-1975
-1975
-1975 B
+Inkrafttreten
 
-18. Juni
-28. Mai
-5. Mai
-10. November
-28. September
-1. Januar
-26. März
-26. März
-11. Januar
-12. Mai
-26. März
-26. März
-6. April
-2. Januar
-18. Oktober
-26. März
-26. März
-26. März
-
+18. November 1986
+2. April
 1991
-1975
+22. Februar
+1979
+27. Oktober
+1979
+3. November 1975
+17. Oktober
 2003
-1976
-1976
+6. Januar
 1993
+18. Juni
+1991
+27. Juni
+2005
+26. März
 1975
+28. Mai
 1975
+5. Mai
+2003
+10. November 1976
+28. September 1976
+19. Juli
+2007
+1. Januar
+1993
+26. März
+1975
+26. März
+1975
+11. Januar
 1996
+12. Mai
 1992
+26. März
 1975
+26. März
 1975
+6. April
 1981
+2. Januar
 1996
+18. Oktober
 1978
+26. März
 1975
+26. März
 1975
-1975
-
-1975 B
-
 26. März
 
 1975
-
-1975 B
-1980 B
-1973
 
 26. März
 20. Juni
