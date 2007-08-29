@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "834.25"
 title: "Kantonsratsbeschluss über die Unterstützung von Institutionen zur Betreuung ausländischer Arbeitskräfte"
 lang: "de"
-version: "1966-07-07"
-source: "https://www.lexfind.ch/tolv/112040/de"
+version: "2007-08-30"
+source: "https://www.lexfind.ch/tolv/112048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20796"
 format: "pdf"
 ---
@@ -14,31 +14,50 @@ format: "pdf"
 Kantonsratsbeschluss
 über die Unterstützung von Institutionen zur Betreuung
 ausländischer Arbeitskräfte
-vom 7. Juli 19661)
+vom 30. August 20071)
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung2),
 beschliesst:
 §1
-Der Kanton unterstützt gemeinnützige Institutionen, die ausländische Arbeitskräfte im Kanton Zug betreuen, durch Beiträge nach Massgabe dieses
-Beschlusses.
-§2
-Der Kanton leistet in der Regel einen gleich hohen Betrag wie die Einwohnergemeinden, jedoch höchstens 50 Prozent der ausgewiesenen Betriebskosten, soweit diese im Rahmen des vom Regierungsrat genehmigten Tätigkeitsprogramms entstanden sind und sich nach Abzug angemessener Arbeitgeberbeiträge ergeben.
+Kanton und Gemeinden unterstützen gemeinnützige Institutionen, die
+ausländische Arbeitskräfte mit geregeltem Aufenthaltsstatus betreuen.
 2
-Der notwendige Kredit ist jeweilen in den Voranschlag aufzunehmen.
+Sie tragen die Kosten der aufgrund einer Leistungsvereinbarung definierten Dienstleistungen, nach Abzug allfälliger Beiträge Dritter und Eigenerträge der Institution, je zur Hälfte.
+3
+Der Beitrag der einzelnen Gemeinde berechnet sich nach Massgabe der
+Anzahl Arbeitsplätze gemäss aktueller eidgenössischer Betriebszählung.
 1
 
-§3
-Der Kantonsratsbeschluss tritt unter dem Vorbehalt des Referendums
-nach § 34 der Kantonsverfassung sofort in Kraft.
+§2
+Eine Leistungsvereinbarung kann abgeschlossen werden, wenn eine
+Beitragsleistung:
+a) nicht bereits durch kantonale oder gemeindliche Amtsstellen erbracht wird;
+b) nicht bereits durch eine andere Institution angeboten wird;
+c) in einem Tätigkeitsprogramm umschrieben wird, für welches ein Budget
+vorliegt.
 2
-Der Regierungsrat hat diesen Beschluss zu vollziehen.
+Kanton und Gemeinden bestimmen den konkreten Beitrag im Rahmen
+der Leistungsvereinbarung.
 1
 
 1)
 2)
 
-GS 19, 185
+GS 29, 388
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
+
+834.25
+§3
+Auf Verlangen sind dem Kanton und/oder den Gemeinden je eine Vertretung im Organ der unterstützten Institution einzuräumen.
+§4
+Der Kantonsratsbeschluss über die Unterstützung von Institutionen zur
+Betreuung ausländischer Arbeitskräfte vom 7. Juli 1966 aufgehoben.1)
+
+1)
+
+2
+
+GS 19, 185
