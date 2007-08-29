@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2005-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20051011/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20051011-de-pdf-a.pdf"
+version: "2007-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20070830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20070830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 11. Oktober 2005)
+(Stand am 30. August 2007)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -37,8 +37,9 @@ In Anbetracht der Verordnung des Schweizerischen Bundesrates vom 3. Dezember
 19714 über die Benützung des Schweizer Namens für Uhren,
 In Anbetracht der engen industriellen Zusammenarbeit zwischen der Schweiz und
 der Europäischen Wirtschaftsgemeinschaft auf dem Gebiet der Uhrenindustrie,
-Nach Kenntnisnahme dessen, dass die von der Ebauches SA und der ASUAG gewährten Rationalisierungsprämien im Zeitpunkt des Inkrafttretens des vorliegenden
-Abkommens aufgehoben werden und dass gleichzeitig das in Punkt B 3 b des vorgenannten Abkommens erwähnte Kontingent abgeschafft wird,
+Nach Kenntnisnahme dessen, dass die von der Ebauches SA und der ASUAG
+gewährten Rationalisierungsprämien im Zeitpunkt des Inkrafttretens des vorliegenden Abkommens aufgehoben werden und dass gleichzeitig das in Punkt B 3 b des
+vorgenannten Abkommens erwähnte Kontingent abgeschafft wird,
 Sind wie folgt übereingekommen:
 Art. 1
 Die in den Artikeln 1 und 5 des Abkommens vom 30. Juni 19675 vorgesehenen
@@ -68,9 +69,11 @@ Damit eine Uhr, deren Werk mindestens 50 Prozent des Wertes aller Bestandteile,
 einschliesslich der Kosten des Zusammensetzens, an schweizerischer Fabrikation
 enthält, als Schweizer Uhr angesehen wird, wird aufgrund von Artikel 2 Absatz 2 b
 der Verordnung des Schweizerischen Bundesrates vom 23. Dezember 19716 über die
-Benützung des Schweizer Namens für Uhren zwischen der Schweiz und der Gemeinschaft ein Bestätigungsverfahren nach folgenden Regeln festgelegt:
+Benützung des Schweizer Namens für Uhren zwischen der Schweiz und der
+Gemeinschaft ein Bestätigungsverfahren nach folgenden Regeln festgelegt:
 1. Die in der Gemeinschaft hergestellten Rohwerke, die in der dem Abkommen beigefügten Liste aufgeführt sind, sowie die in der Gemeinschaft hergestellten regulierenden Bestandteile und sonstigen Bestandteile des Uhrwerks, die in der Schweiz
-oder in der Gemeinschaft hergestellte Rohwerke ergänzen, gelten als von gleichwertiger Qualität wie Rohwerke und Einzelteile schweizerischer Fertigung mit vergleichbaren technischen Eigenschaften. Aus diesen Rohwerken und Einzelteilen zusammengesetzte Uhren und Uhrwerke müssen den Erfordernissen der gesetzlichen
+oder in der Gemeinschaft hergestellte Rohwerke ergänzen, gelten als von gleichwertiger Qualität wie Rohwerke und Einzelteile schweizerischer Fertigung mit vergleichbaren technischen Eigenschaften. Aus diesen Rohwerken und Einzelteilen
+zusammengesetzte Uhren und Uhrwerke müssen den Erfordernissen der gesetzlichen
 technischen Kontrolle in der Schweiz genügen.
 2. Die in Absatz 1 des vorliegenden Artikels vorgesehene Liste der in der Gemeinschaft hergestellten Rohwerke wird regelmässig nach folgenden Modalitäten überarbeitet:
 
@@ -81,7 +84,8 @@ technischen Kontrolle in der Schweiz genügen.
 a)
 
 Der Antrag auf Aufnahme neuer Rohwerkkaliber in die Liste wird von den
-Verbänden der Uhrenindustrie der Gemeinschaft oder von den in der Gemeinschaft ansässigen Herstellern von Rohwerken an die Schweizerische
+Verbänden der Uhrenindustrie der Gemeinschaft oder von den in der
+Gemeinschaft ansässigen Herstellern von Rohwerken an die Schweizerische
 Uhrenkammer gerichtet. Dem Antrag ist eine technische Beschreibung des
 Rohwerkkalibers beizufügen. Die Schweizerische Uhrenkammer trägt das
 oder die neuen Kaliber unverzüglich in die genannte Liste ein. Falls die
@@ -99,20 +103,25 @@ c)
 Falls die Erfordernisse der gesetzlichen technischen Kontrolle in der
 Schweiz nicht erfüllt werden, kann die Schweizerische Uhrenkammer die
 Streichung der betreffenden Rohwerkkaliber von der Liste verlangen; sie unterrichtet hiervon die betroffene Partei. Ist diese nicht einverstanden, so kann
-sie binnen zwei Monaten das Verfahren nach Absatz 3 des vorliegenden Artikels in Anspruch nehmen.
+sie binnen zwei Monaten das Verfahren nach Absatz 3 des vorliegenden
+Artikels in Anspruch nehmen.
 
 d)
 
 Jedes Ersuchen um Änderung der Liste gemäss den obigen Buchstaben a), b)
-und c) wird von der Schweizerischen Uhrenkammer unverzüglich der Gemischten Kommission angezeigt.
+und c) wird von der Schweizerischen Uhrenkammer unverzüglich der
+Gemischten Kommission angezeigt.
 
 SR 232.119
 
-Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
+Erzeugnisse der Uhrenindustrie –
+Ergänzendes Abkommen mit der EWG
 
 0.632.290.131
 
-3. Bei Bestreitung der Gleichwertigkeit der Qualität wird die in Artikel 9 des Abkommens vom 30. Juni 19677 vorgesehene Gemischte Kommission von den betreffenden Parteien unverzüglich mit der Angelegenheit befasst.
+3. Bei Bestreitung der Gleichwertigkeit der Qualität wird die in Artikel 9 des
+Abkommens vom 30. Juni 19677 vorgesehene Gemischte Kommission von den
+betreffenden Parteien unverzüglich mit der Angelegenheit befasst.
 Die zuerst handelnde Partei ersucht von sich aus das Institut für die offizielle Qualitätskontrolle in der schweizerischen Uhrenindustrie sowie ein entsprechendes qualifiziertes Institut der Gemeinschaft, das von der betreffenden Partei der Gemeinschaft
 bezeichnet wird, um ein gemeinsames Gutachten.
 Die Institute verfügen über eine Frist von drei Monaten, um das verlangte Gutachten
@@ -131,7 +140,8 @@ betreffenden Berufsverbände mitgeteilt.
 Änderungen der beigefügten Liste werden in der gleichen Weise veröffentlicht und
 mitgeteilt.
 Mindestens alle drei Jahre, gerechnet vom Inkrafttreten des Abkommens, nimmt die
-Gemischte Kommission eine Neugestaltung der Liste vor, um den mittlerweile erfolgten Eintragungen und Streichungen Rechnung zu tragen. Die so neugestaltete
+Gemischte Kommission eine Neugestaltung der Liste vor, um den mittlerweile
+erfolgten Eintragungen und Streichungen Rechnung zu tragen. Die so neugestaltete
 Liste wird in der gleichen Weise veröffentlicht und mitgeteilt.
 Alle weiteren Auskünfte können bei den betreffenden Berufsverbänden eingeholt
 werden.
@@ -153,10 +163,11 @@ Art. 5
 Das Abkommen wird von den Vertragsparteien gemäss ihren jeweiligen verfassungsmässigen Vorschriften abgeschlossen und ratifiziert.
 Das Abkommen tritt am 1. Januar 1973 in Kraft, sofern bis zu diesem Zeitpunkt die
 Ratifikationsurkunden ausgetauscht worden sind.
-Falls der Austausch der Ratifikationsurkunden zwischen dem 1. Januar und dem 30.
-November 1973 stattfindet, tritt das Abkommen am ersten Tage des zweiten auf den
-Austausch folgenden Monats in Kraft.
+Falls der Austausch der Ratifikationsurkunden zwischen dem 1. Januar und dem
+30. November 1973 stattfindet, tritt das Abkommen am ersten Tage des zweiten auf
+den Austausch folgenden Monats in Kraft.
 Geschehen in Brüssel, am 20. Juli 1972, in doppelter Ausfertigung.
+
 Für den
 Schweizerischen Bundesrat:
 
@@ -169,7 +180,8 @@ Th. C. Hijzen
 
 4
 
-Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
+Erzeugnisse der Uhrenindustrie –
+Ergänzendes Abkommen mit der EWG
 
 0.632.290.131
 
@@ -262,11 +274,12 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
 
-Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
-3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999 (AS 1999 1405), der
-Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454), der am
-30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005 in Kraft getretenen Änd. (AS 2005 4683) sowie der am 11. Okt. 2005 in Kraft getretenen Änd.
-(AS 2005 4701).
+Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994
+(AS 1994 3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999 (AS 1999
+1405), der Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454),
+der am 30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005
+in Kraft getretenen Änd. (AS 2005 4683) , der am 11. Okt. 2005 in Kraft getretenen Änd.
+(AS 2005 4701) sowie der am 30. Aug. 2007 in Kraft getretenen Änd. (AS 2007 4123).
 
 5
 
@@ -393,7 +406,8 @@ Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date, et phases de lune
 
-Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
+Erzeugnisse der Uhrenindustrie –
+Ergänzendes Abkommen mit der EWG
 
 111/2 FE 11549
 111/2 FE 11599
@@ -419,7 +433,7 @@ Ancre, automatique, seconde au centre, date, 28 800 A/h
 Ancre, automatique, seconde au centre, date, 28 800 A/h
 
 Société ISA SA
-ISA 138/103 - 83/4’’’
+ISA 138/103–83/4’’’
 
 Quartz analog mit Mittelsekunde und Datum - Höhe 1,95 mm auf
 Brücke
@@ -457,57 +471,117 @@ ISA 317/40 111/2
 Quartz analogique, 3 aiguilles, date, jour
 ISA 317/80 111/2
 Quartz analogique, 3 aiguilles, date, diurne et nocturne
-Chronograph Quartz Analog mit Sekunden und Minuten ZeigerzähISA 8162 - 111/2’’’
-ler aus Fraktionen von 30 Minuten während 5 Stunden und
+Chronograph Quartz Analog mit Sekunden und Minuten ZeigerISA 8162–111/2’’’
+zähler aus Fraktionen von 30 Minuten während 5 Stunden und
 Datum pro Montastage und Tage pro Zeiger - Höhe 4,3 mm.
-ISA 125 – 7 ¾ 5 ½
 Quartz analogique, 2 aiguilles
-ISA 127 – 7 ¾
+ISA 125–73/4 51/2
+ISA 127–73/4
 Quartz analogique, 2 aiguilles
-122/133 – 7 ¾
+122/133–73/4
 Quartz analogique, 2 aiguilles date
-128/1331 – 8 ¾
 Quartz analogique, 2 aiguilles date
-138/101 – 8 ¾
+128/1331–83/4
+138/101–83/4
 Quartz analogique, 3 aiguilles
-120/1331 – 10 ½
+120/1331–101/2
 Quartz analogique, 2 aiguilles date
-130/103 – 10 ½
 Quartz analogique, 3 aiguilles date
-8153 – 11 ½
+130/103–101/2
+8153–111/2
 GMT alarme date réserve de marche quartz analogique
-8155 – 11 ½
+8155–111/2
 Alarme date réserve de marche quartz analogique
-8154/220 – 11 ½
 Chronographe quartz alarme analogique avec compteur 1/5 de
+8154/220–111/2
 seconde et 30 minutes date et jour par aiguille
-8161/201 – 11 ½
+8161/201–111/2
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date
-8161/202 – 11 ½
 Chronographe quartz analogique avec compteur 1/5 de seconde et
+8161/202–111/2
 30 minutes date par aiguille
-8161/204 – 11 ½
 Chronographe quartz analogique avec compteur 1/5 de seconde et
+8161/204–111/2
 30 minutes date et indicateur de phase de lune
-257/130 – 5 ½
+257/130–51/2
 Quartz analogique, 2 aiguilles
-J326/101 – 6 ¾ 8
 Quartz analogique, 3 aiguilles
-J326/130 – 6 ¾ 8
+J326/101–63/4 8
+J326/130–63/4 8
 Quartz analogique, 2 aiguilles
-J328/103 – 8 ¾
+J328/103–83/4
 Quartz analogique, 3 aiguilles date
-J320/103 – 10 ½
 Quartz analogique, 3 aiguilles date
+J320/103–101/2
 
 7
 
 0.632.290.131
-J321/103 – 11 ½
-638 – 6 ¾ 8
-2320/103 – 10 ½
-2321/103 – 11 ½
+J321/103–111/2
+638–63/4–8
+2320/103–101/2
+2321/103–111/2
+267-130 6 ¾ 8
+326-101 6 ¾ 8
+326-130 6 ¾ 8
+326-168 6 ¾ 8
+336-101 6 ¾ 8
+336-130 6 ¾ 8
+336-168 6 ¾ 8
+638-1011 6 ¾ 8
+638-1301 6 ¾ 8
+K62-131 6 ¾ 8
+K62-132 6 ¾ 8
+222-130 7 ¾
+222-1332 7 ¾
+228-130 8 ¾
+228-1332 8 ¾
+238-101 8 ¾
+238-103 8 ¾
+338-103 8 ¾
+338-133 8 ¾
+K83-103 8 ¾
+K83-104 8 ¾
+220-130 10 ½
+220-1332 10 ½
+230-103 10 ½
+330-103 10 ½
+330-133 10 ½
+2330-103 10 ½
+331-103 11 ½
+331-133 11 ½
+1198-101 11 ½
+1198-103 11 ½
+1198-104 11 ½
+2331-103 11 ½
+8171-201 11 ½
+8171-202 11 ½
+8171-204 11 ½
+8172-220 11 ½
+8173
+11 ½
+8174-201 11 ½
+8174-220 11 ½
+8175
+11 ½
+8270
+11 ½
+8271
+11 ½
+8272
+11 ½
+1198-105 13
+14
+90011300
+900114
+7300
+900214
+1300
+900214
+7300
+
+8
 
 Zolltarife
 
@@ -515,6 +589,75 @@ Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
+Quartz analogique, 2 aiguilles
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique
+Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, mise à l’heure par poussoir latéral.
+Quartz analogique, 2 aiguilles, mise à l’heure électronique par le
+fond.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 2 aiguilles
+Quartz analogique, 2 aiguilles, date.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles, date
+Quartz analogique, 3 aiguilles, cœur métallique, date
+Quartz analogique, 2 aiguilles, cœur métallique, date
+Quartz analogique, 3 aiguilles.
+Quartz analogique, 3 aiguilles, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 3 aiguilles, date
+Chronographe quartz analogique, date
+Chronographe quartz analogique, date à aiguille
+Chronographe quartz analogique, date, phase de lune
+Chronographe quartz analogique, jour, date
+Chronographe quartz analogique, 4 aiguilles, date, jour à aiguille,
+alarme
+Chronographe quartz analogique, date, alarme
+Chronographe quartz analogique, jour, date, alarme
+Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
+Chronographe quartz analogique, régate, date, alarme.
+Chronographe quartz analogique football, date.
+Chronographe quartz analogique marée, date.
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+
+Erzeugnisse der Uhrenindustrie –
+Ergänzendes Abkommen mit der EWG
+
+90031300
+90037300
+
+14
+14
+
+0.632.290.131
+
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
+alarme LCD
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -605,9 +748,6 @@ PUW
 83/4 PUW 930
 83/4 PUW 931
 83/4 PUW 932
-101/2 PUW 241
-
-8
 
 Quartz analog. ohne Sekunde, Höhe 1,90 mm
 Quartz analog. ohne Sekunde, Höhe 1,20 mm
@@ -621,10 +761,11 @@ Quartz analog. ohne Sekunde, Kalender, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog. ohne Sekunde, Kalender, Höhe 2,50 mm
-Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 
-Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
+9
 
+0.632.290.131
+101/2 PUW 241
 101/2 PUW 242
 101/2 PUW 243
 111/2 PUW 250
@@ -638,8 +779,9 @@ Erzeugnisse der Uhrenindustrie Ergänzendes Abkommen mit der EWG
 63/4×8 PUW 310
 111/2 PUW 255
 
-0.632.290.131
+Zolltarife
 
+Quartz analog. Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog. ohne Sekunde, Höhe 2,50 mm
 Quartz analog. Mittelsekunde, Day-Date, Höhe 3,00 mm
 Quartz analog. Mittelsekunde, Höhe 2,50 mm
@@ -659,8 +801,8 @@ Glashütte
 Ancre automatique, hauteur 4,2 mm, 22 rubis
 
 Gesellschaft Comexhor Feba
-63/4 × 8″ 6235
-63/4 × 8″ 62351
+63/4×8″ 6235
+63/4×8″ 62351
 83/4″ 2831
 73/4″ 2721
 83/4″ 2821
@@ -678,26 +820,28 @@ Quartz analog. ohne Sekunde mit Datum
 Quartz analog. ohne Sekunde mit Datum
 
 Société TECHNOTIME
-TT 5820 – 5 ½ x 6 ¾
-TT 7024 – 8 ¾
-TT 8310 – 9 x 10 ½
-TT 7532 – 11 ½
-TT 75210 – 11 ½
-TT 7524 – 11 ½
-TT 75240 – 11 ½
-TT 7536 – 11 ½
-TT 7529 – 11 ½
-TT 7539 – 11 ½
-TT 7549 – 11 ½
-TT 7591 – 11 ½
-TT 7599 – 11 ½
-TT 7334 – 13
-TT 7331 – 13
-TT 73310 – 13
-TT 7335 – 13
-TT 73350 – 13
-TT 731 – 13 ¼
-TT 741 – 13 ¼
+TT 5820–51/2×63/4
+TT 7024–83/4
+TT 8310–9 x 101/2
+TT 7532–111/2
+TT 75210–111/2
+TT 7524–111/2
+TT 75240–111/2
+TT 7536–111/2
+TT 7529–111/2
+TT 7539–111/2
+TT 7549–111/2
+TT 7591–111/2
+TT 7599–111/2
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
+
+10
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -729,32 +873,29 @@ automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
 
-9
+Erzeugnisse der Uhrenindustrie –
+Ergänzendes Abkommen mit der EWG
 
-0.632.290.131
 Société FRALSEN
-
-Zolltarife
-
-13 ½
-13 ½
-14 ¼
-14 ¼
+131/2
+131/2
+141/4
+141/4
 
 M.918 EL
 M.919 EL
 M.301 EL
 M.360
 
-14 ¼
+141/4
 
 M.365
 
-14 ¼
+141/4
 
 M.366
 
-10
+0.632.290.131
 
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
@@ -768,3 +909,11 @@ automatique de la déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures, minutes,
 secondes dans 24 villes du monde, date à guichet et
 heure d’été avec réglage des saisons
+
+11
+
+0.632.290.131
+
+12
+
+Zolltarife
