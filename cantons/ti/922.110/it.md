@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2006-08-31"
-source: "https://www.lexfind.ch/tolv/118273/it"
+version: "2007-08-31"
+source: "https://www.lexfind.ch/tolv/118277/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -357,9 +357,9 @@ vengono fissati annualmente dall’Ufficio della caccia e della pesca nell’aut
 c) Termine e modalità di controllo
 1
 Art. 31
-I maschi di capriolo catturati il 4 settembre, gli anzelli di camoscio catturati il 5 settembre,
-nonché i maschi di cervo e le femmine di cervo e capriolo uccisi l’11 settembre devono essere portati al
-controllo entro 24 ore.
+I maschi di capriolo catturati il 4 settembre, gli anzelli di camoscio catturati il 5 settembre, le
+femmine di capriolo catturate l’11 settembre, nonché i maschi e le femmine di cervo catturati il 13 settembre
+devono essere portati al controllo entro 24 ore.1)
 2
 I cervi e i cinghiali abbattuti i giorni 19 e 20 settembre devono essere sottoposti al controllo al più tardi
 
@@ -370,8 +370,7 @@ Art. 32
 Ogni capo di cinghiale abbattuto dev’essere sottoposto al controllo trichinoscopico prima del
 consumo.
 2
-È vietato il consumo di cormorani. I capi abbattuti devono essere consegnati all’Uﬃcio della caccia e della
-pesca previo accordo telefonico entro il 4 dicembre 2006.
+È vietato il consumo di cormorani. 2)
 Mascella della cacciagione
 Art. 33
 Per ogni capo ucciso di cervo con un’età superiore a 1,5 anni e di capriolo è obbligatoria la
@@ -393,9 +392,9 @@ caccia invernale al cinghiale, fatta eccezione degli speciali cani da sangue che
 unicamente per il recupero della selvaggina ferita, previa comunicazione a un agente della polizia della
 caccia o all’Ufficio della caccia e della pesca.
 2
-È vietato usare cani segugi nell’esercizio della caccia bassa durante i giorni di giovedì 19 e 26 ottobre e 2,
-9, 16 e 23 novembre; nonché sabato 18 e 25 novembre nei distretti dove è aperta la caccia tardo autunnale
-al cervo.
+È vietato usare cani segugi nell’esercizio della caccia bassa durante i giorni di giovedì 18 e 25 ottobre e 1,
+8, 15, 22 e 29 novembre; nonché sabato 17 e 24 novembre nei distretti dove è aperta la caccia tardo
+autunnale al cervo.3)
 b) Bandite e zone protette
 Art. 36
 Nelle zone in cui è vietata la caccia (bandite, zone di protezione, ecc.) i cani devono essere
@@ -417,10 +416,11 @@ d) Prova
 1
 Art. 38
 La prova per i cani da caccia è permessa:
-a) dal 21 settembre al 10 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle ore 17.30;
-b) dal 16 ottobre al 30 novembre nei giorni di sabato e domenica, nonché nel giorno di apertura e in quello
-di chiusura della caccia bassa negli orari previsti per la stessa, fatta eccezione dei distretti dove è
-aperta la caccia speciale al cervo, dove la prova è vietata sabato 18 e 25 novembre.
+a) dal 22 settembre all’11 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle ore 17.30;
+b) dal 16 ottobre al 30 novembre nei giorni di mercoledì e sabato negli orari previsti per la caccia bassa,
+fatta eccezione dei distretti dove è aperta la caccia tardo autunnale al cervo, dove la prova è vietata
+sabato 17 e 24 novembre. La prova è pure vietata durante il giorno di apertura e in quello di chiusura
+della caccia bassa.4)
 2
 Nelle zone chiuse alla caccia e nei campi coltivati la prova dei cani è vietata.
 3
@@ -469,65 +469,62 @@ c) caccia acquatica:
 2
 Durante il periodo in cui vige l’ora estiva i summenzionati orari, di inizio e termine caccia, sono posticipati
 di un’ora.
-Numero massimo e genere dei capi e periodi
+Numero massimo e genere
+dei capi e periodi
 1
-Art. 42
+Art. 425)
 Al cacciatore è permessa la cattura:
-Caccia alta:
-a) Camoscio:
+a) Caccia alta:
+1. Camoscio:
 3 capi per cacciatore, dei quali al massimo:
-- 1 maschio di almeno 2,5 anni dal 1° al 17 settembre per colui che ha precedentemente abbattuto
-una femmina non allattante di almeno 2,5 anni, oppure un capo di 1,5 anni (anzello) maschio con
-corna non superiori ai 16 cm o femmina;
-- 2 femmine non allattanti di almeno 2,5 anni dal 1° al 17 settembre;
-- 1 capo di 1,5 anni (anzello) maschio o femmina dal 1° al 5 settembre.
-Colui che cattura un anzello maschio con corna superiori ai 16 cm (fa stato il corno più corto) non ha
-più diritto alla cattura del maschio di almeno 2,5 anni d'età e viceversa.
-b) Cervo:
-- 1 maschio con almeno 2 punte su uno dei palchi dal 1° all’11 settembre;
-- e 3 femmine non allattanti dal 1° all’11 settembre;
-- e 2 cerbiatti (cervi dell’anno) dal 12 al 20 settembre;
-- e 1 maschio con palchi senza diramazioni (fusone) dal 19 al 20 settembre.
-c) Capriolo:
-- 1 maschio dal 1° al 4 settembre;
-- oppure 1 femmina non allattante dal 1° all’11 settembre;
-- oppure 1 piccolo dell’anno dal 12 al 17 settembre.
-d) Cinghiale:
-- Numero di capi illimitato dal 1° al 20 settembre.
-e) Marmotta:
-- 2 marmotte dal 1° al 3 settembre.
-Caccia bassa:
-a) Lepre (comune e variabile):
+1 maschio di almeno 2,5 anni dal 1° al 17 settembre per colui che ha precedentemente abbattuto una
+femmina non allattante di almeno 2,5 anni, oppure un capo di 1,5 anni (anzello) maschio con corna non
+superiori ai 16 cm o femmina;
+2 femmine non allattanti di almeno 2,5 anni dal 1° al 17 settembre;
+1 capo di 1,5 anni (anzello) maschio o femmina dal 1° al 5 settembre.
+Colui che cattura un anzello maschio con corna superiori ai 16 cm (fa stato il corno più corto) non ha più
+diritto alla cattura del maschio di almeno 2,5 anni d’età e viceversa.
+2. Cervo:
+1 maschio con almeno 2 punte su uno dei palchi dal 1° al 13 settembre;
+e 3 femmine non allattanti dal 1° al 13 settembre;
+e 2 cerbiatti (cervi dell’anno) dal 14 al 20 settembre;
+e 1 maschio con palchi senza diramazioni (fusone) dal 19 al 20 settembre.
+3. Capriolo:
+1 maschio dal 1° al 4 settembre;
+oppure 1 femmina non allattante dal 1° all’11 settembre;
+oppure 1 piccolo dell’anno dal 12 al 17 settembre.
+4. Cinghiale:
+Numero di capi illimitato dal 1° al 20 settembre.
+b) Caccia bassa:
+1. Lepre (comune e variabile):
 2 capi per cacciatore, dei quali al massimo:
-- 1 lepre comune, cacciabile nei giorni 16, 22 e 29 ottobre e 5 novembre.
-- 2 lepri variabili, cacciabili nei giorni 16, 22 e 29 ottobre e 5, 12, 19, 26 e 30 novembre.
-b) Fagiano di monte maschio:
-- 3 fagiani di monte maschi, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla domenica e
-sabato 25 novembre.
-c) Pernice bianca:
-- 2 pernici bianche, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla domenica e sabato 25
+1 lepre comune, cacciabile nei giorni 16, 21 e 28 ottobre e 4 novembre;
+2 lepri variabili, cacciabili nei giorni 16, 21 e 28 ottobre e 4, 11, 18, 25 e 30 novembre.
+2. Fagiano di monte maschio:
+3 fagiani di monte maschi, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla domenica e
+sabato 24 novembre.
+3. Pernice bianca:
+2 pernici bianche, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla domenica e sabato 24
 novembre.
 2
-Per tutte le altre specie elencate all’art. 25 e non menzionate ai capoversi 1 e 2, il numero di capi è
+Per tutte le altre specie elencate all’art. 25 e non menzionate al capoverso 1, il numero di capi è illimitato,
+fatta eccezione per quanto previsto dall’art. 43. Per i periodi vale quanto previsto dall’art. 39.
 
-illimitato. Per i periodi vale quanto previsto dall’art. 39.
 Divieti speciali
-Art. 43
-Al cacciatore è vietata l’uccisione:
-Caccia alta:
-del piccolo dell’anno di camoscio;
-delle femmine allattanti di cervo, camoscio e capriolo;
-delle femmine di cervo marcate con collare o con marchi auricolari;
-della volpe una volta raggiunto il numero massimo di capi concessi nella zona in cui si esercita la
-caccia.
-Caccia bassa:
-di più di un capo di lepre comune o di lepre variabile al giorno;
-della lepre comune e variabile in caso di cattura di un fagiano di monte, di una pernice bianca, di una
-beccaccia o di un fagiano di piano e viceversa;
-della femmina di fagiano di monte;
-di più di un capo di fagiano di monte al giorno;
-del fagiano di monte in pianta;
-di più di un capo di pernice bianca al giorno.
+Art. 436) Al cacciatore è vietata l’uccisione:
+a) Caccia alta:
+- del piccolo dell’anno di camoscio;
+- delle femmine allattanti di camoscio, cervo e capriolo;
+- delle femmine di cervo marcate con collare o con marchi auricolari;
+- della marmotta.
+b) Caccia bassa:
+- di più di un capo di lepre comune o di lepre variabile al giorno;
+- della lepre comune e variabile in caso di cattura di un fagiano di monte, di una pernice bianca, di
+una beccaccia o di un fagiano di piano e viceversa;
+- della femmina di fagiano di monte;
+- di più di un capo di fagiano di monte maschio al giorno;
+- del fagiano di monte in pianta;
+- di più di un capo di pernice bianca al giorno.
 Zone aperte alla caccia
 1
 Art. 44
@@ -546,9 +543,7 @@ A) Nel distretto di Leventina. Inoltre:
 1. nella bandita Nante-Alpe di Ravina N. 45 (1251-1252) si può cacciare il cervo nella seguente zona:
 sponda destra del ﬁume Ticino al di sotto della strada che da Giof conduce a Nante passando per
 Corecco e quindi a Culiscio dove incontra la funivia Pesciüm-Sasso della Boggia;
-2.
-nella bandita Riale Rilascio Vallone di Freggio N. 42 (1252) si può cacciare il cervo nella seguente
-zona:
+2. nella bandita riale Riascio Vallone di Freggio N. 42 (1252) si può cacciare il cervo nella seguente zona:
 dalla conﬂuenza del riale Riascio con il ﬁume Ticino a sud-est di Varenzo, risale il riale medesimo ﬁno
 al sentiero proveniente dalle Cascine di Quinto. Segue quest’ultimo ﬁno a Cassin di Catto, da qui sale il
 sentiero segnalato direzione Predelp passando per la zona denominata Boscaioü ﬁno al p. 1720 e
@@ -568,14 +563,16 @@ Diganengo (p. 960). Segue la strada in direzione Bitanengo ﬁno a Bidré, da do
 della strada alta in direzione di Sobrio ﬁno ad incontrare il Ri Dragone. Scende per questo ﬁno al p. 911
 e si innesta sul sentiero (cartello indicatore) che, passando per Pastoretto, scende a Bodio. Segue la
 strada cantonale fino al punto di partenza;
-5. nella bandita Alpe Vinei-Alpe Fieud N. 46 (1251) si può cacciare il cervo nella seguente zona:
+5. nella bandita Alpe Vinei-Alpe Fieud N. 46 (1251) si può cacciare il cervo, limitatamente alle femmine
+non allattanti e ai cerbiatti, nella seguente zona:
 dalla conﬂuenza del riale Foss nel ﬁume Ticino, risale il riale ﬁno ad incontrare la strada nazionale del
 Gottardo in zona Motto di Dentro (1628). Segue la strada ﬁno alla curva panoramica (1793) e da qui il
 sentiero per 200 metri in direzione Pian Larescio ﬁno ad incontrare il vallone che scende verso
-Fontana. Segue il vallone fino alla confluenza con il Ticino e lo stesso fino al punto di partenza.
+Fontana. Segue il vallone fino alla confluenza con il Ticino e lo stesso fino al punto di partenza.7)
 B) Nel distretto di Blenio (ad esclusione della zona del piano e più precisamente all’interno dei seguenti
 conﬁni: dal ponte di Loderio, strada cantonale passando per Semione ﬁno al ponte di Motto qui segue il
 ﬁume Brenno ﬁno al ponte di Dongio per riprendere la strada cantonale passando per Comprovasco,
+Ponto Valentino ﬁno ad Aquila indi scende la strada cantonale per Torre ﬁno al ponte di Acquarossa,
 
 C)
 D)
@@ -588,6 +585,7 @@ G)
 H)
 3.
 A)
+
 B)
 C)
 D)
@@ -598,7 +596,6 @@ F)
 A)
 B)
 
-Ponto Valentino ﬁno ad Aquila indi scende la strada cantonale per Torre ﬁno al ponte di Acquarossa,
 prosegue per la strada del Satro ﬁno al ponte di Dongio, riprende la cantonale passando per Malvaglia
 fino al ponte di Loderio (punto di partenza)).
 Nel distretto di Riviera (esclusa la zona del piano).
@@ -611,21 +608,20 @@ Muricce. Da qui il sentiero che porta all’Alpe di Zalto ﬁno all’incrocio c
 scende dall’Alpe Crocc. Discende il riale ﬁno al ﬁume Vedeggio in zona Lodra e risale poi il ﬁume
 Vedeggio fino al punto di partenza.
 Nel distretto di Locarno (esclusa la zona del piano) nelle seguenti zone:
-a) dal conﬁne giurisdizionale fra il distretto di Bellinzona e Locarno (sponda destra del ﬁume Ticino)
+1. dal conﬁne giurisdizionale fra il distretto di Bellinzona e Locarno (sponda destra del ﬁume Ticino)
 ﬁno alla conﬂuenza con il ﬁume Verzasca, val Porta, conﬁne della bandita N. 9 Pizzo Vogorno-Alpe
 Bardughè;
-b) nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta, limitatamente alle
-femmine non allattanti, dal 1° al 6 settembre all'interno del seguente conﬁne: dalla conﬂuenza del
-riale della val Carecchio con il ﬁume Verzasca a Lavertezzo, risale il riale della val Carecchio sino
-all'altezza di Carèch (1299), da dove in linea retta si congiunge allo spartiacque in sponda sinistra e
-prosegue passando per il punto 2145 sino al punto 2282. Da lì in linea retta scende sino alle
-sorgenti del riale della valle del Molino e segue quest'ultimo sino alla conﬂuenza con il riale della val
-della Porta. Segue quest'ultimo riale sino allo sbocco nel bacino di accumulazione di Vogorno e
-costeggia infine la riva del lago e il fiume Verzasca fino al punto di partenza;
-c) nella valle Verzasca (nel territorio dei comuni di Brione Verzasca, Corippo, Frasco, Gerra Verzasca,
+2. nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta, limitatamente alle
+femmine non allattanti e ai cerbiatti, all’interno del seguente conﬁne: dalla conﬂuenza del riale della
+val Carecchio con il ﬁume Verzasca a Lavertezzo, risale il riale della val Carecchio sino all’altezza di
+Carèch (1299), da dove in linea retta si congiunge allo spartiacque in sponda sinistra e prosegue
+passando per il punto 2145 sino al punto 2282. Da lì in linea retta scende sino alle sorgenti del riale
+della valle del Molino e segue quest’ultimo sino alla conﬂuenza con il riale della val della Porta.
+Segue quest’ultimo riale sino allo sbocco nel bacino di accumulazione di Vogorno e costeggia inﬁne
+la riva del lago e il fiume Verzasca fino al punto di partenza;
+3. nella valle Verzasca (nel territorio dei comuni di Brione Verzasca, Corippo, Frasco, Gerra Verzasca,
 Lavertezzo, Sonogno e Vogorno);
-d) nel Gambarogno dal conﬁne con l’Italia ﬁno al riale della valle del Trodo compresa la zona di
-Indemini e nella bandita N. 6 Gambarogno.
+4. nella bandita N. 6 Gambarogno. 8)
 Nel distretto di Lugano.
 Inoltre: nella bandita cantonale N. 3 Piandanazzo-Rompiago dove la caccia è permessa al disotto della
 strada forestale che dal tornante prima dell’Alpe di Rompiago, conduce in zona Tassera, poi ﬁno a La
@@ -633,28 +629,28 @@ Spessa (baita forestale) e infine al pto 1215 (inizio del sentiero per i Barchi 
 Nel distretto di Mendrisio.
 Nel distretto di Vallemaggia.
 Capriolo:
-nei distretti di Riviera (esclusa la zona del piano), Bellinzona (esclusa la zona del piano) e
-Vallemaggia.
-Nel distretto di Leventina la caccia al capriolo è vietata.
-Nel distretto di Blenio la caccia al capriolo è vietata.
-Nel distretto di Locarno. Inoltre:
+Nei distretti di Leventina, Blenio (ad eccezione della zona del piano dove è chiusa la caccia al cervo) e
+Bellinzona (esclusa la zona del piano) la caccia è aperta al maschio dal 1° al 2 settembre e alla
+femmina dal 1° al 4 settembre.9)
+Nel distretto di Riviera (esclusa la zona del piano). 10)
+Nel distretto di Vallemaggia. 11)
+Nel distretto di Locarno (esclusa la zona del piano). Inoltre:
 1. nella bandita Gridone-Corona dei Pinci N. 7 (1311-1312-1332) dal 1° al 6 settembre;
-2. nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta dal 1° al 6 settembre
-all'interno del seguente conﬁne: dalla conﬂuenza del riale della val Carecchio con il ﬁume Verzasca
-a Lavertezzo, risale il riale della val Carecchio sino all'altezza di Carèch (1299), da dove in linea
-retta si congiunge allo spartiacque in sponda sinistra e prosegue passando per il punto 2145 sino al
-punto 2282. Da lì in linea retta scende sino alle sorgenti del riale della valle del Molino e segue
-quest'ultimo sino alla conﬂuenza con il riale della val della Porta. Segue quest'ultimo riale sino allo
-sbocco nel bacino di accumulazione di Vogorno e costeggia inﬁne la riva del lago e il ﬁume
-Verzasca fino al punto di partenza;
-3. nel Gambarogno dal conﬁne con l’Italia ﬁno al riale della valle del Trodo compresa la zona di
-Indemini e nella bandita N. 6 Gambarogno.
+2. nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta all’interno del seguente
+conﬁne: dalla conﬂuenza del riale della val Carecchio con il ﬁume Verzasca a Lavertezzo, risale il
+riale della val Carecchio sino all’altezza di Carèch (1299), da dove in linea retta si congiunge allo
+spartiacque in sponda sinistra e prosegue passando per il punto 2145 sino al punto 2282. Da lì in
+linea retta scende sino alle sorgenti del riale della valle del Molino e segue quest’ultimo sino alla
+conﬂuenza con il riale della val della Porta. Segue quest’ultimo riale sino allo sbocco nel bacino di
+accumulazione di Vogorno e costeggia inﬁne la riva del lago e il ﬁume Verzasca ﬁno al punto di
+partenza;
+3. nella bandita N. 6 Gambarogno. 12)
 Nel distretto di Lugano, limitatamente alle zone in cui è permessa la caccia al cervo, ad eccezione del
 territorio del comune di Brusino Arsizio.
 Nel distretto di Mendrisio, limitatamente sul territorio a sinistra (direzione nord-sud) dell’autostrada.
 Cinghiale:
-su tutto il territorio cantonale, ad eccezione della zona del piano della valle di Blenio dove è chiusa la
-caccia al cervo.
+Su tutto il territorio cantonale, ad eccezione della zona del piano dei distretti di Riviera, Bellinzona e
+Locarno e della valle di Blenio dove è chiusa la caccia al cervo.13)
 Nella bandita N. 2 Arosio-Agra; nella N. 3 Piandanazzo-Rompiago dove la caccia è permessa al disotto
 della strada forestale che dal tornante prima dell’Alpe di Rompiago, conduce in zona Tassera, poi ﬁno
 a La Spessa (baita forestale) e inﬁne al pto 1215 (inizio del sentiero per i Barchi di Scareglia); nella N.
@@ -662,12 +658,11 @@ a La Spessa (baita forestale) e inﬁne al pto 1215 (inizio del sentiero per i B
 Caserma, risale quest’ultimo sino al punto 902. Qui risale il riale in direzione Monte Bar ﬁno a
 incontrare la strada della val Serdena. Ridiscende quest’ultima sino in zona Paiardi, dove prende il
 sentiero (delimitato da un vecchio muro) che passando dietro ai Monti delle Sorti conduce a Muricce.
-
 Da qui il sentiero che porta all’Alpe di Zalto ﬁno all’incrocio con il riale (ponte di legno) che scende
+
 dall’Alpe Crocc. Discende il riale fino al fiume Vedeggio in zona Lodra e risale poi il fiume Vedeggio fino
 al punto di partenza; nella N. 6 Gambarogno e nella N. 7 Gridone-Corona dei Pinci.
-5. Marmotta:
-su tutto il territorio cantonale ad eccezione dei distretti di Bellinzona, Locarno, Lugano e Mendrisio.
+5. …14)
 b) caccia bassa:
 su tutto il territorio cantonale il martedì, mercoledì, giovedì, sabato e domenica;
 la caccia con o senza imbarcazioni sui laghi Verbano e Ceresio è vietata.
@@ -704,12 +699,10 @@ Durante il periodo di caccia il cacciatore le può tenere con sé nei luoghi dov
 Non è autorizzato il deposito incustodito, in particolare in abitazioni secondarie, cascine o stalle non
 raggiungibili con le strade consentite elencate all’art. 50.
 d) Impiego
-1
-Art. 48
+Art. 4815)
+
 È vietato portare con sé nell’esercizio della caccia più di un’arma.
-2
-Il cacciatore non può più esercitare la caccia nelle zone in cui ha ucciso il numero massimo di capi
-consentiti.
+
 Mezzi e metodi ausiliari proibiti
 Art. 49
 Durante l’esercizio della caccia oltre ai mezzi e metodi ausiliari proibiti dalla legge è vietato,
@@ -732,64 +725,37 @@ sostanze chimiche.
 Veicoli a motore, ciclomotori
 a) Trasporto di cacciatori, armi e munizioni
 (LCC art. 20)
-Art. 50
+Art. 5016)
 L’uso di veicoli a motore e di ciclomotori per il trasporto di cacciatori, armi e munizioni è
-consentito esclusivamente sulle seguenti strade, fatta eccezione a quanto previsto agli art. 27 e 54:
-
-a)
+consentito esclusivamente sulle seguenti strade, fatta eccezione per quanto previsto all’art. 54:
+a) strade nazionali e cantonali, escluse la vecchia Tremola, dal Motto Bartola al confine con il Canton Uri;
 b)
+1. Malvaglia/Diga del bacino di accumulazione;
+2. Malvaglia/Valle Pontirone, località Stampa;
+3. Rodaglio/Legri;
 
-strade nazionali e cantonali, escluse la vecchia Tremola, dal Motto Bartola al confine con il Canton Uri;
-1
-Malvaglia/Diga del bacino di accumulazione;
-2
-Malvaglia/Valle Pontirone, località Stampa;
-3
-Rodaglio/Legri;
-4
-Chironico/Barolgiasco;
-5
-Lavorgo/Anzonico (strada delle Vigne);
-6
-Monte Piottino/Freggio/Osco;
-7
-Personico/Diga Val d’Ambra;
-8
-Strada agricola N. 102 Gudo/Cadenazzo;
-9
-Cugnasco/Medoscio/Mti Ditto/Mti Motti;
-10
-Brione/Val Resa (località Resa);
-11
-Locarno/Monte Brè/S. Bernardo;
-12
-Monte Brè/Miranda;
-13
-Palagnedra-Bordei;
-14
-Brissago: fino agli abitati delle frazioni di Porta, Incella, Piodina;
-15
-Vergeletto/Zardin;
-16
-Lavertezzo/Sambugaro/Verzöö;
-17
-Cavergno/Valle Bavona/S. Carlo (stazione di partenza della funivia per Robiei);
-18
-Piano di Peccia: fino all'entrata della galleria della Froda;
-19
-Fusio: fino alla diga del Sambuco (barriera piazzale caseggiato OFIMA);
-20
-Fontanelle/Borla/Canedo;
-21
-Tesserete/Gola di Lago, ﬁno al posteggio pubblico situato all’entrata sud dell’abitato di Lelgio
+4. Chironico/Barolgiasco;
+5. Lavorgo/Anzonico (strada delle Vigne);
+6. Monte Piottino/Freggio/Osco;
+7. Personico/Diga Val d’Ambra;
+8. Strada agricola N. 102 Gudo/Cadenazzo;
+9. Cugnasco/Medoscio/Mti Ditto/Mti Motti;
+10. Brione/Val Resa (località Resa);
+11. Locarno/Monte Brè/S. Bernardo;
+12. Monte Brè/Miranda;
+13. Palagnedra-Bordei;
+14. Brissago: fino agli abitati delle frazioni di Porta, Incella, Piodina;
+15. Vergeletto/Zardin;
+16. Lavertezzo/Sambugaro/Verzöö;
+17. Cavergno/Valle Bavona/S. Carlo (stazione di partenza della funivia per Robiei);
+18. Piano di Peccia: fino all’entrata della galleria della Froda;
+19. Fusio: fino alla diga del Sambuco (barriera piazzale caseggiato OFIMA);
+20. Fontanelle/Borla/Canedo;
+21. Tesserete/Gola di Lago, ﬁno al posteggio pubblico situato all’entrata sud dell’abitato di Lelgio
 (piazzale ex-cava);
-22
-Villa Luganese/Monti di Creda;
-23
-Cadro/grotto Alpe Vallà;
-24
-Mendrisio/Monte Generoso (Bellavista).
-
+22. Villa Luganese/Monti di Creda;
+23. Cadro/grotto Alpe Vallà;
+24. Mendrisio/Monte Generoso (Bellavista).
 b) Posteggio
 1
 Art. 51
@@ -830,9 +796,6 @@ usare apparecchi per l’intensiﬁcazione della luce residua per l’osservazio
 agosto al 20 settembre e dal 10 novembre al 31 gennaio.
 Recupero della cacciagione
 1
-
-1
-
 Art. 54
 Per il recupero di caprioli, camosci, cervi e cinghiali è consentito l’uso di funivie, di teleferiche, di
 funicolari e di veicoli a motore sulle strade non elencate agli art. 50 e 51.
@@ -840,6 +803,9 @@ funicolari e di veicoli a motore sulle strade non elencate agli art. 50 e 51.
 Per i cervi e i cinghiali è pure concesso l’utilizzo dell’elicottero previa autorizzazione rilasciata da un
 guardacaccia o dall’Ufficio della caccia e della pesca.
 3
+
+3
+
 L’utilizzo dei mezzi meccanici soprammenzionati per il recupero sino alle strade permesse deve avvenire
 nell’arco della medesima giornata.
 Capitolo IV
@@ -906,12 +872,12 @@ a) volpi,
 b) faine,
 c) tassi,
 d) piccioni domestici inselvatichiti,
-
 e) tortore dal collare,
 f) cornacchie grigie e nere,
 g) corvi imperiali,
 h) merli,
 i) stornelli,
+
 l) passeri mattugi e domestici.
 b) Capi viziosi
 2
@@ -984,7 +950,6 @@ Il risarcimento viene escluso dal cumulo con sussidi federali, cantonali e comun
 4
 Il risarcimento è riﬁutato se la notiﬁca tardiva o la modiﬁca della situazione di fatto hanno ostacolato un
 accertamento attendibile del danno.
-
 b) Colture agricole e animali da reddito
 1
 Art. 65
@@ -992,6 +957,9 @@ Per i danni causati alle colture agricole o ad animali da reddito da parte di an
 non sono ammesse misure di autodifesa, hanno diritto al risarcimento coloro che dichiarano un reddito
 agricolo.
 2
+
+2
+
 Lo Stato accorda un risarcimento ﬁno a un massimo dell’80% del danno; quest’ultimo è calcolato
 deducendo il 2% del reddito agricolo netto, ritenuta una deduzione minima di fr. 500.--.
 3
@@ -1044,3 +1012,68 @@ Bandite di caccia 2006/2011
 Per il periodo di cinque anni dal 1° settembre 2006 al 31 agosto 2011 FU n. 50/2006, 4209.
 N.B. il testo completo può essere richiesto all’Ufficio della legislazione
 e delle pari opportunità a Bellinzona (tel. 091/814.30.10).
+
+Note:
+1)
+
+Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+2)
+
+Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+3)
+
+Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+4)
+
+Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+5)
+
+Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+6)
+
+Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+7)
+
+Cifra 5 modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+8)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+9)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+10)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+11)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+12)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+13)
+
+Lett. modificata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+14)
+
+Cifra abrogata dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+15)
+
+Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+
+16)
+
+Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
