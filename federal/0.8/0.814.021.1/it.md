@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990"
 lang: "it"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20050527-it-pdf-a.pdf"
+version: "2007-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20070831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20070831-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 giugno 19922
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1992
 Entrato in vigore per la Svizzera il 15 dicembre 1992
 
-(Stato 14 giugno 2005)
+(Stato 9 ottobre 2007)
 
 Art. 1
 
@@ -149,9 +149,12 @@ e gli articoli che vanno da 2A a 2E
 
 0.814.021.1
 
+K. Articolo 2C
+
 Protezione dell’equilibrio ecologico
 
-K. Articolo 2C Altri CFC interamente alogenati
+Altri CFC interamente alogenati
+
 Inserire nel protocollo, come articolo 2C, i paragrafi seguenti:
 Articolo 2C4
 
@@ -201,9 +204,7 @@ Svizzera il 22 set. 1993 (RU 1994 797).
 Sostanze che riducono lo strato di ozono –
 Emendamento al Prot. di Montreal
 
-L.
-
-Articolo 2D
+L. Articolo 2D
 
 0.814.021.1
 
@@ -236,9 +237,9 @@ limite per un massimo del quindici per cento del suo livello calcolato di
 produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti
 decidono di autorizzare il livello di produzione o di consumo necessario per
 corrispondere ai loro fabbisogni in utilizzazioni essenziali.
-M.
+M. Articolo 2E
 
-Articolo 2E 1,1,1-Tricloroetano (metilcloroformio)
+1,1,1-Tricloroetano (metilcloroformio)
 
 Inserire nel protocollo, come articolo 2E, i paragrafi seguenti:
 Articolo 2E6
@@ -299,9 +300,7 @@ Calcolo dei livelli delle sostanze controllate
 , da 2A a 2E,
 2. Inserire, all’articolo 3 del protocollo, dopo «allegato A», le parole seguenti:
 o allegato B
-O.
-
-Articiolo 4
+O. Articiolo 4
 1.
 
 Controllo degli scambi commerciali con Stati che non siano Parti
@@ -454,9 +453,7 @@ necessarie al programma delle misure di controllo applicabili ad esse.
 9. Le decisioni delle parti contraenti di cui ai paragrafi 4, 6 e 7 di questo
 articolo, vengono prese rispettando la stessa procedura decisionale di cui
 all’articolo 10.
-Q.
-
-Articolo 6
+Q. Articolo 6
 
 Valutazione ed esame delle misure di controllo
 
@@ -501,9 +498,7 @@ questo articolo sulla comunicazione di dati statistici relativi alle importazion
 e alle esportazioni, se l’organizzazione regionale di integrazione economica di
 cui fanno parte fornisce i dati sulle importazioni ed esportazioni fra
 l’organizzazione e gli Stati che non ne sono membri.
-S.
-
-Articolo 9
+S. Articolo 9
 
 Ricerca, sviluppo, sensibilizzazione della popolazione e scambio
 di informazioni
@@ -517,9 +512,7 @@ riciclaggio o la distruzione delle sostanze controllate e di quelle di transizio
 Sostanze che riducono lo strato di ozono –
 Emendamento al Prot. di Montreal
 
-T.
-
-Articolo 10
+T. Articolo 10
 
 0.814.021.1
 
@@ -604,10 +597,7 @@ delle altre Parti contraenti presenti e votanti.
 10. Il meccanismo finanziario esposto in questo articolo non pregiudica le
 disposizioni che potrebbero venir elaborate in futuro per altri problemi
 ambientali.
-U.
-
-Articolo 10A Trasferimento di tecnologia
-
+U. Articolo 10A Trasferimento di tecnologia
 Aggiungere al protocollo, come articolo 10A, l’articolo seguente:
 Articolo 10A
 
@@ -634,9 +624,9 @@ Riunioni delle Parti contraenti
 
 Sostituire l’articolo 11 paragrafo 4 g) del protocollo col seguente:
 g) valutare, in applicazione dell’articolo 6, le misure di controllo e la situazione relative alle sostanze di transizione;
-W.
+W. Articolo 17
 
-Articolo 17 Parti contraenti che aderiscono dopo l’entrata in vigore
+Parti contraenti che aderiscono dopo l’entrata in vigore
 
 Inserire all’articolo 17, dopo «come pure agli», le parole seguenti:
 articoli che vanno da 2A a 2E, e
@@ -836,13 +826,14 @@ accettazione o approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 27 maggio 2005
+Campo d'applicazione il 9 ottobre 20077
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Afghanistan
+Albania
 Algeria
 Antigua e Barbuda
 Arabia Saudita
@@ -867,9 +858,11 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -879,13 +872,9 @@ Cipro
 Colombia
 Comore
 Comunità europea (CE/UE/CEE)
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
-Costa Rica
 
 17 giugno
+25 maggio
 20 ottobre
 23 febbraio
 1° marzo
@@ -910,9 +899,11 @@ Costa Rica
 28 aprile
 10 giugno
 18 ottobre
+31 gennaio
 8 giugno
 5 luglio
 31 luglio
+18 dicembre
 30 maggio
 9 aprile
 14 giugno
@@ -922,17 +913,15 @@ Costa Rica
 6 dicembre
 31 ottobre
 20 dicembre
-16 novembre
-30 novembre
-17 giugno
-10 dicembre
-11 novembre
+
+7
 
 16
 
 Entrata in vigore
 
 2004 A
+2006 A
 1992 A
 1993 A
 1993 A
@@ -941,7 +930,7 @@ Entrata in vigore
 1992
 1992
 1996 A
-1993
+1993 A
 1992
 1994
 1994
@@ -957,9 +946,11 @@ Entrata in vigore
 1999
 1994
 2001
-1992 A
+2007 A
+1992
 1990
 2001 A
+1996 A
 2001
 1992
 1991 A
@@ -969,13 +960,9 @@ Entrata in vigore
 1993 A
 1994 A
 1991
-1994
-1994 A
-1999 A
-1992 A
-1998
 
 15 settembre
+23 agosto
 18 gennaio
 24 maggio
 30 maggio
@@ -1000,9 +987,11 @@ Entrata in vigore
 27 luglio
 8 settembre
 16 gennaio
+1° maggio
 6 settembre
 10 agosto
 29 ottobre
+18 marzo
 28 agosto
 10 agosto
 10 agosto
@@ -1012,13 +1001,9 @@ Entrata in vigore
 6 marzo
 29 gennaio
 10 agosto
-14 febbraio
-28 febbraio
-15 settembre
-10 marzo
-9 febbraio
 
 2004
+2006
 1993
 1993
 1993
@@ -1043,9 +1028,11 @@ Entrata in vigore
 1999
 1994
 2002
+2007
 1992
 1992
 2001
+1997
 2001
 1992
 1992
@@ -1055,11 +1042,9 @@ Entrata in vigore
 1994
 1995
 1992
-1995
-1995
-1999
-1993
-1999
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.814.021.1
 
@@ -1071,15 +1056,23 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Cook, Isole
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Figi
 Filippine
@@ -1098,6 +1091,7 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea Equatoriale
 Guinea-Bissau
 Guyana
 Haiti
@@ -1106,24 +1100,24 @@ India
 Indonesia
 Iran
 Irlanda
-Islanda
-Isole Cook
-Isole Marshall
-Israele
-Italia
-Kazakstan
-Kenya
-Kirghizistan
 
+16 novembre
+30 novembre
+22 dicembre
+17 giugno
+10 dicembre
+11 novembre
+18 maggio
 15 ottobre
 19 ottobre
-18 maggio
 20 dicembre
 31 marzo
+24 dicembre
 23 febbraio
 13 gennaio
 8 dicembre
 16 febbraio
+5 luglio
 12 aprile
 9 dicembre
 9 agosto
@@ -1142,6 +1136,7 @@ Kirghizistan
 7 dicembre
 21 gennaio
 25 giugno
+11 luglio
 12 novembre
 23 luglio
 29 marzo
@@ -1150,25 +1145,25 @@ Kirghizistan
 26 giugno
 4 agosto
 20 dicembre
-16 giugno
-22 dicembre
-11 marzo
-30 giugno
-21 febbraio
-26 luglio
-27 settembre
-13 maggio
 
 Entrata in vigore
 
-1993
+1994
+1994 A
+2003 A
+1999 A
+1992 A
 1998
 1994
+1993
+1998
 1991
 1993 A
+2001 A
 1993
 1993
 2000 A
+2005 A
 2005 A
 1999
 1994 A
@@ -1188,6 +1183,7 @@ Entrata in vigore
 1993 A
 2002 A
 1992 A
+2007 A
 2002 A
 1999
 2000 A
@@ -1196,24 +1192,24 @@ Entrata in vigore
 1992
 1997
 1991
-1993
-2003
-1993 A
-1992
-1992
-2001 A
-1994
-2003
 
+14 febbraio
+28 febbraio
+21 marzo
+15 settembre
+10 marzo
+9 febbraio
+16 agosto
 13 gennaio
 17 gennaio
-16 agosto
 10 agosto
 29 giugno
+24 marzo
 24 maggio
 13 aprile
 8 marzo
 17 maggio
+3 ottobre
 11 luglio
 9 marzo
 7 novembre
@@ -1232,6 +1228,7 @@ Entrata in vigore
 7 marzo
 21 aprile
 23 settembre
+9 ottobre
 10 febbraio
 21 ottobre
 27 giugno
@@ -1240,23 +1237,23 @@ Entrata in vigore
 24 settembre
 2 novembre
 10 agosto
-14 settembre
-21 marzo
-9 giugno
-28 settembre
-10 agosto
-24 ottobre
-26 dicembre
-11 agosto
 
-1994
+1995
+1995
+2004
+1999
+1993
 1999
 1994
+1994
+1999
 1992
 1993
+2002
 1993
 1993
 2001
+2005
 2005
 1999
 1995
@@ -1276,6 +1273,7 @@ Entrata in vigore
 1994
 2002
 1992
+2007
 2003
 1999
 2000
@@ -1284,15 +1282,6 @@ Entrata in vigore
 1992
 1997
 1992
-1993
-2004
-1993
-1992
-1992
-2001
-1994
-2003
-
 17
 
 0.814.021.1
@@ -1304,8 +1293,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
+Isole Marshall
+Israele
+Italia
+Kazakstan
+Kenya
+Kirghizistan
 Kiribati
 Kuwait
+Laos
 Lettonia
 Libano
 Liberia
@@ -1321,12 +1318,14 @@ Maldive
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
 Messico
 Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1339,18 +1338,17 @@ Niue
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi*
-Aruba
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
 
+16 giugno
+11 marzo
+30 giugno
+21 febbraio
+26 luglio
+27 settembre
+13 maggio
 9 agosto
 22 luglio
+28 giugno
 2 novembre
 31 marzo
 15 gennaio
@@ -1366,12 +1364,14 @@ Polonia
 28 ottobre
 4 febbraio
 28 dicembre
+22 luglio
 20 ottobre
 11 ottobre
 27 novembre
 25 giugno
 12 marzo
 7 marzo
+23 ottobre
 9 settembre
 24 novembre
 6 novembre
@@ -1384,22 +1384,21 @@ Polonia
 18 novembre
 1° ottobre
 5 agosto
-20 dicembre
-16 marzo
-18 dicembre
-29 maggio
-10 febbraio
-4 maggio
-3 dicembre
-31 marzo
-2 ottobre
 
 18
 
 Entrata in vigore
 
+1993
+1993 A
+1992
+1992
+2001 A
+1994
+2003
 2004 A
 1994 A
+2006 A
 1998 A
 1993 A
 1996 A
@@ -1415,12 +1414,14 @@ Entrata in vigore
 1994 A
 1994
 1995 A
+2005
 1992 A
 1991
 2001 A
 2001 A
 1993 A
 1996 A
+2006 S
 1994 A
 1993 A
 1997
@@ -1433,18 +1434,17 @@ Entrata in vigore
 1991
 1990
 1999 A
-1991
-1992
-1992 A
-2001 A
-1994
-1993
-1992 A
-1993 A
-1996 A
 
+14 settembre
+9 giugno
+28 settembre
+10 agosto
+24 ottobre
+26 dicembre
+11 agosto
 7 novembre
 20 ottobre
+26 settembre
 31 gennaio
 29 giugno
 14 aprile
@@ -1460,12 +1460,14 @@ Entrata in vigore
 26 gennaio
 5 maggio
 27 marzo
+20 ottobre
 18 gennaio
 10 agosto
 25 febbraio
 23 settembre
 10 giugno
 5 giugno
+3 giugno
 8 dicembre
 22 febbraio
 4 febbraio
@@ -1478,18 +1480,17 @@ Entrata in vigore
 10 agosto
 10 agosto
 3 novembre
-10 agosto
-10 agosto
-18 marzo
-27 agosto
-11 maggio
-2 agosto
-3 marzo
-29 giugno
-31 dicembre
 
+1993
+1993
+1992
+1992
+2001
+1994
+2003
 2004
 1994
+2006
 1999
 1993
 1996
@@ -1505,12 +1506,14 @@ Entrata in vigore
 1995
 1994
 1996
+2005
 1993
 1992
 2002
 2001
 1993
 1996
+2006
 1994
 1994
 1998
@@ -1523,15 +1526,6 @@ Entrata in vigore
 1992
 1992
 1999
-1992
-1992
-1993
-2001
-1994
-1993
-1993
-1993
-1996
 
 0.814.021.1
 
@@ -1543,6 +1537,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassic
+Aruba
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
 Portogallo
 Qatar
 Regno Unito
@@ -1551,8 +1554,6 @@ Guernesey
 Isole Vergini britanniche
 Jersey
 Terra antartica britannica
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -1563,7 +1564,7 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1575,18 +1576,21 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
+Swaziland
 São Tomé e Príncipe
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
 
+20 dicembre
+16 marzo
+18 dicembre
+29 maggio
+10 febbraio
+4 maggio
+3 dicembre
+31 marzo
+2 ottobre
 24 novembre
 22 gennaio
 20 dicembre
@@ -1595,8 +1599,6 @@ Turchia
 30 ottobre
 4 gennaio
 8 settembre
-18 dicembre
-24 dicembre
 27 gennaio
 7 gennaio
 13 gennaio
@@ -1619,20 +1621,23 @@ Turchia
 18 dicembre
 12 maggio
 2 gennaio
+29 marzo
 2 agosto
 16 settembre
+16 dicembre
 19 novembre
-7 gennaio
-16 aprile
-25 giugno
-6 luglio
-26 novembre
-10 giugno
-15 luglio
-13 aprile
 
 Entrata in vigore
 
+1991
+1992
+1992 A
+2001 A
+1994
+1993
+1992 A
+1993 A
+1996 A
 1992
 1996 A
 1991
@@ -1641,8 +1646,6 @@ Entrata in vigore
 1995
 1995
 1993
-1996 A
-2001 A
 1993 A
 2004 A
 1992
@@ -1665,18 +1668,21 @@ Entrata in vigore
 1991
 1992
 2002 A
+2006 A
 1991
 1992
+2005 A
 2001 A
-1998 A
-1993 A
-1992
-1998
-2003
-1999
-1993 A
-1995
 
+10 agosto
+10 agosto
+18 marzo
+27 agosto
+11 maggio
+2 agosto
+3 marzo
+29 giugno
+31 dicembre
 22 febbraio
 21 aprile
 10 agosto
@@ -1685,8 +1691,6 @@ Entrata in vigore
 30 ottobre
 4 gennaio
 8 settembre
-18 marzo
-24 marzo
 27 aprile
 6 aprile
 10 agosto
@@ -1709,18 +1713,21 @@ Entrata in vigore
 10 agosto
 10 agosto
 2 aprile
+27 giugno
 10 agosto
 15 dicembre
+16 marzo
 17 febbraio
-7 aprile
-15 luglio
-23 settembre
-4 ottobre
-24 febbraio
-8 settembre
-13 ottobre
-12 luglio
 
+1992
+1992
+1993
+2001
+1994
+1993
+1993
+1993
+1996
 1993
 1996
 1992
@@ -1729,8 +1736,6 @@ Entrata in vigore
 1995
 1995
 1993
-1997
-2002
 1993
 2004
 1992
@@ -1753,18 +1758,11 @@ Entrata in vigore
 1992
 1992
 2002
+2006
 1992
 1992
+2006
 2002
-1998
-1993
-1992
-1998
-2004
-1999
-1993
-1995
-
 19
 
 0.814.021.1
@@ -1776,6 +1774,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
 Turkmenistan
 Tuvalu
 Ucraina
@@ -1790,6 +1796,14 @@ Yemen
 Zambia
 Zimbabwe
 
+7 gennaio
+16 aprile
+25 giugno
+6 luglio
+26 novembre
+10 giugno
+15 luglio
+13 aprile
 15 marzo
 31 agosto
 6 febbraio
@@ -1810,10 +1824,20 @@ a
 
 b
 
+c
+
 20
 
 Entrata in vigore
 
+1998 A
+1993 A
+1992
+1998
+2003
+1999
+1993 A
+1995
 1994 A
 2000
 1997
@@ -1828,6 +1852,14 @@ Entrata in vigore
 1994
 1994
 
+7 aprile
+15 luglio
+23 settembre
+4 ottobre
+24 febbraio
+8 settembre
+13 ottobre
+12 luglio
 13 giugno
 29 novembre
 7 maggio
@@ -1842,6 +1874,14 @@ Entrata in vigore
 14 luglio
 1° settembre
 
+1998
+1993
+1992
+1998
+2004
+1999
+1993
+1995
 1994
 2000
 1997
@@ -1861,13 +1901,14 @@ Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si pos
 consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
-Dall’8 set. 1993 al 30 giu. 1997, l’emendamento al prot. di Montreal era applicabile ad
+Dall’8 set. 1993 al 30 giu. 1997, l’emendamento al Prot. di Montreal era applicabile ad
 Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito.
 Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
 Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997,
 l’emendamento è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
-Dal 15 feb. 1994 al 19 dic. 1999, l’emendamento al prot. di Montreal era applicabile a
+Dal 15 feb. 1994 al 19 dic. 1999, l’emendamento al Prot. di Montreal era applicabile a
 Macao in base a una dichiarazione d’estensione territoriale del Portogallo.
 Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della
 Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999,
 l’emendamento è applicabile anche alla RAS Macao dal 20 dic. 1999.
+Al Regno in Europa.
