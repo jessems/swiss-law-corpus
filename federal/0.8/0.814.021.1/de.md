@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 29. Juni 1990"
 lang: "de"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20050527-de-pdf-a.pdf"
+version: "2007-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20070831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20070831-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 3. Juni 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1992
 In Kraft getreten für die Schweiz am 15. Dezember 1992
 
-(Stand am 14. Juni 2005)
+(Stand am 9. Oktober 2007)
 
 Art. 1
 
@@ -65,10 +65,12 @@ SR 0.814.021
 
 0.814.021.1
 
+B. Artikel 1
+1.
+
 Schutz des ökologischen Gleichgewichts
 
-B. Artikel 1 Begriffsbestimmungen
-1.
+Begriffsbestimmungen
 
 Nummer 4 des Artikels 1 des Protokolls wird durch folgenden Wortlaut
 ersetzt:
@@ -107,10 +109,7 @@ genannten Artikeln für diese Gruppe festgelegten Produktionsgrenzen nicht
 übersteigt. Eine solche Übertragung der Produktion wird dem Sekretariat
 von jeder der betroffenen Vertragsparteien unter Angabe der Bedingungen
 der Übertragung und des Zeitraums, für den sie gelten soll, notifiziert.
-D.
-
-Artikel 2 Absatz 6
-
+D. Artikel 2 Absatz 6
 In Artikel 2 Absatz 6 des Protokolls werden nach den Worten «geregelter Stoffe»
 folgende Worte eingefügt:
 «in Anlage A oder Anlage B»
@@ -131,27 +130,18 @@ F. Artikel 2 Absatz 9 Buchstabe a Ziffer i
 In Artikel 2 Absatz 9 Buchstabe a Ziffer i des Protokolls werden nach «Anlage A»
 folgende Worte eingefügt:
 «und/oder Anlage B»
-G.
-
-Artikel 2 Absatz 9 Buchstabe a Ziffer ii
-
+G. Artikel 2 Absatz 9 Buchstabe a Ziffer ii
 In Artikel 2 Absatz 9 Buchstabe a Ziffer ii des Protokolls werden folgende Worte
 gestrichen:
 «gegenüber dem Umfang von 1986»
-H.
-
-Artikel 2 Absatz 9 Buchstabe c
-
+H. Artikel 2 Absatz 9 Buchstabe c
 In Artikel 2 Absatz 9 Buchstabe c des Protokolls werden folgende Worte gestrichen:
 «die mindestens 50 v. H. des gesamten Verbrauchs der Vertragsparteien an
 geregelten Stoffen vertritt»
 und durch folgenden Wortlaut ersetzt:
 «die eine Mehrheit der in Artikel 5 Absatz 1 bezeichneten anwesenden und
 abstimmenden Vertragsparteien und eine Mehrheit der nicht in jenem Artikel bezeichneten anwesenden und abstimmenden Vertragsparteien vertritt.»
-I.
-
-Artikel 2 Absatz 10 Buchstabe b
-
+I. Artikel 2 Absatz 10 Buchstabe b
 Absatz 10 Buchstabe b des Artikels 2 des Protokolls wird gestrichen, und Absatz 10
 Buchstabe a des Artikel 2 wird Absatz 10.
 J. Artikel 2 Absatz 11
@@ -205,12 +195,9 @@ Schweiz am 22. Sept. 1993 (AS 1994 797).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
-L.
-
 0.814.021.1
 
-Artikel 2D Tetrachlorkohlenstoff
-
+L. Artikel 2D Tetrachlorkohlenstoff
 Folgende Absätze werden als Artikel 2D in das Protokoll eingefügt:
 Artikel 2D5
 
@@ -235,10 +222,7 @@ ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von 1989 übersteige
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
 der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich
 als wesentlich erachtet werden.
-M.
-
-Artikel 2E 1,1,1-Trichlorethan (Methylchloroform)
-
+M. Artikel 2E 1,1,1-Trichlorethan (Methylchloroform)
 Folgende Absätze werden als Artikel 2E in das Protokoll eingefügt:
 Artikel 2E6
 
@@ -282,15 +266,18 @@ ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von 1989 übersteige
 beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten,
 der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich
 als wesentlich erachtet werden.
-N. Artikel 3 Berechnung der Grundlagen für Regelungen
+N. Artikel 3
+
+Berechnung der Grundlagen für Regelungen
+
 1. In Artikel 3 des Protokolls wird nach «Artikel 2» folgender Wortlaut eingefügt:
 «2A bis 2E»
 2. In Artikel 3 des Protokolls werden nach «Anlage A» jedesmal, wenn dieser Ausdruck vorkommt, folgende Worte eingefügt:
 «oder Anlage B»
-O.
-
-Artikel 4 Regelung des Handels mit Nichtvertragsparteien
+O. Artikel 4
 1.
+
+Regelung des Handels mit Nichtvertragsparteien
 
 Die Absätze 1 bis 5 des Artikels 4 werden durch folgende Absätze ersetzt:
 1. Mit Wirkung vom 1. Januar 1990 verbietet jede Vertragspartei die Einfuhr der geregelten Stoffe in Anlage A aus jedem Staat, der nicht Vertragspartei des Protokolls ist.
@@ -361,7 +348,10 @@ einen Staat oder eine Organisation der regionalen Wirtschaftsintegration, die
 nicht zugestimmt haben, durch die Regelungsmassnahmen für diesen Stoff
 gebunden zu sein.
 
-P. Artikel 5 Besondere Lage der Entwicklungsländer
+P. Artikel 5
+
+Besondere Lage der Entwicklungsländer
+
 Artikel 5 des Protokolls wird durch folgenden Wortlaut ersetzt:
 1. Jede Vertragspartei, die ein Entwicklungsland ist und deren jährlicher
 berechneter Umfang des Verbrauchs der geregelten Stoffe in Anlage A am
@@ -414,9 +404,9 @@ Technologie an diese Vertragsparteien, und beschliesst die für notwendig befund
 Zeitplan für die Regelungsmassnahmen.
 9. Die Beschlüsse der Vertragsparteien nach den Absätzen 4, 6 und 7 werden nach demselben Verfahren gefasst, das für die Beschlussfassung nach
 Artikel 10 gilt.
-Q.
+Q. Artikel 6
 
-Artikel 6 Bewertung und Überprüfung der Regelungsmassnahmen
+Bewertung und Überprüfung der Regelungsmassnahmen
 
 In Artikel 6 des Protokolls werden nach «Artikel 2» folgende Worte eingefügt:
 «und den Artikeln 2A bis 2E»
@@ -428,9 +418,12 @@ und werden nach «Regelungsmassnahmen» folgende Worte eingefügt:
 
 0.814.021.1
 
+R. Artikel 7
+
 Schutz des ökologischen Gleichgewichts
 
-R. Artikel 7 Datenberichterstattung
+Datenberichterstattung
+
 Artikel 7 des Protokolls wird durch folgenden Wortlaut ersetzt:
 1. Jede Vertragspartei übermittelt dem Sekretariat innerhalb von drei Monaten nach dem Tag, an dem sie Vertragspartei wird, statistische Daten über
 ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten
@@ -462,9 +455,7 @@ nicht Mitglieder dieser Organisation sind, zur Verfügung stellt.
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
-S.
-
-Artikel 9
+S. Artikel 9
 
 0.814.021.1
 
@@ -475,12 +466,9 @@ Absatz 1 Buchstabe a des Artikels 9 des Protokolls wird durch folgenden Wortlaut
 ersetzt:
 a)
 
-T.
-
 geeignetste Technologien zur Verbesserung der Einkapselung, Rückgewinnung, Verwertung oder Vernichtung von geregelten Stoffen und Übergangsstoffen oder zur sonstigen Verminderung der Emissionen solcher Stoffe;
 
-Artikel 10 Finanzierungsmechanismus
-
+T. Artikel 10 Finanzierungsmechanismus
 Artikel 10 des Protokolls wird durch folgenden Wortlaut ersetzt:
 Artikel 10
 
@@ -561,10 +549,7 @@ jenem Absatz bezeichneten anwesenden und abstimmenden Vertragsparteien
 vertritt.
 10. Der in diesem Artikel vorgesehene Finanzierungsmechanismus lässt
 künftige Regelungen, die möglicherweise im Hinblick auf andere Umweltfragen entwickelt werden, unberührt.
-U.
-
-Artikel 10A Weitergabe von Technologie
-
+U. Artikel 10A Weitergabe von Technologie
 Folgender Artikel wird als Artikel 10A in das Protokoll eingefügt:
 Artikel 10A
 
@@ -592,10 +577,7 @@ Zeitpunkt, zu dem sie die in Artikel 2A Absatz 1 vorgesehenen Verpflichtungen ü
 Notifikation von dem Protokoll zurücktreten. Der Rücktritt wird nach Ablauf
 eines Jahres nach dem Eingang der Notifikation beim Depositar oder zu
 einem gegebenenfalls in der Rücktrittsnotifikation genannten späteren Zeitpunkt wirksam.
-Y.
-
-Anlagen
-
+Y. Anlagen
 Folgende Anlagen werden dem Protokoll angefügt:
 
 13
@@ -776,18 +758,22 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 17. Juni 2004
+Geltungsbereich am 9. Oktober 20077
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
+Albanien
 Algerien
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
@@ -814,28 +800,26 @@ Hongkonga
 Macaub
 Cook-Inseln
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark*
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
-Fidschi
-Finnland
 
 17. Juni
 2004 B
 13. Januar
 1993
+25. Mai
+2006 B
 20. Oktober
 1992 B
 23. Februar
 1993 B
+11. Juli
+2007 B
 4. Dezember 1992
 26. November 2003 B
 12. Juni
@@ -843,7 +827,7 @@ Finnland
 11. August
 1992
 4. Mai
-1993
+1993 B
 23. Dezember 1992
 18. März
 1994
@@ -873,7 +857,7 @@ Finnland
 1994
 18. Oktober
 2001
-09. April
+9. April
 1992
 14. Juni
 1991 B
@@ -881,7 +865,7 @@ Finnland
 1997
 19. Oktober
 1999
-22. Dezember 2003
+22. Dezember 2003 B
 11. November 1998
 18. Mai
 1994
@@ -894,17 +878,18 @@ Finnland
 1999 B
 23. Februar
 1993
-8. Dezember 2000 B
-12. April
-1999
 
 15. September 2004
 13. April
 1993
+23. August
+2006
 18. Januar
 1993
 24. Mai
 1993
+9. Oktober
+2007
 4. März
 1993
 24. Februar
@@ -962,36 +947,34 @@ Finnland
 1999
 24. Mai
 1993
-8. März
-2001
-11. Juli
-1999
 
-20. Dezember 1991
-9. Dezember 1994 B
-20. Dezember 1991
-
-10. August
-9. März
-10. August
+7
 
 16
 
-1992
-1995
-1992
-
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.814.021.1
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+El Salvador
+Eritrea
+Estland
+Europäische Gemeinschaft
+(EG/EU/EWG)
+Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -1016,6 +999,7 @@ Jamaika
 Japan*
 Jemen
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -1028,16 +1012,20 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Lettland
-Libanon
-Liberia
-Libyen
 
+8. Dezember 2000 B
+5. Juli
+2005 B
+12. April
+1999
+
+8. März
+3. Oktober
+11. Juli
+
+20. Dezember 1991
+9. Dezember 1994 B
+20. Dezember 1991
 12. Februar
 1992
 4. Dezember 2000 B
@@ -1080,8 +1068,10 @@ Libyen
 23. April
 2001 B
 12. November 1993
+31. Januar
+2007 B
 8. Juni
-1992 B
+1992
 5. Juli
 1990
 31. Juli
@@ -1100,23 +1090,13 @@ Libyen
 1994 B
 16. November 1994
 30. November 1994 B
-17. Juni
-1999 B
-10. Dezember 1992 B
-15. Oktober
-1993
-19. Oktober
-1998
-22. Juli
-1994 B
-2. November 1998 B
-31. März
-1993 B
-15. Januar
-1996 B
-12. Juli
-2001 B
 
+10. August
+1992
+9. März
+1995
+10. August
+1992
 10. August
 1992
 4. März
@@ -1159,6 +1139,8 @@ Libyen
 2001
 10. Februar
 1994
+1. Mai
+2007
 6. September 1992
 10. August
 1992
@@ -1180,23 +1162,11 @@ Libyen
 1995
 28. Februar
 1995
-15. September 1999
-10. März
-1993
-13. Januar
-1994
-17. Januar
-1999
-20. Oktober
-1994
-31. Januar
-1999
-29. Juni
-1993
-14. April
-1996
-10. Oktober
+
 2001
+2005
+1999
+
 17
 
 0.814.021.1
@@ -1207,9 +1177,21 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Laos
+Lettland
+Libanon
+Liberia
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -1221,6 +1203,7 @@ Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
@@ -1228,6 +1211,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1235,27 +1219,32 @@ Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande*
-Aruba
+Niederlandec
 Niger
 Nigeria
 Niue
 Norwegen
 Oman
 Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
 
+17. Juni
+1999 B
+10. Dezember 1992 B
+15. Oktober
+1993
+19. Oktober
+1998
+22. Juli
+1994 B
+28. Juni
+2006 B
+2. November 1998 B
+31. März
+1993 B
+15. Januar
+1996 B
+12. Juli
+2001
 24. März
 1994
 3. Februar
@@ -1277,6 +1266,8 @@ Russland
 28. Dezember 1995 B
 11. März
 1993 B
+22. Juli
+2005
 20. Oktober
 1992 B
 9. November 1998
@@ -1289,6 +1280,8 @@ Russland
 1993 B
 7. März
 1996 B
+23. Oktober
+2006 N
 9. September 1994 B
 24. November 1993 B
 6. November 1997
@@ -1299,8 +1292,6 @@ Russland
 1990
 13. Dezember 1999
 20. Dezember 1991
-16. März
-1992
 11. Januar
 1996 B
 27. September 2001
@@ -1309,28 +1300,25 @@ Russland
 5. August
 1999 B
 11. Dezember 1992
-18. Dezember 1992 B
-29. Mai
-2001 B
-10. Februar
-1994
-4. Mai
-1993
-3. Dezember 1992 B
-31. März
-1993 B
-9. August
-1993
-2. Oktober
-1996 B
-24. November 1992
-7. Januar
-2004 B
-27. Januar
-1993 B
-13. Januar
-1992
 
+15. September 1999
+10. März
+1993
+13. Januar
+1994
+17. Januar
+1999
+20. Oktober
+1994
+26. September 2006
+31. Januar
+1999
+29. Juni
+1993
+14. April
+1996
+10. Oktober
+2001
 22. Juni
 1994
 4. Mai
@@ -1352,6 +1340,8 @@ Russland
 1996
 9. Juni
 1993
+20. Oktober
+2005
 18. Januar
 1993
 9. Februar
@@ -1365,6 +1355,8 @@ Russland
 1993
 5. Juni
 1996
+3. Juni
+2006
 8. Dezember 1994
 22. Februar
 1994
@@ -1379,8 +1371,6 @@ Russland
 2000
 10. August
 1992
-10. August
-1992
 10. April
 1996
 26. Dezember 2001
@@ -1391,45 +1381,34 @@ Russland
 3. November 1999
 11. März
 1993
-18. März
-1993
-27. August
-2001
-11. Mai
-1994
-2. August
-1993
-3. März
-1993
-29. Juni
-1993
-7. November 1993
-31. Dezember 1996
-22. Februar
-1993
-6. April
-2004
-27. April
-1993
-10. August
-1992
 
 18
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
-
 0.814.021.1
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. des Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
 Salomoninseln
 Sambia
 Samoa
@@ -1438,7 +1417,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1448,8 +1427,13 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Suriname
+Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -1457,27 +1441,28 @@ Thailand
 Togo
 Tonga
 Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Vereinigte Arabische Emirate
-Venezuela
-Vereinigte Staaten
 
-8. Juli
-1998
-24. August
-1999 B
-2. Dezember 1996 B
+18. Dezember 1992 B
+29. Mai
+2001 B
+10. Februar
+1994
+4. Mai
+1993
+3. Dezember 1992 B
+31. März
+1993 B
+9. August
+1993
+2. Oktober
+1996 B
+24. November 1992
+7. Januar
+2004 B
+27. Januar
+1993 B
+13. Januar
+1992
 17. August
 1999 B
 15. April
@@ -1511,10 +1496,18 @@ Vereinigte Staaten
 1992
 16. Juni
 1993 B
+8. Juli
+1998
+24. August
+1999 B
+2. Dezember 1996 B
 12. Mai
 1992
 2. Januar
 2002 B
+29. März
+2006 B
+16. Dezember 2005 B
 30. November 1999 B
 7. Januar
 1998 B
@@ -1527,37 +1520,29 @@ Vereinigte Staaten
 26. November 2003
 10. Juni
 1999
-30. Mai
-2001
-18. Dezember 1996 B
-15. Juli
-1993 B
-13. April
-1995
-15. März
-1994 B
-31. August
-2000
-20. Januar
-1994
-6. Februar
-1997
-9. November 1993
-16. November 1993 B
-10. Juni
-1998 B
-21. November 1994
-16. Februar
-2005 B
-29. Juli
-1993
-18. Dezember 1991
 
-6. Oktober
-1998
-22. November 1999
-2. März
-1997
+18. März
+1993
+27. August
+2001
+11. Mai
+1994
+2. August
+1993
+3. März
+1993
+29. Juni
+1993
+7. November 1993
+31. Dezember 1996
+22. Februar
+1993
+6. April
+2004
+27. April
+1993
+10. August
+1992
 15. November 1999
 14. Juli
 1994
@@ -1589,10 +1574,19 @@ Vereinigte Staaten
 17. August
 1992
 14. September 1993
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
 10. August
 1992
 2. April
 2002
+27. Juni
+2006
+16. März
+2006
 28. Februar
 2000
 7. April
@@ -1605,6 +1599,83 @@ Vereinigte Staaten
 24. Februar
 2004
 8. September 1999
+19
+
+0.814.021.1
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Britische Jungferninseln
+Britisches Antarktis-Territorium
+Gibraltar
+Guernsey
+Jersey
+Vietnam
+Zypern
+
+30. Mai
+2001
+18. Dezember 1996 B
+15. Juli
+1993 B
+13. April
+1995
+15. März
+1994 B
+31. August
+2000
+20. Januar
+1994
+6. Februar
+1997
+9. November 1993
+16. November 1993 B
+10. Juni
+1998 B
+21. November 1994
+29. Juli
+1993
+16. Februar
+2005 B
+18. Dezember 1991
+20. Dezember 1991
+30. Oktober
+1995
+8. September 1993
+20. Dezember 1991
+8. September 1993
+4. Januar
+1995
+26. Januar
+1994 B
+11. Oktober
+1994
+
 28. August
 2001
 18. März
@@ -1627,47 +1698,12 @@ Vereinigte Staaten
 8. September 1998
 19. Februar
 1995
-17. Mai
-2005
 27. Oktober
 1993
+17. Mai
+2005
 10. August
 1992
-19
-
-0.814.021.1
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Vereinigtes Königreich
-Britische Jungferninseln
-Britisches Antarktis-Territorium
-Gibraltar
-Guernsey
-Jersey
-Vietnam
-Zypern
-
-20. Dezember 1991
-30. Oktober
-1995
-8. September 1993
-20. Dezember 1991
-8. September 1993
-4. Januar
-1995
-26. Januar
-1994 B
-11. Oktober
-1994
-
 10. August
 1992
 30. Oktober
