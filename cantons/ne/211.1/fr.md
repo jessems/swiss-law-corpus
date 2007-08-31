@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/62024/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/62026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 concernant l'introduction du code civil suisse (LICC)
 
 Etat au
-31 mai 2005
+er
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -147,33 +148,37 @@ conjugale (art. 172 à 179) ou de l'action en paternité (art. 282 et 283).
 
 CHAPITRE 2
 Autorités administratives
-Art. 9 Le conseiller communal chargé de la police locale est l'autorité
-compétente dans les cas suivants:
+Art. 913) Le conseiller communal en charge de l'ordre et de la sécurité
+publique est l'autorité compétente dans les cas suivants:
 1. avis concernant les enfants trouvés (art. 46);
-2. 13)
+2. 14)
 3. choses trouvées (art. 720 et 721).
 
 10)
 
-Teneur selon L du 7 avril 1925, avec effet au 1er juillet 1925
+er
+
+Teneur selon L du 7 avril 1925, avec effet au 1 juillet 1925
 Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205)
 12)
 Teneur selon L du 5 octobre 1987 (RLN XIII 205) avec effet au 1er janvier 1988 et L du 17
 novembre 1999 (FO 1999 N° 92)
 13)
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+14)
 Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
 11)
 
 3
 
 211.1
-Art. 9a14) Le Département de l'économie est l'autorité compétente pour
+Art. 9a15) Le Département de l'économie est l'autorité compétente pour
 recevoir les avis concernant les animaux trouvés (art. 720a).
-Art. 1015) Le Conseil communal est l'autorité compétente dans les cas
+Art. 1016) Le Conseil communal est l'autorité compétente dans les cas
 suivants:
 1. surveillance des fondations relevant de la commune (art. 84), à l'exception
 des fondations de prévoyance en faveur du personnel;
-2. 16)
+2. 17)
 3. décision d'intenter l'action en annulation du mariage (art. 106);
 4. exercice de l'action en contestation de la reconnaissance d'un enfant
 (art. 259, al. 2, ch. 3, et art. 260a, al. 1);
@@ -181,14 +186,14 @@ des fondations de prévoyance en faveur du personnel;
 al. 2);
 6. action en exécution d'une charge intéressant la commune (titre final 59, –
 273h).
-Art. 1117) 1Le Département de la justice, de la sécurité et des finances est
+Art. 1118) 1Le Département de la justice, de la sécurité et des finances est
 chargé de communiquer à l'autorité tutélaire l'avis des condamnations
 entraînant la mise sous tutelle (art. 371).
 2
 
 Le contrôle du tirage au sort des titres fonciers émis en série (art. 882) est
 assuré par le Département de la justice, de la sécurité et des finances.
-Art. 1218)
+Art. 1219)
 
 1
 
@@ -198,32 +203,32 @@ Le Conseil d'Etat est l'autorité compétente dans les cas suivants:
 2. Demande en dissolution d'une association (art. 78);
 3. modification de l'organisation ou du but d'une fondation (art. 85 et 86), à
 l'exception des fondations de prévoyance en faveur du personnel;
-4. 19)
+4. 20)
 5. exercice de la haute surveillance sur les personnes physiques ou
 juridiques s'occupant du placement d'enfants en vue de leur adoption, à
 titre professionnel ou en relation avec leur profession, et délivrance des
-autorisations nécessaires pour faire de tels placements (art. 269c)20);
+autorisations nécessaires pour faire de tels placements (art. 269c)21);
 6. réquisition d'office de la déclaration d'absence (art. 550);
 7. autorisation de prendre du bétail en gage (art. 885);
 8. autorisation de pratiquer le prêt sur gages (art. 907);
 9. autorisation d'émettre des lettres de gage (art. 916 et 918);
 10. action en exécution de charges intéressant le canton ou plusieurs
-14)
+15)
 
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69) avec effet au 1er janvier 2004 et teneur
 selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-15)
-Teneur selon L du 5 octobre 1987 (RLN XIII 205) et L du 17 novembre 1999 (FO 1999 N° 92)
 16)
-Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
+Teneur selon L du 5 octobre 1987 (RLN XIII 205) et L du 17 novembre 1999 (FO 1999 N° 92)
 17)
+Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
+18)
 Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 25
 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-18)
-Teneur selon L du 5 octobre 1987 (RLN XIII 258)
 19)
-Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
+Teneur selon L du 5 octobre 1987 (RLN XIII 258)
 20)
+Abrogé par L du 17 novembre 1999 (FO 1999 N° 92)
+21)
 Teneur selon L du 27 février 1973 (RLN V 328)
 
 4
@@ -239,7 +244,7 @@ La surveillance des fondations intéressant le canton ou plusieurs communes
 La surveillance (art. 84) et la modification de l'organisation (art. 85) ou du but
 (art. 86) d'une fondation de prévoyance en faveur du personnel appartiennent
 à l'autorité administrative désignée par le Conseil d'Etat.
-Art. 12a21) 1Le Conseil d'Etat veille à une collaboration efficace des autorités
+Art. 12a22) 1Le Conseil d'Etat veille à une collaboration efficace des autorités
 et services chargés de protéger la jeunesse; il prend les dispositions
 d'exécution nécessaires (art. 317).
 2
@@ -252,7 +257,7 @@ Il encourage la médiation familiale, notamment par un soutien aux structures
 agréées existantes et par une sensibilisation des autorités et organismes
 traitant du couple et de la famille. Il prend au besoin les mesures nécessaires
 pour en faciliter l'accès aux conjoints intéressés.
-Art. 12b22) L'office cantonal des mineurs et des tutelles:
+Art. 12b23) L'office cantonal des mineurs et des tutelles:
 1. prête son aide au recouvrement des contributions d'entretien (art. 131 et
 290);
 2. autorise et surveille le placement d'enfants auprès de parents nourriciers
@@ -266,29 +271,29 @@ TITRE II
 Dispositions organiques et droit civil cantonal
 CHAPITRE PREMIER
 Dispositions générales
-Art. 1523) 1Les actes pour lesquels le code civil prescrit la forme authentique
+Art. 1524) 1Les actes pour lesquels le code civil prescrit la forme authentique
 sont reçus par un notaire, conformément à la loi sur le notariat.
 2
 
 Les solennités établies par le code civil suisse pour certains actes spéciaux
 demeurent réservées.
 
-21)
+22)
 
 Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205) et L du 17
 novembre 1999 (FO 1999 N° 92)
-22)
-Teneur selon L du 17 novembre 1999 (FO 1999 N° 92)
 23)
+Teneur selon L du 17 novembre 1999 (FO 1999 N° 92)
+24)
 Teneur selon L du 29 octobre 1951 et L du 13 mars 1978 (RLN VI 870)
 
 5
 
 211.1
-Art. 1624) La loi sur le notariat règle les modalités de l'acte authentique
+Art. 1625) La loi sur le notariat règle les modalités de l'acte authentique
 lorsque des personnes coopérant à l'acte ne comprennent pas la langue
 française.
-Art. 1725) 1Toutes les publications prescrites par le code civil suisse ont lieu
+Art. 1726) 1Toutes les publications prescrites par le code civil suisse ont lieu
 par insertion dans la Feuille officielle du canton.
 2
 
@@ -314,7 +319,7 @@ droit public.
 
 L'interdit est privé des droits civiques tant que dure l'interdiction.
 
-Art. 2126)
+Art. 2127)
 
 1
 
@@ -337,29 +342,29 @@ fonctions d'autorité cantonale de surveillance.
 L'état civil est organisé au surplus, dans le cadre du droit fédéral, par un
 règlement édicté par le Conseil d'Etat.
 
-24)
+25)
 
 Teneur selon du 27 février l973 (RLN V 303)
 Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205) et L du 17
 novembre 1999 (FO 1999 N° 92)
-26)
+27)
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-25)
+26)
 
 6
 
 211.1
 Art. 22 Dans les cas douteux, le Conseil d'Etat décide si une fondation relève
 de l'Etat, d'une ou de plusieurs communes.
-Art. 2327) Pour exercer la surveillance sur les fondations, à l'exception des
+Art. 2328) Pour exercer la surveillance sur les fondations, à l'exception des
 fondations de prévoyance en faveur du personnel, l'autorité compétente
 cantonale ou communale nomme un délégué dans l'administration.
 
 CHAPITRE 3
 Droit de la famille
 Section 1: Régime matrimonial
-Art. 2428) 1Le préposé au registre du commerce est tenu de conserver et tenir
+Art. 2429) 1Le préposé au registre du commerce est tenu de conserver et tenir
 à disposition les registres des régimes matrimoniaux établis conformément à
 l'ancien droit.
 2
@@ -369,7 +374,7 @@ articles 9, lettre e, alinéa 1, et 10, lettre b, alinéa 1, du titre final du c
 suisse.
 
 Section 2: Retrait de l'autorité parentale
-Art. 2529) 1L'autorité tutélaire de surveillance, sur préavis de l'autorité tutélaire
+Art. 2530) 1L'autorité tutélaire de surveillance, sur préavis de l'autorité tutélaire
 (art. 311), ou l'autorité tutélaire (art. 312), retire l'autorité parentale, d'office ou
 sur demande motivée d'un parent de l'enfant jusque et y compris le quatrième
 degré, du Conseil communal ou du ministère public.
@@ -387,7 +392,7 @@ faire compléter l'enquête.
 
 Sont réservés les cas où le retrait de l'autorité parentale résulte d'une
 condamnation pénale.
-Art. 2630) 1Les dispositions de l'article précédent s'appliquent par analogie au
+Art. 2631) 1Les dispositions de l'article précédent s'appliquent par analogie au
 rétablissement de l'autorité parentale.
 2
 
@@ -395,15 +400,15 @@ L'ouverture de la procédure de rétablissement est communiquée, le cas
 échéant, à la partie qui avait demandé le retrait, pour qu'elle puisse s'opposer
 au rétablissement.
 
-27)
+28)
 
 Teneur selon L du 5 octobre 1987 (RLN XIII 258)
 Teneur selon L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205)
-29)
-Teneur selon L du 13 mars 1978 (RLN VI 870)
 30)
 Teneur selon L du 13 mars 1978 (RLN VI 870)
-28)
+31)
+Teneur selon L du 13 mars 1978 (RLN VI 870)
+29)
 
 7
 
@@ -412,7 +417,7 @@ Section 3: Des autorités de tutelle
 Art. 27 L'autorité tutélaire est exercée par le président du tribunal de district,
 assisté de deux assesseurs, conformément aux dispositions de la loi sur
 l'organisation judiciaire.
-Art. 2831) Indépendamment des attributions qui lui sont directement conférées
+Art. 2832) Indépendamment des attributions qui lui sont directement conférées
 par le code civil suisse, l'autorité tutélaire est compétente:
 – pour recevoir les avis concernant la survenance d'un cas de tutelle
 (art. 368, 369 et 371);
@@ -423,7 +428,7 @@ cantonal.
 
 Elle est compétente pour prononcer l'adoption, sur préavis de l'autorité
 tutélaire de district. L'article 5 de la présente loi est applicable à la
-procédure32).
+procédure33).
 
 Section 4: De l'interdiction
 Art. 30 L'interdiction est prononcée par l'autorité tutélaire, saisie par le dépôt
@@ -448,19 +453,19 @@ déclare son audition impossible.
 
 En citant le défendeur, l'autorité tutélaire l'avertira qu'il peut se faire assister
 d'un avocat.
-Art. 3333) Le jugement de l'autorité tutélaire peut être déféré, dans les 10
+Art. 3334) Le jugement de l'autorité tutélaire peut être déféré, dans les 10
 jours dès sa communication, à l'autorité tutélaire de surveillance dans les
 formes établies pour le recours en cassation. L'autorité tutélaire de
 surveillance pourra ordonner un supplément d'enquête et y procéder ellemême ou par délégation.
 
-31)
+32)
 
 Teneur selon L du 13 mars 1978 (RLN VI 870)
 Introduit par L du 27 février 1973 (RLN V 328)
-33)
+34)
 Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 342) et selon L du 4
 février 1981 (RLN VII 1016)
-32)
+33)
 
 8
 
@@ -482,7 +487,7 @@ code de procédure civile.
 Si l'autorité de surveillance ordonne un inventaire public (art. 398, al. 3, du
 code civil suisse), cet inventaire a lieu selon les règles établies par le droit de
 succession pour le bénéfice d'inventaire.
-Art. 3834) 1L'autorité tutélaire se fait remettre et dépose en lieu sûr les objets
+Art. 3835) 1L'autorité tutélaire se fait remettre et dépose en lieu sûr les objets
 de prix, documents importants et autres choses semblables que les besoins de
 l'administration n'exigeraient pas de laisser en mains du tuteur.
 2
@@ -505,7 +510,7 @@ en obligations admises d'une manière générale par arrêté du Conseil d'Etat
 pour le placement des deniers pupillaires;
 en titres d'autre nature agréés spécialement par l'autorité tutélaire.
 
-34)
+35)
 
 Teneur selon L du 14 octobre 1986 (RLN XII 245), avec effet au 1er février 1987
 
@@ -561,9 +566,9 @@ par l'autorité tutélaire.
 CHAPITRE 4
 Des successions
 Section 1: Des héritiers à réserve
-Art. 4835)
+Art. 4836)
 
-35)
+36)
 
 10
 
@@ -571,7 +576,7 @@ Abrogé par L du 5 octobre 1987, avec effet au 1er janvier 1988 (RLN XIII 205)
 
 211.1
 Section 2: Des mesures de sûreté
-Art. 4936) 1Le président du tribunal de district appose les scellés en cas de
+Art. 4937) 1Le président du tribunal de district appose les scellés en cas de
 bénéfice d'inventaire ou à la demande d'un des héritiers; il peut les apposer
 lorsqu'un ou plusieurs des héritiers sont absents ou mineurs ou en cas de
 découverte d'un testament (art. 552).
@@ -584,23 +589,23 @@ La procédure est réglée par les dispositions du code de procédure civile.
 Si certains locaux ou effets doivent être laissés à la disposition de personnes
 faisant ménage avec le défunt, les scellés sont à cet égard remplacés par un
 inventaire.
-Art. 5037) 1L'inventaire prévu à l'article 553 du code civil suisse est dressé par
+Art. 5038) 1L'inventaire prévu à l'article 553 du code civil suisse est dressé par
 le président du tribunal de district conformément aux dispositions du code de
 procédure civile; il comprend aussi le passif connu.
 2
 
 L'inventaire dressé conformément à la loi sur la perception d'un droit sur les
 successions en tiendra lieu.
-Art. 5138) 1Les testaments sont remis au président du tribunal de district ou à
+Art. 5139) 1Les testaments sont remis au président du tribunal de district ou à
 son greffier, qui procèdent à l'ouverture et aux mesures ultérieures
 conformément aux articles 557 à 559 du code civil suisse.
 2
 
 Les notaires ont la compétence de délivrer les certificats d'hérédité.
 
-Art. 5239) Le bénéfice d'inventaire est requis par déclaration au greffe du
+Art. 5240) Le bénéfice d'inventaire est requis par déclaration au greffe du
 tribunal de district qui en fait mention au registre des successions.
-Art. 5340) 1Dès que le bénéfice d'inventaire est requis, le président du tribunal
+Art. 5341) 1Dès que le bénéfice d'inventaire est requis, le président du tribunal
 de district ordonne l'apposition des scellés, fait procéder à la publication et
 dresse l'inventaire de l'actif et du passif, conformément aux articles 581 et 583
 du code civil suisse.
@@ -625,17 +630,17 @@ paraîtra convenable.
 
 La publication contient:
 
-36)
+37)
 
 Teneur selon L du 7 avril 1925
 Teneur selon L du 26 mars 1996 (RSN 166.10)
-38)
-Teneur selon L du 7 avril 1925
 39)
 Teneur selon L du 7 avril 1925
 40)
 Teneur selon L du 7 avril 1925
-37)
+41)
+Teneur selon L du 7 avril 1925
+38)
 
 11
 
@@ -654,7 +659,7 @@ le risque d'être forclos.
 
 Tout créancier a le droit d'exiger du greffe, aux frais de la succession, un reçu
 de sa production.
-Art. 5541) A l'expiration du délai, le président clôt l'inventaire et ordonne au
+Art. 5542) A l'expiration du délai, le président clôt l'inventaire et ordonne au
 greffier d'adresser à chacun des héritiers la sommation prévue à l'article 587,
 alinéa 1, du code civil suisse.
 Art. 56 Le président du Tribunal cantonal peut proroger le délai imparti aux
@@ -668,7 +673,7 @@ Section 3: Du partage
 Art. 59 Dans le cas prévu à l'article 609, alinéa 1, du code civil suisse, le
 président du Tribunal de district peut commettre un notaire pour intervenir au
 partage en lieu et place de l'héritier.
-Art. 6042)
+Art. 6043)
 Art. 61 Le partage s'opère devant le président du Tribunal de district toutes
 les fois qu'il est ordonné par jugement ou que les héritiers en conviennent.
 
@@ -679,8 +684,8 @@ Art. 62 Sont considérés comme expression de l'usage local pour la
 détermination des parties intégrantes et des accessoires d'un immeuble, tant
 qu'un usage contraire ne sera pas prouvé, les articles 374 à 376 du code civil
 neuchâtelois, 8 et 9 (modifiés) du code rural, savoir:
-41)
 42)
+43)
 
 12
 
@@ -813,12 +818,12 @@ mitoyen aucun enfoncement, ni y appliquer ou appuyer aucun ouvrage
 sans le consentement de l'autre, ou sans avoir, à son refus, fait régler
 par experts les moyens nécessaires pour que le nouvel ouvrage ne soit
 pas nuisible aux droits de l'autre.
-Art. 6643)
+Art. 6644)
 
 Section 3: De la distance des plantations
 Art. 67 (art. 687 et 688 du code civil suisse) Demeurent en vigueur les
 articles 522, 523, 523bis, alinéa 1, et 524 du code civil neuchâtelois, savoir:
-Art. 52244) 1Il n'est permis d'avoir des arbres, arbrisseaux ou arbustes,
+Art. 52245) 1Il n'est permis d'avoir des arbres, arbrisseaux ou arbustes,
 près de la limite de la propriété voisine, qu'à la distance de 3 mètres de
 la ligne séparative des deux fonds pour les plantations dont la hauteur
 dépasse 2 mètres, et à la distance de 50 centimètres pour les autres
@@ -828,8 +833,8 @@ plantations.
 Les noyers ne peuvent être plantés qu'à une distance de 6 mètres de la
 ligne séparative des deux fonds.
 
-43)
 44)
+45)
 
 Abrogé par D du 15 novembre 1915
 Teneur selon L du 19 novembre 1928, avec effet au 8 mars 1929, L du 22 décembre 1954 et
@@ -879,7 +884,7 @@ indistinctement, à savoir:
 Art. 21 Moyennant indemnité pour le dommage causé, le propriétaire
 est en droit de pénétrer dans le fonds voisin pour y récolter tout ou partie
 de ses fruits, s'il ne peut le faire autrement.
-Art. 3145) 1Le propriétaire peut à titre temporaire utiliser le fonds voisin
+Art. 3146) 1Le propriétaire peut à titre temporaire utiliser le fonds voisin
 pour y dresser des échafaudages, y déposer des matériaux, des
 machines ou des installations de chantier, moyennant avis préalable et
 indemnité pour le dommage causé.
@@ -887,7 +892,7 @@ Art. 34 Le propriétaire d'une haie vive a le droit de passer sur le fonds
 voisin pour émonder et élaguer sa haie, s'il ne peut le faire en restant sur
 son terrain, sauf à payer une indemnité pour le dommage causé.
 
-45)
+46)
 
 16
 
@@ -895,18 +900,18 @@ Teneur selon L du 25 mars 1996 (RSN 720.0)
 
 211.1
 Section 5: De la clôture des fonds
-Art. 6946) (art. 697, al. 2, du code civil suisse) 1Tout propriétaire peut clore
+Art. 6947) (art. 697, al. 2, du code civil suisse) 1Tout propriétaire peut clore
 son fonds à l'extrême limite, sauf les exceptions résultant de la loi.
 2
 
 Demeurent en vigueur, pour les biens ruraux, les articles 26 à 30, 35 à 39
 (modifié), 43 et 44 du code rural, à savoir:
-Art. 2647) Tout propriétaire peut clore librement son fonds, soit par une
+Art. 2648) Tout propriétaire peut clore librement son fonds, soit par une
 haie vive, soit par un mur, une palissade, un treillis, une haie sèche, soit
 par des traverses en bois ou des fils métalliques, soit par un fossé, soit
 par toute autre clôture permanente faisant obstacle à l'introduction des
 animaux.
-Art. 2748) 1Si la clôture entre deux fonds faite par un propriétaire
+Art. 2749) 1Si la clôture entre deux fonds faite par un propriétaire
 consiste en une haie vive, cette haie ne peut être établie qu'à la distance
 de 50 centimètres au moins de la limite du fonds voisin.
 2
@@ -947,14 +952,14 @@ attacher un treillage, y appuyer des espaliers, ou pour tout autre objet.
 Art. 35 1A moins de titre contraire, le voisin peut exiger que la haie vive
 plantée à une distance inférieure à celles prévues à l'article 27, soit
 arrachée.
-46)
+47)
 
 Teneur selon L du 22 décembre 1954, avec effet au 18 juin 1955, et L du 30 juin 1976 (RLN
 VI 508)
-47)
+48)
 Teneur selon L du 22 décembre 1954, avec effet au 18 juin 1955, et L du 30 juin 1976 (RLN
 VI 508)
-48)
+49)
 Teneur selon L du 30 juin 1976 (RLN VI 508)
 
 17
@@ -977,7 +982,7 @@ ce fonds en pâturage doit contribuer pour moitié à l'entretien de la clôture
 ou de la cloison morte.
 Art. 38 La haie vive servant de clôture entre deux pâturages peut être
 plantée dans l'alignement des bornes.
-Art. 3949) 1Il est interdit de faire usage de clôtures pouvant blesser
+Art. 3950) 1Il est interdit de faire usage de clôtures pouvant blesser
 gravement les personnes ou les animaux, telles que les ronces
 artificielles.
 2
@@ -1006,27 +1011,27 @@ ne sert pas habituellement à l'écoulement des eaux et à l'assainissement
 des terres.
 Art. 44 Tant que dure la mitoyenneté de la haie, les produits en
 appartiennent par moitié aux propriétaires.
-Art. 69a50) Les articles 63 à 69 de la présente loi sont applicables sans
-préjudice des dispositions de la loi forestière, du 31 mai 191751), de la loi sur
-les constructions, du 12 février 195752), de la loi concernant la protection des
-49)
+Art. 69a51) Les articles 63 à 69 de la présente loi sont applicables sans
+préjudice des dispositions de la loi forestière, du 31 mai 191752), de la loi sur
+les constructions, du 12 février 195753), de la loi concernant la protection des
+50)
 
 Teneur selon L du 23 février 1921
 Introduit par L du 30 juin 1976 (RLN VI 508)
-51)
-RLN I 333; actuellement L du 6 février 1996 avec effet au 1er janvier 1997 (RSN 921.1)
 52)
+RLN I 333; actuellement L du 6 février 1996 avec effet au 1er janvier 1997 (RSN 921.1)
+53)
 RSN 720.0
-50)
+51)
 
 18
 
 211.1
-monuments et des sites, du 26 octobre 196453), du décret concernant la
-protection des sites naturels du canton, du 14 février 196654), et de la loi sur la
-viticulture, du 30 juin 197655).
+monuments et des sites, du 26 octobre 196454), du décret concernant la
+protection des sites naturels du canton, du 14 février 196655), et de la loi sur la
+viticulture, du 30 juin 197656).
 
-Section 5a: De la mise à ban56)
+Section 5a: De la mise à ban57)
 Art. 69b 1Le président du tribunal de district est l'autorité compétente en
 matière de mise à ban.
 2
@@ -1051,38 +1056,38 @@ dans la Feuille officielle, et signalée par des marques, des écriteaux ou des
 affiches.
 
 Section 6: Des améliorations du sol (art. 703 du code civil suisse)
-Art. 70 à 94a57)
+Art. 70 à 94a58)
 
 Section 7: Dispositions diverses
-Art. 9558)
-Art. 9659)
-Art. 9760) (art. 795, al. 2, du code civil suisse). Le maximum du taux de
+Art. 9559)
+Art. 9660)
+Art. 9761) (art. 795, al. 2, du code civil suisse). Le maximum du taux de
 l'intérêt autorisé pour les créances garanties par un immeuble est fixé par
 arrêté du Conseil d'Etat.
 Art. 98 (art. 828 et 829 du code civil suisse). Les dispositions du code civil
 suisse concernant la purge hypothécaire sont applicables dans le canton.
-53)
+54)
 
 Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
 RSN 461.303
-55)
-RSN 916.120
 56)
-Introduit par L du 23 juin 1997 (FO 1997 No 50) avec effet au 1er janvier 1998
+RSN 916.120
 57)
-Abrogés par L du 21 mai 1958
+Introduit par L du 23 juin 1997 (FO 1997 No 50) avec effet au 1er janvier 1998
 58)
-Abrogé par L du 24 mars 1953
+Abrogés par L du 21 mai 1958
 59)
-Abrogé par L du 29 octobre 1964
+Abrogé par L du 24 mars 1953
 60)
+Abrogé par L du 29 octobre 1964
+61)
 Teneur selon L du 4 mai 1920
-54)
+55)
 
 19
 
 211.1
-Art. 9961) 1Sont garanties par une hypothèque légale, sans inscription, les
+Art. 9962) 1Sont garanties par une hypothèque légale, sans inscription, les
 créances suivantes dérivant du droit public:
 1. La part des impôts sur le revenu et la fortune, sur le bénéfice et le capital,
 qui se rapporte à des immeubles, de même que l'impôt foncier, l'impôt sur
@@ -1093,7 +1098,7 @@ cantonale d'assurance contre l'incendie;
 3. la contribution aux frais d'équipement due par les propriétaires aux
 communes ainsi que les contributions de plus-value due à l'Etat en
 application de la loi cantonale sur l'aménagement du territoire, du 2 octobre
-199162);
+199163);
 4. les indemnités de plus-value dues à l'Etat ou à la commune par les
 propriétaires de terrains compris dans un dessèchement décrété d'intérêt
 public;
@@ -1107,7 +1112,7 @@ réseau;
 public lorsque la restriction légale apportée au droit de propriété à la suite
 d'une expropriation matérielle pour cause d'utilité publique est supprimée ou
 atténuée;
-9.63)les dépenses supportées par les communes ou les créanciers
+9.64)les dépenses supportées par les communes ou les créanciers
 hypothécaires par suite des mesures ordonnées par substitution en
 application de la loi sur la police du feu, du 7 février 1996.
 2
@@ -1118,25 +1123,25 @@ immobiliers inscrits.
 
 Elles peuvent faire l'objet d'une mention au registre foncier.
 
-Art. 10064) 1Les immeubles que leurs propriétaires se proposent de grever de
+Art. 10065) 1Les immeubles que leurs propriétaires se proposent de grever de
 lettres de rente sont estimés:
 1. s'il s'agit d'un immeuble agricole, par l'autorité compétente prévue par la loi
 d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre 1993;
 2. s'il s'agit d'un immeuble non agricole, par l'autorité compétente prévue par
-la loi sur l'assurance des bâtiments, du 19 mai 193065).
+la loi sur l'assurance des bâtiments, du 19 mai 193066).
 
-61)
+62)
 
 Teneur selon L du 24 juin 1986 (RSN 701.0), L du 26 janvier 1987 (RSN 710), L du 20
 novembre 1991 (RLN XVI 207), L du 2 octobre 1991 (RSN 701.0) et L du 21 mars 2000
 (RSN 631.0) avec effet au 1er janvier 2001
-62)
-RSN 701.0
 63)
-Introduit par L du 7 février 1996 (RSN 861.10)
+RSN 701.0
 64)
-Teneur selon L du 4 octobre 1993 (RSN 215.111)
+Introduit par L du 7 février 1996 (RSN 861.10)
 65)
+Teneur selon L du 4 octobre 1993 (RSN 215.111)
+66)
 RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
 
 20
@@ -1149,10 +1154,10 @@ des commissions d'expertise chargées de l'évaluation des bâtiments, sont
 applicables.
 Art. 101 L'estimation est valable pour six mois; elle doit avoir lieu de nouveau
 si la lettre de rente n'est pas constituée dans ce délai.
-Art. 10266) (art. 885 du code civil suisse) Les registres publics constatant
+Art. 10267) (art. 885 du code civil suisse) Les registres publics constatant
 l'engagement du bétail sont tenus dans chaque district par l'office des
 poursuites et des faillites.
-Art. 10367)
+Art. 10368)
 Art. 104
 
 1
@@ -1172,7 +1177,7 @@ au registre du cadastre ou des hypothèques.
 
 En application de l'article 52 du titre final du code civil suisse, le Conseil d'Etat
 édictera, par voie d'arrêtés, les dispositions et règlements nécessaires.
-Art. 104a68) (art. 970a du code civil suisse) 1Les acquisitions de propriété
+Art. 104a69) (art. 970a du code civil suisse) 1Les acquisitions de propriété
 immobilière, à l'exception de celles faites par voie de succession, sont publiées
 dans la Feuille officielle.
 2
@@ -1189,7 +1194,7 @@ d) les parts de copropriété et de propriété par étages.
 
 Les acquisitions de petites surfaces ou de parts de copropriété ou de
 propriété par étages d'importance minime ne sont pas publiées.
-Art. 104b69)
+Art. 104b70)
 
 1
 
@@ -1200,28 +1205,28 @@ Le Conseil d'Etat fixe le délai de publication.
 Il définit les acquisitions de petites surfaces et de parts de copropriété ou de
 propriété par étages d'importance minime qui n'ont pas à être publiées.
 
-66)
+67)
 
 Teneur selon L du 22 décembre 1954
 Abrogé par L du 30 septembre 1991 (RLN XVI 559)
-68)
-Introduit par L du 29 juin 1993 (FO 1993 No 51)
 69)
 Introduit par L du 29 juin 1993 (FO 1993 No 51)
-67)
+70)
+Introduit par L du 29 juin 1993 (FO 1993 No 51)
+68)
 
 21
 
 211.1
 CHAPITRE 6
 Des obligations
-Art. 10570)
-Art. 10671) Les enchères publiques sont régies par les dispositions du code
+Art. 10571)
+Art. 10672) Les enchères publiques sont régies par les dispositions du code
 de procédure civile.
 
 CHAPITRE 7
 De la preuve
-Art. 107 à 14472)
+Art. 107 à 14473)
 
 TITRE III
 Dispositions transitoires
@@ -1242,7 +1247,7 @@ auquel cas elle sera réduite à cette mesure.
 Art. 146 1La manière de faire cesser les indivisions forestières, lorsque le
 fonds et la recrue d'une forêt appartiennent à des propriétaires différents, est
 réglée par les dispositions des articles 91 à 100 de la loi forestière, du 18
-novembre 189773).
+novembre 189774).
 2
 
 Toutefois, l'article 650, alinéa 3, du code civil suisse est applicable.
@@ -1260,15 +1265,15 @@ enchères publiques.
 
 L'article 650, alinéa 3, du code civil suisse est applicable.
 
-70)
+71)
 
 Abrogé par D du 20 mars 1970
 Teneur selon D du 20 mars 1970
-72)
-Abrogés par le code de procédure civile, du 7 avril 1925
 73)
+Abrogés par le code de procédure civile, du 7 avril 1925
+74)
 Actuellement L du 6 février 1996, avec effet au 1er janvier 1997 (RSN 921.1)
-71)
+72)
 
 22
 
@@ -1317,12 +1322,12 @@ Art. 154 Les inscriptions hypothécaires valables et non périmées existant le
 31 décembre 1911, rendent imprescriptibles, conformément à l'article 807 du
 code civil suisse, les créances qu'elles garantissent et n'auront, dès cette date,
 plus besoin d'être renouvelées.
-Art. 15574)
+Art. 15575)
 Art. 156 Sont abrogés dès l'entrée en vigueur de la présente loi:
 1. le code civil neuchâtelois, du 27 janvier 1855;
 2. les articles 1 à 183, 201 à 216 du code rural, du 15 mai 1899;
 
-74)
+75)
 
 Abrogé par le code de procédure civile, du 7 avril 1925
 
@@ -1345,11 +1350,11 @@ qui entrera en vigueur le 1er janvier 1912.
 Loi promulguée par le Conseil d'Etat, le 1er juillet 1910 et approuvée par le
 Conseil fédéral le 6 août 1910.
 
-Disposition transitoire à la modification du 17 décembre 198475)
+Disposition transitoire à la modification du 17 décembre 198476)
 Les procédures en cours lors de l'entrée en vigueur de la présente loi restent
 soumises au droit ancien.
 
-75)
+76)
 
 24
 
