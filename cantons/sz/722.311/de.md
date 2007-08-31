@@ -1,210 +1,303 @@
 ---
 jurisdiction: "SZ"
 number: "722.311"
-title: "Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm"
+title: "Verordnung betreffend die Moorlandschaft Rothenthurm"
 lang: "de"
-version: "1988-04-01"
-source: "https://www.lexfind.ch/tolv/81937/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/81938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16625"
 format: "pdf-layout"
 ---
 
-# Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm[^1]
+# Verordnung betreffend die Moorlandschaft Rothenthurm[^1]
 
-(Vom 22. März 1988)
+(Vom 6. September 2007)
 
-Der Regierungsrat des Kanton Schwyz,
+Das Justizdepartement des Kantons Schwyz,
 
-gestützt auf § 3<sup>bis</sup> der Verordnung vom 29. November 1927 über den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern[^2] sowie auf Art. 18a Abs. 2 des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz[^3]
+gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987,[^2] auf § 13 der Strassenverordnung vom 15. September 1999,[^3] auf § 7 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992,[^4] auf Art. 18a Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^5] sowie auf die Bundesverordnungen über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung) vom 28. Oktober 1992,[^6] über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991,[^7] über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7. September 1994[^8] und über den Schutz von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom 1. Mai 1996,[^9]
 
-beschliesst:
+verordnet:
 
 # I. Zweck und Geltungsbereich
 
-###### § 1 Zweck
+###### § 1 Zweck und Schutzziele
 
-<sup>1</sup> Teile der Hochmoorebene Biberbrugg-Rothenthurm werden zum geschützten Gebiet erklärt.
+<sup>1</sup> Diese Verordnung regelt die Nutzung und den Schutz der Moorlandschaft Nr. 1 Rothenthurm.
 
-<sup>2</sup> Der Schutz bezweckt, das Gebiet in seiner Eigenart und als Lebensraum einer möglichst vielfältigen Pflanzen- und Tierwelt zu erhalten und zu pflegen.
+<sup>2</sup> Die Moorlandschaft mit offenen Hochmoor-, Zwischenmoor-, Ried- und Auenbereichen, Trockenstandorten sowie den typischen Sukzessionsstadien soll als Lebensraum der darin typisch vorkommenden Pflanzen- und Tierwelt und in ihrer landschaftlichen Eigenart erhalten, gepflegt und gefördert werden.
 
-###### § 2 Geltungsbereich
+<sup>3</sup> Dazu sollen im Rahmen der geltenden Gesetzgebung insbesondere:
 
-<sup>1</sup> Das Schutzgebiet wird in folgende Zonen aufgeteilt:
+- a) eine extensive landwirtschaftliche Nutzung und eine standortangepasste Waldpflege gefördert werden;
+- b) Fliessgewässer ökologisch aufgewertet und fischgängig gemacht werden;
+- c) Kulturobjekte und besondere Landschaftselemente erhalten werden; und
+- d) die Besucher gelenkt und über den Schutz der Moore und der Moorlandschaft informiert werden.
 
-Zone A: Naturschutzzone A Zone B: Naturschutzzone B Zone C: Umgebungszone Zone D: Waldzone
+###### § 2 Zoneneinteilung und Geltungsbereich
 
-<sup>2</sup> Die Grenzen des Geltungsbereiches und der einzelnen Zonen sind im Schutzplan Massstab 1:5000 vom 22. März 1988 dargestellt. Die Grenzen des Schutzgebietes und, soweit erforderlich, die Zonenabgrenzungen werden in Absprache mit dem Grundeigentümer im Gelände markiert.
+<sup>1</sup> Das Gebiet wird in folgende Zonen unterteilt:
 
-<sup>3</sup> Der Schutzplan ist Bestandteil dieser Verordnung.
+Empfindlichkeitsstufe[^10]
 
-# II. Allgemeine Zonenvorschriften
+| a) Naturschutzzone A | II |
+|---|---|
+| b) Landschaftsschutzzone B | II |
+| c) Strassenkorridor C | III |
+| d) Waldzone D | II |
+
+<sup>2</sup> Der Nutzungsplan Massstab 1:5 000 vom 6. September 2007 ist Bestandteil dieser Verordnung. Er legt den genauen Grenzverlauf der Moorlandschaft und der verschiedenen Zonen fest.
+
+<sup>3</sup> Die Grenzen des Schutzgebietes und die Zonenabgrenzungen werden, soweit erforderlich, in Absprache mit den Grundeigentümern und Bewirtschaftern im Gelände markiert.
+
+# II. Allgemeine Bestimmungen
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Innerhalb des Schutzgebietes sind alle Vorkehren gestattet, die dem Schutzzweck nicht entgegenstehen. Vorbehalten bleiben die in den §§ 4 ff. erwähnten Schutzvorschriften und Pflegepläne sowie allfällige weitergehende privatrechtliche Beschränkungen.
+<sup>1</sup> Im Schutzgebiet sind alle Vorkehrungen gestattet, die den Schutzzielen nicht entgegenstehen.
 
-<sup>2</sup> Die zwischen dem Regierungsrat und einzelnen Grundeigentümern getroffenen abweichenden Vereinbarungen gehen den Schutzvorschriften vor.
+<sup>2</sup> Die bisherige land- und forstwirtschaftliche Nutzung und die dafür nötige Infrastruktur bleiben gewährleistet, sofern sie geltendem Bundesrecht nicht widersprechen.
+
+<sup>3</sup> Zwischen dem zuständigen Departement sowie einzelnen Grundeigentümern und Bewirtschaftern können im Rahmen der Schutzziele von den Schutzvorschriften abweichende Vereinbarungen getroffen werden.
 
 ###### § 4 Allgemeine Verhaltensvorschriften
 
-Im Schutzgebiet ist untersagt:
+<sup>1</sup> Im Schutzgebiet ist untersagt:
 
-- a) das Lagern und Anfachen von Feuern ausserhalb fest eingerichteter und markierter Feuerstellen. Das Anfachen von Feuern im Rahmen der zulässigen landwirtschaftlichen Nutzung ist unter der gebotenen Sorgfalt gestattet;
-- b) das Zelten, Campieren sowie das Überlassen von Standplätzen hiefür;
-- c) das Liegenlassen und Wegwerfen von Abfällen;
-- d) das freie Laufenlassen von Hunden, ausgenommen im Rahmen der bewilligten Jagd;
-- e) das Befahren mit Motorfahrzeugen aller Art ausserhalb der im Schutzplan speziell gekennzeichneten Strassen. Vom Verbot ausgenommen sind die Bewirtschafter sowie der Unterhaltsdienst öffentlicher Versorgungswerke. Die Fahrverbote werden mit dem Signal «Allgemeines Fahrverbot» (Signal 2.01 gemäss Signalisationsverordnung)[^4] an den im Schutzplan bezeichneten Standorten angezeigt und mit der Zusatztafel «Landwirtschaftsverkehr gestattet» versehen;
-- f) das Reiten ausserhalb der markierten Wege;
-- g) das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren, ausgenommen im Rahmen der bewilligten Jagd und Fischerei;
-- h) das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen und Pilzen.
+- a) das Lagern und Campieren sowie das Überlassen von Flächen hiezu;
+- b) das Feuermachen, ausgenommen an den fest eingerichteten und markierten Feuerstellen und im Rahmen der zulässigen land- und forstwirtschaftlichen Nutzung ausserhalb der Naturschutzzone A;
+- c) das Liegenlassen und Wegwerfen von Abfällen und dergleichen;
+- d) das freie Laufenlassen von Hunden,
+- e) das Reiten und Rad fahren ausserhalb der markierten und befestigten Wege;
+- f) das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren, ausgenommen im Rahmen der bewilligten Jagd und Fischerei;
+- g) das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen;
+- h) das Ansiedeln von standortfremden Tieren und Pflanzen;
+- i) das Anpflanzen von Bäumen und Sträuchern, ausgenommen im Wald, im Hofraum und in den bestehenden Gärten.
 
-###### § 5 Betreten
+<sup>2</sup> Das Befahren der im Nutzungsplan mit einem Fahrverbot gekennzeichneten Strassen mit Motorfahrzeugen aller Art ist verboten. Vom Verbot ausgenommen sind Fahrten, die für die Bewirtschaftung sowie für den Unterhaltsdienst öffentlicher oder privater Versorgungswerke notwendig sind. Die Fahrverbote werden mit dem Signal «Verbot für Motorwagen, Motorräder und Motorfahrräder» (Signal 2.14[^11]) an den im Nutzungsplan bezeichneten Standorten angezeigt und mit der Zusatztafel «Land- und Forstwirtschaftsverkehr gestattet» versehen.
 
-<sup>1</sup> Das Schutzgebiet darf in den Zonen A und B nur auf den markierten, im Schutzplan speziell bezeichneten Wegen betreten werden. Vom Betretungsverbot gelten folgende Ausnahmen:
+<sup>3</sup> Die im Nutzungsplan bezeichneten Radwege sind für Radfahrer besonders geeignete Routen.
 
-- a) den Grundeigentümern, Bewirtschaftern sowie den Unterhaltsequipen öffentlicher Versorgungswerke ist unter Beachtung der Schutzvorschriften das Betreten des Schutzgebietes zur Erreichung ihrer Grundstücke, beziehungsweise ihrer Anlagen jederzeit gestattet;
-- b) für die Ausübung der Patentjagd und der Patentfischerei kann das Schutzgebiet nach Massgabe der jährlichen Jagd- und Fischereivorschriften betreten werden;
-- c) bei geschlossener Schneedecke ist das Langlaufen gestattet. Die Organisatoren sind verpflichtet, die Loipenmarkierung, Hilfsbrücken und weggeworfene Abfälle am Saisonende zu beseitigen. Die Verwendung von Schneestabilisierungsmitteln ist untersagt.
+###### § 5 Besucherlenkung und Information
 
-<sup>2</sup> Über die Erteilung weiterer Ausnahmen befindet das zuständige Departement.
+<sup>1</sup> Das zuständige Departement erlässt in Zusammenarbeit mit den interessierten Gemeinden, Amtsstellen, Organisationen und Grundeigentümern Konzepte zur Besucherlenkung für die verschiedenen Freizeit- und Erholungsaktivitäten. Im Rahmen der Schutzziele können in den Konzepten Ausnahmen von den Vorschriften in den einzelnen Zonen vorgesehen werden.
 
-<sup>3</sup> Weitergehende privatrechtliche Beschränkungen sowie das Einverständnis des betroffenen Grundeigentümers oder Berechtigten bleiben ausdrücklich vorbehalten.
+<sup>2</sup> Namentlich aus besonderen Schutzgründen oder zu Gunsten der landwirtschaftlichen Nutzung kann die öffentliche Begehbarkeit bestehender Wege geändert oder können neue Wege angelegt werden.
 
-###### § 6 Bauten und Anlagen; Torfabbau
+<sup>3</sup> Die Besucher sind in geeigneter Weise über die Bedeutung der Moorlandschaft und über das im Gebiet erwünschte Verhalten zu informieren.
 
-<sup>1</sup> Das Errichten von neuen Bauten und Anlagen ist in sämtlichen Zonen untersagt. Als Bauten und Anlagen im Sinne dieser Verordnung sind alle Arten von Hoch- und Tiefbauten, Um- und Anbauten, Erholungseinrichtungen, Freileitungen, Verkehrseinrichtungen sowie Geländeveränderungen (wie insbesondere Ablagerungen, Abgrabungen und Materialentnahmen) zu verstehen. Untersagt sind insbesondere auch Veränderungen der Ufer der Biber und der übrigen Bachläufe.
+###### § 6 Langlaufsport
 
-<sup>2</sup> Der Unterhalt bestehender Bauten und Anlagen sowie der Wiederaufbau sind unter Vorbehalt der nach Raumplanungsgesetz erforderlichen Bewilligungen gestattet.
+<sup>1</sup> Das Ausüben des Langlaufsports ist bei geschlossener Schneedecke gestattet. Das maschinelle Präparieren der Loipen erfolgt nach Rücksprache mit dem zuständigen Departement. Der Einsatz von Schneeverfestigungsmitteln ist untersagt.
 
-<sup>3</sup> Der Torfabbau ist bewilligungspflichtig. Bewilligungen werden in der Regel nur für den Eigenbedarf erteilt.
+<sup>2</sup> Die Linienführung der Loipen ist zwischen dem zuständigen Departement und den Organisatoren abzusprechen.
 
-###### § 7 Bewirtschaftung – a) Allgemeines
+<sup>3</sup> Die Organisatoren sind verpflichtet, Loipenmarkierungen, Hilfsbrücken und Abfälle am Saisonende, in der Regel bis zum 15. März zu beseitigen.
 
-<sup>1</sup> Im Rahmen der nachfolgenden Bestimmungen ist die land- und forstwirtschaftliche Nutzung frei.
+###### § 7 Bauten und Anlagen
 
-<sup>2</sup> Untersagt sind in sämtlichen Zonen:
+<sup>1</sup> Das Errichten, Ändern und Erneuern von Bauten und Anlagen, die Vornahme von Bodenveränderungen sowie Nutzungsänderungen von bestehenden Bauten und Anlagen sind nur zulässig, wenn sie den Schutzzielen nicht widersprechen. Sie bedürfen einer Bewilligung des zuständigen Departements.
 
-- a) das Beseitigen (Flächenhiebe) von bachbegleitenden Gehölzen, von Hecken, markanten Sträuchern und Bäumen sowie von Baumgruppen ausserhalb des Waldes. Der Niederhaltebetrieb ist gestattet;
-- b) das Ausbringen von Düngermengen, welche die Normen der Eidgenössischen Forschungsanstalten für Pflanzenbau (FAP) für Naturwiesen übersteigen;
-- c) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes.
+<sup>2</sup> Neue Bauten und Anlagen sind in Gestaltung und Materialisierung der traditionellen und ortsüblichen Bauweise anzupassen.
 
-<sup>3</sup> Vorbehalten bleiben die in den einzelnen Zonen zu beachtenden Sondervorschriften sowie die Pflegepläne.
+<sup>3</sup> Im Übrigen gelten die Planungs- und Bauvorschriften von Bund, Kanton und Gemeinde.
 
-###### § 8 b) Grabenunterhalt
+###### § 8 Bewirtschaftung
 
-<sup>1</sup> Der Unterhalt bestehender Entwässerungsgräben ist unter folgenden Bedingungen gestattet:
+<sup>1</sup> Eine den Schutzzielen angepasste land- und forstwirtschaftliche Nutzung ist zulässig. Vorbehalten bleiben Abs. 2 und 3.
 
-- a) die Aushubtiefe ist auf das notwendige Mass zu beschränken. Der Aushub bis auf den Mineralboden ist untersagt;
-- b) die Gräben dürfen nicht verbreitert werden (maximale Breite 60 cm);,
-- c) der Grabenaushub ist wegzuführen oder zu zerkleinern und rechts und links des Grabens zu verteilen.
+<sup>2</sup> Untersagt sind:
 
-<sup>2</sup> Neue Entwässerungsgräben dürfen unter Vorbehalt einer Ausnahmebewilligung gemäss § 14 nicht angelegt werden.
+- a) das Beseitigen von Hecken, Feldgehölzen, Sträuchern, markanten Bäumen und Baumgruppen ausserhalb des Waldes sowie entlang der Bachufer; der periodische und abschnittsweise Niederhaltebetrieb ist gestattet;
+- b) das Entfernen von weiteren landschaftsprägenden oder kulturgeschichtlichen Elementen;
+- c) das Anlegen von neuen Äckern, mehrjährigen Kulturen oder Gärten;
+- d) das Umpflügen und Neuansäen von Streu- und Wiesland;
+- e) das Ausbringen von Düngern und Pflanzenbehandlungsmitteln;
+- f) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes.
 
-# III. Sondervorschriften für die einzelnen Zonen
+<sup>3</sup> Die einzelnen Zonenvorschriften und die Bestimmungen der Bewirtschaftungsverträge gehen vor.
 
-###### § 9 Zone A
+###### § 9 Grabenunterhalt
 
-<sup>1</sup> Die Naturschutzzone A bezweckt die Erhaltung von Hoch- und Heidemooren, Seggenriedern, Streuland und Bergföhren-Hochmoorwäldern sowie die teilweise Rückführung intensiv bewirtschafteter Parzellen in einen möglichst naturnahen Zustand.
+<sup>1</sup> Entwässerungsgräben dürfen in Übereinstimmung mit den Schutzzielen unterhalten werden.
 
-<sup>2</sup> Neben den allgemeinen Zonenvorschriften gelten folgende Nutzungsbeschränkungen:
+<sup>2</sup> Im Einzelnen richtet sich der Grabenunterhalt nach den besonderen Weisungen des zuständigen Departements.
 
-- a) das Anlegen von Äckern, das Entwässern, das Umpflügen bestehender Vegetation mit nachfolgender Neuansaat von Kunstwiesen, die Einsaat von Futterbausamen in bestehende Bestände oder die pfluglose Wiesenerneuerung;
+###### § 10 Gewässerrenaturierung
+
+<sup>1</sup> Gewässerrenaturierungen werden in allen Zonen gefördert.
+
+<sup>2</sup> Namentlich an den im Nutzungsplan bezeichneten Stellen soll die Fischgängigkeit der Gewässer wiederhergestellt werden.
+
+# III. Sondervorschriften für einzelne Zonen
+
+###### § 11 Naturschutzzone A – a) Zweck und Nutzungsvorschriften
+
+<sup>1</sup> Die Naturschutzzone A bezweckt Erhaltung und Förderung von Hoch- und Heidemooren, Flachmooren, Seggenriedern, Streuland, Trockenstandorten, Bruchwäldern und offenen Auenbereichen. Beeinträchtigte Flächen sollen in einen möglichst naturnahen Zustand zurückgeführt werden.
+
+<sup>2</sup> Sofern die Bewirtschaftungsverträge nichts anderes vorsehen, gelten folgende Nutzungsvorschriften:
+
+- a) Verbot von Nutzungsintensivierungen (Entwässerungen, Terrainveränderungen etc.);
 - b) Weideverbot;
-- c) Verbot der Verwendung von Dünger und Pflanzenschutzmitteln;
-- d) höchstens einmalige Mahd im Zeitraum von Mitte September bis Mitte März;
-- e) das Ansiedeln von standortfremden Tieren und Pflanzen;
-- f) das Sammeln von Beeren.
+- c) allgemeines Düngeverbot und Verbot der Anwendung chemischer Pflanzenschutzmittel;
+- d) Streuland: höchstens einmalige Mahd im Zeitraum vom 1. September bis 15. März;
+- e) Trockenstandorte: ein- bis zweimalige Mahd ab dem 1. Juli.
+- f) die Bewirtschaftung hat so zu erfolgen, dass die Vegetationsdecke geschont wird;
+- g) Verbot für das Sammeln von Beeren und Pilzen.
 
-<sup>3</sup> Die im Schutzplan speziell bezeichneten Rückführungsflächen unterstehen den Bestimmungen von § 9 Abs. 2 Bst. a-c erst dann, wenn vom zuständigen Departement eine Unterstellungsverfügung getroffen wurde. Bis dahin gelten die allgemeinen Bewirtschaftungsvorschriften des § 7 sowie die Bestimmungen des § 11 für die Umgebungszone.
+<sup>3</sup> Die Rückführung der im Nutzungsplan speziell bezeichneten Flächen wird mit Grundeigentümern und Bewirtschaftern vertraglich geregelt.
 
-###### § 10 Zone B
+###### § 12 b) Bauten und Anlagen
 
-<sup>1</sup> Die Naturschutzzone B bezweckt die Erhaltung von langjährigen Wiesen mit Riedarten sowie von traditionell genutzten Wölbäckern (Gummelfelder). Beeinträchtigende und störende Einwirkungen auf die Naturschutzzone A sind zu unterlassen.
+<sup>1</sup> Das Errichten und Ändern von Bauten und Anlagen sowie Bodenveränderungen sind unter Vorbehalt von Abs. 2 verboten. Unterhalt und Erneuerung bestehender Bauten und Anlagen sind gestattet, sofern sie die Schutzziele nicht zusätzlich beeinträchtigen.
 
-<sup>2</sup> Neben den allgemeinen Zonenvorschriften gelten folgende Nutzungsbeschränkungen:
+<sup>2</sup> Soweit es der Aufrechterhaltung der Schutzziele dient, sind im Rahmen der übrigen Bestimmungen zulässig:
 
-- a) das Anlegen von Äckern, das Entwässern, das Umpflügen bestehender Vegetation mit nachfolgender Neuansaat von Kunstwiesen, die Einsaat von Futterbausamen in bestehende Bestände oder die pfluglose Wiesenerneuerung;
-- b) Verbot der Verwendung von Flüssigdünger und der flächenmässigen Anwendung von Handelsdüngermehl und chemischer Pflanzenschutzmittel ausserhalb der vor Inkrafttreten der Planungszone vom 29. Januar 1985 bestandenen Wölbäcker (Gummelfelder);
-- c) Weideverbot, mit Ausnahme der ab 1. September gestatteten Herbstweide von Rindvieh. Beweidete Gebiete sind gegenüber der Naturschutzzone A einzuzäunen.
+- a) das Errichten und Ändern der im Nutzungsplan bezeichneten Wanderwege;
+- b) Anlagen zur Hochmoorregeneration in den im Nutzungsplan bezeichneten Bereichen;
+- c) Anlagen, die der Lenkung und der Information der Besucher sowie einer geordneten Benutzung des Gebietes dienen, an den im Nutzungsplan bezeichneten Orten.
 
-<sup>3</sup> Die im Schutzplan speziell bezeichneten Rückführungsflächen unterstehen den Bestimmungen von § 10 Abs. 1 und 2 erst dann, wenn vom zuständigen Departement eine Unterstellungsverfügung getroffen wurde. Bis dahin gelten die allgemeinen Bewirtschaftungsvorschriften des § 7 sowie die Bestimmungen des § 11 für die Umgebungszone.
+###### § 13 c) Betreten
 
-###### § 11 Zone C
+<sup>1</sup> Die Zone A darf vom 16. März bis zum 10. November nur auf den markierten, im Nutzungsplan speziell bezeichneten Wegen betreten werden. Vorbehalten bleiben die besonderen Vorschriften für saisonal gesperrte Wege gemäss Nutzungsplan.
 
-<sup>1</sup> Die Zone C (Umgebungszone) bezweckt die Wahrung des Landschaftsbildes und die Vermeidung störender Einwirkungen auf die Naturschutzzonen. Gestattet ist die intensive Grünlandnutzung (Futteranbau und Beweidung). Die Vornahme von Entwässerungen sowie das Anlegen von Äckern sind bewilligungspflichtig. Die Bewilligung wird erteilt, soweit mit dem Schutzzweck vereinbar.
+<sup>2</sup> Davon ausgenommen sind:
 
-<sup>2</sup> Beweidete Gebiete sind gegenüber den Naturschutzzonen einzuzäunen.
+- a) Grundeigentümer, Bewirtschafter sowie Unterhaltsequipen öffentlicher und privater Werke zur Erreichung ihrer Grundstücke oder Anlagen;
+- b) Jäger für die Ausübung der Patentjagd nach Massgabe der Jagdvorschriften;
+- c) Fischer zur Ausübung der Patentfischerei nach Massgabe der Fischereivorschriften, ausgenommen in den fischereilichen Schongebieten;
+- d) die Wildhut und Forstorgane sowie weitere vom zuständigen Departement bezeichnete Aufsichtsorganen.
 
-###### § 12 Zone D
+###### § 14 Landschaftsschutzzone B – a) Zweck und Nutzungsvorschriften
 
-<sup>1</sup> Die Zone D (Waldzone) dient der langfristigen Erhaltung des ortstypischen standortgemässen Waldes.
+<sup>1</sup> Die Landschaftsschutzzone B bezweckt die Erhaltung des Landschaftsbildes (inkl. der traditionell genutzten Wölbäcker) und die Vermeidung störender Einwirkungen auf die Naturschutzzone A. Die Extensivierungsflächen dienen der Erhaltung und Förderung langjähriger Wiesen mit Arten von Mooren, Trockenstandorten und extensiv genutzten Auenrandbereichen sowie der Biotopvernetzung.
 
-<sup>2</sup> Der Wald ist dem Schutzzweck entsprechend zu bewirtschaften. Auf flächenhafte Nutzungshiebe ist zu verzichten und an Stelle von Anpflanzungen die Naturverjüngung zu fördern. Es sind die standortgemässen Waldgesellschaften und artenreichen Waldränder zu erhalten.
+<sup>2</sup> Die bisherige landwirtschaftliche Nutzung bleibt im Rahmen der Schutzziele gewährleistet. Nutzungsintensivierungen sind verboten.
 
-<sup>3</sup> Alle Holznutzungen in der Waldzone bedürfen einer forstamtlichen Bewilligung.
+<sup>3</sup> In Flächen mit vertraglicher Extensivierung gelten zusätzlich die folgenden Nutzungsvorschriften:
 
-###### § 13 Pflegeplan
+- a) Verbot der Anwendung von chemischen Pflanzenschutzmitteln, ausgenommen in den seit vor 1985 bestehenden Pflanzgärten (Wölbäcker);
+- b) Ausschliessliche Verwendung von Mist als Dünger;
+- c) Weideverbot, mit Ausnahme der ab 1. September gestatteten Herbstweide.
 
-Das zuständige Departement kann auf der Grundlage der Schutzvorschriften und des Schutzplans Pflegepläne für bestimmte Flächen erlassen. Diese können von den Zonenvorschriften abweichende Bestimmungen enthalten. Sie werden zusammen mit der Eröffnung der Bewirtschaftungsbeiträge Grundeigentümer und Bewirtschafter bekanntgegeben und unterliegen demselben Einspracheverfahren.
+###### § 15 b) Extensivierungen
 
-###### § 14 Ausnahmen
+<sup>1</sup> Wo im Nutzungsplan Extensivierungsflächen vorgesehen sind, kann das zuständige Departement mit Grundeigentümern und Bewirtschaftern freiwillige Nutzungsextensivierungen vereinbaren. Solche Extensivierungen werden mit Beiträgen gefördert.
 
-Das zuständige Departement kann auf Gesuch hin Ausnahmen von den Zonenvorschriften bewilligen, wenn dadurch der Schutzzweck der Verordnung (§ 1) nicht beeinträchtigt wird. Es kann die Bewilligung mit Auflagen versehen.
+<sup>2</sup> Extensivierungen ausserhalb dieser Flächen werden mit Beiträgen gefördert, wenn sie im Rahmen eines Vernetzungsprojektes nach der Öko-Qualitätsverordnung des Bundes[^12] erfolgen.
 
-# IV. Entschädigungen, Abgeltungen, Bewirtschaftungsbeiträge
+<sup>3</sup> Wird ein freiwilliger Extensivierungsvertrag aufgelöst, so darf die ursprüngliche Nutzung wieder aufgenommen werden. Die ursprüngliche Nutzung ist im Vertrag festzuhalten.
 
-###### § 15 Entschädigung und Abgeltung
+###### § 16 Strassenkorridor C
 
-<sup>1</sup> Kommt eine gestützt auf diese Verordnung getroffene Massnahme in ihrer Wirkung einer Enteignung gleich, hat der betroffene Grundeigentümer Anspruch auf Entschädigung.
+<sup>1</sup> Der Strassenkorridor C legt den Strassenraum für die Hauptstrasse Nr. 8, ihre Nebenanlagen sowie für deren Verlegung fest.
 
-<sup>2</sup> Sind die Voraussetzungen einer materiellen Enteignung nicht erfüllt, besteht bei nachgewiesenem Minderertrag nach Massgabe der Vorschriften der Verordnung über Bewirtschaftungsbeiträge und Abgeltungen vom 2. Juli 1985[^5] Anspruch auf Abgeltung.
+<sup>2</sup> In dem im Nutzungsplan bezeichneten Bereich soll eine Wildtierunterführung angelegt werden.
 
-###### § 16 Bewirtschaftungsbeiträge
+###### § 17 Waldzone D
 
-Die Ausrichtung von Bewirtschaftungsbeiträgen richtet sich nach den Vorschriften der Verordnung über Bewirtschaftungsbeiträge und Abgeltungen vom 2. Juli 1985.[^6]
+<sup>1</sup> Die Pflege der Waldzone D richtet sich nach den regionalen Waldplänen, welche die Schutzziele zu berücksichtigen haben. Über Zielkonflikte entscheidet der Regierungsrat.
 
-# V. Schlussbestimmungen
+<sup>2</sup> Im Übrigen bleibt die Waldgesetzgebung vorbehalten.
 
-###### § 17 Unterlassung der Nutzung und Ersatzvornahme
+###### § 18 Pufferzonen
 
-Wird die zur Pflege notwendige Nutzung trotz Aufforderung unterlassen, entfällt der Anspruch auf Bewirtschaftungsbeiträge und das zuständige Departement kann die notwendige Arbeit auf Kosten des Kantons durchführen lassen. Über die Verwendung des Schnittgutes verfügt das zuständige Departement.
+<sup>1</sup> An den im Nutzungsplan bezeichneten Stellen sind ökologisch ausreichende Pufferzonen auszuscheiden.
 
-###### § 18 Widerhandlungen
+<sup>2</sup> Das zuständige Departement regelt Ausscheidung und Nutzung der Pufferzonen mit Grundeigentümern und Bewirtschaftern vertraglich.
+
+<sup>3</sup> Besteht Uneinigkeit bezüglich der ökologisch ausreichenden Pufferzonen, so ermittelt sie das zuständige Departement aufgrund standardisierter Vegetationserhebungen oder Bodenprobenuntersuchungen.
+
+# IV. Verträge
+
+###### § 19 Bewirtschaftungs- und Abgeltungsverträge
+
+<sup>1</sup> In Berücksichtigung der Schutzziele und der anwendbaren Bestimmungen kann mit den Grundeigentümern und Bewirtschaftern ein Bewirtschaftungs- oder Abgeltungsvertrag abgeschlossen werden.
+
+<sup>2</sup> Kommt kein Vertrag zustande, so verfügt das zuständige Departement. Davon ausgenommen sind Verträge über freiwillige Extensivierungen gemäss § 15 Abs. 1.
+
+###### § 20 Bewirtschaftungsbeiträge und Abgeltungen
+
+Die Ausrichtung von Bewirtschaftungsbeiträgen und Abgeltungen richtet sich nach Bundesrecht und kantonalem Recht.
+
+# V. Schluss- und Übergangsbestimmungen
+
+###### § 21 Zuständigkeit und Aufgabenübertragung
+
+<sup>1</sup> Das zuständige Departement vollzieht die Bestimmungen dieser Verordnung und erlässt die erforderlichen Verfügungen. Es arbeitet dabei mit den betroffenen Gemeinden und interessierten Organisationen zusammen.
+
+<sup>2</sup> Aufgaben gemäss dieser Verordnung können mit einer Leistungsvereinbarung auch einem geeigneten Dritten übertragen werden. Diese Vereinbarung hat mindestens die Aufgaben des Dritten und die Beitragsleistung des Gemeinwesens festzulegen.
+
+###### § 22 Ersatzvornahme
+
+Wird die zur Pflege notwendige Nutzung unterlassen, kann das zuständige Departement die notwendigen Arbeiten auf Kosten des Kantons durchführen lassen. Die Grundeigentümer und Bewirtschafter sind vorher zu benachrichtigen.
+
+###### § 23 Wiederherstellung
 
 <sup>1</sup> Wer dieser Verordnung zuwiderhandelt oder die mit einer Bewilligung verbundenen Auflagen nicht erfüllt, hat auf seine Kosten den vorschriftswidrigen Zustand zu beseitigen.
 
 <sup>2</sup> Das zuständige Departement kann dem Pflichtigen eine angemessene Frist ansetzen und nach deren unbenütztem Ablauf die nötigen Arbeiten zur Behebung des vorschriftswidrigen Zustandes durch einen Dritten auf Kosten des Pflichtigen vornehmen lassen.
 
-###### § 19 Strafbestimmungen
+###### § 24 Ausnahmen
 
-<sup>1</sup> Widerhandlungen gegen diese Verordnung oder gestützt darauf erlassene Verfügungen werden mit Haft oder Busse bestraft.
+Das zuständige Departement kann Ausnahmen von dieser Verordnung und der gestützt darauf erlassenen Bestimmungen bewilligen, wenn dadurch der Schutzzweck der Verordnung nicht beeinträchtigt wird oder es der Schutz vor Naturgefahren erfordert.
 
-<sup>2</sup> Richterliche Strafentscheide und Erledigungsverfügungen sind dem zuständigen Departement mitzuteilen.
+###### § 25 Rechtsschutz
 
-###### § 20 Rechtsmittel
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^14] angefochten werden.
 
-Verwaltungsverfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege angefochten werden.
+###### § 26 Strafbestimmungen
 
-###### § 21 Zuständigkeit; Fachkommisssion
+Mit Haft oder Busse wird bestraft, wer widerrechtlich
 
-Für den Vollzug dieser Verordnung wird das Justizdepartement als zuständig erklärt. Dieses kann eine beratende Fachkommission einsetzen.
+- a) Bauten oder Anlagen errichtet, ändert oder erneuert oder Bodenveränderungen vornimmt (§§ 7 und 12);
+- b) das Schutzgebiet befährt oder betritt (§ 13);
+- c) die in §§ 4, 8, 9, 11 und 14 erlassenen Schutzvorschriften verletzt.
 
-###### § 22 Aufhebung bisherigen Rechts und von öffentlichen Wegen
+###### § 27 Modellflugplatz
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 29. Januar 1985[^7] über eine Planungszone Biberbrugg-Rothenthurm für den Bezirk Einsiedeln und die Gemeinde Feusisberg aufgehoben.
+<sup>1</sup> Spätestens drei Jahre nach Inkrafttreten dieser Verordnung darf der bestehende Modellflugplatz im Wolfschachen nicht mehr betrieben werden. Diese Frist kann nicht erstreckt werden.
 
-<sup>2</sup> Öffentliche Wege innerhalb des Schutzgebietes, die im Schutzplan nicht als öffentlich begehbar gekennzeichnet sind, werden aufgehoben.
+<sup>2</sup> Innert fünf Jahren nach Inkrafttreten dieser Verordnung müssen die bestehende Flugplatzanlage (inkl. Parkplätze) zurückgebaut und die baulichen Massnahmen zur Regeneration der betroffenen Hochmoorflächen ausgeführt worden sein.
 
-###### § 23 Inkrafttreten
+<sup>3</sup> Bis zum Zeitpunkt der Betriebseinstellung darf der Modellflugplatz im Wolfschachen mit folgenden Einschränkungen betrieben werden:
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt publiziert und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+- a) die Durchführung von Veranstaltungen ist verboten;
+- b) es sind nur lärmarme Modellflugzeuge zugelassen.
 
-<sup>2</sup> Sie tritt für den im Bezirk Einsiedeln und in der Gemeinde Feusisberg gelegenen Teil des Schutzgebietes am 1. April 1988 in Kraft.
+###### § 28 Flächenabtausch
 
-[^1]: GS 17-767.
-[^2]: SRSZ 720.110.
-[^3]: SR 451.
-[^4]: SR 741.21.
-[^5]: SRSZ 721.110.
-[^6]: SRSZ 721.110.
-[^7]: Abl 1985 95.
+Die Teilparzellen KTN 1103.48 bis 1103.57 im Tubenmoos (Einsiedeln) werden vom Bundesrat aus dem Bundesinventar der Flachmoore von nationaler Bedeutung entlassen. Sie können nach dem entsprechenden Bundesratsbeschluss und der Inkraftsetzung des Nutzungsplanes intensiviert, d.h. einer Nutzung gemäss den Bestimmungen der Landschaftsschutzzone B zugeführt werden. Als Kompensation sind nachstehend aufgeführte Flächen wie folgt rückzuführen bzw. zu extensivieren:
+
+- a) Die auf Parzelle KTN 1040 (Einsiedeln) bezeichneten Rückführungsflächen sind zu Streue zurückzuführen. Die Nutzungsumstellung bzw. die entsprechende vertragliche Regelung hat zum Zeitpunkt der Intensivierung zu erfolgen.
+- b) Die auf Teilparzellen 1040.21, 1040.37 und 1040.50 (Einsiedeln) bezeichneten Extensivierungsflächen müssen ab dem Zeitpunkt der Intensivierung als wenig intensiv genutztes Wiesland im Sinne der eidgenössischen Direktzahlungsverordnung vom 7. Dezember 1998[^13] bewirtschaftet werden. Ihre Extensivierung ist nicht freiwillig und kann nicht rückgängig gemacht werden.
+
+###### § 29 Aufhebung bisherigen Rechts und von öffentlichen Wegen
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm vom 22. März 1988[^15], die Verordnung zum Schutze des Südteiles (Gemeindegebiet Rothenthurm) der Hochmoorebene Biberbrugg-Rothenthurm vom 28. März 1995[^16] und der Nutzungsplan Ausbau Hauptstrasse Nr. 8, Zweite Altmatt – Dritte Altmatt Süd vom 23. Mai 2006 aufgehoben.
+
+<sup>2</sup> Öffentliche Wege innerhalb der Schutzgebiete, die im Schutzplan nicht als öffentlich begehbar gekennzeichnet sind, werden aufgehoben. Öffentliche Wegrechte gemäss Wegrodel bleiben bestehen, ausgenommen sind die zeitlichen Einschränkungen gemäss Schutzplan.
+
+###### § 30 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung aufgenommen.
+
+<sup>2</sup> Sie wird rückwirkend auf den 1. September 2007[^17] in Kraft gesetzt.
+
+[^1]: GS 21-142.
+[^2]: SRSZ 400.100.
+[^3]: SRSZ 442.110.
+[^4]: SRSZ 721.110.
+[^5]: SR 451.
+[^6]: SR 451.31.
+[^7]: SR 451.32.
+[^8]: SR 451.33.
+[^9]: SR 451.35.
+[^10]: Empfindlichkeitsstufen gemäss der eidgenössischen Lärmschutz-Verordnung vom 15. Dezember 1986, SR 814.41.
+[^11]: Signalisationsverordnung vom 5. September 1979, SR 741.21.
+[^12]: SR 910.14.
+[^13]: SR 910.13.
+[^14]: SRSZ 234.110.
+[^15]: GS 17-767.
+[^16]: GS 19-37.
+[^17]: Abl 2007 1623.
