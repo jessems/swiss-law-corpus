@@ -3,227 +3,89 @@ jurisdiction: "VD"
 number: "179.11.4"
 title: "RÈGLEMENT concernant les épreuves pour l'obtention du brevet de capacité d'agent d'affaires breveté"
 lang: "fr"
-version: "2002-02-05"
-source: "https://www.lexfind.ch/tolv/121502/fr"
+version: "2007-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/179.11.4?id=a9be8134-37b3-4020-b2b1-cb9028c01be0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21964"
-format: "pdf"
+format: "portal-html"
 ---
 
-%!  '++ ,'-    "  +  + ,' .   + +'++ $  "&
+RÈGLEMENT
 
- 
- 
-      !  !   !" !##  
-$%"&
-  
+concernant les épreuves pour l'obtention du brevet de capacité d'agent d'affaires breveté
 
-
+(REAg)
 
- 
+du 20 avril 1982
 
-
+LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-
+vu l'article 20 de la loi du 16 novembre 1981 modifiant celle du 20 mai 1957 sur la profession d'agent d'affaires breveté[^1]
 
-
+arrête
 
-  
+###### Art. 1
 
-
+<sup>1</sup> L'ordre des épreuves est déterminé pour chaque session d'examens.
 
-                      
+###### Art. 2
 
-           
+<sup>1</sup> Le candidat dispose de quatre heures pour chaque épreuve écrite.
 
-
+###### Art. 3
 
-%
-!            "#   $%
-% '
-!      #  "   "#     %
-% (
-&      '            ( 
-  (        
-                        (         #
-         #     '   $    %
-% 
-!           $      %
-
+<sup>1</sup> Pour les épreuves écrites, le candidat dispose de l'édition annotée du Code civil et du Code des obligations de l'édition annotée de la loi fédérale sur la poursuite pour dettes et la faillite de l'édition annotée du Code de procédure civile ainsi que de toutes autres lois spéciales qu'il pourrait demander, dans leur texte officiel.
 
-)       "       "    '    "    * %
+###### Art. 4[^2]
 
-+
+<sup>1</sup> La commission établit un rapport sur les examens subis par les candidats.
 
-("              *     '     +'            
-        *   #           ,  . &  ,   .       *  % '  % ' "% -    +/
-.       *  % '  % ' "% -    /
-.       *  % '  % ' "% +-    %
-. 0$ ,  .       *  % '  % +' "% -    +/
-.       *  % '  % +' "% -    /
-.       *  % '  % +' "% +-    /
-.       *  % '  % +' "% 1-    /
-.       *  % '  % +' "% -    %
-1
+<sup>2</sup> Elle apprécie par des chiffres le résultat de chacune des épreuves, en utilisant l'échelle de 10 à 0.
 
-!          2                   %
+<sup>3</sup> Chacune des épreuves écrites et orales prévues à l'article 17, alinéas 2 et 3, de la loi du 20 mai 1957 sur la profession d'agents d'affaires breveté[^1] donne lieu à une note qui est affectée d'un coefficient selon le barème suivant:
 
-
+- Première série:
+  - épreuve prévue à l'art. 17, al. 2, ch. 1: coefficient 3;
+  - épreuve prévue à l'art. 17, al. 2, ch. 2: coefficient 2;
+  - épreuve prévue à l'art. 17, al. 2, ch. 3: coefficient 1.
+- Deuxième série:
+  - épreuve prévue à l'art. 17, al. 3, ch. 1: coefficient 3;
+  - épreuve prévue à l'art. 17, al. 3, ch. 2: coefficient 2;
+  - épreuve prévue à l'art. 17, al. 3, ch. 3: coefficient 2;
+  - épreuve prévue à l'art. 17, al. 3, ch. 4: coefficient 1;
+  - épreuve prévue à l'art. 17, al. 3, ch. 5: coefficient 1.
 
-!   $                     2   %
+<sup>4</sup> La commission fait en outre au Tribunal cantonal une proposition motivée sur l'octroi ou le refus du brevet.
 
-% )
-!                      % 3          , 
-2   %
-% *
-&     '            4       "  $   $/
-  '              *        ,   '    $     *  
-  $ ,   $%
+<sup>5</sup> Les notes fixées par la commission et les propositions faites par elle ne lient pas le Tribunal cantonal.
 
-
+###### Art. 5
 
-
+<sup>1</sup> Le rapport est rédigé par l'avocat et signé par les autres membres de la commission. Il est mis en circulation auprès du Tribunal cantonal.
 
-  !   !" !## 
+###### Art. 6[^3]
 
-%
-!  $   5   # $  %
-% ,
-!       2   6                       
-         %
-% 
+<sup>1</sup> Pour obtenir le brevet, le candidat doit avoir au moins la moyenne générale de 6 pour chacune des deux séries d'examens; en outre, il ne doit pas avoir plus d'une note inférieure à 5 lors de la première série, plus de deux notes inférieures à 5 lors de la deuxième série d'examens.
 
-  
+###### Art. 7
 
-'- (
+<sup>1</sup> Les notes d'examens peuvent être communiquées aux candidats.
 
-! $ $     /      $   $     %
-
+###### Art. 8
 
-!        #        2        *  5 
-    %
+<sup>1</sup> Le candidat admis par le Tribunal cantonal reçoit le brevet de capacité prévu par l'article 15 de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté[^1] .
 
-% +
-!   ,    
+###### Art. 9[^4]
 
-     %
+<sup>1</sup> La taxe d'examens est de 1'500 francs ; elle comprend les deux séries d'examens et le brevet.
 
-Historique des modifications (REAg)
+<sup>2</sup> Les membres de la commission qui ne font pas partie du Tribunal cantonal sont indemnisés conformément à l'arrêté sur les commissions[^5] .
 
-179.11.4
+###### Art. 10
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Le présent règlement entre en vigueur le 1er octobre 1982.
 
-lien vers arborescence systématique
-actes liés
-
-Règlement concernant les épreuves pour l'obtention du brevet de capacité
-d'agent d'affaires breveté (REAg)
-lien vers acte en vigueur
-
-du 20.04.1982
-
-179.11.4-01
-Art.
-4
-6
-
-(RA/FAO 1984 69)
-
-(RA/FAO 1984 69)
-
-historique article
-historique article
-
-Modification
-Modification
-
-modif. en bloc le 19.03.1985
-
-ev le 01.09.1984
-
-(RA/FAO 1982 118)
-
-(RA/FAO 1985 125)
-
-ev le 01.05.1985
-
-(RA/FAO 1985 125)
-
-Alinéa(s)
-historique article
-
-Modification
-
-179.11.4-03
-Art.
-9
-
-Entrée en vigueur le 01.10.1982
-
-modif. en bloc le 20.03.1984
-
-Alinéa(s)
-3
-
-179.11.4-02
-Art.
-9
-
-(RA/FAO 1982 118)
-
-modif. en bloc le 05.02.2002
-
-Alinéa(s)
-1
-
-Modification
-
-(RA/FAO 2002 27)
-
-ev le 05.02.2002
-
-historique article
-
-(RA/FAO 2002 27)
-
-Tableau des commentaires (REAg)
-
-179.11.4
-
-en vigueur
-
-actes liés
-lien vers acte en vigueur
-
-Règlement concernant les épreuves pour l'obtention du brevet de capacité
-d'agent d'affaires breveté (REAg)
-du 20.04.1982
-Préambule
-Comm. A :
-
-Art. 4
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-
-Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-
-lien vers article
-
-Comm. A :
-
-Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
+[^1]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^2]: Historique: Modif. 1 du 20.03.1984 (Modification Al. 3; entrée en vigueur au 01.09.1984)
+[^3]: Historique: Modif. 1 du 20.03.1984 (Modification Art. 6; entrée en vigueur au 01.09.1984)
+[^4]: Historique: Modif. 2 du 19.03.1985 (Modification Art. 9; entrée en vigueur au 01.05.1985) / Modif. 3 du 05.02.2002 (Modification Al. 1; entrée en vigueur au 05.02.2002) / Modif. 4 du 27.08.2007 (Modification Al. 1; entrée en vigueur au 01.09.2007)
+[^5]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
