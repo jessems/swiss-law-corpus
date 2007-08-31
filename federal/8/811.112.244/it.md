@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame presso la facoltà di medicina dell'Università di Ginevra"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame presso la facoltà di medicina
 dell’Università di Ginevra
-del 21 ottobre 2004 (Stato 1° novembre 2005)
+del 21 ottobre 2004 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -258,11 +258,12 @@ una prova d’esame teorica ai sensi dell’articolo 13 lettera a.
 2 La nota della prova d’esame combinata di psichiatria è data dalla media delle note
 
 delle due prove d’esame parziali.
-Art. 8
+Art. 87
 
 Sistema di crediti formativi
 
-Ogni prova d’esame è valutata in base a un sistema di crediti formativi che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti (ECTS).
+Le prestazioni degli studenti in ogni prova d’esame sono valutate mediante un sistema
+di crediti formativi che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti (ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 Art. 9
 
 Esaminatori, valutazione
@@ -299,11 +300,13 @@ dell’anno successivo. Per il quarto anno ciò vale anche per l’UIDC.
 
 5
 6
+7
 
 4
 
-Introdotto dal n. I dell'O del DFI del 17 ott. 2005 (RU 2005 4825).
+Introdotto dal n. I dell’O del DFI del 17 ott. 2005 (RU 2005 4825).
 RS 811.112.2
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4325).
 
 Sperimentazione di un modulo speciale d’insegnamento e d’esame
 presso la facoltà di medicina dell’Università di Ginevra
@@ -325,7 +328,7 @@ Art. 13
 Tipologie di procedure
 
 Oltre alle procedure d’esame ai sensi della OPMed e dell’ordinanza del 30 giugno
-1983 7 che disciplina le particolarità della procedura degli esami federali per le
+1983 8 che disciplina le particolarità della procedura degli esami federali per le
 professioni mediche, la Facoltà può applicare le procedure speciali seguenti:
 a.
 
@@ -376,7 +379,7 @@ Esame orale standardizzato (EOS)
 1 L’EOS mira a verificare la maniera di ragionare dello studente e l’applicazione delle
 
 sue conoscenze a un problema clinico.
-7
+8
 
 RS 811.112.18
 
@@ -435,7 +438,7 @@ Indennità per medici liberi professionisti
 
 Per la loro attività nel quadro degli esami secondo la presente ordinanza, i medici
 liberi professionisti ricevono un supplemento del 200 per cento calcolato in base alle
-indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 1984 8 che
+indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 1984 9 che
 stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
 mediche.
 
@@ -444,7 +447,7 @@ Art. 20
 1 Le esperienze acquisite con il modulo speciale sono sottoposte a continue valuta-
 
 zioni.
-8
+9
 
 6
 
@@ -464,7 +467,7 @@ Art. 21
 
 Diritto previgente: abrograzione
 
-L’ordinanza del 25 agosto 1995 9 concernente la sperimentazione di un modulo
+L’ordinanza del 25 agosto 1995 10 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di
 Ginevra è abrogata.
 Art. 22
@@ -490,7 +493,7 @@ proposta della Facoltà.
 5 Le modifiche apportate dalla presente ordinanza al programma di studio e all’ordinamento degli esami sono comunicate agli studenti al più tardi all’inizio del pertinente
 anno di studio.
 
-Art. 22a10
+Art. 22a11
 
 Disposizione transitoria relativa alla prova d’esame combinata di
 psichiatria
@@ -504,11 +507,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º novembre 2004.
 
-9
 10
+11
 
 [RU 1995 4369, 1999 1434, 2000 2808, 2002 3652 all. n. 2]
-Introdotto dal n. I dell'O del DFI del 17 ott. 2005 (RU 2005 4825).
+Introdotto dal n. I dell’O del DFI del 17 ott. 2005 (RU 2005 4825).
 
 7
 
