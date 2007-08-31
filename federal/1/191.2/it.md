@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Ordinanza del 3 luglio 2002 sull'aiuto finanziario agli Svizzeri in soggiorno temporaneo all'estero"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ temporaneo all’estero
 
 191.2
 
-del 3 luglio 2002 (Stato 5 dicembre 2006)
+del 3 luglio 2002 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -149,7 +149,7 @@ centrale d’incasso della Confederazione.
 
 2
 
-Nuovo testo giusta il n. II 16 dell'O dell’8 nov. 2006 concernente l’adeguamento di
+Nuovo testo giusta il n. II 16 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
@@ -173,12 +173,16 @@ Art. 13
 
 Entrata in vigore e validità
 
-La presente ordinanza entra in vigore il 1° settembre 2002 con effetto sino al
+1 La presente ordinanza entra in vigore il 1° settembre 2002 con effetto sino al
+
 31 agosto 2007.
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.4
 
 3
+4
 
 Non pubblicata nella RU.
+Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3631).
 
 3
 
