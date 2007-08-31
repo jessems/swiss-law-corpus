@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "636.20"
 title: "Loi sur la taxe et la police des chiens"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60269/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/60270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11404"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe et la police des chiens
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -47,7 +47,7 @@ Exonération du
 paiement de la
 taxe
 
-Art. 2
+Art. 22)
 
 1
 
@@ -56,8 +56,8 @@ Sont exonérés de toute taxe:
 a) les chiens détenus sur le territoire communal depuis moins de trois mois;
 b) les chiens âgés de moins de six mois;
 c) les chiens utilisés par des infirmes;
-d) les chiens de police dont le détenteur est un membre de la police cantonale
-ou communale;
+d) les chiens de police dont le détenteur est un membre de la police
+neuchâteloise;
 e) les chiens reconnus aptes au service militaire par le Département militaire
 fédéral;
 f) les chiens de catastrophe reconnus.
@@ -72,10 +72,11 @@ professionnel de la garde, de l'élevage ou du commerce de chiens.
 
 Pour les chiens mentionnés au deuxième alinéa, le montant annuel défini à
 l'article premier, alinéa 2, reste dû à l'Etat.
-
 FO 1997 No 15
 1)
 Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
+2)
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 1
 
@@ -210,10 +211,10 @@ mesures de police.
 Mesures en cas
 d'agression
 
-Art. 12a2) 1L’autorité communale, la police cantonale et le service vétérinaire
-peuvent intervenir immédiatement en cas d’agression d’un chien sur une
-personne. Ils peuvent séquestrer l’animal préventivement et le placer en
-fourrière. Les intervenants s’informent mutuellement et immédiatement de
+Art. 12a3) 1L’autorité communale, la police neuchâteloise et le service
+vétérinaire peuvent intervenir immédiatement en cas d’agression d’un chien
+sur une personne. Ils peuvent séquestrer l’animal préventivement et le placer
+en fourrière. Les intervenants s’informent mutuellement et immédiatement de
 leurs interventions respectives.
 2
 
@@ -229,10 +230,10 @@ des mesures mentionnées dans le présent article.
 Les frais découlant des mesures susmentionnées sont à la charge du
 détenteur.
 
-2)
+3)
 
 Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er septembre
-2001
+2001 et modifié par L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 3
 
@@ -240,7 +241,7 @@ Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er 
 Annonce de
 morsures
 
-Art. 12b3) 1Les médecins constatant une blessure due à une morsure de
+Art. 12b4) 1Les médecins constatant une blessure due à une morsure de
 chien dans le cadre de leur activité professionnelle sont tenus de l'annoncer au
 moyen du formulaire officiel et sans délai au service vétérinaire.
 2
@@ -255,7 +256,7 @@ Voies de droit
 Dispositions
 pénales
 
-Art. 134) Toute infraction à la présente loi et aux dispositions d'exécution
+Art. 135) Toute infraction à la présente loi et aux dispositions d'exécution
 édictées par le Conseil d'Etat est passible de l'amende.
 
 Recours
@@ -266,11 +267,11 @@ département désigné par le Conseil d'Etat, puis au Tribunal administratif.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 5
 Dispositions finales
-La loi sur la taxe et la police des chiens, du 3 février 19596), est
+La loi sur la taxe et la police des chiens, du 3 février 19597), est
 abrogée.
 
 Abrogation du droit Art. 15
@@ -295,10 +296,10 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 29 octobre 1997.
 L'entrée en vigueur est fixée le 1er janvier 1998.
 
-3)
 4)
 5)
 6)
+7)
 
 4
 
