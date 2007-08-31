@@ -1,155 +1,136 @@
 ---
 jurisdiction: "SG"
 number: "216.15"
-title: "Statut der Pädagogischen Hochschule Rorschach"
+title: "Statut der Pädagogischen Hochschule des Kantons St.Gallen"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/76171/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/76172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "pdf"
 ---
 
 216.15
 
-Statut der Pädagogischen Hochschule Rorschach
-vom 17. Dezember 2003 1
-Der Rat der Pädagogischen Hochschule Rorschach
+Statut der Pädagogischen Hochschule des Kantons St.Gallen
+vom 16. August 2007 1
+Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
-gestützt auf Art. 14 Abs. 1 Bst. a des Gesetzes über die Pädagogische
-Hochschule Rorschach vom 17. Juni 19992
+gestützt auf Art. 14 Abs. 2 Bst. a des Gesetzes über die Pädagogische
+Hochschule des Kantons St.Gallen vom 1. April 20062
 als Statut:
 
 I. Organisation
 Stellung
 Art. 1.
-1 Die Pädagogische Hochschule Rorschach ist eine öffentlich-rechtliche
-Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht auf
-Selbstverwaltung.
+1 Die Pädagogische Hochschule des Kantons St.Gallen ist eine öffentlichrechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht auf
+Selbstverwaltung3.
 Bezeichnung
 Art. 2.
-1 Die Pädagogische Hochschule Rorschach (im Folgenden: Hochschule) ist
-eine Fachhochschule.
+1 Die Pädagogische Hochschule des Kantons St.Gallen (im Folgenden:
+Hochschule) ist eine Fachhochschule.
 2 Die Bezeichnung der Hochschule in deutscher Sprache lautet:
-«Pädagogische Hochschule Rorschach» (PHR).
+«Pädagogische Hochschule des Kantons St.Gallen» (PHSG).
 Organe
 Art. 3.
 1 Organe der Hochschule sind:
-a)
-b)
-
-c)
-d)
-e)
-f)
-
-Hochschulrat;
-Akademische Organe:
-1.
-Rektorat;
-2.
-Rektor oder Rektorin;
-3.
-Prorektorate;
-4.
-Abteilungsorgane;
-5.
-Konvent;
-6.
-Rekurskommission;
-7.
-Disziplinarkommission;
-Mittelbau;
-Studentenschaft;
-Hochschulverwaltung;
-Kontrollstelle.
-
+a) Hochschulrat;
+b) Akademische Organe:
+1. Rektorat;
+2. Rektorin oder Rektor;
+3. Prorektorinnen und Prorektoren;
+4. Studienbereichsleitungen;
+5. Konvent;
+6. Rekurskommission;
+7. Disziplinarkommission;
+c) Verwaltungsdirektion;
+d) Dozentenschaft;
+e) Mittelbau;
+f) Studentenschaft;
+g) Finanzkontrolle.
 2 Die Amtsdauer der Akademischen Organe beträgt vier Jahre. Sie beginnt am
-
-1. Oktober. Abweichende Regelungen sind vorbehalten.
-3 Das Verfahren in den Organen der Hochschule richtet sich nach dem Gesetz
-über die Verwaltungsrechtspflege vom 16. Mai 19653, soweit dieser Erlass
+1. September. Abweichende Regelungen sind vorbehalten.
+3
+Das Verfahren in den Organen der Hochschule richtet sich nach dem Gesetz
+über die Verwaltungsrechtspflege vom 16. Mai 19654, soweit dieser Erlass
 keine abweichenden Bestimmungen enthält.
-
 Prorektorate
 Art. 4.
-1
-Als verantwortliche Linienorgane führt die Hochschule folgende
-Prorektorate:
-a) Berufswissenschaftliche Ausbildung;
-b) Berufspraktische Ausbildung;
-c) Weiterbildung und Berufseinführung;
-d) Forschung, Entwicklung und andere Dienstleistungen.
-Abteilungen
+1 Die Hochschule führt folgende Prorektorate:
+a) Ausbildung Kindergarten- und Primarstufe;
+b) Ausbildung Sekundarstufe I;
+c) Weiterbildung;
+d) Forschung, Entwicklung und Beratung.
+Studienbereiche
 Art. 5.
-1
-Als Bereichsfachgruppen führt die Hochschule folgende Abteilungen:
-a) Abteilung für Erziehungswissenschaften und Didaktik;
-b) Abteilung für Sprachen und Mathematik;
-c) Abteilung für Mensch und Umwelt;
-d) Abteilung für Gestaltung, Musik und Bewegung/Sport.
-Institute und Kompetenzzentren
-a) Allgemein
+1 Die Hochschule führt organisatorisch mehrere Studienbereiche, die den
+entsprechenden Prorektoraten Ausbildung unterstellt sind.
+2 Zweck der Studienbereiche ist es, einen die Zielstufen übergreifenden
+fachlichen Austausch unter den Dozierenden zu fördern sowie die
+wissenschaftlichen Fachdisziplinen zu vertreten und weiterzuentwickeln.
+3
+Die Einrichtung und Benennung der Studienbereiche werden vom Rektorat
+vorgenommen und dem Hochschulrat zur Kenntnis gebracht.
 
+Institute
+a) allgemein
 Art. 6.
-1 Der Hochschule können Institute und Kompetenzzentren ohne eigene
-Rechtspersönlichkeiten angegliedert sein. Sie können sich in Lehre,
-Weiterbildung und Forschung betätigen und Dienstleistungen erbringen.
-2
-Der Hochschulrat bewilligt ihre Schaffung auf Antrag des Rektors oder der
-Rektorin.
-b) Bestand
+1 Der Hochschule können Institute ohne eigene Rechtspersönlichkeit
+angegliedert sein.
+2 Die Institute sind dem Prorektorat Forschung, Entwicklung und Beratung
+unterstellt.
+3 Eine vom Hochschulrat erlassene Satzung regelt Zweck, Aufgaben und
+Organisation der Institute.
+b) Beirat Forschung, Entwicklung und Beratung
 Art. 7.
-1 Die Hochschule führt folgende Kompetenzzentren:
-a) für Forschung, Entwicklung und andere Dienstleistungen. Das
-Kompetenzzentrum ist einem Koordinationsgremium, bestehend aus den
-Rektoren oder Rektorinnen der Pädagogischen Hochschule Rorschach und
-der Pädagogischen Hochschule St.Gallen sowie einem Vertreter oder einer
-Vertreterin des Erziehungsdepartementes, unterstellt;
-b) für Bildungsinformatik und Medienpädagogik. Das Kompetenzzentrum ist
-direkt dem Rektor oder der Rektorin unterstellt.
+1 Der Hochschulrat wählt auf Vorschlag der Rektorin oder des Rektors einen
+Beirat «Forschung, Entwicklung und Beratung» aus wenigstens fünf
+sachverständigen Persönlichkeiten aus Wissenschaft, Wirtschaft oder
+pädagogischer Praxis.
+2
+Die Rektorin oder der Rektor präsidiert den Beirat.
+3 Der Beirat berät und unterstützt den Bereich «Forschung, Entwicklung und
+Beratung» in der Erfüllung seiner Aufgaben.
 Semesterbeginn
 Art. 8.
-1 Das Wintersemester beginnt am 1. Oktober, das Sommersemester am
-1. April.
+1
+Das Herbstsemester beginnt in Kalenderwoche 38 (September), das
+Frühjahrssemester in Kalenderwoche 8 (Februar).
 
 II. Aufgaben der Hochschule
 Grundsatz
 Art. 9.
 1
 Die Aufgaben der Hochschule sind im Gesetz sowie im allgemeinen und
-besonderen Leistungsauftrag bestimmt.4
+besonderen Leistungsauftrag bestimmt5.
 Lehre
 Art. 10.
-1 Die Hochschule bietet zwei Diplomstudiengänge an:
-a) den Diplomstudiengang A. Er führt zur Unterrichtsberechtigung für den
-Kindergarten und die 1. bis 3. Klasse der Primarschule;
-b) den Diplomstudiengang B. Er führt zur Unterrichtsberechtigung für die 1.
-bis 6. Klasse der Primarschule.
+1
+Die Hochschule bietet folgende Regelstudiengänge an:
+a) für Lehrperson für Kindergarten- und Primarstufe 1. bis 3. Klasse
+(Diplomtyp A);
+b) für Lehrperson für Primarstufe 1. bis 6. Klasse (Diplomtyp B);
+c) für Lehrperson Sekundarstufe I, phil. I;
+d) für Lehrperson Sekundarstufe I, phil. II.
 2
-Die Diplomstudiengänge können als Vollzeitstudium oder als
-Teilzeitstudium absolviert werden.
-3 Einzelheiten regeln die Studienordnung und die Studienpläne.
+Einzelheiten regeln die Studienordnung und die Studienpläne.
 Weiterbildungsangebot
 Art. 11.
-1 Die Hochschule bietet Weiterbildungsveranstaltungen an:
+1
+Die Hochschule bietet Weiterbildungsveranstaltungen an, insbesondere:
 a) zur Erweiterung der Unterrichtsberechtigung;
-b) zur Übernahme einer Spezialfunktion an der Hochschule;
-c) zur Übernahme einer Spezialfunktion im Bereich der Volksschule;
-d) zur Sicherung, Vertiefung, Aktualisierung und Ausweitung beruflicher
+b) zur Übernahme von Spezialfunktionen in Bildungsinstitutionen;
+c) zur Sicherung, Vertiefung, Aktualisierung und Ausweitung beruflicher
 Kompetenzen in Lehr- und anderen Berufen.
-2
-Weiterbildungen werden in Modulen angeboten.
-3 Das für die Weiterbildung zuständige Prorektorat koordiniert die
-Weiterbildungsveranstaltungen mit der kantonalen Lehrerinnen- und
-Lehrerweiterbildung sowie mit anderen Hochschulen.
+2 Das für die Weiterbildung zuständige Prorektorat koordiniert die
+Weiterbildungsveranstaltungen insbesondere mit der kantonalen Lehrerinnenund Lehrerweiterbildung.
 Forschung und Entwicklung
 Art. 12.
-1 Die Hochschule betreibt anwendungsorientierte Forschung, Entwicklung
+1
+Die Hochschule betreibt anwendungsorientierte Forschung, Entwicklung
 und Evaluation.
 2
-Die Leitung des dafür zuständigen Kompetenzzentrums erstellt ein
-Forschungsprogramm, in dem die Forschungsschwerpunkte festgehalten
-werden.
+Die Leitung des zuständigen Prorektorats erstellt ein Forschungsprogramm,
+in dem die Forschungsschwerpunkte festgehalten werden.
 Dienstleistungen
 Art. 13.
 1
@@ -159,7 +140,6 @@ kostendeckend zu erbringen.
 Öffentliche Lehrveranstaltungen
 Art. 14.
 1 Die Hochschule kann für die Öffentlichkeit wissenschaftliche, kulturelle
-
 oder sportliche Veranstaltungen durchführen.
 
 Qualitätskontrolle und Evaluation, Qualitätsmanagement
@@ -167,429 +147,658 @@ Art. 15.
 1 Das Qualitätsmanagement umfasst die Qualitätsentwicklung und -sicherung
 mittels Selbstevaluation und externer Fremdevaluation, in die alle
 Mitarbeitenden einbezogen sind. Die Erfüllung der Aufgaben wird im
-Rahmen der Qualitätssicherung periodisch evaluiert. Die Ergebnisse werden
-den Betroffenen mitgeteilt und dienen als Basis für das Mitarbeitergespräch
-und für Massnahmen zur Sicherung und Optimierung der Qualität.
+Rahmen der Qualitätssicherung periodisch evaluiert. Die Ergebnisse dienen
+als Basis für das jährliche Mitarbeitergespräch und für Massnahmen zur
+Sicherung und Optimierung der Qualität.
 2
-Die jährlichen persönlichen Zielvereinbarungen werden mit der zuständigen
-Rektoratsperson abgeschlossen. Bei Meinungsverschiedenheiten entscheidet
-der Rektor oder die Rektorin nach Rücksprache mit den Betroffenen und der
-betroffenen Abteilungsleitung.
-3 Der Hochschulrat kann periodisch die Leistungen überprüfen.
+Innerhalb der Verwaltungsdirektion wird das Qualitätsmanagement
+grundsätzlich mit den zur Verfügung stehenden Prozessen und Instrumenten
+der Staatsverwaltung umgesetzt.
+3 Bei Meinungsverschiedenheiten entscheidet die Rektorin oder der Rektor
+nach Rücksprache mit den Betroffenen und der vorgesetzten Person.
+4
+Der Hochschulrat kann periodisch die Leistungen überprüfen.
 
 III. Angehörige der Hochschule
 A. Allgemeines
 Zusammensetzung
 Art. 16.
-1
-Angehörige der Hochschule sind:
+1 Angehörige der Hochschule sind:
 a) Mitglieder des Hochschulrates;
 b) Mitglieder des Rektorats;
 c) Dozierende;
 d) wissenschaftliche Mitarbeitende;
-e) Praktikumslehrpersonen;
-f) weiteres Personal;
-g) Teilnehmende an den Lehrveranstaltungen.
+e) immatrikulierte Studierende;
+f) weitere Teilnehmende an Lehr- und Weiterbildungsveranstaltungen;
+g) Mitarbeitende der Hochschulverwaltung;
+h) Sekretariatsmitarbeitende;
+i) weiteres Personal;
+j) Praktikumslehrpersonen.
 
 B. Rechte und Pflichten
 Grundsatz
 Art. 17.
-1 Rechte und Pflichten der Angehörigen der Hochschule ergeben sich aus
-dem Gesetz5 und weiteren darauf basierenden Erlassen.
+1
+Rechte und Pflichten der Angehörigen der Hochschule ergeben sich aus
+dem Gesetz6 und den darauf basierenden Erlassen.
 Leitbild
 Art. 18.
-1
-Die gemeinsam gelebten Werte sind in einem Leitbild der Hochschule
+1 Die gemeinsam gelebten Werte sind in einem Leitbild der Hochschule
 festgelegt. Ihnen wird von allen Angehörigen der Hochschule nachgelebt.
-2
-Die Freiheit der Lehre und Forschung ist im Rahmen des Leistungsauftrags
+2 Die Freiheit der Lehre und Forschung ist im Rahmen des Leistungsauftrags
 gewährleistet.
-Vereinigungsrecht
+Gleichstellung der Geschlechter
 Art. 19.
 1
-Vereinigungen von Hochschulangehörigen, die mit Namen oder Zweck auf
-die Hochschule Bezug nehmen, bedürfen der Anerkennung des Rektorats.
+Die Hochschule fördert die Gleichstellung der Geschlechter.
+2
+Sie strebt eine ausgewogene Vertretung beider Geschlechter in allen
+Funktionen und Gremien an.
+Mitwirkungsrecht
+Art. 20.
+1
+Angehörige nach Art. 16 Bst. c bis e haben ein Recht auf Mitwirkung bei
+der Organisation der Hochschule und bei der Gestaltung des Lehrbetriebs.
+Informationsrecht
+Art. 21.
+1
+Angehörige der Hochschule haben das Recht, über die Tätigkeit der
+Hochschule und ihrer Organe informiert zu werden.
+2
+Der Rektor entscheidet über die Art der Kenntnisgabe und die zu
+verwendenden Kommunikationsmittel.
+Vereinigungsrecht
+Art. 22.
+1 Vereinigungen von Hochschulangehörigen, die mit Namen oder Zweck auf
+die Hochschule Bezug nehmen, bedürfen der Zustimmung des Rektors.
 2
 Statuten und Vorstand werden dem Rektorat bekannt gegeben.
 Schweigepflicht
-Art. 20.
-1 Wer in Ausübung eines Amtes beziehungsweise in einem Anstellungs- oder
+
+Art. 23.
+1
+Wer in Ausübung eines Amtes oder in einem Anstellungs- oder
 Auftragsverhältnis von Hochschulangelegenheiten Kenntnis nimmt, die nach
-Vorschrift oder nach den Umständen geheimzuhalten sind, ist zur
+Vorschrift oder nach den Umständen geheim zu halten sind, ist zur
 Verschwiegenheit verpflichtet.
 2
 Die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt
 beziehungsweise nach Auflösung des Anstellungs- oder
 Auftragsverhältnisses.
 Verantwortlichkeit
-Art. 21.
+Art. 24.
 1
 Verstösse von Teilnehmenden an Lehrveranstaltungen gegen
 Disziplinarvorschriften werden in einem Verfahren vor der
 Disziplinarkommission geahndet.
-
-C. Dozierende
-Titel
-Art. 22.
+Titel der Dozierenden
+Art. 25.
 1
-Hauptamtliche Dozierende erhalten den Titel «Professor» mit der Wahl.
-
+Hauptamtliche Dozierende erhalten den Titel «Professorin» bzw.
+«Professor» mit der Wahl.
 2
-
-Titel können aberkannt werden, wenn der Inhaber oder die Inhaberin des
-Titels Interessen oder Ansehen der Hochschule in schwer wiegender Weise
-gefährdet.
+Titel können durch den Hochschulrat aberkannt werden, wenn die Inhaberin
+oder der Inhaber des Titels Interessen oder Ansehen der Hochschule in
+schwerwiegender Weise gefährdet.
 3
 Titel werden für die Dauer der Anstellung geführt. Der Hochschulrat regelt
 Ausnahmen.
 
-D. Teilnehmende an Lehrveranstaltungen
+C. Teilnehmende an Lehr- und Weiterbildungsveranstaltungen
+1. Allgemein
+
 Zusammensetzung
-Art. 23.
+Art. 26.
 1 Teilnehmende an Lehrveranstaltungen sind:
 a) immatrikulierte Studierende;
-b) Hospitierende;
-c) Teilnehmende an Lehrveranstaltungen der Weiterbildung;
+b) Gasthörerinnen und Gasthörer;
+c) Teilnehmende an Weiterbildungsveranstaltungen;
 d) Besucherinnen und Besucher öffentlicher Lehrveranstaltungen.
 2
 Das Rektorat kann Vollzugsbestimmungen über Rechte und Pflichten der
 Teilnehmenden an Lehrveranstaltungen erlassen.
-Immatrikulierte Studierende
-a) Immatrikulation
-Art. 24.
+2. Immatrikulierte Studierende
+
+Immatrikulation
+Art. 27.
 1
-Als Studierender oder Studierende der Hochschule gilt, wer immatrikuliert
+Als Studierende oder Studierender der Hochschule gilt, wer immatrikuliert
 ist.
 2
 Das Aufnahmereglement regelt die Immatrikulationsbedingungen.
-b) Exmatrikulation
-Art. 25.
-1
-Exmatrikuliert werden Studierende, die:
+Exmatrikulation
+Art. 28.
+1 Exmatrikuliert werden insbesondere Studierende, die:
 a) den Austritt aus der Hochschule erklären;
 b) die Hochschule nach den Prüfungsreglementen verlassen müssen;
 c) disziplinarisch vom Studienbetrieb ausgeschlossen werden;
 d) dem Studium nicht mehr nachgehen.
 2
-Das Rektorat erlässt Vollzugsbestimmungen. Der Rektor oder die Rektorin
+Das Rektorat erlässt Vollzugsbestimmungen. Die Rektorin oder der Rektor
 entscheidet im Einzelfall.
-c) Studienbetrieb
-Art. 26.
-1 Der Studienbetrieb wird durch Studienordnung und Studienpläne geregelt.
+Studienbetrieb
+Art. 29.
+1
+Der Studienbetrieb wird durch Studienordnung und Studienpläne geregelt.
 Die Studienpläne legen die Lehrveranstaltungen fest, die in den
 Studiengängen zu besuchen sind.
-2
-Das zuständige Prorektorat kann die Zulassung zu Übungen, Seminaren und
+2 Das zuständige Prorektorat kann die Zulassung zu Übungen, Seminaren und
 Praktika weitergehend regeln.
-d) Prüfungen
-Art. 27.
+Prüfungen
+Art. 30.
 1
-Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist. Die
-Studienordnung regelt die Einzelheiten.
-e) Anrechnung auswärtiger Studien und Prüfungen
-Art. 28.
+Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist oder
+an zertifizierten Weiterbildungsveranstaltungen teilnimmt.
+2
+Ergebnisse der Aufnahme-, Zwischen- und Diplomprüfung werden von den
+die Prüfung durchführenden Dozierenden festgesetzt, von der
+Prüfungskonferenz erwahrt und vom zuständigen Prorektorat Ausbildung
+eröffnet.
+
+3 Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige
+
+Prorektorat Ausbildung, an mündlichen Prüfungen die durchführenden
+Dozierenden.
+4
+Die Studienordnung regelt die Einzelheiten.
+
+Anrechnung auswärtiger Studien und Prüfungen
+Art. 31.
 1
 Der Besuch von Lehrveranstaltungen und die Absolvierung von Prüfungen
 anderer Hochschulen oder vergleichbarer Institutionen werden angerechnet,
 wenn gleichwertige Voraussetzungen erfüllt sind.
 2
 Die Studienordnung regelt die Einzelheiten.
-3
-Der Rektor oder die Rektorin leitet die Zwischenprüfung und bestimmt
-Examinatorinnen und Examinatoren sowie Expertinnen und Experten.
-4
-Er oder sie kann mit der Organisation und Durchführung der
-Zwischenprüfung Mitglieder der Schulleitung betrauen.
-f) Verfügungen in Studien- und Prüfungsangelegenheiten
-Art. 29.
-1 Das zuständige Prorektorat verfügt in Angelegenheiten der Studien- und
-Prüfungsadministration. In von Studienordnung und Prüfungsvorschriften
-nicht geregelten Fällen entscheidet der Rektor oder die Rektorin.
-2
-Prüfungsergebnisse werden von den die Prüfung durchführenden
-Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom
-zuständigen Prorektorat eröffnet. Disziplinarische Entscheide an schriftlichen
-Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die
-durchführenden Dozierenden.
-Hospitierende
-Art. 30.
+3. Gasthörerinnen und Gasthörer
 
-1 Das zuständige Prorektorat kann nicht immatrikulierte Personen an einzelne
-
-nichtöffentliche Lehrveranstaltungen als Hospitierende zulassen.
-2
-Hospitierende können keine Prüfungen ablegen.
-
-Teilnehmende an Lehrveranstaltungen der Weiterbildung
-Art. 31.
-1
-Weiterbildungsveranstaltungen kann besuchen, wer über die vom
-Veranstalter festgesetzte Vorbildung verfügt. Zulassungsbeschränkungen sind
-aus organisatorischen Gründen möglich.
-Besucherinnen und Besucher öffentlicher Lehrveranstaltungen
+Grundsatz
 Art. 32.
 1
-Öffentliche Lehrveranstaltungen stehen jedermann offen, soweit die
-Zulassung nicht aus organisatorischen Gründen beschränkt ist.
+Das zuständige Prorektorat kann nicht immatrikulierte Personen zu
+einzelnen nicht-öffentlichen Lehrveranstaltungen als Gasthörerinnen und
+Gasthörer zulassen.
+2 Gasthörerinnen und Gasthörer können keine Prüfungen ablegen.
+4. Teilnehmende an Weiterbildungsveranstaltungen
 
-IV. Organe der Hochschule
-A. Hochschulrat
 Grundsatz
 Art. 33.
 1
-Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz. 6
+An Weiterbildungen kann teilnehmen, wer über die vom Veranstalter
+festgesetzte Vorbildung verfügt. Zulassungsbeschränkungen sind aus
+organisatorischen Gründen möglich.
+5. Besucherinnen und Besucher öffentlicher Lehrveranstaltungen
+
+Grundsatz
+Art. 34.
+1
+Öffentliche Lehrveranstaltungen können besucht werden, soweit die
+Zulassung nicht aus organisatorischen Gründen beschränkt ist.
+
+IV. Organe
+A. Hochschulrat
+Grundsatz
+Art. 35.
+1
+Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz 7.
 
 B. Akademische Organe
 Aufgaben
-Art. 34.
+Art. 36.
 1
 Die Akademischen Organe erfüllen die ihnen durch Gesetz, Statut oder
-darauf basierenden Erlassen zugewiesenen Aufgaben.
+darauf basierende Erlasse zugewiesenen Aufgaben.
 Geschäftsreglement
-Art. 35.
+Art. 37.
 1
 Ein Akademisches Organ kann sich ein Geschäftsreglement geben. Dieses
 wird vom Hochschulrat genehmigt.
 Ausschluss und Suspendierung
-Art. 36.
-1 Die Zugehörigkeit zu einem Akademischen Organ kann durch die wählende
+Art. 38.
+1
+Die Zugehörigkeit zu einem Akademischen Organ kann durch die wählende
 oder genehmigende Instanz verweigert oder widerrufen werden, wenn gegen
 die betroffene Person eine Disziplinarmassnahme verfügt wurde.
-2
-Der Rektor oder die Rektorin kann ein Mitglied eines Akademischen
-Organs, gegen das ein Diziplinarverfahren läuft, für die Dauer dieses
+2 Die Rektorin oder der Rektor kann ein Mitglied eines Akademischen
+Organs, gegen das ein Disziplinarverfahren läuft, für die Dauer dieses
 Verfahrens von der Amtsausübung suspendieren.
 
 1. Rektorat
 Zusammensetzung und Einberufung
-Art. 37.
+Art. 39.
 1
 Dem Rektorat gehören an:
-a) Rektor oder Rektorin;
-b) Prorektoren und Prorektorinnen;
-c) eine Person als Vertretung des Konvents;
-d) Verwaltungsleiter oder Verwaltungsleiterin.
-2
-Der Rektor oder die Rektorin bestimmt die eigene Stellvertretung aus dem
-Kreis der Prorektoren und Prorektorinnen.
+a) Rektorin oder Rektor;
+b) Prorektorinnen und Prorektoren;
+c) Verwaltungsdirektorin oder Verwaltungsdirektor;
+d) zwei vom Konvent gewählte Vertreterinnen oder Vertreter mit beratender
+
+Stimme.
+Das Rektorat wird von der Rektorin oder vom Rektor geleitet. Die Rektorin
+oder der Rektor bestimmt die eigene Stellvertretung aus dem Kreis des
+Rektorats.
 3
-Das Rektorat tagt nach Weisungen des Rektors oder der Rektorin oder auf
-Verlangen von wenigstens drei Mitgliedern des Rektorats. Der Rektor oder
-die Rektorin kann weitere Angehörige der Hochschule zu den
+Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen
+von wenigstens vier Mitgliedern des Rektorats einberufen. Die Rektorin oder
+der Rektor kann weitere Angehörige der Hochschule zu den
 Rektoratssitzungen beiziehen.
-Aufgaben
-Art. 38.
-1
-Das Rektorat unterstützt und berät den Rektor oder die Rektorin bei der
-Aufgabenerfüllung.
+4 Die Rektorin oder der Rektor kann von den Mitgliedern des Rektorats nicht
+überstimmt werden.
 2
-Ihm obliegen insbesondere:
-a) Umsetzung des allgemeinen und besonderen Leistungsauftrags;
-b) Koordination von Lehr- und Weiterbildungsveranstaltungen, Forschungsund Entwicklungsprojekten sowie Dienstleistungen;
-c) Koordination der individuellen Leistungsaufträge der Dozierenden und
-weiterer Angehöriger der Hochschule;
-d) Koordination und Sicherstellung der internen und externen
-Kommunikation;
 
-e) Koordination der Vertretung der Hochschule bei externen Veranstaltungen
-und Kongressen;
-f) Vorbereitung von Vorschriften über Studien- und Prüfungsbetrieb
-zuhanden des Hochschulrates und Erlass von weiteren den Studien- und
-Prüfungsbetrieb betreffenden allgemein verbindlichen Vorschriften;
-g) Erlass von Benützungsvorschriften für Räume, Anlagen und Einrichtungen
-sowie des Geländes der Hochschule;
-h) Wahl von Angehörigen der Hochschule in Kommissionen ausserhalb der
-Hochschule;
-i) Genehmigung von Gesuchen von Dozierenden für unbezahlten Urlaub bis
-zu einem Semester;
-j) Erarbeitung und periodische Überprüfung der Umsetzung des Leitbildes
-der Hochschule;
-k) strategische Planung für die Hochschule;
-l) Unterstützung der Qualitätsevaluation;
-m) Sicherstellung des Qualitätsmanagements;
-n) Stellungnahme zum besonderen Leistungsauftrag und zu Budgetanträgen.
-3
-Der Rektor oder die Rektorin kann dem Rektorat weitere Aufgaben
-übertragen.
-
-2. Rektor oder Rektorin
-Wahl
-Art. 39.
-1 Der Rektor oder die Rektorin wird nach einer öffentlichen Ausschreibung
-durch den Hochschulrat gewählt. Der Konvent hat ein Vorschlagsrecht.
 Aufgaben
 Art. 40.
 1
-Der Rektor oder die Rektorin leitet die Hochschule.
-2 Ihm oder ihr obliegen insbesondere:
+Dem Rektorat obliegen insbesondere:
+a) Umsetzung des allgemeinen und besonderen Leistungsauftrags;
+b) strategische Planung für die Hochschule;
+c) Koordination von Lehr- und Weiterbildungsveranstaltungen, Forschungsund Entwicklungsprojekten sowie Dienstleistungen;
+d) Koordination der individuellen Leistungsaufträge der Dozierenden und
+weiterer Angehöriger der Hochschule;
+e) Koordination und Sicherstellung der internen und externen
+Kommunikation;
+f) Koordination der Vertretung der Hochschule bei externen Veranstaltungen
+und Kongressen;
+g) Vorbereitung von Vorschriften über Studien- und Prüfungsbetrieb
+zuhanden des Hochschulrates und Erlass von weiteren den Studien- und
+Prüfungsbetrieb betreffenden allgemeinverbindlichen Vorschriften;
+h) Erlass von Benützungsvorschriften für Räume, Anlagen und Einrichtungen
+sowie des Geländes der Hochschule;
+i) Wahl von Angehörigen der Hochschule in Kommissionen ausserhalb der
+Hochschule;
+j) Genehmigung von Gesuchen von Dozierenden für unbezahlten Urlaub bis
+zu einem Semester;
+k) Erarbeitung und periodische Überprüfung der Umsetzung des Leitbilds der
+Hochschule;
+l) Sicherstellung des Qualitätsmanagements;
+m) Stellungnahme zum besonderen Leistungsauftrag und zu Budgetanträgen.
+2
+Die Rektorin oder der Rektor kann dem Rektorat weitere Aufgaben
+übertragen.
+
+2. Rektorin oder Rektor
+Wahl
+Art. 41.
+1 Die Rektorin oder der Rektor wird durch den Hochschulrat gewählt. Der
+Konvent kann Vorschläge einreichen.
+Aufgaben
+Art. 42.
+1
+Die Rektorin oder der Rektor leitet die Hochschule.
+2 Ihr oder ihm obliegen insbesondere:
 a) Führung der Hochschule;
 b) Vorsitz in Konvent und Rektorat;
 c) Vertretung der Akademischen Organe im Hochschulrat;
-d) Leitung der erweiterten Schulleitungssitzungen mit den Prorektoren oder
-Prorektorinnen und mit den Abteilungsleitern oder Abteilungsleiterinnen;
-e) Vorbereitung der Geschäfte des Hochschulrates;
-f) Vollzug der Beschlüsse des Hochschulrates;
-g) Orientierung des Hochschulrates über wichtige Belange der Hochschule;
-h) Information der Angehörigen der Hochschule;
-i) Leitung der Strategieentwicklung der Hochschule und Erarbeitung der
-Finanz- und Entwicklungspläne zuhanden des Hochschulrates;
-j) Vorbereitung des besonderen Leistungsauftrags zuhanden des
-Hochschulrates;
-k) Vorbereitung von Voranschlag, Rechnung und Geschäftsbericht zuhanden
-des Hochschulrates;
-l) Sicherstellung des Controllings der Hochschule;
-m) Vertretung der Hochschule nach aussen und Koordination des Auftretens
-in der Öffentlichkeit;
-n) Förderung der Zusammenarbeit mit anderen Hochschulen im In- und
+d) Vorbereitung der Geschäfte des Hochschulrates;
+e) Vollzug der Beschlüsse des Hochschulrates;
+f) Orientierung des Hochschulrates über wichtige Belange der Hochschule;
+g) Information der Angehörigen der Hochschule;
+h) Leitung der Strategieentwicklung der Hochschule und Erarbeitung der
+Entwicklungspläne zuhanden des Hochschulrates;
+i) Vertretung der Hochschule nach aussen;
+j) Förderung der Zusammenarbeit mit anderen Hochschulen im In- und
 Ausland;
-o) Entscheid über Art und Umfang der individuellen Leistungsvereinbarung
+k) Entscheid über Art und Umfang der individuellen Leistungsvereinbarung
 mit Dozierenden;
-p) Delegation von Aufgaben im Zusammenhang mit Verpflichtungen in allen
+l) Delegation von Aufgaben im Zusammenhang mit Verpflichtungen in allen
 Leistungsaufträgen;
-q) Urlaubsbewilligung von Dozierenden von bis zu zwei Monaten;
-r) Entscheid über die Gleichwertigkeit schweizerischer oder ausländischer
-Ausweise bei der Immatrikulation;
-s) Erlass von Verfügungen, soweit Gesetz 7 oder weitere darauf basierende
-Erlasse nichts anderes bestimmen.
-3
-Der Rektor oder die Rektorin erfüllt im Übrigen die Aufgaben, die nicht in
+m) Urlaubsbewilligung von Dozierenden von bis zu zwei Monaten;
+n) Entscheid über die Gleichwertigkeit schweizerischer oder ausländischer
+Ausweise bei der Immatrikulation.
+3 Die Rektorin oder der Rektor erfüllt im Übrigen alle Aufgaben, die nicht in
 den Verantwortungsbereich eines anderen Organs fallen.
-4 Der Rektor oder die Rektorin kann einzelne ihm oder ihr zugewiesene
+
+4
+
+Die Rektorin oder der Rektor kann einzelne ihr oder ihm zugewiesene
 Aufgaben und Befugnisse an Mitglieder des Rektorats delegieren und
 Dozierende zur Erfüllung von Aufgaben beiziehen.
+
 Aufsicht
-Art. 41.
-1 Der Rektor oder die Rektorin beaufsichtigt die übrigen Organe, soweit der
-Hochschulrat nicht diese Aufgabe wahrnimmt.
-
-3. Prorektorate
-
-Wahl
-Art. 42.
-1 Die Wahl der Prorektoren oder Prorektorinnen erfolgt durch den
-Hochschulrat. Der Konvent hat ein Vorschlagsrecht. Die Wiederwahl ist
-möglich.
-Aufgaben
 Art. 43.
-1 Die Prorektoren oder Prorektorinnen leiten die ihnen zugewiesenen
-Verantwortungsbereiche. Sie bilden zusammen mit den Abteilungsleitern oder
-Abteilungsleiterinnen die unter der Leitung des Rektors oder der Rektorin
-stehende erweiterte Schulleitung.
-2 Neben den Aufgaben aus dem Rektorat obliegen ihnen insbesondere:
-a) Vorbereitung und Einhaltung des Voranschlags für ihren
-Verantwortungsbereich;
-b) Erarbeitung der persönlichen Zielvereinbarung mit den Mitarbeitenden in
-den jährlichen Mitarbeitergesprächen. Bei Uneinigkeit entscheidet der
-Rektor oder die Rektorin;
-c) Sicherstellung des Qualitätsmanagements in ihrem
-Verantwortungsbereich;
-d) Koordination zwischen den Prorektoraten;
-e) Absprache mit den Abteilungsleitern oder Abteilungsleiterinnen in der
-erweiterten Schulleitung;
-f) Erstellung eines jährlichen Tätigkeitsberichts.
+1
+Die Rektorin oder der Rektor beaufsichtigt die übrigen Organe, soweit der
+Hochschulrat diese Aufgabe nicht wahrnimmt.
 
-4. Abteilungsleitungen
+3. Prorektorinnen und Prorektoren
 Wahl
 Art. 44.
 1
-Die Abteilungsleiter oder Abteilungsleiterinnen werden durch das Rektorat
-auf Vorschlag der Dozierenden der Abteilung für eine Amtsdauer von vier
-Jahren gewählt. Die Wiederwahl ist möglich.
-Aufgaben
+Die Wahl der Prorektorinnen oder Prorektoren erfolgt durch den
+Hochschulrat. Der Konvent kann Vorschläge einreichen. Die Wiederwahl ist
+möglich.
+Aufgaben Prorektorate Ausbildung
 Art. 45.
 1
-Die Abteilungsleiter oder Abteilungsleiterinnen leiten die in einer Abteilung
-zusammengefassten Studienbereiche und sind Mitglied der aus den
-Prorektoren oder Prorektorinnen und Abteilungsleitern oder
-Abteilungsleiterinnen bestehenden und unter der Leitung des Rektors oder der
-Rektorin stehenden erweiterten Schulleitung.
-2 Der Abteilungsleitung obliegt insbesondere:
-a) Organisation und Leitung der Abteilungskonferenz;
-b) wissenschaftliche und didaktische Weiterentwicklung der Studienbereiche;
+Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen
+Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
+a) Weiterentwicklung der Studiengänge in Zusammenarbeit mit den
+Studienbereichsleitungen, den Dozierenden und Studierenden;
+b) Stärkung des Praxisbezugs durch aktive Förderung der Verbindung
+zwischen der fachlichen, der fachdidaktischen und der berufspraktischen
+Ausbildung;
+c) Leitung der Prüfungskonferenzen;
+d) Pensenplanung und Vorbereitung von Neuanstellungen in Absprache mit
+den Studienbereichsleitungen und den anderen Prorektoraten;
+e) projektbezogene Zusammenarbeit mit den anderen Prorektoraten;
+f) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts
+im Verantwortungsbereich;
+g) Verantwortung für die jährliche persönliche Zielvereinbarung der
+unterstellten Mitarbeitenden;
+h) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
+i) Sicherstellung der Studienberatung für die Studiengänge im
+Verantwortungsbereich;
+j) Kooperation mit den Vertretungen der Studierenden;
+k) Organisation von kulturellen und gesellschaftlichen Aktivitäten und
+Repräsentation der Institution vor Ort.
+2
+Die Prorektorin oder der Prorektor kann einzelne ihm oder ihr zugewiesene
+Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
+Aufgaben Prorektorat Weiterbildung
+Art. 46.
+1 Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen
+Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
+a) Ausarbeitung und Umsetzung der Weiterbildungsstrategie gemäss Leitbild
+und Entwicklungsplan;
+b) Leitung der Regionalen Didaktischen Zentren (RDZ);
+c) Leitung der Bereichsleiterinnen und Bereichsleiter im Prorektorat
+Weiterbildung;
+d) Organisation der internen Weiterbildung des Personals der Hochschule;
+e) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
+f) pojektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit
+den Studienbereichsleitungen;
+g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts
+im Verantwortungsbereich;
+h) Verantwortung für die jährliche persönliche Zielvereinbarung der
+unterstellten Mitarbeitenden;
+i) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
+j) Vertretung des Bereichs Weiterbildung gegen aussen;
+k) Mitarbeit in interkantonalen und internationalen Organisationen der
+Weiterbildung und des Wissenstransfers.
+2 Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene
+Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
+Aufgaben Prorektorat Forschung, Entwicklung und Beratung
+Art. 47.
+1
+Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen
+Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
+a) Ausarbeitung und Umsetzung der Forschungsstrategie und des
+
+Betriebskonzepts;
+b) Leitung der Konferenz der Leiterinnen und Leiter der Institute;
+c) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen
+Mitarbeitenden;
+d) Vorbereitung neuer Projektanträge zuhanden des Beirats «Forschung,
+Entwicklung und Beratung»;
+e) projektbezogene Zusammenarbeit mit den anderen Prorektoraten;
+f) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts
+im Verantwortungsbereich;
+g) Verantwortung für die jährliche persönliche Zielvereinbarung der
+unterstellten Mitarbeitenden;
+h) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
+i) Vertretung des Kompetenzzentrums Forschung und Entwicklung gegen
+aussen;
+j) Mitarbeit in Forschungsorganisationen.
+2
+Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene
+Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
+
+4. Studienbereichsleitungen
+Wahl
+Art. 48.
+1 Die Studienbereichsleiterinnen oder Studienbereichsleiter werden durch das
+Rektorat für eine Amtsdauer von vier Jahren gewählt. Die Dozierenden des
+Studienbereichs können Vorschläge einreichen. Die Wiederwahl ist möglich.
+Aufgaben
+Art. 49.
+1 Die Studienbereichsleiterinnen oder Studienbereichsleiter leiten die in einem
+Studienbereich zusammengefassten Fachbereiche.
+2
+Der Studienbereichsleitung obliegt insbesondere:
+a) Organisation und Leitung der Studienbereichskonferenz;
+b) wissenschaftliche und didaktische Weiterentwicklung der Fachbereiche;
 c) Entwicklung von Angeboten und Projekten in den Leistungsbereichen
-«Ausbildung», «Weiterbildung» und «Forschung und Entwicklung» in
-Kooperation mit den Prorektoren oder Prorektorinnen oder in der
-erweiterten Schulleitung;
-d) Mitwirkung bei der Organisation der Prüfungen;
-e) Sicherstellung des Qualitätsmanagements in der Abteilung;
-f) Unterstützung der Personalauswahl und -entwicklung;
-g) Angebot von Dienstleistungen;
-h) Organisation von Foren, Tagungen und Kongressen.
-3 Die Abteilungen organisieren sich selbst.
+«Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und
+«Beratung» in Kooperation mit den Prorektorinnen oder Prorektoren;
+d) Sicherstellung des Qualitätsmanagements im Studienbereich;
+e) Mitwirkung bei der Personalauswahl und -entwicklung;
+f) Kooperation mit den Prorektoraten;
+g) Kooperation mit den Verantwortlichen der Berufspraktischen Ausbildung;
+h) Angebot von Dienstleistungen für die Prorektorate Forschung,
+Entwicklung und Beratung sowie Weiterbildung;
+i) Organisation von Foren, Tagungen und Kongressen.
+3
+Die Studienbereiche organisieren sich selbst.
 
 5. Konvent
 Zusammensetzung und Einberufung
-Art. 46.
-1 Dem Konvent gehören an:
-a) Rektor oder Rektorin;
+Art. 50.
+1
+Dem Konvent gehören an:
+a) Rektorin oder Rektor;
 b) hauptamtliche Dozierende;
 c) nebenamtliche Dozierende mit unbefristetem Lehrauftrag;
-d) ein Vertreter oder eine Vertreterin der nebenamtlichen Dozierenden mit
+d) zwei Vertreterinnen oder Vertreter der nebenamtlichen Dozierenden mit
 befristetem Lehrauftrag;
-e) ein Vertreter oder eine Vertreterin der wissenschaftlichen Mitarbeitenden;
-f) zwei Vertreter oder Vertreterinnen der Praktikumslehrpersonen;
-g) drei Vertreter oder Vertreterinnen der immatrikulierten Studierenden.
-2 Der Verwaltungsleiter oder die Verwaltungsleiterin nimmt mit beratender
-Stimme am Konvent teil.
-3 Der Rektor oder die Rektorin, bei Verhinderung ein von ihm oder ihr
-bezeichnetes Mitglied des Rektorats, führt den Vorsitz.
+e) zwei Vertreterinnen oder Vertreter des Mittelbaus;
+f) zwei Vertreterinnen oder Vertreter der Praktikumslehrpersonen;
+g) vier Vertreterinnen oder Vertreter der immatrikulierten Studierenden.
+2 Die Verwaltungsdirektorin oder der Verwaltungsdirektor nimmt mit
+beratender Stimme am Konvent teil.
+3
+Alle nebenamtlichen Dozierenden mit befristetem Lehrauftrag sind mit
+beratender Stimme zur Teilnahme am Konvent berechtigt.
 4
-Der Konvent wird einberufen:
-
-1. vom Rektor oder der Rektorin;
-2. von wenigstens drei Prorektoren oder Prorektorinnen;
-3. auf Antrag von wenigstens acht Konventsmitgliedern.
-
+Die Rektorin oder der Rektor, bei Verhinderung ein von ihr oder ihm
+bezeichnetes Mitglied des Rektorats mit Ausnahme der Konventsvertretung,
+führt den Vorsitz.
+5 Der Konvent wird einberufen:
+a) von der Rektorin oder vom Rektor;
+b) auf Antrag von wenigstens 20 Konventsmitgliedern.
 Aufgaben
-Art. 47.
+Art. 51.
 1 Dem Konvent obliegt insbesondere:
-a) Möglichkeit der selbständigen Antragstellung an den Hochschulrat in allen
-schulischen Belangen unter vorgängiger Orientierung des Rektorats;
-b) Stellungnahme zu Erlassentwürfen;
-c) Bestellung von Kommissionen;
-d) Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl des Rektors
-oder der Rektorin; der Prorektoren oder Prorektorinnen sowie der
+
+a) Stellungnahme zu Erlassentwürfen;
+b) Bestellung von Kommissionen;
+c) Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Rektorin
+oder des Rektors, der Prorektorinnen oder Prorektoren sowie der
 Vertretung der Dozierenden in der Rekurs- und der
 Disziplinarkommission;
-e) Mitsprache bei der Erarbeitung des Leitbildes und der
+d) Mitsprache bei der Erarbeitung des Leitbilds und der
 Umsetzungsmassnahmen;
-f) Stellungnahme zu Studienordnung und Studienplänen;
-g) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von
+e) Stellungnahme zu Studienordnung und Studienplänen;
+f) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von
 zwei Jahren mit der Möglichkeit der Wiederwahl.
+2
+Der Konvent hat die Möglichkeit, in allen schulischen Belangen Anträge an
+das Rektorat und/oder den Hochschulrat zu stellen.
+
+Konventsreglement
+Art. 52.
+1 Das Rektorat erlässt ein Konventsreglement, das die Arbeitsweise und
+Zuständigkeiten festlegt.
 
 6. Rekurskommission
 Zusammensetzung und Aufgaben
-Art. 48.
+Art. 53.
 1 Der Rekurskommission gehören an:
-a) Präsident oder Präsidentin;
+a) Präsidentin oder Präsident;
 b) drei hauptamtliche Dozierende;
-c) ein Angehöriger oder eine Angehörige der Studentenschaft.
-2 Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes
-Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets
-in ordentlicher Besetzung.
-3 Sie entscheidet in erster Instanz Rekurse gegen Verfügungen, die sich auf
-Studien- und Prüfungsvorschriften stützen 8. Das Verfahren richtet sich nach
-dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 19659.
-
-7. Disziplinarkommission
-Zusammensetzung und Aufgaben
-Art. 49.
-1 Der Disziplinarkommission gehören an:
-a) ein Präsident oder eine Präsidentin, der oder die weder zur Hochschule in
-einem Dienstverhältnis steht noch immatrikuliert ist;
-b) zwei hauptamtliche Dozierende;
-c) ein Angehöriger oder eine Angehörige der nebenamtlichen Dozierenden
-oder der wissenschaftlichen Mitarbeitenden;
-d) ein Angehöriger oder eine Angehörige der Studentenschaft.
+c) eine Angehörige oder ein Angehöriger der Studentenschaft.
 2
-Die Disziplinarkommission wird durch den Hochschulrat gewählt. Für jedes
+Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes
+Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets
+in ordentlicher Besetzung. Sie entscheidet in erster Instanz Rekurse gegen
+Verfügungen, die sich auf Studien- und Prüfungsvorschriften stützen8. Das
+Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege
+vom 16. Mai 19659.
+
+C. Verwaltungsdirektion
+Wahl
+Art. 54.
+1 Der Hochschulrat wählt die Verwaltungsdirektorin oder den
+Verwaltungsdirektor.
+Aufgaben
+Art. 55.
+1
+Die Verwaltungsdirektorin oder der Verwaltungsdirektor leitet die
+Hochschulverwaltung. Sie oder er unterstützt die Rektorin oder den Rektor
+sowie die Prorektorinnen oder Prorektoren in der operativen Führung der
+Hochschule.
+2 Ihr oder ihm obliegt insbesondere:
+a) Führung der Bereiche Finanzen und Controlling, Personalwesen,
+Marketing und Kommunikation, Corporate Services, Informatik sowie
+Logistik und Infrastruktur;
+b) Erarbeitung der Finanzpläne zuhanden des Hochschulrates;
+c) Vorbereitung des besonderen Leistungsauftrages zuhanden des
+Hochschulrates;
+d) Vorbereitung von Voranschlag, Rechnung und Geschäftsbericht zuhanden
+des Hochschulrates;
+e) Verantwortung für die jährliche persönliche Zielvereinbarung der
+unterstellten Mitarbeitenden;
+f) Sicherstellung des Controllings der Hochschule;
+g) Koordination des Auftretens der Hochschule in der Öffentlichkeit;
+h) Erarbeitung von konzeptionellen Fragen zuhanden der Rektorin oder des
+Rektors sowie der übergeordneten Hochschulbehörden;
+i) Gewährleistung eines reibungslosen Lehr-, Forschungs- und
+Weiterbildungsbetriebs;
+j) Wahl des übrigen Personals im Einvernehmen mit den zuständigen
+Mitgliedern des Rektorats.
+
+D. Dozentenschaft
+Angehörige
+Ar. 56.
+1 Der Dozentenschaft gehören an:
+a) hauptamtliche Dozierende;
+
+b) nebenamtliche Dozierende mit unbefristetem oder befristetem Lehrauftrag.
+Die Mitglieder der Dozentenschaft gehören einem Studienbereich an. Über
+die Zugehörigkeit zu mehreren Studienbereichen sowie in Zweifelsfällen
+entscheidet das Rektorat.
+3
+Neben ihrer Tätigkeit in Lehre und Forschung erfüllen die Mitglieder der
+Dozentenschaft weitere Aufgaben zugunsten der Hochschule. Sie wirken in
+der Selbstverwaltung mit.
+2
+
+Mitwirkung
+Art. 57.
+1
+Hauptamtliche Dozierende und nebenamtliche Dozierende mit
+unbefristetem Lehrauftrag gehören dem Konvent an.
+2 Nebenamtliche Dozierende mit befristetem Lehrauftrag sind mit zwei
+Mitgliedern im Konvent vertreten. Sie unterbreiten dem Rektorat einen
+Wahlvorschlag.
+
+E. Mittelbau
+Angehörige
+Art. 58.
+1
+Dem Mittelbau gehören an:
+a) wissenschaftliche Mitarbeitende der Hochschule, die nicht immatrikuliert
+sind;
+b) weitere Mitarbeitende in Leistungsbereichen der Hochschule10.
+Mitwirkung
+Art. 59.
+1 Der Mittelbau ist mit zwei Mitgliedern im Konvent vertreten. Er unterbreitet
+dem Rektorat einen Wahlvorschlag.
+
+F. Organisation der Studierenden
+Angehörige
+Art. 60.
+1 Der Organisation der Studierenden gehören die immatrikulierten
+Studierenden an.
+Mitwirkung in der Selbstverwaltung
+Art. 61.
+1 Die Studentenschaft wirkt als öffentlich-rechtliche Teilkörperschaft ohne
+eigene Rechtspersönlichkeit in der Hochschule mit.
+2
+In die Akademischen Organe der Hochschule nehmen die Vertreterinnen
+oder Vertreter der Studentenschaft gemäss Gesetz, Statut und weiteren
+Erlassen Einsitz. Die Körperschaft wählt ihre Vertreterinnen oder Vertreter
+selbst. Die Amtsdauer für diese beträgt ein Jahr und beginnt jeweils am
+1. Februar.
+3 Für die Vertretung in der Rekurs- und Disziplinarkommission unterbreitet
+sie dem Hochschulrat einen Wahlvorschlag.
+Organisation
+Art. 62.
+1
+Oberstes Organ der Studentenschaft ist die Gesamtheit der Mitglieder. Im
+Übrigen organisiert sich die Studentenschaft durch Statuten selbst.
+2
+Der Hochschulrat genehmigt die Statuten auf Antrag der Rektorin oder des
+Rektors nach Prüfung ihrer Rechtmässigkeit.
+Finanzen
+Art. 63.
+1 Die Studentenschaft kann Mitgliederbeiträge erheben. Für die Mitglieder
+bestehen keine weiteren finanziellen Verpflichtungen.
+2 Über Herkunft und Verwendung ihrer Mittel legt die Studentenschaft der
+Rektorin oder dem Rektor jährlich Rechenschaft ab.
+
+G. Finanzkontrolle
+Aufgabe
+Art. 64.
+1 Die kantonale Finanzkontrolle ist Kontrollstelle. Sie prüft insbesondere das
+Rechnungswesen.
+
+V. Disziplinarrecht
+
+Geltungsbereich
+Art. 65.
+1
+Teilnehmende an Lehrveranstaltungen gemäss Art. 26 und Bewerberinnen
+und Bewerber für die Zulassung zur Hochschule unterstehen dem
+Disziplinarrecht dieses Statuts.
+Disziplinarkommission
+Art. 66.
+1
+Die Disziplinarkommission spricht Recht in Disziplinarsachen.
+2 Der Disziplinarkommission gehören an:
+a) eine Präsidentin oder ein Präsident, die oder der weder zur Hochschule in
+einem Dienstverhältnis steht, noch immatrikuliert ist;
+b) zwei hauptamtliche Dozierende;
+c) eine Angehörige oder ein Angehöriger der nebenamtlichen Dozierenden
+oder der wissenschaftlichen Mitarbeitenden;
+d) eine Angehörige oder ein Angehöriger der Studentenschaft.
+3 Die Disziplinarkommission wird durch den Hochschulrat gewählt. Für jedes
 Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets
 in ordentlicher Besetzung.
-3
+4
 Die Disziplinarkommission entscheidet über Disziplinarmassnahmen bei
 schuldhaften Verstössen gegen die Ordnung der Hochschule.
+Disziplinarfehler
+Art. 67.
+1
+Disziplinarfehler sind schuldhafte Verstösse gegen die Ordnung an der
+Hochschule, insbesondere:
+a) Behinderung von Personen an der Erfüllung ihrer Aufgaben an der
+Hochschule;
+b) Stören von Veranstaltungen an der Hochschule;
+c) Unehrlichkeit an Prüfungen.
+Disziplinarmassnahmen
+Art. 68.
+1 Disziplinarmassnahmen sind:
+a) mündlicher Verweis;
+b) schriftlicher Verweis;
+c) Wegweisung aus einer Prüfung bei Unehrlichkeit;
+d) Geldleistung bis Fr. 3000.-;
+e) Androhung des Ausschlusses von Lehrveranstaltungen oder von der
+Hochschule;
+f) Ausschluss von Lehrveranstaltungen für das laufende und längstens das
+folgende Studienjahr;
+g) Ausschluss von der Hochschule für längstens drei Jahre.
+2 Disziplinarmassnahmen können verbunden werden.
+Disziplinarverfahren
+Art. 69.
+1
+Die Disziplinarkommission eröffnet auf Antrag der Rektorin oder des
+Rektors oder des Rektorats das Disziplinarverfahren und spricht
+Disziplinarmassnahmen aus.
+2 Sie kann auf eine Disziplinaruntersuchung verzichten, wenn der Tatbestand
+unbestritten ist und als Disziplinarmassnahme ein Verweis in Frage kommt.
 Einstellung, Fortsetzung und Wiederaufnahme
-Art. 50.
+Art. 70.
 1 Das Disziplinarverfahren wird eingestellt, wenn die davon Betroffenen nicht
 mehr Teilnehmende an Lehrveranstaltungen sind oder sich nicht mehr um die
 Zulassung zur Hochschule bewerben.
@@ -597,133 +806,66 @@ Zulassung zur Hochschule bewerben.
 wenn wichtige öffentliche oder private Interessen dies erfordern.
 3 Das Verfahren kann wieder aufgenommen werden, wenn die Betroffenen
 innerhalb von zwei Jahren mit der Hochschule wieder in Beziehung treten.
-
-C. Mittelbau
-Angehörige
-Art. 51.
-1 Dem Mittelbau gehören an:
-a) wissenschaftliche Mitarbeitende der Hochschule, die nicht immatrikuliert
-sind;
-b) Praktikumslehrkräfte, die einen befristeten Lehrauftrag erfüllen;
-c) weitere Mitarbeitende in Leistungsbereichen der Hochschule. 10
-
-Mitwirkung
-Art. 52.
-1 Der Mittelbau ist mit einem Mitglied im Konvent vertreten. Er macht dem
-Rektorat einen Wahlvorschlag.
-
-D. Studentenschaft
-Angehörige
-Art. 53.
-1
-Der Studentenschaft gehören die immatrikulierten Studierenden an.
-Mitwirkung in der Selbstverwaltung
-Art. 54.
-1 Die Studentenschaft wirkt als öffentlich-rechtliche Teilkörperschaft ohne
-eigene Rechtspersönlichkeit in der Hochschule mit.
-2
-In die Akademischen Organe der Hochschule nehmen die Vertreter oder die
-Vertreterinnen der Studentenschaft gemäss Gesetz, Statut und weiteren
-Erlassen Einsitz. Die Körperschaft wählt ihre Vertreter oder Vertreterinnen
-selbst. Die Amtsdauer für diese beträgt ein Jahr und beginnt jeweils am
-1. März.
-3 Für die Vertretung in der Rekurs- und Disziplinarkommission unterbreitet
-sie dem Hochschulrat einen Wahlvorschlag.
-Organisation
-Art. 55.
-1
-Oberstes Organ der Studentenschaft ist die Gesamtheit der Mitglieder. Im
-Übrigen organisiert sich die Studentenschaft selbst durch Statuten.
-2
-Der Hochschulrat genehmigt die Statuten auf Antrag des Rektors oder der
-Rektorin nach Prüfung ihrer Rechtmässigkeit.
-Finanzen
-Art. 56.
-1 Die Studentenschaft kann Mitgliederbeiträge erheben. Für die Mitglieder
-bestehen keine weiteren finanziellen Verpflichtungen.
-2
-Über Herkunft und Verwendung ihrer Mittel legt die Studentenschaft dem
-Rektor oder der Rektorin jährlich Rechenschaft ab.
-
-E. Hochschulverwaltung
-Grundsatz
-Art. 57.
-1 Die Hochschulverwaltung gewährleistet einen reibungslosen Lehr- und
-Forschungsbetrieb. Die Gesamtleitung untersteht dem Rektor oder der
-Rektorin.
-2 Der Hochschulrat wählt den Verwaltungsleiter oder die Verwaltungsleiterin.
-Verwaltungsleitung
-Art. 58.
-1
-Der Verwaltungsleiter oder die Verwaltungsleiterin leitet und organisiert die
-logistischen, finanziellen, technischen und informationstechnischen Belange
-der Hochschule und wählt das übrige Personal der Verwaltung.
-
-V. Institute und Kompetenzzentren
-Grundsatz
-Art. 59.
-1 Zweck und Aufgaben, Organisation sowie Herkunft und Verwendung der
-Betriebsmittel regelt für jedes Institut und jedes Kompetenzzentrum eine vom
-Hochschulrat erlassene Satzung.
-2 Der Hochschulrat kann Beiträge sprechen und diese mit Auflagen
-verbinden.
-Leitung
-Art. 60.
-1
-Die Leitung der Institute und Kompetenzzentren obliegt in der Regel
-hauptamtlichen Dozierenden und wird durch den Hochschulrat gewählt.
-2
-Die Satzung kann die Einsetzung eines Beirates oder einer konsultativen
-Kommission sowie eine eigene Rechnungslegung vorsehen.
-Finanzierung
-Art. 61.
-1 Institute erhalten ihre staatlichen Finanzierungsbeiträge im Rahmen des
-
-besonderen Leistungsauftrags der Hochschule11.
+Ergänzende Vorschriften
+Art. 71.
+1 Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des
+Disziplinargesetzes 11.
 
 VI. Schlussbestimmungen
-Beschwerdeinstanz
-Art. 62.
+Rekursverfahren
+
+Art. 72.
 1
-Der Hochschulrat ist Beschwerdeinstanz für alle Entscheide des Rektors
-oder der Rektorin sowie für Promotionsentscheide.
-2
-Für alle übrigen Entscheide ist der Rektor oder die Rektorin
-Beschwerdeinstanz.
+Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die
+Pädagogische Hochschule des Kantons St.Gallen vom 1. April 200612.
+Aufhebung bisherigen Rechts
+Art. 73.
+1
+Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember
+200313 wird aufgehoben.
 Vollzug
-Art. 63.
-1 Dieses Statut wird nach Genehmigung durch die Regierung rückwirkend ab
-1. Oktober 2003 angewendet.
+Art. 74.
+1
+Dieses Statut wird nach Genehmigung der Regierung ab 1. September 2007
+angewendet.
 Im Namen des Hochschulrates,
 Der Präsident:
-lic. iur. Hans Ulrich Stöckling
+lic. iur. Hans Ulrich Stöckling,
+Vorsteher des Erziehungsdepartementes
 Der Sekretär:
-Dr. Rolf Bereuter
+Dr. Rolf Bereuter,
+Leiter Amt für Hochschulen
 Die Regierung des Kantons St.Gallen
 erklärt:
-Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember
-2003 wird nach Art. 8 Abs. 2 Bst. b des Gesetzes über die Pädagogische
-Hochschule Rorschach vom 17. Juni 199912 genehmigt.
-St.Gallen, 30. März 2004
-Der Präsident der Regierung:
-lic. iur. Hans Ulrich Stöckling
+Das Statut der Pädagogischen Hochschule des Kantons St.Gallen vom
+16. August 2007 wird nach Art. 8 Abs. 2 Bst. b des Gesetzes über die
+Pädagogische Hochschule des Kantons St.Gallen vom 1. April 200614
+genehmigt.
+St.Gallen, 18. September 2007
+Die Präsidentin der Regierung:
+lic. phil. Kathrin Hilber
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
-1 Von der Regierung genehmigt am 30. März 2004; in Vollzug ab
-1. Oktober 2003.
-2 sGS 216.1.
-3 sGS 951.1.
-4 Art. 1 ff. und 7 f. des G über die Pädagogische Hochschule Rorschach
-(sGS 216.1). Der allgemeine Leistungsauftrag, soweit er sich nicht aus dem
-Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag
-wird von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
-5 sGS 216.1.
-6 sGS 216.1.
-7 sGS 216.1.
-8 Art. 27 des G über die Pädagogische Hochschule Rorschach (sGS 216.1).
+1 Von der Regierung genehmigt am 18. September 2007; im Amtsblatt
+veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab
+1. September 2007.
+2 sGS 216.0.
+3 Art. 1 des Gesetzes über die Pädagogische Hochschule des Kantons
+St.Gallen (sGS 216.0).
+4 sGS 951.1.
+5 Art. 1 ff. und 7 f. des GPHSG, sGS 216.0. Der allgemeine
+Leistungsauftrag, soweit er sich nicht aus dem Gesetz ergibt, wird vom
+Kantonsrat erteilt. Der besondere Leistungsauftrag wird von der Regierung
+erteilt und vom Kantonsrat zur Kenntnis genommen.
+6 sGS 216.0.
+7 sGS 216.0.
+8 Art. 27 des G über die Pädagogische Hochschule des Kantons St.Gallen,
+sGS 216.0.
 9 sGS 951.1.
 10 Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung»,
 «Forschung und Entwicklung» und «Dienstleistungen».
-11 Art. 11 des G über die Pädagogische Hochschule Rorschach (sGS 216.1).
-12 sGS 216.1.
+11 sGS 161.3.
+12 sGS 216.0.
+13 nGS 39-56 (sGS 216.15).
+14 sGS 216.0.
