@@ -4,8 +4,8 @@ sr: "811.112.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/682"
 title: "Ordonnance du DFI du 21 octobre 2004 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens en médecine vétérinaire"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20041101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examens en médecine vétérinaire
-du 21 octobre 2004 (Etat le 2 novembre 2004)
+du 21 octobre 2004 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -242,19 +242,16 @@ b.
 
 deuxième et troisième années regroupées: 18 contrôles en tout;
 
-c.
+c.1 quatrième année: sept contrôles;
+d.2 cinquième année: trois contrôles.
+Art. 83
 
-quatrième année: neuf contrôles;
+Système de crédits d’études
 
-d.
-
-cinquième année: six contrôles.
-
-Art. 8
-
-Système de crédits d’études et promotion
-
-Les prestations des étudiants sont évaluées selon un système de crédits d’études correspondant au système européen d’unités capitalisables transférables (ECTS).
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de
+crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle
+nationale.
 Art. 9
 
 Examinateurs, notation
@@ -293,7 +290,23 @@ la seconde, qui a lieu après communication des résultats de la première sessi
 suivantes à la date fixée par les Facultés. Sont réservées les dispositions des art. 40 à
 42 OPMéd concernant la renonciation à l’examen, l’empêchement, la suspension de
 l’examen et la renonciation à poursuivre l’examen.
+
+1
+2
+3
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4337).
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4337).
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4337).
+
+Expérimentation d’un modèle spécial d’enseignement et d’examens
+en médecine vétérinaire
+
 Art. 11
+
+811.112.41
 
 Communication des résultats des contrôles
 
@@ -303,14 +316,7 @@ respondant.
 2 Une fois les examens achevés, le président local communique aux étudiants, par
 
 voie de décision, le résultat général des contrôles effectués pendant l’année.
-4
-
-Expérimentation d’un modèle spécial d’enseignement et d’examens
-en médecine vétérinaire
-
 Art. 12
-
-811.112.41
 
 Répétitions
 
@@ -373,28 +379,24 @@ troisième année d’études
 
 690.–
 
-d.
+5
 
-quatrième année d’études
+811.112.41
 
-670.–
+Professions sanitaires
 
-e.
+d.4 quatrième année d’études
 
-cinquième année d’études
+550.–
 
-360.–
+e.5 cinquième année d’études
+
+220.–
 
 2 Les taxes font l’objet d’une réduction proportionnelle en cas de répétition d’une
 
 épreuve.
-
-5
-
-811.112.41
 Art. 15
-
-Professions sanitaires
 
 Indemnisation des praticiens libéraux
 
@@ -423,6 +425,15 @@ Art. 17
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+4
+5
+2
+3
+4
+
+6
+
 a.
 
 l’ordonnance du 1er novembre 1999 concernant l’expérimentation d’un
@@ -434,17 +445,22 @@ b.
 l’ordonnance du 3 septembre 2003 sur l’expérimentation d’un modèle spécial d’enseignement et d’examens en première année d’études aux Facultés
 de médecine vétérinaire des Universités de Berne et de Zurich4.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4337).
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4337).
+RS 811.112.11
+[RO 1999 2870, 2002 3652 annexe ch. 4]
+[RO 2003 3393]
+
+Expérimentation d’un modèle spécial d’enseignement et d’examens
+en médecine vétérinaire
+
 Art. 18
+
+811.112.41
 
 Dispositions transitoires
 
 1 Le cursus Vetsuisse s’applique aux étudiants:
-
-2
-3
-4
-
-6
 
 a.
 
@@ -461,15 +477,6 @@ de quatrième année à partir de l’année 2006/2007;
 d.
 
 de cinquième année à partir de l’année 2007/2008.
-
-RS 811.112.11
-[RO 1999 2870, 2002 3652 annexe ch. 4]
-[RO 2003 3393]
-
-Expérimentation d’un modèle spécial d’enseignement et d’examens
-en médecine vétérinaire
-
-811.112.41
 
 2 Les dispositions suivantes sont applicables au siège d’examens de Berne:
 
@@ -502,6 +509,9 @@ trois tentatives.
 dispositions suivantes sont applicables au siège d’examens de Zurich en
 matière de prise en compte, par le cursus Vetsuisse, des examens selon l’ordonnance
 du 19 novembre 1980 concernant les examens de médecin-vétérinaire5:
+
+5
+
 a.
 
 la décision de la prise en compte, dans le cursus Vetsuisse, de la réussite au
@@ -514,7 +524,14 @@ les étudiants qui ont réussi le second examen propédeutique terminent leurs
 études selon le droit actuel. La première partie de l’examen final selon le
 droit actuel aura lieu pour la dernière fois en 2007, la seconde en 2008;
 
+RS 811.112.4
+
+7
+
+811.112.41
 c.
+
+Professions sanitaires
 
 les étudiants qui, d’ici à la fin 2004, n’ont pas réussi le second examen propédeutique selon le droit actuel mais n’en sont pas définitivement exclus
 entrent en deuxième année du cursus Vetsuisse et passent tous les contrôles
@@ -532,14 +549,5 @@ Art. 19
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2004.
-5
-
-RS 811.112.4
-
-7
-
-811.112.41
 
 8
-
-Professions sanitaires

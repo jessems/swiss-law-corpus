@@ -4,8 +4,8 @@ sr: "811.112.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/682"
 title: "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für Veterinärmedizin"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20041101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells für Veterinärmedizin
-vom 21. Oktober 2004 (Stand am 2. November 2004)
+vom 21. Oktober 2004 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -76,10 +76,10 @@ Kern- und Mantelstudium
 2 Das Kernstudium umfasst die für sämtliche Studierenden obligatorischen Ausbil-
 
 dungsveranstaltungen.
-3 Das Mantelstudium umfasst diejenigen Ausbildungsveranstaltungen , aus denen
+3 Das Mantelstudium umfasst diejenigen Ausbildungsveranstaltungen, aus denen die
 
-die Studierenden eine gewisse Anzahl auswählen müssen Wahlpflichtfächer) sowie
-die freien Wahlfächer.
+Studierenden eine gewisse Anzahl auswählen müssen Wahlpflichtfächer) sowie die
+freien Wahlfächer.
 
 3. Abschnitt: Prüfungsordnung
 Art. 4
@@ -88,9 +88,6 @@ Information der Studierenden
 
 Die Fakultäten geben den Studierenden zu Beginn des Studienjahres schriftlich
 bekannt:
-
-2
-
 a.
 
 eine Übersicht über die für die Einzelprüfungen massgebenden Lerninhalte;
@@ -129,12 +126,7 @@ i.
 
 die Gewichtung der in einer Einzelprüfung enthaltenen Teilprüfungen.
 
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-für Veterinärmedizin
-
 Art. 5
-
-811.112.41
 
 Zulassung zu den Leistungskontrollen
 
@@ -142,8 +134,15 @@ Zulassung zu den Leistungskontrollen
 
 a.
 
+2
+
 die Ausbildungsveranstaltungen des Kernstudiums und die vorgeschriebene
 Anzahl Fächer aus dem Mantelstudium besucht hat;
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+für Veterinärmedizin
+
+811.112.41
 
 b.
 
@@ -210,13 +209,7 @@ ist.
 2 Im Lernbericht berichten die Studierenden in Form einer strukturierten Berichter-
 
 stattung über eigene Lernerfahrungen, die sie in einem von den Fakultäten bezeichneten Modul erworben haben.
-
-3
-
-811.112.41
 Art. 7
-
-Medizinalpersonen
 
 Anzahl Leistungskontrollen
 
@@ -228,21 +221,20 @@ erstes Studienjahr: fünf Kontrollen;
 b.
 
 zweites und drittes Studienjahr zusammengefasst: achtzehn Kontrollen;
+3
 
-c.
+811.112.41
 
-viertes Studienjahr: neun Kontrollen;
+Medizinalpersonen
 
-d.
+c.2 viertes Studienjahr: sieben Kontrollen;
+d.3 fünftes Studienjahr: drei Kontrollen.
+Art. 84
 
-fünftes Studienjahr: sechs Kontrollen.
-
-Art. 8
-
-Kreditpunktesystem und Promotion
+Kreditpunktesystem
 
 Die Leistungen der Studierenden werden mit einem Kreditpunktesystem bewertet,
-das dem Europäischen Kreditpunktesystem (ECTS) entspricht.
+das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 Art. 9
 
 Examinatorinnen und Examinatoren, Bewertung
@@ -282,21 +274,29 @@ jedoch vor Beginn des zweiten Studienjahres.
 
 dem von der Fakultät verbindlich vorgegebenen Termin ablegen. Vorbehalten bleiben die Bestimmungen der Artikel 40–42 AMV über Rücktritt, Verhinderung,
 Unterbruch oder Abbruch von Prüfungen.
-
-4
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-für Veterinärmedizin
-
 Art. 11
-
-811.112.41
 
 Bekanntgabe der Ergebnisse der Leistungskontrollen
 
 1 Die Fakultäten teilen der jeweiligen Ortspräsidentin oder dem jeweiligen Ortsprä-
 
 sidenten das Ergebnis der einzelnen Leistungskontrollen mit.
+
+2
+3
+4
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4337).
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4337).
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4337).
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+für Veterinärmedizin
+
+811.112.41
+
 2 Die Ortspräsidentin oder der Ortspräsident teilt das Gesamtergebnis der Leistungs-
 
 kontrollen eines Studienjahres den Studierenden nach Abschluss der Prüfungen
@@ -360,34 +360,37 @@ drittes Studienjahr
 
 690.–
 
-d.
+d.5 viertes Studienjahr
 
-viertes Studienjahr
-
-670.–
-
-e.
+550.–
 
 fünftes Studienjahr
 
-360.–
+220.–
 
-5
-
-811.112.41
-
-Medizinalpersonen
+e.6
 
 2 Für die Wiederholung einer Einzelprüfung werden die Gebühren anteilsmässig
 
 reduziert.
+5
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4337).
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4337).
+
+5
+
+811.112.41
 Art. 15
+
+Medizinalpersonen
 
 Entschädigung für Freipraktizierende
 
 Frei praktizierende Tierärztinnen und Tierärzte erhalten für die Mitwirkung bei
 Leistungskontrollen nach dieser Verordnung auf die Entschädigungsansätze, die in
-den Artikeln 7 und 11 der Verordnung vom 12. November 19842 über Gebühren und
+den Artikeln 7 und 11 der Verordnung vom 12. November 19847 über Gebühren und
 Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen
 Zuschlag von 200 Prozent.
 
@@ -406,13 +409,13 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 a.
 
-Verordnung vom 1. November 19993 über die Erprobung eines besonderen
+Verordnung vom 1. November 19998 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells an der veterinär-medizinischen Fakultät
 der Universität Bern;
 
 b.
 
-Verordnung vom 3. September 20034 über die Erprobung eines besonderen
+Verordnung vom 3. September 20039 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells an den veterinärmedizinischen Fakultäten der Universitäten Bern und Zürich.
 
 Art. 18
@@ -421,9 +424,9 @@ Art. 18
 
 1 Der Vetsuisse-Studiengang gilt für Studierende:
 
-2
-3
-4
+7
+8
+9
 
 6
 
@@ -477,7 +480,7 @@ Recht. Dafür stehen ihnen drei Versuche offen.
 
 3 Für den Prüfungssitz Zürich gilt betreffend den Übergang von den Prüfungen nach
 
-der Verordnung vom 19. November 19805 über die Prüfungen für Tierärzte auf den
+der Verordnung vom 19. November 198010 über die Prüfungen für Tierärzte auf den
 Vetsuisse-Studiengang:
 a.
 
@@ -507,7 +510,7 @@ des Studienprogramms und der Prüfungsordnung die durch diese
 Verordnung bewirkt werden, sind den Studierenden spätestens auf den Beginn des
 entsprechenden Studienjahres bekannt zu geben.
 
-5
+10
 
 SR 811.112.4
 
