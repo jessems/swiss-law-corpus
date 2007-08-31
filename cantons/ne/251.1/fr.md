@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Code de procédure civile"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60148/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/60149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Code de procédure civile (CPCN)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 mai 1988, et de la commission
@@ -4968,23 +4968,25 @@ Assistance de la
 force publique
 a) principe
 
-Art. 453 1Le greffe commis à l'exécution du jugement peut demander
+Art. 45348) 1Le greffe commis à l'exécution du jugement peut demander
 l'assistance de la force publique.
 2
 
 S'il estime cette demande justifiée, le juge qui a rendu l'ordonnance requiert
-l'intervention de la police cantonale, après en avoir informé le Conseil d'Etat.
+l'intervention de la police neuchâteloise, après en avoir informé le Conseil
+d'Etat.
 3
 
-La réquisition est adressée par écrit au commandant de la police cantonale.
-Elle indique notamment la nature du jugement à exécuter, la personne contre
-laquelle l'exécution est requise et le lieu où elle doit s'opérer, ainsi que les
-circonstances qui rendent nécessaire l'intervention de la force publique.
+La réquisition est adressée par écrit au commandant de la police
+neuchâteloise. Elle indique notamment la nature du jugement à exécuter, la
+personne contre laquelle l'exécution est requise et le lieu où elle doit s'opérer,
+ainsi que les circonstances qui rendent nécessaire l'intervention de la force
+publique.
 b) modalités
 
-Art. 454 Les modalités de l'exécution sont arrêtées, sous l'autorité du juge,
+Art. 45449) Les modalités de l'exécution sont arrêtées, sous l'autorité du juge,
 par le greffe commis à l'exécution, en collaboration avec les agents de la
-police cantonale chargés de lui prêter assistance et, le cas échéant, les
+police neuchâteloise chargés de lui prêter assistance et, le cas échéant, les
 services cantonaux concernés ainsi que l'autorité communale compétente.
 
 Procès-verbal
@@ -5000,6 +5002,17 @@ Contestations
 Art. 457 En cas de contestation au sujet de l'exécution, le juge qui a rendu
 l'ordonnance statue en la forme incidente.
 
+47)
+
+RS 291
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+49)
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+48)
+
+59
+
+251.1
 CHAPITRE 2
 Des scellés et de l'inventaire
 Dispositions
@@ -5009,13 +5022,7 @@ a) en général
 Art. 458 Dans les cas prévus par la loi, le président du tribunal de district
 charge le greffier, d'office ou sur requête, de procéder à l'apposition des
 scellés et à l'inventaire.
-47)
 
-RS 291
-
-59
-
-251.1
 b) présence des
 intéressés
 
@@ -5102,18 +5109,18 @@ portés à l'inventaire en un seul article.
 
 Les objets analogues ou de même nature doivent, autant que possible, être
 classés ensemble.
+60
+
+251.1
 4
 
 Les immeubles sont portés à l'inventaire avec leur désignation cadastrale et
 l'indication des récoltes, s'il y a lieu.
 c) experts
 
-60
-
 Art. 468 Pour estimer la valeur des biens à inventorier, le greffier peut
 requérir l'avis d'experts.
 
-251.1
 d) revendications
 
 Art. 469 1Les objets à revendiquer et qui se trouvent en mains tierces sont
@@ -5184,6 +5191,9 @@ ordinaires de compétence et de procédure.
 
 L'action doit toutefois être introduite dans le délai fixé par le président du
 tribunal de district.
+61
+
+251.1
 3
 
 A défaut, celui qui invoque le droit contesté est réputé y avoir renoncé.
@@ -5193,9 +5203,6 @@ Effets
 Art. 477 Les contestations qui s'élèvent dans le cours du partage
 n'interrompent que les opérations qui dépendent de ces contestations.
 
-61
-
-251.1
 Section 2: De la vente des biens indivis
 Principe
 
@@ -5217,7 +5224,7 @@ CHAPITRE 4
 De la vente par enchères publiques
 Immeubles
 
-Art. 48048) Les ventes d'immeubles par enchères publiques sont faites par un
+Art. 48050) Les ventes d'immeubles par enchères publiques sont faites par un
 notaire du canton.
 
 Biens mobiliers
@@ -5277,6 +5284,14 @@ requiert, au besoin, la force publique.
 
 Le commissaire crie les offres faites et les répète dans un laps de temps qui
 permette au public du surenchérir. L'objet est adjugé au plus offrant.
+
+50)
+
+62
+
+Teneur selon L du 26 août 1996 (FO 1996 No 66)
+
+251.1
 3
 
 Toute adjudication contestée est annulée; l'objet est immédiatement remis
@@ -5285,13 +5300,7 @@ h) procès-verbal
 
 Art. 486 1Le greffier tient le rôle des adjudications; la désignation des objets
 doit être précise.
-48)
 
-62
-
-Teneur selon L du 26 août 1996 (FO 1996 No 66)
-
-251.1
 i) paiement du
 prix
 
@@ -5370,16 +5379,15 @@ d'Etat
 Art. 493 La chancellerie d'Etat légalise la signature des fonctionnaires et des
 officiers publics.
 
+63
+
+251.1
 Registre spécial
 
 Art. 494 1Les visas et les légalisations sont consignés par les fonctionnaires
 compétents dans un registre spécial contenant les rubriques suivantes:
 a) un numéro d'ordre;
 b) la nature de la pièce présentée;
-
-63
-
-251.1
 c) l'identité de la personne dont la signature est légalisée;
 d) la mention du blanc-seing, si la signature a été apposée en cette forme;
 e) la date du visa ou de la légalisation.
@@ -5429,42 +5437,40 @@ protection de la
 personnalité
 
 Art. 500 L'article 31, alinéa 2, de la loi sur la protection de la personnalité, du
-14 décembre 198249) est modifié comme il suit:
-Art. 3150)
+14 décembre 198251) est modifié comme il suit:
+Art. 3152)
 
+51)
+52)
+
+64
+
+RSN 150.30
+Texte inséré dans ladite L
+
+251.1
 Loi sur la
 procédure et la
 juridiction
 administratives
 
 Art. 501 Les articles 4, alinéa 2, 12, alinéa 3, 20, 51, alinéa 2, et 53, alinéa 1,
-de la loi sur la procédure et la juridiction administratives, du 27 juin 197951)
+de la loi sur la procédure et la juridiction administratives, du 27 juin 197953)
 sont modifiés comme il suit:
+Art. 454)
+Art. 1255)
+Art. 2056)
+Art. 5157)
+Art. 5358)
 
-49)
-
-RSN 150.30
-Texte inséré dans ladite L
-51)
-RSN 152.130
-50)
-
-64
-
-251.1
-Art. 452)
-Art. 1253)
-Art. 2054)
-Art. 5155)
-Art. 5356)
 Loi d'organisation
 judiciaire
 neuchâteloise
 
 Art. 502 Les articles 9, alinéas 2 et 3, et 10, alinéa 2, de la loi d'organisation
-judiciaire neuchâteloise, du 27 juin 197957), sont modifiés comme il suit:
-Art. 958)
-Art. 1059)
+judiciaire neuchâteloise, du 27 juin 197959), sont modifiés comme il suit:
+Art. 960)
+Art. 1061)
 
 Loi sur la
 nomination et la
@@ -5472,11 +5478,11 @@ juridiction
 des prud'hommes
 
 Art. 503 Les articles 14, 20, alinéa 1 et 23, alinéa 2, de la loi sur la
-nomination et la juridiction des prud'hommes, du 23 mai 195160), sont modifiés
+nomination et la juridiction des prud'hommes, du 23 mai 195162), sont modifiés
 comme il suit:
-Art. 1461)
-Art. 2062)
-Art. 2363)
+Art. 1463)
+Art. 2064)
+Art. 2365)
 
 Loi sur le
 recouvrement et
@@ -5485,65 +5491,66 @@ contributions
 d'entretien
 
 Art. 504 L'article 3 de la loi sur le recouvrement et l'avance des contributions
-d'entretien, du 19 juin 197864), est complété par l'alinéa 2 suivant:
+d'entretien, du 19 juin 197866), est complété par l'alinéa 2 suivant:
 
 Code pénal
 neuchâtelois
 
-Art. 505 Le code pénal neuchâtelois, du 20 novembre 194066), est complété
+Art. 505 Le code pénal neuchâtelois, du 20 novembre 194068), est complété
 par l'article 36a suivant:
 
-Art. 365)
+Art. 367)
 
-Art. 36a67)
+Art. 36a69)
 
 Infractions en
 matière d'enchères
 
-CHAPITRE 2
-Abrogation du droit antérieur
-Art. 506 Sont abrogés dès l'entrée en vigueur du présent code:
+53)
 
-52)
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-54)
+RSN 152.130
 Texte inséré dans ladite L
 55)
 Texte inséré dans ladite L
 56)
 Texte inséré dans ladite L
 57)
-RSN 161.1
+Texte inséré dans ladite L
 58)
 Texte inséré dans ladite L
 59)
-Texte inséré dans ladite L
+RSN 161.1
 60)
-RSN 162.221
+Texte inséré dans ladite L
 61)
 Texte inséré dans ladite L
 62)
-Texte inséré dans ladite L
+RSN 162.221
 63)
 Texte inséré dans ladite L
 64)
-RSN 213.221
+Texte inséré dans ladite L
 65)
 Texte inséré dans ladite L
 66)
-RSN 312.0
+RSN 213.221
 67)
+Texte inséré dans ladite L
+68)
+RSN 312.0
+69)
 Texte inséré dans ledit code
-53)
+54)
 
 65
 
 251.1
-a) le code de procédure civile, du 7 avril 192568);
+CHAPITRE 2
+Abrogation du droit antérieur
+Art. 506 Sont abrogés dès l'entrée en vigueur du présent code:
+a) le code de procédure civile, du 7 avril 192570);
 b) l'article 2, chiffre 23, de la loi concernant l'introduction du code civil suisse,
-du 22 mars 191069);
+du 22 mars 191071);
 c) toutes dispositions contraires.
 
 CHAPITRE 3
@@ -5570,7 +5577,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 2 décembre 1991.
 L'entrée en vigueur est fixée au 1er avril 1992.
 
-Dispositions finales à la modification du 17 novembre 199970)
+Dispositions finales à la modification du 17 novembre 199972)
 1. Les procès en divorce pendants devant les juridictions du canton sont
 soumis au nouveau droit dès son entrée en vigueur.
 2. Les parties peuvent présenter de nouvelles conclusions sur les questions
@@ -5579,13 +5586,13 @@ touchées par la modification du droit fédéral.
 pour autant qu'ils n'aient pas de lien matériel si étroit avec des questions
 encore ouvertes qu'ils justifient une appréciation globale.
 
-68)
+70)
 
 RLN I 474
 RSN 211.1
-70)
+72)
 FO 1999 N° 92
-69)
+71)
 
 66
 
