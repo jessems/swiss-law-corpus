@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 27. Dezember 2006)
+vom 24. März 1995 (Stand am 1. September 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -72,7 +72,8 @@ Kredit
 
 e.
 
-öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an Inhaber von Aktien
+öffentliche Kaufangebote: Angebote zum Kauf oder zum Tausch von
+Aktien, Partizipations- oder Genussscheinen oder von anderen Beteiligungspapieren (Beteiligungspapiere), die sich öffentlich an Inhaber von Aktien
 oder anderer Beteiligungspapiere von den schweizerischen Gesellschaften
 richten, deren Beteiligungspapiere mindestens teilweise an einer Börse in der
 Schweiz kotiert sind.
@@ -169,9 +170,26 @@ Zulassung von Effekten
 fest, welche Informationen für die Beurteilung der Eigenschaften der Effekten und
 der Qualität des Emittenten durch die Anleger nötig sind.
 3 Es trägt international anerkannten Standards Rechnung.
+3bis Es macht die Zulassung von Beteiligungspapieren und Anleihensobligationen
+davon abhängig, dass die Artikel 7 und 8 des Revisionsaufsichtsgesetzes vom
+16. Dezember 20054 eingehalten werden.5
 4 Die Börse erteilt die Zulassung, wenn die Bedingungen des Reglements erfüllt
 
 sind.
+
+4
+5
+
+SR 221.302
+Eingefügt durch Anhang Ziff. 2 des Revisionsaufsichtsgesetzes vom 16. Dez. 2005,
+in Kraft seit 1. Sept. 2007 (SR 221.302).
+
+3
+
+954.1
+
+Kredit
+
 Art. 9
 
 Beschwerdeinstanz
@@ -182,13 +200,6 @@ der Zulassung eines Effektenhändlers oder der Effektenzulassung sowie bei Aussc
 2 Die Organisationsstruktur, die Verfahrensvorschriften und die Ernennung der Mit-
 
 glieder bedürfen der Genehmigung durch die Aufsichtsbehörde.
-
-3
-
-954.1
-
-Kredit
-
 3 Vorbehalten bleibt, nach Durchführung des Beschwerdeverfahrens, die Klage beim
 
 Zivilrichter.
@@ -232,19 +243,13 @@ Schweiz tätig werden wollen, hier aber weder einen Sitz noch eine Zweigniederla
 5 Ist ein Effektenhändler Teil einer Finanzgruppe oder eines Finanzkonglomerates,
 
 so gelten die Bewilligungsvoraussetzungen des Bankengesetzes vom 8. November
-19344 über Finanzgruppen und Finanzkonglomerate sinngemäss.5
+19346 über Finanzgruppen und Finanzkonglomerate sinngemäss.7
 6 Verändern sich die Bewilligungsvoraussetzungen nachträglich, so ist für die Wei-
 
 terführung der Geschäftstätigkeit die Genehmigung der Aufsichtsbehörde einzuholen.
-7 Der
 
-Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des
-Geschäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
-Personen und Personengesellschaften verwendet werden, die eine Bewilligung der
-Aufsichtsbehörde als Effektenhändler erhalten haben.
-
-4
-5
+6
+7
 
 4
 
@@ -256,13 +261,19 @@ Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
 
 Börsengesetz
 
-Art. 10bis 6
+7 Der
+
+Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des
+Geschäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
+Personen und Personengesellschaften verwendet werden, die eine Bewilligung der
+Aufsichtsbehörde als Effektenhändler erhalten haben.
+Art. 10bis 8
 
 Zahlungs- und Effektenabwicklungssysteme
 
 1 Die Aufsichtsbehörde kann den Betreiber eines Systems nach Artikel 19 des Natio-
 
-nalbankgesetzes vom 3. Oktober 20037 dem Börsengesetz unterstellen und ihm eine
+nalbankgesetzes vom 3. Oktober 20039 dem Börsengesetz unterstellen und ihm eine
 Effektenhandelsbewilligung erteilen.
 2 Sie erteilt die Effektenhandelsbewilligung nur unter der Bedingung, dass sowohl
 
@@ -305,17 +316,9 @@ Eigenmittel
 2 Der Bundesrat legt den Mindestbetrag an Eigenmitteln fest und berücksichtigt
 
 dabei die Risiken, die mit der Tätigkeit der Effektenhändler, einschliesslich der Ausserbilanzgeschäfte, verbunden sind. Er bestimmt, inwieweit auch Banken über diesen Mindestbetrag verfügen müssen.
-Art. 13
 
-Risikoverteilung
-
-1 Der Effektenhändler muss seine Risiken angemessen verteilen.
-2 Der Bundesrat legt die Grenzen und die zur Abdeckung notwendigen Eigenmittel-
-
-zuschläge fest und bestimmt, inwieweit sie auf Banken anwendbar sind.
-
-6
-7
+8
+9
 
 Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
 seit 1. Mai 2004 (SR 951.11).
@@ -324,14 +327,22 @@ SR 951.11
 5
 
 954.1
-Art. 14
+Art. 13
 
 Kredit
 
+Risikoverteilung
+
+1 Der Effektenhändler muss seine Risiken angemessen verteilen.
+2 Der Bundesrat legt die Grenzen und die zur Abdeckung notwendigen Eigenmittel-
+
+zuschläge fest und bestimmt, inwieweit sie auf Banken anwendbar sind.
+Art. 14
+
 Konsolidierung
 
-Die Vorschriften des Bankengesetzes vom 8. November 19348 über Finanzgruppen
-und Finanzkonglomerate gelten sinngemäss.9
+Die Vorschriften des Bankengesetzes vom 8. November 193410 über Finanzgruppen
+und Finanzkonglomerate gelten sinngemäss.11
 Art. 15
 
 Journalführungs- und Meldepflichten
@@ -369,22 +380,11 @@ Anhang, die Erstellung und Veröffentlichung von Zwischenergebnissen und -bilanz
 4 Für
 
 Banken gelten die Bestimmungen des Bankengesetzes vom 8. November
-193410.
+193412.
 
-Art. 17
-
-Revision
-
-1 Der Effektenhändler ist verpflichtet, seine Tätigkeit einmal jährlich durch eine
-
-anerkannte Revisionsstelle prüfen zu lassen. Diese führt auch unangemeldete Zwischenrevisionen durch.
-2 Er muss der Revisionsstelle Einsicht in alle Unterlagen gewähren und alle Auf-
-
-schlüsse erteilen, die sie zur Erfüllung der Prüfungspflicht benötigt.
-3 Der Effektenhändler trägt die Kosten der Revision.
-8
-9
 10
+11
+12
 
 6
 
@@ -397,13 +397,25 @@ SR 952.0
 
 Börsengesetz
 
+Art. 17
+
+Revision
+
+1 Der Effektenhändler ist verpflichtet, seine Tätigkeit einmal jährlich durch eine
+
+anerkannte Revisionsstelle prüfen zu lassen. Diese führt auch unangemeldete Zwischenrevisionen durch.
+2 Er muss der Revisionsstelle Einsicht in alle Unterlagen gewähren und alle Auf-
+
+schlüsse erteilen, die sie zur Erfüllung der Prüfungspflicht benötigt.
+3 Der Effektenhändler trägt die Kosten der Revision.
+
 Art. 18
 
 Revisionsstelle
 
 1 Mit der Revision können die anerkannten Revisionsstellen für Banken sowie Treu-
 
-handgesellschaften, die von der Aufsichtsbehörde als Revisionsstellen für Effektenhändler anerkannt sind, beauftragt werden. Die Verordnung11 bestimmt die Voraussetzungen der Anerkennung.
+handgesellschaften, die von der Aufsichtsbehörde als Revisionsstellen für Effektenhändler anerkannt sind, beauftragt werden. Die Verordnung13 bestimmt die Voraussetzungen der Anerkennung.
 2 Die anerkannten Revisionsstellen dürfen nicht selber Effektenhändler sein.
 3 Die Revisionsstelle muss von der Geschäftsleitung und der Verwaltung des zu prü-
 
@@ -446,6 +458,16 @@ strafbare Handlungen oder schwere Missstände festgestellt werden.
 
 Prüfung bekannt gewordenen Sachverhalte das Geheimnis zu wahren.
 
+13
+
+SR 954.11
+
+7
+
+954.1
+
+Kredit
+
 4. Abschnitt: Offenlegung von Beteiligungen
 Art. 20
 
@@ -460,16 +482,6 @@ ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Ges
 2 Die Umwandlung von Partizipations- oder Genussscheinen in Aktien und die Aus-
 
 übung von Wandel- oder Erwerbsrechten sind einem Erwerb gleichgestellt.
-11
-
-SR 954.11
-
-7
-
-954.1
-
-Kredit
-
 3 Eine vertraglich oder auf eine andere Weise organisierte Gruppe muss die Melde-
 
 pflicht nach Absatz 1 als Gruppe erfüllen und Meldung erstatten über:
@@ -518,13 +530,20 @@ Geltungsbereich
 
 gelten für öffentliche Kaufangebote für Beteiligungen an schweizerischen Gesellschaften, deren Beteiligungspapiere mindestens teilweise an einer Börse in der
 Schweiz kotiert sind (Zielgesellschaften).
+
+8
+
+954.1
+
+Börsengesetz
+
 2 Die Gesellschaften können vor der Kotierung ihrer Beteiligungspapiere gemäss
 
 Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffentlichen Kaufangebot nach den Artikeln 32 und 52 verpflichtet ist.
 3 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 2 in ihre Statu-
 
 ten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionäre im Sinne von
-Artikel 706 des Obligationenrechts12 bewirkt.
+Artikel 706 des Obligationenrechts14 bewirkt.
 Art. 23
 
 Übernahmekommission
@@ -532,16 +551,6 @@ Art. 23
 1 Die Aufsichtsbehörde bestellt nach Anhörung der Börsen eine Kommission für
 
 öffentliche Kaufangebote (Übernahmekommission). Diese Kommission setzt sich
-12
-
-8
-
-SR 220
-
-954.1
-
-Börsengesetz
-
 aus sachverständigen Vertretern der Effektenhändler, der kotierten Gesellschaften
 und der Anleger zusammen. Organisation und Verfahren der Übernahmekommission sind der Aufsichtsbehörde zur Genehmigung zu unterbreiten.
 2 Die Bestimmungen, die nach diesem Gesetz von der Übernahmekommission erlas-
@@ -578,7 +587,17 @@ behörde anerkannten Revisionsstelle oder einem Effektenhändler zur Prüfung un
 2 Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmun-
 
 gen entspricht.
+
+14
+
+SR 220
+
+9
+
+954.1
 Art. 26
+
+Kredit
 
 Rücktrittsrecht des Verkäufers
 
@@ -596,13 +615,7 @@ Angebotsfrist veröffentlichen.
 2 Werden die Bedingungen des Angebots erfüllt, so muss der Anbieter die Ange-
 
 botsfrist für diejenigen Inhaber von Aktien und anderen Beteiligungspapieren verlängern, die bisher das Angebot nicht angenommen haben.
-
-9
-
-954.1
 Art. 28
-
-Kredit
 
 Zusätzliche Bestimmungen
 
@@ -654,6 +667,13 @@ gefasst wurden.
 
 tungsrates der Zielgesellschaft und über die Massnahmen, die unzulässigerweise
 darauf abzielen, einem Angebot zuvorzukommen oder dessen Erfolg zu verhindern.
+
+10
+
+954.1
+
+Börsengesetz
+
 Art. 30
 
 Konkurrierende Angebote
@@ -673,15 +693,7 @@ Meldepflicht
 
 über eine Beteiligung von mindestens 5 Prozent der Stimmrechte, ob ausübbar oder
 nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren
-Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommis-
-
-10
-
-954.1
-
-Börsengesetz
-
-sion und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf
+Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf
 von Beteiligungspapieren dieser Gesellschaft melden.
 2 Eine vertraglich oder auf eine andere Weise organisierte Gruppe untersteht der
 
@@ -725,6 +737,11 @@ wenn die Überschreitung aus einer Verringerung der Gesamtzahl der Stimmrechte d
 c.
 
 bei nur vorübergehender Überschreitung des Grenzwertes;
+11
+
+954.1
+
+Kredit
 
 d.
 
@@ -745,13 +762,6 @@ letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
 5 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
 
 sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
-
-11
-
-954.1
-
-Kredit
-
 6 Die Aufsichtsbehörde erlässt Bestimmungen über die Angebotspflicht. Die Über-
 
 nahmekommission hat ein Antragsrecht.
@@ -779,8 +789,19 @@ Organisation
 
 Aufsichtsbehörde ist die Eidgenössische Bankenkommission (Aufsichtsbehörde).
 Ihre Organisation richtet sich nach Artikel 23 des Bankengesetzes vom 8. November
-193413.
-Art 34bis 14
+193415.
+
+15
+
+12
+
+SR 952.0
+
+954.1
+
+Börsengesetz
+
+Art 34bis 16
 
 Zusammenarbeit mit anderen Aufsichtsbehörden
 und der Schweizerischen Nationalbank
@@ -801,20 +822,6 @@ Aufgaben
 1 Die Aufsichtsbehörde trifft die zum Vollzug des Gesetzes und seiner Ausführungs-
 
 bestimmungen notwendigen Verfügungen und überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften.
-
-13
-14
-
-12
-
-SR 952.0
-Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Mai 2004 (SR 951.11).
-
-954.1
-
-Börsengesetz
-
 2 Personen und Gesellschaften, die der Aufsicht unterstehen, müssen der Aufsichts-
 
 behörde alle Auskünfte und Unterlagen geben, die sie zur Erfüllung ihrer Aufgabe
@@ -863,6 +870,18 @@ Effektenhandel dauernd oder vorübergehend verbieten.
 Mahnung innert der festgesetzten Frist nicht befolgt, so kann die Aufsichtsbehörde
 auf Kosten der säumigen Person oder Gesellschaft gemäss Absatz 2 die angeordnete
 Handlung selber vornehmen.
+
+16
+
+Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Mai 2004 (SR 951.11).
+
+13
+
+954.1
+
+Kredit
+
 5 Bei
 
 Widersetzlichkeit gegen vollstreckbare Verfügungen kann die Aufsichtsbehörde diese auch im Schweizerischen Handelsamtsblatt veröffentlichen oder in
@@ -884,24 +903,14 @@ gung, wenn sie die Voraussetzungen hiefür nicht mehr erfüllen oder ihre gesetz
 und Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im
 Handelsregister. Die Aufsichtsbehörde bezeichnet den Liquidator und überwacht
 seine Tätigkeit. Bei Effektenhändlern, welche auch dem Bankengesetz vom
-8. November 193415 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
-15
-
-SR 952.0
-
-13
-
-954.1
-
-Kredit
-
+8. November 193417 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
 verzichten, sofern die Bewilligung zur Geschäftstätigkeit als Bank nicht ebenfalls
 entzogen werden muss.
-Art. 36a16
+Art. 36a18
 
 Anwendung der Bestimmungen über die Bankinsolvenz
 
-Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193417 kommen auch auf die Effektenhändler zur Anwendung.
+Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193419 kommen auch auf die Effektenhändler zur Anwendung.
 
 7. Abschnitt: Verhältnis zum Ausland
 Art. 37
@@ -911,7 +920,23 @@ Zulassung ausländischer Börsen und Effektenhändler
 Einer ausländischen oder von ausländischen Personen beherrschten Börse kann die
 Erteilung der Bewilligung verweigert werden, wenn die Staaten, in denen die ausländische Börse ihren Sitz hat oder die beherrschenden Personen domiziliert sind,
 den schweizerischen Börsen keinen tatsächlichen Zugang zu ihren Märkten gewähren und nicht die gleichen Wettbewerbsmöglichkeiten bieten wie inländischen Börsen. Die gleiche Regelung gilt für die Erteilung von Bewilligungen an Effektenhändler.
-Art. 3818
+
+17
+18
+19
+
+14
+
+SR 952.0
+Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
+(AS 2004 2767 2776; BBl 2002 8060).
+SR 952.0
+
+954.1
+
+Börsengesetz
+
+Art. 3820
 
 Amtshilfe
 
@@ -936,27 +961,8 @@ Orientierung der Öffentlichkeit über solche Verfahren vorbehalten bleiben.
 3 Betreffen die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
 
 Kundinnen oder Kunden von Effektenhändlern, so ist das Bundesgesetz vom
-20. Dezember 196819 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4
+20. Dezember 196821 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4
 und 5 anwendbar.
-
-16
-17
-18
-19
-
-14
-
-Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-SR 952.0
-Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 197 198, BBl 2004 6747).
-SR 172.021
-
-954.1
-
-Börsengesetz
-
 4 Das Amtshilfeverfahren wird zügig durchgeführt. Die Aufsichtsbehörde berück-
 
 sichtigt den Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit
@@ -965,7 +971,7 @@ verwickelt sind, ist unzulässig.
 
 die ausländische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem
 Kunden innert zehn Tagen beim Bundesverwaltungsgericht angefochten werden.
-Artikel 22a des Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren findet keine Anwendung.20
+Artikel 22a des Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren findet keine Anwendung.22
 6 Die
 
 Aufsichtsbehörde kann im Einvernehmen mit dem Bundesamt für Justiz
@@ -973,7 +979,7 @@ zustimmen, dass übermittelte Informationen zu einem anderen als dem in Absatz 2
 Buchstabe a genannten Zweck an Strafbehörden weitergeleitet werden, sofern die
 Rechtshilfe in Strafsachen nicht ausgeschlossen ist. Das Bundesgesetz vom
 20. Dezember 1968 über das Verwaltungsverfahren ist anwendbar.
-Art. 38a21
+Art. 38a23
 
 Grenzüberschreitende Prüfungen
 
@@ -982,6 +988,27 @@ Grenzüberschreitende Prüfungen
 bei ausländischen Niederlassungen von Börsen und Effektenhändlern, für deren
 konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
 selber vornehmen oder durch Revisionsstellen vornehmen lassen.
+
+20
+21
+22
+
+23
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 197 198, BBl 2004 6747).
+SR 172.021
+Fassung gemäss Ziff. I 17 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2405 2408; BBl 1998 3847).
+
+15
+
+954.1
+
+Kredit
+
 2 Die
 
 Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und
@@ -1011,21 +1038,6 @@ Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheid
 
 den, welche für eine konsolidierte Aufsicht über Börsen oder Effektenhändler notwendig sind. Dazu gehören in Bezug auf Effektenhändler insbesondere Angaben
 darüber, ob ein Effektenhändler konzernweit:
-20
-
-21
-
-Fassung gemäss Ziff. I 17 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847).
-
-15
-
-954.1
-
-Kredit
-
 a.
 
 angemessen organisiert ist;
@@ -1053,7 +1065,7 @@ nachkommt.
 4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
 
 direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
-Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196822. Die
+Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196824. Die
 Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
 zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
@@ -1061,6 +1073,17 @@ zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 Effektenhändler bei ihren direkten Prüfungen in der Schweiz begleiten oder durch
 eine börsengesetzliche Revisionsstelle begleiten lassen. Die betroffenen Börsen und
 Effektenhändler können eine Begleitung verlangen.
+
+24
+
+16
+
+SR 172.021
+
+954.1
+
+Börsengesetz
+
 6 Als Niederlassungen im Sinne dieses Artikels gelten:
 
 a.
@@ -1080,23 +1103,10 @@ dischen Aufsichtsbehörden über Börsen und Effektenhändler und der Bankenkomm
 Bankenkommission notwendigen Auskünfte zu erteilen und Einsicht in ihre Bücher
 zu gewähren.
 
-8. Abschnitt:23 ...
+8. Abschnitt:25 ...
 Art. 39
 
-22
-23
-
-16
-
-SR 172.021
-Aufgehoben durch Anhang Ziff. 146 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-
-954.1
-
-Börsengesetz
-
-9. Abschnitt: Strafbestimmungen24
+9. Abschnitt: Strafbestimmungen26
 Art. 40
 
 Geschäftsführung ohne Bewilligung
@@ -1130,6 +1140,22 @@ meldet (Art. 31).
 2 Die Busse beträgt höchstens das Doppelte des Kauf- oder Verkaufspreises. Sie
 
 wird berechnet aufgrund der Differenz zwischen dem Anteil, über den der Meldepflichtige neu verfügt, und dem letzten von ihm gemeldeten Grenzwert.
+
+25
+26
+
+Aufgehoben durch Anhang Ziff. 146 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+17
+
+954.1
+
+Kredit
+
 3 Wer vorsätzlich oder fahrlässig die ihm in Artikel 15 auferlegten Meldepflichten
 
 verletzt, wird mit Busse bis zu 50 000 Franken bestraft.
@@ -1155,8 +1181,6 @@ Verletzung des Berufsgeheimnisses
 
 1 Mit Gefängnis oder Busse wird bestraft, wer:
 
-24
-
 a.
 
 ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Börse oder eines Effektenhändlers, als Organ oder Mitarbeiter einer anerkannten Revisionsstelle anvertraut
@@ -1165,16 +1189,6 @@ worden ist oder das er in seiner dienstlichen Stellung wahrgenommen hat,
 b.
 
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
-
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-
-17
-
-954.1
-
-Kredit
 
 2 Strafbar ist auch, wer das Berufsgeheimnis nach Beendigung des dienstlichen Ver-
 
@@ -1188,7 +1202,7 @@ Strafverfolgung
 
 1 Für Widerhandlungen im Sinne der Artikel 40, 41 und 42 sind die Bestimmungen
 
-des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197425
+des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197427
 anwendbar.
 2 Verfolgung
 
@@ -1205,11 +1219,22 @@ Art. 45
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
+
+27
+
+18
+
+SR 313.0
+
+954.1
+
+Börsengesetz
+
 Art. 46
 
 Änderung des Strafgesetzbuches
 
-Das Strafgesetzbuch26 wird wie folgt geändert:
+Das Strafgesetzbuch28 wird wie folgt geändert:
 Art. 161bis
 
 ...
@@ -1217,7 +1242,7 @@ Art. 47
 
 Änderung des Bankengesetzes
 
-Das Bankengesetz vom 8. November 193427 wird wie folgt geändert:
+Das Bankengesetz vom 8. November 193429 wird wie folgt geändert:
 Art. 23 Abs. 1, 2, 4, und 5
 ...
 Art. 48
@@ -1231,20 +1256,6 @@ werden mit dem Inkrafttreten dieses Gesetzes aufgehoben.
 
 bar auf die Börsen und Effektenhändler, welche die Bewilligung nach diesem Gesetz
 erhalten haben.
-25
-26
-27
-
-18
-
-SR 313.0
-SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
-
-954.1
-
-Börsengesetz
-
 3 Die kantonalen Bestimmungen über die Börsen werden ein Jahr, diejenigen über
 
 die Effektenhändler drei Jahre nach Inkrafttreten dieses Gesetzes aufgehoben.
@@ -1272,7 +1283,19 @@ Jahre nach Inkrafttreten des Gesetzes.
 3 Wer am 31. Dezember 1992 als Ausländer oder als ausländisch beherrschte Gesell-
 
 schaft an einer Schweizer Börse zugelassen war, braucht das Erfordernis des Gegenrechts nach Artikel 37 nicht nachzuweisen.
+
+28
+29
+
+SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
+SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
+
+19
+
+954.1
 Art. 51
+
+Kredit
 
 Offenlegung von Beteiligungen an Gesellschaften mit kotierten
 Beteiligungspapieren
@@ -1295,13 +1318,7 @@ Angebotspflicht bei bereits kotierten Gesellschaften
 Bereits kotierte Gesellschaften können innert zweier Jahre nach Inkrafttreten dieses
 Gesetzes eine Bestimmung gemäss Artikel 22 Absatz 2 in ihre Statuten aufnehmen.
 Artikel 22 Absatz 3 kommt dabei nicht zur Anwendung.
-
-19
-
-954.1
 Art. 54
-
-Kredit
 
 Kraftloserklärung der restlichen Beteiligungspapiere
 
@@ -1326,14 +1343,14 @@ Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21,
 32 Abs. 1–5 und 7, 33, 35 Abs. 2 Bst. d und e, 41 Abs. 1 Bst. a
 und b sowie Abs. 2, 42 und 51–54:
 
-28
-29
+30
+31
 
 20
 
 BRB vom 2. Dez. 1996 (AS 1997 84).
 Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044).
 
-1. Februar 199728
+1. Februar 199730
 
-1. Januar 199829
+1. Januar 199831

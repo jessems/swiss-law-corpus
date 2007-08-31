@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (Loi sur les bourses, LBVM)"
 short: "LBVM"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.1
 
 (Loi sur les bourses, LBVM)
-du 24 mars 1995 (Etat le 27 décembre 2006)
+du 24 mars 1995 (Etat le 1er septembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 31quater, 64 et 64bis de la constitution1,
@@ -175,6 +175,9 @@ lières au négoce.
 res et les informations à fournir aux investisseurs pour leur permettre d’apprécier les
 caractéristiques des valeurs mobilières et la qualité de l’émetteur.
 3 Il prend en compte les standards internationaux reconnus.
+3bis Il subordonne l’admission au négoce de titres de participation et d’emprunt par
+obligations à la condition que les art. 7 et 8 de la loi du 16 décembre 2005 sur la
+surveillance de la révision3 sont respectés.4
 4 La bourse admet au négoce les valeurs mobilières remplissant les conditions fixées
 
 par le règlement.
@@ -189,15 +192,23 @@ organisation et la procédure.
 2 La structure de l’organisation, les règles de procédure et la nomination des mem-
 
 bres requièrent l’approbation de l’autorité de surveillance.
-3 Une action devant le juge civil est réservée lorsque la procédure de recours a été
 
-menée à terme.
+3
+4
+
+RS 221.302
+Introduit par le ch. 2 de l’annexe à la loi du 16 déc. 2005 sur la surveillance de la révision,
+en vigueur depuis le 1er sept. 2007 (RS 221.302)
 
 3
 
 954.1
 
 Crédit
+
+3 Une action devant le juge civil est réservée lorsque la procédure de recours a été
+
+menée à terme.
 
 Section 3
 
@@ -241,7 +252,7 @@ négociant sans siège ni succursale en Suisse.
 5 Lorsqu’un négociant fait partie d’un groupe financier ou d’un conglomérat finan-
 
 cier, les conditions d’autorisation de la loi fédérale du 8 novembre 1934 sur les
-banques et les caisses d’épargne (loi sur les banques)3 en matière de groupes financiers et de conglomérats financiers s’appliquent par analogie.4
+banques et les caisses d’épargne (loi sur les banques)5 en matière de groupes financiers et de conglomérats financiers s’appliquent par analogie.6
 6 En cas de modification ultérieure des conditions d’octroi, la poursuite de l’activité
 
 de négociant doit être soumise à l’approbation de l’autorité de surveillance.
@@ -252,8 +263,8 @@ négociants en valeurs mobilières peuvent faire figurer l’expression de «né
 valeurs mobilières» dans leur raison sociale ou dans la désignation de leur but social
 ou s’en servir à des fins publicitaires.
 
-3
-4
+5
+6
 
 4
 
@@ -263,7 +274,7 @@ des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
 Loi sur les bourses
 
-Art. 10bis 5
+Art. 10bis 7
 
 954.1
 
@@ -272,7 +283,7 @@ sur titres
 
 1 L’autorité de surveillance peut soumettre à la présente loi les exploitants des sys-
 
-tèmes visés à l’art. 19 de la loi du 3 octobre 2003 sur la Banque nationale6 et leur
+tèmes visés à l’art. 19 de la loi du 3 octobre 2003 sur la Banque nationale8 et leur
 délivrer une autorisation d’agir en tant que négociants en valeurs mobilières.
 2 Elle ne délivre une autorisation d’agir en tant que négociant en valeurs mobilières
 
@@ -325,8 +336,8 @@ Répartition des risques
 pres supplémentaires nécessaires à la couverture des risques et détermine dans quelle
 mesure ceux-là sont applicables aux banques.
 
-5
-6
+7
+8
 
 Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
 en vigueur depuis le 1er mai 2004 (RS 951.11).
@@ -335,13 +346,13 @@ RS 951.11
 5
 
 954.1
-Art. 147
+Art. 149
 
 Crédit
 
 Consolidation
 
-Les dispositions de la loi sur les banques8 en matière de groupes financiers et de
+Les dispositions de la loi sur les banques10 en matière de groupes financiers et de
 conglomérats financiers s’appliquent par analogie.
 Art. 15
 
@@ -377,7 +388,7 @@ sous réserve des dérogations prévues par le Conseil fédéral.
 
 informations complémentaires dans l’annexe, l’établissement et la publication de
 résultats et de bilans intermédiaires et l’obligation d’établir un compte de groupe.
-4 Les banques sont soumises aux dispositions de la loi sur les banques9.
+4 Les banques sont soumises aux dispositions de la loi sur les banques11.
 
 Art. 17
 
@@ -391,9 +402,9 @@ Celui-ci effectue un contrôle annuel ainsi que des révisions intermédiaires �
 la bonne exécution du contrôle.
 3 Il supporte les frais de la révision.
 
-7
-8
 9
+10
+11
 
 6
 
@@ -413,7 +424,7 @@ Réviseur
 1 Peuvent être chargés de la révision les réviseurs reconnus pour les banques ou les
 
 sociétés fiduciaires reconnues comme réviseurs pour les négociants par l’autorité de
-surveillance. L’ordonnance10 définit les conditions de la reconnaissance.
+surveillance. L’ordonnance12 définit les conditions de la reconnaissance.
 2 Les réviseurs reconnus ne peuvent être eux-mêmes des négociants.
 3 Le réviseur doit être indépendant de la direction et de l’administration du négociant
 
@@ -472,7 +483,7 @@ doit informer la société et les bourses où les titres sont cotés.
 
 l’exercice des droits d’échange ou d’acquisition sont assimilés à une acquisition.
 
-10
+12
 
 RS 954.11
 
@@ -539,9 +550,9 @@ présenter une offre publique d’acquisition conformément aux art. 32 et 52.
 3 Une société peut prévoir en tout temps dans ses statuts une disposition correspon-
 
 dant à l’al. 2, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au
-sens de l’art. 706 du code des obligations11.
+sens de l’art. 706 du code des obligations13.
 
-11
+13
 
 8
 
@@ -786,8 +797,8 @@ Art. 34
 
 Organisation
 
-L’autorité de surveillance est la Commission fédérale des banques (autorité de surveillance). Elle est organisée selon l’art. 23 de la loi sur les banques12.
-Art. 34bis 13
+L’autorité de surveillance est la Commission fédérale des banques (autorité de surveillance). Elle est organisée selon l’art. 23 de la loi sur les banques14.
+Art. 34bis 15
 
 Coopération avec d’autres autorités de surveillance et
 avec la Banque nationale suisse
@@ -814,8 +825,8 @@ de ses dispositions d’exécution et veille au respect des prescriptions légal
 l’autorité de surveillance tous les renseignements et les documents qu’elle exige afin
 d’accomplir sa tâche. Cette obligation incombe également:
 
-12
-13
+14
+15
 
 12
 
@@ -890,10 +901,10 @@ négociant qui ne remplit plus les conditions requises ou viole gravement ses ob
 
 tés en nom collectif et des sociétés en commandite et la radiation du registre du
 commerce des raisons individuelles. L’autorité de surveillance désigne le liquidateur
-et surveille son activité. L’autorité de surveillance peut renoncer à prononcer la dissolution des négociants qui sont également soumis à la loi sur les banques14 pour
+et surveille son activité. L’autorité de surveillance peut renoncer à prononcer la dissolution des négociants qui sont également soumis à la loi sur les banques16 pour
 autant que l’autorisation de pratiquer une activité bancaire ne doive pas également
 leur être retirée.
-14
+16
 
 RS 952.0
 
@@ -903,11 +914,11 @@ RS 952.0
 
 Crédit
 
-Art. 36a15
+Art. 36a17
 
 Application des dispositions relatives à l’insolvabilité bancaire
 
-Les art. 23quater et 25 à 39 de la loi sur les banques16 s’appliquent également aux
+Les art. 23quater et 25 à 39 de la loi sur les banques18 s’appliquent également aux
 négociants en valeurs mobilières.
 
 Section 7
@@ -921,7 +932,7 @@ Admission des bourses et des négociants étrangers
 L’autorisation peut être refusée à une bourse étrangère ou à une bourse dominée par
 des ressortissants étrangers si l’Etat où se trouve le siège de la bourse ou le domicile
 des personnes qui dominent la bourse ne garantit pas aux bourses suisses un véritable accès au marché ni les mêmes conditions de concurrence qu’aux bourses nationales. L’octroi d’autorisations à des négociants est soumis aux mêmes conditions.
-Art. 3817
+Art. 3819
 
 Assistance administrative
 
@@ -948,15 +959,15 @@ l’information du public sur de telles procédures étant réservées.
 3 Lorsque les informations que doit transmettre l’autorité de surveillance concernent
 
 des clients de négociants, la loi fédérale du 20 décembre 1968 sur la procédure
-administrative18 est applicable, sous réserve des al. 4 et 5.
+administrative20 est applicable, sous réserve des al. 4 et 5.
 4 La procédure d’assistance administrative est menée avec diligence. L’autorité de
 surveillance respecte le principe de la proportionnalité. La transmission d’informations concernant des personnes qui, manifestement, ne sont pas impliquées dans
 l’affaire faisant l’objet d’une enquête est exclue.
 
-15
-16
 17
 18
+19
+20
 
 14
 
@@ -977,7 +988,7 @@ décision de l’autorité de surveillance de transmettre des informations à
 l’autorité étrangère de surveillance des marchés financiers peut, dans un délai de dix
 jours, faire l’objet d’un recours devant le Tribunal administratif fédéral. L’art. 22a
 de la loi du 20 décembre 1968 sur la procédure administrative fédérale n’est pas
-applicable.19
+applicable.21
 
 6 L’autorité de surveillance peut autoriser, en accord avec l’Office fédéral de la
 
@@ -985,7 +996,7 @@ justice, la retransmission des informations à des autorités pénales à d’au
 celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière
 pénale ne soit pas exclue. La loi fédérale du 20 décembre 1968 sur la procédure
 administrative est applicable.
-Art. 38a20
+Art. 38a22
 
 Contrôles transfrontaliers
 
@@ -1024,9 +1035,9 @@ en accord avec l’autorité compétente.
 négociants peuvent être obtenues par des contrôles directs transfrontaliers. Il s’agit
 en particulier d’informations permettant d’établir à l’échelle du groupe si un négociant:
 
-19
+21
 
-20
+22
 
 a.
 
@@ -1067,7 +1078,7 @@ remplit correctement son obligation de rendre compte aux autorités de surveilla
 
 contrôles directs en Suisse, souhaite avoir accès à des informations qui concernent
 des clients de négociants, la Commission des banques recueille elle-même les informations et les transmet à l’autorité requérante. La procédure est régie par la loi
-fédérale du 20 décembre 1968 sur la procédure administrative21. La transmission
+fédérale du 20 décembre 1968 sur la procédure administrative23. La transmission
 d’informations sur des personnes qui, de manière évidente, ne sont pas impliquées
 dans l’affaire qui fait l’objet de l’enquête est interdite.
 5 L’autorité suisse de surveillance peut accompagner les autorités étrangères de sur-
@@ -1097,10 +1108,10 @@ Section 8
 
 ...
 
-Art. 3922
+Art. 3924
 
-21
-22
+23
+24
 
 16
 
@@ -1112,7 +1123,7 @@ Loi sur les bourses
 
 Section 9
 
-Dispositions pénales23
+Dispositions pénales25
 
 Art. 40
 
@@ -1173,14 +1184,14 @@ Violation du secret professionnel
 
 1 Sera puni de l’emprisonnement ou de l’amende, quiconque:
 
-23
+25
 
-24
+26
 
 a.
 
 en sa qualité de membre d’un organe, d’employé, de mandataire ou de liquidateur d’une bourse ou d’un négociant, d’organe ou d’employé d’une institution de révision agréée, aura révélé un secret à lui confié ou dont il avait
-connaissance dans le cadre de ses fonctions;24
+connaissance dans le cadre de ses fonctions;26
 
 b.
 
@@ -1209,7 +1220,7 @@ Poursuite pénale
 
 1 Les dispositions du titre deuxième de la loi fédérale du 22 mars 1974 sur le droit
 
-pénal administratif25 sont applicables aux infractions prévues aux art. 40, 41 et 42.
+pénal administratif27 sont applicables aux infractions prévues aux art. 40, 41 et 42.
 2 Le Département fédéral des finances est chargé de la poursuite et du jugement en
 
 application des dispositions de la loi fédérale sur le droit pénal administratif.
@@ -1230,14 +1241,14 @@ Art. 46
 
 Modification du code pénal
 
-Le code pénal26 est modifié comme suit:
+Le code pénal28 est modifié comme suit:
 Art. 161bis
 ...
 Art. 47
 
 Modification de la loi sur les banques
 
-La loi sur les banques27 est modifiée comme suit:
+La loi sur les banques29 est modifiée comme suit:
 Art. 23, al. 1, 2, 4 et 5
 ...
 Art. 48
@@ -1252,9 +1263,9 @@ abrogées dès l’entrée en vigueur de la présente loi.
 sont plus applicables aux bourses et aux négociants qui ont obtenu l’autorisation
 prévue par la présente loi.
 
-25
-26
 27
+28
+29
 
 18
 
@@ -1349,13 +1360,13 @@ Art. 2, let. e, 20, al. 1 à 4 et 6, 21, 22, 23, al. 3 à 5, 24 à 27, 29,
 al. 1 et 2, 30, al. 1, 31, al. 1 à 4, 32, al. 1 à 5 et 7, 33, 35, al. 2,
 let. d et e, 41, al. 1, let. a et b et 2, 42 et 51 à 54:
 
-28
-29
+30
+31
 
 20
 
 ACF du 2 déc. 1996 (RO 1997 84)
 Art. 1 de l’O du 13 août 1997 (RO 1997 2044)
 
-1er février 199728
-1er janvier 199829
+1er février 199730
+1er janvier 199831
