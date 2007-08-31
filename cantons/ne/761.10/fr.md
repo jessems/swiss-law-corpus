@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.10"
 title: "Loi d'introduction des prescriptions fédérales sur la circulation routière"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/59858/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/59860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11329"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'introduction des prescriptions fédérales
 sur la circulation routière
 
 Etat au
-31 mai 2005
+er
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -92,7 +93,7 @@ commune.
 Les frais de pose et d'entretien des signaux et des marques temporaires de
 danger, de prescription ou d'indication sont à la charge du maître de l'ouvrage.
 Art. 43) Le ministère public, les juges d'instruction, les présidents de tribunaux
-de district, le commandant et les officiers de la police cantonale sont
+de district, le commandant et les officiers de la police neuchâteloise sont
 compétents pour ordonner qu'un conducteur de véhicules ou une autre
 personne impliquée dans un accident fasse l'objet d'un examen médical
 approprié, d'une prise de sang lorsque les indices permettent de présumer que
@@ -148,16 +149,16 @@ a) les articles 7, 72 à 81, 83, 86, 87 et 96 à 98 de la loi sur les routes et 
 publiques, du 21 août 18496);
 
 3)
-
 4)
 5)
 6)
 
 2
 
-Teneur selon L du 23 mars 1988 (RSN 561.1) et L du 25 juin 1990 (RLN XV 145) avec effet
+Teneur selon L du 23 mars 1988 (RSN 561.1), L du 25 juin 1990 (RLN XV 145) avec effet au
 er
-au 1 janvier 1991
+er
+1 janvier 1991 et L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
 RSN 322.0
 RLN IX 30; actuellement L du 6 octobre 1992 (RSN 761.20)
 RSN 735.10
