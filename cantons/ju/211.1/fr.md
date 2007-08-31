@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/48041/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/48044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -125,13 +125,22 @@ Code des obligations :
 Art. 246, al. 2. Pour poursuivre contre le donataire l'exécution d'une charge
 imposée en faveur du district ou de plusieurs communes du même district.
 
-V. Ministère
+V. Officier de
+police judiciaire
+
+Art. 10a45) L'officier de police judiciaire, au sens de l'article 74, alinéa 4, du
+Code de procédure pénale46), est l'autorité compétente dans le cas ci-après
+prévu par le Code civil suisse :
+Art. 28b, alinéa 4. Pour prononcer l'expulsion immédiate du logement commun
+en cas de crise (art. 20a à 20c LiCC).
+
+VI. Ministère
 public
 
 Art. 11 Les compétences attribuées aux magistrats du ministère public par
 les lois en vigueur demeurent réservées.
 
-Vl. Gouvernement
+VIl. Gouvernement
 
 Art. 1237) Le Gouvernement ou le département désigné par lui est l'autorité
 compétente dans les cas ci-après prévus par le Code civil suisse ou le Code
@@ -141,6 +150,10 @@ Art. 30. Pour autoriser les changements de nom (département auquel est
 rattachée la Section de l'état civil et des habitants9)).
 Art. 78. Pour demander la dissolution d'une association dont le but est illicite ou
 contraire aux mœurs.
+
+3
+
+211.1
 Art. 84. Pour exercer la surveillance sur les fondations qui, par leur destination,
 relèvent du Canton, du district ou de plusieurs communes (Département de la
 Justice).
@@ -149,10 +162,6 @@ Art. 85 et 86. Pour modifier l'organisation ou la destination des fondations
 Art. 268. Pour prononcer l'adoption.
 Art. 269c. Pour exercer la surveillance sur le placement d'enfants en vue de leur
 adoption future.
-
-3
-
-211.1
 Art. 290 et 293, al. 2. Pour aider à l'exécution des obligations d'entretien et
 verser les avances d'entretien (Département de la Santé et des Affaires
 sociales9)).
@@ -173,7 +182,7 @@ Art. 515. Pour autoriser les loteries et tirages au sort.
 Art. 522 et 524. Pour reconnaître les asiles d'entretien viager et approuver leurs
 conditions d'admission et leurs règlements d'ordre intérieur (Département de la
 Santé et des Affaires sociales).
-VIl. Recours et
+VIIl. Recours et
 procédure de
 recours
 
@@ -195,11 +204,14 @@ Le notaire donne l'authenticité aux actes et reçoit les testaments
 
 Sa compétence, ses devoirs ainsi que la forme des actes notariés sont
 déterminés par les dispositions des lois et décrets en la matière.
+
+4
+
+211.1
 3
 
 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant
 à la validité de certains actes demeurent réservés.
-
 B. Publication
 I. En général
 
@@ -207,10 +219,6 @@ Art. 1511) Les publications, sommations et avis publics prévus par le Code
 civil suisse, le Code des obligations et la présente loi, ainsi que ceux des
 autorités, ont lieu par insertion dans le Journal officiel ou par lecture et
 affichage publics.
-
-4
-
-211.1
 
 II. Publication
 spéciale
@@ -263,7 +271,69 @@ Art. 20 Les officiers de l'état civil informeront d'office l'autorité tutélai
 compétente de toute naissance d'enfant n'ayant de rapport de filiation qu'avec
 la mère.
 
-B. Corporations
+5
+
+211.1
+
+B. Expulsion
+immédiate du
+logement
+commun en cas
+de crise
+I. Décision
+
+Art. 20a45) 1 En cas de violence, de menaces ou de harcèlement, l'officier de
+police judiciaire, au sens de l'article 74, alinéa 4, du Code de procédure
+pénale46), peut prononcer l'expulsion immédiate du logement commun en cas
+de crise (art. 28b, al. 4, CC) pour une durée de 10 jours au plus.
+2
+
+La décision est notifiée par écrit à la personne expulsée et à la personne qui
+fait l'objet de l'atteinte.
+3
+
+Outre les exigences des articles 85 et 86 du Code de procédure
+administrative47), elle comporte notamment les éléments suivants :
+a) la durée de l'expulsion;
+b) l'obligation pour la personne expulsée de remettre à un agent public ses
+clés du logement commun et de lui communiquer une adresse où elle
+pourra être atteinte;
+c) le droit pour la personne expulsée de prendre dans le logement commun,
+au moment de l'expulsion et en présence d'un agent public, les effets
+personnels strictement nécessaires pour la durée de l'expulsion;
+d) une menace de la peine prévue à l'article 292 du Code pénal suisse48) en
+cas d'insoumission à une décision de l'autorité;
+e) si nécessaire, le recours à la force publique afin de garantir son exécution;
+f) en annexe, une information sur les droits et les obligations de la personne
+expulsée et de la personne qui fait l'objet de l'atteinte.
+II. Recours
+
+Art. 20b45) 1 La décision est sujette à recours dans les 5 jours dès sa
+notification auprès du juge administratif. Celui-ci statue sans délai.
+2
+
+La procédure d'opposition ne s'applique pas.
+
+3
+
+Le recours n'a pas d'effet suspensif, à moins que la décision ne le prévoie
+ou que l'autorité de recours n'en décide autrement, d'office ou sur requête.
+
+4
+
+Si une partie le requiert, l'autorité de recours peut en tout temps retirer l'effet
+suspensif accordé ou prendre d'autres mesures provisionnelles.
+
+III. Renvoi
+
+Art. 20c45) Au surplus, la procédure est régie par le Code de procédure
+administrative47).
+
+6
+
+211.1
+
+C. Corporations
 d'allmends et
 autres
 
@@ -275,18 +345,12 @@ autres corporations du même genre soumises au droit cantonal acquièrent la
 personnalité civile par la sanction du département compétent en vertu du
 décret d'organisation donnée à leurs statuts et à leurs règlements et sans
 avoir besoin de se faire inscrire au registre du commerce.
-
-5
-
-211.1
-
 2
 
 Les corporations de ce genre qui existent déjà sont reconnues comme
 personnes morales, mais sont tenues de soumettre leurs statuts et leurs
 règlements à la sanction du département compétent en vertu du décret
 d'organisation.
-
 3
 
 Celui-ci peut leur fixer un délai à cet effet, sous commination de peine.
@@ -332,6 +396,10 @@ nécessaires.
 Les parties sont d'une part l'autorité tutélaire, d'autre part le ou les
 détenteurs de l'autorité parentale.
 
+7
+
+211.1
+
 4
 
 Après l'introduction de la demande, le Département de la Justice prend, sur
@@ -344,10 +412,6 @@ Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
 procédure administrative.
-
-6
-
-211.1
 
 II. Son
 rétablissement
@@ -396,15 +460,21 @@ Plusieurs communes peuvent, avec l'assentiment du Département de la
 tutélaire ordinaire
 
 Justice, se réunir en un arrondissement de tutelle.
+
 3
 
 Les règlements y relatifs sont soumis à l'approbation du Département de la
 Justice.
+
 2. Autorités
 tutélaires
 bourgeoises
 
 Art. 2936)
+
+8
+
+211.1
 
 3. Compétence
 
@@ -417,13 +487,11 @@ parentale (art. 298, al. 2, CC);
 (art. 324 et 325 CC);
 3. pour recevoir avis des cas où il y a lieu à tutelle (art. 368, 369 et 371 CC);
 4. pour publier le retrait provisoire de la capacité civile (art. 386, al. 2, CC);
-7
-
-211.1
 5. pour relever de ses fonctions le curateur chargé d'une gestion de biens
 (art. 439, al. 2, CC);
 6. pour demander la déclaration d'absence dans le cas de l'article 550 du
 Code civil suisse.
+
 4. Autorités de
 surveillance
 
@@ -434,7 +502,6 @@ administrative.
 
 Le Département de la Justice juge les plaintes relatives aux cas prévus à
 l'article 378 du Code civil suisse.
-
 3
 
 Les décisions du Département de la Justice peuvent être attaquées par la
@@ -451,12 +518,10 @@ articles 369 et 370 du Code civil suisse.5)
 
 Dès qu'elle apprend qu'il y a lieu d'interdire une personne de la commune,
 l'autorité tutélaire doit en faire la demande par écrit au juge civil.5)
-
 3
 
 Si elle omet de le faire par dol ou par négligence, elle répond du préjudice
 causé.
-
 4
 
 L'autorité tutélaire prend les mesures provisoires qui lui paraissent
@@ -466,11 +531,13 @@ droits civils la personne à interdire et lui désigner un représentant.
 
 Après l'introduction de la demande, le juge prend, sur requête, les mesures
 provisoires pour la durée du procès.
-
 6
 
 Il ne peut être mis ni émoluments ni débours à la charge des parties.
 
+9
+
+211.1
 7
 
 Pour le surplus, la procédure est réglée par les dispositions du Code de
@@ -486,10 +553,6 @@ avoir entendu l'autorité tutélaire.
 
 La procédure est sommaire et il ne peut être mis ni émoluments ni débours à
 la charge de la personne à interdire.
-
-8
-
-211.1
 
 3. Publication
 
@@ -539,6 +602,10 @@ sera dressé selon les formes prescrites pour l'inventaire public du droit
 successoral; l'administrateur de la masse est alors remplacé par le tuteur ou
 le curateur.
 
+10
+
+211.1
+
 V. Garde des
 titres et autres
 choses
@@ -546,14 +613,13 @@ semblables
 Placement des
 deniers
 
-Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
-documents importants et autres choses semblables du pupille et les déposera
-en lieu sûr.
-
 VI. Rapport sur
 la personne du
 pupille
 
+Art. 40 1 L'autorité tutélaire prendra en sa garde les titres, objets de prix,
+documents importants et autres choses semblables du pupille et les déposera
+en lieu sûr.
 2
 
 L'argent comptant sera placé à la Banque cantonale ou dans toute autre
@@ -563,11 +629,6 @@ Art. 41 1 Le tuteur est tenu de faire rapport au moins tous les deux ans à
 l'autorité tutélaire sur la personne du pupille et sur le lieu de sa résidence, en
 particulier, s'il est mineur, sur son développement corporel et intellectuel et
 sur sa formation professionnelle.
-
-9
-
-211.1
-
 2
 
 VII. Comptes de
@@ -587,12 +648,10 @@ tutélaire, la date de cet ordre y sera mentionnée.
 
 Chaque opération sera justifiée par toutes pièces voulues. L'état de la
 fortune du pupille sera indiqué à la fin du compte, lequel sera signé du tuteur.
-
 4
 
 La reddition des comptes se fera au plus tard dans les deux mois après la fin
 de la période comptable.
-
 2. Mesures en
 cas de
 négligence du
@@ -614,6 +673,10 @@ soumettra le compte et s'en fera donner attestation sur celui-ci même.
 
 Elle impartira ensuite au tuteur et au pupille un délai pour examiner le
 compte.
+
+11
+
+211.1
 
 3
 
@@ -637,11 +700,6 @@ Elle aura équitablement égard aux observations du pupille.
 Le résultat de l'examen sera inscrit dans le compte qui sera ensuite
 présenté, avec les pièces à l'appui, au Département de la Justice pour
 apurement.
-
-10
-
-211.1
-
 b) Par le
 Département de
 la Justice
@@ -654,10 +712,12 @@ et le pupille (art. 44 LiCC).
 Il examine le compte de la manière prescrite à l'article précédent, confirme
 ou rectifie les constatations de l'autorité tutélaire et fixe, en arrêtant le compte,
 le reliquat dû par le tuteur au pupille ou par celui-ci au tuteur.
+
 3
 
 L'apurement sera transcrit dans le compte et communiqué à l'autorité
 tutélaire, ainsi qu'au pupille si c'est possible.
+
 5. Recours
 
 Art. 47 L'autorité tutélaire, le tuteur et le pupille peuvent recourir contre
@@ -677,10 +737,16 @@ Le dernier compte reste en mains du tuteur jusqu'à la reddition suivante.
 
 Les comptes de clôture de tutelle doivent être remis au Département de la
 Justice dans les trois mois de l'apurement.
+
 4
 
 Le secrétaire de l'autorité tutélaire tient un registre où sont transcrits tous les
 comptes de tutelle.
+
+12
+
+211.1
+
 VIII.
 Responsabilité
 
@@ -704,10 +770,6 @@ posées dans les articles 349 à 358 du Code civil suisse.
 2
 
 L'organisation en sera réglée par une ordonnance du Gouvernement.
-
-11
-
-211.1
 
 CHAPITRE IV : Des successions
 A. Réserve des
@@ -750,6 +812,11 @@ b) en cas d'absence prolongée d'un héritier qui n'a pas laissé de fondé de
 pouvoirs;
 c) à la demande d'un héritier;
 d) quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
+
+13
+
+211.1
+
 2
 
 Elle peut renoncer à l'établissement d'un inventaire lorsqu'il est notoire que
@@ -775,10 +842,6 @@ conformément aux articles 16 et 17.
 Lorsqu'un inventaire est ordonné, les sommations sont faites par le notaire
 chargé de le dresser.
 
-12
-
-211.1
-
 lV. Testaments
 1. Annonce au
 registre central
@@ -801,6 +864,7 @@ désignation du notaire est définitive.
 
 Le notaire avise les exécuteurs testamentaires du mandat que leur a conféré
 le défunt (art. 517, al. 2 CC).
+
 3. Garde39)
 
 Art. 56 1 Les testaments restent après leur ouverture en la garde du notaire
@@ -818,6 +882,10 @@ Art. 56a38) Les notaires sont seuls compétents pour délivrer, conformément à
 l'article 559 du Code civil suisse, un certificat d'héritier légal, institué ou
 contractuel, ou un certificat d'exécuteur testamentaire.
 
+14
+
+211.1
+
 D. Partage
 I. Limite de
 morcellement
@@ -834,12 +902,8 @@ les partages
 Art. 58 Dans les partages de successions, le prix d'attribution des immeubles
 (art. 617 et suivants CC) est fixé par les commissions désignées à l'article 91,
 alinéa 1, chiffre 1, de la présente loi.
-
-13
-
-211.1
-
 CHAPITRE V : Des droits réels
+
 A. Accessoires
 
 Art. 59 Les biens meubles, tels que machines, mobilier d'hôtel et autres
@@ -865,13 +929,11 @@ l'Etat.
 
 L'Etat peut attribuer ces terres aux propriétaires des fonds contigus ou les
 destiner à l'entretien du cours d'eau.
-
 3
 
 Si des terrains boisés ou incultes bordant les rives d'un cours d'eau ne
 servent pas encore à son entretien, le Département de l'Environnement et de
 l'Equipement peut les affecter à cette destination.
-
 II. Choses sans
 maître et biens
 du domaine
@@ -885,11 +947,14 @@ le deviendront seront immatriculés au registre foncier.
 
 Sont choses du domaine public les lacs, rivières et ruisseaux sur lesquels il
 n'y a pas domaine privé établi par titre.
-
 3
 
 Les fonds riverains régulièrement inondés par les hautes eaux font partie
 intégrante du lit de la rivière ou du lac.
+
+15
+
+211.1
 
 2. Usage et
 exploitation
@@ -903,16 +968,13 @@ Si cet usage et cette exploitation portent atteinte à l'intérêt public, en
 particulier au service des digues, le Département de l'Environnement et de
 l'Equipement peut les interdire.
 
-14
-
-211.1
-
 3
 
 Le Département de l'Environnement et de l'Equipement peut concéder
 exclusivement aux associations de digues l'exploitation du lit des lacs et
 rivières, ou l'assujettir au paiement d'un droit, si elle a une importance
 considérable.
+
 III. Territoires en
 mouvement
 permanent
@@ -925,10 +987,12 @@ permanent.
 Les géomètres d'arrondissement et les géomètres chargés de la mise au
 courant des plans cadastraux sont tenus de signaler les territoires en
 mouvement permanent au Service de l'aménagement du territoire.
+
 3
 
 Avant de requérir la mention, le Service de l'aménagement du territoire invite
 les propriétaires intéressés à se déterminer au sujet de la mention envisagée.
+
 4
 
 En cas de contestation de la part des propriétaires, le Service de
@@ -951,11 +1015,17 @@ ou presque contigu.
 Si la manière de construire en ordre contigu est admise, mais non prescrite,
 le propriétaire foncier qui ne pose pas les murs extérieurs latéraux à la limite
 est tenu d'observer une distance à la limite de 6 m.
+
 3
 
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur
 extérieur a été construit à la limite, une construction contiguë de mêmes
 dimensions est autorisée.
+
+16
+
+211.1
+
 2. Bâtiments
 contigus et
 annexes
@@ -965,10 +1035,6 @@ sont pas affectées au séjour permanent d'hommes ou d'animaux, une
 distance de 2 m par rapport à la limite suffit, pour autant que, dans ces
 bâtiments, la hauteur moyenne de la façade ne dépasse pas 4 m et leur
 superficie ne dépasse pas 60 m2.
-
-15
-
-211.1
 
 3. Parties
 saillantes du
@@ -990,7 +1056,6 @@ fumier et d'autres détritus malodorants seront construites à une distance de
 Si ces installations sont construites de manière à ne pas nuire aux voisins, il
 n'est pas besoin d'observer la distance à la limite, pour autant que ces
 installations ne dépassent pas le sol naturel de plus de 1,20 m.
-
 5. Droit de
 reconstruire
 
@@ -1016,11 +1081,14 @@ un mur coupe-feu existant.
 
 Il sera payé pour ce droit une indemnité calculée en fonction de l'intérêt des
 voisins concernés à l'existence du mur coupe-feu.
-
 3
 
 Il peut être fait mention, au registre foncier, des droits de propriété et
 d'utilisation que le voisin a acquis sur le mur coupe-feu.
+
+17
+
+211.1
 
 c) Exhaussement
 
@@ -1028,10 +1096,6 @@ Art. 70 Chaque copropriétaire a le droit d'exhausser le mur coupe-feu ou de
 l'approfondir. Il supporte seul les frais qui résultent de ces travaux. Si le voisin
 bâtit en contiguïté au nouveau pan de mur, il paiera l'indemnité prévue à
 l'article 69, alinéa 2, ci-dessus.
-
-16
-
-211.1
 
 7. Murs de
 soutènement et
@@ -1048,10 +1112,12 @@ ou de talus.
 L'inclinaison maximale des talus sera de 45° (100 %). Dans les terrains
 abrupts demeure réservée une inclinaison plus forte des talus qui se sont
 formés naturellement ou ont été suffisamment consolidés.
+
 3
 
 Le mur de soutènement peut être placé à la limite. S'il sert au remblai, il ne
 doit pas dépasser de plus de 1,20 m le sol naturel le plus élevé.
+
 b) Propriété
 
 Art. 72 1 Le mur de soutènement placé sur la limite est considéré comme
@@ -1076,6 +1142,7 @@ Les clôtures plus hautes seront éloignées de la limite d'une distance
 Pour les haies à feuillage persistant, les distances à observer sont
 augmentées de 50 cm et comptées jusqu'au milieu de l'endroit où se trouve la
 plantation.
+
 9. Arbres et
 buissons
 
@@ -1085,15 +1152,15 @@ suivantes calculées jusqu'au milieu de l'endroit où se trouve la plantation :
 5 m pour les arbres à haute tige qui ne sont pas des arbres fruitiers, ainsi
 que pour les noyers;
 3 m pour les arbres fruitiers à haute tige;
+
+18
+
+211.1
 1 m pour les arbres fruitiers nains, les arbres ornementaux et les espaliers,
 pour autant qu'ils soient constamment taillés en vue de ne pas dépasser une
 hauteur de 3 m;
 50 cm pour les buissons ornementaux d'une hauteur de 2 m au plus, ainsi
 que pour les buissons à baies et les vignes.
-
-17
-
-211.1
 2
 
 Ces distances seront observées aussi pour les arbres et buissons sauvages.
@@ -1103,7 +1170,6 @@ Ces distances seront observées aussi pour les arbres et buissons sauvages.
 Pour les prétentions tendant à supprimer les plantations trop proches, le
 délai de prescription est de cinq ans. L'observation des hauteurs maximales
 peut être exigée en tout temps.
-
 10. Ombre
 portée
 
@@ -1117,7 +1183,6 @@ supprimer.
 Demeure réservé le maintien de ces arbres en fonction d'intérêts publics, en
 particulier ceux de la protection de la nature et du patrimoine, ainsi que de la
 protection des allées.
-
 11. Utilisation de
 murs placés à la
 limite
@@ -1150,6 +1215,10 @@ mètres en arrière de la ligne de démarcation s'il s'agit d'un peuplement neuf
 à trois mètres au moins s'il s'agit d'un repeuplement; dans cette largeur peut
 être comprise celle du chemin ou fossé qui longe intérieurement la limite.
 
+19
+
+211.1
+
 III. Ouvrages
 servant à la
 vidange des
@@ -1159,10 +1228,6 @@ Art. 79 Les propriétaires dont les bois et forêts ne sont pas reliés
 suffisamment à une voie publique, peuvent exiger, contre pleine et entière
 indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
 pour la vidange, tels que dévaloirs, glissoirs, etc.
-
-18
-
-211.1
 
 IV. Droits de
 passage, de
@@ -1182,6 +1247,7 @@ comme aussi en ce qui touche les fossés, haies, murs et autres clôtures.
 Les dispositions y relatives seront réunies et précisées dans un décret du
 Parlement. Les droits qui en découlent ne seront pas inscrits au registre
 foncier.
+
 D. Restrictions
 de droit public
 I. Antiquités,
@@ -1199,6 +1265,7 @@ En tant et pour aussi longtemps que le Gouvernement ne fait pas usage de
 cette faculté, les communes pourront l'exercer à sa place. Les ordonnances
 qu'elles rendront à cette fin seront soumises à l'approbation du
 Gouvernement.
+
 3
 
 L'Etat et les communes peuvent protéger et rendre accessibles par voie
@@ -1217,16 +1284,16 @@ phénomènes naturels tels que tourmentes de neige, éboulements,
 inondations, etc. Les ouvrages existants qui servent à pareille fin ne peuvent
 pas être supprimés sans l'assentiment du conseil communal.
 
+20
+
+211.1
+
 III. Clôtures de
 sécurité
 
 Art. 83 Les communes ont le droit d'édicter, afin de prévenir les accidents,
 des dispositions portant obligation d'entourer d'une clôture les canaux, fossés,
 etc., non couverts.
-
-19
-
-211.1
 
 IV. Signaux et
 repères
@@ -1247,7 +1314,6 @@ Le dommage causé aux cultures donne lieu à indemnité.
 A la demande du Bureau topographique fédéral ou du Service cantonal de
 l'aménagement du territoire, l'existence de pareils signaux et repères sera
 mentionnée dans le registre foncier.
-
 E. Dérivation de
 sources
 
@@ -1293,18 +1359,17 @@ c) en faveur de l'Etat pour les redevances relatives aux concessions
 hydrauliques et les droits de succession et de donation;
 d) en faveur des syndicats d'améliorations foncières pour les redevances
 dues par les propriétaires fonciers;
-e) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
-des particuliers pour des travaux liés à un bien-fonds.21)
-
-20
+21
 
 211.1
-
+e) en faveur de l'Etat pour les crédits d'investissement forestiers octroyés à
+des particuliers pour des travaux liés à un bien-fonds.21)
 2
 
 L'hypothèque légale pour les créances mentionnées à l'alinéa 1 prend rang
 avant tous les droits de gage conventionnels, dans l'ordre préférentiel décrit
 ci-devant.
+
 III. Cédules
 hypothécaires et
 lettres de rentes
@@ -1336,6 +1401,7 @@ Le Gouvernement édicte les ordonnances et instructions nécessaires pour
 organiser ces commissions et pour régler le mode de procéder aux
 estimations officielles et de les contrôler; il fixe en outre les émoluments à
 payer pour lesdites estimations, sous réserve de la loi sur les émoluments24).
+
 3
 
 Le créancier peut aussi demander l'estimation officielle quand il s'agit de la
@@ -1354,6 +1420,10 @@ gages
 
 Art. 93 Le métier de prêteur sur gages est régi par la loi sur l'industrie25).
 
+22
+
+211.1
+
 I. Protection de
 la possession
 par voie pénale
@@ -1363,10 +1433,6 @@ comminatoire
 Art. 94 Le juge autorise le possesseur d'un bien-fonds, lorsqu'il en fait la
 demande, à porter une défense menaçant d'une amende de 1 à 100 francs
 tout trouble de sa possession.
-
-21
-
-211.1
 
 II. Notification
 
@@ -1423,6 +1489,9 @@ une inspection approfondie. Après chaque inspection, il transmet son rapport
 au Département de la Justice, avec, le cas échéant, des propositions relatives
 aux mesures à prendre.
 
+23
+
+211.1
 3
 
 Les décisions du conservateur sont sujettes à recours au Département de la
@@ -1431,10 +1500,6 @@ Justice26). La procédure d'opposition est exclue.
 
 Les décisions du Département de la Justice sont sujettes à recours à la
 Chambre administrative du Tribunal cantonal.
-
-22
-
-211.1
 
 3. Statut du
 personnel
@@ -1473,6 +1538,7 @@ nommés à cet effet.
 Le mode de nomination, la rétribution et les attributions de ces géomètres,
 ainsi que les émoluments de mise à jour seront fixés par un décret du
 Parlement.
+
 VI. Publications
 
 Art. 104a19) 1 Le Service du registre foncier et du registre du commerce
@@ -1491,6 +1557,9 @@ c) la date de l'acquisition de la propriété par l'aliénateur;
 d) les parts de copropriété et de propriété par étages;
 e) la valeur de la contre-prestation, sauf en cas de partage successoral,
 d'avancement d'hoirie, de contrat de mariage ou de liquidation de biens.
+24
+
+211.1
 3
 
 Ne sont pas publiées :
@@ -1498,10 +1567,6 @@ Ne sont pas publiées :
 a) les acquisitions faites par voie de succession;
 b) les acquisitions d'immeubles situés dans la zone à bâtir, lorsque leur
 contenance est inférieure à un are;
-
-23
-
-211.1
 c) les acquisitions d'immeubles situés hors de la zone à bâtir, lorsque leur
 contenance est inférieure à cinq ares;
 d) les acquisitions qui font l'objet d'un acte authentique simplifié28);
@@ -1545,11 +1610,14 @@ l'heure de fermeture des auberges.
 Il est interdit d'influencer ou de chercher à influencer les enchères en
 promettant des boissons spiritueuses aux miseurs ou en leur en servant d'une
 façon abusive.
-
 3
 
 Les infractions à ces dispositions seront punies d'une amende de 50 à 1 000
 francs.
+
+25
+
+211.1
 
 B. Dettes
 d'auberges
@@ -1557,12 +1625,8 @@ d'auberges
 Art. 10830) Ne peuvent faire l'objet d'une action en justice les créances
 résultant de la consommation de boissons alcooliques sur incitation, ou de
 leur vente à des personnes en état d'ébriété.
-
-24
-
-211.1
-
 Art. 10923)
+
 D. Courtiers de
 prêts
 
@@ -1596,6 +1660,7 @@ impose.
 
 Il est compétent pour infliger des amendes d'ordre aux contrevenants,
 conformément à l'article 943 du Code des obligations.
+
 3. Surveillance,
 recours
 
@@ -1613,7 +1678,7 @@ Les décisions du Département de la Justice sont sujettes à recours à la
 Chambre administrative du Tribunal cantonal. Le délai de recours est de 14
 jours.
 
-25
+26
 
 211.1
 
@@ -1678,7 +1743,7 @@ d'usufruit sur les arbres pourront encore être rachetés suivant les dispositio
 de la loi sur les forêts32) et de la loi concernant le rachat des droits de
 propriété et d'usufruit grevant les arbres situés sur le fonds d'un tiers31).
 
-26
+27
 
 211.1
 
@@ -1686,6 +1751,7 @@ propriété et d'usufruit grevant les arbres situés sur le fonds d'un tiers31).
 
 Le droit de vaine pâture et de parcours sera aboli dès que la moitié des
 propriétaires fonciers le demanderont.
+
 B. Gages
 immobiliers
 I. Assimilation
@@ -1741,7 +1807,7 @@ réservées par le Code civil suisse.
 Il en sera de même des dispositions du Code civil français et du Code de
 procédure civile français.
 
-27
+28
 
 211.1
 
@@ -1762,7 +1828,7 @@ Loi du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1
 modifiant le Code civil suisse (Effets généraux du mariage, régime matrimonial et
 successions) approuvée par le Conseil fédéral le 25 janvier 1988.
 
-28
+29
 
 211.1
 
@@ -1845,7 +1911,7 @@ Nouvelle teneur selon le ch. I de la loi du 22 décembre 1983, en vigueur depuis
 Introduite par l'art. 78, al. 2, de la loi du 20 mai 1998 sur les forêts, en vigueur depuis le
 1er janvier 1999
 
-29
+30
 
 211.1
 22)
@@ -1911,8 +1977,16 @@ Nouvelle teneur selon l'art. 24 de la loi du 22 novembre 2006 sur la politique d
 jeunesse (RSJU 853.21), en vigueur depuis le 1er février 2007
 44)
 RSJU 853.21
+45)
+Introduit par le ch. I de la loi du 20 juin 2007, en vigueur depuis le 1er septembre 2007
+46)
+RSJU 321.1
+47)
+RSJU 175.1
+48)
+RS 311.0
 
-30
+31
 
 211.1
 
@@ -1920,193 +1994,198 @@ TABLE DES MATIERES
 Article
 TITRE PREMIER : Des autorités compétentes et de la procédure
 A. Autorités judiciaires
-I. En général .................................................................................................................. 1
+I. En général................................................................................................................... 1
 II. Juge civil .................................................................................................................... 2
 B. Autorités administratives
-I. Maire........................................................................................................................... 8
-II. Conseil communal ..................................................................................................... 9
+I. Maire ........................................................................................................................... 8
+II. Conseil communal...................................................................................................... 9
 lll. Recette et Administration de district ........................................................................ 9a
-lV. Juge administratif ................................................................................................... 10
-V. Ministère public ....................................................................................................... 11
-Vl. Gouvernement........................................................................................................ 12
-VlI. Recours et procédure de recours .......................................................................... 13
+lV. Juge administratif.................................................................................................... 10
+V. Officier de police judiciaire ..................................................................................... 10a
+VI. Ministère public....................................................................................................... 11
+VlI. Gouvernement ....................................................................................................... 12
+VlII. Recours et procédure de recours.......................................................................... 13
 TITRE DEUXIEME : Dispositions organiques et droit civil cantonal
 CHAPITRE PREMIER : Dispositions générales
-A. Authenticité.............................................................................................................. 14
+A. Authenticité .............................................................................................................. 14
 B. Publication
-I. En général ................................................................................................................ 15
+I. En général................................................................................................................. 15
 II. Publication spéciale
-1. Dans le Journal officiel............................................................................................. 16
-2. Triple publication...................................................................................................... 17
-III. Dans la Feuille officielle suisse du commerce ........................................................ 18
+1. Dans le Journal officiel ............................................................................................. 16
+2. Triple publication ...................................................................................................... 17
+III. Dans la Feuille officielle suisse du commerce......................................................... 18
 CHAPITRE II : Des personnes
 A. Etat civil
-I. Organisation ............................................................................................................. 19
+I. Organisation.............................................................................................................. 19
 II. Obligation de donner avis des naissances dont la mère n'est pas mariée
-avec le père ................................................................................................................. 20
-B. Corporations d'allmends et autres ........................................................................... 21
+avec le père ................................................................................................................ 20i
+B. Expulsion immédiate du logement commun en cas de crise
+I. Décision .................................................................................................................. 20a
+II. Recours.................................................................................................................. 20b
+lll. Renvoi ................................................................................................................... 20c
+C. Corporations d'allmends et autres ........................................................................... 21
 CHAPITRE III : De la famille
 A. Registre des régimes matrimoniaux ........................................................................ 22
-B. Offices de consultation conjugale ou familiale....................................................... 22a
+B. Offices de consultation conjugale ou familiale ....................................................... 22a
+32
+
+211.1
+Article
 C. Autorité parentale
 I. Son retrait ................................................................................................................. 23
 II. Son rétablissement .................................................................................................. 24
 D. Protection de l'enfant
 I. En général ................................................................................................................ 25
-31
+II. Droit d'aviser et obligation de signaler ..................................................................... 26
+III. Surveillance des enfants placés ............................................................................. 27
+E. Organisation de la tutelle
+I. Autorités de tutelle
+1. Autorité tutélaire ordinaire........................................................................................ 28
+2. Autorités tutélaires bourgeoises............................................................................... 29
+3. Compétence ............................................................................................................ 30
+4. Autorités de surveillance.......................................................................................... 31
+II. Procédure d'interdiction
+1. Interdiction au sens des articles 369 et 370 CC....................................................... 32
+2. Interdiction volontaire............................................................................................... 33
+3. Publication ............................................................................................................... 34
+4. Registre des tutelles ................................................................................................ 35
+5. Privation partielle de la capacité, mainlevée de l'interdiction ................................... 36
+6. Tuteur officiel ........................................................................................................... 37
+III. Dispense d'accepter les fonctions de tuteur ........................................................... 38
+IV. Inventaire................................................................................................................ 39
+V. Garde des titres et autres choses semblables Placement des deniers ................... 40
+VI. Rapport sur la personne du pupille......................................................................... 41
+VII. Comptes de tutelle
+1. Teneur et délai......................................................................................................... 42
+2. Mesures en cas de négligence du tuteur ................................................................. 43
+3. Examen du compte par le pupille......................................................................... 4411
+4. Examen et approbation
+a) Par l'autorité tutélaire............................................................................................... 45
+b) Par le Département de la Justice............................................................................. 46
+5. Recours ................................................................................................................... 47
+6. Garde des comptes de tutelle .................................................................................. 48
+VIII. Responsabilité...................................................................................................... 49
+F. Indivision en participation ........................................................................................ 50
+G. Asile de famille........................................................................................................ 51
+CHAPITRE IV : Des successions
+B. Successions en déshérence.................................................................................... 53
+C. Mesures conservatoires
+I. Procédure des scellés .............................................................................................. 54
+II. Inventaire successoral ............................................................................................. 55
+lll. Recherche des hériters ......................................................................................... 55a
+
+33
 
 211.1
 Article
-II. Droit d'aviser et obligation de signaler...................................................................... 26
-III. Surveillance des enfants placés.............................................................................. 27
-E. Organisation de la tutelle
-I. Autorités de tutelle
-1. Autorité tutélaire ordinaire ........................................................................................ 28
-2. Autorités tutélaires bourgeoises ............................................................................... 29
-3. Compétence............................................................................................................. 30
-4. Autorités de surveillance .......................................................................................... 31
-II. Procédure d'interdiction
-1. Interdiction au sens des articles 369 et 370 CC ....................................................... 32
-2. Interdiction volontaire ............................................................................................... 33
-3. Publication................................................................................................................ 34
-4. Registre des tutelles................................................................................................. 35
-5. Privation partielle de la capacité, mainlevée de l'interdiction.................................... 36
-6. Tuteur officiel............................................................................................................ 37
-III. Dispense d'accepter les fonctions de tuteur............................................................ 38
-IV. Inventaire ................................................................................................................ 39
-V. Garde des titres et autres choses semblables Placement des deniers.................... 40
-VI. Rapport sur la personne du pupille ......................................................................... 41
-VII. Comptes de tutelle
-1. Teneur et délai ......................................................................................................... 42
-2. Mesures en cas de négligence du tuteur ................................................................. 43
-3. Examen du compte par le pupille ......................................................................... 4410
-4. Examen et approbation
-a) Par l'autorité tutélaire ............................................................................................... 45
-b) Par le Département de la Justice ............................................................................. 46
-5. Recours.................................................................................................................... 47
-6. Garde des comptes de tutelle .................................................................................. 48
-VIII. Responsabilité ...................................................................................................... 49
-F. Indivision en participation......................................................................................... 50
-G. Asile de famille ........................................................................................................ 51
-CHAPITRE IV : Des successions
-B. Successions en déshérence .................................................................................... 53
-C. Mesures conservatoires
-I. Procédure des scellés............................................................................................... 54
-II. Inventaire successoral ............................................................................................. 55
-lll. Recherche des hériters.......................................................................................... 55a
 lV. Testaments
 1. Annonce au registre central ................................................................................... 55b
 2. Ouverture ............................................................................................................... 55c
 3. Garde ....................................................................................................................... 56
 V. Certificats d'héritier et d'exécuteur testamentaire .................................................. 56a
-
-32
-
-211.1
-Article
 D. Partage
-I. Limite de morcellement............................................................................................. 57
-II. Estimation des biens-fonds dans les partages......................................................... 58
+I. Limite de morcellement ............................................................................................. 57
+II. Estimation des biens-fonds dans les partages ......................................................... 58
 CHAPITRE V : Des droits réels
 A. Accessoires ............................................................................................................. 59
 B. Terres nouvelles, choses sans maître et biens du domaine public
-l. Terres nouvelles ....................................................................................................... 60
+l. Terres nouvelles........................................................................................................ 60
 II. Choses sans maître et biens du domaine public
-1. Occupation............................................................................................................... 61
-2. Usage et exploitation ............................................................................................... 62
-III. Territoires en mouvement permanent................................................................... 62a
+1. Occupation ............................................................................................................... 61
+2. Usage et exploitation................................................................................................ 62
+III. Territoires en mouvement permanent ................................................................... 62a
 C. Droits de voisinage
 I. Constructions et plantations
-1. Distances à la limite................................................................................................. 63
+1. Distances à la limite ................................................................................................. 63
 2. Bâtiments contigus et annexes ................................................................................ 64
 3. Parties saillantes du bâtiment .................................................................................. 65
-4. Fosses d'aisances et à fumier ................................................................................. 66
-5. Droit de reconstruire ................................................................................................ 67
+4. Fosses d'aisances et à fumier.................................................................................. 66
+5. Droit de reconstruire................................................................................................. 67
 6. Murs coupe-feu
-a) Obligation ................................................................................................................ 68
+a) Obligation................................................................................................................. 68
 b) Propriété .................................................................................................................. 69
 c) Exhaussement ......................................................................................................... 70
 7. Murs de soutènement et talus
-a) Obligation de construire; exécution ......................................................................... 71
+a) Obligation de construire; exécution.......................................................................... 71
 b) Propriété .................................................................................................................. 72
-8. Clôtures ................................................................................................................... 73
+8. Clôtures.................................................................................................................... 73
 9. Arbres et buissons ................................................................................................... 74
-10. Ombre portée......................................................................................................... 75
-11. Utilisation de murs placés à la limite...................................................................... 76
+10. Ombre portée ......................................................................................................... 75
+11. Utilisation de murs placés à la limite ...................................................................... 76
 12. Droit de passage sur le fonds voisin ...................................................................... 77
-II. Plantations forestières ............................................................................................. 78
-III. Ouvrages servant à la vidange des forêts .............................................................. 79
-IV. Droits de passage, de barre et d'irrigation et clôtures ............................................ 80
+II. Plantations forestières.............................................................................................. 78
+III. Ouvrages servant à la vidange des forêts............................................................... 79
+IV. Droits de passage, de barre et d'irrigation et clôtures............................................. 80
 D. Restrictions de droit public
-I. Antiquités, monuments naturels, etc......................................................................... 81
-II. Ouvrages de protection contre les éléments............................................................ 82
-III. Clôtures de sécurité................................................................................................ 83
-IV. Signaux et repères topographiques et cadastraux ................................................. 84
-E. Dérivation de sources.............................................................................................. 85
+I. Antiquités, monuments naturels, etc. ........................................................................ 81
+II. Ouvrages de protection contre les éléments ............................................................ 82
+III. Clôtures de sécurité ................................................................................................ 83
+IV. Signaux et repères topographiques et cadastraux.................................................. 84
+E. Dérivation de sources .............................................................................................. 85
+34
+
+211.1
+Article
 F. Forêts et pâturages communs, etc., qui ne peuvent être partagés.......................... 86
 G. Gages immobiliers
 I. Purge hypothécaire................................................................................................... 87
 II. Hypothèques légales ............................................................................................... 88
-33
-
-211.1
-Article
 III. Cédules hypothécaires et lettres de rentes
-1. Signature.................................................................................................................. 89
+1. Signature ................................................................................................................. 89
 3. Lettres de rente Estimation officielle ........................................................................ 91
 H. Gages mobiliers
-I. Engagement du bétail ............................................................................................... 92
-II. Profession de prêteur sur gages .............................................................................. 93
+I. Engagement du bétail............................................................................................... 92
+II. Profession de prêteur sur gages.............................................................................. 93
 I. Protection de la possession par voie pénale
-I. Défense comminatoire .............................................................................................. 94
+I. Défense comminatoire.............................................................................................. 94
 II. Notification ............................................................................................................... 95
-III. Opposition ............................................................................................................... 96
+III. Opposition............................................................................................................... 96
 J. Registre foncier
-I. Circonscriptions......................................................................................................... 97
-II. Arrondissement ........................................................................................................ 98
+I. Circonscriptions ........................................................................................................ 97
+II. Arrondissement........................................................................................................ 98
 III. Organisation
-1. Dispositions d'exécution........................................................................................... 99
-2. Autorité de surveillance.......................................................................................... 100
-3. Statut du personnel ................................................................................................ 101
+1. Dispositions d'exécution .......................................................................................... 99
+2. Autorité de surveillance ......................................................................................... 100
+3. Statut du personnel................................................................................................ 101
 IV. Inscription au registre foncier
-1. Immeubles du domaine public................................................................................ 102
+1. Immeubles du domaine public ............................................................................... 102
 2. Réquisition des inscriptions par les notaires .......................................................... 103
 V. Mise à jour des plans cadastraux .......................................................................... 104
 VI. Publications ........................................................................................................ 104a
 CHAPITRE VI : Des obligations
 A. Enchères
-I. Vente aux enchères publiques ................................................................................ 105
-II. Autres ventes aux enchères................................................................................... 106
-III. Abus...................................................................................................................... 107
-B. Dettes d'auberges.................................................................................................. 108
-D. Courtiers de prêts .................................................................................................. 110
+I. Vente aux enchères publiques................................................................................ 105
+II. Autres ventes aux enchères .................................................................................. 106
+III. Abus ..................................................................................................................... 107
+B. Dettes d'auberges ................................................................................................. 108
+D. Courtiers de prêts.................................................................................................. 110
 E. Registre du commerce
 1. Arrondissement, dispositions d'exécution .............................................................. 111
-2. Amende d'ordre...................................................................................................... 112
-3. Surveillance, recours.............................................................................................. 113
+2. Amende d'ordre ..................................................................................................... 112
+3. Surveillance, recours ............................................................................................. 113
+
+35
+
+211.1
+Article
 TITRE TROISIEME : Dispositions transitoires
 CHAPITRE PREMIER : De la famille
 Nom ........................................................................................................................... 114
 Droit de cité ................................................................................................................ 115
 Régime matrimonial des époux mariés entre le 1.1.1912 et
 le 31.12.1987 Déclaration de maintien ou d'assujettissement.................................... 116
-
-34
-
-211.1
-Article
 CHAPITRE II : Des droits réels
 A. Servitudes foncières
 I. Arbres situés dans le fonds d'autrui ........................................................................ 117
 II. Droits de pacage, droits d'usage en bois et autres semblables ............................. 118
 B. Gages immobiliers
 I. Assimilation des droits de gage immobilier de l'ancien droit à
-ceux du nouveau droit ............................................................................................... 119
+ceux du nouveau droit................................................................................................ 119
 II. Droit de profiter de la case libre en cas de paiement
-par amortissements ................................................................................................... 120
+par amortissements.................................................................................................... 120
 CHAPITRE III : Dispositions diverses
-A. Le Code civil suisse applicable comme droit complémentaire............................... 125
-C. Abrogation du droit civil cantonal ......................................................................... 127
-D. Entrée en vigueur de la loi .................................................................................... 128
+A. Le Code civil suisse applicable comme droit complémentaire ............................... 125
+C. Abrogation du droit civil cantonal.......................................................................... 127
+D. Entrée en vigueur de la loi ..................................................................................... 128
 
-35
+36
