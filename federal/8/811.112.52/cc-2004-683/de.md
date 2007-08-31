@@ -4,8 +4,8 @@ sr: "811.112.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/683"
 title: "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20041101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Prüfungsmodells für den Studiengang zum eidgenössischen
 Apothekerdiplom an der Universität Basel,
 der Ecole de Pharmacie Genève-Lausanne und
 der Eidgenössischen Technischen Hochschule Zürich
-vom 21. Oktober 2004 (Stand am 2. November 2004)
+vom 21. Oktober 2004 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -162,12 +162,12 @@ Examinatorinnen und Examinatoren
 Die Ausbildungsinstitutionen bezeichnen die Examinatorinnen und Examinatoren
 aus dem Kreis der Personen, die an der Lehre im Rahmen des Modells nach dieser
 Verordnung beteiligt sind.
-Art. 9
+Art. 92
 
 Kreditpunktesystem
 
 Die Leistungen der Studierenden werden mit einem Kreditpunktesystem bewertet,
-das dem Europäischen Kreditpunktesystem (ECTS) entspricht.
+das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 
 4. Abschnitt:
 Eidgenössisches Diplom für Apothekerinnen und Apotheker
@@ -203,7 +203,16 @@ angemeldet hat.
 
 2 Über die Zulassung entscheidet der Leitende Ausschuss.
 
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4339).
+
+3
+
+811.112.52
 Art. 12
+
+Medizinalpersonen
 
 Umfang und Benotung der Schlussprüfung
 
@@ -212,13 +221,6 @@ Umfang und Benotung der Schlussprüfung
 Schlussprüfung umfasst fünf fächerübergreifende Einzelprüfungen, zusammengesetzt aus insgesamt höchstens zehn Teilprüfungen.
 
 2 Die Leistungen der Studierenden werden in Schritten von halben Noten bewertet.
-
-3
-
-811.112.52
-
-Medizinalpersonen
-
 3 Für jede Einzelprüfung wird eine Hauptnote erteilt. Diese wird aus dem Mittel der
 
 gewichteten Teilnoten für die darin enthaltenen Teilprüfungen berechnet und auf
@@ -262,21 +264,20 @@ Endgültiger Ausschluss
 Ein endgültiger Ausschluss von der Schlussprüfung hat den endgültigen Ausschluss
 von sämtlichen weiteren Medizinalprüfungen (Modellstudiengang oder herkömmlicher Studiengang anderer Fakultäten) zur Folge, die damit im Wesentlichen vergleichbar sind.
 
+4
+
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+für den Studiengang zum eidgenössischen Apothekerdiplom
+
+811.112.52
+
 5. Abschnitt: Durchlässigkeit
 Art. 17
 
 Wechsel in den gestuften Studiengang
 
 Über die Anrechnung von Prüfungsleistungen beim Wechsel in den gestuften Studiengang nach dieser Verordnung entscheidet die aufnehmende Ausbildungsinstitution.
-
-4
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-für den Studiengang zum eidgenössischen Apothekerdiplom
-
 Art. 18
-
-811.112.52
 
 Wechsel zwischen Ausbildungsinstitutionen mit gestuftem
 Studiengang
@@ -338,6 +339,12 @@ c.
 die Namen der Studierenden, die in den Studiengang gewechselt haben,
 zwecks Überprüfung der Zulassung zu den eidgenössischen Medizinalprüfungen.
 
+5
+
+811.112.52
+
+Medizinalpersonen
+
 7. Abschnitt: Gebühren und Entschädigungen
 Art. 21
 
@@ -348,16 +355,11 @@ Gebühren
 len werden von der entsprechenden Ausbildungsinstitution festgelegt und erhoben.
 2 Für die Schlussprüfung beträgt die Prüfungsgebühr 520 Franken.
 
-5
-
-811.112.52
 Art. 22
-
-Medizinalpersonen
 
 Entschädigung für Freipraktizierende in der Schlussprüfung
 
-Frei praktizierende Medizinalpersonen erhalten für die Mitwirkung bei der Schlussprüfung auf die Entschädigungsansätze, die in den Artikeln 7 und 11 der Verordnung vom 12. November 19842 über Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von 200 Prozent.
+Frei praktizierende Medizinalpersonen erhalten für die Mitwirkung bei der Schlussprüfung auf die Entschädigungsansätze, die in den Artikeln 7 und 11 der Verordnung vom 12. November 19843 über Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von 200 Prozent.
 
 8. Abschnitt: Auswertung des Modells und Berichterstattung
 Art. 23
@@ -372,26 +374,42 @@ Art. 24
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+
+3
+4
+5
+
+6
+
 a.
 
-Verordnung vom 31. Oktober 20003 über die Erprobung eines besonderen
+Verordnung vom 31. Oktober 20004 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische
 Wissenschaften der Eidgenössischen Technischen Hochschule Zürich und
 des eidgenössischen Diploms für Apothekerinnen und Apotheker;
 
 b.
 
-Verordnung vom 31. Oktober 20004 über die Erprobung eines besonderen
+Verordnung vom 31. Oktober 20005 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische
 Wissenschaften des Departements Pharmazie der Universität Basel und des
 eidgenössischen Diploms für Apothekerinnen und Apotheker;
 
-c.
+SR 811.112.11
+[AS 2000 2810, 2003 3403 Anhang Ziff. 4]
+[AS 2000 2817, 2003 3403 Anhang Ziff. 1]
 
-Verordnung vom 3. September 20035 über die Erprobung eines besonderen
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+für den Studiengang zum eidgenössischen Apothekerdiplom
+
+811.112.52
+
+Verordnung vom 3. September 20036 über die Erprobung eines besonderen
 Ausbildungs- und Prüfungsmodells für den Studiengang Pharmazeutische
 Wissenschaften der Abteilung Pharmazie der Universität Genf und für das
 eidgenössische Diplom für Apothekerinnen und Apotheker.
+
+c.
 
 Art. 25
 
@@ -402,25 +420,8 @@ Einführung des gestuften Studienganges
 eingeführt:
 a.
 
-2
-3
-4
-5
-
-6
-
 für Studienanfängerinnen und Studienanfänger der Bachelorstufe: ab dem
 Studienjahr 2004/2005;
-
-SR 811.112.11
-[AS 2000 2810, 2003 3403 Anhang Ziff. 4]
-[AS 2000 2817, 2003 3403 Anhang Ziff. 1]
-[AS 2003 3403]
-
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-für den Studiengang zum eidgenössischen Apothekerdiplom
-
-811.112.52
 
 b.
 
@@ -457,6 +458,9 @@ Letztmalige Durchführung der Prüfungen nach bisherigem Recht
 1 An den Prüfungssitzen Basel und Zürich werden die Prüfungen nach bisherigem
 
 Recht letztmals durchgeführt:
+
+6
+
 a.
 
 erste Vordiplomprüfung:
@@ -480,6 +484,14 @@ d.
 Schlussprüfung:
 
 2010
+
+[AS 2003 3403]
+
+7
+
+811.112.52
+
+Medizinalpersonen
 
 2 Am Prüfungssitz Genf werden die Prüfungen nach bisherigem Recht letztmals
 
@@ -512,10 +524,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2004 in Kraft.
 
-7
-
-811.112.52
-
 8
-
-Medizinalpersonen
