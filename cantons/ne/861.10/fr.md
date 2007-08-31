@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.10"
 title: "Loi sur la police du feu"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57236/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/57237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10830"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du feu (LPF)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 6 décembre 1995,
@@ -687,20 +687,21 @@ Intervention
 d'autres
 organismes
 
-Art. 46 1Si le sinistre est important, le commandant du corps de sapeurspompiers de la commune sur le territoire de laquelle le sinistre s'est produit
+Art. 467) 1Si le sinistre est important, le commandant du corps de sapeurspompiers de la commune sur le territoire de laquelle le sinistre s'est produit
 peut faire appel:
 a) aux corps de sapeurs-pompiers des communes voisines;
-
 6)
+7)
 
 Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2001
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 9
 
 861.10
 b) à un autre centre de secours que celui auquel elle est rattachée, selon les
 prescriptions édictées par le Conseil d'Etat;
-c) à la police locale ou cantonale;
+c) à la police neuchâteloise;
 d) à l'organisation de la protection civile;
 e) au maître ramoneur.
 2
@@ -709,7 +710,7 @@ Ces organismes sont tenus de répondre immédiatement à l'appel qui leur est
 adressé.
 3
 
-L'intervention de la police locale ou cantonale se borne, en principe, à assurer
+L'intervention de la police neuchâteloise se borne, en principe, à assurer
 l'ordre et la sécurité aux abords du lieu du sinistre et à en permettre le libre
 accès au personnel du service de défense.
 Commandement
@@ -739,7 +740,7 @@ CHAPITRE PREMIER
 Pénalités
 Contraventions
 
-Art. 487) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 488) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
@@ -769,7 +770,7 @@ d'une société commerciale ou d'une entreprise individuelle, les
 dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
 
-7)
+8)
 
 10
 
@@ -803,7 +804,7 @@ Dispositions
 modifiées
 
 Art. 52 L'article 99, alinéa 1, de la loi concernant l'introduction du code civil
-suisse, du 22 mars 19108), est complété par le chiffre 9 suivant:
+suisse, du 22 mars 19109), est complété par le chiffre 9 suivant:
 Art. 99
 9.
 
@@ -811,10 +812,10 @@ Art. 99
 
 ...
 
-9)
+10)
 
 Art. 53 L'article 23, alinéa 1, de la loi pour l'exécution de la loi fédérale sur la
-poursuite pour dettes et la faillite, du 22 mars 191010), est complété par la lettre
+poursuite pour dettes et la faillite, du 22 mars 191011), est complété par la lettre
 h suivante:
 Art. 23
 h)
@@ -823,9 +824,9 @@ h)
 
 ...
 
-11)
+12)
 
-La loi sur la police du feu, du 28 mai 196212), est abrogée dès l'entrée
+La loi sur la police du feu, du 28 mai 196213), est abrogée dès l'entrée
 en vigueur de la présente loi.
 
 Abrogation du droit Art. 54
@@ -850,17 +851,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 24 juin 1996.
 L'entrée en vigueur est fixée avec effet au 1er juillet 1996.
 
-8)
+9)
 
 RSN 211.1
 Texte inséré dans ladite loi
-10)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 11)
-Texte inséré dans ladite loi
+RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
 12)
+Texte inséré dans ladite loi
+13)
 RLN III 128
-9)
+10)
 
 11
 
