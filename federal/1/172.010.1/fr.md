@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060701-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 20 juin 2006)
+du 25 novembre 1998 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -127,13 +127,10 @@ sa proposition.2
 Introduit par le ch. 1 de l’annexe 2 à l’O du 24 mai 2006 sur la transparence, en vigueur
 depuis le 1er juillet 2006 (RS 152.31).
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
-2 Le département responsable remet en temps utile à la Chancellerie fédérale la pro-
-
-position définitive en vue de l’ouverture d’une procédure de co-rapport.
 2 Le département responsable remet en temps utile à la Chancellerie fédérale la
 
 proposition définitive en vue de l’ouverture d’une procédure de co-rapport.
@@ -174,7 +171,6 @@ Composition
 
 3
 4
-5
 
 a.
 
@@ -192,15 +188,8 @@ d.
 
 les offices et leurs subdivisions;
 
-e.
-
-les commissions à pouvoir décisionnel (à l’exclusion des commissions de
-recours visées aux art. 71a à 71d de la LF du 20 déc. 1968 sur la procédure
-administrative, PA5 et par l’O du 3 fév. 1993 concernant l’organisation et la
-
 Introduit par le ch. I de l’O du 19 nov. 2003 (RO 2003 4117).
 RS 171.10
-RS 172.021
 
 3
 
@@ -208,8 +197,14 @@ RS 172.021
 
 Organisation de l'administration fédérale
 
+e.
+
+les commissions à pouvoir décisionnel (à l’exclusion des commissions de
+recours visées aux art. 71a à 71d de la LF du 20 déc. 1968 sur la procédure
+administrative, PA5 et par l’O du 3 fév. 1993 concernant l’organisation et la
 procédure des commissions fédérales de recours et d’arbitrage6), ainsi que
 d’autres unités rattachées administrativement;
+
 f.
 
 les établissements et les entreprises autonomes.
@@ -253,19 +248,24 @@ la gestion des ressources, assimilées à l’administration fédérale centrale
 
 juridique ainsi que leurs propres organes et constituent une entité comptable distincte.
 
+5
 6
+
 7
 8
 
 4
 
-RS 173.31
+RS 172.021
+[RO 1993 879 2079, 1996 518 1799, 1997 2823, 1998 665, 1999 1070 3497, 2000 2847,
+2001 2197 2747 3294 3597, 2002 3635 4160, 2003 2122, 2004 2155 5267, 2005 2695.
+RO 2006 4705 ch. I 5]
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
 Abrogé par l’art. 77 de l’O du 5 avril 2006 sur les finances de la Confédération
 (RS 611.01).
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 Section 2
 
@@ -416,7 +416,7 @@ Conseil fédéral, ainsi qu’à l’élimination des divergences.
 
 6
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 Section 3
 Art. 17
@@ -471,7 +471,7 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 loi du 7 oct. 2005 (RS 611.0).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l’O 5 avril 2006 (RS 611.01).
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
 
 7
 
@@ -543,7 +543,7 @@ RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le P
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -677,7 +677,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 Section 619
 
@@ -838,7 +838,7 @@ consulter toutes les pièces qui les concernent et s’exprimer (art. 26 à 28 P
 
 RS 172.021
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 Art. 27h
 
@@ -952,7 +952,7 @@ lui proposant d’approuver l’acte sous réserve ou de refuser l’approbation
 
 14
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -1087,7 +1087,7 @@ l’attribution des unités administratives décentralisées et, pour autant qu�
 ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
 et leurs compétences décisionnelles.
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 Art. 29
 
@@ -1250,7 +1250,7 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigue
 1er fév. 2004 (RO 2004 433).
 Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -1365,13 +1365,15 @@ suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 20
 à l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O
 du 18 août 2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004
 (RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257), le ch. 2 de l’annexe
-à l’O du 27 avril 2005 (RO 2005 2885), ch. II 1 de l’O du 26 oct. 2005 (RO 2005 5441) et
-le ch. III 1 de l’O du 10 mars 2006 (RO 2006 1089).
+à l’O du 27 avril 2005 (RO 2005 2885), le ch. II 1 de l’O du 26 oct. 2005 (RO 2005
+5441), le ch. III 1 de l’O du 10 mars 2006 (RO 2006 1089), le ch. II 1 de l’O du
+22 août 2007 (RO 2007 3967) et de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision (RS 221.302.3).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -1438,10 +1440,10 @@ Office fédéral de la culture
 Bundesamt für Kultur
 Ufficio federale della cultura
 Uffizi federal da cultura
-Archives fédérales
+Archives fédérales suisses40
 Schweizerisches Bundesarchiv
-Archivio federale
-Archiv federal
+Archivio federale svizzero41
+Archiv federal svizzer42
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1449,26 +1451,40 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Office fédéral de la santé publique
 Bundesamt für Gesundheit
 Ufficio federale della sanità pubblica
-Uffizi federal da sanitad
+Uffizi federal da sanadad publica43
 Office fédéral de la statistique
 Bundesamt für Statistik
 Ufficio federale di statistica
 Uffizi federal da statistica
+
+40
+41
+42
+43
+
+22
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Organisation du gouvernement et de l'administration – O
+
+172.010.1
+
 Office fédéral des assurances sociales
-Bundesamt für Sozialversicherung
+Bundesamt für Sozialversicherungen44
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
 Secrétariat d’Etat à l’éducation et à la recherche
 Staatssekretariat für Bildung und Forschung
 Segreteria di Stato per l’educazione e la ricerca
 Secretariat da stadi per furmaziun e perscrutaziun
-
-22
-
-Organisation du gouvernement et de l'administration - O
-
-172.010.1
-
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Domaine des écoles polytechniques fédérales
@@ -1495,6 +1511,18 @@ Laboratoire fédéral d’essai des matériaux et de recherches (LFEM)
 Eidgenössische Materialprüfunga- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
+
+44
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+23
+
+172.010.1
+
+Organisation de l'administration fédérale
+
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 (IFAEPE)
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
@@ -1507,12 +1535,6 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
-
-23
-
-172.010.1
-
-Organisation de l'administration fédérale
 
 Département fédéral de justice et police
 Eidgenössisches Justiz-und Polizeidepartement
@@ -1539,26 +1561,35 @@ Office fédéral de métrologie (METAS)
 Bundesamt für Metrologie (METAS)
 Ufficio federale di metrologia (METAS)
 Uffizi federal da metrologia (METAS)
+
+24
+
+Organisation du gouvernement et de l'administration – O
+
+172.010.1
+
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
-Institut suisse de droit comparé
-Schweizerisches Institut für Rechtsvergleichung
-Istituto svizzero di diritto comparato
-Institut svizzer da dretg cumparativ
+Autorité fédérale de surveillance en matière de révision (ASR)
+Eidgenössische Revisionsaufsichtsbehörde (RAB)
+Autorità federale di sorveglianza dei revisori (ASR)
+Autoritad federala da surveglianza en chaussas da revisiun (ASR)
 Institut Fédéral de la Propriété Intellectuelle
 Eidgenössisches Institut für Geistiges Eigentum
 Istituto Federale della Proprietà Intellettuale
 Institut Federal da Proprietad Intellectuala
+Institut suisse de droit comparé
+Schweizerisches Institut für Rechtsvergleichung
+Istituto svizzero di diritto comparato
+Institut svizzer da dretg cumparativ
 Ministère public de la Confédération
 Bundesanwaltschaft
 Ministero pubblico della Confederazione
 Procura publica federala
-
-24
-
-Organisation du gouvernement et de l'administration - O
-
-172.010.1
+Service chargé de la surveillance de la correspondance par poste et télécommunication
+Dienst für die Überwachung des Post- und Fernmeldeverkehrs
+Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
 Département fédéral de la défense, de la protection de la population
 et des sports
@@ -1571,11 +1602,21 @@ Secrétariat général
 Generalsekretariat
 Segreteria generale
 Secretariat general
-Direction de la politique de sécurité40
+Direction de la politique de sécurité45
 Direktion für Sicherheitspolitik
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direction du Renseignement stratégique41
+45
+
+état-major
+
+25
+
+172.010.1
+
+Organisation de l'administration fédérale
+
+Direction du Renseignement stratégique46
 Direktion für Strategischen Nachrichtendienst
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1599,19 +1640,6 @@ Instruction supérieure des cadres de l’armée
 Höhere Kaderausbildung der Armee
 Istruzione superiore dei quadri dell’esercito
 Instrucziun superiura dal cader da l’armada
-
-40
-41
-
-état-major
-état-major
-
-25
-
-172.010.1
-
-Organisation de l'administration fédérale
-
 Forces terrestres
 Heer
 Forze terrestri
@@ -1628,6 +1656,17 @@ Base d’aide au commandement
 Führungsunterstützungsbasis
 Base d’aiuto alla condotta
 Basa d’agid al commando
+
+46
+
+26
+
+état-major
+
+Organisation du gouvernement et de l'administration – O
+
+172.010.1
+
 Groupement armasuisse
 Gruppe armasuisse
 Aggruppamento armasuisse
@@ -1655,12 +1694,6 @@ Uffizi federal da sport
 2. Unités de l’administration fédérale décentralisée:
 Aucune
 
-26
-
-Organisation du gouvernement et de l'administration - O
-
-172.010.1
-
 Département fédéral des finances
 Eidgenössisches Finanzdepartement
 Dipartimento federale delle finanze
@@ -1674,6 +1707,13 @@ Administration fédérale des finances
 Eidgenössische Finanzverwaltung
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
+
+27
+
+172.010.1
+
+Organisation de l'administration fédérale
+
 Office fédéral du personnel
 Eidgenössisches Personalamt
 Ufficio federale del personale
@@ -1704,12 +1744,6 @@ Régie fédérale des alcools
 Eidgenössische Alkoholverwaltung
 Regia federale degli alcool
 Administraziun federala d’alcohol
-27
-
-172.010.1
-
-Organisation de l'administration fédérale
-
 Contrôle fédéral des finances
 Eidgenössische Finanzkontrolle
 Controllo federale delle finanze
@@ -1725,7 +1759,7 @@ Cassa federala da pensiun PUBLICA
 
 28
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -1821,7 +1855,7 @@ Uffizi federal da svilup dal territori
 
 30
 
-Organisation du gouvernement et de l'administration - O
+Organisation du gouvernement et de l'administration – O
 
 172.010.1
 
@@ -1850,12 +1884,6 @@ Commission d’arbitrage dans le domaine des chemins de fer
 Schiedskommission im Eisenbahnverkehr
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
-Service chargé de la surveillance de la correspondance par poste et
-télécommunication
-Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-Servizio di sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni
-Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
 
 31
 
