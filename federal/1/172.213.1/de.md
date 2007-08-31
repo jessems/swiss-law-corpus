@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20070101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 5. Dezember 2006)
+vom 17. November 1999 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -152,8 +152,8 @@ b.
 
 ...7
 
-Ämter 2. Kapitel:
-und weitere Verwaltungseinheiten
+2. Kapitel:
+Ämter und weitere Verwaltungseinheiten
 der zentralen Bundesverwaltung
 1. Abschnitt: Das Generalsekretariat
 Art. 4
@@ -196,8 +196,9 @@ Es instruiert Beschwerden gegen Ämter des Departements.
 2 Dem Generalsekretariat administrativ zugeordnet sind die Spielbankenkommission
 
 und deren Sekretariat.8
+3 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
 
-7
+Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 20009 betreffend die Über7
 8
 
 Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
@@ -211,12 +212,15 @@ seit 1. April 2000 [AS 2000 766].
 
 Bundeskanzlei und eidgenössische Departemente
 
+wachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet. Er erfüllt die Aufgaben nach den Artikeln 11–15 BÜPF
+selbstständig und ohne Weisungen des Departements.10
+
 2. Abschnitt: Gemeinsame Bestimmungen für die Ämter
 Art. 5
 1 Die Ziele nach den Artikeln 6, 9, 12, 15, 19 und 22 dienen den Verwaltungsein-
 
 heiten des Departements als Richtschnur bei der Erfüllung ihrer Aufgaben und bei
-der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.9
+der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.11
 2 Die Vorbereitung von nationalen und internationalen Erlassen im eigenen Auf-
 
 gabenbereich ist grundsätzlich Sache der einzelnen Ämter; im internationalen
@@ -242,18 +246,28 @@ Ziele und Funktionen
 
 1 Das Bundesamt für Justiz (BJ) ist unter Berücksichtigung der Zuständigkeiten
 
-anderer Departemente die Fachbehörde und das Dienstleistungszentrum10 des Bundes für Rechtsfragen. Es verfolgt insbesondere folgende Ziele:
+anderer Departemente die Fachbehörde und das Dienstleistungszentrum12 des Bundes für Rechtsfragen. Es verfolgt insbesondere folgende Ziele:
+a.
 
 9
 10
+11
+12
 
 4
-
-a.
 
 Schaffung rechtlicher Rahmenbedingungen für eine gerechte Ordnung des
 gesellschaftlichen Zusammenlebens und für eine gedeihliche wirtschaftliche
 Entwicklung des Landes;
+
+SR 780.1
+Eingefügt durch Ziff. II 2 der V vom 22. Aug. 2007 (AS 2007 3967).
+Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
+Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
+
+Organisationsverordnung für das EJPD
+
+172.213.1
 
 b.
 
@@ -271,14 +285,7 @@ d.
 Mitwirkung bei der Herstellung einer friedlichen internationalen Ordnung
 und bei der Harmonisierung der Rechtsentwicklung in Europa;
 
-Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
-
-Organisationsverordnung für das EJPD
-
 e.
-
-172.213.1
 
 Erhaltung und Sicherung des juristischen Fachwissens in der Bundesverwaltung und Förderung des Verständnisses für das Recht.
 
@@ -315,17 +322,11 @@ Regelungen über das Handelsregister und über das Zivilstands- und das
 Grundbuchwesen, das landwirtschaftliche Boden- und Pachtrecht sowie die
 Regelungen über den Erwerb von Grundstücken durch Personen im Ausland; nicht eingeschlossen ist das Immaterialgüterrecht;
 
-c.11 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
+c.13 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
 Opfer von Gewaltverbrechen;
-d.12 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
-mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, allgemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
-Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
-2 Das BJ erteilt in den Rechtsbereichen nach Absatz 1 Rechtsauskünfte und erstellt
-
-Rechtsgutachten zuhanden der Bundesversammlung, des Bundesrates und der Bundesverwaltung.
-
-11
-12
+d.14 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
+mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, all13
+14
 
 Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
@@ -336,6 +337,11 @@ Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
 
 Bundeskanzlei und eidgenössische Departemente
 
+gemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
+Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
+2 Das BJ erteilt in den Rechtsbereichen nach Absatz 1 Rechtsauskünfte und erstellt
+
+Rechtsgutachten zuhanden der Bundesversammlung, des Bundesrates und der Bundesverwaltung.
 3 Es überprüft sämtliche Entwürfe für rechtsetzende Erlasse auf ihre Verfassungs-
 
 und Gesetzmässigkeit, auf ihre Übereinstimmung und Vereinbarkeit mit dem geltenden nationalen und internationalen Recht, auf ihre inhaltliche Richtigkeit sowie, in
@@ -350,34 +356,32 @@ bereitet die Genehmigung kantonaler Erlasse in den Rechtsbereichen nach Absatz 1
 vor.
 6 Es bereitet die Berichte des Bundesrates zu Begnadigungen nach den Artikeln 394
 
-und 395 des Strafgesetzbuches13 (StGB) vor.
+und 395 des Strafgesetzbuches15 (StGB) vor.
 6a Es stellt eine rasch funktionierende internationale Rechtshilfe in Straf-, Verwal-
 
 tungs-, Zivil- und Handelssachen sicher und entscheidet über Rechtshilfeersuchen,
 Auslieferungen, Überstellungen sowie über die stellvertretende Strafverfolgung und
-Strafvollstreckung.14
+Strafvollstreckung.16
 7 Es wirkt als Zentralbehörde des Bundes im Bereich der internationalen Kindsent-
 
 führungen, des internationalen Minderjährigenschutzes, der internationalen Alimentensachen, der internationalen Erbschaftssachen und der internationalen Rechtshilfe
-in Zivil- und Handelssachen.15
+in Zivil- und Handelssachen.17
 8 Es instruiert Beschwerden, über die der Bundesrat entscheidet, mit Ausnahme von
 
-Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195816, SVG),
-Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197617 über
+Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195818, SVG),
+Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197619 über
 die politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
 Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
 9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
 Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
-die Folter. Es kann dazu Beraterinnen und Berater beiziehen.18
-10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
-11 Es führt eine Fachstelle für Rechtsinformatik.
+die Folter. Es kann dazu Beraterinnen und Berater beiziehen.20
 
-13
-14
 15
 16
 17
 18
+19
+20
 
 6
 
@@ -390,9 +394,12 @@ Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 
 Organisationsverordnung für das EJPD
 
-Art. 8
-
 172.213.1
+
+10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
+11 Es führt eine Fachstelle für Rechtsinformatik.
+
+Art. 8
 
 Besondere Bestimmungen
 
@@ -411,14 +418,14 @@ c.
 
 das Amt für das Handelsregister;
 
-d.19
+d.21
 
 ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
 und der Kantone.
 
-2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen20 geregelt.
+2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen22 geregelt.
 
-4. Abschnitt:21 Bundesamt für Polizei
+4. Abschnitt:23 Bundesamt für Polizei
 Art. 9
 
 Ziele und Funktionen
@@ -451,25 +458,16 @@ Sicherheits-, Polizei- und Strafverfolgungsbehörden.
 
 2 Zur Verfolgung dieser Ziele nimmt fedpol folgende Funktionen wahr:
 
-19
-20
-21
-
 a.
+
+21
+22
+23
 
 Es vollzieht Massnahmen zur Wahrung der inneren Sicherheit, soweit diese
 Aufgaben vom Bund wahrzunehmen sind, und führt dazu:
 1. das Analysezentrum für Fragen im Bereich der inneren Sicherheit,
 2. das Bundeslagezentrum;
-
-b.
-
-Es ist die Gerichtspolizeibehörde des Bundes.
-
-c.
-
-Es koordiniert und unterstützt interkantonale und internationale Ermittlungen.
-
 Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 SR 211.112.2, 211.432.1, 221.411, 331
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
@@ -480,6 +478,14 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 172.213.1
 
 Bundeskanzlei und eidgenössische Departemente
+
+b.
+
+Es ist die Gerichtspolizeibehörde des Bundes.
+
+c.
+
+Es koordiniert und unterstützt interkantonale und internationale Ermittlungen.
 
 d.
 
@@ -516,7 +522,7 @@ Besondere Aufgaben
 a.
 
 folgende Zentralstellen:
-1. Waffen22,
+1. Waffen24,
 2. Atom,
 3. Kriegsmaterial,
 4. Sprengstoff und Pyrotechnik;
@@ -551,15 +557,8 @@ Durchführung von Analysen der Internetkriminalität.
 
 unter Beizug aller interessierten Stellen von Bund und Kantonen und führt zu diesem
 Zweck eine Geschäftsstelle.
-3 Es
 
-ist unter Vorbehalt abweichender Spezialbestimmungen die Fachstelle des
-Bundes für das Ausweiswesen und führt die Koordinationsstelle im Bereich der
-Identitäts- und Legitimationsausweise.
-
-4 Es nimmt fremdenpolizeiliche Aufgaben mit Bezug zur inneren Sicherheit wahr.
-
-22
+24
 
 8
 
@@ -569,6 +568,13 @@ Organisationsverordnung für das EJPD
 
 172.213.1
 
+3 Es
+
+ist unter Vorbehalt abweichender Spezialbestimmungen die Fachstelle des
+Bundes für das Ausweiswesen und führt die Koordinationsstelle im Bereich der
+Identitäts- und Legitimationsausweise.
+
+4 Es nimmt fremdenpolizeiliche Aufgaben mit Bezug zur inneren Sicherheit wahr.
 5 Es koordiniert die Massnahmen zur Abwehr von strafbaren Handlungen an Bord
 
 schweizerischer Luftfahrzeuge im internationalen gewerbsmässigen Luftverkehr. Es
@@ -597,7 +603,7 @@ Besondere Zuständigkeiten
 1 Fedpol ist zuständig für die Verhängung von Einreisesperren gegen Ausländer-
 
 innen und Ausländer, welche die innere oder äussere Sicherheit der Schweiz gefährden. Politisch bedeutsame Fälle sowie Anträge auf Ausweisung aus der Schweiz
-nach Artikel 121 Absatz 2 der Bundesverfassung23 legt es nach Rücksprache mit
+nach Artikel 121 Absatz 2 der Bundesverfassung25 legt es nach Rücksprache mit
 dem EDA dem Departement vor; dieses kann sie dem Bundesrat zum Entscheid
 unterbreiten.
 2 Es leitet Nachforschungen nach dem Aufenthalt von Personen und Sachen sowie
@@ -605,21 +611,18 @@ unterbreiten.
 nach vermissten Personen im In- und Ausland.
 3 Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Aus-
 
-weisgesetz vom 22. Juni 200124.
+weisgesetz vom 22. Juni 200126.
 
-5. Abschnitt:25 Bundesamt für Migration
+5. Abschnitt:27 Bundesamt für Migration
 Art. 12
 
 Ziele und Funktionen
 
 1 Das Bundesamt für Migration (BFM) ist die Fachbehörde des Bundes für die
 
-Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtlingsrechts sowie des Schweizer Bürgerrechts. Es verfolgt insbesondere folgende
-Ziele:
-
-23
-24
-25
+Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flücht25
+26
+27
 
 SR 101
 SR 143.1
@@ -632,6 +635,8 @@ Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
 
 Bundeskanzlei und eidgenössische Departemente
 
+lingsrechts sowie des Schweizer Bürgerrechts. Es verfolgt insbesondere folgende
+Ziele:
 a.
 
 Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
@@ -663,8 +668,7 @@ erarbeitet es die Grundlagen der schweizerischen Visumspolitik und entwickelt St
 
 b.
 
-In Zusammenarbeit mit dem EVD beurteilt es das gesamtwirtschaftliche
-Interesse im Bereich der Ausländerpolitik.
+In Zusammenarbeit mit dem EVD beurteilt es das gesamtwirtschaftliche Interesse im Bereich der Ausländerpolitik.
 
 c.
 
@@ -694,15 +698,15 @@ b.
 
 Es koordiniert Fragen im Asyl- und Flüchtlingsbereich innerhalb der Bundesverwaltung, mit den Kantonen und den schweizerischen und internationalen Organisationen.
 
+Organisationsverordnung für das EJPD
+
+172.213.1
+
 c.
 
 Es wirkt mit bei der Harmonisierung der internationalen Flüchtlings- und
 Asylpolitik und bei deren Umsetzung in der Praxis, in Abstimmung mit dem
 EDA.
-
-Organisationsverordnung für das EJPD
-
-172.213.1
 
 d.
 
@@ -730,7 +734,7 @@ Besondere Aufgaben
 rechtlichen Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen.
 2 Es bereitet in Absprache mit dem EDA Staatsverträge über die Rückübernahme
 
-und den Transit sowie über Migrationspartnerschaften vor und vollzieht sie.26
+und den Transit sowie über Migrationspartnerschaften vor und vollzieht sie.28
 3 Es stellt Ausweisschriften für Flüchtlinge, Schriften- und Staatenlose aus.
 4 Es unterhält einen Informations- und Beratungsdienst für Auswanderungsinteres-
 
@@ -744,23 +748,17 @@ Besondere Zuständigkeiten
 Bürgerrecht ermächtigt.
 2 Es ist in den Bereichen des Ausländer- und Bürgerrechts berechtigt, gegen letzt-
 
-instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.27
+instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.29
 3 Es ist zuständig für die Anerkennung von Staatenlosen.
 
-6. Abschnitt:28 ...
-Art. 15–16
-
-26
-
-27
-
 28
+
+29
 
 Fassung gemäss Ziff. I 3 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
 KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
-Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
 
 11
 
@@ -768,17 +766,20 @@ Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
 
 Bundeskanzlei und eidgenössische Departemente
 
-7. Abschnitt:29 ...
+6. Abschnitt:30 ...
+Art. 15–16
+
+7. Abschnitt:31 ...
 Art. 17–18
 
-8. Abschnitt: Bundesamt für Metrologie30
+8. Abschnitt: Bundesamt für Metrologie32
 Art. 19
 
 Ziele und Funktionen
 
 1 Das Bundesamt für Metrologie (METAS) ist die Fachbehörde des Bundes für
 
-Messwesen.31 Es verfolgt insbesondere folgende Ziele:
+Messwesen.33 Es verfolgt insbesondere folgende Ziele:
 a.
 
 Sicherstellung richtiger und gesetzeskonformer Messungen zum Schutz von
@@ -789,7 +790,16 @@ b.
 Bereitstellung und Vermittlung der für die Schweizer Wirtschaft nötigen
 metrologischen und konformitätsbewertenden Infrastruktur und Kompetenz.
 
-2 Zur Verfolgung dieser Ziele nimmt das METAS folgende Funktionen wahr:32
+2 Zur Verfolgung dieser Ziele nimmt das METAS folgende Funktionen wahr:34
+
+30
+31
+32
+33
+34
+35
+
+12
 
 a.
 
@@ -812,52 +822,40 @@ an.
 
 d.
 
-...33
+...35
 
-Art. 20
-
-Besondere Aufgaben
-
-1 Das METAS34 nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:35
-
-a.
-
-29
-30
-31
-32
-33
-34
-35
-
-12
-
-Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologischer Probleme.
-
+Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
 Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
-Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 
 Organisationsverordnung für das EJPD
 
-b.
+Art. 20
 
 172.213.1
 
-...36
+Besondere Aufgaben
 
-c.37 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
-2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187538 betreffend
+1 Das METAS36 nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:37
+
+a.
+
+Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologischer Probleme.
+
+b.
+
+...38
+
+c.39 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
+2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187540 betreffend
 die Errichtung eines internationalen Mass- und Gewichtsbüros (Meterkonvention) in
 der Generalkonferenz für Mass und Gewicht.
 3 Das METAS vertritt die Schweiz nach dem Übereinkommen vom 12. Oktober
 
-195539 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
+195541 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
 Art. 21
 
 Besondere Zuständigkeiten
@@ -866,9 +864,9 @@ Besondere Zuständigkeiten
 
 tungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
 Abkommen.
-2 ...40
+2 ...42
 
-9. Abschnitt:41 ...
+9. Abschnitt:43 ...
 Art. 22–24
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
@@ -881,17 +879,18 @@ Ziele und Funktionen
 
 Bundes die Straftaten, für deren Verfolgung der Bund zuständig ist. Sie leistet einen
 Beitrag an die interkantonale und internationale Verfolgung von Straftaten.
-2 Sie erfüllt im Auftrag des Bundesrates die Aufgaben beim Vollzug von Urteilen
-
-der eidgenössischen Strafgerichte und stellt dem Departement Antrag über die Verfolgung politischer Delikte.
-
 36
 37
 38
 39
 40
 41
+42
+43
 
+Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 SR 0.941.291
@@ -903,9 +902,13 @@ Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 13
 
 172.213.1
-Art. 26
 
 Bundeskanzlei und eidgenössische Departemente
+
+2 Sie erfüllt im Auftrag des Bundesrates die Aufgaben beim Vollzug von Urteilen
+
+der eidgenössischen Strafgerichte und stellt dem Departement Antrag über die Verfolgung politischer Delikte.
+Art. 26
 
 Besondere Zuständigkeiten
 
@@ -916,19 +919,18 @@ Vollzug von Urteilen des Bundesstrafgerichts;
 
 b.
 
-...42
+...44
 
 c.
 
-...43
+...45
 
-d.44 Entscheid über die Ermächtigung zur Strafverfolgung von Angestellten des
+d.46 Entscheid über die Ermächtigung zur Strafverfolgung von Angestellten des
 Bundes, soweit dieser Entscheid durch Artikel 7 Absatz 1 der Verordnung
-vom 30. Dezember 195845 zum Verantwortlichkeitsgesetz an die BA delegiert ist;
+vom 30. Dezember 195847 zum Verantwortlichkeitsgesetz an die BA delegiert ist;
+...48.
+
 e.
-
-...46.
-
 Art. 27
 
 Besondere Bestimmungen
@@ -945,15 +947,15 @@ internationales Recht den Behörden und Privaten den Zugang zu Informationen üb
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197847 über das Schweizerische Institut für Rechtsvergleichung.
+Bundesgesetz vom 6. Oktober 197849 über das Schweizerische Institut für Rechtsvergleichung.
 
-42
-43
 44
 45
 46
-
 47
+48
+
+49
 
 14
 
@@ -976,14 +978,26 @@ Organisationsverordnung für das EJPD
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199548 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen49.
+gesetz vom 24. März 199550 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen51.
 2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
 
 Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.50
+berechtigt.52
+
+4. Abschnitt:53 Eidgenössische Revisionsaufsichtsbehörde
+Art. 29a
+1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
+
+die Zulassung von natürlichen Personen und Revisionsunternehmen zur Erbringung
+von gesetzlich vorgeschriebenen Revisionsdienstleistungen, die Beaufsichtigung der
+Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
+Rechtshilfe im Bereich der Revisionsaufsicht.
+2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
+
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200554, der Revisionsaufsichtsverordnung vom 22. August 200755 und nach den massgeblichen internationalen Abkommen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 30
@@ -996,15 +1010,22 @@ Art. 31
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
-
-48
-49
 50
+51
+52
+
+53
+54
+55
 
 SR 172.010.31
 SR 172.010.31, 231–232.23, 0.231–0.232.162.
 Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
+Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+SR 221.302
+SR 221.302.3
 
 15
 
@@ -1018,25 +1039,25 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197751 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197756 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 11. August 199952 über die Schweizerische
+1. Verordnung vom 11. August 199957 über die Schweizerische
 Asylrekurskommission
 Art. 17 Sachüberschrift und Abs. 1
 ...
 
-2. Verordnung vom 9. Mai 197953 über die Aufgaben der
+2. Verordnung vom 9. Mai 197958 über die Aufgaben der
 Departemente, Gruppen und Ämter
 Art. 6 und 7
 Aufgehoben
 
-51
-52
-53
+56
+57
+58
 
 16
 
@@ -1050,38 +1071,38 @@ Organisationsverordnung für das EJPD
 
 172.213.1
 
-3. Verordnung vom 28. März 199054 über die Zuständigkeit der
+3. Verordnung vom 28. März 199059 über die Zuständigkeit der
 Departemente und der ihnen unterstellten Amtsstellen zur
 selbständigen Erledigung von Geschäften (Delegationsverordnung)
 Art. 9–14
 Aufgehoben
 
-4. Verordnung vom 30. Dezember 195855 zum
+4. Verordnung vom 30. Dezember 195860 zum
 Verantwortlichkeitsgesetz
 Art. 7 Abs. 1
 ...
 
 5. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199856
+vom 25. November 199861
 Anhang
 Liste der Verwaltungseinheiten der Bundesverwaltung
 Eidgenössisches Justiz- und Polizeidepartement
 ...
 
-6. Kriegsmaterialverordnung vom 25. Februar 199857
+6. Kriegsmaterialverordnung vom 25. Februar 199862
 Ersatz eines Ausdruckes
 In den Artikeln 13 Absatz 2, 14 Absatz 1 und 20 sowie in der Sachüberschrift zu
 Artikel 20 wird der Ausdruck «Bundesanwaltschaft» durch «Bundesamt für Polizei»
 ersetzt.
 
-7. Verordnung vom 14. November 197358 über die Luftfahrt
+7. Verordnung vom 14. November 197363 über die Luftfahrt
 Art. 122c Abs. 3
 ...
-54
-55
-56
-57
-58
+59
+60
+61
+62
+63
 
 [AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243
 Anhang Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
@@ -1096,7 +1117,7 @@ SR 748.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Bundeskanzlei und eidgenössische Departemente
 
-8. Sprengstoffverordnung vom 26. März 198059
+8. Sprengstoffverordnung vom 26. März 198064
 Art. 5 Abs. 2
 ...
 Art. 15 Abs. 2
@@ -1104,7 +1125,7 @@ Art. 15 Abs. 2
 Art. 89 Abs. 2–6
 Aufgehoben
 
-59
+64
 
 18
 
