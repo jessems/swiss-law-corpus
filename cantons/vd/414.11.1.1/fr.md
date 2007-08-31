@@ -3,528 +3,281 @@ jurisdiction: "VD"
 number: "414.11.1.1"
 title: "RÈGLEMENT sur les assistants à l'Université de Lausanne"
 lang: "fr"
-version: "2004-08-20"
-source: "https://www.lexfind.ch/tolv/96200/fr"
+version: "2007-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/414.11.1.1?id=f9ada821-95e1-4d9c-9f08-a43d4461b7f0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18983"
-format: "pdf"
+format: "portal-html"
 ---
 
-'%  0*0. 1123   )  0 01 112   0 0 (00  )!
+RÈGLEMENT
 
- 
-      
- !
+sur les assistants à l'Université de Lausanne
 
-
+(RA-UL)
 
- 
+du 13 juin 2007
 
-  
-   
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-    
+vu l'article 48, alinéa 2 de la loi du 6 juillet 2004 sur l'Université de Lausanne (LUL)[^1]
 
-    
+vu l'article 102 du règlement du 6 avril 2005 d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne (RLUL)[^2]
 
-     
+vu le préavis du Département de la formation et de la jeunesse[^3]
 
-    #$  $  
+arrête
 
-
+# Chapitre I Dispositions générales
 
-      
+###### Art. 1 Buts
 
- !"
+<sup>1</sup> Le présent règlement a pour buts de définir les fonctions et activités des assistants de l'Université de Lausanne (ci-après : l'Université), de fixer leurs conditions d'engagement et de préciser leurs droits et obligations.
 
-      
+###### Art. 2 Terminologie
 
- %"
+<sup>1</sup> La désignation des fonctions et des titres s'applique indifféremment aux femmes et aux hommes.
 
-  &&  &  &   
-  &   '&    (     
-
+###### Art. 3 Champ d'application
 
-
+<sup>1</sup> Le présent règlement s'applique :
 
-"#$% %%&'
+- a. aux assistants diplômés;
+- b. aux premiers assistants;
+- c. aux assistants étudiants;
+- d. aux assistants non médecins assistants engagés par le département en charge de la santé[^3].
 
- &  #$  &&)*
-+ ,    + ,   &.+  , &    $$ &  /    0
- (
+###### Art. 4 Médecins assistants
 
-)$ %&
+<sup>1</sup> Les médecins assistants engagés par la Direction de l'Université (ci-après : la Direction) en qualité d'assistants sont soumis à la loi sur les Hospices cantonaux et à ses dispositions d'application[^4][^5] .
 
-      $$ &  '&    (     - ( 
-!
-  #$         $$ & 1 0
+###### Art. 5 Financement
 
-    -  
+<sup>1</sup> Les postes d'assistant diplômé, de premier assistant et d'assistant étudiant sont financés par le budget de l'Université, respectivement des Hospices-CHUV ou par des fonds externes.
 
-2
+# Chapitre II Fonctions et activités des assistants
 
-       $$ &  '&              & 
-#$ 0
-
+## Section I Fonctions
 
-        $  1      &  #$  )     3 
-   $$  4 $ &0
- *
+###### Art. 6 Assistant diplômé
 
- 
+<sup>1</sup> L'assistant diplômé est porteur d'un grade d'une haute école donnant accès à l'inscription au doctorat à l'Université de Lausanne.
 
-         5  & 6  $$ #  ,# 
-
+<sup>2</sup> Il doit être inscrit en thèse au plus tard douze mois après son premier engagement.
 
-  0
+###### Art. 7 Premier assistant
 
- %+$
+<sup>1</sup> Le premier assistant est porteur d'un grade de docteur.
 
-  &.  6 &  $   0
- ,
+###### Art. 8 Assistant étudiant
 
--$ 
+<sup>1</sup> L'assistant étudiant est un étudiant immatriculé à l'Université de Lausanne et inscrit dans un cursus de licence, de Bachelor ou de Master.
 
- &    6 &    6      &    &   77
-& -   & &   , &  && 8 6 &-    ,&  &( 0
- .
+## Section II Activités
 
-&
+###### Art. 9 Assistant diplômé
 
-    ,    $  -  77  8 ,  97     7 )
-    3 :    &&       $     77       0
-2
+<sup>1</sup> L'assistant diplômé prépare sa thèse de doctorat.
 
- &           &     )   &.   &  
-&       ;  &  $$  8 &  (     8 &  
-77 & -    &&   7#-   &   &(0 <:  
-    ( &       0
-
+<sup>2</sup> Il consacre au maximum 50% de son taux d'activité à l'enseignement, à des travaux de recherche non liés à sa recherche personnelle et à l'exécution de tâches administratives ou techniques dans la mesure où celles-ci ont un rapport avec les activités d'enseignement et de recherche de son unité.
 
-)     $$       &()     (  8 
-&  #$ -        & 8   & )     $$0
- /
+###### Art. 10 Premier assistant
 
-"#  &#)
+<sup>1</sup> Le premier assistant exerce des activités d'enseignement et de recherche ainsi que des tâches administratives ou techniques dans la mesure où celles-ci ont un rapport avec les activités d'enseignement et de recherche de son unité.
 
-        (,    7  7$0
+<sup>2</sup> Il consacre au moins 50% de son taux d'activité à la réalisation de travaux de recherche personnels.
 
--   - 
+###### Art. 11 Assistant étudiant
 
-
+<sup>1</sup> L'assistant étudiant apporte un soutien aux activités menées par l'unité d'enseignement et de recherche à laquelle il est rattaché.
 
- 
+###### Art. 12 Cahier des charges – a) principe et établissement
 
-     
+<sup>1</sup> Les activités des assistants sont fixées dans un cahier des charges.
 
-2
+<sup>2</sup> Les facultés établissent un cahier des charges type tenant compte de leurs besoins et le soumettent à la Direction pour approbation.
 
- (    7  7$ 4&    &          / &
-&& 0
-
+<sup>3</sup> Le cahier des charges est établi d'entente entre l'assistant et le professeur responsable et signé par ces derniers ainsi que par le responsable de l'unité dont dépend l'assistant. Il peut être adapté, d'un commun accord, en cas de besoin.
 
- 7  7$             *
- ,  5
- &  97 = ()- &$$)-     7 )>      7$5
- &  77 &    &  77 & 5
- $    , 7  &    & - ,     ,   - 8 
-    , ,& , 5
-+  && )   &.   &  - )  &  $$       &()  
--           ;  &  $$  8 &  (     8
-&   77 &      &   &(0
-+
-+
-+
-+
+<sup>4</sup> Le responsable de l'unité assure la coordination entre les cahiers des charges des assistants de son unité.
 
-
+###### Art. 13 b) contenu
 
- 7  7$            &( & 0 ? & 6 &    
-   0 ?  $  &  -  &( &    &           
-& - )        7  7$    0
- 2
+<sup>1</sup> Le cahier des charges contient au moins les indications suivantes :
 
-))$
+- a. le taux d'activité;
+- b. la description des tâches (scientifiques, pédagogiques, administratives et/ou techniques) dont l'assistant est chargé;
+- c. la description des recherches personnelles ou du projet de thèse;
+- d. les obligations relatives aux heures de présence et de réception, aux corrections de travaux des étudiants, à la surveillance et aux expertises d'examens;
+- e. le rappel que l'assistant diplômé et le premier assistant consacrent au moins 50% de leur taux d'engagement à compléter leur formation universitaire par la réalisation d'une thèse de doctorat ou à poursuivre des recherches scientifiques personnelles.
 
-      $$ &     &0
-2
+# Chapitre III Rapports de travail
 
-!
+## Section I Engagement
 
- &   <  $    && 8       & &&( ,  
- $$         3    & $ &  &  #$ 0
- 1
+###### Art. 14 Autorité d'engagement
 
-&#&#  &
+<sup>1</sup> Les assistants sont engagés par la Direction.
 
- 77                &   & 8 & 0
-2
+###### Art. 15 Engagement
 
-@(  $ -     &        8 &     &) &  ((7$ 
-  (   0   & &   & 6 $ 0
- 0
+<sup>1</sup> Les assistants sont engagés par contrat de droit public.
 
--'%''
+<sup>2</sup> Les dispositions du Code des obligations[^6] sont applicables à titre de droit cantonal public supplétif aux contrats d'engagement des assistants dans la mesure où leur statut n'est pas réglé par le présent règlement.
 
- &&  $$                 &.    
-&(- $  &  &         &    (  7-   &  4  
-(  -  7   /- ) &# 8  $$ 0    $$    ) ,
- -   ) &   8   0
-2
+###### Art. 16 Taux d'engagement
 
-@  &&     &  -    4  & &   &&     
-(-  &    6 &  &0
-
+<sup>1</sup> L'assistant diplômé et le premier assistant sont engagés à un taux minimal de 60%.
 
-4  ))$
+<sup>2</sup> Sur demande de l'assistant diplômé ou du premier assistant, le taux minimal d'engagement peut être réduit à 50% en cas d'exercice d'une autre activité en relation avec son domaine de recherche ou en raison de charges familiales.
 
- &    $$     &.   &      &   0 !&#  &#
-   -  -  #$ $ -    & &  ,  0     $$    8  )
-   & 6 ,&   & $   &  /- )     &#  ( 0
-2
+<sup>3</sup> Les deux activités cumulées ne peuvent dépasser le taux de 100%.
 
-  &          & 0
+<sup>4</sup> La décision relève de la Direction.
 
-
+<sup>5</sup> Durant les périodes de cours, le taux d'engagement maximal de l'assistant étudiant est de 40%.
 
-1   $$  8 & & & &  7$ (-    & 6 & $0  / (, 
-   & $ 0
-
+###### Art. 17 Postes partiels
 
-)   &.   &     $$       &()     )
- (          &.   &        &-  / &  
- 8   &&  $$        &     ( 8  &  ,    2
-:0
-A
+<sup>1</sup> L'assistant diplômé et le premier assistant peuvent occuper plusieurs postes à temps partiel au sein de l'Université pour autant que ces différents postes aient un lien avec leurs recherches personnelles et que leur activité totale n'excède pas 100%.
 
-@    &      &     $$ -    (  & ,       
-7    5 8 (-  (       &-       &  0
-
+<sup>2</sup> Dans la mesure du possible, ces différents postes font l'objet d'un seul contrat.
 
-            &   &   
- $$    8   0
- (
+###### Art. 18 Autres activités
 
-  ,0   
+<sup>1</sup> L'assistant engagé à temps partiel peut occuper un emploi rémunéré par un tiers dans la mesure où cette activité n'est pas incompatible avec son cahier des charges. Il en avise préalablement le responsable de son unité, qui en informe la Direction.
 
-4  
+###### Art. 19 Recherche des candidats
 
-@( $ 4 &  ' -    &.   &   ,      8 :&
-  - ,&  &:   &0
-2
+<sup>1</sup> La recherche de candidats est du ressort de l'unité dont dépend le poste à pourvoir.
 
-      (, & (  8   &
+<sup>2</sup> L'annonce des postes vacants et les conditions à remplir sont rendues publiques par voie d'affichage au sein des facultés concernées. Une publicité plus étendue peut être organisée.
 
-  !     0
+###### Art. 20 Procédure d'engagement
 
-
+<sup>1</sup> La proposition d'engagement et de renouvellement émane du responsable de l'unité dont dépend le poste. Elle est approuvée par le Décanat, qui l'achemine à la Direction.
 
-
-
+<sup>2</sup> Le contrat d'engagement est adressé aux intéressés, autant que possible un mois avant le début de l'activité.
 
- 
+###### Art. 21 Durée de l'engagement – a) assistant diplômé et premier assistant
 
- ,         & &  ;    &  0
+<sup>1</sup> Le premier contrat d'engagement d'un assistant diplômé ou d'un premier assistant est conclu pour un an. Les trois premiers mois de travail sont considérés comme temps d'essai.
 
- *
+<sup>2</sup> Le contrat peut être reconduit pour une période de deux ans, renouvelable une fois. Dans ce cas, il n'y a pas de temps d'essai.
 
-$'
-!
+<sup>3</sup> En principe, les contrats sont conclus de manière consécutive. Ils peuvent être entrecoupés d'une période de deux ans au maximum, durant laquelle l'assistant diplômé ou le premier assistant exerce des activités de recherche autres que ses recherches propres. La Direction règle les modalités.
 
- #$   <  1 (,       &.   &  0
-2
+###### Art. 22 b) assistant étudiant
 
-        8    
-   /0
-
+<sup>1</sup> Le premier contrat d'engagement de l'assistant étudiant est conclu pour un an au maximum.
 
-(, &  @   &
+<sup>2</sup> La durée maximale de l'engagement en qualité d'assistant étudiant est de cinq ans.
 
-  1  B- &#
+###### Art. 23 c) durée totale de l'engagement
 
-%'  &'5   
+<sup>1</sup> La durée totale de l'engagement, toutes fonctions confondues, des assistants diplômés et des premiers assistants est de cinq ans.
 
-    &  C   -   4# &  &    2   2   &
-!
-1  B =D> 0
- ,
+<sup>2</sup> L'article 59, 2ème alinéa RLUL[^2] est réservé.
 
- 
+<sup>3</sup> En cas d'engagement à temps partiel imposé par des charges familiales, le contrat peut être prolongé. La Direction règle les modalités.
 
-'&'
+###### Art. 24 Prolongation exceptionnelle
 
-   E    6   &  (  )    !    0
- .
+<sup>1</sup> En cas de congé de maternité, de congé d'adoption, d'absence prolongée pour maladie, accident, service militaire, service civil ou en cas de force majeure, la durée maximale de l'engagement peut être prolongée d'une année.
 
-$'  &  $  &&
+## Section II Droits et devoirs
 
-1      -    &.   &      8   
-!
- (  , &  && ,   !     0       
- 8    &  &  &  ,  !    0
-2
+###### Art. 25 Temps de travail
 
-F
+<sup>1</sup> Le temps de travail est celui défini par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : LPers)[^7] .
 
- /
+###### Art. 26 Salaire
 
-$'  &  & $ '  & &
+<sup>1</sup> L'assistant diplômé et le premier assistant ont droit à un salaire versé en douze mensualités et comprenant une amélioration analogue à celle dont bénéficie le personnel de l'Etat de Vaud au titre du treizième salaire.
 
-1    &           -  #$  &   
-!       && &  $0 ?  & ,$  &   &#     
-&0
-2
+<sup>2</sup> L'assistant étudiant est rémunéré sous forme d'indemnités, dont le montant est fixé par le Service du personnel de l'Etat de Vaud après consultation de la Direction.
 
-   (  &      &   /    0
+###### Art. 27 Adaptation au coût de la vie
 
- 2
+<sup>1</sup> Le salaire est adapté au coût de la vie, conformément à la LPers[^7] .
 
-6&& %7
+###### Art. 28 Allocations pour enfants
 
-   &.   &      8  )      &4 &  0 @   
- $$    ( 8 G -          -     - 8     8
-   ,#  ,            $$ -    &4   
-&&  0
- 1
+<sup>1</sup> Les assistants reçoivent les mêmes allocations pour enfants que le personnel de l'Etat de Vaud.
 
-8
+###### Art. 29 Salaire en cas de maladie ou d'accident
 
-   &.   &     &     & ,    , &)
-&   )   $   #     ( &  8  -   2-  &  #$ 0
-2
+<sup>1</sup> En cas de maladie ou d'accident, les assistants diplômés, les premiers assistants et les assistants étudiants ont droit à leur salaire conformément aux dispositions applicables au personnel de l'Etat de Vaud.
 
-       (       &    &  & 0
+###### Art. 30 Salaire en cas de service militaire ou de service civil
 
- (0
+<sup>1</sup> En cas d'absence pour cause de service militaire ou de service civil, les règles valables pour le personnel de l'Etat de Vaud sont applicables par analogie. Il n'est pas exigé de temps de redevance suite au dernier service accompli.
 
--' %
+###### Art. 31 Vacances
 
-  6 &  & & & & &  -    (    - &
-  )     ,# &  ;0
-2
+<sup>1</sup> Les assistants diplômés et les premiers assistants ont droit à cinq semaines de vacances par an, prorata temporis.
 
-    $$ 8 & & & &  &   &       3     &
- &    7  7$0 ?     &            & 0
- (
+<sup>2</sup> En cas d'absence due au service militaire, au service civil, à une maladie ou à un accident, les vacances payées sont réduites à hauteur de 1/12e par mois complet d'absence dès et y compris le deuxième mois d'absence.
 
-"')
+<sup>3</sup> Les assistants étudiants qui sont engagés en dehors des périodes de cours ont droit à des vacances payées, conformément aux dispositions du Code des obligations[^6] .
 
-   &.   &#  -  6 )    &.   &   ( -    && ,     !    -   $
-  -   $  -   $  & -   $ &  (  -   $ & 
-  $ & 0
-2
-
+###### Art. 32 Congés
 
-)    &  ( &     $   -   & $ )    $0
+<sup>1</sup> Les assistants diplômés et les premiers assistants bénéficient, selon la LPers[^7] :
 
-              , &   #$    &
-   !    0
+- a. d'un congé de maternité ;
+- b. d'un congé d'allaitement ;
+- c. d'un congé de paternité ;
+- d. d'un congé pour enfants malades ;
+- e. d'un congé d'adoption ;
+- f. d'un congé parental.
 
-
+<sup>2</sup> Les assistants diplômés et les premiers assistants bénéficient également des congés de courte durée, conformément aux dispositions de la LPers.
 
-
- ((
+<sup>3</sup> Les assistants étudiants sont soumis aux mêmes dispositions que le personnel auxiliaire de l'Etat de Vaud.
 
- 
+###### Art. 33 Dispense de taxes d'inscription
 
-     
+<sup>1</sup> L'assistant diplômé et le premier assistant sont dispensés du payement des taxes d'inscription à des enseignements délivrés dans le cadre d'un cursus de Bachelor ou de Master pour autant :
 
-"' &
+- a. que ceux-ci soient suivis de manière isolée, sans l'intention d'obtenir le grade universitaire rattaché à ce cursus, et
+- b. qu'ils s'inscrivent dans le cadre de la réalisation de leurs activités.
 
-           8  (       7  7$0
-2
+## Section III Fin des rapports de travail
 
-@        ,&              $$ -     
-/ &      =    - 4 >      &   ,     ( 
-  &(   )  0
- (*
+###### Art. 34 Préavis
 
-  &'
+<sup>1</sup> Si l'autorité d'engagement ou l'assistant ne veut pas renouveler l'engagement, elle ou il en informe l'autre partie deux mois au moins avant l'échéance du contrat ; à défaut, le mandat est reconduit pour une période de deux ans, au sens de l'article 65 LUL[^1] .
 
-1   ((                -  &      
-    &         - ((   )6     0 @  :6
-&)-     &        (0
-2
+<sup>2</sup> Lorsque le contrat prend fin pendant le congé de maternité, il est prolongé jusqu'au terme du congé.
 
-@  &   7- ((    &       / )  8 ( 0
+###### Art. 35 Résiliation anticipée
 
- (
+<sup>1</sup> Si un assistant entend cesser exceptionnellement son activité avant le terme de son engagement, il adresse sa démission, en respectant un préavis de deux mois pour la fin d'un mois, au responsable de l'unité, qui la transmet à la Direction. Il en informe le ou les professeurs avec lesquels il collabore.
 
--'& &%
+###### Art. 36 Certificat de travail
 
- &       & &  8     
-!
-&  #$  0
- (,
+<sup>1</sup> Les assistants ont droit en tout temps à un certificat de travail élaboré sur la base de leurs activités.
 
-4%'' 9')'
+# Chapitre IV Dispositions transitoires et finales
 
- #$   2 
- (.
+###### Art. 37 Abrogation
 
-   && ,    
+<sup>1</sup> Le règlement du 3 juin 1998 sur les assistants à l'Université de Lausanne est abrogé, sous réserve de l'article 38.
 
-2     8     
+###### Art. 38 Dispositions transitoires
 
-  $0
+<sup>1</sup> Les assistants diplômés qui, lors de l'entrée en vigueur du présent règlement, sont régulièrement inscrits et occupent ou ont occupé un poste financé par des fonds externes, restent, jusqu'au 31 juillet 2009, au bénéfice des dispositions du règlement du 3 juin 1998 sur les assistants à l'Université de Lausanne.
 
-4%'' 8&'
+<sup>2</sup> Les nouveaux engagements ainsi que les renouvellements de contrats sont soumis au présent règlement dès son entrée en vigueur.
 
- '&    (       7$  ,  &  #$  )   
-&
-0
+###### Art. 39 Entrée en vigueur
 
-$  
+<sup>1</sup> Le département responsable des affaires universitaires est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2007.
 
-Historique des modifications (RA-UL)
-
-414.11.1.1
-
-en vigueur
-Etat au 01.04.2004
-
-lien vers arborescence systématique
-actes liés
-
-Règlement sur les assistants à l'Université de Lausanne (RA-UL)
-lien vers acte en vigueur
-
-du 03.06.1998
-
-414.11.1.1-01
-lien vers version 1
-
-Art.
-13
-14
-15
-16
-16
-17
-18
-21
-21
-
-(RA/FAO 1998 251)
-
-(RA/FAO 1998 251)
-
-Entrée en vigueur le 01.09.1998
-
-modif. en bloc le 11.08.2004
-
-(RA/FAO 2004 626)
-
-ev le 20.08.2004
-
-(RA/FAO 2004 626)
-
-Alinéa(s)
-
-1
-2
-1
-1
-3
-
-414.11.1.1-99
-lien vers version 99
-
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-
-acte abrogé le 13.06.2007
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-(RA/FAO 22.06.2007)
-lien vers texte FAO
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.09.2007
-
-(RA/FAO 22.06.2007)
-
-Les assistants diplômés qui, lors de l'entrée en vigueur du présent règlement, sont régulièrement inscrits et occupent ou ont
-occupé un poste ﬁnancé par des fonds externes, restent, jusqu'au 31 juillet 2009, au bénéﬁce des dispositions du règlement
-du 3 juin 1998 sur les assistants à l'Université de Lausanne. Abrogé et remplacé par règlement du 13.06.2007 sur les assistants à
-l'Université de Lausanne (RSV 414.11.1.1)
-
-Art.
-
-Alinéa(s)
-Abrogation
-
-lien vers article
-
-historique article
-
-Tableau des commentaires (RA-UL)
-
-414.11.1.1
-
-en vigueur
-
-actes liés
-lien vers acte en vigueur
-
-Règlement sur les assistants à l'Université de Lausanne (RA-UL)
-du 03.06.1998
-Préambule
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
-Comm. B : Actuellement règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université (RSV
-414.11.1)
-
-Art. 2
-
-lien vers article
-Comm. A : Abrogé par arrêté du 10.09.2003 (FAO 30.09.2003)
-
-Art. 8
-
-lien vers article
-Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-Art. 13
-
-lien vers article
-Comm. A : Règlement du 19.01.2005 fixant la rémunération des assistants à l'Université de Lausanne (RSV
-414.11.1.1.1)
-
-Art. 14
-
-lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
-
-Art. 16
-
-lien vers article
-Comm. A : Cette décision peut être consulté auprès du Département des fiances, Service du personnel
-
-Art. 24
-
-lien vers article
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
+[^1]: Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
+[^2]: Règlement du 18.12.2013 d'application de la loi du 6 juillet 2004 sur l'Université (BLV 414.11.1)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
+[^5]: Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux ( BLV 810.11.1)
+[^6]: Code des obligations du 30 mars 1911, RS 220
+[^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
