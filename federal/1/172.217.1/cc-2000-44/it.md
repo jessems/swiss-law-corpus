@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 5 dicembre 2006)
+del 6 dicembre 1999 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -182,7 +182,7 @@ nei settori di competenza del Dipartimento, tutela gli interessi del proprietari
 
 d.
 
-assicura la sorveglianza del traffico delle telecomunicazioni di cui all’articolo 44 della legge del 30 aprile 199710 sulle telecomunicazioni (LTC).
+...10
 
 Sezione 2: Uffici
 Art. 6
@@ -228,10 +228,11 @@ f.
 garantire la sicurezza dei trasporti ferroviari, funiviari, stradali, fluviali e
 lacustri subordinati a una concessione o a un’autorizzazione federale, soprattutto esercitando la sorveglianza sull’esercizio, sugli impianti e sui veicoli
 delle imprese dei trasporti pubblici;
+
 Abrogata dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
 RS 783.0
 RS 783.1
-RS 784.10
+Abrogata dal n. I dell’O del 22 ago. 2007 (RU 2007 3967).
 
 3
 
@@ -716,8 +717,7 @@ Istanze di ricorso
 amministrativamente alla Segreteria generale.
 2 L’Autorità indipendente di ricorso in materia radiotelevisiva (art. 58 della LF del
 
-21 giu. 199127 sulla radiotelevisione; LRTV) è aggregata amministrativamente alla
-Segreteria generale.
+21 giu. 199127 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
 Art. 16
 
 Commissione delle comunicazioni
@@ -744,13 +744,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 
 26
 27
+
 28
 29
 
 10
 
 RS 748.0
-RS 784.40
+[RU 192 601, 1983 3354, 1997 2187 all. n. 4, 2000 1891 VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 I 3, 2004 I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
+RU 2007 737 all. n. I]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
+(RS 784.40).
 RS 784.10
 RS 742.101
 
