@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux
 951.311
 
 (Ordonnance sur les placements collectifs, OPCC)
-du 22 novembre 2006 (Etat le 27 décembre 2006)
+du 22 novembre 2006 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux
@@ -576,7 +576,7 @@ révision.
 Art. 21
 
 Montant des fonds propres
-(art. 14, al. 1, let d, LPCC)
+(art. 14, al. 1, let. d, LPCC)
 
 1 Les gestionnaires doivent disposer de fonds propres correspondant au minimum à
 
@@ -3411,38 +3411,44 @@ des titulaires et des placements collectifs.
 3 L’autorité de surveillance peut édicter des conditions supplémentaires pour les
 
 organes de révision de placements collectifs alternatifs.
-Art. 136
+Art. 13616
 
 Conditions assouplies de la reconnaissance
 (art. 127 LPCC)
 
-1 Pour la révision des gestionnaires (art. 126, al. 1, let. e, LPCC), des représentants
+1 Pour la révision des gestionnaires (art. 126, al. 1, let. e, LPCC) et des représentants
 
-de placements collectifs étrangers (art. 126, al. 1, let. f, LPCC) et les contrôles au
-sens de l’art. 2, al. 3, let. c, de la loi, sont également agréées comme organes de
-révision les personnes:
+de placements collectifs étrangers (art. 126, al. 1, let. f, LPCC), peuvent également
+être organes de révision les entreprises qui:
 a.
 
-qui ont une organisation suffisante pour assurer la révision de gestionnaires,
-et
+sont agréées en qualité d’experts-réviseurs conformément à la loi du
+16 décembre 2005 sur la surveillance de la révision17;
 
 b.
 
-qui disposent d’au moins deux réviseurs responsables.
+ont une organisation suffisante pour assurer la révision de gestionnaires, et
 
-2 L’autorité de surveillance reconnaît en tant que réviseurs responsables les person-
+c.
 
-nes physiques:
+disposent d’au moins deux personnes qui dirigent la révision.
+
+2 Peut être admise comme personne qui dirige la révision une personne physique
+
+qui:
 a.
 
-qui ont au moins cinq ans de pratique professionnelle de la révision
-d’intermédiaires financiers au sens de l’art. 2, al. 2 et 3, de la loi du 10 octobre 1997 sur le blanchiment d’argent16 et de la révision dans le domaine de
-la gestion de fortune, ou
+est agréée en tant qu’expert-réviseur au sens de la loi du 16 décembre 2005
+sur la surveillance de la révision, et
 
 b.
 
-qui justifient d’une autre manière de connaissances approfondies de la révision ainsi que du domaine de la gestion de fortune.
+a au moins cinq ans de pratique professionnelle de la révision d’intermédiaires financiers au sens de l’art. 2, al. 3, de la LBA18, dans le domaine de la
+gestion de fortune ou du conseil en placement, ou qui justifie de connaissances équivalentes.
 
+3 La preuve visée à l’art. 2, al. 3, let. c, de la LPCC doit être produite par une entre-
+
+prise de révision agréée conformément à la loi sur la surveillance de la révision.
 Art. 137
 
 Désignation de l’organe de révision
@@ -3452,24 +3458,30 @@ Désignation de l’organe de révision
 
 de l’exercice comptable. Cette obligation s’applique également aux directions pour
 les placements collectifs qu’elles gèrent.
-2 L’autorité de surveillance peut désigner elle-même un organe de révision reconnu
-
-pour l’exécution d’un contrôle supplémentaire en vertu de l’art. 139, al. 1, de la loi;
-dans ce cas, à la demande de l’autorité de surveillance, le titulaire doit faire une
-avance de frais.
 
 15
 16
+17
+18
 
 RS 952.0
+Nouvelle teneur selon le ch. II 10 de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision (RS 221.302.3).
+RS 221.302
 RS 955.0
 
 47
 
 951.311
-Art. 138
 
 Crédit
+
+2 L’autorité de surveillance peut désigner elle-même un organe de révision reconnu
+
+pour l’exécution d’un contrôle supplémentaire en vertu de l’art. 139, al. 1, de la loi;
+dans ce cas, à la demande de l’autorité de surveillance, le titulaire doit faire une
+avance de frais.
+Art. 138
 
 Indépendance
 (art. 127 LPCC)
@@ -3518,6 +3530,8 @@ de remettre leur rapport d’activité chaque année à l’autorité de surveil
 
 2 Ils annoncent sans délai les faits suivants à l’autorité de surveillance:
 
+48
+
 a.
 
 les modifications des statuts ou du règlement d’organisation;
@@ -3530,24 +3544,23 @@ ou dans le groupe de leurs réviseurs responsables;
 c.
 
 les faits de nature à remettre en question la bonne réputation des réviseurs
-responsables, notamment l’ouverture d’une procédure pénale à leur encontre;
+responsables, notamment l’ouverture d’une procédure pénale à leur
+encontre;
 
 d.
 
 les changements concernant l’assurance responsabilité professionnelle.
 
+Placements collectifs de capitaux – O
+
+951.311
+
 3 L’autorité de surveillance peut demander qu’on lui indique les raisons du départ de
 
 membres de la direction des affaires et de réviseurs responsables.
 
-48
-
-Placements collectifs de capitaux – O
-
 Chapitre 2
 Art. 140
-
-951.311
 
 Surveillance
 Nomination d’un gérant
@@ -3606,7 +3619,13 @@ fonds de placement.
 3 Si le maintien de la SICAV est dans l’intérêt des investisseurs et que l’on trouve
 
 une nouvelle SICAV, l’autorité de surveillance peut décider du transfert du patrimoine à cette dernière.
+
+49
+
+951.311
 Art. 142
+
+Crédit
 
 Forme des documents à remettre
 (art. 1 et 144, LPCC)
@@ -3614,12 +3633,6 @@ Forme des documents à remettre
 1 L’autorité de surveillance peut, notamment pour les documents suivants, détermi-
 
 ner la forme requise pour la remise:
-49
-
-951.311
-
-Crédit
-
 a.
 
 des prospectus et des prospectus simplifiés;
@@ -3677,18 +3690,12 @@ délai d’un an à compter de l’entrée en vigueur de la présente ordonnance
 5 Une année après l’entrée en vigueur de la présente ordonnance, les cautionnements
 
 solidaires visés à l’art. 15, al. 1, let. e, de l’ordonnance du 19 octobre 1994 sur les
-fonds de placement17 ne seront plus reconnus comme fonds propres.
+fonds de placement19 ne seront plus reconnus comme fonds propres.
 6 Les représentants de placements collectifs étrangers existants doivent être confor-
 
 mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
 vigueur de la présente ordonnance.
-7 Les dérogations que l’autorité de surveillance a accordées dans des cas particuliers
-
-aux directions de fonds de placement d’investisseurs institutionnels dont la trésorerie
-est gérée à titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les
-fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
-
-17
+19
 
 50
 
@@ -3698,6 +3705,11 @@ Placements collectifs de capitaux – O
 
 951.311
 
+7 Les dérogations que l’autorité de surveillance a accordées dans des cas particuliers
+
+aux directions de fonds de placement d’investisseurs institutionnels dont la trésorerie
+est gérée à titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les
+fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
 8 Les organes de révision des gestionnaires ainsi que des représentants de place-
 
 ments collectifs étrangers doivent remplir au moins les conditions de la reconnaissance prévues à l’art. 136 dans le délai d’un an à compter de l’entrée en vigueur de
@@ -4072,11 +4084,11 @@ Annexe 3
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 19 octobre 1994 sur les fonds de placement18 est abrogée.
+L’ordonnance du 19 octobre 1994 sur les fonds de placement20 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 7 juin 1937 sur le registre du commerce19
+1. Ordonnance du 7 juin 1937 sur le registre du commerce21
 Art. 10, al. 1, let. ibis, iter, iquater
 ...
 Art. 41, 2e phrase
@@ -4090,8 +4102,8 @@ Art. 104c
 Art. 104d
 ...
 
-18
-19
+20
+21
 
 [RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
 RS 221.411. Les modifications mentionnées ci-dessous sont insérées dans ladite
@@ -4108,7 +4120,6 @@ Art. 104e
 ...
 Art. 104f
 ...
-
 Titre précédant l’art. 104g
 Art. 104g
 ...
@@ -4116,11 +4127,11 @@ Art. 104h
 ...
 
 2. Ordonnance du 3 décembre 1954
-sur les émoluments en matière de registre du commerce20
+sur les émoluments en matière de registre du commerce22
 Art. 1, al. 1, ch. 7bis, 7ter, 7quater et al. 2 et 3
 ...
 
-20
+22
 
 58
 

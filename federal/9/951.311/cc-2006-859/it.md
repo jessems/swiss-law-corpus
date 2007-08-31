@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.311
 
 (Ordinanza sugli investimenti collettivi, OICol)
-del 22 novembre 2006 (Stato 27 dicembre 2006)
+del 22 novembre 2006 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 giugno 20061 sugli investimenti collettivi di capitale
@@ -64,9 +64,7 @@ Appello al pubblico
 1 Non è dato appello al pubblico se l’appello è rivolto esclusivamente a investitori
 qualificati ai sensi dell’articolo 10 capoversi 3 e 4 della legge e se sono utilizzati
 soltanto i mezzi pubblicitari usuali per questo mercato.
-2 La pubblicazione di prezzi, corsi, valori di inventario e dati fiscali nei media
 
-riguardanti investimenti collettivi di capitale esteri non ammessi in Svizzera per la
 RU 2006 5787
 1
 RS 951.31
@@ -77,6 +75,9 @@ RS 951.31
 
 Credito
 
+2 La pubblicazione di prezzi, corsi, valori di inventario e dati fiscali nei media
+
+riguardanti investimenti collettivi di capitale esteri non ammessi in Svizzera per la
 distribuzione al pubblico non costituisce appello al pubblico se tale pubblicazione
 non reca alcuna indicazione di contatto.
 3 Per l’offerta al pubblico di prodotti strutturati di cui all’articolo 5 della legge e per
@@ -96,8 +97,8 @@ Prodotti strutturati
 soltanto se:
 a.
 
-è emesso, garantito o distribuito da un intermediario finanziario sottoposto
-a vigilanza ai sensi dell’articolo 5 capoverso 1 lettera a numeri 1–3 della
+è emesso, garantito o distribuito da un intermediario finanziario sottoposto a
+vigilanza ai sensi dell’articolo 5 capoverso 1 lettera a numeri 1–3 della
 legge;
 
 b.
@@ -262,8 +263,7 @@ Gerenti patrimoniali di investimenti collettivi di capitale esteri
 (art. 13 cpv. 4 LICol)
 
 Le disposizioni del presente capitolo si applicano per analogia ai gerenti patrimoniali
-di investimenti collettivi di capitale esteri che richiedono un’autorizzazione
-all’autorità di vigilanza.
+di investimenti collettivi di capitale esteri che richiedono un’autorizzazione all’autorità di vigilanza.
 
 3
 4
@@ -835,7 +835,8 @@ a.
 
 la conclusione di un’assicurazione di responsabilità civile professionale di
 almeno 250 000 franchi, adeguata alla loro attività, che comprenda la loro
-attività di distributori, oppure il deposito di un’adeguata cauzione di pari entità;
+attività di distributori, oppure il deposito di un’adeguata cauzione di pari
+entità;
 
 b.
 
@@ -867,9 +868,6 @@ Obbligo di fedeltà
 proprio conto da investimenti collettivi di capitale soltanto a prezzi di mercato e
 alienare loro investimenti provenienti dal proprio inventario soltanto a prezzi di
 mercato.
-2 Essi devono rinunciare alle indennità che spettano loro in virtù del regolamento del
-
-fondo, del contratto di società, del regolamento di investimento o del contratto di
 
 7
 
@@ -881,6 +879,9 @@ Investimenti collettivi – O
 
 951.311
 
+2 Essi devono rinunciare alle indennità che spettano loro in virtù del regolamento del
+
+fondo, del contratto di società, del regolamento di investimento o del contratto di
 gestione patrimoniale per le prestazioni delegate a terzi, sempre che tali indennità
 non vengano utilizzate per pagare le prestazioni di terzi.
 3 Non possono essere addebitati costi se gli investimenti di un investimento colletti-
@@ -933,22 +934,22 @@ Obbligo di diligenza
 
 decisionale (gestione patrimoniale), operativa (commercio e svolgimento delle
 operazioni) e amministrativa.
-2 In casi motivati, l’autorità di vigilanza può consentire eccezioni od ordinare la
-
-separazione di altre funzioni.
 
 13
 
 951.311
-Art. 34
 
 Credito
+
+2 In casi motivati, l’autorità di vigilanza può consentire eccezioni od ordinare la
+
+separazione di altre funzioni.
+Art. 34
 
 Obbligo di informazione
 (art. 20 cpv. 1 lett. c e 23 LICol)
 
 1 I titolari dell’autorizzazione avvertono gli investitori in particolare dei rischi legati
-
 a un determinato tipo d’investimento.
 2 Essi pubblicano tutti i costi che risultano dall’emissione e dal riscatto delle quote e
 
@@ -1162,9 +1163,8 @@ L’amministrazione principale della direzione del fondo è situata in Svizzera 
 adempiute in Svizzera le seguenti condizioni:
 a.
 
-le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione
-ai sensi dell’articolo 716a del Codice delle obbligazioni8 sono svolte in
-Svizzera; e
+le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai
+sensi dell’articolo 716a del Codice delle obbligazioni8 sono svolte in Svizzera; e
 
 b.
 
@@ -1760,8 +1760,7 @@ strumenti finanziari derivati ai sensi dell’articolo 72;
 
 c.
 
-quote di investimenti collettivi di capitale che adempiono le esigenze
-dell’articolo 73;
+quote di investimenti collettivi di capitale che adempiono le esigenze dell’articolo 73;
 
 d.
 
@@ -1842,7 +1841,8 @@ la controparte è un intermediario finanziario sottoposto a vigilanza e speciali
 b.
 
 i derivati OTC sono quotati giornalmente o la loro restituzione agli istituti
-emittenti è possibile in ogni momento. Possono inoltre essere valutati in modo affidabile e ricostruibile.
+emittenti è possibile in ogni momento. Possono inoltre essere valutati in
+modo affidabile e ricostruibile.
 
 3 L’impegno complessivo di un fondo in valori mobiliari connesso con strumenti
 
@@ -1886,7 +1886,8 @@ c.
 
 i fondi strategici sono ammessi come investimenti collettivi di capitale nel
 loro Stato di sede, dove sottostanno a una vigilanza mirata alla protezione
-degli investitori equivalente a quella svizzera ed è garantita l’assistenza amministrativa internazionale.
+degli investitori equivalente a quella svizzera ed è garantita l’assistenza
+amministrativa internazionale.
 
 2 Esse possono investire al massimo:
 
@@ -2903,7 +2904,8 @@ la SICAV hanno il diritto di aprire ulteriori comparti, di sciogliere i comparti
 
 a.
 
-le rimunerazioni sono addebitate soltanto ai comparti ai quali spetta una determinata prestazione;
+le rimunerazioni sono addebitate soltanto ai comparti ai quali spetta una
+determinata prestazione;
 
 b.
 
@@ -3234,8 +3236,8 @@ Art. 130
 Caducità dell’approvazione
 (art. 15 e 120 LICol)
 
-L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15
-e 120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
+L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15 e
+120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
 
 45
 
@@ -3390,37 +3392,43 @@ sulle banche15, non necessitano di un’autorizzazione particolare per la verifi
 titolari dell’autorizzazione e degli investimenti collettivi di capitale.
 3 L’autorità di vigilanza può stabilire esigenze supplementari per gli uffici di revisione degli investimenti collettivi di capitale per investimenti alternativi.
 
-Art. 136
+Art. 13616
 
 Condizioni agevolate di riconoscimento
 (art. 127 LICol)
 
-1 Come uffici di revisione per gerenti patrimoniali (art. 126 cpv. 1 lett. e LICol),
+1 Come uffici di revisione per gerenti patrimoniali (art. 126 cpv. 1 lett. e LICol) e
 
 rappresentanti di investimenti collettivi di capitale esteri (art. 126 cpv. 1 lett. f
-LICol) e per la verifica ai sensi dell’articolo 2 capoverso 3 lettera c della legge sono
-pure ammesse persone che:
+LICol) sono abilitate anche le imprese di revisione:
 a.
 
-sono sufficientemente organizzate ai fini della revisione dei gerenti patrimoniali; e
+abilitate in quanto periti revisori secondo la legge del 16 dicembre 200517
+sui revisori;
 
 b.
 
-dispongono almeno di due revisori con mansioni direttive.
+sufficientemente organizzate ai fini della revisione di gerenti patrimoniali;
 
-2 L’autorità di vigilanza riconosce come revisori con mansioni direttive le persone
+c.
 
-fisiche che:
+che dispongono di almeno due capi revisori.
+
+2 Sono abilitate come capi revisori le persone fisiche:
+
 a.
 
-dispongono di un’esperienza specialistica di almeno cinque anni nella revisione di intermediari finanziari ai sensi dell’articolo 2 capoversi 2 e 3 della
-legge del 10 ottobre 199716 sul riciclaggio di denaro e nella revisione nel settore della gestione patrimoniale; oppure
+abilitate come periti revisori secondo la legge del 16 dicembre 2005 sui revisori;
 
 b.
 
-possono attestare in altro modo conoscenze approfondite nel settore della
-revisione e conoscenze specialistiche pertinenti nel settore della gestione
-patrimoniale.
+che dispongono di un’esperienza specialistica di almeno cinque anni nella
+revisione di intermediari finanziari ai sensi dell’articolo 2 capoverso 3
+LRD18, nel settore della gestione patrimoniale o della consulenza in materia
+di investimenti, o che dimostrano di avere conoscenze equivalenti.
+
+3 La prova di cui all’articolo 2 capoverso 3 lettera c LICol deve essere apportata da
+un’impresa di revisione abilitata secondo la legge del 16 dicembre 2005 sui revisori.
 
 Art. 137
 
@@ -3437,25 +3445,31 @@ capitale da esse gestiti.
 della legge, l’autorità di vigilanza può designare essa stessa un ufficio di revisione
 riconosciuto; in questo caso, su richiesta dell’autorità di vigilanza, il titolare
 dell’autorizzazione deve fornire un anticipo delle spese.
+
+15
+16
+17
+18
+
+48
+
+RS 952.0
+Nuovo testo giusta il n. II 10 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+RS 221.302
+RS 955.0
+
+Investimenti collettivi – O
+
 Art. 138
+
+951.311
 
 Indipendenza
 (art. 127 LICol)
 
 1 L’ufficio di revisione può accettare o proseguire un mandato di revisione soltanto
+
 se sono adempiute le condizioni seguenti:
-15
-16
-
-48
-
-RS 952.0
-RS 955.0
-
-Investimenti collettivi – O
-
-951.311
-
 a.
 
 l’ufficio di revisione stesso e le società ad esso affiliate, i membri dell’amministrazione e della direzione e i loro impiegati sono indipendenti dal titolare dell’autorizzazione e dagli investimenti collettivi di capitale da verificare e dalle imprese e persone ad essi legate. L’autorità di vigilanza disciplina i
@@ -3657,13 +3671,13 @@ re la prescrizione relativa al patrimonio minimo (art. 35 cpv. 2) entro un anno
 dall’entrata in vigore della presente ordinanza.
 5 Le fideiussioni solidali ai sensi dell’articolo 15 capoverso 1 lettera e dell’ordinanza
 
-del 19 ottobre 199417 sui fondi di investimento non sono più riconosciute come
+del 19 ottobre 199419 sui fondi di investimento non sono più riconosciute come
 mezzi propri dopo un anno dall’entrata in vigore della presente ordinanza.
 6 I rappresentanti di investimenti collettivi di capitale esteri devono adempiere le
 prescrizioni relative al capitale minimo (art. 131) e all’assicurazione di responsabilità civile professionale (art. 132) entro un anno dall’entrata in vigore della presente
 ordinanza.
 
-17
+19
 
 [RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
 
@@ -4049,11 +4063,11 @@ Allegato 3
 
 Abrogazione e modifica del diritto previgente
 I
-L’ordinanza del 19 ottobre 199418 sui fondi di investimento è abrogata.
+L’ordinanza del 19 ottobre 199420 sui fondi di investimento è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 7 giugno 193719 sul registro di commercio
+1. Ordinanza del 7 giugno 193721 sul registro di commercio
 Art. 10 cpv. 1 lett. ibis, iter, iquater
 ...
 Art. 41 secondo periodo
@@ -4066,16 +4080,16 @@ Art. 104c
 ...
 Art. 104d
 ...
-Titolo prima dell'art. 104e
+Titolo prima dell’art. 104e
 ...
 
-18
-19
+20
+21
 
 58
 
 [RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-RS 221.411. Le modifiche qui appresso sono inserite nell'O menzionata.
+RS 221.411. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Investimenti collettivi – O
 
@@ -4085,21 +4099,21 @@ Art. 104e
 ...
 Art. 104f
 ...
-Titolo prima dell'art. 104g
+Titolo prima dell’art. 104g
 ...
 Art. 104g
 ...
 Art. 104h
 ...
 
-2. Ordinanza del 3 dicembre 195420 sulle tasse in materia di registro di
-commercio
+2. Ordinanza del 3 dicembre 195422 sulle tasse in materia di registro
+di commercio
 Art. 1 cpv. 1 n. 7bis, 7ter, 7quater e cpv. 2 e 3
 ...
 
-20
+22
 
-RS 221.411.1. La modifica qui appresso è inserita nell'O menzionata.
+RS 221.411.1. La modifica qui appresso è inserita nell’O menzionata.
 
 59
 

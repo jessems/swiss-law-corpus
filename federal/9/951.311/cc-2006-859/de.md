@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 951.311
 
 (Kollektivanlagenverordnung, KKV)
-vom 22. November 2006 (Stand am 27. Dezember 2006)
+vom 22. November 2006 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. Juni 20061 über die kollektiven
@@ -66,9 +66,7 @@ Anlegerinnen und Anleger im Sinne von Artikel 10 Absätze 3 und 4 des Gesetzes
 richtet und nur die für diesen Markt üblichen Werbemittel eingesetzt werden.
 
 AS 2006 5787
-
 1
-
 SR 951.31
 
 1
@@ -95,9 +93,9 @@ Art. 4
 Strukturierte Produkte
 (Art. 5 KAG)
 
-1 Ein strukturiertes Produkt darf in der Schweiz oder von der Schweiz aus nur öf-
+1 Ein strukturiertes Produkt darf in der Schweiz oder von der Schweiz aus nur
 
-fentlich angeboten werden, wenn es:
+öffentlich angeboten werden, wenn es:
 a.
 
 von einem beaufsichtigten Finanzintermediär gemäss Artikel 5 Absatz 1
@@ -153,13 +151,15 @@ Anleger sind zulässig, wenn:
 a.
 
 die Anlegerin oder der Anleger eine Einrichtung oder Hilfseinrichtung der
-beruflichen Vorsorge nach Artikel 2 Absatz 2 Buchstabe a des Gesetzes, eine beaufsichtigte Lebensversicherungseinrichtung oder eine steuerbefreite
+beruflichen Vorsorge nach Artikel 2 Absatz 2 Buchstabe a des Gesetzes,
+eine beaufsichtigte Lebensversicherungseinrichtung oder eine steuerbefreite
 inländische Sozialversicherungs- und Ausgleichskasse ist;
 
 b.
 
 die Beschränkung des Anlegerkreises auf die Anlegerin oder den Anleger
-nach Buchstabe a in den massgebenden Dokumenten nach Artikel 15 Absatz 1 des Gesetzes offen gelegt ist.
+nach Buchstabe a in den massgebenden Dokumenten nach Artikel 15
+Absatz 1 des Gesetzes offen gelegt ist.
 
 2 Die Aufsichtsbehörde kann:
 
@@ -326,15 +326,16 @@ und Compliance gewährleisten. Er muss seine Organisation in einem Organisations
 4 Er hat das seiner Tätigkeit angemessene und entsprechend qualifizierte Personal zu
 
 beschäftigen.
-5 Die Aufsichtsbehörde kann, sofern Umfang und Art der Tätigkeit es erfordern, eine
 
-interne Revision verlangen.
 5
 
 951.311
 
 Kredit
 
+5 Die Aufsichtsbehörde kann, sofern Umfang und Art der Tätigkeit es erfordern, eine
+
+interne Revision verlangen.
 6 Sie kann in begründeten Fällen von diesen Anforderungen Abweichungen gewähren.
 
 Art. 13
@@ -372,6 +373,8 @@ Meldepflichten
 
 1 Die Bewilligungsträger mit Ausnahme der Depotbank melden:
 
+6
+
 a.
 
 die Änderung der für die Verwaltung und Geschäftsführung verantwortlichen Personen;
@@ -400,16 +403,13 @@ f.
 Änderungen hinsichtlich der finanziellen Garantien (Art. 13), insbesondere
 das Unterschreiten der Mindestanforderungen.
 
-2 Die Depotbank meldet den Wechsel der mit den Aufgaben der Depotbank betrau-
-
-ten leitenden Personen (Art. 72 Abs. 2 KAG).
-
-6
-
 Kollektivanlagenverordnung
 
 951.311
 
+2 Die Depotbank meldet den Wechsel der mit den Aufgaben der Depotbank betrau-
+
+ten leitenden Personen (Art. 72 Abs. 2 KAG).
 3 Zu melden sind ferner Änderungen des Prospekts und des vereinfachten Prospekts
 
 eines Anlagefonds, einer SICAV, einer Kommanditgesellschaft für kollektive Kapitalanlagen sowie einer SICAF.
@@ -422,7 +422,8 @@ Kapitalanlage, namentlich den Entzug der Genehmigung;
 
 b.
 
-Änderungen der Dokumente ausländischer kollektiver Kapitalanlagen gemäss Artikel 15 Absatz 1 Buchstabe e des Gesetzes;
+Änderungen der Dokumente ausländischer kollektiver Kapitalanlagen
+gemäss Artikel 15 Absatz 1 Buchstabe e des Gesetzes;
 
 c.
 
@@ -469,7 +470,8 @@ nach Eingang des Gesuchs;
 
 b.
 
-übrige Fonds für alternative Anlagen: vier Wochen nach Eingang des Gesuchs.
+übrige Fonds für alternative Anlagen: vier Wochen nach Eingang des
+Gesuchs.
 
 2 Die Aufsichtsbehörde genehmigt offene kollektive Kapitalanlagen, die sich ans
 
@@ -482,15 +484,15 @@ b.
 
 Immobilienfonds und übrige Fonds für traditionelle Anlagen: sechs Wochen
 nach Eingang des Gesuchs;
-
-c.
-
-übrige Fonds für alternative Anlagen: acht Wochen nach Eingang des Gesuchs.
 7
 
 951.311
+c.
 
 Kredit
+
+übrige Fonds für alternative Anlagen: acht Wochen nach Eingang des
+Gesuchs.
 
 3 Die Frist beginnt einen Tag nach Eingang des Gesuchs zu laufen.
 4 Verlangt die Aufsichtsbehörde weitere Informationen, so ist der Fortlauf der Frist
@@ -543,7 +545,8 @@ Art. 20
 Kapitalbestandteile
 (Art. 14 Abs. 1 Bst. d und 18 Abs. 3 KAG)
 
-1 Das Kapital entspricht bei der Aktiengesellschaft und der Kommandit-Aktiengesellschaft dem Aktien- und Partizipationskapital, bei der Gesellschaft mit beschränkter Haftung dem Stammkapital.
+1 Das Kapital entspricht bei der Aktiengesellschaft und der Kommandit-Aktiengesellschaft dem Aktien- und Partizipationskapital, bei der Gesellschaft mit
+beschränkter Haftung dem Stammkapital.
 2 Bei natürlichen Personen und Personengesellschaften entspricht das Kapital:
 
 8
@@ -738,7 +741,8 @@ Art. 24
 
 951.311
 
-der Buchwert der Beteiligungen, sofern nicht eine Konsolidierung nach Artikel 29 vorgenommen wird.
+der Buchwert der Beteiligungen, sofern nicht eine Konsolidierung nach
+Artikel 29 vorgenommen wird.
 Umschreibung des Geschäftsbereichs
 (Art. 18 Abs. 3 KAG)
 
@@ -848,9 +852,8 @@ zulässige Vertriebsmodalitäten; und
 c.
 
 einen schriftlichen Vertriebsvertrag mit der Fondsleitung, der SICAV, der
-Kommanditgesellschaft für kollektive Kapitalanlagen oder der SICAF beziehungsweise dem Vertreter einer ausländischen kollektiven Kapitalanlage,
-in dem ihr die Entgegennahme von Zahlungen zum Erwerb von Anteilen
-ausdrücklich untersagt ist.
+Kommanditgesellschaft für kollektive Kapitalanlagen oder der SICAF
+beziehungsweise dem Vertreter einer ausländischen kollektiven Kapitalanlage, in dem ihr die Entgegennahme von Zahlungen zum Erwerb von Anteilen ausdrücklich untersagt ist.
 
 2 Sie
 
@@ -1035,7 +1038,9 @@ im In- und Ausland;
 
 b.
 
-die pauschalisierten Nebenkosten, die bei Ausgabe und Rücknahme von Anteilen für den An- und Verkauf der Anlagen entstehen (Art. 38 Abs. 2), sofern diese dem Anleger belastet werden.
+die pauschalisierten Nebenkosten, die bei Ausgabe und Rücknahme von
+Anteilen für den An- und Verkauf der Anlagen entstehen (Art. 38 Abs. 2),
+sofern diese dem Anleger belastet werden.
 
 2 Die Nebenkosten dürfen dem Fondsvermögen nur belastet werden, wenn dies im
 
@@ -1094,9 +1099,11 @@ g.
 
 weitere Kosten, die nicht aus der Verwaltung der Anlagen entstehen.
 
-3 Der Fondsvertrag gibt die Vergütungen und Nebenkosten in einem einzigen Ab-
+3 Der
 
-schnitt an und gliedert sie nach Art, maximaler Höhe und Berechnung.
+Fondsvertrag gibt die Vergütungen und Nebenkosten in einem einzigen
+Abschnitt an und gliedert sie nach Art, maximaler Höhe und Berechnung.
+
 4 Die Verwendung der Bezeichnung «All-in-fee» ist nur zulässig, sofern diese sämt-
 
 liche Vergütungen (ausgenommen die Ausgabe- und Rücknahmekommissionen)
@@ -1378,9 +1385,11 @@ Begriffe
 (Art. 36 Abs. 1 KAG)
 
 1 Die selbstverwaltete SICAV führt die Administration selber aus.
-2 Die fremdverwaltete SICAV delegiert die Administration gemäss Artikel 51 Ab-
+2 Die
 
-satz 5 des Gesetzes.
+fremdverwaltete SICAV delegiert die Administration gemäss Artikel 51
+Absatz 5 des Gesetzes.
+
 3 Vorbehalten bleibt Artikel 64.
 
 Art. 52
@@ -1541,7 +1550,8 @@ die Gesellschaft, wenn der Entscheid die SICAV als Ganzes betrifft.
 
 der einem Teilvermögen zurechenbare Stimmanteil deutlich von dem
 diesem Teilvermögen zurechenbaren Vermögensanteil ab, so können die Aktionärinnen und Aktionäre an der Generalversammlung gemäss Absatz 1 Buchstabe b
-über die Zerlegung oder Zusammenlegung der Aktien einer Aktienkategorie entscheiden. Die Aufsichtsbehörde muss diesem Entscheid zu seiner Gültigkeit zustimmen.
+über die Zerlegung oder Zusammenlegung der Aktien einer Aktienkategorie entscheiden. Die Aufsichtsbehörde muss diesem Entscheid zu seiner Gültigkeit
+zustimmen.
 
 3 Die Aufsichtsbehörde kann die Zerlegung oder die Zusammenlegung von Aktien
 
@@ -1556,10 +1566,6 @@ Generalversammlung
 1 Die Statuten können für einzelne Teilvermögen Generalversammlungen vorsehen,
 
 wenn es um Entscheide geht, welche lediglich diese Teilvermögen betreffen.
-2 Aktionärinnen
-
-und Aktionäre, die zusammen über mindestens 10 Prozent der
-Stimmen sämtlicher beziehungsweise einzelner Teilvermögen verfügen, können die
 
 22
 
@@ -1567,8 +1573,13 @@ Kollektivanlagenverordnung
 
 951.311
 
+2 Aktionärinnen
+
+und Aktionäre, die zusammen über mindestens 10 Prozent der
+Stimmen sämtlicher beziehungsweise einzelner Teilvermögen verfügen, können die
 Traktandierung eines Verhandlungsgegenstandes an der Generalversammlung der
 SICAV beziehungsweise der Teilvermögen verlangen.
+
 3 Die
 
 Generalversammlung der SICAV beziehungsweise der Teilvermögen ist
@@ -1641,14 +1652,6 @@ SICAV, so sind in einem schriftlichen Vertrag die Rechte und Pflichten der Vertr
 
 11
 
-a.
-
-die übertragenen Aufgaben;
-
-b.
-
-allfällige Befugnisse zur Weiterdelegation;
-
 SR 220
 
 23
@@ -1656,6 +1659,14 @@ SR 220
 951.311
 
 Kredit
+
+a.
+
+die übertragenen Aufgaben;
+
+b.
+
+allfällige Befugnisse zur Weiterdelegation;
 
 c.
 
@@ -1764,7 +1775,8 @@ derivativen Finanzinstrumenten nach Artikel 72;
 
 c.
 
-Anteilen an kollektiven Kapitalanlagen, welche die Anforderungen nach Artikel 73 erfüllen;
+Anteilen an kollektiven Kapitalanlagen, welche die Anforderungen nach
+Artikel 73 erfüllen;
 
 d.
 
@@ -1773,7 +1785,8 @@ Geldmarktinstrumenten nach Artikel 74;
 e.
 
 Guthaben auf Sicht und auf Zeit mit Laufzeiten bis zu zwölf Monaten bei
-Banken, die ihren Sitz in der Schweiz oder in einem Mitgliedstaat der Europäischen Union haben oder in einem anderen Staat, wenn die Bank dort einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist.
+Banken, die ihren Sitz in der Schweiz oder in einem Mitgliedstaat der Europäischen Union haben oder in einem anderen Staat, wenn die Bank dort
+einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist.
 
 2 Nicht zulässig sind:
 
@@ -2049,9 +2062,9 @@ Art. 78
 Risikoverteilung bei Effekten und Geldmarktinstrumenten
 (Art. 57 KAG)
 
-1 Die Fondsleitung und die SICAV dürfen einschliesslich der derivativen Finanzin-
+1 Die Fondsleitung und die SICAV dürfen einschliesslich der derivativen Finanz-
 
-strumente höchstens 10 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen.
+instrumente höchstens 10 Prozent des Fondsvermögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen.
 2 Der
 
 Gesamtwert der Effekten und Geldmarktinstrumente der Emittenten, bei
@@ -2123,7 +2136,8 @@ das Fondsreglement die Nachbildung eines von der Aufsichtsbehörde anerkannten I
 
 b.
 
-der Index hinreichend diversifiziert und für den Markt, auf den er sich bezieht, repräsentativ ist und in angemessener Weise veröffentlicht wird.
+der Index hinreichend diversifiziert und für den Markt, auf den er sich
+bezieht, repräsentativ ist und in angemessener Weise veröffentlicht wird.
 
 2 Die Limite erhöht sich auf 35 Prozent für Effekten oder Geldmarktinstrumente
 
@@ -2237,7 +2251,8 @@ Besondere Informationspflichten im Prospekt
 
 tiert wird und ob Geschäfte mit derivativen Finanzinstrumenten getätigt werden.
 Werden Geschäfte mit derivativen Finanzinstrumenten getätigt, so ist zu erläutern,
-ob diese Geschäfte als Teil der Anlagestrategie oder zur Absicherung von Anlagepositionen getätigt werden und wie sich deren Einsatz auf das Risikoprofil des Effektenfonds auswirkt.
+ob diese Geschäfte als Teil der Anlagestrategie oder zur Absicherung von Anlagepositionen getätigt werden und wie sich deren Einsatz auf das Risikoprofil des
+Effektenfonds auswirkt.
 2 Dürfen die Fondsleitung oder die SICAV das Fondsvermögen hauptsächlich in
 
 andere Anlagen als solche nach Artikel 70 Absatz 1 Buchstaben a und e investieren
@@ -2430,9 +2445,10 @@ wollen, sind von mindestens einem Schätzungsexperten schätzen zu lassen.
 3 Die Aufsichtsbehörde kann bei der Veräusserung von Grundstücken von der Schät-
 
 zungspflicht nach Absatz 1 befreien.
-4 Die Fondsleitung und die SICAV müssen eine Veräusserung unter oder den Er-
+4 Die
 
-werb über dem Schätzungswert gegenüber der Revisionsstelle begründen.
+Fondsleitung und die SICAV müssen eine Veräusserung unter oder den
+Erwerb über dem Schätzungswert gegenüber der Revisionsstelle begründen.
 
 34
 
@@ -2531,7 +2547,8 @@ Art. 98
 Vorzeitige Rücknahme von Immobilienfondsanteilen
 (Art. 66 KAG)
 
-Die Fondsleitung und die SICAV können die während eines Rechnungsjahres gekündigten Anteile nach Abschluss desselben vorzeitig zurückzahlen, wenn:
+Die Fondsleitung und die SICAV können die während eines Rechnungsjahres
+gekündigten Anteile nach Abschluss desselben vorzeitig zurückzahlen, wenn:
 a.
 
 die Anlegerin oder der Anleger dies bei der Kündigung schriftlich verlangt;
@@ -2570,9 +2587,8 @@ Edelmetalle;
 
 f.
 
-derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes,
-Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities
-oder ähnliches zu Grunde liegen;
+derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive
+Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities oder ähnliches zu Grunde liegen;
 
 g.
 
@@ -2733,8 +2749,8 @@ Prospekt
 
 1 Die Fondsleitung und die SICAV führen im Prospekt alle wesentlichen Angaben
 
-auf, die für die Beurteilung der kollektiven Kapitalanlage von Bedeutung sind (Anhang 1). Der Prospekt enthält zudem das Fondsreglement, sofern den interessierten
-Parteien nicht mitgeteilt wird, wo dieses vor der Zeichnung der Anteile separat
+auf, die für die Beurteilung der kollektiven Kapitalanlage von Bedeutung sind
+(Anhang 1). Der Prospekt enthält zudem das Fondsreglement, sofern den interessierten Parteien nicht mitgeteilt wird, wo dieses vor der Zeichnung der Anteile separat
 bezogen werden kann.
 2 Die Fondsleitung und die SICAV datieren den Prospekt und reichen ihn und jede
 
@@ -2875,13 +2891,15 @@ Teilvermögen ein einziges Fondsreglement. Dieses enthält deren Bezeichnung sow
 die Zusatzbezeichnungen der einzelnen Teilvermögen.
 2 Haben die Fondsleitung oder die SICAV das Recht, weitere Teilvermögen zu
 
-eröffnen, bestehende aufzulösen oder zu vereinigen, so ist im Fondsreglement besonders darauf hinweisen.
+eröffnen, bestehende aufzulösen oder zu vereinigen, so ist im Fondsreglement
+besonders darauf hinweisen.
 3 Die Fondsleitung und die SICAV weisen zudem im Fondsreglement darauf hin,
 
 dass:
 a.
 
-Vergütungen nur demjenigen Teilvermögen belastet werden, dem eine bestimmte Leistung zukommt;
+Vergütungen nur demjenigen Teilvermögen belastet werden, dem eine
+bestimmte Leistung zukommt;
 
 b.
 
@@ -2937,7 +2955,9 @@ Kredit
 
 c.
 
-die entsprechenden Fondsverträge bezüglich der Bestimmungen gemäss Artikel 26 Absatz 3 Buchstaben b, d, e, und i des Gesetzes grundsätzlich übereinstimmen;
+die entsprechenden Fondsverträge bezüglich der Bestimmungen gemäss
+Artikel 26 Absatz 3 Buchstaben b, d, e, und i des Gesetzes grundsätzlich
+übereinstimmen;
 
 d.
 
@@ -3354,7 +3374,7 @@ ken anerkannt sind, bedürfen für die Prüfung der Bewilligungsträger und der 
 3 Für Revisionsstellen kollektiver Kapitalanlagen für alternative Anlagen kann die
 
 Aufsichtsbehörde zusätzliche Anforderungen aufstellen.
-Art. 136
+Art. 13616
 
 Erleichterte Voraussetzungen der Anerkennung
 (Art. 127 KAG)
@@ -3362,29 +3382,37 @@ Erleichterte Voraussetzungen der Anerkennung
 1 Für
 
 die Revision von Vermögensverwalterinnen und Vermögensverwaltern
-(Art. 126 Abs. 1 Bst. e KAG), Vertretern ausländischer kollektiver Kapitalanlagen
-(Art. 126 Abs. 1 Bst. f KAG) sowie die Prüfung nach Artikel 2 Absatz 3 Buchstabe c des Gesetzes sind als Revisionsstellen auch Personen zulässig, welche:
+(Art. 126 Abs. 1 Bst. e KAG) und Vertretern ausländischer kollektiver Kapitalanlagen (Art. 126 Abs. 1 Bst. f KAG) werden auch Revisionsunternehmen zugelassen, die:
 a.
+
+als Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200517 zugelassen sind;
+
+b.
 
 für die Revision von Vermögensverwalterinnen und Vermögensverwaltern
 ausreichend organisiert sind; und
 
-b.
+c.
 
-über mindestens zwei leitende Revisorinnen und Revisoren verfügen.
+über mindestens zwei leitende Revisorinnen oder Revisoren verfügen.
 
-2 Die Aufsichtsbehörde anerkennt als leitende Revisorinnen und Revisoren natürli-
+2 Als leitende Revisorinnen und Revisoren werden natürliche Personen zugelassen,
 
-che Personen, die:
+die:
 a.
 
-über eine Fachpraxis von mindestens fünf Jahren in der Revision von Finanzintermediären nach Artikel 2 Absätze 2 und 3 des Geldwäschereigesetzes vom 10. Oktober 199716 und der Revision im Bereich der Vermögensverwaltung verfügen; oder
+als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005 zugelassen sind; und
 
 b.
 
-sich auf andere Weise über gründliche Kenntnisse im Revisionsfach und im
-Vermögensverwaltungsgeschäft ausweisen können.
+über eine Fachpraxis von mindestens fünf Jahren in der Revision von
+Finanzintermediären nach Artikel 2 Absatz 3 des GwG18 im Bereich der
+Vermögensverwaltung oder der Anlageberatung verfügen oder sich über
+gleichwertige Kenntnisse ausweisen.
 
+3 Der Nachweis nach Artikel 2 Absatz 3 Buchstabe c KAG hat durch ein Revisions-
+
+unternehmen zu erfolgen, das nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005 zugelassen ist.
 Art. 137
 
 Bezeichnung der Revisionsstelle
@@ -3394,6 +3422,24 @@ Bezeichnung der Revisionsstelle
 
 anerkannte Revisionsstelle mit der Revision zu beauftragen. Diese Pflicht gilt für
 Fondsleitungen auch in Bezug auf die von ihnen verwalteten kollektiven Kapitalanlagen.
+
+15
+16
+17
+18
+
+48
+
+SR 952.0
+Fassung gemäss Anhang Ziff. II 10 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+SR 221.302
+SR 955.0
+
+Kollektivanlagenverordnung
+
+951.311
+
 2 Die Aufsichtsbehörde kann für die Durchführung einer Zusatzprüfung nach Arti-
 
 kel 139 Absatz 1 des Gesetzes selbst eine anerkannte Revisionsstelle bezeichnen; in
@@ -3407,19 +3453,6 @@ Unabhängigkeit
 1 Die Revisionsstelle darf einen Revisionsauftrag nur annehmen oder beibehalten,
 
 wenn folgende Voraussetzungen erfüllt sind:
-
-15
-16
-
-48
-
-SR 952.0
-SR 955.0
-
-Kollektivanlagenverordnung
-
-951.311
-
 a.
 
 Sie selbst sowie mit ihr verbundene Gesellschaften, die Mitglieder der Verwaltung und der Geschäftsführung und ihre Angestellten sind von dem zu
@@ -3433,10 +3466,12 @@ Die aus dem Revisionsauftrag eines Bewilligungsträgers und der mit ihm
 verbundenen Unternehmen und Personen zu erwartenden jährlichen Honorareinnahmen machen nicht mehr als 10 Prozent der gesamten jährlichen
 Honorareinnahmen aus; die Aufsichtsbehörde kann Ausnahmen bewilligen.
 
-2 Die Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des Be-
+2 Die
 
-willigungsträgers oder der zu prüfenden kollektiven Kapitalanlage noch sonstige
+Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge des
+Bewilligungsträgers oder der zu prüfenden kollektiven Kapitalanlage noch sonstige
 Aufgaben übernehmen, die mit dem Revisionsauftrag unvereinbar sind.
+
 3 Die Vereinbarung einer Pauschalentschädigung oder eines bestimmten Zeitauf-
 
 wandes für die Revision ist untersagt.
@@ -3481,16 +3516,15 @@ gegen sie;
 d.
 
 Änderungen hinsichtlich ihrer Berufshaftpflichtversicherung.
-
-3 Die Aufsichtsbehörde kann über die Gründe des Ausscheidens von Mitgliedern
-
-der Geschäftsführung und von leitenden Revisorinnen und Revisoren Auskunft verlangen.
-
 49
 
 951.311
 
 Kredit
+
+3 Die Aufsichtsbehörde kann über die Gründe des Ausscheidens von Mitgliedern
+
+der Geschäftsführung und von leitenden Revisorinnen und Revisoren Auskunft verlangen.
 
 2. Kapitel: Aufsicht
 Art. 140
@@ -3535,10 +3569,11 @@ Gesetzes gegenüber den Anlegerinnen und Anlegern begründen; er unterrichtet di
 4 Die Aufsichtsbehörde kann dem Sachwalter die nach den Umständen zur Wahrung
 
 der Rechte der Anlegerinnen und Anleger erforderlichen Weisungen erteilen.
-5 Gegen Verfügungen des Sachwalters kann innert zehn Tagen, nachdem der Be-
+5 Gegen
 
-schwerdeführer davon Kenntnis erhalten hat, bei der Aufsichtsbehörde Beschwerde
-geführt werden, sofern kein anderer Rechtsbehelf gegeben ist.
+Verfügungen des Sachwalters kann innert zehn Tagen, nachdem der
+Beschwerdeführer davon Kenntnis erhalten hat, bei der Aufsichtsbehörde
+Beschwerde geführt werden, sofern kein anderer Rechtsbehelf gegeben ist.
 Art. 141
 
 Fortführung der kollektiven Kapitalanlage
@@ -3552,17 +3587,17 @@ diese verfügen.
 2 Tritt die neue Fondsleitung in den Fondsvertrag ein, so gehen die Forderungen und
 
 das Eigentum an den zum Anlagefonds gehörenden Sachen und Rechten von Gesetzes wegen auf die neue Fondsleitung über.
-3 Liegt die Fortführung der SICAV im Interesse der Anlegerinnen und Anleger und
-
-findet sich eine geeignete neue SICAV, so kann die Aufsichtsbehörde die Übertragung des Vermögens auf diese verfügen.
 
 50
 
 Kollektivanlagenverordnung
 
-Art. 142
-
 951.311
+
+3 Liegt die Fortführung der SICAV im Interesse der Anlegerinnen und Anleger und
+
+findet sich eine geeignete neue SICAV, so kann die Aufsichtsbehörde die Übertragung des Vermögens auf diese verfügen.
+Art. 142
 
 Form der einzureichenden Dokumente
 (Art. 1 und 144 KAG)
@@ -3625,13 +3660,8 @@ Mindestvermögen (Art. 35 Abs. 2) erfüllen.
 5 Nach Ablauf eines Jahres ab Inkrafttreten dieser Verordnung werden Solidarbürg-
 
 schaften nach Artikel 15 Absatz 1 Buchstabe e der Verordnung vom 19. Oktober
-199417 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
-6 Innert eines Jahres ab Inkrafttreten dieser Verordnung müssen bestehende Vertreter
-
-ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkapital
-(Art. 131) und Berufshaftpflichtversicherung (Art. 132) erfüllen.
-
-17
+199419 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
+19
 
 [AS 1994 2547, 1997 85 Art. 57 Ziff. 2 2255 2779 II 64, 2000 2713, 2004 2073 3535]
 
@@ -3641,6 +3671,10 @@ ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkap
 
 Kredit
 
+6 Innert eines Jahres ab Inkrafttreten dieser Verordnung müssen bestehende Vertreter
+
+ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkapital
+(Art. 131) und Berufshaftpflichtversicherung (Art. 132) erfüllen.
 7 Ausnahmen, welche die Aufsichtsbehörde von Fall zu Fall Fondsleitungen von
 
 Anlagefonds für institutionelle Anleger mit professioneller Tresorerie nach Artikel 2
@@ -3971,7 +4005,8 @@ Art und Weise der Veräusserung der Anteile;
 
 4.3
 
-bei kollektiven Kapitalanlagen mit unterschiedlichen Teilvermögen gegebenenfalls Angabe der Art und Weise, wie von einem Teilvermögen in ein anderes gewechselt werden kann, und Angabe der damit verbundenen Kosten;
+bei kollektiven Kapitalanlagen mit unterschiedlichen Teilvermögen gegebenenfalls Angabe der Art und Weise, wie von einem Teilvermögen in ein
+anderes gewechselt werden kann, und Angabe der damit verbundenen Kosten;
 
 4.4
 
@@ -4012,11 +4047,11 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung über die Anlagefonds vom 19. Oktober 199418 wird aufgehoben.
+Die Verordnung über die Anlagefonds vom 19. Oktober 199420 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Handelsregisterverordnung vom 7. Juni 193719
+1. Handelsregisterverordnung vom 7. Juni 193721
 Art. 10 Abs. 1 Bst. ibis, iter, iquater
 ...
 Art. 41 zweiter Satz
@@ -4038,8 +4073,8 @@ Art. 104e
 Art. 104f
 ...
 
-18
-19
+20
+21
 
 58
 
@@ -4057,12 +4092,12 @@ Art. 104g
 Art. 104h
 ...
 
-2. Verordnung vom 3. Dezember 195420
+2. Verordnung vom 3. Dezember 195422
 über die Gebühren für das Handelsregister
 Art. 1 Abs. 1 Ziff. 7bis, 7ter, 7quater und Abs. 2 und 3
 ...
 
-20
+22
 
 SR 221.411.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
