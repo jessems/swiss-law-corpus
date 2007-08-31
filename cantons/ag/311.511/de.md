@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.511"
 title: "Verordnung über die Apotheken"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2541/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/2542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/840"
 format: "pdf"
 ---
@@ -666,19 +666,17 @@ bezeichnungen beziehen sich auf beide Geschlechter.
 Personenbezeichnungen
 
 § 46
-Gebühren
 ... 3)
 2
-Für die Bewilligungen bei Anstaltsapotheken sind kein Gebühren zu entrichten.
+… 4)
 1
 
+Gebühren
+
 § 47
-Widerhandlungen gegen die Vorschriften dieser Verordnung werden Strafgemäss § 40 4) des Gesundheitsgesetzes bestraft, soweit nicht schwerere bestimmungen
+Widerhandlungen gegen die Vorschriften dieser Verordnung werden Strafgemäss § 40 5) des Gesundheitsgesetzes bestraft, soweit nicht schwerere bestimmungen
 Straftatbestände erfüllt sind.
-§ 48
-1
-Neben oder an Stelle einer Überweisung an den Strafrichter kann das Administrative
-Departement Gesundheit und Soziales als Zwangsmassnahme verfügen 1): Massnahmen
+
 1) Fassung
 
 gemäss Ziff. 37 der Verordnung 1 über die Umsetzung der
@@ -691,17 +689,31 @@ dem Gebiete des Gesundheitswesens vom 16. Dezember 1966, in Kraft seit 1.
 Januar 1967 (AGS Bd. 6 S. 528); heute: Verordnung über die Gebühren auf dem
 Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 (SAR
 301.151).
-4) Heute: § 66 des Gesundheitsgesetzes
+4) Aufgehoben durch Ziff. III 1. der Verordnung über die Gebühren in den
+Bereichen Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 139).
+5) Heute: § 66 des Gesundheitsgesetzes
 
 13
 
 311.511
 
+Administrative
+Massnahmen
+
+Aufgehobenes
+Recht
+
+Inkrafttreten
+und Vollzug
+
 Apotheken
 
-a)
-
-die endgültige Einziehung beanstandeter Stoffe, Präparate und anderer Gegenstände zu Lasten des Apothekers,
+§ 48
+1
+Neben oder an Stelle einer Überweisung an den Strafrichter kann das
+Departement Gesundheit und Soziales als Zwangsmassnahme verfügen 1):
+a) die endgültige Einziehung beanstandeter Stoffe, Präparate und anderer Gegenstände zu Lasten des Apothekers,
 b) die Erteilung einer Rüge,
 c) die Verhängung einer Ordnungsbusse bis Fr. 100.– unter Auferlegung der Untersuchungskosten,
 d) die vorübergehende Schliessung der Apotheke,
@@ -710,13 +722,6 @@ f) andere Massnahmen.
 2
 Gegen derartige Entscheide des Departements Gesundheit und Soziales
 kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden. 2)
-
-Aufgehobenes
-Recht
-
-Inkrafttreten
-und Vollzug
-
 § 49
 Durch diese Verordnung werden aufgehoben:
 a) die Verordnung betreffend die Einrichtung, den Betrieb und die
