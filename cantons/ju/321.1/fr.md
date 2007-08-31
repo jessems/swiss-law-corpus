@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Code de procédure pénale de la République et Canton du Jura"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48574/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/48576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -1179,15 +1179,19 @@ nommément désignés par la Chambre d'accusation sont habilités à décerner
 un mandat d'amener et à ordonner une garde à vue, une prise de sang, une
 prise d'urine ou un prélèvement d'échantillons d'autres matières opéré sur le
 corps humain.31)
+4
+
+En outre, les officiers désignés au sens de l'alinéa 3 sont compétents pour
+prononcer l'expulsion immédiate du logement commun en cas de crise
+conformément aux articles 28b, alinéa 4, du Code civil suisse44) et 20a à 20c
+de la loi d'introduction du Code civil suisse45).43)
 Agents de police
 judiciaire
 
 Art. 75 Sont agents de police judiciaire :
 1.
 les gendarmes et les sous-officiers de la gendarmerie;
-23)
-2.
-les inspecteurs de la police judiciaire;
+2.23) les inspecteurs de la police judiciaire;
 3.
 les agents et les gradés de la police municipale, dans les limites de
 leurs attributions fixées par la législation communale et la loi sur la
@@ -1200,6 +1204,10 @@ les gardes forestiers, les gardes champêtres, les gardes-chasse et les
 gardes-pêche assermentés, agissant dans les limites de leurs
 attributions.
 
+20
+
+321.1
+
 Mission et
 pouvoirs
 
@@ -1207,10 +1215,6 @@ Art. 76 1 Les agents de police judiciaire ont pour mission :
 a) de constater les crimes, délits et contraventions et d'en dresser procèsverbal;
 b) de seconder, dans l'exercice de leurs fonctions, les officiers de police
 judiciaire;
-
-20
-
-321.1
 c) de recevoir par procès-verbal les déclarations qui leur sont faites par toute
 personne susceptible de leur fournir des indices, preuves et
 renseignements sur les auteurs et complices de ces infractions.
@@ -1253,6 +1257,11 @@ Art. 78 1 Le pouvoir disciplinaire s'exerce d'office ou sur plainte.
 
 Les dispositions concernant la prise à partie (art. 70, al. 2 et 3) sont
 applicables par analogie.
+
+21
+
+321.1
+
 CHAPITRE II : L'enquête préliminaire
 SECTION 1 : Les actes d'enquête
 Recherches et
@@ -1263,11 +1272,6 @@ infraction, elle procède aux premières recherches; elle prend toutes les
 mesures qui lui paraissent indiquées pour établir l'état de fait et découvrir
 l'auteur; elle relève les traces et prend toutes les mesures utiles pour la
 conservation du corps du délit.
-
-21
-
-321.1
-
 2
 
 Elle dispose à cet effet des moyens d'investigation nécessaires; elle a en
@@ -1306,6 +1310,10 @@ directement lors de la commission d'un crime ou d'un délit, lorsque le
 comportement de celle-ci rend vraisemblable qu'elle est sous l'effet de l'alcool
 ou de stupéfiants.
 
+22
+
+321.1
+
 Mandat
 d'amener
 
@@ -1325,10 +1333,6 @@ des victimes d'infractions contre l'intégrité physique, sexuelle ou psychique
 Les personnes convoquées sont tenues de comparaître et de déposer; si
 elles ne satisfont pas à cette obligation, l'officier de police peut décerner à leur
 encontre un mandat d'amener.
-
-22
-
-321.1
 3
 
 Dans les interrogatoires de police, il y a lieu d'observer les prescriptions
@@ -1368,6 +1372,11 @@ sauf si la victime s'y oppose.
 
 La victime d'une infraction contre l'intégrité sexuelle peut exiger d'être
 entendue par une personne du même sexe.
+
+23
+
+321.1
+
 Enregistrement
 de l'audition de
 la victime
@@ -1384,11 +1393,6 @@ représentant légal consent à sa place.
 
 Demeurent réservées les dispositions de l'article 83c applicables à l'audition
 des enfants victimes d'infractions.31)
-
-23
-
-321.1
-
 Audition des
 enfants victimes
 d'infractions
@@ -1431,6 +1435,11 @@ Amendes d'ordre
 
 Art. 85 1 La police a le droit d'infliger et de percevoir elle-même une amende
 dans les cas prévus par les législations fédérale et cantonale.
+
+24
+
+321.1
+
 2
 
 Les amendes d'ordre, y compris les frais éventuels, infligées par les organes
@@ -1448,11 +1457,6 @@ d'engager la procédure ordinaire.
 Les amendes infligées selon la procédure pénale ordinaire, de même que
 les amendes d'ordre infligées par la police cantonale, sont acquises
 exclusivement à l'Etat.
-
-24
-
-321.1
-
 SECTION 2 : Le flagrant délit et l'appréhension
 Définition
 
@@ -1494,16 +1498,19 @@ place
 
 4
 
+En cas de flagrant délit, le juge d'instruction peut se rendre sur place,
+accomplir tous les actes de procédure prévus au présent titre et décider
+l'ouverture d'une instruction sans en être requis par le ministère public.
+
+25
+
+321.1
+
 Exécution de
 l'appréhension
 
 Art. 88 1 Les personnes appréhendées doivent être immédiatement amenées
 au poste de police.
-
-En cas de flagrant délit, le juge d'instruction peut se rendre sur place,
-accomplir tous les actes de procédure prévus au présent titre et décider
-l'ouverture d'une instruction sans en être requis par le ministère public.
-
 2
 
 Celui qui a été appréhendé alors qu'il commettait une contravention ne peut
@@ -1514,11 +1521,6 @@ son domicile, ou
 suffisante quant à l'exécution du jugement auquel il faut s'attendre, ou
 3. si l'arrestation est nécessaire en vue de l'empêcher de continuer à troubler
 la paix et l'ordre publics.
-
-25
-
-321.1
-
 3
 
 L'appréhension a lieu sans rigueur inutile; on ne liera le prévenu que s'il
@@ -1559,6 +1561,11 @@ lieu du crime et prend toutes les mesures utiles.
 
 Le procureur général ou le juge saisi procède conformément aux articles 182
 et suivants.10)
+
+26
+
+321.1
+
 Dessaisissement
 
 Art. 91 1 L'arrivée du ministère public sur les lieux dessaisit les organes de la
@@ -1570,11 +1577,6 @@ au juge d'instruction en l'invitant à ouvrir une instruction.
 Lorsque le juge d'instruction est présent sur les lieux, le ministère public
 ainsi que la police judiciaire sont de plein droit dessaisis à son profit; l'article
 87, alinéa 4, est applicable par analogie.
-
-26
-
-321.1
-
 SECTION 3 : La garde à vue et la perquisition
 Garde à vue
 a) Conditions
@@ -1612,6 +1614,11 @@ b) dès qu'une instruction a été ouverte;
 c) dès que le délai de 24 heures prévu à l'article 92 est écoulé;
 d) dès que le suspect déclare ne vouloir faire de déclarations que devant un
 magistrat (art. 83).
+
+27
+
+321.1
+
 2
 
 La personne gardée à vue doit être soit libérée, soit amenée devant le
@@ -1628,10 +1635,6 @@ ou autres endroits clos, l'employé de police n'y peut pénétrer que sur ordre
 écrit du procureur général ou, à défaut, d'un officier de police judiciaire, à
 moins qu'il n'ait l'autorisation de la personne qui dispose légitimement des
 locaux.
-
-27
-
-321.1
 2
 
 L'officier de police judiciaire n'ordonne la perquisition que dans les cas
@@ -1671,6 +1674,11 @@ procédure est réglée par l'article 223; le recours doit être motivé.
 
 Si la Chambre d'accusation estime que la poursuite se justifie, le procureur
 général est tenu de l'engager.
+
+28
+
+321.1
+
 Indemnité en cas
 de refus d'ouvrir
 l'action publique
@@ -1686,11 +1694,6 @@ allouée ou non au prévenu; l'article 237, alinéa 3, est applicable par analog
 La personne dénoncée, le plaignant et le dénonciateur ont la faculté de
 recourir à la Chambre d'accusation, conformément aux articles 221 à 223,
 contre la décision relative aux frais et à l'indemnité.
-
-28
-
-321.1
-
 Sûretés
 
 Art. 99 1 Le procureur général peut exiger du plaignant des sûretés
@@ -1735,6 +1738,9 @@ peines d'amendes, aux peines pécuniaires n'excédant pas nonante joursamende et
 Sous réserve des dispositions relatives aux articles 87, alinéa 4, et 90, le
 juge d'instruction ne peut procéder à une instruction sans en être requis par le
 procureur général.
+29
+
+321.1
 CHAPITRE IV : L'instruction
 SECTION 1 : Dispositions générales
 Objet de
@@ -1743,10 +1749,6 @@ l'instruction
 Art. 101 1 L'instruction a pour objet de rassembler les preuves propres à faire
 décider du renvoi de l'inculpé devant l'autorité de répression; elle sert en outre
 à recueillir les moyens de preuve et à préparer les débats de la cause.
-
-29
-
-321.1
 2
 
 Dans ces limites, le juge d'instruction recherche non seulement les faits à
@@ -1797,6 +1799,9 @@ rôle et de façon accélérée, autant que possible sans interruption; cette
 prescription s'applique également lorsque le prévenu a commencé à subir la
 peine ou mesure en application de l'article 142; il en est de même dans la
 procédure de renvoi.
+30
+
+321.1
 
 Collaboration de
 la police
@@ -1810,10 +1815,6 @@ criminelle et, si besoin est, à un institut de médecine légale ou à d'autres
 experts également qualifiés; il le fait notamment dans les cas de crime contre
 la vie ou l'intégrité corporelle, d'accidents graves de la circulation, de
 catastrophes, de crimes ou délits créant un danger collectif.
-
-30
-
-321.1
 
 Procès-verbal
 
@@ -1858,6 +1859,11 @@ protection de la personnalité.30)
 Les autorités d'instruction protègent la personnalité de la victime; elles ne
 font connaître son identité que si cela s'avère nécessaire dans l'intérêt de la
 poursuite pénale ou si la victime y consent.10)
+
+31
+
+321.1
+
 4
 
 La Chambre d'accusation édicte les directives voulues en ce qui concerne
@@ -1873,9 +1879,6 @@ paraissant utile à la manifestation de la vérité.
 
 Il peut, à cette fin, se faire communiquer en tout temps la procédure.
 
-31
-
-321.1
 3
 
 Si le juge d'instruction refuse de procéder aux actes requis, il doit rendre,
@@ -1921,12 +1924,16 @@ prolonger ce délai pour une durée de 8 jours au maximum; la demande peut
 être renouvelée aux mêmes conditions.
 3
 
+L'inculpé conserve néanmoins le droit de conférer avec son avocat.
+
+32
+
+321.1
+
 c) Droit de
 proposition et
 consultation du
 dossier
-
-L'inculpé conserve néanmoins le droit de conférer avec son avocat.
 
 Art. 112 1 Les parties et leurs avocats peuvent en tout temps proposer au
 juge d'instruction de procéder à des actes d'enquête déterminés; la décision
@@ -1936,11 +1943,6 @@ par laquelle le juge écarte de telles demandes doit être brièvement motivée.
 Le défenseur, l'avocat de la partie plaignante et celui de la partie civile sont
 admis à prendre connaissance de la procédure et à en lever copie dès que le
 juge a procédé à l'inculpation; l'article 111 demeure réservé.
-
-32
-
-321.1
-
 3
 
 Les parties elles-mêmes ont le droit de consulter le dossier de l'enquête,
@@ -1988,17 +1990,16 @@ Art. 115 1 Tout abus, tel que collusion, publication ou communication illicite
 des résultats de l'enquête, tentative d'influencer celle-ci, destruction ou
 soustraction de moyens de preuve, autorise le juge d'instruction à limiter et
 même à supprimer les droits prévus aux articles 110 à 113.
+
+33
+
+321.1
+
 2
 
 L'avocat coupable d'un abus de ce genre est passible des peines
 disciplinaires applicables aux membres du barreau.
 3
-
-Les poursuites pénales demeurent réservées.
-
-33
-
-321.1
 
 Extension des
 poursuites
@@ -2006,6 +2007,8 @@ pénales
 a) à de
 nouveaux
 prévenus
+
+Les poursuites pénales demeurent réservées.
 
 Art. 116 1 Le juge implique dans l'enquête toute personne contre laquelle il
 existe des indices graves permettant d'admettre qu'elle a participé à
@@ -2053,6 +2056,11 @@ tribunaux.
 
 Pour la disjonction d'affaires de ce genre, l'article 118 est applicable par
 analogie.
+
+34
+
+321.1
+
 Connexité avec
 une autre affaire
 pendante
@@ -2060,13 +2068,9 @@ pendante
 Art. 120 Le juge d'instruction est autorisé à suspendre l'action publique,
 lorsque le sort en est lié au jugement d'une autre affaire pendante ou est
 notablement influencé par ce jugement.
-
-34
-
-321.1
-
 SECTION 2 : Inculpation, interrogatoire, arrestation et mise en liberté du
 prévenu
+
 Inculpation
 
 Art. 121 1 Dès que l'enquête révèle des charges suffisantes, le juge
@@ -2113,6 +2117,11 @@ Le juge qui agit au mépris de cette disposition est passible des peines
 disciplinaires, sans préjudice des poursuites pénales; les déclarations
 obtenues de façon illicite sont nulles et doivent être éliminées du dossier;
 l'interrogatoire doit au besoin être répété.
+
+35
+
+321.1
+
 Mesures
 spéciales
 
@@ -2121,10 +2130,6 @@ d'instruction ordonne pour établir son identité ou, d'une manière générale,
 pour sauvegarder les intérêts de la justice pénale (prise de photographies,
 d'empreintes digitales, etc.); l'exécution de ces mesures peut être obtenue par
 contrainte, mais sans rigueur inutile.
-
-35
-
-321.1
 2
 
 Objet de
@@ -2172,6 +2177,11 @@ délictueuse.
 
 Le danger de fuite est présumé lorsque le prévenu n'a pas de domicile
 déterminé en Suisse.
+
+36
+
+321.1
+
 4
 
 L'arrestation pour risque de collusion est exclue dans les cas de délits de
@@ -2179,11 +2189,6 @@ presse au sens de l'article 28 du Code pénal suisse4) ou de contraventions; en
 matière de contraventions, l'arrestation n'a pas lieu non plus, même s'il y a
 danger de fuite, lorsque le prévenu fournit des sûretés suffisantes pour le
 jugement à venir.34)
-
-36
-
-321.1
-
 Remplacement
 de la détention
 par une autre
@@ -2235,15 +2240,14 @@ Au moment de l'arrestation, le prévenu reçoit un double du mandat d'arrêt.
 
 L'arrestation s'opère de jour, à moins que le mandat d'arrêt n'en ordonne
 autrement.
-5
-
-Est applicable, relativement au devoir de prêter main-forte, l'article 87,
-alinéa 1.
 
 37
 
 321.1
+5
 
+Est applicable, relativement au devoir de prêter main-forte, l'article 87,
+alinéa 1.
 Avis à la famille
 du prévenu
 
@@ -6566,6 +6570,12 @@ Nouvelle teneur selon le ch. l de la loi du 20 décembre 2006, en vigueur depuis
 2007
 42)
 Introduit par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril 2007
+43)
+Introduit par le ch. l de la loi du 20 juin 2007, en vigueur depuis le 1er septembre 2007
+44)
+RS 210
+45)
+RSJU 211.1
 
 107
 
@@ -9132,6 +9142,6 @@ TROISIEME PARTIE : Dispositions transitoires et finales
 Abrogation du droit ancien ......................................................................................... 412
 Entrée en vigueur ...................................................................................................... 413
 page
-Index alphabétique .................................................................................................... 101
+Index alphabétique .................................................................................................... 108
 
 169
