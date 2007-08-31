@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/95140/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/95142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 
 Ordonnance
 concernant le traitement du personnel enseignant
-des écoles primaires, du cycle d'orientation
-et des écoles secondaires du deuxième degré
+des écoles primaires, du cycle d'orientation et des
+écoles secondaires du deuxième degré
 du 30 septembre 1983
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
 vu la loi du 12 novembre 1982 concernant le traitement du personnel enseignant des écoles primaires, du cycle d'orientation et des écoles secondaires du
@@ -48,14 +48,11 @@ Art. 5
 Annonce de changements personnels
 L'enseignant est tenu d'annoncer immédiatement au service compétent du
 Département de l'instruction publique, appelé ci-après Département, tous les
-
-405.301
-
--2-
-
 changements concernant sa situation personnelle (changements d'adresse, de
 situation personnelle ou familiale, etc.).
-Art. 6
+
+405.301
+-2Art. 6
 Contrôle des absences
 1
 Les justificatifs des absences pour cause de maladie, d'accidents, de service
@@ -67,12 +64,50 @@ lieu de domicile sauf autorisation de son médecin traitant ou de l'autorité sc
 3
 L'enseignant est tenu de remettre à l'administration des finances la carte d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de
 chaque service obligatoire ou non.
+Art. 6bis16 Certificat médical
+1
+En principe, les absences pour cause de maladie ou d’accident doivent être
+justifiées par un certificat médical après trois jours consécutifs de cours, indépendamment du taux d’activité.
+2
+Exceptionnellement, un certificat médical peut être réclamé dès le premier
+jour d’absence des cours par la direction de l’école ou par l’autorité qui en
+tient lieu pour autant qu’elle en ait préalablement informé l’enseignant. Au
+besoin, le service compétent du Département peut intervenir dans le même
+sens.
+3
+En cas d’absence prolongée, l’enseignant doit présenter chaque trois mois un
+nouveau certificat médical.
+4
+L’avis du médecin-conseil peut en tout temps être requis.
+Art. 6ter16 Visites médicales
+1
+Les visites médicales doivent être fixées en dehors du temps de cours.
+2
+Toutefois, en cas de nécessité, une période (temps de déplacement inclus) de
+visite médicale par jour est autorisée sur le temps de cours, indépendamment
+de la durée de la visite et du taux d’activité de l’enseignant. Les éventuels
+dépassements font l’objet d’une réduction de traitement.
+3
+La direction ou l’autorité qui en tient lieu peut accorder le temps nécessaire
+pour les visites médicales à l’extérieur du canton (inclus le temps de déplacement), mais au maximum jusqu’à une journée de cours.
+4
+Pour les traitements médicaux récurrents, le chef du service cantonal compétent décide de cas en cas, sur préavis de la direction ou de l’autorité qui en
+tient lieu.
+5
+Sont considérés comme visites médicales, les rendez-vous ponctuels pour
+effectuer des examens médicaux, des traitements ou des soins, qui sont pris en
+charge par les assurances maladie, et qui sont dispensés par des médecins, des
+dentistes, des chiropraticiens, ou toute autre personne fournissant des prestations sur prescription médicale. Le don de sang sur appel est assimilé à une
+visite médicale.
 Art. 712
 Charge publique
 1
 L'enseignant occupant une charge publique a droit à des congés spéciaux,
 selon ses besoins, jusqu'à un maximum par année scolaire correspondant au
-double de son horaire hebdomadaire. Cette limite est portée au trip le de l'horaire hebdomadaire pour les enseignants siégeant au Grand Conseil, et au quadruple dudit horaire pour les enseignants membres d'une commission de haute
+double de son horaire hebdomadaire. Cette limite est portée au triple de l'horaire hebdomadaire pour les enseignants siégeant au Grand Conseil, et au qua-
+
+405.301
+-3druple dudit horaire pour les enseignants membres d'une commission de haute
 surveillance du Grand Conseil.
 2
 Est considérée comme charge publique celle faisant l'objet d'une élection, et
@@ -93,33 +128,38 @@ Dans les situations particulières, le Conseil d'Etat décide de cas en cas.
 7
 Par voie de directives, le Conseil d'Etat règle le détail de l'application des
 dispositions susmentionnées.
-Art. 7bis9 Présidents d'associations de personnel
-Le département peut accorder des congés spéciaux jusqu'à cinq jours par année scolaire aux présidents d'associations du personnel enseignant affiliées à
-la Fédération des magistrats, enseignants, et fonctionnaires de l'Etat du Valais.
-Art. 83
+Art. 7bis9,16 Présidents d'associations de personnel
+Le département peut accorder des congés spéciaux jusqu’à cinq jours par année scolaire aux présidents d’associations du personnel enseignant affiliées à
+la Fédération des magistrats, enseignants, et fonctionnaires de l’Etat du Valais. Le cas échéant, ces cinq jours sont répartis entre les présidents et leurs
+remplaçants.
+Art. 83,16
 
-Indemnités pour autres activités officielles en dehors
-des heures d'enseignement
+Indemnités pour autres activités officielles en dehors des heures
+d'enseignement
+
 1
+
 Aucune indemnité n'est allouée à l'enseignant appelé par le Conseil d'Etat ou
 le département et ses services à accomplir pendant les heures d'enseignement
 des tâches ne figurant pas dans son cahier des charges.
-
-405.301
--32
-
+2
 Les indemnités allouées à l'enseignant désigné par le Conseil d'Etat ou le
 département et ses services pour remplir des tâches ne figurant pas dans son
-cahier des charges (au sein de commissions ou de groupes de travail) en dehors de ses heures d'enseignement s'élèvent à 25 francs par heure.
+cahier des charges (au sein de commissions ou de groupes de travail) en dehors de ses heures d'enseignement s'élèvent à 35 francs par heure.
 3
 Sont également payées les indemnités de déplacements habituellement servies aux employés d'Etat.
+Art. 8bis16 Evénements particuliers
+Lors d’absences en raison de catastrophes naturelles et/ou de situations extraordinaires, le Conseil d’Etat fixe les règles concernant les absences liées à ces
+événements.
 
 Chapitre 3: Maladie, accident, maternité
 Art. 93
 Calcul du traitement de maladie ou d'accident
 1
 Le délai pour le calcul du traitement à servir en cas de maladie ou d'accident
-court dès la survenance de la cause de l'incapacité de travail, même si celle-ci
+
+405.301
+-4court dès la survenance de la cause de l'incapacité de travail, même si celle-ci
 se produit pendant les vacances d'été.
 2
 L'enseignant qui, après avoir épuisé son droit au traitement en cas de maladie
@@ -153,17 +193,12 @@ Art. 1115
 
 Droit au traitement en cas d'interruption de travail pour d'autres
 causes liées à la maternité
+1
 Les absences liées à des complications d'ordre médical en rapport avec la
 grossesse, attestées par le médecin, survenant deux semaines avant l'accouchement, sont comptées dans le congé de maternité, dans la mesure où celui-ci
 dépasse 14 semaines.
 2
 S'il n'y a pas eu d'interruption avant la date de l'accouchement, celle-ci est
-1
-
-405.301
-
--4-
-
 déterminante pour le calcul des semaines de congés de maternité.
 3
 Si, pour des raisons médicales attestées par le médecin, l'absence doit durer
@@ -177,7 +212,10 @@ Art. 11bis15 Allocation de maternité
 1
 L'allocation de maternité prévue par le droit fédéral (art. 16bss de la loi fédérale sur les allocations pour perte de gain) revient à l'Etat pendant que celui-ci
 verse le traitement.
-2
+
+405.301
+-52
+
 Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
 maternité est perçu directement par l'enseignante.
 Art. 11ter15 Congé d'adoption
@@ -213,17 +251,41 @@ Les traitements annuels prévus dans la loi et la présente ordonnance correspon
 à août de l'année civile suivante.
 2
 L'enseignant qui commence ou qui cesse son activité en cours d'année scolaire reçoit un traitement proportionnel à la durée de son activité.
+Art. 1416 Limite d’âge – Traitement
+1
+L’âge limite jusqu’auquel l’enseignant au bénéfice d’une nomination peut
+rester en activité est fixé à 64 ans pour les femmes et 65 ans pour les hommes.
+2
+La cessation effective des rapports de service intervient en principe à la fin
+du mois au cours duquel il atteint l’âge limite.
+3
+L’autorité de nomination et l’enseignant atteint par la limite d’âge en cours
+d’année scolaire peuvent convenir de poursuivre les rapports de service jusqu’au terme de celle-ci.
+4
+Dans les cas prévus à l’alinéa précédent, le traitement de l’enseignant est, le
+cas échéant, réduit du montant de la rente versée par la caisse de prévoyance
+dès le premier versement de celle-ci. La caisse de prévoyance informe le service compétent du DECS et celui de l’ACF de ce versement et de son mon-
 
 405.301
--5Art. 14
-
-Droit au traitement du personnel enseignant retraité appelé
-en remplacements
-Le personnel enseignant au bénéfice d'une rente de la Caisse de prévoyance
-du personnel de l'Etat du Valais, appelé à effectuer des remplacements, a droit
-à la rémunération prévue par la présente ordonnance. Demeurent réservées les
-dispositions statutaires de la Caisse de prévoyance du personnel de l'Etat du
-Valais.
+-6tant. La rente AVS est acquise à l’intéressé.
+Art. 14bis16 Nouvel engagement
+En cas de nouvel engagement à la suite d’une prise de retraite avant l’âge limite, le traitement est réduit du montant de la rente versée par la caisse de
+prévoyance proportionnellement au taux d’activité, hormis la rente pont AVS.
+À la demande des services concernés du DECS et de l’ACF, la caisse de prévoyance fournit les informations nécessaires.
+Art. 14ter16 Remplacements
+1
+Si la durée totale des remplacements effectués pendant une année scolaire est
+supérieure à quatre semaines effectives (à plein temps), les traitements
+d’enseignants retraités appelés en remplacement sont réduits du montant de la
+rente versée par la caisse de prévoyance, proportionnellement au taux
+d’activité, hormis, le cas échéant, la rente pont AVS.
+2
+Dans ces cas, il n’y a pas d’annualisation du traitement.
+Art. 14quater16 Pénurie de personnel
+La poursuite des rapports de service après l’âge limite et les engagements
+prévus aux articles 14bis et 14ter ne peuvent être décidés, par l’autorité de
+nomination, qu’en cas de pénurie avérée de personnel ou de circonstances
+exceptionnelles et avec l’accord préalable du service compétent du DECS.
 Art. 1513
 Abrogé.
 Art. 15bis6,8 Parts d'expérience
@@ -238,14 +300,19 @@ l'autorité de nomination sera en outre requis.
 3
 Pour l'enseignant nouvellement nommé qui bénéficie d'une expérience professionnelle ou autre déjà acquise, l'autorité cantonale compétente fixe le
 nombre initial de parts d'expérience comme suit:
-– enseignement antérieur identique ou analogue: jusqu'à 2% par an (maximum 145%);
-– enseignement antérieur partiellement comparable, ainsi qu'une activité antérieure dans le domaine socio-pédagogique: jusqu'à 1% par an (maximum
-145%);
+– enseignement antérieur identique ou analogue: jusqu'à deux pour cent par
+an (maximum 145%);
+– enseignement antérieur partiellement comparable, ainsi qu'une activité antérieure dans le domaine socio-pédagogique: jusqu'à un pour cent par an
+(maximum 145%);
 – activité antérieure sans rapport avec l'enseignement, ainsi que l'activité
-consacrée à l'éducation des enfants ou à des soins à des personnes dépendantes: 0.5% par an (maximum 145%).
+consacrée à l'éducation des enfants ou à des soins à des personnes dépendantes: 0.5 pour cent par an (maximum 145%).
 Toutefois, une activité antérieure en relation avec le domaine d'enseignement
-peut être prise en considération jusqu'à 2% par an (maximum 145%).
-4
+peut être prise en considération jusqu'à deux pour cent par an (maximum
+145%).
+
+405.301
+-74
+
 Les années d'activités accomplies dans un autre canton, dans un autre pays
 ou dans un établissement privé sont prises en considération pour l'attribution
 des parts d'expérience.
@@ -255,22 +322,16 @@ internes concernant l'application des alinéas trois et quatre ci-dessus.
 6
 L'évolution ultérieure des parts d'expérience ne peut débuter que la deuxième
 année suivant le dernier palier d'attente.
-Art. 15ter6
+Art. 15ter6,16
 Réduction d'activité
 1
-L'enseignant à temps complet peut, à sa demande, être autorisé à réduire son
-taux d'activité de 20% au maximum, mais au plus de six heures d'enseignement par semaine dans les cinq ans précédant l'âge de la retraite statutaire, ou
-l'âge de 60 ans pour l'enseignant affilié à la caisse de retraite et de prévoyance
-du personnel enseignant.
+L’enseignant à temps complet peut, à sa demande, être autorisé à réduire son
+taux d’activité de 20 pour cent au maximum, mais au plus de six heures
+d’enseignement par semaine dans les cinq ans précédant l’âge ordinaire de la
+retraite fixé par les dispositions régissant les institutions étatiques de prévoyance.
 2
 Pour l'enseignant à temps partiel, la limite maximale est réduite proportionnellement au taux d'activité.
-
-405.301
-
--6-
-
 3
-
 L'enseignant qui n'a pas un taux d'activité minimum de 50% ne peut bénéficier de cette mesure.
 4
 Le taux d'activité déterminant est celui des cinq dernières années scolaires.
@@ -296,21 +357,25 @@ Si, durant les cinq dernières années, le taux d'activité n'a pas été en per
 d'activité moyen durant cette période. Une réduction d'activité au sens de l'article 15ter n'est pas prise en considération.
 4
 L'indemnité en capital ne peut dépasser le montant annuel du traitement assuré.
-Art. 16
-Jeunesse et Sport
+Art. 1616 Jeunesse et Sport
 1
 La participation d'un maître de l'enseignement primaire ou secondaire à un
 cours organisé par Jeunesse et Sport durant les jours de classe est subordonnée
 à l'autorisation préalable du service compétent du Département. La demande
 doit être présentée, au moins un mois à l'avance, et préciser le lieu, la nature,
 la date et la durée du cours, le nom du remplaçant proposé.
-2
+
+405.301
+-82
+
 Sur préavis notamment de la commission scolaire ou de la direction d'école
 et du service de Jeunesse et Sport, le service décide de l'octroi ou du refus du
 congé et fixe les conditions de participation au cours.
 3
 L'enseignant mis au bénéfice d'un congé payé pour participer à un tel cours
 est tenu de verser l'allocation éventuelle à l'Etat.
+4
+En cas de désaccord, la demande de congé Jeunesse et Sport peut être transmise au Chef du Département pour décision finale.
 Art. 17
 Cours de sapeurs-pompiers
 1
@@ -328,23 +393,20 @@ L'indemnité servie par l'autorité organisatrice revient à l'Etat.
 L'enseignant doit toutefois solliciter un congé non payé lorsqu'il s'absente de
 l'école pour fonctionner comme membre d'une commission de feu locale.
 Dans ce cas, l'indemnité servie lui est acquise.
-
-405.301
--74
-
+4
 Dans tous les cas, une photocopie de la convocation doit être adressée au
 service compétent du Département.
-Art. 183
-Congés spéciaux
+Art. 183,16 Congés spéciaux
 1
-Des congés spéciaux sont accordés au personnel enseignant des écoles primaires et secondaires conformément au barème suivant:
+Des congés spéciaux, à prendre en relation avec l’événement, sont accordés
+pendant l’année scolaire au personnel enseignant des écoles primaires et secondaires conformément au barème suivant:
 a) en cas de décès:
 1. de l'époux ou de l'épouse: cinq jours ouvrables;
 2. d'un enfant: trois jours ouvrables;
 3. du père ou de la mère: trois jours ouvrables;
-4. du beau-père ou de la belle-mère: deux jours ouvrables;
-5. d'un frère ou d'une sœur: un jour ouvrable.
-b) en cas de décès, si l'ensevelissement a lieu un jour ouvrable:
+4. d'un frère ou d'une sœur: deux jours ouvrables;
+5. du beau-père ou de la belle-mère: deux jours ouvrables.
+b) en cas de décès, si l'ensevelissement a lieu un jour de cours:
 1. d'un petit-enfant: un jour;
 2. d'un grand-père ou d'une grand-mère: un jour;
 3. d'un beau-frère ou d'une belle-sœur: un jour;
@@ -353,15 +415,21 @@ b) en cas de décès, si l'ensevelissement a lieu un jour ouvrable:
 6. d'un cousin ou d'une cousine du premier degré, y compris par alliance:
 un demi-jour;
 7. d'un grand-oncle ou d'une grand-tante: un demi-jour;
+8. d’un parrain ou d’une marraine, filleul/e: un demi-jour.
 c) pendant l'année scolaire, en cas de mariage:
-1. personnel: trois jours ouvrables;
-2. d'un ascendant ou d'un descendant, d'un frère ou d'une sœur, d'un beaufrère ou d'une belle-sœur, d'un neveu ou d'une nièce, à condition que la
-cérémonie ait lieu un jour ouvrable: un jour;
-d) en cas de naissance dans sa propre famille: deux jours ouvrables.
+1. personnel: trois jours de cours sur cinq jours ouvrables;
+2. d'un ascendant ou d'un descendant, d'un frère ou d'une soeur, d'un beaufrère ou d'une belle-soeur, à condition que la cérémonie ait lieu un jour
+de cours: un jour;
+
+405.301
+-9d) congé de paternité: cinq jours de cours accordés sur présentation de
+l’extrait de naissance ou de la reconnaissance de paternité, à prendre au
+plus tard dans les deux semaines suivant l’accouchement;
+e) en cas de déménagement de la résidence principale: un jour de cours.
 2
-Pour les cas de maladie d'un proche, le chef du Département est compétent
-pour accorder un congé spécial ne dépassant pas deux jours ouvrables, pour
-une seule et même maladie, suivant les besoins et la gravité de la maladie.
+Pour les cas de maladie ou d’accident d'un proche, le chef du service concerné est compétent pour accorder un congé spécial ne dépassant pas deux jours
+de cours, pour une seule et même maladie ou accident, suivant les besoins et
+la gravité de la maladie ou de l’accident.
 3
 La prolongation des congés spéciaux, ainsi que l'octroi de congés personnels
 pour d'autres motifs justifiés sont du ressort de l'autorité de nomination, sous
@@ -369,8 +437,13 @@ réserve de l'approbation du Département en ce qui concerne les maîtres de
 l'enseignement primaire et secondaire du premier degré. Ces congés ne sont
 pas payés mais les frais de remplacement sont pris en charge par l'Etat.
 4
-Au sens du présent article, le mercredi est considéré comme jour ouvrable
-entier.
+Au sens du présent article, le mercredi est considéré comme jour entier de
+cours.
+5
+Les concubins bénéficient des congés spéciaux susmentionnés au même titre
+que les personnes mariées et partenaires enregistrés. Sont considérées comme
+« concubins » les personnes vivant en couple pour une durée indéterminée,
+sans être mariées.
 Art. 196
 Rétribution des remplaçants
 1
@@ -388,14 +461,8 @@ scolaire, assurent un même remplacement, pendant 19 semaines et plus.
 Les enseignants qui, pendant une année scolaire, assurent 19 semaines et
 plus de remplacements mais qui ne remplissent pas la condition de l'unité de
 remplacement, bénéficient d'une part d'expérience l'année suivante.
-
-405.301
 6
-
--8-
-
 Les paliers d'attente leur sont applicables lors d'une nomination subséquente.
-
 Art. 19bis5,15
 
 Traitement des remplaçants en cas de maladie, d'accident ou
@@ -415,7 +482,9 @@ huit semaines
 2
 En cas d'accident, lorsque le remplaçant est assuré obligatoirement contre les
 accidents, le salaire ne lui est pas versé, mais il perçoit directement les prestations de l'assurance.
-Art. 19ter15
+
+405.301
+- 10 Art. 19ter15
 Traitement des remplaçants en cas de maternité et d'adoption
 1
 En cas de maternité, les remplaçantes bénéficient d'un droit au traitement
@@ -449,10 +518,7 @@ Remplacements assurés par un enseignant touchant
 le traitement plein
 1
 Le maître de l'enseignement secondaire du premier ou deuxième degré avec
-le traitement plein n'a droit à aucune rétribution pour les remplacements effec-
-
-405.301
--9tués.
+le traitement plein n'a droit à aucune rétribution pour les remplacements effectués.
 2
 Les directeurs et recteurs des écoles secondaires sont considérés comme des
 enseignants touchant le traitement plein.
@@ -460,15 +526,16 @@ enseignants touchant le traitement plein.
 Les cas particuliers sont du ressort du Département.
 
 Chapitre 6: Enseignement primaire
-Art. 222,3,11
-Remplaçants
+Art. 222,3,11,16 Remplaçants
 1
 Les tarifs horaires de remplacement sont les suivants:
 1. remplaçants des classes primaires, enfantines, spéciales et d'application
 remplissant les conditions requises en matière de titres et diplômes ou possédant une formation reconnue équivalente par le Département:
 a) lorsque la durée du remplacement ne dépasse pas quatre jours et demi
 effectifs et consécutifs de classe, de 28 fr. 50 à 41 fr. 35;
-b) lorsque la durée du remplacement est supérieure à quatre jours et demi
+
+405.301
+- 11 b) lorsque la durée du remplacement est supérieure à quatre jours et demi
 effectifs et consécutifs de classe, de 41 fr. 35 à 59 fr. 95;
 2. autres remplaçants:
 a) lorsque la durée du remplacement ne dépasse pas quatre jours et demi
@@ -476,10 +543,9 @@ effectifs et consécutifs de classe, 21 fr. 65;
 b) lorsque la durée du remplacement est supérieure à quatre jours et demi
 effectifs et consécutifs de classe, 29 fr. 75.
 2
-Si la durée d'un remplacement assuré par une seule personne dans une même
-classe au cours d'une année scolaire est égale ou supérieure à 19 semaines, le
-remplaçant reçoit le traitement fixé par la loi. Le calcul rectificatif se fait à la
-fin du remplacement.
+Si la durée du même remplacement en cours d'année scolaire est égale ou
+supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé par
+l'ordonnance ou la loi. Le calcul rectificatif se fait à la fin du remplacement.
 3
 Lorsqu’un enseignant à temps partiel effectue un remplacement de moins
 d’une semaine dans sa propre classe, il est mis au bénéfice du tarif de remplacement prévu sous alinéa 1 point 1b ou 2b selon les titres ou la formation
@@ -498,19 +564,16 @@ Le remplaçant s’engageant avant le début de l’année scolaire auprès de l
 commission scolaire et du Département à assumer, et assumant, le remplacement d’un enseignant dont les absences prévisibles sont supérieures à
 l’équivalent de dix jours est mis au bénéfice du tarif de remplacement figurant
 à l’alinéa 1 point 1b ou 2b selon les titres ou la formation dont il dispose.
-Art. 232,3 Remplacement des maîtresses d'activités créatrices manuelles
+Art. 232,3
 1
+
+Remplacement des maîtresses d'activités créatrices manuelles
+
 Les maîtres et maîtresses d'activités créatrices manuelles en possession des
 diplômes requis sont payés aux tarifs suivants: 37 fr. 10 à 53 fr. 80 par heure
 effective de remplacement. Les autres remplaçants(tes) perçoivent un tarif
 horaire de 29 fr. 75.
-
-405.301
-
-- 10 -
-
 2
-
 Si la durée du remplacement d'une même maîtresse ou d'un même maître au
 cours de l'année scolaire est égale ou supérieure à 19 semaines, la remplaçante
 ou le remplaçant diplômé(e) peut recevoir le traitement fixé par la loi. Le calcul rectificatif se fait à la fin du remplacement.
@@ -518,6 +581,9 @@ Art. 243
 Abrogé.
 Art. 253
 Abrogé.
+
+405.301
+- 12 -
 
 Chapitre 7: Cycle d'orientation (enseignement secondaire
 du premier degré)
@@ -557,10 +623,7 @@ premier sous lettre c.
 3
 En principe, les décharges (titulaires, activités parascolaires et culturelles,
 etc.) accordées aux maîtres remplacés ne sont pas payées aux remplaçants.
-Dans les cas particuliers, à la demande de la direction, le Service de l'ensei-
-
-405.301
-- 11 gnement secondaire décide si ces périodes de décharge leur sont partiellement
+Dans les cas particuliers, à la demande de la direction, le Service de l'enseignement secondaire décide si ces périodes de décharge leur sont partiellement
 ou totalement rétribuées.
 4
 Les maîtres du cycle d’orientation engagés pour un programme à temps partiel, mais régulier pendant toute l’année scolaire, sont rétribués sur la base de
@@ -569,7 +632,9 @@ ils sont engagés. Toutefois, si leur horaire régulier d’enseignement est sup
 pour les six premières périodes effectuées au cours d’un semestre. S’il est
 supérieur ou égal à douze périodes et inférieur à 20 périodes par semaine, ils
 ne reçoivent aucune rémunération pour les trois premières périodes effectuées
-au cours d’un semestre.
+
+405.301
+- 13 au cours d’un semestre.
 5
 Si la durée du même remplacement en cours d'année scolaire est égale ou
 supérieure à 19 semaines effectives, le remplaçant reçoit le traitement fixé par
@@ -606,11 +671,6 @@ b) les autres enseignants admis à occuper un poste par suite de circonstances
 spéciales ou les enseignants en formation, de 59 021 à 85 581 francs;
 c) les maîtres de travaux manuels n'ayant pas la formation requise, de 47 539
 à 68 931 francs.
-
-405.301
-
-- 12 -
-
 Art. 302,3,4,11 Remplaçants et surveillants
 1
 Les remplaçants et les surveillants sont payés par période aux tarifs suivants:
@@ -621,7 +681,9 @@ c) les surveillants de classe en l’absence des maîtres pendant les heures fig
 2
 Son considérées comme remplacements au sens du présent règlement et rémunérées comme tels, les périodes de remplacement effectuées pour le même
 maître dans le même établissement, pendant une durée supérieure à trois jours
-effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
+
+405.301
+- 14 effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
 conditions sont rémunérés au tarif horaire des surveillants prévus à l'alinéa
 premier sous lettre c.
 3
@@ -658,18 +720,18 @@ chargés de l'application de la présente ordonnance.
 Art. 326
 Application analogique
 Pour tous les cas non prévus dans la présente ordonnance et ne faisant pas
-l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont applica-
-
-405.301
-- 13 bles par analogie les dispositions de la loi du 12 novembre 1982 fixant le traitement des fonctionnaires et employés de l'Etat du Valais, et de l'ordonnance
+l'objet d'ordonnances, de règlements ou de décisions spécifiques, sont applicables par analogie les dispositions de la loi du 12 novembre 1982 fixant le traitement des fonctionnaires et employés de l'Etat du Valais, et de l'ordonnance
 du 22 décembre 1982 concernant la même matière.
 Art. 332
 Abrogé.
-Art. 34
+
+405.301
+- 15 Art. 34
 Litiges
 1
 Les difficultés qui peuvent résulter de l'interprétation ou de l'application de la
-présente ordonnance sont tranchées par le Département de l'instruction publique, le Département des finances entendu, sous réserve de recours au Conseild'Etat dans les 30 jours.
+présente ordonnance sont tranchées par le Département de l'instruction publique, le Département des finances entendu, sous réserve de recours au Conseil
+d’Etat dans les 30 jours.
 2
 La procédure de recours est régie par la loi sur la procédure et la juridiction
 administratives.
@@ -688,10 +750,9 @@ Le président du Conseil d'Etat: Bernard Comby
 Le chancelier d'Etat: Gaston Moulin
 
 405.301
+- 16 -
 
-- 14 -
-
-Intitulé et modifications
+Intitulé et m odifications
 O concernant le traitement du corps enseignant
 des écoles de formation professionnelle supérieure en Valais du 30 septembre 1983
 1
@@ -729,6 +790,10 @@ modification du 22 décembre 2004: n.t.: 15quater
 15
 modification du 29 juin 2005: n.: art. 11bis, 11ter,
 19ter, 19quater; n.t.: art. 10, 11, 19bis
+16
+modification du 22 août 2007: n.: art. 6bis, 6ter,
+8bis, 14bis, 14ter, 14quater; n.t.: art. 7bis, 8, 14,
+15ter, 16, 18, 22
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 Publication
@@ -767,7 +832,7 @@ RO/VS 2001, 161
 BO No 36/2002
 RO/VS 2003, 125
 RO/VS 2004, 179
-BO No 3/2005
+RO/VS 2005, 134
 
 13.10.2000
 24.8.2001
@@ -776,6 +841,10 @@ BO No 3/2005
 1.1.2004
 1.1.2005
 
-BO No 28/2005
+RO/VS 2005, 152
 
 1.7.2005
+
+BO No 40/2007
+
+1.9.2007
