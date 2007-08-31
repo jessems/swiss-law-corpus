@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2007-05-20"
-source: "https://www.lexfind.ch/tolv/122714/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/122718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -170,7 +170,9 @@ h. Anordnungen zur Überwachung der Verwaltung und der Rechtspflege,
 i.
 Entscheidung von Konflikten zwischen der Verwaltung oder dem
 Verwaltungsgericht einerseits und den übrigen Gerichten anderseits,
-k. weitere Geschäfte, die ihm Verfassung und Gesetz zuweisen.
+k.29 Genehmigung von internationalen und interkantonalen Verträgen,
+l.
+weitere Geschäfte, die ihm Verfassung und Gesetz zuweisen.
 
 Wahlverfahren
 
@@ -179,14 +181,15 @@ a. das Präsidium und die Vizepräsidien des Kantonsrates,
 b. die Mitglieder des Obergerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts und des Landwirtschaftsgerichts,
 c. die Präsidentin oder der Präsident, die Vizepräsidentinnen oder
 die Vizepräsidenten und die Mitglieder des Kassationsgerichts,
-d. die Mitglieder des Bankpräsidiums der Kantonalbank,
-e. die Präsidentinnen, die Präsidenten und Mitglieder der Baurekurskommissionen.
+
 4
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
+d. die Mitglieder des Bankpräsidiums der Kantonalbank,
+e. die Präsidentinnen, die Präsidenten und Mitglieder der Baurekurskommissionen.
 2 Sofern mehr Vorschläge gemacht werden, als Sitze zu vergeben
 sind, werden folgende Wahlen im geheimen Verfahren durchgeführt:
 a. die Mitglieder des Bankrates der Kantonalbank,
@@ -218,10 +221,7 @@ und Antrag
 sammen mit seinem Bericht und Antrag.
 2 Eine Erstreckung dieser Frist um höchstens ein Jahr ist auf Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen. Das Gesuch ist drei Monate vor Ablauf der
 Frist einzureichen.
-§ 17.19 1 Der Kantonsrat berät die Vorlage des Regierungsrates Erledigung
-oder der Kommission.
-2 Bei Nichteintreten oder Ablehnung in der Schlussabstimmung ist
-das Verfahren beendet.
+
 1. 10. 07 - 58
 
 5
@@ -229,6 +229,13 @@ das Verfahren beendet.
 171.1
 
 Kantonsratsgesetz (KRG)
+
+Erledigung
+
+§ 17.19 1 Der Kantonsrat berät die Vorlage des Regierungsrates
+oder der Kommission.
+2 Bei Nichteintreten oder Ablehnung in der Schlussabstimmung ist
+das Verfahren beendet.
 
 Abschreibung
 im Geschäftsbericht
@@ -275,7 +282,6 @@ verlangte Vorlage mit seinem Antrag.
 2 Gelangt der Regierungsrat zur Ansicht, eine verlangte Zielvorgabe lasse sich nicht innert der vorgesehenen Frist erreichen, so legt
 er dar, mit welchen Massnahmen und innert welcher Frist die Zielvorgabe erreicht werden kann.
 3 Der Kantonsrat kann im Fall von Abs. 2 das Geschäft einer ständigen Kommission zur weiteren Behandlung zuweisen.
-
 6
 
 Kantonsratsgesetz (KRG)
@@ -985,6 +991,8 @@ Eingefügt durch G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
 27 Eingefügt durch G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai
 2007.
 28 Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
+29 Eingefügt durch G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit
+1. September 2007 (OS 62, 272).
 
 1. 10. 07 - 58
 
