@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/95140/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/95142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 über die Besoldung des Lehrpersonals
 der Primar-, Orientierungs- und Mittelschulen
 vom 30. September 1983
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Kantonsverfassung;
 eingesehen das Gesetz vom 12. November 1982 über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen;
@@ -47,11 +47,8 @@ Standes (Adresse, Zivilstand usw.) sofort zu melden.
 
 405.301
 -2Art. 6
-
 Kontrolle der Absenzen
-
 1
-
 Die Belege für die Absenzen infolge Krankheit, Unfall, Militärdienst oder
 Zivilschutzdienst sind der zuständigen Dienststelle des Departements über die
 Schulkommission oder die Schuldirektion zuzustellen.
@@ -61,9 +58,49 @@ Wohnort ohne die Bewilligung seines Arztes oder der zuständigen Schulbehörde z
 3
 Der Lehrer muss innerhalb von fünf Tagen nach abgeschlossenem obligatorischem oder freiwilligem Militärdienst der Finanzverwaltung die Meldekarte
 für Lohnausfallentschädigung zustellen.
+Art. 6bis16 Arztzeugnis
+1
+Abwesenheiten infolge Krankheit oder Unfall müssen grundsätzlich nach
+dem dritten aufeinanderfolgenden Tag durch ein ärztliches Zeugnis bestätigt
+werden, dies unabhängig des Arbeitsgrades.
+2
+Ausnahmsweise kann von der Schuldirektion oder der zuständigen Behörde
+ein ärztliches Zeugnis ab dem ersten Tag der Abwesenheit einverlangt werden, sofern die Lehrperson vorgängig davon in Kenntnis gesetzt wurde. Bei
+Bedarf kann die zuständige Dienststelle des Departements im gleichen Sinn
+intervenieren.
+3
+Bei längerer Abwesenheit muss die Lehrperson alle drei Monate ein neues
+ärztliches Zeugnis vorlegen.
+4
+Die Meinung des Vertrauensarztes kann jederzeit eingeholt werden.
+Art. 6ter16 Ärztliche Untersuchungen
+1
+Die ärztlichen Untersuchungen müssen ausserhalb der Schulzeit vereinbart
+werden.
+2
+Hingegen ist eine Periode (inklusiv Reisezeit) pro Arbeitstag für die ärztliche
+Untersuchung bei Bedarf gestattet, unabhängig der Dauer der Untersuchung
+und des Beschäftigungsgrades der Lehrperson. Etwaige Überschreitungen
+haben eine Lohnminderung zur Folge.
+3
+Die Direktion oder die zuständige Behörde kann die nötige Zeit für ärztliche
+Untersuchungen ausserhalb des Kantons (inklusive Reisezeit) gewähren,
+höchstens jedoch einen Unterrichtstag.
+4
+Bei häufigen Behandlungen entscheidet der zuständige Chef der Dienststelle,
+auf Vormeinung der Direktion oder der zuständigen Behörde.
+5
+Als ärztliche Untersuchungen gelten einzelne Termine zur Durchführung von
+medizinischen Untersuchungen, Behandlungen oder Pflegeleistungen, welche
+von den Krankenversicherungen übernommen werden, und die durch Ärzte,
+Zahnärzte, Chiropraktiker oder allen anderen Personen ausgeführt werden, die
+Leistungen auf ärztliche Anordnung hin anbieten. Die Blutspende auf Aufgebot wird einer ärztlichen Untersuchung gleichgestellt.
 Art. 79,12 Öffentliches Amt
 1
-Der Lehrer, der ein öffentliches Amt bekleidet, hat, je nach seinen Bedürfnissen, Anrecht auf Sonderurlaub, der pro Jahr höchstens das doppelte Wochenpensum betragen darf. Dieser Grenzwert wird für Lehrer, die dem Grossen Rat angehören, auf das dreifache Wochenpensum erhöht, und auf das vierfache Wochenpensum für Lehrer, die Mitglieder einer Oberaufsichtskommission des Grossen Rates sind.
+Der Lehrer, der ein öffentliches Amt bekleidet, hat, je nach seinen Bedürfnissen, Anrecht auf Sonderurlaub, der pro Jahr höchstens das doppelte Wochenpensum betragen darf. Dieser Grenzwert wird für Lehrer, die dem Gros-
+
+405.301
+-3sen Rat angehören, auf das dreifache Wochenpensum erhöht, und auf das vierfache Wochenpensum für Lehrer, die Mitglieder einer Oberaufsichtskommission des Grossen Rates sind.
 2
 Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
 Ernennung bildet.
@@ -81,33 +118,37 @@ angemessene Herabsetzung des Wochenpensums mit entsprechender Besoldungskürzung
 In besonderen Fällen entscheidet der Staatsrat von Fall zu Fall.
 7
 Der Staatsrat regelt in Richtlinien die Einzelheiten der Anwendung der vorstehenden Bestimmungen.
-Art. 7bis9 Präsidenten der Personalverbände
-Das Departement kann den Präsidenten der Verbände des Lehrerpersonals, die
+Art. 7bis9,16 Präsidenten der Personalverbände
+Das Departement kann den Präsidenten der Verbände des Lehrpersonals, die
 dem Zentralverband der Magistraten, der Lehrerschaft und der Beamten des
 Staates Wallis angeschlossen sind, einen Sonderurlaub bis zu fünf Tagen pro
-Schuljahr gewähren.
-Art. 83
+Schuljahr gewähren. Gegebenenfalls können die fünf Tage zwischen den Präsidenten und ihren Stellvertretern aufgeteilt werden.
+Art. 83,16
 
-Entschädigung für andere amtliche Tätigkeiten ausserhalb
-der Unterrichtsstunden
-1
+Entschädigung für andere amtliche Tätigkeiten ausserhalb der
+Unterrichtsstunden
 Der Lehrer, der vom Staatsrat oder vom Departement und dessen Dienststellen während seiner Unterrichtszeit zu Aufgaben herangezogen wird, die nicht
 in seinem Pflichtenheft stehen, erhält dafür keine Entschädigung.
-
-405.301
--32
-
-Der Lehrer, der vom Staatsrat oder vom Departement und dessen Dienststellen ausserhalb seiner Unterrichtszeit zu Aufgaben herangezogen wird, die
-nicht in seinem Pflichtenheft stehen (in Kommissionen oder Arbeitsgruppen)
-erhält dafür eine Entschädigung von 25 Franken die Stunde.
+2
+Die Lehrperson, die vom Staatsrat oder vom Departement und dessen
+Dienststelle ausserhalb ihrer Unterrichtszeit zu Aufgaben herangezogen wird,
+die nicht in ihrem Pflichtenheft stehen (in Kommissionen oder Arbeitsgruppen) erhält dafür eine Entschädigung von 35 Franken die Stunde.
 3
 Ferner erhält er Reiseentschädigungen, wie sie üblicherweise den Staatsangestellten ausbezahlt werden.
+1
+
+Art. 8bis16 Besondere Ereignisse
+Bei Abwesenheiten infolge von Katastrophen und/oder ausserordentlichen
+Lagen kann der Staatsrat die Bedingungen aufgrund dieser Ereignisse festhalten.
 
 3. Kapitel: Krankheit, Unfall, Mutterschaft
 Art. 93
 Besoldung bei Krankheit und Unfall
 1
-Die Frist für die Berechnung der Besoldung bei Krankheit oder Unfall beginnt beim Eintreten der Ursache für die Arbeitsunfähigkeit, auch wenn diese
+Die Frist für die Berechnung der Besoldung bei Krankheit oder Unfall be-
+
+405.301
+-4ginnt beim Eintreten der Ursache für die Arbeitsunfähigkeit, auch wenn diese
 während der Sommerferien erfolgt.
 2
 Hat ein Lehrer kein Anrecht mehr auf die Besoldung bei Krankheit oder Unfall, und kann er wegen der Sommerferien die Arbeit nicht wiederaufnehmen,
@@ -141,15 +182,11 @@ Art. 1115
 
 Besoldung bei Arbeitsunterbruch aus anderen Gründen, die mit
 der Mutterschaft im Zusammenhang stehen
-1
 Die Abwesenheiten infolge gesundheitlicher Störungen innerhalb von zwei
 Wochen vor der Geburt, die mit der Mutterschaft in Zusammenhang stehen
 und vom Arzt bestätigt werden, zählen als Mutterschaftsurlaub, soweit diese
 14 Wochen übersteigen.
-
-405.301
--42
-
+2
 Wurde die Arbeit vor der Geburt nicht unterbrochen, wird der Mutterschaftsurlaub von diesem Zeitpunkt an gerechnet.
 3
 Dauert die Abwesenheit aus medizinischen Gründen, die vom Arzt bestätigt
@@ -159,12 +196,17 @@ Bestimmungen betreffend Krankheit anwendbar.
 In keinem Fall wird eine doppelte Besoldung bezahlt.
 5
 Für Sonderfälle ist der Staatsrat zuständig.
+1
+
 Art. 11bis15 Mutterschaftsentschädigung
 1
 Die im Bundesrecht (Art. 16b ff. des Erwerbsersatzgesetzes) vorgesehene
 Mutterschaftsentschädigung fällt an den Staat, solange dieser die Besoldung
 ausrichtet.
-2
+
+405.301
+-52
+
 Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
 Mutterschaftsentschädigung direkt durch die Lehrperson einzufordern.
 Art. 11ter15 Urlaub zur Adoption
@@ -197,19 +239,38 @@ Art. 133,8 Besoldungsanspruch
 Die im Gesetz und in der vorliegenden Verordnung vorgesehenen Jahresbesoldungen entsprechen einer vollamtlichen Tätigkeit während des Schuljahres,
 das sich über 38 effektive Wochen Unterricht erstreckt. Die Besoldung wird
 monatlich, von September bis August des folgenden Kalenderjahres, ausgerichtet.
+2
+Beginnt oder beendigt ein Lehrer seine Tätigkeit im Verlaufe des Schuljahres, erhält er eine Besoldung im Verhältnis zur Dauer seiner Tätigkeit.
+Art. 1416 Altersgrenze – Besoldungsanspruch
+1
+Die Altersgrenze, bis zu welcher eine ernannte Lehrperson aktiv tätig bleiben
+kann, wird auf 64 Jahre für Frauen und 65 Jahre für Männer festgelegt.
+2
+Die effektive Beendigung des Arbeitsverhältnisses tritt im Prinzip auf Ende
+des Monats, in welchem die Lehrperson ihre Altergrenze erreicht, ein.
+3
+Die ernennende Behörde und die von der Altersgrenze im Laufe des Schuljahres betroffene Lehrperson können vereinbaren, das Arbeitsverhältnis bis
+zum Endes des Schuljahres fortzusetzen.
+4
+Im unter Absatz 3 vorgesehenen Fall wird das Gehalt der Lehrperson gegebenenfalls um den Betrag der von der Vorsorgekasse ausbezahlten Rente reduziert und zwar ab der ersten Auszahlung der Rente. Die Vorsorgekasse in-
 
 405.301
--52
-
-Beginnt oder beendigt ein Lehrer seine Tätigkeit im Verlaufe des Schuljahres, erhält er eine Besoldung im Verhältnis zur Dauer seiner Tätigkeit.
-Art. 14
-
-Besoldungsanspruch bei Stellvertretungen durch das
-Lehrpersonal im Ruhestand
-Wird das Lehrpersonal, das im Genusse einer Rente der Vorsorgekasse für das
-Personal des Staates Wallis ist, zu Stellvertretungen herangezogen, hat es Anrecht auf die in dieser Verordnung vorgesehene Besoldung. Die statutarischen
-Bestimmungen der Vorsorgekasse für das Personal des Staates Wallis bleiben
-vorbehalten.
+-6formiert die zuständige Dienststelle des DEKS sowie jene der Kantonalen
+Finanzverwaltung (KFW) über diese Zahlung und den Betrag. Die AHVRente gehört der Lehrperson.
+Art. 14bis16 Neue Anstellung
+Im Falle einer neuen Anstellung im Anschluss an eine Pensionierung vor der
+Altersgrenze, wird die Besoldung um den durch die Vorsorgekasse ausbezahlte Rente im Verhältnis zum Beschäftigungsgrad reduziert, ausgenommen die
+AHV-Überbrückungsrente. Auf Anfrage der betroffenen Dienststellen des
+DEKS und der KFW erteilt die Vorsorgekasse die nötigen Informationen.
+Art. 14ter16 Stellvertretungen
+1
+Ist die gesamte Dauer der getätigten Stellvertretungen während eines Schuljahres länger als vier effektive Wochen (Vollpensum), wird der Besoldungsanspruch bei Stellvertretungen durch Lehrpersonen im Ruhestand durch die
+von der Vorsorgekasse ausbezahlten Rente im Verhältnis zum Beschäftigungsgrad reduziert, ausgenommen die AHV-Überbrückungsrente.
+2
+In diesem Fall wird die Besoldung nicht auf das Jahr hinaus berechnet.
+Art. 14quater16 Personalmangel
+Die Fortsetzung des Dienstverhältnisses nach der Altersgrenze und die Neuanstellung gemäss Artikel 14bis und 14ter können von der ernennenden Behörde nur bei erwiesenem Personalmangel oder aussergewöhnlichen Umständen beschlossen werden, mit vorgängiger Zustimmung der zuständigen
+Dienststelle des DEKS.
 Art. 1513
 Aufgehoben.
 Art. 15bis6,8 Erfahrungsanteile
@@ -225,11 +286,14 @@ eingeholt.
 Für die neuernannte Lehrperson mit Berufs- oder anderer Erfahrung setzt die
 zuständige kantonale Behörde die Zahl der anfänglichen Erfahrungsanteile
 wie folgt fest:
-– gleiche oder ähnliche frühere Lehrtätigkeit: bis 2% pro Jahr (max. 145%)
-– teilweise vergleichbare frühere Lehrtätigkeit, sowie Tätigkeit im sozialpädagogischen Bereich: bis 1% pro Jahr (max. 145%);
+– gleiche oder ähnliche frühere Lehrtätigkeit: bis zwei Prozent pro Jahr (max.
+145%)
+– teilweise vergleichbare frühere Lehrtätigkeit, sowie Tätigkeit im sozialpädagogischen Bereich: bis einem Prozent pro Jahr (max. 145%);
 – frühere Tätigkeit ohne Zusammenhang mit der Lehrtätigkeit, einschliesslich
-der Tätigkeit im Bereich der Kindererziehung oder Pflege abhängiger Personen: 0.5% pro Jahr (max. 145%).
-In jedem Fall kann eine frühere Tätigkeit mit einer Beziehung zum Unterrichtsbereich bis zu 2% pro Jahr (max. 145%) berücksichtigt werden.
+der Tätigkeit im Bereich der Kindererziehung oder Pflege abhängiger Personen: 0.5 Prozent pro Jahr (max. 145%).
+
+405.301
+-7In jedem Fall kann eine frühere Tätigkeit mit einer Beziehung zum Unterrichtsbereich bis zu zwei Prozent pro Jahr (max. 145%) berücksichtigt werden.
 4
 Die Jahre der Tätigkeit in einem anderen Kanton, in einem anderen Land
 oder in einer Privatschule werden für die Zuteilung der Erfahrungsanteile mitberücksichtigt.
@@ -240,15 +304,12 @@ vier.
 6
 Die spätere Erhöhung der Erfahrungsanteile beginnt erst im zweiten Jahr
 nach der letzten Anlaufstufe.
-Art. 15ter6 Herabsetzung des Beschäftigungsgrades
+Art. 15ter6,16 Herabsetzung des Beschäftigungsgrades
 1
 Die im Vollamt beschäftigte Lehrperson kann auf ihr Gesuch hin ermächtigt
-werden, ihren Beschäftigungsgrad in den letzten fünf Jahren vor Erreichen der
-statutarischen Alterslimite oder des 60. Altersjahres für Lehrpersonen, die der
-Ruhegehalts- und Vorsorgekasse des Lehrpersonals angehören, um höchstens
-
-405.301
--620 Prozent aber nicht mehr als sechs wöchentliche Unterrichtsstunden herabzusetzen.
+werden, ihren Beschäftigungsgrad um höchstens 20 Prozent aber nicht mehr
+als sechs wöchentliche Unterrichtsstunden herabzusetzen und zwar in den fünf
+Jahren, die dem ordentlichen Rentenalter vorausgehen, das durch die Bestimmungen der staatlichen Vorsorgeeinrichtungen festgesetzt ist.
 2
 Für die im Teilamt beschäftigten Lehrpersonen wird dieser Höchstwert im
 Verhältnis zum Beschäftigungsgrad herabgesetzt.
@@ -278,6 +339,10 @@ Beschäftigungsgrad während dieser Periode herabgesetzt. Die Herabsetzung
 des Beschäftigungsgrades nach Artikel 15ter wird dabei nicht berücksichtigt.
 4
 Die Höhe der Kapitalabfindung darf das versicherte Jahresgehalt nicht übersteigen.
+
+405.301
+-816
+
 Art. 16
 Jugend und Sport
 1
@@ -291,14 +356,15 @@ fest.
 3
 Bei einem bezahlten Urlaub für den Besuch eines Kurses fällt die allfällige
 Lohnausfallentschädigung dem Staat zu.
+4
+Bei Unstimmigkeit kann das Gesuch für einen von Jugend und Sport durchgeführten Kurs dem Departementsvorsteher zum endgültigen Entscheid
+vorgelegt werden.
 Art. 17
 Feuerwehrkurse
 1
 Kein Lohnabzug erfolgt, wenn ein Lehrer aufgeboten wird:
 a) zu einem vom Staat organisierten kantonalen Ausbildungskurs für Instruktoren, für höhere Kader der Feuerwehr und für besondere Fachleute;
-
-405.301
--7b) zu einer vom Staat angeordneten Inspektion des Materials und der Einrichtungen der Feuerbekämpfung;
+b) zu einer vom Staat angeordneten Inspektion des Materials und der Einrichtungen der Feuerbekämpfung;
 c) zu einem von der Wohnortgemeinde organisierten GemeindeFeuerwehrkurs.
 2
 Die von der durchführenden Instanz ausgerichtete Kursentschädigung fällt
@@ -309,49 +375,56 @@ der Schule fernbleibt, um als Mitglied einer lokalen Feuerwehrkommission
 tätig zu sein. In diesem Fall erhält er die Entschädigung.
 4
 In allen Fällen ist eine Fotokopie des Aufgebots an die zuständige Dienststelle des Departements zu richten.
-Art. 183
-Sonderurlaube
+Art. 183,16 Sonderurlaube
 1
 Dem Lehrpersonal der Primar-, Orientierungs- und Mittelschulen werden
-folgende Sonderurlaube gewährt:
+während des Schuljahres je nach Ereignis folgende Sonderurlaube gewährt:
 a) bei Todesfällen:
 1. des Gatten oder der Gattin: fünf Arbeitstage;
 2. eines Kindes: drei Arbeitstage;
 3. des Vaters oder der Mutter: drei Arbeitstage;
-4. des Schwiegervaters oder der Schwiegermutter: zwei Arbeitstage;
-5. eines Bruders oder einer Schwester: ein Arbeitstag;
-b) bei Todesfällen, wenn die Beerdigung an einem Arbeitstag stattfindet:
+4. eines Bruders oder einer Schwester: zwei Arbeitstage;
+5. des Schwiegervaters oder der Schwiegermutter: zwei Arbeitstage;
+b) bei Todesfällen, wenn die Beerdigung an einem Unterrichtstag stattfindet:
 1. eines Enkelkindes: ein Tag;
 2. eines Grossvaters oder einer Grossmutter: ein Tag;
 3. eines Schwagers oder einer Schwägerin: ein Tag;
 4. eines Onkels oder einer Tante: ein Tag;
 5. eines Neffen oder einer Nichte: ein Tag;
-6. eines Vetters oder einer Base im ersten Grad, auch durch Heirat: ein
+
+405.301
+-96. eines Vetters oder einer Base im ersten Grad, auch durch Heirat: ein
 halber Tag;
 7. eines Grossonkels oder einer Grosstante: ein halber Tag;
+8. eines Paten oder einer Patin; eines Patenkindes: ein halber Tag.
 c) bei Heirat während des Schuljahres:
-1. eigene Hochzeit: drei Arbeitstage;
+1. eigene Hochzeit: drei Unterrichtstage auf fünf Arbeitstage ;
 2. eines Vor- oder Nachfahren, eines Bruders oder einer Schwester, eines
-Schwagers oder einer Schwägerin, eines Neffen oder einer Nichte,
-wenn die Feier an einem Arbeitstag stattfindet: ein Tag;
-d) bei Geburt in der eigenen Familie: zwei Arbeitstage.
+Schwagers oder einer Schwägerin, wenn die Feier an einem Unterrichtstag stattfindet: ein Tag;
+d) Vaterschaftsurlaub: fünf Unterrichtstage, die auf Vorlegen der Geburtsurkunde oder der Vaterschaftserklärung gewährt werden und die spätestens
+in den zwei Wochen nach der Geburt zu beziehen sind;
+e) bei Umzug der Hauptwohnung: ein Unterrichtstag.
 2
-Bei Krankheit eines nahen Verwandten ist der Departementsvorsteher zuständig für die Gewährung eines Sonderurlaubs bis zu zwei Arbeitstagen für
-eine und dieselbe Krankheit, je nach Bedürfnis und Schwere der Krankheit.
+Bei Krankheit oder Unfall eines nahen Verwandten ist der betroffene Dienstchef ermächtigt, einen Sonderurlaub von höchstens zwei Unterrichtstagen für
+eine und dieselbe Krankheit oder einen und dieselben Unfall, dies je nach
+Bedürfnis und der Schwere der Krankheit oder des Unfalles, zu gewähren.
 3
-Für die Verlängerung der Sonderurlaube sowie die Gewährung von persönlichem Urlaub aus andern gerechtfertigten Gründen ist die Wahlbehörde zuständig. Für die Lehrer der Primar- und der Orientierungsschule ist die Zustimmung des Departements erforderlich. Diese Urlaube sind nicht bezahlt,
-die Stellvertreterkosten werden jedoch vom Staat übernommen.
+Die Verlängerung von Sonderurlauben sowie die Gewährung eines persönlichen Urlaubs für weitere begründete Fälle fallen in den Zuständigkeitsbereich
+der ernennenden Behörde, unter Vorbehalt der Zustimmung durch das Departement was die Lehrpersonen der Primar-, Orientierung- und Mittelschulen
+anbetrifft. Diese Sonderurlaube werden nicht bezahlt, aber die Stellvertretungskosten gehen zu Lasten des Staates.
 4
-Der Mittwoch wird im Sinne dieses Artikels als voller Arbeitstag betrachtet.
+Im Sinne dieses Artikels wird der Mittwoch als voller Unterrichtstag angesehen.
+5
+Konkubinatspartner erhalten dieselben vorerwähnten Sonderurlaube wie
+verheiratete Personen und eingetragene Partnerschaften gleichgeschlechtlicher
+Paare. Als „Konkubinatspartner“ gelten unverheiratete Paare, in dauerhafter,
+eheähnlicher Gemeinschaft.
 Art. 196
 Besoldung der Stellvertreter
 1
 Alle Stellvertreter werden vom Staat aufgrund des von der Schulbehörde
 ausgehändigten offiziellen Formulars bezahlt.
-
-405.301
--82
-
+2
 In den Besoldungsansätzen der Stellvertreter und der Aufsichtspersonen ist
 die Ferienentschädigung enthalten.
 3
@@ -368,7 +441,10 @@ Art. 19bis5
 
 Besoldung der Stellvertreter bei Krankheit, Unfall und obligatorischem Militärdienst
 Sofern in demselben Schuljahr eine Stellvertretung länger als neun effektive
-Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wochen angestellt wurden, haben sie bei nicht selbstverschuldeten Absenzen bei
+Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wo1
+
+405.301
+- 10 chen angestellt wurden, haben sie bei nicht selbstverschuldeten Absenzen bei
 Krankheit, Unfall oder obligatorischem Militärdienst Anrecht auf folgende
 Besoldungen:
 Dauer der Stellvertretung
@@ -383,8 +459,6 @@ acht Wochen
 Bei einem Unfall wird dem Stellvertreter kein Lohn ausbezahlt, sofern er
 obligatorisch gegen Unfall versichert ist. Er bezieht aber direkt die Leistungen
 der Versicherung.
-1
-
 Art. 19ter15 Besoldung der Stellvertreter bei Mutterschaft und Adoption
 1
 Bei Mutterschaft geniessen die Stellvertreter einen unterschiedlichen Besoldungsanspruch als jenen, der in Artikel 19bis der vorliegenden Verordnung
@@ -402,14 +476,12 @@ ausrichtet.
 Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
 Mutterschaftsentschädigung direkt durch die Stellvertretung einzufordern.
 
-5. Kapitel: Sonderbestimmu ngen für die Orientierungsund Mittelschulen
+5. Kapitel: Sonderbestimmungen für die Orientierungsund Mittelschulen
 Art. 203
 Tätigkeit an den Orientierungs- und Mittelschulen
 1
 Unterrichtet ein Lehrer gleichzeitig an den Orientierungs- und Mittelschulen,
-
-405.301
--9wird er für jede Stufe nach den entsprechenden Ansätzen besoldet.
+wird er für jede Stufe nach den entsprechenden Ansätzen besoldet.
 2
 In keinem Falle kann das volle Gehalt der höheren Gehaltsstufe eines Orientierungs- und Mittelschullehrers überschritten werden, und der Grundsatz des
 Stundenausgleichs ist nicht anwendbar. Dasselbe gilt für den Mittelschullehrer, der Hauptfächer und Nebenfächer (Turnen, Gesang, Musik, Zeichnen,
@@ -424,8 +496,11 @@ Die Direktoren und die Rektoren der Orientierungs- und Mittelschulen werden als 
 3
 In Sonderfällen entscheidet das Departement.
 
+405.301
+- 11 -
+
 6. Kapitel: Primarschule
-Art. 222,3,11 Stellvertretung
+Art. 222,3,11,16 Stellvertretung
 1
 Die Stundentarife für Stellvertretungen sind folgende:
 1. Für Stellvertreter, die in Klassen des Kindergartens, der Primar-, Sonderund Hilfsschulen unterrichten und die verlangten Diplome vorweisen können, oder eine vom Departement anerkannte Ausbildung abgeschlossen
@@ -439,9 +514,7 @@ a) wenn die Stellvertretung die Dauer von viereinhalb aufeinanderfolgenden effek
 b) wenn die Stellvertretung die Dauer von viereinhalb aufeinanderfolgenden effektiven Unterrichtstagen überschreitet: 29.75 Franken.
 2
 Wenn die Stellvertretung im Laufe des Schuljahres 19 Wochen und länger
-dauert und von derselben Person in derselben Klasse geleistet wird, erhält der
-Stellvertreter die im Gesetz festgelegte Besoldung. Die definitive Abrechnung
-erfolgt am Ende der Stellvertretung.
+dauert, erhält der Stellvertreter die in der Verordnung oder im Gesetz festgelegte Besoldung. Die definitive Abrechnung erfolgt am Ende der Stellvertretung.
 3
 Übernimmt eine Teilzeitlehrperson eine Stellvertretung von weniger als einer Woche in ihrer eigenen Klasse, gelten die Tarife in Absatz 1 Punkt 1b
 oder 2b, je nach Diplom und Ausbildung.
@@ -453,9 +526,7 @@ der Schulkommission, den Unterricht während der Abwesenheit der Lehrperson zu o
 5
 Die Schulkommission kann maximal dreimal während eines Schuljahres die
 Schülerinnen und Schüler vom Unterricht freistellen, wenn am ersten Tag der
-
-405.301
-- 10 Abwesenheit keine Stellvertretung der Lehrperson möglich ist, die den Weisungen des Departements entspricht.
+Abwesenheit keine Stellvertretung der Lehrperson möglich ist, die den Weisungen des Departements entspricht.
 6
 Für eine Stellvertretung, die sich gegenüber der Schulkommission und dem
 Departement vor Beginn des Schuljahres verpflichtet, eine Lehrperson zu
@@ -469,7 +540,9 @@ Werken sind, erhalten für eine Stellvertretung in diesen Fächern zwischen
 37.10 und 53.80 Franken je effektive Stunde Stellvertretung. Andere Stellvierter(innen) erhalten einen Stundentarif von 29.75 Franken.
 2
 Wenn eine Handarbeitslehrerin oder ein Werklehrer im Laufe des Schuljahres eine Stellvertretung übernimmt, die 19 Wochen und länger dauert, erhält
-der(die) diplomierte Stellvertreter(in) die im Gesetz festgelegte Besoldung.
+
+405.301
+- 12 der(die) diplomierte Stellvertreter(in) die im Gesetz festgelegte Besoldung.
 Die definitive Abrechnung erfolgt am Ende der Stellvertretung.
 Art. 24 und 253
 Aufgehoben.
@@ -496,9 +569,7 @@ Art. 272,3,4,11 Stellvertretung, Aufsicht
 Die Stellvertretungen und die Aufsicht werden je Unterrichtsstunde wie folgt
 entschädigt:
 a) Stellvertreter, die im Besitz der erforderlichen Diplome oder einer gleichwertigen vom Departement anerkannten Ausbildung sind: zwischen 52.40
-
-405.301
-- 11 und 76 Franken.
+und 76 Franken.
 b) Die übrigen Stellvertreter: zwischen 42.95 und 62.25 Franken.
 c) Die Aufsicht der Klassen während der Abwesenheit der Lehrperson in der
 auf dem Stundenplan angeführten Zeit beträgt 35 Franken (Index vom
@@ -513,7 +584,10 @@ Absatz 1, lit. c entschädigt.
 Im Prinzip wird die Stundenentlastung (Klassenlehrer, ausserschulische und
 kulturelle Tätigkeiten...), die einer zu vertretenden Lehrkraft bewilligt wurde,
 dem Stellvertreter nicht bezahlt. In Sonderfällen kann die Dienststelle für Orientierungs- und Mittelschulen auf Gesuch der Direktion entscheiden, ob diese
-Unterrichtsstunden zur Entlastung teilweise oder vollständig entschädigt werden.
+Unterrichtsstunden zur Entlastung teilweise oder vollständig entschädigt wer-
+
+405.301
+- 13 den.
 4
 Die Orientierungsschullehrperson, die für ein regelmässiges Teilpensum
 während des ganzen Schuljahres angestellt ist, wird für die Unterrichtsstunden, die sie als Stellvertretung an der Schule, an der sie angestellt ist, erteilt,
@@ -543,10 +617,7 @@ Lehrer der Berufsvorbereitungs- und Diplommittelschule
 1
 Die Lehrer der Berufsvorbereitungs- und Diplommittelschulen werden nach
 denselben Ansätzen wie die Lehrer der Mittelschulen besoldet.
-
-405.301
-- 12 2
-
+2
 Der Besitzstand der Lehrer, die bereits vor Inkrafttreten dieser Verordnung
 ohne die erforderliche Ausbildung in diesen Schulen unterrichteten, bleibt
 vorbehalten.
@@ -557,7 +628,12 @@ Grundbesoldung:
 a) Erfahrene Lehrkräfte, welche die für den erfolgreichen Unterricht auf dieser Stufe erforderlichen Fähigkeiten und eine Bewilligung des Departements haben: zwischen 63 251 und 91 714 Franken.
 b) Die übrigen infolge besonderer Umstände angestellten oder in der Ausbildung befindlichen Lehrer: zwischen 59 021 und 85 581 Franken.
 c) Die Lehrer für Werkunterricht ohne die erforderliche Ausbildung: zwischen 47 539 und 68 931 Franken.
-Art. 302,3,4,11 Stellvertretung, Aufsicht
+
+405.301
+- 14 2,3,4,11
+
+Art. 30
+Stellvertretung, Aufsicht
 1
 Die Stellvertretungen und die Aufsicht werden je Unterrichtsstunde wie folgt
 entschädigt:
@@ -593,10 +669,7 @@ Unterrichtsstunden eines Semesters keine Entschädigung.
 Dauert eine und dieselbe Stellvertretung im Laufe eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz festgelegte Besoldung. Die definitive Abrechnung erfolgt am
 Ende der Stellvertretung.
-
-405.301
-- 13 6
-
+6
 Die Schuldirektion hat bei Abwesenheit von Lehrpersonen, die in einer getrennten Klasse unterrichten, von Fall zu Fall über die Notwendigkeit einer
 Stellvertretung oder die Möglichkeit einer Zusammenlegung ohne Stellvertretung zu entscheiden.
 7
@@ -610,7 +683,9 @@ nach Diplom und Ausbildung.
 Art. 31
 Ausführung
 Das Erziehungsdepartement und das Finanzdepartement sind mit der Ausführung dieser Verordnung beauftragt.
-Art. 326
+
+405.301
+- 15 Art. 326
 Sinngemässe Anwendung
 Für alle in dieser Verordnung nicht vorgesehenen Fälle, die auch nicht in anderen Verordnungen, Reglementen oder spezifischen Entscheiden behandelt
 werden, sind die Bestimmungen des Gesetzes vom 12. November 1982 über
@@ -643,7 +718,7 @@ Der Präsident des Staatsrates: Dr. Bernard Comby
 Der Staatskanzler: Gaston Moulin
 
 405.301
-- 14 Titel und Änderungen
+- 16 Titel und Änderungen
 V über die Besoldung des Lehrpersonals der Pri mar-, Orientierungs- und Mittelschulen vom 30.
 September 1983
 1
@@ -684,6 +759,10 @@ n.W.: Art. 7
 15
 Änderung vom 29. Juni 2005: n.: Art. 11bis, 11ter,
 19ter, 19quater; n.W.: Art. 10, 11, 19bis
+16
+Änderung vom 22. August 2007: n.: Art. 6bis, 6ter,
+8bis, 14bis, 14ter, 14quater; n.W.: Art. 7bis, 8, 14,
+15ter, 16, 18, 22
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -724,10 +803,14 @@ GS/VS 2002, 218 19.8.2002
 GS/VS 2003, 134 26.3.2001
 GS/VS 2004, 187
 1.1.2004
-Abl. Nr. 3/2005
+GS/VS 2005, 137
 
 1.1.2005
 
-Abl. Nr. 28/2005
+GS/VS 2005, 156
 
 1.7.2005
+
+Abl. Nr. 40/2007
+
+1.9.2007
