@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "565.1"
 title: "Loi sur les sépultures (inhumation gratuite)"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/60202/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/60203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11389"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur les sépultures (inhumation gratuite)
 
 Etat au
-31 mai 2005
+er
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -158,7 +159,7 @@ usages locaux.
 Art. 14 Il est loisible aux communes de décider aussi la fourniture gratuite du
 cercueil.
 Art. 152) 1Aucune inhumation ne peut avoir lieu si elle n'est autorisée par
-l'autorité de police locale.
+l'autorité communale de police.
 2
 
 Cette autorisation ne peut être accordée avant que le décès ait été
@@ -166,10 +167,11 @@ officiellement inscrit sur le registre de l'état civil.
 3
 
 Exceptionnellement, le certificat d'inscription du décès peut être remplacé par
-une attestation délivrée par la direction de la police communale, ou en son
-absence par un conseiller communal, agissant en cette qualité, ou, dans les
-villes, par le chef du poste de la garde communale; ces autorités pourvoient en
-pareil cas à ce que l'inscription ait lieu le plus tôt possible.
+une attestation délivrée par le conseiller communal en charge de l’ordre et de
+la sécurité publique, ou en son absence par un autre conseiller communal,
+agissant en cette qualité, ou, dans les villes, par le chef du service compétent;
+ces autorités pourvoient en pareil cas à ce que l'inscription ait lieu le plus tôt
+possible.
 4
 
 L'attestation ne dispense pas les personnes qui y sont tenues de déclarer le
@@ -198,19 +200,21 @@ le décès établisse qu'il n'en résultera aucun préjudice pour la santé publ
 
 L'autorité communale peut autoriser l'inhumation après l'expiration du délai
 dans d'autres cas exceptionnels et à la demande écrite et motivée du médecin.
-Art. 20 S'il y a urgence, notamment en cas de décès survenu à la suite d'une
-maladie contagieuse ou épidémique ou en cas de décomposition rapide,
+
 2)
 3)
 4)
 
-Teneur selon L du 18 décembre 1952
+Teneur selon L du 18 décembre 1952 et L du 20 février 2007 (RSN 561.1) avec effet au 1er
+septembre 2007
 Abrogés par D du 16 novembre 1909
 Teneur selon L du 24 juin 2003 (FO 2003 N° 49)
 
 3
 
 565.1
+Art. 20 S'il y a urgence, notamment en cas de décès survenu à la suite d'une
+maladie contagieuse ou épidémique ou en cas de décomposition rapide,
 l'autorité communale, sur l'avis du médecin, devra prescrire la mise en bière
 immédiate après la constatation du décès et les mesures nécessaires de
 désinfection, sans préjudice du droit d'ordonner la sépulture avant l'expiration
@@ -305,7 +309,6 @@ foi, âgées de plus de seize ans, témoignant que le défunt en a exprimé le
 désir en leur présence. Pour le mineur âgé de moins de seize ans, une
 demande des parents ou du tuteur tient lieu de déclaration. La preuve de la
 6)
-
 7)
 8)
 9)
@@ -378,8 +381,9 @@ autorisation du département.
 2
 
 L'exhumation a lieu en présence et sous la surveillance d'un médecin délégué
-par le département et d'un délégué de l'autorité de police locale. Un membre
-ou un représentant de la famille devra, autant qu'il est possible, être présent.
+par le département et d'un délégué de l'autorité de police communale. Un
+membre ou un représentant de la famille devra, autant qu'il est possible, être
+présent.
 3
 
 Il est dressé de l'opération un procès-verbal qui doit constater l'identité du
@@ -413,10 +417,11 @@ janvier 1895.
 
 13)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 20
+février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+14)
 Abrogés par le code pénal neuchâtelois, avec effet au 1er janvier 1942 (RSN 312.0)
 15)
 Teneur selon D du 16 novembre 1909
-14)
 
 7
