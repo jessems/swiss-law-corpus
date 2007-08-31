@@ -4,8 +4,8 @@ sr: "811.112.243"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/649"
 title: "Ordinanza del DFI del 17 ottobre 2005 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame per i primi quattro anni di studio presso la facoltà di medicina dell'Università di Zurigo"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20051101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI
 concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame per i primi quattro anni di studio
 presso la facoltà di medicina dell’Università di Zurigo
-del 17 ottobre 2005 (Stato 1° novembre 2005)
+del 17 ottobre 2005 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -255,13 +255,13 @@ terzo e quarto anno: per ciascuno quattro verifiche.
 3 Ogni verifica delle prestazioni è composta al massimo da quattro parti che si com-
 
 pensano a vicenda.
-Art. 9
+Art. 94
 
 Sistema di crediti formativi
 
 Le prestazioni degli studenti sono valutate mediante un sistema di crediti formativi
 che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti
-(ECTS). Il valore dei punti di credito è armonizzato a livello svizzero.
+(ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 Art. 10
 
 Esaminatori, valutazione
@@ -290,6 +290,10 @@ dente locale.
 sivo delle verifiche delle prestazioni di un anno di studio mediante decisione formale.
 
 4
+
+4
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4323).
 
 Sperimentazione di un modulo speciale d’insegnamento e d’esame
 presso la facoltà di medicina dell’Università di Zurigo
@@ -366,7 +370,7 @@ calcolato in base alle indennità fissate agli articoli 7 e 11 dell’ordinanza 
 
 Professioni sanitarie
 
-12 novembre 19844 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+12 novembre 19845 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
 
 Sezione 5: Valutazione del modulo speciale e rendiconto
 Art. 16
@@ -382,7 +386,7 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFI del 21 ottobre 20045 concernente la sperimentazione di un
+L’ordinanza del DFI del 21 ottobre 20046 concernente la sperimentazione di un
 modulo speciale d’insegnamento e d’esame dei primi due anni di studio presso la
 facoltà di medicina dell’Università di Zurigo è abrogata.
 Art. 18
@@ -402,10 +406,11 @@ tre volte.
 stazioni secondo il modulo speciale d’insegnamento e d’esame della presente ordinanza possono essere computati anche gli esami sostenuti secondo il diritto previgente e gli esami e gli apprezzamenti svolti secondo i moduli speciali o i programmi
 di studio convenzionali per le professioni mediche di altre facoltà.
 4 Gli studenti che hanno compiuto le verifiche delle prestazioni secondo la presente
-ordinanza nell’anno accademico 2005/2006 o 2006/2007 sono ammessi alle verifiche delle prestazioni del quarto anno di studio, in deroga agli articoli 5 capoverso 3
+ordinanza nell’anno accademico 2005/2006 o 2006/2007 sono ammessi, in deroga
+all’articolo 7 capoverso 3 della presente ordinanza, alle verifiche delle prestazioni
 
-4
 5
+6
 
 6
 
@@ -417,8 +422,8 @@ presso la facoltà di medicina dell’Università di Zurigo
 
 811.112.243
 
-lettera b e 10 capoverso 3 della presente ordinanza, anche se non hanno acquisito
-60 punti di credito nel terzo anno di studio.
+del quarto anno di studio se non hanno acquisito 60 punti di credito nel terzo anno di
+studio.7
 5 Le modifiche del programma di studio e dell’ordinamento degli esami a seguito
 
 dalla presente ordinanza devono essere comunicate agli studenti al più tardi
@@ -428,6 +433,10 @@ Art. 19
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2005.
+
+7
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4323).
 
 7
 
