@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Höhe der Beihilfen für Milchprodukte
 und Vorschriften für die Einfuhr von Vollmilchpulver1
-vom 7. Dezember 1998 (Stand am 11. April 2006)
+vom 7. Dezember 1998 (Stand am 1. September 2007)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Milchpreisstützungsverordnung vom
@@ -31,7 +31,8 @@ sowie die Höhe der Ausfuhrbeihilfen für Käse sind im Anhang festgelegt.
 2 Die Ausfuhrbeihilfe für Milchprodukte nach Artikel 12 Absatz 1 Buchstabe b der
 
 MSV beträgt 16 Rappen je Gehaltsäquivalent. Ein Gehaltsäquivalent entspricht dem
-Fett- und Proteingehalt eines Kilogramms Milch (73 g).6
+Fett- und Proteingehalt eines Kilogramms Milch (73 g). Für Magermilchpulver
+(Tarifnummer 0402.10) wird keine Ausfuhrbeihilfe ausgerichtet.6
 3 ...7
 
 Art. 2–38
@@ -58,8 +59,8 @@ Fassung gemäss Ziff. I der V des EVD vom 10. Nov. 2004, in Kraft seit 1. Mai 20
 Fassung gemäss Ziff. I der V des EVD vom 21. Dez. 2001, in Kraft seit 1. Mai 2002
 (AS 2002 1100).
 6
-Fassung gemäss Ziff. I der V des EVD vom 1. März 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 1141).
+Fassung gemäss Ziff. I der V des EVD vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3727).
 7
 Eingefügt durch Ziff. I der V des EVD vom 26. Nov. 2003 (AS 2003 5495). Aufgehoben
 durch Ziff. I der V des EVD vom 10. Nov. 2004, mit Wirkung seit 1. Mai 2005
