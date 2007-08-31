@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.12"
 title: "Verordnung über Organisation und Betrieb der Berufsschulen"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/80094/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/80096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16180"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Organisation und
 Betrieb der Berufsschulen
 (Berufsschulverordnung)
-RRB vom 24. August 1993
+RRB vom 24. August 1993 (Stand 1. September 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 42, 44, 49, 55 Absatz 2, 60, 61, 68, 70, 74, 90 und 116 des
@@ -27,15 +27,15 @@ beschliesst:
 A. Zweck und Geltungsbereich
 1
 
-§ 1. iese Verordnung regelt die Organisation, den Unterricht und den
+§ 1. Diese Verordnung regelt die Organisation, den Unterricht und den
 Schulbetrieb der solothurnischen Berufsschulen.
 2
-ie gilt, soweit nicht ausdrücklich Ausnahmen vorgesehen sind, für die
+Sie gilt, soweit nicht ausdrücklich Ausnahmen vorgesehen sind, für die
 Berufsschullehrer und Berufsschullehrerinnen aller Kategorien sowie für
 Lehrlinge und Lehrtöchter, die an solothurnischen Berufsschulen den
 Pflichtunterricht, Freikurse oder Stützkurse besuchen.
 3
-ür Teilnehmer und Teilnehmerinnen an Erwachsenenkursen gilt sie nur
+Für Teilnehmer und Teilnehmerinnen an Erwachsenenkursen gilt sie nur
 dort, wo es ausdrücklich vorgesehen ist.
 
 B. Begriffsbestimmungen
@@ -326,6 +326,9 @@ weniger als die Hälfte des Pflichtpensums unterrichten, an der Lehrerkon8
 ferenz teilnehmen. )
 3
 Der Lehrerkonferenz der Berufsmittelschule gehören sämtliche Lehrkräfte der betreffenden Berufsmittelschulabteilung mit Stimmrecht an.
+4
+Zur Behandlung besonderer Fragen in der Lehrerkonferenz kann die
+Schulleitung aussenstehende Fachleute beiziehen.
 ________________
 1
 
@@ -357,10 +360,6 @@ Abschnitt 5, § 12 aufgehoben am 3. Juni 2003.
 5
 
 416.353.12
-4
-
-Zur Behandlung besonderer Fragen in der Lehrerkonferenz kann die
-Schulleitung aussenstehende Fachleute beiziehen.
 § 14. 2. Teilnahmeobligatorium
 1
 Die Teilnahme an den Lehrerkonferenzen ist für alle Eingeladenen auch
@@ -406,45 +405,39 @@ Wenn ein Fünftel der anwesenden Mitglieder dies verlangt, sind auch
 Abstimmungen über Sachfragen geheim durchzuführen.
 § 20. 8. Abteilungs- oder Fachkonferenzen
 Das Rektorat kann Abteilungs- oder Fachkonferenzen einberufen.
+2
+
+§ 21. ... )
 ________________
 1
 
 )
+)
+
+2
 
 6
 
 § 15 Fassung vom 3. Juni 2003.
+§ 21 aufgehoben am 3. Juni 2003.
 
 416.353.12
-1
-
-§ 21. ... )
-
 D. Lehrerschaft
 I. Stellenausschreibung und Wahlen
 § 22. 1. Ausschreibung vakanter Stellen
 Vakante Stellen in der Schulleitung beziehungsweise in der Lehrerschaft
 sind nach den Vorschriften der Gesetzgebung über das Staatspersonal
 öffentlich auszuschreiben.
+1
+
+§§ 23. - 24. ... )
 2
 
-§ 23. ) 2. Anstellung
-a) Mitglieder der Schulleitung
-Die Anstellung der Rektoren und Rektorinnen sowie der Prorektoren und
-Prorektorinnen richtet sich nach der Gesetzgebung über das Staatspersonal.
+§§ 25. - 28. ... )
 3
 
-§ 24. ) b) Lehrkräfte an den Berufsschulen
-Die Anstellung der Lehrkräfte an den Berufsschulen richtet sich nach der
-Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrkräfte an den Mittel- und Berufsschulen (Mittel- und Berufsschullehrerverordnung) vom 27. März 2001, nach dem Gesetz über die Berufsbildung
-und die Erwachsenenbildung und nach der Gesetzgebung über das Staatspersonal.
-4
-
-§§ 25. - 28. ... )
-5
-
 II. Dienstauftrag der Lehrkräfte )
-6
+4
 
 1
 
@@ -453,6 +446,19 @@ Lehrkräfte fest.
 2
 Die Einzelheiten regelt das Departement.
 
+III. Mentorat für neue Lehrkräfte
+5
+
+§§ 30. - 39. ... )
+
+E. Unterricht
+I. Pflichtunterricht
+6
+
+§ 40. ) Der Pflichtunterricht wird nach den einschlägigen Vorschriften der
+Bundesgesetzgebung, den Richtlinien der SBBK und den Weisungen des
+Amtes erteilt.
+
 ________________
 1
 
@@ -468,137 +474,16 @@ ________________
 2
 3
 
-§ 21 aufgehoben am 3. Juni 2003.
-§ 23 Fassung vom 27. März 2001.
-§ 24 Fassung vom 27. März 2001.
+§§ 23-24 aufgehoben am 25. Juni 2007.
 §§ 25-28 aufgehoben am 27. März 2001.
 Fassung vom 27. September 1994; GS 93, 272.
 § 29 Fassung vom 3. Juni 2003.
+§§ 30-39 aufgehoben am 25. Juni 2007.
+§ 40 Fassung vom 3. Juni 2003.
 
 7
 
 416.353.12
-III. Mentorat für neue Lehrkräfte
-1
-
-§ 30. ) 1. Grundsatz
-1
-Die Rektorate können in Absprache mit dem Direktor bzw. der Direktorin
-zur Betreuung von Lehrkräften Mentorate oder Praxisberatungen errichten.
-2
-Wo die besonderen Umstände es erfordern, kann auch einer bereits im
-Amt stehenden Lehrkraft ein Mentor oder eine Mentorin zugewiesen
-werden. Für diese Massnahme ist die Zustimmung des Amtes erforderlich.
-§ 31. 2. Dauer
-Ein Mentorat dauert in der Regel ein Semester. In Ausnahmefällen kann
-die Schulleitung es um ein weiteres Semester verlängern.
-§ 32. 3. Mentoren und Mentorinnen
-Als Mentoren und Mentorinnen werden bewährte hauptamtliche Lehrkräfte eingesetzt. In besonderen Fällen können auch erfahrene Lehrbeauftragte mit dieser Aufgabe betraut werden.
-§ 33. 4. Aufgaben des Mentors beziehungsweise der Mentorin
-Dem Mentor beziehungsweise der Mentorin obliegen folgende Aufgaben:
-a) Beratung der betreuten Lehrkraft allgemein und in allen schulischen
-Fragen;
-b) Einführung der betreuten Lehrkraft in die Lehrpläne;
-c) Besuch von Unterrichtslektionen der betreuten Lehrkraft und Besprechung der besuchten Lektionen;
-d) Einsichtnahme in die Vorbereitungsarbeit und Beratung der betreuten
-Lehrkraft in der Unterrichtsplanung;
-e) Einsichtnahme in die Prüfungsarbeiten und Besprechung der Notengebung;
-f) Aufforderung der betreuten Lehrkraft zum Besuch eigener Unterrichtslektionen;
-g) Überlassung von Unterrichtsunterlagen;
-h) Einführung der betreuten Lehrkraft in den Gebrauch der zur Verfügung stehenden technischen Hilfsmittel;
-i) Information der Lehrkraft über die organisatorischen und administrativen Belange der Schule; die Rektorate unterstützen den Mentor beziehungsweise die Mentorin dabei mit schriftlichen Informationen und
-mit Informationskonferenzen;
-k) Erstellung des Mentoratsberichts zuhanden der Schulleitung
-zusammen mit der Lehrkraft.
-§ 34. 5. Zeitaufwand
-1
-Der Arbeitsaufwand für ein Mentorat muss mindestens 40 Stunden pro
-Semester ausmachen und ist im Mentoratsbericht auszuweisen.
-
-________________
-1
-
-)
-
-8
-
-§ 30 Fassung vom 3. Juni 2003.
-
-416.353.12
-2
-
-Wenn im Einzelfall der Zweck des Mentorats nach weniger als 40 Stunden Betreuung erreicht ist, kann das Rektorat den betreffenden Mentor
-beziehungsweise die betreffende Mentorin während der Dauer seiner
-Stundenentlastung für andere Betreuungsaufgaben einsetzen.
-§ 35. 6. Entschädigung
-1
-Die Entschädigung für ein Mentorat erfolgt in Form einer Stundenentlastung. Ein Mentorat von der Dauer eines Semesters berechtigt zu einer
-Stundenentlastung von einer Lektion während eines Semesters.
-2
-Die Kosten für das Mentorat gehen zulasten des Besoldungskredits der
-1
-Berufsschule, die das Mentorat beansprucht hat. )
-§ 36.
-
-7. Mentorat für Absolventen von Regionalen Methodikkursen des
-Schweizerischen Instituts für Berufspädagogik
-1
-Für Absolventen und Absolventinnen von Regionalen Methodikkursen
-des Schweizerischen Instituts für Berufspädagogik (SIBP) können Mentorate von kürzerer Dauer und geringerem Betreuungsaufwand eingerichtet
-werden («kleines Mentorat»).
-2
-Die Entschädigung für kleine Mentorate richtet sich nach den Richtlinien
-des Schweizerischen Instituts für Berufspädagogik.
-
-IV. Beurlaubung vom Unterricht
-2
-
-§ 37. ) 1. Besoldeter und unbesoldeter Urlaub
-1
-Gesuche um besoldete oder unbesoldete Beurlaubung vom Unterricht
-sind in der Regel spätestens drei Monate vor Beginn der Abwesenheit auf
-dem Dienstweg dem Direktor bzw. der Direktorin einzureichen.
-2
-Der Urlaub wird bis zu zehn Halbtagen pro Schuljahr vom Direktor bzw.
-von der Direktorin des BBZ, für eine längere Dauer auf Antrag der BBZLeitung vom Amt gewährt.
-§ 38. 2. Militär-, Ersatz- und Zivilschutzdienst
-Lehrkräfte, die zum Militär-, Ersatz- oder Zivilschutzdienst aufgeboten
-werden, haben das Rektorat sofort nach Veröffentlichung des Aufgebotsplakates oder, wenn nur durch persönlichen Marschbefehl aufgeboten
-wird, sofort nach dessen Empfang schriftlich zu benachrichtigen.
-§ 39. 3. Mutterschaftsurlaub
-1
-Auf Amtsdauer gewählte Lehrerinnen haben Anspruch auf bezahlten
-Mutterschaftsurlaub nach der Gesetzgebung über das Staatspersonal.
-2
-Mutterschaftsurlaub hat spätestens vier Wochen vor der mutmasslichen
-Niederkunft zu beginnen.
-3
-Acht Wochen vor dem mutmasslichen Zeitpunkt der Niederkunft sind
-dem Rektorat zuhanden der Berufsschulkommission ein Urlaubsgesuch
-und ein ärztliches Zeugnis einzureichen. Die Kommission leitet die Gesuchsunterlagen mit ihrer Stellungnahme an das Amt weiter. Dieses erlässt
-die entsprechende Verfügung.
-________________
-1
-
-)
-)
-
-2
-
-§ 35 Absatz 2 Fassung vom 3. Juni 2003.
-§ 37 Fassung vom 3. Juni 2003.
-
-9
-
-416.353.12
-E. Unterricht
-I. Pflichtunterricht
-1
-
-§ 40. ) Der Pflichtunterricht wird nach den einschlägigen Vorschriften der
-Bundesgesetzgebung, den Richtlinien der SBBK und den Weisungen des
-Amtes erteilt.
-
 II. Freifächer
 § 41. 1. Zweck
 Freifächer während der Arbeitszeit der Lehrlinge und Lehrtöchter vermitteln:
@@ -626,25 +511,11 @@ mit dem Lehrbetrieb Kontakt auf.
 Können sich Lehrling beziehungsweise Lehrtochter, Lehrbetrieb und
 Rektorat nicht einigen, so entscheidet nach Anhörung der Beteiligten das
 Amt.
-2
+1
 
 § 45. ) 5. Klassenbestand
 1
 Die Führung von Klassen mit weniger als 10 Schülern und Schülerinnen
-________________
-1
-
-)
-)
-
-2
-
-10
-
-§ 40 Fassung vom 3. Juni 2003.
-§ 45 Fassung vom 3. Juni 2003.
-
-416.353.12
 bedarf der Zustimmung des Amtes und der Bewilligung des BBT.
 2
 Freifachklassen müssen zu Beginn einen Mindestbestand von 10 Schülern
@@ -654,7 +525,18 @@ und Schülerinnen erreichen.
 Freifächer sind in der Regel zu Blöcken von 3 bis 4 Lektionen zusammenzuziehen und dürfen höchstens einen halben Tag pro Woche beanspruchen. Die Blöcke sind so anzusetzen, dass der andere Halbtag für die Ausbildung im Betrieb oder für die Erteilung des Pflichtunterrichts zur Verfügung steht.
 2
 Der Lehrling oder die Lehrtochter muss an einem Freifachhalbtag mindestens drei Lektionen belegen.
+________________
+1
+
+)
+
+8
+
+§ 45 Fassung vom 3. Juni 2003.
+
+416.353.12
 3
+
 Teilangebote von 1 bis 2 Lektionen sind auf Randzeiten anzusetzen,
 damit sie nach Arbeitsschluss besucht werden können.
 § 47.
@@ -683,22 +565,12 @@ Der Besuch von Freifächern ist für Lehrlinge und Lehrtöchter unentgeltlich.
 Die Kosten für allgemeines Schulmaterial und für Lehrmittel, die in Freifächern verwendet werden, gehen zulasten der Kursteilnehmer und Kursteilnehmerinnen.
 1
 
-________________
-1
-
-)
-
-§ 48 Buchstabe e Fassung vom 3. Juni 2003.
-
-11
-
-416.353.12
 III. Stützkurse
 § 51. 1. Angebot
 1
 Die Berufsschulen können nach Bedarf Stützkurse nach Artikel 26 der
 bundesrätlichen Verordnung über die Berufsbildung vom 7. November
-1
+2
 1979 ) anbieten.
 2
 Stützkurse können kurzfristig angesetzt werden.
@@ -706,7 +578,22 @@ Stützkurse können kurzfristig angesetzt werden.
 1
 Über die Zulassung zu einem Stützkurs entscheidet das Rektorat nach
 Rücksprache mit der Lehrkraft des betreffenden Fachs.
+________________
+1
+
+)
+)
+
 2
+
+§ 48 Buchstabe e Fassung vom 3. Juni 2003.
+SR 412.101.
+
+9
+
+416.353.12
+2
+
 Der Entscheid ist ausser dem Lehrling oder der Lehrtochter und dessen
 beziehungsweise deren Eltern auch dem Lehrbetrieb mitzuteilen.
 § 53. 3. Schulort
@@ -745,19 +632,7 @@ Der Unterricht muss um 18 Uhr beendet sein.
 § 57. 7. Kostentragung
 1
 Der Besuch von Stützkursen ist für die Lehrlinge und Lehrtöchter unentgeltlich.
-
-________________
-1
-
-)
-
-12
-
-SR 412.101.
-
-416.353.12
 2
-
 Lehrmittel, die im Kurs verwendet werden, sind vom Kursteilnehmer
 beziehungsweise von der Kursteilnehmerin zu bezahlen.
 
@@ -769,6 +644,10 @@ Als Absenz gilt jedes Fernbleiben von einer Unterrichtslektion.
 2
 Als Absenz gilt ebenso das zweimalige unentschuldigte Zuspätkommen
 oder vorzeitige Verlassen des Unterrichts.
+
+10
+
+416.353.12
 § 59. 2. Meldung voraussehbarer, entschuldbarer Absenzen
 1
 Voraussehbare, entschuldbare Absenzen sind dem Rektorat in jedem Fall
@@ -799,9 +678,6 @@ Das Rektorat entscheidet über die Bewilligung oder Ablehnung von Urlaubsgesuche
 Als unentschuldigt gilt jede Absenz, die nicht vorher bewilligt oder innert
 zwei Wochen nach Wiederaufnahme des Schulbesuches beziehungsweise
 der Arbeit im Lehrbetrieb als begründet entschuldigt wird.
-13
-
-416.353.12
 § 63. 6. Form der Entschuldigungen
 1
 Entschuldigungen sind in schriftlicher Form vorzulegen. Sie müssen das
@@ -814,6 +690,10 @@ Die Schulen können zu diesem Zweck besondere Entschuldigungsformulare einführe
 An jeder Schule ist eine Absenzenkontrolle zu führen. In deren Gestaltung sind die Schulen frei.
 2
 Die Lehrbetriebe und die gesetzlichen Vertreter der betreffenden Lehrlinge und Lehrtöchter sind über deren Absenzen zu informieren.
+
+11
+
+416.353.12
 § 65. 8. Massnahmen
 1
 Das Rektorat hat Lehrlinge und Lehrtöchter, die dem Unterricht erstmals
@@ -851,9 +731,7 @@ ausstellen beziehungsweise sich ausstellen lassen oder Unterschriften
 fälschen, sind disziplinarisch zu bestrafen.
 2
 Die Auflösung des Lehrverhältnisses bleibt vorbehalten.
-14
 
-416.353.12
 II. Disziplin
 § 69. 1. Verantwortlichkeit
 1
@@ -864,6 +742,9 @@ Die Lehrkräfte sind verpflichtet, Verstösse gegen die Disziplin dem Rektorat u
 § 70. 2. Massnahmen
 1
 Gegen Lehrlinge und Lehrtöchter, die den Unterricht stören, den Schulbetrieb beeinträchtigen oder gegen die Schul- beziehungsweise Hausordnung verstossen, können folgende Massnahmen ergriffen werden:
+12
+
+416.353.12
 a) Durch die Lehrkräfte:
 - nach erfolgter Ermahnung Wegweisung aus dem Unterricht bis längstens zum Ende der laufenden Lektion.
 b) Durch das Rektorat:
@@ -893,20 +774,6 @@ Lehrausgänge und Exkursionen gelten als Teil der Berufsausbildung und haben den
 Sie sind im Unterricht vorzubereiten und nach erfolgter Durchführung
 auszuwerten.
 
-________________
-1
-
-)
-)
-
-2
-
-§ 70 Absatz 1 Buchstabe c Fassung vom 3. Juni 2003.
-§ 70 Absatz 1 Buchstabe d angefügt am 3. Juni 2003.
-
-15
-
-416.353.12
 II. Begriffsbestimmungen
 § 72. 1. Lehrausgänge
 Lehrausgänge sind Besichtigungen oder Besuche, die innerhalb der Unterrichtszeit der Lehrkraft mit seiner Klasse stattfinden.
@@ -918,7 +785,20 @@ andere unterrichtsbezogene Veranstaltungen, die zeitlich über den ordentlichen 
 Exkursionen können in die ordentliche Unterrichtszeit einer andern Lehrkraft fallen.
 3
 Für Exkursionen während der Ausbildungszeit des Lehrbetriebes ist dessen Zustimmung erforderlich.
+________________
+1
 
+)
+)
+
+2
+
+§ 70 Absatz 1 Buchstabe c Fassung vom 3. Juni 2003.
+§ 70 Absatz 1 Buchstabe d angefügt am 3. Juni 2003.
+
+13
+
+416.353.12
 III. Durchführung
 § 74. 1. Allgemeines
 1
@@ -950,11 +830,7 @@ nähere Umgebung beschränken.
 § 77. b) Zeitpunkt von Exkursionen
 1
 Exkursionen sollen an den Schultagen der betreffenden Klassen durchgeführt werden.
-16
-
-416.353.12
 2
-
 Die Lehrkräfte, welche die betreffenden Klassen am Exkursionstag unterrichten und nicht an der Exkursion teilnehmen, werden vom Exkursionsleiter beziehungsweise von der Exkursionsleiterin schriftlich über den Unterrichtsausfall orientiert.
 3
 Die Lehrbetriebe werden durch die Schule informiert.
@@ -967,7 +843,11 @@ zu nehmen.
 § 79. d) Gesuch um Bewilligung
 1
 Für Exkursionen bis zu zwei Tagen ist das Programm dem Rektorat mindestens drei Wochen vor der geplanten Durchführung im Doppel einzureichen.
+14
+
+416.353.12
 2
+
 Projekte für Exkursionen von mehr als zwei Tagen sind dem Rektorat
 wenigstens acht Wochen vor der geplanten Durchführung im Doppel
 einzureichen.
@@ -994,21 +874,10 @@ Beitragsgesuche sind gleichzeitig mit dem Projekt dem Rektorat einzureichen.
 Das Rektorat zahlt die Beiträge aus, sobald der Leiter beziehungsweise
 die Leiterin dem Rektorat die schriftliche Abrechnung mit Belegen abgeliefert hat.
 § 83. Spesenentschädigung der Leiter und Leiterinnen
+1
 Der Leiter beziehungsweise die Leiterin einer Exkursion hat Anspruch auf
-eine Spesenentschädigung nach Massgabe der Verordnung über die Ver-
-
-________________
-1
-
-)
-
-§ 80 Absatz 2 Fassung vom 3. Juni 2003.
-
-17
-
-416.353.12
-gütung der Auslagen auf Dienstreisen und bei andern Amtstätigkeiten
-1
+eine Spesenentschädigung nach Massgabe der Verordnung über die Vergütung der Auslagen auf Dienstreisen und bei andern Amtstätigkeiten
+2
 vom 4. Dezember 1979 ).
 2
 Das Rektorat zahlt die Entschädigung aus, sobald ihm der Exkursionsleiter beziehungsweise die Exkursionsleiterin die schriftliche Abrechnung mit
@@ -1017,6 +886,20 @@ Belegen eingereicht hat.
 Die Entschädigung für Lehrbeauftragte, die sich ausserhalb ihres persönlichen Stundenplans für die Leitung von Exkursionen zur Verfügung stellen,
 richtet sich nach den Bestimmungen über die Anstellung und die Besoldung der Lehrbeauftragten an Berufsschulen.
 
+________________
+1
+
+)
+)
+
+2
+
+§ 80 Absatz 2 Fassung vom 3. Juni 2003.
+BGS 126.511.322.
+
+15
+
+416.353.12
 H. Berufsschulärztlicher Dienst
 I. Anspruch auf schulärztliche Betreuung
 § 85. 1. Arbeitsmedizinische Untersuchung
@@ -1041,16 +924,7 @@ Der Kantonsarzt steht den Berufsschulärzten und den Berufsschulärztinnen für 
 § 88. 2. Berufsschulärzte und Berufsschulärztinnen
 Auf Vorschlag des Kantonsarztes wählt der Regierungsrat für das ganze
 Kantonsgebiet sieben Berufsschulärzte oder Berufsschulärztinnen.
-________________
-1
 
-)
-
-18
-
-BGS 126.511.322.
-
-416.353.12
 III. Entschädigung
 § 89. Das Honorar für die berufsschulärztliche Untersuchung beträgt 20
 Taxpunkte zu Franken 3.65 je halbe Stunde (Stand 1984) und wird jährlich
@@ -1061,7 +935,12 @@ IV. Verfahren
 1
 Das Amt stellt jedem Lehrling und jeder Lehrtochter zu Beginn der Lehre
 einen Gutschein für eine arbeitsmedizinische Untersuchung zu.
+
+16
+
+416.353.12
 2
+
 Der Gutschein für die sportärztliche Untersuchung kann beim Rektorat
 der zuständigen Berufsschule bezogen werden.
 § 91. 2. Anmeldung zur Untersuchung
@@ -1097,7 +976,7 @@ ________________
 § 93 aufgehoben am 3. Juni 2003.
 § 94 Fassung vom 2. Juni 1998.
 
-19
+17
 
 416.353.12
 1
@@ -1157,7 +1036,7 @@ ________________
 2
 3
 
-20
+18
 
 § 95 Fassung vom 2. Juni 1998.
 § 96 Fassung vom 2. Juni 1998.
@@ -1206,6 +1085,9 @@ Absatz 3, an den Regierungsrat weitergezogen werden.
 Über Beschwerden gegen Entscheide und Verfügungen nach den §§ 59
 bis 70 entscheidet die Beschwerdekommission endgültig.
 
+19
+
+416.353.12
 L. Schlussbestimmungen
 I. Aufhebung bisherigen Rechts
 1
@@ -1214,10 +1096,6 @@ I. Aufhebung bisherigen Rechts
 werden aufgehoben.
 2
 Insbesondere werden aufgehoben:
-
-21
-
-416.353.12
 a) der Regierungsratsbeschluss über die Umschreibung der Schulkreise
 1
 der kaufmännischen Berufsschulen vom 25. Februar 1944 );
@@ -1254,15 +1132,6 @@ m) die Verordnung über die Beitragsleistungen des Kantons an die Reiseund Unter
 den Berufsschulen (Reisekostenverordnung für Lehrlinge) vom
 12
 27. März 1984 );
-n) die Verordnung über das Mentorat an Berufsschulen vom 3. April
-13
-1984 );
-o) der Regierungsratsbeschluss über die Aufhebung der, gewerblich14
-industriellen Berufsschule in Balsthal vom 17. April 1984 );
-p) die Verordnung über den schulärztlichen Dienst an Berufsschulen vom
-15
-27. November 1984 );
-
 ________________
 1
 
@@ -1287,16 +1156,10 @@ ________________
 )
 12
 )
-13
-)
-14
-)
-15
-)
 2
 3
 
-22
+20
 
 GS 76, 147 (BGS 416.353.11).
 GS 86, 32 (BGS 416.353.15).
@@ -1310,46 +1173,45 @@ GS 88, 605 (BGS 416.353.631).
 GS 88, 707 (BGS 416.353.633).
 GS 89, 167 (BGS 416.113.2).
 GS 89, 443 (BGS 411.345.31).
-GS 89, 448 (BGS 416.122).
-GS 89, 463 (BGS 416.353.191).
-GS 89, 577 (BGS 815.124)
 
 416.353.12
-q) die §§ 22 bis 31 und die §§ 38 bis 43 der Vollzugsverordnung zum Gesetz über die Berufsbildung und die Erwachsenenbildung vom 19. Au1
+n) die Verordnung über das Mentorat an Berufsschulen vom 3. April
+1
+1984 );
+o) der Regierungsratsbeschluss über die Aufhebung der, gewerblich2
+industriellen Berufsschule in Balsthal vom 17. April 1984 );
+p) die Verordnung über den schulärztlichen Dienst an Berufsschulen vom
+3
+27. November 1984 );
+q) die §§ 22 bis 31 und die §§ 38 bis 43 der Vollzugsverordnung zum Gesetz über die Berufsbildung und die Erwachsenenbildung vom 19. Au4
 gust 1986 );
 r) die Weisungen betreffend den Ausgleich der entfallenden Stunden an
-den Berufsschulen im Zusammenhang mit der Verlegung des Schul2
+den Berufsschulen im Zusammenhang mit der Verlegung des Schul5
 jahrbeginns auf den Spätsommer vom 27. Oktober 1987 ).
 
 II. Inkrafttreten
 1
 
 § 108. Diese Verordnung tritt rückwirkend auf den 1. August 1993 in
-3
+6
 Kraft. )
 2
 Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 M. Schlussbestimmungen
 der Teilrevision vom 3. Juni
-4
+7
 2003 )
 § 109. Änderung geltenden Rechts
 Folgende Erlasse werden geändert:
 
 a. Gesetz über die Berufsbildung
 und die Erwachsenenbildung
-5
+8
 vom 1. Dezember 1985 )
 
 § 3 Absatz 1 Buchstabe d) lautet neu:
 d) den Berufsbildungszentrums-Kommissionen (BBZ-Kommissionen)
-§ 50 lautet neu:
-§ 50. Mitsprache der Lehrlinge
-Die Lehrlinge haben Anspruch auf eine angemessene Mitsprache im Schulbetrieb. Die BBZ-Kommissionen regeln die Einzelheiten nach den Weisungen des Departements für Bildung und Kultur.
-§ 51 lautet neu:
-§ 51. Errichtung und Aufhebung von Lehrerstellen
-Die Errichtung neuer und die Aufhebung bestehender Lehrerstellen obliegt dem Regierungsrat.
 
 ________________
 1
@@ -1357,31 +1219,46 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
+6
+)
 2
 3
 
-4
+7
 
 )
 )
 
-5
+8
 
+GS 89, 448 (BGS 416.122).
+GS 89, 463 (BGS 416.353.191).
+GS 89, 577 (BGS 815.124)
 GS 90, 517 (BGS 416.112 ).
 GS 90, 1011 (BGS 416.123 ).
 Inkrafttreten der Änderungen vom:
 - 20. Januar 1998 am 1. August 1998;
 - 2. Juni 1998 am 1. August 1998;
 - 27. März 2001 am 1. August 2001;
-- 3. Juni 2003 am 1. Februar 2004.
+- 3. Juni 2003 am 1. Februar 2004;
+- 25. Juni 2007 am 1. September 2007.
 Abschnitt M angefügt am 3. Juni 2003.
 
 GS 90, 284 (BGS 416.111).
 
-23
+21
 
 416.353.12
+§ 50 lautet neu:
+§ 50. Mitsprache der Lehrlinge
+Die Lehrlinge haben Anspruch auf eine angemessene Mitsprache im Schulbetrieb. Die BBZ-Kommissionen regeln die Einzelheiten nach den Weisungen des Departements für Bildung und Kultur.
+§ 51 lautet neu:
+§ 51. Errichtung und Aufhebung von Lehrerstellen
+Die Errichtung neuer und die Aufhebung bestehender Lehrerstellen obliegt dem Regierungsrat.
 § 65 lautet neu:
 § 65. BBZ-Kommission
 1. Wahl
@@ -1415,6 +1292,10 @@ Sie koordiniert die Schulentwicklung.
 Sie pflegt die Verbindungen zu den abgebenden und zu den weiterführenden Schulen.
 5
 Sie dient dem Departement als Konsultativorgang.
+
+22
+
+416.353.12
 Die §§ 82 und 83 werden aufgehoben.
 
 b. Vollzugsverordnung zum Gesetz über die Berufsbildung
@@ -1427,16 +1308,6 @@ Gesuche um Studienurlaub sind vier Monate vor Urlaubsbeginn auf dem
 Dienstweg dem Direktor bzw. der Direktorin zuhanden des Departementes für Bildung und Kultur einzureichen.
 1
 
-________________
-1
-
-)
-
-24
-
-GS 90, 517 (BGS 416.112).
-
-416.353.12
 § 35 Absatz 1 lautet neu:
 1
 Das Departement für Bildung und Kultur entscheidet auf Antrag des
@@ -1445,7 +1316,7 @@ kantonalen Berufsschulinspektors.
 
 c.
 
-Verordnung über das Berufsschulinspektorat vom 15. Dezem1
+Verordnung über das Berufsschulinspektorat vom 15. Dezem2
 ber 1987 )
 
 § 4 Absatz 4 wird aufgehoben.
@@ -1462,16 +1333,6 @@ Bericht zuhanden des Lehrers und des kantonalen Berufsschulinspektors.
 § 7 Absatz 3 wird aufgehoben.
 § 8 Absatz 2 Buchstabe c wird aufgehoben.
 
-d. Verordnung über den Aufbau und Betrieb von Erwachsenenbildungs-Zentren an den berufsbildenden Schulen vom 17. Au2
-gust 1993 )
-§ 1 Absatz 1 lautet neu:
-Zur Förderung der Erwachsenenbildung errichten die berufsbildenden
-kantonalen Schulen Erwachsenenbildungszentren.
-1
-
-§ 4 Buchstabe a) lautet neu:
-a) innerhalb der Berufsbildungszentren (BBZ);
-
 ________________
 1
 
@@ -1480,15 +1341,31 @@ ________________
 
 2
 
+GS 90, 517 (BGS 416.112).
 GS 90, 1112 (BGS 416.125).
-GS 92, 841 (BGS 416.114).
 
-25
+23
 
 416.353.12
+d. Verordnung über den Aufbau und Betrieb von Erwachsenenbildungs-Zentren an den berufsbildenden Schulen vom 17. Au1
+gust 1993 )
+§ 1 Absatz 1 lautet neu:
+Zur Förderung der Erwachsenenbildung errichten die berufsbildenden
+kantonalen Schulen Erwachsenenbildungszentren.
+1
+
+§ 4 Buchstabe a) lautet neu:
+a) innerhalb der Berufsbildungszentren (BBZ);
 § 9 Absatz 2 lautet neu:
 2
 Die Honoraransätze werden vom Leiter oder der Leiterin des Erwachsenenbildungs-Zentrums festgelegt. Werden diese als Kursleiter oder Kursleiterin eingesetzt, bestimmt der Direktor oder die Direktorin seine oder
 ihre Besoldung.
 
-26
+________________
+1
+
+)
+
+24
+
+GS 92, 841 (BGS 416.114).
