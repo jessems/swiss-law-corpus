@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.28"
 title: "Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/170565/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/170567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30959"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Convention collective de travail pour le métier de
 ferblantier et installateur sanitaire dans le canton
 de Genève
+(CCT-FI)
 
 J 1 50.28
 
@@ -40,11 +41,11 @@ Art. Champ d'application du point de vue du genre de l'employeur
 La présente convention collective s'applique à tous les employeurs, toutes les entreprises, aux secteurs et parties d'entreprises et aux sous-traitants qui exécutent à titre principal ou
 accessoire des travaux dans la ferblanterie et l'installation sanitaire.
 Les activités suivantes relèvent de la ferblanterie et de l'installation sanitaire :
-–
+-
 
 la construction et la pose de conduites de distribution de fluides;
 
-–
+-
 
 la pose d'installations de protection incendie à eau sous pression.
 
@@ -57,11 +58,11 @@ La présente convention s'applique à l'ensemble du personnel d'exploitation tra
 Art. Intérêts professionnels
 1.04
 Les parties contractantes feront leur possible pour sauvegarder les intérêts professionnels communs; elles s'efforceront notamment :
-–
+-
 
 de favoriser la formation professionnelle;
 
-–
+-
 
 de prendre toutes dispositions et mesures utiles en cas de sous occupation généralisée pour augmenter les possibilités de travail.
 
@@ -151,31 +152,31 @@ Les organisations syndicales signataires de la convention collective de travail 
 Seuls les textes émanant des syndicats et sous leur responsabilité peuvent être affichés.
 Préalablement, les textes doivent être soumis à l'approbation de l'employeur.
 En aucun cas, les textes ne peuvent traiter de questions sujettes à polémique.
-L'affichage ne peut se faire que sur les tableaux réservés à cet effet dans les ateliers et sur les chantiers, à l'exclusion de tout autre emplacement.
 
+L'affichage ne peut se faire que sur les tableaux réservés à cet effet dans les ateliers et sur les chantiers, à l'exclusion de tout autre emplacement.
 Art. Congé de formation professionnelle
 1.09
 Des congés de formation peuvent être accordés aux travailleurs désirant améliorer leurs connaissances professionnelles, selon les dispositions suivantes :
-–
+-
 
 le travailleur doit avoir exercé une activité auprès de son employeur depuis au moins un an d'affilée. Des dérogations peuvent être convenues entre employeur et travailleur, au
 profit de ce dernier;
 
-–
+-
 
 les demandes doivent être présentées par écrit, et dans la mesure du possible, au moins deux mois à l'avance. Le travailleur tiendra compte des possibilités de l'entreprise lors
 du dépôt de sa demande;
 
-–
+-
 
 l'employeur se prononce par écrit, et en principe au moins un mois avant le début des cours. Son refus, dûment motivé, peut être porté devant la Commission paritaire prévue à
 l'article 6.01 dans un délai de 30 jours à compter du refus;
 
-–
+-
 
 pendant la durée des cours, le travailleur n'a droit à aucune rémunération sous quelque forme que ce soit de la part de son employeur;
 
-–
+-
 
 par exception à la clause ci-dessus, les congés de formation professionnelle ne réduisent pas le droit aux vacances ni celui aux allocations familiales.
 
@@ -187,9 +188,9 @@ La durée conventionnelle du travail effectif est fixée uniformément à 40 heu
 b) Aménagement du temps de travail
 D'entente entre les travailleurs et l'employeur, la durée de travail hebdomadaire peut être fixée entre 38 heures au minimum et 45 heures au maximum, sans variation du salaire
 horaire, dans les limites décrites ci-après :
-– lorsque c'est à la demande de l'employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le salaire.
+- lorsque c'est à la demande de l'employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le salaire.
 Celle-ci leur permet, sous réserve d'un rattrapage ultérieur des heures, de recevoir un salaire correspondant à la durée hebdomadaire de travail conventionnelle;
-– la durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
+- la durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
 Les intéressés s'efforcent de préserver une organisation rationnelle du travail.
 La Commission paritaire, instituée par l'article 6.01, se prononce sur toute demande de dérogation aux stipulations ci-dessus. Elle peut, en cas de situation conjoncturelle
 exceptionnelle, donner des recommandations particulières.
@@ -216,7 +217,7 @@ dérogation est demandée.
 Art. Fermeture générale des chantiers et ateliers
 2.04
 Sauf dérogations selon article 2.03, les chantiers et ateliers sont fermés les :
-1 er et 2 janvier – Vendredi-Saint – Lundi de Pâques – 1 er mai – Ascension – Lundi de Pentecôte – 1 er août – Jeûne genevois (a) – Noël – 31 décembre.
+1 er et 2 janvier - Vendredi-Saint - Lundi de Pâques - 1 er mai - Ascension - Lundi de Pentecôte - 1 er août - Jeûne genevois(a) - Noël - 31 décembre.
 Il en va de même du pont de fin d'année dont la Commission paritaire professionnelle arrête les dates durant le 1 er trimestre de l'année correspondante.
 Art. Délai de congé
 2.05
@@ -227,10 +228,10 @@ De la deuxième à la neuvième année de service, le délai de congé est de de
 Dès la dixième année de service dans l'entreprise, le contrat peut être résilié moyennant un délai de trois mois pour la fin d'un mois.
 Restent réservés les congédiements pour justes motifs au sens de l'article 337 CO.
 Après le temps d'essai, l'employeur ne peut pas résilier le contrat :
-– pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, en vertu de la législation fédérale, pendant qu'il sert dans un service de la CroixRouge ou encore pendant les quatre semaines qui précèdent et suivent ce service pour autant qu'il ait duré plus de onze jours;
-– pendant une incapacité de travail totale ou partielle résultant d'une maladie ou d'un accident non imputable à la faute du travailleur, et cela, durant 30 jours au cours de la première
+- pendant que le travailleur accomplit un service obligatoire, militaire ou dans la protection civile, en vertu de la législation fédérale, pendant qu'il sert dans un service de la CroixRouge ou encore pendant les quatre semaines qui précèdent et suivent ce service pour autant qu'il ait duré plus de onze jours;
+- pendant une incapacité de travail totale ou partielle résultant d'une maladie ou d'un accident non imputable à la faute du travailleur, et cela, durant 30 jours au cours de la première
 année de service, durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la sixième année de service;
-– pendant que le travailleur participe, avec l'accord de l'employeur, à un service d'aide à l'étranger ordonné par l'autorité fédérale.
+- pendant que le travailleur participe, avec l'accord de l'employeur, à un service d'aide à l'étranger ordonné par l'autorité fédérale.
 Après le temps d'essai, conformément à l'article 336 d CO, le travailleur n'a pas le droit de résilier le contrat si un supérieur dont il est en mesure d'assumer les fonctions ou
 l'employeur lui-même se trouve empêché pour un des motifs indiqués à l'alinéa ci-dessus et qu'il incombe audit travailleur d'assurer le remplacement.
 Sont réservés au surplus les articles 336 c, alinéas 2 et 3, et 337 d CO.
@@ -239,22 +240,22 @@ Art Pause
 Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 
 III. SALAIRES ET INDEMNITÉS DIVERSES
-Art. 3.01
+Art. 3.01(1)
 
 Salaires
 
 Le salaire est payé à l'heure. Il est fixé, au plus tard, après un mois d'essai. Si un accord n'intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 ferblantiers, installateurs sanitaires, ou ferblantiers et installateurs sanitaires titulaires du certificat de capacité professionnelle :
-pendant la 1 re année après la fin de l'apprentissage
+Pendant la 1 re année après la fin de l'apprentissage
 
 25,22 F
 
-pendant la 2 e année après la fin de l'apprentissage
+Pendant la 2 e année après la fin de l'apprentissage
 
 25,74 F
 
-dès la 3 e année après la fin de l'apprentissage
+Dès la 3 e année après la fin de l'apprentissage
 
 27,07 F
 
@@ -263,7 +264,7 @@ Aide-monteur
 23,05 F
 
 (Valeur au 01.01.2006)
-
+Les salaires réels sont augmentés de 60 F par mois (pour un travail à temps complet) ou de 0,35 F de l'heure dès le1 er avril 2007.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l'article 6.01 .
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l'atelier ou au magasin.
@@ -339,11 +340,11 @@ b)
 Adaptation négociée
 
 L'adaptation du salaire au coût de la vie fait l'objet d'une négociation dans le cadre du Bureau de la Conférence paritaire :
-–
+-
 
 lorsque la part de variation de l'indice est inférieure à 1% ou excède 2,5% d'une année sur l'autre,
 
-–
+-
 
 lorsque l'une des parties fait état de circonstances exceptionnelles.
 
@@ -372,7 +373,7 @@ Art. 3.12
 Habits de travail
 
 En application des dispositions de l'article 327 a CO, l'employeur fournit au travailleur les habits de travail nécessaires. Après le temps d'essai, l'employeur met, en principe, à sa
-disposition, tous les six mois, une salopette ou un équipement de sécurité – non obligatoire selon la législation – d'un montant équivalent.
+disposition, tous les six mois, une salopette ou un équipement de sécurité - non obligatoire selon la législation - d'un montant équivalent.
 En aucun cas, cette prestation de l'employeur ne peut être remplacée par le versement d'une indemnité, ni par la remise de bons négociables.
 Le nettoyage et l'entretien de ces vêtements de travail appartiennent au travailleur.
 Art. 3.13
@@ -383,10 +384,10 @@ Principe
 L'employeur verse au travailleur, dans la règle en fin d'année, une allocation (13e salaire) équivalant à une fraction des salaires payés par ledit employeur pour les heures effectives
 de travail au cours des douze derniers mois.
 Imputations
+
 Les rétributions spéciales, que l'employeur est tenu de verser au travailleur au sens de l'article 322 d, 1 er alinéa CO, peuvent être imputées sur l'allocation de fin d'année (13e salaire)
 à concurrence de leur montant.
 Versement « prorata temporis »
-
 En cas de cessation des rapports de travail, le versement de l'allocation de fin d'année (13e salaire)est effectué « prorata temporis ».
 Quotité
 La fraction des salaires à prendre en considération est de 8,33% dès l'allocation de décembre 2002.
@@ -427,8 +428,8 @@ Les jours de travail effectués ou assimilés sont calculés de la manière suiv
 8 heures égalent un jour
 (maximum 173,3 heures par mois)
 Les jours de maladie, d'accident, de service militaire obligatoire en Suisse et d'exercice d'un mandat public sont pris en considération globalement dans la mesure suivante :
-– pendant la première année d'emploi dans l'entreprise : à concurrence de 25% des jours de travail effectivement accomplis;
-– à partir d'un an de contrat de travail dans l'entreprise : à concurrence d'au moins 40% des jours de travail effectivement accomplis.
+- pendant la première année d'emploi dans l'entreprise : à concurrence de 25% des jours de travail effectivement accomplis;
+- à partir d'un an de contrat de travail dans l'entreprise : à concurrence d'au moins 40% des jours de travail effectivement accomplis.
 Pour les citoyens suisses ayant accompli leur école de recrues dans l'année de référence, les normes ci-dessus sont élargies pour correspondre aux jours de travail perdus de ce fait.
 Les indemnités de vacances relatives à la quatrième semaine sont versées par la Caisse de compensation prévue à l'article 6.02, la semaine précédant Noël.
 Toutefois, pour tenir compte des diverses situations, les parties sont convenues de modalités d'application en ce qui concerne la prise des vacances, modalités figurant dans les
@@ -573,8 +574,8 @@ dès
 22
 
 Il est accordé une semaine supplémentaire de vacances aux travailleurs qui remplissent l'une des conditions suivantes :
-– être âgé de 50 ans révolus;
-– totaliser 25 ans, en qualité de personnel d'exploitation, chez des employeurs signataires d'une convention collective de la Métallurgie du bâtiment à Genève, ou ayant signé auprès
+- être âgé de 50 ans révolus;
+- totaliser 25 ans, en qualité de personnel d'exploitation, chez des employeurs signataires d'une convention collective de la Métallurgie du bâtiment à Genève, ou ayant signé auprès
 de l'Office cantonal de l'inspection et des relations du travail, l'engagement officiel de respecter les conditions de travail et les prestations sociales en usage dans un métier de la
 Métallurgie du bâtiment à Genève.
 Le nombre de jours de vacances, indemnisés pour les travailleurs remplissant ces conditions, est déterminé au moyen du barème suivant :
@@ -969,16 +970,16 @@ Art. 4.02
 Indemnités pour jours fériés
 
 Le manque à gagner résultant pour le travailleur de l'arrêt du travail pendant les jours fériés de :
-– 1 er janvier (Nouvel-An)
-– Vendredi-Saint
-– Lundi de Pâques
-– Ascension
-– Lundi de Pentecôte
-– 1 er août
-– Jeûne genevois(a)
+- 1 er janvier (Nouvel-An)
+- Vendredi-Saint
+- Lundi de Pâques
+- Ascension
+- Lundi de Pentecôte
 
-– Noël
-– 31 décembre (Restauration)
+- 1 er août
+- Jeûne genevois(a)
+- Noël
+- 31 décembre (Restauration)
 est compensé par une indemnité équivalente au salaire perdu.
 Lorsqu'un jour férié indemnisé coïncide avec un samedi ou un dimanche, l'indemnité est accordée, au titre de jour férié payé, pour un autre jour désigné d'un commun accord par les
 parties signataires de la convention collective.
@@ -1047,13 +1048,13 @@ Art. 4.09
 Assurance 2 e pilier
 
 Tout le personnel d'exploitation doit être assuré pour l'assurance 2 e pilier avec les conditions suivantes :
-– Cotisation d'au moins 11% calculé sur le salaire AVS total pour toutes les classes d'âge de travailleurs dès le 1 er janvier qui suit le 17 e anniversaire;
-– La part de cotisation payée par l'employeur est, pour chaque travailleur, au moins égale à la part de cotisation versée par le travailleur;
-– Libération du paiement des cotisations pour les assurés invalides ou en maladie-accident pendant plus de 90 jours civils consécutifs.
+- Cotisation d'au moins 11% calculé sur le salaire AVS total pour toutes les classes d'âge de travailleurs dès le 1 er janvier qui suit le 17 e anniversaire;
+- La part de cotisation payée par l'employeur est, pour chaque travailleur, au moins égale à la part de cotisation versée par le travailleur;
+- Libération du paiement des cotisations pour les assurés invalides ou en maladie-accident pendant plus de 90 jours civils consécutifs.
 Outre les minimaux légaux, les prestations doivent être les suivantes :
-– rente d'invalidité : le capital-épargne simulé au jour de la retraite, sans intérêts et converti au taux admis par le Conseil fédéral.
-– rente de conjoint survivant : 60% de la rente d'invalidité.
-– rente d'orphelin : 20% de la rente d'invalidité ou de la rente annuelle de vieillesse.
+- rente d'invalidité : le capital-épargne simulé au jour de la retraite, sans intérêts et converti au taux admis par le Conseil fédéral.
+- rente de conjoint survivant : 60% de la rente d'invalidité.
+- rente d'orphelin : 20% de la rente d'invalidité ou de la rente annuelle de vieillesse.
 Les employeurs et les travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation de prévoyance de la Métallurgie du Bâtiment (FPMB) dont le
 règlement fait partie intégrante de la présente convention.
 Art. 4.10
@@ -1067,27 +1068,28 @@ militaires par l'intermédiaire de la Caisse de compensation pour militaires.
 b) Indemnités complémentaires
 Pendant les écoles de recrues, les allocations légales allouées par la Caisse de compensation pour militaires sont complétées par la Caisse de compensation citée à l'article 6.02
 jusqu'à concurrence de :
-– 50% du salaire net effectivement perdu pour les travailleurs célibataires;
-– 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
+- 50% du salaire net effectivement perdu pour les travailleurs célibataires;
+- 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
 Pendant les autres services obligatoires, jusqu'à quatre semaines par année, les allocations légales sont complétées à concurrence de :
-– 100% du salaire net effectivement perdu pour tous les travailleurs, quel que soit leur état civil;
+- 100% du salaire net effectivement perdu pour tous les travailleurs, quel que soit leur état civil;
 puis, de la cinquième semaine à la dix-septième semaine, à concurrence de :
-– 50% du salaire net effectivement perdu pour les travailleurs célibataires;
-– 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
+- 50% du salaire net effectivement perdu pour les travailleurs célibataires;
+- 80% du salaire net effectivement perdu pour les travailleurs mariés ou liés par un partenariat enregistré et pour les célibataires avec charge légale d'entretien.
 Pour avoir droit aux indemnités complémentaires, les intéressés doivent remplir les conditions suivantes :
 1. totaliser trois mois d'activité au moins en qualité de salarié dans l'industrie du bâtiment à Genève avant l'entrée au service militaire ou être appelé à un service de plus de trois
 mois;
 2. remettre une attestation d'un employeur lié à la présente convention justifiant la reprise immédiate du travail après le service militaire;
 3. remettre à la Caisse de compensation intéressée la carte-avis des jours soldés.
+
 Les indemnités complémentaires sont versées par la Caisse de compensation à laquelle se rattache l'employeur ayant fourni l'attestation de la reprise régulière du travail après le
 service militaire.
 Art. 4.11
 
 Assurance-vieillesse et survivants (AVS)
-
 Assurance-invalidité (AI)
 Allocations aux militaires pour perte de gain (APG)
 Assurance-chômage (AC)
+
 Les travailleurs sont assurés conformément aux dispositions des Lois fédérales sur l'assurance-vieillesse et survivants (AVS), l'assurance-invalidité (AI), les allocations aux militaires
 pour perte de gain (APG) et l'assurance-chômage (AC).
 Art. 4.12
@@ -1100,7 +1102,8 @@ La CCRAMB est obligatoire pour tous les employeurs et travailleurs liés par la 
 Les employeurs et travailleurs liés à la présente convention collective sont obligatoirement affiliés à Fondation pour la Retraite Anticipée de la Métallurgie du Bâtiment à Genève
 (RAMB) dont le règlement fait partie intégrante de la présente convention.
 
-V. OBLIGATIONS GÉNÉRALES DES EMPLOYEURS ET DES TRAVAILLEURS
+V. OBLIGATIONS GÉNÉRALES DES EMPLOYEURS
+ET DES TRAVAILLEURS
 Art. Hygiène et sécurité au travail
 5.01
 L'employeur prend toutes les mesures utiles et appropriées aux circonstances pour protéger la vie et la santé des travailleurs, notamment en veillant à l'application des prescriptions
@@ -1178,11 +1181,11 @@ Fonds de la contribution professionnelle
 Il est institué dans le métier une contribution professionnelle, obligatoire, à la charge de tous les travailleurs soumis à la convention collective de travail.
 Le taux de cette contribution est fixé à 1% du salaire brut effectif.
 Le montant en est retenu sur le salaire du travailleur par l'employeur qui le verse à la Caisse de compensation prévue à l'article 6.02.
+
 Après la fin de chaque exercice annuel, les travailleurs ayant justifié le paiement de cette contribution ont droit au remboursement des cotisations syndicales au maximum jusqu'à
 concurrence de 90% du montant de la contribution professionnelle acquittée.
 Le Fonds de la contribution professionnelle est constitué de la participation de 10% des travailleurs syndiqués et de la totalité des contributions professionnelles perçues des
 travailleurs non syndiqués.
-
 Le « Fonds de la contribution professionnelle » fait l'objet d'un règlement spécial précisant notamment les modalités d'application, la gestion paritaire et l'utilisation des montants à
 disposition, lesquels sont affectés exclusivement à des fins professionnelles (rédaction et impression des conventions collectives de travail, formation et perfectionnement
 professionnels, contrôle des chantiers, mesures favorisant l'application de la convention collective).
@@ -1210,21 +1213,21 @@ VII. CLAUSES GÉNÉRALES
 Art. Tâches de la Commission paritaire professionnelle
 7.01
 La Commission paritaire professionnelle est chargée des tâches suivantes :
-– veiller à l'application de la présente convention collective et prendre toutes mesures à cet effet, comme :
-– obtenir, dans les délais impartis, des employeurs les preuves du respect des obligations conventionnelles. Il s'agit notamment des fiches salariales dûment contresignées et des
-contrats de travail des travailleurs soumis à la présente convention; des attestations relatives à la durée des vacances des travailleurs; du contrat de base 2e pilier applicable à
-ces travailleurs et de la liste des personnes assurées faisant mention du montant de la cotisation et de sa répartition; du contrat d'assurance maladie collective perte de gain;
-– exiger la fourniture d'attestations relatives au paiement des charges sociales;
-– procéder à des contrôles comptables auprès des employeurs;
-– veiller au port obligatoire d'un badge d'identification personnelle pour les travailleurs;
-– prendre la décision de subordonner des entreprises à la présente convention.
-– traiter en premier lieu de différends et conflits individuels concernant l'interprétation et l'application de la présente convention collective sous réserve de recours à la juridiction des
+- veiller à l'application de la présente convention collective et prendre toutes mesures à cet effet, comme :
+- obtenir, dans les délais impartis, des employeurs les preuves du respect des obligations conventionnelles. Il s'agit notamment des fiches salariales dûment contresignées et des
+contrats de travail des travailleurs soumis à la présente convention; des attestations relatives à la durée des vacances des travailleurs; du contrat de base 2e pilier applicable à ces
+travailleurs et de la liste des personnes assurées faisant mention du montant de la cotisation et de sa répartition; du contrat d'assurance maladie collective perte de gain;
+- exiger la fourniture d'attestations relatives au paiement des charges sociales;
+- procéder à des contrôles comptables auprès des employeurs;
+- veiller au port obligatoire d'un badge d'identification personnelle pour les travailleurs;
+- prendre la décision de subordonner des entreprises à la présente convention.
+- traiter en premier lieu de différends et conflits individuels concernant l'interprétation et l'application de la présente convention collective sous réserve de recours à la juridiction des
 Prud'hommes compétente;
-– prononcer des peines conventionnelles ou donner des avertissements et prononcer la mise à charge des frais de contrôle;
-– procéder à l'encaissement et au recouvrement des peines conventionnelles, au besoin par voie judiciaire;
-– déterminer l'organe d'encaissement pour les frais d'application et de contrôle de la convention;
-– arrêter les dates du pont de fin d'année prévu à l'article 2.04;
-– gérer et approuver les comptes de la contribution professionnelle.
+- prononcer des peines conventionnelles ou donner des avertissements et prononcer la mise à charge des frais de contrôle;
+- procéder à l'encaissement et au recouvrement des peines conventionnelles, au besoin par voie judiciaire;
+- déterminer l'organe d'encaissement pour les frais d'application et de contrôle de la convention;
+- arrêter les dates du pont de fin d'année prévu à l'article 2.04;
+- gérer et approuver les comptes de la contribution professionnelle.
 La Commission paritaire peut déléguer ses tâches à des tiers.
 Art. Peines conventionnelles
 7.02
@@ -1232,12 +1235,12 @@ Principe
 La Commission paritaire professionnelle a la compétence d'infliger des amendes aux employeurs et aux travailleurs ayant transgressé leurs obligations conventionnelles.
 Montant
 Le montant de la peine est arrêté notamment selon les critères suivants :
-– faute commise (intention, négligence grave, négligence légère, etc..);
-– violation unique ou multiple des dispositions conventionnelles;
-– gravité de cette violation;
-– récidive;
-– réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
-– taille de l'entreprise / nombre d'ouvriers.
+- faute commise (intention, négligence grave, négligence légère, etc..);
+- violation unique ou multiple des dispositions conventionnelles;
+- gravité de cette violation;
+- récidive;
+- réparation totale ou partielle par le fautif avant le prononcé de la peine conventionnelle;
+- taille de l'entreprise / nombre d'ouvriers.
 Les infractions à la présente convention collective sont passibles d'une amende de 10 000 F au plus par cas. Ce montant peut être porté à 20 000 F en cas de récidive ou de violation
 grave des dispositions de la présente convention.
 Lorsque l'employeur n'a pas du tout ou pas totalement versé des prestations prévues par la présente convention collective, il est passible d'une amende pouvant aller jusqu'à 100%
@@ -1274,10 +1277,10 @@ Si la plainte en violation de la paix absolue du travail est reconnue fondée, l
 lésée sans toutefois dépasser la somme de 5 000 F respectivement 10 000 F en cas de récidive.
 Le montant des dommages-intérêts fixé par le Tribunal arbitral doit être versé en main à la partie lésée dans les trente jours qui suivent le prononcé du jugement.
 Frais
+
 Le Tribunal arbitral statue librement sur la répartition des frais.
 Art. Relations avec des tiers
 7.04
-
 Les parties s'interdisent mutuellement de conclure avec une autre organisation (patronale ou ouvrière), ou individuellement avec des entreprises ou des travailleurs, des conventions
 analogues ou différentes de la présente, ou tout autre accord de quelque nature que ce soit. L'une des parties ne peut déroger à cette règle qu'avec l'accord préalable de l'autre
 partie.
@@ -1304,9 +1307,15 @@ Genève
 
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+Modification :
+1. n.t. : 3.01
+25.07.2007
+01.09.2007
+—
+A venir
+—
+57
+1.
 
 Date
 d'adoption
