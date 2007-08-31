@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 5 15.13"
 title: "Règlement relatif aux indemnités du corps enseignant"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/175689/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/175691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31447"
 format: "pdf"
 ---
 
 Règlement relatif aux indemnités du corps
 enseignant
+(RICE)
 
 B 5 15.13
 
@@ -23,25 +24,18 @@ vu les articles 30 et 37 de la loi concernant le traitement et les diverses pres
 1973,
 arrête :
 Art. 1 Enseignement primaire
-1 Les indemnités annuelles de fonction pour les maîtresses et maîtres de l'enseignement primaire sont fixées au prorata du taux d'activité comme suit :
+Les indemnités annuelles de fonction pour les maîtresses et maîtres de l'enseignement primaire sont fixées au prorata du taux d'activité comme suit :
 a)
 
-maîtrise de classe en division ordinaire
-
-3 325.80 F
+(1)
 
 b)
 
-institutrices et instituteurs en division spécialisée
-
-7 276.20 F
+(1)
 
 c)
 
-maîtresses et maîtres de disciplines spéciales pour les heures d'enseignement qu'ils donnent dans les classes lorsqu'ils assument un enseignement de
-nature méthodologique
-
-4 240.20 F
+(1)
 
 d)
 
@@ -71,17 +65,14 @@ petite institution
 
 moyenne institution
 
-11 374.80
-F
+11 374.80 F
 
 3°
 
 grande institution
 
-15 994.80
-F
+15 994.80 F
 
-2 Les maîtresses et maîtres de méthodologie touchent une indemnité correspondant à la différence de deux classes par rapport à la classe de fonction, à la position 0.
 Art. 2 Enseignement secondaire
 Les indemnités annuelles de fonction pour les maîtresses et maîtres de l'enseignement secondaire sont fixées comme suit :
 a)
@@ -176,12 +167,17 @@ B 5 15.13
 
 R relatif aux indemnités du corps enseignant
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-02.05.2007
 
 Entrée en vigueur
+
+02.05.2007
+
 01.01.2007
+
+27.06.2007
+
+01.09.2007
+
+Modifications :
+1. a. : 1/1a, 1/1b, 1/1c, 1/2
