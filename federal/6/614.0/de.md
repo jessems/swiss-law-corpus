@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547"
 title: "Bundesgesetz vom 28. Juni 1967 über die Eidgenössische Finanzkontrolle (Finanzkontrollgesetz, FKG)"
 short: "FKG"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20050701-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 614.0
 
 (Finanzkontrollgesetz, FKG)1
-Vom 28. Juni 1967 (Stand am 12. Juli 2005)
+Vom 28. Juni 1967 (Stand am 1. September 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 85 Ziffern 10 und 11 und 102 Ziffern 14 und 15 der
-Bundesverfassung2,3
+gestützt auf die Artikel 85 Ziffern 10 und 11 und 102 Ziffern 14 und 15
+der Bundesverfassung2,3
 nach Einsicht in eine Botschaft des Bundesrates vom 25. November 19664
 beschliesst:
 
@@ -35,7 +35,8 @@ Stellung der Eidgenössischen Finanzkontrolle5
 des. Sie ist in ihrer Prüfungstätigkeit nur der Bundesverfassung und dem Gesetz verpflichtet. Sie unterstützt:
 a.
 
-die Bundesversammlung bei der Ausübung ihrer verfassungsmässigen Finanzkompetenzen sowie ihrer Oberaufsicht über die eidgenössische Verwaltung und Rechtspflege;
+die Bundesversammlung bei der Ausübung ihrer verfassungsmässigen
+Finanzkompetenzen sowie ihrer Oberaufsicht über die eidgenössische Verwaltung und Rechtspflege;
 
 b.
 
@@ -45,7 +46,8 @@ den Bundesrat bei der Ausübung seiner Aufsicht über die Bundesverwaltung.6
 
 selbständig und unabhängig. Sie legt jährlich ihr Revisionsprogramm fest und bringt
 dieses der Finanzdelegation der eidgenössischen Räte und dem Bundesrat zur
-
+Kenntnis.7 Sie kann die Übernahme von Sonderaufträgen ablehnen, wenn diese die
+Abwicklung des Revisionsprogrammes gefährden.8
 AS 1967 1505
 1
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
@@ -64,6 +66,12 @@ in Sachüberschriften umgewandelt (AS 1995 836 840; BBl 1994 II 721).
 6
 Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
+7
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit
+1. März 1995 (AS 1995 836 840; BBl 1994 II 721).
+8
+Satz eingefügt gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
+(AS 1999 1806 1809; BBl 1998 4703).
 
 1
 
@@ -71,9 +79,10 @@ Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 
 Finanzkontrolle
 
-Kenntnis.7 Sie kann die Übernahme von Sonderaufträgen ablehnen, wenn diese die
-Abwicklung des Revisionsprogrammes gefährden.8
-3 Administrativ ist die Eidgenössische Finanzkontrolle dem Eidgenössischen Finanzdepartement beigeordnet.9
+3 Administrativ
+
+ist die Eidgenössische Finanzkontrolle dem Eidgenössischen
+Finanzdepartement beigeordnet.9
 
 Art. 210
 
@@ -100,15 +109,16 @@ Art. 311
 Beizug von Sachverständigen
 
 Die Eidgenössische Finanzkontrolle kann Sachverständige beiziehen, soweit die
-Durchführung ihrer Aufgabe besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personalbestand nicht gewährleistet werden kann.
+Durchführung ihrer Aufgabe besondere Fachkenntnisse erfordert oder mit ihrem
+ordentlichen Personalbestand nicht gewährleistet werden kann.
 Art. 4
 
 Ermächtigung zu Aussagen und zur Aktenherausgabe
 
-Zuständig für die Ermächtigung zu Aussagen und zur Aktenherausgabe in einem gerichtlichen Verfahren ist der Direktor. Er hat vorgängig die Zustimmung des Vorstehers des Departementes einzuholen, in dessen Zuständigkeitsbereich die Sache fällt.
+Zuständig für die Ermächtigung zu Aussagen und zur Aktenherausgabe in einem
+gerichtlichen Verfahren ist der Direktor. Er hat vorgängig die Zustimmung des Vorstehers des Departements einzuholen, in dessen Zuständigkeitsbereich die Sache
+fällt.
 
-7
-8
 9
 
 10
@@ -116,11 +126,8 @@ Zuständig für die Ermächtigung zu Aussagen und zur Aktenherausgabe in einem g
 
 2
 
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März
-1995 (AS 1995 836 840; BBl 1994 II 721).
-Satz eingefügt gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
-(AS 1999 1806 1809; BBl 1998 4703).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 836; BBl 1994 II 721). Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 836; BBl 1994 II 721).
+Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
 Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
@@ -158,6 +165,11 @@ Art. 613
 Einzelne Kontrollaufgaben
 
 Die Eidgenössische Finanzkontrolle hat insbesondere folgende Aufgaben:
+
+12
+13
+14
+
 a.
 
 Sie überprüft den gesamten Finanzhaushalt auf allen Stufen des Vollzugs des
@@ -186,7 +198,8 @@ Sie besorgt die Revision der Verwaltungseinheiten, einschliesslich der Buchhaltu
 
 g.
 
-Sie prüft im Rahmen des Einkaufswesens des Bundes, ob Monopolpreise angemessen sind.
+Sie prüft im Rahmen des Einkaufswesens des Bundes, ob Monopolpreise
+angemessen sind.
 
 h.
 
@@ -197,31 +210,25 @@ i.
 
 Sie nimmt Kontrollmandate bei internationalen Organisationen wahr.
 
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 836 840; BBl 1994 II 721).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 836 840; BBl 1994 II 721).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+3
+
+614.0
 Art. 7
+
+Finanzkontrolle
 
 Begutachtung und Beratung
 
 1 Der Eidgenössischen Finanzkontrolle obliegt die Mitarbeit an Vorschriften über
 
 den Kontroll- und Revisionsdienst, das Buchhaltungswesen, den Zahlungsverkehr
-
-12
-13
-14
-
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 836 840; BBl 1994 II 721).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 836 840; BBl 1994 II 721).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-3
-
-614.0
-
-Finanzkontrolle
-
 und die Führung von Inventaren. Sie begutachtet alle Fragen, welche die Finanzaufsicht betreffen.
 2 Die Eidgenössische Finanzkontrolle kann zu den Verhandlungen der vorberatenden
 
@@ -230,9 +237,9 @@ Art. 8
 
 Bereich der Aufsicht
 
-1 Unter Vorbehalt der Sonderregelungen nach Artikel 19 sowie der spezialgesetzli-
+1 Unter Vorbehalt der Sonderregelungen nach Artikel 19 sowie der spezialgesetz-
 
-chen Regelungen sind der Finanzaufsicht durch die Eidgenössische Finanzkontrolle
+lichen Regelungen sind der Finanzaufsicht durch die Eidgenössische Finanzkontrolle
 unterstellt:
 a.
 
@@ -259,9 +266,10 @@ mehr als 50 Prozent beteiligt ist.15
 1bis Die Eidgenössische Finanzkontrolle führt ihre Prüfungen bei Unternehmungen
 nach Absatz 1, Buchstabe e in Absprache mit deren Verwaltungsrat durch. Sie kann
 die interne und externe Revision beiziehen. Sie stellt ihren Bericht dem Verwaltungsrat zuhanden der Generalversammlung zu und orientiert gleichzeitig den Bundesrat und die Finanzdelegation der eidgenössischen Räte.16
-2 Die eidgenössischen Gerichte unterstehen der Finanzaufsicht durch die Eidgenössi-
+2 Die eidgenössischen Gerichte und die Eidgenössische Revisionsaufsichtsbehörde
 
-sche Finanzkontrolle, soweit sie der Ausübung der Oberaufsicht durch die Bundesversammlung dient.
+unterstehen der Finanzaufsicht durch die Eidgenössische Finanzkontrolle, soweit sie
+der Ausübung der Oberaufsicht durch die Bundesversammlung dient.17
 3 Die Eidgenössische Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach
 
 Gesetz oder Statuten eine eigene Kontrolle eingerichtet ist.
@@ -272,13 +280,10 @@ Dokumentation
 1 Die Bundeskanzlei stellt der Eidgenössischen Finanzkontrolle alle Beschlüsse der
 
 Bundesversammlung und des Bundesrates zu, welche den Finanzhaushalt des Bundes betreffen.
-2 Die Departemente mit ihren Dienststellen und die eidgenössischen Gerichte brin-
-
-gen der Eidgenössischen Finanzkontrolle die Weisungen und Verfügungen zur
-Kenntnis, die sie auf Grund der genannten Beschlüsse erlassen.
 
 15
 16
+17
 
 4
 
@@ -286,22 +291,24 @@ Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
 Eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
+Fassung gemäss Anhang Ziff. 1 des Revisionsaufsichtsgesetzes vom 16. Dez. 2005,
+in Kraft seit 1. Sept. 2007 (SR 221.302).
 
 614.0
 
 Bundesgesetz
 
-3 Auf Verlangen händigen die Departemente und die Dienststellen der Eidgenössi-
+2 Die Departemente mit ihren Dienststellen und die eidgenössischen Gerichte bringen der Eidgenössischen Finanzkontrolle die Weisungen und Verfügungen zur
+Kenntnis, die sie auf Grund der genannten Beschlüsse erlassen.
+3 Auf Verlangen händigen die Departemente und die Dienststellen der Eidgenössischen Finanzkontrolle alle Unterlagen zu Rechtsgeschäften und verbindlichen Erklärungen aus, soweit sie den Finanzhaushalt des Bundes betreffen können.
 
-schen Finanzkontrolle alle Unterlagen zu Rechtsgeschäften und verbindlichen Erklärungen aus, soweit sie den Finanzhaushalt des Bundes betreffen können.
 Art. 10
 
-Auskunft, Amtshilfe und Datenzugriff17
+Auskunft, Amtshilfe und Datenzugriff18
 
-1 Die
+1 Die Eidgenössische Finanzkontrolle ist, ungeachtet einer allfälligen Geheimhal-
 
-Eidgenössische Finanzkontrolle ist, ungeachtet einer allfälligen Geheimhaltungspflicht, berechtigt, Auskunft zu verlangen und insbesondere in die Akten Einsicht zu nehmen. Gewährleistet bleibt in jedem Fall das Post- und Telegraphengeheimnis.
-
+tungspflicht, berechtigt, Auskunft zu verlangen und insbesondere in die Akten Einsicht zu nehmen. Gewährleistet bleibt in jedem Fall das Post- und Telegraphengeheimnis.
 2 Wer der Aufsicht der Eidgenössischen Finanzkontrolle unterstellt ist, hat ihr über-
 
 dies jede Unterstützung bei der Durchführung ihrer Aufgabe zu gewähren.
@@ -311,8 +318,8 @@ das Recht ein, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten
 einschliesslich Personendaten aus den entsprechenden Datensammlungen abzurufen.
 Bei Bedarf erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Eidgenössische Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens speichern.
 Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten
-Zwecke müssen protokolliert werden.18
-Art. 1119
+Zwecke müssen protokolliert werden.19
+Art. 1120
 
 Verhältnis zu Finanzinspektoraten (Interne Revision)
 
@@ -320,20 +327,12 @@ Verhältnis zu Finanzinspektoraten (Interne Revision)
 
 Gerichte und der Betriebe und Anstalten des Bundes, sind für die Kontrolle des
 Finanzgebarens in ihrem Bereich verantwortlich. Sie sind direkt der Amts- beziehungsweise Geschäftsleitung unterstellt, jedoch in der Erfüllung ihrer Kontrollaufgaben selbständig und unabhängig. Ihre Geschäftsordnungen unterliegen der
-Genehmigung durch die Eidgenössische Finanzkontrolle. Die Eidgenössische Finanzkontrolle kann dem Bundesrat Anträge zur Schaffung von Finanzinspektoraten
-unterbreiten.
-2 Die Eidgenössische Finanzkontrolle überwacht die Wirksamkeit der Kontrollen der
+Genehmigung durch die Eidgenössische Finanzkontrolle. Die Eidgenössische
+Finanzkontrolle kann dem Bundesrat Anträge zur Schaffung von Finanzinspektoraten unterbreiten.
 
-Finanzinspektorate und sorgt für die Koordination. Sie kann fachliche Weisungen,
-insbesondere in Form von Vorgaben bezüglich der Arbeits- und Vorgehensweise
-erlassen.20 Die Finanzinspektorate bringen ihr die jährlichen Revisionsprogramme
-sowie alle Berichte zur Kenntnis und melden ihr ohne Verzug alle festgestellten
-Mängel von grundsätzlicher oder erheblicher finanzieller Bedeutung.21
-17
 18
 19
 20
-21
 
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 836 840; BBl 1994 II 721).
@@ -341,10 +340,6 @@ Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 836 840; BBl 1994 II 721).
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 836 840; BBl 1994 II 721).
-Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
-(AS 1999 1806 1809; BBl 1998 4703).
-Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
-(AS 1999 1806 1809; BBl 1998 4703).
 
 5
 
@@ -352,13 +347,20 @@ Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 
 
 Finanzkontrolle
 
+2 Die Eidgenössische Finanzkontrolle überwacht die Wirksamkeit der Kontrollen der
+
+Finanzinspektorate und sorgt für die Koordination. Sie kann fachliche Weisungen,
+insbesondere in Form von Vorgaben bezüglich der Arbeits- und Vorgehensweise
+erlassen.21 Die Finanzinspektorate bringen ihr die jährlichen Revisionsprogramme
+sowie alle Berichte zur Kenntnis und melden ihr ohne Verzug alle festgestellten
+Mängel von grundsätzlicher oder erheblicher finanzieller Bedeutung.22
 3 Die Eidgenössische Finanzkontrolle sorgt für die Aus- und Weiterbildung der Mit-
 
 arbeiter und Mitarbeiterinnen der Finanzinspektorate in der allgemeinen Bundesverwaltung.
 
 III. Verfahren bei Beanstandungen, Berichterstattung
 und dienstlicher Verkehr
-Art. 1222
+Art. 1223
 
 Prüfungsbefunde und Beanstandungen
 
@@ -370,40 +372,38 @@ Befund schriftlich mit.
 tung gibt sie ihre Berichte und Feststellungen der für das Finanzgebaren zuständigen
 Verwaltungseinheit des Bundes bekannt. Sie kann das Finanzgebaren beanstanden
 und entsprechende Massnahmen beantragen.
-3 Weist die geprüfte Verwaltungseinheit eine die Wirtschaftlichkeit berührende Be-
+3 Weist
 
-anstandung der Eidgenössischen Finanzkontrolle zurück, so unterbreitet diese ihre
-Anträge dem vorgesetzten Departement. Der Entscheid des Departementes kann von
-der Verwaltungseinheit und von der Eidgenössischen Finanzkontrolle beim Bundesrat angefochten werden.23
+die geprüfte Verwaltungseinheit eine die Wirtschaftlichkeit berührende
+Beanstandung der Eidgenössischen Finanzkontrolle zurück, so unterbreitet diese ihre
+Anträge dem vorgesetzten Departement. Der Entscheid des Departements kann von
+der Verwaltungseinheit und von der Eidgenössischen Finanzkontrolle beim Bundesrat angefochten werden.24
+
 4 Weist
 
 die geprüfte Verwaltungseinheit eine die Ordnungsmässigkeit oder die
-Rechtmässigkeit berührende Beanstandung der Eidgenössischen Finanzkontrolle zurück, so kann diese die Ordnungs- oder Rechtswidrigkeit formell feststellen und eine
-Weisung erlassen.
+Rechtmässigkeit berührende Beanstandung der Eidgenössischen Finanzkontrolle
+zurück, so kann diese die Ordnungs- oder Rechtswidrigkeit formell feststellen und
+eine Weisung erlassen.
 
 5 Die geprüfte Verwaltungseinheit kann den Entscheid der Eidgenössischen Finanz-
 
-kontrolle beim Bundesrat anfechten.24
-6 ...25
+kontrolle beim Bundesrat anfechten.25
+6 ...26
 
-Art. 1326
-
-Zusammenarbeit mit andern Kontrollstellen
-
-1 Die Eidgenössische Finanzkontrolle tauscht ...27 mit der Parlamentarischen Verwal-
-
-tungskontrollstelle die Revisions- beziehungsweise Prüfungsprogramme aus und
-koordiniert ihre Tätigkeit mit diesen Stellen im direkten Verkehr.
-
+21
 22
 23
 24
 25
 26
-27
 
 6
 
+Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
+(AS 1999 1806 1809; BBl 1998 4703).
+Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
+(AS 1999 1806 1809; BBl 1998 4703).
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
 (AS 1995 836 840; BBl 1994 II 721).
 Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
@@ -411,32 +411,38 @@ Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 
 Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
 (AS 1999 1806 1809; BBl 1998 4703).
 Aufgehoben durch Ziff. I des BG vom 19. März 1999 (AS 1999 1806; BBl 1998 4703).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 836 840; BBl 1994 II 721).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 614.0
 
 Bundesgesetz
 
+Art. 1327
+
+Zusammenarbeit mit andern Kontrollstellen
+
+1 Die Eidgenössische Finanzkontrolle tauscht ...28 mit der Parlamentarischen Verwal-
+
+tungskontrollstelle die Revisions- beziehungsweise Prüfungsprogramme aus und
+koordiniert ihre Tätigkeit mit diesen Stellen im direkten Verkehr.
 2 Nimmt die Eidgenössische Finanzkontrolle bei der Ausübung ihrer Aufsichtstätig-
 
 keit grundsätzliche Probleme im Finanzgebaren oder Mängel in der Organisation, der
-Verwaltungsführung oder in der Aufgabenerfüllung wahr, so bringt sie ihre Feststellungen je nach Problembereich der Eidgenössischen Finanzverwaltung, dem Eidgenössischen Personalamt, dem Bundesamt für Informatik oder dem Eidgenössischen Datenschutzbeauftragten zur Kenntnis. Stellt sie Lücken oder Mängel in der
-Gesetzgebung fest, so informiert sie das Bundesamt für Justiz. Die in der Sache betroffenen Verwaltungseinheiten erstatten der Eidgenössischen Finanzkontrolle Bericht über die von ihnen getroffenen Massnahmen.
-Art. 1428
+Verwaltungsführung oder in der Aufgabenerfüllung wahr, so bringt sie ihre Feststellungen je nach Problembereich der Eidgenössischen Finanzverwaltung, dem Eidgenössischen Personalamt, dem Bundesamt für Informatik und Telekommunikation29, dem Informatikstrategieorgan Bund (ISB)30 oder dem Eidgenössischen
+Datenschutz- und Öffentlichkeitsbeauftragten31 zur Kenntnis. Stellt sie Lücken oder
+Mängel in der Gesetzgebung fest, so informiert sie das Bundesamt für Justiz. Die in
+der Sache betroffenen Verwaltungseinheiten erstatten der Eidgenössischen Finanzkontrolle Bericht über die von ihnen getroffenen Massnahmen.
+Art. 1432
 
 Berichterstattung und Umsetzung
 
-Die Eidgenössische Finanzkontrolle verfasst über jede von ihr abgeschlossene
+1 Die
+
+Eidgenössische Finanzkontrolle verfasst über jede von ihr abgeschlossene
 Prüfung einen Bericht. Diesen und sämtliche dazugehörenden Akten einschliesslich
 der Stellungnahme der geprüften Stelle sowie einer Zusammenfassung stellt sie der
 Finanzdelegation der eidgenössischen Räte zu. Die Zusammenfassung stellt sie auch
 dem von den Prüfungsbefunden betroffenen Departementsvorsteher zu. Über länger
 dauernde Revisionen verfasst sie Zwischenberichte.
-
-1
 
 2 Nachdem die Finanzdelegation einen Prüfungsbericht der Eidgenössischen Finanz-
 
@@ -451,33 +457,44 @@ Revisionstätigkeit, über wichtige Feststellungen und Beurteilungen sowie über
 schen Finanzkontrolle zur Kenntnis gebrachten Revisionspendenzen die Beseitigung
 der entsprechenden Beanstandungen bezüglich Ordnungs- und Rechtmässigkeit und
 die Umsetzung der Anträge im Bereich der Wirtschaftlichkeitsprüfungen.
+27
+28
+29
+30
+31
+32
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 836 840; BBl 1994 II 721).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
+(AS 1999 1806 1809; BBl 1998 4703).
+
+7
+
+614.0
 Art. 15
+
+Finanzkontrolle
 
 Dienstlicher Verkehr
 
 1 Die Eidgenössische Finanzkontrolle verkehrt direkt mit den Finanzkommissionen
 
-und der Finanzdelegation der eidgenössischen Räte, dem Bundesrat, den Verwaltungseinheiten des Bundes, den eidgenössischen Gerichten sowie den der Finanzaufsicht unterstellten Organisationen und Personen ausserhalb der Bundesverwaltung.29
-2 Die Eidgenössische Finanzkontrolle bringt dem Vorsteher des Eidgenössischen Fi-
+und der Finanzdelegation der eidgenössischen Räte, dem Bundesrat, den Verwaltungseinheiten des Bundes, den eidgenössischen Gerichten sowie den der Finanzaufsicht unterstellten Organisationen und Personen ausserhalb der Bundesverwaltung.33
+2 Die
 
-nanzdepartementes30 alle Gegenstände zur Kenntnis, über die sie mit einem andern
+Eidgenössische Finanzkontrolle bringt dem Vorsteher des Eidgenössischen
+Finanzdepartementes34 alle Gegenstände zur Kenntnis, über die sie mit einem andern
 Departementsvorsteher, dem Bundeskanzler oder mit dem Bundesrat unmittelbar
 verkehrt.
-28
-29
-30
-
-Fassung gemäss Ziff. I des BG vom 19. März 1999, in Kraft seit 1. Sept. 1999
-(AS 1999 1806 1809; BBl 1998 4703).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 836 840; BBl 1994 II 721).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-7
-
-614.0
-
-Finanzkontrolle
 
 3 Stellt die Eidgenössische Finanzkontrolle besondere Vorkommnisse oder Mängel
 
@@ -485,29 +502,50 @@ von grundsätzlicher oder erheblicher finanzieller Bedeutung fest, unterrichtet 
 darüber nebst den Dienststellen den zuständigen Departementschef sowie den Vorsteher des Eidgenössischen Finanzdepartementes. Betreffen die festgestellten Mängel das Finanzgebaren von Dienststellen des Eidgenössischen Finanzdepartementes,
 ist der Bundespräsident beziehungsweise der Vizepräsident des Bundesrates in
 Kenntnis zu setzen. Gleichzeitig informiert sie die Finanzdelegation. Wenn sie es als
-zweckmässig erachtet, unterrichtet sie anstelle des zuständigen Departementsvorstehers den Bundesrat.31 32
+zweckmässig erachtet, unterrichtet sie anstelle des zuständigen Departementsvorstehers den Bundesrat.35 36
 
 IV. Verhältnis zu den Kantonen
 Art. 16
 
 Umfang der Bundesaufsicht
 
-1 Die
+1 Die Eidgenössische Finanzkontrolle führt im Rahmen ihrer Befugnisse bei den
 
-Eidgenössische Finanzkontrolle führt im Rahmen ihrer Befugnisse bei den
 Kantonen, die vom Bund finanzielle Zuwendungen (Beiträge, Darlehen, Vorschüsse)
 erhalten, Prüfungen über die Verwendung der Bundesleistungen durch, soweit ein
 Bundesgesetz oder ein Bundesbeschluss diese Kontrolle vorsieht.
-
 2 In den übrigen Fällen kann die Eidgenössische Finanzkontrolle im Einvernehmen
 
 mit der Kantonsregierung die Verwendung von Bundesleistungen überprüfen.
-3 Die Eidgenössische Finanzkontrolle arbeitet in der Regel mit den kantonalen Fi-
+3 Die
 
-nanzkontrollorganen zusammen; sie kann ihnen bestimmte Prüfungsaufgaben übertragen.
+Eidgenössische Finanzkontrolle arbeitet in der Regel mit den kantonalen
+Finanzkontrollorganen zusammen; sie kann ihnen bestimmte Prüfungsaufgaben
+übertragen.
+
 4 Die zuständigen Verwaltungsstellen der Kantone gewähren der Eidgenössischen
 
 Finanzkontrolle jede Unterstützung bei der Durchführung ihrer Aufgabe.
+
+33
+34
+35
+36
+
+8
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 836 840; BBl 1994 II 721).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Dritter und vierter Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit
+1. Sept. 1999 (AS 1999 1806 1809; BBl 1998 4703).
+Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Jan. 1994
+(AS 1994 20 21; BBl 1992 V 857 861).
+
+614.0
+
+Bundesgesetz
+
 Art. 17
 
 Verfahren
@@ -518,74 +556,40 @@ nach Artikel 16 Absatz 1 bei den Kantonen oder bei den von ihnen eingesetzten
 Stellen Mängel fest, so gelangt sie an die zuständige Dienststelle des Bundes. Diese
 behandelt die Sache abschliessend mit den kantonalen Organen. Im Verhältnis zwischen der Dienststelle des Bundes und der Eidgenössischen Finanzkontrolle sind die
 Vorschriften über das Verfahren bei Beanstandungen (Art. 12) sinngemäss anwendbar.
-2 Stellt die Eidgenössische Finanzkontrolle im Sinne von Artikel 16 Absatz 2 Mängel
-fest, so gibt sie davon zugleich der Kantonsregierung und der in der Sache zuständigen Dienststelle des Bundes Kenntnis und stellt die erforderlichen Anträge.
-
-31
-32
-
-8
-
-Dritter und vierter Satz eingefügt durch Ziff. I des BG vom 19. März 1999, in Kraft seit
-1. Sept. 1999 (AS 1999 1806 1809; BBl 1998 4703).
-Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Jan. 1994
-(AS 1994 20 21; BBl 1992 V 857 861).
-
-614.0
-
-Bundesgesetz
+2 Stellt die Eidgenössische Finanzkontrolle im Sinne von Artikel 16 Absatz 2 Mängel fest, so gibt sie davon zugleich der Kantonsregierung und der in der Sache
+zuständigen Dienststelle des Bundes Kenntnis und stellt die erforderlichen Anträge.
 
 V. Sekretariat der Finanzkommissionen und der
 Finanzdelegation der eidgenössischen Räte
 Art. 18
 
-...33
+...37
 
 1 Der Sekretär der Finanzkommissionen und der Finanzdelegation der eidgenössi-
 
 schen Räte leitet das gemeinsame Sekretariat nach Massgabe der Bestimmungen der
-Artikel 48-50 des Geschäftsverkehrsgesetzes vom 23. März 196234. Zu diesem
+Artikel 48-50 des Geschäftsverkehrsgesetzes vom 23. März 196238. Zu diesem
 Zwecke stehen ihm für die Beschaffung der Dokumentation, das Einholen von
 Auskünften, die Akteneinsichtnahme und die Beanspruchung der Amtshilfe die gleichen Befugnisse zu wie der Eidgenössischen Finanzkontrolle. Er sorgt für die Verbindung zwischen den Finanzkommissionen und der Finanzdelegation einerseits, der
 Eidgenössischen Finanzkontrolle und den der Finanzaufsicht unterstehenden Behörden und Amtsstellen andererseits.
-2
+2 Die Wahl des Sekretärs durch die Verwaltungsdelegation der Bundesversammlung
 
-Die Wahl des Sekretärs durch die Verwaltungsdelegation der Bundesversammlung
 bedarf der Bestätigung durch die Finanzdelegation. Das Sekretariat ist administrativ
 den Parlamentsdiensten beigeordnet, die ihm das nötige Personal zur Verfügung
-stellen.35
-2bis
-
-Die besonderen Beziehungen zwischen der Finanzdelegation, den Finanzkommissionen und ihres Sekretariates einerseits und der Eidgenössischen Finanzkontrolle
-andererseits werden im Reglement vom 8. November 198536 der eidgenössischen
-Räte für die Finanzkommissionen und die Finanzdelegation geregelt.37
+stellen.39
+2bis Die besonderen Beziehungen zwischen der Finanzdelegation, den Finanzkommissionen und ihres Sekretariates einerseits und der Eidgenössischen Finanzkontrolle andererseits werden im Reglement vom 8. November 198540 der eidgenössischen
+Räte für die Finanzkommissionen und die Finanzdelegation geregelt.41
 3 Die
 
-Finanzkommissionen und die Finanzdelegation ordnen im übrigen die Geschäftsführung des Sekretariates in ihrem Reglement.
+Finanzkommissionen und die Finanzdelegation ordnen im übrigen die
+Geschäftsführung des Sekretariates in ihrem Reglement.
 
-VI. Schlussbestimmungen
-Art. 19
-
-Sonderregelungen
-
-1 Der Finanzaufsicht durch die Eidgenössische Finanzkontrolle unterstehen nicht:
-
-33
-34
-
-35
-36
 37
 38
 
-a.
-
-die Schweizerische Nationalbank;
-
-b.
-
-die Schweizerische Unfallversicherungsanstalt (SUVA), ausgenommen die
-Militärversicherung, sofern deren Führung der SUVA übertragen wird.38
+39
+40
+41
 
 Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 836; BBl 1994 II 721).
 SR 171.11. Dieses Gesetz wird mit Ausnahme von Art. 8septies durch Anhang Ziff. I 3 des
@@ -596,21 +600,35 @@ Fassung gemäss Anhang Ziff. 8 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 20
 SR 171.126
 Eingefügt durch Anhang Ziff. 8 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 273 277; BBl 1999 4809 5979).
-Fassung gemäss Ziff. I 3 des BG vom 18. März 2005 über die Übertragung der Führung
-der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
-(AS 2005 2881 2883; BBl 2004 2851).
 
 9
 
 614.0
-2 Weitere
 
 Finanzkontrolle
+
+VI. Schlussbestimmungen
+Art. 19
+
+Sonderregelungen
+
+1 Der Finanzaufsicht durch die Eidgenössische Finanzkontrolle unterstehen nicht:
+
+a.
+
+die Schweizerische Nationalbank;
+
+b.
+
+die Schweizerische Unfallversicherungsanstalt (SUVA), ausgenommen die
+Militärversicherung, sofern deren Führung der SUVA übertragen wird.42
+
+2 Weitere
 
 Sonderregelungen bedürfen einer ausdrücklichen gesetzlichen Bestim-
 
 mung.
-Art. 2039
+Art. 2043
 Art. 21
 
 Ausführungsvorschriften
@@ -623,15 +641,20 @@ Inkrafttreten, Aufhebung bisherigen Rechtes
 1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 2 Auf den gleichen Zeitpunkt wird das Regulativ für die eidgenössische Finanzkon-
 
-trolle (genehmigt von der Bundesversammlung am 2. April 192740) aufgehoben.
-Datum des Inkrafttretens: 1. Januar 196841
+trolle (genehmigt von der Bundesversammlung am 2. April 192744) aufgehoben.
+Datum des Inkrafttretens: 1. Januar 196845
 
-39
-40
-41
+42
+
+43
+44
+45
 
 10
 
+Fassung gemäss Ziff. I 3 des BG vom 18. März 2005 über die Übertragung der Führung
+der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
+(AS 2005 2881 2883; BBl 2004 2851).
 Aufgehoben durch Ziff. II des BG vom 22. Juni 1990 (AS 1990 1642; BBl 1986 II 1381
 III 196).
 [BS 6 21]
