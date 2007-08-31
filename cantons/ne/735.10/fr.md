@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53563/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/53565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -711,26 +711,26 @@ Teneur selon L du 20 mars 1972
 
 735.10
 TITRE VII
-De la police de sûreté et du passage libre des routes
-Art. 72 à 81 55)
+Du passage libre des routes55)
+Art. 72 à 81 56)
 Art. 82 On ne peut enrayer sur les routes et chemins vicinaux qu'avec le
 sabot, à moins qu'il n'y ait de la neige ou de la glace: alors seulement les
 chaînes et les griffes sont tolérées.
-Art. 83 56)
+Art. 83 57)
 Art. 84 Nul ne peut lasser traîner sur les routes cantonales, même en hiver,
 des chaînes, des limonières, mener des bois en traîne, des arbres, des
 branches ou tous autres objets qui nuisent aux voies publiques.
-Art. 8557) Le chablage est entièrement interdit sur toutes les routes, à moins
+Art. 8558) Le chablage est entièrement interdit sur toutes les routes, à moins
 de permission spéciale des autorités.
-Art. 86 et 87 58)
+Art. 86 et 87 59)
 
 TITRE VIII
 Dispositions pénales
-Art. 8859) Tous les agents relevant du département, quelles que soient leurs
+Art. 8860) Tous les agents relevant du département, quelles que soient leurs
 fonctions, sont spécialement chargés de veiller avec soin à l'entière exécution
 des dispositions prescrites aux titres VI et VII de la présente loi, pour la
 conservation et la police des routes et chemins.
-Art. 8960) 1Chaque fois que ces agents auront constaté une contravention
+Art. 8961) 1Chaque fois que ces agents auront constaté une contravention
 résultant d'une infraction aux règles prescrites dans les articles 41 à 70 de la
 présente loi, ou la non-observation des mesures qui y sont déterminées, ils
 sont tenus d'en faire l'objet d'un rapport adressé à leur supérieur immédiat.
@@ -738,90 +738,93 @@ sont tenus d'en faire l'objet d'un rapport adressé à leur supérieur immédiat
 
 Ils feront rapport au ministère public, lorsqu'il s'agira de contraventions au titre
 VII de la présente loi.
-Art. 9061) Le département, auquel les rapports mentionnés au premier alinéa
+Art. 9062) Le département, auquel les rapports mentionnés au premier alinéa
 de l'article 89 seront transmis par l'ingénieur en chef, pourvoira dans les limites
 fixées au titre VI, à l'exécution de tous les travaux nécessaires à la
 conservation des routes.
-Art. 9162) A cet effet, il adressera immédiatement aux communes ou aux
-particuliers, qui seront en contravention aux articles précités, l'ordre d'exécuter
+
 55)
 
-Abrogés par L du 1er octobre 1968
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 Abrogés par L du 1er octobre 1968
 57)
-Teneur selon L du 20 mars 1972
-58)
 Abrogés par L du 1er octobre 1968
+58)
+Teneur selon L du 20 mars 1972
 59)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Abrogés par L du 1er octobre 1968
 60)
-Teneur selon L du 20 mars 1972
-61)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-62)
+61)
 Teneur selon L du 20 mars 1972
+62)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 56)
 
 13
 
 735.10
+Art. 9163) A cet effet, il adressera immédiatement aux communes ou aux
+particuliers, qui seront en contravention aux articles précités, l'ordre d'exécuter
 les travaux nécessaires et prévus par la présente loi, dans un délai dont la
 durée sera en rapport avec la nature et l'importance de ces travaux.
-Art. 9263) Ce délai expiré et sauf recours au Tribunal administratif, il fait
+Art. 9264) Ce délai expiré et sauf recours au Tribunal administratif, il fait
 exécuter les travaux ou les réparations aux frais des communes et des
 particuliers; dans le cas où le retard causé par la non-exécution de l'ordre reçu
 donnerait ouverture à une action en dommages-intérêts, soit de la part de
 l'Etat, soit de la part des particuliers, les tribunaux en connaîtront et statueront.
-Art. 9364) Seront punis d'une amende de 5 à 40 francs tous ceux qui
+Art. 9365) Seront punis d'une amende de 5 à 40 francs tous ceux qui
 contreviendront aux règles fixées dans les titres VI et VII de la présente loi.
-Art. 9465) En cas de récidive dans les douze mois ou d'infraction grave, la
+Art. 9466) En cas de récidive dans les douze mois ou d'infraction grave, la
 peine sera l'amende jusqu'à 40.000 francs.
 Art. 95 La peine à l'amende déterminée dans les deux articles précédents est
 indépendante de l'action qui pourrait être ouverte contre l'auteur de la
 contravention, en réparation des dommages causés soit à l'Etat, soit à des
 particuliers.
-Art. 96 à 98 66)
-Art. 9967) Les agents dépendant du département, les gendarmes et gardeschampêtres, sont spécialement chargés de pourvoir, par des rapports d'office,
+Art. 96 à 98 67)
+Art. 9968) Les agents dépendant du département, les gendarmes et gardeschampêtres, sont spécialement chargés de pourvoir, par des rapports d'office,
 à la répression des contraventions prévues dans les articles 71 à 85 de la
 présente loi.
-Art. 10068) Toutes les difficultés résultant des dispositions prévues par la
+Art. 10069) Toutes les difficultés résultant des dispositions prévues par la
 présente loi et qui s'élèveraient entre les communes et les particuliers seront
 soumises au département. L'article 34, alinéa 2, de la loi sur l'organisation du
 Conseil d'Etat est réservé.
-Art. 10169) L'attribution de 3% du produit de la taxe des véhicules
+Art. 10170) L'attribution de 3% du produit de la taxe des véhicules
 automobiles, des remorques et des bateaux au "fonds des routes
 communales", prévue à l'article 35a, est réduite à 1,5% durant l'année 2007.
 
 63)
 
+Teneur selon L du 20 mars 1972
 Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII
 356)
-64)
-Teneur selon L du 18 novembre 1929
 65)
+Teneur selon L du 18 novembre 1929
+66)
 Teneur selon L du 20 novembre 1940 avec effet au 1er janvier 1942 et L du 31 octobre 2006
 (FO 2006 N° 85)
-66)
-Abrogés par L du 1er octobre 1968
 67)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Abrogés par L du 1er octobre 1968
 68)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+69)
 Teneur selon L du 20 mars 1972, L du 27 juin 1979 avec effet au 1er juillet 1980 (RLN VII
 356) et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-69)
+70)
 Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
+64)
 
 14
 
 735.10
 Dispositions transitoires
 a) La présente loi entre en vigueur dès le jour de sa promulgation;
-b) 70)
+b) 71)
 c) les lois ou arrêtés contraires à la présente loi sont abrogés.
 
 Loi promulguée par arrêté du Conseil d'Etat, du 17 septembre 1849.
 
-70)
+71)
 
 Sans objet
 
