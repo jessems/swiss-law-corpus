@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070801-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er août 2007)
+du 4 avril 2007 (Etat le 1er septembre 2007)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -778,9 +778,10 @@ brut
 
 —.10
 
-Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du 6
-juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du 30
-juin 2007 (RO 2007 3415) et du 24 juillet 2007 (RO 2007 3721).
+Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
+6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
+30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721) et du 31 août 2007
+(RO 2007 4311).
 RS 632.10 annexe
 
 11
@@ -1182,7 +1183,7 @@ exempt
 2.—
 1.85
 —.50
-1.––
+exempt
 
 —.60
 
@@ -1264,7 +1265,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-3.50
+2.50
 
 20.—
 20.—
@@ -1533,7 +1534,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-8.40
+7.20
 
 10.—
 10.—
