@@ -4,8 +4,8 @@ sr: "811.112.246"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/651"
 title: "Verordnung des EDI vom 17. Oktober 2005 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20051101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells für die ersten vier Studienjahre
 an der medizinischen Fakultät der Universität Basel
-vom 17. Oktober 2005 (Stand am 1. November 2005)
+vom 17. Oktober 2005 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -225,14 +225,14 @@ SR 811.112.2
 3
 
 811.112.246
-Art. 8
+Art. 84
 
 Medizinalpersonen
 
 Kreditpunktesystem
 
 Die Leistungen der Studierenden werden mit einem Kreditpunktesystem bewertet,
-das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte ist gesamtschweizerisch abgestimmt.
+das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 Art. 9
 
 Examinatorinnen und Examinatoren, Bewertung
@@ -275,19 +275,22 @@ die eine oder mehrere Beurteilungen eines Studienjahres nicht
 bestanden haben, müssen nur die nicht bestandenen Beurteilungen mit allen darin
 enthaltenen Teilen wiederholen.
 
-3 Die Fakultät bietet vor Beginn des nächstfolgenden Studienjahres die Möglichkeit
-
-an, die nicht bestandenen Beurteilungen des jeweiligen vorangegangenen Studienjahres zu wiederholen. Diese Möglichkeit steht auch Studierenden offen, die Beurteilungen während des Studienjahres oder am Ende des Studienjahres aus wichtigen
-Gründen nicht antreten konnten oder unterbrechen mussten.
+4
 
 4
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4329).
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die
 ersten vier Studienjahre an der medizinischen Fakultät der Universität Basel
 
-Art. 12
-
 811.112.246
+
+3 Die Fakultät bietet vor Beginn des nächstfolgenden Studienjahres die Möglichkeit
+
+an, die nicht bestandenen Beurteilungen des jeweiligen vorangegangenen Studienjahres zu wiederholen. Diese Möglichkeit steht auch Studierenden offen, die Beurteilungen während des Studienjahres oder am Ende des Studienjahres aus wichtigen
+Gründen nicht antreten konnten oder unterbrechen mussten.
+Art. 12
 
 Endgültiger Ausschluss
 
@@ -336,17 +339,10 @@ Art. 14
 Entschädigung für Freipraktizierende
 
 Frei praktizierende Ärztinnen und Ärzte erhalten auf die Entschädigungsansätze, die
-in den Artikeln 7 und 11 der Verordnung vom 12. November 19844 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt
+in den Artikeln 7 und 11 der Verordnung vom 12. November 19845 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt
 sind, einen Zuschlag von 200 Prozent.
 
-5. Abschnitt: Auswertung des Modells und Berichterstattung
-Art. 15
-1 Die Erfahrungen mit dem Modell sind laufend auszuwerten.
-2 Die Fakultät erstattet dem Leitenden Ausschuss jährlich Bericht über die mit dem
-
-Modell gemachten Erfahrungen.
-
-4
+5
 
 SR 811.112.11
 
@@ -356,12 +352,19 @@ SR 811.112.11
 
 Medizinalpersonen
 
+5. Abschnitt: Auswertung des Modells und Berichterstattung
+Art. 15
+1 Die Erfahrungen mit dem Modell sind laufend auszuwerten.
+2 Die Fakultät erstattet dem Leitenden Ausschuss jährlich Bericht über die mit dem
+
+Modell gemachten Erfahrungen.
+
 6. Abschnitt: Schlussbestimmungen
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 4. Oktober 20015 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Basel
+Die Verordnung vom 4. Oktober 20016 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Basel
 wird aufgehoben.
 Art. 17
 
@@ -400,7 +403,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2005 in Kraft.
 
-5
+6
 
 6
 

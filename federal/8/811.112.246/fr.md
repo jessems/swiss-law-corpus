@@ -4,8 +4,8 @@ sr: "811.112.246"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/651"
 title: "Ordonnance du DFI du 17 octobre 2005 concernant l'expérimentation d'un modèle spécial d'enseignement et d'examens pour les quatre premières années d'études à la Faculté de médecine de l'Université de Bâle"
 lang: "fr"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20051101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI
 concernant l’expérimentation d’un modèle spécial d’enseignement
 et d’examens pour les quatre premières années d’études à la Faculté
 de médecine de l’Université de Bâle
-du 17 octobre 2005 (Etat le 1er novembre 2005)
+du 17 octobre 2005 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -229,15 +229,14 @@ RS 811.112.2
 3
 
 811.112.246
-Art. 8
+Art. 84
 
 Professions sanitaires
 
 Système de crédits d’études
 
-Les prestations des étudiants sont évaluées au moyen d’un système de crédits qui
-correspond au système européen d’unités capitalisables transférables (ECTS). La
-valeur des crédits d’études est harmonisée à l’échelle nationale.
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle nationale.
 Art. 9
 
 Examinateurs, notation
@@ -280,7 +279,19 @@ possibilité de répéter les évaluations non réussies de l’année d’étud
 Elle offre également cette possibilité aux étudiants que des motifs importants ont
 empêchés de passer ou de terminer ces évaluations au cours ou au terme de l’année
 d’études.
+
+4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4329).
+
+Expérimentation d’un modèle spécial d’enseignement et d’examens
+à la Faculté de médecine de l’Université de Bâle
+
 Art. 12
+
+811.112.246
 
 Exclusion définitive
 
@@ -289,11 +300,6 @@ des professions médicales (cursus selon un autre modèle ou cursus traditionnel
 autres facultés) qui correspond, pour l’essentiel, au contrôle des prestations auquel le
 candidat a échoué.
 
-4
-
-Expérimentation d’un modèle spécial d’enseignement et d’examens
-à la Faculté de médecine de l’Université de Bâle
-
 Section 4
 
 Taxes et indemnités
@@ -301,8 +307,6 @@ Taxes et indemnités
 Art. 13
 
 Taxes
-
-811.112.246
 
 1 Les taxes suivantes sont prélevées pour les contrôles de prestations:
 
@@ -339,7 +343,7 @@ Art. 14
 Indemnité des praticiens libéraux
 
 Les médecins praticiens libéraux reçoivent un supplément de 200 % sur les indemnités fixées aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et
-indemnités relatives aux examens fédéraux des professions médicales4.
+indemnités relatives aux examens fédéraux des professions médicales5.
 
 Section 5
 
@@ -354,6 +358,16 @@ nu.
 faculté rédige chaque année, à l’intention du comité directeur, un rapport
 concernant les expériences faites avec le modèle.
 
+5
+
+RS 811.112.11
+
+5
+
+811.112.246
+
+Professions sanitaires
+
 Section 6
 
 Dispositions finales
@@ -363,21 +377,9 @@ Art. 16
 Abrogation du droit en vigueur
 
 L’ordonnance du 4 octobre 2001 concernant l’expérimentation d’un modèle spécial
-d’enseignement et d’examens pour la Faculté de médecine de l’Université de Bâle5
+d’enseignement et d’examens pour la Faculté de médecine de l’Université de Bâle6
 est abrogée.
-
-4
-5
-
-RS 811.112.11
-[RO 2001 2558, 2004 4483 art. 16]
-
-5
-
-811.112.246
 Art. 17
-
-Professions sanitaires
 
 Dispositions transitoires
 
@@ -417,3 +419,7 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er novembre 2005.
 
 6
+
+6
+
+[RO 2001 2558, 2004 4483 art. 16]
