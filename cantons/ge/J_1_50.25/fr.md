@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.25"
 title: "Arrêté étendant le champ d'application des conventions collectives de travail pour les métiers de la métallurgie du bâtiment, conclues à Genève le 9 juin 2006"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/172825/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/172827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31179"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Arrêté étendant le champ d'application des
 conventions collectives de travail pour les
 métiers de la métallurgie du bâtiment, conclues à
 Genève le 9 juin 2006
+(ArCCT-MMB)
 
 J 1 50.25
 
@@ -40,31 +41,31 @@ Art. 3
 Les clauses étendues s'appliquent aux rapports de travail entre
 d'une part :
 tous les employeurs, les entreprises, les secteurs et parties d'entreprises, qui exécutent des travaux dans les métiers suivants :
-– installations électriques, soit :
-– la construction, la pose et la maintenance de tableaux électriques;
-– la pose de luminaires;
-– la pose et la maintenance d'installations de systèmes d'alarme.
-– chauffage et ventilation, climatisation et isolation, soit :
-– la construction, la pose et la maintenance technique d'installations frigorifiques et thermiques;
-– la construction et la pose de tuyauteries industrielles;
-– la construction, la pose et la maintenance technique de brûleurs et citernes.
-– ferblanterie et installations sanitaires, soit :
-– la construction et la pose de conduites de distribution de fluides;
-– la pose d'installations de protection incendie à eau sous pression.
-– serrurerie, constructions métalliques, soit :
-– la construction et la pose de façades métalliques et de charpentes métalliques;
-– la construction et la pose d'éléments de sécurité métalliques;
-– la construction et la pose de stores métalliques;
-– la construction et la pose de parois et faux-plafonds métalliques;
-– la menuiserie métallique.
+- installations électriques, soit :
+- la construction, la pose et la maintenance de tableaux électriques;
+- la pose de luminaires;
+- la pose et la maintenance d'installations de systèmes d'alarme;
+- chauffage et ventilation, climatisation et isolation, soit :
+- la construction, la pose et la maintenance technique d'installations frigorifiques et thermiques;
+- la construction et la pose de tuyauteries industrielles;
+- la construction, la pose et la maintenance technique de brûleurs et citernes;
+- ferblanterie et installations sanitaires, soit :
+- la construction et la pose de conduites de distribution de fluides;
+- la pose d'installations de protection incendie à eau sous pression;
+- serrurerie, constructions métalliques, soit :
+- la construction et la pose de façades métalliques et de charpentes métalliques;
+- la construction et la pose d'éléments de sécurité métalliques;
+- la construction et la pose de stores métalliques;
+- la construction et la pose de parois et faux-plafonds métalliques;
+- la menuiserie métallique;
 ayant leur siège, une succursale ou un établissement dans le canton de Genève;
 d'autre part :
 l'ensemble du personnel d'exploitation travaillant dans les ateliers ou sur les chantiers des entreprises ou secteurs d'entreprises mentionnés ci-dessus, à l'exception des apprentis, et ce
 quels que soient le mode de rémunération et la qualification professionnelle de ce personnel.
 Art. 4
-Les dispositions étendues des CCT relatives aux conditions minimales de travail et de salaire, au sens de l'article 2 alinéa 1 er de la Loi fédérale sur les travailleurs détachés (Ldét – RS
-823.20) et des articles 1er et 2 de son ordonnance (Odét – 823.201), ainsi que les articles 6.04, 7.01 et 7.02 CCT sont également applicables aux employeurs ayant leur siège en
-Suisse, mais à l'extérieur de Genève, ainsi qu'à leurs employés, pour autant qu'ils exécutent un travail dans le canton de Genève. La commission paritaire des CCT de la métallurgie du
+Les dispositions étendues des CCT relatives aux conditions minimales de travail et de salaire, au sens de l'article 2 alinéa 1 er de la Loi fédérale sur les travailleurs détachés (Ldét - RS
+823.20) et des articles 1er et 2 de son ordonnance (Odét - 823.201), ainsi que les articles 6.04, 7.01 et 7.02 CCT sont également applicables aux employeurs ayant leur siège en Suisse,
+mais à l'extérieur de Genève, ainsi qu'à leurs employés, pour autant qu'ils exécutent un travail dans le canton de Genève. La commission paritaire des CCT de la métallurgie du
 bâtiment est compétente pour effectuer le contrôle de ces dispositions étendues.
 Art. 5
 Chaque année, les comptes annuels détaillés ainsi que le budget pour le prochain exercice seront présentés à l'Office cantonal de l'inspection et des relations du travail au sujet de la
@@ -76,6 +77,69 @@ porte effet jusqu'au 31 décembre 2009.
 2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l'économie le 6 novembre 2006.
 
+Arrêté étendant le champ d'application de diverses modifications aux conventions collectives de travail pour les métiers de la métallurgie du bâtiment conclues à Genève le 9 juin 2006
+du 25 juillet 2007 (1)
+(Entrée en vigueur : 1 er septembre 2007)
+
+LE CONSEIL D'ÉTAT,
+vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l'inspection et les relations du travail, du 12 mars 2004;
+vu son arrêté du 18 octobre 2006 étendant le champ d'application des conventions collectives de travail de la métallurgie du bâtiment en portant extension de diverses modifications
+apportées aux conventions précitées;
+vu la requête présentée le 29 mai 2007 par la conférence paritaire de la métallurgie du bâtiment, Genève, au nom des parties contractantes, et sollicitant l'extension du champ
+d'application de diverses modifications auxdites conventions;
+vu la publication de la requête dans la Feuille d'avis officielle du canton de Genève N o 65 du 11 juin 2007, publication signalée dans la Feuille officielle suisse du commerce N o 114 du
+15 juin 2007;
+considérant qu'aucune opposition n'a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de la solidarité et de l'emploi,
+arrête :
+Art. 1
+Le champ d'application des clauses reproduites en annexe, qui modifient les conventions collectives de travail de la métallurgie du bâtiment est étendu, à l'exception des passages
+imprimés en caractères italiques.
+Art. 2
+Le présent arrêté s'applique à tout le territoire du canton de Genève.
+
+Art. 3
+Les clauses étendues s'appliquent aux rapports de travail entre
+d'une part :
+tous les employeurs, les entreprises, les secteurs et parties d'entreprises, qui exécutent des travaux dans les métiers suivants :
+- installations électriques, soit :
+- la construction, la pose et la maintenance de tableaux électriques;
+- la pose de luminaires;
+- la pose et la maintenance d'installations de systèmes d'alarme;
+- chauffage et ventilation, climatisation et isolation, soit :
+- la construction, la pose et la maintenance technique d'installations frigorifiques et thermiques;
+- la construction et la pose de tuyauteries industrielles;
+- la construction, la pose et la maintenance technique de brûleurs et citernes;
+- ferblanterie et installations sanitaires, soit :
+- la construction et la pose de conduites de distribution de fluides;
+- la pose d'installations de protection incendie à eau sous pression;
+- serrurerie, constructions métalliques, soit :
+- la construction et la pose de façades métalliques et de charpentes métalliques;
+- la construction et la pose d'éléments de sécurité métalliques;
+- la construction et la pose de stores métalliques;
+- la construction et la pose de parois et faux-plafonds métalliques;
+- la menuiserie métallique;
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+d'autre part :
+l'ensemble du personnel d'exploitation travaillant dans les ateliers ou sur les chantiers des entreprises ou secteurs d'entreprises mentionnés ci-dessus, à l'exception des apprentis, et ce
+quels que soient le mode de rémunération et la qualification professionnelle de ce personnel.
+Art. 4
+Les dispositions étendues de l'avenant reproduit en annexe, relatives aux conditions minimales de travail et de salaire, au sens de l'article 2, alinéa 1, de la Loi fédérale sur les
+travailleurs détachés (Ldét - RS 823.20), et des articles 1, 2 et 8a de son ordonnance (Odét - 823.201), ainsi que les articles 6.04, 7.01 et 7.02 de la CCT sont également applicables
+aux employeurs ayant leur siège en Suisse, mais à l'extérieur de Genève, ainsi qu'à leurs employés, pour autant qu'ils exécutent un travail dans le canton de Genève. La commission
+paritaire des CCT de la métallurgie du bâtiment est compétente pour effectuer le contrôle de ces dispositions étendues.
+Art. 5
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l'Office cantonal de l'inspection et des relations du travail au sujet de la
+contribution aux frais d'exécution de la convention collective de travail (article 6.04). Ces comptes doivent être complétés par le rapport d'une institution de révision reconnue. L'office
+susmentionné peut en outre requérir la consultation d'autres pièces et demander des renseignements complémentaires.
+Art. 6
+1 Après approbation par le Département fédéral de l'économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d'avis officielle. Il
+porte effet jusqu'au 31 décembre 2009.
+2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l'économie le 20 août 2007.
+
 RSG
 
 Intitulé
@@ -85,9 +149,15 @@ J 1 50.25
 Arrêté étendant le champ d’application des conventions collectives de travail pour les métiers de la
 métallurgie du bâtiment conclues à Genève le 9 juin 2006
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+Modifications :
+1. arrêté étendant le champ d’application de diverses modifications aux conventions collectives de travail pour les métiers de la métallurgie du bâtiment conclues à
+Genève le 9 juin 200625.07.2007
+01.09.2007
+—
+A venir
+—
+57
+1.
 
 Date
 d'adoption
