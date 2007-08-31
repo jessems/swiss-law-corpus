@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56066/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/56068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des remorques et des bateaux
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -64,7 +64,7 @@ pour ses déplacements.
 L'exonération est subordonnée aux conditions suivantes:
 a) le bénéficiaire doit produire une attestation de la Caisse cantonale
 neuchâteloise de compensation (secrétariat AI);
-
+b) le véhicule est immatriculé au nom de l'invalide ou du handicapé luimême.
 RLN XVI 588
 1)
 Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1er janvier 1996, L du 4
@@ -74,7 +74,6 @@ mai 2005
 1
 
 761.20
-b) le véhicule est immatriculé au nom de l'invalide ou du handicapé luimême.
 L'exonération ne s'applique qu'à un seul véhicule par bénéficiaire.
 2
 
@@ -149,26 +148,28 @@ Fr. 158. − +
 
 1.2.
 
+Poids × Cylindrée
+13450
+
+Minibus, voitures de livraison, voitures automobiles
+légères servant d'habitation ou dont la carrosserie sert de
+local:
+– jusqu'à 500 kg de poids total ...........................................
+– supplément pour chaque tranche entière ou entamée
+
 2)
 3)
 4)
 
 2
 
-Poids × Cylindrée
-13450
-
-Minibus, voitures de livraison, voitures automobiles
-légères servant d'habitation ou dont la carrosserie sert de
-
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 
+84.—
+
 761.20
-local:
-– jusqu'à 500 kg de poids total ...........................................
-– supplément pour chaque tranche entière ou entamée
 de 10 kg de poids total, jusqu'à 4000 kg de poids total,
 en plus ............................................................................
 – supplément pour chaque tranche entière ou entamée
@@ -176,7 +177,6 @@ de 10 kg de poids total, à partir de 4001 kg de poids
 total, en plus ....................................................................
 1.3.
 
-84.—
 1.68
 0.74
 
@@ -291,20 +291,25 @@ Monoaxes industriels ...........................................................
 Cyclomoteurs et véhicules assimilés ....................................
 
 16.—
-3
 
-761.20
 4.
 
 Véhicules agricoles
 
 4.1.
 4.2.
-4.3.
-4.4.
 
 Tracteurs ........................................................................
 Chariots à moteur ...........................................................
+
+109.—
+109.—
+3
+
+761.20
+4.3.
+4.4.
+
 Chariots de travail ...........................................................
 Monoaxes .......................................................................
 
@@ -364,8 +369,6 @@ Caravanes et semi-caravanes:
 5.5.
 
 109.—
-109.—
-109.—
 37.—
 
 123.—
@@ -411,7 +414,6 @@ genres .........................................................................
 Pour remorques de tous genre ............................................
 
 6.5.
-2
 
 203.—
 540.—
@@ -421,13 +423,11 @@ Pour remorques de tous genre ............................................
 674.—
 270.—
 
+2
+
 Le Conseil d'Etat fixe, en s'inspirant des dispositions du présent article, la taxe
 due pour les nouvelles catégories de véhicules automobiles qui viendraient à
 être mis en circulation sur la voie publique.
-
-4
-
-761.20
 c) Plaques de
 Art. 6 Lorsque des plaques de location et un permis à court terme sont
 location, permis
@@ -437,6 +437,9 @@ délivrés, conformément aux prescriptions fédérales sur la responsabilité c
 et l'assurance en matière de circulation routière, la taxe minimale correspond à
 la taxe mensuelle de la catégorie correspondante.
 
+4
+
+761.20
 d) Plaques
 interchangeables
 
@@ -504,15 +507,6 @@ chargé de délivrer les plaques de contrôle tout fait ayant pour conséquence
 d'entraîner l'assujettissement à la taxe ou à la perception d'une taxe plus
 élevée.
 
-5)
-6)
-
-Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
-Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-
-5
-
-761.20
 7. Sanctions
 administratives
 et pénales
@@ -521,14 +515,6 @@ Art. 157)
 
 1
 
-8. Répartition du
-produit de la
-taxe
-
-Art. 168) 1Les 3% du produit des taxes, y compris les droits supplémentaires
-perçus en vertu de l'article précédent, sont versés dans un fonds spécial
-dénommé "fonds des routes communales", géré par l'Etat.
-
 En cas d'infraction à l'article 14, le fautif est passible de l'amende.
 
 2
@@ -536,6 +522,24 @@ En cas d'infraction à l'article 14, le fautif est passible de l'amende.
 Il est redevable en outre de la taxe non acquittée et d'un droit supplémentaire
 égal au montant de cette taxe.
 
+5)
+6)
+7)
+
+Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
+Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+5
+
+761.20
+8. Répartition du
+produit de la
+taxe
+
+Art. 168) 1Les 3% du produit des taxes, y compris les droits supplémentaires
+perçus en vertu de l'article précédent, sont versés dans un fonds spécial
+dénommé "fonds des routes communales", géré par l'Etat.
 2
 
 Le solde est attribué à l'Etat et affecté à la couverture:
@@ -548,7 +552,7 @@ des emprunts de l'Etat et proportionnellement aux investissements routiers
 par rapport au total du bilan;
 c) des frais d'entretien du réseau routier et de la signalisation routière;
 d) des frais nets de fonctionnement des services des automobiles, des ponts
-et chaussées et de la police cantonale liés au trafic routier.
+et chaussées et de la police neuchâteloise liés au trafic routier.
 
 II Taxe sur les bateaux
 1. Assujettissement
@@ -585,38 +589,34 @@ Fr.
 entamé, en plus ......................................................................
 3. Bateaux à moteur
 – jusqu'à 6 kW ...........................................................................
+– supplément par kW entier ou entamé, jusqu'à 100 kW,
+en plus ....................................................................................
+– supplément par kW entier ou entamé, dès 101 kW, en plus ..
 
-7)
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-9)
-Teneur selon L du 26 mars 1996 (FO 1996 No 26)
-10)
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
 8)
-
-6
 
 10.—
 33.—
 8.—
 39.—
-
-761.20
-
-3. Perception
-
-– supplément par kW entier ou entamé, jusqu'à 100 kW,
-en plus ....................................................................................
-– supplément par kW entier ou entamé, dès 101 kW, en plus ..
-
 9.—
 11.—
 
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 20 février 2007 (RSN 561.1) avec
+effet au 1er septembre 2007
+9)
+Teneur selon L du 26 mars 1996 (FO 1996 No 26)
+10)
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
+
+6
+
+761.20
 4. Chalands, avec ou sans moteur
 – jusqu'à 10 tonnes de charge utile ...........................................
 – supplément par tonne entière ou entamée, en plus ...............
+
+3. Perception
 
 165.—
 2.—
@@ -689,6 +689,9 @@ La date de son entrée en vigueur est fixée avec effet au 1er janvier 1993.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
+Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
+janvier 1993.
+
 11)
 
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
@@ -700,9 +703,6 @@ Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
 7
 
 761.20
-Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
-janvier 1993.
-
 Disposition finale à la modification du 28 mars 199514)
 La date d'entrée en vigueur est fixée avec effet au 1er janvier 1996 à condition
 que le décret portant octroi d'un crédit de 47,8 millions de francs pour la
