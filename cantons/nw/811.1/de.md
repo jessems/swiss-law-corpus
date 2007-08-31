@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "811.1"
 title: "Gesetz über die Förderung der Wirtschaft"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/63930/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/63931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12218"
 format: "pdf"
 ---
@@ -38,6 +38,9 @@ Ziele
 1.
 
 die Entwicklungsvoraussetzungen und die Wettbewerbsfähigkeit der Wirtschaft zu verbessern;
+
+2.
+
 die Entwicklung bestehender und den Zuzug neuer Betriebe zu erleichtern;
 
 3.
@@ -285,6 +288,31 @@ Standortpromotion
 2 Der Kanton kann Beiträge an gemeinsame Standortpromotionen im Ausland für die Wirtschaftsstandorte
 Zentralschweiz und Schweiz gewähren.
 
+Art. 19a
+
+Flugplatz 6
+
+1 Der Kanton kann zur Sicherstellung eines zivilen Flugbetriebes auf dem Flugplatz Buochs:
+
+1.
+
+Beiträge und Darlehen an den Betrieb des Flugplatzes leisten;
+
+2.
+
+Beiträge und Darlehen an Investitionen für den Flugbetrieb leisten;
+
+3.
+
+Infrastrukturanlagen erwerben, veräussern, erstellen oder zur Verfügung stellen;
+
+4.
+
+Grundstücke erwerben, veräussern oder zur Verfügung stellen.
+
+2 Die Gewährung von Beiträgen an einen konzessionierten Regionalflugplatz oder eine Beteiligung sind
+ausgeschlossen.
+
 Art. 20
 
 Koordination der Wirtschaftsförderung
@@ -296,7 +324,6 @@ Art. 21
 Internationale Zusammenarbeit
 
 Der Kanton kann sich an Projekten zur internationalen Zusammenarbeit der Regionen beteiligen.
-
 Art. 22
 
 Finanzierung
@@ -386,12 +413,16 @@ SR 901.1
 
 3
 
-Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+A 1978, 816
 
 4
 
-A 1978, 816
+A 1995, 633
 
 5
 
-A 1995, 633
+Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft seit 1. Januar 2002
+
+6
+
+Fassung gemäss Landratsbeschluss vom 30. Mai 2007, A 2007, 887, 1463; in Kraft seit 1. September 2007
