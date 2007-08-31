@@ -4,8 +4,8 @@ sr: "811.112.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/513"
 title: "Ordinanza del 1° novembre 1999 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell'Università di Berna"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/513/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-513-20021001-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/513/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-513-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Ordinanza
 concernente la sperimentazione di un modulo speciale
 di insegnamento e di esame presso la Facoltà di medicina
 dell’Università di Berna
-del 1° novembre 1999 (Stato 26 novembre 2002)
+del 1° novembre 1999 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
-visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami federali per le professioni mediche (OPMed),
+visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
+federali per le professioni mediche (OPMed),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -34,9 +35,10 @@ Campo d’applicazione
 
 anno di studio e agli studenti di medicina dentaria del primo e del secondo anno di
 studio.
-2 Fatte salve le deroghe della presente ordinanza, si applicano le disposizioni del-
+2 Fatte
 
-l’OPMed nonché dell’ordinanza del 19 novembre 19802 sugli esami dei medici.
+salve le deroghe della presente ordinanza, si applicano le disposizioni
+dell’OPMed nonché dell’ordinanza del 19 novembre 19802 sugli esami dei medici.
 
 Sezione 2: Contenuti dell’insegnamento e valutazione
 Art. 3
@@ -45,8 +47,8 @@ Programmi di insegnamento e oggetto della valutazione
 
 1 Il primo e il secondo anno di studio comprendono segnatamente le materie fisica,
 
-fisiologia, chimica, biochimica, biologia umana, biologia molecolare e cellulare, genetica, citologia, istologia, embriologia, anatomia, ecologia, medicina psicosociale,
-etica ed economia sanitaria.
+fisiologia, chimica, biochimica, biologia umana, biologia molecolare e cellulare,
+genetica, citologia, istologia, embriologia, anatomia, ecologia, medicina psicosociale, etica ed economia sanitaria.
 2 Il terzo anno di studio comprende oltre alle conoscenze e alle tecniche dei primi
 
 due anni di studio anche le materie fisiopatologia, farmacologia, tossicologia, immunologia, patologia generale, microbiologia, medicina psicosociale nonché tecniche cliniche nell’ambito dell’insegnamento di gruppo.
@@ -62,9 +64,9 @@ RS 811.112.2
 
 Professioni sanitarie
 
-3 La Facoltà può spostare singoli elementi del programma d’insegnamento in un al-
+3 La Facoltà può spostare singoli elementi del programma d’insegnamento in un
 
-tro anno di studio.
+altro anno di studio.
 Art. 4
 
 Ambiti di valutazione
@@ -94,10 +96,16 @@ Art. 5
 
 Sistema di crediti formativi
 
-1 Nei singoli ambiti di valutazione sono attributi punti di credito.
-2 Per ogni anno di studio si devono ottenere almeno 60 punti di credito per poter
-passare all’anno successivo.
+1 Le
 
+prestazioni degli studenti nei singoli ambiti di valutazione sono valutate
+mediante un sistema di crediti formativi che corrisponde al Sistema europeo di
+accumulazione e trasferimento dei crediti (ECTS). Il valore dei punti di credito e la
+valutazione delle prestazioni sono armonizzati a livello svizzero.3
+
+2 Per ogni anno di studio si devono ottenere almeno 60 punti di credito per poter
+
+passare all’anno successivo.
 Art. 6
 
 Comunicazione dei risultati degli esami
@@ -105,8 +113,9 @@ Comunicazione dei risultati degli esami
 1 La Facoltà comunica alla Giunta direttiva degli esami federali per le professioni
 
 mediche (Giunta direttiva) e al presidente locale i risultati degli esami.
-2 Il presidente locale comunica il risultato di ogni esame agli studenti a mezzo di decisione formale.
+2 Il presidente locale comunica il risultato di ogni esame agli studenti a mezzo di
 
+decisione formale.
 Art. 7
 
 Ripetizioni
@@ -124,14 +133,23 @@ Esclusione definitiva
 La bocciatura definitiva nel modulo speciale comporta l’esclusione definitiva da
 ogni ulteriore esame comparabile nelle professioni mediche (corso di studi secondo
 il modulo speciale o corso di studi tradizionale in medicina in altre facoltà).
+
+3
+
+2
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4313).
+
+Sperimentazione di un modulo speciale di insegnamento e di esame
+presso la Facoltà di medicina dell’Università di Berna
+
 Art. 9
+
+811.112.241
 
 Informazione agli studenti
 
 La Facoltà comunica per scritto agli studenti, all’inizio del pertinente anno di studio:
-
-2
-
 a.
 
 le modalità di valutazione utilizzate nei diversi;
@@ -139,11 +157,6 @@ le modalità di valutazione utilizzate nei diversi;
 b.
 
 la data delle singole prove d’esame;
-
-Sperimentazione di un modulo speciale di insegnamento e di esame
-presso la Facoltà di medicina dell’Università di Berna
-
-811.112.241
 
 c.
 
@@ -164,11 +177,13 @@ Tasse
 
 Per la valutazione degli studenti è prelevata per ogni anno di studio una tassa di 250
 franchi.
-Art. 10a3
+Art. 10a4
 
 Indennità per medici liberi professionisti
 
-I medici liberi professionisti ricevono un supplemento del 200 per cento sulle indennità disciplinate negli articoli 7 e 11 dell’ordinanza del 12 novembre 19844 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+I medici liberi professionisti ricevono un supplemento del 200 per cento sulle indennità disciplinate negli articoli 7 e 11 dell’ordinanza del 12 novembre 19845 che
+stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
+mediche.
 Art. 11
 
 Esaminatori; valutazione
@@ -177,13 +192,30 @@ Esaminatori; valutazione
 
 Essi sono nominati dalla Giunta direttiva su proposta delle Facoltà di medicina e di
 scienze naturali e filosofiche dell’Università di Berna.
-2 La Facoltà designa per anno di studio e ambito di valutazione un esaminatore responsabile e ne comunica il nome alla Giunta direttiva.
+2 La Facoltà designa per anno di studio e ambito di valutazione un esaminatore
+
+responsabile e ne comunica il nome alla Giunta direttiva.
 3 Gli esami scritti sono valutati da un unico esaminatore. Gli esami svolti secondo
 
 altre modalità sono condotti e valutati da due esaminatori.
 4 Agli esami orali è presente inoltre un presidente d’esame (presidente locale o un
 
 suo rappresentante). Gli esami pratici sono sorvegliati da un presidente d’esame.
+
+4
+
+5
+
+Introdotto dal n. 1 dell’all. all’O del DFI del 20 set. 2002 sulla sperimentazione di un
+modulo speciale di insegnamento e di esame presso l’Istituto di medicina dentaria
+della facoltà di medicina dell’Università di Ginevra [RU 2002 3652].
+RS 811.112.11
+
+3
+
+811.112.241
+
+Professioni sanitarie
 
 Sezione 3: Disposizioni finali
 Art. 12
@@ -192,27 +224,11 @@ Verifica
 
 Le esperienze fatte con il modulo speciale, in particolare con il sistema di crediti
 formativi, sono sottoposte a continue verifiche.
-
-3
-
-4
-
-Introdotto dal n. 1 dell’all. all’O del DFI del 20 set. 2002 sulla sperimentazione di un
-modulo speciale di insegnamento e di esame presso l'Istituto di medicina dentaria
-della facoltà di medicina dell'Università di Ginevra (RS 811.112.31).
-RS 811.112.11
-
-3
-
-811.112.241
-
 Art. 13
-
-Professioni sanitarie
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 ottobre 19965 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di
+L’ordinanza del 24 ottobre 19966 concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di
 Berna è abrogata.
 Art. 14
 
@@ -222,8 +238,11 @@ Disposizioni transitorie
 
 partire dal 2000/2001 e agli studenti del terzo anno di studio a partire dal 2001/
 2002.
-2 Gli studenti che hanno iniziato gli studi prima del 1999 possono continuarli secondo il diritto previgente.
+2 Gli studenti che hanno iniziato gli studi prima del 1999 possono continuarli secon-
+
+do il diritto previgente.
 3 Per gli esami secondo il diritto previgente si tiene ancora annualmente una sola
+
 sessione.
 4 Gli esami secondo il diritto previgente si svolgono l’ultima volta come segue:
 
@@ -251,7 +270,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1999.
 
-5
+6
 
 4
 

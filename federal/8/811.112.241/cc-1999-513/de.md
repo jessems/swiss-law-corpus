@@ -4,8 +4,8 @@ sr: "811.112.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/513"
 title: "Verordnung vom 1. November 1999 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/513/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-513-20021001-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/513/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-513-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Erprobung eines besonderen Ausbildungsund Prüfungsmodells an der medizinischen Fakultät
 der Universität Bern
-vom 1. November 1999 (Stand am 26. November 2002)
+vom 1. November 1999 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -35,10 +35,10 @@ Geltungsbereich
 
 dritte Studienjahr, für die Studierenden der Zahnmedizin für das erste und zweite
 Studienjahr.
-2 Soweit diese Verordnung nicht davon abweicht, gelten die Bestimmungen
+2 Soweit diese Verordnung nicht davon abweicht, gelten die Bestimmungen der
 
-der
-AMV sowie der Verordnung vom 19. November 19802 über die Prüfungen für Ärzte.
+AMV sowie der Verordnung vom 19. November 19802 über die Prüfungen für
+Ärzte.
 
 2. Abschnitt: Lerninhalte und Beurteilungen
 Art. 3
@@ -65,6 +65,7 @@ SR 811.112.2
 Medizinalpersonen
 
 2 Das dritte Studienjahr umfasst zusätzlich zu den Kenntnissen und Fertigkeiten der
+
 ersten beiden Studienjahre die Bereiche Pathophysiologie, Pharmakologie, Toxikologie, Immunologie, allgemeine Pathologie, Mikrobiologie, psychosoziale Medizin sowie klinische Fertigkeiten im Rahmen des Gruppenunterrichts.
 3 Die Fakultät kann einzelne Lerninhalte in ein anderes Studienjahr verschieben.
 
@@ -98,7 +99,11 @@ Art. 5
 
 Kreditpunktesystem
 
-1 Für die einzelnen Beurteilungsbereiche werden Kreditpunkte verteilt.
+1 Die Leistungen der Studierenden in den einzelnen Beurteilungsbereichen werden
+
+mit einem Kreditpunktesystem bewertet, das dem Europäischen Kreditpunktesystem
+(ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind
+gesamtschweizerisch abgestimmt.3
 2 In jedem Studienjahr sind 60 Kreditpunkte zu erwerben, um in das nächstfolgende
 
 Studienjahr übertreten zu können.
@@ -119,24 +124,29 @@ Wiederholungen
 
 1 Nicht bestandene Beurteilungsbereiche können einzeln wiederholt werden, wenn
 
-gesamthaft mindestens 45 Kreditpunkte erreicht worden sind. Andernfalls ist das gesamte Studienjahr mit sämtlichen Beurteilungsbereichen zu wiederholen.
-2 Im ersten und zweiten Studienjahr ist eine einzige Wiederholung zulässig; im drit-
+gesamthaft mindestens 45 Kreditpunkte erreicht worden sind. Andernfalls ist das
+gesamte Studienjahr mit sämtlichen Beurteilungsbereichen zu wiederholen.
+2 Im ersten und zweiten Studienjahr ist eine einzige Wiederholung zulässig; im
 
-ten Studienjahr sind zwei Wiederholungen zulässig.
-Art. 8
+dritten Studienjahr sind zwei Wiederholungen zulässig.
 
-Endgültiger Ausschluss
-
-Ein endgültiger Ausschluss vom Modell hat den endgültigen Ausschluss von sämtlichen weiteren vergleichbaren Medizinalprüfungen (Modellstudiengang oder herkömmlicher medizinischer Studiengang anderer Fakultäten) zur Folge.
+3
 
 2
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4313).
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
 an der der Universität Bern
 
-Art. 9
+Art. 8
 
 811.112.241
+
+Endgültiger Ausschluss
+
+Ein endgültiger Ausschluss vom Modell hat den endgültigen Ausschluss von sämtlichen weiteren vergleichbaren Medizinalprüfungen (Modellstudiengang oder herkömmlicher medizinischer Studiengang anderer Fakultäten) zur Folge.
+Art. 9
 
 Information der Studierenden
 
@@ -167,12 +177,12 @@ Gebühren
 
 Für die Beurteilung der Studierenden wird pro Studienjahr eine Gebühr von 250
 Franken erhoben.
-Art. 10a3
+Art. 10a4
 
 Entschädigung für Freipraktizierende
 
 Frei praktizierende Ärztinnen und Ärzte erhalten auf die Entschädigungsansätze, die
-in den Artikeln 7 und 11 der Verordnung vom 12. November 19844 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt
+in den Artikeln 7 und 11 der Verordnung vom 12. November 19845 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt
 sind, einen Zuschlag von 200 Prozent.
 Art. 11
 
@@ -182,22 +192,22 @@ Examinatorinnen und Examinatoren; Bewertung
 
 Lehre im Rahmen des Modells mitgewirkt haben. Der Leitende Ausschuss bezeichnet die Examinatorinnen und Examinatoren auf Vorschlag der Fakultät und der
 philosophisch-naturwissenschaftlichen Fakultät der Universität Bern.
-2 Die Fakultät bestimmt pro Studienjahr und Beurteilungsbereich eine verantwortliche Examinatorin oder einen verantwortlichen Examinator und teilt diese Personen
+2 Die Fakultät bestimmt pro Studienjahr und Beurteilungsbereich eine verantwort-
+
+liche Examinatorin oder einen verantwortlichen Examinator und teilt diese Personen
 dem Leitenden Ausschuss mit.
-3 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein Examinator allein verantwortlich. Prüfungen nach anderen Verfahren werden von zwei
-Examinatorinnen oder Examinatoren abgenommen und bewertet.
-4 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
+3 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein
 
-fungsvorsitzender (Ortspräsident/in oder Stellvertreter/in) anwesend. Praktische
-Prüfungen werden von einer bzw. einem Prüfungsvorsitzenden beaufsichtigt.
-
-3
+Examinator allein verantwortlich. Prüfungen nach anderen Verfahren werden von
+zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.
 
 4
 
+5
+
 Eingefügt durch Anhang Ziff. 1 der V des EDI vom 20. Sept. 2002 über die Erprobung
 eines besonderen Ausbildungs- und Prüfungsmodells am zahnärztlichen Institut der
-medizinischen Fakultät der Universität Genf (SR 811.112.31).
+medizinischen Fakultät der Universität Genf (AS 2002 3652).
 SR 811.112.11
 
 3
@@ -205,6 +215,11 @@ SR 811.112.11
 811.112.241
 
 Medizinalpersonen
+
+4 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
+
+fungsvorsitzender (Ortspräsident/in oder Stellvertreter/in) anwesend. Praktische
+Prüfungen werden von einer bzw. einem Prüfungsvorsitzenden beaufsichtigt.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 12
@@ -216,7 +231,7 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 19965 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern
+Die Verordnung vom 24. Oktober 19966 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern
 wird aufgehoben.
 Art. 14
 
@@ -237,8 +252,6 @@ a.
 
 erste Vorprüfung:
 
-2001
-
 b.
 
 zweite Vorprüfung:
@@ -257,8 +270,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1999 in Kraft.
 
-5
+6
 
 4
 
 [AS 1999 18]
+
+2001
