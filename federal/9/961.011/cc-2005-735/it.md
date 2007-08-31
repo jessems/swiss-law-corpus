@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 14 novembre 2006)
+del 9 novembre 2005 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -296,9 +296,9 @@ Gestione
 1 Le persone responsabili della gestione devono disporre delle conoscenze necessarie
 
 per dirigere i settori dell’impresa di assicurazione loro sottoposti.
-2 Il curriculum vitae di ogni nuovo membro della gestione va inviato all’autorità di
+2 Il curriculum vitae di ogni nuovo membro della direzione va inviato all’autorità di
 
-sorveglianza entro quindici giorni dalla nomina.
+sorveglianza entro quindici giorni dalla nomina.6
 
 Capitolo 4:
 Disposizioni complementari per le imprese di assicurazione estere
@@ -314,6 +314,9 @@ deposita quale cauzione presso la Banca nazionale svizzera gli elementi
 patrimoniali di cui all’articolo 79 capoverso 1 lettera a, b, e o g, nella misura del
 10 per cento del margine di solvibilità richiesto, ma almeno il più elevato degli
 importi menzionati nel seguito:
+
+6
+
 a.
 
 600 000 franchi per i rami assicurativi A1–A6, con riserva della lettera b;
@@ -340,6 +343,8 @@ e.
 f.
 
 40 000 franchi per i rami assicurativi B9 e B17.
+
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
 
 5
 
@@ -1466,9 +1471,9 @@ b.
 
 il finanziamento di quote di eccedenze finali.
 
-2 Tali riserve devono essere costituite in modo separato l’una dall’altra e indipenden-
+2 Tali riserve devono essere costituite in modo separato l’una dall’altra e indipen-
 
-te dal fondo delle eccedenze.
+dente dal fondo delle eccedenze.
 
 21
 
@@ -1803,7 +1808,7 @@ Assicurazione privata
 nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
 aumentare il reddito e ad assicurare i flussi di pagamento derivanti da impegni
 attuariali. L’autorità di sorveglianza stabilisce le condizioni e i limiti.
-Art. 806
+Art. 807
 Art. 81
 
 Elementi ammessi e assicurazioni sulla vita vincolate
@@ -1812,7 +1817,7 @@ a partecipazioni
 1 Il patrimonio vincolato per la quota risparmio dei contratti assicurativi dei rami
 
 assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con certificati di quote di
-fondi d’investimento esistenti che rientrano nella legge federale del 18 marzo 19947
+fondi d’investimento esistenti che rientrano nella legge federale del 18 marzo 19948
 sui fondi d’investimento.
 2 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
@@ -1848,8 +1853,8 @@ oppure sono in qualsiasi momento alienabili.
 
 vincolato se tali fondi a investitore unico:
 
-6
 7
+8
 
 26
 
@@ -1870,15 +1875,17 @@ d.
 
 effettuano investimenti di cui all’articolo 79; e
 
-e.
-
-adempiono le condizioni di cui all’articolo 87.
 Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
-RS 951.31
+[RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4. RU 2006 5379 all. n. I]. Vedi
+ora la L del 23 giu. 2006 sugli investimenti collettivi (RS 951.31).
 
 Ordinanza sulla sorveglianza
 
+e.
+
 961.011
+
+adempiono le condizioni di cui all’articolo 87.
 
 3 L’organizzazione degli investimenti collettivi e dei fondi a investitore unico deve
 
@@ -2360,7 +2367,7 @@ secondo le disposizioni del presente articolo.
 
 che servono alla garanzia della quota di risparmio dei contratti d’assicurazione nei
 rami assicurativi A2.1, A2.2 e A2.3, devono figurare nel bilancio conformemente
-all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni8.
+all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni9.
 4 Con
 
 l’approvazione dell’autorità di sorveglianza, le imprese di assicurazione
@@ -2404,7 +2411,7 @@ tamente, in funzione del rischio, segnatamente per quanto concerne la negoziabil
 i costi d’esecuzione e di annullamento, i rischi legati ai crediti o il volume delle
 proprie posizioni rispetto al volume del mercato.
 
-8
+9
 
 34
 
@@ -2426,35 +2433,26 @@ riconoscimento quale ufficio di revisione, prima di iniziare detta attività.
 2 Alla domanda devono essere allegati tutti i documenti attestanti che le condizioni
 previste nel presente capitolo sono soddisfatte.
 
-Art. 113
+Art. 11310
 
 Condizioni generali di abilitazione
 
-1 Come uffici di revisione secondo l’articolo 28 LSA possono essere riconosciuti
-
-soltanto le società fiduciarie e di revisione in forma di persone giuridiche che possiedono un capitale sociale versato di almeno 1 000 000 di franchi; le società a
-garanzia limitata devono inoltre comporsi di almeno quattro soci.
-2 Le società fiduciarie estere possono essere riconosciute soltanto se hanno una
-
-filiale in Svizzera.
+Come uffici di revisione secondo l’articolo 28 LSA possono essere abilitate soltanto
+le imprese di revisione che l’Autorità federale di sorveglianza dei revisori ha abilitato in quanto imprese di revisione sotto sorveglianza statale secondo la legge del
+16 dicembre 200511 sui revisori.
 Art. 114
 
 Condizioni di abilitazione particolari
 
-1 Per
+1 Per essere abilitato, l’ufficio di revisione deve adempiere le condizioni seguenti: 12
 
-essere riconosciuto, l’ufficio di revisione deve adempiere le condizioni
-seguenti:
 a.
 
 la sua organizzazione garantisce l’esecuzione adeguata e regolare dei mandati affidatigli ed è inoltre disciplinata dettagliatamente nello statuto o nel
 contratto di società oppure in un regolamento;
 
-b.
-
-i membri della direzione dispongono in maggioranza di conoscenze approfondite della revisione, della tecnica bancaria, del settore finanziario o del
-diritto;
-
+b.13 tutti i membri della direzione dispongono di conoscenze sufficienti in ambito
+assicurativo, finanziario e contabile;
 c.
 
 l’ufficio di revisione dispone di sufficiente personale qualificato per garantire revisioni specialistiche;
@@ -2478,33 +2476,47 @@ gare terzi debitamente qualificati per effettuare revisioni attuariali.
 
 di revisione come pure ai revisori.
 
+10
+11
+12
+13
+
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+RS 221.302
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+
 35
 
 961.011
-Art. 115
+Art. 11514
 
 Assicurazione privata
 
 Indipendenza e incompatibilità
 
-1 I membri dell’amministrazione e della direzione e gli impiegati di un ufficio di
+1 Per il controllo di imprese di assicurazione si applicano le disposizioni sull’indi-
 
-revisione devono essere indipendenti dall’impresa di assicurazione controllata e
-dalle società ad essa collegate.
-2 L’ufficio di revisione non assume lavori amministrativi o contabili per l’impresa di
+pendenza delle imprese di revisione sotto sorveglianza statale (art. 728 del Codice
+delle obbligazioni15 e art. 11 della L del 16 dic. 200516 sui revisori).
+2 L’ufficio
 
-assicurazione mandante né accetta altre funzioni incompatibili con il mandato affidatogli.
-3 Gli onorari annuali normalmente attesi per i mandati assegnati da un’impresa di
-assicurazione e dalle imprese che le sono vicine non devono superare il 10 per cento
-degli onorari totali annuali dell’ufficio di revisione; l’autorità di sorveglianza può
-autorizzare eccezioni.
+di revisione non assume lavori amministrativi o di consulenza per
+l’impresa di assicurazione mandante né accetta altre funzioni incompatibili con il
+mandato affidatogli.
+Art. 11617
 
-Art. 116
+Capi revisori
 
-Revisori
+Sono abilitate in quanto capi revisori le persone fisiche:
+a.
 
-I revisori responsabili devono disporre di un diploma federale di perito contabile o di
-un diploma estero equivalente oppure attestare in altro modo conoscenze approfondite dell’attività assicurativa nonché esperienza nella revisione di imprese di assicurazione.
+che sono abilitate a esercitare la funzione di perito revisore ai sensi della
+legge del 16 dicembre 200518 sui revisori; e
+
+b.
+
+che dispongono di conoscenze approfondite in ambito assicurativo ed esperienza in materia di revisione di imprese di assicurazione.
 
 Capitolo 6: Ulteriori principi per l’esercizio dell’attività assicurativa
 Art. 117
@@ -2532,7 +2544,26 @@ contratto.
 2 È ritenuto abuso anche il pregiudizio arrecato a un assicurato o a una persona
 
 avente diritto attraverso una notevole disparità di trattamento giuridica o attuariamente non giustificabile.
+
+14
+15
+16
+17
+18
+
+36
+
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+RS 220
+RS 221.302
+Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+RS 221.302
+
+Ordinanza sulla sorveglianza
+
 Art. 118
+
+961.011
 
 Prestazioni assicurative con termine di attesa
 
@@ -2540,13 +2571,6 @@ Prestazioni assicurative con termine di attesa
 
 ne cessa di riscuotere premi non appena l’assicurato non può più beneficiare di
 prestazioni assicurative.
-
-36
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 2 La presente disposizione non è applicabile all’esenzione da premi e a prestazioni
 
 assicurative da contratti d’assicurazione collettiva.
@@ -2594,19 +2618,18 @@ Tavole di mortalità e altre basi statistiche
 
 1 Per la tariffazione dei contratti d’assicurazione sulla vita, l’impresa di assicurazio-
 
-ne utilizza tavole di mortalità riconosciute e altre basi statistiche parimenti riconosciute dall’autorità di sorveglianza. Può includere i dati statistici rilevati
-dall’effettivo degli assicurati con una procedura adeguata, riconosciuta dall’autorità
-di sorveglianza.
+ne utilizza tavole di mortalità riconosciute e altre basi statistiche parimenti riconosciute dall’autorità di sorveglianza. Può includere i dati statistici rilevati dall’ef37
+
+961.011
+
+Assicurazione privata
+
+fettivo degli assicurati con una procedura adeguata, riconosciuta dall’autorità di
+sorveglianza.
 2 L’impresa di assicurazione elabora regolarmente le proprie basi statistiche utilizza-
 
 te per la tariffazione e le adegua almeno ogni dieci anni alle conoscenze più recenti.
-
-37
-
-961.011
 Art. 123
-
-Assicurazione privata
 
 Classi tariffarie e tariffazione empirica
 
@@ -2665,6 +2688,8 @@ nel contratto le seguenti questioni:
 
 38
 
+Ordinanza sulla sorveglianza
+
 a.
 
 la limitazione del singolo aumento;
@@ -2672,6 +2697,8 @@ la limitazione del singolo aumento;
 b.
 
 la limitazione dell’insieme degli aumenti possibili;
+
+961.011
 
 c.
 
@@ -2681,10 +2708,6 @@ d.
 
 gli intervalli di tempo durante i quali è possibile far valere un aumento, o gli
 eventi che giustificano il diritto a un aumento.
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 3 Le condizioni della garanzia di assicurazione supplementare secondo i capoversi 1
 
@@ -2742,7 +2765,13 @@ tre anni.
 3 Per l’approvazione, l’autorità di sorveglianza può basarsi sul rapporto dell’attuario
 
 responsabile.
+
+39
+
+961.011
 Art. 128
+
+Assicurazione privata
 
 Opzione di capitale
 
@@ -2756,12 +2785,6 @@ Limitazioni di prestiti su polizza
 1 L’impresa di assicurazione può concedere prestiti solo su contratti assicurativi
 
 riscattabili (prestito su polizza).
-39
-
-961.011
-
-Assicurazione privata
-
 2 La somma del prestito su polizza che l’impresa di assicurazione concede a un
 
 assicurato non può superare il valore di riscatto attuale del contratto di assicurazione.
@@ -2815,7 +2838,14 @@ capitale garantito in caso di decesso di al massimo 20 000 franchi.
 
 superiore alla somma garantita in caso di decesso di cui al capoverso 1, deve essere
 rimborsata la somma dei premi compresi gli interessi.
+
+40
+
+Ordinanza sulla sorveglianza
+
 Art. 132
+
+961.011
 
 Clausola di adeguamento dei premi
 
@@ -2827,12 +2857,6 @@ sulla vita a nuove situazioni solo se ciò è espressamente previsto nelle basi 
 4 Possono essere effettuati adeguamenti dei premi unicamente se i rapporti alla base
 
 del calcolo dei premi hanno subito sensibili modifiche.
-
-40
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 Sezione 4: Contratti d’assicurazione sul debito residuo
 Art. 133
@@ -2886,6 +2910,11 @@ ne rimborsa allo stipulante le parti di premi non utilizzate.
 2 Il rimborso avviene direttamente all’assicurato qualora l’impresa di assicurazione
 
 abbia assunto tale impegno nel contratto collettivo.
+41
+
+961.011
+
+Assicurazione privata
 
 Capitolo 2:
 Prescrizioni concernenti le eccedenze nell’assicurazione sulla vita al di
@@ -2898,13 +2927,6 @@ Fondo delle eccedenze
 
 un fondo delle eccedenze. Tale fondo è una voce di bilancio attuariale per la messa a
 disposizione delle quote di eccedenze spettanti agli stipulanti.
-
-41
-
-961.011
-
-Assicurazione privata
-
 2 Nel fondo delle eccedenze viene tesaurizzata l’eccedenza conseguita nel corso di
 
 un esercizio e attribuita al collettivo di assicurati.
@@ -2948,7 +2970,6 @@ scadenza a causa di decesso o riscatto deve essere accreditata al fondo delle ec
 3 Se la quota di eccedenze finale è la componente eccedentaria più importante del
 contratto, l’impresa di assicurazione deve assicurare contrattualmente allo stipulante
 che in caso di decesso o di riscatto riceverà una parte adeguata della quota di eccedenze finale cumulata.
-
 42
 
 Ordinanza sulla sorveglianza
@@ -3126,7 +3147,7 @@ comprendere almeno il 90 per cento delle componenti (quota minima).
 2 Se le componenti di risparmio corrispondono al 6 per cento o più della riserva
 
 matematica e l’interesse minimo LPP fissato nell’articolo 15 della legge federale del
-25 giugno 19829 sulla previdenza professionale per la vecchiaia, i superstiti e
+25 giugno 198219 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP) corrisponde a due terzi o meno di questo tasso in percentuale, le
 eccedenze devono essere ripartite come segue:
 a.
@@ -3152,7 +3173,7 @@ disciplinamento che deroghi ai capoversi 1 e 2.
 
 approvazione.
 
-9
+19
 
 RS 831.40
 
@@ -3280,7 +3301,7 @@ pari al massimo ai due terzi del fondo delle eccedenze.
 delle quote di eccedenze tra gli istituti di previdenza avviene
 conformemente alla proporzione della riserva matematica, all’andamento dei sinistri
 dei rischi assicurati e agli oneri amministrativi causati nonché tenendo conto
-dell’articolo 68a della LPP10.
+dell’articolo 68a della LPP20.
 
 3 L’autorità di sorveglianza può, per motivi particolari, ordinare deroghe alla regola
 
@@ -3292,7 +3313,7 @@ Copertura per istituti di assicurazione in favore del personale
 Le imprese di assicurazione svizzere o estere non autorizzate a praticare l’assicurazione sulla vita possono riassicurare i rischi assunti dagli istituti di assicurazione a
 favore del personale o di associazioni non sottoposti a sorveglianza, se:
 
-10
+20
 
 a.
 
@@ -3630,12 +3651,12 @@ serre, la copertura in vetro dei letti di semina e le piantine;
 g.
 
 impianti atomici ai sensi dell’articolo 3 lettera d della legge federale del
-21 marzo 200311 sull’energia nucleare (LENu).
+21 marzo 200321 sull’energia nucleare (LENu).
 
 2 Per cantiere si intende l’intera area sulla quale si trovano beni mobili che sono in
 
 relazione con un’opera, anche prima dell’inizio e dopo la fine dei lavori.
-11
+21
 
 52
 
@@ -3699,13 +3720,13 @@ b.
 i danni provocati da tempeste e dall’acqua a natanti che si trovano
 sull’acqua.
 
-Art. 17512
+Art. 17522
 
 Franchigia
 
 1 L’avente diritto assume la seguente franchigia:
 
-12
+22
 
 a.
 
@@ -3754,7 +3775,7 @@ importo. È riservata una riduzione maggiore secondo il capoverso 2.
 
 esercitare un’attività assicurativa in Svizzera superano per un evento assicurato
 1 miliardo di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
-in modo tale da non superare complessivamente detto importo.13
+in modo tale da non superare complessivamente detto importo.23
 3 I risarcimenti per i danni ai beni mobili e ai fabbricati non vengono addizionati.
 4 I danni verificatisi in epoche e luoghi diversi costituiscono un unico evento se sono
 
@@ -3780,7 +3801,7 @@ Approvazione dei premi unici e comunicazione nella polizza
 
 za la tariffa dei premi comprensiva dello schema di calcolo.
 
-13
+23
 
 54
 
@@ -4417,7 +4438,7 @@ Assicurazione privata
 
 2 L’autorità di sorveglianza può inserire nel suo budget un credito globale secondo
 
-l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199014 sulle finanze della
+l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199024 sulle finanze della
 Confederazione.
 
 Capitolo 2: Finanziamento della sorveglianza degli assicuratori
@@ -4476,12 +4497,12 @@ di riassicurazione previa deduzione dell’affare retrocesso.
 
 3 Per le casse malati assoggettate a sorveglianza secondo l’articolo 12 capoverso 3
 
-della legge federale del 18 marzo 199415 sull’assicurazione malattie (LAMal),
+della legge federale del 18 marzo 199425 sull’assicurazione malattie (LAMal),
 l’importo determinante corrisponde alla metà delle entrate dei premi provenienti dai
 rami assicurativi sottoposti a sorveglianza.
-14
+24
 
-15
+25
 
 64
 
@@ -4509,7 +4530,7 @@ assicurazione in franchi.
 2 La tassa di sorveglianza ammonta, per le imprese di assicurazione, ad almeno
 
 3000 franchi e per le casse malati assoggettate alla sorveglianza assicurativa secondo
-l’articolo 12 capoverso 3 della LAMal16, ad almeno 1500 franchi.
+l’articolo 12 capoverso 3 della LAMal26, ad almeno 1500 franchi.
 3 La tassa di sorveglianza è esigibile entro quattro settimane dalla notifica della
 
 decisione all’impresa di assicurazione.
@@ -4521,7 +4542,7 @@ Emolumenti
 
 competenza specifica richiesta e del livello di funzione del personale esecutivo.
 L’ammontare dell’emolumento varia tra 500 e 10 000 franchi.
-2 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200417 sugli emo-
+2 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200427 sugli emo-
 
 lumenti.
 Art. 213
@@ -4549,8 +4570,8 @@ Fatte salve disposizioni legali di tenore contrario, le imprese di assicurazione
 intermediari assicurativi sopportano le spese per le pubblicazioni previste dal diritto
 in materia di sorveglianza od ordinate dall’autorità di sorveglianza.
 
-16
-17
+26
+27
 
 RS 832.10
 RS 172.041.1
@@ -4676,9 +4697,9 @@ prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’as
 connessa con l’abbonamento a un periodico, possono continuare a offrire questa
 indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
 dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199518 sull’assicurazione malattie.
+dell’ordinanza del 27 giugno 199528 sull’assicurazione malattie.
 
-18
+28
 
 RS 832.102
 
@@ -4706,83 +4727,85 @@ all’autorità di sorveglianza entro quattro mesi dall’entrata in vigore dell
 della presente ordinanza.
 16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
 momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
-quelli conclusi dopo questa data.19
+quelli conclusi dopo questa data.29
 
+Art. 216a30
+
+Disposizione transitoria relativa all’entrata in vigore dell’ordinanza
+del 22 agosto 2007 sui revisori31
+
+Le persone fisiche e le imprese di revisione abilitate a titolo provvisorio dall’Autorità federale di sorveglianza dei revisori entro il 31 dicembre 2007 soddisfano le
+condizioni generali di abilitazione di cui agli articoli 113 e 116 lettera a, a condizione che l’Autorità federale di sorveglianza dei revisori non neghi l’abilitazione
+definitiva.
 Art. 217
 
 Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
+1.
 
-19
-20
-21
-22
-23
-24
+29
+30
+31
+32
 
 68
 
-1.
-
-Decreto del Consiglio federale del 22 novembre 197820 concernente l’entrata
+Decreto del Consiglio federale del 22 novembre 197832 concernente l’entrata
 in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
 in vigore di taluni atti legislativi;
 
-2.
-
-Ordinanza del 19 novembre 199721 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
-
-3.
-
-Ordinanza dell’11 settembre 193122 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
-
-4.
-
-Ordinanza dell’11 febbraio 197623 che delimita l’obbligo di sorveglianza
-delle assicurazioni;
-
-5.
-
-Ordinanza del 3 dicembre 197924 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
-
 Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
+Introdotto dal n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+RS 221.302.3
 [RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
-[RU 1998 84]
-[CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
-1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
-[RU 1976 239]
-[RU 1980 53]
 
 Ordinanza sulla sorveglianza
 
 961.011
 
+2.
+
+Ordinanza del 19 novembre 199733 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
+
+3.
+
+Ordinanza dell’11 settembre 193134 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
+
+4.
+
+Ordinanza dell’11 febbraio 197635 che delimita l’obbligo di sorveglianza
+delle assicurazioni;
+
+5.
+
+Ordinanza del 3 dicembre 197936 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
+
 6.
 
-Decreto del Consiglio federale del 22 novembre 195525 concernente
+Decreto del Consiglio federale del 22 novembre 195537 concernente
 l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
 dei compratori e della clientela;
 
 7.
 
-Ordinanza del 18 novembre 199226 concernente l’assicurazione della tutela
+Ordinanza del 18 novembre 199238 concernente l’assicurazione della tutela
 giudiziaria (Protezione giuridica);
 
 8.
 
-Ordinanza del 18 novembre 199227 concernente l’assicurazione contro i
+Ordinanza del 18 novembre 199239 concernente l’assicurazione contro i
 danni causati dagli elementi naturali;
 
 9.
 
-Ordinanza del 29 novembre 199328 sull’assicurazione diretta sulla vita
+Ordinanza del 29 novembre 199340 sull’assicurazione diretta sulla vita
 (Ordinanza sull’assicurazione vita, OAssV);
 
-10. Ordinanza dell’8 settembre 199329 sull’assicurazione diretta diversa
+10. Ordinanza dell’8 settembre 199341 sull’assicurazione diretta diversa
 dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
 OADa);
-11. Ordinanza del 18 novembre 199230 concernente la riserva di compensazione
+11. Ordinanza del 18 novembre 199242 concernente la riserva di compensazione
 nell’assicurazione crediti.
 Art. 218
 
@@ -4790,13 +4813,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-25
-26
-27
-28
-29
-30
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
 
+[RU 1998 84]
+[CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
+1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
+[RU 1976 239]
+[RU 1980 53]
 [RU 1955 1014]
 [RU 1992 2355]
 [RU 1992 2359, 1995 1063, 2000 24]
