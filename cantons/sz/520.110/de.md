@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82880/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/82882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf"
 ---
@@ -55,6 +55,8 @@ Information
 Soweit nicht schützenswerte übergeordnete Interessen oder gesetzliche Bestimmungen entgegenstehen, informiert die Kantonspolizei die Öffentlichkeit.
 §4
 
+3
+
 Polizeiliche Daten
 
 1
@@ -64,7 +66,7 @@ Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu
 erheben; sie braucht keine Angaben über den Zweck und die Empfänger der
 Daten zu machen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 1
 
@@ -83,10 +85,12 @@ Es werden vernichtet:
 a) Daten aus polizeilichen Ermittlungen, die in eine Strafuntersuchung eingeflossen sind, wenn die Verfolgungsverjährung der schwersten in Frage kommenden Straftat eingetreten ist;
 b) Daten, welche nicht zum Zwecke eines Strafverfahrens verwendet werden,
 spätestens fünf Jahre nach deren Erhebung;
-c) Aufzeichnungen der Gespräche mit der Einsatzzentrale der Kantonspolizei
+c) Bild- und Tonaufzeichnungen von Überwachungsgeräten, welche nicht zum
+Zwecke eines Strafverfahrens verwendet werden, spätestens nach 100 Tagen;
+d) Aufzeichnungen der Gespräche mit der Einsatzzentrale der Kantonspolizei
 nach 30 Tagen, wenn sie nicht zur Beweisführung oder zu Fahndungszwecken sichergestellt worden sind.
 5
-3
+4
 Im Übrigen gelten die Bestimmungen der kantonalen Datenschutzverordnung,
 soweit das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
 II. Grundsätze des polizeilichen Handelns
@@ -123,15 +127,17 @@ Subsidiarität
 Die Kantonspolizei wird tätig, soweit nicht eine andere öffentliche oder private
 Stelle zuständig oder diese an der rechtzeitigen Vornahme einer dringenden
 Handlung zwingend verhindert ist.
+2
+
+520.110
 §8
 
 Dokumentationspflicht
 
 Polizeiliches Handeln ist zu dokumentieren.
-2
 
-520.110
 III. Zulässigkeit polizeilicher Massnahmen
+
 §9
 
 Anhaltung und Identitätsfeststellung
@@ -152,6 +158,43 @@ erheblichen Schwierigkeiten festgestellt werden kann und weitere Abklärungen
 notwendig sind, oder wenn sie im Verdacht steht, unrichtige Angaben zu machen.
 4
 Die angehaltene Person muss so bald als möglich über den Grund der Mitnahme auf die Polizeidienststelle informiert werden.
+
+§ 9a
+
+5
+
+Technische Überwachung ausserhalb des Privatbereichs
+
+1
+
+Die Kantonspolizei kann zum Zweck der Prävention und Beweissicherung ausserhalb des geschützten Geheim- bzw. Privatbereichs örtlich begrenzt mit Überwachungsgeräten Übermittlungen und Aufzeichnungen in Bild und Ton machen,
+wenn:
+a) konkrete Anzeichen bestehen, dass es zu strafbaren Handlungen kommen
+könnte oder
+b) es sich zur Abwehr drohender Gefahren als geeignet und erforderlich erweist.
+2
+Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
+
+§ 9b
+
+6
+
+Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
+
+1
+
+Die Kantonspolizei kann zum Zweck der Auffindung einer vermissten Person
+eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung
+des Fernmeldeverkehrs anordnen.
+2
+Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz
+7
+betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).
+SRSZ 1.2.2008
+
+3
+
+520.110
 § 10
 
 Befragung
@@ -187,11 +230,6 @@ Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht
 besteht, dass die gesuchte Person verunfallt oder Opfer eines Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden könnte oder wenn sie
 eines schweren Verbrechens oder Vergehens verdächtigt wird.
-SRSZ 1.2.2007
-
-3
-
-520.110
 § 13
 
 Zuführung Unmündiger oder Entmündigter
@@ -201,12 +239,11 @@ elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem
 ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die
 elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 § 14
+1
 
-4
+8
 
 Erkennungsdienstliche Massnahmen
-
-1
 
 Erkennungsdienstliche Massnahmen sind insbesondere:
 a) die Abnahme von Finger- und Handflächenabdrücken;
@@ -218,26 +255,25 @@ e) Messungen und Handschriftenproben.
 Die Kantonspolizei kann solche Massnahmen vornehmen:
 a) wenn die Feststellung der Identität auf andere Weise nicht oder nur unter
 erheblichen Schwierigkeiten möglich ist;
-b) an Personen, die zu einer unbedingten Freiheitsstrafe verurteilt sind oder
-gegen die eine freiheitsentziehende Massnahme gemäss Strafgesetzbuch
-verhängt worden ist;
-c) an Personen, die wegen des Verdachts eines Verbrechens oder Vergehens
-festgenommen oder verhaftet werden;
+4
+
+520.110
+b) an Personen, die wegen eines vorsätzlich begangenen Verbrechens zu einer
+Freiheitsstrafe von mehr als einem Jahr oder die wegen eines vorsätzlich
+begangenen Verbrechens oder Vergehens gegen Leib und Leben oder die
+sexuelle Integrität verurteilt worden sind, oder gegen die eine freiheitsentziehende Massnahme gemäss Strafgesetzbuch verhängt worden ist;
+c) an Personen, die eines Verbrechens oder Vergehens verdächtigt werden;
 d) an Personen, die sich in Auslieferungshaft befinden, gerichtlich oder administrativ des Landes verwiesen sind oder gegen die eine Einreisesperre besteht;
 e) auf Anordnung einer richterlichen Behörde oder der Fremdenpolizei;
 f) wenn andere Gesetze erkennungsdienstliche Massnahmen vorsehen.
 3
-Auf Anordnung einer richterlichen Behörde ist die Kantonspolizei befugt, Haarsowie Speichelproben zu entnehmen.
-4
 Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher
-Unterlagen, sind diese von Amtes wegen zu vernichten und entsprechende Registraturhinweise zu löschen.
-5
-Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer der
-Proben.
+Unterlagen, sind diese von Amtes wegen zu vernichten.
 § 15
-1
 
 Durchsuchung von Personen
+
+1
 
 Die Kantonspolizei kann eine Person durchsuchen, wenn:
 a) dies nach den Umständen zum Schutz der Angehörigen der Kantonspolizei
@@ -249,10 +285,6 @@ Gesetzes wegen sicherzustellen sind;
 d) dies zur Identitätsfeststellung erforderlich ist;
 e) sie sich erkennbar in einem Zustand befindet, welcher die Herrschaft über
 die eigene Person ausschliesst und die Durchsuchung zu ihrem Schutz erforderlich ist;
-
-4
-
-520.110
 f) dies durch eine richterliche Behörde oder durch die Fremdenpolizei angeordnet worden ist.
 2
 Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die
@@ -278,9 +310,14 @@ d) dies zur Erfüllung ihres Präventionsauftrages angezeigt ist.
 Die Durchsuchung von Sachen wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss
 ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei
 die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
-§ 17
+SRSZ 1.2.2008
 
 5
+
+520.110
+§ 17
+
+9
 
 Polizeigewahrsam
 
@@ -312,16 +349,13 @@ Fesselung
 
 Die Fesselung von Personen ist zulässig, wenn die Gefahr besteht, dass sie:
 a) Menschen angreifen, Widerstand leisten oder Sachen beschädigen könnten;
-SRSZ 1.2.2007
-
-5
-
-520.110
 b) fliehen oder befreit werden könnten;
 c) sich töten oder schwer verletzen könnten.
 2
 Bei Transporten ist die Fesselung aus Sicherheitsgründen erlaubt.
 § 19
+
+10
 
 Wegweisung und Fernhaltung
 
@@ -330,7 +364,67 @@ fernhalten, wenn sie:
 a) ernsthaft und unmittelbar gefährdet sind;
 b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und
 Ordnung, insbesondere durch Polizeikräfte, Schadenwehr oder Rettungsdienste, behindern;
-c) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
+c) die Sicherheit und Ordnung gefährden oder stören, oder ein begründeter
+Verdacht auf eine solche Absicht besteht;
+d) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern, stören
+oder sich einmischen.
+§ 19a
+1
+
+11
+
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+
+Die Kantonspolizei kann das Rayonverbot, die Meldeauflage oder den Polizeigewahrsam nach Art. 24b, Art. 24d und Art. 24e des Bundesgesetzes über
+12
+Massnahmen zur Wahrung der inneren Sicherheit (BWIS) anordnen. Sie kann
+die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
+6
+
+520.110
+2
+
+Das Verfahren richtet sich grundsätzlich nach der Verordnung über die Verwal13
+tungsrechtspflege. Einer Beschwerde kommt unter den Voraussetzungen von
+Art. 24g BWIS aufschiebende Wirkung zu.
+3
+Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams beim Verwaltungsgericht die Überprüfung der Rechtmässigkeit des
+Freiheitsentzuges verlangen.
+4
+Die Kantonspolizei meldet dem zuständigen Bundesamt die Anordnungen und
+Entscheide nach Art. 24h Abs. 3 BWIS.
+§ 19b
+
+14
+
+Massnahmen bei häuslicher Gewalt
+
+1
+
+Übt eine Person in einer bestehenden familiären oder partnerschaftlichen
+Beziehung oder innerhalb eines Jahres seit deren Auflösung häusliche Gewalt
+durch Anwendung oder Androhung von Gewalt oder durch mehrmaliges Belästigen, Auflauern oder Nachstellen aus, ordnet die Kantonspolizei umgehend die
+zum Schutz der gewaltbetroffenen Person notwendigen Massnahmen an.
+2
+Die Kantonspolizei kann die gewaltausübende Person vorübergehend, aber
+längstens für 14 Tage, aus der Wohnung oder dem Haus weisen, ihr den Aufenthalt an bestimmten Orten untersagen oder ihr den Kontakt zur gewaltbetroffenen
+Person oder dieser nahe stehenden Personen verbieten.
+3
+Die angeordneten Massnahmen werden der gewaltausübenden Person und der
+gewaltbetroffenen Person mit Verfügung eröffnet. Die Kantonspolizei informiert
+beide über das Verfahren sowie über Beratungs- und Therapieangebote. Mit dem
+Einverständnis der gewaltbetroffenen Person orientiert sie die Opferberatungsstelle.
+4
+Die Kantonspolizei kann die gewaltausübende Person längstens für 48 Stunden
+in polizeilichen Gewahrsam nehmen, wenn sich dies zur Durchsetzung der angeordneten Massnahmen als notwendig erweist.
+5
+Während der Dauer der angeordneten Massnahmen können die Betroffenen
+beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um längstens
+einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung
+zu.
+6
+Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind. Kommen
+vormundschaftliche oder ausländerrechtliche Massnahmen in Betracht, informiert die Kantonspolizei die zuständigen Behörden.
 § 20
 
 Ausübung unmittelbaren Zwangs
@@ -344,13 +438,21 @@ Der Ausübung unmittelbaren Zwangs hat eine deutliche Androhung des Zwangs
 vorauszugehen. Diese kann ausnahmsweise unterbleiben, wenn die Abwehr der
 Gefahr oder der Zweck der Massnahme dadurch vereitelt würden.
 § 21
-1
 
 Schusswaffengebrauch
 
+1
+
 Die Kantonspolizei darf die Schusswaffe einsetzen, wenn andere verfügbare
 Mittel nicht ausreichen, um das polizeiliche Ziel zu erreichen.
+
+SRSZ 1.2.2008
+
+7
+
+520.110
 2
+
 Der Gebrauch der Schusswaffe ist gerechtfertigt:
 a) bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden
 Drohung gegen Dritte oder Angehörige der Kantonspolizei;
@@ -372,15 +474,11 @@ der Zweck und die Umstände es zulassen.
 4
 In Fällen, in denen der Schusswaffengebrauch angezeigt ist, kann ein Warnschuss abgegeben werden, wenn ein Warnruf nicht zum Erfolg führte oder besondere Umstände den Warnruf zum vornherein als aussichtslos erscheinen
 lassen.
-6
-
-520.110
 § 22
 
 Ordnungsdienst
 
 Zur Erfüllung der Aufgaben im Ordnungsdienst kann die Kantonspolizei Gummigeschosse oder andere geeignete Mittel sowie unter Vorbehalt der Giftgesetzgebung Reizstoffe einsetzen.
-
 IV. Einheitlichkeit der Polizei
 § 23
 
@@ -393,13 +491,11 @@ die dafür nötigen Mittel bereit. Die Gemeinden und Bezirke unterhalten keine
 eigene Polizei.
 2
 Die Gemeinden und Bezirke können polizeiliche Hilfskräfte anstellen und besolden. Diese werden von der Kantonspolizei ausgewählt, ausgebildet und eingesetzt.
-
 V. Finanzielles
 § 24
+1
 
 Finanzierung
-
-1
 
 Der Kanton finanziert die Kantonspolizei im Rahmen ihres Leistungsauftrages.
 Verlangen Gemeinden oder Bezirke zu ihren Gunsten besondere polizeiliche
@@ -407,6 +503,9 @@ Dienstleistungen haben sie für die Kosten aufzukommen.
 
 2
 
+8
+
+520.110
 § 25
 
 Verwaltungsgebühren
@@ -415,6 +514,7 @@ Verwaltungsgebühren
 
 Für Einsätze der Polizei werden Verwaltungsgebühren erhoben, wenn dieser
 oder ein anderer Erlass es ausdrücklich vorsieht.
+2
 Sie werden verlangt:
 a) von Veranstaltern kommerzieller Anlässe wie Ausstellungen, Sportveranstaltungen oder kulturellen Veranstaltungen, die einen aufwendigen Ordnungsoder Verkehrsdienst erforderlich machen;
 b) von Verursachern ausserordentlicher Aufwendungen, die bei einem anderen
@@ -424,8 +524,6 @@ ist;
 c) wenn gegen den Verursacher wegen einer strafbaren Handlung ermittelt wird.
 3
 Der Regierungsrat legt die Gebühren in einem Gebührentarif fest.
-2
-
 § 26
 
 Schadenersatz bei Hilfeleistung Dritter
@@ -434,14 +532,7 @@ Schadenersatz bei Hilfeleistung Dritter
 
 Personen, die den Polizeiorganen bei der Erfüllung ihrer Aufgaben Hilfe geleistet haben, wird der Schaden, den sie in Ausübung dieser Tätigkeiten erlitten
 haben, ersetzt.
-
-SRSZ 1.2.2007
-
-7
-
-520.110
 2
-
 Ansprüche gegenüber allfälligen Schadenverursachern gehen im Umfange des
 geleisteten Schadenersatzes an den Kanton über.
 3
@@ -473,7 +564,11 @@ Verweis
 Bei Arbeitspflichtverletzungen kann der Polizeikommandant oder die Polizeikommandantin einen Verweis aussprechen.
 2
 Der Verweis erfolgt mündlich nach Abklärung des Sachverhaltes. Er ist zusammen mit der Stellungnahme des bzw. der betroffenen Angehörigen des Polizeikorps zu protokollieren.
+SRSZ 1.2.2008
 
+9
+
+520.110
 VII. Schlussbestimmungen
 § 30
 
@@ -485,43 +580,57 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das
-6
+15
 Polizeikorps vom 1. März 1963 aufgehoben.
 § 32
-1
 
 Referendum; Inkrafttreten
+
+1
 
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-7
+16
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-8
-
-520.110
 1
 
-GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296) und
-vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h).
+GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom
+15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h) und vom 28. Juni 2007 (GS 21-131).
 2
 SRSZ 100.000.
 3
-SRSZ 140.410.
+Abs. 4 Bst. c neu eingefügt am 28. Juni 2007; bisheriger Bst. c wird zu Bst. d.
 4
-Abs. 2 Bst. b in der Fassung vom 15. Februar 2006.
+SRSZ 140.410.
 5
-Abs. 3 in der Fassung vom 16. Oktober 2002.
+Neu eingefügt am 28. Juni 2007.
 6
-GS 14-720.
+Neu eingefügt am 28. Juni 2007.
 7
-In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am
-1. Januar 2003 (Abl 2002 2059) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006
-2090).
-
-SRSZ 1.2.2007
-
+SR 780.1.
+8
+Abs. 2 Bst. b und c sowie Abs. 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 28. Juni
+2007.
 9
+Abs. 3 in der Fassung vom 16. Oktober 2002.
+10
+Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
+11
+Neu eingefügt am 28. Juni 2007.
+12
+SR 120.
+13
+SRSZ 234.110.
+14
+Neu eingefügt am 28. Juni 2007.
+15
+GS 14-720.
+16
+In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am
+1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)
+und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
+
+10
