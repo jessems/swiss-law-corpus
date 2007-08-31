@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62439/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/62444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du commerce (LPCom)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
@@ -355,17 +355,13 @@ un établissement public, ou un autre lieu accessible au public;
 j) pour exercer toute autre activité commerciale lorsque des dispositions
 spéciales le prévoient;
 k) pour exercer professionnellement une activité de traiteur.
-1
 
 Conditions
 personnelles
 
 Art. 29
 
-Durée
-
-Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
-commençant au début de la période administrative cantonale.
+1
 
 L'autorisation ne peut être délivrée qu'à une personne physique.
 
@@ -373,6 +369,10 @@ L'autorisation ne peut être délivrée qu'à une personne physique.
 
 Elle est personnelle et incessible.
 
+Durée
+
+Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
+commençant au début de la période administrative cantonale.
 2
 
 L'autorisation délivrée au cours d'une telle période est valable jusqu'à la fin de
@@ -442,7 +442,7 @@ comme intermédiaire dans le commerce de tels objets, ou à prendre de tels
 objets en consignation pour les vendre au profit d'un tiers.
 
 Obligations du
-Art. 35 1Le commerçant est tenu de relever l'identité et le domicile de ses
+Art. 354) 1Le commerçant est tenu de relever l'identité et le domicile de ses
 commerçant
 fournisseurs; il doit en outre s'assurer qu'ils ont le droit de disposer des objets
 a) provenance des
@@ -455,14 +455,18 @@ représentant légal.
 3
 
 S'il se voit offrir un objet de provenance suspecte, il doit en différer
-l'acquisition et informer immédiatement la police cantonale.
+l'acquisition et informer immédiatement la police neuchâteloise.
 b) conservation
 des marques
 
-6
-
 Art. 36 Le commerçant est en outre tenu de ne modifier en aucune façon les
 marques de fabrique ou les numéros de fabrication sur les objets acquis.
+
+4)
+
+6
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 941.01
 Section 2: Commerce ambulant ou temporaire
@@ -761,7 +765,7 @@ de monnaie, d'un jeton ou d'un autre titre de paiement.
 
 Appareils interdits
 
-Art. 574) Sont interdits les appareils:
+Art. 575) Sont interdits les appareils:
 a) de jeux d'adresse offrant la chance de réaliser un gain en argent ou
 d'obtenir tout autre avantage matériel;
 b) distribuant des boissons alcooliques;
@@ -773,15 +777,15 @@ l'autorisation
 
 Art. 58
 
+1
+
 Peuvent être installés et exploités sans autorisation:
 
 a) les distributeurs de timbres-poste et de billets ou autres titres de transport
 public;
-4)
+5)
 
 10
-
-1
 
 Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
 
@@ -888,10 +892,10 @@ c) responsabilité
 
 Art. 66 L'Etat répond subsidiairement des engagements que l'établissement
 ne pourrait honorer.
-Art. 67 à 705)
+Art. 67 à 706)
 
 Section 8: Liquidations et opérations analogues
-Art. 71 à 776)
+Art. 71 à 777)
 
 Section 9: Délégation de compétence au Conseil d'Etat
 Substances
@@ -922,15 +926,15 @@ définit les tâches et l'organisation.
 Section 10: Activité de traiteur
 Définition
 
-Art. 80a7) 1Exerce une activité de traiteur, au sens de la présente loi, celui
+Art. 80a8) 1Exerce une activité de traiteur, au sens de la présente loi, celui
 qui, sans être titulaire de l'une des patentes prévues par la loi sur les
 établissements publics, du 1er février 1993, organise des repas en faveur de
 tiers, au domicile de ces derniers ou dans d'autres locaux, en leur fournissant
 des prestations équivalentes à celles d'un restaurateur, consistant notamment
 en la préparation, la livraison et le service de mets et de boissons.
-5)
 6)
 7)
+8)
 
 12
 
@@ -946,7 +950,7 @@ elle confère le droit de vendre des boissons alcooliques.
 Exigences
 professionnelles
 
-Art. 80b8) Celui qui veut exercer une activité de traiteur doit être titulaire d'un
+Art. 80b9) Celui qui veut exercer une activité de traiteur doit être titulaire d'un
 certificat de formation professionnelle en relation avec les branches de
 l'hôtellerie, de la restauration ou du secteur alimentation, tel que CFC de
 cuisinier, boucher, boulanger, etc., ou de tout autre titre reconnu équivalent par
@@ -954,7 +958,7 @@ le Conseil d'Etat.
 
 Redevance
 
-Art. 80c9) 1L'autorisation d'exercer une activité de traiteur est soumise à une
+Art. 80c10) 1L'autorisation d'exercer une activité de traiteur est soumise à une
 redevance annuelle calculée par l'autorité compétente sur la base du chiffre
 d'affaires réalisé l'année précédente.
 2
@@ -1014,8 +1018,9 @@ a) visite des lieux
 
 Art. 83 Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux locaux affectés à
-8)
+
 9)
+10)
 
 Introduit par L du 1er février 1993 (FO 1993 N° 12)
 Introduit par L du 1er février 1993 (FO 1993 N° 12)
@@ -1079,11 +1084,11 @@ de droit
 
 Sous réserve des prescriptions particulières de la présente loi, la
 procédure et les voies de droit sont régies par la loi sur la procédure et la
-juridiction administratives, du 27 juin 197910), et la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198311).
+juridiction administratives, du 27 juin 197911), et la loi sur l'organisation du
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198312).
 
-10)
 11)
+12)
 
 14
 
@@ -1095,7 +1100,7 @@ CHAPITRE 6
 Dispositions pénales
 Contraventions
 
-Art. 9012) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 9013) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende.
 2
 
@@ -1166,7 +1171,7 @@ communal.
 Si l'administration cantonale ou le Conseil communal en font la demande, le
 dossier doit leur être soumis.
 
-12)
+13)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
@@ -1207,21 +1212,21 @@ police du commerce demeurent en vigueur jusqu'à leur remplacement par de
 nouvelles dispositions.
 
 Dispositions
-Art. 98 L'article 53 de la loi sur le cinéma, du 7 juin 196613), est abrogé et
+Art. 98 L'article 53 de la loi sur le cinéma, du 7 juin 196614), est abrogé et
 modifiées
 remplacé par la disposition suivante:
 a) loi sur le cinéma
 
-Art. 5314)
+Art. 5315)
 b) loi sur la
 protection des
 monuments et
 des sites
 
 Art. 99 Les articles 14 et 15 de la loi sur la protection des monuments et des
-sites, du 26 octobre 196415), sont abrogés et remplacés par les dispositions
+sites, du 26 octobre 196416), sont abrogés et remplacés par les dispositions
 suivantes:
-Art. 14 et 1516)
+Art. 14 et 1517)
 
 c) loi
 d'organisation
@@ -1229,59 +1234,59 @@ judiciaire
 neuchâteloise
 
 Art. 100 L'article 9 de la loi d'organisation judiciaire neuchâteloise (OJN), du
-27 juin 197917), est abrogé et remplacé par la disposition suivante:
-Art. 918)
+27 juin 197918), est abrogé et remplacé par la disposition suivante:
+Art. 919)
 
 Abrogation du droit Art. 101
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188319);
+a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188320);
 b) le décret concernant un article additionnel à la loi sur les prêteurs sur gage
-et les fripiers, du 2 novembre 189220);
+et les fripiers, du 2 novembre 189221);
 
-13)
+14)
 
 RLN III 734; actuellement L du 28 janvier 2003 (RSN 933.40)
 Texte inséré dans ladite loi
-15)
-Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
 16)
-Texte inséré dans ladite loi
+Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
 17)
-RSN 161.1
-18)
 Texte inséré dans ladite loi
+18)
+RSN 161.1
 19)
-RLN I 58
+Texte inséré dans ladite loi
 20)
+RLN I 58
+21)
 RLN I 66
-14)
+15)
 
 16
 
 941.01
 c) l'article 103 de la loi concernant l'introduction du code civil suisse, du 22
-mars 191021);
+mars 191022);
 d) l'article 26 de la loi pour l'exécution de la loi fédérale sur la poursuite pour
-dettes et la faillite, du 22 mars 191022);
-e) la loi sur l'exercice des professions ambulantes, du 13 avril 193723);
-f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194024);
+dettes et la faillite, du 22 mars 191023);
+e) la loi sur l'exercice des professions ambulantes, du 13 avril 193724);
+f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194025);
 g) les articles premier, alinéa 1, chiffres 3 et 4, 2, chiffre 2, 3, 4, alinéa 1,
 chiffre 4, 46, 69 à 73 de la loi sur les établissements publics, les cercles, les
 débits de boissons alcooliques et autres établissements analogues, du 2
-juillet 196225);
+juillet 196226);
 h) le décret concernant les distributeurs et les appareils automatiques, du 17
-juin 196326);
+juin 196327);
 i) la loi sur la fermeture des magasins durant la semaine, du 1er octobre
-196827);
+196828);
 j) la loi concernant la création d'un office de vérification en métrologie, du 19
-octobre 198228);
+octobre 198229);
 k) la loi d'introduction de la loi fédérale sur les substances explosibles, du 15
-octobre 198429);
+octobre 198430);
 l) la loi d'introduction de la loi fédérale contre la concurrence déloyale (LCD),
-du 4 octobre 198830).
+du 4 octobre 198831).
 Référendum
 
 Art. 102 La présente loi est soumise au référendum facultatif.
@@ -1299,27 +1304,27 @@ avec effet au 1er décembre 1992 pour les articles 8 à 27 et 101, lettre i;
 au 1er juillet 1993 pour le reste de la loi, soit les articles 1 à 7, 28 à 100, lettres
 a à h et j à l, 102, et 103.
 
-21)
+22)
 
 RSN 211.1
 RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-23)
-RLN I 667
 24)
-RSN 312.0
+RLN I 667
 25)
-RLN III 146; actuellement L du 1er février 1993 (RSN 933.10)
+RSN 312.0
 26)
-RLN III 313
+RLN III 146; actuellement L du 1er février 1993 (RSN 933.10)
 27)
-RLN IV 95
+RLN III 313
 28)
-RLN IX 106
+RLN IV 95
 29)
-RLN X 434
+RLN IX 106
 30)
+RLN X 434
+31)
 RLN XIV 26
-22)
+23)
 
 17
 
