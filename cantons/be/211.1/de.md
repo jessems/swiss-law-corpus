@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/122083/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/122106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -180,7 +180,7 @@ Bundesgesetzes vom 30. Juni 1972 über die Änderung des Zivilgesetzbuches erric
 neuen Recht unterstellt worden sind.
 3 Er ist in jedem Fall der zuständige Richter in folgenden vom Partnerschaftsgesetz vorgesehenen Fällen:
 
-[Eingefügt am 8. 9. 2006]
+[Eingefügt am 8. 9. 2005]
 
 Art. 3 Abs. 2. Verweigerung der Zustimmung zur Eintragung der Partnerschaft;
 Art. 9 und 10. Ungültigkeitserklärung der eingetragenen Partnerschaft;
@@ -1685,18 +1685,20 @@ zurückgetreten.] zur Anwendung.
 Art. 138a
 F. Hinterlegung der Einzahlungen auf das Aktienkapital
 ... [Aufgehoben am 14. 3. 1995]
-Art. 139 [Fassung vom 14. 3. 1995]
+Art. 139 [Fassung vom 28. 3. 2006]
 G. Handelsregister
 I. Organisation und Aufsichtsbehörde
-1 Der Kanton Bern wird in die vier Handelsregisterregionen Berner Jura-Seeland, Emmental-Oberaargau,
+1 Für den ganzen Kanton besteht ein Handelsregisteramt.
+2 Die Handelsregisterführerin oder der Handelsregisterführer muss über eine abgeschlossene juristische
 
-Bern-Mitteland und Berner Oberland eingeteilt. Jede Region bildet ein Handelsregisteramt.
-2 Die Handelsregisterführer müssen über eine abgeschlossene juristische Ausbildung verfügen.
-3 Die Organisation der Handelsregister erfolgt durch Dekret des Grossen Rates.
+Ausbildung verfügen.
+3 Der Regierungsrat regelt die Organisation des Handelsregisteramtes. Er kann diese Befugnis der Justiz-
+
+, Gemeinde- und Kirchendirektion übertragen. Diese kann die Geschäftsleitung ernennen.
 4 Die Justiz-, Gemeinde- und Kirchendirektion ist die kantonale Aufsichtsbehörde über das
 
 Handelsregister. Sie nimmt die administrative, organisatorische und fachliche Führung und Beratung der
-Handelsregisterführerinnen und Handelsregisterführer wahr. [Fassung vom 20. 11. 2002]
+Geschäftsleitung des Handelsregisteramtes wahr.
 Art. 140
 II. Ordnungsstrafen
 1 Der Registerführer hat Beteiligte, die trotz seiner Mahnung die Eintragungspflicht nicht erfüllen oder der
@@ -2007,3 +2009,5 @@ BAG 06–39, in Kraft am 1. 1. 2007
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.11.2006 G
 über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
+28.3.2006 B
+BAG 07–73, in Kraft am 1. 9. 2007
