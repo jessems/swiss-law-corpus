@@ -1,589 +1,428 @@
 ---
 jurisdiction: "ZH"
 number: "172.1"
-title: "Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen"
+title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/172.1-047.html"
+version: "2007-09-01"
+source: "https://zh.odat.ch/cc/172.1-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen
+Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR)
 
-(vom 26. Februar 1899)[^1]
+(vom 6. Juni 2005)[^1][^2]
 
-# Erster Abschnitt: Konstituierung des Regierungsrates und seiner Direktionen
+Der Kantonsrat,
 
-###### § 1
+nach Einsichtnahme in den Antrag des Regierungsrates vom 14. Januar 2004[^3] und in den Antrag der Spezialkommission vom 5. November 2004,
 
-Der Regierungsrat besteht aus sieben Mitgliedern. Er konstituiert sich jeweilen nach seiner Gesamterneuerung auf Einladung des ältesten Mitgliedes. Er wählt den Präsidenten und den Vizepräsidenten auf eine einjährige Amtsdauer, welche je mit dem 30. April des folgenden Jahres zu Ende geht; im vierten Jahr der Wahlperiode wird die Amtsdauer des Präsidenten und des Vizepräsidenten durch diejenige der Gesamtbehörde begrenzt.
+beschliesst:
 
-###### § 2
+# Erster Teil: Die Regierung
 
-Der Regierungsrat verteilt die Geschäfte zur Vorbereitung oder Erledigung auf folgende Direktionen:
+## A. Der Regierungsrat
 
-- 1. Direktion des Innern
-- 2. Direktion der Justiz
-- 3. Direktion der Polizei
-- 4. Direktion des Militärs
-- 5. Direktion der Finanzen
-- 6. Direktion der Volkswirtschaft
-- 7. Direktion des Gesundheitswesens
-- 8. Direktion der Fürsorge
-- 9. Direktion des Erziehungswesens
-- 10. Direktion der öffentlichen Bauten Der Regierungsrat kann einzelne Direktionen vereinigen und deren Bezeichnung ändern.[^2] Dem Regierungsrat steht die Befugnis zu, sowohl einzelne Geschäftszweige von dem Geschäftskreis einer Direktion abzutrennen und einer anderen Direktion zuzuweisen als auch zu bestimmen, welcher Direktion allfällige neue Geschäftszweige zu übertragen seien.[^3]
+### I. Zusammensetzung
 
-###### § 3
+###### § 1 Kollegium
 
-Jeder Direktion steht ein Mitglied des Regierungsrates vor, welchem ein Stellvertreter beigegeben wird. Sind beide verhindert, so bezeichnet der Regierungsrat einen ausserordentlichen Stellvertreter.
+<sup>1</sup> Der Regierungsrat besteht aus sieben Mitgliedern. Er wird durch die Staatsschreiberin oder den Staatsschreiber unterstützt.
 
-###### § 4
+<sup>2</sup> Die Mitglieder werden auf vier Jahre gewählt.
 
-Die Bestellung der Direktoren und ihrer Stellvertreter wird vom Regierungsrat beim Beginn seiner Amtstätigkeit und in der Regel für die ganze Dauer derselben vorgenommen.
+<sup>3</sup> Jedes Mitglied steht einer Direktion vor.
 
-Treten während der Amtsdauer Veränderungen im Personalbestand des Regierungsrates ein, so beschliesst derselbe, ob eine Neubestellung der Direktionen stattzufinden habe oder ob neu eingetretene Mitglieder in die Stellung ihrer Vorgänger einrücken sollen.
+### II. Aufgaben
 
-Kein Mitglied des Regierungsrates ist verpflichtet, länger als zwei aufeinanderfolgende Amtsdauern der gleichen Direktion vorzustehen.
+###### § 2 Planung, Zielsetzung und Führung
 
-###### § 5
+<sup>1</sup> Dem Regierungsrat obliegt die politische Planung und Führung auf Ebene des Kantons.
 
-Den Direktionen des Regierungsrates sind nach Massgabe der besonderen Gesetzesvorschriften ständige Kommissionen beigegeben, welchen die Aufsicht über die unter der Oberaufsicht des Regierungsrates stehenden kantonalen Anstalten oder die Begutachtung oder Erledigung von Verwaltungsgeschäften übertragen wird. Kommissionen mit begutachtender Kompetenz kann der Regierungsrat von sich aus bestellen.
+<sup>2</sup> Er bestimmt die Ziele, Mittel und Massnahmen seiner Politik.
 
-Pflichten und Befugnisse dieser Kommissionen werden auf dem Verordnungsweg festgestellt.
+<sup>3</sup> Er trifft alle Vorkehren, um die Regierungstätigkeit jederzeit sicherzustellen.
 
-In diesen Kommissionen ist der Vorsteher der betreffenden Direktion von Amtes wegen Vorsitzender, der Sekretär der Direktion oder der betreffenden Abteilung deren Aktuar. Die Mitglieder werden vom Regierungsrat auf Antrag der betreffenden Direktion gewählt, soweit nicht für die eine oder andere Kommission in anderen Gesetzen abweichende Bestimmungen getroffen sind.
+<sup>4</sup> Die Mitglieder des Regierungsrates räumen den Regierungsaufgaben Vorrang gegenüber der Führung der Verwaltung ein.
 
-. . .[^4]
+###### § 3 Richtlinien der Regierungspolitik
 
-###### § 6
+<sup>1</sup> Zu Beginn einer Amtsdauer erstellt der Regierungsrat die Richtlinien der Regierungspolitik und bringt sie dem Kantonsrat zur Kenntnis. Die Richtlinien geben Auskunft über die in der Amtsdauer angestrebten Ziele.
 
-Das Sekretariat beim Regierungsrat wird von einem durch diese Behörde gewählten Staatsschreiber besorgt.
+<sup>2</sup> Die rollende Planung gemäss dem Gesetz über Controlling und Rechnungslegung wird auf die Richtlinien der Regierungspolitik ausgerichtet.
 
-Der Staatsschreiber ist der Vorstand der Staatskanzlei und als solcher dem Präsidenten des Regierungsrates unterstellt.
+<sup>3</sup> Am Ende der Amtsdauer prüft der Regierungsrat, ob die Ziele erreicht werden konnten, und erstattet dem Kantonsrat Bericht.
 
-###### § 7[^5]
+###### § 4 Finanzwirksame Beschlüsse
 
-###### § 8
+Der Regierungsrat prüft seine finanzwirksamen Beschlüsse auf ihre Wirtschaftlichkeit sowie auf ihre finanzielle und konjunkturpolitische Tragbarkeit.
 
-Das Sekretariat bei den Direktionen und den ihnen beigegebenen Kommissionen wird durch die erforderliche Zahl von Direktionssekretären besorgt.
+###### § 5 Rechtsetzung
 
-. . .[^4]
+<sup>1</sup> Der Regierungsrat leitet das Vorverfahren der Verfassungs- und Gesetzgebung. Das Vorschlagsrecht von Volk und Kantonsrat bleibt vorbehalten.
 
-Der Regierungsrat bestimmt, für welche Geschäftszweige besondere Protokolle geführt werden sollen.
+<sup>2</sup> Er legt dem Kantonsrat Entwürfe zu Verfassungsänderungen und Gesetzen vor und erlässt die Verordnungen im Rahmen und auf der Grundlage von Verfassung und Gesetz.
 
-###### § 9[^6]
+<sup>3</sup> Der Regierungsrat überprüft seine Rechtsetzungsarbeiten auf ihre Übereinstimmung mit den in den Richtlinien der Regierungspolitik und in der rollenden Planung vorgegebenen Gesetzgebungszielen.
 
-Zur Besorgung der Geschäfte der Staatskanzlei und der Direktionen wird das notwendige Personal angestellt.
+###### § 6 Vollzug und Rechtspflege
 
-###### § 10
+<sup>1</sup> Der Regierungsrat sorgt für den Vollzug des übergeordneten, des interkantonalen und des kantonalen Rechts.
 
-Die Aufsicht über die Direktionskanzleien steht den Direktionssekretären zu; die Oberaufsicht üben die Direktionsvorstände aus.
+<sup>2</sup> Er übt die Verwaltungsrechtspflege aus, soweit sie ihm durch die Gesetzgebung übertragen ist. Durch Verordnung kann er eine Rekurskommission einsetzen, die an seiner Stelle entscheidet.
 
-###### § 11[^4]
+###### § 7 Internationale und interkantonale Verträge
 
-# Zweiter Abschnitt: Pflichten und Befugnisse des Regierungsrates und seiner Direktionen
+<sup>1</sup> Der Regierungsrat vertritt den Kanton gegen aussen.
 
-## A. Gesamt-Regierungsrat
+<sup>2</sup> Er handelt die internationalen und interkantonalen Verträge aus.
 
-###### § 12
+<sup>3</sup> Der Regierungsrat schliesst im eigenen Namen ab:
 
-Dem Präsidenten steht die Leitung der Geschäfte des Regierungsrates zu. Er kann in minder wichtigen, jedoch dringlichen Fällen einzelne Geschäfte von sich aus erledigen. Solche Verfügungen sind in der nächsten Sitzung der Genehmigung der Gesamtbehörde zu unterbreiten.
+- a. Verträge, die dem Kanton nur Rechte bringen,
+- b. Abkommen über den Vollzug von Erlassen,
+- c. Verträge, zu deren Abschluss er durch ein Gesetz oder den Kantonsrat ermächtigt ist,
+- d. Verträge über Gegenstände, zu deren Regelung er im innerkantonalen Bereich allein zuständig wäre.
 
-###### § 13
+<sup>4</sup> Der Regierungsrat informiert den Kantonsrat über die Aussenbeziehungen.
 
-Der endgültige Entscheid über alle Angelegenheiten, deren Besorgung dem Regierungsrat zukommt, geht von der Gesamtbehörde aus.[^7]
+###### § 8 Aufsicht
 
-Der Regierungsrat bestimmt die Angelegenheiten, deren Erledigung er den Direktionen oder Amtsstellen überträgt. Er legt fest, ob die Amtsstellen im eigenen oder im Namen der Direktion entscheiden.[^7]
+<sup>1</sup> Der Regierungsrat beaufsichtigt die Verwaltung. Er wird dabei durch die Staatskanzlei und die Finanzkontrolle unterstützt.
 
-Der Regierungsrat entscheidet endgültig über Kompetenzanstände unter den Direktionen.
+<sup>2</sup> Nach Massgabe der besonderen Gesetzesbestimmungen beaufsichtigt er:
 
-###### § 14
+- a. Organisationen des kantonalen öffentlichen Rechts,
+- b. privatrechtlich organisierte Träger von Verwaltungsaufgaben, soweit es um Tätigkeiten im Zusammenhang mit der übertragenen Aufgabe geht.
 
-Die Vorbehandlung der Geschäfte steht in der Regel den Direktionen zu. Der Regierungsrat ist jedoch ausnahmsweise befugt, hiefür besondere Kommissionen aus seiner Mitte zu bestellen, in welche auch Personen, die der Behörde nicht angehören, gewählt werden können; in solchen Fällen ist aber vor definitiver Beschlussfassung derjenigen Direktion, in deren Geschäftskreis der Gegenstand fallen würde, Gelegenheit zur Meinungsäusserung zu geben.
+###### § 9 Information und Kommunikation
 
-. . .[^4]
+<sup>1</sup> Der Regierungsrat pflegt die Beziehungen zur Öffentlichkeit sowie zu den Behörden des Bundes, der anderen Kantone und der Gemeinden.
 
-###### § 15
+<sup>2</sup> Er sorgt für eine koordinierte und kontinuierliche Information der Öffentlichkeit und für eine offene Kommunikation in der Verwaltung.
 
-Der Regierungsrat kann bei Behandlung von Gegenständen, für welche besondere Fachkenntnis erforderlich ist, Sachverständige zu seinen Sitzungen berufen.
+### III. Organisation
 
-###### § 16
+###### § 10 Konstituierung und Amtsantritt
 
-Der Regierungsrat trifft die zur Vollziehung seiner Beschlüsse nötigen Anordnungen entweder von sich aus oder durch seine Direktionen.
+Die Mitglieder des Regierungsrates versammeln sich unmittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. Sie treten damit ihr Amt an.
 
-###### § 17
+###### § 11 Kollegium und Direktionen
 
-Die Mitglieder des Regierungsrates leiten und überwachen als Direktionsvorstände die gesamte in ihren Geschäftskreis fallende Verwaltung. Zu diesem Behuf stehen ihnen zu jeder Zeit die Protokolle und Akten des Regierungsrates, der Direktionen und der ihnen unterstellten Behörden offen.
+<sup>1</sup> Der Regierungsrat trifft seine Entscheide als Kollegium. Die Mitglieder des Regierungsrates vertreten die Entscheide des Kollegiums. Sie räumen der Vertretung des Kollegiums gegenüber ihrer Stellung als Vorsteherin oder Vorsteher einer Direktion den Vorrang ein.
 
-Die Direktionsvorstände sind berechtigt, nach Massgabe der ihnen erteilten Kredite Gutachten von Sachverständigen oder von anderen Direktionen einzuziehen, sich von kantonalen und auswärtigen Behörden
+<sup>2</sup> Der Regierungsrat entscheidet endgültig über Kompetenzkonflikte zwischen den Direktionen.
 
-−
+###### § 12 Stellvertretung
 
-letzteres unter Vorbehalt der Einschränkungen der Bundesgesetzgebung
+<sup>1</sup> Der Regierungsrat bezeichnet für jedes seiner Mitglieder aus seiner Mitte eine Stellvertreterin oder einen Stellvertreter.
 
-−
+<sup>2</sup> Sind beide verhindert, bezeichnet der Regierungsrat aus seiner Mitte eine ausserordentliche Stellvertreterin oder einen ausserordentlichen Stellvertreter.
 
-Bericht erstatten zu lassen und die notwendigen Massregeln selbst anzuordnen oder deren Anordnung dem Regierungsrat zu beantragen.
+### IV. Verfahren
 
-Den Direktionsvorständen obliegt ferner die Ausarbeitung von Entwürfen zu Gesetzen und Verordnungen innerhalb ihres Geschäftskreises und die Berichterstattung an den Regierungsrat über den Gang der Verwaltung in ihrem Geschäftskreis.
+###### § 13 Einberufung
 
-###### § 18[^8]
+<sup>1</sup> Der Regierungsrat versammelt sich, so oft es der Geschäftsgang erfordert.
 
-Der Regierungsrat, die Direktionen und die Staatskanzlei führen eine integrierte Planung der Verwaltungstätigkeit für die Umsetzung ihrer Aufgabenerfüllung.
+<sup>2</sup> Er wird im Auftrag der Regierungspräsidentin oder des Regierungspräsidenten durch die Staatsschreiberin oder den Staatsschreiber einberufen.
 
-Die Planung dient:
+<sup>3</sup> Jedes Mitglied des Regierungsrates kann jederzeit die Durchführung einer Sitzung verlangen.
 
-- a) der strategischen Zielfestlegung und Steuerung auf Regierungs- und Direktionsstufe
-- b) der operativen Zielfestlegung und Steuerung auf Direktions- und Betriebsstufe. Die beiden Planungsstufen sind aufeinander abzustimmen. Die Planung umfasst Ziele, Leistungsmenge und -qualität sowie die damit verbundenen Kosten, Stellen und Organisationsstrukturen.
+###### § 14 Vorbereitung und Vorgaben
 
-###### § 18a[^9]
+<sup>1</sup> Die Direktionen und die Staatskanzlei bereiten die Geschäfte des Regierungsrates vor und stellen Antrag.
 
-Die Direktionen und die Staatskanzlei können zur Führungsunterstützung Inspektorate errichten.
+<sup>2</sup> Bei Geschäften von wesentlicher Bedeutung kann der Regierungsrat der vorbereitenden Stelle die inhaltlichen Ziele und den Rahmen vorgeben.
 
-###### § 19
+###### § 15 Vorsitz und Teilnahme
 
-Der Regierungsrat hat seinen Geschäftsbericht bis Ende Mai dem Kantonsrat vorzulegen.
+<sup>1</sup> Die Regierungspräsidentin oder der Regierungspräsident leitet die Verhandlungen des Regierungsrates.
 
-## B. Die einzelnen Direktionen Direktion des Innern
+<sup>2</sup> An den Sitzungen nehmen die Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber teil.
 
-###### § 20[^10]
+<sup>3</sup> Der Regierungsrat kann weitere Personen beiziehen.
 
-Die Direktion des Innern übt die Aufsicht über das Gemeindewesen aus; ferner ist ihr das Kirchenwesen unterstellt.
+###### § 16 Verhandlungen
 
-Der Direktion des Innern steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>1</sup> Der Regierungsrat entscheidet in der Regel nach gemeinsamer Beratung seiner Mitglieder.
 
-- 1. Änderungen im Bestand der Gemeinden; Änderung und Bereinigung der Gemeinde- und Bezirksgrenzen;
-- 2. Anordnung von Wahlen und Abstimmungen, Prüfung und Anerkennung von Wahlergebnissen; Anstände bei Wahlen und Abstimmungen;
-- 3. Bürgerrechtsverhältnisse;
-- 4. Kultusangelegenheiten;
-- 5. Streitigkeiten in Gemeinde- und Korporationsangelegenheiten;
-- 6. Gebäudeversicherung, Kantonale Feuerpolizei und Kantonale Feuerwehr gemäss den betreffenden Gesetzen und Verordnungen.
+<sup>2</sup> Er bestimmt die Geschäfte, bei denen er in einem vereinfachten Verfahren entscheidet. Jedes Mitglied kann die Beratung verlangen.
 
-###### § 21
+<sup>3</sup> Die Staatsschreiberin oder der Staatsschreiber hat beratende Stimme.
 
-Der Direktion des Innern steht die Erledigung in folgenden Geschäften zu:
+<sup>4</sup> Die Sitzungsergebnisse werden protokolliert. Eine Minderheit der Behörde ist berechtigt, ihre Stimmabgabe unter Anführung der von ihr geltend gemachten Gründe im Protokoll vermerken zu lassen.
 
-- 1. Anordnung von Bezirkswahlen;
-- 2. Oberaufsicht über die Bezirksratskanzleien, die Gemeinde- und Korporationsverwaltungen;
-- 3. Zivilstandswesen (einschliesslich Namensänderungen und Erklärung der Ehemündigkeit);
-- 4. Aufsicht über das Statistische Amt;
-- 5. [^11]
+###### § 17 Beschlussfähigkeit
 
-## Direktion der Justiz
+<sup>1</sup> Der Regierungsrat kann beschliessen, wenn wenigstens vier Mitglieder anwesend sind.
 
-###### § 22
+<sup>2</sup> Sind wegen Krankheit, Ausstandsgründen oder anderen unabwendbaren Verhinderungen nur drei Mitglieder anwesend, können sie beschliessen, sofern sie das betreffende Geschäft einstimmig für dringlich erklären.
 
-Der Direktion der Justiz steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>3</sup> Der Regierungsrat entscheidet mit Stimmenmehrheit. Sitzt er in ungerader Zahl, stimmt sein vorsitzendes Mitglied nur bei Stimmengleichheit mit. Für die übrigen Mitglieder herrscht Stimmzwang. Sitzt er in gerader Zahl, stimmt das vorsitzende Mitglied mit. Bei Stimmengleichheit zählt seine Stimme doppelt.
 
-- 1. Gegenstände aus dem Gebiet der Strafrechtspflege, soweit die Verwaltungsbehörden zuständig sind, insbesondere: Auslieferung von Verbrechern; Entscheid über streitige Ordnungsstrafen; Behandlung von Begnadigungsgesuchen; Entscheid über Vollziehung auswärtiger Strafurteile gegen Kantonseinwohner;
-- 2. Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland;
-- 3. Handhabung des Gesetzes betreffend die Abtretung von Privatrechten[^12];
-- 4. Oberaufsicht über die Bezirksgefängnisse und über die Straf- und Arbeitserziehungsanstalten.
+###### § 18 Ausstandspflicht
 
-###### § 23
+<sup>1</sup> Mitglieder des Regierungsrates sowie die Staatsschreiberin oder der Staatsschreiber treten bei der Beratung und Beschlussfassung in den Ausstand, wenn Anordnungen der von ihnen geleiteten Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz haben, vor dem Regierungsrat angefochten werden.
 
-Der Direktion der Justiz steht die Erledigung in folgenden Geschäften zu:
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes[^4].
 
-- 1. Zivilrecht und Zivilprozessrecht, Schuldbetreibungs- und Konkursrecht, soweit nicht andere Direktionen zuständig sind, insbesondere:
-  - a) Vormundschafts- sowie Eltern- und Kindesrecht (ausgenommen Erklärung der Ehemündigkeit),
-  - b) Handels- und Güterrechtsregister;
-- 2. Entscheid über Rekurse gegen Verfügungen der Staatsanwaltschaft und Aufsicht über die Staatsanwaltschaft;
-- 3. Anordnung des Vollzuges von Strafen und Massnahmen, bedingte Entlassung, Schutzaufsicht;
-- 4. Oberaufsicht über die Handhabung der Bussenkompetenz durch die Verwaltungsstellen;
-- 5. Aufsicht über die Bezirksgefängnisse und über die Straf- und Arbeitserziehungsanstalten;
-- 6. Vollzug des Gesetzes über die Bezirkshauptorte[^13].
+###### § 19 Ausschluss der Öffentlichkeit
 
-## Direktion der Polizei
+Die Verhandlungen des Regierungsrates sind nicht öffentlich.
 
-###### § 24
+###### § 20 Entschädigung
 
-Der Direktion der Polizei steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+Die Entschädigung der Mitglieder des Regierungsrates wird durch den Kantonsrat festgesetzt.
 
-- 1. Ausweisung von Ausländern;
-- 2. Entscheid über streitige Anordnungen von Schutzmassregeln gegen den Betrieb sicherheitsgefährdender Gewerbe;
-- 3. Entscheid über streitige polizeiliche Anordnungen betreffend Mass und Gewicht, Hausierwesen usw.
+## B. Das Regierungspräsidium
 
-###### § 24a
+###### § 21 Wahl
 
-Der Direktion der Polizei steht die Erledigung in folgenden Geschäften zu:
+<sup>1</sup> Der Regierungsrat wählt die Regierungspräsidentin oder den Regierungspräsidenten sowie die Vizepräsidentin oder den Vizepräsidenten auf eine einjährige Amtsdauer. Diese endet am 30. April und im Jahr der Gesamterneuerung mit der Amtsdauer der Gesamtbehörde.
 
-- 1. Massnahmen in bezug auf die Kantonspolizei und deren Angehörige nach Massgabe der betreffenden Gesetzgebung;
-- 2. Handhabung der Kriminalpolizei;
-- 3. Handhabung der Fremdenpolizei und des Flüchtlingswesens;
-- 4. Handhabung der Sicherheitspolizei;
-- 5. Handhabung der Verkehrspolizei; Erteilung und Entzug von Hausier- und Marktpatenten; Massregeln gegen das Lotteriewesen; Vollzug des Bundesgesetzes über die Handelsreisenden[^14];
-- 6. Handhabung der Sittenpolizei;
-- 7. Auswanderungswesen;
-- 8. Aufsicht über die Bezeichnung der Hunde.
+<sup>2</sup> Sind die Präsidentin oder der Präsident wie auch ihre oder seine Stellvertretung an der Amtsführung verhindert, bestimmt der Regierungsrat eine ausserordentliche Stellvertretung.
 
-## Direktion des Militärs
+###### § 22 Aufgaben
 
-###### § 25
+<sup>1</sup> Die Präsidentin oder der Präsident leitet die Geschäfte des Regierungsrates.
 
-Der Direktion des Militärs steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>2</sup> Die Präsidentin oder der Präsident
 
-- 1. Aufbietung von Truppen in der Stärke von mehr als einer Kompanie zum kantonalen Dienst;
-- 2. Ernennung und Entlassung von Offizieren gemäss der Bundesgesetzgebung;
-- 3. Staatsbeiträge an Militärvereine.
+- a. sorgt dafür, dass der Regierungsrat seine Aufgaben rechtzeitig, zweckmässig und koordiniert an die Hand nimmt und abschliesst,
+- b. bereitet die Verhandlungen des Regierungsrates vor und schlichtet in strittigen Fragen,
+- c. wacht darüber, dass die Aufsicht des Regierungsrates über die kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
 
-###### § 25a
+<sup>3</sup> Zur Erfüllung dieser Aufgaben kann die Präsidentin oder der Präsident Abklärungen und Massnahmen beantragen.
 
-Der Direktion des Militärs steht die Erledigung in folgenden Geschäften zu:
+###### § 23 Präsidialentscheide
 
-- 1. Vollziehung der militärischen Anordnungen der Bundesbehörden;
-- 2. Dienstaufgebot und Unterbringung kleinerer Truppenabteilungen im kantonalen Dienst bis zur Stärke einer Kompanie;
-- 3. Ernennungen für Militärstellen, soweit sie nach der Gesetzgebung der Direktion zustehen;
-- 4. Überwachung der gesamten Militärverwaltung und der Kontrollführung; Beaufsichtigung der Verrichtungen der Kreiskommandanten, des Kriegskommissariates, der Zeughausdirektion, der Kasernenverwaltung;
-- 5. Kontrolle der Tätigkeit der freiwilligen Militärvereine und Ausrichtung der Staatsbeiträge an die Schiessvereine;
-- 6. Überwachung des Militärpflichtersatzwesens nach Massgabe der betreffenden Gesetzgebung; Erledigung der diesfälligen Rekurse;
-- 7. Durchführung und Überwachung des Zivilschutzes;
-- 8. Durchführung von Jugend und Sport.
+<sup>1</sup> Ist die rechtzeitige Behandlung dringender Angelegenheiten im Regierungsrat nicht möglich, entscheidet die Präsidentin oder der Präsident an dessen Stelle.
 
-## Direktion der Finanzen
+<sup>2</sup> Diese Entscheide werden dem Regierungsrat zur Kenntnis gebracht.
 
-###### § 26
+<sup>3</sup> Der Regierungsrat kann die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten ermächtigen, Angelegenheiten von geringer Bedeutung selbst zu entscheiden.
 
-Der Direktion der Finanzen steht ausser den im Finanzhaushaltsgesetz geregelten Bereichen die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+## C. Die Staatskanzlei
 
-- 1. Rekurs- und Beschwerdeentscheide in Steuerstreitigkeiten nach den massgebenden Gesetzen und andere Steuersachen;
-- 2. Kauf und Verkauf von Liegenschaften; Abschluss von Miet- und Pachtverträgen, wenn der Zins einen vom Kantonsrat festzusetzenden Betrag[^15] übersteigt;
-- 3. Salz- und Bergregal, inbegriffen Schürfbewilligungen und Bergwerkskonzessionen;
-- 4. Fischerei- und Jagdsachen nach den massgebenden Gesetzen;
-- 5. Rekurse über Erteilung und Entzug von Wirtschaftspatenten und von Patenten für den Kleinverkauf geistiger Getränke sowie über die Festsetzung der Taxen.
+###### § 24 Funktion und Stellung
 
-###### § 27
+<sup>1</sup> Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates und seines Präsidiums und dessen Verbindungsstelle zum Kantonsrat.
 
-Der Direktion der Finanzen steht die Erledigung in folgenden Geschäften zu:
+<sup>2</sup> Organisation und Führung der Staatskanzlei richten sich unter Vorbehalt besonderer Anordnungen des Regierungsrates nach den Bestimmungen dieses Gesetzes über die kantonale Verwaltung mit Ausnahme der Bestimmung über die Generalsekretariate.
 
-- 1. Aufsicht über das Salz- und das Bergregal;
-- 2. Entscheidungen in Steuersachen nach den massgebenden Gesetzen;
-- 3. Aufsicht über den Gebührenbezug der Notariate;
-- 4. Abschluss von Miet- und Pachtverträgen bis zu einem vom Kantonsrat festzusetzenden Betrag[^15];
-- 5. Erteilung und Entzug von Wirtschaftspatenten und von Patenten für den Kleinverkauf geistiger Getränke sowie Festsetzung der Taxen;
-- 6. Verwaltung des Fischerei- und Jagdregals, Aufsicht über Fischerei und Jagd.
+###### § 25 Staatsschreiberin oder Staatsschreiber
 
-## Direktion der Volkswirtschaft
+<sup>1</sup> Der Regierungsrat stellt die Staatsschreiberin oder den Staatsschreiber und deren oder dessen Stellvertretung an.
 
-###### § 28
+<sup>2</sup> Die Staatsschreiberin oder der Staatsschreiber ist der Präsidentin oder dem Präsidenten unterstellt.
 
-Der Direktion der Volkswirtschaft sind die Gebiete der Landwirtschaft, des Gewerbes, Handels und Verkehrs unterstellt.
+<sup>3</sup> Die Staatsschreiberin oder der Staatsschreiber leitet die Staatskanzlei. Sie oder er hat gegenüber der Staatskanzlei die Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.
 
-Ihr steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:[^16]
+###### § 26 Aufgaben
 
-- a) in eigener Kompetenz:
-  - 1. Genehmigung der Statuten über Bodenverbesserungen und Bestimmung der Staatsbeiträge;
-  - 2. Flurstreitigkeiten;
-  - 3. wichtigere Massnahmen betreffend das Katasterwesen und bezüglich Staatsbeiträge;
-  - 4. Massnahmen betreffend Feststellung beziehungsweise Erhaltung der Kantonsgrenze und betreffend die Kantonskarte;
-  - 5. Wahl der amtlichen Tierärzte und ihrer Adjunkte;
-  - 6. Wahl der kantonalen Forstbeamten;
-  - 7. Arbeitnehmerschutz, Ladenschluss und Ruhetage.
-- b) in Verbindung mit dem Verkehrsrat:
-  - 1. Erweiterung des Verbundgebietes auf andere Kantone;
-  - 2. Rahmenkredit an den Verkehrsverbund für eine Fahrplanperiode von mindestens zwei Jahren;
-  - 3. Grundsätze der Tarifordnung und der mittel- und langfristigen Entwicklung des Angebots;
-  - 4. Festsetzung des Kostenverteilschlüssels unter den Gemeinden;
-  - 5. Erlass einer Verordnung über die Grundsätze der Rechnungsführung der Transportunternehmungen;
-  - 6. Bau und Betrieb von Parkierungsanlagen, die den Benützern des öffentlichen Verkehrs vorbehalten sind, zusammen mit der Direktion der öffentlichen Bauten.
+<sup>1</sup> Die Staatskanzlei berät und unterstützt den Regierungsrat und das Präsidium bei der Wahrnehmung der Regierungsaufgaben.
 
-###### § 29
+<sup>2</sup> Sie ist insbesondere in folgenden Bereichen tätig:
 
-Der Direktion der Volkswirtschaft steht die Erledigung in folgenden Geschäften zu:
+- a. gesamtheitliche Führung und Steuerung der Verwaltung,
+- b. Koordination der Verwaltungstätigkeit,
+- c. Abklärung rechtlicher Fragen,
+- d. Information der Öffentlichkeit in Zusammenarbeit mit den Direktionen,
+- e. Information zwischen dem Regierungsrat und den Direktionen,
+- f. Vertretung gegen aussen.
 
-- 1. Führung der landwirtschaftlichen und Aufsicht über die übrigen Berufsschulen;
-- 2. Aufsicht über das Flur- und Katasterwesen;
-- 3. Aufsicht über den Vollzug des Viehversicherungsgesetzes[^17] und Ausrichtung der Beiträge an Viehverluste;
-- 4. Landwirtschaftliches Prämierungswesen;
-- 5. Massnahmen gegen Schädlinge der Landwirtschaft;
-- 6. Schutzmassregeln gegen Viehseuchen;
-- 7. Aufsicht über den Viehverkehr und Erteilung der Viehhandelspatente;
-- 8. Oberaufsicht über die Tierärzte;
-- 9. Aufsicht über die Forstpolizei;
-- 10. Vollzug des Gesetzes über den Verkehr mit Wertpapieren[^18] und Aufsicht über das Börsenkommissariat;
-- 11. Vollzug des Arbeitsgesetzes[^19].
+<sup>3</sup> Der Regierungsrat kann für die Informationsaufgaben der Staatskanzlei eine Regierungssprecherin oder einen Regierungssprecher bezeichnen.
 
-## Direktion des Gesundheitswesens
+## D. Ausschüsse und Kommissionen
 
-###### § 30
+###### § 27 Ausschüsse des Regierungsrates
 
-Der Direktion des Gesundheitswesens steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>1</sup> Für bestimmte Geschäfte kann der Regierungsrat aus seiner Mitte Ausschüsse bestellen. Diese bestehen in der Regel aus drei Mitgliedern.
 
-- 1. Streitigkeiten über den Vollzug des Gesetzes über das Gesundheitswesen[^20] sowie der zugehörigen Verordnungen;
-- 2. wichtigere Massnahmen zum Schutze gegen gesundheitsschädliche Einflüsse;
-- 3. Oberaufsicht über die Krankenhäuser.
+<sup>2</sup> Die Ausschüsse bereiten Beratungen und Entscheidungen des Regierungsrates vor oder führen für das Kollegium Verhandlungen mit andern Behörden oder mit Privaten.
 
-###### § 31
+<sup>3</sup> Die Ausschüsse werden durch die Staatskanzlei unterstützt.
 
-Der Direktion des Gesundheitswesens steht die Erledigung in folgenden Geschäften zu:
+###### § 28 a. Beratende Kommissionen
 
-- 1. Aufsicht über die amtlichen Ärzte;
-- 2. Zulassung zu den medizinischen und pharmazeutischen Berufen und Hilfsberufen;
-- 3. Aufsicht über die Apotheken, Drogerien und den Verkehr mit Heilmitteln und Giften;
-- 4. Bekämpfung der übertragbaren Krankheiten;
-- 5. Vollzug des Gesetzes über das Gesundheitswesen[^20] sowie der zugehörigen Verordnungen;
-- 6. Führung des kantonalen Laboratoriums;
-- 7. Führung der kantonalen Krankenhäuser und Aufsicht über die privaten Krankenhäuser.
+Der Regierungsrat kann Kommissionen einsetzen, die
 
-## Direktion der Fürsorge
+- a. ihn beraten,
+- b. seine Geschäfte vorbereiten oder begutachten,
+- c. selbstständige Verwaltungseinheiten sowie Organisationen und Personen gemäss § 8 Abs. 2 beaufsichtigen.
 
-###### § 32
+###### § 29 b. Kommissionen mit Entscheidungsbefugnissen
 
-Der Direktion der Fürsorge steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+Die Übertragung von Aufgaben des Regierungsrates auf Kommissionen mit Entscheidungsbefugnissen bedarf einer gesetzlichen Grundlage.
 
-- 1. [^21] Staatsbeiträge für Altersheime und Invalideneinrichtungen sowie Heime gemäss Sozialhilfegesetz[^22];
-- 2. [^21] Rekurse im Bereich der öffentlichen Sozialhilfe;
-- 3. Verteilung des Alkoholzehntels.
+###### § 30 c. Einsetzung
 
-###### § 32a
+<sup>1</sup> Der Regierungsrat setzt Kommissionen durch Beschluss ein.
 
-Der Direktion der Fürsorge steht die Erledigung in folgenden Geschäften zu:
+<sup>2</sup> Er regelt durch Verordnung oder einzelfallweise die Grundzüge ihrer Aufgaben, Zuständigkeiten und Organisation.
 
-- 1. [^21] Vollzug der staatlichen Aufgaben im Bereich der öffentlichen Sozialhilfe;
-- 2. Vollzug des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^23];
-- 3. Aufsicht über den Vollzug des Gesetzes über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung[^24];
-- 4. Vollzug des Kinderzulagengesetzes[^25], soweit nicht die kantonale Familienausgleichskasse zuständig ist.
+<sup>3</sup> Kommissionen werden administrativ einer Direktion oder der Staatskanzlei zugeordnet.
 
-## Direktion des Erziehungswesens
+###### § 31 Wahlen und Abstimmungen
 
-###### § 33
+<sup>1</sup> Die Wahlen und Abstimmungen in den Ausschüssen und Kommissionen richten sich nach den entsprechenden Bestimmungen für die Gemeindebehörden.
 
-Der Direktion des Erziehungswesens steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>2</sup> Abweichendes Gesetzes- und Verordnungsrecht bleibt vorbehalten.
 
-- a) in Verbindung mit dem Erziehungsrat:
-  - 1. Wahl beziehungsweise Bestätigung der Vorstände (Rektoren und Direktoren) und Lehrer an den höheren Unterrichtsanstalten und Festsetzung der Besoldungen;
-  - 2. [^26]
-  - 3. Trennung und Vereinigung von Schulgemeinden und Sekundarschulkreisen[^27];
-  - 4. Errichtung neuer Lehrstellen und neuer Schulklassen an den höheren Unterrichtsanstalten;
-  - 5. Gewährung von Ruhegehalten;
-- b) in eigener Kompetenz:
-  - 6.
-  - 7. Verabreichung der Staatsbeiträge für das Schulwesen an die Gemeinden;
-  - 8. Bestellung der Aufsichtskommissionen.
+# Zweiter Teil: Die Verwaltung
 
-###### § 34
+## A. Grundlagen
 
-Der Direktion des Erziehungswesens steht die Erledigung in folgenden Geschäften zu:
+###### § 32 Unterstellung und Steuerung der Verwaltung
 
-- a) in Verbindung mit dem Erziehungsrat:
-  - 1. Oberaufsicht über das gesamte Unterrichtswesen, die Privatlehranstalten inbegriffen, mit Vorbehalt von § 29 Ziffer 1;
-  - 2. [^26]
-  - 3. Patentierung der Volksschullehrer;
-  - 4. [^28] Genehmigung der Lehrpläne der Schulen;
-  - 5. [^26]
-  - 6.
-  - 7. Bestimmung der Zahl der in das Lehrerseminar aufzunehmenden Schüler;
-  - 8. Besetzung der Verweserstellen an Primar- und Sekundarschulen im Frühling und Herbst;
-  - 9. Festsetzung der obligatorischen Lehrmittel und Erteilung von Aufträgen zur Bearbeitung von Lehrmitteln;
-  - 10.
-  - 11. Anordnung der ausserordentlichen Schulinspektionen;
-  - 12. Suspension von Lehrern;
-  - 13. Versetzung von Lehrern in den Ruhestand;
-  - 14.
-  - 15. Abnahme der Jahresberichte der unteren Schulbehörden;
-- b) in eigener Kompetenz:
-  - 16. Urlaubserteilung an Lehrer und Fürsorge für Stellvertretung;
-  - 17.
-  - 18. [^26]
-  - 19. Bestellung von Vikariaten und Verwesereien an Primar- und Sekundarschulen während des Schuljahres.
+<sup>1</sup> Der Regierungsrat leitet und steuert die Verwaltungstätigkeit.
 
-## Direktion der öffentlichen Bauten
+<sup>2</sup> Er beachtet dabei die Grundsätze zeitgemässer Verwaltungsführung und insbesondere den Grundsatz der Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
-###### § 35
+<sup>3</sup> Er fördert die Leistungs- und Erneuerungsfähigkeit der Verwaltung.
 
-Der Direktion der öffentlichen Bauten steht die Antragstellung und Berichterstattung insbesondere für folgende Geschäfte zu:
+<sup>4</sup> Er koordiniert die Verwaltungstätigkeit der Direktionen und passt die Organisation der Verwaltung veränderten Verhältnissen an.
 
-- 1. Neubau und Einteilung von Strassen;
-- 2. Anordnung von Wasserbauten, Wuhrungen usw. mit Ausgaben über einem vom Kantonsrat festzusetzenden Betrag und Einholung der bezüglichen Bundessubventionen;
-- 3. Verabreichung von Staatsbeiträgen an Strassen-, Wasserbauten usw.;
-- 4. Bewilligung zur Errichtung von Fähren und Stegen über die öffentlichen Gewässer;
-- 5. Streitigkeiten betreffend Strassen- und Wasserbauten;
-- 6. Streitigkeiten über die Pflicht des Unterhalts von öffentlichen Strassen und Wegen, von Brücken, Wuhrungen und Dämmen;
-- 7. Erteilung von Wasserrechtskonzessionen;
-- 8. Begutachtung der Konzessionsgesuche und der bautechnischen Vorlagen für Normal- und Nebenbahnen[^29];
-- 9. Erteilung von Konzessionen an Strassenbahnen[^29];
-- 10. Oberaufsicht über das Planungs- und Bauwesen und Entscheide über den Vollzug des Planungs- und Baugesetzes[^30], soweit dieses Gesetz oder das übrige kantonale Recht nichts Besonderes bestimmt;
-- 11. Vorlagen betreffend Neubau von Staatsgebäuden, Beschlüsse betreffend Reparaturen, wenn die Kosten einen vom Kantonsrat festzusetzenden Betrag übersteigen;
-- 12. Genehmigung von Verträgen, welche einen vom Kantonsrat festzusetzenden Betrag übersteigen;
-- 13. Beschlüsse betreffend Führung von Prozessen oder Abschluss von Vergleichen, wenn der Streitwert einen vom Kantonsrat festzusetzenden Betrag übersteigt.
+###### § 33 Handlungsgrundsätze
 
-###### § 36
+<sup>1</sup> Die Verwaltung handelt nach Verfassung und Gesetz. Sie beachtet dabei die Grundsätze der Wirtschaftlichkeit, der Bürgernähe und der Nachhaltigkeit.
 
-Der Direktion der öffentlichen Bauten steht die Erledigung in folgenden Geschäften zu:
+<sup>2</sup> Sie richtet ihr Handeln nach Zielen und Prioritäten des Regierungsrates.
 
-- 1. Genehmigung von Verträgen, wenn es sich um eine Ausgabe bis zu einem vom Kantonsrat festzusetzenden Betrag handelt;
-- 2. Verfügungen betreffend Führung von Prozessen oder Abschluss von Vergleichen, wenn der Streitwert einen vom Kantonsrat festzusetzenden Betrag nicht übersteigt;
-- 3. Anordnung des dem Staat obliegenden Unterhaltes von Strassen und der damit verbundenen Brücken, Mauern und Dolen; Ankauf der nötigen Kiesgruben;
-- 4. Anordnung von Wasserbauten (Flusskorrektionen, Wuhrungen usw.), wenn damit eine Ausgabe bis zu einem vom Kantonsrat festzusetzenden Betrag verbunden ist;
-- 5. Oberaufsicht über die öffentlichen Gewässer und die Wasserwerkanlagen;
-- 6. Bewilligung von Landanlagen und anderen Bauten im See- und Flussgebiet;
-- 7. Oberaufsicht über den öffentlichen Grund, die öffentlichen Haaben, Landungsstege usw.;
-- 8. Oberaufsicht über das Strassenwesen und über Leitungen jeder Art im öffentlichen Grunde;
-- 9. Oberaufsicht über die Innehaltung der Konzessionsbestimmungen seitens der Strassenbahnen (mit Ausschluss der Fahrplan- und Tarifangelegenheiten);
-- 10. Beaufsichtigung der Staatsgebäude und des mit denselben zusammenhängenden Grundeigentums;
-- 11. Anordnung von Reparaturen an den Staatsgebäuden, wenn die Kosten einen vom Kantonsrat festzusetzenden Betrag nicht übersteigen;
-- 12. Anschaffung und Unterhalt des Mobiliars der Staats- und Bezirksverwaltung;
-- 13. In ihre Zuständigkeit fallende Anordnungen des Planungs- und Bauwesens sowie Aufsicht über solche Verrichtungen durch die Gemeindebehörden.
+<sup>3</sup> Sie verfolgt wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf, schlägt dem Regierungsrat entsprechende Ziele, Mittel und Massnahmen vor und erarbeitet Umsetzungsmöglichkeiten.
 
-# Dritter Abschnitt: Geschäftsordnung für den Regierungsrat und seine Direktionen
+## B. Führungsinstrumente
 
-###### § 37
+###### § 34 Führung und Steuerung
 
-Über die beim Regierungsrat und den Direktionen eingegangenen Geschäfte sind fortlaufende Verzeichnisse zu führen mit Angabe des Datums ihres Eingangs und der Art ihrer Erledigung. Diese Geschäftsverzeichnisse stehen den Mitgliedern jederzeit zur Einsicht offen.
+<sup>1</sup> Mit der Aufgabenplanung und der Finanzplanung stellen Regierungsrat und Verwaltung die Verbindung von Leistungserbringung und Finanzierung sicher.
 
-###### § 38
+<sup>2</sup> Aufgabenplanung und Finanzplanung weisen eine mittelfristige Perspektive auf und dienen:
 
-Der Präsident legt die beim Regierungsrat eingehenden Geschäfte entweder in nächster Sitzung der Behörde vor oder überweist sie sofort einer Direktion zur Berichterstattung, Antragstellung oder Erledigung.
+- a. der politischen Zielfestlegung und Führung auf Regierungs- und Direktionsstufe,
+- b. der Umsetzung der Zielfestlegung und der Steuerung auf Stufe der Direktionen und nachgeordneten Verwaltungseinheiten.
 
-Er wacht über den rechtzeitigen Wiedereingang der zur Berichterstattung oder Antragstellung überwiesenen Geschäfte.
+<sup>3</sup> Die Planungen für die in Absatz 2 genannten hierarchischen Stufen sind aufeinander abzustimmen.
 
-Die Anträge der Direktionen sind in Beschlussesform vorzulegen.
+###### § 35 Leistungsfestlegung
 
-###### § 39
+Die Vorsteherin oder der Vorsteher einer Direktion erarbeitet zusammen mit den nachgeordneten Verwaltungseinheiten deren Ziele und Leistungen und legt diese fest.
 
-Der Präsident versammelt die Behörde von sich aus, so oft die Geschäfte dies erfordern oder auf Begehren von wenigstens drei Mitgliedern. Die Mitglieder sind verpflichtet, den Sitzungen beizuwohnen. Abhaltungsgründe haben sie dem Präsidenten sofort mitzuteilen und für eine länger als fünf Tage dauernde Abwesenheit von der Behörde Urlaub einzuholen.
+###### § 36 Wirkungsprüfung
 
-###### § 40
+Der Regierungsrat prüft die Wirkung der Verwaltungsleistungen.
 
-Zur Gültigkeit der Verhandlungen und Wahlen ist die Mitwirkung der Mehrheit sämtlicher Mitglieder erforderlich. Wenn durch Krankheit, Ausstandsgründe oder anderweitige unabwendbare Verhinderung die Zahl der anwesenden Mitglieder die absolute Mehrheit nicht erreicht, so können in einem solchen Falle ausnahmsweise drei Mitglieder über einen Gegenstand gültig verhandeln, sofern sie die Erledigung desselben einstimmig für dringlich erklären.
+###### § 37 Berichterstattung
 
-###### § 41
+Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführung.
 
-Die anwesenden Mitglieder sind zur Stimmabgabe über die gestellten Anträge verpflichtet.
+## C. Organisation
 
-###### § 42
+###### § 38 Aufgaben und Organisation der Direktionen
 
-Sitzt die Behörde in ungerader Zahl, so ist zum Entscheid die absolute Stimmenmehrheit erforderlich, und es steht dem Präsidenten das Stimmrecht nur bei gleichgeteilten Stimmen zu.
+<sup>1</sup> Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
 
-Sitzt die Behörde in gerader Zahl, so nimmt der Präsident gleich den übrigen Mitgliedern an der Abstimmung teil, und es gilt bei gleichgeteilten Stimmen derjenige Antrag als angenommen, für welchen der Präsident gestimmt hat.
+<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^5].
 
-###### § 43[^7]
+<sup>3</sup> Er beachtet dabei insbesondere folgende Kriterien:
 
-Werden Anordnungen von Direktionen oder von Kommissionen, die von einem Mitglied des Regierungsrates geleitet werden, mit Rekurs angefochten, tritt das Mitglied des Regierungsrates, das der betreffenden Direktion oder Kommission vorsteht, bei der Entscheidung in Ausstand.
+- a. Zusammenhang der Aufgaben,
+- b. Zweckmässigkeit der Führung sowie Belastung der Direktionsvorsteherin oder des Direktionsvorstehers,
+- c. sachliche und politische Ausgewogenheit unter den Direktionen.
 
-Bei Entscheidungen über die Geschäftsverteilung unter den Direktionen, über die Bestellung der Direktionen und über Zuständigkeitsfragen unter den Direktionen findet ein Ausstand nicht statt.
+<sup>4</sup> Der Regierungsrat legt fest, ob die nachgeordneten Verwaltungseinheiten im eigenen Namen oder im Namen der Direktion entscheiden.
 
-Im Übrigen gelten die Ausstandsbestimmungen des Verwaltungsrechtspflegegesetzes[^31].
+###### § 39 Direktionszuteilung
 
-###### § 44
+<sup>1</sup> Der Regierungsrat teilt jedem seiner Mitglieder eine Direktion zu.
 
-Der Präsident bringt in der Sitzung die Geschäfte in der ihm geeignet scheinenden Reihenfolge zur Behandlung; die Mitglieder sind indessen berechtigt, zur Tagesordnung Abänderungsanträge zu stellen und darüber nötigenfalls den Entscheid der Behörde zu veranlassen.
+<sup>2</sup> Die Mitglieder des Regierungsrates sind verpflichtet, die ihnen zugeteilte Direktion zu übernehmen.
 
-Von wichtigen Geschäften ist den Mitgliedern rechtzeitig Kenntnis zu geben.
+<sup>3</sup> Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende Amtsdauern der gleichen Direktion vorzustehen.
+
+###### § 40 Organisation der Verwaltungseinheiten und Selbsteintritt
+
+<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders geregelte Zuständigkeiten.
+
+<sup>2</sup> Im Rahmen der Verordnung[^5] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+
+###### § 41 Generalsekretariat
+
+<sup>1</sup> Das Generalsekretariat ist die Stabsstelle der Direktion. Es wird durch die Generalsekretärin oder den Generalsekretär geleitet.
+
+<sup>2</sup> Das Generalsekretariat
+
+- a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Planung, Organisation und Koordination der Tätigkeiten der Direktion sowie bei der Entscheidvorbereitung,
+- b. nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr,
+- c. sorgt dafür, dass die Planungen und die Tätigkeiten der Direktion mit denjenigen des Regierungsrates, der anderen Direktionen und der Staatskanzlei koordiniert werden,
+- d. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Vorbereitung der Geschäfte des Regierungsrates.
+
+<sup>3</sup> Der Generalsekretärin oder dem Generalsekretär können auch andere als Stabsaufgaben übertragen werden.
+
+###### § 42 Bevollmächtigung
+
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständigkeitsbereich einzelne Personen ermächtigen, in ihrem oder seinem Namen zu unterzeichnen.
+
+###### § 43 Konferenz der Generalsekretärinnen und der Generalsekretäre
+
+<sup>1</sup> Die Konferenz der Generalsekretärinnen und der Generalsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung betreffen.
+
+<sup>2</sup> Sie sichert den Informationsfluss zwischen den Direktionen und unterstützt den Regierungsrat bei der Vorbereitung und Umsetzung von Beschlüssen.
+
+<sup>3</sup> Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
+
+###### § 44 Führung von Informations- und Dokumentationssystemen
+
+<sup>1</sup> Zur Registrierung, Verwaltung, Indexierung und Überwachung seines Geschäftsverkehrs und seiner Geschäfte sowie zu deren Kommunikation darf jedes Organ der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem führen.
+
+<sup>2</sup> Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr oder aus der Art des Geschäftes ergeben. Das betreffende Organ der kantonalen Verwaltung darf Personendaten nur speichern, wenn sie dazu dienen,
+
+- a. seine Geschäfte zu bearbeiten,
+- b. die Arbeitsabläufe zu organisieren,
+- c. festzustellen, ob es Daten über eine bestimmte Person bearbeitet,
+- d. den Zugang zur Dokumentation zu erleichtern.
+
+<sup>3</sup> Zu den Personendaten haben alle Stellen der kantonalen Verwaltung Zugang, soweit sie diese zur Erfüllung ihrer Aufgaben brauchen.
+
+## D. Bezirksverwaltung
 
 ###### § 45
 
-Über einen in Behandlung liegenden Gegenstand wird vorerst der Vorstand der zuständigen Direktion in Anfrage gesetzt; hernach findet freies Wortbegehren und freie Antragstellung statt.
+<sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-###### § 46
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^6] keine abweichenden Bestimmungen enthält.
 
-Der Präsident legt die Fragestellung über die gefallenen Anträge vor; wird dieselbe beanstandet, so entscheidet die Behörde. Über allfällige Ordnungsanträge muss zuerst abgestimmt werden.
+# Dritter Teil: Übergangs- und Schlussbestimmungen
 
-###### § 47
+## A. Übergangsbestimmungen
 
-Eine Minderheit der Behörde ist berechtigt, ihre Stimmabgabe unter Anführung der von ihr geltend gemachten Gründe am Protokoll vormerken zu lassen.
+###### § 46 Abweichende Organisationsbestimmungen
 
-###### § 48
+<sup>1</sup> Der Regierungsrat kann von Organisationsbestimmungen zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind Bestimmungen, die seine Organisationskompetenz ausdrücklich einschränken.
 
-Die Protokolle des Regierungsrates, seiner Direktionen und Kommissionen sollen eine genaue Bezeichnung aller eingegangenen Geschäfte und die hierüber erlassenen Beschlüsse und Verfügungen enthalten.
+<sup>2</sup> Weicht der Regierungsrat von einer Gesetzesbestimmung ab, beantragt er dem Kantonsrat innert vier Jahren nach Inkrafttreten dieses Gesetzes die Anpassung des betreffenden Erlasses.
 
-###### § 49
+## B. Schlussbestimmungen
 
-Die Mitglieder dieser Behörden haben das Recht, zu verlangen, dass ein Beschluss vor der Protokollierung oder Ausfertigung einer nochmaligen Durchsicht mit Bezug auf die Redaktion unterworfen werde.
+###### § 47 Aufhebung bisherigen Rechts
 
-###### § 50
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899 aufgehoben.
 
-Das Protokoll ist der Behörde in der Regel je in der nächstfolgenden Sitzung zur Genehmigung vorzulegen.
+###### § 48 Änderung geltenden Rechts
 
-###### § 51
+Die nachstehenden Gesetze werden wie folgt geändert:
 
-Beschlüsse und Verfügungen, welche öffentlich bekannt gemacht werden, ferner Schreiben an übergeordnete und gleichgestellte Behörden sowie Verträge sind vom Präsidenten beziehungsweise Direktor und Sekretär zu unterzeichnen.
+- a. Das Kantonsratsgesetz vom 5. April 1981[^7]: . . .[^8]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^9]: . . .[^8]
 
-Unteren Behörden und Privaten ist die Erledigung eines Geschäftes durch Protokollauszug zur Kenntnis zu bringen. Die Protokollauszüge werden nur vom Sekretär unterzeichnet.
-
-###### § 52
-
-Über die Art der Aufbewahrung und über die Aushingabe von Akten erledigter Geschäfte wird der Regierungsrat die geeigneten Vorschriften erlassen.
-
-# Vierter Abschnitt: Besoldungen des Regierungsrates[^6]
-
-§§ 53 und 54.[^4]
-
-###### § 55[^6]
-
-Die Besoldungen der Mitglieder des Regierungsrates werden durch den Kantonsrat festgesetzt.
-
-§§ 56 und 57.[^4]
-
-###### § 58[^32]
-
-###### § 59
-
-###### § 60
-
-###### § 61[^4]
-
-# Fünfter Abschnitt: Kommissionen und Gremien[^33]
-
-###### § 62[^33]
-
-Die Wahlen und Abstimmungen in Kommissionen und andern Gremien der Verwaltung richten sich nach den entsprechenden Bestimmungen für die Gemeindebehörden.
-
-Abweichende Sonderbestimmungen bleiben vorbehalten.
-
-# Sechster Abschnitt: Übergangs- und Vollziehungsbestimmungen[^34]
-
-###### § 63
-
-Dieses Gesetz tritt mit 1. März 1899 in Kraft; die neue Einteilung der Direktionen ist spätestens auf den Beginn der nächsten Amtsdauer des Regierungsrates durchzuführen.
-
-###### § 64
-
-Durch das vorliegende Gesetz werden alle früheren, mit demselben in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere: . . .[^35]
-
-<sup>312</sup>
-
-<sup>781</sup>
-
-[^1]: OS 25, 336 und GS I, 271.
-[^2]: Eingefügt durch G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^3]: 172.11.
-[^4]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^5]: Aufgehoben durch G vom 24. September 1995 (OS 53, 267). In Kraft seit 1. Januar 1999 (OS 54, 912).
-[^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^7]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^8]: Fassung gemäss Verwaltungsreformrahmengesetz vom 1. Dezember 1996 (OS 54, 29). In Kraft seit 1. Januar 1997 (OS 54, 32).
-[^9]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^10]: Fassung gemäss Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^11]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^12]: .
-[^13]: 173.2. Heute aufgehoben (vgl. OS 49, 363).
-[^14]: SR 943.1.
-[^15]: 612.4.
-[^16]: Fassung gemäss Gesetz über den öffentlichen Personenverkehr vom 6. März 1988 (OS 50, 393). In Kraft seit 1. Mai 1988 (OS 50, 401).
-[^17]: 916.20.
-[^18]: Obsolet, vgl. SR 954.1.
-[^19]: SR 822.11.
-[^20]: 810.1.
-[^21]: Fassung gemäss Sozialhilfegesetz vom 14. Juni 1981 (OS 48, 197). In Kraft seit 1. Januar 1982 (OS 48, 264).
-[^22]: 851.1.
-[^23]: SR 851.1.
-[^24]: 831.3.
-[^25]: 836.1.
-[^26]: Aufgehoben durch G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^27]: Die Trennung und Vereinigung von Schulgemeinden ist heute Sache der Direktion des Innern in Verbindung mit der Erziehungsdirektion gemäss § 2, 172.11.
-[^28]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^29]: Unter Vorbehalt des schweizerischen Eisenbahngesetzes vom 20. Dezember 1957 (SR 742.101).
-[^30]: 700.1.
-[^31]: 175.2.
-[^32]: Aufgehoben durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
-[^33]: Eingefügt durch Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^34]: Fassung gemäss Gesetz über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^35]: Text siehe ZG 1, 190.
-[^36]: 171.13.
-[^37]: 172.18.
-[^38]: 177.11.
-[^39]: .
-[^40]: Heute 432.11.
-[^41]: Siehe 415.31.
+[^1]: OS 60, 334.
+[^2]: Inkrafttreten: 1. September 2007 (OS 62, 272). § 48 lit. b in Kraft seit 1. Januar 2006 (OS 60, 344).
+[^3]: ABl 2004, 41.
+[^4]: LS 175.2.
+[^5]: LS 172.11.
+[^6]: LS 173.1.
+[^7]: LS 171.1.
+[^8]: Text siehe OS 60, 334.
+[^9]: LS 700.1.
