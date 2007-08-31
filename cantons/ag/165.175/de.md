@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/411/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -624,9 +624,6 @@ Berufserfahrung und nutzbare andere Erfahrungen,
 Kenntnisse des Betriebs.
 
 WMS-Praktikum
-
-10
-
 5-Wochen Praktikum
 
 Fr. 750.– (pauschal für fünf Wochen)
@@ -635,20 +632,7 @@ Jahrespraktikum
 
 Fr. 1'500.– pro Monat
 
-165.175
-
-V Löhne besonderer Personalkategorien
-
-Anhang 4 (Fassung gültig bis 31. August 2007)
-Lohnansätze für Polizeiaspirantinnen und Polizeiaspiranten
-Ausbildung
-Polizist(in)
-
-Monatslohn
-Fr.
-4'860.–
-
-Anhang IV (Fassung gültig ab 1. September 2007) 1)
+Anhang IV 1)
 Ausbildung
 Polizist(in)
 
@@ -678,4 +662,4 @@ Fr.
 
 (AGS 2006 S. 169).
 
-11
+10
