@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "587.151"
 title: "Kantonaler Höchsttarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/641/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/147"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ beschliesst:
 § 1 2)
 Der Richttarif für Kaminfegerarbeiten der Vereinigung kantonaler Feuerversicherungen vom 7. Juni 1995 wird als kantonaler Höchsttarif im
 Sinne von § 23 Abs. 2 des Brandschutzgesetzes 3) bestimmt. Der
-Stundenansatz wird auf Fr. 73.80 (zuzüglich MWSt), die Grundtaxe auf
-15 Minuten festgesetzt. 4) Für die Durchführung der Kaminfegerarbeiten
+Stundenansatz wird auf Fr. 73.80 (zuzüglich MWSt.), die Grundtaxe auf
+17 Minuten festgesetzt. 4) Für die Durchführung der Kaminfegerarbeiten
 ist
 der
 von
@@ -43,9 +43,11 @@ sowie der Regierungsratsbeschluss über die Gewährung eines Teue-
 
 1999 (AGS 1999 S. 33).
 3) SAR 585.100
-4) Fassung gemäss Änderung vom 29. Juni 2005, in Kraft seit 1. September 2005
+4) Fassung gemäss Änderung vom 27. Juni
 
-(AGS 2005 S. 320).
+2007, in Kraft seit 1. September 2007
+
+(AGS 2007 S. 140).
 5) AGS Bd. 13 S. 456 (SAR 587.151)
 
 1
