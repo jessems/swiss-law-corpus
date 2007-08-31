@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Code de procédure pénale neuchâtelois"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58369/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/58370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de procédure pénale neuchâtelois (CPPN)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -1582,14 +1582,14 @@ Organisation
 
 Art. 9363) La police judiciaire est exercée dans les limites et dans les formes
 prévues par la loi:
-1. par les officiers de la police cantonale, qui ont qualité d'officiers de police
-judiciaire;
-2. par les autres membres de la police cantonale et des polices locales, ainsi
-que les fonctionnaires et particuliers auxquels la loi confère cette qualité,
-qui sont les agents de la police judiciaire;
+1. par les officiers de la police neuchâteloise, qui ont qualité d'officiers de
+police judiciaire;
+2. par les autres membres de la police neuchâteloise, ainsi que les
+fonctionnaires et particuliers auxquels la loi confère cette qualité, qui sont
+les agents de la police judiciaire;
 3. par les analystes financiers et les spécialistes en informatique mis à la
-disposition du ministère public, des juges d'instruction et de la police de
-sûreté, qui ont qualité d'agents de la police judiciaire.
+disposition du ministère public, des juges d'instruction et de la police
+judiciaire, qui ont qualité d’agents de la police judiciaire.
 
 Subordination
 
@@ -1650,8 +1650,9 @@ A la demande de tout intéressé, elle doit justifier sa qualité et ses pouvoir
 
 63)
 
-Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998 et L du
-27 janvier 2004 (FO 2004 N° 10)
+Teneur selon L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998, L du 27
+janvier 2004 (FO 2004 N° 10) et L du 20 février 2007 (RSN 561.1) avec effet au 1er
+septembre 2007
 64)
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
 65)
@@ -3079,8 +3080,8 @@ Il soumet sa décision dans les 48 heures au président de la Chambre
 d'accusation, qui statue librement au vu du dossier.
 3
 
-Le commandant de la police cantonale est seul compétent pour désigner une
-personne comme agent infiltré.
+Le commandant de la police neuchâteloise est seul compétent pour désigner
+une personne comme agent infiltré.
 4
 
 Il soumet sa décision au président de la Chambre d'accusation dans les cas
@@ -3134,11 +3135,11 @@ ordonner, en vue de l'établissement de profils d'ADN:
 a) le prélèvement, invasif ou non, d'échantillons sur des personnes et l'analyse
 de ces échantillons;
 b) l'analyse de traces;
-
 117)
 
 Introduit par L du 23 mars 1998 (FO 1998 N° 26) avec effet au 1er septembre 1998
-Introduit par L du 22 février 2005 (FO 2005 N° 19)
+Introduit par L du 22 février 2005 (FO 2005 N° 19) et modifié par L du 20 février 2007 (RSN
+561.1) avec effet au 1er septembre 2007
 119)
 Teneur selon L du 22 février 2005 (FO 2005 N° 19)
 120)
