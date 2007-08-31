@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.10"
 title: "Loi sur la faune sauvage"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/61761/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/61762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11668"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la faune sauvage
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -867,7 +867,8 @@ a) le chef du service chargé de la conservation de la faune et les gardes-faune
 permanents;
 b) les gardes-faune auxiliaires;
 c) les agents du service des forêts;
-d) les agents de la police cantonale et de la police locale;
+d) les agents de la police neuchâteloise et les employés chargés de tâches de
+police communale;
 e) les gardes-frontière fédéraux, dans la mesure prévue par la législation
 fédérale.
 
@@ -889,17 +890,18 @@ accomplir leur service.
 
 Leur nomination est subordonnée aux conditions fixées par le Conseil d'Etat
 en matière de connaissances et de formation professionnelle.
-4
-
-Ils sont astreints à suivre des cours de formation et de perfectionnement.
-
 19)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et L du 20 février 2007 (RSN 561.1) avec
+effet au 1er septembre 2007
 
 11
 
 922.10
+4
+
+Ils sont astreints à suivre des cours de formation et de perfectionnement.
+
 Gardes-faune
 auxiliaires
 a) nomination
@@ -927,7 +929,7 @@ c) statut
 
 Art. 63 1Les gardes-faune auxiliaires sont assermentés et astreints au secret
 de fonction. Durant leur service, ils portent un signe distinctif et peuvent se
-munir d'une arme, selon la règlementation arrêtée par le Conseil d'Etat.
+munir d'une arme, selon la réglementation arrêtée par le Conseil d'Etat.
 2
 
 Les gardes-faune auxiliaires sont tenus de suivre les cours de formation et de
@@ -971,14 +973,15 @@ d) de collaborer aux mesures de prévention contre les dommages causés par
 la faune;
 e) de prendre toutes mesures utiles à l'égard des animaux morts, blessés,
 malades, faibles ou abandonnés.
+
+12
+
+922.10
 2
 
 Selon les besoins, le chef du service chargé de la conservation de la faune
 peut leur confier d'autres missions, il peut également recourir à d'autres
 personnes pour certaines tâches.
-12
-
-922.10
 Droits et
 obligations des
 agents
@@ -1053,7 +1056,6 @@ b) pénétrer sur le territoire d'un autre canton pour y accomplir leur service.
 
 Il peut aussi autoriser, à certaines conditions, les agents de la police de la
 faune d'un autre canton à exercer leurs fonctions sur territoire neuchâtelois.
-
 13
 
 922.10
@@ -1133,7 +1135,6 @@ de droit
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
 la loi sur la procédure et la juridiction administratives, du 27 juin 197921), et par
-
 20)
 21)
 
