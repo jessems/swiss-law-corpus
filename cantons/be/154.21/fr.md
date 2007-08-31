@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/124460/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/124473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -4771,8 +4771,8 @@ des primes sont exonérés des
 émoluments figurant sous
 chiffres 4.4.1 à 4.4.4.
 
-Annexe IV B
-Emoluments du registre foncier
+Annexe IV B [Teneur du 29. 8. 2007]
+Emoluments des bureaux d’arrondissement du registre foncier
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
@@ -4783,317 +4783,605 @@ Dispositions générales
 
 1.1
 
-En règle générale, le bureau du
-registre foncier ne délivre les
-actes traités qu'après paiement
-des émoluments et débours. Il
-peut requérir une avance.
+Le bureau d’arrondissement du
+registre foncier peut requérir une
+avance pour ses émoluments.
 
 1.2
 
 Outre les ayants droit, les autres
-parties au contrat qui requièrent
-une opération répondent du
-paiement des émoluments
-correspondants.
+parties au contrat répondent du
+paiement des émoluments.
 
 1.3
 
 Rejet et retrait
 
-Un émolument calculé en
-fonction du temps employé, mais
-équivalant à 1200 points au plus,
-est perçu lors du rejet ou du
-retrait d'une affaire.
+Lors du rejet ou du retrait d’une
+affaire, un émolument est perçu
+pour toutes les prestations
+fournies. L’émolument afférant à
+la décision de rejet ou au
+traitement du retrait est calculé
+en fonction du temps employé. Il
+est de 100 points au moins.
 1.4
 
-Morcellement
+Remaniement de plans
 
 Un émolument calculé en
 fonction du temps employé est
 perçu pour toute opération en
-rapport direct avec un
-morcellement ou une réunion
-d'immeubles. L'émolument dû
-pour l'établissement de
-nouveaux feuillets est calculé en
-application du chiffre 2.1.5. cidessous.
+rapport avec un remaniement de
+plans, et en particulier pour les
+travaux d’épuration. Il est de 300
+points au moins.
+L’émolument perçu pour
+l’inscription d’un changement de
+propriété ou une autre inscription
+nouvelle en relation avec le
+remaniement de plans est régi
+par les chiffres 2 ss.
 1.5
 
-Passation publique simplifiée
+Réduction d’émoluments
 
-Pour toutes les opérations
-effectuées dans le cadre du
-décret du 16 novembre 1925 sur
-la passation publique des actes
-de mutation relatifs à de petits
-immeubles [Abrogé par D du 28.
-8. 1980 sur le notariat; RSB
-169.111; ROB 98–27], il n'est
+1.5.1
 
-perçu qu'un émolument calculé
-en fonction du temps employé,
-mais équivalant à 1200 points au
-plus.
+Le bureau du registre foncier
+peut réduire l’émolument dû de
+manière équitable lorsqu’une
+opération est de nature à
+simplifier considérablement la
+tenue du registre ou en cas de
+forte disproportion par rapport à
+la prestation fournie.
+
+1.5.2
+
+Lorsqu’une réquisition a pour
+effet de supprimer des
+inscriptions superflues dans le
+registre, 50 points au plus sont
+crédités pour chaque servitude
+ou charge foncière radiée, pour
+autant que
+al’inscription des autorisations de
+radiation soit requise dans le
+cadre d’une affaire soumise à
+émolument;
+bles autorisations de radiation ne
+soient matériellement pas en
+rapport avec l’affaire soumise à
+émolument et que
+cles radiations soient
+effectivement opérées lors du
+traitement de l’affaire soumise à
+émolument.
+Le montant crédité correspond
+au plus à celui de l’émolument
+calculé pour l’affaire en question.
+
 1.6
 
-Réduction des émoluments
+Exonération d’émoluments
 
-Lorsqu'une opération est de
-nature à simplifier
-considérablement la tenue du
-registre foncier, le bureau du
-registre foncier peut réduire les
-émoluments dus de manière
-équitable.
-1.7
-
-Exonération d'émoluments
-
-Aucun émolument ne sera
-prélevé pour la radiation
-d'inscriptions, d'annotations ou
-de mentions, la radiation au
-registre des créanciers et toutes
-les opérations relatives au
-registre foncier s'y rapportant
+Aucun émolument n’est perçu
+pour la radiation d’inscriptions,
+d’annotations ou de mentions, la
+radiation au registre des
+créanciers et toutes les
+opérations relatives au registre
+foncier s’y rapportant
 directement.
-1.8
+1.7
 
 Réquisition personnelle
 
-En cas de réquisition personnelle
-tendant à l'inscription de droits
-de gages immobiliers, de
-servitudes ou d'annotations, un
-émolument équivalant à 50
-points par signature à contrôler
-est perçu pour la vérification de
-l'identité et de la capacité civile
-des requérants et requérantes.
-1.9
+1.7.1
+
+Un émolument calculé en
+fonction du temps employé est
+perçu pour la réception et
+l’examen de l’affaire en cas de
+réquisition personnelle. Il est de
+100 points au moins.
+
+1.7.2
+
+En cas de réquisition
+20
+personnelle, l’émolument perçu
+pour la vérification de l’identité et
+de la capacité civile des
+requérants est, pour chaque
+signature à contrôler, de
+En cas de signature collective,
+l’émolument est perçu pour
+chaque signature apposée.
+
+1.8
 
 Opérations effectuées dans
-plusieurs districts
+plusieurs bureaux du registre
+foncier
 
-Lorsqu'une affaire doit être
-traitée dans plus d'un district,
-chaque bureau du registre
-foncier perçoit ses propres
-émoluments, à moins que ceuxci n'aient déjà été encaissés par
-un autre bureau.
+Lorsqu’une affaire doit être
+traitée par plus d’un bureau du
+registre foncier, chaque bureau
+perçoit ses propres émoluments.
+1.9
+
+Documents établis sur place par
+les clients
+
+Les bureaux du registre foncier
+peuvent autoriser des clients à
+établir eux-mêmes sur place des
+extraits de feuillets d’immeubles
+non légalisés et à imprimer
+d’autres documents du registre
+foncier informatisé à partir des
+appareils désignés à cet effet.
+Les émoluments sont régis par le
+chiffre 4.
 1.10
 
-Surtaxe pour feuillets
-supplémentaires
+Multiplicité des possibilités de
+traitement
 
-Lorsque des inscriptions, des
-annotations et des mentions, ou
-la modification de celles-ci,
-doivent être faites sur plus d'un
-feuillet, il est perçu une surtaxe
-équivalant à 10 points pour
-chaque feuillet. En cas de
-pluralité d'ayants droit, cette
-surtaxe n'est perçue qu'une
-seule fois.
+Si une demande adressée au
+bureau du registre foncier peut
+être traitée de plusieurs
+manières en vue de son
+inscription dans le grand livre, le
+bureau doit opter pour la
+démarche occasionnant les
+émoluments les moins élevés
+pour le client ou la cliente.
 2.
 
-Pour les inscriptions au grand
-livre et les modifications, les
-tarifs applicables sont les
-suivants:
+Etablissement et clôture de
+feuillets d’immeubles dans le
+registre foncier en cas de
+propriété par étages et de
+copropriété
 
 2.1
 
-Propriété et établissement d'un
-nouveau feuillet
-
-2.1.1
-
-Inscription d'un changement de
-propriété, par acquéreur,
-acquéreuse ou communauté
-héréditaire
-
-2.1.2
-
-Inscription de la transformation
-100
-d'une propriété commune en
-copropriété et inversement, ainsi
-que modification d'un rapport de
-communauté
-
-2.1.3
-
-Inscription du changement de
-100
-raison sociale, de nom ou de
-siège d'une personne morale,
-d'une société en nom collectif ou
-d'une société en commandite
-
-2.1.4
-
-Changement de nom d'une
-personne physique
-
-gratuit
-
-2.1.5
-
-Etablissement de nouveaux
-feuillets, par feuillet
-
-100
-
-2.1.6
-
-Etablissement de feuillets
-spéciaux en cas de copropriété
-ordinaire, par feuillet
-
-30
+L’émolument perçu pour
+l’établissement et la clôture d’un
+feuillet concernant une unité
+d’étage est de
 
 2.2
 
+En cas de biens-fonds constitués 50
+en propriété par étages,
+l’émolument perçu pour la
+modification de l’état descriptif,
+de la valeur, etc. (modification de
+l’enregistrement d’en-tête) est de
+
+100
+
+Si plusieurs modifications sont
+demandées sur la base d’un
+même acte, l’émolument n’est
+perçu qu’une seule fois.
+2.3
+
+Si plusieurs modifications sont
+demandées sur la base d’un
+même acte, l’émolument n’est
+perçu qu’une seule fois.
+
+En cas de copropriété ordinaire, 30
+l’émolument perçu pour
+l’établissement, la modification et
+la clôture d’un feuillet concernant
+le bien-fonds est de
+
+3.
+
+Inscriptions au grand livre et
+modifications
+
+3.1
+
+Propriété
+
+3.1.1
+
+L’émolument perçu pour
+l’inscription du ou de la
+propriétaire est, pour le premier
+immeuble, de
+
+200
+
+Si un immeuble est acquis en
+20
+commun, l’émolument perçu pour
+chaque autre acquéreur ou
+acquéreuse est de
+Si un ou une propriétaire ou une 20
+communauté de propriétaires
+acquiert plusieurs immeubles par
+un même acte, l’émolument
+perçu pour chaque immeuble
+supplémentaire est de
+3.1.2
+
+L’émolument perçu pour
+100
+l’inscription de la transformation
+d’une propriété commune en
+copropriété ou inversement, ainsi
+que pour la modification d’un
+rapport de communauté est, pour
+le premier immeuble, de
+Pour chaque autre immeuble du 20
+ou de la même propriétaire ou de
+la même communauté de
+propriétaires, le supplément est
+de
+
+3.1.3
+
+L’émolument perçu pour
+100
+l’inscription du changement de
+raison sociale, de nom ou de
+siège d’une personne morale,
+d’une société en nom collectif ou
+d’une société en commandite
+est, pour le premier immeuble, de
+Pour chaque autre immeuble de
+la même personne morale,
+société en nom collectif ou
+société en commandite, le
+supplément est de
+S’il y a lieu d’inscrire
+simultanément un changement
+de raison sociale ou de nom et
+un changement de siège,
+l’émolument n’est perçu qu’une
+seule fois.
+
+3.1.4
+
+La mise à jour du changement de
+nom d’une personne physique et
+toutes les opérations qui y sont
+directement liées ne sont pas
+soumises à émolument.
+
+3.2
+
 Servitudes et charges foncières
+L’émolument perçu pour
+l’inscription ou la modification
+d’une servitude ou d’une charge
+foncière est,
+
+20
+
+apour l’établissement ou la
+modification d’une relation
+juridique (données d’en-tête)
+dans le registre foncier, de
+
+100
+
+bpour chaque fonds servant ou
+dominant et pour chaque ayant
+droit dans le ou les groupes de
+relations, de
+
+10
+
+Le nombre des immeubles et
+celui des personnes formant un
+ou plusieurs groupes de relations
+recommence à zéro pour chaque
+fonds servant. Une même
+personne n’est cependant
+comptée qu’une fois dans une
+relation juridique.
+3.3
+
+Droits de gage immobilier
+
+3.3.1
+
+L’émolument perçu pour
+l’inscription d’un droit de gage,
+d’une case libre ou d’une case
+réservée est,
+apour l’établissement d’une
+100
+relation juridique relative à un
+droit de gage immobilier dans le
+registre foncier, lors de la
+constitution de droits de gage
+ainsi qu’en cas de réunion ou de
+scindement de droits de gage
+immobilier, de
+bpour chaque fonds servant dans 20
+le périmètre du droit, de
+
+3.3.2
+
+L’émolument perçu pour la
+50
+modification d’un droit de gage
+(augmentation du montant du
+gage ou du taux d’intérêt
+maximum, modification des
+clauses portant sur l’intérêt et sur
+l’amortissement, transformation
+en un autre type de gage, etc.)
+est de
+Si plusieurs modifications d’un
+droit de gage sont demandées
+simultanément sur la base du
+même acte, l’émolument ne sera
+perçu qu’une seule fois.
+
+3.3.3
+
+L’émolument perçu pour la
+20
+modification de l’objet du droit de
+gage immobilier (répartition,
+extension, dégrèvement,
+changement de case
+hypothécaire, etc.) est de
+Si plusieurs modifications
+concernant un droit de gage sont
+demandées simultanément sur la
+base du même acte, l’émolument
+ne sera perçu qu’une seule fois.
+
+3.3.4
+
+L’émolument perçu pour des
+changements de rang, etc., est,
+
+apour chaque droit de gage
+immobilier, de
+
+20
+
+bpour chaque immeuble dans le 10
+périmètre concerné, en sus, de
+3.3.5
+
+L’émolument perçu pour
+l’inscription ou la modification
+d’un droit de créancier est, par
+droit de gage, de
+
+30
+
+L’émolument comprend le
+montant dû pour la délivrance du
+nouveau titre de gage ainsi que
+pour l’attestation de l’inscription
+du créancier gagiste ou du
+créancier hypothécaire.
+3.3.6
+
+Aucun émolument n’est perçu
+pour l’inscription, la modification
+ou la radiation de notes et de
+références concernant des droits
+de gage.
+
+3.4
+
+Annotations et mentions
+L’émolument perçu pour
+l’inscription ou la modification
+d’une annotation ou d’une
+mention est
+apour l’établissement ou la
+modification d’une relation
+juridique (données d’en-tête)
+dans le registre foncier, de
 
 50
 
-100
+bpour chaque fonds servant ou
+dominant et pour chaque ayant
+droit dans le ou les groupes de
+relations, de
 
-Inscription ou modification d'une
-servitude ou d'une charge
-foncière, par immeuble dominant
-ou par personne bénéficiaire
-2.3
+10
 
-Gages immobiliers
+Le nombre des immeubles et
+celui des personnes formant un
+ou plusieurs groupes de relations
+recommence à zéro pour chaque
+fonds servant. Une même
+personne n’est cependant
+comptée qu’une fois dans une
+relation juridique.
+3.5
 
-2.3.1
-
-Constitution ou augmentation
-d'un droit de gage, y compris la
-délivrance du titre, par gage ou
-par titre
-
-100
-
-2.3.2
-
-Inscription d'une case libre, par
-immeuble
-
-100
-
-2.3.3
-
-Modification d'un gage immobilier 20
-(répartition, extension,
-dégrèvement, transformation,
-cession et changement de rang,
-etc.), par gage
-
-Si plusieurs modifications sont
-demandées simultanément pour
-le même gage immobilier,
-l'émolument ne sera perçu
-qu'une seule fois.
-2.3.4
-
-Délivrance d'un nouveau titre
-20
-e
-conformément à l'article 64, 3
-alinéa de l'ordonnance fédérale
+Dépendance d’immeubles
+L’émolument perçu pour la
+10
+création, la modification et la
+suppression de dépendances
+d’immeubles (art. 32 de
+l’ordonnance du Conseil fédéral
 du 22 février 1910 sur le registre
-foncier [RS 211.432.1]
+foncier [ORF] [RS 211.432.1])
+est, par immeuble concerné, de
 
-2.3.5
+4.
 
-Délivrance d'un nouveau titre à la 50
-suite de la réunion ou du
-scindement de cédules
-hypothécaires ainsi que
-remplacement d'un titre annulé
-par le juge
+Extraits et renseignements
 
-2.3.6
+4.1
 
-Inscription ou modification d'une 50
-annotation et d'une mention
-En cas d'annotation, cet
-émolument est perçu pour
-chaque bénéficiaire ou
-communauté héréditaire.
+L’émolument perçu pour des
+20
+extraits ou extraits partiels non
+légalisés du grand livre est, pour
+le premier immeuble, de
 
-2.4
+Si des extraits sont commandés
+simultanément pour plusieurs
+immeubles, l’émolument perçu
+pour l’extrait du grand livre
+concernant chaque immeuble
+supplémentaire du ou de la
+même propriétaire ou de la
+même communauté de
+propriétaires est de
 
-Pour une inscription au registre
-des créanciers, ou une
-modification de ce dernier, y
-compris l'attestation, l'émolument
-dû par gage correspondra à 30
-points.
+10
 
-2.5
+L’émolument perçu pour les
+extraits du grand livre comprend
+le montant dû pour les extraits
+relatifs aux immeubles
+dépendants. Sont réputés
+immeubles dépendants les
+immeubles de référence, le bienfonds en cas de droit de
+superficie distinct et permanent,
+le droit de superficie en cas de
+droit de superficie au deuxième
+degré, l’immeuble de base en
+cas de propriété par étages, le
+feuillet commun en cas de
+copropriété et l’immeuble
+d’alpage en cas d’alpes divisées
+en droits de pacage.
+4.2
 
-Pour les extraits, les attestations
-et les communications, les tarifs
-applicables sont les suivants:
+L’émolument perçu pour tous les 10
+autres extraits non légalisés du
+registre foncier informatisé (p. ex.
+extraits du registre des
+propriétaires ou du journal) est,
+par extrait, de
 
-2.5.1
+4.3
 
-Délivrance d'un extrait certifié
-40
-conforme du grand livre, par
-immeuble ou domaine agricole (y
-compris les immeubles de
-référence)
+L’émolument perçu pour les
+copies intégrales ou partielles de
+pièces justificatives est, par pièce
+justificative,
+ajusqu’à dix pages, de
 
-2.5.2
+10
 
-Pour les autres extraits (pièces
-justificatives, registres
-accessoires)
+bpour chaque page
+supplémentaire, de
 
-2.5.3
+0,5
 
-Communications par télécopieur, 10
-par page
+L’émolument maximum par pièce 50
+justificative est de
+4.4
 
-2.5.4
-
-Attestations, mises à jour de
-titres
-
-2.5.5
-
-Communications, notamment en 20
-cas de mutation ou d'épuration,
-ainsi que lettres, sommations,
-etc.
-
-2.5.6
-
-Avis de mutation et autres
-gratuit
-communications aux communes
-et aux géomètres
-d'arrondissement
-
-selon le temps requis
+Si les extraits, les copies de
+pièces justificatives, etc. sont
+transmis par télécopieur, les
+émoluments mentionnés aux
+chiffres 4.1 à 4.3 sont majorés
+d’un supplément unique par
+commande de
 
 20
+
+4.5
+
+L’émolument perçu pour le
+50
+traitement de demandes
+préalables est calculé en fonction
+du temps employé. Il est d’au
+moins
+
+5.
+
+Attestations, légalisations,
+cédules hypothécaires et
+autres opérations
+
+5.1
+
+Le bureau du registre foncier
+atteste sur demande les
+inscriptions au grand livre et
+leurs modifications (art. 25, al. 5
+ORF).
+L’émolument perçu pour une
+attestation d’inscription est de
+
+20
+
+5.2
+
+Si la légalisation d’extraits ou de 20
+copies de pièces justificatives est
+demandée, l’émolument
+mentionné au chiffre 4 est
+majoré, par commande, d’un
+supplément de
+
+5.3
+
+L’émolument perçu pour la
+20
+délivrance d’un titre (délivrance
+d’un premier titre lors de la
+constitution d’un droit de gage,
+délivrance d’un nouveau titre en
+cas de modification du droit de
+gage, ou au sens de l’art. 64, al.
+3 ORF, ou encore suite à la
+réunion ou au scindement de
+cédules hypothécaires, ainsi que
+remplacement d’un titre annulé
+par le ou la juge) est de
+
+5.4
+
+L’émolument perçu pour des
+20
+communications standardisées
+telles que des avis aux
+créanciers lors de mutations ou
+en cas d’épuration est, pour
+chaque communication prescrite,
+de
+
+5.5
+
+L’émolument perçu pour la
+50
+correspondance est calculé en
+fonction du temps employé. Il est
+d’au moins
+
+5.6
+
+Aucun émolument n’est perçu
+pour les avis de mutation et les
+autres communications aux
+communes et aux géomètres
+conservateurs.
 
 Annexe V A [Teneur du 20. 12. 2000 ]
 Emoluments de la Direction de la police et des affaires militaires (sans l'OCRN et la Police cantonale)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-
 en fonction du temps sont régis par l'article 8 de la partie générale.
 Points
 1.
@@ -5117,10 +5405,9 @@ Secrétariat général
 2003]
 
 1.4 à 1.4.4 [Abrogés le 17. 9.
+2003]
 
 ...
-
-2003]
 
 1.5 [Abrogé le 20. 12. 1995]
 
@@ -5202,12 +5489,6 @@ par demande
 Libération du droit de cité suisse 100
 (art. 42 LN [RS 141.0])
 
-15
-
-300
-
-100 à 200
-
 3.1.1.7
 
 Constatation du droit de cité
@@ -5230,6 +5511,12 @@ personnelles aux autorités de la
 commune d’origine (art. 49, al. 1
 OEC [RS 211.112.2] et art. 21, al.
 1 OCEC [RSB 212.121])
+
+15
+
+300
+
+100 à 200
 
 200 à 500
 
@@ -5343,6 +5630,8 @@ jusqu'à 150 places
 
 plus de 150 places
 
+2100
+
 5.3
 
 Réception d'abris construits et
@@ -5350,8 +5639,6 @@ Réception d'abris construits et
 «Instructions techniques pour la
 construction d'abris privés, ITAP
 1984»
-
-2100
 
 Par abri, pour des abris
 contenant:
@@ -5579,8 +5866,6 @@ Suisse du nord-ouest
 
 Expertises de véhicules
 
-80.– à 400.–
-
 1.8.1
 
 Voitures automobiles légères
@@ -5606,11 +5891,14 @@ a
 
 véhicules agricoles
 
+80.– à 400.–
+
+60.– à 300.–
+
 b
 
 véhicules industriels
 
-60.– à 300.–
 120.– à 600.–
 
 1.8.4
@@ -5707,6 +5995,8 @@ techniques, y compris
 l'autorisation pour effectuer les
 modifications
 
+60.– à 300.–
+
 1.8.15
 
 Autres expertises partielles suite 60.– à 300.–
@@ -5722,6 +6012,7 @@ de gaz d'échappement et de bruit
 Autres expertises de véhicules
 ne figurant pas explicitement
 dans le présent tarif
+
 a
 
 exigeant une activité
@@ -5732,8 +6023,6 @@ b
 exigeant une activité
 administrative plus
 importante
-
-60.– à 300.–
 
 30.– à 150.– [Teneur du 17. 5.
 2006]
@@ -5817,8 +6106,6 @@ un autre canton
 Désistement tardif ou non
 présentation à un examen
 
-20.– à 100.–
-
 1.13.1
 
 Absence sans excuse
@@ -5838,6 +6125,14 @@ Réception de l'avis annonçant
 une mise hors circulation d'un
 véhicule après 16h00 l'avantdernier jour ouvrable de l'office
 avant le contrôle
+
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
+tarif selon l'émolument applicable
+au contrôle concerné
 
 2.
 
@@ -5927,12 +6222,6 @@ en vue d'être admis à
 l'examen de contrôle des
 moniteurs ou monitrices de
 conduite
-
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
 
 20.– à 100.–
 
@@ -6034,8 +6323,6 @@ Etablissement d'un permis de
 circulation collectif pour véhicules
 à moteur, remorques ou bateaux
 
-20.– à 100.–
-
 3.2.3
 
 Changement de la compagnie
@@ -6060,6 +6347,8 @@ Validation d'un permis annulé
 Echange d'un permis valable
 
 20.– à 60.–
+
+20.– à 100.–
 
 3.2.6
 
@@ -6135,15 +6424,14 @@ b
 
 pour bateaux
 
-Autres permis, autorisations ou
-attestations ne figurant pas
-explicitement dans le présent
-tarif
-
 200.– à 1000.–
 
 100.– à 500.–
 
+Autres permis, autorisations ou
+attestations ne figurant pas
+explicitement dans le présent
+tarif
 a
 
 pour les détenteurs ou
@@ -6201,6 +6489,9 @@ Manifestations de sport cycliste,
 motorisé, pédestre ou nautique,
 et autorisations pour le sport
 nautique
+
+3.3.2
+
 a
 
 manifestations de sport
@@ -6231,6 +6522,13 @@ e
 manifestations de sport
 nautique
 
+f
+
+autorisations pour le sport
+nautique
+
+Véhicules et transports spéciaux
+
 150.– à 750.–
 
 70.– à 350.–
@@ -6243,16 +6541,8 @@ nautique
 
 150.– à 750.–
 
-f
-
-3.3.2
-
-autorisations pour le sport
-nautique
-
 150.– à 750.–
 
-Véhicules et transports spéciaux
 a
 
 autorisations jusqu'à 40
@@ -6294,13 +6584,13 @@ point a:
 aa exception relative au
 poids, par tranche d'une
 tonne
-
 bb exception relative à la
 largeur et à la hauteur, par
 tranche de 25 centimètres
 cc exception relative à la
 longueur, par tranche de 5
 mètres
+
 dd porte-à-faux avant et/ou
 arrière
 ee par parcours ou course
@@ -8711,7 +9001,11 @@ Assurance immobilière
 
 c
 
-Communes
+Communes [Teneur du 20.
+
+5000
+
+6. 2007]
 
 La base de calcul est le nombre
 de membres (P) de la commune
@@ -8721,9 +9015,14 @@ municipales, le nombre de
 membres (P) se fonde sur le
 dernier recensement de la
 population.
-d
 
-35* √ Ρ
+150 + P*0.30
+
+L'émolument est au plus de
+
+10 000
+
+d
 
 Géomètres conservateurs
 et géomètres
@@ -8743,8 +9042,6 @@ communes se fonde sur la
 situation au 31 décembre de
 l’année précédente.
 e
-
-5000
 
 Notaires
 
@@ -8776,14 +9073,14 @@ Caisse de pension bernoise
 et Caisse d'assurance du
 corps enseignant bernois
 
+5000 à 25000
+
+5000
+
 h
 
 Caisse de compensation du
 canton de Berne (CCB)
-
-5000 à 25000
-
-5000
 
 gratuit
 
@@ -9177,11 +9474,6 @@ d
 Diagnostic et suppression
 des dérangements
 
-200 à 500
-200 à 800
-300 à 800
-100 à 800
-
 Les émoluments applicables aux
 analyses de laboratoire se
 calculent selon le chiffre 4.9.
@@ -9206,15 +9498,18 @@ a
 Autorisations en matière de
 protection des eaux, cf. 4.1
 
+200 à 500
+200 à 800
+300 à 800
+100 à 800
+
+4.6
+
 b
 
 Autorisations d'accepter
 des déchets spéciaux au
 sens de l'ODS
-
-200 à 3000
-
-4.6
 
 c
 
@@ -9261,14 +9556,17 @@ b
 Extractions de matériaux
 (par 100 m3)
 
-1à5
-
 L'émolument est de 500 points au
 moins et de 20 000 points au
 plus.
 4.7
 
+200 à 3000
+
 Section «Contrôle des citernes»
+
+1à5
+
 a
 
 Autorisations de citerne: la
@@ -9301,13 +9599,6 @@ d
 Décisions concernant des
 citernes (mise hors service)
 
-113 à 2700
-
-250
-
-300
-100
-
 e
 
 Décisions rendues en cas
@@ -9338,15 +9629,22 @@ a
 
 Emolument de base
 
+113 à 2700
+
+250
+
+300
+100
+
+0,2 à 0,5
+
+50 à 2000
+
 b
 
 Tarif horaire ou journalier
 (sans le personnel)
 Véhicules routiers
-
-0,2 à 0,5
-
-50 à 2000
 
 300 à 1000
 
@@ -9374,9 +9672,6 @@ Citernes à aspiration
 et citernes à
 pression, par heure
 
-100 à 300
-
-100 à 1000
 –
 
 Remorque de la
@@ -9388,6 +9683,10 @@ heure
 Séparateurs mobiles
 d'huiles minérales,
 par jour
+
+100 à 300
+
+100 à 1000
 
 100 à 200
 
@@ -9403,9 +9702,9 @@ c
 
 En plus, par kilomètre
 
-2à6
-
 Intervention d'autres véhicules
+
+2à6
 
 L'intervention d'autres véhicules
 tels que véhicules de pompiers,
@@ -9461,10 +9760,6 @@ Par repas principal
 
 Incendies
 
-30 à 120
-
-25
-
 En cas d'incendie, le présent
 tarif ne vaut que dans la mesure
 où la législation sur le service de
@@ -9488,6 +9783,11 @@ ordonnance.
 
 Laboratoire de la protection des
 eaux et du sol
+
+30 à 120
+
+25
+
 a
 
 Les analyses effectuées
@@ -9524,8 +9824,6 @@ résultats quantitatifs sont
 fixés selon les frais
 occasionnés.
 
-5.
-
 d
 
 En cas d'analyse
@@ -9556,6 +9854,8 @@ l'émolument perçu pour les
 analyses.
 
 f
+
+5.
 
 Le remboursement des
 frais des expertises
@@ -9596,7 +9896,6 @@ b
 
 Autorisations de police des
 eaux
-
 120
 –
 
@@ -9683,7 +9982,6 @@ gratuit
 
 Pousse-tube
 
-40
 –
 
 Conduites
@@ -9693,6 +9991,8 @@ individuelles
 
 Caniveaux,
 acqueducs, etc.
+
+40
 
 50
 
@@ -9829,13 +10129,14 @@ route
 Emolument forfaitaire
 de base
 
-100 à 800
 –
-
-•
 
 Emolument de
 traitement
+
+100 à 800
+
+•
 
 en vertu des articles 59 et
 66 LCER [RSB 732.11]:
@@ -9866,14 +10167,13 @@ construction des routes
 Emolument forfaitaire
 de base
 
+100 à 800
 –
+
+i
 
 Emolument de
 traitement
-
-100 à 800
-
-i
 
 Interventions en surface:
 dépôt de matériaux,
@@ -9881,11 +10181,11 @@ installation de chantiers au
 sens de l'article 53 LCER
 [RSB 732.11]
 
+6. [Teneur du 17. 9. 1997]
+
 –
 
 par m2de terrain occupé
-
-5 à 50
 
 k
 
@@ -9919,16 +10219,15 @@ base
 
 Emolument de traitement
 
+Emoluments de l'Office des
+transports publics
+
+5 à 50
 5 à 15
 
 120
 
 100 à 800
-
-6. [Teneur du 17. 9. 1997]
-
-Emoluments de l'Office des
-transports publics
 
 6.1
 
@@ -10175,14 +10474,14 @@ une telle mesure
 
 100 à 1000
 
-30
-
 4.5
 
 Désignation du représentant ou
 de la représentante d'une
 communauté héréditaire (art.
 602, 3e al. CCS), par personne
+
+70
 
 4.6
 
@@ -10205,7 +10504,7 @@ pour une fortune brute
 de plus de 25 000 francs à 200
 000 francs
 
-70
+30
 
 50
 
@@ -10213,9 +10512,6 @@ de plus de 25 000 francs à 200
 
 de plus de 200 000 francs à 500 150
 000 francs
-
-4.9
-
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -10229,6 +10525,8 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 500
+
+4.9
 
 Travaux préparatoires en vue
 d'un inventaire successoral
@@ -10328,6 +10626,10 @@ construire générale: 0,7
 pour mille des frais de
 construction
 
+100 à 20 000
+
+700 à 14 000
+
 –
 
 Demande de permis de
@@ -10336,10 +10638,6 @@ d’exécution), consécutive
 à l’octroi d’un permis
 général: 0,5 pour mille des
 frais de construction
-
-100 à 20 000
-
-700 à 14 000
 
 500 à 10 000
 
@@ -10493,7 +10791,6 @@ de plus de 300 000 francs à 400 245
 000 francs
 de plus de 400 000 francs à 500 270
 000 francs
-
 de plus de 500 000 francs à 600 325
 000 francs
 de plus de 600 000 francs à 700 380
@@ -10504,9 +10801,6 @@ de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
-
-540
-
 Un équivalent de 150 points est
 en outre dû par tranche
 supplémentaire d'un million de
@@ -10518,6 +10812,8 @@ francs.
 10.
 
 Divers
+
+540
 
 10.1
 
@@ -10575,7 +10871,6 @@ ROB 95–63 (art. 16); O sur la pêche; en vigueur dès le 1. 1. 1996
 ROB 95–86; en vigueur dès le 1. 1. 1996
 La présente modification entre en vigueur le 1erjanvier 1996. Les nouveaux montants (chiffre 2.4)
 s'appliquent à partir de l'année fiscale 1995 à tous les plans de répartition qui n'ont pas encore été notifiés
-
 à cette date.
 25.10.1995 O
 ROB 95–101 (II.); O sur la surveillance des fondations et des institutions de prévoyance; en vigueur dès le
@@ -10595,6 +10890,7 @@ ROB 96–41; en vigueur dès le 1. 8. 1996
 ROB 96–49 (art. 27); O sur les procédures de consultation et de corapport; en vigueur dès le 1. 8. 1996
 9.10.1996 O
 ROB 96–85 (II.); O concernant les examens d'admission à l'Université de Berne; en vigueur dès le 1. 1.
+
 1997
 23.10.1996 O
 ROB 96–96; (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 1997
@@ -10628,7 +10924,6 @@ Dispositions transitoires
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de l'ordonnance du 22 février
 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise
 de données par abonnement conclus avant l'entrée en vigueur de la présente modification.
-
 14.10.1998 O
 ROB 98–74 (art.15); O cantonale sur les installations de transport par conduites; en vigueur dès le 28. 12.
 1998
@@ -10647,6 +10942,7 @@ ROB 99–51; en vigueur dès le 1. 8. 1999
 19.5.1999 O
 ROB 99–53; en vigueur dès le 1. 8. 1999
 20.10.1999 O
+
 ROB 99–90; en vigueur dès le 1. 1. 2000
 27.10.1999 O
 ROB 99–92; en vigueur dès le 1. 1. 2000
@@ -10678,7 +10974,6 @@ Dispositions transitoires
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
 semestre d'hiver 2001/2002 qui suivent le perfectionnement modulaire en agriculture et
 économie domestique.
-
 2. Les écoles spécialisées 1 et 2 du cld sont gratuites pour les participants au semestre d'hiver
 2001/2002.
 Entrée en vigueur
@@ -10700,6 +10995,7 @@ ressortissants suisses (Ordonnance cantonale sur les documents d'identité, OCDI
 10. 2002
 23.10.2002 O
 ROB 02–86; en vigueur dès le 1. 1. 2003
+
 27.11.2002 O
 ROB 03–4; en vigueur dès le 1. 1. 2003
 27.11.2002 O
@@ -10732,7 +11028,6 @@ vigueur dès le 1. 1. 2004
 22.10.2003 O
 ROB 03–96; en vigueur dès le 1. 1. 2004
 3.12.2003 O
-
 ROB 04–33 (art. 197); O sur le pilotage des finances et des prestations (OFP); en vigueur dès le 1. 1.
 2005
 17.3.2004 O
@@ -10754,6 +11049,7 @@ ROB 04–84 (art. 71); O cantonale sur la circulation routière (OCCR); en vigue
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
+
 26.1.2005 O
 ROB 05–11 (II); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
 l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
@@ -10786,7 +11082,6 @@ ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au d
 naturalisation, ONat); en vigueur dès le 1. 6. 2006
 17.5.2006 O
 ROB 06–63 (II.); O sur les procédures de consultation et de corapport (OPC); en vigueur dès le 1. 8. 2006
-
 17.5.2006 O
 ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 1. 2007
 16.8.2006 O
@@ -10803,3 +11098,8 @@ ROB 07–13; en vigueur dès le 1. 2. 2007
 23.5.2007 O
 ROB 07–68 (II); O portant introduction de la législation fédérale sur la protection des animaux (de durée
 limitée; OiPA); en vigueur dès le 1. 8. 2007
+20.6.2007 O
+ROB 07–75 (II); O concernant le système d'information sur les données relatives aux immeubles (O
+GRUDIS); en vigueur dès le 1. 9. 2007
+29.8.2007 O
+ROB 07–93; en vigueur dès le 1. 11. 2007

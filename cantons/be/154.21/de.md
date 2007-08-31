@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/124460/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/124473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -8148,20 +8148,23 @@ Gebäudeversicherung
 
 c
 
-Gemeinden
+Gemeinden [Fassung vom 20.
 
 0.008 Promille des
 Hypothekarvolumens
 5000
 
+6. 2007]
+
 Bemessungsgrundlage bildet die
-35* √ Ρ
+150 + P*0.30
 Anzahl der Gemeindemitglieder (P)
-am 31. Dezember des Vorjahres. Bei
+am 31. Dezember des Vorjahres. Bei 10 000
 Einwohnergemeinden richtet sich die
 Anzahl der Gemeindemitglieder (P)
 nach dem Ergebnis der letzten
 Volkszählung.
+Die Gebühr beträgt höchstens
 d
 
 Nachführungsgeometerinnen
@@ -8200,9 +8203,6 @@ Notare mit Zugriff auf GRUDIS des
 gemeinsamen Büros. Massgebend
 sind die Verhältnisse am 31.
 Dezember des Vorjahres.
-
-2.7
-
 f
 
 Versorgungs- und
@@ -8219,15 +8219,15 @@ h
 Ausgleichskasse des Kantons
 Bern
 
-Vorgefertigte Druckerzeugnisse
-
 5000 bis 25000
 
 5000
 
 gebührenfrei
 
-40 bis 200
+2.7
+
+Vorgefertigte Druckerzeugnisse
 
 2.8
 
@@ -8241,6 +8241,8 @@ Bearbeitungskosten pro Stunde
 2.11
 
 3.
+
+40 bis 200
 
 90
 
@@ -8262,6 +8264,7 @@ Ausschreibungsunterlagen
 500 bis 2500
 bis 2 Prozent des
 Vergabepreises
+
 100 bis 500
 
 Werkvertragswesen
@@ -8341,13 +8344,13 @@ der Behandlung und
 Gutheissung zahlreicher und
 schwieriger Einsprachen
 
+gebührenfrei
+400 bis 4000
+
 b
 
 Behandlung mutwilliger
 Einsprachen
-
-gebührenfrei
-400 bis 4000
 
 200 bis 2000
 
@@ -8731,6 +8734,7 @@ Tarif pro Stunde oder Tag
 250
 
 300
+
 100
 
 0,2 bis 0,5
@@ -8925,6 +8929,8 @@ Bundes über die von ihm
 subventionierten
 Untersuchungen.
 
+5.
+
 e
 
 Auswärtige Arbeiten werden
@@ -8935,8 +8941,6 @@ Untersuchungen in Rechnung
 gestellt.
 
 f
-
-5.
 
 Die Rückerstattung der Kosten
 für gerichtliche Expertisen ist
@@ -9019,12 +9023,13 @@ gemäss Art. 38 WBV [BSG
 
 Pauschal-/Grundgebühr
 
-300 bis 2000
 –
 
-f
-
 Bearbeitungsgebühr
+
+300 bis 2000
+
+f
 
 Aufbruchbewilligungen
 120
@@ -9542,9 +9547,10 @@ von über Fr. 500 000.– bis Fr. 1
 von über Fr. 1 000 000.– bis Fr. 2 300
 000 000.–
 über Fr. 2 000 000.–
-4.9
 
 500
+
+4.9
 
 Vorbereitungsarbeiten bei der
 Anordnung eines
@@ -9631,6 +9637,10 @@ Promille der Baukosten
 generelle Baugesuche: 0,7
 Promille der Baukosten
 
+100 bis 20 000
+
+700 bis 14 000
+
 –
 
 ordentliche, der generellen
@@ -9638,10 +9648,6 @@ Baubewilligung
 nachfolgende Baugesuche
 (Ausführungsprojekt): 0,5
 Promille der Baukosten
-
-100 bis 20 000
-
-700 bis 14 000
 
 500 bis 10 000
 
@@ -9745,15 +9751,17 @@ Jährliche Gebühr für jeden
 bewilligungspflichtigen,
 aufgestellten Spielapparat,
 inklusive Jetonsapparate
+[Eingefügt am 20. 12. 1995]
 
 100–300
-
-[Eingefügt am 20. 12. 1995]
 
 8.4
 
 Bewilligung für das
 gewerbsmässige Bergführen
+
+30
+
 [Eingefügt am 1. 4. 1998]
 
 9.
@@ -9773,8 +9781,6 @@ Dagegen ist das eigentliche
 Fürsorgegut von der
 Gebührenpflicht ausgenommen.
 
-30
-
 9.2
 
 Passationen von Rechnungen
@@ -9793,6 +9799,9 @@ gebührenfrei
 
 von über Fr. 50 000.– bis Fr. 100 80
 000.–
+
+10.
+
 von über Fr. 100 000.– bis Fr.
 200 000.–
 
@@ -9848,8 +9857,6 @@ Million gerechnet werden,
 jedoch höchstens
 
 1500
-
-10.
 
 Verschiedenes
 
@@ -9925,6 +9932,7 @@ BAG 96–41, in Kraft am 1. 8. 1996
 über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 96–49 (Art. 27), in Kraft am 1. 8. 1996
 9.10.1996 V
 über die Aufnahmeprüfungen der Universität Bern, BAG 96–85 (II.), in Kraft am 1. 1. 1997
+
 23.10.1996 V
 Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
 23.10.1996 V
@@ -9941,7 +9949,6 @@ BAG 97–28, in Kraft am 1. 5. 1997
 Personentransportverordnung, BAG 97–75 (Art. 13), in Kraft am 1. 1. 1998
 8.10.1997 V
 über die Berufslehre, BAG 97–76 (II.), in Kraft am 1. 1. 1998
-
 29.10.1997 V
 BAG 97–103, in Kraft am 1. 1. 1998
 26.11.1997 V
@@ -9977,6 +9984,7 @@ BAG 99–53, in Kraft am 1. 8. 1999
 20.10.1999 V
 BAG 99–90, in Kraft am 1. 1. 2000
 27.10.1999 V
+
 BAG 99–92, in Kraft am 1. 1. 2000
 27.10.1999 V
 betreffend die Einführung der Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, BAG
@@ -9994,7 +10002,6 @@ BAG 00–84, in Kraft am 1. 1. 2001
 20.10.2000 V
 BAG 00–114, in Kraft am 1. 1. 2001
 25.10.2000 V
-
 Kant. KrankenversicherungsV, BAG 00–110 (Art. 26), in Kraft am 1. 1. 2001
 20.12.2000 V
 BAG 01–9, in Kraft am 1. 1. 2001
@@ -10029,6 +10036,7 @@ BAG 03–4, in Kraft am 1. 1. 2003
 27.11.2002 V
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
 2003
+
 11.12.2002 V
 BAG 03–9, in Kraft am 1. 1. 2003
 18.12.2002 V
@@ -10047,7 +10055,6 @@ BAG 03–40, in Kraft am 1. 8. 2003
 in Kraft am 1. 8. 2003
 23.6.2003 V
 Gemeindeverordnung, BAG 03–70, in Kraft am 1. 9. 2003
-
 6.8.2003 V
 über das Staatsarchiv des Kt. Bern, BAG 03–79, in Kraft am 1. 1. 2004
 17.9.2003 V
@@ -10081,6 +10088,7 @@ Organisationsverordnung FIN, BAG 05–35 (II.), in Kraft am 1. 7. 2005
 über die kantonalen Fachmittelschulen mit Fachmaturität, BAG 05–32 (Art. 63), in Kraft am 1. 8. 2005
 25.5.2005 V
 Rebbauverordnung, BAG 05–57 (II.), in Kraft am 1. 9. 2005
+
 24.8.2005 V
 BAG 05–104, in Kraft am 1. 11. 2005
 Übergangsbestimmung
@@ -10100,7 +10108,6 @@ Kraft am 1. 1. 2006
 17.5.2006 V
 über das Vernehmlassungs- und Mitberichtsverfahren, BAG 06–63 (II.), in Kraft am 1. 8. 2006
 16.8.2006 V
-
 BAG 06–91, in Kraft am 1. 11. 2006
 17.5.2006 V
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 1. 2007
@@ -10114,3 +10121,10 @@ BAG 06–114, in Kraft am 1. 11. 2006
 BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
+20.6.2007 V
+über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
+Übergangsbestimmung
+Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem
+GRUDIS berechnet sich nach dieser Änderung, sofern dies für die Gemeinde günstiger ist. Andernfalls
+berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
+dem Inkrafttreten dieser Änderung erteilt worden ist.
