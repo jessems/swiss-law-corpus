@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.11
 
 (OSCPT)
-du 31 octobre 2001 (Etat le 5 décembre 2006)
+du 31 octobre 2001 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 17 de la loi fédérale du 6 octobre 2000 sur la surveillance de la
@@ -152,7 +152,7 @@ m. numéro SIM: le numéro de la carte d’identification de tout usager de la t
 
 RS 784.10
 
-Postes et télécommunications - O
+Postes et télécommunications – O
 
 780.11
 
@@ -172,11 +172,9 @@ Art. 3
 
 Service
 
-1 Le
+1 Le service est rattaché administrativement au Département fédéral de justice et
 
-service est rattaché administrativement au Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication (département).
-
+police (DFJP).4
 2 Il prend les mesures nécessaires pour être à même de recevoir des ordres de sur-
 
 veillance et de procéder à la vérification prévue aux art. 11, al. 1, let. a, et 13, al. 1,
@@ -226,9 +224,11 @@ toute modification ou toute prorogation de l’ordre de surveillance ainsi que t
 complément qui y est apporté.
 
 3
+4
 
 Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
 (RO 2004 3383).
+Nouvelle teneur selon le ch. I de l'O du 22 août 2007 (RO 2007 4029).
 
 3
 
@@ -292,7 +292,7 @@ tés auxquelles ces données sont destinées.
 
 4
 
-Postes et télécommunications - O
+Postes et télécommunications – O
 
 Art. 9
 
@@ -302,9 +302,9 @@ Sécurité des données
 
 1 La sécurité des données traitées par le service est régie par les dispositions de
 
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données4
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données5
 et par les art. 14 et 15 de l’ordonnance du 23 février 2000 sur l’informatique dans
-l’administration fédérale5.
+l’administration fédérale6.
 2 Les fournisseurs de service postaux ou de télécommunication se conforment aux
 
 instructions du service pour les questions de sécurité des données liées à la transmission des données résultant d’une surveillance.
@@ -319,7 +319,7 @@ la levée de la surveillance.
 2 Il détruit les données figurant dans le système de suivi des affaires une année après
 
 la levée de la surveillance.
-3 L’art. 962 du code des obligations6 et la législation sur l’archivage sont réservés.
+3 L’art. 962 du code des obligations7 et la législation sur l’archivage sont réservés.
 
 Section 3
 
@@ -331,9 +331,9 @@ Ordre de surveillance
 
 L’ordre de surveillance transmis au service doit contenir les indications suivantes:
 
-4
 5
 6
+7
 
 a.
 
@@ -440,7 +440,7 @@ la marche à suivre.
 
 6
 
-Postes et télécommunications - O
+Postes et télécommunications – O
 
 Art. 14
 
@@ -583,7 +583,7 @@ au sens de l’art. 4, al. 5 et 6, LSCPT n’a été ordonnée, il enregistre le
 
 8
 
-Postes et télécommunications - O
+Postes et télécommunications – O
 
 780.11
 
@@ -651,15 +651,14 @@ d’un réseau ou qui sont traitées par plus d’un fournisseur de services.
 7 Les fournisseurs de services de télécommunication sont tenus d’autoriser temporai-
 
 rement les collaborateurs du service à utiliser gratuitement les services de télécommunication qu’ils fournissent pour que ces collaborateurs puissent contrôler la
-
-9
+manière dont sont exécutés les différents types de surveillance. Ils apportent, si
+nécessaire, leur soutien au service pour vérifier que les informations recueillies pro9
 
 780.11
 
 Mesures de surveillance
 
-manière dont sont exécutés les différents types de surveillance. Ils apportent, si
-nécessaire, leur soutien au service pour vérifier que les informations recueillies proviennent bien de la correspondance par télécommunication effectuée depuis le raccordement des personnes surveillées.
+viennent bien de la correspondance par télécommunication effectuée depuis le raccordement des personnes surveillées.
 
 Section 5
 Renseignements sur les raccordements de télécommunication,
@@ -669,9 +668,9 @@ Art. 19
 Système de commutation des demandes de renseignements sur les
 raccordements de télécommunication
 
-1 Le service met sur pied et exploite, en collaboration avec les fournisseurs de servi-
+1 Le service met sur pied et exploite, en collaboration avec les fournisseurs de services de télécommunication, un système de commutation des demandes de renseignements sur les raccordements de télécommunication (système de commutation)
+permettant d’obtenir les renseignements suivants:
 
-ces de télécommunication, un système de commutation des demandes de renseignements sur les raccordements de télécommunication (système de commutation) permettant d’obtenir les renseignements suivants:
 a.
 
 les ressources d’adressage des raccordements appartenant à une personne
@@ -704,20 +703,24 @@ mois pour l’octroi de renseignements.
 
 inhérents à l’infrastructure dont ils ont besoin pour traiter les demandes de renseignements; le service prend à sa charge les frais d’installation et d’exploitation du
 système de commutation.
-
-10
-
-Postes et télécommunications - O
-
-Art. 19a7
-
-780.11
+Art. 19a8
 
 Saisie de données personnelles lors de la vente
 de cartes SIM à prépaiement
 
 Les fournisseurs de services de télécommunication doivent s’assurer que, lors de la
-vente de cartes SIM à prépaiement, les données personnelles du client (nom, prénom, adresse, date de naissance) sont enregistrées sur présentation d’un passeport ou
+vente de cartes SIM à prépaiement, les données personnelles du client (nom, pré8
+
+10
+
+Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3383).
+
+Postes et télécommunications – O
+
+780.11
+
+nom, adresse, date de naissance) sont enregistrées sur présentation d’un passeport ou
 d’une carte d’identité valable ou d’un autre document de voyage reconnu pour entrer
 en Suisse. Le type et le numéro de la pièce d’identité doivent également être saisis.
 Art. 20
@@ -767,17 +770,6 @@ sécurisé autorisé par le département.
 réponses données à ces demandes. Il détruit ces données à l’expiration du délai de
 conservation.
 
-7
-
-Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3383).
-
-11
-
-780.11
-
-Mesures de surveillance
-
 Section 6
 
 Surveillance des accès à Internet
@@ -794,6 +786,12 @@ le nom de l’autorité qui a ordonné la surveillance;
 b.
 
 le nom de l’autorité de poursuite pénale à laquelle les résultats de la surveillance sont destinés;
+
+11
+
+780.11
+
+Mesures de surveillance
 
 c.
 
@@ -856,10 +854,6 @@ la surveillance en temps réel des e-mails entrant sur une case postale électro
 2. les informations de l’enveloppe selon le protocole SMTP,
 3. l’adresse IP de l’équipement de courrier électronique de l’expéditeur;
 
-Postes et télécommunications - O
-
-780.11
-
 c.
 
 la mise à disposition et la transmission simultanée ou périodique, sous la
@@ -870,6 +864,10 @@ fournisseur d’accès à Internet:
 1. la date et l’heure de la consultation de la case postale électronique,
 2. l’adresse IP de la source,
 3. le protocole utilisé pour la consultation;
+
+Postes et télécommunications – O
+
+780.11
 
 d.
 
@@ -913,29 +911,29 @@ lors d’accès effectués par le biais d’un réseau public de télécommunica
 1. la date et l’heure du début et de la fin de la connexion,
 2. les données utilisées pour la procédure d’identification (login),
 3. le type de connexion,
-13
-
-780.11
-
-Mesures de surveillance
-
-4.
+4. si celles-ci sont connues du fournisseur d’accès à Internet: les ressources d’adressage de l’origine de l’accès au réseau public de télécommunication;
 
 h.
-
-si celles-ci sont connues du fournisseur d’accès à Internet: les ressources d’adressage de l’origine de l’accès au réseau public de télécommunication;
 
 la transmission des données suivantes relatives au trafic et à la facturation
 lors de l’envoi ou de la réception de e-mails par le biais des équipements de
 courrier électronique mis à la disposition des usagers (surveillance rétroactive):
 1. la date et l’heure de l’envoi ou de la réception de e-mails auprès du
 fournisseur d’accès à Internet,
-2. les informations de l’enveloppe selon le protocole SMTP,
-3. l’adresse IP de l’expéditeur ou de l’équipement de courrier électronique
-expéditeur ou destinataire.
+13
+
+780.11
+
+Mesures de surveillance
+
+2.
+3.
 
 Art. 25
 
+les informations de l’enveloppe selon le protocole SMTP,
+l’adresse IP de l’expéditeur ou de l’équipement de courrier électronique
+expéditeur ou destinataire.
 Mise en œuvre de la surveillance
 
 1 Le service détermine dans chaque cas:
@@ -978,13 +976,6 @@ surveillance énoncés à l’art. 24 qui concernent les services qu’il offre.
 2 La surveillance de la correspondance par télécommunication doit être assurée dès
 
 le début de l’exploitation commerciale d’un service d’accès à Internet.
-
-14
-
-Postes et télécommunications - O
-
-780.11
-
 3 Chaque fournisseur d’accès à Internet doit être en mesure d’exécuter les ordres de
 
 surveillance dans les meilleurs délais. Il communique au service le nom des personnes de contact.
@@ -994,7 +985,14 @@ cuter la surveillance de tout le courrier électronique transitant par sa propre
 5 Il doit garantir que tous les systèmes liés à une surveillance ne s’écartent pas de
 
 plus de cinq secondes de l’heure officielle suisse qui est diffusée sur Internet.
+
+14
+
+Postes et télécommunications – O
+
 Art. 27
+
+780.11
 
 Renseignements sur les usagers d’Internet
 
@@ -1039,13 +1037,6 @@ Si l’ordre de surveillance prévoit la surveillance de la correspondance à l�
 d’un réseau de télécommunication interne ou d’un central domestique, le service
 détermine, après entente avec l’exploitant de ce réseau ou de ce central et, si nécessaire, avec l’autorité ayant ordonné la surveillance, la manière de mettre en œuvre la
 surveillance.
-
-15
-
-780.11
-
-Mesures de surveillance
-
 Art. 29
 
 Mise en œuvre de la surveillance
@@ -1058,6 +1049,12 @@ celui-ci y consent et dispose des équipements adéquats.
 
 ces en matière de sécurité des données.
 
+15
+
+780.11
+
+Mesures de surveillance
+
 Section 8
 
 Emoluments et voies de droit
@@ -1066,7 +1063,7 @@ Art. 30
 
 Emoluments et indemnités
 
-1 et 2 ...8
+1 et 2 ...9
 3 Les autorités qui ordonnent une surveillance peuvent demander au service de leur
 
 communiquer le montant prévisible des émoluments exigibles pour la surveillance
@@ -1081,7 +1078,7 @@ prestations fournies à l’autorité ayant ordonné la surveillance.
 2 Les fournisseurs de services postaux ou de télécommunication font parvenir au
 
 service leurs décomptes deux mois au plus tard après la levée de la surveillance.
-Art. 329
+Art. 3210
 
 Voies de droit
 
@@ -1098,12 +1095,6 @@ Exécution
 
 1 Le département règle:
 
-8
-
-9
-
-16
-
 a.
 
 les moyens autorisés pour la transmission des ordres de surveillance visée à
@@ -1113,17 +1104,6 @@ b.
 
 les délais visés à l’art. 19, al. 3, pour l’octroi de renseignements en fonction
 des différents degrés d’urgence;
-
-Abrogés par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités
-en matière de surveillance de la correspondance par poste et télécommunication
-(RS 780.115.1).
-Nouvelle teneur selon le ch. II 77 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-Postes et télécommunications - O
-
-780.11
 
 c.
 
@@ -1136,11 +1116,33 @@ au besoin, les indications techniques supplémentaires visées à l’art. 15, a
 
 e.
 
-...10
+...11
 
 1bis Le service règle dans des directives les détails techniques et administratifs rela-
 
-tifs à la mise en œuvre de chaque type de surveillance.11
+tifs à la mise en œuvre de chaque type de surveillance.12
+9
+
+10
+
+11
+12
+
+16
+
+Abrogés par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités
+en matière de surveillance de la correspondance par poste et télécommunication
+(RS 780.115.1).
+Nouvelle teneur selon le ch. II 77 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+Abrogée par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+Introduit par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
+
+Postes et télécommunications – O
+
+780.11
+
 2 Il fixe la forme et le contenu des formulaires suivants:
 
 a.
@@ -1166,12 +1168,12 @@ Art. 34
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications12 est abrogée.
+L’ordonnance du 1er décembre 1997 sur le service de surveillance de la correspondance postale et des télécommunications13 est abrogée.
 Art. 35
 
 Modification du droit en vigueur
 
-L’ordonnance du 6 octobre 1997 sur les services de télécommunication13 est modifiée comme suit:
+L’ordonnance du 6 octobre 1997 sur les services de télécommunication14 est modifiée comme suit:
 Art. 50, al. 1
 ...
 Art. 36
@@ -1182,23 +1184,6 @@ Dispositions transitoires
 
 sente ordonnance, les ordres de surveillance qui ont été autorisés en vertu de
 l’ancien droit.
-
-10
-11
-12
-13
-
-Abrogée par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
-Introduit par le ch. I de l’O du 12 mars 2004 (RO 2004 1431).
-[RO 1997 3022]
-[RO 1997 2833, 2000 1044. RO 2001 2759 art. 83]
-
-17
-
-780.11
-
-Mesures de surveillance
-
 2 Jusqu’à la mise en service du centre de traitement visé à l’art. 8, les fournisseurs de
 
 services de télécommunication transmettent au service la correspondance par télécommunication de la personne surveillée conformément à la pratique en vigueur
@@ -1210,6 +1195,18 @@ service, dans les trois mois qui suivent l’entrée en vigueur de la présente 
 cadre des services qu’ils proposent. Ils prennent les dispositions nécessaires pour
 être en mesure d’exécuter ces types de surveillance dans les délais fixés au cas par
 cas par le service et avisent le service dès qu’ils sont à même de le faire.
+13
+14
+
+[RO 1997 3022]
+[RO 1997 2833, 2000 1044. RO 2001 2759 art. 83]
+
+17
+
+780.11
+
+Mesures de surveillance
+
 4 Le 1er avril 2004 au plus tard, les fournisseurs de services de télécommunication
 
 transmettent les données recueillies lors de chaque surveillance de la correspondance
@@ -1219,15 +1216,15 @@ fournisseurs qui appliquent déjà les nouvelles exigences entre le 1er avril 20
 1er avril 2004; les frais supplémentaires ne sont pas répercutés sur les autorités ayant
 ordonné la surveillance. Il peut convenir avec un fournisseur de reporter la transmission des données selon les nouvelles exigences. Ce report dépend des capacités
 techniques du fournisseur; les nouvelles exigences doivent être satisfaites au plus
-tard au moment où les centres régionaux sont supprimés.14
+tard au moment où les centres régionaux sont supprimés.15
 5 Dès le 1er avril 2003, les fournisseurs d’accès à Internet transmettent au service les
 
 données recueillies lors de chaque surveillance. Auparavant, ils sont tenus de fournir
 les renseignements visés à l’art. 14 LSCPT et de transmettre les données relatives au
 trafic dont ils sont en possession.
-6 ...15
+6 ...16
 
-Art. 36a16
+Art. 36a17
 
 Disposition transitoire relative à la modification du 23 juin 2004
 
@@ -1241,9 +1238,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-14
 15
 16
+17
 
 18
 
@@ -1253,12 +1250,12 @@ de surveillance de la correspondance par poste et télécommunication (RS 780.11
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
 (RO 2004 3383).
 
-Postes et télécommunications - O
+Postes et télécommunications – O
 
 780.11
-Annexe17
+Annexe18
 
-17
+18
 
 Abrogée par l’art. 7 de l’O du 7 avril 2004 sur les émoluments et les indemnités
 en matière de surveillance de la correspondance par poste et télécommunication
