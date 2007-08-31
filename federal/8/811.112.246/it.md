@@ -4,8 +4,8 @@ sr: "811.112.246"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/651"
 title: "Ordinanza del DFI del 17 ottobre 2005 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame per i primi quattro anni di studio presso la facoltà di medicina dell'Università di Basilea"
 lang: "it"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20051101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20051101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/651/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-651-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI
 concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame per i primi quattro anni di studio
 presso la facoltà di medicina dell’Università di Basilea
-del 17 ottobre 2005 (Stato 1° novembre 2005)
+del 17 ottobre 2005 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -220,7 +220,7 @@ RS 811.112.2
 3
 
 811.112.246
-Art. 8
+Art. 84
 
 Professioni sanitarie
 
@@ -228,7 +228,7 @@ Sistema di crediti formativi
 
 Le prestazioni degli studenti sono valutate mediante un sistema di crediti formativi
 che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti
-(ECTS). Il valore dei punti di credito è armonizzato a livello svizzero.
+(ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 Art. 9
 
 Esaminatori, valutazione
@@ -275,6 +275,10 @@ ripetere i singoli apprezzamenti non superati del rispettivo anno di studio prec
 potuto sostenere o hanno dovuto interrompere gli apprezzamenti durante o al termine dell’anno di studio.
 
 4
+
+4
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4329).
 
 Sperimentazione di un modulo speciale d’insegnamento e d’esame
 presso la facoltà di medicina dell’Università di Basilea
@@ -330,7 +334,7 @@ Art. 14
 Indennità per medici liberi professionisti
 
 I medici liberi professionisti ricevono un supplemento del 200 per cento calcolato in
-base alle indennità fissate agli articoli 7 e 11 dell’ordinanza del 12 novembre 19844
+base alle indennità fissate agli articoli 7 e 11 dell’ordinanza del 12 novembre 19845
 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
 mediche.
 
@@ -343,7 +347,7 @@ zioni.
 
 esperienze acquisite con il modulo speciale.
 
-4
+5
 
 RS 811.112.11
 
@@ -358,7 +362,7 @@ Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 4 ottobre 20015 concernente la sperimentazione di un modulo
+L’ordinanza del 4 ottobre 20016 concernente la sperimentazione di un modulo
 speciale d’insegnamento e d’esame alla facoltà di medicina dell’Università di Basilea è abrogata.
 Art. 17
 
@@ -399,7 +403,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2005.
 
-5
+6
 
 6
 
