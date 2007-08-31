@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ produits laitiers et les dispositions relatives
 
 916.350.21
 
-du 7 décembre 1998 (Etat le 11 avril 2006)
+du 7 décembre 1998 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 sur le soutien du prix
@@ -33,19 +33,12 @@ Montant des aides
 pays et celui des aides à l’exportation de fromage sont fixés dans l’annexe.
 2 L’aide à l’exportation de produits laitiers visés à l’art. 12, al. 1, let. b, OSL s’élève
 
-à 16 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine (73 g).6
+à 16 centimes par équivalent lipido-protéique. Un équivalent lipido-protéique
+correspond à la teneur d’un kilogramme de lait en matière grasse et en protéine
+(73 g). Aucune aide à l’exportation n’est versée pour la poudre de lait écrémé (numéro
+du tarif 0402.10).6
 3 ...7
 
-Art. 2 et 38
-Art. 4
-
-Prestation en faveur de la production suisse pour l’importation
-de poudre de lait entier
-
-1 La proportion de prise en charge visée à l’art. 4, al. 2, OILHGC est fixée à quatre
-
-parts de marchandise suisse pour une part de marchandise importée; la comparaison
-se fait en fonction de la teneur en matière grasse.
 RO 1999 1220
 1
 Nouvelle teneur selon le ch. I de l’O du DFE du 26 nov. 2003, en vigueur depuis le
@@ -61,14 +54,11 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFE du 21 déc. 2001, en vigueur depuis le
 1er mai 2002 (RO 2002 1100).
 6
-Nouvelle teneur selon le ch. I de l’O du DFE du 1er mars 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 1141).
+Nouvelle teneur selon le ch. I de l’O du DFE du 4 juillet 2007, en vigueur depuis le
+1er sept. 2007 (RO 2007 3727).
 7
 Introduit par le ch. I de l’O du DFE du 26 nov. 2003 (RO 2003 5495). Abrogé par le ch. I
 de l’O du DFE du 10 nov. 2004, avec effet au 1er mai 2005 (RO 2004 4979).
-8
-Abrogés par le ch. I de l’O du DFE du 26 nov. 2003, avec effet au 1er janv. 2004
-(RO 2003 5495).
 
 1
 
@@ -76,6 +66,16 @@ Abrogés par le ch. I de l’O du DFE du 26 nov. 2003, avec effet au 1er janv. 2
 
 Agriculture
 
+Art. 2 et 38
+Art. 4
+
+Prestation en faveur de la production suisse pour l’importation
+de poudre de lait entier
+
+1 La proportion de prise en charge visée à l’art. 4, al. 2, OILHGC est fixée à quatre
+
+parts de marchandise suisse pour une part de marchandise importée; la comparaison
+se fait en fonction de la teneur en matière grasse.
 2 Si la teneur en matière grasse du lait de la poudre de lait entier ou du lait concentré
 
 suisses diffère de plus de 1 % par rapport à celle de la poudre de lait importée, la
@@ -122,17 +122,29 @@ Art. 6
 Exécution
 
 L’Office fédéral de l’agriculture est chargé de l’exécution de la présente ordonnance.
+
+8
+
+2
+
+Abrogés par le ch. I de l’O du DFE du 26 nov. 2003, avec effet au 1er janv. 2004
+(RO 2003 5495).
+
+Montant des aides pour les produits laitiers
+
 Art. 7
+
+916.350.21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 1999.
 
-2
+3
 
 916.350.21
 
-Montant des aides pour les produits laitiers
+Agriculture
 
 Annexe9
 (art. 1, al. 1)
@@ -206,6 +218,8 @@ Poudre de lait entier et lait concentré
 
 9
 
+4
+
 0.055
 0.055
 0.605
@@ -213,11 +227,9 @@ Poudre de lait entier et lait concentré
 Nouvelle teneur selon le ch. II de l’O du DFE du 1er mars 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 1141).
 
-3
-
 916.350.21
 
-Agriculture
+Montant des aides pour les produits laitiers
 
 Dénomination du produit
 
@@ -245,8 +257,6 @@ Numéros du tarif
 – fromage à pâte mi-dure
 – autres fromages
 
-4
-
 ex 0406.9099
 ex 0406.9099
 ex 0406.9099
@@ -268,3 +278,11 @@ ex 0406.9099
 0.40
 0.40
 0.40
+
+5
+
+916.350.21
+
+6
+
+Agriculture

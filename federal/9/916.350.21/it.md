@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ latte intero in polvere1
 
 916.350.21
 
-del 7 dicembre 1998 (Stato 11 aprile 2006)
+del 7 dicembre 1998 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 sul sostegno del
@@ -33,8 +33,9 @@ Importo degli aiuti
 e l’importo degli aiuti all’esportazione per il formaggio sono fissati nell’allegato.
 2 L’aiuto all’esportazione per i latticini secondo l’articolo 12 capoverso 1 lettera b
 
-OSL ammonta a 16 centesimi per equivalente-composizione. Un equivalentecomposizione corrisponde al contenuto in grasso e proteine di un chilogrammo di
-latte (73 g).6
+OSL ammonta a 16 centesimi per equivalente-composizione. Un equivalente-composizione corrisponde al contenuto in grasso e proteine di un chilogrammo di latte
+(73 g). Per il latte scremato in polvere (voce di tariffa 0402.10) non è versato alcun
+aiuto all’esportazione.6
 3 ...7
 
 Art. 2 e 38
@@ -54,8 +55,8 @@ Nuovo testo giusta il n. I dell’O del DFE del 10 nov. 2004, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
 (RU 2002 1100).
 6
-Nuovo testo giusta il n. I dell’O del DFE del 1° mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 1141).
+Nuovo testo giusta il n. I dell’O del DFE del 4 lug. 2007, in vigore dal 1° set. 2007
+(RU 2007 3727).
 7
 Introdotto dal n. I dell’O del DFE del 26 nov. 2003 (RU 2003 5495). Abrogato dal
 n. I dell’O del DFE del 10 nov. 2004, con effetto dal 1° mag. 2005 (RU 2004 4979).
