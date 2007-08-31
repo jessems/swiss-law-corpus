@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 5 décembre 2006)
+du 6 décembre 1999 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -198,8 +198,7 @@ semi-publiques;
 
 d.
 
-assurer la surveillance des télécommunications conformément à l’art. 44 de
-la loi du 30 avril 1997 sur les télécommunications (LTC)10.
+...10
 
 Section 2
 
@@ -215,30 +214,31 @@ stions relatives aux transports publics terrestres.
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
-a.
 
 7
 8
 9
 10
 
+a.
+
 augmenter la part des transports publics terrestres en proposant des prestations attrayantes et adaptées aux besoins (transport national des voyageurs);
+
+b.
+
+assurer le raccordement du réseau ferroviaire suisse au réseau européen des
+trains à grande vitesse (transport international des voyageurs);
 
 Abrogée par le ch. I de l’O du 18 oct. 2000 (RO 2000 2611).
 RS 783.0
 RS 783.1
-RS 784.10
+Abrogée par le ch. I de l’O du 22 août 2007 (RO 2007 3967).
 
 3
 
 172.217.1
 
 Chancellerie fédérale et départements fédéraux
-
-b.
-
-assurer le raccordement du réseau ferroviaire suisse au réseau européen des
-trains à grande vitesse (transport international des voyageurs);
 
 c.
 
@@ -304,18 +304,6 @@ vants:
 
 4
 
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
-
-172.217.1
-
 a.
 
 garantir un niveau de sécurité élevé dans l’aviation civile suisse;
@@ -326,7 +314,19 @@ garantir une offre attrayante et conforme aux besoins dans le domaine de
 l’aviation civile en renforçant la compétitivité des entreprises suisses de
 transport aérien aux niveaux national et international;
 
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+
+Organisation du Département fédéral de l’environnement, des transports,
+de l’énergie et de la communication
+
 c.
+
+172.217.1
 
 faire en sorte que la Suisse joue à long terme un rôle actif dans le transport
 aérien international.
@@ -368,10 +368,6 @@ trait à l’approvisionnement en énergie et à l’utilisation de celle-ci.
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
-
-14
-15
-
 a.
 
 instaurer les conditions d’un approvisionnement énergétique suffisant, diversifié, sûr, économique et peu polluant;
@@ -391,6 +387,16 @@ d.
 accroître le rendement de l’approvisionnement énergétique tout en préservant la compétitivité des entreprises chargées de l’approvisionnement en
 énergie.
 
+3 Dans ce cadre, l’OFEN exerce les fonctions suivantes:
+
+a.
+
+14
+15
+
+préparer et appliquer des décisions en vue d’une politique énergétique cohérente, notamment en ce qui concerne la préparation et l’exécution d’actes
+législatifs et de programmes de politique énergétique;
+
 Abrogé par le ch. I de l’O du 26 oct. 2005, avec effet au 1er janv. 2006 (RO 2005 5441).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
@@ -401,15 +407,8 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1e
 
 Chancellerie fédérale et départements fédéraux
 
-3 Dans ce cadre, l’OFEN exerce les fonctions suivantes:
-
-a.
-
-préparer et appliquer des décisions en vue d’une politique énergétique cohérente, notamment en ce qui concerne la préparation et l’exécution d’actes
-législatifs et de programmes de politique énergétique;
-
-abis.16 préparer et appliquer des décisions en vue d’une politique cohérente dans
-le domaine de l’utilisation de la force hydraulique, y compris l’accumulation
+abis.16 préparer et appliquer des décisions en vue d’une politique cohérente dans le
+domaine de l’utilisation de la force hydraulique, y compris l’accumulation
 par pompage;
 b.
 
@@ -449,12 +448,6 @@ d’infrastructure routière et de transport routier individuel.
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
-
-16
-17
-
-6
-
 a.
 
 achever la construction et assurer la conservation d’un réseau de routes
@@ -478,6 +471,20 @@ e.
 
 réduire les atteintes à l’environnement engendrées par le trafic routier.
 
+3 Dans ce cadre, l’OFROU exerce les fonctions suivantes:
+
+a.
+
+16
+17
+
+6
+
+préparer et appliquer des décisions en vue d’une politique nationale et internationale cohérente dans les domaines de la circulation routière, y compris le
+transport de marchandises, et de la sécurité, notamment en ce qui concerne la
+construction, l’entretien et l’exploitation des routes nationales, l’application
+de la réglementation relative à l’utilisation de la part de l’impôt sur les huiles
+minérales destinée au trafic routier, les exigences posées aux véhicules et
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
@@ -488,19 +495,9 @@ de l’énergie et de la communication
 
 172.217.1
 
-3 Dans ce cadre, l’OFROU exerce les fonctions suivantes:
-
-a.
-
-préparer et appliquer des décisions en vue d’une politique nationale et internationale cohérente dans les domaines de la circulation routière, y compris le
-transport de marchandises, et de la sécurité, notamment en ce qui concerne la
-construction, l’entretien et l’exploitation des routes nationales, l’application
-de la réglementation relative à l’utilisation de la part de l’impôt sur les huiles
-minérales destinée au trafic routier, les exigences posées aux véhicules et
 aux personnes participant au trafic, le comportement des usagers de la route,
 les chemins pour piétons et de randonnée pédestre, les pistes cyclables et les
 voies de communication historiques (trafic lent);
-
 b.
 
 exercer la haute surveillance sur les routes d’importance nationale;
@@ -535,30 +532,17 @@ services de télécommunication.
 
 3 Dans ce cadre, l’OFCOM exerce les fonctions suivantes:
 
-a.
-
 18
 
 19
+
+a.
 
 préparer et appliquer des décisions en vue d’une politique cohérente dans le
 domaine de la communication, notamment en ce qui concerne la surveillance
 des concessions en matière de radio et de télévision et le contrôle financier
 de la Société suisse de radiodiffusion et télévision ainsi que de l’organe
 d’encaissement des redevances de radio-télévision;
-
-Abrogée par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Introduit le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
-fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-7
-
-172.217.1
-
-Chancellerie fédérale et départements fédéraux
 
 b.
 
@@ -572,7 +556,19 @@ garantir que les installations de télécommunication soient conformes aux
 prescriptions techniques, dans le cadre des procédures d’accès au marché, et
 surveiller le marché dans ce domaine;
 
+Abrogée par le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Introduit le ch. II 12 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
+fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+7
+
+172.217.1
 d.
+
+Chancellerie fédérale et départements fédéraux
 
 préparer des décisions pour le compte de la Commission fédérale de la communication (art. 16), notamment en ce qui concerne les plans d’attribution
 des fréquences, l’octroi de ressources d’adressage, la portabilité des numéros, l’octroi des concessions aux fournisseurs de services de télécommunication, la «carrier selection» et l’interconnexion.
@@ -607,10 +603,6 @@ d’érosion et aux chutes de pierres.
 
 3 Dans ce cadre, l’OFEV exerce les fonctions suivantes:
 
-20
-
-8
-
 a.
 
 préparer et appliquer des décisions en vue d’une politique globale et cohérente de la gestion durable des ressources naturelles, notamment en ce qui
@@ -622,21 +614,28 @@ b.
 en vue de la gestion des ressources, observer l’évolution de l’environnement
 et fournir des informations sur son état et les moyens de créer un juste équilibre entre l’exploitation et la protection des ressources naturelles;
 
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication
-
 Art. 12a21
-
-172.217.1
 
 Office fédéral du développement territorial
 
 1 L’Office fédéral du développement territorial (ODT) est l’autorité compétente en
 
 matière d’aménagement du territoire et pour les questions de coordination des transports et de développement durable.
+
+20
+21
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2611).
+
+Organisation du Département fédéral de l’environnement, des transports,
+de l’énergie et de la communication
+
+172.217.1
+
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
@@ -667,8 +666,6 @@ f.
 coordonner les modes de transport.
 
 3 Dans ce cadre, l’ODT exerce les fonctions suivantes:
-
-21
 
 a.
 
@@ -704,17 +701,17 @@ f.
 il recherche la collaboration internationale, participe aux organes de coordination européens et assume, au sein de l’administration fédérale, la
 responsabilité, d’une part, de la collaboration transnationale dans les domaines du développement du territoire et de la coordination des transports et,
 d’autre part, de la mise en œuvre de la Convention alpine;
-Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2611).
+
+g.
+
+il veille conjointement avec les cantons à une application correcte du droit de
+l’aménagement du territoire.
 
 9
 
 172.217.1
-g.
 
 Chancellerie fédérale et départements fédéraux
-
-il veille conjointement avec les cantons à une application correcte du droit de
-l’aménagement du territoire.
 
 Chapitre 3
 Section 1
@@ -781,7 +778,10 @@ Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste, en vigueur depu
 1er janv. 2004 (RS 783.01).
 RS 783.01
 RS 748.0
-RS 784.40
+[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
+2006 1039 art. 2. RO 2007 737 annexe ch. I]. Voir actuellement la LF du 24 mars 2006
+(RS 784.40)
 
 Organisation du Département fédéral de l’environnement, des transports,
 de l’énergie et de la communication
