@@ -1,304 +1,351 @@
 ---
 jurisdiction: "ZG"
 number: "413.16"
-title: "Reglement über die Schreiner-Technikerschule Zug"
+title: "Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG)"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/103414/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/103425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19939"
 format: "pdf"
 ---
 
+Kanton Zug
+
 413.16
 
 Reglement
-über die Schreiner-Technikerschule Zug
-(Reglement STZ)
-vom 18. Dezember 20011)
+über die Höhere Fachschule für Technik und Gestaltung
+(HFTG)
+Vom 30. August 2007 (Stand 1. September 2007)
+
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom
-30. August 20012) und § 6 Bst. c der Delegationsverordnung vom 23. November 19993), erlässt folgendes
+30. August 20011) und § 6 Bst. c der Delegationsverordnung vom 23. November 19992)
+verfügt:
 
-REGLEMENT
-1. Abschnitt
-Organisation
-§1
-Gewerblich-industrielles Bildungszentrum
-Die Schreiner-Technikerschule Zug (STZ) ist eine Einheit des Gewerblich-industriellen Bildungszentrums Zug (GIBZ).
-§2
-Fach- und Prüfungskommission
+1. Organisation
+§ 1
+Struktur / Übersicht
 1
-Die Volkswirtschaftsdirektion wählt auf Amtsdauer eine Fach- und Prüfungskommission, die 7–9 Mitglieder zählt, und bezeichnet deren Präsidentin oder Präsidenten. Die Rektorin oder der Rektor des GIBZ, die Leiterin
-GS 27, 313
-BGS 413.11
-3)
-BGS 153.3
+Die Höhere Fachschule für Technik und Gestaltung (HFTG) ist eine Abteilung des Gewerblich-industriellen Bildungszentrums Zug (GIBZ). Sie
+wird von der zuständigen Prorektorin oder vom zuständigen Prorektor des
+GIBZ geleitet.
+2
+Die HFTG gliedert sich in eine Vollzeitausbildung mit den Lehrgängen
+Technik und Gestaltung sowie in berufsbegleitende Ausbildungen wie
+Nachdiplomstudiengänge (NDS) und Vorbereitungskurse für Berufsprüfungen (Fachausweis) und Höhere Fachprüfungen (Meisterdiplome).
+3
+NDS-Lehrgänge sind im separaten Reglement über die Nachdiplomstudiengänge am GIBZ3) geregelt.
+4
+Die Vorbereitungskurse für Berufsprüfungen und Höhere Fachprüfungen
+richten sich nach den einschlägigen Bestimmungen für Ausbildungsgänge,
+welche die zuständigen Organisationen der Arbeitswelt (OdA) erlassen.
+5
+Die Bestimmungen dieses Reglements betreffen ausschliesslich die Lehrgänge Technik und Gestaltung.
 1)
 2)
+3)
+
+BGS 413.11
+BGS 153.3
+BGS 413.34
+
+GS 29, 323
 
 1
-2. A. – 1. 1. 2007 – 0
 
 413.16
-oder der Leiter der STZ und eine Vertreterin oder ein Vertreter des Amts für
-Berufsbildung gehören der Kommission von Amtes wegen an. Der Verband
-Schweizerischer Schreinermeister und Möbelfabrikanten (VSSM) und die
-Sektion Zug des VSSM haben das Recht, je ein Mitglied in diese Kommission
-zur Wahl vorzuschlagen. Die Kommission kann Ausschüsse bilden und bei
-Bedarf Fachleute zuziehen.
-2
-Der Fach- und Prüfungskommission obliegen insbesondere folgende
-Aufgaben:
-a) Beraten und unterstützen der Leitung der STZ und des GIBZ in allen Bereichen der STZ;
-b) überprüfen und anpassen der Lehrpläne und Studienkonzepte;
-c) abklären neuer Ausbildungsbedürfnisse;
-d) einbringen von Vorschlägen zuhanden der Leitung der STZ;
-e) festlegen der Aufnahmebedingungen an die STZ;
-f) überwachen der Aufnahme- und Diplomprüfungen in Zusammenarbeit
-mit der Leitung der STZ;
-g) festlegen und gewichten der Prüfungsfächer, des zeitlichen Umfangs
-(inkl. Diplomarbeit), des Zeitpunkts der Durchführung sowie der Art der
-Prüfungen;
-h) bezeichnen derjenigen Fächer der Diplomprüfung, welche als Teildiplomprüfung schon am Ende desjenigen Semesters geprüft werden, in
-welchem der betreffende Unterricht beendet wird;
-i) genehmigen der Zulassung zu den Prüfungen, der von den Lehrpersonen
-ausgearbeiteten Prüfungsaufgaben für die Teil- und Diplomprüfungen
-und der Prüfungsresultate der Teil- und Diplomprüfungen;
-j) ernennen der Prüfungsexpertinnen und -experten auf Vorschlag der Leitung der STZ.
-§3
-Unterricht
+§ 2
+HFTG-Kommission
 1
-Der Unterricht findet in der Regel an 4 oder 5 Tagen pro Woche statt.
+Die Volkswirtschaftsdirektion wählt auf Amtsdauer eine HFTG-Kommission, die 7 bis 9 Mitglieder zählt und bezeichnet deren Präsidentin oder Präsidenten.
 2
-Die Unterrichts- und Ferienzeiten richten sich nach jenen des GIBZ.
-
-2. Abschnitt
-Aufnahme
-§4
-Aufnahmebedingungen
-1
-Für die Aufnahme an die STZ gelten folgende Bedingungen, wobei in jedem Fall praktische Berufserfahrung erwünscht ist:
-2
-
-413.16
-a) abgeschlossene einschlägige Berufslehre oder ausnahmsweise in einem
-anderen Bereich mit einschlägiger Berufserfahrung;
-b) bestandener Vorkurs, bestandene Aufnahmeprüfung oder Berufsmatura.
-2
-Die Zahl der Studienplätze ist beschränkt. Übersteigt die Zahl der Bewerbenden, welche die Aufnahmebedingungen erfüllen, die Zahl der Studienplätze, so entscheidet die Leitung der STZ über die Aufnahme, wobei
-Personen mit längerer Praxiserfahrung den Vorzug erhalten. Bei gleicher Praxiserfahrung ist die Reihenfolge der Anmeldung ausschlaggebend.
-
-§5
-Aufnahmeprüfung
-1
-In der Regel werden alle zwei Jahre Aufnahmeprüfungen durchgeführt.
-2
-Geprüft werden die Fächer (Stufe Lehrabschlussprüfung) Fachrechnen
-(inkl. Algebra und Geometrie), Deutsch (Aufsatz und Diktat), Fachzeichnen/Freihandzeichnen sowie Fertigungs- und Materialkenntnisse.
+Die Rektorin oder der Rektor des GIBZ, die Leiterin oder der Leiter der
+HFTG und eine Vertreterin oder ein Vertreter des Amts für Berufsbildung
+gehören der Kommission von Amtes wegen an. Zwei Kommissionsmitglieder rekrutieren sich aus einschlägigen Organisationen der Arbeitswelt
+(OdA).
 3
-Die Bewerberin oder der Bewerber hat eine Dokumentation über Arbeiten aus der praktischen Tätigkeit an die Aufnahmeprüfung mitzubringen.
+Die Kommission kann Ausschüsse bilden und bei Bedarf Fachleute zuziehen.
 4
-Die erfolgreich absolvierte Aufnahmeprüfung berechtigt unter Vorbehalt
-von § 4 Abs. 2 zum Eintritt in das erste Semester des entsprechend ausgewählten Lehrgangs. Die Aufnahmeprüfung gilt als bestanden, wenn der
-Notendurchschnitt aller vier Prüfungsfächer nicht unter 4,0 liegt.
-5
-Die Leitung der STZ ist für die Durchführung der Aufnahmeprüfung zuständig.
-
-§6
-Aufnahmeentscheid
+Die Kommission berät und unterstützt die Leitung der HFTG insbesondere
+in strategischer Hinsicht. Sie
+a) begutachtet die Studienkonzepte und Lehrpläne;
+b) befasst sich mit der Weiterentwicklung der HFTG;
+c) orientiert sich über den Stand und die Qualität der Ausbildungen und
+kann Schulbesuche machen;
+d) erlässt Richtlinien betreffend der Diplomarbeiten;
+e) ernennt die Prüfungsexpertinnen und -experten auf Vorschlag der Leitung der HFTG;
+f)
+erwahrt die Diplomnoten.
+§ 3
+Studium
 1
-Über den Entscheid betreffend die Aufnahme an die STZ wird die Bewerberin oder der Bewerber schriftlich informiert.
+Die Lehrgänge Technik und Gestaltung umfassen 2200 Lektion à 45 Minuten.
 2
-Der Eintritt erfolgt in der Regel im Spätsommer desjenigen Jahres, in
-welchem die Aufnahmeprüfung erfolgreich absolviert wurde. Er kann in begründeten Fällen um längstens zwei Jahre nach der erfolgreich bestandenen
-Prüfung hinausgeschoben werden.
+Die Ausbildung erfolgt im Präsenzunterricht (Unterrichtslektionen à 45
+Minuten), in selbständigen Projektarbeiten (Lernstunden à 60 Minuten), in
+Praktika sowie im Selbststudium.
 3
-Über die Aufnahme einer Bewerberin oder eines Bewerbers mit besonderen Vorkenntnissen/Ausbildungen entscheidet die Leitung der STZ.
-3
-2. A. – 1. 1. 2007 – 0
+Das Studienkonzept gliedert sich in verschiedene Kompetenzbereiche.
+4
+Die Unterrichts- und Ferienzeiten richten sich nach jenen des GIBZ.
+§ 4
+Hospitierende
+1
+Hospitierende können am Unterricht in einem oder mehreren Modulen
+teilnehmen, sofern sie auf Grund ausgewiesener Voraussetzungen dem Unterricht zu folgen vermögen, in der betreffenden Klasse genügend Platz vorhanden ist und sie die für sie festgesetzte Gebühr entrichtet haben.
+
+2
 
 413.16
-3. Abschnitt
-Hospitierende
-§7
-Grundsätze
-1
-Hospitierende können am Unterricht in einem oder mehreren Fächern
-teilnehmen, sofern sie auf Grund ausgewiesener Voraussetzungen dem Unterricht zu folgen vermögen und in der betreffenden Klasse genügend Platz vorhanden ist.
 2
-Die Bestimmungen über die Studierenden gelten sinngemäss auch für
-die Hospitierenden. Sie sind verpflichtet, den Unterricht regelmässig zu besuchen, die Prüfungen und Tests mitzumachen, die Hausaufgaben zu erledigen und die für sie festgesetzte Gebühr zu entrichten.
+
+Die Hospitierenden sind verpflichtet, den Unterricht regelmässig zu besuchen, die Prüfungen und Tests mitzumachen und die Hausaufgaben zu erledigen. Die Bestimmungen über die Studierenden an der HFTG gelten sinngemäss.
 3
 Die Hospitierenden erhalten bei ordnungsgemässem Besuch eine Bestätigung über den besuchten Unterricht und einen Notenausweis.
 4
 Austritte sind jeweils auf das Semesterende oder nach Abschluss des besuchten Fachs möglich.
 
-4. Abschnitt
-Promotion
-§8
+2. Aufnahme
+§ 5
+Aufnahmebedingungen
+1
+Für die Aufnahme an die HFTG gelten folgende Bedingungen, wobei
+praktische Berufserfahrung von mindestens 1 Jahr vorzuweisen ist:
+a) abgeschlossene Berufslehre und Berufserfahrung im Berufsfeld Innenausbau oder in einem anderen Bereich, z.B. in den Berufsfeldern Bau,
+Verkauf, Dekor, usw.;
+b) bestandenes Aufnahmeverfahren oder Berufsmatura.
+2
+Die Zahl der Studienplätze ist beschränkt. Übersteigt die Zahl der Bewerbenden, welche die Aufnahmebedingungen erfüllen, die Zahl der Studienplätze, so entscheidet die Leitung der HFTG abschliessend über die Aufnahme.
+§ 6
+Aufnahmeverfahren
+1
+In der Regel wird alle zwei Jahre ein Aufnahmeverfahren durchgeführt. Es
+besteht aus einem Gespräch und der Präsentation einer persönlichen Arbeitsmappe.
+2
+Die Bewerberin oder der Bewerber hat eine Arbeitsmappe mit der Dokumentation über ihre geleisteten Arbeiten aus der praktischen Tätigkeit sowie
+sämtliche Schul- und Arbeitszeugnisse an das Aufnahmegespräch mitzubringen.
+3
+Das erfolgreich absolvierte Aufnahmeverfahren berechtigt unter Vorbehalt
+von § 5 Abs. 2 zum Eintritt in das erste Semester des betreffenden Lehrgangs.
+4
+Die Leitung der HFTG ist für die Durchführung des Aufnahmeverfahrens
+zuständig.
+
+3
+
+413.16
+§ 7
+Aufnahmeentscheid
+1
+Über den Entscheid betreffend die Aufnahme an die HFTG wird die Bewerberin oder der Bewerber schriftlich informiert.
+2
+Der Eintritt erfolgt in der Regel im Spätsommer desjenigen Jahres, in welchem das Aufnahmeverfahren erfolgreich absolviert wurde. Er kann in begründeten Fällen um längstens zwei Jahre nach diesem Zeitpunkt hinausgeschoben werden.
+3
+Über die Aufnahme einer Bewerberin oder eines Bewerbers mit besonderen Vorkenntnissen und / oder Ausbildungen entscheidet die Leitung der
+HFTG.
+
+3. Promotion
+§ 8
 Semesterzeugnis
 1
-Bei Semesterschluss wird den Studierenden ein Zeugnis abgegeben, das
-über die Leistung Auskunft gibt.
+Bei Semesterschluss erhalten die Studierenden ein Zeugnis, das die Bewertungen derjenigen Fachbereiche enthält, die im betreffenden Semester
+unterrichtet wurden sowie den Durchschnitt pro Kompetenzbereich.
 2
-Pro Hauptfach oder Ausbildungsbereich und Semester sind von der
-Lehrperson mindestens drei Lernzielkontrollen durchzuführen.
-§9
+Grundlage für die Semesternoten bilden jeweils mindestens drei Lernzielkontrollen.
+§ 9
 Promotion
 1
-Am Ende jedes Semesters wird auf Grund des Zeugnisses über die Promotion entschieden.
+Am Ende jedes Semesters wird auf Grund der Semesternoten über die Promotion entschieden.
 2
-Definitiv in das nächste Semester wird promoviert, wer im Durchschnitt
-aller Hauptfächer eine Durchschnittsnote von mindestens 4,0 erreicht und
-nicht mehr als zwei ungenügende Hauptfachnoten aufweist.
+Definitiv ins nächste Semester wird promoviert, wer im abgeschlossenen
+Semester nicht mehr als drei ungenügende Fachbereichsnoten aufweist und
+im Durchschnitt aller Fachbereichsnoten mindestens 4,0 erreicht.
 3
-Provisorisch in das nächste Semester wird promoviert, wer die Bedingungen für die definitive Promotion nicht erfüllt.
+Die Kompetenzbereiche können pro Studiengang gewichtet werden.
 4
-
-413.16
+Provisorisch in das nächste Semester wird promoviert, wer die Bedingungen für die definitive Promotion nicht erfüllt.
 § 10
-Ausschluss/Vorzeitiger Austritt
+Ausschluss / Vorzeitiger Austritt
 1
-Aus der STZ ausgeschlossen wird, wer das zweite Mal die Bedingungen
+Aus der HFTG ausgeschlossen wird, wer das zweite Mal die Bedingungen
 für eine definitive Promotion nicht erfüllt.
 2
-Die Leitung der STZ kann Studierende aus disziplinarischen Gründen
+Die Leitung der HFTG kann Studierende aus disziplinarischen Gründen
 vom Studium ausschliessen.
-3
-Seitens der Studierenden kann ein vorzeitiger Austritt nur auf Ende
-eines Semesters erfolgen. Er ist unter Einhaltung einer zweimonatigen Kündigungsfrist der Leitung der STZ schriftlich mitzuteilen.
 
-5. Abschnitt
-Diplomprüfung
+4
+
+413.16
+3
+
+Seitens der Studierenden kann ein vorzeitiger Austritt nur auf Ende eines
+Semesters erfolgen. Er ist unter Einhaltung einer zweimonatigen Kündigungsfrist der Leitung der HFTG schriftlich mitzuteilen.
+
+4. Diplomprüfung
 § 11
-Allgemeines
-Die STZ führt am Schluss des vierten Semesters die Diplomprüfungen
-durch. Sie kann vorzeitig Teildiplomprüfungen durchführen.
+Grundsätzliches
+1
+Die HFTG führt im letzten Semester des Studienganges die Diplomprüfung durch. Sie kann Teilprüfungen vorziehen.
+2
+Zur Diplomprüfung wird zugelassen, wer definitiv oder provisorisch ins
+letzte Studiensemester promoviert wurde und die Prüfungsgebühr entrichtet
+hat.
+3
+Die Diplomprüfung besteht aus je einer schriftlichen Abschlussprüfung
+pro Kompetenzbereich, einer Diplomarbeit sowie der mündlichen Präsentation dieser Arbeit.
+4
+Die Schulleitung sowie die Mitglieder der HFTG-Kommission haben Zutritt zu den Prüfungen.
 § 12
-Zulassung
-Zur Diplomprüfung am Ende des Studiengangs wird zugelassen, wer im
-letzten Zeugnis definitiv oder provisorisch promoviert wurde und die Prüfungsgebühr entrichtet hat.
-§ 13
-Umfang
-Die Diplomprüfung besteht aus der Schlussprüfung, der Diplomarbeit und
-der mündlichen Präsentation der Diplomarbeit.
-§ 14
 Durchführung
 1
-Die Organisation und Durchführung der Diplomprüfungen obliegt der
-Leitung der STZ.
+Die Organisation und Durchführung der Diplomprüfung obliegt der Leitung der HFTG.
 2
-Die Schlussprüfungen werden durch die entsprechenden Lehrpersonen
+Die Abschlussprüfungen werden durch die entsprechenden Lehrpersonen
 (Examinatorinnen und Examinatoren) in Absprache mit den zugewiesenen
-Expertinnen und Experten vorbereitet.
+Expertinnen und Experten vorbereitet und durchgeführt und von mindestens
+einer Person überwacht. Die Beurteilung erfolgt durch die Expertin oder
+den Experten sowie durch die Examinatorin oder den Examinator,
+welche/welcher die definitive Note setzt.
+3
+Für die Diplomarbeit (inklusive Präsentation) gelten die durch die HFTGKommission erlassenen Richtlinien betreffend der Diplomarbeiten
+(§ 2 Abs. 4 Bst. d dieses Reglements).
+4
+Die zulässigen Hilfsmittel werden den Kandidatinnen und Kandidaten vor
+den Prüfungen bekannt gegeben.
 5
-2. A. – 1. 1. 2007 – 0
+Kandidatinnen und Kandidaten, welche unerlaubte Hilfsmittel benützen
+oder andere Unredlichkeiten begehen, erhalten für die betreffende Teildiplomprüfung die Note 1. In schweren Fällen entscheidet die HFTG-Kommission über den Ausschluss; damit gilt die gesamte Prüfung als nicht bestanden.
+
+5
 
 413.16
-3
-Die schriftlichen Diplomprüfungen werden von mindestens einer Person
-überwacht. Die Beurteilung erfolgt durch die Examinatorin oder den Examinator sowie die Expertin oder den Experten.
-4
-Die Examinatorin oder der Examinator sowie die Expertin oder der Experte nehmen die mündlichen Prüfungen gemeinsam ab.
-5
-Die Aufgabe für die Diplomarbeit wird durch die Examinatorin oder den
-Examinator sowie die zugewiesene Expertin oder den zugewiesenen Experten formuliert. Die Bearbeitung erfolgt in den Räumen der STZ oder in zugewiesenen Betrieben und wird durch die oben erwähnten Personen überwacht
-und bewertet. Diese bewerten auch die Präsentation.
-6
-Die zulässigen Hilfsmittel werden den Kandidatinnen und Kandidaten
-vor den Prüfungen bekannt gegeben.
-7
-Kandidatinnen und Kandidaten, welche unerlaubte Hilfsmittel benützen
-oder andere Unredlichkeiten begehen, erhalten für das betreffende Fach die
-Note 1. In schweren Fällen entscheidet die Fach- und Prüfungskommission
-über den Ausschluss; damit gilt die gesamte Prüfung als nicht bestanden.
-8
-Die Mitglieder der Kommission GIBZ sowie der Fach- und Prüfungskommission der STZ haben Zutritt zu den Prüfungen.
-
-§ 15
+§ 13
 Prüfungsergebnis
 1
-Für jedes Prüfungsfach wird eine Teil-Diplomnote ermittelt, die sich aus
-der entsprechenden Prüfungs-Fachnote und der letzten Semesternote (Erfahrungsnote) im betreffenden Fach zusammensetzt.
+Für jeden Kompetenzbereich wird eine Abschlussnote (halbe oder ganze
+Note) ermittelt. Diese errechnet sich als Durchschnitt der Abschlussnote des
+Kompetenzbereichs und dem Durchschnitt aller Semesternoten im entsprechenden Kompetenzbereich (Erfahrungsnote).
 2
-Die Schlussprüfung gilt als bestanden, wenn der Durchschnitt der
-Teil-Diplomnoten mindestens 4,0 beträgt. Zudem dürfen nicht mehr als zwei
-Noten unter 4,0, keine Hauptfachnote unter 4,0 und keine tiefere Note als 3,0
-auftreten.
+Die Abschlussprüfung gilt als bestanden, wenn der Durchschnitt der Abschlussnoten aller Kompetenzbereiche mindestens 4,0 beträgt und kein
+Fachbereich unter 3,0 bewertet ist.
 3
-Die Diplomarbeit und ihre Präsentation werden separat bewertet. Die
-Diplomarbeit wird doppelt und die Präsentation einfach gezählt. Das arithmetische Mittel dieser drei Noten ergibt die Gesamtnote der Diplomarbeit.
-Die Diplomarbeit gilt als erfolgreich geleistet, wenn die Gesamtnote der
-Diplomarbeit mindestens die 4,0 erreicht.
+Die Diplomarbeit und ihre Präsentation werden separat bewertet (halbe
+oder ganze Noten).
 4
-Die Diplomprüfung gilt als bestanden, wenn sowohl die Schlussprüfung
-als auch die Diplomarbeit bestanden sind.
+Die Diplomprüfung gilt als bestanden, wenn sowohl die Abschlussprüfung, die Diplomarbeit und die Präsentation je mindestens eine 4,0 aufweisen.
 5
-Die Ergebnisse der Diplomprüfung werden im Notenausweis eingetragen, der von der Leitung der STZ unterzeichnet wird.
+Die Diplomprüfungsnote bildet der auf einen Zehntel berechnete Durchschnitt aus der fünffach gezählten Abschlussprüfung, der vierfach gezählten
+Diplomarbeit und der einfach gezählten Präsentation.
 6
 Absolventinnen und Absolventen, welche die Diplomprüfung bestanden
-haben, erhalten das Techniker-Diplom mit Angabe der Studienrichtung. Das
-Diplom wird von der Leiterin oder dem Leiter der STZ, der Rektorin oder
-dem Rektor des GIBZ und der Vorsteherin oder dem Vorsteher der Volkswirtschaftsdirektion unterzeichnet.
-6
-
-413.16
-§ 16
+haben, erhalten das Diplom der HFTG gemäss eidg. Verordnung über die
+Mindestvorschriften für Höhere Fachschulen mit Angabe der Studienrichtung und der Schule. Das Diplom wird von der Leiterin oder dem Leiter der
+HFTG und der Vorsteherin oder dem Vorsteher der Volkswirtschaftsdirektion unterzeichnet.
+7
+Der dazu gehörende Notenausweis enthält die Abschlussnote jedes Kompetenzbereichs, die Note der Abschlussprüfung, der Diplomarbeit und der
+Präsentation sowie die Gesamtnote der Diplomprüfung.
+§ 14
 Prüfungseinsicht
+1
 Kandidatinnen und Kandidaten, welche die Diplomprüfung nicht bestanden haben, sind berechtigt, nach Eröffnung des Prüfungsergebnisses innerhalb der Einsprache- oder Beschwerdefrist Einsicht in ihre Prüfungsarbeiten
 und die sie betreffenden Prüfungsunterlagen zu nehmen.
-§ 17
+§ 15
 Wiederholung der Prüfung
 1
 Die Diplomprüfung kann höchstens zweimal wiederholt werden.
 2
-Die Schlussprüfung muss nicht wiederholt werden, wenn sie gesamthaft
-bestanden wurde.
-3
-Wurde die Schlussprüfung nicht bestanden, müssen alle Teilprüfungen
-mit einer Note 4,5 und tiefer wiederholt werden. Dabei werden keine Erfahrungsnoten berücksichtigt.
-4
-Die Diplomarbeit muss nicht wiederholt werden, wenn sie erfolgreich
-geleistet wurde.
-§ 18
-Urheberrecht für Diplomarbeiten
-1
-Ergebnisse von Diplomarbeiten, die nicht durch die STZ finanziert wurden, können für Unterrichtszwecke verwendet werden. Die Regelung des Urheberrechts ist in diesem Fall Angelegenheit zwischen der Diplomandin oder
-dem Diplomanden und der finanzierenden Instanz.
-2
-Die STZ kann Diplomarbeiten in Absprache mit der Diplomandin oder
-dem Diplomanden finanzieren. In diesem Fall geht die Arbeit und das Urheberrecht in das Eigentum der STZ.
-
-6. Abschnitt
-Schulgeld/Gebühren
-§ 19
-Schulgeld
-1
-Das Schulgeld wird durch die Volkswirtschaftsdirektion festgelegt und
-von der STZ jeweils für ein Semester in Rechnung gestellt; es ist im Voraus
-zu bezahlen.
-2
-Eine teilweise Rückerstattung des Schulgelds kann bei vorzeitigem Austritt nur in speziellen und unverschuldeten Fällen erfolgen.
-7
-2. A. – 1. 1. 2007 – 0
+Wurde die Abschlussprüfung nicht bestanden, müssen alle Abschlussprüfungen der Kompetenzbereiche mit ungenügenden Noten wiederholt werden; dies kann ausschliesslich im Rahmen der ordentlichen Prüfungstermine
+erfolgen. Dabei werden keine Erfahrungsnoten berücksichtigt.
+6
 
 413.16
-§ 20
+3
+
+Eine nicht bestandene Diplomarbeit kann frühestens bei der nächstfolgenden offiziellen Diplomprüfungszeit wiederholt werden. Dabei muss die
+neue Diplomarbeit präsentiert werden, selbst wenn die vorhergehende Präsentation genügend war. Die neue Note zählt.
+§ 16
+Urheberrecht für Diplomarbeiten
+1
+Ergebnisse von Diplomarbeiten, die nicht durch die HFTG finanziert wurden, können für Unterrichtszwecke verwendet werden. Die Regelung des
+Urheberrechts ist in diesem Fall Angelegenheit zwischen der Diplomandin
+oder dem Diplomanden und der finanzierenden Institution.
+2
+Die HFTG kann Diplomarbeiten in Absprache mit der Diplomandin oder
+dem Diplomanden finanzieren. In diesem Fall gehen die Arbeit und das Urheberrecht in das Eigentum der HFTG über.
+
+5. Schulgeld / Gebühren
+§ 17
+Schulgeld
+1
+Das durch die Volkswirtschaftsdirektion festgelegte Schulgeld wird von
+der HFTG jeweils für ein Semester in Rechnung gestellt.
+2
+Eine teilweise Rückerstattung des Schulgelds kann bei vorzeitigem Austritt nur in speziellen und unverschuldeten Fällen erfolgen.
+§ 18
 Gebühren
+1
 Die Gebühren werden von der Rektorin oder dem Rektor des GIBZ festgesetzt.
-§ 21
-Lehrmittel/Schulmaterial
-Die Kosten für die Lehrmittel und das Schulmaterial gehen zu Lasten der
+§ 19
+Lehrmittel / Schulmaterial
+1
+Die Kosten für die Lehrmittel und das Schulmaterial gehen zulasten der
 Studierenden.
-7. Abschnitt
-Schlussbestimmung
-§ 22
+
+7
+
+413.16
+6. Schlussbestimmung
+§ 20
 Inkrafttreten
-Dieses Reglement tritt am 1. Januar 2002 in Kraft und ersetzt das Schulreglement STZ vom 11. Januar 19941). Für jene Studierenden, welche das Studium vor dem 1. Januar 2002 aufgenommen haben, gilt das Reglement vom
-11. Januar 1994.
+1
+Dieses Reglement tritt am 1. September 2007 in Kraft und ersetzt das
+Schulreglement STZ vom 18. Dezember 2001 1). Für jene Studierenden, welche das Studium vor dem 1. Januar 2005 aufgenommen haben, gilt das Reglement vom 18. Dezember 2001.
+2
+Es wird in die Gesetzessammlung aufgenommen und im Amtsblatt veröffentlicht.
 
 1)
 
 8
 
-GS 24, 341
+GS 27, 313
+
+413.16
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.08.2007
+
+Inkrafttreten
+01.09.2007
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 323
+
+9
+
+413.16
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+10
+
+Beschluss
+30.08.2007
+
+Inkrafttreten
+01.09.2007
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 323
