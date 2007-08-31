@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Vollzugsverordnung zum Gesetz über die Berufsbildung und die Erwachsenenbildung"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/78293/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/78295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 die Berufsbildung und die
 Erwachsenenbildung
-RRB vom 19. August 1986
+RRB vom 19. August 1986 (Stand 1. September 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 115 des Gesetzes über die Berufsbildung und die Erwachse1
@@ -235,90 +235,10 @@ c) Beruflicher Unterricht
 1
 
 §§ 22–31. ... )
-§ 32.
-
-Studienurlaub
-1. Voraussetzung, Dauer und Zeitpunkt G § 60
-Studienurlaub steht Lehrern zu, die im Durchschnitt der letzten 5 Jahre
-dauernd mindestens die Hälfte eines vollen Pensums unterrichtet haben.
 2
-Im Zeitpunkt des Urlaubs muss der Lehrer mindestens zwei Jahre an einer
-solothurnischen Berufsschule tätig gewesen sein und in einem definitiven
-Dienstverhältnis stehen.
+
+§§ 32-37. ... )
 3
-Der bezahlte Studienurlaub dauert in der Regel acht aufeinanderfolgende Schulwochen. Der Regierungsrat kann Abweichungen bewilligen.
-4
-An den besoldeten kann ein unbesoldeter Urlaub von höchstens vier
-Monaten angeschlossen werden.
-5
-Der erste Studienurlaub ist in der Regel im fünften bis zehnten Jahr des
-Schuldienstes im Kanton Solothurn zu beziehen.
-6
-Ein zweiter Studienurlaub ist frühestens acht Jahre nach dem ersten,
-spätestens aber fünf Jahre vor dem Erreichen des Pensionsalters möglich.
-1
-
-§ 33. 2. Zweck
-1
-Der Studienurlaub dient der Fortbildung des Lehrers in einer Weise, die
-neben der Lehrtätigkeit und in den Ferien allein nicht möglich ist.
-2
-Der Studienurlaub ist so zu verbringen, dass sich daraus für die Unterrichtstätigkeit ein Nutzen ergibt.
-§ 34. 3. Urlaubsgesuche
-1
-Gesuche um Studienurlaub sind vier Monate vor Urlaubsbeginn auf dem
-Dienstweg dem Direktor bzw. der Direktorin zuhanden des Departemen2
-tes für Bildung und Kultur einzureichen. )
-2
-Im Urlaubsgesuch sind Ziel und Programmgestaltung des Urlaubs darzulegen.
-§ 35. 4. Entscheid
-1
-Das Departement für Bildung und Kultur entscheidet auf Antrag des
-3
-kantonalen Berufsschulinspektors. )
-2
-Es beurteilt, ob das eingereichte Urlaubsprogramm die Voraussetzung
-nach § 34 Absatz 2 erfüllt.
-3
-An die Bewilligung des Studienurlaubs können Auflagen geknüpft werden.
-§ 36. 5. Urlaubsbericht
-1
-Nach dem Urlaub hat der Lehrer zuhanden des kantonalen Berufsschulinspektors einen Bericht über den Urlaub zu verfassen.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-§§ 22-31 aufgehoben am 24. August 1993; GS 92, 867.
-§ 34 Absatz 1 Fassung vom 3. Juni 2003.
-§ 35 Absatz 1 Fassung vom 3. Juni 2003.
-
-5
-
-416.112
-2
-
-Die Form der Berichterstattung wird vom Departement für Bildung und
-1
-Kultur ) festgelegt.
-3
-Dem Bericht sind Ausweise über besuchte Kurse usw. beizulegen.
-§ 37. 6. Rückerstattung der Stellvertretungskosten
-1
-Sofern der Lehrer nach seinem Urlaub nicht weitere drei Jahre im Dienst
-einer solothurnischen Berufsschule verbleibt, hat er die durch seine Abwesenheit entstandenen Stellvertretungskosten anteilsmässig zurückzuerstatten.
-2
-Liegen besondere Gründe vor, so kann das Departement für Bildung und
-2
-3
-Kultur ) eine abweichende Regelung treffen. )
-4
 
 §§ 38–43. ... )
 d) Lehrabschlussprüfungen
@@ -341,6 +261,15 @@ Lehrbetrieb Auflagen machen oder, bei schweren Mängeln, die Ausbildungsbewillig
 § 47. Aktenherausgabe
 In Beschwerdefällen sind die Prüfungsarbeiten und -akten der Beschwerdekommission in Sachen der Berufsbildung herauszugeben.
 
+2. Anlehre
+§ 48. Eignungsabklärung
+1
+Im Rahmen der Eignungsabklärung nach Artikel 40 Absatz 3 der Verord4
+nung über die Berufsbildung vom 7. November 1979 ) kann das Amt beim
+Lehrer der Schule, die der Anlehrling zuletzt besucht hat, Auskünfte über
+dessen Schulleistungen und eine allgemeine Beurteilung seiner Persönlichkeit einholen.
+2
+Liegt eine Abklärung der Berufsberatung vor, so kann auch deren Ergebnis beigezogen werden.
 ________________
 1
 
@@ -352,39 +281,28 @@ ________________
 2
 3
 
-6
-
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 37 Abs. 2 Fassung vom 28. September 1993; GS 92, 953.
+§§ 22-31 aufgehoben am 24. August 1993; GS 92, 867.
+§§ 32-37 aufgehoben am 25. Juni 2007.
 §§ 38-43 aufgehoben am 24. August 1993; GS 92, 867.
+SR 412.101.
+
+5
 
 416.112
-2. Anlehre
-§ 48. Eignungsabklärung
-1
-Im Rahmen der Eignungsabklärung nach Artikel 40 Absatz 3 der Verord1
-nung über die Berufsbildung vom 7. November 1979 ) kann das Amt beim
-Lehrer der Schule, die der Anlehrling zuletzt besucht hat, Auskünfte über
-dessen Schulleistungen und eine allgemeine Beurteilung seiner Persönlichkeit einholen.
-2
-Liegt eine Abklärung der Berufsberatung vor, so kann auch deren Ergebnis beigezogen werden.
 § 49.
 
 Unterricht für Anlehrlinge
 G § 79
-1
 Über die Führung von Anlehrklassen und über deren Schulort entscheidet
 das Amt.
 2
 In besonderen Fällen können auch Personen ohne Anlehrvertrag in Anlehrklassen aufgenommen werden. Den Entscheid trifft das Amt auf Antrag des zuständigen Rektors.
+1
 
 3. Landwirtschaftliche Berufsbildung
 § 50. Massgebende Vorschriften
-Für die Absolventen einer landwirtschaftlichen Berufslehre gelten die
-Bestimmungen der Bundesgesetzgebung über die landwirtschaftliche
-Berufsbildung.
-2
+Für die Absolventen einer landwirtschaftlichen Berufslehre gelten die Bestimmungen der Bundesgesetzgebung über die landwirtschaftliche Berufsbildung.
+1
 
 § 51. ... )
 
@@ -392,26 +310,9 @@ V. Kantonale Land- und Hauswirtschaftsschule
 Wallierhof
 § 52. Zuständigkeit
 Die kantonale Land- und Hauswirtschaftsschule Wallierhof untersteht dem
-3
+2
 Volkswirtschaftsdepartement ).
 
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-SR 412.101.
-§ 51 aufgehoben am 3. Juni 2003.
-durch Departementszusammenlegung neue Departementsbezeichnung.
-
-7
-
-416.112
 VI. Schulpsychologische Beratung
 § 53. Schulpsychologische Beratung G § 91
 Lehrlinge, welche die schulpsychologische Beratung beanspruchen wollen,
@@ -422,13 +323,29 @@ VII. Schlussbestimmungen
 Lehrern, die im Schuljahr 1986/87 im 25. oder in einem höhern Dienstjahr
 stehen, kann ein einziger Studienurlaub gewährt werden, sofern noch
 kein solcher bezogen wurde. Dieser kann zu einem frei gewählten Zeitpunkt, jedoch nicht später als fünf Jahre vor dem Erreichen des Pensionierungsalters, bezogen werden.
-§ 55. Aufhebung bisherigen Rechts
+
+________________
 1
+
+)
+)
+
+2
+
+6
+
+§ 51 aufgehoben am 3. Juni 2003.
+durch Departementszusammenlegung neue Departementsbezeichnung.
+
+416.112
+§ 55. Aufhebung bisherigen Rechts
 Alle mit dieser Verordnung in Widerspruch stehenden früheren Erlasse
 werden aufgehoben.
 2
 Insbesondere wird die Vollzugsverordnung zum Gesetz über die Berufs1
 bildung vom 10. April 1973 ) aufgehoben, mit Ausnahme von § 44.
+1
+
 § 56. Inkrafttreten
 2
 Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft. )
@@ -442,10 +359,11 @@ ________________
 
 2
 
-8
-
 GS 86, 86.
 Inkrafttreten der Änderungen vom:
 - 20. Mai 1997 am 1. August 1997;
 - 4. Juli 2000 am 1. August 2001;
-- 3. Juni 2003 am 1. Februar 2004.
+- 3. Juni 2003 am 1. Februar 2004;
+- 25. Juni 2007 am 1. September 2007.
+
+7
