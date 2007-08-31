@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78923/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/78924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "pdf"
 ---
 
 128.213
 Juristische Prüfungsverordnung (JPV)
-RRB vom 4. Juli 2000 (Stand 1. Januar 2007)
+RRB vom 4. Juli 2000 (Stand 1. September 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 7 Absatz 4, 8 Absatz 3 und 22 Absatz 2 des Gesetzes über
@@ -233,43 +233,14 @@ zu erbringen, dass die Arbeit einen wesentlichen Beitrag für die praktische
 juristische Ausbildung und die Prüfungsvorbereitung leisten konnte. Eine
 1
 Anrechnung ist bis maximal 3 Monate insgesamt möglich. )
-§ 8.
-Rechte und Pflichten auf staatlichen Dienststellen
-1
-Die Rechtspraktikanten und Rechtspraktikantinnen unterstehen dem
-Verantwortlichkeitsgesetz und sinngemäss den Bestimmungen der Staatspersonalgesetzgebung über die Dienstpflichten.
 2
-Sie haben für die Dauer des Rechtspraktikums auf staatlichen Dienststellen Anspruch auf:
-a) eine monatliche Pauschalentschädigung von 2'000 Franken, wenn sie
-mit dem Master-Diplom oder Lizentiat zugelassen sind bzw. von zwei
-Dritteln dieses Betrages, wenn sie mit dem Bachelor-Diplom zugelassen
-2
-sind; )
-b) Kinderzulagen wie das Staatspersonal;
-c) eine Entschädigung für Ferien nach den für das Staatspersonal geltenden Bestimmungen;
-d) Versicherungsschutz gegen Betriebsunfälle sowie, nach den Bestimmungen der Bundesgesetzgebung über die Unfallversicherung, auch
-gegen Nichtbetriebsunfälle;
-e) die Entschädigungen nach der Bundesgesetzgebung über die Erwerbsersatzordnung bei Militär- und Zivilschutzdienstleistungen anstelle
-der Pauschalentschädigung nach litera a.
+
+§ 8. ... )
 §9
 Praktische Ausbildung
 Die Leitung der Praktikumsstelle ist für die praktische Ausbildung der
 Rechtspraktikanten und Rechtspraktikantinnen verantwortlich.
 
-________________
-1
-
-)
-)
-
-2
-
-4
-
-§ 7 Absatz 6 angefügt am 26. August 2003.
-§ 8 Absatz 2 Buchstabe a Fassung vom 26. September 2006.
-
-128.213
 D. Die Prüfung
 1. Allgemeine Bestimmungen
 § 10. Gliederung und Durchführung
@@ -292,6 +263,21 @@ Prädikaten: sehr gut, gut, befriedigend, genügend, ungenügend; Abstufungen si
 Das Schlussprädikat ist das Mittel aus den Prädikaten der einzelnen
 schriftlichen Prüfungen und der mündlichen Prüfung. Es wird im Anschluss
 an die mündliche Prüfung sofort eröffnet.
+
+________________
+1
+
+)
+)
+
+2
+
+4
+
+§ 7 Absatz 6 angefügt am 26. August 2003.
+§ 8 aufgehoben am 25. Juni 2007.
+
+128.213
 § 12. Zulassung zur mündlichen Prüfung und Abnahme der Prüfung
 1
 Nach Bewertung aller schriftlichen Arbeiten entscheidet die Juristische
@@ -316,9 +302,6 @@ nicht erlaubter Hilfsmittel beeinflusst oder zu beeinflussen versucht, hat
 die Prüfung nicht bestanden und wird für mindestens ein Jahr von weiteren Prüfungen ausgeschlossen. Die Juristische Prüfungskommission trifft
 den Entscheid.
 
-5
-
-128.213
 2. Prüfungsfächer
 a) Anwaltsprüfung
 § 15. Im allgemeinen
@@ -335,6 +318,10 @@ Die mündliche Anwaltsprüfung umfasst:
 a) Zivilprozessrecht sowie Grundzüge des Zivilrechts;
 b) Strafprozessrecht sowie Grundzüge des Strafrechts ;
 c) Staats- und Verwaltungsrecht.
+
+5
+
+128.213
 § 16. Eignungsprüfung aufgrund von Bundesrecht
 Die Juristische Prüfungskommission legt im Einzelfall im Rahmen des Bundesrechts den Gegenstand der Eignungsprüfung oder des Prüfungsgesprächs für ausländische Anwälte und Anwältinnen fest.
 b) Gerichtsschreiberprüfung
@@ -356,10 +343,6 @@ c) Notariatsprüfung
 1
 Die schriftliche Notariatsprüfung umfasst:
 a) die Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen Schriftsatzes im Sachenrecht, insbesondere Grundbuchrecht mit
-
-6
-
-128.213
 Einschluss der Rechtsgrundausweise, oder im Schuldbetreibungs- und
 Konkursrecht;
 b) die Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen Schriftsatzes im ehelichen Güterrecht, im Erb- oder im Gesellschaftsrecht oder aus der übrigen Notariatspraxis;
@@ -379,6 +362,9 @@ Die schriftliche Notariatsprüfung für Personen, die ein juristisches Studium a
 Errichtung einer Urkunde oder die Abfassung eines praxisbezogenen
 Schriftsatzes im Sachenrecht, insbesondere Grundbuchrecht mit Einschluss
 der Rechtsgrundausweise, im Schuldbetreibungs- und Konkursrecht, im
+6
+
+128.213
 ehelichen Güterrecht, im Erb- oder im Gesellschaftsrecht oder aus der übrigen Notariatspraxis.
 2
 Für die Prüfung stehen 8 Stunden zur Verfügung.
@@ -397,9 +383,6 @@ E. Die Patentierung
 Der Regierungsrat erteilt auf Antrag der Juristischen Prüfungskommission
 das Patent. Dieses wird in Form einer Urkunde ausgestellt. Die Patentierung wird im Amtsblatt veröffentlicht.
 
-7
-
-128.213
 F. Schluss- und Übergangsbestimmungen
 § 21. Rechtspflege
 Gegen Entscheide der Juristischen Prüfungskommission und gegen Verfügungen des Departementes kann beim Verwaltungsgericht Beschwerde
@@ -421,10 +404,24 @@ Schriftliche Prüfungen, die nach dem Prüfungsreglement von 1975 abgelegt worde
 neuem Recht erstmals wiederholt, kann sie ein weiteres Mal wiederholen.
 3
 Wer eine unter altem Recht abgelegte mündliche Prüfung nicht bestanden hat, kann sie unter neuem Recht ein Mal wiederholen.
+________________
+1
+
+)
+)
+
+2
+
+BGS 126.375.32.
+BGS 128.212.
+
+7
+
+128.213
 § 23. Übergangsbestimmung: Rechtspraktikum
 Bis am 31. Dezember 2003 können 6 Monate des Praktikums ausnahmsweise auf einem solothurnischen Gericht anstatt bei einem Rechtsanwalt oder
 einer Rechtsanwältin, der oder die im kantonalen Anwaltsregister eingetragen ist (§ 7 Abs. 2), absolviert werden.
-bis 3
+bis 1
 
 § 23 . ) Übergangsbestimmung zu § 7 Absatz 1 Satz 2
 § 7 Absatz 1 Satz 2 ist nicht auf Personen anwendbar, die vor dem 1. Januar 2007 zum Rechtspraktikum zugelassen worden sind.
@@ -432,51 +429,22 @@ bis 3
 Es sind, unter Vorbehalt von § 22, aufgehoben:
 a) die Verordnung über die Aufnahme von Fürsprecherpraktikanten in
 staatlichen Amtsstellen (Fürsprecherpraktikantenverordnung) vom 19.
-4
+2
 Februar 1975 );
 b) das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber
-5
-vom 19. Februar 1975 ).
-________________
-1
-
-)
-)
-
-BGS 126.375.32.
-BGS 128.212.
-
-)
-
-§ 23 eingefügt am 26. September 2006.
-
-)
-5
-)
-
-BGS 126.375.32; GS 86,574.
-BGS 128.212; GS 86,577.
-
-2
 3
-4
-
-8
-
-bis
-
-128.213
+vom 19. Februar 1975 ).
 § 25. Aenderung bisherigen Rechts
-Die Verordnung über die Delegation der Unterschriftsberechtigung
-1
-in den Departementen vom 18. Dezember 1995 ) wird wie folgt geändert:
+Die Verordnung über die Delegation der Unterschriftsberechtigung in den
+4
+Departementen vom 18. Dezember 1995 ) wird wie folgt geändert:
 Abschnitt III/A. Geschäftskreis des Bau- und Justizdepartementes
 Im Unterabschnitt „Vom Chef oder von der Chefin des Amtes für Justiz“
 lauten die Ziffern 3. – 3.2. neu:
 3. In Rechtsanwalts- und Notariatssachen:
 3.1. Verfügungen nach der Juristischen Prüfungsverordnung;
 3.2. Genehmigung der Berufshaftpflichtversicherung von Notaren.
-2
+5
 
 § 26. Inkrafttreten )
 Diese Verordnung tritt zusammen mit dem Anwaltsgesetz am 1. Januar
@@ -487,16 +455,31 @@ Publiziert im Amtsblatt vom 22. September 2000.
 ________________
 1
 
+bis
+
 )
 
+§ 23 eingefügt am 26. September 2006.
+
+)
+3
+)
+4
+)
+
+BGS 126.375.32; GS 86,574.
+BGS 128.212; GS 86,577.
 GS 93, 734; BGS 122.218.
 
 )
 
 Inkrafttreten der Änderungen vom:
 - 26. August 2003 am 1. Januar 2004;
-- 26. September 2006 am 1. Januar 2007.
+- 26. September 2006 am 1. Januar 2007;
+- 25. Juni 2007 am 1. September 2007.
 
 2
 
-9
+5
+
+8
