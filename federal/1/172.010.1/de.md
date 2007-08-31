@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060701-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 20. Juni 2006)
+vom 25. November 1998 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -122,19 +122,15 @@ Mitberichtsverfahren
 1 Das Mitberichtsverfahren dient der Entscheidvorbereitung auf Stufe Bundesrat.
 
 Ziel des Verfahrens ist es, dass sich der Bundesrat in den Verhandlungen auf grundsätzliche Aspekte konzentrieren kann.
-1bis Das Mitberichtsverfahren beginnt mit der Unterzeichnung des Antrags durch das
-federführende Departement.4
-4
 
 2
-
-Eingefügt durch Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
-in Kraft seit 1. Juli 2006 (SR 152.31).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+1bis Das Mitberichtsverfahren beginnt mit der Unterzeichnung des Antrags durch das
+federführende Departement.4
 2 Das
 
 federführende Departement reicht der Bundeskanzlei den unterzeichneten
@@ -175,10 +171,10 @@ Bestand
 
 1 Die Bundesverwaltung besteht aus folgenden Verwaltungseinheiten:
 
+4
 5
 6
 7
-8
 
 a.
 
@@ -196,14 +192,12 @@ d.
 
 den Ämtern sowie deren weiteren Untergliederungen;
 
-e.
-
-den Behördenkommissionen (ohne die Rekurskommissionen nach den
-Art. 71a–71d des BG vom 20. Dezember 19688 über das VerwaltungsverFassung gemäss Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+Eingefügt durch Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
+Fassung gemäss Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
 in Kraft seit 1. Juli 2006 (SR 152.31).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2003 (AS 2003 4117).
 SR 171.10
-SR 172.021
 
 3
 
@@ -211,8 +205,12 @@ SR 172.021
 
 Organisation der Bundesverwaltung
 
-fahren – VwVG bzw. nach der V vom 3. Febr. 19939 über Organisation und
+e.
+
+den Behördenkommissionen (ohne die Rekurskommissionen nach den
+Art. 71a–71d des BG vom 20. Dezember 19688 über das Verwaltungsverfahren – VwVG bzw. nach der V vom 3. Febr. 19939 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
+
 f.
 
 den selbstständigen Anstalten und Betrieben.
@@ -264,14 +262,19 @@ Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
 
 Rechtspersönlichkeit und eigene Organe und bilden einen eigenen Rechnungskreis.
 
+8
 9
+
 10
 11
 12
 
 4
 
-SR 173.31
+SR 172.021
+[AS 1993 879 2079, 1996 518 Art. 72 Ziff. 1 1799, 1997 2823, 1998 665, 1999 10701
+Art. 28 Ziff. 2 3497, 2000 2847, 2001 2197 Anhang Ziff. II 4 2747 3294 II 1, 2002 3635
+4160 Art. 25, 2003 2122 II 3, 2004 2155 5267, 2005 2695. AS 2006 4705 Ziff. I 5]
 Ursprünglich Abs. 4.
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
@@ -431,7 +434,8 @@ Finanzhaushaltsverordnung vom 11. Juni 199015;
 
 b.
 
-Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen davon;
+Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen
+davon;
 
 c.
 
@@ -467,7 +471,7 @@ tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das
-Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
+Finanzhaushaltgesetz vom 7. Okt. 2005 (SR 611.0).
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung
@@ -1324,7 +1328,8 @@ Ziff. 1 der Verordnung ETH-Bereich vom 19. Nov. 2003 (SR 414.110.3), Ziff. II de
 V vom 18. Aug. 2004 (AS 2004 4123), Anhang Ziff. 7 der V vom 3. Nov. 2004
 (AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257), Anhang Ziff. 2 der
 V vom 27. April 2005 (AS 2005 2885), Ziff. II 1 der V vom 26. Okt. 2005
-(AS 2005 5441) und Ziff. III 1 der V vom 10. März 2006 (AS 2006 1089).
+(AS 2005 5441), Ziff. III 1 der V vom 10. März 2006 (AS 2006 1089), Ziff. II 1 der V
+vom 22. Aug. 2007 (AS 2007 3967) und Anhang Ziff. II 1 der Revisionsaufsichtsverordnung vom 22. Aug. 2007 (SR 221.302.3).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
@@ -1397,9 +1402,9 @@ Office fédéral de la culture
 Ufficio federale della cultura
 Uffizi federal da cultura
 Schweizerisches Bundesarchiv
-Archives fédérales
-Archivio federale
-Archiv federal
+Archives fédérales suisses43
+Archivio federale svizzero44
+Archiv federal svizzer45
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1407,26 +1412,40 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Bundesamt für Gesundheit
 Office fédéral de la santé publique
 Ufficio federale della sanità pubblica
-Uffizi federal da sanitad
+Uffizi federal da sanadad publica46
 Bundesamt für Statistik
 Office fédéral de la statistique
 Ufficio federale di statistica
 Uffizi federal da statistica
-Bundesamt für Sozialversicherung
-Office fédéral des assurances sociales
-Ufficio federale delle assicurazioni sociali
-Uffizi federal d’assicuranzas socialas
-Staatssekretariat für Bildung und Forschung
-Secrétariat d’Etat à l’éducation et à la recherche
-Segreteria di Stato per l’educazione e della ricerca
-Secretariat da stadi per furmaziun e perscrutaziun
+
+43
+44
+45
+46
 
 22
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+Bundesamt für Sozialversicherungen47
+Office fédéral des assurances sociales
+Ufficio federale delle assicurazioni sociali
+Uffizi federal d’assicuranzas socialas
+Staatssekretariat für Bildung und Forschung
+Secrétariat d’Etat à l’éducation et à la recherche
+Segreteria di Stato per l’educazione e la ricerca48
+Secretariat da stadi per furmaziun e perscrutaziun
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Bereich der Eidgenössischen Technischen Hochschulen
@@ -1453,6 +1472,21 @@ Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA)
 Laboratoire fédéral d’essai des matériaux et de recherches
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
+
+47
+48
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+23
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
 Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
@@ -1464,12 +1498,6 @@ Swissmedic, Institut suisse des produits thérapeutiques
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
-
-23
-
-172.010.1
-
-Organisation der Bundesverwaltung
 
 Eidgenössisches Justiz- und Polizeidepartement
 Département fédéral de justice et police
@@ -1496,6 +1524,13 @@ Bundesamt für Metrologie (METAS)
 Office fédéral de métrologie (METAS)
 Ufficio federale di metrologia (METAS)
 Uffizi federal da metrologia (METAS)
+
+24
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Bundesanwaltschaft
@@ -1510,12 +1545,16 @@ Eidgenössisches Institut für Geistiges Eigentum
 Institut Fédéral de la Propriété Intellectuelle
 Istituto Federale della Proprietà Intellettuale
 Institut Federal da Proprietad Intellectuala
-
-24
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
+Dienst für die Überwachung des Post- und Fernmeldeverkehrs
+Service chargé de la surveillance de la correspondance par poste et
+télécommunication
+Servizio di sorveglianza della corrispondenza postale e del traffico delle
+telecomunicazioni
+Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
+Eidgenössische Revisionsaufsichtsbehörde (RAB)
+Autorité fédérale de surveillance en matière de révision (ASR)
+Autorità federale di sorveglianza dei revisori (ASR)
+Autoritad federala da surveglianza en chaussas da revisiun (ASR)
 
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 Département fédéral de la défense, de la protection de la population
@@ -1528,11 +1567,18 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Direktion für Sicherheitspolitik43
+
+25
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
+Direktion für Sicherheitspolitik49
 Direction de la politique de sécurité
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direktion für Strategischen Nachrichtendienst44
+Direktion für Strategischen Nachrichtendienst50
 Direction du Renseignement stratégique
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1556,19 +1602,6 @@ Höhere Kaderausbildung der Armee
 Instruction supérieure des cadres de l’armée
 Istruzione superiore dei quadri dell’esercito
 Instrucziun superiura dal cader da l’armada
-
-43
-44
-
-Stabsstelle
-Stabsstelle
-
-25
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 Heer
 Forces terrestres
 Forze terrestri
@@ -1581,6 +1614,18 @@ Logistikbasis der Armee
 Base logistique de l’armée
 Base logistica dell’esercito
 Basa da logistica da l’armada
+49
+50
+
+26
+
+Stabsstelle
+Stabsstelle
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Führungsunterstützungsbasis
 Base d’aide au commandement
 Base d’aiuto alla condotta
@@ -1611,13 +1656,6 @@ Ufficio federale dello sport
 Uffizi federal da sport
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
-
-26
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
 Dipartimento federale delle finanze
@@ -1627,6 +1665,13 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
+
+27
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Eidgenössische Finanzverwaltung
 Administration fédérale des finances
 Amministrazione federale delle finanze
@@ -1655,13 +1700,6 @@ Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
-
-27
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Eidgenössische Alkoholverwaltung
@@ -1676,16 +1714,17 @@ Eidgenössische Bankenkommission
 Commission fédérale des banques
 Commissione federale delle banche
 Cumissiun federala da bancas
-Pensionskasse des Bundes PUBLICA
-Caisse fédérale de pensions PUBLICA
-Cassa pensioni della Confederazione PUBLICA
-Cassa federala da pensiun PUBLICA
 
 28
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
+
+Pensionskasse des Bundes PUBLICA
+Caisse fédérale de pensions PUBLICA
+Cassa pensioni della Confederazione PUBLICA
+Cassa federala da pensiun PUBLICA
 
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
@@ -1724,7 +1763,6 @@ Bundesamt für Wohnungswesen
 Office fédéral du logement
 Ufficio federale delle abitazioni
 Uffizi federal d’abitaziuns
-
 29
 
 172.010.1
@@ -1737,12 +1775,6 @@ Wettbewerbskommission
 Commission de la concurrence
 Commissione della concorrenza
 Cummissiun da concurrenza
-
-30
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
 
 Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation
@@ -1776,6 +1808,13 @@ Bundesamt für Kommunikation
 Office fédéral de la communication
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
+
+30
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Bundesamt für Umwelt
 Office fédéral de l’environnement
 Ufficio federale dell’ambiente
@@ -1784,13 +1823,6 @@ Bundesamt für Raumentwicklung
 Office fédéral du développement territorial
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
-
-31
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Büro für Flugunfalluntersuchungen und
@@ -1816,11 +1848,11 @@ Schiedskommission im Eisenbahnverkehr
 Commission d’arbitrage dans le domaine des chemins de fer
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
-Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-Service chargé de la surveillance de la correspondance par poste et
-télécommunication
-Servizio di sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni
-Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
+
+31
+
+172.010.1
 
 32
+
+Organisation der Bundesverwaltung
