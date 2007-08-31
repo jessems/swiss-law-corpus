@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55891/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/55895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi de santé (LS)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -1212,9 +1212,9 @@ extraordinaire constaté dans l'exercice de leur profession.
 2
 
 Les professionnels de la santé sont habilités, en dépit du secret professionnel
-qui les lie, à informer les autorités de poursuite pénale et la police cantonale
-de tout fait permettant de conclure à un crime ou à un délit contre la vie ou
-l'intégrité corporelle, la santé publique ou l'intégrité sexuelle.
+qui les lie, à informer les autorités de poursuite pénale et la police
+neuchâteloise de tout fait permettant de conclure à un crime ou à un délit
+contre la vie ou l'intégrité corporelle, la santé publique ou l'intégrité sexuelle.
 3
 
 Les professionnels de la santé, en charge de personnes en exécution de
@@ -1255,7 +1255,8 @@ RS 311.0
 32)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 33)
-Introduit par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Introduit par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et modifié par L
+du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 34)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 31)
