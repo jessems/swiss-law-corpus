@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf"
 lang: "de"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells an der medizinischen Fakultät
 der Universität Genf
-vom 21. Oktober 2004 (Stand am 1. November 2005)
+vom 21. Oktober 2004 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -140,16 +140,16 @@ g.
 die relative Gewichtung jeder Ausbildungseinheit, wenn sich eine Prüfung
 auf mehrere Ausbildungseinheiten bezieht;
 
-Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der Universität Genf
-
-811.112.244
-
 h.
 
 die obligatorischen Lehrveranstaltungen und Begleittests der Grundausbildung;
 
+Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
+an der Universität Genf
+
 i.
+
+811.112.244
 
 die Bedingungen für die Promotion in das nächste Studienjahr.
 
@@ -215,9 +215,15 @@ Beurteilung der Leistungen der Studierenden
 1 Während und/oder am Ende des ersten, zweiten und dritten Studienjahres werden
 
 die Leistungen der Studierenden durch zwei Prüfungen beurteilt.
+2 Im vierten und fünften Studienjahr werden die Leistungen der Studierenden durch
+
+die EKM-Prüfung und den zweiten Teil der Schlussprüfung gemäss der Verordnung
+vom 19. November 19804 über die Prüfungen für Ärzte beurteilt.
 
 3
+4
 
+SR 811.112.2
 SR 811.112.2
 
 3
@@ -226,10 +232,6 @@ SR 811.112.2
 
 Medizinalpersonen
 
-2 Im vierten und fünften Studienjahr werden die Leistungen der Studierenden durch
-
-die EKM-Prüfung und den zweiten Teil der Schlussprüfung gemäss der Verordnung
-vom 19. November 19804 über die Prüfungen für Ärzte beurteilt.
 3 Jede Prüfung kann aus höchstens vier Teilprüfungen bestehen, diese können sich
 
 gegenseitig kompensieren.
@@ -253,12 +255,13 @@ theoretische Prüfung im Sinne von Artikel 13 Buchstabe a.
 2 Die Note der kombinierten Einzelprüfung Psychiatrie ergibt sich aus dem Durch-
 
 schnitt der Noten der beiden Teilprüfungen.
-Art. 8
+Art. 87
 
 Kreditpunktesystem
 
-Jede Prüfung wird nach einem Kreditpunktesystem bewertet, dem Europäischen
-Kreditpunktesystem (ECTS) entspricht.
+Die Leistungen der Studierenden in den einzelnen Prüfungen werden mit einem
+Kreditpunktesystem bewertet, das dem Europäischen Kreditpunktesystem (ECTS)
+entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 Art. 9
 
 Examinatorinnen und Examinatoren, Bewertung
@@ -285,15 +288,16 @@ nisse mit.
 2 Die Ortspräsidentin oder der Ortspräsident teilt den Studierenden die Prüfungser-
 
 gebnisse nach Abschluss der Prüfungen mittels Verfügung mit.
-4
+
 5
 6
+7
 
 4
 
-SR 811.112.2
 Eingefügt durch Ziff. I der V des EDI vom 17. Okt. 2005 (AS 2005 4825).
 SR 811.112.2
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4325).
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
 an der Universität Genf
@@ -326,7 +330,7 @@ Art. 13
 Arten von Prüfungsverfahren
 
 Abgesehen von den Prüfungsverfahren im Sinne der AMV und der Verordnung vom
-30. Juni 19837 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann die Fakultät die folgenden besonderen Verfahren anwenden:
+30. Juni 19838 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann die Fakultät die folgenden besonderen Verfahren anwenden:
 a.
 
 Wahlantwortverfahren in Verbindung mit anderen Fragetypen, deren Validität zur Beurteilung der Leistung überprüft und bestätigt wurde;
@@ -358,21 +362,21 @@ Fakultät festgelegten Ausbildungseinheit.
 2 Der Bericht wird von zwei Examinatorinnen oder Examinatoren unabhängig von-
 
 einander bewertet.
-Art. 15
 
-OSKP
-
-1 Die OSKP dient der Beurteilung der praktischen Fertigkeiten der Studierenden.
-7
+8
 
 SR 811.112.18
 
 5
 
 811.112.244
+Art. 15
 
 Medizinalpersonen
 
+OSKP
+
+1 Die OSKP dient der Beurteilung der praktischen Fertigkeiten der Studierenden.
 2 Sie umfasst mehrere aufeinander folgende Stationen und dauert höchstens vier
 
 Stunden.
@@ -434,22 +438,22 @@ b.
 130 Franken für jedes Modul des zweiten und des dritten Jahres, insgesamt
 260 Franken für jedes erwähnte Studienjahr;
 
-c.
-
-100 Franken für die EKM.
-
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
 an der Universität Genf
 
-Art. 19
+c.
 
 811.112.244
+
+100 Franken für die EKM.
+
+Art. 19
 
 Entschädigung für Freipraktizierende
 
 Frei praktizierende Ärztinnen und Ärzte erhalten für ihre Mitwirkung bei Prüfungen
 nach dieser Verordnung auf die Entschädigungsansätze, die in den Artikeln 7 und 11
-der Verordnung vom 12. November 19848 über die Gebühren und Entschädigungen
+der Verordnung vom 12. November 19849 über die Gebühren und Entschädigungen
 bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von
 200 Prozent.
 
@@ -465,8 +469,9 @@ Art. 21
 
 Aufhebung geltenden Rechts
 
-Die Verordnung vom 25. August 19959 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf
-wird aufgehoben.
+Die Verordnung vom 25. August 199510 über die Erprobung eines besonderen
+Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität
+Genf wird aufgehoben.
 Art. 22
 
 Übergangsbestimmungen
@@ -481,13 +486,9 @@ dem Inkrafttreten dieser Verordnung nicht bestanden haben, absolvieren ihre Prü
 
 EKM-Prüfung. Für Studierende, die ihr viertes Studienjahr früher begonnen haben,
 werden die Zulassungsbedingungen für die Prüfungen des zweiten Teils der Schlussprüfung für Ärztinnen und Ärzte nicht geändert.
-4 Auf Antrag der Fakultät entscheidet der Leitende Ausschuss, ob die nach dem
 
-bisherigen Recht bestandenen Prüfungen sowie die Prüfungen bzw. die Beurteilungen berücksichtigt werden, die im Rahmen von Modellen oder der traditionellen
-Studiengänge für die Medizinalberufe an anderen Fakultäten absolviert bzw. vorgenommen wurden.
-
-8
 9
+10
 
 SR 811.112.11
 [AS 1995 4369, 1999 1434, 2000 2808, 2002 3652 Anhang Ziff. 2]
@@ -498,11 +499,15 @@ SR 811.112.11
 
 Medizinalpersonen
 
+4 Auf Antrag der Fakultät entscheidet der Leitende Ausschuss, ob die nach dem
+
+bisherigen Recht bestandenen Prüfungen sowie die Prüfungen bzw. die Beurteilungen berücksichtigt werden, die im Rahmen von Modellen oder der traditionellen
+Studiengänge für die Medizinalberufe an anderen Fakultäten absolviert bzw. vorgenommen wurden.
 5
 
 Änderungen des Studienprogramms und der Prüfungsordnung, die auf diese Verordnung zurückzuführen sind, müssen den Studierenden spätestens auf Beginn des
 entsprechenden Studienjahres bekannt gegeben werden.
-Art. 22a10
+Art. 22a11
 
 Übergangsbestimmung für die kombinierte Psychiatrieprüfung
 
@@ -515,7 +520,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2004 in Kraft.
 
-10
+11
 
 8
 
