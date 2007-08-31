@@ -4,8 +4,8 @@ sr: "211.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/592"
 title: "Verordnung vom 24. August 2005 über die Revisionsstelle von Stiftungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/592/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-592-20060101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/592/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-592-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 211.121.3
 
-vom 24. August 2005 (Stand am 20. September 2005)
+vom 24. August 2005 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 83a Absätze 3 und 4 des Zivilgesetzbuchs1,
@@ -29,77 +29,48 @@ Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle
 von der Pflicht befreien, eine Revisionsstelle zu bezeichnen, wenn:
 a.
 
-die Bilanzsumme der Stiftung in zwei aufeinander folgenden Geschäftsjahren kleiner als 200 000 Franken ist; und
+die Bilanzsumme der Stiftung in zwei aufeinander folgenden Geschäftsjahren kleiner als 200 000 Franken ist;
 
 b.
 
-die Stiftung nicht öffentlich zu Spenden oder sonstigen Zuwendungen aufruft.
+die Stiftung nicht öffentlich zu Spenden oder sonstigen Zuwendungen aufruft; und
 
-2 Die Aufsichtsbehörde widerruft die Befreiung, wenn:
+c.
 
-a.
+die Revision nicht für eine zuverlässige Beurteilung der Vermögens- und
+Ertragslage der Stiftung notwendig ist.2
 
-die Voraussetzungen nach Absatz 1 nicht mehr erfüllt sind; oder
+2 Die Aufsichtsbehörde widerruft die Befreiung, wenn die Voraussetzungen nach
 
-b.
-
-dies für eine zuverlässige Beurteilung der Vermögens- und Ertragslage der
-Stiftung notwendig ist.
-
+Absatz 1 nicht mehr erfüllt sind.3
 3 Die
 
 Befreiung von der Revisionspflicht entbindet die Stiftung nicht von ihrer
 Pflicht, der Aufsichtsbehörde Rechenschaft abzulegen.
-Art. 2
-
-Bezeichnung einer besonders befähigten Revisorin
-oder eines besonders befähigten Revisors
-
-1 Die Stiftung muss als Revisionsstelle eine besonders befähigte Revisorin oder
-
-einen besonders befähigten Revisor im Sinne der Verordnung vom 15. Juni 19922
-über die fachlichen Anforderungen an besonders befähigte Revisoren bezeichnen,
-wenn sie:
-a.
-
-öffentlich zu Spenden oder sonstigen Zuwendungen aufruft und in zwei aufeinander folgenden Geschäftsjahren Spenden oder sonstige Zuwendungen
-von jeweils mehr als 100 000 Franken erhält;
-
-AS 2005 4555
-1
-SR 210
-2
-SR 221.302
-
-1
-
-211.121.3
-b.
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-in zwei aufeinander folgenden Geschäftsjahren zwei der nachstehenden
-Grössen überschreitet:
-1. Bilanzsumme von 10 Millionen Franken,
-2. Umsatzerlös von 20 Millionen Franken,
-3. 50 Vollzeitstellen im Jahresdurchschnitt;
-
-c.
-
-zur Erstellung einer Konzernrechnung verpflichtet ist; oder
-
-d.
-
-Anleihensobligationen ausstehend hat.
-
-2 Die Aufsichtsbehörde kann eine Stiftung, die keine der Voraussetzungen nach
-
-Absatz 1 erfüllt, zur Bezeichnung einer besonders befähigten Revisorin oder eines
-besonders befähigten Revisors verpflichten, wenn dies für eine zuverlässige Beurteilung der Vermögens- und Ertragslage der Stiftung notwendig ist.
+Art. 24
 Art. 3
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
+AS 2005 4555
+1
+SR 210
 2
+Fassung gemäss Anhang Ziff. II 3 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+3
+Fassung gemäss Anhang Ziff. II 3 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+4
+Aufgehoben durch Anhang Ziff. II 3 der Revisionsaufsichtsverordnung vom
+22. Aug. 2007 (SR 221.302.3).
+
+1
+
+211.121.3
+
+2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
