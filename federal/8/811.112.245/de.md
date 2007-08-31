@@ -4,8 +4,8 @@ sr: "811.112.245"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/681"
 title: "Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten zwei Studienjahre im Departement Medizin der Mathematisch-Naturwissenschaftlichen Fakultät der Universität Freiburg"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20041101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung des EDI
 Prüfungsmodells für die ersten zwei Studienjahre im Departement
 Medizin der Mathematisch-Naturwissenschaftlichen Fakultät
 der Universität Freiburg
-vom 21. Oktober 2004 (Stand am 2. November 2004)
+vom 21. Oktober 2004 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -192,12 +192,12 @@ Prüfung beurteilt.
 2 Jede Prüfung kann aus höchstens vier Teilprüfungen bestehen; diese können sich
 
 gegenseitig kompensieren.
-Art. 8
+Art. 84
 
 Kreditpunktesystem
 
-Jede Prüfung wird nach einem Kreditpunktesystem bewertet, das dem Europäischen
-Kreditpunktesystem(ECTS) entspricht.
+Die Leistungen der Studierenden werden mit einem Kreditpunktesystem bewertet,
+das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 Art. 9
 
 Examinatorinnen und Examinatoren, Bewertung
@@ -216,8 +216,10 @@ werden stichprobenweise von der Ortspräsidentin oder vom Ortspräsidenten oder 
 Stellvertreterin oder dem Stellvertreter beaufsichtigt.
 
 3
+4
 
 SR 811.112.2
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4327).
 
 3
 
@@ -235,7 +237,7 @@ werden wie folgt durchgeführt:
 a.
 
 Prüfung 1:
-1. eine Prüfungssession während und am Ende des Studienjahres,
+1.5 eine Prüfungssession während des Studienjahres,
 2. eine Prüfungssession vor dem Beginn des folgenden Studienjahres;
 
 b.
@@ -281,14 +283,16 @@ Art. 14
 Arten von Prüfungsverfahren
 
 Abgesehen von den Prüfungsverfahren im Sinne der AMV und der Verordnung vom
-30. Juni 19834 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann das Departement Medizin die folgenden besonderen Verfahren
+30. Juni 19836 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen kann das Departement Medizin die folgenden besonderen Verfahren
 anwenden:
 a.
-4
+5
+6
 
 4
 
 Lernbericht (Bericht);
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4327).
 SR 811.112.18
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
@@ -354,10 +358,10 @@ Entschädigung für Freipraktizierende
 
 Frei praktizierende Ärztinnen und Ärzte erhalten für die Mitwirkung bei Prüfungen
 nach dieser Verordnung auf die Entschädigungsansätze, die in den Artikeln 7 und 11
-der Verordnung vom 12. November 19845 über die Gebühren und Entschädigungen
+der Verordnung vom 12. November 19847 über die Gebühren und Entschädigungen
 bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von
 200 Prozent.
-5
+7
 
 SR 811.112.11
 
