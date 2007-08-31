@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20050101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ penali cantonali
 312.3
 
 (Ordinanza sulla comunicazione)
-del 10 novembre 2004 (Stato 7 dicembre 2004)
+del 10 novembre 2004 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 265 capoverso 1 della legge federale del 15 giugno 19341 sulla
@@ -170,8 +170,7 @@ legge federale del 17 marzo 1972 che promuove la ginnastica e lo sport
 10. legge del 20 giugno 2003 sul trasferimento dei beni culturali (RS 444.1):
 comunicazione all’Ufficio federale della cultura;
 11. legge federale del 1° luglio 1966 sulla protezione della natura e del paesaggio
-(RS 451): comunicazione all’Ufficio federale dell’ambiente, delle foreste e
-del paesaggio;
+(RS 451): comunicazione all’Ufficio federale dell’ambiente5;
 12. legge federale del 9 marzo 1978 sulla protezione degli animali (RS 455):
 comunicazione all’Ufficio federale di veterinaria;
 13. legge del 20 giugno 1997 sulle armi (RS 514.54): comunicazione all’Ufficio
@@ -179,10 +178,10 @@ federale di polizia;
 14. legge federale del 21 giugno 1932 sull’alcool (RS 680), per quanto concernano i divieti di commercio al minuto di cui all’articolo 41: comunicazione
 alla Regia federale degli alcool;
 15. legge del 15 dicembre 2000 sugli agenti terapeutici (RS 812.21): comunicazione all’Istituto svizzero per gli agenti terapeutici;
-16. legge del 7 ottobre 1983 sulla protezione dell’ambiente (RS 814.01): comunicazione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
+16. legge del 7 ottobre 1983 sulla protezione dell’ambiente (RS 814.01): comunicazione all’Ufficio federale dell’ambiente;
 17. legge federale del 24 gennaio 1991 sulla protezione delle acque (RS 814.20):
-comunicazione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
-18. legge del 21 marzo 2003 sull’ingegneria genetica (RS 814.91): comunicazione all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
+comunicazione all’ Ufficio federale dell’ambiente;
+18. legge del 21 marzo 2003 sull’ingegneria genetica (RS 814.91): comunicazione all’Ufficio federale dell’ambiente;
 19. legge del 9 ottobre 1992 sulle derrate alimentari (RS 817.0): comunicazione
 all’Ufficio federale della sanità pubblica;
 20. legge del 18 dicembre 1970 sulle epidemie (RS 818.101): comunicazione
@@ -191,12 +190,17 @@ all’Ufficio federale della sanità pubblica;
 22. legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (RS 831.40): comunicazione all’Ufficio
 federale delle assicurazioni sociali;
 23. legge forestale del 4 ottobre 1991 (RS 921.0): comunicazione all’Ufficio
-federale dell’ambiente, delle foreste e del paesaggio;
+federale dell’ambiente;
 24. legge del 20 giugno 1986 sulla caccia (RS 922.0): comunicazione all’Ufficio
-federale dell’ambiente, delle foreste e del paesaggio;
+federale dell’ambiente;
 25. legge federale del 21 giugno 1991 sulla pesca (RS 923.0): comunicazione
-all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
-26. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all’Ufficio federale di metrologia e accreditamento;
+all’Ufficio federale dell’ambiente;
+
+5
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 3
 
@@ -204,6 +208,9 @@ all’Ufficio federale dell’ambiente, delle foreste e del paesaggio;
 
 Procedura penale federale
 
+25bis. 6 legge del 16 dicembre 2005 sui revisori (RS 221.302): comunicazione
+all’Autorità federale di sorveglianza dei revisori;
+26. legge federale del 9 giugno 1977 sulla metrologia (RS 941.20): comunicazione all’Ufficio federale di metrologia e accreditamento;
 27. legge del 20 giugno 1933 sul controllo dei metalli preziosi (RS 941.31):
 comunicazione all’Amministrazione federale delle dogane;
 28. legge del 25 marzo 1977 sugli esplosivi (RS 941.41): comunicazione all’Ufficio federale di polizia;
@@ -222,12 +229,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
+6
+
 4
+
+Introdotta dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+
+312.3
 
 Ordinanza sulla comunicazione
 
-312.3
-Allegato
+Allegato7
 
 Compendio delle norme federali che prevedono esse stesse
 l’obbligo di comunicazione
@@ -286,14 +298,19 @@ capoverso 3 (RS 531);
 i superstiti, articolo 90 capoverso 2 LAVS (RS 831.10);
 15. Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità, articolo
 70 (RS 831.20), in combinazione con l’articolo 90 capoverso 2 LAVS;
-16. Legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
-(RS 831.30), in combinazione con l’articolo 90 capoverso 2 LAVS;
+
+7
+
+Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+
 5
 
 312.3
 
 Procedura penale federale
 
+16. Legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
+(RS 831.30), in combinazione con l’articolo 90 capoverso 2 LAVS;
 17. Legge del 25 settembre 1952 sulle indennità di perdita di guadagno, articolo 25 (RS 834.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 18. Legge federale del 20 giugno 1952 sugli assegni familiari nell’agricoltura,
 articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
@@ -302,6 +319,7 @@ articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
 20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS 922.0);
 21. Legge federale dell’8 giugno 1923 concernente le lotterie e le scommesse
 professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51);
+21bis. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS 221.302);
 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
 esportazioni, articolo 16 capoverso 5 (RS 946.11);
 23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 2

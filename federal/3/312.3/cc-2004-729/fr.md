@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordonnance du 10 novembre 2004 réglant la communication des décisions pénales prises par les autorités cantonales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20050101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ prises par les autorités cantonales
 312.3
 
 (Ordonnance sur la communication)
-du 10 novembre 2004 (Etat le 7 décembre 2004)
+du 10 novembre 2004 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 265, al. 1, de la loi fédérale du 15 juin 1934 sur la procédure pénale (PPF)1,
@@ -168,8 +168,7 @@ loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports
 
 10. loi du 20 juin 2003 sur le transfert des biens culturels (RS 444.1): communication à l’Office fédéral de la culture;
 11. loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage
-(RS 451): communication à l’Office fédéral de l’environnement, des forêts
-et du paysage;
+(RS 451): communication à l’Office fédéral de l’environnement5;
 12. loi fédérale du 9 mars 1978 sur la protection des animaux (RS 455): communication à l’Office vétérinaire fédéral;
 13. loi du 20 juin 1997 sur les armes (RS 514.54): communication à l’Office
 fédéral de la police;
@@ -178,11 +177,11 @@ les interdictions de faire le commerce prévues à l’art. 41: communication à
 la Régie fédérale des alcools;
 15. loi du 15 décembre 2000 sur les produits thérapeutiques (RS 812.21): communication à l’Institut suisse des produits thérapeutiques;
 16. loi du 7 octobre 1983 sur la protection de l’environnement (RS 814.01):
-communication à l’Office fédéral de l’environnement, des forêts et du paysage;
+communication à l’Office fédéral de l’environnement;
 17. loi fédérale du 24 janvier 1991 sur la protection des eaux (RS 814.20):
-communication à l’Office fédéral de l’environnement, des forêts et du paysage;
+communication à l’Office fédéral de l’environnement;
 18. loi du 21 mars 2003 sur le génie génétique (RS 814.91): communication à
-l’Office fédéral de l’environnement, des forêts et du paysage;
+l’Office fédéral de l’environnement;
 19. loi du 9 octobre 1992 sur les denrées alimentaires (RS 817.0): communication à l’Office fédéral de la santé publique;
 20. loi du 18 décembre 1970 sur les épidémies (RS 818.101): communication à
 l’Office fédéral de la santé publique;
@@ -190,18 +189,28 @@ l’Office fédéral de la santé publique;
 d’Etat à l’économie;
 22. loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40): communication à l’Office fédéral des assurances sociales;
 23. loi du 4 octobre 1991 sur les forêts (RS 921.0): communication à l’Office
-fédéral de l’environnement, des forêts et du paysage;
-24. loi du 20 juin 1986 sur la chasse (RS 922.0): communication à l’Office fédéral de l’environnement, des forêts et du paysage;
+fédéral de l’environnement;
+24. loi du 20 juin 1986 sur la chasse (RS 922.0): communication à l’Office fédéral de l’environnement;
 25. loi fédérale du 21 juin 1991 sur la pêche (RS 923.0): communication à
-l’Office fédéral de l’environnement, des forêts et du paysage;
-26. loi fédérale du 9 juin 1977 sur la métrologie (RS 941.20): communication à
-l’Office fédéral de métrologie et d’accréditation;
+l’Office fédéral de l’environnement;
+
+5
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
 3
 
 312.3
 
 Procédure pénale fédérale
 
+25bis.6 loi fédérale du 16 décembre 2005 sur la surveillance de la révision
+(RS 221.302): communication à l’Autorité fédérale de surveillance en
+matière de révision;
+26. loi fédérale du 9 juin 1977 sur la métrologie (RS 941.20): communication à
+l’Office fédéral de métrologie7;
 27. loi du 20 juin 1933 sur le contrôle des métaux précieux (RS 941.31): communication à l’Administration fédérale des douanes;
 28. loi du 25 mars 1977 sur les explosifs (RS 941.41): communication à l’Office
 fédéral de la police;
@@ -220,12 +229,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
+6
+7
+
 4
+
+Introduit par le ch. II 4 de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision (RS 221.302.3).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Ordonnance sur la communication
 
 312.3
-Annexe
+Annexe8
 
 Vue d’ensemble des dispositions du droit fédéral énonçant
 l’obligation de communiquer les décisions
@@ -286,8 +303,11 @@ suisse, art. 15, al. 3 (RS 747.30);
 art. 90, al. 2, LAVS (RS 831.10);
 15. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité, art. 70 en relation
 avec l’art. 90, al. 2, LAVS (RS 831.20);
-16. Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, art. 16, al. 3, en relation avec
-l’art. 90, al. 2, LAVS (RS 831.30);
+
+8
+
+Mise à jour selon le ch. II 4 de l'annexe à l’O du 22 août 2007 sur la surveillance de la
+révision (RS 221.302.3).
 
 5
 
@@ -295,6 +315,8 @@ l’art. 90, al. 2, LAVS (RS 831.30);
 
 Procédure pénale fédérale
 
+16. Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, art. 16, al. 3, en relation avec
+l’art. 90, al. 2, LAVS (RS 831.30);
 17. Loi du 25 septembre 1952 sur les allocations pour perte de gain, art. 25 en
 relation avec l’art. 90, al. 2, LAVS (RS 834.1);
 18. Loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture,
@@ -303,6 +325,8 @@ art. 23 en relation avec l’art. 90, al. 2, LAVS (RS 836.1);
 20. Loi du 20 juin 1986 sur la chasse, art. 22, al. 1 (RS 922.0);
 21. Loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels, art. 52,
 al. 1 (RS 935.51);
+21bis. loi fédérale du 16 décembre 2005 sur la surveillance de la révision, art. 24
+(RS 221.302);
 22. Loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
 l’exportation, art. 16, al. 5 (RS 946.11);
 23. Loi du 10 octobre 1997 sur le blanchiment d’argent, art. 29, al. 2 (RS 955.0).
