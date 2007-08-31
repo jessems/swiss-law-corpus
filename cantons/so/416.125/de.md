@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.125"
 title: "Verordnung über das Berufsschulinspektorat"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/78885/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/78886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15851"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.125
 Verordnung über das
 Berufsschulinspektorat
-RRB vom 15. Dezember 1987
+RRB vom 15. Dezember 1987 (Stand 1. September 2007)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 70 des Gesetzes über die Berufsbildung und die Erwachse1
@@ -142,9 +142,8 @@ b) die Teilnahme an einem Fortbildungskurs für nebenamtliche Inspektoren;
 2
 c) ... )
 3
-Die Rückerstattung der Spesen richtet sich nach den Vorschriften über
-die Vergütung von Auslagen auf Dienstreisen und bei anderen Amtstätig3
-keiten ).
+Die Rückerstattung der Spesen richtet sich nach dem Gesamtarbeitsver3 4
+trag vom 25. Oktober 2004 ). )
 4
 Die Auszahlung der Entschädigung erfolgt einmal jährlich, in der Regel
 am Ende eines Schuljahres.
@@ -153,7 +152,7 @@ am Ende eines Schuljahres.
 IV. Schlussbestimmungen
 § 9.
 Inkrafttreten
-4
+5
 Diese Verordnung tritt am 16. April 1988 in Kraft. )
 § 10. Aufhebung früherer Erlasse
 Alle mit dieser Verordnung in Widerspruch stehenden früheren Erlasse
@@ -161,9 +160,9 @@ werden aufgehoben.
 2
 Insbesondere werden aufgehoben:
 a) die Verordnung über das Berufsschulinspektorat vom 20. Dezember
-5
+6
 1977 );
-b) die Verordnung über die Entschädigung der nebenamtlichen Inspekto6
+b) die Verordnung über die Entschädigung der nebenamtlichen Inspekto7
 ren an Berufsschulen vom 28. April 1978 ).
 1
 
@@ -175,21 +174,25 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
-5
-
-)
-)
-
 6
+
+)
+)
+
+7
 
 § 7 Absatz 3 aufgehoben am 3. Juni 2003.
 § 8 Absatz 2 Buchstabe c aufgehoben am 3. Juni 2003.
-BGS 126.511.322.
+BGS 126.3.
+§ 8 Absatz 3 Fassung vom 25. Juni 2007.
 Inkrafttreten der Änderungen vom:
-- 3. Juni 2003 am 1. Februar 2004.
+- 3. Juni 2003 am 1. Februar 2004;
+- 25. Juni 2007 am 1. September 2007.
 GS 87, 384.
 GS 87, 487.
 
