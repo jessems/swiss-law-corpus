@@ -4,16 +4,18 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Verordnung vom 3. Juli 2002 über die finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-191.2
 Verordnung
-über die finanzielle Hilfe an vorübergehend im Ausland
-weilende Schweizer Staatsangehörige
-vom 3. Juli 2002 (Stand am 5. Dezember 2006)
+über die finanzielle Hilfe an vorübergehend
+im Ausland weilende Schweizer Staatsangehörige
+
+191.2
+
+vom 3. Juli 2002 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -174,12 +176,19 @@ Art. 13
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. September 2002 in Kraft und gilt bis zum 31. August
+1 Diese Verordnung tritt am 1. September 2002 in Kraft und gilt bis zum 31. August
+
 2007.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
+
+gert.4
 
 3
+4
 
 In der AS nicht publiziert.
+Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3631).
 
 3
 

@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Ordonnance du 3 juillet 2002 sur l'aide financière aux ressortissants suisses séjournant temporairement à l'étranger"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur l’aide financière aux ressortissants suisses séjournant
 temporairement à l’étranger
-du 3 juillet 2002 (Etat le 5 décembre 2006)
+du 3 juillet 2002 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -97,7 +97,8 @@ le requérant ait remboursé les avances qui lui ont été accordées antérieur
 
 2 Dans tous les autres cas, la compétence de statuer sur la demande appartient à la
 
-section aide sociale aux Suisses de l’étranger, près l’Office fédéral de la justice (section).
+section aide sociale aux Suisses de l’étranger, près l’Office fédéral de la justice
+(section).
 3 Dans les cas visés à l’al. 2, le requérant qui dispose de cautions peut être tenu
 
 d’indiquer leur nom.
@@ -137,9 +138,9 @@ la justice. Au surplus, les dispositions générales de la procédure fédérale
 
 2
 
-Nouvelle teneur selon le ch. II 16 de l’O du 8 nov. 2006 portant adaptation
-d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
-depuis le 1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon le ch. II 16 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
 
 Aide financière aux ressortissants suisses séjournant temporairement à l'étranger
 
@@ -170,12 +171,17 @@ Art. 13
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er septembre 2002 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er septembre 2002 et a effet jusqu’au
+
 31 août 2007.
+2 Elle est prorogée jusqu’au 31 décembre 2011.3
 
 2
+3
 
 Non publiée au RO.
+Introduit par le ch. I de l’O du 4 juillet 2007, en vigueur depuis le 1er sept. 2007
+(RO 2007 3631).
 
 3
 
