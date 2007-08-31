@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.1"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/61408/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/61410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11606"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les communes (LCo)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -481,15 +481,15 @@ e) il pourvoit à l'exécution des règlements communaux et des décisions
 prises par le Conseil général;
 f) il exerce les attributions que les lois et règlements confèrent aux
 communes sous le contrôle de l'autorité cantonale et qui se rapportent,
-notamment, à:
-l'ordre, la sûreté, la tranquillité, la salubrité publique, l'assistance, la
-voirie, la police locale, celle des étrangers et les polices sanitaires,
-rurale, du feu, des constructions, des foires et marchés;
+notamment, à l'ordre, la sûreté, la tranquillité, la salubrité publique,
+l'assistance, la voirie, la police des étrangers et la police sanitaire, rurale,
+du feu, des constructions, des foires et des marchés;
 g) il procède aux recensements, à l'organisation des élections et votations,
 à la publication et à l'affichage des actes officiels;
 11)
 
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49) et L du 20 février 2007 (RSN 561.1) avec
+effet au 1er septembre 2007
 
 7
 
