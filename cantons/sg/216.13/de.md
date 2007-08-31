@@ -1,155 +1,145 @@
 ---
 jurisdiction: "SG"
 number: "216.13"
-title: "Gebührenordnung der Pädagogischen Hochschule Rorschach"
+title: "Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/78755/de"
+version: "2007-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.13/versions/1741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15825"
-format: "pdf"
+format: "lexwork"
 ---
 
 216.13
 
-Gebührenordnung
-der Pädagogischen Hochschule Rorschach
-vom 7. März 2003 1
-Der Hochschulrat der Pädagogischen Hochschule Rorschach
+Gebührentarif<br>der Pädagogischen Hochschule des Kantons St.Gallen
+
+vom 16.08.2007 (Stand 01.09.2007)
+
+Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 6 des Gesetzes über die Pädagogische Hochschule Rorschach
-vom 17. Juni 19992
-als Gebührenordnung:
 
-I. Grundsätze
-Geltungsbereich
-Art. 1.
-1 Die Gebührenordnung der Pädagogischen Hochschule Rorschach regelt die
-Erhebung:
-a) von Gebühren bei immatrikulierten Studierenden sowie übrigen
-Teilnehmenden an Lehrveranstaltungen;
-b) von Administrativ-, Benützungs- und übrigen Gebühren.
-Festsetzung
-a) Zuständigkeit
-Art. 2.
-1 Der Hochschulrat setzt die Gebühren fest.
-2 Die Regierung genehmigt die Gebührenordnung.
-b) Bemessung
-Art. 3.
-1 Art und Höhe der Gebühren sind im Anhang 3 zur vorliegenden Verordnung
-als Gebührenreglement geregelt.
+gestützt auf Art. 6 und 14 Bst. a des Gesetzes über die Pädagogische Hochschule des Kantons St.Gallen vom 19. April 2006[^1]
 
-II. Zulassungsgebühren
-Anmeldegebühr
-Art. 4.
-1 Bei der Anmeldung für die Zulassung an die Pädagogische Hochschule
-Rorschach wird eine Gebühr erhoben. Diese wird bei einem Rückzug der
-Anmeldung nicht zurückerstattet.
-Immatrikulationsgebühr
-Art. 5.
-1 Die Immatrikulation an der Pädagogischen Hochschule Rorschach erfolgt
-gegen Gebühr.
+als Gebührentarif:[^2]
 
-III. Studiengebühren
-Semestergebühren
-Art. 6.
-1 Die Studiengebühren werden von den Studierenden der Diplomstufe
-semesterweise erhoben.
-Lehrveranstaltungsgebühren
-a) für Hospitierende
-Art. 7.
-1
-Für Hospitantinnen und Hospitanten wird die Gebühr gemäss ihrer
-Teilnahme an den Lehrveranstaltungen durch die Verwaltungsdirektion
-individuell festgelegt.
-b) für Teilnehmende an Weiterbildungsveranstaltungen
-Art. 8.
-1 Teilnehmerinnen und Teilnehmer an Lehrveranstaltungen der Weiterbildung
-bezahlen die vom Veranstalter festgelegte Gebühr.
+# (1.) I. Grundsätze
 
-IV. Prüfungsgebühren
+###### Art. 1 Geltungsbereich
 
-Aufnahmeprüfung
-Art. 9.
-1 Die Gebühr für die Aufnahmeprüfung wird bei der Anmeldung erhoben.
-Diese wird bei einem Rückzug der Anmeldung und bei Nichterscheinen zur
-Prüfung nicht zurückerstattet.
-Zwischen- und Diplomprüfungen
-Art. 10.
-1
-Die Gebühr für die Zwischenprüfung und die Diplomprüfung wird bei der
-Anmeldung erhoben.
-2 Die einzelnen Modulabschlüsse sowie die Korrektur der Semester- und
-Diplomarbeiten dagegen sind gebührenfrei.
-Wiederholung von Prüfungen
-Art. 11.
-1
-Wird eine Prüfung wiederholt, ist die volle Prüfungsgebühr erneut zu
-entrichten.
-Abmeldung und Nichterscheinen zur Prüfung
-Art. 12.
-1 Bei Abmeldung ohne wichtigen Grund oder Nichterscheinen zur Prüfung
-verfällt die ganze Prüfungsgebühr.
+<sup>1</sup> Der Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen (im Folgenden: PHSG) regelt die Erhebung:
 
-V. Gebühren für besondere Leistungen
-Administrativ- und Benützungsgebühren
-Art. 13.
-1
-Die Gebühren für die Erbringung von Verwaltungsleistungen durch die
-Pädagogische Hochschule Rorschach sind in einem besonderen Tarif
-festgelegt.
-2 Die Benützung der Infrastruktur und die Inanspruchnahme von
-Dienstleistungen der Pädagogischen Hochschule Rorschach sind
-gebührenpflichtig. Art und Höhe der Tarife werden durch die
-Verwaltungsdirektion festgelegt.
-Rekursgebühren
-Art. 14.
-1
-Im Gebührenreglement wird der Rahmen für die Entscheid- und
-Rekursgebühren festgelegt.
+- a) von Gebühren bei immatrikulierten Studierenden sowie übrigen Teilnehmenden an Lehrveranstaltungen;
+- b) von Administrativ-, Benützungs- und übrigen Gebühren.
 
-VI. Gebührenerlass
-Studiengebühren
-a) Befreiung oder Erlass
-Art. 15.
-1
-Die Schulleitung kann Gebühren in besonderen Fällen auf ein Gesuch hin
-ganz oder teilweise erlassen.
-b) Austauschstudierende
-Art. 16.
-1
-Keine Studiengebühren haben Studierende zu entrichten, die im Rahmen
-eines Austauschprogrammes an der Pädagogischen Hochschule Rorschach
-studieren.
+###### Art. 2 Zuständigkeit
 
-VII. Schlussbestimmungen
-Vollzugsbeginn
-Art. 17.
-1
-Die Gebührenordnung wird nach Genehmigung durch die Regierung ab
-1. Mai 2003 angewendet.
-Im Namen des Hochschulrates,
-Der Präsident:
-lic. iur. Hans Ulrich Stöckling,
-Regierungsrat
-Der Sekretär:
-Dr. Rolf Bereuter,
-Leiter Amt für Hochschulen
-Die Regierung des Kantons St.Gallen
+<sup>1</sup> Der Hochschulrat setzt die Gebühren fest.
 
-erklärt:
-Die Gebührenordnung der Pädagogischen Hochschule Rorschach vom
-7. März 2003 wird nach Art. 8 Abs. 2 Bst. b des Gesetzes über die
-Pädagogische Hochschule Rorschach vom 17. Juni 19994 genehmigt.
-St.Gallen, 24. Juni 2003
-Der Präsident der Regierung:
-lic. iur. Peter Schönenberger
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+<sup>2</sup> Die Regierung genehmigt den Gebührentarif.
 
-1 Im Amtsblatt veröffentlicht am 7. Juli 2003, ABl 2003, 1485; in Vollzug
-ab 1. Mai 2003.
-2 sGS 216.1.
-3 In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat
-der Pädagogischen Hochschule Rorschach, Seminarstrasse 27, 9400
-Rorschach.
-4 sGS216.1.
+###### Art. 3 Gebührenreglement
+
+<sup>1</sup> Art und Höhe der Gebühren sind im Anhang[^3] zu diesem Erlass als Gebührenreglement geregelt.
+
+# (2.) II. Zulassungsgebühren
+
+###### Art. 4 Anmeldegebühr
+
+<sup>1</sup> Bei der Anmeldung für die Zulassung an die PHSG wird eine Gebühr erhoben. Diese wird bei einem Rückzug der Anmeldung nicht zurückerstattet.
+
+###### Art. 5 Immatrikulationsgebühr
+
+<sup>1</sup> Die Immatrikulation an der PHSG erfolgt gegen Gebühr. Bei Nichtantritt des Studiums erfolgt keine Rückerstattung.
+
+# (3.) III. Studiengebühren
+
+###### Art. 6 Semestergebühren
+
+<sup>1</sup> Die Studiengebühren werden von den immatrikulierten Studierenden der PHSG semesterweise erhoben.
+
+<sup>2</sup> Bei Nichtantritt des Studiums oder Studienabbruch innerhalb von 14 Tagen seit Semesterbeginn werden die Semestergebühren zurückerstattet.
+
+###### Art. 7 Lehrveranstaltungsgebühren a) für Gasthörerinnen und Gasthörer
+
+<sup>1</sup> Die Lehrveranstaltungsgebühren werden von Gasthörerinnen und -hörern der PHSG semesterweise erhoben.
+
+###### Art. 8 b) für Teilnehmende an Weiterbildungsveranstaltungen
+
+<sup>1</sup> Teilnehmerinnen und Teilnehmer an Lehrveranstaltungen der Weiterbildung bezahlen die vom Veranstalter festgelegte Gebühr.
+
+# (4.) IV. Prüfungsgebühren
+
+###### Art. 9 Aufnahmeprüfung Studiengang Kindergarten- und Primarstufe
+
+<sup>1</sup> Die Gebühr für die Aufnahmeprüfung für den Studiengang Kindergarten- und Primarstufe wird bei der Anmeldung erhoben.
+
+###### Art. 10 Zwischen- und Diplomprüfungen
+
+<sup>1</sup> Die Gebühr für die Zwischenprüfung und die Diplomprüfung wird bei der Anmeldung erhoben.
+
+<sup>2</sup> Die einzelnen Modulabschlüsse für immatrikulierte Studierende sowie die Korrektur der Semester- und Diplomarbeiten sind gebührenfrei.
+
+###### Art. 11 Wiederholung von Prüfungen
+
+<sup>1</sup> Muss die Zwischen- oder Diplomprüfung wiederholt werden, ist die volle Prüfungsgebühr zu entrichten.
+
+###### Art. 12 Abmeldung und Nichterscheinen zur Prüfung
+
+<sup>1</sup> Bei Abmeldung ohne wichtigen Grund oder Nichterscheinen zur Prüfung wird die Prüfungsgebühr nicht zurückerstattet.
+
+# (5.) V. Gebühren für besondere Leistungen
+
+###### Art. 13 Administrativ-und Benützungsgebühren
+
+<sup>1</sup> Die Gebühren für die Erbringung von Verwaltungsleistungen durch die PHSG sind in einem separaten Tarif festgelegt.
+
+<sup>2</sup> Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen der PHSG sind gebührenpflichtig. Art und Höhe der Tarife werden durch die Verwaltungsdirektion festgelegt.
+
+###### Art. 14 Gebührenrahmen
+
+<sup>1</sup> Im Gebührenreglement wird der Rahmen für die Entscheid- und Rekursgebühren festgelegt.
+
+# (6.) VI. Gebührenerlass
+
+###### Art. 15 Studiengebühren a) Befreiung oder Erlass
+
+<sup>1</sup> Der Rektor kann Gebühren in besonderen Fällen auf Gesuch hin ganz oder teilweise erlassen.
+
+###### Art. 16 b) Studierende eines Studienaustauschs
+
+<sup>1</sup> Studierende, die im Rahmen eines Austauschprogramms an der PHSG studieren, haben keine Studiengebühren zu entrichten.
+
+# (7.) VII. Schlussbestimmungen
+
+###### Art. 17 Nichtanwendung bisherigen Rechts
+
+<sup>1</sup> Der Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen und der Pädagogischen Hochschule vom 6. Juli 1976[^4] wird nicht mehr angewendet.
+
+###### Art. 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Gebührenordnung der Pädagogischen Hochschule Rorschach vom 7. März 2003[^5] wird aufgehoben.
+
+###### Art. 19 Vollzug
+
+<sup>1</sup> Dieser Erlass wird nach Genehmigung durch die Regierung ab 1. September 2007 angewendet.
+
+nGS 42–111
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 42–111 | 16.08.2007 | 01.09.2007 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 16.08.2007 | 01.09.2007 | Erlass | Grunderlass | 42–111 |
+
+[^1]: sGS 216.0.
+[^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2821 ff.; in Vollzug ab 1. September 2007.
+[^3]: In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat der Pädagogischen Hochschule des Kantons St.Gallen, Notkerstrasse 27, 9000 St.Gallen.
+[^4]: sGS 215.15.
+[^5]: nGS 38–71 (sGS 216.13).
