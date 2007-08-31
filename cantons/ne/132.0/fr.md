@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi sur le contrôle des habitants"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/53986/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/53987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le contrôle des habitants (LCdH)
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 45, alinéa 1, de la Constitution fédérale1);
@@ -78,7 +78,10 @@ Conseil d'Etat
 
 Art. 5 1Le Conseil d'Etat exerce la haute surveillance en matière de contrôle
 des habitants.
+2
 
+Il arrête les dispositions d'exécution nécessaires à l'application de la présente
+loi.
 FO 1998 No 12
 1)
 RS 101
@@ -86,10 +89,6 @@ RS 101
 1
 
 132.0
-2
-
-Il arrête les dispositions d'exécution nécessaires à l'application de la présente
-loi.
 3
 
 Il désigne le département compétent en matière de contrôle des habitants et
@@ -144,7 +143,7 @@ Elle nomme le préposé, sous réserve de ratification par le Conseil d'Etat.
 Attributions du
 préposé
 
-Art. 10
+Art. 102)
 
 1
 
@@ -162,15 +161,18 @@ d) il statue sur les contestations portant sur le domicile ou le séjour, après
 avoir entendu la personne intéressée;
 e) il conserve les actes d'origine, ainsi que les déclarations de domicile, et les
 restitue en cas de départ (art. 24);
+2)
 
 2
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 132.0
 f) il veille à la conservation des archives du contrôle des habitants;
 g) il veille à ce que toutes les personnes concernées remplissent les
 obligations que leur impose la présente loi et procède aux contrôles et
 enquêtes nécessaires; au besoin, il peut requérir le concours de la police
-locale;
+neuchâteloise;
 h) il pourvoit aux communications prévues par la loi;
 i) il collabore, conformément aux directives émises par le département
 compétent, à l'établissement des statistiques relatives aux habitants et aux
@@ -213,7 +215,7 @@ soignées;
 b) celles qui séjournent dans une maison d'éducation au travail ou un
 pénitencier.
 
-Lieu et forme de la Art. 142)
+Lieu et forme de la Art. 143)
 déclaration
 
 1
@@ -231,7 +233,7 @@ La déclaration du conjoint, du partenaire enregistré au sens de la loi fédér
 sur le partenariat et du titulaire de l'autorité parentale vaut pour l'autre conjoint
 ou partenaire enregistré, pour les enfants mineurs et pour toute autre
 personne, aussi longtemps que ces personnes font ménage commun avec lui.
-2)
+3)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
@@ -260,7 +262,7 @@ Dépôt et
 présentation de
 documents
 
-Art. 163) 1En déclarant son arrivée dans une commune, tout suisse est tenu
+Art. 164) 1En déclarant son arrivée dans une commune, tout suisse est tenu
 de déposer un acte d'origine à jour ou une pièce officielle attestant le dépôt de
 ce document dans une autre commune (déclaration de domicile).
 2
@@ -311,7 +313,7 @@ Les propriétaires ou gérants d’immeubles sont tenus d’informer leurs
 locataires de leur obligation de déclarer leur arrivée et leur départ au contrôle
 des habitants.
 
-3)
+4)
 
 4
 
@@ -489,11 +491,11 @@ Recours
 Art. 37 Les décisions des préposés et des services compétents sont
 susceptibles d'un recours au département compétent, celles du département
 au Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19795).
 
 Contraventions
 
-Art. 385) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 386) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende.
 2
 
@@ -548,8 +550,8 @@ dernière, l'oblige à une nouvelle annonce.
 Art. 41a Le remplacement du terme "police des habitants" par "contrôle des
 habitants" est effectué par les communes dans un délai de dix ans.
 
-4)
 5)
+6)
 
 RSN 152.130
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
@@ -560,7 +562,7 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 Abrogation du droit Art. 42
 antérieur
 
-La loi sur la police des habitants, du 17 mai 19336), est abrogée.
+La loi sur la police des habitants, du 17 mai 19337), est abrogée.
 
 Promulgation
 
@@ -581,7 +583,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 décembre 1998.
 L'entrée en vigueur est fixée pour le 1er janvier 1999.
 
-6)
+7)
 
 8
 
