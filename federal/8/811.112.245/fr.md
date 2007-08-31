@@ -4,8 +4,8 @@ sr: "811.112.245"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/681"
 title: "Ordonnance du DFI du 21 octobre 2004 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour les deux premières années d'études au Département de médecine de la Faculté des sciences de l'Université de Fribourg"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20041101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examens pour les deux premières années d’études au Département
 de médecine de la Faculté des sciences de l’Université de Fribourg
-du 21 octobre 2004 (Etat le 2 novembre 2004)
+du 21 octobre 2004 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -202,12 +202,14 @@ paquet de validation.
 2 Chaque épreuve peut comprendre quatre épreuves partielles au maximum, com-
 
 pensables entre elles.
-Art. 8
+Art. 84
 
 Système de crédits d’études
 
-Chaque épreuve est évaluée selon un système de crédits d’études tel que le système
-européen d’unités capitalisables transférables (ECTS).
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de
+crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle
+nationale.
 Art. 9
 
 Examinateurs, notation
@@ -219,20 +221,24 @@ Département de médecine.
 2 Les épreuves écrites sont notées par un seul examinateur. Les épreuves orales et les
 
 épreuves pratiques sont dirigées et notées par deux examinateurs à moins que la présente ordonnance n’en dispose autrement.
-3 Le président local ou un de ses suppléants assiste aux épreuves orales. Les épreu-
 
-ves pratiques sont surveillées ponctuellement par le président local ou par un de ses
-suppléants.
 3
+4
 
 RS 811.112.2
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4327).
 
 3
 
 811.112.245
-Art. 10
 
 Professions sanitaires
+
+3 Le président local ou un de ses suppléants assiste aux épreuves orales. Les épreu-
+
+ves pratiques sont surveillées ponctuellement par le président local ou par un de ses
+suppléants.
+Art. 10
 
 Sessions d’examens
 
@@ -243,7 +249,7 @@ d’études est organisée de la manière suivante:
 a.
 
 Epreuve 1:
-1. une session pendant et à la fin de l’année d’études;
+1.5 une session pendant l’année d’études;
 2. une session avant le début de l’année d’études suivante.
 
 b.
@@ -280,7 +286,11 @@ L’exclusion définitive des études visées par la présente ordonnance s’é
 ou cursus traditionnel des autres facultés) s’ils correspondent pour l’essentiel à
 l’examen auquel le candidat a échoué.
 
+5
+
 4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4327).
 
 Expérimentation d’un modèle spécial d’enseignement et d’examens
 au Département de médecine de l’Université de Fribourg
@@ -297,7 +307,7 @@ Types de procédures
 
 Outre les procédures d’examens au sens de l’OPMéd et de l’ordonnance du 30 juin
 1983 réglant les modalités du procédé des examens fédéraux des professions
-médicales4, le Département de médecine peut appliquer les procédures spéciales
+médicales6, le Département de médecine peut appliquer les procédures spéciales
 ci-après:
 a.
 
@@ -354,7 +364,7 @@ francs pour la deuxième année d’études.
 
 2 En cas de répétition d’une épreuve, seule la taxe pour celle-ci est due.
 
-4
+6
 
 RS 811.112.18
 
@@ -369,7 +379,7 @@ Indemnisation des praticiens libéraux
 
 Les médecins praticiens libéraux reçoivent, pour leur travail dans le cadre des
 examens visés dans la présente ordonnance, un supplément de 200 % sur les indemnités fixées aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et
-indemnités relatives aux examens fédéraux des professions médicales5.
+indemnités relatives aux examens fédéraux des professions médicales7.
 
 Section 6
 
@@ -416,7 +426,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2004.
 
-5
+7
 
 6
 
