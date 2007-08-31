@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20040501-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 27 avril 2004)
+du 15 avril 2004 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’économie,
 vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)1,
@@ -72,10 +72,6 @@ c.
 
 13 francs pour le souper.
 
-3 L’organe d’exécution du service civil prend en charge les frais du repas de midi le
-
-jour d’audition où un requérant participe au cours d’introduction au service civil; il
-prend aussi en charge les frais du repas de midi le jour où une personne en service
 RO 2004 2083
 1
 RS 824.01
@@ -88,6 +84,10 @@ RS 824.0
 
 Travail d'intérêt général
 
+3 L’organe d’exécution du service civil prend en charge les frais du repas de midi le
+
+jour d’audition où un requérant participe au cours d’introduction au service civil; il
+prend aussi en charge les frais du repas de midi le jour où une personne en service
 participe au cours d’introduction d’un jour organisé par lui. Il ne verse pas d’autres
 indemnités de repas au requérant ou à la personne en service ces jours-là.
 Art. 4
@@ -108,39 +108,61 @@ lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de
 l’abonnement (prix de revient de l’abonnement par jour multiplié par le nombre de
 jours de service pris en compte de l’affectation au service civil).
 2 Si la personne en service doit utiliser son véhicule à moteur pour se déplacer,
-l’établissement d’affection lui verse une indemnité kilométrique de 50 centimes.
+l’établissement d’affectation lui verse une indemnité kilométrique de 50 centimes.
 
-Art. 6
+Art. 63
 
 Taux en corrélation avec des affectations à l’étranger
 (art. 29, al. 1, let. f, LSC, et art. 65 et 68 OSCi)
 
 1 Si les montants alloués visés aux art. 2 et 3 ne couvrent pas les frais effectifs en cas
-
 d’affectation à l’étranger, l’établissement d’affectation verse à la personne en service
 des indemnités plus élevées, qui seront fonction des frais justifiés et d’un montant
 égal à celui qu’il verserait à ses salariés suisses se trouvant dans la même situation.
 2 Si le coût de la vie dans le pays dans lequel se déroule une affectation à l’étranger
 
-est nettement inférieur à celui de la Suisse, l’établissement d’affectation peut déroger aux taux prescrits à l’art. 3 et verser à la personne en service des indemnités inférieures pour la nourriture. Il ne pourra toutefois pratiquer des taux inférieurs à ceux
-qu’il verse à ses salariés suisses se trouvant dans la même situation. Il est interdit à
-l’établissement d’affectation d’assimiler la personne en service à un volontaire œuvrant au sein de son établissement et prenant lui-même en charge partiellement ou
-totalement ses frais de nourriture et autres dépenses ou encore à un volontaire ne
-recevant aucune indemnisation.
+est nettement inférieur à celui de la Suisse, l’établissement d’affectation peut réduire
+les indemnités dues en vertu des art. 2, 3 et 5, al. 2. Il ne pourra toutefois pratiquer
+des taux inférieurs à ceux qu’il verse à ses salariés suisses se trouvant dans la même
+situation. Lorsqu’il n’indemnise aucun salarié suisse dans ce pays, il paie les frais
+effectifs de nourriture, mais au moins 10 francs par jour (2 francs pour le petit
+déjeuner et 4 francs pour le dîner et le souper).
+3 Il est interdit à l’établissement d’affectation d’assimiler la personne en service à un
+
+volontaire œuvrant au sein de son établissement et prenant lui-même en charge
+partiellement ou totalement ses frais de nourriture et autres dépenses ou encore à un
+volontaire ne recevant aucune indemnisation.
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
+
+Prestations en espèces en faveur des personnes effectuant le service civil
+
 Art. 7
+
+824.11
 
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 15 juillet 1992 sur l’exécution de l’astreinte au travail
-pour les objecteurs de conscience3 est abrogée.
+pour les objecteurs de conscience4 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-3
-
-2
+4
 
 [RO 1992 1537]
+
+3
+
+824.11
+
+4
+
+Travail d'intérêt général
