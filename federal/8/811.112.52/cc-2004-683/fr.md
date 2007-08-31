@@ -4,8 +4,8 @@ sr: "811.112.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/683"
 title: "Ordonnance du DFI du 21 octobre 2004 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens applicable au diplôme fédéral de pharmacien à l'Université de Bâle, à l'Ecole de pharmacie de Genève-Lausanne et à l'Ecole polytechnique fédérale de Zurich"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20041101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur l’expérimentation d’un modèle spécial d’enseignement et
 d’examens applicable au diplôme fédéral de pharmacien
 à l’Université de Bâle, à l’Ecole de pharmacie de Genève-Lausanne et
 à l’Ecole polytechnique fédérale de Zurich
-du 21 octobre 2004 (Etat le 2 novembre 2004)
+du 21 octobre 2004 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant
@@ -167,11 +167,12 @@ Examinateurs
 
 Les établissements de formation désignent les examinateurs parmi les personnes qui
 participent à l’enseignement dans le cadre du modèle selon la présente ordonnance.
-Art. 9
+Art. 92
 
 Système de crédits d’études
 
-Les prestations des étudiants sont évaluées selon un système de crédits qui correspond au système européen de transfert de crédits d’études (ECTS).
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle nationale.
 
 Section 4
 
@@ -217,6 +218,17 @@ dix épreuves partielles au maximum.
 2 Les prestations des étudiants sont évaluées sur une échelle fractionnée en demi-
 
 points.
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4339).
+
+3
+
+811.112.52
+
+Professions sanitaires
+
 3 Une note principale est attribuée à chaque épreuve. Elle est calculée sur la base de
 
 la moyenne des notes pondérée des épreuves partielles qui la composent et arrondie
@@ -224,12 +236,7 @@ au demi-point.
 4 L’examen final est réussi s’il n’y a pas plus de deux notes principales inférieures à
 
 4 et aucune note principale inférieure à 3.
-3
-
-811.112.52
 Art. 13
-
-Professions sanitaires
 
 Examinateurs et notation
 
@@ -282,7 +289,6 @@ Changement entre établissements de formation avec cursus
 
 Les établissements de formation selon l’art. 1, al. 2, se reconnaissent réciproquement
 la réussite du cycle de bachelor.
-
 4
 
 Expérimentation d’un modèle spécial d’enseignement et d’examens
@@ -374,7 +380,7 @@ Indemnisation des praticiens libéraux pour l’examen final
 
 Les praticiens libéraux reçoivent un supplément de 200 % sur les indemnités fixées
 aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités
-relatives aux examens fédéraux des professions médicales2.
+relatives aux examens fédéraux des professions médicales3.
 
 Section 8
 
@@ -398,20 +404,20 @@ Les ordonnances suivantes sont abrogées:
 a.
 
 ordonnance du 31 octobre 2000 sur l’expérimentation d’un modèle spécial
-d’enseignement et d’examen pour le cursus pharmaceutique de l’Ecole polytechnique fédérale de Zurich et pour le diplôme fédéral de pharmacien3;
+d’enseignement et d’examen pour le cursus pharmaceutique de l’Ecole polytechnique fédérale de Zurich et pour le diplôme fédéral de pharmacien4;
 
 b.
 
 ordonnance du 31 octobre 2000 sur l’expérimentation d’un modèle spécial
 d’enseignement et d’examen pour le cursus pharmaceutique du département
 des sciences pharmaceutiques de l’Université de Bâle et pour le diplôme
-fédéral de pharmacien4;
+fédéral de pharmacien5;
 
 c.
 
 ordonnance du DFI du 3 septembre 2003 sur l’expérimentation d’un modèle
 spécial d’enseignement et d’examens applicable au cursus en sciences pharmaceutiques de la Section de pharmacie de l’Université de Genève et au
-diplôme fédéral de pharmacien5.
+diplôme fédéral de pharmacien6.
 
 Art. 25
 
@@ -422,10 +428,10 @@ Introduction du cursus échelonné
 le calendrier suivant:
 a.
 
-2
 3
 4
 5
+6
 
 6
 

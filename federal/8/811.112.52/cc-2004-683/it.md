@@ -4,8 +4,8 @@ sr: "811.112.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/683"
 title: "Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso l'Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20041101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/683/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-683-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ d’insegnamento e d’esame per il ciclo di studi che permette il
 conseguimento del diploma federale di farmacista presso l’Università
 di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico
 federale di Zurigo
-del 21 ottobre 2004 (Stato 2 novembre 2004)
+del 21 ottobre 2004 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -166,12 +166,13 @@ Esaminatori
 Gli istituti di formazione nominano gli esaminatori scegliendoli tra le persone che
 hanno partecipato al programma d’insegnamento nel quadro del modulo speciale ai
 sensi della presente ordinanza.
-Art. 9
+Art. 92
 
-Valutazione
+Sistema di crediti formativi
 
 Le prestazioni degli studenti sono valutate mediante un sistema di crediti formativi
-conformi al Sistema europeo di accumulazione e trasferimento dei crediti (ECTS).
+che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti
+(ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 
 Sezione 4: Diploma federale di farmacista
 Art. 10
@@ -215,19 +216,24 @@ finale comprende cinque prove singole multidisciplinari composte
 complessivamente da un massimo di dieci prove parziali.
 
 2 Le prestazioni degli studenti sono valutate con mezzi voti.
+
+2
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4339).
+
+3
+
+811.112.52
+
+Professioni sanitarie
+
 3 Per ogni singola prova d’esame è assegnato un voto principale calcolato sulla media
 
 ponderata dei voti degli esami parziali e arrotondato al mezzo voto.
 4 L’esame finale è superato se non più di due voti principali sono inferiori al 4 o se
 
 nessun voto principale è inferiore al 3.
-
-3
-
-811.112.52
 Art. 13
-
-Professioni sanitarie
 
 Esaminatori e valutazione
 
@@ -367,7 +373,7 @@ calcolato sulle indennità fissate negli articoli 7 e 11 dell’ordinanza del 12
 
 Professioni sanitarie
 
-1984 2 che stabilisce le tasse e le indennità riguardanti gli esami federali per le
+1984 3 che stabilisce le tasse e le indennità riguardanti gli esami federali per le
 professioni mediche.
 
 Sezione 8: Valutazione del modulo e rendiconto
@@ -387,21 +393,21 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 a.
 
-Ordinanza del 31 ottobre 20003 concernente la sperimentazione di un modulo
+Ordinanza del 31 ottobre 20004 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame per il ciclo di studi in Scienze
 farmaceutiche del Politecnico federale di Zurigo e per il diploma federale per
 farmacisti;
 
 b.
 
-Ordinanza del 31 ottobre 20004 concernente la sperimentazione di un modulo
+Ordinanza del 31 ottobre 20005 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame per il ciclo di studi in Scienze
 farmaceutiche del dipartimento di farmacia dell’Università di Basilea e per il
 diploma federale per farmacisti;
 
 c.
 
-Ordinanza del 3 settembre 2003 5 concernente la sperimentazione di un
+Ordinanza del 3 settembre 2003 6 concernente la sperimentazione di un
 modulo speciale d’insegnamento e d’esame per il ciclo di studi in scienze
 farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il
 diploma federale di farmacista.
@@ -414,10 +420,10 @@ Introduzione del ciclo di studi suddiviso in due livelli
 
 modalità seguenti:
 
-2
 3
 4
 5
+6
 
 6
 
