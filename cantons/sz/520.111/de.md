@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/85014/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/85021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf"
 ---
@@ -26,19 +26,26 @@ beschliesst:
 I. Allgemeines
 §1
 
+3
+
 Gegenstand und Geltungsbereich
 
 Dieses Reglement regelt:
-a) Die Organisation und Führung der Kantonspolizei sowie die Aufgaben der
-einzelnen Organisationseinheiten und Sonderformationen;
+a) Die Organisation und Führung der Kantonspolizei;
 b) die speziellen Rechte und Pflichten der Angehörigen des Polizeikorps;
 c) die Rahmenbedingungen für den Dienstbetrieb.
 §2
 
-Bestand des Polizeikorps
+4
 
-Das Polizeikorps besteht aus den vereidigten Angehörigen sowie den polizeilichen Hilfskräften der Bezirke und der Gemeinden. Nicht als Angehörige des
-Polizeikorps gelten die zivilen Angestellten der Kantonspolizei.
+Begriffe
+
+1
+
+Die Kantonspolizei setzt sich aus den Angehörigen des Polizeikorps und den
+zivilen Angestellten zusammen.
+2
+Das Polizeikorps besteht aus den Polizisten und den polizeilichen Hilfskräften.
 §3
 
 Gleichstellung
@@ -48,6 +55,8 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Frauen und Männer.
 II. Zuständigkeiten des Regierungsrates und des Departements
 §4
 
+5
+
 Regierungsrat
 
 1
@@ -56,47 +65,52 @@ Der Regierungsrat führt die Aufsicht über die Kantonspolizei.
 Er umschreibt ihren Leistungsauftrag, legt ihren Personalbestand fest und ist
 für die zur Auftragserfüllung erforderlichen, sachlichen Mittel besorgt.
 3
-Er legt die organisatorische Gliederung in einem Organigramm fest.
+Er legt die Gründzüge der Organisation fest.
 2
 
 §5
 
-Militär- und Polizeidepartement
+6
+
+Departement
 
 1
 
-Die Kantonspolizei ist dem Militär- und Polizeidepartement unterstellt.
+Die Kantonspolizei ist dem für die öffentliche Sicherheit zuständigen Departement unterstellt.
+2
 Der Departementsvorsteher stellt mit Weisungen und Aufträgen die Erfüllung
 des Leistungsauftrags sicher und erfüllt die ihm durch die Gesetzgebung und
 dieses Reglement übertragenen, weiteren Aufgaben.
-
-2
-
-SRSZ 1.2.2005
+SRSZ 1.2.2008
 
 1
 
 520.111
-III. Organisation und Aufgaben des Polizeikorps
+III. Organisation und Aufgaben
+
+7
 
 A. Polizeikommandant
 §6
+
+8
 
 Stellung und Aufgaben
 
 1
 
-Der Polizeikommandant ist Amtsvorsteher im Militär- und Polizeidepartement
-und führt die Kantonspolizei.
+Der Polizeikommandant ist Amtsvorsteher im zuständigen Departement und
+führt die Kantonspolizei.
 2
 Er regelt den Dienstbetrieb und erfüllt die Aufgaben, die ihm durch die Gesetzgebung übertragen oder vom Departementsvorsteher erteilt worden sind.
 § 6a
 
-3
+9
 
 Unterstellung
 
-Dem Polizeikommandanten sind die Abteilungsleiter sowie der Leiter Information direkt unterstellt.
+Dem Polizeikommandanten sind die Polizeioffiziere, die eine Abteilung führen,
+und der Leiter Information direkt unterstellt.
 
 B. Kommandostab
 §7
@@ -112,6 +126,8 @@ Der Regierungsrat bestimmt einen Angehörigen des Kommandostabes als
 Stellvertreter des Kommandanten.
 §8
 
+10
+
 Aufgaben
 
 1
@@ -120,384 +136,157 @@ Der Kommandostab unterstützt den Kommandanten in seinen Führungstätigkeiten u
 Er setzt die vom Kommandanten getroffenen Entscheide um und kontrolliert
 die Ausführung der Anordnungen.
 3
-Die Stabsangehörigen können vom Polizeikommandanten mit der Leitung von
-Sonderformationen, der Mithilfe bei der Ausbildung des Polizeikorps und der
+Die Angehörigen des Kommandostabes führen eine Abteilung. Sie können vom
+Polizeikommandanten zusätzlich mit der Leitung von Sonderformationen, der
+Leitung von Einsätzen, der Mithilfe bei der Ausbildung des Polizeikorps und der
 Erfüllung besonderer Aufgaben beauftragt werden.
 2
 
-C. Stabsabteilung
+C. Abteilungen 11
 §9
-1
-
-5
-
-4
-
-Organisation und Aufgaben
-
-Der Stabsabteilung gehören im Wesentlichen das Kommandosekretariat, der
-Bereich Personelles sowie die Aus- und Weiterbildung an.
-2
-Der Zugeteilte Stabsoffizier bearbeitet insbesondere Projekte und Planungen in
-seinem Bereich. Er berät den Kommandanten und die Offiziere fachlich und
-unterstützt sie in Ihrer Führungsaufgabe.
-2
-
-520.111
-
-D. Betrieb und Recht
-§ 10
-
-7
-
-6
-
-Organisation und Aufgaben
-
-1
-
-Der Abteilung Betrieb und Recht gehören die Bereiche Rechnungswesen, Strafregister, sowie das Eich- und Messwesen an.
-2
-Der Chef Betrieb und Recht bearbeitet insbesondere Projekte in seinem Bereich sowie das Beschwerde- und Disziplinarwesen. Er stellt die rechtliche Beratung und Führungsunterstützung des Kommandanten und der Offiziere sicher.
-
-E. Kommandoabteilung
-§ 11
-
-9
-
-8
-
-Organisation
-
-Der Kommandoabteilung gehören im Wesentlichen die Bereiche Einsatz- und
-Informationszentrale, technischer und verkehrstechnischer Dienst, sowie Logistik
-an.
-§ 12
-
-Aufgaben
-1. Einsatz- und Informationszentrale
-
-Die Einsatz- und Informationszentrale stellt durchgehend die Erreichbarkeit, das
-Alarm- und Aufgebotswesen sowie die Ersteinsatzleitung und Information sicher.
-§ 13
-
-10
-
-2. Verkehrstechnischer Dienst
-
-Die Kommandoabteilung betreibt den verkehrstechnischen Dienst zu Gunsten
-des ganzen Korps.
-§ 14
-
-3. Technischer Dienst
-
-Der technische Dienst stellt die Einsatzbereitschaft der technischen Systeme
-sicher.
-
-F. Sicherheitspolizei
-§ 15
-
-11
-
-Organisation
-
-1
-
-Die Sicherheitspolizei ist in die Regionen Innerschwyz und Ausserschwyz gegliedert. Sie bilden je eine Abteilung, welche von einem Polizeioffizier geführt
-wird.
-2
-Es werden Polizei- und Hauptposten unterhalten, die es der Öffentlichkeit
-erlauben, polizeiliche Dienstleistungen in Anspruch zu nehmen. Das Polizeikommando regelt die Postenöffnungszeiten.
-3
-Die Chefs der Polizeiregionen stellen die ständige Einsatzbereitschaft und
-Einsatzführung sowie den Informationsfluss in seinem Bereich sicher.
-4
-Sie führen über ihre Posten- und Hauptpostenchefs und sind direkt verantwortlich für die allgemeine Fahndung sowie die Umweltschutz- und Seepolizei.
-SRSZ 1.2.2005
-
-3
-
-520.111
-§ 16
-
-Aufgaben
-1. Allgemein
-
-Die Sicherheitspolizeiregionen sind insbesondere zuständig für:
-a) die sicherheits- und ordnungspolizeilichen Aufgaben;
-b) die kriminalpolizeilichen Aufgaben mit geringer Behandlungstiefe;
-c) die verkehrspolizeilichen Aufgaben;
-d) die verwaltungspolizeilichen Aufgaben;
-e) die Umweltschutz- und Seepolizeiaufgaben;
-f) die Transporte;
-g) die Assistenzdienste;
-h) weiteren Aufgaben, welche ihr zugewiesen werden.
-§ 17
 
 12
 
-2. Sicherheit und Ordnung
+Stabsabteilung
 
-Die sicherheitspolizeilichen Aufgaben umfassen im Wesentlichen:
-a) die Polizeipräsenz;
-b) die Prävention;
-c) die Abwicklung des Publikumsverkehrs auf den Polizeiposten;
-d) die Sicherstellung der regionalen Bereitschaft;
-e) die polizeilichen Erstinterventionen und Hilfeleistungen.
-§ 18
+Die Stabsabteilung erledigt die personellen, administrativen und finanziellen
+Belange der Kantonspolizei, besorgt die Aus- und Weiterbildung und bearbeitet
+die zugewiesenen Projekte und Planungen der Kantonspolizei.
+Abs. 2 wird aufgehoben.
+2
+
+520.111
+§ 10
 
 13
 
-3. Kriminalitätsbekämpfung
+Betrieb und Recht
 
-Die kriminalpolizeilichen Aufgaben mit geringer Behandlungstiefe umfassen im
-Wesentlichen:
-a) die kriminalpolizeilichen Kontrollen;
-b) die Sicherung von Spuren;
-c) die Aufnahme von Tatbeständen;
-d) die allgemeine Fahndung nach Personen und Sachen, insbesondere Fahrzeugen;
-e) die alarmmässige Fahndung.
-§ 19
+Die Abteilung Betrieb und Recht stellt die rechtliche Beratung und Führungsunterstützung des Polizeikommandos sicher und bearbeitet die zugewiesenen
+Geschäfte.
+§ 11
 
 14
 
-4. Verkehr
+Kommandoabteilung
 
-Die verkehrspolizeilichen Aufgaben umfassen im Wesentlichen:
-a) die Überwachung des rollenden Verkehrs;
-b) die Kontrolle des ruhenden Verkehrs;
-c) die verkehrspolizeilichen Kontrollen;
-d) die Unfallverhütung und Verkehrserziehung;
-e) die besonderen Verkehrsleitmassnahmen.
-§ 20
+Die Kommandoabteilung betreibt die rückwärtigen Dienste der Kantonspolizei,
+insbesondere die Einsatzzentrale sowie die technische und logistische Unterstützung.
+§ 12
 
 15
 
-5. Verwaltung
+Einsatzzentrale
 
-Die Sicherheitspolizei erledigt die ihr zugewiesenen verwaltungspolizeilichen
-Aufgaben wie die Amts- und Vollzugshilfe zu Gunsten der Gemeinden und Bezirke, die Abgabe von Bewilligungen, den Einzug von Kontrollschildern und dergleichen.
-4
-
-520.111
-§ 21
-
-16
-
-6. Umweltschutz- und Seepolizei
-
-Die umweltschutz- und seepolizeilichen Aufgaben umfassen im Wesentlichen:
-a) die Verfolgung von Widerhandlungen gegen die Vorschriften betreffend die
-Gewässer und die Umwelt;
-b) die Kontrolle von Deponien und Ablagerungen;
-c) die Kontrolle von Zelt- und Campingplätzen;
-d) die Überwachung der Einhaltung der Vorschriften auf dem Wasser;
-e) die Kontrolle geschützter Gebiete des Natur- und Landschaftsschutzes.
-§ 22
+Die Einsatzzentrale der Kantonspolizei stellt durchgehend die Erreichbarkeit, das
+Alarm- und Aufgebotswesen, die Ersteinsatzleitung und die Information der
+Polizei sowie der kantonalen Rettungskräfte sicher, insbesondere in besonderen
+und ausserordentlichen Lagen.
+§§ 13 und 14
+§ 15
 
 17
 
-7. Transporte
+16
+
+Sicherheitspolizei
 
 1
 
-Die Sicherheitspolizei erledigt Transporte im Gefangenenwesen, soweit diese
-nicht durch Dritte ausgeführt werden.
-2
-Sie leistet bei Ausschaffungen und anderen Transporten Assistenzdienste.
-3
-Sie kann den schweizerischen Fluggesellschaften Sicherheitspersonal zur Verfügung stellen.
-§ 23
-
+Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1
 18
-
-8. Assistenzdienste
-
-Auf Ersuchen überwacht die Sicherheitspolizei Gerichtsverhandlungen und
-bewacht Gefangene im Zusammenhang mit Strafuntersuchungen und dem Gefängnis.
-
-G. Kriminalpolizei
-§ 24
-
-19
-
-Organisation
-
-1
-
-Die Kriminalpolizei besteht aus den Ermittlungsdiensten, dem Dienst Wirtschaftsdelikte, dem kriminaltechnischen Dienst und dem kriminalpolizeilichen
-Lagezentrum. Sie wird durch einen Polizeioffizier geführt.
+der Polizeiverordnung, soweit sie nicht einer anderen Abteilung zugewiesen
+sind.
 2
-Der Chef der Kriminalpolizei stellt die Führung seiner Abteilung sicher. Er ist
-verantwortlich für die ständige Einsatzbereitschaft, die Einsatzplanung und die
-Einsatzführung der Kriminalpolizei. Er stellt den Informationsfluss und die Koordination in seinem Bereiche sicher.
-3
-Er führt über seine Dienstchefs.
-§ 25
+Die Sicherheitspolizei unterhält Polizeiposten. Der Polizeikommandant regelt
+die Postenöffnungszeiten.
+§§ 16 bis 23
+§ 24
 
 20
 
-Aufgaben
+19
 
-1
+Kriminalpolizei
 
-Die Kriminalpolizei bearbeitet Fälle, welche auf Grund ihrer besonderen strafrechtlichen Relevanz, der Komplexität des Sachverhalts und besonderer Anforderungen in ihren Kompetenzbereich fallen.
-2
-Sie erledigt insbesondere folgende Aufgaben:
-a) die Tatbestandsaufnahmen in schweren Fällen;
-b) die Vorermittlung zur Klärung von Verdachtslagen und zur Aufdeckung von
-strafbaren Handlungen;
-c) die Ermittlung von Straftätern und die Sicherstellung von Deliktsgut;
-d) die Aufklärung von Sachverhalten;
-SRSZ 1.2.2005
-
-5
-
-520.111
-e)
-f)
-g)
-h)
-i)
-
-die Bewirtschaftung von kriminalpolizeilichen Daten;
-die Bearbeitung von Wirtschaftsstrafsachen;
-die Spurensicherung und Auswertung;
-die kriminaltechnischen Analysen;
-die Bearbeitung des Waffen- und Sprengstoffwesens.
-
-H. Sonderformationen
-§ 26
+Die Kriminalpolizei bearbeitet diejenigen Fälle, welche von besonderer strafrechtlicher Relevanz sind, deren Sachverhalt besonders komplex erscheint oder
+welche besondere Anforderungen an die Ermittlungstätigkeit stellen.
+§ 25
 
 21
 
-Organisation
+D. Sonderformationen 22
+§ 26
 
-Die Organisation und der Einsatz der Sonderformationen untersteht dem Polizeikommando. Der Pikettoffizier ist im Ereignisfall befugt, den Einsatz der Sonderformationen auszulösen.
-§ 27
+23
 
-Polizeihunde
+Aufgaben
 
-1
+Die Kantonspolizei unterhält für die Bewältigung von besonderen Aufgaben
+Sonderformationen, insbesondere für den Ordnungsdienst, den Einsatz von
+Polizeigrenadieren, von Polizeitauchern, von Polizeihunden und für die Tatbestandsaufnahme im alpinen Gelände.
+SRSZ 1.2.2008
 
-Die Polizeihundeführer unterstehen einem technischen Leiter. Er ist verantwortlich für die Einsatzfähigkeit der Polizeihunde und stellt deren Einsatzbereitschaft sicher.
-2
-Durch die Sonderformation Polizeihunde stellt die Kantonspolizei die Suche
-nach Personen, das Aufspüren von Sachen sowie den Schutz der Polizisten bei
-gefährlichen Einsätzen sicher.
-§ 28
-
-Polizeigrenadiere
-
-1
-
-Die Kantonspolizei unterhält eine Formation von Polizeigrenadieren, die auch
-im Rahmen des Konkordates über die polizeiliche Zusammenarbeit in der Zentralschweiz zum Einsatz kommt. Ihr steht ein technischer Leiter vor. Er ist verantwortlich für die dauernde Einsatzfähigkeit sowie Einsatzbereitschaft und
-plant die Einsätze seiner Gruppe.
-2
-Die Polizeigrenadiere bewältigen schwere Straftaten (Geiselnahmen und dergleichen), nehmen schwierige Interventionen vor und leisten den Personennahwie auch den Objektschutz in besonderen Fällen.
-§ 29
-
-Taucher
-
-1
-
-Die Kantonspolizei unterhält eine Formation von Polizeitauchern, die auch im
-Rahmen des Konkordates über die polizeiliche Zusammenarbeit in der Zentralschweiz zum Einsatz kommt. Sie wird von einem technischen Leiter geführt,
-welcher die dauernde Einsatzbereitschaft seiner Gruppe, in Zusammenarbeit mit
-den anderen Konkordatskantonen, sicherstellt.
-2
-Die Einsatzbereiche der Polizeitaucher umfassen die Unterwassersuche und die
-Hilfestellung bei anderen Unterwassertätigkeiten wie Bootsbergungen und dergleichen.
-§ 30
-
-Alpineinsatzgruppe
-
-Die Alpineinsatzgruppe ist zuständig für die gerichtspolizeilichen Tatbestandsaufnahmen im unwegsamen Gelände. Sie untersteht einem technischen Leiter,
-6
+3
 
 520.111
-der für ihre Einsatzfähigkeit und –bereitschaft verantwortlich zeichnet. Sie arbeitet eng mit den alpinen Rettungsorganisationen zusammen.
-§ 31
+§§ 27 bis 32
 
-Ordnungsdienst
+24
 
-1
-
-Die Kantonspolizei unterhält für den Ordnungsdienst ausgebildete Formationen, die auch im Rahmen des Konkordates über die polizeiliche Zusammenarbeit in der Zentralschweiz zum Einsatz kommen.
-2
-Die Aktivitäten im unfriedlichen Ordnungsdienst haben zum Ziel, bei Zusammenrottungen oder Ausschreitungen grösseren Ausmasses die unkontrollierte
-Begehung von Straftaten zu verhindern oder einzudämmen und Zusammenrottungen aufzulösen.
-§ 32
-
-Weitere Spezialisten
-
-Das Polizeikommando kann weitere Sonderformationen bilden, sofern dies die
-Erfüllung eines Auftrages bedingt.
-
-I. Besondere Dienste
+E. Nachrichtendienst und Staatsschutz 25
 § 33
 
-22
+26
 
-Nachrichtendienst
+Nachrichtendienstliche Tätigkeiten
 
-Die Polizei betreibt nachrichtendienstliche Tätigkeit. Sie hat als präventive
-Polizei mögliche Gesetzesverstösse frühzeitig zu erkennen und die Vorkehren zu
-deren Verhinderung zu treffen.
+Die Kantonspolizei betreibt nachrichtendienstliche Tätigkeiten. Sie hat als präventive Polizei mögliche Gesetzesverstösse frühzeitig zu erkennen und die Vorkehren zu deren Verhinderung zu treffen.
 § 34
+
+27
 
 Wahrung der inneren Sicherheit
 
-1
-
-Der Leiter Staatsschutz erfüllt die Aufgaben gemäss dem Bundesgesetz über
-23
-die Wahrung der inneren Sicherheit vom 21. März 1997. Ihm obliegt insbesondere, den politischen Extremismus frühzeitig zu erkennen und diesbezügliche
-Widerhandlungen zu verhindern oder aufzuklären.
-2
-Zur Wahrung der inneren Sicherheit leitet er mit der Bundesanwaltschaft die
-Ermittlungsverfahren bei Widerhandlungen gegen die Staatsschutzbestimmungen des Strafgesetzbuches und anderer eidgenössischer oder kantonaler Erlasse.
+Die Kantonspolizei erfüllt die Aufgaben des Staatsschutzes gemäss dem Bun28
+desgesetz über die Wahrung der inneren Sicherheit vom 21. März 1997.
 
 IV. Beförderungen und Dienstgrade
 
 A. Allgemeines
 § 35
 
-Gemeinsame Bestimmungen
+29
+
+Dienstgrade
 
 1
 
 Das Polizeikorps ist hierarchisch gegliedert. Für die Bezeichnung der Stufen
 werden Dienstgrade verwendet.
 2
-Dienstlich begründete Ausnahmen in der Beförderungs- bzw. Gradstruktur sind
-möglich.
-SRSZ 1.2.2005
-
-7
-
-520.111
+Es bestehen persönliche Dienstgrade und Funktionsdienstgrade.
 
 B. Persönliche Dienstgrade
 § 36
+
+30
 
 Bedeutung
 
 1
 
-Der persönliche Dienstgrad ist Ausdruck der persönlichen Erfahrung als Polizist
-und widerspiegelt die tadellose Ausführung des Polizeidienstes sowie die Fähigkeit, den entsprechenden Grad zu bekleiden.
+Der persönliche Dienstgrad ist Ausdruck der Erfahrung als Angehöriger des
+Polizeikorps und widerspiegelt die gute Ausführung des Polizeidienstes.
 2
-Es besteht kein Anspruch auf Beförderung. Wer die für die vorgesehene Beförderung geforderte Arbeitsleistung nicht erbringt, kann mit der Beförderung zurückgestellt werden.
-3
 Der Departementsvorsteher befördert auf Antrag des Polizeikommandanten die
 Angehörigen des Polizeikorps innerhalb der persönlichen Dienstgrade.
 § 37
+1
+
+31
 
 Beförderungsregeln
-
-1
 
 Während der Ausbildung stehen die Mitarbeiter im Rang eines Polizeianwärtes.
 Das Ausbildungsjahr gilt als erstes Dienstjahr.
@@ -505,61 +294,70 @@ Das Ausbildungsjahr gilt als erstes Dienstjahr.
 Nach Abschluss der Polizeiausbildung wird der Polizeianwärter vereidigt und
 erhält den Dienstgrad eines Polizisten.
 3
-Unter der Voraussetzung einer guten Arbeitsleistung können danach folgende
-Beförderungen vorgenommen werden:
-a) Polizisten nach mindestens sechs Dienstjahren in den Grad eines Polizeigefreiten;
-b) Gefreite nach mindestens sechs Dienstjahren in den Grad eines Polizeikorporals;
-c) Korporale nach mindestens sechs Dienstjahren in den Grad eines Polizeiwachtmeisters.
+Unter der Voraussetzung einer guten Arbeitsleistung können die weiteren Beförderungen in den Rang eines Polizeigefreiten, eines Polizeikorporals und eines
+Polizeiwachtmeisters vorgenommen werden.
+4
+Der Beförderungsrhythmus wird vom Polizeikommandanten festgelegt und
+bedarf der Genehmigung durch den Departementsvorsteher.
+5
+Es besteht kein Anspruch auf Beförderung.
+4
+
+520.111
 
 C. Funktionsdienstgrade
 § 38
+
+32
 
 Bedeutung
 
 1
 
-Die Funktionsdienstgrade werden mit Übernahme einer Funktion verliehen und
-sind nicht an Dienstalter oder persönlichen Grade geknüpft.
+Die Funktionsdienstgrade werden mit der Übernahme einer Führungsfunktion
+verliehen.
 2
-Wer in eine Funktion gemäss § 39 f. gewählt wird, bekleidet einen Funktionsdienstgrad. Dieser ist Ausdruck für die übernommene Führungsverantwortung
-oder die Fähigkeit, einen speziellen Bereich zu leiten. Der Funktionsdienstgrad
-wird nur während der Ausübung der entsprechenden Funktion verliehen.
+Funktionsdienstgrade sind nicht an Dienstalter oder persönlichen Grad geknüpft. Der Grad wird nur für die Zeitdauer der Ausübung der entsprechenden
+Funktion verliehen.
+
 § 39
+
+33
+
+Offiziere und Offiziersstellvertreter
+
 1
 
-24
-
-Offiziere
-
 Der Polizeikommandant bekleidet den Grad eines Majors oder Oberstleutnants.
-Der Stellvertreter des Polizeikommandanten steht im Grade eines Hauptmanns.
+Der Stellvertreter des Polizeikommandanten steht im Grade eines Hauptmanns
+oder Majors.
 3
-Die Abteilungen werden durch einen Offizier im Grade eines Leutnants, Oberleutnants oder Hauptmanns geführt.
+Die Abteilungen werden durch einen Offizier im Grade eines Oberleutnants
+oder Hauptmanns geführt.
+4
+Die Stellvertreter der Abteilungsleiter bekleiden den Dienstgrad eines Höheren
+Unteroffiziers oder eines Leutnants.
 2
 
-8
-
-520.111
 § 40
 
-25
+34
 
 Unteroffiziere
 
-Es werden folgende Funktionsdienstgrade verliehen:
-a) an Unteroffiziere, welche Stellvertreter eines Offiziers sind, und an den
-Leiter Information der Grad eines Adjutanten;
-b) an Dienst- und Hauptpostenchefs der Grad eines Feldweibels;
-c) an Stellvertreter der Dienst- und Hauptpostenchefs, an Postenchefs, und an
-den Leiter Aus- und Weiterbildung sowie an den Leiter Strafregister der Grad
-eines Wachtmeisters mit besonderen Aufgaben.
+Die weiteren Funktionen, welche zu einem Funktionsdienstgrad berechtigen, und
+die Dienstgrade werden vom Polizeikommandanten festgelegt und bedürfen der
+Genehmigung durch den Departementsvorsteher.
+
 § 41
 
 Polizeiliche Hilfskräfte
 
 Die polizeilichen Hilfskräfte bekleiden keinen Dienstgrad, sondern tragen die
 Funktionsbezeichnung Hilfspolizist.
+
 V. Rechte der Angehörigen des Polizeikorps
+
 § 42
 
 Dienstbeschwerde
@@ -574,6 +372,11 @@ Dienstbeschwerden gegen den Polizeikommandanten sind an den Departementsvorstehe
 3
 Der Polizeikommandant bzw. der Departementsvorsteher klärt den Sachverhalt
 ab und hört den Betroffenen an. Er verfügt allenfalls die erforderlichen Massnahmen.
+SRSZ 1.2.2008
+
+5
+
+520.111
 § 43
 
 Rechtsschutz
@@ -588,33 +391,36 @@ Im Falle einer strafrechtlichen Verurteilung entscheidet der Regierungsrat über
 eine allfällige Beschränkung des Anspruchs auf unentgeltlichen Rechtsschutz.
 § 44
 
+35
+
 Psychologische Betreuung
 
 Der Regierungsrat gewährt den Angehörigen des Polizeikorps in begründeten
-Fällen auf Antrag des Polizeikommandos unentgeltlich psychologische Betreuung.
+Fällen unentgeltlich psychologische Betreuung.
 § 45
+
+36
 
 Polizeisport
 
-Das Polizeikommando kann Angehörigen des Polizeikorps jährlich maximal zwei
-Arbeitstage für Polizeisport- und Schiessanlässe bewilligen.
-SRSZ 1.2.2005
+Der Polizeikommandant kann Angehörigen des Polizeikorps jährlich maximal
+zwei Arbeitstage für Polizeisport- und Schiessanlässe bewilligen.
 
-9
-
-520.111
 VI. Pflichten der Angehörigen des Polizeikorps
 § 46
+
+37
 
 Dienstauffassung, Disziplin
 
 1
 
 Die Angehörigen des Polizeikorps identifizieren sich in hohem Masse mit ihren
-Aufgaben im Allgemeinen und der Auftragserfüllung im Besonderen.
+Aufgaben im Allgemeinen und der Auftragserfüllung im Besonderen. Sie halten
+sich in Dienstsachen an den Dienstweg.
 2
-Sie haben den Befehlen ihrer Vorgesetzten Folge zu leisten. Wenn es Auftrag
-und Lage zulassen, können sie in die Entscheidfindung einbezogen werden.
+Die Angehörigen des Polizeikorps haben den Befehlen ihrer Vorgesetzten Folge
+zu leisten. Wenn es Auftrag und Lage zulassen, können sie in die Entscheidfindung einbezogen werden.
 3
 Stellt ein Angehöriger des Polizeikorps während der Dienstzeit die Begehung
 eines Verbrechens oder Vergehens fest, ist er, wo es die Umstände erlauben,
@@ -623,18 +429,21 @@ verpflichtet, polizeilich zu handeln.
 Wird durch einen Angehörigen des Polizeikorps ausserhalb der Dienstzeit ein
 Verbrechen oder schweres Vergehen festgestellt, so ist er gehalten, dessen Ahndung in die Wege zu leiten.
 § 47
+1
+
+38
 
 Auftreten, Haltung, Erscheinungsbild
-
-1
 
 Die Angehörigen des Polizeikorps haben ihren Dienst im Auftreten und Verhalten untadelig zu verrichten.
 2
 Im Kontakt mit der Bevölkerung sind sie höflich, hilfsbereit und bestimmt. Sie
 stellen sich mit Namen vor, sofern nicht polizeiliche Gründe dagegen sprechen.
 3
-Sie vermeiden jedes Verhalten, das ihrem persönlichen Ruf sowie dem Ansehen
-und der Glaubwürdigkeit des Polizeikorps schadet.
+Sie vermeiden jedes Verhalten, das ihrem persönlichen Ruf sowie dem Ansehen und der Glaubwürdigkeit der Kantonspolizei schadet.
+6
+
+520.111
 § 48
 
 Unbefangenheit
@@ -644,10 +453,12 @@ erscheinen lassen, meldet er dies dem Vorgesetzten, der über den Ausstand
 entscheidet.
 § 49
 
+39
+
 Kommandierung
 
-Die Angehörigen des Polizeikorps sind verpflichtet, bis zu einer Dauer von maximal zwei Jahren eine polizeiliche Funktion kommandiert auszuführen, sofern
-dies betrieblich notwendig ist.
+Die Angehörigen des Polizeikorps sind verpflichtet, eine polizeiliche Funktion
+kommandiert auszuführen, sofern dies betrieblich notwendig ist.
 § 50
 
 Wohnsitz
@@ -656,15 +467,15 @@ Die Angehörigen des Polizeikorps unterliegen der Wohnsitzpflicht innerhalb des
 Dienstkreises. Der Polizeikommandant kann begründete Ausnahmen bewilligen.
 § 51
 
+40
+
 Dienstzeiten
 
-Die Arbeitszeiten richten sich nach dem Dienstplan und sind auf die besonderen
-Umstände der Auftragserfüllung ausgerichtet. Soweit erforderlich haben die
+Die Arbeitszeiten richten sich nach dem Dienstplan oder sind auf die besonderen Umstände der Auftragserfüllung ausgerichtet. Soweit erforderlich haben die
 Angehörigen des Polizeikorps an Wochenenden, zeitverschoben und unregelmässig Dienst zu leisten.
-10
-
-520.111
 § 52
+
+41
 
 Erreichbarkeit und Verfügbarkeit
 
@@ -672,9 +483,11 @@ Erreichbarkeit und Verfügbarkeit
 
 Während der Arbeitszeit und im Pikettdienst ist die Erreichbarkeit und Verfügbarkeit dauernd sicherzustellen.
 2
-Im Notfall wird eine entsprechende Verfügbarkeit auch in der dienstfreien Zeit
+Bei besonderem Bedarf wird eine Verfügbarkeit auch in der dienstfreien Zeit
 erwartet.
 § 53
+
+42
 
 Besondere und ausserordentliche Lagen
 
@@ -682,11 +495,10 @@ Besondere und ausserordentliche Lagen
 
 Besondere und ausserordentliche Lagen wie Naturkatastrophen, ausgedehnte
 Streiks, Unruhen, kriegerische Ereignisse, heben die Bestimmungen betreffend
-Ferien, Urlaub und dienstfreie Tage vorübergehend auf. Der Vorsteher des Militär- und Polizeidepartementes erlässt auf Antrag des Polizeikommandanten
-besondere Weisungen.
+Ferien, Urlaub und dienstfreie Tage vorübergehend auf.
 2
 Sämtliche dienstfreien Angehörigen des Polizeikorps haben unverzüglich und
-ohne besondere Aufforderung an ihren Arbeitsort zurückzukehren und die Anordnungen des Polizeikommandos zu vollziehen.
+ohne besondere Aufforderung an ihren Arbeitsort zurückzukehren und die Anordnungen des Polizeikommandanten zu vollziehen.
 § 54
 
 Streikverbot
@@ -694,24 +506,34 @@ Streikverbot
 Die Angehörigen des Polizeikorps dürfen nicht streiken.
 § 55
 
+43
+
 Physisches Leistungsvermögen
 
 1
 
 Die Angehörigen des Polizeikorps sind verpflichtet, eigenverantwortlich ein der
 Funktion entsprechendes physisches Leistungsvermögen zu erhalten.
+
+SRSZ 1.2.2008
+
+7
+
+520.111
 2
-Das Polizeikommando überprüft periodisch das physische Leistungsvermögen.
+
+Der Polizeikommandant überprüft periodisch das physische Leistungsvermögen.
 § 56
+
+44
 
 Schiessfertigkeit
 
 1
 
-Jeder bewaffnete Angehörige des Polizeikorps hat mit der persönlichen Dienstwaffe das obligatorische Bundesprogramm und das Feldschiessen sowie die vom
-Polizeikommando befohlenen Schiessen zu absolvieren.
+Jeder bewaffnete Angehörige des Polizeikorps hat mit der persönlichen Dienstwaffe eine gute Schiessfertigkeit zu erreichen und zu erhalten.
 2
-Die Korpsangehörigen haben ein ausreichendes Schiessergebnis zu erzielen.
+Der Polizeikommandant regelt die Schiesspflicht der Angehörigen des Polizeikorps.
 
 VII. Dienstvorschriften
 § 57
@@ -725,11 +547,6 @@ vorzuweisen. Wer in ziviler Kleidung handelt, hat sich unaufgefordert auszuweise
 2
 Werden Amtshandlungen auf Grund von behördlichen Anordnungen vorgenommen, ist dem Betroffenen der Inhalt des Schriftstückes in der Regel bekannt
 zu geben.
-SRSZ 1.2.2005
-
-11
-
-520.111
 § 58
 
 Dokumentationspflicht
@@ -742,61 +559,62 @@ Stellen und Behörden in der Regel schriftlich zu rapportieren.
 Sie werden in der Regel in Form von Anzeigen und Berichten oder als Ordnungsbussen dokumentiert.
 § 59
 
-Einzug von Geld
-
-1
-
-Der Einzug von Geldbeträgen ist mittels Quittung zu bestätigen.
-Eingezogene Gelder sind, sobald es die Umstände erlauben, abzuliefern.
-3
-Die Kassenstellen unterliegen der Buchhaltungspflicht. Die Belege sind während zehn Jahren aufzubewahren.
-2
+45
 
 § 60
 
+46
+
 Ausserkantonale Unterstützungseinsätze
 
-Unterstützungseinsätze zu Gunsten eines anderen Kantons bedürfen der Bewilligung des Vorstehers des Militär- und Polizeidepartementes. Bei Dringlichkeit
-kann der Polizeikommandant oder dessen Stellvertreter einen ausserkantonalen
-Einsatz von höchstens drei Tagen Dauer bewilligen.
+Unterstützungseinsätze zugunsten eines anderen Kantons bedürfen der Bewilligung des Departementsvorstehers. Bei Dringlichkeit kann der Polizeikommandant oder dessen Stellvertreter einen ausserkantonalen Einsatz von höchstens
+drei Tagen Dauer bewilligen.
 § 61
+
+47
 
 Ausserkantonale Handlungen
 
-Die Polizei kann bei Unterstützungseinsätzen im Sinne von § 60 polizeiliche
-Handlungen in einem Drittkanton vornehmen, sowie dann, wenn:
+Die Kantonspolizei kann polizeiliche Handlungen in einem Drittkanton vornehmen, wenn:
 a) ein Fall der Nacheile vorliegt;
-b) die ausserkantonale Behörde sie bewilligt hat;
+b) eine ausserkantonale Behörde darum ersucht oder sie bewilligt hat;
 c) eine andere rechtliche Grundlage dazu besteht.
 § 62
+1
+
+48
 
 Erhebungen im und vom Ausland
 
-1
+Erhebungen im Ausland bedürfen der Zustimmung des Polizeikommandanten
+sowie der zuständigen ausländischen Behörde.
 
-Erhebungen im Ausland bedürfen der Zustimmung des Polizeikommandos sowie der zuständigen ausländischen Behörde.
+8
+
+520.111
 2
+
 Eine Bewilligung der Staatsanwaltschaft ist notwendig, wenn ausländische
 Untersuchungsrichter oder in deren Auftrag ausländische Polizisten auf Kantonsgebiet tätig werden.
 3
 Der Staatsanwalt orientiert die Polizei, wenn ausländische Untersuchungsrichter oder Polizisten in seinem Auftrag auf Kantonsgebiet tätig werden.
 
-VIII. Rekrutierung
+VIII. Rekrutierung und Ausbildung
 § 63
-1
 
-26
+50
+
+49
 
 Berufsanforderungen
+
+1
 
 Bewerbungen für die Zulassung zur Polizeischule sind schriftlich an das Polizeikommando zu richten. Die Bewerber müssen folgende Anforderungen erfüllen:
 a) Schweizer Bürgerrecht oder in der Schweiz assimilierter Ausländer,
 b) abgeschlossene Berufsausbildung oder gleichwertige Ausbildung,
 c) guter Leumund,
 d) Alter zwischen 22 und 33 Jahren,
-12
-
-520.111
 e) physische und psychische Eignung,
 f) Führerausweis der Kategorie B.
 2
@@ -821,7 +639,7 @@ Bürgers zu achten und zu schützen, über dienstliche Verrichtungen und Wahrneh
 erfüllen."
 § 66
 
-27
+51
 
 Austritt
 
@@ -834,41 +652,51 @@ drei Jahre Polizeidienst verrichtet haben.
 2
 Während der Ausbildungszeit austretende Polizeianwärter haben dem Kanton
 in der Regel den Aufwand für die Polizeischule anteilsmässig zurückzuerstatten.
+
+SRSZ 1.2.2008
+
+9
+
+520.111
 IX. Bekleidung, Bewaffnung und Ausrüstung
 § 67
 
+52
+
 Ausrüstung
 
-Das Polizeikommando rüstet die Korpsangehörigen zeit- und anforderungsgemäss aus und bestimmt, welche Dienste uniformiert zu leisten sind.
+Der Polizeikommandant rüstet die Angehörigen des Polizeikorps zeit- und anforderungsgemäss aus und bestimmt, welche Dienste uniformiert zu leisten sind.
 § 68
+
+53
 
 Waffentragpflicht
 
-Der Polizeidienst ist grundsätzlich bewaffnet zu leisten. Ausnahmen wie beispielsweise bei den Hilfspolizisten sind möglich.
+Der Polizeidienst ist grundsätzlich bewaffnet zu leisten.
 § 69
 
 Pflege
 
 Die Angehörigen des Polizeikorps sind für die einwandfreie Pflege der Uniform,
 Schusswaffe und Ausrüstung selber verantwortlich.
-
-SRSZ 1.2.2005
-
-13
-
-520.111
 § 70
+
+54
 
 Schäden
 
 Schäden und Mängel an Uniformen, Fahrzeugen oder Ausrüstungsgegenständen
-sind dem Polizeikommando unverzüglich zu melden. Änderungen oder Reparaturen gehen grundsätzlich zu Lasten des Staates. Für Beschädigungen an Uniformen, Fahrzeugen oder Ausrüstungsgegenständen, die der Korpsangehörige vorsätzlich oder grobfahrlässig verursacht hat, ist er ersatzpflichtig.
+sind dem Polizeikommando unverzüglich zu melden. Änderungen oder Reparaturen gehen zulasten des Staates. Für Beschädigungen an Uniformen, Fahrzeugen
+oder Ausrüstungsgegenständen, die der Angehörige des Polizeikorps vorsätzlich
+oder grobfahrlässig verursacht hat, ist er ersatzpflichtig.
 § 71
+
+55
 
 Ersatz
 
-Uniformstücke und Ausrüstungsgegenstände werden bei Bedarf ersetzt. Veranlasst ein Mitarbeiter einen ausserordentlichen Ersatz, hat er sich nach Massgabe
-des Polizeikommandos an den Kosten zu beteiligen.
+Uniformstücke und Ausrüstungsgegenstände werden bei Bedarf ersetzt. Veranlasst ein Angehöriger des Polizeikorps einen ausserordentlichen Ersatz, hat er
+sich nach Massgabe des Polizeikommandanten an den Kosten zu beteiligen.
 X. Beschwerden gegen Angehörige des Polizeikorps
 § 72
 
@@ -882,14 +710,20 @@ schriftlich einzureichen.
 Der Polizeikommandant oder ein von ihm bestimmter Polizeioffizer nimmt die
 Beschwerde entgegen und ordnet die notwendigen Massnahmen zu deren Behandlung an. Der Betroffene ist dazu anzuhören.
 § 73
+1
+
+56
 
 Erledigung
 
-1
-
-Der Polizeikommandant fordert vom betroffenen Mitarbeiter eine Stellungnahme ein und entscheidet, ob eine fehlbare Handlung vorliegt, und ob sie allenfalls mit einem Verweis geahndet oder strafrechtlich verfolgt werden muss.
+Der Polizeikommandant fordert vom Betroffenen eine Stellungnahme ein und
+entscheidet, ob eine fehlbare Handlung vorliegt, und ob sie allenfalls mit einem
+Verweis geahndet oder strafrechtlich verfolgt werden muss.
 2
 Über das Ergebnis gibt er dem Beschwerdeführer Auskunft.
+10
+
+520.111
 XI. Übergangs- und Schlussbestimmungen
 § 74
 
@@ -898,88 +732,152 @@ Bisherige Dienstgrade
 Dienstgrade, die nach bisherigem Recht erworben wurden, bleiben bestehen.
 § 75
 
+57
+
 Dienstbefehle
 
-Das Polizeikommando regelt die Einzelheiten in Dienstbefehlen.
+Der Polizeikommandant regelt die Einzelheiten in Dienstbefehlen.
 § 76
 
 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizei28
+Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizei58
 korps vom 8. Juni 1963 aufgehoben.
-14
 
-520.111
 § 77
 
 Inkrafttreten
 
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001
-29
+59
 in Kraft.
 1
 
-Abl 2001 143 mit Änderungen vom 14. Oktober 2003 (Abl 2003 1666) und vom 24. August
-2004 (Abl 2004 1498).
+GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS
+20-581) und vom 21. August 2007 (GS 21-140).
 2
 SRSZ 520.110.
 3
-Neu eingefügt am 24. August 2004.
+Bst. a in der Fassung vom 21. August 2007.
 4
-Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
 5
-Fassung vom 24. August 2004.
+Abs. 3 in der Fassung vom 21. August 2007.
 6
-Neu eingefügt am 24. August 2004.
+Überschrift und Abs. 1 in der Fassung vom 21. August 2007.
 7
-Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
 8
-Fassung vom 24. August 2004.
+Abs. 1 in der Fassung vom 21. August 2007.
 9
-Fassung vom 24. August 2004; bisheriger Abs. 2 aufgehoben.
+Fassung vom 21. August 2007.
 10
-Fassung vom 24. August 2004, bisherige Abs. 2 und 3 aufgehoben.
+Abs. 3 in der Fassung vom 21. August 2007.
 11
-Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
 12
-Überschrift in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007; bisheriger Abs. 2 aufgehoben.
 13
-Überschrift in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007; bisheriger Abs. 2 aufgehoben.
 14
-Überschrift in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
 15
-Überschrift in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
 16
-Überschrift in der Fassung vom 24. August 2004.
+Aufgehoben am 21. August 2007.
 17
-Überschrift in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007; bisherige Abs. 3 und 4 aufgehoben.
 18
-Überschrift in der Fassung vom 24. August 2004.
+SRSZ 520.110.
 19
-Fassung vom 24. August 2004.
+Aufgehoben am 21. August 2007.
 20
-Abs. 2 Bst. i neu eingefügt am 24. August 2004.
+Fassung vom 21. August 2007; bisherige Abs. 2 und 3 aufgehoben.
 21
-Fassung vom 24. August 2004.
+Aufgehoben am 21. August 2007.
 22
-Fassung vom 24. August 2004.
+Fassung vom 21. August 2007; bisherige Abschnittstitel D bis G aufgehoben.
 23
-SR 120.
+Fassung vom 21. August 2007.
 24
-Abs. 3 in der Fassung vom 24. August 2004.
+Aufgehoben am 21. August 2007.
 25
-Bst. a und c in der Fassung vom 24. August 2004.
+Fassung vom 21. August 2007.
+SRSZ 1.2.2008
+
+11
+
+520.111
 26
-Abs. 1 Bst. d in der Fassung vom 24. August 2004.
-27
-Abs. 2 neu eingefügt am 14. Oktober 2003.
+
+Fassung vom 21. August 2007.
+Fassung vom 21. August 2007; bisheriger Abs. 2 aufgehoben.
 28
-GS 4-731.
+SR 120.
 29
+Überschrift und Abs. 2 in der Fassung vom 21. August 2007.
+30
+Fassung vom 21. August 2007; bisheriger Abs. 3 aufgehoben.
+31
+Abs. 3, 4 (neu) und 5 (neu) in der Fassung vom 21. August 2007.
+32
+Fassung vom 21. August 2007.
+33
+Abs. 2, 3 und 4 (neu) in der Fassung vom 21. August 2007.
+34
+Fassung vom 21. August 2007.
+35
+Fassung vom 21. August 2007.
+36
+Fassung vom 21. August 2007.
+37
+Abs. 1 und 2 in der Fassung vom 21. August 2007.
+38
+Abs. 3 in der Fassung vom 21. August 2007.
+39
+Fassung vom 21. August 2007.
+40
+Fassung vom 21. August 2007.
+41
+Abs. 2 in der Fassung vom 21. August 2007.
+42
+Fassung vom 21. August 2007.
+43
+Abs. 2 in der Fassung vom 21. August 2007.
+44
+Fassung vom 21. August 2007.
+45
+Aufgehoben am 21. August 2007.
+46
+Fassung vom 21. August 2007.
+47
+Fassung vom 21. August 2007.
+48
+Abs. 1 in der Fassung vom 21. August 2007.
+49
+Fassung vom 21. August 2007.
+50
+Abs. 1 Bst. d in der Fassung vom 24. August 2004.
+51
+Abs. 2 neu eingefügt am 14. Oktober 2003.
+52
+Fassung vom 21. August 2007.
+53
+Fassung vom 21. August 2007.
+54
+Fassung vom 21. August 2007.
+55
+Fassung vom 21. August 2007.
+56
+Abs. 1 in der Fassung vom 21. August 2007.
+57
+Fassung vom 21. August 2007.
+58
+GS 4-731.
+59
 Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten; Änderungen vom 14. Oktober 2003 am
-1. April 2004 (Abl 2003 1666) und vom 24. Augusts 2004 am 1. September 2004 (Abl 2004
-1499).
+1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499)
+und vom 21. August 2007 am 1. September 2007 (Abl 2007 1568).
+27
 
-SRSZ 1.2.2005
-
-15
+12
