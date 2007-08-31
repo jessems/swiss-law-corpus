@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "801.100"
 title: "Legge sulla promozione della salute e il coordinamento sanitario"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114757/it"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/114762/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21083"
 format: "pdf"
 ---
@@ -729,15 +729,32 @@ Art. 46
 cantonale; essi godono delle stesse facilitazioni previste per il servizio cantonale purché le prestazioni date
 corrispondano a quelle previste dalla legge e dai regolamenti di applicazione.
 2I Comuni e i Consorzi devono nominare con pubblico concorso i medici dentisti scolastici.
-Partecipazione dei Comuni e delle famiglie
-1I Comuni partecipano, secondo la loro forza ﬁnanziaria, nella misura minima del 20 e massima
-Art. 47
-del 70% alle spese per le visite e le prestazioni dei medici scolastici e per il servizio dentario scolastico.
-2La ripartizione dell’onere a carico dei Comuni è fatta tenendo conto della popolazione scolastica e, per
-quanto attiene al servizio dentario, degli allievi curati domiciliati in ogni singolo Comune.
-3I Comuni possono, sulla quota di partecipazione comunale al servizio dentario scolastico, fare partecipare
-le famiglie degli allievi curati in misura proporzionale al reddito imponibile. La tavola di partecipazione delle
-famiglie deve essere approvata dal Dipartimento.
+Finanziamento medicina scolastica51)
+1
+Art. 4752)
+I Comuni partecipano, secondo la loro forza ﬁnanziaria, nella misura minima del 20% e
+massima del 70% alle spese per le visite e le prestazioni dei medici scolastici.
+2
+La ripartizione dell’onere a carico dei Comuni è fatta tenendo conto della popolazione scolastica .
+Finanziamento servizio dentario scolastico
+1
+Art. 47a53) Le prestazioni di prevenzione e di cura ad opera del servizio dentario scolastico sono fatturate
+secondo tariffe agevolate stipulate tra il Consiglio di Stato e l’Ordine dei medici dentisti del Cantone Ticino.
+2
+Il Cantone si assume i costi delle prestazioni di prevenzione eseguite dai medici dentisti scolastici.
+3
+I Comuni partecipano ai costi delle prestazioni di prevenzione secondo la loro forza ﬁnanziaria, in base alla
+legge sulla perequazione finanziaria.
+4
+La ripartizione dell’onere a carico dei Comuni è fatta tenendo conto degli allievi curati domiciliati in ogni
+singolo Comune.
+5
+Il Cantone anticipa i costi delle prestazioni di cura dentaria, che recupererà poi integralmente dai Comuni.
+6
+Le famiglie possono essere chiamate dai Comuni ad assumere i costi per le cure dentarie. In questo caso,
+i nuclei familiari a reddito modesto hanno il diritto di ottenere un contributo dai Comuni alle spese di cura in
+misura proporzionale al reddito imponibile; il Consiglio di Stato elabora, a titolo indicativo, una tavola dei
+contributi.
 D. Malattie di rilevanza sociale, di larga diffusione, tossicodipendenze
 e comportamenti pericolosi per la salute
 Nozione
@@ -754,7 +771,7 @@ le aﬀezioni conseguenti alla modiﬁca della struttura della popolazione, segn
 all’invecchiamento.
 Provvedimenti
 1
-Art. 4951)
+Art. 4954)
 Lo Stato promuove, collaborando con ordini e associazioni degli operatori sanitari, nonché
 con altri enti, associazioni o persone interessate, la lotta contro le malattie di rilevanza sociale o di larga
 diﬀusione, le tossicomanie e i comportamenti pericolosi per la salute tramite l’educazione sanitaria della
@@ -763,40 +780,40 @@ popolazione in generale e dei gruppi sottoposti a rischi particolari.
 Su proposta del Dipartimento il Consiglio di Stato può sostenere e partecipare all’attività di enti e
 associazioni di diritto pubblico e privato che si occupano di prevenzione e riabilitazione nel campo delle
 malattie sociali di larga diffusione, delle tossicomanie e dei comportamenti pericolosi per la salute.
+
 3Il Consiglio di Stato può parimenti attuare, su proposta del Dipartimento, azioni di proﬁlassi per la diagnosi
+
 precoce delle affezioni curabili limitatamente ai gruppi a rischio e nel rispetto delle libertà individuali.
 4Il Consiglio di Stato può adottare, su proposta del Dipartimento, misure e provvedimenti atti a prevenire gli
 infortuni e a salvaguardare l’incolumità pubblica. Essi devono essere conformi al principio della
 proporzionalità. È riservato il diritto federale e speciale.
-Altre misure52)
+Altre misure55)
 1Il Consiglio di Stato può imporre restrizioni e divieti, oltre a quelli previsti dagli articoli 49 e
 Art. 50
 seguenti della legge, alla pubblicità, al consumo e alla vendita di bevande alcoliche, tabacco, agenti
 terapeutici e altre sostanze che creano dipendenza nel rispetto delle disposizioni costituzionali e della
 legislazione federale, intercantonale e cantonale.
-
 2È riservato l’articolo 93 cpv. 3 di questa legge.
-
 Consumo di bevande alcoliche
 1Nei commerci, nei negozi e negli esercizi pubblici del Cantone è vietata la vendita e il consumo
 Art. 51
 di bevande alcoliche ai minori di 18 anni.
-2...53)
+2...56)
 Consumo di tabacco e altre sostanze
 a) generalità
 1
-Art. 5254)
+Art. 5257)
 È considerato atto dannoso alla salute imporre l’aspirazione del fumo della combustione del
 tabacco o di altre sostanze a un non fumatore in luogo chiuso di uso pubblico o collettivo.
 b) informazione
 2
 Il Consiglio di Stato, nel rispetto delle libertà individuali, promuove l’informazione alla popolazione sugli
 effetti nocivi del fumo attivo e passivo
-c) divieti e obblighi55)
+c) divieti e obblighi58)
 3
 Il Consiglio di Stato stabilisce per regolamento i luoghi e gli spazi pubblici e di uso pubblico o collettivo ove
 è vietato fumare.
-4 56)
+4 59)
 …
 5
 Esso disciplina le modalità di vendita dei prodotti di tabacco ai minori di 18 anni.
@@ -808,12 +825,12 @@ Vigilanza
 1L’esercizio nel Cantone di un’attività sanitaria è sottoposto a vigilanza.
 Art. 53
 2
-Il Consiglio di Stato disciplina per regolamento l’attività degli operatori sanitari previsti dall’art. 54. 57)
+Il Consiglio di Stato disciplina per regolamento l’attività degli operatori sanitari previsti dall’art. 54. 60)
 3Il Consiglio di Stato può parimenti proteggere e riconoscere i diplomi e i titoli degli operatori sanitari previsti
 dall’art. 62.
 Operatori sanitari
 1
-Art. 5458)
+Art. 5461)
 Sono operatori sanitari secondo questa legge le persone qualificate nelle professioni di:
 a)
 formazione universitaria: medico, medico dentista, medico veterinario, farmacista, assistente
@@ -834,6 +851,7 @@ Art. 55
 2Per l’esercizio dipendente delle professioni previste dalla lettera b) dell’art . 54 sono applicabili le
 disposizioni dell’art. 58.
 3Sono riservate le norme particolari previste per gli operatori di cui agli art . 62 e 63.
+
 b) requisiti
 1
 Art. 56
@@ -841,13 +859,12 @@ L’autorizzazione è concessa alle persone che:
 a) sono titolari di un diploma, di un attestato o di un certiﬁcato di un istituto universitario o di una scuola
 svizzeri riconosciuti o di altri titoli dichiarati equipollenti;
 b) godono di buona reputazione;
-c) possiedono i requisiti psichici e fisici necessari all’esercizio della professione. 59)
+c) possiedono i requisiti psichici e fisici necessari all’esercizio della professione. 62)
 2Per i medici, i medici dentisti, i medici veterinari, i farmacisti e gli assistenti farmacisti il diploma
 riconosciuto è quello federale. L’attestato che certiﬁca il superamento dell’esame ﬁnale degli studi di
 medicina rilasciato da un’università svizzera agli stranieri cresciuti nel Cantone Ticino ove hanno superato
 l’esame di maturità, è considerato equivalente al diploma federale.
 3Ove le circostanze lo esigono l’autorità competente al rilascio dell’autorizzazione può chiedere, prima di
-
 concedere il libero esercizio di una professione sanitaria, l’assolvimento di un periodo di pratica
 professionale quale operatore sanitario dipendente. È riservato il diritto federale.
 4I requisiti di cui al capoverso 1 sono documentati:
@@ -857,7 +874,7 @@ c) da un certificato medico di idoneità. È riservato l’art . 60.
 Sono riservati ulteriori accertamenti da parte dell’autorità competente.
 c) eccezione
 1
-Art. 5760)
+Art. 5763)
 Se l’interesse pubblico o circostanze eccezionali lo richiedono, il Consiglio di Stato può
 autorizzare all’esercizio dipendente o indipendente di una professione sanitaria, operatori in possesso di
 diplomi, attestati o certificati diversi da quelli previsti dall’art. 56 ma comunque ritenuti idonei.
@@ -874,7 +891,7 @@ presunta se sono ossequiate le disposizioni di questo articolo.
 operatore in forma dipendente, deve procedere alla veriﬁca delle condizioni e dei requisiti conformemente
 alle disposizioni dell’art. 56 cpv. 1 e 4 e dell’articolo 59.
 3Per la verifica dei requisiti il titolare o la direzione possono avvalersi della collaborazione del Dipartimento.
-4 61)
+4 64)
 ...
 5Il titolare o la direzione sono tenuti ad informare immediatamente il Dipartimento se l’assunzione è stata
 rifiutata o se il contratto è stato revocato per motivi previsti dai capoversi 1 e 2 dell’art. 59.
@@ -884,7 +901,7 @@ operatore sanitario dipendente, i documenti previsti dall’art. 56 cpv. 4.
 1 anche operatori sanitari dipendenti.
 e) rifiuto e revoca
 1
-Art. 5962)
+Art. 5965)
 L’autorizzazione è riﬁutata se non sono soddisfatte le condizioni previste dagli articoli
 precedenti.
 In particolare l’autorizzazione può essere riﬁutata se al richiedente è stata revocata un’autorizzazione
@@ -907,6 +924,7 @@ Ove le circostanze lo esigono il Consiglio di Stato può sospendere immediatamen
 l’autorizzazione.
 5
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+
 f) durata
 1L’autorizzazione è valida fino al compimento del settantesimo anno di età.
 Art. 60
@@ -917,7 +935,6 @@ g) iscrizione all’albo
 Art. 61
 aggiornato periodicamente dal Dipartimento.
 2L’albo è pubblicato in extenso periodicamente sul Foglio ufficiale con aggiornamenti annui.
-
 Operatori sanitari senza attività indipendente
 1Sono operatori sanitari senza attività indipendente le persone che non dispongono dei requisiti
 Art. 62
@@ -929,7 +946,7 @@ sanitarie autorizzate.
 Sono in particolare operatori sanitari senza attività indipendente gli assistenti di studio medico, i
 laboratoristi medici, gli assistenti tecnici in radiologia medica, gli ortottisti, i soccorritori professionali dei
 servizi autolettiga, gli assistenti di farmacia, le infermiere odontoiatriche, gli assistenti geriatrici, le igieniste
-dentarie.63)
+dentarie.66)
 3Essi possono distribuire e/o attuare, nell’ambito dell’ambulatorio, del servizio o della struttura sanitaria,
 prestazioni e terapie prescritte da operatori sanitari autorizzati, nei limiti delle proprie capacità e conoscenze
 collaudate ed in quelli stabiliti dal competente operatore sanitario prescrittore. Quest’ultimo ne assume la
@@ -937,9 +954,9 @@ responsabilità.
 4L’operatore senza attività indipendente è sottoposto, nell’esercizio delle attività previste dal cpv. 3 di
 questo articolo, a tutte le pertinenti disposizioni di questa legge e dei regolamenti.
 Terapisti complementari
-a) autorizzazione64)
+a) autorizzazione67)
 1
-Art. 6365)
+Art. 6368)
 È considerato terapista complementare ai sensi di questa legge chi è in possesso della
 relativa autorizzazione cantonale ed esercita la sua attività a titolo indipendente.
 2
@@ -953,7 +970,7 @@ Il terapista complementare è subordinato, nell’esercizio della sua attività,
 questa legge. Si applicano in particolare anche il Titolo II e l’art. 59.
 b) esame
 1
-Art. 63a66) L’esame di terapista complementare è volto a veriﬁcare le conoscenze del candidato relative
+Art. 63a69) L’esame di terapista complementare è volto a veriﬁcare le conoscenze del candidato relative
 ai fondamenti del suo agire, con particolare attenzione alla sicurezza dell’intervento sul paziente e al
 riconoscimento dei propri limiti di competenza. Il Consiglio di Stato ha la facoltà di estendere l’esame anche
 a materie specifiche nell’ambito delle terapie complementari.
@@ -975,9 +992,12 @@ Il Consiglio di Stato stabilisce le tasse d’esame.
 c) limiti di competenza a dare le prestazioni
 aa) in generale
 1
-Art. 63b67) Il terapista complementare è tenuto a limitare le sue prestazioni e/o terapie ai campi d’attività
+Art. 63b70) Il terapista complementare è tenuto a limitare le sue prestazioni e/o terapie ai campi d’attività
 indicati all’autorità sanitaria. Egli è in particolare tenuto a:
-a) informare il paziente in modo chiaro e comprensibile della sua qualiﬁca prima di dare una prestazione o
+
+a)
+
+informare il paziente in modo chiaro e comprensibile della sua qualiﬁca prima di dare una prestazione o
 attuare una terapia, in modo tale da escludere qualsiasi confusione con gli operatori sanitari di cui
 all’art. 54;
 b) indirizzare all’operatore sanitario competente il paziente il cui stato di salute lo richiede;
@@ -989,30 +1009,25 @@ Egli non può:
 a) effettuare interventi chirurgici e/o ostetrici;
 b) effettuare iniezioni e prelievi di sangue;
 c) effettuare punzioni di ogni genere e tipo;
-
-d)
-e)
-f)
-g)
-
-trattare malattie veneree e trasmissibili;
-utilizzare apparecchiature ionizzanti;
-prescrivere, utilizzare o vendere apparecchiature destinate all’uso da parte dei medici;
-prescrivere e somministrare medicamenti, ad eccezione dei prodotti appartenenti alle categorie D ed E
+d) trattare malattie veneree e trasmissibili;
+e) utilizzare apparecchiature ionizzanti;
+f) prescrivere, utilizzare o vendere apparecchiature destinate all’uso da parte dei medici;
+g) prescrivere e somministrare medicamenti, ad eccezione dei prodotti appartenenti alle categorie D ed E
 in base alle convenzioni intercantonali di cui all’art. 92, di quelli autorizzati dal Dipartimento e dei
 medicamenti di medicina omeopatica ed antroposofoca notiﬁcati come vendibili senza ricetta medica in
 base alle convenzioni intercantonali di cui all’art. 92.
 3
 Il Medico cantonale può accordare eccezioni in casi particolari.
-bb) i terapisti in possesso di un diploma riconosciuto
+bb) i terapisti in possesso di un
+diploma riconosciuto
 1
-Art. 63c68) Il terapista complementare in possesso di un diploma riconosciuto è tenuto a rispettare i limiti
+Art. 63c71) Il terapista complementare in possesso di un diploma riconosciuto è tenuto a rispettare i limiti
 delle conoscenze acquisite mediante la formazione e comprovate dal diploma o certificato.
 2
 Il Consiglio di Stato può stabilire delle deroghe all’art. 63b cpv. 2.
 Guaritori
 1
-Art. 63d69) Sono considerati «guaritori», secondo questa legge, tutte le persone che, senza disporre di
+Art. 63d72) Sono considerati «guaritori», secondo questa legge, tutte le persone che, senza disporre di
 un’autorizzazione per l’esercizio di una qualsiasi professione prevista da questa legge, distribuiscono e/o
 attuano, occasionalmente o con regolarità, prestazioni di tipo sanitario o terapie a pazienti che lo richiedono.
 2
@@ -1032,7 +1047,7 @@ emettono radiazioni ionizzanti ed altre assimilabili;
 e) non può prescrivere, consigliare o somministrare medicamenti;
 f) può essere rimunerato dal paziente unicamente con contributi volontari.
 Levatrici
-Art. 63e70) Nel caso di parto domiciliare, le levatrici sono autorizzate a somministrare e a dispensare
+Art. 63e73) Nel caso di parto domiciliare, le levatrici sono autorizzate a somministrare e a dispensare
 medicamenti sottoposti a ricetta medica, nella misura in cui il parto sia sotto la responsabilità di un medico
 che dispone del libero esercizio nel Cantone.
 Limiti di competenza a dare le prestazioni
@@ -1047,10 +1062,11 @@ professionali in particolare sugli sviluppi, sui limiti, sull’eﬃcacia e sull
 terapie distribuite ed attuate.
 3Sono riservate le disposizioni particolari concernenti la delimitazione del campo di attività di singoli
 operatori previste da questa legge e dai regolamenti.
-Autonomia professionale71)
+Autonomia professionale74)
 1
-Art. 6572)
+Art. 6575)
 L’ambulatorio di un operatore sanitario autorizzato all’esercizio indipendente della professione
+
 è identificato dalle generalità e dalle qualifiche del titolare.
 2Negli studi e ambulatori collettivi, gestiti in forma associativa o organizzati nella forma di persona giuridica
 commerciale, la responsabilità professionale degli operatori sanitari che vi operano è personale.
@@ -1063,7 +1079,6 @@ Obbligo di presenza
 Art. 66
 al pubblico solo se il titolare è in servizio.
 2Ove le circostanze lo richiedono il Dipartimento può consentire, per brevi periodi, eccezioni segnatamente
-
 quando un altro operatore autorizzato nella medesima specialità è presente.
 Cartella sanitaria
 1Ad eccezione del farmacista, dell’assistente farmacista e dell’odontotecnico, ogni operatore
@@ -1086,9 +1101,9 @@ dell’intervento chirurgico e dell’anestesia.
 4La cartella e gli altri documenti sanitari devono essere conservati per almeno dieci anni dalla conclusione
 del trattamento. È riservato il diritto del paziente ad accedere alla cartella sanitaria conformemente all’art. 6
 cpv. 3 e 4.
-Obbligo di segnalazione73)
+Obbligo di segnalazione76)
 1
-Art. 6874)
+Art. 6877)
 Ogni operatore sanitario è tenuto ad informare il Dipartimento e il Medico cantonale di
 qualunque fatto che possa mettere in pericolo la salute pubblica.
 2
@@ -1099,9 +1114,9 @@ conoscenza nell’esercizio della professione.
 Il ministero pubblico è tenuto a segnalare al Dipartimento l’apertura di procedimenti penali nei confronti di
 operatori sanitari per i casi aventi rilevanza ai fini dell’esercizio dell’attività sanitaria.
 Situazioni d’urgenza
-a) picchetti75)
+a) picchetti78)
 1
-Art. 6976)
+Art. 6979)
 Tutti gli operatori sanitari sono tenuti, in situazioni d’urgenza o di catastrofe, a dare le
 prestazioni necessarie nell’ambito delle loro competenze professionali e della loro formazione specifica.
 2
@@ -1109,11 +1124,11 @@ I medici, i dentisti, i farmacisti ed i veterinari, sono tenuti ad assicurare i 
 festivo organizzati dagli Ordini a livello regionale e locale in conformità all’art 30a cpv. 2.
 3
 Nell’esplicare questa funzione gli Ordini possono adottare le misure atte a questo scopo.
-4 77)
+4 80)
 ...
 b) procedura
 1
-Art. 69a78)
+Art. 69a81)
 Se gli Ordini non organizzano i servizi di picchetto previsti dall’art. 30a cpv. 2 secondo le
 necessità della popolazione, il Dipartimento può disporre i provvedimenti necessari per garantire detti
 servizi.
@@ -1123,9 +1138,10 @@ professionali sanitarie.
 3
 Il Medico cantonale, sentito l’avviso degli Ordini e delle associazioni professionali interessate, può, per
 motivi di salute, età avanzata o altri, dispensare un operatore dal partecipare ai servizi di picchetto.
+
 Pubblicità
 1
-Art. 7079)
+Art. 7082)
 La pubblicità relativa alle attività degli operatori sanitari deve essere fatta in modo corretto e
 misurato; essa ha per scopo un’oggettiva informazione dell’utenza. Pertanto è vietato l’uso di denominazioni
 e diciture suscettibili di trarre in inganno il pubblico.
@@ -1138,7 +1154,6 @@ Il Consiglio di Stato può disciplinare ulteriormente la pubblicità degli opera
 4
 Le disposizioni di questo articolo sono applicabili per analogia alle strutture sanitarie previste dal Titolo VI
 di questa legge.
-
 Comparaggio
 1È vietata ogni forma di contratto o accordo tra operatori sanitari che limiti la libertà di scelta del
 Art. 71
@@ -1169,7 +1184,7 @@ prescrizione veterinaria.
 3
 Ove le circostanze lo richiedono, il Dipartimento può autorizzare la dispensazione di medicamenti e di
 agenti terapeutici da parte dei medici e negli ambulatori degli istituti ospedalieri se il disservizio per l’utenza
-è manifesto e documentato o per fare fronte a esigenze particolari nell’interesse dei pazienti.80)
+è manifesto e documentato o per fare fronte a esigenze particolari nell’interesse dei pazienti.83)
 b) ambulatori secondari
 Art. 74
 La gestione di ambulatori secondari soggiace all’autorizzazione del Dipartimento ed è concessa
@@ -1177,36 +1192,37 @@ quando è accertato un bisogno eﬀettivo per la popolazione. Tali ambulatori po
 solo se il titolare è presente.
 Art. 75
 
-...81)
+...84)
 
 Farmacisti
 a) esclusività
-Art. 7682)
+Art. 7685)
 La dispensazione e la vendita al pubblico dei medicamenti, delle specialità farmaceutiche e
 delle specialità di banco è permessa ai soli farmacisti ad eccezione dei prodotti la cui vendita è consentita
 anche nelle drogherie e di quelli di libera vendita secondo il diritto federale.
 b) collaboratori farmacisti
 1
-Art. 7783)
+Art. 7786)
 Il farmacista responsabile di una farmacia può avere quali dipendenti uno o più farmacisti o
 assistenti farmacisti, in possesso dell’autorizzazione rilasciata ai sensi degli art. 56 e 57.
 2
 Il Regolamento disciplina le condizioni e le modalità d’assunzione.
 Odontotecnici
+
 1Prestazioni di odontotecnica possono essere eseguite solo su ordinazione o sulla base di
 Art. 78
 un’impronta fornita da un medico dentista autorizzato.
 2All’odontotecnico è proibito qualsiasi intervento o semplice manipolazione nella bocca del paziente.
+
 TITOLO VI
-Strutture e servizi sanitari84)
+Strutture e servizi sanitari87)
 Nozione e vigilanza
 1
-Art. 7985)
+Art. 7988)
 Sono strutture sanitarie secondo questa legge gli immobili, i locali, i vani o gli ambienti, anche
 mobili:
 a)
 ove sono distribuite o attuate, a pazienti degenti o ambulanti e ad animali prestazioni sanitarie
-
 diagnostiche e terapeutiche in vista della promozione, della protezione, del mantenimento o del
 ristabilimento della salute;
 b)
@@ -1235,7 +1251,7 @@ Ospedali, cliniche, case di cura,
 altre strutture assimilabili
 a) autorizzazione
 1
-Art. 8086)
+Art. 8089)
 Per l’esercizio di un ospedale, di una clinica, di un cronicario, di un convalescenziario, di una
 casa di cura o di riposo per anziani, di un istituto di riabilitazione e in genere per ogni altra struttura che
 distribuisca prestazioni sanitarie a pazienti degenti è necessaria l’autorizzazione del Consiglio di Stato.
@@ -1266,23 +1282,21 @@ Art. 82
 dell’incidenza delle malattie e dei fattori di rischio nella popolazione nonché alla valutazione dei bisogni
 sanitari, alla elaborazione della pianiﬁcazione ed alla deﬁnizione delle priorità d’intervento, come pure allo
 scopo di disporre delle informazioni indispensabili all’organizzazione del servizio sanitario coordinato e in
+
 caso di catastrofe, le strutture sanitarie previste dall’art. 80 sono tenute a mettere a disposizione, su
 richiesta e secondo modalità stabilite dal Dipartimento, i dati statistici sul movimento degli ospiti, sulla
 classiﬁcazione delle malattie, sul numero e il tipo di prestazioni, sul numero e le qualiﬁche del personale
 impiegato, sul numero dei letti, sulla dotazione di attrezzature e sui costi totali d’esercizio.
 2Ove la siuazione epidemiologica lo richiede il Consiglio di Stato, sentito l’avviso del Medico cantonale, può
 estendere questo obbligo anche a operatori sanitari previsti dall’art. 54.
-Farmacie87)
+Farmacie90)
 1
-Art. 8388)
+Art. 8391)
 L’apertura al pubblico di una farmacia è subordinata ad un’autorizzazione del Dipartimento.
 2
 L’autorizzazione è concessa se:
 a) il responsabile sanitario è un farmacista autorizzato all’esercizio indipendente della professione;
-
-b)
-
-è accertata l’idoneità dei locali, dell’arredamento e dello strumentario in conformità alle esigenze della
+b) è accertata l’idoneità dei locali, dell’arredamento e dello strumentario in conformità alle esigenze della
 farmacopea elvetica e del regolamento d’esecuzione.
 3
 Al farmacista responsabile non proprietario deve essere garantita l’indipendenza necessaria all’assunzione
@@ -1300,9 +1314,9 @@ ad un regolare esercizio non sono più ossequiati.
 Contro la decisione di chiusura della farmacia, di revoca o di riﬁuto dell’autorizzazione è dato ricorso al
 Tribunale cantonale amministrativo.
 Il ricorso non ha effetto sospensivo.
-Drogherie89)
+Drogherie92)
 1
-Art. 8490)
+Art. 8493)
 Sono drogherie secondo questa legge i negozi, diretti da un droghista, che vendono agenti
 terapeutici la cui vendita è consentita nelle drogherie oppure in tutti i commerci, conformemente alle
 disposizioni intercantonali e federali in materia.
@@ -1335,37 +1349,39 @@ c) dei locali, dell’arredamento e dello strumentario.
 4
 Se le condizioni stabilite nell’autorizzazione non fossero rispettate o quando le circostanze lo esigono il
 Consiglio di Stato può, in ogni tempo, revocare temporaneamente o deﬁnitivamente l’autorizzazione come
-pure limitare il campo di attività di un laboratorio di analisi sanitarie.91)
+pure limitare il campo di attività di un laboratorio di analisi sanitarie.94)
 5Contro il riﬁuto, la revoca o la limitazione dell’autorizzazione è data facoltà di ricorso al Tribunale cantonale
 amministrativo. Il ricorso non ha effetto sospensivo.
 6I laboratori, compresi quelli degli ambulatori medici delle strutture sanitarie, possono essere sottoposti a
 controlli ufficiali di qualità.
 Art. 86
+
+…95)
+
 Art. 87
 
-…92)
-…93)
+…96)
 
 Fabbricazione
-Art. 8894)
+Art. 8897)
 Il Consiglio di Stato è competente per rilasciare l’autorizzazione per la fabbricazione di
 medicamenti dichiarati di competenza cantonale ed a disciplinarne le condizioni.
 TITOLO VII
 Agenti terapeutici
 Art. 89
 
-…95)
+…98)
 
 Vigilanza - autorizzazione
-Art. 9096) Il Consiglio di Stato è competente per l’applicazione della Legge federale sui medicamenti e i
+Art. 9099) Il Consiglio di Stato è competente per l’applicazione della Legge federale sui medicamenti e i
 dispositivi medici (Legge sugli agenti terapeutici) ed emana le necessarie disposizioni.
 Art. 91
 Art. 92
 Art. 93
 
-…97)
-…98)
-…99)
+…100)
+…101)
+…102)
 TITOLO VIII
 Tasse, procedure e contravvenzioni
 
@@ -1376,19 +1392,19 @@ compiti speciali di visita, di controllo e di ispezione da parte delle istanze p
 delle tasse.
 2Le tasse devono essere commisurate all’entità e al costo reale della prestazione fornita.
 3Il Consiglio di Stato stabilisce con regolamento l’ammontare delle singole tasse.
-Disposizioni penali100)
+Disposizioni penali103)
 1
-Art. 95101) Le infrazioni alle disposizioni di questa legge e dei regolamenti d’applicazione sono punite con
+Art. 95104) Le infrazioni alle disposizioni di questa legge e dei regolamenti d’applicazione sono punite con
 la multa fino a centomila franchi.
 2
-Le infrazioni intenzionali gravi sono punite con la multa fino a cinquecentomila franchi. 102)
+Le infrazioni intenzionali gravi sono punite con la multa fino a cinquecentomila franchi. 105)
 3
 La complicità, il tentativo e l’istigazione sono punibili.
 4
 Le contravvenzioni ai sensi del capoverso 1 sono decise dal Consiglio di Stato; le infrazioni ai sensi del
-capoverso 2 sono di competenza della magistratura penale.103)
+capoverso 2 sono di competenza della magistratura penale.106)
 Persone giuridiche
-Art. 95a104) Se una contravvenzione, punibile con la multa ai sensi dell’art. 95 cpv. 1, è commessa nella
+Art. 95a107) Se una contravvenzione, punibile con la multa ai sensi dell’art. 95 cpv. 1, è commessa nella
 gestione d’aﬀari di una persona giuridica, di una società in nome collettivo o in accomandita, di una ditta
 individuale o di una comunità di persone senza personalità giuridica e la determinazione delle persone
 punibili esige provvedimenti d’inchiesta sproporzionati all’entità della multa, si può prescindere da un
@@ -1409,12 +1425,13 @@ per accertare o documentare la contravvenzione, segnatamente le spese d’ispezi
 ecc.
 3È applicabile l’art. 34 della Legge sulle cause amministrative.
 Prescrizione
+
 Art. 98
 Le contravvenzioni alle disposizioni di questa legge si prescrivono nel termine di cinque anni dal
 giorno dell’atto punibile.
-Altre misure105)
+Altre misure108)
 1
-Art. 99106) I funzionari previsti dall’art. 23 cpv. 3 lett. a) hanno in ogni tempo durante l’esercizio, accesso
+Art. 99109) I funzionari previsti dall’art. 23 cpv. 3 lett. a) hanno in ogni tempo durante l’esercizio, accesso
 ai locali dove si esercita un’attività sottoposta a vigilanza ed agli stabilimenti annessi.
 Al fine di accertare una contravvenzione, possono procedere ad ogni altra indagine ritenuta necessaria.
 2
@@ -1422,13 +1439,9 @@ Essi possono ordinare con eﬀetto immediato le misure provvisionali ed i provve
 necessari per acquisire le prove, per evitare la sottrazione di eventuali proﬁtti illeciti e per prevenire o far
 cessare una situazione di pericolo grave e imminente per la salute pubblica.
 3
-
-3
-
 Il Consiglio di Stato, può attribuire anche ad altri funzionari le competenze previste ai capoversi precedenti.
 TITOLO IX
 Disposizioni transitorie e finali
-
 Ordini delle arti sanitarie
 Art. 100
 Entro un anno dall’entrata in vigore di questa legge gli Ordini delle arti sanitarie, istituiti secondo
@@ -1450,7 +1463,7 @@ della politica sanitaria segnatamente nel campo ospedaliero e dell’assistenza 
 Droghisti e drogherie.
 Autorizzazione
 1
-Art. 102a107)
+Art. 102a110)
 L’uso delle denominazioni «droghista» e «drogheria» è riservato agli operatori ed ai locali
 commerciali autorizzati rispettivamente ai sensi degli art. 54 e seguenti ed 84.
 2
@@ -1466,7 +1479,7 @@ Il Regolamento d’applicazione stabilisce i requisiti e i termini per l’adegu
 adibiti a drogheria.
 Terapisti complementari.
 Autorizzazione
-Art. 102b108)
+Art. 102b111)
 I guaritori ai sensi del diritto previgente che sono in grado di comprovare un’attività di
 almeno 10 anni possono continuare a svolgere la loro attività nel rispetto dei limiti di competenza previgenti
 per un periodo massimo di 3 anni.
@@ -1479,7 +1492,8 @@ Consiglio di Stato.
 Entrata in vigore
 Art. 104
 Trascorsi i termini per l’esercizio del diritto di referendum il Consiglio di Stato stabilisce l’entrata
-in vigore.109)
+in vigore.112)
+
 Disposizioni abrogate
 Art. 105
 Con l’entrata in vigore di questa legge è abrogata la Legge sanitaria del 18 novembre 1954 e
@@ -1488,7 +1502,6 @@ ogni altra disposizione legislativa od esecutiva cantonale contraria o incompati
 Pubblicata nel BU 1989, 177.
 
 Note:
-
 1)
 
 Lett. introdotta dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
@@ -1687,15 +1700,15 @@ Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 51)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 29.1.2007; in vigore dal 1.9.2007 - BU 2007, 513.
 
 52)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 29.1.2007; in vigore dal 1.9.2007 - BU 2007, 513.
 
 53)
 
-Cpv. abrogato dalla L 21.12.1994; in vigore dall’ 8.3.1996 - BU 1996, 122.
+Art. introdotto dalla L 29.1.2007; in vigore dal 1.9.2007 - BU 2007, 513.
 
 54)
 
@@ -1707,54 +1720,56 @@ Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001,
 
 56)
 
-Cpv. abrogato dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
+Cpv. abrogato dalla L 21.12.1994; in vigore dall’ 8.3.1996 - BU 1996, 122.
 
 57)
 
-Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 58)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 59)
 
-Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. abrogato dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
 
 60)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 61)
 
-Cpv. abrogato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 62)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 63)
-64)
-2004, 95.
 
-Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-Nota marginale modiﬁcata dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+
+64)
+
+Cpv. abrogato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 65)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 66)
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 67)
+2004, 95.
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+Nota marginale modiﬁcata dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU
 
 68)
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+Art. modificato dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
 
 69)
 
@@ -1766,35 +1781,35 @@ Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2
 
 71)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
 
 72)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
 
 73)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
 
 74)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 75)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 76)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 77)
 
-Cpv. abrogato dalla L 21.6.2004; in vigore dal 20.8.2004 - BU 2004, 305.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 78)
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 79)
 
@@ -1802,34 +1817,34 @@ Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 80)
 
-Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. abrogato dalla L 21.6.2004; in vigore dal 20.8.2004 - BU 2004, 305.
 
 81)
 
-Art. abrogato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 82)
-Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente
-modifica: BU 2001, 189.
-83)
 
 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+
+83)
+
+Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 84)
 
-Titolo modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. abrogato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 85)
-
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente
+modifica: BU 2001, 189.
 86)
 
 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 87)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Titolo modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 88)
 
@@ -1837,71 +1852,70 @@ Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 89)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 90)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 91)
 
-Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 92)
 
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 93)
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modiﬁca:
-BU 2001, 189.
+
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 94)
-Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente
-modifica: BU 2001, 189.
+
+Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+
 95)
+
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
+
+96)
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modiﬁca:
 BU 2001, 189.
-96)
+97)
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente
+modifica: BU 2001, 189.
+98)
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modiﬁca:
+BU 2001, 189.
+99)
 
 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
 
-97)
+100)
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modiﬁca:
 BU 2001, 189.
-98)
+101)
 
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
 
-99)
+102)
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modiﬁca:
 BU 2001, 189.
-100)
-
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-
-101)
-
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-
-102)
-
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-
 103)
 
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 104)
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 105)
 
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
 106)
 
-Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
 
 107)
 
@@ -1909,8 +1923,20 @@ Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 108)
 
-Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 
 109)
+
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+
+110)
+
+Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+
+111)
+
+Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+
+112)
 
 Entrata in vigore: 1. luglio 1989 - BU 1989, 177.
