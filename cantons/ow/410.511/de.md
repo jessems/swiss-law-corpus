@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.511"
 title: "Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/65444/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/65446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12672"
 format: "pdf"
 ---
@@ -28,8 +28,7 @@ Art. 2
 
 Tarife und Taxen
 
-Die Gesundheitskontrollen, Gesundheitsberatung und Individualgespräche
-werden wie folgt entschädigt:
+Die Gesundheitskontrollen, die Gesundheitsberatung sowie die Individualgespräche werden wie folgt entschädigt:3
 Fr.
 a. Ärztliche Untersuchung im Kindergarten oder bei Schuleintritt,
 eingeschlossen Gehörtest (freie Arztwahl mit Gutschein),
@@ -57,20 +56,20 @@ pauschal pro Jugendliche
 e. Visuskontrolle im Kindergarten oder bei Schuleintritt
 (Reihenuntersuch), pauschal pro Kind
 
-17.853
+17.854
 
 f.
 
 Zahnärztlicher Untersuch (freie Zahnarztwahl), 9,5 Taxpunkte,
-Taxpunktwert Fr. 2.80; Wert des Gutscheins pro Kind
+Taxpunktwert Fr. 3.10; Wert des Gutscheins pro Kind
 
 Art. 3
 
-26.60
+29.455
 
 Aufhebung bisherigen Rechts
 
-Der Schulzahnpflegetarif vom 20. September 19944 wird aufgehoben.
+Der Schulzahnpflegetarif vom 20. September 19946 wird aufgehoben.
 Art. 4
 
 Inkrafttreten
@@ -79,12 +78,18 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. September
 2001 in Kraft.
 
 1
+
 2
 3
 4
+5
+6
 
 ABl 2001, 1224; geändert durch Nachtrag vom 7. Dezember 2004, in Kraft rückwirkend
-seit 1. September 2004 (ABl 2004, 1546)
+seit 1. September 2004 (ABl 2004, 1546), und Nachtrag vom 1. Mai 2007, in Kraft seit
+1. September 2007 (ABl 2007, 766)
 GDB 410.51
+Geändert durch Nachtrag vom 1. Mai 2007
 Geändert durch Nachtrag vom 7. Dezember 2004
+Geändert durch Nachtrag vom 1. Mai 2007
 LB XXIII, 135
