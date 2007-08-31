@@ -3,90 +3,87 @@ jurisdiction: "AG"
 number: "951.511"
 title: "Verordnung über die Preiskontrolle"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/3995/de"
+version: "2007-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/951.511/versions/1398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1164"
-format: "pdf"
+format: "lexwork"
 ---
 
 951.511
 
-Verordnung
-über die Preiskontrolle
-Vom 5. Oktober 1981
+Verordnung<br>über die Preiskontrolle
+
+Vom 05.10.1981 (Stand 01.09.2007)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 16 Abs. 2 des Bundesgesetzes über geschützte Warenpreise und die Preisausgleichskasse für Eier und Eiprodukte vom 21.
-Dezember 1960 1), Art. 9 Abs. 3 der Allgemeinen Verordnung über
-geschützte Warenpreise vom 11. April 1961 2) und Art. 22 der Verordnung
-über die Bekanntgabe von Preisen vom 11. Dezember 1978 3),
+
+gestützt auf Art. 16 Abs. 2 des Bundesgesetzes über geschützte Warenpreise und die Preisausgleichskasse für Eier und Eiprodukte vom 21. Dezember 1960[^1], Art. 9 Abs. 3 der Allgemeinen Verordnung über geschützte Warenpreise vom 11. April 1961[^2] und Art. 22 der Verordnung über die Bekanntgabe von Preisen vom 11. Dezember 1978[^3],
+
 beschliesst:
-§ 1
-Beim Departement Volkswirtschaft und Inneres wird eine kantonale Kantonale
-Preiskontrollstell
-Preiskontrollstelle geführt. 4)
-e
-2
-Sie erfüllt die den Kantonen beim Vollzug der eidgenössischen Preiskontrollvorschriften zugewiesenen Aufgaben.
-3
-Sie sorgt für die Einhaltung der bundesrätlichen Verordnung über die
-Bekanntgabe von Preisen vom 11. Dezember 1978 5).
-1
 
-§ 2
-1
-Die Gemeinden können von der kantonalen Preiskontrollstelle zur Gemeindepreiskontrollstellen
-Mitarbeit herangezogen werden.
-2
-Sie haben eine eigene Preiskontrollstelle zu errichten. Kleine Gemeinden
-können sich vertraglich zur Führung einer Preiskontrollstelle zusammenschliessen.
+###### § 1 Kantonale Preiskontrollstelle
 
-1) SR 942.30
-2) SR 942.301
-3) SR 942.211
-4) Fassung
+<sup>1</sup> Beim Departement Gesundheit und Soziales wird eine kantonale Preiskontrollstelle geführt. \*
 
-gemäss Ziff. 116 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 455).
-5) SR 942.211
+<sup>2</sup> Sie erfüllt die den Kantonen beim Vollzug der eidgenössischen Preiskontrollvorschriften zugewiesenen Aufgaben.
 
-1
+<sup>3</sup> Sie sorgt für die Einhaltung der bundesrätlichen Verordnung über die Bekanntgabe von Preisen vom 11. Dezember 1978[^4].
 
-951.511
+###### § 2 Gemeindepreiskontrollstellen
 
-Preiskontrolle
+<sup>1</sup> Die Gemeinden können von der kantonalen Preiskontrollstelle zur Mitarbeit herangezogen werden.
 
-Der Gemeinderat organisiert und beaufsichtigt die Gemeindepreiskontrollstelle.
-4
-Personen, bei denen die Gefahr einer Interessenkollision besteht, dürfen
-nicht mit der Führung der Gemeindepreiskontrollstelle betraut werden.
-3
+<sup>2</sup> Sie haben eine eigene Preiskontrollstelle zu errichten. Kleine Gemeinden können sich vertraglich zur Führung einer Preiskontrollstelle zusammenschliessen.
 
-Weisungsrecht
-der kantonalen
-Preiskontrollstell
-e
+<sup>3</sup> Der Gemeinderat organisiert und beaufsichtigt die Gemeindepreiskontrollstelle.
 
-Kriegswirtschaft
+<sup>4</sup> Personen, bei denen die Gefahr einer Interessenkollision besteht, dürfen nicht mit der Führung der Gemeindepreiskontrollstelle betraut werden.
 
-Strafverfolgung
+###### § 3 Weisungsrecht der kantonalen Preiskontrollstelle
 
-Inkrafttreten
+<sup>1</sup> Die kantonale Preiskontrollstelle weist den Gemeindepreiskontrollstellen ihre Aufgaben zu und berät sie in fachtechnischer Hinsicht. Sie erlässt die erforderlichen Weisungen.
 
-2
+###### § 4 Kriegswirtschaft
 
-§ 3
-Die kantonale Preiskontrollstelle weist den Gemeindepreiskontrollstellen
-ihre Aufgaben zu und berät sie in fachtechnischer Hinsicht. Sie erlässt die
-erforderlichen Weisungen.
-§ 4
-Die Preiskontrollstellen sind so zu organisieren, dass sie in der Lage sind,
-ihre Aufgaben auch im Rahmen der Kriegswirtschaft zu erfüllen.
-§ 5
-Die kantonale Preiskontrollstelle zeigt festgestellte Verstösse gegen die
-Vorschriften über die Preiskontrolle und die Bekanntgabe von Preisen den
-zuständigen Strafverfolgungsbehörden an.
-§ 6
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. November 1981 in Kraft.
+<sup>1</sup> Die Preiskontrollstellen sind so zu organisieren, dass sie in der Lage sind, ihre Aufgaben auch im Rahmen der Kriegswirtschaft zu erfüllen.
+
+###### § 5 Strafverfolgung
+
+<sup>1</sup> Die kantonale Preiskontrollstelle zeigt festgestellte Verstösse gegen die Vorschriften über die Preiskontrolle und die Bekanntgabe von Preisen den zuständigen Strafverfolgungsbehörden an.
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. November 1981 in Kraft.
+
+Aarau, den 5. Oktober 1981
+
+Regierungsrat Aargau
+
+Landammann
+
+Lang
+
+Staatsschreiber
+
+Sieber
+
+Bd. 10 S. 449
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 05.10.1981 | 01.11.1981 | Erlass | Erstfassung | Bd. 10 S. 449 |
+| 04.07.2007 | 01.09.2007 | § 1 Abs. 1 | geändert | 2007 S. 137 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.10.1981 | 01.11.1981 | Erstfassung | Bd. 10 S. 449 |
+| § 1 Abs. 1 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 137 |
+
+[^1]: AS 1961 263; aufgehoben (AS 1998 3033)
+[^2]: AS 1961 269; aufgehoben (AS 1999 295)
+[^3]: SR 942.211
+[^4]: SR 942.211
