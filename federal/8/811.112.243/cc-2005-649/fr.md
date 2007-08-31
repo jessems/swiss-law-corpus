@@ -4,8 +4,8 @@ sr: "811.112.243"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/649"
 title: "Ordonnance du DFI du 17 octobre 2005 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens pour les quatre premières années d'études à la Faculté de médecine de l'Université de Zurich à la Faculté de médecine de l'Université de Zurich"
 lang: "fr"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20051101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI
 sur l’expérimentation d’un modèle spécial d’enseignement et
 d’examens pour les quatre premières années d’études
 à la Faculté de médecine de l’Université de Zurich
-du 17 octobre 2005 (Etat le 1er novembre 2005)
+du 17 octobre 2005 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -265,13 +265,14 @@ troisième et quatrième années: quatre contrôles chacune.
 3 Chaque contrôle de prestations comprend un maximum de quatre épreuves com-
 
 pensables entre elles.
-Art. 9
+Art. 94
 
 Système de crédits d’études
 
-Les prestations des étudiants sont évaluées au moyen d’un système de crédits qui
-correspond au système européen d’unités capitalisables transférables (ECTS). La
-valeur des crédits d’études est harmonisée à l’échelle nationale.
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de
+crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle
+nationale.
 Art. 10
 
 Examinateurs, notation
@@ -306,18 +307,23 @@ fois.
 2 Les étudiants qui ont échoué à une ou plusieurs épreuves ne doivent répéter que les
 
 épreuves – assorties des examens partiels qui les composent – qu’ils n’ont pas réussies.
-3 La faculté offre aux étudiants, avant le début de la deuxième, de la quatrième et de
 
-la cinquième année d’études, la possibilité de répéter les épreuves de l’année précédente. Elle offre également cette possibilité aux étudiants que des motifs importants
-ont empêchés de passer ou de terminer ces épreuves au cours ou au terme de l’année
-d’études.
 4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4323).
 
 811.112.243
 
 Expérimentation d’un modèle spécial d’enseignement et d’examens
 à la Faculté de médecine de l’Université de Zurich
 
+3 La faculté offre aux étudiants, avant le début de la deuxième, de la quatrième et de
+
+la cinquième année d’études, la possibilité de répéter les épreuves de l’année précédente. Elle offre également cette possibilité aux étudiants que des motifs importants
+ont empêchés de passer ou de terminer ces épreuves au cours ou au terme de l’année
+d’études.
 4 Les étudiants qui n’ont pas satisfait aux conditions de la participation active doi-
 
 vent répéter les cours de formation correspondants.
@@ -368,9 +374,19 @@ Indemnité des praticiens libéraux
 Les médecins praticiens libéraux qui participent aux contrôles de prestations selon la
 présente ordonnance reçoivent un supplément de 200 % sur les indemnités fixées
 aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités
-relatives aux examens fédéraux des professions médicales4.
+relatives aux examens fédéraux des professions médicales5.
+
+5
+
+RS 811.112.11
+
+5
+
+811.112.243
 
 Section 5
+
+Professions sanitaires
 
 Evaluation du modèle et rapport
 
@@ -383,16 +399,6 @@ nu.
 faculté rédige chaque année, à l’intention du comité directeur, un rapport
 concernant les expériences faites avec le modèle.
 
-4
-
-RS 811.112.11
-
-5
-
-811.112.243
-
-Professions sanitaires
-
 Section 6
 
 Dispositions finales
@@ -403,7 +409,7 @@ Abrogation du droit en vigueur
 
 L’ordonnance du DFI du 21 octobre 2004 sur l’expérimentation d’un modèle spécial
 d’enseignement et d’examens pour les deux premières années d’études à la Faculté
-de médecine de l’Université de Zurich5 est abrogée.
+de médecine de l’Université de Zurich6 est abrogée.
 Art. 18
 
 Dispositions transitoires
@@ -428,9 +434,23 @@ compte au niveau des contrôles de prestations relatifs au modèle d’enseignem
 d’examens selon la présente ordonnance; dans l’affirmative, il en fixe les modalités.
 4 Les étudiants ayant passé les contrôles de prestations selon la présente ordonnance
 
-en 2005/2006 ou en 2006/2007 seront, en dérogation à l’art. 5, al. 3, let. b, et à
-l’art. 10, al. 3, de la présente ordonnance, admis aux contrôles de prestations de
-quatrième année même s’ils n’ont pas obtenu 60 crédits d’études en troisième année.
+en 2005/2006 ou en 2006/2007 seront, en dérogation à l’art. 7, al. 3, de la présente
+ordonnance, admis aux contrôles de prestations de quatrième année s’ils n’ont pas
+obtenu 60 crédits d’études en troisième année.7
+
+6
+7
+
+6
+
+RO 2004 4483
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4323).
+
+Expérimentation d’un modèle spécial d’enseignement et d’examens
+à la Faculté de médecine de l’Université de Zurich
+
+811.112.243
+
 5 Les modifications du programme d’études et du régime d’examen entraînées par la
 
 présente ordonnance sont communiquées aux étudiants au plus tard au début de
@@ -441,8 +461,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2005.
 
-5
+7
 
-6
+811.112.243
 
-RO 2004 4483
+8
+
+Professions sanitaires

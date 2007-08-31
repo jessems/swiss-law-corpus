@@ -4,8 +4,8 @@ sr: "811.112.243"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/649"
 title: "Verordnung des EDI vom 17. Oktober 2005 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20051101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20051101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/649/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-649-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 über die Erprobung eines besonderen Ausbildungs- und
 Prüfungsmodells für die ersten vier Studienjahre
 an der medizinischen Fakultät der Universität Zürich
-vom 17. Oktober 2005 (Stand am 1. November 2005)
+vom 17. Oktober 2005 (Stand am 1. September 2007)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung
@@ -255,12 +255,12 @@ drittes und viertes Studienjahr: je vier Kontrollen.
 3 Jede Leistungskontrolle umfasst höchstens vier Teile, diese kompensieren sich
 
 gegenseitig
-Art. 9
+Art. 94
 
 Kreditpunktesystem
 
 Die Leistungen der Studierenden werden mit einem Kreditpunktesystem bewertet,
-das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte ist gesamtschweizerisch abgestimmt.
+das dem Europäischen Kreditpunktesystem (ECTS) entspricht. Der Wert der Kreditpunkte und die Leistungsbeurteilung sind gesamtschweizerisch abgestimmt.
 Art. 10
 
 Examinatorinnen und Examinatoren, Bewertung
@@ -291,6 +291,10 @@ ergebnis der Leistungskontrollen eines Studienjahres nach Abschluss der Prüfung
 mittels Verfügung mit.
 
 4
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4323).
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die
 ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich
@@ -356,21 +360,17 @@ drittes und viertes Studienjahr, jeweils
 2 Für die Wiederholung einer Einzelprüfung werden die Gebühren anteilsmässig
 
 reduziert.
-Art. 15
-
-Entschädigung für Freipraktizierende
-
-Frei praktizierende Ärztinnen und Ärzte erhalten für die Mitwirkung bei Leistungskontrollen nach dieser Verordnung auf die Entschädigungsansätze, die in den Artikeln 7 und 11 der Verordnung vom 12. November 19844 über Gebühren und Ent4
-
-SR 811.112.11
 
 5
 
 811.112.243
+Art. 15
 
 Medizinalpersonen
 
-schädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen
+Entschädigung für Freipraktizierende
+
+Frei praktizierende Ärztinnen und Ärzte erhalten für die Mitwirkung bei Leistungskontrollen nach dieser Verordnung auf die Entschädigungsansätze, die in den Artikeln 7 und 11 der Verordnung vom 12. November 19845 über Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen
 Zuschlag von 200 Prozent.
 
 5. Abschnitt: Auswertung des Modells und Berichterstattung
@@ -385,7 +385,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EDI vom 21. Oktober 20045 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells der ersten beiden Studienjahre an der medizinischen Fakultät der Universität Zürich wird aufgehoben.
+Die Verordnung des EDI vom 21. Oktober 20046 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells der ersten beiden Studienjahre an der medizinischen Fakultät der Universität Zürich wird aufgehoben.
 Art. 18
 
 Übergangsbestimmungen
@@ -405,22 +405,27 @@ Prüfungsversuche offen.
 
 fungen nach bisherigem Recht sowie Prüfungen und Beurteilungen aus Modellstudiengängen oder herkömmlichen Studiengängen der Medizinalberufe anderer Fakultäten auf die Leistungskontrollen nach dem Ausbildungs- und Prüfungsmodell nach
 dieser Verordnung angerechnet werden.
-4 Studierende,
-
-die die Leistungskontrollen nach dieser Verordnung im Jahr
-2005/2006 oder 2006/2007 absolvieren, werden in Abweichung von den Artikeln 5
-Absatz 3 Buchstabe b und 10 Absatz 3 dieser Verordnung selbst dann zu den Leistungskontrollen des vierten Studienjahres zugelassen, wenn sie im dritten Studienjahr keine 60 Kreditpunkte erworben haben.
 
 5
+6
 
 6
 
+SR 811.112.11
 [AS 2004 4483]
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die
 ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich
 
 811.112.243
+
+4 Studierende,
+
+die die Leistungskontrollen nach dieser Verordnung im Jahr
+2005/2006 oder 2006/2007 absolvieren, werden in Abweichung von Artikel 7
+Absatz 3 dieser Verordnung selbst dann zu den Leistungskontrollen des vierten
+Studienjahres zugelassen, wenn sie im dritten Studienjahr keine 60 Kreditpunkte
+erworben haben.7
 
 5 Änderungen des Studienprogramms und der Prüfungsordnung, die durch diese
 
@@ -431,6 +436,10 @@ Art. 19
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2005 in Kraft.
+
+7
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Aug. 2007 (AS 2007 4323).
 
 7
 
