@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84106/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/84107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -30,10 +30,12 @@ beschliesst:
 <sup>1</sup> Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivilgesetzbuches und des Partnerschaftsgesetzes[^4] folgende Fälle:
 
 - 1. Aus dem Personenrecht
-- a) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
-- b) Klagen auf Gegendarstellung ohne Überweisungsmöglichkeit ins ordentliche Verfahren und ohne Beschränkung der Beweismittel. Rechtsmittel haben keine aufschiebende Wirkung (Art. 28 I ZGB)
-- c) Verschollenerklärung einer Person (Art. 35 ZGB)
-- d) Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB)
+- a) Klagen zum Schutz gegen Gewalt, Drohungen oder Nachstellungen (Art. 28b ZGB);
+- b) Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung);
+- c) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
+- d) Klagen auf Gegendarstellung ohne Überweisungsmöglichkeit ins ordentliche Verfahren und ohne Beschränkung der Beweismittel. Rechtsmittel haben keine aufschiebende Wirkung (Art. 28 I ZGB)
+- e) Verschollenerklärung einer Person (Art. 35 ZGB)
+- f) Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB)
 
 2. Aus dem Familienrecht
 
@@ -812,7 +814,7 @@ Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
 
 <sup>1</sup> Die nach bisherigem Recht zuständigen Instanzen führen jene Verfahren zu Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbehalten bleiben erstinstanzlich hängige Ungültigkeits-, Scheidungs- und Trennungsverfahren, die formlos und von Amtes wegen an die zuständige Instanz überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 
-<sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständigen Rechtsmittelinstanz weitergezogen werden.
+<sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz weitergezogen werden.
 
 ###### § 97[^49] X. Volksabstimmung, Inkraftsetzung
 
@@ -832,9 +834,9 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 
 <sup>2</sup> Der Regierungsrat erlässt weitere Regelungen.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b) und vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) .
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderung vom 4. Februar 1998 in der Volksabstimmung vom 1. Juli 2000 mit 18 117 Ja gegen 7100 Nein.
-[^3]: Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-c in der Fassung vom 7. März 1985, Bst. d in der Fassung vom und Bst. e aufgehoben am 27. Oktober 1999; Ziffer 2 Bst. a-l in der Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben; Ziffer 4 Bst. g in der Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a – i neu eingefügt am 22. November 2006. Abs. 2 Bst . a, b und c (neu) in der Fassung vom 27. Oktober 1999 sowie Bst. d neu eingefügt am 22. November 2006..
+[^3]: Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-b neu eingefügt am 28. Juni 2007, bisherige Bst. a-d werden zu Bst. c-f; Ziffer 2 Bst. a-l in der Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben; Ziffer 4 Bst. g in der Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a–i neu eingefügt am 22. November 2006. Abs. 2 Bst . a, b und c (neu) in der Fassung vom 27. Oktober 1999 sowie Bst. d neu eingefügt am 22. November 2006..
 [^4]: SR 211.231.
 [^5]: Bst. a aufgehoben am 27. Oktober 1999.
 [^6]: Abs. 2 in der Fassung vom 30. November 1983.
@@ -882,4 +884,4 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^48]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
 [^49]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
 [^50]: Vom Bundesrat am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^51]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675) und vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51).
+[^51]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
