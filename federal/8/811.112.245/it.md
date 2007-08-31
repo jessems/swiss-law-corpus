@@ -4,8 +4,8 @@ sr: "811.112.245"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/681"
 title: "Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame per i primi due anni di studio presso il Dipartimento di medicina della facoltà di scienze dell'Università di Friburgo"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20041101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/681/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-681-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame per i primi due anni di studio presso il
 Dipartimento di medicina della facoltà di scienze dell’Università
 di Friburgo
-del 21 ottobre 2004 (Stato 2 novembre 2004)
+del 21 ottobre 2004 (Stato 1° settembre 2007)
 
 Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -187,12 +187,13 @@ di convalida.
 2 Ogni singola prova d’esame può comprendere al massimo quattro esami parziali,
 
 compensabili tra loro.
-Art. 8
+Art. 84
 
 Sistema di crediti formativi
 
-Ogni prova è valutata secondo un sistema di crediti formativi che corrisponde al
-Sistema europeo di accumulazione e trasferimento dei crediti (ECTS).
+Le prestazioni degli studenti sono valutate mediante un sistema di crediti formativi
+che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti
+(ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 Art. 9
 
 Esaminatori, valutazione
@@ -208,7 +209,19 @@ altrimenti.
 3 Agli esami orali è presente il presidente locale o un supplente. Gli esami pratici sono
 
 sorvegliati per campione dal presidente locale o da un supplente.
+
+3
+4
+
+RS 811.112.2
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4327).
+
+3
+
+811.112.245
 Art. 10
+
+Professioni sanitarie
 
 Sessioni d’esame
 
@@ -216,22 +229,12 @@ Sessioni d’esame
 
 nizzata nel modo seguente:
 a.
-3
 
 prima prova d’esame:
-RS 811.112.2
+1.5 una sessione nel corso dell’anno di studio;
+2. una sessione prima dell’inizio dell’anno di studio successivo.
 
-3
-
-811.112.245
-1.
-2.
 b.
-
-Professioni sanitarie
-
-una sessione nel corso dell’anno di studio e una al termine dello stesso;
-una sessione prima dell’inizio dell’anno di studio successivo.
 
 seconda prova d’esame:
 1. una sessione alla fine dell’anno di studio;
@@ -270,9 +273,15 @@ Art. 14
 Tipologie di procedure
 
 Nell’ambito del modulo speciale, oltre alle procedure d’esame ai sensi dell’OPMed e
-dell’ordinanza del 30 giugno 19834 che disciplina le particolarità della procedura
+dell’ordinanza del 30 giugno 19836 che disciplina le particolarità della procedura
 degli esami federali per le professioni mediche, il Dipartimento di medicina può
 applicare le seguenti procedure speciali:
+
+5
+6
+
+4
+
 a.
 
 rapporto sull’apprendimento (rapporto);
@@ -281,7 +290,15 @@ b.
 
 esame preclinico oggettivo strutturato (EPOS).
 
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4327).
+RS 811.112.18
+
+Sperimentazione di un modulo speciale d’insegnamento e d’esame
+presso il Dipartimento di medicina dell’Università di Friburgo
+
 Art. 15
+
+811.112.245
 
 Rapporto
 
@@ -289,17 +306,6 @@ Rapporto
 
 vertenti sulla propria esperienza formativa nel quadro di un modulo definito dal
 Dipartimento di medicina.
-4
-
-4
-
-RS 811.112.18
-
-Sperimentazione di un modulo speciale d’insegnamento e d’esame
-presso il Dipartimento di medicina dell’Università di Friburgo
-
-811.112.245
-
 2 Il rapporto è valutato indipendentemente da due esaminatori.
 
 Art. 16
@@ -339,18 +345,15 @@ Art. 18
 Indennità per medici liberi professionisti
 
 I medici liberi professionisti ricevono un supplemento del 200 per cento calcolato
-sulle indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 19845 che
+sulle indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre 19847 che
 stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
 mediche.
 
 Sezione 6: Valutazione del modulo e rendiconto
 Art. 19
 1 Le esperienze acquisite con il modulo speciale sono sottoposte a continue verifiche.
-2 Il Dipartimento di medicina presenta annualmente alla Giunta direttiva un rapporto
 
-sulle esperienze acquisite con il modulo speciale.
-
-5
+7
 
 RS 811.112.11
 
@@ -359,6 +362,10 @@ RS 811.112.11
 811.112.245
 
 Professioni sanitarie
+
+2 Il Dipartimento di medicina presenta annualmente alla Giunta direttiva un rapporto
+
+sulle esperienze acquisite con il modulo speciale.
 
 Sezione 7: Disposizioni finali
 Art. 20
