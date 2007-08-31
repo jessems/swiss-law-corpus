@@ -4,8 +4,8 @@ sr: "811.112.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/682"
 title: "Ordinanza del DFI del 21 ottobre 2004 concernente la sperimentazione di un modulo speciale d'insegnamento e d'esame in veterinaria"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20041101-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/682/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-682-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente la sperimentazione di un modulo speciale
 d’insegnamento e d’esame in veterinaria
-del 21 ottobre 2004 (Stato 2 novembre 2004)
+del 21 ottobre 2004 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami
@@ -220,25 +220,26 @@ b.
 
 secondo e terzo anno di studi: complessivamente diciotto verifiche;
 
-c.
+c.2 quarto anno di studi: sette verifiche;
+d.3 quinto anno di studi: tre verifiche.
+2
+3
 
-quarto anno di studi: nove verifiche;
-
-d.
-
-quinto anno di studi: sei verifiche.
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4337).
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4337).
 
 3
 
 811.112.41
-Art. 8
+Art. 84
 
 Professioni sanitarie
 
-Sistema di crediti formativi e promozione
+Sistema di crediti formativi
 
-Le prestazioni degli studenti sono valutate in base a un sistema di crediti formativi che
-corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti (ECTS).
+Le prestazioni degli studenti sono valutate mediante un sistema di crediti formativi
+che corrisponde al Sistema europeo di accumulazione e trasferimento dei crediti
+(ECTS). Il valore dei punti di credito e la valutazione delle prestazioni sono armonizzati a livello svizzero.
 Art. 9
 
 Esaminatori, valutazione
@@ -294,8 +295,11 @@ Ripetizione
 1 Le verifiche delle prestazioni del primo anno di studio possono essere ripetute una
 
 volta, quelle a partire dal secondo anno di studio due volte.
+4
 
 4
+
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4337).
 
 811.112.41
 
@@ -355,17 +359,13 @@ terzo anno di studi
 
 690.–
 
-d.
+d.5 quarto anno di studi
 
-quarto anno di studi
+550.–
 
-670.–
+e.6 quinto anno di studi
 
-e.
-
-quinto anno di studi
-
-360.–
+220.–
 
 2 In caso di ripetizione di una prova singola d’esame le tasse sono ridotte proporzio-
 
@@ -377,10 +377,13 @@ Indennità per liberi professionisti
 Per la loro attività nel quadro delle verifiche delle prestazioni secondo la presente
 ordinanza, i veterinari liberi professionisti ricevono un supplemento del 200 per cento
 calcolato sulle indennità fissate negli articoli 7 e 11 dell’ordinanza del 12 novembre
-19842 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+19847 che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+5
+6
+7
 
-2
-
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4337).
+Nuovo testo giusta il n. I dell'O del DFI del 30 ago. 2007 (RU 2007 4337).
 RS 811.112.11
 
 5
@@ -406,13 +409,13 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 a.
 
-l’ordinanza del 1° novembre 1999 3 concernente la sperimentazione di un
+l’ordinanza del 1° novembre 1999 8 concernente la sperimentazione di un
 modulo speciale di insegnamento e di esame presso la Facoltà di veterinaria
 dell’Università di Berna;
 
 b.
 
-l’ordinanza del 3 settembre 2003 4 concernente la sperimentazione di un
+l’ordinanza del 3 settembre 2003 9 concernente la sperimentazione di un
 modulo speciale d’insegnamento e d’esame per il primo anno di studio alle
 facoltà di veterinaria delle Università di Berna e Zurigo.
 
@@ -442,8 +445,8 @@ del quinto anno di studi a partire dal 2007/2008.
 
 a.
 
-3
-4
+8
+9
 
 6
 
@@ -479,7 +482,7 @@ disposizione tre tentativi.
 
 3 Per gli studenti della sede d’esame di Zurigo vale, per il passaggio dagli esami giusta
 
-l’ordinanza del 19 novembre 1980 5 sugli esami dei veterinari al corso di studi
+l’ordinanza del 19 novembre 1980 10 sugli esami dei veterinari al corso di studi
 Vetsuisse, quanto segue:
 a.
 
@@ -512,7 +515,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2004.
 
-5
+10
 
 RS 811.112.4
 
