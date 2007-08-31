@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39810/rm"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/39815/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -12,17 +12,21 @@ format: "pdf"
 932.160 Ordinaziun per promover il svilup economic en il chantun Grischun (ordinaziun per il svilup economic)
 sa basond sin l'art. 45 alinea 1 da la constituziun chantunala 1 e sin l'art. 20 da la lescha per promover il svilup economic
 en il chantun Grischun 2
-relaschada da la regenza ils 26 d'october 2004
+relaschada da la regenza ils 14 d'avust 2007
 I.
 Art.
 
 Cumpetenzas
-1 3
+1
 
 Departement, post da servetsch
 
-Il departament cumpetent per promover il svilup economic è il departament d'economia publica e fatgs socials
+1 Il departament cumpetent per promover il svilup economic è il departament d'economia publica e fatgs socials
+
 (departament). Il post da servetsch chantunal è l'uffizi per economia e turissem (UET).
+2 Il departament cumpetent per las novas colliaziuns da traffic tenor l'art. 17b da la lescha per il svilup economic 3 è il
+
+departament da construcziun, traffic e selvicultura.
 II.
 Art.
 
@@ -31,28 +35,28 @@ Mesiras generalas
 
 Studis e concepts
 
-A studis ed a concepts pon vegnir concedidas contribuziuns, sche la dumonda tschentada da quels lascha spetgar
-resultats impurtants per l'economia publica u sche projects d'impurtanza per l'economia publica pon vegnir promovids
-uschia.
+Contribuziuns per studis e per concepts pon vegnir concedidas, sche la dumonda tschentada da quels lascha spetgar
+resultats impurtants per l'economia publica u sche projects decisivs per l'economia publica pon vegnir promovids uschia.
 Art.
 
 3
 
 Perscrutaziun e svilup
 
-1 Per regla vegnan concedidas contribuziuns a projects da perscrutaziun, sch'il project vegn er promovì da la
+1 Contribuziuns per projects da perscrutaziun pon per regla vegnir concedidas, sch'il project vegn normalmain er promovì
 
-confederaziun, da l'uniun europeica, dal fond naziunal u d'instituziuns sumegliantas.
-2 Al svilup da products e da prestaziuns da servetsch pon vegnir concedidas contribuziuns, sch'il project è spezialmain
+da la confederaziun, da l'uniun europeica, dal fond naziunal u d'instituziuns sumegliantas.
+2 Contribuziuns per il svilup da products e da servetschs pon vegnir concedidas, sch'il project è spezialmain innovativ u
 
-innovativ u d'impurtanza speziala per l'economia regiunala.
+d'ina impurtanza speziala per l'economia regiunala.
 Art.
 
 4
 
 Scolaziun e furmaziun supplementara cun orientaziun al project
 
-Contribuziuns a la scolaziun e furmaziun supplementara cun orientaziun al project pon vegnir concedidas, sche quai
+Contribuziuns per la scolaziun e per la furmaziun supplementara cun orientaziun al project pon vegnir concedidas, sche
+quai
 a)
 
 promova il transferiment d'enconuschientschas e da tecnologia tranter l'economia e la furmaziun;
@@ -71,7 +75,7 @@ Art.
 
 Instituziuns
 
-1 Contribuziuns ad instituziuns pon vegnir concedidas, sche
+1 Contribuziuns per instituziuns pon vegnir concedidas, sche
 
 a)
 
@@ -80,14 +84,14 @@ concepts da realisaziun per branschas, per regiuns e per interpresas pitschnas e
 
 b)
 
-la cunvegna da prestaziun che sto vegnir controllada annualmain vegn ademplida.
+la cunvegna da prestaziun che sto vegnir controllada periodicamain vegn ademplida.
 
-2 Contribuziuns ad instituziuns da perscrutaziun pon vegnir concedidas, sche talas èn d'impurtanza speziala per il
+2 Contribuziuns per instituziuns da perscrutaziun pon vegnir concedidas, sche talas èn d'ina impurtanza speziala per il
 
 Grischun sco lieu economic e vegnan per regla renconuschidas internaziunalmain.
-3 I po vegnir fatg part da commembranzas, sche quellas han in connex direct cun las finamiras da la lescha per il svilup
+3 Las instituziuns pon far part da commembranzas, sche talas han in connex direct cun las finamiras da la lescha per il
 
-economic 4 .
+svilup economic.
 Art.
 
 6
@@ -102,32 +106,32 @@ Art.
 
 Projects da cooperaziun
 
-1 Contribuziuns a projects da cooperaziun sur ils manaschis or pon vegnir concedidas, sche quels èn innovativs e gidan
+1 Contribuziuns per projects da cooperaziun sur ils manaschis or pon vegnir concedidas, sche quests projects èn
 
-ad augmentar la cumpetitivitad da las interpresas participadas.
-2 Il chantun po sustegnair tals projects er cun atgnas activitads.
+innovativs e gidan ad augmentar la cumpetitivitad da las interpresas participadas.
+2 Il chantun po sustegnair projects da cooperaziun cun atgnas activitads.
 
 III.
-Art.
 
 Marketing dal lieu
+
+Art.
+
 8
 
 Promoziun dal lieu
 
 1 Il chantun planisescha e realisescha activitads da marketing per rinforzar il Grischun sco lieu d'abitadi ed economic.
-2 Per domiciliar novas interpresas e per tgirar las interpresas existentas vegnan furnidas las prestaziuns da servetsch
-
-necessarias.
+2 Per domiciliar novas interpresas e per tgirar las interpresas existentas vegnan furnids ils servetschs necessaris.
 3 Las incumbensas pon er vegnir realisadas d'organisaziuns partenarias u en collavuraziun cun terzas persunas.
 
 Art.
 
 9
 
-Svilup dal lieu
+Svilup dal lieu economic
 
-1 Contribuziuns a projects per sviluppar il lieu pon vegnir concedidas, sche
+1 Contribuziuns per projects cun l'intent da sviluppar il lieu pon vegnir concedidas, sche
 
 a)
 
@@ -137,7 +141,26 @@ b)
 
 plazzas da lavur vegnan creadas.
 
-2 Il chantun po sustegnair tals projects er cun atgnas activitads.
+2 Il chantun po sustegnair projects per sviluppar il lieu cun atgnas activitads.
+
+Art.
+
+10
+
+Marca "graubünden"
+
+1 A projects u ad instituziuns per promover e per tgirar la marca regiunala "graubünden" pon vegnir concedidas
+
+contribuziuns, sche
+a)
+
+els correspundan a la strategia ed a las finamiras da la marca "graubünden" e
+
+b)
+
+la cunvegna da prestaziun che sto vegnir controllada periodicamain vegn ademplida.
+
+2 Il chantun po sustegnair projects per promover e per tgirar la marca regiunala "graubünden" cun atgnas activitads.
 
 IV.
 
@@ -149,33 +172,33 @@ GRISCHUN VACANZAS
 
 Art.
 
-10
+11
 
 Represchentanza
 
 Il chantun ha il dretg d'in mandat en la suprastanza ed en il post da revisiun da l'uniun Grischun vacanzas.
 Art.
 
-11
+12
 
 Cunvegna da prestaziun
 
 Cun l'uniun Grischun vacanzas fa il departament ina cunvegna da prestaziun che vala per regla per almain trais onns.
-Las prestaziuns furnidas e lur effect vegnan giuditgadas mintg'onn.
+Las prestaziuns furnidas e lur effect vegnan giuditgadas annualmain.
 
 2.
 Art.
 
 OCCURRENZAS
-12
+13
 
 Contribuziuns, premissas
 
-1 Contribuziuns ad occurrenzas pon vegnir concedidas, sche
+1 Contribuziuns per occurrenzas pon vegnir concedidas, sche
 
 a)
 
-ellas augmentan il grad d'enconuschientscha dal Grischun sco regiun da turissem e la valur agiuntada dal turissem;
+ellas augmentan il grad d'enconuschientscha dal Grischun sco regiun da turissem e la valurisaziun dal turissem;
 
 b)
 
@@ -183,13 +206,9 @@ ellas èn d'ina impurtanza surregiunala;
 
 c)
 
-ellas correspundan a las finamiras da l'uniun Grischun vacanzas;
-
-d)
-
 ellas includan la marca Grischun en il concept da communicaziun da l'organisatura e da l'organisatur e
 
-e)
+d)
 
 las atgnas prestaziuns da l'organisatura e da l'organisatur e las contribuziuns da terzas persunas èn exauridas.
 
@@ -199,16 +218,15 @@ las atgnas prestaziuns da l'organisatura e da l'organisatur e las contribuziuns 
 Art.
 
 ALLOSCHAMENT
-13
+14
 
 Contribuziuns u emprests da daners, premissas
 
-1 Contribuziuns u emprests da daners a projects d'interpresas d'alloschament pon vegnir concedids, sche
+1 Contribuziuns u emprests da daners per projects d'interpresas d'alloschament pon vegnir concedids, sche
 
 a)
 
-la societad svizra da credit d'hotel (SCH) na sa participescha betg a la finanziaziun. Tar projects d'ina impurtanza
-speziala per l'economia regiunala po il chantun cumplettar las prestaziuns da la SCH;
+i sa tracta d'in project impurtant per l'economia regiunala u spezialmain innovativ;
 
 b)
 
@@ -228,12 +246,12 @@ la finanziaziun fundamentala confurma al martgà è avant maun.
 Art.
 
 INFRASTRUCTURAS
-14
+15
 
 Contribuziuns, premissas
 1. en general
 
-1 Contribuziuns per construir e renovar infrastructuras pon vegnir concedidas, sche
+1 Contribuziuns per construir e per renovar infrastructuras pon vegnir concedidas, sche
 
 a)
 
@@ -251,50 +269,54 @@ quint d'infrastructuras existentas;
 d)
 
 las atgnas prestaziuns che pon vegnir pretendidas vegnan furnidas e sche eventualas prestaziuns da terzas
-persunas vegnan exauridas e
+persunas vegnan exauridas;
 
 e)
 
-las infrastructuras che duain vegnir construidas èn per regla accessiblas a mintgin.
+las infrastructuras che duain vegnir construidas èn per regla accessiblas a mintgina ed a mintgin e
+
+f)
+
+in concept da gestiun è avant maun.
 
 2 Per projects dal concept dals implants da sport d'impurtanza naziunala (CISIN) sco er dal concept dals implants da
 
 sport d'impurtanza chantunala (CISIC) valan las disposiziuns specificas.
 Art.
 
-15
+16
 
 2. telefericas ed implants da far naiv
 
-Contribuziuns per construir e renovar telefericas ed implants da far naiv vegnan concedidas, sche quests adempleschan
-ils criteris fixads dal departament.
-Art.
-
-16
-
-3. CISIN
-
-Contribuziuns per construir e renovar implants da sport d'impurtanza naziunala vegnan concedidas, sche quests èn
-cuntegnids en il CISIN e vegnan correspundentamain sustegnids da la confederaziun.
+Contribuziuns per construir e per renovar telefericas ed implants da far naiv vegnan concedidas, sche quests
+adempleschan ils criteris fixads dal departament.
 Art.
 
 17
 
+3. CISIN
+
+Contribuziuns per construir e per renovar implants da sport d'impurtanza naziunala vegnan concedidas, sche quests èn
+cuntegnids en il CISIN e vegnan correspundentamain sustegnids da la confederaziun.
+Art.
+
+18
+
 4. CISIC
 
-Contribuziuns per construir e renovar stabiliments da sport d'impurtanza chantunala pon vegnir concedidas, sche quests
-èn cuntegnids en il CISIC ch'è vegnì concludì da la regenza.
+Contribuziuns per construir e renovar stabiliments da sport d'impurtanza chantunala pon vegnir concedidas, sche
+quests èn cuntegnids en il CISIC ch'è vegnì concludì da la regenza.
 V.
 Art.
 
-Industria, mastergn, prestaziun da servetsch
-18
+Industria, mastergn, servetschs
+19
 
 Creaziun ed amplificaziun dad IPM
 
-1 Projects d'interpresas pitschnas e mesaunas (IPM) cun potenzial da sa sviluppar ch'existan gia u che duain vegnir
+1 Projects d'interpresas pitschnas e mesaunas (IPM) cun in potenzial da sa sviluppar ch'existan gia u che duain vegnir
 
-fundadas da nov pon vegnir sustegnids cun contribuziuns u emprests da daners, sche
+fundads da nov pon vegnir sustegnids cun contribuziuns u emprests da daners, sche
 a)
 
 novas plazzas da lavur vegnan creadas u sche la valur da plazzas da lavur existentas vegn augmentada;
@@ -320,36 +342,33 @@ la finanziaziun fundamentala confurma al martgà è avant maun.
 
 Art.
 
-19
+20
 
 Avertura da martgads a l'exteriur
 
-1 Contribuziuns a l'avertura da martgads a l'exteriur pon vegnir concedidas, sche
+1 Contribuziuns per l'avertura da martgads a l'exteriur pon vegnir concedidas, sche
 
 a)
 
-novas plazzas da lavur vegnan creadas u sche la valur da plazzas da lavur existentas vegn augmentada cun quest
-project;
+novas plazzas da lavur vegnan creadas u sche plazzas da lavur existentas vegnan valurisadas cun quest project;
 
 b)
 
-in concept da commerzialisaziun per ils products e per las prestaziuns da servetsch è avant maun e
+in concept da commerzialisaziun per ils products e per ils servetschs è avant maun e
 
 c)
 
 i sa tracta qua d'ina emprima activitad commerziala a l'exteriur.
 
-2 Il chantun po sustegnair tals projects er cun atgnas activitads.
+2 Il chantun po sustegnair projects per avrir martgads a l'exteriur cun atgnas activitads.
 
 VI.
-
-Tecnologias d'infurmaziun e da communicaziun
-
 Art.
 
-20
+Tecnologias d'infurmaziun e da communicaziun
+21
 
-Avertura
+Access
 
 Contribuziuns u emprests da daners per l'avertura cun infrastructuras da telecommunicaziun pon vegnir concedidas,
 sche
@@ -363,12 +382,12 @@ la rentabilitad dal project vegn cumprovada en in plan da fatschenta.
 
 Art.
 
-21
+22
 
 Manaschi
 
-Contribuziuns al manaschi da servetschs da telecommunicaziun, en spezial a lur derasaziun, pon vegnir concedidas,
-sche
+Contribuziuns per il manaschi da servetschs da telecommunicaziun, en spezial per lur derasaziun, pon vegnir
+concedidas, sche
 a)
 
 els èn d'ina impurtanza surregiunala u sch'els concernan almain ina destinaziun turistica;
@@ -387,15 +406,15 @@ Mesiras federalas
 
 Art.
 
-22
+23
 
 Agid d'investiziun
 
-Il chantun sustegna las organisaziuns regiunalas ad elavurar e realisar ils concepts da svilup regiunals ed ils programs
-da plirs onns tenor la lescha federala davart agids d'investiziun per territoris da muntogna (LIM) 5 .
+Il chantun sustegna las organisaziuns regiunalas ad elavurar ed a realisar ils concepts da svilup regiunals ed ils
+programs da plirs onns tenor la lescha federala davart agids d'investiziun per territoris da muntogna (LIM) 4 .
 Art.
 
-23
+24
 
 Programs per promover las structuras
 
@@ -405,52 +424,64 @@ Programs per promover las structuras
 pretenda nagins agids finanzials.
 Art.
 
-24
+25
 
 Nova politica regiunala
 
-Il chantun po promover projects areguard la concepziun da la nova politica regiunala. El po sa participar a tals projects
-sco er consultar las purtadras ed ils purtaders dal project ed als sustegnair cun contribuziuns.
+Il chantun po promover projects sin basa dal program chantunal per realisar la nova politica regiunala. El po sa participar
+a tals projects sco er consultar las purtadras ed ils purtaders dal project ed als sustegnair cun contribuziuns. El surpiglia
+las incumbensas che la confederaziun ha assegnà ad el.
+2 Ils detagls da la concessiun vegnan reglads dal departament.
+
 VIII.
 
 Programs d'organisaziuns internaziunalas
 
 Art.
 
-25
+26
 
 Organisaziuns internaziunalas
 
-1 Contribuziuns a programs e projects d'organisaziuns internaziunalas vegnan concedidas, sch'i pon vegnir rinforzadas
+1 Contribuziuns per programs e projects d'organisaziuns internaziunalas vegnan concedidas, sch'i las relaziuns
 
-las relaziuns internaziunalas u sch'i po vegnir promovì il svilup economic da las regiuns cun il project.
-2 Il chantun po er sa participar activamain a tals projects.
-3 En connex cun programs e projects d'organisaziuns internaziunalas po il chantun far part a commembranzas.
+internaziunalas pon vegnir rinforzadas u sch'il svilup economic da las regiuns po vegnir promovì cun il project.
+2 Il chantun po sa participar activamain a tals projects.
+3 Tar programs e tar projects d'organisaziuns internaziunalas po il chantun far part a commembranzas.
 
 IX.
 Art.
 
 Organisaziuns regiunalas
-26
+27
 
 Prestaziuns
 
-1 Contribuziuns ad organisaziuns regiunalas vegnan fixadas annualmain.
+1 Contribuziuns ad organisaziuns regiunalas pon vegnir concedidas, sche
+
+a)
+
+ellas pussibiliteschan in manaschament da las regiuns efficazi e
+
+b)
+
+la cunvegna da prestaziun che sto vegnir controllada periodicamain vegn ademplida.
+
 2 Il chantun po er pajar contribuziuns als custs d'organisaziuns regiunalas, sche agids finanzials da la confederaziun n'èn
 
 betg pussaivels.
-3 Il chantun po sustegnair organisaziuns regiunalas e la collavuraziun surregiunala er cun atgnas activitads.
+3 Il chantun po sustegnair organisaziuns regiunalas e la collavuraziun surregiunala cun atgnas activitads.
 
 Art.
 
-27
+28
 
-Import da la contribuziun
+Import da las contribuziuns
 
 L'import da las contribuziun sa drizza tenor
 a)
 
-il cuntegn ed il success tar la realisaziun dal program da plirs onns e da las finamiras fixadas cun il UET;
+il cuntegn ed il success da las mesiras ch'èn vegnidas fixadas cun il UET;
 
 b)
 
@@ -458,36 +489,63 @@ la capacitad da prestaziun dal secretariat en il sectur da la promoziun dal svil
 
 X.
 
+Projects innovativs
+
+Art.
+
+29
+
+Structuras turisticas cumpetitivas
+
+1 Contribuziuns per sviluppar organisaziuns per la gestiun da destinaziuns (OGD), organisaziuns turisticas futuras (OTF)
+
+u contribuziuns per reorganisar Grischun vacanzas pon vegnir concedidas, sche
+a)
+
+questas organisaziuns correspundan al concept da realisaziun "structuras cumpetitivas e repartiziun da las
+incumbensas en il turissem grischun";
+
+b)
+
+la cunvegna da prestaziun vegn ademplida.
+
+2 Contribuziuns per studis e per concepts pon vegnir concedidas, sche tals correspundan al concept da realisaziun
+
+"structuras cumpetitivas e repartiziun da las incumbensas en il turissem grischun".
+3 Il chantun po sustegnair projects per promover structuras turisticas cumpetitivas cun atgnas activitads.
+
+XI.
+
 Procedura
 
 Art.
 
-28
+30
 
 Dumondas
 
 1 Dumondas per prestaziuns tenor questa ordinaziun ston vegnir inoltradas al UET.
 2 Las petentas ed ils petents èn obligads da dar tut ils scleriments ch'èn necessaris per giuditgar la dumonda.
 
-XI.
+XII.
 
 Disposiziuns finalas
 
 Art.
 
-29
+31
 
 Aboliziun dal dretg vertent
 
-Il mument che questa ordinaziun entra en vigur vegnan abolidas las disposiziuns executivas tar l'ordinaziun per
-promover l'economia publica en il chantun Grischun dals 23 da mars 1998 6 .
+L'ordinaziun per promover il svilup economic en il chantun Grischun dals 26 d'october 2004 5 vegn abolida
 Art.
 
-30
+32
 
 Entrada en vigur
 
-L'ordinaziun entra en vigur cun la lescha per promover il svilup economic en il chantun Grischun 7 .
+Questa ordinaziun entra en vigur ensemen cun la revisiun parziala da la lescha per promover il svilup economic en il
+chantun Grischun dals 17 d'avrigl 2007 6 .
 annotaziun finala
 1
 
@@ -499,20 +557,16 @@ DG 932.100
 
 3
 
-versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4306; entrà en vigur il 1. da schaner 2007
+DG 932.100
 
 4
 
-DG 932.100
+CS 901.1
 
 5
 
-CS 901.1
+CUL 2004, FUC 3683
 
 6
 
-CUL 1998_4050
-
-7
-
-1. da november 2004
+entrada en vigur il 1. da settember 2007

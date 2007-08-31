@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39810/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/39815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -13,25 +13,25 @@ format: "pdf"
 (Wirtschaftsentwicklungsverordnung)
 Gestützt auf Art. 45 Absatz 1 der Kantonsverfassung 1 und Art. 20 des Gesetzes über die Förderung der wirtschaftlichen
 Entwicklung im Kanton Graubünden 2
-von der Regierung erlassen am 26. Oktober 2004
+von der Regierung erlassen am 14. August 2007
 I.
-
-Zuständigkeiten
-
 Art.
 
-1 3
+Zuständigkeiten
+1
 
 Departement, Dienststelle
 
-Zuständiges Departement für die Förderung der wirtschaftlichen Entwicklung ist das Departement für Volkswirtschaft und
-Soziales (Departement). Kantonale Dienststelle ist das Amt für Wirtschaft und Tourismus (AWT).
+1 Zuständiges Departement für die Förderung der wirtschaftlichen Entwicklung ist das Departement für Volkswirtschaft
+
+und Soziales (Departement). Kantonale Dienststelle ist das Amt für Wirtschaft und Tourismus (AWT).
+2 Zuständiges Departement für die neuen Verkehrsverbindungen gemäss Art. 17b des
+
+Wirtschaftsentwicklungsgesetzes 3 ist das Bau-, Verkehrs- und Forstdepartement.
 II.
-
-Allgemeine Massnahmen
-
 Art.
 
+Allgemeine Massnahmen
 2
 
 Studien und Konzepte
@@ -44,7 +44,7 @@ Art.
 
 Forschung und Entwicklung
 
-1 Beiträge an Forschungsprojekte werden in der Regel gewährt, wenn das Vorhaben auch vom Bund, von der
+1 Beiträge an Forschungsprojekte können gewährt werden, wenn das Vorhaben in der Regel auch vom Bund, von der
 
 Europäischen Union, vom Schweizerischen Nationalfonds oder ähnlichen Institutionen gefördert wird.
 2 Beiträge an die Entwicklung von Produkten und Dienstleistungen können gewährt werden, wenn das Vorhaben
@@ -70,13 +70,12 @@ c)
 der Aufbau neuer Wirtschaftsbereiche gefördert werden kann.
 
 Art.
-1
 
 5
 
 Institutionen
 
-Beiträge an Institutionen können gewährt werden, wenn
+1 Beiträge an Institutionen können gewährt werden, wenn
 
 a)
 
@@ -85,14 +84,14 @@ Umsetzungskonzepten für Branchen, Regionen und KMU geschaffen werden und
 
 b)
 
-die jährlich zu überprüfende Leistungsvereinbarung eingehalten wird.
+die periodisch zu überprüfende Leistungsvereinbarung eingehalten wird.
 
 2 Beiträge an Forschungsinstitutionen können gewährt werden, wenn diese für den Wirtschaftsstandort Graubünden von
 
 besonderer Bedeutung und in der Regel international anerkannt sind.
 3 Mitgliedschaften können eingegangen werden, wenn diese in einem direkten Zusammenhang mit den Zielsetzungen
 
-des Wirtschaftsentwicklungsgesetzes 4 stehen.
+des Wirtschaftsentwicklungsgesetzes stehen.
 Art.
 
 6
@@ -109,12 +108,14 @@ Kooperationsprojekte
 1 Beiträge an überbetriebliche Kooperationsprojekte können gewährt werden, wenn diese innovativ sind und zur
 
 Steigerung der Wettbewerbsfähigkeit der beteiligten Unternehmungen beitragen.
-2 Der Kanton kann solche Projekte auch mit eigenen Aktivitäten unterstützen.
+2 Der Kanton kann Kooperationsprojekte mit eigenen Aktivitäten unterstützen.
 
 III.
-Art.
 
 Standortmarketing
+
+Art.
+
 8
 
 Standortpromotion
@@ -143,8 +144,28 @@ b)
 
 Arbeitsplätze geschaffen werden.
 
-2 Der Kanton kann solche Projekte auch mit eigenen Aktivitäten unterstützen.
+2 Der Kanton kann Projekte zur Standortentwicklung mit eigenen Aktivitäten unterstützen.
 
+Art.
+
+10
+
+Marke Graubünden
+
+1 Beiträge an Projekte oder Institutionen zur Förderung und Pflege der Regionenmarke Graubünden können gewährt
+
+werden, wenn
+a)
+
+diese der Strategie und den Zielen der Marke Graubünden entsprechen und
+
+b)
+
+die periodisch zu überprüfende Leistungsvereinbarung eingehalten wird.
+
+2 Der Kanton kann Projekte zur Förderung und Pflege der Regionenmarke Graubünden mit eigenen Aktivitäten
+
+unterstützen.
 IV.
 
 Tourismus und Sportanlagen
@@ -155,14 +176,14 @@ GRAUBÜNDEN FERIEN
 
 Art.
 
-10
+11
 
 Vertretung
 
 Der Kanton beansprucht einen Sitz im Vorstand und in der Revisionsstelle des Vereins Graubünden Ferien.
 Art.
 
-11
+12
 
 Leistungsvereinbarung
 
@@ -173,7 +194,7 @@ mindestens drei Jahre gilt. Die erbrachten Leistungen und deren Wirkung werden j
 Art.
 
 VERANSTALTUNGEN
-12
+13
 
 Beiträge, Voraussetzungen
 
@@ -189,13 +210,9 @@ diese von überregionaler Bedeutung sind;
 
 c)
 
-diese den Zielsetzungen des Vereins Graubünden Ferien entsprechen;
-
-d)
-
 diese die Marke Graubünden in das Kommunikationskonzept des Veranstalters einbeziehen und
 
-e)
+d)
 
 die Eigenleistungen des Veranstalters und Beiträge Dritter ausgeschöpft sind.
 
@@ -205,7 +222,7 @@ die Eigenleistungen des Veranstalters und Beiträge Dritter ausgeschöpft sind.
 Art.
 
 BEHERBERGUNG
-13
+14
 
 Beiträge oder Darlehen, Voraussetzungen
 
@@ -213,8 +230,7 @@ Beiträge oder Darlehen, Voraussetzungen
 
 a)
 
-sich die Schweizerische Gesellschaft für Hotelkredit (SGH) nicht an der Finanzierung beteiligt. Bei Projekten von
-besonderer regionalwirtschaftlicher Bedeutung kann der Kanton die Leistungen der SGH ergänzen;
+es sich um ein regionalwirtschaftlich bedeutsames oder besonders innovatives Projekt handelt;
 
 b)
 
@@ -234,7 +250,7 @@ die marktübliche Grundfinanzierung vorliegt.
 Art.
 
 INFRASTRUKTUREN
-14
+15
 
 Beiträge, Voraussetzungen
 1. Im Allgemeinen
@@ -256,18 +272,22 @@ bestehenden Infrastrukturen Rechnung trägt;
 
 d)
 
-die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft werden und
+die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft werden;
 
 e)
 
-die zu erstellenden Infrastrukturen in der Regel jedermann zugänglich sind.
+die zu erstellenden Infrastrukturen in der Regel jedermann zugänglich sind und
+
+f)
+
+ein Betriebskonzept vorliegt.
 
 2 Bei Projekten des nationalen Sportanlagenkonzeptes (NASAK) sowie des kantonalen Sportanlagenkonzeptes (KASAK)
 
 gelten die spezifischen Bestimmungen.
 Art.
 
-15
+16
 
 2. Bergbahnen und Schneeanlagen
 
@@ -275,7 +295,7 @@ Beiträge an den Bau und die Erneuerung von Bergbahnen und Schneeanlagen werden 
 Departement festgelegten Kriterien erfüllen.
 Art.
 
-16
+17
 
 3. NASAK
 
@@ -283,7 +303,7 @@ Beiträge an den Bau und die Erneuerung von Sportanlagen von nationaler Bedeutun
 NASAK enthalten sind und entsprechend vom Bund unterstützt werden.
 Art.
 
-17
+18
 
 4. KASAK
 
@@ -293,7 +313,7 @@ V.
 Art.
 
 Industrie, Gewerbe, Dienstleistung
-18
+19
 
 Auf- und Ausbau von KMU
 
@@ -325,7 +345,7 @@ die marktübliche Grundfinanzierung vorliegt.
 
 Art.
 
-19
+20
 
 Erschliessung von Auslandmärkten
 
@@ -343,18 +363,17 @@ c)
 
 es sich dabei um eine erstmalige ausländische Geschäftstätigkeit handelt.
 
-2 Der Kanton kann solche Projekte auch mit eigenen Aktivitäten unterstützen.
+2 Der Kanton kann Projekte für die Erschliessung von Auslandmärkten mit eigenen Aktivitäten unterstützen.
 
 VI.
 Art.
 
 Informations- und Kommunikationstechnologien
-20
+21
 
 Erschliessung
 
-1 Beiträge oder Darlehen für die Erschliessungen mit Telekommunikationsinfrastrukturen können gewährt werden, wenn
-
+Beiträge oder Darlehen für die Erschliessungen mit Telekommunikationsinfrastrukturen können gewährt werden, wenn
 a)
 
 das Projekt von regionaler Bedeutung ist und
@@ -365,7 +384,7 @@ die Wirtschaftlichkeit des Projekts in einem Businessplan dargelegt wird.
 
 Art.
 
-21
+22
 
 Betrieb
 
@@ -389,16 +408,16 @@ Bundesmassnahmen
 
 Art.
 
-22
+23
 
 Investitionshilfe
 
 Der Kanton unterstützt die regionalen Organisationen bei der Überarbeitung und Umsetzung der regionalen
 Entwicklungskonzepte und der Mehrjahresprogramme gemäss Bundesgesetz über Investitionshilfe für Berggebiete
-(IHG) 5 .
+(IHG) 4 .
 Art.
 
-23
+24
 
 Strukturförderprogramme
 
@@ -408,26 +427,30 @@ Strukturförderprogramme
 Finanzhilfen verlangt.
 Art.
 
-24
+25
 
 Neue Regionalpolitik
 
-Der Kanton kann Projekte im Hinblick auf die Ausgestaltung der Neuen Regionalpolitik fördern. Er kann sich an solchen
-Projekten beteiligen sowie die Projektträger beraten und mit Beiträgen unterstützen.
+1 Der Kanton kann Projekte aufgrund des kantonalen Umsetzungsprogramms zur Neuen Regionalpolitik fördern. Er kann
+
+sich an solchen Projekten beteiligen sowie die Projektträger beraten und mit Beiträgen unterstützen. Er übernimmt die
+vom Bund ihm übertragenen Aufgaben.
+2 Die Einzelheiten der Gewährung regelt das Departement.
+
 VIII.
 
 Programme von internationalen Organisationen
 
 Art.
 
-25
+26
 
 Internationale Organisationen
 
 1 Beiträge an Programme und Projekte internationaler Organisationen werden gewährt, wenn mit dem Vorhaben
 
 internationale Beziehungen gestärkt werden oder die wirtschaftliche Entwicklung der Regionen gefördert wird.
-2 Der Kanton kann sich an solchen Vorhaben auch aktiv beteiligen.
+2 Der Kanton kann sich an solchen Vorhaben aktiv beteiligen.
 3 Im Zusammenhang mit Programmen und Projekten von internationalen Organisationen kann der Kanton
 
 Mitgliedschaften eingehen.
@@ -435,27 +458,35 @@ IX.
 Art.
 
 Regionale Organisationen
-26
+27
 
 Leistungen
 
-1 Beiträge an regionale Organisationen werden jährlich festgelegt.
+1 Beiträge an regionale Organisationen können gewährt werden, wenn
+
+a)
+
+damit ein effizientes Regionalmanagement ermöglicht und
+
+b)
+
+die periodisch zu überprüfende Leistungsvereinbarung eingehalten wird.
+
 2 Der Kanton kann auch dann Beiträge an Aufwendungen von regionalen Organisationen leisten, wenn keine
 
 Finanzhilfen des Bundes möglich sind.
-3 Der Kanton kann regionale Organisationen und überregionale Zusammenarbeit auch durch eigene Aktivitäten
+3 Der Kanton kann regionale Organisationen und überregionale Zusammenarbeit durch eigene Aktivitäten unterstützen.
 
-unterstützen.
 Art.
 
-27
+28
 
 Beitragshöhe
 
 Die Höhe der Beiträge richtet sich nach
 a)
 
-Inhalt und Erfolg bei der Umsetzung des Mehrjahresprogramms und der mit dem AWT vereinbarten Ziele;
+Inhalt und Erfolg der mit dem AWT vereinbarten Massnahmen;
 
 b)
 
@@ -463,36 +494,65 @@ Leistungsfähigkeit der Geschäftsstelle im Bereich der Förderung der wirtschaf
 
 X.
 
+Innovative Projekte
+
+Art.
+
+29
+
+Wettbewerbsfähige Tourismusstrukturen
+
+1 Beiträge an den Aufbau von Destinationsmanagement-Organisationen (DMO), zukünftigen Tourismusorganisationen
+
+(zTO) oder an die Neuausrichtung von Graubünden Ferien können gewährt werden, wenn
+a)
+
+diese mit dem Umsetzungskonzept "Wettbewerbsfähige Strukturen und Aufgabenteilung im Bündner Tourismus"
+übereinstimmen;
+
+b)
+
+die Leistungsvereinbarung eingehalten wird.
+
+2 Beiträge an Studien und Konzepte können gewährt werden, wenn diese mit dem Umsetzungskonzept
+
+"Wettbewerbsfähige Strukturen und Aufgabenteilung im Bündner Tourismus" übereinstimmen.
+3 Der Kanton kann Projekte zur Förderung von wettbewerbsfähigen Tourismusstrukturen mit eigenen Aktivitäten
+
+unterstützen.
+XI.
+
 Verfahren
 
 Art.
 
-28
+30
 
 Gesuche
 
 1 Gesuche für Leistungen gemäss dieser Verordnung sind dem AWT einzureichen.
 2 Die Gesuchsteller sind verpflichtet, alle zur Beurteilung notwendigen Auskünfte zu erteilen.
 
-XI.
+XII.
 
 Schlussbestimmungen
 
 Art.
 
-29
+31
 
 Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des In-Kraft-Tretens dieser Verordnung werden die Ausführungsbestimmungen zur Verordnung über
-die Wirtschaftsförderung im Kanton Graubünden vom 23. März 1998 6 aufgehoben.
+Die Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden vom 26. Oktober 2004 5
+wird aufgehoben.
 Art.
 
-30
+32
 
-In-Kraft-Treten
+Inkrafttreten
 
-Die Verordnung tritt mit dem Gesetz über die Förderung der wirtschaftlichen Entwicklung in Kraft 7 .
+Diese Verordnung tritt zusammen mit der Teilrevision des Gesetzes über die Förderung der wirtschaftlichen Entwicklung
+im Kanton Graubünden vom 17. April 2007 in Kraft 6 .
 Endnoten
 1
 
@@ -504,20 +564,16 @@ BR 932.100
 
 3
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4306; am 1. Januar 2007 in Kraft getreten
+BR 932.100
 
 4
 
-BR 932.100
+SR 901.1
 
 5
 
-SR 901.1
+AGS 2004, KA 3683
 
 6
 
-AGS 1998_4050
-
-7
-
-1. November 2004
+Am 1. September 2007 in Kraft getreten
