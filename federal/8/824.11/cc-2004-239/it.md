@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20040501-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 27 aprile 2004)
+del 15 aprile 2004 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19961 sul servizio
@@ -110,45 +110,55 @@ d’impiego rimborsa le spese in proporzione al costo dell’abbonamento (costo 
 
 privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica di
 50 centesimi.
-Art. 6
+Art. 63
 
 Importi relativi agli impieghi all’estero
 (art. 29 cpv. 1 lett. f LSC, art. 65 e 68 OSCi)
 
-1 Se, in caso di impieghi all’estero, gli importi accordati conformemente agli artico-
+1 Se, in caso di impieghi all’estero, gli importi accordati conformemente agli arti-
 
-li 2 e 3 non coprono i costi effettivi, l’istituto d’impiego rifonde alla persona che
+coli 2 e 3 non coprono i costi effettivi, l’istituto d’impiego rifonde alla persona che
 presta servizio i maggior costi comprovati in misura pari all’importo che verserebbe
 ai propri lavoratori svizzeri nella stessa situazione.
-2 Se il costo della vita nel paese estero in cui è prestato un impiego si situa nettamen-
+2 Se il costo della vita nel paese estero in cui è prestato un impiego si situa netta-
 
-te al di sotto di quello in Svizzera, l’istituto d’impiego può versare indennità per il
-vitto inferiori agli importi prescritti dall’articolo 3. Non può tuttavia applicare importi inferiori a quelli che versa ai propri lavoratori svizzeri nella stessa situazione. È
-vietato all’istituto d’impiego equiparare la persona che presta servizio ai volontari
-che operano al suo interno e che si assumono parzialmente o totalmente i costi di
+mente al di sotto di quello in Svizzera, l’istituto d’impiego può versare le indennità
+prescritte dagli articoli 2, 3 e 5 capoverso 2 calcolando importi inferiori a quelli
+previsti. Non può tuttavia applicare importi inferiori a quelli che versa ai propri
+lavoratori svizzeri nella stessa situazione. Se non indennizza lavoratori svizzeri in
+questo paese, esso paga i costi effettivi di vitto, ma versa al minimo 10 franchi per
+ogni giorno (2 franchi per la colazione e rispettivamente 4 franchi per il pranzo e la
+cena).
+3 È vietato all’istituto d’impiego equiparare la persona che presta servizio ai volon-
+
+tari che operano al suo interno e che si assumono parzialmente o totalmente i costi di
 vitto e altre spese, come anche ai volontari che non ricevono alcuna indennità.
-Art. 7
-
-Diritto vigente: abrogazione
-
-L’ordinanza del DFE del 15 luglio 19923 sull’esecuzione della prestazione di lavoro
-degli obiettori di coscienza (OPL-DFE) è abrogata.
 
 3
 
 2
 
-[RU 1992 1537]
+Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
 
 Prestazioni in denaro a favore delle persone che prestano servizio civile
 
-Art. 8
+Art. 7
 
 824.11
+
+Diritto vigente: abrogazione
+
+L’ordinanza del DFE del 15 luglio 19924 sull’esecuzione della prestazione di lavoro
+degli obiettori di coscienza (OPL-DFE) è abrogata.
+Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
+
+4
+
+[RU 1992 1537]
 
 3
 
