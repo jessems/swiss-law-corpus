@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "177.11"
 title: "LOI sur la profession d'avocat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121966/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/121980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22025"
 format: "pdf"
 ---
@@ -51,13 +51,13 @@ pénaux et aux causes qui appellent l'application de la loi cantonale sur l'expr
 4
 
 Sont réservées les dispositions des lois sur la représentation des parties B, sur la profession d'agent d'affaires breveté C, sur
-le notariat D et les dispositions qui autorisent la représentation par d'autres mandataires, notamment des lois sur le Tribunal
-des baux E, sur la juridiction du travail F et sur la juridiction et la procédure administratives G.
+le notariat Det les dispositions qui autorisent la représentation par d'autres mandataires, notamment des lois sur le Tribunal
+des baux E, sur la juridiction du travail Fet sur la juridiction et la procédure administratives G.
 b) limites
 Art. 3
 1
 L'avocat ne peut représenter ni assister les parties devant le juge de paix dans les causes relevant de l'article 113 de la loi
-d'organisation judiciaire A. L'article 321, alinéa 2 du Code de procédure civile B est réservé.
+d'organisation judiciaire A. L'article 321, alinéa 2 du Code de procédure civile Best réservé.
 Art. 4
 Libre choix de l'avocat
 1
@@ -66,7 +66,7 @@ faire usage de ce droit, de choisir librement son avocat.
 2
 
 Sont réservés les cas d'assistance judiciaire, ceux relevant de la loi fédérale sur l'aide aux victimes d'infractions (ci-après :
-LAVI) A et les défenses pénales d'office.
+LAVI) Aet les défenses pénales d'office.
 Art. 5
 Incompatibilités
 1
@@ -92,22 +92,17 @@ Art. 8
 Contraventions 2
 1
 Toute personne qui commet une contravention à l'article précédent est punissable de l'amende.
-2
-
-…
-
 3
+4
 
 La poursuite est exercée conformément aux dispositions de la loi sur les contraventions A.
+
+Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du condamné, peut être
+ordonnée.
 
 177.11
 
 L. profession d'avocat
-
-4
-
-Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du condamné, peut être
-ordonnée.
 
 Chapitre II
 
@@ -138,6 +133,10 @@ Le Tribunal cantonal nomme un suppléant pour chaque membre.
 
 La Chambre est pourvue d'un secrétariat tenu par le Tribunal cantonal. Un greffier du Tribunal cantonal fonctionne
 comme secrétaire de la Chambre.
+6
+
+Les décisions rendues par la Chambre ou par son président, par délégation, peuvent faire l’objet d’un émolument fixé
+selon un règlement du Tribunal cantonal A.
 Art. 10
 Compétences
 1
@@ -215,32 +214,26 @@ DES STAGIAIRES
 Art. 17
 Conditions d'admission au stage 3
 1
-Tout titulaire d'une licence en droit suisse délivrée par une université suisse ou titulaire d'un diplôme équivalent, délivré
-par une université de l'un des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle de diplômes, peut
-requérir son inscription au tableau des stagiaires, s'il satisfait aux conditions prescrites à l'article 8, alinéa 1 de la loi
-fédérale du 23 juin 2000 sur la libre circulation des avocats A (ci-après : loi fédérale), s'il produit la déclaration d'un avocat
-habilité à former des stagiaires, certifiant son entrée en stage et si, en outre, il satisfait à l'une des conditions suivantes :
-a. production d'une pièce officielle établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une
-Faculté de droit suisse ou étrangère ; la valeur d'une thèse sera préalablement contrôlée par le Tribunal cantonal qui
-pourra demander le préavis de l'Université de Lausanne ;
-b. justification de l'obtention, après deux semestres d'études au moins, d'un diplôme d'études juridiques post-grade délivré
-par une université suisse ou étrangère ; la valeur d'un diplôme post-grade sera préalablement contrôlée par le Tribunal
-cantonal qui pourra demander le préavis de l'Universit¿ de Lausanne ;
-c. exercice, dans les cinq années antérieures à l'inscription au tableau des stagiaires, d'une activité juridique d'au moins
-deux ans, agréée par le Tribunal cantonal.
-
+Tout titulaire d’une licence ou d'un bachelor universitaire en droit suisse délivré par une université suisse ou tout titulaire
+d'un diplôme équivalent, délivré par une université de l'un des Etats qui ont conclu avec la Suisse un accord de
+reconnaissance mutuelle de diplômes, peut requérir son inscription au tableau des stagiaires, s'il satisfait aux conditions
+prescrites à l'article 8, alinéa 1 de la loi fédérale du 23 juin 2000 sur la libre circulation des avocats (ci-après : loi fédérale)
+A
+et s'il produit la déclaration d'un avocat habilité à former des stagiaires, certifiant son entrée en stage.
 Art. 18
 Avocats habilités à former des stagiaires 3
 1
 Sont habilités à former des stagiaires les avocats inscrits au registre cantonal qui ont au moins cinq ans de pratique dans le
-canton et qui n'ont pas fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession.
+canton et qui n'ont pas fait l'objet d'une mesure disciplinaire d’interdiction temporaire de pratiquer au cours des cinq
+dernières années ou d’une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, à moins que
+cette condamnation ne figure plus sur l’extrait privé du casier judiciaire.
 Art. 19
 Tableau des stagiaires 3
 1
 Le Tribunal cantonal dresse et tient à jour le tableau des stagiaires.
 2
 
-Il tient une liste des activités qu'il a agréées au sens de l'article 17, litt. c et renseigne sur les conditions d'accès au stage.
+Il renseigne sur les conditions d’accès au stage et à l’examen.
 
 Art. 20
 Serment
@@ -264,7 +257,7 @@ Devant les instances cantonales, les stagiaires assument les défenses pénales 
 2
 
 Ils peuvent, sous la direction et sous la responsabilité d'un avocat, assister les parties devant les juridictions civile et
-administrative, et la partie civile ou la victime au sens de la LAVI A devant les tribunaux pénaux.
+administrative, et la partie civile ou la victime au sens de la LAVI Adevant les tribunaux pénaux.
 3
 
 La police d'assurance responsabilité professionnelle du maître de stage couvre également la responsabilité professionnelle
@@ -291,25 +284,33 @@ Art. 26
 Conditions d'admission aux examens 3
 1
 Pour être admis aux examens d'avocat, le stagiaire doit :
-a. être inscrit depuis deux ans au moins au tableau des stagiaires ;
+a. être titulaire soit d'un bachelor universitaire en droit suisse et d’un master universitaire en droit suisse ou d'un master en
+droit jugé équivalent selon l'article 7 LLCA A, soit d’une licence en droit suisse ;
+b. avoir été inscrit au tableau des avocats stagiaires et exercé le barreau deux ans au moins sous la direction d'un avocat
+habilité à former des stagiaires et produire une attestation de sa part certifiant ce qui précède. L’article 21, alinéa 2 est
+réservé ;
+c. produire des déclarations attestant de la manière dont le candidat a procédé devant les tribunaux d'arrondissement.
+2
+Les conditions de l'article 8, alinéa 1 de la loi fédérale doivent être remplies.
 
 177.11
 
 L. profession d'avocat
 
-b. avoir exercé le barreau deux ans au moins sous la direction d'un avocat habilité à former des stagiaires et produire un
-témoignage favorable de sa part. L'article 21, alinéa 2 est réservé ;
-c. produire des déclarations attestant de la manière dont le candidat a procédé devant les tribunaux d'arrondissement.
-2
+2bis
 
-Les conditions de l'article 8, alinéa 1 de la loi fédérale A doivent être remplies. Lorsque l'inscription a été admise selon
-l'article 17, alinéa 1, litt. a, le grade universitaire correspondant doit avoir été obtenu.
+Après consultation de la Chambre des avocats, le Tribunal cantonal peut en outre subordonner l’admission aux examens
+à la fréquentation de cours spécifiques liés à l’exercice de la profession.
 3
 
 Le candidat adresse au Tribunal cantonal une demande d'admission, en produisant les documents nécessaires.
 
+4
+
+Après consultation de la Chambre des avocats, le Tribunal cantonal détermine quels sont les bachelors et les masters
+universitaires ouvrant l’accès respectivement au stage d’avocat et aux examens d’avocat.
 Art. 27
-Commission d'examens 3
+Commission d'examens{3}
 1
 La commission d'examens est nommée pour deux ans par le Tribunal cantonal.
 2
@@ -333,7 +334,7 @@ Les examens comprennent quatre épreuves écrites qui portent sur la rédaction 
 juridiques et un examen oral, qui porte sur l'exposé d'un cas pratique, ainsi qu'une plaidoirie.
 2
 
-Un règlement A détermine l'organisation, le contenu, le mode d'appréciation des examens ainsi que la finance d'inscription.
+Un règlement Adétermine l'organisation, le contenu, le mode d'appréciation des examens ainsi que la finance d'inscription.
 
 Art. 29
 Résultat des examens
@@ -370,7 +371,7 @@ Art. 31
 Conditions 3
 1
 Tout avocat titulaire d'un brevet d'avocat qui veut requérir son inscription au registre cantonal des avocats doit satisfaire
-aux conditions des articles 7 et 8 de la loi fédérale A.
+aux conditions des articles 7, alinéas 1 et 2, et 8 de la loi fédérale A.
 2
 
 Le Tribunal cantonal, sur préavis du Département des institutions et des relations extérieures B, dresse la liste des
@@ -526,7 +527,7 @@ Art. 43
 Renvoi aux dispositions générales
 1
 Tout avocat ressortissant d'un Etat membre de l'UE ou de l'AELE qui exerce une activité dans le canton est soumis aux
-dispositions de la loi fédérale A et de la présente loi.
+dispositions de la loi fédérale Aet de la présente loi.
 
 SECTION IV
 
@@ -537,7 +538,7 @@ Art. 44
 Conditions pour exercer dans le canton
 1
 La Chambre des avocats peut autoriser un avocat ressortissant d'un Etat non membre de l'UE ou de l'AELE à plaider dans
-un cas spécial devant les juridictions vaudoises. Les articles 21 et suivants de la loi fédérale A sont applicables par analogie.
+un cas spécial devant les juridictions vaudoises. Les articles 21 et suivants de la loi fédérale Asont applicables par analogie.
 2
 
 La Chambre peut déléguer cette compétence à son président.
@@ -558,7 +559,7 @@ L'avocat a droit à des honoraires fixés en tenant compte du temps consacré à
 délais d'exécution de celui-ci, de l'importance des intérêts en cause, du résultat obtenu et de son expérience.
 2
 
-Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus à titre de dépens et en arrête le tarif.
+Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus à titre de dépens et en arrête le tarif A.
 
 Art. 46
 
@@ -851,23 +852,33 @@ EMPL :
 177.11-01
 lien vers version 1
 
+(RA/FAO 2002 420)
+
+Entrée en vigueur le 01.01.2003
+
+(RA/FAO 21.04.2006)
+
 modif. en bloc le 21.03.2006
 
 3ème débat :
 
 18.09.2002 pm 3169, 3186, 3196 24.09.2002 am 3400, 3407
 
-(RA/FAO 21.04.2006)
-
 ev le 01.07.2006
+
+(RA/FAO 16.06.2006)
 
 EMPL :
 
 1er débat :
 
+2ème débat :
+
 07.03.2006 pm 8432
 
 07.03.2006 pm 8432
+
+21.03.2006 pm 9271
 
 Art.
 9
@@ -913,6 +924,15 @@ Alinéa(s)
 1
 1
 
+177.11-04
+lien vers version 4
+
+Art.
+27
+
+Alinéa(s)
+2
+
 Modification
 
 modif. en bloc le 04.07.2006
@@ -933,9 +953,9 @@ Modification
 Modification
 Modification
 
-(RA/FAO 2002 420)
+modif. en bloc le 12.06.2007
 
-Entrée en vigueur le 01.01.2003
+Modification
 
 lien vers article
 
@@ -958,7 +978,10 @@ lien vers article
 lien vers article
 lien vers article
 
-(RA/FAO 16.06.2006)
+(RA/FAO 29.06.2007)
+lien vers texte FAO
+
+lien vers article
 
 historique article
 
@@ -985,142 +1008,174 @@ historique article
 historique article
 historique article
 
-Tableau des commentaires (LPAv)
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+historique article
 
 177.11
 
-en vigueur
+Tableau des commentaires (LPAv)
 
-actes liés
 lien vers acte en vigueur
 
 Loi sur la profession d'avocat (LPAv)
 du 24.09.2002
-Art. Préambule
-
-lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+Préambule
+Comm. A :
 
 Art. 2
 
 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
-Comm. B : Loi du 05.09.1944 sur la représentation des parties (RSV 176.11)
-Comm. C : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-Comm. D : Loi du 29.06.2004 sur le notariat (RSV 178.11)
-Comm. E : Loi du 13.12.1981 sur le Tribunal des baux (RSV 173.655)
-Comm. F : Loi du 17.05.1999 sur la juridiction du travail (RSV 173.61)
-Comm. G : Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
+
+Comm. A :
+Comm. B :
+Comm. C :
+Comm. D :
+Comm. E :
+Comm. F :
+Comm. G :
 
 Art. 3
 
 lien vers article
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
-Comm. B : Code de procédure civile du 14.12.1966 (RSV 270.11)
+
+Comm. A :
+Comm. B :
 
 Art. 4
 
 lien vers article
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+
+Comm. A :
 
 Art. 8
 
 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions (RSV 312.11)
+
+Comm. A :
+
+Art. 9
+
+lien vers article
+
+Comm. A :
 
 Art. 15
 
 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
+
+Comm. A :
 
 Art. 17
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 22
 
 lien vers article
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+
+Comm. A :
 
 Art. 26
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 28
 
 lien vers article
-Comm. A : Règlement du 03.12.2002 pour les examens d'avocat (RSV 177.11.2)
+
+en vigueur
+
+Comm. A :
 
 Art. 29
 
 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
+
+Comm. A :
 
 Art. 31
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-Comm. B : Actuellement Département des finances et des relations extérieures
+
+Comm. A :
+Comm. B :
 
 Art. 34
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 35
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 37
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 39
 
 lien vers article
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+
+Comm. A :
 
 Art. 41
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 43
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 44
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
+
+Art. 45
+
+lien vers article
+
+Comm. A :
 
 Art. 48
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 51
 
 lien vers article
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
-Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives (RSV 173.36)
+
+Comm. A :
+Comm. B :
 
 Art. 56
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. A :
 
 Art. 63
 
 lien vers article
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
-Art. 68
-
-lien vers article
-Comm. A : Celles-ci sont entré en vigueur le 01.01.2007 (RO 2006 438)
+Comm. A :
