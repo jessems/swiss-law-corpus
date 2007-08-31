@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "862.2"
 title: "Gesetz über die Beaufsichtigung der Mobiliarversicherungen"
 lang: "de"
-version: "1926-01-01"
-source: "https://www.lexfind.ch/tolv/121249/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/121253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21928"
 format: "pdf"
 ---
@@ -31,14 +31,17 @@ Direktion des Regierungsrates3 herabzusetzen. Im Wiederholungsfall
 können sie durch Beschluss des Regierungsrates angehalten werden,
 die zur Prüfung ihrer sämtlichen Mobiliarversicherungsverträge nötigen
 Unterlagen zu liefern.
-§ 6. Übertretungen dieses Gesetzes und der Ausführungserlasse
+§ 6. 1 Übertretungen dieses Gesetzes und der Ausführungserlasse
 werden mit Polizeibusse bis zu Fr. 1000 bestraft.
-Die zuständige Direktion des Regierungsrates ist befugt, auf Kosten
-der Fehlbaren die zum Vollzug des Gesetzes erforderlichen Anordnungen zu treffen.
+2 Die zuständige Direktion des Regierungsrates ist befugt, auf Kosten der Fehlbaren die zum Vollzug des Gesetzes erforderlichen Anordnungen zu treffen.
 § 7. Der Regierungsrat erlässt die Ausführungsbestimmungen2.
-§ 8. Dieses Gesetz tritt am 1. Januar 1926 in Kraft.
+§ 8.
 
-X. X. 03 - xx
+1. 1. 08 - 59
+
+1
+
+Dieses Gesetz tritt am 1. Januar 1926 in Kraft.
 
 1
 
@@ -46,7 +49,7 @@ X. X. 03 - xx
 
 Gesetz über die Beaufsichtigung der Mobiliarversicherungen
 
-Durch dieses Gesetz werden alle damit in Widerspruch stehenden
+2 Durch dieses Gesetz werden alle damit in Widerspruch stehenden
 früheren Erlasse aufgehoben, insbesondere das Gesetz betreffend
 Aufsicht des Staates über Versicherung von Fahrhabe und von der
 kantonalen Brandassekuranzanstalt nicht einverleibten Gebäuden gegen Feuerschaden vom 21. Dezember 1852 und die dazu gehörende
@@ -57,9 +60,9 @@ die Brandversicherungsanstalt für die Gebäude im Kanton Zürich vom
 1
 
 OS 33, 171 und GS VI, 675.
-862.21.
-3 Direktion des Innern gemäss § 20 des G betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar
-1899 (172.1).
+LS 862.21.
+3 Direktion der Justiz und des Innern gemäss Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR) vom
+18. Juli 2007 (LS 172.11).
 4 Fünf Rappen pro Tausend gemäss RRB vom 8. Januar 1931.
 2
 
