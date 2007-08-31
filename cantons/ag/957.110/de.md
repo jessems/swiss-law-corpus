@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "957.110"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1123/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/1127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/380"
 format: "pdf"
 ---
@@ -23,15 +23,14 @@ betreffend Anwendung der Art. 11 und 12 der Vollziehungsverordnung 3),
 beschliesst:
 § 1
 Die Aufsicht über das Mass- und Gewichtswesen wird im Namen des
-Regierungsrates durch das Departement Volkswirtschaft und Inneres
-ausgeübt (Art. 22 4) des Bundesgesetzes). 5)
+Regierungsrates durch das Departement Gesundheit und Soziales ausgeübt (Art. 13 des Bundesgesetzes). 4)
 2
-Dieser ist ein Inspektorat für Mass und Gewicht für das ganze Kantonsgebiet (Polizeikommando 6)) beigegeben, welchem insbesondere folgende
-Verrichtungen zukommen:
+Diesem ist ein Inspektorat für Mass und Gewicht für das ganze Kantonsgebiet (Amt für Verbraucherschutz) beigegeben, welchem insbesondere
+folgende Verrichtungen zukommen 5):
 1. Aufsicht über die Eichmeister und über die denselben übergebenen
 Probemasse, Probegewichte und sonstigen Eichgerätschaften,
-2. 1) Vermittlung des Verkehrs des Departements Volkswirtschaft und
-Inneres mit den Eichmeistern und umgekehrt,
+2. 1) Vermittlung des Verkehrs des Departements Gesundheit und Soziales
+mit den Eichmeistern und umgekehrt,
 1
 
 1) Heute: Bundesgesetz über das Messwesen vom 9. Juni 1977 (SR 941.20)
@@ -41,13 +40,13 @@ Inneres mit den Eichmeistern und umgekehrt,
 3) Aufgehoben durch § 9 der Längenmass-Verordnung des EJPD vom 8. April
 
 1991 (SR 941.201).
-4) Heute: Art. 13 des Bundesgesetzes
-5) Fassung
+4) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
 
-gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 455).
-6) Heute: Amt für Wirtschaft und Arbeit (AWA)
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 137).
+5) Fassung des Einleitungssatzes gemäss Ziff. II./3. der Verordnung über die
+Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz vom 4. Juli
+2007, in Kraft seit 1. September 2007 (AGS 2007 S. 137).
 
 1
 
@@ -67,7 +66,7 @@ Ergebnisse der periodischen Nachschauen.
 § 2
 1
 Für jeden Bezirk besteht eine Eichstätte. Zur Vollziehung der einschlägigen Gesetze und Verordnungen wird auf die Dauer von vier Jahren
-durch das Departement Volkswirtschaft und Inneres die nötige Zahl der
+durch das Departement Gesundheit und Soziales die nötige Zahl der
 Eichmeister aus Sachkundigen gewählt. 3)
 2
 Dieselben werden von den Bezirksämtern in Pflicht genommen und in
@@ -91,15 +90,14 @@ Märkten, bei Festwirtschaften und in allen Fällen, in denen nicht bis zur
 allgemeinen Nachschau zugewartet werden kann. Gelegentlich soll auch
 1
 
-1) Fassung
+1) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
 
-gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 455).
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 137).
 2) Heute: Art. 13 des Bundesgesetzes
-3) Fassung gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 455).
+3) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 138).
 
 2
 
@@ -120,8 +118,7 @@ sollen durch die Eichmeister jährlich einmal, und zwar auf Kosten der
 betreffenden Inhaber geprüft werden. Schnellwaagen sind anlässlich der
 periodischen Nachschau zur Prüfung auf die Eichstätten zu verbringen.
 § 7 1)
-Die Rapporterstattung über die in den §§ 5 und 6 vorgenommene Nachschau erfolgt nach Formular an das Bezirksamt zuhanden des
-Departements Volkswirtschaft und Inneres.
+Die Rapporterstattung über die in den §§ 5 und 6 vorgenommene Nachschau erfolgt nach Formular an das Bezirksamt zuhanden des Departements Gesundheit und Soziales.
 § 8 2)
 Für ihre Tätigkeit erhalten die Eichmeister:
 1. eine Arbeitsentschädigung gemäss der Gebührenordnung des Bundesrates vom 21. Dezember 1962/6. Juni 1966 (Art. 91 Ziff. 1 lit. b
@@ -132,11 +129,10 @@ Arbeit unter diesen Grenzen, so ist ein Stundenentschädigung von Fr.
 2. eine Reisezeitentschädigung von Fr. 10.– pro Stunde,
 3. 1) eine Kilometerentschädigung (inkl. Materialtransport) nach Massgabe des Dekretes über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2),
 
-1) Fassung
+1) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
 
-gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 455).
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 138).
 2) Fassung gemäss Verordnung vom 22. Dezember 1966, in Kraft seit 1. Januar
 1967 (AGS Bd. 6 S. 535).
 
@@ -158,8 +154,8 @@ keine Gebühren bezieht.
 
 § 9 3)
 Beschwerden gegen Eichmeister bezüglich ihrer Amtshandlungen und der
-Anwendung des Tarifs werden vom Departement Volkswirtschaft und
-Inneres auf Bericht des Inspektorates endgültig erledigt.
+Anwendung des Tarifs werden vom Departement Gesundheit und
+Soziales auf Bericht des Inspektorates entschieden.
 § 10
 Ausser der Aufsichtsbehörde für Mass und Gewicht und den Eichmeistern
 sind auch die Bezirksämter und die Ortspolizeibehörden verpflichtet,
@@ -179,20 +175,20 @@ der Brückenwaagen zu vergewissern, sowie Einsicht in die Waagbücher
 zu nehmen.
 4
 Der Waagegebührentarif unterliegt der Genehmigung des Departements
-Volkswirtschaft und Inneres. 4)
+Gesundheit und Soziales. 4)
 1
 
 1) Fassung gemäss § 17 Abs. 8 der Verordnung über Spesen, Sitzungsgelder und
 
-übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001 (AGS
-2001 S. 22).
+übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
+(AGS 2001 S. 22).
 2) SAR 165.170
-3) Fassung gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 456).
-4) Fassung gemäss Ziff. 117 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 456).
+3) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 138).
+4) Fassung gemäss Ziff. II./3. der Verordnung über die Gebühren in den Bereichen
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit
+1. September 2007 (AGS 2007 S. 138).
 
 4
 
