@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84106/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/84107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf"
 ---
@@ -21,11 +21,8 @@ Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 5 und Schlusstitel Art. 52 des schweizerischen Zivilgesetzbuches,
 
 beschliesst:
-
 I. Titel:
-
 Zuständige Behörden und Verfahren
-
 1. Abschnitt: Gerichtsbehörden
 §1
 
@@ -37,14 +34,18 @@ I. Einzelrichter
 
 Der Einzelrichter entscheidet im summarischen Verfahren auf Grund des Zivil4
 gesetzbuches und des Partnerschaftsgesetzes folgende Fälle:
+
 1. Aus dem Personenrecht
-a) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
-b) Klagen auf Gegendarstellung ohne Überweisungsmöglichkeit ins ordentliche
+a) Klagen zum Schutz gegen Gewalt, Drohungen oder Nachstellungen (Art. 28b
+ZGB);
+b) Begehren zur Aufhebung, Abänderung oder Verlängerung von Massnahmen
+gegen häusliche Gewalt (Art. 28b Abs. 4 ZGB und § 19b Polizeiverordnung);
+c) vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28c-e ZGB)
+d) Klagen auf Gegendarstellung ohne Überweisungsmöglichkeit ins ordentliche
 Verfahren und ohne Beschränkung der Beweismittel. Rechtsmittel haben
 keine aufschiebende Wirkung (Art. 28 I ZGB)
-c) Verschollenerklärung einer Person (Art. 35 ZGB)
-d) Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB)
-
+e) Verschollenerklärung einer Person (Art. 35 ZGB)
+f) Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB)
 2. Aus dem Familienrecht
 a) Zustimmung zur Eheschliessung einer entmündigten Person (Art. 94 Abs. 2
 ZGB)
@@ -58,8 +59,7 @@ sowie Verpflichtungen eines Ehegatten zur Auskunft (Art. 166, 169 und
 d) Massnahmen zum Schutze der ehelichen Gemeinschaft (Art. 172-180
 ZGB)
 e) Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstandes (Art. 185-187, 189-191 ZGB)
-
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 1
 
@@ -137,6 +137,7 @@ g) Einräumung von Zahlungsfristen (Art. 23 PartG)
 h) Zuweisung von Miteigentum (Art. 24 PartG)
 i) Aufhebung des Vermögensvertrages (Art. 25 Abs. 4 PartG)
 2
+
 Der Einzelrichter entscheidet im beschleunigten Verfahren über:
 a) Ungültigkeits-, Scheidungs-, Trennungs- und Abänderungsklagen sowie gemeinsame Trennungs- und Scheidungsbegehren (Art. 106, 111 bis 117 und
 129 ZGB), ferner verfahrensleitend über vorsorgliche Massnahmen (Art. 137
@@ -147,7 +148,7 @@ und 329 ZGB);
 d) Ungültigkeits- und Auflösungsklagen sowie gemeinsame Auflösungsbegehren (Art. 9, 10, 29-35 PartG), ferner verfahrensleitend über vorsorgliche
 Massnahmen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 3
 
@@ -275,7 +276,7 @@ a) Aufsicht über Stiftungen, die ihrer Bestimmung nach dem Kanton oder
 mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB)
 b) Abänderung der Organisation oder des Zweckes einer Stiftung (Art. 85, 86
 Abs. 1, 86a und 86b ZGB)
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 5
 
@@ -386,7 +387,7 @@ II. Juristische Personen nach kantonalem Recht
 Bestehende Allmendgenossenschaften und ähnliche Körperschaften im Sinne
 von Art. 59 Abs. 3 ZGB sind Genossenschaften des kantonalen öffentlichen
 Rechtes.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 7
 
@@ -518,7 +519,7 @@ Pflichtwidrigkeiten Kenntnis erhalten, sind zur Anzeige verpflichtet.
 
 2
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 9
 
@@ -655,7 +656,7 @@ Vormundschaftsbehörde unter Beizug eines Arztes (Art. 397e Ziffer 5 ZGB).
 
 Liegt Gefahr im Verzuge, ist jeder in der Schweiz zur selbständigen Berufsausübung zugelassene Arzt befugt, die fürsorgerische Freiheitsentziehung anzuordnen (Art. 314a Abs. 3, Art. 397b Abs. 2 ZGB).
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 11
 
@@ -787,7 +788,7 @@ verderbliche Waren können auch freihändig verkauft werden.
 Erweist sich die Fortsetzung eines Gewerbes als wünschbar, so trifft der Notar
 die hiefür notwendigen Massnahmen unter Vorbehalt der Genehmigung durch
 den Einzelrichter (Art. 585 ZGB).
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 13
 
@@ -923,7 +924,7 @@ Trifft dies für beide aneinandergrenzenden Grundstücke zu, so haben deren
 Eigentümer die Einfriedungen (Zäune, Mauern und dergleichen) längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
 3
 Grünhecken sind alljährlich zurückzuschneiden.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 15
 
@@ -1059,7 +1060,7 @@ gehört, dem Unternehmen zugestimmt, so sind die übrigen Grundeigentümer
 zum Beitritt verpflichtet.
 3
 Im Übrigen ordnet der Kantonsrat das Verfahren.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 17
 
@@ -1196,7 +1197,7 @@ I. Allgemeines
 Das Grundbuch wird nach politischen Gemeinden angelegt.
 Der Notar ist der Grundbuchverwalter.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 19
 
@@ -1346,7 +1347,7 @@ ist, abgeändert.
 Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze
 41
 an.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 21
 
@@ -1439,7 +1440,7 @@ Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbeh
 überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 2
 Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet
-werden, können an die nach neuem Recht zuständigen Rechtsmittelinstanz
+werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz
 weitergezogen werden.
 § 97
 
@@ -1475,25 +1476,25 @@ GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 198
 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987
 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom
 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar
-2005 (GS 21-7) und vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b).
+2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b) und
+vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) .
 2
 Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein
 (Abl 1978 1075); Änderung vom 4. Februar 1998 in der Volksabstimmung vom 1. Juli 2000 mit
 18 117 Ja gegen 7100 Nein.
-
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 23
 
 210.100
 3
 
-Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-c in der Fassung vom
-7. März 1985, Bst. d in der Fassung vom und Bst. e aufgehoben am 27. Oktober 1999; Ziffer 2
-Bst. a-l in der Fassung vom und Bst. m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a
-aufgehoben; Ziffer 4 Bst. g in der Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a – i neu eingefügt
-am 22. November 2006. Abs. 2 Bst . a, b und c (neu) in der Fassung vom 27. Oktober 1999
-sowie Bst. d neu eingefügt am 22. November 2006..
+Abs. 1 Einleitung in der Fassung vom 22. November 2006; Ziffer 1 Bst. a-b neu eingefügt am
+28. Juni 2007, bisherige Bst. a-d werden zu Bst. c-f; Ziffer 2 Bst. a-l in der Fassung vom und Bst.
+m und n aufgehoben am 27. Oktober 1999; Ziffer 3 Bst. a aufgehoben; Ziffer 4 Bst. g in der
+Fassung vom 14. Mai 1987 und Ziffer 5 Bst. a–i neu eingefügt am 22. November 2006. Abs. 2
+Bst . a, b und c (neu) in der Fassung vom 27. Oktober 1999 sowie Bst. d neu eingefügt am 22.
+November 2006..
 4
 SR 211.231.
 5
@@ -1583,18 +1584,18 @@ Abl 1979 741.
 
 41
 42
+43
 
 GS 7-16.
+GS 7-160.
 
 24
 
 210.100
-43
 44
 45
 46
 
-GS 7-160.
 GS 7-203.
 GS 16-871.
 § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
@@ -1621,9 +1622,9 @@ am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), v
 Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl
 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am
 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435),
-vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675) und vom 22. November 2006 am 1.
-Januar 2007 (Abl 2007 51).
+vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar
+2007 (Abl 2007 51) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 25
