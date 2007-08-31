@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.421"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2000-01-26"
-source: "https://www.lexfind.ch/tolv/123921/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/123925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22282"
 format: "pdf"
 ---
@@ -25,25 +25,25 @@ Fachrichtungen und Lehrbereiche gemäss Anhang sowie weitere
 Organisationseinheiten mit besonderen Reglementen.
 
 2. Abschnitt: Fakultätsversammlung
-§ 2. Die Fakultätsversammlung setzt sich zusammen aus der ZusammenGesamtheit der ordentlichen und ausserordentlichen Professorinnen setzung
+§ 2. 1 Die Fakultätsversammlung setzt sich zusammen aus der ZusammenGesamtheit der ordentlichen und ausserordentlichen Professorinnen setzung
 und Professoren sowie der Assistenzprofessorinnen und -professoren
 der Fakultät.
-Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5%
+2 Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5%
 der Anzahl der Professorinnen und Professoren entspricht, mindestens aber je zwei Delegierte.
-Die Stabsstellenleiterin oder der Stabsstellenleiter nimmt mit beratender Stimme an den Sitzungen teil.
-§ 3. Die Fakultätsversammlung stellt Antrag zuhanden der Uni- Zuständigkeiten
-versitätsleitung auf:
-1. Schaffung, Umwandlung, Aufhebung und Umbenennung von
-Lehrstühlen, Instituten und anderen Organisationseinheiten,
-2. Berufung, Beförderung und Entlassung von Professorinnen und
-Professoren,
-3. Vereinbarungen über fakultätsübergreifende Zusammenschlüsse,
-4. Zusammensetzung von Berufungskommissionen.
-Ihr obliegt die Antragstellung zuhanden der Erweiterten Universitätsleitung in folgenden Bereichen:
+3 Die Stabsstellenleiterin oder der Stabsstellenleiter nimmt mit
+beratender Stimme an den Sitzungen teil.
+§ 3. 1 Die Fakultätsversammlung stellt Antrag zuhanden der Uni- Zuständigkeiten
+versitätsleitung auf:4
+1. Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und anderen Organisationseinheiten,
+2. Entlassung von Professorinnen und Professoren,
+3. Vereinbarungen über fakultätsübergreifende Zusammenschlüsse.
+2 Ihr obliegt die Antragstellung zuhanden der Erweiterten Universitätsleitung in folgenden Bereichen:
 1. Genehmigung des Organisationsreglements der Fakultät,
 2. Erlass und Änderung der Prüfungs- und Promotionsordnungen,
 3. Erteilung und Entzug der venia legendi,
-1.10.00 - 30
+4. Verleihung des Professorentitels an Privatdozentinnen und -dozenten,
+
+1. 10. 07 - 58
 
 1
 
@@ -51,11 +51,10 @@ Ihr obliegt die Antragstellung zuhanden der Erweiterten Universitätsleitung in 
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
-4. Verleihung des Professorentitels an Privatdozentinnen und -dozenten,
 5. Bewilligung zur Weiterführung des Professorentitels bei vorzeitigem Rücktritt,
 6. Entscheidung über die Verleihung von anderen akademischen
 Titeln.
-Sie ist abschliessend zuständig für die
+3 Sie ist abschliessend zuständig für die
 1. Wahl der Dekanin oder des Dekans, der Prodekaninnen und
 Prodekane,
 2. Wahl der Vertreterinnen oder Vertreter der vollamtlichen Professorinnen und Professoren in den Fakultätsausschuss,
@@ -77,12 +76,17 @@ universitärer Regelungen,
 Dekanin
 oder Dekan
 
-§ 4. Die Dekanin oder der Dekan leitet die Fakultät und vertritt
+§ 4. 1 Die Dekanin oder der Dekan leitet die Fakultät und vertritt
 sie gegen aussen.
-Ihr oder ihm obliegt die Antragstellung zuhanden der Universitätsleitung in folgenden Bereichen:
+2 Ihr oder ihm obliegt die Antragstellung zuhanden der Universitätsleitung in folgenden Bereichen:
 1. Fakultätsbudget, konsolidiert aus den Budgets der Institute und
 weiteren Organisationseinheiten,
 2. Entwicklungs- und Finanzplanung der Fakultät.
+3 Sie oder er ist zuständig für die Vorbereitung und Antragstellung
+zuhanden der Fakultätsversammlung in folgenden Bereichen:4
+1. Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und weiteren Organisationseinheiten,
+2. Entlassung von Professorinnen und Professoren,
+3. Erlass von Richtlinien und Reglementen.
 
 2
 
@@ -90,13 +94,8 @@ Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
 415.421
 
-Sie oder er ist zuständig für die Vorbereitung und Antragstellung
-zuhanden der Fakultätsversammlung in folgenden Bereichen:
-1. Schaffung, Umwandlung, Aufhebung und Umbenennung von
-Lehrstühlen, Instituten und weiteren Organisationseinheiten,
-2. Berufung, Beförderung und Entlassung von Professorinnen und
-Professoren,
-3. Erlass von Richtlinien und Reglementen.
+4
+
 Die Dekanin oder der Dekan ist insbesondere zuständig für die
 1. Vorbereitung, Einberufung und Leitung von Sitzungen der Fakultätsversammlung und des Fakultätsausschusses,
 2. Aufsicht über die Institute,
@@ -118,14 +117,22 @@ und Prodekane,
 Kommissionen,
 14. Schwerpunktsetzung und strategische Ausrichtung der Fakultät,
 15. Anstellung der Stabsstellenleiterin bzw. des Stabsstellenleiters.
-Die Dekanin oder der Dekan ist für alle Angelegenheiten der
+5 Die Dekanin oder der Dekan ist für alle Angelegenheiten der
 Fakultät zuständig, die keinem anderen Organ übertragen sind.
-§ 5. Die Dekanin oder der Dekan sowie die Prodekaninnen und Fakultätsvorstand
+§ 5. 1 Die Dekanin oder der Dekan sowie die Prodekaninnen und Fakultätsvorstand
 Prodekane bilden den Fakultätsvorstand.
-Die Prodekaninnen und Prodekane unterstützen die Dekanin oder
-den Dekan. Die Dekanin oder der Dekan kann sich durch die Prodekaninnen und Prodekane vertreten lassen.
+2 Die Prodekaninnen und Prodekane unterstützen die Dekanin
+oder den Dekan. Die Dekanin oder der Dekan kann sich durch die
+Prodekaninnen und Prodekane vertreten lassen.
+3 Der Fakultätsvorstand beantragt bei der Universitätsleitung die
+Zusammensetzung der Berufungskommissionen.3
+4 Er ist in dringenden Fällen im Einverständnis mit der Universitätsleitung zuständig für die Einleitung von Direktberufungsverfahren.3
+§ 6. 1 Die Dekanin oder der Dekan wird durch die Fakultäts- Wahl, Amtsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine ein- dauer und
+Amtsantritt
+malige Wiederwahl ist zulässig.
+des Fakultätsvorstandes
 
-1.10.00 - 30
+1. 10. 07 - 58
 
 3
 
@@ -133,23 +140,20 @@ den Dekan. Die Dekanin oder der Dekan kann sich durch die Prodekaninnen und Prod
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
-Wahl, Amtsdauer und
-Amtsantritt
-des Fakultätsvorstandes
-
-§ 6. Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine einmalige Wiederwahl ist zulässig.
-Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Eine
+2 Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Eine
 zweimalige Wiederwahl ist zulässig. Jedes stimmberechtigte Mitglied
 der Fakultät ist vorschlagsberechtigt.
-Die Dekanin oder der Dekan sowie die Prodekaninnen und Prodekane treten das Amt jeweils am 1. März an.
+3 Die Dekanin oder der Dekan sowie die Prodekaninnen und Prodekane treten das Amt jeweils am 1. August an.4
 
 Ablösung der
 Dekanin oder
 des Dekans
 
-§ 7. Spätestens zwei Semester vor Ablauf der Amtszeit gibt die
+§ 7. 1 Spätestens zwei Semester vor Ablauf der Amtszeit gibt die
 Dekanin oder der Dekan bekannt, ob sie oder er sich für eine Wiederwahl zur Verfügung stellt.
-Der Fakultätsausschuss schlägt geeignete Kandidatinnen und Kandidaten zur Wahl vor. Auch jedes stimmberechtigte Mitglied der Fakultät ist vorschlagsberechtigt.
+2 Der Fakultätsausschuss schlägt geeignete Kandidatinnen und
+Kandidaten zur Wahl vor. Auch jedes stimmberechtigte Mitglied der
+Fakultät ist vorschlagsberechtigt.
 
 Ersatzwahl
 der Dekanin
@@ -157,28 +161,28 @@ oder des Dekans
 vor Ablauf
 der Amtszeit
 
-§ 8. Bei vorzeitigem Rücktritt oder dauernder Verhinderung der
-Amtsausübung der Dekanin oder des Dekans hat eine Ersatzwahl zu
-erfolgen.
-Die Ersatzwahl kann unterbleiben, sofern innert sechs Monaten
+§ 8. 1 Bei vorzeitigem Rücktritt oder dauernder Verhinderung
+der Amtsausübung der Dekanin oder des Dekans hat eine Ersatzwahl
+zu erfolgen.
+2 Die Ersatzwahl kann unterbleiben, sofern innert sechs Monaten
 ordentliche Neuwahlen durchzuführen sind. In diesem Fall führt eine
 Prodekanin oder ein Prodekan, die oder der von der Fakultätsversammlung als Stellvertreterin bzw. Stellvertreter der Dekanin oder
 des Dekans bestimmt wird, die Geschäfte weiter.
 
 Freistellung
 
-§ 9. Während ihrer Amtsdauer werden die Dekanin oder der
+§ 9. 1 Während ihrer Amtsdauer werden die Dekanin oder der
 Dekan und die Prodekaninnen und Prodekane in angemessenem
 Rahmen von Verpflichtungen in Forschung, Lehre und Dienstleistungen freigestellt.
-Die Universitätsleitung entscheidet über den Umfang der Freistellung.
+2 Die Universitätsleitung entscheidet über den Umfang der Freistellung.
 
 Dekanat
 
-§ 10. Der Fakultätsvorstand, die Stabsstellenleiterin oder der
+§ 10. 1 Der Fakultätsvorstand, die Stabsstellenleiterin oder der
 Stabsstellenleiter mit ihrem oder seinem Stab sowie das Sekretariat
 bilden das Dekanat.
-Der Dekanin oder dem Dekan obliegt die Bestellung des Sekretariats.
-Die Dekanin oder der Dekan leitet das Dekanat.
+2 Der Dekanin oder dem Dekan obliegt die Bestellung des Sekretariats.
+3 Die Dekanin oder der Dekan leitet das Dekanat.
 
 4
 
@@ -187,40 +191,39 @@ Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 415.421
 
 4. Abschnitt: Fakultätsausschuss
-§ 11. Der Fakultätsausschuss setzt sich zusammen aus dem Fakul- Zusammentätsvorstand, den Vorsteherinnen oder Vorstehern der Lehrbereiche, setzung
-zwei Vertreterinnen oder Vertretern der vollamtlichen Professorinnen
-oder Professoren sowie je einem oder einer Delegierten der Privatdozentinnen und -dozenten, der Assistierenden und der Studierenden.
-§ 12. Zuhanden der Fakultätsversammlung obliegt dem Fakul- Zuständigkeiten
-tätsausschuss die Vorbereitung und Antragstellung in folgenden Bereichen:
+§ 11.4 Der Fakultätsausschuss setzt sich zusammen aus der Deka- Zusammennin oder dem Dekan, den Prodekaninnen und den Prodekanen, je setzung
+einer Vertreterin oder einem Vertreter der nicht durch die Prodekaninnen und Prodekane vertretenen Studienrichtungen sowie je einer
+oder einem Delegierten der Privatdozentinnen und -dozenten, der
+Assistierenden und der Studierenden.
+§ 12.4 1 Zuhanden der Fakultätsversammlung obliegt dem Fakul- Zuständigkeiten
+tätsausschuss die Vorbereitung und Antragstellung in folgenden
+Bereichen:
 1. Erteilung der Diplome,
 2. Promotionen,
 3. Verleihung von Auszeichnungen und Preisen,
 4. Erteilung und Entzug der venia legendi,
 5. Gastprofessuren,
-6. Vorschläge für die Wahl der Mitglieder der Berufungskommissionen,
-7. in Ausnahmefällen Direktberufungsverfahren im Einverständnis
-mit der Universitätsleitung,
-8. Vorschläge für die Wahl der Mitglieder ständiger und nichtständiger Fakultätskommissionen und ihrer Präsidentinnen oder Präsidenten.
-1.
-2.
-3.
-4.
-
-Er ist abschliessend zuständig für die
-Lehrangebote (Stundenpläne) und Lehraufträge,
-Validierung von Teil- und Gesamtprüfungen,
-Stellungnahme zu Rekursen,
-Wahl der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Gremien.
-
-§ 13. Die Vertreterinnen oder Vertreter der vollamtlichen Pro- Wahl, Amtsfessorinnen und Professoren werden durch die Fakultätsversammlung dauer und
+6. Vorschläge für die Wahl der Mitglieder ständiger und nichtständiger Fakultätskommissionen und ihrer Präsidentinnen oder Präsidenten.
+2 Er ist abschliessend zuständig für die
+1. Lehrangebote (Stundenpläne) und Lehraufträge,
+2. Validierung von Teil- und Gesamtprüfungen,
+3. Stellungnahme zu Rekursen,
+4. Wahl der Delegierten der Fakultät in gesamtuniversitäre und
+ausseruniversitäre Gremien,
+5. Stellungnahme zuhanden der Universitätsleitung in Bezug auf die
+Anträge der Berufungs- und Beförderungskommissionen an die
+Universitätsleitung.
+3 Die Fakultätsversammlung kann dem Fakultätsausschuss weitere
+Aufgaben übertragen.
+§ 13.4 Die Vertreterinnen oder Vertreter der Studienrichtungen Wahl, Amtswerden durch die Fakultätsversammlung auf eine Amtsdauer von zwei dauer und
 der
-auf eine Amtsdauer von zwei Jahren gewählt. Eine einmalige Wieder- Amtsantritt
-vollamtlichen
-wahl ist zulässig. Der Amtsantritt ist jeweils der 1. März.
-Professorinnen
-und Professoren
+Jahren gewählt. Eine einmalige Wiederwahl ist zulässig. Der Amts- Amtsantritt
+Vertreterinnen
+antritt ist jeweils der 1. August.
+und Vertreter
+der Studienrichtungen
 
-1.10.00 - 30
+1. 10. 07 - 58
 
 5
 
@@ -231,19 +234,20 @@ Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 5. Abschnitt: Lehrbereiche (Abteilungen)
 Organisation
 
-§ 14. Die Fakultät umfasst die im Anhang aufgeführten Lehrbereiche.
-Die Lehrbereichsversammlungen setzen sich zusammen aus der
+§ 14. 1 Die Fakultät umfasst die im Anhang aufgeführten Lehrbereiche.
+2 Die Lehrbereichsversammlungen setzen sich zusammen aus der
 Gesamtheit der ordentlichen und ausserordentlichen Professorinnen
 und Professoren sowie der Assistenzprofessorinnen und -professoren
 der jeweiligen Lehrbereiche.
-Jede Lehrbereichsversammlung wählt aus ihren Reihen eine ordentliche oder ausserordentliche Professorin als Vorsteherin oder einen
-ordentlichen oder ausserordentlichen Professor als Vorsteher sowie
-eine Stellvertreterin oder einen Stellvertreter für eine Amtsperiode
-von zwei Jahren. Eine einmalige Wiederwahl ist möglich. Der Amtsantritt ist jeweils der 1. März.
+3 Jede Lehrbereichsversammlung wählt aus ihren Reihen eine
+ordentliche oder ausserordentliche Professorin als Vorsteherin oder
+einen ordentlichen oder ausserordentlichen Professor als Vorsteher
+sowie eine Stellvertreterin oder einen Stellvertreter für eine Amtsperiode von zwei Jahren. Eine einmalige Wiederwahl ist möglich. Der
+Amtsantritt ist jeweils der 1. März.
 
 Zuständigkeiten
 
-§ 15. Den Lehrbereichen obliegt zuhanden des Fakultätsausschusses:
+§ 15. 1 Den Lehrbereichen obliegt zuhanden des Fakultätsausschusses:
 1. die Ausarbeitung der Prüfungs- und Promotionsordnungen,
 2. die Ausarbeitung, Koordination und Organisation von Studienkonzepten,
 3. die Verabschiedung von Studienordnungen und Wegleitungen,
@@ -253,7 +257,7 @@ Bereich,
 6. die Regelung der Weiterbildung,
 7. die Zertifizierung von Weiterbildungs- oder Nachdiplomstudiengängen,
 8. die Qualitätssicherung der Lehre.
-Die Vorsteherin oder der Vorsteher eines Lehrbereiches leitet die
+2 Die Vorsteherin oder der Vorsteher eines Lehrbereiches leitet die
 Lehrbereichsversammlung. Er oder sie ist abschliessend zuständig für
 1. die Anerkennung von Studienleistungen und Diplomen von anderen Hochschulen,
 2. die Gewährleistung der Beratung der Studierenden in Fragen der
@@ -264,46 +268,49 @@ Ständige und
 nichtständige
 Kommissionen
 
-§ 16. Für wichtige Aufgaben werden ständige Kommissionen eingesetzt.
-Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
+§ 16. 1 Für wichtige Aufgaben werden ständige Kommissionen
+eingesetzt.
+2 Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
 6
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
 415.421
 
-§ 17. Die Berufungskommissionen sind nichtständige Kommis- Berufungskommissionen
+§ 17. 1 Die Berufungskommissionen sind nichtständige Kommis- Berufungskommissionen
 sionen.
-Sie setzen sich aus mindestens sieben Mitgliedern zusammen. Jeder
-Stand entsendet je eine Delegierte oder einen Delegierten. In der
-Regel soll mindestens eine Professorin Einsitz nehmen können.
-Mindestens ein Mitglied gehört in der Regel nicht der Universität
-Zürich an. Der Berufungsantrag ist in der Regel durch auswärtige Gutachten zu stützen.
+2 Sie setzen sich aus mindestens sieben Mitgliedern zusammen.
+Jeder Stand entsendet je eine Delegierte oder einen Delegierten. In
+der Regel soll mindestens eine Professorin Einsitz nehmen können.
+3 Es sind mindestens zwei externe Expertinnen oder Experten in
+die Berufungskommissionen aufzunehmen. Der Berufungsantrag ist in
+der Regel durch auswärtige Gutachten zu stützen.4
 
 2. Teil: Verfahrensvorschriften
 1. Abschnitt: Sitzungen
-§ 18. Die Fakultätsversammlung und der Fakultätsausschuss tre- Ordentliche
-ten in der Regel zwei- bis dreimal während der Lehrveranstaltungszeit Sitzungen
-zusammen.
-Die Lehrbereichsversammlungen treten nach Bedarf, mindestens
+§ 18. 1 Die Fakultätsversammlung und der Fakultätsausschuss Ordentliche
+treten in der Regel zwei- bis dreimal während der Lehrveranstaltungs- Sitzungen
+zeit zusammen.
+2 Die Lehrbereichsversammlungen treten nach Bedarf, mindestens
 aber einmal pro Semester, zusammen.
-§ 19. Eine ausserordentliche Sitzung der Fakultätsversammlung Ausserordentfindet auf Verlangen der Dekanin oder des Dekans, gemäss beson- liche Sitzungen
+§ 19. 1 Eine ausserordentliche Sitzung der Fakultätsversammlung Ausserordentfindet auf Verlangen der Dekanin oder des Dekans, gemäss beson- liche Sitzungen
 derem Beschluss des Fakultätsausschusses oder auf Begehren von mindestens einem Drittel der stimmberechtigten Mitglieder der Fakultätsversammlung statt.
-Ausserordentliche Sitzungen des Fakultätsausschusses können von
-der Dekanin oder vom Dekan nach Bedarf oder auf Verlangen von
-mindestens einem Drittel der Mitglieder des Fakultätsausschusses einberufen werden.
-Eine ausserordentliche Sitzung einer Lehrbereichsversammlung
+2 Ausserordentliche Sitzungen des Fakultätsausschusses können
+von der Dekanin oder vom Dekan nach Bedarf oder auf Verlangen
+von mindestens einem Drittel der Mitglieder des Fakultätsausschusses
+einberufen werden.
+3 Eine ausserordentliche Sitzung einer Lehrbereichsversammlung
 findet auf Verlangen der Vorsteherin oder des Vorstehers oder auf
 Begehren von mindestens einem Drittel der stimmberechtigten Mitglieder der Lehrbereichsversammlung statt.
 § 20. Einladungen und Tagesordnungen für die Fakultätsver- Einberufung
 sammlung und den Fakultätsausschuss sowie die Lehrbereichsversammlungen sind in der Regel mindestens sechs Kalendertage vor dem
 Sitzungstermin zu versenden.
-§ 21. Anträge auf Behandlung eines Traktandums in der Fakul- Traktanden
+§ 21. 1 Anträge auf Behandlung eines Traktandums in der Fakul- Traktanden
 tätsversammlung und im Fakultätsausschuss sind der Dekanin oder
 dem Dekan und in den Lehrbereichsversammlungen der Vorsteherin
 oder dem Vorsteher bis spätestens vierzehn Tage vor Sitzungsbeginn
 schriftlich einzureichen.
-1.10.00 - 30
+1. 10. 07 - 58
 
 7
 
@@ -311,8 +318,9 @@ schriftlich einzureichen.
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
-Nicht traktandierte Geschäfte können bei Beginn einer Sitzung in
+2 Nicht traktandierte Geschäfte können bei Beginn einer Sitzung in
 die Tagesordnung aufgenommen werden, wenn mindestens drei Viertel der stimmberechtigten Mitglieder anwesend sind und sich mindestens drei Viertel der Anwesenden für die Traktandierung aussprechen.
+
 Protokoll
 
 § 22. Über die Sitzungen der Fakultätsversammlung und des
@@ -324,25 +332,27 @@ Mitgliedern der Fakultät eingesehen werden.
 2. Abschnitt: Abstimmungen und Wahlen
 Anwesenheitsquorum
 
-§ 23. Die Fakultätsversammlung, der Fakultätsausschuss, die Lehrbereichsversammlungen und die Kommissionen sind beschlussfähig,
-wenn mindestens die Hälfte der stimmberechtigten Mitglieder anwesend sind.
-Mit Ausnahme von Wahlgeschäften können ordnungsgemäss angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern
+§ 23. 1 Die Fakultätsversammlung, der Fakultätsausschuss, die
+Lehrbereichsversammlungen und die Kommissionen sind beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder
+anwesend sind.
+2 Mit Ausnahme von Wahlgeschäften können ordnungsgemäss
+angekündigte Geschäfte von einer geringeren Zahl von Mitgliedern
 behandelt werden, wenn sie von mindestens drei Vierteln der anwesenden Stimmberechtigten als dringlich anerkannt werden.
 
 Abstimmungen
 
-§ 24. Die Fakultätsversammlung, der Fakultätsausschuss, die
+§ 24. 1 Die Fakultätsversammlung, der Fakultätsausschuss, die
 Lehrbereichsversammlungen und die Kommissionen beschliessen,
 vorbehältlich anderer Regelungen, mit einfacher Mehrheit der abgegebenen Stimmen.
-Bei Beratungen über Prüfungsleistungen unter Einschluss der Promotionen und Habilitationen wirken neben den Professorinnen und
-Professoren die Delegierten der Studierenden, der Assistierenden und
-der Privatdozentinnen und -dozenten mit, bei der Beschlussfassung
-nur dann, wenn sie die entsprechende Prüfung abgelegt haben.
-Die Vorsitzende oder der Vorsitzende stimmt mit, bei Stimmengleichheit zählt ihre oder seine Stimme doppelt.
-Abstimmungen erfolgen durch Handerheben, wenn nicht ein
+2 Bei Beratungen über Prüfungsleistungen unter Einschluss der
+Promotionen und Habilitationen wirken neben den Professorinnen
+und Professoren die Delegierten der Studierenden, der Assistierenden
+und der Privatdozentinnen und -dozenten mit, bei der Beschlussfassung nur dann, wenn sie die entsprechende Prüfung abgelegt haben.
+3 Die Vorsitzende oder der Vorsitzende stimmt mit, bei Stimmengleichheit zählt ihre oder seine Stimme doppelt.
+4 Abstimmungen erfolgen durch Handerheben, wenn nicht ein
 Drittel der anwesenden Mitglieder eine geheime Abstimmung verlangt.
-Abstimmungen über die Vorschläge von Berufungskommissionen,
-über Anträge zu Beförderungen, zu Habilitationen sowie zu Ehrenpromotionen erfolgen geheim.
+5 Abstimmungen über die Vorschläge von Berufungskommissionen, über Anträge zu Beförderungen, zu Habilitationen sowie zu
+Ehrenpromotionen erfolgen geheim.
 
 8
 
@@ -350,25 +360,24 @@ Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
 415.421
 
-§ 25. Eine Wahl bedarf des absoluten Mehrs der abgegebenen Wahlen
+§ 25. 1 Eine Wahl bedarf des absoluten Mehrs der abgegebenen Wahlen
 Stimmen.
-Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
+2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
 genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
-Wahlen erfolgen durch Handerheben, wenn nicht ein Drittel der
+3 Wahlen erfolgen durch Handerheben, wenn nicht ein Drittel der
 anwesenden Mitglieder eine geheime Wahl verlangt.
-Die Wahlen der Dekanin oder des Dekans und der Prodekaninnen
-und Prodekane erfolgen geheim.
-§ 26. Die Teilnahme an der Fakultätsversammlung und den Lehr- Anwesenheitsund
-bereichsversammlungen ist für die Mitglieder Amtspflicht.
+4 Die Wahlen der Dekanin oder des Dekans und der Prodekaninnen und Prodekane erfolgen geheim.
+§ 26. 1 Die Teilnahme an der Fakultätsversammlung und den Anwesenheitsund
+Lehrbereichsversammlungen ist für die Mitglieder Amtspflicht.
 Stimmpflicht
-Die Teilnahme an den Sitzungen des Fakultätsausschusses ist für
+2 Die Teilnahme an den Sitzungen des Fakultätsausschusses ist für
 die Mitglieder Amtspflicht. Sie sind bei Abstimmungen und Wahlen
 zur Stimmabgabe verpflichtet. Ist ein Mitglied verhindert, an einer
 Sitzung teilzunehmen, wird es durch eine Stellvertreterin oder einen
 Stellvertreter aus seiner Fachrichtung oder seinem Stand vertreten.
 
 3. Abschnitt: Schweigepflicht, Informationsrecht und Archivierung
-§ 27. Die Mitglieder der Fakultätsgremien unterstehen der Schweigepflicht
+§ 27. 1 Die Mitglieder der Fakultätsgremien unterstehen der Schweigepflicht
 Schweigepflicht in Bezug auf:
 1. Berufung, Beförderung und Entlassung von Professorinnen und
 Professoren,
@@ -378,14 +387,14 @@ Professoren,
 5. Geschäfte, die von der Dekanin oder vom Dekan oder von dem in
 der Sache zuständigen Fakultätsgremium der Schweigepflicht
 unterstellt werden.
-Eine namentliche Nennung ist überdies auch im Zusammenhang
+2 Eine namentliche Nennung ist überdies auch im Zusammenhang
 mit anderen Geschäften zu unterlassen, wenn sie geeignet wäre, das
 Ansehen der Betroffenen herabzusetzen.
-Die Bindung an die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt.
-§ 28. Die Dekanin oder der Dekan darf, wo es geboten erscheint, Informationsdie Mitglieder der Fakultätsversammlung und Dritte über Geschäfte recht
-informieren, die der Schweigepflicht nach § 27 unterliegen.
+3 Die Bindung an die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt.
+§ 28. 1 Die Dekanin oder der Dekan darf, wo es geboten Informationserscheint, die Mitglieder der Fakultätsversammlung und Dritte über recht
+Geschäfte informieren, die der Schweigepflicht nach § 27 unterliegen.
 
-1.10.00 - 30
+1. 10. 07 - 58
 
 9
 
@@ -393,11 +402,12 @@ informieren, die der Schweigepflicht nach § 27 unterliegen.
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
-Die Delegierten der Stände haben das Recht, die Angehörigen ihres
-jeweiligen Standes mündlich oder schriftlich über die in den Fakultätsgremien zu beratenden Traktanden, sowie über die gefällten und protokollierten Beschlüsse zu orientieren. Dabei dürfen sie, vorbehältlich
-der Schweigepflicht, die Stimmenverhältnisse, die wesentlichen Anträge und die während der Sitzung vertretenen hauptsächlichen
-Ansichten, aber keine Personen oder Namen nennen. Das Dekanat ist
-über die Orientierung der Stände zu unterrichten.
+2 Die Delegierten der Stände haben das Recht, die Angehörigen
+ihres jeweiligen Standes mündlich oder schriftlich über die in den
+Fakultätsgremien zu beratenden Traktanden, sowie über die gefällten
+und protokollierten Beschlüsse zu orientieren. Dabei dürfen sie, vorbehältlich der Schweigepflicht, die Stimmenverhältnisse, die wesentlichen Anträge und die während der Sitzung vertretenen hauptsächlichen Ansichten, aber keine Personen oder Namen nennen. Das
+Dekanat ist über die Orientierung der Stände zu unterrichten.
+
 Archivierung
 
 § 29. Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über Dozierende und Studierende sowie wichtige Korrespondenz während zehn Jahren auf. Anschliessend übergibt
@@ -410,19 +420,23 @@ Inkrafttreten
 durch die Erweiterte Universitätsleitung in Kraft2.
 
 1
-2
-
-10
 
 OS 56, 257.
 In Kraft seit 26. Januar 2000.
+3 Eingefügt durch B der Fakultätsversammlung vom 20. Februar 2006 (OS 62,
+323). In Kraft seit 1. September 2007 (OS 62, 326).
+4 Fassung gemäss B der Fakultätsversammlung vom 20. Februar 2006 (OS 62,
+323). In Kraft seit 1. September 2007 (OS 62, 326).
+2
+
+10
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
 415.421
 
 Anhang zum Organisationsreglement
-der Wirtschaftswissenschaftlichen Fakultät
+der Wirtschaftswissenschaftlichen Fakultät4
 Fachrichtungen:
 
 – Volkswirtschaftslehre (VWL)
@@ -436,10 +450,13 @@ Lehrbereiche:
 (Abteilungen)
 
 – Ökonomie
-Auflistung der Studienrichtungen
-Auflistung der Studienschwerpunkte
+Studienrichtung BWL
+Studienrichtung VWL
+Studienrichtung Banking and Finance
+Studienrichtung Management
+and Economics
 – Informatik
-Auflistung der Studienrichtung
+Studienrichtung Informatik
 
 Kompetenz- und
 Weiterbildungszentren:
@@ -449,8 +466,11 @@ an der Universität Zürich
 – Forschungsstelle für Schweizerische
 Sozial- und Wirtschaftsgeschichte
 (FSSWG)
+– Competence Center in Finance (CCFZ)
+– Center for Corporate Responsibility
+and Sustainability (CCRS)
 – weitere
 
-1.10.00 - 30
+1. 10. 07 - 58
 
 11
