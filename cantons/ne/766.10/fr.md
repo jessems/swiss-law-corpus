@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "766.10"
 title: "Loi d'introduction de la législation fédérale en matière de navigation intérieure"
 lang: "fr"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/58679/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/58681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11093"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Loi d'introduction
 de la législation fédérale en matière de navigation
 intérieure
+
+Etat au
+er
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 septembre 1986,
@@ -193,11 +197,11 @@ RSN 152.130
 CHAPITRE 3
 Instruction et répression pénales
 Art. 142) Le ministère public, les juges d'instruction, les présidents de
-tribunaux de district, le commandant et les officiers de la police cantonale sont
-compétents pour ordonner que celui qui conduit un bateau ou qui participe à
-sa conduite, et qui est impliqué dans un accident, fasse l'objet d'un examen
-médical approfondi ou d'une prise de sang lorsque les indices permettent de
-présumer que l'intéressé est pris de boisson.
+tribunaux de district, le commandant et les officiers de la police neuchâteloise
+sont compétents pour ordonner que celui qui conduit un bateau ou qui
+participe à sa conduite, et qui est impliqué dans un accident, fasse l'objet d'un
+examen médical approfondi ou d'une prise de sang lorsque les indices
+permettent de présumer que l'intéressé est pris de boisson.
 Art. 15 1Toute personne domiciliée à l'étranger ou n'ayant pas de domicile
 connu peut être tenue, si elle est impliquée dans un accident de navigation, de
 fournir des sûretés suffisantes pour couvrir l'amende et les frais susceptibles
@@ -246,14 +250,13 @@ a) le décret concernant la police et le contrôle de la navigation dans les eau
 cantonales, du 9 octobre 19724);
 b) toutes les autres dispositions contraires.
 2)
-
 3)
 4)
 
 4
 
-Teneur selon L du 23 mars 1988 (RSN 561.1) et L du 25 juin 1990 (RLN XV 145) avec effet
-au 1er janvier 1991
+Teneur selon L du 23 mars 1988 (RSN 561.1), L du 25 juin 1990 (RLN XV 145) avec effet au
+1er janvier 1991 et L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 RSN 322.0
 RLN V 114
 
