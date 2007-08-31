@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, et suppléantes et suppléants"
 lang: "fr"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/171980/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/171983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement relatif au traitement des chargées et
 chargés d'enseignement, maîtresses et maîtres
 en formation de l'enseignement secondaire, et
 suppléantes et suppléants
+(RTrCE)
 
 B 5 15.10
 
@@ -104,43 +105,33 @@ position 0 de l'échelle des traitements, le traitement maximal à la classe de 
 pour l'enseignement.
 
 Chapitre II Enseignement primaire
-Art. 9 Catégories de maîtresses et maîtres non-nommés
 
+Art. 9 Catégories de maîtresses et maîtres non-nommés
 Les différentes catégories de maîtresses et maîtres sont les suivantes :
 a) chargées et chargés d'enseignement au bénéfice de la licence en sciences de l'éducation, mention « enseignement » de la faculté de psychologie et de sciences de l'éducation
 de l'Université de Genève ou d'un titre jugé équivalent, notamment le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou le diplôme d'enseignement
 d'un autre canton reconnu conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
 b) suppléantes et suppléants qui ne sont pas au bénéfice du titre requis pour l'enseignement en cas de pénurie de maîtresses et maîtres au bénéfice de tous les titres requis pour
 l'enseignement.
-Art. 10 Traitements applicables
+Art. 10(3) Traitements applicables
 Les traitements applicables dans l'enseignement primaire sont basés sur l'échelle des traitements selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
+1° généralistes :
+
+classe 18
+
+2° spécialistes :
+
+classe 16
+
+b) suppléantes ou suppléants :
 1° généralistes :
 
 classe 16
 
 2° spécialistes :
-- éducation physique :
 
-classe 15
-
-- autres disciplines :
-
-classe 14
-
-b) suppléantes ou suppléants :
-1° généralistes :
-
-classe 14
-
-2° spécialistes :
-- éducation physique :
-
-classe 13
-
-- autres disciplines :
-
-classe 12
+classe 16
 
 Chapitre III Enseignement secondaire
 Art. 11 Catégories de maîtresses et maîtres
@@ -237,12 +228,13 @@ vigueur
 
 22.10.2003
 29.11.2004
+27.06.2007
 
 30.10.2003
 01.09.2003
+01.09.2007
 
 Modifications :
 1. n.t. : 5/2
 2. n.t. : 12/a 1°-2°, 12/b 1°-2°, 12/c 2°
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 10
