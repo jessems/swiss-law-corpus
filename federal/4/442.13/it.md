@@ -4,8 +4,8 @@ sr: "442.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/547_534_492"
 title: "Regolamento della Fondazione Goffredo Keller, del 1° giugno 1948"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20050301-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ della Fondazione Goffredo Keller
 
 442.13
 
-del 1° giugno 1948 (Stato 1° febbraio 2005)
+del 1° giugno 1948 (Stato 1° settembre 2007)
 
 Il Consiglio federale svizzero
 decreta:
@@ -254,8 +254,8 @@ Lingue. Arti. Cultura
 Art. 26a5
 1 Su proposta della Commissione, il Dipartimento federale dell’interno nomina per la
 
-verifica del conto annuale un revisore particolarmente qualificato ai sensi
-dell’ordinanza del 15 giugno 19926 sui requisiti professionali dei revisori particolarmente qualificati. La durata del mandato è di quattro anni.
+verifica del conto annuale un perito revisore abilitato ai sensi della legge del
+16 dicembre 20056 sui revisori. La durata del mandato è di quattro anni.7
 2 Il
 
 rapporto del revisore deve essere trasmesso alla Commissione e all’Ufficio
@@ -275,14 +275,16 @@ Fondazione sarebbero destinati all’assistenza dei militari feriti e malati.
 Art. 28
 1 Il presente regolamento entra in vigore il 5 giugno 1948.
 2 Esso abroga tutte le disposizioni anteriori che gli sono contrarie e sostituisce in modo
-particolare il regolamento della Fondazione Goffredo Keller del 16 dicembre 19207.
+particolare il regolamento della Fondazione Goffredo Keller del 16 dicembre 19208.
 
 5
 6
 7
+8
 
 6
 
 Introdotto dal n. I dell’O del 12 gen. 2005, in vigore dal 1° mar. 2005 (RU 2005 499).
 RS 221.302
+Nuovo testo giusta il n. II 5 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
 [RU 36 903]

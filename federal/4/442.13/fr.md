@@ -4,8 +4,8 @@ sr: "442.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/547_534_492"
 title: "Règlement de la Fondation Gottfried Keller, du 1<sup>er</sup> juin 1948"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20050301-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la Fondation Gottfried Keller
 
 442.13
 
-du 1er juin 1948 (Etat le 1er février 2005)
+du 1er juin 1948 (Etat le 1er septembre 2007)
 
 Le Conseil fédéral suisse
 arrête:
@@ -67,8 +67,7 @@ compte qu’à titre exceptionnel;
 
 b.
 
-pour la création d’oeuvres d’art nouvelles et la conservation d’oeuvres
-existantes dont la destination publique est durablement assurée à la Suisse.
+pour la création d’oeuvres d’art nouvelles et la conservation d’oeuvres existantes dont la destination publique est durablement assurée à la Suisse.
 
 2 La commission ne peut employer les revenus de la façon prévue à la let. b ci-dessus
 
@@ -149,7 +148,8 @@ Langues. Arts. Culture
 Art. 17
 1 Le président d’une séance est autorisé à faire appel à des experts pour qu’ils don-
 
-nent leur avis sur des questions exigeant des connaissances spéciales. En règle générale, ces experts reçoivent les mêmes indemnités que les membres de la commission.
+nent leur avis sur des questions exigeant des connaissances spéciales. En règle
+générale, ces experts reçoivent les mêmes indemnités que les membres de la commission.
 2 Les tiers sollicités par la commission de déposer des rapports d’expertise sont
 
 rémunérés conformément aux dispositions fédérales en vigueur.
@@ -252,9 +252,9 @@ Langues. Arts. Culture
 
 Art. 26a5
 1 Sur proposition de la commission, le Département fédéral de l’intérieur nomme
-pour l’examen des comptes annuels un réviseur particulièrement qualifié au sens de
-l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés6. La durée de fonction est de quatre ans.
+pour l’examen des comptes annuels un expert-réviseur agréé au sens de la loi du
+16 décembre 2005 sur la surveillance de la révision6. La durée du mandat est de
+quatre ans.7
 2 Le rapport de révision est envoyé chaque année à la Commission et à l’Office
 
 fédéral de la culture le 30 juin au plus tard.
@@ -273,15 +273,18 @@ Art. 28
 1 Le présent règlement entre en vigueur le 5 juin 1948.
 2 Il abroge toutes dispositions antérieures qui lui sont contraires et remplace notam-
 
-ment le règlement de la Fondation Gottfried Keller du 16 décembre 19207.
+ment le règlement de la Fondation Gottfried Keller du 16 décembre 19208.
 
 5
 6
 7
+8
 
 6
 
 Introduit par le ch. I de l’O du 12 janv. 2005, en vigueur depuis le 1er mars 2005
 (RO 2005 499).
 RS 221.302
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision (RS 221.302.3).
 [RO 36 854]

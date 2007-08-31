@@ -4,8 +4,8 @@ sr: "442.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/547_534_492"
 title: "Reglement der Gottfried-Keller-Stiftung vom 1. Juni 1948"
 lang: "de"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20050301-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/547_534_492/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-547_534_492-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ der Gottfried-Keller-Stiftung
 
 442.13
 
-vom 1. Juni 1948 (Stand am 1. Februar 2005)
+vom 1. Juni 1948 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat
 beschliesst:
@@ -27,7 +27,8 @@ gebundener Zweckbestimmung, der gemäss dem Willen der Schenkerin den Namen
 Art. 2
 Das Kapital dieses Fonds, einschliesslich Immobilien, wird vom Eidgenössischen
 Finanzdepartement (EFD)1 verwaltet. Seine Zinsen werden der unter der Aufsicht
-des Bundesrates (Eidgenössisches Departement des Innern) stehenden «Eidgenössichen Kommission der Gottfried-Keller-Stiftung» für die im vorliegenden Reglement bestimmten Zwecke zur Verfügung gestellt.
+des Bundesrates (Eidgenössisches Departement des Innern) stehenden «Eidgenössichen Kommission der Gottfried-Keller-Stiftung» für die im vorliegenden
+Reglement bestimmten Zwecke zur Verfügung gestellt.
 Art. 3
 Die Erwerbung der Eidgenössischen Kommission der Gottfried-Keller- Stiftung bilden einen integrierenden Bestandteil des eidgenössischen Kunstgutes, bleiben aber
 der Kontrolle der genannten Kommission unterstellt.
@@ -243,11 +244,11 @@ Art. 26
 Der Jahresbericht soll gedruckt den Mitgliedern der Kommission, dem Eidgenössischen Departement des Innern (zwei Exemplare), dem Eidgenössischen Finanzdepartement, den Depositären, Bibliotheken, Archiven, privaten Interessenten, der Presse
 und evtl. auf Wunsch dem Sekretariat der Bundesversammlung zuhanden der eidgenössischen Räte zugestellt werden.
 Art. 26a5
-1 Das Eidgenössische Departement des Innern ernennt auf Vorschlag der Kommissi-
+1 Das Eidgenössische Departement des Innern ernennt auf Vorschlag der Kommis-
 
-on für die Prüfung der Jahresrechnung einen besonders befähigten Revisor im Sinne
-der Verordnung vom 15. Juni 19926 über die fachlichen Anforderungen an besonders
-befähigte Revisoren. Die Amtsdauer beträgt vier Jahre.
+sion für die Revision der Jahresrechnung einen zugelassenen Revisionsexperten im
+Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 20056. Die Amtsdauer
+beträgt vier Jahre.7
 2 Der Revisionsbericht ist der Kommission und dem Bundesamt für Kultur jedes Jahr
 
 bis spätestens am 30. Juni zuzustellen.
@@ -264,18 +265,21 @@ dieser Zeit sind die verfügbaren Mittel der Schenkung für die Pflege der verwu
 
 Art. 28
 1 Dieses Reglement tritt am 5. Juni 1948 in Kraft.
-2 Es hebt alle früheren, ihm widersprechenden Bestimmungen auf und ersetzt insbe-
+2 Es hebt alle früheren, ihm widersprechenden Bestimmungen auf und ersetzt ins-
 
-sondere das Reglement vom 16. Dezember 19207 über die Geschäftsführung der
+besondere das Reglement vom 16. Dezember 19208 über die Geschäftsführung der
 Eidgenössischen Kommission der Gottfried-Keller-Stiftung.
 
 5
 6
 7
+8
 
 6
 
 Eingefügt durch Ziff. I der V vom 12. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 499).
 SR 221.302
+Fassung gemäss Anhang Ziff. II 5 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
 [AS 36 836]
