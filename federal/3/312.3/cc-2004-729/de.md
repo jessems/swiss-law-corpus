@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20050101-de-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20070901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 312.3
 
 (Mitteilungsverordnung)
-vom 10. November 2004 (Stand am 7. Dezember 2004)
+vom 10. November 2004 (Stand am 1. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 265 Absatz 1 des Bundesgesetzes vom 15. Juni 19341
@@ -163,38 +163,50 @@ Mitteilungsverordnung
 10. Kulturgütertransfergesetz vom 20. Juni 2003 (SR 444.1): Einsendung an das
 Bundesamt für Kultur;
 11. Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (SR 451):
-Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
+Einsendung an das Bundesamt für Umwelt5;
 12. Tierschutzgesetz vom 9. März 1978 (SR 455): Einsendung an das Bundesamt für Veterinärwesen;
 13. Waffengesetz vom 20. Juni 1997 (SR 514.54): Einsendung an das Bundesamt für Polizei;
 14. Alkoholgesetz vom 21. Juni 1932 (SR 680), soweit es sich um Handelsverbote gemäss Artikel 41 handelt: Einsendung an die Eidgenössische Alkoholverwaltung;
 15. Heilmittelgesetz vom 15. Dezember 2000 (SR 812.21): Einsendung an das
 Schweizerische Heilmittelinstitut;
 16. Umweltschutzgesetz vom 7. Oktober 1983 (SR 814.01): Einsendung an das
-Bundesamt für Umwelt, Wald und Landschaft;
+Bundesamt für Umwelt;
 17. Gewässerschutzgesetz vom 24. Januar 1991 (SR 814.20): Einsendung an das
-Bundesamt für Umwelt, Wald und Landschaft;
-18. Gentechnikgesetz vom 21. März 2003 (SR 814.91): Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
+Bundesamt für Umwelt;
+18. Gentechnikgesetz vom 21. März 2003 (SR 814.91): Einsendung an das Bundesamt für Umwelt;
 19. Lebensmittelgesetz vom 9. Oktober 1992 (SR 817.0): Einsendung an das
 Bundesamt für Gesundheit;
 20. Epidemiengesetz vom 18. Dezember 1970 (SR 818.101): Einsendung an das
 Bundesamt für Gesundheit;
 21. Arbeitsgesetz vom 13. März 1964 (SR 822.11): Einsendung an das Staatssekretariat für Wirtschaft;
-22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherung;
-23. Waldgesetz vom 4. Oktober 1991 (SR 921.0): Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
+22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherungen6;
+23. Waldgesetz vom 4. Oktober 1991 (SR 921.0): Einsendung an das Bundesamt für Umwelt;
 24. Jagdgesetz vom 20. Juni 1986 (SR 922.0): Einsendung an das Bundesamt für
-Umwelt, Wald und Landschaft;
+Umwelt;
 25. Bundesgesetz vom 21. Juni 1991 über die Fischerei (SR 923.0): Einsendung
-an das Bundesamt für Umwelt, Wald und Landschaft;
-26. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie und Akkreditierung;
-27. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
-Eidgenössische Zollverwaltung;
-28. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
+an das Bundesamt für Umwelt;
+
+5
+
+6
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
 3
 
 312.3
 
 Bundesstrafprozess
 
+25bis.7 Revisionsaufsichtsgesetz vom 16. Dezember 2005 (SR 221.302): Einsendung an die Eidgenössische Revisionsaufsichtsbehörde;
+26. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie und Akkreditierung;
+27. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
+Eidgenössische Zollverwaltung;
+28. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
 29. Bankengesetz vom 8. November 1934 (SR 952.0): Einsendung an die Eidgenössische Bankenkommission;
 30. Börsengesetz vom 24. März 1995 (SR 954.1): Einsendung an die Eidgenössische Bankenkommission.
 Art. 4
@@ -209,16 +221,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
+7
+
 4
 
-312.3
+Eingefügt durch Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
 
 Mitteilungsverordnung
 
-Anhang
+312.3
+Anhang8
 
-Übersicht über die Bestimmungen des Bundesrechts, welche
-die Mitteilungspflicht selbst begründen
+Übersicht über die Bestimmungen des Bundesrechts,
+welche die Mitteilungspflicht selbst begründen
 1.
 
 Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken
@@ -272,20 +288,26 @@ Absatz 2 (SR 520.1);
 14. Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung, Artikel 90 Absatz 2 AHVG (SR 831.10);
 15. Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung, Artikel 70
 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.20);
-16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.30);
+8
+
+Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+
 5
 
 312.3
 
 Bundesstrafprozess
 
+16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.30);
 17. Erwerbsersatzgesetz vom 25. September 1952, Artikel 25 in Verbindung mit
 Artikel 90 Absatz 2 AHVG (SR 834.1);
 18. Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft, Artikel 23 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 836.1);
 19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
 20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
+21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
 22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 (SR 946.11);
 23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 2
 (SR 955.0).
