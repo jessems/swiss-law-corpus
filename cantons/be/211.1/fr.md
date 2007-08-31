@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/122083/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/122106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -1664,23 +1664,22 @@ l'assurance-chômage, le canton de Berne s'est retiré de ces concordats].
 
 Art. 138a
 ... [Abrogé le 14. 3. 1995]
-Art. 139 [Teneur du 14. 3. 1995]
+Art. 139 [Teneur du 28. 3. 2006]
 G. Registre du commerce
 1. Organisation et autorité de surveillance [Teneur du 14. 3.1995]
-1 Le canton de Berne est divisé en quatre régions du registre du commerce, à savoir le Jura bernois-
+1 Il y a un office du registre du commerce pour l’ensemble du canton. [Teneur du 21. 9. 2007]
+2 Le préposé ou la préposée au registre du commerce [Teneur du 21. 9. 2007] doit avoir suivi une
 
-Seeland, Berne-Mittelland, l'Emmental-Haute-Argovie et l'Oberland bernois. Chaque région constitue un
-office du registre du commerce.
-2 Les préposés et préposées au registre du commerce doivent avoir suivi une formation juridique
+formation juridique complète.
+3 Le Conseil-exécutif règle l’organisation de l'office du registre du commerce [Teneur du 21. 9. 2007] . Il
 
-complète.
-3 Le Grand Conseil règle l'organisation du registre du commerce par voie de décret.
-4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l'autorité
+peut déléguer cette compétence à la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques. Cette dernière peut nommer le ou la responsable de la direction des affaires.
+4 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est l’autorité
 
-cantonale de surveillance du registre du commerce. Elle assure la conduite et le conseil des préposés et
-des préposées au registre du commerce dans les domaines administratif, organisationnel et technique.
-[Teneur du 20. 11. 2002]
-
+cantonale de surveillance du registre du commerce. Elle assure la conduite et le conseil du ou de la
+responsable de la direction des affaires de l'office du registre du commerce [Teneur du 21. 9. 2007] dans
+les domaines administratif, organisationnel et technique.
 Art. 140
 II. Amendes d'ordre
 1 Si, en dépit de sa sommation, des intéressés n'accomplissent pas leurs obligations d'inscription ou ne
@@ -1896,7 +1895,7 @@ Les appendices I (Aperçu des dispositions principales du droit public cantonal 
 et II (Dispositions de droit civil abrogées) n'ont pas été repris; ils se trouvent dans le second tome du BL, p.
 451 ss.
 Appendice
-21.3.1911 L
+28.5.1911 L
 BL II/391; en vigueur dès le 1. 1. 1912
 Modifications
 3.9.1939 L
@@ -1983,3 +1982,7 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.11.2006 L
 ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
+28.3.2006 C
+ROB 07–73 [ACE no 513 du 21. 3. 2007] ; en vigueur dès le 1. 9. 2007
+21.9.2007 L
+ROB 07–101; en vigueur dès le 1. 12. 2007
