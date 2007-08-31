@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20070801-it-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20070901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° agosto 2007)
+del 29 settembre 1995 (Stato 1° settembre 2007)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 38 capoverso 2, 44 capoverso 1 lettera a, 54 capoversi 2–4,
@@ -603,7 +603,8 @@ Trasparenza dei costi e limiti tariffali
 
 1 Finché i fornitori di prestazioni di cui all’articolo 7 capoverso 1 lettere a e b non
 
-dispongono di basi di calcolo dei costi stabilite d’intesa con gli assicuratori, le seguenti tariffe limite orarie non possono essere superate:
+dispongono di basi di calcolo dei costi stabilite d’intesa con gli assicuratori, le
+seguenti tariffe limite orarie non possono essere superate:
 a.
 
 per le prestazioni di cui all’articolo 7 capoverso 2 lettera c, in situazioni
@@ -618,9 +619,9 @@ c.
 
 per le prestazioni di cui all’articolo 7 capoverso 2 lettera a: 50–74.50 franchi.36
 
-2 Finché i fornitori di prestazioni di cui all’articolo 7 capoverso 1 lettera c non di-
+2 Finché i fornitori di prestazioni di cui all’articolo 7 capoverso 1 lettera c non
 
-spongono di una contabilità analitica uniforme (art. 49 cpv. 6 e 50 LAMal37), le
+dispongono di una contabilità analitica uniforme (art. 49 cpv. 6 e 50 LAMal37), le
 seguenti tariffe limite giornaliere non possono essere superate:
 a.
 
@@ -931,8 +932,8 @@ Supplementum VIII, (raccoglitore «malattie infettive – diagnosi e prevenzione
 Ufficio federale della sanità pubblica, Berna 2006.
 Nuovo testo giusta il n. I dell’O del DFI del 30 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 5401).
-Introdotto dal n. I dell’O del DFI del 2 giu. 2005 (RU 2005 2875). Nuovo testo giusta il n.
-I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
+Introdotto dal n. I dell’O del DFI del 2 giu. 2005 (RU 2005 2875). Nuovo testo giusta
+il n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 RS 818.101.23
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
@@ -2413,85 +2414,11 @@ Capitolo 1:153 ...
 Art. 39
 
 Capitolo 2: Scuole di chiropratica
-Art. 40
-1 Gli
-
-istituti seguenti sono riconosciuti siccome scuole di chiropratica ai sensi
-dell’articolo 44 capoverso 1 lettera a OAMal:
-
-153
-154
-
-a.
-
-Canadian Memorial Chiropractic College
-1900 Bayview Avenue, Toronto, Ontario, M4G 3E6, Canada;
-
-b.
-
-Cleveland Chiropractic College
-6401 Rockhill Road, Kansas City, Missouri 64131, USA;
-
-c.
-
-Logan College of Chiropractic
-1851 Schoettler Road, Box 100, Chesterfield, Missouri 63017, USA;
-
-d.
-
-Los Angeles College of Chiropractic
-16200 East Amber Valley Drive, P.O. Box 1166, Whittier, California 90609,
-USA;
-
-e.
-
-National College of Chiropractic
-200 East Roosevelt Road, Lombard, Illinois 60148, USA;
-
-f.
-
-New York Chiropractic College
-POB 167, Glen Head, New York 11545, USA;
-
-g.
-
-Northwestern College of Chiropractic
-2501 West 84th Street, Bloomington, Minnesota 55431, USA;
-
-h.
-
-Palmer College of Chiropractic
-1000 Brady Street, Davenport, Iowa 52803, USA;
-
-i.
-
-Palmer College of Chiropractic West
-1095 Dunford Way, Sunnyvale, California 94087, USA;
-
-j.
-
-Texas Chiropractic College
-5912 Spencer Highway, Pasadena, Texas 77505, USA;
-
-k.
-
-Western States Chiropractic College
-2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.154
-
-Abrogato dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
-Nuovo testo giusta il n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-
-37
-
-832.112.31
-
-Assicurazione contro le malattie
-
-2 Oltre agli istituti menzionati al capoverso 1, in singoli casi i Cantoni possono
-
-riconoscere come equivalente un’altra scuola di chiropratica. I Cantoni esaminano la
-scuola e garantiscono l’equivalenza con gli istituti menzionati al capoverso 1.155
+Art. 40154
+Le scuole di chiropratica riconosciute ai sensi dell’articolo 44 capoverso 1 lettera a
+OAMal sono stabilite nell’articolo 1 dell’ordinanza del DFI del 20 agosto 2007155
+concernente i cicli di studio in chiropratica riconosciuti offerti in scuole universitarie
+estere.
 
 Capitolo 3:156
 
@@ -2520,8 +2447,22 @@ clinica o microbiologia medica. Il Dipartimento federale dell’interno (diparti
 decide l’equipollenza di un perfezionamento non rispondente alle norme della
 FAMH.
 4 ...157
+153
+154
 
+Abrogato dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
+Nuovo testo giusta l’art. 2 dell’O del DFI del 20 ago. 2007 concernente i cicli di studio in
+chiropratica riconosciuti offerti da scuole universitarie estere (RS 811.115.4).
+155 RS 811.115.4
+156 Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU 1999 2517).
+157 Abrogato dal n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367).
+
+37
+
+832.112.31
 Art. 43158
+
+Assicurazione contro le malattie
 
 Esigenze supplementari in materia di genetica medica
 
@@ -2530,27 +2471,11 @@ Esigenze supplementari in materia di genetica medica
 solo nei laboratori:
 a.
 
-155
-
 il cui direttore attesta una formazione conformemente all’articolo 42 capoverso 1, riconosciuta per dirigere un laboratorio, e un perfezionamento ai
 sensi dell’articolo 42 capoverso 3 in genetica medica (genetica umana specializzata sulla salute e le malattie) riconosciuto dalla FAMH o riconosciuto
 equipollente dal Dipartimento federale dell’interno;
 
-Introdotto dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-156 Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU 1999 2517).
-157 Abrogato dal n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367).
-158 Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5283). Vedi anche le disp. fin. di detta modifica alla fine del presente
-testo.
-
-38
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
 b.
-
-832.112.31
 
 i quali, per tali analisi, hanno ottenuto un’autorizzazione dell’UFSP di eseguire esami genetici sull’essere umano.159
 
@@ -2568,14 +2493,15 @@ Abrogazione del diritto previgente
 
 Sono abrogate:
 
+158
+
 159
 160
 161
 162
 163
-164
-165
-166
+
+38
 
 a.
 
@@ -2599,6 +2525,20 @@ d.
 l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
 1965163 concernente gli istituti di chiropratica riconosciuti;
 
+Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5283). Vedi anche le disp. fin. di detta modifica alla fine del presente
+testo.
+Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367). Vedi anche le
+disp. fin. del del 4 apr. 2007 alla fine del presente testo
+[RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
+[RU 1965 423, 1968 968, 1974 688, 1986 891]
+[RU 1965 612, 1986 1487 n. II]
+[RU 1965 1201, 1986 1487 n. II, 1988 973]
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
 e.
 
 l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
@@ -2616,22 +2556,6 @@ g.
 l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre
 1990166 concernente determinati provvedimenti diagnostici e terapeutici a
 carico delle casse malati riconosciute;
-
-Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367). Vedi anche le
-disp. fin. del del 4 apr. 2007 alla fine del presente testo
-[RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
-[RU 1965 423, 1968 968, 1974 688, 1986 891]
-[RU 1965 612, 1986 1487 n. II]
-[RU 1965 1201, 1986 1487 n. II, 1988 973]
-[RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
-[RU 1986 87]
-[RU 1991 519, 1994 743 1078, 1995 891]
-
-39
-
-832.112.31
-
-Assicurazione contro le malattie
 
 h.
 
@@ -2662,47 +2586,42 @@ comprendente la genetica medica e che, prima dell’entrata in vigore della pres
 modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
 della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
-punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
-(complemento «diagnostica DNA/RNA»)175.
-
-Disposizione finale della modifica del 12 dicembre 2005176
-Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto all’articolo 38a al più tardi entro il 1° aprile 2006.
-
+punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezio164
+165
+166
 167
 168
 169
 170
 171
-172
-173
-174
-175
 
-176
-
-40
-
+[RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
+[RU 1986 87]
+[RU 1991 519, 1994 743 1078, 1995 891]
 [RU 1968 1463, 1986 1487]
 [RU 1990 127, 1991 959, 1994 765]
 [RU 1989 374, 1995 750 3688]
 Abrogato dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
 (RU 1996 1232).
-Abrogato dal n. I dell’O del DFI del 15 gen. 1996 (RU 1996 909).
-Abrogato dal n. I dell’O del DFI del 26 feb. 1996 (RU 1996 1232).
-RU 2003 5283
-Non pubblicato nella RU. Questo regolamento con le disposizioni transitorie può essere
-consultato presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 165,
-3003 Berna.
-RU 2006 21
+172 Abrogato dal n. I dell’O del DFI del 15 gen. 1996 (RU 1996 909).
+173 Abrogato dal n. I dell’O del DFI del 26 feb. 1996 (RU 1996 1232).
+174 RU 2003 5283
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+39
 
 832.112.31
 
+Assicurazione contro le malattie
+
+namento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
+(complemento «diagnostica DNA/RNA»)175.
+
+Disposizione finale della modifica del 12 dicembre 2005176
+Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto all’articolo 38a al più tardi entro il 1° aprile 2006.
+
 Disposizioni finali della modifica del 3 luglio 2006177
 1 Per il periodo compreso tra il 1° luglio e il 30 settembre 2006 l’assunzione dei costi
-
 per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1
 numero 9.2 della versione del 9 novembre 2005178.179
 2 Per i trattamenti psicoterapeutici iniziati prima dell’entrata in vigore della presente
@@ -2719,6 +2638,9 @@ del 4 aprile 2007.183
 
 aprile 2007 si applica il diritto anteriore.
 
+175
+
+176
 177
 178
 179
@@ -2727,6 +2649,12 @@ aprile 2007 si applica il diritto anteriore.
 182
 183
 
+40
+
+Non pubblicato nella RU. Questo regolamento con le disposizioni transitorie può essere
+consultato presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 165,
+3003 Berna.
+RU 2006 21
 RU 2006 2957
 RU 2006 23
 In vigore dal 1° lug. 2006.
@@ -2735,12 +2663,9 @@ RU 1995 4964
 RU 2007 1367
 La modifica entra in vigore il 1° apr. 2007.
 
-41
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
-
-Assicurazione contro le malattie
-
 Allegato 1184
 (art. 1)
 
@@ -2752,8 +2677,6 @@ contiene quindi un’enumerazione esaustiva delle prestazioni mediche a carico o
 dell’assicurazione. Nello stesso sono registrate:
 
 184
-
-42
 
 –
 
@@ -2776,7 +2699,7 @@ Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 9 nov. 2005, in vigore d
 (RU 2006 2957), dai n. II cpv. 1 delle O del DFI del 20 dic. 2006 (RU 2006 5769) e del
 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+41
 
 832.112.31
 
@@ -2875,32 +2798,64 @@ Riabilitazione
 
 Indice alfabetico
 
-43
+42
+
+Assicurazione contro le malattie
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
 Provvedimento
 
-1
-
-Assicurazione contro le malattie
-
-RimuneraCondizioni
-zione obbligatoria
+Condizioni
 
 Decisione
 valida
 a partire dal
 
-Sì
+Sono inclusi:
+Cateterismo cardiaco; angiocardiografia,
+compresi i mezzi di contrasto; ibernazione
+artificiale; impiego del circuito artificiale
+cuore-polmone; impiego del «Cardioverter» come «Pace-maker»,
+defibrillatore o «Monitor»; conserve di
+sangue e sangue fresco; applicazione di
+una valvola cardiaca artificiale, compresa
+la protesi; applicazione del «Pace-maker»,
+compreso l’apparecchio.
+Tutti i pazienti previsti per un’operazione
+di bypass.
+Particolari vantaggi possono essere
+ottenuti nei casi seguenti:
+– aorta gravemente calcificata;
+– insufficienza renale;
+– sindrome respiratorie ostruttive croniche;
+– età avanzata (oltre i 70–75 anni).
+Controindicazioni:
+– vasi sanguigni profondi intramiocardici
+e vasi gravemente calcificati o molto
+sottili e diffusi (> 1,5 mm);
+– instabilità emodinamica peroperatoria a
+causa di manipolazioni del
+cuore o a causa di ischemia
+Per ristabilire l’integrità fisica e
+psichica della paziente dopo
+un’amputazione indicata dal profilo
+medico.
 
 1.9.1967
+
+1
+
+Rimunerazione
+obbligatoria
 
 Chirurgia
 
 1.1
 In generale
-Provvedimenti in caso
+Provvedimenti in caso Sì
 d’operazione al cuore
 
 Sistemi di stabilizzazione per operazioni
@@ -2925,33 +2880,6 @@ Gastro-plasty)
 Sì
 Sì
 
-44
-
-Sono inclusi:
-Cateterismo cardiaco; angiocardiografia, compresi i mezzi di contrasto; ibernazione artificiale; impiego del circuito
-artificiale cuore-polmone; impiego del
-«Cardioverter» come «Pace-maker»,
-defibrillatore o «Monitor»; conserve di
-sangue e sangue fresco; applicazione di
-una valvola cardiaca artificiale, compresa la protesi; applicazione del «Pacemaker», compreso l’apparecchio.
-Tutti i pazienti previsti per
-un’operazione di bypass.
-Particolari vantaggi possono essere
-ottenuti nei casi seguenti:
-– aorta gravemente calcificata;
-– insufficienza renale;
-– sindrome respiratorie ostruttive
-croniche;
-– età avanzata (oltre i 70–75 anni).
-Controindicazioni:
-– vasi sanguigni profondi intramiocardici e vasi gravemente calcificati o
-molto sottili e diffusi (> 1,5 mm);
-– instabilità emodinamica peroperatoria a causa di manipolazioni del
-cuore o a causa di ischemia
-Per ristabilire l’integrità fisica e
-psichica della paziente dopo
-un’amputazione indicata dal profilo
-medico.
 In valutazione
 a. Previo colloquio con il medico di
 fiducia.
@@ -2973,30 +2901,34 @@ successo.
 1.1.2005/
 1.1.2007
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+43
 
 832.112.31
 
 Provvedimento
 
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
 Decisione
 valida
 a partire dal
 
-RimuneraCondizioni
-zione obbligatoria
-
-e. Il paziente soffre di una delle affezioni seguenti: ipertensione arteriale
-misurata con un bracciale a pressione
-largo; diabete mellito;
+e. Il paziente soffre di una delle affezioni
+seguenti: ipertensione arteriale misurata
+con un bracciale a pressione largo; diabete mellito;
 sindrome d’apnea del sonno; dislipidemia; affezioni degenerative invalidanti dell’apparato locomotore;
 coronaropatie; sterilità con iperandrogenismo; ovaie policistiche della
 donna in età feconda.
 f. L’operazione va eseguita in un
-centro ospedaliero che disponga di
-una équipe interdisciplinare e con la
-necessaria esperienza (chirurgia,
-psicoterapia, consulenza nutrizionale, medicina interna).
+centro ospedaliero che disponga di una
+équipe interdisciplinare e con la necessaria esperienza (chirurgia,
+psicoterapia, consulenza nutrizionale,
+medicina interna).
 g. Piano di valutazione unitario con
 statistica delle quantità e dei costi.
 Terapia dell’obesità
@@ -3011,7 +2943,18 @@ endovasale di varici
 No
 No
 
-25.8.1988
+Sì
+
+Trapianto isolato del
+Sì
+polmone (proveniente
+da donatore deceduto)
+
+Trapianto
+cuore-polmone
+
+44
+
 In valutazione
 
 No
@@ -3025,16 +2968,7 @@ isolato
 Trapianto cardiaco
 isolato
 
-Sì
-
-Trapianto isolato del
-polmone (proveniente
-da donatore deceduto)
-
-Sì
-
-Trapianto
-cuore-polmone
+25.8.1988
 
 No
 
@@ -3043,19 +2977,20 @@ No
 1.1.2004
 
 Sono incluse le spese d’operazione del
-donatore, compresa la terapia di eventuali complicazioni e un’indennità adeguata per la perdita di guadagno effettiva. È invece esclusa la responsabilità
-dell’assicuratore del trapiantato in caso
-di morte del donatore.
+donatore, compresa la terapia di eventuali
+complicazioni e un’indennità adeguata per
+la perdita di guadagno effettiva. È invece
+esclusa la responsabilità dell’assicuratore
+del trapiantato in caso di morte del donatore.
 In caso di affezioni cardiache gravi e
-incurabili, quali la cardiopatia ischemica, la cardiomiopatia idiopatica, le
-malformazioni cardiache e l’aritmia
-maligna.
+incurabili, quali la cardiopatia ischemica,
+la cardiomiopatia idiopatica, le malformazioni cardiache e l’aritmia maligna.
 Stadio terminale di una malattia
 polmonare cronica.
 Nei centri seguenti: Universitätsspital
-di Zurigo, Hôpital cantonal universitaire
-di Ginevra in collaborazione con il
-Centre Hospitalier Universitaire
+di Zurigo, Hôpital cantonal universitaire di
+Ginevra in collaborazione con il Centre
+Hospitalier Universitaire
 Vaudois, a condizione che il centro
 partecipi al registro di SwissTransplant.
 
@@ -3069,16 +3004,16 @@ partecipi al registro di SwissTransplant.
 31.8.1989/
 1.4.1994
 
-45
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
@@ -3097,11 +3032,6 @@ da donatore vivo
 
 Sì
 
-Trapianto simultaneo
-del pancreas e del rene
-
-Sì
-
 Trapianto isolato del
 pancreas
 
@@ -3113,25 +3043,26 @@ necessarie (mediamente 10 trapianti di
 fegato all’anno).
 In valutazione
 Le spese vengono coperte solamente
-previa garanzia speciale dell’assicuratore e previo esplicito accordo del
-medico di fiducia.
+previa garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
 Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpital Cantonal Universitaire
-di Ginevra.
+Zurigo, Hôpital Cantonal Universitaire di
+Ginevra.
 Sono incluse le spese d’operazione del
-donatore, compresa la terapia di eventuali complicazioni e un’indennità
-adeguata per la perdita di guadagno
-effettiva. È invece esclusa la responsabilità dell’assicuratore del trapiantato in
-caso di morte del donatore.
-I fornitori di prestazioni devono presentare all’UFSP un registro di valutazione
-coerente con un rapporto annuale
-(monitoraggio: numero di casi, indicazione, decorso presso i riceventi/i
-donatori, costi globali per riceventi e
-per donatori separatamente).
+donatore, compresa la terapia di eventuali
+complicazioni e un’indennità adeguata per
+la perdita di guadagno effettiva. È invece
+esclusa la responsabilità dell’assicuratore
+del trapiantato in caso di morte del donatore.
+I fornitori di prestazioni devono presentare
+all’UFSP un registro di valutazione
+coerente con un rapporto annuale (monitoraggio: numero di casi, indicazione,
+decorso presso i riceventi/i donatori, costi
+globali per riceventi e per donatori separatamente).
 Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpital Cantonal Universitaire
-di Ginevra, a condizione che il centro
-partecipi al registro di SwissTransplant.
+Zurigo, Hôpital Cantonal Universitaire di
+Ginevra, a condizione che il centro partecipi al registro di SwissTransplant.
 In valutazione
 
 Allotrapianto delle
@@ -3172,7 +3103,8 @@ In valutazione
 
 1.7.2002
 
-46
+Trapianto simultaneo Sì
+del pancreas e del rene
 
 1.7.2002/
 1.1.2003/
@@ -3183,14 +3115,18 @@ fino al
 
 1.1.2003
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+45
 
 832.112.31
 
+Assicurazione contro le malattie
+
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
@@ -3198,21 +3134,6 @@ a partire dal
 
 Trapianto con epidermide autologa di
 coltura (cheratinociti)
-
-Sì
-
-1.1.1997/
-31.12.2001
-
-Trapianto allogeno di
-un equivalente di pelle
-umana vivente a due
-strati (composto da
-derma e da epidermide)
-Cute autologa equivalente coltivata in
-due fasi
-
-No
 
 Sì
 
@@ -3228,38 +3149,30 @@ superficie totale del corpo;
 superficie totale del corpo.
 In valutazione
 
+1.1.1997/
+31.12.2001
+
+Trapianto allogeno di No
+un equivalente di pelle
+umana vivente a due
+strati (composto da
+derma e da epidermide)
+Cute autologa equiSì
+valente coltivata in
+due fasi
+
 In valutazione
 Le spese vengono coperte solamente
-previa garanzia speciale dell’assicuratore e previo esplicito accordo del
-medico di fiducia.
+previa garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
 Per il trattamento di ulcere venose o
 arterio-venose delle gambe refrattarie a
 terapia conservativa, vale a dire nel caso
-sia indicato un trapianto di pelle autologa o se quest’ultimo non ha avuto
-successo.
+sia indicato un trapianto di pelle autologa
+o se quest’ultimo non ha avuto successo.
 Piano di valutazione unitario con
 statistica delle quantità e dei costi
-
-1.3
-Ortopedia, traumatologia
-Terapia di difetti di
-Sì
-Prestazione obbligatoria per provvediportamento
-menti unicamente terapeutici, ossia solo
-se risultano radiologicamente manifeste
-modifiche di struttura o malformazioni
-della colonna vertebrale. I provvedimenti profilattici aventi lo scopo
-d’impedire modifiche imminenti dello
-scheletro, segnatamente la ginnastica
-speciale per rafforzare una schiena
-debole, non sono a carico dell’assicurazione malattia.
-Terapia dell’artrosi
-No
-con iniezione intraarticolare di un lubrificante artificiale
-Terapia dell’artrosi
-No
-con iniezione intraarticolare di teflon o
-silicone come «lubrificante»
 
 1.1.2001/
 1.7.2002/
@@ -3270,22 +3183,41 @@ silicone come «lubrificante»
 fino al
 31.12.2007
 
-16.1.1969
-
+1.3
+Ortopedia, traumatologia
+Terapia di difetti di
+Sì
+Prestazione obbligatoria per provvedi16.1.1969
+portamento
+menti unicamente terapeutici, ossia solo se
+risultano radiologicamente manifeste
+modifiche di struttura o malformazioni
+della colonna vertebrale. I provvedimenti
+profilattici aventi lo scopo d’impedire
+modifiche imminenti dello scheletro,
+segnatamente la ginnastica speciale per
+rafforzare una schiena
+debole, non sono a carico dell’assicurazione malattia.
+Terapia dell’artrosi
+No
 25.3.1971
-
+con iniezione intraarticolare di un lubrificante artificiale
+Terapia dell’artrosi
+No
 12.5.1977
+con iniezione intraarticolare di teflon o
+silicone come «lubrificante»
 
-47
+46
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
 
 Decisione
 valida
@@ -3300,8 +3232,8 @@ Terapia mediante
 onde d’urto extracorporee (litotripsia)
 applicata all’apparato
 locomotore
-Terapia ad onde
-d’urto radiali
+Terapia ad onde d’urto
+radiali
 Protezione delle anche
 per prevenire le fratture del collo del
 femore
@@ -3317,31 +3249,11 @@ gonartrosi
 
 No
 
+No
+
+Condizioni
+
 1.1.1997
-
-Chifoplastica a
-palloncino per il
-trattamento di fratture
-vertebrali
-
-Sì
-
-Gel di piastrine
-per protesi totale
-del ginocchio
-Meniscotomia al laser
-
-No
-
-1.1.2006
-
-No
-
-1.1.2006
-
-48
-
-No
 
 In valutazione
 
@@ -3377,37 +3289,51 @@ fino al
 
 No
 
+Chifoplastica a palloncino per il trattamento di fratture
+vertebrali
+
+Sì
+
 – Fratture recenti e dolorose del corpo
-vertebrale che non rispondono al
-trattamento analgesico e che evidenziano deformità tali da richiedere una
-correzione.
-– Indicazioni secondo la guideline
-della Schweizerische Gesellschaft für
-Spinale Chirurgie del 23.9.2004.
-Esecuzione dell’intervento solo da parte
-di un operatore certificato dalla Schweizerische Gesellschaft für Spinale
-Chirurgie, dalla Società svizzera d’ortopedia e dalla Società svizzera di neurochirurgia.
+vertebrale che non rispondono al trattamento analgesico e che evidenziano
+deformità tali da richiedere una correzione.
+– Indicazioni secondo la guideline della
+Schweizerische Gesellschaft für Spinale Chirurgie del 23.9.2004.
+Esecuzione dell’intervento solo da parte di
+un operatore certificato dalla Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera d’ortopedia e
+dalla Società svizzera di neurochirurgia.
 Nuovo esame nel 2007 su base di valutazione da parte della Schweizerische
 Gesellschaft für Spinale Chirurgie, della
 Società svizzera d’ortopedia e della
 Società svizzera di neurochirurgia.
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+Gel di piastrine
+per protesi totale
+del ginocchio
+Meniscotomia al laser
+
+No
+
+1.1.2006
+
+No
+
+1.1.2006
+
+47
 
 832.112.31
 
 Provvedimento
 
-Decisione
-valida
-a partire dal
+Assicurazione contro le malattie
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
 
 1.4
 Urologia e proctologia
-Uroflowmetria (misuSì
+Uroflowmetria (misu- Sì
 razione del flusso urinario mediante la
 registrazione di curve)
 Litotripsia renale
@@ -3440,26 +3366,36 @@ Terapia transuretrale a
 microonde ad alta
 energia (TTM-AE)
 
+48
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
 Limitata agli adulti.
 
 3.12.1981
 
 Indicazioni:
+22.8.1985/
 L’ESWL è indicato in caso di
+1.8.2006
 a. litiasi del bacinetto,
 b. litiasi dei calici renali,
 c. litiasi dell’uretere,
 se la terapia conservativa non ha avuto
-successo e se a causa della posizione,
-della forma e della dimensione del
-calcolo, la sua eliminazione spontanea
+successo e se a causa della posizione, della
+forma e della dimensione del calcolo, la
+sua eliminazione spontanea
 è improbabile.
 Gli elevati rischi dovuti alla particolare
-posizione del paziente durante la narcosi esigono una vigilanza anestesiologica appropriata (formazione speciale
-dei medici e paramedici, nonché adeguati apparecchi di controllo).
-
-22.8.1985/
-1.8.2006
+posizione del paziente durante la narcosi
+esigono una vigilanza anestesiologica
+appropriata (formazione speciale dei
+medici e paramedici, nonché adeguati
+apparecchi di controllo).
 
 No
 No
@@ -3493,29 +3429,38 @@ No
 
 1.1.2004
 
-49
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Condizioni
 
 Decisione
 valida
 a partire dal
 
-Elettroneuromodulazione dei nervi spinali
-sacrali mediante apparecchio impiantato per
-la terapia dell’incontinenza urinaria e
-delle turbe dello
-svuotamento della
-vescica
-
-Sì
+In valutazione
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+In un’istituzione riconosciuta che
+disponga di un’unità d’urodinamica atta a
+realizzare una valutazione urodinamica
+completa, come pure di un’unità di neuromodulazione per la valutazione della
+funzione dei nervi periferici (test PNE).
+Dopo insuccesso di trattamenti conservatori (compresa la riabilitazione).
+Dopo un test di stimolazione (PNE)
+positivo.
+Piano di valutazione unitario con statistica
+delle quantità e dei costi.
+In valutazione
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
 
 1.7.2000/
 1.7.2002/
@@ -3524,42 +3469,30 @@ fino al
 31.12.2004/
 31.12.2007
 
-Elettroneuromodulazione dei nervi spinali
+Rimunerazione
+obbligatoria
+
+ElettroneuromodulaSì
+zione dei nervi spinali
+sacrali mediante apparecchio impiantato per
+la terapia dell’incontinenza urinaria e delle
+turbe dello svuotamento della vescica
+
+ElettroneuromodulaSì
+zione dei nervi spinali
 sacrali mediante apparecchio impiantato per
 la terapia dell’incontinenza fecale
 
-Sì
-
-Trattamento della vescica iperattiva neurogena mediante iniezione cistoscopica di
+Trattamento della ve- Sì
+scica iperattiva neurogena mediante iniezione cistoscopica di
 tossina botulinica di
 tipo A nella parete
 vescicale
 Stent urologici
-
-50
-
 Sì
 
-Sì
+2
 
-In valutazione
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-In un’istituzione riconosciuta che
-disponga di un’unità d’urodinamica atta
-a realizzare una valutazione urodinamica completa, come pure di un’unità di
-neuromodulazione per la valutazione
-della funzione dei nervi periferici (test
-PNE).
-Dopo insuccesso di trattamenti conservatori (compresa la riabilitazione).
-Dopo un test di stimolazione (PNE)
-positivo.
-Piano di valutazione unitario con statistica delle quantità e dei costi.
-In valutazione
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
 In un’istituzione riconosciuta, che
 disponga di una unità di manometria
 anorettale in grado di realizzare una
@@ -3567,15 +3500,16 @@ completa valutazione manometrica, così
 come di una unità di valutazione della
 funzione dei nervi periferici (test PNE).
 Dopo fallimento di terapie conservative
-e/o chirurgiche (inclusa la riabilitazione). Dopo un test di stimolazione (PNE)
+e/o chirurgiche (inclusa la riabilitazione).
+Dopo un test di stimolazione (PNE)
 positivo.
-Piano di valutazione unitario con statistica delle quantità e dei costi.
+Piano di valutazione unitario con statistica
+delle quantità e dei costi.
 Dopo l’esaurimento delle opzioni di
-trattamento conservative, in un’istituzione specializzata in neurourologia che
-disponga di un’unità d’urodinamica
+trattamento conservative, in un’istituzione
+specializzata in neurourologia che disponga di un’unità d’urodinamica
 
-Se un intervento chirurgico è controindicato per comorbidità, per gravi
-limitazioni fisiche o per motivi tecnici.
+Se un intervento chirurgico è controindicato per comorbidità, per gravi limitazioni fisiche o per motivi tecnici.
 
 1.1.2003
 fino al
@@ -3585,32 +3519,41 @@ fino al
 
 1.8.2007
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Decisione
-valida
-a partire dal
-
-2
-
-RimuneraCondizioni
-zione obbligatoria
-
 Medicina interna
 
 2.1
 In generale
 Terapia con iniezione
 di ozono
+
+No
+
+13.5.1976
+
+49
+
+832.112.31
+
+Assicurazione contro le malattie
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
 Terapia con ossigeno
 iperbarico
 
-No
 Sì
+
+In casi di:
+– lesioni attiniche croniche o tardive;
+– osteomielite della mascella;
+– osteomielite cronica;
+– malattia da decompressione, nella
+misura in cui non è soddisfatta la definizione di infortunio.
 
 Celluloterapia a base
 di cellule fresche
@@ -3619,6 +3562,8 @@ Vaccinazione contro
 la rabbia
 
 No
+No
+Sì
 
 Terapia dell’obesità
 
@@ -3647,25 +3592,19 @@ continua
 
 No
 
-No
-Sì
+50
 
-13.5.1976
-In casi di:
-– lesioni attiniche croniche o tardive;
-– osteomielite della mascella;
-– osteomielite cronica;
-– malattia da decompressione, nella
-misura in cui non è soddisfatta la
-definizione di infortunio.
+Decisione
+valida
+a partire dal
 
 1.4.1994
 1.9.1988
 1.1.2006
 1.1.1976
 
-In caso di terapia di un paziente morso
-da un animale affetto dalla rabbia o
+In caso di terapia di un paziente morso da
+un animale affetto dalla rabbia o
 sospetto di avere questa malattia.
 – Eccedenza rispetto al peso ideale del
 20 per cento o più.
@@ -3713,41 +3652,37 @@ Sì
 Sì
 
 Rimunerazione delle spese di noleggio
-della pompa alle condizioni seguenti:
-– il paziente soffre di diabete estremamente labile;
-
 27.8.1987
+della pompa alle condizioni seguenti:
 1.1.2000
+– il paziente soffre di diabete estremamente labile;
+– l’affezione non può essere stabilizzata
+in modo soddisfacente nemmeno
+mediante iniezioni multiple;
+– l’indicazione della terapia con la pompa
+e l’assistenza del paziente è determinata
+e assicurata da un centro qualificato o,
+previa consultazione del medico di
+fiducia, da un medico specialista con
+prassi privata.
 
-51
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
 Provvedimento
 
-Assicurazione contro le malattie
-
-RimuneraCondizioni
-zione obbligatoria
-
 Decisione
 valida
 a partire dal
 
-– l’affezione non può essere stabilizzata in modo soddisfacente nemmeno mediante iniezioni multiple;
-– l’indicazione della terapia con la
-pompa e l’assistenza del paziente è
-determinata e assicurata da un centro
-qualificato o, previa consultazione
-del medico di fiducia, da un medico
-specialista con prassi privata.
-Perfusione parenterale
+Rimunerazione
+obbligatoria
+
+Perfusione parenterale Sì
 di antibiotici con
 pompa (ambulatoriamente)
 Plasmaferesi
-
-Sì
-
 Sì
 
 LDL-Aferesi
@@ -3758,15 +3693,21 @@ No
 No
 Trapianto di protogenociti ematopoietici
 
-52
+– autologo
+
+Si
+
+Si
+
+Condizioni
 
 1.1.1997
 
 Indicazioni:
 – Sindrome d’iperviscosità.
-– Malattie del sistema immunitario, se
-la plasmaferesi si è rivelata efficace,
-in particolare in caso di:
+– Malattie del sistema immunitario, se la
+plasmaferesi si è rivelata efficace, in
+particolare in caso di:
 – miastenia grave
 – porpora trombotica trombocitopenica
 – anemia emolitica immune
@@ -3791,9 +3732,13 @@ Committee of ISHAGE Europe and
 EBMT (JACIE) «Accreditation manual
 for Blood and Marrow Progenitor Cell
 Processing, Collecting and Transplantation» del maggio 1999.
-I fornitori di prestazioni devono gestire
-un registro di valutazione unitario con
-statistica delle quantità e dei costi.
+I fornitori di prestazioni devono gestire un
+registro di valutazione unitario con statistica delle quantità e dei costi.
+In caso di:
+– linfomi
+– leucemia linfatica acuta
+– leucemia mieloide acuta
+In caso di mieloma multiplo
 
 25.8.1988
 
@@ -3805,42 +3750,29 @@ statistica delle quantità e dei costi.
 1.1.2005
 1.1.2007
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+1.1.1997
+
+1.1.2002
+
+51
 
 832.112.31
 
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
 a partire dal
 
-– autologo
-
 Si
 
-1.1.1997
-
-Si
-Si
-
-No
-
-No
-– allogeno
-
-Sì
-
-Sì
-
-In caso di:
-– linfomi
-– leucemia linfatica acuta
-– leucemia mieloide acuta
-In caso di mieloma multiplo
 In valutazione
 In caso di:
 – sindrome mielodisplastica
@@ -3871,8 +3803,7 @@ In caso di:
 – leucemia mieloide cronica
 – sindrome mielodisplastica
 – anemia aplastica
-– deficienze immunitarie e Inborn
-errors
+– deficienze immunitarie e Inborn errors
 – talassemia e anemia drepanocitica
 (donatore: fratello o sorella con
 identico HLA)
@@ -3884,11 +3815,36 @@ Hodgkin, linfoma non-Hodgkin,
 leucemia linfatica cronica)
 – carcinoma renale
 – melanoma.
+I costi dell’operazione del donatore
+sono a carico dell’assicuratore del trapiantato, compresa la terapia di eventuali
+complicazioni e un’adeguata
+indennità per la perdita di guadagno
+effettiva. È esclusa la responsabilità
+dell’assicuratore del trapiantato in caso di
+morte del donatore.
+Calcoli biliari intraepatici; calcoli biliari
+extraepatici nella regione del pancreas e
+del coledoco.
 
-1.1.2002
 1.1.2002
 fino al
 31.12.2007
+
+No
+
+No
+– allogeno
+
+Sì
+
+Sì
+
+Litotripsia dei calcoli
+biliari
+
+52
+
+Sì
 
 1.1.1997
 
@@ -3899,24 +3855,25 @@ fino al
 fino al
 31.12.2007
 
-53
+1.1.1997
+
+1.4.1994
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
 Provvedimento
 
-Assicurazione contro le malattie
-
-RimuneraCondizioni
-zione obbligatoria
-
-Litotripsia dei calcoli
-biliari
-
-Sì
+Decisione
+valida
+a partire dal
 
 Polisonnografia
 Poligrafia
+
+Rimunerazione
+obbligatoria
 
 Sì
 
@@ -3928,23 +3885,23 @@ Poligrafia
 Sì
 
 Misura della melatonina nel siero
+Multiple Sleep
+Latency test
 
 No
 
-54
+Maintenance of
+Wakefullness Test
 
-I costi dell’operazione del donatore
-sono a carico dell’assicuratore del trapiantato, compresa la terapia di eventuali complicazioni e un’adeguata
-indennità per la perdita di guadagno
-effettiva. È esclusa la responsabilità
-dell’assicuratore del trapiantato in caso
-di morte del donatore.
-Calcoli biliari intraepatici; calcoli biliari
-extraepatici nella regione del pancreas e
-del coledoco.
-Litotripsia dei calcoli della cistifellea,
-se il paziente non è operabile (esclusa
-anche la colecistectomia laparoscopica).
+Sì
+
+Sì
+
+Condizioni
+
+Litotripsia dei calcoli della cistifellea, se il
+paziente non è operabile (esclusa anche la
+colecistectomia laparoscopica).
 In caso di forte sospetto di:
 – apnea del sonno
 – movimento periodico delle gambe
@@ -3956,18 +3913,17 @@ epilettica notturna o comportamento
 violento durante il sonno), se la
 diagnosi è incerta e se ne risultano
 conseguenze terapeutiche.
-Indicazione e esecuzione in centri
-qualificati, secondo le direttive del
-6 settembre 2001 della Società svizzera
-di ricerca sul sonno, medicina del sonno
-e cronobiologia
-Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chronic
-fatigue syndrome.
+Indicazione e esecuzione in centri qualificati, secondo le direttive del 6 settembre
+2001 della Società svizzera di ricerca sul
+sonno, medicina del sonno e cronobiologia
+Esame di routine dell’insonnia passeggera
+e cronica, della fibrositis e Chronic fatigue
+syndrome.
 In valutazione
 In caso di forte sospetto di:
 – turbe nell’addormentarsi e del sonno,
-se la diagnosi iniziale è incerta e se
-la terapia del comportamento o medicamentosa è senza successo
+se la diagnosi iniziale è incerta e se la
+terapia del comportamento o medicamentosa è senza successo
 – turbe persistenti del ritmo circadiano,
 quando la diagnosi clinica è incerta.
 In caso di forte sospetto di apnea del
@@ -3975,17 +3931,8 @@ sonno
 Esecuzione: medici specializzati (FMH
 pneumologia) in poligrafia respiratoria
 con esperienza pratica secondo le
-direttive della Società svizzera di
-ricerca sul sonno, medicina del sonno e
-cronobiologia del 6 settembre 2001.
-
-Decisione
-valida
-a partire dal
-
-1.1.1997
-
-1.4.1994
+direttive della Società svizzera di ricerca
+sul sonno, medicina del sonno e cronobiologia del 6 settembre 2001.
 
 1.3.1995/
 1.1.1997/
@@ -4000,35 +3947,49 @@ a partire dal
 1.1.2006
 
 1.1.1997
+Indicazione ed esecuzione in centri
+qualificati, secondo le direttive della
+Società svizzera di ricerca sul sonno,
+medicina del sonno e cronobiologia
+del 1999.
+Indicazione ed esecuzione in centri
+qualificati, secondo le direttive della
+Società svizzera di ricerca sul sonno,
+medicina del sonno e cronobiologia
+del 1999.
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+1.1.2000
+
+1.1.2000
+
+53
 
 832.112.31
 
+Assicurazione contro le malattie
+
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
 a partire dal
 
-Multiple Sleep
-Latency test
-
-Sì
-
-1.1.2000
-
-Maintenance of
-Wakefullness Test
-
-Sì
-
 Actigrafia
 
 Sì
+
+Indicazione ed esecuzione in centri
+qualificati, secondo le direttive della
+Società svizzera di ricerca sul sonno,
+medicina del sonno e cronobiologia
+del 1999.
+
+1.1.2000
 
 Test respiratorio
 all’urea 13C per
@@ -4050,26 +4011,6 @@ capsula
 
 Sì
 
-Indicazione ed esecuzione in centri
-qualificati, secondo le direttive della
-Società svizzera di ricerca sul sonno,
-medicina del sonno e cronobiologia
-del 1999.
-Indicazione ed esecuzione in centri
-qualificati, secondo le direttive della
-Società svizzera di ricerca sul sonno,
-medicina del sonno e cronobiologia
-del 1999.
-Indicazione ed esecuzione in centri
-qualificati, secondo le direttive della
-Società svizzera di ricerca sul sonno,
-medicina del sonno e cronobiologia
-del 1999.
-
-1.1.2000
-
-1.1.2000
-
 16.9.1998/
 1.1.2001
 
@@ -4081,9 +4022,8 @@ In valutazione
 
 Sì
 
-Pazienti con cheratosi attinica, carcinomi basocellulari, morbo di Bowen e
-carcinomi spinocellulari con spessore
-sottile
+Pazienti con cheratosi attinica, carcinomi
+basocellulari, morbo di Bowen e carcinomi spinocellulari con spessore sottile
 
 1.7.2002
 
@@ -4100,9 +4040,10 @@ valvola ileocecale in caso di:
 – malattie infiammatorie croniche
 dell’intestino tenue;
 – in seguito a gastroscopia e colonoscopia con esito negativo.
-Le spese vengono coperte soltanto
-previa garanzia speciale dell’assicuratore e previo esplicito accordo del
-medico di fiducia.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
 
 2.2
 Malattie cardiovascolari, medicina intensiva
@@ -4112,6 +4053,23 @@ ossigeno
 Pressomassaggio
 Sì
 sequenziale peristaltico
+Registrazione delSì
+Sono da prendere in considerazione, quali
+l’ECG per telemetria
+indicazioni, soprattutto i disturbi del ritmo
+e della trasmissione, i disturbi della
+circolazione sanguigna del miocardio
+(malattie delle coronarie). L’apparecchio
+può servire anche a
+sorvegliare l’efficacia della terapia.
+Sistema impiantabile Sì
+Secondo le direttive del Gruppo di
+per la registrazione di
+lavoro «Stimolazione cardiaca ed elettroun elettrocardiofisiologica» della Società svizzera di
+gramma sottocutaneo
+cardiologia del 26 maggio 2000.
+
+54
 
 1.1.2004/
 1.1.2006
@@ -4119,31 +4077,23 @@ sequenziale peristaltico
 27.6.1968
 27.3.1969/
 1.1.1996
+13.5.1976
 
-55
+1.1.2001
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
 
 Decisione
 valida
 a partire dal
 
-Registrazione dell’ECG per telemetria
-
-Sì
-
-13.5.1976
-
-Sistema impiantabile
-per la registrazione di
-un elettrocardiogramma sottocutaneo
 Sorveglianza telefonica dei pazienti con
 stimolatore cardiaco
 (Pace-maker)
@@ -4161,30 +4111,6 @@ tricamerale, impianto
 e sostituzione del
 aggregato
 
-Sì
-
-Brachiterapia
-intracoronarica
-Impianto di stent
-coronarici rivestiti
-
-No
-
-56
-
-Sono da prendere in considerazione,
-quali indicazioni, soprattutto i disturbi
-del ritmo e della trasmissione, i disturbi
-della circolazione sanguigna del miocardio (malattie delle coronarie).
-L’apparecchio può servire anche a
-sorvegliare l’efficacia della terapia.
-Secondo le direttive del Gruppo di
-lavoro «Stimolazione cardiaca ed
-elettrofisiologica» della Società svizzera
-di cardiologia del 26 maggio 2000.
-
-1.1.2001
-
 No
 
 12.5.1977
@@ -4196,6 +4122,15 @@ Sì
 Sì
 
 1.1.1997
+
+Brachiterapia
+intracoronarica
+Impianto di stent
+coronarici rivestiti
+
+No
+
+Condizioni
 
 No
 
@@ -4211,8 +4146,7 @@ farmacologico e con desincronizzazione
 cardiaca.
 Alle condizioni seguenti:
 – Insufficienza cronica severa (NYHA
-III o IV) con frazione d’eiezione
-ventricolare sinistra ≤ 35 % malgrado trattamento medico adeguato
+III o IV) con frazione d’eiezione ventricolare sinistra ≤ 35 % malgrado trattamento medico adeguato
 – Blocco di branca sinistro con QRS
 largo ≥ 130 millisecondi
 Le analisi e l’impianto potranno essere
@@ -4220,29 +4154,14 @@ eseguiti esclusivamente in un centro
 cardiologico qualificato dotato di un
 gruppo interdisciplinare con le competenze richieste in elettrofisiologia
 cardiaca e dell’infrastruttura necessaria
-(ecocardiografia, programmatore esterno, laboratorio di cateterismo cardiaco).
+(ecocardiografia, programmatore esterno,
+laboratorio di cateterismo cardiaco).
 In valutazione
 
 1.1.2003/
 1.1.2004
 
 Sì
-
-1.1.2003
-1.1.2005
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Decisione
-valida
-a partire dal
-
-RimuneraCondizioni
-zione obbligatoria
 
 2.3
 Neurologia, inclusa la terapia del dolore
@@ -4256,80 +4175,104 @@ Sì
 visuali nell’ambito di
 esami neurologici
 speciali
-Elettrostimolazione
-Sì
-Terapia di dolori gravi specialmente di
-del midollo spinale
-tipo di deafferentazione (algoallucinosi),
-mediante applicazione
-status dopo ernia del disco con aderenze
-di un sistema di
-delle radici e corrispondente perdita di
-neurostimolazione
-sensibilità nei dermatomi, causalgie e in
-particolare dolori provocati da fibrosi del
-plesso dopo irradiazione (carcinoma del
-seno), se esiste una precisa indicazione e
-se è stato effettuato un test mediante
-elettrodo percutaneo. Il cambiamento del
-generatore d’impulsi è compreso nella
-prestazione obbligatoria.
-Elettrostimolazione
-Sì
-Terapia di dolori cronici gravi di tipo
-delle strutture
-di deafferentazione d’origine centrale
-cerebrali profonde
-(ad. es. lesioni del midollo spinale e
-mediante applicazione
-lesioni cerebrali, lacerazione intradurale
-di un sistema di
-del nervo) se esiste una stretta indicaneurostimolazione
-zione e se è stato effettuato un test con
-elettrodo percutaneo. Il cambiamento
-del generatore d’impulsi è compreso
-nella prestazione obbligatoria.
-Operazioni con meSì
-Diagnosi stabilita di un morbo di Partodo stereotassico per
-kinson idiopatico. Progressione dei sinla terapia del morbo di
-tomi su un minimo di due anni.
-Parkinson cronica e
-Controllo insufficiente dei sintomi
-refrattaria ai trattamediante il trattamento dopaminergico
-menti non chirurgici
-(fenomeni off, fluttuazioni on/off,
-(lesioni per radiofredischinesie on).
-quenza e stimolazioni
-Accertamenti ed esecuzioni in centri
-croniche nel pallidum,
-specializzati che dispongono delle
-talamo e subtalamo)
-necessarie infrastrutture (neurochirurgia
-funzionale, neurologia, neuroradiologia).
-Operazione con
-Sì
-Diagnosi stabilita di un tremore cronico
-metodo stereotassico
-non causato dal morbo di Parkinson,
-(lesioni provocate da
-progressione dei sintomi su un minimo
-radiofrequenza e stidi due anni; controllo insufficiente dei
-molazione cronica nel
-sintomi mediante terapia medicamentalamo) per la terapia
-tosa.
-del tremore cronico
-Accertamenti ed esecuzione in centri
-non causato dal morbo
-specializzati, che dispongono della
-di Parkinson e renecessaria infrastruttura (neurochirurgia
-frattario ai trattamenti
-funzionale, neurologia, elettrofisiologia
-non chirurgici
-neurologica, neuroradiologica).
+
+1.1.2003
+1.1.2005
 
 23.3.1972
 
 15.11.1979
+
+55
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
+
+Elettrostimolazione
+Sì
+del midollo spinale
+mediante applicazione
+di un sistema di
+neurostimolazione
+
+Elettrostimolazione
+Sì
+delle strutture
+cerebrali profonde
+mediante applicazione
+di un sistema di
+neurostimolazione
+
+Operazioni con meSì
+todo stereotassico per
+la terapia del morbo di
+Parkinson cronica e
+refrattaria ai trattamenti non chirurgici
+(lesioni per radiofrequenza e stimolazioni
+croniche nel pallidum,
+talamo e subtalamo)
+Operazione con
+Sì
+metodo stereotassico
+(lesioni provocate da
+radiofrequenza e stimolazione cronica nel
+talamo) per la terapia
+del tremore cronico
+non causato dal morbo
+di Parkinson e refrattario ai trattamenti
+non chirurgici
+ElettroneurostimoSì
+lazione transcutanea
+(abbreviazione in
+tedesco: TENS)
+
+56
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+Terapia di dolori gravi specialmente di tipo
+di deafferentazione (algoallucinosi), status
+dopo ernia del disco con aderenze delle
+radici e corrispondente perdita di sensibilità
+nei dermatomi, causalgie e in particolare
+dolori provocati da fibrosi del plesso dopo
+irradiazione (carcinoma del seno), se esiste
+una precisa indicazione e se è stato effettuato un test mediante elettrodo percutaneo. Il
+cambiamento del generatore d’impulsi è
+compreso nella prestazione obbligatoria.
+Terapia di dolori cronici gravi di tipo
+di deafferentazione d’origine centrale
+(ad. es. lesioni del midollo spinale e
+lesioni cerebrali, lacerazione intradurale
+del nervo) se esiste una stretta indicazione
+e se è stato effettuato un test con elettrodo
+percutaneo. Il cambiamento del generatore
+d’impulsi è compreso nella prestazione
+obbligatoria.
+Diagnosi stabilita di un morbo di Parkinson idiopatico. Progressione dei sintomi su un minimo di due anni.
+Controllo insufficiente dei sintomi
+mediante il trattamento dopaminergico
+(fenomeni off, fluttuazioni on/off,
+dischinesie on).
+Accertamenti ed esecuzioni in centri
+specializzati che dispongono delle necessarie infrastrutture (neurochirurgia funzionale, neurologia, neuroradiologia).
+Diagnosi stabilita di un tremore cronico
+non causato dal morbo di Parkinson,
+progressione dei sintomi su un minimo di
+due anni; controllo insufficiente dei
+sintomi mediante terapia medicamentosa.
+Accertamenti ed esecuzione in centri
+specializzati, che dispongono della necessaria infrastruttura (neurochirurgia funzionale, neurologia, elettrofisiologia neurologica, neuroradiologica).
 
 21.4.1983/
 1.3.1995
@@ -4340,6 +4283,88 @@ neurologica, neuroradiologica).
 
 1.7.2002
 
+Se il paziente utilizza personalmente lo
+23.8.1984
+stimolatore TENS, l’assicuratore gli
+rimborsa le spese di noleggio
+dell’apparecchio alle condizioni
+seguenti:
+– il medico o, su suo ordine, il fisioterapista deve aver provato l’efficacia del
+TENS sul paziente e averlo istruito circa l’uso dello stimolatore;
+– il medico di fiducia deve aver confermato che l’autoterapia praticata dal
+paziente è indicata;
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Decisione
+valida
+a partire dal
+
+Rimunerazione
+obbligatoria
+
+Terapia con baclofene Sì
+con applicazione di un
+dosatore di medicamenti
+Terapia intratecale di Sì
+dolori cronici somatici
+con applicazione di un
+dosatore di medicamenti
+Potenziali evocati
+Sì
+motori come esame
+neurologico specializzato
+
+Resezione curativa di
+focolai epilettogeni
+
+Sì
+
+Condizioni
+
+– l’indicazione è data segnatamente nei
+casi seguenti:
+– dolori derivanti da un neuroma;
+p. es. dolori localizzati che possono
+insorgere con pressione nel settore
+delle membra amputate (monconi),
+– dolori che possono essere provocati
+o accresciuti con stimolazione (pressione, estensione o stimolazione elettrica) di un punto nevralgico: p.
+es. dolori sotto forma di sciatica o le
+sindromi della spalla e del braccio,
+– dolori provocati da compressione dei
+nervi; p. es. dolori irradianti persistenti dopo operazione dell’ernia del
+disco o del canale carpale.
+In caso di spasticità resistente alla
+1.1.1996
+terapia
+1.1.1991
+
+Diagnosi di malattie neurologiche.
+1.1.1999
+L’esaminatore responsabile è titolare del
+certificato di capacità risp. dell’attestato di
+formazione complementare in elettroencefalografia o in elettroneuromiografia della
+Società svizzera di
+neurofisiologia clinica.
+Indicazioni:
+1.1.1996/
+– Prova dell’esistenza di un’epilessia
+1.8.2006
+focale.
+– Gravi menomazioni causate
+dall’epilessia.
+– Resistenza alla farmacoterapia.
+– Accertamenti ed esecuzioni in un
+centro per epilettici che dispone
+della necessaria infrastruttura
+diagnostica segnatamente in elettrofisiologia, MRI, in neuropsicologia, di
+esperienza chirurgoterapeutica e di possibilità di adeguati trattamenti postoperatori.
+
 57
 
 832.112.31
@@ -4348,99 +4373,14 @@ Assicurazione contro le malattie
 
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
 a partire dal
-
-Elettroneurostimolazione transcutanea
-(abbreviazione in
-tedesco: TENS)
-
-Sì
-
-23.8.1984
-
-Terapia con baclofene
-con applicazione di un
-dosatore di medicamenti
-Terapia intratecale di
-dolori cronici somatici
-con applicazione di un
-dosatore di medicamenti
-Potenziali evocati
-motori come esame
-neurologico specializzato
-
-Sì
-
-58
-
-Se il paziente utilizza personalmente lo
-stimolatore TENS, l’assicuratore gli
-rimborsa le spese di noleggio
-dell’apparecchio alle condizioni
-seguenti:
-– il medico o, su suo ordine, il fisioterapista deve aver provato l’efficacia
-del TENS sul paziente e averlo istruito circa l’uso dello stimolatore;
-– il medico di fiducia deve aver confermato che l’autoterapia praticata
-dal paziente è indicata;
-– l’indicazione è data segnatamente
-nei casi seguenti:
-– dolori derivanti da un neuroma;
-p. es. dolori localizzati che possono insorgere con pressione nel
-settore delle membra amputate
-(monconi),
-– dolori che possono essere provocati o accresciuti con stimolazione (pressione, estensione o
-stimolazione elettrica) di un punto nevralgico: p. es. dolori sotto
-forma di sciatica o le sindromi
-della spalla e del braccio,
-– dolori provocati da compressione
-dei nervi; p. es. dolori irradianti
-persistenti dopo operazione
-dell’ernia del disco o del canale
-carpale.
-In caso di spasticità resistente alla
-terapia
-
-Sì
-
-Sì
-
-1.1.1996
-
-1.1.1991
-
-Diagnosi di malattie neurologiche.
-L’esaminatore responsabile è titolare
-del certificato di capacità risp. dell’attestato di formazione complementare in
-elettroencefalografia o in elettroneuromiografia della Società svizzera di
-neurofisiologia clinica.
-
-1.1.1999
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Resezione curativa di
-focolai epilettogeni
-
-Sì
-
-1.1.1996/
-1.8.2006
 
 Chirurgia palliativa
 dell’epilessia mediante:
@@ -4453,139 +4393,71 @@ nervo vago
 
 Sì
 
-Operazione risp.
-decompressione al
-laser dell’ernia discale
-Terapia elettrotermica
-intradiscale
-Crineurolisi
-
-No
-
-1.1.1997
-
-No
-
-1.1.2004
-
-Denervazione delle
-faccette mediante
-radiofrequenza
-
-No
-
-No
-
-Indicazioni:
-– Prova dell’esistenza di un’epilessia
-focale.
-– Gravi menomazioni causate
-dall’epilessia.
-– Resistenza alla farmacoterapia.
-– Accertamenti ed esecuzioni in un
-centro per epilettici che dispone
-della necessaria infrastruttura
-diagnostica segnatamente in elettrofisiologia, MRI, in neuropsicologia,
-di esperienza chirurgoterapeutica e
-di possibilità di adeguati trattamenti
-postoperatori.
 In valutazione
 Le spese vengono coperte soltanto
-previa garanzia speciale
-dell’assicuratore e previo esplicito
-accordo del medico di fiducia.
+previa garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
 Se le investigazioni dimostrano che la
-chirurgia curativa dell’epilessia focale
-non è indicata e che un metodo palliativo permette un miglior controllo delle
-crisi e un miglioramento della qualità
-della vita.
+chirurgia curativa dell’epilessia focale non
+è indicata e che un metodo palliativo
+permette un miglior controllo delle crisi e
+un miglioramento della qualità della vita.
 Accertamenti in un centro per epilettici
-che dispone della necessaria infrastruttura diagnostica segnatamente in
-elettrofisiologia, MRI, in neuropsicologia, di esperienza chirurgoterapeutica
-e di possibilità di adeguati trattamenti
-postoperatori.
+che dispone della necessaria infrastruttura
+diagnostica segnatamente in elettrofisiologia, MRI, in neuropsicologia, di
+esperienza chirurgoterapeutica e di possibilità di adeguati trattamenti postoperatori.
 Piano di valutazione unitario con
 statistica delle quantità e dei costi.
-
-Cura dei dolori delle articolazioni
-intervertebrali lombari.
 
 1.1.1996/
 1.7.2002/
 1.1.2005/
 1.8.2006
 
-1.1.1997
-1.1.2004/
-1.1.2005
-
-59
-
-832.112.31
-
-Assicurazione contro le malattie
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
+Operazione risp.
+No
+decompressione al
+laser dell’ernia discale
+Terapia elettrotermica No
+intradiscale
+Crineurolisi
+No
+Denervazione delle
+faccette mediante
+radiofrequenza
 Spondilodesi con
 gabbie intersomatiche
 o trapianto osseo
 
+58
+
+No
 Sì
 
-Protesi del disco
-intervertebrale
-
-Sì
-
-60
-
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
+1.1.1997
+1.1.2004
+Cura dei dolori delle articolazioni interver- 1.1.1997
+tebrali lombari.
+1.1.2004/
+1.1.2005
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
 fiducia.
-– Instabilità della colonna vertebrale
-con ernia discale, recidiva di ernia
-discale o stensi per pazienti con sindrome vertebrale o radicolare invalidante, resistente al trattamento conservativo, causata da patologie
-degenerative e instabilità della
+– Instabilità della colonna vertebrale con
+ernia discale, recidiva di ernia discale o
+stensi per pazienti con sindrome vertebrale o radicolare invalidante, resistente
+al trattamento conservativo, causata da
+patologie degenerative e instabilità della
 colonna vertebrale verificate clinicamente e radiologicamente.
 – Dopo insuccesso di una spondilodesi
 posteriore con il sistema di viti pedicolari.
-Malattia sintomatica degenerativa del
-disco intervertebrale della colonna vertebrale a livello cervicale e lombare.
-Mancato successo di una terapia conservativa della durata di 3 mesi (cervicale) o di 6 mesi (vertebre lombari) –
-ad eccezione di pazienti che presentano
-malattie degenerative della colonna vertebrale a livello cervicale o lombare, i
-quali soffrono di dolori incontrollabili
-nonostante siano sottoposti a terapie
-ospedaliere o presentano disfunzioni
-neurologiche progressive, nonostante
-venga applicata una terapia conservativa.
-– Degenerazione di 2 segmenti al
-massimo
-– Degenerazione minima degli altri
-segmenti contigui
-– Nessuna artrosi primaria delle faccette articolari (livello lombare)
-– Nessuna cifosi primaria segmentale
-(livello cervicale)
-– Osservanza delle controindicazioni
-generali
-
-Decisione
-valida
-a partire dal
 
 1.1.1999/
 1.1.2002/
 1.7.2002/
 1.1.2004
-
-1.1.2004/
-1.1.2005
-fino al
-31.12.2007
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -4593,44 +4465,91 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Provvedimento
 
+Rimunerazione
+obbligatoria
+
+Condizioni
+
 Decisione
 valida
 a partire dal
 
-RimuneraCondizioni
-zione obbligatoria
+Protesi del disco
+intervertebrale
+
+Sì
+
+1.1.2004/
+1.1.2005
+fino al
+31.12.2007
 
 Stabilizzazione intraspinale e dinamica
 della colonna vertebrale (DIAM)
 
 Sì
 
-Stabilizzazione dinamica della colonna
-vertebrale
-(DYNESIS)
-
-Sì
-
-Esecuzione dell’intervento solo da parte
-di un operatore certificato dalla
-Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera
-d’ortopedia e dalla Società svizzera di
-neurochirurgia.
-Nuovo esame nel 2007 su base di valutazione da parte della Schweizerische Gesellschaft für Spinale
-Chirurgie, della Società svizzera d’ortopedia e della Società svizzera di neurochirurgia.
+Malattia sintomatica degenerativa del
+disco intervertebrale della colonna vertebrale a livello cervicale e lombare.
+Mancato successo di una terapia conservativa della durata di 3 mesi (cervicale)
+o di 6 mesi (vertebre lombari) – ad eccezione di pazienti che presentano malattie
+degenerative della colonna vertebrale a
+livello cervicale o lombare, i quali soffrono di dolori incontrollabili nonostante
+siano sottoposti a terapie
+ospedaliere o presentano disfunzioni
+neurologiche progressive, nonostante
+venga applicata una terapia conservativa.
+– Degenerazione di 2 segmenti al massimo
+– Degenerazione minima degli altri
+segmenti contigui
+– Nessuna artrosi primaria delle faccette
+articolari (livello lombare)
+– Nessuna cifosi primaria segmentale
+(livello cervicale)
+– Osservanza delle controindicazioni
+generali
+Esecuzione dell’intervento solo da parte di
+un operatore certificato dalla Schweizerische Gesellschaft für Spinale Chirurgie,
+dalla Società svizzera d’ortopedia e dalla
+Società svizzera di neurochirurgia.
+Nuovo esame nel 2007 su base di valutazione da parte della Schweizerische Gesellschaft für Spinale Chirurgie, della Società svizzera d’ortopedia e
+della Società svizzera di neurochirurgia.
 In valutazione
-Esecuzione dell’intervento solo da
-partedi un operatore certificato dalla
-Schweizerische Gesellschaft für Spinale Chirurgie, dalla Società svizzera
-d’ortopedia e dalla Società svizzera di
-neurochirurgia.
+Esecuzione dell’intervento solo da partedi
+un operatore certificato dalla Schweizerische Gesellschaft für Spinale Chirurgie,
+dalla Società svizzera d’ortopedia e dalla
+Società svizzera di neurochirurgia.
 In valutazione
-Esecuzione dell’intervento solo da
-partedi un operatore certificato dalla
-Schweizerische Gesellschaft für
+Esecuzione dell’intervento solo da partedi
+un operatore certificato dalla Schweizerische Gesellschaft für
 Spinale Chirurgie, dalla Società
 svizzera d’ortopedia e dalla Società
 svizzera di neurochirurgia.
+
+1.1.2007
+fino al
+31.12.2007
+
+Stabilizzazione dina- Sì
+mica della colonna
+vertebrale (DYNESIS)
+
+1.1.2007
+fino al
+31.12.2007
+
+59
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 2.4
 Medicina fisica, reumatologia
@@ -4643,22 +4562,35 @@ con iniezioni intraarticolari di teflon o
 silicone come «lubrificante»
 Sinoviortesi
 Sì
-Terapia al low-levelNo
+Terapia al low-level- No
 laser
 2.5
 Oncologia
-Terapia del cancro
-con pompa a perfusione (chemioterapia)
+Terapia del cancro con Sì
+pompa a perfusione
+(chemioterapia)
+Terapia al laser per
+Sì
+chirurgia minimale
+palliativa
+Perfusione isolata
+Sì
+delle membra con
+ipertermia e TumorNecrosis-Factors
+(TNF)
+
+No
+
+Fotochemioterapia
+extracorporale
+
+60
 
 Sì
 
-1.1.2007
-fino al
-31.12.2007
-
-1.1.2007
-fino al
-31.12.2007
+Decisione
+valida
+a partire dal
 
 25.3.1971
 
@@ -4668,62 +4600,16 @@ fino al
 1.1.2001
 
 27.8.1987
-
-61
-
-832.112.31
-
-Assicurazione contro le malattie
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Terapia al laser per
-chirurgia minimale
-palliativa
-Perfusione isolata
-delle membra con
-ipertermia e TumorNecrosis-Factors
-(TNF)
-
-Sì
-
 1.1.1993
-
-Sì
-
-No
-
-Fotochemioterapia
-extracorporale
-Brachiterapia mediante impianto interstiziale di I-125 per il
-trattamento del carcinoma della prostata
-
-Sì
-
-Immunoterapia specifica attiva nell’ambito
-del trattamento adiuvante del carcinoma
-del colon in stadio II
-
-No
-
-62
-
-Sì
-
-In caso di melanomi maligni con esclusiva invasione di un’estremità. In caso
-di sarcomi delle parti molli con esclusiva invasione di un’estremità.
-In centri specializzati con esperienza
-nella terapia interdisciplinare di melanomi e sarcomi estesi con questo
-metodo. La terapia è effettuata da un
-team di chirurghi oncologici, chirurghi
-vascolari, ortopedisti, anestesisti e
+In caso di melanomi maligni con esclusiva
+invasione di un’estremità. In caso di
+sarcomi delle parti molli con esclusiva
+invasione di un’estremità.
+In centri specializzati con esperienza nella
+terapia interdisciplinare di melanomi e
+sarcomi estesi con questo
+metodo. La terapia è effettuata da un team
+di chirurghi oncologici, chirurghi vascolari, ortopedisti, anestesisti e
 specialisti in medicina intensiva.
 La terapia deve essere effettuata in sala
 operatoria, sotto anestesia totale e controllo continuo mediante catetere SwanGanz.
@@ -4734,22 +4620,6 @@ inguinale);
 – metastasi a distanza.
 In caso di linfoma T-Zell cutaneo
 (Sézary-Syndrom)
-In valutazione
-Carcinoma della prostata localizzato,
-con basso o medio rischio di recidiva e
-– aspettativa di vita > 5 anni
-– nessuna TUR-P eseguita in precedenza volume della prostata
-< 60 ccm
-– uretra non ostruita in modo grave
-disturbi del deflusso
-Centro qualificato con intensa cooperazione interdisciplinare tra urologi,
-radio-oncologi e fisici-medici.
-Sorveglianza delle radiazioni:
-– personale con formazione specialistica
-– licenza di esercizio rilasciata
-dall’UFSP per lo I-125 in forma
-sigillata
-Piano di valutazione unitario con statistica delle quantità e dei costi.
 
 1.1.1997/
 1.1.2001
@@ -4757,12 +4627,6 @@ Piano di valutazione unitario con statistica delle quantità e dei costi.
 1.1.2001
 
 1.1.1997
-1.7.2002/
-1.1.2005
-fino al
-31.12.2008
-
-1.8.2007
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -4770,12 +4634,47 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Provvedimento
 
+Condizioni
+
 Decisione
 valida
 a partire dal
 
-RimuneraCondizioni
-zione obbligatoria
+In valutazione
+Carcinoma della prostata localizzato, con
+basso o medio rischio di recidiva e
+– aspettativa di vita > 5 anni
+– nessuna TUR-P eseguita in precedenza
+volume della prostata
+< 60 ccm
+– uretra non ostruita in modo grave
+disturbi del deflusso
+Centro qualificato con intensa cooperazione interdisciplinare tra urologi, radiooncologi e fisici-medici.
+Sorveglianza delle radiazioni:
+– personale con formazione specialistica
+– licenza di esercizio rilasciata dall’UFSP
+per lo I-125 in forma
+sigillata
+Piano di valutazione unitario con statistica
+delle quantità e dei costi.
+
+1.7.2002/
+1.1.2005
+fino al
+31.12.2008
+
+Rimunerazione
+obbligatoria
+
+Brachiterapia median- Sì
+te impianto interstiziale di I-125 per il
+trattamento del carcinoma della prostata
+
+Immunoterapia specifica attiva nell’ambito
+del trattamento adiuvante del carcinoma
+del colon in stadio II
+
+No
 
 3
 Ginecologia, ostetricia
@@ -4785,16 +4684,55 @@ ginecologia
 Inseminazione
 Sì
 artificiale
-Fecondazione in vitro
-No
+Fecondazione in vitro No
 per esame della
 sterilità
-Fecondazione in vitro
-No
+Fecondazione in vitro No
 e trasferimento d’embrione (FIVETE)
 Sterilizzazione:
 – della donna
 Sì
+
+1.8.2007
+
+È fatto salvo l’articolo 13 lettera b OPre
+per i controlli agli ultrasuoni in caso di
+gravidanza
+Inseminazione intrauterina. Al massimo
+tre cicli di terapia per gravidanza.
+
+23.3.1972/
+1.1.1997
+1.1.2001
+1.4.1994
+28.8.1986/
+1.4.1994
+
+Nell’ambito della cura medica di una
+donna in età feconda, la sterilizzazione è
+una prestazione obbligatoria, se a
+causa di uno stato patologico verosimilmente permanente o di un’anomalia
+fisica, una gravidanza mette in pericolo
+la vita della paziente o procura un
+danno probabilmente duraturo alla sua
+salute e se altri metodi contraccettivi non
+possono essere presi in considerazione per
+motivi medici (in senso lato).
+
+11.12.1980
+
+61
+
+832.112.31
+
+Assicurazione contro le malattie
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 – del marito
 
@@ -4819,71 +4757,6 @@ ThinPrep oppure
 Autocyte Prep /
 SurePath
 (art. 12 lett. c OPre)
-
-Sì
-Sì
-No
-Sì
-
-Sì
-
-È fatto salvo l’articolo 13 lettera b OPre
-per i controlli agli ultrasuoni in caso di
-gravidanza
-Inseminazione intrauterina. Al massimo
-tre cicli di terapia per gravidanza.
-
-23.3.1972/
-1.1.1997
-1.1.2001
-1.4.1994
-28.8.1986/
-1.4.1994
-
-Nell’ambito della cura medica di una
-donna in età feconda, la sterilizzazione
-è una prestazione obbligatoria, se a
-causa di uno stato patologico verosimilmente permanente o di un’anomalia
-fisica, una gravidanza mette in pericolo
-la vita della paziente o procura un
-danno probabilmente duraturo alla sua
-salute e se altri metodi contraccettivi
-non possono essere presi in considerazione per motivi medici (in senso lato).
-Se la sterilizzazione della moglie, di per
-sé rimborsabile, non può essere effettuata o non è auspicata dai coniugi,
-l’assicuratore cui è affiliata la moglie
-deve assumere le spese della sterilizzazione del marito.
-
-11.12.1980
-
-1.1.1993
-
-1.1.1993
-In caso di menorragie funzionali resistenti alla terapia nella premenopausa
-
-1.1.1998
-1.1.2004/
-1.1.2005
-1.1.1996
-
-1.4.2003/
-1.7.2005
-
-63
-
-832.112.31
-
-Assicurazione contro le malattie
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
 Individuazione del
 Human Papilloma
 Virus nell’ambito
@@ -4902,6 +4775,40 @@ per il trattamento
 dell’incontinenza da
 sforzo nella donna
 
+Sì
+
+Se la sterilizzazione della moglie, di per sé 1.1.1993
+rimborsabile, non può essere effettuata o
+non è auspicata dai coniugi, l’assicuratore
+cui è affiliata la moglie deve assumere le
+spese della sterilizzazione del marito.
+1.1.1993
+
+62
+
+Sì
+
+In caso di menorragie funzionali resistenti
+alla terapia nella premenopausa
+
+No
+
+Decisione
+valida
+a partire dal
+
+1.1.1998
+1.1.2004/
+1.1.2005
+1.1.1996
+
+Sì
+
+Sì
+
+1.4.2003/
+1.7.2005
+
 No
 
 In valutazione
@@ -4911,36 +4818,47 @@ In valutazione
 Sì
 
 In valutazione
-Secondo le direttive della Società
-Svizzera di Senologia del 2.11.2001.
-Piano di valutazione unitario con
-statistica delle quantità e dei costi.
-
 1.7.2002
-fino al
+Secondo le direttive della Società Svizzera fino al
 31.12.2007
+di Senologia del 2.11.2001.
+Piano di valutazione unitario con statistica
+delle quantità e dei costi.
 
 Sì
 
-– Secondo le raccomandazioni dell’associazione di uro-ginecologia e
+– Secondo le raccomandazioni dell’as1.1.2004/
+sociazione di uro-ginecologia e
+1.1.2005
 patologia del pavimento pelvico,
 comunicazione degli esperti, aggiornamento del 27.7.2004 intitolato
-«Tension free Vaginal Tape (TVT)
-per il trattamento dell’incontinenza
-urinaria a sforzo».
+«Tension free Vaginal Tape (TVT) per
+il trattamento dell’incontinenza urinaria
+a sforzo».
 – L’impianto Reemex® non viene
 pagato.
 
-1.1.2004/
-1.1.2005
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Decisione
+valida
+a partire dal
+
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 4
 Pediatria, psichiatria infantile
 Terapia del gioco e
 Sì
-Praticata dal medico o sotto la sua
-della pittura per
-sorveglianza diretta.
+Praticata dal medico o sotto la sua sorvedella pittura per
+glianza diretta.
 fanciulli
 Terapia dell’enuresi
 Sì
@@ -4963,53 +4881,25 @@ zione e della freimprovvisa (SIDS).
 quenza cardiaca
 Ecografia
 Sì
-Tra 0 e 6 settimane d’età, effettuato da
+Tra 0 e 6 settimane d’età, effettuato da un
 dell’anca dei neonati
-un medico specialmente formato.
+medico specialmente formato.
 secondo Graf
 Terapia ospedaliera
 No
 lontano dal domicilio
 in caso di soprappeso
 eccessivo
-
-64
-
-7.3.1974
-1.1.1993
-16.2.1978
-18.1.1979
-25.8.1988/
-1.1.1996
-
-1.7.2004
-1.1.2005
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-Decisione
-valida
-a partire dal
-
-RimuneraCondizioni
-zione obbligatoria
-
 5
 Dermatologia
-Terapia alla luce nera
-Sì
+Terapia alla luce nera Sì
 (PUVA) delle affezioni cutanee
 Fototerapia selettiva
 Sì
 agli ultravioletti
 (abbreviazione in
 tedesco: SUP)
-Embolizzazione degli
-Sì
+Embolizzazione degli Sì
 emangiomi del viso
 (radiologia di intervento)
 Terapia al laser in
@@ -5021,16 +4911,25 @@ acuminata
 – cheloide
 Terapia climatica al
 Mare Morto
-Balneo-fototerapia
-ambulatoriale
 
+7.3.1974
+1.1.1993
+16.2.1978
+18.1.1979
+25.8.1988/
+1.1.1996
+
+1.7.2004
+1.1.2005
+
+15.11.1979
 Sotto la responsabilità e il controllo del
 medico.
 
 11.12.1980
 
-A condizione che non risulti più cara
-del trattamento chirurgico (escissione).
+A condizione che non risulti più cara del
+trattamento chirurgico (escissione).
 
 27.8.1987
 
@@ -5048,9 +4947,41 @@ No
 
 In valutazione
 
+1.7.2002
+1.1.2004
+1.1.1997/
+1.1.2001
+
+63
+
+832.112.31
+
+Assicurazione contro le malattie
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+Balneo-fototerapia
+ambulatoriale
+
 No
 
 In valutazione
+
+1.7.2002
+
+Se eseguita dal medico o sotto la sua
+sorveglianza diretta.
+
+27.3.1969
 
 6
 Oftalmologia
@@ -5072,19 +5003,13 @@ caso di:
 retinica)
 – capsulotomia
 – trabeculotomia
+Chirurgia refrattiva
+(Cheratomia mediante
+laser; o intervento
+chirurgico)
 
-15.11.1979
-
-Se eseguita dal medico o sotto la sua
-sorveglianza diretta.
-
-1.7.2002
-1.1.2004
-1.1.1997/
-1.1.2001
-1.7.2002
-
-27.3.1969
+Correzione refrattiva
+mediante lente intraoculare
 
 Sì
 
@@ -5104,67 +5029,69 @@ Sì
 
 Sì
 Sì
+Sì
 
 1.1.1993
 1.1.1993
+Obbligo di prestazione unicamente quando 1.1.1995/
+il portatore di occhiali è affetto da
+1.1.1997/
+un’anisometropia non correggibile supera 1.1.2005
+le 3 diottrie e non sopporta durevolmente
+le lenti a contatto; per la correzione di un
+occhio fino a raggiungere i valori correggibili mediante occhiali.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+Obbligo di prestazione unicamente quando 1.1.2000/
+l’anisometropia supera le
+1.1.2005
+10 diottrie, in combinazione con la cheratomia.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+1.1.2001
 
-65
+Sì
+
+Copertura di difetti
+Sì
+della cornea con
+membrane amniotiche
+Terapia fotodinamica Sì
+della degenerazione
+maculare con Verteporfin
+
+64
+
+Forma classica predominante esudativa di
+degenerazione maculare determinata
+dall’età
+
+1.1.2006
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
-Assicurazione contro le malattie
-
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
 a partire dal
 
-Chirurgia refrattiva
-(Cheratomia mediante
-laser; o intervento
-chirurgico)
-
-Sì
-
-1.1.1995/
-1.1.1997/
-1.1.2005
-
-Correzione refrattiva
-mediante lente intraoculare
-
-Sì
-
-Copertura di difetti
-della cornea con
-membrane amniotiche
-Terapia fotodinamica
-della degenerazione
-maculare con Verteporfin
-
-Sì
-
-1.1.2000/
-1.1.2005
-
-1.1.2001
-
-Sì
-
-Forma classica predominante esudativa
-di degenerazione maculare determinata
-dall’età
-
-1.1.2006
-
 Sì
 
 In valutazione
-– Altre forme di degenerazione maculare determinata dall’età
+– Altre forme di degenerazione maculare
+determinata dall’età
 – Miopia patologica
 Piano di valutazione unitario con statistiche delle quantità e dei costi.
 
@@ -5179,87 +5106,28 @@ fino al
 1.1.2005
 
 – con o senza impianto Stent
-– esecuzione da parte di esperti di
-radiologia di intervento con
+– esecuzione da parte di esperti di radiologia di intervento con
 rispettiva esperienza
 Indicazioni:
-– controllo della terapia in caso di
-glaucoma dal trattamento difficile,
-per accertamenti prima di un intervento chirurgico
-– esami che precedono gli interventi
-alla retina
-Controllo condotto nel centro dove
-verrà eseguito l’intervento
+– controllo della terapia in caso di glaucoma dal trattamento difficile, per
+accertamenti prima di un intervento
+chirurgico
+– esami che precedono gli interventi alla
+retina
+Controllo condotto nel centro dove verrà
+eseguito l’intervento
+Per correggere l’astigmatismo irregolare
+in caso di cheratocono, unicamente se una
+correzione con occhiali o lenti a contatto
+non è possibile oppure se vi è incompatibilità con le lenti a contatto.
+Esecuzione in centri/cliniche del tipo A, B
+e C (secondo la lista FMH dei centri di
+perfezionamento in oftalmologia
+riconosciuti)
 
 1.1.2006
 fino al
 31.12.2007
-
-Dilatazione per stenosi del canale lacrimale
-con Lacri-Cath
-Dilatazione mediante
-catetere a palloncino
-per stenosi del canale
-lacrimale
-
-No
-
-Oftalmoscopia a
-scansione laser
-
-Sì
-
-66
-
-Obbligo di prestazione unicamente
-quando il portatore di occhiali è affetto
-da un’anisometropia non correggibile
-supera le 3 diottrie e non sopporta durevolmente le lenti a contatto; per la correzione di un occhio fino a raggiungere
-i valori correggibili mediante occhiali.
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-Obbligo di prestazione unicamente
-quando l’anisometropia supera le
-10 diottrie, in combinazione con la
-cheratomia.
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-
-Sì
-
-1.1.2004
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Cura del cheratocono
-mediante anelli intrastromali
-
-Sì
-
-Per correggere l’astigmatismo irregolare
-in caso di cheratocono, unicamente se
-una correzione con occhiali o lenti a
-contatto non è possibile oppure se vi è
-incompatibilità con le lenti a contatto.
-Esecuzione in centri/cliniche del tipo A,
-B e C (secondo la lista FMH dei centri
-di perfezionamento in oftalmologia
-riconosciuti)
-
-1.8.2007
 
 Se eseguita dal medico o sotto la sua
 direzione e sorveglianza diretta
@@ -5267,17 +5135,60 @@ direzione e sorveglianza diretta
 
 23.3.1972
 
+Dilatazione per steno- No
+si del canale lacrimale
+con Lacri-Cath
+Dilatazione mediante Sì
+catetere a palloncino
+per stenosi del canale
+lacrimale
+Oftalmoscopia a
+scansione laser
+
+Sì
+
+Cura del cheratocono
+mediante anelli intrastromali
+
+Sì
+
 7
 Otorinolaringoiatria
 Logopedia
 Sì
 Nebulizzatore a
+Sì
 ultrasuoni
 Terapia mediante un
+No
 «orecchio elettronico»
 secondo il metodo
 Tomatis (detta: audiopsicofonologia)
 Protesi vocale
+Sì
+
+1.1.2004
+
+1.8.2007
+
+7.3.1974
+18.1.1979
+
+Applicazione in caso di laringectomia
+1.3.1995
+totale o dopo una laringectomia totale. Il
+cambiamento di una protesi vocale applicata è compreso nella prestazione obbligatoria.
+
+65
+
+832.112.31
+
+Assicurazione contro le malattie
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
 
 Terapia al laser in
 caso di:
@@ -5290,115 +5201,72 @@ chiocciola per la terapia della sordità delle
 due orecchie con resti
 uditivi inutilizzabili
 
+Sì
+
+1.1.1993
+
+Sì
+
+1.1.1993
+
 Impianto di un apparecchio uditivo
 mediante ancoraggio
 osseo percutaneo
 
 Sì
 
-7.3.1974
-
-No
-
-18.1.1979
-
 Sì
 
-Applicazione in caso di laringectomia
-totale o dopo una laringectomia totale.
-Il cambiamento di una protesi vocale
-applicata è compreso nella prestazione
-obbligatoria.
-
-1.3.1995
-
+Impianto chirurgico
 Sì
-
-1.1.1993
-
+del sistema d’impianto
+dell’orecchio medio
+del tipo
+«Vibrant Soundbridge» per il trattamento di ipoacusie
+neurosensoriali
+Palatoplastica al laser No
+Litotripsia del
 Sì
+calcolo salivare
 
-1.1.1993
+8
+Psichiatria
+Terapia della tossicodipendenza
 
-Sì
+66
 
-Sì
+Condizioni
 
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
 fiducia.
 Per fanciulli affetti da sordità peri e
-postlinguale e per adulti affetti da
-sordità tardiva.
+postlinguale e per adulti affetti da sordità
+tardiva.
 Nei centri seguenti: Hôpital Cantonal
 Universitaire di Ginevra, Ospedali universitari di Basilea, Berna e Zurigo,
 Kantonsspital di Lucerna.
 L’allenamento uditivo dispensato nel
 centro è parte integrante della terapia.
 Indicazioni:
-– malattie e malformazioni dell’orecchio medio e del condotto uditivo
-esterno che non possono essere
+– malattie e malformazioni dell’orecchio
+medio e del condotto uditivo esterno
+che non possono essere
 corrette chirurgicamente;
-
-1.4.1994/
-1.7.2002/
-1.1.2004
-
-1.1.1996
-
-67
-
-832.112.31
-
-Provvedimento
-
-Impianto chirurgico
-del sistema d’impianto
-dell’orecchio medio
-del tipo
-«Vibrant Soundbridge» per il trattamento di ipoacusie
-neurosensoriali
-Palatoplastica al laser
-Litotripsia del
-calcolo salivare
-
-8
-Psichiatria
-Terapia della tossicodipendenza
-– ambulatoria
-– ospedaliera
-Terapia sostitutiva in
-caso di dipendenza
-dagli oppiacei
-
-68
-
-Assicurazione contro le malattie
-
-RimuneraCondizioni
-zione obbligatoria
-
-Sì
-
-No
-Sì
-
-Sì
-Sì
-Sì
-
 – unica alternativa a un intervento
 chirurgico a rischio sul solo orecchio
 funzionale;
 – intolleranza ad apparecchi a trasmissione aerea;
 – sostituzione di un apparecchio
-convenzionale a trasmissione ossea,
-a seguito dell’insorgenza di turbe, di
+convenzionale a trasmissione ossea, a
+seguito dell’insorgenza di turbe, di
 tenuta o funzionalità insufficienti.
 Per pazienti che a causa motivi medici o
-audiologici non sono in grado di usufruire di apparecchi acustici tradizionali
-(per esempio in caso di otite esterna
-cronica, allergie, esostosi, ecc.).
+audiologici non sono in grado di usufruire
+di apparecchi acustici tradizionali (per
+esempio in caso di otite esterna cronica,
+allergie, esostosi, ecc.).
 
 Esecuzione in un centro che disponga
 dell’esperienza necessaria (mediamente
@@ -5408,6 +5276,12 @@ Decisione
 valida
 a partire dal
 
+1.4.1994/
+1.7.2002/
+1.1.2004
+
+1.1.1996
+
 1.1.2005
 
 1.1.1997
@@ -5416,27 +5290,152 @@ a partire dal
 1.1.2001/
 1.1.2004
 
-Ammissibile una riduzione delle prestazioni in caso di colpa grave dell’assicurato.
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+– ambulatoria
+
+Sì
 
 25.3.1971
 
-1. Osservanza delle direttive e raccomandazioni seguenti:
-a. In caso di terapia con prescrizione
-di metadone: rapporto sul metadone «Suchtmittelersatz in der
-Behandlung Heroinabhängiger in
-der Schweiz» (terza edizione)
+– ospedaliera
+Terapia sostitutiva in
+caso di dipendenza
+dagli oppiacei
+
+Sì
+Sì
+
+Ammissibile una riduzione delle prestazioni in caso di colpa grave dell’assicurato.
+
+1. Osservanza delle direttive e raccoman- 1.1.2001/
+dazioni seguenti:
+1.1.2007
+a. In caso di terapia con prescrizione di
+metadone: rapporto sul metadone
+«Suchtmittelersatz in der Behandlung Heroinabhängiger in der
+Schweiz» (terza edizione)
 dicembre 1995.
-b. In caso di terapia con prescrizione
-di buprenorfina «Empfehlungen
-des Bundesamtes für Gesundheit
+b. In caso di terapia con prescrizione di
+buprenorfina «Empfehlungen des
+Bundesamtes für Gesundheit
 (BAG/UFSP) an die kantonalen
 Gesundheitsbehörden für die
 Anwendung von Buprenorphin
 (Subutex) zur Behandlung von
 Opioidabhängigen», gennaio 2000.
+c. In caso di terapia con prescrizione di
+eroina: le disposizioni dell’ordinanza 8 marzo 1999 concernente
+la prescrizione medica di eroina (RS
+812.121.6) come pure le direttive e
+le raccomandazioni del manuale
+dell’Ufficio federale della sanità
+pubblica (UFSP)
+«Richtlinien, Empfehlungen,
+Information», settembre 2000.
+2. La sostanza o il preparato utilizzati
+devono figurare nell’Elenco dei
+medicamenti con tariffa (EMT)
+oppure nell’Elenco delle specialità (ES)
+nel gruppo terapico (IT) approvato
+dall’UICM.
+3. La terapia sostitutiva comprende le
+prestazioni seguenti:
+a. prestazioni mediche:
+– esame d’entrata, inclusa l’anamnesi della dipendenza, status psichico e somatico con attenzione
+particolare alle turbe legate alla
+dipendenza e alla radice della
+dipendenza;
+– richiesta d’informazioni supplementari (famiglia, convivente, servizi terapici precedenti);
+– determinazione della diagnosi e
+dell’indicazione;
+– approntamento del piano terapico;
 
-1.1.2001/
-1.1.2007
+67
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Decisione
+valida
+a partire dal
+
+– procedura di domanda d’autorizzazione e approntamento di
+rapporti destinati agli assicuratori-malattie;
+– avvio ed esecuzione della terapia
+sostitutiva;
+– consegna sorvegliata della
+sostanza o del preparato a condizione che non avvenga attraverso
+un farmacista;
+– garanzia della qualità;
+– terapia di turbe legate all’uso di
+altre sostanze psicotrope;
+– valutazione del processo
+terapico;
+– richiesta d’informazioni presso
+l’istituzione preposta alla
+consegna dei prodotti,
+– verifica della diagnosi e
+dell’indicazione;
+– adeguamento della terapia e
+relativo scambio di corrispondenza con le autorità;
+– rapporti all’attenzione delle
+autorità e degli assicuratorimalattie;
+– controllo della qualità.
+b. Prestazioni del farmacista:
+– preparazione di soluzioni perorali
+secondo l’EMT, compreso il controllo della qualità;
+– consegna controllata della
+sostanza o del preparato;
+– contabilità concernente la
+sostanza attiva e rapporti
+destinati alle autorità;
+– rapporti all’attenzione del
+medico responsabile;
+– consulenza.
+4. La prestazione va fornita dall’istituzione
+competente secondo il numero 1.
+5. Per la terapia sostitutiva è possibile
+convenire rimunerazioni forfettarie.
+Svezzamento ultracorto dagli oppiacei
+(UROD) sotto
+sedazione
+Svezzamento ultracorto dagli oppiacei
+(UROD) sotto
+anestesia
+
+68
+
+No
+
+No
+
+1.1.2001
+
+In valutazione
+
+1.1.1998
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -5448,124 +5447,25 @@ Decisione
 valida
 a partire dal
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
 
-c. In caso di terapia con prescrizione
-di eroina: le disposizioni dell’ordinanza 8 marzo 1999 concernente la prescrizione medica di
-eroina (RS 812.121.6) come pure
-le direttive e le raccomandazioni
-del manuale dell’Ufficio federale
-della sanità pubblica (UFSP)
-«Richtlinien, Empfehlungen,
-Information», settembre 2000.
-2. La sostanza o il preparato utilizzati
-devono figurare nell’Elenco dei
-medicamenti con tariffa (EMT)
-oppure nell’Elenco delle specialità
-(ES) nel gruppo terapico (IT) approvato dall’UICM.
-3. La terapia sostitutiva comprende le
-prestazioni seguenti:
-a. prestazioni mediche:
-– esame d’entrata, inclusa
-l’anamnesi della dipendenza,
-status psichico e somatico con
-attenzione particolare alle turbe
-legate alla dipendenza e alla
-radice della dipendenza;
-– richiesta d’informazioni supplementari (famiglia, convivente,
-servizi terapici precedenti);
-– determinazione della diagnosi e
-dell’indicazione;
-– approntamento del piano terapico;
-– procedura di domanda d’autorizzazione e approntamento di
-rapporti destinati agli assicuratori-malattie;
-– avvio ed esecuzione della terapia sostitutiva;
-– consegna sorvegliata della
-sostanza o del preparato a condizione che non avvenga attraverso un farmacista;
-– garanzia della qualità;
-– terapia di turbe legate all’uso di
-altre sostanze psicotrope;
-– valutazione del processo
-terapico;
-– richiesta d’informazioni presso
-l’istituzione preposta alla
-consegna dei prodotti,
-– verifica della diagnosi e
-dell’indicazione;
-
-69
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-– adeguamento della terapia e
-relativo scambio di corrispondenza con le autorità;
-– rapporti all’attenzione delle
-autorità e degli assicuratorimalattie;
-– controllo della qualità.
-b. Prestazioni del farmacista:
-– preparazione di soluzioni perorali secondo l’EMT, compreso
-il controllo della qualità;
-– consegna controllata della
-sostanza o del preparato;
-– contabilità concernente la
-sostanza attiva e rapporti
-destinati alle autorità;
-– rapporti all’attenzione del
-medico responsabile;
-– consulenza.
-4. La prestazione va fornita dall’istituzione competente secondo il numero 1.
-5. Per la terapia sostitutiva è possibile
-convenire rimunerazioni forfettarie.
-Svezzamento ultracorto dagli oppiacei
-(UROD) sotto
-sedazione
-Svezzamento ultracorto dagli oppiacei
-(UROD) sotto
-anestesia
-Svezzamento ambulatoriale dagli oppiacei secondo il metodo
+Svezzamento ambuNo
+latoriale dagli oppiacei secondo il metodo
 Endorphine Stimulated Clean & Addiction
 Personality
 Enhancement
 (ESCAPE)
-Psicoterapia di gruppo
-Terapia di rilassamento secondo
-Ajuria-guerra
+Psicoterapia di gruppo Sì
+Terapia di rilassamento secondo Ajuria-guerra
 Terapia mediante il
 gioco e la pittura per
 fanciulli
 Psicodramma
-Controllo della terapia
-per video
 
-70
-
-No
-
-No
-
-1.1.2001
-
-In valutazione
-
-No
-
-1.1.1998
+Condizioni
 
 1.1.1999
-
-Sì
 
 Secondo gli articoli 2 e 3 OPre.
 
@@ -5589,32 +5489,17 @@ Secondo gli articoli 2 e 3 OPre.
 1.1.1996
 16.2.1978
 
+Controllo della terapia No
+per video
+Musicoterapia
 No
+9
 
 25.3.1971/
 1.1.1996
 22.3.1973
 
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Musicoterapia
-
-No
-
 11.12.1980
-
-9
 
 Radiologia
 
@@ -5631,6 +5516,45 @@ energia ai raggi X
 (DEXA)
 
 – mediante scanner
+
+No
+
+Esclusi gli esami di routine (Screening)
+
+15.11.1979
+
+– In caso d’osteoporosi manifesta e dopo 1.3.1995
+frattura ossea da trauma inadeguato.
+– In caso di terapia a lungo termine al
+cortisone o in caso di ipogonadismo.
+– In caso di malattie gastrointestinali
+1.1.1999
+(sindrome di malassorbimento,
+morbo di Crohn, colite ulcerosa).
+– In caso di iperparatiroidismo primario
+(se l’indicazione di operare non è chiara).
+– In caso di osteogenesis imperfecta.
+I costi degli esami DEXA sono assunti
+1.3.1995
+solo per l’esecuzione limitata a una
+regione del corpo.
+Ulteriori esami DEXA sono assunti solo in
+caso di terapia medicamentosa
+dell’osteoporosi e al massimo ogni due
+anni.
+1.3.1995
+
+69
+
+832.112.31
+
+Assicurazione contro le malattie
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
 Osteodensitometria
 mediante TC periferica quantitativa
 (pQTC)
@@ -5642,44 +5566,18 @@ dell’attività ossea
 formazione ossea
 
 No
-No
 
-Esclusi gli esami di routine (Screening)
-
-15.11.1979
-
-– In caso d’osteoporosi manifesta e
-dopo frattura ossea da trauma inadeguato.
-– In caso di terapia a lungo termine al
-cortisone o in caso di ipogonadismo.
-– In caso di malattie gastrointestinali
-(sindrome di malassorbimento,
-morbo di Crohn, colite ulcerosa).
-– In caso di iperparatiroidismo primario (se l’indicazione di operare non è
-chiara).
-– In caso di osteogenesis imperfecta.
-I costi degli esami DEXA sono assunti
-solo per l’esecuzione limitata a una
-regione del corpo.
-Ulteriori esami DEXA sono assunti solo
-in caso di terapia medicamentosa
-dell’osteoporosi e al massimo ogni due
-anni.
-
-1.3.1995
-
-No
-No
-No
-
-1.1.1999
-
-1.3.1995
-
-1.3.1995
 1.1.2003/
 1.1.2006
+
+No
+
 1.1.2003
+
+No
+No
+
+Condizioni
 
 Per la diagnosi precoce del rischio di
 fratture osteoporotiche
@@ -5688,9 +5586,44 @@ fratture osteoporotiche
 
 9.2
 Altri procedimenti di formazione d’immagini
-Risonanza magnetica
-Sì
+Risonanza magnetica Sì
 nucleare (MRI)
+1. Esecuzione in centri che soddisfano le
+Tomografia con emis- Sì
+direttive 1° giugno 2000 della
+sione di positroni
+Società svizzera di medicina nucleare
+(PET)
+(SSMN) sui requisiti di qualità inerenti
+il PET.
+
+2. Per le seguenti indicazioni.
+a. in cardiologia:
+– come provvedimento preoperatorio in caso di trapianto cardiaco;
+b. in oncologia:
+– in caso di linfomi maligni: staging, diagnostica di tumore
+residuo, diagnostica di
+recidiva;
+– in caso di carcinomi polmonari
+non a piccole cellule:
+staging;
+– in caso di melanomi maligni:
+staging se persiste il sospetto di
+metastasi a distanza anche in
+seguito al responso negativo delle
+analisi convenzionali;
+– in caso di tumore alle cellule
+germinative dell’uomo: staging e
+restaging;
+– in caso di carcinoma
+colorettale:
+staging e restaging;
+
+70
+
+Decisione
+valida
+a partire dal
 
 1.1.2003/
 1.8.2006
@@ -5698,27 +5631,6 @@ nucleare (MRI)
 1.8.2006
 
 1.1.1999
-
-71
-
-832.112.31
-
-Assicurazione contro le malattie
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Tomografia con emissione di positroni
-(PET)
-
-Sì
-
 1.1.1994/
 1.4.1994/
 1.1.1997/
@@ -5728,49 +5640,6 @@ Sì
 1.1.2005/
 1.1.2006/
 1.8.2006
-
-1. Esecuzione in centri che soddisfano
-le direttive 1° giugno 2000 della Società svizzera di medicina nucleare
-(SSMN) sui requisiti di qualità inerenti il PET.
-
-2. Per le seguenti indicazioni.
-a. in cardiologia:
-– come provvedimento preoperatorio in caso di trapianto cardiaco;
-b. in oncologia:
-– in caso di linfomi maligni: staging, diagnostica di tumore residuo, diagnostica di recidiva;
-– in caso di carcinomi polmonari
-non a piccole cellule:
-staging;
-– in caso di melanomi maligni:
-staging se persiste il sospetto di
-metastasi a distanza anche in
-seguito al responso negativo
-delle analisi convenzionali;
-– in caso di tumore alle cellule
-germinative dell’uomo: staging
-e restaging;
-– in caso di carcinoma colorettale:
-staging e restaging;
-– in caso di cancro del seno:
-staging nel caso di dissezione
-ascellare non prevista; staging
-se persiste il sospetto di metastasi a distanza anche in seguito al responso negativo delle
-analisi convenzionali;
-– in caso di tumori della regione
-gastrico-esophageale:
-staging se persiste il sospetto di
-metastasi a distanza anche in
-seguito al responso negativo
-delle analisi convenzionali;
-diagnostica di recidiva;
-– in caso di tumori della regione
-ORL: staging, diagnostica di
-recidiva;
-– in caso di cancro del collo
-dell’utero:
-staging; diagnostica di recidiva;
-
-72
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -5782,25 +5651,74 @@ Decisione
 valida
 a partire dal
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
 
-– in caso di carcinoma ovarico:
-diagnostica di recidiva in caso
-di livelli elevati di CA-125;
-– in caso di carcinoma del pancreas:
-diagnostica primaria se persiste
-il sospetto anche in seguito al
+Condizioni
+
+– in caso di cancro del seno:
+staging nel caso di dissezione
+ascellare non prevista; staging se
+persiste il sospetto di metastasi a
+distanza anche in seguito al
 responso negativo delle analisi
 convenzionali;
-– in caso di carcinoma tiroideo
-negativo allo iodio 131: restaging e diagnostica di recidiva
-delle lesioni extrapolmonari.
+– in caso di tumori della regione
+gastrico-esophageale:
+staging se persiste il sospetto di
+metastasi a distanza anche in
+seguito al responso negativo delle
+analisi convenzionali;
+diagnostica di recidiva;
+– in caso di tumori della regione
+ORL: staging, diagnostica di
+recidiva;
+– in caso di cancro del collo
+dell’utero:
+staging; diagnostica di
+recidiva;
+– in caso di carcinoma ovarico: diagnostica di recidiva in caso di
+livelli elevati di CA-125;
+– in caso di carcinoma del
+pancreas:
+diagnostica primaria se persiste il
+sospetto anche in seguito al
+responso negativo delle analisi
+convenzionali;
+– in caso di carcinoma tiroideo negativo allo iodio 131: restaging e
+diagnostica di recidiva delle
+lesioni extrapolmonari.
 3. Ripetizione di un esame PET al più
 presto dopo 60 giorni.
 4. Per le indicazioni seguenti:
+1.8.2006/
+1.1.2007
+a. in cardiologia:
+– in una situazione documentata
+d’infarto e di sospetto di
+«hibernating myocardium» prima
+di un intervento (PTCA/CABG);
+– per confermare o escludere una
+ischemia in caso di malattie
+coronariche, documentate dal
+profilo angiografico, o in caso di
+anatomia complessa delle coronarie, p. es. dopo una rivascolarizzazione, oppure in caso di sospetto di disturbo microcircolatorio.
+b. in neurologia:
+– valutazione preoperatoria di
+tumori al cervello;
+
+71
+
+832.112.31
+
+Provvedimento
 
 Magnetoencefalografia
+
+Assicurazione contro le malattie
+
+Rimunerazione
+obbligatoria
 
 No
 
@@ -5810,25 +5728,17 @@ Irradiazione terapeuNo
 tica con pioni
 Irradiazione teraSì
 peutica con protoni
+Irradiazione teraSì
+peutica con protoni
 
-1.8.2006/
-1.1.2007
+72
 
-a. in cardiologia:
-– in una situazione documentata
-d’infarto e di sospetto di «hibernating myocardium» prima
-di un intervento
-(PTCA/CABG);
-– per confermare o escludere una
-ischemia in caso di malattie
-coronariche, documentate dal
-profilo angiografico, o in caso
-di anatomia complessa delle
-coronarie, p. es. dopo una rivascolarizzazione, oppure in caso
-di sospetto di disturbo microcircolatorio.
-b. in neurologia:
-– valutazione preoperatoria di
-tumori al cervello;
+Condizioni
+
+Decisione
+valida
+a partire dal
+
 – valutazione preoperatoria per la
 chirurgia di rivascolarizzazione
 complessa in caso d’ischemia
@@ -5847,83 +5757,44 @@ In caso di melanomi intraoculari
 
 28.8.1986
 
-73
-
-832.112.31
-
-Assicurazione contro le malattie
-
-Provvedimento
-
-RimuneraCondizioni
-zione obbligatoria
-
-Decisione
-valida
-a partire dal
-
-Irradiazione terapeutica con protoni
-
-Sì
-
-1.1.2002/
-1.7.2002
-fino al
-31.12.2007
-
-Irradiazione
-terapeutica con
-protoni
-
-Sì
-
-74
-
 In valutazione
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e previo
+esplicito accordo del medico di fiducia.
 Indicazioni:
-– tumori del cranio: chordoma, chondrosarcoma, tumori ORL (ad es. Carcinomi epidermidi, adenocarcinomi,
-carcinomi adenocistici, carcinomi
-mucoepidermoidi, neuroestesioblastomi, tumori rari come ad esempio para-gangliomi o emangiopericitomi).
+– tumori del cranio: chordoma, chondrosarcoma, tumori ORL (ad es. Carcinomi
+epidermidi, adenocarcinomi, carcinomi
+adenocistici, carcinomi mucoepidermoidi, neuroestesioblastomi, tumori rari
+come ad esempio para-gangliomi o
+emangiopericitomi).
 – tumori del cervello e delle meningi
 (gliomi Low Grade 1 e 2; meningiomi).
 – tumori al di fuori del cranio nelle
 regioni della colonna vertebrale, del
 tronco e delle estremità (sarcoma dei
 tessuti molli e dell’osso).
-– tumori nei bambini e negli adolescenti, se è indicata un’irradiazione
-particolarmente riguardosa dell’organismo in crescita
+– tumori nei bambini e negli adolescenti,
+se è indicata un’irradiazione particolarmente riguardosa dell’organismo in
+crescita
 Esecuzione in un centro qualificato che
 dispone dell’infrastruttura necessaria,
 come:
 – Gantry
-– utilizzazione moderna delle radiazioni (ad es. spotscanning, IMPT)
+– utilizzazione moderna delle radiazioni
+(ad es. spotscanning, IMPT)
 – acceleratore di protoni
 – estesi provvedimenti tecnici di
 sicurezza
 – radioprotezione, sorveglianza delle
 radiazioni supporto tecnico
-– personale con formazione specialistica (medici, fisici, personale non
+– personale con formazione specialistica
+(medici, fisici, personale non
 accademico).
-Il centro deve disporre di un’autorizzazione d’esercizio dell’Ufficio federale
-della sanità pubblica e avere sufficiente
-esperienza in materia di terapia con i
-protoni.
-Piano di valutazione unitario con
-statistiche delle quantità e dei costi.
-In valutazione
-Le spese vengono coperte soltanto
-previa garanzia speciale
-dell’assicuratore e previo esplicito
-accordo del medico di fiducia.
 
 1.1.2002/
-1.7.2002/
-1.8.2007
+1.7.2002
 fino al
-31.12.2010
+31.12.2007
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
@@ -5935,29 +5806,46 @@ Decisione
 valida
 a partire dal
 
+Rimunerazione
+obbligatoria
+
+Irradiazione
+terapeutica con
+protoni
+
+Sì
+
 Radiochirurgia
 (LINAC, GammaKnife)
-
-RimuneraCondizioni
-zione obbligatoria
 
 Sì
 
 No
-Radiochirurgia con
-LINAC
 
-Sì
+Condizioni
 
-Se non è possibile irradiare a sufficienza con fotoni a causa di una stretta vicinanza con organi sensibili alle radiazioni, o di una particolare esigenza di
-protezione dell’organismo del bambino
-o dell’adolescente.
+Il centro deve disporre di un’autorizzazione d’esercizio dell’Ufficio federale
+della sanità pubblica e avere sufficiente
+esperienza in materia di terapia con i
+protoni.
+Piano di valutazione unitario con statistiche delle quantità e dei costi.
+In valutazione
+Le spese vengono coperte soltanto
+previa garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+Se non è possibile irradiare a sufficienza
+con fotoni a causa di una stretta vicinanza
+con organi sensibili alle radiazioni, o di
+una particolare esigenza di protezione
+dell’organismo del bambino o
+dell’adolescente.
 Indicazioni:
-– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e carcinomi adenocistici,
+– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e
+carcinomi adenocistici,
 lin-foepitelioma, carcinomi mucoepidermoidi, neuroestesioblastomi,
 sarcoma dei tessuti molli e delle
-ossa, tumori rari come ad esempio
-paragangliomi)
+ossa, tumori rari come ad esempio paragangliomi)
 – tumori del cervello e delle meningi
 (gliomi Low Grade 1 e 2;
 meningiomi)
@@ -5969,8 +5857,8 @@ tessuti molli e dell’osso)
 adolescenti
 Esecuzione presso l’Istituto
 Paul Scherrer, Villigen
-Piano di valutazione unitario con
-statistica delle quantità e dei costi
+Piano di valutazione unitario con statistica
+delle quantità e dei costi
 Indicazioni:
 – neurinomi del nervo acustico
 – recidive di adenomi ipofisari o di
@@ -5981,25 +5869,18 @@ non operabili in modo radicale
 – meningiomi
 In valutazione
 – in caso di turbe funzionali
-– in caso di metastasi cerebrali del
-volume di 25 cm3 al massimo risp.
-del diametro di 3,5 cm al massimo se
-non sono presenti oltre tre metastasi
-e se l’affezione primaria è sotto controllo (metastasi sistematiche non
-dimostrabili) in caso di dolori resistenti a ogni altra terapia.
-– in caso di tumori maligni cerebrali
-primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al
-massimo se la localizzazione del
-tumore non permette di operarlo.
+
+1.1.2002/
+1.7.2002/
+1.8.2007
+fino al
+31.12.2010
 
 1.1.1996
 
 1.1.1996
-1.1.1999/
-1.1.2000/
-1.1.2003
 
-75
+73
 
 832.112.31
 
@@ -6007,31 +5888,48 @@ Assicurazione contro le malattie
 
 Provvedimento
 
-RimuneraCondizioni
-zione obbligatoria
+Rimunerazione
+obbligatoria
+
+Condizioni
 
 Decisione
 valida
 a partire dal
 
 Radiochirurgia con
+LINAC
+
+Sì
+
+1.1.1999/
+1.1.2000/
+1.1.2003
+
+Radiochirurgia con
 Gamma Knife
 
 No
 
-1.1.1999/
-1.1.2000/
-1.4.2003
-
 – in caso di metastasi cerebrali del
-volume di 25 cm3 al massimo risp.
-del diametro di 3,5 cm al massimo se
-non sono presenti oltre tre metastasi
-e se l’affezione primaria è sotto controllo (metastasi sistematiche non
-dimostrabili) in caso di dolori resistenti a ogni altra terapia.
+volume di 25 cm3 al massimo risp. del
+diametro di 3,5 cm al massimo se non
+sono presenti oltre tre metastasi e se
+l’affezione primaria è sotto controllo
+(metastasi sistematiche non dimostrabili) in caso di dolori resistenti a ogni
+altra terapia.
 – in caso di tumori maligni cerebrali
-primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al
-massimo se la localizzazione del
+primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al massimo se la localizzazione del
+tumore non permette di operarlo.
+– in caso di metastasi cerebrali del
+volume di 25 cm3 al massimo risp. del
+diametro di 3,5 cm al massimo se non
+sono presenti oltre tre metastasi e se
+l’affezione primaria è sotto controllo
+(metastasi sistematiche non dimostrabili) in caso di dolori resistenti a ogni
+altra terapia.
+– in caso di tumori maligni cerebrali
+primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al massimo se la localizzazione del
 tumore non permette di operarlo.
 
 10
@@ -6060,25 +5958,11 @@ Fitoterapia
 
 No
 
-11
-Riabilitazione
-Riabilitazione
-Sì
-ospedaliera
-Riabilitazione di
-pazienti affetti da
-malattie cardiovascolari
+74
 
-76
-
-Sì
-
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-Le spese vengono coperte soltanto previa garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
+1.1.1999/
+1.1.2000/
+1.4.2003
 
 1.7.1999
 1.7.1999/
@@ -6097,28 +5981,38 @@ fiducia.
 1.1.2005/
 1.7.2005
 
-1.1.2003
-
-12.5.1977/
-1.1.1997/
-1.1.2000/
-1.1.2003
-
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
 Provvedimento
 
+Condizioni
+
 Decisione
 valida
 a partire dal
 
-Riabilitazione
-polmonare
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e previo
+esplicito accordo del medico di fiducia.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e previo
+esplicito accordo del medico di fiducia.
 
-RimuneraCondizioni
-zione obbligatoria
+1.1.2003
+
+Rimunerazione
+obbligatoria
+
+11
+Riabilitazione
+Riabilitazione
+Sì
+ospedaliera
+Riabilitazione di
+pazienti affetti da
+malattie cardiovascolari
 
 Sì
 
@@ -6128,65 +6022,69 @@ senza PTCA
 – dopo altri interventi sul cuore e sui
 grandi vasi
 – dopo PTCA, in particolare in caso di
-precedente inattività o di molteplici
-fattori di rischio
+precedente inattività o di molteplici fattori di rischio
 – malattia cronica e fattori multipli di
 rischio refrattari alla terapia ma con
 buona speranza di vita
 – malattia cronica con cattiva funzione
 ventricolare.
 La terapia può essere praticata ambulatoriamente o stazionariamente in un
-istituto sotto direzione medica, con
-programma personale e infrastrutture
-corrispondenti alle esigenze formulate
-nel 1990 dal Gruppo di lavoro per la
-riabilitazione cardiaca, della Società
-svizzera di cardiologia.
+istituto sotto direzione medica, con programma personale e infrastrutture corrispondenti alle esigenze formulate nel 1990
+dal Gruppo di lavoro per la riabilitazione
+cardiaca, della Società svizzera di cardiologia.
 La riabilitazione ospedaliera è segnatamente indicata in caso di:
 – accresciuto rischio cardiaco
-– diminuzione della funzione del
-miocardio
-– comorbidità (diabetes mellitus,
-COPD, ecc.)
-La durata del programma di riabilitazione ambulatoriale è di 2 a 6 mesi a
-seconda dell’intensità del trattamento
-richiesto.
-La durata della riabilitazione ospedaliera è di regola di 4 settimane; può
-essere ridotta a 2 o 3 settimane in casi
-meno complessi.
-Programmi per pazienti affetti da gravi
-malattie polmonari croniche.
-La terapia può essere ambulatoriale o
-ospedaliera in un’istituzione diretta da
-medici. Lo svolgimento del programma,
-il personale e l’infrastruttura devono
-adempire i requisiti del 2003 posti dalla
-Società svizzera di pneumologia, Commissione per la riabilitazione polmonare. Il responsabile del programma
-deve ottenere la certificazione da parte
-della Società svizzera di pneumologia,
-Commissione per la riabilitazione polmonare.
+– diminuzione della funzione del miocardio
+– comorbidità (diabetes mellitus, COPD,
+ecc.)
+La durata del programma di riabilitazione
+ambulatoriale è di 2 a 6 mesi a seconda
+dell’intensità del trattamento richiesto.
+La durata della riabilitazione ospedaliera è
+di regola di 4 settimane; può essere ridotta
+a 2 o 3 settimane in casi meno complessi.
 
-1.1.2005
+12.5.1977/
+1.1.1997/
+1.1.2000/
+1.1.2003
 
-77
+75
 
 832.112.31
 
-Provvedimento
-
 Assicurazione contro le malattie
 
-RimuneraCondizioni
-zione obbligatoria
+Provvedimento
 
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Riabilitazione
+polmonare
+
+Sì
+
+Programmi per pazienti affetti da gravi
+1.1.2005
+malattie polmonari croniche.
+La terapia può essere ambulatoriale o
+ospedaliera in un’istituzione diretta da
+medici. Lo svolgimento del programma, il
+personale e l’infrastruttura devono adempire i requisiti del 2003 posti dalla Società
+svizzera di pneumologia, Commissione per
+la riabilitazione polmonare. Il responsabile
+del programma deve ottenere la certificazione da parte della Società svizzera di
+pneumologia, Commissione per la riabilitazione polmonare.
 La copertura delle spese è garantita al
 massimo una volta all’anno.
 Le spese sono coperte soltanto previa
-garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
+garanzia speciale dell’assicuratore e previo
+esplicito accordo del medico di fiducia.
 
-78
+76
 
 Decisione
 valida
@@ -6219,10 +6117,10 @@ Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° ago. 
 187 Non pubblicato nella RU, questo all. è applicabile nel suo tenore del 1° lug. 2005
 (vedi RU 2005 2875 n. II cpv. 2).
 
-79
+77
 
 832.112.31
 
-80
+78
 
 Assicurazione contro le malattie
