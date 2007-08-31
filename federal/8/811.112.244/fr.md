@@ -4,8 +4,8 @@ sr: "811.112.244"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/680"
 title: "Ordonnance du DFI du 21 octobre 2004 sur l'expérimentation d'un modèle spécial d'enseignement et d'examens à la Faculté de médecine de l'Université de Genève"
 lang: "fr"
-version: "2005-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20051101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20051101-fr-pdf-a.pdf"
+version: "2007-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/680/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-680-20070901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examens à la Faculté de médecine
 de l’Université de Genève
-du 21 octobre 2004 (Etat le 1er novembre 2005)
+du 21 octobre 2004 (Etat le 1er septembre 2007)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant les examens
@@ -268,12 +268,12 @@ une épreuve théorique au sens de l’art. 13, let. a.
 2 La note de l’épreuve combinée de psychiatrie est la moyenne des notes des deux
 
 épreuves partielles.
-Art. 8
+Art. 87
 
 Système de crédits d’études
 
-Chaque épreuve est évaluée selon un système de crédits d’études tel que le système
-européen d’unités capitalisables transférables (ECTS).
+Chaque épreuve est créditée selon un système de crédits d’études tel que le système
+européen d’unités capitalisables transférables (ECTS). La valeur des points de crédits et l’évaluation des prestations des étudiants sont harmonisées à l’échelle nationale.
 Art. 9
 
 Examinateurs, notation
@@ -308,14 +308,15 @@ ceux des années suivantes peuvent être répétés deux fois.
 
 de l’année suivante. Pour la quatrième année, ceci est également valable pour
 l’UIDC.
-
 5
 6
+7
 
 4
 
-Introduit par le ch. I de l'O du DFI du 17 oct. 2005 (RO 2005 4825).
+Introduit par le ch. I de l’O du DFI du 17 oct. 2005 (RO 2005 4825).
 RS 811.112.2
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 août 2007 (RO 2007 4325).
 
 Expérimentation d’un modèle spécial d’enseignement et d’examens
 à la Faculté de médecine de l’Université de Genève
@@ -340,7 +341,7 @@ Types de procédures
 
 Outre les procédures d’examens au sens de l’OPMéd et de l’ordonnance du 30 juin
 1983 réglant les modalités du procédé des examens fédéraux des professions
-médicales7, la Faculté peut appliquer les procédures spéciales ci-après:
+médicales8, la Faculté peut appliquer les procédures spéciales ci-après:
 a.
 
 procédé donnant à choisir entre plusieurs réponses (QCM) avec d’autres
@@ -392,7 +393,7 @@ Examen oral standardisé (EOS)
 1 L’EOS sert à apprécier le mode de raisonnement de l’étudiant et l’application de
 
 ses connaissances face à un problème clinique.
-7
+8
 
 RS 811.112.18
 
@@ -453,7 +454,7 @@ Indemnisation des praticiens libéraux
 
 Les médecins praticiens libéraux reçoivent, pour leur travail dans le cadre des
 examens visés dans la présente ordonnance, un supplément de 200 % sur les indemnités fixées aux art. 7 et 11 de l’ordonnance du 12 novembre 1984 fixant les taxes et
-indemnités relatives aux examens fédéraux des professions médicales8.
+indemnités relatives aux examens fédéraux des professions médicales9.
 
 Section 6
 
@@ -466,7 +467,7 @@ continu.
 2 La Faculté présente au Comité directeur un rapport annuel sur les expériences fai-
 
 tes avec le modèle.
-8
+9
 
 6
 
@@ -485,7 +486,8 @@ Abrogation du droit en vigueur
 
 811.112.244
 
-L’ordonnance du 25 août 1995 concernant le test d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’université de Genève9 est abrogée.
+L’ordonnance du 25 août 1995 concernant le test d’un modèle spécial d’enseignement et d’examens à la Faculté de médecine de l’université de Genève10 est
+abrogée.
 Art. 22
 
 Dispositions transitoires
@@ -511,7 +513,7 @@ professions médicales d’autres facultés.
 
 présente ordonnance sont communiquées aux étudiants au plus tard au début de
 l’année d’études concernée.
-Art. 22a10
+Art. 22a11
 
 Disposition transitoire relative à l’épreuve combinée de psychiatrie
 
@@ -524,11 +526,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2004.
 
-9
 10
+11
 
 [RO 1995 4369, 1999 1434, 2000 2808, 2002 3652 annexe ch. 2]
-Introduit par le ch. I de l'O du DFI du 17 oct. 2005 (RO 2005 4825).
+Introduit par le ch. I de l’O du DFI du 17 oct. 2005 (RO 2005 4825).
 
 7
 
