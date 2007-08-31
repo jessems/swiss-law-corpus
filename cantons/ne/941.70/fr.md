@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.70"
 title: "Loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/62997/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/62998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11980"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juin
 
 Loi
 sur la prostitution et la pornographie (LProst)
+
+Etat au
+er
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 7, 10, 26 et 55 de la Constitution de la République et Canton de
@@ -272,22 +276,26 @@ Mesures
 administratives
 a) visite des lieux
 
-Art. 19 1Dans la mesure nécessaire à l'exécution de la présente loi, les
+Art. 192) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux lieux et locaux où
 s'exerce la prostitution ou le commerce d'objets pornographiques et sont
 autorisés:
 a) à inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution, les
 objets, registres, livres comptables et pièces justificatives qui s'y trouvent;
-b) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
+
+2)
 
 4
 
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+
 941.70
+b) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
 2
 
-L'intervention des polices cantonale et locales s'effectue au surplus
-conformément au code de procédure pénale neuchâtelois et aux lois sur la
-police cantonale et sur la police locale.
+L'intervention de la police neuchâteloise s'effectue au surplus conformément
+au code de procédure pénale neuchâtelois et à la loi sur la police
+neuchâteloise (LPol).
 b) autres mesures
 
 Art. 20 1Indépendamment des autres mesures prévues par la législation
@@ -305,14 +313,13 @@ Art. 21 Les objets et valeurs séquestrés sont remis à l'autorité judiciaire
 compétente, qui statue sur leur sort conformément aux dispositions du code
 pénal suisse et du code de procédure pénale neuchâtelois.
 
-Procédure et voies Art. 22 La procédure et les voies de droit sont régies par la
+Procédure et voies Art. 22
 de droit
-procédure et la juridiction administratives (LPJA), du 27 juin 19792)
 
-loi sur la
-, et la loi sur
+La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19793), et la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-19833).
+19834).
 
 CHAPITRE 7
 Dispositions pénales
@@ -348,16 +355,8 @@ conformité
 Art. 25 Les personnes concernées par la présente loi ont un délai de trois
 mois, dès son entrée en vigueur, pour s'y conformer.
 
-Promulgation
-
-Art. 26
-
-2)
 3)
-
-1
-
-La présente loi est soumise au référendum facultatif.
+4)
 
 RSN 152.130
 RSN 152.100
@@ -365,6 +364,14 @@ RSN 152.100
 5
 
 941.70
+Promulgation
+
+Art. 26
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
 2
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
