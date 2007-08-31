@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 6 15.06"
 title: "Règlement fixant le tarif des émoluments des huissiers judiciaires"
 lang: "fr"
-version: "1996-09-05"
-source: "https://www.lexfind.ch/tolv/175146/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/175149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31393"
 format: "pdf"
 ---
 
 Règlement fixant le tarif des émoluments des
 huissiers judiciaires
+(REmHJ)
 
 E 6 15.06
 
@@ -21,23 +22,17 @@ du 31 octobre 1984
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 150 de la loi sur l'organisation judiciaire, du 22 novembre 1941,
 arrête :
-Art. 1 (1) Signification
+Art. 1 (4) Signification
 Pour remettre la copie d'une signification, il est dû à l'huissier dans les communes de :
 a) Genève et Carouge
 
-20
-F
+30 F
 
-b) Aire-la-Ville, Bardonnex, Bellevue, Bernex, Chêne-Bougeries, Chêne-Bourg, Choulex, Collonge-Bellerive, Cologny, Confignon, Corsier, Genthod, Grand-Saconnex,
-Lancy, Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny, Presinge, Puplinge, Satigny, Thônex, Troinex, Vandoeuvres, Vernier, Veyrier
+b) Aire-la-Ville, Bardonnex, Bellevue, Bernex, Chêne-Bougeries, Chêne-Bourg, Choulex, Collonge-Bellerive, Cologny, Confignon, Corsier, Genthod, GrandSaconnex, Lancy, Meinier, Meyrin, Onex, Perly-Certoux, Plan-les-Ouates, Pregny-Chambésy, Presinge, Puplinge, Satigny, Thônex, Troinex, Vandoeuvres, Vernier, 60 F
+Veyrier
+c) Anières, Avully, Avusy, Cartigny, Chancy, Céligny, Collex-Bossy, Dardagny, Gy, Hermance, Jussy, Laconnex, Russin, Soral, Versoix
 
-40
-F
-
-c) Anières, Avully, Avusy, Cartigny, Chancy, Céligny, Collex-Bossy, Dardagny, Gy, Hermance, Jussy, Laconnex, Russin, Soral et les hameaux de Sauverny, La BâtieRichelien, Epeisses, Sézegnin et Cara, Versoix
-
-50
-F
+70 F
 
 Art. 2 (1)
 Art. 3 Majoration
@@ -52,26 +47,29 @@ Art. 5 Effets de change
 1 Pour la présentation d'un effet au protêt il est dû à l'huissier :
 a) un émolument simple conformément au tarif de l'article 1 lorsque l'effet ne dépasse pas 10 000 F;
 b) un émolument double pour les effets dont la valeur dépasse 10 000 F.
-2 En cas de paiement de l'effet entre ses mains, l'huissier a droit à un émolument supplémentaire s'élevant à 1‰ du montant de l'effet, mais au minimum à 20 F et au maximum à 2 000
-F.(1)
-3 Il est dû en outre à l'huissier, pour dresser un protêt, un émolument s'élevant à 1‰ du montant de l'effet, mais au minimum à 50 F et au maximum à 1 000 F.
+2 En cas de paiement de l'effet entre ses mains, l'huissier a droit à un émolument supplémentaire s'élevant à 1‰ du montant de l'effet, mais au minimum à 30 F et au maximum à
+2 000 F. (4)
+3 Il est dû en outre à l'huissier, pour dresser un protêt, un émolument s'élevant à 1‰ du montant de l'effet, mais au minimum à 80 F et au maximum à 1 500 F. (4)
 Art. 6 (1)
 Art. 7 Exécution d'un jugement
-1 Pour le procès-verbal d'exécution d'un jugement (art. 475, loi de procédure civile) ou d'une ordonnance, il est dû à l'huissier 50 F. (1)
+1 Pour le procès-verbal d'exécution d'un jugement (art. 475, loi de procédure civile) ou d'une ordonnance, il est dû à l'huissier 70 F. (4)
 2 Pour chaque copie de ce procès-verbal
 
-20 F
+30 F(4)
 
-3 Pour chaque copie de requête ou d'ordonnance 20 F
+3 Pour chaque copie de requête ou d'ordonnance 30 F(4)
 4 Dans cet émolument ne sont pas compris les transports de l'huissier, lesquels sont payés comme pour la signification d'un acte d'ajournement.
-5 Exceptionnellement, l'huissier peut demander des honoraires en rapport avec l'importance du travail nécessité par l'exécution d'un jugement ou d'une ordonnance.
-Art. 8 (2) Audiences
-1 Pour le service de l'audience ou pour accompagner les juges lors d'un transport sur les lieux, lorsque la séance ou le transport n'excède pas 3 heures, il est dû à l'huissier 100 F (3)
+5 Exceptionnellement, l'huissier peut en outre demander des honoraires en rapport avec l'importance du travail nécessité par l'exécution d'un jugement ou d'une ordonnance. (4)
+Art. 8 (4) Audiences
+1 Pour le service de l'audience ou pour accompagner les juges lors d'un transport sur les lieux, lorsque la séance ou le transport n'excède pas 3 heures, il est dû à l'huissier
+
+110 F
+
 2 Pour chaque heure en plus
 
-35 F(3)
+40 F
 
-3 Les montants ci-dessus sont portés respectivement à 165 F et 55 F pour le service des audiences de la Cour d'assises.
+3 Les montants ci-dessus sont portés respectivement à 230 F et 80 F pour le service des audiences de la Cour d'assises.
 Art. 9 Commission de taxation
 1 Il est interdit aux huissiers de réclamer aucun autre émolument ou honoraires en dehors du présent règlement. Les articles 17 et 18 du règlement d'exécution de la loi sur les ventes
 volontaires aux enchères publiques, du 24 juin 1983, sont réservés.
@@ -105,14 +103,15 @@ Entrée en vigueur
 13.01.1988
 15.02.1989
 28.08.1996
+29.08.2007
 
 21.01.1988
 23.02.1989
 05.09.1996
+01.09.2007
 
 Modifications :
 1. n. : 4/2; n.t. : 1, 3/2, 5/2, 7/1; a. : 2, 6
 2. n.t. : 8
 3. n.t. : 8/1-2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 1, 5/2, 5/3, 7/1, 7/2, 7/3, 7/5, 8
