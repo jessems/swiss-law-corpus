@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/77915/de"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/77919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Juli 2006)
+vom 25. Oktober 2004 (Stand 1. September 2007)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -528,10 +528,33 @@ kann auf befristete oder unbefristete Zeit abgeschlossen werden.
 Befristete Anstellungsverträge dürfen längstens für vier Jahre abgeschlossen werden. Dauern sie insgesamt länger, so gelten sie als unbefristet. Die Dauer von aufeinanderfolgenden befristeten Anstellungsverhältnissen wird zusammengezählt.
 3
 Der Anstellungsvertrag enthält die wesentlichen Anstellungsbedingungen. Das Personalamt erlässt Weisungen.
+bis 1
+
+§ 38 . ) Stellenbeschreibung
+1
+Für jede Stelle wird eine Stellenbeschreibung erstellt.
+2
+Sie legt insbesondere die Grundanforderungen an die Arbeitnehmenden
+sowie deren Aufgabenbereich, Kompetenzen und Verantwortung fest.
+3
+Für die Lehrpersonen gelten die Bestimmungen über den Dienstauftrag
+(§§ 340–342, 406–407 und 456–457 GAV).
+
+________________
+1
+
+)
+
+12
+
+bis
+
+§ 38 eingefügt am 3. Dezember 2007.
+
+126.3
 bis
 
 § 39. Probezeit (§ 18 StPG)
-1
 Die Probezeit im unbefristeten Anstellungsverhältnis dauert 3 Monate.
 Sie kann vertraglich
 a) um höchstens 3 Monate verlängert oder
@@ -545,14 +568,10 @@ Für die Beamten und Beamtinnen gilt keine Probezeit.
 4
 Beim Wechsel in eine andere Funktion kann aus sachlichen Gründen eine
 neue Probezeit vereinbart werden.
-
-12
-
-126.3
 5
-
 Im befristeten Anstellungsverhältnis gilt eine Probezeit nur, wenn sie im
 Anstellungsvertrag vereinbart ist.
+1
 
 C. Auflösung des Anstellungsverhältnisses
 § 40. Grundsatz
@@ -584,7 +603,12 @@ Kündigungsfrist für den Arbeitgeber sechs Monate.
 5
 Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart
 werden. Sie darf sechs Monate nicht übersteigen.
+
+13
+
+126.3
 6
+
 Die Beamten und Beamtinnen können auf ihr Gesuch hin während der
 Amtsperiode aus dem Anstellungsverhältnis entlassen werden. Die Demissionsfrist beträgt drei Monate.
 7
@@ -598,11 +622,7 @@ begründen.
 2
 Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von
 Beamten und Beamtinnen verzichten.
-13
-
-126.3
 3
-
 Die Anstellungsbehörde kann das Anstellungsverhältnis nach Ablauf der
 Probezeit kündigen, wenn wesentliche Gründe diesen Schritt rechtfertigen.
 4
@@ -634,10 +654,13 @@ Die Anstellungsbehörde stellt dem oder der betroffenen Arbeitnehmenden den begr
 Ist der Regierungsrat Anstellungsbehörde, wird das Kündigungsverfahren
 durch das Personalamt instruiert. Es unterbreitet dem Regierungsrat auf
 dem Dienstweg Bericht und Antrag.
+
+14
+
+126.3
 bis
 
 § 44. Kündigung zur Unzeit (§ 27 StPG)
-1
 Nach Ablauf der Probezeit gelten folgende Sperrfristen:
 a) bei unverschuldeter Arbeitsverhinderung wegen Krankheit oder Unfall während zwölf Monaten;
 b) während ein Arbeitnehmer oder eine Arbeitnehmerin schweizerischen
@@ -646,15 +669,13 @@ während vier Wochen vorher und nachher;
 c) während der Schwangerschaft sowie 16 Wochen nach der Niederkunft
 einer Arbeitnehmerin;
 d) während ein Arbeitnehmer oder eine Arbeitnehmerin mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundes- oder
-
-14
-
-126.3
 Kantonsbehörde angeordneten Dienstleistung für eine Hilfsaktion im
 Ausland teilnimmt.
 2
 Die Kündigung, die während einer in Absatz 1 festgesetzten Sperrfrist
 erklärt wird, ist nichtig.
+1
+
 3
 
 Erfolgt die Kündigung vor Beginn einer solchen Frist und ist die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf
@@ -690,6 +711,10 @@ verlängern, falls die Umstände dies rechtfertigen.
 Zuständig zur Auflösung ist:
 a) der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der
 letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber
+
+15
+
+126.3
 oder der Staatsschreiberin sowie gegenüber dem Ratssekretär oder der
 Ratssekretärin;
 b) der Regierungsrat gegenüber allen übrigen Arbeitnehmenden; er kann
@@ -702,12 +727,7 @@ nach § 52 GAV.
 1
 Das Anstellungsverhältnis kann im gegenseitigen Einvernehmen beendet
 werden.
-
-15
-
-126.3
 2
-
 Wird eine besoldete Freistellung vereinbart, so wird das Restferien-,
 Überstunden- sowie ein allfälliges Dienstaltersguthaben damit abgegolten, sofern die Parteien dies vereinbart haben.
 3
@@ -740,18 +760,6 @@ Kürzung oder den Entzug des Lohnes.
 3
 Bei Freistellung aus betrieblichen Interessen ist dem Arbeitnehmenden in
 jedem Fall der volle Lohn auszurichten.
-4
-Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Beendigung des Anstellungsverhältnisses entschieden.
-§ 52.
-
-Entschädigung bei missbräuchlicher Kündigung oder
-ungerechtfertigter fristloser Auflösung des
-Anstellungsverhältnisses
-(§ 33 StPG)
-1
-Wenn das Gericht die Kündigung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen
-Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
-nicht möglich ist, haben die Arbeitnehmenden Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
 ________________
 1
 
@@ -764,8 +772,19 @@ bis
 § 49 Absatz 1 eingefügt am 12. März 2007.
 
 126.3
-2
+4
 
+Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Beendigung des Anstellungsverhältnisses entschieden.
+§ 52.
+
+Entschädigung bei missbräuchlicher Kündigung oder
+ungerechtfertigter fristloser Auflösung des
+Anstellungsverhältnisses (§ 33 StPG)
+1
+Wenn das Gericht die Kündigung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen
+Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
+nicht möglich ist, haben die Arbeitnehmenden Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
+2
 Wenn das Gericht die fristlose Auflösung des Anstellungsverhältnisses als
 ungerechtfertigt beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem anderen möglichst gleichwertigen Arbeitsplatz nicht möglich ist, haben die Arbeitnehmenden Anspruch auf
 eine Entschädigung gemäss Absatz 1, welche angemessen erhöht wird.
@@ -797,6 +816,10 @@ Monatslohn. Für jedes zusätzliche Dienstjahr wird die Abgangsentschädigung um
 entspricht der Anstellungsdauer. Bei der Berechnung der Dienstjahre
 werden Zeiten nicht mitgerechnet, während denen das Anstellungsverhältnis mehr als 3 Monate mit unbezahltem Urlaub unterbrochen
 war.
+
+17
+
+126.3
 b) Unterbricht ein Vater oder eine Mutter wegen der Kindererziehung die
 Anstellung beim Arbeitgeber, werden die Jahre der Kinderbetreuung
 bis zum vollendeten sechsten Altersjahr ganz und bis zum vollendeten
@@ -808,10 +831,6 @@ die Abgangsentschädigung zusätzlich unter Berücksichtigung des Alters und der
 Dienstjahre nicht erfüllt ist. Der Mindestanspruch beträgt einen Monatslohn.
 d) Ausnahmsweise kann Arbeitnehmenden unter 45 Jahren, die nach den
 Buchstaben a) und b) keinen Anspruch auf eine Abgangsentschädigung
-
-17
-
-126.3
 haben, eine solche zugesprochen werden, wenn es ihre soziale Lage
 rechtfertigt.
 2
@@ -845,7 +864,12 @@ wägen sie gegeneinander ab.
 4
 Sie beachten bei der Erfüllung ihrer Aufgaben die volkswirtschaftlichen
 und die sozialen Auswirkungen ihres Handelns.
+
+18
+
+126.3
 5
+
 Innerhalb des öffentlichen Dienstes sorgen sie für ein vertrauensvolles
 gegenseitiges Verhältnis.
 § 55. Sorgfalts- und Treuepflicht (§ 35 StPG)
@@ -857,12 +881,7 @@ zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
 3
 Bei Versetzung aus Gründen, die in der Person des oder der Arbeitnehmenden liegen, kommt das Kündigungsverfahren nach § 42 und 43 GAV
 zur Anwendung.
-
-18
-
-126.3
 4
-
 Der Lohn vermindert sich nicht, wenn der oder die Arbeitnehmende aus
 betrieblichen Gründen vorübergehend andere zumutbare Aufgaben
 wahrzunehmen hat, die einer tieferen Lohnklasse entsprechen.
@@ -896,7 +915,11 @@ Keine Ermächtigung ist einzuholen, wenn sie im Rahmen der Amtstätigkeit zur Au
 2
 
 Die Ermächtigung ist zu verweigern, wenn wichtige öffentliche Interessen dies rechtfertigen.
+19
+
+126.3
 3
+
 Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von
 Verwaltungsakten.
 4
@@ -907,10 +930,6 @@ und Kultur.
 5
 Die Zuständigkeit zur Herausgabe von Akten an die Gerichte richtet sich
 nach den Bestimmungen über den Datenschutz.
-
-19
-
-126.3
 § 59. Verbot der Annahme von Geschenken (§ 40 StPG)
 1
 Es ist den Arbeitnehmenden untersagt, für amtliche Verrichtungen Geschenke oder andere Vorteile anzunehmen oder sich Vorteile versprechen
@@ -948,18 +967,19 @@ zu melden, sofern Arbeitszeit in Anspruch genommen wird oder voraussichtlich Kon
 Die Ausübung einer Nebenbeschäftigung ist vor deren Annahme auf dem
 Dienstweg der Anstellungsbehörde oder der von ihr bezeichneten Behörde
 zu melden.
+20
+
+126.3
 3
+
 Folgende Nebenbeschäftigungen müssen nicht gemeldet werden:
 a) Freizeitbeschäftigungen;
 b) Tätigkeiten in Vereinen oder politischen Parteien;
 c) Mitarbeit in eidgenössischen, interkantonalen, kantonalen oder kommunalen Gremien, soweit sie in den dienstlichen Aufgabenbereich
 fällt;
 d) Tätigkeit in Personalverbänden und in Gremien des GAV.
-
-20
-
-126.3
 § 64. Zulassungskriterien
+1
 Die Ausübung eines öffentlichen Amtes oder einer Nebenbeschäftigung
 kann untersagt oder mit Auflagen versehen werden, wenn
 a) betriebliche Interessen entgegenstehen;
@@ -969,8 +989,6 @@ c) wenn voraussichtlich Konflikte mit dienstlichen Interessen entstehen
 können.
 2
 Die Nebenbeschäftigung ist in der Freizeit auszuüben.
-1
-
 § 65. Verfahren
 1
 Die Meldung über die Ausübung einer Nebenbeschäftigung oder eines
@@ -995,14 +1013,14 @@ Ausführung der Arbeit benötigen.
 2
 Verwenden Arbeitnehmende im Einvernehmen mit dem Arbeitgeber
 eigene Arbeitsgeräte und Materialien, so kann das Personalamt dafür eine
+21
+
+126.3
 Vergütung bewilligen, sofern nichts anderes verabredet oder üblich ist.
 Für Lehrpersonen der Volksschule und für Kindergärtnerinnen ist die Anstellungsbehörde zuständig.
 3
 Die Absätze 1 und 2 gelten auch für Arbeitnehmende, die im Einvernehmen mit dem Arbeitgeber vorübergehend oder dauernd an einem ausserordentlichen Arbeitsplatz arbeiten.
 
-21
-
-126.3
 b. Arbeitszeit, Ferien und Urlaub
 1. Arbeitszeit
 1.1.
@@ -1031,6 +1049,10 @@ Die Amtschefin oder der Amtschef ist für den geordneten Dienstbetrieb
 verantwortlich.
 2
 Er oder sie kann die Jahresarbeitszeitregelung aus zwingenden betrieblichen Gründen oder in Fällen von Missbrauch einschränken.
+
+22
+
+126.3
 1.2.
 
 Sollarbeitszeit
@@ -1045,11 +1067,7 @@ Stunden (exklusive Vorarbeitszeit).
 1
 Die tägliche Sollarbeitszeit beträgt bei einem 100%-Pensum 8 Stunden 24
 Minuten.
-22
-
-126.3
 2
-
 Für Arbeitnehmende in Betrieben, welche nach § 74 GAV zwischen
 Weihnachten und Neujahr geschlossen bleiben, verlängert sich die tägliche
 Sollarbeitszeit um 8 Minuten (Vorarbeitszeit).
@@ -1085,6 +1103,10 @@ Die tägliche Arbeitszeit darf 12 Stunden nicht überschreiten.
 2
 Die wöchentliche Arbeitszeit beträgt höchstens 60 Stunden. Vorbehalten
 bleibt angeordnete dienstliche Tätigkeit, welche als Arbeitszeit angerechnet wird.
+
+23
+
+126.3
 1.4.
 
 Gleitzeitsaldo
@@ -1100,11 +1122,7 @@ angerechnet.
 1
 Ein positiver Gleitzeitsaldo ist durch Freizeit, ein negativer durch Arbeit
 gleicher Dauer auszugleichen.
-23
-
-126.3
 2
-
 Ein positiver Gleitzeitsaldo wird grundsätzlich nicht vergütet. Über Ausnahmen entscheidet das Personalamt bzw. die Anstellungsbehörde.
 3
 Eine Entschädigung für einen auf Anordnung hin entstandenen positiven
@@ -1127,10 +1145,9 @@ Tagen werden mit dem letzten Lohn verrechnet. Ein positiver Zeitsaldo
 wird vergütet, sofern ein Ausgleich aus betrieblichen Gründen oder wegen
 Krankheit oder Unfall nicht möglich war.
 1.5.
+§ 81.
 
 Verteilung der Arbeitszeit
-
-§ 81.
 
 Ordentliche Arbeitswoche, Samstags-, Sonntags- und
 Feiertagsarbeit
@@ -1139,7 +1156,12 @@ Die ordentliche Arbeitswoche dauert von Montag bis Freitag. Zuschlagsfreie Samst
 nur nach Absprache mit der Amtsleitung möglich.
 2
 Alle Arbeitnehmenden haben Anspruch auf mindestens ein freies Wochenende (Samstag und Sonntag) pro Monat.
+
+24
+
+126.3
 3
+
 Wird an einem Sonntag oder Feiertag gearbeitet, muss ein Ersatzruhetag
 von 24 Stunden anschliessend an die tägliche Ruhezeit von 11 Stunden
 gewährt werden. Der Ersatzruhetag soll, wenn möglich, in der vorhergehenden oder nachfolgenden Woche liegen.
@@ -1152,12 +1174,7 @@ werden.
 2
 Die Dienstpläne werden im Voraus bestimmt und den Mitarbeitenden
 zugänglich gemacht.
-
-24
-
-126.3
 3
-
 Bei der Planung sind die Interessen der Mitarbeitenden soweit betrieblich
 möglich zu berücksichtigen.
 § 83. Arbeitnehmende ohne Dienstplan
@@ -1191,6 +1208,10 @@ aus betrieblichen Gründen nicht unterbrochen werden kann oder sich der
 oder die Arbeitnehmende für einen Einsatz bereithalten muss.
 4
 Wenn aus betrieblichen Gründen eine bezogene Essenspause nicht ausgestempelt wird, werden 30 Minuten abgezogen.
+
+25
+
+126.3
 § 87. Kurzpausen
 1
 Bei einer zusammenhängenden Arbeitszeit von mindestens 3 Stunden
@@ -1201,10 +1222,6 @@ kurz nach Arbeitsbeginn noch kurz vor Arbeitsende eingeschaltet werden.
 3
 Während der Pause darf der Arbeitsort zu privaten Zwecken nicht verlassen
 werden.
-
-25
-
-126.3
 1.6.
 
 Feier- und Freitage
@@ -1239,17 +1256,7 @@ Absenzen
 § 90. Absenzen
 1
 Absenzen wegen Krankheit, Unfall, Ferien, Militärdienst, Zivil- und Zivilschutzdienst, Teilnahme an bewilligten Kursen und Tagungen, Ausübung
-öffentlicher Ämter bis zu 10 Arbeitstagen pro Jahr sowie Absenzen nach §
-111 ff. GAV werden für die Zeitermittlung wie Arbeitszeit behandelt. Als
-Arbeitszeit gilt die Sollarbeitszeit des jeweiligen Tages oder Halbtages (§
-73 GAV).
-2
-Private Abwesenheiten gelten nicht als Arbeitszeit, ausgenommen Arzt
-und Zahnarztbesuche nach Absatz 3. In begründeten Fällen kann die Amtschefin oder der Amtschef Ausnahmen bewilligen.
-3
-Arbeitnehmenden mit einem Arbeitspensum von mindestens 70% werden Absenzen für Arzt- und Zahnarztbesuche als Arbeitszeit angerechnet.
-4
-Bei dienstlicher Abwesenheit wird der tatsächliche Zeitaufwand angerechnet.
+öffentlicher Ämter bis zu 10 Arbeitstagen pro Jahr sowie Absenzen nach
 ________________
 1
 
@@ -1260,8 +1267,17 @@ ________________
 § 88 Absatz 2 Lemma 2 "in Dornach und Breitenbach Fasnachtsmittwoch Nachmittag" aufgehoben am 6. Dezember 2005.
 
 126.3
+§ 111 ff. GAV werden für die Zeitermittlung wie Arbeitszeit behandelt. Als
+Arbeitszeit gilt die Sollarbeitszeit des jeweiligen Tages oder Halbtages
+(§ 73 GAV).
+2
+Private Abwesenheiten gelten nicht als Arbeitszeit, ausgenommen Arzt
+und Zahnarztbesuche nach Absatz 3. In begründeten Fällen kann die Amtschefin oder der Amtschef Ausnahmen bewilligen.
+3
+Arbeitnehmenden mit einem Arbeitspensum von mindestens 70% werden Absenzen für Arzt- und Zahnarztbesuche als Arbeitszeit angerechnet.
+4
+Bei dienstlicher Abwesenheit wird der tatsächliche Zeitaufwand angerechnet.
 5
-
 Bei der Teilnahme an Kursen, Tagungen und Konferenzen werden für
 eine ganztägige Abwesenheit bei Betrieben mit Vorarbeitszeit 8 Stunden
 32 Minuten, für eine halbtägige Abwesenheit 4 Stunden 16 Minuten als
@@ -1299,20 +1315,21 @@ Bereitschaftsdienst
 Die Arbeitnehmenden müssen sich auf dienstliche Anordnung hin ausserhalb der ordentlichen Arbeitszeit für einen allfälligen Einsatz bereithalten.
 2
 Dies kann in Form von Präsenzdiensten oder von Pikettdiensten geschehen.
+27
+
+126.3
 3
+
 Die Arbeitnehmenden müssen ihre Erreichbarkeit gewährleisten.
-4
 Bei der Planung sind die Arbeitnehmenden beizuziehen. Nur in den
 Dienstplänen vorgesehene Dienste können entschädigt werden.
 5
 Bei Einsätzen aus Bereitschaftsdiensten gilt die effektive Einsatzzeit (inkl.
 Hin und Rückweg) als bezahlte Arbeitszeit.
+4
+
 § 94. Präsenzdienst
 Die Bereithaltung erfolgt am Arbeitsort respektive so, dass der Arbeitnehmende in sehr kurzer Zeit am Einsatzort sein kann. Pikett- oder
-
-27
-
-126.3
 Schichtdienste sind, sofern dies betrieblich möglich ist, den Präsenzdiensten vorzuziehen.
 § 95. Pikettdienst
 Beim Pikettdienst hat der oder die Arbeitnehmende in der Regel mindestens 30 Minuten Zeit, bis er oder sie am Einsatzort eintreffen muss.
@@ -1330,18 +1347,22 @@ GAV.
 Der Ferienanspruch darf nicht mit Geld oder anderen Vergünstigungen
 abgegolten werden. Vorbehalten bleiben § 101 und 102 GAV.
 § 99. Verbot von Schwarzarbeit
-1
 Während der Ferien darf keine bezahlte Beschäftigung ausgeübt werden.
 Vorbehalten bleiben bewilligte Nebenbeschäftigungen.
 2
 Leisten die Arbeitnehmenden während der Ferien entgeltliche Arbeit für
 einen Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers verletzt, so kann dieser den Ferienlohn verweigern und bereits
 bezahlten Ferienlohn zurückverlangen.
+1
+
 § 100. Feriendauer
 Arbeitnehmende haben Anspruch auf Ferien:
 a) bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollen-
 
 den: 25 Tage;
+28
+
+126.3
 b) bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollen-
 
 den: 23 Tage;
@@ -1351,19 +1372,14 @@ den: 25 Tage;
 d) ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 30
 
 Tage.
-
-28
-
-126.3
 § 101. Ferienanspruch in Sonderfällen
+1
 Die Ferien- und Feiertagsentschädigung ist für Arbeitnehmende, welche
 stundenweise entlöhnt werden, im Lohn enthalten. Sie wird separat ausgewiesen.
 2
 Arbeitnehmende, welche im Monatslohn arbeiten, aber nicht voll oder
 nicht während des ganzen Jahres beschäftigt sind, haben einen der
 Dienstdauer entsprechenden Ferienanspruch.
-1
-
 § 102. Ferienanspruch bei Auflösung des Anstellungsverhältnisses
 1
 Ferien sind vor Auflösung des Anstellungsverhältnisses zu beziehen. Besteht in diesem Zeitpunkt ausnahmsweise noch ein Ferienanspruch, ist
@@ -1397,7 +1413,12 @@ ausnahmsweise auf das folgende Kalenderjahr übertragen werden, wenn
 zwingende betriebliche Gründe, Krankheit oder Unfall den ordentlichen
 Ferienbezug nicht zulassen. Übertragene Ferien sind spätestens bis am
 30. April des folgenden Kalenderjahres zu beziehen.
+
+29
+
+126.3
 2
+
 Der Amtschef oder die Amtschefin erteilt die Bewilligung zur Ferienübertragung.
 3
 Der Ferienanspruch verfällt,
@@ -1407,10 +1428,6 @@ vorliegt;
 b) am 30. April des folgenden Kalenderjahres, wenn die übertragenen
 
 Ferien bis zu diesem Zeitpunkt nicht bezogen sind, es sei denn,
-
-29
-
-126.3
 zwingende betriebliche Gründe oder Krankheit oder Unfall hätten
 den Bezug verhindert.
 § 106. Arbeitsfreie Tage
@@ -1446,16 +1463,17 @@ gilt die ausgefallene Arbeitszeit unabhängig vom Verhinderungsgrund als
 Ferien oder ist nachzuholen.
 2
 Kann die Arbeit aufgrund höherer Gewalt nicht rechtzeitig aufgenommen werden, gilt die ausgefallene Arbeitszeit nicht als Ferien.
-§ 110. Kontrolle
-Über die bezogenen Ferien führt der Amtschef oder die Amtschefin eine
-
-Kontrolle. Diese ist dem Personalamt auf Verlangen vorzuweisen.
 
 30
 
 126.3
+§ 110. Kontrolle
+Über die bezogenen Ferien führt der Amtschef oder die Amtschefin eine
+
+Kontrolle. Diese ist dem Personalamt auf Verlangen vorzuweisen.
 3. Urlaube
 § 111. Begriff
+1
 Der Urlaub ist eine vorübergehende Befreiung von der Arbeit und kann
 bezahlt oder unbezahlt sein.
 2
@@ -1464,8 +1482,6 @@ a) Ferien;
 b) Krankheit oder Unfall;
 c) obligatorischer Militär-, Zivil- oder Zivilschutzdienst;
 d) Aus-, Fort- und Weiterbildung.
-1
-
 § 112. Grundsätze
 1
 Das Anstellungsverhältnis wird durch den Urlaub nicht unterbrochen.
@@ -1503,13 +1519,6 @@ Für die notwendige Betreuung von im gleichen Haushalt lebenden erkrankten oder 
 Lebenspartner), die benötigte Zeit, jedoch höchstens 2 Tage pro Fall;
 5
 Todesfälle:
-a) im engsten Familienkreis (Ehegatte, Lebenspartner/in, Kinder, El-
-
-tern), die benötigte Zeit, jedoch höchstens 3 Tage;
-b) Geschwister, Grosseltern und Schwiegereltern, Personen, die im glei-
-
-chen Haushalt gelebt haben, die benötigte Zeit, jedoch höchstens 2
-Tage;
 ________________
 1
 
@@ -1520,9 +1529,14 @@ ________________
 31
 
 126.3
-c) Schwiegersöhne, Schwiegertöchter, Schwäger, Schwägerinnen, Ehe-
+a) im engsten Familienkreis (Ehegatte, Lebenspartner/in, Kinder, El-
 
-gatten von Geschwistern des eigenen Ehegatten, Enkel, Tanten, Onkel, die benötigte Zeit, jedoch höchstens 1 Tag;
+tern), die benötigte Zeit, jedoch höchstens 3 Tage;
+b) Geschwister, Grosseltern und Schwiegereltern, Personen, die im glei-
+
+chen Haushalt gelebt haben, die benötigte Zeit, jedoch höchstens 2
+Tage;
+c) Schwiegersöhne, Schwiegertöchter, Schwäger, Schwägerinnen, Ehegatten von Geschwistern des eigenen Ehegatten, Enkel, Tanten, Onkel, die benötigte Zeit, jedoch höchstens 1 Tag;
 d) sofern mit Todesfällen nach Buchstaben b) und c) zusammenhängende Verrichtungen zu erledigen sind, die benötigte Zeit, jedoch
 höchstens 3 Tage;
 6
@@ -1564,16 +1578,17 @@ höchstens 1 Tag.
 Wer wegen versäumter obligatorischer Übung zu einem Nachschiesskurs aufgeboten ist, hat keinen Anspruch auf besoldeten Urlaub;
 c) Übungen und Kurse der Feuerwehr, je Kalenderjahr höchstens 10
 Tage;
+32
+
+126.3
 d) Ernstfalleinsatz der örtlichen Feuerwehr, die erforderliche Zeit;
 e) Tätigkeit als Instruktor oder Rechnungsführer bei Zivilschutz und
+
 Feuerwehr, je Kalenderjahr höchstens 10 Tage.
 2
 
 Allfällige Erwerbsausfallentschädigungen fallen an den Arbeitgeber.
 
-32
-
-126.3
 § 118. Expertentätigkeit
 Wer als Experte an Lehrabschlussprüfungen oder an vom Bund anerkannten Diplomprüfungen, an militärischen Orientierungstagen oder als Waffenkontrolleur tätig ist, hat je Kalenderjahr Anspruch auf höchstens 10
 besoldete Urlaubstage.
@@ -1585,11 +1600,11 @@ b) Teilnahme an den Sitzungen der leitenden Gremien (Zentralvorstand,
 Geschäftsleitung, Sektionsvorstand, Rechnungsprüfungskommission),
 die erforderliche Zeit.
 § 120. Teilnahme an Kursen Jugend + Sport
+1
 Arbeitnehmenden kann für die Teilnahme an Kursen Jugend + Sport ein
 besoldeter Urlaub in folgendem Umfang gewährt werden:
 a) Leiterkurse, je Kalenderjahr höchstens 5 Tage;
 b) Sportfachkurse mit Jugendlichen als Leiter oder Klassenlehrer, je
-1
 
 Kalenderjahr höchstens 5 Tage.
 2
@@ -1613,17 +1628,18 @@ bewilligen, wenn es die betrieblichen Interessen gestatten.
 2
 Der Antrag auf unbezahlten Urlaub ist schriftlich mit einer kurzen Begründung so früh als möglich vor dem beabsichtigten Antritt beim Amtschef oder bei der Amtschefin, bei der Spitaldirektion oder der direkt
 vorgesetzten Schulbehörde einzureichen.
+
+33
+
+126.3
 3
+
 Der Amtschef oder die Amtschefin leitet den Antrag mit einer Stellungnahme unverzüglich an die Anstellungsbehörde weiter, welche darüber
 entscheidet.
 § 123. Tätigkeit in Personalverbänden und für ein GAV-Gremium
 1
 Arbeitnehmende haben über § 119 GAV hinaus für Tätigkeiten in Personalverbänden Anspruch auf unbezahlten Urlaub.
-33
-
-126.3
 2
-
 Den Vertretern eines Personalverbandes ist für die Teilnahme an Sitzungen eines GAV-Gremiums unbezahlter Urlaub zu gewähren.
 § 124. Urlaub für ausserschulische Jugendarbeit
 1
@@ -1647,8 +1663,9 @@ Diese kann aber durch eine Abredeversicherung von dem oder der Arbeitnehmenden f
 3
 Erkrankung oder Unfall während des unbezahlten Urlaubes begründen
 weder den Abbruch des Urlaubes noch die Ausrichtung von Lohn.
+1
 
-c. Lohn, Kinderzulage, Spesenentschädigung und Treuprämie1)
+c. Lohn, Kinderzulage, Spesenentschädigung und Treuprämie )
 1. Lohn
 1.1.
 
@@ -1657,11 +1674,6 @@ Bestandteile
 § 126. Lohn und Entschädigungen (§ 45 StPG)
 Die Arbeitnehmenden haben Anspruch auf einen Lohn, der ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten
 sowie ihrer Leistung entspricht.
-§ 127. Lohnelemente
-Der Lohn besteht aus
-a) Grundlohn;
-b) Erfahrungszuschlag und
-c) Leistungsbonus.
 ________________
 1
 
@@ -1672,9 +1684,20 @@ ________________
 Titel Fassung vom 6. Dezember 2005.
 
 126.3
+§ 127. Lohnelemente
+Der Lohn besteht aus
+a) Grundlohn;
+b) Erfahrungszuschlag und
+c) Leistungsbonus.
 § 128. Grundlohn und Einreihungsplan
 Den jährlichen Grundlohn und den Einreihungsplan regelt § 239 GAV
 (Grundlohn und Einreihungsplan).
+bis 1
+
+§ 128 . )Einreihung von Funktionen im allgemeinen
+Die Einreihung einer Funktion wird bestimmt nach der vorausgesetzten
+Ausbildung und Erfahrung sowie den mit der Funktion verbundenen geistigen Anforderungen, der Führungs- und Sachverantwortung, den psychischen und physischen Anforderungen und Belastungen, der Beanspruchung der Sinnesorgane und den besonderen Arbeitsbedingungen, denen
+der oder die Arbeitnehmende ausgesetzt ist.
 § 129. Minimallohn
 Der Lohn beträgt ab Beginn des Jahres, in welchem der oder die Arbeitnehmende das 20. Altersjahr vollendet, mindestens 3’000 Franken netto
 pro Monat.
@@ -1699,6 +1722,19 @@ voll erfüllt.
 Der oder die Arbeitnehmende kann ausnahmsweise in einer tieferen
 Lohnklasse (Einstiegsklasse) entlöhnt werden, namentlich wenn
 a) eine besonders intensive Einarbeitung benötigt wird;
+
+________________
+1
+
+)
+
+bis
+
+§ 128 eingefügt am 3. Dezember 2007.
+
+35
+
+126.3
 b) zum Ausgleich der fehlenden Ausbildung oder Erfahrung mehr als
 
 drei Jahre Einarbeitungszeit benötigt werden;
@@ -1718,9 +1754,6 @@ Arbeitnehmende, die ihre Stelle nach dem 30. Juni antreten oder die
 während insgesamt mehr als sechs Monaten pro Kalenderjahr keine Arbeit
 leisten, wird auf den nächstfolgenden Januar der Erfahrungszuschlag in
 der Regel nicht erhöht.
-35
-
-126.3
 § 134. Leistungsbonus
 1
 Der Leistungsbonus beträgt höchstens 5% der im Einzelfall massgebenden Summe vom Grundlohn, Erfahrungszuschlag und 13. Monatslohn. Zur
@@ -1743,7 +1776,7 @@ Monatslohn.
 2
 Er beträgt einen Zwölftel des nach § 126 ff. GAV festgelegten Lohnes.
 3
-Bei Ein- oder Austritt im Verlaufe des Kalenderjahres wird er anteilsmässig aus§gerichtet.
+Bei Ein- oder Austritt im Verlaufe des Kalenderjahres wird er anteilsmässig ausgerichtet.
 § 136. Lohnanpassung
 1
 Die jährliche Lohnanpassung (Teuerungszulage und Reallohnerhöhung)
@@ -1751,6 +1784,10 @@ wird nach § 17 GAV in der GAVKO verhandelt.
 2
 Teuerungszulage und Reallohnerhöhung werden auf dem Grundlohn
 und dem Erfahrungszuschlag ausgerichtet.
+
+36
+
+126.3
 1.2.
 
 Ausrichtung
@@ -1773,11 +1810,8 @@ werden.
 2
 Der oder die Arbeitnehmende kann pro Jahr höchstens dreimal einen
 Vorschuss verlangen.
-
-36
-
-126.3
 § 139. Ausrichtung des Leistungsbonus
+1
 Die Ausrichtung eines Leistungsbonus setzt eine jährliche Mitarbeiteroder Mitarbeiterinnenbeurteilung durch den Vorgesetzten oder die Vorgesetzte voraus.
 2
 Umfasst die Beurteilungsperiode weniger als sechs Monate, kann ein Leistungsbonus nur ausgerichtet werden, wenn der oder die Arbeitnehmende
@@ -1794,8 +1828,6 @@ entscheidet der Regierungsrat, bei den vom Kanton massgeblich subventionierten S
 Das Ergebnis der Überprüfung des Leistungsbonus ist schriftlich zusammenzufassen.
 6
 Der Leistungsbonus wird in der Regel mit dem auf die letzte Beurteilungsperiode folgenden Juni-Lohn ausgerichtet.
-1
-
 1.3.
 
 Funktionszulage
@@ -1808,6 +1840,9 @@ sich nach dem Umfang und den Anforderungen der übernommenen Aufgaben.
 Das Personalamt setzt auf Antrag des zuständigen Departementes die
 Funktionszulage fest. Für das Spitalpersonal ist der Spitaldirektor oder die
 Spitaldirektorin zuständig.
+37
+
+126.3
 1.4.
 
 Vergütung für inkonveniente Dienste
@@ -1825,9 +1860,6 @@ c) im Bereitschaftsdienst (Pikett- oder Präsenzdienst) arbeiten.
 Für angeordnete Einsätze von Arbeitnehmenden ohne Dienstplan (SOJAZ)
 zwischen 19.30 und 6.30 Uhr oder am Samstag kann die Anstellungsbehörde bei besonderen Fällen eine Vergütung für inkonveniente Dienste
 (nach § 143 ff. GAV) bewilligen.
-37
-
-126.3
 § 143. Zeitzuschlag
 Für Arbeit, die zwischen 23.00 und 06.00 Uhr geleistet wird, wird ein Zeitzuschlag von 20% gewährt.
 § 144. Geldzulage für Arbeit
@@ -1849,6 +1881,10 @@ b) bei Pikettdiensten ab dem Zeitpunkt des Abrufs bis zur Heimkehr.
 Erfolgen die Einsätze an Werktagen zwischen 19.00 und 7.00 Uhr oder
 am Samstag, am Sonntag oder an Feiertagen, werden der Zeitzuschlag und
 die Geldzulage nach § 143 ff. GAV gewährt.
+
+38
+
+126.3
 bis
 
 1
@@ -1866,29 +1902,11 @@ Entschädigung für Auslagen auf Dienstreisen und anderen Amtstätigkeiten
 
 § 147. Allgemein
 Auslagen, welche den Arbeitnehmenden aus Amtstätigkeiten, insbesondere auf Dienstreisen erwachsen, werden nach den nachfolgenden Bestimmungen vergütet.
-
-________________
-1
-
-)
-)
-3
-)
-2
-
-38
-
-Titel eingefügt am 6. Dezember 2005.
-bis
-§ 146 eingefügt am 6. Dezember 2005.
-BGS 833.11, 833.12.
-
-126.3
 § 148. Höhe der Vergütung
+1
 Die Vergütungen betragen:
 a) für eine Hauptmahlzeit 21 Franken;
 b) für das Übernachten mit Frühstück, die tatsächlichen und belegten
-1
 
 Auslagen, welche in der Regel 150 Franken nicht übersteigen dürfen.
 2
@@ -1908,6 +1926,24 @@ auswärts zu behandelnden Geschäfte geboten ist.
 Bei mehrtägiger Abwesenheit werden für volle Abwesenheitstage die
 Vergütungen für 2 Hauptmahlzeiten und eine Vergütung für das Übernachten einschliesslich Frühstück, für die übrigen Tage die Vergütungen
 entsprechend der Abwesenheit ausgerichtet.
+
+________________
+1
+
+)
+)
+3
+)
+2
+
+Titel eingefügt am 6. Dezember 2005.
+bis
+§ 146 eingefügt am 6. Dezember 2005.
+BGS 833.11, 833.12.
+
+39
+
+126.3
 § 151. Vergütungsanspruch bei Zusammenfallen von Wohnsitz und
 Reiseziel
 Kein Anspruch auf eine Vergütung nach § 149 GAV besteht, wenn das
@@ -1927,9 +1963,6 @@ Getränke geltend machen, wenn sie
 a) zusammen mit Personen ausserhalb der Verwaltung eine Mahlzeit
 
 einnehmen müssen;
-39
-
-126.3
 b) eine Person ausserhalb der Verwaltung zum Essen einladen.
 3
 Mahlzeitenrechnungen von Kommissionen werden vollständig vom Staat
@@ -1955,7 +1988,11 @@ Kursen.
 Die Arbeitnehmenden haben Anspruch auf Entschädigung aller notwendigerweise entstandenen Auslagen, sofern
 a) ihnen die Teilnahme bewilligt wurde und
 b) sie nicht selber über das Ausmass der Auslagen befinden können.
+40
+
+126.3
 3
+
 An Tagungen, Konferenzen und Sitzungen unter Arbeitnehmenden gelten die Ansätze nach § 148 ff. GAV.
 § 157. Fahrten mit öffentlichen Verkehrsmitteln
 1
@@ -1977,10 +2014,6 @@ werden. Die Belege sind beizulegen.
 2
 Die Finanzkontrolle prüft die Rechnungen und weist diese zurück, wenn
 sie den vorgängigen Bestimmungen nicht entsprechen.
-
-40
-
-126.3
 § 159. Stellungnahme zu Anständen
 Zu Anständen, die sich aus der Anwendung der vorgängigen Bestimmungen ergeben, nimmt das Finanzdepartement, nach Anhören des betroffenen Amtes, Stellung.
 2.2.
@@ -2007,6 +2040,10 @@ Arbeitnehmende sind verpflichtet, andere Arbeitnehmende auf Dienstreisen unentge
 Bedeutet die Benützung des privaten Personenwagens gegenüber den
 öffentlichen Verkehrsmitteln eine wesentliche Einsparung an Zeit oder
 Kosten, werden folgende Entschädigungen ausgerichtet:
+
+41
+
+126.3
 a) 60 Rappen pro Kilometer für die ersten 5000 pro Jahr gefahrenen
 
 Kilometer;
@@ -2028,12 +2065,7 @@ b) Motorfahrrädern 18 Rappen pro Kilometer.
 Sachschäden an privaten Motorfahrzeugen trägt der Arbeitgeber, sofern
 der Schaden von dem oder der Arbeitnehmenden nicht vorsätzlich oder
 grobfahrlässig verursacht wurde.
-
-41
-
-126.3
 2
-
 Wird der Schaden von einer privaten Kaskoversicherung getragen, übernimmt der Arbeitgeber den infolge Rückstufung im Prämientarif entstandenen Prämienmehraufwand.
 3
 Der Selbstbehalt beträgt 300 Franken. Auf den Selbstbehalt wird verzichtet, wenn Schäden bei ausserordentlichen dienstlichen Einsätzen entstehen.
@@ -2056,9 +2088,13 @@ e) Zeit der Abreise und der Rückkehr.
 2
 Die Finanzkontrolle prüft die Rechnungen und weist sie zurück, wenn sie
 den vorgängigen Bestimmungen widersprechen.
-2.3.
 
+42
+
+126.3
 Entschädigung für Telefonkosten
+
+2.3.
 
 § 166. Grundsatz
 Arbeitnehmende, die dienstliche Telefongespräche von einem Telefonapparat ausserhalb der Verwaltung aus führen müssen, haben Anspruch auf
@@ -2083,37 +2119,20 @@ Staatliche Fahrzeuge stehen in der Regel einem grösseren Benutzerkreis
 für dienstliche Fahrten zur Verfügung (Poolfahrzeuge).
 2
 Wenn es für die Erfüllung der dienstlichen Aufgabe unerlässlich ist, können Fahrzeuge in begründeten Ausnahmefällen einer bestimmten Person
-1
-
-________________
-1
-
-)
-
-42
-
-bis
-
-sexies
-
-Kapitel 2.4. §§ 167 -167
-
-eingefügt am 12. März 2007.
-
-126.3
 zur regelmässigen Benützung zugewiesen werden. Die Zuweisung bedarf
 der Zustimmung des zuständigen Departementes.
+1
+
 quater
 
 167
 . Private Fahrten
+1
 Dienstfahrzeuge können ausnahmsweise gegen Entschädigung für private Fahrten benützt werden, sofern das Fahrzeug nicht anderweitig zu
 dienstlichen Zwecken zur Verfügung stehen muss.
 2
 Als private Fahrten gelten alle Fahrten, die ausserhalb der dienstlichen
 Tätigkeit erfolgen.
-1
-
 quinquies
 
 167
@@ -2131,7 +2150,24 @@ sexies
 Fahrtenkontrolle und Meldepflicht
 1
 Private und dienstliche Fahrten sind für jedes Fahrzeug in einem Fahrtenkontrollheft aufzuführen.
+________________
+1
+
+)
+
+bis
+
+sexies
+
+Kapitel 2.4. §§ 167 -167
+
+eingefügt am 12. März 2007.
+
+43
+
+126.3
 2
+
 Die privaten Fahrten sind der Dienststelle mitzuteilen, welche für die
 Bereitstellung der Fahrzeuge verantwortlich ist. Die zu leistende Entschädigung wird monatlich mit dem Lohn verrechnet.
 3. Treueprämie
@@ -2157,12 +2193,7 @@ Dienstjahren vorgesehene Treueprämie. Wer Urlaub bezieht, hat den
 Zeitpunkt des Urlaubs mit dem oder der zuständigen Vorgesetzten zu
 vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des
 20. Dienstjahres.
-
-43
-
-126.3
 4
-
 Wer im Jahre 2005 20 Dienstjahre vollendet, hat Anspruch auf 20 Tage
 Urlaub. Der Urlaub ist mit dem oder der zuständigen Vorgesetzten zu
 vereinbaren. Der Anspruch auf den Bezug des Urlaubs verfällt am Ende des
@@ -2183,6 +2214,17 @@ Anspruch auf bezahlten Urlaub in folgendem Umfang:
 a) nach Vollendung des 15. Dienstjahres:
 
 3 Arbeitstage pro weiteres Dienstjahr;
+
+________________
+1
+
+)
+
+44
+
+§ 169 Absatz 3 angefügt am 12. März 2007.
+
+126.3
 b) nach Vollendung des 20. Dienstjahres:
 
 4 Arbeitstage pro weiteres Dienstjahr;
@@ -2212,18 +2254,7 @@ Umwandlung von Urlaub in Geld
 1
 Die Arbeitnehmenden können den bezahlten Urlaub ganz oder teilweise
 in Geld umwandeln lassen.
-________________
-1
-
-)
-
-44
-
-§ 169 Absatz 3 angefügt am 12. März 2007.
-
-126.3
 2
-
 Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
 
 d. Leistungen bei Krankheit, Unfall, Militärdienst und
@@ -2243,6 +2274,10 @@ Tragweite der Arbeitsverhinderung eine Untersuchung durch einen Vertrauensarzt o
 4
 Bei längerer Krankheit muss monatlich ein Zeugnis beigebracht werden,
 wenn in einem Zeugnis nicht ein präziser Endtermin genannt wird.
+
+45
+
+126.3
 § 174. Lohnfortzahlung im unbefristeten Anstellungsverhältnis (§ 47 StPG)
 1
 Die Arbeitnehmenden haben bei Krankheit und Unfall unter Vorbehalt
@@ -2270,9 +2305,6 @@ welche Arbeitnehmende auf diesen Taggeldern nicht an die Sozialversicherungen (A
 
 Wechseln Arbeitnehmende nach Ablauf der Probezeit im Geltungsbereich des GAV in ein Anstellungsverhältnis mit Probezeit, so richtet sich
 die Lohnfortzahlungspflicht nach § 174 Absatz 1 Buchstabe b GAV.
-45
-
-126.3
 § 176. Lohnfortzahlung im befristeten Anstellungsverhältnis
 1
 Arbeitnehmende im befristeten Anstellungsverhältnis haben bei Krankheit
@@ -2297,7 +2329,11 @@ zu leisten haben.
 Im Umfang der Lohnfortzahlung nach Absatz 1 gehen die Ansprüche der
 Arbeitnehmenden gegenüber einer staatlichen Sozialversicherung, einer
 vom Kanton mitfinanzierten Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.
+46
+
+126.3
 6
+
 Liegt Vorsatz oder grobe Fahrlässigkeit vor, kann der Anspruch gekürzt
 werden.
 § 177. Anspruch auf Krankentaggeld (§ 47 Abs. 3 StPG)
@@ -2320,12 +2356,7 @@ Personen, nämlich:
 a) die unbefristet angestellten Arbeitnehmenden des Kantons nach Ablauf der Probezeit;
 b) die unbefristet angestellten Lehrpersonen an der Volksschule und
 kommunalen Kindergärten nach Ablauf der Probezeit.
-
-46
-
-126.3
 5
-
 Die Lehrpersonen an der Volksschule und kommunalen Kindergärten
 machen ihren Anspruch bei der mit dem Vollzug der Krankentaggeldversicherung beauftragten Stelle geltend.
 § 178. Versicherungsprämien Krankentaggeld
@@ -2348,6 +2379,9 @@ Entschädigung regelt.
 1
 Die Arbeitgeber erheben von den versicherten Personen die von der
 GAVKommission festgesetzte Krankentaggeldprämie und überweisen
+47
+
+126.3
 diese zusammen mit der Arbeitgeberprämie regelmässig, spätestens aber
 am Ende eines Quartals an die mit dem Vollzug der Krankentaggeldversicherung beauftragte Stelle. Die Arbeitgeber können zu Vorschusszahlungen verpflichtet werden. Am Jahresende legen sie eine Schlussabrechnung
 vor, aus der die ausgerichteten Löhne der versicherten Personen sowie die
@@ -2374,9 +2408,6 @@ b) im Rahmen ihrer ordentlichen Revisionstätigkeit, ob die kantonalen
 
 Dienststellen mit Lohnbuchhaltung (kantonale Verwaltung, selbständige und unselbständige Anstalten) die Prämien für die Krankentaggeldversicherung richtig erheben und an die Vollzugsstelle
 überweisen.
-47
-
-126.3
 2
 
 Das Rechnungsprüfungsorgan der Einwohnergemeinden und der Zweckverbände prüft im Rahmen seiner ordentlichen Revisionstätigkeit, ob die
@@ -2397,11 +2428,13 @@ Januar 2006.
 § 184. Unterbruch der Arbeitsunfähigkeit
 War der oder die Arbeitnehmende während 12 Monaten zu mindestens
 50% arbeitsfähig, so lebt der Anspruch auf Lohnfortzahlung wieder auf.
+48
+
+126.3
 Bei einer kürzeren Arbeitsleistung lebt er wieder auf, wenn die erneute
 Arbeitsverhinderung eine andere Ursache hat.
 2. Unfallversicherung
 § 185. Unfallversicherung
-1
 Die Arbeitnehmenden sind obligatorisch gegen Berufsunfall und bei
 entsprechendem Beschäftigungsgrad auch gegen Nichtberufsunfall versichert. Massgebend ist das Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG; SR 832.20).
 2
@@ -2410,18 +2443,21 @@ Arbeitgeber bezahlt.
 3
 Die Prämie für die obligatorische Nichtberufsunfallversicherung geht zu
 Lasten der Arbeitnehmenden.
+4
+In der obligatorischen Nichtberufsunfallversicherung zahlen die Arbeitnehmenden, unabhängig von Geschlecht und Versicherer, die gleichen
+Prämienanteile. Die individuellen Prämienanteile werden monatlich vom
+1
+Lohn abgezogen. )
+1
+
 3. Militär-, Zivil- und Zivilschutzdienst
 § 186. Grundsatz
-1
 Bei Arbeitsverhinderung wegen obligatorischen schweizerischen Militär-,
 Zivil- oder Zivilschutzdienstes bestehen folgende Ansprüche:
 a) während der Rekrutenschule oder des Zivildienstes, soweit dieser der
+1
 
 Rekrutenschule gleichgestellt ist (Art. 9 Abs. 3 EOG), 80% des Lohnes.
-
-48
-
-126.3
 Besteht in dieser Zeit ein Anspruch auf Kinderzulage gemäss Art. 6
 EOG, beträgt der Lohnanspruch 100%;
 b) während Beförderungsdiensten (Art. 10 EOG), 80% des zuletzt bezogenen Lohnes. Besteht in dieser Zeit ein Anspruch auf Kinderzulage gemäss Art. 6 EOG, beträgt der Lohnanspruch 100%;
@@ -2436,6 +2472,17 @@ Soweit die EO-Entschädigung den Anspruch nach Absatz 1 (einschliesslich
 § 187. Leistungsübergang
 Die Leistungen aus der Erwerbsersatzordnung fallen dem Arbeitgeber zu.
 Der Lohn wird nur ausgerichtet, wenn die EO-Meldekarte vorgelegt wird.
+
+________________
+1
+
+)
+
+§ 185 Absatz 4 angefügt am 3. Dezember 2007.
+
+49
+
+126.3
 § 188. Krankheit und Unfall
 Im Militärdienst erkrankte oder verunfallte Arbeitnehmende haben Anspruch auf die Leistungen nach § 173 ff. GAV, abzüglich der Auszahlungen
 der Militärversicherung, welche an den Arbeitgeber fallen.
@@ -2461,24 +2508,7 @@ machen. )
 3
 Der Anspruch auf bezahlten Mutterschaftsurlaub erlischt in jedem Fall
 am Ende des Anstellungsverhältnisses.
-
-________________
-1
-
-)
-)
-
-2
-
-§ 190 Absatz 2 Fassung vom 6. Dezember 2005.
-bis
-§ 190 Absatz 2 eingefügt am 6. Dezember 2005.
-
-49
-
-126.3
 4
-
 Bei wechselndem Beschäftigungsgrad (Stundenlohn) richtet sich der Lohn
 während des Urlaubs nach dem Durchschnittslohn in den 12 Monaten vor
 Beginn des Urlaubs.
@@ -2486,7 +2516,7 @@ Beginn des Urlaubs.
 Wechselt die Arbeitnehmende während des Mutterschaftsurlaubs die
 Stelle, so dauert dieser an, sofern der Stellenwechsel ohne Unterbruch und
 innerhalb des Geltungsbereichs dieses GAV stattfindet.
-1
+3
 
 § 191. ) Beginn und Dauer
 1
@@ -2499,14 +2529,32 @@ Der Bezug eines Mutterschaftsurlaubes bewirkt keine Kürzung des jährlichen Fer
 4
 Arbeitnehmerinnen, welche die arbeitsfreien Werktage zwischen Weihnachten und Neujahr vorholen, können diese nachbeziehen, soweit sie in
 den Mutterschaftsurlaub fallen.
-§ 192. Unbezahlter Mutterschaftsurlaub und Vaterschaftsurlaub
+________________
 1
+
+)
+)
+3
+)
+2
+
+50
+
+§ 190 Absatz 2 Fassung vom 6. Dezember 2005.
+bis
+§ 190 Absatz 2 eingefügt am 6. Dezember 2005.
+§ 191 Fassung vom 6. Dezember 2005.
+
+126.3
+§ 192. Unbezahlter Mutterschaftsurlaub und Vaterschaftsurlaub
 Im Anschluss an den Mutterschaftsurlaub ist der Arbeitnehmenden auf
 schriftliches Gesuch hin unbezahlter Urlaub zu gewähren, wenn betriebliche Gründe dem nicht entgegenstehen.
 2
 Dem Vater ist auf schriftliches Gesuch hin unbezahlter Urlaub zur Kinderbetreuung zu gewähren, wenn betriebliche Gründe dem nicht entgegenstehen.
 3
 Die Einzelheiten des unbezahlten Mutterschafts- und Vaterschaftsurlaubes richten sich nach den allgemeinen Bestimmungen über den unbezahlten Urlaub.
+1
+
 § 193. Lohnnachgenuss (§ 49 StPG)
 Beim Tode eines oder einer Arbeitnehmenden ist den Erben der Lohn für
 den laufenden und den folgenden Monat auszurichten.
@@ -2527,18 +2575,8 @@ von bestehendem Wissen und Können dienen.
 3
 Als Weiterbildung gelten Kurse, die auf die Übernahme neuer Aufgaben
 und Funktionen vorbereiten.
-
-________________
-1
-
-)
-
-50
-
-§ 191 Fassung vom 6. Dezember 2005.
-
-126.3
 § 195. Grundsatz (§ 7 StPG)
+1
 Der Arbeitgeber fördert die Aus-, Fort- und Weiterbildung des Personals.
 Er führt zu diesem Zwecke Kurse und sonstige Veranstaltungen durch oder
 unterstützt sie.
@@ -2546,8 +2584,6 @@ unterstützt sie.
 Die Arbeitnehmenden sind berechtigt, im Rahmen der dienstlichen Bedürfnisse Kurse und Veranstaltungen während der Arbeitszeit oder unter
 Anrechnung an die Arbeitszeit zu besuchen; im Rahmen von § 55 Absatz 1
 GAV sind sie dazu verpflichtet.
-1
-
 § 196. Kostenübernahme
 1
 Ist die Teilnahme an einer Veranstaltung zur Aus-, Fort- oder Weiterbildung vom Arbeitgeber angeordnet worden oder liegt sie überwiegend in
@@ -2556,7 +2592,12 @@ seinem Interesse, gehen die entstehenden Auslagen zu Lasten des Arbeitgebers, we
 Liegt die Teilnahme an der Veranstaltung nicht im überwiegenden Interesse des Arbeitgebers, werden die entstehenden Kosten und der Ausfall an
 Arbeitszeit unter Berücksichtigung des Interessengrades des Arbeitgebers
 anteilmässig oder ganz dem oder der Arbeitnehmenden auferlegt.
+
+51
+
+126.3
 3
+
 Die Regelung nach Absatz 2 findet keine Anwendung auf Veranstaltungen zur Aus-, Fort- oder Weiterbildung, welche vom Arbeitgeber selber
 angeboten und organisiert werden.
 § 197. Rückzahlungsvereinbarung
@@ -2583,9 +2624,6 @@ Kosten, welche durch eine Wiederholung der Abschlussprüfung entstehen,
 werden vom Arbeitgeber nicht übernommen. Die Verpflichtungsdauer
 nach Absatz 1 beginnt mit dem bestandenen Abschluss.
 
-51
-
-126.3
 f. Mitarbeiterinnen- und Mitarbeiterbeurteilung
 § 198. Beurteilung und Beurteilungsgespräch
 1
@@ -2607,7 +2645,12 @@ d) genügend;
 e) ungenügend.
 4
 Die Beurteilung erstreckt sich auf den Zeitraum vom 1. April des vergangenen Jahres bis zum 31. März des darauf folgenden Jahres.
+
+52
+
+126.3
 5
+
 Die Mitarbeiter- und Mitarbeiterinnenbeurteilung wird in der Regel in
 den Monaten März oder April durchgeführt.
 § 199. Ausnahmen von der Mitarbeiter- und Mitarbeiterinnenbeurteilung
@@ -2632,17 +2675,8 @@ g) RRB Nr. 1731 vom 16. September 2003;
 h) RRB Nr. 2005/2739 vom 20. Dezember 2005 ).
 3
 Arbeitnehmende, die von der Mitarbeiter- und Mitarbeiterinnenbeurteilung ausgeschlossen sind, haben keinen Anspruch auf einen Leistungszuschlag.
-________________
-1
-
-)
-
-52
-
-§ 199 Absatz 2 Buchstabe h angefügt am 26. September 2006.
-
-126.3
 § 200. Beurteilungsverfahren
+1
 Der oder die Vorgesetzte bespricht die Beurteilung mit dem oder der
 Arbeitnehmenden im Rahmen eines Mitarbeitergesprächs, das der Beurteilung und Förderung dient.
 2
@@ -2656,8 +2690,17 @@ nächst höheren Vorgesetzten verlangen, wenn die Beurteilung nicht anerkannt wi
 endgültig.
 4
 Die Beurteilungsbogen bilden Bestandteil der Personalakten.
+
+________________
 1
 
+)
+
+§ 199 Absatz 2 Buchstabe h angefügt am 26. September 2006.
+
+53
+
+126.3
 g. Arbeitszeugnis
 § 201. Arbeitszeugnis
 1
@@ -2683,9 +2726,6 @@ AHVErsatzrente
 1
 Die Finanzierung der AHV-Ersatzrente richtet sich grundsätzlich nach § 43
 der Statuten der Kantonalen Pensionskasse Solothurn. Zusätzlich beteiligt
-53
-
-126.3
 sich der Arbeitgeber an der Finanzierung der AHV-Ersatzrenten, die nach
 dem vollendeten 60. Altersjahr ausgerichtet werden, wie folgt:
 a) während zwei Jahren wird die AHV-Ersatzrente vollständig vom Arbeitgeber finanziert;
@@ -2697,12 +2737,15 @@ vor dem Altersrücktritt nicht höher war als der Maximallohn in der Lohnklasse 
 - 45%, wenn der Lohn (ohne Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze) vor dem
 Altersrücktritt höher war als der Maximallohn in der Lohnklasse 19;
 - Wenn der Lohn (ohne Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze) vor dem Altersrücktritt den Maximallohn in der Lohnklasse 12 überschritt aber
+54
+
+126.3
 höchstens dem Maximallohn in der Lohnklasse 19 entsprach, so wird
 der prozentuale Anteil durch lineare Interpolation bestimmt. Die Interpolation ist in Anhang 2 NB AT GAV tabellarisch dargestellt.
 2
 Wer wegen unverschuldeter Entlassung oder Nichtwiederwahl eine Rente
 nach § 37 der Statuten verlangt, hat nur Anspruch auf die in den Statuten
-vorgesehene Beteiligung des Arbeitgebers an der Finanzierung der AHVErsatzrenten.
+vorgesehene Beteiligung des Arbeitgebers an der Finanzierung der AHV-Ersatzrenten.
 
 E. Verantwortlichkeit, Rechtsbeistand,
 Administrative Untersuchung
@@ -2730,11 +2773,7 @@ Person ab, kann er einen freierwerbenden Rechtsanwalt wählen. Ihm
 
 werden die Anwaltskosten zum Stundenansatz von höchstens 220 Franken vergütet. In besonderen Fällen kann der Regierungsrat die vollen
 Kosten übernehmen.
-54
-
-126.3
 4
-
 Stellt sich während oder nach Abschluss des Strafverfahrens heraus,
 dass Dienstpflichten vorsätzlich oder grobfahrlässig verletzt wurden,
 kann der Anspruch auf Rechtsbeistand widerrufen werden. Die bereits
@@ -2753,6 +2792,9 @@ diese zu einer Kündigung oder zu einer fristlosen Auflösung des Anstellungsver
 3
 Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichkeitsgesetzes über das Disziplinarverfahren.
 
+55
+
+126.3
 F. Gesundheits- und Persönlichkeitsschutz
 § 209. Grundsatz
 1
@@ -2777,12 +2819,7 @@ Die Arbeitnehmenden haben das Recht, in ihrer beruflichen Tätigkeit so
 behandelt zu werden, dass ihre Würde und insbesondere ihre sexuelle
 Integrität unangetastet bleibt. Auch sexuelle Belästigung von und gegenüber Drittpersonen (nicht dem GAV unterstellten Personen wie Patienten
 und Klienten) wird nicht toleriert.
-
-55
-
-126.3
 3
-
 Der Arbeitgeber sorgt für ein Arbeitsklima, das sexuelle Belästigung am
 Arbeitsplatz nicht aufkommen lässt, insbesondere mit geeigneten Informations-, Schulungs-, Präventiv- und Kontrollmassnahmen.
 4
@@ -2795,6 +2832,10 @@ herrschender Vorstellung als anstössig empfunden wird oder im Einzelfall
 seitens der belästigten Person unerwünscht ist, wenn die belästigende
 Person weiss oder wissen müsste, dass dieses Verhalten als unerwünscht
 empfunden wird.
+
+56
+
+126.3
 § 212. Beispiele
 Sexuelle Belästigung kann in unterschiedlichen Formen auftreten, zum
 Beispiel durch:
@@ -2829,15 +2870,10 @@ Sie haben Arbeitnehmende auf belästigende Verhaltensweisen aufmerksam zu machen
 Sie sind verpflichtet, eine Person, die sich belästigt fühlt und sich bei
 ihnen beschwert, auf das Anzeigerecht hinzuweisen und sie vor und während des Anzeigeverfahrens zweckmässig zu unterstützen, insbesondere
 die notwendigen vorsorglichen Massnahmen zu treffen.
-
-56
-
-126.3
 § 214. Empfohlenes Vorgehen belästigter Personen
+1
 Den belästigten Personen wird empfohlen, wenn möglich und zumutbar,
-a) die belästigende Person darauf hinzuweisen, dass ihr Verhalten un1
-
-b)
+a) die belästigende Person darauf hinzuweisen, dass ihr Verhalten unb)
 c)
 d)
 e)
@@ -2853,6 +2889,9 @@ kontaktieren (informelles Verfahren) bzw. eine Anzeige einzureichen (formelles V
 
 Aus dem Unterlassen der empfohlenen Massnahmen dürfen den belästigten Personen keinerlei Nachteile erwachsen.
 
+57
+
+126.3
 3. Folgen sexueller Belästigung
 § 215. Rechte belästigter Arbeitnehmender
 Belästigte Personen haben das Recht auf
@@ -2882,9 +2921,6 @@ Vorbehalten bleiben:
 a) die Auflösung des Anstellungsverhältnisses oder die Versetzung aus
 
 Gründen, die nicht im Zusammenhang mit der administrativen Untersuchung oder dem Administrativ- oder Disziplinarverfahren stehen;
-57
-
-126.3
 b) Sanktionen wegen missbräuchlicher Ausübung der Rechte.
 
 4. Informelles Verfahren
@@ -2896,6 +2932,9 @@ Vertrauenspersonen in folgenden Bereichen:
 a) Verwaltung;
 b) Gerichte;
 c) Kantonspolizei;
+58
+
+126.3
 d) Spitäler;
 e) kantonale Schulen;
 f) Volksschule und kommunalen Kindergärten;
@@ -2935,10 +2974,6 @@ ren und bei der Wahl des Vorgehens zu beraten;
 b) auf ihren Wunsch zu Gesprächen und Verhandlungen zu begleiten
 
 oder sie dabei zu vertreten;
-
-58
-
-126.3
 c) bei der Formulierung und Eingabe einer allfälligen Anzeige zu un-
 
 terstützen;
@@ -2960,7 +2995,9 @@ d) vorsorgliche Massnahmen beantragen.
 5
 
 Die Schweigepflicht geht allfälligen anderen Pflichten vor.
+59
 
+126.3
 5. Formelles Verfahren (Anzeige)
 § 221. Anzeigerecht und Anträge
 1
@@ -2993,12 +3030,7 @@ einer Verfügung keine Folge. Dieser Entscheid kann nach § 237 GAV angefochten 
 2
 In den andern Fällen setzt der Regierungsrat auf Antrag des Personalamtes eine Untersuchungskommission ein. Diese hat aus Personen beiderlei
 Geschlechts zu bestehen.
-
-59
-
-126.3
 3
-
 Die Kommission hat:
 a) die notwendigen Abklärungen zur Ermittlung des Sachverhalts vor-
 
@@ -3016,14 +3048,18 @@ Der Bericht enthält Anträge der Untersuchungskommission über die erforderlich
 6
 Die Untersuchung ist in der Regel innert sechs Monaten nach Eingang der
 Anzeige abzuschliessen.
+
+60
+
+126.3
 § 223. Beschluss des Regierungsrates
-1
 Gestützt auf den Untersuchungsbericht fasst der Regierungsrat einen
 Beschluss, in welchem er über die von der anzeigenden Person gestellten
 Anträge entscheidet. Gegenüber der angezeigten Person kann er personalrechtliche Massnahmen anordnen. Möglich ist auch die Anordnung von
 Führungs- oder organisatorischen Massnahmen.
 2
 Der Beschluss ist nach § 237 GAV anfechtbar.
+1
 
 H. Schutz vor Mobbing
 1. Allgemeine Bestimmungen
@@ -3043,9 +3079,6 @@ Für die Durchsetzung dieser Bestimmungen sind die Vorgesetzten verantwortlich.
 1
 Als Mobbing gilt enormer psychischer Druck auf Arbeitnehmende in ihrer
 beruflichen Tätigkeit durch ein systematisches, feindliches und während
-60
-
-126.3
 längerer Zeit anhaltendes oder wiederholtes Verhalten, mit dem eine
 Person an ihrem Arbeitsplatz isoliert, ausgegrenzt oder gar von ihrem
 Arbeitsplatz entfernt werden soll.
@@ -3063,6 +3096,9 @@ c) Diskriminierungen;
 d) Misshandlungen;
 e) sexuelle Belästigung;
 f) Zuteilung sinnloser Arbeit;
+61
+
+126.3
 g) Überforderungen;
 h) Verweigerung von Informationen.
 
@@ -3084,19 +3120,18 @@ die notwendigen vorsorglichen Massnahmen zu treffen.
 § 228. Empfohlenes Verhalten der von Mobbing betroffenen Personen
 1
 Den betroffenen Personen wird empfohlen, wenn möglich und zumutbar,
-a) die mobbende Person darauf hinzuweisen, dass ihr Verhalten unan-
+a) die mobbende Person darauf hinzuweisen, dass ihr Verhalten unanb)
+c)
+d)
+e)
 
 gebracht ist;
-b) alle Vorkommnisse schriftlich festzuhalten;
-c) alle Beweismittel zu sammeln;
-d) die Vorgesetzten zu informieren;
-
-61
-
-126.3
-e) eine der Beratungsstellen oder bezeichneten Vertrauenspersonen zu
-
+alle Vorkommnisse schriftlich festzuhalten;
+alle Beweismittel zu sammeln;
+die Vorgesetzten zu informieren;
+eine der Beratungsstellen oder bezeichneten Vertrauenspersonen zu
 kontaktieren (informelles Verfahren) bzw. eine Anzeige einzureichen (formelles Verfahren).
+
 2
 
 Aus dem Unterlassen der empfohlenen Massnahmen dürfen den betroffenen Personen keinerlei Nachteile erwachsen.
@@ -3109,7 +3144,12 @@ b) Erlass einer Verfügung (formelles Verfahren).
 Arbeitnehmende, die nachweislich wider besseres Wissen eine Person, die
 kein Mobbing begangen hat, eines solchen beschuldigen, haben mit personalrechtlichen Massnahmen, insbesondere mit einer Kündigung, zu
 rechnen.
+
+62
+
+126.3
 2
+
 Zu Unrecht beschuldigte Personen haben die Möglichkeit, strafrechtliche
 Schritte einzuleiten.
 § 231. Keine Nachteile
@@ -3143,9 +3183,6 @@ Die GAVKO bezeichnet auf Vorschlag:
 a) des Personalamtes für die Verwaltung und die Gerichte;
 b) des Polizeikommandos für die Polizei;
 c) der Spitaldirektionen für die einzelnen Spitäler;
-62
-
-126.3
 d) der Schulleitungen für die kantonalen Schulen;
 e) des DBK für die Volksschule und kommunalen Kindergärten
 
@@ -3156,12 +3193,17 @@ Das informelle Verfahren wird rasch und unter Wahrung strengster Diskretion abge
 4
 Die betroffenen Personen können sich auch an Vertrauenspersonen ausserhalb ihres Personalbereiches oder an die vom Regierungsrat beauftragten externen Beratungsstellen wenden.
 § 233. Aufgaben und Kompetenzen der Vertrauenspersonen
-1
 Die Vertrauenspersonen unterstützen die betroffenen Personen mit dem
 Ziel, dass Mobbing sofort unterbunden wird.
 2
 Die Vertrauenspersonen benötigen für jeden ihrer Schritte das Einverständnis der betroffenen Person.
+1
+
+63
+
+126.3
 3
+
 Zu den Aufgaben der Vertrauenspersonen gehören insbesondere, die
 betroffenen Personen anzuhören und sie
 a) über die möglichen informellen und formellen Schritte zu informie-
@@ -3202,9 +3244,6 @@ Anstellungsbehörde oder beim Personalamt schriftlich Anzeige zu erstatten.
 Sie können folgende Anträge stellen:
 a) drohendes Mobbing zu verbieten oder zu unterlassen;
 b) bestehendes Mobbing zu beseitigen;
-63
-
-126.3
 c) Mobbing festzustellen.
 3
 Die Anstellungsbehörde leitet die Anzeige an das Personalamt weiter.
@@ -3220,6 +3259,10 @@ a) die notwendigen Abklärungen zur Ermittlung des Sachverhalts vor-
 
 zunehmen;
 b) den angezeigten Personen das rechtliche Gehör zu gewähren;
+
+64
+
+126.3
 c) einen Bericht mit Empfehlungen und Anträgen auf Massnahmen zu
 
 erstellen.
@@ -3244,18 +3287,14 @@ I. Rechtsschutz
 1
 Über Anstände aus dem Anstellungsvertrag, die nicht vermögensrechtlicher Natur sind, erlässt die Anstellungsbehörde eine Verfügung. Diese
 Verfügung kann beim Regierungsrat angefochten werden, sofern er nicht
-selber Anstellungsbehörde ist. Dessen Entscheid kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden (§ 49 Bst.
-a Ziff. 1 GO; BGS 125.12).
+selber Anstellungsbehörde ist. Dessen Entscheid kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden (§ 49
+Bst. a Ziff. 1 GO; BGS 125.12).
 2
 Ein Entscheid des Kantonsrates über die Auflösung des Anstellungsverhältnisses nach § 28 Absatz 4 Buchstabe a StPG kann innert 30 Tagen mit
 Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
 3
 Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem
 Regierungsrat sind kostenlos.
-
-64
-
-126.3
 § 238. Verfahren bei vermögensrechtlichen Streitigkeiten
 (§ 48 Abs. 1 Bst. a GO)
 In vermögensrechtlichen Streitigkeiten kann Klage beim Verwaltungsgericht erhoben werden (§ 48 Abs. 1 Bst. a GO).
@@ -3269,15 +3308,30 @@ Grundlohn und Einreihungsplan (§ 128 GAV)
 LK
 
 Personal der
+
+Soziales &
+
+Lehrpersonen der
+
+Jährl.
+
 Verwaltung
 
+medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
+Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
+
 LK 31
-
-- Oberrichter/in (max. LK 31)
-- Staatsschreiber/in (max. LK
-31)
-- Hauptabteilungsleiter/in
-
 LK 30
 LK 29
 
@@ -3291,6 +3345,9 @@ LK 25
 
 LK 24
 
+- Oberrichter/in (max. LK 31)
+- Staatsschreiber/in (max. LK 31)
+- Hauptabteilungsleiter/in
 - Amtsgerichtspräsident/in
 - Chef/in Amt für Finanzen
 - Hauptabteilungsleiter/in
@@ -3312,6 +3369,8 @@ LK 24
 - Untersuchungsrichter/in
 - Wissenschafl. Sachbearb. I
 - Abteilungsleiter/in I
+2
+- Amtschreiber/in )
 - Departementssekretär/in II
 - Polizeioffizier I
 - Untersuchungsrichter/in
@@ -3324,20 +3383,6 @@ LK 24
 - Stv. des Jugendanwalts/
 -anwältin
 - wissenschaftl. Sachbearb. I
-
-Soziales &
-medizinisches
-Personal
-
-)
-
-66
-
-Jährl.
-Grundlohn in
-Fr.
-
-- Chefarzt/ärztin
 
 117'589
 
@@ -3356,13 +3401,19 @@ Fr.
 ________________
 1
 
-Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
+)
+)
+
+2
+
+66
+
+Fr.
+
+- Chefarzt/ärztin
 
 eingefügt am 26. September 2006.
+eingefügt am 22. April 2008.
 
 107'359
 
@@ -3383,6 +3434,9 @@ Olten
 - Prorektor/in GIBS
 Sol.
 - Schulleiter/in I
+
+88'998
+
 - Prorektor/in GIBS
 Grenchen
 - Prorektor/in KBS
@@ -3393,29 +3447,34 @@ SolothurnGrenchen
 Höherer Lehranstalt
 - Schulleiter/in I
 
-88'998
-
 84'832
 
 126.3
 LK
 
 Personal der
-Verwaltung
 
 Soziales &
-medizinisches
-Personal
 
 Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
 
 Jährl.
-Grundlohn in
-Fr.
+
+Verwaltung
+
+medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
+Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
 
 LK 23
 
@@ -3426,8 +3485,6 @@ LK 23
 - wissenschaftl. Sachbearbeiter/in I
 
 - Leiter/in Pflegedienst
-
-80'833
 
 LK 22
 
@@ -3497,6 +3554,10 @@ Höherer Lehranstalt
 - Kleinklassenlehrer/in
 - Mittelschullehrer/in
 
+Fr.
+
+80'833
+
 76'997
 
 73'321
@@ -3518,11 +3579,30 @@ LK
 LK 19
 
 Personal der
-Verwaltung
 
 Soziales &
+
+Lehrpersonen der
+
+Jährl.
+
+Verwaltung
+
 medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
 Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
+
+Fr.
 
 - Abteilungsleiter/in II
 - Admin. Sachbearbeiter/in I
@@ -3608,11 +3688,6 @@ LK 18
 
 -
 
-Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
 - Oberschullehrer/in
 - Schulleiter/in II
 - Sekundarlehrer/in
@@ -3632,10 +3707,6 @@ Kindergärten
 Fachlehrkräfte)
 - Werklehrer/in
 
-Jährl.
-Grundlohn in
-Fr.
-
 66'445
 
 63'238
@@ -3652,7 +3723,30 @@ Fr.
 LK
 
 Personal der
+
+Soziales &
+
+Lehrpersonen der
+
+Jährl.
+
 Verwaltung
+
+medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
+Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
+
+Fr.
 
 LK 14
 
@@ -3686,8 +3780,7 @@ III
 - Techn. Mitarbeiter/in I
 - Techn. Sachbearbeiter/in III
 - Verwaltungsmitarbeiter/in I
-- Admin. Sachbearbeiter/in
-III
+- Admin. Sachbearb./in III
 - Gruppenleiter/in I
 - Handwerkl. Mitarb. I
 - Hauswirtschaftl. Mitarb. I
@@ -3707,10 +3800,6 @@ LK 11
 
 LK 10
 
-Soziales &
-medizinisches
-Personal
-
 - Pfleger/Schwester in
 leitender Stellung II
 - Sozialbetreuer/in I
@@ -3729,16 +3818,6 @@ leitender Stellung II
 - Pfleger/Schwester in
 leitender Stellung II
 - Sozialbetreuer/in II
-
-Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
-
-Jährl.
-Grundlohn in
-Fr.
 
 51’908
 
@@ -3782,7 +3861,30 @@ LK 5
 70
 
 Personal der
+
+Soziales &
+
+Lehrpersonen der
+
+Jährl.
+
 Verwaltung
+
+medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
+Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
+
+Fr.
 
 - Hauswirtschaftl. Mitarb. I
 - Informatiker/in III
@@ -3831,20 +3933,6 @@ II
 - Verwaltungsmitarbeiter/in
 II
 
-Soziales &
-medizinisches
-Personal
-
-Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
-
-Jährl.
-Grundlohn in
-Fr.
-
 - Med.-techn. Mitarb. II
 - Med.-therap. Mitarb. II
 - Spitalmitarbeiter/in I
@@ -3871,9 +3959,36 @@ Fr.
 LK
 
 Personal der
+
+Soziales &
+
+Lehrpersonen der
+
+Jährl.
+
 Verwaltung
 
+medizinisches
+
+Mittel-, Berufs-,
+
+Grund-
+
+Personal
+
+Volksschule & komm.
+
+lohn in
+
+Kindergärten
+
 LK 4
+
+LK 3
+
+LK 2
+
+LK 1
 
 - Datatypist/in
 - Handwerkl. Mitarb./in III
@@ -3894,24 +4009,6 @@ LK 4
 - Landwirtschaftl. Mitarb. III
 - Verwaltungsmitarb.in III
 
-LK 3
-
-LK 2
-
-LK 1
-
-Soziales &
-medizinisches
-Personal
-
-Lehrpersonen der
-Mittel-, Berufs-,
-Volksschule &
-kommunale
-Kindergärten
-
-Jährl.
-Grundlohn in
 Fr.
 
 - Spitalmitarbeiter/in III
@@ -5182,7 +5279,7 @@ E16
 
 31
 
-70
+72
 
 126.3
 Normative Bestimmungen,
@@ -5214,7 +5311,7 @@ innerhalb eines Rahmens von 42 bis 50 Wochenstunden festgelegt.
 2
 Der Klinikchef oder die Klinikchefin legt innerhalb des Rahmens von
 Absatz 1 gemäss den Bedürfnissen der Klinik die Sollarbeitszeit der dort
-71
+73
 
 126.3
 beschäftigten Assistenz- und Oberärztinnen und -ärzte fest. Bei der Festlegung sind auch die Zeiten für Weiter- und Fortbildung sowie für Supervision zu berücksichtigen.
@@ -5257,7 +5354,7 @@ Der Wert einer Mehr- oder Minderstunde berechnet sich auf der Basis
 einer 42-Stundenwoche; massgebend ist der am Stichtag bzw. am Ende des
 Anstellungsverhältnisses geltende Bruttolohn.
 
-72
+74
 
 126.3
 § 252. Maximale tägliche Arbeitszeit
@@ -5305,7 +5402,7 @@ b. Löhne und Lohnnebenleistungen
 Assistenzärztinnen und -ärzte, welche mit Wirkung ab 1.1.2005 oder
 später angestellt werden, werden in die Lohnklasse 20 der Besoldungstabelle für soziale und medizinische Funktionen eingereiht.
 
-73
+75
 
 126.3
 2
@@ -5350,7 +5447,7 @@ Für bestehende Anstellungsverhältnisse gelten folgende Regelungen:
 a) Mitarbeitende des technischen Dienstes der Spitäler erhalten für die
 Leistung von Pikettdienst (§ 146 GAV) weiterhin eine Geldzulage von
 Fr. 6.– pro Stunde.
-74
+76
 
 126.3
 b) Die übrigen Angestellten der Spitäler erhalten für die Leistung von
@@ -5378,7 +5475,7 @@ Für Chefärzte und -ärztinnen und Leitende Ärzte und -ärztinnen gilt weibis
 terhin § 1 , Absatz 2, Satz 1 der Verordnung über die Besoldungen und
 die Arbeitszeit des Spitalpersonals (BGS 126.51.2).
 
-75
+77
 
 126.3
 Normative Bestimmungen
@@ -5410,7 +5507,7 @@ Dienstort oder in der Nähe des Dienstortes vorschreiben. Einzelheiten
 regelt ein Dienstbefehl.
 § 268. Telefon (§ 17 KapoG)
 Korpsangehörige sind verpflichtet, auf eigene Kosten einen privaten Telefonanschluss zu unterhalten (fix oder mobile).
-76
+78
 
 126.3
 § 269. Uniform / Legitimation (§ 18 KapoG)
@@ -5451,7 +5548,7 @@ zum Besuch von Schulen, Vorträgen, Kursen und Lehrgängen verpflichten.
 Der Regierungsrat kann den Besuch solcher Veranstaltungen im Ausland
 bewilligen.
 
-77
+79
 
 126.3
 2. Rechte
@@ -5504,7 +5601,7 @@ ________________
 )
 2
 
-78
+80
 
 § 275 aufgehoben am 12. März 2007.
 § 276 Fassung vom 12. März 2007.
@@ -5548,7 +5645,7 @@ wird für eine wöchentliche Arbeitszeit, die jener des übrigen Staatspersonals
 § 283. Einstiegslohn für Polizistinnen und Polizisten nach absolvierter
 Polizeianwärterschule
 Die Anfangsentlöhnung für Polizistinnen und Polizisten nach abgeschlossener Polizeianwärter-Ausbildung wird in der Besoldungsklasse 12 mindestens auf der Stufe E 4 festgesetzt. Erfahrungen aus früheren Tätigkeiten
-79
+81
 
 126.3
 werden bei der Einstufung innerhalb der Besoldungsklasse 12 angemessen
@@ -5589,7 +5686,7 @@ ersetzte Uniformstücke in Abzug gebracht. Die Hälfte des Restbetrages
 wird dem Korpsangehörigen jährlich ausbezahlt.
 § 290. Entschädigung für die Benützung privater Personenwagen
 Müssen Korpsangehörige regelmässig private Automobile für Dienstfahrten zur Verfügung stellen, erhalten sie eine jährliche Pauschalentschädigung von 200 Franken.
-80
+82
 
 126.3
 § 291. Wegbonus
@@ -5653,7 +5750,7 @@ Abschnitt d mit §§ 292 -292
 
 eingefügt am 26. September 2006.
 
-81
+83
 
 126.3
 Sprachaufenthalt in einem fremdsprachigen Kanton bereits nach 1
@@ -5703,7 +5800,7 @@ Einreihung nach der Vollzugsverordnung zur Verordnung des Kantonsrates über die
 erfolgt eine sofortige Anpassung an die vor der Übernahme der Kaderoder Sachbearbeiterfunktion massgebenden Besoldungsansprüche, nicht
 jedoch eine Gradänderung.
 
-82
+84
 
 126.3
 quater
@@ -5725,7 +5822,7 @@ Der Kanton gewährt den Korpsangehörigen unentgeltlich Rechtsbeistand
 nach § 207 GAV sowie in den Fällen, in denen ihr Verhalten beanstandet
 wird.
 
-83
+85
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5765,7 +5862,7 @@ folgende Kleider abgegeben:
 - Regenjacke, 1 Regenschutzhose und 1 Regenhut;
 - 1 Schutzhelm und 1 Schutzbrille.
 
-84
+86
 
 126.3
 2
@@ -5809,7 +5906,7 @@ mindestens 3 km zurückzulegen sind, für die Zusatzfahrten beim Winterdienst (P
 Wegmacher und Wegmacher/Chauffeure, welche regelmässig für Winterdienstarbeiten eingesetzt werden, Pikettdienst leisten müssen und ausserhalb von Oensingen oder Balsthal wohnen, haben für die Winterdienstperiode (November bis April) Anspruch auf eine Entschädigung von 280
 Franken.
 
-85
+87
 
 126.3
 § 303. Kontrolle
@@ -5825,7 +5922,7 @@ Die Entschädigungen werden mit dem Dezember-Lohn ausbezahlt.
 Die Pikettentschädigungen nach § 300 GAV sowie die Versetzungsentschädigungen nach § 301 GAV werden am Ende der Winterdienstperiode
 mit dem Mai-Lohn ausbezahlt.
 
-86
+88
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -5865,7 +5962,7 @@ Die Lehrpersonen sind innerhalb des Unterrichtsprogramms in der Behandlung des L
 und Anregungen der Aufsichtsbehörden in Bezug auf Gestaltung und
 Ausdehnung des Unterrichts sind möglichst Rechnung zu tragen.
 
-87
+89
 
 126.3
 § 309. Tätigkeit ausserhalb der Schule
@@ -5904,7 +6001,7 @@ Der Ferienanspruch richtet sich sinngemäss nach § 463 GAV.
 Die Ferienzeit wird auf die Organisation der beiden Kurse und auf die
 Ferienregelung für die Schülerinnen abgestimmt.
 
-88
+90
 
 126.3
 3. Urlaub für Lehrpersonen
@@ -5950,7 +6047,7 @@ Militärdienst und bewilligtem Urlaub notwendig werden, entscheidet der
 Direktor oder die Direktorin. Die Kosten für die Stellvertretung trägt der
 Kanton.
 
-89
+91
 
 126.3
 c. Löhne und Lohnnebenleistungen
@@ -5972,7 +6069,7 @@ Die übrigen hauptamtlichen Berater können die Zeit für eine Beratungsveransta
 Experten, Beratungsgehilfen und Kursleiter erhalten eine Entschädigung
 nach vertraglicher Vereinbarung.
 
-90
+92
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6014,7 +6111,7 @@ nebenamtliche Inspektorin beträgt bei einem Arbeitspensum von /3 pauschal 2’2
 Die Aufwendungen für die Administration werden mit pauschal 800
 Franken pro Jahr abgegolten.
 
-91
+93
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6046,7 +6143,7 @@ Das einzelne Praktikum dauert in der Regel nicht länger als 1 Jahrespensum.
 Die Praktikanten haben für die Dauer des Praktikums Anspruch auf eine
 monatliche Pauschalentschädigung zwischen 900 Franken und 2400 Franken. Sie wird im Einzelfall je nach Vorbildung und Ausbildungsstand festgesetzt.
 
-92
+94
 
 126.3
 C. Rechtspraktikanten
@@ -6063,7 +6160,7 @@ Nichtbetriebsunfälle;
 f) die Entschädigungen nach der Bundesgesetzgebung über die Erwerbsersatzordnung bei Militär- und Zivilschutzdienstleistungen anstelle
 der Pauschalentschädigung nach Buchstabe a.
 
-93
+95
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6072,6 +6169,15 @@ Verwaltung)
 § 329. Geltungsbereich
 Der Besondere Teil Einzelregelungen Verwaltung regelt Abweichungen
 und Ergänzungen gegenüber dem Allgemeinen Teil für das Anstellungsverhältnis des darin genannten Verwaltungspersonals.
+bis 1
+
+§ 329 . )Zulagen
+1
+Der Präsident oder die Präsidentin des Obergerichtes erhält eine jährliche
+Zulage von 2000 Franken.
+2
+Der Staatsschreiber oder die Staatsschreiberin erhält für die mit dem Amt
+verbundenen Auslagen eine jährliche Entschädigung von 10'000 Franken.
 § 330. Kleiderentschädigung für spezielle Funktionen
 1
 Die folgenden Arbeitnehmenden erhalten eine Kleiderentschädigung:
@@ -6098,18 +6204,31 @@ b) dem Obergerichtsweibel:
 - pro Jahr 1 Uniformjacke, 2 Hemden und 1 Krawatte;
 - alle 2 Jahre 3 Paar Hosen und 1 Mütze;
 - alle 4 Jahre 1 Regenmantel.
+
+________________
+1
+
+)
+
+96
+
+bis
+
+§ 329 eingefügt am 3. Dezember 2007.
+
+126.3
 § 332. Verpflegungsentschädigung für spezielle Funktionen
 Arbeitnehmende der Untersuchungsgefängnisse Solothurn und Olten, der
 Strafanstalt Schöngrün sowie des Therapiezentrums im Schachen, welche
 aus dienstlichen Gründen ihr Essen in der Anstalt einnehmen müssen,
 erhalten dieses kostenlos.
+bis 1
+
+§ 332 . )Dienstwohnung
+Wird eine Dienstwohnung zur Verfügung gestellt, so schliesst der Arbeitgeber mit dem Arbeitnehmer einen Mietvertrag nach dem Schweizerischen Obligationenrecht ab.
 § 333. Benützung von Privatwagen für Dienstfahrten durch Staatsanwälte
 Die Staatsanwälte erhalten für die Benützung privater Automobile für
 Dienstfahrten eine jährliche Pauschalentschädigung von 800 Franken.
-
-94
-
-126.3
 § 334. Treueprämie für Sektionschefs und Bezirksweibel
 Den Sektionschefs und den Bezirksweibeln wird nach Vollendung des 15.
 Dienstjahres sowie nach je 5 weiteren Dienstjahren eine Dienstalterszulage
@@ -6121,7 +6240,16 @@ a) Verordnung über die Entschädigungen der Angestellten des kantonalen Amtes f
 b) Verordnung über die Entschädigung und Zulagen an die Bezirksweibel
 sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 
-95
+________________
+1
+
+)
+
+bis
+
+§ 332 eingefügt am 3. Dezember 2007.
+
+97
 
 126.3
 Normative Bestimmungen, Besonderer Teil
@@ -6160,7 +6288,7 @@ Schulhalbjahres erklärt werden.
 2
 Liegen wichtige Gründe vor, kann die Anstellungsbehörde einer Lehrperson die Kündigung auch auf einen andern Zeitpunkt gestatten.
 
-96
+98
 
 126.3
 3
@@ -6202,7 +6330,7 @@ d) Schulentwicklung: Förderung der Schulqualität, Arbeit am Schulprofil,
 Mitwirkung an der Weiterentwicklung der Schule, regionale Zusammenarbeit, Öffentlichkeit;
 e) Fortbildung in allen erwähnten Tätigkeitsbereichen, persönliche Fortbildung;
 
-97
+99
 
 126.3
 f) Übernahme von besonderen Aufgaben im Bereich der Schule (mit
@@ -6245,7 +6373,7 @@ ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 § 346. Kompensation des vorhersehbaren Unterrichtsausfalls
 1
 Die Lehrpersonen haben Arbeitsausfälle (Lektionen u.a.), die sie selbst
-verursachen, vorbehältlich anderslautender eidgenössischer oder kanto98
+verursachen, vorbehältlich anderslautender eidgenössischer oder kanto100
 
 126.3
 naler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Die direkt
@@ -6291,7 +6419,7 @@ ausserhalb der Unterrichtswochen nicht explizit festgesetzt. Ein Teil der
 zeitlichen Mehrbelastung wird in den Schulferien ausgeglichen.
 2
 Die Arbeitszeit gliedert sich in
-99
+101
 
 126.3
 a) Unterricht, definiert durch die Lektionenzahl pro Woche;
@@ -6343,7 +6471,7 @@ Ein volles Pensum beträgt 29 Lektionen zu 45 Minuten. Abklärung und
 Beratung werden auf das Unterrichtspensum angerechnet, nicht aber
 Vorbereitungen, Berichte und administrative Arbeiten.
 
-100
+102
 
 126.3
 § 355. Unterrichtspensum der Fachlehrpersonen zur Behandlung von
@@ -6393,7 +6521,7 @@ Wahrnehmung weiterer schulischer Funktionen mindestens 23 Lektionen
 (für Kindergartenlehrpersonen 15,5 Lektionen) beträgt und in den letzten
 4 Jahren vor der Gesuchseinreichung durchschnittlich mindestens 23 bzw.
 15,5 Lektionen betrug.
-101
+103
 
 126.3
 § 360. Dauer und Umfang
@@ -6435,7 +6563,7 @@ b. Löhne, Lohnnebenleistungen und Treueprämie
 Der Lohn besteht aus
 a) dem Grundlohn und
 b) dem Erfahrungszuschlag.
-102
+104
 
 126.3
 § 368. Anrechnung von Schuldienst (§ 18 Lehrerbesoldungsgesetz;
@@ -6483,7 +6611,7 @@ für Bildung und Kultur bewilligt.
 Die Entschädigung für Lektionen, die das Pensum von 19 /4 Pflichtlektio4
 nen übersteigen, beträgt pro Lektion /77 des individuellen Lohnes inklusive
 Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
-103
+105
 
 126.3
 § 375. Beschränkung der Zusatzlektionen
@@ -6521,7 +6649,7 @@ berücksichtigt.
 Kommunale Regelungen über Treueprämien und Dienstalterszulagen
 haben keine Geltung.
 
-104
+106
 
 126.3
 4. Einzelregelungen
@@ -6552,7 +6680,7 @@ F. Schlussbestimmungen
 Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen
 (LehrerbesoldungsVO, KRB vom 17. Mai 1995; BGS 126.515.851.11).
 
-105
+107
 
 126.3
 Anhang 1: Lohn
@@ -6566,20 +6694,21 @@ Ausweis
 § 386. Unterricht an der Primarschule
 Für Unterricht an der Primarschule werden die nachgenannten Lehrpersonen wie folgt eingereiht:
 Bezeichnung
-
 Inhaber und Inhaberinnen eines Maturitätsausweises
 Hochschulstudenten und -studentinnen
 Hochschulstudenten und -studentinnen ab Beginn des
 Schuljahres, das dem vollendeten 26. Altersjahr folgt
-Hochschulabsolventen und -absolventinnen ohne Abschluss in einem pädagogischen Fach
+Hochschulabsolventen und -absolventinnen ohne Abschluss
+in einem pädagogischen Fach
 Lehrpersonen für Werken I (ohne Unterricht in Werken I)
-und für Hauswirtschaft (ohne Unterricht in Hauswirtschaft), sofern sie für das Fach den entsprechenden Ausweis besitzen
+und für Hauswirtschaft (ohne Unterricht in Hauswirtschaft),
+sofern sie für das Fach den entsprechenden Ausweis besitzen
 Bezirkslehrer und -lehrerinnen (ohne Primarlehrerpatent)
-Hochschulabsolventen und -absolventinnen mit Abschluss in einem pädagogischen Fach
+Hochschulabsolventen und -absolventinnen mit Abschluss in
+einem pädagogischen Fach
 Lehrpersonen an der Bergschule Grossbrunnersberg
 
 Lohnklasse
-
 11
 13
 14
@@ -6600,7 +6729,7 @@ Schuljahres, das dem vollendeten 26. Altersjahr folgt
 Hochschulabsolventen und -absolventinnen ohne Abschluss
 in einem pädagogischen Fach
 
-106
+108
 
 Lohnklasse
 12
@@ -6663,7 +6792,6 @@ Lohnklasse
 20
 
 § 389. Unterricht an der Bezirksschule
-
 Für Unterricht an der Bezirksschule werden die nachgenannten Lehrpersonen wie folgt eingereiht:
 Bezeichnung
 Inhaber und Inhaberinnen eines Maturitätsausweises
@@ -6676,7 +6804,7 @@ Lohnklasse
 15
 16
 
-107
+109
 
 126.3
 Bezeichnung
@@ -6686,7 +6814,8 @@ Lehrpersonen für Werken I (ohne Unterricht in Werken I) und
 für Hauswirtschaft (ohne Unterricht in Hauswirtschaft), sofern
 sie für das Fach den entsprechenden Ausweis besitzen
 Primarlehrer und -lehrerinnen
-Oberschullehrer und -lehrerinnen, Sekundarlehrer und lehrerinnen
+Oberschullehrer und -lehrerinnen, Sekundarlehrer und
+-lehrerinnen
 Lehrpersonen für Kleinklassen
 Hochschulabsolventen und -absolventinnen mit Abschluss in
 einem pädagogischen Fach
@@ -6717,7 +6846,8 @@ Lehrpersonen für Werken I (ohne Unterricht in Werken I) und
 für Hauswirtschaft (ohne Unterricht in Hauswirtschaft), sofern
 sie für das Fach den entsprechenden Ausweis besitzen
 Primarlehrer und -lehrerinnen
-Oberschullehrer und -lehrerinnen, Sekundarlehrer und lehrerinnen
+Oberschullehrer und -lehrerinnen, Sekundarlehrer und
+-lehrerinnen
 Bezirkslehrer und -lehrerinnen
 Hochschulabsolventen und -absolventinnen mit Abschluss in
 einem pädagogischen Fach
@@ -6742,7 +6872,7 @@ Bezeichnung
 Inhaber und Inhaberinnen eines Maturitätsausweises
 Hochschulstudenten und -studentinnen
 
-108
+110
 
 Lohnklasse
 12
@@ -6762,8 +6892,7 @@ Kindergärtner und Kindergärtnerinnen ohne heilpädagogische Ausbildung
 Kindergärtner und Kindergärtnerinnen mit heilpädagogischer Ausbildung
 Kindergärtner und Kindergärtnerinnen, Lehrkräfte für Werken I, für Werken II und für Hauswirtschaft mit allgemeinem
 Unterricht für Praktischbildungsfähige
-Primarlehrer und -lehrerinnen, Oberschullehrer und lehrerinnen, Sekundarlehrer und -lehrerinnen, Bezirkslehrer
-und -lehrerinnen
+Primarlehrer und -lehrerinnen, Oberschullehrer und -lehrerinnen, Sekundarlehrer und -lehrerinnen, Bezirkslehrer und lehrerinnen
 Hochschulabsolventen und -absolventinnen mit Abschluss in
 einem pädagogischen Fach
 
@@ -6804,17 +6933,24 @@ Unterricht in der Umgangssprache beziehungsweise den zusätzlichen
 Deutschunterricht zusätzlich zum Pflichtpensum, so werden die Lektionen
 wie Zusatzstunden abgegolten.
 
-109
+111
 
 126.3
 § 394. Schulassistenz
 Schulassistenten und Schulassistentinnen werden eine Lohnklasse tiefer
 eingereiht, als sie gemäss ihrer Ausbildung und der Stufe, an der sie unterrichten, eingereiht würden.
-§ 395. Besondere Fälle
-In besonderen Fällen bestimmt die Abteilung Personelles des Amtes für
-Volksschule und Kindergarten die den Verhältnissen entsprechende Einreihung.
+1
 
-110
+§ 395. ... )
+
+________________
+1
+
+)
+
+112
+
+§ 395 aufgehoben am 3. Dezember 2007.
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -6850,12 +6986,18 @@ In ausserordentlichen Fällen kann der Vorsteher oder die Vorsteherin des
 Amtes für Volksschule und Kindergarten in Zusammenarbeit mit dem
 Personalamt für Betreuung und Beratung angemessene Entschädigungen
 festsetzen.
-§ 400. Weiter geltende Verordnungen und Regelungen
-Folgende Regelung gilt im Sinne von § 4 Absatz 1 GAV weiter:
-Löhne und Entschädigungen für die praktische Ausbildung von Absolventen des Lehramtskurses für Oberschul- und Sekundarlehrer (BGS
-126.515.851.57).
+1
 
-111
+§ 400. ... )
+
+________________
+1
+
+)
+
+§ 400 aufgehoben am 3. Dezember 2007.
+
+113
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -6866,12 +7008,17 @@ a) Besoldung der Lehrkraft an der Bergschule Grossbrunnersberg (BGS
 126.515.851.22).
 b) §§ 6, 13 und 14 der Verordnung über die Kooperativen Oberstufenschulen (BGS 413.131).
 c) Ziff. 9 des Vertrages zwischen dem Staat Solothurn und der Einwohnergemeinde der Stadt Solothurn über die Übungsschulen der Lehrerbildungsanstalt (BGS 413.811).
-d) VO über die Besetzung von Lehrerstellen an der Volksschule mit 2
-Lehrern vom 11.2.1997 (BGS 413.122.2).
+1
+d) ... )
 e) Die personalrechtlichen Bestimmungen der Weiterbildungsverordnung
 (BGS 413.331).
 
-112
+________________
+11
+
+) § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
+
+114
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6908,7 +7055,7 @@ Gestützt auf Absatz 2 angeordnete Pensenerhöhungen werden wirksam,
 wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 Mitteilung schriftlich ihren Verzicht auf die Erhöhung des Pensums erklärt.
 
-113
+115
 
 126.3
 C. Auflösung des Anstellungsverhältnisses
@@ -6951,7 +7098,7 @@ Angesichts der vielfältigen Aufgaben, die alle Bereiche der Lehrerpersönlichke
 eigenen Lehrtätigkeit auf angemessene Freiräume während der unterrichtsfreien Zeit angewiesen.
 7
 Der Pflichtenkreis der Lehrpersonen wird im Einzelnen durch die Schulgesetzgebung und die darauf beruhenden Regelungen sowie die im Bildungsplan festgesetzten Unterrichtsziele bestimmt.
-114
+116
 
 126.3
 § 407. Pflichten bei Teilzeitbeschäftigung
@@ -6996,7 +7143,7 @@ zu übernehmen.
 Über die Zuteilung entscheidet das Departement für Bildung und Kultur
 auf Antrag des Amtes für Mittelschulen und Hochschulen und nach Rücksprache mit den betroffenen kantonalen Schulen.
 
-115
+117
 
 126.3
 2. Rechte der Lehrpersonen
@@ -7038,7 +7185,7 @@ sofort nach Veröffentlichung des Aufgebotsplakates oder, wenn nur durch
 persönlichen Marschbefehl aufgeboten wird, sofort nach dessen Empfang
 schriftlich zu benachrichtigen.
 
-116
+118
 
 126.3
 3. Altersentlastung
@@ -7079,7 +7226,7 @@ erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektion
 Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
 
-117
+119
 
 126.3
 b. Löhne und Lohnnebenleistungen
@@ -7120,7 +7267,7 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 Die Entschädigung für Lektionen, die das Pensum von 26.5 bzw. 23.5
 Pflichtlektionen übersteigen, beträgt pro Lektion 2/53 bzw. 2/47 des individuellen Lohnes.
 
-118
+120
 
 126.3
 § 431. Beschränkung der Zusatzlektionen
@@ -7156,7 +7303,7 @@ der Rechnungsabteilung der Zweitschule ausbezahlt.
 § 437. Unzulässige Umgehung
 Eine Umgehung dieser Bestimmungen, indem beispielsweise einer hauptamtlichen Lehrperson an der Stammschule zugunsten einer nicht hauptamtlichen Lehrperson kein volles Pensum zugeteilt wird, ist unzulässig.
 
-119
+121
 
 126.3
 2. Lohnnebenleistungen
@@ -7175,13 +7322,13 @@ E. Schlussbestimmungen
 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
 
-120
+122
 
 126.3
 Anhang 1: Lohn
 § 441. Verweisungsnorm
-Anhang 1 regelt die Einreihung der Lehrpersonen an den Mittelschulen (§
-425 GAV).
+Anhang 1 regelt die Einreihung der Lehrpersonen an den Mittelschulen
+(§ 425 GAV).
 § 442. Einreihung der Mittelschullehrpersonen
 1
 Es gelten folgende Anstellungsbedingungen:
@@ -7218,7 +7365,7 @@ d) langjährige Hilfslehrpersonen ohne Lehrberechtigung (früher Wählbarkeit), 
 1
 Stellvertreter oder Stellvertreterinnen werden für Lehrpersonen eingesetzt, die ihren Unterricht vorübergehend nicht erteilen können.
 
-121
+123
 
 126.3
 2
@@ -7249,7 +7396,7 @@ Kantonsschulen (BGS 126.515.824.5);
 c) Verordnung über Reiseentschädigungen an nicht hauptamtliche Lehrer
 mit Unterricht an mehreren Mittelschulen (BGS 126.515.828.6).
 
-122
+124
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7274,7 +7421,7 @@ Anhang 4: Weitere Regelungen
 § 451. Weiter geltende Verordnungen und Regelungen
 Die personalrechtlichen Bestimmungen der Verfügung des Erziehungsdepartementes vom 5. Januar 1995 Dienstauftrag für Lehrkräfte an den Mittelschulen (BGS 414.312) gelten im Sinne von § 4 GAV weiter.
 
-123
+125
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7288,7 +7435,8 @@ B. Anstellungsformen
 § 453. Kategorien von Lehrpersonen
 1
 Der Lehrkörper setzt sich zusammen aus:
-a) Berufsschullehrpersonen und ihnen gleichgestellten Lehrbeauftragten;
+a) Berufsschullehrpersonen, Praxislehrpersonen (mit Werkstatt- und Be1
+rufsschulunterricht) und ihnen gleichgestellten Lehrbeauftragten; )
 b) übrigen Lehrbeauftragten;
 c) Stellvertretern und Stellvertreterinnen.
 2
@@ -7311,7 +7459,14 @@ Gestützt auf Absatz 2 angeordnete Pensenerhöhungen werden wirksam,
 wenn die Lehrpersonen nicht innert 10 Tagen seit Erhalt der schriftlichen
 Mitteilung schriftlich ihren Verzicht auf die Erhöhung des Pensums erklären.
 
-124
+________________
+1
+
+)
+
+126
+
+§ 453 Absatz 1 Buchstabe a Fassung vom 22. April 2008.
 
 126.3
 C. Auflösung des Anstellungverhältnisses
@@ -7353,7 +7508,7 @@ Die Lehrerschaft ist zur Erfüllung ihres Auftrages auch auf eine vertrauensvoll
 Angesichts der vielfältigen Aufgaben, die alle Bereiche der Lehrerpersönlichkeit fordern, sind die Lehrpersonen zur Vorbereitung und Aufarbeitung ihrer Lehrverpflichtungen, zur Fortbildung und zur Reflexion ihrer
 eigenen Lehrtätigkeit auf angemessene Freiräume während der unterrichtsfreien Zeit und auf einen periodischen Bildungsurlaub angewiesen.
 
-125
+127
 
 126.3
 7
@@ -7400,7 +7555,7 @@ ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 § 461. Kompensation des vorhersehbaren Unterrichtsausfalls
 1
 Die Lehrpersonen haben Arbeitsausfälle (Lektionen u.a.), die sie selbst
-verursachen, vorbehältlich anderslautender eidgenössischer oder kanto126
+verursachen, vorbehältlich anderslautender eidgenössischer oder kanto128
 
 126.3
 naler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Der Direktor oder die Direktorin kann Ausnahmen bewilligen. Bei Bedarf kann der
@@ -7433,13 +7588,25 @@ Die Weihnachtsferien sind Teil der unterrichtsfreien Zeit und dauern zwei
 Wochen.
 3
 Das Departement für Bildung und Kultur legt den Zeitpunkt fest.
-§ 464. Pflichtpensum
-Das Pflichtpensum der Lehrpersonen an den Berufsschulen kaufmännischer
-und gewerblich-industrieller Richtung beträgt 26.5 Lektionen zu 45 Minuten pro Woche.
+1
+
+§ 464. )
+Pflichtpensum
+1
+Das Pflichtpensum der Lehrpersonen an den Berufsschulen kaufmännischer und gewerblich-industrieller Richtung beträgt 26.5 Lektionen zu 45
+Minuten pro Woche.
+2
+Eine Lektion Berufsschulunterricht entspricht 1.8 Stunden Praxisunterricht an der Schule für Mode und Gestalten und am ZeitZentrum.
 § 465. Reduktion des Pflichtpensums (§ 55 Abs. 2 BBG)
 Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Kürzung des Lohnes reduzieren.
+________________
+1
 
-127
+)
+
+§ 464 Fassung vom 22. April 2008.
+
+129
 
 126.3
 2. Urlaub
@@ -7487,7 +7654,7 @@ spätestens aber fünf Jahre vor dem Erreichen des Pensionsalters möglich.
 Gesuche um Studienurlaub sind vier Monate vor Urlaubsbeginn auf dem
 Dienstweg dem Direktor oder der Direktorin zuhanden des Departementes
 für Bildung und Kultur einzureichen.
-128
+130
 
 126.3
 2
@@ -7532,7 +7699,7 @@ Der Anspruch auf die Altersentlastung entsteht mit Beginn des Schuljahres, in de
 Der Lehrperson wird auch für die entlasteten Unterrichtslektionen der
 gesetzliche Lohn ausgerichtet.
 
-129
+131
 
 126.3
 § 478. Anstellungsform
@@ -7577,7 +7744,7 @@ die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen A
 2
 Im Einzelfall entscheidet das Departement für Bildung und Kultur.
 
-130
+132
 
 126.3
 § 484. Berechnung der Dienstjahre
@@ -7619,7 +7786,7 @@ Pflichtpensum unterrichten, haben das Pflichtpensum und den Lohn der
 Stammschule. Sie haben zudem Anspruch auf eine Zusatzentschädigung,
 welche anteilmässig der Lohndifferenz zwischen Stammschule und Zweitschule entspricht. Für die Berechnung ist von den Ansätzen pro Jahreslektion an der Stammschule und an der Zweitschule auszugehen.
 
-131
+133
 
 126.3
 § 490. Lohnzahlung
@@ -7651,14 +7818,14 @@ E. Schlussbestimmungen
 2
 § 487 GAV (Zusatzlektionen) tritt am 1. Februar 2005 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
 
-132
+134
 
 126.3
 Anhang 1: Lohn
 § 497. Verweisungsnorm
 
-Anhang 1 regelt die Einreihung der Lehrpersonen an Berufsschulen (§
-482 GAV).
+Anhang 1 regelt die Einreihung der Lehrpersonen an Berufsschulen
+(§ 482 GAV).
 
 a. Entlöhnung der Lehrpersonen an Berufsschulen
 § 498. Einreihung der Berufsschullehrpersonen
@@ -7692,7 +7859,7 @@ Lehrbeauftragte I müssen folgende Anstellungsvoraussetzungen erfüllen:
 a) «Wählbarkeit» gemäss Artikel 30 der eidgenössischen Verordnung
 über die Berufsbildung (BBV) vom 7. November 1979
 b) Zuerkennung der Gleichwertigkeit durch das Bundesamt für Berufsbildung und Technologie (BBT) gemäss Artikel 30 Absatz 2 BBV,
-133
+135
 
 126.3
 c) Erfüllung der fachlichen und pädagogischen Voraussetzungen und
@@ -7728,7 +7895,7 @@ Lehrpersonen an einer kaufmännischen Berufsschule für Bürokommunikationsfäch
 Textverarbeitung, Maschinenschreiben, Korrespondenz (Stenografie) und
 verschiedene Weiterbildungen in der Informatik.
 
-134
+136
 
 126.3
 5
@@ -7770,7 +7937,7 @@ b. Stellvertretungen
 Stellvertreter und Stellvertreterinnen sind Lehrbeauftragte III an Berufsschulen. Ihre Besoldung richtet sich nach der in § 499 GAV erwähnten
 Lohnklasse für Lehrbeauftragte III an Berufsschulen.
 
-135
+137
 
 126.3
 c. Entschädigung für Unterricht an Berufsmittelschulen
@@ -7785,20 +7952,17 @@ Für den Unterricht an einer Berufsmittelschul-Abteilung sind die Lehrpersonen e
 § 502. Versicherter Lohn
 Der Einsatz eines hauptamtlichen Berufsschullehrers an einer Berufsmittelschul-Abteilung hat auf die Höhe des versicherten Lohnes keinen Einfluss.
 
-136
+138
 
 126.3
 Anhang 2: Einzelregelungen
 § 503. Verweisungsnorm
-
-Anhang 2 regelt Lohn und Rechtsstellung einzelner Kategorien von
-Lehrpersonen an Berufsschulen (§ 495 GAV).
+Anhang 2 regelt Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen an Berufsschulen (§ 495 GAV).
 
 a. Lohn und Pflichtpensum der Rektoren und Prorektoren
 an Berufsschulen sowie der EBZ-Leiter und
 Abteilungsleiter an Berufsschulen
 § 504. Rektor-Stellvertreter
-
 An Schulen ohne Prorektor kann auf Antrag des Rektors ein RektorStellvertreter eingesetzt werden.
 § 505. Unterrichtslektionen der Rektoren und Rektorinnen
 Die zu erteilenden Unterrichtslektionen legt der Direktor oder die Direktorin des BBZ innerhalb der nachgenannten Richtwerte fest:
@@ -7823,7 +7987,7 @@ b. Mentorat für neue Lehrpersonen
 Die Rektorate können zur Betreuung neueintretender Lehrpersonen
 Mentorate errichten.
 
-137
+139
 
 126.3
 2
@@ -7860,7 +8024,7 @@ Wenn im Einzelfall der Zweck des Mentorats nach weniger als 40 Stunden Betreuung
 oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 
-138
+140
 
 126.3
 § 514. Entschädigung
@@ -7882,33 +8046,32 @@ werden («kleines Mentorat»).
 Die Entschädigung für kleine Mentorate richtet sich nach den Richtlinien
 des Schweizerischen Instituts für Berufspädagogik.
 
-c. Praxislehrpersonen am ZeitZentrum Grenchen und an
-der Schule für Mode und Gestalten in Olten
-§ 516. Unterrichtserteilung
-Die Praxislehrpersonen erteilen Werkstatt- und Berufsschulunterricht.
-§ 517. Wöchentliche Arbeitszeit
-
-Die wöchentliche Arbeitszeit für Praxislehrpersonen beträgt 38 Stunden
-(ohne Vorbereitung des Unterrichts), verteilt auf viereinhalb Tage.
-§ 518. Ferien und unterrichtsfreie Zeit
-1
-Die Praxislehrpersonen haben pro Schuljahr Anspruch auf acht Wochen
-Ferien.
+c. ...1)
 2
-Über den Einsatz der Praxislehrpersonen während der 4 Wochen, die in
-die unterrichtsfreie Zeit fallen, entscheidet der Rektor oder die Rektorin in
-Absprache mit dem Vorsteher oder der Vorsteherin des Amtes für Berufsbildung und Berufsberatung.
+
+§§ 516. - 518. ... )
 
 Anhang 3: Weitere Regelungen
 § 519. Weiter geltende Verordnungen und Regelungen
+Die personalrechtlichen Bestimmungen der Verordnung Dienstauftrag für
+Lehrkräfte an den Berufsschulen (BGS 416.353.34) gelten gemäss § 4 GAV
+weiter.
 
-Die personalrechtlichen Bestimmungen der Verordnung Dienstauftrag
-für Lehrkräfte an den Berufsschulen (BGS 416.353.34) gelten gemäss § 4
-GAV weiter.
+________________
+1
 
-139
+)
+)
+
+2
+
+Titel c aufgehoben am 22. April 2008.
+§§ 516-518 aufgehoben am 22. April 2008.
+
+141
 
 126.3
+
 Normative Bestimmungen, Besonderer Teil:
 XI. Pädagogische Fachhochschule (NB BT PH)
 A. Allgemeine Bestimmungen
@@ -7935,9 +8098,12 @@ ________________
 
 )
 
-140
+142
 
 Inkrafftreten der Änderungen vom:
 - 6. Dezember 2005 am 1. Juli 2005;
 - 26. September 2006 am 1. Januar 2006;
-- 12. März 2007 am 1. Juli 2006.
+- 12. März 2007 am 1. Juli 2006;
+- 3. Dezember 2007 am 1. September 2007;
+- 22. April 2008 am 1. Dezember 2001 (§ 239) und am 1. Februar 2005 (§ 464,
+Anhang 2/Titel c/§§ 516-518).
