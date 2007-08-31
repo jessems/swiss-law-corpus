@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55588/fr"
+version: "2007-09-01"
+source: "https://www.lexfind.ch/tolv/55590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la faune aquatique
 
 Etat au
 er
-1 janvier 2007
+1 septembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la pêche, du 21 juin 19911);
@@ -669,7 +669,7 @@ péril des espèces d'animaux ou de plantes, ou leur espace vital.
 
 CHAPITRE 4
 Surveillance
-Agents chargés de Art. 41 Ont qualité d'agents chargés de la police de la pêche:
+Agents chargés de Art. 4111) Ont qualité d'agents chargés de la police de la pêche:
 la police de la
 pêche
 a) le chef du service chargé de la conservation de la faune et les gardes-faune
@@ -677,18 +677,24 @@ a) en général
 permanents;
 
 b) les gardes-faune auxiliaires;
-c) les agents de la police cantonale et de la police locale;
+11)
+
 8
 
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+
 923.10
+c) les agents de la police neuchâteloise et les employés chargés de tâches de
+police communale;
 d) les gardes-frontière fédéraux, dans la mesure prévue par la législation
 fédérale.
 b) sur le lac de
 Neuchâtel
 
-Art. 42 Le chef du service chargé de la conservation de la faune, les gardesfaune permanents et les agents de la police cantonale ont en outre qualité
-d'agents chargés de la surveillance de la pêche dans le lac, au sens de l'article
-41 du concordat sur la pêche dans le lac de Neuchâtel11).
+Art. 4212) Le chef du service chargé de la conservation de la faune, les
+gardes-faune permanents et les agents de la police neuchâteloise ont en outre
+qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
+l'article 41 du concordat sur la pêche dans le lac de Neuchâtel13).
 
 Tâches, droits et
 obligations des
@@ -696,14 +702,14 @@ agents
 
 Art. 43 Les agents chargés de la police de la pêche ont les tâches, les droits
 et les obligations des agents de la police de la faune, selon les articles 64 à 70
-de la loi sur la faune sauvage, du 7 février 199512).
+de la loi sur la faune sauvage, du 7 février 199514).
 
 CHAPITRE 5
 Dispositions pénales
 Contraventions
 cantonales
 
-Art. 4413) 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 4415) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la pêche, les infractions à la présente loi et à ses dispositions
 d'exécution sont passibles de l'amende.
 2
@@ -747,6 +753,19 @@ d'exécution est communiquée à l'autorité désignée par le Conseil d'Etat.
 
 Si celle-ci en fait la demande, le dossier doit lui être soumis.
 
+12)
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+RSN 923.520
+14)
+RSN 922.10
+15)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+13)
+
+9
+
+923.10
 CHAPITRE 6
 Exécution
 Dispositions
@@ -754,17 +773,6 @@ d'exécution
 
 Art. 48 1Le Conseil d'Etat désigne les autorités compétentes et arrête les
 dispositions nécessaires à l'exécution de la présente loi.
-11)
-
-RSN 923.520
-RSN 922.10
-13)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-12)
-
-9
-
-923.10
 2
 
 Il pourvoit à l'exécution des prescriptions fédérales en matière de statistique.
@@ -774,16 +782,16 @@ de droit
 
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197914), et par
+la loi sur la procédure et la juridiction administratives, du 27 juin 197916), et par
 la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198315).
+mars 198317).
 
 CHAPITRE 7
 Dispositions finales
 Abrogation du droit Art. 50
 antérieur
 
-La loi cantonale sur la pêche, du 14 mars 197816), est abrogée.
+La loi cantonale sur la pêche, du 14 mars 197818), est abrogée.
 
 Référendum
 
@@ -800,13 +808,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 octobre 1996.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-14)
+16)
 
 RSN 152.130
 RSN 152.100
-16)
+18)
 RLN VI 879
-15)
+17)
 
 10
 
