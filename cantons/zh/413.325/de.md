@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.325"
 title: "Weisungen für die Lehrabschluss- und Zwischenprüfungen"
 lang: "de"
-version: "1990-01-01"
-source: "https://zh.odat.ch/cc/413.325-028.html"
+version: "2007-09-03"
+source: "https://zh.odat.ch/cc/413.325-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22169"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -14,77 +14,77 @@ Weisungen für die Lehrabschluss- und Zwischenprüfungen
 
 (vom 28. November 1989)[^1]
 
-Die Direktion der Volkswirtschaft,
+Die für das Bildungswesen zuständige Direktion,[^2]
 
-gestützt auf § 28 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987[^2],
+gestützt auf § 28 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987[^3],
 
 verfügt:
 
 ###### § 1 Prüfungstermine
 
-Der Lehrling ist verpflichtet, die Lehrabschlussprüfung gegen Ende der Lehrzeit abzulegen. Ist er aus wichtigen Gründen, wie zum Beispiel Krankheit und Unfall, verhindert, so legt er sie unter Vorbehalt von Abs. 2 nach Wegfall des Hinderungsgrundes ab.
+<sup>1</sup> Der Lehrling ist verpflichtet, die Lehrabschlussprüfung gegen Ende der Lehrzeit abzulegen. Ist er aus wichtigen Gründen, wie zum Beispiel Krankheit und Unfall, verhindert, so legt er sie unter Vorbehalt von Abs. 2 nach Wegfall des Hinderungsgrundes ab.
 
-Sofern die Prüfungseinrichtungen nicht mehr zur Verfügung stehen, wird die Durchführung der Prüfung auf die nächste Prüfungsperiode verschoben.
+<sup>2</sup> Sofern die Prüfungseinrichtungen nicht mehr zur Verfügung stehen, wird die Durchführung der Prüfung auf die nächste Prüfungsperiode verschoben.
 
-Die Lehrabschlussprüfung bildet eine Einheit. Die Prüfungen in allen Fächern sind mit Ausnahme der reglementarisch vorgesehenen Teilprüfungen grundsätzlich in der gleichen Prüfungsperiode abzulegen.
+<sup>3</sup> Die Lehrabschlussprüfung bildet eine Einheit. Die Prüfungen in allen Fächern sind mit Ausnahme der reglementarisch vorgesehenen Teilprüfungen grundsätzlich in der gleichen Prüfungsperiode abzulegen.
 
-Die Lehrabschlussprüfungen werden einmal im Jahr durchgeführt. Sie finden in der Regel zwischen April und Juni statt.
+<sup>4</sup> Die Lehrabschlussprüfungen werden einmal im Jahr durchgeführt. Sie finden in der Regel zwischen April und Juni statt.
 
-Bei Verlängerung der Lehrzeit ist das vom Amt für Berufsbildung (Amt) neu genehmigte Lehrzeitende für die Prüfungspflicht massgebend.
+<sup>5</sup> Bei Verlängerung der Lehrzeit ist das vom Amt für Berufsbildung (Amt) neu genehmigte Lehrzeitende für die Prüfungspflicht massgebend.
 
 ###### § 2 Anmeldung zur Prüfung
 
-Die zuständige Prüfungskommission fordert die Lehrbetriebe rechtzeitig zur Anmeldung der prüfungspflichtigen Lehrlinge auf.
+<sup>1</sup> Die zuständige Prüfungskommission fordert die Lehrbetriebe rechtzeitig zur Anmeldung der prüfungspflichtigen Lehrlinge auf.
 
-Die Lehrbetriebe sind verpflichtet, die prüfungspflichtigen Lehrlinge fristgerecht mit dem offiziellen Formular bei der Prüfungskommission anzumelden.
+<sup>2</sup> Die Lehrbetriebe sind verpflichtet, die prüfungspflichtigen Lehrlinge fristgerecht mit dem offiziellen Formular bei der Prüfungskommission anzumelden.
 
-Die Anmeldefristen gelten auch für Personen, welche die Lehrabschlussprüfung nach Art. 41 BBG[^3] ablegen.
+<sup>3</sup> Die Anmeldefristen gelten auch für Personen, welche die Lehrabschlussprüfung nach Art. 41 BBG[^4] ablegen.
 
-Begründete Gesuche um Verschiebung der Lehrabschlussprüfung auf eine spätere Prüfungsperiode oder um Gewährung von Prüfungserleichterungen sind dem Amt rechtzeitig schriftlich einzureichen.
+<sup>4</sup> Begründete Gesuche um Verschiebung der Lehrabschlussprüfung auf eine spätere Prüfungsperiode oder um Gewährung von Prüfungserleichterungen sind dem Amt rechtzeitig schriftlich einzureichen.
 
-Bei verspäteter Prüfungsanmeldung entscheidet die Prüfungskommission nach Rücksprache mit dem Amt über die Zulassung zur Prüfung.
+<sup>5</sup> Bei verspäteter Prüfungsanmeldung entscheidet die Prüfungskommission nach Rücksprache mit dem Amt über die Zulassung zur Prüfung.
 
 ###### § 3 Prüfungsaufgebot
 
-Die Prüfungskommission bietet die Prüfungskandidaten rechtzeitig schriftlich zu den Prüfungen in den einzelnen Fächern auf.
+<sup>1</sup> Die Prüfungskommission bietet die Prüfungskandidaten rechtzeitig schriftlich zu den Prüfungen in den einzelnen Fächern auf.
 
-Die Prüfungsaufgebote sollen Angaben über die Prüfungsfächer, den Prüfungsort, die Prüfungszeit, die Fachexperten (sofern möglich) sowie die zulässigen Hilfsmittel aufweisen. Die Listen über das nötige Material und Werkzeug sind beizulegen.
+<sup>2</sup> Die Prüfungsaufgebote sollen Angaben über die Prüfungsfächer, den Prüfungsort, die Prüfungszeit, die Fachexperten (sofern möglich) sowie die zulässigen Hilfsmittel aufweisen. Die Listen über das nötige Material und Werkzeug sind beizulegen.
 
-Den Lehrbetrieben wird ein Doppel des Prüfungsaufgebotes zugestellt.
+<sup>3</sup> Den Lehrbetrieben wird ein Doppel des Prüfungsaufgebotes zugestellt.
 
-Kandidaten, die nicht zur Prüfung erscheinen, die Prüfung unvollständig ablegen oder von der Prüfung weggewiesen werden, sind dem Amt umgehend zu melden.
+<sup>4</sup> Kandidaten, die nicht zur Prüfung erscheinen, die Prüfung unvollständig ablegen oder von der Prüfung weggewiesen werden, sind dem Amt umgehend zu melden.
 
-Über die zu treffenden Massnahmen entscheidet das Amt.
+<sup>5</sup> Über die zu treffenden Massnahmen entscheidet das Amt.
 
 ###### § 4 Prüfungsinhalt, Teilprüfungen und Erfahrungsnoten
 
-Die Prüfungsreglemente regeln für jeden Beruf die Organisation und die Dauer der Prüfung, den Prüfungsstoff und dessen allfällige Aufteilung in einzelne Gebiete (Teilprüfungen), den Einbezug von Noten der Berufsschule (Erfahrungsnoten) sowie die Beurteilung und Notengebung. Teilprüfungen sind nur zulässig, wenn sie im Prüfungsreglement vorgesehen sind.
+<sup>1</sup> Die Prüfungsreglemente regeln für jeden Beruf die Organisation und die Dauer der Prüfung, den Prüfungsstoff und dessen allfällige Aufteilung in einzelne Gebiete (Teilprüfungen), den Einbezug von Noten der Berufsschule (Erfahrungsnoten) sowie die Beurteilung und Notengebung. Teilprüfungen sind nur zulässig, wenn sie im Prüfungsreglement vorgesehen sind.
 
-Bei nichtbestandener Teilprüfung gelten für die Wiederholung die im Prüfungsreglement festgelegten Vorschriften. Fehlt eine Regelung für die Wiederholung der Teilprüfung, so gelten sinngemäss die Bestimmungen über die Wiederholung der Lehrabschlussprüfung.
+<sup>2</sup> Bei nichtbestandener Teilprüfung gelten für die Wiederholung die im Prüfungsreglement festgelegten Vorschriften. Fehlt eine Regelung für die Wiederholung der Teilprüfung, so gelten sinngemäss die Bestimmungen über die Wiederholung der Lehrabschlussprüfung.
 
-Erfahrungsnoten sind nur zulässig, wenn sie im Prüfungsreglement vorgesehen sind. Fehlt eine Regelung für die Anrechnung der Erfahrungsnoten bei der Prüfungswiederholung, so entscheidet das Amt nach Rücksprache mit der Prüfungskommission über eine allfällige Ersatzprüfung.
+<sup>3</sup> Erfahrungsnoten sind nur zulässig, wenn sie im Prüfungsreglement vorgesehen sind. Fehlt eine Regelung für die Anrechnung der Erfahrungsnoten bei der Prüfungswiederholung, so entscheidet das Amt nach Rücksprache mit der Prüfungskommission über eine allfällige Ersatzprüfung.
 
 ###### § 5 Prüfungsaufgaben und Aufbewahrung der Prüfungsunterlagen
 
-Die Prüfungskommissionen bestimmen die Prüfungsaufgaben gemäss den Prüfungsreglementen. Sie können Berufsverbände, Prüfungsexperten oder andere Fachleute mit der Ausarbeitung der Aufgaben beauftragen. Sofern interkantonal ausgearbeitete Prüfungsaufgaben zur Verfügung stehen, sind in der Regel diese zu verwenden.
+<sup>1</sup> Die Prüfungskommissionen bestimmen die Prüfungsaufgaben gemäss den Prüfungsreglementen. Sie können Berufsverbände, Prüfungsexperten oder andere Fachleute mit der Ausarbeitung der Aufgaben beauftragen. Sofern interkantonal ausgearbeitete Prüfungsaufgaben zur Verfügung stehen, sind in der Regel diese zu verwenden.
 
-Die Prüfungskommissionen sind verpflichtet, die Prüfungsunterlagen, insbesondere Prüfungsaufgaben und Prüfungsarbeiten, grundsätzlich während mindestens eines Jahres aufzubewahren. Über die Aufbewahrung bzw. Aushändigung der Prüfungsarbeiten im Fach Praktische Arbeiten entscheidet die Prüfungskommission, im Streitfall das Amt.
+<sup>2</sup> Die Prüfungskommissionen sind verpflichtet, die Prüfungsunterlagen, insbesondere Prüfungsaufgaben und Prüfungsarbeiten, grundsätzlich während mindestens eines Jahres aufzubewahren. Über die Aufbewahrung bzw. Aushändigung der Prüfungsarbeiten im Fach Praktische Arbeiten entscheidet die Prüfungskommission, im Streitfall das Amt.
 
-Die Prüfungsexperten sind verpflichtet, sämtliche Notizen und Notenhilfsblätter für die Beantwortung von Rückfragen oder Einsprachen ein Jahr aufzubewahren.
+<sup>3</sup> Die Prüfungsexperten sind verpflichtet, sämtliche Notizen und Notenhilfsblätter für die Beantwortung von Rückfragen oder Einsprachen ein Jahr aufzubewahren.
 
 ###### § 6 Prüfungsergebnis
 
-Nach Beendigung aller Prüfungen teilt die Prüfungskommission dem Prüfungskandidaten und dem Lehrbetrieb das Ergebnis der Prüfung sowie die Noten in den einzelnen Fächern so rasch wie möglich schriftlich und mit Rechtsmittelbelehrung mit. Die Prüfungskommission ist nicht verpflichtet, die einzelnen Positionsnoten mitzuteilen.
+<sup>1</sup> Nach Beendigung aller Prüfungen teilt die Prüfungskommission dem Prüfungskandidaten und dem Lehrbetrieb das Ergebnis der Prüfung sowie die Noten in den einzelnen Fächern so rasch wie möglich schriftlich und mit Rechtsmittelbelehrung mit. Die Prüfungskommission ist nicht verpflichtet, die einzelnen Positionsnoten mitzuteilen.
 
-Die Rektoren der Berufsschulen erhalten ein Verzeichnis der Prüfungsergebnisse der an ihrer Schule unterrichteten Lehrlinge.
+<sup>2</sup> Die Rektoren der Berufsschulen erhalten ein Verzeichnis der Prüfungsergebnisse der an ihrer Schule unterrichteten Lehrlinge.
 
-Die Prüfungsresultate der aus anderen Kantonen zugewiesenen Kandidaten sind dem Amt zur Weiterleitung an die zuständigen Kantone zuzustellen.
+<sup>3</sup> Die Prüfungsresultate der aus anderen Kantonen zugewiesenen Kandidaten sind dem Amt zur Weiterleitung an die zuständigen Kantone zuzustellen.
 
 ###### § 7 Fähigkeitszeugnis
 
-Wer die Lehrabschlussprüfung bestanden und die Lehre vertragsgemäss beendet hat, erhält das eidgenössische Fähigkeitszeugnis sowie den Notenausweis.
+<sup>1</sup> Wer die Lehrabschlussprüfung bestanden und die Lehre vertragsgemäss beendet hat, erhält das eidgenössische Fähigkeitszeugnis sowie den Notenausweis.
 
-Bei zugewiesenen Prüfungskandidaten ist der Lehrortkanton für die Ausstellung des Fähigkeitszeugnisses zuständig.
+<sup>2</sup> Bei zugewiesenen Prüfungskandidaten ist der Lehrortkanton für die Ausstellung des Fähigkeitszeugnisses zuständig.
 
 ###### § 8 Nichtbestandene Prüfung
 
@@ -92,19 +92,19 @@ Bei einer nichtbestandenen Lehrabschlussprüfung oder Teilprüfung enthält das 
 
 ###### § 9 Einsichtnahme in die Prüfungsakten
 
-Die Vertragsparteien sind berechtigt, in die Prüfungsakten Einsicht zu nehmen.
+<sup>1</sup> Die Vertragsparteien sind berechtigt, in die Prüfungsakten Einsicht zu nehmen.
 
-Die Prüfungskommission legt Ort und Zeitpunkt für die Einsichtnahme fest.
+<sup>2</sup> Die Prüfungskommission legt Ort und Zeitpunkt für die Einsichtnahme fest.
 
-Bei einer nichtbestandenen Lehrabschlussprüfung in den gewerblichen und industriellen Berufen erfolgt die Einsichtnahme in der Regel beim Amt (Berufsinspektor), in den kaufmännischen Berufen bei den Kreiskommissionen (Berufsschulen).
+<sup>3</sup> Bei einer nichtbestandenen Lehrabschlussprüfung in den gewerblichen und industriellen Berufen erfolgt die Einsichtnahme in der Regel beim Amt (Berufsinspektor), in den kaufmännischen Berufen bei den Kreiskommissionen (Berufsschulen).
 
 ###### § 10 Einsprache
 
-Die Vertragsparteien können gegen die Entscheide der Prüfungskommission innert 20 Tagen seit Mitteilung des Prüfungsergebnisses schriftlich bei der Prüfungskommission Einsprache erheben. Die Einsprache muss einen bestimmten Antrag und dessen Begründung enthalten.
+<sup>1</sup> Die Vertragsparteien können gegen die Entscheide der Prüfungskommission innert 20 Tagen seit Mitteilung des Prüfungsergebnisses schriftlich bei der Prüfungskommission Einsprache erheben. Die Einsprache muss einen bestimmten Antrag und dessen Begründung enthalten.
 
-Die Prüfungskommission oder ein von ihr eingesetzter Ausschuss nimmt raschmöglichst alle erforderlichen Abklärungen vor. In der Regel werden die Einsprecher angehört. Der Einspracheentscheid der Prüfungskommission umfasst die Darstellung des Sachverhalts, Erwägungen und Entscheid mit Rechtsmittelbelehrung.
+<sup>2</sup> Die Prüfungskommission oder ein von ihr eingesetzter Ausschuss nimmt raschmöglichst alle erforderlichen Abklärungen vor. In der Regel werden die Einsprecher angehört. Der Einspracheentscheid der Prüfungskommission umfasst die Darstellung des Sachverhalts, Erwägungen und Entscheid mit Rechtsmittelbelehrung.
 
-Der Entscheid ist dem Einsprecher, den beteiligten Prüfungsexperten, dem Amt und, wenn Kosten auferlegt werden, dem Rechnungssekretariat der Volkswirtschaftsdirektion zuzustellen; die Mitteilung an den Einsprecher erfolgt eingeschrieben.
+<sup>3</sup> Der Entscheid ist dem Einsprecher, den beteiligten Prüfungsexperten, dem Amt und, wenn Kosten auferlegt werden, dem Rechnungssekretariat der Volkswirtschaftsdirektion zuzustellen; die Mitteilung an den Einsprecher erfolgt eingeschrieben.
 
 ###### § 11 Zustellungen durch die Prüfungskommission
 
@@ -134,25 +134,19 @@ Die Prüfungskommission, mit Ausnahme der Prüfungskommission für das Fach Allg
 
 ###### § 12 Zwischenprüfungen
 
-Wird die Durchführung der Zwischenprüfungen einem Berufsverband übertragen, so hat dieser dem Amt mindestens einen Monat vor Beginn der Prüfungen detaillierte Programme und Kostenvoranschläge zur Genehmigung einzureichen. Spätestens sechs Wochen nach Abschluss der Prüfungen sind dem Amt die Abrechnung mit den erforderlichen Belegen sowie das Verzeichnis mit den Prüfungsexperten und den geprüften Lehrlingen zuzustellen.
+<sup>1</sup> Wird die Durchführung der Zwischenprüfungen einem Berufsverband übertragen, so hat dieser dem Amt mindestens einen Monat vor Beginn der Prüfungen detaillierte Programme und Kostenvoranschläge zur Genehmigung einzureichen. Spätestens sechs Wochen nach Abschluss der Prüfungen sind dem Amt die Abrechnung mit den erforderlichen Belegen sowie das Verzeichnis mit den Prüfungsexperten und den geprüften Lehrlingen zuzustellen.
 
-Werden diese Vorschriften missachtet, so kann der Staatsbeitrag gekürzt oder verweigert werden.
+<sup>2</sup> Werden diese Vorschriften missachtet, so kann der Staatsbeitrag gekürzt oder verweigert werden.
 
-Die Kosten der vom Amt angeordneten Zwischenprüfungen trägt der Staat.
+<sup>3</sup> Die Kosten der vom Amt angeordneten Zwischenprüfungen trägt der Staat.
 
-Wird eine Zwischenprüfung auf Verlangen der Vertragsparteien durch das Amt angeordnet, so ist ihnen in der Regel ein Teil der Kosten in Rechnung zu stellen.
+<sup>4</sup> Wird eine Zwischenprüfung auf Verlangen der Vertragsparteien durch das Amt angeordnet, so ist ihnen in der Regel ein Teil der Kosten in Rechnung zu stellen.
 
 ###### § 13 Anwendbarkeit bei Übertragung der Prüfungen an Berufsverbände
 
 Ist die Durchführung der Prüfungen an Berufsverbände übertragen worden, insbesondere bei den kaufmännischen Lehrabschlussprüfungen, so sind diese Weisungen ergänzend zum Reglement des Verbandes anwendbar.
 
-###### § 14 Versicherungsschutz
-
-Für Prüfungsexperten, Mitglieder der Prüfungskommissionen sowie für beauftragte Personen besteht eine Kollektivversicherung des Kantons gegen Unfälle während Lehrabschluss- und Zwischenprüfungen.
-
-Für Prüfungskandidaten hat diese Versicherung nur soweit Gültigkeit, als sie nicht bereits anderweitig versichert sind.
-
-Die Meldung von Sach- und Personenschäden hat durch die Geschädigten unverzüglich, spätestens jedoch am nächstfolgenden Werktag, an das Amt zu erfolgen.
+###### § 14[^5]
 
 ###### § 15 Inkrafttreten
 
@@ -163,5 +157,7 @@ Diese Weisungen treten am 1. Januar 1990 in Kraft.
 Lehrlinge mit Lehrbeginn im Frühjahr und Lehrzeitende zwischen dem 1. Januar und 30. Juni sind im Frühjahr, diejenigen mit Lehrzeitende zwischen dem 1. Juli und dem 31. Dezember im Herbst prüfungspflichtig.
 
 [^1]: OS 52, 208.
-[^2]: 413.31.
-[^3]: SR 412.10.
+[^2]: Fassung gemäss Vfg. der Bildungsdirektion vom 3. September 2007 (OS 62, 403). In Kraft seit 3. September 2007.
+[^3]: LS 413.31.
+[^4]: SR 412.10.
+[^5]: Aufgehoben durch Vfg. der Bildungsdirektion vom 3. September 2007 (OS 62, 403). In Kraft seit 3. September 2007.
