@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2007-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070803/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070803-de-pdf-a.pdf"
+version: "2007-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20070904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20070904-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 3. August 2007)
+vom 2. Oktober 2000 (Stand am 4. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -77,16 +77,16 @@ der natürlichen und juristischen Personen, Gruppen und Organisationen nach Anha
 
 Gruppen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
-3 Das
+3 Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen für Demokratisie-
 
-Staatssekretariat für Wirtschaft (seco) kann Zahlungen für Demokratisierungsprojekte oder humanitäre Massnahmen von den Bestimmungen der Absätze 1
+rungsprojekte oder humanitäre Massnahmen von den Bestimmungen der Absätze 1
 und 2 ausnehmen.
+4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des Eidgenössi-
 
-4 Das seco kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen
-
-Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze
-schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise
-bewilligen.
+schen Departements für auswärtige Angelegenheiten und des Eidgenössischen
+Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter
+Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum
+Schutze schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise bewilligen.
 Art. 4
 
 Meldepflicht
@@ -94,11 +94,11 @@ Meldepflicht
 1 Personen und Institutionen, die Gelder halten oder verwalten, von denen anzuneh-
 
 men ist, dass sie unter die Sperre nach Artikel 3 Absatz 1 fallen, müssen diese dem
-seco unverzüglich melden.
+SECO unverzüglich melden.
 2 Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben,
 
 von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1
-fallen, müssen diese dem seco unverzüglich melden.14
+fallen, müssen diese dem SECO unverzüglich melden.14
 3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
@@ -141,7 +141,7 @@ Art. 4b19
 
 Vollzug der Sperrung wirtschaftlicher Ressourcen
 
-Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
 wirtschaftlicher Ressourcen notwendigen Massnahmen, z. B. die Anmerkung einer
 Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 5
@@ -198,7 +198,7 @@ Art. 5a23
 
 Kontrolle
 
-1 Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
 Art. 624
@@ -211,7 +211,7 @@ kel 9 des Embargogesetzes bestraft.
 2 Wer gegen Artikel 4 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
 
 bargogesetzes bestraft.
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
@@ -290,11 +290,13 @@ kyrillischer Schrift).
 6
 
 Fassung gemäss Ziff. I der V des EVD vom 26. Juni 2007 (AS 2007 3261). Siehe auch
-die Änd. vom 2. Aug. 2007 (AS 2007 3787). Der aktualisierte Anhang 2 wird alle sechs
-Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003
-Bern, erhältlich. Anhang 2 und seine Änderungen sind auch im Internet über folgende
-Adresse abrufbar: http://www.seco.admin.ch, Zugriff via: Aussenwirtschaft, Sanktionen/
-Embargos, Sanktionsmassnahmen. Verbindlich ist die gedruckte Fassung.
+die Änd. vom 2. Aug. 2007 (AS 2007 3787) und 24. Aug. 2007 (AS 2007 4139). Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige
+Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen
+sind beim Staatssekretariat für Wirtschaft (SECO), Ressort Exportkontrollpolitik und
+Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Anhang 2 und seine Änderungen
+sind auch im Internet über folgende Adresse abrufbar: http://www.seco.admin.ch, Zugriff
+via: Aussenwirtschaft, Sanktionen/ Embargos, Sanktionsmassnahmen. Verbindlich ist die
+gedruckte Fassung.
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
