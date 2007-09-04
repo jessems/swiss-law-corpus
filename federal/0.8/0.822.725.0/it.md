@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convenzione n. 150 del 26 giugno 1978 concernente l'amministrazione del lavoro: ruolo, funzioni e organizzazione"
 lang: "it"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20050216/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20050216-it-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 dicembre 19802
 Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981
 Entrata in vigore per la Svizzera il 3 marzo 1982
 
-(Stato 19 aprile 2005)
+(Stato 17 agosto 2007)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
@@ -268,7 +268,7 @@ Amministrazione del lavoro: ruolo, funzione e organizzazione
 
 0.822.725.0
 
-Campo d'applicazione il 16 febbraio 2005
+Campo d'applicazione il 17 agosto 20088
 Stati partecipanti
 
 Ratifica
@@ -279,12 +279,14 @@ Albania
 Algeria
 Antigua e Barbuda
 Argentina
+Armenia
 Australiaa
 Belarus
 Belize
 Benin
 Burkina Faso
 Cambogia
+Ceca, Repubblica
 Cina
 Hong Kongb c
 Macaod
@@ -296,6 +298,7 @@ Costa Rica
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Egitto
 El Salvador
 Finlandia
@@ -305,29 +308,19 @@ Ghana
 Giamaica
 Giordania
 Grecia
-Guinea
-Guyana
-Iraq
-Israele
-Italia
-Kirghizistan
-Lesotho
-Lettonia
-Liberia
-Lussemburgo
-Malawi
-Maurizio
 
 24 luglio
 26 gennaio
 16 settembre
 20 febbraio
+18 maggio
 10 settembre
 15 settembre
 6 marzo
 11 giugno
 3 aprile
 23 agosto
+9 ottobre
 7 marzo
 6 giugno
 7 marzo
@@ -339,6 +332,7 @@ Maurizio
 29 dicembre
 5 giugno
 26 luglio
+15 giugno
 5 dicembre
 2 febbraio
 25 febbraio
@@ -348,18 +342,8 @@ Maurizio
 4 giugno
 10 luglio
 31 luglio
-8 giugno
-10 gennaio
-10 luglio
-7 dicembre
-28 febbraio
-22 dicembre
-14 giugno
-8 marzo
-2 giugno
-21 marzo
-19 novembre
-5 aprile
+
+8
 
 Entrata in vigore
 
@@ -367,12 +351,14 @@ Entrata in vigore
 1984
 2002
 2004
+2005
 1985
 1993
 2000
 2001
 1980
 1999
+2000
 2002
 1997
 2003
@@ -384,6 +370,7 @@ Entrata in vigore
 1980
 1981
 2004
+1999
 1991
 2001
 1980
@@ -393,29 +380,19 @@ Entrata in vigore
 1984
 2003
 1985
-1982
-1983 S
-1980
-1979
-1985
-2003
-2001
-1993
-2003
-2001
-1999
-2004
 
 24 luglio
 26 gennaio
 16 settembre
 20 febbraio
+18 maggio
 10 settembre
 15 settembre
 6 marzo
 11 giugno
 3 aprile
 23 agosto
+9 ottobre
 7 marzo
 1° luglio
 7 marzo
@@ -427,6 +404,7 @@ Entrata in vigore
 29 dicembre
 5 giugno
 26 luglio
+15 giugno
 5 dicembre
 2 febbraio
 25 febbraio
@@ -436,29 +414,19 @@ Entrata in vigore
 4 giugno
 10 luglio
 31 luglio
-8 giugno
-10 gennaio
-10 luglio
-7 dicembre
-28 febbraio
-22 dicembre
-14 giugno
-8 marzo
-2 giugno
-21 marzo
-19 novembre
-5 aprile
 
 2003
 1985
 2003
 2005
+2006
 1986
 1994
 2001
 2002
 1981
 2000
+2001
 2003
 1997
 2003
@@ -470,6 +438,7 @@ Entrata in vigore
 1981
 1982
 2005
+2000
 1992
 2002
 1981
@@ -479,18 +448,10 @@ Entrata in vigore
 1985
 2004
 1986
-1983
-1983
-1981
-1980
-1986
-2004
-2002
-1994
-2004
-2002
-2000
-2005
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 7
 
 0.822.725.0
@@ -503,18 +464,31 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guinea
+Guyana
+Iraq
+Israele
+Italia
+Kirghizistan
+Lesotho
+Lettonia
+Libano
+Liberia
+Lussemburgo
+Malawi
+Maurizio
 Messico
+Moldova
 Namibia
 Norvegia
 Paesi Bassi
-Portogallo*
-Regno Unito*
+Portogallo
+Regno Unito
 Gibilterra
 Guernesey
 Isola di Man
 Sant'Elena
-Repubblica Ceca
-Repubblica Dominicana
+Rep. Centrafricana
 Russia
 San Marino
 Seicelle
@@ -523,14 +497,27 @@ Stati Uniti
 Suriname
 Svezia
 Svizzera
+Trinidad e Tobago
 Tunisia
 Ucraina
 Uruguay
 Venezuela
-Zambia
-Zimbabwe
 
+8 giugno
+10 gennaio
+10 luglio
+7 dicembre
+28 febbraio
+22 dicembre
+14 giugno
+8 marzo
+4 aprile
+2 giugno
+21 marzo
+19 novembre
+5 aprile
 10 febbraio
+10 novembre
 28 giugno
 19 marzo
 8 agosto
@@ -540,8 +527,7 @@ Zimbabwe
 12 maggio
 12 maggio
 11 agosto
-9 ottobre
-15 giugno
+5 giugno
 2 luglio
 19 aprile
 23 novembre
@@ -550,26 +536,31 @@ Zimbabwe
 29 settembre
 11 giugno
 3 marzo
+17 agosto
 23 maggio
 10 novembre
 19 giugno
 17 agosto
-19 agosto
-27 agosto
-
-*
-
-a
-b
-c
-
-d
 
 8
 
 Entrata in vigore
 
 1982
+1983 S
+1980
+1979
+1985
+2003
+2001
+1993
+2005
+2003
+2001
+1999
+2004
+1982
+2006
 1996
 1980
 1980
@@ -579,8 +570,7 @@ Entrata in vigore
 1981
 1981
 1980
-2000
-1999
+2006
 1998
 1988
 1999
@@ -589,14 +579,27 @@ Entrata in vigore
 1981
 1979
 1981
+2007
 1988
 2004
 1989
 1983
-1980
-1998
 
+8 giugno
+10 gennaio
+10 luglio
+7 dicembre
+28 febbraio
+22 dicembre
+14 giugno
+8 marzo
+4 aprile
+2 giugno
+21 marzo
+19 novembre
+5 aprile
 10 febbraio
+10 novembre
 28 giugno
 19 marzo
 8 agosto
@@ -606,8 +609,7 @@ Entrata in vigore
 12 maggio
 12 maggio
 11 agosto
-9 ottobre
-15 giugno
+5 giugno
 2 luglio
 19 aprile
 23 novembre
@@ -616,14 +618,27 @@ Entrata in vigore
 29 settembre
 11 ottobre
 3 marzo
+17 agosto
 23 maggio
 10 novembre
 19 giugno
 17 agosto
-19 agosto
-27 agosto
 
 1983
+1983
+1981
+1980
+1986
+2004
+2002
+1994
+2006
+2004
+2002
+2000
+2005
+1983
+2007
 1997
 1981
 1981
@@ -633,8 +648,7 @@ Entrata in vigore
 1981
 1981
 1980
-2001
-2000
+2007
 1999
 1989
 2000
@@ -643,20 +657,47 @@ Entrata in vigore
 1982
 1980
 1982
+2008
 1989
 2005
 1990
 1984
+
+Amministrazione del lavoro: ruolo, funzione e organizzazione
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+19 agosto
+27 agosto
+
+a
+b
+c
+
+d
+
+0.822.725.0
+
+Entrata in vigore
+
+1980
+1998
+
+19 agosto
+27 agosto
+
 1981
 1999
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione internazionale del lavoro:
-http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non si applica all’Isola Norfolk.
-Applicabile con modifica
+La Conv. non vale per l'Isola Norfolk.
+Applicable con modifica.
 Dal 30 mar. 1981 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
@@ -666,3 +707,11 @@ Dal 13 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 7 mar. 2003, la Conv. è applicabile anche alla RAS Macao dal
 7 mar. 2003.
+
+9
+
+0.822.725.0
+
+10
+
+Tutela dei lavoratori
