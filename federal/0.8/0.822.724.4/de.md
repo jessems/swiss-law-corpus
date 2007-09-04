@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20050629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20050629-de-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 6. September 2005)
+(Stand am 5. September 2007)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -206,19 +206,21 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 29. Juni 2005
+Geltungsbereich am 5. September 20077
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
 Algerien
+Antigua und Barbuda
 Argentinien
+Armenien
 Aserbaidschan
 Australien*
 Bahamas
@@ -228,6 +230,7 @@ Belarus
 Belgien
 Belize
 Benin
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
@@ -238,7 +241,7 @@ China
 Hongkong* a
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Deutschland
 Dominica
@@ -251,12 +254,6 @@ Fidschi
 Finnland
 Frankreich
 Französisch Guyanab
-Französisch Polynesienb
-Guadeloupeb
-Martiniqueb
-Neukaledonienb
-Réunionb
-St. Pierre und Miquelonb
 
 25. März
 1982
@@ -264,8 +261,11 @@ St. Pierre und Miquelonb
 1999
 12. Juli
 1993
+16. September 2002
 13. April
 1987
+29. April
+2005
 12. August
 1993
 11. Juni
@@ -283,6 +283,8 @@ St. Pierre und Miquelonb
 2000
 11. Juni
 2001
+11. Juli
+2006
 5. Juni
 1997
 27. September 1994
@@ -325,18 +327,6 @@ St. Pierre und Miquelonb
 1982
 8. Juni
 1982
-9. Mai
-1986
-8. Juni
-1982
-8. Juni
-1982
-9. Mai
-1986
-8. Juni
-1982
-8. Juni
-1982
 
 25. März
 1983
@@ -344,8 +334,11 @@ St. Pierre und Miquelonb
 2000
 12. Juli
 1994
+16. September 2003
 13. April
 1988
+29. April
+2006
 12. August
 1994
 11. Juni
@@ -363,6 +356,8 @@ St. Pierre und Miquelonb
 2001
 11. Juni
 2002
+11. Juli
+2007
 5. Juni
 1998
 27. September 1995
@@ -405,25 +400,18 @@ St. Pierre und Miquelonb
 1983
 8. Juni
 1983
-9. Mai
-1986
-8. Juni
-1983
-8. Juni
-1983
-9. Mai
-1986
-8. Juni
-1983
-8. Juni
-1983
+
+7
 
 6
 
-Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.822.724.4
+
+Dreigliedrige Beratungen zur Förderung der Durchführung
+internationaler Arbeitsnormen
 
 Vertragsstaaten
 
@@ -431,8 +419,14 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Französisch Polynesienb
+Guadeloupeb
+Martiniqueb
+Neukaledonienb
+Réunionb
+St. Pierre und Miquelonb
 Gabun
 Grenada
 Griechenland
@@ -467,16 +461,22 @@ Mauritius
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Namibia
-Nepal
-Neuseeland*
-Nicaragua
-Niederlande
-Aruba
-Nigeria
-Norwegen
 
+9. Mai
+1986
+8. Juni
+1982
+8. Juni
+1982
+9. Mai
+1986
+8. Juni
+1982
+8. Juni
+1982
 6. Dezember 1988
 25. Oktober
 1994
@@ -538,24 +538,24 @@ Norwegen
 1996
 10. August
 1998
+3. Juni
+2006 N
 23. Dezember 1996
 3. Januar
 1995
-21. März
-1995
-5. Juni
-1987
-1. Oktober
-1981
-27. Juli
-1978
-6. August
-1986
-3. Mai
-1994
-9. August
-1977
 
+9. Mai
+1986
+8. Juni
+1983
+8. Juni
+1983
+9. Mai
+1986
+8. Juni
+1983
+8. Juni
+1983
 6. Dezember 1989
 25. Oktober
 1995
@@ -617,23 +617,11 @@ Norwegen
 1997
 10. August
 1999
+3. Juni
+2006
 23. Dezember 1997
 3. Januar
 1996
-21. März
-1996
-5. Juni
-1988
-1. Oktober
-1982
-27. Juli
-1979
-6. August
-1986
-3. Mai
-1995
-9. August
-1978
 7
 
 0.822.724.4
@@ -646,8 +634,15 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nepal
+Neuseeland*
+Nicaragua
+Niederlande
+Aruba
+Nigeria
+Norwegen
 Österreich
 Pakistan
 Peru
@@ -661,7 +656,8 @@ São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
+Seychellen
 Sierra Leone
 Simbabwe
 Slowakei
@@ -684,14 +680,21 @@ Ungarn
 Uruguay
 Venezuela
 Vereinigte Staaten
-Amerikanische Jungferninselnb
-Amerikanisch-Samoab
-Commonwealth der Nördlichen
-Marianenb
-Guamb
-Pazifik-Inseln unter amerikanischer Verwaltungb
-Puerto Ricob
 
+21. März
+1995
+5. Juni
+1987
+1. Oktober
+1981
+27. Juli
+1978
+6. August
+1986
+3. Mai
+1994
+9. August
+1977
 2. März
 1979
 25. Oktober
@@ -715,6 +718,8 @@ Puerto Ricob
 2000
 19. November 2004
 13. Mai
+2005
+28. Oktober
 2005
 21. Januar
 1985
@@ -757,11 +762,21 @@ Puerto Ricob
 1983
 15. Juni
 1988
-28. Februar
-1989
-28. Februar
-1989
 
+21. März
+1996
+5. Juni
+1988
+1. Oktober
+1982
+27. Juli
+1979
+6. August
+1986
+3. Mai
+1995
+9. August
+1978
 2. März
 1980
 25. Oktober
@@ -785,6 +800,8 @@ Puerto Ricob
 2001
 19. November 2005
 13. Mai
+2006
+28. Oktober
 2006
 21. Januar
 1986
@@ -827,34 +844,6 @@ Puerto Ricob
 1984
 15. Juni
 1989
-15. Juni
-1989
-15. Juni
-1989
-
-28. Februar
-28. Februar
-
-1989
-1989
-
-15. Juni
-15. Juni
-
-1989
-1989
-
-28. Februar
-28. Februar
-
-1989
-1989
-
-15. Juni
-15. Juni
-
-1989
-1989
 
 8
 
@@ -869,26 +858,70 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
+Amerikanische Jungferninselnb
+Amerikanisch-Samoab
+Commonwealth der Nördlichen
+Marianenb
+Guamb
+Pazifik-Inseln unter amerikanischer Verwaltungb
+Puerto Ricob
 Vereinigtes Königreich
+Zentralafrikanische Republik
 Zypern
 
+28. Februar
+28. Februar
+
+1989
+1989
+
+15. Juni
+15. Juni
+
+1989
+1989
+
+28. Februar
+28. Februar
+
+1989
+1989
+
+15. Juni
+15. Juni
+
+1989
+1989
+
+28. Februar
+28. Februar
 15. Februar
+5. Juni
 28. Juni
+
+1989
+1989
+1977
+2006
+1977
+
+15. Juni
+15. Juni
+16. Mai
+5. Juni
+28. Juni
+
+1989
+1989
+1978
+2007
+1978
 
 *
 a
 b
 
-In-Kraft-Treten
-
-1977
-1977
-
-16. Mai
-28. Juni
-
-1978
-1978
+Inkrafttreten
 
 Vorbehalte und Erklärungen siehe hiernach.
 Anwendung mit Änderungen.
@@ -902,11 +935,9 @@ Dänemark erklärt, dass das Abkommen auf die Färöerinsel und Grönland nicht
 anwendbar ist.
 Hongkong
 In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
-Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs
-Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf
-der Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
-Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in
-geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
+Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
+Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
+Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
 Neuseeland
 Neuseeland erklärt, dass das Abkommen auf Tokelau nicht anwendbar ist.
 
