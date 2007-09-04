@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20060517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20060517-fr-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20070905-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 2 août 2006)
+(Etat le 9 octobre 2007)
 
 Art. 1
 
@@ -761,14 +761,17 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Champ d'application le 17 mai 20065
+Champ d'application le 9 octobre 20075
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
+Albanie
 Algérie
 Allemagne
 Antigua et Barbuda
@@ -782,6 +785,7 @@ Bahamas
 Bahreïn
 Bangladesh
 Barbade
+Bélarus
 Belgique
 Belize
 Bénin
@@ -793,23 +797,20 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
-Communauté européenne
-CE/UE/CEE /
 Chili
 Chine*
 Hong Kong a
 Macao
 Chypre
 Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 17 juin
 13 mars
+25 mai
 31 mai
 28 décembre
 19 juillet
@@ -823,6 +824,7 @@ Congo (Kinshasa)
 13 mars
 27 novembre
 20 juillet
+13 mars
 7 août
 9 janvier
 21 juin
@@ -834,12 +836,26 @@ Congo (Kinshasa)
 28 avril
 12 décembre
 18 octobre
+31 janvier
 25 juin
 16 mars
 31 juillet
+14 janvier
+22 avril
+6 juin
+22 avril
+2 juin
+5 août
+
+5
+
+12
+
+Entrée en vigueur
 
 2004 A
 2001 A
+2006 A
 2000
 1993
 1993 A
@@ -853,6 +869,7 @@ Congo (Kinshasa)
 2001
 2000
 1994
+2007
 1997
 1998 A
 2000
@@ -864,12 +881,20 @@ Congo (Kinshasa)
 1999
 1995
 2001
+2007 A
 1996
 1994
 2001 A
+1994
+2003 A
+1997
+2003 A
+2003
+1997
 
 15 septembre
 11 juin
+23 août
 29 août
 14 juin
 14 juin
@@ -883,6 +908,7 @@ Congo (Kinshasa)
 11 juin
 25 février
 18 octobre
+11 juin
 5 novembre
 9 avril
 19 septembre
@@ -894,12 +920,20 @@ Congo (Kinshasa)
 27 juillet
 11 mars
 16 janvier
+1er mai
 23 septembre
 14 juin
 29 octobre
+14 juin
+21 juillet
+1er juillet
+21 juillet
+31 août
+3 novembre
 
 2004
 2001
+2006
 2000
 1994
 1994
@@ -913,6 +947,7 @@ Congo (Kinshasa)
 2001
 2001
 1994
+2007
 1997
 1998
 2000
@@ -924,62 +959,19 @@ Congo (Kinshasa)
 1999
 1996
 2002
+2007
 1996
 1994
 2001
-
-20 novembre
-14 janvier
-22 avril
-6 juin
-22 avril
-2 juin
-5 août
-2 décembre
-19 octobre
-30 novembre
-
-1995
-1994
-2003 A
-1997
-2003 A
-2003
-1997
-2002 A
-2001 A
-1994 A
-
-18 février
-14 juin
-21 juillet
-1er juillet
-21 juillet
-31 août
-3 novembre
-2 mars
-17 janvier
-28 février
-
-1996
 1994
 2003
 1997
 2003
 2003
 1997
-2003
-2002
-1995
 
-5
-
-12
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.814.021.2
 
@@ -987,14 +979,15 @@ Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal 
 
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Communauté européenne
+CE/UE/CEE /
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
-Croatie
+Côte d'Ivoire
 Cuba
 Danemark*
 Djibouti
@@ -1017,6 +1010,7 @@ Grèce
 Grenade
 Guatemala
 Guinée-Bissau
+Guinée équatoriale
 Guyana
 Haïti
 Honduras
@@ -1028,18 +1022,20 @@ Inde
 Indonésie
 Iran
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+20 novembre
+2 décembre
+19 octobre
+30 novembre
 17 juin
 2 décembre
 11 novembre
 8 octobre
-11 février
 19 octobre
 21 décembre
 30 juillet
@@ -1062,6 +1058,7 @@ Jordanie
 20 mai
 21 janvier
 12 novembre
+11 juillet
 23 juillet
 29 mars
 24 janvier
@@ -1073,27 +1070,24 @@ Jordanie
 10 décembre
 4 août
 16 avril
-15 mars
-5 avril
-4 janvier
-6 novembre
-20 décembre
-30 juin
 
 Entrée en vigueur
 
+1995
+2002 A
+2001 A
+1994 A
 1999 A
 1994
 1998
 2003
-1997
 1998
 1993
 1999 A
 2006 A
 1994
 2000 A
-2005
+2005 A
 1993 A
 2005 A
 1995
@@ -1109,7 +1103,8 @@ Entrée en vigueur
 1999 A
 2002 A
 2002 A
-1999 A
+2007 A
+1999
 2000 A
 2002
 1994 A
@@ -1120,18 +1115,15 @@ Entrée en vigueur
 1998 A
 1997
 1996
-1994
-1995
-1995
-1997
-1994
-1995
 
+18 février
+2 mars
+17 janvier
+28 février
 15 septembre
 2 mars
 9 février
 6 janvier
-12 mai
 17 janvier
 14 juin
 28 octobre
@@ -1154,6 +1146,7 @@ Entrée en vigueur
 18 août
 21 avril
 10 février
+9 octobre
 21 octobre
 27 juin
 24 avril
@@ -1165,18 +1158,15 @@ Entrée en vigueur
 10 mars
 2 novembre
 15 juillet
-14 juin
-4 juillet
-4 avril
-4 février
-20 mars
-28 septembre
 
+1996
+2003
+2002
+1995
 1999
 1995
 1999
 2004
-1997
 1999
 1994
 1999
@@ -1199,6 +1189,7 @@ Entrée en vigueur
 1999
 2002
 2003
+2007
 1999
 2000
 2002
@@ -1210,12 +1201,6 @@ Entrée en vigueur
 1999
 1997
 1996
-1994
-1995
-1995
-1998
-1995
-1995
 13
 
 0.814.021.2
@@ -1226,11 +1211,20 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
 Kenya
 Kirghizistan
 Kiribati
 Koweït
+Laos
 Lettonie
 Liban
 Libéria
@@ -1253,6 +1247,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Nauru
@@ -1262,21 +1257,18 @@ Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande
-Tokelau
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas*
 
+15 mars
+5 avril
+4 janvier
+6 novembre
+20 décembre
+30 juin
 27 septembre
 13 mai
 9 août
 22 juillet
+28 juin
 2 novembre
 31 juillet
 15 janvier
@@ -1299,6 +1291,7 @@ Pays-Bas*
 25 juin
 15 juin
 mars
+23 octobre
 9 septembre
 28 juillet
 10 septembre
@@ -1308,25 +1301,22 @@ mars
 22 décembre
 3 septembre
 4 juin
-4 juin
-5 août
-22 novembre
-10 juin
-17 février
-29 mai
-4 octobre
-7 octobre
-27 avril
-25 avril
 
 14
 
 Entrée en vigueur
 
 1994
+1995
+1995
+1997
+1994
+1995
+1994
 2003
 2004 A
 1994 A
+2006 A
 1998 A
 2000 A
 1996 A
@@ -1340,7 +1330,7 @@ Entrée en vigueur
 1994
 2001
 2003
-2003 A
+2003
 1995 A
 1993
 2005
@@ -1349,6 +1339,7 @@ Entrée en vigueur
 2001 A
 1999
 1996 A
+2006 S
 1994 A
 2003
 2004 A
@@ -1358,21 +1349,18 @@ Entrée en vigueur
 2003 A
 1993
 1993
-1993
-1999 A
-1999 A
-1998 A
-1995
-2001 A
-1996 A
-2003 A
-2001
-1994
 
+14 juin
+4 juillet
+4 avril
+4 février
+20 mars
+28 septembre
 26 décembre
 11 août
 7 novembre
 20 octobre
+26 septembre
 31 janvier
 29 octobre
 14 avril
@@ -1395,6 +1383,7 @@ Entrée en vigueur
 23 septembre
 13 septembre
 5 juin
+3 juin
 8 décembre
 26 octobre
 9 décembre
@@ -1404,21 +1393,18 @@ Entrée en vigueur
 23 mars
 14 juin
 14 juin
-14 juin
-3 novembre
-20 février
-8 septembre
-18 mai
-27 août
-2 janvier
-5 janvier
-26 juillet
-24 juillet
 
+1994
+1995
+1995
+1998
+1995
+1995
 1994
 2003
 2004
 1994
+2006
 1999
 2000
 1996
@@ -1441,6 +1427,7 @@ Entrée en vigueur
 2001
 1999
 1996
+2006
 1994
 2003
 2004
@@ -1449,16 +1436,6 @@ Entrée en vigueur
 2001
 2004
 1994
-1994
-1994
-1999
-2000
-1998
-1995
-2001
-1997
-2004
-2001
 1994
 
 0.814.021.2
@@ -1469,9 +1446,21 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Tokelau
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas*
 Pérou
 Philippines
 Pologne
@@ -1486,8 +1475,8 @@ Iles Vierges britanniques
 Jersey
 Russie
 Rwanda
-Sainte-Lucie
 Saint-Kitts-et-Nevis
+Sainte-Lucie
 Saint-Vincent-et-les
 Grenadines
 Samoa
@@ -1505,18 +1494,17 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Swaziland
-Syrie
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Tuvalu
 
+4 juin
+5 août
+22 novembre
+10 juin
+17 février
+29 mai
+4 octobre
+7 octobre
+27 avril
+25 avril
 7 juin
 15 juin
 2 octobre
@@ -1531,9 +1519,19 @@ Tuvalu
 4 janvier
 14 décembre
 7 janvier
-24 août
 8 juillet
+24 août
 
+1993
+1999 A
+1999 A
+1998 A
+1995
+2001 A
+1996 A
+2003 A
+2001
+1994
 1999 A
 2001
 1996 A
@@ -1548,9 +1546,19 @@ Tuvalu
 1995
 2005
 2004 A
-1999 A
 1998 A
+1999 A
 
+14 juin
+3 novembre
+20 février
+8 septembre
+18 mai
+27 août
+2 janvier
+5 janvier
+26 juillet
+24 juillet
 5 septembre
 13 septembre
 31 décembre
@@ -1565,9 +1573,19 @@ Tuvalu
 4 avril
 14 mars
 6 avril
-22 novembre
 6 octobre
+22 novembre
 
+1994
+1999
+2000
+1998
+1995
+2001
+1997
+2004
+2001
+1994
 1999
 2001
 1997
@@ -1582,8 +1600,8 @@ Tuvalu
 1995
 2006
 2004
-1999
 1998
+1999
 
 2 décembre
 4 octobre
@@ -1601,17 +1619,6 @@ Tuvalu
 9 août
 16 septembre
 29 mars
-16 décembre
-30 novembre
-6 décembre
-30 mai
-1er décembre
-6 juillet
-26 novembre
-10 juin
-2 février
-10 novembre
-31 août
 
 1996 A
 2001
@@ -1629,17 +1636,6 @@ Tuvalu
 1993
 1996
 2006 A
-2005 A
-1999 A
-2002
-2001
-1995
-1998
-2003
-1999
-1995 A
-1995
-2000
 
 2 mars
 2 janvier
@@ -1657,17 +1653,6 @@ Tuvalu
 14 juin
 15 décembre
 27 juin
-16 mars
-28 février
-6 mars
-28 août
-29 février
-4 octobre
-24 février
-8 septembre
-3 mai
-8 février
-29 novembre
 
 1997
 2002
@@ -1685,17 +1670,6 @@ Tuvalu
 1994
 1996
 2006
-2006
-2000
-2003
-2001
-1996
-1998
-2004
-1999
-1995
-1996
-2000
 15
 
 0.814.021.2
@@ -1706,7 +1680,20 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
+Swaziland
+Syrie
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -1715,6 +1702,17 @@ Vietnam
 Yémen
 Zimbabwe
 
+16 décembre
+30 novembre
+6 décembre
+30 mai
+1er décembre
+6 juillet
+26 novembre
+10 juin
+2 février
+10 novembre
+31 août
 4 avril
 3 juillet
 21 novembre
@@ -1727,6 +1725,17 @@ Zimbabwe
 
 Entrée en vigueur
 
+2005 A
+1999 A
+2002
+2001
+1995
+1998
+2003
+1999
+1995 A
+1995
+2000
 2002
 1997 A
 1994
@@ -1735,6 +1744,17 @@ Entrée en vigueur
 2001 A
 1994
 
+16 mars
+28 février
+6 mars
+28 août
+29 février
+4 octobre
+24 février
+8 septembre
+3 mai
+8 février
+29 novembre
 3 juillet
 1er octobre
 19 février
@@ -1743,6 +1763,17 @@ Entrée en vigueur
 22 juillet
 1er septembre
 
+2006
+2000
+2003
+2001
+1996
+1998
+2004
+1999
+1995
+1996
+2000
 2002
 1997
 1995
@@ -1756,10 +1787,10 @@ Les déclarations ne sont pas publiées au RO. Les textes en français et en ang
 être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a Du 4 avril 1995 au 30 juin 1997, l'amendement était applicable à Hong Kong sur la base
-d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+a Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l'amendement est
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 
 16

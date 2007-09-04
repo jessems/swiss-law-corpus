@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20060517-de-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20070905-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 2. August 2006)
+(Stand am 9. Oktober 2007)
 
 Art. 1
 
@@ -761,18 +761,20 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 17. Mai 20066
+Geltungsbereich am 9. Oktober 20076
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
+Albanien
 Algerien
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
@@ -781,6 +783,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien
 Belize
 Benin
@@ -806,17 +809,19 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
 
 17. Juni
 2004 B
 28. Juni
 1994
+25. Mai
+2006 B
 31. Mai
 2000
 19. Juli
 1993 B
+11. Juli
+2007 B
 20. April
 1995 B
 26. November 2003 B
@@ -831,6 +836,8 @@ Estland
 27. November 2000
 20. Juli
 1994
+13. März
+2007
 7. August
 1997
 9. Januar
@@ -873,17 +880,17 @@ Estland
 1999 B
 24. November 1993 B
 8. Dezember 2000 B
-5. Juli
-2005 B
-12. April
-1999
 
 15. September 2004
 26. September 1994
+23. August
+2006
 29. August
 2000
 14. Juni
 1994
+9. Oktober
+2007
 19. Juli
 1995
 24. Februar
@@ -898,6 +905,8 @@ Estland
 2001
 18. Oktober
 1994
+11. Juni
+2007
 5. November 1997
 9. April
 1998
@@ -943,22 +952,23 @@ Estland
 1994
 8. März
 2001
-3. Oktober
-2005
-11. Juli
-1999
 
 6
 
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+
+Eritrea
+Estland
 Europäische Gemeinschaft
 (EG/EWG/EU)
 Fidschi
@@ -985,6 +995,7 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -1001,16 +1012,16 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Lettland
-Libanon
-Liberia
+
+5. Juli
+12. April
 
 0.814.021.2
 
-Ratifikation
-Beitritt (B)
+Inkrafttreten
 
-In-Kraft-Treten
+2005 B
+1999
 
 20. November 1995
 17. Mai
@@ -1055,6 +1066,8 @@ In-Kraft-Treten
 2001 B
 30. Juni
 1995
+31. Januar
+2007 B
 25. Juni
 1996
 16. März
@@ -1083,11 +1096,12 @@ In-Kraft-Treten
 1998
 22. Juli
 1994 B
-2. November 1998 B
-31. Juli
-2000 B
-15. Januar
-1996 B
+
+3. Oktober
+11. Juli
+
+2005
+1999
 
 18. Februar
 1996
@@ -1137,6 +1151,8 @@ In-Kraft-Treten
 22. Juli
 2001
 28. September 1995
+1. Mai
+2007
 23. September 1996
 14. Juni
 1994
@@ -1164,12 +1180,6 @@ In-Kraft-Treten
 1999
 20. Oktober
 1994
-31. Januar
-1999
-29. Oktober
-2000
-14. April
-1996
 13
 
 0.814.021.2
@@ -1181,8 +1191,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Laos
+Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein
 Litauen
@@ -1203,6 +1217,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nauru
@@ -1223,12 +1238,14 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
 
+28. Juni
+2006 B
+2. November 1998 B
+31. Juli
+2000 B
+15. Januar
+1996 B
 24. September 2004 B
 22. November 1996 B
 3. Februar
@@ -1260,6 +1277,8 @@ Russland
 1999
 7. März
 1996 B
+23. Oktober
+2006 N
 9. September 1994 B
 28. Juli
 2003
@@ -1293,15 +1312,14 @@ Russland
 1999 B
 15. Juni
 2001
-2. Oktober
-1996 B
-24. Februar
-1998
-7. Januar
-2004 B
-28. November 2000
-14. Dezember 2005
 
+26. September 2006
+31. Januar
+1999
+29. Oktober
+2000
+14. April
+1996
 23. Dezember 2004
 20. Februar
 1997
@@ -1337,6 +1355,8 @@ Russland
 13. September 1999
 5. Juni
 1996
+3. Juni
+2006
 8. Dezember 1994
 26. Oktober
 2003
@@ -1370,15 +1390,6 @@ Russland
 2001
 5. September 1999
 13. September 2001
-31. Dezember 1997
-25. Mai
-1998
-6. April
-2004
-26. Februar
-2001
-14. März
-2006
 
 14
 
@@ -1391,8 +1402,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
@@ -1433,11 +1449,15 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
 
+2. Oktober
+1996 B
+24. Februar
+1998
+7. Januar
+2004 B
+28. November 2000
+14. Dezember 2005
 8. Juli
 1998 B
 24. August
@@ -1505,13 +1525,16 @@ Vereinigte Staaten
 1997 B
 10. Juni
 1998 B
-21. November 1994
-10. Dezember 1997
-16. Februar
-2005
-2. März
-1994
 
+31. Dezember 1997
+25. Mai
+1998
+6. April
+2004
+26. Februar
+2001
+14. März
+2006
 6. Oktober
 1998
 22. November 1999
@@ -1581,15 +1604,6 @@ Vereinigte Staaten
 1. Oktober
 1997
 8. September 1998
-19. Februar
-1995
-10. März
-1998
-17. Mai
-2005
-14. Juni
-1994
-
 15
 
 0.814.021.2
@@ -1601,6 +1615,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
 Vereinigtes Königreich*
 Britische Jungferninseln
 Guernsey
@@ -1608,28 +1628,29 @@ Jersey
 Vietnam
 Zypern
 
+21. November 1994
+10. Dezember 1997
+16. Februar
+2005 B
+2. März
+1994
 4. Januar
+1995
 30. Oktober
+1995
 4. Januar
+1995
 4. Januar
+1995
 26. Januar
-2. Juni
-
-*
-
-a
-
-16
-
-In-Kraft-Treten
-
-1995
-1995
-1995
-1995
 1994 B
+2. Juni
 2003
 
+19. Februar
+10. März
+17. Mai
+14. Juni
 4. April
 30. Oktober
 4. April
@@ -1637,6 +1658,16 @@ In-Kraft-Treten
 14. Juni
 31. August
 
+*
+
+a
+
+16
+
+1995
+1998
+2005
+1994
 1995
 1995
 1995
