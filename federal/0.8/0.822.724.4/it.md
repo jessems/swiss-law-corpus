@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20050629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20050629-it-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 6 settembre 2005)
+(Stato 5 settembre 2007)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -213,7 +213,7 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 29 giugno 2005
+Campo d’applicazione il 5 settembre 20077
 Stati partecipanti
 
 Ratifica
@@ -222,7 +222,9 @@ successione (S)
 
 Albania
 Algeria
+Antigua e Barbuda
 Argentina
+Armenia
 Australia*
 Austria
 Azerbaigian
@@ -233,11 +235,13 @@ Belarus
 Belgio
 Belize
 Benin
+Bosnia ed Erzegovina
 Botswana
 Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -249,20 +253,18 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
-El Salvador
-Estonia
-Figi
-Filippine
-Finlandia
 
 30 giugno
 12 luglio
+16 settembre
 13 aprile
+29 aprile
 11 giugno
 2 marzo
 12 agosto
@@ -273,11 +275,13 @@ Finlandia
 29 ottobre
 6 marzo
 11 giugno
+11 luglio
 5 giugno
 27 settembre
 12 giugno
 25 luglio
 10 ottobre
+9 ottobre
 7 gennaio
 29 luglio
 2 novembre
@@ -292,13 +296,11 @@ Finlandia
 5 giugno
 6 giugno
 29 aprile
+15 giugno
 23 novembre
 25 marzo
-15 giugno
-22 marzo
-18 maggio
-10 giugno
-2 ottobre
+
+7
 
 6
 
@@ -306,7 +308,9 @@ Entrata in vigore
 
 1999
 1993
+2002
 1987
+2005
 1979
 1979
 1993
@@ -317,11 +321,13 @@ Entrata in vigore
 1982
 2000
 2001
+2006
 1997
 1994
 1998
 2001
 1997
+2000
 1998
 1992
 1990
@@ -336,17 +342,15 @@ Entrata in vigore
 1987
 1978
 2002
+1999
 1979
 1982
-1995
-1994
-1998
-1991
-1978
 
 30 giugno
 12 luglio
+16 settembre
 13 aprile
+29 aprile
 11 giugno
 2 marzo
 12 agosto
@@ -357,11 +361,13 @@ Entrata in vigore
 29 ottobre
 6 marzo
 11 giugno
+11 luglio
 5 giugno
 27 settembre
 12 giugno
 25 luglio
 10 ottobre
+9 ottobre
 7 gennaio
 29 luglio
 2 novembre
@@ -376,17 +382,15 @@ Entrata in vigore
 5 giugno
 6 giugno
 29 aprile
+15 giugno
 23 novembre
 25 marzo
-15 giugno
-22 marzo
-18 maggio
-10 giugno
-2 ottobre
 
 2000
 1994
+2003
 1988
+2006
 1980
 1980
 1994
@@ -397,11 +401,13 @@ Entrata in vigore
 1983
 2001
 2002
+2007
 1998
 1995
 1999
 2002
 1998
+2001
 1999
 1993
 1991
@@ -416,13 +422,12 @@ Entrata in vigore
 1988
 1979
 2003
+2000
 1980
 1983
-1996
-1995
-1999
-1992
-1979
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
 internazionali del lavoro
@@ -433,6 +438,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+El Salvador
+Estonia
+Figi
+Filippine
+Finlandia
 Francia
 Guadalupab
 Guayana franceseb
@@ -471,10 +481,12 @@ Malaysia
 Maurizio
 Messico
 Moldova
-Mongolia
-Mozambico
-Namibia
 
+15 giugno
+22 marzo
+18 maggio
+10 giugno
+2 ottobre
 8 giugno
 8 giugno
 8 giugno
@@ -513,14 +525,16 @@ Namibia
 14 giugno
 28 giugno
 12 agosto
-10 agosto
-23 dicembre
-3 gennaio
 
 0.822.724.4
 
 Entrata in vigore
 
+1995
+1994
+1998
+1991
+1978
 1982
 1982
 1982
@@ -559,10 +573,12 @@ Entrata in vigore
 1994
 1978
 1996
-1998
-1996
-1995
 
+15 giugno
+22 marzo
+18 maggio
+10 giugno
+2 ottobre
 8 giugno
 8 giugno
 8 giugno
@@ -601,10 +617,12 @@ Entrata in vigore
 14 giugno
 28 giugno
 12 agosto
-10 agosto
-23 dicembre
-3 gennaio
 
+1996
+1995
+1999
+1992
+1979
 1983
 1983
 1983
@@ -643,10 +661,6 @@ Entrata in vigore
 1995
 1979
 1997
-1999
-1997
-1996
-
 7
 
 0.822.724.4
@@ -659,6 +673,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Mongolia
+Montenegro
+Mozambico
+Namibia
 Nepal
 Nicaragua
 Nigeria
@@ -671,21 +689,22 @@ Perù
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
-Repubblica Dominicana
+Repubblica Centrafricana
 Romania
 Saint Kitts e Nevis
 San Marino
 São Tomé e Príncipe
+Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
 Spagna
 Sri Lanka
 Stati Uniti
-Commonwealth delle Isole Marianne Settentrionalib
+Commonwealth delle Isole
+Marianne Settentrionalib
 Guamb
 Isole Vergini americaneb
 Portoricob
@@ -697,10 +716,11 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-Tanzania
-Togo
-Trinidad e Tobago
 
+10 agosto
+3 giugno
+23 dicembre
+3 gennaio
 21 marzo
 1° ottobre
 3 maggio
@@ -713,12 +733,12 @@ Trinidad e Tobago
 15 marzo
 9 gennaio
 15 febbraio
-9 ottobre
-15 giugno
+5 giugno
 9 dicembre
 12 ottobre
 23 maggio
 17 giugno
+28 ottobre
 19 novembre
 13 maggio
 21 gennaio
@@ -728,6 +748,10 @@ Trinidad e Tobago
 17 marzo
 15 giugno
 
+1998
+2006 S
+1996
+1995
 1995
 1981
 1994
@@ -740,12 +764,12 @@ Trinidad e Tobago
 1993
 1981
 1977
-2000
-1999
+2006
 1992
 2000
 1985
 1992
+2005
 2004
 2005
 1985
@@ -755,6 +779,10 @@ Trinidad e Tobago
 1994
 1988
 
+10 agosto
+3 giugno
+23 dicembre
+3 gennaio
 21 marzo
 1° ottobre
 3 maggio
@@ -767,12 +795,12 @@ Trinidad e Tobago
 15 marzo
 9 gennaio
 16 maggio
-9 ottobre
-15 giugno
+5 giugno
 9 dicembre
 12 ottobre
 23 maggio
 17 giugno
+28 ottobre
 19 novembre
 13 maggio
 21 gennaio
@@ -782,6 +810,10 @@ Trinidad e Tobago
 17 marzo
 15 giugno
 
+1999
+2006
+1997
+1996
 1996
 1982
 1995
@@ -794,12 +826,12 @@ Trinidad e Tobago
 1994
 1982
 1978
-2001
-2000
+2007
 1993
 2001
 1986
 1993
+2006
 2005
 2006
 1986
@@ -839,9 +871,6 @@ Trinidad e Tobago
 16 maggio
 28 giugno
 5 giugno
-30 maggio
-8 novembre
-7 giugno
 
 1989
 2003
@@ -849,9 +878,6 @@ Trinidad e Tobago
 1977
 2000
 1981
-1983
-1983
-1995
 
 15 giugno
 18 febbraio
@@ -859,9 +885,6 @@ Trinidad e Tobago
 16 maggio
 28 giugno
 5 giugno
-30 maggio
-8 novembre
-7 giugno
 
 1989
 2004
@@ -869,9 +892,6 @@ Trinidad e Tobago
 1978
 2001
 1982
-1984
-1984
-1996
 
 8
 
@@ -886,6 +906,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Tanzania
+Togo
+Trinidad e Tobago
 Turchia
 Ucraina
 Uganda
@@ -896,6 +919,9 @@ Yemen
 Zambia
 Zimbabwe
 
+30 maggio
+8 novembre
+7 giugno
 12 luglio
 16 maggio
 13 gennaio
@@ -914,6 +940,9 @@ b
 
 Entrata in vigore
 
+1983
+1983
+1995
 1993
 1994
 1994
@@ -924,6 +953,9 @@ Entrata in vigore
 1978
 1989
 
+30 maggio
+8 novembre
+7 giugno
 12 luglio
 16 maggio
 13 gennaio
@@ -934,6 +966,9 @@ Entrata in vigore
 4 dicembre
 14 dicembre
 
+1984
+1984
+1996
 1994
 1995
 1995
@@ -951,9 +986,6 @@ Applicabile senza modifiche.
 Riserve e dichiarazioni
 Australia
 L’Australia dichiara che la convenzione non si applica alle Isole Norfolk.
-Danimarca
-La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
-Groenlandia.
 Hong Kong
 Per quanto concerne l’applicazione dell’articolo 3 della convenzione alla Regione
 amministrativa speciale di Hong Kong: «in seno al Consiglio di consultazione del
@@ -961,6 +993,9 @@ lavoro (Labour Advisory Board), i datori di lavoro e i lavoratori sono rappresen
 sei membri per parte. Cinque rappresentanti dei datori di lavoro sono scelti liberamente dalle loro organizzazioni rappresentative e cinque rappresentanti dei lavoratori
 sono eletti ogni due anni mediante voto segreto dai sindacati dei lavoratori. I membri
 rimanenti sono scelti direttamente dal capo dell’Esecutivo».
+Danimarca
+La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
+Groenlandia.
 Nuova Zelanda
 La Nuova Zelanda dichiara che la convenzione non si applica alle Tokelau.
 

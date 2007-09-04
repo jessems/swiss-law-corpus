@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20050629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20050629-fr-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20070905-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 6 septembre 2005)
+(Etat le 5 septembre 2007)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -207,7 +207,7 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 29 juin 2005
+Champ d’application le 5 septembre 20076
 Etats parties
 
 Ratification
@@ -218,7 +218,9 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Antigua-et-Barbuda
 Argentine
+Arménie
 Australie*
 Autriche
 Azerbaïdjan
@@ -229,6 +231,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
@@ -244,21 +247,20 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Danemark*
 Djibouti
 Dominique
 Egypte
 El Salvador
-Equateur
-Espagne
-Estonie
 
 18 février
 30 juin
 12 juillet
 23 juillet
+16 septembre
 13 avril
+29 avril
 11 juin
 2 mars
 12 août
@@ -269,6 +271,7 @@ Estonie
 29 octobre
 6 mars
 11 juin
+11 juillet
 5 juin
 27 septembre
 12 juin
@@ -290,9 +293,8 @@ Estonie
 29 avril
 25 mars
 15 juin
-23 novembre
-13 février
-22 mars
+
+6
 
 6
 
@@ -302,7 +304,9 @@ Entrée en vigueur
 1999
 1993
 1979
+2002
 1987
+2005
 1979
 1979
 1993
@@ -313,6 +317,7 @@ Entrée en vigueur
 1982
 2000
 2001
+2006
 1997
 1994
 1998
@@ -334,15 +339,14 @@ Entrée en vigueur
 2002
 1982
 1995
-1979
-1984
-1994
 
 18 février
 30 juin
 12 juillet
 23 juillet
+16 septembre
 13 avril
+29 avril
 11 juin
 2 mars
 12 août
@@ -353,6 +357,7 @@ Entrée en vigueur
 29 octobre
 6 mars
 11 juin
+11 juillet
 5 juin
 27 septembre
 12 juin
@@ -374,15 +379,14 @@ Entrée en vigueur
 29 avril
 25 mars
 15 juin
-23 novembre
-13 février
-22 mars
 
 2004
 2000
 1994
 1980
+2003
 1988
+2006
 1980
 1980
 1994
@@ -393,6 +397,7 @@ Entrée en vigueur
 1983
 2001
 2002
+2007
 1998
 1995
 1999
@@ -414,9 +419,9 @@ Entrée en vigueur
 2003
 1983
 1996
-1980
-1985
-1995
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
 internationales du travail
@@ -431,6 +436,9 @@ succession (S)
 
 Entrée en vigueur
 
+Equateur
+Espagne
+Estonie
 Etats-Unis
 Commonwealth des Iles
 Mariannes du Nordb
@@ -471,16 +479,25 @@ Kenya
 Koweït
 Lesotho
 Lettonie
-Libéria
-Lituanie
-Madagascar
 
+23 novembre
+13 février
+22 mars
 15 juin
 
+1979
+1984
+1994
 1988
 
+23 novembre
+13 février
+22 mars
 15 juin
 
+1980
+1985
+1995
 1989
 
 28 février
@@ -539,9 +556,6 @@ Madagascar
 15 août
 27 janvier
 25 juillet
-25 mars
-26 septembre
-22 avril
 
 1989
 1998
@@ -575,9 +589,6 @@ Madagascar
 2000
 1998
 1994
-2003
-1994
-1997
 
 15 juin
 18 mai
@@ -611,9 +622,6 @@ Madagascar
 15 août
 27 janvier
 25 juillet
-25 mars
-26 septembre
-22 avril
 
 1989
 1999
@@ -647,9 +655,6 @@ Madagascar
 2001
 1999
 1995
-2004
-1995
-1998
 7
 
 0.822.724.4
@@ -662,12 +667,16 @@ Ratification
 Déclaration de
 succession (S)
 
+Libéria
+Lituanie
+Madagascar
 Malaisie
 Malawi
 Maurice
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -683,6 +692,7 @@ Pérou
 Philippines
 Pologne
 Portugal
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -692,6 +702,7 @@ Saint-Marin
 Sao Tomé-et-Principe
 Sénégal
 Serbie-et-Monténégro
+Seychelles
 Sierra Leone
 Slovaquie
 Sri Lanka
@@ -700,19 +711,17 @@ Suisse
 Suriname
 Swaziland
 Syrie
-Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Turquie
-Ukraine
 
+25 mars
+26 septembre
+22 avril
 14 juin
 1er octobre
 14 juin
 28 juin
 12 août
 10 août
+3 juin
 23 décembre
 3 janvier
 21 mars
@@ -728,6 +737,7 @@ Ukraine
 10 juin
 15 mars
 9 janvier
+5 juin
 15 juin
 9 octobre
 9 décembre
@@ -737,6 +747,7 @@ Ukraine
 17 juin
 19 novembre
 13 mai
+28 octobre
 21 janvier
 10 février
 17 mars
@@ -745,23 +756,21 @@ Ukraine
 16 novembre
 5 juin
 28 mai
-30 mai
-7 janvier
-8 novembre
-7 juin
-12 juillet
-16 mai
 
 8
 
 Entrée en vigueur
 
+2003
+1994
+1997
 2002
 1986
 1994
 1978
 1996
 1998
+2006 S
 1996
 1995
 1995
@@ -777,6 +786,7 @@ Entrée en vigueur
 1991
 1993
 1981
+2006
 1999
 2000
 1992
@@ -786,6 +796,7 @@ Entrée en vigueur
 1992
 2004
 2005
+2005
 1985
 1997
 1994
@@ -794,19 +805,17 @@ Entrée en vigueur
 1979
 1981
 1985
-1983
-1998
-1983
-1995
-1993
-1994
 
+25 mars
+26 septembre
+22 avril
 14 juin
 1er octobre
 14 juin
 28 juin
 12 août
 10 août
+3 juin
 23 décembre
 3 janvier
 21 mars
@@ -822,6 +831,7 @@ Entrée en vigueur
 10 juin
 15 mars
 9 janvier
+5 juin
 15 juin
 9 octobre
 9 décembre
@@ -831,6 +841,7 @@ Entrée en vigueur
 17 juin
 19 novembre
 13 mai
+28 octobre
 21 janvier
 10 février
 17 mars
@@ -839,19 +850,17 @@ Entrée en vigueur
 16 novembre
 5 juin
 28 mai
-30 mai
-7 janvier
-8 novembre
-7 juin
-12 juillet
-16 mai
 
+2004
+1995
+1998
 2003
 1987
 1995
 1979
 1997
 1999
+2006
 1997
 1996
 1996
@@ -867,6 +876,7 @@ Entrée en vigueur
 1992
 1994
 1982
+2007
 2000
 2001
 1993
@@ -876,6 +886,7 @@ Entrée en vigueur
 1993
 2005
 2006
+2006
 1986
 1998
 1995
@@ -884,12 +895,6 @@ Entrée en vigueur
 1980
 1982
 1986
-1984
-1999
-1984
-1996
-1994
-1995
 
 Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
 internationales du travail
@@ -900,12 +905,24 @@ Ratification
 Déclaration de
 succession (S)
 
+Tanzanie
+Tchad
+Togo
+Trinité-et-Tobago
+Turquie
+Ukraine
 Uruguay
 Venezuela
 Yémen
 Zambie
 Zimbabwe
 
+30 mai
+7 janvier
+8 novembre
+7 juin
+12 juillet
+16 mai
 22 mai
 17 juin
 15 juin
@@ -920,18 +937,36 @@ b
 
 Entrée en vigueur
 
+1983
+1998
+1983
+1995
+1993
+1994
 1987
 1983
 2000
 1978
 1989
 
+30 mai
+7 janvier
+8 novembre
+7 juin
+12 juillet
+16 mai
 22 mai
 17 juin
 15 juin
 4 décembre
 14 décembre
 
+1984
+1999
+1984
+1996
+1994
+1995
 1988
 1984
 2001
