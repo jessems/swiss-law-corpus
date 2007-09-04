@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20060517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20060517-it-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20070905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20070905-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 2 agosto 2006)
+(Stato 9 ottobre 2007)
 
 Art. 1
 
@@ -766,13 +766,14 @@ RS 0.814.021
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 17 maggio 20066
+Campo d’applicazione il 9 ottobre 20076
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Afghanistan
+Albania
 Algeria
 Antigua e Barbuda
 Arabia Saudita
@@ -785,6 +786,7 @@ Bahamas
 Bahrein
 Bangladesh
 Barbados
+Belarus
 Belgio
 Belize
 Benin
@@ -796,9 +798,11 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -807,13 +811,9 @@ Macao
 Cipro
 Colombia
 Comore
-Comunità europea
-(EC/EEC/EU)
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
 
 17 giugno
+25 maggio
 31 maggio
 19 luglio
 1° marzo
@@ -826,6 +826,7 @@ Corea (Nord)
 13 marzo
 27 novembre
 20 luglio
+13 marzo
 7 agosto
 9 gennaio
 21 giugno
@@ -837,9 +838,11 @@ Corea (Nord)
 28 aprile
 12 dicembre
 18 ottobre
+31 gennaio
 25 giugno
 16 marzo
 31 luglio
+18 dicembre
 30 maggio
 14 gennaio
 22 aprile
@@ -849,7 +852,14 @@ Corea (Nord)
 5 agosto
 2 dicembre
 
+6
+
+12
+
+Entrata in vigore
+
 2004 A
+2006 A
 2000
 1993 A
 1993 A
@@ -862,6 +872,7 @@ Corea (Nord)
 2001
 2000
 1994
+2007
 1997
 1998 A
 2000
@@ -873,9 +884,11 @@ Corea (Nord)
 1999
 1995
 2001
+2007 A
 1996
 1994
 2001 A
+1996 A
 2001
 1994
 2003 A
@@ -886,6 +899,7 @@ Corea (Nord)
 2002 A
 
 15 settembre
+23 agosto
 29 agosto
 14 giugno
 14 giugno
@@ -898,6 +912,7 @@ Corea (Nord)
 11 giugno
 25 febbraio
 18 ottobre
+11 giugno
 5 novembre
 9 aprile
 19 settembre
@@ -909,9 +924,11 @@ Corea (Nord)
 27 luglio
 11 marzo
 16 gennaio
+1° maggio
 23 settembre
 14 giugno
 29 ottobre
+18 marzo
 28 agosto
 14 giugno
 21 luglio
@@ -922,6 +939,7 @@ Corea (Nord)
 2 marzo
 
 2004
+2006
 2000
 1994
 1994
@@ -934,6 +952,7 @@ Corea (Nord)
 2001
 2001
 1994
+2007
 1997
 1998
 2000
@@ -945,9 +964,11 @@ Corea (Nord)
 1999
 1996
 2002
+2007
 1996
 1994
 2001
+1997
 2001
 1994
 2003
@@ -957,34 +978,8 @@ Corea (Nord)
 1997
 2003
 
-20 novembre
-19 ottobre
-30 novembre
-17 giugno
-
-1995
-2001 A
-1994 A
-1999 A
-
-18 febbraio
-17 gennaio
-28 febbraio
-15 settembre
-
-1996
-2002
-1995
-1999
-
-6
-
-12
-
-Entrata in vigore
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.814.021.2
 
@@ -992,9 +987,11 @@ Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 1
 
 Stati partecipanti
 
-Ratifica
-Adesione (A)
-
+Comunità europea
+(EC/EEC/EU)
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -1002,6 +999,7 @@ Croazia
 Cuba
 Danimarca*
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1023,6 +1021,7 @@ Giordania
 Grecia
 Grenada
 Guatemala
+Guinea Equatoriale
 Guinea-Bissau
 Guyana
 Haiti
@@ -1032,12 +1031,14 @@ Indonesia
 Iran
 Irlanda
 Islanda
-Isole Cook
-Israele
-Italia
-Kenya
-Kirghizistan
 
+Ratifica
+Adesione (A)
+
+20 novembre
+19 ottobre
+30 novembre
+17 giugno
 2 dicembre
 11 novembre
 8 ottobre
@@ -1045,6 +1046,7 @@ Kirghizistan
 19 ottobre
 21 dicembre
 7 marzo
+24 dicembre
 24 novembre
 28 giugno
 8 dicembre
@@ -1066,6 +1068,7 @@ Kirghizistan
 30 gennaio
 20 maggio
 21 gennaio
+11 luglio
 12 novembre
 23 luglio
 29 marzo
@@ -1075,14 +1078,13 @@ Kirghizistan
 4 agosto
 16 aprile
 15 marzo
-22 dicembre
-5 aprile
-4 gennaio
-27 settembre
-13 maggio
 
 Entrata in vigore
 
+1995
+2001 A
+1994 A
+1999 A
 1994
 1998
 2003
@@ -1090,10 +1092,11 @@ Entrata in vigore
 1998
 1993
 2006 A
+2001 A
 1993 A
 1994
 2000 A
-2005
+2005 A
 2005 A
 1999
 2000 A
@@ -1111,8 +1114,9 @@ Entrata in vigore
 1995
 1999 A
 2002 A
+2007 A
 2002 A
-1999 A
+1999
 2000 A
 2002
 2003 A
@@ -1120,12 +1124,11 @@ Entrata in vigore
 1997
 1996
 1994
-2003 A
-1995
-1995
-1994
-2003
 
+18 febbraio
+17 gennaio
+28 febbraio
+15 settembre
 2 marzo
 9 febbraio
 6 gennaio
@@ -1133,6 +1136,7 @@ Entrata in vigore
 17 gennaio
 14 giugno
 5 giugno
+24 marzo
 14 giugno
 26 settembre
 8 marzo
@@ -1154,6 +1158,7 @@ Entrata in vigore
 30 aprile
 18 agosto
 21 aprile
+9 ottobre
 10 febbraio
 21 ottobre
 27 giugno
@@ -1163,12 +1168,11 @@ Entrata in vigore
 2 novembre
 15 luglio
 14 giugno
-21 marzo
-4 luglio
-4 aprile
-26 dicembre
-11 agosto
 
+1996
+2002
+1995
+1999
 1995
 1999
 2004
@@ -1176,6 +1180,7 @@ Entrata in vigore
 1999
 1994
 2006
+2002
 1994
 1994
 2001
@@ -1197,6 +1202,7 @@ Entrata in vigore
 1995
 1999
 2002
+2007
 2003
 1999
 2000
@@ -1206,12 +1212,6 @@ Entrata in vigore
 1997
 1996
 1994
-2004
-1995
-1995
-1994
-2003
-
 13
 
 0.814.021.2
@@ -1223,8 +1223,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Isole Cook
+Isole Marshall
+Israele
+Italia
+Kenya
+Kirghizistan
 Kiribati
 Kuwait
+Laos
 Lettonia
 Libano
 Liberia
@@ -1240,7 +1247,6 @@ Maldive
 Mali
 Malta
 Marocco
-Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -1248,6 +1254,7 @@ Micronesia
 Moldavia
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
@@ -1260,15 +1267,16 @@ Nuova Zelanda
 Tokelau
 Oman
 Paesi Bassi*
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+22 dicembre
+24 maggio
+5 aprile
+4 gennaio
+27 settembre
+13 maggio
 9 agosto
 22 luglio
+28 giugno
 2 novembre
 31 luglio
 15 gennaio
@@ -1284,7 +1292,6 @@ Perù
 7 marzo
 22 dicembre
 28 dicembre
-24 maggio
 22 luglio
 30 novembre
 16 settembre
@@ -1292,6 +1299,7 @@ Perù
 25 giugno
 15 giugno
 7 marzo
+23 ottobre
 9 settembre
 28 luglio
 10 settembre
@@ -1304,19 +1312,20 @@ Perù
 4 giugno
 5 agosto
 25 aprile
-17 febbraio
-29 maggio
-4 ottobre
-7 ottobre
-27 aprile
-7 giugno
 
 14
 
 Entrata in vigore
 
+2003 A
+1993 A
+1995
+1995
+1994
+2003
 2004 A
 1994 A
+2006 A
 1998 A
 2000 A
 1996 A
@@ -1330,9 +1339,8 @@ Entrata in vigore
 1993 A
 2001
 2003
-2003 A
+2003
 1995 A
-1993 A
 2005
 1993
 1994
@@ -1340,6 +1348,7 @@ Entrata in vigore
 2001 A
 1999
 1996 A
+2006 S
 1994 A
 2003
 2004 A
@@ -1352,15 +1361,16 @@ Entrata in vigore
 1993
 1999 A
 1994
-1995
-2001 A
-1996 A
-2003 A
-2001
-1999 A
 
+21 marzo
+14 giugno
+4 luglio
+4 aprile
+26 dicembre
+11 agosto
 7 novembre
 20 ottobre
+26 settembre
 31 gennaio
 29 ottobre
 14 aprile
@@ -1376,7 +1386,6 @@ Entrata in vigore
 5 giugno
 21 marzo
 27 marzo
-14 giugno
 20 ottobre
 14 giugno
 15 dicembre
@@ -1384,6 +1393,7 @@ Entrata in vigore
 23 settembre
 13 settembre
 5 giugno
+3 giugno
 8 dicembre
 26 ottobre
 9 dicembre
@@ -1396,15 +1406,16 @@ Entrata in vigore
 14 giugno
 3 novembre
 24 luglio
-18 maggio
-27 agosto
-2 gennaio
-5 gennaio
-26 luglio
-5 settembre
 
 2004
 1994
+1995
+1995
+1994
+2003
+2004
+1994
+2006
 1999
 2000
 1996
@@ -1420,7 +1431,6 @@ Entrata in vigore
 2003
 2004
 1996
-1994
 2005
 1994
 1994
@@ -1428,6 +1438,7 @@ Entrata in vigore
 2001
 1999
 1996
+2006
 1994
 2003
 2004
@@ -1440,12 +1451,6 @@ Entrata in vigore
 1994
 1999
 1994
-1995
-2001
-1997
-2004
-2001
-1999
 
 0.814.021.2
 
@@ -1456,6 +1461,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
@@ -1463,17 +1474,15 @@ Regno Unito*
 Guernesey
 Isole Vergini britanniche
 Jersey
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
+Saint Vincenzo e Grenadine
 Salomone, Isole
 Samoa
-San Vincenzo e Grenadine
-Sao Tomé e Principe
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1495,10 +1504,13 @@ Swaziland
 Tanzania
 Thailandia
 Togo
-Tonga
-Trinidad e Tobago
-Tunisia
 
+17 febbraio
+29 maggio
+4 ottobre
+7 ottobre
+27 aprile
+7 giugno
 2 ottobre
 24 febbraio
 22 gennaio
@@ -1506,16 +1518,14 @@ Tunisia
 4 gennaio
 30 ottobre
 4 gennaio
-18 dicembre
-24 dicembre
 28 novembre
 7 gennaio
 14 dicembre
 8 luglio
 24 agosto
+2 dicembre
 17 agosto
 4 ottobre
-2 dicembre
 19 novembre
 27 maggio
 12 agosto
@@ -1538,12 +1548,15 @@ Tunisia
 6 dicembre
 1° dicembre
 6 luglio
-26 novembre
-10 giugno
-2 febbraio
 
 Entrata in vigore
 
+1995
+2001 A
+1996 A
+2003 A
+2001
+1999 A
 1996 A
 1998
 1996 A
@@ -1551,16 +1564,14 @@ Entrata in vigore
 1995
 1995
 1995
-1996 A
-2001 A
 2000
 2004 A
 2005
 1998 A
 1999 A
+1996 A
 1999 A
 2001
-1996 A
 2001 A
 1993
 1999 A
@@ -1583,10 +1594,13 @@ Entrata in vigore
 2002
 1995
 1998
-2003
-1999
-1995 A
 
+18 maggio
+27 agosto
+2 gennaio
+5 gennaio
+26 luglio
+5 settembre
 31 dicembre
 25 maggio
 21 aprile
@@ -1594,16 +1608,14 @@ Entrata in vigore
 4 aprile
 30 ottobre
 4 aprile
-18 marzo
-24 marzo
 26 febbraio
 6 aprile
 14 marzo
 6 ottobre
 22 novembre
+2 marzo
 15 novembre
 2 gennaio
-2 marzo
 17 febbraio
 14 giugno
 10 novembre
@@ -1626,10 +1638,13 @@ Entrata in vigore
 6 marzo
 29 febbraio
 4 ottobre
-24 febbraio
-8 settembre
-3 maggio
 
+1995
+2001
+1997
+2004
+2001
+1999
 1997
 1998
 1996
@@ -1637,16 +1652,14 @@ Entrata in vigore
 1995
 1995
 1995
-1997
-2002
 2001
 2004
 2006
 1998
 1999
+1997
 1999
 2002
-1997
 2002
 1994
 1999
@@ -1669,9 +1682,6 @@ Entrata in vigore
 2003
 1996
 1998
-2004
-1999
-1995
 
 15
 
@@ -1684,6 +1694,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tonga
+Trinidad e Tobago
+Tunisia
 Turchia
 Tuvalu
 Ucraina
@@ -1697,6 +1710,9 @@ Vietnam
 Yemen
 Zimbabwe
 
+26 novembre
+10 giugno
+2 febbraio
 10 novembre
 31 agosto
 4 aprile
@@ -1714,6 +1730,9 @@ Zimbabwe
 
 Entrata in vigore
 
+2003
+1999
+1995 A
 1995
 2000
 2002
@@ -1727,6 +1746,9 @@ Entrata in vigore
 2001 A
 1994
 
+24 febbraio
+8 settembre
+3 maggio
 8 febbraio
 29 novembre
 3 luglio
@@ -1740,6 +1762,9 @@ Entrata in vigore
 22 luglio
 1° settembre
 
+2004
+1999
+1995
 1996
 2000
 2002
@@ -1758,10 +1783,10 @@ Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si pos
 consultare sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
-a Dal 4 apr. 1995 al 30 giu. 1997, l'emendamento era applicabile a Hong Kong in base a una
+a Dal 4 apr. 1995 al 30 giu. 1997, l’emendamento era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 6 giu. 1997, l'emendamento è applicabile anche alla RAS
+virtù della dichiarazione cinese del 6 giu. 1997, l’emendamento è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
 
 16
