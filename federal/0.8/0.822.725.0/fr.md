@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation"
 lang: "fr"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20050216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20050216-fr-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 décembre 19801
 Instrument de ratification déposé par la Suisse le 3 mars 1981
 Entrée en vigueur pour la Suisse le 3 mars 1982
 
-(Etat le 19 avril 2005)
+(Etat le 17 août 2008)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -137,9 +137,8 @@ les moyens d’y remédier;
 
 c)
 
-offrir leurs services aux employeurs et aux travailleurs ainsi qu’à leurs
-organisations respectives, dans les conditions permises par la législation ou
-la pratique nationales, en vue de favoriser, aux niveaux national, régional et
+offrir leurs services aux employeurs et aux travailleurs ainsi qu’à leurs organisations respectives, dans les conditions permises par la législation ou la
+pratique nationales, en vue de favoriser, aux niveaux national, régional et
 local ainsi que des divers secteurs d’activité économique, des consultations
 et une coopération effectives entre les autorités et organismes publics et les
 organisations d’employeurs et de travailleurs, ainsi qu’entre ces organisations;
@@ -223,9 +222,8 @@ auront été enregistrées par le Directeur général.
 après la date où sa ratification aura été enregistrée.
 Art. 13
 1. Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
-d’une période de dix années après la date de la mise en vigueur initiale de la
-convention, par un acte communiqué au Directeur général du Bureau international
-du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
+d’une période de dix années après la date de la mise en vigueur initiale de la convention, par un acte communiqué au Directeur général du Bureau international du
+Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après
 avoir été enregistrée.
 2. Tout Membre ayant ratifié la présente convention qui, dans le délai d’une année
 après l’expiration de la période de dix années mentionnée au paragraphe précédent,
@@ -266,9 +264,8 @@ Art. 17
 dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’article 13 ci-dessus, dénonciation
-immédiate de la présente convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’article 13 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
+portant révision soit entrée en vigueur;
 
 b)
 
@@ -288,7 +285,7 @@ foi.
 
 Administration du travail: rôle, fonctions et organisation
 
-Champ d’application le 16 février 2005
+Champ d’application le 17 août 20087
 Etats parties
 
 Ratification
@@ -300,6 +297,7 @@ Algérie
 Allemagne
 Antigua-et-Barbuda
 Argentine
+Arménie
 Australie a
 Bélarus
 Belize
@@ -333,16 +331,13 @@ Italie
 Jamaïque
 Jordanie
 Kirghizistan
-Lesotho
-Lettonie
-Libéria
-Luxembourg
 
 24 juillet
 26 janvier
 26 février
 16 septembre
 20 février
+18 mai
 10 septembre
 15 septembre
 6 mars
@@ -376,10 +371,8 @@ Luxembourg
 4 juin
 10 juillet
 22 décembre
-14 juin
-8 mars
-2 juin
-21 mars
+
+7
 
 Entrée en vigueur
 
@@ -388,6 +381,7 @@ Entrée en vigueur
 1981
 2002
 2004
+2005
 1985
 1993
 2000
@@ -421,16 +415,13 @@ Entrée en vigueur
 1984
 2003
 2003
-2001
-1993
-2003
-2001
 
 24 juillet
 26 janvier
 26 février
 16 septembre
 20 février
+18 mai
 10 septembre
 15 septembre
 6 mars
@@ -464,16 +455,13 @@ Entrée en vigueur
 4 juin
 10 juillet
 22 décembre
-14 juin
-8 mars
-2 juin
-21 mars
 
 2003
 1985
 1982
 2003
 2005
+2006
 1986
 1994
 2001
@@ -507,10 +495,10 @@ Entrée en vigueur
 1985
 2004
 2004
-2002
-1994
-2004
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 7
 
 0.822.725.0
@@ -523,13 +511,20 @@ Ratification
 Déclaration de
 succession (S)
 
+Lesotho
+Lettonie
+Liban
+Libéria
+Luxembourg
 Malawi
 Maurice
 Mexique
+Moldova
 Namibie
 Norvège
 Pays-Bas
 Portugal*
+République centrafricaine
 République dominicaine
 République tchèque
 Royaume-Uni*
@@ -543,6 +538,7 @@ Seychelles
 Suède
 Suisse
 Suriname
+Trinité-et-Tobago
 Tunisie
 Ukraine
 Uruguay
@@ -550,13 +546,20 @@ Venezuela
 Zambie
 Zimbabwe
 
+14 juin
+8 mars
+4 avril
+2 juin
+21 mars
 19 novembre
 5 avril
 10 février
+10 novembre
 28 juin
 19 mars
 8 août
 9 janvier
+5 juin
 15 juin
 9 octobre
 19 mars
@@ -570,6 +573,7 @@ Zimbabwe
 11 juin
 3 mars
 29 septembre
+17 août
 23 mai
 10 novembre
 19 juin
@@ -583,19 +587,24 @@ a
 b
 c
 
-d
-
 8
 
 Entrée en vigueur
 
+2001
+1993
+2005
+2003
+2001
 1999
 2004
 1982
+2006
 1996
 1980
 1980
 1981
+2006
 1999
 2000
 1980
@@ -609,6 +618,7 @@ Entrée en vigueur
 1979
 1981
 1981
+2007
 1988
 2004
 1989
@@ -616,13 +626,20 @@ Entrée en vigueur
 1980
 1998
 
+14 juin
+8 mars
+4 avril
+2 juin
+21 mars
 19 novembre
 5 avril
 10 février
+10 novembre
 28 juin
 19 mars
 8 août
 9 janvier
+5 juin
 15 juin
 9 octobre
 19 mars
@@ -636,6 +653,7 @@ Entrée en vigueur
 11 octobre
 3 mars
 29 septembre
+17 août
 23 mai
 10 novembre
 19 juin
@@ -643,13 +661,20 @@ Entrée en vigueur
 19 août
 27 août
 
+2002
+1994
+2006
+2004
+2002
 2000
 2005
 1983
+2007
 1997
 1981
 1981
 1982
+2007
 2000
 2001
 1981
@@ -663,6 +688,7 @@ Entrée en vigueur
 1980
 1982
 1982
+2008
 1989
 2005
 1990
@@ -675,15 +701,38 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
 du travail : http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La conv. ne s’applique pas à l’Ile Norfolk.
+La conv. n'est pas applicable à l’Ile Norfolk.
 Applicable avec modification.
 Du 30 mars 1981 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+déclaration d’extension territoriale du Royaume-Uni. Le 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+Administration du travail: rôle, fonctions et organisation
+
+Etats parties
+
+d
+
+Ratification
+Déclaration de
+succession (S)
+
+0.822.725.0
+
+Entrée en vigueur
+
 Du 13 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 En vertu de la déclaration chinoise du 7 mars 2003, la conv. est également applicable à la
 RAS Macao à partir du 7 mars 2003.
+
+9
+
+0.822.725.0
+
+10
+
+Protection des travailleurs

@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Übereinkommen Nr. 150 vom 26. Juni 1978 über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau"
 lang: "de"
-version: "2005-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20050216/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20050216-de-pdf-a.pdf"
+version: "2007-09-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20070905/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20070905-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 19. April 2005)
+(Stand am 17. August 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -126,8 +126,7 @@ Gesetzgebung.
 Arbeitsnormen insbesondere
 a)
 
-an der Vorbereitung, Durchführung, Koordinierung, Überwachung und
-Überprüfung der innerstaatlichen Beschäftigungspolitik gemäss der innerstaatlichen Gesetzgebung und Praxis mitzuwirken;
+an der Vorbereitung, Durchführung, Koordinierung, Überwachung und Überprüfung der innerstaatlichen Beschäftigungspolitik gemäss der innerstaatlichen Gesetzgebung und Praxis mitzuwirken;
 
 b)
 
@@ -274,24 +273,25 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 SR 0.120
 
-Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
-
 0.822.725.0
 
-Geltungsbereich am 16. Februar 2005
+Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
+
+Geltungsbereich am 17. August 20088
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
 Algerien
 Antigua und Barbuda
 Argentinien
+Armenien
 Australiena
 Belarus
 Belize
@@ -325,10 +325,6 @@ Korea (Süd-)
 Kuba
 Lesotho
 Lettland
-Liberia
-Luxemburg
-Malawi
-Mauritius
 
 5. Dezember 1991
 24. Juli
@@ -338,6 +334,8 @@ Mauritius
 16. September 2002
 20. Februar
 2004
+18. Mai
+2005
 10. September 1985
 15. September 1993
 6. März
@@ -397,13 +395,6 @@ Mauritius
 2001
 8. März
 1993
-2. Juni
-2003
-21. März
-2001
-19. November 1999
-5. April
-2004
 
 5. Dezember 1992
 24. Juli
@@ -413,6 +404,8 @@ Mauritius
 16. September 2003
 20. Februar
 2005
+18. Mai
+2006
 10. September 1986
 15. September 1994
 6. März
@@ -472,13 +465,12 @@ Mauritius
 2002
 8. März
 1994
-2. Juni
-2004
-21. März
-2002
-19. November 2000
-5. April
-2005
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 7
 
 0.822.725.0
@@ -491,9 +483,15 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Libanon
+Liberia
+Luxemburg
+Malawi
+Mauritius
 Mexiko
+Moldau
 Namibia
 Niederlande
 Norwegen
@@ -504,24 +502,35 @@ San Marino
 Schweden
 Schweiz
 Seychellen
+Simbabwe
 Spanien
 Suriname
+Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Ukraine
 Uruguay
 Venezuela
+Vereinigte Staaten
 Vereinigtes Königreich*
 Gibraltar
 Guernsey
 Insel Man
 St. Helena
-Vereinigte Staaten
-Zimbabwe
-Zypern
+Zentralafrikanische Republik
 
+4. April
+2005
+2. Juni
+2003
+21. März
+2001
+19. November 1999
+5. April
+2004
 10. Februar
 1982
+10. November 2006
 28. Juni
 1996
 8. August
@@ -541,9 +550,13 @@ Zypern
 3. März
 1981
 23. November 1999
+27. August
+1998
 3. März
 1982
 29. September 1981
+17. August
+2007
 9. Oktober
 2000
 23. Mai
@@ -553,6 +566,8 @@ Zypern
 1989
 17. August
 1983
+3. März
+1995
 19. März
 1980
 11. August
@@ -563,15 +578,21 @@ Zypern
 1981
 11. August
 1980
-3. März
-1995
-27. August
-1998
-6. Juli
-1981
+5. Juni
+2006
 
+4. April
+2006
+2. Juni
+2004
+21. März
+2002
+19. November 2000
+5. April
+2005
 10. Februar
 1983
+10. November 2007
 28. Juni
 1997
 8. August
@@ -591,9 +612,13 @@ Zypern
 3. März
 1982
 23. November 2000
+27. August
+1999
 3. März
 1983
 29. September 1982
+17. August
+2008
 9. Oktober
 2001
 23. Mai
@@ -603,6 +628,8 @@ Zypern
 1990
 17. August
 1984
+3. März
+1996
 19. März
 1981
 11. August
@@ -613,12 +640,24 @@ Zypern
 1981
 11. August
 1980
-3. März
-1996
-27. August
-1999
+5. Juni
+2007
+
+8
+
+0.822.725.0
+
+Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Zypern
+
 6. Juli
-1982
 
 *
 
@@ -628,7 +667,13 @@ c
 
 d
 
-8
+Inkrafttreten
+
+1981
+
+6. Juli
+
+1982
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -647,3 +692,11 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 7. März 2003 ist das Übereink. seit dem 7. März 2003
 auch in der SAR Macau anwendbar.
+
+9
+
+0.822.725.0
+
+10
+
+Arbeitnehmerschutz
