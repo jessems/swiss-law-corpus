@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070901-it-pdf-a.pdf"
+version: "2007-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070906/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° settembre 2007)
+del 7 dicembre 1998 (Stato 6 settembre 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -5253,8 +5253,8 @@ soppressione della denaturazione di cereali panificabili (RU 2006 867), il n. II
 dell’O del 9 giu. 2006 (RU 2006 2507), il n. II 11 dell’all. 4 all’O del 28 giu. 2006
 (RU 2006 2995), il n. I dell’O del UFAG del 25 lug. 2006 (RU 2006 3311), il n. I cpv. 1
 dell’O dell’8 nov. 2006 (RU 2006 4845) e il n. I dell’O del DFE del 30 gen. 2007
-(RU 2007 383), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327) e dal n. I dell’O
-dell’UFAG del 14 giu. 2007 (RU 2007 2949).
+(RU 2007 383), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dai n. I delle O
+dell’UFAG del 14 giu. 2007 (RU 2007 2949) e del 23 ago. 2007 (RU 2007 4131).
 
 916.01
 
@@ -5869,6 +5869,8 @@ Fresco, non salato
 Altro
 Aumento temporaneo del contingente
 doganale per il 2007
+Aumento temporaneo del contingente
+doganale per il 2007
 altre materie grasse del latte
 «Contingente Fontal»
 
@@ -5877,7 +5879,9 @@ altre materie grasse del latte
 Altri latticini
 
 07.41.1
+07.41.2
 
+0405.
 0405.
 0405.
 0405.
@@ -5899,6 +5903,8 @@ doganale
 (tonnellate)
 [1]
 
+1011
+1091
 1011
 1091
 1011
@@ -5950,6 +5956,7 @@ doganale
 
 1100
 3000
+4000
 10
 2624
 [7]

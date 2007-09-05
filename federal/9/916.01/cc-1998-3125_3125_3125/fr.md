@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070901-fr-pdf-a.pdf"
+version: "2007-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070906-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er septembre 2007)
+du 7 décembre 1998 (Etat le 6 septembre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -5333,8 +5333,8 @@ relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867
 al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin
 2006 (RO 2006 2995), le ch. I de l’O de l’OFAG du 25 juillet 2006 (RO 2006 3311), le
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. I de l’O du DFE du 30 janv. 2007
-(RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327) et le ch. I de l’O de
-l’OFAG du 14 juin 2007 (RO 2007 2949).
+(RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O de
+l’OFAG du 14 juin 2007 (RO 2007 2949) et du 23 août 2007 (RO 2007 4131).
 
 916.01
 
@@ -5882,7 +5882,6 @@ Divers produits laitiers
 9041
 9051
 9091
-0404. 9081
 
 Volume du
 contingent
@@ -5904,12 +5903,12 @@ tarifaire (t)
 
 916.01
 
-Agriculture
-
 Numéro du
 contingent
 tarifaire
 [1]
+
+Agriculture
 
 Produit
 
@@ -5920,6 +5919,13 @@ du tarif
 
 [1]
 
+Volume du
+contingent
+tarifaire (t)
+[1]
+
+0404. 9081
+0405. 2010
 07.4
 07.41
 
@@ -5931,6 +5937,8 @@ frais, non salé
 autres
 Augmentation temporaire du contingent tarifaire
 pour l’an 2007
+Augmentation temporaire du contingent tarifaire
+pour l’an 2007
 autres matières grasses du lait
 «Contingent de fontal»
 
@@ -5938,17 +5946,13 @@ autres matières grasses du lait
 
 Autres produits laitiers
 
-Volume du
-contingent
-tarifaire (t)
-[1]
-
-0405. 2010
-
 07.41.1
+07.41.2
 
 48
 
+0405. 1011
+1091
 0405. 1011
 1091
 0405. 1011
@@ -6002,6 +6006,7 @@ ex
 [6]
 1 100
 3000
+4000
 10
 2 624
 [7]
@@ -6030,7 +6035,6 @@ contingent
 tarifaire (t)
 [1]
 
-9060
 9091
 9099
 [1] Les indications qui s’écartent du tarif général sont imprimées
@@ -6695,6 +6699,7 @@ contingent tarifaire autonome
 8041
 9011
 9031
+9041
 
 3100
 
@@ -6725,7 +6730,6 @@ tarifaire
 (tonnes)
 [1]
 
-9041
 9051
 9071
 9081
@@ -6814,6 +6818,7 @@ Jus de raisin
 0806. 1021
 2009. 6111
 6122
+6910
 
 [2]
 
@@ -6837,7 +6842,6 @@ tarifaire
 (tonnes)
 [1]
 
-6910
 2202. 9018
 9041
 23, 24 et 25 Vin
