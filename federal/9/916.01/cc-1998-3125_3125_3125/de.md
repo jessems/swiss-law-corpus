@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070901-de-pdf-a.pdf"
+version: "2007-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20070906/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20070906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. September 2007)
+vom 7. Dezember 1998 (Stand am 6. September 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5222,7 +5222,8 @@ weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetre
 vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006
 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff. I der V des
 EVD vom 30. Jan. 2007 (AS 2007 383), Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS
-2007 2327) und Ziff. I der V des BLW vom 14. Juni 2007 (AS 2007 2949).
+2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS 2007 2949) und 23. Aug. 2007
+(AS 2007 4131).
 
 916.01
 
@@ -5453,6 +5454,7 @@ Schafgattung
 3011
 3091
 0202. 1011
+1091
 
 20
 
@@ -5485,7 +5487,6 @@ Zollkontingentes
 
 [1]
 
-1091
 2011
 2091
 3011
@@ -5546,6 +5547,7 @@ nummern:
 3091
 0202. 1011
 1091
+2011
 
 2000
 [a]
@@ -5610,7 +5612,6 @@ Tiere zum Schlachten, Fleisch vorwiegend auf der Basis von Kraftfutter
 produziert:
 Luftgetrockneter Rohschinken
 
-2011
 2091
 3011
 3091
@@ -5664,6 +5665,7 @@ Geflügel
 1311
 1321
 1481
+1491
 
 583
 
@@ -5700,7 +5702,6 @@ Zollkontingentes
 vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 Schlachtschweine (Freizonen)
 
-1491
 2410
 2510
 2611
@@ -5807,6 +5808,8 @@ frisch, nicht gesalzen
 andere
 Vorübergehende Erhöhung des
 Zollkontingentes für das Jahr 2007
+Vorübergehende Erhöhung des
+Zollkontingentes für das Jahr 2007
 andere Fettstoffe aus der Milch
 «Fontalkontingent»
 
@@ -5827,9 +5830,12 @@ Zollkontingentes
 (Tonnen)
 
 07.41.1
+07.41.2
 
 46
 
+0405. 1011
+1091
 0405. 1011
 1091
 0405. 1011
@@ -5861,8 +5867,6 @@ ex
 0406. 1010
 1020
 1090
-2010
-2090
 
 [4]
 200
@@ -5870,6 +5874,7 @@ ex
 
 1100
 3000
+4000
 10
 2 624
 [7]
@@ -5900,6 +5905,8 @@ Zollkontingentes
 (Tonnen)
 [1]
 
+2010
+2090
 3010
 3090
 4010
