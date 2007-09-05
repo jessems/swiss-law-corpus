@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Internationales Übereinkommen von 1990 vom 30. November 1990 über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung (mit Anlage)"
 lang: "de"
-version: "2004-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20041217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20041217-de-pdf-a.pdf"
+version: "2007-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20070906/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20070906-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Oktober 1996
 
-(Stand am 12. April 2005)
+(Stand am 18. September 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der Notwendigkeit, die menschliche Umwelt im allgemeinen und
@@ -33,8 +33,9 @@ und mit der Verhütung der Meeresverschmutzung befassen, insbesondere das Intern
 in der jeweils geltenden Fassung4 und das Internationale Übereinkommen von 19735
 zur Verhütung der Meeresverschmutzung durch Schiffe in der Fassung des Protokolls von 19786 zu dem Übereinkommen in seiner jeweils geltenden Fassung, sowie
 der zügigen Erarbeitung verschärfter Normen für Entwurf, Betrieb und Instandhaltung von Schiffen, die Öl befördern, und der Küste vorgelagerten Einrichtungen
-sowie eingedenk der Tatsache, dass im Fall eines Ölverschmutzungsereignisses sofortige und wirksame Massnahmen wesentlich sind, um den Schaden, der aus einem
-solchen Ereignis entstehen kann, auf ein Mindestmass zu beschränken,
+sowie eingedenk der Tatsache, dass im Fall eines Ölverschmutzungsereignisses
+sofortige und wirksame Massnahmen wesentlich sind, um den Schaden, der aus
+einem solchen Ereignis entstehen kann, auf ein Mindestmass zu beschränken,
 unter Betonung der Bedeutung einer wirksamen Vorbereitung für die Bekämpfung
 von Ölverschmutzungsereignissen sowie der wichtigen Rolle, die in diesem Zusammenhang der Mineralölwirtschaft und der Schifffahrtsindustrie zukommt
 sowie in Erkenntnis der Bedeutung gegenseitiger Unterstützung und internationaler
@@ -81,7 +82,7 @@ besonderen Bedürfnisse der Entwicklungsländer und insbesondere der kleinen Ins
 in der Erwägung, dass diese Ziele am besten durch den Abschluss eines Internationalen Übereinkommens über Vorsorge, Bekämpfung und Zusammenarbeit auf dem
 Gebiet der Ölverschmutzung erreicht werden können –
 sind wie folgt übereingekommen:
-Artikel 1
+Art. 1
 
 Allgemeine Bestimmungen
 
@@ -91,8 +92,7 @@ Massnahmen im Einklang mit diesem Übereinkommen und seiner Anlage zu ergreifen,
 jede Bezugnahme auf dieses Übereinkommen ist gleichzeitig eine Bezugnahme auf
 die Anlage.
 (3) Dieses Übereinkommen findet keine Anwendung auf Kriegsschiffe, Flottenhilfsschiffe oder sonstige einem Staat gehörende oder von ihm betriebene Schiffe, die
-derzeit im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken
-7
+derzeit im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken die7
 8
 
 2
@@ -105,9 +105,9 @@ der Ölverschmutzung – Übereink.
 
 0.814.290
 
-dienen. Jedoch stellt jede Vertragspartei durch geeignete, den Betrieb oder die
-Betriebsfähigkeit nicht beeinträchtigende Massnahmen sicher, dass derartige ihr gehörende oder von ihr betriebene Schiffe soweit zumutbar und durchführbar in Übereinstimmung mit diesem Übereinkommen handeln.
-Artikel 2
+nen. Jedoch stellt jede Vertragspartei durch geeignete, den Betrieb oder die Betriebsfähigkeit nicht beeinträchtigende Massnahmen sicher, dass derartige ihr gehörende
+oder von ihr betriebene Schiffe soweit zumutbar und durchführbar in Übereinstimmung mit diesem Übereinkommen handeln.
+Art. 2
 
 Begriffsbestimmungen
 
@@ -122,7 +122,9 @@ Heizöl, Ölschlamm, Ölrückstände und Raffinerieerzeugnisse.
 
 Der Ausdruck «Ölverschmutzungsereignis» bezeichnet einen Vorfall oder
 eine Reihe von Vorfällen gleichen Ursprungs, die zu einem Einleiten von Öl
-führen oder führen können, die Meeresumwelt, die Küste oder damit zusammenhängende Interessen eines oder mehrerer Staaten bedrohen oder bedrohen können und Notfallmassnahmen oder andere sofortige Bekämpfungsmassnahmen erfordern.
+führen oder führen können, die Meeresumwelt, die Küste oder damit
+zusammenhängende Interessen eines oder mehrerer Staaten bedrohen oder
+bedrohen können und Notfallmassnahmen oder andere sofortige Bekämpfungsmassnahmen erfordern.
 
 3.
 
@@ -150,7 +152,7 @@ Der Ausdruck «Organisation» bezeichnet die Internationale SeeschifffahrtsOrgan
 
 Der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Organisation.
 
-Artikel 3
+Art. 3
 
 Notfallpläne für Ölverschmutzungen
 
@@ -177,7 +179,7 @@ für die sie dies als zweckmässig erachtet, über Notfallpläne für Ölverschm
 verfügen oder ähnliche Vorkehrungen getroffen haben, die mit dem nach Artikel 6
 geschaffenen innerstaatlichen System abgestimmt und nach den von der zuständigen
 innerstaatlichen Behörde vorgesehenen Verfahren genehmigt sind.
-Artikel 4
+Art. 4
 
 Verfahren zur Meldung von Ölverschmutzungen
 
@@ -189,7 +191,8 @@ a)
 
 schreibt vor, dass Kapitäne oder andere für Schiffe, die ihre Flagge führen,
 verantwortliche Personen sowie für der Küste vorgelagerte Einrichtungen in
-ihrem Hoheitsbereich verantwortliche Personen unverzüglich jedes Vorkommnis auf ihrem Schiff beziehungsweise auf ihrer der Küste vorgelagerten Einrichtung, bei dem tatsächlich oder wahrscheinlich Öl ins Meer gelangt, melden, und zwar
+ihrem Hoheitsbereich verantwortliche Personen unverzüglich jedes Vorkommnis auf ihrem Schiff beziehungsweise auf ihrer der Küste vorgelagerten Einrichtung, bei dem tatsächlich oder wahrscheinlich Öl ins Meer
+gelangt, melden, und zwar
 i) im Fall eines Schiffes dem nächstgelegenen Küstenstaat,
 ii) im Fall einer der Küste vorgelagerten Einrichtung dem Staat, dessen
 Hoheitsgewalt die Einrichtung untersteht;
@@ -214,7 +217,8 @@ d)
 weist ihre für die Überwachung des Meeres verantwortlichen Schiffe und
 Luftfahrzeuge und anderen zuständigen Dienststellen oder Bediensteten an,
 der zuständigen innerstaatlichen Behörde beziehungsweise dem nächstgelegenen Küstenstaat unverzüglich jedes beobachtete Vorkommnis auf See, in
-einem Seehafen oder in einer Ölumschlaganlage, bei dem Öl ins Meer gelangt, oder das Vorhandensein von Öl im Meer zu melden;
+einem Seehafen oder in einer Ölumschlaganlage, bei dem Öl ins Meer
+gelangt, oder das Vorhandensein von Öl im Meer zu melden;
 
 Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
 der Ölverschmutzung – Übereink.
@@ -230,13 +234,13 @@ gelangt, oder das Vorhandensein von Öl im Meer zu melden.
 (2) Die Meldungen nach Absatz 1 Buchstabe a Ziffer i haben nach den von der
 Organisation erarbeiteten Vorschriften und auf der Grundlage der von der Organisation beschlossenen Richtlinien und allgemeinen Grundsätze zu erfolgen. Die Meldungen nach Absatz 1 Buchstabe a Ziffer ii sowie nach Absatz 1 Buchstaben b, c
 und d haben nach den von der Organisation beschlossenen Richtlinien und allgemeinen Grundsätzen zu erfolgen, soweit diese anwendbar sind.
-Artikel 5
+Art. 5
 
 Massnahmen bei Eingang einer Ölverschmutzungsmeldung
 
-(1) Geht bei einer Vertragspartei eine Meldung im Sinne des Artikels 4 oder eine aus
-anderen Quellen stammende Mitteilung über eine Verschmutzung ein, so hat diese
-Vertragspartei
+(1) Geht bei einer Vertragspartei eine Meldung im Sinne des Artikels 4 oder eine
+aus anderen Quellen stammende Mitteilung über eine Verschmutzung ein, so hat
+diese Vertragspartei
 a)
 
 durch eine Bewertung des Vorkommnisses festzustellen, ob es sich um ein
@@ -244,7 +248,8 @@ durch eine Bewertung des Vorkommnisses festzustellen, ob es sich um ein
 
 b)
 
-Art, Ausmass und mögliche Folgen des Ölverschmutzungsereignisses zu bewerten;
+Art, Ausmass und mögliche Folgen des Ölverschmutzungsereignisses zu
+bewerten;
 
 c)
 
@@ -263,12 +268,13 @@ Angaben nach Absatz 1 Buchstaben b und c zur Verfügung stellen.
 (3) Wenn es durch die Schwere des Ölverschmutzungsereignisses gerechtfertigt ist,
 werden andere davon betroffene Staaten dringend ersucht, die Organisation unmittelbar oder gegebenenfalls über die zuständigen regionalen Organisationen oder Einrichtungen über ihre Bewertung des Ausmasses der Bedrohung ihrer Interessen sowie über alle ergriffenen oder geplanten Massnahmen zu unterrichten.
 (4) Die Vertragsparteien sollen, soweit durchführbar, für den Informationsaustausch
-und Nachrichtenverkehr mit anderen Staaten und der Organisation das von der Organisation ausgearbeitete Verfahren zur Meldung von Ölverschmutzungen benutzen.
+und Nachrichtenverkehr mit anderen Staaten und der Organisation das von der
+Organisation ausgearbeitete Verfahren zur Meldung von Ölverschmutzungen benutzen.
 
 5
 
 0.814.290
-Artikel 6
+Art. 6
 
 Schutz des ökologischen Gleichgewichts
 
@@ -294,7 +300,8 @@ allein oder im Rahmen zwei- oder mehrseitiger Zusammenarbeit sowie gegebenenfall
 mit Hafenbehörden und sonstigen in Betracht kommenden Stellen folgendes vor:
 a)
 
-einen Grundbestand an dezentral gelagertem und der jeweiligen Gefahr angemessenem Gerät zur Bekämpfung ausgelaufenen Öls samt den dazugehörigen Einsatzplänen;
+einen Grundbestand an dezentral gelagertem und der jeweiligen Gefahr
+angemessenem Gerät zur Bekämpfung ausgelaufenen Öls samt den dazugehörigen Einsatzplänen;
 
 b)
 
@@ -312,8 +319,9 @@ d)
 einen Mechanismus oder eine Regelung zur Koordinierung der Bekämpfung
 eines Ölverschmutzungsereignisses, gegebenenfalls einschliesslich der Möglichkeiten zur Mobilisierung der erforderlichen Einsatzkräfte und -mittel.
 
-(3) Jede Vertragspartei stellt sicher, dass die Organisation entweder unmittelbar oder
-über die zuständige regionale Organisation oder die zuständigen regionalen Einrichtungen laufend unterrichtet wird über
+(3) Jede Vertragspartei stellt sicher, dass die Organisation entweder unmittelbar
+oder über die zuständige regionale Organisation oder die zuständigen regionalen
+Einrichtungen laufend unterrichtet wird über
 a)
 
 6
@@ -335,30 +343,33 @@ c)
 
 ihren innerstaatlichen Vorsorgeplan.
 
-Artikel 7
+Art. 7
 
 Internationale Zusammenarbeit bei der Verschmutzungsbekämpfung
 
-(1) Die Vertragsparteien kommen überein, auf Ersuchen einer tatsächlich oder wahrscheinlich betroffenen Vertragspartei im Rahmen ihrer Möglichkeiten sowie der
-Verfügbarkeit geeigneter Einsatzkräfte und -mittel bei der Bekämpfung eines Ölverschmutzungsereignisses zusammenzuarbeiten und Beratungsleistungen, technische
-Unterstützung und Gerät zur Verfügung zu stellen, wenn dies wegen der Schwere
-des Ereignisses gerechtfertigt ist. Die Finanzierung der Kosten solcher Hilfsmassnahmen erfolgt auf der Grundlage der in der Anlage enthaltenen Bestimmungen.
-(2) Eine Vertragspartei, die um Hilfsmassnahmen ersucht hat, kann die Organisation
-um Mithilfe bei der Feststellung von Quellen zur vorläufigen Finanzierung der Kosten nach Absatz 1 bitten.
+(1) Die Vertragsparteien kommen überein, auf Ersuchen einer tatsächlich oder
+wahrscheinlich betroffenen Vertragspartei im Rahmen ihrer Möglichkeiten sowie
+der Verfügbarkeit geeigneter Einsatzkräfte und -mittel bei der Bekämpfung eines
+Ölverschmutzungsereignisses zusammenzuarbeiten und Beratungsleistungen, technische Unterstützung und Gerät zur Verfügung zu stellen, wenn dies wegen der
+Schwere des Ereignisses gerechtfertigt ist. Die Finanzierung der Kosten solcher
+Hilfsmassnahmen erfolgt auf der Grundlage der in der Anlage enthaltenen Bestimmungen.
+(2) Eine Vertragspartei, die um Hilfsmassnahmen ersucht hat, kann die Organisation um Mithilfe bei der Feststellung von Quellen zur vorläufigen Finanzierung der
+Kosten nach Absatz 1 bitten.
 (3) Im Einklang mit den geltenden internationalen Übereinkünften ergreift jede
 Vertragspartei die erforderlichen Rechts- oder Verwaltungsmassnahmen,
 a)
 
-um die Ankunft und die Benutzung von Schiffen, Luftfahrzeugen und sonstigen Verkehrsmitteln, die bei der Bekämpfung eines Ölverschmutzungsereignisses oder für die Beförderung von Personal, Ladung, Material und Gerät, welche für die Bekämpfung eines solchen Ereignisses benötigt werden,
-eingesetzt sind, in ihrem Hoheitsgebiet sowie die Ausfahrt dieser Schiffe,
-Luftfahrzeuge und sonstigen Verkehrsmittel aus ihrem Hoheitsgebiet zu erleichtern,
+um die Ankunft und die Benutzung von Schiffen, Luftfahrzeugen und sonstigen Verkehrsmitteln, die bei der Bekämpfung eines Ölverschmutzungsereignisses oder für die Beförderung von Personal, Ladung, Material und
+Gerät, welche für die Bekämpfung eines solchen Ereignisses benötigt werden, eingesetzt sind, in ihrem Hoheitsgebiet sowie die Ausfahrt dieser Schiffe, Luftfahrzeuge und sonstigen Verkehrsmittel aus ihrem Hoheitsgebiet zu
+erleichtern,
 
 b)
 
 um die zügige Verbringung von Personal, Ladung, Material und Gerät, die
-unter Buchstabe a genannt sind, in und durch ihr Hoheitsgebiet sowie aus ihrem Hoheitsgebiet zu erleichtern.
+unter Buchstabe a genannt sind, in und durch ihr Hoheitsgebiet sowie aus
+ihrem Hoheitsgebiet zu erleichtern.
 
-Artikel 8
+Art. 8
 
 Forschung und Entwicklung
 
@@ -367,21 +378,25 @@ Organisation oder die zuständigen regionalen Organisationen oder Einrichtungen 
 der Förderung von Forschungs- und Entwicklungsvorhaben zur Hebung des Standes
 der Technik im Bereich der Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung sowie beim Austausch der Ergebnisse solcher Vorhaben einschliesslich
 Technologien und Verfahren der Überwachung, Eindämmung, Wiedergewinnung,
-Dispersion und Reinigung sowie sonstiger Methoden zur Verringerung oder Milderung der Auswirkungen von Ölverschmutzungen und zur Wiederherstellung des ursprünglichen Zustands zusammenzuarbeiten.
-(2) Zu diesem Zweck verpflichten sich die Vertragsparteien, unmittelbar oder gegebenenfalls über die Organisation oder die zuständigen regionalen Organisationen
-oder Einrichtungen die notwendigen Verbindungen zwischen den Forschungseinrichtungen der Vertragsparteien herzustellen.
+Dispersion und Reinigung sowie sonstiger Methoden zur Verringerung oder Milderung der Auswirkungen von Ölverschmutzungen und zur Wiederherstellung des
+ursprünglichen Zustands zusammenzuarbeiten.
+
 7
 
 0.814.290
 
 Schutz des ökologischen Gleichgewichts
 
+(2) Zu diesem Zweck verpflichten sich die Vertragsparteien, unmittelbar oder gegebenenfalls über die Organisation oder die zuständigen regionalen Organisationen
+oder Einrichtungen die notwendigen Verbindungen zwischen den Forschungseinrichtungen der Vertragsparteien herzustellen.
 (3) Die Vertragsparteien kommen überein, unmittelbar oder über die Organisation
 oder die zuständigen regionalen Organisationen oder Einrichtungen zusammenzuarbeiten, um gegebenenfalls die regelmässige Veranstaltung internationaler wissenschaftlicher Tagungen über einschlägige Themen zu fördern, insbesondere über
 technologische Fortschritte bei Verfahren und Geräten zur Bekämpfung von Ölverschmutzungen.
-(4) Die Vertragsparteien kommen überein, über die Organisation oder andere zuständige internationale Organisationen die Ausarbeitung von Normen zu fördern,
-durch welche die Kompatibilität der Verfahren und Geräte zur Bekämpfung von Ölverschmutzungen sichergestellt wird.
-Artikel 9
+(4) Die Vertragsparteien kommen überein, über die Organisation oder andere
+zuständige internationale Organisationen die Ausarbeitung von Normen zu fördern,
+durch welche die Kompatibilität der Verfahren und Geräte zur Bekämpfung von
+Ölverschmutzungen sichergestellt wird.
+Art. 9
 
 Technische Zusammenarbeit
 
@@ -406,31 +421,31 @@ d)
 
 zur Einleitung gemeinsamer Forschungs- und Entwicklungsvorhaben.
 
-(2) Die Vertragsparteien verpflichten sich, entsprechend ihren innerstaatlichen Gesetzen, sonstigen Vorschriften und politischen Grundsätzen beim Technologietransfer hinsichtlich der Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung
-tatkräftig zusammenzuarbeiten.
-Artikel 10
+(2) Die Vertragsparteien verpflichten sich, entsprechend ihren innerstaatlichen
+Gesetzen, sonstigen Vorschriften und politischen Grundsätzen beim Technologietransfer hinsichtlich der Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung tatkräftig zusammenzuarbeiten.
+Art. 10
 
 Förderung zwei- und mehrseitiger Zusammenarbeit
 bei Vorsorge- und Bekämpfungsmassnahmen
 
 Die Vertragsparteien bemühen sich um den Abschluss zwei- oder mehrseitiger
 Übereinkünfte über die Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung. Abschriften derartiger Übereinkünfte sind der Organisation zu übermitteln, die sie den Vertragsparteien auf Ersuchen zur Verfügung stellen soll.
-Artikel 11
-
-Verhältnis zu anderen Übereinkommen und sonstigen
-internationalen Übereinkünften
-
-Dieses Übereinkommen ist nicht so auszulegen, als ändere es die Rechte oder Pflichten irgendeiner Vertragspartei aufgrund anderer Übereinkommen oder sonstiger
-internationaler Übereinkünfte.
 
 8
 
 Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
 der Ölverschmutzung – Übereink.
 
-Artikel 12
+Art. 11
 
 0.814.290
+
+Verhältnis zu anderen Übereinkommen und sonstigen
+internationalen Übereinkünften
+
+Dieses Übereinkommen ist nicht so auszulegen, als ändere es die Rechte oder Pflichten irgendeiner Vertragspartei aufgrund anderer Übereinkommen oder sonstiger
+internationaler Übereinkünfte.
+Art. 12
 
 Institutionelle Regelungen
 
@@ -471,12 +486,6 @@ d)
 technische Hilfe:
 i) Erleichterung der Gewährung technischer Hilfe an Staaten, die national
 oder regional Möglichkeiten zur Bekämpfung von Ölverschmutzungsereignissen schaffen;
-ii) Erleichterung der Gewährung technischer Hilfe sowie von Beratungsleistungen auf Ersuchen von Staaten, die von schweren Ölverschmutzungsereignissen betroffen sind.
-
-(2) Bei der Ausführung der in diesem Artikel genannten Tätigkeiten bemüht sich die
-Organisation, unter Nutzung der Erfahrungen der Staaten, regionaler Übereinkünfte
-und von Vereinbarungen der Wirtschaft sowie unter besonderer Berücksichtigung
-der Bedürfnisse der Entwicklungsländer die Fähigkeit der Staaten zu fördern, sich
 
 9
 
@@ -484,16 +493,23 @@ der Bedürfnisse der Entwicklungsländer die Fähigkeit der Staaten zu fördern,
 
 Schutz des ökologischen Gleichgewichts
 
-einzeln oder mittels regionaler Regelungen auf Ölverschmutzungsereignisse vorzubereiten und sie zu bekämpfen.
+ii)
+
+Erleichterung der Gewährung technischer Hilfe sowie von Beratungsleistungen auf Ersuchen von Staaten, die von schweren Ölverschmutzungsereignissen betroffen sind.
+
+(2) Bei der Ausführung der in diesem Artikel genannten Tätigkeiten bemüht sich
+die Organisation, unter Nutzung der Erfahrungen der Staaten, regionaler Übereinkünfte und von Vereinbarungen der Wirtschaft sowie unter besonderer Berücksichtigung der Bedürfnisse der Entwicklungsländer die Fähigkeit der Staaten zu fördern,
+sich einzeln oder mittels regionaler Regelungen auf Ölverschmutzungsereignisse
+vorzubereiten und sie zu bekämpfen.
 (3) Die Umsetzung dieses Artikels erfolgt nach einem Programm, das von der Organisation ausgearbeitet und fortlaufend überprüft wird.
-Artikel 13
+Art. 13
 
 Bewertung des Übereinkommens
 
 Die Vertragsparteien bewerten innerhalb der Organisation die Wirksamkeit des
 Übereinkommens im Verhältnis zu seinen Zielen, insbesondere im Hinblick auf die
 Grundsätze zur Regelung von Zusammenarbeit und Hilfeleistung.
-Artikel 14
+Art. 14
 
 Änderungen
 
@@ -530,36 +546,40 @@ f)
 i)
 ii)
 
-g)
-
 10
-
-i)
 
 Eine Änderung eines Artikels oder der Anlage des Übereinkommens
 gilt als an dem Tag angenommen, an dem sie von zwei Dritteln der
 Vertragsparteien angenommen wird.
 Eine Änderung eines Anhangs gilt nach Ablauf eines vom Ausschuss
 für den Schutz der Meeresumwelt zur Zeit der Beschlussfassung über
-die Änderung festzusetzenden Zeitabschnitts, der mindestens zehn Monate betragen muss, als angenommen, sofern nicht innerhalb dieser Zeit
-mindestens ein Drittel der Vertragsparteien dem Generalsekretär einen
-Einspruch übermittelt.
-Eine nach Buchstabe f Ziffer i angenommene Änderung eines Artikels
-oder der Anlage des Übereinkommens tritt sechs Monate nach dem
-Tag, an dem sie als angenommen gilt, für die Vertragsparteien in Kraft,
-die dem Generalsekretär notifiziert haben, dass sie die Änderung annehmen.
+die Änderung festzusetzenden Zeitabschnitts, der mindestens zehn
+Monate betragen muss, als angenommen, sofern nicht innerhalb dieser
 
 Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
 der Ölverschmutzung – Übereink.
 
-ii)
-
 0.814.290
 
+Zeit mindestens ein Drittel der Vertragsparteien dem Generalsekretär
+einen Einspruch übermittelt.
+g)
+
+i)
+
+ii)
+
+Eine nach Buchstabe f Ziffer i angenommene Änderung eines Artikels
+oder der Anlage des Übereinkommens tritt sechs Monate nach dem
+Tag, an dem sie als angenommen gilt, für die Vertragsparteien in Kraft,
+die dem Generalsekretär notifiziert haben, dass sie die Änderung
+annehmen.
 Eine nach Buchstabe f Ziffer ii angenommene Änderung eines Anhangs
-tritt sechs Monate nach dem Tag, an dem sie als angenommen gilt, für alle Vertragsparteien mit Ausnahme derjenigen in Kraft, die vor diesem
+tritt sechs Monate nach dem Tag, an dem sie als angenommen gilt, für
+alle Vertragsparteien mit Ausnahme derjenigen in Kraft, die vor diesem
 Tag Einspruch gegen die Änderung eingelegt haben. Eine Vertragspartei
-kann einen früher übermittelten Einspruch jederzeit zurücknehmen, indem sie dem Generalsekretär eine diesbezügliche Notifikation übermittelt.
+kann einen früher übermittelten Einspruch jederzeit zurücknehmen,
+indem sie dem Generalsekretär eine diesbezügliche Notifikation übermittelt.
 
 (3) Änderung durch eine Konferenz:
 a)
@@ -570,7 +590,8 @@ Vertragsparteien zur Prüfung von Änderungen ein.
 b)
 
 Eine von einer solchen Konferenz mit Zweidrittelmehrheit der anwesenden
-und abstimmenden Vertragsparteien beschlossene Änderung wird vom Generalsekretär allen Vertragsparteien zur Annahme zugeleitet.
+und abstimmenden Vertragsparteien beschlossene Änderung wird vom
+Generalsekretär allen Vertragsparteien zur Annahme zugeleitet.
 
 c)
 
@@ -581,38 +602,41 @@ diesen Verfahren in Kraft.
 (4) Für die Beschlussfassung über eine Änderung, durch die eine Anlage oder ein
 Anhang hinzugefügt wird, und für das Inkrafttreten einer solchen Änderung gelten
 die Verfahren, die auf eine Änderung der Anlage anwendbar sind.
-(5) Eine Vertragspartei, die eine Änderung eines Artikels oder der Anlage nach Absatz 2 Buchstabe f Ziffer i oder eine Änderung nach Absatz 4, durch die eine Anlage
-oder ein Anhang hinzugefügt wird, nicht angenommen hat oder die einen Einspruch
-gegen eine Änderung eines Anhangs nach Absatz 2 Buchstabe f Ziffer ii übermittelt
-hat, gilt lediglich für den Zweck der Anwendung der entsprechenden Änderung als
-Nichtvertragspartei, und zwar bis zur Einreichung einer Annahmenotifikation nach
-Absatz 2 Buchstabe f Ziffer i oder zur Rücknahme des Einspruchs nach Absatz 2
-Buchstabe g Ziffer ii.
+(5) Eine Vertragspartei, die eine Änderung eines Artikels oder der Anlage nach
+Absatz 2 Buchstabe f Ziffer i oder eine Änderung nach Absatz 4, durch die eine
+Anlage oder ein Anhang hinzugefügt wird, nicht angenommen hat oder die einen
+Einspruch gegen eine Änderung eines Anhangs nach Absatz 2 Buchstabe f Ziffer ii
+übermittelt hat, gilt lediglich für den Zweck der Anwendung der entsprechenden
+Änderung als Nichtvertragspartei, und zwar bis zur Einreichung einer Annahmenotifikation nach Absatz 2 Buchstabe f Ziffer i oder zur Rücknahme des Einspruchs
+nach Absatz 2 Buchstabe g Ziffer ii.
 (6) Der Generalsekretär unterrichtet alle Vertragsparteien von jeder Änderung, die
 nach diesem Artikel in Kraft tritt, sowie vom Tag ihres Inkrafttretens.
-(7) Jede Notifikation der Annahme einer Änderung, des Einspruchs gegen eine Änderung oder der Rücknahme eines Einspruchs aufgrund dieses Artikels wird dem
+(7) Jede Notifikation der Annahme einer Änderung, des Einspruchs gegen eine
+Änderung oder der Rücknahme eines Einspruchs aufgrund dieses Artikels wird dem
 Generalsekretär schriftlich übermittelt; dieser unterrichtet die Vertragsparteien über
 jede solche Notifikation und den Tag ihres Eingangs.
 (8) Anhänge dürfen nur Bestimmungen technischer Art enthalten.
-Artikel 15
+11
+
+0.814.290
+Art. 15
+
+Schutz des ökologischen Gleichgewichts
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
 (1) Dieses Übereinkommen liegt vom 30. November 1990 bis zum 29. November
-1991 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf. Jeder Staat kann Vertragspartei werden,
+1991 am Sitz der Organisation zur Unterzeichnung und danach zum Beitritt auf.
+Jeder Staat kann Vertragspartei werden,
 a)
 
 indem er es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
 unterzeichnet;
-11
-
-0.814.290
-
-Schutz des ökologischen Gleichgewichts
 
 b)
 
-indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnet und später ratifiziert, annimmt oder genehmigt;
+indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
+unterzeichnet und später ratifiziert, annimmt oder genehmigt;
 
 c)
 
@@ -620,11 +644,13 @@ indem er ihm beitritt.
 
 (2) Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
 Hinterlegung einer entsprechenden Urkunde beim Generalsekretär.
-Artikel 16
+Art. 16
 
 Inkrafttreten
 
-(1) Dieses Übereinkommen tritt zwölf Monate nach dem Tag in Kraft, an dem mindestens fünfzehn Staaten es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder die erforderlichen Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden nach Artikel 15 hinterlegt haben.
+(1) Dieses Übereinkommen tritt zwölf Monate nach dem Tag in Kraft, an dem mindestens fünfzehn Staaten es ohne Vorbehalt der Ratifikation, Annahme oder
+Genehmigung unterzeichnet oder die erforderlichen Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunden nach Artikel 15 hinterlegt haben.
 (2) Für Staaten, die eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen hinterlegt haben, nachdem die Erfordernisse für
 sein Inkrafttreten erfüllt sind, aber vor dem Tag des Inkrafttretens, wird die Ratifikation, die Annahme, die Genehmigung oder der Beitritt am Tag des Inkrafttretens
 des Übereinkommens oder drei Monate nach dem Tag der Hinterlegung der Urkunde wirksam, je nachdem, welcher Zeitpunkt später liegt.
@@ -634,17 +660,25 @@ tritt das Übereinkommen drei Monate nach dem Tag der Hinterlegung der Urkunde
 in Kraft.
 (4) Jede Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, die nach
 dem Tag, an dem eine Änderung dieses Übereinkommens nach Artikel 14 als angenommen gilt, hinterlegt wird, gilt für das Übereinkommen in seiner geänderten Fassung.
-Artikel 17
+Art. 17
 
 Kündigung
 
-(1) Dieses Übereinkommen kann von jeder Vertragspartei jederzeit nach Ablauf von
-fünf Jahren nach dem Tag seines Inkrafttretens für die betreffende Vertragspartei
-gekündigt werden.
+(1) Dieses Übereinkommen kann von jeder Vertragspartei jederzeit nach Ablauf
+von fünf Jahren nach dem Tag seines Inkrafttretens für die betreffende Vertragspartei gekündigt werden.
 (2) Die Kündigung erfolgt durch schriftliche Notifikation an den Generalsekretär.
 (3) Eine Kündigung wird zwölf Monate nach Eingang der Kündigungsnotifikation
-beim Generalsekretär oder nach Ablauf eines gegebenenfalls in der Notifikation bezeichneten längeren Zeitabschnitts wirksam.
-Artikel 18
+beim Generalsekretär oder nach Ablauf eines gegebenenfalls in der Notifikation
+bezeichneten längeren Zeitabschnitts wirksam.
+
+12
+
+Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
+der Ölverschmutzung – Übereink.
+
+Art. 18
+
+0.814.290
 
 Verwahrer
 
@@ -652,32 +686,24 @@ Verwahrer
 (2) Der Generalsekretär
 a)
 
-12
-
 unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
 oder ihm beigetreten sind,
-
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
-
-0.814.290
-
-i)
-
-von jeder neuen Unterzeichnung oder Hinterlegung einer Ratifikations-,
+i) von jeder neuen Unterzeichnung oder Hinterlegung einer Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde unter Angabe des
 Zeitpunkts,
 ii) vom Zeitpunkt des Inkrafttretens des Übereinkommens und
 iii) von der Hinterlegung jeder Urkunde zur Kündigung des Übereinkommens sowie vom Zeitpunkt ihres Eingangs und vom Zeitpunkt des
 Wirksamwerdens der Kündigung;
+
 b)
 
 übermittelt allen Staaten, die das Übereinkommen unterzeichnet haben oder
 ihm beigetreten sind, beglaubigte Abschriften.
 
-(3) Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Verwahrer dem Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung
+(3) Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Verwahrer dem
+Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung
 und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen9.
-Artikel 19
+Art. 19
 
 Sprachen
 
@@ -702,8 +728,10 @@ Anlage
 Erstattung der Kosten für Hilfeleistungen
 (1) a) Sofern nicht bereits vor dem Ölverschmutzungsereignis auf zwei- oder
 mehrseitiger Grundlage eine Übereinkunft über die finanziellen Regelungen
-bezüglich der Massnahmen der Vertragsparteien zur Bekämpfung von Ölverschmutzungsereignissen geschlossen worden ist, tragen die Vertragsparteien die Kosten ihrer jeweiligen Massnahmen zur Bekämpfung der Verschmutzung nach Massgabe der Ziffer i oder ii.
-i) Wurde die Massnahme von einer Vertragspartei auf ausdrückliches Ersuchen einer anderen Vertragspartei ergriffen, so hat die ersuchende
+bezüglich der Massnahmen der Vertragsparteien zur Bekämpfung von
+Ölverschmutzungsereignissen geschlossen worden ist, tragen die Vertragsparteien die Kosten ihrer jeweiligen Massnahmen zur Bekämpfung der Verschmutzung nach Massgabe der Ziffer i oder ii.
+i) Wurde die Massnahme von einer Vertragspartei auf ausdrückliches
+Ersuchen einer anderen Vertragspartei ergriffen, so hat die ersuchende
 Vertragspartei der hilfeleistenden Vertragspartei die Kosten für ihre
 Massnahme zu erstatten. Die ersuchende Vertragspartei kann ihr Ersuchen jederzeit widerrufen, hat aber in diesem Fall die der hilfeleistenden Vertragspartei bereits entstandenen oder von ihr übernommenen
 Kosten zu tragen.
@@ -722,9 +750,10 @@ die anlässlich der Hilfeleistung getätigten Ausgaben, so kann die um Hilfe ers
 oder um Herabsetzung der nach Absatz 2 berechneten Kosten ersuchen. Sie kann
 auch um Aufschub der Erstattung dieser Kosten ersuchen. Bei der Prüfung eines
 solchen Ersuchens berücksichtigen die hilfeleistenden Vertragsparteien in angemessener Weise die Bedürfnisse der Entwicklungsländer.
-(4) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es in irgendeiner Weise die Rechte der Vertragsparteien, von Dritten die Kosten für Massnahmen
-zur Bekämpfung einer Verschmutzung oder einer drohenden Verschmutzung aufgrund anderer anwendbarer Bestimmungen und Regeln des innerstaatlichen Rechtes
-und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden
+(4) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es in irgendeiner Weise die Rechte der Vertragsparteien, von Dritten die Kosten für Massnahmen zur Bekämpfung einer Verschmutzung oder einer drohenden Verschmutzung
+aufgrund anderer anwendbarer Bestimmungen und Regeln des innerstaatlichen
+Rechtes und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale
+Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und das Internationale Übereinkommen von 1971 über die Errichtung eines
 14
 
 Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
@@ -732,7 +761,8 @@ der Ölverschmutzung – Übereink.
 
 0.814.290
 
-und das Internationale Übereinkommen von 1971 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden sowie spätere Änderungen dieser Übereinkommen besonders zu beachten.
+Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden sowie
+spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
 15
 
@@ -740,15 +770,14 @@ und das Internationale Übereinkommen von 1971 über die Errichtung eines Intern
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 17. Dezember 2004
+Geltungsbereich am 18. September 2007
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
 Ägypten
+Algerien
 Angola
 Antigua und Barbuda
 Argentinien
@@ -759,8 +788,10 @@ Bangladesch
 Brasilien
 Bulgarien
 Chile
-China*
-Dänemark*
+China
+Hongkong
+Macau
+Dänemark
 Färöer
 Deutschland
 Dominica
@@ -769,6 +800,7 @@ Ecuador
 El Salvador
 Finnland
 Frankreich
+Gabun
 Georgien
 Griechenland
 Guinea
@@ -784,40 +816,43 @@ Japan
 Jordanien
 Kanada
 Kap Verde
+Katar
 Kenia
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Lettland
 
 29. Juni
-1992
+8. März
 4. Oktober
-2001 B
 5. Januar
-1999 B
 13. Juli
-1994
 16. Juli
-2004 B
 6. Juli
-1992 B
 4. Oktober
-2001 B
 23. Juli
-2004 B
 21. Juli
-1998
 5. April
-2001 B
 15. Oktober
-1997 B
 30. März
+
+16
+
+Inkrafttreten
+
+1992
+2005 B
+2001 B
+1999 B
+1994
+2004 B
+1992 B
+2001 B
+2004 B
+1998
+2001 B
+1997 B
 1998 B
-22. Oktober
-1996
+
+22. Oktober 1996
 18. Februar
 2003
 15. Februar
@@ -828,17 +863,17 @@ Lettland
 1998 B
 29. Januar
 2002 B
-9. Oktober
-1995 B
+9. Oktober 1995 B
 21. Juli
 1993
 6. November 1992
+12. April
+2005 B
 20. Februar
 1996 B
 7. März
 1995
-2. Oktober
-2002
+2. Oktober 2002
 10. Dezember 1997 B
 17. November 1997 B
 25. Februar
@@ -852,49 +887,47 @@ Lettland
 2. März
 1999
 8. September 2000 B
-17. Oktober
-1995 B
+17. Oktober 1995 B
 14. April
 2004 B
 7. März
 1994 B
 4. Juli
 2003 B
+8. Mai
+2007 B
 21. Juli
 1999 B
 5. Januar
 2000 B
-7. Dezember 2004 B
-7. September 2004 B
-9. November 1999 B
-12. Januar
-1998 B
-30. November 2001 B
 
 13. Mai
 1995
+8. Juni
+2005
 4. Januar
 2002
 5. April
 1999
 13. Mai
 1995
-16. Oktober
-2004
+16. Oktober 2004
 13. Mai
 1995
 4. Januar
 2002
-23. Oktober
-2004
-21. Oktober
-1998
+23. Oktober 2004
+21. Oktober 1998
 5. Juli
 2001
 15. Januar
 1998
 30. Juni
 1998
+01. Mai
+2001
+01. Mai
+2001
 22. Januar
 1997
 18. Februar
@@ -912,6 +945,8 @@ Lettland
 1995
 13. Mai
 1995
+12. Juli
+2005
 20. Mai
 1996
 7. Juni
@@ -939,22 +974,12 @@ Lettland
 2004
 13. Mai
 1995
-4. Oktober
-2003
-21. Oktober
-1999
+4. Oktober 2003
+8. August
+2007
+21. Oktober 1999
 5. April
 2000
-7. Dezember 2004
-7. September 2005
-9. Februar
-2000
-12. April
-1998
-28. Februar
-2002
-
-16
 
 0.814.290
 
@@ -966,8 +991,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
+Lettland
+Libanon
 Liberia
 Libyen
 Litauen
@@ -980,13 +1011,16 @@ Mauretanien
 Mauritius
 Mexiko
 Monaco
+Mosambik
+Namibia
 Neuseeland
-Niederlande*
+Niederlande a
 Nigeria
 Norwegen
 Pakistan
 Peru
 Polen
+Portugal
 Rumänien
 St. Lucia
 Samoa
@@ -997,21 +1031,22 @@ Seychellen
 Singapur
 Slowenien
 Spanien
+St. Kitts und Nevis
 Syrien
+Tansania
 Thailand
 Tonga
 Trinidad und Tobago
-Tunesien
-Türkei
-Uruguay
-Vanuatu
-Venezuela
-Vereinigte Staaten
-Vereinigtes Königreich
-Insel Man
 
-5. Oktober
-1995 B
+7. Dezember 2004 B
+7. September 2004 B
+9. November 1999 B
+12. Januar
+1998 B
+30. November 2001 B
+30. März
+2005
+5. Oktober 1995 B
 18. Juni
 2004 B
 23. Dezember 2002
@@ -1023,14 +1058,15 @@ Insel Man
 2003
 29. April
 2003
-16. Oktober
-1995 B
+16. Oktober 1995 B
 22. November 1999 B
 2. Dezember 1999 B
 13. Mai
 1994 B
-19. Oktober
-1999 B
+19. Oktober 1999 B
+9. November 2005 B
+18. Juni
+2007 B
 2. Juli
 1999 B
 1. Dezember 1994
@@ -1044,6 +1080,8 @@ Insel Man
 2002
 12. Juni
 2003
+27. Februar
+2006 B
 17. November 2000 B
 20. Mai
 2004 B
@@ -1063,28 +1101,28 @@ Insel Man
 2001 B
 12. Januar
 1994
+7. Oktober 2004 B
 14. März
 2003
+16. Mai
+2006 B
 20. April
 2000 B
 1. Februar
 1996 B
 6. März
 2000 B
-23. Oktober
-1995 B
-1. Juli
-2004 B
-27. September 1994
-18. Februar
-1999 B
-12. Dezember 1994
-27. März
-1992
-16. September 1997 B
-16. Mai
-2003
 
+7. Dezember 2004
+7. September 2005
+9. Februar
+2000
+12. April
+1998
+28. Februar
+2002
+30. Juni
+2005
 5. Januar
 1996
 18. September 2004
@@ -1092,8 +1130,7 @@ Insel Man
 2003
 20. August
 2002
-30. Oktober
-1997
+30. Oktober 1997
 21. April
 2003
 29. Juli
@@ -1108,8 +1145,10 @@ Insel Man
 1995
 19. Januar
 2000
-2. Oktober
-1999
+10. Februar
+2006
+18. September 2007
+2. Oktober 1999
 13. Mai
 1995
 13. Mai
@@ -1121,6 +1160,8 @@ Insel Man
 24. Juli
 2002
 12. September 2003
+27. Mai
+2006
 17. Februar
 2001
 20. August
@@ -1129,8 +1170,7 @@ Insel Man
 2004
 13. Mai
 1995
-4. Oktober
-1996
+4. Oktober 1996
 13. Mai
 1995
 13. Mai
@@ -1141,18 +1181,56 @@ Insel Man
 2001
 13. Mai
 1995
+7. Januar
+2005
 14. Juni
 2003
+16. August
+2006
 20. Juli
 2000
 1. Mai
 1996
 6. Juni
 2000
+17
+
+0.814.290
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tunesien
+Türkei
+Uruguay
+Vanuatu
+Venezuela
+Vereinigte Staaten
+Vereinigtes Königreich
+Insel Man
+
+23. Oktober 1995 B
+1. Juli
+2004 B
+27. September 1994
+18. Februar
+1999 B
+12. Dezember 1994
+27. März
+1992
+16. September 1997 B
+16. Mai
+2003
+
 23. Januar
 1996
-1. Oktober
-2004
+1. Oktober 2004
 13. Mai
 1995
 18. Mai
@@ -1167,21 +1245,8 @@ Insel Man
 
 c
 
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-17
-
-0.814.290
-
-Schutz des ökologischen Gleichgewichts
-
-Vorbehalte und Erklärungen
-China
-Die Volksrepublik China, hat die Anwendung dieser Übereinkommen auf der besonderen Verwaltungsgebiete von Macao und Hongkong ausgedehnt mit Wirkung
-vom 1. Mai 2001.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa.
+a
 
 18
+
+Das Übereinkommen gilt für das Königreich in Europa.

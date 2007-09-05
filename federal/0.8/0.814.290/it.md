@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso)"
 lang: "it"
-version: "2004-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20041217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20041217-it-pdf-a.pdf"
+version: "2007-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20070906/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20070906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 ottobre 1996
 
-(Stato 12 aprile 2005)
+(Stato 18 settembre 2007)
 
 Le Parti alla presente Convenzione,
 consapevoli della necessità di preservare l’ambiente dell’uomo in generale ed in
@@ -80,8 +80,7 @@ FUND,
 in considerazione altresì dell’importanza di accordi e di intese bilaterali e multilaterali, comprese le convenzioni e gli accordi regionali,
 tenendo a mente le disposizioni pertinenti della Convenzione delle Nazioni Unite sul
 diritto del mare, in particolare la Parte XII di tale Convenzione,
-consapevoli della necessità di promuovere la cooperazione internazionale e di
-rafforzare i mezzi esistenti nazionali, regionali e globali di preparazione e di lotta,
+consapevoli della necessità di promuovere la cooperazione internazionale e di rafforzare i mezzi esistenti nazionali, regionali e globali di preparazione e di lotta,
 considerando che il modo migliore di conseguire tali obiettivi consiste nella conclusione di una Convenzione Internazionale sulla preparazione, la lotta e la cooperazione contro l’inquinamento prodotto da idrocarburi,
 hanno stabilito quanto segue:
 Art. 1
@@ -119,8 +118,8 @@ Definizioni
 Ai fini della presente Convenzione:
 1.
 
-L’espressione «idrocarburi» significa il petrolio sotto qualsiasi forma
-compreso il petrolio greggio, il petrolio combustibile, fanghi, residui di petrolio, e prodotti raffinati.
+L’espressione «idrocarburi» significa il petrolio sotto qualsiasi forma compreso il petrolio greggio, il petrolio combustibile, fanghi, residui di petrolio,
+e prodotti raffinati.
 
 2.
 
@@ -135,8 +134,8 @@ L’espressione «nave» significa ogni genere di bastimento che opera nell’am
 
 4.
 
-L’espressione «unità off-shore» significa ogni installazione fissa o unità
-off-shore fissa o galleggiante che svolge attività di prospezione, di utilizzazione e di produzione di gas o di petrolio, oppure il carico o lo scarico di idrocarburi.
+L’espressione «unità off-shore» significa ogni installazione fissa o unità offshore fissa o galleggiante che svolge attività di prospezione, di utilizzazione e
+di produzione di gas o di petrolio, oppure il carico o lo scarico di idrocarburi.
 
 5.
 
@@ -149,16 +148,14 @@ L’espressione «Organizzazione» significa l’Organizzazione marittima intern
 
 7.
 
-L’espressione «Segretario generale» significa il Segretario generale
-dell’Organizzazione.
+L’espressione «Segretario generale» significa il Segretario generale dell’Organizzazione.
 
 Art. 3
 
 Piani di emergenza contro l’inquinamento da idrocarburi
 
 (1) a) Ciascuna Parte esige che le navi autorizzate ad inalberare la sua bandiera
-abbiano a bordo un piano di emergenza di bordo per l’inquinamento da idrocarburi a bordo della nave, come prescritto ed in conformità con le
-disposizioni adottate a tal fine dall’Organizzazione.
+abbiano a bordo un piano di emergenza di bordo per l’inquinamento da idrocarburi a bordo della nave, come prescritto ed in conformità con le disposizioni adottate a tal fine dall’Organizzazione.
 b)
 
 Una nave richiesta di tenere a bordo un piano di emergenza di bordo per
@@ -167,30 +164,26 @@ mentre si trova in porto o in un terminal off-shore sotto la giurisdizione di
 una Parte, ad ispezioni di funzionari ufficiali debitamente autorizzati da tale
 Parte in conformità con le prassi previste negli accordi internazionali esistenti o nella sua legislazione nazionale.
 
+(2) Ciascuna Parte prescrive che gli operatori di unità off-shore soggetti alla sua
+giurisdizione abbiano piani di emergenza di bordo contro l’inquinamento da idrocarburi, coordinati con l’ordinamento nazionale istituito in conformità con l’articolo
+6 ed approvati in conformità con le procedure prescritte dall’autorità competente
+nazionale.
 3
 
 0.814.290
 
 Protezione dell’equilibrio ecologico
 
-(2) Ciascuna Parte prescrive che gli operatori di unità off-shore soggetti alla sua
-giurisdizione abbiano piani di emergenza di bordo contro l’inquinamento da idrocarburi, coordinati con l’ordinamento nazionale istituito in conformità con l’articolo
-6 ed approvati in conformità con le procedure prescritte dall’autorità competente
-nazionale.
 (3) Ciascuna Parte prescrive che le autorità o gli operatori che gestiscono i porti e le
 strutture di trattamento degli idrocarburi sotto la sua giurisdizione abbiano, come da
 essa ritenuto opportuno, piani di emergenza per l’inquinamento da idrocarburi, o
 intese analoghe coordinate con l’ordinamento nazionale istituito in conformità con
-l’articolo 6 ed approvato in conformità con le procedure stabilite dall’autorità
-competente nazionale.
+l’articolo 6 ed approvato in conformità con le procedure stabilite dall’autorità competente nazionale.
 Art. 4
 
 Procedure di notifica sull’inquinamento da idrocarburi
 
 (1) Ciascuna Parte:
-
-4
-
 a)
 
 esige che i capitani o altre persone che gestiscono le navi che inalberano la
@@ -223,8 +216,7 @@ d)
 dà istruzioni alle sue navi o aerei incaricati di ispezioni marittime o ai suoi
 altri servizi o funzionari competenti di fare immediatamente rapporto su ogni
 fatto constatato in mare o in un porto marittimo o in una struttura per il trattamento degli idrocarburi che comporti o rischi di comportare una discarica
-di idrocarburi, o su ogni presenza di idrocarburi all’autorità nazionale
-competente o, se del caso, allo Stato costiero più vicino;
+di idrocarburi, o su ogni presenza di idrocarburi all’autorità nazionale competente o, se del caso, allo Stato costiero più vicino;
 
 e)
 
@@ -232,16 +224,19 @@ esige che i piloti di aerei civili facciano immediatamente rapporto su ogni
 fatto constatato in mare compresa una discarica di idrocarburi o la presenza
 di idrocarburi nello Stato costiero più vicino.
 
-Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi – Conv.
-
-0.814.290
-
 (2) I rapporti in base al paragrafo 1).a).i) saranno effettuati in conformità con le
 prescrizioni elaborate dall’Organizzazione e saranno basati sulle direttive ed i principi generali adottati dall’Organizzazione. I rapporti in base al paragrafo (1) a) (ii),
 b), c) e d) saranno effettuati in conformità con le direttive ed i principi generali
 adottati dall’Organizzazione nella misura applicabile.
+
+4
+
+Preparazione, lotta e cooperazione in materia d’inquinamento
+da idrocarburi – Conv.
+
 Art. 5
+
+0.814.290
 
 Provvedimenti da adottare nel ricevere un rapporto
 su un inquinamento da idrocarburi
@@ -287,25 +282,24 @@ a)
 
 la designazione de:
 (i) l’autorità o le autorità nazionali competenti incaricate della preparazione e della lotta contro l’inquinamento da idrocarburi,
-5
-
-0.814.290
-
-Protezione dell’equilibrio ecologico
-
 (ii) il punto o i punti di contatti operativi a livello nazionale che saranno
 responsabili per la ricezione e la trasmissione dei rapporti sull’inquinamento prodotto da idrocarburi di cui all’articolo 4,
 (iii) un’autorità abilitata ad agire per conto dello Stato per richiedere assistenza o decidere di fornire l’assistenza richiesta;
+
+5
+
+0.814.290
 b)
 
+Protezione dell’equilibrio ecologico
+
 un piano di emergenza nazionale di preparazione e di lotta che comprenda
-uno schema dei punti di contatto tra i vari enti implicati sia pubblici che
-privati, in considerazione di linee guida elaborate dall’Organizzazione.
+uno schema dei punti di contatto tra i vari enti implicati sia pubblici che privati, in considerazione di linee guida elaborate dall’Organizzazione.
 
 (2) Inoltre, ciascuna Parte, nell’ambito delle sue capacità sia individualmente o nel
 quadro di una cooperazione bilaterale o multilaterale e, se del caso, in cooperazione
-con industrie petrolifere e mercantili, autorità portuali ed altre entità rilevanti
-metterà a disposizione:
+con industrie petrolifere e mercantili, autorità portuali ed altre entità rilevanti metterà
+a disposizione:
 a)
 
 un quantitativo minimo di materiale prestabilito di lotta contro lo scarico di
@@ -319,8 +313,7 @@ l’inquinamento da idrocarburi e la formazione del personale competente;
 c)
 
 piani dettagliati e mezzi di comunicazione per fare fronte agli incidenti di
-inquinamento da idrocarburi: tali mezzi dovrebbero essere disponibili in
-permanenza;
+inquinamento da idrocarburi: tali mezzi dovrebbero essere disponibili in permanenza;
 
 d)
 
@@ -336,8 +329,10 @@ le zone sotto la responsabilità delle autorità e entità di cui al paragrafo (
 
 b)
 
-informazioni sul materiale di lotta contro l’inquinamento e sui servizi di esperti in settori concernenti la lotta contro l’inquinamento da idrocarburi e
-l’assistenza in mare, che potrebbero essere forniti ad altri Stati, su loro richiesta;
+informazioni sul materiale di lotta contro l’inquinamento e sui servizi di
+esperti in settori concernenti la lotta contro l’inquinamento da idrocarburi e
+l’assistenza in mare, che potrebbero essere forniti ad altri Stati, su loro
+richiesta;
 
 c)
 
@@ -350,8 +345,12 @@ l’inquinamento
 
 (1) Le Parti convengono, nella misura dei loro mezzi e disponibilità di risorse pertinenti, di cooperare e di fornire servizi di consulenza, supporto tecnico e materiale al
 fine di far fronte ad un incidente di inquinamento da idrocarburi, qualora la gravità
-dell’incidente lo giustifichi, su richiesta di qualsiasi parte danneggiata o che
-potrebbe essere danneggiata dall’incidente. Il finanziamento dei costi per tale assi-
+dell’incidente lo giustifichi, su richiesta di qualsiasi parte danneggiata o che potrebbe essere danneggiata dall’incidente. Il finanziamento dei costi per tale assistenza
+sarà basato sulle disposizioni stabilite nell’Annesso alla presente Convenzione.
+(2) Una Parte che ha richiesto assistenza può chiedere all’Organizzazione un aiuto
+per individuare le fonti di finanziamento provvisorio dei costi di cui al paragrafo (1).
+(3) In conformità con gli accordi internazionali applicabili, ciascuna Parte adotterà i
+necessari provvedimenti legali o amministrativi per agevolare:
 
 6
 
@@ -360,11 +359,6 @@ da idrocarburi – Conv.
 
 0.814.290
 
-stenza sarà basato sulle disposizioni stabilite nell’Annesso alla presente Convenzione.
-(2) Una Parte che ha richiesto assistenza può chiedere all’Organizzazione un aiuto
-per individuare le fonti di finanziamento provvisorio dei costi di cui al paragrafo (1).
-(3) In conformità con gli accordi internazionali applicabili, ciascuna Parte adotterà i
-necessari provvedimenti legali o amministrativi per agevolare:
 a)
 
 l’arrivo e l’utilizzazione nel suo territorio e la partenza da esso di navi, aerei,
@@ -381,8 +375,7 @@ Art. 8
 Ricerca e sviluppo
 
 (1) Le Parti decidono di comune accordo di cooperare direttamente o, se del caso,
-tramite l’Organizzazione o le organizzazioni e intese regionali pertinenti, per
-promuovere lo scambio dei risultati dei programmi di ricerca e di sviluppo volti a
+tramite l’Organizzazione o le organizzazioni e intese regionali pertinenti, per promuovere lo scambio dei risultati dei programmi di ricerca e di sviluppo volti a
 migliorare le tecniche esistenti di preparazione e di lotta contro l’inquinamento da
 idrocarburi, comprese le tecnologie e le tecniche di sorveglianza, contenimento,
 ricupero, dispersione, pulizia ed altri mezzi che consentano di limitare o attenuare gli
@@ -401,13 +394,6 @@ Cooperazione tecnica
 internazionali, come appropriato, in materia di preparazione e di lotta contro l’inquinamento da idrocarburi per quanto riguarda lo stato di guardia ed i provvedimenti da
 adottare in caso di inquinamento da idrocarburi, a dare un appoggio alle Parti che
 richiedono assistenza tecnica per:
-
-7
-
-0.814.290
-
-Protezione dell’equilibrio ecologico
-
 a)
 
 formare personale;
@@ -425,6 +411,12 @@ d)
 
 iniziare programmi congiunti di ricerca e di sviluppo.
 
+7
+
+0.814.290
+
+Protezione dell’equilibrio ecologico
+
 (2) Le Parti si impegnano a cooperare attivamente, sotto riserva delle loro leggi,
 regolamenti e politiche nazionali, al trasferimento di tecnologia in materia di preparazione e di lotta contro l’inquinamento da idrocarburi.
 Art. 10
@@ -433,9 +425,8 @@ Promozione della cooperazione bilaterale e multilaterale
 in materia di preparazione e di lotta
 
 Le Parti si adoperano per concludere accordi bilaterali o multilaterali in materia di
-preparazione e di lotta contro l’inquinamento da idrocarburi. Una copia di tali
-accordi dovrà essere fatta pervenire all’Organizzazione che li metterà a disposizione
-delle Parti, a loro richiesta.
+preparazione e di lotta contro l’inquinamento da idrocarburi. Una copia di tali accordi dovrà essere fatta pervenire all’Organizzazione che li metterà a disposizione delle
+Parti, a loro richiesta.
 Art. 11
 
 Rapporti con altre convenzioni ed accordi internazionali
@@ -476,20 +467,23 @@ i) agevolare la cooperazione per la ricerca e lo sviluppo (vedere p. es. gli
 art. 8 (1), (2) e (4) e 9 (1) d)),
 ii) fornire pareri agli Stati che hanno in funzione dispositivi di lotta agli
 incidenti da inquinamento nazionali o regionali,
-
-Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi – Conv.
-
-0.814.290
-
 iii) analizzare le informazioni fornite dalle Parti (vedere p. es. gli art. 5 (2)
 e (3), 6 (3) e 8 (1)) e le informazioni pertinenti fornite da altre fonti e
 fornire pareri o informazioni agli Stati;
+
 d)
 
 assistenza tecnica:
 i) agevolare la fornitura di assistenza tecnica agli Stati che hanno in funzione dispositivi di lotta contro gli incidenti di inquinamento da idrocarburi nazionali o regionali,
-ii) agevolare la fornitura di assistenza tecnica e di pareri, dietro richiesta,
+
+Preparazione, lotta e cooperazione in materia d’inquinamento
+da idrocarburi – Conv.
+
+ii)
+
+0.814.290
+
+agevolare la fornitura di assistenza tecnica e di pareri, dietro richiesta,
 agli Stati che si trovano a dover fare fronte ad un grave incidente di
 inquinamento da idrocarburi.
 
@@ -498,8 +492,7 @@ adopererà per rafforzare la capacità degli Stati, individualmente o per mezzo 
 intese regionali, di strumenti di lotta contro gli incidenti di inquinamento da idrocarburi, attingendo all’esperienza degli Stati, agli accordi regionali ed alle intese del
 settore industriale, con una particolare attenzione ai fabbisogni dei Paesi in via di
 sviluppo.
-(3) Le disposizioni del presente articolo saranno attuate in conformità con un
-programma elaborato e mantenuto sotto controllo dall’Organizzazione.
+(3) Le disposizioni del presente articolo saranno attuate in conformità con un programma elaborato e mantenuto sotto controllo dall’Organizzazione.
 Art. 13
 
 Valutazione della Convenzione
@@ -537,12 +530,6 @@ d)
 Gli emendamenti sono adottati da una maggioranza di due terzi unicamente
 delle Parti alla Convenzione presenti e votanti.
 
-9
-
-0.814.290
-
-Protezione dell’equilibrio ecologico
-
 e)
 
 Se adottati in conformità con il capoverso d), gli emendamenti saranno
@@ -556,11 +543,16 @@ considerato come accettato alla data alla quale è accettato da due terzi delle
 Parti.
 ii) Un emendamento ad un’appendice sarà considerato come accettato allo
 scadere di un periodo stabilito dal Comitato di protezione dell’ambiente
+9
+
+0.814.290
+
+Protezione dell’equilibrio ecologico
+
 marino al momento della sua adozione. La durata di detto periodo non
 sarà inferiore a dieci mesi, a meno che entro tale periodo un’obiezione
 non venga comunicata al Segretario generale da non meno di un terzo
 delle Parti.
-
 g)
 
 i) Un emendamento ad un articolo o all’Annesso della Convenzione accettato
@@ -575,9 +567,8 @@ una notifica scritta al Segretario generale.
 (3) Emendamento da parte di una Conferenza:
 a)
 
-Su richiesta di una Parte, appoggiata da almeno un terzo delle Parti, il
-Segretario generale convoca una Conferenza delle Parti alla Convenzione
-per esaminare gli emendamenti alla Convenzione.
+Su richiesta di una Parte, appoggiata da almeno un terzo delle Parti, il Segretario generale convoca una Conferenza delle Parti alla Convenzione per
+esaminare gli emendamenti alla Convenzione.
 
 b)
 
@@ -591,27 +582,28 @@ A meno che la Conferenza non decida diversamente, l’emendamento sarà
 considerato come accettato ed esso entrerà in vigore in conformità con le
 procedure specificate al paragrafo 2) f) e g).
 
-(4) L’adozione e l’entrata in vigore di un emendamento che rappresenta l’aggiunta di
-un Annesso o di un’appendice saranno soggette alla procedura applicabile ad un
+(4) L’adozione e l’entrata in vigore di un emendamento che rappresenta l’aggiunta
+di un Annesso o di un’appendice saranno soggette alla procedura applicabile ad un
 emendamento all’Annesso.
 (5) Ogni Parte che non ha accettato un emendamento ad un articolo o all’Annesso in
-base al paragrafo 2) f) i) o un emendamento che rappresenta l’aggiunta di un
-Annesso o di un’appendice in base al paragrafo 4) o che ha comunicato un’obiezione
+base al paragrafo 2) f) i) o un emendamento che rappresenta l’aggiunta di un Annesso o di un’appendice in base al paragrafo 4) o che ha comunicato un’obiezione
 riguardo ad un emendamento ad un’appendice in base al paragrafo 2) f) ii) sarà considerata come non-Parte ma unicamente per i fini dell’attuazione di tale emendamento, fino a quando non sia presentata una notifica di accettazione in base al paragrafo 2) f) i), di ritiro dell’obiezione in base al paragrafo 2) g) ii).
+(6) Il Segretario generale informerà tutte le Parti di ogni emendamento che entra in
+vigore in base al presente articolo nonché della data alla quale l’emendamento entra
+in vigore.
+(7) Ogni notifica di accettazione, di obiezione, o di ritiro dell’obiezione ad un
+emendamento in base al presente articolo sarà comunicata per scritto al Segretario
+generale che informerà le Parti di tale notifica e della data alla quale è pervenuta.
+(8) Un’appendice alla Convenzione conterrà unicamente disposizioni di natura tecnica.
 
 10
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
 da idrocarburi – Conv.
 
-0.814.290
-
-(6) Il Segretario generale informerà tutte le Parti di ogni emendamento che entra in
-vigore in base al presente articolo nonché della data alla quale l’emendamento entra
-in vigore.
-(7) Ogni notifica di accettazione, di obiezione, o di ritiro dell’obiezione ad un emendamento in base al presente articolo sarà comunicata per scritto al Segretario generale che informerà le Parti di tale notifica e della data alla quale è pervenuta.
-(8) Un’appendice alla Convenzione conterrà unicamente disposizioni di natura tecnica.
 Art. 15
+
+0.814.290
 
 Firma, ratifica, accettazione, approvazione ed adesione
 
@@ -651,13 +643,7 @@ dopo la data del deposito dello strumento – se quest’ultima è posteriore.
 approvazione o di adesione dopo la data di entrata in vigore, la presente Convenzione diverrà effettiva tre mesi dopo la data di deposito dello strumento.
 (4) Dopo la data alla quale un emendamento alla presente Convenzione è considerato come accettato in base all’articolo 14, ogni strumento di ratifica, di accettazione, di approvazione o di adesione depositato si applicherà alla Convenzione come
 emendata.
-
-11
-
-0.814.290
 Art. 17
-
-Protezione dell’equilibrio ecologico
 
 Denuncia
 
@@ -668,7 +654,13 @@ entra in vigore per tale Parte.
 generale.
 (3) La denuncia ha effetto dodici mesi dopo la data in cui il Segretario generale ha
 ricevuto la notifica o la denuncia o allo scadere di qualsiasi periodo più lungo eventualmente indicato nella notifica.
+
+11
+
+0.814.290
 Art. 18
+
+Protezione dell’equilibrio ecologico
 
 Depositario
 
@@ -688,8 +680,8 @@ trasmette copie certificate conformi della presente Convenzione ai Governi
 di tutti gli Stati che hanno firmato la presente Convenzione o che vi hanno
 aderito.
 
-(3) All’atto dell’entrata in vigore della presente Convenzione, una copia conforme di
-essa sarà fatta pervenire dal Depositario al Segretario generale delle Nazioni Unite
+(3) All’atto dell’entrata in vigore della presente Convenzione, una copia conforme
+di essa sarà fatta pervenire dal Depositario al Segretario generale delle Nazioni Unite
 per essere registrata e pubblicata in conformità con l’articolo 102 dello Statuto delle
 Nazioni Unite9.
 Art. 19
@@ -702,6 +694,7 @@ In fede di che, i sottoscritti a tal fine debitamente autorizzati dai loro rispe
 Governi, hanno apposto la loro firma alla presente Convenzione.
 Fatto a Londra, il 30 novembre 1990.
 (Seguono le firme)
+
 9
 
 12
@@ -757,12 +750,13 @@ ogni successivo emendamento a tali Convenzioni.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 17 dicembre 2004
+Campo d’applicazione il 18 settembre 200710
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Algeria
 Angola
 Antigua e Barbuda
 Argentina
@@ -775,7 +769,9 @@ Bulgaria
 Canada
 Capo Verde
 Cile
-Cina*
+Cina
+Hong Kong
+Macao
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -783,12 +779,12 @@ Corea (Sud)
 Croazia
 Danimarca
 Isole Faeröer
-Dominica
 Ecuador
 Egitto
 El Salvador
 Finlandia
 Francia
+Gabon
 Georgia
 Germania
 Giamaica
@@ -800,13 +796,8 @@ Guinea
 Guyana
 India
 Iran
-Irlanda
-Islanda
-Isole Marshall
-Israele
-Italia
-Kenya
 
+8 marzo
 4 ottobre
 5 gennaio
 13 luglio
@@ -820,41 +811,8 @@ Kenya
 4 luglio
 15 ottobre
 30 marzo
-5 gennaio
-7 dicembre
-7 settembre
-9 novembre
-12 gennaio
-22 ottobre
-18 febbraio
-31 agosto
-29 gennaio
-29 giugno
-9 ottobre
-21 luglio
-6 novembre
-20 febbraio
-15 febbraio
-8 settembre
-17 ottobre
-19 gennaio
-14 aprile
-7 marzo
-2 ottobre
-10 dicembre
-17 novembre
-25 febbraio
-26 aprile
-21 giugno
-16 ottobre
-24 marzo
-2 marzo
-21 luglio
 
-14
-
-Entrata in vigore
-
+2005 A
 2001 A
 1999 A
 1994
@@ -868,6 +826,32 @@ Entrata in vigore
 2003 A
 1997 A
 1998 A
+
+5 gennaio
+7 dicembre
+7 settembre
+9 novembre
+12 gennaio
+22 ottobre
+18 febbraio
+29 gennaio
+29 giugno
+9 ottobre
+21 luglio
+6 novembre
+12 aprile
+20 febbraio
+15 febbraio
+8 settembre
+17 ottobre
+19 gennaio
+14 aprile
+7 marzo
+2 ottobre
+10 dicembre
+17 novembre
+25 febbraio
+
 2000 A
 2004 A
 2004 A
@@ -875,12 +859,12 @@ Entrata in vigore
 1998 A
 1996
 2003
-2001 A
 2002 A
 1992
 1995 A
 1993
 1992
+2005 A
 1996 A
 1995
 2000 A
@@ -892,13 +876,14 @@ Entrata in vigore
 1997 A
 1997 A
 1998 A
-2001 A
-1993
-1995 A
-1999
-1999
-1999 A
 
+10
+
+14
+
+Entrata in vigore
+
+8 giugno
 4 gennaio
 5 aprile
 13 maggio
@@ -912,6 +897,8 @@ Entrata in vigore
 4 ottobre
 15 gennaio
 30 giugno
+1° maggio
+1° maggio
 5 aprile
 7 dicembre
 7 settembre
@@ -919,12 +906,12 @@ Entrata in vigore
 12 aprile
 22 gennaio
 18 febbraio
-30 novembre
 29 aprile
 13 maggio
 9 gennaio
 13 maggio
 13 maggio
+12 luglio
 20 maggio
 15 maggio
 8 dicembre
@@ -936,13 +923,11 @@ Entrata in vigore
 10 marzo
 17 febbraio
 25 maggio
-26 luglio
-13 maggio
-16 gennaio
-24 giugno
-2 giugno
-21 ottobre
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+2005
 2002
 1999
 1995
@@ -956,6 +941,8 @@ Entrata in vigore
 2003
 1998
 1998
+2001
+2001
 2000
 2004
 2005
@@ -963,12 +950,12 @@ Entrata in vigore
 1998
 1997
 2003
-2001
 2002
 1995
 1996
 1995
 1995
+2005
 1996
 1995
 2000
@@ -980,12 +967,6 @@ Entrata in vigore
 1998
 1998
 1998
-2001
-1995
-1996
-1999
-1999
-1999
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
 da idrocarburi – Conv.
@@ -995,28 +976,41 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda
+Islanda
+Isole Marshall
+Israele
+Italia
+Kenya
 Lettonia
+Libano
 Liberia
 Libia
 Lituania
 Madagascar
 Malaysia
+Marocco
 Malta
 Marocco
 Mauritania
 Maurizio
 Messico
 Monaco
+Mozambico
+Namibia
 Nigeria
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassia
 Pakistan
 Perù
 Polonia
+Portogallo
+Qatar
 Regno Unito
 Isola di Man
 Romania
+Saint Kitts e Nevis
 Saint Lucia
 Samoa
 Seicelle
@@ -1026,29 +1020,29 @@ Siria
 Slovenia
 Spagna
 Stati Uniti
-Svezia
-Svizzera
-Thailandia
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Uruguay
-Vanuatu
-Venezuela
 
+26 aprile
+21 giugno
+16 ottobre
+24 marzo
+2 marzo
+21 luglio
 30 novembre
+30 marzo
 5 ottobre
 18 giugno
 23 dicembre
 20 maggio
 30 luglio
+29 aprile
 21 gennaio
 29 aprile
 22 novembre
 2 dicembre
 13 maggio
 19 ottobre
+9 novembre
+18 giugno
 25 maggio
 8 marzo
 2 luglio
@@ -1056,9 +1050,12 @@ Venezuela
 21 luglio
 24 aprile
 12 giugno
+27 febbraio
+8 maggio
 16 settembre
 16 maggio
 17 novembre
+7 ottobre
 20 maggio
 18 maggio
 26 giugno
@@ -1068,24 +1065,19 @@ Venezuela
 31 maggio
 12 gennaio
 27 marzo
-30 marzo
-4 luglio
-20 aprile
-1° febbraio
-6 marzo
-23 ottobre
-1° luglio
-27 settembre
-18 febbraio
-12 dicembre
-
-*
 
 0.814.290
 
 Entrata in vigore
 
 2001 A
+1993
+1995 A
+1999
+1999
+1999 A
+2001 A
+2005
 1995 A
 2004 A
 2002 A
@@ -1093,10 +1085,13 @@ Entrata in vigore
 1997 A
 2003
 2003
+2003
 1999 A
 1999 A
 1994 A
 1999 A
+2005 A
+2007 A
 1993 A
 1994
 1999 A
@@ -1104,9 +1099,12 @@ Entrata in vigore
 1993 A
 2002 A
 2003
+2006 A
+2007 A
 1997 A
 2003
 2000 A
+2004 A
 2004 A
 2004 A
 1992 A
@@ -1116,29 +1114,29 @@ Entrata in vigore
 2001 A
 1994
 1992
-1992
-1996 A
-2000 A
-1996 A
-2000 A
-1995 A
-2004 A
-1994
-1999 A
-1994
 
+26 luglio
+13 maggio
+16 gennaio
+24 giugno
+2 giugno
+21 ottobre
 28 febbraio
+30 giugno
 5 gennaio
 18 settembre
 23 marzo
 20 agosto
 30 ottobre
+29 luglio
 21 aprile
 29 luglio
 22 febbraio
 2 marzo
 13 maggio
 19 gennaio
+10 febbraio
+18 settembre
 13 maggio
 13 maggio
 2 ottobre
@@ -1146,9 +1144,12 @@ Entrata in vigore
 13 maggio
 24 settembre
 12 settembre
+27 maggio
+8 agosto
 16 dicembre
 16 maggio
 17 febbraio
+7 gennaio
 20 agosto
 18 agosto
 13 maggio
@@ -1158,8 +1159,109 @@ Entrata in vigore
 31 agosto
 13 maggio
 13 maggio
+
+2001
+1995
+1996
+1999
+1999
+1999
+2002
+2005
+1996
+2004
+2003
+2002
+1997
+2003
+2003
+2003
+2000
+2000
+1995
+2000
+2006
+2007
+1995
+1995
+1999
+1995
+1995
+2002
+2003
+2006
+2007
+1997
+2003
+2001
+2005
+2004
+2004
+1995
+1995
+1999
+2003
+2001
+1995
+1995
+15
+
+0.814.290
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svezia
+Svizzera
+Tanzania
+Thailandia
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Uruguay
+Vanuatu
+Venezuela
+
+30 marzo
+4 luglio
+16 maggio
+20 aprile
+1° febbraio
+6 marzo
+23 ottobre
+1° luglio
+27 settembre
+18 febbraio
+12 dicembre
+
+a
+
+16
+
+La Convenzione è applicabile al Regno in Europa
+
+Entrata in vigore
+
+1992
+1996 A
+2006 A
+2000 A
+1996 A
+2000 A
+1995 A
+2004 A
+1994
+1999 A
+1994
+
 13 maggio
 4 ottobre
+16 agosto
 20 luglio
 1° maggio
 6 giugno
@@ -1169,39 +1271,9 @@ Entrata in vigore
 18 maggio
 13 maggio
 
-2002
-1996
-2004
-2003
-2002
-1997
-2003
-2003
-2000
-2000
-1995
-2000
-1995
-1995
-1999
-1995
-1995
-2002
-2003
-1997
-2003
-2001
-2004
-2004
-1995
-1995
-1999
-2003
-2001
-1995
-1995
 1995
 1996
+2006
 2000
 1996
 2000
@@ -1210,21 +1282,3 @@ Entrata in vigore
 1995
 1999
 1995
-
-Riserve e dichiarazioni, vedi qui appresso.
-
-15
-
-0.814.290
-
-Protezione dell’equilibrio ecologico
-
-Riserve e dichiarazioni
-Cina
-La Repubblica popolare di Cina ha esteso l’applicazione della convenzione alla
-Regione amministrativa speciale di Hong Kong e a quella di Macao, con effetto al
-1° maggio 2001.
-Paesi Bassi
-La Convenzione è applicabile al Regno in Europa.
-
-16
