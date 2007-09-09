@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe"
 lang: "de"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-de-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19932
 Schweizerische Beitrittsurkunde hinterlegt am 16. Juni 1994
 In Kraft getreten für die Schweiz am 16. September 1994
 
-(Stand am 2. Mai 2006)
+(Stand am 25. Oktober 2007)
 
 Die Vertragsstaaten dieses Protokolls,
 im Vertrauen darauf, dass die Abschaffung der Todesstrafe zur Förderung der Menschenwürde und zur fortschreitenden Entwicklung der Menschenrechte beiträgt,
@@ -41,8 +41,6 @@ Art. 1
 untersteht, darf hingerichtet werden.
 2. Jeder Vertragsstaat ergreift alle erforderlichen Massnahmen, um die Todesstrafe
 in seinem Hoheitsbereich abzuschaffen.
-Art. 2
-1. Vorbehalte zu diesem Protokoll sind nicht zulässig, ausgenommen ein im Zeitpunkt der Ratifikation oder des Beitritts angebrachter Vorbehalt, der die Anwendung
 
 AS 1994 2202; BBl 1993 I 995
 1
@@ -59,6 +57,8 @@ SR 0.103.2
 
 Menschenrechte und Grundfreiheiten
 
+Art. 2
+1. Vorbehalte zu diesem Protokoll sind nicht zulässig, ausgenommen ein im Zeitpunkt der Ratifikation oder des Beitritts angebrachter Vorbehalt, der die Anwendung
 der Todesstrafe in Kriegszeiten aufgrund einer Verurteilung wegen eines in Kriegszeiten begangenen besonders schweren Verbrechens militärischer Art vorsieht.
 2. Ein Vertragsstaat, der einen solchen Vorbehalt anbringt, wird dem Generalsekretär der Vereinten Nationen im Zeitpunkt der Ratifikation oder des Beitritts die in
 Kriegszeiten anzuwendenden einschlägigen Bestimmungen seiner innerstaatlichen
@@ -84,8 +84,7 @@ Art. 6
 1. Die Bestimmungen dieses Protokolls werden als Zusatzbestimmungen zu dem
 Pakt angewendet.
 2. Unbeschadet der Möglichkeit eines Vorbehalts nach Artikel 2 dieses Protokolls
-darf das in Artikel 1 Absatz 1 des Protokolls gewährleistete Recht nicht nach Artikel
-4 des Paktes ausser Kraft gesetzt werden.
+darf das in Artikel 1 Absatz 1 des Protokolls gewährleistete Recht nicht nach Artikel 4 des Paktes ausser Kraft gesetzt werden.
 
 2
 
@@ -148,12 +147,17 @@ Paktes bezeichneten Staaten beglaubigte Abschriften dieses Protokolls.
 
 Abschaffung der Todesstrafe
 
-Geltungsbereich am 18. Januar 20064
+Geltungsbereich am 25. Oktober 20074
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Andorra
 Aserbaidschan*
 Australien
 Belgien
@@ -181,190 +185,158 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
+Moldau*
 Monaco
+Montenegro
 Mosambik
 Namibia
 Nepal
 Neuseeland
-Niederlande**
+Niederlande**a
 Aruba
 Niederländische Antillen
-Norwegen
-Österreich
-Panama
-Paraguay
-Portugal
 
+22. September 2006
 22. Januar
+1999 B
 2. Oktober
-8. Dezember
+1990 B
+8. Dezember 1998
 16. März
+2001
 10. August
+1999
 5. Juni
+1998
 24. Februar
+1994
 18. August
-5. November
+1992
+5. November 2002 B
 23. Februar
+1993 B
 30. Januar
+2004 B
 4. April
+1991
 22. März
+1999 B
 5. Mai
+1997 B
 18. Juni
+1993 B
 2. April
+1991
 14. Februar
-25. November
+1995
+25. November 2005 B
 19. Mai
+2000 B
 5. August
+1997 B
 12. Oktober
-16. September
-10. Dezember
+1995 B
+16. September 2005 B
+10. Dezember 1998 B
 27. März
+2002
 12. Februar
-29. Dezember
+1992
+29. Dezember 1994 B
 26. Januar
+1995 B
+20. September 2006 B
 28. März
+2000 B
+23. Oktober
+2006 N
 21. Juli
-28. November
+1993 B
+28. November 1994 B
 4. März
+1998 B
 22. Februar
+1990
 26. März
+1991
 26. März
+1991
 26. März
-5. September
-2. März
-21. Januar
-18. August
-17. Oktober
+1991
+
+22. Dezember 2006
+22. April
+1999
+11. Juli
+1991
+8. März
+1999
+16. Juni
+2001
+10. November 1999
+5. September 1998
+24. Mai
+1994
+18. November 1992
+5. Februar
+2003
+23. Mai
+1993
+30. April
+2004
+11. Juli
+1991
+22. Juni
+1999
+5. August
+1997
+18. September 1993
+11. Juli
+1991
+14. Mai
+1995
+25. Februar
+2006
+19. August
+2000
+5. November 1997
+12. Januar
+1996
+16. Dezember 2005
+10. März
+1999
+27. Juni
+2002
+12. Mai
+1992
+29. März
+1995
+26. April
+1995
+20. Dezember 2006
+28. Juni
+2000
+3. Juni
+2006
+21. Oktober
+1993
+28. Februar
+1995
+4. Juni
+1998
+11. Juli
+1991
+11. Juli
+1991
+11. Juli
+1991
+11. Juli
+1991
 
 4
 
-Inkrafttreten
-
-1999 B
-1990 B
-1998
-2001
-1999
-1998
-1994
-1992
-2002 B
-1993 B
-2004 B
-1991
-1999 B
-1997 B
-1993 B
-1991
-1995
-2005 B
-2000 B
-1997 B
-1995 B
-2005 B
-1998 B
-2002
-1992
-1994 B
-1995 B
-2000 B
-1993 B
-1994 B
-1998 B
-1990
-1991
-1991
-1991
-1991
-1993
-1993 B
-2003 B
-1990
-
-22. April
-11. Juli
-8. März
-16. Juni
-10. November
-5. September
-24. Mai
-18. November
-5. Februar
-23. Mai
-30. April
-11. Juli
-22. Juni
-5. August
-18. September
-11. Juli
-14. Mai
-25. Februar
-19. August
-5. November
-12. Januar
-16. Dezember
-10. März
-27. Juni
-12. Mai
-29. März
-26. April
-28. Juni
-21. Oktober
-28. Februar
-4. Juni
-11. Juli
-11. Juli
-11. Juli
-11. Juli
-5. Dezember
-2. Juni
-21. April
-18. November
-11. Juli
-
-1999
-1991
-1999
-2001
-1999
-1998
-1994
-1992
-2003
-1993
-2004
-1991
-1999
-1997
-1993
-1991
-1995
-2006
-2000
-1997
-1996
-2005
-1999
-2002
-1992
-1995
-1995
-2000
-1993
-1995
-1998
-1991
-1991
-1991
-1991
-1991
-1993
-1993
-2003
-1991
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 5
 
@@ -376,12 +348,21 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Norwegen
+Österreich
+Panama
+Paraguay
+Portugal
 Rumänien
 San Marino
 Schweden**
 Schweiz
-Serbien und Montenegro
+Serbien
 Seychellen
 Slowakei
 Slowenien
@@ -389,7 +370,9 @@ Spanien
 Südafrika
 Timor-Leste
 Tschechische Republik
+Türkei
 Turkmenistan
+Ukraine
 Ungarn
 Uruguay
 Venezuela
@@ -399,103 +382,111 @@ Insel Man
 Jersey
 Zypern
 
-27. Februar
-17. August
-11. Mai
-16. Juni
-6. September
-15. Dezember
-22. Juni
-10. März
-11. April
-28. August
-18. September
-15. Juni
-11. Januar
-24. Februar
+5. September 1991
+2. März
+1993
 21. Januar
+1993 B
+18. August
+2003 B
+17. Oktober
+1990
+27. Februar
+1991
+17. August
+2004
+11. Mai
+1990
+16. Juni
+1994 B
+6. September 2001 B
+15. Dezember 1994 B
+22. Juni
+1999
+10. März
+1994
+11. April
+1991
+28. August
+2002 B
+18. September 2003 B
+15. Juni
+2004 B
+2. März
+2006
+11. Januar
+2000 B
+25. Juli
+2007 B
+24. Februar
+1994 B
+21. Januar
+1993
 22. Februar
-10. Dezember
-10. Dezember
-10. Dezember
-10. Dezember
-10. September
+1993
+10. Dezember 1999
+10. Dezember 1999
+10. Dezember 1999
+10. Dezember 1999
+10. September 1999 B
+
+5. Dezember 1991
+2. Juni
+1993
+21. April
+1993
+18. November 2003
+11. Juli
+1991
+11. Juli
+1991
+17. November 2004
+11. Juli
+1991
+16. September 1994
+6. Dezember 2001
+15. März
+1995
+22. September 1999
+10. Juni
+1994
+11. Juli
+1991
+28. November 2002
+18. Dezember 2003
+15. September 2004
+2. Juni
+2006
+11. April
+2000
+25. Oktober
+2007
+24. Mai
+1994
+21. April
+1993
+22. Mai
+1993
+10. März
+2000
+10. März
+2000
+10. März
+2000
+10. März
+2000
+10. Dezember 1999
+
+a
 
 *
 **
 
 6
 
-Inkrafttreten
-
-1991
-2004
-1990
-1994 B
-2001 B
-1994 B
-1999
-1994
-1991
-2002 B
-2003 B
-2004 B
-2000 B
-1994 B
-1993
-1993
-1999
-1999
-1999
-1999
-1999 B
-
-11. Juli
-17. November
-11. Juli
-16. September
-6. Dezember
-15. März
-22. September
-10. Juni
-11. Juli
-28. November
-18. Dezember
-15. September
-11. April
-24. Mai
-21. April
-22. Mai
-10. März
-10. März
-10. März
-10. März
-10. Dezember
-
-1991
-2004
-1991
-1994
-2001
-1995
-1999
-1994
-1991
-2002
-2003
-2004
-2000
-1994
-1993
-1993
-2000
-2000
-2000
-2000
-1999
-
-Vorbehalte und Erklärungen.
-Einwendungen.
+Für das Königreich in Europa.
+Vorbehalte und Erklärungen
+Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
