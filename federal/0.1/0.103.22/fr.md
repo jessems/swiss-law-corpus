@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort"
 lang: "fr"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-fr-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 19931
 Instrument d’adhésion déposé par la Suisse le 16 juin 1994
 Entré en vigueur pour la Suisse le 16 septembre 1994
 
-(Etat le 2 mai 2006)
+(Etat le 25 octobre 2007)
 
 Les Etats parties au présent Protocole,
 Convaincus que l’abolition de la peine de mort contribue à promouvoir la dignité
@@ -41,8 +41,8 @@ Sont convenus de ce qui suit:
 Art. 1
 1. Aucune personne relevant de la juridiction d’un Etat partie au présent Protocole
 ne sera exécutée.
-2. Chaque Etat partie prendra toutes les mesures voulues pour abolir la peine de mort
-dans le ressort de sa juridiction.
+2. Chaque Etat partie prendra toutes les mesures voulues pour abolir la peine de
+mort dans le ressort de sa juridiction.
 Art. 2
 1. Il ne sera admis aucune réserve au présent Protocole, en dehors de la réserve
 formulée lors de la ratification ou de l’adhésion et prévoyant l’application de la
@@ -67,15 +67,14 @@ l’Organisation des Nations Unies la proclamation ou la levée de l’état de 
 son territoire.
 Art. 3
 Les Etats parties au présent Protocole feront état, dans les rapports qu’ils présentent
-au Comité des droits de l’homme en vertu de l’article 40 du Pacte, des mesures
-qu’ils auront adoptées pour donner effet au présent Protocole.
+au Comité des droits de l’homme en vertu de l’art. 40 du Pacte, des mesures qu’ils
+auront adoptées pour donner effet au présent Protocole.
 Art. 4
 En ce qui concerne les Etats parties au Pacte qui ont fait la déclaration prévue à
-l’article 41, la compétence reconnue au Comité des droits de l’homme pour recevoir
-et examiner des communications dans lesquelles un Etat partie prétend qu’un autre
-Etat partie ne s’acquitte pas de ses obligations s’étend aux dispositions du présent
-Protocole, à moins que l’Etat partie en cause n’ait fait une déclaration en sens
-contraire lors de la ratification ou de l’adhésion.
+l’art. 41, la compétence reconnue au Comité des droits de l’homme pour recevoir et
+examiner des communications dans lesquelles un Etat partie prétend qu’un autre Etat
+partie ne s’acquitte pas de ses obligations s’étend aux dispositions du présent Protocole, à moins que l’Etat partie en cause n’ait fait une déclaration en sens contraire
+lors de la ratification ou de l’adhésion.
 Art. 5
 En ce qui concerne les Etats parties au premier Protocole facultatif se rapportant au
 Pacte international relatif aux droits civils et politiques adopté le 16 décembre 1966,
@@ -85,7 +84,9 @@ dispositions du présent Protocole, à moins que l’Etat partie en cause n’ai
 déclaration en sens contraire lors de la ratification ou de l’adhésion.
 Art. 6
 1. Les dispositions du présent Protocole s’appliquent en tant que dispositions additionnelles du Pacte.
-2. Sans préjudice de la possibilité de formuler la réserve prévue à l’article 2 du présent Protocole, le droit garanti au paragraphe 1 de l’article premier du présent Protocole ne peut faire l’objet d’aucune des dérogations visées à l’article 4 du Pacte.
+2. Sans préjudice de la possibilité de formuler la réserve prévue à l’art. 2 du présent
+Protocole, le droit garanti au par. 1 de l’art. 1 du présent Protocole ne peut faire
+l’objet d’aucune des dérogations visées à l’art. 4 du Pacte.
 Art. 7
 1. Le présent Protocole est ouvert à la signature de tout Etat qui a signé le Pacte.
 2. Le présent Protocole est soumis à la ratification de tout Etat qui a ratifié le Pacte
@@ -101,9 +102,9 @@ Droits civils et politiques visant à abolir la peine de mort
 
 4. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
 général de l’Organisation des Nations Unies.
-5. Le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats
-qui ont signé le présent Protocole ou qui y ont adhéré du dépôt de chaque instrument
-de ratification ou d’adhésion.
+5. Le Secrétaire général de l’Organisation des Nations Unies informera tous les
+Etats qui ont signé le présent Protocole ou qui y ont adhéré du dépôt de chaque
+instrument de ratification ou d’adhésion.
 Art. 8
 1. Le présent Protocole entrera en vigueur trois mois après la date du dépôt auprès
 du Secrétaire général de l’Organisation des Nations Unies du dixième instrument de
@@ -115,31 +116,31 @@ Art. 9
 Les dispositions du présent Protocole s’appliquent, sans limitation ni exception aucune, à toutes les unités constitutives de Etats fédératifs.
 Art. 10
 Le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats
-visés au paragraphe 1 de l’article 48 du Pacte:
+visés au par. 1 de l’art. 48 du Pacte:
 a)
 
-Des réserves, communications et notifications reçues au titre de l’article 2 du
+Des réserves, communications et notifications reçues au titre de l’art. 2 du
 présent Protocole;
 
 b)
 
-Des déclarations faites en vertu des articles 4 ou 5 du présent Protocole;
+Des déclarations faites en vertu des art. 4 ou 5 du présent Protocole;
 
 c)
 
-Des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément à l’article 7 du présent Protocole;
+Des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément à l’art. 7 du présent Protocole;
 
 d)
 
 De la date à laquelle le présent Protocole entrera en vigueur conformément à
-l’article 8 de celui-ci.
+l’art. 8 de celui-ci.
 
 Art. 11
 1. Le présent Protocole, dont les textes anglais, arabe, chinois, espagnol, français et
 russe font également foi, sera déposé aux archives de l’Organisation des Nations
 Unies.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmettra une copie
-certifiée conforme du présent Protocole à tous les Etats visés à l’article 48 du Pacte.
+certifiée conforme du présent Protocole à tous les Etats visés à l’art. 48 du Pacte.
 
 3
 
@@ -147,12 +148,13 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’articl
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 18 janvier 20063
+Champ d’application le 25 octobre 20073
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Andorre
 Afrique du Sud
 Allemagne**
 Australie
@@ -185,15 +187,15 @@ Lituanie
 Luxembourg
 Macédoine
 Malte
+Moldova*
 Monaco
+Monténégro
 Mozambique
 Namibie
 Népal
 Norvège
-Nouvelle-Zélande
-Panama
-Paraguay
 
+22 septembre
 28 août
 18 août
 2 octobre
@@ -226,14 +228,13 @@ Paraguay
 12 février
 26 janvier
 29 décembre
+20 septembre
 28 mars
+23 octobre
 21 juillet
 28 novembre
 4 mars
 5 septembre
-22 février
-21 janvier
-18 août
 
 3
 
@@ -241,6 +242,7 @@ Paraguay
 
 Entrée en vigueur
 
+2006
 2002 A
 1992
 1990 A
@@ -273,15 +275,15 @@ Entrée en vigueur
 1992
 1995 A
 1994 A
+2006 A
 2000 A
+2006 S
 1993 A
 1994 A
 1998 A
 1991
-1990
-1993 A
-2003 A
 
+22 décembre
 28 novembre
 18 novembre
 11 juillet
@@ -314,18 +316,15 @@ Entrée en vigueur
 12 mai
 26 avril
 29 mars
+20 décembre
 28 juin
+3 juin
 21 octobre
 28 février
 4 juin
 5 décembre
-11 juillet
-21 avril
-18 novembre
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
+2006
 2002
 1992
 1991
@@ -358,14 +357,16 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 1992
 1995
 1995
+2006
 2000
+2006
 1993
 1995
 1998
 1991
-1991
-1993
-2003
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.103.22
 
@@ -376,7 +377,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Pays-Bas**
+Nouvelle-Zélande
+Panama
+Paraguay
+Pays-Bas** a
 Antilles néerlandaises
 Aruba
 Portugal
@@ -395,9 +399,14 @@ Suède**
 Suisse
 Timor-Leste
 Turkménistan
+Turquie
+Ukraine
 Uruguay
 Venezuela
 
+22 février
+21 janvier
+18 août
 26 mars
 26 mars
 26 mars
@@ -417,11 +426,21 @@ Venezuela
 16 juin
 18 septembre
 11 janvier
+2 mars
+25 juillet
 21 janvier
 22 février
 
+*
+**
+
+a
+
 Entrée en vigueur
 
+1990
+1993 A
+2003 A
 1991
 1991
 1991
@@ -441,9 +460,14 @@ Entrée en vigueur
 1994 A
 2003 A
 2000 A
+2006
+2007 A
 1993
 1993
 
+11 juillet
+21 avril
+18 novembre
 11 juillet
 11 juillet
 11 juillet
@@ -463,9 +487,14 @@ Entrée en vigueur
 16 septembre
 18 décembre
 11 avril
+2 juin
+25 octobre
 21 avril
 22 mai
 
+1991
+1993
+2003
 1991
 1991
 1991
@@ -485,16 +514,18 @@ Entrée en vigueur
 1994
 2003
 2000
+2006
+2007
 1993
 1993
 
-* Réserves et déclarations.
-** Objections.
-
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
 5
 

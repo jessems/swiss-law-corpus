@@ -4,8 +4,8 @@ sr: "0.103.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202"
 title: "Secondo protocollo facoltativo al Patto internazionale relativo ai diritti civili e politici, volto ad abolire la pena di morte, del 15 dicembre 1989"
 lang: "it"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20060118-it-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2202_2202_2202/20070910/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2202_2202_2202-20070910-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 dicembre 19932
 Istrumento di adesione depositato dalla Svizzera il 16 giugno 1994
 Entrato in vigore per la Svizzera il 16 settembre 1994
 
-(Stato 2 maggio 2006)
+(Stato 25 ottobre 2007)
 
 Gli Stati parte al presente Protocollo,
 Persuasi che l’abolizione della pena di morte contribuisca a promuovere la dignità
@@ -113,7 +113,7 @@ Segretario generale delle Nazioni Unite.
 firmato o aderito al presente Protocollo del deposito di ogni strumento di ratifica o
 d’adesione.
 Art. 8
-1. li presente Protocollo entrerà in vigore tre mesi dopo la data dei deposito presso il
+1. Il presente Protocollo entrerà in vigore tre mesi dopo la data dei deposito presso il
 Segretario generale delle Nazioni Unite del secondo strumento di ratifica o
 d’adesione.
 2. Per ogni Stato che procederà alla ratifica o adesione successivamente al deposito
@@ -174,20 +174,24 @@ RS 0.103.2
 
 Diritti civili e politici
 
-Campo d’applicazione il 18 gennaio 200610
+Campo d’applicazione il 25 ottobre 200710
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Andorra
 Australia
 Austria
 Azerbaigian*
 Belgio
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Bulgaria
 Canada
 Capo Verde
+Ceca, Repubblica
 Cipro
 Colombia
 Costa Rica
@@ -209,18 +213,15 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
+Moldova*
 Monaco
+Montenegro
 Mozambico
 Namibia
 Nepal
 Norvegia
-Nuova Zelanda
-Paesi Bassi**
-Antille Olandesi
-Aruba
-Panama
-Paraguay
 
+22 settembre
 2 ottobre
 2 marzo
 22 gennaio
@@ -229,6 +230,7 @@ Paraguay
 10 agosto
 25 novembre
 19 maggio
+15 giugno
 10 settembre
 5 agosto
 5 giugno
@@ -250,22 +252,19 @@ Paraguay
 12 febbraio
 26 gennaio
 29 dicembre
+20 settembre
 28 marzo
+23 ottobre
 21 luglio
 28 novembre
 4 marzo
 5 settembre
-22 febbraio
-26 marzo
-26 marzo
-26 marzo
-21 gennaio
-18 agosto
 
 10
 
 Entrata in vigore
 
+2006
 1990 A
 1993
 1999 A
@@ -274,6 +273,7 @@ Entrata in vigore
 1999
 2005 A
 2000 A
+2004 A
 1999 A
 1997 A
 1998
@@ -295,18 +295,15 @@ Entrata in vigore
 1992
 1995 A
 1994 A
+2006 A
 2000 A
+2006 S
 1993 A
 1994 A
 1998 A
 1991
-1990
-1991
-1991
-1991
-1993 A
-2003 A
 
+22 dicembre
 11 luglio
 2 giugno
 22 aprile
@@ -315,6 +312,7 @@ Entrata in vigore
 10 novembre
 25 febbraio
 19 agosto
+15 settembre
 10 dicembre
 5 novembre
 5 settembre
@@ -336,18 +334,15 @@ Entrata in vigore
 12 maggio
 26 aprile
 29 marzo
+20 dicembre
 28 giugno
+3 giugno
 21 ottobre
 28 febbraio
 4 giugno
 5 dicembre
-11 luglio
-11 luglio
-11 luglio
-11 luglio
-21 aprile
-18 novembre
 
+2006
 1991
 1993
 1999
@@ -356,6 +351,7 @@ Entrata in vigore
 1999
 2006
 2000
+2004
 1999
 1997
 1998
@@ -377,20 +373,16 @@ Entrata in vigore
 1992
 1995
 1995
+2006
 2000
+2006
 1993
 1995
 1998
 1991
-1991
-1991
-1991
-1991
-1993
-2003
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 5
 
@@ -402,35 +394,49 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Nuova Zelanda
+Paesi Bassi a**
+Antille olandesi
+Aruba
+Panama
+Paraguay
 Portogallo
 Regno Unito
 Guernesey
-Man, Isola di
+Isola di Man
 Jersey
-Repubblica Ceca
 Romania
 San Marino
 Seicelle
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Sudafrica
 Svezia**
 Svizzera
-Timor Est
+Timor-Leste
+Turchia
 Turkmenistan
+Ucraina
 Ungheria
 Uruguay
 Venezuela
 
+22 febbraio
+26 marzo
+26 marzo
+26 marzo
+21 gennaio
+18 agosto
 17 ottobre
 10 dicembre
 10 dicembre
 10 dicembre
 10 dicembre
-15 giugno
 27 febbraio
 17 agosto
 15 dicembre
@@ -442,22 +448,33 @@ Venezuela
 11 maggio
 16 giugno
 18 settembre
+2 marzo
 11 gennaio
+25 luglio
 24 febbraio
 21 gennaio
 22 febbraio
 
-* Riserve e dichiarazioni.
-** Obiezioni.
+a
+
+*
+**
+
+6
 
 Entrata in vigore
 
+1990
+1991
+1991
+1991
+1993 A
+2003 A
 1990
 1999
 1999
 1999
 1999
-2004 A
 1991
 2004
 1994 A
@@ -469,17 +486,24 @@ Entrata in vigore
 1990
 1994 A
 2003 A
+2006
 2000 A
+2007 A
 1994 A
 1993
 1993
 
 11 luglio
+11 luglio
+11 luglio
+11 luglio
+21 aprile
+18 novembre
+11 luglio
 10 marzo
 10 marzo
 10 marzo
 10 marzo
-15 settembre
 11 luglio
 17 novembre
 15 marzo
@@ -491,17 +515,24 @@ Entrata in vigore
 11 luglio
 16 settembre
 18 dicembre
+2 giugno
 11 aprile
+25 ottobre
 24 maggio
 21 aprile
 22 maggio
 
 1991
+1991
+1991
+1991
+1993
+2003
+1991
 2000
 2000
 2000
 2000
-2004
 1991
 2004
 1995
@@ -513,14 +544,17 @@ Entrata in vigore
 1991
 1994
 2003
+2006
 2000
+2007
 1994
 1993
 1993
 
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e inglesi
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-6
+Applicabile al Regno in Europa.
+Riserve e dichiarazioni.
+Obbiezioni
+Le riserve, dichiarazioni ed obbiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
