@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.22"
 title: "Reglement über die Eignungsabklärung und die Prüfungen der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2003-11-22"
-source: "https://www.lexfind.ch/tolv/191358/de"
+version: "2007-09-10"
+source: "https://www.lexfind.ch/tolv/191359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32987"
 format: "pdf"
 ---
@@ -51,6 +51,8 @@ Abklärung
 2) Fassung gemäss R über den Studiengang Lehrdiplom Sekundarstufe II der Pä-
 
 dagogischen Hochschule Thurgau vom 10. September 2007.
+
+1/2008
 
 1
 
@@ -110,6 +112,8 @@ Ergeben sich nach Abschluss des Basisstudiums Zweifel an der
 Berufseignung, kann der Prorektor oder die Prorektorin Lehre eine
 erneute Abklärung einleiten oder die Angelegenheit der Beurteilungskonferenz unterbreiten.
 
+1/2008
+
 Pädagogische Hochschule - Eignungsabklärung und Prüfungen
 
 414.22
@@ -155,6 +159,8 @@ Formen von Leistungsnachweisen
 1) Fassung gemäss R über den Studiengang Lehrdiplom Sekundarstufe II der Pä-
 
 dagogischen Hochschule Thurgau vom 10. September 2007.
+
+1/2008
 
 3
 
@@ -216,6 +222,8 @@ ordnet die Schulleitung den Ausschluss an.
 Der Prorektor oder die Prorektorin Lehre kann bestimmen, welche
 Leistungsnachweise erfüllt sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Diplomprüfung absolviert werden kann.
 
+1/2008
+
 Pädagogische Hochschule - Eignungsabklärung und Prüfungen
 
 414.22
@@ -274,6 +282,8 @@ Annahmeschein
 
 1
 
+1/2008
+
 5
 
 414.22
@@ -330,9 +340,12 @@ Studienjahres erfüllt hat;
 3. über den Annahmeschein für die Diplomarbeit verfügt;
 4. zur Prüfung angemeldet ist.
 
+1/2008
+
 Pädagogische Hochschule - Eignungsabklärung und Prüfungen
 
 § 22
+1
 Die Diplomprüfung umfasst ein Kolloquium auf der Grundlage des
 persönlichen Portfolios.
 2
@@ -343,8 +356,6 @@ Das Portfolio besteht aus einer geordneten und kommentierten Sammlung von Dokume
 der Ausbildung selbstverantwortlich geführt.
 4
 Die Schulleitung erlässt Richtlinien zur Verrechnung der Einzelqualifikationen zu einer Gesamtqualifikation und zur Führung der Portfolios.
-1
-
 § 23
 Die Diplomprüfung ist bestanden, wenn sie mindestens mit der Note E
 beurteilt wurde.
@@ -385,6 +396,8 @@ VI. Schlussbestimmungen
 Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von Ausbildungsteilen, die an anderen Hochschulen erbracht
 wurden.
 
+1/2008
+
 Anerkennung
 von Ausbildungsteilen
 
@@ -406,3 +419,5 @@ angerechnet.
 § 27
 Die Prüfungsordnung tritt nach Genehmigung des Regierungsrates mit der
 Veröffentlichung im Amtsblatt in Kraft.
+
+1/2008
