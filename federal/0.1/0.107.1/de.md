@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2006-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20061031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20061031-de-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20070910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20070910-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 20. Februar 2007)
+(Stand am 10. September 2007)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -43,8 +43,6 @@ Feindseligkeiten sowohl in internationalen als auch in nicht internationalen bew
 daher in der Erwägung, dass zur wirksameren Durchsetzung der im Übereinkommen
 über die Rechte des Kindes anerkannten Rechte die Notwendigkeit besteht, den
 Schutz von Kindern vor einer Beteiligung an bewaffneten Konflikten zu verbessern,
-unter Hinweis darauf, dass in Artikel 1 des Übereinkommens über die Rechte des
-Kindes festgelegt ist, dass im Sinne des Übereinkommens ein Kind jeder Mensch ist,
 
 AS 2002 3579; BBl 2001 6309
 1
@@ -63,6 +61,8 @@ SR 0.312.1
 
 Menschenrechte und Grundfreiheiten
 
+unter Hinweis darauf, dass in Artikel 1 des Übereinkommens über die Rechte des
+Kindes festgelegt ist, dass im Sinne des Übereinkommens ein Kind jeder Mensch ist,
 der das 18. Lebensjahr noch nicht vollendet hat, soweit die Volljährigkeit nach dem
 auf das Kind anzuwendenden Recht nicht früher eintritt,
 in der Überzeugung, dass ein Fakultativprotokoll zum Übereinkommen, mit dem die
@@ -95,7 +95,6 @@ wirtschaftlichen oder sozialen Stellung oder ihres Geschlechts besonders gefähr
 sind, im Widerspruch zu diesem Protokoll eingezogen oder in Feindseligkeiten
 eingesetzt zu werden,
 eingedenk der Notwendigkeit, die wirtschaftlichen, sozialen und politischen Ursachen zu berücksichtigen, die der Beteiligung von Kindern an bewaffneten Konflikten zu Grunde liegen,
-
 5
 6
 
@@ -216,8 +215,8 @@ Art. 8
 zwei Jahren nach dem Inkrafttreten des Protokolls für den betreffenden Vertragsstaat
 einen Bericht mit umfassenden Angaben über die Massnahmen vor, die er zur
 Durchführung der Bestimmungen des Protokolls, einschliesslich derjenigen betreffend Teilnahme und Einziehung, ergriffen hat.
-2. Nach Abgabe des umfassenden Berichts nimmt jeder Vertragsstaat in die Berichte, die er dem Ausschuss für die Rechte des Kindes nach Artikel 44 des Übereinkommens vorlegt, alle weiteren Angaben in Bezug auf die Durchführung des Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre
-einen Bericht vor.
+2. Nach Abgabe des umfassenden Berichts nimmt jeder Vertragsstaat in die Berichte, die er dem Ausschuss für die Rechte des Kindes nach Artikel 44 des Übereinkommens vorlegt, alle weiteren Angaben in Bezug auf die Durchführung des Protokolls auf. Die anderen Vertragsstaaten des Protokolls legen alle fünf Jahre einen
+Bericht vor.
 3. Der Ausschuss für die Rechte des Kindes kann die Vertragsstaaten um weitere
 Angaben über die Durchführung des Protokolls ersuchen.
 Art. 9
@@ -289,7 +288,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 3. Februar 20078
+Geltungsbereich am 10. September 20078
 Vertragsstaaten
 
 Ratifikation
@@ -298,6 +297,7 @@ Beitritt (B)
 Inkrafttreten
 
 Afghanistan*
+Ägypten*
 Andorra*
 Argentinien*
 Armenien*
@@ -314,6 +314,7 @@ Bosnien und Herzegowina*
 Botsuana*
 Brasilien*
 Bulgarien*
+Burkina Faso*
 Chile*
 Costa Rica*
 Dänemark*
@@ -335,10 +336,10 @@ Irland*
 Island*
 Israel*
 Italien*
-Jamaika*
-Japan*
 
 24. September 2003 B
+6. Februar
+2007 B
 30. April
 2001
 10. September 2002
@@ -364,6 +365,8 @@ Japan*
 2004
 12. Februar
 2002
+6. Juli
+2007
 31. Juli
 2003
 24. Januar
@@ -402,13 +405,11 @@ Japan*
 2005
 9. Mai
 2002
-9. Mai
-2002
-2. August
-2004
 
 24. Oktober
 2003
+6. März
+2007
 12. Februar
 2002
 10. Oktober
@@ -439,6 +440,8 @@ Japan*
 2004
 12. März
 2002
+5. August
+2007
 31. August
 2003
 24. Februar
@@ -474,9 +477,6 @@ Japan*
 2005
 9. Juni
 2002
-9. Juni
-2002
-2. September 2004
 
 8
 
@@ -497,6 +497,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jamaika*
+Japan*
+Jemen*
+Jordanien*
 Kambodscha*
 Kanada*
 Kap Verde*
@@ -508,6 +512,7 @@ Kolumbien*
 Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
+Kuba*
 Kuwait*
 Laos*
 Lesotho*
@@ -526,6 +531,7 @@ Mexiko*
 Moldau*
 Monaco*
 Mongolei*
+Montenegro*
 Mosambik*
 Namibia*
 Nepal*
@@ -535,13 +541,15 @@ Norwegen* **
 Oman*
 Österreich*
 Panama*
-Paraguay*
-Peru*
-Philippinen*
-Polen* **
-Portugal*
-Ruanda*
 
+9. Mai
+2002
+2. August
+2004
+2. März
+2007 B
+23. Mai
+2007
 16. Juli
 2004
 7. Juli
@@ -562,12 +570,15 @@ Ruanda*
 24. September 2004
 13. Mai
 2002
+9. Februar
+2007
 26. August
 2004 B
 20. September 2006 B
 24. September 2003
 19. Dezember 2005
-29. Oktober 2004 B
+29. Oktober
+2004 B
 4. Februar
 2005
 20. Februar
@@ -589,8 +600,12 @@ Ruanda*
 7. April
 2004
 13. November 2001
-6. Oktober 2004
-19. Oktober 2004 B
+6. Oktober
+2004
+2. Mai
+2007 N
+19. Oktober
+2004 B
 16. April
 2002
 3. Januar
@@ -604,18 +619,14 @@ Ruanda*
 2002
 8. August
 2001
-27. September 2002
-8. Mai
-2002
-26. August
-2003
-7. April
-2005
-19. August
-2003
-23. April
-2002 B
 
+9. Juni
+2002
+2. September 2004
+2. April
+2007
+23. Juni
+2007
 16. August
 2004
 12. Februar
@@ -637,6 +648,8 @@ Ruanda*
 2004
 13. Juni
 2002
+9. März
+2007
 26. September 2004
 20. Oktober
 2006
@@ -669,6 +682,8 @@ Ruanda*
 12. Februar
 2002
 6. November 2004
+3. Juni
+2007
 19. November 2004
 16. Mai
 2002
@@ -686,16 +701,6 @@ Ruanda*
 2002
 12. Februar
 2002
-27. Oktober
-2002
-8. Juni
-2002
-26. September 2003
-7. Mai
-2005
-19. September 2003
-23. Mai
-2002
 9
 
 0.107.1
@@ -709,6 +714,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Paraguay*
+Peru*
+Philippinen*
+Polen* **
+Portugal*
+Ruanda*
 Rumänien*
 Schweden* **
 Schweiz*
@@ -739,6 +750,17 @@ Vereinigte Staaten*
 Vereinigtes Königreich* **
 Vietnam*
 
+27. September 2002
+8. Mai
+2002
+26. August
+2003
+7. April
+2005
+19. August
+2003
+23. April
+2002 B
 10. November 2001
 20. Februar
 2003
@@ -758,7 +780,8 @@ Vietnam*
 8. September 2000
 26. Juli
 2005
-17. Oktober 2003 B
+17. Oktober
+2003 B
 5. August
 2002 B
 11. November 2004 B
@@ -787,6 +810,16 @@ Vietnam*
 2003
 20. Dezember 2001
 
+27. Oktober
+2002
+8. Juni
+2002
+26. September 2003
+7. Mai
+2005
+19. September 2003
+23. Mai
+2002
 12. Februar
 2002
 20. März
@@ -840,17 +873,25 @@ Vietnam*
 12. Februar
 2002
 
-* Vorbehalte und Erklärungen
-** Einwendungen
+*
+**
 
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
-eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.
-b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
-beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
+a
+
+b
 
 10
+
+Vorbehalte und Erklärungen
+Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
+eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
+gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
+Gemeinschaft.
+Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
+beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
 Beteiligung von Kindern an bewaffneten Konflikten.
 Fakultativprot. zum Übereink. über die Rechte des Kindes
