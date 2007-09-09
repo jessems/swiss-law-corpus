@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocollo del 24 giugno 1998 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo agli inquinanti organici persistenti (con Allegati)"
 lang: "it"
-version: "2005-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20050708/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20050708-it-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20070910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20070910-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 6 settembre 2005)
+(Stato 5 dicembre 2007)
 
 Le Parti,
 determinate ad applicare la Convenzione del 13 novembre 19793 sull’inquinamento
@@ -105,12 +105,11 @@ in considerazione delle misure relative agli inquinanti organici persistenti, gi
 RS 0.120
 RS 0.814.05
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
 hanno convenuto quanto segue:
-
 Art. 1
 
 Definizioni
@@ -232,7 +231,7 @@ conto delle legislazioni e regolamentazioni sub-regionali, regionali e
 mondiali applicabili che disciplinano il movimento attraverso le frontiere dei rifiuti pericolosi, ed in particolare della Convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e
 loro eliminazione;
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 c)
 
@@ -275,8 +274,9 @@ riduzione delle emissioni, che producono nell’insieme decurtazioni
 equivalenti delle emissioni;
 iv) valori limite almeno altrettanto rigorosi di quelli specificati nell’annesso IV riguardo a ciascuna fonte fissa esistente che entra a far parte di
 una categoria citata nel presente annesso, nella misura in cui ciò è
-tecnicamente ed economicamente possibile, in considerazione
-dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono, nell’insieme, equivalenti decurtazioni delle emissioni;
+tecnicamente ed economicamente possibile, in considerazione dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione
+delle emissioni, che producono, nell’insieme, equivalenti decurtazioni
+delle emissioni;
 5
 
 0.814.325
@@ -288,7 +288,7 @@ v)
 misure efficaci per lottare contro le emissioni provenienti da fonti
 mobili in considerazione dell’annesso VII.
 
-6. Nel caso di impianti di combustione domestici, gli obblighi enunciati ai sotto-capoversi i) e iii) del capoverso b) del paragrafo 5 qui sopra concernono tutte le fonti
+6. Nel caso di impianti di combustione domestici, gli obblighi enunciati ai sottocapoversi i) e iii) del capoverso b) del paragrafo 5 qui sopra concernono tutte le fonti
 fisse di detta categoria considerate globalmente.
 7. Ogni Parte che dopo aver applicato il capoverso b) del paragrafo 5 qui sopra non
 riesce ad adeguarsi alle disposizioni del capoverso a) dello stesso paragrafo per una
@@ -306,10 +306,9 @@ Deroghe
 
 1. Il paragrafo 1 dell’articolo 3 non si applica nel caso di quantitativi di una materia
 destinati ad essere utilizzati per ricerche di laboratorio o come campioni di riferimento.
-2. Una Parte può concedere una deroga ai capoversi a) e c) del paragrafo 1
-dell’articolo 3 per una determinata materia; la deroga tuttavia non deve essere
-concessa o utilizzata in maniera opposta agli obiettivi del presente Protocollo ma
-unicamente ai fini ed alle condizioni di seguito enunciate:
+2. Una Parte può concedere una deroga ai capoversi a) e c) del paragrafo 1 dell’articolo 3 per una determinata materia; la deroga tuttavia non deve essere concessa o
+utilizzata in maniera opposta agli obiettivi del presente Protocollo ma unicamente ai
+fini ed alle condizioni di seguito enunciate:
 
 6
 
@@ -335,7 +334,7 @@ pubblica, a condizione:
 i) che la Parte interessata non disponga di nessun altro mezzo appropriato
 per far fronte alla situazione,
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
@@ -472,7 +471,7 @@ gli obblighi da essa stipulati in forza del presente Protocollo.
 
 8
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
@@ -603,7 +602,7 @@ delle informazioni da comunicare.
 3. Prima di ogni sessione annuale dell’Organo esecutivo, l’EMEP fornirà tempestivamente informazioni sul trasporto a lunga distanza ed i depositi di inquinanti organici persistenti.
 10
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 Art. 10
 
@@ -671,13 +670,12 @@ intentata dinanzi alla Corte internazionale di Giustizia o al tribunale arbitral
 meno che le Parti alla controversia non stabiliscano diversamente di comune accordo.
 5. Salvo nel caso in cui le Parti ad una controversia abbiano accettato lo stesso
 mezzo di soluzione di cui al paragrafo 2, se allo scadere di un termine di dodici mesi
-a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una
-controversia fra di loro, le Parti interessate non hanno potuto risolvere la controversia con i mezzi previsti nel paragrafo 1 qui sopra, la controversia, su richiesta di una
+a decorrere dalla data in cui una Parte ha notificato all’altra l’esistenza di una controversia fra di loro, le Parti interessate non hanno potuto risolvere la controversia
+con i mezzi previsti nel paragrafo 1 qui sopra, la controversia, su richiesta di una
 qualsiasi delle parti alla controversia, è sottoposta a conciliazione.
-6. Ai fini del paragrafo 5, è istituita una commissione di conciliazione. Essa è
-formata da membri designati in pari numero da ciascuna Parte interessata oppure, se
-le Parti alla procedura fanno causa comune, dall’insieme di queste Parti e da un
-presidente scelto di comune accordo dai membri in tal modo designati. La commissione pronuncia una raccomandazione che le Parti esaminano in buona fede.
+6. Ai fini del paragrafo 5, è istituita una commissione di conciliazione. Essa è formata da membri designati in pari numero da ciascuna Parte interessata oppure, se le
+Parti alla procedura fanno causa comune, dall’insieme di queste Parti e da un presidente scelto di comune accordo dai membri in tal modo designati. La commissione
+pronuncia una raccomandazione che le Parti esaminano in buona fede.
 Art. 13
 
 Annessi
@@ -698,25 +696,27 @@ strumento di accettazione di tali emendamenti presso il Depositario. Gli emendam
 data in cui tale Parte ha depositato il proprio strumento di accettazione degli emendamenti.
 12
 
-Inquinanti organici persistenti – Prot. del 1998
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
-4. Gli emendamenti agli annessi V e VII, sono adottati mediante consenso dalle Parti
-presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di 90
-giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne ha
-informato tutte le Parti, ogni emendamento all’uno o all’altro di tali annessi entra in
-vigore per le Parti che non hanno presentato notifiche al Depositario in conformità
+4. Gli emendamenti agli annessi V e VII, sono adottati mediante consenso dalle
+Parti presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di
+90 giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne
+ha informato tutte le Parti, ogni emendamento all’uno o all’altro di tali annessi entra
+in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità
 con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non
 abbiano sottoposto tale notifica.
-5. Ogni Parte che non è in grado di approvare un emendamento agli annessi V o VII,
-ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere dalla
-data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario informa
-senza indugio tutte le Parti di aver ricevuto questa notifica. Una Parte può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo il
+5. Ogni Parte che non è in grado di approvare un emendamento agli annessi V o
+VII, ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere
+dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario
+informa senza indugio tutte le Parti di aver ricevuto questa notifica. Una Parte può,
+in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo
+il
 deposito di uno strumento di accettazione presso il Depositario, l’emendamento a
 questo annesso avrà effetto nei confronti della Parte.
-6. Se la proposta è volta a modificare l’annesso I, II o III nel senso di aggiungere una
-materia al presente Protocollo:
+6. Se la proposta è volta a modificare l’annesso I, II o III nel senso di aggiungere
+una materia al presente Protocollo:
 a)
 
 l’autore della proposta fornisce all’Organo esecutivo le informazioni specificate nella decisione 1998/2 dell’Organo esecutivo ed in ogni relativo emendamento; e
@@ -762,16 +762,15 @@ Art. 17
 
 Depositario
 
-Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono
-depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite che
+Gli strumenti di ratifica, di accettazione, di approvazione o di adesione sono depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite che
 esercita le funzioni di Depositario.
 Art. 18
 
 Entrata in vigore
 
-1. Il presente Protocollo entra in vigore il novantesimo giorno successivo alla data di
-deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di
-adesione presso il Depositario.
+1. Il presente Protocollo entra in vigore il novantesimo giorno successivo alla data
+di deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o
+di adesione presso il Depositario.
 2. Per ciascun Stato o organizzazione di cui al paragrafo 1 dell’articolo 15, che ratifica, accetta o approva il presente Protocollo, o vi aderisce dopo il deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, il Protocollo entra in vigore il novantesimo giorno successivo alla data di deposito da tale
 Parte del suo strumento di ratifica, di accettazione di approvazione o di adesione.
 Art. 19
@@ -790,24 +789,14 @@ Testi autentici
 
 L’originale del presente Protocollo, i cui testi in lingua francese, inglese e russa sono
 ugualmente autentici, sono depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
-
-14
-
-Inquinanti organici persistenti – Prot. del 1998
-
-0.814.325
-
-In fede di che, i sottoscritti a tal fine debitamente autorizzati, hanno firmato il
-presente Protocollo.
+In fede di che, i sottoscritti a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Aarhus (Danimarca), il 24 giugno 1998.
 (Seguono le firme)
+14
 
-15
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
-
 Annesso I
 
 Materie da eliminare
@@ -822,8 +811,7 @@ ii)
 quando sono presenti negli articoli fabbricati o utilizzati, alla data di applicazione; oppure
 
 iii) quando sono utilizzate localmente come prodotti chimici intermedi per la
-lavorazione di una o più materie diverse e sono quindi chimicamente
-trasformate. Salvo diversa indicazione, ciascuno degli obblighi di seguito ha
+lavorazione di una o più materie diverse e sono quindi chimicamente trasformate. Salvo diversa indicazione, ciascuno degli obblighi di seguito ha
 effetto alla data di entrata in vigore del Protocollo.
 Materia
 
@@ -840,8 +828,6 @@ Dieldrine
 CAS: 60-57-1
 Endrine
 CAS: 72-20-8
-
-16
 
 Regime di applicazione
 Porre fine alla
@@ -891,11 +877,13 @@ utilizzazione
 produzione
 utilizzazione
 
-Inquinanti organici persistenti – Prot. del 1998
+15
+
+0.814.325
 
 Materia
 
-0.814.325
+Protezione dell'equilibrio ecologico
 
 Regime di applicazione
 Porre fine alla
@@ -967,14 +955,14 @@ utilizzazione
 
 a
 
+16
+
 Le Parti convengono di rivalutare nel quadro del Protocollo, prima del 31 dicembre 2004,
 la produzione e l’uso di policloroterfenili e di «ugilec».
 
-17
-
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
 Annesso II
 
@@ -990,8 +978,7 @@ ii)
 quando sono presenti negli articoli fabbricati o utilizzati, alla data di applicazione; oppure
 
 iii) quando sono utilizzate localmente come prodotti chimici intermedi per la
-lavorazione di una o più materie diverse e sono quindi chimicamente
-trasformate. Salvo diversa indicazione, ciascuno degli obblighi di seguito ha
+lavorazione di una o più materie diverse e sono quindi chimicamente trasformate. Salvo diversa indicazione, ciascuno degli obblighi di seguito ha
 effetto alla data di entrata in vigore del Protocollo.
 Materia
 
@@ -1022,8 +1009,6 @@ intermedio per la produzione di Dicofol.
 HCH
 CAS: 608–73–1
 
-18
-
 Lo HCH tecnico (ossia lo
 HCH composto di una miscela
 di isomeri) non può essere
@@ -1051,11 +1036,13 @@ lindano saranno oggetto di una rivalutazione al più tardi entro il termine di d
 anni dalla data di entrata in vigore del
 presente Protocollo.
 
+17
+
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
-
 Materia
+
+Protezione dell'equilibrio ecologico
 
 Regime di applicazione
 Utilizzazioni consentite
@@ -1063,6 +1050,8 @@ Utilizzazioni consentite
 PCB a
 
 a
+
+18
 
 4. Insetticida topico utilizzato
 a scopi di sanità pubblica e
@@ -1113,12 +1102,9 @@ apparecchi di cui al paragrafo a).
 Le Parti convengono di rivalutare nell’ambito del Protocollo e prima del 31 dicembre
 2004 la produzione e l’utilizzazione di policloroterfenili e di «ugilec».
 
-19
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
-
 Annesso III
 
 Materie di cui al capoverso a) del paragrafo 5 dell’articolo 3
@@ -1149,17 +1135,21 @@ a
 
 b
 
-20
+Idrocarburi aromatici policlici (HAP): ai fini degli inventari delle emissioni,
+si utilizzeranno i seguenti quattro prodotti indicatori: benzo(a)pirene,
+benzo(b)fluorantene, benzo(k)fluorantene e indeno(1,2,3-cd)pirene.
+Diossine e furanni (PCDD/PCDF): le policlorodibenzo-p-diossine (PCDD) ed i
+policlorodibenzo-p-furanni (PCDF) sono composti aromatici triciclici composti da due
+anelli benzenici collegati da due atomi di ossigeno per i PCDD, e da un atomo di ossigeno
+per i PCDF, i cui atomi di ossigeno possono essere sostituiti da un numero di atomi di
+cloro da uno ad otto.
 
-Idrocarburi aromatici policlici (HAP): ai fini degli inventari delle emissioni, si utilizzeranno i seguenti quattro prodotti indicatori: benzo(a)pirene, benzo(b)fluorantene,
-benzo(k)fluorantene e indeno(1,2,3-cd)pirene.
-Diossine e furanni (PCDD/PCDF): le policlorodibenzo-p-diossine (PCDD) ed i policlorodibenzo-p-furanni (PCDF) sono composti aromatici triciclici composti da due anelli benzenici collegati da due atomi di ossigeno per i PCDD, e da un atomo di ossigeno per i
-PCDF, i cui atomi di ossigeno possono essere sostituiti da un numero di atomi di cloro da
-uno ad otto.
-
-Inquinanti organici persistenti – Prot. del 1998
+19
 
 0.814.325
+
+Protezione dell'equilibrio ecologico
+
 Annesso IV
 
 Valori limite per i PCDD/PCDF provenienti
@@ -1176,8 +1166,7 @@ secondo le norme fissate dal Comitato europeo di normalizzazione (CEN) o dall’
 riferimento corrispondenti del Canada o degli Stati Uniti. Nell’attesa che siano
 messe a punto le norme CEN o ISO, occorre applicare le norme nazionali.
 5. Ai fini della verifica, l’interpretazione dei risultati delle misure rispetto al valore
-limite deve tenere conto anche dell’imprecisione del metodo di misurazione. Si
-considera che un valore limite è rispettato se il risultato della misurazione, dopo aver
+limite deve tenere conto anche dell’imprecisione del metodo di misurazione. Si considera che un valore limite è rispettato se il risultato della misurazione, dopo aver
 rettificato l’imprecisione del metodo applicato, non supera questo valore.
 6. Le emissioni dei vari congeneri di PCDD/PCDF sono indicate in equivalente di
 tossicità (ET) mediante paragone con la tetracloro-2,3,7,8 dibenzoparadiossina
@@ -1185,8 +1174,8 @@ tossicità (ET) mediante paragone con la tetracloro-2,3,7,8 dibenzoparadiossina
 della società moderna (CDSM) nel 1988.
 
 II. Valori limite per le grandi fonti fisse
-7. I seguenti valori limite che corrispondono ad una concentrazione di O2 dell’11 per
-cento nei gas di combustione si applicano ai seguenti impianti di incenerimento:
+7. I seguenti valori limite che corrispondono ad una concentrazione di O2 dell’11
+per cento nei gas di combustione si applicano ai seguenti impianti di incenerimento:
 Rifiuti urbani solidi (incenerimento di oltre 3 t/h)
 0,1 ng ET/m3
 Rifiuti d’ospedale solidi (incenerimento di oltre 1 t/h)
@@ -1194,12 +1183,11 @@ Rifiuti d’ospedale solidi (incenerimento di oltre 1 t/h)
 Rifiuti pericolosi (incenerimento di oltre 1 t/h)
 0,2 ng ET/m3
 
-21
+20
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
-
 Annesso V
 
 Migliori tecnologie disponibili per lottare
@@ -1210,8 +1198,7 @@ I. Introduzione
 determinare le migliori tecnologie disponibili e consentire loro di adempiere gli
 obblighi enunciati al paragrafo 5 dell’articolo 3 del Protocollo.
 2. Per «migliori tecnologie disponibili» (MTD) s’intende lo stadio di sviluppo più
-efficace ed avanzato delle attività e loro modalità di utilizzo, comprovante la capacità pratica di talune tecnologie di rappresentare la base dei valori limite d’emissione, al fine di evitare o (qualora ciò risulti impossibile) ridurre in generale le
-emissioni ed il loro impatto sull’ambiente:
+efficace ed avanzato delle attività e loro modalità di utilizzo, comprovante la capacità pratica di talune tecnologie di rappresentare la base dei valori limite d’emissione, al fine di evitare o (qualora ciò risulti impossibile) ridurre in generale le emissioni ed il loro impatto sull’ambiente:
 –
 
 per «tecnologie» s’intende sia la tecnologia utilizzata, sia il modo in cui
@@ -1235,8 +1222,6 @@ costi e vantaggi probabili della misura considerata e dei princìpi di precauzio
 prevenzione:
 –
 
-22
-
 uso di una tecnologia poco inquinante;
 
 –
@@ -1250,8 +1235,7 @@ durante le operazioni, e dei rifiuti;
 
 –
 
-procedimenti, mezzi o metodi di gestione paragonabili, sperimentati con
-successo su scala industriale;
+procedimenti, mezzi o metodi di gestione paragonabili, sperimentati con successo su scala industriale;
 
 –
 
@@ -1269,9 +1253,11 @@ date di immissione in servizio di impianti nuovi o già esistenti;
 
 termini richiesti per realizzare la migliore tecnologia disponibile;
 
-Inquinanti organici persistenti – Prot. del 1998
+21
 
 0.814.325
+
+Protezione dell'equilibrio ecologico
 
 –
 
@@ -1293,16 +1279,12 @@ a livello locale.
 Gruppo di lavoro preparatorio per i POP. Salvo diversa indicazione, le tecnologie citate
 sono considerate come aventi una validità comprovata dall’esperienza pratica.
 4. La nostra esperienza in materia di impianti e di prodotti nuovi che si avvalgono di
-tecnologie poco inquinanti, nonché in materia di adeguamento degli impianti
-esistenti, si perfeziona continuamente, di modo che sarà necessario sviluppare e
-modificare periodicamente il testo dell’annesso. Le migliori tecnologie disponibili
-per i nuovi impianti possono di norma essere applicate agli impianti esistenti, nella
-misura in cui si preveda un sufficiente periodo di transizione e misure di adattamento.
+tecnologie poco inquinanti, nonché in materia di adeguamento degli impianti esistenti, si perfeziona continuamente, di modo che sarà necessario sviluppare e modificare periodicamente il testo dell’annesso. Le migliori tecnologie disponibili per i
+nuovi impianti possono di norma essere applicate agli impianti esistenti, nella misura in cui si preveda un sufficiente periodo di transizione e misure di adattamento.
 5. Sono elencate e descritte in appresso alcune misure di lotta contro le emissioni, di
 costo ed efficienza variabili. La scelta delle misure applicabili in ciascun caso
-dipende da un certo numero di fattori, fra cui la situazione economica,
-l’infrastruttura e la capacità tecnologica, e se del caso le misure di lotta contro
-l’inquinamento atmosferico già in vigore.
+dipende da un certo numero di fattori, fra cui la situazione economica, l’infrastruttura e la capacità tecnologica, e se del caso le misure di lotta contro l’inquinamento
+atmosferico già in vigore.
 6. I principali POP emessi da fonti fisse sono:
 a)
 
@@ -1319,9 +1301,12 @@ gli idrocarburi aromatici policiclici (HAP).
 Le definizioni corrispondenti sono fornite all’annesso III del presente Protocollo.
 
 II. Grandi fonti fisse di emissioni di POP
-7. Le emissioni di PCDD/CDF hanno per origine procedimenti termici che
-comprendono materie organiche e cloro; esse derivano da una combustione incompleta o da alcune reazioni chimiche. Le principali fonti fisse di PCDD/PCDF sono le
+7. Le emissioni di PCDD/CDF hanno per origine procedimenti termici che comprendono materie organiche e cloro; esse derivano da una combustione incompleta o
+da alcune reazioni chimiche. Le principali fonti fisse di PCDD/PCDF sono le
 seguenti:
+
+22
+
 a)
 
 l’incenerimento dei rifiuti, compreso il co-incenerimento;
@@ -1330,15 +1315,14 @@ b)
 
 i procedimenti metallurgici termici, ad esempio la produzione di alluminio e
 di altri metalli non ferrosi, di ferro e d’acciaio;
-23
-
-0.814.325
-
-Protezione dell'equilibrio ecologico
 
 c)
 
 gli impianti di combustione producenti energia;
+
+Inquinanti organici persistenti. Prot. del 1998
+
+0.814.325
 
 d)
 
@@ -1388,13 +1372,11 @@ c)
 la combustione di combustibili clorati nei forni.
 
 III. Metodi generali di lotta contro le emissioni di POP
-10. Esistono vari metodi per combattere o prevenire le emissioni di POP provenienti da
-fonti fisse. Si possono citare ad esempio la sostituzione dei prodotti iniziali, la modifica
-dei procedimenti (anche del controllo delle operazioni e della manutenzione) e l’adeguamento degli impianti esistenti. È fornita in appresso una lista indicativa delle
+10. Esistono vari metodi per combattere o prevenire le emissioni di POP provenienti
+da fonti fisse. Si possono citare ad esempio la sostituzione dei prodotti iniziali, la
+modifica dei procedimenti (anche del controllo delle operazioni e della manutenzione)
+e l’adeguamento degli impianti esistenti. È fornita in appresso una lista indicativa delle
 misure disponibili, le quali possono essere applicate separatamente o congiuntamente:
-
-24
-
 a)
 
 sostituzione dei prodotti di partenza trattandosi di POP o qualora esista un
@@ -1414,9 +1396,11 @@ quindi prevenire la formazione di inquinanti organici persistenti mediante il
 controllo di parametri quali la temperatura d’incenerimento o la durata di
 permanenza;
 
-Inquinanti organici persistenti – Prot. del 1998
+23
 
 0.814.325
+
+Protezione dell'equilibrio ecologico
 
 d)
 
@@ -1428,16 +1412,16 @@ e)
 trattamento dei residui, dei rifiuti e dei fanghi di depurazione, ad esempio
 per via termica o disattivazione.
 
-11. I livelli d’emissione indicati per le varie misure enumerate nelle tabelle 1, 2, 4, 5,
-6, 8 e 9 si riferiscono generalmente a casi precisi. Le cifre o forchette indicate corrispondono ai livelli d’emissione in percentuale dei valori limite d’emissione con
+11. I livelli d’emissione indicati per le varie misure enumerate nelle tabelle 1, 2, 4,
+5, 6, 8 e 9 si riferiscono generalmente a casi precisi. Le cifre o forchette indicate
+corrispondono ai livelli d’emissione in percentuale dei valori limite d’emissione con
 l’applicazione delle tecnologie classiche.
 12. Il rapporto costo-efficacia può essere valutato in funzione del costo totale per
-anno e per unità di riduzione delle emissioni (investimenti e costi di gestione
-compresi). Occorre inoltre considerare il costo delle misure di riduzione di emissioni
-di POP nel contesto dell’economia del procedimento considerato globalmente,
-tenendo conto ad esempio dell’impatto delle misure anti-emissioni e dei costi di
-produzione. Dati i numerosi parametri implicati, le cifre relative alle spese
-d’investimento ed ai costi di gestione dipendono strettamente dalle specifiche circostanze di ciascun caso.
+anno e per unità di riduzione delle emissioni (investimenti e costi di gestione compresi). Occorre inoltre considerare il costo delle misure di riduzione di emissioni di
+POP nel contesto dell’economia del procedimento considerato globalmente, tenendo
+conto ad esempio dell’impatto delle misure anti-emissioni e dei costi di produzione.
+Dati i numerosi parametri implicati, le cifre relative alle spese d’investimento ed ai
+costi di gestione dipendono strettamente dalle specifiche circostanze di ciascun caso.
 
 IV. Tecniche di riduzione delle emissioni di PCDD/PCDF
 A. Incenerimento dei rifiuti
@@ -1475,13 +1459,13 @@ prendere misure secondarie di depurazione dei gas di combustione. Di converso, l
 gestione del prodotto iniziale è un’utile misura primaria per la riduzione dei rifiuti
 che può inoltre offrire il vantaggio di un riciclaggio, e da cui può derivare una riduzione indiretta delle emissioni di PCDD/PCDF grazie alla diminuzione delle quantità di rifiuti da incenerire.
 16. La modifica del procedimento d’incenerimento in modo da ottimizzare le condizioni di combustione (temperatura di solito fissata a 850° gradi o più, calcolo
-25
+dell’apporto di ossigeno in funzione del potere calorifico e della consistenza dei
+24
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
-
-dell’apporto di ossigeno in funzione del potere calorifico e della consistenza dei
 rifiuti, controllo della durata di permanenza – circa 2 secondi per 850° – e della turbolenza dei gas, eliminazione delle zone di gas freddi nell’inceneritore, ecc.) è una
 misura importante che consente di ridurre efficacemente le emissioni di
 PCDD/PCDF. Gli inceneritori a letto fluido permettono di mantenere una temperatura inferiore a 850°C con soddisfacenti livelli di emissioni. Gli inceneritori esistenti
@@ -1547,18 +1531,17 @@ Applicazione di metodi di combustione catalitica che utilizzano svariati tipi
 di catalizzatori (Pt/Al2O3 o catalizzatori rame-cromite con promotori diversi
 per stabilizzare la zona superficiale e rallentare l’invecchiamento del catalizzatore).
 
-19. Grazie ai metodi di cui sopra, si possono ridurre le emissioni di PCDD/PCDF nei
-gas di combustione a 0,1 ng ET/m3. Tuttavia occorre fare in modo che nei sistemi
-26
+19. Grazie ai metodi di cui sopra, si possono ridurre le emissioni di PCDD/PCDF
+nei gas di combustione a 0,1 ng ET/m3. Tuttavia occorre fare in modo che nei sistemi che utilizzano assorbitori o filtri al carbone attivo o coke, le polveri fugaci di
+25
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
-che utilizzano assorbitori o filtri al carbone attivo o coke, le polveri fugaci di carbonio non aumentino le emissioni di PCDD/PCDF a valle. Si rileva che gli assorbitori
-ed i separatori di polveri situati a monte dei catalizzatori (tecnologia di riduzione
-catalitica selettiva) producono residui carichi di PCDD/PCDF, che necessitano di un
-secondo trattamento, o di essere correttamente eliminati.
+carbonio non aumentino le emissioni di PCDD/PCDF a valle. Si rileva che gli
+assorbitori ed i separatori di polveri situati a monte dei catalizzatori (tecnologia di
+riduzione catalitica selettiva) producono residui carichi di PCDD/PCDF, che necessitano di un secondo trattamento, o di essere correttamente eliminati.
 20. La comparazione delle varie misure di riduzione di emissioni di PCDD/PCDF
 nei gas di combustione è molto complessa. La tabella corrispondente copre un’intera
 gamma d’impianti industriali di svariate capacità e configurazioni. I parametri di
@@ -1586,6 +1569,8 @@ rifiuti
 Modifica dei procedimenti:
 – Ottimizzazione delle
 condizioni di combustione
+
+26
 
 Livello delle emissioni
 (%)a
@@ -1623,13 +1608,11 @@ dei materiali.
 L’insieme del procedimento
 deve essere adeguato
 
-27
-
 0.814.325
 
-Misure
+Inquinanti organici persistenti. Prot. del 1998
 
-Protezione dell'equilibrio ecologico
+Misure
 
 Livello delle emissioni
 (%)a
@@ -1678,15 +1661,6 @@ Efficacia media
 
 Ossidazione catalitica
 
-Estinzione di gas
-Potente unità
-d’assorbimento con
-aggiunta di particelle di
-carbone attivo (venturi
-elettrodinamica)
-
-28
-
 La soffiatura di fuliggine a
 vapore può accrescere il
 tasso di formazione di
@@ -1719,11 +1693,20 @@ da 800 a 1000°C. Occorre
 una riduzione separata per la
 fase gassosa.
 
+Estinzione di gas
+Potente unità
+d’assorbimento con
+aggiunta di particelle di
+carbone attivo (venturi
+elettrodinamica)
+
+27
+
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
-
 Misure
+
+Protezione dell'equilibrio ecologico
 
 Livello delle emissioni
 (%)a
@@ -1789,8 +1772,7 @@ esercizio bassi
 
 Emissioni rimanenti rispetto alle emissioni ottenute in assenza di misure di riduzione.
 
-21. Gli inceneritori di rifiuti sanitari possono essere una fonte principale di emissioni
-di PCDD/PCDF in molti Paesi. Alcuni rifiuti d’ospedale come le parti anatomiche
+21. Gli inceneritori di rifiuti sanitari possono essere una fonte principale di emissioni di PCDD/PCDF in molti Paesi. Alcuni rifiuti d’ospedale come le parti anatomiche
 umane, i residui contaminati, gli aghi, il sangue, il plasma ed i prodotti citostatici
 sono trattati in quanto categoria particolare di rifiuti pericolosi mentre altri sono
 spesso inceneriti sul posto, in lotti. In questo caso gli inceneritori possono essere
@@ -1800,22 +1782,19 @@ d’incenerimento.
 che in piccoli inceneritori, rendendo così più economica l’applicazione delle migliori
 tecnologie disponibili.
 
-29
+28
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
-
-23. Trattamento dei residui della depurazione dei gas di combustione. Diversamente
-dalle ceneri d’incenerimento, questi residui contengono, in concentrazioni relativamente elevate, metalli pesanti, inquinanti organici (PCDD/PCDF compresi), cloruri
-e solfuri. In particolare, i dispositivi di depurazione-lavaggio ad umido producono
-grandi quantitativi di rifiuti liquidi acidi contaminati. L’eliminazione di queste
-sostanze deve dunque essere accuratamente controllata. A tal fine, esistono speciali
-metodi di trattamento fra cui:
+23. Trattamento dei residui della depurazione dei gas di combustione. Diversamente dalle ceneri d’incenerimento, questi residui contengono, in concentrazioni relativamente elevate, metalli pesanti, inquinanti organici (PCDD/PCDF compresi),
+cloruri e solfuri. In particolare, i dispositivi di depurazione-lavaggio ad umido producono grandi quantitativi di rifiuti liquidi acidi contaminati. L’eliminazione di
+queste sostanze deve dunque essere accuratamente controllata. A tal fine, esistono
+speciali metodi di trattamento fra cui:
 a)
 
-il trattamento delle polveri di filtri di tessuto mediante catalisi a bassa
-temperatura ed in atmosfera povera di ossigeno;
+il trattamento delle polveri di filtri di tessuto mediante catalisi a bassa temperatura ed in atmosfera povera di ossigeno;
 
 b)
 
@@ -1853,11 +1832,11 @@ rame).
 
 I provvedimenti di lotta contro le emissioni di PCDD/PCDF nelle industrie metalliche sono ricapitolate nella tabella 2.
 
-30
+29
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Riduzione delle emissioni di PCDD/PCDF nell’industria metallurgica
 Tabella 2
@@ -1886,7 +1865,7 @@ sono realizzabili al
 Bassi
 – riciclaggio dei gas residuali (procedi- 40
 mento di agglomeramento con deboli
-emissioni) e riduzione di circa il 35%
+emissioni) e riduzione di circa il 35 %
 dello scorrimento di gas residuali (ciò
 che riduce parallelamente il costo delle
 misure secondarie a valle; capacità; 1
@@ -1905,12 +1884,6 @@ Stahl Linz) dal 1993 per 600 000
 (0,2-0,4 ng
 Nm3/h; secondo impianto previsto
 nei Paesi Bassi (Hoogoven) nel 1998. ET/m3)
-
-Potrebbe essere ottenuto un tasso di 0,1 ng
-ET/m3 con un maggiore apporto
-d’energia; nessun
-impianto in servizio.
-
 Produzione di metalli non ferrosi
 (ad es. rame)
 Misure primarie:
@@ -1933,18 +1906,24 @@ completa e riduzione di volume dei
 5-7
 gas residuali)
 (1,5-2 ng ET/m3) Elevati
-– reattori a letto fisso o a getto fluidificato per assorbimento su carbone attivo o polveri di coke attivo
+– reattori a letto fisso o a getto fluidificato per assorbimento su carbone
+attivo o polveri di coke attivo
 (0,1 ng ET/m3) Elevati
 – ossidazione catalitica
 (0,1 ng ET/m3) Elevati
 
-31
+30
+
+Potrebbe essere ottenuto un tasso di 0,1 ng
+ET/m3 con un maggiore apporto
+d’energia; nessun
+impianto in servizio.
 
 0.814.325
 
-Misure
+Inquinanti organici persistenti. Prot. del 1998
 
-Protezione dell'equilibrio ecologico
+Misure
 
 Livello delle
 emissioni
@@ -2004,8 +1983,6 @@ dei flussi variamente contaminati
 rapido attraversamento della zona di
 temperatura critica
 
-32
-
 Bassi
 
 Medi
@@ -2020,10 +1997,10 @@ Bassi
 Medi/alti
 Medi/alti
 Medi/alti
+
+31
 
 0.814.325
-
-Inquinanti organici persistenti – Prot. del 1998
 
 Misure
 
@@ -2035,6 +2012,8 @@ emissioni
 mediante tecniche di separazione in
 ambiente denso, e smistamento mediante il deposito in circuito turbinoso.
 a
+
+Protezione dell'equilibrio ecologico
 
 Costi
 preventivati
@@ -2053,15 +2032,18 @@ Officine di agglomeramento
 hanno rilevato emissioni di PCDD/PCDF pari a 0,4-4 ng ET/m3; in occasione di
 un’unica misurazione in un impianto sprovvisto di dispositivi anti-emissioni, è stato
 rilevato un valore di 43 ng ET/m3.
-27. I composti alogenati possono dar luogo ad emissioni di PCDD/PCDF nelle
-officine di agglomeramento quando sono presenti nei prodotti iniziali (polveri di
-coke, sali contenuti nel minerale greggio) o nei materiali riciclati che vi sono
-aggiunti (calamina, polveri di gas di alti forni, polveri di filtraggio e fanghi provenienti dal trattamento delle acque reflue). Tuttavia, come nel caso
-dell’incenerimento dei rifiuti, non vi è una connessione definita fra il tenore di cloro
-dei prodotti iniziali e le emissioni di PCDD/PCDF. Occorre quindi evitare la formazione di materiali residui contaminati e disoleare o sgrassare la calamina prima di
-utilizzarla nell’impianto.
+27. I composti alogenati possono dar luogo ad emissioni di PCDD/PCDF nelle officine di agglomeramento quando sono presenti nei prodotti iniziali (polveri di coke,
+sali contenuti nel minerale greggio) o nei materiali riciclati che vi sono aggiunti
+(calamina, polveri di gas di alti forni, polveri di filtraggio e fanghi provenienti dal
+trattamento delle acque reflue). Tuttavia, come nel caso dell’incenerimento dei
+rifiuti, non vi è una connessione definita fra il tenore di cloro dei prodotti iniziali e le
+emissioni di PCDD/PCDF. Occorre quindi evitare la formazione di materiali residui
+contaminati e disoleare o sgrassare la calamina prima di utilizzarla nell’impianto.
 28. La combinazione delle varie misure secondarie in appresso è la soluzione più
 efficace per ridurre le emissioni di PCDD/PCDF:
+
+32
+
 a)
 
 riciclaggio dei gas residuali: questa tecnica riduce sensibilmente le emissioni
@@ -2081,20 +2063,20 @@ ET/m3. L’uso addizionale di adeguati agenti di assorbimento come il coke di
 lignite o il carbon fossile minuto permette di migliorare ulteriormente questo
 risultato (0,1 ng ET/m3).
 
-33
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
-
 Produzione di rame di prima e seconda fusione
-29. Gli attuali impianti di produzione di rame di prima e seconda fusione possono far
-fuoriuscire, dopo la depurazione dei gas di combustione, da qualche picogramma a 2
-ng ET/m3 di PCDD/PCDF. In passato, un solo forno di arrostimento poteva emettere
-fino a 29 ng ET/m3 prima dell’ottimizzazione degli aggregati. I valori delle emissioni di PCDD/PCDF di tali impianti sono di solito molto ineguali a causa delle
+29. Gli attuali impianti di produzione di rame di prima e seconda fusione possono
+far fuoriuscire, dopo la depurazione dei gas di combustione, da qualche picogramma
+a 2 ng ET/m3 di PCDD/PCDF. In passato, un solo forno di arrostimento poteva
+emettere fino a 29 ng ET/m3 prima dell’ottimizzazione degli aggregati. I valori delle
+emissioni di PCDD/PCDF di tali impianti sono di solito molto ineguali a causa delle
 caratteristiche diverse delle materie prime, le quali sono utilizzate negli aggregati
 secondo procedimenti pure molto diversi.
-30. Le seguenti misure consentono di norma di ridurre le emissioni di PCDD/PCDF:
+30. Le seguenti misure consentono di norma di ridurre le emissioni di
+PCDD/PCDF:
 a)
 
 smistamento preliminare della ferraglia;
@@ -2141,22 +2123,22 @@ combinazione con l’iniezione di coke.
 
 33. Il carico dei forni ad arco contiene spesso olii, emulsioni o grassi. È possibile
 ridurre le emissioni di PCDD/PCDF applicando misure primarie di carattere generale, consistenti nello smistare, disoleare e decapare la ferraglia nella misura in cui
-quest’ultima contenga materie plastiche, caucciù, pitture, pigmenti o additivi di
-vulcanizzazione.
+quest’ultima contenga materie plastiche, caucciù, pitture, pigmenti o additivi di vulcanizzazione.
 
-34
-
-Inquinanti organici persistenti – Prot. del 1998
+33
 
 0.814.325
+
+Protezione dell'equilibrio ecologico
 
 Fonderie utilizzate nell’industria di alluminio di seconda fusione
 34. Le emissioni di PCDD/PCDF provenienti da fonderie dell’industria dell’alluminio di seconda fusione vanno da 0,1 a 14 ng ET/m3, i valori dipendono dal tipo di
 aggregato di fusione, dai materiali utilizzati e dalle tecniche di depurazione dei gas
 residuali utilizzate.
-35. In questo settore, l’installazione di filtri ad un solo stadio o a molteplici stadi con
-l’aggiunta di calcare/carbone attivo/coke attivo a monte del filtro consente di rispondere al criterio di concentrazione di 0,1 ng ET/m3 nelle emissioni con un tasso di
-efficacia del 99 per cento.
+35. In questo settore, l’installazione di filtri ad un solo stadio o a molteplici stadi
+con l’aggiunta di calcare/carbone attivo/coke attivo a monte del filtro consente di
+rispondere al criterio di concentrazione di 0,1 ng ET/m3 nelle emissioni con un tasso
+di efficacia del 99 per cento.
 36. Potrebbero inoltre essere applicate le seguenti misure:
 a)
 
@@ -2194,21 +2176,23 @@ per eliminare il magnesio ed altri elementi indesiderabili.
 
 7
 
+34
+
 RS 0.814.293
 
-35
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
 
 C. Combustione di combustibili fossili nei generatori di centrali
 elettriche e di riscaldamento e nei generatori industriali
 40. Nella combustione di combustibili fossili nei generatori di centrali elettriche e di
-riscaldamento e nei generatori industriali (potenza termica > 50 MW), tutte le
-misure di miglioramento dell’efficacia energetica e di risparmio energetico comportano una diminuzione delle emissioni di tutti gli inquinanti, grazie al minore quantitativo di combustibile utilizzato. Ne deriva parallelamente la riduzione delle emissioni di PCDD/ PCDF. Sarebbe anti-economico tentare di eliminare il cloro dal
-carbonio o dal petrolio, tuttavia la tendenza a costruire centrali funzionanti a gas
-contribuirà a ridurre le emissioni di PCDD/PCDF provenienti da questo settore.
+riscaldamento e nei generatori industriali (potenza termica > 50 MW), tutte le misure di miglioramento dell’efficacia energetica e di risparmio energetico comportano
+una diminuzione delle emissioni di tutti gli inquinanti, grazie al minore quantitativo
+di combustibile utilizzato. Ne deriva parallelamente la riduzione delle emissioni di
+PCDD/ PCDF. Sarebbe anti-economico tentare di eliminare il cloro dal carbonio o
+dal petrolio, tuttavia la tendenza a costruire centrali funzionanti a gas contribuirà a
+ridurre le emissioni di PCDD/PCDF provenienti da questo settore.
 41. Vi è il rischio che le emissioni di PCDD/PCDF aumentino in modo considerevole qualora si aggiungano al combustibile dei rifiuti da bruciare (fanghi di depurazione, olii di scarto, rifiuti di caucciù, ecc.). I rifiuti possono essere bruciati per la
 produzione di energia solo in impianti attrezzati con dispositivi di depurazione dei
 gas residuali che comportano una riduzione importante delle emissioni di PCDD/
@@ -2220,27 +2204,31 @@ ma fino a quando queste ultime non saranno disponibili su scala industriale, non
 può determinare la migliore tecnologia possibile per i PCDD/PCDF.
 
 D. Combustione nei fornelli domestici
-43. Il contributo dei sistemi di combustione domestici alle emissioni totali di PCDD/
-PCDF diminuisce d’importanza quando si utilizzano in modo appropriato i combustibili approvati. Inoltre, a seconda del tipo e della qualità di combustibile utilizzato,
-della densità geografica degli apparecchi e della loro utilizzazione, si rilevano
+43. Il contributo dei sistemi di combustione domestici alle emissioni totali di
+PCDD/ PCDF diminuisce d’importanza quando si utilizzano in modo appropriato i
+combustibili approvati. Inoltre, a seconda del tipo e della qualità di combustibile
+utilizzato, della densità geografica degli apparecchi e della loro utilizzazione, si
+rilevano
 importanti variazioni per quanto riguarda i valori d’emissione a livello regionale.
 44. Il tasso di combustione degli idrocarburi contenuti nei combustibili, e dei gas
 residuali negli apparecchi di riscaldamento aperti domestici è peggiore di quello nei
 grandi impianti di combustione, soprattutto se sono utilizzati combustibili solidi
 come il legno o il carbone, nel qual caso le concentrazioni di PCDD/PCDF emessi
 sono comprese fra 0,1 e 0,7 ng ET/m3.
-45. La combustione di materiali d’imballaggio assieme a combustibili solidi provoca
-l’aumento delle emissioni di PCDD/PCDF. A volte le famiglie bruciano nei fornelli
-domestici rifiuti e materiali d’imballaggio, benché questa prassi sia vietata in alcuni
-Paesi. In considerazione dell’aumento della tassa sull’eliminazione dei rifiuti, non vi
-è da sorprendersi se i rifiuti domestici vengono bruciati negli apparecchi di riscaldamento domestici. La combustione di legno cui si è aggiunto materiale d’imballaggio può comportare un aumento delle emissioni di PCDD/PCDF da 0,06 ng
-ET/m3 (solo legno) a 8 ng ET/m3 (cifre riferite all’11% di O2 in volume). Questi
-36
+45. La combustione di materiali d’imballaggio assieme a combustibili solidi provoca l’aumento delle emissioni di PCDD/PCDF. A volte le famiglie bruciano nei
+fornelli domestici rifiuti e materiali d’imballaggio, benché questa prassi sia vietata in
+alcuni Paesi. In considerazione dell’aumento della tassa sull’eliminazione dei rifiuti,
+non vi è da sorprendersi se i rifiuti domestici vengono bruciati negli apparecchi di
+riscaldamento domestici. La combustione di legno cui si è aggiunto materiale
+d’imballaggio può comportare un aumento delle emissioni di PCDD/PCDF da
+35
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
+0,06 ng ET/m3 (solo legno) a 8 ng ET/m3 (cifre riferite all’11% di O2 in volume).
+Questi
 risultati sono confermati da inchieste svolte in vari Paesi, nei quali si sono rilevati
 fino a 114 ng ET/m3 (per il 13% di ossigeno di volume in questo caso) nei gas
 residuali provenienti da apparecchi di combustione domestici che bruciano rifiuti.
@@ -2299,17 +2287,17 @@ Carbone di legno
 16–50
 1400–9400
 
-48. La combustione dei rifiuti di legname e di legno da demolizione su griglie mobili, emette elevati quantitativi di PCDD/PCDF rispetto agli impianti che bruciano
-legno naturale. Una misura primaria per ridurre le emissioni consiste quindi
+48. La combustione dei rifiuti di legname e di legno da demolizione su griglie
+mobili, emette elevati quantitativi di PCDD/PCDF rispetto agli impianti che bruciano legno naturale. Una misura primaria per ridurre le emissioni consiste quindi
 nell’evitare l’uso di rifiuti di legno trattato negli apparecchi di riscaldamento a legna.
 Questo combustibile sarà riservato agli impianti muniti di dispositivi specifici per la
 depurazione dei gas da combustione.
 
-37
+36
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
 
 V. Tecnologie per la riduzione delle emissioni di HAP
 A. Produzione di coke
@@ -2330,15 +2318,13 @@ al momento dello scarico e del raffreddamento del coke.
 50. La concentrazione di benzo(a)pirene varia notevolmente da una fonte all’altra in
 una cokeria. Le maggiori concentrazioni si rilevano in cima alla batteria e nelle
 immediate vicinanze degli sportelli.
-51. Le emissioni di HAP provenienti dalla produzione di coke possono ridursi grazie
-ad accorgimenti tecnici che vengono applicati alle acciaierie attualmente in esercizio. Ciò potrebbe comportare di chiudere e sostituire le vecchie cokerie e ridurre in
-generale la produzione di coke, ad esempio ricorrendo all’iniezione di carbonio di
-alta qualità al momento della produzione di acciaio.
+51. Le emissioni di HAP provenienti dalla produzione di coke possono ridursi
+grazie ad accorgimenti tecnici che vengono applicati alle acciaierie attualmente in
+esercizio. Ciò potrebbe comportare di chiudere e sostituire le vecchie cokerie e
+ridurre in generale la produzione di coke, ad esempio ricorrendo all’iniezione di
+carbonio di alta qualità al momento della produzione di acciaio.
 52. La strategia di riduzione delle emissioni di HAP a livello degli impianti di coke
 dovrebbe comprendere le seguenti misure:
-
-38
-
 a)
 
 Operazioni preliminari al caricamento:
@@ -2350,8 +2336,7 @@ in sistema chiuso;
 questi ultimi sia nel forno contiguo sia, attraverso un tamburo (per lo
 scambio del combustibile), verso un inceneritore e successivamente in
 un dispositivo di rimozione delle polveri. In alcuni casi, i gas di riempimento estratti potranno essere bruciati sui caricatori; questo procedimento tuttavia lascia a desiderare dal punto di vista ambientale e della
-sicurezza. Dovrebbe poter prodursi una depressione sufficiente
-mediante iniezione di vapore o di acqua nelle colonne montanti.
+sicurezza. Dovrebbe poter prodursi una depressione sufficiente mediante iniezione di vapore o di acqua nelle colonne montanti.
 
 b)
 
@@ -2369,9 +2354,11 @@ idrauliche per evitare le emissioni di gas e di catrame; dovrà farsi in modo
 che tali dispositivi funzionino correttamente, accertando che siano puliti
 periodicamente.
 
-Inquinanti organici persistenti – Prot. del 1998
+37
 
 0.814.325
+
+Protezione dell'equilibrio ecologico
 
 d)
 
@@ -2391,8 +2378,8 @@ combustibile) durante le operazioni di scarico.
 
 f)
 
-La macchina di trasferimento del coke dovrebbe essere munita di una
-cappotta integrata, di una guaina fissa e di un dispositivo fisso di depurazione dei gas (preferibilmente un filtro di tessuto).
+La macchina di trasferimento del coke dovrebbe essere munita di una cappotta integrata, di una guaina fissa e di un dispositivo fisso di depurazione
+dei gas (preferibilmente un filtro di tessuto).
 
 g)
 
@@ -2407,8 +2394,7 @@ Durante la produzione di coke, i gas greggi dei forni sono eliminati mediante ti
 naturale, il che mantiene la depressione nei forni. Questi forni non sono progettati per
 ricuperare i sotto-prodotti chimici dei gas greggio emessi dai forni a coke. Al contrario,
 i gas residuali della cokificazione (HAP compresi) sono interamente bruciati ad alta
-temperatura e con un tempo di permanenza prolungato. Si utilizza il calore perso
-proveniente da questa combustione per fornire l’energia necessaria alla cokificazione,
+temperatura e con un tempo di permanenza prolungato. Si utilizza il calore perso proveniente da questa combustione per fornire l’energia necessaria alla cokificazione,
 l’eccedenza di calore potendo essere utilizzata per produrre vapore. Sul piano economico, questo tipo di cokificazione può necessitare l’uso di un’unità di co-generazione
 per produrre elettricità dall’eccedenza di vapore. Esiste oggigiorno una sola cokeria
 senza ricupero negli Stati Uniti, ed un altra in Australia. Il sistema è formato sostanzialmente da forni a coke orizzontali senza ricupero di gas, a suola, e da una camera di
@@ -2421,11 +2407,11 @@ ed una temperatura (almeno 900°C) sufficientemente elevata.
 dalle guarnizioni degli sportelli del forno, dalle colonne montanti e dai tamponi delle
 bocche di carico. Le fughe saranno ricercate, annotate e riparate immediatamente;
 
-39
+38
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
 
 occorrerà inoltre prevedere la manutenzione. In tal modo sarà possibile ridurre sensibilmente le emissioni diffuse.
 55. L’adeguamento a livello dei forni a coke in servizio con un sistema di condensazione dei fumi provenienti da tutte le fonti, con ricupero del calore, consente una
@@ -2433,10 +2419,9 @@ riduzione delle emissioni di HAP nell’atmosfera tra l’86 e il 90 per cento (
 considerarsi ammortizzati in cinque anni vista l’energia ricuperata, l’acqua calda
 prodotta, i gas ricuperati mediante sintesi ed il risparmio di acqua di raffreddamento.
 56. Aumentando il volume dei forni a coke, si diminuiscono il numero totale dei
-forni, le manovre di apertura dei portelloni (numero di carichi al giorno) ed il
-numero di guarnizioni, e di conseguenza si riducono le emissioni di HAP. Al
-contempo, aumenta la produttività grazie alla diminuzione dei costi d’esercizio e
-delle spese di personale.
+forni, le manovre di apertura dei portelloni (numero di carichi al giorno) ed il numero di guarnizioni, e di conseguenza si riducono le emissioni di HAP. Al contempo,
+aumenta la produttività grazie alla diminuzione dei costi d’esercizio e delle spese di
+personale.
 57. I procedimenti di raffreddamento del coke a secco richiedono spese d’investimento più elevate rispetto ai procedimenti ad umido. L’aumento dei costi può
 essere compensato dal ricupero di calore ottenuto grazie al preriscaldamento del
 coke. In un dispositivo combinato di raffreddamento a secco del coke e di preriscaldamento del carbone, l’efficacia energetica passa dal 38 per cento al 65 per cento. Il
@@ -2449,11 +2434,11 @@ possono essere ridotti nella modalità post-combustione senza apporto termico es
 59. La tabella 4 ricapitola le possibili misure di riduzione delle emissioni di HAP
 nelle cokerie.
 
-40
+39
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Possibili misure di riduzione delle emissioni di HAP nelle cokerie
 Tabella 4
@@ -2482,7 +2467,9 @@ del caricamento o del trasferimento
 di questi gas nel forno contiguo, per
 quanto possibile.
 – Prevenzione, per quanto possibile, < 5
-delle emissioni sui tamponi di carico, ad es. costruendo tamponi speciali o installando efficaci dispositivi a tenuta stagna. Perfetta tenuta
+delle emissioni sui tamponi di
+carico, ad es. costruendo tamponi
+speciali o installando efficaci dispositivi a tenuta stagna. Perfetta tenuta
 stagna degli sportelli del forno.
 Pulizia dei tamponi di carico e degli
 infissi prima della chiusura del portellone.
@@ -2492,11 +2479,15 @@ nei gas residuali provenienti da operazioni di scarico.
 coke ad emissioni ridotte (a secco, emissione
 ad es.).
 nell’acqua
-– Uso crescente di forni a grande vo- Considerevole
-lume, per ridurre il numero di aperture e la superficie delle zone da
-rendere stagne.
+– Uso crescente di forni a grande
+Considerevole
+volume, per ridurre il numero di
+aperture e la superficie delle zone
+da rendere stagne.
 
 a
+
+40
 
 (Calcolare circa 5 anni
 per l’ammortizzamento
@@ -2537,17 +2528,14 @@ classici.
 
 Rimanenti emissioni rispetto alle emissioni ottenute in mancanza di misure di riduzione.
 
-41
-
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
 B. Produzione di anodi
 60. Le emissioni di HAP provenienti dalla produzione di anodi saranno trattate con
 tecnologie analoghe a quelle previste per la produzione di coke.
-61. Si farà ricorso alle misure secondarie in appresso per ridurre le emissioni di
-polveri contaminate dagli HAP:
+61. Si farà ricorso alle misure secondarie in appresso per ridurre le emissioni di polveri contaminate dagli HAP:
 a)
 
 precipitazione elettrostatica dei catrami;
@@ -2578,7 +2566,8 @@ Ammodernamento dei
 3–10
 vecchi impianti mediante l’applicazione
 delle seguenti misure
-che consentono di ridurre le emissioni diffuse:
+che consentono di
+ridurre le emissioni diffuse:
 – Riduzione di fughe
 – Applicazione di
 guarnizioni flessibili ai
@@ -2594,27 +2583,27 @@ di rimozione di polveri
 al suolo
 – Raffreddamento dei
 forni a coke
-
-42
+– Evacuazione ed estrazione delle emissioni
+di particelle provenienti dal coke.
 
 Costi
 preventivati
 
+Inconvenienti /osservazioni
+
 Elevati
 
-Inconvenienti /osservazioni
+41
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
-
 Misure
+
+Protezione dell'equilibrio ecologico
 
 Livello delle emissioni
 (%) a
 
-– Evacuazione ed estrazione delle emissioni
-di particelle provenienti dal coke.
 Tecniche collaudate di
 40–50
 produzione di anodi nei
@@ -2657,24 +2646,24 @@ Rimanenti emissioni rispetto alle emissioni ottenute in mancanza di misure di ri
 C. Industria dell’alluminio
 63. L’alluminio è il prodotto dell’elettrolisi dell’allumina (Al2 O3), in vasche (cellule) assemblate in serie. A seconda del tipo di anodo, si utilizzano vasche ad anodi
 precotti o a vasche Soederberg.
-64. Le vasche ad anodi precotti sono attrezzate con anodi costituiti da blocchi di carbonio preliminarmente calcinati, che vengono sostituiti dopo consumo parziale. Gli
-anodi Soederberg sono cotti nella stessa vasca; essi sono costituiti da una miscela di
-coke di petrolio e di pece di catrame di carbon fossile facente funzione di legante.
+64. Le vasche ad anodi precotti sono attrezzate con anodi costituiti da blocchi di
+carbonio preliminarmente calcinati, che vengono sostituiti dopo consumo parziale.
+Gli anodi Soederberg sono cotti nella stessa vasca; essi sono costituiti da una miscela di coke di petrolio e di pece di catrame di carbon fossile facente funzione di
+legante.
 65. Il procedimento Soederberg emana grandi quantità di HAP. In quanto misure
 primarie, si possono ammodernare gli impianti in funzione ed ottimalizzare i procedimenti, riducendo in tal modo le emissioni dal 70 per cento al 90 per cento. In
 questo caso si otterrebbe un tasso di emissione di 0,015 kg di benzo(a)pirene per
 tonnellata di alluminio. La sostituzione degli anodi Soederberg con anodi precotti,
 che presuppone un rifacimento completo degli attuali impianti, consentirebbe di
-eliminare quasi totalmente le emissioni di HAP. Tuttavia i costi d’investimento
-connessi a tale intervento sono molto elevati.
+eliminare quasi totalmente le emissioni di HAP. Tuttavia i costi d’investimento connessi a tale intervento sono molto elevati.
 66. La tabella 6 ricapitola le possibili misure di riduzione delle emissioni di HAP
 derivanti dalla produzione di alluminio.
 
-43
+42
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
 Possibili misure di riduzione delle emissioni di HAP derivanti
 dalla produzione di alluminio secondo il procedimento Soederberg
@@ -2696,7 +2685,8 @@ catrame)
 Sistemi di precottura
 chiusi, con regolare alimentazione ad alluminio
 ed efficace regolazione
-del processo; cappottature che coprono la totalità della vasca permettendo un’efficace
+del processo; cappottature che coprono la
+totalità della vasca permettendo un’efficace
 raccolta degli inquinanti
 atmosferici.
 Vasca Soederberg a spi- >10
@@ -2713,9 +2703,8 @@ tici tradizionali e di
 dispositivi elettrici di
 pulizia dei gas a
 umido
-– post-combustione termica
-
-44
+– post-combustione
+termica
 
 Costi
 preventivati
@@ -2758,11 +2747,13 @@ elettrici. La pulizia dei gas
 ad umido produce acque
 residuali.
 
+43
+
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
-
 Misure
+
+Protezione dell'equilibrio ecologico
 
 Livello delle emissioni
 (%) a
@@ -2791,13 +2782,11 @@ D. Combustione nei fornelli domestici
 importante di emissioni di HAP a causa dei combustibili solidi che vengono bruciati
 nei camini e nei piccoli apparecchi di riscaldamento. Le stufe a carbone emettono
 meno HAP di quelle che funzionano a legna, in quanto il carbone è di qualità più
-regolare e brucia a temperature più elevate. Si tratta infatti della soluzione più
-diffusa in alcuni Paesi.
+regolare e brucia a temperature più elevate. Si tratta infatti della soluzione più diffusa in alcuni Paesi.
 68. È opportuno sottolineare che nell’ottimalizzare le caratteristiche di funzionamento dei dispositivi di combustione (velocità di combustione, ad es.) è possibile
 ridurre notevolmente le emissioni di HAP. Tale ottimizzazione include il concetto di
-camera di combustione, nonché di apporto d’aria. Vi sono varie tecnologie che
-consentono di migliorare le condizioni di combustione e di ridurre le emissioni, e
-che danno risultati diversi in materia di emissioni. Con una caldaia moderna a legna
+camera di combustione, nonché di apporto d’aria. Vi sono varie tecnologie che consentono di migliorare le condizioni di combustione e di ridurre le emissioni, e che
+danno risultati diversi in materia di emissioni. Con una caldaia moderna a legna
 attrezzata con una vasca ad acqua di ricupero, che costituisce la migliore tecnologia
 disponibile, le emissioni sono ridotte di oltre il 90 per cento rispetto ad una vecchia
 caldaia non munita di vasca. Una caldaia moderna comprende tre diversi parti: un
@@ -2817,14 +2806,13 @@ lo sono pure. Poiché la misurazione degli HAP e ben più costosa di quella del
 monossido di carbonio conviene, dal punto di vista economico, stabilire dei limiti
 alle emissioni di questo gas, nonché a quelle degli idrocarburi totali. Un progetto di
 
-45
+44
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
-norma per le caldaie a carbone o a legna con potenza massima di 300 kW è all’
-esame del Comitato europeo di normalizzazione (CEN) (vedere tabella 7).
+norma per le caldaie a carbone o a legna con potenza massima di 300 kW è all’esame del Comitato europeo di normalizzazione (CEN) (vedere tabella 7).
 Progetti di norme CEN nel 1997
 Tabella 7
 Categoria
@@ -2981,9 +2969,8 @@ Nota: Livelli delle emissioni in mg/m3 per 10% di O2.
 a)
 
 nel caso di apparecchi già in funzione, mediante programmi d’informazione
-e di sensibilizzazione relativi alla necessità di utilizzare correttamente la
-stufa, di bruciarvi solo legno non trattato, adeguatamente preparato e seccato
-in modo da ridurre il tenore d’acqua;
+e di sensibilizzazione relativi alla necessità di utilizzare correttamente la stufa, di bruciarvi solo legno non trattato, adeguatamente preparato e seccato in
+modo da ridurre il tenore d’acqua;
 
 b)
 
@@ -2995,11 +2982,11 @@ in vigore in Canada e negli Stati Uniti).
 dire lo sviluppo di impianti centrali destinati alle famiglie e le misure che consentono risparmi energetici, come un migliore isolamento termico.
 72. Nella tabella 8 sono ricapitolate le informazioni sulle misure possibili.
 
-46
+45
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Possibili misure di riduzione delle emissioni di HAP provenienti
 dalla combustione nei fornelli domestici
@@ -3010,20 +2997,26 @@ Livello delle emissioni
 (%) a
 
 Utilizzazione di carbone Elevata efficacia
-seccato e di legno seccato (vale a dire legno immagazzinato come minimo da 18 a 24 mesi).
-Utilizzazione di carElevata efficacia
-bone essiccato.
+seccato e di legno seccato (vale a dire legno
+immagazzinato come
+minimo da 18 a 24
+mesi).
+Elevata efficacia
+Utilizzazione di carbone essiccato.
 Apparecchi di riscalda- 55
 mento funzionanti con
 combustibili solidi, progettati in modo da favorire una completa combustione mediante:
 – ottimizzazione della
 zona di gassificazione
-– la combustione in recinto con guarnitura
-di ceramica
+– la combustione in
+recinto con guarnitura di ceramica
 – un’efficace zona di
 convezione
-Installazione di una vasca ad acqua di ricupero
-Istruzioni tecniche per il 30–40
+Installazione di una
+vasca ad acqua di
+ricupero
+30–40
+Istruzioni tecniche per il
 buon funzionamento
 dell’apparecchio
 
@@ -3040,9 +3033,9 @@ fabbricanti al fine d’introdurre un sistema di abilitazione degli apparecchi.
 Bassi
 
 Potrebbero essere utili
-campagne attive di educazione del consumatore, abbinate ad istruzioni pratiche
-e ad una regolamentazione
-dei tipi di stufe.
+campagne attive di educazione del consumatore,
+abbinate ad istruzioni
+pratiche e ad una regolamentazione dei tipi di stufe.
 
 Programma d’informazione del pubblico
 sull’uso delle stufe a legna.
@@ -3055,15 +3048,15 @@ E. Impianti di preservazione del legno
 HAP può essere una fonte importante di emissioni di HAP nell’atmosfera. Le emissioni possono prodursi durante lo stesso processo d’impregnazione nonché durate lo
 stoccaggio, la manipolazione e l’uso del legno impregnato all’aria aperta.
 
-47
+46
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
-
-74. I prodotti a base di catrame di carbon fossile contenenti HAP maggiormente
-utilizzati sono il carbonile ed il creosoto. Si tratta in entrambi i casi di distillati a
-base di catrame di carbon fossile contenenti HAP, che vengono utilizzati per proteggere il legname dalle aggressioni biologiche.
+74. I prodotti a base di catrame di carbon fossile contenenti HAP maggiormente utilizzati sono il carbonile ed il creosoto. Si tratta in entrambi i casi di distillati a base
+di catrame di carbon fossile contenenti HAP, che vengono utilizzati per proteggere il
+legname dalle aggressioni biologiche.
 75. È possibile ridurre le emissioni di HAP provenienti da impianti di preservazione
 e da impianti di stoccaggio del legno utilizzando svariati metodi che possono essere
 sia applicati separatamente, sia combinati, ad esempio:
@@ -3109,11 +3102,11 @@ dipendenza nei confronti di prodotti a base di HAP.
 sostanze nocive e se è necessario, dovrebbe essere effettuato in impianti muniti di
 tecnologie anti-inquinamento adeguate.
 
-48
+47
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Mezzi di sostituzione delle metodologie di preservazione del legno
 che si avvalgono di prodotti a base di HAP
@@ -3124,29 +3117,31 @@ Inconvenienti
 
 Utilizzazione di materiali di costruzione di
 sostituzione:
-– legno duro prodotto in condizioni ecologicamente fattibili (rinforzi ed argini, recinti, barriere);
+– legno duro prodotto in condizioni ecologicamente fattibili (rinforzi ed argini, recinti,
+barriere);
 – materie plastiche (in orticoltura);
 – calcestruzzo (traverse di binari);
-– sostituzioni delle costruzioni artificiali mediante strutture naturali (rinforzi di argini, recinti, ecc.);
+– sostituzioni delle costruzioni artificiali
+mediante strutture naturali (rinforzi di argini,
+recinti, ecc.);
 – utilizzazione di legno non trattato.
 
 Altri problemi ecologici da
 studiare:
 – disponibilità del legno prodotto in condizioni soddisfacenti;
-– emissioni dovute alla produzione ed alla eliminazione di
-materie plastiche come i
+– emissioni dovute alla produzione ed alla eliminazione
+di materie plastiche come i
 PVC.
 
 Sono allo studio svariate altre tecniche
 di preservazione del legno che non comportano
 impregnazione con prodotti a base di HAP.
 
-49
+48
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
-
 Annesso VI
 
 Termini per l’applicazione dei valori limite e delle migliori
@@ -3154,24 +3149,19 @@ tecnologie disponibili per le nuove fonti fisse e le fonti fisse
 esistenti
 I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili
 sono i seguenti:
-
-50
-
 a)
 
-per le nuove fonti fisse: due anni dopo la data di entrata in vigore del
-presente Protocollo;
+per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo;
 
 b)
 
-per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del
-presente Protocollo. Se del caso, questo termine potrà essere prorogato per
-particolari fonti fisse esistenti, in conformità al termine di ammortamento
-previsto al riguardo dalla legislazione nazionale.
+per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del presente Protocollo. Se del caso, questo termine potrà essere prorogato per particolari fonti fisse esistenti, in conformità al termine di ammortamento previsto al riguardo dalla legislazione nazionale.
+
+49
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Annesso VII
 
@@ -3244,15 +3234,16 @@ P ≥ 130
 
 *
 
-«Prescrizioni uniformi relative all’omologazione dei motori ad accensione per compressione destinati ai trattori agricoli e forestali per quanto riguarda le emissioni di inquinanti
-provenienti dal motore». Il Regolamento è entrato in vigore il 15 dicembre 1995 ed il suo
-emendamento il 5 marzo 1997.
+50
 
-51
+«Prescrizioni uniformi relative all’omologazione dei motori ad accensione per
+compressione destinati ai trattori agricoli e forestali per quanto riguarda le emissioni di
+inquinanti provenienti dal motore». Il Regolamento è entrato in vigore il
+15 dicembre 1995 ed il suo emendamento il 5 marzo 1997.
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
 Fase 2
 Potenza netta (P) (kW)
@@ -3337,11 +3328,11 @@ L’aggiunta di fissatori o di altri composti alogeni nella benzina e negli altr
 7. La tabella 1 ricapitola le possibili misure di riduzione delle emissioni di PCDD/
 PCDF nei gas di scappamento dei veicoli a motore.
 
-52
+51
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Possibili misure di riduzione delle emissioni di PCDD/PCDF
 nei gas di scappamento dei veicoli a motore
@@ -3353,7 +3344,8 @@ Inconvenienti/osservazioni
 Escludere l’uso nei combustibili di composti alogenati quali:
 – l’1,2-dicloro metano;
 – l’1,2-dicloro metano ed i composti
-bromati corrispondenti in quanto fissatori nei carburanti a piombo per i
+bromati corrispondenti in quanto
+fissatori nei carburanti a piombo per i
 motori a benzina.
 
 I fissatori alogenati scompariranno con
@@ -3363,7 +3355,8 @@ benzina essendo in misura crescente
 attrezzati con convertitori catalitici
 trifunzionali.
 
-(I composti bromati possono comportare la formazione di diossine o di furanni bromati).
+(I composti bromati possono comportare la formazione di diossine o di
+furanni bromati).
 Eliminare gli additivi alogenati nei carburanti
 e nei lubrificanti.
 
@@ -3376,19 +3369,18 @@ Anche i veicoli a benzina scaricano HAP, ma in misura minore.
 additivi o per via del processo di produzione. Questi composti possono essere trasformati in PVDD/PCDF al momento della combustione, che fuoriescono successivamente con i gas di scappamento.
 
 B. Ispezione e manutenzione
-10. Nel caso di fonti mobili a motore diesel, l’efficacia delle misure di lotta contro le
-emissioni di HAP può essere garantita per mezzo di programmi di controllo
+10. Nel caso di fonti mobili a motore diesel, l’efficacia delle misure di lotta contro
+le emissioni di HAP può essere garantita per mezzo di programmi di controllo
 periodico delle emissioni di particelle o di misurazione dell’opacità all’accelerazione
 al punto morto, o con metodi equivalenti.
-11. Nel caso di fonti mobili a motore a benzina, l’efficacia delle misure di lotta
-contro le emissioni di HAP (oltre agli scarichi di altri componenti nei gas di scappamento) può essere garantita per mezzo di programmi di controllo periodico del
+11. Nel caso di fonti mobili a motore a benzina, l’efficacia delle misure di lotta contro le emissioni di HAP (oltre agli scarichi di altri componenti nei gas di scappamento) può essere garantita per mezzo di programmi di controllo periodico del
 sistema di alimentazione e del funzionamento del convertitore catalitico.
 
-53
+52
+
+Inquinanti organici persistenti. Prot. del 1998
 
 0.814.325
-
-Protezione dell'equilibrio ecologico
 
 C. Metodi di lotta contro le emissioni di HAP dei veicoli a motore diesel
 o a motore a benzina
@@ -3410,12 +3402,12 @@ b)
 assemblaggio di dispositivi di trattamento dei gas di scappamento, ad esempio catalizzatori ad ossidazione semplice o filtri a particelle (misura secondaria);
 
 a) Motori diesel
-14. Può essere doppiamente vantaggiosa una modifica della composizione del carburante diesel: un minore tenore di zolfo riduce le emissioni di particelle ed accresce
-l’efficacia dei catalizzatori ad ossidazione semplice, e la riduzione dei composti di- e
-tri-aromatici comporta una riduzione della formazione e dell’emissione di HAP.
-15. Per ridurre le emissioni, una misura primaria consiste nel modificare il motore in
-modo da ottenere una combustione più completa. Attualmente si applicano svariati
-sistemi. Di solito, la composizione dei gas di scappamento varia a seconda della
+14. Può essere doppiamente vantaggiosa una modifica della composizione del
+carburante diesel: un minore tenore di zolfo riduce le emissioni di particelle ed
+accresce l’efficacia dei catalizzatori ad ossidazione semplice, e la riduzione dei
+composti di- e tri-aromatici comporta una riduzione della formazione e dell’emissione di HAP.
+15. Per ridurre le emissioni, una misura primaria consiste nel modificare il motore
+in modo da ottenere una combustione più completa. Attualmente si applicano svariati sistemi. Di solito, la composizione dei gas di scappamento varia a seconda della
 progettazione della camera di combustione e della pressione d’iniezione. Nella maggior parte dei motori diesel, la regolazione si fa attualmente con mezzi meccanici ma
 i nuovi motori sono sempre più attrezzati con sistemi di regolazione elettronica
 informatizzata che offrono le migliori possibilità di lottare contro le emissioni. L’uso
@@ -3430,15 +3422,13 @@ intervento a livello delle norme di costruzione dei motori ed un miglioramento d
 giunti.
 17. Le misure secondarie di lotta contro le emissioni consistono nell’aggiungere
 dispositivi di trattamento dei gas di scappamento. L’uso di un catalizzatore ad ossidazione semplice, abbinato ad un filtro a particelle, ha dato buoni risultati contro le
-emissioni di HAP in motori diesel, inoltre è attualmente in fase di collaudo un
-54
+53
 
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
-congegno per le particelle ad ossidazione. Posto nel circuito di scappamento, questo
-dispositivo trattiene le particelle; una rigenerazione mediante combustione dei MP
+emissioni di HAP in motori diesel, inoltre è attualmente in fase di collaudo un congegno per le particelle ad ossidazione. Posto nel circuito di scappamento, questo dispositivo trattiene le particelle; una rigenerazione mediante combustione dei MP
 raccolti è possibile in una certa misura, con un sistema di riscaldamento elettrico.
 Tuttavia per una rigenerazione efficace dei congegni passivi in condizioni di funzionamento normale occorre utilizzare un bruciatore o ricorrere ad additivi.
 b) Motori a benzina
@@ -3485,13 +3475,15 @@ Modifica del carburante diesel:
 – diminuzione del tenore di zolfo al fine di
 ridurre le emissioni di particelle.
 
+54
+
 20–70
 
 Capacità di raffinazione
 
-55
-
 0.814.325
+
+Inquinanti organici persistenti. Prot. del 1998
 
 Misure
 
@@ -3503,10 +3495,6 @@ intermedio;
 alta pressione;
 – riciclaggio dei gas di scappamento.
 
-56
-
-Protezione dell'equilibrio ecologico
-
 Livello delle
 emissioni (%)
 
@@ -3514,9 +3502,11 @@ Inconvenienti /osservazioni
 
 Tali tecniche esistono
 
+55
+
 0.814.325
 
-Inquinanti organici persistenti – Prot. del 1998
+Protezione dell'equilibrio ecologico
 
 Annesso VIII
 
@@ -3532,7 +3522,8 @@ Descrizione della categoria
 
 1
 
-Incenerimento ivi compreso il co-incenerimento, dei rifiuti urbani, pericolosi o d’ospedale o dei fanghi di depurazione.
+Incenerimento ivi compreso il co-incenerimento, dei rifiuti urbani,
+pericolosi o d’ospedale o dei fanghi di depurazione.
 
 2
 
@@ -3562,8 +3553,8 @@ Combustione nei fornelli domestici.
 
 8
 
-Impianti di riscaldamento a legna di potenza termica inferiore a 50
-MWth.
+Impianti di riscaldamento a legna di potenza termica inferiore a
+50 MWth.
 
 9
 
@@ -3583,150 +3574,190 @@ Impianti di preservazione del legno, salvo per le Parti in cui la suddetta
 categoria di fonti non contribuisce in modo sostanziale al volume totale
 delle emissioni di HAP (come definiti all’annesso III).
 
-57
+56
 
 0.814.325
 
-Protezione dell'equilibrio ecologico
+Inquinanti organici persistenti. Prot. del 1998
 
-Campo d’applicazione del protocollo il 8 luglio 2005
-Stati Parte
+Campo d'applicazione il 5 dicembre 20078
+Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Austria*
+Belgio
 Bulgaria
 Canada
+Ceca, Repubblica
 Cipro
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
+Croazia
 Danimarca
 Estonia*
 Finlandia*
 Francia
 Germania
 Islanda
+Italia
 Lettonia
 Liechtenstein*
+Lituania
 Lussemburgo*
 Moldova
 Norvegia*
-Paesi Bassi
-Repubblica Ceca
+Paesi Bassia
+Regno Unito
 Romania*
 Slovacchia*
+Slovenia
 Svezia
 Svizzera
 Ungheria
 
 27 agosto
+25 maggio
 5 dicembre
 18 dicembre
+6 agosto
 2 settembre
-
-2002
-2001
-1998
-2004
-
-23 ottobre
-23 ottobre
-23 ottobre
-1° dicembre
-
-2003
-2003
-2003
-2004
-
 30 aprile
+6 settembre
 6 luglio
 11 maggio
 3 settembre
 25 luglio
 25 aprile
 29 maggio
+20 giugno
 28 ottobre
 23 dicembre
+16 giugno
 1° maggio
 1° ottobre
 16 dicembre
 23 giugno
-6 agosto
+2 settembre
 5 settembre
 30 dicembre
+15 novembre
 19 gennaio
 14 novembre
 7 gennaio
 
+*
+
+a
+
+8
+
+Entrata in vigore
+
+2002
+2006
+2001
+1998
+2002
 2004
+2004
+2007
 2001
 2005 A
 2002
 2003
 2002
 2003
+2006
 2004
 2003
+2006
 2000
 2002
 1999
 2000
-2002
+2005
 2003
 2002
+2005
 2000
 2000
 2004
 
+23 ottobre
+23 agosto
+23 ottobre
+23 ottobre
+23 ottobre
+1° dicembre
 29 luglio
+5 dicembre
 23 ottobre
 9 agosto
 23 ottobre
 23 ottobre
 23 ottobre
 23 ottobre
+18 settembre
 26 gennaio
 22 marzo
+14 settembre
 23 ottobre
 23 ottobre
 23 ottobre
 23 ottobre
+1° dicembre
 23 ottobre
 23 ottobre
-23 ottobre
+13 febbraio
 23 ottobre
 23 ottobre
 6 aprile
 
+2003
+2006
+2003
+2003
+2003
 2004
+2004
+2007
 2003
 2005
 2003
 2003
 2003
 2003
+2006
 2005
 2004
+2006
 2003
 2003
 2003
 2003
+2005
 2003
 2003
-2003
+2006
 2003
 2003
 2004
 
-*
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
+possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+Al Regno in Europa.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+57
+
+0.814.325
 
 58
 
-Entrata in vigore
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU I testi francese e inglese si
-possono consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Protezione dell'equilibrio ecologico

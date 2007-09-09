@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants (avec annexes)"
 lang: "fr"
-version: "2005-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20050708/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20050708-fr-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20070910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20070910-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 6 septembre 2005)
+(Etat le 5 décembre 2007)
 
 Les Parties,
 déterminées à appliquer la Convention du 13 novembre 1979 sur la pollution atmosphérique transfrontière à longue distance2,
@@ -40,13 +40,11 @@ reconnaissant que les écosystèmes arctiques et surtout les populations autocht
 qui dépendent, pour leur subsistance, des poissons et des mammifères arctiques, sont
 particulièrement menacés du fait de la bio-magnification des polluants organiques
 persistants,
-conscientes du fait que les mesures prises pour lutter contre les émissions de polluants organiques persistants contribueraient aussi à la protection de
-l’environnement et de la santé en dehors de la région de la Commission économique
-des Nations Unies pour l’Europe, y compris dans l’Arctique et dans les eaux internationales,
+conscientes du fait que les mesures prises pour lutter contre les émissions de polluants organiques persistants contribueraient aussi à la protection de l’environnement et de la santé en dehors de la région de la Commission économique des
+Nations Unies pour l’Europe, y compris dans l’Arctique et dans les eaux internationales,
 résolues à prendre des mesures pour anticiper, prévenir ou réduire au minimum les
 émissions de polluants organiques persistants, compte tenu de l’application de la
-démarche fondée sur le principe de précaution, telle qu’elle est définie au Principe
-15 de la Déclaration de Rio sur l’environnement et le développement,
+démarche fondée sur le principe de précaution, telle qu’elle est définie au Principe 15 de la Déclaration de Rio sur l’environnement et le développement,
 
 RO 2003 4425; FF 2000 2950
 1
@@ -66,28 +64,32 @@ propres ressources selon leurs propres politiques en matière d’environnement 
 développement et le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à
 l’environnement dans d’autres Etats ou dans des régions ne relevant pas de la juridiction nationale,
 notant la nécessité d’une action mondiale contre les polluants organiques persistants
-et rappelant que le programme Action 21 envisage au chap. 9 la conclusion
-d’accords régionaux pour réduire la pollution atmosphérique transfrontière à
-l’échelle mondiale et prévoit, en particulier, que la Commission économique des
-Nations Unies pour l’Europe devrait faire profiter les autres régions du monde de
-son expérience,
+et rappelant que le programme Action 21 envisage au chap. 9 la conclusion d’accords régionaux pour réduire la pollution atmosphérique transfrontière à l’échelle
+mondiale et prévoit, en particulier, que la Commission économique des Nations
+Unies pour l’Europe devrait faire profiter les autres régions du monde de son expérience,
 reconnaissant qu’il existe des législations et réglementations sous-régionales, régionales et mondiales, y compris des instruments internationaux, qui régissent la gestion des déchets dangereux, leurs mouvements transfrontières et leur élimination, en
 particulier la Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements
 transfrontières de déchets dangereux et de leur élimination4,
 considérant que les principales sources de pollution atmosphérique qui contribuent à
 l’accumulation de polluants organiques persistants sont l’emploi de certains pesticides, la fabrication et l’utilisation de certains produits chimiques et la formation non
-intentionnelle de certaines substances au cours des opérations d’incinération des déchets, de combustion et de fabrication des métaux ainsi qu’à partir de sources mobiles,
+intentionnelle de certaines substances au cours des opérations d’incinération des
+déchets, de combustion et de fabrication des métaux ainsi qu’à partir de sources
+mobiles,
 sachant que des techniques et des méthodes de gestion sont disponibles pour réduire
 les émissions de polluants organiques persistants dans l’atmosphère,
 Conscientes de la nécessité d’adopter une démarche régionale d’un bon rapport coûtefficacité, pour combattre la pollution atmosphérique,
 notant la contribution importante du secteur privé et du secteur non gouvernemental
 à la connaissance des effets liés aux polluants organiques persistants, des solutions
-de remplacement et des techniques antipollution disponibles, et les efforts qu’ils déploient pour aider à réduire les émissions de polluants organiques persistants,
+de remplacement et des techniques antipollution disponibles, et les efforts qu’ils
+déploient pour aider à réduire les émissions de polluants organiques persistants,
 sachant que les mesures prises pour réduire les émissions de polluants organiques
-persistants ne sauraient être un moyen d’exercer une discrimination arbitraire ou injustifiable, ni une façon détournée de restreindre la concurrence et les échanges internationaux,
+persistants ne sauraient être un moyen d’exercer une discrimination arbitraire ou
+injustifiable, ni une façon détournée de restreindre la concurrence et les échanges
+internationaux,
 prenant en considération les données scientifiques et techniques disponibles sur les
-émissions, les phénomènes atmosphériques et les effets sur la santé et sur l’environnement des polluants organiques persistants, ainsi que sur les coûts des mesures antipollution, et reconnaissant la nécessité de poursuivre la coopération scientifique et
-technique afin de parvenir à mieux comprendre ces questions,
+émissions, les phénomènes atmosphériques et les effets sur la santé et sur l’environnement des polluants organiques persistants, ainsi que sur les coûts des mesures
+antipollution, et reconnaissant la nécessité de poursuivre la coopération scientifique
+et technique afin de parvenir à mieux comprendre ces questions,
 3
 4
 
@@ -111,10 +113,10 @@ Aux fins du présent Protocole,
 1. On entend par «Convention» la Convention sur la pollution atmosphérique transfrontière à longue distance, adoptée à Genève le 13 novembre 1979;
 2. On entend par «EMEP» le Programme concerté de surveillance continue et
 d’évaluation du transport à longue distance des polluants atmosphériques en Europe;
-3. On entend par «Organe exécutif» l’Organe exécutif de la Convention, constitué en
-application du par. 1 de l’art. 10 de la Convention;
-4. On entend par «Commission» la Commission économique des Nations Unies pour
-l’Europe;
+3. On entend par «Organe exécutif» l’Organe exécutif de la Convention, constitué
+en application du par. 1 de l’art. 10 de la Convention;
+4. On entend par «Commission» la Commission économique des Nations Unies
+pour l’Europe;
 5. On entend par «Parties», à moins que le contexte ne s’oppose à cette interprétation, les Parties au présent Protocole;
 6. On entend par «zone géographique des activités de l’EMEP» la zone définie au
 par. 4 de l’art. 1 du Protocole à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du Programme concerté de surveillance continue et d’évaluation du transport à longue distance des polluants atmosphériques en Europe5 (EMEP), adopté à Genève le
@@ -161,8 +163,7 @@ Protection de l'équilibre écologique
 9. On entend par «émission» le rejet dans l’atmosphère d’une substance à partir
 d’une source ponctuelle ou diffuse;
 10. On entend par «source fixe» tout bâtiment, structure, dispositif, installation ou
-équipement qui émet ou peut émettre directement ou indirectement dans
-l’atmosphère un polluant organique persistant;
+équipement qui émet ou peut émettre directement ou indirectement dans l’atmosphère un polluant organique persistant;
 11. On entend par «catégorie de grandes sources fixes» toute catégorie de sources
 fixes visée à l’annexe VIII;
 12. On entend par «source fixe nouvelle» toute source fixe que l’on commence à
@@ -249,7 +250,8 @@ catégorie de grandes sources fixes pour laquelle les meilleures techniques disp
 ii) des valeurs limites au moins aussi strictes que celles spécifiées à
 l’annexe IV à l’égard de chaque source fixe nouvelle entrant dans une
 catégorie mentionnée dans cette annexe, en prenant en considération
-l’annexe V. Toute Partie peut, sinon, appliquer des stratégies de réduction des émissions différentes qui aboutissent globalement à des niveaux d’émission équivalents;
+l’annexe V. Toute Partie peut, sinon, appliquer des stratégies de réduction des émissions différentes qui aboutissent globalement à des
+niveaux d’émission équivalents;
 iii) les meilleures techniques disponibles, en prenant en considération
 l’annexe V, à l’égard de chaque source fixe existante entrant dans une
 catégorie de grandes sources fixes pour laquelle les meilleures techniques disponibles sont définies à l’annexe V, pour autant que cela soit
@@ -271,13 +273,11 @@ v)
 des mesures efficaces pour lutter contre les émissions provenant de
 sources mobiles, en prenant en considération l’annexe VII.
 
-6. Dans le cas des installations de combustion domestiques, les obligations énoncées
-aux sous-alinéas i) et iii) de l’al. b) du par. 5 ci-dessus visent toutes les sources fixes
-de cette catégorie considérées globalement.
-7. Toute Partie qui, après avoir appliqué l’al. b) du par. 5 ci-dessus, ne parvient pas à
-se conformer aux dispositions de l’al. a) de ce même paragraphe pour une substance
-spécifiée à l’annexe III, est exemptée des obligations qu’elle a contractées au titre de
-l’al. a) du par. 5 ci-dessus pour cette substance.
+6. Dans le cas des installations de combustion domestiques, les obligations énoncées aux sous-alinéas i) et iii) de l’al. b) du par. 5 ci-dessus visent toutes les sources
+fixes de cette catégorie considérées globalement.
+7. Toute Partie qui, après avoir appliqué l’al. b) du par. 5 ci-dessus, ne parvient pas
+à se conformer aux dispositions de l’al. a) de ce même paragraphe pour une substance spécifiée à l’annexe III, est exemptée des obligations qu’elle a contractées au
+titre de l’al. a) du par. 5 ci-dessus pour cette substance.
 8. Chaque Partie dresse et tient à jour des inventaires des émissions des substances
 énumérées à l’annexe III et rassemble les informations disponibles concernant la
 production et la vente des substances énumérées aux annexes I et II. Pour ce faire,
@@ -291,7 +291,8 @@ Art. 4
 Dérogations
 
 1. Le par. 1 de l’art. 3 ne s’applique pas dans le cas de quantités d’une substance
-destinées à être utilisées pour des recherches en laboratoire ou comme étalon de référence.
+destinées à être utilisées pour des recherches en laboratoire ou comme étalon de
+référence.
 2. Une Partie peut accorder une dérogation aux al. a) et c) du par. 1 de l’art. 3 pour
 une substance particulière à condition que la dérogation ne soit pas accordée ni utilisée de manière contraire aux objectifs du présent Protocole, et qu’elle le soit uniquement aux fins et conditions énoncées ci-après:
 
@@ -302,7 +303,8 @@ a)
 pour des recherches autres que celles visées au par. 1 ci-dessus, à condition:
 i) qu’aucune quantité appréciable de la substance ne soit censée atteindre
 l’environnement lors de l’utilisation envisagée et de l’élimination ultérieure;
-ii) que les objectifs et paramètres de ces recherches soient évalués et approuvés par la Partie concernée;
+ii) que les objectifs et paramètres de ces recherches soient évalués et
+approuvés par la Partie concernée;
 iii) qu’en cas de rejet d’une quantité appréciable d’une substance dans
 l’environnement il soit immédiatement mis fin à la dérogation, que des
 mesures soient prises éventuellement pour atténuer les effets du rejet et
@@ -311,7 +313,8 @@ toute reprise des recherches;
 
 b)
 
-pour gérer selon que de besoin une situation d’urgence touchant la santé publique, à condition:
+pour gérer selon que de besoin une situation d’urgence touchant la santé
+publique, à condition:
 i) que la Partie concernée ne dispose d’aucun autre moyen approprié pour
 faire face à la situation;
 
@@ -341,8 +344,8 @@ présent article;
 iii) qu’il n’existe pas de solution de remplacement satisfaisante pour
 l’utilisation envisagée;
 iv) que la Partie concernée ait procédé à une estimation des émissions de la
-substance consécutives à la dérogation, et de leur contribution au volume total des émissions de cette substance en provenance du territoire
-des Parties;
+substance consécutives à la dérogation, et de leur contribution au
+volume total des émissions de cette substance en provenance du territoire des Parties;
 v) que les précautions voulues soient prises pour que les émissions dans
 l’environnement soient réduites au minimum;
 vi) qu’à l’issue de la période d’application de la dérogation, les stocks de la
@@ -424,9 +427,6 @@ Sensibilisation du public
 Les Parties, conformément à leurs lois, réglementations et pratiques, s’attachent à
 promouvoir la diffusion d’informations auprès du grand public, y compris des particuliers qui utilisent directement des polluants organiques persistants. Il peut s’agir
 notamment:
-
-8
-
 a)
 
 d’informations, communiquées notamment par le biais de l’étiquetage, sur
@@ -440,24 +440,28 @@ c)
 
 d’informations visant à encourager l’élimination des polluants organiques
 persistants ou une réduction de leur utilisation, y compris, s’il y a lieu, sur la
-lutte intégrée contre les ravageurs, la gestion intégrée des cultures, et les impacts économiques et sociaux de cette élimination ou de cette réduction;
+lutte intégrée contre les ravageurs, la gestion intégrée des cultures, et les
+impacts économiques et sociaux de cette élimination ou de cette réduction;
 
 d)
 
-d’informations sur les solutions de remplacement qui permettraient de renoncer à l’utilisation de polluants organiques persistants, ainsi que d’une
+d’informations sur les solutions de remplacement qui permettraient de
+renoncer à l’utilisation de polluants organiques persistants, ainsi que d’une
 évaluation des risques que ces solutions présentent pour la santé et l’environnement, et d’informations sur leurs impacts économiques et sociaux.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
 Art. 7
-
-0.814.325
 
 Stratégies, politiques, programmes, mesures et information
 
 1. Chaque Partie, six mois au plus tard après la date d’entrée en vigueur du présent
 Protocole à son égard, élabore des stratégies, politiques et programmes afin de
 s’acquitter des obligations qu’elle a contractées en vertu du présent Protocole.
+8
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
 2. Chaque Partie:
 a)
 
@@ -468,18 +472,21 @@ substances;
 b)
 
 encourage l’application d’autres programmes de gestion pour réduire les
-émissions de polluants organiques persistants, y compris de programmes volontaires, et l’utilisation d’instruments économiques;
+émissions de polluants organiques persistants, y compris de programmes
+volontaires, et l’utilisation d’instruments économiques;
 
 c)
 
 envisage l’adoption de politiques et de mesures supplémentaires adaptées à
-sa situation particulière, y compris, éventuellement, des démarches non réglementaires;
+sa situation particulière, y compris, éventuellement, des démarches non
+réglementaires;
 
 d)
 
-fait tous les efforts qui sont économiquement possibles pour réduire les niveaux des substances visées par le présent Protocole qui sont contenues sous
-forme de contaminants dans d’autres substances, des produits chimiques ou
-des articles manufacturés, dès que l’importance de la source a été établie;
+fait tous les efforts qui sont économiquement possibles pour réduire les
+niveaux des substances visées par le présent Protocole qui sont contenues
+sous forme de contaminants dans d’autres substances, des produits chimiques ou des articles manufacturés, dès que l’importance de la source a été
+établie;
 
 e)
 
@@ -510,12 +517,6 @@ c)
 leurs effets sur la santé et l’environnement, y compris la quantification de
 ces effets;
 
-9
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 d)
 
 les meilleures techniques et pratiques disponibles, y compris dans l’agriculture, et les techniques et pratiques antiémissions actuellement employées
@@ -524,12 +525,19 @@ par les Parties ou en développement;
 e)
 
 les méthodes permettant de prendre en considération les facteurs socioéconomiques aux fins de l’évaluation de stratégies de lutte différentes;
+9
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 f)
 
-une approche fondée sur les effets qui prenne en compte les informations appropriées, y compris celles obtenues au titre des al. a) à e) ci-dessus, sur les
-niveaux des polluants dans l’environnement, leurs voies de diffusion et leurs
-effets sur la santé et l’environnement, tels qu’ils ont été mesurés ou modélisés, aux fins de l’élaboration de futures stratégies de lutte qui tiennent
+une approche fondée sur les effets qui prenne en compte les informations
+appropriées, y compris celles obtenues au titre des al. a) à e) ci-dessus, sur
+les niveaux des polluants dans l’environnement, leurs voies de diffusion et
+leurs effets sur la santé et l’environnement, tels qu’ils ont été mesurés ou
+modélisés, aux fins de l’élaboration de futures stratégies de lutte qui tiennent
 compte également des facteurs économiques et technologiques;
 
 g)
@@ -553,9 +561,6 @@ Art. 9
 Informations à communiquer
 
 1. Sous réserve de ses lois visant à préserver le caractère confidentiel de l’information commerciale:
-
-10
-
 a)
 
 chaque Partie, par l’intermédiaire du Secrétaire exécutif de la Commission,
@@ -573,14 +578,18 @@ utilisant au minimum à cet effet les méthodes et la résolution temporelle et
 spatiale spécifiées par l’Organe directeur de l’EMEP. Les Parties situées en
 dehors de la zone géographique des activités de l’EMEP mettent à la disposition de l’Organe exécutif des informations analogues si la demande leur en
 est faite. Chaque Partie fournit aussi des informations sur les niveaux des
+émissions des substances énumérées à l’annexe III pour l’année de référence
+spécifiée dans ladite annexe.
+
+2. Les informations à communiquer en application de l’al. a) du par. 1 ci-dessus
+seront conformes à la décision relative à la présentation et à la teneur des communications, que les Parties adopteront à une session de l’Organe exécutif. Les termes de
+
+10
 
 Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
 
-émissions des substances énumérées à l’annexe III pour l’année de référence
-spécifiée dans ladite annexe.
-2. Les informations à communiquer en application de l’al. a) du par. 1 ci-dessus seront conformes à la décision relative à la présentation et à la teneur des communications, que les Parties adopteront à une session de l’Organe exécutif. Les termes de
 cette décision seront revus, selon qu’il conviendra, pour déterminer tout élément à y
 ajouter concernant la présentation ou la teneur des informations à communiquer.
 3. En temps voulu avant chaque session annuelle de l’Organe exécutif, l’EMEP
@@ -617,18 +626,20 @@ Art. 12
 Règlement des différends
 
 1. En cas de différend entre deux ou plus de deux Parties au sujet de l’interprétation
-ou de l’application du présent Protocole, les Parties concernées s’efforcent de le régler par voie de négociation ou par tout autre moyen pacifique de leur choix. Les
+ou de l’application du présent Protocole, les Parties concernées s’efforcent de le
+régler par voie de négociation ou par tout autre moyen pacifique de leur choix. Les
 parties au différend informent l’Organe exécutif de leur différend.
 2. Lorsqu’elle ratifie, accepte ou approuve le présent Protocole ou y adhère, ou à
 tout moment par la suite, une Partie qui n’est pas une organisation d’intégration économique régionale peut déclarer dans un instrument écrit soumis au Dépositaire que
+pour tout différend lié à l’interprétation ou à l’application du Protocole, elle reconnaît comme obligatoire(s) ipso facto et sans accord spécial l’un des deux moyens de
+règlement ci-après ou les deux à l’égard de toute Partie acceptant la même obligation:
+
 11
 
 0.814.325
 
 Protection de l'équilibre écologique
 
-pour tout différend lié à l’interprétation ou à l’application du Protocole, elle reconnaît comme obligatoire(s) ipso facto et sans accord spécial l’un des deux moyens de
-règlement ci-après ou les deux à l’égard de toute Partie acceptant la même obligation:
 a)
 
 la soumission du différend à la Cour internationale de Justice;
@@ -646,9 +657,10 @@ procédures visées à l’al. b) ci-dessus.
 qu’elle expire conformément à ses propres termes ou jusqu’à l’expiration d’un délai
 de trois mois à compter de la date à laquelle une notification écrite de la révocation
 de cette déclaration a été déposée auprès du Dépositaire.
-4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties
-au différend n’en conviennent autrement.
-5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
+4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée
+devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties au différend n’en conviennent autrement.
+5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de
+règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
 date à laquelle une Partie a notifié à une autre Partie l’existence d’un différend entre
 elles, les Parties concernées ne sont pas parvenues à régler leur différend par les
 moyens visés au par. 1 ci-dessus, le différend, à la demande de l’une quelconque des
@@ -673,23 +685,22 @@ Amendements
 Commission, qui les communique à toutes les Parties. Les Parties réunies au sein de
 l’Organe exécutif examinent les propositions d’amendements à sa session suivante,
 pour autant que le Secrétaire exécutif les ait transmises aux Parties au moins quatrevingt-dix jours à l’avance.
-
+3. Les amendements au présent Protocole et aux annexes I à IV, VI et VIII sont
+adoptés par consensus par les Parties présentes à une session de l’Organe exécutif et
+entrent en vigueur à l’égard des Parties qui les ont acceptés le quatre-vingt-dixième
+jour qui suit la date à laquelle deux tiers des Parties ont déposé leur instrument
+d’acceptation de ces amendements auprès du Dépositaire. Les amendements entrent
 12
 
 Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
 
-3. Les amendements au présent Protocole et aux annexes I à IV, VI et VIII sont
-adoptés par consensus par les Parties présentes à une session de l’Organe exécutif et
-entrent en vigueur à l’égard des Parties qui les ont acceptés le quatre-vingt-dixième
-jour qui suit la date à laquelle deux tiers des Parties ont déposé leur instrument
-d’acceptation de ces amendements auprès du Dépositaire. Les amendements entrent
 en vigueur à l’égard de toute autre Partie le quatre-vingt-dixième jour qui suit la date
 à laquelle ladite Partie a déposé son instrument d’acceptation des amendements.
-4. Les amendements aux annexes V et VII sont adoptés par consensus par les Parties
-présentes à une session de l’Organe exécutif. A l’expiration d’un délai de quatrevingt-dix jours à compter de la date à laquelle le Secrétaire exécutif de la Commission l’a communiqué à toutes les Parties, tout amendement à l’une ou l’autre de ces
-annexes prend effet à l’égard des Parties qui n’ont pas soumis de notification au Dépositaire conformément aux dispositions du par. 5 ci-après, à condition que seize
+4. Les amendements aux annexes V et VII sont adoptés par consensus par les Parties présentes à une session de l’Organe exécutif. A l’expiration d’un délai de quatre-vingt-dix jours à compter de la date à laquelle le Secrétaire exécutif de la Commission l’a communiqué à toutes les Parties, tout amendement à l’une ou l’autre de
+ces annexes prend effet à l’égard des Parties qui n’ont pas soumis de notification au
+Dépositaire conformément aux dispositions du par. 5 ci-après, à condition que seize
 Parties au moins n’aient pas soumis cette notification.
 5. Toute Partie qui n’est pas en mesure d’approuver un amendement aux annexes V
 ou VII en donne notification au Dépositaire par écrit dans un délai de quatre-vingtdix jours à compter de la date de la communication de son adoption. Le Dépositaire
@@ -707,7 +718,8 @@ y relatif; et
 b)
 
 les Parties évaluent la proposition conformément aux procédures définies
-dans la décision 1998/2 de l’Organe exécutif et dans tout amendement y relatif.
+dans la décision 1998/2 de l’Organe exécutif et dans tout amendement y
+relatif.
 
 7. Toute décision visant à modifier la décision 1998/2 de l’Organe exécutif est
 adoptée par consensus par les Parties réunies au sein de l’Organe exécutif et prend
@@ -723,22 +735,21 @@ souverains membres de la Commission, ayant compétence pour négocier, conclure
 et appliquer des accords internationaux dans les matières visées par le Protocole,
 sous réserve que les Etats et les organisations concernés soient Parties à la Convention, à Aarhus (Danemark) les 24 et 25 juin 1998, puis au Siège de l’Organisation
 des Nations Unies à New York jusqu’au 21 décembre 1998.
+2. Dans les matières qui relèvent de leur compétence, les organisations d’intégration
+économique régionale exercent en propre les droits et s’acquittent en propre des responsabilités que le présent Protocole confère à leurs Etats membres. En pareil cas,
+les Etats membres de ces organisations ne sont pas habilités à exercer ces droits
+individuellement.
 
 13
 
 0.814.325
+Art. 16
 
 Protection de l'équilibre écologique
 
-2. Dans les matières qui relèvent de leur compétence, les organisations d’intégration
-économique régionale exercent en propre les droits et s’acquittent en propre des responsabilités que le présent Protocole confère à leurs Etats membres. En pareil cas,
-les Etats membres de ces organisations ne sont pas habilités à exercer ces droits individuellement.
-Art. 16
-
 Ratification, acceptation, approbation et adhésion
 
-1. Le présent Protocole est soumis à la ratification, à l’acceptation ou à l’approbation
-des Signataires.
+1. Le présent Protocole est soumis à la ratification, à l’acceptation ou à l’approbation des Signataires.
 2. Le présent Protocole est ouvert à l’adhésion des Etats et des organisations qui
 remplissent les conditions énoncées au par. 1 de l’art. 15, à compter du 21 décembre
 1998.
@@ -746,8 +757,9 @@ Art. 17
 
 Dépositaire
 
-Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui exerce
-les fonctions de Dépositaire.
+Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
+déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui
+exerce les fonctions de Dépositaire.
 Art. 18
 
 Entrée en vigueur
@@ -775,25 +787,15 @@ Textes authentiques
 
 L’original du présent Protocole, dont les textes anglais, français et russe sont également authentiques, est déposé auprès du Secrétaire général de l’Organisation des
 Nations Unies.
+En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
+Fait à Aarhus (Danemark) le vingt-quatre juin mil neuf cent quatre-vingt-dix-huit.
+(Suivent les signatures)
 
 14
 
 Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
-
-Fait à Aarhus (Danemark) le vingt-quatre juin mil neuf cent quatre-vingt-dix-huit.
-
-(Suivent les signatures)
-
-15
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 Annexe I
 
 Substances devant être éliminées
@@ -826,8 +828,6 @@ Dieldrine
 CAS: 60-57-1
 Endrine
 CAS: 72-20-8
-
-16
 
 Régime d’application
 Mettre fin à
@@ -879,11 +879,13 @@ l’utilisation
 la production
 l’utilisation
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+15
+
+0.814.325
 
 Substance
 
-0.814.325
+Protection de l'équilibre écologique
 
 Régime d’application
 Mettre fin à
@@ -917,10 +919,12 @@ Aucune
 Aucune
 Aucune, sauf pour la production aux fins d’une
 utilisation limitée précisée dans une déclaration
-déposée par un pays en transition sur le plan économique lors de la signature ou de l’adhésion.
+déposée par un pays en transition sur le plan
+économique lors de la signature ou de l’adhésion.
 Aucune, sauf pour une utilisation limitée précisée
-dans une déclaration déposée par un pays en transition sur le plan économique lors de la signature
-ou de l’adhésion.
+dans une déclaration déposée par un pays en
+transition sur le plan économique lors de la
+signature ou de l’adhésion.
 Aucune
 Aucune
 Aucune, sauf pour les pays en transition sur le plan
@@ -953,15 +957,14 @@ l’utilisation
 
 a
 
+16
+
 Les Parties conviennent de réévaluer dans le cadre du Protocole avant
 le 31 déc. 2004 la production et l’utilisation de polychloroterphényles et d’«ugilec».
 
-17
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-Protection de l'équilibre écologique
-
 Annexe II
 
 Substances dont l’utilisation doit être limitée
@@ -989,8 +992,6 @@ CAS: 50-29-3
 
 HCH
 CAS:608-73-1
-
-18
 
 Conditions
 
@@ -1036,9 +1037,13 @@ professionnels et traitement
 industriel du bois d’œuvre et
 des grumes.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+17
+
+0.814.325
 
 Substance
+
+Protection de l'équilibre écologique
 
 Régime d’application
 Réservée aux utilisations ci-après
@@ -1047,7 +1052,7 @@ PCBa
 
 a
 
-0.814.325
+18
 
 Conditions
 
@@ -1079,7 +1084,8 @@ PCB est égale ou supérieure à
 0,05 %, dans les meilleurs délais
 et au plus tard le 31 décembre 2010
 ou le 31 décembre 2015 pour les
-pays en transition sur le plan économique;
+pays en transition sur le plan
+économique;
 b) A détruire ou décontaminer de façon
 écologiquement rationnelle tous les
 PCB liquides visés à l’al. a) et les
@@ -1097,12 +1103,9 @@ appareils visés à l’al. a) de façon
 Les Parties conviennent de réévaluer dans le cadre du Protocole avant
 le 31 déc. 2004 la production et l’utilisation de polychloroterphényles et d’«ugilec».
 
-19
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-Protection de l'équilibre écologique
-
 Annexe III
 
 Substances visées à l’al. a) du par. 5 de l’art. 3 et année
@@ -1133,8 +1136,6 @@ a
 
 b
 
-20
-
 Hydrocarbures aromatiques polycycliques (HAP): aux fins des inventaires des émissions,
 on utilisera les quatre composés indicateurs suivants: benzo(a)pyrène,
 benzo(b)-fluoranthène, benzo(k)fluoranthène et indéno(1,2,3-cd)pyrène.
@@ -1144,9 +1145,12 @@ composés de deux anneaux benzéniques reliés par deux atomes d’oxygène pour
 les PCDD et un atome d’oxygène pour les PCDF, dont les atomes d’oxygène peuvent être
 remplacés par un nombre d’atomes de chlore allant de un à huit.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+19
 
 0.814.325
+
+Protection de l'équilibre écologique
+
 Annexe IV
 
 Valeurs limites pour les PCDD/PCDF provenant de grandes
@@ -1159,14 +1163,17 @@ normales (273,15 K, 101,3 kPa et gaz secs).
 3. Les valeurs limites correspondent au fonctionnement en service normal, ce qui
 inclut les opérations de démarrage et d’arrêt, sauf si des valeurs limites particulières
 ont été définies pour ces situations.
-4. Le prélèvement et l’analyse d’échantillons de tous les polluants devront être effectués selon les normes fixées par le Comité européen de normalisation (CEN) ou
-par l’Organisation internationale de normalisation (ISO) ou conformément aux méthodes de référence correspondantes du Canada ou des Etats-Unis. En attendant la
-mise au point des normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales.
+4. Le prélèvement et l’analyse d’échantillons de tous les polluants devront être
+effectués selon les normes fixées par le Comité européen de normalisation (CEN) ou
+par l’Organisation internationale de normalisation (ISO) ou conformément aux
+méthodes de référence correspondantes du Canada ou des Etats-Unis. En attendant
+la mise au point des normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales.
 5. Aux fins de vérification, l’interprétation des résultats des mesures par rapport à la
 valeur limite doit tenir compte également de l’imprécision de la méthode de mesure.
 On considère qu’une valeur limite est respectée si le résultat de la mesure, corrigé de
 l’imprécision de la méthode appliquée, ne dépasse pas cette valeur.
-6. Les émissions des différents congénères des PCDD/PCDF sont indiquées en équivalent de toxicité (ET) par comparaison avec la tétrachloro–2,3,7,8 dibenzoparadioxine (2,3,7,8-TCDD), selon le système proposé par le Comité de l’OTAN sur les
+6. Les émissions des différents congénères des PCDD/PCDF sont indiquées en
+équivalent de toxicité (ET) par comparaison avec la tétrachloro–2,3,7,8 dibenzoparadioxine (2,3,7,8-TCDD), selon le système proposé par le Comité de l’OTAN sur les
 défis de la société moderne (CDSM) en 1988.
 
 II. Valeurs limites pour les grandes sources fixes
@@ -1179,23 +1186,23 @@ déchets médicaux solides (incinération de plus de 1 t/h)
 déchets dangereux (incinération de plus de 1 t/h)
 0,2 ng ET/m3
 
-21
+20
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-Protection de l'équilibre écologique
-
 Annexe V
 
 Meilleures techniques disponibles pour lutter contre
 les émissions de polluants organiques persistants
 provenant de grandes sources fixes
 I. Introduction
-1. La présente annexe vise à donner aux Parties à la Convention des indications pour
-déterminer les meilleures techniques disponibles et leur permettre de s’acquitter des
-obligations énoncées au par. 5 de l’art. 3 du Protocole.
-2. On entend par «meilleures techniques disponibles» (MTD) le stade de développement le plus efficace et avancé des activités et de leurs modes d’exploitation, démontrant l’aptitude pratique de techniques particulières à constituer, en principe, la
-base des valeurs limites d’émission visant à éviter et, lorsque cela s’avère impossible, à réduire de manière générale les émissions et leur impact sur l’environnement
+1. La présente annexe vise à donner aux Parties à la Convention des indications
+pour déterminer les meilleures techniques disponibles et leur permettre de
+s’acquitter des obligations énoncées au par. 5 de l’art. 3 du Protocole.
+2. On entend par «meilleures techniques disponibles» (MTD) le stade de développement le plus efficace et avancé des activités et de leurs modes d’exploitation,
+démontrant l’aptitude pratique de techniques particulières à constituer, en principe,
+la base des valeurs limites d’émission visant à éviter et, lorsque cela s’avère impossible, à réduire de manière générale les émissions et leur impact sur l’environnement
 dans son ensemble:
 –
 
@@ -1222,9 +1229,6 @@ Pour déterminer les meilleures techniques disponibles, il convient d’accorder
 attention particulière, en général ou dans des cas particuliers, aux facteurs énumérés
 ci-après, en tenant compte des coûts et avantages probables de la mesure considérée
 et des principes de précaution et de prévention:
-
-22
-
 –
 
 l’utilisation d’une technologie peu polluante;
@@ -1250,9 +1254,11 @@ les progrès technologiques et l’évolution des connaissances scientifiques;
 
 la nature, les effets et le volume des émissions concernées;
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+21
 
 0.814.325
+
+Protection de l'équilibre écologique
 
 –
 
@@ -1287,10 +1293,10 @@ mentionnées sont considérées comme de validité démontrée par l’expérien
 peu polluantes ainsi que de la mise à niveau des installations existantes s’accroît
 sans cesse de sorte qu’il sera nécessaire de développer et de modifier périodiquement le texte de l’annexe. Les meilleures techniques disponibles pour les installations nouvelles peuvent généralement être appliquées aux installations existantes,
 pour autant que l’on prévoie une période de transition suffisante ainsi que des mesures d’adaptation.
-5. On trouvera ci-après la description d’un certain nombre de mesures de lutte contre
-les émissions dont le coût et l’efficience sont variables. Le choix des mesures applicables dans chaque cas dépendra d’un certain nombre de facteurs, dont la situation
-économique, l’infrastructure et la capacité technologiques et, éventuellement, les
-mesures de lutte contre la pollution atmosphérique déjà en vigueur.
+5. On trouvera ci-après la description d’un certain nombre de mesures de lutte
+contre les émissions dont le coût et l’efficience sont variables. Le choix des mesures
+applicables dans chaque cas dépendra d’un certain nombre de facteurs, dont la
+situation économique, l’infrastructure et la capacité technologiques et, éventuellement, les mesures de lutte contre la pollution atmosphérique déjà en vigueur.
 6. Les plus importants POP émis par des sources fixes sont:
 a)
 
@@ -1306,15 +1312,16 @@ les hydrocarbures aromatiques polycycliques (HAP).
 
 Les définitions correspondantes sont fournies à l’annexe III du présent Protocole.
 
-23
+22
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
 
-Protection de l'équilibre écologique
-
 II. Grandes sources fixes d’émissions de POP
 7. Les émissions de PCDD/PCDF ont pour origine des procédés thermiques faisant
-intervenir des matières organiques et du chlore; elles résultent d’une combustion incomplète ou de certaines réactions chimiques. Les principales sources fixes de
+intervenir des matières organiques et du chlore; elles résultent d’une combustion
+incomplète ou de certaines réactions chimiques. Les principales sources fixes de
 PCDD/PCDF sont les suivantes:
 a)
 
@@ -1322,8 +1329,7 @@ l’incinération des déchets, y compris la co-incinération;
 
 b)
 
-les procédés métallurgiques thermiques, par exemple la production
-d’aluminium et d’autres métaux non ferreux, de fer et d’acier;
+les procédés métallurgiques thermiques, par exemple la production d’aluminium et d’autres métaux non ferreux, de fer et d’acier;
 
 c)
 
@@ -1380,17 +1386,15 @@ III. Méthodes générales de lutte contre les émissions de POP
 départ, la modification des procédés (y compris du contrôle des opérations et de
 l’entretien) et la mise à niveau des installations existantes. On trouvera ci-après une
 liste indicative des mesures disponibles, lesquelles peuvent être appliquées séparément ou conjointement:
-
-24
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
 a)
 
 remplacement des produits de départ s’il s’agit de POP ou s’il existe un lien
 direct entre ces produits et les émissions de POP provenant de la source;
+23
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 b)
 
@@ -1426,8 +1430,8 @@ donné les nombreux paramètres qui entrent en jeu, les chiffres concernant les 
 
 IV. Techniques de réduction des émissions de PCDD/PCDF
 A. Incinération des déchets
-13. Il s’agit de l’incinération des déchets urbains, des déchets dangereux, des déchets
-médicaux et des boues d’épuration.
+13. Il s’agit de l’incinération des déchets urbains, des déchets dangereux, des
+déchets médicaux et des boues d’épuration.
 14. Les principales mesures de réduction des émissions de PCDD/PCDF provenant
 des incinérateurs sont les suivantes:
 a)
@@ -1452,27 +1456,30 @@ e)
 
 traitement des résidus de l’épuration.
 
-25
+15. Mesures primaires portant sur les déchets à incinérer. Les mesures qui consistent à agir sur les produits de départ par une réduction des substances halogénées et
+leur remplacement par des substances non halogénées ne conviennent pas dans le
+24
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
 
-Protection de l'équilibre écologique
-
-15. Mesures primaires portant sur les déchets à incinérer. Les mesures qui consistent à agir sur les produits de départ par une réduction des substances halogénées et
-leur remplacement par des substances non halogénées ne conviennent pas dans le
-cas de l’incinération des déchets urbains ou des déchets dangereux. Mieux vaut modifier le procédé d’incinération et prendre des mesures secondaires d’épuration des
-gaz de combustion. Par contre, la gestion du produit de départ est une mesure primaire utile de réduction des déchets qui peut en outre offrir l’avantage d’un recyclage. Il peut en découler une réduction indirecte des émissions de PCDD/PCDF
+cas de l’incinération des déchets urbains ou des déchets dangereux. Mieux vaut
+modifier le procédé d’incinération et prendre des mesures secondaires d’épuration
+des gaz de combustion. Par contre, la gestion du produit de départ est une mesure
+primaire utile de réduction des déchets qui peut en outre offrir l’avantage d’un recyclage. Il peut en découler une réduction indirecte des émissions de PCDD/PCDF
 grâce à la diminution des quantités de déchets à incinérer.
-16. La modification du procédé d’incinération de façon à optimiser les conditions de
-combustion (température normalement fixée à 850°C ou plus, calcul de l’apport
+16. La modification du procédé d’incinération de façon à optimiser les conditions
+de combustion (température normalement fixée à 850°C ou plus, calcul de l’apport
 d’oxygène en fonction du pouvoir calorifique et de la consistance des déchets,
 contrôle du temps de séjour – environ 2 secondes pour 850°C – et de la turbulence
 des gaz, élimination des zones de gaz froids dans l’incinérateur, etc.) est une mesure
 importante qui permet de réduire efficacement les émissions de PCDD/PCDF. Les
 incinérateurs à lit fluidisé permettent de maintenir une température inférieure à
-850°C avec des niveaux d’émission satisfaisants. Les incinérateurs existants devraient normalement être réaménagés ou remplacés, solution qui n’est peut-être pas
-économiquement viable dans tous les pays. La teneur en carbone des cendres devrait
-être réduite au minimum.
+850°C avec des niveaux d’émission satisfaisants. Les incinérateurs existants
+devraient normalement être réaménagés ou remplacés, solution qui n’est peut-être
+pas économiquement viable dans tous les pays. La teneur en carbone des cendres
+devrait être réduite au minimum.
 17. Mesures s’appliquant aux gaz de combustion. Les mesures indiquées ci-après
 permettent d’abaisser dans des proportions raisonnables la concentration de
 PCDD/PCDF dans les gaz de combustion. La température de la synthèse de novo de
@@ -1502,9 +1509,6 @@ prévention des dépôts de cendres volantes dans le dispositif d’évacuation 
 gaz de combustion.
 
 18. Les méthodes d’épuration des gaz de combustion sont les suivantes:
-
-26
-
 a)
 
 utilisation de dépoussiéreurs classiques pour réduire les émissions de
@@ -1518,17 +1522,18 @@ c)
 
 adsorption sur coke ou charbon actif dans des systèmes à lit fixe ou fluidisé;
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
 d)
-
-0.814.325
 
 application de différentes méthodes d’adsorption et optimisation des systèmes d’épuration-lavage par utilisation de mélanges de charbon actif, de coke
 actif, de solutions de chaux et de calcaire dans des réacteurs à lit fixe, mobile
 ou fluidisé. Le rendement d’extraction des PCDD/PCDF gazeux peut être
 amélioré par l’application, sur la surface du filtre à manche, d’une première
 couche de coke actif;
+25
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 e)
 
@@ -1553,13 +1558,6 @@ diverses. Les paramètres de coût tiennent compte également des mesures de ré
 On ne peut donc pas, dans la plupart des cas, dégager de relation directe avec la
 seule réduction des émissions de PCDD/PCDF. Les données disponibles concernant
 les différentes mesures antiémissions sont récapitulées au tableau 1.
-
-27
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 Comparaison de différentes mesures d’épuration des gaz de combustion
 et modifications des procédés visant à réduire les émissions de PCDD/PCDF
 dans les installations d’incinération de déchets
@@ -1584,6 +1582,41 @@ produit de départ.
 
 – Gestion des flux de déchets.
 
+26
+
+–
+
+Coûts estimatifs
+
+Inconvénients/observations
+
+Le tri préalable du produit de
+départ est impossible;
+certaines parties seulement
+pourraient être collectées;
+d’autres matières chlorées,
+par exemple le sel de cuisine
+et le papier, ne pourraient pas
+être isolées. Cette solution
+n’est pas non plus souhaitable
+pour les déchets chimiques
+dangereux.
+Mesure primaire utile et
+applicable dans certains cas
+(huiles de rebut ou composants électriques, p. ex.) qui
+peut présenter un avantage
+supplémentaire, celui du
+recyclage des matériaux.
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+Mesures
+
+Niveau des
+émissions (%)a
+
+Coûts estimatifs
+
 Modification des procédés:
 – Optimisation des conditions de combustion;
 – Mesures pour éviter les
@@ -1596,7 +1629,14 @@ d’oxygène en fonction du
 pouvoir calorifique et de la
 consistance du produit de
 départ;
-– Temps de séjour et turbulence suffisants.
+– Temps de séjour et
+turbulence suffisants.
+
+Inconvénients/observations
+
+Nécessité d’une mise à niveau
+de l’ensemble du procédé.
+
 Mesures s’appliquant aux
 gaz de combustion:
 Prévention des dépôts de
@@ -1605,42 +1645,6 @@ particules au moyen de:
 mécaniques ou éjecteurs
 de suie acoustiques ou à
 vapeur.
-
-28
-
-–
-
-Coûts estimatifs
-
-Inconvénients/observations
-
-Le tri préalable du produit de
-départ est impossible; certaines parties seulement pourraient être collectées; d’autres
-matières chlorées, par exemple le sel de cuisine et le papier, ne pourraient pas être
-isolées. Cette solution n’est
-pas non plus souhaitable pour
-les déchets chimiques
-dangereux.
-Mesure primaire utile et
-applicable dans certains cas
-(huiles de rebut ou composants électriques, p. ex.) qui
-peut présenter un avantage
-supplémentaire, celui du
-recyclage des matériaux.
-
-Nécessité d’une mise à niveau
-de l’ensemble du procédé.
-
-Le soufflage de suie à la vapeur peut accroître le taux de
-formation de PCDD/PCDF.
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-Mesures
-
-Niveau des
-émissions (%)a
-
 Dépoussiérage sur les inciné- < 10
 rateurs à déchets de façon
 générale:
@@ -1663,32 +1667,16 @@ moyenne
 
 Oxydation catalytique.
 
-Extinction des gaz.
-Unité d’adsorption très performante avec ajout de particules de charbon actif
-(venturi électrodynamique).
-Réduction catalytique
-sélective (RCS).
-
-Différentes méthodes
-d’adsorption par voie humide
-ou sèche avec des mélanges
-de charbon actif, de coke
-actif, de chaux et de solutions
-de calcaire dans des réacteurs
-à lit fixe, mobile ou fluidisé:
-– Réacteur à lit fixe,
-<2
-adsorption avec charbon (0,1 ng ET/m3)
-actif ou coke actif;
-
 0.814.325
 
-Coûts estimatifs
-
-Inconvénients/observations
-
+Le soufflage de suie à la
+vapeur peut accroître le taux
+de formation de
+PCDD/PCDF.
 Relativement
 élevés
+
+Moyens
 
 Elimination des PCDD/PCDF
 adsorbés sur les particules.
@@ -1712,33 +1700,13 @@ de 800 à 1000°C. Nécessité
 d’une réduction séparée pour
 la phase gazeuse.
 
-Moyens
+Extinction des gaz.
+Unité d’adsorption très
+performante avec ajout de
+particules de charbon actif
+(venturi électrodynamique).
 
-Dépenses
-Réduction des émissions de
-d’investissemen NOx en cas d’adjonction de
-NH3; matériel occupant beaut élevées et
-coup de place; les catalyseurs
-coûts
-d’exploitation épuisés et les résidus de charbon actif ou de coke de lignite
-faibles
-actif peuvent être éliminés;
-les catalyseurs peuvent être le
-plus souvent retraités par les
-fabricants; le charbon actif et
-le coke de lignite actif
-peuvent être brûlés dans des
-conditions strictement contrôlées.
-
-Dépenses
-Enlèvement des résidus;
-d’investismatériel occupant beaucoup
-sement élevées de place.
-et coûts
-d’exploitation
-moyens
-
-29
+27
 
 0.814.325
 
@@ -1749,10 +1717,30 @@ Protection de l'équilibre écologique
 Niveau des
 émissions (%)a
 
-– Réacteur à courant en< 10
-traîné ou lit fluidisé circu- (0,1 ng ET/m3)
-lant avec adjonction de
-coke actif/chaux ou solutions de calcaire puis passage dans un filtre en tissu.
+Réduction catalytique
+sélective (RCS).
+
+Différentes méthodes
+d’adsorption par voie humide
+ou sèche avec des mélanges
+de charbon actif, de coke
+actif, de chaux et de solutions
+de calcaire dans des réacteurs
+à lit fixe, mobile ou fluidisé:
+– Réacteur à lit fixe,
+<2
+adsorption avec charbon (0,1 ng ET/m3)
+actif ou coke actif;
+
+– Réacteur à courant
+< 10
+entraîné ou lit fluidisé
+(0,1 ng ET/m3)
+circulant avec adjonction
+de coke actif/chaux ou
+solutions de calcaire puis
+passage dans un filtre en
+tissu.
 Adjonction de H2O2.
 2–5
 (0,1 ng ET/m3)
@@ -1763,6 +1751,30 @@ Coûts estimatifs
 
 Inconvénients/observations
 
+Dépenses
+Réduction des émissions de
+d’investissemen NOx en cas d’adjonction de
+t élevées et
+NH3; matériel occupant beaucoup de place; les catalyseurs
+coûts
+d’exploitation épuisés et les résidus de charbon actif ou de coke de lignite
+faibles
+actif peuvent être éliminés;
+les catalyseurs peuvent être le
+plus souvent retraités par les
+fabricants; le charbon actif et
+le coke de lignite actif
+peuvent être brûlés dans des
+conditions strictement
+contrôlées.
+
+Dépenses
+Enlèvement des résidus;
+d’investismatériel occupant beaucoup
+sement élevées de place.
+et coûts
+d’exploitation
+moyens
 Faibles dépen- Enlèvement des résidus.
 ses d’investissement, coûts
 d’exploitation
@@ -1781,25 +1793,32 @@ tels que les parties anatomiques humaines, les résidus contaminés, les aiguill
 sang, le plasma et les produits cytostatiques sont traités comme une catégorie particulière de déchets dangereux tandis que d’autres sont souvent incinérés sur place,
 par lots. Dans ce dernier cas, les incinérateurs peuvent répondre aux mêmes normes
 de réduction des PCDD/PCDF que les autres installations d’incinération.
+
+28
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
 22. Les Parties pourraient envisager d’adopter des politiques encourageant l’incinération des déchets urbains et des déchets médicaux dans de grandes installations
 régionales plutôt que dans de petits incinérateurs. De la sorte, l’application des
 meilleures techniques disponibles pourrait être plus économique.
-23. Traitement des résidus de l’épuration des gaz de combustion. Contrairement aux
-cendres d’incinération, ces résidus contiennent en concentrations relativement élevées des métaux lourds, des polluants organiques (y compris des PCDD/PCDF), des
-chlorures et des sulfures. Les dispositifs d’épuration-lavage par voie humide, en
+23. Traitement des résidus de l’épuration des gaz de combustion. Contrairement
+aux cendres d’incinération, ces résidus contiennent en concentrations relativement
+élevées des métaux lourds, des polluants organiques (y compris des PCDD/PCDF),
+des chlorures et des sulfures. Les dispositifs d’épuration-lavage par voie humide, en
 particulier, produisent de grandes quantités de déchets liquides acides contaminés.
 L’élimination de ces substances doit donc être parfaitement maîtrisée. Il existe pour
 ce faire des méthodes de traitement spéciales, dont:
-
-30
-
 a)
 
 le traitement des poussières des filtres en tissu par catalyse à basse température et en atmosphère pauvre en oxygène;
 
 b)
 
-l’épuration-lavage des poussières des filtres en tissu par le procédé 3-R (extraction des métaux lourds avec des acides et destruction de la matière organique par combustion);
+l’épuration-lavage des poussières des filtres en tissu par le procédé 3-R
+(extraction des métaux lourds avec des acides et destruction de la matière
+organique par combustion);
 
 c)
 
@@ -1812,10 +1831,6 @@ l’application d’autres méthodes d’immobilisation;
 e)
 
 l’application de la technologie du plasma.
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
 
 B. Procédés thermiques appliqués dans la métallurgie
 24. Certaines activités métallurgiques peuvent être d’importantes sources d’émissions de PCDD/PCDF. Ce sont:
@@ -1832,6 +1847,12 @@ c)
 l’industrie des métaux non ferreux de première et deuxième fusion (production du cuivre).
 
 Les mesures de lutte contre les émissions de PCDD/PCDF dans les industries métallurgiques sont récapitulées au tableau 2.
+
+29
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 Réduction des émissions de PCDD/PCDF dans l’industrie métallurgique
 Tableau 2
@@ -1853,7 +1874,8 @@ Faibles
 (procédé d’agglomération à
 faibles émissions), avec réduction d’environ 35 % du débit de
 gaz résiduaires (ce qui réduit
-d’autant le coût des mesures secondaires en aval); capacité: 1
+d’autant le coût des mesures
+secondaires en aval); capacité: 1
 million Nm3/h;
 Mesures secondaires:
 – Précipitation électrostatique + Efficacité
@@ -1872,33 +1894,6 @@ Linz) depuis 1993 pour
 600 000 Nm3/h; deuxième
 ET/m3)
 installation prévue aux PaysBas (Hoogoven) en 1998.
-
-Inconvénients/observations
-
-Ces mesures ne sont pas
-réalisables à 100 %.
-
-Un taux de 0,1 ng ET/m3
-pourrait être obtenu avec
-un apport d’énergie plus
-important; aucune
-installation en service.
-
-31
-
-0.814.325
-
-Mesures
-
-Protection de l'équilibre écologique
-
-Niveau des
-émissions (%)a
-
-Coûts estimatifs
-
-Inconvénients/observations
-
 Production de métaux non
 ferreux (p. ex. cuivre)
 Mesures primaires:
@@ -1917,9 +1912,8 @@ Elevés
 – Utilisation d’oxygène ou d’air 5–7
 riche en oxygène pour la
 (1,5–2 ng
-3
 chauffe, injection d’oxygène
-ET/m )
+ET/m3)
 dans le four vertical (donnant
 une combustion complète et une
 réduction du volume des gaz
@@ -1929,6 +1923,33 @@ résiduaires);
 fluidisé par adsorption sur
 charbon actif ou poussier de
 coke actif;
+
+30
+
+Inconvénients/observations
+
+Ces mesures ne sont pas
+réalisables à 100 %.
+
+Un taux de 0,1 ng ET/m3
+pourrait être obtenu avec
+un apport d’énergie plus
+important; aucune
+installation en service.
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+Mesures
+
+Niveau des
+émissions (%)a
+
+Coûts estimatifs
+
+0.814.325
+
+Inconvénients/observations
+
 – Oxydation catalytique;
 (0,1 ng ET/m3) Elevés
 – Réduction du temps de séjour
@@ -1956,28 +1977,6 @@ Mesures secondaires:
 des émissions provenant des
 opérations de chargement et
 de déchargement;
-
-32
-
-Faibles
-Faibles
-
-Moyens
-Faibles
-
-Faibles
-
-Des solvants de
-nettoyage doivent être
-utilisés.
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-Mesures
-
-Niveau des
-émissions (%)a
-
 – Utilisation d’un filtre en tissu < 1
 en combinaison avec l’injection
 de coke.
@@ -1990,8 +1989,9 @@ Mesures primaires:
 (paraffines chlorées, p. ex.);
 – Nettoyage et tri des charges de
 ferrailles souillées, par
-décapage et séchage des copeaux, séparation par suspension dense et dépôt en circuit
-tourbillonnant;
+décapage et séchage des
+copeaux, séparation par suspension dense et dépôt en
+circuit tourbillonnant;
 Mesures secondaires:
 – Filtre en tissu à simple étage
 <1
@@ -2001,6 +2001,37 @@ adjonction, en amont, de
 chaux/charbon actif;
 – Réduction des flux de gaz résiduaires et élimination et épuration séparées des flux
 diversement contaminés;
+
+Faibles
+Faibles
+
+Des solvants de
+nettoyage doivent être
+utilisés.
+
+Moyens
+Faibles
+
+Faibles
+
+Moyens
+
+Faibles
+Faibles
+
+Moyens/élevés
+
+Moyens/élevés
+
+31
+
+0.814.325
+
+Mesures
+
+Niveau des
+émissions (%)a
+
 – Mesures pour prévenir les
 dépôts de particules dans les
 gaz résiduaires et favoriser le
@@ -2014,20 +2045,11 @@ milieu dense et tri par dépôt en
 circuit tourbillonnant.
 a
 
+Protection de l'équilibre écologique
+
 Coûts estimatifs
 
-0.814.325
-
 Inconvénients/observations
-
-Moyens
-
-Faibles
-Faibles
-
-Moyens/élevés
-
-Moyens/élevés
 
 Moyens/élevés
 
@@ -2042,13 +2064,6 @@ mesures antiémissions, à un niveau maximum de 0,1 ng ET/m3 (pour un débit vol
 Ateliers d’agglomération
 26. Des mesures effectuées dans des ateliers d’agglomération de l’industrie sidérurgique ont révélé que les émissions de PCDD/PCDF se situaient généralement dans la
 fourchette de 0,4–4 ng ET/m3; lors d’une mesure unique dans une installation dépourvue de dispositifs antiémissions, il a été relevé une valeur de 43 ng ET/m3.
-
-33
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 27. Les composés halogénés peuvent être à l’origine d’émissions de PCDD/PCDF
 dans les ateliers d’agglomération lorsqu’ils sont présents dans les produits de départ
 (poussiers de coke, sels contenus dans le minerai) ou dans les matériaux recyclés
@@ -2058,6 +2073,9 @@ chlore des produits de départ et les émissions de PCDD/PCDF. Il serait donc in
 d’éviter la formation de matériaux résiduaires contaminés et de déshuiler ou dégraisser la calamine avant de l’utiliser dans l’installation.
 28. Une combinaison des différentes mesures secondaires ci-après est la solution la
 plus efficace pour réduire les émissions de PCDD/PCDF:
+
+32
+
 a)
 
 recyclage des gaz résiduaires: cette technique réduit sensiblement les émissions de PCDD/PCDF ainsi que, par ailleurs, le débit d’effluents gazeux. Le
@@ -2070,19 +2088,21 @@ précipitateurs électrostatiques) ou de précipitateurs électrostatiques avec 
 
 c)
 
-épuration-lavage selon des méthodes nouvelles comprenant l’extinction préalable des gaz résiduaires, le lavage très performant et la séparation par dépôt goutte-à-goutte, qui peut ramener les émissions à 0,2–0,4 ng ET/m3.
-L’utilisation additionnelle d’agents d’adsorption appropriés tels que les cokes de lignite ou les fines de charbon permet d’améliorer encore ce résultat
-(0,1 ng ET/m3).
+épuration-lavage selon des méthodes nouvelles comprenant l’extinction préalable des gaz résiduaires, le lavage très performant et la séparation par
 
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
+dépôt goutte-à-goutte, qui peut ramener les émissions à 0,2–0,4 ng ET/m3.
+L’utilisation additionnelle d’agents d’adsorption appropriés tels que les
+cokes de lignite ou les fines de charbon permet d’améliorer encore ce résultat (0,1 ng ET/m3).
 Production de cuivre de première et deuxième fusion
 29. Les installations de production de cuivre de première et deuxième fusion existantes peuvent libérer, après épuration des gaz de combustion, entre quelques picogrammes et 2 ng ET/m3 de PCDD/PCDF. Par le passé, un seul four de grillage pouvait émettre jusqu’à 29 ng ET/m3 avant l’optimisation des agrégats. Les valeurs
 d’émissions de PCDD/PCDF de ces installations sont généralement très inégales en
 raison des caractéristiques très diverses des matières premières, lesquelles sont utilisées dans des agrégats et selon des procédés eux-mêmes très différents.
 30. Les mesures ci-après permettent généralement de réduire les émissions de
 PCDD/PCDF:
-
-34
-
 a)
 
 tri préalable de la ferraille;
@@ -2096,10 +2116,6 @@ c)
 extinction des gaz résiduaires chauds (avec possibilité d’utiliser la chaleur)
 afin de réduire le temps de séjour dans la zone thermique critique du circuit
 des effluents gazeux;
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
 
 d)
 
@@ -2119,7 +2135,8 @@ Production d’acier
 cubilots à air chaud, des fours électriques et des fours à arc de fonderie sont largement inférieures à 0,1 ng ET/m3. Les fours à air froid et les fours rotatifs (pour la
 fusion de la fonte) ont des taux d’émission plus élevés.
 32. On peut obtenir une concentration de 0,1 ng ET/m3 dans les émissions des fours
-à arc utilisés pour la production d’acier de deuxième fusion si l’on applique les mesures suivantes:
+à arc utilisés pour la production d’acier de deuxième fusion si l’on applique les
+mesures suivantes:
 a)
 
 captage séparé des émissions provenant des opérations de chargement ou de
@@ -2131,6 +2148,12 @@ utilisation d’un filtre en tissu ou d’un précipitateur électrostatique en 
 
 33. La charge des fours à arc contient souvent des huiles, des émulsions ou des
 graisses. On peut réduire les émissions de PCDD/PCDF en appliquant des mesures
+33
+
+0.814.325
+
+Protection de l'équilibre écologique
+
 primaires de caractère général qui consistent à trier, déshuiler et décaper la ferraille,
 celle-ci pouvant contenir des matières plastiques, du caoutchouc, des peintures, des
 pigments ou des additifs de vulcanisation.
@@ -2154,12 +2177,6 @@ b)
 c)
 
 traverser rapidement la plage des températures critiques;
-
-35
-
-0.814.325
-
-Protection de l'équilibre écologique
 
 d)
 
@@ -2185,6 +2202,16 @@ de PCDD/PCDF dans les émissions d’environ 0,03 ng ET/m3 (contre des valeurs
 supérieures à 1 ng ET/m3 dans le cas d’un traitement exclusivement au chlore). Le
 chlore est nécessaire à l’élimination du magnésium et d’autres éléments indésirables.
 
+6
+
+34
+
+RS 0.814.293
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
 C. Combustion de combustibles fossiles dans les chaudières de centrales
 électriques et de chauffage et les chaudières industrielles
 40. Lors de la combustion de combustibles fossiles dans les chaudières de centrales
@@ -2199,17 +2226,6 @@ provenant de ce secteur.
 sensiblement si l’on décide d’ajouter au combustible des déchets à brûler (boues
 d’épuration, huiles de rebut, déchets de caoutchouc, etc.). On ne devrait brûler des
 déchets pour la production d’énergie que dans des installations équipées de dispositifs d’épuration des gaz résiduaires entraînant une réduction importante des émissions de PCDD/PCDF (voir la section A ci-dessus).
-
-6
-
-36
-
-RS 0.814.293
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
 42. L’application de techniques visant à réduire les émissions d’oxydes d’azote, de
 dioxyde de soufre et de particules provenant des gaz de combustion peut aussi
 contribuer à l’élimination des émissions de PCDD/PCDF. Avec ces techniques, le
@@ -2222,8 +2238,10 @@ PCDD/PCDF.
 D. Combustion dans les foyers domestiques
 43. La contribution des appareils de combustion domestique aux émissions totales
 de PCDD/PCDF est moins importante si l’on utilise de manière correcte des combustibles approuvés. En outre, selon le type et la qualité du combustible utilisé, la
-densité géographique des appareils et leur utilisation, on observe d’importantes variations quant aux valeurs d’émission à l’échelon régional.
-44. Les foyers ouverts domestiques ont un plus mauvais taux de combustion des hydrocarbures contenus dans les combustibles et de gaz résiduaires que les grandes
+densité géographique des appareils et leur utilisation, on observe d’importantes
+variations quant aux valeurs d’émission à l’échelon régional.
+44. Les foyers ouverts domestiques ont un plus mauvais taux de combustion des
+hydrocarbures contenus dans les combustibles et de gaz résiduaires que les grandes
 installations de combustion, surtout si l’on utilise des combustibles solides tels que
 le bois ou le charbon, auquel cas les concentrations de PCDD/PCDF émises sont
 comprises entre 0,1 et 0,7 ng ET/m3.
@@ -2232,32 +2250,31 @@ solides provoque une augmentation des émissions de PCDD/PCDF. Il arrive que des
 ménages privés brûlent dans leur foyer domestique des ordures et des matériaux
 d’emballage, bien que cette pratique soit interdite dans certains pays. Compte tenu
 de l’augmentation des redevances d’élimination des ordures, il n’est pas surprenant
-que des ordures ménagères soient brûlées dans les installations de chauffage domestiques. La combustion de bois auquel on a ajouté des matériaux d’emballage peut
-entraîner une augmentation des émissions de PCDD/PCDF de 0,06 ng ET/m3 (bois
-seulement) à 8 ng ET/m3 (chiffres rapportés à 11 % de O2 en volume). Ces résultats
-ont été confirmés par des enquêtes menées dans plusieurs pays dans lesquels on a
-relevé jusqu’à 114 ng ET/m3 (pour 13 % d’oxygène en volume dans ce cas) dans les
-gaz résiduaires provenant des appareils de combustion domestiques brûlant des déchets.
-46. On peut réduire les émissions provenant des appareils de combustion domestiques en imposant l’emploi de combustibles de bonne qualité, à l’exclusion des résidus, des matières plastiques halogénées ou d’autres matériaux. Des programmes
-d’information à l’intention des acheteurs ou utilisateurs d’appareils de combustion
-domestiques peuvent être efficaces à cet égard.
-
-37
+que des ordures ménagères soient brûlées dans les installations de chauffage domes35
 
 0.814.325
 
 Protection de l'équilibre écologique
 
+tiques. La combustion de bois auquel on a ajouté des matériaux d’emballage peut
+entraîner une augmentation des émissions de PCDD/PCDF de 0,06 ng ET/m3 (bois
+seulement) à 8 ng ET/m3 (chiffres rapportés à 11 % de O2 en volume). Ces résultats
+ont été confirmés par des enquêtes menées dans plusieurs pays dans lesquels on a
+relevé jusqu’à 114 ng ET/m3 (pour 13 % d’oxygène en volume dans ce cas) dans les
+gaz résiduaires provenant des appareils de combustion domestiques brûlant des
+déchets.
+46. On peut réduire les émissions provenant des appareils de combustion domestiques en imposant l’emploi de combustibles de bonne qualité, à l’exclusion des résidus, des matières plastiques halogénées ou d’autres matériaux. Des programmes
+d’information à l’intention des acheteurs ou utilisateurs d’appareils de combustion
+domestiques peuvent être efficaces à cet égard.
+
 E. Installations de chauffage au bois (puissance <50 MW)
-47. D’après des mesures effectuées sur des installations de chauffage au bois, les gaz
-résiduaires peuvent contenir plus de 0,1 ng ET/m3 de PCDD/PCDF, particulièrement
-lorsque les conditions sont défavorables à une combustion complète ou que les
-substances brûlées ont une teneur en composés chlorés supérieure à celle du bois
+47. D’après des mesures effectuées sur des installations de chauffage au bois, les
+gaz résiduaires peuvent contenir plus de 0,1 ng ET/m3 de PCDD/PCDF, particulièrement lorsque les conditions sont défavorables à une combustion complète ou que
+les substances brûlées ont une teneur en composés chlorés supérieure à celle du bois
 non traité. La concentration totale de carbone dans les gaz résiduaires est un indicateur de la mauvaise qualité de la combustion. On a établi une corrélation entre les
 émissions de CO, la qualité de la combustion et les émissions de PCDD/PCDF. Le
 tableau 3 récapitule quelques valeurs de concentration et facteurs d’émission pour
 des installations de chauffe au bois.
-
 Concentrations et facteurs d’émission pour des installations
 de chauffage au bois
 Tableau 3
@@ -2304,15 +2321,19 @@ Charbon de bois
 48. La combustion des déchets de bois de construction (bois de démolition) sur des
 grilles roulantes émet des quantités élevées de PCDD/PCDF par rapport aux installations brûlant du bois naturel. Une mesure primaire pour réduire les émissions
 consiste donc à éviter l’utilisation de déchets de bois traité dans les foyers à bois. On
+
+36
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
 réservera ce combustible aux installations dotées de dispositifs appropriés
 d’épuration des gaz de combustion.
 
 V. Techniques de réduction des émissions de HAP
 A. Production de coke
 49. Durant la cokéfaction, des HAP sont libérés dans l’air ambiant, surtout:
-
-38
-
 a)
 
 au moment du chargement du four par la bouche d’enfournement;
@@ -2326,16 +2347,13 @@ c)
 
 lors du défournement et du refroidissement du coke.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
 50. La concentration de benzo(a)pyrène varie considérablement d’une source à
 l’autre dans une cokerie. Les plus fortes concentrations sont relevées au sommet de
 la batterie et au voisinage immédiat des portes.
 51. Les émissions de HAP provenant de la production de coke peuvent être réduites
 grâce à des améliorations techniques s’appliquant aux aciéries intégrées actuellement en exploitation. Cela pourrait impliquer de fermer et de remplacer les cokeries
-anciennes et de réduire de façon générale la production de coke, par exemple en recourant à l’injection de charbon de haute qualité lors de la production d’acier.
+anciennes et de réduire de façon générale la production de coke, par exemple en
+recourant à l’injection de charbon de haute qualité lors de la production d’acier.
 52. Une stratégie de réduction des émissions de HAP au niveau des cokeries devrait
 englober les mesures techniques ci-après:
 a)
@@ -2362,11 +2380,16 @@ c)
 
 les couvercles des colonnes montantes devraient être équipés de gardes
 d’eau afin d’éviter les émissions de gaz et de goudron; on fera en sorte que
-ces dispositifs fonctionnent correctement en veillant à un nettoyage périodique;
+37
 
+0.814.325
+
+Protection de l'équilibre écologique
+
+ces dispositifs fonctionnent correctement en veillant à un nettoyage périodique;
 d)
 
-les engins d’ouverture et de fermeture des portes du four devraient être équipés de systèmes de nettoyage des surfaces des joints sur les portes elles-mêmes et les cadres;
+les engins d’ouverture et de fermeture des portes du four devraient être équipés de systèmes de nettoyage des surfaces des joints sur les portes ellesmêmes et les cadres;
 
 e)
 
@@ -2377,11 +2400,6 @@ p. ex.);
 après chaque manipulation;
 – devraient être conçues de manière à permettre l’installation de systèmes
 d’extraction des particules reliés à un dispositif de dépoussiérage (à travers un barillet) durant les opérations de défournement;
-39
-
-0.814.325
-
-Protection de l'équilibre écologique
 
 f)
 
@@ -2415,35 +2433,44 @@ fours à coke horizontaux sans récupération des gaz à carreau de sole et une 
 de combustion reliant deux de ces fours. Dans ces deux fours, il est procédé alternativement au chargement et à la cokéfaction. La chambre de combustion est donc
 toujours approvisionnée en gaz de coke par l’un des deux fours. La combustion du
 gaz de coke dans la chambre fournit la chaleur nécessaire. La chambre de combustion est conçue de façon à assurer un temps de séjour suffisamment long (1 s environ) et une température (900°C min.) suffisamment élevée.
-54. On appliquera un programme efficace de surveillance des fuites en provenance
-des joints des portes de four, des colonnes montantes et des tampons des bouches
-d’enfournement. Il faudra pour cela rechercher les fuites, en prendre note et les réparer immédiatement, ainsi que prévoir un entretien périodique. On parviendra de cette
-manière à réduire sensiblement les émissions diffuses.
-55. La mise à niveau des fours à coke en service par un système de condensation des
-fumées provenant de toutes les sources, avec récupération de la chaleur, permet une
-réduction de 86 à plus de 90 % des émissions de HAP dans l’atmosphère (indépendamment du traitement des eaux résiduaires). Les dépenses d’investissement peuvent être amorties en cinq ans si l’on tient compte de l’énergie récupérée, de l’eau
-chaude produite, des gaz récupérés pour synthèse et des économies d’eau de refroidissement.
-56. En augmentant le volume des fours à coke, on diminue le nombre total de fours,
-les manœuvres d’ouverture de portes (nombre de défournements par jour) et le nombre de joints, et par conséquent les émissions de HAP. Parallèlement, on augmente
-40
+
+38
 
 Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
 
+54. On appliquera un programme efficace de surveillance des fuites en provenance
+des joints des portes de four, des colonnes montantes et des tampons des bouches
+d’enfournement. Il faudra pour cela rechercher les fuites, en prendre note et les réparer immédiatement, ainsi que prévoir un entretien périodique. On parviendra de cette
+manière à réduire sensiblement les émissions diffuses.
+55. La mise à niveau des fours à coke en service par un système de condensation
+des fumées provenant de toutes les sources, avec récupération de la chaleur, permet
+une réduction de 86 à plus de 90 % des émissions de HAP dans l’atmosphère (indépendamment du traitement des eaux résiduaires). Les dépenses d’investissement
+peuvent être amorties en cinq ans si l’on tient compte de l’énergie récupérée, de
+l’eau chaude produite, des gaz récupérés pour synthèse et des économies d’eau de
+refroidissement.
+56. En augmentant le volume des fours à coke, on diminue le nombre total de fours,
+les manœuvres d’ouverture de portes (nombre de défournements par jour) et le nombre de joints, et par conséquent les émissions de HAP. Parallèlement, on augmente
 la productivité grâce à une baisse des coûts d’exploitation et des dépenses de personnel.
-57. Les procédés de refroidissement du coke par voie sèche nécessitent des dépenses
-d’investissement plus élevées que les procédés par voie humide. Ce surcoût peut être
-compensé par une récupération de chaleur obtenue grâce au préchauffage du coke.
-Dans un dispositif combiné de refroidissement à sec du coke et de préchauffage du
-charbon, l’efficacité énergétique passe de 38 à 65 %. Le préchauffage active la productivité de 30 %, pourcentage qui peut même atteindre 40 % du fait que la cokéfaction est plus homogène.
+57. Les procédés de refroidissement du coke par voie sèche nécessitent des dépenses d’investissement plus élevées que les procédés par voie humide. Ce surcoût peut
+être compensé par une récupération de chaleur obtenue grâce au préchauffage du
+coke. Dans un dispositif combiné de refroidissement à sec du coke et de préchauffage du charbon, l’efficacité énergétique passe de 38 à 65 %. Le préchauffage active
+la productivité de 30 %, pourcentage qui peut même atteindre 40 % du fait que la
+cokéfaction est plus homogène.
 58. Toutes les cuves et installations de stockage et de traitement du goudron de
 houille et des produits apparentés doivent être équipées d’un système efficace de
 récupération et/ou de destruction des vapeurs. Les coûts d’exploitation des systèmes
 de destruction peuvent être réduits en mode postcombustion sans apport thermique
 extérieur si la concentration de composés carbonés dans les déchets est suffisamment élevée.
-59. Le tableau 4 récapitule les mesures possibles de réduction des émissions de HAP
-dans les cokeries.
+59. Le tableau 4 récapitule les mesures possibles de réduction des émissions de
+HAP dans les cokeries.
+
+39
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 Mesures possibles de réduction des émissions de HAP dans les cokeries
 Tableau 4
@@ -2476,7 +2503,24 @@ bouche.
 <5
 résiduaires provenant des opérations de
 défournement.
-– Extinction du coke par voie humide excluant toute production d’eaux résiduaires.
+– Extinction du coke par voie humide
+excluant toute production d’eaux
+résiduaires.
+Procédés d’extinction du coke à
+Aucune émisémissions réduites (par voie sèche,
+sion dans
+p. ex.).
+l’eau
+
+Recours accru aux fours à grand volume
+afin de réduire le nombre d’ouvertures
+et la surface des zones à étanchéifier.
+
+a
+
+40
+
+Considérable
 
 Inconvénients/
 observations
@@ -2500,26 +2544,8 @@ gaz pour synthèse et de
 l’économie d’eau
 de refroidissement.)
 
-41
-
-0.814.325
-
-Protection de l'équilibre écologique
-
-Mesures
-
-Niveau des émis- Coûts estimatifs
-sions
-(%)a
-
-Procédés d’extinction du coke à
-émissions réduites (par voie sèche,
-p. ex.).
-
-Aucune émis- Dépenses
-sion dans
+Dépenses
 d’investissement
-l’eau
 plus élevées que
 dans le cas du
 refroidissement
@@ -2529,7 +2555,7 @@ du coke et
 l’exploitation de
 la chaleur résiduelle permettront d’abaisser
 les coûts).
-Considérable Dépenses
+Dépenses
 Une mise à nid’investissement veau totale de
 supérieures
 l’installation ou
@@ -2539,17 +2565,12 @@ tallations classi- cokerie s’impose
 ques.
 le plus souvent.
 
-Recours accru aux fours à grand volume
-afin de réduire le nombre d’ouvertures
-et la surface des zones à étanchéifier.
-
-a
-
-Inconvénients/
-observations
-
 Emissions restantes par rapport aux émissions obtenues en l’absence de mesures
 de réduction.
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
 
 B. Production d’anodes
 60. Les émissions de HAP provenant de la production d’anodes seront traitées par
@@ -2575,13 +2596,6 @@ d)
 62. Les coûts d’exploitation en postcombustion peuvent être réduits si la concentration de composés carbonés dans les gaz résiduaires est suffisamment élevée pour
 l’autocombustion. Le tableau 5 récapitule les mesures possibles de réduction des
 émissions de HAP liées à la production d’anodes.
-
-42
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
 Mesures possibles de réduction des émissions de HAP provenant
 de la production d’anodes
 Tableau 5
@@ -2602,13 +2616,32 @@ aux bouches d’enfournement;
 – Evacuation des gaz de remplissage suivie d’un traitement de
 ces gaz par leur acheminement
 soit dans le four contigu, soit
-dans un barillet puis dans un incinérateur et un dispositif de
+dans un barillet puis dans un
+incinérateur et un dispositif de
 dépoussiérage au sol;
 – Refroidissement des fours à
 coke;
 – Evacuation et extraction des
 émissions particulaires
 provenant du coke.
+
+Inconvénients/
+observations
+
+Elevés
+
+41
+
+0.814.325
+
+Mesures
+
+Protection de l'équilibre écologique
+
+Niveau des émis- Coûts estimatifs
+sions
+(%)a
+
 Techniques éprouvées de produc- 40–50
 tion d’anodes aux Pays-Bas:
 – Four de type nouveau équipé
@@ -2628,8 +2661,6 @@ a
 
 Inconvénients/
 observations
-
-Elevés
 
 Appliquées aux Pays-Bas
 en 1990. L’épuration au
@@ -2655,12 +2686,6 @@ résiduaires est élevée.
 Emissions restantes par rapport aux émissions obtenues en l’absence de mesures
 de réduction.
 
-43
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 C. Industrie de l’aluminium
 63. L’aluminium est le produit de l’électrolyse de l’alumine (Al2O3) dans des cuves
 (cellules) montées en série. Selon le type de l’anode, on a affaire à des cuves à anodes précuites ou à des cuves Soederberg.
@@ -2671,7 +2696,14 @@ d’émission de 0,015 kg de benzo(a)pyrène/tonne d’aluminium. Le remplacemen
 anodes Soederberg par des anodes précuites, qui suppose cependant une refonte
 majeure des installations actuelles, permettrait d’éliminer quasi totalement les émissions de HAP. Toutefois, les dépenses d’investissement liées à une telle intervention
 sont très élevées.
-66. Le tableau 6 récapitule les mesures qui peuvent être prises pour réduire les émissions de HAP provenant de la production d’aluminium.
+66. Le tableau 6 récapitule les mesures qui peuvent être prises pour réduire les
+émissions de HAP provenant de la production d’aluminium.
+
+42
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
 
 Mesures possibles de réduction des émissions de HAP provenant
 de la production d’aluminium selon le procédé Soederberg
@@ -2699,7 +2731,23 @@ totalité du bassin permettant une
 collecte efficace des polluants
 atmosphériques.
 
-44
+Cuve Soederberg à goujons
+verticaux avec dispositifs de collecte des gaz résiduaires.
+
+> 10
+
+Technologie Sumitomo (briquettes
+anodes pour le procédé VSS).
+Epuration des gaz:
+– Filtres à goudron électrostatiques;
+– Combinaison de filtres à
+2–5
+goudron électrostatiques
+>1
+traditionnels et de dispositifs
+électriques de nettoyage des gaz
+par voie humide;
+– Postcombustion thermique.
 
 Coûts estimatifs
 
@@ -2723,24 +2771,6 @@ sont des éléments essentiels de la lutte contre les
 effet être à l’origine
 d’importantes émissions
 diffuses.
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
-Mesures
-
-Niveau
-des émissions
-(%)a
-
-Coûts estimatifs
-
-Cuve Soederberg à goujons
-verticaux avec dispositifs de collecte des gaz résiduaires.
-
-> 10
-
 Mise à niveau Emissions diffuses lors
 de la technique de l’alimentation, de la
 Soederberg par rupture de la croûte et du
@@ -2754,18 +2784,27 @@ d’alimentation:
 E.U. par four.
 Faibles à moyens
 
-Technologie Sumitomo (briquettes
-anodes pour le procédé VSS).
-Epuration des gaz:
-– Filtres à goudron électrostatiques;
-– Combinaison de filtres à
-2–5
-goudron électrostatiques
->1
-traditionnels et de dispositifs
-électriques de nettoyage des gaz
-par voie humide;
-– Postcombustion thermique.
+Faibles
+Moyens
+
+Fréquence des étincelles
+et arcs électriques. Le
+nettoyage des gaz par voie
+humide produit des eaux
+résiduaires.
+
+43
+
+0.814.325
+
+Mesures
+
+Protection de l'équilibre écologique
+
+Niveau
+des émissions
+(%)a
+
 Utilisation de brai avec point de Elevé
 fusion élevé (installations
 HSS+VSS).
@@ -2773,16 +2812,9 @@ Epuration par voie sèche dans les
 installations HSS+VSS en service.
 a
 
-Faibles
-Moyens
+Coûts estimatifs
 
 Inconvénients/observations
-
-Fréquence des étincelles
-et arcs électriques. Le
-nettoyage des gaz par voie
-humide produit des eaux
-résiduaires.
 
 Faibles–moyens
 Moyens–élevés
@@ -2794,34 +2826,34 @@ D. Combustion dans les foyers domestiques
 67. Les poêles et les foyers ouverts peuvent émettre des HAP, surtout lorsque l’on
 utilise du bois ou du charbon. Les ménages pourraient donc être une source importante d’émissions de HAP en raison des combustibles solides qu’ils brûlent dans les
 cheminées et les petits appareils de chauffe. Les poêles brûlant du charbon émettent
-moins de HAP que ceux marchant au bois, car le charbon est de qualité plus régulière et brûle à des températures plus élevées. C’est d’ailleurs la solution la plus répandue dans certains pays.
-68. Il convient de signaler en outre qu’en optimisant les caractéristiques de fonctionnement des dispositifs de combustion (la vitesse de combustion, p. ex.), il est possible de réduire considérablement les émissions de HAP. Cette optimisation inclut la
-conception de la chambre de combustion ainsi que l’apport d’air. Il existe plusieurs
-techniques permettant d’améliorer les conditions de combustion et de réduire les
-émissions, qui donnent des résultats assez différents en matière d’émissions. Avec
-une chaudière moderne à bois équipée d’une cuve à eau de récupération, qui représente la meilleure technique disponible, les émissions sont réduites de plus de 90 %
-45
-
-0.814.325
-
-Protection de l'équilibre écologique
-
-par rapport à une chaudière ancienne non équipée d’une telle cuve. Une chaudière
-moderne comprend trois zones différentes: un foyer pour la gazéification du bois,
-une chambre de combustion du gaz garnie de matériaux céramiques ou autres, qui
-permet d’atteindre des températures de l’ordre de 1000°C, et une zone de convection. Cette dernière, où l’eau absorbe la chaleur des gaz, devrait être suffisamment
-longue et efficace pour que la température des fumées soit ramenée de 1000°C à
-250°C, voire moins. Il existe aussi d’autres techniques permettant de rééquiper les
-chaudières anciennes, notamment l’installation de cuves à eau de récupération, de
-garnissages céramiques ou de brûleurs de boulettes.
+moins de HAP que ceux marchant au bois, car le charbon est de qualité plus régulière et brûle à des températures plus élevées. C’est d’ailleurs la solution la plus
+répandue dans certains pays.
+68. Il convient de signaler en outre qu’en optimisant les caractéristiques de fonctionnement des dispositifs de combustion (la vitesse de combustion, p. ex.), il est
+possible de réduire considérablement les émissions de HAP. Cette optimisation
+inclut la conception de la chambre de combustion ainsi que l’apport d’air. Il existe
+plusieurs techniques permettant d’améliorer les conditions de combustion et de
+réduire les émissions, qui donnent des résultats assez différents en matière
+d’émissions. Avec une chaudière moderne à bois équipée d’une cuve à eau de récupération, qui représente la meilleure technique disponible, les émissions sont réduites de plus de 90 % par rapport à une chaudière ancienne non équipée d’une telle
+cuve. Une chaudière moderne comprend trois zones différentes: un foyer pour la
+gazéification du bois, une chambre de combustion du gaz garnie de matériaux céramiques ou autres, qui permet d’atteindre des températures de l’ordre de 1000°C, et
+une zone de convection. Cette dernière, où l’eau absorbe la chaleur des gaz, devrait
+être suffisamment longue et efficace pour que la température des fumées soit ramenée de 1000°C à 250°C, voire moins. Il existe aussi d’autres techniques permettant
+de rééquiper les chaudières anciennes, notamment l’installation de cuves à eau de
+récupération, de garnissages céramiques ou de brûleurs de boulettes.
 69. En optimisant la vitesse de combustion, on abaisse les émissions de monoxyde
 de carbone, d’hydrocarbures totaux et d’hydrocarbures aromatiques polycycliques.
 D’autre part, les limites fixées (par les règlements d’agrément par type) aux émissions de monoxyde de carbone et d’hydrocarbures totaux influent aussi sur les émissions de HAP. Lorsque les émissions de CO et d’hydrocarbures totaux sont faibles,
 celles de HAP le sont aussi. Comme la mesure des HAP est beaucoup plus coûteuse
 que celle du monoxyde de carbone, il est beaucoup plus économique de fixer des
-limites aux émissions de ce gaz, ainsi que des hydrocarbures totaux. Un projet de
-norme pour les chaudières à charbon ou à bois d’une puissance maximale de 300
-kW est à l’étude au Comité européen de normalisation (CEN) (voir le tableau 7).
+limites aux émissions de ce gaz, ainsi que des hydrocarbures totaux. rojet de norme
+44
+
+0.814.325
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+pour les chaudières à charbon ou à bois d’une puissance maximale de 300 kW est à
+l’étude au Comité européen de normalisation (CEN) (voir le tableau 7).
 
 Projets de normes CEN en 1997
 Tableau 7
@@ -2979,17 +3011,12 @@ Note: Niveaux des émissions en mg/m3 pour 10 % de O2.
 au bois par les mesures suivantes:
 a)
 
-46
-
 dans le cas des appareils déjà en service, par des programmes d’information
 et de sensibilisation concernant la nécessité d’utiliser correctement le poêle,
-de ne brûler que du bois non traité, convenablement préparé et séché de manière à réduire la teneur en eau;
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+de ne brûler que du bois non traité, convenablement préparé et séché de
+manière à réduire la teneur en eau;
 
 b)
-
-0.814.325
 
 dans le cas des appareils nouveaux, par l’application de normes relatives aux
 produits telles que le projet de norme CEN (et les normes de produits équivalentes en vigueur au Canada et aux Etats-Unis).
@@ -2999,6 +3026,12 @@ HAP, à savoir le développement des installations centrales desservant les mén
 les mesures permettant une économie d’énergie telles qu’une meilleure isolation
 thermique.
 72. Des renseignements sur les mesures possibles sont récapitulés au tableau 8.
+
+45
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 Mesures possibles de réduction des émissions de HAP provenant
 de la combustion dans les foyers domestiques
@@ -3062,12 +3095,6 @@ a
 Emissions restantes par rapport aux émissions obtenues en l’absence de mesures
 de réduction.
 
-47
-
-0.814.325
-
-Protection de l'équilibre écologique
-
 E. Installations de préservation du bois
 73. Le bois préservé avec des produits à base de goudron de houille contenant des
 HAP peut être une source importante d’émissions de HAP dans l’atmosphère. Les
@@ -3079,6 +3106,12 @@ goudron de houille contenant des HAP qui sont utilisés pour protéger le bois
 d’œuvre contre les agressions biologiques.
 75. Il est possible de réduire les émissions de HAP provenant d’installations de préservation et d’installations de stockage du bois en utilisant plusieurs méthodes qui
 peuvent être soit appliquées séparément, soit combinées, par exemple:
+46
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+
+0.814.325
+
 a)
 
 bonnes conditions de stockage afin de prévenir la pollution du sol et des
@@ -3108,28 +3141,29 @@ sont des POP:
 – éventuellement en recourant à de la créosote modifiée qui est une fraction de distillation dont le point d’ébullition est situé entre 270 et 355°C
 et qui réduit tant les émissions des HAP plus volatils que celles des
 HAP plus lourds et plus toxiques;
-– en déconseillant l’emploi de carbonyle, ce qui permettrait aussi de réduire les émissions de HAP;
+– en déconseillant l’emploi de carbonyle, ce qui permettrait aussi de
+réduire les émissions de HAP;
 
 e)
 
-évaluation puis utilisation, selon qu’il convient, de solutions de remplacement, comme celles qui sont indiquées au tableau 9 et qui réduisent au minimum la dépendance à l’égard de produits à base de HAP.
+évaluation puis utilisation, selon qu’il convient, de solutions de remplacement, comme celles qui sont indiquées au tableau 9 et qui réduisent au
+minimum la dépendance à l’égard de produits à base de HAP.
 
 76. Le brûlage du bois imprégné donne lieu à des émissions de HAP et d’autres
 substances nocives. Si brûlage il y a, il devrait être effectué dans des installations
 disposant de techniques antipollution adéquates
-
-48
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
-
-0.814.325
-
 Solutions possibles pour remplacer les méthodes de préservation du bois faisant
 appel à des produits à base de HAP
 Tableau 9
 Mesures
 
 Inconvénients
+
+47
+
+0.814.325
+
+Protection de l'équilibre écologique
 
 Utilisation de matériaux de construction de Autres problèmes écologiques à
 étudier:
@@ -3152,12 +3186,11 @@ du bois ne comportant pas d’imprégnation à
 l’aide de produits à base de HAP sont à
 l’étude.
 
-49
+48
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-Protection de l'équilibre écologique
-
 Annexe VI
 
 Délais d’application des valeurs limites et des meilleures
@@ -3165,9 +3198,6 @@ techniques disponibles aux sources fixes nouvelles et
 aux sources fixes existantes
 Les délais d’application des valeurs limites et des meilleures techniques disponibles
 sont les suivants:
-
-50
-
 a)
 
 pour les sources fixes nouvelles: deux ans après la date d’entrée en vigueur
@@ -3177,12 +3207,14 @@ b)
 
 pour les sources fixes existantes: huit ans après la date d’entrée en vigueur
 du présent Protocole. Au besoin, ce délai pourra être prolongé pour des
-sources fixes particulières existantes conformément au délai
-d’amortissement prévu à cet égard par la législation nationale.
+sources fixes particulières existantes conformément au délai d’amortissement prévu à cet égard par la législation nationale.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+49
 
 0.814.325
+
+Protection de l'équilibre écologique
+
 Annexe VII
 
 Mesures recommandées pour réduire les émissions de polluants
@@ -3255,16 +3287,16 @@ P ≥ 130
 
 *
 
+50
+
 «Prescriptions uniformes relatives à l’homologation des moteurs à allumage par
 compression destinés aux tracteurs agricoles et forestiers en ce qui concerne les émissions
 de polluants provenant du moteur.» Le Règlement est entré en vigueur le 15 déc. 1995 et
 son amendement le 5 mars 1997.
 
-51
-
 0.814.325
 
-Protection de l'équilibre écologique
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 Phase 2
 Puissance nette (P) (kW)
@@ -3342,7 +3374,8 @@ Valeur indicative.
 
 II. Restriction de l’utilisation des fixateurs et additifs halogènes
 dans les carburants et lubrifiants
-6. Dans certains pays, on utilise le dibromo-1,2 méthane en combinaison avec le dichloro-1,2 méthane comme fixateur dans l’essence au plomb. En outre, il se forme
+6. Dans certains pays, on utilise le dibromo-1,2 méthane en combinaison avec le
+dichloro-1,2 méthane comme fixateur dans l’essence au plomb. En outre, il se forme
 des PCDD/PCDF lors de la combustion dans le moteur. L’installation de convertisseurs catalytiques trifonctionnels sur les véhicules nécessite l’utilisation de carburant
 sans plomb. L’addition de fixateurs ou d’autres composés halogénés dans l’essence
 et les autres carburants ainsi que dans les lubrifiants devrait donc être évitée autant
@@ -3350,11 +3383,11 @@ que possible.
 7. Le tableau 1 récapitule les mesures possibles de réduction des émissions de
 PCDD/PCDF dans les gaz d’échappement des véhicules automobiles routiers.
 
-52
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+51
 
 0.814.325
+
+Protection de l'équilibre écologique
 
 Mesures possibles de réduction des émissions de PCDD/PCDF
 dans les gaz d’échappement des véhicules automobiles routiers
@@ -3391,20 +3424,20 @@ transformés en PCDD/PCDF lors de la combustion, puis rejetés avec les gaz
 d’échappement.
 
 B. Inspection et entretien
-10. Dans le cas des sources mobiles à moteur diesel, l’efficacité des mesures de lutte
-contre les émissions de HAP peut être assurée au moyen de programmes de contrôle
-périodique des émissions de particules ou de mesure de l’opacité à l’accélération au
-point mort, ou par des méthodes équivalentes.
+10. Dans le cas des sources mobiles à moteur diesel, l’efficacité des mesures de
+lutte contre les émissions de HAP peut être assurée au moyen de programmes de
+contrôle périodique des émissions de particules ou de mesure de l’opacité à
+l’accélération au point mort, ou par des méthodes équivalentes.
 11. Dans le cas des sources mobiles à moteur à essence, l’efficacité des mesures de
 lutte contre les émissions de HAP (outre les rejets d’autres composants dans les gaz
 d’échappement) peut être assurée au moyen de programmes de contrôle périodique
 du système d’alimentation et du fonctionnement du convertisseur catalytique.
 
-53
+52
+
+Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
 
 0.814.325
-
-Protection de l'équilibre écologique
 
 C. Techniques de lutte contre les émissions de HAP des véhicules
 automobiles à moteur diesel ou à moteur à essence
@@ -3418,7 +3451,8 @@ dispositifs antiémissions des véhicules en circulation peut être assuré par 
 13. Les mesures de lutte contre les émissions de HAP ci-après sont importantes:
 a)
 
-spécifications de la qualité des carburants et modification des moteurs de façon à empêcher la formation d’émissions (mesures primaires);
+spécifications de la qualité des carburants et modification des moteurs de
+façon à empêcher la formation d’émissions (mesures primaires);
 
 b)
 
@@ -3431,8 +3465,9 @@ avantageuse: une plus faible teneur en soufre réduit les émissions de particul
 accroît l’efficacité des catalyseurs à oxydation simple, et la réduction des composés
 di- et tri-aromatiques entraîne une réduction de la formation et de l’émission de
 HAP.
-15. Pour réduire les émissions, une mesure primaire consiste à modifier le moteur de
-façon à obtenir une combustion plus complète. De nombreuses solutions sont appliquées actuellement. De façon générale, la composition des gaz d’échappement
+15. Pour réduire les émissions, une mesure primaire consiste à modifier le moteur
+de façon à obtenir une combustion plus complète. De nombreuses solutions sont
+appliquées actuellement. De façon générale, la composition des gaz d’échappement
 change selon la conception de la chambre de combustion et la pression d’injection.
 Sur la plupart des moteurs diesel, la régulation se fait actuellement par des moyens
 mécaniques, mais les nouveaux moteurs sont de plus en plus souvent équipés de
@@ -3440,20 +3475,20 @@ systèmes de régulation électronique informatisée offrant de meilleures possi
 pour lutter contre les émissions. L’utilisation combinée de la turbocompression et du
 refroidissement intermédiaire des gaz d’échappement est une autre solution, qui
 permet de réduire les émissions de NOx, d’économiser du carburant et d’accroître la
-puissance du moteur. Aussi bien pour les grosses que les petites cylindrées, le réglage par accord du collecteur d’admission offre également des possibilités intéressantes.
+puissance du moteur. Aussi bien pour les grosses que les petites cylindrées, le
+réglage par accord du collecteur d’admission offre également des possibilités intéressantes.
 16. Des mesures s’appliquant au lubrifiant sont importantes pour réduire les émissions de matières particulaires (MP), dans la mesure où 10 à 50 % de ces dernières
 proviennent des huiles moteur. On peut réduire la consommation d’huile par une
 intervention au niveau des normes de fabrication des moteurs et une amélioration
 des joints.
-
-54
-
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+17. Les mesures secondaires de lutte contre les émissions consistent à ajouter des
+dispositifs de traitement des gaz d’échappement. L’utilisation d’un catalyseur à oxydation simple, associé à un filtre à particules, a fait ses preuves contre les émissions
+53
 
 0.814.325
 
-17. Les mesures secondaires de lutte contre les émissions consistent à ajouter des
-dispositifs de traitement des gaz d’échappement. L’utilisation d’un catalyseur à oxydation simple, associé à un filtre à particules, a fait ses preuves contre les émissions
+Protection de l'équilibre écologique
+
 de HAP des moteurs diesel, et un piège à particules à oxydation est à l’essai. Placé
 dans le circuit d’échappement, ce dispositif retient les particules; une régénération
 par brûlage des MP collectées est possible dans une certaine mesure, par un système
@@ -3462,10 +3497,11 @@ b) Moteurs à essence
 18. La réduction des émissions de HAP par les moteurs à essence se fait essentiellement au moyen du convertisseur catalytique trifonctionnel qui réduit les émissions
 d’hydrocarbures de façon générale.
 19. Une amélioration des caractéristiques de démarrage à froid permet de réduire les
-émissions de substances organiques en général, et de HAP en particulier (ex. de mesures: catalysateurs de démarrage, réchauffage des catalysateurs et amélioration de
-la vaporisation et de la pulvérisation du carburant).
-20. Le tableau 2 récapitule les mesures possibles de réduction des émissions de HAP
-dans les gaz d’échappement des véhicules automobiles routiers.
+émissions de substances organiques en général, et de HAP en particulier (ex. de
+mesures: catalysateurs de démarrage, réchauffage des catalysateurs et amélioration
+de la vaporisation et de la pulvérisation du carburant).
+20. Le tableau 2 récapitule les mesures possibles de réduction des émissions de
+HAP dans les gaz d’échappement des véhicules automobiles routiers.
 Mesures possibles de réduction des émissions de HAP dans les gaz
 d’échappement des véhicules automobiles routiers
 Tableau 2
@@ -3493,20 +3529,12 @@ Modification du carburant essence:
 – Réduction des composés aromatiques,
 – Réduction de la teneur en soufre.
 Moteurs diesel:
-20–70
 – Catalysateur à oxydation simple,
+20–70
 – Piège à oxydation/filtre à particules.
 Modification du carburant diesel:
 – Diminution de la teneur en soufre afin de
 réduire les émissions de particules.
-
-Existence d’une
-capacité de raffinage.
-
-55
-
-0.814.325
-
 Amélioration de la conception des moteurs
 diesel:
 – Système de régulation électronique,
@@ -3516,9 +3544,10 @@ haute pression,
 intermédiaire,
 – Recyclage des gaz d’échappement.
 
-56
+54
 
-Protection de l'équilibre écologique
+Existence d’une
+capacité de raffinage.
 
 Ces techniques
 existent.
@@ -3572,13 +3601,13 @@ total des émissions de HAP (tels qu’ils sont définis à l’annexe III)
 11
 12
 
-57
+55
 
 0.814.325
 
 Protection de l'équilibre écologique
 
-Champ d’application le 8 juillet 2005
+Champ d'application le 5 décembre 20077
 Etats parties
 
 Ratification
@@ -3586,37 +3615,45 @@ Adhésion (A)
 
 Allemagne
 Autriche*
+Belgique
 Bulgarie
 Canada
 Chypre
 Communauté européenne
 (CE/UE/CEE)
+Croatie
 Danemark
 Estonie*
 Finlande*
 France
 Hongrie
 Islande
+Italie
 Lettonie
 Liechtenstein*
+Lituanie
 Luxembourg*
 Moldova
 Norvège*
-Pays-Bas
+Pays-Basa
 République tchèque
 Roumanie*
+Royaume-Uni
 Slovaquie*
+Slovénie
 Suède
 Suisse
 
 25 avril
 27 août
+25 mai
 5 décembre
 18 décembre
 2 septembre
 
 2002
 2002
+2006
 2001
 1998
 2004
@@ -3625,6 +3662,8 @@ Suisse
 2003
 23 octobre
 2003
+23 août
+2006
 23 octobre
 2003
 23 octobre
@@ -3632,84 +3671,108 @@ Suisse
 1er décembre 2004
 
 30 avril
+6 septembre
 6 juillet
 11 mai
 3 septembre
 25 juillet
 7 janvier
 29 mai
+20 juin
 28 octobre
 23 décembre
+16 juin
 1er mai
 1er octobre
 16 décembre
 23 juin
 6 août
 5 septembre
+2 septembre
 30 décembre
+15 novembre
 19 janvier
 14 novembre
 
 2004
+2007
 2001
 2005 A
 2002
 2003
 2004
 2003
+2006
 2004
 2003
+2006
 2000
 2002
 1999
 2000
 2002
 2003
+2005
 2002
+2005
 2000
 2000
 
 29 juillet
+5 décembre
 23 octobre
 9 août
 23 octobre
 23 octobre
 6 avril
 23 octobre
+18 septembre
 26 janvier
 22 mars
+14 septembre
 23 octobre
 23 octobre
 23 octobre
 23 octobre
 23 octobre
 23 octobre
+1er décembre
 23 octobre
+13 février
 23 octobre
 23 octobre
 
 *
 
-58
+a
+
+7
+
+56
 
 Entrée en vigueur
 
 2004
+2007
 2003
 2005
 2003
 2003
 2004
 2003
+2006
 2005
 2004
+2006
 2003
 2003
 2003
 2003
 2003
 2003
+2005
 2003
+2006
 2003
 2003
 
@@ -3718,3 +3781,7 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
