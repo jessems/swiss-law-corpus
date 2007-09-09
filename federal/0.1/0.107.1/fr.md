@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2006-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20061031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20061031-fr-pdf-a.pdf"
+version: "2007-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20070910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20070910-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 20 février 2007)
+(Etat le 10 septembre 2007)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -71,8 +71,8 @@ se félicitant de l’adoption par consensus, en juin 1999, de la Convention no 
 formes de travail des enfants et l’action immédiate en vue de leur élimination4, qui
 interdit l’enrôlement forcé ou obligatoire des enfants en vue de leur utilisation dans
 des conflits armés,
-condamnant avec une profonde inquiétude l’enrôlement, l’entraînement et
-l’utilisation – en deçà et au-delà des frontières nationales – d’enfants dans les hostilités par des groupes armés distincts des forces armées d’un Etat, et reconnaissant la
+condamnant avec une profonde inquiétude l’enrôlement, l’entraînement et l’utilisation – en deçà et au-delà des frontières nationales – d’enfants dans les hostilités
+par des groupes armés distincts des forces armées d’un Etat, et reconnaissant la
 responsabilité des personnes qui recrutent, forment et utilisent des enfants à cet
 égard,
 rappelant l’obligation pour toute partie à un conflit armé de se conformer aux dispositions du droit international humanitaire,
@@ -163,8 +163,9 @@ Art. 4
 1. Les groupes armés qui sont distincts des forces armées d’un Etat ne devraient en
 aucune circonstance enrôler ni utiliser dans les hostilités des personnes âgées de
 moins de 18 ans.
-2. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour empêcher l’enrôlement et l’utilisation de ces personnes, notamment les mesures d’ordre
-juridique nécessaires pour interdire et sanctionner pénalement ces pratiques.
+2. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour
+empêcher l’enrôlement et l’utilisation de ces personnes, notamment les mesures
+d’ordre juridique nécessaires pour interdire et sanctionner pénalement ces pratiques.
 3. L’application du présent article du Protocole est sans effet sur le statut juridique
 de toute partie à un conflit armé.
 Art. 5
@@ -179,11 +180,15 @@ présent Protocole dans les limites de sa compétence.
 3. Les Etats Parties prennent toutes les mesures possibles dans la pratique pour
 veiller à ce que les personnes relevant de leur compétence qui sont enrôlées ou utilisées dans des hostilités en violation du présent Protocole soient démobilisées ou de
 quelque autre manière libérées des obligations militaires. Si nécessaire, les Etats
-Parties accordent à ces personnes toute l’assistance appropriée en vue de leur réadaptation physique et psychologique et de leur réinsertion sociale.
+Parties accordent à ces personnes toute l’assistance appropriée en vue de leur
+réadaptation physique et psychologique et de leur réinsertion sociale.
 Art. 7
 1. Les Etats Parties coopèrent à l’application du présent Protocole, notamment pour
-la prévention de toute activité contraire à ce dernier et pour la réadaptation et la réinsertion sociale des personnes qui sont victimes d’actes contraires au présent Protocole, y compris par une coopération technique et une assistance financière. Cette
-assistance et cette coopération se feront en consultation avec les Etats Parties concernés et les organisations internationales compétentes.
+la prévention de toute activité contraire à ce dernier et pour la réadaptation et la
+réinsertion sociale des personnes qui sont victimes d’actes contraires au présent
+Protocole, y compris par une coopération technique et une assistance financière.
+Cette assistance et cette coopération se feront en consultation avec les Etats Parties
+concernés et les organisations internationales compétentes.
 
 4
 
@@ -245,7 +250,8 @@ s’ils sont favorables à la convocation d’une conférence des Etats Parties 
 l’examen de la proposition et de sa mise aux voix. Si, dans les quatre mois qui suivent la date de cette communication, un tiers au moins des Etats Parties se prononcent en faveur de la convocation d’une telle conférence, le Secrétaire général convoque la Conférence sous les auspices de l’Organisation des Nations Unies. Tout
 amendement adopté par la majorité des Etats Parties présents et votants à la conférence est soumis à l’Assemblée générale pour approbation.
 2. Tout amendement adopté conformément aux dispositions du par. 1 du présent
-article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des Nations Unies et accepté par une majorité des deux tiers des Etats Parties.
+article entre en vigueur lorsqu’il a été approuvé par l’Assemblée générale des
+Nations Unies et accepté par une majorité des deux tiers des Etats Parties.
 3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats
 Parties qui l’ont accepté, les autres Etats Parties demeurant liés par les dispositions
 du présent Protocole et par tous amendements antérieurs acceptés par eux.
@@ -264,7 +270,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d'application le 3 février 20076
+Champ d’application le 10 septembre 20076
 Etats parties
 
 Ratification
@@ -289,6 +295,7 @@ Bosnie et Herzégovine*
 Botswana*
 Brésil*
 Bulgarie*
+Burkina Faso*
 Cambodge*
 Canada*
 Cap-Vert*
@@ -298,17 +305,14 @@ Congo (Kinshasa)*
 Corée (Sud)*
 Costa Rica*
 Croatie*
+Cuba*
 Danemark*
 Groenland
 Iles Féroé
 Dominique*
+Egypte*
 El Salvador*
 Equateur*
-Erythrée*
-Espagne* **
-Etats-Unis*
-Finlande* **
-France*
 
 24 septembre
 13 décembre
@@ -329,6 +333,7 @@ France*
 4 octobre
 27 janvier
 12 février
+6 juillet
 16 juillet
 7 juillet
 10 mai
@@ -338,17 +343,14 @@ France*
 24 septembre
 24 janvier
 13 mai
+9 février
 27 août
 23 octobre
 23 octobre
 20 septembre
+6 février
 18 avril
 7 juin
-16 février
-8 mars
-23 décembre
-10 avril
-5 février
 
 6
 
@@ -373,6 +375,7 @@ Entrée en vigueur
 2004
 2004
 2002
+2007
 2004
 2000
 2002 A
@@ -382,17 +385,14 @@ Entrée en vigueur
 2004
 2003
 2002
+2007
 2002
 2004
 2004
 2002 A
+2007 A
 2002
 2004
-2005 A
-2002
-2002
-2002
-2003
 
 24 octobre
 13 janvier
@@ -413,6 +413,7 @@ Entrée en vigueur
 4 novembre
 26 février
 12 mars
+5 août
 16 août
 12 février
 10 juin
@@ -422,17 +423,14 @@ Entrée en vigueur
 24 octobre
 24 février
 13 juin
+9 mars
 27 septembre
 23 novembre
 23 novembre
 20 octobre
+6 mars
 18 mai
 7 juillet
-16 mars
-8 avril
-23 janvier
-10 mai
-5 mars
 
 2003
 2005
@@ -453,6 +451,7 @@ Entrée en vigueur
 2004
 2004
 2002
+2007
 2004
 2002
 2002
@@ -462,17 +461,14 @@ Entrée en vigueur
 2004
 2003
 2002
+2007
 2002
 2004
 2004
 2002
+2007
 2002
 2004
-2005
-2002
-2003
-2002
-2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
@@ -488,6 +484,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Erythrée*
+Espagne* **
+Etats-Unis*
+Finlande* **
+France*
 Grèce*
 Guatemala*
 Honduras*
@@ -498,6 +499,7 @@ Israël*
 Italie*
 Jamaïque*
 Japon*
+Jordanie*
 Kazakhstan*
 Kenya*
 Kirghizistan*
@@ -519,21 +521,17 @@ Mexique*
 Moldova*
 Monaco*
 Mongolie*
+Monténégro*
 Mozambique*
 Namibie*
 Népal*
 Nicaragua*
-Norvège* **
-Nouvelle-Zélande* b
-Oman*
-Ouganda*
-Panama*
-Paraguay*
-Pérou*
-Philippines*
-Pologne* **
-Portugal*
 
+16 février
+8 mars
+23 décembre
+10 avril
+5 février
 22 octobre
 9 mai
 14 août
@@ -544,6 +542,7 @@ Portugal*
 9 mai
 9 mai
 2 août
+23 mai
 10 avril
 28 janvier
 13 août
@@ -565,25 +564,21 @@ Portugal*
 7 avril
 13 novembre
 6 octobre
+2 mai
 19 octobre
 16 avril
 3 janvier
 17 mars
-23 septembre
-12 novembre
-17 septembre
-6 mai
-8 août
-27 septembre
-8 mai
-26 août
-7 avril
-19 août
 
 8
 
 Entrée en vigueur
 
+2005 A
+2002
+2002
+2002
+2003
 2003
 2002
 2002 A
@@ -594,6 +589,7 @@ Entrée en vigueur
 2002
 2002
 2004
+2007
 2003
 2002
 2003 A
@@ -615,21 +611,17 @@ Entrée en vigueur
 2004
 2001
 2004
+2007 S
 2004 A
 2002
 2007
 2005 A
-2003
-2001
-2004 A
-2002 A
-2001
-2002
-2002
-2003
-2005
-2003
 
+16 mars
+8 avril
+23 janvier
+10 mai
+5 mars
 22 novembre
 9 juin
 14 septembre
@@ -640,6 +632,7 @@ Entrée en vigueur
 9 juin
 9 juin
 2 septembre
+23 juin
 10 mai
 12 février
 13 septembre
@@ -661,21 +654,17 @@ Entrée en vigueur
 7 mai
 12 février
 6 novembre
+3 juin
 19 novembre
 16 mai
 3 février
 17 avril
-23 octobre
-12 février
-17 octobre
-6 juin
-12 février
-27 octobre
-8 juin
-26 septembre
-7 mai
-19 septembre
 
+2005
+2002
+2003
+2002
+2003
 2003
 2002
 2002
@@ -686,6 +675,7 @@ Entrée en vigueur
 2002
 2002
 2004
+2007
 2003
 2002
 2003
@@ -707,20 +697,11 @@ Entrée en vigueur
 2004
 2002
 2004
+2007
 2004
 2002
 2007
 2005
-2003
-2002
-2004
-2002
-2002
-2002
-2002
-2003
-2005
-2003
 
 0.107.1
 
@@ -731,6 +712,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Norvège* **
+Nouvelle-Zélande* b
+Oman*
+Ouganda*
+Panama*
+Paraguay*
+Pérou*
+Philippines*
+Pologne* **
+Portugal*
 Qatar*
 République tchèque*
 Roumanie*
@@ -759,8 +750,17 @@ Turquie*
 Ukraine*
 Uruguay*
 Venezuela*
-Vietnam*
 
+23 septembre
+12 novembre
+17 septembre
+6 mai
+8 août
+27 septembre
+8 mai
+26 août
+7 avril
+19 août
 25 juillet
 30 novembre
 10 novembre
@@ -789,10 +789,19 @@ Vietnam*
 11 juillet
 9 septembre
 23 septembre
-20 décembre
 
 Entrée en vigueur
 
+2003
+2001
+2004 A
+2002 A
+2001
+2002
+2002
+2003
+2005
+2003
 2002 A
 2001
 2001
@@ -821,8 +830,17 @@ Entrée en vigueur
 2005
 2003
 2003
-2001
 
+23 octobre
+12 février
+17 octobre
+6 juin
+12 février
+27 octobre
+8 juin
+26 septembre
+7 mai
+19 septembre
 25 août
 12 février
 12 février
@@ -851,8 +869,17 @@ Entrée en vigueur
 11 août
 9 octobre
 23 octobre
-12 février
 
+2003
+2002
+2004
+2002
+2002
+2002
+2002
+2003
+2005
+2003
 2002
 2002
 2002
@@ -881,26 +908,51 @@ Entrée en vigueur
 2005
 2003
 2003
-2002
-
-* Réserves et déclarations.
-** Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-a
-Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
-Communauté française, la Communauté flamande et la Communauté germanophone.
-b
-La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
-néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
 
 9
 
 0.107.1
 
 Droits de l'homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Vietnam*
+Yémen*
+
+20 décembre
+2 mars
+
+*
+**
+
+a
+b
+
+Entrée en vigueur
+
+2001
+2007 A
+
+12 février
+2 avril
+
+2002
+2007
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
+Communauté française, la Communauté flamande et la Communauté germanophone.
+La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
+néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
 
 Réserves et déclarations
 Suisse7
