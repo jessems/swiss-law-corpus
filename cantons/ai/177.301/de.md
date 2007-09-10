@@ -3,20 +3,21 @@ jurisdiction: "AI"
 number: "177.301"
 title: "Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf"
 lang: "de"
-version: "2002-09-20"
-source: "https://www.lexfind.ch/tolv/187492/de"
+version: "2007-09-11"
+source: "https://www.lexfind.ch/tolv/3893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1138"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-275
+177.301
 
 Reglement über die Prüfungen für die Zulassung zum
 Anwaltsberuf
-vom 20. September 2002
+vom 20. September 2002 1
+
 Die Anwaltskammer des Kantons Appenzell I.Rh.,
 gestützt auf Art. 7 des Anwaltsgesetzes vom 28. April 2002 (AnwG),
 beschliesst:
@@ -25,7 +26,7 @@ Art. 1
 Das Reglement beinhaltet:
 a) Prüfungskommission;
 b) Anwaltsexamen;
-c) Eignungsprüfung nach Art. 31 BGFA1;
+c) Eignungsprüfung nach Art. 31 BGFA 2 ;
 d) Prüfungsgespräch nach Art. 32 BGFA;
 e) Rechtspflege.
 
@@ -39,33 +40,36 @@ Allgemeine
 Verfahrensvorschriften
 
 II. Prüfungskommission
-Art. 3
+Art. 3 3
 1
 
-Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten∗ , zwei ordentlichen Mitgliedern und einem Ersatzmitglied besteht. Die Amtsdauer beträgt vier Jahre und ist identisch mit derjenigen des Grossen Rates.
+Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten ∗ , zwei ordentlichen Mitgliedern und einem Ersatzmitglied besteht. Die Amtsdauer beträgt vier Jahre und ist identisch mit derjenigen des Grossen Rates.
 2
 
-Wählbar sind ausschliesslich Personen, die im Kanton Appenzell I.Rh. gemäss
-Art. 4 BGFA zur Ausübung des Rechtsanwaltsberufes befugt sind sowie Professoren schweizerischer Rechtsfakultäten.
-3
-
-Die Gerichtskanzlei besorgt das Sekretariat.
-
-1 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
+Wählbar sind ausschliesslich Personen, die im Kanton Appenzell I.Rh. nach Art. 4
+BGFA zur Ausübung des Rechtsanwaltsberufes befugt sind oder diesbezüglich
+mindestens fünf Jahre Berufserfahrung aufweisen, sowie Professoren schweizerischer Rechtsfakultäten.
+1 Mit Revision vom 11. September 2007.
+2 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
 23. Juni 2000 (SR 935.61).
+3 Abgeändert (Abs. 2) durch Beschluss der Anwaltskammer vom 11. September 2007.
 ∗ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Wahl,
 Zusammensetzung,
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-275
+177.301
 
 2
 
+3
+
+Die Gerichtskanzlei besorgt das Sekretariat.
 Art. 4
+
 Aufgaben
 
 1
@@ -113,10 +117,10 @@ Das Anwaltsexamen wird in der Regel zweimal pro Jahr durchgeführt. Die ordentli
 a) im Frühling mit einer Anmeldefrist bis zum 1. Februar;
 b) im Herbst mit einer Anmeldefrist bis zum 1. August.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-275
+177.301
 
 Art. 8
 Das Anwaltsexamen umfasst einen schriftlichen und einen mündlichen Prüfungsteil
@@ -181,9 +185,9 @@ Bestehen,
 Nichtbestehen,
 Wiederholung
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-275
+177.301
 
 4
 
@@ -249,10 +253,10 @@ Durchführung
 Die Eignungsprüfung wird grundsätzlich in der Art und im Umfang des Anwaltsexamens abgenommen. Die Bestimmungen über das Anwaltsexamen nach Art. 7 ff.
 dieses Reglements sind sinngemäss anwendbar.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-275
+177.301
 
 2
 
@@ -302,7 +306,7 @@ werden.
 
 Rekurs
 
-VII. Schussbestimmungen
+VII. Schussbestimmung
 Art. 20
 Dieses Reglement tritt sofort in Kraft und findet auf hängige Verfahren Anwendung.
 
