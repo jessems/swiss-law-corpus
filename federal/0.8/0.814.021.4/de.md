@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-de-pdf-a.pdf"
+version: "2007-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20070912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20070912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 25. Juli 2006)
+(Stand am 9. Januar 2008)
 
 Art. 1
 
@@ -190,18 +190,25 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 17. Mai 20064
+Geltungsbereich am 9. Januar 20084
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
 Afghanistan
+Albanien
+Algerien
+Äquatorialguinea
+Argentinien
 Australien
 Bahamas
 Barbados
+Belarus
 Belgien
 Bhutan
 Brasilien
@@ -217,6 +224,7 @@ Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -225,27 +233,29 @@ Grenada
 Griechenland
 Guatemala
 Guinea-Bissau
+Honduras
 Indien
 Indonesien
 Irland
 Island
-Israel
-Italien
-Jamaika
-Japan
-Jordanien
-Kanada
-Kirgisistan
-Kiribati
-Komoren
 
 17. Juni
 2004 B
+25. Mai
+2006 B
+6. August
+2007
+11. Juli
+2007 B
+28. August
+2006
 17. August
 2005
 16. März
 2005
 10. Dezember 2002 B
+13. März
+2007
 6. April
 2006
 23. August
@@ -255,12 +265,14 @@ Komoren
 15. April
 2002 B
 11. November 2002
-18. Oktober 2001
+18. Oktober
+2001
 3. Mai
 2000
 22. Dezember 2003 B
 24. September 2003
-28. Oktober 2002
+28. Oktober
+2002
 7. März
 2006 B
 5. Juli
@@ -268,11 +280,19 @@ Komoren
 22. Dezember 2003
 
 15. September 2004
+23. August
+2006
+4. November 2007
+9. Oktober
+2007
+26. November 2006
 15. November 2005
 14. Juni
 2005
 10. März
 2003
+11. Juni
+2007
 5. Juli
 2006
 21. November 2004
@@ -299,6 +319,8 @@ Komoren
 
 25. März
 2002
+19. Februar
+2007 B
 18. Juni
 2001
 25. Juli
@@ -313,30 +335,20 @@ Komoren
 21. Januar
 2002 B
 12. November 2002 B
+14. September 2007 B
 3. März
 2003 B
 26. Januar
 2006
-6. Oktober 2005
+6. Oktober
+2005
 31. März
 2004
-15. April
-2004
-22. Oktober 2004
-24. September 2003 B
-30. August
-2002
-1. Februar
-2001
-9. Februar
-2001
-5. Oktober 2005
-9. August
-2004 B
-2. Dezember 2002 B
 
 23. Juni
 2002
+20. Mai
+2007
 25. Februar
 2002
 23. Oktober
@@ -352,34 +364,20 @@ Komoren
 2002
 10. Februar
 2003
+13. Dezember 2007
 1. Juni
-0203
+2003
 26. April
 2006
 4. Januar
 2006
 29. Juni
 2004
-14. Juli
-2004
-20. Januar
-2005
-23. Dezember 2003
-28. November 2002
-25. Februar
-2002
-25. Februar
-2002
-3. Januar
-2006
-7. November 2004
-2. März
-2003
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 5
 
@@ -391,15 +389,30 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Israel
+Italien
+Jamaika
+Japan
+Jordanien
+Kambodscha
+Kanada
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
+Kuwait
+Laos
 Lettland
 Liberia
 Liechtenstein
@@ -414,33 +427,38 @@ Marshallinseln
 Mauritius
 Mazedonien
 Mikronesien
+Moldau
 Monaco
+Montenegro
+Namibia
 Nauru
 Neuseeland
 Tokelau
-Niederlande*
+Niederlande*b
 Niger
 Nigeria
-Niue
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
-Polen
-Ruanda
-Rumänien
-Russland
-St. Lucia
-Samoa
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
-Serbien
 
-19. Oktober 2001 B
+15. April
+2004
+22. Oktober
+2004
+24. September 2003 B
+30. August
+2002
+1. Februar
+2001
+31. Januar
+2007 B
+9. Februar
+2001
+5. Oktober
+2005
+9. August
+2004 B
+15. September 2006 B
+2. Dezember 2002 B
+19. Oktober
+2001 B
 23. März
 2005 B
 13. Dezember 2001 B
@@ -449,6 +467,10 @@ Serbien
 25. April
 2002
 12. September 2005
+30. Juli
+2007 B
+28. Juni
+2006 B
 9. Juli
 2004
 30. November 2004 B
@@ -459,7 +481,8 @@ Serbien
 2001
 16. Januar
 2002 B
-26. Oktober 2001
+26. Oktober
+2001
 3. September 2002 B
 25. März
 2004
@@ -471,8 +494,13 @@ Serbien
 23. Mai
 2002 B
 27. November 2001 B
+5. Dezember 2006 B
 3. April
 2003
+23. Oktober
+2006 N
+1. Oktober
+2007
 10. September 2004 B
 8. Juni
 2001
@@ -483,32 +511,25 @@ Serbien
 2005
 24. Mai
 2004
-22. Dezember 2003 B
-29. November 2001
-19. Januar
-2005
-23. September 2004
-2. September 2005
-29. Mai
-2001 B
-5. Dezember 2001
-13. April
-2006
-7. Januar
-2004 B
-17. November 2005
-14. Dezember 2005
-12. Dezember 2001
-4. Oktober 2001
-19. November 2001 B
-28. März
-2002
-28. August
-2002
-8. Oktober 2003
-22. März
-2005 B
 
+14. Juli
+2004
+20. Januar
+2005
+23. Dezember 2003
+28. November 2002
+25. Februar
+2002
+1. Mai
+2007
+25. Februar
+2002
+3. Januar
+2006
+7. November 2004
+14. Dezember 2006
+2. März
+2003
 25. Februar
 2002
 21. Juni
@@ -520,6 +541,9 @@ Serbien
 24. Juli
 2002
 11. Dezember 2005
+28. Oktober
+2007
+26. September 2006
 7. Oktober
 2004
 28. Februar
@@ -547,8 +571,13 @@ Serbien
 2002
 25. Februar
 2002
+5. März
+2007
 2. Juli
 2003
+3. Juni
+2006
+30. Dezember 2007
 9. Dezember 2004
 25. Februar
 2002
@@ -559,6 +588,137 @@ Serbien
 23. November 2005
 22. August
 2004
+
+6
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+
+0.814.021.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Lucia
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
+
+22. Dezember 2003 B
+29. November 2001
+19. Januar
+2005
+23. September 2004
+2. September 2005
+29. Mai
+2001 B
+5. Dezember 2001
+18. Juli
+2006 B
+23. Mai
+2006
+13. April
+2006
+8. Mai
+2006
+7. Januar
+2004 B
+17. November 2005
+14. Dezember 2005
+11. Oktober
+2007 B
+4. Oktober
+2001
+19. November 2001 B
+28. März
+2002
+28. August
+2002
+8. Oktober
+2003
+22. März
+2005 B
+26. August
+2002 B
+29. August
+2001 B
+10. Januar
+2007 B
+22. Mai
+2002
+23. Januar
+2003
+1. August
+2001 B
+19. Februar
+2002
+27. November 2002
+12. Dezember 2001
+11. November 2004 B
+18. Mai
+2004 B
+29. März
+2006 B
+16. Dezember 2005 B
+6. Dezember 2002
+14. November 2006
+26. November 2001
+26. November 2003
+29. Oktober
+2003
+9. Mai
+2001
+16. Mai
+2005 B
+24. Oktober
+2003
+4. Oktober
+2004
+
 21. März
 2004
 27. Februar
@@ -571,7 +731,13 @@ Serbien
 2002
 5. März
 2002
+16. Oktober
+2006
+21. August
+2006
 12. Juli
+2006
+6. August
 2006
 6. April
 2004
@@ -579,8 +745,8 @@ Serbien
 2006
 14. März
 2006
-12. März
-2002
+9. Januar
+2008
 25. Februar
 2002
 25. Februar
@@ -592,89 +758,11 @@ Serbien
 2004
 20. Juni
 2005
-
-6
-
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
-
-0.814.021.4
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Seychellen
-Sierra Leone
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-Südafrika
-Sudan
-Suriname
-Swasiland
-Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zypern
-
-26. August
-2002 B
-29. August
-2001 B
-22. Mai
-2002
-23. Januar
-2003
-1. August
-2001 B
-19. Februar
-2002
-27. November 2002
-11. November 2004 B
-18. Mai
-2004 B
-29. März
-2006 B
-16. Dezember 2005 B
-6. Dezember 2002
-26. November 2001
-26. November 2003
-29. Oktober 2003
-9. Mai
-2001
-16. Mai
-2005 B
-24. Oktober 2003
-4. Oktober 2004
-23. April
-2002
-9. September 2003 B
-16. Februar
-2005 B
-1. Oktober 2003
-12. Oktober 2001
-3. Dezember 2004
-2. September 2004
-
 24. November 2002
 25. Februar
 2002
+10. April
+2007
 20. August
 2002
 23. April
@@ -685,6 +773,8 @@ Zypern
 2002
 25. Februar
 2003
+12. März
+2002
 9. Februar
 2005
 16. August
@@ -695,6 +785,8 @@ Zypern
 2006
 6. März
 2003
+12. Februar
+2007
 25. Februar
 2002
 24. Februar
@@ -709,9 +801,64 @@ Zypern
 2004
 2. Januar
 2005
+
+7
+
+0.814.021.4
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+27. Juli
+2007 B
+4. Mai
+2007
+23. April
+2002
+9. September 2003 B
+31. Oktober
+2006
+22. Dezember 2006
+16. Februar
+2005 B
+1. Oktober
+2003
+12. Oktober
+2001
+3. Dezember 2004
+2. September 2004
+
+25. Oktober
+2007
+2. August
+2007
 22. Juli
 2002
 8. Dezember 2003
+29. Januar
+2007
+22. März
+2007
 17. Mai
 2005
 30. Dezember 2003
@@ -722,20 +869,16 @@ Zypern
 1. Dezember 2004
 
 a
+b
 
 *
 
+8
+
 Die Änd. gilt nicht für die Färöer.
+Für das Königreich in Europa.
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
-
-7
-
-0.814.021.4
-
-8
-
-Schutz des ökologischen Gleichgewichts

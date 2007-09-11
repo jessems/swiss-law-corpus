@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-it-pdf-a.pdf"
+version: "2007-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20070912/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20070912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 25 luglio 2006)
+(Stato 9 gennaio 2008)
 
 Art. 1
 
@@ -109,10 +109,10 @@ Al paragrafo 4 dell’articolo 5 del Protocollo, le parole: articoli che vanno d
 sono sostituite da: articoli che vanno da 2A a 2I
 2
 
-Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 3 dicembre 1999
-
 0.814.021.4
+
+Sostanze che impoveriscono lo strato d’ozono –
+Emendamento al Prot. di Montreal del 3 dic. 1999
 
 K. Articolo 5 paragrafi 5 e 6
 Ai paragrafi 5 e 6 dell’articolo 5 del Protocollo, le parole: articoli che vanno da 2A a
@@ -197,31 +197,40 @@ approvazione.
 
 4
 
-Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 3 dicembre 1999
-
 0.814.021.4
 
-Campo d’applicazione il 17 maggio 20064
+Sostanze che impoveriscono lo strato d’ozono –
+Emendamento al Prot. di Montreal del 3 dic. 1999
+
+Campo d'applicazione il 9 gennaio 20084
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
+Albania
+Algeria
+Argentina
 Australia
 Austria
 Bahamas
 Barbados
+Belarus
 Belgio
 Bhutan
 Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Canada
+Ceca, Repubblica
 Cile
 Cipro
+Colombia
 Comore
 Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
@@ -235,33 +244,32 @@ Dominica
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Figi
+Filippine
 Finlandia
 Francia
-Gabon
-Germania
-Ghana
-Giamaica
-Giappone
-Giordania
-Grecia
-Grenada
-Guatemala
-Guinea-Bissau
 
 17 giugno
+25 maggio
+6 agosto
+28 agosto
 17 agosto
 23 settembre
 16 marzo
 10 dicembre
+13 marzo
 6 aprile
 23 agosto
 30 giugno
 15 aprile
 11 novembre
 18 ottobre
+31 gennaio
 9 febbraio
+9 maggio
 3 maggio
 2 settembre
+15 settembre
 2 dicembre
 25 marzo
 19 ottobre
@@ -275,37 +283,36 @@ Guinea-Bissau
 16 febbraio
 5 luglio
 22 dicembre
+19 febbraio
+23 maggio
 18 giugno
 25 luglio
-4 dicembre
-28 ottobre
-8 agosto
-24 settembre
-30 agosto
-1° febbraio
-27 gennaio
-12 gennaio
-21 gennaio
-12 novembre
 
 4
 
 Entrata in vigore
 
 2004 A
+2006 A
+2007
+2006
 2005
 2004
 2005
 2002 A
+2007
 2006
 2004 A
 2004
 2002 A
 2002
 2001
+2007 A
+2001
 2001
 2000
 2004
+2006 A
 2002 A
 2002
 2001 A
@@ -319,33 +326,32 @@ Entrata in vigore
 2005 A
 2005 A
 2003
+2007 A
+2006
 2001
 2003
-2000 A
-2002
-2005 A
-2003 A
-2002
-2001
-2006
-2004 A
-2002 A
-2002 A
 
 15 settembre
+23 agosto
+4 novembre
+26 novembre
 15 novembre
 22 dicembre
 14 giugno
 10 marzo
+11 giugno
 5 luglio
 21 novembre
 28 settembre
 14 luglio
 9 febbraio
 25 febbraio
+1° maggio
+25 febbraio
 25 febbraio
 25 febbraio
 1° dicembre
+14 dicembre
 2 marzo
 23 giugno
 25 febbraio
@@ -359,33 +365,32 @@ Entrata in vigore
 17 maggio
 3 ottobre
 21 marzo
+20 maggio
+21 agosto
 25 febbraio
 23 ottobre
-25 febbraio
-26 gennaio
-6 novembre
-23 dicembre
-28 novembre
-25 febbraio
-27 aprile
-11 aprile
-21 aprile
-10 febbraio
 
 2004
+2006
+2007
+2006
 2005
 2004
 2005
 2003
+2007
 2006
 2004
 2004
 2002
 2003
 2002
+2007
+2002
 2002
 2002
 2004
+2006
 2003
 2002
 2002
@@ -399,21 +404,13 @@ Entrata in vigore
 2005
 2005
 2004
-2002
-2003
-2002
-2003
-2005
-2003
-2002
-2002
+2007
 2006
-2004
 2002
 2003
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 5
 
@@ -425,7 +422,21 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Gabon
+Germania
+Ghana
+Giamaica
+Giappone
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea equatoriale
+Guinea-Bissau
+Honduras
 India
 Indonesia
 Irlanda
@@ -436,6 +447,8 @@ Israele
 Italia
 Kirghizistan
 Kiribati
+Kuwait
+Laos
 Lettonia
 Liberia
 Liechtenstein
@@ -448,30 +461,26 @@ Maldive
 Mali
 Malta
 Maurizio
+Messico
 Micronesia
+Moldova
 Monaco
+Montenegro
 Nauru
 Niger
-Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Tokelau
-Oman
-Paesi Bassi*
-Pakistan
-Palau
-Panama
-Polonia
-Regno Unito
-Repubblica Ceca
-Romania
-Ruanda
-Russia
-Saint Lucia
-Samoa
-São Tomé e Príncipe
 
+4 dicembre
+28 ottobre
+8 agosto
+24 settembre
+30 agosto
+1° febbraio
+27 gennaio
+12 gennaio
+21 gennaio
+11 luglio
+12 novembre
+14 settembre
 3 marzo
 26 gennaio
 6 ottobre
@@ -482,6 +491,8 @@ São Tomé e Príncipe
 22 ottobre
 5 ottobre
 9 agosto
+30 luglio
+28 giugno
 9 luglio
 30 novembre
 23 dicembre
@@ -494,34 +505,30 @@ São Tomé e Príncipe
 25 marzo
 22 dicembre
 24 marzo
+12 settembre
 27 novembre
+5 dicembre
 3 aprile
+23 ottobre
 10 settembre
 25 agosto
-24 maggio
-22 dicembre
-29 novembre
-8 giugno
-8 giugno
-19 gennaio
-13 novembre
-2 settembre
-29 maggio
-5 dicembre
-13 aprile
-12 ottobre
-9 maggio
-17 novembre
-7 gennaio
-14 dicembre
-12 dicembre
-4 ottobre
-19 novembre
 
 6
 
 Entrata in vigore
 
+2000 A
+2002
+2005 A
+2003 A
+2002
+2001
+2006
+2004 A
+2002 A
+2007 A
+2002 A
+2007 A
 2003 A
 2006
 2005
@@ -532,6 +539,8 @@ Entrata in vigore
 2004
 2005
 2004 A
+2007 A
+2006 A
 2004
 2004 A
 2003
@@ -544,30 +553,26 @@ Entrata in vigore
 2004
 2003
 2003
+2007
 2001 A
+2006 A
 2003
+2006 S
 2004 A
 2005
-2004
-2003 A
-2001
-2001
-2001
-2005
-2001
-2005
-2001 A
-2001
-2006
-2001
-2001
-2005
-2004 A
-2005
-2001
-2001
-2001 A
 
+25 febbraio
+26 gennaio
+6 novembre
+23 dicembre
+28 novembre
+25 febbraio
+27 aprile
+11 aprile
+21 aprile
+9 ottobre
+10 febbraio
+13 dicembre
 1° giugno
 26 aprile
 4 gennaio
@@ -578,6 +583,8 @@ Entrata in vigore
 20 gennaio
 3 gennaio
 7 novembre
+28 ottobre
+26 settembre
 7 ottobre
 28 febbraio
 22 marzo
@@ -590,31 +597,27 @@ Entrata in vigore
 23 giugno
 21 marzo
 22 giugno
-25 febbraio
-2 luglio
-9 dicembre
-23 novembre
-22 agosto
-21 marzo
-27 febbraio
-25 febbraio
-25 febbraio
-19 aprile
-25 febbraio
-1° dicembre
+11 dicembre
 25 febbraio
 5 marzo
-12 luglio
-25 febbraio
-25 febbraio
-15 febbraio
-6 aprile
-14 marzo
-12 marzo
-25 febbraio
-25 febbraio
+2 luglio
+3 giugno
+9 dicembre
+23 novembre
 
-0203
+2002
+2003
+2005
+2003
+2002
+2002
+2006
+2004
+2002
+2007
+2003
+2007
+2003
 2006
 2006
 2004
@@ -624,6 +627,8 @@ Entrata in vigore
 2005
 2006
 2004
+2007
+2006
 2004
 2005
 2004
@@ -636,42 +641,51 @@ Entrata in vigore
 2004
 2004
 2003
+2007
 2002
+2007
 2003
-2004
-2005
-2004
-2004
-2002
-2002
-2002
-2005
-2002
-2005
-2002
-2002
-2006
-2002
-2002
 2006
 2004
-2006
-2002
-2002
-2002
+2005
+
+0.814.021.4
 
 Sostanze che impoveriscono lo strato d’ozono –
-Emendamento al Protocollo di Montreal del 3 dicembre 1999
+Emendamento al Prot. di Montreal del 3 dic. 1999
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Nigeria
+Niue
+Norvegia
+Nuova Zelanda
+Tokelau
+Oman
+Paesi Bassib *
+Pakistan
+Palau
+Panama
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Romania
+Ruanda
+Russia
+Saint Lucia
+Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
 Sierra Leone
+Singapore
 Slovacchia
 Slovenia
 Somalia
@@ -685,20 +699,37 @@ Svezia
 Svizzera
 Swaziland
 Tanzania
+Thailandia
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia
-Turchia
-Tuvalu
-Ungheria
-Uruguay
-Vietnam
 
+24 maggio
+22 dicembre
+29 novembre
+8 giugno
+8 giugno
+19 gennaio
+13 novembre
+2 settembre
+29 maggio
+5 dicembre
+18 luglio
+13 aprile
+8 maggio
+12 ottobre
+17 novembre
+7 gennaio
+14 dicembre
+12 dicembre
+4 ottobre
+19 novembre
 26 agosto
 8 ottobre
 22 marzo
 29 agosto
+10 gennaio
 22 maggio
 23 gennaio
 1° agosto
@@ -712,28 +743,39 @@ Vietnam
 28 agosto
 16 dicembre
 6 dicembre
+14 novembre
 26 novembre
 26 novembre
 29 ottobre
 16 maggio
-24 ottobre
-4 ottobre
-23 aprile
-9 settembre
-3 dicembre
-
-*
-
-a
-
-0.814.021.4
 
 Entrata in vigore
 
+2004
+2003 A
+2001
+2001
+2001
+2005
+2001
+2005
+2001 A
+2001
+2006 A
+2006
+2006
+2001
+2005
+2004 A
+2005
+2001
+2001
+2001 A
 2002 A
 2003
 2005 A
 2001 A
+2007 A
 2002
 2003
 2001 A
@@ -747,20 +789,37 @@ Entrata in vigore
 2002
 2005 A
 2002
+2006
 2001
 2003
 2003
 2005 A
-2003
-2004
-2002
-2003 A
-2004
 
+22 agosto
+21 marzo
+27 febbraio
+25 febbraio
+25 febbraio
+19 aprile
+25 febbraio
+1° dicembre
+25 febbraio
+5 marzo
+16 ottobre
+12 luglio
+6 agosto
+25 febbraio
+15 febbraio
+6 aprile
+14 marzo
+12 marzo
+25 febbraio
+25 febbraio
 24 novembre
 6 gennaio
 20 giugno
 25 febbraio
+10 aprile
 20 agosto
 23 aprile
 25 febbraio
@@ -774,20 +833,37 @@ Entrata in vigore
 26 novembre
 16 marzo
 6 marzo
+12 febbraio
 25 febbraio
 24 febbraio
 27 gennaio
 14 agosto
-24 gennaio
-2 gennaio
-22 luglio
-8 dicembre
-3 marzo
 
+2004
+2004
+2002
+2002
+2002
+2005
+2002
+2005
+2002
+2002
+2006
+2006
+2006
+2002
+2006
+2004
+2006
+2002
+2002
+2002
 2002
 2004
 2005
 2002
+2007
 2002
 2003
 2002
@@ -801,27 +877,87 @@ Entrata in vigore
 2002
 2006
 2003
+2007
 2002
 2004
 2004
 2005
-2004
-2005
-2002
-2003
-2005
-
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
-od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
-L'emendamento non vale per le Isole Färöer.
-
 7
 
 0.814.021.4
 
-8
-
 Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Turchia
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Zambia
+
+24 ottobre
+4 ottobre
+4 maggio
+27 luglio
+23 aprile
+9 settembre
+31 ottobre
+22 dicembre
+3 dicembre
+11 ottobre
+
+Entrata in vigore
+
+2003
+2004
+2007
+2007 A
+2002
+2003 A
+2006
+2006
+2004
+2007 A
+
+24 gennaio
+2 gennaio
+2 agosto
+25 ottobre
+22 luglio
+8 dicembre
+29 gennaio
+22 marzo
+3 marzo
+9 gennaio
+
+2004
+2005
+2007
+2007
+2002
+2003
+2007
+2007
+2005
+2008
+
+* Dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
+a L’emendamento non vale per le Isole Färöer.
+b Al Regno in Europa.
+
+8
