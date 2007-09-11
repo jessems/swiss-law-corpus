@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-fr-pdf-a.pdf"
+version: "2007-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20070912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20070912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 25 juillet 2006)
+(Etat le 9 janvier 2008)
 
 Art. 1
 
@@ -193,7 +193,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d'application le 17 mai 20065
+Champ d’application le 9 janvier 20085
 Etats parties
 
 Ratification
@@ -201,20 +201,26 @@ Adhésion (A)
 
 Afghanistan
 Afrique du Sud
+Albanie
+Algérie
 Allemagne
+Argentine
 Australie
 Autriche
 Bahamas
 Barbade
+Bélarus
 Belgique
 Bhoutan
 Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Canada
 Chili
 Chypre
+Colombie
 Communauté européenne
 (CE/UE/CEE)
 Comores
@@ -231,59 +237,71 @@ Erythrée
 Espagne
 Estonie
 Etats-Unis
-Finlande
-France
-Gabon
-Ghana
-Grèce
-Grenade
-Guatemala
+Fidji
 
 17 juin
 11 novembre
+25 mai
+6 août
 28 octobre
+28 août
 17 août
 23 septembre
 16 mars
 10 décembre
+13 mars
 6 avril
 23 août
 30 juin
 15 avril
 11 novembre
 18 octobre
+31 janvier
 9 février
 3 mai
 2 septembre
+15 septembre
 
 2004 A
 2004 A
+2006 A
+2007
 2002
+2006
 2005
 2004
 2005
 2002 A
+2007
 2006
 2004 A
 2004
 2002 A
 2002
 2001
+2007 A
 2001
 2000
 2004
+2006 A
 
 15 septembre 2004
 9 février
 2005
+23 août
+2006
+4 novembre 2007
 26 janvier
 2003
+26 novembre 2006
 15 novembre 2005
 22 décembre 2004
 14 juin
 2005
 10 mars
 2003
+11 juin
+2007
 5 juillet
 2006
 21 novembre 2004
@@ -294,11 +312,14 @@ Guatemala
 2003
 25 février
 2002
+1er mai
+2007
 25 février
 2002
 25 février
 2002
 1er décembre 2004
+14 décembre 2006
 
 25 mars
 2 décembre
@@ -315,13 +336,7 @@ Guatemala
 19 février
 22 décembre
 1er octobre
-18 juin
-25 juillet
-4 décembre
-8 août
-27 janvier
-12 janvier
-21 janvier
+19 février
 
 2002
 2002 A
@@ -338,13 +353,7 @@ Guatemala
 2002
 2003
 2003
-2001
-2003
-2000 A
-2005 A
-2006
-2004 A
-2002 A
+2007 A
 
 23 juin
 2 mars
@@ -361,13 +370,7 @@ Guatemala
 20 mai
 21 mars
 30 décembre
-25 février
-23 octobre
-25 février
-6 novembre
-27 avril
-11 avril
-21 avril
+20 mai
 
 5
 
@@ -388,16 +391,10 @@ Entrée en vigueur
 2002
 2004
 2003
-2002
-2003
-2002
-2005
-2006
-2004
-2002
+2007
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
+Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 5
 
@@ -410,7 +407,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Finlande
+France
+Gabon
+Ghana
+Grèce
+Grenade
+Guatemala
 Guinée-Bissau
+Guinée équatoriale
+Honduras
 Hongrie
 Iles Cook
 Iles Marshall
@@ -425,6 +431,8 @@ Japon
 Jordanie
 Kirghizistan
 Kiribati
+Koweït
+Laos
 Lettonie
 Libéria
 Liechtenstein
@@ -437,26 +445,24 @@ Maldives
 Mali
 Malte
 Maurice
+Mexique
 Micronésie
+Moldova
+Monténégro
 Monaco
 Nauru
 Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélande
-Tokelau
-Oman
-Pakistan
-Palaos
-Panama
-Pays-Bas*
-Pologne
-République tchèque
-Roumanie
-Royaume-Uni
 
+18 juin
+25 juillet
+4 décembre
+8 août
+27 janvier
+12 janvier
+21 janvier
 12 novembre
+11 juillet
+14 septembre
 23 avril
 22 décembre
 19 mai
@@ -471,6 +477,8 @@ Royaume-Uni
 1er février
 5 octobre
 9 août
+30 juillet
+28 juin
 9 juillet
 30 novembre
 23 décembre
@@ -483,131 +491,302 @@ Royaume-Uni
 25 mars
 22 décembre
 24 mars
+12 septembre
 27 novembre
+5 décembre
+23 octobre
 3 avril
 10 septembre
 25 août
+
+6
+
+Entrée en vigueur
+
+2001
+2003
+2000 A
+2005 A
+2006
+2004 A
+2002 A
+2002 A
+2007 A
+2007 A
+2002
+2003 A
+2004 A
+2003 A
+2006
+2005
+2004
+2004
+2004
+2003 A
+2002
+2001
+2005
+2004 A
+2007 A
+2006 A
+2004
+2004 A
+2003
+2004
+2001
+2002 A
+2002 A
+2001
+2002 A
+2004
+2003
+2003
+2007
+2001 A
+2006 A
+2006 S
+2003
+2004 A
+2005
+
+25 février
+23 octobre
+25 février
+6 novembre
+27 avril
+11 avril
+21 avril
+10 février
+9 octobre
+13 décembre
+22 juillet
+21 mars
+17 août
+1er juin
+26 avril
+4 janvier
+29 juin
+14 juillet
+20 janvier
+23 décembre
+28 novembre
+25 février
+3 janvier
+7 novembre
+28 octobre
+26 septembre
+7 octobre
+28 février
+22 mars
+15 juin
+25 février
+21 août
+16 avril
+25 février
+2 décembre
+23 juin
+21 mars
+22 juin
+11 décembre
+25 février
+5 mars
+3 juin
+2 juillet
+9 décembre
+23 novembre
+
+2002
+2003
+2002
+2005
+2006
+2004
+2002
+2003
+2007
+2007
+2002
+2004
+2004
+2003
+2006
+2006
+2004
+2004
+2005
+2003
+2002
+2002
+2006
+2004
+2007
+2006
+2004
+2005
+2004
+2004
+2002
+2002
+2002
+2002
+2002
+2004
+2004
+2003
+2007
+2002
+2007
+2006
+2003
+2004
+2005
+
+0.814.021.4
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
+Tokelau
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Paraguay
+Pays-Basb *
+Philippines
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Tanzanie
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+
 24 mai
 22 décembre
 29 novembre
 8 juin
 8 juin
 19 janvier
+27 juillet
+31 octobre
 2 septembre
 29 mai
 5 décembre
+18 juillet
 13 novembre
+23 mai
 13 avril
+8 mai
 9 mai
 17 novembre
 12 octobre
-
-6
+14 décembre
+7 janvier
+12 décembre
+4 octobre
+19 novembre
+8 octobre
+22 mars
+26 août
+29 août
+10 janvier
+22 mai
+23 janvier
+1er août
+18 mai
+27 novembre
+28 mars
+28 août
+29 mars
+16 décembre
+6 décembre
+14 novembre
+26 novembre
+26 novembre
+29 octobre
+16 mai
 
 Entrée en vigueur
 
-2002 A
-2002
+2004
 2003 A
-2004 A
-2003 A
+2001
+2001
+2001
+2005
+2007 A
 2006
 2005
-2004
-2004
-2004
-2003 A
-2002
-2001
-2005
-2004 A
-2004
-2004 A
-2003
-2004
-2001
-2002 A
-2002 A
-2001
-2002 A
-2004
-2003
-2003
-2001 A
-2003
-2004 A
-2005
-2004
-2003 A
-2001
-2001
-2001
-2005
-2005
 2001 A
 2001
+2006 A
 2001
+2006
+2006
 2006
 2001
 2005
 2001
+2005
+2004 A
+2001
+2001
+2001 A
+2003
+2005 A
+2002 A
+2001 A
+2007 A
+2002
+2003
+2001 A
+2004 A
+2002
+2002
+2002
+2006 A
+2005 A
+2002
+2006
+2001
+2003
+2003
+2005 A
 
-10 février
-2003
-22 juillet
-2002
-21 mars
-2004
-17 août
-2004
-1er juin
-0203
-26 avril
-2006
-4 janvier
-2006
-29 juin
-2004
-14 juillet
-2004
-20 janvier
-2005
-23 décembre 2003
-28 novembre 2002
-25 février
-2002
-3 janvier
-2006
-7 novembre 2004
-7 octobre
-2004
-28 février
-2005
-22 mars
-2004
-15 juin
-2004
-25 février
-2002
-21 août
-2002
-16 avril
-2002
-25 février
-2002
-2 décembre 2002
-23 juin
-2004
-21 mars
-2004
-22 juin
-2003
-25 février
-2002
-2 juillet
-2003
-9 décembre 2004
-23 novembre 2005
 22 août
 2004
 21 mars
@@ -620,14 +799,24 @@ Entrée en vigueur
 2002
 19 avril
 2005
+25 octobre
+2007
+29 janvier
+2007
 1er décembre 2005
 25 février
 2002
 5 mars
 2002
+16 octobre
+2006
 25 février
 2002
+21 août
+2006
 12 juillet
+2006
+6 août
 2006
 25 février
 2002
@@ -635,173 +824,118 @@ Entrée en vigueur
 2006
 25 février
 2002
+14 mars
+2006
+6 avril
+2004
+12 mars
+2002
+25 février
+2002
+25 février
+2002
+6 janvier
+2004
+20 juin
+2005
+24 novembre 2002
+25 février
+2002
+10 avril
+2007
+20 août
+2002
+23 avril
+2003
+25 février
+2002
+16 août
+2004
+25 février
+2003
+26 juin
+2002
+26 novembre 2002
+27 juin
+2006
+16 mars
+2006
+6 mars
+2003
+12 février
+2007
+25 février
+2002
+24 février
+2004
+27 janvier
+2004
+14 août
+2005
+7
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Protection de l'équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Russie
-Rwanda
-Sainte-Lucie
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Tanzanie
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 Turquie
 Tuvalu
+Ukraine
 Uruguay
+Venezuela
 Vietnam
+Zambie
 
-14 décembre
-7 janvier
-12 décembre
-4 octobre
-19 novembre
-8 octobre
-22 mars
-26 août
-29 août
-22 mai
-23 janvier
-1er août
-18 mai
-27 novembre
-28 mars
-28 août
-29 mars
-16 décembre
-6 décembre
-26 novembre
-26 novembre
-29 octobre
-16 mai
 24 octobre
 4 octobre
+4 mai
 9 septembre
+22 décembre
 3 décembre
+11 octobre
 
 *
 
 a
+b
+
+8
 
 Entrée en vigueur
 
-2005
-2004 A
-2001
-2001
-2001 A
-2003
-2005 A
-2002 A
-2001 A
-2002
-2003
-2001 A
-2004 A
-2002
-2002
-2002
-2006 A
-2005 A
-2002
-2001
-2003
-2003
-2005 A
 2003
 2004
+2007
 2003 A
+2006
 2004
+2007 A
 
-14 mars
-6 avril
-12 mars
-25 février
-25 février
-6 janvier
-20 juin
-24 novembre
-25 février
-20 août
-23 avril
-25 février
-16 août
-25 février
-26 juin
-26 novembre
-27 juin
-16 mars
-6 mars
-25 février
-24 février
-27 janvier
-14 août
 24 janvier
 2 janvier
+2 août
 8 décembre
+22 mars
 3 mars
+9 janvier
 
-2006
-2004
-2002
-2002
-2002
 2004
 2005
-2002
-2002
-2002
+2007
 2003
-2002
-2004
-2003
-2002
-2002
-2006
-2006
-2003
-2002
-2004
-2004
+2007
 2005
-2004
-2005
-2003
-2005
+2008
 
 Déclarations.
 Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
 être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-L'amendement ne s'applique pas aux Iles Féroé.
-
-7
-
-0.814.021.4
-
-8
-
-Protection de l'équilibre écologique
+L’amendement ne s’applique pas aux Iles Féroé.
+Pour le Royaume en Europe.
