@@ -1,22 +1,22 @@
 ---
 jurisdiction: "NE"
 number: "821.128"
-title: "Arrêté fixant la procédure d'autorisation des hospitalisations extracantonales"
+title: "Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/59796/fr"
+version: "2007-09-12"
+source: "https://www.lexfind.ch/tolv/59797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11320"
 format: "pdf"
 ---
 
 821.128
-26
-mars
+12
+septembre
 2007
 
 Arrêté
 fixant la procédure d'autorisation des hospitalisations
-extracantonales
+hors canton (art. 41, al. 3, LAMal)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -33,38 +33,53 @@ sur la proposition du conseiller d'Etat, chef du Département de la santé et de
 affaires sociales,
 arrête:
 
-Délégation
+Compétence
 
-Article premier Le Conseil d’Etat délègue à l’Etablissement hospitalier
-multisite (EHM), par son directeur médical, la compétence de recevoir et de
-traiter les demandes de garantie de paiement pour les hospitalisations
-extracantonales au sens de l’article 41, alinéa 3, LAMal.
+Article premier Le médecin cantonal est l'autorité compétente pour traiter les
+demandes de garantie de paiement pour les hospitalisations extracantonales
+au sens de l’article 41, alinéa 3, LAMal.
 
 Dépôt de la
 demande
 
 Art. 2 1Le médecin traitant du patient adresse la demande de garantie au
-directeur médical de l’EHM au moyen du formulaire officiel édité par la CDS.
+médecin cantonal au moyen du formulaire officiel édité par la CDS.
 2
 
-A l’exception des cas d’urgence et sauf cas exceptionnels, la demande de
-garantie doit être adressée préalablement à l’intervention extracantonale
-envisagée.
+Sauf cas d’urgence ou cas exceptionnels, la demande de garantie doit être
+adressée préalablement à l’intervention extracantonale envisagée.
+Instruction
+
+Art. 3
+
+1
+
+Le médecin cantonal instruit la demande de garantie.
+
+2
+
+Il peut solliciter la collaboration de l'Etablissement hospitalier multisite (EHM)
+pour l'établissement des faits.
 Obligation de
 collaborer
 
-Art. 3 1Le patient est tenu de collaborer à l’instruction de la demande de
-garantie, notamment en autorisant, au moyen du formulaire édité par le service
-cantonal de la santé publique (ci-après: le service), les personnes tenues au
-secret médical et/ou au secret de fonction à renseigner le directeur médical de
-l’EHM, respectivement le médecin cantonal dans le cas visé à l’article 5, dans
-le cadre de ladite demande.
+Art. 4
+
+1
+
+Le patient doit collaborer à l’instruction de la demande de garantie.
+
 2
 
-A défaut, l’EHM, respectivement le service, peut refuser la garantie de
-paiement.
+Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service
+cantonal de la santé publique, les personnes soumises au secret médical et/ou
+au secret de fonction à renseigner, dans le cadre de la demande de garantie,
+le médecin cantonal et les personnes collaborant à l'établissement des faits.
+3
 
-FO 2007 No 24
+A défaut, la garantie de paiement peut être refusée.
+
+FO 2007 No 69
 1)
 RS 832.10
 2)
@@ -77,108 +92,62 @@ RSN 821.128.01
 1
 
 821.128
-Décision et
-préavis
+Décision
 
-Art. 4 1En cas d’acceptation de la garantie de paiement, l’EHM communique
-sa décision au médecin traitant. Il la communique également à l’hôpital de
-destination et à l’assureur-maladie du patient, sans y inclure toutefois les
-données médicales.
+Art. 5 1En cas d’acceptation de la garantie de paiement, le médecin cantonal
+communique sa décision au médecin traitant. Il la communique également à
+l’hôpital de destination et à l’assureur-maladie du patient, sans y inclure
+toutefois les données médicales.
 2
 
-En cas de refus de garantie de paiement, l’EHM notifie par écrit son préavis
-négatif au médecin traitant ainsi qu’à son patient, en y indiquant les voies de
-droit.
+En cas de refus de la garantie de paiement, le médecin cantonal communique
+sa décision au médecin traitant ainsi qu’à son patient avec indication des voies
+de droit.
 Opposition
 
-Art. 5 Dans les 20 jours qui suivent la réception du préavis de l’EHM, il peut
-être formé opposition auprès du service.
+Art. 6 La décision rendue par le médecin cantonal peut faire l'objet d'une
+opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
 
 Recours
 
-Art. 6 1Dans les 20 jours qui suivent sa réception, la décision sur opposition
-rendue par le service peut faire l’objet d’un recours auprès du Département de
-la santé et des affaires sociales, puis auprès du Tribunal administratif.
-2
-
-L’EHM n’a pas qualité pour recourir.
+Art. 7 La décision sur opposition rendue par le médecin cantonal peut faire
+l’objet d’un recours auprès du Département de la santé et des affaires
+sociales, puis auprès du Tribunal administratif, dans les 30 jours à compter de
+sa notification.
 
 Procédure
 
-Art. 7 1La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+Art. 8 1La procédure est régie par la loi fédérale sur la partie générale des
+assurances sociales (LPGA), du 6 octobre 20005), ainsi qu'au surplus par la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796).
 2
 
 Elle est en principe gratuite; des frais peuvent toutefois être mis à la charge
-du recourant téméraire.
-Abrogation du droit Art. 8
-antérieur
+du recourant téméraire ou qui témoigne de légèreté.
+Abrogation
 
-Les arrêtés suivants sont abrogés:
+Art. 9 L'arrêté cantonal fixant la procédure d'autorisation des hospitalisations
+extracantonales, du 26 mars 20077), est abrogé.
 
-– Arrêté fixant la procédure découlant de l’article 41, alinéa 3, LAMal, du 15
-août 20016);
-– Arrêté approuvant la convention d’hospitalisation hors du canton de
-domicile en cas de force majeure (urgence ou nécessité médicale), du
-16 novembre 19947);
-
-– Arrêté approuvant la convention entre les caisses-maladie et l’Hôpital de
-l’Ile à Berne, du 15 septembre 19938);
-– Arrêté approuvant l’accord entre la République et Canton de Neuchâtel et
-l’Hôpital de l’Ile à Berne, du 18 février 19989);
-– Arrêté fixant le tarif pour les hospitalisations des ressortissants des cantons
-signataires à la convention-cadre intercantonale instaurant des principes
-généraux concernant le calcul des rémunérations pour un séjour hospitalier
-hors canton lors de l’application de l’article 41, alinéa 3, LAMal, du 14 avril
-199910);
-– Arrêté approuvant la convention du 18 mars 1980 entre l’Association
-neuchâteloise des établissements pour malades et la Fédération cantonale
-neuchâteloise des sociétés de secours mutuels concernant l’hospitalisation
-dans les hôpitaux neuchâtelois des assurés des caisses-maladie, domiciliés
-en Suisse mais hors du canton, du 28 mars 198011);
-
-5)
-
-RSN 152.130
-FO 2001 N° 61
-7)
-FO 1994 N° 90
-8)
-FO 1993 N° 73
-9)
-FO 1998 N° 15
-10)
-RSN 1999 N° 30
-11)
-Non publié
-6)
-
-2
-
-821.128
-– Arrêté approuvant les tarifs concernant l’hospitalisation dans les
-établissements neuchâtelois des assurés des caisses-maladie domiciliés
-hors canton (convenance personnelle), du 2 avril 199712);
-– Arrêté approuvant l’avenant N° 13 à la convention d’hospitalisation dans les
-établissements neuchâtelois des assurés des caisses-maladie domiciliés
-hors canton (convenance personnelle), du 2 mars 199213).
 Entrée en vigueur
 
-Art. 9
+Art. 10
 
 1
 
-Le présent arrêté entre en vigueur le 1er avril 2007.
+Le présent arrêté entre immédiatement en vigueur.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
-13)
+5)
+6)
+7)
 
-FO 1997 N° 28
-RLN XVI 269
+2
 
-3
+RS 830.11
+RSN 152.130
+FO 2007 N° 24
