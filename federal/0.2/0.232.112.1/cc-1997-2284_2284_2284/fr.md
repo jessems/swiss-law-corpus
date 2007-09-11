@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Traité du 27 octobre 1994 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20060920-fr-pdf-a.pdf"
+version: "2007-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20070912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20070912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 14 novembre 2006)
+(Etat le 16 octobre 2007)
 
 Liste des articles
 Art.
@@ -155,7 +155,7 @@ sonores et aux marques olfactives.
 RS 0.232.04
 RS 0.232.112.9
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -269,7 +269,7 @@ Nonobstant le sous-alinéa a), toute Partie contractante peut exiger que les
 déclarations visées à l’al. 1)a)xvii) et b) soient signées par le déposant même
 s’il a un mandataire.
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -348,7 +348,8 @@ c)
 
 Le pouvoir peut limiter à certains actes le droit d’agir du mandataire. Toute
 Partie contractante peut exiger que tout pouvoir qui confère au mandataire le
-droit de retirer une demande ou de renoncer à un enregistrement en fasse expressément mention.
+droit de retirer une demande ou de renoncer à un enregistrement en fasse
+expressément mention.
 
 d)
 
@@ -383,7 +384,7 @@ quelconque figurant dans une des communications visées aux al. 2) à 5).
 
 6
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 Art. 5
 
@@ -508,7 +509,7 @@ manuscrite,
 
 8
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -607,7 +608,8 @@ question soient indiqués dans la requête.
 mutandis lorsque le changement concerne une ou plusieurs demandes ou à la fois
 une ou plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une
 demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant
-ou de son mandataire, la requête doit permettre d’identifier cette demande d’une autre manière conformément aux prescriptions du règlement d’exécution.
+ou de son mandataire, la requête doit permettre d’identifier cette demande d’une
+autre manière conformément aux prescriptions du règlement d’exécution.
 3) [Changement de nom ou d’adresse du mandataire ou changement de domicile
 élu] L’alinéa 1) est applicable mutatis mutandis à tout changement de nom ou
 d’adresse du mandataire éventuel et à tout changement de l’éventuel domicile élu.
@@ -618,7 +620,7 @@ exigé que soit fourni un certificat concernant le changement.
 
 10
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -729,7 +731,7 @@ services énumérés dans l’enregistrement du titulaire, et que la loi applica
 permet l’inscription d’un tel changement, l’office crée un enregistrement distinct qui mentionne les produits ou services sur lesquels porte le changement
 de titulaire.
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -787,16 +789,15 @@ a)
 Chaque Partie contractante accepte que la requête en rectification d’une
 erreur qui a été faite dans la demande ou dans une autre requête communiquée à l’office, erreur qui est reproduite dans son registre des marques ou
 dans toute publication de l’office, soit présentée dans une communication
-signée par le titulaire ou son mandataire et indiquant le numéro de
-l’enregistrement en question, l’erreur à rectifier et la rectification à apporter.
+signée par le titulaire ou son mandataire et indiquant le numéro de l’enregistrement en question, l’erreur à rectifier et la rectification à apporter. En ce
 13
 
 0.232.112.1
 
 Propriété industrielle
 
-En ce qui concerne les conditions relatives à la présentation de la requête,
-aucune Partie contractante ne rejette la requête,
+qui concerne les conditions relatives à la présentation de la requête, aucune
+Partie contractante ne rejette la requête,
 i) lorsque la requête est présentée par écrit sur papier, si elle est présentée,
 sous réserve du sous-alinéa c), sur un formulaire correspondant au formulaire de requête prévu dans le règlement d’exécution,
 ii) lorsque la Partie contractante autorise la transmission de communications à l’office par télécopie et que la requête est ainsi transmise, si le
@@ -843,7 +844,7 @@ al. 1), 2) et 5) aux erreurs qui ne peuvent pas être rectifiées en vertu de sa
 
 14
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 Art. 13
 
@@ -962,7 +963,7 @@ concernent les marques.
 
 16
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 Art. 16
 
@@ -1085,7 +1086,7 @@ Toute déclaration faite en vertu du sous-alinéa b) peut, à tout moment, être
 retirée, en totalité ou en partie. Un tel retrait prend effet à la date à laquelle la
 notification de retrait est reçue par le Directeur général.
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 Art. 20
 
@@ -1187,7 +1188,7 @@ c)
 Toute déclaration faite en vertu des al. 1) à 6) peut être retirée à tout
 moment.
 
-Droit des marques - Traité
+Droit des marques – Traité
 
 0.232.112.1
 
@@ -1261,6 +1262,12 @@ Dépositaire
 Le Directeur général est le dépositaire du présent traité.
 (Suivent les signatures)
 
+22
+
+Droit des marques – Traité
+
+0.232.112.1
+
 Règlement d’exécution
 Liste des règles
 Règle 1
@@ -1333,13 +1340,7 @@ Formulaire no 8
 
 Requête en renouvellement d’un enregistrement
 
-22
-
-Droit des marques - Traité
-
 Règle 1
-
-0.232.112.1
 
 Expressions abrégées
 
@@ -1357,7 +1358,12 @@ indiqué du traité.
 2) [Expressions abrégées définies dans le traité] Les expressions abrégées définies à
 l’article premier aux fins du traité ont le même sens aux fins du règlement
 d’exécution.
+23
+
+0.232.112.1
 Règle 2
+
+Propriété industrielle
 
 Indication du nom et de l’adresse
 
@@ -1404,13 +1410,7 @@ Les sous-alinéas a) et c) sont applicables mutatis mutandis au domicile élu.
 
 3) [Caractères à utiliser] Toute Partie contractante peut exiger que les indications
 visées aux al. 1) et 2) soient données dans les caractères de la langue de l’office.
-
-23
-
-0.232.112.1
 Règle 3
-
-Propriété industrielle
 
 Précisions relatives à la demande
 
@@ -1421,27 +1421,35 @@ contractante, l’office enregistre et publie cette marque dans lesdits caractè
 2) [Nombre de reproductions]
 a)
 
+24
+
 Lorsque la demande ne contient pas de déclaration indiquant que le déposant
 souhaite revendiquer la couleur comme élément distinctif de la marque, une
 Partie contractante ne peut pas exiger plus
-i) de cinq reproductions de la marque en noir et blanc lorsque la demande
+
+Droit des marques – Traité
+
+i)
+
+ii)
+
+b)
+
+0.232.112.1
+
+de cinq reproductions de la marque en noir et blanc lorsque la demande
 ne peut pas contenir, selon la législation de cette Partie contractante, ou
 ne contient pas de déclaration indiquant que le déposant souhaite que la
 marque soit enregistrée et publiée dans les caractères standard utilisés
 par l’office de ladite Partie contractante;
-ii) d’une reproduction de la marque en noir et blanc lorsque la demande
+d’une reproduction de la marque en noir et blanc lorsque la demande
 contient une déclaration indiquant que le déposant souhaite que la marque soit enregistrée et publiée dans les caractères standard utilisés par
 l’office de cette Partie contractante.
-
-b)
 
 Lorsque la demande contient une déclaration indiquant que le déposant souhaite revendiquer la couleur comme élément distinctif de la marque, une Partie contractante ne peut pas exiger plus de cinq reproductions de la marque
 en noir et blanc et cinq reproductions de la marque en couleur.
 
 3) [Reproduction d’une marque tridimensionnelle]
-
-24
-
 a)
 
 Lorsque, conformément à l’art. 3.1)a)xi), la demande contient une déclaration indiquant que la marque est une marque tridimensionnelle, la reproduction de la marque doit consister en une reproduction graphique ou photographique en deux dimensions.
@@ -1469,10 +1477,6 @@ e)
 
 L’al. 2)a)i) et b) est applicable mutatis mutandis.
 
-Droit des marques - Traité
-
-0.232.112.1
-
 4) [Translittération de la marque] Aux fins de l’art. 3.1)a)xiii), lorsque la marque se
 compose, en tout ou en partie, de caractères autres que les caractères utilisés par
 l’office ou de chiffres autres que les chiffres utilisés par l’office, une translittération
@@ -1481,6 +1485,13 @@ peut être exigée.
 5) [Traduction de la marque] Aux fins de l’art. 3.1)a)xiv), lorsque la marque se
 compose, en tout ou en partie, d’un ou plusieurs mots d’une langue autre que la langue ou que l’une des langues admises par l’office, une traduction de ce ou ces mots
 dans cette langue ou dans l’une de ces langues peut être exigée.
+
+25
+
+0.232.112.1
+
+Propriété industrielle
+
 6) [Délai pour la fourniture d’une preuve établissant l’usage effectif de la marque]
 Le délai visé à l’art. 3.6) n’est pas inférieur à six mois à compter de la date
 d’acceptation de la demande par l’office de la Partie contractante auprès duquel la
@@ -1513,12 +1524,6 @@ lieu, la taxe exigée qui est visée à l’art. 5.2)a) a été payée à l’of
 demande est considérée comme n’ayant pas été déposée.
 3) [Date de réception] Chaque Partie contractante est libre de déterminer les circonstances dans lesquelles la réception d’un document ou le paiement d’une taxe
 sont réputés constituer respectivement la réception du document par l’office ou le
-25
-
-0.232.112.1
-
-Propriété industrielle
-
 paiement de la taxe à l’office dans les cas où le document a été effectivement reçu
 par, ou la taxe a été effectivement payée à,
 i)
@@ -1530,6 +1535,13 @@ ii)
 un office national agissant pour le compte de l’office de la Partie contractante, lorsque la Partie contractante est une organisation intergouvernementale visée à l’art. 19.1)ii),
 
 iii) un service postal officiel,
+
+26
+
+Droit des marques – Traité
+
+0.232.112.1
+
 iv) une entreprise d’acheminement du courrier, autre qu’un service postal officiel, indiquée par la Partie contractante.
 4) [Utilisation de la télécopie] Lorsqu’une Partie contractante autorise le dépôt
 d’une demande par télécopie et que la demande est déposée par télécopie, la date de
@@ -1558,9 +1570,6 @@ Moyens d’identifier une demande en l’absence de son numéro
 1) [Moyens d’identification] Lorsqu’il est exigé qu’une demande soit désignée par
 son numéro et qu’elle n’a pas encore de numéro ou que son numéro n’est pas connu
 du déposant ou de son mandataire, l’indication ou la remise de l’un des éléments ciaprès est réputée suffire à l’identification de cette demande:
-
-26
-
 i)
 
 le numéro provisoire attribué le cas échéant par l’office, ou
@@ -1569,10 +1578,6 @@ ii)
 
 une copie de la demande, ou
 
-Droit des marques - Traité
-
-0.232.112.1
-
 iii) une reproduction de la marque, accompagnée de l’indication de la date à
 laquelle, à la connaissance du déposant ou du mandataire, l’office a reçu la
 demande et d’un numéro d’identification attribué à la demande par le déposant ou le mandataire.
@@ -1580,7 +1585,13 @@ demande et d’un numéro d’identification attribué à la demande par le dép
 des conditions autres que celles qui sont énoncées à l’al. 1) soient remplies aux fins
 d’identification d’une demande lorsque celle-ci n’a pas encore de numéro ou que son
 numéro n’est pas connu du déposant ou de son mandataire.
+
+27
+
+0.232.112.1
 Règle 8
+
+Propriété industrielle
 
 Précisions relatives à la durée et au renouvellement
 
@@ -1592,11 +1603,11 @@ les taxes de renouvellement sont acquittées après la date à laquelle le renou
 doit être effectué, toute Partie contractante peut subordonner le renouvellement au
 paiement d’une surtaxe.
 
-27
+28
 
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 Formulaire international Type no 1
 
@@ -1604,13 +1615,14 @@ Demande d’enregistrement d’une marque
 présentée à l’office de
 Réservé à l’office
 
-Numéro de référence du déposant:4__________________________________
+Numéro de référence du déposant:4 _________________________________
 Numéro de référence du mandataire:5 ________________________________
 
 1.
 
 Requête en enregistrement
-La présente requête en enregistrement porte sur la marque reproduite ciaprès.
+La présente requête en enregistrement porte sur la marque reproduite
+ci-après.
 
 2.
 
@@ -1638,8 +1650,6 @@ Numéro(s) de téléphone:
 6
 7
 
-28
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -1652,9 +1662,11 @@ utilisés habituellement par celui-ci.
 Les noms à indiquer sous a) et b) sont soit les noms complets du déposant soit les noms
 utilisés habituellement par celui-ci.
 
+29
+
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no 1, page 2)
 2.4
@@ -1728,6 +1740,8 @@ Aucun pouvoir n’est nécessaire.
 
 10
 
+30
+
 On entend par «établissement» un établissement industriel ou commercial effectif et
 sérieux.
 Lorsque la liste figurant sur la feuille supplémentaire indique plusieurs déposants avec des
@@ -1736,11 +1750,9 @@ correspondance doit être soulignée sur la feuille supplémentaire.
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le déposant ou le mandataire ne connaît pas encore le numéro d’ordre.
 
-29
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no 1, page 3)
 4.
@@ -1804,8 +1816,6 @@ d’information demandés aux points 5.1, 5.2, 5.3, 5.4 et 5.5 et les produits o
 
 13
 
-30
-
 Le domicile élu doit être indiqué dans l’emplacement réservé à cet effet sous le titre de la
 rubrique 4 lorsque le déposant ou, en cas de pluralité de déposants, aucun des déposants
 n’a un domicile ou un établissement industriel ou commercial effectif et sérieux sur le
@@ -1819,9 +1829,11 @@ pas le nom de l’office mais celui du pays.
 On entend par «copie certifiée conforme» une copie de la demande dont la priorité est
 revendiquée, certifiée conforme par l’office qui a reçu cette demande.
 
-Droit des marques - Traité
+31
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no 1, page 4)
 6.
@@ -1845,14 +1857,14 @@ Reproduction de la marque
 
 14
 
+32
+
 A remplir lorsque le déposant souhaite fournir une preuve en vertu de l’art. 6quinquies A.1)
 de la Convention de Paris au moment du dépôt de la demande.
 
-31
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no 1, page 5)
 8.1
@@ -1902,8 +1914,6 @@ La marque ou une partie de la marque est traduite comme suit:
 17
 18
 
-32
-
 Le déposant ne peut pas formuler un tel souhait à l’égard de marques qui se composent en
 tout ou en partie d’éléments figuratifs. Si, de l’avis de l’office, les marques en question
 contiennent effectivement de tels éléments, celui-ci ne tiendra pas compte du souhait du
@@ -1914,9 +1924,11 @@ vues.
 Indiquer le nombre de reproductions en noir et blanc ou en couleur.
 Indiquer le nombre de reproductions en noir et blanc ou en couleur.
 
-Droit des marques - Traité
+33
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no 1, page 6)
 11.
@@ -1979,6 +1991,8 @@ Signature ou sceau:
 
 20
 
+34
+
 Lorsque les produits ou les services appartiennent à plusieurs classes de la classification
 de Nice, ils doivent être groupés selon les classes de cette classification. Le numéro de
 chaque classe doit être indiqué et les produits ou les services appartenant à la même classe
@@ -1988,11 +2002,9 @@ tous les produits ou services appartiennent à une seule classe de la classifica
 le numéro de cette classe doit être indiqué.
 Cette case ne doit pas être utilisée si l’office n’admet pas plus d’une langue.
 
-33
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no 1, page 7)
 15.
@@ -2014,11 +2026,11 @@ Feuilles supplémentaires et pièces jointes
 Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-34
+35
 
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 Formulaire international Type no 2
 
@@ -2056,6 +2068,8 @@ Numéro(s) de téléphone:
 21
 22
 
+36
+
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -2069,11 +2083,9 @@ dans le registre des marques. Si ladite personne est une personne intéressée m
 un déposant ni un titulaire, le nom qui doit être indiqué est le nom complet de cette
 personne ou le nom utilisé habituellement par celle-ci.
 
-35
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no 2, page 2)
 4.
@@ -2097,7 +2109,8 @@ les demandes relatives aux marques ci-après:23
 
 4.2.2
 
-les demandes portant les numéros suivants24 ainsi que tous les enregistrements en résultant:
+les demandes portant les numéros suivants24 ainsi que tous les
+enregistrements en résultant:
 
 4.2.3
 
@@ -2116,7 +2129,8 @@ Portée du pouvoir
 
 Cocher cette case si le droit du mandataire d’agir comme tel s’étend à
 tous les actes de la procédure, y compris, lorsque la personne qui fait la
-constitution de mandataire est un déposant ou un titulaire, aux actes ciaprès:
+constitution de mandataire est un déposant ou un titulaire, aux actes
+ci-après:
 
 5.1.1
 
@@ -2136,8 +2150,6 @@ mandataire:
 23
 24
 
-36
-
 A remplir si le pouvoir est déposé auprès de l’office avec les demandes.
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
 déposant ou de son mandataire, il est possible de désigner cette demande:
@@ -2149,9 +2161,11 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-Droit des marques - Traité
+37
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no 2, page 3)
 6.
@@ -2176,11 +2190,11 @@ Feuilles supplémentaires et pièces jointes
 Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-37
+38
+
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 Formulaire international Type no 3
 
@@ -2217,8 +2231,6 @@ et fournir les éléments d’information sur une feuille supplémentaire.
 26
 27
 
-38
-
 Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le
 mandataire à la présente demande peut être indiqué ici.
 Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le
@@ -2233,9 +2245,11 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
+39
+
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no3, page 2)
 3.
@@ -2294,6 +2308,8 @@ Domicile élu
 
 30
 
+40
+
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -2310,11 +2326,9 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
 
-39
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no3, page 3)
 6.
@@ -2382,13 +2396,13 @@ jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 31
 
-40
-
 Indiquer les noms ou les adresses modifiés.
 
-Droit des marques - Traité
+41
 
 0.232.112.1
+
+Propriété industrielle
 
 Formulaire international type no 4
 
@@ -2425,6 +2439,8 @@ Numéros des demandes:34
 33
 34
 
+42
+
 Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 
@@ -2442,11 +2458,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-41
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no4, page 2)
 3.
@@ -2514,13 +2528,13 @@ la preuve de la fusion, est jointe:
 
 4.2.1
 
-42
-
 extrait du registre du commerce.
+
+43
 
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no4, page 3)
 4.2.2
@@ -2578,18 +2592,18 @@ une seule et même personne.
 
 36
 
-Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
-trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
-lesquels porte ladite requête.
-Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
-trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
-lesquels porte ladite requête.
+44
 
-43
+Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
+trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
+lesquels porte ladite requête.
+Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
+trait la présente requête ou qui sont inscrits en ce qui concerne les enregistrements sur
+lesquels porte ladite requête.
 
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 (Formulaire no4, page 4)
 6.
@@ -2653,8 +2667,6 @@ Etat de l’établissement:40
 39
 40
 
-44
-
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
@@ -2665,9 +2677,11 @@ les noms utilisés habituellement par celui-ci.
 On entend par «établissement» un établissement industriel ou commercial effectif et
 sérieux.
 
+45
+
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no4, page 5)
 8.5
@@ -2716,7 +2730,7 @@ Numéro(s) de télécopieur:
 9.2.2
 
 Le pouvoir a déjà été remis à l’office.
-Numéro d’ordre:________ 42
+Numéro d’ordre: ________ 42
 
 9.2.3
 
@@ -2734,6 +2748,8 @@ Aucun pouvoir n’est nécessaire.
 
 42
 
+46
+
 Lorsque la liste figurant sur la feuille supplémentaire indique plusieurs nouveaux
 propriétaires avec des adresses différentes mais qu’il n’y a pas de mandataire, l’adresse
 à utiliser pour la correspondance doit être soulignée sur la feuille supplémentaire.
@@ -2741,11 +2757,9 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le nouveau propriétaire ou le mandataire ne connaît pas encore le numéro
 d’ordre.
 
-45
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no4, page 6)
 10.
@@ -2806,17 +2820,18 @@ jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 43
 
-46
-
 Le domicile élu doit être indiqué dans l’emplacement réservé à cet effet sous le titre de la
-rubrique 10 lorsque le nouveau propriétaire ou, en cas de pluralité de nouveaux propriétaires, la totalité des nouveaux propriétaires n’a ni domicile ni établissement industriel ou
-commercial effectif et sérieux sur le territoire de la Partie contractante dont l’office est
-l’office mentionné sur la première page de la présente requête, sauf lorsqu’un mandataire
-est indiqué dans la rubrique 9.
+rubrique 10 lorsque le nouveau propriétaire ou, en cas de pluralité de nouveaux
+propriétaires, la totalité des nouveaux propriétaires n’a ni domicile ni établissement
+industriel ou commercial effectif et sérieux sur le territoire de la Partie contractante dont
+l’office est l’office mentionné sur la première page de la présente requête, sauf lorsqu’un
+mandataire est indiqué dans la rubrique 9.
 
-Droit des marques - Traité
+47
 
 0.232.112.1
+
+Propriété industrielle
 
 Formulaire international Type no 5
 
@@ -2849,6 +2864,8 @@ Numéros des demandes:44
 
 44
 
+48
+
 Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 
@@ -2862,11 +2879,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-47
-
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 (Formulaire no5, page 2)
 3.
@@ -2924,8 +2939,6 @@ Numéro(s) de téléphone:
 
 46
 
-48
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -2936,9 +2949,11 @@ Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes au
 trait le présent certificat ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ledit certificat.
 
+49
+
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no5, page 3)
 4.4
@@ -3012,16 +3027,16 @@ utilisés:
 47
 48
 
+50
+
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 
-49
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no5, page 4)
 6.2.2
@@ -3038,14 +3053,14 @@ Feuilles supplémentaires et pièces jointes
 
 5.4
 
-50
-
 Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-Droit des marques - Traité
+51
 
 0.232.112.1
+
+Propriété industrielle
 
 Formulaire international Type no 6
 
@@ -3080,6 +3095,8 @@ Numéros des demandes:49
 
 49
 
+52
+
 Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 Produits ou services concernés par la cession
@@ -3097,11 +3114,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-51
-
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 (Formulaire no6, page 2)
 3.2
@@ -3150,8 +3165,6 @@ Numéro(s) de téléphone:
 
 51
 
-52
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -3167,9 +3180,11 @@ Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes au
 trait le présent document ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ledit document.
 
+53
+
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 (Formulaire no6, page 3)
 5.
@@ -3231,16 +3246,16 @@ Date de signature ou d’apposition du ou des sceaux:
 52
 53
 
+54
+
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 
-53
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Formulaire no6, page 4)
 7.1.3
@@ -3273,11 +3288,11 @@ Cocher cette case si une annexe est jointe et indiquer le nombre des
 pages de l’annexe et le nombre des éventuelles feuilles
 supplémentaires accompagnant l’annexe:
 
-54
+55
 
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 Annexe du formulaire no 6
 
@@ -3327,11 +3342,11 @@ C. Cession du droit d’engager une action en justice
 Le cessionnaire a le droit d’engager une action en justice pour toute atteinte
 portée dans le passé.
 
-55
+56
+
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 (Annexe du formulaire no6, page 2)
 D. Contrepartie
@@ -3358,11 +3373,11 @@ b)
 
 La cession est effective à compter de la date suivante:
 
-56
-
-Droit des marques - Traité
+57
 
 0.232.112.1
+
+Propriété industrielle
 
 Formulaire international Type no 7
 
@@ -3399,6 +3414,8 @@ Numéros des demandes:56
 55
 56
 
+58
+
 Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 
@@ -3416,11 +3433,9 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-57
-
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 (Formulaire no7, page 2)
 3.
@@ -3479,8 +3494,6 @@ Domicile élu
 
 59
 
-58
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
@@ -3497,9 +3510,11 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
 
-Droit des marques - Traité
+59
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no7, page 3)
 6.
@@ -3565,11 +3580,11 @@ Feuilles supplémentaires et pièces jointes
 Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-59
+60
+
+Droit des marques – Traité
 
 0.232.112.1
-
-Propriété industrielle
 
 Formulaire international Type no 8
 
@@ -3616,8 +3631,6 @@ b) prénom(s) ou nom(s) secondaire(s) de cette personne:63
 62
 63
 
-60
-
 Si le titulaire est une personne morale,
 dénomination officielle complète de cette personne:
 
@@ -3630,9 +3643,11 @@ l’enregistrement sur lequel porte la présente requête.
 Les noms à indiquer sous a) et b) sont ceux qui sont inscrits en ce qui concerne
 l’enregistrement sur lequel porte la présente requête.
 
-Droit des marques - Traité
+61
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no8, page 2)
 3.3
@@ -3701,6 +3716,8 @@ couverts par l’enregistrement sauf:67
 
 67
 
+62
+
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou du mandataire.
 Ne cocher que l’une des cases 6.1, 6.2 ou 6.3.
@@ -3714,11 +3731,9 @@ lorsqu’ils appartiennent à plusieurs classes de la classification de Nice, ê
 les classes de cette classification, avec, en premier, l’indication du numéro de la classe
 correspondante, et être présentés dans l’ordre des classes de ladite classification.
 
-61
-
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
 (Formulaire no8, page 3)
 6.4
@@ -3784,11 +3799,11 @@ mandataire du titulaire.
 
 personne visée au point 7.
 
-62
-
-Droit des marques - Traité
+63
 
 0.232.112.1
+
+Propriété industrielle
 
 (Formulaire no8, page 4)
 8.3
@@ -3818,13 +3833,13 @@ Feuilles supplémentaires
 Cocher cette case si des feuilles supplémentaires sont jointes et
 indiquer le nombre total de ces feuilles:
 
-63
+64
 
 0.232.112.1
 
-Propriété industrielle
+Droit des marques – Traité
 
-Champ d’application le 20 septembre 200668
+Champ d'application le 16 octobre 200768
 Etats parties
 
 Ratification
@@ -3832,6 +3847,9 @@ Adhésion (A)
 
 Allemagne
 Australie
+Bahreïn
+Belgique
+Bosnie et Herzégovine
 Chypre
 Corée (Sud)
 Croatie
@@ -3840,6 +3858,7 @@ Egypte
 Espagne*
 Estonie
 Etats-Unis
+France
 Hongrie
 Indonésie
 Irlande
@@ -3851,6 +3870,8 @@ Liechtenstein
 Lituanie
 Moldova
 Monaco
+Monténégro
+Oman
 Ouzbékistan
 République tchèque
 Roumanie
@@ -3863,9 +3884,13 @@ Slovénie
 Sri Lanka*
 Suisse
 Trinité-et-Tobago
+Turquie
 
 16 juillet
 21 octobre
+18 décembre
+28 octobre
+22 septembre
 17 janvier
 25 novembre
 4 avril
@@ -3874,6 +3899,7 @@ Trinité-et-Tobago
 17 décembre
 7 octobre
 12 mai
+15 septembre
 26 août
 5 juin
 13 juillet
@@ -3885,6 +3911,8 @@ Trinité-et-Tobago
 27 janvier
 19 décembre
 27 juin
+15 juin
+16 juillet
 4 juin
 3 avril
 28 avril
@@ -3897,15 +3925,17 @@ Trinité-et-Tobago
 6 mars
 1er février
 16 janvier
+1er octobre
 
 68
-
-64
 
 Entrée en vigueur
 
 2004
 1997 A
+2006 A
+1994
+2006
 1997
 2002 A
 2006 A
@@ -3914,6 +3944,7 @@ Entrée en vigueur
 1998
 2002 A
 2000
+2006
 1998
 1997
 1999 A
@@ -3926,6 +3957,8 @@ Entrée en vigueur
 1995
 1996
 1998 A
+2007 A
+1998 A
 1996
 1998 A
 1996
@@ -3937,9 +3970,13 @@ Entrée en vigueur
 1996 A
 1997
 1998
+2004
 
 16 octobre
 21 janvier
+18 mars
+28 juin
+22 décembre
 17 avril
 25 février
 4 juillet
@@ -3948,6 +3985,7 @@ Entrée en vigueur
 17 mars
 7 janvier
 12 août
+15 décembre
 26 novembre
 5 septembre
 13 octobre
@@ -3959,6 +3997,8 @@ Entrée en vigueur
 27 avril
 1er août
 27 septembre
+3 juin
+16 octobre
 4 septembre
 1er août
 28 juillet
@@ -3971,9 +4011,13 @@ Entrée en vigueur
 1er août
 1er mai
 16 avril
+1er janvier
 
 2004
 1998
+2007
+2004
+2006
 1997
 2003
 2006
@@ -3982,6 +4026,7 @@ Entrée en vigueur
 1999
 2003
 2000
+2006
 1998
 1997
 1999
@@ -3993,6 +4038,8 @@ Entrée en vigueur
 1998
 1996
 1996
+2006
+2007
 1998
 1996
 1998
@@ -4005,36 +4052,36 @@ Entrée en vigueur
 1996
 1997
 1998
+2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+65
 
 0.232.112.1
 
-Droit des marques - Traité
+Propriété industrielle
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Turquie
 Ukraine
 
-1er octobre
 30 janvier
 
 *
 
+66
+
 Entrée en vigueur
 
-2004
 1996
 
-1er janvier
 1er août
 
-2005
 1996
 
 Réserves et déclarations.
@@ -4042,11 +4089,3 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
 la propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-65
-
-0.232.112.1
-
-66
-
-Propriété industrielle
