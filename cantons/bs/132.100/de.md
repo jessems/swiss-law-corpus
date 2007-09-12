@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2006-07-13"
-source: "https://www.lexfind.ch/tolv/16046/de"
+version: "2007-09-13"
+source: "https://www.lexfind.ch/tolv/16051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "pdf"
 ---
@@ -47,9 +47,9 @@ Persönliche Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Briefliche Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Stimmabgabe durch Dritte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
-6
-6
+7
+7
+7
 7
 7
 
@@ -61,10 +61,10 @@ Beauftragte des Regierungsrates . . . . . . . . . . . . . . . . . . . . . . . . 
 Entschädigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Unterstützung der Bürgergemeinde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-7
-7
-7
-7
+8
+8
+8
+8
 8
 8
 8
@@ -72,15 +72,15 @@ Unterstützung der Bürgergemeinde . . . . . . . . . . . . . . . . . . . . . . .
 zweiter abschnitt: gemeinsame bestimmungen für wahlen
 und abstimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
+9
 
 A. Anordnung der Wahlen und Abstimmungen . . . . . . . . . . . . . . . . . . . . . . .
 Festlegung des Termins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wahl- und Abstimmungsunterlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
-8
-8
+9
+9
+9
 
 B. Fehlerhafte Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ungültige Wahl- und Stimmzettel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -100,14 +100,14 @@ Protokolle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Publikation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Validierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
-9
-9
+10
+10
+10
 10
 10
 
 1
-1. 1. 2007 75
+1. 5. 2008 79
 
 132.100
 
@@ -115,21 +115,21 @@ Wahlen und Abstimmungen
 
 dritter abschnitt: abstimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+11
 
 Anwendbare Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Amtliche Erläuterung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Bedingte Eventualabstimmung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Annahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
-10
-10
-10
+11
+11
+11
+11
 
 vierter abschnitt: wahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-11
+12
 
 A. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 I. Wahlverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -137,19 +137,19 @@ Proporzsystem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Majorzsystem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Stille Wahl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-11
-11
-11
-11
-11
+12
+12
+12
+12
+12
 
 II. Wahlperiode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Grosser Rat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Regierungsrat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Regierungsrat und Regierungspräsidium . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-11
-11
 12
+12
+13
 
 III. Vorbereitung der Wahlen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 I. Wahlvorschläge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -162,16 +162,16 @@ Ersatzvorschläge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 II. Bereinigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Abschluss der Bereinigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-12
-12
-12
-12
-12
 13
 13
 13
 13
-13
+14
+14
+14
+14
+15
+15
 
 B. Proporzwahlverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 I. Wahl des Grossen Rates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -188,20 +188,20 @@ Ausfüllen der Wahlzettel . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 IV. Auszählung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Listenstimmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-14
-14
-14
-14
-14
-14
-14
-14
-14
 15
 15
 15
 15
 15
+15
+16
+16
+16
+16
+16
+16
+17
+17
 
 2
 
@@ -225,27 +225,27 @@ Nachrücken . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Ergänzungswahl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-16
-16
-16
-16
-16
-16
-16
-17
-17
 17
 17
 17
 17
 17
 18
+18
+18
+18
+18
+18
+19
+19
+19
+19
 
 II. Wahl des Verfassungsrates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wahlverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-18
-18
+19
+19
 
 C. Majorzwahlverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 I. Grundsätze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -268,45 +268,53 @@ Neuer Stimmrechtsausweis . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wahlhandlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Relatives Mehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-18
-18
-18
-18
-18
-18
-18
-18
-19
-19
-19
-19
-19
-19
-19
-19
-19
 20
 20
 20
+20
+20
+20
+20
+20
+20
+20
+20
+21
+21
+21
+21
+21
+21
+21
+21
+22
 
 II. Besondere Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 I. Wahl des Regierungsrates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zeitpunkt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ibis. Wahl des Regierungspräsidums . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Zeitpunkt; Wahlvorschläge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Relatives Mehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Ersatzwahl des Regierungspräsidiums . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 II. Wahl in den Ständerat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Amtsdauer und Zeitpunkt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 III. Wahlen in die Gerichte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Anwendbare Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-20
-20
-20
-20
-20
-21
-21
+22
+22
+22
+22
+22
+22
+22
+23
+23
+23
+23
 
 3
-1. 1. 2007 75
+1. 5. 2008 79
 
 132.100
 
@@ -314,21 +322,21 @@ Wahlen und Abstimmungen
 
 fünfter abschnitt: nachzählung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
+23
 
 Amtliche Anordnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
+23
 
 sechster abschnitt: rechtspflege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
+24
 
 A. Eidgenössische Wahlen und Abstimmungen . . . . . . . . . . . . . . . . . . . . . . .
 Anwendbare Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
-21
+24
+24
 
 B. Kantonale Wahlen und Abstimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Beschwerden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -337,34 +345,34 @@ Entscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Beschwerde an das Verwaltungsgericht . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Publikation der Entscheide und der Validierung . . . . . . . . . . . . . . . . . . . . . .
 
-22
-22
-22
-22
-22
-22
+24
+24
+24
+24
+25
+25
 
 C. Neuer Wahlgang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Termin . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ausübung des Mandates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
-23
-23
+25
+25
+25
 
 siebter abschnitt: schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
+26
 
 Änderung des bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufhebung des bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vollzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
-23
-23
-23
+26
+26
+26
+26
 
 4
 
@@ -375,8 +383,9 @@ Wahlgesetz
 Gesetz über Wahlen und Abstimmungen (Wahlgesetz)
 Vom 21. April 19941)
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 40 bis
-43, § 45 Abs. 2, § 46 Abs. 2, § 91 Abs. 1 lit. c und § 110 Abs. 1 lit. f der Verfassung des Kantons Basel-Stadt vom 23. März 20052), auf Antrag des
-Regierungsrates, beschliesst3):
+43, § 45 Abs. 2, § 44 Abs. 1 lit. c, § 46 Abs. 2 und 3, § 71, § 91 Abs. 1 lit. c,
+§ 102, § 110 Abs. 1 lit. f sowie § 111 Abs. 2 und 4 der Verfassung des
+Kantons Basel-Stadt vom 23. März 20052), beschliesst:3)
 
 Erster Abschnitt: Allgemeine Bestimmungen
 Geltungsbereich
@@ -401,47 +410,65 @@ Stimmberechtigung
 nicht nach Art. 369 ZGB entmündigt ist.
 
 1)
-2)
-3)
 
 Von der Bundeskanzlei genehmigt am 2. 12. 1994.
 SG 111.100.
-Ingress in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
+3)
+Ingress in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+2)
 
 5
-1. 1. 2007 75
+1. 5. 2008 79
 
 132.100
 
 Wahlen und Abstimmungen
 
 Stimmregister
-§ 4. Die Stimmberechtigten sind am politischen Wohnsitz in das
+§ 4.4) Die Stimmberechtigten sind am politischen Wohnsitz in das
 Stimmregister einzutragen. Eintragungen und Streichungen haben von
 Amtes wegen zu erfolgen.
 2
 Eintragungen sind bis zum fünften Tag vor einem Wahl- oder Abstimmungssonntag vorzunehmen, sofern die Voraussetzungen zur Teilnahme an letzterem erfüllt sind.
 3
 Die Stimmregister werden für die Stadt und für die Bürgergemeinde
-der Stadt Basel in deren Auftrag durch das Sicherheitsdepartement4),
+der Stadt Basel in deren Auftrag durch das zuständige Departement,
 für Riehen und Bettingen durch die Gemeindeverwaltungen geführt,
 welche über die Eintragung entscheiden.
 4
-Das Sicherheitsdepartement4) führt ein zentrales Stimmregister für
+Das zuständige Departement führt ein zentrales Stimmregister für
 die Auslandschweizerinnen und Auslandschweizer, die sich gemäss
-Art. 5 des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 19755) gemeldet haben.
+Art. 5 des Bundesgesetzes über die politischen Rechte der Auslandschweizer vom 19. Dezember 1975 gemeldet haben.
 5
 Die Stimmregister stehen den Stimmberechtigten zur Einsicht offen.
 Stimmrechtsausweis
-§ 5. Aufgrund der Stimmregister erhalten die Stimmberechtigten
+§ 5.5) Aufgrund der Stimmregister erhalten die Stimmberechtigten
 mindestens drei und frühestens vier Wochen vor dem Urnengang einen
 Stimmrechtsausweis.
 2
-Stimmberechtige, die glaubhaft machen, ihren Stimmrechtsausweis
+Für die Wahl der Regierungspräsidentin oder des Regierungspräsidenten erhalten die Stimmberechtigten mindestens zehn Tage vor dem
+Urnengang einen Stimmrechtsausweis.
+3
+Stimmberechtigte, die glaubhaft machen, ihren Stimmrechtsausweis
 nicht erhalten oder verloren zu haben, können bis spätestens Freitag,
-16.00 Uhr, vor dem Wahl- oder Abstimmungssonntag beim Kontrollbüro6) bzw. bei den Gemeindeverwaltungen einen neuen beziehen.
+16.00 Uhr, vor dem Wahl- oder Abstimmungssonntag beim Büro für
+Wahlen und Abstimmungen bzw. bei den Gemeindeverwaltungen
+einen neuen beziehen.
+
+4)
+
+5)
+
+6
+
+§ 4 Abs. 3 und 4 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9.
+2007); Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+§ 5: Abs. 2 eingefügt durch GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02); dadurch wurde der
+bisherige Abs. 2 zu Abs. 3; Abs. 3 (bisher Abs. 2) in der Fassung des vorgenannten GRB.
+
+Wahlgesetz
+
+132.100
 
 II. Stimmabgabe
 
@@ -456,27 +483,12 @@ Persönliche Stimmabgabe
 § 7. Für die persönliche Stimmabgabe bestehen Wahllokale mit versiegelbaren Urnen.
 2
 Die Öffnungszeiten werden vom Regierungsrat bzw. den Gemeinderäten festgelegt.
-
-4)
-
-§ 4: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
-14. 9. 2004 (wirksam seit 1. 1. 2005).
-5)
-SR 161.5.
-6)
-§§ 5 Abs. 2, 8, 35 und 72 Abs. 3: Umbenennung des Kontrollbüros anlässlich der
-Organisationsstrukturänderung (RRB vom 14. 1. 1997) in «Einwohnerdienste
-Basel-Stadt».
-
-6
-
-Wahlgesetz
-
-132.100
-
 Briefliche Stimmabgabe
-§ 8. Die briefliche Stimmabgabe ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig. Die Wahl- und Stimmzettel müssen bis 12.00
-Uhr des Tages vor dem Wahl- und Abstimmungssonntag beim Kontrollbüro7) bzw. bei der Gemeindekanzlei eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben in jedem Fall unberücksichtigt.
+§ 8.6) Die briefliche Stimmabgabe ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig. Die Wahl- und Stimmzettel müssen bis
+12.00 Uhr des Tages vor dem Wahl- und Abstimmungssonntag beim
+Büro für Wahlen und Abstimmungen bzw. bei der Gemeindekanzlei
+eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben
+in jedem Fall unberücksichtigt.
 Stimmabgabe durch Dritte
 § 9. Stimmberechtigte, die durch eine körperliche Behinderung nicht
 in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen
@@ -484,9 +496,21 @@ in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen
 2
 Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
 
+6)
+
+§ 8 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratschlag
+Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+
+7
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 B. Organisation
 Wahllokale
-§ 10. Das Sicherheitsdepartement8) sowie die Gemeindeverwaltungen bezeichnen die Wahllokale und richten sie ein.
+§ 10. Das zuständige Departement sowie die Gemeindeverwaltungen bezeichnen die Wahllokale und richten sie ein.7)
 2
 Die erforderliche Anzahl der Wahllokale wird durch Verordnung
 festgelegt.
@@ -502,29 +526,30 @@ Zentralwahlbüro
 § 12. Ein vom Regierungsrat bestelltes Zentralwahlbüro fasst die
 Teilergebnisse der Wahllokale zusammen und ermittelt das kantonale
 Endergebnis.
-
-7)
-8)
-
-§ 8: Siehe Fussnote 6.
-§ 10: Siehe Fussnote 4.
-
-7
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
-
 Beauftragte des Regierungsrates
-§ 13.9) Der Regierungsrat wählt Stimmberechtigte, welche die Durchführung der Urnengänge in den einzelnen Wahllokalen sowie die Ermittlung der Ergebnisse beobachten.
+§ 13.8) Der Regierungsrat wählt Stimmberechtigte, welche die Durchführung der Urnengänge in den einzelnen Wahllokalen sowie die Ermittlung der Ergebnisse beobachten.
 2
 Die Anzahl der Beauftragten wird durch Verordnung festgelegt.
 Entschädigung
 § 14. Die Mitglieder der Wahlbüros sowie die Beauftragten des Regierungsrates werden für ihre Tätigkeit entschädigt. Die Höhe der Entschädigung wird durch Verordnung festgelegt.
 Unterstützung der Bürgergemeinde
-§ 15. Die Bürgergemeinde der Stadt Basel wird bei der Vorbereitung
-und Durchführung ihrer Wahlen und Abstimmungen durch das Sicherheitsdepartement10) unterstützt.
+§ 15.9) Die Bürgergemeinde der Stadt Basel wird bei der Vorbereitung und Durchführung ihrer Wahlen und Abstimmungen durch das
+zuständige Departement unterstützt.
+
+7)
+
+§ 10 Abs. 1 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
+Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+§ 13 in der Fassung des GRB vom 12. 9. 2001 (wirksam seit 28. 10. 2001).
+9)
+§ 15 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007; Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+8)
+
+8
+
+Wahlgesetz
+
+132.100
 
 Zweiter Abschnitt:
 Gemeinsame Bestimmungen für Wahlen und Abstimmungen
@@ -539,18 +564,6 @@ Wahl- und Abstimmungsunterlagen
 § 17. Mit dem Stimmrechtsausweis sind den Stimmberechtigten die
 amtlichen Wahl- und Stimmzettel sowie die Abstimmungsunterlagen
 zuzustellen.
-
-9)
-10)
-
-8
-
-§ 13 in der Fassung des GRB vom 12. 9. 2001 (wirksam seit 28. 10. 2001).
-§ 15: Siehe Fussnote 4.
-
-Wahlgesetz
-
-132.100
 
 B. Fehlerhafte Stimmabgabe
 Ungültige Wahl- und Stimmzettel
@@ -570,6 +583,13 @@ Leere Stimmen
 § 21. Stimmen gelten als leer, wenn auf gültigen Stimmzetteln eine
 von mehreren Fragen nicht beantwortet ist.
 
+9
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 C. Ergebnisse
 Ermittlung
 § 22. Bei der Ermittlung des Ergebnisses einer Wahl oder Abstimmung fallen die ungültigen und leeren Wahl- und Stimmzettel sowie die
@@ -583,14 +603,6 @@ Wahlbüro in einem von mindestens drei Mitgliedern zu unterzeichnenden Protokoll
 Das Zentralwahlbüro nimmt ein Schlussprotokoll auf.
 3
 Der Inhalt der Protokolle wird durch Verordnung festgelegt.
-
-9
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
-
 Publikation
 § 24. Das Ergebnis der Wahlen und Abstimmungen wird unter Hinweis auf das Beschwerderecht im Kantonsblatt publiziert.
 2
@@ -601,13 +613,25 @@ Regierungsrat zu.
 Validierung
 § 25. Nach unbenutztem Ablauf der Beschwerdefrist oder nach Abschluss des Beschwerdeverfahrens stellt der Grosse Rat auf Antrag des
 Ratsbüros das Ergebnis der Wahlen, der Regierungsrat das Ergebnis
-der Abstimmungen verbindlich fest.11)
+der Abstimmungen verbindlich fest.10)
 2
 Diese Beschlüsse werden im Kantonsblatt publiziert.
 
+10)
+
+10
+
+§ 25 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+
+Wahlgesetz
+
+132.100
+
 Dritter Abschnitt: Abstimmungen
 Anwendbare Bestimmungen
-§ 26. Neben den Vorschriften dieses Gesetzes finden auf Abstimmungen die Vorschriften des Gesetzes betreffend Initiative und Referendum (IRG)12) Anwendung.
+§ 26. Neben den Vorschriften dieses Gesetzes finden auf Abstimmungen die Vorschriften des Gesetzes betreffend Initiative und Referendum (IRG)11) Anwendung.
 Amtliche Erläuterung
 § 27. Den Abstimmungsunterlagen ist eine kurze, sachliche Erläuterung des Regierungsrates zur Vorlage beizulegen, die auch den gegnerischen Auffassungen Rechnung trägt.
 Bedingte Eventualabstimmung
@@ -622,17 +646,14 @@ Für die Ermittlung des Ergebnisses einer bedingten Eventualabstimmung gilt § 2
 
 11)
 
-§ 25 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
-12)
 SG 131.100.
 
-10
-
-Wahlgesetz
+11
+1. 5. 2008 79
 
 132.100
+
+Wahlen und Abstimmungen
 
 Vierter Abschnitt: Wahlen
 A. Allgemeines
@@ -643,12 +664,13 @@ Proporzsystem
 a) der Grosse Rat;
 b) der Verfassungsrat.
 Majorzsystem
-§ 31. Nach dem Majorzwahlverfahren werden gewählt:
+§ 31.12) Nach dem Majorzwahlverfahren werden gewählt:
 a) die Mitglieder des Regierungsrates;
+abis) die Regierungspräsidentin oder der Regierungspräsident;
 b) das Mitglied des Ständerates;
 c) die Präsidentinnen und Präsidenten sowie die Statthalterinnen
 und Statthalter der ordentlichen Gerichte und deren ständige Mitglieder;
-d) 13)
+d)
 Stille Wahl
 § 32. Entspricht die Zahl der Vorgeschlagenen der Zahl der zu Wählenden, so widerruft der Regierungsrat den angesetzten Wahlgang und
 erklärt die Vorgeschlagenen als gewählt.
@@ -666,35 +688,38 @@ Grosser Rat
 2
 Die Legislaturperiode des Grossen Rates beginnt jeweils in der ersten Hälfte Februar mit der konstituierenden Sitzung des neu gewählten Rates.
 
-13)
+12)
 
-§ 31 lit. d aufgehoben durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
+12
 
-11
-1. 1. 2007 75
+§ 31 lit. abis eingefügt durch GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007; Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02); lit. d aufgehoben
+durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006; publiziert am 18. 11.
+2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+
+Wahlgesetz
 
 132.100
 
-Wahlen und Abstimmungen
-
-Regierungsrat
-§ 34. Der Regierungsrat wird auf eine Amtsdauer von vier Jahren gewählt.
+Regierungsrat und Regierungspräsidium13)
+§ 34.13) Die Mitglieder des Regierungsrates und die Regierungspräsidentin oder der Regierungspräsident werden auf eine Amtsdauer von
+vier Jahren gewählt.
 2
-Die Amtsperiode des Regierungsrates beginnt jeweils in der ersten
-Hälfte Februar mit der konstituierenden Sitzung des neu gewählten
-Grossen Rates.
+Die Amtsdauer beginnt und endet mit der Amtsdauer des Grossen
+Rates.
 3
-Eine Ersatzwahl einzelner Mitglieder des Regierungsrates erfolgt für
-den Rest der laufenden Amtsperiode.
+Eine Ersatzwahl erfolgt für den Rest der Amtsdauer.
 
 III. Vorbereitung der Wahlen
 
 i. wahlvorschläge
 Einreichung
-§ 35. Wahlvorschläge sind dem Sicherheitsdepartement14) auf dem
-amtlichen Formular einzureichen. Sie müssen spätestens am achtletzten Montag, 09.00 Uhr, vor dem Wahlsonntag im Besitz des Kontrollbüros15) sein.
+§ 35.14) Wahlvorschläge sind dem zuständigen Departement auf dem
+amtlichen Formular einzureichen. Sie müssen spätestens am achtletzten Montag, 09.00 Uhr, vor dem Wahlsonntag im Besitz des Büros für
+Wahlen und Abstimmungen sein.
+2
+Wahlvorschläge für die Wahl der Regierungspräsidentin oder des
+Regierungspräsidenten müssen spätestens am zweiten Montag, 09.00
+Uhr, nach der Wahl der sieben Mitglieder des Regierungsrates im Besitz des Büros für Wahlen und Abstimmungen sein.
 Unterzeichnung
 § 36. Die Wahlvorschläge müssen von mindestens 30, im Einerwahlkreis von mindestens 10 Stimmberechtigten, welche in der entsprechenden Gemeinde Wohnsitz haben, unterzeichnet werden.
 2
@@ -707,6 +732,21 @@ Vorgeschlagene dürfen ihren eigenen Wahlvorschlag nicht unterzeichnen.
 Die an erster Stelle, im Verhinderungsfall die an zweiter Stelle Unterzeichnenden vertreten die Wahlvorschläge gegenüber den Behörden.
 In diesem Rahmen sind die Vertreterinnen oder Vertreter berechtigt
 und verpflichtet, alle erforderlichen Erklärungen verbindlich abzugeben.
+
+13)
+
+§§ 34 samt Titel, 35, 38 und 39 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007; Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr.
+06.1970.02).
+14)
+§ 35: Siehe Fussnote 13.
+
+13
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 Inhaltliche Erfordernisse
 § 37. Jeder Wahlvorschlag muss enthalten:
 a) eine geeignete Listenbezeichnung, welche die Unterscheidung
@@ -716,21 +756,7 @@ Vorgeschlagenen;
 c) Namen, Vornamen, Geburtsjahr und Wohnadresse der Unterzeichnenden;
 d) eine von den Vorgeschlagenen unterzeichnete, unwiderrufliche
 Zustimmungserklärung zur Kandidatur.
-
-14)
-15)
-
-12
-
-§ 35: Siehe Fussnote 4.
-§ 35: Siehe Fussnote 6.
-
-Wahlgesetz
-
-132.100
-
 2
-
 Jeder Wahlvorschlag darf im übrigen nicht mehr Vorgeschlagene enthalten, als Mandate im Wahlkreis zu vergeben oder Ämter zu besetzen
 sind.
 3
@@ -740,44 +766,41 @@ dreimal aufgeführt werden.
 Bei Wahlen nach dem Majorzsystem dürfen die Vorgeschlagenen
 einmal aufgeführt werden.
 Prüfung
-§ 38. Das Sicherheitsdepartement16) überprüft die eingereichten
+§ 38.15) Das zuständige Departement überprüft die eingereichten
 Wahlvorschläge auf die Einhaltung aller massgebenden Bestimmungen. Es kann von Amtes wegen Streichungen vornehmen.
 2
-Zur Beseitigung allfälliger Unklarheiten und Mängel setzt das Sicherheitsdepartement16) den Vertreterinnen oder Vertretern eine Frist
+Zur Beseitigung allfälliger Unklarheiten und Mängel setzt das zuständige Departement den Vertreterinnen oder Vertretern eine Frist
 von drei Tagen.
 Doppelkandidatur
-§ 39. Personen, die in verschiedenen Wahlkreisen oder auf mehreren
-Wahlvorschlägen desselben Kreises kandidieren, werden vom Sicherheitsdepartement17) auf allen Wahlvorschlägen gestrichen.
+§ 39.16) Personen, die in verschiedenen Wahlkreisen oder auf mehreren Wahlvorschlägen desselben Kreises kandidieren, werden vom zuständigen Departement auf allen Wahlvorschlägen gestrichen.
 Ersatzvorschläge
-§ 40. Das Sicherheitsdepartement18) orientiert die Vertreterinnen
-oder Vertreter über die von Amtes wegen erfolgten Streichungen und
-setzt ihnen eine Frist von drei Tagen zur Einreichung von Ersatzvorschlägen.
+§ 40. Das zuständige Departement orientiert die Vertreterinnen oder
+Vertreter über die von Amtes wegen erfolgten Streichungen und setzt
+ihnen eine Frist von drei Tagen zur Einreichung von Ersatzvorschlägen.17)
 2
 Den Ersatzvorschlägen ist die Zustimmungserklärung im Sinn von
 § 37 Abs. 1 lit. d beizulegen.
+
+15)
+
+§ 38: Siehe Fussnote 13.
+§ 39: Siehe Fussnote 13.
+17)
+§ 40 Abs. 1 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
+Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+16)
+
+14
+
+Wahlgesetz
+
+132.100
 
 ii. bereinigung
 Abschluss der Bereinigung
 § 41. Nach Ablauf der für die Bereinigung der Mängel und Ergänzungen gesetzten Fristen darf an den Wahlvorschlägen nichts mehr geändert werden.
 2
-Das Sicherheitsdepartement19) nimmt die allenfalls nötigen Korrekturen selbst und endgültig vor.
-
-16)
-
-§ 38: Siehe Fussnote 4.
-§ 39: Siehe Fussnote 4.
-18)
-§ 40: Siehe Fussnote 4.
-19)
-§ 41: Siehe Fussnote 4.
-17)
-
-13
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
+Das zuständige Departement nimmt die allenfalls nötigen Korrekturen selbst und endgültig vor.18)
 
 B. Proporzwahlverfahren
 I. Wahl des Grossen Rates
@@ -805,6 +828,19 @@ Listen
 bezeichnet. Sie werden mit Ordnungsnummern versehen.
 2
 Die Listen derselben Partei oder Gruppierung tragen in allen Wahlkreisen identische Bezeichnungen und gleiche Ordnungsnummern.
+
+18)
+
+§ 41 Abs. 2 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
+Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+
+15
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 Listenverbindung
 § 44. Zwei oder mehrere Listen desselben Wahlkreises können bis
 spätestens am sechstletzten Montag vor dem Wahlsonntag durch übereinstimmende Erklärung ihrer Vertreterinnen oder Vertreter miteinander verbunden werden.
@@ -820,12 +856,6 @@ Amtliche Wahlzettel
 § 46. Den Stimmberechtigten sind sämtliche Listen ihres Wahlkreises
 als Wahlzettel zuzustellen sowie eine Freie Liste. Alle Listen haben so
 viele Linien zu enthalten, als Mandate im Wahlkreis zu vergeben sind.
-
-14
-
-Wahlgesetz
-
-132.100
 
 iii. wahlhandlung
 Grundsatz
@@ -849,6 +879,12 @@ Bei Verwendung der Freien Liste können Bezeichnung oder Ordnungsnummer einer Li
 Als Freie Liste gilt auch jene Liste, deren Bezeichnung und Ordnungsnummer gestrichen und nicht durch eine andere Bezeichnung
 oder Nummer ersetzt sind.
 
+16
+
+Wahlgesetz
+
+132.100
+
 iv. auszählung
 Listenstimmen
 § 49. Die Listenstimmen einer Partei ergeben sich aus der Summe
@@ -862,13 +898,6 @@ Ungültige Stimmen und leere Linien auf einer Freien Liste fallen ausser Betrach
 4
 Überzählige Stimmen für eine Kandidatin oder einen Kandidaten
 sowie Stimmen für überzählige Kandidatinnen oder Kandidaten bleiben unberücksichtigt.
-
-15
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
 
 v. wahlkreise mit mehreren sitzen
 Zuteilung der Sitze
@@ -888,6 +917,14 @@ Der erste noch offene Sitz wird jener Liste zugeteilt, die den grössten
 Quotienten aufweist.
 3
 Dieses Verfahren wird wiederholt, bis alle Mandate vergeben sind.
+
+17
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 Gleichheit der Quotienten
 § 54. Haben zwei oder mehrere Listen auf den letzten Sitz zufolge
 Gleichheit der Quotienten das gleiche Anrecht, so hat die Liste den
@@ -906,13 +943,6 @@ von der Sitzverteilung ausgeschlossen.
 3
 Die Gesamtzahl der auf die verbleibende Listenverbindung entfallenen Sitze wird auf die Einzellisten in entsprechender Anwendung der
 §§ 52–54 verteilt.
-
-16
-
-Wahlgesetz
-
-132.100
-
 Ermittlung der Gewählten
 § 56. Für die auf jede Liste entfallenen Sitze sind die Kandidatinnen
 und Kandidaten gewählt, welche die meisten Stimmen erhalten haben.
@@ -934,6 +964,12 @@ Gewählt ist, wer die meisten Stimmen erhält.
 3
 Bei Stimmengleichheit entscheidet das Los.
 
+18
+
+Wahlgesetz
+
+132.100
+
 vii. nachrücken und ergänzungswahl
 Nachrücken
 § 59. Kann eine gewählte Person das Amt nicht antreten oder scheidet sie während der Amtsdauer aus, so erklärt der Regierungsrat die
@@ -949,14 +985,6 @@ Abs. 1 und 2.
 Machen die Unterzeichnenden der ursprünglichen Liste von ihrem
 Vorschlagsrecht keinen Gebrauch, so findet eine Wahl nach Massgabe
 von § 58 statt.
-
-17
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
-
 Ausnahmen
 § 61. Für das Nachrücken in einem Einerwahlkreis ist die Anwendung von § 60 ausgeschlossen.
 2
@@ -971,6 +999,13 @@ Wahl des Grossen Rates gewählt.
 Bei Vorliegen der entsprechenden Voraussetzungen kann § 32 Abs. 1
 und 2 zur Anwendung gelangen.
 
+19
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 C. Majorzwahlverfahren
 I. Grundsätze
 
@@ -980,6 +1015,9 @@ Wahlkreis
 Wahlkreis.
 Wählbarkeit
 § 64. Wählbar ist, wer die gesetzlichen Voraussetzungen für das betreffende Amt erfüllt, auch wenn kein Wahlvorschlag eingereicht worden ist.
+2
+Wählbar als Regierungspräsidentin oder Regierungspräsident sind
+die Mitglieder des Regierungsrates.19)
 
 ii. bereinigte wahlvorschläge
 Publikation
@@ -989,12 +1027,6 @@ Amtliche Wahlzettel
 Wahlvorschläge mit ihren Bezeichnungen und Ordnungsnummern
 sowie ein unbedruckter Wahlzettel zuzustellen. Alle Wahlzettel haben
 so viele Linien zu enthalten, wie Ämter zu besetzen sind.
-
-18
-
-Wahlgesetz
-
-132.100
 
 iii. wahlhandlung
 Grundsatz
@@ -1008,6 +1040,16 @@ Ausfüllen der Wahlzettel
 a) einen bedruckten Wahlzettel unverändert belassen;
 b) einen bedruckten Wahlzettel abändern und ergänzen;
 c) den unbedruckten Wahlzettel ausfüllen.
+
+19)
+
+20
+
+§ 64 Abs. 2 beigefügt durch GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007; Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+
+Wahlgesetz
+
+132.100
 
 iv. auszählung
 Erster Wahlgang
@@ -1030,28 +1072,30 @@ ohne Mitwirkung der übrigen Unterzeichnenden eingereicht werden.
 2
 Neue Wahlvorschläge müssen von mindestens 30 Stimmberechtigten
 unterzeichnet sein. Sie haben den Erfordernissen von § 37 zu entsprechen.
-
-19
-1. 1. 2007 75
-
-132.100
-
-Wahlen und Abstimmungen
-
 3
-
-Alle Wahlvorschläge müssen bis spätestens am Mittwoch, 12.00 Uhr,
-nach dem ersten Wahlgang im Besitz des Kontrollbüros20) sein.
+Alle Wahlvorschläge müssen bis spätestens Mittwoch, 12.00 Uhr,
+nach dem ersten Wahlgang im Besitz des Büros für Wahlen und Abstimmungen sein.20)
 4
 Die Publikation der Wahlvorschläge mit Bezeichnungen und Ordnungsnummern hat unverzüglich nach deren Bereinigung im Kantonsblatt zu erfolgen.
 Neuer Stimmrechtsausweis
-
 § 73. Die Stimmberechtigten erhalten mindestens zehn Tage vor dem
 Urnengang einen neuen Stimmrechtsausweis sowie die amtlichen
 Wahlzettel gemäss § 66.
 Wahlhandlung
 § 74. Für die Stimmabgabe gelten die Bestimmungen der §§ 67 und
 68 sinngemäss.
+20)
+
+§ 72 Abs. 3 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
+Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+
+21
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 Relatives Mehr
 § 75. Im zweiten Wahlgang sind diejenigen Kandidatinnen und Kandidaten gewählt, welche die meisten Stimmen erhalten haben.
 2
@@ -1066,6 +1110,41 @@ Wahl des Grossen Rates statt.
 2
 Eine Ersatzwahl einzelner Mitglieder des Regierungsrates findet innert nützlicher Frist statt.
 
+ibis. wahl des regierungspräsidiums21)
+Zeitpunkt; Wahlvorschläge
+§ 76a.21) Sind die sieben Mitglieder des Regierungsrates gewählt, so
+findet in der Regel innert vier Wochen die Wahl der Regierungspräsidentin oder des Regierungspräsidenten statt.
+2
+Wahlvorschläge für die Wahl der Regierungspräsidentin oder des
+Regierungspräsidenten müssen von mindestens fünf Stimmberechtigten unterzeichnet sein. Sie haben den Erfordernissen von § 37 zu entsprechen.
+Relatives Mehr
+§ 76b.22) Wer die meisten Stimmen auf sich vereinigt, und auch als
+Mitglied des Regierungsrates feststeht, ist gewählt.
+2
+Bei Stimmengleichheit entscheidet das Los.
+Ersatzwahl des Regierungspräsidiums
+§ 76c.23) Scheidet jemand sowohl als Regierungspräsidentin oder als
+Regierungspräsident als auch als Mitglied des Regierungsrates aus, so
+findet zunächst die Ersatzwahl für ein siebtes Mitglied des Regierungsrates statt. In der Regel innert vier Wochen nach dieser Ersatzwahl findet die Ersatzwahl der Regierungspräsidentin oder des Regierungspräsidenten statt.
+2
+Scheidet jemand allein als Regierungspräsidentin oder als Regierungspräsident aus, so findet innert nützlicher Frist die Ersatzwahl der
+Regierungspräsidentin oder des Regierungspräsidenten statt.
+21)
+
+Abschnittstitel Ibis samt §§ 76a.–76c. eingefügt durch GRB vom 27. 6. 2007
+(wirksam seit 13. 9. 2007; Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr.
+06.1970.02).
+22)
+§ 76b: Siehe Fussnote 21.
+23)
+§ 76c: Siehe Fussnote 21.
+
+22
+
+Wahlgesetz
+
+132.100
+
 ii. wahl in den ständerat
 Amtsdauer und Zeitpunkt
 § 77. Das Mitglied des Ständerates wird auf eine Amtsdauer von vier
@@ -1074,21 +1153,11 @@ Jahren gewählt. Die Wahl findet jeweils gleichzeitig mit der Nationalratswahl s
 Eine Ersatzwahl erfolgt für den Rest der laufenden Amtsperiode. Sie
 findet innert nützlicher Frist statt.
 
-20)
-
-20
-
-§ 72 Abs. 3: Siehe Fussnote 6.
-
-Wahlgesetz
-
-132.100
-
 iii. wahlen in die gerichte
 Anwendbare Vorschriften
 § 78. Auf die Wahlen nach § 31 lit. c finden neben den Vorschriften
 dieses Gesetzes die Bestimmungen des Gerichtsorganisationsgesetzes
-(GOG)21) Anwendung.
+(GOG)24) Anwendung.
 2
 Die Wahlen können mit anderen Urnengängen zusammengelegt
 werden.
@@ -1102,32 +1171,29 @@ Abstimmung in Frage stellen.
 2
 Für die Nachzählung sind die Beauftragten des Regierungsrates
 sowie Mitglieder des oder der betroffenen Wahlbüros zuständig. Die
-Mitglieder des oder der Wahlbüros werden vom Sicherheitsdepartement22) bezeichnet.23)
+Mitglieder des oder der Wahlbüros werden vom zuständigen Departement bezeichnet.25)
 3
 Die Stimmberechtigten haben keinen Anspruch auf die Anordnung
 einer Nachzählung gemäss dieser Bestimmung.
 
-Sechster Abschnitt: Rechtspflege
-A. Eidgenössische Wahlen und Abstimmungen
-Anwendbare Vorschriften
-§ 80. Für Beschwerden bei eidgenössischen Wahlen und Abstimmungen gelten Art. 77ff. des Bundesgesetzes über die politischen Rechte24).
-
-21)
+24)
+25)
 
 SG 154.100.
-§ 79 Abs. 2: Siehe Fussnote 4.
-23)
-§ 79 Abs. 2 geändert durch GRB vom 12. 9. 2001 (wirksam seit 28. 10. 2001).
-24)
-SR 161.1.
-22)
+§ 79 Abs. 2 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007;
+Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
 
-21
-1. 1. 2007 75
+23
+1. 5. 2008 79
 
 132.100
 
 Wahlen und Abstimmungen
+
+Sechster Abschnitt: Rechtspflege
+A. Eidgenössische Wahlen und Abstimmungen
+Anwendbare Vorschriften
+§ 80. Für Beschwerden bei eidgenössischen Wahlen und Abstimmungen gelten Art. 77ff. des Bundesgesetzes über die politischen Rechte26).
 
 B. Kantonale Wahlen und Abstimmungen
 Beschwerden
@@ -1138,7 +1204,7 @@ b) wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen 
 2
 Die Beschwerde ist innert fünf Tagen seit Kenntnis des Beschwerdegrundes, spätestens jedoch am fünften Tag nach Publikation der Ergebnisse im Kantonsblatt, schriftlich und begründet einzureichen.
 Aufschiebende Wirkung
-§ 82.25) Aufschiebende Wirkung hat die Beschwerde, wenn der Regierungsrat sie anordnet. § 87 bleibt vorbehalten.
+§ 82.27) Aufschiebende Wirkung hat die Beschwerde, wenn der Regierungsrat sie anordnet. § 87 bleibt vorbehalten.
 Entscheid
 § 83. Stellt der Regierungsrat auf Beschwerde hin oder von Amtes
 wegen Unregelmässigkeiten fest, so trifft er vor Schluss des Wahl- oder
@@ -1146,8 +1212,22 @@ Abstimmungsverfahrens die notwendigen Anordnungen zu deren Behebung.
 2
 Bei Vorliegen von Unregelmässigkeiten, die nach Art und Umfang
 geeignet waren, das Resultat wesentlich zu beeinflussen, hebt der Regierungsrat die Wahl oder Abstimmung auf.
-Beschwerde an das Verwaltungsgericht26)
-§ 84.26) Gegen Entscheide des Regierungsrates über Wahl- und Abstimmungsbeschwerden gemäss § 83 kann beim Verwaltungsgericht
+
+26)
+27)
+
+24
+
+SR 161.1.
+§§ 82, 84 samt Titel und 87 in der Fassung des GRB vom 15. 11. 2006 (wirksam
+seit 13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+
+Wahlgesetz
+
+132.100
+
+Beschwerde an das Verwaltungsgericht28)
+§ 84.28) Gegen Entscheide des Regierungsrates über Wahl- und Abstimmungsbeschwerden gemäss § 83 kann beim Verwaltungsgericht
 Beschwerde erhoben werden.
 2
 Die Beschwerde ist innert fünf Tagen seit Eröffnung des Entscheids
@@ -1158,35 +1238,35 @@ Publikation der Entscheide und der Validierung
 § 85. Die rechtskräftigen Beschwerdeentscheide über die Gültigkeit
 oder die Aufhebung von Wahlen und Abstimmungen werden im Kantonsblatt publiziert. Entscheide über die Gültigkeit sind mit der verbindlichen Feststellung der Ergebnisse zu publizieren.
 
-25)
-
-§§ 82, 84 samt Titel und 87 in der Fassung des GRB vom 15. 11. 2006 (wirksam
-seit 13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-26)
-§ 84 samt Titel: Siehe Fussnote 25.
-
-22
-
-Wahlgesetz
-
-132.100
-
 C. Neuer Wahlgang
 Termin
 § 86. Wird durch Aufhebung einer Wahl oder Abstimmung deren
 Wiederholung erforderlich, so sind unverzüglich die entsprechenden
 Anordnungen zu treffen.
 Ausübung des Mandates
-§ 87.27) Die gemäss § 56 gewählten Mitglieder des Grossen Rates
+§ 87.29) Die gemäss § 56 gewählten Mitglieder des Grossen Rates
 haben bis zur Aufhebung der Wahl Sitz und Stimme.
 2
 In den übrigen Fällen üben die Gewählten ihr Amt erst aus, wenn
 ihre Wahl rechtskräftig für gültig erklärt worden ist.
 
+28)
+29)
+
+§ 84 samt Titel: Siehe Fussnote 27.
+§ 87: Siehe Fussnote 27.
+
+25
+1. 5. 2008 79
+
+132.100
+
+Wahlen und Abstimmungen
+
 Siebter Abschnitt: Schlussbestimmungen
 Änderung des bisherigen Rechts
 § 88. Das Gesetz über die Geschäftsordnung des Grossen Rates vom
-24. März 198828) wird wie folgt geändert:29)
+24. März 198830) wird wie folgt geändert:31)
 Aufhebung des bisherigen Rechts
 § 89. Mit Inkrafttreten dieses Gesetzes ist das Gesetz betreffend
 Wahlen und Abstimmungen vom 29. April 1976 aufgehoben.
@@ -1197,17 +1277,14 @@ Inkrafttreten
 sowie der Übergangsbestimmung vom 21. April 1994 der §§ 26 Abs. 1
 und 2 und 57a der Verfassung des Kantons Basel-Stadt zu publizieren.
 Es unterliegt dem Referendum und wird mit Eintritt seiner Rechtskraft
-wirksam.30)
+wirksam.32)
 
-27)
-
-§ 87: Siehe Fussnote 25.
-SG 152.100.
-29)
-Diese Änderungen werden hier nicht abgedruckt.
 30)
-Wirksam seit 30. 12. 1994.
-28)
 
-23
-1. 1. 2007 75
+SG 152.100.
+Diese Änderungen werden hier nicht abgedruckt.
+32)
+Wirksam seit 30. 12. 1994.
+31)
+
+26
