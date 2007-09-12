@@ -1,0 +1,78 @@
+---
+jurisdiction: "GE"
+number: "J 6 25.01"
+title: "Règlement sur l'accueil et le placement d'enfants hors du foyer familial"
+lang: "fr"
+version: "2007-09-13"
+source: "https://www.lexfind.ch/tolv/179116/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31768"
+format: "pdf"
+---
+
+Règlement sur l'accueil et le placement d'enfants
+hors du foyer familial
+(RAPEF)
+
+J 6 25.01
+
+Tableau historique
+du 5 septembre 2007
+(Entrée en vigueur : 13 septembre 2007)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+
+Chapitre I Principe
+Art. 1 Compétence
+1 L'office de la jeunesse (ci-après : office) exerce les compétences attribuées au département de l'instruction publique par la loi sur l'accueil et le placement d'enfants hors du foyer
+familial, du 27 janvier 1989.
+2 Sont réservées les compétences du service de l'enseignement privé pour les écoles et institutions d'enseignement privées, conformément au règlement relatif à l'enseignement privé,
+du 28 juillet 1971, et celles de la direction générale de l'enseignement primaire.
+
+Chapitre II Information sur l'identité des parents biologiques
+Art. 2 Compétence générale
+En sa qualité d'office approprié chargé de conseiller l'enfant, l'office traite les demandes fondées sur l'article 268c du code civil suisse.
+Art. 3 Collaboration avec la direction cantonale de l'état civil
+1 L'office traite dans leur intégralité, si nécessaire en collaboration avec la direction cantonale de l'état civil, les demandes émanant de personnes âgées de moins de 18 ans.
+2 L'office transfère les demandes émanant de personnes de plus de 18 ans à la direction cantonale de l'état civil qui les traite alors dans leur intégralité.
+3 L'office ou la direction cantonale de l'état civil peuvent faire appel à des instances extérieures pour obtenir des renseignements utiles, voire proposer un accompagnement social.
+4 L'instance contactée rend un rapport final à l'office ou à la direction cantonale de l'état civil.
+
+Chapitre III Emoluments
+Art. 4 Prestations soumises à émolument
+1 Sont soumises à émolument les prestations suivantes :
+a) la procédure d'adoption, lors du dépôt de la requête : 500 F;
+b) dans le cadre d'une recherche sur l'identité des parents biologiques :
+1° les frais administratifs facturés tels que les traductions,
+2° les frais de recherches effectuées par des tiers, particulièrement lors de recherches à l'étranger.
+2 Sont réservés les émoluments au sens de l'ordonnance fédérale sur les émoluments en matière d'état civil, du 27 octobre 1999.
+Art. 5 Echéance
+1 L'émolument échoit lors de la remise de la facture.
+2 Le délai de paiement est de 30 jours à compter de l'échéance.
+Art. 6 Réduction d'émolument
+Sur demande, l'émolument fixé par l'office peut être réduit ou remis si les intéressés font valoir de justes motifs.
+
+Chapitre IV Amendes
+Art. 7 Compétence
+1 L'office est compétent pour prononcer la sanction prévue à l'article 26 de l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue d'adoption, du 19 octobre 1977.
+2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+
+Chapitre V Dispositions finales et transitoires
+Art. 8 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+RSG
+
+Intitulé
+
+J 6 25.01
+
+R sur l’accueil et le placement d’enfants hors du foyer familial
+
+Modification : néant
+
+Date d'adoption
+05.09.2007
+
+Entrée en vigueur
+13.09.2007
