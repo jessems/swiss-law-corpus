@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.462"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/120542/de"
+version: "2007-09-15"
+source: "https://www.lexfind.ch/tolv/120543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21819"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ weder Teil des Hauptfachs noch der Nebenfächer sind.
 den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät, in der die Anforderungen für die einzelnen Studiengänge gemäss § 3 sowie die Modalitäten der Prüfungen
 und Leistungsnachweise geregelt werden.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
@@ -90,7 +90,7 @@ Business Studies
 Mastergrad
 
 § 8. 1 Die Fakultät verleiht für ein erfolgreich absolviertes Masterstudium in den nachstehenden Fächern die folgenden akademischen
-Grade:7
+Grade:8
 – MSc in Mathematik / Master of Science in Mathematics
 – MSc in Physik / Master of Science in Physics
 – MSc in Chemie / Master of Science in Chemistry
@@ -112,6 +112,11 @@ Business Studies
 – MSc in Erdwissenschaften / Master of Science in Earth Sciences
 – MSc in Medizinischer Biologie / Master of Science in Medical
 Biology
+– MSc in Computergestützten Wissenschaften / Master of Science in
+Computational Sciences
+– MSc in Computergestützter Biologie und Bioinformatik / Master
+of Science in Computational Biology and Bioinformatics
+– MSc in Neuronalen Systemen und Informationsverarbeitung / Master of Science in Neural Systems and Computation
 2 Diese Titel können mit zusätzlichen Spezifikationen versehen
 werden. Die Studienordnung regelt die Einzelheiten. Der englische
 Titel «Master of Science» wird mit «MSc» abgekürzt.
@@ -131,13 +136,7 @@ massgebend.
 Bachelordiplom einer universitären Hochschule oder einen gleich- zu den Masterstudiengängen
 wertigen Abschluss voraus.
 2 Inhaberinnen und Inhaber eines Bachelor-Diploms der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich werden zu den Masterstudiengängen in der entsprechenden Studienrichtung ohne zusätzliche Bedingungen zugelassen.
-3 Entsprechende Abschlüsse in- und ausländischer Universitäten
-erlauben ebenfalls die prüfungsfreie Zulassung.
-4 Die Universität kann den Abschluss eines Masterstudiums vom
-Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen,
-die während des Masterstudiums zu erwerben sind (Zulassung mit
-Auflagen).
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 3
 
@@ -145,6 +144,12 @@ Auflagen).
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
+3 Entsprechende Abschlüsse in- und ausländischer Universitäten
+erlauben ebenfalls die prüfungsfreie Zulassung.
+4 Die Universität kann den Abschluss eines Masterstudiums vom
+Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen,
+die während des Masterstudiums zu erwerben sind (Zulassung mit
+Auflagen).
 5 Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Anforderungen
 gestellt werden. Die Studienordnung regelt die Einzelheiten.
 6 Die Überprüfung der Abschlüsse gemäss Abs. 1 erfolgt nach
@@ -182,19 +187,17 @@ Regelcurriculum
 Regelcurriculum fest, das so konzipiert ist, dass Vollzeit-Studierende
 in einem Semester mindestens 30 Kreditpunkte erwerben können.
 
-Maximale
-Studienzeit
-
-§ 17. Die maximale Studienzeit für das Bachelor- bzw. das Masterstudium beträgt das Doppelte der Richtstudienzeit, vom Beginn des
-jeweiligen Studiums an gerechnet. Wer innerhalb dieser Frist die
-Bedingungen für den Erwerb des Bachelor- bzw. Mastergrades nicht
-erfüllt hat, kann an der Mathematisch-naturwissenschaftlichen Fakultät keinen Abschluss mehr erwerben. Die Fakultät kann auf begründetes Gesuch hin längere Studienzeiten bewilligen.
 4
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
 415.462
 
+§ 17. Die maximale Studienzeit für das Bachelor- bzw. das Mas- Maximale
+terstudium beträgt das Doppelte der Richtstudienzeit, vom Beginn des Studienzeit
+jeweiligen Studiums an gerechnet. Wer innerhalb dieser Frist die
+Bedingungen für den Erwerb des Bachelor- bzw. Mastergrades nicht
+erfüllt hat, kann an der Mathematisch-naturwissenschaftlichen Fakultät keinen Abschluss mehr erwerben. Die Fakultät kann auf begründetes Gesuch hin längere Studienzeiten bewilligen.
 § 18. Für jedes Modul wird auf Grund eines Leistungsnachweises Vergabe von
 eine festgelegte Anzahl von Kreditpunkten und in der Regel eine Note Kreditpunkten
 vergeben.
@@ -222,19 +225,20 @@ werden, wiederum mit der Möglichkeit einer einmaligen Repetition.
 Bei einem Hauptfachwechsel wird dieses Recht im neuen Studium
 nicht eingeschränkt, wenn im abgebrochenen Studium bereits Wahlpflichtmodule repetiert und/oder substituiert wurden. Wahlmodule
 können unbeschränkt substituiert werden.
-4 Studierende, welche an anderen Hochschulen wegen nicht
-bestandener Module oder Prüfungen von der Fortsetzung ihres Studiums ausgeschlossen worden sind, können an der Mathematischnaturwissenschaftlichen Fakultät nicht in die Studiengänge eintreten,
-für welche ein derartiges oder ein inhaltlich vergleichbares Modul an
-der Mathematisch-naturwissenschaftlichen Fakultät im jeweiligen Studiengang Pflichtmodul ist. Bestandene Module oder vergleichbare
-Studienleistungen können auf Gesuch hin angerechnet werden.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 5
 
 415.462
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
+
+4 Studierende, welche an anderen Hochschulen wegen nicht
+bestandener Module oder Prüfungen von der Fortsetzung ihres Studiums ausgeschlossen worden sind, können an der Mathematischnaturwissenschaftlichen Fakultät nicht in die Studiengänge eintreten,
+für welche ein derartiges oder ein inhaltlich vergleichbares Modul an
+der Mathematisch-naturwissenschaftlichen Fakultät im jeweiligen Studiengang Pflichtmodul ist. Bestandene Module oder vergleichbare
+Studienleistungen können auf Gesuch hin angerechnet werden.
 
 Kreditpunkte
 für gleiche
@@ -272,16 +276,17 @@ a. Hauptfach und b. Nebenfach.
 maximal 30 KP. Die Studienordnung regelt in den einzelnen Fächern
 die Gewichtung von Haupt- und Nebenfächern. Es ist möglich, dass
 ein Studiengang kein Nebenfach enthält.
-3 Eine Masterarbeit und die themenübergreifende Masterprüfung
-sind obligatorische Elemente des Masterstudiums. Für die Masterarbeit werden je nach Fach 30 bis 60, für die themenübergreifende
-Masterprüfung maximal 10 Kreditpunkte vergeben; die Details regelt
-die Studienordnung.
 
 6
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
 415.462
+
+3 Eine Masterarbeit und die themenübergreifende Masterprüfung
+sind obligatorische Elemente des Masterstudiums. Für die Masterarbeit werden je nach Fach 30 bis 60, für die themenübergreifende
+Masterprüfung maximal 10 Kreditpunkte vergeben; die Details regelt
+die Studienordnung.
 
 2. Teil: Vorschriften über die Vergabe von Kreditpunkten
 1. Abschnitt: Kreditpunkte und Leistungsnachweise
@@ -312,20 +317,23 @@ einem Universitäts-, einem Fakultäts- oder einem Fachwechsel ent- bereits
 erworbener
 scheidet die Fakultät.
 Kreditpunkte
-§ 31. 1 Die Studierenden erhalten einmal pro Semester eine Auf- Mitteilung der
-stellung über die bisher erworbenen Kreditpunkte und die erzielten StudienresulNoten. Sie sind verpflichtet, allfällige Unstimmigkeiten innert 30 Ta- tate, Rekurs
-gen dem Studiendekanat zu melden. Nach Ablauf dieser Frist gelten
-die aufgeführten Daten als akzeptiert.
-2 Der Rekurs richtet sich nach der Verordnung über Organisation
-und Verfahren der Rekurskommission der Zürcher Hochschulen vom
-19. Oktober 19982.
-1. 10. 06 - 54
+
+1. 10. 07 - 58
 
 7
 
 415.462
+Mitteilung der
+Studienresultate, Rekurs
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
+
+§ 31. 1 Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten
+Noten. Sie sind verpflichtet, allfällige Unstimmigkeiten innert 30 Tagen dem Studiendekanat zu melden. Nach Ablauf dieser Frist gelten
+die aufgeführten Daten als akzeptiert.
+2 Der Rekurs richtet sich nach der Verordnung über Organisation
+und Verfahren der Rekurskommission der Zürcher Hochschulen vom
+19. Oktober 19982.
 
 2. Abschnitt: Modulprüfungen (gemäss § 26 lit. a)
 Leistungsüberprüfungen
@@ -362,20 +370,18 @@ Kandidatin oder der Kandidat der Prüfung fern oder bricht diese ab,
 kann die Fakultät beim Vorliegen triftiger und belegbarer Gründe
 oder eines ärztlichen Zeugnisses eine Ausnahme von dieser Regelung
 bewilligen. Andernfalls gilt das Modul als definitiv nicht bestanden.
-3 Wird das Modul wiederholt, kann die Modul-Prüfung nur noch
-einmal abgelegt werden.
-
-3. Abschnitt: Andere Leistungsnachweise (gemäss § 26 lit. b–g)
-Zuständigkeit
-
-§ 37. Die Modulverantwortlichen sind zuständig für die Leistungsnachweise bei Modulen gemäss § 26 lit. b–g, für die keine Modulprüfungen durchgeführt werden.
-
 8
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
 415.462
 
+3 Wird das Modul wiederholt, kann die Modul-Prüfung nur noch
+einmal abgelegt werden.
+
+3. Abschnitt: Andere Leistungsnachweise (gemäss § 26 lit. b–g)
+§ 37. Die Modulverantwortlichen sind zuständig für die Leis- Zuständigkeit
+tungsnachweise bei Modulen gemäss § 26 lit. b–g, für die keine Modulprüfungen durchgeführt werden.
 § 38. Der oder die Modulverantwortliche legt fest, ob oder unter Nachholen von
 welchen Bedingungen nicht erfüllte Leistungsnachweise oder Teil- Leistungsleistungen innerhalb einer festgelegten Frist einmalig überarbeitet nachweisen
 oder nachgeholt werden können.
@@ -397,16 +403,8 @@ ben: Physik, Biochemie, Geographie, Erdwissenschaften.
 verfassen. Diese wird benotet.
 § 44. Die Anzahl der Kreditpunkte für die Bachelorarbeit bzw. Kreditpunkte
 die Masterarbeit wird für jedes Fach in der Studienordnung festgelegt.
-§ 45. Eine Person aus dem Kreis der ordentlichen und ausser- Durchführung
-ordentlichen Professorinnen und Professoren, der Assistenzprofesso- und Benotung
-rinnen und -professoren, der Titularprofessorinnen und -professoren
-und der Privatdozentinnen und Privatdozenten überwacht die Durchführung der Bachelorarbeit bzw. der Masterarbeit und ist zuständig für
-die Erteilung der Note.
-§ 46. 1 Wird eine Bachelor- bzw. Masterarbeit mit einer ungenü- Wiederholung
-genden Note bewertet, so kann einmal eine weitere Arbeit zu einem
-neuen Thema verfasst werden.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 9
 
@@ -414,6 +412,17 @@ neuen Thema verfasst werden.
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
+Durchführung
+und Benotung
+
+§ 45. Eine Person aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren, der Titularprofessorinnen und -professoren
+und der Privatdozentinnen und Privatdozenten überwacht die Durchführung der Bachelorarbeit bzw. der Masterarbeit und ist zuständig für
+die Erteilung der Note.
+
+Wiederholung
+
+§ 46. 1 Wird eine Bachelor- bzw. Masterarbeit mit einer ungenügenden Note bewertet, so kann einmal eine weitere Arbeit zu einem
+neuen Thema verfasst werden.
 2 Wenn auch die zweite Bachelorarbeit bzw. die zweite Masterarbeit ungenügend ist, kann die Kandidatin / der Kandidat im betreffenden Fach an der Mathematisch-naturwissenschaftlichen Fakultät
 den Bachelorgrad bzw. den Mastergrad nicht mehr erwerben.
 
@@ -453,16 +462,15 @@ verliehener Titel
 § 52. Wird ein derartiges Verhalten nachträglich aufgedeckt, so
 kann die Fakultät einen bereits verliehenen Titel entziehen.
 
-8. Abschnitt: Validierung der Prüfungsergebnisse
-Validierung
-
-§ 53. Der Fakultätsausschuss validiert nach jeder Prüfungsperiode die Ergebnisse der Modulprüfungen.
-
 10
 
 Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
 415.462
+
+8. Abschnitt: Validierung der Prüfungsergebnisse
+§ 53. Der Fakultätsausschuss validiert nach jeder Prüfungsperi- Validierung
+ode die Ergebnisse der Modulprüfungen.
 
 9. Abschnitt: Fakultätsfremde Module und Nebenfächer
 § 54. Für fakultätsfremde Module und Nebenfächer erfolgt die Kreditpunkte
@@ -487,21 +495,26 @@ und ausgewiesen.
 § 58. Die Diplomurkunden werden in deutscher und in englischer Sprache und
 Sprache abgefasst. Sie tragen die Unterschrift des Dekans und des Formales
 Rektors sowie die Siegel der Universität und der Fakultät.
-§ 59. 1 Die Diplomurkunden enthalten die Bachelornote bzw. die Inhalt
+
+1. 10. 07 - 58
+
+11
+
+415.462
+
+Rahmenordnung – Studium Bachelor- und Master-Studiengänge
+
+Inhalt
+
+§ 59. 1 Die Diplomurkunden enthalten die Bachelornote bzw. die
 Masternote sowie die Noten für das Hauptfach und die Nebenfächer
 gemäss § 57 Abs. 2. Allfällige Nebenfächer werden auch dann aufgeführt, wenn sie nicht getrennt benotet sind.
 2 Die Liste der im betreffenden Studiengang absolvierten Module
 samt zugehörigen Noten wird dem Diplom beigegeben, ebenso Note
 und Titel der Masterarbeit bzw., falls vorhanden, der Bachelorarbeit.
-1. 10. 06 - 54
 
-11
-
-415.462
 Diploma
 supplement
-
-Rahmenordnung – Studium Bachelor- und Master-Studiengänge
 
 § 60. Zu jedem Diplom wird ein «Diploma supplement» (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
@@ -531,8 +544,20 @@ LS 415.111.7.
 3 LS 415.31.
 4 LS 415.464.
 5 SR 414.205.1.
-6 Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
-7 Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
 2
 
 12
+
+Rahmenordnung – Studium Bachelor- und Master-Studiengänge
+
+415.462
+
+6
+
+Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+7 Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+8 Fassung gemäss URB vom 20. August 2007 (OS 62, 378). In Kraft seit 15. September 2007.
+
+1. 10. 07 - 58
+
+13
