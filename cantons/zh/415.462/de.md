@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.462"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/415.462-054.html"
+version: "2007-09-15"
+source: "https://zh.odat.ch/cc/415.462-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21819"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,6 +86,9 @@ Es wird unterschieden zwischen:
 - MSc in Umweltwissenschaften / Master of Science in Environmental Sciences
 - MSc in Erdwissenschaften / Master of Science in Earth Sciences
 - MSc in Medizinischer Biologie / Master of Science in Medical Biology
+- MSc in Computergestützten Wissenschaften / Master of Science in Computational Sciences
+- MSc in Computergestützter Biologie und Bioinformatik / Master of Science in Computational Biology and Bioinformatics
+- MSc in Neuronalen Systemen und Informationsverarbeitung / Master of Science in Neural Systems and Computation
 
 <sup>2</sup> Diese Titel können mit zusätzlichen Spezifikationen versehen werden. Die Studienordnung regelt die Einzelheiten. Der englische Titel «Master of Science» wird mit «MSc» abgekürzt.
 
@@ -105,7 +108,7 @@ Das Masterstudium vermittelt den Studierenden eine vertiefte wissenschaftliche A
 
 Für die Zulassung zum Bachelorstudium ist das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^3] massgebend.
 
-###### § 12[^2] Zulassung zu den Masterstudiengängen
+###### § 12[^4] Zulassung zu den Masterstudiengängen
 
 <sup>1</sup> Die Zulassung zum Masterstudium setzt grundsätzlich das Bachelordiplom einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
 
@@ -117,7 +120,7 @@ Für die Zulassung zum Bachelorstudium ist das Reglement über die Zulassung zum
 
 <sup>5</sup> Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Anforderungen gestellt werden. Die Studienordnung regelt die Einzelheiten.
 
-<sup>6</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^4] der Schweizerischen Universitätskonferenz.
+<sup>6</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^5] der Schweizerischen Universitätskonferenz.
 
 ###### § 13 Weitere Zulassungsmöglichkeiten zum Masterstudium
 
@@ -129,7 +132,7 @@ In allen andern Fällen, insbesondere bei Fachhochschulabschlüssen, entscheidet
 
 Der Bachelorgrad wird verliehen, wenn innerhalb der Maximalstudienzeit 180 Kreditpunkte erworben worden sind. Davon müssen mindestens 90 Kreditpunkte an der Universität Zürich erworben worden sein. Ferner müssen alle weiteren Bedingungen gemäss Studienordnung erfüllt sein. Die Fakultät kann Ausnahmen bewilligen.
 
-###### § 15[^2] Verleihung des Mastergrades
+###### § 15[^4] Verleihung des Mastergrades
 
 Für das Masterstudium sind je nach Fach 90 oder 120 Kreditpunkte erforderlich. Der Mastergrad wird verliehen, wenn innerhalb der Maximalstudienzeit die erforderliche Anzahl Kreditpunkte erworben, eine Masterarbeit angenommen und die themenübergreifende Masterprüfung (vergleiche §§ 39–41) bestanden worden ist sowie alle weiteren Bedingungen gemäss Studienordnung erfüllt sind. Mindestens die Hälfte der Kreditpunkte muss an der Universität Zürich erworben worden sein. Die Fakultät kann Ausnahmen bewilligen.
 
@@ -153,11 +156,11 @@ Studierende sind im Rahmen der Vorschriften der Studienordnung frei, wie viele u
 
 <sup>1</sup> Für jedes Modul ist eine Einschreibung erforderlich. Diese enthält auch die Anmeldung für den Leistungsnachweis.
 
-<sup>2</sup> Die Modulverantwortlichen legen im kommentierten Vorlesungsverzeichnis einen Abmeldetermin fest, bis zu dem sich die Studierenden von einem Modul abmelden können. Dieser Termin liegt in der Regel im letzten Drittel der Moduldauer. Später erfolgende Abmeldungen sind nur noch aus wichtigen und belegbaren Gründen möglich.[^2]
+<sup>2</sup> Die Modulverantwortlichen legen im kommentierten Vorlesungsverzeichnis einen Abmeldetermin fest, bis zu dem sich die Studierenden von einem Modul abmelden können. Dieser Termin liegt in der Regel im letzten Drittel der Moduldauer. Später erfolgende Abmeldungen sind nur noch aus wichtigen und belegbaren Gründen möglich.[^4]
 
 <sup>3</sup> Wer die Kriterien für den Leistungsnachweis eines Moduls insbesondere wegen Fernbleibens, Nichtabgabe oder Abbruchs nicht erfüllt, hat den Leistungsnachweis nicht bestanden. Die Fakultät kann beim Vorliegen triftiger und belegbarer Gründe oder eines ärztlichen Zeugnisses eine bereits erfolgte Anmeldung auf Antrag nachträglich annulieren.
 
-###### § 21[^2] Wiederholung von Modulen
+###### § 21[^4] Wiederholung von Modulen
 
 <sup>1</sup> Nicht bestandene Module können in der Regel einmal wiederholt werden. Die Ausnahme wird in § 36 ausgeführt.
 
@@ -236,7 +239,7 @@ Kreditpunkte werden erteilt, wenn die Leistung mit bestanden bzw. bei Erteilung 
 
 <sup>1</sup> Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten Noten. Sie sind verpflichtet, allfällige Unstimmigkeiten innert 30 Tagen dem Studiendekanat zu melden. Nach Ablauf dieser Frist gelten die aufgeführten Daten als akzeptiert.
 
-<sup>2</sup> Der Rekurs richtet sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen vom 19. Oktober 1998[^5].
+<sup>2</sup> Der Rekurs richtet sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen vom 19. Oktober 1998[^6].
 
 ## 2. Abschnitt: Modulprüfungen (gemäss § 26 lit. a)
 
@@ -392,14 +395,15 @@ Zu jedem Diplom wird ein «Diploma supplement» (Diplomzusatz) in deutscher und 
 
 ###### § 61 Übergangsbestimmungen
 
-<sup>1</sup> Diese Rahmenordnung tritt auf den 1. September 2004 in Kraft. Studierende, die ihr Studium vor diesem Zeitpunkt begonnen haben, können dieses bis spätestens 30. April 2012 nach der Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich vom 24. August 2001[^6] abschliessen. Ab dem Beginn des Wintersemesters 2004/05 kann die Fakultät schriftliche Gesuche für den Wechsel zur neuen Studienordnung bewilligen. Die ersten Bachelor-Studiengänge beginnen im Wintersemester 2004/05, daran anschliessende Master-Studiengänge im Wintersemester 2007/08. Fachweise können Master-Studiengänge bereits ab dem Wintersemester 2004/05 angeboten werden. Für fakultätsfremde Fächer, in denen das ECTS-System noch nicht eingeführt ist, legt die Fakultät in Absprache mit den Fächern Anrechnungsskalen für die erbrachten Studienleistungen in KP fest.
+<sup>1</sup> Diese Rahmenordnung tritt auf den 1. September 2004 in Kraft. Studierende, die ihr Studium vor diesem Zeitpunkt begonnen haben, können dieses bis spätestens 30. April 2012 nach der Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich vom 24. August 2001[^7] abschliessen. Ab dem Beginn des Wintersemesters 2004/05 kann die Fakultät schriftliche Gesuche für den Wechsel zur neuen Studienordnung bewilligen. Die ersten Bachelor-Studiengänge beginnen im Wintersemester 2004/05, daran anschliessende Master-Studiengänge im Wintersemester 2007/08. Fachweise können Master-Studiengänge bereits ab dem Wintersemester 2004/05 angeboten werden. Für fakultätsfremde Fächer, in denen das ECTS-System noch nicht eingeführt ist, legt die Fakultät in Absprache mit den Fächern Anrechnungsskalen für die erbrachten Studienleistungen in KP fest.
 
-<sup>2</sup> Studierende, die auf das Wintersemester 2005/06 in die Masterstudiengänge in Umweltwissenschaften und Medizinischer Biologie aufgenommen worden sind, setzen ihr Studium ab Wintersemester 2006/07 im zweiten Studienjahr gemäss den in der Studienordnung festgelegten Bedingungen fort.[^7]
+<sup>2</sup> Studierende, die auf das Wintersemester 2005/06 in die Masterstudiengänge in Umweltwissenschaften und Medizinischer Biologie aufgenommen worden sind, setzen ihr Studium ab Wintersemester 2006/07 im zweiten Studienjahr gemäss den in der Studienordnung festgelegten Bedingungen fort.[^8]
 
 [^1]: OS 59, 220.
-[^2]: Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+[^2]: Fassung gemäss URB vom 20. August 2007 (OS 62, 378). In Kraft seit 15. September 2007.
 [^3]: LS 415.31.
-[^4]: SR 414.205.1.
-[^5]: LS 415.111.7.
-[^6]: LS 415.464.
-[^7]: Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+[^4]: Fassung gemäss URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
+[^5]: SR 414.205.1.
+[^6]: LS 415.111.7.
+[^7]: LS 415.464.
+[^8]: Eingefügt durch URB vom 29. Mai 2006 (OS 61, 190). In Kraft seit 1. September 2006.
