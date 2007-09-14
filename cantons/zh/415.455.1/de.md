@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.455.1"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/131300/de"
+version: "2007-09-15"
+source: "https://www.lexfind.ch/tolv/131302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23353"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ keit von Kreditpunkten an einen Abschluss auf 12 Jahre beschränken. Anrechnungs
 dauer von
 Kreditpunkten
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
@@ -129,7 +129,7 @@ vorsehen.
 § 14. 1 Für das Studium an der Philosophischen Fakultät wird Latinum
 Kenntnis des Lateins vorausgesetzt.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 3
 
@@ -209,7 +209,7 @@ Vorliegen triftiger und belegbarer Gründe oder eines ärztlichen Zeugnisses ein
 annullieren. Der Antrag ist unmittelbar nach Kenntnis des Verhinderungsgrunds oder in der Regel spätestens innert 10 Tagen nach dem
 Termin des Leistungsnachweises einzureichen. Zu ärztlichen Zeugnissen kann die Fakultät eine Zweitmeinung oder ein vertrauensärztliches Gutachten verlangen.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 5
 
@@ -303,7 +303,7 @@ tuten und Seminaren.
 anwesend zu sein, die oder der einen akademischen Abschluss auf
 Stufe Lizenziat bzw. Master oder höher besitzt.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 7
 
@@ -403,7 +403,7 @@ die Bedingungen der Studienordnung erfüllt sind,
 die Masterarbeit angenommen ist und
 die modulübergreifenden Prüfungen bestanden sind.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 Verleihung des
 Mastergrades
@@ -467,13 +467,10 @@ Studiengänge an der Philosophischen Fakultät
 415.455.1
 
 § 47. 1 Die ersten Bachelor-Studiengänge einschliesslich Zusatz- Übergangsstudium gemäss § 17 beginnen im Wintersemester 2006/07, daran bestimmungen
-anschliessende Master-Studiengänge im Herbstsemester 2008/09. Mit
-Beginn des Herbstsemesters 2007/08 kann die Fakultät schriftliche
-Gesuche für den Wechsel zur neuen Studienordnung bewilligen. Diese
-Fristen gelten mit Ausnahme des Hauptfachs Psychologie: Der MasterStudiengang mit Hauptfach Psychologie beginnt im Herbstsemester
-2009/10, mit Beginn des Herbstsemesters 2008/09 kann die Fakultät
-schriftliche Gesuche für den Wechsel im Hauptfach Psychologie zur
-neuen Studienordnung bewilligen.
+anschliessende Master-Studiengänge im Herbstsemester 2008. Der
+Master-Studiengang mit Hauptfach Psychologie beginnt im Herbstsemester 2009. Mit Beginn des Herbstsemesters 2007 kann die Fakultät
+schriftliche Gesuche für den Wechsel zur neuen Studienordnung
+bewilligen.5
 2 Studierenden, die die Zwischenprüfung gemäss Prüfungsordnung
 vom 26. Februar 20013 absolviert haben, wird bei Übertritt in das
 Bachelor-Studium für die im Hauptfach absolvierte Zwischenprüfung
@@ -488,9 +485,10 @@ OS 61, 98.
 LS 415.31.
 3 LS 415.454.
 4 SR 414.205.1.
+5 Fassung gemäss URB vom 20. August 2007 (OS 62, 377). In Kraft seit 15. September 2007.
 2
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 11
 
@@ -610,6 +608,6 @@ m. Modulübergreifende Prüfungen
 oder m.
 Die Modulelemente a bis d beziehen sich auf Veranstaltungen im Umfang von 2 Semesterwochenstunden.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 13
