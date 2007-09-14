@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.455.1"
 title: "Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/415.455.1-054.html"
+version: "2007-09-15"
+source: "https://zh.odat.ch/cc/415.455.1-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23353"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -322,7 +322,7 @@ Diese Rahmenordnung tritt per 1. September 2006 in Kraft. Studierende, die ihr S
 
 ###### § 47 Übergangsbestimmungen
 
-<sup>1</sup> Die ersten Bachelor-Studiengänge einschliesslich Zusatzstudium gemäss § 17 beginnen im Wintersemester 2006/07, daran anschliessende Master-Studiengänge im Herbstsemester 2008/09. Mit Beginn des Herbstsemesters 2007/08 kann die Fakultät schriftliche Gesuche für den Wechsel zur neuen Studienordnung bewilligen. Diese Fristen gelten mit Ausnahme des Hauptfachs Psychologie: Der Master-Studiengang mit Hauptfach Psychologie beginnt im Herbstsemester 2009/10, mit Beginn des Herbstsemesters 2008/09 kann die Fakultät schriftliche Gesuche für den Wechsel im Hauptfach Psychologie zur neuen Studienordnung bewilligen.
+<sup>1</sup> Die ersten Bachelor-Studiengänge einschliesslich Zusatzstudium gemäss § 17 beginnen im Wintersemester 2006/07, daran anschliessende Master-Studiengänge im Herbstsemester 2008. Der Master-Studiengang mit Hauptfach Psychologie beginnt im Herbstsemester 2009. Mit Beginn des Herbstsemesters 2007 kann die Fakultät schriftliche Gesuche für den Wechsel zur neuen Studienordnung bewilligen.[^5]
 
 <sup>2</sup> Studierenden, die die Zwischenprüfung gemäss Prüfungsordnung vom 26. Februar 2001[^4] absolviert haben, wird bei Übertritt in das Bachelor-Studium für die im Hauptfach absolvierte Zwischenprüfung im entsprechenden Hauptfach des Bachelor-Studiums eine in der Studienordnung festgelegte Anzahl von Punkten – maximal jedoch 60 – angerechnet. Die Anrechnung von in den Nebenfächern absolvierten Leistungen erfolgt «sur dossier» gemäss den im Anhang 2 genannten Rahmenpunktzahlen.
 
@@ -382,3 +382,4 @@ Die Modulelemente a bis d beziehen sich auf
 [^2]: LS 415.31.
 [^3]: SR 414.205.1.
 [^4]: LS 415.454.
+[^5]: Fassung gemäss URB vom 20. August 2007 (OS 62, 377). In Kraft seit 15. September 2007.
