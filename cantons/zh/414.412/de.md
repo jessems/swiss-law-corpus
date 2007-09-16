@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2006-10-23"
-source: "https://zh.odat.ch/cc/414.412-056.html"
+version: "2007-09-17"
+source: "https://zh.odat.ch/cc/414.412-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,11 +18,11 @@ Die Schulleitung beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zweck
+###### § 1[^2] Zweck
 
-Das Reglement regelt das Aufnahmeverfahren an die PHZH. Es stützt sich auf das Gesetz über die Pädagogische Hochschule Zürich (PHG, vom 25. Oktober 1999)[^2].
+Das Reglement regelt das Zulassungsverfahren an die Pädagogische Hochschule Zürich (PHZH). Es stützt sich auf das Gesetz über die Pädagogische Hochschule Zürich (PHG vom 25. Oktober 1999)[^3].
 
-###### § 2[^3] Aufnahmekommission
+###### § 2[^4] Aufnahmekommission
 
 Für Aufgaben im Zusammenhang mit dem Aufnahmeverfahren setzt die Schulleitung eine Aufnahmekommission ein. Die Aufgaben und die Zusammensetzung der Kommission werden in einer Richtlinie festgehalten.
 
@@ -30,13 +30,18 @@ Für Aufgaben im Zusammenhang mit dem Aufnahmeverfahren setzt die Schulleitung e
 
 ## A. Allgemeine Zulassungsvoraussetzungen
 
-###### § 3 Vorbildung
+###### § 3[^2] Vorbildung
 
-Kandidatinnen und Kandidaten für die Studiengänge Primarstufe und Sekundarstufe I, die keinen eidgenössisch anerkannten Maturitätsausweis besitzen, haben ein Aufnahmeverfahren gemäss den nachfolgenden §§ 8 ff. zu absolvieren. Für den Studiengang Vorschulstufe gelten besondere Regelungen (§ 19).
+Kandidatinnen und Kandidaten, die keinen eidgenössisch anerkannten Maturitätsausweis oder als gleichwertig anerkannten Vorbildungsausweis besitzen, haben ein Aufnahmeverfahren gemäss den §§ 8 ff. zu absolvieren.
 
-###### § 4 Anerkennung
+###### § 4[^2] Anerkennung
 
-Die Prorektorin oder der Prorektor Ausbildung entscheidet, welche Vorbildungsausweise als gleichwertig zu einem eidgenössisch anerkannten Maturitätsausweis anerkannt werden. Als gleichwertige Vorbildungsausweise gelten insbesondere anerkannte Diplome einer Fachhochschule.
+<sup>1</sup> Die Anerkennung von Vorbildungsausweisen richtet sich nach den Vorgaben der Anerkennungsreglemente der Eidgenössischen Konferenz der kantonalen Erziehungsdirektoren (EDK)\*. \*Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999; Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999
+
+<sup>2</sup> Ohne Aufnahmeverfahren zum Studiengang Vorschulstufe zugelassen werden auch Kandidatinnen und Kandidaten mit:
+
+- a. einem Abschluss einer anerkannten Fachmittelschule (FMS) oder Diplommittelschule (DMS),
+- b. einer Fachmaturität für das Berufsfeld Pädagogik.
 
 ###### § 5 Deutschkenntnisse
 
@@ -46,33 +51,43 @@ Fremdsprachige Bewerberinnen und Bewerber, die auf Grund ihrer Vorbildung ohne P
 
 Zur Abklärung des Leumunds und der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister einzureichen. Die Prorektorin oder der Prorektor Ausbildung kann weitere Abklärungen anordnen und insbesondere Einsicht in Strafurteile verlangen.
 
-###### § 7[^3] Gesundheitliche und persönliche Eignung
+###### § 7[^4] Gesundheitliche und persönliche Eignung
 
 <sup>1</sup> Zur Abklärung der gesundheitlichen Eignung ist ein ärztliches Zeugnis zuhanden der Vertrauensärztin oder des Vertrauensarztes der Pädagogischen Hochschule einzureichen. Die Vertrauensärztin oder der Vertrauensarzt ist von der ärztlichen Schweigepflicht zu entbinden und meldet der Aufnahmekommission Bedenken über die gesundheitliche Eignung. Diese ordnet weitere Abklärungen an wie insbesondere die Begutachtung durch eine spezialisierte Fachperson.
 
-<sup>2</sup> Bestehen Zweifel an der persönlichen oder gesundheitlichen Eignung, kann die Aufnahmekommission Antrag auf Nichtaufnahme an den Prorektor Ausbildung zuhanden der Schulleitung stellen.
+<sup>2</sup> Bestehen Zweifel an der persönlichen oder gesundheitlichen Eignung, kann die Aufnahmekommission Antrag auf Nichtaufnahme an die Prorektorin oder den Prorektor Ausbildung zuhanden der Schulleitung stellen.[^2]
+
+###### § 7a[^5] Zulassung zum Aufnahmeverfahren
+
+<sup>1</sup> Personen ohne eidgenössisch anerkannte gymnasiale Maturität oder anerkannten Vorbildungsausweis gemäss § 4 werden zum Aufnahmeverfahren an die PHZH zugelassen, wenn sie eine der folgenden Voraussetzungen erfüllen:
+
+- a. eidgenössisch anerkannte Berufsmaturität,
+- b. Fachmaturität,
+- c. Abschluss einer anerkannten Fachmittelschule oder Diplommittelschule,
+- d. Abschluss einer mindestens dreijährigen anerkannten Berufsbildung und dreijährige Berufserfahrung,
+- e. Abschluss einer anerkannten mindestens dreijährigen Handelsdiplommittelschule (nur für Vorschul- und Primarstufe).
+
+<sup>2</sup> Zum Zeitpunkt der Anmeldung für das Aufnahmeverfahren müssen die genannten Voraussetzungen erfüllt sein und die Abschlussausweise vorliegen.
 
 ## B. Allgemeines Aufnahmeverfahren für Personen ohne eidgenössisch anerkannte gymnasiale Maturität
 
-###### § 8 Festlegung der Prüfungsfächer
+###### § 8[^2] Festlegung der Prüfungsfächer
 
-<sup>1</sup> Für Bewerberinnen und Bewerber mit einem anerkannten Diplom einer dreijährigen Diplommittelschule, einer Handelsdiplommittelschule oder einer Berufsmittelschule werden die Prüfungsfächer auf Grund eines standardisierten Verfahrens von der Ressortleitung Aufnahmeverfahren festgelegt.
+<sup>1</sup> Für Bewerberinnen und Bewerber mit einem Abschluss einer anerkannten dreijährigen Fachmittelschule oder Diplommittelschule, einer Fachmaturität oder einer Berufsmaturität setzt die Ressortleitung Aufnahmeverfahren die Prüfungsfächer auf Grund eines von der Aufnahmekommission standardisierten Verfahrens fest.
 
-<sup>2</sup> Für Bewerberinnen und Bewerber mit dem Diplom einer Höheren Fachschule oder mit einer anerkannten dreijährigen Berufslehre und mindestens dreijähriger Berufserfahrung oder mit einer anderen gleichwertigen Vorbildung wird individuell abgeklärt, in welchen Fächern eine Prüfung abzulegen ist. Den Entscheid, in welchen Fächern eine Prüfung abzulegen ist, fällt die Aufnahmekommission.
-
-<sup>3</sup> Zum Zeitpunkt der Anmeldung für das Aufnahmeverfahren müssen die Diplomabschlüsse vorliegen, damit die Prüfungsfächer festgelegt werden können.
+<sup>2</sup> Für die übrigen Bewerberinnen und Bewerber wird individuell abgeklärt, in welchen Fächern eine Prüfung abzulegen ist. Den Entscheid, in welchen Fächern eine Prüfung abzulegen ist, fällt die Aufnahmekommission.
 
 ###### § 9 Organisation und Durchführung der Aufnahmeprüfung
 
-Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahren zuständig. Es bestimmt die Examinatorinnen und Examinatoren sowie Expertinnen und Experten. Die Prüfungsgebühr richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^4].
+Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahren zuständig. Es bestimmt die Examinatorinnen und Examinatoren sowie Expertinnen und Experten. Die Prüfungsgebühr richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^6].
 
-###### § 10 Anforderungen
+###### § 10[^2] Anforderungen
 
-<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind definierte Aufnahmestandards massgebend. Diese werden vom Prorektorat Ausbildung genehmigt.
+<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind definierte Aufnahmestandards massgebend. Diese werden vom Prorektorat Ausbildung genehmigt. Es werden fachliche und überfachliche Kompetenzen geprüft.
 
-<sup>2</sup> Die Aufnahmestandards entsprechen einer Allgemeinbildung auf Maturitätsniveau. Es werden fachliche und überfachliche Kompetenzen geprüft.
+<sup>2</sup> Die Aufnahmestandards für die Studiengänge Primarstufe und Sekundarstufe I entsprechen einer Allgemeinbildung auf Maturitätsniveau.
 
-###### § 11 Inhalt der Aufnahmeprüfung Fachliche Kompetenzen
+###### § 11[^2] Inhalt der Aufnahmeprüfung
 
 <sup>1</sup> Alle Kandidatinnen und Kandidaten werden in folgenden Fächern geprüft:
 
@@ -83,14 +98,19 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 <sup>2</sup> Kandidatinnen und Kandidaten, welche bei der Anmeldung über eines der folgenden anerkannten Sprachdiplome verfügen, wird die obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First Certificate of Cambridge, PLIDA B).
 
-<sup>3</sup> Je nach Vorbildung werden zusätzlich folgende Fächer geprüft:
+<sup>3</sup> Kandidatinnen und Kandidaten für die Studiengänge Primarstufe und Sekundarstufe I werden je nach Vorbildung zusätzlich in folgenden Fächern geprüft:
 
-- Geschichte oder Geographie,
-- Musik oder Gestalten/Kunst oder Sport.
+- a. Geschichte oder Geographie,
+- b. Musik oder Gestalten/Kunst oder Sport.
 
-<sup>4</sup> In Fächern, in denen Vorleistungen anerkannt werden, ist keine Prüfung abzulegen.
+<sup>4</sup> Kandidatinnen und Kandidaten für den Studiengang Vorschulstufe werden zusätzlich in folgenden Fächern geprüft:
 
-<sup>5</sup>
+- a. Musik und Rhythmik,
+- b. Kunst und Gestalten.
+
+<sup>5</sup> In Fächern, in denen Vorleistungen anerkannt werden, ist keine Prüfung abzulegen.
+
+<sup>6</sup>
 
 *Überfachliche Kompetenzen*
 
@@ -132,36 +152,21 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 Werden unerlaubte Mittel verwendet, gelten alle Prüfungsteile als nicht bestanden.
 
-###### § 17 Wiederholung
+###### § 17[^2] Wiederholung
 
 <sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Das ungerundete Mittel der wiederholten Prüfungsfächer muss mindestens Note 4 betragen.
 
 <sup>2</sup> Das Assessment kann einmal wiederholt werden, frühestens zwei Jahre nach dem ersten Termin. Die Bestehensnorm entspricht § 14.
 
-<sup>3</sup> Personen, welche die Wiederholungsprüfung nicht bestehen, werden definitiv vom Studium an der Pädagogischen Hochschule ausgeschlossen.
+<sup>3</sup> Personen, welche die Wiederholungsprüfung nicht bestehen, werden definitiv vom Studium an der PHZH ausgeschlossen.
 
-###### § 18 Gültigkeitsdauer
+###### § 18[^2] Gültigkeitsdauer
 
 Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen der allgemeinen Zulassungsvoraussetzungen. Diese Frist kann durch die Prorektorin oder den Prorektor Ausbildung aus wichtigen Gründen erstreckt werden.
 
 ## C. Besondere Voraussetzungen
 
-###### § 19[^5] Studiengang Vorschulstufe/ Kindergartenstufe
-
-<sup>1</sup> Bewerberinnen und Bewerber ohne DMS-Abschluss und ohne gymnasiale Maturität absolvieren eine Aufnahmeprüfung.
-
-<sup>2</sup> Die Aufnahmeprüfung wird in folgenden Fächern abgelegt:
-
-- Deutsch
-- Mathematik
-- Naturwissenschaften
-- Fremdsprache
-- Musik und Rhythmik
-- Kunst und Gestalten
-
-<sup>3</sup> Kandidatinnen und Kandidaten, welche bei der Anmeldung über eines der folgenden anerkannten Sprachdiplome verfügen, wird die obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First Certificate of Cambridge, PLIDA B).
-
-<sup>4</sup> Zur Einschätzung der überfachlichen Kompetenzen werden in einem selektiven Assessment-Verfahren in den Dimensionen Selbstkompetenz, Sozialkompetenz und Lernen verschiedene Verhaltensmerkmale beurteilt.
+###### § 19[^7]
 
 ###### § 20 Weiterbildungs- und andere Lehrveranstaltungen
 
@@ -173,24 +178,25 @@ Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen 
 
 # III. Anmeldeverfahren
 
-###### § 21 Anmeldung
+###### § 21[^2] Anmeldung
 
-Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der Homepage der Pädagogischen Hochschule. Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Als solche
+Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der Homepage der PHZH. Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Als solche gelten insbesondere Krankheit und Unfall. Für die Anmeldung zum Aufnahmeverfahren ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^6].
 
-gelten insbesondere Krankheit und Unfall. Für die Anmeldung zum Aufnahmeverfahren ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^4].
+###### § 22[^2] Unterlagen
 
-###### § 22[^3] Unterlagen
+<sup>1</sup> Für die Anmeldung an die PHZH haben die Bewerberinnen und Bewerber zusätzlich zum Anmeldeformular folgende Unterlagen einzureichen:
 
-<sup>1</sup> Für die Anmeldung an die Pädagogische Hochschule haben die Bewerberinnen und Bewerber zusätzlich zum Anmeldeformular folgende Unterlagen einzureichen:
+- a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen (im Original oder in einer amtlich beglaubigten Abschrift),
+- b. ein Passfoto,
+- c. den Nachweis über die Bezahlung der Anmeldegebühr,
+- d. einen Strafregisterauszug oder eine gleichwertige Urkunde,
+- e. ein Arztzeugnis gemäss § 7,
+- f. eine persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen,
+- g. weitere im Einzelfall verlangte Unterlagen.
 
-- 1. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen (im Original oder in einer amtlich beglaubigten Abschrift),
-- 2. ein Passfoto,
-- 3. den Nachweis über die Bezahlung der Anmeldegebühr,
-- 4. einen Strafregisterauszug oder eine gleichwertige Urkunde,
-- 5. ein Arztzeugnis gemäss § 7,
-- 6. weitere im Einzelfall verlangte Unterlagen.
+<sup>2</sup> Bewerberinnen und Bewerber, die zuvor eine andere Hochschule besuchten, haben die Bescheinigung der Exmatrikulation einzureichen.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die zuvor eine andere Hochschule besuchten, haben die Bescheinigung der Exmatrikulation einzureichen. Für die Anmeldung zu Weiterbildungs- und anderen Veranstaltungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
+<sup>3</sup> Für die Anmeldung zu Weiterbildungs- und anderen Veranstaltungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
 
 ###### § 23 Übersetzung
 
@@ -204,73 +210,71 @@ Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge ist nicht gestatt
 
 ###### § 25 Zulassung
 
-<sup>1</sup> Die Bewerberinnen und Bewerber werden mit der Immatrikulation an der Pädagogischen Hochschule zum Studium zugelassen und erlangen die Berechtigung, Leistungen der Pädagogischen Hochschule in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt sind und die Semestergebühr bezahlt ist.
+<sup>1</sup> Die Bewerberinnen und Bewerber werden mit der Immatrikulation an der PHZH zum Studium zugelassen und erlangen die Berechtigung, Leistungen der PHZH in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt sind und die Semestergebühr bezahlt ist.[^2]
 
-<sup>2</sup> Sind die persönlichen Voraussetzungen gemäss § 8 Abs. 2 PHG[^2] nicht erfüllt, gewährt die Schulleitung der Bewerberin oder dem Bewerber vor der Antragstellung an den Schulrat das rechtliche Gehör.
+<sup>2</sup> Sind die persönlichen Voraussetzungen gemäss § 8 Abs. 2 PHG[^3] nicht erfüllt, gewährt die Schulleitung der Bewerberin oder dem Bewerber vor der Antragstellung an den Schulrat das rechtliche Gehör.
 
 <sup>3</sup> Studierende, die an einer schweizerischen Pädagogischen Hochschule infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium in ihrem gewählten Studiengang ausgeschlossen wurden, werden nicht mehr zum Studium in diesem Studiengang zugelassen.
 
-###### § 26 Anrechnung von Vorleistungen
+###### § 26[^2] Anrechnung von Vorleistungen
 
-Studienleistungen von Studierenden, die auf bewilligtes Gesuch an die Pädagogische Hochschule Zürich wechseln, können absolvierte Vorleistungen gemäss ECTS Kreditierung angerechnet werden.
+Studierenden, die auf bewilligtes Gesuch an die PHZH wechseln, können absolvierte Vorleistungen gemäss ECTS Kreditierung angerechnet werden.
 
 ###### § 27 Doppelimmatrikulation
 
 <sup>1</sup> Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist nicht gestattet.
 
-<sup>2</sup> Bewerber bzw. Bewerberinnen, die zuvor an einer anderen Pädagogischen Hochschule studierten, haben die schriftliche Exmatrikulation dieser Hochschule einzureichen.
+<sup>2</sup> Bewerberinnen und Bewerber, die zuvor an einer anderen Pädagogischen Hochschule studierten, haben die schriftliche Exmatrikulation dieser Hochschule einzureichen.[^2]
 
-###### § 28 Immatrikulationspflicht
+###### § 28[^2] Immatrikulationspflicht
 
-Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange sie die Leistungen der Pädagogischen Hochschule beziehen.
+Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange sie die Leistungen der PHZH beziehen.
 
-###### § 29 Studienunterbruch/Auslandsemester
+###### § 29[^2] Studienunterbruch und Mobilitätsstudium
 
-<sup>1</sup> Studierende, die aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst und Absolvierung von Auslandsemestern das Studium unterbrechen müssen, kann Urlaub gewährt werden.
+<sup>1</sup> Studierenden, die aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst das Studium unterbrechen müssen, kann während maximal zweier Semester Urlaub gewährt werden. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben jedoch keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Departementsleitung. Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen.
 
-<sup>2</sup> Während des Studienunterbruchs bzw. maximal zweier Auslandsemester bleiben die betreffenden Studierenden immatrikuliert, sie haben jedoch keine Semestergebühren zu entrichten.
-
-<sup>3</sup> Über Urlaubsgesuche entscheidet die Departementsleitung. Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen.
+<sup>2</sup> Während eines Mobilitätsstudiums an einer anderen Hochschule im In- oder Ausland von maximal zwei Semestern bleiben die betreffenden Studierenden an der PHZH immatrikuliert und haben weiterhin die Semestergebühren zu entrichten.
 
 ###### § 30 Nachweis der Immatrikulation
 
-<sup>1</sup> Immatrikulierte Personen, die Leistungen der Pädagogischen Hochschule in Anspruch nehmen, müssen sich mittels Legitimationskarte ausweisen.
+<sup>1</sup> Immatrikulierte Personen, die Leistungen der PHZH in Anspruch nehmen, müssen sich mittels Legitimationskarte ausweisen.[^2]
 
 <sup>2</sup> Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
 
 ###### § 31 Änderung persönlicher Daten
 
-<sup>1</sup> Die Studierenden sind verpflichtet, Änderungen von Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei der Pädagogischen Hochschule unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
+<sup>1</sup> Die Studierenden sind verpflichtet, Änderungen von Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei der PHZH unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.[^2]
 
 <sup>2</sup> Adressänderungen sind innert zehn Tagen bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
 
-###### § 32 Streichung der Immatrikulation
+###### § 32[^2] Streichung der Immatrikulation
 
-Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen der Pädagogischen Hochschule in Anspruch zu nehmen.
+Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen der PHZH in Anspruch zu nehmen.
 
-###### § 33 Gründe
+###### § 33[^2] Gründe
 
 Die Streichung der Immatrikulation wird bewirkt durch:
 
-- 1. Schriftliche Austrittserklärung des oder der Studierenden.
-- 2. Entscheid des Schulrats:
-  - a. bei schwer wiegendem Verstoss gegen die Disziplinarordnung,
-  - b. bei Dahinfallen der persönliche Zulassungsvoraussetzungen.
-- 3. Entscheid der Schulleitung:
-  - a. bei definitivem Ausschluss infolge ungenügender Leistungen oder mangelnder Eignung,
-  - b. bei Nichtbezahlung der Semestergebühren trotz Mahnung
+- a. schriftliche Austrittserklärung des oder der Studierenden.
+- b. Entscheid des Schulrats:
+  - 1. bei schwerwiegendem Verstoss gegen die Disziplinarordnung,
+  - 2. bei Dahinfallen der persönlichen Zulassungsvoraussetzungen.
+- c. Entscheid der Schulleitung:
+  - 1. bei definitivem Ausschluss infolge ungenügender Leistungen oder mangelnder Eignung,
+  - 2. bei Nichtbezahlung der Semestergebühren trotz Mahnung.
 
 # V. Gaststudierende sowie Hörerinnen und Hörer
 
-###### § 34 Gaststudierende der Immatrikulation
+###### § 34 Gaststudierende und Immatrikulation
 
-<sup>1</sup> Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen. Es besteht dafür kein Rechtsanspruch. Im Übrigen finden die Bestimmungen des 3. Teils sinngemäss Anwendung.
+<sup>1</sup> Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen. Es besteht dafür kein Rechtsanspruch. Im Übrigen finden die Bestimmungen des 3. Abschnitts sinngemäss Anwendung.[^2]
 
 <sup>2</sup> Gaststudierende sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
 
 ###### § 35 Hörerinnen und Hörer
 
-<sup>1</sup> Als Hörerinnen und Hörer können Personen nach vollendetem 17. Altersjahr eingeschrieben werden, die ohne Immatrikulation an höchstens 6 Modulen pro Semester teilnehmen. Es besteht kein Rechtsanspruch auf Einschreibung. Im Übrigen finden die Bestimmungen des 3. Teils sinngemäss Anwendung.
+<sup>1</sup> Als Hörerinnen und Hörer können Personen nach vollendetem 17. Altersjahr eingeschrieben werden, die ohne Immatrikulation an höchstens 6 Modulen pro Semester teilnehmen. Es besteht kein Rechtsanspruch auf Einschreibung. Im Übrigen finden die Bestimmungen des 3. Abschnitts sinngemäss Anwendung.[^2]
 
 <sup>2</sup> Hörerinnen und Hörer sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
 
@@ -282,18 +286,12 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und ersetzt das Reglement vom 9. September 2002.
 
-<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren.
-
-###### § 37 Übergangsbestimmungen
-
-Prüfungsfächer (§ 11)
-
-<sup>1</sup> Für die Festlegung der Prüfungsfächer (fachliche Kompetenzen) ist für die Anwendung des neuen Reglements das Datum des Anmeldeschlusses für das Aufnahmeverfahren massgebend. Für Kandidatinnen und Kandidaten, welche die Anmeldetermine für das Aufnahmeverfahren bis Ende des Jahres 2004 wahrgenommen haben, werden die Prüfungsfächer nach dem zum damaligen Zeitpunkt gültigen Reglement festgelegt.
-
-<sup>2</sup> Für die Beurteilung der überfachlichen Kompetenzen (Assessment) kommen für alle Kandidatinnen und Kandidaten die ab 1. Januar 2005 geltenden Definitionen zur Anwendung. Umfang: Deutsch schriftlich (§ 12) Die Dauer von 4 Stunden gilt erstmals für die Aufnahmeprüfung im August/September 2005.
+<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^7]
 
 [^1]: OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am 3. Februar 2005.
-[^2]: LS 414.41.
-[^3]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
-[^4]: LS 414.20.
-[^5]: Fassung gemäss B vom 4. September 2006 (OS 62, 56). In Kraft seit 23. Oktober 2006.
+[^2]: Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^3]: LS 414.41.
+[^4]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
+[^5]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^6]: LS 414.20.
+[^7]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
