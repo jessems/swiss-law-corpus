@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la faculté des sciences"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/54509/fr"
+version: "2007-09-18"
+source: "https://www.lexfind.ch/tolv/54510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -18,10 +18,9 @@ Règlement
 d’études et d’examens de la faculté des sciences
 
 Etat au
-er
-1 octobre 2006
+18 septembre 2007
 
-Le Conseil de faculté,
+Le Conseil de faculté de la faculté des sciences,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
 novembre 20021);
 vu l'article 15 du règlement général de l’Université (RGU), du 10 septembre
@@ -34,13 +33,14 @@ CHAPITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier 1Le présent règlement fixe les objectifs généraux des études
-à la faculté des sciences ainsi que les conditions et la procédure d’acquisition
-des différents grades et titres pour les filières suivantes:
-a) Bachelor of science avec orientation (baccalauréat universitaire en
+Article premier5) 1Le présent règlement fixe les objectifs généraux des
+études à la faculté des sciences ainsi que les conditions et la procédure
+d’acquisition des différents grades et titres pour les filières suivantes:
+a) Bachelor of Science dans une branche d'études (baccalauréat universitaire
+ès sciences);
+b) Master of Science dans une branche d'études (maîtrise universitaire ès
 sciences);
-b) Master of science avec orientation (maîtrise universitaire en sciences);
-c) Doctorat en sciences avec orientation.
+c) Doctorat ès sciences dans une branche d'études.
 2
 
 Il détermine en outre les autres certificats et attestations délivrés par la faculté
@@ -53,20 +53,13 @@ plans d'études aboutissant à la délivrance de titres communs.
 Champ
 d'application
 
-Art. 2 1Le présent règlement s'applique aux grades, titres, certificats et
+Art. 26) 1Le présent règlement s'applique aux grades, titres, certificats et
 attestations mentionnés à l'article premier.
 2
 
 Il s'applique à toutes les personnes qui sont candidates à l'obtention d'un tel
 grade, titre, certificat ou attestation et qui sont admises à l'Université de
 Neuchâtel, conformément à l'article 65 de la loi sur l'Université, du 5 novembre
-2002. Il s'applique également aux auditeurs, dans la mesure où ces personnes
-demandent à valider des crédits ECTS par un des modes d'évaluation prévus
-à l'article 17.
-3
-
-Sont réservées:
-
 FO 2004 No 78
 1)
 RSN 416.10
@@ -77,10 +70,28 @@ RSN 416.182
 4)
 La forme masculine désigne aussi bien les personnes de sexe féminin que de sexe
 masculin.
+5)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+6)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
 
 1
 
 416.320
+2002. Il s'applique également aux auditeurs, dans la mesure où ces personnes
+demandent à valider des crédits ECTS par un des modes d'évaluation prévus
+à l'article 17.
+2bis
+
+Il s'applique également aux candidats qui suivent un cursus partiel à la
+faculté des sciences en étant inscrits dans une autre faculté de l'Université ou
+immatriculés dans une autre haute école.
+3
+
+Sont réservées:
+
 a) les conventions de mobilité qui régissent le statut des étudiants d'autres
 universités ou établissements d'enseignement supérieur, dans la mesure où
 elles dérogent au présent règlement;
@@ -90,9 +101,9 @@ c) les règles fédérales édictées par l’Office fédéral de la santé publ
 les études en médecine et en pharmacie.
 4
 
-Les certificats, grades et titres sanctionnant des études post-master autres
-que le Doctorat en sciences, tels que les Masters of advanced studies ou les
-écoles doctorales font également l'objet de règlements séparés.
+Les écoles doctorales ou les certificats, grades et titres sanctionnant des
+études post-Master autres que le Doctorat ès sciences, tels que les Masters of
+Advanced Studies, font également l'objet de règlements séparés.
 Validation des
 prestations
 d'études et calcul
@@ -124,76 +135,96 @@ L'enseignement est dispensé, en règle générale, en français.
 
 2
 
-Certains enseignements des filières de master peuvent, avec l'accord du
+Certains enseignements des filières de Master peuvent, avec l'accord du
 décanat, être dispensés en anglais ou dans une des langues officielles suisses
 autres que le français (allemand ou italien).
 
 CHAPITRE 2
-Bachelor of science
+Bachelor of Science
 Bachelor of
-science
+Science
 
-Art. 55) 1La filière du Bachelor of science doit permettre à toute personne
+Art. 57) 1La filière du Bachelor of Science doit permettre à toute personne
 candidate d'acquérir une solide formation de base dans une ou plusieurs
-discipline/s en sciences. En outre, le bachelor est la condition d'accès à la
-filière du master.
+discipline/s en sciences. En outre, le Bachelor est la condition d'accès à la
+filière du Master.
 2
 
-La faculté des sciences propose les filières de bachelor suivantes:
+La faculté des sciences propose les filières de Bachelor suivantes:
 
-a) Bachelor of science, orientation biologie;
-b) Bachelor of science, orientation sciences de la terre (BENEFRI);
-c) Bachelor of science, orientation chimie;
-d) Bachelor of science, orientation mathématiques;
-e) Bachelor of science, orientation informatique;
-f) Bachelor of science, orientation physique;
-g) Bachelor of science, orientation micro et nanosciences;
-h) Bachelor of science, orientation pluridisciplinaire:
-– voie sciences de la nature
-5)
+a) Baccalauréat universitaire ès sciences (Bachelor of Science) en biologie;
+b) Baccalauréat universitaire ès sciences (Bachelor of Science) en sciences
+de la terre (BENEFRI);
+7)
 
 2
 
-Teneur selon A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005
+Teneur selon A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005 et A du 9
+octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre 2007
 
 416.320
-– voie sciences et sport
-– voie ethnologie et biologie
-– voie sciences et branche hors faculté à choix.
+c) Baccalauréat universitaire
+mathématiques;
+
+ès
+
+sciences
+
+(Bachelor
+
+of
+
+Science)
+
+en
+
+d) Baccalauréat universitaire ès sciences (Bachelor of Science) en physique;
+e) Baccalauréat universitaire ès sciences (Bachelor of Science) en micro et
+nanosciences;
+f) Baccalauréat universitaire
+pluridisciplinaire:
+
+ès
+
+sciences
+
+(Bachelor
+
+of
+
+Science)
+
+– voie sciences et sport;
+– voie ethnologie et biologie.
+3
+
+La faculté des sciences propose une première année propédeutique dans les
+filières suivantes:
+a) Baccalauréat universitaire ès sciences (Bachelor of Science) en chimie;
+b) Diplôme fédéral de médecin;
+c) Baccalauréat universitaire ès sciences (Bachelor of Science) en sciences
+pharmaceutiques.
 Conditions
 d'admission
 
 Art. 6 Toute personne remplissant les conditions générales d’immatriculation
 à l’Université de Neuchâtel peut être admise dans une filière de Bachelor of
-science.
+Science.
 
 Organisation des
 cursus d’études
 
-Art. 7 1Le Bachelor of science comporte 180 crédits ECTS et se déroule en
+Art. 78) 1Le Bachelor of Science comporte 180 crédits ECTS et se déroule en
 principe sur six semestres, selon un plan d'études établi par la faculté.
 2
 
-La durée maximale pour les études de bachelor est de 10 semestres, sous
+La durée maximale pour les études de Bachelor est de 10 semestres, sous
 peine d’élimination.
 3
 
 Lorsqu'il existe de justes motifs, le décanat peut autoriser des études à temps
 partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et l'étudiant concerné.
-4
-
-La première année d’études (2 semestres) compte 60 crédits ECTS dont une
-partie s’acquiert lors d’un tronc commun.
-5
-
-Il existe deux troncs communs, à savoir un en sciences exactes
-(mathématiques, informatique, physique et micro et nanosciences) et un en
-sciences naturelles (biologie, géologie et chimie).
-6
-
-La première année du Bachelor of science en informatique ne fait partie
-d’aucun tronc commun.
 Modalités
 particulières
 
@@ -220,119 +251,132 @@ maximales sont proportionnelles au nombre de crédits ECTS.
 
 Des dérogations à l’alinéa précédent peuvent être admises par le Conseil de
 faculté. Elles doivent être motivées par l’unique intérêt des étudiants.
-Conditions
-d’obtention du
-Bachelor
 
-Art. 9 Le Bachelor of science est décerné à l'étudiant qui remplit les
-conditions suivantes:
-a) être immatriculé à l'Université de Neuchâtel et être inscrit à la faculté des
-sciences pour le bachelor considéré;
-b) avoir été immatriculé au moins deux semestres à l’Université de Neuchâtel;
-c) avoir acquis les crédits ECTS prévus par le plan d'études.
+8)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
 
 3
 
 416.320
+Conditions
+d’obtention du
+Bachelor
+
+Art. 99) Le Bachelor of Science est décerné à l'étudiant qui remplit les
+conditions suivantes:
+a) être immatriculé à l'Université de Neuchâtel et être inscrit à la faculté des
+sciences pour le Bachelor considéré;
+b) avoir été immatriculé au moins deux semestres à l’Université de Neuchâtel;
+c) avoir satisfait aux dispositions du présent règlement ainsi qu'au plan
+d'études considéré.
+
 CHAPITRE 3
-Master of science
-Masters of science Art. 10
+Master of Science
+Master of Science
 
-1
-
-La filière du Master of science doit permettre à toute personne
+Art. 1010) 1La filière du Master of Science doit permettre à toute personne
 candidate d'approfondir ses connaissances dans une ou plusieurs discipline/s
 en sciences et d’acquérir ainsi les compétences nécessaires à une activité
 professionnelle.
-
 2
 
-La faculté des sciences propose les filières suivantes de masters généraux:
+La faculté des sciences propose les filières suivantes de Masters généraux:
 
-a) Master of science, orientation biologie fonctionnelle;
-b) Master of science, orientation écologie et éthologie évolutives;
-c) Master of science, orientation biologie des parasites;
-d) Master of science, orientation sciences de la terre (BENEFRI);
-e) Master of science, orientation mathématiques;
-f) Master of science, orientation informatique (BENEFRI);
-g) Master of science, orientation physique;
-h) Master of science, orientation micro et nanotechnologie;
-i) Master of science, orientation pluridisciplinaire:
-– voie généraliste;
-– voie sciences et sport;
-– voie ethnologie et biologie;
-– voie sciences et branche hors faculté à choix.
+a) Maîtrise universitaire ès sciences (Master of Science) en sciences de la
+terre (BENEFRI);
+b) Maîtrise universitaire ès sciences (Master of Science) en mathématiques;
+c) Maîtrise universitaire ès sciences (Master of Science) en informatique
+(BENEFRI);
+d) Maîtrise universitaire ès sciences (Master of Science) en physique;
+e) Maîtrise universitaire ès sciences (Master of Science) en micro et
+nanotechnologie;
+f) Maîtrise universitaire ès sciences (Master of Science) en physiologie et
+écologie des plantes;
+g) Maîtrise universitaire ès sciences (Master of Science) en biologie des
+parasites et écoéthologie.
 3
 
-La faculté des sciences propose les filières suivantes de masters spécialisés:
+La faculté des sciences propose les filières suivantes de Masters spécialisés:
 
-a) Master of science en biogéosciences;
-b) Master of science en hydrogéologie.
+a) Maîtrise universitaire ès sciences (Master of Science) en biogéosciences;
+b) Maîtrise universitaire ès sciences (Master of Science) en hydrogéologie.
 Conditions
 d'admission
 
-Art. 11 1Ont accès aux filières de Masters of science généraux les personnes
-titulaires d'un Bachelor of science dans la même branche délivré par une haute
-école universitaire suisse ou d’un titre jugé équivalent.
+Art. 1111) 1Ont accès aux filières de Masters of Science généraux les
+personnes titulaires d'un Bachelor of Science dans la même branche délivré
+par une haute école universitaire suisse ou d’un titre jugé équivalent.
 2
 
-Les conditions d’inscription à un Master of science spécialisé au sens de
-l’article 10, alinéa 3, sont réglées par le règlement d’inscription au master
+Les conditions d’inscription à un Master of Science spécialisé au sens de
+l’article 10, alinéa 3, sont réglées par le règlement d’inscription au Master
 spécifique à la filière.
 3
 
 Si un titre n’est jugé que partiellement équivalent, l’accès à une filière de
-Master of science est possible moyennant que l’étudiant acquiert le
-complément nécessaire. Le décanat fixe le complément nécessaire dans un
-contrat pédagogique avec l’étudiant.
+Master of Science est possible moyennant le complément nécessaire, fixé
+entre le décanat et l'étudiant dans un contrat pédagogique.
+9)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+10)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+11)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+4
+
+416.320
 Organisation des
 cursus d’études
 
-Art. 12 1Le Master of science peut comporter 90 ou 120 crédits ECTS. Il se
+Art. 1212) 1Le Master of Science peut comporter 90 ou 120 crédits ECTS. Il se
 déroule en principe sur 3 ou 4 semestres, selon un plan d'études établi par la
 faculté.
 2
 
-La durée maximale pour les études de master est de 5 semestres pour un
-master à 90 ECTS et de 6 semestres pour un master à 120 ECTS, sous peine
+La durée maximale pour les études de Master est de 5 semestres pour un
+Master à 90 ECTS et de 6 semestres pour un Master à 120 ECTS, sous peine
 d’élimination.
 3
 
 Lorsqu'il existe de justes motifs, le décanat peut autoriser des études à temps
 partiel. Les modalités sont réglées dans un contrat pédagogique entre le
-décanat et l'étudiant concerné: Section 3: Mention, remise du titre et
-supplément au diplôme.
-4
+décanat et l'étudiant concerné.
+Travail de Master
 
-416.320
-Travail de master
-
-Art. 13 1Le travail de master est un travail personnel de recherche que
-l'étudiant présente à la fin de ses études de master. Le sujet du travail doit être
+Art. 13 1Le travail de Master est un travail personnel de recherche que
+l'étudiant présente à la fin de ses études de Master. Le sujet du travail doit être
 préalablement agréé par le professeur responsable.
 2
 
-Le travail de master est rédigé en principe en français. Toutefois, avec
+Le travail de Master est rédigé en principe en français. Toutefois, avec
 l'accord du professeur responsable, il peut l'être en anglais ou dans une des
 langues officielles suisses (allemand ou italien).
 3
 
-Le travail de master doit être évalué par une note suffisante. S’il est évalué
+Le travail de Master doit être évalué par une note suffisante. S’il est évalué
 par une note insuffisante, il doit être refait et ne peut être compensé.
 Conditions
 d’obtention du
-master
+Master
 
-Art. 14 1Le Master of science est décerné à l'étudiant qui remplit les
+Art. 1413) Le Master of Science est décerné à l'étudiant qui remplit les
 conditions suivantes:
 a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté des
-sciences pour le Master of science considéré;
-b) avoir acquis les crédits ECTS prévus par le plan d'études du master pour
-lequel il est inscrit;
-c) avoir présenté un mémoire de master jugé suffisant.
+sciences pour le Master of Science considéré;
+b) avoir satisfait aux conditions du présent règlement et au plan d'études
+considéré;
+c) avoir présenté un mémoire de Master jugé suffisant;
+d) avoir été immatriculé au moins deux semestres à l'Université de Neuchâtel.
 
 CHAPITRE 4
-Dispositions communes aux études de bachelor et de master
+Dispositions communes aux études de Bachelor et de Master
 Section 1: Plans d’études, modes d'évaluation, acquisition de crédits
 ECTS et équivalences
 Plans d’études
@@ -347,29 +391,33 @@ notamment en déterminant pour chaque filière:
 a) les enseignements et modules pour chaque année d'études, avec leur
 dotation en heures d'enseignement et en crédits ECTS;
 b) le nombre maximal de crédits qui peuvent être pris hors faculté;
-c) la forme et les modalités des examens ou des modes alternatifs
-d'évaluation des connaissances et des compétences, ainsi que les
-conditions de validation des crédits ECTS.
-Plan d’études
-Art. 16 1Les étudiants suivant un cursus pluridisciplinaire doivent soumettre
-individuel des
-leur plan d’études au décanat pour approbation au début de leur deuxième
-étudiants
-pluridisciplinaires à année d’études. Cette procédure s’applique par analogie pour les
-modifications de plan d’études.
-temps partiel ou
-interfacultaires
-2
+12)
 
-Les étudiants suivant un cursus à temps partiel ou étant immatriculés dans
-une autre faculté et ayant choisi de suivre une partie de leur cursus en faculté
-des sciences doivent soumettre leur plan d’études au décanat pour
-approbation au cours de leur premier semestre d’études. Cette procédure
-s’applique par analogie pour les modifications de plan d’études.
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+13)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
 
 5
 
 416.320
+c) la forme et les modalités des examens ou des modes alternatifs
+d'évaluation des connaissances et des compétences, ainsi que les
+conditions de validation des crédits ECTS.
+Plan d’études
+individuel des
+étudiants à temps
+partiel ou
+interfacultaires
+
+Art. 1614) Les étudiants suivant un cursus à temps partiel, inscrits dans une
+autre faculté ou immatriculés dans une autre haute école, et ayant choisi de
+suivre une partie de leur cursus en faculté des sciences doivent soumettre leur
+plan d’études au décanat pour approbation au cours de leur premier semestre
+d’études. Cette procédure s’applique par analogie pour les modifications de
+plan d’études.
+
 Mode d’évaluation
 
 Art. 17 1En principe, chaque enseignement prévu par les plans d'études fait
@@ -429,6 +477,14 @@ extraordinaires.
 Des dispositions spéciales d'organisation des examens peuvent être prévues.
 Elles tiennent compte, si nécessaire, des conditions particulières pouvant
 résulter entre autres de l'aspect interfacultaire ou interuniversitaire des études.
+14)
+
+6
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+416.320
 Inscription aux
 examens
 
@@ -447,10 +503,6 @@ malgré sa volonté. La demande de restitution de délai, écrite et motivée, d
 être adressée au décanat, avec pièces à l'appui, dans les dix jours qui suivent
 la cessation de l'empêchement, mais au plus tard quatorze jours avant le début
 de la session d'examens en cause.
-
-6
-
-416.320
 4
 
 Les examens d’un même module doivent être passés lors de la même
@@ -508,6 +560,10 @@ Fraude
 Art. 23 1En cas de fraude à un examen, le candidat est réputé avoir échoué à
 tous les examens de la session auxquels il s’est inscrit, y compris les examens
 auxquels il s'est déjà présenté, quel que soit le résultat.
+
+7
+
+416.320
 2
 
 En cas de fraude à un mode alternatif d’évaluation, l’étudiant est réputé avoir
@@ -527,10 +583,6 @@ fractions du module doivent être de 6 crédits ECTS au moins.
 
 Une telle requête doit parvenir au doyen au plus tard 2 semaines avant le
 délai d’inscription aux examens pour la session concernée.
-
-7
-
-416.320
 3
 
 Si la requête est admise, les notes et crédits obtenus seront comptés dans la
@@ -584,6 +636,10 @@ ou égale à 3, elle est acquise conditionnellement. Pour être validée, elle d
 être compensée par les notes des autres examens de façon à ce que le
 module ait une note de 4 au moins (moyenne pondérée par le nombre de
 crédits ECTS).
+
+8
+
+416.320
 5
 
 Un examen dont la note est inférieure à 3 entraîne un échec. Il ne peut pas
@@ -607,9 +663,6 @@ examiné dans le cadre du plan d’études.
 Un module dont la note est inférieure à 4 entraîne un échec et ne peut pas
 être compensé. En cas d’échec du module, le candidat doit refaire tous les
 examens insuffisants du module.
-8
-
-416.320
 4
 
 Le même module ne peut pas être examiné plus de trois fois.
@@ -625,8 +678,8 @@ Réussite du titre
 Art. 30 1Le candidat peut prétendre à l’obtention du titre lorsque chaque
 module est acquis au sens de l’article 28, alinéa 2, et qu’il n’a pas dépassé la
 durée maximale des études au sens des articles 7, alinéa 2, et 12, alinéa 2. Le
-candidat à un Master of science doit en outre avoir obtenu une note suffisante
-à son travail de master conformément aux articles 13, alinéa 3, et 14, lettre c.
+candidat à un Master of Science doit en outre avoir obtenu une note suffisante
+à son travail de Master conformément aux articles 13, alinéa 3, et 14, lettre c.
 2
 
 La moyenne générale de la filière est la moyenne pondérée des notes de tous
@@ -646,18 +699,26 @@ articles 7, alinéa 2, et 12, alinéa 2.
 
 Résultats
 
-Art. 32 1Les résultats des examens ne sont pas communiqués avant la fin de
-la session.
+Art. 3215) 1Les résultats des examens ne sont pas communiqués avant la fin
+de la session.
 2
 
-Chaque étudiant reçoit communication de ses résultats sous forme d'un
-procès-verbal signé par le secrétaire de faculté au nom du doyen, qui contient
-la note obtenue à chaque examen, ainsi que le nombre de crédits ECTS
-acquis.
+Chaque étudiant reçoit communication de ses résultats par voie électronique.
+
 3
 
-Seul ce procès-verbal fait foi.
+Les décisions d'échecs définitifs sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 50 al. 2. Sur demande de l'étudiant, les
+autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
+sens de l'article 50, alinéa 2.
 
+15)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+9
+
+416.320
 Mention
 
 Art. 33 Tout titre délivré porte la mention "excellent" si la moyenne générale
@@ -670,15 +731,12 @@ Art. 34 1Une fois que la personne candidate a rempli toutes les conditions de
 réussite du titre, le titre correspondant lui est conféré.
 2
 
-En plus du titre de bachelor ou de master, l'étudiant reçoit un supplément au
+En plus du titre de Bachelor ou de Master, l'étudiant reçoit un supplément au
 diplôme.
 3
 
 La cérémonie de remise des diplômes a lieu une fois par année.
 
-9
-
-416.320
 CHAPITRE 5
 Doctorat
 Objectifs du
@@ -691,8 +749,8 @@ scientifiques étendues et approfondies.
 Conditions
 d'admission
 
-Art. 36 1Le candidat au doctorat doit être immatriculé à l’Université de
-Neuchâtel. Il doit être titulaire d’un master dans une des branches enseignées
+Art. 3616) 1Le candidat au doctorat doit être immatriculé à l’Université de
+Neuchâtel. Il doit être titulaire d’un Master dans une des branches enseignées
 à la faculté, décerné par une haute école universitaire suisse ou d'un titre jugé
 équivalent. Dans ce dernier cas, le candidat doit présenter une demande de
 reconnaissance de son titre lors de son immatriculation.
@@ -703,8 +761,8 @@ directeur de thèse.
 3
 
 Le Conseil de faculté peut imposer à un candidat ayant obtenu un Master of
-science sans mention au sens du présent règlement, ou avec une orientation
-qui ne correspond pas au domaine de la thèse, de passer un examen
+Science sans mention au sens du présent règlement, ou avec une branche
+d'études qui ne correspond pas au domaine de la thèse, de passer un examen
 préliminaire écrit ou oral sur la discipline dont relève le sujet de thèse. Le
 Conseil de faculté fixe l'objet et l'échéance de l'examen et désigne les
 professeurs qui en sont responsables. Le candidat est éliminé de la filière du
@@ -721,12 +779,22 @@ deux ans à partir de son immatriculation. La validité de ces crédits est soum
 aux règles du chapitre 4 du présent règlement.
 Directeur de thèse
 
-Art. 376) Le directeur de thèse doit être choisi parmi les professeurs
+Art. 3717) Le directeur de thèse doit être choisi parmi les professeurs
 ordinaires, les professeurs extraordinaires, les professeurs assistants ou les
 directeurs de recherche de la faculté. Le décanat peut autoriser une personne
 n'appartenant pas à l'une de ces catégories à fonctionner comme directeur ou
 co-directeur de thèse.
 
+16)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+17)
+Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+
+10
+
+416.320
 Langue de la
 thèse
 
@@ -738,7 +806,7 @@ Remise du
 manuscrit et jury
 de thèse
 
-Art. 397) 1Le candidat doit remettre au directeur de thèse un manuscrit
+Art. 3918) 1Le candidat doit remettre au directeur de thèse un manuscrit
 résumant les résultats de ses travaux de recherche. Ce manuscrit peut
 comprendre des publications faites ou en cours.
 2
@@ -750,16 +818,6 @@ arrêtée par le décanat.
 
 Le jury de thèse est composé de trois membres au moins, tous titulaires d'un
 doctorat. Le directeur et, le cas échéant, le codirecteur de thèse en font partie.
-
-6)
-7)
-
-10
-
-Teneur selon et A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
-Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
-
-416.320
 Le jury de thèse doit comprendre au moins deux membres internes à
 l'Université de Neuchâtel et un expert externe à l'Université de Neuchâtel.
 4
@@ -791,7 +849,6 @@ publique
 
 membres du jury au moins. Elle a lieu en dehors des sessions d’examens. Le
 doyen peut accorder des dérogations.
-
 2
 
 Avec l'approbation du décanat, le doyen peut dispenser un expert externe à
@@ -816,6 +873,13 @@ l'institut dont il dépend.
 Sur proposition du directeur de thèse, le doyen fixe la date de la présentation
 publique, présidée par lui-même ou par un membre du décanat. Elle a lieu
 durant la période des cours et hors examens, au plus tôt deux semaines après
+18)
+
+Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+
+11
+
+416.320
 la soutenance réussie et au plus tard dans le courant du semestre suivant. Le
 doyen peut accorder des dérogations.
 Imprimatur
@@ -837,9 +901,6 @@ dispositions en vigueur édictées par le service des bibliothèques.
 
 L'impression peut être effectuée in extenso sur support papier, numérique,
 électronique ou sous forme d'un ou de plusieurs articles. Ces articles doivent
-11
-
-416.320
 représenter l'essentiel du travail de thèse. Le directeur de thèse est
 responsable du choix des articles.
 3
@@ -864,10 +925,10 @@ Art. 45 Les Doctorats en cotutelle font l'objet d’une convention.
 CHAPITRE 6
 Autres titres, certificats et attestations décernés
 Master of
-advanced studies
+Advanced Studies
 
-Art. 46 1L'Université peut décerner des Masters of advanced studies aux
-titulaires de masters d’une haute école universitaire qui ont subi avec succès
+Art. 4619) 1L'Université peut décerner des Masters of Advanced Studies aux
+titulaires de Masters d’une haute école universitaire qui ont subi avec succès
 les examens prévus par les règlements spéciaux relatifs à ces études.
 2
 
@@ -886,16 +947,27 @@ Les conditions d’obtention d’un tel titre font l’objet d’un règlement s
 Attestation de
 cours et d’examen
 
-Art. 48 1La faculté peut décerner, en accord avec le professeur chargé de
+Art. 4820) 1La faculté peut décerner, en accord avec le professeur chargé de
 l’enseignement, des attestations de suivi de cours ou d’examens, lorsque les
 cours suivis ou les examens passés ne font pas partie du plan d’études.
+
+19)
+
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+20)
+Teneur selon A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+12
+
+416.320
 2
 
 Un étudiant qui se présente à un examen qui n’est pas prévu par son plan
 d’études est soumis aux mêmes conditions que les autres étudiants suivant le
-cours. A la fin de la session d’examen, il reçoit un procès-verbal séparé pour
-cet examen. La note alors obtenue, de même que les crédits, ne seront pas
-pris en compte dans le plan d’études.
+cours. La note alors obtenue, de même que les crédits, ne seront pas pris en
+compte dans le plan d’études.
 Examen de
 sciences
 naturelles pour
@@ -922,9 +994,6 @@ correspondants.
 La réussite à cet examen est entérinée par une attestation d'examens qui
 mentionne les notes obtenues aux différentes épreuves.
 
-12
-
-416.320
 CHAPITRE 7
 Procédure et voies de droit
 Décision
@@ -943,7 +1012,7 @@ loi sur l'Université, du 5 novembre 2002.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19798), est applicable.
+197921), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -968,6 +1037,13 @@ commencé leurs études avant l’automne 2003 basculeront en principe
 automatiquement dans le nouveau système et seront soumis au présent
 règlement dès son entrée en vigueur. Ces étudiants pourront toutefois
 demander au décanat de terminer leurs études selon l'ancien système et
+21)
+
+RSN 152.130
+
+13
+
+416.320
 obtenir les anciens titres, à moins que les modifications structurelles
 intervenues entre-temps ne le permettent plus.
 3
@@ -975,8 +1051,8 @@ intervenues entre-temps ne le permettent plus.
 Les étudiants intégrés au système de Bologne verront leurs cours et examens
 validés dans le cadre de leur nouveau cursus, conformément aux dispositions
 transitoires pour le passage des étudiants du système de diplôme à celui de
-bachelor et master selon la déclaration de Bologne, adoptées par le Conseil de
-faculté et propres à chaque filière.
+Bachelor et Master selon la déclaration de Bologne, adoptées par le Conseil
+de faculté et propres à chaque filière.
 4
 
 Les notes obtenues sous un règlement antérieur répondent aux conditions de
@@ -991,15 +1067,8 @@ module ou de la série.
 
 Les étudiants ayant basculé dans le système de Bologne et ayant réussi tous
 les examens de leur 3e année en juin 2004 ou ultérieurement se verront
-attribuer des titres de bachelor. Les étudiants étant plus avancés dans leur
-cursus se verront attribuer uniquement des masters à la fin de leurs études.
-8)
-
-RSN 152.130
-
-13
-
-416.320
+attribuer des titres de Bachelor. Les étudiants étant plus avancés dans leur
+cursus se verront attribuer uniquement des Masters à la fin de leurs études.
 7
 
 Les étudiants ayant demandé de poursuivre leurs études selon leur ancien
@@ -1012,55 +1081,56 @@ concernant la
 modification du
 14 juin 2005
 
-Art. 53a9) La modification du règlement d’études et d’examens de la faculté
+Art. 53a22) La modification du règlement d’études et d’examens de la faculté
 des sciences, du 22 juin 2004, entre en vigueur pour l’année académique
-2005-2006. Le Bachelor of science, orientation pluridisciplinaire, voie
+2005-2006. Le Bachelor of Science, orientation pluridisciplinaire, voie
 généraliste et voie chimie et physique, continueront à être délivrés aux
 étudiants qui avaient choisi cette orientation avant le 1er octobre 2005.
 
-Date de
-démarrage des
-différentes filières
+Disposition
+transitoire
+concernant la
+modification du
+9 octobre 2007.
 
-Art. 54
-
-1
-
-Les filières suivantes démarrent en octobre 2004:
-
-a) Bachelor of science, orientation biologie;
-b) Bachelor of science, orientation sciences de la terre (BENEFRI);
-c) Bachelor of science, orientation chimie;
-d) Bachelor of science, orientation mathématiques;
-e) Bachelor of science, orientation informatique;
-f) Bachelor of science, orientation physique;
-g) Bachelor of science, orientation micro et nanosciences;
-h) Bachelor of science, orientation pluridisciplinaire;
-i) Master of science, orientation biologie fonctionnelle;
-j) Master of science, orientation écologie et éthologie évolutives;
-k) Master of science, orientation biologie des parasites;
-l) Master of science, orientation micro et nanotechnologie;
-m) Master of science, orientation informatique (BENEFRI);
-n) Master of science en biogéosciences;
-o) Master of science en hydrogéologie.
+Art. 53b23) 1La modification du règlement d'études et d'examens de la faculté
+des sciences, du 9 octobre 2007, entre en vigueur, avec effet rétroactif, pour le
+début de l'année académique 2007-2008.
 2
 
-Les filières suivantes démarrent en octobre 2005:
-
-a) Master of science, orientation sciences de la terre (BENEFRI);
-b) Master of science, orientation mathématiques;
-c) Master of science, orientation physique.
-3
-
-La filière suivante démarre en octobre 2006:
-
-– Master of science, orientation pluridisciplinaire.
-
-Sanctionné par arrêté du chef du Département de l'instruction publique et des
-affaires culturelles, du 29 septembre 2004.
-
-9)
+Les Bachelor of Science et Master of Science ci-dessous continueront à être
+délivrés aux étudiants inscrits dans ces filières avant l'année académique
+2007-2008:
+a) Bachelor of Science, orientation informatique;
+b) Bachelor of Science, orientation chimie;
+c) Bachelor of Science, orientation pluridisciplinaire:
+– voie sciences de la nature;
+– voie sciences et branche hors faculté;
+d) Master of Science, orientation biologie fonctionnelle;
+e) Master of Science, orientation écologie et éthologie évolutives;
+f) Master of Science, orientation biologie des parasites;
+g) Master of Science, orientation pluridisciplinaire.
+22)
+23)
 
 14
 
 Introduit par A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005
+Introduit par A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre
+2007
+
+416.320
+Date de
+démarrage des
+différentes filières
+
+Art. 5424)
+
+Sanctionné par arrêté du chef du Département de l'instruction publique et des
+affaires culturelles, du 29 septembre 2004.
+
+24)
+
+Abrogé par A du 9 octobre 2007 (FO 2007 N° 82) avec effet rétroactif au 18 septembre 2007
+
+15
