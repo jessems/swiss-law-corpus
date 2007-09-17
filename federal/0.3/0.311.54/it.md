@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2007-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070423-it-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 24 giugno 2007)
+(Stato 31 ottobre 2007)
 
 Art. 1
 
@@ -1690,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale – Conv.
 
-Campo d’applicazione il 24 giugno 20073
+Campo d’applicazione il 10 ottobre 20073
 Stati partecipanti
 
 Ratifica
@@ -1703,16 +1703,16 @@ Albania
 Algeria*
 Antigua e Barbuda
 Arabia Saudita*
-Argentina
+Argentina*
 Armenia
 Australia
 Austria
 Azerbaigian*
 Bahrein*
+Belarus*
 Belgio
 Belize*
 Benin
-Bielorussia*
 Bolivia*
 Bosnia ed Erzegovina
 Botswana
@@ -1749,10 +1749,10 @@ Danimarcaa
 23 settembre
 30 ottobre
 7 giugno
+25 giugno
 11 agosto
 26 settembre
 30 agosto
-25 giugno
 10 ottobre
 24 aprile
 29 agosto
@@ -1793,10 +1793,10 @@ Entrata in vigore
 2004
 2003
 2004 A
+2003
 2004
 2003 A
 2004
-2003
 2005
 2002
 2002
@@ -1833,9 +1833,9 @@ Entrata in vigore
 23 ottobre
 29 novembre
 7 luglio
+29 settembre
 10 settembre
 26 ottobre
-29 settembre
 29 settembre
 9 novembre
 29 settembre
@@ -1873,10 +1873,10 @@ Entrata in vigore
 2004
 2003
 2004
-2004
 2003
 2004
 2003
+2004
 2005
 2003
 2003
@@ -1922,8 +1922,9 @@ Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
-Emirati Arabi Uniti
+Emirati Arabi Uniti*
 Estonia
+Etiopia*
 Filippine
 Finlandia
 Francia
@@ -1937,6 +1938,7 @@ Grenada
 Guatemala
 Guinea
 Guinea Equatoriale
+Guinea-Bissau
 Guyana
 Honduras
 Israele*
@@ -1959,8 +1961,6 @@ Malaysia*
 Mali
 Malta
 Marocco
-Mauritania
-Maurizio
 
 26 ottobre
 17 settembre
@@ -1968,6 +1968,7 @@ Maurizio
 18 marzo
 7 maggio
 10 febbraio
+23 luglio
 28 maggio
 10 febbraio
 29 ottobre
@@ -1981,6 +1982,7 @@ Maurizio
 25 settembre
 9 novembre
 7 febbraio
+10 settembre
 14 settembre
 2 dicembre
 27 dicembre
@@ -2003,8 +2005,6 @@ Maurizio
 12 aprile
 24 settembre
 19 settembre
-22 luglio
-21 aprile
 
 32
 
@@ -2016,6 +2016,7 @@ Entrata in vigore
 2004
 2007
 2003
+2007
 2002
 2004
 2002
@@ -2029,6 +2030,7 @@ Entrata in vigore
 2003
 2004 A
 2003
+2007
 2004 A
 2003
 2006
@@ -2051,8 +2053,6 @@ Entrata in vigore
 2002
 2003
 2002
-2005 A
-2003
 
 25 novembre
 29 settembre
@@ -2060,6 +2060,7 @@ Entrata in vigore
 17 aprile
 6 giugno
 29 settembre
+22 agosto
 29 settembre
 11 marzo
 29 settembre
@@ -2073,6 +2074,7 @@ Entrata in vigore
 25 ottobre
 9 dicembre
 29 settembre
+10 ottobre
 14 ottobre
 1° gennaio
 26 gennaio
@@ -2095,8 +2097,6 @@ Entrata in vigore
 29 settembre
 24 ottobre
 29 settembre
-21 agosto
-29 settembre
 
 2006
 2003
@@ -2104,6 +2104,7 @@ Entrata in vigore
 2004
 2007
 2003
+2007
 2003
 2004
 2003
@@ -2117,6 +2118,7 @@ Entrata in vigore
 2003
 2004
 2003
+2007
 2004
 2004
 2007
@@ -2138,8 +2140,6 @@ Entrata in vigore
 2004
 2003
 2003
-2003
-2005
 2003
 
 0.311.54
@@ -2153,6 +2153,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mauritania
+Maurizio
 Messico
 Micronesia*
 Moldova*
@@ -2185,6 +2187,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Singapore*
 Slovacchia*
 Slovenia
 Spagna
@@ -2193,10 +2196,9 @@ Stati Uniti*
 Sudafrica*
 Sudan
 Suriname
-Svezia
-Svizzera
-Tagikistan
 
+22 luglio
+21 aprile
 4 marzo
 24 maggio
 16 settembre
@@ -2229,6 +2231,7 @@ Tagikistan
 22 aprile
 27 ottobre
 6 settembre
+28 agosto
 3 dicembre
 21 maggio
 1° marzo
@@ -2237,12 +2240,11 @@ Tagikistan
 20 febbraio
 10 dicembre
 25 maggio
-30 aprile
-27 ottobre
-8 luglio
 
 Entrata in vigore
 
+2005 A
+2003
 2003
 2004 A
 2005
@@ -2275,6 +2277,7 @@ Entrata in vigore
 2003
 2003
 2001
+2007
 2003
 2004
 2002
@@ -2283,10 +2286,9 @@ Entrata in vigore
 2004
 2004
 2007 A
-2004
-2006
-2002
 
+21 agosto
+29 settembre
 29 settembre
 23 giugno
 16 ottobre
@@ -2319,6 +2321,7 @@ Entrata in vigore
 29 settembre
 26 novembre
 29 settembre
+27 settembre
 2 gennaio
 20 giugno
 29 settembre
@@ -2327,10 +2330,9 @@ Entrata in vigore
 21 marzo
 9 gennaio
 24 giugno
-30 maggio
-26 novembre
-29 settembre
 
+2005
+2003
 2003
 2004
 2005
@@ -2363,6 +2365,7 @@ Entrata in vigore
 2003
 2003
 2003
+2007
 2004
 2004
 2003
@@ -2371,9 +2374,6 @@ Entrata in vigore
 2004
 2005
 2007
-2004
-2006
-2003
 
 33
 
@@ -2388,6 +2388,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia
+Svizzera
+Tagikistan
 Tanzania
 Togo
 Tunisia*
@@ -2402,6 +2405,9 @@ Vanuatu
 Venezuela*
 Zambia
 
+30 aprile
+27 ottobre
+8 luglio
 24 maggio
 2 luglio
 19 giugno
@@ -2424,6 +2430,9 @@ c
 
 Entrata in vigore
 
+2004
+2006
+2002
 2006
 2004
 2003
@@ -2438,6 +2447,9 @@ Entrata in vigore
 2002
 2005 A
 
+30 maggio
+26 novembre
+29 settembre
 23 giugno
 1° agosto
 29 settembre
@@ -2452,6 +2464,9 @@ Entrata in vigore
 29 settembre
 24 maggio
 
+2004
+2006
+2003
 2006
 2004
 2003
@@ -2467,11 +2482,10 @@ Entrata in vigore
 2005
 
 Riserve e dichiarazioni.
-Eccetto quelle della Svizzera le riserve, dichiarazioni e notificazioni secondo gli art. 5, 16,
-18 e 31, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non vale per la Groenlandia e le Isole Faeröer.
 La Conv. non vale per il Tokelau.
 Per il Regno in Europa.
