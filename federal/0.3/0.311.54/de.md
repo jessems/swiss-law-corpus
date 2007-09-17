@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2007-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070423-de-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 24. Juni 2007)
+(Stand am 10. Oktober 2007)
 
 Art. 1
 
@@ -1716,8 +1716,7 @@ Verwahrer und Sprachen
 (1) Der Generalsekretär der Vereinten Nationen wird zum Verwahrer10 dieses Übereinkommens bestimmt.
 (2) Die Urschrift11 dieses Übereinkommens, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich
 ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
-Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
-befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+
 10
 11
 
@@ -1730,6 +1729,8 @@ Grenzüberschreitende organisierte Kriminalität - Übereink.
 
 0.311.54
 
+Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
+befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 (Es folgen die Unterschriften)
 
 33
@@ -1738,7 +1739,7 @@ Grenzüberschreitende organisierte Kriminalität - Übereink.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 24. Juni 200712
+Geltungsbereich am 10. Oktober 200712
 Vertragsstaaten
 
 Ratifikation
@@ -1757,6 +1758,7 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan*
+Äthiopien*
 Australien
 Bahrain*
 Belarus*
@@ -1786,7 +1788,6 @@ Europäische Gemeinschaft
 Finnland
 Frankreich
 Gabun
-Gambia
 
 24. September 2003
 5. März
@@ -1804,6 +1805,8 @@ Gambia
 2003
 30. Oktober
 2003
+23. Juli
+2007
 27. Mai
 2004
 7. Juni
@@ -1856,6 +1859,8 @@ Gambia
 29. September 2003
 29. September 2003
 29. November 2003
+22. August
+2007
 26. Juni
 2004
 7. Juli
@@ -1898,8 +1903,6 @@ Gambia
 29. Oktober
 2002
 15. Dezember 2004 B
-5. Mai
-2003
 
 20. Juni
 2004
@@ -1908,7 +1911,6 @@ Gambia
 29. September 2003
 14. Januar
 2005
-29. September 2003
 
 12
 
@@ -1930,10 +1932,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Gambia
 Georgien
 Grenada
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Israel*
@@ -1971,14 +1975,15 @@ Mazedonien*
 Mexiko
 Mikronesien*
 Moldau*
-Monaco
-Montenegro
 
+5. Mai
+2003
 5. September 2006
 21. Mai
 2004 B
 25. September 2003
 9. November 2004 B
+10. September 2007
 14. September 2004 B
 2. Dezember 2003
 27. Dezember 2006
@@ -2037,11 +2042,8 @@ Montenegro
 24. Mai
 2004 B
 16. September 2005
-5. Juni
-2001
-23. Oktober
-2006 N
 
+29. September 2003
 5. Oktober
 2006
 20. Juni
@@ -2049,6 +2051,8 @@ Montenegro
 25. Oktober
 2003
 9. Dezember 2004
+10. Oktober
+2007
 14. Oktober
 2004
 1. Januar
@@ -2110,9 +2114,6 @@ Montenegro
 2004
 16. Oktober
 2005
-29. September 2003
-3. Juni
-2006
 
 35
 
@@ -2129,6 +2130,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Monaco
+Montenegro
 Mosambik
 Myanmar*
 Namibia
@@ -2159,6 +2162,7 @@ Schweiz
 Senegal
 Serbien
 Seychellen
+Singapur*
 Slowakei*
 Slowenien
 Spanien
@@ -2169,10 +2173,11 @@ Sudan
 Suriname
 Tadschikistan
 Tansania
-Togo
-Tunesien*
-Türkei
 
+5. Juni
+2001
+23. Oktober
+2006 N
 20. September 2006
 30. März
 2004 B
@@ -2223,6 +2228,8 @@ Türkei
 6. September 2001
 22. April
 2003
+28. August
+2007
 3. Dezember 2003
 21. Mai
 2004
@@ -2240,13 +2247,10 @@ Türkei
 2002
 24. Mai
 2006
-2. Juli
-2004
-19. Juni
-2003
-25. März
-2003
 
+29. September 2003
+3. Juni
+2006
 20. Oktober
 2006
 29. April
@@ -2294,6 +2298,7 @@ Türkei
 26. November 2003
 29. September 2003
 29. September 2003
+27. September 2007
 2. Januar
 2004
 20. Juni
@@ -2312,10 +2317,6 @@ Türkei
 29. September 2003
 23. Juni
 2006
-1. August
-2004
-29. September 2003
-29. September 2003
 
 36
 
@@ -2332,6 +2333,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Togo
+Tunesien*
+Türkei
 Turkmenistan
 Uganda
 Ukraine*
@@ -2340,13 +2344,19 @@ Uruguay
 Usbekistan*
 Vanuatu
 Venezuela*
-Vereinigte Arabische Emirate
+Vereinigte Arabische Emirate*
 Vereinigte Staaten*
 Vereinigtes Königreich
 Falklandinseln
 Zentralafrikanische Republik
 Zypern
 
+2. Juli
+2004
+19. Juni
+2003
+25. März
+2003
 28. März
 2005 B
 9. März
@@ -2372,6 +2382,10 @@ Zypern
 22. April
 2003
 
+1. August
+2004
+29. September 2003
+29. September 2003
 27. April
 2005
 8. April

@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2007-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070423-fr-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20070918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20070918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 24 juin 2007)
+(Etat le 10 octobre 2007)
 
 Art. 1
 
@@ -1703,7 +1703,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 24 juin 20072
+Champ d’application le 10 octobre 20072
 Etats parties
 
 Ratification
@@ -1936,11 +1936,12 @@ Danemarka
 Djibouti
 Egypte
 El Salvador*
-Emirats arabes unis
+Emirats arabes unis*
 Equateur*
 Espagne
 Estonie
 Etats-Unis*
+Ethiopie*
 Finlande
 France
 Gabon
@@ -1949,6 +1950,7 @@ Géorgie
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Honduras
@@ -1972,8 +1974,6 @@ Madagascar
 Malaisie*
 Malawi
 Mali
-Malte
-Maroc
 
 9 février
 30 septembre
@@ -1985,6 +1985,7 @@ Maroc
 1er mars
 10 février
 3 novembre
+23 juillet
 10 février
 29 octobre
 15 décembre
@@ -1993,6 +1994,7 @@ Maroc
 21 mai
 25 septembre
 9 novembre
+10 septembre
 7 février
 14 septembre
 2 décembre
@@ -2016,8 +2018,6 @@ Maroc
 24 septembre
 17 mars
 12 avril
-24 septembre
-19 septembre
 
 Entrée en vigueur
 
@@ -2031,6 +2031,7 @@ Entrée en vigueur
 2002
 2003
 2005
+2007
 2004
 2002
 2004 A
@@ -2039,6 +2040,7 @@ Entrée en vigueur
 2004 A
 2003
 2004 A
+2007
 2003
 2004 A
 2003
@@ -2062,8 +2064,6 @@ Entrée en vigueur
 2004
 2005
 2002
-2003
-2002
 
 11 mars
 30 octobre
@@ -2075,6 +2075,7 @@ Entrée en vigueur
 29 septembre
 29 septembre
 3 décembre
+22 août
 11 mars
 29 septembre
 14 janvier
@@ -2083,6 +2084,7 @@ Entrée en vigueur
 20 juin
 25 octobre
 9 décembre
+10 octobre
 29 septembre
 14 octobre
 1er janvier
@@ -2106,8 +2108,6 @@ Entrée en vigueur
 24 octobre
 16 avril
 29 septembre
-24 octobre
-29 septembre
 
 2007
 2003
@@ -2119,6 +2119,7 @@ Entrée en vigueur
 2003
 2003
 2005
+2007
 2004
 2003
 2005
@@ -2127,6 +2128,7 @@ Entrée en vigueur
 2004
 2003
 2004
+2007
 2003
 2004
 2004
@@ -2149,8 +2151,6 @@ Entrée en vigueur
 2005
 2004
 2005
-2003
-2003
 2003
 
 33
@@ -2166,6 +2166,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Malte
+Maroc
 Maurice
 Mauritanie
 Mexique
@@ -2205,11 +2207,11 @@ Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Singapour*
 Slovaquie*
-Slovénie
-Soudan
-Sri Lanka
 
+24 septembre
+19 septembre
 21 avril
 22 juillet
 4 mars
@@ -2249,15 +2251,15 @@ Sri Lanka
 27 octobre
 6 septembre
 22 avril
+28 août
 3 décembre
-21 mai
-10 décembre
-22 septembre
 
 34
 
 Entrée en vigueur
 
+2003
+2002
 2003
 2005 A
 2003
@@ -2297,11 +2299,11 @@ Entrée en vigueur
 2003
 2001
 2003
+2007
 2003
-2004
-2004
-2006
 
+24 octobre
+29 septembre
 29 septembre
 21 août
 29 septembre
@@ -2341,12 +2343,12 @@ Entrée en vigueur
 26 novembre
 29 septembre
 29 septembre
+27 septembre
 2 janvier
-20 juin
-9 janvier
-22 octobre
 
 2003
+2003
+2003
 2005
 2003
 2004
@@ -2385,10 +2387,8 @@ Entrée en vigueur
 2003
 2003
 2003
+2007
 2004
-2004
-2005
-2006
 
 0.311.54
 
@@ -2401,6 +2401,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Soudan
+Sri Lanka
 Suède
 Suisse
 Suriname
@@ -2416,6 +2419,9 @@ Vanuatu
 Venezuela*
 Zambie
 
+21 mai
+10 décembre
+22 septembre
 30 avril
 27 octobre
 25 mai
@@ -2440,6 +2446,9 @@ c
 Entrée en vigueur
 
 2004
+2004
+2006
+2004
 2006
 2007 A
 2002
@@ -2454,6 +2463,9 @@ Entrée en vigueur
 2002
 2005 A
 
+20 juin
+9 janvier
+22 octobre
 30 mai
 26 novembre
 24 juin
@@ -2469,6 +2481,9 @@ Entrée en vigueur
 29 septembre
 24 mai
 
+2004
+2005
+2006
 2004
 2006
 2007
