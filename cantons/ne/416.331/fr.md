@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331"
 title: "Règlement du doctorat en faculté des sciences économiques"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/62955/fr"
+version: "2007-09-18"
+source: "https://www.lexfind.ch/tolv/62956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11970"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ novembre
 
 Règlement
 du doctorat en faculté des sciences économiques
+
+Etat au
+18 septembre 2007
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
@@ -54,7 +57,7 @@ Le candidat ne doit pas avoir déjà été éliminé d'une filière de doctorat 
 l'Université de Neuchâtel ou dans une autre université.
 Procédure
 
-Art. 4 1Le candidat au doctorat s’immatricule à l’université en règle générale
+Art. 42) 1Le candidat au doctorat s’immatricule à l’université en règle générale
 dès le début de ses démarches, et notamment de ses contacts avec la faculté
 et les professeurs. L'immatriculation ne préjuge pas de l’acceptation de la
 candidature aux étapes ultérieures définies par le présent règlement, mais elle
@@ -62,37 +65,38 @@ s’accompagne des droits et devoirs des étudiants régulièrement immatriculé
 l’université.
 2
 
-Le candidat au doctorat doit être accepté par un directeur de thèse et déposer
-son sujet de thèse dans un délai qui ne peut excéder une année à compter de
-la date d’immatriculation. Le sujet de thèse est considéré comme déposé dès
-qu'il est accepté par le Conseil des professeurs.
+Le candidat au doctorat doit être accepté par un directeur de thèse dans un
+délai qui ne peut excéder une année à compter de la date d’immatriculation. Le
+directeur de thèse en informe par écrit le décanat.
 3
 
-Le candidat remet son curriculum vitae et l’exposé de son sujet de thèse au
-directeur de thèse pour transmission au Conseil des professeurs. Celui-ci peut
+Le candidat remet son curriculum vitae et l’exposé de son projet de thèse au
+directeur de thèse pour transmission au Conseil des professeurs dans un délai
+qui ne peut excéder deux ans à compter de la date d’immatriculation. Le
 FO 2006 No 64
 1)
 RSN 416.10
+2)
+Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
 
 1
 
 416.331
-imposer un examen préliminaire écrit ou oral sur la discipline dont relève le
-sujet de thèse, fixer l'objet et le délai dans lequel l'examen doit être passé et
-désigner les professeurs qui en sont responsables. Le candidat est éliminé de
-la filière du doctorat s’il échoue à l’examen ou s'il ne le passe pas dans le délai
-fixé. Il ne peut s'y présenter une seconde fois.
+Conseil des professeurs peut imposer un examen préliminaire écrit ou oral sur
+la discipline dont relève le projet de thèse, fixer l'objet et le délai dans lequel
+l'examen doit être passé et désigner les professeurs qui en sont responsables.
+Le candidat est éliminé de la filière du doctorat s’il échoue à l’examen ou s'il ne
+le passe pas dans le délai fixé. Il ne peut s'y présenter une seconde fois.
 4
 
 Le Conseil des professeurs, sur préavis du décanat et du directeur de thèse,
 peut imposer l’acquisition de crédits dans le cadre d’une école doctorale. Le
-cas échéant, ceux-ci doivent être obtenus dans un délai de deux ans à partir
-de l’immatriculation du candidat, sous peine d'élimination de la filière de
-doctorat.
+cas échéant, ceux-ci doivent être obtenus dans un délai de trois ans à partir de
+l'immatriculation du candidat, sous peine d'élimination de la filière de doctorat.
 Elimination de la
 filière de doctorat
 
-Art. 5
+Art. 53)
 
 1
 
@@ -101,9 +105,16 @@ Est éliminé de la filière de doctorat, le candidat:
 a) qui n'est pas accepté par un directeur de thèse dans l'année à compter de
 son immatriculation;
 b) dont le sujet de thèse n'est pas accepté par le Conseil des professeurs
-dans l'année à compter de son immatriculation;
+dans les deux ans à compter de son immatriculation;
 c) qui échoue à l'examen préliminaire au sens de l'article 4, alinéa 3;
-d) ne satisfait pas aux exigences de l'article 4, alinéa 4.
+d) ne satisfait pas aux exigences de l'article 4, alinéa 4;
+e) qui n’a pas remis à son directeur de thèse un manuscrit dans un délai
+maximum de cinq ans à partir de son immatriculation;
+f) qui n’a pas remis à son directeur de thèse un manuscrit révisé au terme du
+délai supplémentaire accordé au sens de l’article 8, alinéa 3;
+g) dont le manuscrit a fait l’objet d’un préavis négatif par le directeur de thèse
+sans qu’un délai supplémentaire au sens de l’article 8, alinéa 3, lui ait été
+accordé.
 2
 
 L'élimination de la filière de doctorat ne permet plus au candidat de viser un
@@ -127,31 +138,45 @@ Remise du
 manuscrit et jury
 de thèse
 
-Art. 8 1Le candidat doit remettre au directeur de thèse un manuscrit qui peut
-être ou bien un texte entièrement original, ou bien un résumé de résultats de
-ses travaux de recherche, accompagné dans ce cas d’articles déjà publiés ou
+Art. 84) 1Dans un délai maximum de cinq ans à partir de son immatriculation,
+le doctorant doit remettre au directeur de thèse un manuscrit qui peut être ou
+bien un texte entièrement original, ou bien un résumé de résultats de ses
+travaux de recherche, accompagné dans ce cas d’articles déjà publiés ou
 acceptés pour publication. Dans un ou l’autre cas, on parle ci-dessous du
 «manuscrit».
 2
 
-En temps opportun, le directeur de thèse transmet au décanat un préavis sur
-l'achèvement du travail et propose le jury de thèse. La composition du jury est
-arrêtée par le Conseil des professeurs.
-3
+Le directeur de thèse transmet au décanat un préavis sur l'achèvement du
+travail.
 
-Le jury de thèse comprend quatre membres au moins, dont le directeur de
-thèse, un membre du corps professoral de la faculté, et deux experts externes
-reconnus dans le domaine sur lequel porte la thèse.
-Convocation du
-jury
+3)
+4)
 
 2
+
+Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
+Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
+
+416.331
+3
+
+Si le préavis est négatif, le candidat est soit éliminé du doctorat, soit mis au
+bénéfice d’un délai supplémentaire de deux ans maximum, pour autant que
+cette demande, dûment motivée, soit approuvée par le directeur de thèse et le
+Conseil des professeurs.
+4
+
+Si le préavis est positif, le directeur de thèse propose au Conseil des
+professeurs la composition du jury de thèse qui comprend quatre membres au
+moins, dont le directeur de thèse, un membre du corps professoral de la
+faculté, et deux experts externes reconnus dans le domaine sur lequel porte la
+thèse.
+Convocation du
+jury
 
 Art. 9 1Le directeur de thèse transmet le manuscrit aux membres du jury au
 minimum trois semaines avant la soutenance et désigne trois membres du jury
 au moins comme rapporteurs.
-
-416.331
 2
 
 Le directeur de thèse décide de la date de la soutenance, d’entente avec le
@@ -163,13 +188,13 @@ Les membres du jury désignés rapporteurs font parvenir leur rapport au
 directeur de thèse avant la soutenance.
 Soutenance de
 Art. 10 1La soutenance de thèse consiste en un examen oral, partant du
-thèse, manuscrit et manuscrit et s'étendant au domaine de travail du candidat. Elle est présidée
+thèse, manuscrit et
+manuscrit et s'étendant au domaine de travail du candidat. Elle est présidée
 présentation
 par un membre du jury autre que le directeur de thèse et se déroule en
 publique
 
 présence de trois membres du jury au moins.
-
 2
 
 Avec l'approbation du décanat, le doyen peut dispenser un expert externe à
@@ -204,6 +229,9 @@ liste des publications doit apparaître au recto de la deuxième page de
 couverture, avec une mention de l'endroit où le texte complet de la thèse est
 déposé.
 
+3
+
+416.331
 Forme et nombre
 d’exemplaires
 requis
@@ -226,22 +254,19 @@ cotutelle
 
 Art. 13 Les doctorats en cotutelle font l’objet d’une convention.
 
-3
-
-416.331
 Voie de recours
 
 Art. 14 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-Entrée en vigueur, Art. 15 1Le présent règlement entre en vigueur le 1er juillet 2006.
+Entrée en vigueur, Art. 155) 1Le présent règlement entre en vigueur le 1er juillet 2006.
 abrogation du droit
 2
 en vigueur,
 Le présent règlement abroge les articles 44 à 47 du règlement des examens
 dispositions
-de la faculté de droit et des sciences économiques, du 1er juillet 19992).
+de la faculté de droit et des sciences économiques, du 1er juillet 19996).
 transitoires et
 3
 publication
@@ -253,21 +278,15 @@ visant ce titre doivent dorénavant satisfaire aux exigences prévues par les
 règles en vigueur en faculté des lettres et sciences humaines.
 4
 
-Le titre de doctorat ès sciences politiques, prévu par le règlement des
-examens de la faculté de droit et des sciences économiques, du 1er juillet
-1999, peut être décerné aux candidats encore immatriculés dans cette filière
-d'études à la date d'entrée en vigueur du présent règlement. Le cas échéant,
-le doyen règle la procédure avec les candidats concernés, en conformité avec
-le présent règlement.
-5
-
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
 Ratifié par le rectorat le 10 juillet 2006.
 
-2)
+5)
+6)
 
 4
 
+Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
 FO 1999 N° 85
