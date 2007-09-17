@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Convenzione n. 165 dell' 11 aprile 1997 sul riconoscimento delle qualifiche relative all'insegnamento superiore nella regione europea"
 lang: "it"
-version: "2004-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20040812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20040812-it-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso a Lisbona l’11 aprile 1997
 Firmato dalla Svizzera il 24 marzo 19982
 Entrato in vigore per la Svizzera il 1° febbraio 1999
 
-(Stato 1° marzo 2005)
+(Stato 1° ottobre 2007)
 
 Le Parti della presente Convenzione
 Coscienti del fatto che il diritto all’istruzione è un diritto dell’uomo e che l’insegnamento superiore, che svolge un ruolo preminente nell’apprendimento e nel progresso
@@ -42,16 +42,18 @@ ottenuti in un altro Paese della regione europea costituisce un’importante mis
 vista della promozione della mobilità accademica tra le Parti;
 Riconoscendo una grande importanza al principio dell’autonomia degli istituti, e
 coscienti della necessità di salvaguardare e proteggere tale principio;
-Convinte che un riconoscimento equo delle qualifiche rappresenti un elemento
-fondamentale del diritto all’educazione ed una responsabilità della società;
+Convinte che un riconoscimento equo delle qualifiche rappresenti un elemento fondamentale del diritto all’educazione ed una responsabilità della società;
 Viste le Convenzioni del Consiglio d’Europa e dell’UNESCO relative la riconoscimento accademico in Europa:
-
+la Convenzione europea relativa all’equipollenza dei diplomi per l’ammissione alle
+università3 (1953, STE n. 15) e Protocollo aggiuntivo4 (1964, STE n. 49);
 RU 2002 2870
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 Senza riserve di ratifica.
+3
+RS 0.414.1
 
 1
 
@@ -59,8 +61,6 @@ Senza riserve di ratifica.
 
 Scuola universitaria
 
-la Convenzione europea relativa all’equipollenza dei diplomi per l’ammissione alle
-università3 (1953, STE n. 15) e Protocollo aggiuntivo4 (1964, STE n. 49);
 la Convenzione europea sull’equivalenza dei periodi di studi universitari5 (1956, STE
 n. 21);
 la Convenzione europea sul riconoscimento accademico delle qualifiche universitarie6 (1959, STE n. 32);
@@ -92,7 +92,6 @@ Coscienti dell’importanza dell’istituzione di meccanismi di attuazione perma
 volti all’applicazione dei principi e disposizioni contenuti nella presente Convenzione,
 hanno convenuto quanto segue:
 
-3
 4
 5
 6
@@ -101,7 +100,6 @@ hanno convenuto quanto segue:
 
 2
 
-RS 0.414.1
 RS 0.414.11
 RS 0.414.31
 RS 0.414.5
@@ -146,6 +144,7 @@ Ciascuna parte di un programma di insegnamento superiore, che è stato oggetto d
 valutazione e di una convalida e che, sebbene da solo non costituisca un programma di
 studi completo, rappresenti un miglioramento significativo delle conoscenze ed
 attitudini.
+
 3
 
 0.414.8
@@ -157,8 +156,7 @@ A. Qualifica di insegnamento superiore
 Ciascun grado, diploma, certificato o altro titolo rilasciato da un’autorità competente
 e che certifichi la riuscita di un programma di insegnamento superiore.
 B. Qualifica che dà accesso all’insegnamento superiore
-Ciascun diploma o ciascun altro grado rilasciato da un’autorità competente che
-certifichi la riuscita di un programma di insegnamento e che conferisca al titolare il
+Ciascun diploma o ciascun altro grado rilasciato da un’autorità competente che certifichi la riuscita di un programma di insegnamento e che conferisca al titolare il
 diritto di essere preso in considerazione per accedere all’insegnamento superiore (cfr.
 la definizione di accesso).
 Riconoscimento
@@ -184,7 +182,8 @@ approvazione o di adesione, oppure anche in seguito, un breve rapporto sulla sua
 situazione o struttura costituzionale. In tal caso le autorità competenti delle entità che
 compongono le Parti in questione adottano le misure necessarie per garantire
 l’applicazione delle disposizioni della presente Convenzione sul loro territorio.
-2. Qualora ad essere competenti per decidere individualmente sulle questioni di riconoscimento sono alcuni istituti di insegnamento superiore, o altre entità, ciascuna
+2. Qualora ad essere competenti per decidere individualmente sulle questioni di
+riconoscimento sono alcuni istituti di insegnamento superiore, o altre entità, ciascuna
 Parte, secondo la propria situazione o struttura costituzionale, comunica il testo della
 4
 
@@ -196,15 +195,15 @@ nella regione europea
 presente Convenzione a detti istituti o entità e adotta tutte le misure possibili per
 incoraggiarli ad esaminarla e ad applicarne favorevolmente le disposizioni.
 3. Le disposizioni dei paragrafi 1 e 2 del presente articolo si applicano mutatis
-mutandis agli obblighi delle Parti in virtù dei seguenti articoli della presente
-Convenzione.
+mutandis agli obblighi delle Parti in virtù dei seguenti articoli della presente Convenzione.
 Art. II.2
 Al momento della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, oppure in seguito in qualsiasi altro momento,
 ciascuno Stato, la Santa Sede, la Comunità europea indicano, ad uno dei depositari
 della presente Convenzione, quali sono le autorità competenti per adottare i vari tipi di
 decisione in materia di riconoscimento.
 Art. II.3
-Nessuna disposizione della presente Convenzione può essere considerata come derogante alle disposizioni più favorevoli, contenute in un trattato esistente o futuro, o
+Nessuna disposizione della presente Convenzione può essere considerata come
+derogante alle disposizioni più favorevoli, contenute in un trattato esistente o futuro, o
 che dipendano da esso, relative al riconoscimento delle qualifiche rilasciate in una
 delle Parti, di cui una Parte della presente Convenzione sarebbe o potrebbe diventare
 Parte.
@@ -243,9 +242,8 @@ che hanno rilasciato le qualifiche in questione, devono fornire informazioni per
 nei limiti del possibile, a detto richiedente, oltre che agli istituti e autorità competenti
 del Paese in cui viene chiesto il riconoscimento.
 4. Le Parti forniscono le istruzioni a tutti gli istituti di insegnamento appartenenti al
-proprio sistema di insegnamento per dare seguito a ragionevole domanda di
-informazione effettuata in vista della valutazione delle qualifiche ottenute nei detti
-istituti o, se del caso, esse invitano gli istituti ad agire in tal senso.
+proprio sistema di insegnamento per dare seguito a ragionevole domanda di informazione effettuata in vista della valutazione delle qualifiche ottenute nei detti istituti
+o, se del caso, esse invitano gli istituti ad agire in tal senso.
 5. Spetta all’organismo che intraprende le procedure di valutazione di dimostrare che
 una domanda non soddisfa le condizioni richieste.
 Art. III.4
@@ -278,8 +276,7 @@ nella regione europea
 Art. IV.2
 In alternativa, è sufficiente che la Parte permetta al titolare di una qualifica rilasciata
 in una delle altre Parti di ottenere una valutazione di tale qualifica, su richiesta del
-titolare, ed in questo caso vengono applicate, mutatis mutandis, le disposizioni
-dell’articolo IV.1
+titolare, ed in questo caso vengono applicate, mutatis mutandis, le disposizioni dell’articolo IV.1
 Art. IV.3
 Qualora una qualifica non dà accesso ad alcuni tipi di istituti o di programmi specifici
 di insegnamento superiore nella Parte in cui essa è stata ottenuta, Ciascun’altra Parte
@@ -299,7 +296,8 @@ ottenuti, diano accesso all’insegnamento superiore soltanto se accompagnati da
 le altre Parti possono subordinare l’accesso alle stesse condizioni od offrire
 un’alternativa che permetta di soddisfare le esigenze complementari in seno ai propri
 sistemi di insegnamento. Ciascuno Stato, la Santa Sede, la Comunità europea, al
-momento della firma o al momento del deposito dello strumento di ratifica, di accettazione, di approvazione o di adesione, od in seguito in qualsiasi momento, possono dichiarare ad uno dei depositari di ricorrere ad alcune disposizioni del presente
+momento della firma o al momento del deposito dello strumento di ratifica, di accettazione, di approvazione o di adesione, od in seguito in qualsiasi momento, possono
+dichiarare ad uno dei depositari di ricorrere ad alcune disposizioni del presente
 articolo, indicando le Parti nei confronti delle quali essi intendono applicare detto
 articolo, oltre che le ragioni che giustificano tale misura.
 Art. IV.6
@@ -443,8 +441,7 @@ di insegnamento superiore
 Art. VIII.1
 Ciascuna parte fornisce l’informazione necessaria per ciascun istituto appartenente al
 proprio sistema di insegnamento superiore e su ciascun programma organizzato da
-detto istituto, al fine di permettere alle autorità competenti delle altre Parti di
-verificare se la qualità delle qualifiche rilasciate da questi istituti giustifica il riconoscimento nella Parte in cui viene domandato detto riconoscimento. Questa informazione può presentarsi nei modi seguenti:
+detto istituto, al fine di permettere alle autorità competenti delle altre Parti di verificare se la qualità delle qualifiche rilasciate da questi istituti giustifica il riconoscimento nella Parte in cui viene domandato detto riconoscimento. Questa informazione può presentarsi nei modi seguenti:
 
 10
 
@@ -459,8 +456,7 @@ nel caso in cui le Parti abbiano stabilito un sistema ufficiale di valutazione
 degli istituti e dei programmi di insegnamento superiore: informazione sui
 metodi e risultati di tale valutazione e sulle norme di qualità specifiche ad
 ciascun tipo di istituto di insegnamento superiore che rilascia qualifiche di
-insegnamento superiore, e specifiche ad ciascun programma che possa
-condurvi;
+insegnamento superiore, e specifiche ad ciascun programma che possa condurvi;
 
 b)
 
@@ -555,10 +551,9 @@ ciascuna Parte.
 Convenzione, la Comunità europea ed il Presidente della Rete ENIC possono partecipare alle riunioni del Comitato in qualità di osservatori. I rappresentanti di organizzazioni governative o non governative attive nell’ambito del riconoscimento a
 livello della Regione possono parimenti essere invitati a partecipare alle riunioni del
 Comitato in qualità di osservatori.
-4. Il Presidente del Comitato regionale dell’UNESCO per l’applicazione della
-Convenzione sul riconoscimento degli studi o diplomi relativi all’insegnamento
-superiore negli Stati appartenenti alla Regione Europa sarà parimenti invitato a
-partecipare alle riunioni del Comitato in qualità di osservatore.
+4. Il Presidente del Comitato regionale dell’UNESCO per l’applicazione della Convenzione sul riconoscimento degli studi o diplomi relativi all’insegnamento superiore
+negli Stati appartenenti alla Regione Europa sarà parimenti invitato a partecipare alle
+riunioni del Comitato in qualità di osservatore.
 12
 
 Riconoscimento delle qualifiche relative all’insegnamento superiore
@@ -574,8 +569,7 @@ domande di riconoscimento delle qualifiche di insegnamento superiore.
 Sebbene le Parti non siano vincolate da questi testi, esse si impegnano ad applicarli,
 sottoporli all’attenzione delle autorità competenti ed incoraggiarne l’applicazione. Il
 Comitato domanda il parere della Rete ENIC prima di adottare le decisioni.
-6. Il Comitato risponde agli organi competenti del Consiglio d’Europa e
-dell’UNESCO.
+6. Il Comitato risponde agli organi competenti del Consiglio d’Europa e dell’UNESCO.
 7. Il Comitato assicura il collegamento con i Comitati Regionali dell’UNESCO per
 l’applicazione delle Convenzioni sul riconoscimento degli studi, dei diplomi e dei
 gradi di insegnamento superiore adottati sotto gli auspici dell’UNESCO.
@@ -622,7 +616,8 @@ c)
 
 di ciascun altro firmatario, Stato contraente o parte della Convenzione culturale europea9 del Consiglio d’Europa e/o alla Convenzione dell’UNESCO sul
 riconoscimento degli studi e dei diplomi relativi all’insegnamento superiore
-negli Stati della Regione Europa, invitati a partecipare alla Conferenza diplomatica incaricata dell’adozione della presente Convenzione.
+negli Stati della Regione Europa, invitati a partecipare alla Conferenza
+diplomatica incaricata dell’adozione della presente Convenzione.
 
 2. Tali Stati e la Santa Sede possono esprimere il loro consenso ad essere vincolati da:
 a)
@@ -649,7 +644,8 @@ Art. XI.3
 1. Dopo l’entrata in vigore della presente Convenzione, ciascuno Stato, diverso da
 quelli appartenenti alle categorie enumerate nell’articolo XI.1, può presentare una
 domanda di adesione alla Convenzione. Ciascuna domanda in tal senso deve essere
-comunicata ad uno dei depositari, che la trasmette alle Parti tre mesi prima della riunione del Comitato della Convenzione sul riconoscimento delle qualifiche relative
+comunicata ad uno dei depositari, che la trasmette alle Parti tre mesi prima della
+riunione del Comitato della Convenzione sul riconoscimento delle qualifiche relative
 all’insegnamento superiore nella regione europea. Il depositario informerà parimenti
 il Comitato dei Ministri del Consiglio d’Europa e il Consiglio esecutivo dell’UNESCO.
 2. La decisione di invitare uno Stato, che ha presentato la domanda, ad aderire alla
@@ -677,8 +673,8 @@ Art. XI.4
 Convenzioni qui di seguito:
 Convenzione europea relativa all’equipollenza dei diplomi per l’ammissione alle
 università (1953, STE n. 15) e Protocollo aggiuntivo (1964, STE n. 49);
-Convenzione europea sull’equivalenza dei periodi di studi universitari (1956, STE n.
-21);
+Convenzione europea sull’equivalenza dei periodi di studi universitari (1956, STE
+n. 21);
 Convenzione europea sul riconoscimento accademico delle qualifiche universitarie
 (1959, STE n. 32);
 Convenzione internazionale sul riconoscimento degli studi, dei diplomi e dei gradi di
@@ -703,8 +699,7 @@ Convenzioni menzionate nel paragrafo 1, di cui esse non sono ancora Parti, ad ec
 dei gradi di insegnamento superiore negli Stati arabi e gli Stati europei adiacenti al
 Mediterraneo.
 Art. XI.5
-1. Ciascuno Stato può, al momento della firma o a quello del deposito dello strumento di ratifica, di accettazione, di approvazione o di adesione, designare il o i
-territori a cui si applica la presente Convenzione.
+1. Ciascuno Stato può, al momento della firma o a quello del deposito dello strumento di ratifica, di accettazione, di approvazione o di adesione, designare il o i territori a cui si applica la presente Convenzione.
 2. In seguito, ciascuno Stato può, in qualsiasi altro momento, mediante una dichiarazione indirizzata ad uno dei depositari, estendere l’applicazione della presente
 Convenzione a ciascun altro territorio. La Convenzione entra in vigore, nei confronti
 15
@@ -715,21 +710,21 @@ Scuola universitaria
 
 di questo territorio, il primo giorno del mese che segue lo scadere del periodo di un
 mese dopo la data di ricezione di tale dichiarazione da parte del depositario.
-3. Ciascuna dichiarazione effettuata in virtù dei due paragrafi precedenti, nei
-confronti di ciascun territorio designato in detta dichiarazione, può essere ritirata
+3. Ciascuna dichiarazione effettuata in virtù dei due paragrafi precedenti, nei confronti di ciascun territorio designato in detta dichiarazione, può essere ritirata
 mediante notifica ad uno dei depositari.
 Art. XI.6
 1. Ciascuna Parte può, in ogni momento, denunciare la presente Convenzione
 mediante notifica indirizzata ad uno dei depositari.
-2. La denuncia prende effetto il primo giorno del mese che segue lo scadere del periodo di dodici mesi dopo la data di ricevimento della notifica da parte del depositario.
-Tuttavia, tale denuncia non ha effetto sulle decisioni di riconoscimento adottate
+2. La denuncia prende effetto il primo giorno del mese che segue lo scadere del
+periodo di dodici mesi dopo la data di ricevimento della notifica da parte del depositario. Tuttavia, tale denuncia non ha effetto sulle decisioni di riconoscimento adottate
 antecedentemente in virtù delle disposizioni della presente Convenzione.
 3. L’estinguersi della presente Convenzione o la sospensione della sua applicazione
 quale conseguenza della violazione di una Parte di una disposizione fondamentale per
 la realizzazione dello scopo o dell’obbiettivo della Convenzione avvengono conformemente al diritto internazionale.
 Art. XI.7
 1. Ciascuno Stato, la Santa Sede, la Comunità europea possono, al momento della
-firma o a quello del deposito del loro strumento di ratifica, di accettazione, di approvazione o di adesione, dichiarare di riservarsi il diritto di non applicare, parzialmente o totalmente, uno o più Articoli qui di seguito della presente Convenzione:
+firma o a quello del deposito del loro strumento di ratifica, di accettazione, di
+approvazione o di adesione, dichiarare di riservarsi il diritto di non applicare, parzialmente o totalmente, uno o più Articoli qui di seguito della presente Convenzione:
 Articolo IV.8
 Articolo V.3
 Articolo VI.3
@@ -758,8 +753,7 @@ necessitano in ogni caso dell’accordo delle Parti affinché queste ultime sian
 dal Protocollo.
 2. Nessun emendamento può essere apportato alla sezione III della presente Convenzione in virtù della procedura nel paragrafo 1 sopra riportato.
 3. Ogni proposta di emendamento deve essere comunicata ad uno dei depositari, che
-la trasmette alle Parti almeno tre mesi prima della riunione del Comitato. Il
-depositario ne informa parimenti il Comitato dei Ministri del Consiglio d’Europa e il
+la trasmette alle Parti almeno tre mesi prima della riunione del Comitato. Il depositario ne informa parimenti il Comitato dei Ministri del Consiglio d’Europa e il
 Consiglio Esecutivo dell’UNESCO.
 Art. XI.9
 1. Il Segretario Generale del Consiglio d’Europa ed il Direttore generale dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la Cultura sono i
@@ -823,12 +817,13 @@ Scuola universitaria
 
 In fede di che, i rappresentanti qui di seguito, debitamente autorizzati, hanno firmato
 la presente Convenzione.
-Fatto a Lisbona, l’11 aprile 1997, in inglese, francese, russo e spagnolo, i quattro
-testi facenti ugualmente fede, in due esemplari, di cui uno è depositato presso gli
-archivi del Consiglio d’Europa e l’altro negli archivi dell’Organizzazione delle Nazioni Unite per l’Educazione, la Scienza e la Cultura, e di cui una copia certificata
-conforme è consegnata a tutti gli Stati menzionati nell’Articolo XI.1, alla Santa Sede
-ed alla Comunità europea, così come al Segretariato dell’Organizzazione delle
-Nazioni Unite.
+Fatto a Lisbona, l’11 aprile 1997, in inglese, francese, russo e spagnolo, i quattro testi
+facenti ugualmente fede, in due esemplari, di cui uno è depositato presso gli archivi
+del Consiglio d’Europa e l’altro negli archivi dell’Organizzazione delle Nazioni Unite
+per l’Educazione, la Scienza e la Cultura, e di cui una copia certificata conforme è
+consegnata a tutti gli Stati menzionati nell’Articolo XI.1, alla Santa Sede ed alla
+Comunità europea, così come al Segretariato dell’Organizzazione delle Nazioni
+Unite.
 (Seguono le firme)
 
 18
@@ -838,29 +833,36 @@ Nazioni Unite.
 Riconoscimento delle qualifiche relative all’insegnamento superiore
 nella regione europea
 
-Campo d'applicazione della convenzione il 12 agosto 2004
+Campo d’applicazione il 1° ottobre 200710
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
-Albania
+Albania*
+Armenia*
 Australia
 Austria*
 Azerbaigian*
 Belarus
 Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica*
 Cipro
 Croazia
+Danimarca*
 Estonia*
 Finlandia*
 Francia
 Georgia
-Irlanda
+Germania
+Irlandaa
 Islanda
+Israele
 Kazakstan
 Kirghizistan
 Lettonia*
@@ -868,37 +870,36 @@ Liechtenstein*
 Lituania
 Lussemburgo*
 Macedonia*
+Malta*
 Moldova*
+Montenegro
 Norvegia*
 Polonia*
 Portogallo
 Regno Unito*
 Isola di Man
-Repubblica Ceca*
 Romania*
-Russia
-Santa Sede*
-Serbia e Montenegro*
-Slovacchia*
-Slovenia*
-Svezia
-Svizzera*
 
 6 marzo
+7 gennaio
 22 novembre
 3 febbraio
 10 marzo
 19 febbraio
 9 gennaio
 19 maggio
+15 dicembre
 21 novembre
 17 ottobre
+20 marzo
 1° aprile
 21 gennaio
 4 ottobre
 13 ottobre
+23 agosto
 8 marzo
 21 marzo
+12 luglio
 7 ottobre
 9 marzo
 20 luglio
@@ -906,39 +907,40 @@ Svizzera*
 17 dicembre
 4 ottobre
 29 novembre
+16 novembre
 23 settembre
+6 giugno
 29 aprile
 17 marzo
 15 ottobre
 23 maggio
 23 maggio
-15 dicembre
 12 gennaio
-25 maggio
-28 febbraio
-3 marzo
-13 luglio
-21 luglio
-28 settembre
-24 marzo
+
+10
 
 Entrata in vigore
 
 2002
+2005
 2002
 1999
 1998
 2002 A
 2004
 2000
+1999
 2001
 2002
+2003
 1998
 2004
 1999
 1999
-2004 F
+2007
+2004
 2001
+2007
 1998
 2004 A
 1999
@@ -946,97 +948,74 @@ Entrata in vigore
 1998
 2000
 2002
+2005
 1999
+2006 S
 1999
 2004
 2001
 2003
 2003
 1999
-1999
-2000
-2001
-2004
-1999
-1999
-2001
-1998 F
 
 1° maggio
-1° gennaio
-1° aprile
-1° febbraio
-1° aprile
+2002
 1° marzo
+2005
+1° gennaio 2003
+1° aprile
+1999
+1° febbraio 1999
+1° aprile
+2002
+1° marzo
+2004
 1° luglio
-1° gennaio
-1° dicembre
-1° febbraio
+2000
+1° febbraio 2000
+1° gennaio 2002
+1° dicembre 2002
+1° maggio
+2003
+1° febbraio 1999
 1° marzo
-1° dicembre
-1° dicembre
+2004
+1° dicembre 1999
+1° dicembre 1999
+1° ottobre
+2007
 1° maggio
+2004
 1° maggio
-1° febbraio
+2001
+1° settembre 2007
+1° febbraio 1999
 1° maggio
-1° settembre
+2004
+1° settembre 1999
 1° aprile
-1° febbraio
-1° dicembre
-1° gennaio
-1° novembre
+2000
+1° febbraio 1999
+1° dicembre 2000
+1° gennaio 2003
+1° gennaio 2006
+1° novembre 1999
+6 giugno
+2006
 1° giugno
+1999
 1° maggio
-1° dicembre
+2004
+1° dicembre 2001
 1° luglio
+2003
 1° luglio
-1° febbraio
+2003
 1° marzo
-1° luglio
-1° aprile
-1° maggio
-1° settembre
-1° settembre
-1° novembre
-1° febbraio
+1999
 
-2002
-2003
-1999
-1999
-2002
-2004
-2000
-2002
-2002
-1999
-2004
-1999
-1999
-2004
-2001
-1999
-2004
-1999
-2000
-1999
-2000
-2003
-1999
-1999
-2004
-2001
-2003
-2003
-2000
-1999
-2000
-2001
-2004
-1999
-1999
-2001
-1999
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 19
 
@@ -1048,12 +1027,30 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
 
+Russia
+Santa Sede*
+Serbia*
+Slovacchia*
+Slovenia*
+Svezia
+Svizzera*
+Turchia*
 Ucraina*
 Ungheria*
 
+25 maggio
+28 febbraio
+3 marzo
+13 luglio
+21 luglio
+28 settembre
+24 marzo
+8 gennaio
 14 aprile
 4 febbraio
 
@@ -1062,21 +1059,40 @@ Ungheria*
 Entrata in vigore
 
 2000
+2001
+2004
+1999
+1999
+2001
+1998 F
+2007
+2000
 2000
 
-1° giugno
+1° luglio
+2000
 1° aprile
-
+2001
+1° maggio
+2004
+1° settembre 1999
+1° settembre 1999
+1° novembre 2001
+1° febbraio 1999
+1° marzo
+2007
+1° giugno
 2000
+1° aprile
 2000
 
-Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di
-tutti gli Stati partecipanti relative alle autorità competenti conformemente all’art. IX.2).
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese possono essere consultati sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
+di tutti gli Stati partecipanti relative alle autorità competenti, conformemente
+all’art. IX.2).
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazioni
 Svizzera
@@ -1096,14 +1112,6 @@ Il centro nazionale di informazione è il seguente:
 Ufficio centrale universitario svizzero (UCUS)
 Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
 dei titoli di studio (Swiss ENIC)
-Sennweg 2
-CH-3012 Berna
-Tel. +41 (0)31 306 60 33/32
-Fax +41 (0)31 302 68 11
-http://www.szfh.ch
-In seguito a una riorganizzazione della Conferenza dei Rettori delle Università Svizzere (CRUS), l’Ufficio centrale universitario svizzero è stato sciolto e integrato nella
-Segreteria generale della Conferenza. L’indirizzo del centro nazionale di informazione è pertanto il seguente:
-
 20
 
 Riconoscimento delle qualifiche relative all’insegnamento superiore
@@ -1111,6 +1119,13 @@ nella regione europea
 
 0.414.8
 
+Sennweg 2
+CH-3012 Berna
+Tel. +41 (0)31 306 60 33/32
+Fax +41 (0)31 302 68 11
+http://www.szfh.ch
+In seguito a una riorganizzazione della Conferenza dei Rettori delle Università Svizzere (CRUS), l’Ufficio centrale universitario svizzero è stato sciolto e integrato nella
+Segreteria generale della Conferenza. L’indirizzo del centro nazionale di informazione è pertanto il seguente:
 Conferenza dei Rettori delle Università Svizzere (CRUS)
 Centro d’informazione per le questioni riguardanti l’equivalenza e il riconoscimento
 dei titoli di studio (Swiss ENIC)

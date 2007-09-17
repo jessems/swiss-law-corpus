@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region"
 lang: "de"
-version: "2004-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20040812/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20040812-de-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Lissabon am 11. April 1997
 Unterzeichnet von der Schweiz am 24. März 19982
 In Kraft getreten für die Schweiz am 1. Februar 1999
 
-(Stand am 1. März 2005)
+(Stand am 1. Oktober 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 In dem Bewusstsein, dass das Recht auf Bildung ein Menschenrecht ist und dass die
@@ -136,15 +136,16 @@ Alle Arten von Studienabschnitten oder Studiengängen, von Ausbildung oder forsc
 Hochschuleinrichtung
 Eine Einrichtung, die Hochschulbildung vermittelt und von der zuständigen Behörde
 einer Vertragspartei als zu ihrem Hochschulsystem gehörend anerkannt ist.
-Hochschulprogramm
-Ein Studienabschnitt, der von der zuständigen Behörde einer Vertragspartei als zu
-ihrem Hochschulsystem gehörend anerkannt ist und mit dessen Abschluss der Student eine Hochschulqualifikation erlangt.
+
 3
 
 0.414.8
 
 Hochschule
 
+Hochschulprogramm
+Ein Studienabschnitt, der von der zuständigen Behörde einer Vertragspartei als zu
+ihrem Hochschulsystem gehörend anerkannt ist und mit dessen Abschluss der Student eine Hochschulqualifikation erlangt.
 Studienzeit
 Jeder Bestandteil eines Hochschulprogramms, der beurteilt und für den ein Nachweis ausgestellt wurde und der, obwohl er allein kein vollständiges Studienprogramm darstellt, einen erheblichen Erwerb von Kenntnissen oder Fähigkeiten mit
 sich bringt.
@@ -157,7 +158,7 @@ B. Qualifikation, die den Zugang zur Hochschulbildung ermöglicht
 Jedes von einer zuständigen Behörde ausgestellte Diplom oder andere Zeugnis, das
 den erfolgreichen Abschluss eines Bildungsprogramms bescheinigt und den Inhaber
 der Qualifikation berechtigt, hinsichtlich der Zulassung zur Hochschulbildung in
-Betracht gezogen zu werden (vgl. Bestimmung des Begriffs ’Zugang’).
+Betracht gezogen zu werden (vgl. Bestimmung des Begriffs «Zugang»).
 Anerkennung
 Eine von einer zuständigen Behörde erteilte förmliche Bestätigung des Wertes einer
 ausländischen Bildungsqualifikation für den Zugang zu Bildungs- und/oder zur
@@ -173,23 +174,22 @@ um die Zulassung zu einem bestimmten Hochschulprogramm oder die Zuerkennung
 einer besonderen Hochschulqualifikation in einer bestimmten Studienrichtung zu
 erwirken.
 
+4
+
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 Abschnitt II: Zuständigkeit der Behörden
 Art. II.1
 (1) Soweit zentralstaatliche Behörden dafür zuständig sind, Entscheidungen in
 Anerkennungsfällen zu treffen, sind die Vertragsparteien durch dieses Übereinkommen unmittelbar gebunden und ergreifen die notwendigen Massnahmen, um die
 Durchführung des Übereinkommens in ihrem Hoheitsgebiet zu gewährleisten.
 Soweit die Zuständigkeit für Entscheidungen in Anerkennungsangelegenheiten den
-Gliedstaaten einer Vertragspartei obliegt, stellt die Vertragspartei einem der Ver4
-
-Anerkennung von Qualifikationen in der europäischen Region
-
-0.414.8
-
-wahrer bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-,
+Gliedstaaten einer Vertragspartei obliegt, stellt die Vertragspartei einem der Verwahrer bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach eine kurze
 Darstellung seiner verfassungsrechtlichen Lage oder Gliederung zur Verfügung. In
-solchen Fällen treffen die zuständigen Behörden der Gliedstaaten derartiger Vertragsparteien die notwendigen Massnahmen, um die Durchführung dieses
-Übereinkommens in ihrem Hoheitsgebiet zu gewährleisten.
+solchen Fällen treffen die zuständigen Behörden der Gliedstaaten derartiger Vertragsparteien die notwendigen Massnahmen, um die Durchführung dieses Übereinkommens in ihrem Hoheitsgebiet zu gewährleisten.
 (2) Soweit die Zuständigkeit für Entscheidungen in Anerkennungsangelegenheiten
 einzelnen Hochschuleinrichtungen oder anderen Stellen obliegt, übermittelt jede
 Vertragspartei entsprechend ihrer verfassungsrechtlichen Lage oder Gliederung
@@ -206,29 +206,30 @@ Bestimmungen über die Anerkennung von in einer der Vertragsparteien ausgestellt
 Vertragspartei eine Vertragspartei dieses Übereinkommens ist oder wird, enthalten
 sind oder sich daraus ergeben.
 
-Abschnitt III:
-Wesentliche Grundsätze in Bezug auf die Bewertung
-von Qualifikationen
-Art. III.1
-(1) Inhabern von Qualifikationen, die in einer der Vertragsparteien ausgestellt
-wurden, ist auf ein an die geeignete Stelle gerichtetes Ersuchen angemessener Zugang zu einer Bewertung dieser Qualifikationen zu ermöglichen.
-(2) In dieser Hinsicht darf es keine Diskriminierung auf Grund des Geschlechts, der
-Rasse, der Hautfarbe, einer Behinderung, der Sprache, der Religion, der politischen
-oder sonstigen Anschauungen, der nationalen, ethnischen oder sozialen Herkunft,
-der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt oder
-des sonstigen Status oder auf Grund anderer Umstände geben, die mit dem Wert der
-Qualifikation, deren Anerkennung angestrebt wird, nicht zusammenhängen. Um
 5
 
 0.414.8
 
 Hochschule
 
+Abschnitt III:
+Wesentliche Grundsätze in Bezug auf die Bewertung
+von Qualifikationen
+Art. III.1
+(1) Inhabern von Qualifikationen, die in einer der Vertragsparteien ausgestellt
+wurden, ist auf ein an die geeignete Stelle gerichtetes Ersuchen angemessener
+Zugang zu einer Bewertung dieser Qualifikationen zu ermöglichen.
+(2) In dieser Hinsicht darf es keine Diskriminierung auf Grund des Geschlechts, der
+Rasse, der Hautfarbe, einer Behinderung, der Sprache, der Religion, der politischen
+oder sonstigen Anschauungen, der nationalen, ethnischen oder sozialen Herkunft,
+der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt oder
+des sonstigen Status oder auf Grund anderer Umstände geben, die mit dem Wert der
+Qualifikation, deren Anerkennung angestrebt wird, nicht zusammenhängen. Um
 dieses Recht zu gewährleisten, verpflichtet sich jede Vertragspartei, angemessene
 Vorkehrungen für die Bewertung eines Antrags auf Anerkennung von Qualifikationen allein auf der Grundlage der erworbenen Kenntnisse und Fähigkeiten zu treffen.
 Art. III.2
-Jede Vertragspartei stellt sicher, dass die Verfahren und Kriterien, die bei der Bewertung und Anerkennung von Qualifikationen angewendet werden, durchschaubar,
-einheitlich und zuverlässig sind.
+Jede Vertragspartei stellt sicher, dass die Verfahren und Kriterien, die bei der
+Bewertung und Anerkennung von Qualifikationen angewendet werden, durchschaubar, einheitlich und zuverlässig sind.
 Art. III.3
 (1) Entscheidungen über die Anerkennung werden auf der Grundlage angemessener
 Informationen über die Qualifikationen getroffen, deren Anerkennung angestrebt
@@ -246,6 +247,13 @@ Ersuchen um Informationen zum Zweck der Bewertung von Qualifikationen, die an
 diesen Einrichtungen erworben wurden, nachzukommen.
 (5) Die Beweislast, dass ein Antrag nicht die entsprechenden Voraussetzungen
 erfüllt, liegt bei der die Bewertung durchführenden Stelle.
+
+6
+
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 Art. III.4
 Um die Anerkennung von Qualifikationen zu erleichtern, stellt jede Vertragspartei
 sicher, dass hinreichende und klare Informationen über ihr Bildungssystem zur
@@ -258,12 +266,6 @@ dem Fall berechnet wird. Wird die Anerkennung versagt, so ist dies zu begründen
 und der Antragsteller ist über mögliche Massnahmen zu unterrichten, die er ergreifen kann, um die Anerkennung zu einem späteren Zeitpunkt zu erlangen. Wird die
 Anerkennung versagt oder ergeht keine Entscheidung, so kann der Antragsteller
 innerhalb einer angemessenen Frist Rechtsmittel einlegen.
-
-6
-
-Anerkennung von Qualifikationen in der europäischen Region
-
-0.414.8
 
 Abschnitt IV:
 Anerkennung von Qualifikationen, die den Zugang
@@ -284,6 +286,12 @@ Soweit eine Qualifikation nur den Zugang zu spezifischen Arten von Hochschuleinr
 Qualifikation den Zugang zu ähnlichen spezifischen Hochschulprogrammen in Einrichtungen, die zu ihrem Hochschulsystem gehören, sofern nicht ein wesentlicher
 Unterschied zwischen den Zugangsvoraussetzungen in der Vertragspartei, in der die
 Qualifikation erworben wurde, und denen in der Vertragspartei, in der die Anerkennung der Qualifikation angestrebt wird, nachgewiesen werden kann.
+7
+
+0.414.8
+
+Hochschule
+
 Art. IV.4
 Soweit die Zulassung zu bestimmten Hochschulprogrammen nicht nur von der
 Erfüllung allgemeiner Zugangsvoraussetzungen, sondern zusätzlich von der Erfüllung spezifischer Voraussetzungen abhängt, können die zuständigen Behörden der
@@ -293,12 +301,6 @@ Art. IV.5
 Soweit Schulabschlusszeugnisse in der Vertragspartei, in der sie erworben wurden,
 den Zugang zur Hochschulbildung nur in Verbindung mit zusätzlichen qualifizierenden Prüfungen ermöglichen, können die anderen Vertragsparteien den Zugang
 von der Erfüllung dieser Voraussetzungen abhängig machen oder eine Alternative
-7
-
-0.414.8
-
-Hochschule
-
 für die Erfüllung dieser zusätzlichen Voraussetzungen in ihrem eigenen Bildungssystem anbieten. Jeder Staat, der Heilige Stuhl und die Europäische Gemeinschaft
 können bei der Unterzeichnung oder bei der Hinterlegung ihrer Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach einem der
@@ -322,17 +324,18 @@ In den Vertragsparteien, in denen der Zugang zur Hochschulbildung auf der Grundl
 Vertragsparteien erworbene ähnliche Qualifikationen in ähnlicher Weise bewertet
 wie nichttraditionelle Qualifikationen, die in der Vertragspartei erworben wurden, in
 der die Anerkennung angestrebt wird.
-Art. IV.9
-Zum Zweck der Zulassung zu Hochschulprogrammen kann jede Vertragspartei die
-Anerkennung von Qualifikationen, die von in ihrem Hoheitsgebiet tätigen ausländischen Bildungseinrichtungen erteilt werden, von besonderen Vorschriften der innerstaatlichen Gesetzgebung oder von besonderen Vereinbarungen abhängig machen,
-die mit der Vertragspartei, auf die diese Einrichtungen zurückgehen, getroffen
-wurden.
 
 8
 
 Anerkennung von Qualifikationen in der europäischen Region
 
 0.414.8
+
+Art. IV.9
+Zum Zweck der Zulassung zu Hochschulprogrammen kann jede Vertragspartei die
+Anerkennung von Qualifikationen, die von in ihrem Hoheitsgebiet tätigen ausländischen Bildungseinrichtungen erteilt werden, von besonderen Vorschriften der innerstaatlichen Gesetzgebung oder von besonderen Vereinbarungen abhängig machen,
+die mit der Vertragspartei, auf die diese Einrichtungen zurückgehen, getroffen
+wurden.
 
 Abschnitt V: Anerkennung von Studienzeiten
 Art. V.1
@@ -354,7 +357,8 @@ wenn
 a)
 
 zwischen der für die entsprechende Studienzeit verantwortlichen Hochschuleinrichtung oder zuständigen Behörde einerseits und der für die angestrebte
-Anerkennung verantwortlichen Hochschuleinrichtung oder zuständigen Behörde andererseits zuvor eine diesbezügliche Vereinbarung geschlossen
+Anerkennung verantwortlichen Hochschuleinrichtung oder zuständigen
+Behörde andererseits zuvor eine diesbezügliche Vereinbarung geschlossen
 worden ist und
 
 b)
@@ -364,6 +368,12 @@ ein Zeugnis oder einen Nachweis der Studienleistungen ausgestellt hat, aus
 dem hervorgeht, dass der Studierende die für die betreffende Studienzeit
 festgelegten Voraussetzungen erfüllt hat.
 
+9
+
+0.414.8
+
+Hochschule
+
 Abschnitt VI: Anerkennung von Hochschulqualifikationen
 Art. VI.1
 Soweit eine Anerkennungsentscheidung auf den mit der Hochschulqualifikation
@@ -372,13 +382,6 @@ die in einer anderen Vertragspartei verliehenen Hochschulqualifikationen an, sof
 nicht ein wesentlicher Unterschied zwischen der Qualifikation, deren Anerkennung
 angestrebt wird, und der entsprechenden Qualifikation in der Vertragspartei, in der
 die Anerkennung angestrebt wird, nachgewiesen werden kann.
-
-9
-
-0.414.8
-
-Hochschule
-
 Art. VI.2
 Gegebenenfalls reicht es aus, wenn eine Vertragspartei es dem Inhaber einer in einer
 anderen Vertragspartei ausgestellten Hochschulqualifikation ermöglicht, auf sein
@@ -390,8 +393,9 @@ Folgen:
 a)
 
 Zugang zu weiteren Hochschulstudien, einschliesslich der dazugehörigen
-Prüfungen, und/oder zur Vorbereitung auf die Promotion zu denselben Bedingungen, die für Inhaber von Qualifikationen der Vertragspartei gelten, in
-der die Anerkennung angestrebt wird;
+Prüfungen, und/oder zur Vorbereitung auf die Promotion zu denselben
+Bedingungen, die für Inhaber von Qualifikationen der Vertragspartei gelten,
+in der die Anerkennung angestrebt wird;
 
 b)
 
@@ -405,6 +409,9 @@ unter ihrer Rechtshoheit, in denen die Anerkennung angestrebt wird, erleichtern.
 Art. VI.4
 Die in einer Vertragspartei erfolgte Bewertung einer in einer anderen Vertragspartei
 erteilten Hochschulqualifikation kann folgende Form annehmen:
+
+10
+
 a)
 
 Gutachten zu Zwecken allgemeiner Erwerbstätigkeit;
@@ -418,17 +425,15 @@ c)
 
 Gutachten für eine andere zuständige Anerkennungsbehörde.
 
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 Art. VI.5
 Jede Vertragspartei kann die Anerkennung von Hochschulqualifikationen, die von in
 ihrem Hoheitsgebiet tätigen ausländischen Bildungseinrichtungen erteilt werden,
 von besonderen Vorschriften der innerstaatlichen Gesetzgebung oder von besonderen Vereinbarungen abhängig machen, die mit der Vertragspartei getroffen wurden,
 auf die diese Einrichtungen zurückgehen.
-
-10
-
-Anerkennung von Qualifikationen in der europäischen Region
-
-0.414.8
 
 Abschnitt VII:
 Anerkennung von Qualifikationen, die Flüchtlinge,
@@ -457,20 +462,18 @@ b)
 
 im Fall von Vertragsparteien, die kein System der formalen Bewertung von
 Hochschuleinrichtungen und -programmen eingerichtet haben: Informationen über die Anerkennung der verschiedenen Hochschulqualifikationen, die
-an den zu ihrem Hochschulsystem gehörenden Hochschuleinrichtungen oder
-innerhalb der zu ihrem Hochschulsystem gehörenden Hochschulprogramme
-erworben wurden.
-
-Art. VIII.2
-Jede Vertragspartei trifft angemessene Vorkehrungen für die Ausarbeitung, Führung
-und Veröffentlichung folgender Unterlagen:
-
 11
 
 0.414.8
 
 Hochschule
 
+an den zu ihrem Hochschulsystem gehörenden Hochschuleinrichtungen oder
+innerhalb der zu ihrem Hochschulsystem gehörenden Hochschulprogramme
+erworben wurden.
+Art. VIII.2
+Jede Vertragspartei trifft angemessene Vorkehrungen für die Ausarbeitung, Führung
+und Veröffentlichung folgender Unterlagen:
 a)
 
 eines Überblicks über die verschiedenen Arten von zu ihrem Hochschulsystem gehörenden Hochschuleinrichtungen mit den typischen Merkmalen
@@ -488,7 +491,8 @@ einer Beschreibung der Hochschulprogramme;
 
 d)
 
-einer Liste der ausserhalb ihres Hoheitsgebiets gelegenen Bildungseinrichtungen, welche die Vertragspartei als zu ihrem Bildungssystem gehörend betrachtet.
+einer Liste der ausserhalb ihres Hoheitsgebiets gelegenen Bildungseinrichtungen, welche die Vertragspartei als zu ihrem Bildungssystem gehörend
+betrachtet.
 
 Abschnitt IX: Informationen über Anerkennungsangelegenheiten
 Art. IX.1
@@ -500,6 +504,9 @@ Art. IX.2
 und notifiziert einem der Verwahrer dessen Errichtung oder alle diesbezüglichen
 Veränderungen.
 (2) Das nationale Informationszentrum jeder Vertragspartei
+
+12
+
 a)
 
 erleichtert den Zugang zu verbindlichen und genauen Informationen über
@@ -517,17 +524,16 @@ berät oder informiert über Anerkennungsangelegenheiten und die Bewertung
 von Qualifikationen in Übereinstimmung mit den innerstaatlichen Gesetzen
 und sonstigen Vorschriften.
 
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 (3) Jedes nationale Informationszentrum muss über die notwendigen Mittel verfügen, die es in die Lage versetzen, seine Aufgaben zu erfüllen.
 Art. IX.3
 Die Vertragsparteien fördern durch die nationalen Informationszentren oder auf
 andere Weise die Verwendung des Anhangs zum Diplom («Diploma Supplement»)
 der UNESCO und des Europarats oder jedes anderen vergleichbaren Dokuments
 durch die Hochschuleinrichtungen der Vertragsparteien.
-12
-
-Anerkennung von Qualifikationen in der europäischen Region
-
-0.414.8
 
 Abschnitt X: Durchführungsmechanismen
 Art. X.1
@@ -555,6 +561,12 @@ eingeladen werden, an den Sitzungen des Ausschusses als Beobachter teilzunehmen.
 eingeladen, an den Sitzungen des Ausschusses als Beobachter teilzunehmen.
 (5) Der Ausschuss fördert die Anwendung dieses Übereinkommens und überwacht
 dessen Durchführung. Zu diesem Zweck kann er mit der Mehrheit der Vertragsparteien Empfehlungen, Erklärungen, Protokolle und Muster für ein einwandfreies
+13
+
+0.414.8
+
+Hochschule
+
 Verfahren beschliessen, um die zuständigen Behörden der Vertragsparteien hinsichtlich der Durchführung des Übereinkommens und der Prüfung von Anträgen auf
 Anerkennung von Hochschulqualifikationen anzuleiten. Die Vertragsparteien sind
 durch diese Anleitungen zwar nicht gebunden, bemühen sich jedoch nach Kräften,
@@ -562,13 +574,6 @@ sie anzuwenden, die zuständigen Behörden auf sie hinzuweisen und ihre Anwendun
 seine Beschlüsse fasst.
 (6) Der Ausschuss erstattet den zuständigen Gremien des Europarats und der
 UNESCO Bericht.
-
-13
-
-0.414.8
-
-Hochschule
-
 (7) Der Ausschuss unterhält Verbindungen zu den UNESCO-Regionalausschüssen
 in Bezug auf die Anwendung der unter der Schirmherrschaft der UNESCO geschlossenen Übereinkommen über die Anerkennung von Studien, Diplomen und
 Graden im Hochschulbereich.
@@ -595,12 +600,15 @@ Informationszentren der anderen Vertragsparteien zusammen, insbesondere indem
 sie ihnen ermöglichen, alle Informationen zu sammeln, die den nationalen Informationszentren bei ihrer Tätigkeit auf dem Gebiet der akademischen Anerkennung und
 Mobilität von Nutzen sind.
 
+14
+
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 Abschnitt XI: Schlussklauseln
 Art. XI.1
 (1) Dieses Übereinkommen liegt zur Unterzeichnung auf für
-
-14
-
 a)
 
 die Mitgliedstaaten des Europarats,
@@ -609,11 +617,7 @@ b)
 
 die Mitgliedstaaten der europäischen Region der UNESCO,
 
-Anerkennung von Qualifikationen in der europäischen Region
-
 c)
-
-0.414.8
 
 jeden anderen Unterzeichnerstaat oder Vertragsstaat oder jede andere Vertragspartei des Europäischen Kulturübereinkommens9 des Europarats und/
 oder des Übereinkommens der UNESCO über die Anerkennung von Hochschulstudien, Universitätsdiplomen und akademischen Graden in den Staaten der Region Europa,
@@ -636,23 +640,20 @@ c)
 
 indem sie ihm beitreten.
 
-(3) Die Unterzeichnung erfolgt bei einem der Verwahrer. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden bei einem der Verwahrer
+(3) Die Unterzeichnung erfolgt bei einem der Verwahrer. Die Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunden werden bei einem der Verwahrer
 hinterlegt.
 Art. XI.2
 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem fünf Staaten, darunter
 mindestens drei Mitgliedstaaten des Europarats und/oder Staaten der europäischen
-Region der UNESCO, ihre Zustimmung ausgedrückt haben, durch dieses Übereinkommen gebunden zu sein. Für jeden anderen Staat tritt es am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an
-dem er seine Zustimmung ausgedrückt hat, durch das Übereinkommen gebunden zu
-sein.
+Region der UNESCO, ihre Zustimmung ausgedrückt haben, durch dieses Übereinkommen gebunden zu sein. Für jeden anderen Staat tritt es am ersten Tag des
+Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt,
+an dem er seine Zustimmung ausgedrückt hat, durch das Übereinkommen gebunden
+zu sein.
 Art. XI.3
 (1) Nach Inkrafttreten dieses Übereinkommens kann jeder Staat, der nicht einer der
 in Artikel XI.1 aufgeführten Gruppen angehört, um den Beitritt zu diesem Übereinkommen ersuchen. Jedes diesbezügliche Ersuchen wird an einen der Verwahrer
-gerichtet, der es spätestens drei Monate vor der Sitzung des Ausschusses des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der
-europäischen Region an die Vertragsparteien weiterleitet. Der Verwahrer benachrichtigt auch das Ministerkomitee des Europarats und den Exekutivrat der UNESCO.
-(2) Die Entscheidung, einen Staat, der um den Beitritt zu diesem Übereinkommen
-ersucht hat, zum Beitritt einzuladen, wird mit Zweidrittelmehrheit der Vertragsparteien getroffen.
-
-9
+gerichtet, der es spätestens drei Monate vor der Sitzung des Ausschusses des Über9
 
 SR 0.440.1
 
@@ -662,6 +663,10 @@ SR 0.440.1
 
 Hochschule
 
+einkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der
+europäischen Region an die Vertragsparteien weiterleitet. Der Verwahrer benachrichtigt auch das Ministerkomitee des Europarats und den Exekutivrat der UNESCO.
+(2) Die Entscheidung, einen Staat, der um den Beitritt zu diesem Übereinkommen
+ersucht hat, zum Beitritt einzuladen, wird mit Zweidrittelmehrheit der Vertragsparteien getroffen.
 (3) Nachdem dieses Übereinkommen in Kraft getreten ist, kann die Europäische
 Gemeinschaft ihm auf Grund eines an einen der Verwahrer gerichteten Ersuchens
 ihrer Mitgliedstaaten beitreten. In diesem Fall findet Absatz 2 keine Anwendung.
@@ -694,9 +699,6 @@ ihren Beziehungen zu anderen Staaten, die Vertragsparteien jener Übereinkünfte
 (2) Die Vertragsparteien dieses Übereinkommens verpflichten sich, davon abzusehen, Vertragsparteien einer der in Absatz 1 genannten Übereinkünfte zu werden,
 deren Vertragspartei sie noch nicht sind, mit Ausnahme des Internationalen Übereinkommens über die Anerkennung von Studien, Diplomen und Graden im Hochschulbereich in den an das Mittelmeer angrenzenden arabischen und europäischen
 Staaten.
-Art. XI.5
-(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
-Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 
 16
 
@@ -704,6 +706,9 @@ Anerkennung von Qualifikationen in der europäischen Region
 
 0.414.8
 
+Art. XI.5
+(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
+Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 (2) Jeder Staat kann jederzeit danach durch eine an einen der Verwahrer gerichtete
 Erklärung die Anwendung dieses Übereinkommens auf jedes andere in der Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Übereinkommen tritt für dieses
 Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
@@ -714,9 +719,9 @@ wirksam, der auf einen Zeitabschnitt von einem Monat nach Eingang der Notifikati
 Art. XI.6
 (1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an einen
 der Verwahrer gerichtete Notifikation kündigen.
-(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Verwahrer folgt. Die
-Kündigung lässt jedoch Anerkennungsentscheidungen, die zuvor auf Grund dieses
-Übereinkommens getroffen wurden, unberührt.
+(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwölf Monaten nach Eingang der Notifikation beim Verwahrer folgt.
+Die Kündigung lässt jedoch Anerkennungsentscheidungen, die zuvor auf Grund
+dieses Übereinkommens getroffen wurden, unberührt.
 (3) Die Beendigung oder die Suspendierung der Anwendung dieses Übereinkommens infolge der Verletzung einer für die Erreichung des Zieles oder Zweckes
 dieses Übereinkommens wesentlichen Bestimmung durch eine Vertragspartei erfolgt
 in Übereinstimmung mit dem Völkerrecht.
@@ -731,15 +736,17 @@ Artikel VI.3
 Artikel VIII.2
 Artikel IX.3
 Weitere Vorbehalte sind nicht zulässig.
-(2) Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
-durch eine an einen der Verwahrer gerichtete Notifikation ganz oder teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim Verwahrer wirksam.
-(3) Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
+
 17
 
 0.414.8
 
 Hochschule
 
+(2) Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 angebracht hat, kann ihn
+durch eine an einen der Verwahrer gerichtete Notifikation ganz oder teilweise
+zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim Verwahrer wirksam.
+(3) Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
 diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
 oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
 Art. XI.8
@@ -789,6 +796,10 @@ f)
 
 jede nach Artikel II.1 oder Artikel II.2 abgegebene Erklärung;
 
+Anerkennung von Qualifikationen in der europäischen Region
+
+0.414.8
+
 g)
 
 jede nach Artikel IV.5 abgegebene Erklärung;
@@ -804,10 +815,6 @@ jeden nach Artikel XI.8 gemachten Vorschlag;
 j)
 
 jede andere Akte, Notifikation oder Mitteilung im Zusammenhang mit diesem Übereinkommen.
-
-Anerkennung von Qualifikationen in der europäischen Region
-
-0.414.8
 
 (3) Der Verwahrer, der auf Grund dieses Übereinkommens eine Mitteilung erhält
 oder eine Notifikation vornimmt, setzt den anderen Verwahrer sofort davon in
@@ -828,28 +835,35 @@ Sekretariat der Vereinten Nationen übersandt.
 
 Hochschule
 
-Geltungsbereich des Übereinkommens am 12. August 2004
+Geltungsbereich am 1. Oktober 200710
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-Albanien
+Inkrafttreten
+
+Albanien*
+Armenien*
 Aserbaidschan*
 Australien
 Belarus
 Bosnien und Herzegowina
 Bulgarien*
+Dänemark
+Deutschland
 Estland*
 Finnland*
 Frankreich
 Georgien
 Heiliger Stuhl*
-Irland
+Irlanda
 Island
+Israel
 Kasachstan
 Kirgisistan
 Kroatien
@@ -857,8 +871,10 @@ Lettland*
 Liechtenstein*
 Litauen
 Luxemburg*
+Malta*
 Mazedonien*
 Moldau*
+Montenegro
 Norwegen*
 Österreich*
 Polen*
@@ -867,174 +883,144 @@ Rumänien*
 Russland
 Schweden
 Schweiz*
-Serbien und Montenegro*
-Slowakei*
-Slowenien*
-Tschechische Republik*
-Ukraine*
-Ungarn*
-Vereinigtes Königreich*
-Insel Man
 
 6. März
+2002
+7. Januar
+2005
 10. März
-22. November
+1998
+22. November 2002
 19. Februar
+2002 B
 9. Januar
+2004
 19. Mai
+2000
+20 März
+2003
+23. August
+2007
 1. April
+1998
 21. Januar
+2004
 4. Oktober
+1999
 13. Oktober
+1999
 28. Februar
+2001
 8. März
+2004
 21. März
+2001
+12. Juli
+2007
 7. Oktober
+1998
 9. März
+2004 B
 17. Oktober
+2002
 20. Juli
+1999
 1. Februar
-17. Dezember
+2000 B
+17. Dezember 1998
 4. Oktober
-29. November
-23. September
+2000
+16. November 2005
+29. November 2002
+23. September 1999
+6. Juni
+2006 N
 29. April
+1999
 3. Februar
+1999
 17. März
+2004
 15. Oktober
+2001
 12. Januar
+1999
 25. Mai
-28. September
+2000
+28. September 2001
 24. März
-3. März
-13. Juli
-21. Juli
-15. Dezember
-14. April
-4. Februar
-23. Mai
-23. Mai
+1998 U
+
+1. Mai
+2002
+1. März
+2005
+1. Februar
+1999
+1. Januar
+2003
+1. April
+2002
+1. März
+2004
+1. Juli
+2000
+1. Mai
+2003
+1. Oktober
+2007
+1. Februar
+1999
+1. März
+2004
+1. Dezember 1999
+1. Dezember 1999
+1. April
+2001
+1. Mai
+2004
+1. Mai
+2001
+1. September 2007
+1. Februar
+1999
+1. Mai
+2004
+1. Dezember 2002
+1. September 1999
+1. April
+2000
+1. Februar
+1999
+1. Dezember 2000
+1. Januar
+2006
+1. Januar
+2003
+1. November 1999
+6. Juni
+2006
+1. Juni
+1999
+1. April
+1999
+1. Mai
+2004
+1. Dezember 2001
+1. März
+1999
+1. Juli
+2000
+1. November 2001
+1. Februar
+1999
+
+10
 
 20
 
-In-Kraft-Treten
-
-2002
-1998
-2002
-2002 B
-2004
-2000
-1998
-2004
-1999
-1999
-2001
-2004 U
-2001
-1998
-2004 B
-2002
-1999
-2000 B
-1998
-2000
-2002
-1999
-1999
-1999
-2004
-2001
-1999
-2000
-2001
-1998 U
-2004
-1999
-1999
-1999
-2000
-2000
-2003
-2003
-
-1. Mai
-1. Februar
-1. Januar
-1. April
-1. März
-1. Juli
-1. Februar
-1. März
-1. Dezember
-1. Dezember
-1. April
-1. Mai
-1. Mai
-1. Februar
-1. Mai
-1. Dezember
-1. September
-1. April
-1. Februar
-1. Dezember
-1. Januar
-1. November
-1. Juni
-1. April
-1. Mai
-1. Dezember
-1. März
-1. Juli
-1. November
-1. Februar
-1. Mai
-1. September
-1. September
-1. Februar
-1. Juni
-1. April
-1. Juli
-1. Juli
-
-2002
-1999
-2003
-2002
-2004
-2000
-1999
-2004
-1999
-1999
-2001
-2004
-2001
-1999
-2004
-2002
-1999
-2000
-1999
-2000
-2003
-1999
-1999
-1999
-2004
-2001
-1999
-2000
-2001
-1999
-2004
-1999
-1999
-2000
-2000
-2000
-2003
-2003
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.414.8
 
@@ -1044,31 +1030,71 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Serbien*
+Slowakei*
+Slowenien*
+Tschechische Republik*
+Türkei*
+Ukraine*
+Ungarn*
+Vereinigtes Königreich*
+Insel Man
 Zypern
 
-21. November
+3. März
+2004
+13. Juli
+1999
+21. Juli
+1999
+15. Dezember 1999
+8. Januar
+2007
+14. April
+2000
+4. Februar
+2000
+23. Mai
+2003
+23. Mai
+2003
+21. November 2001
+
+1. Mai
+2004
+1. September 1999
+1. September 1999
+1. Februar
+2000
+1. März
+2007
+1. Juni
+2000
+1. April
+2000
+1. Juli
+2003
+1. Juli
+2003
+1. Januar
+2002
 
 *
-
-In-Kraft-Treten
-
-2001
-
-1. Januar
-
-2002
 
 Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen
 Behörden, gemäss Art. IX.2, sind im oben erwähnten Geltungsbereich nicht mit *
 aufgeführt).
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz
@@ -1088,6 +1114,12 @@ Schweizerische Zentralstelle für Hochschulwesen (SZfH)
 Informationsstelle für Anerkennungsfragen (Swiss ENIC)
 Sennweg 2
 CH-3012 Bern
+21
+
+0.414.8
+
+Hochschule
+
 Tel.: +41 (0)31 306 60 33/32
 Fax: +41 (0)31 302 68 11
 http://www.szfh.ch.
@@ -1095,10 +1127,6 @@ Aufgrund einer Reorganisation der Rektorenkonferenz der Schweizer Universitäten
 (CRUS) wurde die Schweizerische Zentralstelle für Hochschulwesen aufgelöst und
 ins Generalsekretariat der Konferenz integriert. Folglich lautet die Adresse der
 Nationalen Informationsstelle wie folgt:
-
-21
-
-0.414.8
 Rektorenkonferenz der Schweizer Universitäten (CRUS)
 Informationsstelle für Anerkennungsfragen (Swiss ENIC)
 Sennweg 2
@@ -1106,5 +1134,3 @@ CH-3012 Bern
 Internet: http://www.crus.ch.
 
 22
-
-Hochschule
