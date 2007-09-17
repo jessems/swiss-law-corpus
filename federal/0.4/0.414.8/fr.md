@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Convention du 11 avril 1997 sur la reconnaissance des qualifications relatives à l'enseignement supérieur dans la région européenne"
 lang: "fr"
-version: "2004-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20040812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20040812-fr-pdf-a.pdf"
+version: "2007-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20070918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-423-20070918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclue à Lisbonne le 11 avril 1997
 Signée par la Suisse le 24 mars 19981
 Entrée en vigueur pour la Suisse le 1er février 1999
 
-(Etat le 1er mars 2005)
+(Etat le 1er octobre 2007)
 
 Les Parties à la présente Convention,
 Conscientes du fait que le droit à l’éducation est un droit de l’homme et que
@@ -36,7 +36,8 @@ la richesse que représente cette diversité en facilitant l’accès des habita
 Etat et des étudiants des établissements d’enseignement de chaque Partie aux ressources éducatives des autres Parties et plus particulièrement en leur permettant de
 poursuivre leur formation ou d’effectuer une période d’études dans les établissements d’enseignement supérieur de ces autres Parties;
 Considérant que la reconnaissance des études, des certificats, des diplômes et des
-titres obtenus dans un autre pays de la région européenne constitue une mesure importante en vue de promouvoir la mobilité académique entre les Parties;
+titres obtenus dans un autre pays de la région européenne constitue une mesure
+importante en vue de promouvoir la mobilité académique entre les Parties;
 Attachant une grande importance au principe de l’autonomie des établissements, et
 conscientes de la nécessité de sauvegarder et de protéger ce principe;
 Convaincues qu’une reconnaissance équitable des qualifications représente un élément clé du droit à l’éducation et une responsabilité de la société;
@@ -55,24 +56,28 @@ Eu égard aux Conventions du Conseil de l’Europe et de l’UNESCO relatives à
 reconnaissance académique en Europe:
 Convention européenne du 11 décembre 1953 relative à l’équivalence des
 diplômes donnant accès aux établissements universitaires2 (1953, STE
-N° 15) et son Protocole additionnel du 3 juin 19643 (1964, STE N° 49);
+No 15) et son Protocole additionnel du 3 juin 19643 (1964, STE No 49);
 Convention européenne du 15 décembre 1956 sur l’équivalence des périodes
-d’études universitaires4 (1956, STE N° 21);
-Convention européenne du 14 décembre 1959 sur la reconnaissance académique des qualifications universitaires5 (1959, STE N° 32);
-Convention du 21 décembre 1979 sur la reconnaissance des études et des diplômes relatifs à l’enseignement supérieur dans les Etats de la Région Europe6 (1979);
+d’études universitaires4 (1956, STE No 21);
+Convention européenne du 14 décembre 1959 sur la reconnaissance académique des qualifications universitaires5 (1959, STE No 32);
+Convention du 21 décembre 1979 sur la reconnaissance des études et des
+diplômes relatifs à l’enseignement supérieur dans les Etats de la Région
+Europe6 (1979);
 Convention européenne du 6 novembre 1990 sur l’équivalence générale des
-périodes d’études universitaires7 (1990, STE N° 138);
+périodes d’études universitaires7 (1990, STE No 138);
 Eu égard, également, à la Convention Internationale sur la reconnaissance des études, des diplômes et des grades de l’enseignement supérieur dans les Etats Arabes et
 les Etats européens riverains de la Méditerranée (1976), adoptée dans le cadre de
 l’UNESCO et couvrant partiellement la reconnaissance académique en Europe;
 Rappelant que la présente Convention doit être considérée, également, dans le contexte des Conventions et de la Recommandation Internationale de l’UNESCO couvrant d’autres Régions du monde, et qu’il est nécessaire d’améliorer les échanges
 d’informations entre ces Régions;
-Conscientes de l’évolution profonde de l’enseignement supérieur dans la région européenne depuis que ces Conventions ont été adoptées, ayant comme conséquence
+Conscientes de l’évolution profonde de l’enseignement supérieur dans la région
+européenne depuis que ces Conventions ont été adoptées, ayant comme conséquence
 une diversification accrue tant au sein des systèmes nationaux d’enseignement supérieur qu’entre eux, ainsi que du besoin d’adapter les instruments juridiques et les
 pratiques afin de refléter cette évolution;
 Conscientes de la nécessité de trouver des solutions communes aux problèmes pratiques posés par la reconnaissance dans la région européenne;
 Conscientes de la nécessité d’améliorer les pratiques actuelles de reconnaissance, de
-les rendre plus transparentes et mieux adaptées à l’état actuel de l’enseignement supérieur dans la région européenne;
+les rendre plus transparentes et mieux adaptées à l’état actuel de l’enseignement
+supérieur dans la région européenne;
 Convaincues de la portée d’une Convention élaborée et adoptée sous les auspices
 conjoints du Conseil de l’Europe et de l’UNESCO, créant un cadre pour le développement futur des pratiques de reconnaissance dans la région européenne;
 
@@ -139,7 +144,8 @@ qualification d’enseignement supérieur.
 Haute école
 
 Période d’études
-Toute partie d’un programme d’enseignement supérieur, qui a fait l’objet d’une évaluation et d’une validation et qui, bien que ne constituant pas un programme
+Toute partie d’un programme d’enseignement supérieur, qui a fait l’objet d’une
+évaluation et d’une validation et qui, bien que ne constituant pas un programme
 d’études complet en elle-même, représente un acquis significatif de connaissances et
 d’aptitudes.
 Qualification
@@ -172,7 +178,9 @@ Art. II.1
 questions de reconnaissance, cette Partie est immédiatement liée par les dispositions
 de la présente Convention et prend les mesures nécessaires pour assurer l’application
 de ses dispositions sur son territoire.
-
+Lorsque ce sont des entités composant la Partie qui ont compétence pour décider des
+questions de reconnaissance, la Partie fournit, à l’un des dépositaires, un bref rapport
+sur sa situation ou structure constitutionnelle, au moment de la signature ou lors du
 4
 
 Reconnaissance des qualifications relatives à l'enseignement supérieur
@@ -180,12 +188,10 @@ dans la région européenne
 
 0.414.8
 
-Lorsque ce sont des entités composant la Partie qui ont compétence pour décider des
-questions de reconnaissance, la Partie fournit, à l’un des dépositaires, un bref rapport
-sur sa situation ou structure constitutionnelle, au moment de la signature ou lors du
 dépôt de ses instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
-ou à tout autre moment par la suite. En pareil cas, les autorités compétentes des entités composant les Parties concernées prennent les mesures nécessaires pour assurer
-l’application des dispositions de la présente Convention sur leur territoire.
+ou à tout autre moment par la suite. En pareil cas, les autorités compétentes des
+entités composant les Parties concernées prennent les mesures nécessaires pour
+assurer l’application des dispositions de la présente Convention sur leur territoire.
 (2) Lorsque ce sont des établissements d’enseignement supérieur ou d’autres entités
 qui ont compétence pour décider individuellement des questions de reconnaissance,
 chaque Partie, selon sa situation ou structure constitutionnelle, communique le texte
@@ -196,8 +202,9 @@ bienveillance.
 aux obligations des Parties en vertu des articles suivants de la présente Convention.
 Art. II.2
 Au moment de la signature ou du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout autre moment par la suite, chaque
-Etat, le Saint-Siège, la Communauté européenne indiquent, à l’un des dépositaires de
-la présente Convention, quelles sont les autorités compétentes pour prendre les différents types de décisions en matière de reconnaissance.
+Etat, le Saint-Siège, la Communauté européenne indiquent, à l’un des dépositaires
+de la présente Convention, quelles sont les autorités compétentes pour prendre les
+différents types de décisions en matière de reconnaissance.
 Art. II.3
 Aucune disposition de la présente Convention ne peut être considérée comme dérogeant aux dispositions plus favorables relatives à la reconnaissance des qualifications délivrées dans l’une des Parties, qui seraient contenues dans un traité existant
 ou futur, ou qui en résulteraient, et dont une Partie à la présente Convention serait ou
@@ -209,15 +216,19 @@ Art. III.1
 (1) Les titulaires de qualifications délivrées dans l’une des Parties ont un accès adéquat, à leur demande adressée à l’organisme compétent, à l’évaluation de ces qualifications.
 (2) Il n’est fait, à cet égard, aucune distinction fondée, notamment, sur le sexe, la
 race, la couleur, le handicap, la langue, la religion, les opinions politiques ou toute
-autre opinion, l’origine nationale, ethnique ou sociale des demandeurs,
-l’appartenance à une minorité nationale, la fortune, la naissance ou toute autre situation, ou quant à toute autre circonstance sans rapport avec la valeur de la qualifi5
+autre opinion, l’origine nationale, ethnique ou sociale des demandeurs, l’appartenance à une minorité nationale, la fortune, la naissance ou toute autre situation, ou
+quant à toute autre circonstance sans rapport avec la valeur de la qualification dont
+la reconnaissance a été sollicitée. Afin d’assurer ce droit, chaque Partie s’engage à
+prendre les dispositions nécessaires pour évaluer toute demande de reconnaissance
+
+5
 
 0.414.8
 
 Haute école
 
-cation dont la reconnaissance a été sollicitée. Afin d’assurer ce droit, chaque Partie
-s’engage à prendre les dispositions nécessaires pour évaluer toute demande de reconnaissance de qualifications en prenant exclusivement en compte les connaissances et aptitudes acquises.
+de qualifications en prenant exclusivement en compte les connaissances et aptitudes
+acquises.
 Art. III.2
 Chaque Partie veille à ce que les procédures et critères utilisés dans l’évaluation et la
 reconnaissance des qualifications soient transparents, cohérents et fiables.
@@ -226,21 +237,23 @@ Art. III.3
 (2) La responsabilité de fournir des informations nécessaires incombe, en première
 instance, au demandeur qui doit les fournir de bonne foi.
 (3) Nonobstant la responsabilité du demandeur, à la requête de celui-ci, les établissements ayant délivré les qualifications en question ont le devoir de lui fournir, ainsi
-qu’à l’institution ou aux autorités compétentes du pays où la reconnaissance est demandée, des informations pertinentes dans les limites du raisonnable.
+qu’à l’institution ou aux autorités compétentes du pays où la reconnaissance est
+demandée, des informations pertinentes dans les limites du raisonnable.
 (4) Les Parties donnent instruction à tous les établissements d’enseignement relevant de leur système d’enseignement de donner suite à toute demande raisonnable
 d’information faite dans le but de l’évaluation des qualifications obtenues dans lesdits établissements, ou, le cas échéant, encouragent les établissements à ce faire.
-(5) Il appartient à l’organisme qui entreprend l’évaluation de démontrer qu’une demande ne remplit pas les conditions requises.
+(5) Il appartient à l’organisme qui entreprend l’évaluation de démontrer qu’une
+demande ne remplit pas les conditions requises.
 Art. III.4
 Afin de faciliter la reconnaissance des qualifications, chaque Partie veille à ce que
-des informations nécessaires et claires soient fournies sur son système
-d’enseignement.
+des informations nécessaires et claires soient fournies sur son système d’enseignement.
 Art. III.5
 Les décisions de reconnaissance sont prises dans un délai raisonnable, précisé au
 préalable par l’autorité compétente en matière de reconnaissance, à dater du moment
 où toutes les informations nécessaires à l’examen de la demande auront été fournies.
 En cas de décision négative, les raisons du refus sont énoncées et le demandeur est
 informé des mesures qu’il pourrait prendre dans le but d’obtenir la reconnaissance à
-un moment ultérieur. En cas de décision négative ou d’absence de décision, le demandeur doit pouvoir faire appel de la décision dans un délai raisonnable.
+un moment ultérieur. En cas de décision négative ou d’absence de décision, le
+demandeur doit pouvoir faire appel de la décision dans un délai raisonnable.
 
 6
 
@@ -259,7 +272,8 @@ supérieur, à moins que l’on ne puisse démontrer qu’il existe une différe
 est demandée.
 Art. IV.2
 Alternativement, il suffit qu’une Partie permette au titulaire d’une qualification délivrée dans une des autres Parties d’obtenir une évaluation de cette qualification, à la
-demande du titulaire, et les dispositions de l’article IV.1 s’appliquent, mutatis mutandis, à un tel cas.
+demande du titulaire, et les dispositions de l’article IV.1 s’appliquent, mutatis
+mutandis, à un tel cas.
 Art. IV.3
 Lorsqu’une qualification ne donne accès qu’à certains types d’établissements ou de
 programmes spécifiques d’enseignement supérieur dans la Partie dans laquelle elle a
@@ -269,9 +283,12 @@ différence substantielle entre les conditions d’accès dans la Partie dans la
 qualification a été obtenue et les conditions d’accès dans la Partie dans laquelle la
 reconnaissance de la qualification est demandée.
 Art. IV.4
-Lorsque l’admission à des programmes particuliers d’enseignement supérieur dépend de conditions spécifiques, complémentaires aux conditions générales d’accès,
-les autorités compétentes de la Partie concernée peuvent imposer ces mêmes conditions complémentaires aux titulaires de qualifications obtenues dans les autres Parties ou évaluer si les demandeurs ayant des qualifications obtenues dans d’autres
-Parties remplissent des conditions équivalentes.
+Lorsque l’admission à des programmes particuliers d’enseignement supérieur
+dépend de conditions spécifiques, complémentaires aux conditions générales
+d’accès, les autorités compétentes de la Partie concernée peuvent imposer ces
+mêmes conditions complémentaires aux titulaires de qualifications obtenues dans les
+autres Parties ou évaluer si les demandeurs ayant des qualifications obtenues dans
+d’autres Parties remplissent des conditions équivalentes.
 Art. IV.5
 Lorsque, dans la Partie dans laquelle ils ont été obtenus, les certificats d’enseignement secondaire ne donnent accès à l’enseignement supérieur que lorsqu’ils sont
 accompagnés d’attestations de réussite d’examens complémentaires, en tant que
@@ -283,13 +300,15 @@ mêmes exigences ou offrir une alternative permettant de satisfaire aux exigence
 
 Haute école
 
-complémentaires au sein de leur propre système d’enseignement. Tout Etat, le SaintSiège, la Communauté européenne, au moment de la signature ou au moment du dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou
-à tout moment par la suite, peuvent déclarer à l’un des dépositaires faire usage des
-dispositions du présent article, en indiquant les Parties à l’égard desquelles ils ont
-l’intention d’appliquer cet article, ainsi que les raisons qui justifient cette mesure.
+complémentaires au sein de leur propre système d’enseignement. Tout Etat, le SaintSiège, la Communauté européenne, au moment de la signature ou au moment du
+dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
+ou à tout moment par la suite, peuvent déclarer à l’un des dépositaires faire usage
+des dispositions du présent article, en indiquant les Parties à l’égard desquelles ils
+ont l’intention d’appliquer cet article, ainsi que les raisons qui justifient cette mesure.
 Art. IV.6
 Sans préjudice des dispositions des art. IV.1, IV.2, IV.3, IV.4 et IV.5, l’admission
-dans un établissement déterminé d’enseignement supérieur ou à un programme déterminé de cet établissement peut être limitée ou sélective. Dans les cas où
+dans un établissement déterminé d’enseignement supérieur ou à un programme
+déterminé de cet établissement peut être limitée ou sélective. Dans les cas où
 l’admission dans un établissement et/ou à un programme d’enseignement supérieur
 est sélective, les procédures d’admission doivent être conçues de telle sorte que
 l’évaluation des qualifications étrangères soit effectuée conformément aux principes
@@ -316,44 +335,49 @@ Section V
 Reconnaissance des périodes d’études
 
 Art. V.1
-Chaque Partie reconnaît les périodes d’études accomplies dans le cadre d’un programme d’enseignement supérieur dans une autre Partie. Cette reconnaissance comprend de telles périodes d’études en vue de l’accomplissement d’un programme
-8
+Chaque Partie reconnaît les périodes d’études accomplies dans le cadre d’un programme d’enseignement supérieur dans une autre Partie. Cette reconnaissance com8
 
 Reconnaissance des qualifications relatives à l'enseignement supérieur
 dans la région européenne
 
 0.414.8
 
+prend de telles périodes d’études en vue de l’accomplissement d’un programme
 d’enseignement supérieur dans la Partie dans laquelle la reconnaissance est demandée, à moins que l’on ne puisse démontrer qu’il existe une différence substantielle
-entre les périodes d’études accomplies dans une autre Partie et la partie du programme d’enseignement supérieur qu’elles remplaceraient dans la Partie où la reconnaissance est demandée.
+entre les périodes d’études accomplies dans une autre Partie et la partie du programme d’enseignement supérieur qu’elles remplaceraient dans la Partie où la
+reconnaissance est demandée.
 Art. V.2
 Alternativement, il suffit qu’une Partie permette à une personne ayant accompli une
-période d’études dans le cadre d’un programme d’enseignement supérieur d’une autre Partie d’obtenir une évaluation de cette période d’études, à la demande de la personne concernée, et les dispositions de l’art. V.1 s’appliquent, mutatis mutandis, à
-un tel cas.
+période d’études dans le cadre d’un programme d’enseignement supérieur d’une
+autre Partie d’obtenir une évaluation de cette période d’études, à la demande de la
+personne concernée, et les dispositions de l’art. V.1 s’appliquent, mutatis mutandis,
+à un tel cas.
 Art. V.3
 En particulier, chaque Partie facilite la reconnaissance des périodes d’études lorsque:
 a)
 
 il y a eu accord préalable entre, d’une part, l’établissement d’enseignement
 supérieur ou l’autorité compétente responsable de la période d’études et,
-d’autre part, l’établissement d’enseignement supérieur ou l’autorité compétente en matière de reconnaissance responsable pour la reconnaissance demandée, et
+d’autre part, l’établissement d’enseignement supérieur ou l’autorité compétente en matière de reconnaissance responsable pour la reconnaissance
+demandée, et
 
 b)
 
-l’établissement d’enseignement supérieur où la période d’études a été accomplie a délivré un certificat ou un relevé de notes attestant que l’étudiant a
-satisfait aux exigences requises pour ladite période d’études.
+l’établissement d’enseignement supérieur où la période d’études a été
+accomplie a délivré un certificat ou un relevé de notes attestant que
+l’étudiant a satisfait aux exigences requises pour ladite période d’études.
 
 Section VI
 Reconnaissances des qualifications d’enseignement supérieur
 Art. VI.1
-Dans la mesure où une décision de reconnaissance est basée sur le savoir et le savoir-faire certifiés par une qualification d’enseignement supérieur, chaque Partie
+Dans la mesure où une décision de reconnaissance est basée sur le savoir et le
+savoir-faire certifiés par une qualification d’enseignement supérieur, chaque Partie
 reconnaît les qualifications d’enseignement supérieur conférées dans une autre Partie, à moins que l’on ne puisse démontrer qu’il existe une différence substantielle
 entre la qualification dont la reconnaissance est demandée et la qualification correspondante dans la Partie dans laquelle la reconnaissance est demandée.
 Art. VI.2
 Alternativement, il suffit qu’une Partie permette au titulaire d’une qualification
 d’enseignement supérieur délivrée dans une des autres Parties d’obtenir une évaluation de cette qualification, à la demande du titulaire, et les dispositions de l’art. VI.1
 s’appliquent, mutatis mutandis, à un tel cas.
-
 9
 
 0.414.8
@@ -361,8 +385,9 @@ s’appliquent, mutatis mutandis, à un tel cas.
 Haute école
 
 Art. VI.3
-La reconnaissance, par une Partie, d’une qualification d’enseignement supérieur délivrée par une autre Partie entraîne les deux conséquences suivantes, ou l’une d’entre
-elles:
+La reconnaissance, par une Partie, d’une qualification d’enseignement supérieur
+délivrée par une autre Partie entraîne les deux conséquences suivantes, ou l’une
+d’entre elles:
 a)
 
 l’accès à des études d’enseignement supérieur complémentaires, y compris
@@ -372,7 +397,8 @@ la Partie dans laquelle la reconnaissance est demandée;
 
 b)
 
-l’usage d’un titre académique, sous réserve des lois ou règlements de la Partie, ou d’une juridiction de la Partie, dans laquelle la reconnaissance est demandée.
+l’usage d’un titre académique, sous réserve des lois ou règlements de la Partie, ou d’une juridiction de la Partie, dans laquelle la reconnaissance est
+demandée.
 
 En outre, la reconnaissance peut faciliter l’accès au marché du travail, sous réserve
 des lois et règlements de la Partie, ou d’une juridiction de la Partie, dans laquelle la
@@ -395,7 +421,8 @@ des avis destinés à toute autre autorité compétente en matière de reconnais
 
 Art. VI.5
 Chaque Partie peut, s’agissant de la reconnaissance de qualifications d’enseignement
-supérieur délivrées par un établissement d’enseignement supérieur situé sur son territoire, subordonner cette reconnaissance à des conditions spécifiques de la législation nationale ou à des accords spécifiques conclus avec la Partie d’origine de cet
+supérieur délivrées par un établissement d’enseignement supérieur situé sur son
+territoire, subordonner cette reconnaissance à des conditions spécifiques de la législation nationale ou à des accords spécifiques conclus avec la Partie d’origine de cet
 établissement.
 
 Section VII
@@ -415,7 +442,8 @@ dans la région européenne
 
 l’enseignement supérieur, la poursuite de programmes d’enseignement supérieur
 complémentaires ou l’exercice d’une activité professionnelle et ce, même lorsque les
-qualifications obtenues dans l’une des Parties ne peuvent être prouvées par des documents les attestant.
+qualifications obtenues dans l’une des Parties ne peuvent être prouvées par des
+documents les attestant.
 
 Section VIII
 Information sur l’évaluation des établissements et des programmes
@@ -424,7 +452,8 @@ Art. VIII.1
 Chaque Partie fournit l’information nécessaire sur tout établissement relevant de son
 système d’enseignement supérieur ainsi que sur tout programme organisé par ces
 établissements, en vue de permettre aux autorités compétentes des autres Parties de
-vérifier si la qualité des qualifications délivrées par ces institutions justifie la reconnaissance dans la Partie dans laquelle la reconnaissance est demandée. Une telle information se présente comme suit:
+vérifier si la qualité des qualifications délivrées par ces institutions justifie la reconnaissance dans la Partie dans laquelle la reconnaissance est demandée. Une telle
+information se présente comme suit:
 a)
 
 dans le cas des Parties ayant établi un système officiel d’évaluation des établissements et des programmes d’enseignement supérieur: information sur
@@ -435,8 +464,7 @@ b)
 
 dans le cas des Parties n’ayant pas établi de système officiel d’évaluation des
 établissements et des programmes d’enseignement supérieur: information
-sur la reconnaissance des différentes qualifications obtenues dans tout établissement ou par le biais de tout programme relevant de leur système
-d’enseignement supérieur.
+sur la reconnaissance des différentes qualifications obtenues dans tout établissement ou par le biais de tout programme relevant de leur système d’enseignement supérieur.
 
 Art. VIII.2
 Chaque Partie prend les dispositions nécessaires pour établir, tenir à jour et diffuser:
@@ -477,12 +505,14 @@ Parties s’engagent à établir des systèmes transparents permettant une descr
 complète des qualifications décernées.
 Art. IX.2
 (1) Reconnaissant la nécessité de disposer d’informations appropriées, précises et
-mises à jour, chaque Partie crée ou maintient un centre national d’information et notifie, à l’un des dépositaires, cette création ou toute modification y afférente.
+mises à jour, chaque Partie crée ou maintient un centre national d’information et
+notifie, à l’un des dépositaires, cette création ou toute modification y afférente.
 (2) Dans chaque Partie, le centre national d’information:
 a)
 
 facilite l’accès à des informations exactes et fiables sur le système
-d’enseignement supérieur et les qualifications du pays dans lequel il est situé;
+d’enseignement supérieur et les qualifications du pays dans lequel il est
+situé;
 
 b)
 
@@ -492,9 +522,11 @@ et les qualifications des autres Parties;
 c)
 
 donne des conseils ou des informations en matière de reconnaissance et
-d’évaluation des qualifications, dans le respect des lois et des règlements nationaux.
+d’évaluation des qualifications, dans le respect des lois et des règlements
+nationaux.
 
-(3) Chaque centre national d’information doit avoir à sa disposition les moyens nécessaires pour lui permettre de remplir ses fonctions.
+(3) Chaque centre national d’information doit avoir à sa disposition les moyens
+nécessaires pour lui permettre de remplir ses fonctions.
 Art. IX.3
 Les Parties encouragent, par l’intermédiaire des centres nationaux d’information ou
 par d’autres moyens, l’utilisation, par les établissements d’enseignement supérieur
@@ -518,7 +550,8 @@ le Comité de la Convention sur la reconnaissance des qualifications relatives
 
 b)
 
-le Réseau Européen des Centres Nationaux d’information sur la reconnaissance et la mobilité académiques (le réseau ENIC créé par décision du Comité des Ministres du Conseil de l’Europe le 9 juin 1994 et du Comité régional pour l’Europe de l’UNESCO le 18 juin 1994.
+le Réseau Européen des Centres Nationaux d’information sur la reconnaissance et la mobilité académiques (le réseau ENIC créé par décision du
+Comité des Ministres du Conseil de l’Europe le 9 juin 1994 et du Comité régional pour l’Europe de l’UNESCO le 18 juin 1994.
 
 Reconnaissance des qualifications relatives à l'enseignement supérieur
 dans la région européenne
@@ -527,10 +560,13 @@ dans la région européenne
 
 Art. X.2
 (1) Le Comité de la Convention sur la reconnaissance des qualifications relatives à
-l’enseignement supérieur dans la région européenne (dénommé ci-après «Le Comité») est créé par la présente Convention. Il est composé d’un représentant de chaque Partie.
-(2) Aux fins de l’art. X.2, le terme «Partie» ne s’applique pas à la Communauté européenne.
-(3) Les Etats mentionnés à l’art. XI.1, par. 1, et le Saint-Siège, s’ils ne sont pas Parties à la présente Convention, la Communauté européenne ainsi que le Président du
-Réseau ENIC peuvent participer aux réunions du Comité en tant qu’observateurs.
+l’enseignement supérieur dans la région européenne (dénommé ci-après «Le Comité») est créé par la présente Convention. Il est composé d’un représentant de chaque
+Partie.
+(2) Aux fins de l’art. X.2, le terme «Partie» ne s’applique pas à la Communauté
+européenne.
+(3) Les Etats mentionnés à l’art. XI.1, par. 1, et le Saint-Siège, s’ils ne sont pas
+Parties à la présente Convention, la Communauté européenne ainsi que le Président
+du Réseau ENIC peuvent participer aux réunions du Comité en tant qu’observateurs.
 Des représentants d’organisations gouvernementales ou non-gouvernementales actives dans le domaine de la reconnaissance au niveau de la Région pourront également
 être invités à participer aux réunions du Comité en tant qu’observateurs.
 (4) Le Président du Comité régional de l’UNESCO pour l’application de la Convention sur la reconnaissance des études et des diplômes relatifs à l’enseignement
@@ -538,8 +574,9 @@ supérieur dans les Etats appartenant à la Région Europe sera également invit
 (5) Le Comité promeut l’application de la présente Convention et surveille sa mise
 en œuvre. A cette fin, il peut adopter, à la majorité des Parties, des recommandations, des déclarations, des protocoles et des codes de bonne pratique, pour aider les
 autorités compétentes des Parties dans la mise en œuvre de la Convention et dans
-l’examen des demandes de reconnaissance des qualifications d’enseignement supérieur. Bien qu’elles ne soient pas liées par de tels textes, les Parties n’épargnent aucun effort pour les appliquer, les soumettre à l’attention des autorités compétentes et
-encourager leur application. Le Comité demande l’avis du Réseau ENIC avant de
+l’examen des demandes de reconnaissance des qualifications d’enseignement supérieur. Bien qu’elles ne soient pas liées par de tels textes, les Parties n’épargnent
+aucun effort pour les appliquer, les soumettre à l’attention des autorités compétentes
+et encourager leur application. Le Comité demande l’avis du Réseau ENIC avant de
 prendre ses décisions.
 (6) Le Comité fait rapport aux instances concernées du Conseil de l’Europe et de
 l’UNESCO.
@@ -567,7 +604,8 @@ Réseau, mais les centres nationaux d’information concernés ne disposent que 
 voix.
 (2) Le réseau ENIC, dans sa composition limitée aux centres nationaux d’information des Parties à la présente Convention, apporte son soutien et aide à la mise en
 œuvre pratique de la Convention par les autorités nationales compétentes. Le Réseau
-se réunit au moins une fois par an en session plénière. Il élit son Président et son Bureau conformément à son mandat.
+se réunit au moins une fois par an en session plénière. Il élit son Président et son
+Bureau conformément à son mandat.
 (3) Le Secrétariat du Réseau ENIC est confié conjointement au Secrétaire Général
 du Conseil de l’Europe et au Directeur général de l’UNESCO.
 (4) Les Parties coopèrent, à travers le Réseau ENIC, avec les centres nationaux
@@ -604,7 +642,8 @@ signature, sans réserve de ratification, d’acceptation ou d’approbation; ou
 
 b)
 
-signature, soumise à ratification, acceptation ou approbation, suivie de la ratification, acceptation ou approbation; ou
+signature, soumise à ratification, acceptation ou approbation, suivie de la
+ratification, acceptation ou approbation; ou
 
 c)
 
@@ -631,16 +670,18 @@ exprimé leur consentement à être liés par la Convention. Elle entrera en vig
 pour chaque autre Etat, le premier jour du mois suivant l’expiration d’un délai d’un
 mois après la date de l’expression de son consentement à être lié par la Convention.
 Art. XI.3
-(1) Après l’entrée en vigueur de la présente Convention, tout Etat autre que ceux appartenant à l’une des catégories énumérées à l’art. XI.1 peut introduire une demande
-d’adhésion à la Convention. Toute demande en ce sens devra être communiquée à
-l’un des dépositaires, qui la transmettra aux Parties trois mois au moins avant la réunion du Comité de la Convention sur la reconnaissance des qualifications relatives
-à l’enseignement supérieur dans la région européenne. Le dépositaire en informera
-également le Comité des Ministres du Conseil de l’Europe et le Conseil Exécutif de
-l’UNESCO.
+(1) Après l’entrée en vigueur de la présente Convention, tout Etat autre que ceux
+appartenant à l’une des catégories énumérées à l’art. XI.1 peut introduire une
+demande d’adhésion à la Convention. Toute demande en ce sens devra être communiquée à l’un des dépositaires, qui la transmettra aux Parties trois mois au moins
+avant la réunion du Comité de la Convention sur la reconnaissance des qualifications
+relatives à l’enseignement supérieur dans la région européenne. Le dépositaire en
+informera également le Comité des Ministres du Conseil de l’Europe et le Conseil
+Exécutif de l’UNESCO.
 (2) La décision d’inviter un Etat qui en a fait la demande à adhérer à la présente
 Convention est prise à la majorité des deux tiers des Parties.
 (3) Après l’entrée en vigueur de la présente Convention, la Communauté européenne peut y adhérer, à la demande de ses Etats membres, adressée à l’un des dépositaires. Dans ces circonstances, l’art. XI.3, par. 2, ne s’applique pas.
-(4) Pour tout Etat adhérant, et pour la Communauté européenne, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’un délai d’un mois
+(4) Pour tout Etat adhérant, et pour la Communauté européenne, la Convention
+entrera en vigueur le premier jour du mois qui suit l’expiration d’un délai d’un mois
 après la date du dépôt de l’instrument d’adhésion près l’un des dépositaires.
 Art. XI.4
 (1) Les Parties à la présente Convention, qui sont en même temps parties à l’une ou
@@ -680,9 +721,9 @@ Art. XI.5
 les territoires auxquels s’applique la présente Convention.
 (2) Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée à
 l’un des dépositaires, étendre l’application de la présente Convention à tout autre
-territoire. La Convention entrera en vigueur, à l’égard de ce territoire, le premier jour
-du mois suivant l’expiration d’un délai d’un mois après la date de réception d’une
-telle déclaration par le dépositaire.
+territoire. La Convention entrera en vigueur, à l’égard de ce territoire, le premier
+jour du mois suivant l’expiration d’un délai d’un mois après la date de réception
+d’une telle déclaration par le dépositaire.
 (3) Toute déclaration faite en vertu des deux paragraphes précédents, à l’égard de
 tout territoire désigné dans une telle déclaration, peut être retirée par notification
 adressée à l’un des dépositaires. Elle prendra effet le premier jour du mois suivant
@@ -791,12 +832,14 @@ tout autre acte, notification ou communication ayant trait à la présente
 Convention.
 
 (3) Le dépositaire recevant une communication ou procédant à une notification en
-vertu des dispositions de la présente Convention en informera immédiatement l’autre
-dépositaire.
+vertu des dispositions de la présente Convention en informera immédiatement
+l’autre dépositaire.
 En foi de quoi, les représentants soussignés, dûment autorisés, ont signé la présente
 Convention.
 Fait à Lisbonne, le 11 avril 1997, en anglais, français, russe et espagnol, les quatre
-textes faisant également foi, en deux exemplaires, dont un sera déposé dans les archives du Conseil de l’Europe et l’autre dans les archives de l’Organisation des Nations Unies pour l’Education, la Science et la Culture et dont une copie certifiée
+textes faisant également foi, en deux exemplaires, dont un sera déposé dans les
+archives du Conseil de l’Europe et l’autre dans les archives de l’Organisation des
+Nations Unies pour l’Education, la Science et la Culture et dont une copie certifiée
 conforme sera remise à tous les Etats visés à l’art. XI.1, au Saint-Siège et à la Communauté européenne, ainsi qu’au Secrétariat de l’Organisation des Nations Unies.
 (Suivent les signatures)
 
@@ -807,15 +850,22 @@ conforme sera remise à tous les Etats visés à l’art. XI.1, au Saint-Siège 
 Reconnaissance des qualifications relatives à l'enseignement supérieur
 dans la région européenne
 
-Champ d’application de la convention le 12 août 2004
+Champ d'application le 1er octobre 20079
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
-Albanie
+Entrée en vigueur
+
+Albanie*
+Allemagne
+Arménie*
 Australie
 Autriche*
 Azerbaïdjan*
@@ -824,6 +874,7 @@ Bosnie et Herzégovine
 Bulgarie*
 Chypre
 Croatie
+Danemark*
 Estonie*
 Finlande*
 France
@@ -831,6 +882,7 @@ Géorgie
 Hongrie*
 Irlande
 Islande
+Israël
 Kazakhstan
 Kirghizistan
 Lettonie*
@@ -838,21 +890,18 @@ Liechtenstein*
 Lituanie
 Luxembourg*
 Macédoine*
+Malte*
 Moldova*
+Monténégro
 Norvège*
 Pologne*
 Portugal
 République tchèque*
 Roumanie*
-Royaume-Uni*
-Ile de Man
-Russie
-Saint-Siège*
-Serbie-et-Monténégro*
-Slovaquie*
-Slovénie*
 
 6 mars
+23 août
+7 janvier
 22 novembre
 3 février
 10 mars
@@ -861,6 +910,7 @@ Slovénie*
 19 mai
 21 novembre
 17 octobre
+20 mars
 1er avril
 21 janvier
 4 octobre
@@ -868,6 +918,7 @@ Slovénie*
 4 février
 8 mars
 21 mars
+12 juillet
 7 octobre
 9 mars
 20 juillet
@@ -875,23 +926,82 @@ Slovénie*
 17 décembre
 4 octobre
 29 novembre
+16 novembre
 23 septembre
+6 juin
 29 avril
 17 mars
 15 octobre
 15 décembre
 12 janvier
-23 mai
-23 mai
-25 mai
-28 février
-3 mars
-13 juillet
-21 juillet
 
-Entrée en vigueur
+1er mai
+2002
+1er octobre 2007
+1er mars
+2005
+1er janvier
+2003
+1er avril
+1999
+1er février
+1999
+1er avril
+2002
+2004
+1er mars
+1er juillet
+2000
+1er janvier
+2002
+1er décembre 2002
+1er mai
+2003
+1er février
+1999
+1er mars
+2004
+1er décembre 1999
+1er décembre 1999
+1er avril
+2000
+1er mai
+2004
+1er mai
+2001
+1er septembre 2007
+1er février
+1999
+1er mai
+2004
+1er septembre 1999
+1er avril
+2000
+1er février
+1999
+1er décembre 2000
+1er janvier
+2003
+1er janvier
+2006
+1er novembre 1999
+6 juin
+2006
+1er juin
+1999
+1er mai
+2004
+1er décembre 2001
+1er février
+2000
+1er mars
+1999
+
+9
 
 2002
+2007
+2005
 2002
 1999
 1998
@@ -900,6 +1010,7 @@ Entrée en vigueur
 2000
 2001
 2002
+2003
 1998
 2004
 1999
@@ -907,6 +1018,7 @@ Entrée en vigueur
 2000
 2004 Si
 2001
+2007
 1998
 2004 A
 1999
@@ -914,93 +1026,17 @@ Entrée en vigueur
 1998
 2000
 2002
+2005
 1999
+2006 S
 1999
 2004
 2001
-1999
-1999
-2003
-2003
-2000
-2001
-2004
 1999
 1999
 
-1er mai
-1er janvier
-1er avril
-1er février
-1er avril
-1er mars
-1er juillet
-1er janvier
-1er décembre
-1er février
-1er mars
-1er décembre
-1er décembre
-1er avril
-1er mai
-1er mai
-1er février
-1er mai
-1er septembre
-1er avril
-1er février
-1er décembre
-1er janvier
-1er novembre
-1er juin
-1er mai
-1er décembre
-1er février
-1er mars
-1er juillet
-1er juillet
-1er juillet
-1er avril
-1er mai
-1er septembre
-1er septembre
-
-2002
-2003
-1999
-1999
-2002
-2004
-2000
-2002
-2002
-1999
-2004
-1999
-1999
-2000
-2004
-2001
-1999
-2004
-1999
-2000
-1999
-2000
-2003
-1999
-1999
-2004
-2001
-2000
-1999
-2003
-2003
-2000
-2001
-2004
-1999
-1999
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 19
 
@@ -1012,40 +1048,79 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
 
+Royaume-Uni*
+Ile de Man
+Russie
+Saint-Siège*
+Serbie*
+Slovaquie*
+Slovénie*
 Suède
 Suisse*
+Turquie*
 Ukraine*
 
+23 mai
+23 mai
+25 mai
+28 février
+3 mars
+13 juillet
+21 juillet
 28 septembre
 24 mars
+8 janvier
 14 avril
 
 *
 
 Entrée en vigueur
 
+2003
+2003
+2000
+2001
+2004
+1999
+1999
 2001
 1998 Si
+2007
 2000
 
-1er novembre
-1er février
-1er juin
-
+1er juillet
+2003
+1er juillet
+2003
+1er juillet
+2000
+1er avril
 2001
+1er mai
+2004
+1er septembre 1999
+1er septembre 1999
+1er novembre 2001
+1er février
 1999
+1er mars
+2007
+1er juin
 2000
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations de tous les Etats parties concernant les autorités compétentes, selon
-art. IX.2).
-Les réserves et déclarations, l’exception de celles de la Suisse, ne sont pas publiées au
+déclarations de tous les Etats parties concernant les autorités compétentes,
+selon art. IX.2).
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Déclarations
 Suisse
@@ -1061,13 +1136,6 @@ fournit des renseignements sur les autorités compétentes pour prendre les diff
 types de décisions en matière de reconnaissance.
 Ces informations sont disponibles sur son site Internet: http://www.szfh.ch
 Le Centre national d’information suisse est le suivant:
-Office central universitaire suisse (OCUS)
-Centre d’information sur les questions de reconnaissance (Swiss ENIC)
-Sennweg 2
-CH-3012 Berne
-Tél.: +41 (0)31 306 60 33/32
-Fax: +41 (0)31 302 68 11
-http://www.szfh.ch.
 
 20
 
@@ -1076,6 +1144,13 @@ dans la région européenne
 
 0.414.8
 
+Office central universitaire suisse (OCUS)
+Centre d’information sur les questions de reconnaissance (Swiss ENIC)
+Sennweg 2
+CH-3012 Berne
+Tél.: +41 (0)31 306 60 33/32
+Fax: +41 (0)31 302 68 11
+http://www.szfh.ch.
 Suite à une réorganisation de la Conférence des Recteurs des Universités Suisses
 (CRUS), l’Office central universitaire suisse a été dissous et intégré au Secrétariat
 Général de la Conférence. Dès lors, le Centre national d’information a l’adresse suivante:
