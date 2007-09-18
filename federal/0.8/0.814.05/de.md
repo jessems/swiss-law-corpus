@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2005-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20050921/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20050921-de-pdf-a.pdf"
+version: "2007-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20070919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20070919-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 15. November 2005)
+(Stand am 19. September 2007)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -70,18 +70,17 @@ in der Erkenntnis, dass in mehreren internationalen und regionalen Übereinkünf
 die Frage des Schutzes und der Bewahrung der Umwelt im Zusammenhang mit der
 Durchfuhr gefährlicher Güter behandelt wurde,
 unter Berücksichtigung der Erklärung der Konferenz der Vereinten Nationen über
-die Umwelt des Menschen (Stockholm, 1972), der vom Verwaltungsrat des
-Umweltprogramms der Vereinten Nationen (UNEP) mit Beschluss 14/30 vom
-17. Juni 1987 angenommenen Kairoer Richtlinien und Grundsätze für die umweltgerechte Behandlung gefährlicher Abfälle, der 1957 abgefassten und alle zwei Jahre
-auf den neusten Stand gebrachten Empfehlungen des Sachverständigenausschusses
-der Vereinten Nationen über die Beförderung gefährlicher Güter der im Rahmen der
+die Umwelt des Menschen (Stockholm, 1972), der vom Verwaltungsrat des Umweltprogramms der Vereinten Nationen (UNEP) mit Beschluss 14/30 vom 17. Juni
+1987 angenommenen Kairoer Richtlinien und Grundsätze für die umweltgerechte
+Behandlung gefährlicher Abfälle, der 1957 abgefassten und alle zwei Jahre auf den
+neusten Stand gebrachten Empfehlungen des Sachverständigenausschusses der
+Vereinten Nationen über die Beförderung gefährlicher Güter der im Rahmen der
 Vereinten Nationen angenommenen einschlägigen Empfehlungen, Erklärungen,
 Übereinkünfte und Regelungen und der von anderen internationalen und regionalen
 Organisationen durchgeführten Arbeiten und Untersuchungen,
 eingedenk des Geistes, der Grundsätze, der Ziele und der Aufgaben der von der
-Generalversammlung der Vereinten Nationen auf ihrer siebenunddreissigsten
-Tagung (1982) als ethische Richtschnur zum Schutz der menschlichen Umwelt und
-der Erhaltung der natürlichen Ressourcen angenommenen Weltcharta der Natur,
+Generalversammlung der Vereinten Nationen auf ihrer siebenunddreissigsten Tagung (1982) als ethische Richtschnur zum Schutz der menschlichen Umwelt und der
+Erhaltung der natürlichen Ressourcen angenommenen Weltcharta der Natur,
 in Bekräftigung der Tatsache, dass die Staaten für die Erfüllung ihrer internationalen
 Verpflichtungen betreffend den Schutz der menschlichen Gesundheit und den
 Schutz und die Bewahrung der Umwelt verantwortlich sind und nach dem Völkerrecht hierfür haften,
@@ -92,8 +91,7 @@ im Bewusstsein der Notwendigkeit, umweltgerechte, abfallarme Technologien,
 Verwertungsverfahren, gute Bewirtschaftungs- und Behandlungssysteme weiterzuentwickeln und -anzuwenden, um die Erzeugung gefährlicher Abfälle und anderer
 Abfälle auf ein Mindestmass zu beschränken,
 sowie in dem Bewusstsein, dass sich die internationale Gemeinschaft in zunehmendem Masse mit der Notwendigkeit befasst, die grenzüberschreitende Verbringung
-gefährlicher Abfälle und anderer Abfälle streng zu kontrollieren, und mit der Notwendigkeit, diese Verbringung so weit wie möglich auf ein Mindestmass zu
-beschränken,
+gefährlicher Abfälle und anderer Abfälle streng zu kontrollieren, und mit der Notwendigkeit, diese Verbringung so weit wie möglich auf ein Mindestmass zu beschränken,
 2
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
@@ -164,10 +162,7 @@ bedeutet «Behandlung» die Sammlung, Beförderung und Entsorgung gefährlicher 
 3.
 
 bedeutet «grenzüberschreitende Verbringung» jede Verbringung gefährlicher
-Abfälle oder anderer Abfälle aus einem der Hoheitsgewalt eines Staates
-unterstehenden Gebiet in oder durch ein der Hoheitsgewalt eines anderen
-Staates unterstehendes Gebiet oder in oder durch ein nicht der Hoheitsgewalt
-eines Staates unterstehendes Gebiet; in die Verbringung müssen mindestens
+Abfälle oder anderer Abfälle aus einem der Hoheitsgewalt eines Staates unterstehenden Gebiet in oder durch ein der Hoheitsgewalt eines anderen Staates unterstehendes Gebiet oder in oder durch ein nicht der Hoheitsgewalt eines Staates unterstehendes Gebiet; in die Verbringung müssen mindestens
 zwei Staaten einbezogen sein;
 
 4.
@@ -178,17 +173,16 @@ bedeutet «Entsorgung» jedes in Anlage IV aufgeführte Verfahren;
 
 bedeutet «zugelassene Deponie oder Anlage» eine Deponie oder Anlage für
 die Entsorgung gefährlicher Abfälle oder anderer Abfälle, für die von einer
-zuständigen Behörde des Staates, in dem sich die Deponie oder Anlage
-befindet, eine Betriebsgenehmigung oder -erlaubnis erteilt wurde;
+zuständigen Behörde des Staates, in dem sich die Deponie oder Anlage befindet, eine Betriebsgenehmigung oder -erlaubnis erteilt wurde;
 
 6.
 
 bedeutet «zuständige Behörde» eine von einer Vertragspartei bestimmte
 staatliche Behörde, die innerhalb eines von der Vertragspartei nach eigenem
 Ermessen festgelegten geographischen Gebiets für die Entgegennahme der
-Notifikation über eine grenzüberschreitende Verbringung gefährlicher
-Abfälle oder anderer Abfälle und aller diesbezüglichen Informationen sowie
-für die Beantwortung einer solchen Notifikation nach Artikel 6 verantwortlich ist;
+Notifikation über eine grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle und aller diesbezüglichen Informationen sowie für
+die Beantwortung einer solchen Notifikation nach Artikel 6 verantwortlich
+ist;
 
 7.
 
@@ -300,42 +294,34 @@ ihrer Entsorgung sicherzustellen, die sich nach Möglichkeit im Inland befinden 
 
 c)
 
-sicherzustellen, dass die an der Behandlung gefährlicher Abfälle oder
-anderer Abfälle im Inland beteiligten Personen die notwendigen Vorkehrungen treffen, damit eine infolge dieser Behandlung entstehende Verschmutzung durch gefährliche Abfälle und andere Abfälle verhindert wird;
-sollte es zu einer solchen Verschmutzung kommen, so sind deren Folgen
-für die menschliche Gesundheit und die Umwelt auf ein Mindestmass zu
-beschränken;
+sicherzustellen, dass die an der Behandlung gefährlicher Abfälle oder anderer Abfälle im Inland beteiligten Personen die notwendigen Vorkehrungen treffen, damit eine infolge dieser Behandlung entstehende Verschmutzung durch gefährliche Abfälle und andere Abfälle verhindert wird; sollte
+es zu einer solchen Verschmutzung kommen, so sind deren Folgen für die
+menschliche Gesundheit und die Umwelt auf ein Mindestmass zu beschränken;
 
 d)
 
-sicherzustellen, dass die grenzüberschreitende Verbringung gefährlicher
-Abfälle und anderer Abfälle auf ein Mindestmass beschränkt wird, das mit
-der umweltgerechten und wirksamen Behandlung solcher Abfälle vereinbar
-ist, und die so durchgeführt wird, dass die menschliche Gesundheit und die
-Umwelt vor den nachteiligen Auswirkungen, die dadurch entstehen können,
-geschützt sind;
+sicherzustellen, dass die grenzüberschreitende Verbringung gefährlicher Abfälle und anderer Abfälle auf ein Mindestmass beschränkt wird, das mit der
+umweltgerechten und wirksamen Behandlung solcher Abfälle vereinbar ist,
+und die so durchgeführt wird, dass die menschliche Gesundheit und die Umwelt vor den nachteiligen Auswirkungen, die dadurch entstehen können, geschützt sind;
 
 e)
 
 die Ausfuhr gefährlicher Abfälle oder anderer Abfälle in einen Staat oder
 eine Gruppe von Staaten, die einer Organisation der wirtschaftlichen und/
-oder politischen Integration angehören und die Vertragsparteien sind, insbesondere Entwicklungsländer, die durch ihre Rechtsvorschriften alle Ein-
+oder politischen Integration angehören und die Vertragsparteien sind, insbesondere Entwicklungsländer, die durch ihre Rechtsvorschriften alle Einfuh-
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-fuhren verboten haben, nicht zu erlauben oder wenn sie Grund zu der
-Annahme hat, dass die Abfälle im Sinne der von den Vertragsparteien auf
-ihrer ersten Tagung zu beschliessenden Kriterien nicht umweltgerecht
-behandelt werden;
+ren verboten haben, nicht zu erlauben oder wenn sie Grund zu der Annahme
+hat, dass die Abfälle im Sinne der von den Vertragsparteien auf ihrer ersten
+Tagung zu beschliessenden Kriterien nicht umweltgerecht behandelt werden;
 f)
 
 zu verlangen, dass den betroffenen Staaten Informationen über eine geplante
 grenzüberschreitende Verbringung gefährlicher Abfälle und anderer Abfälle
-nach Anlage V A übermittelt werden, damit sie die Auswirkungen der
-geplanten Verbringung auf die menschliche Gesundheit und die Umwelt
-beurteilen können;
+nach Anlage V A übermittelt werden, damit sie die Auswirkungen der geplanten Verbringung auf die menschliche Gesundheit und die Umwelt beurteilen können;
 
 g)
 
@@ -345,9 +331,7 @@ behandelt werden;
 
 h)
 
-mit anderen Vertragsparteien und anderen interessierten Organisationen
-unmittelbar und über das Sekretariat bei Tätigkeiten zusammenzuarbeiten,
-einschliesslich der Verbreitung von Informationen über die grenzüberschreitende Verbringung gefährlicher Abfälle und anderer Abfälle, damit die
+mit anderen Vertragsparteien und anderen interessierten Organisationen unmittelbar und über das Sekretariat bei Tätigkeiten zusammenzuarbeiten, einschliesslich der Verbreitung von Informationen über die grenzüberschreitende Verbringung gefährlicher Abfälle und anderer Abfälle, damit die
 umweltgerechte Behandlung solcher Abfälle verbessert und der unerlaubte
 Verkehr verhindert werden.
 
@@ -367,9 +351,8 @@ allen Personen unter ihrer Hoheitsgewalt die Beförderung oder die Entsorgung ge
 
 b)
 
-verlangen, dass gefährliche Abfälle und andere Abfälle, die Gegenstand
-einer grenzüberschreitenden Verbringung sein sollen, in Übereinstimmung
-mit allgemein angenommenen und anerkannten internationalen Regeln und
+verlangen, dass gefährliche Abfälle und andere Abfälle, die Gegenstand einer grenzüberschreitenden Verbringung sein sollen, in Übereinstimmung mit
+allgemein angenommenen und anerkannten internationalen Regeln und
 Normen im Bereich der Verpackung, der Kennzeichnung und der Beförderung verpackt, gekennzeichnet und befördert werden und dass einschlägigen
 international anerkannten Gepflogenheiten gebührend Rechnung getragen
 wird;
@@ -433,8 +416,7 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 (1) eine oder mehrere zuständige Behörden und eine Anlaufstelle bestimmen
 oder einrichten. Im Fall eines Durchfuhrstaats wird eine zuständige Behörde
 zur Entgegennahme der Notifikation bestimmt;
-(2) dem Sekretariat binnen drei Monaten nach dem Zeitpunkt, zu dem das Übereinkommen für sie in Kraft getreten ist, mitteilen, welche Stellen sie als
-Anlaufstelle und als zuständige Behörden bestimmt haben;
+(2) dem Sekretariat binnen drei Monaten nach dem Zeitpunkt, zu dem das Übereinkommen für sie in Kraft getreten ist, mitteilen, welche Stellen sie als Anlaufstelle und als zuständige Behörden bestimmt haben;
 (3) dem Sekretariat jede Änderung in Bezug auf die nach Absatz 2 vorgenommenen Bestimmungen binnen eines Monats nach dem Zeitpunkt, zu dem der
 Beschluss über die Änderung getroffen wurde, mitteilen.
 Art. 6
@@ -462,23 +444,21 @@ festgelegt ist.
 
 (4) Jeder Durchfuhrstaat, der Vertragspartei ist, bestätigt der notifizierenden Stelle
 umgehend den Eingang der Notifikation. Er kann der notifizierenden Stelle danach
-binnen 60 Tagen eine schriftliche Antwort zukommen lassen, in der er seine
-Zustimmung zu der Verbringung mit oder ohne Auflagen erteilt, die Erlaubnis für
-die Verbringung verweigert oder zusätzliche Informationen verlangt. Der Ausfuhrstaat erlaubt erst dann, mit der grenzüberschreitenden Verbringung zu beginnen,
-wenn er die schriftliche Zustimmung des Durchfuhrstaats erhalten hat. Beschliesst
-eine Vertragspartei jedoch zu irgendeinem Zeitpunkt, im allgemeinen oder unter
-bestimmten Voraussetzungen keine vorherige schriftliche Zustimmung zu der
-grenzüberschreitenden Verbringung gefährlicher Abfälle oder anderer Abfälle in der
-Durchfuhr zu verlangen, oder ändert sie ihre Vorschriften in dieser Hinsicht, so teilt
-sie nach Artikel 13 den übrigen Vertragsparteien ihren Beschluss sofort mit. Geht in
+binnen 60 Tagen eine schriftliche Antwort zukommen lassen, in der er seine Zustimmung zu der Verbringung mit oder ohne Auflagen erteilt, die Erlaubnis für die
+Verbringung verweigert oder zusätzliche Informationen verlangt. Der Ausfuhrstaat
+erlaubt erst dann, mit der grenzüberschreitenden Verbringung zu beginnen, wenn er
+die schriftliche Zustimmung des Durchfuhrstaats erhalten hat. Beschliesst eine Vertragspartei jedoch zu irgendeinem Zeitpunkt, im allgemeinen oder unter bestimmten
+Voraussetzungen keine vorherige schriftliche Zustimmung zu der grenzüberschreitenden Verbringung gefährlicher Abfälle oder anderer Abfälle in der Durchfuhr zu
+verlangen, oder ändert sie ihre Vorschriften in dieser Hinsicht, so teilt sie nach Artikel 13 den übrigen Vertragsparteien ihren Beschluss sofort mit. Geht in diesem
 9
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
-diesem letzteren Fall binnen 60 Tagen nach Eingang der Notifikation des Durchfuhrstaats keine Antwort bei dem Ausfuhrstaat ein, so kann dieser die Ausfuhr durch
-den Durchfuhrstaat erlauben.
+letzteren Fall binnen 60 Tagen nach Eingang der Notifikation des Durchfuhrstaats
+keine Antwort bei dem Ausfuhrstaat ein, so kann dieser die Ausfuhr durch den
+Durchfuhrstaat erlauben.
 (5) Werden bei einer grenzüberschreitenden Verbringung von Abfällen diese nicht
 von allen Beteiligten rechtlich als gefährliche Abfälle bezeichnet oder betrachtet,
 sondern nur
@@ -501,8 +481,7 @@ von einem Durchfuhrstaat, der Vertragspartei ist, so findet Absatz 4 auf diesen 
 (6) Der Ausfuhrstaat kann, vorbehaltlich der schriftlichen Zustimmung der betroffenen Staaten, dem Erzeuger oder dem Exporteur erlauben, eine allgemeine Notifikation zu verwenden, wenn gefährliche Abfälle oder andere Abfälle mit den gleichen physikalischen und chemischen Eigenschaften regelmässig über dasselbe Ausreisezollamt des Ausfuhrstaats und über dasselbe Einreisezollamt des Einfuhrstaats
 und, im Fall einer Durchfuhr über dasselbe Einreise- und Ausreisezollamt des
 Durchfuhrstaats oder der Durchfuhrstaaten an denselben Entsorger versandt werden.
-(7) Die betroffenen Staaten können ihre schriftliche Zustimmung zu der Verwendung der in Absatz 6 genannten allgemeinen Notifikation von der Erteilung
-bestimmter Informationen abhängig machen, so etwa von Angaben über die genauen
+(7) Die betroffenen Staaten können ihre schriftliche Zustimmung zu der Verwendung der in Absatz 6 genannten allgemeinen Notifikation von der Erteilung bestimmter Informationen abhängig machen, so etwa von Angaben über die genauen
 Mengen oder periodischen Listen der zu versendenden gefährlichen Abfälle oder
 anderen Abfälle.
 (8) Die in den Absätzen 6 und 7 genannte allgemeine Notifikation und die schriftliche Zustimmung können wiederholte Sendungen gefährlicher Abfälle oder anderer
@@ -554,8 +533,7 @@ betroffenen Staaten erfolgt,
 
 b)
 
-die ohne die nach dem Übereinkommen erforderliche Zustimmung eines
-betroffenen Staates erfolgt,
+die ohne die nach dem Übereinkommen erforderliche Zustimmung eines betroffenen Staates erfolgt,
 
 c)
 
@@ -602,10 +580,9 @@ binnen einer anderen von den betroffenen Staaten zu vereinbarenden Frist umweltg
 nach Bedarf bei einer umweltgerechten Entsorgung der Abfälle zusammen.
 (4) Kann die Verantwortung für den unerlaubten Verkehr weder dem Exporteur
 oder Erzeuger noch dem Importeur oder Entsorger zugewiesen werden, so arbeiten
-die betroffenen Vertragsparteien oder gegebenenfalls andere Vertragsparteien
-zusammen, um sicherzustellen, dass die betreffenden Abfälle so bald wie möglich
-im Ausfuhrstaat, im Einfuhrstaat oder gegebenenfalls anderswo umweltgerecht
-entsorgt werden.
+die betroffenen Vertragsparteien oder gegebenenfalls andere Vertragsparteien zusammen, um sicherzustellen, dass die betreffenden Abfälle so bald wie möglich im
+Ausfuhrstaat, im Einfuhrstaat oder gegebenenfalls anderswo umweltgerecht entsorgt
+werden.
 (5) Jede Vertragspartei erlässt geeignete innerstaatliche Rechtsvorschriften zur
 Verhütung und Ahndung des unerlaubten Verkehrs. Die Vertragsparteien arbeiten
 im Hinblick auf die Verwirklichung der Ziele dieses Artikels zusammen.
@@ -622,9 +599,7 @@ gefährlicher Abfälle und anderer Abfälle zu verbessern und zu verwirklichen.
 a)
 
 auf Anfrage Informationen auf zweiseitiger oder mehrseitiger Grundlage zur
-Förderung der umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle einschliesslich der Harmonisierung technischer Normen und
-Gepflogenheiten für die angemessene Behandlung gefährlicher Abfälle und
-anderer Abfälle zur Verfügung stellen;
+Förderung der umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle einschliesslich der Harmonisierung technischer Normen und Gepflogenheiten für die angemessene Behandlung gefährlicher Abfälle und anderer Abfälle zur Verfügung stellen;
 
 b)
 
@@ -641,8 +616,7 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 0.814.05
 
 gefährlicher Abfälle und anderer Abfälle zu vermeiden und wirksamere und
-leistungsfähigere Methoden zu verwirklichen, die ihre umweltgerechte
-Behandlung gewährleisten, einschliesslich der Untersuchung der wirtschaftlichen, sozialen und umweltbezogenen Auswirkungen, die durch die Einführung solcher neuen oder verbesserten Technologien entstehen;
+leistungsfähigere Methoden zu verwirklichen, die ihre umweltgerechte Behandlung gewährleisten, einschliesslich der Untersuchung der wirtschaftlichen, sozialen und umweltbezogenen Auswirkungen, die durch die Einführung solcher neuen oder verbesserten Technologien entstehen;
 d)
 
 vorbehaltlich ihrer innerstaatlichen Gesetze, sonstigen Vorschriften und
@@ -658,8 +632,7 @@ bei der Entwicklung geeigneter technischer Richtlinien und/oder Handhabungscodes
 (3) Die Vertragsparteien wenden geeignete Mittel zur Zusammenarbeit an, um den
 Entwicklungsländern bei der Durchführung des Artikels 4 Absatz 2 Buchstaben a, b,
 c und d zu helfen.
-(4) Unter Berücksichtigung der Bedürfnisse der Entwicklungsländer wird die
-Zusammenarbeit zwischen den Vertragsparteien und den zuständigen internationalen
+(4) Unter Berücksichtigung der Bedürfnisse der Entwicklungsländer wird die Zusammenarbeit zwischen den Vertragsparteien und den zuständigen internationalen
 Organisationen ermutigt, um unter anderem das Bewusstsein der Öffentlichkeit, die
 Entwicklung umweltgerechter Behandlung gefährlicher Abfälle und anderer Abfälle
 und die Einführung neuer abfallarmer Technologien zu fördern.
@@ -673,8 +646,7 @@ grenzüberschreitende Verbringung gefährlicher Abfälle oder anderer Abfälle m
 Vertragsparteien oder Nichtvertragsparteien schliessen, sofern diese Übereinkünfte
 oder anderen Vereinbarungen nicht von der in diesem Übereinkommen vorgeschriebenen umweltgerechten Behandlung gefährlicher Abfälle und anderer Abfälle
 abweichen. Diese Übereinkünfte oder anderen Vereinbarungen müssen Bestimmungen enthalten, die nicht weniger umweltgerecht sind als die in dem Übereinkommen
-vorgesehenen; dabei sind die Interessen der Entwicklungsländer besonders zu
-berücksichtigen.
+vorgesehenen; dabei sind die Interessen der Entwicklungsländer besonders zu berücksichtigen.
 (2) Die Vertragsparteien notifizieren dem Sekretariat alle in Absatz 1 genannten
 zweiseitigen, mehrseitigen oder regionalen Übereinkünfte oder anderen Vereinbarungen sowie alle Übereinkünfte und anderen Vereinbarungen, die sie, bevor
 dieses Übereinkommen für sie in Kraft trat, zum Zweck der Kontrolle der ausschliesslich zwischen den Vertragsparteien der Übereinkünfte erfolgenden grenzüberschreitenden Verbringung gefährlicher Abfälle und anderer Abfälle geschlossen
@@ -775,8 +747,7 @@ Vereinbarungen;
 
 f)
 
-Informationen über Unfälle, die sich bei der grenzüberschreitenden Verbringung und bei der Entsorgung gefährlicher Abfälle und anderer Abfälle
-ereignet haben, sowie über die zu ihrer Bewältigung getroffenen Massnahmen;
+Informationen über Unfälle, die sich bei der grenzüberschreitenden Verbringung und bei der Entsorgung gefährlicher Abfälle und anderer Abfälle ereignet haben, sowie über die zu ihrer Bewältigung getroffenen Massnahmen;
 
 g)
 
@@ -856,23 +827,22 @@ prüft sie und beschliesst gegebenenfalls Protokolle und
 
 e)
 
-setzt sie die für die Durchführung des Übereinkommens für notwendig
-erachteten Nebenorgane ein.
+setzt sie die für die Durchführung des Übereinkommens für notwendig erachteten Nebenorgane ein.
 
 (6) Die Vereinten Nationen, ihre Sonderorganisationen sowie jeder Staat, der nicht
 Vertragspartei dieses Übereinkommens ist, können auf den Tagungen der Konferenz
-der Vertragsparteien als Beobachter vertreten sein. Andere nationale oder
-internationale, staatliche oder nichtstaatliche Stellen oder Einrichtungen, die auf
-Gebieten im Zusammenhang mit gefährlichen Abfällen und anderen Abfällen fachlich befähigt sind und dem Sekretariat ihren Wunsch mitgeteilt haben, auf einer
-Tagung der Konferenz der Vertragsparteien als Beobachter vertreten zu sein, können
-zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragspar16
+der Vertragsparteien als Beobachter vertreten sein. Andere nationale oder internationale, staatliche oder nichtstaatliche Stellen oder Einrichtungen, die auf Gebieten im
+Zusammenhang mit gefährlichen Abfällen und anderen Abfällen fachlich befähigt
+sind und dem Sekretariat ihren Wunsch mitgeteilt haben, auf einer Tagung der
+Konferenz der Vertragsparteien als Beobachter vertreten zu sein, können zugelassen
+werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien wider16
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-teien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der
-von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
+spricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der von der
+Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
 (7) Die Konferenz der Vertragsparteien nimmt drei Jahre nach Inkrafttreten dieses
 Übereinkommens und mindestens alle sechs Jahre danach eine Bewertung ihrer
 Wirksamkeit vor und prüft, wenn sie es für notwendig erachtet, die Annahme eines
@@ -891,9 +861,8 @@ stellt die entsprechenden Dienste bereit;
 b)
 
 es erarbeitet und übermittelt Berichte aufgrund der nach den Artikeln 3, 4, 5,
-6, 11 und 13 erhaltenen Informationen, der Informationen, die von den
-Tagungen der nach Artikel 15 eingesetzten Nebenorgane stammen, sowie
-gegebenenfalls der Informationen, die von einschlägigen zwischenstaatlichen und nichtstaatlichen Stellen zur Verfügung gestellt werden;
+6, 11 und 13 erhaltenen Informationen, der Informationen, die von den Tagungen der nach Artikel 15 eingesetzten Nebenorgane stammen, sowie gegebenenfalls der Informationen, die von einschlägigen zwischenstaatlichen
+und nichtstaatlichen Stellen zur Verfügung gestellt werden;
 
 c)
 
@@ -918,8 +887,7 @@ von Vertragsparteien, die für die Entsorgung gefährlicher Abfälle und anderer
 
 g)
 
-es nimmt Informationen von Vertragsparteien entgegen und übermittelt
-ihnen Informationen darüber, wo
+es nimmt Informationen von Vertragsparteien entgegen und übermittelt ihnen Informationen darüber, wo
 – technische Hilfe und Ausbildung zu erhalten sind;
 – technische und wissenschaftliche Fachkenntnisse verfügbar sind;
 – Beratung und Sachkenntnis zu erhalten sind;
@@ -959,14 +927,12 @@ Eine Prüfung dieser Art ginge nicht zu Lasten des Sekretariats;
 i)
 
 es hilft den Vertragsparteien auf Ersuchen bei der Ermittlung von Fällen des
-unerlaubten Verkehrs und leitet den betreffenden Vertragsparteien sofort
-jede Information zu, die es über unerlaubten Verkehr erhalten hat;
+unerlaubten Verkehrs und leitet den betreffenden Vertragsparteien sofort jede Information zu, die es über unerlaubten Verkehr erhalten hat;
 
 j)
 
 es arbeitet mit den Vertragsparteien und mit einschlägigen und zuständigen
-internationalen Organisationen und Einrichtungen zusammen, um den Staaten in einem Notfall Sachverständige und Ausrüstung zum Zweck der
-raschen Hilfeleistung zur Verfügung zu stellen, und
+internationalen Organisationen und Einrichtungen zusammen, um den Staaten in einem Notfall Sachverständige und Ausrüstung zum Zweck der raschen Hilfeleistung zur Verfügung zu stellen, und
 
 k)
 
@@ -994,8 +960,7 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-einer vorgeschlagenen Änderung des Übereinkommens oder, sofern in einem Protokoll nichts anderes vorgesehen ist, des betreffenden Protokolls wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die Änderung zur
-Beschlussfassung vorgeschlagen wird, vom Sekretariat übermittelt. Das Sekretariat
+einer vorgeschlagenen Änderung des Übereinkommens oder, sofern in einem Protokoll nichts anderes vorgesehen ist, des betreffenden Protokolls wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretariat übermittelt. Das Sekretariat
 übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des Übereinkommens zur Kenntnisnahme.
 (3) Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung dieses Übereinkommens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als
 letztes Mittel die Änderung mit Dreiviertelmehrheit der auf der Tagung anwesenden
@@ -1035,8 +1000,7 @@ Schutz des ökologischen Gleichgewichts
 a)
 
 Anlagen dieses Übereinkommens und seiner Protokolle werden nach dem in
-Artikel 17 Absätze 2, 3 und 4 festgelegten Verfahren vorgeschlagen und
-beschlossen;
+Artikel 17 Absätze 2, 3 und 4 festgelegten Verfahren vorgeschlagen und beschlossen;
 
 b)
 
@@ -1044,8 +1008,7 @@ eine Vertragspartei, die eine weitere Anlage dieses Übereinkommens oder
 eine Anlage eines Protokolls, dessen Vertragspartei sie ist, nicht anzunehmen vermag, notifiziert dies schriftlich dem Depositar binnen sechs Monaten
 nach dem Zeitpunkt, zu dem dieser mitgeteilt hat, dass die Anlage beschlossen worden ist. Der Depositar verständigt unverzüglich alle Vertragsparteien
 vom Empfang jeder derartigen Notifikation.
-Eine Vertragspartei kann jederzeit eine Anlage annehmen, gegen die sie
-zuvor Einspruch eingelegt hatte; diese Anlage tritt daraufhin für die betreffende Vertragspartei in Kraft;
+Eine Vertragspartei kann jederzeit eine Anlage annehmen, gegen die sie zuvor Einspruch eingelegt hatte; diese Anlage tritt daraufhin für die betreffende Vertragspartei in Kraft;
 
 c)
 
@@ -1149,8 +1112,9 @@ Stimmrecht
 eine Stimme.
 (2) Die Organisationen der wirtschaftlichen und/oder politischen Integration üben in
 Angelegenheiten, die nach Artikel 22 Absatz 3 und Artikel 23 Absatz 2 in ihre
-Zuständigkeit fallen, ihr Stimmrecht mit der Anzahl der Stimmen aus, die der
-Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens oder des betreffenden Protokolls sind. Diese Organisationen üben ihr Stimmrecht nicht aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
+Zuständigkeit fallen, ihr Stimmrecht mit der Anzahl der Stimmen aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens
+oder des betreffenden Protokolls sind. Diese Organisationen üben ihr Stimmrecht
+nicht aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
 Art. 25
 
 Inkrafttreten
@@ -1216,7 +1180,7 @@ Geschehen zu Basel am 22. März 1989.
 
 Schutz des ökologischen Gleichgewichts
 
-Anlage I
+Anlage I2
 
 Gruppen der zu kontrollierenden Abfälle
 Abfallart
@@ -1238,6 +1202,8 @@ Y15
 Y16
 Y17
 Y18
+
+2
 
 24
 
@@ -1270,6 +1236,9 @@ Abfälle explosiver Art, die keiner sonstigen Rechtsvorschrift unterliegen
 Abfälle aus der Herstellung, Zubereitung und Verwendung von Fotochemikalien und Verarbeitungsmaterialien
 Abfälle aus der Oberflächenbehandlung von Metallen und Kunststoffen
 Rückstände aus der industriellen Abfallentsorgung
+
+Bereinigt gemäss dem Beschluss IV/9 vom 27. Febr. 1998, in Kraft getreten für die
+Schweiz am 6. Nov. 1998 (AS 2007 197).
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
@@ -1333,26 +1302,52 @@ Polychlorierte Dibenzo-p-dioxine und alle artverwandten Verbindungen
 Andere organische Halogenverbindungen als die in dieser Anlage
 aufgeführten Stoffe (z. B. Y39, Y41, Y42, Y43, Y44)
 
+a)
+
+Zur Erleichterung der Anwendung dieses Übereinkommens und vorbehaltlich der Buchstaben b), c) und d) gelten Abfälle, die in Anlage VIII aufgeführt sind, als gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens und Abfälle, die in Anlage IX aufgeführt sind, werden von
+Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens nicht erfasst.
+
+b)
+
+Die Nennung eines Abfalls in Anlage VIII schliesst im Einzelfall nicht die
+Anwendung der Anlage III aus, um nachzuweisen, dass ein Abfall nicht gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des Übereinkommens ist.
+
+c)
+
+Die Nennung eines Abfalls in Anlage IX schliesst nicht aus, dass ein solcher
+Abfall im Einzelfall als gefährlich nach Artikel 1 Absatz 1 Buchstabe a) des
+Übereinkommens gilt, wenn er in Anlage I genannte Stoffe in solchen Mengen enthält, dass er Eigenschaften nach Anlage III aufweist.
 25
 
 0.814.05
+d)
+
+26
 
 Schutz des ökologischen Gleichgewichts
 
+Die Anlagen VIII und IX berühren nicht die Anwendung des Artikels 1
+Absatz 1 Buchstabe a) des Übereinkommens zum Zweck einer Einstufung
+von Abfällen.
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
 Anlage II
 
 Gruppen von Abfällen, die besonderer Prüfung bedürfen
 Y46
 Y47
 
-26
-
 Haushaltsabfälle
 Rückstände aus der Verbrennung von Haushaltsabfällen
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+27
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage III
 
 Liste der gefährlichen Eigenschaften
@@ -1381,6 +1376,8 @@ H4.3
 5.1
 
 H5.1
+
+28
 
 Explosivstoffe
 Ein explosiver Stoff oder Abfall ist ein fester oder flüssiger
@@ -1415,14 +1412,13 @@ Stoffe oder Abfälle, die sich durch Reaktion mit Wasser selbst
 entzünden oder gefährliche Mengen entzündbarer Gase freisetzen können.
 Oxidierende Stoffe
 Stoffe oder Abfälle, die zwar selbst nicht zwangsläufig
-entzündbar sind, die jedoch im allgemeinen durch Freisetzen
+entzündbar sind, die jedoch im Allgemeinen durch Freisetzen
 von Sauerstoff das Entzünden anderer Stoffe auslösen oder
 dazu beitragen können.
-27
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 VN-Klasse* Codenummer Eigenschaften
 
@@ -1459,8 +1455,6 @@ H12
 H13
 
 *
-
-28
 
 Organische Peroxide
 Organische Stoffe oder Abfälle, welche die bivalente
@@ -1503,9 +1497,11 @@ Entspricht der Einteilung in Gefahrenklassen, die in den Empfehlungen der Verein
 Nationen über die Beförderung gefährlicher Güter (ST/SG/AC.10/1/Rev. 5,
 Vereinte Nationen, New York, 1988) enthalten ist.
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+29
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Prüfungen
 Die Gefahren, die von bestimmten Abfallarten ausgehen können, sind noch nicht
@@ -1515,12 +1511,11 @@ möglichen Gefahren dieser Stoffe für den Menschen und/oder die Umwelt zu entwi
 worden. Zahlreiche Staaten haben eigene Prüfungen entwickelt, die auf die in Anlage I aufgeführten Stoffe angewandt werden können, um festzustellen, ob diese
 Stoffe eine der in dieser Anlage aufgeführten Eigenschaften besitzen.
 
-29
+30
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 Anlage IV
 
 Entsorgungsverfahren
@@ -1545,8 +1540,6 @@ D12
 D13
 D14
 D15
-
-30
 
 Ablagerungen in oder auf dem Boden (d. h. Deponien usw.)
 Behandlung im Boden (z. B. biologischer Abbau von flüssigen oder
@@ -1574,9 +1567,11 @@ Rekonditionierung vor Anwendung eines der in Abschnitt A beschriebenen Verfahren
 Lagerung bis zur Anwendung eines der in Abschnitt A beschriebenen
 Verfahren (Zwischenlagerung)
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+31
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 B. Verfahren, bei denen Wiedergewinnung, Verwertung,
 Rückgewinnung und unmittelbare oder andere Wiederverwendung
@@ -1595,6 +1590,8 @@ R10
 R11
 R12
 R13
+
+32
 
 Verwendung als Brennstoff (ausser bei Direktverbrennung) oder andere
 Mittel der Energieerzeugung
@@ -1616,12 +1613,9 @@ Verfahren zu unterziehen
 Ansammlung von Stoffen, die für eines der in Abschnitt B beschriebenen
 Verfahren vorgesehen sind.
 
-31
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 Anlage V-A
 
 Bei der Notifikation anzugebende Informationen
@@ -1648,8 +1642,6 @@ Bei der Notifikation anzugebende Informationen
 20.
 
 21.
-
-32
 
 Begründung für die Ausfuhr der Abfälle
 Abfallexporteura)
@@ -1684,9 +1676,11 @@ Abfälle würden nicht umweltgerecht in Übereinstimmung mit den Gesetzen
 und sonstigen Vorschriften des Einfuhrlandes behandelt werden
 Informationen über den Vertrag zwischen dem Exporteur und dem Entsorger
 
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+33
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 Anmerkungen
 a)
@@ -1699,6 +1693,8 @@ e)
 f)
 
 g)
+
+34
 
 Vollständiger Name und vollständige Anschrift, Telefon-, Telex- oder Telefaxnummer
 sowie Name, Anschrift, Telefon-, Telex- oder Telefaxnummer der Kontaktperson.
@@ -1716,12 +1712,9 @@ anzugeben.
 Soweit diese Angaben zur Einschätzung der Gefahr und zur Beurteilung der Eignung des
 vorgesehenen Entsorgungsverfahrens erforderlich sind.
 
-33
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
-
 Anlage V-B
 
 Im Begleitschein anzugebende Informationen
@@ -1773,14 +1766,14 @@ Notfällen.
 
 Anmerkungen
 Die im Begleitschein anzugebenden Informationen sind nach Möglichkeit zusammen mit den
-nach den Beförderungsregeln vorgeschriebenen Angaben in einem einzigen Dokument
-zusammenzufassen. Ist dies nicht möglich, so sollen diese Informationen die nach den Beförderungsregeln vorgeschriebenen Angaben nicht wiederholen, sondern ergänzen. Der Begleitschein enthält Anweisungen darüber, wer die Angaben beizubringen und die Vordrucke auszufüllen hat.
+nach den Beförderungsregeln vorgeschriebenen Angaben in einem einzigen Dokument zusammenzufassen. Ist dies nicht möglich, so sollen diese Informationen die nach den Beförderungsregeln vorgeschriebenen Angaben nicht wiederholen, sondern ergänzen. Der Begleitschein enthält Anweisungen darüber, wer die Angaben beizubringen und die Vordrucke auszufüllen hat.
 
-34
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+35
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
 Anlage VI
 
 Schiedsverfahren
@@ -1811,11 +1804,11 @@ seiner Ernennung fordert der Vorsitzende des Schiedsgerichts die Partei, die noc
 keinen Schiedsrichter bestellt hat, auf, diese Bestellung binnen zwei Monaten vorzunehmen. Nach Ablauf dieser Frist unterrichtet er den Generalsekretär der Vereinten Nationen, der diese Ernennung binnen einer Frist von weiteren zwei Monaten
 vornimmt.
 
-35
+36
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
-
-Schutz des ökologischen Gleichgewichts
 
 Art. 5
 (1) Das Schiedsgericht trifft seine Entscheidungen nach Massgabe des Völkerrechts
@@ -1847,11 +1840,11 @@ notwendig, so darf diese fünf Monate nicht überschreiten.
 (2) Der Spruch des Schiedsgerichts ist mit einer Begründung zu versehen. Er ist
 endgültig und für die Streitparteien bindend.
 
-36
-
-Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+37
 
 0.814.05
+
+Schutz des ökologischen Gleichgewichts
 
 (3) Streitigkeiten zwischen den Parteien über die Auslegung oder die Vollstreckung
 des Schiedsspruchs können von jeder Partei dem Schiedsgericht, das den Spruch
@@ -1859,18 +1852,1110 @@ gefällt hat, oder, falls dieses Gericht nicht befasst werden kann, einem andere
 Gericht unterbreitet werden, das zu diesem Zweck auf die gleiche Weise gebildet
 wird wie das erste.
 
-37
+38
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+Anlage VIII3
+
+Liste A
+In dieser Anlage aufgeführte Abfälle gelten nach Artikel 1 Absatz 1 Buchstabe a)
+dieses Übereinkommens als gefährlich; die Nennung eines Abfalls in dieser Anlage
+schliesst nicht die Anwendung der Anlage III aus, um nachzuweisen, dass ein Abfall
+nicht gefährlich ist.
+A1
+
+Metalle und metallhaltige Abfälle
+
+A1010
+
+Metallabfälle und Abfälle von Legierungen mit einem der folgenden
+Elemente:
+– Antimon
+– Arsen
+– Beryllium
+– Cadmium
+– Blei
+– Quecksilber
+– Selen
+– Tellur
+– Thallium
+
+A1020
+
+Abfälle, ausgenommen Metallabfälle in massiver Form, die als Bestandteile oder als Verunreinigungen Folgendes enthalten:
+– Antimon; Antimonverbindungen
+– Beryllium; Berylliumverbindungen
+– Cadmium; Cadmiumverbindungen
+– Blei; Bleiverbindungen
+– Selen; Selenverbindungen
+– Tellur; Tellurverbindungen
+
+A1030
+
+Abfälle, die als Bestandteile oder Verunreinigungen Folgendes enthalten:
+– Arsen; Arsenverbindungen
+– Quecksilber; Quecksilberverbindungen
+– Thallium; Thalliumverbindungen
+
+A1040
+
+Abfälle, die als Bestandteile Folgendes enthalten:
+– Metallcarbonyle
+– Chrom(VI)-verbindungen
+
+jedoch ausgenommen der in Liste B aufgeführten Abfälle.
+
+A1050
+
+Galvanikschlämme
+
+A1060
+
+Beim Beizen von Metallen anfallende flüssige Abfälle
+
+A1070
+
+Laugungsrückstände aus der Zinkbearbeitung, Staub und Schlamm wie
+Jarosit, Hämatit usw.
+
+3
+
+Eingefügt durch den Beschluss VI/35, in Kraft getreten am 20. Nov. 2003 (AS 2007 197).
+
+39
 
 0.814.05
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 21. September 2005
+A1080
+
+Abfälle von in Liste B nicht aufgeführten Zinkrückständen, die Blei und
+Cadmium in solchen Konzentrationen enthalten, dass sie in Anlage III
+festgelegte Eigenschaften aufweisen
+
+A1090
+
+Asche aus der Verbrennung von isoliertem Kupferdraht
+
+A1100
+
+Staub und Rückstände aus den Abgasreinigungsanlagen von Kupferschmelzöfen
+
+A1110
+
+Verbrauchte Elektrolytlösungen aus der elektrolytischen Gewinnung oder
+Reinigung von Kupfer
+
+A1120
+
+Schlammförmiger Abfall, ausgenommen Anodenschlamm, aus der
+elektrolytischen Gewinnung oder Reinigung von Kupfer
+
+A1130
+
+Gelöstes Kupfer enthaltende, verbrauchte Ätzlösungen
+
+A1140
+
+Abfälle von Kupfer(II)-chlorid- und Kupfercyanidkatalysatoren
+
+A1150
+
+Edelmetallasche aus der Verbrennung von Leiterplatten, soweit sie nicht
+in Liste B4 aufgeführt sind
+
+A1160
+
+Abfälle von Bleiakkumulatoren, ganz oder zerkleinert
+
+A1170
+
+Abfälle von nicht sortierten Batterien, ausgenommen Gemische, die ausschliesslich aus in Liste B aufgeführten Batterien bestehen. In Liste B
+nicht aufgeführte Batterien, die in Anlage I genannte Bestandteile in
+solchen Mengen enthalten, dass sie dadurch gefährlich werden
+
+A1180
+
+Abfälle oder Schrott von elektrischen und elektronischen Geräten5,
+die Komponenten enthalten wie etwa Akkumulatoren und andere in Liste
+A aufgeführte Batterien, Quecksilberschalter, Glas von Kathodenstrahlröhren und sonstige beschichtete Gläser und PCB-haltige Kondensatoren
+oder die mit in Anlage I genannten Bestandteilen (z.B. Cadmium, Quecksilber, Blei, polychlorierte Biphenyle) in einem solchen Ausmass
+verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste B (B1110)6]
+
+A1190
+
+Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind, welche
+Kohlenteer, PCB5, Blei, Cadmium, andere organische Halogenverbindungen oder in Anlage I genannte Bestandteile in solchen Mengen
+enthalten oder damit in einem solchen Ausmass verunreinigt sind, dass sie
+in Anlage III festgelegte Eigenschaften aufweisen
+
+4
+5
+6
+
+40
+
+Es wird darauf hingewiesen, dass der Spiegeleintrag in Liste B (B1160) keine Ausnahme
+erwähnt.
+Dieser Eintrag umfasst nicht Schrott von Kraftwerkseinrichtungen.
+PCB mit einer Konzentration von ≥ 50 mg/kg.
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+A2
+
+Abfälle aus vorwiegend anorganischen Bestandteilen, die Metalle
+oder organische Stoffe enthalten können
+
+A2010
+
+Glasabfälle aus Kathodenenstrahlröhren oder sonstigen beschichteten
+Gläsern
+
+A2020
+
+Abfälle von anorganischen – flüssigen oder schlammförmigen – Fluorverbindungen, jedoch ausgenommen der in Liste B aufgeführten Abfälle
+
+A2030
+
+Abfälle von Katalysatoren, jedoch ausgenommen der in Liste B
+aufgeführten Abfälle
+
+A2040
+
+Bei Verfahren der chemischen Industrie anfallende Gipsabfälle, wenn sie
+in Anlage I genannte Bestandteile in solchen Mengen enthalten, dass sie
+eine der in Anlage III festgelegten gefährlichen Eigenschaften aufweisen
+[siehe den diesbezüglichen Eintrag in Liste B (B2080)]
+
+A2050
+
+Asbestabfälle (Staub und Fasern)
+
+A2060
+
+Flugasche aus kohlebefeuerten Kraftwerken, die in Anlage I genannte
+Stoffe in solchen Konzentrationen enthalten, dass sie eine der in Anlage
+III festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen
+Eintrag in Liste B (B2050)]
+
+A3
+
+Abfälle aus vorwiegend organischen Bestandteilen, die Metalle oder
+anorganische Stoffe enthalten können
+
+A3010
+
+Abfälle aus der Herstellung oder Behandlung von Petrolkoks und
+Bitumen
+
+A3020
+
+Mineralölabfälle, die für ihren ursprünglichen Verwendungszweck nicht
+mehr geeignet sind
+
+A3030
+
+Abfälle, die Schlämme von verbleitem Antiklopfmittel enthalten,
+aus solchen bestehen oder mit solchen verunreinigt sind
+
+A3040
+
+Abfälle von (Wärmeübertragungs-)Heizflüssigkeiten
+
+A3050
+
+Abfälle aus der Herstellung, Zubereitung und Verwendung von Harzen,
+Latex, Weichmachern oder Leimen/Klebstoffen, ausgenommen der in
+Liste B aufgeführten Abfälle [siehe den diesbezüglichen Eintrag in Liste
+B (B4020)]
+
+A3060
+
+Nitrocelluloseabfälle
+
+A3070
+
+Abfälle von Phenolen und Phenolverbindungen einschliesslich
+Chlorphenolen in Form von Flüssigkeiten oder Schlämmen
+
+A3080
+
+Etherabfälle, ausgenommen der in Liste B aufgeführten Abfälle
+
+A3090
+
+Abfälle aus Lederstaub, -asche, -schlamm und -mehl, die Chrom(VI)Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag
+in Liste B (B3100)]
+
+41
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+A3100
+
+Schnitzel und sonstige Abfälle von Leder oder Lederverbunde, die zur
+Herstellung von Lederartikeln nicht geeignet sind und Chrom(VI)Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag
+in Liste B (B3090)]
+
+A3110
+
+Abfälle aus der Pelzverarbeitung, die Chrom(VI)-Verbindungen, Biozide
+oder infektiöse Stoffe enthalten [siehe den diesbezüglichen Eintrag in
+Liste B (B3110)]
+
+A3120
+
+Schredderleichtfraktion
+
+A3130
+
+Abfälle von phosphororganischen Verbindungen
+
+A3140
+
+Abfälle von nichthalogenierten organischen Lösungsmitteln,
+ausgenommen der in Liste B aufgeführten Abfälle
+
+A3150
+
+Abfälle von halogenierten organischen Lösungsmitteln
+
+A3160
+
+Abfälle von halogenierten und nichthalogenierten nichtwässrigen
+Destillationsrückständen aus der Rückgewinnung von organischen
+Lösungsmitteln
+
+A3170
+
+Abfälle aus der Herstellung von halogenierten aliphatischen Kohlenwasserstoffen (wie Chlormethan, Dichlorethan, Vinylchlorid, Vinylidenchlorid, Allylchlorid und Epichlorhydrin)
+
+A3180
+
+Abfälle, Stoffe und Zubereitungen, die polychlorierte Biphenyle (PCB),
+polychlorierte Terphenyle (PCT), polychlorierte Naphthaline (PCN),
+polybromierte Biphenyle (PBB) oder analoge polybromierte
+Verbindungen enthalten, aus solchen bestehen oder damit verunreinigt
+sind, und zwar in Konzentrationen von ≥ 50 mg/kg7
+
+A3190
+
+Bei Raffination, Destillation und pyrolytischer Behandlung von
+organischen Stoffen anfallende Teerabfälle (ausgenommen bituminöser
+Asphaltaufbruch)
+
+A3200
+
+Bituminöses teerhaltiges Material (Asphaltabfälle) aus Strassenbau und
+–instandhaltung [siehe den diesbezüglichen Eintrag in Liste B (B2130)]
+
+A4
+
+Abfälle, die sowohl anorganische als auch organische Bestandteile
+enthalten können
+
+A4010
+
+Abfälle aus der Herstellung, Zubereitung und Verwendung von
+Arzneimitteln, ausgenommen der in Liste B aufgeführten Abfälle
+
+A4020
+
+Klinischer Abfall und ähnliche Abfälle, d. h. Abfälle, die bei ärztlicher
+Behandlung, Krankenpflege, Zahnbehandlung, tierärztlicher und
+ähnlicher Behandlung oder in Krankenhäusern oder sonstigen
+Einrichtungen bei der Untersuchung oder Behandlung von Patienten oder
+im Rahmen von Forschungsvorhaben anfallen
+
+7
+
+42
+
+Der Grenzwert von 50 mg/kg wird als ein für alle Abfälle international anwendbarer Wert
+betrachtet. Viele Länder haben für bestimmte Abfallarten jedoch bereits einen niedrigeren
+Grenzwert eingeführt (z.B. 20 mg/kg).
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+A4030
+
+Abfälle aus der Herstellung, Zubereitung und Verwendung von Bioziden
+und Pflanzenschutzmitteln, einschliesslich Abfälle von Pestiziden und
+Herbiziden, die den Spezifikationen nicht genügen, deren Verfallsdatum
+überschritten8 ist oder die für den ursprünglich vorgesehenen Zweck nicht
+geeignet sind
+
+A4040
+
+Abfälle aus der Herstellung, Zubereitung und Verwendung chemischer
+Holzschutzmittel9
+
+A4050
+
+Abfälle, die aus folgenden Stoffen bestehen, solche enthalten oder damit
+verunreinigt sind:
+– anorganische Cyanide mit Ausnahme von festen, Edelmetalle
+enthaltenden Rückständen mit Spuren anorganischer Cyanide
+– organische Cyanide
+
+A4060
+
+Abfälle von Öl/Wasser- und Kohlenwasserstoff/Wassergemischen und
+-emulsionen
+
+A4070
+
+Abfälle aus der Herstellung, Zubereitung und Verwendung von Tinten,
+Farbstoffen, Pigmenten, Farben, Lacken und Firnissen, ausgenommen der
+in Liste B aufgeführten Abfälle [siehe den diesbezüglichen Eintrag in
+Liste B (B4010)]
+
+A4080
+
+Abfälle explosiver Art (ausgenommen der in Liste B aufgeführten
+Abfälle)
+
+A4090
+
+Säure- oder Laugenabfälle, ausgenommen der in dem entsprechenden
+Eintrag in Liste B aufgeführten [siehe den diesbezüglichen Eintrag in
+Liste B (B2120)]
+
+A4100
+
+Abfälle aus industriellen Abgasreinigungsanlagen, ausgenommen der in
+Liste B aufgeführten Abfälle
+
+A4110
+
+Abfälle, die folgende Stoffe enthalten, aus solchen bestehen oder damit
+verunreinigt sind:
+– alle Isomere von polychlorierten Dibenzofuranen
+– alle Isomere von polychlorierten Dibenzodioxinen
+
+A4120
+
+Abfälle, die aus Peroxiden bestehen, solche enthalten oder damit
+verunreinigt sind
+
+A4130
+
+Verpackungsabfall und Behälter, die in Anlage I genannte Stoffe in
+solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Gefahreneigenschaften aufweisen
+
+8
+9
+
+«Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen
+Frist nicht verwendet wurden.
+Dieser Eintrag schliesst mit chemischen Holzschutzmitteln behandeltes Holz nicht ein.
+
+43
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+A4140
+
+Abfälle, die aus Chemikalien bestehen, welche ihren Spezifikationen nicht
+entsprechen oder deren Verfallsdatum10 überschritten ist und welche den
+Gruppen in Anlage I entsprechen sowie eine der in Anlage III festgelegten
+Gefahreneigenschaften aufweisen, oder die mit solchen Chemikalien
+verunreinigt sind
+
+A4150
+
+Chemikalienabfälle, die bei Forschungs-, Entwicklungs- oder Lehrtätigkeiten anfallen und nicht identifiziert sind und/oder neu sind und
+deren Auswirkungen auf die menschliche Gesundheit und/oder Umwelt
+unbekannt sind
+
+A4160
+
+In Liste B nicht aufgeführte gebrauchte Aktivkohle [siehe den diesbezüglichen Eintrag in Liste B (B2060)]
+
+10
+
+44
+
+«Verfallsdatum überschritten» bedeutet, dass sie binnen der vom Hersteller empfohlenen
+Frist nicht verwendet wurden.
+
+0.814.05
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+Anlage IX11
+
+Liste B
+Die in dieser Anlage aufgeführten Abfälle werden nicht von Artikel 1 Absatz 1
+Buchstabe a) dieses Übereinkommens erfasst, es sei denn, sie enthalten in Anlage I
+genannte Stoffe in solchen Mengen, dass sie eine der in Anlage III festgelegten
+Eigenschaften aufweisen.
+B1
+
+Metall- und metallhaltige Abfälle
+
+B1010
+
+Abfälle aus Metallen und Metalllegierungen in metallischer nichtdisperser Form:
+– Edelmetalle (Gold, Silber, Platingruppe, jedoch nicht Quecksilber)
+– Eisen- und Stahlschrott
+– Kupferschrott
+– Nickelschrott
+– Chromschrott
+– Aluminiumschrott
+– Zinkschrott
+– Zinnschrott
+– Wolframschrott
+– Molybdänschrott
+– Tantalschrott
+– Magnesiumschrott
+– Cobaltschrott
+– Bismutschrott
+– Titanschrott
+– Zirconiumschrott
+– Manganschrott
+– Germaniumschrott
+– Vanadiumschrott
+– Hafnium-, Indium-, Niob-, Rhenium- und Galliumschrott
+– Thoriumschrott
+– Schrott von Seltenerdmetallen
+
+B1020
+
+Reiner, nichtkontaminierter Metallschrott einschliesslich Legierungen in
+massiver, bearbeiteter Form (Bleche, Grobblech, Träger, Stäbe usw.):
+– Antimonschrott
+– Berylliumschrott
+– Cadmiumschrott
+– Bleischrott (ausgenommen Bleiakkumulatoren)
+– Selenschrott
+– Tellurschrott
+
+B1030
+
+Refraktärmetallhaltige Rückstände (hochschmelzende Metalle)
+
+11
+
+Eingefügt durch den Beschluss VII/19, in Kraft getreten am 8. Okt. 2005 (AS 2007 197).
+
+45
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+B1031
+
+Abfälle aus Molybdän-, Wolfram-, Tantal, Titan-, Niob- und Rheniummetallen und ihren Legierungen in metallischer disperser Form (Metallpulver), ausgenommen die in Liste A in Eintrag A1050 aufgeführten
+Abfälle, Galvanik-Schlämme
+
+B1040
+
+Verschrottete Kraftwerkseinrichtungen, soweit sie nicht in einem solchen
+Ausmass mit Schmieröl, PCB oder PCT verunreinigt sind, dass sie
+dadurch gefährlich werden
+
+B1050
+
+Gemischte Nicht-Eisenmetalle, Schwerfraktion (Shredderschrott), die
+keine der in Anlage I genannten Stoffe in solchen Konzentrationen
+enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften12
+aufweisen
+
+B1060
+
+Selen- und Tellurabfälle in elementarer metallischer Form einschliesslich
+Pulver
+
+B1070
+
+Disperse Kupfer- und Kupferlegierungsabfälle, die keine der in Anlage I
+genannten Bestandteile in solchen Mengen enthalten, dass sie eine der in
+Anlage III festgelegten Eigenschaften aufweisen
+
+B1080
+
+Zinkaschen und -rückstände einschliesslich Rückstände von Zinklegierungen in disperser Form, sofern sie nicht die Gefahreneigenschaft
+H4.3 aufweisen und sofern sie nicht in Anlage I genannte Bestandteile in
+solchen Konzentrationen enthalten, dass sie eine der in Anlage III festgelegten Eigenschaften aufweisen13
+
+B1090
+
+Einer Spezifikation entsprechende Batterieabfälle, ausgenommen Blei-,
+Cadmium- und Quecksilber-Batterien
+
+B1100
+
+Beim Schmelzen und Raffinieren von Metallen anfallende metallhaltige
+Abfälle:
+– Hartzinkabfälle
+– zinkhaltige Oberflächenschlacke:
+– Oberflächenschlacke aus dem Badverzinken (> 90 % Zn)
+– Bodenschlacke aus dem Badverzinken (> 92 % Zn)
+– Zinkrückstände aus dem Druckguss (> 85 % Zn)
+– Zinkrückstände aus dem Feuerverzinken (in der Masse) (> 92 % Zn)
+– Zinkkrätze
+– Alukrätze (oder Abschöpfungen), ausgenommen Salzschlacke
+– zur Weiterverarbeitung oder Raffination bestimmte Schlacken aus der
+Kupferproduktion, die weder Arsen noch Blei noch Cadmium in
+solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
+Gefahreneigenschaften aufweisen
+
+12
+
+13
+
+46
+
+Es wird darauf hingewiesen, dass selbst im Falle niedriger anfänglicher Verunreinigung
+mit in Anlage I genannten Stoffen spätere Prozesse einschliesslich der Verwertung
+solcher Abfälle dazu führen können, dass einzelne Fraktionen signifikant erhöhte
+Konzentrationen solcher Stoffe enthalten.
+Der Status der Zinkasche wird zurzeit überprüft; die Konferenz der Vereinten Nationen
+für Handel und Entwicklung (UNCTAD) empfiehlt, Zinkaschen nicht als gefährlich
+einzustufen.
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+– Abfälle von feuerfesten Auskleidungen einschliesslich Schmelztiegel
+aus der Verhüttung von Kupfer
+– zur Raffination bestimmte Schlacken aus der Edelmetallproduktion
+– tantalhaltige Zinnschlacken mit einem Zinngehalt von weniger als
+0,5 %
+B1110
+
+Elektrische und elektronische Geräte:
+– nur aus Metallen oder Legierungen bestehende elektronische Geräte
+– Abfälle oder Schrott14 von elektrischen und elektronischen Geräten
+(einschliesslich Leiterplatten), soweit sie keine Komponenten wie etwa
+Akkumulatoren oder andere in Liste A enthaltene Batterien, Quecksilberschalter, Glas aus Kathodenstrahlröhren, sonstiges beschichtetes
+Glas oder PCB-haltige Kondensatoren enthalten oder die nicht durch in
+Anlage I genannte Bestandteile (z. B. Cadmium, Quecksilber, Blei,
+PCB) verunreinigt sind oder von solchen Bestandteilen oder Verunreinigungen soweit befreit wurden, dass sie keine der in Anlage III
+festgelegten Eigenschaften aufweisen [siehe den diesbezüglichen Eintrag in Liste A (A1180)]
+– zur unmittelbaren Wiederverwendung15, jedoch nicht zur Verwertung
+oder Beseitigung16 bestimmte elektrische und elektronische Geräte
+(einschliesslich Leiterplatten)
+
+B1115
+
+Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind und
+nicht in Liste A (A1190) aufgeführt sind, unter Ausschluss solcher, die für
+Verfahren nach Anlage IV Abschnitt A oder andere Entsorgungsverfahren
+bestimmt sind, die in einem beliebigen Verfahrensschritt unkontrollierte
+thermische Prozesse wie offene Verbrennung einschliessen
+
+B1120
+
+Verbrauchte Katalysatoren, ausgenommen der als Katalysatoren verwendeten Flüssigkeiten, und die Folgendes enthalten:
+
+14
+15
+16
+
+– Übergangsmetalle, ausgenommen
+Katalysatorabfälle (verbrauchte
+Katalysatoren, gebrauchte flüssige
+oder sonstige Katalysatoren) der
+Liste A:
+
+Scandium
+Vanadium
+Mangan
+Cobalt
+Kupfer
+Yttrium
+Niob
+Hafnium
+Wolfram
+
+Titan
+Chrom
+Eisen
+Nickel
+Zink
+Zirconium
+Molybdän
+Tantal
+Rhenium
+
+– Lanthanoide (Seltenerdmetalle):
+
+Lanthan
+Praseodym
+Samarium
+Gadolinium
+
+Cer
+Neodym
+Europium
+Terbium
+
+Dieser Eintrag erstreckt sich nicht auf Kraftwerkschrott.
+Die Wiederverwendung umfasst beispielsweise die Reparatur, Erneuerung oder
+Aufrüstung, jedoch nicht grösseren Zusammenbau.
+In einigen Ländern werden die zur unmittelbaren Wiederverwendung bestimmten
+Gegenstände nicht als Abfall eingestuft.
+
+47
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+Dysprosium
+Erbium
+Ytterbium
+
+Holmium
+Thulium
+Lutetium
+
+B1130
+
+Gereinigte, verbrauchte edelmetallhaltige Katalysatoren
+
+B1140
+
+Feste Edelmetallrückstände, die Spuren von anorganischen Cyaniden
+enthalten
+
+B1150
+
+Abfälle von Edelmetallen (Gold, Silber, Platingruppe, jedoch nicht
+Quecksilber) und ihren Legierungen, in disperser, nichtflüssiger Form mit
+geeigneter Verpackung und Kennzeichnung
+
+B1160
+
+Edelmetallhaltige Asche aus der Verbrennung von Leiterplatten
+[siehe den diesbezüglichen Eintrag in Liste A (A1150)]
+
+B1170
+
+Edelmetallhaltige Asche aus der Verbrennung von fotographischen
+Filmen
+
+B1180
+
+Abfälle von fotographischen Filmen, die Silberhalogenide oder Silber in
+metallischer Form enthalten
+
+B1190
+
+Fotopapierabfälle, die Silberhalogenide oder Silber in metallischer Form
+enthalten
+
+B1200
+
+Granulierte Schlacke aus der Eisen- und Stahlherstellung
+
+B1210
+
+Schlacke aus der Eisen- und Stahlherstellung, einschliesslich solche,
+die zur Herstellung von TiO2 und Vanadium verwendet wird
+
+B1220
+
+Chemisch stabilisierte Schlacke aus der Zinkherstellung mit hohem
+Eisengehalt (> 20 %), nach Industriespezifikation behandelt
+(z. B. DIN 4301), hauptsächlich zur Verwendung im Baugewerbe
+
+B1230
+
+Walzzunder aus der Eisen- und Stahlherstellung
+
+B1240
+
+Kupferoxid-Walzzunder
+
+B1250
+
+Altautos, die weder Flüssigkeiten noch andere gefährliche Komponenten
+enthalten
+
+B2
+
+Abfälle aus vorwiegend anorganischen Bestandteilen, die Metalle
+oder organische Stoffe enthalten können
+
+B2010
+
+Abfälle aus dem Bergbau in nichtdisperser Form:
+– Abfälle von natürlichem Graphit
+– Abfälle von Tonschiefer, auch grob behauen oder durch Sägen oder auf
+andere Weise zerteilt
+– Glimmerabfall
+– Abfälle aus Leuzit, Nephelin und Nephelinsyenit
+– Feldspatabfälle
+– Flussspatabfälle
+– feste Siliciumdioxidabfälle mit Ausnahme solcher, die in Giessereien
+verwendet werden
+
+B2020
+
+Glasabfälle in nichtdisperser Form:
+– Bruchglas und andere Abfälle und Scherben, ausgenommen Glas von
+
+48
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+Kathodenstrahlröhren und anderen beschichteten Gläsern
+B2030
+
+Keramikabfälle in nichtdisperser Form:
+– Abfälle und Scherben von Cermets (MetallkeramikVerbundwerkstoffe)
+– unter keiner anderen Position aufgeführte oder enthaltene Keramikfasern
+
+B2040
+
+Andere Abfälle aus vorwiegend anorganischen Bestandteilen:
+– teilweise gereinigtes Calciumsulfat aus der Rauchgasentschwefelung
+– beim Abbruch von Gebäuden anfallende Gipskartonabfälle
+– chemisch stabilisierte Schlacke mit hohem Eisengehalt (über 20 %) aus
+der Kupferherstellung, nach Industriespezifikation behandelt
+(z. B. DIN 4301 und DIN 8201), vor allem zur Verwendung als Baustoff und Schleifmittel
+– fester Schwefel
+– Calciumcarbonat aus der Herstellung von Calciumcyanamid (pH<9)
+– Natrium-, Kalium- und Calciumchloride
+– Carborundum (Siliciumcarbid)
+– Betonbruchstücke
+– Lithium-Tantal-Glasschrott und Lithium-Niob-Glasschrott
+
+B2050
+
+Nicht in Liste A aufgeführte Flugasche aus kohlebefeuerten Kraftwerken
+[siehe den diesbezüglichen Eintrag in Liste A (A2060)]
+
+B2060
+
+Verbrauchte Aktivkohle, die keine der in Anlage I genannten Bestandteile
+in solchen Mengen enthält, dass sie eine der in Anlage III festgelegten
+Eigenschaften aufweisen, zum Beispiel Aktivkohle aus der Trinkwasserbehandlung, Lebensmittelverarbeitung und Vitaminherstellung [siehe den
+diesbezüglichen Eintrag in Liste A (A4160)]
+
+B2070
+
+Calciumfluoridschlamm
+
+B2080
+
+In Liste A nicht enthaltene, in der chemischen Industrie anfallende Gipsabfälle [siehe den diesbezüglichen Eintrag in Liste A (A2040)]
+
+B2090
+
+Verbrauchte Anoden aus Petrolkoks oder Bitumen aus der Stahl- oder
+Aluminiumherstellung, nach üblichen Industriespezifikationen gereinigt
+(ausgenommen Anoden aus der Chloralkalielektrolyse und der
+metallurgischen Industrie)
+
+B2100
+
+Abfälle aus Aluminiumhydraten, Aluminiumoxid und Rückständen aus
+der Aluminiumoxidherstellung ausgenommen Stoffe, die zur Gasreinigung oder zu Flockungs- und Filtrierprozessen verwendet wurden
+
+B2110
+
+Bauxitrückstände (Rotschlamm) (nach Einstellung auf pH<11,5)
+
+B2120
+
+Nicht korrosive oder sonst wie gefährliche Säure- oder Laugenabfälle mit
+einem pH >2 und <11,5 [siehe den diesbezüglichen Eintrag in Liste A
+(A4090)]
+
+B2130
+
+Bituminöses teerfreies17 Material (Asphaltabfälle) aus Strassenbau und –
+instandhaltung [siehe den diesbezüglichen Eintrag in Liste A (A3200)]
+
+17
+
+Die Konzentration von Benzo[a]pyren sollte nicht 50 mg/kg oder höher sein.
+
+49
+
+0.814.05
+
+B3
+
+Schutz des ökologischen Gleichgewichts
+
+Abfälle aus vorwiegend organischen Bestandteilen, die Metalle oder
+anorganische Stoffe enthalten können
+
+B3010
+
+Feste Kunststoffabfälle
+Folgende nach einer Spezifikation aufbereitete Kunststoffe und Mischkunststoffe, sofern sie nicht mit anderen Abfällen vermischt sind:
+– Kunststoffabfälle aus nichthalogenierten Polymeren und Copolymeren,
+einschliesslich, aber nicht begrenzt auf, folgende Stoffe18:
+– Ethylen
+– Styrol
+– Polypropylen
+– Polyethylenterephthalat
+– Acrylnitril
+– Butadien
+– Polyacetale
+– Polyamide
+– Polybutylenterephthalat
+– Polycarbonate
+– Polyether
+– Polyphenylsulfide
+– Acrylpolymere
+– Alkane (C10-C13) (Weichmacher)
+– Polyurethane (FCKW-frei)
+– Polysiloxane
+– Polymethylmethacrylat
+– Polyvinylalkohol
+– Polyvinylbutyral
+– Polyvinylacetat
+– Ausgehärtete Harzabfälle oder Kondensationsprodukte, einschliesslich
+folgende Stoffe:
+– Harnstoff-Formaldehyd-Harze
+– Phenol-Formaldehyd-Harze
+– Melamin-Formaldehyd-Harze
+– Epoxidharze
+– Alkydharze
+– Polyamide
+– Folgende fluorierte Polymerabfälle19:
+– Perfluorethylen/-propylen (FEP)
+– Perfluoralkoxyalkan
+– Tetrafluorethylen/Perfluorvinylether (PFA)
+– Tetrafluorethylen/Perfluormetylvinylether (MFA)
+– Polyvinylfluorid (PVF)
+
+18
+19
+
+50
+
+Solche Kunststoffabfälle werden als vollständig polymerisiert betrachtet.
+– Beim Endverbraucher anfallende Abfälle gehören nicht zu diesem Eintrag.
+– Die Abfälle dürfen nicht vermischt sein.
+– Die bei offener Verbrennung entstehenden Probleme sind zu berücksichtigen.
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+– Polyvinylidenfluorid (PVDF)
+B3020
+
+Abfälle aus Papier, Pappe (Karton) und Papierwaren
+Folgende Stoffe, sofern sie nicht mit gefährlichen Abfällen vermischt
+sind:
+Abfälle und Ausschuss von Papier und Pappe:
+– ungebleichtes Papier und Wellpapier und ungebleichte Pappe und
+Wellpappe
+– hauptsächlich aus gebleichter, nicht in der Masse gefärbter Holzcellulose bestehendes anderes Papier und daraus bestehende andere
+Pappe
+– hauptsächlich aus mechanischen Halbstoffen bestehendes Papier und
+daraus bestehende Pappe (beispielsweise Zeitungen, Zeitschriften
+und ähnliche Drucksachen)
+– andere, einschliesslich, aber nicht begrenzt auf:
+i) Pappe (Karton)
+ii) nicht sortierter Ausschuss
+
+B3030
+
+Textilabfälle
+Folgende nach einer Spezifikation aufbereitete Stoffe, sofern sie nicht mit
+anderen Abfällen vermischt sind:
+– Seidenabfälle (einschliesslich nicht abhaspelbare Kokons, Garnabfälle
+und Reissspinnstoff):
+– weder gekrempelt noch gekämmt
+– andere
+– Abfälle von Wolle oder feinen oder groben Tierhaaren, einschliesslich
+Garnabfälle, jedoch ausschliesslich Reissspinnstoff:
+– Kämmlinge von Wolle oder feinen Tierhaaren
+– andere Abfälle von Wolle oder feinen Tierhaaren
+– Abfälle von groben Tierhaaren
+– Abfälle von Baumwolle (einschliesslich Garnabfälle und Reissspinnstoff):
+– Garnabfälle
+– Reissspinnstoff
+– andere
+– Flachswerg und -abfälle
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Hanf (Cannabis sativa L.)
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Jute und anderen Basttextilfasern (ausschliesslich Flachs, Hanf und
+Ramie)
+– Werg und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von
+Sisal und anderen Agavetextilfasern
+
+51
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+– Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Kokos
+– Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Abaca (Manilahanf oder Musa textilis Nee)
+– Werg, Kämmlinge und Abfälle (einschliesslich Garnabfälle und Reissspinnstoff) von Ramie und anderen Pflanzentextilfasern, die anderweitig weder genannt noch inbegriffen sind
+– Abfälle von Chemiefasern (einschliesslich Kämmlinge, Garnabfälle
+und Reissspinnstoff):
+– aus synthetischen Chemiefasern
+– aus künstlichen Chemiefasern
+– Altwaren
+– Lumpen, Zwirnabfälle, Bindfäden, Taue und Kabel sowie Textilwaren
+daraus:
+– sortiert
+– unsortiert
+B3035
+
+Teppichboden- und Teppichabfälle
+
+B3040
+
+Gummiabfälle
+Folgende Stoffe, sofern sie nicht mit anderen Abfällen vermischt sind:
+– Abfälle und Schnitzel von Hartgummi (z. B. Ebonit)
+– andere Gummiabfälle (sofern nicht unter einer anderen Position
+aufgeführt)
+
+B3050
+
+Abfälle aus nicht behandeltem Kork und Holz:
+– Sägespäne und Holzabfälle, auch zu Pellets, Briketts, Scheiten oder
+ähnlichen Formen verpresst
+– Korkabfälle: Korkschott, Korkmehl und Korkplatten
+
+B3060
+
+Abfälle aus der Agro- und Nahrungsmittelindustrie, sofern nicht infektiös:
+– Weintrub
+– getrocknete und sterilisierte pflanzliche Abfälle, Rückstände und
+Nebenerzeugnisse, auch Pellets oder Viehfutter, sofern nicht unter einer
+anderen Position aufgeführt oder enthalten
+– Degras: Rückstände aus der Verarbeitung von Fettstoffen oder
+tierischen oder pflanzlichen Wachsen
+– Abfälle aus Knochen und Hornteilen, unverarbeitet, entfettet, nur
+zubereitet, jedoch nicht zugeschnitten, mit Säure behandelt oder
+entgelatiniert
+– Fischabfälle
+– Kakaoschalen, Kakaohäutchen und anderer Kakaoabfall
+– Andere Abfälle aus der Agro- und Nahrungsmittelindustrie,
+ausgenommen Nebenerzeugnisse, die den für menschliche und tierische
+Ernährung geltenden nationalen bzw. internationalen Auflagen und
+Normen genügen
+
+52
+
+Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
+
+B3065
+
+Altspeisefette und –öle tierischen oder pflanzlichen Ursprungs
+(z. B. Frittieröle), die keine der in Anlage III festgelegten Eigenschaften
+aufweisen
+
+B3070
+
+Folgende Abfälle:
+– menschliche Haarabfälle
+– Strohabfälle
+– bei der Herstellung von Penicillin anfallendes und zur Tierfütterung
+bestimmtes, inaktiviertes Pilzmyzel
+
+B3080
+
+Bruch und Schnitzel von Gummiabfällen
+
+B3090
+
+Schnitzel und sonstige Abfälle von Leder oder Verbundleder,
+ausgenommen Lederschlamm, die sich zur Herstellung von Lederartikeln
+nicht eignen und keine Chrom(VI)-Verbindungen oder Biozide enthalten
+[siehe den diesbezüglichen Eintrag in Liste A (A3100)]
+
+B3100
+
+Lederstaub, -asche, -schlämme oder -mehl, die keine Chrom(VI)Verbindungen oder Biozide enthalten [siehe den diesbezüglichen Eintrag
+in Liste A (A3090)]
+
+B3110
+
+Abfälle aus der Pelzverarbeitung, die keine Chrom(VI)-Verbindungen,
+Biozide oder infektiöse Stoffe enthalten [siehe den diesbezüglichen Eintrag in Liste A (A 3110)]
+
+B3120
+
+Abfälle von Lebensmittelfarben
+
+B3130
+
+Abfälle von polymerisierten Ethern und nicht gefährlichen
+Monomerethern, die keine Peroxide bilden können
+
+B3140
+
+Altreifen, sofern sie nicht für ein in Anlage IV Abschnitt A festgelegtes
+Verfahren bestimmt sind
+
+B4
+
+Abfälle, die sowohl anorganische als auch organische Bestandteile
+enthalten können
+
+B4010
+
+Abfälle, die vorwiegend aus wasserverdünnbaren Dispersionsfarben,
+Tinten und ausgehärteten Lacken bestehen und die keine organischen
+Lösemittel, Schwermetalle oder Biozide in solchen Mengen enthalten,
+dass sie dadurch gefährlich werden [siehe den diesbezüglichen Eintrag in
+Liste A (A4070)]
+
+B4020
+
+Abfälle aus der Herstellung, Formulierung und Verwendung von Harzen,
+Latex, Weichmachern, Leimen/Klebstoffen, soweit sie nicht in Liste A
+aufgeführt sind und keine Lösungsmittel und andere Verunreinigungen in
+solchen Mengen enthalten, dass sie eine der in Anlage III festgelegten
+Eigenschaften aufweisen, beispielsweise wasserlösliche Produkte oder
+Klebstoffe auf der Grundlage von Casein-Stärke, Dextrin, Celluloseethern, Polyvinylalkoholen [siehe den diesbezüglichen Eintrag in Liste
+A (A3050)]
+
+B4030
+
+Gebrauchte Einwegphotoapparate mit nicht in Liste A enthaltenen
+Batterien
+
+53
+
+0.814.05
+
+Schutz des ökologischen Gleichgewichts
+
+Geltungsbereich am 19. September 200720
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -1904,191 +2989,173 @@ Chile*
 China
 Hongkonga
 Macaub
-Costa Rica
 Cook-Inseln
-Côte d’Ivoire
-Dänemark* c
+Costa Rica
+Côte d'Ivoire
+Dänemark*c
 Deutschland*
 Dominica
 Dominikanische Republik
-Dschibuti
 
 8. Januar
+1993 B
 29. Juni
-15. September
+1999 B
+15. September 1998 B
 23. Juli
+1999 B
 5. April
+1993 B
 7. Februar
-27. Juni
-1. Oktober
-1. Juni
-12. April
-5. Februar
-12. August
-15. Oktober
-1. April
-24. August
-10. Dezember
-1. November
-23. Mai
-4. Dezember
-26. August
-15. November
-16. März
-20. Mai
-1. Oktober
-16. Dezember
-16. Februar
-4. November
-6. Januar
-11. August
-17. Dezember
-6. Juni
-15. Dezember
-7. März
-29. Juni
-1. Dezember
-6. Februar
-21. April
-5. Mai
-10. Juli
-31. Mai
-
-38
-
-In-Kraft-Treten
-
-1993 B
-1999 B
-1998 B
-1999 B
-1993 B
 2003 B
+27. Juni
 1991
+1. Oktober
 1999 B
+1. Juni
 2001 B
+12. April
 2000 B
+5. Februar
 1992 B
+12. August
 1992 B
+15. Oktober
 1992
+1. April
 1993 B
+24. August
 1995 B
-1999 B
-1993
+10. Dezember 1999 B
+1. November 1993
+23. Mai
 1997 B
-1997 B
+4. Dezember 1997 B
+26. August
 2002 B
-1996
+15. November 1996
+16. März
 2001 B
+20. Mai
 1998 B
+1. Oktober
 1992 B
-2002 B
+16. Dezember 2002 B
+16. Februar
 1996 B
-1999 B
+4. November 1999 B
+6. Januar
 1997 B
+11. August
 1992
-1991
+17. Dezember 1991
+6. Juni
 1997
-1999
-1995 B
+15. Dezember 1999
+29. Juni
 2004 B
-1994 B
+7. März
+1995 B
+1. Dezember 1994 B
+6. Februar
 1994
+21. April
 1995
+5. Mai
 1998 B
+10. Juli
 2000 B
-2002 B
 
 8. April
-27. September
-14. Dezember
+1993
+27. September 1999
+14. Dezember 1998
 21. Oktober
+1999
 4. Juli
+1993
 8. Mai
+2003
 5. Mai
-30. Dezember
+1992
+30. Dezember 1999
 30. August
+2001
 11. Juli
+2000
 5. Mai
-10. November
+1992
+10. November 1992
 13. Januar
+1993
 30. Juni
-22. November
+1993
+22. November 1995
 9. März
+2000
 30. Januar
+1994
 21. August
+1997
 4. März
-24. November
+1998
+24. November 2002
 13. Februar
+1997
 14. Juni
+2001
 18. August
-30. Dezember
+1998
+30. Dezember 1992
 16. März
+2003
 16. Mai
-2. Februar
-6. April
-9. November
-5. Mai
-1. Juli
-20. Dezember
-5. Juni
-27. September
-1. März
-7. Mai
-20. Juli
-3. August
-8. Oktober
-29. August
-
-1993
-1999
-1998
-1999
-1993
-2003
-1992
-1999
-2001
-2000
-1992
-1992
-1993
-1993
-1995
-2000
-1994
-1997
-1998
-2002
-1997
-2001
-1998
-1992
-2003
 1996
+2. Februar
 2000
+6. April
 1997
+9. November 1992
+5. Mai
 1992
-1992
+1. Juli
 1997
-1999
+20. Dezember 1999
+27. September 2004
+5. Juni
 1995
-2004
+1. März
 1995
+7. Mai
 1994
+20. Juli
 1995
+3. August
 1998
+8. Oktober
 2000
-2002
+
+20
+
+54
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Dschibuti
 Ecuador*
 El Salvador
 Eritrea
@@ -2128,184 +3195,169 @@ Kirgisistan
 Kiribati
 Kolumbien*
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 
+31. Mai
+2002 B
 23. Februar
-13. Dezember
-10. März
-21. Juli
-
 1993
-1991
+13. Dezember 1991
+10. März
 2005 B
+21. Juli
 1992 B
 
-7. Februar
-19. November
-7. Januar
-15. Dezember
-20. Mai
-30. Mai
-4. August
-15. Mai
-26. April
-9. Februar
-4. April
-27. Dezember
-24. Juni
-20. September
-5. Januar
-7. Februar
-28. Juni
-14. Dezember
-7. Februar
-23. Januar
-17. September
-21. Februar
-22. Juni
-2. März
-9. Februar
-28. August
-2. Juli
-3. Juni
-9. August
-1. Juni
-13. August
-7. September
-31. Dezember
-31. Oktober
-6. Oktober
-28. Februar
-9. Mai
-
-1994
-8. Mai
-1991
-5. Mai
-19911991 5. Mai
-1997 B
-15. März
-1999 B
-18. August
-2003 B
-28. August
-1994
-2. November
-1995
-13. August
-1995 B
-25. Juli
-2005 B
-10. Mai
-2001 B
-3. Juli
-1995 B
-26. März
-1992
-22. September
-1993 B
-19. Dezember
-1993 B
-5. April
-1994
-8. Mai
-1995 B
-26. September
-1994
-14. März
-1994
-8. Mai
-2003 B
-23. April
-1993 B
-16. Dezember
-1996 B
-21. Mai
-1989
-5. Mai
-2001 B
-31. Mai
-2001 B
-10. Mai
-1992
-26. November
-1999 B
-30. September
-2003 B
-1. September
-1995 B
-7. November
-2000 B
-30. August
-1996 B
-11. November
-2000 B
-6. Dezember
-1996
-31. März
-1994 B
-29. Januar
-1994 B
-4. Januar
-1994 B
-29. Mai
-1994 B
-7. August
-
-0.814.05
-
-In-Kraft-Treten
-
+29. August
 24. Mai
 5. Mai
 8. Juni
 19. Oktober
 
-1993
-1992
-2005
-1992
+7. Februar
 1994
+19. November 1991
+7. Januar
+1991
+15. Dezember 1997 B
+20. Mai
+1999 B
+30. Mai
+2003 B
+4. August
+1994
+15. Mai
+1995
+26. April
+1995 B
+9. Februar
+2005 B
+4. April
+2001 B
+27. Dezember 1995 B
+24. Juni
 1992
+20. September 1993 B
+5. Januar
+1993 B
+7. Februar
+1994
+28. Juni
+1995 B
+14. Dezember 1994
+7. Februar
+1994
+23. Januar
+2003 B
+17. September 1993 B
+21. Februar
+1996 B
+22. Juni
+1989
+2. März
+2001 B
+9. Februar
+2001 B
+28. August
 1992
+2. Juli
+1999 B
+3. Juni
+2003 B
+9. August
+1995 B
+1. Juni
+2000 B
+13. August
+1996 B
+7. September 2000 B
+31. Dezember 1996
+31. Oktober
+1994 B
+20. April
+2007 B
+6. Oktober
+1994 B
+28. Februar
+1994 B
+9. Mai
+1994 B
+
+8. Mai
+1994
+5. Mai
+1992
+5. Mai
+1992
+15. März
 1998
+18. August
 1999
+28. August
 2003
-1994
+2. November 1994
+13. August
 1995
+25. Juli
 1995
+10. Mai
 2005
+3. Juli
 2001
+26. März
 1996
-1992
+22. September 1992
+19. Dezember 1993
+5. April
 1993
-1993
+8. Mai
 1994
+26. September 1995
+14. März
 1995
-1995
+8. Mai
 1994
+23. April
 2003
-1993
+16. Dezember 1993
+21. Mai
 1996
+5. Mai
 1992
+31. Mai
 2001
+10. Mai
 2001
-1992
-1999
-2003
-1995
+26. November 1992
+30. September 1999
+1. September 2003
+7. November 1995
+30. August
 2000
-1996
-2000
+11. November 1996
+6. Dezember 2000
+31. März
 1997
+29. Januar
 1995
+19. Juli
+2007
+4. Januar
 1995
+29. Mai
 1994
+7. August
 1994
 
-39
+2002
+1993
+1992
+2005
+1992
+
+55
 
 0.814.05
 
@@ -2315,7 +3367,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Kuba*
 Kuwait
@@ -2343,6 +3398,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nauru
@@ -2359,408 +3415,378 @@ Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
+Peru
 
 3. Oktober
+1994 B
 11. Oktober
+1993
 31. Mai
+2000 B
 14. April
-21. Dezember
-22. September
+1992 B
+21. Dezember 1994
+22. September 2004 B
 12. Juli
-27. Januar
-22. April
-7. Februar
-2. Juni
-21. April
-8. Oktober
-28. April
-5. Dezember
-19. Juni
-28. Dezember
-27. Januar
-16. August
-24. November
-16. Juli
-22. Februar
-6. September
-2. Juli
-31. August
-15. April
-13. März
-15. Mai
-12. November
-15. Oktober
-20. Dezember
-3. Juni
-16. April
-17. Juni
-13. März
-2. Juli
-8. Februar
-12. Januar
-26. Juli
-22. Februar
-1. September
-28. September
-
-40
-
-In-Kraft-Treten
-
-1994 B
-1993
-2000 B
-1992 B
-1994
-2004 B
 2001 B
+27. Januar
 1992
+22. April
 1999 B
+7. Februar
 1994
+2. Juni
 1999 B
+21. April
 1994 B
+8. Oktober
 1993 B
+28. April
 1992 B
+5. Dezember 2000 B
+19. Juni
 2000 B
-2000 B
-1995 B
+28. Dezember 1995 B
+27. Januar
 2003 B
+16. August
 1996 B
-1992 B
+24. November 1992 B
+16. Juli
 1997 B
+22. Februar
 1991
-1995 B
+6. September 1995 B
+2. Juli
 1998 B
+31. August
 1992 B
+15. April
 1997 B
+23. Oktober
+2006 N
+13. März
 1997 B
+15. Mai
 1995 B
-2001 B
+12. November 2001 B
+15. Oktober
 1996 B
-1994
+20. Dezember 1994
+3. Juni
 1997 B
+16. April
 1993
+17. Juni
 1998 B
+13. März
 1991
+2. Juli
 1990
+8. Februar
 1995 B
+12. Januar
 1993
+26. Juli
 1994 B
+22. Februar
 1991
-1995 B
-1995 B
+1. September 1995 B
+28. September 1995 B
+23. November 1993 B
 
 1. Januar
+1995
 9. Januar
+1994
 29. August
+2000
 13. Juli
+1992
 21. März
-21. Dezember
+1995
+21. Dezember 2004
 10. Oktober
+2001
 5. Mai
+1992
 21. Juli
+1999
 8. Mai
+1994
 31. August
+1999
 20. Juli
+1994
 6. Januar
+1994
 27. Juli
+1992
 5. März
-17. September
+2001
+17. September 2000
 27. März
+1996
 27. April
-14. November
-22. Februar
-14. Oktober
-5. Mai
-5. Dezember
-30. September
-29. November
-14. Juli
-11. Juni
-13. August
-10. Februar
-13. Januar
-20. März
-1. September
-15. Juli
-15. September
-5. Mai
-5. Mai
-9. Mai
-12. April
-24. Oktober
-5. Mai
-30. November
-27. Dezember
-
-1995
-1994
-2000
-1992
-1995
-2004
-2001
-1992
-1999
-1994
-1999
-1994
-1994
-1992
-2001
-2000
-1996
 2003
-1996
+14. November 1996
+22. Februar
 1993
+14. Oktober
 1997
+5. Mai
 1992
-1995
-1998
-1992
+5. Dezember 1995
+30. September 1998
+29. November 1992
+14. Juli
 1997
+3. Juni
+2006
+11. Juni
 1997
+13. August
 1995
+10. Februar
 2002
+13. Januar
 1997
+20. März
 1995
-1997
+1. September 1997
+15. Juli
 1993
-1998
+15. September 1998
+5. Mai
 1992
+5. Mai
 1992
+9. Mai
 1995
+12. April
 1993
+24. Oktober
 1994
+5. Mai
 1992
-1995
-1995
+30. November 1995
+27. Dezember 1995
+21. Februar
+1994
+
+56
 
 Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
+
+0.814.05
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Peru
-23. November
+Inkrafttreten
+
 Philippinen
-21. Oktober
 Polen*
-20. März
 Portugal
-26. Januar
 Ruanda
-7. Januar
 Rumänien*
-27. Februar
 Russland*
-31. Januar
 Sambia
-15. November
 Samoa
-22. März
 Saudi-Arabien
-7. März
 Schweden
-2. August
 Schweiz
-31. Januar
 Senegal
-10. November
-Serbien und Montenegro
-18. April
+Serbien
 Seychellen
-11. Mai
 Singapur*
-2. Januar
 Slowakei
-28. Mai
 Slowenien
-7. Oktober
 Spanien*
-7. Februar
 Sri Lanka
-28. August
 St. Kitts und Nevis*
-7. September
 St. Lucia
-9. Dezember
-St. Vincent und die Grenadinen 2. Dezember
+St. Vincent und die Grenadinen
 Südafrika
-5. Mai
+Sudan
 Swasiland
-8. August
 Syrien
-22. Januar
 Tansania
-7. April
 Thailand
-24. November
 Togo
-2. Juli
 Trinidad und Tobago
-18. Februar
 Tschad
-10. März
 Tschechische Republik
-30. September
 Tunesien
-11. Oktober
 Türkei
-22. Juni
 Turkmenistan
-25. September
 Uganda
-11. März
 Ukraine
-8. Oktober
 Ungarn
-21. Mai
 Uruguay*
-20. Dezember
 Usbekistan
-7. Februar
 Venezuela*
-3. März
-Vereinigte Arabische Emirate 17. November
+Vereinigte Arabische Emirate
 
-0.814.05
-
-In-Kraft-Treten
-
-1993 B
+21. Oktober
 1993
+20. März
 1992
+26. Januar
 1994
+7. Januar
 2004 B
+27. Februar
 1991 B
+31. Januar
 1995
-1994 B
+15. November 1994 B
+22. März
 2002 B
+7. März
 1990
+2. August
 1991
+31. Januar
 1990
-1992 B
+10. November 1992 B
+18. April
 2000 B
+11. Mai
 1993 B
+2. Januar
 1996 B
+28. Mai
 1993 N
+7. Oktober
 1993 B
+7. Februar
 1994
+28. August
 1992 B
+7. September 1994 B
+9. Dezember 1993 B
+2. Dezember 1996 B
+5. Mai
 1994 B
-1993 B
-1996 B
-1994 B
-2005 B
-1992
-1993 B
-1997
-2004 B
-1994 B
-2004 B
-1993 N
-1995 B
-1994
-1996 B
-1999 B
-1999 B
-1990
-1991
-1996 B
-1998
-1992
-
-21. Februar
-19. Januar
-18. Juni
-26. April
-6. April
-5. Mai
-1. Mai
-13. Februar
-20. Juni
-5. Mai
-5. Mai
-5. Mai
-8. Februar
-17. Juli
-9. August
-1. April
-1. Januar
-5. Januar
-8. Mai
-26. November
-5. Dezember
-9. März
-2. März
-3. August
-6. November
-5. Mai
-6. Juli
-22. Februar
-30. September
-19. Mai
-8. Juni
-1. Januar
 9. Januar
-20. September
-24. Dezember
-9. Juni
-6. Januar
-5. Mai
-5. Mai
-7. Mai
-1. Juni
-15. Februar
+2006 B
+8. August
+2005 B
+22. Januar
+1992
+7. April
+1993 B
+24. November 1997
+2. Juli
+2004 B
+18. Februar
+1994 B
+10. März
+2004 B
+30. September 1993 N
+11. Oktober
+1995 B
+22. Juni
+1994
+25. September 1996 B
+11. März
+1999 B
+8. Oktober
+1999 B
+21. Mai
+1990
+20. Dezember 1991
+7. Februar
+1996 B
+3. März
+1998
+17. November 1992
 
+19. Januar
 1994
-1994
+18. Juni
 1992
+26. April
 1994
+6. April
 2004
+5. Mai
 1992
+1. Mai
 1995
+13. Februar
 1995
+20. Juni
 2002
+5. Mai
 1992
+5. Mai
 1992
+5. Mai
 1992
+8. Februar
 1993
+17. Juli
 2000
+9. August
 1993
+1. April
 1996
+1. Januar
 1993
+5. Januar
 1994
+8. Mai
 1994
-1992
+26. November 1992
+5. Dezember 1994
+9. März
 1994
-1994
+2. März
 1997
+3. August
 1994
-2005
+9. April
+2006
+6. November 2005
+5. Mai
 1992
+6. Juli
 1993
+22. Februar
 1998
-2004
+30. September 2004
+19. Mai
 1994
+8. Juni
 2004
+1. Januar
 1993
+9. Januar
 1996
-1994
-1996
+20. September 1994
+24. Dezember 1996
+9. Juni
 1999
+6. Januar
 2000
+5. Mai
 1992
+5. Mai
 1992
+7. Mai
 1996
+1. Juni
 1998
+15. Februar
 1993
 
-41
+57
 
 0.814.05
 
@@ -2770,46 +3796,48 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Vereinigtes Königreich*
-Britisches AntarktisTerritorium
+Akrotiri und Dhekelia
+Britisches Antarktis-Territorium
 Guernsey
 Insel Man
+Jersey
 Vietnam
+Zentralafrikanische Republik
 Zypern
 
 7. Februar
-
 1994
-
-8. Mai
-
-1994
-
+6. September 2006
 7. Februar
-27. November
-12. Dezember
-13. März
-17. September
-
 1994
-2002
-2001
+27. November 2002
+12. Dezember 2001
+14. September 2007
+13. März
 1995 B
-1992
+24. Februar
+2006 B
+17. September 1992
 
 8. Mai
-27. November
-12. Dezember
-11. Juni
-16. Dezember
-
 1994
-2002
-2001
+6. September 2006
+8. Mai
+1994
+27. November 2002
+12. Dezember 2001
+14. September 2007
+11. Juni
 1995
-1992
+25. Mai
+2006
+16. Dezember 1992
 
 *
 **
@@ -2822,9 +3850,7 @@ c
 d
 e
 
-42
-
-In-Kraft-Treten
+58
 
 Vorbehalte und Erklärungen.
 Einwendungen.
