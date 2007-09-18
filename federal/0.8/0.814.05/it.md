@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2005-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20050921/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20050921-it-pdf-a.pdf"
+version: "2007-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20070919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20070919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 15 novembre 2005)
+(Stato 19 settembre 2007)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -98,7 +98,7 @@ altri rifiuti,
 2
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -189,7 +189,7 @@ una zona non sottoposta alla giurisdizione nazionale di alcuno Stato;
 4
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -303,7 +303,7 @@ pericolosi e di altri rifiuti siano comunicate agli Stati interessati, conformem
 salute umana e per l’ambiente dei suddetti movimenti;
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -408,7 +408,7 @@ dalla data in cui il cambiamento è stato deciso.
 8
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Art. 6
 
@@ -445,7 +445,7 @@ conferma scritta dello Stato di transito. Tuttavia, se in qualsiasi momento una 
 decide di non chiedere un consenso preventivo scritto, sia in generale sia in condizioni particolari, per quanto concerne i movimenti oltre frontiera di rifiuti pericolosi
 o di altri rifiuti, oppure se modifica le sue prescrizioni in merito, essa informa
 immediatamente le altre Parti della sua decisione conformemente alle disposizioni
-dell’articolo l3. In quest’ultimo caso, se lo Stato d’esportazione non riceve alcuna
+dell’articolo 13. In quest’ultimo caso, se lo Stato d’esportazione non riceve alcuna
 risposta entro il termine di 60 giorni a contare dalla ricezione della notifica fatta
 dallo Stato di transito, può permettere che l’esportazione in questione avvenga
 attraverso lo Stato di transito.
@@ -509,7 +509,7 @@ rifiuti provenienti da una Parte attraverso uno o più Stati che non sono Parte.
 10
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Art. 8
 
@@ -627,7 +627,7 @@ e d) del paragrafo 2 dell’articolo 4.
 4. Conto tenuto delle necessità dei Paesi in via di sviluppo, si incoraggia la cooperazione fra le Parti e le competenti organizzazioni internazionali in vista di promuo12
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -756,7 +756,7 @@ movimento l’ha richiesto.
 14
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Art. 14
 
@@ -877,7 +877,7 @@ informazioni su:
 – le competenze tecniche e scientifiche disponibili;
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 –
 –
@@ -979,7 +979,7 @@ scientifiche, tecniche e amministrative.
 18
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1084,7 +1084,7 @@ Parti.
 20
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Art. 23
 
@@ -1168,11 +1168,11 @@ Fatta a Basilea, il 22 marzo millenovecentoottantanove.
 22
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
-Allegato I
+Allegato I2
 
 Categorie di rifiuti da controllare
 Flusso di rifiuti
@@ -1194,6 +1194,8 @@ Y15
 Y16
 Y17
 Y18
+
+2
 
 Rifiuti clinici provenienti dalle cure mediche dispensate negli ospedali,
 centri medici e cliniche
@@ -1225,6 +1227,9 @@ di prodotti e materiali fotografici
 Rifiuti provenienti dal trattamento della superficie di metalli
 e materie plastiche
 Residui provenienti da operazioni di eliminazione dei rifiuti industriali
+
+Aggiornato dalla Dec. IV/9 del 27 feb. 1998, in vigore per la Svizzera dal 6 nov. 1998
+(RU 2007 197).
 
 23
 
@@ -1292,8 +1297,34 @@ Tutti i prodotti della famiglia delle dibenzoparadiossine policlorate
 Composti organoalogenati diversi da quelli che figurano nel presente
 allegato (p. es. Y39, Y41, Y42, Y43, Y44).
 
+a)
+
+Per facilitare l’applicazione della Convenzione e fatti salvi i capoversi b), c)
+e d), i rifiuti elencati nell’allegato VIII sono considerati come pericolosi ai
+sensi del capoverso a) dell’articolo 1 paragrafo 1 della Convenzione, e i
+rifiuti elencati nell’allegato IX non figurano nel capoverso a) dell’articolo 1
+paragrafo 1 della Convenzione.
+
+b)
+
+L’iscrizione di un rifiuto nell’allegato VIII non esclude che in alcuni casi si
+ricorra all’allegato III per dimostrare che un rifiuto non è pericoloso ai sensi
+del capoverso a) dell’articolo 1 paragrafo 1 della Convenzione.
+
+c)
+
+L’iscrizione di un rifiuto nell’allegato IX non esclude che in certi casi si
+consideri quest’ultimo come pericoloso ai sensi del capoverso a)
+dell’articolo 1 paragrafo 1 della Convenzione, se il rifiuto in questione contiene una materia figurante nell’allegato I in quantità sufficiente per presentare una caratteristica di pericolo giusta l’allegato III.
+
+d)
+
+Gli allegati VIII e IX non incidono sull’applicazione del capoverso a)
+dell’articolo 1 paragrafo 1 della Convenzione, ai fini della caratterizzazione
+dei rifiuti.
+
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1386,7 +1417,7 @@ infiammabili in quantità pericolosa.
 26
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1514,7 +1545,7 @@ se esse presentano una o più proprietà fra quelle elencate nel presente allega
 28
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1618,7 +1649,7 @@ Raccolta delle sostanze in vista di sottoporle a una delle operazioni
 elencate nella sezione B
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1715,7 +1746,7 @@ stimata sia le quantità stimate per ogni trasporto.
 Nella misura in cui tale informazione è necessaria ai fini di valutare i rischi e di determinare l’opportunità dell’operazione di eliminazione proposta.
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1815,7 +1846,7 @@ regole di procedura.
 34
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 0.814.05
 
@@ -1854,13 +1885,1100 @@ altro tribunale arbitrale istituito allo scopo nello stesso modo del primo.
 
 Protezione dell'equilibrio ecologico
 
-Campo d'applicazione il 21 settembre 2005
+Allegato VIII3
+
+Elenco A
+I rifiuti che figurano nel presente allegato sono considerati rifiuti pericolosi conformemente al capoverso a) paragrafo 1 dell’articolo 1 della Convenzione, e l’iscrizione di un rifiuto nel presente allegato non esclude il ricorso all’allegato III per
+dimostrare che detto rifiuto non è pericoloso.
+A1
+
+Metalli e rifiuti contenenti metalli
+
+A1010
+
+Rifiuti di metallo e rifiuti che consistono di leghe di uno dei seguenti
+elementi:
+– Antimonio
+– Arsenico
+– Berillio
+– Cadmio
+– Piombo
+– Mercurio
+– Selenio
+– Tellurio
+– Tallio
+
+A1020
+
+Rifiuti che hanno come componenti o agenti inquinanti – esclusi i rifiuti di
+metallo in forma massiccia – uno dei seguenti elementi:
+– Antimonio; composti di antimonio
+– Berillio; composti di berillio
+– Cadmio; composti di cadmio
+– Piombo; composti di piombo
+– Selenio; composti di selenio
+– Tellurio; composti di tellurio
+
+A1030
+
+Rifiuti che hanno come componenti o agenti inquinanti uno dei seguenti
+elementi:
+– Arsenico; composti di arsenico
+– Mercurio; composti di mercurio
+– Tallio; composti di tallio
+
+A1040
+
+Rifiuti che hanno come componenti uno dei seguenti elementi:
+– Metalli carbonilici
+– Composti esavalenti di cromo
+
+A1050
+
+Fanghi da galvanizzazione
+
+A1060
+
+Rifiuti fluidi prodotti dal decapaggio dei metalli
+
+A1070
+
+Residui di lisciviazione prodotti dal trattamento dello zinco, polveri e
+fanghi quali iarosite, ematite, ecc.
+
+esclusi quelli specificatamente inclusi nell’elenco B.
+
+3
+
+36
+
+Introdotto dalla Dec. VI/35, in vigore dal 20 nov. 2003 (RU 2007 197).
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+A1080
+
+Rifiuti dei residui di zinco non riportati nell’elenco B, contenenti piombo
+e cadmio in concentrazioni sufficienti da acquisire le caratteristiche di cui
+all’allegato III
+
+A1090
+
+Ceneri prodotte dall’incenerimento di cavi isolati di rame
+
+A1100
+
+Polveri e residui prodotti dai sistemi di depurazione a gas delle fonderie di
+rame
+
+A1110
+
+Soluzioni elettrolitiche esauste derivanti da processi di elettroraffinazione
+ed estrazione per via elettrolitica del rame
+
+A1120
+
+Fanghi, esclusi quelli anodici, prodotti dai sistemi di purificazione elettrolitica in processi di elettroraffinazione ed estrazione per via elettrolitica
+del rame
+
+A1130
+
+Reattivi d’attacco chimico esausti contenenti rame disciolto
+
+A1140
+
+Rifiuti di catalizzatori di cloruro di rame e cianuro di rame
+
+A1150
+
+Ceneri di metalli preziosi prodotte dall’incenerimento di circuiti stampati
+non inclusi nell’elenco B4
+
+A1160
+
+Batterie piombo/acido in pezzi o rottami
+
+A1170
+
+Batterie non assortite, esclusi i miscugli di batterie inclusi soltanto
+nell’elenco B. Batterie non incluse nell’elenco B che contengono sostanze
+di cui all’allegato 1 in quantità tale da renderle pericolose
+
+A1180
+
+Rifiuti di dispositivi elettrici o elettronici o rottami5 che contengono
+elementi quali accumulatori ed altre batterie incluse nell’elenco A,
+commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi e condensatori di PCB, o contaminati da elementi riportati
+nell’allegato I (ad esempio cadmio, mercurio, piombo, difenile
+policlorato) in misura tale da acquisire una delle caratteristiche di cui
+all’allegato III (cfr. la voce corrispondente nell’elenco B [B1110])6
+
+A1190
+
+Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante
+materia plastica o contaminati con catrame, PCB7, piombo, cadmio, altre
+componenti di cui all’Allegato I in concentrazioni sufficienti da acquisire
+le caratteristiche di cui all’Allegato III.
+
+A2
+
+Rifiuti contenenti prevalentemente composti inorganici, che possono a
+loro volta contenere metalli e composti organici
+
+A2010
+
+Vetri di tubi a raggi catodici e altri vetri radioattivi
+
+A2020
+
+Rifiuti di composti inorganici di fluoro in forma di liquami o di fanghi,
+esclusi quelli inseriti nell’elenco B
+
+4
+5
+6
+7
+
+Si noti che la voce corrispondente nell’elenco B (1160) non specifica eccezioni.
+Questa voce non include rottami di assemblaggi provenienti dalle centrali elettriche.
+I PCB presentano un livello di concentrazione pari o superiore a 50 mg/kg.
+Concentrazioni di PCB uguali o superiori a 50 mg/kg.
+
+37
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+A2030
+
+Rifiuti di catalizzatori, esclusi quelli inseriti nell’elenco B
+
+A2040
+
+Gesso proveniente da processi dell’industria chimica, quando contiene
+componenti elencati nell’allegato I in concentrazioni sufficienti da
+presentare le caratteristiche di rischio di cui all’allegato III (cfr. la voce
+corrispondente nell’elenco B [B2080])
+
+A2050
+
+Rifiuti di amianto (polveri e fibre)
+
+A2060
+
+Ceneri volanti delle centrali elettriche a carbone, contenenti sostanze di
+cui all’allegato I in concentrazioni sufficienti da presentare le
+caratteristiche di cui all’allegato III (cfr. la voce corrispondente
+nell’elenco B [B2050])
+
+A3
+
+Rifiuti che contengono prevalentemente composti organici, che a loro
+volta possono contenere metalli e materiali inorganici
+
+A3010
+
+Rifiuti della produzione o lavorazione di petrolio coke e bitume
+
+A3020
+
+Rifiuti di oli minerali non più idonei alla loro funzione originaria
+
+A3030
+
+Rifiuti che contengono, consistono di o sono contaminati da fanghi con
+additivi antidetonanti al piombo
+
+A3040
+
+Rifiuti di fluidi termici (per trasferimento di calore)
+
+A3050
+
+Rifiuti derivanti dalla produzione, preparazione e uso di resine, latex,
+plastificanti, colle/adesivi, esclusi quelli inseriti nell’elenco B (cfr. la voce
+corrispondente nell’elenco B [B4020])
+
+A3060
+
+Rifiuti di nitrocellulosa
+
+A3070
+
+Rifiuti di fenoli, composti fenolici, compresi i clorofenoli, in forma
+liquida o di fanghi
+
+A3080
+
+Rifiuti di eteri, ad esclusione di quelli inseriti nell’elenco B
+
+A3090
+
+Rifiuti di polveri, ceneri, fanghi e farine di cuoio, quando contengono
+composti esavalenti di cromo o biocidi (cfr. la voce corrispondente
+nell’elenco B [B3100])
+
+A3100
+
+Trucioli ed altri rifiuti di cuoio o di composizione di cuoio non adatti alla
+manifattura di articoli di cuoio che contengono composti esavalenti di
+cromo o biocidi (cfr. la voce corrispondente nell’elenco B [B3090])
+
+A3110
+
+Rifiuti della slanatura che contengono composti esavalenti di cromo,
+biocidi o sostanze infettive (cfr. la voce corrispondente nell’elenco B
+[B3110])
+
+A3120
+
+Fluff – frammenti leggeri derivanti dalla frantumazione
+
+A3130
+
+Rifiuti di composti organici del fosforo
+
+A3140
+
+Rifiuti di solventi organici non alogenati, esclusi quelli inseriti
+nell’elenco B
+
+A3150
+
+Rifiuti di solventi organici alogenati
+
+38
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+A3160
+
+Residui alogenati e non alogenati della distillazione non acquosa
+proveniente da operazioni di recupero di solventi organici
+
+A3170
+
+Rifiuti della produzione di idrocarburi alifatici alogenati (quali clorometani, dicloroetano, cloruro di vinile, cloruro di vinilidene, cloruro di
+allile e epicloridrina)
+
+A3180
+
+Rifiuti, sostanze e articoli contenenti, consistenti di o contaminati da:
+policlorodifenili (PCB), policlorotrifenili (PCT), policlorato naftalene
+PCN) o polibromodifenili (PBB), o qualsiasi altro polibrominato analogo
+a questi composti, con una concentrazione pari o superiore a 50 mg/kg8
+
+A3190
+
+Rifiuti di residui catramosi (esclusi i cementi asfaltici) provenienti dai
+trattamenti di raffinazione, distillazione o pirolisi di materiali organici
+
+A3200
+
+Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e
+manutenzione di strade contenenti catrame (cfr. la voce corrispondente
+nell’elenco B [B2130])
+
+A4
+
+Rifiuti che possono contenere composti sia organici che inorganici
+
+A4010
+
+Rifiuti derivanti da produzione, preparazione e utilizzo di prodotti farmaceutici ad esclusione di quelli riportati nell’elenco B
+
+A4020
+
+Rifiuti clinici o analoghi; ovvero rifiuti che derivano da attività sanitarie,
+di assistenza, odontoiatriche, veterinarie o simili, e rifiuti prodotti negli
+ospedali o in altre strutture durante le visite o il trattamento di pazienti, o
+nell’ambito di progetti di ricerca
+
+A4030
+
+Rifiuti derivanti della produzione, formulazione e utilizzazione di biocidi
+e fitofarmaci, compresi i rifiuti di antiparassitari e diserbanti che non sono
+conformi alle specificazioni, scaduti9 o non più idonei alla loro funzione
+originaria
+
+A4040
+
+Rifiuti provenienti dalla manifattura, formulazione e uso di sostanze
+chimiche per la conservazione del legno10
+
+A4050
+
+Rifiuti che contengono, consistono di o sono contaminati da:
+– cianuri inorganici, eccetto i residui di metalli preziosi in forma solida
+contenenti tracce di cianuri inorganici
+– cianuri organici
+
+A4060
+
+Rifiuti di miscele ed emulsioni oli/acqua o idrocarburi/acqua
+
+A4070
+
+Rifiuti derivanti dalla produzione, preparazione e uso di inchiostri, tinte,
+pigmenti, pitture, lacche e vernici, esclusi quelli riportati nell’elenco B
+(cfr. la voce corrispondente nell’elenco B [B4010])
+
+8
+
+9
+10
+
+Il livello di 50 mg/kg è considerato, a livello internazionale, come un indicatore pratico
+per tutti i rifiuti. Tuttavia, molti Paesi hanno fissato livelli normativi inferiori per
+determinati tipi di rifiuti (ad esempio 20 mg/kg).
+«Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
+Questa voce non include il legno trattato con prodotti chimici di conservazione.
+
+39
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+A4080
+
+Rifiuti di natura esplosiva (esclusi quelli riportati nell’elenco B)
+
+A4090
+
+Rifiuti di soluzioni acide e basiche, ad esclusione di quelle riportate alla
+corrispondente voce nell’elenco B (cfr. la voce corrispondente nell’elenco
+B [B2120])
+
+A4100
+
+Rifiuti provenienti dai dispositivi di controllo dell’inquinamento
+industriale per l’abbattimento di inquinanti negli effluenti gassosi,
+ad eccezione di quelli riportati nell’elenco B
+
+A4110
+
+Rifiuti che contengono, consistono di o sono contaminati da:
+– qualsiasi prodotto della famiglia dei policloro dibenzofurani
+– qualsiasi prodotto della famiglia delle policloro dibenzodiossine
+
+A4120
+
+Rifiuti che contengono, consistono o sono contaminati da perossidi
+
+A4130
+
+Rifiuti di contenitori e imballaggi contenenti sostanze di cui all’allegato I
+in concentrazioni sufficienti da presentare le caratteristiche di rischio di
+cui all’allegato III
+
+A4140
+
+Rifiuti che consistono di o che contengono sostanze chimiche che non
+corrispondono alle specificazioni o scadute11 corrispondenti alle categorie
+riportate nell’allegato I e aventi le caratteristiche di rischio di cui
+all’allegato III
+
+A4150
+
+Rifiuti di sostanze chimiche che risultano da attività di ricerca e di
+sviluppo o di insegnamento non identificate e/o nuove e di cui non sono
+noti gli effetti sulla salute dell’uomo e/o sull’ambiente
+
+A4160
+
+Carbone attivo esausto non riportato nell’elenco B (cfr. la voce
+corrispondente nell’elenco B [B2060])
+
+11
+
+40
+
+«Scaduti» significa non utilizzati nel periodo raccomandato dal produttore.
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+Allegato IX12
+
+Elenco B
+I rifiuti che figurano nel presente allegato non sono contemplati dal capoverso a) del
+paragrafo 1 dell’articolo 1 della Convenzione, a meno che non contengano sostanze
+dell’allegato I in concentrazioni tali da presentare caratteristiche di rischio figuranti
+nell’allegato III.
+B1
+
+Rifiuti di metalli o contenenti metalli
+
+B1010
+
+Rifiuti di metalli e loro leghe sotto forma metallica, non dispersibile:
+– Metalli preziosi (oro, argento, gruppo del platino, escluso il mercurio)
+– Rottami di ferro e acciaio
+– Rottami di rame
+– Rottami di cromo
+– Rottami di nichel
+– Rottami di alluminio
+– Rottami di zinco
+– Rottami di stagno
+– Rottami di tungsteno
+– Rottami di molibdeno
+– Rottami di tantalio
+– Rottami di magnesio
+– Rottami di cobalto
+– Rottami di bismuto
+– Rottami di titanio
+– Rottami di zirconio
+– Rottami di manganese
+– Rottami di germanio
+– Rottami di vanadio
+– Rottami di afnio, indio, niobio, renio e gallio
+– Rottami di torio
+– Rottami delle terre rare
+
+B1020
+
+Rottami puliti e non contaminati dei metalli seguenti, in forma finita
+(lamierino, lamiera, travi, barrette, ecc.):
+– Antimonio
+– Berillio
+– Cadmio
+– Piombo (batterie piombo/acido escluse)
+– Selenio
+– Tellurio
+
+B1030
+
+Metalli refrattari contenenti residui
+
+12
+
+Introdotto dalla Dec. VII/19, in vigore dall’8 ott. 2005 (RU 2007 197).
+
+41
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+B1031
+
+Rifiuti di metalli e rifiuti costituiti da leghe di uno o più dei metalli
+seguenti: molibdeno, tungsteno, titanio, tantalio, niobio, renio sotto forma
+metallica non dispersibile (polvere di metallo), eccettuati i rifiuti di cui
+alla voce dell’elenco A [A1050] fanghi da galvanizzazione.
+
+B1040
+
+Rottami provenienti da centrali elettriche non contaminati da oli
+lubrificanti, PCB o PCT in misura tale da renderli pericolosi
+
+B1050
+
+Miscele di metalli non ferrosi, rottami in frazioni pesanti, non contenenti
+materiali di cui all’allegato I in concentrazioni sufficienti da acquisire le
+caratteristiche di cui all’allegato III13
+
+B1060
+
+Rifiuti di selenio e tellurio in forma elementare metallica, polvere
+compresa
+
+B1070
+
+Rifiuti di rame e leghe di rame in forma dispersibile, a meno che non
+contengano componenti di cui all’allegato I in misura tale da presentare le
+caratteristiche di cui all’allegato III
+
+B1080
+
+Ceneri e residui di zinco compresi i residui di leghe di zinco in forma
+dispersibile, a meno che non contengano componenti di cui all’allegato I
+in concentrazione tale da acquisire le caratteristiche di rischio H4.314 di
+cui all’allegato III
+
+B1090
+
+Rifiuti di batterie conformi a determinate specificazioni, escluse quelle
+contenenti piombo, cadmio o mercurio
+
+B1100
+
+Rifiuti contenenti metalli derivati dalla fonderia, fusione e raffinazione di
+metalli:
+– Zinco commerciale solido
+– Schiumature e scorie di zinco:
+– Scorie di superficie derivanti dalla galvanizzazione delle lastre di
+zinco (> 90 % Zn)
+– Scorie di fondo derivanti dalla galvanizzazione delle lastre di zinco
+(> 92 % Zn)
+– Scorie di fonderia di zinco sotto pressione (> 85 % Zn)
+– Scorie di lastre di zinco galvanizzate per immersione a caldo (bagni)
+(> 92 % Zn)
+– Schiumature da fonderia di zinco
+– Schiumature di alluminio (o schiume) scorie salate escluse
+– Scorie derivanti dalla lavorazione del rame per ulteriore lavorazione e
+raffinazione, non contenenti arsenico, piombo o cadmio in misura tale
+da far acquisire loro le caratteristiche di rischio di cui all’allegato III
+
+13
+
+14
+
+42
+
+Si noti che anche laddove si registri inizialmente un basso livello di contaminazione con i
+materiali inclusi nell’allegato I, i trattamenti successivi, incluso il riciclaggio, possono
+determinare la separazione di frazioni che presentano concentrazioni significativamente
+superiori a quelle dei materiali citati.
+La classificazione delle ceneri di zinco è attualmente allo studio ed esiste una
+raccomandazione della Conferenza delle Nazioni Unite per il Commercio e lo Sviluppo
+(UNCTAD) secondo cui le ceneri di zinco non dovrebbero essere considerate pericolose.
+
+0.814.05
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+– Rifiuti di rivestimenti refrattari, compresi i crogioli, derivanti dalla
+fusione del rame
+– Scorie della lavorazione dei metalli preziosi per ulteriori raffinazioni
+– Tantalio contenente scorie di stagno con un tenore di stagno inferiore
+allo 0,5 %
+B1110
+
+Assemblaggi elettrici ed elettronici
+– Rifiuti provenienti da assemblaggi elettrici costituiti unicamente da
+metalli o leghe
+– Rifiuti o rottami15 di assemblaggi elettrici o elettronici (comprese le
+lastre di circuiti stampati) che non contengono componenti quali
+accumulatori e altre batterie riportate nell’elenco A, commutatori a
+mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi e
+condensatori di PCB, o non contaminati da sostanze di cui all’allegato I
+(ad esempio cadmio, mercurio, piombo, difenile policlorato) o da cui
+tali sostanze sono state eliminate in misura tale che essi non presentano
+alcuna delle caratteristiche di cui all’allegato III (cfr. la voce corrispondente nell’elenco A [A1180])
+– Assemblaggi elettrici ed elettronici (compresi i circuiti stampati, i
+componenti elettronici ed i cavi) destinati al riutilizzo diretto16 e non al
+riciclaggio o all’eliminazione definitiva17
+
+B1115
+
+Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante
+materia plastica non figuranti nella voce A[A1190], esclusi quelli destinati
+alle operazioni di cui all’Allegato IV A o a qualsiasi altra operazione di
+smaltimento comportante, in una qualsiasi sua fase, un processo termico
+non controllato, come l’incinerazione all’aria aperta.
+
+B1120
+
+Catalizzatori esausti, esclusi i liquidi utilizzati come catalizzatori,
+contenenti uno dei seguenti elementi:
+
+15
+16
+17
+
+– Catalizzatori contenenti metalli di
+transizione, esclusi i rifiuti di
+catalizzatori (catalizzatori esausti,
+catalizzatori liquidi usati o altri
+catalizzatori) riportati nell’elenco A:
+
+Scandio
+Vanadio
+Manganese
+Cobalto
+Rame
+Ittrio
+Niobio
+Afnio
+Tungsteno
+
+Titanio
+Cromo
+Ferro
+Nichel
+Zinco
+Zirconio
+Molibdeno
+Tantalio
+Renio
+
+– Lantanidi (metalli delle terre rare):
+
+Lantanio
+Praseodimio
+Samario
+
+Cerio
+Neodimio
+Europio
+
+Questa voce non include rottami provenienti dalle centrali elettriche.
+«Riutilizzo» può indicare la riparazione, la ristrutturazione o il miglioramento, ma non un
+riassemblaggio di grande portata.
+In alcuni Paesi, tali materiali destinati al riutilizzo diretto non sono considerati rifiuti.
+
+43
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+Gadolinio
+Disprosio
+Erbio
+Itterbio
+
+Terbio
+Olmio
+Tulio
+Lutezio
+
+B1130
+
+Catalizzatori esausti depurati contenenti metalli preziosi
+
+B1140
+
+Residui della produzione di metalli preziosi in forma solida contenenti
+tracce di cianuri inorganici
+
+B1150
+
+Rifiuti di metalli preziosi e loro leghe (oro, argento, gruppo del platino,
+mercurio escluso) in forma dispersibile, non liquida con imballaggio ed
+etichettatura appropriati
+
+B1160
+
+Ceneri di metalli preziosi derivanti dall’incenerimento di circuiti stampati
+(cfr. la voce corrispondente nell’elenco A [A1150])
+
+B1170
+
+Ceneri di metalli preziosi derivanti dall’incenerimento di pellicole fotografiche
+
+B1180
+
+Rifiuti di pellicole fotografiche contenenti alogenuri di argento e argento
+metallico
+
+B1190
+
+Rifiuti di carta fotografica contenente alogenuri di argento e argento
+metallico
+
+B1200
+
+Scorie granulari derivanti dalla produzione di ferro e acciaio
+
+B1210
+
+Scorie della fabbricazione di ferro e acciaio, incluse le scorie fonti di
+diossido di titanio e vanadio
+
+B1220
+
+Scorie derivanti dalla produzione di zinco, chimicamente stabilizzate,
+con elevato contenuto di ferro (>20%) e trattate secondo specificazioni
+industriali (ad esempio DIN 4301) destinate principalmente alla
+costruzione
+
+B1230
+
+Scaglie di laminazione derivanti dalla produzione di ferro e di acciaio
+
+B1240
+
+Scaglie di laminazione dell’ossido di rame
+
+B1250
+
+Veicoli a motore da rottamare che non contengono né liquidi né altri
+elementi pericolosi.
+
+B2
+
+Rifiuti contenenti prevalentemente composti inorganici, che possono a
+loro volta contenere metalli e sostanze organiche
+
+B2010
+
+Rifiuti provenienti da operazioni minerarie, in forma non dispersibile:
+– Rifiuti di grafite naturale
+– Rifiuti di ardesia, ripuliti grossolanamente o meno o semplicemente
+tagliati, mediante segatura o altrimenti
+– Rifiuti di mica
+– Rifiuti di leucite, nefelina e rifiuti di nefelina sienite
+– Rifiuti di feldspato
+– Rifiuti di spatofluoro
+– Rifiuti di silice in forma solida, escludendo quelli usati in operazioni di
+fonderia
+
+44
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+B2020
+
+Rifiuti di vetro in forma non dispersibile
+– Vetro di scarto ed altri rifiuti e frammenti di vetro eccetto i vetri di tubi
+a raggi catodici e altri vetri radioattivi
+
+B2030
+
+Rifiuti ceramici in forma non dispersibile
+– Rifiuti e rottami di cermet (composti ceramici metallici)
+– Fibre a base di ceramica, non specificate o elencate altrove
+
+B2040
+
+Altri rifiuti contenenti prevalentemente composti inorganici
+– Solfato di calcio parzialmente raffinato proveniente dalla
+desolforazione dei gas di scarico
+– Rifiuti dei rivestimenti o delle lastre gessate provenienti dalla
+demolizione di edifici
+– Scorie derivanti dalla produzione del rame, chimicamente stabilizzate,
+con elevato contenuto di ferro (oltre il 20 %) e trattati conformemente
+alle specifiche industriali (ad esempio, DIN 4301 e DIN 8201), destinati
+principalmente alla costruzione e alle applicazioni abrasive
+– Zolfo in forma solida
+– Calcare proveniente dalla produzione del calcio cianammide (avente un
+pH inferiore a 9)
+– Cloruro di sodio, calcio e potassio
+– Carborundum (carburo di silicio)
+– Rottami di calcestruzzo
+– Rottami di vetro contenenti litio-tantalo e litio-niobio
+
+B2050
+
+Ceneri volanti delle centrali elettriche a carbone, non incluse nell’elenco
+A (cfr. la voce corrispondente nell’elenco A [A2060])
+
+B2060
+
+Carbone attivo esausto non contenente elementi dell’Allegato I in una
+proporzione tale da presentare caratteristiche dell’Alleato III, ad esempio
+carbone derivante dal trattamento dell’acqua potabile, dai processi
+dell’industria alimentare e dalla produzione di vitamine (cfr. la voce
+corrispondente nell’elenco A [A4160])
+
+B2070
+
+Fanghi di fluoruro di calcio
+
+B2080
+
+Rifiuti di gesso proveniente dai processi dell’industria chimica non inclusi
+nell’elenco A (cfr. la voce corrispondente nell’elenco A [A2040])
+
+B2090
+
+Residui anodici derivanti dalla produzione di acciaio o alluminio costituiti
+da coke petrolio e/o bitume di petrolio, depurati secondo le normali
+specifiche industriali (ad eccezione dei residui anodici derivanti
+dall’elettrolisi cloroalcalina e provenienti dall’industria metallurgica)
+
+B2100
+
+Rifiuti di idrossido di alluminio, rifiuti di allumina e residui della
+produzione di allumina, tranne quando questi materiali sono utilizzati per
+processi di depurazione del gas, flocculazione o filtrazione
+
+B2110
+
+Residui di bauxite («fango rosso») (pH moderato inferiore a 11,5)
+
+45
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+B2120
+
+Soluzioni acide o basiche con pH superiore a 2 e inferiore a 11,5, non
+corrosive o altrimenti pericolose (cfr. la voce corrispondente nell’elenco A
+[A4090])
+
+B2130
+
+Materie bituminose (rifiuti d’asfalto) provenienti dalla costruzione e la
+manutenzione delle strade che non contengono catrame18 (cfr. la voce
+corrispondente nell’elenco A [A3200])
+
+B3
+
+Rifiuti contenenti principalmente costituenti organici che possono a
+loro volta contenere metalli o composti inorganici
+
+B3010
+
+Rifiuti solidi in plastica
+I seguenti materiali di plastica o misto plastica, purché non siano
+mescolati con altri rifiuti e preparati conformemente a determinate
+specificazioni:
+– Rottami di plastica composti di polimeri e di copolimeri non alogenati,
+comprendenti (ma non limitati a)19:
+– etilene
+– stirolo
+– polipropilene
+– tereftalato di polietilene
+– acrilonitrile
+– butadiene
+– resine acetaliche
+– poliammidi
+– tereftalato di polibutilene
+– policarbonati
+– polieteri
+– solfuri di polifenilene
+– polimeri acrilici
+– alcani C10-C13 (plastificante)
+– poliuretano (non contenente CFC)
+– polisilossano
+– polimetilacrilato
+– alcool polivinilico
+– butirrale di polivinile
+– acetato polivinilico
+– Rifiuti di resine polimerizzate o prodotti di condensazione, tra cui:
+– resine ureiche
+– resine formofenoliche
+– resine melanine formaldeidi
+– resine epossidiche
+– resine alchilidiche
+– poliammidi
+
+18
+19
+
+46
+
+La concentrazione di benzo[a]pirene non dovrebbe essere uguale o superiore a 50 mg/kg.
+È inteso che tali residui sono completamente polimerizzati.
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+– I seguenti rifiuti contenenti polimeri fluorurati20:
+– perfluoroetilene/propilene (FEP)
+– perfluoroalcossi alcano
+– tetrafluoroetilene/perfluorviniletere (PFA)
+– tetrafluoroetilene/perfluormetilviniletere (MFA)
+– fluoruro di polivinile (PVF)
+– polifluoruro di vinilidene (PVDF)
+B3020
+
+Rifiuti di carta, cartone e prodotti di carta
+I seguenti materiali purché non mescolati con rifiuti pericolosi:
+Rifiuti e residui di carta o cartone consistenti di:
+– Carta o cartone non imbianchiti o carta o cartone increspati
+– Altri tipi di carta o cartone costituiti principalmente di pasta chimica
+imbianchita, per lo più non colorata
+– Carta o cartone costituiti principalmente di pasta meccanica
+(ad esempio: giornali, riviste e stampe analoghe)
+– altri, che includono (ma non sono limitati a):
+i) cartone laminato
+ii) residui non assortiti
+
+B3030
+
+Residui tessili
+I seguenti materiali purché non mescolati con altri rifiuti e preparati
+conformemente a determinate specificazioni:
+– Rifiuti di seta (inclusi bozzoli non adatti all’avvolgimento, rifiuti filati o
+catarzo)
+– non cardati né pettinati
+– altri
+– Rifiuti di lana o di peli fini o grossolani di animali, inclusi rifiuti filati,
+escluso il catarzo
+– cascame di lana o di peli fini di animali
+– altri rifiuti di lana o di peli fini di animali
+– rifiuti di peli grossolani di animale
+– Rifiuti di cotone (inclusi rifiuti filati e di catarzo)
+– rifiuti di filati (inclusi residui di fili)
+– catarzo
+– altri
+– Rifiuti e stoppe di lino
+– Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di canapa (Cannabis
+sativa L.)
+
+20
+
+– I rifiuti di consumo sono esclusi da questa voce
+– I rifiuti non devono essere mescolati
+– Devono essere tenuti in considerazione i problemi che risultano dalle pratiche di
+incinerazione all’aperto
+
+47
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+– Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di iuta ed altre fibre
+tessili (esclusi lino, canapa e ramiè)
+– Rifiuti e stoppe (inclusi rifiuti filati e di catarzo) di sisal ed altre fibre
+tessili del genere Agave
+– Rifiuti, stoppe e cascame (inclusi rifiuti filati e di catarzo) di cocco
+– Rifiuti, stoppe e cascame (inclusi rifiuti filati e di catarzo) di abaca
+(canapa di Manila o Musa textilis Nee)
+– Rifiuti, stoppe e cascame (inclusi rifiuti filati e di catarzo) di ramiè ed
+altre fibre vegetali tessili, non specificate o incluse altrove
+– Rifiuti (inclusi cascami, rifiuti filati e catarzo) di fibre manufatte
+– fibre sintetiche
+– fibre artificiali
+– Indumenti ed altri articoli tessili usurati
+– Residui di spaghi, cordame, funi e cavi ed altri articoli logori di spago,
+cordame, funi o cavi di materiali tessili
+– assortiti
+– altri
+B3035
+
+Rifiuti di rivestimenti tessili di superfici, tappeti
+
+B3040
+
+Rifiuti in caucciù
+I seguenti materiali, purché non mescolati con altri rifiuti:
+– Rifiuti e residui di caucciù indurito (ad esempio ebanite)
+– Altri rifiuti di caucciù (esclusi i rifiuti precisati altrove)
+
+B3050
+
+Rifiuti di legno e sughero non trattati
+– Rifiuti e residui di legno, agglomerati o meno in ceppi, mattonelle,
+pellets o forme similari
+– Rifiuti di sughero: frantumati, granulati, o sughero macinato
+
+B3060
+
+Rifiuti dell’industria agroalimentare, purché non infettivi:
+– Fecce di vino
+– Rifiuti vegetali disidratati e sterilizzati, residui e sottoprodotti, in forma
+di pellets o meno, della stessa specie usata negli alimenti per animali,
+non specificati o inclusi altrove
+– Mellon (grassi semiossidati): residui derivanti dal trattamento di
+sostanze grasse o cera animale o vegetale
+– Rifiuti di ossi o di corno grezzi sgrassati, semplicemente preparati
+(ma non tagliati in forma), trattati all’acido o degelatinizzati
+– Rifiuti di pesce
+– Croste di cacao, gusci ed altri rifiuti di cacao
+– Altri rifiuti dell’industria agroalimentare esclusi i sottoprodotti
+conformi ai requisiti e alle norme nazionali e internazionali per il
+consumo umano e animale
+
+48
+
+Controllo dei movimenti oltre frontiera di rifiuti pericolosi
+e della loro eliminazione
+
+0.814.05
+
+B3065
+
+Rifiuti di grassi e oli commestibili di origine animale o vegetale
+(ad esempio olio per frittura), a condizione che non presentino alcuna
+delle caratteristiche di cui all’Allegato III
+
+B3070
+
+I seguenti rifiuti:
+– Rifiuti di capelli umani
+– Rifiuti di paglia
+– Micelio fungino non attivato derivante dalla produzione di penicillina,
+da utilizzare nell’alimentazione degli animali
+
+B3080
+
+Rifiuti, trucioli e residui di caucciù
+
+B3090
+
+Trucioli ed altri rifiuti di cuoio o di composizione di cuoio non adatti alla
+manifattura di articoli di cuoio che non contengono composti esavalenti di
+cromo o biocidi (cfr. la voce corrispondente nell’elenco A [A3100])
+
+B3100
+
+Rifiuti di polveri, ceneri, fanghi e farine di cuoio, che non contengono
+composti esavalenti di cromo o biocidi (cfr. la voce corrispondente
+nell’elenco A [A3090])
+
+B3110
+
+Rifiuti della slanatura che non contengono composti esavalenti di cromo,
+biocidi o sostanze infettive (cfr. la voce corrispondente nell’elenco A
+[A3110])
+
+B3120
+
+Rifiuti di coloranti alimentari
+
+B3130
+
+Rifiuti di eteri polimerici e rifiuti di eteri monomerici incapaci di formare
+perossidi
+
+B3140
+
+Rifiuti di pneumatici, esclusi quelli destinati alle operazioni di cui
+all’allegato IV.A
+
+B4
+
+Rifiuti che possono contenere composti inorganici o organici
+
+B4010
+
+Rifiuti che consistono principalmente di idropitture e pitture ad olio,
+inchiostri e vernici indurite non contenenti solventi organici, metalli
+pesanti o biocidi in misura tale da renderli pericolosi (cfr. la voce
+corrispondente nell’elenco A [A4070])
+
+B4020
+
+Rifiuti derivanti dalla produzione, preparazione e uso di resine, latex,
+plastificanti, colle/adesivi non inclusi nell’elenco A, liberi da solventi e
+altri agenti inquinanti in misura tale da non presentare le caratteristiche di
+cui all’allegato III, ad esempio prodotti a base di acqua o colle a base di
+amido di caseina, destrina, eteri di cellulosa, alcool polivinilici (cfr. la
+voce corrispondente nell’elenco A [A3050])
+
+B4030
+
+Macchine fotografiche monouso, con batterie non incluse nell’elenco A
+
+49
+
+0.814.05
+
+Protezione dell'equilibrio ecologico
+
+Campo d'applicazione il 19 settembre 200721
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Albania
 Algeria*
@@ -1893,6 +3011,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile*
 Cina
@@ -1900,89 +3019,74 @@ Hong Konga
 Macaob
 Cipro
 Colombia*
-Comore
-Comunità europea
-(CE/UE/CEE)
 
 29 giugno
-15 settembre
+1999 A
+15 settembre 1998 A
 23 luglio
+1999 A
 5 aprile
+1993 A
 7 marzo
-27 giugno
-1° ottobre
-5 febbraio
-12 gennaio
-1° giugno
-12 agosto
-15 ottobre
-1° aprile
-24 agosto
-10 dicembre
-1° novembre
-23 maggio
-4 dicembre
-26 agosto
-15 novembre
-16 marzo
-20 maggio
-1° ottobre
-16 dicembre
-16 febbraio
-4 novembre
-6 gennaio
-2 marzo
-9 febbraio
-28 agosto
-2 luglio
-10 marzo
-11 agosto
-17 dicembre
-6 giugno
-15 dicembre
-17 settembre
-31 dicembre
-31 ottobre
-
-1999 A
-1998 A
-1999 A
-1993 A
 1990
+27 giugno
 1991
+1° ottobre
 1999 A
+5 febbraio
 1992 A
+12 gennaio
 1993
+1° giugno
 2001 A
+12 agosto
 1992 A
+15 ottobre
 1992
+1° aprile
 1993 A
+24 agosto
 1995 A
-1999 A
-1993
+10 dicembre 1999 A
+1° novembre 1993
+23 maggio
 1997 A
-1997 A
+4 dicembre 1997 A
+26 agosto
 2002 A
-1996
+15 novembre 1996
+16 marzo
 2001 A
+20 maggio
 1998 A
+1° ottobre
 1992 A
-2002 A
+16 dicembre 2002 A
+16 febbraio
 1996 A
-1999 A
+4 novembre 1999 A
+6 gennaio
 1997 A
+2 marzo
 2001 A
+9 febbraio
 2001 A
+28 agosto
 1992
+2 luglio
 1999 A
+30 settembre 1993 S
+10 marzo
 2004 A
+11 agosto
 1992
-1991
+17 dicembre 1991
+6 giugno
 1997
-1999
-1992
-1996
-1994 A
+6 giugno
+1997
+17 settembre 1992
+31 dicembre 1996
 
 27 settembre
 14 dicembre
@@ -2015,14 +3119,21 @@ Comunità europea
 10 maggio
 26 novembre
 30 settembre
+1° gennaio
 8 giugno
 9 novembre
 5 maggio
 1° luglio
-20 dicembre
+1° luglio
 16 dicembre
 31 marzo
-29 gennaio
+
+21
+
+50
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1999
 1998
@@ -2055,31 +3166,19 @@ Comunità europea
 2001
 1992
 1999
+1993
 2004
 1992
 1992
 1997
-1999
+1997
 1992
 1997
-1995
-
-7 febbraio
-
-1994
-
-8 maggio
-
-1994
-
-36
-
-Entrata in vigore
 
 0.814.05
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Stati partecipanti
 
@@ -2088,14 +3187,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
+Comunità europea (CE/UE/CEE)
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba*
-Danimarca* c
+Danimarcac*
 Dominica
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador
@@ -2104,7 +3207,7 @@ Eritrea
 Estonia
 Etiopia
 Filippine
-Finalndia
+Finlandia
 Francia
 Gambia
 Georgia
@@ -2127,11 +3230,10 @@ Iran
 Irlanda
 Islanda
 Isole Cook
-Isole Marshall
-Israele
-Italia* **
-Kazakistan
 
+31 ottobre
+7 febbraio
+20 aprile
 6 ottobre
 28 febbraio
 7 marzo
@@ -2140,6 +3242,7 @@ Kazakistan
 3 ottobre
 6 febbraio
 5 maggio
+10 luglio
 23 febbraio
 8 gennaio
 13 dicembre
@@ -2171,13 +3274,12 @@ Kazakistan
 7 febbraio
 28 giugno
 29 giugno
-27 gennaio
-14 dicembre
-7 febbraio
-3 giugno
 
 Entrata in vigore
 
+1994 A
+1994
+2007 A
 1994 A
 1994 A
 1995 A
@@ -2186,6 +3288,7 @@ Entrata in vigore
 1994 A
 1994
 1998 A
+2000 A
 1993
 1993 A
 1991
@@ -2217,11 +3320,10 @@ Entrata in vigore
 1994
 1995 A
 2004 A
-2003 A
-1994
-1994
-2003 A
 
+29 gennaio
+8 maggio
+19 luglio
 4 gennaio
 29 maggio
 5 giugno
@@ -2230,6 +3332,7 @@ Entrata in vigore
 1° gennaio
 7 maggio
 3 agosto
+8 ottobre
 24 maggio
 8 aprile
 5 maggio
@@ -2261,11 +3364,10 @@ Entrata in vigore
 8 maggio
 26 settembre
 27 settembre
-27 aprile
-14 marzo
-8 maggio
-1° settembre
 
+1995
+1994
+2007
 1995
 1994
 1995
@@ -2274,6 +3376,7 @@ Entrata in vigore
 1995
 1994
 1998
+2000
 1993
 1993
 1992
@@ -2305,11 +3408,7 @@ Entrata in vigore
 1994
 1995
 2004
-2003
-1995
-1994
-2003
-37
+51
 
 0.814.05
 
@@ -2322,6 +3421,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Marshall
+Israele
+Italia* **
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati
@@ -2349,6 +3452,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
@@ -2360,12 +3464,11 @@ Norvegia*
 Nuova Zelandad
 Oman
 Paesi Bassie
-Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
 
+27 gennaio
+14 dicembre
+7 febbraio
+3 giugno
 1° giugno
 13 agosto
 7 settembre
@@ -2393,6 +3496,7 @@ Perù
 2 luglio
 31 agosto
 15 aprile
+23 ottobre
 13 marzo
 15 maggio
 12 novembre
@@ -2404,16 +3508,15 @@ Perù
 20 dicembre
 8 febbraio
 16 aprile
-26 luglio
-22 febbraio
-1° settembre
-28 settembre
-23 novembre
 
-38
+52
 
 Entrata in vigore
 
+2003 A
+1994
+1994
+2003 A
 2000 A
 1996 A
 2000 A
@@ -2441,6 +3544,7 @@ Entrata in vigore
 1998 A
 1992 A
 1997 A
+2006 S
 1997 A
 1995 A
 2001 A
@@ -2452,12 +3556,11 @@ Entrata in vigore
 1994
 1995 A
 1993
-1994 A
-1991
-1995 A
-1995 A
-1993 A
 
+27 aprile
+14 marzo
+8 maggio
+1° settembre
 30 agosto
 11 novembre
 6 dicembre
@@ -2485,6 +3588,7 @@ Entrata in vigore
 30 settembre
 29 novembre
 14 luglio
+3 giugno
 11 giugno
 13 agosto
 10 febbraio
@@ -2496,12 +3600,11 @@ Entrata in vigore
 20 marzo
 9 maggio
 15 luglio
-24 ottobre
-5 maggio
-30 novembre
-27 dicembre
-21 febbraio
 
+2003
+1995
+1994
+2003
 2000
 1996
 2000
@@ -2529,6 +3632,7 @@ Entrata in vigore
 1998
 1992
 1997
+2006
 1997
 1995
 2002
@@ -2540,16 +3644,11 @@ Entrata in vigore
 1995
 1995
 1993
-1994
-1992
-1995
-1995
-1994
 
 0.814.05
 
 Controllo dei movimenti oltre frontiera di rifiuti pericolosi
-e sulla loro eliminazione
+e della loro eliminazione
 
 Stati partecipanti
 
@@ -2558,15 +3657,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Pakistan
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
 Polonia*
 Portogallo
 Qatar
 Regno Unito*
+Akrotiri e Dhekelia
 Guernesey
 Isola di Man
+Jersey
 Terra antartica britannica
-Repubblica Ceca
-Repubblica Dominicana
+Rep. Centrafricana
 Romania*
 Ruanda
 Russia*
@@ -2576,7 +3681,7 @@ Saint Vincent e Grenadine
 Samoa
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore*
 Siria
 Slovacchia
@@ -2584,6 +3689,7 @@ Slovenia
 Spagna*
 Sri Lanka
 Sudafrica
+Sudan
 Svezia
 Svizzera
 Swaziland
@@ -2594,23 +3700,22 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay*
-Uzbekistan
-Venezuela*
-Vietnam
 
+26 luglio
+22 febbraio
+1° settembre
+28 settembre
+23 novembre
 20 marzo
 26 gennaio
 9 agosto
 7 febbraio
+6 settembre
 27 novembre
 12 dicembre
+14 settembre
 7 febbraio
-30 settembre
-10 luglio
+24 febbraio
 27 febbraio
 7 gennaio
 31 gennaio
@@ -2628,6 +3733,7 @@ Vietnam
 7 febbraio
 28 agosto
 5 maggio
+9 gennaio
 2 agosto
 31 gennaio
 8 agosto
@@ -2638,25 +3744,24 @@ Vietnam
 11 ottobre
 22 giugno
 25 settembre
-8 ottobre
-11 marzo
-21 maggio
-20 dicembre
-7 febbraio
-3 marzo
-13 marzo
 
 Entrata in vigore
 
+1994 A
+1991
+1995 A
+1995 A
+1993 A
 1992
 1994
 1995 A
 1994
+2006
 2002
 2001
+2007
 1994
-1993 S
-2000 A
+2006 A
 1991 A
 2004 A
 1995
@@ -2674,6 +3779,7 @@ Entrata in vigore
 1994
 1992 A
 1994 A
+2006 A
 1991
 1990
 2005 A
@@ -2684,23 +3790,22 @@ Entrata in vigore
 1995 A
 1994
 1996 A
-1999 A
-1999 A
-1990
-1991
-1996 A
-1998
-1995 A
 
+24 ottobre
+5 maggio
+30 novembre
+27 dicembre
+21 febbraio
 18 giugno
 26 aprile
 7 novembre
 8 maggio
+6 settembre
 27 novembre
 12 dicembre
+14 settembre
 8 maggio
-1° gennaio
-8 ottobre
+25 maggio
 5 maggio
 6 aprile
 1° maggio
@@ -2718,6 +3823,7 @@ Entrata in vigore
 8 maggio
 26 novembre
 3 agosto
+9 aprile
 5 maggio
 5 maggio
 6 novembre
@@ -2728,23 +3834,22 @@ Entrata in vigore
 9 gennaio
 20 settembre
 24 dicembre
-6 gennaio
-9 giugno
-5 maggio
-5 maggio
-7 maggio
-1° giugno
-11 giugno
 
+1994
+1992
+1995
+1995
+1994
 1992
 1994
 1995
 1994
+2006
 2002
 2001
+2007
 1994
-1993
-2000
+2006
 1992
 2004
 1995
@@ -2762,6 +3867,7 @@ Entrata in vigore
 1994
 1992
 1994
+2006
 1992
 1992
 2005
@@ -2772,14 +3878,7 @@ Entrata in vigore
 1996
 1994
 1996
-2000
-1999
-1992
-1992
-1996
-1998
-1995
-39
+53
 
 0.814.05
 
@@ -2792,9 +3891,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina
+Uganda
+Ungheria
+Uruguay*
+Uzbekistan
+Venezuela*
+Vietnam
 Yemen
 Zambia
 
+8 ottobre
+11 marzo
+21 maggio
+20 dicembre
+7 febbraio
+3 marzo
+13 marzo
 21 febbraio
 15 novembre
 
@@ -2809,25 +3922,46 @@ c
 d
 e
 
-40
+54
 
 Entrata in vigore
 
+1999 A
+1999 A
+1990
+1991
+1996 A
+1998
+1995 A
 1996 A
 1994 A
 
+6 gennaio
+9 giugno
+5 maggio
+5 maggio
+7 maggio
+1° giugno
+11 giugno
 21 maggio
 13 febbraio
 
+2000
+1999
+1992
+1992
+1996
+1998
+1995
 1996
 1995
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si potevano consultare sul Sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.rnazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna
 Dal 30 ott. 1995 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
@@ -2836,6 +3970,6 @@ Hong Kong dal 1° lug. 1997.
 Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-La Conv. non si applica né alle isole Faroer, né alla Groenlandia.
-La Conv. non si applica a Tokelau.
-La Conv. s'applica al Regno in Europa.
+La Conv. non s'applica né alle isole Färoer, né alla Groenlandia.
+La Conv. non s'applica a Tokelau.
+La Conv. s’applica al Regno in Europa.
