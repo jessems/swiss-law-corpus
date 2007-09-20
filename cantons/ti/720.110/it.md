@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "720.110"
 title: "Regolamento sul demanio pubblico"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/118604/it"
+version: "2007-09-21"
+source: "https://www.lexfind.ch/tolv/118615/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21521"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ vista la Legge sul demanio pubblico del 18 marzo 1986,
 d e c r e t a :
 Dipartimento competente
 Art. 11)
-Se non indicato diversamente dal presente regolamento, il Dipartimento del territorio, tramite
-l'Amministrazione immobiliare e delle strade nazionali (AISN), è incaricato dell'esecuzione della Legge sul
-demanio pubblico.
+Se non indicato diversamente dal presente regolamento, il Dipartimento del territorio, tramite la
+Sezione amministrativa immobiliare (in seguito SAI), è incaricato dell’esecuzione della Legge sul demanio
+pubblico.
 Limite dei laghi e dei corsi d’acqua 2)
 1Il limite delle rive pubbliche del lago Verbano è ﬁssato alla quota di m 194.50 sul livello del
 Art. 2
@@ -51,9 +51,9 @@ Art. 4
 Estinzione della demanialità ed alienazione
 1
 Art. 55)
-L’estinzione della demanialità conformemente all’art. 8 della legge, compete all’AISN sino ad un
-valore di fr. 50'000.-- ed ai Servizi generali sino a fr. 100'000.-- per valori superiori e sino al limite di fr.
-500'000.-- al Consiglio di Stato.
+L’estinzione della demanialità conformemente all’art. 8 della legge, compete alla SAI sino ad un
+valore di fr. 50’000.-- ed ai Servizi generali sino a fr. 100’000.-- per valori superiori e sino al limite di fr.
+500’000.-- al Consiglio di Stato.6)
 2
 L’eventuale successiva alienazione è regolata dalla legge sulla gestione finanziaria del 20 gennaio 1986.
 3
@@ -63,23 +63,24 @@ diretta.
 a) e b) …
 Art. 6-7
 
-…6)
+…7)
 
 c) autorità competenti
 1Le autorizzazioni sono rilasciate dall'UD.
-Art. 87)
-2Le concessioni sino a 20 anni sono rilasciate dall'AISN; le altre dal Consiglio di Stato.
+Art. 88)
+2
+Le concessioni sino a 20 anni sono rilasciate dalla SAI; le altre dal Consiglio di Stato. 9)
 3I contratti di diritto amministrativo vengono stipulati dall'istanza competente al rilascio dell'autorizzazione o
 della concessione.
 Art. 9
 Art. 10
 
-…8)
-…9)
+…10)
+…11)
 
 Tasse:
 a) ammontare
-Art. 1110)
+Art. 1112)
 
 1
 
@@ -212,6 +213,8 @@ Gli usi non contemplati nel capoverso precedente sono soggetti ad una tassa ﬁs
 del bene demaniale è determinato secondo i criteri applicabili in ambito espropriativo.
 3
 In ogni caso la tassa demaniale non può essere inferiore a fr. 100.--.
+4
+L’applicazione delle clausole di indicizzazione nei casi singoli compete all’UD. 13)
 b) pagamento
 1Le tasse di utilizzazione sono esigibili in via anticipata.
 Art. 12
@@ -226,35 +229,36 @@ Sono di regola esenti da tasse:
 le utilizzazioni per scopi ideali, come manifestazioni politiche, religiose, ﬁlantropiche, la cui durata è
 limitata nel tempo ed in particolare raccolta di ﬁrme per iniziative e referendum, processioni, collette,
 distribuzione di manifesti e simili;
-2.
-gli impianti e le attrezzature di pubblica utilità, come passeggiate e aree di svago pubbliche,
 
+2.
+
+gli impianti e le attrezzature di pubblica utilità, come passeggiate e aree di svago pubbliche,
 debarcaderi e impianti di cantiere per la navigazione pubblica di linea, fermate e pensiline d’attesa per
 le linee terrestri del trasporto pubblico, pontili per l’attracco pubblico e temporaneo di natanti e posteggi
 pubblici se gratuiti, condotte pubbliche per l’acqua ed il gas, cavi aerei o sotterranei pubblici, posa
-containers per la raccolta di rifiuti.11)
+containers per la raccolta di rifiuti.14)
+
 2
 
-…12)
+…15)
+3
 I beneﬁciari dell’esenzione non possono consentire a terzi usi che, secondo la legge ed il presente
 regolamento, sarebbero suscettibili di imposizione; la violazione di tale divieto può comportare la revoca
 dell’autorizzazione o della concessione o del contratto di diritto amministrativo.
 4
-L’istante deve motivare e comprovare la sua richiesta. 13)
+L’istante deve motivare e comprovare la sua richiesta. 16)
 5
 Il beneﬁciario è poi tenuto a fornire in ogni momento, a semplice richiesta dell’Uﬃcio del demanio, la prova
-della sussistenza dei requisiti che hanno giustificato l’esenzione.14)
-3
-
+della sussistenza dei requisiti che hanno giustificato l’esenzione.17)
 d) ...
 Art. 13a
 
-…15)
+…18)
 
 Pannelli pubblicitari sulle strade
 cantonali in zona edificabile
 1
-Art. 13b16)
+Art. 13b19)
 Il Comune, prima di rilasciare l’autorizzazione all’uso speciale del demanio per pannelli
 pubblicitari, posati sulle strade cantonali, all’interno delle zone ediﬁcabili, deve richiedere il preavviso delle
 autorità cantonali competenti ai sensi dell’art. 8 del presente regolamento.
@@ -270,14 +274,14 @@ indicazione dei modi e termini di ricorso.
 La riversione al Cantone della metà delle tasse così riscosse è eﬀettuata semestralmente, entro il 31
 maggio ed il 30 novembre di ogni anno.
 Tasse di giudizio e spese
-1 17)
+1 20)
 Art. 14
 …
 2
 Nell’atto di autorizzazione o concessione sono conteggiate a parte le spese speciali, ad esempio quelle per
 l’elaborazione di perizie o per accertamenti che domandano conoscenze tecniche particolari, il richiedente
 dev’essere preventivamente informato sulle spese presumibili e di regola invitato ad eﬀettuare un congruo
-anticipo.18)
+anticipo.21)
 Costruzioni e opere esistenti
 1Possono in particolare essere mantenute conformemente all’articolo 28 della Legge sul
 Art. 15
@@ -289,15 +293,14 @@ Entrata in vigore
 1È abrogato il regolamento d’esecuzione della Legge sul demanio pubblico del 24 giugno 1987.
 Art. 16
 2Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone
-Ticino ed entra immediatamente in vigore.19)
+Ticino ed entra immediatamente in vigore.22)
 
 Pubblicato nel BU 1994, 454.
 
 Note:
 1)
-
-Art. modificato dal R 8.4.1997; in vigore dall'11.4.1997 - BU 1997, 163.
-
+Art. modiﬁcato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619; precedente modiﬁca:
+BU 1997, 163.
 2)
 
 Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
@@ -305,7 +308,6 @@ Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 
 3)
 Art. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
 BU 1997, 163.
-
 4)
 
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
@@ -316,51 +318,63 @@ Art. modificato dal R 14.1.2000; in vigore dal 1.1.2000 - BU 2000, 3.
 
 6)
 
-Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+Cpv. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
 
 7)
 
-Art. modificato dal R 8.4.1997; in vigore dall'11.4.1997 - BU 1997, 163.
+Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
 
 8)
 
-Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+Art. modificato dal R 8.4.1997; in vigore dall'11.4.1997 - BU 1997, 163.
 
 9)
+
+Cpv. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
+
+10)
+
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+
+11)
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
 BU 2000, 3.
-10)
+12)
 Art. modiﬁcato dal R 9.5.2006; in vigore dal 1.7.2006 - BU 2006, 170; precedenti modiﬁche: BU
 2000, 3; BU 2003, 351.
-11)
-Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente
-modifica: BU 2000, 3.
-12)
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
-BU 2000, 3.
 13)
 
-Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+Cpv. introdotto dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
 
 14)
-
-Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
-
+Cpv. modiﬁcato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente
+modifica: BU 2000, 3.
 15)
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
-BU 2000, 2000, 3.
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
+BU 2000, 3.
 16)
 
-Art. introdotto dal R 14.1.2000; in vigore dal 1.1.2000 - BU 2000, 3.
+Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
 
 17)
 
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+Cpv. introdotti dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
 
 18)
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351; precedente modiﬁca:
+BU 2000, 2000, 3.
+19)
+
+Art. introdotto dal R 14.1.2000; in vigore dal 1.1.2000 - BU 2000, 3.
+
+20)
+
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
+
+21)
 
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 351.
 
-19)
+22)
 
 Entrata in vigore: 2 settembre 1994 - BU 1994, 454.
