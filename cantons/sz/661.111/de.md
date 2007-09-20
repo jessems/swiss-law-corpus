@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "661.111"
 title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/83187/de"
+version: "2007-09-21"
+source: "https://www.lexfind.ch/tolv/83188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge
 (Vom 30. April 2003)
 
 Der Regierungsrat des Kantons Schwyz,
-2
-
 gestützt auf § 22 der Verordnung über Ausbildungsbeiträge vom 29. Mai 2002,
+
+2
 
 beschliesst:
 I. Voraussetzungen für Ausbildungsbeiträge
@@ -61,7 +61,7 @@ anerkannten Abschluss führen;
 c) Nachdiplomstudiengänge;
 d) Berufsergänzende Ausbildungen;
 e) Kaderausbildungen.
-SRSZ 1.2.2005
+SRSZ 1.2.2008
 
 1
 
@@ -93,11 +93,13 @@ Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 der Verordnung,
 Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen zusammengerechnet und das Vermögen beider Elternteile berücksichtigt.
 §6
 
+3
+
 bb) Ermittlung
 
 1
 
-Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsverfügung zur direkten Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100 000.-- übersteigenden Reinvermögens gemäss
+Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsverfügung zur direkten Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 200 000.-- übersteigenden Reinvermögens gemäss
 Veranlagungsverfügung zur Kantonssteuer.
 2
 Zum Reineinkommen hinzugerechnet werden:
@@ -108,7 +110,7 @@ b) freiwillige Einkäufe bei Vorsorgeeinrichtungen der 2. Säule.
 Vom Reineinkommen abgerechnet werden:
 a) Fr. 4 000.-- für jedes Kind, zu dessen Unterhalt die Eltern verpflichtet sind;
 b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a der Verordnung erfüllt sind;
-c) Fr. 20 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
+c) Fr. 30 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
 §7
 1
 
@@ -129,6 +131,8 @@ Der Beitrag ergibt sich aus dem zumutbaren Eigenerwerb pro Jahr zuzüglich
 der zumutbaren Vermögensleistung.
 §8
 
+4
+
 bb) Ermittlung
 
 1
@@ -136,7 +140,7 @@ bb) Ermittlung
 Als zumutbarer Eigenerwerb pro Jahr gilt:
 a) bei Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis (Lehre,
 Praktikum) 70 % des Bruttoeinkommens, mindestens jedoch Fr. 1 500.--.
-b) bei Ausbildungen ohne Einkünfte aus dem Ausbildungsverhältnis 50 % des
+b) bei Ausbildungen ohne Einkünfte aus dem Ausbildungsverhältnis 30 % des
 Bruttoeinkommens, mindestens jedoch Fr. 1 500.-- für Ausbildungen der
 Sekundärstufe II, Fr. 3 000.-- für Ausbildungen der Tertiär- und Quartärstufe.
 2
@@ -177,8 +181,7 @@ d) Grundlagen für die Einkommens- und Vermögensverhältnisse
 
 Liegt keine rechtskräftige Steuerveranlagung vor, ist die Leistungsfähigkeit
 nach analogen Berechnungsgrundsätzen auf Grund der aktuellen Einkommensund Vermögensverhältnisse zu ermitteln.
-
-SRSZ 1.2.2005
+SRSZ 1.2.2008
 
 3
 
@@ -194,7 +197,7 @@ Hat sich das bundessteuerpflichtige Reineinkommen seit der letzten rechtskräfti
 Die gesuchstellende Person hat auf die veränderten wirtschaftlichen Verhältnisse hinzuweisen und diese zusammen mit dem Gesuch zu belegen.
 § 11
 
-3
+5
 
 Massgebende Kosten
 a) Ausbildungs- und Lebenshaltungskosten
@@ -274,7 +277,7 @@ b) Fr. 13 000.-- für Ausbildungen der Tertiär- und Quartärstufe;
 c) Sie erhöhen sich für jedes in der Unterhaltspflicht der auszubildenden Person stehende Kind um Fr. 3 000.--.
 § 15
 
-4
+6
 
 Studiendarlehen
 
@@ -311,7 +314,7 @@ a) bei Ausbildungsbeginn zwischen Mai und Oktober bis am darauf folgenden
 1. Dezember;
 b) bei Ausbildungsbeginn zwischen November und April bis am darauf folgenden 1. Juni.
 
-SRSZ 1.2.2005
+SRSZ 1.2.2008
 
 5
 
@@ -353,22 +356,17 @@ Studiendarlehen können nach Vertragsunterzeichnung mit der Schwyzer Kantonalban
 IV. Übergangs- und Schlussbestimmungen
 § 19
 
-Übergangsbestimmung
+7
 
-1
+Übergangsbestimmung zur Änderung vom 11. September 2007
 
 Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach
-dem 1. Juli 2003 werden nach neuem Recht berechnet.
-2
-Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn vor
-dem 1. Juli 2003 werden nach altem Recht berechnet, sofern das Gesuch bis
-am 30. Juni 2003 eingereicht wird. Auf nach dem 30. Juni 2003 eingereichte
-Gesuche kommt in jedem Fall das neue Recht zur Anwendung.
+dem 1. Juli 2007 werden nach den geänderten Bestimmungen berechnet.
 § 20
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarle5
+Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarle8
 hen vom 28. Oktober 1986 wird aufgehoben.
 § 21
 1
@@ -377,9 +375,8 @@ Inkrafttreten
 
 Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
-6
+9
 Sie tritt am 1. Juli 2003 in Kraft.
-
 6
 
 661.111
@@ -487,18 +484,26 @@ Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare
 Elternbeitrag um Fr. 800.--.
 1
 
-Abl 2003 732 und Änderung vom 29. Juni 2004 (Abl 2004 1117).
+GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) und vom 11. September 2007
+(GS 21-143).
+2
 SRSZ 661.110.
 3
-Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
+Abs. 1 und Abs. 3 Bst. c in der Fassung vom 11. September 2007.
 4
-Abs. 4 neue eingefügt am 29. Juni 2004.
+Abs. Bst. b in der Fassung vom 11. September 2007.
 5
-GS 17-607.
+Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
 6
-Abl 2003 737; Änderung vom 29. Juni 2004 ist am 1. Juli 2004 in Kraft getreten.
-2
+Abs. 4 neue eingefügt am 29. Juni 2004.
+7
+Fassung vom 11. September 2007; Abs. 2 wird aufgehoben.
+8
+GS 17-607.
+9
+Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117) und
+vom 11. September 2007 am 21. September 2007 (Abl 2007 1706) in Kraft getreten.
 
-SRSZ 1.2.2005
+SRSZ 1.2.2008
 
 7
