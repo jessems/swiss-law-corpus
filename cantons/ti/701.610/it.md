@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.610"
 title: "Regolamento sull’organizzazione dei servizi del Dipartimento del territorio nell’ambito delle procedure di pianificazione e di autorizzazione di edifici e impianti"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108236/it"
+version: "2007-09-21"
+source: "https://www.lexfind.ch/tolv/108240/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20420"
 format: "pdf"
 ---
@@ -88,8 +88,8 @@ a)
 veriﬁcano i presupposti per l’autorizzazione a pubblicare il progetto stradale e trasmettono al DT la
 relativa proposta di decisione;
 b)
-curano, tramite l’Amministrazione immobiliare e delle strade nazionali (in seguito AISN), la
-pubblicazione del progetto per conto del DT;
+curano, tramite la Sezione amministrativa immobiliare (in seguito SAI), la pubblicazione del progetto
+per conto del DT;1)
 c)
 conducono l’istruttoria nonché gli eventuali esperimenti di conciliazione e formulano per il DT la
 proposta di decisione sul progetto stradale, sulle opposizioni alla pubblica utilità e sulle domande di
@@ -129,11 +129,20 @@ L’UDC rappresenta lo Stato presso tutte le istanze politiche e giudiziarie in 
 gestione delle domande di costruzione secondo la legislazione edilizia cantonale e federale, nonché in tutte
 le procedure relative agli interventi previsti dagli art. 3 e 7.
 3
-L’AISN rappresenta lo Stato presso tutte le autorità decisionali, amministrative o giudiziarie, nelle
-procedure di approvazione dei progetti stradali e di espropriazione.
+La SAI rappresenta lo Stato presso tutte le autorità decisionali, amministrative o giudiziarie, nelle
+procedure di approvazione dei progetti stradali e di espropriazione.2)
 Entrata in vigore
 Art. 11
 Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino uﬃciale ed entra
 in vigore il 1° gennaio 2007.
 
 Pubblicato nel BU 2007, 67.
+
+Note:
+1)
+
+Lett. modificata dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
+
+2)
+
+Cpv. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 619.
