@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "661.111"
 title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/83187/de"
+version: "2007-09-21"
+source: "https://www.lexfind.ch/tolv/83188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf-layout"
 ---
@@ -53,7 +53,10 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 # II. Berechnung der Ausbildungsbeiträge
 
-###### § 5 Anrechenbare Eigenleistung – a) Elternbeitrag – aa) Allgemeines
+###### § 5 Anrechenbare Eigenleistung
+
+- a) Elternbeitrag
+- aa) Allgemeines
 
 <sup>1</sup> Massgebend sind die Einkommens- und Vermögensverhältnisse der Eltern zu Beginn der Beitragsperiode. Grundlage bildet die letzte rechtskräftige Steuerveranlagung.
 
@@ -63,9 +66,9 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 <sup>4</sup> Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen zusammengerechnet und das Vermögen beider Elternteile berücksichtigt.
 
-###### § 6 bb) Ermittlung
+###### § 6[^3] bb) Ermittlung
 
-<sup>1</sup> Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsverfügung zur direkten Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100 000.-- übersteigenden Reinvermögens gemäss Veranlagungsverfügung zur Kantonssteuer.
+<sup>1</sup> Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsverfügung zur direkten Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 200 000.-- übersteigenden Reinvermögens gemäss Veranlagungsverfügung zur Kantonssteuer.
 
 <sup>2</sup> Zum Reineinkommen hinzugerechnet werden:
 
@@ -76,7 +79,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 - a) Fr. 4 000.-- für jedes Kind, zu dessen Unterhalt die Eltern verpflichtet sind;
 - b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a der Verordnung erfüllt sind;
-- c) Fr. 20 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
+- c) Fr. 30 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
 
 ###### § 7 b) Beitrag der auszubildenden Person – aa) Allgemeines
 
@@ -84,12 +87,12 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 <sup>2</sup> Der Beitrag ergibt sich aus dem zumutbaren Eigenerwerb pro Jahr zuzüglich der zumutbaren Vermögensleistung.
 
-###### § 8 bb) Ermittlung
+###### § 8[^4] bb) Ermittlung
 
 <sup>1</sup> Als zumutbarer Eigenerwerb pro Jahr gilt:
 
 - a) bei Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis (Lehre, Praktikum) 70 % des Bruttoeinkommens, mindestens jedoch Fr. 1 500.--.
-- b) bei Ausbildungen ohne Einkünfte aus dem Ausbildungsverhältnis 50 % des Bruttoeinkommens, mindestens jedoch Fr. 1 500.-- für Ausbildungen der Sekundärstufe II, Fr. 3 000.-- für Ausbildungen der Tertiär- und Quartärstufe.
+- b) bei Ausbildungen ohne Einkünfte aus dem Ausbildungsverhältnis 30 % des Bruttoeinkommens, mindestens jedoch Fr. 1 500.-- für Ausbildungen der Sekundärstufe II, Fr. 3 000.-- für Ausbildungen der Tertiär- und Quartärstufe.
 
 <sup>2</sup> Alle weiteren Einkünfte wie Unterhaltsbeiträge oder Renten, auf welche die auszubildende Person einen eigenen Anspruch hat, werden zu 50 % als Eigenerwerb angerechnet.
 
@@ -120,17 +123,18 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 <sup>4</sup> Die gesuchstellende Person hat auf die veränderten wirtschaftlichen Verhältnisse hinzuweisen und diese zusammen mit dem Gesuch zu belegen.
 
-###### § 11[^3] Massgebende Kosten – a) Ausbildungs- und Lebenshaltungskosten
+###### § 11[^5] Massgebende Kosten – a) Ausbildungs- und Lebenshaltungskosten
 
 <sup>1</sup> Für folgende ausbildungsbedingten Ausgaben werden die effektiven Kosten bis zum nachstehenden Maximum pro Jahr angerechnet:
 
 - a) Schul- und Studiengelder:
 
-|  | - Sekundärstufe II und Vorbildungen | Fr. | 5 000.-- |
-|---|---|---|---|
-|  | - Tertiär- und Quartärstufe | Fr. | 10 000.-- |
-| b) | Auswärtige Unterkunft und Verpflegung im Internat | Fr. | 8 500.-- |
-| c) | Reisekosten | Fr. | 3 000.-- |
+|  | - Sekundärstufe II und Vorbildungen | Fr. 5 000.-- |
+|---|---|---|
+|  | - Tertiär- und Quartärstufe | Fr. 10 000.-- |
+| b) | Auswärtige Unterkunft und Verpflegung im Internat | Fr. 8 500.-- |
+
+- c) Reisekosten Fr. 3 000.--
 
 <sup>2</sup> Für folgende ausbildungsbedingten Ausgaben werden die nachstehenden Pauschalen pro Jahr angerechnet:
 
@@ -144,12 +148,9 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 | d) | Auswärtige Unterkunft und Verpflegung: |  |
 |  | - bis 20-jährig | Fr. 8 500.-- |
 |  | - ab 20-jährig | Fr. 12 000.-- |
-
-- e) Übrige Auslagen (Kleider, Schuhe, Versicherung, Taschengeld):
-
-| - bis 20-jährig | Fr. | 1 800.-- |
-|---|---|---|
-| - ab 20-jährig | Fr. | 2 400.-- |
+| e) | Übrige Auslagen (Kleider, Schuhe, Versicherung, Taschengeld): |  |
+|  | - bis 20-jährig | Fr. 1 800.-- |
+|  | - ab 20-jährig | Fr. 2 400.-- |
 
 <sup>3</sup> Für jedes Kind, zu dessen Unterhalt die auszubildende
 
@@ -179,7 +180,7 @@ Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
 - b) Fr. 13 000.-- für Ausbildungen der Tertiär- und Quartärstufe;
 - c) Sie erhöhen sich für jedes in der Unterhaltspflicht der auszubildenden Person stehende Kind um Fr. 3 000.--.
 
-###### § 15[^4] Studiendarlehen
+###### § 15[^6] Studiendarlehen
 
 <sup>1</sup> Als Ergänzung zu Stipendien können Darlehen gewährt werden, wenn die Höhe des Stipendiums den ausgewiesenen Bedarf nicht zu decken vermag, auf Grund des berechneten Betrages kein Stipendium ausgerichtet werden kann, die vorausgesetzten Einnahmen aus anerkennenswerten Gründen nicht erzielt werden können oder die Beendigung der Ausbildung kurz bevor steht, die übliche Ausbildungsdauer aber bereits überschritten ist.
 
@@ -225,21 +226,19 @@ Das Amt für Berufsbildung entscheidet über die Gesuche um Ausbildungsbeiträge
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 19 Übergangsbestimmung
+###### § 19[^7] Übergangsbestimmung zur Änderung vom 11. September 2007
 
-<sup>1</sup> Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach dem 1. Juli 2003 werden nach neuem Recht berechnet.
-
-<sup>2</sup> Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn vor dem 1. Juli 2003 werden nach altem Recht berechnet, sofern das Gesuch bis am 30. Juni 2003 eingereicht wird. Auf nach dem 30. Juni 2003 eingereichte Gesuche kommt in jedem Fall das neue Recht zur Anwendung.
+Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach dem 1. Juli 2007 werden nach den geänderten Bestimmungen berechnet.
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^5] vom 28. Oktober 1986 wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^8] vom 28. Oktober 1986 wird aufgehoben.
 
 ###### § 21 Inkrafttreten
 
 <sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^6]
+<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^9]
 
 # Anhang 1
 
@@ -251,9 +250,12 @@ Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^
 
 Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 800.--.
 
-[^1]: Abl 2003 732 und Änderung vom 29. Juni 2004 (Abl 2004 1117).
+[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) und vom 11. September 2007 (GS 21-143).
 [^2]: SRSZ 661.110.
-[^3]: Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
-[^4]: Abs. 4 neue eingefügt am 29. Juni 2004.
-[^5]: GS 17-607.
-[^6]: Abl 2003 737; Änderung vom 29. Juni 2004 ist am 1. Juli 2004 in Kraft getreten.
+[^3]: Abs. 1 und Abs. 3 Bst. c in der Fassung vom 11. September 2007.
+[^4]: Abs. Bst. b in der Fassung vom 11. September 2007.
+[^5]: Abs. 2 Bst. e in der Fassung vom 29. Juni 2004.
+[^6]: Abs. 4 neue eingefügt am 29. Juni 2004.
+[^7]: Fassung vom 11. September 2007; Abs. 2 wird aufgehoben.
+[^8]: GS 17-607.
+[^9]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117) und vom 11. September 2007 am 21. September 2007 (Abl 2007 1706) in Kraft getreten.
