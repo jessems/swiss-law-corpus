@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2004-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20040624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20040624-it-pdf-a.pdf"
+version: "2007-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 dicembre 19772
 Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
 Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-(Stato 7 settembre 2004)
+(Stato 24 settembre 2007)
 
 Gli Stati partecipi della presente Convenzione,
 Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici,
@@ -48,7 +48,8 @@ Parimente desiderosi di fornire agli Stati partecipi mezzi e procedure suppletiv
 aiutarli ad identificare gli oggetti speziali,
 RU 1978 240; FF 1977 II 345
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1978 239
 3
@@ -248,7 +249,7 @@ hanno firmato la presente Convenzione, aperta alla firma in Nuova York il quatto
 
 Diritto spaziale
 
-Campo di applicazione della Convenzione il 24 giugno 2004
+Campo d'applicazione il 24 settembre 20076
 Stati partecipanti
 
 Ratifica
@@ -256,99 +257,104 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Agenzia Spaziale Europea (ESA)
+Algeria
 Antigua e Barbuda
-13 dicembre
 Argentina
-5 maggio
 Australia
-11 marzo
 Austria
-6 marzo
 Belarus
-26 gennaio
 Belgio
-24 febbraio
+Brasile
 Bulgaria
-11 maggio
 Canada
-4 agosto
+Ceca, Repubblica
 Cile
-17 settembre
 Cina
-12 dicembre
 Hong Konga
-6 giugno
-Cipro
-6 luglio
+Cipro**
 Corea (Sud)
-14 ottobre
 Cuba
-10 aprile
 Danimarca
-1° aprile
 Emirati Arabi Uniti
-7 novembre
 EUMETSAT
-10 luglio
-European Space Agency (ESA) 2 gennaio
 Francia
-17 dicembre
 Germania
-16 ottobre
 Giappone
-20 giugno
+Grecia
 India
-18 gennaio
 Indonesia
-16 luglio
+Italia
 Kazakstan
-11 gennaio
+Libano
 Liechtenstein
-26 febbraio
 Messico
-1° marzo
 Mongolia
-10 aprile
+Montenegro
 Niger
-22 dicembre
 Norvegia
-28 giugno
-Paesi Bassi
-26 gennaio
+Paesi Bassib
 Antille olandesi
-26 gennaio
 Aruba
-24 dicembre
-Pakistan
-27 febbraio
-Perù
-21 marzo
-Polonia
-22 novembre
-Regno Unito
-30 marzo
-Anguilla
-30 marzo
-Repubblica Ceca
+
+2 gennaio
+9 marzo
+13 dicembre
+5 maggio
+11 marzo
+6 marzo
+26 gennaio
+24 febbraio
+17 marzo
+11 maggio
+4 agosto
 22 febbraio
-Russia
-13 gennaio
-Saint Vincent e Grenadine
-27 aprile
-Seicelle
-28 dicembre
+17 settembre
+12 dicembre
+6 giugno
+6 luglio
+14 ottobre
+10 aprile
+1° aprile
+7 novembre
+10 luglio
+17 dicembre
+16 ottobre
+20 giugno
+27 maggio
+18 gennaio
+16 luglio
+8 dicembre
+11 gennaio
+12 aprile
+26 febbraio
+1° marzo
+10 aprile
+23 ottobre
+22 dicembre
+28 giugno
+26 gennaio
+26 gennaio
+24 dicembre
+
+6
+
 6
 
 Entrata in vigore
 
+1979
+2007 A
 1988 S
 1993
 1986 A
 1980
 1978
 1977
+2006 A
 1976
 1976
+1993 S
 1981 A
 1988 A
 1997 A
@@ -358,114 +364,95 @@ Entrata in vigore
 1977
 2000 A
 1997
-1979
 1975
 1979
 1983 A
+2003 A
 1982 A
 1997 A
+2005 A
 2001 A
+2006 A
 1999 A
 1977
 1985
+2006 S
 1976
 1995 A
 1981 A
 1981
 1985
-1986
-1979 A
-1978
-1978
-1978
-1993 S
-1978
-1999 S
-1977 A
 
-1° novembre
-5 maggio
-11 marzo
-6 marzo
-26 gennaio
-24 febbraio
-15 settembre
-15 settembre
-17 settembre
-12 dicembre
-1° luglio
-6 luglio
-14 ottobre
-10 aprile
-1° aprile
-7 novembre
-10 luglio
 2 gennaio
-15 settembre
-16 ottobre
-20 giugno
-18 gennaio
-16 luglio
-11 gennaio
-26 febbraio
-1° marzo
-10 aprile
-22 dicembre
-28 giugno
-26 gennaio
-26 gennaio
-1° gennaio
-27 febbraio
-21 marzo
-22 novembre
-30 marzo
-30 marzo
-1° gennaio
-13 gennaio
-27 ottobre
-28 dicembre
-
-1981
+1979
+9 marzo
+2007
+1° novembre 1981
+5 maggio
 1993
+11 marzo
 1986
+6 marzo
 1980
+26 gennaio
 1978
+24 febbraio
 1977
-1976
-1976
-1981
-1988
+17 marzo
+2006
+15 settembre 1976
+15 settembre 1976
+1° gennaio 1993
+17 settembre 1981
+12 dicembre 1988
+1° luglio
 1997
+6 luglio
 1978
+14 ottobre
 1981
+10 aprile
 1978
+1° aprile
 1977
-2000
+7 novembre 2000
+10 luglio
 1997
+15 settembre 1976
+16 ottobre
 1979
-1976
-1979
+20 giugno
 1983
+27 maggio
+2003
+18 gennaio
 1982
+16 luglio
 1997
+8 dicembre 2005
+11 gennaio
 2001
+12 aprile
+2006
+26 febbraio
 1999
+1° marzo
 1977
+10 aprile
 1985
-1976
+3 giugno
+2006
+22 dicembre 1976
+28 giugno
 1995
+26 gennaio
 1981
+26 gennaio
 1981
-1986
-1986
-1979
-1978
-1978
-1978
-1993
-1978
-1979
-1977
+1° gennaio 1986
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.790.3
 
@@ -478,65 +465,132 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Serbia e Montenegro
+Pakistan
+Perù
+Polonia
+Regno Unito
+Anguilla
+Territori sotto la sovranità
+territoriale del Regno Unito
+Russia
+Saint Vincent e Grenadine
+Seicelle
+Serbia
 Slovacchia
 Spagna
 Stati Uniti
 Svezia
 Svizzera
+Turchia*
 Ucraina
 Ungheria
 Uruguay
 
+27 febbraio
+21 marzo
+22 novembre
+30 marzo
+30 marzo
+
+1986
+1979 A
+1978
+1978
+1978
+
+27 febbraio
+21 marzo
+22 novembre
+30 marzo
+30 marzo
+
+1986
+1979
+1978
+1978
+1978
+
+30 marzo
+13 gennaio
+27 aprile
+28 dicembre
 12 marzo
 28 maggio
 20 dicembre
 15 settembre
 9 giugno
 15 febbraio
+21 giugno
 14 settembre
 26 ottobre
 18 agosto
 
-a
-
-Entrata in vigore
-
+1978
+1978
+1999 S
+1977 A
 2001 S
 1993 S
 1978 A
 1976
 1976
 1978
+2006 A
 1977
 1977
 1977 A
 
+30 marzo
+13 gennaio
+27 ottobre
+28 dicembre
 27 aprile
 1° gennaio
 20 dicembre
 15 settembre
 15 settembre
 15 febbraio
+21 giugno
 14 settembre
 26 ottobre
 18 agosto
 
+1978
+1978
+1979
+1977
 1992
 1993
 1978
 1976
 1976
 1978
+2006
 1977
 1977
 1977
 
-Dal 30 mar. 1978 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile anche alla
-RAS Hong Kong dal 1° lug. 1997.
+*
+**
+
+a
+
+b
+
+Entrata in vigore
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi originali
+possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 30 mar. 1978 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Al Reno in Europa.
 
 7
 
