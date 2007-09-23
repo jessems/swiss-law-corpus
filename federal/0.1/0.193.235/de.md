@@ -4,32 +4,33 @@ sr: "0.193.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4392_4392_4392"
 title: "Übereinkommen vom 15. Dezember 1992 über Vergleichs- und Schiedsverfahren innerhalb der KSZE (mit Finanzprotokoll)"
 lang: "de"
-version: "2001-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4392_4392_4392/20010903/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4392_4392_4392-20010903-de-pdf-a.pdf"
+version: "2007-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4392_4392_4392/20070924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4392_4392_4392-20070924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
+0.193.235
+
 Übereinkommen
 über Vergleichs- und Schiedsverfahren
 innerhalb der KSZE1
-
-0.193.235
-
 Abgeschlossen in Stockholm am 15. Dezember 1992
 Von der Bundesversammlung genehmigt am 6. Dezember 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Dezember 1993
 In Kraft getreten für die Schweiz am 5. Dezember 1994
 
-(Stand am 26. November 2002)
+(Stand am 24. September 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 die Teilnehmerstaaten der Konferenz über Sicherheit und Zusammenarbeit in Europa sind,
 im Bewusstsein ihrer Verpflichtung aus Artikel 2 Absatz 3 und Artikel 33 der Charta
 der Vereinten Nationen, ihre Streitigkeiten friedlich beizulegen;
-hervorhebend, dass sie in keiner Weise beabsichtigen, die Zuständigkeit anderer bestehender Einrichtungen oder Mechanismen, einschliesslich des Internationalen Gerichtshofs, des Europäischen Gerichtshofs für Menschenrechte, des Gerichtshofs der
-Europäischen Gemeinschaften und des Ständigen Schiedshofs, zu beeinträchtigen;
+hervorhebend, dass sie in keiner Weise beabsichtigen, die Zuständigkeit anderer
+bestehender Einrichtungen oder Mechanismen, einschliesslich des Internationalen
+Gerichtshofs, des Europäischen Gerichtshofs für Menschenrechte, des Gerichtshofs
+der Europäischen Gemeinschaften und des Ständigen Schiedshofs, zu beeinträchtigen;
 in Bekräftigung ihrer feierlichen Verpflichtung, Streitigkeiten mit friedlichen Mitteln beizulegen, und ihres Beschlusses, Mechanismen zur Beilegung von Streitigkeiten zwischen Teilnehmerstaaten zu entwickeln;
 eingedenk dessen, dass allein schon die vollständige Verwirklichung aller
 KSZE-Prinzipien und -Verpflichtungen ein wesentliches Element zur Verhinderung
@@ -40,6 +41,19 @@ La Valletta angenommen und von dem KSZE-Rat der Aussenminister auf seinem
 Treffen am 19. und 20. Juni 1991 in Berlin gebilligt wurde, enthalten sind; sind wie
 folgt übereingekommen:
 
+AS 1995 4392; BBl 1993 II 1153
+1
+Neue Bezeichnung seit 1. Jan. 1995: «Organisation für Sicherheit und Zusammenarbeit in
+Europa (OSZE)»
+2
+Art. 1 Abs. 1 des BB vom 6. Dez. 1993 (AS 1994 1044)
+
+1
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
+
 Kapitel I
 Allgemeine Bestimmungen
 Art. 1
@@ -49,20 +63,7 @@ Errichtung des Gerichtshofs
 Es wird ein Vergleichs- und Schiedsgerichtshof errichtet, der die Aufgabe hat, durch
 das Mittel des Vergleichs und gegebenenfalls der Schiedsgerichtsbarkeit die Streitigkeiten beizulegen, die ihm gemäss den Bestimmungen dieses Übereinkommens
 unterbreitet werden.
-AS 1995 4392; BBl 1993 II 1153
-1
-Neue Bezeichnung seit 1. Jan. 1995: «Organisation für Sicherheit und Zusammenarbeit
-in Europa (OSZE)»
-2
-Art. 1 Abs. 1 des BB vom 6. Dez. 1993 (SR 193.7)
-
-1
-
-0.193.235
-
 Art. 2
-
-Regelung internationaler Streitigkeiten
 
 Vergleichskommissionen und Schiedsgerichte
 
@@ -93,28 +94,29 @@ dessen Amtszeit entspricht der verbleibenden Amtszeit seines Vorgängers.
 fort, mit denen sie bereits befasst sind.
 (5) Die Namen der Schlichter werden dem Kanzler notifiziert, der sie in eine Liste
 einträgt, welche dem KSZE-Sekretariat zur Weiterleitung an die KSZE-Teilnehmerstaaten übermittelt wird.
-Art. 4
-
-Ernennung der Schiedsrichter
-
-(1) Jeder Vertragsstaat dieses Übereinkommens ernennt innerhalb von zwei Monaten nach Inkrafttreten des Übereinkommens einen Schiedsrichter und einen Stellvertreter, die seine eigenen Staatsangehörigen oder Staatsangehörige eines anderen
-KSZE-Teilnehmerstaats sein können. Ein Staat, der nach Inkrafttreten dieses Übereinkommens Vertragspartei wird, ernennt seinen Schiedsrichter und dessen Stellvertreter innerhalb von zwei Monaten, nachdem das Übereinkommen für ihn in
-Kraft getreten ist.
 
 2
 
 Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
+Art. 4
+
 0.193.235
 
+Ernennung der Schiedsrichter
+
+(1) Jeder Vertragsstaat dieses Übereinkommens ernennt innerhalb von zwei Monaten nach Inkrafttreten des Übereinkommens einen Schiedsrichter und einen Stellvertreter, die seine eigenen Staatsangehörigen oder Staatsangehörige eines anderen
+KSZE-Teilnehmerstaats sein können. Ein Staat, der nach Inkrafttreten dieses Übereinkommens Vertragspartei wird, ernennt seinen Schiedsrichter und dessen Stellvertreter innerhalb von zwei Monaten, nachdem das Übereinkommen für ihn in Kraft
+getreten ist.
 (2) Die Schiedsrichter und ihre Stellvertreter müssen die in ihrem Staat für die
 höchsten richterlichen Ämter erforderlichen Voraussetzungen erfüllen oder Völkerrechtsgelehrte von anerkanntem Ruf sein.
 (3) Die Schiedsrichter und ihre Stellvertreter werden für eine Amtszeit von sechs
-Jahren ernannt; einmalige Wiederemennung ist zulässig. Während ihrer Amtszeit
+Jahren ernannt; einmalige Wiederernennung ist zulässig. Während ihrer Amtszeit
 können sie vom ernennenden Staat nicht abberufen werden. Im Fall des Todes, des
 Rücktritts oder einer vom Präsidium anerkannten Verhinderung eines Schiedsrichters tritt sein Stellvertreter an seine Stelle.
 (4) Wenn ein Schiedsrichter und sein Stellvertreter sterben, zurücktreten oder beide
-verhindert sind, wobei die Verhinderung vom Präsidium anerkannt ist, werden Neuernennungen gemäss Absatz 1 vorgenommen. Der neue Schiedsrichter und sein
+verhindert sind, wobei die Verhinderung vom Präsidium anerkannt ist, werden
+Neuernennungen gemäss Absatz 1 vorgenommen. Der neue Schiedsrichter und sein
 Stellvertreter beenden die Amtszeit ihrer Vorgänger.
 (5) Die Verfahrensordnung des Gerichtshofs kann eine teilweise Neuernennung der
 Schiedsrichter und ihrer Stellvertreter vorsehen.
@@ -136,8 +138,15 @@ Vorrechte und Immunitäten
 Die Schlichter, die Schiedsrichter, der Kanzler sowie die Bevollmächtigten und die
 Rechtsbeistände der Streitparteien geniessen bei der Wahrnehmung ihrer Aufgaben
 im Hoheitsgebiet der Vertragsstaaten dieses Übereinkommens die Vorrechte und
-Immunitäten, die den mit dem Internationalen Gerichtshof im Zusammenhang stehenden Personen gewährt werden.
+Immunitäten, die den mit dem Internationalen Gerichtshof im Zusammenhang
+stehenden Personen gewährt werden.
+
+3
+
+0.193.235
 Art. 7
+
+Regelung internationaler Streitigkeiten
 
 Präsidium des Gerichtshofs
 
@@ -147,32 +156,28 @@ ihren eigenen Reihen gewählt. Der Präsident führt den Vorsitz im Präsidium.
 (3) Die Schlichter und die Schiedsrichter wählen aus ihren eigenen Reihen je zwei
 Mitglieder des Präsidiums und deren Stellvertreter.
 (4) Das Präsidium wählt seinen Vizepräsidenten aus den Reihen seiner Mitglieder.
-Ist der Präsident ein Schiedsrichter, so wird ein Schlichter zum Vizepräsidenten ge-
-
-3
-
-0.193.235
-
-Regelung internationaler Streitigkeiten
-
-wählt; ist der Präsident ein Schlichter, so wird ein Schiedsrichter zum Vizepräsidenten gewählt.
+Ist der Präsident ein Schiedsrichter, so wird ein Schlichter zum Vizepräsidenten
+gewählt; ist der Präsident ein Schlichter, so wird ein Schiedsrichter zum Vizepräsidenten gewählt.
 (5) Die Verfahrensordnung des Gerichtshofs legt die Verfahren für die Wahl des
 Präsidenten und der anderen Mitglieder des Präsidiums und deren Stellvertreter fest.
 Art. 8
 
 Entscheidungsfindungsverfahren
 
-(1) Die Entscheidungen des Gerichtshofs werden mit der Mehrheit der an der Abstimmung teilnehmenden Mitglieder gefasst. Stimmenthaltungen gelten als nicht abgegebene Stimmen.
+(1) Die Entscheidungen des Gerichtshofs werden mit der Mehrheit der an der Abstimmung teilnehmenden Mitglieder gefasst. Stimmenthaltungen gelten als nicht
+abgegebene Stimmen.
 (2) Die Entscheidungen des Präsidiums werden mit der Mehrheit seiner Mitglieder
 gefasst.
-(3) Die Entscheidungen der Vergleichskommissionen und der Schiedsgerichte werden mit der Mehrheit ihrer Mitglieder gefasst; Stimmenthaltung ist nicht zulässig.
+(3) Die Entscheidungen der Vergleichskommissionen und der Schiedsgerichte
+werden mit der Mehrheit ihrer Mitglieder gefasst; Stimmenthaltung ist nicht zulässig.
 (4) Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 Art. 9
 
 Kanzler
 
-Der Gerichtshof ernennt seinen Kanzler und kann für die Ernennung der erforderlichen sonstigen Bediensteten sorgen. Die Personalordnung für die Kanzlei wird vom
-Präsidium ausgearbeitet und von den Vertragsstaaten dieses Übereinkommens angenommen.
+Der Gerichtshof ernennt seinen Kanzler und kann für die Ernennung der erforderlichen sonstigen Bediensteten sorgen. Die Personalordnung für die Kanzlei wird
+vom Präsidium ausgearbeitet und von den Vertragsstaaten dieses Übereinkommens
+angenommen.
 Art. 10
 
 Sitz
@@ -186,22 +191,23 @@ Verfahrensordnung des Gerichtshofs
 
 (1) Der Gerichtshof gibt sich eine Verfahrensordnung, die der Billigung durch die
 Vertragsstaaten dieses Übereinkommens bedarf.
-(2) Die Verfahrensordnung des Gerichtshofs legt insbesondere die Verfahrensregeln
-fest, die von den Vergleichskommissionen und den Schiedsgerichten anzuwenden
-sind, die aufgrund dieses Übereinkommens gebildet werden. Sie bezeichnet die Regeln, von denen die Streitparteien auch einvernehmlich nicht abweichen dürfen.
-Art. 12
-
-Arbeitssprachen
-
-Die Verfahrensordnung des Gerichtshofs legt Regeln für die Verwendung der Sprachen fest.
 
 4
 
 Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
-Art. 13
-
 0.193.235
+
+(2) Die Verfahrensordnung des Gerichtshofs legt insbesondere die Verfahrensregeln
+fest, die von den Vergleichskommissionen und den Schiedsgerichten anzuwenden
+sind, die aufgrund dieses Übereinkommens gebildet werden. Sie bezeichnet die
+Regeln, von denen die Streitparteien auch einvernehmlich nicht abweichen dürfen.
+Art. 12
+
+Arbeitssprachen
+
+Die Verfahrensordnung des Gerichtshofs legt Regeln für die Verwendung der Sprachen fest.
+Art. 13
 
 Finanzprotokoll
 
@@ -221,7 +227,7 @@ Art. 15
 Mitteilung über Ersuchen um Vergleichs- oder Schiedsverfahren
 
 Der Kanzler des Gerichtshofs teilt dem KSZE-Sekretariat alle Ersuchen um Vergleichs- oder Schiedsverfahren zum Zweck der unverzüglichen Weiterleitung an die
-KSZE-Teilhehmerstaaten mit.
+KSZE-Teilnehmerstaaten mit.
 Art. 16
 
 Verhaltensregeln für die Parteien – Einstweilige Massnahmen
@@ -239,6 +245,11 @@ Verfahrenskosten
 
 Die Streitparteien und jede einem Verfahren beitretende Partei tragen ihre eigenen
 Kosten.
+5
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
 
 Kapitel II
 Zuständigkeit
@@ -248,12 +259,6 @@ Zuständigkeit der Kommission und des Gerichts
 
 (1) Jeder Vertragsstaat dieses Übereinkommens kann einer Vergleichskommission
 jede Streitigkeit mit einem anderen Vertragsstaat unterbreiten, die nicht in angemessener Frist durch Verhandlung beigelegt worden ist.
-5
-
-0.193.235
-
-Regelung internationaler Streitigkeiten
-
 (2) Streitigkeiten können einem Schiedsgericht unter den in Artikel 26 angeführten
 Voraussetzungen unterbreitet werden.
 Art. 19
@@ -264,9 +269,8 @@ Wahrung bestehender Mittel der Streitbeilegung
 gebildet wurden, werden in dieser nicht weiter tätig:
 a)
 
-wenn die Streitigkeit, bevor sie der Kommission oder dem Gericht unterbreitet worden ist, einem Gerichtshof oder einem Schiedsgericht vorgelegt
-worden war, dessen Zuständigkeit in der Streitigkeit die beteiligten Parteien
-anzuerkennen rechtlich verpflichtet sind, oder wenn eine solche Instanz bereits eine Sachentscheidung über die Streitigkeit getroffen hat;
+wenn die Streitigkeit, bevor sie der Kommission oder dem Gericht unterbreitet worden ist, einem Gerichtshof oder einem Schiedsgericht vorgelegt worden war, dessen Zuständigkeit in der Streitigkeit die beteiligten Parteien anzuerkennen rechtlich verpflichtet sind, oder wenn eine solche Instanz bereits
+eine Sachentscheidung über die Streitigkeit getroffen hat;
 
 b)
 
@@ -278,25 +282,29 @@ Parteien übereingekommen sind, die Beilegung der Streitigkeit ausschliesslich m
 (2) Eine für eine Streitigkeit gebildete Vergleichskommission wird nicht weiter tätig
 – selbst wenn ihr die Streitigkeit bereits unterbreitet wurde –, wenn eine oder alle
 Parteien die Streitigkeit einem Gerichtshof oder Schiedsgericht unterbreiten, dessen
-Zuständigkeit in der Streitigkeit die beteiligten Parteien anzuerkennen rechtlich verpflichtet sind.
+Zuständigkeit in der Streitigkeit die beteiligten Parteien anzuerkennen rechtlich
+verpflichtet sind.
 (3) Eine Vergleichskommission setzt die Prüfung einer Streitigkeit aus, wenn diese
 einem anderen Organ vorgelegt worden ist, das die Zuständigkeit hat, Vorschläge zu
-derselben Streitigkeit abzugeben. Kann die Streitigkeit durch diese vorherigen Bemühungen nicht beigelegt werden, so nimmt die Kommission auf Ersuchen der
-Streitparteien oder einer von ihnen ihre Arbeit vorbehaltlich des Artikels 26 Absatz
-1 wieder auf.
+derselben Streitigkeit abzugeben. Kann die Streitigkeit durch diese vorherigen
+Bemühungen nicht beigelegt werden, so nimmt die Kommission auf Ersuchen der
+Streitparteien oder einer von ihnen ihre Arbeit vorbehaltlich des Artikels 26 Absatz 1 wieder auf.
 (4) Ein Staat kann zum Zeitpunkt der Unterzeichnung, Ratifikation oder des Beitritts zu diesem Übereinkommen einen Vorbehalt anbringen, um die Vereinbarkeit
-des in diesem Übereinkommen festgelegten Streitbeilegungsmechanismus mit anderen Mitteln der Streitbeilegung sicherzustellen, die sich aus internationalen Verpflichtungen ergeben, die auf diesen Staat anwendbar sind.
-(5) Gelangen die Parteien zu irgendeinem Zeitpunkt zu einer Beilegung ihrer Streitigkeit, so streicht die Kommission oder das Gericht die Streitigkeit aus ihrer Liste,
-sobald eine schriftliche Bestätigung aller beteiligten Parteien eingegangen ist, dass
-sie eine Beilegung der Streitigkeit erreicht haben.
-(6) Haben die Streitparteien unterschiedliche Auffassungen über die Zuständigkeit
-der Kommission oder des Gerichts, so entscheidet die Kommission oder das Gericht.
+des in diesem Übereinkommen festgelegten Streitbeilegungsmechanismus mit
+anderen Mitteln der Streitbeilegung sicherzustellen, die sich aus internationalen
+Verpflichtungen ergeben, die auf diesen Staat anwendbar sind.
 
 6
 
 Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
 0.193.235
+
+(5) Gelangen die Parteien zu irgendeinem Zeitpunkt zu einer Beilegung ihrer Streitigkeit, so streicht die Kommission oder das Gericht die Streitigkeit aus ihrer Liste,
+sobald eine schriftliche Bestätigung aller beteiligten Parteien eingegangen ist, dass
+sie eine Beilegung der Streitigkeit erreicht haben.
+(6) Haben die Streitparteien unterschiedliche Auffassungen über die Zuständigkeit
+der Kommission oder des Gerichts, so entscheidet die Kommission oder das Gericht.
 
 Kapitel III
 Vergleichsverfahren
@@ -305,19 +313,21 @@ Art. 20
 Ersuchen um Bildung einer Vergleichskommission
 
 (1) Jeder Vertragsstaat dieses Übereinkommens kann einen Antrag an den Kanzler
-richten, in dem er um Bildung einer Vergleichskommission für eine Streitigkeit zwischen sich und einem oder mehreren anderen Vertragsstaaten ersucht. Zwei oder
+richten, in dem er um Bildung einer Vergleichskommission für eine Streitigkeit
+zwischen sich und einem oder mehreren anderen Vertragsstaaten ersucht. Zwei oder
 mehr Vertragsstaaten können auch gemeinsam einen Antrag an den Kanzler richten.
-(2) Die Bildung einer Vergleichskommission kann auch aufgrund einer Vereinbarung zwischen zwei oder mehr Vertragsstaaten oder zwischen einem oder mehreren
-Vertragsstaaten und einem oder mehreren anderen KSZE-Teilnehmerstaaten beantragt werden. Die Vereinbarung wird dem Kanzler notifiziert.
+(2) Die Bildung einer Vergleichskommission kann auch aufgrund einer Vereinbarung zwischen zwei oder mehr Vertragsstaaten oder zwischen einem oder mehreren Vertragsstaaten und einem oder mehreren anderen KSZE-Teilnehmerstaaten
+beantragt werden. Die Vereinbarung wird dem Kanzler notifiziert.
 Art. 21
 
 Bildung der Vergleichskommission
 
 (1) Jede Streitpartei bestellt anhand der gemäss Artikel 3 erstellten Liste der
 Schlichter einen Schlichter zum Mitglied der Kommission.
-(2) Sind mehr als zwei Staaten Parteien derselben Streitigkeit, so können die Staaten mit gleichen Interessen einvernehmlich einen einzigen Schlichter bestellen. Wird
-ein solches Einvernehmen nicht erzielt, so bestellt jede der beiden Seiten der Streitigkeit die gleiche Anzahl von Schlichtern bis zu einer vom Präsidium bestimmten
-Höchstzahl.
+(2) Sind mehr als zwei Staaten Parteien derselben Streitigkeit, so können die Staaten
+mit gleichen Interessen einvernehmlich einen einzigen Schlichter bestellen. Wird ein
+solches Einvernehmen nicht erzielt, so bestellt jede der beiden Seiten der Streitigkeit
+die gleiche Anzahl von Schlichtern bis zu einer vom Präsidium bestimmten Höchstzahl.
 (3) Ein Staat, der Partei einer der Vergleichskommission unterbreiteten Streitigkeit
 ist, ohne Vertragspartei dieses Übereinkommens zu sein, kann eine Person entweder
 anhand der gemäss Artikel 3 erstellten Liste der Schlichter oder unter anderen Personen, die Staatsangehörige eines KSZE-Teilnehmerstaats sind, zum Mitglied der
@@ -325,13 +335,9 @@ Kommission bestellen. In diesem Fall haben diese Personen zum Zweck der Prüfung
 der Streitigkeit dieselben Rechte und Pflichten wie die anderen Mitglieder der
 Kommission. Sie üben ihre Aufgaben in voller Unabhängigkeit aus und geben die in
 Artikel 5 vorgesehene Erklärung ab, bevor sie ihren Sitz in der Kommission einnehmen.
-(4) Sobald der Antrag oder die Vereinbarung eingegangen ist, mit denen die Streitparteien um Bildung einer Vergleichskommission ersuchen, konsultiert der Präsident des Gerichtshofs die Streitparteien hinsichtlich der Zusammensetzung der übrigen Kommission.
-(5) Das Präsidium bestellt drei weitere Schlichter zu Mitgliedern der Kommission.
-Diese Zahl kann vom Präsidium erhöht oder verringert werden, sie muss jedoch ungerade sein. Mitglieder des Präsidiums und ihre Stellvertreter, die auf der Liste der
-Schlichter stehen, können zu Kommissionsmitgliedern bestellt werden.
-(6) Die Kommission wählt ihren Vorsitzenden aus den Reihen der vom Präsidium
-bestellten Mitglieder.
-(7) Die Verfahrensordnung des Gerichtshofs legt die Verfahren fest, die Anwendung finden, wenn eines der bestellten Kommissionsmitglieder abgelehnt wird oder
+(4) Sobald der Antrag oder die Vereinbarung eingegangen ist, mit denen die Streitparteien um Bildung einer Vergleichskommission ersuchen, konsultiert der Präsident
+des Gerichtshofs die Streitparteien hinsichtlich der Zusammensetzung der übrigen
+Kommission.
 
 7
 
@@ -339,6 +345,13 @@ bestellten Mitglieder.
 
 Regelung internationaler Streitigkeiten
 
+(5) Das Präsidium bestellt drei weitere Schlichter zu Mitgliedern der Kommission.
+Diese Zahl kann vom Präsidium erhöht oder verringert werden, sie muss jedoch
+ungerade sein. Mitglieder des Präsidiums und ihre Stellvertreter, die auf der Liste
+der Schlichter stehen, können zu Kommissionsmitgliedern bestellt werden.
+(6) Die Kommission wählt ihren Vorsitzenden aus den Reihen der vom Präsidium
+bestellten Mitglieder.
+(7) Die Verfahrensordnung des Gerichtshofs legt die Verfahren fest, die Anwendung finden, wenn eines der bestellten Kommissionsmitglieder abgelehnt wird oder
 zu Beginn oder im Verlauf des Verfahrens verhindert ist oder sich weigert, als
 Kommissionsmitglied tätig zu sein.
 (8) Jede Frage bezüglich der Anwendung dieses Artikels wird vom Präsidium als
@@ -351,36 +364,46 @@ Verfahren zur Bildung einer Vergleichskommission
 sind in dem Antrag der Streitgegenstand, die Partei oder die Parteien, gegen die sich
 der Antrag richtet, sowie der Name des Schlichters oder der Schlichter anzugeben,
 die von der oder den antragstellenden Streitparteien bestellt werden. In dem Antrag
-sind auch kurz die bereits in Anspruch genommenen Mittel der Streitbeilegung anzugeben.
-(2) Sobald ein Antrag eingegangen ist, notifiziert der Kanzler dies der oder den anderen in dem Antrag angegebenen Streitparteien. Die andere oder anderen Streitparteien bestellen innerhalb von fünfzehn Tagen nach der Notifikation den oder die
+sind auch kurz die bereits in Anspruch genommenen Mittel der Streitbeilegung
+anzugeben.
+(2) Sobald ein Antrag eingegangen ist, notifiziert der Kanzler dies der oder den
+anderen in dem Antrag angegebenen Streitparteien. Die andere oder anderen Streitparteien bestellen innerhalb von fünfzehn Tagen nach der Notifikation den oder die
 Schlichter ihrer Wahl zum Mitglied der Kommission. Haben eine oder mehrere
 Streitparteien innerhalb dieser Frist das oder die Kommissionsmitglieder, zu deren
 Bestellung sie berechtigt sind, nicht bestellt, so bestellt das Präsidium die entsprechende Anzahl von Schlichtern. Diese Bestellung wird aus den Reihen der gemäss
-Artikel 3 von der oder von jeder betroffenen Partei ernannten Schlichter vorgenommen, oder, sollten diese Parteien noch keine Schlichter ernannt haben, aus den Reihen der anderen Schlichter, die nicht von der oder den anderen Streitparteien ernannt wurden.
-(3) Wird mittels einer Vereinbarung um Bildung einer Vergleichskommission ersucht, so ist in der Vereinbarung der Streitgegenstand anzugeben. Gibt es keine völlige oder teilweise Übereinstimmung hinsichtlich des Streitgegenstands, so kann jede beteiligte Partei ihren eigenen Standpunkt zu dem Streitgegenstand darlegen.
+Artikel 3 von der oder von jeder betroffenen Partei ernannten Schlichter vorgenommen, oder, sollten diese Parteien noch keine Schlichter ernannt haben, aus den
+Reihen der anderen Schlichter, die nicht von der oder den anderen Streitparteien
+ernannt wurden.
+(3) Wird mittels einer Vereinbarung um Bildung einer Vergleichskommission
+ersucht, so ist in der Vereinbarung der Streitgegenstand anzugeben. Gibt es keine
+völlige oder teilweise Übereinstimmung hinsichtlich des Streitgegenstands, so kann
+jede beteiligte Partei ihren eigenen Standpunkt zu dem Streitgegenstand darlegen.
 (4) Gleichzeitig mit dem Ersuchen um Bildung einer Vergleichskommission mittels
 Vereinbarung notifiziert jede Partei dem Kanzler den Namen des Schlichters oder
 der Schlichter, die sie zu Mitgliedern der Kommission bestellt hat.
+
+8
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
 Art. 23
+
+0.193.235
 
 Vergleichsverfahren
 
-(1) Das Vergleichsverfahren ist vertraulich; alle Streitparteien haben das Recht, gehört zu werden. Vorbehaltlich der Artikel 10 und 11 und der Verfahrensordnung des
-Gerichtshofs bestimmt die Vergleichskommission nach Konsultation der Streitparteien das Verfahren.
+(1) Das Vergleichsverfahren ist vertraulich; alle Streitparteien haben das Recht,
+gehört zu werden. Vorbehaltlich der Artikel 10 und 11 und der Verfahrensordnung
+des Gerichtshofs bestimmt die Vergleichskommission nach Konsultation der Streitparteien das Verfahren.
 (2) Sofern die Streitparteien damit einverstanden sind, kann die Vergleichskommission jeden Vertragsstaat dieses Übereinkommens, der ein Interesse an der Beilegung
 der Streitigkeit hat, zum Beitritt zum Verfahren einladen.
 Art. 24
 
 Ziel des Vergleichs
 
-Die Vergleichskommission hilft den Parteien, eine Beilegung ihrer Streitigkeit gemäss dem Völkerrecht und ihren KSZE-Verpflichtungen zu finden.
-8
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
-
+Die Vergleichskommission hilft den Parteien, eine Beilegung ihrer Streitigkeit
+gemäss dem Völkerrecht und ihren KSZE-Verpflichtungen zu finden.
 Art. 25
-
-0.193.235
 
 Ergebnis des Vergleichs
 
@@ -398,27 +421,12 @@ Vorsitzenden der Kommission mitzuteilen, ob sie bereit sind, die vorgeschlagene
 Lösung anzunehmen.
 (4) Nimmt eine Streitpartei die vorgeschlagene Lösung nicht an, so sind die anderen
 Parteien nicht länger an ihre eigene Annahme der Lösung gebunden.
-(5) Haben die Streitparteien die vorgeschlagene Lösung nicht innerhalb der in Absatz 3 festgelegten Frist angenommen, so wird der Bericht dem KSZE-Rat über den
-Ausschuss Hoher Beamter zugeleitet.
+(5) Haben die Streitparteien die vorgeschlagene Lösung nicht innerhalb der in
+Absatz 3 festgelegten Frist angenommen, so wird der Bericht dem KSZE-Rat über
+den Ausschuss Hoher Beamter zugeleitet.
 (6) Ein Bericht zur sofortigen Notifikation des KSZE-Rates über den Ausschuss
 Hoher Beamter wird auch über die Umstände erstellt, unter denen eine Partei nicht
 zum Vergleichsverfahren erscheint oder ein Verfahren nach dessen Beginn verlässt.
-
-Kapitel IV
-Schiedsverfahren
-Art. 26
-
-Ersuchen um Bildung eines Schiedsgerichts
-
-(1) Ein Ersuchen um ein Schiedsverfahren kann jederzeit aufgrund einer Vereinbarung zwischen zwei oder mehr Vertragsstaaten dieses Übereinkommens oder zwischen einem oder mehreren Vertragsstaaten des Übereinkommens und einem oder
-mehreren anderen KSZE-Teilnehmerstaaten gestellt werden.
-(2) Die Vertragsstaaten dieses Übereinkommens können jederzeit durch eine an den
-Verwahrer gerichtete Mitteilung erklären, dass sie unter dem Vorbehalt der Gegenseitigkeit die Zuständigkeit eines Schiedsgerichts ipso facto und ohne besondere
-Übereinkunft als obligatorisch anerkennen. Diese Erklärung kann für unbestimmte
-Zeit oder für eine bestimmte Zeit abgegeben werden. Sie kann für alle Streitigkeiten
-gelten oder Streitigkeiten ausschliessen, die Fragen ihrer territorialen Integrität oder
-ihrer Landesverteidigung, ihrer Hoheitsansprüche auf Landgebiete oder konkurrierende Ansprüche hinsichtlich der Hoheitsgewalt über andere Gebiete berühren.
-(3) Ein Ersuchen um ein Schiedsverfahren gegen einen Vertragsstaat dieses Übereinkommens, der eine Erklärung nach Absatz 2 abgegeben hat, kann erst nach Ab-
 
 9
 
@@ -426,12 +434,29 @@ ihrer Landesverteidigung, ihrer Hoheitsansprüche auf Landgebiete oder konkurrie
 
 Regelung internationaler Streitigkeiten
 
-lauf von dreissig Tagen mittels eines Antrags an den Kanzler gestellt werden, nachdem der Bericht der mit der Streitigkeit befassten Vergleichskommission an den
+Kapitel IV
+Schiedsverfahren
+Art. 26
+
+Ersuchen um Bildung eines Schiedsgerichts
+
+(1) Ein Ersuchen um ein Schiedsverfahren kann jederzeit aufgrund einer Vereinbarung zwischen zwei oder mehr Vertragsstaaten dieses Übereinkommens oder
+zwischen einem oder mehreren Vertragsstaaten des Übereinkommens und einem
+oder mehreren anderen KSZE-Teilnehmerstaaten gestellt werden.
+(2) Die Vertragsstaaten dieses Übereinkommens können jederzeit durch eine an den
+Verwahrer gerichtete Mitteilung erklären, dass sie unter dem Vorbehalt der Gegenseitigkeit die Zuständigkeit eines Schiedsgerichts ipso facto und ohne besondere
+Übereinkunft als obligatorisch anerkennen. Diese Erklärung kann für unbestimmte
+Zeit oder für eine bestimmte Zeit abgegeben werden. Sie kann für alle Streitigkeiten
+gelten oder Streitigkeiten ausschliessen, die Fragen ihrer territorialen Integrität oder
+ihrer Landesverteidigung, ihrer Hoheitsansprüche auf Landgebiete oder konkurrierende Ansprüche hinsichtlich der Hoheitsgewalt über andere Gebiete berühren.
+(3) Ein Ersuchen um ein Schiedsverfahren gegen einen Vertragsstaat dieses Übereinkommens, der eine Erklärung nach Absatz 2 abgegeben hat, kann erst nach Ablauf von dreissig Tagen mittels eines Antrags an den Kanzler gestellt werden, nachdem der Bericht der mit der Streitigkeit befassten Vergleichskommission an den
 KSZE-Rat gemäss Artikel 25 Absatz 5 übermittelt worden ist.
 (4) Wird eine Streitigkeit gemäss diesem Artikel einem Schiedsgericht unterbreitet,
 so kann das Gericht von sich aus oder auf Ersuchen einer oder aller Streitparteien
-einstweilige Massnahmen bezeichnen, welche von den Streitparteien ergriffen werden sollten, um zu verhindern, dass sich die Streitigkeit verschärft, ihre Beilegung
-erschwert oder durch das Verhalten einer oder mehrerer Streitparteien die Durchsetzbarkeit eines künftigen Spruchs des Schiedsgerichts unmöglich gemacht wird.
+einstweilige Massnahmen bezeichnen, welche von den Streitparteien ergriffen
+werden sollten, um zu verhindern, dass sich die Streitigkeit verschärft, ihre Beilegung erschwert oder durch das Verhalten einer oder mehrerer Streitparteien die
+Durchsetzbarkeit eines künftigen Spruchs des Schiedsgerichts unmöglich gemacht
+wird.
 Art. 27
 
 Einem Schiedsgericht unterbreitete Fälle
@@ -441,10 +466,18 @@ wird darin der Streitgegenstand angegeben. Gibt es keine völlige oder teilweise
 Übereinstimmung hinsichtlich des Streitgegenstands, so kann jede beteiligte Partei
 ihren eigenen Standpunkt zu dem Streitgegenstand darlegen.
 (2) Wird mittels eines Antrags ein Ersuchen um ein Schiedsverfahren gestellt, so
-werden darin der Streitgegenstand, der oder die Vertragsstaaten dieses Übereinkommens, gegen die sich der Antrag richtet, sowie die wesentlichen Punkte in sachlicher und rechtlicher Hinsicht angegeben, auf denen der Antrag beruht. Sobald der
-Antrag eingegangen ist, notifiziert der Kanzler dies dem oder den anderen in dem
-Antrag genannten Vertragsstaaten.
+werden darin der Streitgegenstand, der oder die Vertragsstaaten dieses Übereinkommens, gegen die sich der Antrag richtet, sowie die wesentlichen Punkte in
+sachlicher und rechtlicher Hinsicht angegeben, auf denen der Antrag beruht. Sobald
+der Antrag eingegangen ist, notifiziert der Kanzler dies dem oder den anderen in
+dem Antrag genannten Vertragsstaaten.
+
+10
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
 Art. 28
+
+0.193.235
 
 Bildung des Schiedsgerichts
 
@@ -454,38 +487,45 @@ gebildet.
 Amts wegen Mitglieder des Gerichts. Sind mehr als zwei Staaten Parteien derselben
 Streitigkeit, so können die Staaten mit gleichen Interessen einvernehmlich einen
 einzigen Schiedsrichter bestellen.
-(3) Das Präsidium bestellt aus den Reihen der Schiedsrichter eine Anzahl von Mitgliedern des Schiedsgerichts, so dass die Anzahl der von ihm bestellten Mitglieder
-die der von Amts wegen tätigen um mindestens eins übersteigt. Die Mitglieder des
-Präsidiums und ihre Stellvertreter, die auf der Liste der Schiedsrichter stehen, können zu Mitgliedern des Gerichts bestellt werden.
+(3) Das Präsidium bestellt aus den Reihen der Schiedsrichter eine Anzahl von
+Mitgliedern des Schiedsgerichts, so dass die Anzahl der von ihm bestellten Mitglieder die der von Amts wegen tätigen um mindestens eins übersteigt. Die Mitglieder
+des Präsidiums und ihre Stellvertreter, die auf der Liste der Schiedsrichter stehen,
+können zu Mitgliedern des Gerichts bestellt werden.
 (4) Ist ein von Amts wegen tätiges Mitglied verhindert oder hat es schon früher in
 irgendeiner Eigenschaft an der Sache mitgewirkt, die Gegenstand der dem Gericht
-unterbreiteten Streitigkeit ist, so wird dieses Mitglied durch seinen Stellvertreter ersetzt. Ist der Stellvertreter in derselben Lage, so bestellt der betreffende Staat ein
+unterbreiteten Streitigkeit ist, so wird dieses Mitglied durch seinen Stellvertreter
+ersetzt. Ist der Stellvertreter in derselben Lage, so bestellt der betreffende Staat ein
 Mitglied zur Prüfung der Streitigkeit gemäss den in Absatz 5 festgelegten Bedingungen. Bestehen Zweifel daran, ob ein Mitglied oder sein Stellvertreter dem Gericht angehören darf, so entscheidet das Präsidium.
-(5) Ein Staat, der Partei einer dem Schiedsgericht unterbreiteten Streitigkeit ist, ohne Partei dieses Übereinkommens zu sein, kann eine Person seiner Wahl entweder
+(5) Ein Staat, der Partei einer dem Schiedsgericht unterbreiteten Streitigkeit ist,
+ohne Partei dieses Übereinkommens zu sein, kann eine Person seiner Wahl entweder
 anhand der gemäss Artikel 4 erstellten Liste der Schiedsrichter oder unter anderen
-10
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
-
-0.193.235
-
 Personen, die Staatsangehörige eines KSZE-Teilnehmerstaates sind, zum Mitglied
 des Gerichts bestellen. Eine so bestellte Person muss die in Artikel 4 Absatz 2 festgelegten Anforderungen erfüllen; zum Zwecke der Prüfung der Streitigkeit hat sie
 dieselben Rechte und Pflichten wie die anderen Mitglieder des Gerichts. Die Person
 übt ihre Aufgaben in völliger Unabhängigkeit aus und gibt die in Artikel 5 vorgesehene Erklärung ab, bevor sie ihren Sitz im Gericht einnimmt.
-(6) Das Gericht ernennt seinen Vorsitzenden aus den Reihen der vom Präsidium bestellten Mitglieder.
+(6) Das Gericht ernennt seinen Vorsitzenden aus den Reihen der vom Präsidium
+bestellten Mitglieder.
 (7) Kann ein vom Präsidium bestelltes Mitglied des Gerichts am Verfahren nicht
-teilnehmen, so wird dieses Mitglied nur dann ersetzt, wenn die Anzahl der vom Präsidium bestellten Mitglieder unter die Anzahl der von Amts wegen tätigen Mitglieder beziehungsweise der von den Streitparteien gemäss Absatz 5 bestellten Mitglieder sinkt. In diesem Fall bestellt das Präsidium ein oder mehrere neue Mitglieder
-nach Massgabe der Absätze 3 und 4 dieses Artikels. Im Falle der Bestellung eines
-oder mehrerer neuer Mitglieder wird ein neuer Vorsitzender nur dann gewählt, wenn
-das verhinderte Mitglied der Vorsitzende des Gerichts ist.
+teilnehmen, so wird dieses Mitglied nur dann ersetzt, wenn die Anzahl der vom
+Präsidium bestellten Mitglieder unter die Anzahl der von Amts wegen tätigen Mitglieder beziehungsweise der von den Streitparteien gemäss Absatz 5 bestellten
+Mitglieder sinkt. In diesem Fall bestellt das Präsidium ein oder mehrere neue Mitglieder nach Massgabe der Absätze 3 und 4 dieses Artikels. Im Falle der Bestellung
+eines oder mehrerer neuer Mitglieder wird ein neuer Vorsitzender nur dann gewählt,
+wenn das verhinderte Mitglied der Vorsitzende des Gerichts ist.
 Art. 29
 
 Schiedsverfahren
 
-(1) Während des Schiedsverfahrens, das den Grundsätzen eines gerechten Verfahrens entspricht, haben alle Parteien das Recht, gehört zu werden. Das Verfahren besteht aus einem schriftlichen und einem mündlichen Teil.
+(1) Während des Schiedsverfahrens, das den Grundsätzen eines gerechten Verfahrens entspricht, haben alle Parteien das Recht, gehört zu werden. Das Verfahren
+besteht aus einem schriftlichen und einem mündlichen Teil.
+
+11
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
+
 (2) Das Schiedsgericht besitzt gegenüber den Streitparteien die zur Erfüllung seiner
-Aufgaben erforderlichen Untersuchungsund Ermittlungsbefugnisse.
+Aufgaben erforderlichen Untersuchungs- und Ermittlungsbefugnisse.
 (3) Jeder KSZE-Teilnehmerstaat, welcher der Auffassung ist, ein besonderes rechtliches Interesse zu haben, das durch die Entscheidung des Gerichts berührt werden
 könnte, kann innerhalb von fünfzehn Tagen nach der in Artikel 15 genannten Weiterleitung der Notifikation durch das KSZE-Sekretariat beim Kanzler ein Ersuchen
 um Beitritt zum Verfahren stellen. Dieses Ersuchen wird den Streitparteien und dem
@@ -500,19 +540,14 @@ entscheidet über die Zulässigkeit des Ersuchens.
 (7) Erscheinen eine oder mehrere Streitparteien nicht, so können die anderen beteiligten Parteien das Gericht ersuchen, im Sinne ihrer Anträge zu entscheiden. Bevor
 das Gericht diesem Ersuchen stattgibt, muss es sich seiner Zuständigkeit und der
 Begründetheit der Anträge der am Verfahren beteiligten Partei oder Parteien vergewissern.
-
-11
-
-0.193.235
-
 Art. 30
-
-Regelung internationaler Streitigkeiten
 
 Aufgabe des Schiedsgerichts
 
-Aufgabe des Schiedsgericht ist es, die ihm unterbreiteten Streitigkeiten gemäss dem
-Völkerrecht zu entscheiden. Diese Bestimmung berührt nicht die Befugnis des Gerichts, einen Fall ex aequo et bono zu entscheiden, sofern die Streitparteien dies vereinbaren.
+Aufgabe des Schiedsgerichts ist es, die ihm unterbreiteten Streitigkeiten gemäss dem
+Völkerrecht zu entscheiden. Diese Bestimmung berührt nicht die Befugnis des
+Gerichts, einen Fall ex aequo et bono zu entscheiden, sofern die Streitparteien dies
+vereinbaren.
 Art. 31
 
 Schiedsspruch
@@ -527,7 +562,14 @@ Streitparteien nichts anderes vereinbaren, ist ein solcher Antrag spätestens se
 Monate nach Übermittlung des Schiedsspruchs zu stellen. Nachdem das Gericht die
 Stellungnahmen der Streitparteien erhalten hat, nimmt es diese Auslegung so bald
 wie möglich vor.
-(4) Ein Antrag auf Wiederaufnahme des Schiedsverfahrens kann nur gestellt werden, wenn eine Tatsache von entscheidender Bedeutung bekannt wird, die vor Verkündung des Schiedsspruchs dem Gericht und der oder den die Wiederaufnahme beantragenden Streitparteien unbekannt war. Der Antrag auf Wiederaufnahme muss
+12
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
+0.193.235
+
+(4) Ein Antrag auf Wiederaufnahme des Schiedsverfahrens kann nur gestellt werden, wenn eine Tatsache von entscheidender Bedeutung bekannt wird, die vor Verkündung des Schiedsspruchs dem Gericht und der oder den die Wiederaufnahme
+beantragenden Streitparteien unbekannt war. Der Antrag auf Wiederaufnahme muss
 spätestens sechs Monate nach Bekanntwerden der neuen Tatsache gestellt werden.
 Nach Ablauf von zehn Jahren nach Übermittlung des Schiedsspruchs ist ein Wiederaufnahmeantrag nicht mehr zulässig.
 (5) Soweit möglich wird ein Auslegungsersuchen oder ein Wiederaufnahmeantrag
@@ -539,24 +581,21 @@ Veröffentlichung des Schiedsspruchs
 
 Der Schiedsspruch wird durch den Kanzler veröffentlicht. Eine beglaubigte Abschrift wird den Streitparteien und dem KSZE-Rat über den Ausschuss Hoher Beamter übermittelt.
 
-12
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
-
-0.193.235
-
 Kapitel V
 Schlussbestimmungen
 Art. 33
 
 Unterzeichnung und Inkrafttreten
 
-(1) Dieses Übereinkommen liegt für die KSZE-Teilnehmerstaaten bei der Regierung Schwedens bis zum 31. März 1993 zur Unterzeichnung auf. Es bedarf der Ratifikation.
+(1) Dieses Übereinkommen liegt für die KSZE-Teilnehmerstaaten bei der Regierung Schwedens bis zum 31. März 1993 zur Unterzeichnung auf. Es bedarf der
+Ratifikation.
 (2) Die KSZE-Teilnehmerstaaten, die dieses Übereinkommen nicht unterzeichnet
 haben, können ihm später beitreten.
-(3) Dieses Übereinkommen tritt zwei Monate nach Hinterlegung der zwölften Ratifikations- oder Beitrittsurkunde in Kraft.
-(4) Für jeden Staat, der dieses Übereinkommen nach Hinterlegung der zwölften Ratifikations- oder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt das Übereinkommen zwei Monate nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in
-Kraft.
+(3) Dieses Übereinkommen tritt zwei Monate nach Hinterlegung der zwölften
+Ratifikations- oder Beitrittsurkunde in Kraft.
+(4) Für jeden Staat, der dieses Übereinkommen nach Hinterlegung der zwölften
+Ratifikations- oder Beitrittsurkunde ratifiziert oder ihm beitritt, tritt das Übereinkommen zwei Monate nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde
+in Kraft.
 (5) Die Regierung Schwedens ist Verwahrer dieses Übereinkommens.
 Art. 34
 
@@ -568,7 +607,14 @@ Art. 35
 
 Änderungen
 
-(1) Änderungen dieses Übereinkommens müssen nach Massgabe der folgenden Absätze beschlossen werden.
+(1) Änderungen dieses Übereinkommens müssen nach Massgabe der folgenden
+Absätze beschlossen werden.
+13
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
+
 (2) Änderungen dieses Übereinkommens können von jedem Vertragsstaat des
 Übereinkommens vorgeschlagen werden; sie werden vom Verwahrer dem
 KSZE-Sekretariat zur Weiterleitung an die KSZE-Teilnehmerstaaten übermittelt.
@@ -586,13 +632,6 @@ Kündigung
 durch eine an den Verwahrer gerichtete Notifikation kündigen.
 (2) Die Kündigung wird ein Jahr nach Eingang der Notifikation bei dem Verwahrer
 wirksam.
-
-13
-
-0.193.235
-
-Regelung internationaler Streitigkeiten
-
 (3) Dieses Übereinkommen bleibt jedoch für die kündigende Partei im Hinblick auf
 die zum Zeitpunkt des Inkrafttretens der Kündigung laufenden Verfahren gültig.
 Diese Verfahren werden zu Ende geführt.
@@ -606,7 +645,8 @@ Art. 38
 
 Nichtvertragsparteien
 
-Im Einklang mit dem Völkerrecht wird bekräftigt, dass nichts in diesem Übereinkommen so auszulegen ist, dass KSZE-Teilnehmerstaaten, die nicht Vertragsparteien dieses Übereinkommens sind, Verpflichtungen entstehen, sofern solche Verpflichtungen nicht ausdrücklich vorgesehen sind und von solchen Staaten nicht ausdrücklich in schriftlicher Form anerkannt werden.
+Im Einklang mit dem Völkerrecht wird bekräftigt, dass nichts in diesem Übereinkommen so auszulegen ist, dass KSZE-Teilnehmerstaaten, die nicht Vertragsparteien dieses Übereinkommens sind, Verpflichtungen entstehen, sofern solche Verpflichtungen nicht ausdrücklich vorgesehen sind und von solchen Staaten nicht
+ausdrücklich in schriftlicher Form anerkannt werden.
 Art. 39
 
 Übergangsbestimmungen
@@ -617,14 +657,21 @@ den Kanzler gemäss den Bestimmungen der Artikel 7, 9 und 11. Die Regierung des
 Sitzstaats des Gerichtshofs trifft im Zusammenwirken mit dem Verwahrer die erforderlichen Vorkehrungen.
 (2) Bis zur Ernennung eines Kanzlers werden die Aufgaben des Kanzlers gemäss
 Artikel 3 Absatz 5 und Artikel 4 Absatz 7 vom Verwahrer wahrgenommen.
-Geschehen zu Stockholm am 15. Dezember 1992 in deutscher, englischer, französischer, italienischer, russischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
-(Es folgen die Unterschriften)
 
 14
 
 Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
 0.193.235
+
+Geschehen zu Stockholm am 15. Dezember 1992 in deutscher, englischer, französischer, italienischer, russischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
+(Es folgen die Unterschriften)
+
+15
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
 
 Finanzprotokoll
 nach Artikel 13 des Übereinkommens
@@ -649,26 +696,30 @@ des Übereinkommens entsprechend dem in der KSZE geltenden Beitragsschlüssel
 aufgeteilt und unter Berücksichtigung des zahlenmässigen Unterschieds zwischen
 den KSZE-Teilnehmerstaaten und den Vertragsstaaten des Übereinkommens angepasst.
 2. Ratifiziert ein Staat das Übereinkommen nach seinem Inkrafttreten oder tritt er
-ihm danach bei, so beträgt sein Beitrag für das laufende Finanzjahr ein Zwölftel seines Anteils an dem nach Absatz 1 berechneten Satz für jeden vollen Monat des Finanzjahrs, das nach dem Zeitpunkt verbleibt, zu dem das Übereinkommen für den
+ihm danach bei, so beträgt sein Beitrag für das laufende Finanzjahr ein Zwölftel
+seines Anteils an dem nach Absatz 1 berechneten Satz für jeden vollen Monat des
+Finanzjahrs, das nach dem Zeitpunkt verbleibt, zu dem das Übereinkommen für den
 Staat in Kraft getreten ist.
-3. Unterbreitet ein Staat, der nicht Vertragspartei des Übereinkommens ist, dem Gerichtshof nach Artikel 20 Absatz 2 oder Artikel 26 Absatz 1 des Übereinkommens
+3. Unterbreitet ein Staat, der nicht Vertragspartei des Übereinkommens ist, dem
+Gerichtshof nach Artikel 20 Absatz 2 oder Artikel 26 Absatz 1 des Übereinkommens
 eine Streitigkeit, so trägt er für die Dauer des Verfahrens zur Finanzierung des
 Haushalts des Gerichtshofs bei, als sei er Vertragspartei des Übereinkommens.
 Bezüglich der Anwendung dieses Absatzes gilt das Vergleichsverfahren als an dem
 Tag begonnen, an dem der Kanzler die Mitteilung von der Vereinbarung der Parteien über die Bildung einer Kommission erhält, und als an dem Tag beendet, an dem
-die Kommission den Parteien ihren Bericht notifiziert. Zieht sich eine Partei aus
-dem Verfahren zurück, so gilt das Verfahren als an dem Tag beendet, an dem der in
+die Kommission den Parteien ihren Bericht notifiziert. Zieht sich eine Partei aus dem
+Verfahren zurück, so gilt das Verfahren als an dem Tag beendet, an dem der in
 Artikel 25 Absatz 6 des Übereinkommens genannte Bericht notifiziert wird. Das
 Schiedsverfahren gilt als an dem Tag begonnen, an dem der Kanzler die Mitteilung
 von der Vereinbarung der Parteien über die Bildung eines Gerichts erhält, und als an
 dem Tag beendet, an dem das Gericht seinen Schiedsspruch fällt.
-15
 
-0.193.235
+16
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
 Art. 3
 
-Regelung internationaler Streitigkeiten
+0.193.235
 
 Finanzjahr und Haushalt
 
@@ -680,7 +731,8 @@ dem 15. September zugeleitet.
 gebilligt. Prüfung und Billigung des Haushalts erfolgen in Wien, sofern die Vertragsstaaten des Übereinkommens nichts anderes vereinbaren. Nach Billigung des
 Haushalts für das Finanzjahr ersucht der Kanzler die Vertragsstaaten des Übereinkommens um Überweisung ihrer Beiträge.
 Ist der Haushalt bis zum 31. Dezember nicht gebilligt, so legt der Gerichtshof seiner
-Arbeit den vorigen Haushalt zugrunde und, vorbehaltlich späterer Anpassungen, ersucht der Kanzler die Vertragsstaaten des Übereinkommens um Überweisung ihrer
+Arbeit den vorigen Haushalt zugrunde und, vorbehaltlich späterer Anpassungen,
+ersucht der Kanzler die Vertragsstaaten des Übereinkommens um Überweisung ihrer
 Beiträge entsprechend diesem Haushalt.
 Der Kanzler ersucht die Vertragsstaaten des Übereinkommens, fünfzig Prozent ihres
 Beitrags am 1. Januar und die übrigen fünfzig Prozent am 1. April zur Verfügung zu
@@ -689,7 +741,8 @@ stellen.
 Beiträge der Staaten werden in dieser Währung geleistet.
 5. Ein Staat, der das Übereinkommen nach dessen Inkrafttreten ratifiziert oder ihm
 danach beitritt, zahlt seinen ersten Beitrag zum Haushalt innerhalb von zwei Monaten, nachdem der Kanzler darum ersucht hat.
-6. Staaten, die nicht Vertragspartei des Übereinkommens sind, dem Gerichtshof jedoch eine Streitigkeit unterbreitet haben, entrichten ihren Beitrag innerhalb von
+6. Staaten, die nicht Vertragspartei des Übereinkommens sind, dem Gerichtshof
+jedoch eine Streitigkeit unterbreitet haben, entrichten ihren Beitrag innerhalb von
 zwei Monaten, nachdem der Kanzler darum ersucht hat.
 7. Im Jahr des Inkrafttretens des Übereinkommens entrichten die Vertragsstaaten
 des Übereinkommens ihren Beitrag zum Haushalt innerhalb von zwei Monaten nach
@@ -707,21 +760,22 @@ ist befugt, zwischen den Einzelposten und Unterpositionen Übertragungen bis zu
 fünfzehn Prozent der Einzelposten/Unterpositionen vorzunehmen. Alle diese Übertragungen müssen vom Kanzler im Zusammenhang mit dem in Artikel 9 genannten
 Jahresabschluss gemeldet werden.
 
-16
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
+17
 
 0.193.235
+
+Regelung internationaler Streitigkeiten
 
 3. Verbindlichkeiten, die am Ende des Finanzjahres noch offen sind, werden ins
 nächste Finanzjahr übertragen.
 4. Wenn es die Umstände erfordern, ist der Kanzler nach sorgfältiger Prüfung der
 zur Verfügung stehenden Mittel im Hinblick auf Einsparungen befugt, einen überarbeiteten Haushalt, mit dem ein Ersuchen um zusätzliche Mittelzuweisungen einhergehen kann, den Vertretern der Vertragsstaaten des Übereinkommens zur Billigung
 vorzulegen.
-5. Jeder Überschussbetrag für ein bestimmtes Finanzjahr wird von den veranschlagten Beiträgen für das Finanzjahr abgezogen, welches auf dasjenige folgt, in
-dem die Abrechnung von den Vertretern der Vertragsstaaten des Übereinkommens
-gebilligt wurde. Jeder Minusbetrag wird auf das folgende Finanzjahr übertragen, es
-sei denn, die Vertreter der Vertragsstaaten des Übereinkommens beschliessen zusätzliche Beiträge.
+5. Jeder Überschussbetrag für ein bestimmtes Finanzjahr wird von den veranschlagten Beiträgen für das Finanzjahr abgezogen, welches auf dasjenige folgt, in dem die
+Abrechnung von den Vertretern der Vertragsstaaten des Übereinkommens gebilligt
+wurde. Jeder Minusbetrag wird auf das folgende Finanzjahr übertragen, es sei denn,
+die Vertreter der Vertragsstaaten des Übereinkommens beschliessen zusätzliche
+Beiträge.
 Art. 5
 
 Betriebsmittelfonds
@@ -747,23 +801,24 @@ Gerichts erforderliche absolute Mindestzahl beschränkt.
 3. Die Vertreter der Vertragsstaaten des Übereinkommens sorgen dafür, dass der
 Kanzler und die Bediensteten der Kanzlei in den Genuss einer Sozialversicherung
 und eines Ruhegehalts kommen.
+
+18
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
 Art. 8
+
+0.193.235
 
 Reisekosten
 
 1. Den Mitgliedern des Präsidiums des Gerichtshofs, der Vergleichskommissionen
-und der Schiedsgerichte sowie dem Kanzler und den Bediensteten der Kanzlei wer-
-
-17
-
-0.193.235
-
-Regelung internationaler Streitigkeiten
-
-den Reisekosten gezahlt, die für die Wahrnehmung ihrer Aufgaben unbedingt erforderlich sind.
-2. Die Reisekosten umfassen die tatsächlichen Fahrtkosten, einschliesslich der üblichen Reisenebenkosten, und ein Reisetagegeld zur Begleichung aller Aufwendungen
-für Verpflegung, Unterkunft, Gebühren und Zuwendungen sowie anderer persönlicher Ausgaben. Das Reisetagegeld wird von den Vertretern der Vertragsstaaten des
-Übereinkommens festgelegt.
+und der Schiedsgerichte sowie dem Kanzler und den Bediensteten der Kanzlei
+werden Reisekosten gezahlt, die für die Wahrnehmung ihrer Aufgaben unbedingt
+erforderlich sind.
+2. Die Reisekosten umfassen die tatsächlichen Fahrtkosten, einschliesslich der
+üblichen Reisenebenkosten, und ein Reisetagegeld zur Begleichung aller Aufwendungen für Verpflegung, Unterkunft, Gebühren und Zuwendungen sowie anderer
+persönlicher Ausgaben. Das Reisetagegeld wird von den Vertretern der Vertragsstaaten des Übereinkommens festgelegt.
 Art. 9
 
 Unterlagen und Geschäftsbücher
@@ -792,12 +847,10 @@ Rechnungsprüfung
 Personen, die auf der Liste der Schlichter oder Schiedsrichter geführt werden oder
 wurden, beziehungsweise nach Artikel 7 dieses Protokolls vom Gerichtshof Zahlungen erhalten haben, dürfen nicht Rechnungsprüfer sein.
 2. Die Rechnungsprüfer führen alljährlich eine Rechnungsprüfung durch. Sie prüfen
-insbesondere die Richtigkeit der Bücher, die Aufstellung der Aktiva und Passiva
-und die Kontenaufstellungen. Die Bücher stehen spätestens am 1. März für die jährliche Rechnungsprüfung und Einsichtnahme zur Verfügung.
+insbesondere die Richtigkeit der Bücher, die Aufstellung der Aktiva und Passiva und
+die Kontenaufstellungen. Die Bücher stehen spätestens am 1. März für die jährliche
+Rechnungsprüfung und Einsichtnahme zur Verfügung.
 3. Die Rechnungsprüfer führen die von ihnen als notwendig erachteten Buchprüfungen durch, um zu bestätigen,
-
-18
-
 a)
 
 dass der ihnen vorgelegte Jahresabschluss richtig ist und mit den Büchern
@@ -805,17 +858,19 @@ und Unterlagen des Gerichtshofs übereinstimmt,
 
 b)
 
-dass die in dem Abschluss ausgewiesenen Finanztransaktionen in Übereinstimmung mit den einschlägigen Regeln, Haushaltsbereitstellungen und sonstigen gegebenenfalls anwendbaren Richtlinien durchgeführt wurden und
+dass die in dem Abschluss ausgewiesenen Finanztransaktionen in Übereinstimmung mit den einschlägigen Regeln, Haushaltsbereitstellungen und
+sonstigen gegebenenfalls anwendbaren Richtlinien durchgeführt wurden und
 
+19
+
+0.193.235
 c)
+
+Regelung internationaler Streitigkeiten
 
 dass die hinterlegten und die verfügbaren Mittel anhand von Bestätigungen,
 die unmittelbar von den Hinterlegungsstellen eingegangen sind, oder durch
 Zählen nachgeprüft wurden.
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
-
-0.193.235
 
 4. Der Kanzler stellt den Rechnungsprüfern die Hilfe und die Erleichterungen zur
 Verfügung, die für die ordnungsgemässe Erfüllung ihrer Aufgaben notwendig sind.
@@ -825,10 +880,10 @@ Unterlagen und Dokumenten, die nach ihrer Auffassung für die Buchprüfung notwe
 Buchführung bestätigt und die Stellungnahmen zu der Buchprüfung enthält. Sie
 können in diesem Zusammenhang auch von ihnen als notwendig erachtete Anmerkungen zur Wirksamkeit der Finanzverfahren, des Buchführungssystems und der
 internen Finanzkontrolle machen.
-6. Der Bericht wird den Vertretern der Vertragsstaaten des Übereinkommens spätestens vier Monate nach Ablauf des Finanzjahrs vorgelegt, auf das sich die Buchführung bezieht. Der Bericht geht dem Kanzler im voraus zu, damit dieser mindestens
+6. Der Bericht wird den Vertretern der Vertragsstaaten des Übereinkommens spätestens vier Monate nach Ablauf des Finanzjahrs vorgelegt, auf das sich die Buchführung bezieht. Der Bericht geht dem Kanzler im Voraus zu, damit dieser mindestens
 fünfzehn Tage Zeit hat, um ihm notwendig erscheinende Erklärungen und Rechtfertigungen abzugeben.
-7. Zusätzlich zu der jährlichen Rechnungsprüfung haben die Rechnungsprüfer jederzeit ungehinderten Zugang zum Zweck der Prüfung der Bücher, der Aufstellung
-der Aktiva und Passiva und der Kontenaufstellungen.
+7. Zusätzlich zu der jährlichen Rechnungsprüfung haben die Rechnungsprüfer
+jederzeit ungehinderten Zugang zum Zweck der Prüfung der Bücher, der Aufstellung der Aktiva und Passiva und der Kontenaufstellungen.
 8. Auf der Grundlage des Rechnungsprüfungsberichts erteilen die Vertreter der
 Vertragsstaaten des Übereinkommens ihre Zustimmung zum Jahresabschluss oder
 treffen die ihnen angemessen erscheinenden Massnahmen.
@@ -846,21 +901,22 @@ Das Präsidium des Gerichtshofs prüft das Ersuchen und leitet seine Empfehlung 
 die Vertreter der Vertragsstaaten des Übereinkommens weiter, die darüber entscheiden, ob und in welchem Umfang dem Ersuchen stattzugeben ist.
 Nachdem in der Sache verhandelt wurde, richtet der Staat, der Mittel aus dem Konto
 für Sonderzahlungen erhalten hat, an den Kanzler zur Prüfung durch das Präsidium
-einen ausführlichen Bericht über die tatsächlich entstandenen Verfahrenskosten; gegebenenfalls erstattet er die über die tatsächlichen Kosten hinausgehenden Beträge.
+einen ausführlichen Bericht über die tatsächlich entstandenen Verfahrenskosten;
+gegebenenfalls erstattet er die über die tatsächlichen Kosten hinausgehenden Beträge.
+
+20
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
 Art. 12
+
+0.193.235
 
 Beschlussfassung
 
 Alle Beschlüsse der Vertragsstaaten des Übereinkommens oder ihrer Vertreter im
 Rahmen dieses Protokolls werden durch Konsens gefasst.
-
-19
-
-0.193.235
-
 Art. 13
-
-Regelung internationaler Streitigkeiten
 
 Änderungen
 
@@ -872,13 +928,20 @@ und spanischer Sprache abgefasst ist, wobei jeder Wortlaut gleichermassen verbin
 Schiedsverfahren innerhalb der KSZE am 28. April 1993 in Prag vom Ausschuss
 Hoher Beamter angenommen wurde, wird bei der Regierung von Schweden hinterlegt.
 
-Geltungsbereich des Übereinkommens am 3. September 2001
+21
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
+
+Geltungsbereich am 24. September 20073
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Albanien
+Armenien
 Belarus
 Bosnien und Herzegowina
 Dänemark*
@@ -891,9 +954,10 @@ Kroatien
 Lettland
 Liechtenstein*
 Litauen*
+Luxemburg
 Malta*
 Mazedonien*
-Moldova
+Moldau
 Monaco
 Norwegen
 Österreich*
@@ -904,8 +968,14 @@ San Marino
 Schweden*
 Schweiz*
 Slowenien
+Tadschikistan
+Ukraine
+Ungarn
+Usbekistan
+Zypern
 
 10. Juni
+8. Oktober
 7. Februar
 14. November
 23. August
@@ -918,6 +988,7 @@ Slowenien
 25. Juli
 15. Juli
 19. Dezember
+18. Juni
 06. April
 21. April
 1. Februar
@@ -931,12 +1002,16 @@ Slowenien
 25. November
 23. Dezember
 11. Mai
-
-20
+24. März
+12. Dezember
+2. Juni
+24. Januar
+16. Februar
 
 In-Kraft-Treten
 
 1996
+2001
 2000 B
 2000 B
 1994
@@ -949,6 +1024,7 @@ In-Kraft-Treten
 1997
 1994
 1997 B
+2003
 2001
 1998 B
 1999
@@ -962,8 +1038,14 @@ In-Kraft-Treten
 1993
 1993
 1994
+1995 B
+1995
+1995
+1996 B
+1994
 
 10. August
+8. Dezember
 7. April
 14. Januar
 5. Dezember
@@ -976,7 +1058,8 @@ In-Kraft-Treten
 25. September
 5. Dezember
 19. Februar
-06. Juni
+18. August
+6. Juni
 21. Juni
 1. April
 5. Dezember
@@ -989,8 +1072,14 @@ In-Kraft-Treten
 5. Dezember
 5. Dezember
 5. Dezember
+24. Mai
+12. Februar
+2. August
+24. März
+5. Dezember
 
 1996
+2001
 2000
 2001
 1994
@@ -1003,6 +1092,7 @@ In-Kraft-Treten
 1997
 1994
 1998
+2003
 2001
 1998
 1999
@@ -1016,61 +1106,38 @@ In-Kraft-Treten
 1994
 1994
 1994
-
-0.193.235
-
-Vergleichs- und Schiedsverfahren innerhalb der KSZE
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Tadschikistan
-Ukraine
-Ungarn
-Usbekistan
-Zypern
-
-24. März
-12. Dezember
-2. Juni
-24. Januar
-16. Februar
+1995
+1996
+1995
+1996
+1994
 
 *
 
-In-Kraft-Treten
-
-1995 B
-1995
-1995
-1996 B
-1994
-
-24. Mai
-12. Februar
-2. August
-24. März
-5. Dezember
-
-1995
-1996
-1995
-1996
-1994
-
 Vorbehalte und Erklärungen siehe hiernach.
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+22
+
+Vergleichs- und Schiedsverfahren innerhalb der KSZE
+
+0.193.235
 
 Vorbehalte und Erklärungen
 Dänemark
 In Anwendung von Artikel 19 Absatz 4 behält sich das Königreich Dänemark die
 Vergleichs- und gerichtlichen Verfahren vor, die in den von ihm geschlossenen und
-zu schliessenden bilateralen Verträgen vorgesehen sind, soweit diese Verfahren einseitig eingeleitet werden können. Das Königreich Dänemark behält sich auch ad hoc
-vereinbarte und zu vereinbarende Vergleichs- und gerichtliche Verfahren für einen
-besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
+zu schliessenden bilateralen Verträgen vorgesehen sind, soweit diese Verfahren
+einseitig eingeleitet werden können. Das Königreich Dänemark behält sich auch ad
+hoc vereinbarte und zu vereinbarende Vergleichs- und gerichtliche Verfahren für
+einen besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
 In Anwendung von Artikel 26 Absatz 2 des Übereinkommens anerkennt das Königreich Dänemark, unter der Bedingung der Gegenseitigkeit, die Rechtsprechung der
-aufgrund des Übereinkommens gebildeten Schiedsgerichte ipso facto und ohne besondere Übereinkunft als obligatorisch. Die vorliegende Erklärung wird für eine
+aufgrund des Übereinkommens gebildeten Schiedsgerichte ipso facto und ohne
+besondere Übereinkunft als obligatorisch. Die vorliegende Erklärung wird für eine
 Dauer von zehn Jahren abgegeben, gerechnet vom Tag der Hinterlegung der Ratifikationsurkunde.
 Deutschland
 In Übereinstimmung mit Artikel 19 Absatz 4 des Übereinkommens behält sich die
@@ -1078,20 +1145,13 @@ Regierung der Bundesrepublik Deutschland das Recht vor, Streitigkeiten einem
 Verfahren der Streitbeilegung zu unterwerfen, das in von der Bundesrepublik
 Deutschland abgeschlossenen oder abzuschliessenden zweiseitigen oder mehrseitigen Verträgen vorgesehen ist, soweit dieses Verfahren einseitig eingeleitet werden
 kann.
-Die Bundesrepublik Deutschland behält sich des weiteren das Recht vor, eine besondere Streitigkeit oder eine Reihe von besonderen Streitigkeiten einem ad hoc
+Die Bundesrepublik Deutschland behält sich des Weiteren das Recht vor, eine besondere Streitigkeit oder eine Reihe von besonderen Streitigkeiten einem ad hoc
 vereinbarten oder zu vereinbarenden Verfahren der Streitbeilegung zu unterwerfen.
 Finnland
 In Anwendung von Artikel 26 Absatz 2 des Übereinkommens anerkennt Finnland,
 unter der Bedingung der Gegenseitigkeit, die Rechtsprechung der aufgrund des
 Übereinkommens gebildeten Schiedsgerichte ipso facto und ohne besondere Übereinkunft als obligatorisch. Die vorliegende Erklärung wird für eine Dauer von zehn
 Jahren abgegeben, gerechnet vom Tag der Hinterlegung der Ratifikationsurkunde.
-
-21
-
-0.193.235
-
-Regelung internationaler Streitigkeiten
-
 Griechenland
 In Übereinstimmung mit Artikel 26 Absatz 2 erkennt die Griechische Republik unter
 dem Vorbehalt der Gegenseitigkeit die Zuständigkeit eines Schiedsgerichts ipso
@@ -1101,43 +1161,52 @@ Liechtenstein
 In Anwendung von Artikel 19 Absatz 4 behält sich das Fürstentum Liechtenstein die
 Vergleichs- und gerichtlichen Verfahren vor, die in den vom Fürstentum Liechtenstein geschlossenen und zu schliessenden bilateralen Verträgen vorgesehen sind,
 sofern diese Verfahren einseitig eingeleitet werden können. Es behält sich auch ad
-hoc vereinbarte und zu vereinbarende Vergleichs- und gerichtliche Verfahren für einen besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
+23
+
+0.193.235
+
+Regelung internationaler Streitigkeiten
+
+hoc vereinbarte und zu vereinbarende Vergleichs- und gerichtliche Verfahren für
+einen besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
 Litauen
 In Anwendung des Artikels 19 Absatz 4 des Übereinkommens über Vergleichs- und
-Schiedsverfahren innerhalb der OSZE3 behält sich die Republik Litauen die Anwendung von Vergleichsverfahren und gerichtlichen Verfahren vor, die in von der Republik Litauen geschlossenen oder zu schließenden zweiseitigen Verträgen vorgesehen sind, sofern diese Verfahren einseitig in Gang gesetzt werden können. Die Republik Litauen behält sich ferner das Recht vor, eine bestimmte Streitigkeit oder eine
-Reihe von bestimmten Streitigkeiten einem ad hoc vereinbarten oder zu vereinbarenden Verfahren der Streitbeilegung zu unterwerfen.
-Mazedonien
-In Bezug auf Artikel 26 Absatz 2 des Übereinkommens über Vergleichs- und
-Schiedsverfahren innerhalb der KSZE erklärt die Republik Mazedonien, dass sie
-unter dem Vorbehalt der Gegenseitigkeit die Zuständigkeit eines auf Grund des
-Übereinkommens über Vergleichs- und Schiedsverfahren innerhalb der KSZE gebildeten Schiedsgerichts ipso facto und ohne besondere Übereinkunft als obligatorisch anerkennt. Diese Erklärung gilt für einen Zeitraum von fünf Jahren ab dem
-Zeitpunkt ihrer Hinterlegung beim Verwahrer des Übereinkommens, der Regierung
-des Königreichs Schweden, und bezieht sich nicht auf Streitigkeiten, die Fragen der
-territorialen Integrität oder der Landesverteidigung berühren.
+Schiedsverfahren innerhalb der OSZE4 behält sich die Republik Litauen die Anwendung von Vergleichsverfahren und gerichtlichen Verfahren vor, die in von der
+Republik Litauen geschlossenen oder zu schließenden zweiseitigen Verträgen vorgesehen sind, sofern diese Verfahren einseitig in Gang gesetzt werden können. Die
+Republik Litauen behält sich ferner das Recht vor, eine bestimmte Streitigkeit oder
+eine Reihe von bestimmten Streitigkeiten einem ad hoc vereinbarten oder zu vereinbarenden Verfahren der Streitbeilegung zu unterwerfen.
 Malta
 In Anwendung von Artikel 26 Absatz 2 des am 17. Dezember 1992 in Stockholm
 abgeschlossenen Übereinkommens über Vergleichs- und Schiedsverfahren der
 OSZE anerkennt Malta, unter der Bedingung der Gegenseitigkeit, die Rechtsprechung der auf Grund des Übereinkommens gebildeten Schiedsgerichte ipso
 facto und ohne besondere Übereinkunft als obligatorisch.
+Die vorliegende Erklärung wird für eine Dauer von zehn Jahren abgegeben, gerechnet vom Tag der Hinterlegung der Ratifikationsurkunde.
+Im Einklang mit Artikel 19 Absatz 4 behält sich Malta die Anwendung von Vergleichsverfahren und gerichtlichen Verfahren vor, die in von Malta geschlossenen
+oder zu schließenden zweiseitigen Verträgen vorgesehen sind, sofern diese Verfahren einseitig in Gang gesetzt werden können. Malta behält sich ferner die Vergleichsverfahren und gerichtlichen Verfahren vor, die ad hoc für eine bestimmte
+Streitigkeit oder eine Reihe bestimmter Streitigkeiten vereinbart wurden oder vereinbart werden.
+Mazedonien
+In Bezug auf Artikel 26 Absatz 2 des Übereinkommens über Vergleichs- und
+Schiedsverfahren innerhalb der KSZE erklärt die Republik Mazedonien, dass sie
+unter dem Vorbehalt der Gegenseitigkeit die Zuständigkeit eines auf Grund des
+Übereinkommens über Vergleichs- und Schiedsverfahren innerhalb der KSZE
+gebildeten Schiedsgerichts ipso facto und ohne besondere Übereinkunft als obligatorisch anerkennt. Diese Erklärung gilt für einen Zeitraum von fünf Jahren ab dem
+Zeitpunkt ihrer Hinterlegung beim Verwahrer des Übereinkommens, der Regierung
+des Königreichs Schweden, und bezieht sich nicht auf Streitigkeiten, die Fragen der
+territorialen Integrität oder der Landesverteidigung berühren.
+Österreich
+Die Republik Österreich erklärt gemäss Artikel 19 Absatz 4 des Übereinkommens
+über Vergleichs- und Schiedsverfahren innerhalb der KSZE, dass im Hinblick auf
+4
 
-3
+24
 
-22
-
-Neue Bezeichnung seit 1. Jan. 1995: «Organisation für Sicherheit und Zusammenarbeit
-in Europa (OSZE)»
+Neue Bezeichnung seit 1. Jan. 1995: «Organisation für Sicherheit und Zusammenarbeit in
+Europa (OSZE)»
 
 Vergleichs- und Schiedsverfahren innerhalb der KSZE
 
 0.193.235
 
-Die vorliegende Erklärung wird für eine Dauer von zehn Jahren abgegeben, gerechnet vom Tag der Hinterlegung der Ratifikationsurkunde.
-Im Einklang mit Artikel 19 Absatz 4 behält sich Malta die Anwendung von Vergleichsverfahren und gerichtlichen Verfahren vor, die in von Malta geschlossenen
-oder zu schließenden zweiseitigen Verträgen vorgesehen sind, sofern diese Verfahren einseitig in Gang gesetzt werden können. Malta behält sich ferner die Vergleichsverfahren und gerichtlichen Verfahren vor, die ad hoc für eine bestimmte
-Streitigkeit oder eine Reihe bestimmter Streitigkeiten vereinbart wurden oder vereinbart werden.
-Österreich
-Die Republik Österreich erklärt gemäss Artikel 19 Absatz 4 des Übereinkommens
-über Vergleichs- und Schiedsverfahren innerhalb der KSZE, dass im Hinblick auf
 die Zuständigkeit des Internationalen Gerichtshofs auf Grund des Europäischen
 Übereinkommens zur friedlichen Beilegung von Streitigkeiten sowie des Vertrages
 betreffend die Abänderung des Artikel 27 Buchstabe a des Europäischen Übereinkommens zur friedlichen Beilegung von Streitigkeiten im Verhältnis zwischen
@@ -1161,12 +1230,14 @@ Jahren abgegeben, gerechnet vom Tag ihrer Hinterlegung.
 Schweiz
 In Anwendung von Artikel 19 Absatz 4 behält sich der Schweizerische Bundesrat
 die Vergleichs- und gerichtlichen Verfahren vor, die in den von der Schweiz abgeschlossenen und abzuschliessenden bilateralen Verträgen vorgesehen sind, soweit
-23
+diese Verfahren einseitig eingeleitet werden können. Er behält sich auch ad hoc
+vereinbarte und zu vereinbarende Vergleichs- und Gerichtsverfahren für einen
+besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
+
+25
 
 0.193.235
 
+26
+
 Regelung internationaler Streitigkeiten
-
-diese Verfahren einseitig eingeleitet werden können. Er behält sich auch ad hoc vereinbarte und zu vereinbarende Vergleichs- und Gerichtsverfahren für einen besonderen Streitfall oder eine Reihe von besonderen Streitfällen vor.
-
-24
