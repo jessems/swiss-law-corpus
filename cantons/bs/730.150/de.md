@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2007-08-12"
-source: "https://www.lexfind.ch/tolv/16795/de"
+version: "2007-09-24"
+source: "https://www.lexfind.ch/tolv/16798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens nicht oh
 sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -117,7 +117,7 @@ Redaktion der
 Systematischen Gesetzessammlung
 
 III
-1. 10. 2007 77
+1. 5. 2008 79
 
 leere Seite
 
@@ -202,7 +202,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 15
 
 V
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -354,7 +354,7 @@ Seite
 45
 
 VII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -489,7 +489,7 @@ Seite
 72
 
 IX
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -657,7 +657,7 @@ Bahnareal (spezielle Bauvorschriften Binninger-, Gartenstrasse). Vom 17. Dezembe
 Titel gekürzt.
 
 XI
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -830,7 +830,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1005,7 +1005,7 @@ Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 186
 
 XV
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1019,6 +1019,8 @@ Nr.
 
 180
 
+181
+
 XVI
 
 Seite
@@ -1026,17 +1028,21 @@ Seite
 GRB betreffend Festsetzung eines Bebauungsplans für
 die Liegenschaft Zwingerstrasse 25.
 Vom 17. Januar 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-GB betreffend Erlass des Bebauungsplans Liegenschaften Lörracherstrasse 153–163.
-Vom 17, April 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschluss des Gemeinderates betreffend Erlass des Bebauungsplans Liegenschaften Lörracherstrasse 153–163.
+Vom 17. April 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 GRB betreffend Areal Sevogelpark, Festsetzung eines
 Bebauungsplans im Bereich Sevogelstrasse 104.
 Vom 27. Juni 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Beschluss des Einwohnerrats Riehen betreffend Bebauungsplan Bosenhaldenweg, Steingrubenweg.
+Vom 23. Mai 2007 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 187
 
 188
 
 189
+
+191
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
@@ -1100,7 +1106,7 @@ Nr.
 160
 
 XVII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1238,7 +1244,7 @@ Nr.
 124
 
 XIX
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1376,7 +1382,7 @@ Nr.
 57
 
 XXI
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1515,7 +1521,7 @@ Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
 XXIII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1666,7 +1672,7 @@ Nr.
 157
 XXV
 
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1810,7 +1816,7 @@ Nr.
 Siehe Fussnote 5.
 
 XXVII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -1960,7 +1966,7 @@ Nr.
 Siehe Fussnote 5.
 
 XXIX
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2110,7 +2116,7 @@ Nr.
 Siehe Fussnote 5.
 
 XXXI
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2227,7 +2233,7 @@ Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
 66
 
 XXXIII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2308,6 +2314,7 @@ Im finsteren Boden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Bischoffweg / Auf der Bischoffhöhe / Hungerbachhalde / Hungerbachweg / Im Bischoff . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Bluttrainweg / Römerfeldstrasse / Schäferstrasse / Kohlistieg . .
 Bosenhalde / Fuchsweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bosenhaldenweg / Steingrubenweg . . . . . . . . . . . . . . . . . . . . . . .
 Buchhalde / Gemeindegrenze Riehen-Bettingen / Bettingerstrasse: Nördliche Seite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Burgstrasse / Rebenstrasse / Äussere Baselstrasse / Bettingerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Chrischonaweg / Auf dem Rücken / Leimgrubenweg . . . . . . . . .
@@ -2334,6 +2341,7 @@ Nr.
 70
 126
 122
+181
 56
 141
 92
@@ -2341,7 +2349,7 @@ Nr.
 86
 
 XXXV
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2453,7 +2461,7 @@ Nr.
 117
 
 XXXVII
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2575,7 +2583,7 @@ Nr.
 117
 
 XXXIX
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2689,7 +2697,7 @@ Nr.
 172
 
 XLI
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2702,6 +2710,7 @@ Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg /
 Sandreuterweg / Wenkenstrasse / Bettingerstrasse / Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain /
 Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere Wenkenhofstrasse . . . . . . . . . . . . . . . . . . . . . . .
 Steingrubenweg / Auf der Bischoffhöhe . . . . . . . . . . . . . . . . . . . .
+Steingrubenweg / Bosenhaldenweg . . . . . . . . . . . . . . . . . . . . . . .
 Steingrubenweg / Lerchengsangweg / Hungerbachhalde / Auf
 der Bischoffhöhe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Talmattstrasse / Habermarkweg / Bannwegli / Bettingerstrasse /
@@ -2735,6 +2744,7 @@ Nr.
 
 117
 99
+181
 111
 110
 127
@@ -2790,11 +2800,11 @@ Nr.
 153
 
 XLIII
-1. 10. 2007 77
+1. 5. 2008 79
+
+Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Hochbauten
 
 7
 Riehen
@@ -2830,7 +2840,7 @@ Ziff. V: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam
 seit 30. 8. 1990).
 
 1
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2885,7 +2895,7 @@ Jetzt: SNCF.
 Ziff. 2 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 3
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -2957,7 +2967,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 5
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3037,7 +3047,7 @@ Durch Neuparzellierung entstanden aus der Parzelle 15436 die Parzellen 1948,
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 7
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3091,7 +3101,7 @@ Ziff. 5 dahingefallen durch die Revision der §§ 3 (in der Fassung des G vom
 20. 10. 1977), 3a (in der Fassung des GRB vom 17. 10 1985) und 4 (in der Fassung des GRB vom 17. 10 1985) des Anhangs zum Hochbautengesetz.
 
 9
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3176,7 +3186,7 @@ Ziff. 3 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 11
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3240,7 +3250,7 @@ Bd. 48, 1966–1968, S. 918).
 Ziff. 3 lit. d in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 13
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3307,7 +3317,7 @@ und der einheitlichen breiten Vorgärten gewährleistet bleibt.
 Dieser Beschluss ist zu publizieren.
 
 15
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3364,7 +3374,7 @@ Heute: Bollwerk-Promenade.
 2)
 
 17
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3415,7 +3425,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 19
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3473,7 +3483,7 @@ Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 21
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3558,7 +3568,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 23
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3635,7 +3645,7 @@ vom 29. 4. 2003).
 Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 25
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3703,7 +3713,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 27
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3771,7 +3781,7 @@ Abs. 2 Ziff. 2: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 Abs. 2 Ziff. 5 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 29
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3842,7 +3852,7 @@ Ziff. 1 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 2 in der Fassung des GRB vom 22. 10. 1986.
 
 31
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3896,7 +3906,7 @@ Abs. 2 Ziff. 7 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 33
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -3969,7 +3979,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 20. 8. 1990).
 
 35
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4057,7 +4067,7 @@ vom 30. 3. 1972 beziehen (CG 50, 1972–1974, S. 149).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 37
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4119,7 +4129,7 @@ KtBl 1987 I 425).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 39
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4181,7 +4191,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 41
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4247,7 +4257,7 @@ Ziff. 2 lit. d neu eingefügt durch GRB vom 11. 2. 1988.
 2)
 
 43
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4305,7 +4315,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 45
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4381,7 +4391,7 @@ Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 47
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4452,7 +4462,7 @@ Das Bauinspektorat kann ausnahmsweise nach Anhörung des Vermessungsamtes eine �
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 49
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4529,7 +4539,7 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 § 12 eingefügt durch V vom 26. 4. 1969.
 
 51
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4559,8 +4569,28 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
+84
+Basel
+Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich)
+GRB vom 1. Februar 1963
+1
+
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und mit Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des Steinenmühlesteges) die Überbauungspläne
+Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom
+14. Dezember 1961 als verbindlich.1)
+2
+Das zuständige Departement wird ermächtigt, Abweichungen von
+diesen Überbauungsplänen zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
+
+1)
+2)
+
+Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
+Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
+
 53
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4649,7 +4679,7 @@ Ziff. 3 lit. f eingefügt durch GRB vom 21. 12. 1972.
 Ziff. 3 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 55
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4732,7 +4762,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 57
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4818,7 +4848,7 @@ Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit «Nr. 91 neu» bezeichn
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 59
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4890,7 +4920,7 @@ KtBl 1987 I 425).
 Ziff. 3 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 61
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -4954,7 +4984,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 63
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5006,7 +5036,7 @@ Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 1990).
 
 65
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5071,7 +5101,7 @@ Ziff. 2 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 Abs. 2 redaktionell ergänzt.
 
 67
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5128,7 +5158,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 69
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5200,7 +5230,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 71
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5250,7 +5280,7 @@ GRB vom 10. April 1969
 Aufgehoben durch Ziff. 1 des GRB Nr. 149 vom 17. 4. 1996.
 
 73
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5285,7 +5315,7 @@ Ziff. 1: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 75
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5348,7 +5378,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 77
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5414,7 +5444,7 @@ k) Einfriedigungen und Hecken dürfen das Landschaftsbild nicht beeinträchtigen
 übersteigen.
 
 79
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5468,7 +5498,7 @@ Ziff. 5: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 81
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5519,7 +5549,7 @@ GRB vom 18. Mai 1972
 Aufgehoben durch Ziff. 4 des GRB Nr. 144 vom 15. 12. 1994.
 
 83
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5582,7 +5612,7 @@ acht Geschosse festgesetzt (CG Bd. 52, 1978–1980, S. 440).
 Ziff. 1 lit. b: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 85
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5650,7 +5680,7 @@ nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 87
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5733,7 +5763,7 @@ nicht für die Gebiete zwischen Grenzacherweg / Unterm Schellenberg und
 Mühlestieg inklusive Fortsetzung bis Wenkenstrasse.
 
 89
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5789,7 +5819,7 @@ SG 724.100.
 2)
 
 91
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5840,7 +5870,7 @@ Die bereits erstellten zwei Gruppen von aneinandergebauten Einfamilienhäusern a
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 93
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5893,7 +5923,7 @@ Durchführung einer Landumlegung überbaut werden. Ausnahmsweise kann das Bauins
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 95
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5925,7 +5955,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 97
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -5991,7 +6021,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 99
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6062,7 +6092,7 @@ Dabei sind die Grundsätze des «Konzeptes 86» streng anzuwenden. Die günstige
 nördliche und die südliche Zonengrenze sowie die Bau- und Strassenlinien in geringem Umfang anzupassen.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 101
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6131,7 +6161,7 @@ der Viaduktstrasse und der Margarethenbrücke eine Änderung der Zonengrenzen be
 17. 12. 1987 den neuen Zonengrenzen angepasst (KtBl 1989 I 742).
 
 103
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6215,7 +6245,7 @@ SG 724.100.
 2)
 
 105
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6272,7 +6302,7 @@ e) Das zuständige Departement kann ausnahmsweise Abweichungen von diesen Vorsch
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 107
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6339,7 +6369,7 @@ nicht übersteigen; sie ist dauernd dem Gemeingebrauch offenzuhalten. Das zustä
 wird.
 
 109
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6406,7 +6436,7 @@ Wirksam seit 8. 12. 1991.
 2)
 
 111
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6449,9 +6479,9 @@ Ziff. 4: Mit dem Überbauungsplan Nr. 7925 wird zugleich auch der GRB Nr. 74
 
 112
 
-730.150
-
 Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
 
 5. Dem Lindenhofareal wird die Empfindlichkeitsstufe III gemäss
 Lärmschutzverordnung (LSV) vom 15. Dezember 19863) zugeordnet.
@@ -6464,7 +6494,7 @@ Ziff. 5: Gemeint ist die eidgenössische Lärmschutzverordnung (SR 814.4).
 Wirksam seit 26. 1. 1992.
 
 113
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6558,7 +6588,7 @@ Dieser Beschluss ist zu publizieren; er wird sofort wirksam.2)
 Wirksam seit 19. 1. 1992.
 
 115
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6612,7 +6642,7 @@ SG 730.100.
 Wirksam seit 21. 2. 1993.
 
 117
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6700,7 +6730,7 @@ einzureichen.
 SG 730.100.
 
 119
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6745,28 +6775,26 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-84
+143
 Basel
-Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich)
-GRB vom 1. Februar 1963
-1
-
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und mit Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des Steinenmühlesteges) die Überbauungspläne
-Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom
-14. Dezember 1961 als verbindlich.1)
-2
-Das zuständige Departement wird ermächtigt, Abweichungen von
-diesen Überbauungsplänen zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
+Dreirosen-Schulhaus (Anlage), Breisacherstrasse, Klybeckstrasse,
+Dreirosen-Anlage
+Vom 29. Juni 1994
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
+19391), beschliesst:
+Innerhalb des im Plan Nr. 11 881 des Hochbau- und Planungsamtes
+vom 19. Januar 1994 dargestellten Perimeters ist eine Wohnnutzung
+von maximal 3500 m2 Bruttogeschossfläche zulässig.
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.2)
 
 1)
 2)
 
-Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
-Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
+SG 730.100.
+Wirksam seit 14. 8. 1994.
 
 121
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6859,7 +6887,7 @@ maximale Gebäudehöhe wird auf Kote 333,50 m ü. M. festgesetzt
 287,00 m ü. M. festgesetzt.
 
 123
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6917,7 +6945,7 @@ SG 730.100.
 Wirksam seit 30. 4. 1995.
 
 125
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -6937,7 +6965,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 127
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7022,7 +7050,7 @@ Ziff. 2.3.: Siehe Fussnote 5.
 3)
 
 129
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7126,7 +7154,7 @@ SG 730.100.
 GRB Nr. 105.
 
 131
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7179,7 +7207,7 @@ SG 730.100.
 Wirksam seit 3. 6. 1996.
 
 133
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7242,7 +7270,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.2)
 Wirksam seit 21. 7. 1996.
 
 135
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7295,7 +7323,6 @@ Spezielle Bauvorschriften / Bebauungspläne
 Riehen
 Zur Hoffnung (Areal), Wenkenstrasse, Sandreuterweg, Gehrhalde
 GRB vom 12. März 1997
-
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 19391), beschliesst:
 1. Für das im Plan Nr. 12 044 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom 22. Mai 1996 mit Areal «Zur Hoffnung» bezeichnete Gebiet gelten folgende spezielle Bauvorschriften:
 a) Zulässig sind Wohn- und/oder Heimbauten.
@@ -7323,7 +7350,7 @@ SG 730.100.
 Wirksam seit 27. 4. 1997.
 
 137
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7398,7 +7425,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7468,7 +7495,7 @@ Wirksam seit 3. 2. 2000.
 3)
 
 141
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7538,7 +7565,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 25. 6. 2000.
 
 143
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7613,7 +7640,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7687,7 +7714,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7752,7 +7779,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7842,7 +7869,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7899,7 +7926,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -7964,7 +7991,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8042,7 +8069,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8101,7 +8128,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8167,7 +8194,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8255,7 +8282,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8322,7 +8349,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8380,7 +8407,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8456,7 +8483,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8523,7 +8550,7 @@ und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 
 171
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8594,7 +8621,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8668,7 +8695,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8721,7 +8748,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8774,7 +8801,7 @@ unterliegt dem fakultativen Referendum.2)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8835,7 +8862,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8916,7 +8943,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -8974,7 +9001,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -9059,14 +9086,14 @@ SG 730.100.
 Wirksam seit 4. 3. 2007.
 
 187
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
 Hochbauten
 
 179
-Basel
+Riehen
 Lörracherstrasse Nr. 153–163
 Gemeinderatsbeschluss vom 17. April 2007
 Vom Baudepartement genehmigt am 30. Mai 2007
@@ -9139,7 +9166,7 @@ nur nach Absprache mit den zuständigen Stellen und unter Einbezug einer entspre
 SG 730.100.
 
 189
-1. 10. 2007 77
+1. 5. 2008 79
 
 730.150
 
@@ -9160,3 +9187,100 @@ Der Beschluss I. ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem
 Wirksam seit 12. 8. 2007.
 
 190
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+181
+Riehen
+Bosenhaldenweg, Steingrubenweg
+Einwohnerratsbeschluss vom 23. Mai 2007
+Vom Baudepartement genehmigt am 26. Mai 2008
+Der Einwohnerrat beschliesst auf Antrag des Gemeinderats und der
+Sachkommission für Siedlungsentwicklung, Verkehr, Versorgung und
+Umwelt (SVU) und gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991):
+1. Der Bebauungsplan Nr. 109.01.001 vom 8. August 2006 und die
+dazu gehörenden Bebauungsplanvorschriften werden mit den beschlossenen Änderungen festgesetzt.
+2. Für das im Plan Nr. 109.01.001 gekennzeichnete Gebiet werden folgende Bauvorschriften erlassen:
+
+2.1 Bauten
+a) Die maximal zulässige Bruttogeschossfläche beträgt 9'347 m2.
+b) Die Wohnbauten sind in den im Bebauungsplan gekennzeichneten Baufeldern zu errichten. Es sind drei Vollgeschosse zulässig,
+die Vollgeschosse müssen gemeinsame Hauptfassadenfluchten
+aufweisen.
+c) In den Baufeldern 1, 2, 3, 5, 6, 7, 8, 9 kann zusätzlich ein Dachgeschoss errichtet werden. Es muss auf allen Seiten mindestens
+0,80 m gegenüber dem obersten Vollgeschoss zurückgesetzt sein.
+d) Die pro Baufeld definierten Gebäudehöhen dürfen durch Sonnenenergieanlagen sowie durch Bauteile wie Kamine, Oberlichtanlagen und Liftaufbauten, die aus technischen Gründen über
+dem Dach liegen müssen, überschritten werden.
+e) Sockelgeschosse dürfen nicht über das neue Terrain hinausragen. Punktuelle Abgrabungen für Zugänge und Belichtung der
+Untergeschosse sind zulässig, soweit sie die Gesamtwirkung
+nicht beeinträchtigen.
+f) Die Wohnbauten sind mit Flachdächern zu versehen. Die Dachbegrünung ist mit einer Stärke von 0,20 m bis 0,25 m zu erstellen.
+g) Eingeschossige Nebenbauten ohne Wohnräume bis maximal
+3,00 m Höhe ab neuem Terrain können ausserhalb der Baufelder
+errichtet werden.
+h) Bauten mit einem Abstand von weniger als 10,00 m zur Baulinie
+müssen nicht parallel zur Baulinie angeordnet werden.
+i) Bei der Materialwahl und Farbgebung ist die Gesamtkonzeption
+zu berücksichtigen.
+
+1)
+
+SG 730.100.
+
+191
+1. 5. 2008 79
+
+730.150
+
+Hochbauten
+
+2.2 Umgebungsgestaltung
+a) Mit dem Baubegehren ist ein Umgebungsgestaltungs- und Bepflanzungsplan, der auch die zu begrünenden Dachflächen beinhaltet, zur Bewilligung einzureichen.
+b) Die maximale Höhe von Stützmauern ab gewachsenem Terrain
+gemessen beträgt 1,5 m. Die Neigung von Böschungen darf nicht
+grösser sein als 66%. Örtlich begrenzte Ausnahmen sind in begründeten Fällen, insbesondere für die Sicherstellung einer behindertengerechten Zufahrt, möglich.
+2.3 Erschliessung und Parkierung
+a) Die Zufahrten zu den Wohnbauten dienen dem Velo- und Fussgängerverkehr, sowie Notfall- und Zügelfahrzeugen. Sie sind
+mindestens 2,5 m breit. Die Neigung ist möglichst gering zu halten und darf 12% nicht überschreiten.
+b) Als Ergänzung zu den Zufahrten ist ein Fusswegnetz zu realisieren,
+welches die Wohnbauten in geeigneter Weise mit dem Steingrubenweg, den Besucherparkplätzen sowie den Spielplätzen verbindet.
+Das Fusswegnetz ist mit dem Umgebungsgestaltungsplan zur Genehmigung einzureichen.
+c) Vom Steingrubenweg ist eine Autoeinstellhalle zu erschliessen,
+welche maximal 57 Autoabstellplätze aufweist. Vom Bosenhaldenweg ist eine Autoeinstellhalle zu erschliessen, welche maximal
+27 Autoabstellplätze aufweist. Es sind innerhalb des Areals am
+Steingrubenweg und am Bosenhaldenweg insgesamt 13 Besucherparkplätze zu erstellen. Bei jeder Parkierungsanlage ist ein Teil der
+Parkplätze für Behinderte vorzusehen. Bei den Besucherparkplätzen sowie bei den Ein- und Ausfahrten der Einstellhallen sind
+durch geeignete Massnahmen Störungen angrenzender Wohnungen möglichst gering zu halten.
+2.4 Energie, Ver- und Entsorgung
+a) Die Bebauung ist an das Fernwärmenetz der Gemeinde anzuschliessen.
+b) Für die Bebauung ist mit dem Baubegehren der Minergie-Standard nachzuweisen. Die über das gesetzliche Mass hinausgehende
+Wärmedämmung wird nicht an die Bruttogeschossfläche angerechnet.
+c) Bei den Zufahrten, Fusswegen, sowie bei den Besucherparkplätzen und Spielflächen sind versickerungsfähige Materialien zu
+verwenden. Falls dies aus technischen Gründen nicht möglich ist,
+muss das Wasser über die Ränder der Anlagen oberflächlich
+über die bewachsene Humusschicht versickert werden.
+d) Bei sämtlichen Wohnungen ist sicherzustellen, dass sie ohne zusätzlichen baulichen Aufwand an das Kommunikationsnetz der
+Gemeinde angeschlossen werden können.
+
+192
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+3. Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption und
+das Siedlungsbild nicht beeinträchtigt werden.
+4.
+Dieser Beschluss wird publiziert; der Bebauungsplan unterliegt dem
+Referendum2) und wird nach Eintritt der Rechtskraft wirksam.3)
+
+2)
+3)
+
+Angenommen in der Volksabstimmung vom 23. 9. 2007.
+Wirksam seit 24. 9. 2007.
+
+193
+1. 5. 2008 79
