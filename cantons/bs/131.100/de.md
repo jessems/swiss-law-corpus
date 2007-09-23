@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "131.100"
 title: "Gesetz betreffend Initiative und Referendum"
 lang: "de"
-version: "2006-07-13"
-source: "https://www.lexfind.ch/tolv/16235/de"
+version: "2007-09-24"
+source: "https://www.lexfind.ch/tolv/16237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3775"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Abschnitt A.bis sowie §§ 2a und 2b beigefügt durch GRB vom 15. 11. 2006 (wirk
 2)
 
 1
-1. 1. 2007 75
+1. 10. 2007 77
 
 131.100
 
@@ -142,7 +142,7 @@ publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
 Nr. 05.0699.02).
 
 3
-1. 1. 2007 75
+1. 10. 2007 77
 
 131.100
 
@@ -171,19 +171,6 @@ kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege beim V
 Zum Rekurs gegen Verfügungen nach § 4 ist einzig die Mehrheit des
 Initiativkomitees befugt. Zum Rekurs gegen Verfügungen nach § 10 ist
 jede stimmberechtigte Person befugt.
-
-8)
-
-4
-
-§ 10 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
-
-Initiative und Referendum: G
-
-131.100
-
 Rückzug
 § 12.9) Jede Initiative kann von der Mehrheit der im Zeitpunkt der
 Rückzugserklärung stimmberechtigten Mitglieder des Initiativkomitees zurückgezogen werden.
@@ -194,12 +181,28 @@ zurückziehen, sofern sie nicht den Gemeinderat zum Rückzug ermächtigt hat.
 Der Rückzug ist nicht mehr möglich, wenn der Regierungsrat den
 Termin der Volksabstimmung über die definitive Vorlage veröffentlicht hat.
 
+8)
+
+§ 10 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+9)
+§ 12: Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02); dadurch wurde der bisherige Abs. 2 zu Abs. 3.
+
+4
+
+Initiative und Referendum: G
+
+131.100
+
 c. rechtliche überprüfung
 Antrag des Regierungsrates
-§ 13. Steht das Zustandekommen der Initiative fest, überweist die
+§ 13.10) Steht das Zustandekommen der Initiative fest, überweist die
 Staatskanzlei sie an den Regierungsrat. Dieser stellt dem Grossen Rat
-innerhalb von sechs Monaten Antrag, sie für zulässig oder unzulässig
-zu erklären.
+innerhalb von drei Monaten Antrag, sie für zulässig oder unzulässig zu
+erklären.
 Zulässigkeit der Initiative
 § 14. Die Initiative ist zulässig, wenn sie höherstehendes Recht beachtet, sich nur mit einem Gegenstand befasst und nicht etwas Unmögliches verlangt.
 Zuständigkeit des Grossen Rates
@@ -213,25 +216,7 @@ Unzulässigkeit einer Initiative kann beim Verfassungsgericht durch
 Beschwerde angefochten werden.
 2
 Zur Beschwerde ist jede stimmberechtigte Person befugt und, falls es
-um eine Gemeindeinitiative geht, auch die betreffende Einwohnergemeinde.10)
-
-9)
-
-§ 12: Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02); dadurch wurde der bisherige Abs. 2 zu Abs. 3.
-10)
-§ 16 Abs. 2 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
-
-5
-1. 1. 2007 75
-
-131.100
-
-Initiative und Referendum
-
+um eine Gemeindeinitiative geht, auch die betreffende Einwohnergemeinde.11)
 Beschwerdeverfahren
 § 17. Wer Beschwerde führt, hat die Beschwerde binnen 10 Tagen seit
 der Veröffentlichung des Entscheids des Grossen Rates im Kantonsblatt schriftlich beim Verfassungsgericht anzumelden. Innert 30 Tagen,
@@ -246,9 +231,27 @@ die Verwaltungsrechtspflege sinngemäss.
 4
 Das Verfassungsgericht publiziert das Dispositiv seines Urteils unter
 Angabe des Titels der Initiative im Kantonsblatt. Prozessentscheide
-und Kostenentscheide werden nicht publiziert.11)
+und Kostenentscheide werden nicht publiziert.12)
+10)
+
+§§ 13 und 19 in der Fassung der Volksabstimmung vom 23. 9. 2007 (wirksam
+seit 24. 9. 2007).
+§ 16 Abs. 2 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+12)
+§ 17 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+11)
+
+5
+1. 10. 2007 77
+
+131.100
+
+Initiative und Referendum
+
 Vorlage an das Verfassungsgericht
-§ 17a.12) Überlässt der Grosse Rat gestützt auf § 91 Abs. 1 lit. g der
+§ 17a.13) Überlässt der Grosse Rat gestützt auf § 91 Abs. 1 lit. g der
 Verfassung den Entscheid über die rechtliche Zulässigkeit einer Initiative dem Verfassungsgericht, so legt er diesem den vom Regierungsrat
 gemäss § 13 dieses Gesetzes gestellten Antrag vor.
 2
@@ -259,20 +262,6 @@ Initiative zu äussern.
 Das Verfassungsgericht entscheidet ohne Verhandlung. Es publiziert
 seinen Entscheid gemäss § 17 Abs. 4 dieses Gesetzes.
 
-11)
-12)
-
-6
-
-§ 17 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
-§ 17a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
-
-Initiative und Referendum: G
-
-131.100
-
 d. behandlung
 Verfahrensentscheid des Grossen Rates
 § 18. Steht ihre rechtliche Zulässigkeit fest, so hat der Grosse Rat an
@@ -280,11 +269,11 @@ der nächsten ordentlichen Sitzung die Initiative entweder
 a) sofort dem Volk ohne Empfehlung und nicht mit einem Gegenvorschlag vorzulegen oder
 b) sie dem Regierungsrat oder einer Grossratskommission zur Berichterstattung zu überweisen.
 Berichterstattung des Regierungsrates oder der Grossratskommission
-§ 19. Im Falle der Überweisung an den Regierungsrat oder an eine
-Grossratskommission haben diese innert zwei Jahren seit der Überweisung schriftlich zur Initiative zu berichten. Ihren Bericht zu einer unformulierten Initiative können sie mit einem von ihnen ausgearbeiteten
-Entwurf versehen.
+§ 19.14) Im Falle der Überweisung an den Regierungsrat oder an eine
+Grossratskommission haben diese innert sechs Monaten seit der Überweisung schriftlich zur Initiative zu berichten. Ihren Bericht zu einer
+unformulierten Initiative können sie mit einem von ihnen ausgearbeiteten Entwurf versehen.
 2
-Nach Ablauf der Zweijahresfrist geht die Initiative wieder an den
+Nach Ablauf der Sechsmonatsfrist geht die Initiative wieder an den
 Grossen Rat, und er behandelt sie weiter, auch wenn der Bericht fehlt.
 Behandlung formulierter Initiativen
 § 20. Ist die Initiative formuliert im Sinne von § 1, so hat der Grosse
@@ -295,6 +284,21 @@ ob er einen Gegenvorschlag unterbreiten will.
 Bei einer formulierten Initiative dürfen lediglich offensichtliche redaktionelle Versehen im Text behoben und sachlich unumgängliche Ergänzungen angebracht werden.
 3
 Einer formulierten Initiative darf nur ein formulierter Gegenvorschlag gegenübergestellt werden.
+
+13)
+
+§ 17a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+14)
+§ 19: Siehe Fussnote 10.
+
+6
+
+Initiative und Referendum: G
+
+131.100
+
 Behandlung unformulierter Initiativen
 § 21. Ist die Initiative unformuliert im Sinne von § 2, so hat der
 Grosse Rat aufgrund des Berichtes zu beschliessen, ob er sie ausformulieren will oder nicht.
@@ -303,24 +307,12 @@ Will er sie ausformulieren, so beschliesst er eine Vorlage, welche die
 Anliegen der Initiative erfüllt. Diese ist den Stimmberechtigten zum
 definitiven Entscheid vorzulegen. Wird die Initiative zurückgezogen,
 so unterliegt die Vorlage dem fakultativen Referendum, sofern es sich
-nicht um eine Änderung der Kantonsverfassung handelt.13)
+nicht um eine Änderung der Kantonsverfassung handelt.15)
 3
 Will er sie nicht ausformulieren, so ist sie den Stimmberechtigten
 zum Entscheid vorzulegen. Der Grosse Rat kann ihr dabei einen unformulierten oder formulierten Gegenvorschlag gegenüberstellen.
-
-13)
-
-§ 21 Abs. 2: Vorausgehender Satz beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
-
-7
-1. 1. 2007 75
-
-131.100
-
-Initiative und Referendum
-
 Annahme einer unformulierten Vorlage in der Volksabstimmung
-§ 22. Nehmen die Stimmberechtigten in der Volksabstimmung eine
+§ 22.16) Nehmen die Stimmberechtigten in der Volksabstimmung eine
 unformulierte Initiative oder einen unformulierten Gegenvorschlag
 an, so arbeitet der Grosse Rat unverzüglich eine Vorlage, welche die
 Anliegen erfüllt, aus.
@@ -328,15 +320,32 @@ Anliegen erfüllt, aus.
 Der Vorlage, welche die Anliegen der unformulierten Initiative erfüllt, kann der Grosse Rat einen formulierten Gegenvorschlag gegenüberstellen.
 3
 Der Grosse Rat kann entweder den Regierungsrat oder eine Grossratskommission mit der Ausarbeitung einer Vorlage beauftragen.
-Diese haben innert zwei Jahren schriftlich zu berichten.
+Diese haben innert einem Jahr schriftlich zu berichten.
 4
 Die Vorlage und gegebenenfalls der Gegenvorschlag sind den
 Stimmberechtigten zum definitiven Entscheid vorzulegen. Wird die Initiative zurückgezogen, so unterliegt die Vorlage dem fakultativen Referendum. Liegt ein Gegenvorschlag vor und wird die Initiative zurückgezogen, so fällt die Vorlage dahin und der Gegenvorschlag unterliegt
 dem fakultativen Referendum. Änderungen der Kantonsverfassung
-unterliegen in jedem Fall dem obligatorischen Referendum.14)
+unterliegen in jedem Fall dem obligatorischen Referendum.
+
+15)
+
+16)
+
+§ 21 Abs. 2: Vorausgehender Satz beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+§ 22: Abs. 3 in der Fassung der Volksabstimmung vom 23. 9. 2007 (wirksam seit
+24. 9. 2007); Abs. 4 Sätze 2–4 beigefügt durch GRB vom 11. 9. 1996 (wirksam
+seit 27. 10. 1996).
+
+7
+1. 10. 2007 77
+
+131.100
+
+Initiative und Referendum
+
 Beschwerde an das Verfassungsgericht wegen Missachtung der Anliegen
 der Initiative
-§ 22a.15) Eine vom Grossen Rat gemäss § 21 Abs. 2 Satz 1 oder gemäss
+§ 22a.17) Eine vom Grossen Rat gemäss § 21 Abs. 2 Satz 1 oder gemäss
 § 22 Abs. 1 ausgearbeitete Vorlage kann wegen Missachtung von Inhalt
 und Zweck der unformulierten Initiative durch Beschwerde beim Verfassungsgericht angefochten werden.
 2
@@ -349,23 +358,6 @@ Erlassstufe bei unformulierten Initiativen
 § 23. Der Grosse Rat bestimmt, ob die Vorlage, welche die Anliegen
 einer unformulierten Initiative erfüllt, auf der Stufe der Verfassung, des
 Gesetzes oder des Beschlusses erlassen wird.
-
-14)
-
-15)
-
-8
-
-§ 22 Abs. 4: Sätze 2–4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit
-27. 10. 1996).
-§ 22a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
-publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
-Nr. 05.0699.02).
-
-Initiative und Referendum: G
-
-131.100
-
 Initiative auf Totalrevision der Kantonsverfassung
 § 24. Verlangt die Initiative die Totalrevision der Kantonsverfassung,
 so hat der Grosse Rat die Frage, ob eine solche vorgenommen werden
@@ -373,17 +365,43 @@ soll, dem Volk mit oder ohne Empfehlung auf Annahme oder Verwerfung vorzulegen.
 2
 Ein Gegenvorschlag ist ausgeschlossen.
 Fristen
-§ 25. Der Grosse Rat hat spätestens innert fünf Jahren, vom Datum
-der Rechtskraft der Verfügung über das Zustandekommen einer Initiative an gerechnet, über deren Gegenstand definitiv zu beschliessen.
+§ 24a.18) Formulierte Initiativen sind den Stimmberechtigten innert
+18 Monaten, vom Datum der Rechtskraft der Verfügung über das Zustandekommen der Initiative an gerechnet, zur Abstimmung vorzulegen. Beschliesst der Grosse Rat, der Initiative einen Gegenvorschlag
+gegenüberzustellen, so verlängert sich diese Frist um sechs Monate.
 2
-Beschliesst der Grosse Rat, der Initiative einen Gegenvorschlag gegenüberzustellen oder lässt er sich auf eine unformulierte Initiative ein,
-so verlängert sich diese Frist um ein Jahr.
+Will der Grosse Rat eine unformulierte Initiative nicht ausformulieren, so ist sie den Stimmberechtigten innert 18 Monaten, vom Datum
+der Rechtskraft der Verfügung über das Zustandekommen der Initiative an gerechnet, zur Abstimmung vorzulegen. Haben die Stimmberechtigten die Initiative angenommen oder hat der Grosse Rat beschlossen, die Initiative auszuformulieren, so ist die vom Grossen Rat
+auszuarbeitende Vorlage den Stimmberechtigten innert drei Jahren,
+vom Datum der Rechtskraft der Verfügung über das Zustandekommen der Initiative an gerechnet, zur Abstimmung vorzulegen.
 3
-Während der Dauer eines gerichtlichen Verfahrens über die rechtliche Zulässigkeit einer Initiative steht die Behandlungsfrist still.
+Während der Dauer eines gerichtlichen Verfahrens über die rechtliche Zulässigkeit einer Initiative stehen die Fristen zur Durchführung
+der Volksabstimmung still.
+17)
+
+§ 22a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+18)
+§ 24a eingefügt durch Volksabstimmung vom 23. 9. 2007 (wirksam seit 24. 9.
+2007).
+
+8
+
+Initiative und Referendum: G
+
+131.100
+
 4
-Ergeht innert der genannten Fristen kein definitiver Beschluss über
-den Gegenstand einer Initiative, so ordnet der Regierungsrat die
-Volksabstimmung an.
+
+Der Grosse Rat kann mit Zustimmung des Initiativkomitees eine
+Verlängerung oder Unterbrechung der Fristen zur Durchführung der
+Volksabstimmung anordnen. Der Beschluss des Grossen Rates ist endgültig.
+Wahrung der Fristen19)
+§ 25.19) Der Regierungsrat und der Grosse Rat treffen geeignete
+Massnahmen zur Wahrung der Fristen zur Durchführung der Volksabstimmung.
+2
+Ergeht innert der vom Gesetz bestimmten Fristen für die Durchführung der Volksabstimmung kein definitiver Beschluss des Grossen
+Rates über den Gegenstand einer Initiative, so ordnet der Regierungsrat die Volksabstimmung an.20)
 Verfahren bei mehreren Initiativen zum gleichen Gegenstand
 § 26. Sind mehrere den gleichen Gegenstand betreffende Initiativen
 eingereicht worden, so ist vorweg die zuerst eingereichte Initiative
@@ -391,10 +409,10 @@ durch den Grossen Rat zu behandeln und den Stimmberechtigten zum
 Entscheid vorzulegen.
 2
 Die übrigen Initiativen sind in der Reihenfolge ihres Eingangs zu behandeln und den Stimmberechtigten zum Entscheid vorzulegen. Die
-Behandlungsfrist gemäss § 25 läuft in diesem Fall jeweils frühestens ein
-Jahr nach der Volksabstimmung über die zuletzt behandelte Initiative
-ab. Beschliesst der Grosse Rat, der Initiative einen Gegenvorschlag gegenüberzustellen oder lässt er sich auf eine unformulierte Initiative ein,
-so verlängert sich diese Frist um ein Jahr.
+Fristen zur Durchführung der Volksabstimmung laufen in diesem Fall
+jeweils frühestens ein Jahr nach der Volksabstimmung über die zuletzt
+behandelte Initiative ab. Beschliesst der Grosse Rat, einer formulierten Initiative einen Gegenvorschlag gegenüberzustellen, so verlängert
+sich diese Frist um ein Jahr.21)
 3
 Wenn sich die Begehren der Initiativen dazu eignen und wenn zu erwarten ist, dass der Wille des Grossen Rates und der Volkswille dadurch besser zum Ausdruck gebracht werden können, kann der Grosse
 Rat mehrere den gleichen Gegenstand betreffenden Initiativen gleichzeitig behandeln und gleichzeitig mit oder ohne Gegenvorschlag dem
@@ -404,8 +422,19 @@ dass alle Stimmberechtigten uneingeschränkt alle Fragen beantworten
 können. Für den Fall, dass mehrere sich gegenseitig ausschliessende Initiativen angenommen werden, ist durch Stichfragen diejenige zu ermitteln, welche von der Mehrheit der Stimmberechtigten vorgezogen
 wird. Die Bestimmungen über die Abstimmung bei Initiative und Gegenvorschlag sind sinngemäss anzuwenden.
 
+19)
+
+§ 25 samt Titel in der Fassung der Volksabstimmung vom 23. 9. 2007 (wirksam
+seit 24. 9. 2007).
+§ 25 Abs. 2 in der Fassung der Volksabstimmung vom 23. 9. 2007 (wirksam seit
+24. 9. 2007).
+21)
+§ 26 Abs. 2 in der Fassung der Volksabstimmung vom 23. 9. 2007 (wirksam seit
+24. 9. 2007).
+20)
+
 9
-1. 1. 2007 75
+1. 10. 2007 77
 
 131.100
 
@@ -413,11 +442,8 @@ Initiative und Referendum
 
 e. volksabstimmung
 Festlegung des Termins
-§ 27. Ist die Behandlung der Initiative durch den Grossen Rat abgeschlossen, so ist die Initiative und gegebenenfalls ein Gegenvorschlag
+§ 27.22) Ist die Behandlung der Initiative durch den Grossen Rat abgeschlossen, so ist die Initiative und gegebenenfalls ein Gegenvorschlag
 im Kantonsblatt zu veröffentlichen und der Termin der Volksabstimmung durch den Regierungsrat festzulegen.
-2
-Die Volksabstimmung muss spätestens ein Jahr nach Abschluss der
-Behandlung der Initiative durch den Grossen Rat durchgeführt werden.
 Abstimmung bei Initiative und Gegenvorschlag
 § 28. Beschliesst der Grosse Rat zu einer Initiative einen Gegenvorschlag, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Die Stimmberechtigten können uneingeschränkt erklären:
 a) ob sie die Initiative dem geltenden Recht vorziehen;
@@ -429,7 +455,12 @@ Betracht.
 3
 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen, so entscheidet das Ergebnis der dritten Frage.
 
+22)
+
 10
+
+§ 27 Abs. 2 aufgehoben durch Volksabstimmung vom 23. 9. 2007 (wirksam seit
+24. 9. 2007).
 
 Initiative und Referendum: G
 
@@ -465,7 +496,7 @@ Veröffentlichung, Frist
 Die Referendumsfrist beträgt 42 Tage, vom Tage nach der Veröffentlichung im Kantonsblatt an gerechnet.
 
 11
-1. 1. 2007 75
+1. 10. 2007 77
 
 131.100
 
@@ -521,12 +552,12 @@ III. Änderung bisherigen Rechts, Übergangsund Schlussbestimmungen
 Änderung und Aufhebung bisherigen Rechts
 § 40.
 a) Das Gesetz betreffend Wahl und Organisation der Gerichte und
-der richterlichen Beamtungen vom 27. Juni 1895 wird wie folgt geändert:16)
+der richterlichen Beamtungen vom 27. Juni 1895 wird wie folgt geändert:23)
 b) Das Gesetz über die Geschäftsordnung des Grossen Rates vom
-24. März 1988 wird wie folgt geändert:17)
+24. März 1988 wird wie folgt geändert:24)
 c) Das Gesetz betreffend das Verfahren bei Ausübung der Initiative
 und des kantonalen Referendums vom 16. November 1875 ist aufgehoben.
-d) Das Gemeindegesetz vom 17. Oktober 1984 wird wie folgt geändert:18)
+d) Das Gemeindegesetz vom 17. Oktober 1984 wird wie folgt geändert:25)
 Übergangsbestimmungen
 § 41. Dieses Gesetz findet Anwendung auf alle Initiativen und Referenden, die nach seinem Inkrafttreten zur Unterzeichnung aufgelegt
 werden.
@@ -542,16 +573,16 @@ Initiativen frühestens zwei Jahre nach diesem Datum ab. Massgebend
 für den Beginn der Behandlungsfrist ist für diese Initiativen das Datum
 der Überweisung an den Regierungsrat oder an eine Grossratskommission.
 
-16)
+23)
 
 SG 154.100. Diese Änderung wird hier nicht abgedruckt.
 SG 152.100. Diese Änderung wird hier nicht abgedruckt.
-18)
+25)
 SG 170.100. Diese Änderung wird hier nicht abgedruckt.
-17)
+24)
 
 13
-1. 1. 2007 75
+1. 10. 2007 77
 
 131.100
 
@@ -560,11 +591,11 @@ Initiative und Referendum
 Schlussbestimmung
 § 42. Dieses Gesetz ist mit Eintritt der Wirksamkeit der Änderung
 vom 16. Januar 1991 der §§ 28, 39 und 53–56 der Verfassung des Kantons Basel-Stadt zu publizieren. Es unterliegt dem Referendum und
-wird mit Eintritt seiner Rechtskraft wirksam.19) Falls die Änderung der
+wird mit Eintritt seiner Rechtskraft wirksam.26) Falls die Änderung der
 §§ 39 und 53–56 der Kantonsverfassung nicht rechtskräftig wird, fällt
 das vorliegende Gesetz dahin.
 
-19)
+26)
 
 14
 
