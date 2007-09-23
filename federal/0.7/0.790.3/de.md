@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2004-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20040624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20040624-de-pdf-a.pdf"
+version: "2007-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Dezember 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
 In Kraft getreten für die Schweiz am 15. Februar 1978
 
-(Stand am 7. September 2004)
+(Stand am 24. September 2007)
 
 Die Vertragsstaaten,
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
@@ -245,226 +245,197 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Weltraumrecht
 
-Geltungsbereich des Übereinkommens am 24. Juni 2004
+Geltungsbereich am 24. September 20078
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Algerien
 Antigua und Barbuda
-13. Dezember
 Argentinien
-5. Mai
 Australien
-11. März
 Belarus
-26. Januar
 Belgien
-24. Februar
+Brasilien
 Bulgarien
-11. Mai
 Chile
-17. September
 China
-12. Dezember
 Hongkonga
-6. Juni
 Dänemark
-1. April
 Deutschland
-16. Oktober
 EUMETSAT
-10. Juli
 Europäische WeltraumOrganisation (ESA)
-2. Januar
 Frankreich
-17. Dezember
+Griechenland
 Indien
-18. Januar
 Indonesien
-16. Juli
+Italien
 Japan
-20. Juni
 Kanada
-4. August
 Kasachstan
-11. Januar
 Korea (Süd-)
-14. Oktober
 Kuba
-10. April
+Libanon
 Liechtenstein
-26. Februar
 Mexiko
-1. März
 Mongolei
-10. April
-Niederlande
-26. Januar
+Montenegro
+Niederlandeb
 Aruba
-24. Dezember
 Niederländische Antillen
-26. Januar
 Niger
-22. Dezember
 Norwegen
-28. Juni
 Österreich
-6. März
 Pakistan
+
+9. März
+2007 B
+13. Dezember 1988 N
+5. Mai
+1993
+11. März
+1986 B
+26. Januar
+1978
+24. Februar
+1977
+17. März
+2006 B
+11. Mai
+1976
+17. September 1981 B
+12. Dezember 1988 B
+6. Juni
+1997 B
+1. April
+1977
+16. Oktober
+1979
+10. Juli
+1997
+
+9. März
+2007
+1. November 1981
+5. Mai
+1993
+11. März
+1986
+26. Januar
+1978
+24. Februar
+1977
+17. März
+2006
+15. September 1976
+17. September 1981
+12. Dezember 1988
+1. Juli
+1997
+1. April
+1977
+16. Oktober
+1979
+10. Juli
+1997
+
+2. Januar
+1979
+17. Dezember 1975
+27. Mai
+2003
+18. Januar
+1982 B
+16. Juli
+1997 B
+8. Dezember 2005 B
+20. Juni
+1983 B
+4. August
+1976
+11. Januar
+2001 B
+14. Oktober
+1981 B
+10. April
+1978 B
+12. April
+2006 B
+26. Februar
+1999 B
+1. März
+1977
+10. April
+1985
+23. Oktober
+2006 N
+26. Januar
+1981 B
+24. Dezember 1985
+26. Januar
+1981
+22. Dezember 1976
+28. Juni
+1995 B
+6. März
+1980
 27. Februar
-Peru
-21. März
-Polen
-22. November
-Russland
-13. Januar
-Schweden
-9. Juni
-Schweiz
-15. Februar
-Serbien und Montenegro
-12. März
-Seychellen
-28. Dezember
-Slowakei
-28. Mai
-Spanien
-20. Dezember
-St. Vincent und die Grenadinen 27. April
+1986
+
+2. Januar
+1979
+15. September 1976
+27. Mai
+2003
+18. Januar
+1982
+16. Juli
+1997
+8. Dezember 2005
+20. Juni
+1983
+15. September 1976
+11. Januar
+2001
+14. Oktober
+1981
+10. April
+1978
+12. April
+2006
+26. Februar
+1999
+1. März
+1977
+10. April
+1985
+3. Juni
+2006
+26. Januar
+1981
+1. Januar
+1986
+26. Januar
+1981
+22. Dezember 1976
+28. Juni
+1995
+6. März
+1980
+27. Februar
+1986
+
+8
+
 6
 
-In-Kraft-Treten
-
-1988 N
-1993
-1986 B
-1978
-1977
-1976
-1981 B
-1988 B
-1997 B
-1977
-1979
-1997
-
-1. November
-5. Mai
-11. März
-26. Januar
-24. Februar
-15. September
-17. September
-12. Dezember
-1. Juli
-1. April
-16. Oktober
-10. Juli
-
-1981
-1993
-1986
-1978
-1977
-1976
-1981
-1988
-1997
-1977
-1979
-1997
-
-1979
-1975
-1982 B
-1997 B
-1983 B
-1976
-2001 B
-1981 B
-1978 B
-1999 B
-1977
-1985
-1981 B
-1985
-1981
-1976
-1995 B
-1980
-1986
-1979 B
-1978
-1978
-1976
-1978
-2001 N
-1977 B
-1993 N
-1978 B
-1999 N
-
-2. Januar
-15. September
-18. Januar
-16. Juli
-20. Juni
-15. September
-11. Januar
-14. Oktober
-10. April
-26. Februar
-1. März
-10. April
-26. Januar
-1. Januar
-26. Januar
-22. Dezember
-28. Juni
-6. März
-27. Februar
-21. März
-22. November
-13. Januar
-15. September
-15. Februar
-27. April
-28. Dezember
-1. Januar
-20. Dezember
-27. Oktober
-
-1979
-1976
-1982
-1997
-1983
-1976
-2001
-1981
-1978
-1999
-1977
-1985
-1981
-1986
-1981
-1976
-1995
-1980
-1986
-1979
-1978
-1978
-1976
-1978
-1992
-1977
-1993
-1978
-1979
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.790.3
 
@@ -474,9 +445,23 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Peru
+Polen
+Russland
+Schweden
+Schweiz
+Serbien
+Seychellen
+Slowakei
+Spanien
+St. Vincent und die Grenadinen
 Tschechische Republik
+Türkei*
 Ukraine
 Ungarn
 Uruguay
@@ -484,57 +469,106 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
 Anguilla
-Zypern
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+Zypern**
 
+21. März
+1979 B
+22. November 1978
+13. Januar
+1978
+9. Juni
+1976
+15. Februar
+1978
+12. März
+2001 N
+28. Dezember 1977 B
+28. Mai
+1993 N
+20. Dezember 1978 B
+27. April
+1999 N
 22. Februar
-14. September
+1993 N
+21. Juni
+2006 B
+14. September 1977
 26. Oktober
+1977
 18. August
-7. November
-15. September
+1977 B
+7. November 2000 B
+15. September 1976
 30. März
+1978
+30. März
+1978
+
+21. März
+1979
+22. November 1978
+13. Januar
+1978
+15. September 1976
+15. Februar
+1978
+27. April
+1992
+28. Dezember 1977
+1. Januar
+1993
+20. Dezember 1978
+27. Oktober
+1979
+1. Januar
+1993
+21. Juni
+2006
+14. September 1977
+26. Oktober
+1977
+18. August
+1977
+7. November 2000
+15. September 1976
+30. März
+1978
+30. März
+1978
+
 30. März
 6. Juli
+
+30. März
+6. Juli
+
+*
+**
 
 a
 
-In-Kraft-Treten
+b
 
-1993 N
-1977
-1977
-1977 B
-2000 B
-1976
-1978
 1978
 1978 B
 
-1. Januar
-14. September
-26. Oktober
-18. August
-7. November
-15. September
-30. März
-30. März
-6. Juli
-
-1993
-1977
-1977
-1977
-2000
-1976
-1978
 1978
 1978
 
+Vorbehalte und Erklärungen
+Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
+eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
 Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit
-dem 1. Juli 1997 auch in der SAR Hongkong.
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong.
+Für das Königreich in Europa.
 
 7
 

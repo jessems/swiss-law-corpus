@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convention du 12 novembre 1974 sur l'immatriculation des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2004-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20040624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20040624-fr-pdf-a.pdf"
+version: "2007-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 décembre 19771
 Instrument de ratification déposé par la Suisse le 15 février 1978
 Entrée en vigueur pour la Suisse le 15 février 1978
 
-(Etat le 7 septembre 2004)
+(Etat le 24 septembre 2007)
 
 Les Etats parties à la présente Convention,
 Reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -186,7 +186,8 @@ parties intéressées.
 Art. VII
 1 Dans la présente Convention, à l’exception des articles VIII à XII inclus, les références aux Etats s’appliquent à toute organisation internationale intergouvernementale qui se livre à des activités spatiales, si cette organisation déclare accepter les
 droits et les obligations prévus dans la présente Convention et si la majorité des Etats
-membres de l’organisation sont des Etats parties à la présente Convention et au Traité sur les principes régissant les activités des Etats en matière d’exploration et
+membres de l’organisation sont des Etats parties à la présente Convention et au
+Traité sur les principes régissant les activités des Etats en matière d’exploration et
 d’utilisation de l’espace extra-atmosphérique, y compris la lune et les autres corps
 célestes.
 2 Les Etats membres d’une telle organisation qui sont des Etats parties à la présente
@@ -198,9 +199,10 @@ Art. VIII
 
 l’Organisation des Nations Unies à New York. Tout Etat qui n’aura pas signé la présente Convention avant son entrée en vigueur conformément au paragraphe 3 du
 présent article pourra y adhérer à tout moment.
-2 La présente Convention sera soumise à la ratification des Etats signataires. Les ins-
+2 La présente Convention sera soumise à la ratification des Etats signataires. Les
 
-truments de ratification et les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+instruments de ratification et les instruments d’adhésion seront déposés auprès du
+Secrétaire général de l’Organisation des Nations Unies.
 3 La présente Convention entrera en vigueur entre les Etats qui auront déposé leurs
 
 instruments de ratification à la date du dépôt du cinquième instrument de ratification
@@ -256,11 +258,16 @@ Suivent les signatures
 
 Droit spatial
 
-Champ d’application de la convention le 24 juin 2004
+Champ d'application le 24 septembre 20075
 Etats parties
 
-Agence spatiale européenne
-(ASE)
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Agence spatiale européenne (ASE)
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Argentine
@@ -268,46 +275,38 @@ Australie
 Autriche
 Bélarus
 Belgique
+Brésil
 Bulgarie
 Canada
 Chili
 Chine
 Hong Konga
-Chypre
+Chypre**
 Corée (Sud)
 Cuba
 Danemark
 Emirats arabes unis
-EUMETSAT
 Espagne
 Etats-Unis
+EUMETSAT
 France
+Grèce
 Hongrie
 Inde
 Indonésie
+Italie
 Japon
 Kazakhstan
+Liban
 Liechtenstein
 Mexique
 Mongolie
+Monténégro
 Niger
 Norvège
-Pakistan
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Pologne
-République tchèque
-
-6
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
 
 2 janvier
+9 mars
 16 octobre
 13 décembre
 5 mai
@@ -315,6 +314,7 @@ succession (S)
 6 mars
 26 janvier
 24 février
+17 mars
 11 mai
 4 août
 17 septembre
@@ -325,31 +325,33 @@ succession (S)
 10 avril
 1er avril
 7 novembre
-10 juillet
 20 décembre
 15 septembre
+10 juillet
 17 décembre
+27 mai
 26 octobre
 18 janvier
 16 juillet
+8 décembre
 20 juin
 11 janvier
+12 avril
 26 février
 1er mars
 10 avril
+23 octobre
 22 décembre
 28 juin
-27 février
-26 janvier
-26 janvier
-24 décembre
-21 mars
-22 novembre
-22 février
+
+5
+
+6
 
 Entrée en vigueur
 
 1979
+2007 A
 1979
 1988 S
 1993
@@ -357,6 +359,7 @@ Entrée en vigueur
 1980
 1978
 1977
+2006 A
 1976
 1976
 1981 A
@@ -367,107 +370,93 @@ Entrée en vigueur
 1978 A
 1977
 2000 A
-1997
 1978 A
 1976
+1997
 1975
+2003
 1977
 1982 A
 1997 A
+2005 A
 1983 A
 2001 A
+2006 A
 1999 A
 1977
 1985
+2006 S
 1976
 1995 A
-1986
-1981 A
-1981
-1985
-1979 A
-1978
-1993 S
 
 2 janvier
+1979
+9 mars
+2007
 16 octobre
-1er novembre
+1979
+1er novembre 1981
 5 mai
+1993
 11 mars
+1986
 6 mars
-26 janvier
-24 février
-15 septembre
-15 septembre
-17 septembre
-12 décembre
-1er juillet
-6 juillet
-14 octobre
-10 avril
-1er avril
-7 novembre
-10 juillet
-20 décembre
-15 septembre
-15 septembre
-26 octobre
-18 janvier
-16 juillet
-20 juin
-11 janvier
-26 février
-1er mars
-10 avril
-22 décembre
-28 juin
-27 février
-26 janvier
-26 janvier
-1er janvier
-21 mars
-22 novembre
-1er janvier
-
-1979
-1979
-1981
-1993
-1986
 1980
+26 janvier
 1978
+24 février
 1977
-1976
-1976
-1981
-1988
+17 mars
+2006
+15 septembre 1976
+15 septembre 1976
+17 septembre 1981
+12 décembre 1988
+1er juillet
 1997
+6 juillet
 1978
+14 octobre
 1981
+10 avril
 1978
+1er avril
 1977
-2000
+7 novembre 2000
+20 décembre 1978
+15 septembre 1976
+10 juillet
 1997
-1978
-1976
-1976
+15 septembre 1976
+27 mai
+2003
+26 octobre
 1977
+18 janvier
 1982
+16 juillet
 1997
+8 décembre 2005
+20 juin
 1983
+11 janvier
 2001
+12 avril
+2006
+26 février
 1999
+1er mars
 1977
+10 avril
 1985
-1976
+3 juin
+2006
+22 décembre 1976
+28 juin
 1995
-1986
-1981
-1981
-1986
-1979
-1978
-1993
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.790.3
 
@@ -480,42 +469,79 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pakistan
+Pays-Basb
+Antilles néerlandaises
+Aruba
+Pérou
+Pologne
+République tchèque
 Royaume-Uni
-30 mars
 Anguilla
-30 mars
-Territoires sous la souveraineté territoriale du
-Royaume-Uni
-30 mars
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
 Russie
-13 janvier
-Saint-Vincent-et-les Grenadines27 avril
-Serbie-et-Monténégro
-12 mars
+Saint-Vincent-et-les Grenadines
+Serbie
 Seychelles
-28 décembre
 Slovaquie
-28 mai
 Suède
-9 juin
 Suisse
-15 février
+Turquie*
 Ukraine
-14 septembre
 Uruguay
+
+27 février
+26 janvier
+26 janvier
+24 décembre
+21 mars
+22 novembre
+22 février
+30 mars
+30 mars
+
+1986
+1981 A
+1981
+1985
+1979 A
+1978
+1993 S
+1978
+1978
+
+27 février
+26 janvier
+26 janvier
+1er janvier
+21 mars
+22 novembre
+1er janvier
+30 mars
+30 mars
+
+1986
+1981
+1981
+1986
+1979
+1978
+1993
+1978
+1978
+
+30 mars
+13 janvier
+27 avril
+12 mars
+28 décembre
+28 mai
+9 juin
+15 février
+21 juin
+14 septembre
 18 août
-a
-
-Entrée en vigueur
-
-1978
-1978
-
-30 mars
-30 mars
-
-1978
-1978
 
 1978
 1978
@@ -525,6 +551,7 @@ Entrée en vigueur
 1993 S
 1976
 1978
+2006 A
 1977
 1977 A
 
@@ -536,6 +563,7 @@ Entrée en vigueur
 1er janvier
 15 septembre
 15 février
+21 juin
 14 septembre
 18 août
 
@@ -547,13 +575,32 @@ Entrée en vigueur
 1993
 1976
 1978
+2006
 1977
 1977
 
+*
+**
+
+Entrée en vigueur
+
+Réserves et déclarations
+Objections
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/
+ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997
+Pour le Royaume en Europe
+
+a
+
+b
+
+.
 
 7
 
