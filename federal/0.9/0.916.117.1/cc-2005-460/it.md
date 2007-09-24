@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accordo internazionale del 2001 sul caffè del 28 settembre 2000 (con all.)"
 lang: "it"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20050517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20050517-it-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 14 marzo 20022
 Ratificato con strumenti depositati dalla Svizzera il 30 aprile 2002
 Entrato in vigore per la Svizzera il 17 maggio 20053
 
-(Stato 5 luglio 2005)
+(Stato 25 settembre 2007)
 
 I Governi Parte al presente Accordo,
 riconoscendo l’eccezionale importanza del caffè per le economie di molti Paesi che
@@ -42,8 +42,7 @@ da dare luogo a forti fluttuazioni dei prezzi, pregiudizievoli sia per i produtt
 pure per i consumatori;
 in considerazione del rapporto esistente fra una stabile commercializzazione del
 caffè e la stabilità dei mercati di prodotti manufatti;
-prendendo nota dei vantaggi ottenuti grazie alla cooperazione internazionale suscitata dall’attuazione degli Accordi internazionali del 19624, 19685, 19766, 19837 e
-19948 sul caffè,
+
 RU 2005 2647
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -54,16 +53,6 @@ RU 2005 2645
 Conformemente alle disposizioni del par. 2 dell’art. 45 la Svizzera si è impegnata ad
 applicare provvisoriamente le disposizioni dell’Acc. L’applicazione provvisoria è
 divenuta effettiva il 28 gen. 2002.
-4
-[RU 1965 556]
-5
-[RU 1968 1490]
-6
-[RU 1976 2300]
-7
-[RU 1984 107]
-8
-RS 0.916.117.1
 
 1
 
@@ -71,6 +60,8 @@ RS 0.916.117.1
 
 Agricoltura
 
+prendendo nota dei vantaggi ottenuti grazie alla cooperazione internazionale suscitata dall’attuazione degli Accordi internazionali del 19624, 19685, 19766, 19837 e
+19948 sul caffè,
 hanno convenuto quanto segue:
 
 Capitolo I: Obiettivi
@@ -127,6 +118,24 @@ promuovere la qualità; e
 
 10) promuovere i programmi di formazione e d’informazione destinati a facilitare il trasferimento, verso i Membri, di tecnologie appropriate per il caffè.
 
+4
+5
+6
+7
+8
+
+2
+
+[RU 1965 556]
+[RU 1968 1490]
+[RU 1976 2300]
+[RU 1984 107]
+RS 0.916.117.1
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 Capitolo II: Definizioni
 Art. 2
 
@@ -135,17 +144,10 @@ Definizioni
 Ai fini del presente Accordo:
 1)
 
-2
-
 Caffè significa il seme e la ciliegia della pianta del caffè, sia che si tratti di
 caffè pergamenato, di caffè verde, o di caffè torrefatto, ivi compreso il caffè
 macinato, il caffè decaffeinato, il caffè liquido ed il caffè solubile. Il Consiglio, al più presto dopo l’entrata in vigore del presente Accordo, passa in
 rassegna i fattori di conversione per i tipi di caffè enumerati nelle lettere d),
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 e), f) e g) qui di seguito. Tre anni dopo, esso procede ad un esame analogo.
 Dopo ciascuno di questi esami, il Consiglio, con una maggioranza ripartita
 di due terzi dei voti, determina e pubblica i fattori di conversione appropriati. Prima dell’esame iniziale, e qualora il Consiglio non sia in grado di deliberare, i fattori di conversione sono quelli utilizzati nell’Accordo internazionale del 1994 sul caffè i quali sono enumerati all’Allegato I del presente
@@ -162,6 +164,7 @@ estrazione della caffeina;
 f) caffè liquido designa i solidi solubili in acqua, ottenuti a partire dal caffè torrefatto e presentati sotto forma liquida;
 g) caffè solubile designa i solidi disidratati e solubili in acqua, ottenuti a
 partire dal caffè torrefatto.
+
 2)
 
 Sacco designa un quantitativo di 60 chilogrammi pari a 132,276 libbre di
@@ -170,8 +173,8 @@ libbra equivale a 453, 597 grammi.
 
 3)
 
-Annata caffearia designa il periodo di dodici mesi che va dal 1° ottobre al 30
-settembre.
+Annata caffearia designa il periodo di dodici mesi che va dal 1° ottobre al
+30 settembre.
 
 4)
 
@@ -181,9 +184,14 @@ designa il Consiglio internazionale del caffè.
 5)
 
 Parte Contraente designa un Governo o un’organizzazione intergovernativa
-di cui al paragrafo 3) dell’articolo 4, che ha depositato uno strumento di ratifica, di accettazione di approvazione o di applicazione provvisoria del presente Accordo in conformità alle disposizioni degli articoli 44 e 45, o che vi
-ha aderito, secondo le disposizioni dell’articolo 46.
+di cui al paragrafo 3) dell’articolo 4, che ha depositato uno strumento di ratifica, di accettazione di approvazione o di applicazione provvisoria del pre3
 
+0.916.117.1
+
+Agricoltura
+
+sente Accordo in conformità alle disposizioni degli articoli 44 e 45, o che vi
+ha aderito, secondo le disposizioni dell’articolo 46.
 6)
 
 Membro designa una Parte contraente; il territorio o i territori designati che
@@ -195,11 +203,6 @@ norma dell’articolo 6.
 
 Membro esportatore o Paese esportatore designa, rispettivamente un Membro o un Paese esportatore netto di caffè, vale a dire un Membro o Paese le
 cui esportazioni superano le importazioni.
-3
-
-0.916.117.1
-
-Agricoltura
 
 8)
 
@@ -235,6 +238,12 @@ ugualmente importanti per procedere ad una appropriata analisi dell’economia
 caffearia mondiale. Di conseguenza, i membri importatori si impegnano a fornire
 informazioni regolari e precise sulle riesportazioni, nella forma e nei modi determinati dal Consiglio.
 
+4
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 Capitolo IV: Membri
 Art. 4
 
@@ -247,12 +256,6 @@ Membro dell’Organizzazione, salvo quanto disposto dagli articoli 5 e 6.
 dal Consiglio.
 3) Qualsiasi riferimento nel presente Accordo ad un Governo sarà interpretato nel
 senso di includere un riferimento alla Comunità europea o a qualsiasi organizzazione
-4
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 intergovernativa avente analoghe responsabilità, per quanto riguarda la negoziazione, la conclusione e l’attuazione di accordi internazionali, in particolare degli
 accordi sui prodotti di base.
 4) Tale organizzazione intergovernativa non dispone di un proprio voto, tuttavia, in
@@ -286,6 +289,13 @@ mediante una notifica indirizzata al Consiglio ed al Segretario generale dell’
 ratifica, di accettazione, di approvazione, di attuazione provvisoria o di adesione,
 che esse sono Membri dell’Organizzazione come gruppo. Può far parte di tale gruppo un territorio al quale il presente Accordo si applica in forza del paragrafo 2)
 dell’articolo 48, se il governo dello Stato che ne cura le relazioni internazionali ha
+
+5
+
+0.916.117.1
+
+Agricoltura
+
 trasmesso la notifica di cui al paragrafo 2) dell’articolo 48. Tali Parti Contraenti e
 tali territori designati devono soddisfare le seguenti condizioni:
 a)
@@ -300,14 +310,9 @@ di una politica comune in materia di caffè e che hanno i mezzi per
 adempiere, unitamente ad altri membri del gruppo, agli obblighi ad essi
 imposti dal presente Accordo,
 ii) che essi hanno una politica commerciale ed economica comune o coordinata in materia di caffè ed una politica monetaria e finanziaria coordinata,
-e che dispongono degli organi occorrenti per l’applicazione di dette poli5
-
-0.916.117.1
-
-Agricoltura
-
-tiche, in modo che il Consiglio abbia la garanzia che il gruppo membro è
+e che dispongono degli organi occorrenti per l’applicazione di dette politiche, in modo che il Consiglio abbia la garanzia che il gruppo membro è
 in grado di conformarsi a tutti gli obblighi collettivi che ne derivano.
+
 2) Ogni gruppo Membro riconosciuto ai sensi dell’Accordo internazionale del 1994
 sul caffè continua ad essere riconosciuto come gruppo salvo se notifica al Consiglio
 che non desidera più essere riconosciuto in quanto tale.
@@ -347,13 +352,16 @@ del Consiglio. Quando una delle Parti di un gruppo Membro si ritira da esso, o c
 di partecipare all’Organizzazione, gli altri membri del gruppo possono chiedere al
 Consiglio di mantenere il gruppo ; il gruppo continua a sussistere, salvo nel caso in
 cui il Consiglio respinga la domanda. In caso di scioglimento del gruppo membro,
+6
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 ciascuno dei suoi ex-membri diviene Membro a sé stante. Un Membro che ha cessato di appartenere ad un gruppo non può ridivenire membro di un gruppo qualsiasi
 finché il presente Accordo rimane in vigore.
 7) Ogni Parte Contraente che desidera far parte di un gruppo Membro dopo l’entrata
 in vigore del presente Accordo, può farlo previa notifica al Consiglio, a condizione:
-
-6
-
 a)
 
 che gli altri membri del gruppo dichiarino di essere disposti ad accettare il
@@ -363,10 +371,6 @@ b)
 
 di notificare al Segretario generale dell’Organizzazione delle Nazioni Unite
 la sua appartenenza al gruppo.
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
 
 8) Due o più Membri esportatori possono richiedere in qualsiasi momento al Consiglio, dopo l’entrata in vigore dell’Accordo, l’autorizzazione a costituirsi in gruppo.
 Il Consiglio li autorizza se constata che essi hanno inviato la dichiarazione e gli
@@ -400,6 +404,13 @@ continueranno ad essere regolati dall’Accordo di Sede concluso fra il Governo 
 e l’Organizzazione il 28 maggio 1969.
 3) L’Accordo di sede di cui al paragrafo 2) del presente articolo è indipendente dal
 presente Accordo. Tuttavia esso può estinguersi:
+
+7
+
+0.916.117.1
+
+Agricoltura
+
 a)
 
 per mutuo consenso del Governo ospite e dell’Organizzazione;
@@ -417,12 +428,6 @@ qualora l’Organizzazione cessi di esistere.
 dovranno essere approvati dal Consiglio, vertenti sui privilegi e le immunità, che
 potrebbero essere necessari per il buon funzionamento del presente Accordo.
 5) I Governi dei Paesi Membri diversi dal Governo ospite concedono all’Organizzazione, per ciò che riguarda le regolamentazioni valutarie o di cambio, il mantenimento di conti bancari ed il trasferimento di fondi, le stesse facilitazioni in vigore di
-7
-
-0.916.117.1
-
-Agricoltura
-
 quelle previste per le Istituzioni specializzate dell’Organizzazione delle Nazioni
 Unite.
 
@@ -450,7 +455,14 @@ decisioni su questioni specifiche.
 5) Il Consiglio provvede inoltre all’aggiornamento della documentazione necessaria
 per l’espletamento delle funzioni che gli sono conferite dal presente Accordo, e di
 ogni altra documentazione che ritiene auspicabile.
+
+8
+
+Accordo internazionale del 2001 sul caffè
+
 Art. 11
+
+0.916.117.1
 
 Presidente e Vicepresidenti del Consiglio
 
@@ -462,14 +474,7 @@ ed il secondo ed il terzo Vicepresidente tra i rappresentanti dell’altra categ
 ripartizione si alterna dall’una all’altra annata caffearia.
 3) Né il Presidente né il Vicepresidente facente funzione di Presidente hanno diritto
 di voto. In questo caso, il loro supplente esercita il diritto di voto del Paese Membro.
-
-8
-
-Accordo internazionale del 2001 sul caffè
-
 Art. 12
-
-0.916.117.1
 
 Sessioni del Consiglio
 
@@ -495,7 +500,13 @@ ore l’inizio della sessione o della riunione plenaria. Se alla fine di questo 
 rinvio, il quorum non è ancora stato raggiunto, il numero legale richiesto per prendere decisioni sarà costituito dalla presenza di oltre la metà dei Membri esportatori ed
 importatori che detengono rispettivamente almeno la metà dei voti per ciascuna
 categoria. I Membri rappresentati per procura in conformità al paragrafo 2) dell’articolo 14 sono considerati presenti.
+
+9
+
+0.916.117.1
 Art. 13
+
+Agricoltura
 
 Voti
 
@@ -508,19 +519,13 @@ presente articolo.
 destinazione nei quattro anni civili precedenti.
 4) La rimanenza dei voti dei Membri importatori è suddivisa fra di essi proporzionalmente al volume medio delle loro rispettive importazioni di caffè nei quattro anni
 civili precedenti.
-9
-
-0.916.117.1
-
-Agricoltura
-
 5) La ripartizione dei voti è stabilita dal Consiglio in conformità con le disposizioni
 del presente articolo all’inizio di ogni annata caffearia e la ripartizione così fissata
 rimane in vigore per tutto l’anno in questione, salvo nei casi previsti al paragrafo 6)
 del presente articolo.
 6) Qualora sopravvenga un cambiamento nella partecipazione all’Organizzazione, o
-se il diritto di voto di un Membro è sospeso o ristabilito ai sensi degli articoli 25
-o 42, il Consiglio procede ad una nuova ripartizione dei voti, in conformità con le
+se il diritto di voto di un Membro è sospeso o ristabilito ai sensi degli articoli 25 o
+42, il Consiglio procede ad una nuova ripartizione dei voti, in conformità con le
 norme del presente articolo.
 7) Nessun Membro può disporre di oltre 400 voti.
 8) Non sono ammesse le frazioni di voto.
@@ -543,16 +548,19 @@ maggioranza ripartita semplice dei voti, salvo disposizione contraria del presen
 Accordo.
 2) La procedura qui appresso si applica ad ogni decisione che il Consiglio, ai sensi
 del presente Accordo, deve adottare a maggioranza ripartita di due terzi dei voti:
+a)
 
 10
 
-a)
-
 se la proposta non ottiene la maggioranza ripartita di due terzi dei voti a causa del voto negativo di uno, due o tre Membri esportatori o di uno, due o tre
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 Membri importatori, e se il Consiglio così decide a maggioranza dei Membri
 presenti e con la maggioranza ripartita semplice dei voti, la proposta è
 rimessa ai voti entro 48 ore;
-
 b)
 
 se, in questo secondo scrutinio, la proposta non ottiene la maggioranza ripartita di due terzi dei voti, a causa del voto negativo di uno o due Membri
@@ -570,10 +578,6 @@ d)
 
 se il Consiglio non rimette una proposta ai voti, quest’ultima è considerata
 respinta.
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
 
 3) I Membri s’impegnano ad accettare come obbligatorie tutte le decisioni che il
 Consiglio prende in forza del presente Accordo.
@@ -605,6 +609,13 @@ Composizione e riunioni del Comitato esecutivo
 
 1) Il Comitato esecutivo si compone di otto Membri esportatori e di otto membri
 importatori eletti per ogni annata caffearia conformemente al disposto dell’articolo 18. I Membri rappresentati al Comitato esecutivo sono rieleggibili.
+
+11
+
+0.916.117.1
+
+Agricoltura
+
 2) Ciascun Membro rappresentato al Comitato esecutivo designa un rappresentante
 e, se lo desidera, uno o più supplenti. Inoltre, ciascun membro rappresentato al
 Comitato esecutivo può designare uno o più consiglieri per accompagnare il suo
@@ -619,12 +630,6 @@ della stessa categoria di Membri.
 ma può riunirsi altrove se il Consiglio così decide a maggioranza ripartita di due
 terzi dei voti. Se il Consiglio accetta l’invito di un Membro ad ospitare una riunione
 del Comitato esecutivo, saranno ugualmente applicabili le disposizioni del paragrafo 2) dell’articolo 12 relativo alle sessioni del Consiglio.
-11
-
-0.916.117.1
-
-Agricoltura
-
 5) Il quorum richiesto per ogni riunione del Comitato esecutivo destinata a prendere
 decisioni è costituito dalla presenza di oltre la metà dei Membri esportatori e dei
 Membri importatori eletti al Comitato esecutivo, che detengono rispettivamente
@@ -652,6 +657,12 @@ nessun candidato è considerato eletto al primo scrutinio se non ha ottenuto alm
 4) Se in base alle disposizioni del paragrafo 3) del presente articolo risultano eletti
 meno di otto candidati al primo ballottaggio, saranno indetti ulteriori scrutini in cui
 solo i Membri che non hanno votato per nessuno dei candidati eletti hanno diritto di
+12
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 votare. In ogni successivo scrutinio, il numero minimo di voti per essere eletto sarà
 successivamente diminuito di cinque unità e ciò fino a quando non risultino eletti
 otto candidati.
@@ -665,14 +676,7 @@ Membri che hanno votato per questo Membro eletto o gli hanno conferito i loro vo
 si accorderanno fra di loro affinché uno o più di essi ritirino i voti che gli hanno
 concesso e li conferiscano o li trasferiscano ad un altro Membro eletto, in modo che
 i voti ricevuti da ciascun Membro eletto non superino il numero massimo di 499.
-
-12
-
-Accordo internazionale del 2001 sul caffè
-
 Art. 19
-
-0.916.117.1
 
 Competenza del Comitato esecutivo
 
@@ -717,6 +721,12 @@ quest’ultimo di approvarlo. Esso elabora il piano annuale dei lavori dell’Or
 paragrafo 2) del presente articolo. Esso esamina i progetti ed i programmi in materia
 di caffè, prima che siano sottoposti al Consiglio per approvazione. Il Comitato
 esecutivo fa rapporto al Consiglio. Le decisioni del Comitato esecutivo entrano in
+13
+
+0.916.117.1
+
+Agricoltura
+
 vigore se nessuna obiezione di un Membro del Consiglio è ricevuta entro cinque
 giorni lavorativi successivi al rapporto del Comitato esecutivo presso il Consiglio, o
 entro i cinque giorni lavorativi successivi alla diffusione delle decisioni del Comitato
@@ -733,11 +743,6 @@ forza dei paragrafi 6) e 7) dell’articolo 18. Non è ammesso il voto per procu
 Nessun Membro del Comitato esecutivo è autorizzato a frazionare i suoi voti.
 2) Le decisioni del Comitato esecutivo sono adottate con la stessa maggioranza di
 quella delle decisioni analoghe del Consiglio.
-13
-
-0.916.117.1
-
-Agricoltura
 
 Capitolo VIII: Settore caffeario privato
 Art. 21
@@ -764,7 +769,14 @@ carico del Paese che è responsabile di tale invito.
 terzi dei voti, la Conferenza si autofinanzia.
 5) Il Presidente della Conferenza sottopone al Consiglio le conclusioni di ciascuna
 sessione.
+
+14
+
+Accordo internazionale del 2001 sul caffè
+
 Art. 22
+
+0.916.117.1
 
 Comitato consultivo del settore privato
 
@@ -778,18 +790,12 @@ dal Consiglio ogni due annate caffearie; essi possono essere rinominati. Il Cons
 prende cura, per quanto possibile, di designare:
 a)
 
-14
-
 due associazioni o organismi del settore caffeario privato di regioni o di
 Paesi esportatori che rappresentano ciascuno i quattro gruppi del caffè, e che
 rappresentano preferibilmente i produttori e gli esportatori, nonché uno o più
 supplenti per ciascun rappresentante; e
 
-Accordo internazionale del 2001 sul caffè
-
 b)
-
-0.916.117.1
 
 otto associazioni o organismi del settore caffeario privato di Paesi importatori, a prescindere che siano Membri o non-membri, e che rappresentano
 preferibilmente gli importatori e le imprese di torrefazione, nonché uno o più
@@ -818,6 +824,12 @@ Disposizioni finanziarie
 1) Le spese delle delegazioni al Consiglio, nonché dei rappresentanti al Comitato
 esecutivo e ad ogni altro Comitato del Consiglio o del Comitato esecutivo, sono a
 carico dello Stato che rappresentano.
+15
+
+0.916.117.1
+
+Agricoltura
+
 2) Le altre spese che l’applicazione del presente Accordo comporta sono coperte dai
 contributi annuali dei Membri, i quali sono ripartiti come indicato all’articolo 24,
 nonché dai proventi della vendita ai Membri di servizi particolari, e della vendita
@@ -832,13 +844,6 @@ delle quote di contribuzione
 bilancio preventivo amministrativo dell’Organizzazione per l’esercizio finanziario
 successivo e stabilisce il contributo di ciascun Membro a tale bilancio. Il Direttore
 esecutivo predispone un progetto di bilancio preventivo amministrativo che viene
-
-15
-
-0.916.117.1
-
-Agricoltura
-
 controllato dal Comitato esecutivo in conformità alle disposizioni del paragrafo 4)
 dell’articolo 19.
 2) Per ciascun esercizio finanziario, il contributo di ciascun Membro al bilancio
@@ -867,6 +872,13 @@ esprimere per suo conto voti al Comitato esecutivo. Tuttavia, salvo decisione pr
 dal Consiglio a maggioranza ripartita di due terzi dei voti, il Membro in questione
 non viene privato di nessuno degli altri diritti che gli sono conferiti dal presente
 Accordo, né sollevato da alcuno degli obblighi che quest’ultimo impone.
+
+16
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 3) Un Membro il cui diritto di voto è sospeso in applicazione sia delle disposizioni
 del paragrafo 2) del presente articolo, sia delle disposizioni dell’articolo 42, rimane
 tuttavia obbligato a versare la sua quota.
@@ -881,12 +893,6 @@ inserirà nei suoi contratti le condizioni del presente articolo in modo da port
 conoscenza delle altre Parti interessate; tuttavia qualora tali condizioni non vengano
 inserite, non per questo il contratto sarà inficiato di nullità, né si riterrà che
 l’Organizzazione abbia prevaricato i poteri che le sono conferiti.
-16
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 2) La responsabilità finanziaria di un Membro si limita ai suoi obblighi relativi alle
 quote di contribuzione espressamente previste nel presente Accordo. Si parte dal
 presupposto che le parti terze che trattano con l’Organizzazione siano a conoscenza
@@ -918,6 +924,12 @@ né nell’industria caffearia, né nel commercio o nel trasporto del caffè.
 5) Nell’adempimento delle loro mansioni, il Direttore esecutivo ed il personale non
 sollecitano né accettano istruzioni da alcun Membro, né da alcuna autorità esterna
 all’Organizzazione. Essi si astengono da ogni atto incompatibile con il loro statuto di
+17
+
+0.916.117.1
+
+Agricoltura
+
 funzionari internazionali e sono responsabili unicamente verso l’Organizzazione.
 Ciascun Membro s’impegna a rispettare il carattere esclusivamente internazionale
 delle funzioni del Direttore esecutivo e del personale e a non cercare di influenzarli
@@ -933,12 +945,7 @@ a)
 
 dati statistici concernenti la produzione, i prezzi, le esportazioni, le importazioni e le riesportazioni, la distribuzione ed il consumo di caffè nel mondo;
 
-17
-
-0.916.117.1
 b)
-
-Agricoltura
 
 qualora lo giudichi opportuno, dati tecnici sulla coltivazione, la lavorazione
 e l’utilizzazione del caffè.
@@ -967,6 +974,12 @@ origine valido. I certificati di origine sono rilasciati, in conformità al rego
 pertinente del Consiglio, da un organo qualificato scelto dal Membro in questione e
 approvato dall’Organizzazione.
 3) Ciascun Membro esportatore comunica all’Organizzazione il nome dell’organismo governativo o non governativo che ha designato per adempiere alle funzioni
+18
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 previste al paragrafo 2) del presente articolo. L’Organizzazione approva specificamente un organismo non governativo in conformità con le regole approvate dal
 Consiglio.
 4) Ogni Membro esportatore, a titolo eccezionale e con un’adatta giustificazione,
@@ -980,12 +993,6 @@ Studi e ricerche
 1) L’Organizzazione favorisce la preparazione di studi e di ricerche riguardanti le
 condizioni economiche della produzione e della distribuzione del caffè, l’incidenza
 delle misure prese dai governi nei Paesi produttori e nei Paesi consumatori sulla
-18
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 produzione ed il consumo di caffè, nonché le possibilità di incrementare il consumo
 di caffè nei suoi impieghi tradizionali ed eventualmente nei suoi nuovi usi.
 2) Al fine di attuare le disposizioni del paragrafo 1) del presente articolo, il Consiglio adotta, nella seconda sessione ordinaria di ogni annata caffearia, un progetto di
@@ -1014,6 +1021,12 @@ Eliminazione degli ostacoli al consumo
 
 1) I Membri riconoscono che è estremamente importante realizzare al più presto il
 massimo sviluppo possibile del consumo di caffè, in particolare tramite l’eliminazione progressiva di ogni ostacolo suscettibile di intralciare tale sviluppo.
+19
+
+0.916.117.1
+
+Agricoltura
+
 2) I Membri riconoscono che alcune misure vigenti possono, in misura più o meno
 importante, intralciare l’aumento del consumo di caffè, in particolare:
 a)
@@ -1032,11 +1045,6 @@ c)
 alcune condizioni interne di commercializzazione e disposizioni interne e
 regionali di carattere legislativo e amministrativo che potrebbero incidere sul
 consumo.
-19
-
-0.916.117.1
-
-Agricoltura
 
 3) In considerazione degli obiettivi di cui sopra e delle disposizioni del paragrafo 4)
 del presente articolo, i Membri si adoperano affinché siano ridotte le tariffe sul caffè
@@ -1067,6 +1075,12 @@ le riunioni del Comitato di promozione.
 settore privato.
 5) Il Consiglio gestisce una contabilità separata ai fini dei paragrafi 3) e 4) del
 presente articolo.
+20
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 6) Il Comitato di promozione istituisce il proprio regolamento interno. Esso stabilisce altresì le regolamentazioni che disciplinano la partecipazione di non membri
 dell’Organizzazione, di varie organizzazioni e del settore privato alle sue attività, in
 conformità alle norme del presente Accordo. Esso fa regolarmente rapporto al
@@ -1079,12 +1093,6 @@ I Membri riconoscono che i Paesi in via di sviluppo hanno bisogno di allargare l
 basi della loro economia, segnatamente con l’industrializzazione e l’esportazione di
 prodotti manufatti, ivi compresa la trasformazione del caffè e l’esportazione del
 caffè trasformato, come indicato dalle lettere d), e), f) e g) del paragrafo 1)
-20
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 dell’articolo 2. In questa ottica, i Membri fanno in modo di evitare che siano adottate
 misure governative suscettibili di essere contrarie al settore caffeario di altri membri.
 I Membri sono invitati a consultarsi riguardo all’introduzione di tali misure al fine di
@@ -1118,7 +1126,13 @@ I Membri svolgono le loro attività nell’ambito del presente Accordo in manier
 consona ai canali commerciali istituzionali e si astengono da prassi di vendita
 discriminatorie. Nello svolgimento delle loro attività essi si sforzano di tenere in
 debito conto i legittimi interessi del settore caffeario.
+
+21
+
+0.916.117.1
 Art. 39
+
+Agricoltura
 
 Economia caffearia sostenibile
 
@@ -1134,12 +1148,6 @@ I Membri considerano di migliorare il livello di vita e le condizioni di lavoro 
 popolazioni che lavorano nel settore caffeario in funzione del loro stadio di sviluppo,
 tenendo a mente i princìpi riconosciuti sul piano internazionale al riguardo. Inoltre i
 Membri stabiliscono di comune accordo che le norme di lavoro non saranno utilizzate ai fini di un commercio protezionista.
-
-21
-
-0.916.117.1
-
-Agricoltura
 
 Capitolo XIII: Consultazioni, controversie e ricorsi
 Art. 41
@@ -1169,13 +1177,21 @@ commissione consultiva di cui al paragrafo 3) del presente articolo sulle questi
 oggetto di controversia.
 3) a)
 
+22
+
 Salvo decisione contraria adottata all’unanimità dal Consiglio, la commissione consultiva si compone di:
-(i) due persone designate dai Membri esportatori, di cui un esperto specializzato in questioni del tipo di quella oggetto della controversia, ed un
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
+(i)
+
+due persone designate dai Membri esportatori, di cui un esperto specializzato in questioni del tipo di quella oggetto della controversia, ed un
 autorevole esperto nel campo giuridico,
 (ii) due persone designate dai Membri importatori in base agli stessi criteri;
 (iii) un presidente scelto all’unanimità dalle quattro persone nominate in virtù dei capoversi (i) e (ii) o, in caso di disaccordo, dal Presidente del
 Consiglio.
-
 b)
 
 I cittadini dei Paesi che sono Parti contraenti del presente Accordo possono
@@ -1192,13 +1208,6 @@ Le spese della commissione consultiva sono a carico dell’Organizzazione.
 
 4) Il parere motivato della commissione consultiva è sottoposto al Consiglio il quale
 si pronuncia in via definitiva dopo avere preso in considerazione tutti i dati pertinenti.
-
-22
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 5) Il Consiglio delibera su ogni controversia nei sei mesi successivi alla data in cui
 tale controversia è sottoposta al suo esame.
 6) Quando un Membro si lamenta del fatto che un altro Membro non ha adempiuto
@@ -1226,6 +1235,12 @@ Firma
 Il presente Accordo sarà depositato, dal 1° novembre 2000 al 25 settembre 2001
 compreso, presso la sede dell’Organizzazione delle Nazioni Unite affinché sia
 firmato sia dalle Parti Contraenti dell’Accordo internazionale del 1994 sul caffè o
+23
+
+0.916.117.1
+
+Agricoltura
+
 dell’Accordo internazionale del 1994 sul caffè quale prorogato, sia dai governi
 invitati alla sessione del Consiglio internazionale del caffè in cui il presente Accordo
 è stato negoziato.
@@ -1241,13 +1256,7 @@ delle Nazioni Unite entro e non oltre il 25 settembre 2001. Tuttavia il Consigli
 decidere di concedere proroghe del termine ai governi firmatari che non sono in
 grado di depositare i loro strumenti prima di tale data. Tali decisioni del Consiglio
 saranno trasmesse al Segretario generale dell’Organizzazione delle Nazioni Unite.
-
-23
-
-0.916.117.1
 Art. 45
-
-Agricoltura
 
 Entrata in vigore
 
@@ -1274,6 +1283,12 @@ approvazione, provvisoriamente Parte di detto Accordo fino a quella di queste du
 date che sarà la più vicina: quella del deposito del suo strumento di ratifica, di accettazione, o di approvazione o il 30 giugno 2002 compreso. Il Consiglio ha facoltà di
 concedere una proroga del termine entro il quale un governo che applica provvisoriamente il presente Accordo può depositare lo strumento di ratifica, di accettazione
 o di approvazione.
+24
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 3) Se il presente Accordo non è entrato in vigore definitivamente o provvisoriamente il 1° ottobre 2001, conformemente alle disposizioni del paragrafo 1) o 2) del
 presente articolo, i governi che hanno depositato strumenti di ratifica, di accettazione, di approvazione o di adesione, o che hanno inviato le notifiche contenenti il loro
 impegno ad applicare provvisoriamente le disposizioni di detto Accordo in conformità alle loro leggi ed ai loro regolamenti, e a cercare di ottenere la ratifica, l’accettazione o l’approvazione, possono decidere di comune accordo che esso entrerà in
@@ -1281,14 +1296,7 @@ vigore fra di loro. Allo stesso modo, se il presente Accordo è entrato in vigor
 hanno effettuato le notifiche di cui al paragrafo 2) del presente articolo, possono
 decidere di comune accordo che esso continuerà ad essere provvisoriamente in
 vigore, o che entrerà definitivamente in vigore fra di loro.
-
-24
-
-Accordo internazionale del 2001 sul caffè
-
 Art. 46
-
-0.916.117.1
 
 Adesione
 
@@ -1321,14 +1329,18 @@ di ratifica, di accettazione, di approvazione o di adesione, sia in qualsiasi al
 momento, una notifica in tal senso.
 3) Ogni Parte Contraente che ha effettuato la dichiarazione di cui al paragrafo 1) del
 presente articolo può in seguito notificare in qualsiasi momento al Segretario generale dell’Organizzazione delle Nazioni Unite che l’Accordo non è più applicabile al
+25
+
+0.916.117.1
+
+Agricoltura
+
 territorio designato nella notifica. Il presente Accordo cessa di applicarsi a questo
 territorio a decorrere dalla data della notifica.
 4) Se un territorio al quale si applicava il presente Accordo a norma del paragrafo 1)
-del presente articolo diviene indipendente, il governo del nuovo Stato può, entro 90
-giorni dal momento in cui accede all’indipendenza, notificare al Segretario generale
-dell’Organizzazione delle Nazioni Unite che si assume i diritti e gli obblighi propri
-di una Parte Contraente dalla data di detta notifica. Esso diviene Parte contraente del
-presente Accordo a decorrere dalla data della notifica.
+del presente articolo diviene indipendente, il governo del nuovo Stato può, entro
+90 giorni dal momento in cui accede all’indipendenza, notificare al Segretario generale dell’Organizzazione delle Nazioni Unite che si assume i diritti e gli obblighi
+propri di una Parte Contraente dalla data di detta notifica. Esso diviene Parte contraente del presente Accordo a decorrere dalla data della notifica.
 Art. 49
 
 Recesso volontario
@@ -1336,12 +1348,7 @@ Recesso volontario
 Ogni Parte Contraente può in qualsiasi momento ritirarsi dal presente Accordo,
 notificando per iscritto il proprio recesso al Segretario generale dell’Organizzazione
 delle Nazioni Unite. Il recesso ha effetto 90 giorni dopo la ricezione della notifica.
-25
-
-0.916.117.1
 Art. 50
-
-Agricoltura
 
 Esclusione
 
@@ -1368,9 +1375,15 @@ Art. 52
 
 Durata, cessazione o rescissione
 
-1) Il presente Accordo rimane in vigore per un periodo di sei anni, fino al
-30 settembre 2007, a meno che non sia prorogato a norma del paragrafo 2) del
-presente articolo, o risolto in forza del paragrafo 3) del presente articolo.
+1) Il presente Accordo rimane in vigore per un periodo di sei anni, fino al 30 settembre 2007, a meno che non sia prorogato a norma del paragrafo 2) del presente
+articolo, o risolto in forza del paragrafo 3) del presente articolo.
+
+26
+
+Accordo internazionale del 2001 sul caffè
+
+0.916.117.1
+
 2) Il Consiglio ha facoltà, con una decisione adottata a maggioranza dei Membri che
 detengono almeno una maggioranza ripartita di due terzi del totale dei voti, di decidere di prorogare il presente Accordo oltre il 30 settembre 2007 per uno o più periodi successivi che non eccedano sei anni in totale. Il Membro che non accetta tale
 proroga del presente Accordo, ne informa per iscritto il Consiglio ed il Segretario
@@ -1385,12 +1398,6 @@ effetto alla data decisa dal Consiglio.
 per tutto il tempo necessario per adottare ogni provvedimento necessario nel periodo
 di tempo richiesto al fine di liquidare l’Organizzazione, chiudere la contabilità e
 disporre degli averi.
-26
-
-Accordo internazionale del 2001 sul caffè
-
-0.916.117.1
-
 5) Qualsiasi decisione adottata riguardo alla durata e/o alla rescissione del presente
 Accordo e qualsiasi notifica ricevuta dal Consiglio, in conformità al presente articolo, sarà debitamente trasmessa dal Consiglio al Segretario generale delle Nazioni
 Unite.
@@ -1415,7 +1422,13 @@ di essere Parte del presente Accordo a decorrere dalla data in cui l’emendamen
 entra in vigore.
 3) Il Consiglio notifica al Segretario generale dell’Organizzazione delle Nazioni
 Unite ogni emendamento divulgato alle Parti Contraenti in forza del presente articolo.
+
+27
+
+0.916.117.1
 Art. 54
+
+Agricoltura
 
 Disposizioni supplementari e transitorie
 
@@ -1435,12 +1448,7 @@ tutte le decisioni che il Consiglio deve prendere durante l’annata caffearia
 adottate durante l’annata caffearia 2000/01; esse sono applicate a titolo
 provvisorio come se il presente Accordo fosse già entrato in vigore.
 
-27
-
-0.916.117.1
 Art. 55
-
-Agricoltura
 
 Testi autentici dell’Accordo
 
@@ -1454,9 +1462,10 @@ firma.
 
 28
 
+0.916.117.1
+
 Accordo internazionale del 2001 sul caffè
 
-0.916.117.1
 Allegato 1
 
 Fattori di conversione per il caffè torrefatto, decaffeinato,
@@ -1475,12 +1484,6 @@ il peso netto dei solidi disidratati di caffè contenuti nel caffè liquido.
 Caffè solubile
 Per ottenere l’equivalente di caffè solubile rispetto al caffè verde, moltiplicare il
 peso netto del caffè solubile per 2,6.
-
-29
-
-0.916.117.1
-
-Agricoltura
 
 Campo d’applicazione il 1° ottobre 2001
 Durante una riunione convocata il 26 settembre 2001 a Londra dal Consiglio internazionale del caffè, l’Organizzazione intergovernativa e i Governi seguenti hanno
@@ -1508,13 +1511,13 @@ Lussemburgo
 Regno Unito
 Spagna
 
-30
+29
 
 0.916.117.1
 
-Accordo internazionale del 2001 sul caffè
+Agricoltura
 
-Campo d’applicazione il 14 giugno 2005
+Campo d'applicazione il 25 settembre 20079
 Stati partecipanti
 
 Ratifica
@@ -1527,17 +1530,16 @@ Austria
 Benin
 Bolivia
 Brasile
+Bulgaria
 Burundi
 Camerun
-Centrafricana, Repubblica
 Cipro
 Colombia
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
-Costa d’Avorio
 Costa Rica
+Côte d'Ivoire
 Cuba
 Danimarca
 Dominicana, Repubblica
@@ -1549,7 +1551,7 @@ Francia
 Gabon
 Germania
 Giamaica
-Giappone
+Giappona
 Grecia
 Guatemala
 Guinea
@@ -1560,127 +1562,82 @@ Indonesia
 Irlanda
 Italia
 Kenya
+Lettonia
 Madagascar
 Malawi
-Messico
-Nicaragua
-Nigeria
 
 2 gennaio
-23 settembre
+2002 A
+23 settembre 2002 A
 21 marzo
+2003 A
 30 maggio
-21 settembre
-24 settembre
+2002 A
+21 settembre 2001
+15 marzo
+2007 A
+24 settembre 2001
 28 maggio
-19 dicembre
+2002 A
 23 gennaio
+2002 A
 17 febbraio
-
-2002 A
-2002 A
-2003 A
-2002 A
-2001
-2001
-2002 A
-2002 A
-2002 A
 2004
-
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-17 maggio
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-25 settembre
-25 settembre
+25 settembre 2001
+25 settembre 2001
 12 aprile
+2002 A
+25 settembre 2002
 29 gennaio
-25 settembre
-26 dicembre
+2002
+26 dicembre 2001
 5 giugno
+2002
 5 marzo
-5 febbraio
-25 gennaio
-16 aprile
-28 maggio
-25 aprile
-25 settembre
-20 dicembre
-1° novembre
-11 luglio
-4 marzo
-5 febbraio
-21 maggio
-24 settembre
-24 settembre
-10 settembre
-23 agosto
-11 giugno
-17 maggio
-1° novembre
-24 settembre
-12 febbraio
-9 luglio
-12 dicembre
-26 febbraio
-
-2001
-2001
-2002 A
-2002
-2002
-2001
-2002
 2004
+5 febbraio
 2002
+25 gennaio
 2002 A
+16 aprile
 2003
+28 maggio
 2002 A
+25 aprile
 2005
+25 settembre 2001
+20 dicembre 2002
+1° novembre 2001
+11 luglio
 2001
-2002
-2001
-2001
+4 marzo
 2004 A
+5 febbraio
 2003 A
+21 maggio
 2003 A
+24 settembre 2002 A
+24 settembre 2002
+10 settembre 2001
+23 agosto
 2002 A
+11 giugno
 2002
-2001
-2002 A
-2002
+17 maggio
 2005
-2001 A
-2001
+1° novembre 2001 A
+4 gennaio
+2006 A
+24 settembre 2001
+12 febbraio
 2003 A
-2002
-2002 A
-2002 A
 
 17 maggio
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+15 marzo
 17 maggio
 17 maggio
 17 maggio
@@ -1708,12 +1665,27 @@ Nigeria
 17 maggio
 17 maggio
 17 maggio
+17 maggio
+17 maggio
+17 maggio
+17 maggio
+4 gennaio
+17 maggio
+17 maggio
+
+9
+
+30
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2005
 2005
 2005
 2005
 2005
+2007
 2005
 2005
 2005
@@ -1741,27 +1713,41 @@ Nigeria
 2005
 2005
 2005
-31
+2005
+2005
+2005
+2005
+2006
+2005
+2005
 
 0.916.117.1
 
-Agricoltura
+Accordo internazionale del 2001 sul caffè
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Messico
+Nicaragua
+Nigeria
 Norvegia
+Paesi Bassia
+Panama
 Papua Nuova Guinea
 Paraguay
+Polonia
 Portogallo
 Regno Unito
 Jersey
-Sant’Elena
+Sant'Elena
+Rep. Centrafricana
 Ruanda
+Slovacchia
 Spagna
-Stati Uniti d’America
+Stati Uniti
 Svezia
 Svizzera
 Tanzania
@@ -1773,14 +1759,22 @@ Vietnam
 Zambia
 Zimbabwe
 
+9 luglio
+12 dicembre
+26 febbraio
 21 maggio
+25 maggio
+26 luglio
 23 gennaio
 10 marzo
+15 settembre
 21 maggio
 2 giugno
 2 giugno
 2 giugno
+19 dicembre
 13 settembre
+1° giugno
 7 giugno
 3 febbraio
 19 novembre
@@ -1794,18 +1788,26 @@ Zimbabwe
 26 marzo
 3 giugno
 
-32
+a
 
 Entrata in vigore
 
+2002
 2002 A
+2002 A
+2002 A
+2007 A
+2006 A
 2002 A
 2004 A
+2006 A
 2003
 2003
 2003
 2003
+2002 A
 2001
+2006 A
 2002
 2005 A
 2001 A
@@ -1823,10 +1825,18 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
+25 maggio
+26 luglio
+17 maggio
+17 maggio
+15 settembre
 17 maggio
 17 maggio
 17 maggio
 17 maggio
+17 maggio
+17 maggio
+1° giugno
 17 maggio
 17 maggio
 17 maggio
@@ -1844,6 +1854,18 @@ Entrata in vigore
 2005
 2005
 2005
+2007
+2006
+2005
+2005
+2006
+2005
+2005
+2005
+2005
+2005
+2005
+2006
 2005
 2005
 2005
@@ -1856,7 +1878,13 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
-2005
+
+Per il Regno in Europa.
+
+31
+
+0.916.117.1
+
+32
+
+Agricoltura

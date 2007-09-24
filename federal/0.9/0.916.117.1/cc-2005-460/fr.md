@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accord international de 2001 sur le café du 28 septembre 2000 (avec annexe)"
 lang: "fr"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20050517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20050517-fr-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 14 mars 20021
 Instrument de ratification déposé par la Suisse le 30 avril 2002
 Entré en vigueur pour la Suisse le 17 mai 20052
 
-(Etat le 5 juillet 2005)
+(Etat le 25 septembre 2007)
 
 Les Gouvernements Parties au présent Accord,
 reconnaissant que le café revêt une importance exceptionnelle pour l’économie de
@@ -42,9 +42,7 @@ consommation qui peut donner lieu à de fortes fluctuations de prix, préjudicia
 aux producteurs comme aux consommateurs;
 considérant les liens qui existent entre la stabilité des échanges de café et la stabilité
 des marchés de produits manufacturés;
-prenant note des avantages obtenus grâce à la coopération internationale suscitée par
-la mise en oeuvre des Accords internationaux de 19623, 19684, 19765, 19836 et
-19947 sur le Café,
+
 RO 2005 2647; FF 2002 1492
 1
 RO 2005 2645
@@ -52,16 +50,6 @@ RO 2005 2645
 Conformément aux dispositions du ch. 2 de l’art. 45 la Suisse s’est engagée à appliquer
 provisoirement les dispositions de l’Accord. L’application à titre provisoire a pris effet le
 28 janv. 2002.
-3
-[RO 1965 562]
-4
-[RO 1968 1570]
-5
-[RO 1976 2300]
-6
-[RO 1984 107]
-7
-RS 0.916.117.1
 
 1
 
@@ -69,6 +57,9 @@ RS 0.916.117.1
 
 Agriculture
 
+prenant note des avantages obtenus grâce à la coopération internationale suscitée par
+la mise en oeuvre des Accords internationaux de 19623, 19684, 19765, 19836 et
+19947 sur le Café,
 sont convenus de ce qui suit:
 
 Chapitre I
@@ -127,6 +118,23 @@ De promouvoir la qualité; et
 10. De promouvoir des programmes de formation et d’information afin de
 contribuer au transfert, vers les Membres, de technologies appropriées pour
 le café.
+3
+4
+5
+6
+7
+
+2
+
+[RO 1965 562]
+[RO 1968 1570]
+[RO 1976 2300]
+[RO 1984 107]
+RS 0.916.117.1
+
+Accord international de 2001 sur le café
+
+0.916.117.1
 
 Chapitre II Définitions
 Art. 2
@@ -134,13 +142,6 @@ Art. 2
 Définitions
 
 Aux fins du présent Accord:
-
-2
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 1.
 
 Café désigne le grain et la cerise du caféier, qu’il s’agisse de café en parche,
@@ -189,14 +190,7 @@ le Conseil international du Café.
 5.
 
 Partie Contractante signifie un gouvernement ou une organisation intergouvernementale mentionné au par. 3) de l’art. 4 qui a déposé un instrument de
-ratification, d’acceptation, d’approbation ou d’application provisoire du présent Accord en vertu des art. 44 et 45 ou fait adhésion à cet Accord en vertu
-de l’art. 46.
-
-6.
-
-Membre signifie une Partie Contractante; un ou des territoires désignés qui
-ont été déclarés comme Membre séparé en vertu de l’art. 5; plusieurs Parties
-Contractantes, plusieurs territoires désignés, ou plusieurs Parties Contractan-
+ratification, d’acceptation, d’approbation ou d’application provisoire du pré-
 
 3
 
@@ -204,8 +198,15 @@ Contractantes, plusieurs territoires désignés, ou plusieurs Parties Contractan
 
 Agriculture
 
-tes et territoires désignés qui font partie de l’Organisation en tant que groupe
+sent Accord en vertu des art. 44 et 45 ou fait adhésion à cet Accord en vertu
+de l’art. 46.
+6.
+
+Membre signifie une Partie Contractante; un ou des territoires désignés qui
+ont été déclarés comme Membre séparé en vertu de l’art. 5; plusieurs Parties
+Contractantes, plusieurs territoires désignés, ou plusieurs Parties Contractantes et territoires désignés qui font partie de l’Organisation en tant que groupe
 Membre, en vertu de l’art. 6.
+
 7.
 
 Membre exportateur ou pays exportateur désigne respectivement un Membre ou un pays qui est exportateur net de café, c’est-à-dire un Membre ou un
@@ -246,7 +247,6 @@ réglementation établie par le Conseil.
 caféière mondiale. En conséquence, les Membres importateurs s’engagent à fournir
 des renseignements réguliers et précis sur les réexportations, sous la forme et de la
 manière qui sont déterminées par le Conseil.
-
 4
 
 Accord international de 2001 sur le café
@@ -635,8 +635,6 @@ Composition et réunions du Comité exécutif
 
 (1) Le Comité exécutif se compose de huit Membres exportateurs et de huit Membres importateurs élus pour chaque année caféière conformément aux dispositions de
 l’art. 18. Les Membres représentés au Comité exécutif sont rééligibles.
-(2) Chaque Membre représenté au Comité exécutif désigne un représentant et, s’il le
-désire, un ou plusieurs suppléants. En outre, chaque Membre représenté au Comité
 
 11
 
@@ -644,6 +642,8 @@ désire, un ou plusieurs suppléants. En outre, chaque Membre représenté au Co
 
 Agriculture
 
+(2) Chaque Membre représenté au Comité exécutif désigne un représentant et, s’il le
+désire, un ou plusieurs suppléants. En outre, chaque Membre représenté au Comité
 exécutif peut désigner un ou plusieurs conseillers pour accompagner son représentant ou ses suppléants.
 (3) Elus pour chaque année caféière par le Conseil, le Président et le Vice-Président
 du Comité exécutif sont rééligibles. Ils ne sont pas rémunérés par l’Organisation. Ni
@@ -678,14 +678,14 @@ il disposerait par procuration conformément aux dispositions du par. 2) de l’
 (3) Les huit candidats qui recueillent le plus grand nombre de voix sont élus; toutefois, aucun candidat n’est élu au premier tour de scrutin s’il n’a pas obtenu 75 voix
 au moins.
 (4) Si moins de huit candidats sont élus au premier tour de scrutin selon les dispositions du par. 3) du présent article, de nouveaux tours de scrutin ont lieu, auxquels
-seuls participent les Membres qui n’ont voté pour aucun des candidats élus. A chaque nouveau tour de scrutin, le minimum de voix nécessaire pour être élu diminue
-successivement de cinq unités jusqu’à ce que les huit candidats soient élus.
-12
+seuls participent les Membres qui n’ont voté pour aucun des candidats élus. A cha12
 
 Accord international de 2001 sur le café
 
 0.916.117.1
 
+que nouveau tour de scrutin, le minimum de voix nécessaire pour être élu diminue
+successivement de cinq unités jusqu’à ce que les huit candidats soient élus.
 (5) Un Membre qui n’a pas voté pour un des Membres élus confère à l’un d’entre
 eux les voix dont il dispose, sous réserve des dispositions des par. 6) et 7) du présent
 article.
@@ -746,14 +746,14 @@ qu’ils ne soient soumis au Conseil pour approbation. Le Comité exécutif fait
 au Conseil. Les décisions du Comité exécutif rentrent en vigueur si aucune objection
 d’un Membre du Conseil n’est reçue dans les cinq jours ouvrables qui suivent le
 rapport du Comité exécutif auprès du Conseil, ou dans les cinq jours ouvrables qui
-suivent la diffusion des Décisions du Comité exécutif lorsque le Conseil ne siège pas
-pendant le même mois que le Comité exécutif. Toutefois, chaque Membre est habilité à faire appel au Conseil après une décision du Comité exécutif.
 13
 
 0.916.117.1
 
 Agriculture
 
+suivent la diffusion des Décisions du Comité exécutif lorsque le Conseil ne siège pas
+pendant le même mois que le Comité exécutif. Toutefois, chaque Membre est habilité à faire appel au Conseil après une décision du Comité exécutif.
 (5) Le Comité exécutif peut établir tout comité ou groupe de travail qu’il juge
 nécessaire.
 Art. 20
@@ -788,7 +788,14 @@ lorsque la session a lieu au siège de l’Organisation, sont à la charge du pa
 décide autrement, la Conférence est auto-financée.
 (5) Le Président de la Conférence soumet les conclusions de chaque session au
 Conseil.
+
+14
+
+Accord international de 2001 sur le café
+
 Art. 22
+
+0.916.117.1
 
 Comité consultatif du secteur privé
 
@@ -796,13 +803,6 @@ Comité consultatif du secteur privé
 organe consultatif qui est habilité à faire des recommandations lorsqu’il est consulté
 par le Conseil et qui peut inviter le Conseil à se saisir de questions ayant trait au
 présent Accord.
-
-14
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 (2) Le CCSP est composé de huit représentants du secteur privé des pays exportateurs et de huit représentants du secteur privé des pays importateurs.
 (3) Les membres du CCSP sont des représentants d’associations ou d’organismes
 désignés par le Conseil, toutes les deux années caféières; leur mandat peut être
@@ -845,18 +845,20 @@ Dispositions financières
 (1) Les dépenses des délégations au Conseil, ainsi que des représentants au Comité
 exécutif et à tout autre comité du Conseil ou du Comité exécutif, sont à la charge de
 l’Etat qu’ils représentent.
+
+15
+
+0.916.117.1
+
+Agriculture
+
 (2) Les autres dépenses qu’entraîne l’application du présent Accord sont couvertes
 par les cotisations annuelles des Membres qui sont réparties comme il est dit à
 l’art. 24 ainsi que par les recettes de la vente de services particuliers aux Membres et
 de la vente des renseignements et études résultant de l’application des dispositions
 des art. 29 et 31.
 (3) L’exercice financier de l’Organisation coïncide avec l’année caféière.
-15
-
-0.916.117.1
 Art. 24
-
-Agriculture
 
 Vote du budget administratif et fixation des cotisations
 
@@ -893,7 +895,14 @@ Conseil à la majorité répartie des deux tiers des voix, ce Membre n’est pri
 des autres droits que lui confère le présent Accord, ni relevé d’aucune des obligations que celui-ci lui impose.
 (3) Un Membre dont le droit de vote est suspendu, en application soit des dispositions du par. 2) du présent article, soit des dispositions de l’art. 42, reste néanmoins
 tenu de verser sa cotisation.
+
+16
+
+Accord international de 2001 sur le café
+
 Art. 26
+
+0.916.117.1
 
 Responsabilités financières
 
@@ -904,12 +913,6 @@ le faire par les Membres; en particulier, elle n’a pas qualité pour emprunter
 l’argent. Dans l’exercice de sa faculté de contracter, l’Organisation insère dans ses
 contrats les conditions du présent article de façon à les porter à la connaissance des
 autres parties intéressées; toutefois, si ces conditions ne sont pas insérées, le contrat
-16
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 n’est pas pour autant frappé de nullité et l’Organisation n’est pas réputée avoir
 outrepassé les pouvoirs à elle conférés.
 (2) La responsabilité financière d’un Membre se limite à ses obligations concernant
@@ -926,11 +929,9 @@ des revenus et des dépenses de l’Organisation pendant cet exercice financier.
 état est présenté au Conseil pour approbation dès sa prochaine session.
 
 Chapitre X
-
-Directeur exécutif et personnel
-
 Art. 28
 
+Directeur exécutif et personnel
 Directeur exécutif et personnel
 
 (1) Le Conseil nomme le Directeur exécutif. Il fixe les conditions d’emploi du
@@ -951,6 +952,12 @@ l’Organisation. Chaque Membre s’engage à respecter le caractère exclusivem
 international des fonctions du Directeur exécutif et du personnel et à ne pas chercher
 à les influencer dans l’exécution de leur tâche.
 
+17
+
+0.916.117.1
+
+Agriculture
+
 Chapitre XI
 
 Information, études et recherches
@@ -960,13 +967,6 @@ Art. 29
 Information
 
 (1) L’Organisation sert de centre pour recueillir, échanger et publier:
-
-17
-
-0.916.117.1
-
-Agriculture
-
 a)
 
 Des renseignements statistiques sur la production, les prix, les exportations,
@@ -1003,16 +1003,16 @@ l’Organisation a approuvé.
 l’organisme gouvernemental ou non gouvernemental qu’il a désigné pour remplir les
 fonctions prévues au par. 2) du présent article. L’Organisation approuve nommément un organisme non gouvernemental conformément aux règles approuvées par le
 Conseil.
-(4) Tout Membre exportateur peut, à titre exceptionnel et avec une justification
-appropriée, demander au Conseil d’autoriser que les données ayant trait à ses exportations de café qui figurent sur les certificats d’origine soient transmises à l’Organisation sous une forme différente.
 
 18
 
 Accord international de 2001 sur le café
 
-Art. 31
-
 0.916.117.1
+
+(4) Tout Membre exportateur peut, à titre exceptionnel et avec une justification
+appropriée, demander au Conseil d’autoriser que les données ayant trait à ses exportations de café qui figurent sur les certificats d’origine soient transmises à l’Organisation sous une forme différente.
+Art. 31
 
 Etudes et recherches
 
@@ -1052,12 +1052,6 @@ Elimination des obstacles à la consommation
 (1) Les Membres reconnaissent qu’il est de la plus haute importance de réaliser
 dans les meilleurs délais le plus grand développement possible de la consommation
 du café, notamment par l’élimination progressive de tout obstacle qui pourrait entraver ce développement.
-(2) Les Membres reconnaissent que certaines mesures actuellement en vigueur
-pourraient, dans des proportions plus ou moins grandes, entraver l’augmentation de
-la consommation du café, en particulier:
-a)
-
-Certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouver-
 
 19
 
@@ -1065,7 +1059,13 @@ Certains régimes d’importation applicables au café, y compris les tarifs pr�
 
 Agriculture
 
-nementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
+(2) Les Membres reconnaissent que certaines mesures actuellement en vigueur
+pourraient, dans des proportions plus ou moins grandes, entraver l’augmentation de
+la consommation du café, en particulier:
+a)
+
+Certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouvernementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
+
 b)
 
 Certains régimes d’exportation en ce qui concerne les subventions directes
@@ -1105,16 +1105,17 @@ appropriées, notamment par des campagnes d’information, des recherches et des
 (3) De telles activités de promotion sont financées par des ressources qui peuvent
 être engagées par les Membres, les non membres, diverses organisations et le secteur
 privé au cours de réunions du Comité de promotion.
-(4) Des projets de promotion spécifiques peuvent également être financés par des
-contributions volontaires de la part des Membres, des non membres, de diverses
-organisations et du secteur privé.
-(5) Le Conseil gère des comptes distincts aux fins des par. 3) et 4) du présent article.
+
 20
 
 Accord international de 2001 sur le café
 
 0.916.117.1
 
+(4) Des projets de promotion spécifiques peuvent également être financés par des
+contributions volontaires de la part des Membres, des non membres, de diverses
+organisations et du secteur privé.
+(5) Le Conseil gère des comptes distincts aux fins des par. 3) et 4) du présent article.
 (6) Le Comité de promotion établit son propre règlement intérieur. Il prévoit également les réglementations qui gouvernent la participation de non membres de
 l’Organisation, de diverses organisations et du secteur privé à ses activités, conformément aux dispositions du présent Accord. Il fait rapport régulièrement au Conseil.
 Art. 35
@@ -1152,7 +1153,13 @@ non gouvernementales
 Sans préjudice des dispositions des art. 16, 21 et 22, l’Organisation reste en liaison
 étroite avec les organisations non gouvernementales appropriées s’occupant du
 commerce international du café et avec les experts en matière de café.
+
+21
+
+0.916.117.1
 Art. 38
+
+Agriculture
 
 Circuits reconnus du commerce du café
 
@@ -1166,12 +1173,6 @@ Economie caféière durable
 
 Les Membres prennent dûment en considération la gestion durable des ressources en
 café et la transformation du café, eu égard aux principes et objectifs ayant trait au
-21
-
-0.916.117.1
-
-Agriculture
-
 développement durable contenus dans l’Agenda 21 de la Conférence des Nations
 Unies sur l’environnement et le développement qui a eu lieu à Rio de Janeiro en
 1992.
@@ -1207,6 +1208,13 @@ différend, déféré au Conseil pour décision.
 (2) Quand un différend est déféré au Conseil en vertu du par. 1) du présent article,
 la majorité des Membres, ou plusieurs Membres qui détiennent ensemble au moins
 le tiers du total des voix, peuvent demander au Conseil de solliciter, après discussion
+
+22
+
+Accord international de 2001 sur le café
+
+0.916.117.1
+
 de l’affaire et avant de faire connaître sa décision, l’opinion de la commission
 consultative mentionnée au par. 3) du présent article sur les questions en litige.
 (3) a) Sauf décision contraire prise à l’unanimité par le Conseil, cette commission
@@ -1216,13 +1224,6 @@ une grande expérience des questions du genre de celle qui est en litige
 et l’autre a de l’autorité et de l’expérience en matière juridique;
 ii) Deux personnes désignées par les Membres importateurs selon les
 mêmes critères; et
-
-22
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 iii) Un président choisi à l’unanimité par les quatre personnes nommées en
 vertu des al. i) et ii) ou, en cas de désaccord, par le Président du Conseil.
 b)
@@ -1260,6 +1261,12 @@ l’art. 50.
 (9) Un Membre peut demander un avis préalable au Comité exécutif en cas de
 différend ou de réclamation avant que la question ne soit examinée par le Conseil.
 
+23
+
+0.916.117.1
+
+Agriculture
+
 Chapitre XIV Dispositions finales
 Art. 43
 
@@ -1270,13 +1277,7 @@ ouvert, au siège de l’Organisation des Nations Unies, à la signature des Par
 Contractantes à l’Accord international de 1994 sur le Café ou à l’Accord international de 1994 sur le Café tel que prorogé ainsi qu’à celle des gouvernements invités
 aux sessions du Conseil international du Café au cours desquelles le présent Accord
 a été négocié.
-
-23
-
-0.916.117.1
 Art. 44
-
-Agriculture
 
 Ratification, acceptation ou approbation
 
@@ -1308,6 +1309,12 @@ aussi vite que le permet sa procédure constitutionnelle, la ratification, l’a
 ou l’approbation, cette notification est considérée comme de même effet qu’un
 instrument de ratification, d’acceptation ou d’approbation. Un gouvernement qui
 s’engage à appliquer provisoirement les dispositions du présent Accord, conformément à ses lois et règlements, en attendant le dépôt d’un instrument de ratification,
+24
+
+Accord international de 2001 sur le café
+
+0.916.117.1
+
 d’acceptation ou d’approbation sera considéré comme provisoirement Partie à cet
 Accord jusqu’à celle des deux dates qui sera la plus proche: celle du dépôt de son
 instrument de ratification, d’acceptation ou d’approbation, ou le 30 juin 2002 inclusivement. Le Conseil peut accorder une prorogation du délai pendant lequel un
@@ -1317,12 +1324,6 @@ le 1 octobre 2001, conformément aux dispositions du par. 1) ou du par. 2) du pr
 article, les gouvernements qui ont déposé des instruments de ratification,
 d’acceptation, d’approbation ou d’adhésion, ou qui ont adressé les notifications aux
 termes desquelles ils s’engagent à appliquer provisoirement les dispositions de cet
-24
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 Accord, conformément à leurs lois et règlements, et à chercher à obtenir la ratification, l’acceptation ou l’approbation, peuvent décider, d’un commun accord, qu’il
 entrera en vigueur entre eux. De même, si le présent Accord est entré en vigueur
 provisoirement, mais non définitivement, le 31 mars 2002, les gouvernements qui
@@ -1359,6 +1360,13 @@ dont elle assure la représentation internationale, le droit que lui donne l’a
 désire autoriser l’un ou l’autre de ces territoires à faire partie d’un groupe Membre
 constitué en vertu de l’art. 6, peut le faire en adressant au Secrétaire général de
 l’Organisation des Nations Unies, soit au moment du dépôt de son instrument de
+
+25
+
+0.916.117.1
+
+Agriculture
+
 ratification, d’acceptation, d’approbation, d’application provisoire ou d’adhésion,
 soit à tout moment par la suite, une notification en ce sens.
 (3) Toute Partie Contractante qui a fait la déclaration prévue au par. 1) du présent
@@ -1370,12 +1378,6 @@ de la date de la notification.
 présent article devient indépendant, le gouvernement du nouvel Etat peut, dans les
 90 jours de son accession à l’indépendance, notifier au Secrétaire général de
 l’Organisation des Nations Unies qu’il a assumé les droits et obligations d’une Partie
-25
-
-0.916.117.1
-
-Agriculture
-
 Contractante à l’Accord. Il devient Partie Contractante au présent Accord à compter
 de la date de la notification. Le Conseil peut accorder une prorogation du délai
 imparti pour faire cette notification.
@@ -1410,7 +1412,14 @@ manière qui lui semble équitable.
 du produit de la liquidation ou des autres avoirs de l’Organisation; il ne peut non
 plus lui être imputé aucune partie du déficit éventuel de l’Organisation lorsque
 l’Accord prend fin.
+
+26
+
+Accord international de 2001 sur le café
+
 Art. 52
+
+0.916.117.1
 
 Durée et expiration ou résiliation
 
@@ -1422,13 +1431,6 @@ une majorité répartie des deux tiers du total des voix, décider de proroger l
 Accord au-delà du 30 septembre 2007 pour une ou plusieurs périodes successives ne
 dépassant pas six années au total. Tout Membre qui n’est pas en mesure d’accepter
 une telle prorogation du présent Accord en informe par écrit le Conseil et le Secrétaire général de l’Organisation des Nations Unies avant le début de la période de
-
-26
-
-Accord international de 2001 sur le café
-
-0.916.117.1
-
 prorogation et cesse d’être Partie à l’Accord dès le début de la période de prorogation.
 (3) Le Conseil peut, à tout moment, par décision prise à la majorité des Membres
 détenant au moins une majorité répartie des deux tiers du total des voix, décider de
@@ -1458,7 +1460,12 @@ dans le délai imparti par le Conseil à cet effet, cette Partie Contractante ou
 l’amendement entre en vigueur.
 (3) Le Conseil notifie le Secrétaire général de l’Organisation des Nations Unies de
 tout amendement diffusé aux Parties Contractantes en vertu du présent article.
+27
+
+0.916.117.1
 Art. 54
+
+Agriculture
 
 Dispositions supplémentaires et transitoires
 
@@ -1471,18 +1478,14 @@ Café tel que prorogé qui sont en vigueur au 30 septembre 2001 et dont il
 n’est pas spécifié que leur effet expire à cette date restent en vigueur, à
 moins qu’elles ne soient modifiées par les dispositions du présent Accord; et
 
-27
-
-0.916.117.1
 b)
-
-Art. 55
-
-Agriculture
 
 Toutes les décisions que le Conseil doit prendre pendant l’année caféière
 2000/01 en vue de leur application au cours de l’année caféière 2001/02 sont
 prises au cours de l’année caféière 2000/01; elles sont appliquées à titre provisoire comme si l’Accord était déjà entré en vigueur.
+
+Art. 55
+
 Textes de l’Accord faisant foi
 
 Les textes du présent Accord en anglais, espagnol, français et portugais font tous
@@ -1552,13 +1555,11 @@ Communauté européenne
 
 Accord international de 2001 sur le café
 
-Champ d’application le 14 juin 2005
+Champ d’application le 25 septembre 20078
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Allemagne
 Angola
@@ -1566,6 +1567,7 @@ Autriche
 Bénin
 Bolivie
 Brésil
+Bulgarie
 Burundi
 Cameroun
 Chypre
@@ -1597,12 +1599,8 @@ Italie
 Jamaïque
 Japon
 Kenya
+Lettonie
 Madagascar
-Malawi
-Mexique
-Nicaragua
-Nigéria
-Norvège
 
 20 décembre
 2 janvier
@@ -1610,6 +1608,7 @@ Norvège
 21 mars
 30 mai
 21 septembre
+15 mars
 24 septembre
 28 mai
 23 janvier
@@ -1621,6 +1620,7 @@ Norvège
 2003 A
 2002 A
 2001
+2007 A
 2001
 2002 A
 2002 A
@@ -1632,6 +1632,7 @@ Norvège
 17 mai
 17 mai
 17 mai
+15 mars
 17 mai
 17 mai
 17 mai
@@ -1643,6 +1644,7 @@ Norvège
 2005
 2005
 2005
+2007
 2005
 2005
 2005
@@ -1674,12 +1676,8 @@ Norvège
 1er novembre
 11 juillet
 1er novembre
+4 janvier
 24 septembre
-12 février
-9 juillet
-12 décembre
-26 février
-21 mai
 
 2001
 2001
@@ -1707,12 +1705,8 @@ Norvège
 2001
 2001
 2001 A
+2006 A
 2001
-2003 A
-2002
-2002 A
-2002 A
-2002 A
 
 17 mai
 17 mai
@@ -1740,11 +1734,7 @@ Norvège
 17 mai
 17 mai
 17 mai
-17 mai
-17 mai
-17 mai
-17 mai
-17 mai
+4 janvier
 17 mai
 
 2005
@@ -1773,12 +1763,16 @@ Norvège
 2005
 2005
 2005
+2006
 2005
-2005
-2005
-2005
-2005
-2005
+
+8
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 31
 
 0.916.117.1
@@ -1790,10 +1784,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Malawi
+Mexique
+Nicaragua
+Nigéria
+Norvège
 Ouganda
+Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
+Pays-Basa
 Philippines
+Pologne
 Portugal
 République centrafricaine
 République dominicaine
@@ -1801,6 +1803,7 @@ Royaume-Uni
 Jersey
 Sainte-Hélène
 Rwanda
+Slovaquie
 Suède
 Suisse
 Tanzanie
@@ -1811,10 +1814,18 @@ Vietnam
 Zambie
 Zimbabwe
 
+12 février
+9 juillet
+12 décembre
+26 février
+21 mai
 5 octobre
+26 juillet
 23 janvier
 10 mars
+25 mai
 28 mai
+15 septembre
 21 mai
 19 décembre
 5 mars
@@ -1822,6 +1833,7 @@ Zimbabwe
 2 juin
 2 juin
 13 septembre
+1er juin
 19 novembre
 30 avril
 31 octobre
@@ -1832,14 +1844,26 @@ Zimbabwe
 26 mars
 3 juin
 
+a
+
 32
+
+Pour le Royaume en Europe.
 
 Entrée en vigueur
 
+2003 A
+2002
+2002 A
+2002 A
+2002 A
 2001
+2006 A
 2002 A
 2004 A
+2007 A
 2002 A
+2006 A
 2003
 2002 A
 2004
@@ -1847,6 +1871,7 @@ Entrée en vigueur
 2003
 2003
 2001
+2006 A
 2001 A
 2002
 2002
@@ -1863,11 +1888,20 @@ Entrée en vigueur
 17 mai
 17 mai
 17 mai
+26 juillet
+17 mai
+17 mai
+25 mai
+17 mai
+15 septembre
 17 mai
 17 mai
 17 mai
 17 mai
 17 mai
+17 mai
+17 mai
+1er juin
 17 mai
 17 mai
 17 mai
@@ -1884,11 +1918,20 @@ Entrée en vigueur
 2005
 2005
 2005
+2006
+2005
+2005
+2007
+2005
+2006
 2005
 2005
 2005
 2005
 2005
+2005
+2005
+2006
 2005
 2005
 2005
