@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-de-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070925/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 24. Mai 2007)
+(Stand am 25. September 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -616,7 +616,7 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial
 
-Geltungsbereich am 24. Mai 20073
+Geltungsbereich am 25. September 20073
 Vertragsstaaten
 
 Ratifikation
@@ -827,6 +827,7 @@ Israel*
 Italien* **
 Jamaika
 Japan
+Jemen
 Kambodscha
 Kamerun
 Kanada
@@ -835,6 +836,7 @@ Kasachstan
 Katar*
 Kenia
 Kolumbien
+Komoren
 Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
@@ -859,8 +861,6 @@ Mongolei
 Montenegro
 Mosambik*
 Namibia
-Nauru
-Neuseeland
 
 29. November 2005 B
 28. Januar
@@ -878,6 +878,8 @@ Neuseeland
 2005 B
 28. Oktober
 1988 B
+31. Mai
+2007 B
 4. August
 2006 B
 29. Juni
@@ -893,6 +895,8 @@ Neuseeland
 2002 B
 28. März
 2003 B
+18. Mai
+2007 B
 21. September 2004 B
 7. April
 1982
@@ -932,9 +936,6 @@ Neuseeland
 2003 B
 2. Oktober
 2002 B
-12. August
-2005 B
-19. Dezember 2003 B
 
 29. Dezember 2005
 27. Februar
@@ -953,6 +954,8 @@ Neuseeland
 1991
 15. September 2005
 27. November 1988
+30. Juni
+2007
 3. September 2006
 29. Juli
 2004
@@ -968,6 +971,8 @@ Neuseeland
 2002
 27. April
 2003
+17. Juni
+2007
 21. Oktober
 2004
 8. Februar
@@ -1004,13 +1009,10 @@ Neuseeland
 8. Februar
 1987
 3. Juni
-2007
+2006
 2. März
 2003
 1. November 2002
-11. September 2005
-18. Januar
-2004
 
 14
 
@@ -1027,6 +1029,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Nauru
+Neuseeland
 Nicaragua
 Niederlande* **
 Niger
@@ -1069,15 +1073,16 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
-Vereinigte Arabische Emirate
-Vereinigte Staaten
 
+12. August
+2005 B
+19. Dezember 2003 B
 10. Dezember 2004 B
 6. September 1991
 19. August
 2004
-24. April
-2007
+4. April
+2007 B
 15. August
 1985
 11. Juni
@@ -1085,7 +1090,7 @@ Vereinigte Staaten
 22. Dezember 1988
 12. September 2000 B
 24. April
-2007
+2007 B
 1. April
 1999
 6. Februar
@@ -1146,16 +1151,16 @@ Vereinigte Staaten
 2003 B
 9. Februar
 1998 B
-16. Oktober
-2003 B
-13. Dezember 1982
 
+11. September 2005
+18. Januar
+2004
 9. Januar
 2005
 6. Oktober
 1991
 18. September 2004
-24. Mai
+4. Mai
 2007
 8. Februar
 1987
@@ -1227,9 +1232,6 @@ Vereinigte Staaten
 23. November 2003
 11. März
 1998
-15. November 2003
-8. Februar
-1987
 15
 
 0.732.031
@@ -1245,12 +1247,17 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Vereinigte Arabische Emirate
+Vereinigte Staaten
 Vereinigtes Königreich* **
 Guernsey
 Insel Man
 Jersey
 Zypern*
 
+16. Oktober
+2003 B
+13. Dezember 1982
 6. September 1991
 11. Dezember 1991
 11. Dezember 1991
@@ -1258,16 +1265,18 @@ Zypern*
 23. Juli
 1998 B
 
+15. November 2003
+8. Februar
+1987
 6. Oktober
+1991
 6. Oktober
+1991
 6. Oktober
+1991
 6. Oktober
+1991
 22. August
-
-1991
-1991
-1991
-1991
 1998
 
 * Vorbehalte und Erklärungen
