@@ -4,8 +4,8 @@ sr: "0.784.405.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/464"
 title: "Protokoll vom 1. Oktober 1998 zur Änderung des Übereinkommens über das grenzüberschreitende Fernsehen"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/464/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-464-20020301-de-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/464/20070925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-464-20070925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,12 @@ Von der Bundesversammlung genehmigt am 23. Juni 20002
 Durch die Schweiz genehmigt am 1. Oktober 2000
 Für die Schweiz endgültig in Kraft getreten am 1. März 20023
 
-(Stand am 8. Oktober 2002)
+(Stand am 25. September 2007)
 
-Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Übereinkommens über das grenzüberschreitende Fernsehen (im folgenden
-«das Übereinkommen» genannt), das am 5. Mai 19894 in Strassburg zur Unterzeichnung aufgelegt wurde,
+Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten
+des Europäischen Übereinkommens über das grenzüberschreitende Fernsehen
+(im folgenden «das Übereinkommen» genannt), das am 5. Mai 19894 in Strassburg
+zur Unterzeichnung aufgelegt wurde,
 begrüssend, dass die Erweiterung des Europarats seit 1989 zur Entwicklung und
 Anwendung des vom Übereinkommen vorgegebenen rechtlichen Rahmens auf paneuropäischer Ebene geführt hat;
 in Erwägung der im Bereich des Fernsehens realisierten tiefgreifenden technischen
@@ -33,14 +35,17 @@ im Bewusstsein, dass diese Entwicklungen eine Überprüfung der Bestimmungen
 dieses Übereinkommens erfordern;
 eingedenk der Annahme der Richtlinie 97/36/EG des Europäischen Parlaments und
 des Rates vom 19. Juni 1997 zur Änderung der Richtlinie 89/552/EWG des Rates
-zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit (im folgenden «die Richtlinie» genannt) in der Europäischen Gemeinschaft;
+zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit (im folgenden «die Richtlinie»
+genannt) in der Europäischen Gemeinschaft;
 in der Erwägung, dass es notwendig und dringend ist, bestimmte Bestimmungen des
 Übereinkommens zu ändern, damit das grenzüberschreitende Fernsehen in dieser
 Urkunde und in der Richtlinie auf kohärente Weise behandelt wird, so wie es in der
 Erklärung über Medien in einer demokratischen Gesellschaft, die von den Ministern
-der an der 4. Europäischen Ministerkonferenz über die Massenkommunikationspolitik (Prag, 7. bis 8. Dezember 1994) teilnehmenden Staaten angenommen wurde,
-und in der Politischen Erklärung der 5. Europäischen Ministerkonferenz (Thessaloniki, 11. bis 12. Dezember 1997) unterstrichen wurde;
-
+der an der 4. Europäischen Ministerkonferenz über die Massenkommunikationspolitik (Prag, 7. bis 8. Dezember 1994) teilnehmenden Staaten angenommen wurde, und
+in der Politischen Erklärung der 5. Europäischen Ministerkonferenz (Thessaloniki,
+11. bis 12. Dezember 1997) unterstrichen wurde;
+im Bestreben zur Förderung der in den Empfehlungen, die vom Europarat seit der
+Annahme des Übereinkommens angenommen worden sind, festgelegten Grundsätze
 AS 2002 3130; BBl 2000 1291
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -48,8 +53,8 @@ dieser Sammlung.
 2
 AS 2002 3129
 3
-Aufgrund einer Anwendungserklärung gemäss Artikel 35 Absatz 4 wurde das Protokoll
-seit dem 14. September 1999 von der Schweiz provisorisch angewendet.
+Aufgrund einer Anwendungserklärung gemäss Art. 35 Abs. 4 wurde das Protokoll seit
+dem 14. Sept. 1999 von der Schweiz provisorisch angewendet.
 4
 SR 0.784.405
 
@@ -59,14 +64,12 @@ SR 0.784.405
 
 Fernmeldeverkehr
 
-im Bestreben zur Förderung der in den Empfehlungen, die vom Europarat seit der
-Annahme des Übereinkommens angenommen worden sind, festgelegten Grundsätze
 zur Ausarbeitung von Strategien für den Kampf gegen den Tabak-, Alkohol- und
 Drogenmissbrauch, gemeinsam mit den Meinungsmachern und den Medien, zum
 Recht auf Auszüge von wichtigen Ereignissen, bei denen Exklusivrechte für das
-Fernsehen in einem grenzüberschreitenden Zusammenhang bestehen, sowie zur Darstellung von Gewalt in den elektronischen Medien,
+Fernsehen in einem grenzüberschreitenden Zusammenhang bestehen, sowie zur
+Darstellung von Gewalt in den elektronischen Medien,
 sind wie folgt übereingekommen:
-
 Art. 1
 In der französischen Fassung wird der Begriff «juridiction» in Artikel 8 Absatz 1
 und Artikel 16 Absatz 2 (a) durch den Begriff «compétence» ersetzt.
@@ -88,21 +91,20 @@ Die Definition von «Werbung» in Artikel 2 Absatz f wird wie folgt formuliert:
 «(...) bedeutet:
 f)
 
+2
+
 ‹Werbung› jede öffentliche Äusserung zur Förderung des Verkaufs, des
-Kaufs oder der Miete oder Pacht eines Erzeugnisses oder einer Dienstleistung, zur Unterstützung einer Sache oder Idee oder zur Erzielung einer anderen vom Werbetreibenden oder vom Rundfunkveranstalter selbst gewünschten Wirkung, gegen Entgelt oder eine ähnliche Gegenleistung oder
-zur Eigenwerbung, gesendet wird;»
+Kaufs oder der Miete oder Pacht eines Erzeugnisses oder einer Dienstleistung, zur Unterstützung einer Sache oder Idee oder zur Erzielung einer anderen vom Werbetreibenden oder vom Rundfunkveranstalter selbst gewünschten Wirkung, gegen Entgelt oder eine ähnliche Gegenleistung oder zur
+Eigenwerbung, gesendet wird;»
+
+Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
+
+0.784.405.1
 
 Art. 5
 Ein neuer Absatz g, der wie folgt formuliert ist, wird in Artikel 2 eingefügt:
 «(...) bedeutet:
-
-2
-
-Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
-
 g)
-
-0.784.405.1
 
 ‹Teleshopping› Sendungen direkter Angebote an die Allgemeinheit für den
 Absatz von Waren oder die Erbringung von Dienstleistungen, einschliesslich
@@ -116,7 +118,8 @@ Der folgende Wortlaut ersetzt Artikel 5:
 
 Pflichten der sendenden Vertragsparteien
 
-1. Jede sendende Vertragspartei sorgt dafür, dass alle Programme, die durch Rundfunkveranstalter unter ihrer Rechtshoheit verbreitet werden, den Bestimmungen dieses Übereinkommens entsprechen.
+1. Jede sendende Vertragspartei sorgt dafür, dass alle Programme, die durch Rundfunkveranstalter unter ihrer Rechtshoheit verbreitet werden, den Bestimmungen
+dieses Übereinkommens entsprechen.
 2. Im Sinne dieses Übereinkommens unterliegt ein Rundfunkveranstalter der
 Rechtshoheit einer Vertragspartei,
 –
@@ -145,25 +148,25 @@ der Vertragspartei als niedergelassen, in der er zuerst mit der Sendetätigkeit
 gemäss der Rechtsordnung dieser Vertragspartei begonnen hat, sofern eine
 dauerhafte und tatsächliche Verbindung mit der Wirtschaft dieser Vertragspartei weiterbesteht;
 
-c)
-
-wenn ein Rundfunkveranstalter seinen tatsächlichen Sitz in einer Vertragspartei hat, die Entscheidungen bezüglich der Programmgestaltung jedoch in
-einem Staat getroffen werden, der keine Vertragspartei dieses Übereinkommen ist, oder wenn der umgekehrte Fall vorliegt, gilt er in der betreffenden
-
 3
 
 0.784.405.1
 
 Fernmeldeverkehr
 
+c)
+
+wenn ein Rundfunkveranstalter seinen tatsächlichen Sitz in einer Vertragspartei hat, die Entscheidungen bezüglich der Programmgestaltung jedoch in
+einem Staat getroffen werden, der keine Vertragspartei dieses Übereinkommen ist, oder wenn der umgekehrte Fall vorliegt, gilt er in der betreffenden
 Vertragspartei als niedergelassen, sofern ein wesentlicher Teil der im Fernsehbereich Beschäftigten in dieser Vertragspartei tätig ist;
+
 d)
 
 wenn – unter Anwendung der Tatbestandsmerkmale von Artikel 2 Absatz 3
 der Richtlinie 97/36/EG des Europäischen Parlaments und des Rates vom
-19. Juni 1997 zur Änderung der Richtlinie 89/552/EWG des Rates zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit – ein Rundfunkveranstalter
-in einem Mitgliedstaat der Europäischen Gemeinschaft als niedergelassen
-gilt, so gilt dieser Rundfunkveranstalter auch im Sinne dieses Übereinkommens in diesem Staat als niedergelassen.
+19. Juni 1997 zur Änderung der Richtlinie 89/552/EWG des Rates zur
+Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit – ein Rundfunkveranstalter in einem Mitgliedstaat der Europäischen Gemeinschaft als niedergelassen gilt, so gilt dieser Rundfunkveranstalter auch im Sinne dieses
+Übereinkommens in diesem Staat als niedergelassen.
 
 4. In den folgenden Fällen gilt ein Rundfunkveranstalter, auf den Absatz 3 nicht
 Anwendung findet, als der Rechtshoheit einer Vertragspartei – gleich einer sendenden Vertragspartei – unterworfen, wenn
@@ -195,15 +198,21 @@ Recht auf Gegendarstellung
 1. Jede sendende Vertragspartei stellt sicher, dass jede natürliche oder juristische
 Person ungeachtet ihrer Staatsangehörigkeit oder ihres Wohnorts beziehungsweise
 Sitzes die Möglichkeit hat, im Hinblick auf Sendungen, die durch einen ihrer
-Rechtshoheit im Sinne des Artikels 5 unterliegenden Rundfunkveranstalter verbreitet werden, ein Recht auf Gegendarstellung auszuüben oder andere vergleichbare gerichtliche oder verwaltungsrechtliche Mittel in Anspruch zu nehmen. Sie sorgt insbesondere dafür, dass die für die Ausübung des Rechts auf Gegendarstellung vorgesehenen Fristen und sonstigen Modalitäten so gestaltet sind, dass dieses Recht wirksam ausgeübt werden kann. Die wirksame Inanspruchnahme dieses Rechts oder anderer vergleichbarer gerichtlicher oder verwaltungsrechtlicher Mittel wird sowohl
-hinsichtlich der Fristen als auch hinsichtlich der Anwendungsmodalitäten gewährleistet.
+Rechtshoheit im Sinne des Artikels 5 unterliegenden Rundfunkveranstalter verbreitet werden, ein Recht auf Gegendarstellung auszuüben oder andere vergleichbare
+gerichtliche oder verwaltungsrechtliche Mittel in Anspruch zu nehmen. Sie sorgt
+insbesondere dafür, dass die für die Ausübung des Rechts auf Gegendarstellung
+vorgesehenen Fristen und sonstigen Modalitäten so gestaltet sind, dass dieses Recht
 4
 
 Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
 
 0.784.405.1
 
-2. Zu diesem Zweck wird der Name des Programms oder der Name des Rundfunkveranstalters, der für das Programm verantwortlich ist, darin in regelmässigen Abständen in geeigneter Weise angegeben.»
+wirksam ausgeübt werden kann. Die wirksame Inanspruchnahme dieses Rechts oder
+anderer vergleichbarer gerichtlicher oder verwaltungsrechtlicher Mittel wird sowohl
+hinsichtlich der Fristen als auch hinsichtlich der Anwendungsmodalitäten gewährleistet.
+2. Zu diesem Zweck wird der Name des Programms oder der Name des Rundfunkveranstalters, der für das Programm verantwortlich ist, darin in regelmässigen
+Abständen in geeigneter Weise angegeben.»
 Art. 9
 Der folgende Wortlaut ersetzt Artikel 9:
 «Art. 9
@@ -211,8 +220,9 @@ Der folgende Wortlaut ersetzt Artikel 9:
 Zugang der Allgemeinheit zu Informationen
 
 Jede Vertragspartei prüft und ergreift gegebenenfalls die geeigneten rechtlichen
-Massnahmen, wie die Einführung des Rechts auf Auszüge von Ereignissen von grossem Interesse für die Allgemeinheit, mit denen vermieden werden soll, das Recht
-der Allgemeinheit auf Information dadurch in Frage zu stellen, dass ein ihrer
+Massnahmen, wie die Einführung des Rechts auf Auszüge von Ereignissen von
+grossem Interesse für die Allgemeinheit, mit denen vermieden werden soll, das
+Recht der Allgemeinheit auf Information dadurch in Frage zu stellen, dass ein ihrer
 Rechtshoheit unterliegender Rundfunkveranstalter Exklusivrechte zur Verbreitung
 oder Weiterverbreitung im Sinne des Artikels 3 bei solchen Ereignissen ausübt.»
 Art. 10
@@ -237,18 +247,20 @@ nicht in der Weise ausübt, dass einem bedeutenden Teil der Allgemeinheit in ein
 anderen Vertragspartei die Möglichkeit vorenthalten wird, die von dieser anderen
 Vertragspartei unter Berücksichtigung der unten stehenden Anforderungen bezeichneten Ereignisse als direkte Gesamt- oder Teilberichterstattung oder, sofern im
 öffentlichen Interesse aus objektiven Gründen erforderlich oder angemessen, als
-zeitversetzte Gesamt- oder Teilberichterstattung im frei zugänglichen Fernsehen zu
-verfolgen, wie dies von der anderen Vertragspartei gemäss Absatz 1 festgelegt worden ist:
-
 5
 
 0.784.405.1
 
 Fernmeldeverkehr
 
+zeitversetzte Gesamt- oder Teilberichterstattung im frei zugänglichen Fernsehen zu
+verfolgen, wie dies von der anderen Vertragspartei gemäss Absatz 1 festgelegt
+worden ist:
 a)
 
-die Vertragspartei, welche die in Absatz 1 erwähnten Massnahmen trifft, erstellt eine Liste nationaler oder internationaler Ereignisse, die sie als von gesellschaftlich erheblicher Bedeutung erachtet;
+die Vertragspartei, welche die in Absatz 1 erwähnten Massnahmen trifft,
+erstellt eine Liste nationaler oder internationaler Ereignisse, die sie als von
+gesellschaftlich erheblicher Bedeutung erachtet;
 
 b)
 
@@ -272,7 +284,8 @@ Ausschuss festgelegten Frist mit;
 
 f)
 
-die von der Vertragspartei, welche die Liste erstellt, getroffenen Massnahmen fallen in den Rahmen der Beschränkungen, die in den in Absatz 3 erwähnten Richtlinien des Ständigen Ausschusses festgelegt sind, und der
+die von der Vertragspartei, welche die Liste erstellt, getroffenen Massnahmen fallen in den Rahmen der Beschränkungen, die in den in Absatz 3
+erwähnten Richtlinien des Ständigen Ausschusses festgelegt sind, und der
 Ständige Ausschuss muss eine positive Stellungnahme zu den Massnahmen
 abgegeben haben.
 
@@ -282,24 +295,26 @@ Exklusivrechte.
 a)
 
 eine konsolidierte Liste der bezeichneten Ereignisse und entsprechenden
-Massnahmen, die von den Vertragsparteien in Übereinstimmung mit Absatz 2 Buchstabe e mitgeteilt worden sind, zu veröffentlichen;
+Massnahmen, die von den Vertragsparteien in Übereinstimmung mit
+Absatz 2 Buchstabe e mitgeteilt worden sind, zu veröffentlichen;
 
 b)
 
-mit Dreiviertelmehrheit der Mitglieder Richtlinien, zusätzlich zu den in Absatz 2 Buchstabe a–e aufgeführten Bedingungen aufzustellen, damit Abweichungen zwischen der Umsetzung dieses Artikels und der im Gemeinschaftsrecht geltenden Bestimmungen vermieden werden.»
+mit Dreiviertelmehrheit der Mitglieder Richtlinien, zusätzlich zu den in
+Absatz 2 Buchstabe a–e aufgeführten Bedingungen aufzustellen, damit
+Abweichungen zwischen der Umsetzung dieses Artikels und der im
+Gemeinschaftsrecht geltenden Bestimmungen vermieden werden.»
 
 Art. 11
 Artikel 10 Absatz 1 wird wie folgt formuliert:
 «1. Jede sendende Vertragspartei sorgt im Rahmen des praktisch Durchführbaren
-und mit angemessenen Mitteln dafür, dass ein Rundfunkveranstalter in ihrer Rechtshoheit den Hauptanteil seiner Sendezeit europäischen Werken vorbehält; ausgenommen ist die für Nachrichten, Sportereignisse, Spielshows, Werbung, Teletextoder Teleshopping-Dienste vorgesehene Sendezeit. Dieser Anteil soll unter Berücksichtigung der Verantwortung des Rundfunkveranstalters gegenüber seinem Publi-
-
-6
+und mit angemessenen Mitteln dafür, dass ein Rundfunkveranstalter in ihrer Rechtshoheit den Hauptanteil seiner Sendezeit europäischen Werken vorbehält; ausge6
 
 Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
 
 0.784.405.1
 
-kum in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise
+nommen ist die für Nachrichten, Sportereignisse, Spielshows, Werbung, Teletextoder Teleshopping-Dienste vorgesehene Sendezeit. Dieser Anteil soll unter Berücksichtigung der Verantwortung des Rundfunkveranstalters gegenüber seinem Publikum in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise
 auf der Grundlage geeigneter Kriterien erreicht werden.»
 Art. 12
 Artikel 10 Absatz 4 wird wie folgt formuliert:
@@ -321,7 +336,8 @@ Der Titel von Kapitel III heisst neu wie folgt:
 Art. 15
 Artikel 11 wird wie folgt formuliert:
 «1. Werbung und Teleshopping müssen fair und ehrlich sein.
-2. Werbung und Teleshopping dürfen nicht irreführen und den Interessen der Verbraucher nicht schaden.
+2. Werbung und Teleshopping dürfen nicht irreführen und den Interessen der
+Verbraucher nicht schaden.
 3. Werbung und Teleshopping, die sich an Kinder richten oder Kinder einsetzen,
 müssen alles vermeiden, was deren Interessen schaden könnte, und müssen deren
 besondere Beeindruckbarkeit berücksichtigten.
@@ -329,16 +345,16 @@ besondere Beeindruckbarkeit berücksichtigten.
 die Miete oder Pacht von Erzeugnissen oder für die Erbringung von Dienstleistungen abzuschliessen.
 5. Ein Werbetreibender darf keinen redaktionellen Einfluss auf den Programminhalt
 ausüben.»
-Art. 16
-Artikel 12 wird wie folgt formuliert:
 
 7
 
 0.784.405.1
 
-«Art. 12
-
 Fernmeldeverkehr
+
+Art. 16
+Artikel 12 wird wie folgt formuliert:
+«Art. 12
 
 Dauer
 
@@ -347,7 +363,8 @@ mit Ausnahme der für das Teleshopping im Sinne von Absatz 3 vorgesehenen Fenste
 2. Die Dauer der Werbe- und Teleshopping-Spots innerhalb eines Einstundenzeitraums, gerechnet ab einer vollen Stunde, darf 20 Prozent nicht überschreiten.
 3. Die Teleshopping-Fenster innerhalb eines Programms, das nicht ausschliesslich
 für das Teleshopping vorgesehen ist, müssen eine ununterbrochene Zeitspanne von
-mindestens fünfzehn Minuten umfassen. Pro Tag sind höchstens acht solcher Fenster zulässig. Ihre gesamte Dauer darf drei Stunden täglich nicht überschreiten. Sie
+mindestens fünfzehn Minuten umfassen. Pro Tag sind höchstens acht solcher Fenster
+zulässig. Ihre gesamte Dauer darf drei Stunden täglich nicht überschreiten. Sie
 müssen durch optische und akustische Mittel eindeutig als solche erkennbar sein.
 4. Im Sinne dieses Artikels gilt nicht als Werbung:
 –
@@ -371,6 +388,13 @@ Grundsätzlich werden Werbe- und Teleshopping-Spots in Blöcken gesendet.
 2. Unterschwellige Werbe- und Teleshopping sind verboten.
 3. Schleichwerbung und -teleshopping, insbesondere die Darstellung von Erzeugnissen oder Dienstleistungen in Sendungen zu Werbezwecken, sind verboten.
 4. In der Werbung oder im Teleshopping dürfen weder im Bild noch im Ton Personen auftreten, die regelmässig Nachrichtensendungen und Sendungen zum politischen Zeitgeschehen vorstellen.»
+
+8
+
+Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
+
+0.784.405.1
+
 Art. 18
 Der folgende Wortlaut ersetzt Artikel 14:
 «Art. 14
@@ -379,26 +403,21 @@ Einfügung der Werbung und des Teleshoppings
 
 1. Werbung und Teleshopping werden zwischen Sendungen eingefügt. Unter den in
 den Absätzen 2–5 genannten Voraussetzungen können Werbe- und TeleshoppingSpots auch in Sendungen eingefügt werden, sofern der Gesamtzusammenhang und
-der Wert der Sendung sowie die Rechte der Rechteinhaber nicht beeinträchtigt werden.
-8
-
-Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
-
-0.784.405.1
-
+der Wert der Sendung sowie die Rechte der Rechteinhaber nicht beeinträchtigt
+werden.
 2. In Sendungen, die aus eigenständigen Teilen bestehen, oder in Sportsendungen
 und Übertragungen ähnlich gegliederter Ereignisse und Darbietungen, die Pausen
 enthalten, dürfen Werbe- und Teleshopping-Spots nur zwischen den eigenständigen
 Teilen oder in den Pausen eingefügt werden.
 3. Die Verbreitung audiovisueller Werke wie Kinospielfilme und Fernsehfilme (mit
-Ausnahme von Serien, Reihen, leichten Unterhaltungssendungen und Dokumentarsendungen) darf unter der Voraussetzung, dass diese länger dauern als 45 Minuten,
-einmal je vollständigem 45-Minuten-Zeitraum unterbrochen werden. Eine weitere
-Unterbrechung ist zulässig, wenn diese Werke mindestens 20 Minuten länger dauern
-als zwei oder mehr vollständige 45-Minuten-Zeiträume.
+Ausnahme von Serien, Reihen, leichten Unterhaltungssendungen und Dokumentarsendungen) darf unter der Voraussetzung, dass diese länger dauern als 45 Minuten, einmal je vollständigem 45-Minuten-Zeitraum unterbrochen werden. Eine
+weitere Unterbrechung ist zulässig, wenn diese Werke mindestens 20 Minuten
+länger dauern als zwei oder mehr vollständige 45-Minuten-Zeiträume.
 4. Werden andere als die von Absatz 2 erfassten Sendungen durch Werbe- oder
 Teleshopping-Spots unterbrochen, so soll der Abstand zwischen zwei aufeinanderfolgenden Unterbrechungen innerhalb der Sendung mindestens 20 Minuten betragen.
 5. Die Übertragung von Gottesdiensten darf nicht durch Werbung oder durch Teleshopping unterbrochen werden. Nachrichtensendungen und Sendungen zum politischen Zeitgeschehen, Dokumentarsendungen, Sendungen religiösen Inhalts und
-Kindersendungen dürfen nicht durch Werbung oder durch Teleshopping unterbrochen werden, wenn sie kürzer als 30 Minuten sind. Dauern sie 30 Minuten oder länger, so gelten die Bestimmungen der Absätze 1–4.»
+Kindersendungen dürfen nicht durch Werbung oder durch Teleshopping unterbrochen werden, wenn sie kürzer als 30 Minuten sind. Dauern sie 30 Minuten oder
+länger, so gelten die Bestimmungen der Absätze 1–4.»
 Art. 19
 Der Titel des Artikels 15 und die Absätze 1 und 2a werden wie folgt formuliert:
 «Art. 15
@@ -414,28 +433,30 @@ sie dürfen sich nicht eigens an Minderjährige richten; niemand, der wie ein
 Minderjähriger aussieht, darf im Werbe- oder im Teleshopping-Spot mit
 dem Konsum alkoholischer Getränke in Zusammenhang gebracht werden;»
 
-Art. 20
-In der französischen Fassung wird Artikel 15 Absatz 2 Buchstaben b–e wie folgt
-formuliert:
-«b) ils ne doivent pas associer la consommation de l’alcool à des performances
-physiques ou à la conduite automobile; (sie dürfen den Konsum von Alkohol nicht mit körperlicher Leistung oder mit Autofahren in Verbindung bringen)
-c)
-
-ils ne doivent pas suggérer que les boissons alcoolisées sont dotées de propriétés thérapeutiques ou qu’elles ont un effet stimulant, sédatif, ou qu’elles
-peuvent résoudre des problèmes personnels; (sie dürfen nicht vorgeben, dass
-
 9
 
 0.784.405.1
 
 Fernmeldeverkehr
 
-Alkohol therapeutische Eigenschaften besitzt oder ein Anregungs- oder Beruhigungsmittel oder ein Mittel zur Lösung persönlicher Probleme ist)
+Art. 20
+In der französischen Fassung wird Artikel 15 Absatz 2 Buchstaben b–e wie folgt formuliert:
+«b) ils ne doivent pas associer la consommation de l’alcool à des performances
+physiques ou à la conduite automobile; (sie dürfen den Konsum von Alkohol
+nicht mit körperlicher Leistung oder mit Autofahren in Verbindung bringen)
+c)
+
+ils ne doivent pas suggérer que les boissons alcoolisées sont dotées de
+propriétés thérapeutiques ou qu’elles ont un effet stimulant, sédatif, ou
+qu’elles peuvent résoudre des problèmes personnels; (sie dürfen nicht vorgeben, dass Alkohol therapeutische Eigenschaften besitzt oder ein Anregungs- oder Beruhigungsmittel oder ein Mittel zur Lösung persönlicher
+Probleme ist)
+
 d)
 
 ils ne doivent pas encourager la consommation immodérée de boissons
 alcoolisées ou donner une image négative de l’abstinence ou de la sobriété;
-(sie dürfen nicht zum unmässigen Konsum von Alkohol ermutigen oder Abstinenz oder Mässigung in einem negativen Licht erscheinen lassen)
+(sie dürfen nicht zum unmässigen Konsum von Alkohol ermutigen oder
+Abstinenz oder Mässigung in einem negativen Licht erscheinen lassen)
 
 e)
 
@@ -460,11 +481,18 @@ Vorschriften dieser Vertragspartei nicht umgehen.
 2. Absatz 1 gilt nicht,
 a)
 
+10
+
 wenn die betreffenden Vorschriften die Werbe- oder die TeleshoppingSpots, die durch einen der Rechtshoheit dieser Vertragspartei unterliegenden
 Rundfunkveranstalter verbreitet werden, schlechter stellen als die Werbeoder die Teleshopping-Spots, die durch einen Rundfunkveranstalter oder
-andere natürliche oder juristische Personen unter der Rechtshoheit einer anderen Vertragspartei verbreitet werden, oder
+andere natürliche oder juristische Personen unter der Rechtshoheit einer
+anderen Vertragspartei verbreitet werden, oder
+
+Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
 
 b)
+
+0.784.405.1
 
 wenn die betreffenden Vertragsparteien zwei- oder mehrseitige Übereinkünfte auf diesem Gebiet geschlossen haben.»
 
@@ -473,16 +501,13 @@ Artikel 18 Absatz 1 wird wie folgt formuliert:
 «1. Sendungen dürfen nicht durch natürliche oder juristische Personen gesponsert
 werden, deren Haupttätigkeit in der Herstellung oder dem Verkauf von Erzeugnissen
 oder der Erbringung von Dienstleistungen besteht, für die Werbung und Teleshopping aufgrund des Artikels 15 verboten sind.»
-
-10
-
-Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
-
-0.784.405.1
-
 Art. 24
 Ein neuer Absatz 2, der wie folgt formuliert ist, wird in Artikel 18 eingefügt:
-«2. Unternehmen, deren Tätigkeit unter anderem in der Herstellung oder dem Verkauf von Medikamenten und medizinischen Behandlungen besteht, können Sendungen sponsern, falls sie sich auf die Werbung für den Namen und das Erscheinungsbild des Unternehmens beschränken und für Medikamente oder spezifische medizinische Behandlungen, die in der sendenden Vertragspartei nur auf ärztliche Verordnung erhältlich sind, nicht werben.»
+«2. Unternehmen, deren Tätigkeit unter anderem in der Herstellung oder dem
+Verkauf von Medikamenten und medizinischen Behandlungen besteht, können
+Sendungen sponsern, falls sie sich auf die Werbung für den Namen und das Erscheinungsbild des Unternehmens beschränken und für Medikamente oder spezifische
+medizinische Behandlungen, die in der sendenden Vertragspartei nur auf ärztliche
+Verordnung erhältlich sind, nicht werben.»
 Art. 25
 Absatz 2 des Artikels 18 wird neu als Absatz 3 nummeriert.
 Art. 26
@@ -495,7 +520,8 @@ Art. 18a
 Reine Eigenwerbeprogramme
 
 1. Die Bestimmungen dieses Übereinkommens gelten sinngemäss für reine Eigenwerbeprogramme.
-2. Andere Werbeformen sind in diesen Programmen gemäss den in Artikel 12 Absatz 1 und 2 festgelegten Zeitbeschränkungen erlaubt.
+2. Andere Werbeformen sind in diesen Programmen gemäss den in Artikel 12
+Absatz 1 und 2 festgelegten Zeitbeschränkungen erlaubt.
 Art. 18b
 
 Reine Teleshoppingprogramme
@@ -503,21 +529,23 @@ Reine Teleshoppingprogramme
 1. Die Bestimmungen dieses Übereinkommens werden auch auf die ausschliesslich
 für das Teleshopping vorgesehenen Programme angewandt.
 2. Werbung ist in diesen Programmen gemäss den in Artikel 12 Absatz 1 festgelegten Zeitbeschränkungen erlaubt. Artikel 12 Absatz 2 findet keine Anwendung.»
-Art. 27
-Der letzte Satz von Artikel 20 Absatz 4 wurde gestrichen, und Artikel 20 Absatz 7
-wird wie folgt formuliert:
-«7. Vorbehältlich des Artikels 9a Absatz 3 Buchstabe b und Artikel 23 Absatz 3
-werden die Beschlüsse des Ständigen Ausschusses mit Dreiviertelmehrheit der anwesenden Mitglieder gefasst.»
-Art. 28
-Artikel 21 wird wie folgt ergänzt:
-«f) Stellungnahmen zu Rechtsmissbräuchen unter Anwendung des Artikels 24a
-Absatz 2 Buchstabe c abgeben.
+
 11
 
 0.784.405.1
 
 Fernmeldeverkehr
 
+Art. 27
+Der letzte Satz von Artikel 20 Absatz 4 wurde gestrichen, und Artikel 20 Absatz 7
+wird wie folgt formuliert:
+«7. Vorbehältlich des Artikels 9a Absatz 3 Buchstabe b und Artikel 23 Absatz 3
+werden die Beschlüsse des Ständigen Ausschusses mit Dreiviertelmehrheit der
+anwesenden Mitglieder gefasst.»
+Art. 28
+Artikel 21 wird wie folgt ergänzt:
+«f) Stellungnahmen zu Rechtsmissbräuchen unter Anwendung des Artikels 24a
+Absatz 2 Buchstabe c abgeben.
 2. Zudem umfasst der Aufgabenbereich des Ständigen Ausschusses:
 a)
 
@@ -526,8 +554,8 @@ entsprechenden Bestimmungen des Gemeinschaftsrecht zu vermeiden;
 
 b)
 
-die Abgabe einer Stellungnahme zu den Massnahmen, die von den Vertragsparteien ergriffen wurden, die eine Liste nationaler oder internationaler Ereignisse erstellt haben, die sie als von gesellschaftlich erheblicher Bedeutung
-erachten;
+die Abgabe einer Stellungnahme zu den Massnahmen, die von den Vertragsparteien ergriffen wurden, die eine Liste nationaler oder internationaler
+Ereignisse erstellt haben, die sie als von gesellschaftlich erheblicher Bedeutung erachten;
 
 c)
 
@@ -535,7 +563,8 @@ die jährliche Veröffentlichung einer konsolidierten Liste der bezeichneten
 Ereignisse und entsprechenden rechtlichen Massnahmen, die von den Vertragsparteien in Übereinstimmung mit Artikel 9a Absatz 2 Buchstabe e übermittelt worden sind.»
 
 Art. 29
-Zwei neue Absätze 5 und 6, die wie folgt formuliert sind, werden in Artikel 23 eingefügt:
+Zwei neue Absätze 5 und 6, die wie folgt formuliert sind, werden in Artikel 23
+eingefügt:
 «5. Das Ministerkomitee kann jedoch nach Konsultation des Ständigen Ausschusses
 beschliessen, dass eine Änderung nach Ablauf eines Zeitabschnitts von zwei Jahren
 nach dem Tag, an dem sie zur Annahme aufgelegt wurde, in Kraft tritt, es sei denn,
@@ -547,6 +576,13 @@ des Europarats hinterlegt hat.
 5 noch nicht in Kraft getreten ist, kann ein Staat oder die Europäische Gemeinschaft
 ihre Zustimmung, durch das Übereinkommen gebunden sein, nur mit gleichzeitiger
 Annahme dieser Änderung ausdrücken.»
+
+12
+
+Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
+
+0.784.405.1
+
 Art. 30
 Ein neuer Artikel 24a, der wie folgt formuliert ist, wird eingefügt:
 «Art. 24a
@@ -554,14 +590,12 @@ Ein neuer Artikel 24a, der wie folgt formuliert ist, wird eingefügt:
 Behaupteter Missbrauch der durch dieses Übereinkommen
 eingeräumten Rechte
 
-1. Ein Rechtsmissbrauch liegt vor, wenn das Programm eines Rundfunkveranstalters vollständig oder hauptsächlich auf das Hoheitsgebiet einer Vertragspartei gerichtet ist, deren Rechtshoheit der Rundfunkveranstalter nicht unterliegt (die ‹empfangende Vertragspartei›), und wenn dieser Rundfunkveranstalter sich in der Absicht niedergelassen hat, sich den Gesetzen in den von diesem Übereinkommen erfassten Bereichen zu entziehen, die auf ihn anwendbar wären, wenn er im
+1. Ein Rechtsmissbrauch liegt vor, wenn das Programm eines Rundfunkveranstalters vollständig oder hauptsächlich auf das Hoheitsgebiet einer Vertragspartei
+gerichtet ist, deren Rechtshoheit der Rundfunkveranstalter nicht unterliegt (die
+‹empfangende Vertragspartei›), und wenn dieser Rundfunkveranstalter sich in der
+Absicht niedergelassen hat, sich den Gesetzen in den von diesem Übereinkommen
+erfassten Bereichen zu entziehen, die auf ihn anwendbar wären, wenn er im
 Hoheitsgebiet dieser anderen Vertragspartei niedergelassen wäre.
-12
-
-Übereinkommen über das grenzüberschreitende Fernsehen. Protokoll
-
-0.784.405.1
-
 2. Wenn eine Vertragspartei einen Rechtsmissbrauch behauptet, findet folgendes
 Verfahren Anwendung:
 a)
@@ -586,16 +620,9 @@ sich die betroffenen Vertragsparteien dem in Artikel 26 Absatz 2 und im Anhang z
 diesem Übereinkommen erwähnten Schiedsverfahren.
 5. Eine empfangende Vertragspartei kann vor dem Abschluss des Schiedsverfahrens
 keine Massnahmen gegen ein Programm ergreifen.
-6. Alle gemäss diesem Artikel vorgeschlagenen oder getroffenen Massnahmen müssen dem Artikel 10 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten5 entsprechen.»
-Art. 31
-Artikel 28 wird wie folgt formuliert:
-«Art. 28
-
-Verhältnis zwischen dem Übereinkommen und dem innerstaatlichen
-Recht der Vertragsparteien
-
-Dieses Übereinkommen hindert die Vertragsparteien nicht, strengere oder ausführlichere Bestimmungen als die in diesem Übereinkommen enthaltenen auf Programme
-anzuwenden, die durch einen ihrer Rechtshoheit unterliegenden Rundfunkveranstalter im Sinne des Artikels 5 verbreitet werden.»
+6. Alle gemäss diesem Artikel vorgeschlagenen oder getroffenen Massnahmen
+müssen dem Artikel 10 der Konvention zum Schutze der Menschenrechte und
+Grundfreiheiten5 entsprechen.»
 
 5
 
@@ -607,29 +634,35 @@ SR 0.101
 
 Fernmeldeverkehr
 
+Art. 31
+Artikel 28 wird wie folgt formuliert:
+«Art. 28
+
+Verhältnis zwischen dem Übereinkommen und dem innerstaatlichen
+Recht der Vertragsparteien
+
+Dieses Übereinkommen hindert die Vertragsparteien nicht, strengere oder ausführlichere Bestimmungen als die in diesem Übereinkommen enthaltenen auf Programme anzuwenden, die durch einen ihrer Rechtshoheit unterliegenden Rundfunkveranstalter im Sinne des Artikels 5 verbreitet werden.»
 Art. 32
 Artikel 32 Absatz 1 wird wie folgt formuliert:
 «1. Bei der Unterzeichnung oder der Hinterlegung seiner Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunde kann jeder Staat erklären, dass er sich das
-Recht vorbehält, die Weiterverbreitung von Programmen, die Werbung für alkoholische Getränke nach Massgabe des Artikels 15 Absatz 2 enthalten, in seinem Hoheitsgebiet zu beschränken, soweit diese Weiterverbreitung seinen innerstaatlichen
-Rechtsvorschriften nicht entspricht;
+Recht vorbehält, die Weiterverbreitung von Programmen, die Werbung für alkoholische Getränke nach Massgabe des Artikels 15 Absatz 2 enthalten, in seinem
+Hoheitsgebiet zu beschränken, soweit diese Weiterverbreitung seinen innerstaatlichen Rechtsvorschriften nicht entspricht;
 Andere Vorbehalte sind nicht zulässig.»
 Art. 33
-In Artikel 20 Absatz 2, Artikel 23 Absatz 2, Artikel 27 Absatz 1, Artikel 29 Absätze 1 und 4, Artikel 34 und in der Schlussformel wird der Begriff «Europäische Wirtschaftsgemeinschaft» durch «Europäische Gemeinschaft» ersetzt.
+In Artikel 20 Absatz 2, Artikel 23 Absatz 2, Artikel 27 Absatz 1, Artikel 29 Absätze 1 und 4, Artikel 34 und in der Schlussformel wird der Begriff «Europäische
+Wirtschaftsgemeinschaft» durch «Europäische Gemeinschaft» ersetzt.
 Art. 34
 Dieses Protokoll wird zur Annahme durch die Vertragsparteien des Übereinkommens aufgelegt. Vorbehalte sind nicht zulässig.
 Art. 35
 1. Dieses Protokoll tritt am ersten Tag des Monats nach dem Tag in Kraft, an dem
 die letzte Vertragspartei des Übereinkommens ihre Annahmeurkunde beim Generalsekretär des Europarats hinterlegt hat.
 2. Dieses Protokoll tritt jedoch nach Ablauf eines Zeitraums von zwei Jahren nach
-dem Tag in Kraft, an dem es zur Annahme vorgelegt wurde, es sei denn, eine Vertragspartei hat dem Generalsekretär des Europarats einen Einwand gegen das Inkrafttreten notifiziert. Das Recht, einen Einwand zu erheben, ist den Staaten oder
+dem Tag in Kraft, an dem es zur Annahme vorgelegt wurde, es sei denn, eine Vertragspartei hat dem Generalsekretär des Europarats einen Einwand gegen das
+Inkrafttreten notifiziert. Das Recht, einen Einwand zu erheben, ist den Staaten oder
 der Europäischen Gemeinschaft vorbehalten, die innerhalb von drei Monaten nach
 Auflegung dieses Protokolls zur Annahme ihre Zustimmung ausgedrückt haben,
 durch dieses Übereinkommen gebunden zu sein.
-3. Wenn ein solcher Einwand notifiziert wurde, tritt das Protokoll am ersten Tag
-des Monats nach dem Tag in Kraft, an dem die Vertragspartei, die den Einwand notifiziert hat, ihre Annahmeurkunde beim Generalsekretär des Europarats hinterlegt
-hat.
-4. Eine Vertragspartei kann jederzeit erklären, dass sie das Übereinkommen vorläufig anwendet.
 
 14
 
@@ -637,6 +670,9 @@ hat.
 
 0.784.405.1
 
+3. Wenn ein solcher Einwand notifiziert wurde, tritt das Protokoll am ersten Tag des
+Monats nach dem Tag in Kraft, an dem die Vertragspartei, die den Einwand notifiziert hat, ihre Annahmeurkunde beim Generalsekretär des Europarats hinterlegt hat.
+4. Eine Vertragspartei kann jederzeit erklären, dass sie das Übereinkommen vorläufig anwendet.
 Art. 36
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats,
 den anderen Vertragsstaaten des Übereinkommens und der Europäischen Gemeinschaft:
@@ -669,13 +705,14 @@ Europäischen Gemeinschaft beglaubigte Abschriften.
 
 Fernmeldeverkehr
 
-Geltungsbereich des Protokolls am 7. August 2002
+Geltungsbereich am 25. September 20076
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Albaniena
 Bulgarien
 Deutschlanda
 Estland
@@ -683,7 +720,7 @@ Finnlanda
 Frankreichb
 Heiliger Stuhla
 Italiena
-Kroatien
+Kroatiena
 Lettlanda
 Liechtenstein
 Litauen
@@ -701,6 +738,8 @@ Ungarna
 Vereinigtes Königreicha
 Zypern
 
+27. April
+2005
 15. März
 2000
 1. Oktober
@@ -748,6 +787,7 @@ Zypern
 24. Februar
 2000
 
+1. September
 1. März
 1. März
 1. März
@@ -755,7 +795,7 @@ Zypern
 1. März
 1. März
 1. März
-1. März
+1. April
 1. März
 1. März
 1. März
@@ -776,6 +816,7 @@ Zypern
 a
 b
 
+2005
 2002
 2002
 2002
@@ -813,5 +854,9 @@ Inkrafttreten des Protokolls zur Änderung des Übereinkommens nach Ablauf eines
 Zeitraums von 2 Jahren nach Auflegung dieses Protokolls zur Annahme, d. h. zum
 1. Oktober 2000, insofern nicht akzeptieren, als die zu diesem Zweck eingeleiteten
 innerstaatlichen Verfahren noch nicht abgeschlossen sind.
+6
 
 16
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).

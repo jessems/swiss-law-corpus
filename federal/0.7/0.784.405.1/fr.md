@@ -4,27 +4,27 @@ sr: "0.784.405.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/464"
 title: "Protocole du 1<sup>er</sup> octobre 1998 amendant la Convention européenne sur la Télévision Transfrontière"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/464/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-464-20020301-fr-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/464/20070925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-464-20070925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.784.405.1
+
 Protocole
 amendant la Convention européenne
 sur la Télévision Transfrontière
-
-0.784.405.1
-
 Conclu à Strasbourg le 1er octobre 1998
 Approuvé par l’Assemblée fédérale le 23 juin 20001
 Accepté par la Suisse le 1er octobre 2000
 Entré en vigueur pour la Suisse le 1er mars 20022
 
-(Etat le 8 octobre 2002)
+(Etat le 25 septembre 2007)
 
-Les Etats membres du Conseil de l’Europe et les autres Parties à la Convention européenne sur la Télévision Transfrontière, ouverte à la signature à Strasbourg le
+Les Etats membres du Conseil de l’Europe et les autres Parties à la Convention
+européenne sur la Télévision Transfrontière, ouverte à la signature à Strasbourg le
 5 mai 19893 (ci-après dénommée «la Convention»),
 Se félicitant du fait que l’élargissement de la composition du Conseil de l’Europe
 depuis 1989 a conduit au développement et à la mise en œuvre au niveau paneuropéen du cadre juridique établi par la Convention;
@@ -33,10 +33,13 @@ dans le domaine de la radiodiffusion télévisée ainsi que l’apparition de no
 services de communication en Europe depuis l’adoption de la Convention en 1989;
 Notant que ces développements nécessitent de revoir les dispositions de la Convention;
 Ayant à l’esprit dans ce contexte l’adoption, au sein de la Communauté européenne,
-de la Directive 97/36/CE du Parlement européen et du Conseil du 19 juin 1997 modifiant la Directive 89/552/CEE du Conseil visant à la coordination de certaines dispositions législatives, réglementaires et administratives des Etats membres relatives
-à l’exercice d’activités de radiodiffusion télévisuelle (ci-après dénommée «la Directive»);
+de la Directive 97/36/CE du Parlement européen et du Conseil du 19 juin 1997
+modifiant la Directive 89/552/CEE du Conseil visant à la coordination de certaines
+dispositions législatives, réglementaires et administratives des Etats membres relatives à l’exercice d’activités de radiodiffusion télévisuelle (ci-après dénommée «la
+Directive»);
 Considérant qu’il est nécessaire et urgent d’amender certaines dispositions de la
-Convention, afin de créer une approche cohérente de la télévision transfrontière entre cet instrument et la Directive, ainsi que cela a été souligné dans la Déclaration
+Convention, afin de créer une approche cohérente de la télévision transfrontière
+entre cet instrument et la Directive, ainsi que cela a été souligné dans la Déclaration
 sur les media dans une société démocratique adoptée par les ministres des Etats participant à la 4e Conférence ministérielle européenne sur la politique des communications de masse (Prague, 7–8 décembre 1994) et dans la Déclaration politique de la
 5e Conférence ministérielle européenne (Thessalonique, 11–12 décembre 1997);
 
@@ -56,11 +59,11 @@ RS 0.784.405
 Télécommunications
 
 Désireux de développer les principes consacrés dans les Recommandations sur la
-mise au point de stratégies de lutte contre le tabagisme, l’abus d’alcool et la toxicomanie en coopération avec les faiseurs d’opinion et les media, sur le droit aux extraits sur des événements majeurs faisant l’objet de droits d’exclusivité pour la radiodiffusion télévisée dans un contexte transfrontière et sur la représentation de la
+mise au point de stratégies de lutte contre le tabagisme, l’abus d’alcool et la toxicomanie en coopération avec les faiseurs d’opinion et les media, sur le droit aux extraits sur des événements majeurs faisant l’objet de droits d’exclusivité pour la
+radiodiffusion télévisée dans un contexte transfrontière et sur la représentation de la
 violence dans les media électroniques, qui ont été adoptées au sein du Conseil de
 l’Europe depuis l’adoption de la Convention,
 Sont convenus de ce qui suit:
-
 Art. 1
 Dans la version française, le mot «juridiction» dans l’art. 8, par. 1, et l’art. 16,
 par. 2 (a), est remplacé par le mot «compétence».
@@ -73,8 +76,9 @@ destinés à être reçus par le public en général et qui les transmet ou les 
 transmettre par un tiers dans leur intégralité et sans aucune modification;»
 Art. 4
 La définition de «Publicité» à l’art. 2, par. f, est libellée comme suit:
-«(f) ‹Publicité› désigne toute annonce publique diffusée moyennant rémunération ou toute contrepartie similaire ou dans un but d’autopromotion, en vue
-de stimuler la vente, l’achat ou la location d’un produit ou d’un service, de
+«(f) ‹Publicité› désigne toute annonce publique diffusée moyennant rémunération
+ou toute contrepartie similaire ou dans un but d’autopromotion, en vue de
+stimuler la vente, l’achat ou la location d’un produit ou d’un service, de
 promouvoir une cause ou une idée, ou de produire quelque autre effet souhaité par l’annonceur ou par le radiodiffuseur lui-même;»
 Art. 5
 Un nouveau par. g libellé comme suit, est inséré à l’art. 2:
@@ -83,7 +87,6 @@ fourniture, moyennant paiement, de biens ou de services, y compris les biens
 immeubles, les droits et les obligations;»
 Art. 6
 L’art. 2, par. g, est renuméroté comme art. 2, par. h.
-
 2
 
 Convention européenne sur la Télévision Transfrontière - Protocole
@@ -119,8 +122,7 @@ il est réputé être établi dans la Partie où opère une partie importante de
 établi dans la Partie où il a son siège social effectif; lorsqu’une partie importante des effectifs employés aux activités de radiodiffusion télévisuelle
 n’opère dans aucune de ces Parties, le radiodiffuseur est considéré être établi
 dans la première Partie où il a commencé à émettre conformément au droit
-de cette Partie, à condition qu’il maintienne un lien économique stable et
-réel avec cette Partie;
+de cette Partie, à condition qu’il maintienne un lien économique stable et réel avec cette Partie;
 (c) lorsqu’un radiodiffuseur a son siège social effectif dans une Partie, mais que
 les décisions en matière de programmation sont prises dans un Etat qui n’est
 pas Partie à la présente Convention, ou vice-versa, il est considéré être établi
@@ -157,7 +159,8 @@ L’art. 8 est libellé comme suit:
 Droit de réponse
 
 1. Chaque Partie de transmission s’assure que toute personne physique ou morale,
-quelle que soit sa nationalité ou son lieu de résidence, puisse exercer un droit de réponse ou avoir accès à un autre recours juridique ou administratif comparable à
+quelle que soit sa nationalité ou son lieu de résidence, puisse exercer un droit de
+réponse ou avoir accès à un autre recours juridique ou administratif comparable à
 l’égard des émissions transmises par un radiodiffuseur relevant de sa compétence, au
 sens de l’art. 5. Elle veille notamment à ce que le délai et les autres modalités prévues pour l’exercice du droit de réponse soient suffisants pour permettre l’exercice
 effectif de ce droit. L’exercice effectif de ce droit ou d’autres recours juridiques ou
@@ -189,13 +192,14 @@ Un nouvel art. 9bis, libellé comme suit, est inséré:
 
 Accès du public à des événements d’importance majeure
 
-1. Chaque Partie conserve le droit de prendre des mesures pour assurer qu’un
-radiodiffuseurs relevant de sa compétence ne retransmet pas d’une manière exclusive des événements qu’elle juge d’une importance majeure pour la société d’une
-façon qui prive une partie substantielle du public de cette Partie de la possibilité de
-suivre ces événements en direct ou en différé sur une télévision à accès libre. Dans
-ce contexte, la Partie concernée peut avoir recours à l’établissement d’une liste
-d’événements désignés qu’elle juge d’une importance majeure pour la société.
-2. Les Parties s’assurent par les moyens appropriés, en respectant les garanties juridiques offertes par la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales et, le cas échéant, par la constitution nationale, qu’un radiodiffuseur relevant de leur compétence exerce les droits exclusifs qu’il a acheté après
+1. Chaque Partie conserve le droit de prendre des mesures pour assurer qu’un radiodiffuseurs relevant de sa compétence ne retransmet pas d’une manière exclusive des
+événements qu’elle juge d’une importance majeure pour la société d’une façon qui
+prive une partie substantielle du public de cette Partie de la possibilité de suivre ces
+événements en direct ou en différé sur une télévision à accès libre. Dans ce contexte,
+la Partie concernée peut avoir recours à l’établissement d’une liste d’événements
+désignés qu’elle juge d’une importance majeure pour la société.
+2. Les Parties s’assurent par les moyens appropriés, en respectant les garanties juridiques offertes par la Convention de sauvegarde des Droits de l’Homme et des
+Libertés fondamentales et, le cas échéant, par la constitution nationale, qu’un radiodiffuseur relevant de leur compétence exerce les droits exclusifs qu’il a acheté après
 la date d’entrée en vigueur du Protocole d’amendement à la Convention européenne
 sur la Télévision Transfrontière de manière à ne pas priver une partie importante du
 public d’une autre Partie de la possibilité de suivre, intégralement ou partiellement
@@ -209,13 +213,15 @@ liste d’événements, nationaux ou non nationaux, qu’elle juge d’une impor
 temps opportun et utile;
 (c) la Partie détermine si ces événements doivent être transmis intégralement ou
 partiellement en direct ou, si nécessaire ou approprié pour des raisons objectives d’intérêt général, transmis intégralement ou partiellement en différé;
-(d) les mesures prises par la Partie qui établit la liste sont proportionnées et
-aussi détaillées que nécessaire afin de permettre aux autres Parties de prendre les mesures mentionnées dans ce paragraphe;
+(d) les mesures prises par la Partie qui établit la liste sont proportionnées et aussi
+détaillées que nécessaire afin de permettre aux autres Parties de prendre les
+mesures mentionnées dans ce paragraphe;
 (e) la Partie établissant la liste communique au Comité permanent cette liste et
 les mesures correspondantes dans un délai fixé par le Comité permanent;
 (f) les mesures prises par la Partie établissant la liste entrent dans le cadre des
 limitations indiquées dans les lignes directrices du Comité permanent mentionnées au par. 3, et ont reçu un avis favorable du Comité permanent.
-Les mesures se rapportant à ce paragraphe ne s’appliquent qu’aux événements publiés par le Comité permanent dans la liste annuelle mentionnée au par. 3 et aux
+Les mesures se rapportant à ce paragraphe ne s’appliquent qu’aux événements
+publiés par le Comité permanent dans la liste annuelle mentionnée au par. 3 et aux
 5
 
 0.784.405.1
@@ -283,9 +289,10 @@ pas dépasser 15 % du temps de transmission quotidien.
 2. Le temps de transmission consacré aux spots publicitaires et aux spots de téléachat à l’intérieur d’une heure d’horloge donnée ne doit pas dépasser 20 %.
 3. Les fenêtres d’exploitation pour les émissions de télé-achat diffusées à l’intérieur
 d’un service de programmes non exclusivement consacré au télé-achat doivent avoir
-une durée minimale et ininterrompue de quinze minutes. Le nombre maximal de fenêtres d’exploitation est de huit par jour. Leur durée totale ne doit pas dépasser trois
-heures par jour. Elles doivent être clairement identifiables par des moyens optiques
-et acoustiques.
+une durée minimale et ininterrompue de quinze minutes. Le nombre maximal de
+fenêtres d’exploitation est de huit par jour. Leur durée totale ne doit pas dépasser
+trois heures par jour. Elles doivent être clairement identifiables par des moyens
+optiques et acoustiques.
 4. Aux fins du présent article, la publicité n’inclut pas:
 –
 
@@ -322,19 +329,19 @@ Le texte suivant remplace l’art. 14:
 Insertion de publicité et de télé-achat
 
 1. La publicité et le télé-achat doivent être insérés entre les émissions. Sous réserve
-des conditions fixées aux par. 2 à 5 du présent article, la publicité et les spots de
-télé-achat peuvent également être insérés pendant les émissions, de façon à ne pas
-porter atteinte à l’intégrité et à la valeur des émissions et de manière qu’il ne soit pas
-porté préjudice aux droits des ayants droit.
+des conditions fixées aux par. 2 à 5 du présent article, la publicité et les spots de téléachat peuvent également être insérés pendant les émissions, de façon à ne pas porter
+atteinte à l’intégrité et à la valeur des émissions et de manière qu’il ne soit pas porté
+préjudice aux droits des ayants droit.
 2. Dans les émissions composées de parties autonomes ou dans les émissions sportives et les événements et spectacles de structure similaire comprenant des intervalles, la publicité et les spots de télé-achat ne peuvent être insérés qu’entre les parties
 autonomes ou dans les intervalles.
-3. La transmission d’oeuvres audiovisuelles telles que les longs métrages cinématographiques et les films conçus pour la télévision (à l’exclusion des séries, des
-feuilletons, des émissions de divertissement et des documentaires), à condition que
-leur durée programmée soit supérieure à quarante-cinq minutes, peut être interrompue une fois par tranche complète de quarante-cinq minutes. Une autre interruption
-est autorisée si leur durée programmée est supérieure d’au moins vingt minutes à
-deux ou plusieurs tranches complètes de quarante-cinq minutes.
+3. La transmission d’oeuvres audiovisuelles telles que les longs métrages cinématographiques et les films conçus pour la télévision (à l’exclusion des séries, des feuilletons, des émissions de divertissement et des documentaires), à condition que leur
+durée programmée soit supérieure à quarante-cinq minutes, peut être interrompue
+une fois par tranche complète de quarante-cinq minutes. Une autre interruption est
+autorisée si leur durée programmée est supérieure d’au moins vingt minutes à deux
+ou plusieurs tranches complètes de quarante-cinq minutes.
 4. Lorsque des émissions autres que celles couvertes par le par. 2 sont interrompues
-par de la publicité ou par des spots de télé-achat, une période d’au moins vingt minutes devrait s’écouler entre chaque interruption successive à l’intérieur des émissions.
+par de la publicité ou par des spots de télé-achat, une période d’au moins vingt
+minutes devrait s’écouler entre chaque interruption successive à l’intérieur des émissions.
 5. La publicité et le télé-achat ne peuvent être insérés dans les diffusions de services
 religieux. Les journaux télévisés, les magazines d’actualités, les documentaires, les
 8
@@ -373,9 +380,8 @@ L’art. 16 est libellé comme suit:
 
 Publicité et télé-achat s’adressant spécifiquement à une seule Partie
 
-1. Afin d’éviter des distorsions de concurrence et la mise en péril du système télévisuel d’une Partie, la publicité et le télé-achat dirigés spécifiquement et fréquemment
-vers l’audience d’une seule Partie autre que la Partie de transmission ne doivent pas
-contourner les règles relatives à la publicité télévisée et au télé-achat dans cette Partie.
+1. Afin d’éviter des distorsions de concurrence et la mise en péril du système télévisuel d’une Partie, la publicité et le télé-achat dirigés spécifiquement et fréquemment vers l’audience d’une seule Partie autre que la Partie de transmission ne doivent pas contourner les règles relatives à la publicité télévisée et au télé-achat dans
+cette Partie.
 9
 
 0.784.405.1
@@ -428,7 +434,8 @@ de programmes consacrés exclusivement au télé-achat.
 2. La publicité est autorisée sur ces services dans les limites quotidiennes fixées à
 l’art. 12, par. 1. L’art. 12, par. 2 ne s’applique pas.»
 Art. 27
-La dernière phrase du par. 4 de l’art. 20 est supprimée et le par. 7 de l’art. 20 est libellé comme suit:
+La dernière phrase du par. 4 de l’art. 20 est supprimée et le par. 7 de l’art. 20 est
+libellé comme suit:
 «7. Sous réserve des dispositions de l’art. 9bis, par. 3 (b), et de l’art. 23, par. 3, les
 décisions du Comité permanent sont prises à la majorité des trois quarts des membres présents.»
 Art. 28
@@ -444,10 +451,12 @@ d’événements, nationaux ou non-nationaux, qu’elles jugent d’une importan
 mesures juridiques correspondantes communiqués par les Parties conformément à l’art. 9bis, par. 2 (e).»
 Art. 29
 Deux nouveaux par. 5 et 6, libellés comme suit, sont insérés à l’art. 23:
-«5. Néanmoins, le Comité des Ministres peut, après consultation du Comité permanent, décider qu’un amendement donné entrera en vigueur à l’expiration d’une période de deux ans à compter de la date à laquelle il aura été ouvert à l’acceptation,
+«5. Néanmoins, le Comité des Ministres peut, après consultation du Comité permanent, décider qu’un amendement donné entrera en vigueur à l’expiration d’une
+période de deux ans à compter de la date à laquelle il aura été ouvert à l’acceptation,
 sauf si une Partie a notifié au Secrétaire général du Conseil de l’Europe une objection à son entrée en vigueur. Lorsqu’une telle objection a été notifiée, l’amendement
 entrera en vigueur le premier jour du mois suivant la date à laquelle la Partie à la
-Convention qui a notifié l’objection aura déposé son instrument d’acceptation auprès du Secrétaire général du Conseil de l’Europe.
+Convention qui a notifié l’objection aura déposé son instrument d’acceptation auprès
+du Secrétaire général du Conseil de l’Europe.
 
 11
 
@@ -472,7 +481,8 @@ qui lui seraient applicables s’il était établi sur le territoire de cette au
 constitue un abus de droit.
 2. Lorsqu’un abus de droit est allégué par une Partie, la procédure suivante s’applique:
 (a) les Parties concernées s’efforcent de parvenir à un règlement amiable;
-(b) si elles n’y parviennent pas dans un délai de trois mois, la Partie de réception porte la question devant le Comité permanent;
+(b) si elles n’y parviennent pas dans un délai de trois mois, la Partie de réception
+porte la question devant le Comité permanent;
 (c) après avoir entendu les Parties concernées, et dans un délai de six mois à
 compter de la date à laquelle il a été saisi, le Comité permanent émet un avis
 sur la question de savoir si un abus de droit a été ou non commis et le notifie
@@ -509,9 +519,9 @@ d’appliquer des règles plus strictes ou plus détaillées que celles prévues
 Art. 32
 Le par. 1 de l’art. 32 est libellé comme suit:
 «1. Au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, tout Etat peut déclarer qu’il se
-réserve le droit de s’opposer à la retransmission sur son territoire, dans la seule mesure où elle n’est pas conforme à sa législation nationale, de services de programmes
-contenant de la publicité pour les boissons alcoolisées selon les règles prévues à
-l’art. 15, par. 2, de la présente Convention.
+réserve le droit de s’opposer à la retransmission sur son territoire, dans la seule
+mesure où elle n’est pas conforme à sa législation nationale, de services de programmes contenant de la publicité pour les boissons alcoolisées selon les règles
+prévues à l’art. 15, par. 2, de la présente Convention.
 Aucune autre réserve n’est admise.»
 Art. 33
 A l’art. 20, par. 2, l’art. 23, par. 2, l’art. 27, par. 1, l’art. 29, par. 1 et 4, l’art. 34 et
@@ -521,11 +531,11 @@ Le présent Protocole est ouvert à l’acceptation des Parties à la Convention
 réserve n’est admise.
 Art. 35
 1. Le présent Protocole entrera en vigueur le premier jour du mois suivant la date à
-laquelle la dernière des Parties à la Convention aura déposé son instrument d'acceptation auprès du Secrétaire général du Conseil de l’Europe.
+laquelle la dernière des Parties à la Convention aura déposé son instrument d’acceptation auprès du Secrétaire général du Conseil de l’Europe.
 2. Néanmoins, le présent Protocole entrera en vigueur à l’expiration d’une période
 de deux ans à compter de la date à laquelle il aura été ouvert à l’acceptation, sauf si
-une Partie à la Convention a notifié au Secrétaire général du Conseil de l’Europe
-une objection à son entrée en vigueur. Le droit de faire une objection est réservé aux
+une Partie à la Convention a notifié au Secrétaire général du Conseil de l’Europe une
+objection à son entrée en vigueur. Le droit de faire une objection est réservé aux
 Etats ou à la Communauté européenne qui ont exprimé leur consentement à être liés
 par la Convention avant l’expiration d’une période de trois mois suivant l’ouverture
 à l’acceptation du présent Protocole.
@@ -545,8 +555,8 @@ Art. 36
 Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux autres Parties à la Convention et à la Communauté européenne:
 (a) le dépôt de tout instrument d’acceptation;
 (b) toute déclaration d’application provisoire du présent Protocole faite conformément à l’art. 35, par. 4;
-(c) toute date d’entrée en vigueur du présent Protocole conformément à
-l’art. 35, par. 1 à 3;
+(c) toute date d’entrée en vigueur du présent Protocole conformément à l’art. 35,
+par. 1 à 3;
 (d) tout autre acte, notification ou communication ayant trait au présent Protocole.
 Fait à Strasbourg, le 9 septembre 1998, en français et en anglais, et ouvert à l’acceptation le 1er octobre 1998. Les deux textes font également foi et seront déposés en un
 seul exemplaire dans les archives du Conseil de l’Europe. Le Secrétaire général du
@@ -556,20 +566,21 @@ membres du Conseil de l’Europe, aux autres Parties à la Convention et à la C
 
 14
 
-0.784.405.1
-
 Convention européenne sur la Télévision Transfrontière - Protocole
 
-Champ d’application du Protocole le 7 août 2002
+0.784.405.1
+
+Champ d'application le 25 septembre 20075
 Etats parties
 
 Ratification
 
+Albaniea
 Allemagnea
 Autrichea
 Bulgarie
 Chypre
-Croatie
+Croatiea
 Espagnea
 Estonie
 Finlandea
@@ -590,128 +601,130 @@ Slovénie
 Suissea
 Turquiea
 
-1er octobre
-1er octobre
-15 mars
-24 février
+27 avril
+22 juillet
+7 août
+3 mars
+10 octobre
 12 décembre
-1er octobre
+19 février
 24 janvier
-1er octobre
-5 février
-1er octobre
-1er octobre
-1er octobre
+18 août
+21 octobre
+2 septembre
+12 février
+26 juin
 12 juillet
 27 septembre
-1er octobre
-1er octobre
-1er octobre
-1er octobre
-1er octobre
-1er octobre
-1er octobre
+21 janvier
+30 juillet
+7 septembre
+9 octobre
+31 janvier
+7 janvier
+20 janvier
 29 juillet
-1er octobre
-1er octobre
+9 octobre
+21 janvier
+
+Entrée en vigueur
+
+2005
+1994
+1998
+1999
+1991
+2001
+1998
+2000
+1994
+1994
+1996
+1992
+1998
+1999
+2000
+1993
+1993
+1990
+1991
+1990
+1993
+1997
+1999
+1991
+1994
+
+1er août
+2005
+1er novembre 1994
+1er décembre 1998
+1er juillet
+1999
+1er mai
+1993
+1er avril
+2002
+1er juin
+1998
+1er mai
+2000
+1er décembre 1994
+1er février
+1995
+1er janvier
+1997
+1er mai
+1993
+1er octobre 1998
+1er novembre 1999
+2001
+1er janvier
+1er mai
+1993
+1er novembre 1993
+1er mai
+1993
+1er mai
+1993
+1er mai
+1993
+1er mai
+1993
+1er mai
+1997
+1er novembre 1999
+1er mai
+1993
+1er mai
+1994
 
 a
 b
 
-Entrée en vigueur
-
-2000
-2000
-2000
-2000
-2001
-2000
-2000
-2000
-2002
-2000
-2000
-2000
-1999
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-1999
-2000
-2000
-
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-
 Acceptation tacite
 Objection, voir ci-après.
 
-Objection
-France
-Conformément à l’art. 35, par. 2, du Protocole, la France fait l’objection à l’entrée
-en vigueur automatique dudit Protocole.
-En effet, la ratification de ce Protocole nécessite l’autorisation du Parlement en application de l’art. 53 de la constitution française. La France n’est donc pas en mesure
-d’accepter l’entrée en vigueur automatique du Protocole d’amendement à
-l’expiration d’une période de deux ans suivant son ouverture à l’acceptation, soit le
-1er octobre 2000, dans la mesure où les procédures internes engagées à cet effet
-n’ont pas encore abouti.
+5
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 15
 
 0.784.405.1
 
-16
-
 Télécommunications
+
+Objection
+France
+Conformément à l’art. 35, par. 2, du Protocole, la France fait l’objection à l’entrée
+en vigueur automatique dudit Protocole.
+En effet, la ratification de ce Protocole nécessite l’autorisation du Parlement en
+application de l’art. 53 de la constitution française. La France n’est donc pas en
+mesure d’accepter l’entrée en vigueur automatique du Protocole d’amendement à
+l’expiration d’une période de deux ans suivant son ouverture à l’acceptation, soit le
+1er octobre 2000, dans la mesure où les procédures internes engagées à cet effet
+n’ont pas encore abouti.
+
+16
