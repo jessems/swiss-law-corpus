@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Internationales Kaffee-Übereinkommen von 2001 vom 28. September 2000 (mit Anhang)"
 lang: "de"
-version: "2005-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20050517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20050517-de-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20070925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20070925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. April 2002
 In Kraft getreten für die Schweiz am 17. Mai 20053
 
-(Stand am 5. Juli 2005)
+(Stand am 25. September 2007)
 
 Die Vertragsregierungen dieses Übereinkommens,
 in Anerkennung der aussergewöhnlichen Bedeutung des Kaffees für die Wirtschaft
@@ -235,13 +235,14 @@ Verfügung zu stellen, welche die Durchführung dieses Übereinkommens erleichte
 (2) Die Mitglieder erkennen an, dass Ursprungszeugnisse eine wichtige Quelle der
 Information über den Kaffeehandel darstellen. Daher übernehmen die Ausfuhrmitglieder die Verantwortung für die Gewährleistung der ordnungsgemässen Ausstellung und Verwendung von Ursprungszeugnissen im Einklang mit den vom Rat
 festgelegten Regeln.
-(3) Die Mitglieder erkennen darüber hinaus an, dass Informationen über Wiederausfuhren ebenfalls für die einwandfreie Analyse der Weltkaffeewirtschaft wichtig sind.
+
 4
 
 Internationales Kaffee-Übereinkommen von 2001
 
 0.916.117.1
 
+(3) Die Mitglieder erkennen darüber hinaus an, dass Informationen über Wiederausfuhren ebenfalls für die einwandfreie Analyse der Weltkaffeewirtschaft wichtig sind.
 Die Einfuhrmitglieder verpflichten sich daher, regelmässig genaue Informationen
 über Wiederausfuhren in der vom Rat festgelegten Form und Weise zu unterbreiten.
 
@@ -274,18 +275,18 @@ von ihr bezeichnetes Hoheitsgebiet, für dessen internationale Beziehungen sie v
 beteiligt. In diesem Fall haben das Mutterland und seine nicht bezeichneten
 Hoheitsgebiete eine Einzelmitgliedschaft, während die bezeichneten Hoheitsgebiete
 entweder einzeln oder zusammen entsprechend der Notifikation getrennte Mitgliedschaft besitzen.
+
+5
+
+0.916.117.1
 Art. 6
+
+Landwirtschaft
 
 Gruppenmitgliedschaft
 
 (1) Zwei oder mehr Vertragsparteien, die Nettoexporteure von Kaffee sind, können
-durch eine bei Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsur5
-
-0.916.117.1
-
-Landwirtschaft
-
-kunde oder ihrer Urkunde der vorläufigen Anwendung oder ihrer Beitrittsurkunde an
+durch eine bei Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde oder ihrer Urkunde der vorläufigen Anwendung oder ihrer Beitrittsurkunde an
 den Rat sowie an den Generalsekretär der Vereinten Nationen gerichtete entsprechende Notifikation erklären, dass sie an der Organisation als Mitgliedergruppe
 teilnehmen. Ein Hoheitsgebiet, auf das dieses Übereinkommen nach Artikel 48
 Absatz 1 erstreckt wird, kann einer solchen Mitgliedergruppe angehören, wenn die
@@ -326,27 +327,25 @@ Artikel 51.
 beitreten, bestimmen die Regierung oder Organisation, die sie im Rat in den Angelegenheiten dieses Übereinkommens mit Ausnahme der in Absatz 3 angegebenen
 vertritt.
 (5) Die Mitgliedergruppe hat folgendes Stimmrecht:
+a)
 
 6
-
-a)
 
 Die Gruppe hat dieselbe Anzahl Grundstimmen wie ein Mitgliedland, das
 der Organisation einzeln beitritt. Diese Grundstimmen werden der Regierung oder Organisation, welche die Gruppe vertritt, zuerkannt und von ihr
 abgegeben;
 
-b)
-
-bei der Abstimmung über Angelegenheiten, die sich aus Absatz 3 ergeben,
-können die Angehörigen der Mitgliedergruppe das ihnen nach Artikel 13
-Absatz 3 zuerkannte Stimmrecht einzeln so ausüben, als seien sie Einzelmit-
-
 Internationales Kaffee-Übereinkommen von 2001
+
+b)
 
 0.916.117.1
 
-glieder der Organisation; jedoch werden die Grundstimmen weiterhin nur
+bei der Abstimmung über Angelegenheiten, die sich aus Absatz 3 ergeben,
+können die Angehörigen der Mitgliedergruppe das ihnen nach Artikel 13
+Absatz 3 zuerkannte Stimmrecht einzeln so ausüben, als seien sie Einzelmitglieder der Organisation; jedoch werden die Grundstimmen weiterhin nur
 der die Gruppe vertretenden Regierung oder Organisation zuerkannt.
+
 (6) Jede Vertragspartei und jedes bezeichnete Hoheitsgebiet, die oder das einer
 Mitgliedergruppe angehört, kann durch eine an den Rat gerichtete Notifikation aus
 der Gruppe austreten und zu einem gesonderten Mitglied werden. Der Austritt wird
@@ -633,10 +632,9 @@ werden der Vorsitzende und der stellvertretende Vorsitzende für jeweils ein Kaf
 es kann jedoch an einem anderen Ort zusammentreten, wenn der Rat dies mit beiderseitiger Zweidrittelmehrheit beschliesst. Für den Fall, dass der Rat ein Angebot
 eines Mitglieds annimmt, eine Sitzung des Exekutivdirektoriums auszurichten,
 findet auch Artikel 12 Absatz 2 betreffend Ratstagungen Anwendung.
-(5) Bei einer Sitzung des Exekutivdirektoriums ist die erforderliche Beschlussfähigkeit gegeben, wenn mehr als die Hälfte der in das Exekutivdirektorium gewählten
-Ausfuhrmitglieder und mehr als die Hälfte der in das Exekutivdirektorium gewählten Einfuhrmitglieder, auf die jeweils mindestens zwei Drittel der Stimmen für jede
-Kategorie entfallen, anwesend sind. Ist das Exekutivdirektorium bei Eröffnung einer
-Sitzung nicht beschlussfähig, so verschiebt der Vorsitzende des Exekutivdirektoriums die Eröffnung der Sitzung um mindestens zwei Stunden. Ist das Exe12
+(5) Bei einer Sitzung des Exekutivdirektoriums ist die erforderliche Beschlussfähigkeit gegeben, wenn mehr als die Hälfte der in das Exekutivdirektorium gewählten Ausfuhrmitglieder und mehr als die Hälfte der in das Exekutivdirektorium
+gewählten Einfuhrmitglieder, auf die jeweils mindestens zwei Drittel der Stimmen
+für jede Kategorie entfallen, anwesend sind. Ist das Exekutivdirektorium bei Eröffnung einer Sitzung nicht beschlussfähig, so verschiebt der Vorsitzende des Exekutivdirektoriums die Eröffnung der Sitzung um mindestens zwei Stunden. Ist das Exe12
 
 Internationales Kaffee-Übereinkommen von 2001
 
@@ -1013,7 +1011,7 @@ Beseitigung von Verbrauchshindernissen
 schnellen und starken Erhöhung des Kaffeeverbrauchs an, insbesondere durch
 schrittweise Beseitigung aller Hindernisse, die einer solchen Erhöhung im Weg
 stehen.
-(2) Die Mitglieder erkennen an, dass zur Zeit Massnahmen angewendet werden, die
+(2) Die Mitglieder erkennen an, dass zurzeit Massnahmen angewendet werden, die
 eine Erhöhung des Kaffeeverbrauchs mehr oder weniger behindern können, so
 insbesondere
 
@@ -1487,17 +1485,20 @@ Europäische Gemeinschaft
 
 Landwirtschaft
 
-Geltungsbereich am 14. Juni 2005
+Geltungsbereich am 25. September 20079
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Angola
 Äthiopien
 Benin
 Bolivien
 Brasilien
+Bulgarien
 Burundi
 Costa Rica
 Côte d’Ivoire
@@ -1527,131 +1528,106 @@ Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Kuba
+Lettland
 Madagaskar
 Malawi
 Mexiko
 Nicaragua
-Nigeria
-Norwegen
-Österreich
-Papua-Neuguinea
-Paraguay
 
 2. Januar
+2002 B
 16. April
-21. März
-30. Mai
-21. September
-24. September
-25. September
-29. Januar
-5. Juni
-20. Dezember
-5. März
-5. Februar
-25. Januar
-
-2002 B
 2003
+21. März
 2003 B
+30. Mai
 2002 B
-2001
-2001
+21. September 2001
+15. März
+2007 B
+24. September 2001
+25. September 2002
+29. Januar
 2002
+5. Juni
 2002
-2002
-2002
+20. Dezember 2002
+5. März
 2004
-2002
-2002 B
-
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-25. September
-25. April
-25. September
-4. März
 5. Februar
+2002
+25. Januar
+2002 B
+
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+15. März
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+17. Mai
+
+2005
+2005
+2005
+2005
+2005
+2007
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+25. September 2001
+25. April
+2005
+25. September 2001
+4. März
+2004 B
+5. Februar
+2003 B
 21. Mai
-24. September
-24. September
-10. September
+2003 B
+24. September 2002 B
+24. September 2002
+10. September 2001
 23. August
+2002 B
 11. Juni
+2002
 17. Mai
-1. November
+2005
+1. November 2001
 11. Juli
+2001
 28. Mai
-1. November
+2002 B
+1. November 2001 B
 17. Februar
-25. September
-12. April
-26. Dezember
-24. September
-12. Februar
-9. Juli
-12. Dezember
-26. Februar
-21. Mai
-23. September
-23. Januar
-10. März
-
-2001
-2005
-2001
-2004 B
-2003 B
-2003 B
-2002 B
-2002
-2001
-2002 B
-2002
-2005
-2001
-2001
-2002 B
-2001 B
 2004
-2001
+25. September 2001
+12. April
 2002 B
-2001
-2001
+26. Dezember 2001
+4. Januar
+2006 B
+24. September 2001
+12. Februar
 2003 B
+9. Juli
 2002
-2002 B
-2002 B
-2002 B
-2002 B
-2002 B
-2004 B
+12. Dezember 2002 B
 
 17. Mai
 17. Mai
@@ -1673,11 +1649,7 @@ Paraguay
 17. Mai
 17. Mai
 17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
-17. Mai
+4. Januar
 17. Mai
 17. Mai
 17. Mai
@@ -1703,19 +1675,18 @@ Paraguay
 2005
 2005
 2005
+2006
 2005
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
+
+9
 
 32
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.916.117.1
 
@@ -1726,13 +1697,24 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Niederlandea
+Nigeria
+Norwegen
+Österreich
+Panama
+Papua-Neuguinea
+Paraguay
 Philippinen
+Polen
 Portugal
 Ruanda
 Sambia
 Schweden
 Schweiz
 Simbabwe
+Slowakei
 Spanien
 Tansania
 Thailand
@@ -1747,91 +1729,120 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
-28. Mai
+25. Mai
+2007 B
+26. Februar
+2002 B
 21. Mai
-13. September
-26. März
-19. November
-30. April
-3. Juni
-7. Juni
-31. Oktober
-24. September
-9. Mai
-5. Oktober
-8. Juli
-3. Februar
-2. Juni
-2. Juni
-2. Juni
-2. Mai
-19. Dezember
+2002 B
+23. September 2002 B
+26. Juli
+2006 B
 23. Januar
-
-In-Kraft-Treten
-
 2002 B
+10. März
+2004 B
+28. Mai
+2002 B
+15. September 2006 B
+21. Mai
 2003
-2001
+13. September 2001
+26. März
 2003 B
-2001 B
+19. November 2001 B
+30. April
 2002
+3. Juni
 2004 B
+1. Juni
+2006 B
+7. Juni
 2002
+31. Oktober
 2002
-2001
+24. September 2001
+9. Mai
 2003 B
+5. Oktober
 2001
+8. Juli
 2004 B
+3. Februar
 2005 B
+2. Juni
 2003
+2. Juni
 2003
+2. Juni
 2003
+2. Mai
 2002
-2002 B
+19. Dezember 2002 B
+23. Januar
 2002 B
 
+25. Mai
+2007
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
+26. Juli
+2006
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
+15. September 2006
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
+1. Juni
+2006
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
 17. Mai
+2005
+17. Mai
+2005
+17. Mai
+2005
+17. Mai
+2005
+17. Mai
+2005
+17. Mai
+2005
 
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+a
+
+Für das Königreich in Europa.
 
 33
 
