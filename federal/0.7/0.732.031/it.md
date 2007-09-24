@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-it-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070925/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 24 maggio 2007)
+(Stato 25 settembre 2007)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
@@ -589,7 +589,7 @@ di distanza e senza schermo.
 
 Energia
 
-Campo d’applicazione il 24 maggio 20073
+Campo d’applicazione il 25 settembre 20073
 Stati partecipanti
 
 Ratifica
@@ -609,8 +609,8 @@ Australia
 Austria**
 Azerbaigian*
 Bangladesh
-Bielorussia*
 Belgio**
+Bielorussia*
 Bolivia
 Bosnia-Erzegovina
 Botswana
@@ -620,11 +620,12 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
-Capoverde
+Capo Verde
 Cile
 Cina*
 Cipro*
 Colombia
+Comore
 Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
@@ -635,7 +636,6 @@ Dominica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
-Estonia
 
 12 settembre
 5 marzo
@@ -649,8 +649,8 @@ Estonia
 22 dicembre
 19 gennaio
 11 maggio
-9 settembre
 6 settembre
+9 settembre
 24 gennaio
 30 giugno
 19 settembre
@@ -665,6 +665,7 @@ Estonia
 10 gennaio
 23 luglio
 28 marzo
+18 maggio
 21 settembre
 7 aprile
 2 maggio
@@ -675,7 +676,6 @@ Estonia
 17 gennaio
 15 dicembre
 16 ottobre
-9 maggio
 
 3
 
@@ -695,8 +695,8 @@ Entrata in vigore
 1988
 2004 A
 2005 A
-1993 S
 1991
+1993 S
 2002 A
 1998 S
 2000 A
@@ -706,11 +706,12 @@ Entrata in vigore
 2006 A
 2004 A
 1986
-2007
+2007 A
 1994 A
 1989 A
 1998 A
 2003 A
+2007 A
 2004 A
 1982
 2003 A
@@ -721,7 +722,6 @@ Entrata in vigore
 1996
 2006 A
 2003 A
-1994 A
 
 12 ottobre
 4 aprile
@@ -735,8 +735,8 @@ Entrata in vigore
 21 gennaio
 18 febbraio
 10 giugno
-14 giugno
 6 ottobre
+14 giugno
 23 febbraio
 1° marzo
 19 ottobre
@@ -751,6 +751,7 @@ Entrata in vigore
 9 febbraio
 22 agosto
 27 aprile
+17 giugno
 21 ottobre
 8 febbraio
 1° giugno
@@ -761,7 +762,6 @@ Entrata in vigore
 16 febbraio
 14 gennaio
 15 novembre
-8 giugno
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
@@ -778,8 +778,8 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1989
 2004
 2005
-1993
 1991
+1993
 2002
 1992
 2000
@@ -794,6 +794,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1989
 1998
 2003
+2007
 2004
 1987
 2003
@@ -804,7 +805,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 2007
 2003
-1994
 
 0.732.031
 
@@ -817,6 +817,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Estonia
+9 maggio
 Comunità europea dell’energia
 atomica (EURATOM)* ** 6 settembre
 Filippine
@@ -903,6 +905,12 @@ Montenegro
 21 marzo
 
 Entrata in vigore
+
+1994 A
+
+8 giugno
+
+1994
 
 1991
 1981
@@ -1144,13 +1152,13 @@ Entrata in vigore
 2005 A
 2004 A
 2004
-2007
+2007 A
 1985
 2003 A
 2003 A
 1991
 2000 A
-2007
+2007 A
 1999
 1985
 1995 A
@@ -1290,12 +1298,14 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Yemen
 
 9 agosto
 10 dicembre
 4 maggio
 24 ottobre
 9 febbraio
+31 maggio
 
 Entrata in vigore
 
@@ -1304,18 +1314,21 @@ Entrata in vigore
 1984
 2003 A
 1998 A
+2007 A
 
 8 settembre
 10 gennaio
 8 febbraio
 23 novembre
 11 marzo
+30 giugno
 
 1996
 2004
 1987
 2003
 1998
+2007
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
