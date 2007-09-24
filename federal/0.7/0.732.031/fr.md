@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070329-fr-pdf-a.pdf"
+version: "2007-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20070925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20070925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 24 mai 2007)
+(Etat le 25 septembre 2007)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -630,7 +630,7 @@ rads/h à 1 mètre de distance sans écran.
 
 Energie
 
-Champ d'application le 24 mai 20072
+Champ d’application le 25 septembre 20072
 Etats parties
 
 Ratification
@@ -667,15 +667,15 @@ Chili
 Chine*
 Chypre*
 Colombie
+Comores
 Communauté européenne
-de l'énergie atomique
+de l’énergie atomique
 (CEEA/EURATOM)* **
 Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
 Croatie
 Cuba*
-Danemark*
 
 12 septembre
 5 mars
@@ -706,6 +706,7 @@ Danemark*
 10 janvier
 23 juillet
 28 mars
+18 mai
 
 2003 A
 2002 A
@@ -731,11 +732,12 @@ Danemark*
 2006 A
 2004 A
 1986
-2007
+2007 A
 1994 A
 1989 A
 1998 A
 2003 A
+2007 A
 
 12 octobre
 4 avril
@@ -766,6 +768,7 @@ Danemark*
 9 février
 22 août
 27 avril
+17 juin
 
 2003
 2002
@@ -796,6 +799,7 @@ Danemark*
 1989
 1998
 2003
+2007
 
 6 septembre
 21 septembre
@@ -803,7 +807,6 @@ Danemark*
 2 mai
 29 septembre
 26 septembre
-6 septembre
 
 1991
 2004 A
@@ -811,7 +814,6 @@ Danemark*
 2003 A
 1992 S
 1997 A
-1991
 
 6 octobre
 21 octobre
@@ -819,7 +821,6 @@ Danemark*
 1er juin
 8 octobre
 26 octobre
-6 octobre
 
 1991
 2004
@@ -827,7 +828,6 @@ Danemark*
 2003
 1991
 1997
-1991
 
 2
 
@@ -849,6 +849,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark*
 Djibouti
 Dominique
 El Salvador
@@ -892,8 +893,8 @@ Mali
 Malte
 Maroc
 Mexique
-Moldova
 
+6 septembre
 22 juin
 8 novembre
 15 décembre
@@ -937,10 +938,10 @@ Moldova
 16 octobre
 23 août
 4 avril
-7 mai
 
 Entrée en vigueur
 
+1991
 2004 A
 2004 A
 2006 A
@@ -984,8 +985,8 @@ Entrée en vigueur
 2003 A
 2002
 1988 A
-1998 A
 
+6 octobre
 22 juillet
 8 décembre
 14 janvier
@@ -1029,8 +1030,8 @@ Entrée en vigueur
 15 novembre
 22 septembre
 4 mai
-6 juin
 
+1991
 2004
 2004
 2007
@@ -1074,7 +1075,6 @@ Entrée en vigueur
 2003
 2002
 1988
-1998
 13
 
 0.732.031
@@ -1088,6 +1088,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Moldova
 Monaco
 Mongolie
 Monténégro
@@ -1131,8 +1132,8 @@ Swaziland
 Tadjikistan
 Tanzanie
 Togo
-Tonga
 
+7 mai
 9 août
 28 mai
 21 mars
@@ -1176,12 +1177,12 @@ Tonga
 11 juillet
 24 mai
 7 juin
-24 janvier
 
 14
 
 Entrée en vigueur
 
+1998 A
 1996 A
 1986
 2007 S
@@ -1190,14 +1191,14 @@ Entrée en vigueur
 2005 A
 2004 A
 2004
-2007
+2007 A
 1985
 2003 A
 2003 A
 2003 A
 1998 A
 2000 A
-2007
+2007 A
 1999
 1985
 1991
@@ -1225,8 +1226,9 @@ Entrée en vigueur
 1996 A
 2006 A
 2006 A
-2003 A
 
+6 juin
+1998
 8 septembre 1996
 8 février
 1987
@@ -1306,8 +1308,6 @@ Entrée en vigueur
 2006
 7 juillet
 2006
-23 février
-2003
 
 0.732.031
 
@@ -1320,45 +1320,55 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie*
 Ukraine
 Uruguay
+Yémen
 
+24 janvier
 25 avril
 8 avril
 7 janvier
 27 février
 9 août
 24 octobre
+31 mai
 
 *
 **
 
 Entrée en vigueur
 
+2003 A
 2001 A
 1993 A
 2005 A
 1985
 1996 A
 2003 A
+2007 A
 
+23 février
 25 mai
 8 mai
 6 février
 8 février
 8 septembre
 23 novembre
+30 juin
 
+2003
 2001
 1993
 2005
 1987
 1996
 2003
+2007
 
 Réserves et déclarations.
 Objections.
