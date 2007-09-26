@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2005-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20050220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20050220-it-pdf-a.pdf"
+version: "2007-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004
 Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 19 aprile 2005)
+(Stato 5 novembre 2007)
 
 Preambolo
 Le Parti contraenti,
@@ -560,9 +560,7 @@ ricerca.
 iii) L’accesso alle tecnologie, comprese le tecnologie protette da diritti di
 proprietà intellettuale, e il loro trasferimento, come indicato ai paragrafi i) e ii), ai paesi in via di sviluppo che siano Parti contraenti, in particolare ai paesi meno sviluppati e ai paesi in transizione, sono assicurati
 e/o facilitati a condizioni giuste e il più possibile favorevoli, soprattutto
-nel caso delle tecnologie utilizzate a fini di conservazione e delle tecnologie destinate agli agricoltori dei paesi in via di sviluppo e, in
-particolare, dei paesi meno sviluppati e dei paesi in transizione, ivi
-comprese condizioni preferenziali e di favore, se convenute di comune
+nel caso delle tecnologie utilizzate a fini di conservazione e delle tecnologie destinate agli agricoltori dei paesi in via di sviluppo e, in particolare, dei paesi meno sviluppati e dei paesi in transizione, ivi comprese
 
 Risorse fitogenetiche per l’alimentazione e l’agricoltura
 
@@ -843,8 +841,7 @@ d)
 
 Ogni Parte contraente si impegna a promuovere attività nazionali per la conservazione e l’uso sostenibile delle risorse fitogenetiche per l’alimentazione e
 l’agricoltura e a stanziare risorse finanziarie per tali attività secondo le proprie
-capacità e i propri mezzi finanziari. Le risorse finanziarie stanziate non
-potranno essere utilizzate per fini non conformi alle disposizioni del presente
+capacità e i propri mezzi finanziari. Le risorse finanziarie stanziate non potranno essere utilizzate per fini non conformi alle disposizioni del presente
 Trattato e, in particolare, nei settori legati al commercio internazionale dei
 prodotti;
 
@@ -1570,29 +1567,38 @@ commissione a decidere se è competente o meno.
 
 Risorse fitogenetiche per l’alimentazione e l’agricoltura
 
-Campo d’applicazione il 21 marzo 2005
+Campo d'applicazione il 5 novembre 20079
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
+Afghanistan
 Algeria
+Angola
+Arabia Saudita
+Armenia
+Australia
+Austria*
 Bangladesh
+Benin
 Bhutan
+Brasile
 Bulgaria
+Burkina Faso
+Burundi
 Cambogia
+Camerun
 Canada
 Ceca, Repubblica
-Centrafricana, Repubblica
+Ciad
 Cipro
-Comunità europea
-(CE/UE/CEE)*
+Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea del Nord
-Costa d’Avorio
+Corea (Nord)
+Costa Rica
+Côte d'Ivoire
 Cuba
 Danimarca*
 Ecuador
@@ -1602,70 +1608,37 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Filippine
 Finlandia*
+Francia
+Gabon
 Germania*
-Ghana
-Giordania
-Grecia*
-Guinea
-Honduras
-India
-Irlanda*
-Italia*
-Kenya
-Kuwait
-Lettonia
-Libano
-Lussemburgo*
-Malawi
-Malaysia
-Mauritania
-Maurizio
 
+9 novembre
 13 dicembre
+14 marzo
+17 ottobre
+20 marzo
+12 dicembre
+4 novembre
 14 novembre
+24 febbraio
 2 settembre
+22 giugno
 29 dicembre
+5 dicembre
+28 aprile
 11 giugno
+19 dicembre
 10 giugno
 31 marzo
-4 agosto
+14 marzo
 15 settembre
-
-2002 A
-2003
-2003
-2004 A
-2002
-2002
-2004 A
-2003
-2003
-
-29 giugno
-29 giugno
-29 giugno
-29 marzo
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-
 31 marzo
 14 settembre
 5 giugno
 16 luglio
+14 novembre
 25 giugno
 16 settembre
 31 marzo
@@ -1676,64 +1649,82 @@ Maurizio
 10 giugno
 31 marzo
 18 giugno
+28 settembre
 31 marzo
+11 luglio
+13 novembre
 31 marzo
-28 ottobre
-30 maggio
-31 marzo
-11 giugno
-14 gennaio
-10 giugno
-31 marzo
-18 maggio
-27 maggio
-2 settembre
-27 maggio
-6 maggio
-31 marzo
-4 luglio
-5 maggio
-11 febbraio
-27 marzo
 
-2004
-2004 A
-2003 A
-2003 A
-2003
-2004
-2004
-2004 A
-2004
-2003
-2004 A
-2002
-2004 A
-2003
-2004
-2004
-2002
-2002
-2004
-2002
-2004 A
-2002
-2004
-2004
-2003 A
-2003 A
-2004 A
-2004
-2004
-2002
-2003 A
-2003 A
-2003 A
+9
 
+Entrata in vigore
+
+2006 A
+2002 A
+2006
+2005 A
+2007 A
+2005
+2005
+2003
+2006 A
+2003
+2006
+2004 A
+2006
+2006
+2002
+2005
+2002
+2004 A
+2006
+2003
+2004
+2004 A
+2003 A
+2003 A
+2006
+2003
+2004
+2004
+2004 A
+2004
+2003
+2004 A
+2002
+2004 A
+2003
+2006 A
+2004
+2005
+2006
+2004
+
+7 febbraio
+29 giugno
+12 giugno
+15 gennaio
+18 giugno
+14 marzo
+2 febbraio
+29 giugno
+25 maggio
+29 giugno
+20 settembre
+29 marzo
+5 marzo
+26 luglio
+29 giugno
+19 marzo
+29 giugno
+29 giugno
+12 giugno
+29 giugno
 29 giugno
 13 dicembre
 29 giugno
 29 giugno
+12 febbraio
 29 giugno
 15 dicembre
 29 giugno
@@ -1744,26 +1735,37 @@ Maurizio
 29 giugno
 29 giugno
 29 giugno
+27 dicembre
 29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-29 giugno
+9 ottobre
+11 febbraio
 29 giugno
 
+2007
+2004
+2006
+2006
+2007
+2006
+2006
+2004
+2006
+2004
+2006
+2005
+2006
+2006
+2004
+2006
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2007
 2004
 2004
 2004
@@ -1774,29 +1776,15 @@ Maurizio
 2004
 2004
 2004
+2006
 2004
+2005
+2007
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 29
 
 0.910.6
@@ -1808,22 +1796,259 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ghana
+Giamaica
+Gibuti
+Giordania
+Grecia*
+Guatemala
+Guinea
+Guinea-Bissau
+Honduras
+India
+Indonesia
+Iran
+Irlanda*
+Islanda
+Isole Cook
+Italia*
+Kenya
+Kiribati
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
+Lussemburgo*
+Madagascar
+Malawi
+Malaysia
+Maldive
+Mali
+Marocco
+Mauritania
+Maurizio
 Myanmar*
 Namibia
 Nicaragua
 Niger
 Norvegia
-Nuova Zelanda
-Cook, Isole
 Oman
+Paesi Bassi
 Pakistan
+Panama
 Paraguay
+
+28 ottobre
+14 marzo
+8 maggio
+30 maggio
+31 marzo
+1° febbraio
+11 giugno
+1° febbraio
+14 gennaio
+10 giugno
+10 marzo
+28 aprile
+31 marzo
+7 agosto
+2 dicembre
+18 maggio
+27 maggio
+13 dicembre
+2 settembre
+14 marzo
+21 novembre
+27 maggio
+6 maggio
+25 novembre
+12 aprile
+21 giugno
+31 marzo
+13 marzo
+4 luglio
+5 maggio
+2 marzo
+5 maggio
+14 luglio
+11 febbraio
+27 marzo
+4 dicembre
+7 ottobre
+22 novembre
+27 ottobre
+3 agosto
+14 luglio
+18 novembre
+2 settembre
+13 marzo
+3 gennaio
+
+30
+
+Entrata in vigore
+
+2002
+2006 A
+2006 A
+2002
+2004
+2006
+2002
+2006 A
+2004 A
+2002
+2006 A
+2006
+2004
+2007 A
+2004 A
+2004
+2003 A
+2005 A
+2003 A
+2006 A
+2005 A
+2004 A
+2004
+2005 A
+2005 A
+2005 A
+2004
+2006
+2002
+2003 A
+2006 A
+2005
+2006
+2003 A
+2003 A
+2002 A
+2004
+2002 A
+2004
+2004
+2004 A
+2005
+2003 A
+2006 A
+2003
+
+29 giugno
+2004
+12 giugno
+2006
+6 agosto
+2006
+29 giugno
+2004
+29 giugno
+2004
+1° maggio
+2006
+29 giugno
+2004
+1° maggio
+2006
+29 giugno
+2004
+29 giugno
+2004
+8 giugno
+2006
+27 luglio
+2006
+29 giugno
+2004
+5 novembre 2007
+2 marzo
+2005
+29 giugno
+2004
+29 giugno
+2004
+13 marzo
+2006
+29 giugno
+2004
+12 giugno
+2006
+19 febbraio
+2006
+29 giugno
+2004
+29 giugno
+2004
+23 febbraio
+2006
+11 luglio
+2005
+19 settembre 2005
+29 giugno
+2004
+11 giugno
+2006
+29 giugno
+2004
+29 giugno
+2004
+31 maggio
+2006
+3 agosto
+2006
+12 ottobre
+2006
+29 giugno
+2004
+29 giugno
+2004
+29 giugno
+2004
+29 giugno
+2004
+29 giugno
+2004
+29 giugno
+2004
+1° novembre 2004
+12 ottobre
+2004
+16 febbraio
+2006
+29 giugno
+2004
+11 giugno
+2006
+29 giugno
+2004
+
+0.910.6
+
+Risorse fitogenetiche per l’alimentazione e l’agricoltura
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Perù
 Polonia*
+Portogallo
 Regno Unito*
-Santa Lucia
+Rep. Centrafricana
+Romania
+Saint Lucia
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
 Sierra Leone
 Siria
+Slovenia
 Spagna*
 Sudan
 Svezia*
@@ -1831,43 +2056,29 @@ Svizzera
 Tanzania
 Trinidad e Tobago
 Tunisia
+Turchia
 Uganda
 Ungheria
+Uruguay
+Venezuela
+Yemen
+Zambia
+Zimbabwe
 
-4 dicembre
-7 ottobre
-22 novembre
-27 ottobre
-3 agosto
-
-2002 A
-2004
-2002 A
-2004
-2004
-
-29 giugno
-29 giugno
-29 giugno
-29 giugno
-1° novembre
-
-2004
-2004
-2004
-2004
-2004
-
-2 dicembre
-14 luglio
-2 settembre
-3 gennaio
 5 giugno
 7 febbraio
+7 novembre
 31 marzo
+4 agosto
+31 maggio
 16 luglio
+9 marzo
+7 aprile
+30 maggio
+25 ottobre
 20 novembre
 26 agosto
+11 gennaio
 31 marzo
 10 giugno
 31 marzo
@@ -1875,19 +2086,33 @@ Ungheria
 30 aprile
 27 ottobre
 8 giugno
+7 giugno
 25 marzo
 4 marzo
+1° marzo
+17 maggio
+1° marzo
+13 marzo
+5 luglio
 
-2004 A
-2004 A
-2003 A
-2003
+*
+
+Entrata in vigore
+
 2003
 2005 A
+2006
 2004
+2003
+2005 A
 2003 A
+2006 A
+2006 A
+2006 A
+2006
 2002 A
 2003
+2006 A
 2004
 2002
 2004
@@ -1895,19 +2120,29 @@ Ungheria
 2004 A
 2004 A
 2004
+2007
 2003 A
 2004 A
+2006
+2005
+2006 A
+2006
+2005
 
-2 marzo
-12 ottobre
-29 giugno
-29 giugno
 29 giugno
 8 maggio
+5 febbraio
 29 giugno
 29 giugno
+29 agosto
+29 giugno
+7 giugno
+6 luglio
+28 agosto
+23 gennaio
 29 giugno
 29 giugno
+11 aprile
 29 giugno
 29 giugno
 29 giugno
@@ -1915,38 +2150,56 @@ Ungheria
 29 giugno
 25 gennaio
 29 giugno
+5 settembre
 29 giugno
 29 giugno
+30 maggio
+15 agosto
+30 maggio
+11 giugno
+3 ottobre
 
-2005
-2004
-2004
-2004
 2004
 2005
-2004
-2004
-2004
-2004
-2004
+2007
 2004
 2004
 2005
 2004
+2006
+2006
+2006
+2006
+2004
+2004
+2006
+2004
+2004
+2004
 2005
 2004
+2005
+2004
+2007
 2004
 2004
+2006
+2005
+2006
+2006
+2005
 
-*
+Dichiarazioni
+Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
+l’agricoltura: http://www.fao.org/Legal/treaties/list1-f.htm oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 
-30
+31
 
-Entrata in vigore
+0.910.6
 
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere
-consultati sul sito internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
-l’agricoltura: http://www.fao.org/Legal/treaties/treaty-e.htm oppure ottenute presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+32
+
+Agricoltura

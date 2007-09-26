@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Internationaler Vertrag vom 3. November 2001 über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft (mit Anlagen)"
 lang: "de"
-version: "2005-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20050220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20050220-de-pdf-a.pdf"
+version: "2007-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 2004
 In Kraft getreten für die Schweiz am 20. Februar 2005
 
-(Stand am 19. April 2005)
+(Stand am 5. November 2007)
 
 Präambel
 Die Vertragsparteien,
@@ -438,7 +438,7 @@ entscheidend sein für ihre Einbringung in das multilaterale System und ihre
 Verfügbarkeit im Rahmen des erleichterten Zugangs;
 b)
 
-der Zugang wird zügig gewährt, ohne das jeder einzelne Zugriff verfolgt
+der Zugang wird zügig gewährt, ohne dass jeder einzelne Zugriff verfolgt
 werden muss; er ist entweder kostenlos oder die für ihn erhobene Gebühr
 überschreitet nicht die anfallenden Mindestkosten;
 
@@ -1540,21 +1540,34 @@ Kommission.
 
 Landwirtschaft
 
-Geltungsbereich am 21. März 2005
+Geltungsbereich am 5. November 20079
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Afghanistan
 Ägypten
 Algerien
+Angola
+Armenien
 Äthiopien
+Australien
 Bangladesch
+Benin
 Bhutan
+Brasilien
 Bulgarien
+Burkina Faso
+Burundi
+Cook-Inseln
+Costa Rica
 Côte d’Ivoire
 Dänemark*
 Deutschland*
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -1562,213 +1575,174 @@ Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Finnland*
+Frankreich
+Gabun
 Ghana
 Griechenland*
+Guatemala
 Guinea
+Guinea-Bissau
 Honduras
 Indien
+Indonesien
+Iran
 Irland*
-Italien*
-Jordanien
-Kambodscha
-Kanada
-Kenia
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Kuba
-Kuwait
-Lettland
-Libanon
-Luxemburg*
-Malawi
-Malaysia
-Mauretanien
-Mauritius
-Myanmar*
-Namibia
-Neuseeland
-Cook-Inseln
+Island
 
+9. November 2006 B
 31. März
-13. Dezember
+2004
+13. Dezember 2002 B
+14. März
+2006
+20. März
+2007 B
 18. Juni
-14. November
-2. September
-29. Dezember
+2003
+12. Dezember 2005
+14. November 2003
+24. Februar
+2006 B
+2. September 2003
+22. Juni
+2006
+29. Dezember 2004 B
+5. Dezember 2006
+28. April
+2006
+2. Dezember 2004
+14. November 2006
 25. Juni
+2003
 31. März
+2004
 31. März
+2004
+8. Mai
+2006 B
 7. Mai
+2004 B
 9. Juli
+2003
 10. Juni
-31. März
-
-2004
-2002 B
-2003
-2003
-2003
-2004 B
-2003
-2004
-2004
-2004 B
-2003
 2002
+31. März
 2004 B
 
+7. Februar
+2007
 29. Juni
+2004
 29. Juni
+2004
+12. Juni
+2006
+18. Juni
+2007
 29. Juni
+2004
+14. März
+2006
 29. Juni
+2004
+25. Mai
+2006
 29. Juni
+2004
+20. September 2006
 29. März
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-
-2004
-2004
-2004
-2004
-2004
 2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-31. März
-31. März
-28. Oktober
-31. März
-11. Juni
-14. Januar
-10. Juni
-31. März
-18. Mai
-30. Mai
-11. Juni
-10. Juni
-27. Mai
-14. September
-5. Juni
-16. Juli
-16. September
-2. September
-27. Mai
-6. Mai
-31. März
-4. Juli
-5. Mai
-11. Februar
-27. März
-4. Dezember
-7. Oktober
-
-2004
-2004
-2002
-2004
-2002
-2004 B
-2002
-2004
-2004
-2002
-2002
-2002
-2003 B
-2004 B
-2003 B
-2003 B
-2004
-2003 B
-2004 B
-2004
-2004
-2002
-2003 B
-2003 B
-2003 B
-2002 B
-2004
-
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-13. Dezember
-29. Juni
-29. Juni
-15. Dezember
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-
-2. Dezember
-
-2004 B
-
+5. März
+2006
+26. Juli
+2006
 2. März
-
 2005
+12. Februar
+2007
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+6. August
+2006
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+
+31. März
+2004
+31. März
+2004
+11. Juli
+2005
+13. November 2006
+28. Oktober
+2002
+31. März
+2004
+1. Februar
+2006
+11. Juni
+2002
+1. Februar
+2006 B
+14. Januar
+2004 B
+10. Juni
+2002
+10. März
+2006 B
+28. April
+2006
+31. März
+2004
+7. August
+2007 B
+
+29. Juni
+2004
+29. Juni
+2004
+9. Oktober
+2005
+11. Februar
+2007
+29. Juni
+2004
+29. Juni
+2004
+1. Mai
+2006
+29. Juni
+2004
+1. Mai
+2006
+29. Juni
+2004
+29. Juni
+2004
+8. Juni
+2006
+27. Juli
+2006
+29. Juni
+2004
+5. November 2007
+
+9
 
 30
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.910.6
 
@@ -1779,150 +1753,384 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Italien*
+Jamaika
+Jemen
+Jordanien
+Kambodscha
+Kamerun
+Kanada
+Kenia
+Kiribati
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Kuba
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Litauen
+Luxemburg*
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Marokko
+Mauretanien
+Mauritius
+Myanmar*
+Namibia
 Nicaragua
+Niederlande
 Niger
 Norwegen
 Oman
+Österreich*
 Pakistan
+Panama
 Paraguay
 Peru
+Philippinen
 Polen*
-St. Lucia
+Portugal
+
+18. Mai
+2004
+14. März
+2006 B
+1. März
+2006 B
+30. Mai
+2002
+11. Juni
+2002
+19. Dezember 2005
+10. Juni
+2002
+27. Mai
+2003 B
+13. Dezember 2005 B
+14. September 2004 B
+5. Juni
+2003 B
+16. Juli
+2003 B
+16. September 2004
+2. September 2003 B
+14. März
+2006 B
+21. November 2005 B
+27. Mai
+2004 B
+6. Mai
+2004
+25. November 2005 B
+12. April
+2005 B
+21. Juni
+2005 B
+31. März
+2004
+13. März
+2006
+4. Juli
+2002
+5. Mai
+2003 B
+2. März
+2006 B
+5. Mai
+2005
+14. Juli
+2006
+11. Februar
+2003 B
+27. März
+2003 B
+4. Dezember 2002 B
+7. Oktober
+2004
+22. November 2002 B
+18. November 2005
+27. Oktober
+2004
+3. August
+2004
+14. Juli
+2004 B
+4. November 2005
+2. September 2003 B
+13. März
+2006 B
+3. Januar
+2003
+5. Juni
+2003
+28. September 2006 B
+7. Februar
+2005 B
+7. November 2006
+
+29. Juni
+2004
+12. Juni
+2006
+30. Mai
+2006
+29. Juni
+2004
+29. Juni
+2004
+19. März
+2006
+29. Juni
+2004
+29. Juni
+2004
+13. März
+2006
+13. Dezember 2004
+29. Juni
+2004
+29. Juni
+2004
+15. Dezember 2004
+29. Juni
+2004
+12. Juni
+2006
+19. Februar
+2006
+29. Juni
+2004
+29. Juni
+2004
+23. Februar
+2006
+11. Juli
+2005
+19. September 2005
+29. Juni
+2004
+11. Juni
+2006
+29. Juni
+2004
+29. Juni
+2004
+31. Mai
+2006
+3. August
+2006
+12. Oktober
+2006
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+16. Februar
+2006
+29. Juni
+2004
+1. November 2004
+12. Oktober
+2004
+2. Februar
+2006
+29. Juni
+2004
+11. Juni
+2006
+29. Juni
+2004
+29. Juni
+2004
+27. Dezember 2006
+8. Mai
+2005
+5. Februar
+2007
+31
+
+0.910.6
+
+Landwirtschaft
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Rumänien
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
 Schweden*
 Schweiz
+Senegal
+Seychellen
 Sierra Leone
+Simbabwe
+Slowenien
 Spanien*
+St. Lucia
 Sudan
 Syrien
 Tansania
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien
+Türkei
 Uganda
 Ungarn
+Uruguay
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern
 
-22. November
-27. Oktober
-3. August
-14. Juli
-2. September
-3. Januar
-5. Juni
-7. Februar
+31. Mai
+2005 B
+13. März
+2006
+9. März
+2006 B
+7. April
+2006 B
+17. Oktober
+2005 B
+31. März
+2004
+22. November 2004
+25. Oktober
+2006
+30. Mai
+2006 B
+20. November 2002 B
+5. Juli
+2005
+11. Januar
+2006 B
+31. März
+2004
 16. Juli
-31. März
-22. November
-20. November
-31. März
+2003 B
 10. Juni
+2002
 26. August
+2003
 30. April
+2004 B
 27. Oktober
+2004 B
+14. März
+2006
 31. März
+2004 B
 8. Juni
+2004
+7. Juni
+2007
 25. März
+2003 B
 4. März
+2004 B
+1. März
+2006
+17. Mai
+2005
 16. Februar
+2004 B
 31. März
+2004
 4. August
-15. September
+2003
+15. September 2003
+
+29. August
+2005
+11. Juni
+2006
+7. Juni
+2006
+6. Juli
+2006
+15. Januar
+2006
+29. Juni
+2004
+20. Februar
+2005
+23. Januar
+2006
+28. August
+2006
+29. Juni
+2004
+3. Oktober
+2005
+11. April
+2006
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+25. Januar
+2005
+12. Juni
+2006
+29. Juni
+2004
+29. Juni
+2004
+5. September 2007
+29. Juni
+2004
+29. Juni
+2004
+30. Mai
+2006
+15. August
+2005
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
+29. Juni
+2004
 
 *
 
-In-Kraft-Treten
-
-2002 B
-2004
-2004
-2004 B
-2003 B
-2003
-2003
-2005 B
-2003 B
-2004
-2004
-2002 B
-2004
-2002
-2003
-2004 B
-2004 B
-2004 B
-2004
-2003 B
-2004 B
-2004 B
-2004
-2003
-2003
-
-29. Juni
-29. Juni
-1. November
-12. Oktober
-29. Juni
-29. Juni
-29. Juni
-8. Mai
-29. Juni
-29. Juni
-20. Februar
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-25. Januar
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-29. Juni
-
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+32
 
 Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
 Texte können auf der Internet-Seite der UNO-Organisation für Ernährung und
 Landwirtschaft http://www.fao.org/Legal/treaties/treaty-e.htm eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
-
-31
-
-0.910.6
-
-32
-
-Landwirtschaft
