@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2007-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070327/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070327-fr-pdf-a.pdf"
+version: "2007-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 27 mars 2007)
+(Etat le 24 décembre 2007)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -2425,7 +2425,7 @@ et en fournit un état final aux parties.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 5 mars 20076
+Champ d’application le 24 décembre 20076
 Etats parties
 
 Ratification
@@ -2444,6 +2444,7 @@ Autriche*
 Azerbaïdjan
 Bahamas
 Bahreïn*
+Bangladesh*
 Barbade
 Bélarus
 Belgique*
@@ -2464,13 +2465,12 @@ Macao
 Chypre
 Communauté européenne
 (CE/UE/CEE)*
+Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Côte d’Ivoire
-Danemarka
-Djibouti
-Dominique
-Egypte
+Corée (Sud)*
+Costa Rica
 
 4 septembre
 4 octobre
@@ -2485,6 +2485,7 @@ Egypte
 13 janvier
 3 octobre
 31 janvier
+12 mars
 7 juin
 3 février
 25 mai
@@ -2517,6 +2518,7 @@ Egypte
 2004 A
 2005
 2006
+2007
 2004 A
 2004 A
 2006
@@ -2549,6 +2551,7 @@ Egypte
 17 mai
 1er janvier
 1er mai
+10 juin
 5 septembre
 17 mai
 23 août
@@ -2581,6 +2584,7 @@ Egypte
 2004
 2006
 2006
+2007
 2004
 2004
 2006
@@ -2601,40 +2605,36 @@ Egypte
 2005
 
 16 novembre
+23 février
+12 février
 23 mars
 26 août
-20 janvier
-17 décembre
-11 mars
-8 août
-2 mai
+25 janvier
+6 février
 
 2004
+2007
+2007
 2005 A
 2002 A
-2004
-2003
-2004
-2003 A
-2003
+2007
+2007
 
 14 février
+24 mai
+13 mai
 21 juin
 17 mai
-17 mai
-17 mai
-9 juin
-17 mai
-17 mai
+25 avril
+7 mai
 
 2005
+2007
+2007
 2005
 2004
-2004
-2004
-2004
-2004
-2004
+2007
+2007
 
 6
 
@@ -2654,6 +2654,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Côte d’Ivoire
+Croatie
+Danemarka
+Djibouti
+Dominique
+Egypte
 Emirats arabes unis
 Equateur
 Erythrée
@@ -2662,10 +2668,12 @@ Ethiopie
 Fidji
 Finlande
 France
+Gabon
 Gambie
 Géorgie
 Ghana
 Grèce
+Guyana
 Honduras
 Iles Cook
 Iles Marshall
@@ -2673,10 +2681,12 @@ Iles Salomon
 Inde*
 Iran
 Islande
+Jamaïque
 Japon
 Jordanie
 Kenya
 Kiribati
+Kirghizistan
 Koweït
 Laos
 Lesotho
@@ -2689,17 +2699,13 @@ Lituanie
 Luxembourg
 Macédoine
 Madagascar
-Maldives
-Mali
-Maroc
-Maurice*
-Mauritanie
-Mexique
-Micronésie*
-Moldova*
-Monaco
-Mongolie
 
+20 janvier
+30 janvier
+17 décembre
+11 mars
+8 août
+2 mai
 11 juillet
 7 juin
 10 mars
@@ -2708,10 +2714,12 @@ Mongolie
 20 juin
 3 septembre
 17 février
+7 mai
 28 avril
 4 octobre
 30 mai
 3 mai
+12 septembre
 23 mai
 29 juin
 27 janvier
@@ -2719,10 +2727,12 @@ Mongolie
 13 janvier
 6 février
 29 mai
+1er juin
 30 août
 8 novembre
 24 septembre
 7 septembre
+12 décembre
 12 juin
 28 juin
 23 janvier
@@ -2735,19 +2745,15 @@ Mongolie
 7 février
 27 mai
 18 novembre
-17 octobre
-5 septembre
-15 juin
-13 juillet
-22 juillet
-10 février
-15 juillet
-7 avril
-20 octobre
-30 avril
 
 Entrée en vigueur
 
+2004
+2007
+2003
+2004
+2003 A
+2003
 2002
 2004
 2005 A
@@ -2756,10 +2762,12 @@ Entrée en vigueur
 2001
 2002
 2004
+2007
 2006
 2006
 2003
 2006
+2007 A
 2005
 2004 A
 2003 A
@@ -2767,10 +2775,12 @@ Entrée en vigueur
 2006
 2006
 2002
+2007
 2002 A
 2004
 2004
 2004
+2006
 2006
 2006
 2002
@@ -2783,17 +2793,13 @@ Entrée en vigueur
 2003
 2004
 2005
-2006 A
-2003
-2004
-2004
-2005
-2003
-2005
-2004
-2004
-2004
 
+17 mai
+30 avril
+17 mai
+9 juin
+17 mai
+17 mai
 17 mai
 5 septembre
 8 juin
@@ -2802,10 +2808,12 @@ Entrée en vigueur
 17 mai
 17 mai
 17 mai
+5 août
 27 juillet
 2 janvier
 17 mai
 1er août
+11 décembre
 21 août
 27 septembre
 17 mai
@@ -2813,10 +2821,12 @@ Entrée en vigueur
 13 avril
 7 mai
 17 mai
+30 août
 17 mai
 6 février
 23 décembre
 6 décembre
+12 mars
 10 septembre
 26 septembre
 17 mai
@@ -2829,62 +2839,52 @@ Entrée en vigueur
 17 mai
 25 août
 16 février
-15 janvier
-17 mai
-13 septembre
-11 octobre
-20 octobre
-17 mai
-13 octobre
-6 juillet
-18 janvier
-29 juillet
 
 2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2006
-2007
-2004
-2006
-2005
-2004
-2004
-2004
-2006
-2006
-2004
-2004
-2005
-2004
-2004
-2006
-2006
-2004
-2005
-2004
-2004
-2005
-2005
-2007
-2004
-2004
-2006
 2007
 2004
 2004
 2004
-2005
+2004
+2004
 2004
 2005
 2004
+2004
+2004
+2004
+2004
+2007
+2006
+2007
+2004
+2006
+2007
 2005
 2004
+2004
+2004
+2006
+2006
+2004
+2007
+2004
+2005
+2004
+2004
+2007
+2006
+2006
+2004
+2005
+2004
+2004
+2005
+2005
+2007
+2004
+2004
+2006
 47
 
 0.814.03
@@ -2896,10 +2896,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Maldives
+Mali
+Maroc
+Maurice*
+Mauritanie
+Mexique
+Micronésie*
+Moldova*
+Monaco
+Mongolie
 Mozambique
 Myanmar
 Namibie
 Nauru
+Népal
 Nicaragua
 Niger
 Nigéria
@@ -2911,11 +2922,12 @@ Ouganda
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
+Pays-Basc
 Pérou
 Philippines
 Portugal
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -2929,23 +2941,22 @@ Samoa
 Sénégal
 Sierra Leone
 Singapour
-Slovaquie*
-Slovénie*
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Syrie
-Tanzanie
-Tchad
-Thaïlande
-Togo
 
+17 octobre
+5 septembre
+15 juin
+13 juillet
+22 juillet
+10 février
+15 juillet
+7 avril
+20 octobre
+30 avril
 31 octobre
 19 avril
 24 juin
 9 mai
+6 mars
 1er décembre
 12 avril
 24 mai
@@ -2962,6 +2973,7 @@ Togo
 27 février
 15 juillet
 10 décembre
+4 mai
 6 août
 28 octobre
 17 janvier
@@ -2970,10 +2982,21 @@ Togo
 4 octobre
 21 mai
 
+2006 A
+2003
+2004
+2004
+2005
+2003
+2005
+2004
+2004
+2004
 2005
 2004 A
 2005 A
 2002
+2007
 2005
 2006
 2004
@@ -2990,6 +3013,7 @@ Togo
 2004
 2004
 2004 A
+2007
 2002
 2004
 2005
@@ -2998,10 +3022,21 @@ Togo
 2002 A
 2004 A
 
+15 janvier
+17 mai
+13 septembre
+11 octobre
+20 octobre
+17 mai
+13 octobre
+6 juillet
+18 janvier
+29 juillet
 29 janvier
 18 juillet
 22 septembre
 17 mai
+4 juin
 1er mars
 11 juillet
 22 août
@@ -3018,6 +3053,7 @@ Togo
 27 mai
 13 octobre
 10 mars
+2 août
 17 mai
 26 janvier
 17 avril
@@ -3026,11 +3062,22 @@ Togo
 17 mai
 19 août
 
-2006
+2007
+2004
+2004
+2004
+2005
+2004
+2005
 2004
 2005
 2004
 2006
+2004
+2005
+2004
+2007
+2006
 2006
 2004
 2005
@@ -3046,6 +3093,7 @@ Togo
 2004
 2004
 2005
+2007
 2004
 2005
 2005
@@ -3059,72 +3107,24 @@ Togo
 8 octobre
 26 septembre
 24 mai
-5 août
-4 mai
-29 août
-22 décembre
-8 mai
-30 juillet
-13 janvier
-5 août
-30 avril
-10 mars
-31 janvier
-22 juillet
 
 2005 A
 2002
 2003
 2003 A
 2005
-2002
-2004
-2006
-2005
-2002
-2003
-2006 A
-2005
-2004
-2004
-2005
-2004
 
 14 décembre
 17 mai
 17 mai
 17 mai
 22 août
-17 mai
-2 août
-27 novembre
-22 mars
-17 mai
-17 mai
-13 avril
-3 novembre
-29 juillet
-8 juin
-1er mai
-20 octobre
 
 2005
 2004
 2004
 2004
 2005
-2004
-2004
-2006
-2006
-2004
-2004
-2006
-2005
-2004
-2004
-2005
-2004
 
 48
 
@@ -3139,9 +3139,23 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Slovaquie*
+Slovénie*
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
 Trinité-et-Tobago
 Tunisie
 Tuvalu
+Ukraine
 Uruguay
 Vanuatu*
 Venezuela*
@@ -3149,9 +3163,23 @@ Vietnam
 Yémen
 Zambie
 
+5 août
+4 mai
+29 août
+22 décembre
+8 mai
+30 juillet
+13 janvier
+5 août
+8 février
+30 avril
+10 mars
+31 janvier
+22 juillet
 13 décembre
 17 juin
 19 janvier
+25 septembre
 9 février
 16 septembre
 19 avril
@@ -3163,12 +3191,27 @@ Zambie
 
 a
 b
+c
 
 Entrée en vigueur
 
+2002
+2004
+2006
+2005
+2002
+2003
+2006 A
+2005
+2007
+2004
+2004
+2005
+2004
 2002 A
 2004
 2004 A
+2007
 2004
 2005
 2005
@@ -3177,8 +3220,22 @@ Entrée en vigueur
 2006
 
 17 mai
+2 août
+27 novembre
+22 mars
+17 mai
+17 mai
+13 avril
+3 novembre
+9 mai
+29 juillet
+8 juin
+1er mai
+20 octobre
+17 mai
 15 septembre
 17 mai
+24 décembre
 17 mai
 15 décembre
 18 juillet
@@ -3188,7 +3245,21 @@ Entrée en vigueur
 
 2004
 2004
+2006
+2006
 2004
+2004
+2006
+2005
+2007
+2004
+2004
+2005
+2004
+2004
+2004
+2004
+2007
 2004
 2005
 2005
@@ -3203,6 +3274,7 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Exclusion territoriale à l’égard des îles Féroés et du Groenland.
 La Convention ne s’applique pas aux Tokélaou.
+Pour le Royaume en Europe.
 
 49
 
