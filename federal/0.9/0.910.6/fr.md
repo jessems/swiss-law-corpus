@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2005-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20050220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20050220-fr-pdf-a.pdf"
+version: "2007-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 20041
 Instrument de ratification déposé par la Suisse le 22 novembre 2004
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 19 avril 2005)
+(Etat le 5 novembre 2007)
 
 Préambule
 Les Parties contractantes,
@@ -60,12 +60,10 @@ RO 2005 1787
 Agriculture
 
 affirmant également que les droits reconnus par le présent Traité de conserver,
-utiliser, échanger et vendre des semences de ferme et d’autres matériels de
-multiplication et de participer à la prise de décisions concernant l’utilisation des
-ressources phytogénétiques pour l’alimentation et l’agriculture ainsi qu’au partage
-juste et équitable des avantages en découlant sont un élément fondamental de la
-concrétisation des droits des agriculteurs ainsi que de la promotion des droits des
-agriculteurs aux niveaux national et international;
+utiliser, échanger et vendre des semences de ferme et d’autres matériels de multiplication et de participer à la prise de décisions concernant l’utilisation des ressources
+phytogénétiques pour l’alimentation et l’agriculture ainsi qu’au partage juste et
+équitable des avantages en découlant sont un élément fondamental de la concrétisation des droits des agriculteurs ainsi que de la promotion des droits des agriculteurs
+aux niveaux national et international;
 reconnaissant que le présent Traité et les autres accords internationaux pertinents
 devraient être complémentaires en vue d’assurer une agriculture durable et la sécurité alimentaire;
 affirmant que rien dans le présent Traité ne doit être interprété comme entraînant, de
@@ -1561,18 +1559,29 @@ celle-ci décide si elle est ou non compétente.
 
 Agriculture
 
-Champ d’application le 21 mars 2005
+Champ d’application le 5 novembre 20078
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Algérie
 Allemagne*
+Angola
+Arabie Saoudite
+Arménie
+Australie
+Autriche*
 Bangladesh
+Bénin
 Bhoutan
+Brésil
 Bulgarie
+Burkina Faso
+Burundi
 Cambodge
+Cameroun
 Canada
 Chypre
 Communauté européenne
@@ -1580,9 +1589,11 @@ Communauté européenne
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Costa Rica
 Côte d’Ivoire
 Cuba
 Danemark*
+Djibouti
 Egypte
 El Salvador
 Emirats arabes unis
@@ -1592,58 +1603,86 @@ Espagne*
 Estonie
 Ethiopie
 Finlande*
-Ghana
-Grèce*
-Guinée
-Honduras
-Hongrie
-Inde
-Irlande*
-Italie*
-Jordanie
-Kenya
-Koweït
-Lettonie
-Liban
-Luxembourg*
-Malaisie
-Malawi
-Maurice
-Mauritanie
+France
+Gabon
 
+9 novembre
 13 décembre
 31 mars
+14 mars
+17 octobre
+20 mars
+12 décembre
+4 novembre
 14 novembre
+24 février
 2 septembre
+22 juin
 29 décembre
+5 décembre
+28 avril
 11 juin
+19 décembre
 10 juin
 15 septembre
 
+2006 A
 2002 A
 2004
-2003
-2003
-2004 A
-2002
-2002
-2003
-
-29 juin
-29 juin
-29 juin
-29 juin
-29 mars
-29 juin
-29 juin
-29 juin
-
-2004
-2004
-2004
-2004
+2006
+2005 A
+2007 A
 2005
+2005
+2003
+2006 A
+2003
+2006
+2004 A
+2006
+2006
+2002
+2005
+2002
+2003
+
+7 février
+29 juin
+29 juin
+12 juin
+15 janvier
+18 juin
+14 mars
+2 février
+29 juin
+25 mai
+29 juin
+20 septembre
+29 mars
+5 mars
+26 juillet
+29 juin
+19 mars
+29 juin
+29 juin
+
+2007
 2004
+2004
+2006
+2006
+2007
+2006
+2006
+2004
+2006
+2004
+2006
+2005
+2006
+2006
+2004
+2006
 2004
 2004
 
@@ -1651,9 +1690,11 @@ Mauritanie
 14 septembre
 5 juin
 16 juillet
+14 novembre
 25 juin
 16 septembre
 31 mars
+8 mai
 31 mars
 9 juillet
 16 février
@@ -1663,32 +1704,18 @@ Mauritanie
 31 mars
 18 juin
 31 mars
-28 octobre
-31 mars
-11 juin
-14 janvier
-4 mars
-10 juin
-31 mars
-18 mai
-30 mai
-27 mai
-2 septembre
-27 mai
-6 mai
-31 mars
-5 mai
-4 juillet
-27 mars
-11 février
+11 juillet
+13 novembre
 
 2004
 2004 A
 2003 A
 2003 A
+2006
 2003
 2004
 2004
+2006 A
 2004
 2003
 2004 A
@@ -1698,32 +1725,18 @@ Mauritanie
 2004 A
 2003
 2004
-2002
-2004
-2002
-2004 A
-2004 A
-2002
-2004
-2004
-2002
-2003 A
-2003 A
-2004 A
-2004
-2004
-2003 A
-2002
-2003 A
-2003 A
+2005
+2006
 
 29 juin
 13 décembre
 29 juin
 29 juin
+12 février
 29 juin
 15 décembre
 29 juin
+6 août
 29 juin
 29 juin
 29 juin
@@ -1733,29 +1746,18 @@ Mauritanie
 29 juin
 29 juin
 29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
-29 juin
+9 octobre
+11 février
 
 2004
 2004
 2004
 2004
+2007
+2004
+2004
+2004
+2006
 2004
 2004
 2004
@@ -1765,31 +1767,17 @@ Mauritanie
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2005
+2007
+
+8
 
 30
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.910.6
 
@@ -1800,151 +1788,412 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ghana
+Grèce*
+Guatemala
+Guinée
+Guinée-Bissau
+Honduras
+Hongrie
+Iles Cook
+Inde
+Indonésie
+Iran
+Irlande*
+Islande
+Italie*
+Jamaïque
+Jordanie
+Kenya
+Kiribati
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Lituanie
+Luxembourg*
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Maroc
+Maurice
+Mauritanie
 Myanmar*
 Namibie
 Nicaragua
 Niger
 Norvège
-Nouvelle-Zélande
-Iles Cook
 Oman
 Ouganda
 Pakistan
+Panama
 Paraguay
-Pérou
-Pologne*
-République centrafricaine
-République tchèque
-Royaume-Uni*
-Sainte-Lucie
-Sierra Leone
-Soudan
-Suède*
-Suisse
-Syrie
-Tanzanie
-Trinité-et-Tobago
-Tunisie
 
+28 octobre
+31 mars
+1er février
+11 juin
+1er février
+14 janvier
+4 mars
+2 décembre
+10 juin
+10 mars
+28 avril
+31 mars
+7 août
+18 mai
+14 mars
+30 mai
+27 mai
+13 décembre
+2 septembre
+14 mars
+21 novembre
+27 mai
+6 mai
+25 novembre
+12 avril
+21 juin
+31 mars
+13 mars
+5 mai
+4 juillet
+2 mars
+5 mai
+14 juillet
+27 mars
+11 février
 4 décembre
 7 octobre
 22 novembre
 27 octobre
 3 août
-
-2002 A
-2004
-2002 A
-2004
-2004
-
-29 juin
-29 juin
-29 juin
-29 juin
-1er novembre
-
-2004
-2004
-2004
-2004
-2004
-
-2 décembre
 14 juillet
 25 mars
 2 septembre
+13 mars
 3 janvier
-5 juin
-7 février
-4 août
-31 mars
-31 mars
-16 juillet
-20 novembre
-10 juin
-31 mars
-22 novembre
-26 août
-30 avril
-27 octobre
-8 juin
 
-2004 A
-2004 A
-2003 A
-2003 A
-2003
-2003
-2005 A
-2003
-2004 A
-2004
-2003 A
-2002 A
+Entrée en vigueur
+
 2002
 2004
+2006
+2002
+2006 A
+2004 A
+2004 A
+2004 A
+2002
+2006 A
+2006
 2004
+2007 A
+2004
+2006 A
+2002
+2003 A
+2005 A
+2003 A
+2006 A
+2005 A
+2004 A
+2004
+2005 A
+2005 A
+2005 A
+2004
+2006
+2003 A
+2002
+2006 A
+2005
+2006
+2003 A
+2003 A
+2002 A
+2004
+2002 A
+2004
+2004
+2004 A
+2003 A
+2003 A
+2006 A
 2003
-2004 A
-2004 A
-2004
 
+29 juin
+29 juin
+1er mai
+29 juin
+1er mai
+29 juin
+29 juin
 2 mars
+29 juin
+8 juin
+27 juillet
+29 juin
+5 novembre
+29 juin
+12 juin
+29 juin
+29 juin
+13 mars
+29 juin
+12 juin
+19 février
+29 juin
+29 juin
+23 février
+11 juillet
+19 septembre
+29 juin
+11 juin
+29 juin
+29 juin
+31 mai
+3 août
 12 octobre
 29 juin
 29 juin
 29 juin
 29 juin
+29 juin
+29 juin
+1er novembre
+12 octobre
+29 juin
+29 juin
+11 juin
+29 juin
+
+2004
+2004
+2006
+2004
+2006
+2004
+2004
+2005
+2004
+2006
+2006
+2004
+2007
+2004
+2006
+2004
+2004
+2006
+2004
+2006
+2006
+2004
+2004
+2006
+2005
+2005
+2004
+2006
+2004
+2004
+2006
+2006
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2006
+2004
+31
+
+0.910.6
+
+Agriculture
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Pays-Bas
+Pérou
+Philippines
+Pologne*
+Portugal
+République centrafricaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
+Slovénie
+Soudan
+Suède*
+Suisse
+Syrie
+Tanzanie
+Tchad
+Trinité-et-Tobago
+Tunisie
+Turquie
+Uruguay
+Venezuela
+Yémen
+Zambie
+Zimbabwe
+
+18 novembre
+5 juin
+28 septembre
+7 février
+7 novembre
+4 août
+31 mars
+31 mai
+31 mars
+16 juillet
+9 mars
+7 avril
+25 octobre
+30 mai
+20 novembre
+11 janvier
+10 juin
+31 mars
+22 novembre
+26 août
+30 avril
+14 mars
+27 octobre
+8 juin
+7 juin
+1er mars
+17 mai
+1er mars
+13 mars
+5 juillet
+
+*
+
+32
+
+Entrée en vigueur
+
+2005
+2003
+2006 A
+2005 A
+2006
+2003
+2004 A
+2005 A
+2004
+2003 A
+2006 A
+2006 A
+2006
+2006 A
+2002 A
+2006 A
+2002
+2004
+2004
+2003
+2004 A
+2006
+2004 A
+2004
+2007
+2006
+2005
+2006 A
+2006
+2005
+
+16 février
+29 juin
+27 décembre
 8 mai
+5 février
 29 juin
 29 juin
+29 août
 29 juin
 29 juin
+7 juin
+6 juillet
+23 janvier
+28 août
 29 juin
+11 avril
 29 juin
 29 juin
 20 février
 29 juin
 29 juin
+12 juin
 25 janvier
 29 juin
+5 septembre
+30 mai
+15 août
+30 mai
+11 juin
+3 octobre
 
+2006
+2004
+2006
 2005
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
+2007
 2004
 2004
 2005
 2004
+2004
+2006
+2006
+2006
+2006
+2004
+2006
+2004
+2004
+2005
+2004
+2004
+2006
+2005
+2004
+2007
+2006
+2005
+2006
+2006
+2005
 
-*
-
-Entrée en vigueur
-
-Déclarations.
+Déclarations
 Les déclarations ne sont pas publiées au RO.
 Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de
 l’Organisation des Nations Unies pour l’Alimentation et l’Agriculture:
 http://www.fao.org/Legal/treaties/treaty-e.htm, ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-31
-
-0.910.6
-
-32
-
-Agriculture
