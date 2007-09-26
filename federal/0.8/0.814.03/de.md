@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2007-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070327/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070327-de-pdf-a.pdf"
+version: "2007-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 27. März 2007)
+(Stand am 24. Dezember 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -2501,7 +2501,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 POP-Konvention
 
-Geltungsbereich am 5. März 20077
+Geltungsbereich am 24. Dezember 20077
 Vertragsstaaten
 
 Ratifikation
@@ -2521,6 +2521,7 @@ Aserbaidschan
 Australien*
 Bahamas
 Bahrain*
+Bangladesch*
 Barbados
 Belarus
 Belgien*
@@ -2536,19 +2537,18 @@ China*
 Hongkong
 Macau
 Cook-Inseln
+Costa Rica
 Côte d’Ivoire
 Dänemarka
 Deutschland
 Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 Eritrea
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Fidschi
-Finnland
-Frankreich
-Gambia
 
 2. Mai
 2003
@@ -2571,6 +2571,8 @@ Gambia
 2005
 31. Januar
 2006
+12. März
+2007
 7. Juni
 2004 B
 3. Februar
@@ -2599,6 +2601,8 @@ Gambia
 2004
 29. Juni
 2004 B
+6. Februar
+2007
 20. Januar
 2004
 17. Dezember 2003
@@ -2606,6 +2610,8 @@ Gambia
 2002
 8. August
 2003 B
+4. Mai
+2007
 11. März
 2004
 7. Juni
@@ -2636,6 +2642,8 @@ Gambia
 2006
 1. Mai
 2006
+10. Juni
+2007
 5. September 2004
 17. Mai
 2004
@@ -2660,6 +2668,8 @@ Gambia
 11. November 2004
 11. November 2004
 27. September 2004
+7. Mai
+2007
 17. Mai
 2004
 17. Mai
@@ -2668,6 +2678,8 @@ Gambia
 2004
 17. Mai
 2004
+2. August
+2007
 9. Juni
 2004
 5. September 2004
@@ -2677,25 +2689,14 @@ Gambia
 16. November 2004
 20. Juni
 2001
-3. September 2002
-17. Februar
-2004
-28. April
-2006
 
 14. Februar
 17. Mai
-17. Mai
-17. Mai
-27. Juli
 
 7
 
 2005
 2004
-2004
-2004
-2006
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
@@ -2713,13 +2714,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Finnland
+Frankreich
+Gabun
+Gambia
 Georgien
 Ghana
 Griechenland
+Guyana
 Honduras
 Indien*
 Iran
 Island
+Jamaika
 Japan
 Jemen
 Jordanien
@@ -2728,9 +2735,14 @@ Kanada*
 Kap Verde
 Katar
 Kenia
+Kirgisistan
 Kiribati
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
+Korea (Süd-)*
+Kroatien
 Kuwait
 Laos
 Lesotho
@@ -2747,24 +2759,21 @@ Mali
 Marokko
 Marshallinseln
 Mauretanien
-Mauritius*
-Mazedonien
-Mexiko
-Mikronesien*
-Moldau*
-Monaco
-Mongolei
-Mosambik
-Myanmar
-Namibia
-Nauru
 
+3. September 2002
+17. Februar
+2004
+7. Mai
+2007
+28. April
+2006
 4. Oktober
 2006
 30. Mai
 2003
 3. Mai
 2006
+12. September 2007 B
 23. Mai
 2005
 13. Januar
@@ -2773,6 +2782,8 @@ Nauru
 2006
 29. Mai
 2002
+1. Juni
+2007
 30. August
 2002 B
 9. Januar
@@ -2786,11 +2797,20 @@ Nauru
 2006 B
 10. Dezember 2004 B
 24. September 2004
+12. Dezember 2006
 7. September 2004
+23. Februar
+2007
+12. Februar
+2007
 23. März
 2005 B
 26. August
 2002 B
+25. Januar
+2007
+30. Januar
+2007
 12. Juni
 2006
 28. Juni
@@ -2819,35 +2839,22 @@ Nauru
 2003 B
 22. Juli
 2005
-13. Juli
-2004
-27. Mai
-2004
-10. Februar
-2003
-15. Juli
-2005
-7. April
-2004
-20. Oktober
-2004
-30. April
-2004
-31. Oktober
-2005
-19. April
-2004 B
-24. Juni
-2005 B
-9. Mai
-2002
 
+17. Mai
+2004
+17. Mai
+2004
+5. August
+2007
+27. Juli
+2006
 2. Januar
 2007
 17. Mai
 2004
 1. August
 2006
+11. Dezember 2007
 21. August
 2005
 13. April
@@ -2856,6 +2863,8 @@ Nauru
 2006
 17. Mai
 2004
+30. August
+2007
 17. Mai
 2004
 17. Mai
@@ -2870,11 +2879,21 @@ Nauru
 10. März
 2005
 23. Dezember 2004
+12. März
+2007
 6. Dezember 2004
+24. Mai
+2007
+13. Mai
+2007
 21. Juni
 2005
 17. Mai
 2004
+25. April
+2007
+30. April
+2007
 10. September 2006
 26. September 2006
 17. Mai
@@ -2903,27 +2922,6 @@ Nauru
 2004
 20. Oktober
 2005
-11. Oktober
-2004
-25. August
-2004
-17. Mai
-2004
-13. Oktober
-2005
-6. Juli
-2004
-18. Januar
-2005
-29. Juli
-2004
-29. Januar
-2006
-18. Juli
-2004
-22. September 2005
-17. Mai
-2004
 
 52
 
@@ -2938,9 +2936,21 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauritius*
+Mazedonien
+Mexiko
+Mikronesien*
+Moldau*
+Monaco
+Mongolei
+Mosambik
+Myanmar
+Namibia
+Nauru
+Nepal
 Neuseelandb
 Nicaragua
-Niederlande
+Niederlandec
 Niger
 Nigeria
 Niue
@@ -2971,19 +2981,31 @@ Sri Lanka
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Swasiland
-Syrien
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Tuvalu
 
+13. Juli
+2004
+27. Mai
+2004
+10. Februar
+2003
+15. Juli
+2005
+7. April
+2004
+20. Oktober
+2004
+30. April
+2004
+31. Oktober
+2005
+19. April
+2004 B
+24. Juni
+2005 B
+9. Mai
+2002
+6. März
+2007
 24. September 2004
 1. Dezember 2005
 28. Januar
@@ -3043,29 +3065,30 @@ Tuvalu
 4. Oktober
 2002 B
 15. September 2005 B
-4. September 2002
-29. August
-2006
-13. Januar
-2006 B
-5. August
-2005
-30. April
-2004
-31. Januar
-2005
-22. Juli
-2004
-13. Dezember 2002 B
-10. März
-2004
-6. August
-2002
-17. Juni
-2004
-19. Januar
-2004 B
 
+11. Oktober
+2004
+25. August
+2004
+17. Mai
+2004
+13. Oktober
+2005
+6. Juli
+2004
+18. Januar
+2005
+29. Juli
+2004
+29. Januar
+2006
+18. Juli
+2004
+22. September 2005
+17. Mai
+2004
+4. Juni
+2007
 23. Dezember 2004
 1. März
 2006
@@ -3128,12 +3151,91 @@ Tuvalu
 17. Mai
 2004
 14. Dezember 2005
+53
+
+0.814.03
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Südafrika
+Sudan
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Tuvalu
+Uganda
+Ukraine
+Uruguay
+Vanuatu*
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+4. September 2002
+29. August
+2006
+13. Januar
+2006 B
+5. August
+2005
+8. Februar
+2007
+30. April
+2004
+31. Januar
+2005
+22. Juli
+2004
+13. Dezember 2002 B
+10. März
+2004
+6. August
+2002
+17. Juni
+2004
+19. Januar
+2004 B
+20. Juli
+2004 B
+25. September 2007
+9. Februar
+2004
+16. September 2005
+19. April
+2005
+11. Juli
+2002
+17. Januar
+2005
+22. Juli
+2002
+7. März
+2005 B
+
 17. Mai
 2004
 27. November 2006
 13. April
 2006
 3. November 2005
+9. Mai
+2007
 29. Juli
 2004
 1. Mai
@@ -3149,46 +3251,9 @@ Tuvalu
 15. September 2004
 17. Mai
 2004
-53
-
-0.814.03
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Uganda
-Uruguay
-Vanuatu*
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vietnam
-Zypern
-
-20. Juli
-2004 B
-9. Februar
-2004
-16. September 2005
-19. April
-2005
-11. Juli
-2002
-17. Januar
-2005
-22. Juli
-2002
-7. März
-2005 B
-
 18. Oktober
 2004
+24. Dezember 2007
 17. Mai
 2004
 15. Dezember 2005
@@ -3207,13 +3272,15 @@ Zypern
 
 a
 b
+c
 
 54
 
 Vorbehalte und Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden
 Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
 Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.
