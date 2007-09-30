@@ -4,8 +4,8 @@ sr: "172.056.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/369"
 title: "Ordinanza del DATEC del 18 luglio 2002 sull'esenzione dall'assoggettamento al diritto sugli acquisti pubblici"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20070101-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.111
 
-del 18 luglio 2002 (Stato 5 dicembre 2006)
+del 18 luglio 2002 (Stato 1° ottobre 2007)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
@@ -98,25 +98,26 @@ Nuovo testo giusta il n. I dell’O del DATEC del 20 nov. 2006, in vigore dal 1�
 Esenzione dall’assoggettamento al diritto sugli acquisti pubblici
 
 172.056.111
-Allegato
+Allegato5
+(art. 4)
 
 Settori e settori parziali esentati
+1.
+
 Telecomunicazioni sul territorio della Confederazione Svizzera:
-–
+a. settore parziale della comunicazione su rete fissa
+b. settore parziale della comunicazione su rete mobile
+c. settore parziale dell’accesso a Internet
+d. settore parziale della trasmissione dei dati
 
-settore parziale della comunicazione su rete fissa
+2.
 
-–
+Traffico ferroviario sul territorio della Confederazione Svizzera:
+a. settore parziale del trasporto merci su binari a scartamento normale
 
-settore parziale della comunicazione su rete mobile
+5
 
-–
-
-settore parziale dell’accesso a internet
-
-–
-
-settore parziale della trasmissione dei dati
+Nuovo testo giusta il n. I dell'O del DATEC del 25 set. 2007 (RU 2007 4519).
 
 3
 
