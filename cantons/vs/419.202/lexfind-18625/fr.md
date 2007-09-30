@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.202"
 title: "Reglement über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS)"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/93709/fr"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/93715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18625"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Règlement
 fixant le traitement du personnel de la Haute école
 spécialisée santé-social Valais (HEVs2)
 du 4 décembre 2002
+______________________________________________________________
 
 Le Conseil d’Etat du canton du Valais
 vu l'article 27 de la loi créant la Haute école spécialisée santé-social Valais
@@ -90,6 +91,27 @@ Le cumul des traitements est interdit. Demeure réservé le versement
 d’honoraires fixé par le comité directeur pour les activités supplémentaires
 demandées ou approuvées par la direction et accomplies en dehors du cahier
 des charges et du temps normal de travail.
+Art. 7bis2 Frais de déplacement
+1
+Les membres de la direction, les responsables adjoints et le corps professoral, (art. 4 al. 1 et 2 du règlement sur le statut du personnel) dont l'ensemble
+des sites de la HEVs2 constitue le lieu de travail habituel, ne sont pas indemnisés pour leurs déplacements entre les sites de l'école.
+2
+Les déplacements du personnel mentionné à l'alinéa précédent hors de son
+lieu habituel de travail sont indemnisés conformément aux dispositions du
+règlement sur les indemnités de déplacements du 9 septembre 1987.
+3
+Les déplacements entre les sites de la HEVs2 des membres du corps intermédiaire (art. 4 al. 3 du règlement sur le statut) ainsi que les déplacements des
+
+419.202
+-3membres du personnel technique et administratif (art. 4 al. 4 du règlement sur
+le statut) appelés — en règle générale occasionnellement — à se déplacer sur
+un site autre que celui de leur lieu habituel de travail (site précis), sont indemnisés conformément aux dispositions du règlement sur les indemnités de déplacement.
+4
+Les frais de déplacement pour un perfectionnement professionnel sont remboursés, toutes catégories de personnel confondues, selon le billet 2e classe
+CFF.
+5
+La direction veille à ce que les déplacements soient réduits au minimum. Elle
+est responsable de l'organisation des déplacements du personnel et de l'exactitude des frais portés en compte.
 Art. 8
 Réduction d’activité
 1
@@ -102,9 +124,7 @@ Cette réduction entraîne une réduction correspondante du traitement.
 3
 La HEVs2 prend à sa charge au moins le versement des cotisations de prévoyance professionnelle de l’employeur afférentes à la part d’activité réduite,
 et permettant de maintenir le traitement assuré à son niveau antérieur.
-
-419.202
--3Art. 9
+Art. 9
 Indemnité en capital
 1
 Les ordonnances du Conseil d’Etat concernant le versement d’une indemnité
@@ -113,20 +133,25 @@ applicables au personnel de la HEVs2. L’indemnité est à charge de la HEVs2.
 2
 Le montant de cette indemnité ne pourra dépasser celui du traitement annuel
 assuré.
-Art. 10
-Jours chômés
-1
-Le comité directeur peut accorder au personnel jusqu’à trois jours chômés
-supplémentaires.
-2
-Cette mesure peut être assortie d’incidences salariales.
+Art. 103
+Congés supplémentaires
+L’enseignant âgé de 57 ans révolus et n’ayant pas atteint l’âge de la retraite
+LPP avant le début de l’année scolaire bénéficie de trois jours de congé supplémentaires sans préjudice pour son traitement, pour autant qu’il soit affilié à
+la Caisse de prévoyance du personnel de l’Etat du Valais, qu’il ait exercé sa
+profession pendant 20 ans au minimum dans les écoles publiques du canton ou
+dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les cinq dernières années.
+Les dispositions d’application de cette mesure, en particulier son introduction
+par étape, sont de la compétence du Département de l’éducation, de la culture
+et du sport.
 
 Section 2: Traitement du personnel de la HEVs2
 Art. 11
 Plan de classement
 1
 Le traitement annuel du personnel de la HEVs2 est fixé comme suit:
-Libellé
+
+419.202
+-4Libellé
 Min. 100 %
 Max. 145 %
 Professeur HES
@@ -167,9 +192,7 @@ Les parts d’expérience professionnelle du personnel enseignant déterminant
 le calcul du salaire initial sont fixées par le comité directeur en référence aux
 principes des ordonnances concernant le traitement du personnel enseignant
 des écoles primaires, du cycle d’orientation, des écoles secondaires du
-
-419.202
--4deuxième degré, de l’enseignement professionnel et des écoles de formation
+deuxième degré, de l’enseignement professionnel et des écoles de formation
 professionnelle supérieure ainsi qu’aux directives du DECS du 11 octobre
 2000.
 11
@@ -186,7 +209,10 @@ Art. 13
 Calcul des traitements
 1
 Les professeurs HES et les chargés de cours sont rémunérés proportionnellement à leur taux d’activité dans leurs diverses fonctions.
-2
+
+419.202
+-52
+
 Les traitements fixés à l’article 11 correspondent au temps de travail annuel
 fixé dans le règlement sur le statut du personnel de la HEVs2.
 
@@ -215,9 +241,7 @@ Entrée en vigueur – Durée
 Le présent règlement est publié au Bulletin officiel pour entrée en vigueur au
 1e octobre 2002. Il est valable jusqu'à la fin de la phase de transition nécessaire à l'intégration des domaines santé-social au sein de la HEVs et n'entraîne
 pas de situations acquises.
-
-419.202
--5Ainsi adopté en Conseil d’Etat à Sion, le 4 décembre 2002.
+Ainsi adopté en Conseil d’Etat à Sion, le 4 décembre 2002.
 Le président du Conseil d’Etat: Thomas Burgener
 Le chancelier d’Etat: Henri v. Roten
 Intitulé et modification
@@ -231,10 +255,18 @@ R fixant le traitement du personnel de la HEVs2
 du 4 décembre 2002
 1
 modification du 28 septembre 2004: n.t.: art. 17
+2
+modification du 27 juin 2007: n.: art. 7bis
+3
+modification du 30 avril 2008: n.t.: art. 10
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 2002, 181
-BO No. 41/2004
+RO/VS 2004, 316
+RO/VS 2007, 388
+BO No 28/2008
 
 1.10.2002
 1.10.2004
+1.10.2007
+1.9.2008
