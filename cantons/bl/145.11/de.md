@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Justiz-, Polizei- und Militärdirektion"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/12516/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/12518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 Ergänzung vom 13. August 1991 (GS 30.639), in Kraft seit 1. Januar 1992.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
 c.4
 
@@ -116,7 +116,7 @@ Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
 Krisenstabes,
 Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
 
-2
+1
 
 3
 7.
@@ -128,7 +128,7 @@ Die Direktion umfasst folgende Dienststellen:
 a. Generalsekretariat,
 b. Amt für Migration,
 c. Amt für Militär und Bevölkerungsschutz,
-d. Arbeitserziehungsanstalt Arxhof,
+d.2 Massnahmezentrum für junge Erwachsene Arxhof
 e. Bezirksschreibereien (6),
 f. Jugendanwaltschaft,
 g. Motorfahrzeugkontrolle,
@@ -140,107 +140,122 @@ k. Staatsanwaltschaft.
 
 2
 
-Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeordnet.2
+Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeordnet.3
 3
-Die Kommunikation, umfassend auch die Interventionsstelle gegen häusliche
-Gewalt, untersteht unmittelbar der Direktionsvorsteherin oder dem Direktionsvorsteher. Die §§ 3-5a gelten sinngemäss.3
+...4
+§ 2a5
+Bereiche
+1
+Die Dienststellen sind folgenden Bereichen zugeordnet:
+a. Bereich Generalsekretariat: umfassend das Generalsekretariat und die
+Motorfahrzeugprüfstation beider Basel,
+b. Bereich Polizei: umfassend die Polizei Basel-Landschaft,
+c. Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär
+und Bevölkerungsschutz und die Motorfahrzeugkontrolle
+d. Bereich Sicherheit 2: umfassend die Jugendanwaltschaft, das Massnahmenzentrum für junge Erwachsene Arxhof und die Staatsanwaltschaft,
+e. Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei
+Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg.
+2
+
+1
+2
+3
+4
+5
+
+Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
+
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Fassung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+Fassung vom 13. Dezember 1988 (GS 29.794), in Kraft seit 1. Januar 1989.
+Aufgehoben am 23. Oktober 2007 (GS 36.329), rückwirkend ab 1. Oktober 2007.
+Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+
+80 - 1.1.2008
 
 145.11
 
+§ 31
+Direktionsvorsteherin oder Direktionsvorsteher
+Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Pflichtenhefte
+für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung.
+2
+Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
+
+§ 3a2
+Bereichsleiterinnen und Bereichsleiter
+1
+Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher, fachlicher, finanzieller und personeller Hinsicht.
+2
+Die Bereichsleiterinnen und Bereichsleiter sind zugleich Dienststellenleiterinnen
+und Dienststellenleiter.
+§ 3b3
+Geschäftsleitung
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher bildet zusammen mit den
+Bereichsleiterinnen und Bereichsleitern die Geschäftsleitung der Direktion.
+2
+Die Geschäftsleitung steht unter dem Vorsitz der Direktionsvorsteherin oder des
+Direktionsvorstehers.
+3
+Die Geschäftsleitung berät und unterstützt die Direktionsvorsteherin oder den
+Direktionsvorsteher bei der Erfüllung ihrer bzw. seiner Aufgaben, insbesondere
+bei Geschäften des Regierungsrats und der Direktion von strategisch politischer
+Bedeutung.
+§4
+Befugnisse der Dienststellen
+Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach der
+Gesetzgebung und den Vorschriften dieser Verordnung (§ 8 Verwaltungsorganisationsgesetz).
+2
 Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet
 sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der
 Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind,
 erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
-§ 51
+
+1
+
+§ 54
 Dienststellenleiterinnen und Dienststellenleiter
+1
 Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Verfügungen im Namen der Dienststelle.
 2
 Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren,
-unter Vorbehalt von § 4 Absatz 2 zweiter Satz
+1
+2
 3
+4
+
+Fassung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+
+145.11
+
+5
+
+unter Vorbehalt von § 4 Absatz 2 zweiter Satz
 Sie oder er erlässt die Pflichtenhefte für die Abteilungs- und Ressortleiterinnen
 und -leiter.
 4
 Die Delegation der Unterschriftenberechtigung und die Pflichtenhefte bedürfen
 der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers.
-1
 
-§ 5a2
+145.11
+
+6
+junge Erwachsene Arxhof.
+
+3
+
+§ 5a1
 Direktionskonferenz
-1
 Zur Koordination der Aufgaben der Direktion und zum Informationsaustausch
 finden unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers
 Direktionskonferenzen statt.
 2
 An den Direktionskonferenzen nehmen die Dienststellenleiterinnen und Dienststellenleiter teil. Die Direktionsvorsteherin oder der Direktionsvorsteher kann
 weitere Personen einladen.
-
-§ 34
-
-Befugnisse der Direktionsvorsteherin oder des
-Direktionsvorstehers
-1
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann:
-a. Pflichtenhefte für die Dienststellenleiterinnen und Dienststellenleiter erlassen,
-b. die Stellvertretung der Dienststellenleiterinnen und Dienststellenleiter ordnen,
-c. den Aufgabenkreis der Dienststellen umschreiben.
-2
-Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/r überweist den Dienststellen die in ihren Geschäftsbereich fallenden
-Aufgaben.
-
-§4
-Befugnisse der Dienststellen
-1
-Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach der
-Gesetzgebung und den Vorschriften dieser Verordnung (§ 8 Verwaltungsorganisationsgesetz).
-1
-2
-3
-4
-
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 13. Dezember 1988 (GS 29.794), in Kraft seit 1. Januar 1989.
-Ergänzung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-
-79 - 1.9.2007
-
-B.
-
-Organisation und Befugnisse der Dienststellen
-
-§ 63
-Generalsekretariat
-Die Organisation, Aufgaben und Befugnisse des Generalsekretariats richten sich
-nach der Dienstordnung des Generalsekretariats der Justiz-, Polizei- und Militärdirektion4 .
-§§ 7–95
-§ 10 6
-Amt für Militär und Bevölkerungsschutz
-Die Organisation, Aufgaben und Befugnisse des Amts für Militär und Bevölkerungsschutz richten sich nach der Dienstordnung des Amts für Militär und Bevöl1
-2
-3
-4
-5
-6
-
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-SGS 145.12
-Aufgehoben am 7. Januar 1986 (GS 29.188), mit Wirkung ab 1. Januar 1986.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-
-145.11
-
-5
-kerungsschutz.
-
-§ 11
-Arbeitserziehungsanstalt Arxhof
-Die Arbeitserziehungsanstalt Arxhof ist zuständig für den Vollzug von Massnahmen gemäss Artikeln 100bis, 93bis Absatz 2 und 95 Absatz 3 des Schweizerischen Strafgesetzbuches.
-2
-Für die Organisation der Arbeitserziehungsanstalt Arxhof gilt die Verordnung
-des Landrates vom 3. Dezember 1973 1 über die Arbeitserziehungsanstalt Arxhof.
 
 1
 
@@ -254,9 +269,49 @@ b. Grundbuchführung,
 c. Verschreibungsprotokoll für Viehverpfändungen,
 d. Eigentumsvorbehaltsregister,
 e. Betreibungs- und Konkurswesen,
-f.2 Erbschaftswesen,
-g.3 Öffentliche Grundstücksversteigerungen.
+f.1 Erbschaftswesen,
+g.2 Öffentliche Grundstücksversteigerungen.
 2
+
+B.
+
+Organisation und Befugnisse der Dienststellen
+
+§ 62
+Generalsekretariat
+Die Organisation, Aufgaben und Befugnisse des Generalsekretariats richten sich
+nach der Dienstordnung des Generalsekretariats der Justiz-, Polizei- und Militärdirektion3 .
+§§ 7–94
+§ 10 5
+Amt für Militär und Bevölkerungsschutz
+Die Organisation, Aufgaben und Befugnisse des Amts für Militär und Bevölkerungsschutz richten sich nach der Dienstordnung des Amts für Militär und Bevölkerungsschutz.
+§ 116
+Massnahmezentrum für junge Erwachsene Arxhof
+Das Massnahmezentrum für junge Erwachsene Arxhof ist zuständig für den
+Vollzug von Massnahmen gemäss Artikeln 100 bis , 93 bis Absatz 2 und 95 Absatz
+3 des Schweizerischen Strafgesetzbuches.
+2
+Für die Organisation des Massnahmezentrums für junge Erwachsene Arxhof gilt
+die Verordnung des Landrats vom 1. Juni 1993 7 über das Massnahmezentrum für
+1
+
+1
+2
+3
+4
+5
+6
+7
+
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+SGS 145.12
+Aufgehoben am 7. Januar 1986 (GS 29.188), mit Wirkung ab 1. Januar 1986.
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Fassung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+GS 31.246, SGS 266.11
+
+80 - 1.1.2008
 
 Sie umfassen folgende Abteilungen:
 a. Grundbuchamt,
@@ -266,8 +321,76 @@ d. Konkursamt.
 3
 
 Die Bezirksschreiberei Liestal führt das Schiffsregister.
+Der Bezirksschreiberei Arlesheim sind überdies zugeordnet:
+a. die Zivilrechtsabteilung 1, bestehend aus den Ressorts:
+1. Adoptionen und Namensänderungen
+2. Bürgerrechtswesen
+3. Kantonales Vormundschaftsamt und Amtsvormundschaften
+4. Zivilstandswesen, einschliesslich Zivilstandsämter
+5. Fachstelle für Integrationsfragen
+b. die Zivilrechtsabteilung 2, bestehend aus den Ressorts:
+1. Handelsregisteramt
+2. Amt für Stiftungen und berufliche Vorsorge, einschliesslich Konsumkreditbewilligungen
 
-§ 134
+4 3
+
+§ 12a4
+
+Selbständige Aufgabenerledigung durch Zivilrechtsabteilungen
+1 und 2
+Der Bezirksschreiberei Arlesheim werden die folgenden Aufgaben der Justiz-,
+Polizei- und Militärdirektion zur selbständigen Erledigung übertragen:
+
+1
+2
+3
+4
+
+Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Ergänzung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
+Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+Ergänzung vom 23. Oktober 2007 (GS 36.329), rückwirkend in Kraft seit 1. Oktober 2007.
+
+145.11
+
+7
+
+145.11
+
+8
+
+a. Im Bereich Zivilrechtsabteilung 1
+1. Bewilligungen von Adoptionen
+2. Auskunftsersuchen von Adoptivkindern
+3. Verfügungen im Bereich des Pflegekinderwesens
+4. Bewilligungen von Namensänderungen
+5. Zustimmung zur Übertragung von Vormundschaften, Beistandschaften
+und Beiratschaften sowie von Mandaten im Rahmen von Kindesschutzmassnahmen an Amtsvormünder und Amtsvormundinnen gemäss Gesetz vom 17. Oktober 2002 1 betreffend die Amtsvormundschaften
+6. Zustimmung zur Übertragung von Beistandschaften und Prozessvertretungen an Rechtsanwältinnen und Rechtsanwälte in Verfahren auf
+Feststellung des Kindesverhältnisses zum Vater und auf Anfechtung der
+Vaterschaftsvermutung gemäss Gesetz vom 17. Oktober 2002 2 betreffend die Amtsvormundschaften
+7. Von Amtes wegen zu erhebende Klagen auf Ungültigerklärung der Ehe
+und der eingetragenen Partnerschaft
+8. Verfügungen und Entscheide im Bereich des Zivilstandswesens gemäss
+Dekret vom 12. März 1998 3 über das Zivilstandswesen
+9. Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts
+gemäss Bürgerrechtsgesetz vom 21. Januar 1993 4
+b. Im Bereich Zivilrechtsabteilung 2
+1. Verfügungen betreffend die Aufsicht über Stiftungen und Einrichtungen
+der beruflichen Vorsorge
+2. Verfügungen betreffend Erteilung und Entzug von Bewilligungen zur
+gewerbsmässigen Kreditvergabe oder Kreditvermittlung
+3. Verfügungen betreffend die Führung des Handelsregisters
+
+§ 14 1
+Jugendanwaltschaft
+1
+Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
+2
+Sie besteht aus der Jugendanwältin oder dem Jugendanwalt, der Stellvertreterin
+oder dem Stellvertreter, den Untersuchungsbeamtinnen und Untersuchungsbeamten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat.
+
+§ 135
 Amt für Migration
 1
 Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt.
@@ -277,29 +400,24 @@ a. Bewilligte Aufenthalte,
 b. Asylbereich / Ungeregelte Aufenthalte,
 c. Zentrale Dienste.
 
+§ 187
+Rechtsdienst des Regierungsrates
+Die Organisation, Aufgaben und Befugnisse des Rechtsdienstes des Regierungsrates richten sich nach der Dienstordnung des Rechtsdienstes des Regierungsrates 8 .
+
 1
 2
 3
 4
+5
 
-SGS 266.1, GS 25.314
+GS 34.853, SGS 214
+GS 34.853, SGS 214
+GS 33.140, SGS 211.1A
+GS 31.262, SGS 110
 Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Ergänzung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
-Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
-145.11
-
-6
-
-§ 14 1
-Jugendanwaltschaft
-1
-Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
-2
-Sie besteht aus der Jugendanwältin oder dem Jugendanwalt, der Stellvertreterin
-oder dem Stellvertreter, den Untersuchungsbeamtinnen und Untersuchungsbeamten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat.
 § 15 2
 Polizei Basel-Landschaft
 Die Organisation, Aufgaben und Befugnisse der Polizei Basel-Landschaft richten
@@ -322,9 +440,6 @@ g. Fahrzeuge.
 
 1
 
-§ 187
-Rechtsdienst des Regierungsrates
-Die Organisation, Aufgaben und Befugnisse des Rechtsdienstes des Regierungsrates richten sich nach der Dienstordnung des Rechtsdienstes des Regierungsrates 8 .
 § 19 9
 Staatsanwaltschaft
 1
@@ -351,7 +466,7 @@ Fassung vom 17. Dezember 2002 (GS 34.760), in Kraft seit 1. Januar 2003.
 
 145.11
 
-7
+9
 
 Gesetzgebung über die Strafrechtspflege.
 Die Staatsanwaltschaft besteht aus der Ersten Staatsanwältin oder dem Ersten
@@ -370,8 +485,7 @@ Schlussbestimmungen
 Änderungen bisherigen Rechts
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 1978 2 wird wie folgt geändert:
-...3
+vom 19. September 1978 2 wird wie folgt geändert: ...3
 2
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
 10. Dezember 1974 4 wird wie folgt geändert: ...5
@@ -391,4 +505,4 @@ GS 28.717, SGS
 SGS 145.31, GS 25.671
 GS 28.717
 
-79 - 1.9.2007
+80 - 1.1.2008
