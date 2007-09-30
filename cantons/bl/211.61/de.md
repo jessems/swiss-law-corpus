@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Verordnung über das EDV-Grundbuch"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/10798/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/10799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ Vom Bund genehmigt am 3. September 1998.
 Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
 Einen Online-Zugriff auf alle Daten des Grundbuchs ihres Gemeindebanns
 haben die Notarinnen und Notare der Gemeinden.
@@ -174,6 +174,17 @@ Fernmeldediensten,
 6
 7
 
+...7
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Aufgehoben am 27. September 2005 (GS 35.667), mit Wirkung ab 1. Oktober 2005.
+Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
+
+80 - 1.1.2008
+
 211.61
 
 4
@@ -189,8 +200,7 @@ Bewilligung und Modalitäten des Online-Datenbezugs
 1
 Die Suche erfolgt grundstücksbezogen und personenbezogen.
 2
-Das Inspektorat der Bezirksschreibereien bewilligt den Online-Zugriff auf die
-Daten des Grundbuchs. Die Bewilligungsdauer beträgt ein Jahr.
+Der Bereich Zivilrecht bewilligt den Online-Zugriff auf die Daten des Grundbuchs. Die Bewilligungsdauer beträgt ein Jahr.3
 3
 Mit der Bewilligung des Online-Zugriffs werden Benutzerkonten vergeben.
 Diese müssen auf natürliche Personen lauten und dürfen nur von diesen genutzt
@@ -211,10 +221,8 @@ sie liefern dem Inspektorat der Bezirksschreibereien oder der vom ihm
 beauftragten Fachstelle die erforderlichen Auskünfte und Unterlagen.
 5
 
-Das Inspektorat der Bezirksschreibereien überprüft, ob der Online-Datenbezug
-bestimmungsgemäss erfolgt ist. Es kann dafür zulasten der Benutzerkreise
-externe Fachleute beiziehen. Bei Missbrauch kann der Online-Zugriff entzogen
-werden.
+Der Bereich Zivilrecht überprüft, ob der Online-Datenbezug bestimmungsgemäss erfolgt ist. Er kann hiefür zulasten der Benutzerkreise externe Fachleute
+beiziehen. Bei Missbrauch kann der Online-Zugriff entzogen werden.4
 6
 Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel dar. Für die Richtigkeit dieser Daten wird jede Gewährleistung
 ausgeschlossen. Rechtswirkung haben nur die von den Grundbuchämtern
@@ -222,28 +230,20 @@ ausgestellten beglaubigten Grundbuchauszüge.
 §7
 Rechtwirksamkeit von Grundbucheintragungen
 Der Grundbuchverwalter kann die Berechtigung zur Erklärung der Rechtswirksamkeit von Grundbucheintragungen an geeignete Personen übertragen.
-
-...7
-Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
-Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
-Fassung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-Aufgehoben am 27. September 2005 (GS 35.667), mit Wirkung ab 1. Oktober 2005.
-Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
-Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
-Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
-
-79 - 1.9.2007
-
 §8
 Handänderungsanzeigen
 Handänderungsanzeigen dürfen elektronisch erstellt und übermittelt werden.
-§ 93
+§ 95
 1
 2
 3
+4
+5
 
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Ergänzung vom 27. September 2005 (GS 35.667), in Kraft seit 1. Oktober 2005.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
 Aufgehoben am 12. Dezember 2006 (GS 36.98), mit Wirkung ab 1. Juli 2007.
 
 211.61
@@ -255,14 +255,19 @@ Einsicht in raumbezogene Daten des GIS
 Die Benutzerkreise gemäss §§ 6 und 6a dieser Verordnung haben zugleich
 Einsicht in die raumbezogenen Daten der Informationsdienste des Geografischen
 Informationssystems.
-§ 10
-Inspektorat der Bezirksschreibereien
-Das Inspektorat der Bezirksschreibereien ist zuständig für:
-a. die Meldung von wesentlichen Änderungen des Systems zur Führung des
-EDV-Grundbuchs an das Eidgenössische Amt für Grundbuch- und Bodenrecht,
-b. den Erlass von ergänzenden Weisungen betreffend Führung des EDVGrundbuches.
-§ 10a 2
+§ 102
+Zuständigkeiten
+Der Bereich Zivilrecht ist zuständig für die Meldung von wesentlichen Änderungen des Systems zur Führung des EDV-Grundbuchs an das Eidgenössische Amt
+für Grundbuch- und Bodenrecht.
+2
+Das Inspektorat der Bezirksschreibereien ist zuständig für den Erlass von
+ergänzenden Weisungen betreffend Führung des EDV-Grundbuchs.
+
+1
+
+§ 10a 3
 Gebühren
+1
 Der Online-Zugriff für die Benutzerkreise gemäss § 6a Absätze 1 und 1 bis ist
 kostenpflichtig.
 2
@@ -272,28 +277,27 @@ Routinekontrolle der Zugriffe ohne Beizug Dritter),
 b. die effektiven Auslagen für den Beizug externer Fachleute gemäss § 6b
 Absatz 5, sofern auf Grund der Resultate der Routinekontrolle konkrete
 Hinweise auf einen missbräuchlichen Datenbezug vorliegen.
-
-1
-
 3
 
 Angebrochene Jahresperioden werden anteilmässig in Rechnung gestellt.
 
 § 11
 Inkrafttreten
-Die Verordnung bedarf der Genehmigung des Bundes 3 .
+Die Verordnung bedarf der Genehmigung des Bundes 4 .
 2
-Der Regierungsrat beschliesst das Inkrafttreten4 .
+Der Regierungsrat beschliesst das Inkrafttreten5 .
 1
 
 1
 2
 3
 4
+5
 
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
+Fassung vom 23. Oktober 2007 (GS 36.328), rückwirkendin Kraft seit 1. Oktober 2007.
 Ergänzung vom 12. Dezember 2006 (GS 36.98), in Kraft seit 1. Juli 2007.
 Vom Bund genehmigt am 3. September 1998.
 Vom Regierungsrat am 22. September 1998 auf den 1. Oktober 1998 in Kraft gesetzt.
 
-79 - 1.9.2007
+80 - 1.1.2008
