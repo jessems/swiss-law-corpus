@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/581"
 title: "Ordinanza del 26 settembre 2003 sui servizi d'informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (Ordinanza sui servizi d'informazione del DDPS, OSINF)"
 short: "OSINF"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/581/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-581-20040101-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/581/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-581-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui servizi d’informazione del Dipartimento federale
 della difesa, della protezione della popolazione
 e dello sport
 (Ordinanza sui servizi d’informazione del DDPS, OSINF)
-del 26 settembre 2003 (Stato 18 novembre 2003)
+del 26 settembre 2003 (Stato 1° ottobre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19951,
@@ -25,7 +25,8 @@ Art. 1
 
 Servizi d’informazione del DDPS
 
-I servizi d’informazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) sono:
+I servizi d’informazione del Dipartimento federale della difesa, della protezione
+della popolazione e dello sport (DDPS) sono:
 a.
 
 il Servizio informazioni strategico (SIS);
@@ -45,26 +46,29 @@ Servizio informazioni strategico
 1 Il SIS assicura in permanenza il servizio informazioni concernente l’estero.
 2 In stretta collaborazione con altri organi federali, raccoglie, all’attenzione della
 
-direzione politica e militare, le informazioni concernenti l’estero rilevanti per la sicurezza della Confederazione, le valuta e le diffonde.
-3 La Giunta del Consiglio federale in materia di sicurezza assegna al SIS la sua mis-
+direzione politica e militare, le informazioni concernenti l’estero rilevanti per la
+sicurezza della Confederazione, le valuta e le diffonde.
+3 Ogni cinque anni, il Consiglio federale assegna al SIS la sua missione fondamen-
 
-sione fondamentale.
+tale.2
 Art. 3
 
 Servizio informazioni militare
 
 1 Il SIM assicura il servizio informazioni concernente l’esercito. Esso pianifica e
 
-dirige la rete informativa integrata militare in occasione di tutti gli impieghi
-dell’esercito in Svizzera e all’estero.
+dirige la rete informativa integrata militare in occasione di tutti gli impieghi dell’esercito in Svizzera e all’estero.
 2 Le attività del SIM sono svolte nell’ambito della rete informativa integrata e in
 
 stretta collaborazione con organi della Confederazione e dei Cantoni, all’attenzione
-della condotta dell’esercito, della truppa nonché delle autorità e degli organi di comando nazionali, cantonali ed eventualmente multinazionali responsabili.
-
+della condotta dell’esercito, della truppa nonché delle autorità e degli organi di
+comando nazionali, cantonali ed eventualmente multinazionali responsabili.
 RU 2003 4001
 1
 RS 510.10
+2
+Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
+(RU 2007 4307).
 
 1
 
@@ -87,7 +91,8 @@ Collaborazione tra i servizi d’informazione
 
 1 I servizi d’informazione del DDPS e del Dipartimento federale di giustizia e poli-
 
-zia concordano una regolamentazione della collaborazione che è sottoposta per approvazione ai capi dei Dipartimenti.
+zia concordano una regolamentazione della collaborazione che è sottoposta per
+approvazione ai capi dei Dipartimenti.
 2 I servizi d’informazione del DDPS concordano una regolamentazione della colla-
 
 borazione che è sottoposta per approvazione al capo del DDPS.
@@ -104,17 +109,15 @@ Art. 7
 
 Collaborazione con i servizi d’informazione esteri
 
-1 L’avvio
+1 L’avvio di contatti regolari con i servizi d’informazione esteri necessita del con-
 
-di contatti regolari con i servizi d’informazione esteri necessita del
-consenso del Consiglio federale.
+senso del Consiglio federale.
 2 Il SIS è responsabile di tutte le relazioni tra gli organi amministrativi del DDPS e i
 
 servizi d’informazione esteri. Esso coordina i contatti.
 3 Il SIS assicura i collegamenti necessari con i servizi d’informazione esteri. Esso
 
-può scambiare informazioni, sempreché ciò sia necessario nell’interesse della
-Confederazione e sia imposto dalla legge o da un trattato internazionale.
+può scambiare informazioni, sempreché ciò sia necessario nell’interesse della Confederazione e sia imposto dalla legge o da un trattato internazionale.
 4 Nel quadro di operazioni multinazionali, gli organi informativi della truppa colla-
 
 borano sul posto con i loro partner internazionali conformemente alle istruzioni tecniche del SIM.
@@ -160,8 +163,7 @@ Trattamento dei dati personali
 i profili della personalità:
 a.
 
-per proteggere i suoi collaboratori, nonché siti, infrastrutture e fonti da
-attività che minacciano la sicurezza o dalle attività dei servizi segreti;
+per proteggere i suoi collaboratori, nonché siti, infrastrutture e fonti da attività che minacciano la sicurezza o dalle attività dei servizi segreti;
 
 b.
 
@@ -190,8 +192,8 @@ compiti.
 3 Le collezioni di dati tenute dai servizi d’informazione non sono menzionate nel
 
 registro delle collezioni di dati secondo l’articolo 11 della legge federale del
-19 giugno 19922 sulla protezione dei dati, nella misura in cui la raccolta di informazioni ne risulterebbe compromessa. I servizi d’informazione informano in generale
-su queste collezioni l’Incaricato federale della protezione dei dati.
+19 giugno 19923 sulla protezione dei dati, nella misura in cui la raccolta di informazioni ne risulterebbe compromessa. I servizi d’informazione informano in generale
+su queste collezioni l’Incaricato federale della protezione dei dati e della trasparenza4.
 4 I servizi d’informazione del DDPS e gli organi civili della Confederazione e dei
 
 Cantoni possono, occasionalmente, scambiarsi dati personali, o eventualmente renderli noti ad autorità e organi di comando multinazionali, nella misura in cui ciò è
@@ -202,10 +204,12 @@ Protezione e sicurezza
 
 Per assicurare la protezione di persone, informazioni, fonti e opere nel loro ambito
 d’attività, i servizi d’informazione possono prendere misure di protezione e di sicurezza particolari.
-
-2
+3
+4
 
 RS 235.1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 3
 
@@ -226,16 +230,18 @@ particolarmente degne di protezione, quali le persone che trasmettono informazio
 sensibili, vanno protette integralmente per quanto riguarda l’identità, l’ubicazione,
 l’infrastruttura, gli accessi e le missioni.
 3 Oltre alle fonti, vanno protette la natura e l’intensità dei rapporti con quest’ultime, i
-mezzi di collegamento impiegati, i metodi, i mezzi e i risultati della raccolta di informazioni, nonché le persone di contatto.
+mezzi di collegamento impiegati, i metodi, i mezzi e i risultati della raccolta di
+informazioni, nonché le persone di contatto.
 
 Art. 12
 
 Archiviazione
 
-1 I servizi d’informazione del DDPS sono soggetti alla legislazione in materia di ar-
+1 I servizi d’informazione del DDPS sono soggetti alla legislazione in materia di
 
-chiviazione. I documenti non più necessari sono offerti all’Archivio federale. I documenti considerati senza valore archivistico dall’Archivio federale possono essere
-distrutti.
+archiviazione. I documenti non più necessari sono offerti all’Archivio federale. I
+documenti considerati senza valore archivistico dall’Archivio federale possono
+essere distrutti.
 2 I documenti classificati provenienti da contatti diretti con servizi esteri e dalla raccolta operativa non sono offerti, ma sono conservati internamente d’intesa con
 l’Archivio federale.
 
@@ -249,10 +255,10 @@ Art. 14
 
 Disposizioni finali
 
-1 L’ordinanza del 4 dicembre 20003 sul servizio informazioni è abrogata.
+1 L’ordinanza del 4 dicembre 20005 sul servizio informazioni è abrogata.
 2 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-3
+5
 
 4
 
