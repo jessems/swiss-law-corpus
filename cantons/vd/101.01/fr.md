@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2007-06-12"
-source: "https://www.lexfind.ch/tolv/92438/fr"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/92439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
@@ -2077,14 +2077,14 @@ sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
 
 Le mandat des juges et des juges suppléants du Tribunal cantonal et du Tribunal administratif est prolongé
 jusqu'au 31 décembre 2007.
-Art. 179
-
-Dispositions transitoires particulières
+Dispositions transitoires particulières 2
 1) ad art. 52, al. 5
 1
 Les articles 6bis et 6ter de la Constitution du 1er mars 1885 protégeant les sites de Lavaux et de la Venoge demeurent en
 vigueur tant qu'ils n'ont pas été convertis en normes légales en application de l'article 52, alinéa 5 de la présente
 Constitution.
+Art. 179
+
 2) ad art. 64, al. 1
 2
 
@@ -2095,6 +2095,11 @@ Constitution.
 
 La législation d'application du titre VI Communes et districts devra être adoptée dans les deux ans dès l'entrée en vigueur
 de la présente Constitution.
+3bis
+
+La législation d’application requise par l’article 129 Cst-VD doit être édictée au plus tard à l’échéance du délai prévu
+par l’article 130 de la loi du 17 juin 2005 sur le Tribunal fédéral pour l’adaptation des dispositions cantonales en matière
+civile et pénale.
 4) ad art. 151, al. 2
 4
 
@@ -2124,17 +2129,17 @@ de l'Eglise catholique dans les communes d'Echallens, Assens, Bottens, Bioley-Or
 Poliez-Pittet, Saint-Barthélemy, Villars-le-Terroir et Malapalud, de même que les droits et coutumes établis en faveur des
 catholiques dans les communes précitées, continuent d'être garantis, conformément à ce que prévoyaient les articles 13,
 alinéa 5 et 14 de la Constitution du 1er mars 1885, tant qu'ils ne sont pas modifiés par la loi.
+
+101.01
+
+Constitution
+
 9) ad art. 81 Constitution du 1er mars 1885
 9
 
 Les droits coutumiers des bourgeoisies, fondées sur l'article 81 de la Constitution du 1er mars 1885, sont réservés, sous
 l'arbitrage du Conseil d'Etat. Les personnes concernées par l'abrogation de cet article sont informées par publication
 officielle.
-
-101.01
-
-Constitution
-
 Art. 180
 Initiatives et référendums
 1
@@ -2192,9 +2197,9 @@ modif. en bloc le 27.11.2005
 
 (RA/FAO )
 
-(RA/FAO )
-
 ev le 27.11.2005
+
+(RA/FAO )
 
 Trois modiﬁcations ont étés adoptées le 27.11.2005 et entrent en vigueur le 27.11.2005MODIFICATIONS 1 :EMPL : 26.04.2005 am 9335-1er débat : 03.05.2005 pm-2ème débat : 10.05.2005 am 17.05.2005 am-FAO : Adoption 31.05.2005 /
 Vigueur 02.12.2005-Le décret du 17.05.2005 ordonnant la convocation des assemblées de commune à l'eﬀet de se prononcer sur
@@ -2225,55 +2230,33 @@ Art.
 Alinéa(s)
 1 ch.3bis
 
-101.01-03
-lien vers version 3
-
-Art.
-178
-
-Alinéa(s)
-4
-
 Introduction
 Introduction
 Modification
 Introduction
 
-le 12.06.2007
+modif. en bloc le 21.10.2007
 
 Introduction
 
-modif. en bloc le 12.06.2007
-
-Modification
-
 lien vers article
 lien vers article
 lien vers article
 lien vers article
 
-historique article
-historique article
-historique article
-historique article
-
-(RA/FAO )
+(RA/FAO 26.10.2007)
 lien vers texte FAO
 
 lien vers article
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-(RA/FAO )
-
+historique article
+historique article
+historique article
 historique article
 
-ev le 01.01.2008
+ev le 21.10.2007
 
-(RA/FAO 21.08.2007)
+(RA/FAO 26.10.2007)
 lien vers texte FAO
 
 historique article
