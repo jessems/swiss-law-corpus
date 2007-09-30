@@ -4,8 +4,8 @@ sr: "172.222.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/454"
 title: "Ordinanza del 29 agosto 2001 concernente le organizzazioni affiliate alla Cassa pensioni della Confederazione PUBLICA (Ordinanza sulle organizzazioni affiliate)"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20011001-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Ordinanza
 concernente le organizzazioni affiliate
 alla Cassa pensioni della Confederazione PUBLICA
 (Ordinanza sulle organizzazioni affiliate)
-del 29 agosto 2001 (Stato 18 dicembre 2001)
+del 29 agosto 2001 (Stato 1° ottobre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 23 giugno 20001 sulla Cassa pensioni della
 Confederazione (legge sulla CPC),
 ordina:
-
 Art. 1
 
 Campo d’applicazione
@@ -28,9 +27,10 @@ Campo d’applicazione
 1 La Cassa pensioni della Confederazione PUBLICA (PUBLICA) può concludere
 
 contratti d’affiliazione con organizzazioni particolarmente vicine alla Confederazione.
-2 Sono considerate particolarmente vicine alla Confederazione in particolare le or-
+2 Sono
 
-ganizzazioni:
+considerate particolarmente vicine alla Confederazione in particolare le
+organizzazioni:
 a.
 
 che sono state fondate o cofondate dalla Confederazione;
@@ -74,7 +74,6 @@ RS 172.222.0
 1
 
 172.222.011
-
 Art. 4
 
 Personale federale
@@ -100,9 +99,10 @@ c.
 se partecipa a eventuali agevolazioni d’interesse su prestiti ipotecari.
 
 3 Nel contratto d’affiliazione sono stabiliti i piani assicurativi prescelti.
-4 Simultaneamente all’entrata in vigore del contratto di affiliazione, le risorse necessarie a coprire gli obblighi passano, come da contratto di assunzione degli obblighi,
-dall’istituto di previdenza a PUBLICA.
+4 Simultaneamente all’entrata in vigore del contratto di affiliazione, le risorse neces-
 
+sarie a coprire gli obblighi passano, come da contratto di assunzione degli obblighi,
+dall’istituto di previdenza a PUBLICA.
 Art. 5
 
 Obbligo d’informare
@@ -116,10 +116,19 @@ Scioglimento del contratto d’affiliazione
 
 1 Il contratto d’affiliazione può essere disdetto da ognuna delle parti per la fine di un
 
-anno civile con un preavviso di dodici mesi.
+mese con preavviso di tre mesi.2
 2 Se lo scioglimento è deciso da PUBLICA, per essere giuridicamente vincolante la
-disdetta necessita dell’autorizzazione del Consiglio federale.
 
+disdetta necessita dell’autorizzazione del Consiglio federale.
+3 Al più tardi tre mesi prima dell’entrata in vigore della legge del 20 dicembre 20063
+
+sulla Cassa pensioni della Confederazione (legge su PUBLICA) PUBLICA disdice i
+contratti di affiliazione esistenti con effetto alla data d’entrata in vigore della legge
+su PUBLICA.4
+4 Se, dopo la disdetta secondo il capoverso 3, la data prevista per l’entrata in vigore
+
+della legge su PUBLICA è differita, il contratto d’affiliazione è prorogato immutato
+sino all’entrata in vigore della legge su PUBLICA.5
 Art. 7
 
 Rappresentanza nella Commissione della Cassa di PUBLICA
@@ -128,25 +137,39 @@ Rappresentanza nella Commissione della Cassa di PUBLICA
 
 delegare nell’organo paritetico di PUBLICA un rappresentante dei datori di lavoro e
 uno dei dipendenti.
-2 Le persone attive assicurate hanno il diritto di partecipare all’elezione del rappresentante degli assicurati nella Commissione della Cassa di PUBLICA.
-3 L’ordinanza sulla Commissione della Cassa pensioni della Confederazione
-PUBLICA disciplina i particolari.
 
+2
+3
+4
+5
+
+2
+
+Nuovo testo giusta il n. I dell'O del 5 set. 2007 (RU 2007 4381).
+RS 172.222.1
+Introdotto dal n. I dell'O del 5 set. 2007 (RU 2007 4381).
+Introdotto dal n. I dell'O del 5 set. 2007 (RU 2007 4381).
+
+Organizzazioni affiliate alla PUBLICA
+
+172.222.011
+
+2 Le persone attive assicurate hanno il diritto di partecipare all’elezione del rappre-
+
+sentante degli assicurati nella Commissione della Cassa di PUBLICA.
+3 L’ordinanza
+
+sulla Commissione della Cassa pensioni della Confederazione
+PUBLICA disciplina i particolari.
 Art. 8
 
 Cassa di previdenza
 
 1 Ogni organizzazione affiliata istituisce una propria cassa di previdenza.
 2 Su loro richiesta, PUBLICA può istituire una cassa di previdenza comune per più
+
 organizzazioni affiliate, sempreché tra esse esista un legame economico sufficiente.
-
-2
-
-Organizzazioni affiliate alla PUBLICA
-
 Art. 9
-
-172.222.011
 
 Spese amministrative
 
@@ -167,9 +190,9 @@ momento del passaggio. Conformemente all’articolo 26 capoverso 1 della legge
 sulla CPC, la Confederazione assume la parte del disavanzo dovuta esclusivamente
 all’introduzione della legge sul libero passaggio.
 2 L’organizzazione estingue il suo debito entro otto anni dal passaggio dall’attuale
+
 Cassa pensioni della Confederazione a PUBLICA, al più tardi tuttavia al momento
 dello scioglimento del contratto d’affiliazione.
-
 Art. 11
 
 Assunzione del disavanzo da parte della Confederazione
@@ -199,20 +222,19 @@ Disposizioni transitorie
 1 Le organizzazioni affiliate all’attuale Cassa pensioni della Confederazione hanno
 
 diritto di affiliarsi a PUBLICA indipendentemente dal fatto che adempiano le condizioni della presente ordinanza.
-2 PUBLICA riprende, immutato, l’effettivo di beneficiari di rendita delle organizza-
+3
 
-zioni uscenti rimasto presso l’attuale Cassa pensioni della Confederazione e di organizzazioni che sono passate dall’attuale Cassa pensioni della Confederazione a
+172.222.011
+
+Personale federale
+
+2 PUBLICA riprende, immutato, l’effettivo di beneficiari di rendita delle organizzazioni uscenti rimasto presso l’attuale Cassa pensioni della Confederazione e di organizzazioni che sono passate dall’attuale Cassa pensioni della Confederazione a
 PUBLICA.
+
 Art. 13
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2001.
 
-3
-
-172.222.011
-
 4
-
-Personale federale

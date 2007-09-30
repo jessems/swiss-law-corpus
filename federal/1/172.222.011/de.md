@@ -4,8 +4,8 @@ sr: "172.222.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/454"
 title: "Verordnung vom 29. August 2001 über die der Pensionskasse des Bundes PUBLICA angeschlossenen Organisationen (Verordnung angeschlossene Organisationen)"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20011001-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Verordnung
 über die der Pensionskasse des Bundes PUBLICA
 angeschlossenen Organisationen
 (Verordnung angeschlossene Organisationen)
-vom 29. August 2001 (Stand am 18. Dezember 2001)
+vom 29. August 2001 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 23. Juni 20001 über die
 Pensionskasse des Bundes (PKB-Gesetz),
 verordnet:
-
 Art. 1
 
 Geltungsbereich
@@ -51,9 +50,9 @@ Art. 2
 
 Zu versichernde Personen
 
-1 Bei einem Anschluss an PUBLICA ist der Arbeitgeber verpflichtet, alle seine an-
+1 Bei einem Anschluss an PUBLICA ist der Arbeitgeber verpflichtet, alle seine
 
-gestellten Personen bei PUBLICA zu versichern.
+angestellten Personen bei PUBLICA zu versichern.
 2 PUBLICA kann in begründeten Ausnahmefällen im Anschlussvertrag bestimmte
 
 Einzelpersonen oder Personenkategorien des Arbeitgebers von der Versicherung bei
@@ -76,7 +75,6 @@ SR 172.222.0
 1
 
 172.222.011
-
 Art. 4
 
 Bundespersonal
@@ -102,33 +100,64 @@ c.
 sie sich an möglichen Zinsvergünstigungen für Hypothekardarlehen beteiligt.
 
 3 Im Anschlussvertrag werden die gewählten Versicherungspläne festgehalten.
-4 Mit dem Inkrafttreten des Anschlussvertrages sind die für die Abdeckung der Ver-
+4 Mit dem Inkrafttreten des Anschlussvertrages sind die für die Abdeckung der
 
-pflichtungen benötigten Mittel gemäss Übernahmevertrag von der bisherigen Vorsorgeeinrichtung an PUBLICA zu übertragen.
+Verpflichtungen benötigten Mittel gemäss Übernahmevertrag von der bisherigen
+Vorsorgeeinrichtung an PUBLICA zu übertragen.
 Art. 5
 
 Informationspflichten
 
-Die angeschlossene Organisation hat ihre angestellten Personen sowie ihre Rentnerinnen und Rentner unverzüglich, richtig und vollständig über die Rechte und
-Pflichten aus dem Anschlussvertrag zu informieren.
+Die angeschlossene Organisation hat ihre angestellten Personen sowie ihre Rentnerinnen und Rentner unverzüglich, richtig und vollständig über die Rechte und Pflichten aus dem Anschlussvertrag zu informieren.
 Art. 6
 
 Auflösung des Anschlussvertrages
 
-1 Der Anschlussvertrag kann von jeder Partei mit einer Kündigungsfrist von zwölf
+1 Der
 
-Monaten auf Ende eines Kalenderjahres aufgelöst werden.
+Anschlussvertrag kann von jeder Partei mit einer Kündigungsfrist von
+drei Monaten auf Ende eines Monats aufgelöst werden.2
+
 2 Erfolgt die Auflösung durch PUBLICA, so bedarf die Kündigung zur Rechtsver-
 
 bindlichkeit der Genehmigung des Bundesrates.
+3 PUBLICA kündigt spätestens drei Monate vor Inkrafttreten des Bundesgesetzes
+
+vom 20. Dezember 20063 über die Pensionskasse des Bundes (PUBLICA-Gesetz)
+die bestehenden Anschlussverträge auf den Zeitpunkt des Inkrafttretens des
+PUBLICA-Gesetzes.4
+4 Verschiebt sich nach erfolgter Kündigung nach Absatz 3 der Zeitpunkt des Inkraft-
+
+tretens des PUBLICA-Gesetzes, so gilt der Anschlussvertrag bis zum Inkrafttreten
+des PUBLICA-Gesetzes unverändert weiter.5
+
+2
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 5. Sept. 2007 (AS 2007 4381).
+SR 172.222.1
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4381).
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4381).
+
+Der PUBLICA angeschlossene Organisationen
+
 Art. 7
+
+172.222.011
 
 Vertretung in der Kassenkommission von PUBLICA
 
 1 Die angeschlossenen Organisationen bilden zusammen einen Wahlkreis und haben
 
-Anspruch, im paritätischen Organ von PUBLICA je mit einem Arbeitgeber- und einem Versichertenvertreter Einsitz zu nehmen.
-2 Die aktiven versicherten Personen haben das Recht, an der Wahl des Versichertenvertreters in die Kassenkommission von PUBLICA teilzunehmen.
+Anspruch, im paritätischen Organ von PUBLICA je mit einem Arbeitgeber- und
+einem Versichertenvertreter Einsitz zu nehmen.
+2 Die aktiven versicherten Personen haben das Recht, an der Wahl des Versicherten-
+
+vertreters in die Kassenkommission von PUBLICA teilzunehmen.
 3 Einzelheiten regelt die Verordnung über die Kassenkommission der Pensionskasse
 
 des Bundes PUBLICA.
@@ -141,20 +170,13 @@ Vorsorgewerk
 
 gemeinschaftliches Vorsorgewerk bilden, sofern zwischen diesen Organisationen ein
 genügender wirtschaftlicher Zusammenhang besteht.
-
-2
-
-Der PUBLICA angeschlossene Organisationen
-
 Art. 9
-
-172.222.011
 
 Verwaltungskosten
 
-1 Die Verwaltungskosten der einzelnen Vorsorgewerke werden den betreffenden an-
+1 Die Verwaltungskosten der einzelnen Vorsorgewerke werden den betreffenden
 
-geschlossenen Organisationen belastet.
+angeschlossenen Organisationen belastet.
 2 Einzelheiten regeln die Statuten der Pensionskasse des Bundes PUBLICA.
 
 Art. 10
@@ -190,26 +212,31 @@ der Bund an deren Fortbestand ein Interesse hat.
 
 2 Der Bundesrat entscheidet auf Antrag des Eidgenössischen Finanzdepartements.
 
+3
+
+172.222.011
 Art. 12
+
+Bundespersonal
 
 Übergangsbestimmungen
 
-1 Die der bisherigen Pensionskasse des Bundes angeschlossenen Organisationen ha-
+1 Die
 
-ben Anspruch auf einen Anschluss an PUBLICA, unabhängig davon, ob sie die Voraussetzungen nach Artikel 1 erfüllen.
-2 Der Rentnerbestand von ausgetretenen Organisationen, der bei der bisherigen Pen-
+der bisherigen Pensionskasse des Bundes angeschlossenen Organisationen
+haben Anspruch auf einen Anschluss an PUBLICA, unabhängig davon, ob sie die
+Voraussetzungen nach Artikel 1 erfüllen.
 
-sionskasse des Bundes verblieben ist, und von Organisationen, die von der bisherigen Pensionskasse des Bundes zu PUBLICA übertreten, wird von PUBLICA unverändert übernommen.
+2 Der
+
+Rentnerbestand von ausgetretenen Organisationen, der bei der bisherigen
+Pensionskasse des Bundes verblieben ist, und von Organisationen, die von der
+bisherigen Pensionskasse des Bundes zu PUBLICA übertreten, wird von PUBLICA
+unverändert übernommen.
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2001 in Kraft.
 
-3
-
-172.222.011
-
 4
-
-Bundespersonal

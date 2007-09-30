@@ -4,8 +4,8 @@ sr: "172.222.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/454"
 title: "Ordonnance du 29 août 2001 sur le régime des organisations affiliées à la Caisse fédérale de pensions PUBLICA (Ordonnance sur les organisations affiliées)"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20011001-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/454/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-454-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sur le régime des organisations affiliées
 172.222.011
 
 (Ordonnance sur les organisations affiliées)
-du 29 août 2001 (Etat le 18 décembre 2001)
+du 29 août 2001 (Etat le 1er octobre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions
 (loi sur la CFP)1,
 arrête:
-
 Art. 1
 
 Champ d’application
@@ -39,9 +38,8 @@ co-fondatrice;
 
 b.
 
-les organisations dans lesquelles la Confédération a une participation
-financière, que ce soit une participation au capital ou une contribution aux
-frais d’exploitation;
+les organisations dans lesquelles la Confédération a une participation financière, que ce soit une participation au capital ou une contribution aux frais
+d’exploitation;
 
 c.
 
@@ -50,8 +48,7 @@ la Confédération;
 
 d.
 
-les organisations qui défendent les intérêts professionnels du personnel
-fédéral.
+les organisations qui défendent les intérêts professionnels du personnel fédéral.
 
 Art. 2
 
@@ -78,10 +75,9 @@ RS 172.222.0
 1
 
 172.222.011
-
 Art. 4
 
-Agents fédéraux
+Personnel fédéral
 
 Contenu et portée du contrat d’affiliation
 
@@ -107,9 +103,9 @@ hypothécaires.
 
 3 Les plans d’assurance retenus doivent être mentionnés dans le contrat d’affiliation.
 4 Lors de l’entrée en vigueur du contrat d’affiliation, tous les fonds nécessaires à la
+
 couverture des obligations stipulées par le contrat de reprise doivent être transférés
 de l’ancienne institution de prévoyance vers PUBLICA.
-
 Art. 5
 
 Devoir d’information
@@ -121,39 +117,60 @@ Art. 6
 
 Résiliation du contrat d’affiliation
 
-1 Le contrat d’affiliation peut être résilié par chacune des parties pour la fin d’une
+1 Le contrat d’affiliation peut être résilié par chacune des parties pour la fin d’un
 
-année civile, moyennant un délai de douze mois.
+mois, moyennant un délai de congé de trois mois.2
 2 Pour
 
 avoir force légale, les résiliations décidées par PUBLICA doivent être
 approuvées par le Conseil fédéral.
+
+3 PUBLICA résilie les contrats d’affiliation existants au plus tard trois mois avant
+l’entrée en vigueur de la loi fédérale du 20 décembre 2006 régissant la Caisse
+fédérale de pensions (loi relative à PUBLICA)3, pour la date de cette entrée en
+vigueur.4
+4 Si la date de l’entrée en vigueur de la loi relative à PUBLICA est reportée après
+
+que la résiliation selon l’al. 3 a été décidée, le contrat d’affiliation reste valable sans
+changement jusqu’à l’entrée en vigueur de ladite loi.5
 Art. 7
 
 Représentation au sein de la Commission de la caisse de PUBLICA
 
-1 L’ensemble des organisations affiliées constitue une circonscription électorale; à
+1 L’ensemble des organisations affiliées constitue une circonscription électorale; à ce
 
-ce titre, elles ont droit à deux représentants, l’un pour les employeurs, l’autre pour
-les assurés, au sein de l’organe paritaire de PUBLICA.
+titre, elles ont droit à deux représentants, l’un pour les employeurs, l’autre pour les
+assurés, au sein de l’organe paritaire de PUBLICA.
+2
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 5 sept. 2007 (RO 2007 4381).
+RS 172.222.1
+Introduit par le ch. I de l'O du 5 sept. 2007 (RO 2007 4381).
+Introduit par le ch. I de l'O du 5 sept. 2007 (RO 2007 4381).
+
+Organisations affiliées
+
+172.222.011
+
 2 Les personnes assurées actives peuvent participer à l’élection du représentant des
+
 assurés au sein de la Commission de la caisse.
 3 L’ordonnance régissant la commission paritaire de la caisse fédérale de pensions
 
 PUBLICA en règle les détails.
 Art. 8
-1 Une
 
 Caisse de prévoyance
 
+1 Une
+
 caisse de prévoyance spécifique est constituée pour chaque organisation
 affiliée.
-
-2
-
-Organisations affiliées
-
-172.222.011
 
 2 A la demande des organisations affiliées, PUBLICA peut constituer une caisse de
 
@@ -163,9 +180,9 @@ Art. 9
 
 Frais administratifs
 
-1 Les frais de gestion de chaque caisse de prévoyance sont mis à la charge des
+1 Les frais de gestion de chaque caisse de prévoyance sont mis à la charge des orga-
 
-organisations affiliées concernées.
+nisations affiliées concernées.
 2 Les statuts de la Caisse fédérale de pensions PUBLICA règlent les détails.
 
 Art. 10
@@ -205,7 +222,12 @@ la Confédération a un intérêt à la poursuite des activités de cette organi
 
 2 Le Conseil fédéral décide à la demande du Département fédéral des finances.
 
+3
+
+172.222.011
 Art. 12
+
+Personnel fédéral
 
 Dispositions transitoires
 
@@ -214,18 +236,13 @@ Dispositions transitoires
 leur affiliation à PUBLICA, indépendamment du fait qu’elles remplissent ou non les
 conditions énoncées à l’art. 1.
 2 Les rentiers de l’ancienne Caisse fédérale de pensions sont repris par PUBLICA
+
 aux mêmes conditions, qu’ils proviennent d’organisations ayant résilié leur contrat
 avec l’ancienne Caisse de pensions ou d’organisations transférées vers PUBLICA.
-
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2001.
-3
-
-172.222.011
 
 4
-
-Agents fédéraux
