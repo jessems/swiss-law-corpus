@@ -4,8 +4,8 @@ sr: "916.114.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/49"
 title: "Verordnung vom 7. Dezember 1998 über den Anbau und die Verarbeitung von Zuckerrüben (Zuckerverordnung)"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20051001-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Zuckerrüben
 916.114.11
 
 (Zuckerverordnung)
-vom 7. Dezember 1998 (Stand am 28. Juni 2005)
+vom 7. Dezember 1998 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54 des Landwirtschaftsgesetzes vom 29. April 19981 (LwG),
@@ -34,8 +34,9 @@ Art. 23
 
 Abgeltung
 
-Die ZAF erhält vom Bund für die Erfüllung des Verarbeitungsauftrags nach Artikel 54 des LwG in der Zeit vom 1. Oktober 2005 bis zum 30. September 2007
-(Abgeltungsperiode) im ersten Jahr 28,8 Millionen und im zweiten Jahr 26,3 Millionen Franken.
+Die ZAF erhält vom Bund für die Erfüllung des Verarbeitungsauftrags nach
+Artikel 54 des LwG in der Zeit vom 1. Oktober 2007 bis zum 30. September 2009
+(Abgeltungsperiode) jährlich je 15 Millionen Franken.
 Art. 3
 
 Pflanzerorganisation; inländische Produktion
@@ -60,8 +61,8 @@ SR 910.1
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Okt. 2004
 (AS 2004 567).
 3
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 2537).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 6263).
 
 1
 
