@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Verordnung vom 15. Oktober 2003 über die elektronische Kriegführung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20061001-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.292
 
 (VEKF)
-vom 15. Oktober 2003 (Stand am 19. September 2006)
+vom 15. Oktober 2003 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 Absatz 3 des Militärgesetzes vom 3. Februar 19951 (MG)
@@ -322,25 +322,30 @@ Verhältnismässigkeit nicht oder nicht mehr genügen, sowie Empfehlungen
 über die weitere Bearbeitung oder Löschung der allenfalls bereits erhobenen
 Resultate abgeben.
 
-4 Sie erstattet dem Chef VBS zuhanden des Sicherheitsausschusses des Bundesrates
+4 Sie erstattet dem Chef VBS und dem Chef EJPD jährlich Bericht. Der Chef VBS
 
-(SiA) jährlich Bericht.
+informiert den Bundesrat.6
 5 Sie stellt den Schutz aller erhaltenen Informationen gemäss den für die Auftrag-
 
 geber und die EKF geltenden Regeln sicher.
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. Aug. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4309).
+
+5
+
+510.292
 Art. 16
+
+Organisation und Verwaltung
 
 Melde- und Auskunftspflicht
 
 1 Die Auftraggeber melden der UKI die Erteilung jedes Funkaufklärungsauftrages
 
 sowie dessen Einstellung. Die Auftragsdurchführung durch die EKF beginnt unabhängig von der Aufnahme der Prüfung durch die UKI.
-5
-
-510.292
-
-Organisation und Verwaltung
-
 2 Die UKI erhält vor Ort nach Rücksprache mit dem Auftraggeber oder der EKF alle
 
 Informationen und direkten Auskünfte betreffend die ständige Funkaufklärung. Sie
@@ -368,22 +373,26 @@ gen Fachkompetenzen im Grundrechtsschutz, in der Funkaufklärung oder der Teleko
 2 Die Mitglieder der UKI nehmen ihre Aufgabe weisungsungebunden und persönlich
 
 wahr. Sie müssen vor Amtsantritt eine erweiterte Sicherheitsprüfung mit Befragung
-nach der Verordnung vom 19. Dezember 20016 über die Personensicherheitsprüfung
+nach der Verordnung vom 19. Dezember 20017 über die Personensicherheitsprüfung
 ablegen.
-3 Der Chef VBS beantragt dem SiA nach Anhörung der zuständigen Departemente
+3 Der Chef VBS beantragt dem Bundesrat nach Anhörung der zuständigen Departe-
 
-Angehörige der Bundesverwaltung zur Wahl in die UKI. Der SiA wählt die Mitglieder für vier Jahre.
+mente Angehörige der Bundesverwaltung zur Wahl in die UKI. Der Bundesrat wählt
+die Mitglieder für vier Jahre.8
 
 7. Abschnitt: Kosten
 Art. 19
 Die Vergütung der Leistungen der EKF zugunsten von Dienststellen ausserhalb des
 VBS kann nach Massgabe der Finanzhaushaltsgesetzgebung erfolgen.
 
-6
+7
+8
 
 6
 
 SR 120.4
+Fassung gemäss Ziff. I der V vom 29. Aug. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4309).
 
 Elektronische Kriegführung
 
@@ -394,7 +403,7 @@ Art. 20
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 20017 über Massnahmen zur Wahrung der inneren
+Die Verordnung vom 27. Juni 20019 über Massnahmen zur Wahrung der inneren
 Sicherheit wird wie folgt geändert:
 Art. 9a
 ...
@@ -404,7 +413,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2003 in Kraft.
 
-7
+9
 
 SR 120.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
