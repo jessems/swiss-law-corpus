@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "143.2"
 title: "Verordnung über den Schweizer Pass und die Identitätskarte"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/126556/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/126559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22634"
 format: "pdf"
 ---
@@ -30,14 +30,16 @@ Es erlässt die für den Vollzug erforderlichen Weisungen.
 § 4. Das Gesuch um Aufnahme eines nachträglichen Eintrags in Nachträgliche
 Einträge
 den Pass ist bei der antragstellenden Behörde zu stellen.
-§ 5. Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 Verlust
-AwG2 erfolgt bei der Kantonspolizei, der Stadtpolizei Winterthur oder
-der Stadtpolizei Zürich. Diese stellen die Verlustmeldungen aus und
-sorgen für die entsprechenden Einträge in den Registern.
+§ 5.4 Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 Verlust
+AwG2 erfolgt bei der Kantonspolizei oder bei einer kommunalen
+Polizei, die über einen Anschluss an das Polizei-Informationssystem
+POLIS verfügt. Diese stellen die Verlustmeldungen aus und sorgen für
+die entsprechenden Einträge in den Registern.
 § 6. 1 Die Anordnung des Entzugs eines Ausweises erfolgt durch Entzug
 das Passbüro.
 2 Stellt eine Behörde oder die Polizei das Vorliegen eines Entzugsgrundes nach Art. 7 AwG2 fest, stellt sie den Ausweis sicher und überweist diesen dem Passbüro zur weiteren Veranlassung.
-§ 7. Polizeistellen im Sinne von Art. 12 Abs. 2 lit. d AwG2 sind die DatenKantonspolizei sowie die Stadtpolizeien von Winterthur und Zürich. bearbeitung
+§ 7.4 Polizeistellen im Sinne von Art. 12 Abs. 2 lit. d AwG2 sind die DatenKantonspolizei und die mit einem Anschluss an das Polizei-Informa- bearbeitung
+tionssystem POLIS ausgerüsteten kommunalen Polizeien.
 § 8.3 Der nach Abzug der Produktionskosten und des Anteils des Gebühren
 Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt je für den ordentPass, den
 zur Hälfte an die Gemeinde und an den Kanton. Die ausstellende lichen
@@ -46,7 +48,7 @@ Behörde rechnet monatlich mit den antragstellenden Behörden ab. Pass und die
 Die übrigen Gebühren sowie die Gebühr für das Biometrieerfassungs- Identitätskarte
 zentrum verbleiben derjenigen Stelle, die sie erhebt.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
@@ -105,6 +107,8 @@ OS 57, 340.
 SR 143.1.
 3 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 313; ABl 2006, 1065). In Kraft
 seit 1. September 2006.
+4 Fassung gemäss RRB vom 5. September 2007 (OS 62, 402; ABl 2007, 1560). In
+Kraft seit 1. Oktober 2007.
 2
 
 2
