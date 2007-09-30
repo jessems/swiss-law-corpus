@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordonnance du 15 octobre 2003 sur la guerre électronique (OGE)"
 short: "OCGE"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20061001-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la guerre électronique1
 510.292
 
 (OGE)2
-du 15 octobre 2003 (Etat le 19 septembre 2006)
+du 15 octobre 2003 (Etat le 1er octobre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 99, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -347,16 +347,15 @@ demander au département du mandant de suspendre des mandats d’exploration rad
 proportionnalité, et émettre des recommandations concernant le traitement
 complémentaire ou l’effacement des résultats obtenus.
 
-4 L’ACI rend annuellement compte de ses activités au chef du DDPS à l’intention de
-
-la Délégation du Conseil fédéral pour la sécurité.
-
 5
 
 510.292
 
 Organisation et administration
 
+4 Elle soumet un rapport annuel aux chefs du DDPS et du DFJP. Le chef du DDPS
+
+informe le Conseil fédéral.9
 5 Elle garantit la protection des informations reçues conformément aux règles en
 
 vigueur pour les mandants et la GE.
@@ -398,25 +397,35 @@ représenté majoritairement et n’occupe pas la présidence.
 
 des instructions. Avant d’entrer en fonction, ils doivent se soumettre à un contrôle de
 sécurité élargi avec audition, conformément à l’ordonnance du 19 décembre 2001
-sur les contrôles de sécurité relatifs aux personnes (OCSP)9.
-3 Après consultation des départements compétents, le chef du DDPS charge la Délé-
+sur les contrôles de sécurité relatifs aux personnes (OCSP)10.
+3 Après consultation des départements compétents, le chef du DDPS propose au
 
-gation du Conseil fédéral pour la sécurité de nommer des membres de l’administration fédérale à l’ACI pour quatre ans.
+Conseil fédéral de nommer des membres de l’administration fédérale à l’ACI. Le
+Conseil fédéral les nomme pour quatre ans.11
+
+9
+10
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 29 août 2007, en vigueur depuis le 1er oct. 2007
+(RO 2007 4309).
+RS 120.4
+Nouvelle teneur selon le ch. I de l'O du 29 août 2007, en vigueur depuis le 1er oct. 2007
+(RO 2007 4309).
+
+Guerre électronique
 
 Section 7
+
+510.292
 
 Coûts
 
 Art. 19
 L’indemnisation des prestations de la GE au profit de services hors du DDPS peut se
 faire conformément à la législation portant sur les finances de la Confédération.
-9
-
-6
-
-RS 120.4
-
-Guerre électronique
 
 Section 8
 
@@ -426,10 +435,8 @@ Art. 20
 
 Modification du droit en vigueur
 
-510.292
-
 L’ordonnance du 27 juin 2001 sur les mesures visant au maintien
-de la sûreté intérieure (OMSI)10 est modifiée comme suit:
+de la sûreté intérieure (OMSI)12 est modifiée comme suit:
 Art. 9a
 ...
 Art. 21
@@ -438,7 +445,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2003.
 
-10
+12
 
 RS 120.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
