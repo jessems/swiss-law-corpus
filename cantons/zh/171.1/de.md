@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/122718/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/122721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -414,8 +414,14 @@ die Anfrage dennoch zu beantworten.
 
 Kantonsratsgesetz (KRG)
 
-6. Einzel- und Behördeninitiativen
-§ 34.26
+6. Stellungnahme zu grundlegenden Plänen staatlicher Tätigkeit31
+Erklärungen
+zum KEF
+
+§ 34.30 1 Die Mitglieder des Kantonsrates können bis Mitte Dezember Anträge für Erklärungen zum Konsolidierten Entwicklungs- und
+Finanzplan (KEF) einreichen.
+2 Der Kantonsrat beschliesst Erklärungen zum KEF bis Ende
+Januar des folgenden Jahres.
 
 6 a. Oberaufsicht über die Verwaltung und die Rechtspflege13
 Oberaufsicht
@@ -444,15 +450,16 @@ Ratsmitglieder
 
 § 34 c.13 1 Die Ratsmitglieder können in Unterlagen, die den vorberatenden Kommissionen zu den traktandierten Verhandlungsgegenständen vorgelegt worden sind, Einsicht nehmen, soweit sie nicht dem
 Amtsgeheimnis unterstehen.
-2 Sie verfügen bei der Ausübung ihrer parlamentarischen Tätigkeit
-gegenüber der Verwaltung im Rahmen der generellen Weisungen des
-Regierungsrates über Auskunfts- und Einsichtsrechte.
 
 10
 
 Kantonsratsgesetz (KRG)
 
 171.1
+
+2 Sie verfügen bei der Ausübung ihrer parlamentarischen Tätigkeit
+gegenüber der Verwaltung im Rahmen der generellen Weisungen des
+Regierungsrates über Auskunfts- und Einsichtsrechte.
 
 § 34 d.16 1 Die Kommissionen oder von ihnen beauftragte Aus- Kommissionen
 schüsse können im Rahmen ihres gesetzlichen Auftrags
@@ -461,7 +468,8 @@ a.19 Mitglieder des Regierungsrates zu ihren Sitzungen einladen;
 diese können sich im Einvernehmen mit dem Präsidium der Kommission durch Angestellte der Verwaltung vertreten lassen,
 b.19 vom Regierungsrat oder vom zuständigen Mitglied des Regierungsrates Informationen über Leistungsumschreibungen verlangen sowie Akten einsehen, auf welche die vom Regierungsrat
 vorgelegten Beratungsunterlagen Bezug nehmen,
-c.19 im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates Angestellte der Verwaltung zu den vorgelegten Geschäften
+19
+c. im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates Angestellte der Verwaltung zu den vorgelegten Geschäften
 befragen,
 d. im Einvernehmen mit dem für die Dienstaufsicht zuständigen
 Organ in der Verwaltung Besichtigungen vornehmen,
@@ -478,9 +486,6 @@ Finanzkontrolle die Herausgabe aller mit der Beurteilung des
 Finanzhaushaltes beziehungsweise der Geschäftsführung in Zusammenhang stehenden Amtsakten verlangen,
 b. ausnahmsweise und unter Wahrung der in Abs. 2 genannten besonderen schutzwürdigen Interessen ohne Einvernehmen mit
 dem zuständigen Organ in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
-2 Soweit es zur Wahrung schutzwürdiger privater Interessen, zum
-Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges justizförmiges Verfahren unerlässlich ist, kann der Regierungsrat, die zuständige oberste Justizbehörde oder das zuständige Anstaltsorgan an
-Stelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 
 1. 10. 07 - 58
 
@@ -490,6 +495,9 @@ Stelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 
 Kantonsratsgesetz (KRG)
 
+2 Soweit es zur Wahrung schutzwürdiger privater Interessen, zum
+Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges justizförmiges Verfahren unerlässlich ist, kann der Regierungsrat, die zuständige oberste Justizbehörde oder das zuständige Anstaltsorgan an
+Stelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 3 Das Amtsgeheimnis zum Schutze überwiegender öffentlicher Interessen kann gegenüber den Aufsichtskommissionen nicht geltend
 gemacht werden.
 
@@ -524,25 +532,20 @@ Art. 292 des Strafgesetzbuches10 ist anwendbar.
 3 Richtet sich die Untersuchung ganz oder vorwiegend gegen eine
 bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
-c. Informationsrechte
-1. Allgemein
-
-§ 34 h.13 1 Die Untersuchungskommission kann
-a. Zeuginnen und Zeugen einvernehmen,
-b. von Privatpersonen, soweit sie der Zeugenpflicht unterstehen, die
-Herausgabe von Akten verlangen,
-c. Auskunftspersonen befragen,
-19
-
 12
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
-d.
-
-von Amtsstellen, Behördenmitgliedern, Personen aus der Verwaltung und Privatpersonen, soweit sie der Zeugenpflicht unterstehen, mündliche oder schriftliche Auskünfte einholen,
+§ 34 h.13 1 Die Untersuchungskommission kann
+c. Informationsrechte
+a.19 Zeuginnen und Zeugen einvernehmen,
+1. Allgemein
+b. von Privatpersonen, soweit sie der Zeugenpflicht unterstehen, die
+Herausgabe von Akten verlangen,
+c. Auskunftspersonen befragen,
+d. von Amtsstellen, Behördenmitgliedern, Personen aus der Verwaltung und Privatpersonen, soweit sie der Zeugenpflicht unterstehen, mündliche oder schriftliche Auskünfte einholen,
 e. Sachverständige beiziehen,
 f.21 die Herausgabe sämtlicher Akten der Verwaltung, des Regierungsrates, der Justizverwaltung, der öffentlichen Anstalten und
 der Finanzkontrolle verlangen,
@@ -565,12 +568,6 @@ suchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht aus
 Verwaltung
 haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen sowie allfällige Akten zu nennen, die den
 Gegenstand der Untersuchung betreffen.
-§ 34 l.13 1 Mitglieder des Regierungsrates, Personen aus der Ver- d. Betroffene
-waltung und Dritte, die durch die Untersuchung in ihren Interessen
-unmittelbar betroffen sind, haben das Recht, den Befragungen von
-Personen gemäss § 34 h lit. a–d beizuwohnen und Ergänzungsfragen zu
-stellen, an Augenscheinen teilzunehmen sowie in die herausgegebenen
-Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
 
 1. 10. 07 - 58
 
@@ -580,6 +577,13 @@ Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht 
 
 Kantonsratsgesetz (KRG)
 
+d. Betroffene
+
+§ 34 l.13 1 Mitglieder des Regierungsrates, Personen aus der Verwaltung und Dritte, die durch die Untersuchung in ihren Interessen
+unmittelbar betroffen sind, haben das Recht, den Befragungen von
+Personen gemäss § 34 h lit. a–d beizuwohnen und Ergänzungsfragen zu
+stellen, an Augenscheinen teilzunehmen sowie in die herausgegebenen
+Akten, Gutachten und Einvernahmeprotokolle der Untersuchungskommission Einsicht zu nehmen.
 2 Die Untersuchungskommission kann ihnen die Anwesenheit bei
 Befragungen und die Akteneinsicht insoweit verweigern, als es im Interesse der laufenden Untersuchung unerlässlich ist und sich die Untersuchung nicht ausdrücklich gegen sie richtet. Auf die betreffenden
 Beweismittel kann nur dann abgestellt werden, wenn deren wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern und Gegenbeweismittel
@@ -610,17 +614,16 @@ Schadenersatzansprüche
 Interpellation vorzubringen, wenn es den Rat veranlassen will, gegen
 folgende Personen Schadenersatz- oder Rückgriffsansprüche des Staates geltend zu machen: gegen Mitglieder des Regierungsrates, des Kassationsgerichts, des Obergerichts, des Sozialversicherungsgerichts, des
 Verwaltungsgerichts, gegen die Ombudsperson, gegen die Leiterin oder
-den Leiter der Finanzkontrolle, gegen die Mitglieder des Aufsichtsrates der Sozialversicherungsanstalt und der kantonalen Familienausgleichskasse, des Bankrates, des Bankpräsidiums und gegen die Chefin
-oder den Chef der Kontrollstelle der Kantonalbank, gegen Mitglieder
-des Verwaltungsrates und des Leitenden Ausschusses der Elektrizitätswerke des Kantons Zürich sowie gegen Ersatzmitglieder dieser
-Organe.21
-
-14
+den Leiter der Finanzkontrolle, gegen die Mitglieder des Aufsichts14
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
+rates der Sozialversicherungsanstalt und der kantonalen Familienausgleichskasse, des Bankrates, des Bankpräsidiums und gegen die Chefin
+oder den Chef der Kontrollstelle der Kantonalbank, gegen Mitglieder
+des Verwaltungsrates und des Leitenden Ausschusses der Elektrizitätswerke des Kantons Zürich sowie gegen Ersatzmitglieder dieser
+Organe.21
 2 Die Finanzkommission, die Geschäftsprüfungskommission, die
 Justizkommission sowie die Parlamentarische Untersuchungskommission können solche Anträge auf Grund ihrer Untersuchungen ohne
 vorgängige Interpellation zur Verhandlung bringen.19
@@ -634,7 +637,6 @@ sei.28
 aus. Hält er die Haftungs- oder Rückgriffsansprüche für begründet,
 beschliesst er, gegen wen Klage zu erheben ist.28
 6 Für die Klageerhebung bestellt die Geschäftsleitung einen besondern Beauftragten.19
-
 § 36.28 Die Bestimmungen des § 35 sind sinngemäss anwendbar, Ermahnung
 wenn ein Mitglied des Rates wegen einer dem Regierungsrat, dem
 Kassationsgericht, dem Obergericht, dem Sozialversicherungsgericht,
@@ -993,6 +995,10 @@ Eingefügt durch G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
 28 Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
 29 Eingefügt durch G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit
 1. September 2007 (OS 62, 272).
+30 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+31 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
 
 1. 10. 07 - 58
 
