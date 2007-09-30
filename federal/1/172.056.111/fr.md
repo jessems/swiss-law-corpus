@@ -4,8 +4,8 @@ sr: "172.056.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/369"
 title: "Ordonnance du DETEC du 18 juillet 2002 sur l'exemption du droit des marchés publics"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20070101-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ sur l’exemption du droit des marchés publics
 
 172.056.111
 
-du 18 juillet 2002 (Etat le 5 décembre 2006)
+du 18 juillet 2002 (Etat le 1er octobre 2007)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication,
 vu l’art. 2b de l’ordonnance du 11 décembre 1995 sur les marchés publics1,
 arrête:
+
 Art. 1
 
 Champ d’application
@@ -52,13 +53,7 @@ l’autorité intercantonale.
 2 L’expertise de la Comco indique si les adjudicateurs sont en situation de concur-
 
 rence dans un secteur ou un secteur partiel.
-Art. 4
 
-Exemption
-
-Si les conditions sont remplies, le DETEC libère le secteur ou le secteur partiel de
-l’assujettissement. Les secteurs et les secteurs partiels libérés sont énumérés dans
-l’annexe de la présente ordonnance.
 RO 2002 2663
 1
 RS 172.056.11
@@ -70,9 +65,16 @@ RS 0.632.31
 1
 
 172.056.111
-Art. 54
+Art. 4
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
+
+Exemption
+
+Si les conditions sont remplies, le DETEC libère le secteur ou le secteur partiel de
+l’assujettissement. Les secteurs et les secteurs partiels libérés sont énumérés dans
+l’annexe de la présente ordonnance.
+Art. 54
 
 Décisions de constatation
 
@@ -99,28 +101,29 @@ La présente ordonnance entre en vigueur le 1er septembre 2002.
 Nouvelle teneur selon le ch. I de l’O du DETEC du 20 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4777)
 
-Exemption du droit des marchés publics
+Exemption du droit des marchés publics. O du DETEC
 
 172.056.111
-Annexe
+Annexe5
 
 Secteurs et secteurs partiels exemptés
+1.
+
 Télécommunications sur le territoire de la Confédération suisse:
-–
+a. Secteur partiel de la communication sur réseau fixe
+b. Secteur partiel de la communication mobile
+c. Secteur partiel de l’accès Internet
+d. Secteur partiel de la communication de données
 
-Secteur partiel de la communication sur réseau fixe
+2.
 
-–
+Trafic ferroviaire sur le territoire de la Confédération suisse:
+a. Secteur partiel du trafic de marchandises sur voie à écartement normal
 
-Secteur partiel de la communication mobile
+5
 
-–
-
-Secteur partiel de l’accès Internet
-
-–
-
-Secteur partiel de la communication de données
+Nouvelle teneur selon le ch. I de l'O du DETEC du 25 sept. 2007, en vigueur depuis le
+1er oct. 2007 (RO 2007 4519).
 
 3
 
@@ -128,4 +131,4 @@ Secteur partiel de la communication de données
 
 4
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale

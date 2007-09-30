@@ -4,8 +4,8 @@ sr: "172.056.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/369"
 title: "Verordnung des UVEK vom 18. Juli 2002 über die Nichtunterstellung unter das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20070101-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/369/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-369-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des UVEK
 über die Nichtunterstellung unter das öffentliche
 Beschaffungsrecht
-vom 18. Juli 2002 (Stand am 5. Dezember 2006)
+vom 18. Juli 2002 (Stand am 1. Oktober 2007)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie
 und Kommunikation
@@ -103,25 +103,25 @@ Fassung gemäss Ziff. I der V des UVEK vom 20. Nov. 2006, in Kraft seit 1. Jan. 
 Nichtunterstellung unter das öffentliche Beschaffungsrecht
 
 172.056.111
-Anhang
+Anhang5
 
 Von der Unterstellung befreite Bereiche und Teilbereiche
-Telekommunikation auf dem Gebiete der Schweizerischen Eidgenossenschaft:
-–
+1.
 
-Teilbereich der Festnetzkommunikation
+Telekommunikation auf dem Gebiet der Schweizerischen Eidgenossenschaft:
+a. Teilbereich der Festnetzkommunikation
+b. Teilbereich der Mobilkommunikation
+c. Teilbereich des Internet-Zugangs
+d. Teilbereich der Datenkommunikation
 
-–
+2.
 
-Teilbereich der Mobilkommunikation
+Schienenverkehr auf dem Gebiet der Schweizerischen Eidgenossenschaft:
+a. Teilbereich des Güterverkehrs auf Normalspur
 
-–
+5
 
-Teilbereich des Internet-Zugangs
-
-–
-
-Teilbereich der Datenkommunikation
+Fassung gemäss Ziff. I der V des UVEK vom 25. Sept. 2007 (AS 2007 4519).
 
 3
 
