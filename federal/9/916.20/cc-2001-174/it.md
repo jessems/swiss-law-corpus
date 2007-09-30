@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20070601-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 1° giugno 2007)
+del 28 febbraio 2001 (Stato 1° ottobre 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3 della legge
@@ -1987,7 +1987,7 @@ Heliothis zea (Boddie)
 
 28
 
-Aggiornato giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858) e dal n. I dell'O del
+Aggiornato giusta il n. II dell’O del 16 giu. 2003 (RU 2003 1858) e dal n. I dell’O del
 DFE del 16 mag. 2007 (RU 2007 2369).
 
 Protezione dei vegetali
@@ -2460,10 +2460,10 @@ Nuova Zelanda e Uruguay
 
 80
 
-Aggiornato giusta il n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), il n. I cpv. 1
-dell’O del DFE del 13 mar. 2003 (RU 2003 548), il n. II dell’O del 16 giu. 2003
-(RU 2003 1858), il n. I dell’O del DFE del 20 apr. 2004 (RU 2004 2201) ed il n. I dell’O
-del DFE del 14 feb. 2004 (RU 2005 1103).
+Aggiornato dai n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), dal n. I cpv. 1 dell’O
+del DFE del 13 mar. 2003 (RU 2003 548), dal n. II dell’O del 16 giu. 2003 (RU 2003
+1858), dai n. I delle O del DFE del 20 apr. 2004 (RU 2004 2201), del 14 feb. 2004 (RU
+2005 1103) e del 4 ott. 2007 (RU 2007 4723).
 
 33
 
@@ -3047,12 +3047,7 @@ Mespilus L., Pyracantha Roem., Pyrus L.
 e Sorbus L.
 
 Cantoni di VD,
-VS, FR, BE
-(ad eccezione
-dei Distretti di
-Signau e
-Trachselwald)
-e GR
+VS e FR
 
 ...
 
@@ -3141,10 +3136,10 @@ Repubblica di Corea e Repubblica
 democratica popolare di Corea
 Tutti i Paesi
 
-Aggiornato giusta i n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
+Aggiornato dai n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 13 mar. 2003 (RU 2003 548), dal n. II dell’O del 16 giu. 2003 (RU 2003 1858), dal n. I
-cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004 2201) e dal n. I dell’O del DFE del
-14 feb. 2004 (RU 2005 1103).
+cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004 2201), dai n. I delle O del DFE del
+14 feb. 2004 (RU 2005 1103) e del 4 ott. 2007 (RU 2007 4723).
 
 916.20
 
@@ -3274,10 +3269,8 @@ Descrizione
 
 Zone protette
 
-Fermi restando i divieti applicabili, a seconda Cantoni di VD, VS, FR, BE
+Fermi restando i divieti applicabili, a seconda Cantoni di VD, VS e FR
 dei casi, ai vegetali di cui all’allegato 3,
-(ad eccezione dei Distretti di Signau e
-Trachselwald) e GR
 parte A, punti 9, 9.1, 9.2 e 18, vegetali e
 polline vivo per l’impollinazione di Amelanchier Med., Chaenomeles Lindl., Crataegus
 L., Cydonia Mill., Eriobotrya Lindl., Malus
@@ -3385,9 +3378,9 @@ della concentrazione (%).
 Aggiornato dai n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 13 mar. 2003 (RU 2003 548), dai n. II delle O del 16 giu. 2003 (RU 2003 1858), del
 16 giu. 2003 (RU 2004 1435), dal n. I cpv. 1 dell’O del DFE del 20 apr. 2004
-(RU 2004 2201), dal n. I dell’O del DFE del 14 feb. 2004 (RU 2005 1103) e dal n. I
-dell'O del DFE del 16 mag. 2007 (RU 2007 2369). Vedi anche le disp. fin. della modifica
-del 20 apr. 2004 qui avanti.
+(RU 2004 2201), dai n. I delle O del DFE del 14 feb. 2004 (RU 2005 1103), del 16 mag.
+2007 (RU 2007 2369) e del 4 ott. 2007 (RU 2007 4723). Vedi anche le disp. fin. della
+modifica del 20 apr. 2004 qui avanti.
 
 43
 
@@ -7016,12 +7009,7 @@ Esigenze particolari
 Zona(e) protetta(e)
 
 Cantoni di VD,
-VS, FR, BE
-(ad eccezione
-dei Distretti di
-Signau e
-Trachselwald)
-e GR
+VS e FR
 
 Fermi restando i divieti applicabili, a
 seconda dei casi, ai vegetali di cui al

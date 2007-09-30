@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordonnance du 28 février 2001 sur la protection des végétaux (OPV)"
 short: "OPV"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20070601-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des végétaux
 916.20
 
 (OPV)
-du 28 février 2001 (Etat le 1er juin 2007)
+du 28 février 2001 (Etat le 1er octobre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 149, al. 2, 152, 153, 168, 177 et 180, al. 3, de la loi du 29 avril 1998
@@ -50,10 +50,9 @@ b.
 de protéger les cultures du secteur agricole et de l’horticulture productrice
 contre les autres organismes nuisibles.
 
-2 Les
+2 Les organismes nuisibles particulièrement dangereux sont désignés dans les an-
 
-organismes nuisibles particulièrement dangereux sont désignés dans les
-annexes 1 et 2.
+nexes 1 et 2.
 
 RO 2001 1191
 1
@@ -241,8 +240,7 @@ Interdiction d’importer
 
 a.
 
-les organismes nuisibles particulièrement dangereux mentionnés aux
-annexes 1, partie A, et 2, partie A;
+les organismes nuisibles particulièrement dangereux mentionnés aux annexes 1, partie A, et 2, partie A;
 
 b.
 
@@ -669,8 +667,7 @@ Interdiction de mise en circulation
 Il est interdit de mettre en circulation et de déplacer:
 a.
 
-les organismes nuisibles particulièrement dangereux mentionnés aux
-annexes 1 et 2;
+les organismes nuisibles particulièrement dangereux mentionnés aux annexes 1 et 2;
 
 b.
 
@@ -786,8 +783,7 @@ traitement approprié de la marchandise,
 
 c.
 
-transport de la marchandise sous contrôle officiel dans une zone où la marchandise ne représente pas de risque supplémentaire de propagation d’un
-organisme nuisible particulièrement dangereux,
+transport de la marchandise sous contrôle officiel dans une zone où la marchandise ne représente pas de risque supplémentaire de propagation d’un organisme nuisible particulièrement dangereux,
 
 d.
 
@@ -813,8 +809,7 @@ c.38 les cultures ainsi que les marchandises qui en sont issues ne sont pas cont
 à l’annexe 2, partie A;
 d.
 
-les marchandises ou les conditions dans lesquelles elles ont été produites
-satisfont aux exigences fixées à l’annexe 4, partie A, chap. II.
+les marchandises ou les conditions dans lesquelles elles ont été produites satisfont aux exigences fixées à l’annexe 4, partie A, chap. II.
 
 2 Si des marchandises sont destinées à être mises en circulation dans une zone protégée, le contrôle visé à l’al. 1 porte également:
 
@@ -840,9 +835,7 @@ et, pour les marchandises concernées, sur les organismes nuisibles particulièr
 
 a.
 
-soumettre aux contrôles visés aux al. 1 et 2 les plantes-hôtes de certains
-organismes nuisibles particulièrement dangereux situées à proximité des
-cultures;
+soumettre aux contrôles visés aux al. 1 et 2 les plantes-hôtes de certains organismes nuisibles particulièrement dangereux situées à proximité des cultures;
 
 b.
 
@@ -1023,8 +1016,7 @@ b.
 
 de tenir un registre des achats, de la production, des ventes et des reventes de
 matériaux d’emballage en bois non transformé répondant aux exigences de
-l’annexe 8a et de conserver pendant deux ans au moins les bulletins de
-livraison et les factures;
+l’annexe 8a et de conserver pendant deux ans au moins les bulletins de livraison et les factures;
 
 c.
 
@@ -1207,9 +1199,8 @@ ordonner la destruction des marchandises contaminées ou présumées telles.
 4 Les exploitants des parcelles ou des plantes contaminées par un organisme nuisible
 
 particulièrement dangereux, ou les propriétaires de ces parcelles ou plantes, lorsque
-celles-ci ne sont pas exploitées, doivent prendre les mesures appropriées pour
-détruire les foyers d’infection. Ils peuvent être tenus d’exécuter les mesures définies
-à l’al. 3 sous la direction du service cantonal.
+celles-ci ne sont pas exploitées, doivent prendre les mesures appropriées pour détruire les foyers d’infection. Ils peuvent être tenus d’exécuter les mesures définies à
+l’al. 3 sous la direction du service cantonal.
 5 Pour assurer l’application uniforme et appropriée des mesures de lutte contre les
 
 organismes nuisibles particulièrement dangereux, l’office compétent édicte des
@@ -1647,8 +1638,7 @@ veillent à faire connaître les caractéristiques des organismes nuisibles part
 3 Les services cantonaux renseignent régulièrement les producteurs et les autres
 
 milieux intéressés sur l’apparition et les effets concrets des organismes nuisibles
-particulièrement dangereux. Ils donnent des renseignements, procèdent à des
-démonstrations ou donnent des cours afin que les mesures de lutte en question soient
+particulièrement dangereux. Ils donnent des renseignements, procèdent à des démonstrations ou donnent des cours afin que les mesures de lutte en question soient
 mises en œuvre à temps et correctement. Ce faisant, ils respectent les instructions de
 l’office compétent.
 Art. 46
@@ -1733,8 +1723,7 @@ l’art. 10, al. 3;
 
 c.
 
-lorsque des mesures particulières telles que les mesures de quarantaine
-visées aux art. 5, al. 4, et 10, al. 5, sont ordonnées par l’office compétent;
+lorsque des mesures particulières telles que les mesures de quarantaine visées aux art. 5, al. 4, et 10, al. 5, sont ordonnées par l’office compétent;
 
 d.
 
@@ -1776,14 +1765,12 @@ contrôle supplémentaire, pour l’octroi de l’autorisation d’importation v
 
 a.
 
-l’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office
-fédéral de l’agriculture63, dans les domaines d’exécution relevant de
-l’OFAG (art. 41, al. 1);
+l’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de l’agriculture63, dans les domaines d’exécution relevant de l’OFAG
+(art. 41, al. 1);
 
 b.
 
-l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV64, dans les
-domaines d’exécution relevant de l’OFEV (art. 41, al. 2).65
+l’ordonnance du 3 juin 2005 sur les émoluments de l’OFEV64, dans les domaines d’exécution relevant de l’OFEV (art. 41, al. 2).65
 
 Chapitre 8
 
@@ -2033,7 +2020,7 @@ Diabrotica undecimpunctata undecimpunctata Mannerheim
 
 78
 
-Mise à jour selon le ch. II de l’O du 16 juin 2003 (RO 2003 1858) et le ch. I de l'O du
+Mise à jour selon le ch. II de l’O du 16 juin 2003 (RO 2003 1858) et le ch. I de l’O du
 DFE du 16 mai 2007 (RU 2007 2369).
 
 29
@@ -2522,8 +2509,8 @@ de l’Uruguay
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du
 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858),
-le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201) et le ch. I de l’O du DFE du
-14 fév. 2005 (RO 2005 1103).
+le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
+14 fév. 2005 (RO 2005 1103) et du 4 oct. 2007 (RO 2007 4723).
 
 916.20
 
@@ -3062,11 +3049,7 @@ Mespilus L., Pyracantha Roem., Pyrus
 L.et Sorbus L.
 
 Cantons suivants: VD, VS,
-FR, BE (sauf
-les districts de
-Signau et de
-Trachselwald)
-et GR
+FR
 
 ...
 
@@ -3166,8 +3149,8 @@ et reconnues comme telles par l’OFAG
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945),
 du 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. I
-al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201) et le ch. I de l’O du DFE du
-14 fév. 2005 (RO 2005 1103).
+al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
+14 fév. 2005 (RO 2005 1103) et du 4 oct. 2007 (RO 2007 4723).
 
 41
 
@@ -3306,9 +3289,7 @@ qui y sont cultivés et d’où lesdits végétaux sont autorisés à être intr
 les zones protégées par rapport à Erwinia amylovora (Burr.) Winsl. et al. des
 pays membres de la Communauté européenne.
 
-Cantons suivants: VD, VS, FR, BE
-(sauf les districts de Signau et
-Trachselwald) et GR
+Cantons suivants: VD, VS, FR
 
 43
 
@@ -3340,8 +3321,7 @@ particules, sciures, déchets de bois
 et chutes, issus en tout ou en partie
 de ces conifères,
 – du matériel d’emballage en bois
-sous forme de caisses, boîtes,
-cageots, cylindres et autres
+sous forme de caisses, boîtes, cageots, cylindres et autres
 emballages similaires, palettes,
 caisses-palettes et autres plateaux
 de chargement, rehausses pour
@@ -3397,8 +3377,9 @@ la concentration (%).
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du 13 mars
 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. II al. 1 de
 l’O du 16 juin 2003 (RO 2004 1435), le ch. I al. 1 de l’O du DFE du 20 avril 2004
-(RO 2004 2201), le ch. I des O du DFE du 14 fév. 2005 (RO 2005 1103) et du
-16 mai 2007 (RO 2007 2369). Voir aussi les disp. fin. mod. 20.4.2004, ci-devant.
+(RO 2004 2201), le ch. I des O du DFE du 14 fév. 2005 (RO 2005 1103), du 16 mai 2007
+(RO 2007 2369) et du 4 oct. 2007 (RO 2007 4723). Voir aussi les disp. fin. mod.
+20.4.2004, ci-devant.
 
 44
 
@@ -3471,11 +3452,10 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié; la mention «kiln-dried», abrégée
-en «KD», ou toute autre mention reconnue
-au niveau international doit être apposée sur
-le bois ou sur son emballage conformément
+selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
+«KD», ou toute autre mention reconnue au
+niveau international doit être apposée sur le
+bois ou sur son emballage conformément
 aux pratiques en vigueur,
 ou
 c) a subi un traitement thermique approprié
@@ -3537,8 +3517,7 @@ particules, sciures, déchets de bois
 et chutes, issus en tout ou en partie
 de ces conifères,
 – du matériel d’emballage en bois
-sous forme de caisses, boîtes,
-cageots, cylindres et autres
+sous forme de caisses, boîtes, cageots, cylindres et autres
 emballages similaires, palettes,
 caisses-palettes et autres plateaux
 de chargement, rehausses pour
@@ -3558,8 +3537,7 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié,
+selon un programme durée/température approprié,
 ou
 c) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être attesté sur les certificats
@@ -3589,11 +3567,10 @@ ou
 c) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié; la mention «kiln-dried», abrégée
-en «KD», ou toute autre mention reconnue
-au niveau international doit être apposée sur
-le bois ou sur son emballage conformément
+selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
+«KD», ou toute autre mention reconnue au
+niveau international doit être apposée sur le
+bois ou sur son emballage conformément
 aux pratiques en vigueur,
 ou
 d) a subi un traitement thermique approprié
@@ -3673,11 +3650,10 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié; la mention «kiln-dried», abrégée
-en «KD», ou toute autre mention reconnue
-au niveau international doit être apposée sur
-le bois ou sur son emballage conformément
+selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
+«KD», ou toute autre mention reconnue au
+niveau international doit être apposée sur le
+bois ou sur son emballage conformément
 aux pratiques en vigueur,
 ou
 c) a subi une fumigation appropriée selon une
@@ -3726,8 +3702,7 @@ conifères (Coniferales), originaires:
 – de la Russie, du Kazakhstan et de la
 Turquie,
 – de pays non européens autres que le
-Canada, la Chine, le Japon, la
-République de Corée, le Mexique,
+Canada, la Chine, le Japon, la République de Corée, le Mexique,
 Taiwan et les Etats-Unis d’Amérique, pays dans lesquels la présence
 de Bursaphelenchus xylophilus
 (Steiner et Bührer) Nickle et al. est
@@ -3763,8 +3738,7 @@ ou
 c) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié,
+selon un programme durée/température approprié,
 ou
 d) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être indiqué sur les certificats
@@ -3844,8 +3818,7 @@ placage, originaire des Etats-Unis
 d’Amérique et du Canada
 Bois de Quercus L., à l’exception du
 bois sous forme de:
-– copeaux, particules, sciures,
-déchets de bois et chutes,
+– copeaux, particules, sciures, déchets de bois et chutes,
 – futailles, cuves, baquets et autres
 ouvrages de tonnellerie et leurs
 parties, en bois, y compris les
@@ -3897,11 +3870,10 @@ d) s’il est scié, avec ou sans restes d’écorce, a
 été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié; la mention «kiln-dried», abrégée
-en «KD», ou toute autre mention reconnue
-au niveau international doit être apposée sur
-le bois ou sur son emballage conformément
+selon un programme durée/température approprié; la mention «kiln-dried», abrégée en
+«KD», ou toute autre mention reconnue au
+niveau international doit être apposée sur le
+bois ou sur son emballage conformément
 aux pratiques en vigueur.
 Constatation officielle que le bois a été séché
 au séchoir de façon que la teneur en humidité
@@ -3928,8 +3900,7 @@ ou
 – a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié; la mention «kiln-dried», abrégée
+selon un programme durée/température approprié; la mention «kiln-dried», abrégée
 par «KD», ou toute autre mention reconnue
 au niveau international doit être apposée sur
 le bois ou sur son emballage conformément
@@ -3940,8 +3911,7 @@ ou
 b) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié,
+selon un programme durée/température approprié,
 ou
 c) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être indiqué sur les certificats
@@ -3958,8 +3928,7 @@ Constatation officielle que le bois:
 a) a été séché au séchoir de façon que la teneur
 en humidité soit inférieure à 20 %, exprimée
 en pourcentage de la matière sèche, obtenue
-selon un programme durée/température
-approprié,
+selon un programme durée/température approprié,
 ou
 b) a subi une fumigation appropriée selon une
 spécification approuvée par l’OFEV; ce traitement doit être attesté sur les certificats
@@ -7344,12 +7313,7 @@ protégée(s)
 
 Cantons
 suivants: VD,
-VS, FR, BE
-(sauf les
-districts de
-Signau et de
-Trachselwald)
-et GR
+VS, FR
 
 Sans préjudice de l’interdiction applicable,
 le cas échéant, aux végétaux visés à
@@ -7929,8 +7893,7 @@ Bois de conifères en plaquettes ou en particules
 Bois en plaquettes ou en particules autres que de conifères
 Sciures
 Déchets et débris de bois autres que les sciures et les
-déchets et débris de bois agglomérés sous forme de
-bûches, briquettes, boulettes ou sous formes similaires
+déchets et débris de bois agglomérés sous forme de bûches, briquettes, boulettes ou sous formes similaires
 Bois bruts, enduits de peinture, de teinture, de créosote ou
 d’autres agents de conservation, même écorcés,
 désaubiérés ou grossièrement équarris
