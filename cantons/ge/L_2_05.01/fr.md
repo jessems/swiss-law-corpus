@@ -1,15 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "L 2 05.01"
-title: "Règlement d'exécution de la loi sur les eaux"
+title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2006-03-23"
-source: "https://www.lexfind.ch/tolv/174997/fr"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/175002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi sur les eaux
+Règlement d’exécution de la loi sur les eaux
+(REaux-GE)
 
 L 2 05.01
 
@@ -17,18 +18,18 @@ Tableau historique
 du 15 mars 2006
 (Entrée en vigueur : 23 mars 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi sur les eaux du 5 juillet 1961,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Sauf disposition contraire, le département du territoire (ci-après : le département) est chargé de l'application des législations fédérales et cantonales sur les eaux.
+1 Sauf disposition contraire, le département du territoire (ci-après : département) est chargé de l'application des législations fédérales et cantonales sur les eaux.
 2 Lorsque l'exécution des travaux pour des réseaux publics implique une occupation du domaine public au sens de l'article 56 de la loi sur les routes, du 28 avril 1967, la compétence
 des autorités cantonales et communales sur leur domaine public respectif est réservée.
 Art. 2 Tâches
 Le département a notamment pour tâche :
-a) d'établir les schémas de protection, d'aménagement et de gestion des eaux et d'entreprendre les différentes planifications sectorielles;
+a) d'établir les schémas de protection, d’aménagement et de gestion des eaux et d’entreprendre les différentes planifications sectorielles;
 b) de fixer les conditions d'évacuation des eaux et de raccordement aux équipements, d'approuver les projets d'installations d'évacuation, de traitement, de gestion et de
 protection des eaux et d'en contrôler la construction, l'exploitation ainsi que l'entretien;
 c) d'ordonner toute mesure nécessaire à la protection des eaux, en particulier des mesures de gestion des eaux pluviales à la parcelle (infiltration, rétention), ou concernant le
@@ -39,16 +40,16 @@ Art. 3 Autorisation
 Une autorisation particulière du département, indépendamment d'une procédure d'octroi d'une autorisation de construire relevant de la loi sur les constructions et les installations
 diverses, du 14 avril 1988, est notamment nécessaire dans les cas suivants :
 a) le déversement des eaux dans les eaux superficielles;
-b) le prélèvement et l'utilisation de l'eau;
+b) le prélèvement et l’utilisation de l’eau;
 c) l'infiltration des eaux dans le sol;
 d) la vidange des bassins de retenue;
-e) la construction, la transformation ou l'agrandissement d'une installation d'évacuation, de traitement, de gestion ou de protection des eaux ou d'une installation d'entreposage,
+e) la construction, la transformation ou l'agrandissement d'une installation d'évacuation, de traitement, de gestion ou de protection des eaux ou d’une installation d'entreposage,
 de transvasement ou d'exploitation de liquides pouvant polluer les eaux;
 f) le dépôt provisoire ou permanent de matières solides dans les eaux ou dans leur voisinage immédiat;
 g) les travaux d'aménagement, de protection et d'entretien important des cours d'eau et de leurs rives.
 Art. 4 Requête
 1 Les requêtes tendant à l'obtention des autorisations prévues à l'article 3 doivent être présentées au département en deux exemplaires et comprendre au moins :
-a) pour le déversement des eaux dans les eaux superficielles, un exposé des motifs, un plan de situation, un plan cadastral, un plan de détail de l'ouvrage, un profil en long ainsi
+a) pour le déversement des eaux dans les eaux superficielles, un exposé des motifs, un plan de situation, un plan cadastral, un plan de détail de l’ouvrage, un profil en long ainsi
 qu'un concept de fonctionnement et d'exploitation de l'ouvrage de déversement;
 b) pour la construction, la transformation ou l'agrandissement des ouvrages d'infiltration et des installations d'évacuation, de traitement, de gestion ou de protection des eaux ou
 des installations d'entreposage, de transvasement ou d'exploitation de liquides pouvant polluer les eaux, un plan de situation, un plan cadastral, un plan détaillé des canalisations
@@ -60,7 +61,7 @@ qu'un concept relatif à l'ensemble des phases d'exécution des travaux.
 2 Le département peut exiger la communication de toute pièce complémentaire qu'il estime nécessaire à sa prise de décision.
 Art. 5 Approbation
 1 Une autorisation n'est délivrée que lorsque le projet présenté assure une protection des eaux suffisante et répond aux exigences de la législation sur les eaux.
-2 Si l'autorisation se trouve en connexité avec une demande tendant à l'octroi d'une autorisation de construire ou d'une autorisation au sens de l'article 8 de la loi fédérale sur la pêche,
+2 Si l'autorisation se trouve en connexité avec une demande tendant à l'octroi d'une autorisation de construire ou d’une autorisation au sens de l’article 8 de la loi fédérale sur la pêche,
 les décisions sont notifiées et publiées en même temps.
 3 L'autorisation est publiée dans la Feuille d'avis officielle.
 Art. 6 Péremption
@@ -70,28 +71,28 @@ pas en force.
 
 Chapitre II Protection et gestion des cours d'eau
 Section 1 Planification intégrée
-Art. 7 Gestion des cours d'eau
-1 Les schémas de protection, d'aménagement et de gestion des eaux (ci-après : les schémas) constituent la synthèse globale et coordonnée des différentes planifications sectorielles et
-des plans d'actions concernant la protection et la gestion des eaux. Ils définissent les objectifs cibles à long terme.
+Art. 7 Gestion des cours d’eau
+1 Les schémas de protection, d’aménagement et de gestion des eaux (ci-après : les schémas) constituent la synthèse globale et coordonnée des différentes planifications sectorielles et
+des plans d’actions concernant la protection et la gestion des eaux. Ils définissent les objectifs cibles à long terme.
 2 Ces schémas comprennent les éléments suivants :
-a) le diagnostic de l'état des eaux;
-b) l'espace minimum des cours d'eau;
-c) le programme de renaturation des cours d'eau du canton;
-d) la gestion et les plans d'entretien des cours d'eau;
+a) le diagnostic de l’état des eaux;
+b) l’espace minimum des cours d’eau;
+c) le programme de renaturation des cours d’eau du canton;
+d) la gestion et les plans d’entretien des cours d’eau;
 e) la protection contre les crues et les inondations;
-f) les usages de l'eau et les loisirs;
+f) les usages de l’eau et les loisirs;
 g) la protection des eaux souterraines et des ressources en eau potable;
-h) la planification de l'évacuation et du traitement des eaux des zones urbanisées;
-i) la planification de l'évacuation et la protection des eaux dans les zones agricoles;
+h) la planification de l’évacuation et du traitement des eaux des zones urbanisées;
+i) la planification de l’évacuation et la protection des eaux dans les zones agricoles;
 j) les mesures de gestion des eaux aux parcelles;
 k) les autres mesures de protection des eaux.
-3 Chaque planification sectorielle ou élément d'une telle planification peut faire l'objet d'une procédure d'adoption spécifique en fonction des bases légales qui la fonde.
+3 Chaque planification sectorielle ou élément d’une telle planification peut faire l’objet d’une procédure d’adoption spécifique en fonction des bases légales qui la fonde.
 4 Les schémas sont élaborés selon un découpage géographique du canton de Genève en six secteurs.
 5 Les schémas sont mis à jour tous les six ans.
-6 Le conseil de l'environnement préavise les projets de schémas avant leur approbation par le Conseil d'Etat.
+6 Le conseil du développement durable préavise les projets de schémas avant leur approbation par le Conseil d'Etat. (1)
 Art. 8 Espace minimal
-1 L'espace minimal est composé du lit du cours d'eau ainsi que de l'espace nécessaire au bon fonctionnement écologique du cours d'eau. Cet espace doit permettre au cours d'eau de
-remplir les fonctions de transport d'eau, de charriage, de paysage et de loisirs. La fonction d'habitat et de transit pour les espèces animales et végétales et la diversité naturelle de ces
+1 L'espace minimal est composé du lit du cours d'eau ainsi que de l'espace nécessaire au bon fonctionnement écologique du cours d’eau. Cet espace doit permettre au cours d’eau de
+remplir les fonctions de transport d’eau, de charriage, de paysage et de loisirs. La fonction d’habitat et de transit pour les espèces animales et végétales et la diversité naturelle de ces
 communautés doivent également être garanties.
 2 Le département édicte une directive définissant la méthodologie et les critères pris en compte pour fixer l'espace minimal pour tous les cours d'eau du canton quel que soit leur statut
 foncier.
@@ -100,7 +101,6 @@ a) lorsque des travaux de stabilisation ou de protection sont refusés pour main
 b) en cas d'enlèvement d'ouvrages de protection dans le cadre de la renaturation d'un cours d'eau.
 
 Section 2 Protection contre les crues
-
 Art. 9 Zones de danger dû aux crues
 1 Le danger de crue défini selon les directives et recommandations de la Confédération, peut être élevé, moyen ou faible, et est caractérisé par son intensité et par la probabilité
 d'occurrence des phénomènes.
@@ -125,8 +125,8 @@ que les dragages de ports et chenaux de navigation.
 3 Le département établit des plans d'entretien pour les cours d'eau cantonaux.
 Art. 13 Demande d'indemnités
 1 Une indemnité peut être accordée, à bien plaire, par le département aux communes ou aux propriétaires de cours d'eau pour leurs études préliminaires et les diverses phases de leur
-projet d'aménagement, de protection ou d'entretien des cours d'eau et des rives dont l'objectif principal est l'amélioration de l'état du cours d'eau et de ses rives.
-2 Le dossier de demande d'indemnités doit être adressé au département et présenter de façon détaillée le projet et son objectif d'amélioration de l'état du cours d'eau et de ses rives.
+projet d'aménagement, de protection ou d'entretien des cours d'eau et des rives dont l’objectif principal est l’amélioration de l’état du cours d’eau et de ses rives.
+2 Le dossier de demande d'indemnités doit être adressé au département et présenter de façon détaillée le projet et son objectif d’amélioration de l'état du cours d'eau et de ses rives.
 3 Le dossier doit contenir les éléments suivants :
 a) un diagnostic de l'état du cours d'eau et de son environnement;
 b) les objectifs du projet;
@@ -135,56 +135,56 @@ c) les plans et devis correspondant à chaque phase du projet.
 
 Chapitre III Protection des eaux souterraines
 Art. 14 Carte de protection des eaux
-Le Conseil d'Etat approuve la carte de protection des eaux établie conformément à l'article 19 de la loi fédérale sur la protection des eaux, du 24 janvier 1991 (ci-après : la loi fédérale).
+Le Conseil d’Etat approuve la carte de protection des eaux établie conformément à l’article 19 de la loi fédérale sur la protection des eaux, du 24 janvier 1991 (ci-après : la loi fédérale).
 Art. 15 Zones de protection des eaux souterraines
-1 Le département veille à ce que les zones de protection nécessaires prévues par l'article 20 de la loi fédérale soient établies autour des captages d'eaux souterraines et figurent sur la
+1 Le département veille à ce que les zones de protection nécessaires prévues par l’article 20 de la loi fédérale soient établies autour des captages d’eaux souterraines et figurent sur la
 carte de protection des eaux.
-2 Le Conseil d'Etat approuve, par voie d'arrêté, pour chaque zone de protection, un plan au 1:2500 précisant les limites de la zone de captage (zone S1), de la zone de protection
-rapprochée (zone S2) et de la zone de protection éloignée (zone S3), ainsi que les restrictions apportées à l'utilisation des biens-fonds situés à l'intérieur de ces zones.
-3 Les restrictions d'utilisation des biens-fonds situés à l'intérieur des zones de protection font l'objet d'une mention au registre foncier, opérée sur réquisition du département
-accompagnée des plans et arrêtés du Conseil d'Etat.
-4 Il incombe aux propriétaires d'installations de captages d'eaux souterraines, bénéficiaires d'une concession ou d'une autorisation, d'acquérir les droits réels nécessaires et de verser
-éventuellement des indemnités pour les restrictions apportées à l'utilisation de ces biens-fonds, conformément à l'article 20, alinéa 2, de la loi fédérale.
-5 Tout projet d'utilisation de ces biens-fonds doit être soumis au préavis du département.
-6 En zone urbaine, où la création de la zone de protection est difficile, de nouveaux captages ne sont créés que pour cause d'utilité publique. Des précautions particulières sont alors
-fixées pour assurer la protection de l'ouvrage.
+2 Le Conseil d’Etat approuve, par voie d'arrêté, pour chaque zone de protection, un plan au 1:2500 précisant les limites de la zone de captage (zone S1), de la zone de protection
+rapprochée (zone S2) et de la zone de protection éloignée (zone S3), ainsi que les restrictions apportées à l’utilisation des biens-fonds situés à l’intérieur de ces zones.
+3 Les restrictions d’utilisation des biens-fonds situés à l’intérieur des zones de protection font l’objet d’une mention au registre foncier, opérée sur réquisition du département
+accompagnée des plans et arrêtés du Conseil d’Etat.
+4 Il incombe aux propriétaires d'installations de captages d’eaux souterraines, bénéficiaires d’une concession ou d’une autorisation, d’acquérir les droits réels nécessaires et de verser
+éventuellement des indemnités pour les restrictions apportées à l’utilisation de ces biens-fonds, conformément à l’article 20, alinéa 2, de la loi fédérale.
+5 Tout projet d’utilisation de ces biens-fonds doit être soumis au préavis du département.
+6 En zone urbaine, où la création de la zone de protection est difficile, de nouveaux captages ne sont créés que pour cause d’utilité publique. Des précautions particulières sont alors
+fixées pour assurer la protection de l’ouvrage.
 Art. 16 Périmètres de protection des eaux souterraines
-La carte de protection des eaux comprend également les périmètres de protection des eaux souterraines prévus par l'article 21 de la loi fédérale.
+La carte de protection des eaux comprend également les périmètres de protection des eaux souterraines prévus par l’article 21 de la loi fédérale.
 Art. 17 Constructions dans les eaux souterraines
-1 Les travaux ou constructions diverses, captages d'eau exceptés, atteignant le niveau maximum des nappes d'eau souterraines du domaine public ou pénétrant en dessous de ce
+1 Les travaux ou constructions diverses, captages d’eau exceptés, atteignant le niveau maximum des nappes d’eau souterraines du domaine public ou pénétrant en dessous de ce
 niveau, sont interdits.
-2 Toutefois, certaines dérogations peuvent être accordées par le département pour des ouvrages d'intérêt public, pour autant que soient prises des dispositions particulières
-garantissant que la qualité de l'eau ne puisse être altérée et que les niveaux et possibilités naturelles d'écoulement et de réalimentation des nappes ne puissent être modifiés que dans
+2 Toutefois, certaines dérogations peuvent être accordées par le département pour des ouvrages d’intérêt public, pour autant que soient prises des dispositions particulières
+garantissant que la qualité de l’eau ne puisse être altérée et que les niveaux et possibilités naturelles d’écoulement et de réalimentation des nappes ne puissent être modifiés que dans
 des proportions minimes.
 3 En outre, au-dessus du niveau maximum des nappes, des dispositions particulières de protection peuvent être exigées dans les zones où la nappe est dépourvue de protection
 naturelle.
 Art. 18 Utilité publique
-L'établissement d'installations nécessaires à la protection des eaux ainsi que la création des zones de protection, selon la carte approuvée par le Conseil d'Etat, sont déclarés d'utilité
-publique au sens de l'article 3, lettre b, de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933.
+L’établissement d’installations nécessaires à la protection des eaux ainsi que la création des zones de protection, selon la carte approuvée par le Conseil d’Etat, sont déclarés d’utilité
+publique au sens de l’article 3, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933.
 
-Chapitre IV Systèmes d'assainissement
+Chapitre IV Systèmes d’assainissement
 Section 1 Installations publiques
 Art. 19 Planification
 1 Les projets de plans régionaux d'évacuation des eaux sont établis et mis à jour par le département en collaboration avec un comité consultatif composé des communes concernées,
-des associations de protection de l'environnement, du voisinage et des autres partenaires concernés.
+des associations de protection de l’environnement, du voisinage et des autres partenaires concernés.
 2 Le département vérifie, d'une part, que les projets de plans généraux d'évacuation des eaux établis par les communes sont conformes à la législation applicable en matière de
 protection des eaux et il contrôle, d'autre part, la conformité de tout nouveau projet de construction par rapport à ces plans. Il exige, au besoin, les corrections nécessaires.
-3 Les projets de plans régionaux et généraux d'évacuation des eaux sont publiés dans la Feuille d'avis officielle et font l'objet d'une enquête publique de 60 jours avant leur approbation
-par le Conseil d'Etat.
+3 Les projets de plans régionaux et généraux d’évacuation des eaux sont publiés dans la Feuille d’avis officielle et font l’objet d’une enquête publique de 60 jours avant leur approbation
+par le Conseil d’Etat.
 4 Les modifications et révisions importantes des plans font l'objet de la même procédure que celle mentionnée à l'alinéa 3.
 Art. 20 Réseaux publics
-1 Les réseaux publics sont constitués, d'une part, du réseau primaire, et, d'autre part, des réseaux secondaires.
+1 Les réseaux publics sont constitués, d’une part, du réseau primaire, et, d’autre part, des réseaux secondaires.
 2 Les réseaux publics sont établis conformément aux plans régionaux et généraux d'évacuation des eaux.
 3 Les communes qui évacuent des eaux dans les ouvrages d'une autre commune sont tenues de participer aux frais occasionnés selon une clé de répartition approuvée par le
 département.
 Art. 21 Conditions de raccordement au réseau public
 1 Sur le territoire de la Ville de Genève, les raccordements au réseau public sont exécutés par les soins de cette dernière.
 2 En dehors de la Ville de Genève, les raccordements des canalisations privées au réseau public sont exécutés conformément aux instructions du département par des entreprises
-possédant un personnel qualifié. L'avis des travaux doit parvenir au département avant le raccord des canalisations privées au réseau secondaire et le remblayage de celles-ci.
+possédant un personnel qualifié. L’avis des travaux doit parvenir au département avant le raccord des canalisations privées au réseau secondaire et le remblayage de celles-ci.
 3 Par analogie à la Ville de Genève, les autres communes peuvent exiger que les raccordements des canalisations privées au réseau public soient réalisés par leurs soins.
-4 Dans tous les cas, les frais de raccordement au réseau public sont à la charge du propriétaire intéressé.
 
-Art. 22 Conditions d'incorporation au réseau public
+4 Dans tous les cas, les frais de raccordement au réseau public sont à la charge du propriétaire intéressé.
+Art. 22 Conditions d’incorporation au réseau public
 1 Peuvent être incorporés au réseau public communal les ouvrages d'évacuation, de traitement, de gestion et de protection des eaux présentant un intérêt local et dont les canalisations
 comportent un diamètre minimum de 25 cm pour les eaux polluées ou un diamètre minimum de 30 cm pour les eaux non polluées.
 2 L'incorporation doit être demandée par la commune intéressée et faire l'objet d'une autorisation du département.
@@ -219,16 +219,16 @@ déversement aux réseaux publics est exigé.
 3 Le propriétaire d'une installation privée de gestion des eaux à la parcelle ou de traitement des eaux polluées doit remettre au département outre les documents susvisés, une copie
 du contrat d'entretien de son installation.
 Art. 27 Installations collectives privées d'intérêt local
-1 Sont réputées installations collectives privées d'intérêt local les installations qui desservent plusieurs habitations et recouvrent un secteur territorial important. Avec l'accord de la
+1 Sont réputées installations collectives privées d'intérêt local les installations qui desservent plusieurs habitations et recouvrent un secteur territorial important. Avec l’accord de la
 commune concernée, le département décide du statut d'installation collective privée d'intérêt local.
-2 Les études relatives à la réalisation d'installations collectives privées d'intérêt local sont totalement prises en charge par la commune concernée.
+2 Les études relatives à la réalisation d'installations collectives privées d’intérêt local sont totalement prises en charge par la commune concernée.
 3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire du 4 juin 1987,
-présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 25 000 F, le département, avec l'accord de la commune
+présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 25 000 F, le département, avec l’accord de la commune
 concernée, arrête, par voie de décision, la prise en charge des frais de réalisation excédentaires par la commune concernée.
 4 Lorsque les installations collectives privées, situées en zone de développement au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire du 4 juin 1987,
-présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 100 000 F, le département, avec l'accord de la commune
+présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 100 000 F, le département, avec l’accord de la commune
 concernée, arrête, par voie de décision, la prise en charge des frais de réalisation excédentaires par la commune concernée.
-5 Par analogie au financement des équipements publics, la part supportée par la commune est financée en vertu de l'article 88 de la loi sur les eaux, du 5 juillet 1961.
+5 Par analogie au financement des équipements publics, la part supportée par la commune est financée en vertu de l’article 88 de la loi sur les eaux, du 5 juillet 1961.
 6 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un délai de six mois à compter de la réception des travaux.
 Art. 28 Utilisation d'installations collectives privées par des tiers
 Les propriétaires d'installations collectives privées sont tenus de recevoir, contre réparation préalable et intégrale du dommage, les eaux des propriétés avoisinantes, lorsque les
@@ -263,10 +263,10 @@ Art. 37 Entreposage temporaire du fumier de cheval et d'autres engrais assimilé
 Le fumier de cheval et les autres engrais assimilés peuvent être entreposés temporairement en plein champ selon les directives du département.
 
 Chapitre VI Emoluments
-Art. 38 Contrôles ordinaires
-Le département effectue gratuitement des contrôles ordinaires des eaux déversées par les stations d'épuration ou par l'industrie et l'artisanat ainsi que les prestations résultant
 
-d'autocontrôles. La fréquence des prélèvements des stations d'épuration est fixée conformément aux exigences de l'ordonnance fédérale sur la protection des eaux, du 28 octobre
+Art. 38 Contrôles ordinaires
+Le département effectue gratuitement des contrôles ordinaires des eaux déversées par les stations d’épuration ou par l’industrie et l’artisanat ainsi que les prestations résultant
+d'autocontrôles. La fréquence des prélèvements des stations d'épuration est fixée conformément aux exigences de l’ordonnance fédérale sur la protection des eaux, du 28 octobre
 1998.
 Art. 39 Contrôles extraordinaires
 Sont considérés comme extraordinaires les contrôles résultant de pollutions constatées ou imminentes, les contrôles complémentaires résultant de déversements hors normes ou
@@ -277,6 +277,7 @@ a) Intervention
 Prix forfaitaire pour la première intervention comprenant notamment l'intervention, les frais de déplacement, les frais de dossier et de constitution du rapport d'intervention
 
 500 F
+
 Intervention d'un directeur
 
 160 F/h
@@ -285,8 +286,10 @@ Intervention d'un chef de section
 
 135 F/h
 
-Intervention d'un chimiste, d'un biologiste, d'un hydrogéologue ou d'un ingénieur
+Intervention d'un chimiste, d'un biologiste, d’un hydrogéologue ou d'un ingénieur
+
 115 F/h
+
 Intervention d'un inspecteur
 
 95 F/h
@@ -305,20 +308,20 @@ Le prix des analyses est calculé conformément au « tarif pour le contrôle of
 Chapitre VII Police de protection des eaux
 Art. 41 Organisation et missions de la police de la protection des eaux
 1 Les membres de la police de la protection des eaux rattachée au département sont assermentés et se légitiment au moyen de leur carte de légitimation, sauf si des circonstances
-exceptionnelles ou l'urgence les en empêchent.
+exceptionnelles ou l’urgence les en empêchent.
 2 La police de la protection des eaux est exercée sur l'ensemble du territoire du canton. Elle est notamment chargée :
 a) de veiller à l'observation de la législation en matière de protection des eaux en assurant une présence sur le terrain;
 b) de constater les contraventions et infractions à la législation en matière de protection des eaux;
 c) d'instruire les dossiers sur le plan administratif en procédant notamment à des auditions, en prélevant et préservant les moyens de preuves et en faisant procéder aux analyses
 nécessaires dans les cas de pollution;
 d) de transmettre, le cas échéant, les éléments déterminants recueillis à l'instance pénale compétente;
-e) de conseiller les autres services d'intervention et de secours sur le plan technique durant leurs opérations;
-f) d'assurer le suivi de l'exécution des mesures ordonnées par le département;
+e) de conseiller les autres services d’intervention et de secours sur le plan technique durant leurs opérations;
+f) d'assurer le suivi de l’exécution des mesures ordonnées par le département;
 g) de collaborer de façon coordonnée avec les différents services pouvant être impliqués dans les opérations de police de protection des eaux.
 Art. 42 Obligation d'informer
 Toute personne qui cause ou constate une pollution ou un danger imminent de pollution des eaux est tenue d'aviser le Service d'Intervention et de Secours de la Ville de Genève (118).
-Art. 43 Intervention en cas d'accident
-L'intervention en cas d'accident présentant un risque de pollution des eaux est assurée par les services d'intervention et de secours, en collaboration avec la police de la protection des
+Art. 43 Intervention en cas d’accident
+L’intervention en cas d’accident présentant un risque de pollution des eaux est assurée par les services d’intervention et de secours, en collaboration avec la police de la protection des
 eaux.
 Art. 44 Frais
 1 Les frais d'intervention des autorités et les frais de remise en état sont à la charge du perturbateur par comportement et, subsidiairement, à la charge du perturbateur par situation.
@@ -342,12 +345,19 @@ Intitulé
 
 L 2 05.01
 
-R d'exécution de la loi sur les eaux
-
-Modification : néant
+R d’exécution de la loi sur les eaux
 
 Date d'adoption
-15.03.2006
 
 Entrée en vigueur
+
+15.03.2006
+
 23.03.2006
+
+21.08.2007
+
+01.10.2007
+
+Modification :
+1. n.t. : 7/6
