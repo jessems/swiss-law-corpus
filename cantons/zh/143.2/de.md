@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "143.2"
 title: "Verordnung über den Schweizer Pass und die Identitätskarte"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/143.2-054.html"
+version: "2007-10-01"
+source: "https://zh.odat.ch/cc/143.2-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22634"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,9 +34,9 @@ Die Aufsicht über das Ausweiswesen obliegt dem Passbüro. Es erlässt die für 
 
 Das Gesuch um Aufnahme eines nachträglichen Eintrags in den Pass ist bei der antragstellenden Behörde zu stellen.
 
-###### § 5 Verlust
+###### § 5[^3] Verlust
 
-Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 AwG[^2] erfolgt bei der Kantonspolizei, der Stadtpolizei Winterthur oder der Stadtpolizei Zürich. Diese stellen die Verlustmeldungen aus und sorgen für die entsprechenden Einträge in den Registern.
+Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 AwG[^2] erfolgt bei der Kantonspolizei oder bei einer kommunalen Polizei, die über einen Anschluss an das Polizei-Informationssystem POLIS verfügt. Diese stellen die Verlustmeldungen aus und sorgen für die entsprechenden Einträge in den Registern.
 
 ###### § 6 Entzug
 
@@ -46,9 +46,9 @@ Die Anzeige des Verlustes eines Ausweises gemäss Art. 8 AwG[^2] erfolgt bei der
 
 ###### § 7 Datenbearbeitung
 
-Polizeistellen im Sinne von Art. 12 Abs. 2 lit. d AwG[^2] sind die Kantonspolizei sowie die Stadtpolizeien von Winterthur und Zürich.
+<sup>4</sup> Polizeistellen im Sinne von Art. 12 Abs. 2 lit. d AwG[^2] sind die Kantonspolizei und die mit einem Anschluss an das Polizei-Informationssystem POLIS ausgerüsteten kommunalen Polizeien.
 
-###### § 8[^3] Gebühren für den ordentlichen Pass, den biometrischen Pass und die Identitätskarte
+###### § 8[^4] Gebühren für den ordentlichen Pass, den biometrischen Pass und die Identitätskarte
 
 Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt je zur Hälfte an die Gemeinde und an den Kanton. Die ausstellende Behörde rechnet monatlich mit den antragstellenden Behörden ab. Die übrigen Gebühren sowie die Gebühr für das Biometrieerfassungszentrum verbleiben derjenigen Stelle, die sie erhebt.
 
@@ -80,4 +80,5 @@ Gebühren und Auslagen der antragstellenden und ausstellenden Behörden für im 
 
 [^1]: OS 57, 340.
 [^2]: SR 143.1.
-[^3]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 313; ABl 2006, 1065). In Kraft seit 1. September 2006.
+[^3]: Fassung gemäss RRB vom 5. September 2007 (OS 62, 402; ABl 2007, 1560). In Kraft seit 1. Oktober 2007.
+[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 313; ABl 2006, 1065). In Kraft seit 1. September 2006.
