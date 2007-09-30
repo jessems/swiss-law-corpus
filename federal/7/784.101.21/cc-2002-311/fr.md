@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er juin 2007)
+du 14 juin 2002 (Etat le 1er octobre 2007)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -418,7 +418,9 @@ RIR0507
 RIR0601
 RIR0603
 RIR0604
+RIR0702
 RIR0703
+RIR0705
 RIR0806
 RIR0808
 RIR1001
@@ -430,9 +432,6 @@ RIR1006
 RIR1007
 RIR1008
 RIR1009
-RIR1010
-RIR1011
-RIR1012
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -450,7 +449,9 @@ Installations de radiocommunication PMR/PAMR
 Terminaux pour le système global de détresse et de sûreté maritime
 Communication maritime
 Navigation maritime
+Sondes météorologiques
 Radars météorologiques
+Wind-Profiler
 Stations terriennes fixes de communication par satellite
 Stations terriennes mobiles de communication par satellite
 Systèmes d’alarme (SRD)
@@ -462,15 +463,12 @@ Implants médicaux (SRD)
 Télécommandes de modèles réduits (SRD)
 Applications à courte portée non spécifiques
 Microphones sans fil (SRD)
-Réseaux locaux sans fil (SRD)
-Identification par fréquence radio (SRD)
-Télématique des transports et du trafic routiers (SRD)
 
 2
 2
 2
 2
-3
+4
 3
 3
 6
@@ -484,25 +482,24 @@ Télématique des transports et du trafic routiers (SRD)
 3
 2
 2
+2
 3
-3
+4
 3
 2
 4
 4
 3
 5
-5
-3
-4
-2
+6
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
 Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
 le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
 l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I des O de l’OFCOM du
 7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139), du 3 juillet 2006
-(RO 2006 2915), du 15 nov. 2006 (RO 2006 4665) et du 2 mai 2007 (RO 2007 2263).
+(RO 2006 2915), du 15 nov. 2006 (RO 2006 4665), du 2 mai 2007 (RO 2007 2263) et du
+17 sept. 2007 (RO 2007 4427).
 
 7
 
@@ -514,28 +511,39 @@ Nº
 
 Titre du document
 
+Edition
+
+RIR1010
+RIR1011
+RIR1012
 RIR1013
-RIR1020
 RIR1021
 RIR1022
+RIR1023
 RIR1101
 RIR1102
 RIR1108
 
+Réseaux locaux sans fil (SRD)
+Identification par fréquence radio (SRD)
+Télématique des transports et du trafic routiers (SRD)
 Applications audio sans fil (SRD)
-6
-Transmission vidéo sans fil (SRD)
-2
-Télécommande, transmission de données et télémétrie à puissance élevée 3
+Télécommande, transmission de données et télémétrie à puissance élevée
 Applications de biotélémétrie (SRD)
+Applications à bande ultra-large (UWB)
 Equipements radioamateurs
-4
 Equipements radio CB
 Radiolocalisation (civil)
 
+3
+4
+3
+6
+3
+
 8
 
-Edition
+4
 
 Installations de télécommunication - O de l'OFCOM
 

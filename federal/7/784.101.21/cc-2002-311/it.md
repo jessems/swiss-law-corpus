@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,14 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° aprile 2007)
+del 14 giugno 2002 (Stato 1° ottobre 2007)
 
 L’Ufficio federale delle comunicazioni,
-visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971 sulle telecomunicazioni (LTC);
+visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
+sulle telecomunicazioni (LTC);
 visti gli articoli 3 capoversi 1 e 2, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3,
-20a e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli impianti di telecomunicazione (OIT),3
+20a e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli impianti di
+telecomunicazione (OIT),3
 ordina:
 Art. 1
 
@@ -399,6 +401,8 @@ Numero
 
 Titolo del documento
 
+Edizione
+
 RIR0000
 RIR0101
 RIR0102
@@ -415,7 +419,9 @@ RIR0507
 RIR0601
 RIR0603
 RIR0604
+RIR0702
 RIR0703
+RIR0705
 RIR0806
 RIR0808
 RIR1001
@@ -427,15 +433,12 @@ RIR1006
 RIR1007
 RIR1008
 RIR1009
-RIR1010
-RIR1011
-RIR1012
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
 Navigazione aeronautica
 Sorveglianza aeronautica
-Emittenti di radiodiffusione terrestri
+Emittenti di radiodiffusione terrestre
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
 Ponti radio punto a multipunto
 Ponti radio punto a punto
@@ -447,7 +450,9 @@ Impianti di radiocomunicazione PMR/PAMR
 Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare
 Comunicazione marittima
 Navigazione marittima
+Sonde meteorologiche
 Radar meteorologici
+Wind-Profiler
 Stazioni terrestri fisse di comunicazioni via satellite
 Stazioni terrestri mobili di comunicazioni via satellite
 Sistemi d’allarme (SRD)
@@ -458,83 +463,87 @@ Applicazioni induttive (SRD)
 Impiantati medici (SRD)
 Telecomandi di modelli ridotti (SRD)
 Applicazioni non specifiche a corta portata
-Microfoni senza filo (SRD)
-Reti locali senza filo (SRD)
-Identificazione per frequenze radio (SRD)
-Telematica dei trasporti e del traffico stradali (SRD)
-
-11
-
-Edizione
+Microfoni senzo filo (SRD)
 
 2
 2
 2
 2
-3
+4
 3
 3
 6
 3
+
+11
+
 2
 4
 3
 3
 2
 2
+2
 3
-3
+4
 3
 2
 4
 4
 3
 5
-5
-3
-4
-2
+6
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 19 mag. 2003 (RU 2003 1490).
 Aggiornato dal n. II cpv. 2 dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193),
 il n. I dell’O dell’UFCOM del 20 gen. 2005 (RU 2005 681), dal n. I cpv. 2 dell’O
 dell’UFCOM del 19 mag. 2005 (RU 2005 2219), dai n. I delle O dell’UFCOM del
 7 set. 2005 (RU 2005 4627), del 21 nov. 2005 (RU 2005 5139), del 3 lug. 2006
-(RU 2006 2915), del 15 nov. 2006 (RU 2006 4665) e del 2 mag. 2007 (RU 2007 2263).
+(RU 2006 2915), del 15 nov. 2006 (RU 2006 4665), del 2 mag. 2007 (RU 2007 2263) e
+del 17 set. 2007 (RU 2007 4427).
 
 7
 
 784.101.21
 
+Telecomunicazioni
+
 Numero
 
 Titolo del documento
 
+Edizione
+
+RIR1010
+RIR1011
+RIR1012
 RIR1013
-RIR1020
 RIR1021
 RIR1022
+RIR1023
 RIR1101
 RIR1102
 RIR1108
 
+Reti locali senza filo (SRD)
+Identificazione per frequenze radio (SRD)
+Telematica dei trasporti e del traffico stradali (SRD)
 Applicazioni audio senza filo (SRD)
-Trasmissione video senza filo (SRD)
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni di bio telemetria (SRD)
+Applicazioni a banda ultra larga (UWB)
 Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+3
+4
+3
+6
+3
+
 8
 
-Telecomunicazioni
-
-Edizione
-
-6
-2
-3
 4
 
 Impianti di telecomunicazione - O dell’UFCOM
