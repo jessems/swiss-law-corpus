@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.211"
 title: "Konzessionsverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/124376/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/124379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22342"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Anlage beeinflusst wird, sowie allfälliger Kanalanlagen. Die Querprofile sind i
 Längenausdehnung im Massstab der Grundbuchplankopie und in
 der Höhenausdehnung im Massstab der Querprofile zu erstellen;
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 1
 
@@ -137,7 +137,7 @@ gütlichen Einigung der Beteiligten oder im Rahmen des Entscheides
 3 Das Amt behandelt das Gesuch, sobald die schriftliche Erklärung
 der beteiligten zum Ausgang des Einspracheverfahrens vorliegt.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 3
 
@@ -202,11 +202,7 @@ Konzessionsverordnung zum Wasserwirtschaftsgesetz
 
 2 Sind für die Nutzung hohe Investitionskosten erforderlich und
 sind die Auswirkungen der Nutzungen auf das Gewässer für längere
-Zeit überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden.
-Dauernde Eingriffe in Grundwasserleiter, Inanspruchnahmen von
-Oberflächengewässern für Auffüllungen und Ufermauern sowie für
-Strassenbauvorhaben und Leitungen im Sinne von § 76 Abs. 2 des
-Gesetzes werden nicht befristet.
+Zeit überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden.12
 
 § 14. 1 Das Amt für Abfall, Wasser, Energie und Luft8 kontrol- Ausführungsliert die vollendete Anlage. Es kann auch Dritte mit der Kontrolle kontrolle
 beauftragen. Aufwendige Kontrollen werden den Berechtigten verrechnet. Bei Wasserkraftanlagen wird auf Kosten der Berechtigten ein
@@ -231,18 +227,17 @@ III. Besondere Bestimmungen
 für Anlagen von mehr als 300 kW Bruttoleistung innerhalb des Kantonsgebietes und nimmt zuhanden der Behörden anderer Kantone
 bzw. der Bundesbehörden Stellung zu Vorhaben an Gewässern, die im
 Gebiet mehrerer Kantone liegen oder die Landesgrenze bilden.
+2 Zur Feststellung und Bereinigung von ehehaften Rechten, für die
+noch keine Konzession vorliegt, führt die Baudirektion nach Bedarf
+ein Aufgebotsverfahren mit Publikation im Amtsblatt durch.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 5
 
 724.211
 
 Konzessionsverordnung zum Wasserwirtschaftsgesetz
-
-2 Zur Feststellung und Bereinigung von ehehaften Rechten, für die
-noch keine Konzession vorliegt, führt die Baudirektion nach Bedarf
-ein Aufgebotsverfahren mit Publikation im Amtsblatt durch.
 
 Nutzungserweiterungen
 
@@ -264,17 +259,27 @@ Baudirektion vorläufig genehmigten Plänen durchzuführen. Die Bestimmungen der
 kann im Plangenehmigungsverfahren nur Einsprache erhoben werden, wenn die konzessionierte Nutzung überschritten wird.
 
 2. Grundwassernutzung
+Öffentliche
+Grundwasservorkommen
+
+§ 18 a.11 Grundwasservorkommen mit einer Abflussmenge Q347
+von über 10 l/min und aus solchen aufstossende Quellen sind öffentlich.
+
 Bestehende
 Rechte
 
-§ 19. 1 Grundwassernutzungsanlagen bleiben im ursprünglichen
-Umfang unbefristet, wenn sie
+§ 19.11 1 Anlagen zur Nutzung von Grundwasser unter Einschluss
+des Quellwassers bleiben im ursprünglichen Umfang unbefristet, wenn
+sie
 a. vor dem 2. Februar 1919 im Sinne von § 137bis EG zum ZGB2 an
 Grundwasservorkommen mit einer mittleren Stärke von mehr als
 300 l/min erstellt, im Aufgebotsverfahren vom 18. Februar 1920
 angemeldet und seither ständig genutzt wurden oder wenn sie
-b. vor dem 1. Januar 1968 im Sinne von § 45 des Wassergesetzes (Fassung vom 2. Juli 1967)4 in Grundwasservorkommen bis 300 l/min
-mittlere Stärke erstellt und seither ständig genutzt wurden.
+b. vor dem 1. Januar 1968 (Inkrafttreten der vom 2. Juli 1967 datierten
+Revision des Wasserbaugesetzes vom 15. Dezember 19014) bei
+Grundwasservorkommen mit einer Abflussmenge Q347 über 10 l/min
+und einer mittleren Stärke nicht über 300 l/min erstellt und seither
+ständig genutzt wurden.
 2 Umbauten und Nutzungsänderungen unterstehen den neuen
 Bestimmungen. Für wesentliche Erweiterungen und für die Erhöhung
 der Förderleistung um mindestens 20% wird eine neue Konzession
@@ -311,7 +316,7 @@ wasserleiter
 Bundesgesetzes über den Schutz der Gewässer6 beurteilt.
 2 Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q347 mit Rückgabe werden nach Art. 30 lit. b des Bundesgesetzes über den Schutz der Gewässer6 beurteilt, wobei eine angemessene Restwassermenge festzusetzen ist.
 
-1. 10. 06 - 54
+1. 10. 07 - 58
 
 7
 
@@ -349,6 +354,22 @@ Rechts
 § 28. Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den
 gleichen Zeitpunkt werden aufgehoben: . . .7
 
+8
+
+Konzessionsverordnung zum Wasserwirtschaftsgesetz
+
+724.211
+
+Übergangsbestimmung zur Änderung vom 15. August 2007
+(OS 62, 348)
+1 Bestehende noch unbefristete Konzessionen sind nachträglich zu
+befristen.
+2 Bei der Festlegung der Restlaufzeit sind insbesondere die bisherige Konzessionsdauer sowie der Zeitpunkt und der Umfang der
+neuesten Investitionen zu berücksichtigen.
+3 Für die Erneuerung nachträglich befristeter Konzessionen gelten
+dieselben Bestimmungen wie für Konzessionen, die von Anfang an
+befristet waren.
+
 1
 
 OS 52, 276.
@@ -364,6 +385,12 @@ LS 230.
 2005.
 10 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+11 Eingefügt durch RRB vom 15. August 2007 (OS 62, 348; ABl 2007, 1483). In
+Kraft seit 1. Oktober 2007.
+12 Fassung gemäss RRB vom 15. August 2007 (OS 62, 348; ABl 2007, 1483). In
+Kraft seit 1. Oktober 2007.
 2
 
-8
+1. 10. 07 - 58
+
+9
