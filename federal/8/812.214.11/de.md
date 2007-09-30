@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20070701-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Juli 2007)
+vom 9. November 2001 (Stand am 1. Oktober 2007)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -51,8 +51,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
 6
-Fassung gemäss Ziff. I der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 1841).
+Fassung gemäss Ziff. I der V des Instituts vom 29. Juni 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 3665).
 7
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
 kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen
@@ -67,7 +67,8 @@ b.
 
 Heilmittel
 
-Pharmacopoea Helvetica, 10. Ausgabe (Ph. Helv. 10), vom Mai 20068.
+Pharmacopoea Helvetica, 10. Ausgabe (Ph. Helv. 10), vom Mai 20068 und
+Supplement 10.1 zur Pharmacopoea Helvetica vom Juni 20078.
 
 Art. 1a9
 
