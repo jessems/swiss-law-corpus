@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.21"
 title: "Gebührenverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/120901/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/120902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21879"
 format: "pdf"
 ---
@@ -23,9 +23,8 @@ lichen Oberflächengewässern, für Eingriffe in die Grundwasserleiter,
 für die Inanspruchnahme von öffentlichen Oberflächengewässern und
 für Materialentnahmen aus öffentlichen Gewässern erhebt der Staat je
 nach Art der Nutzung einmalige Verleihungsgebühren und wiederkehrende Nutzungsgebühren. Vorbehalten bleibt § 22.
-§ 2. Die erstmalige Festsetzung der Gebühren im Einzelfall er- Zuständigkeiten
-folgt in der Regel mit der Konzessionserteilung oder durch besondere
-Verfügung der Baudirektion.
+§ 2. Die erstmalige Festsetzung der Gebühren im Einzelfall erfolgt Zuständigkeiten
+in der Regel mit der Konzessionserteilung oder durch besondere Verfügung der Baudirektion.
 § 3. Die in dieser Verordnung festgesetzten Gebührentarife Teuerungswerden durch die Baudirektion der Teuerung angepasst, wenn diese anpassung
 gegenüber der letzten Festsetzung wenigstens 5% beträgt. Massgebend ist der zürcherische Index der Konsumentenpreise am 1. April
 des Vorjahres.
@@ -36,15 +35,15 @@ Verzugszins von 5%.
 § 4. Bei erheblichem öffentlichem Interesse können die Gebüh- Öffentliches
 Interesse
 ren herabgesetzt, oder es kann ganz auf sie verzichtet werden.
-§ 5. Verleihungs- und Benützungsgebühren sowie Wasserzinse Bestehende
+§ 5.8 Verleihungs- und Benützungsgebühren sowie Wasserzinse Bestehende
 entfallen für Anlagen gemäss § 19 Abs. 1 der Konzessionsverordnung Rechte
-zum Wasserwirtschaftsgesetz2, soweit diese nicht wesentlich erweitert
-oder deren Förderleistung nicht um mehr als 20% erhöht wird.
+zum Wasserwirtschaftsgesetz2, soweit diese nicht erweitert oder deren
+Förderleistung nicht erhöht wird.
 § 6. Wer um eine Konzession nachsucht oder über eine solche Unterlagen
 verfügt, hat die für die Festsetzung der Gebühren erforderlichen
 Unterlagen zur Verfügung zu stellen und die notwendigen Messeinrichtungen auf seine Kosten zu installieren.
 
-1. 1. 02 - 35
+1. 10. 07 - 58
 
 1
 
@@ -87,8 +86,9 @@ ist eine Verleihungsgebühr in der Höhe der voraussichtlichen Jahresgebühr, mi
 die Festsetzungen gemäss §§ 12 und 13. Bei Konzessionserneuerungen
 wird die Verleihungsgebühr auf zwei Drittel ermässigt. Bei einem Umbau oder einer Erweiterung von Anlagen während der Konzessionsdauer wird sie nur für die Nutzungssteigerung erhoben.
 
-II.6 Gebühren für die Nutzung von Grund- und Oberflächenwasser
-zu Trink-, Brauch- und Bewässerungszwecken und für Wärmeund Kälteanlagen sowie für Grundwasserabsenkungen
+II. Gebühren für die Nutzung von Grund- und Oberflächenwasser
+zu Trink-, Brauch- und Bewässerungszwecken und für Wärme- und
+Kälteanlagen sowie für Grundwasserabsenkungen6
 Nutzung
 zu Trink- und
 Brauchzwecken
@@ -102,7 +102,7 @@ folgende Verleihungs- und Nutzungsgebühren zu entrichten:
 
 Gebührenverordnung zum Wasserwirtschaftsgesetz
 
-a) Entnahmen bis 1000 l/min:
+a. Entnahmen bis 1000 l/min:
 
 Nutzung des Grundwassers
 (gemäss Höchstleistungsfähigkeit
@@ -126,7 +126,7 @@ Fr. 2.20
 pro l/min pro l/min
 Die Gebühren für landwirtschaftliche Bewässerungen werden auf
 Grund der zugelassenen Nutzungsdauer und gesamthaft ohne Berücksichtigung allfälliger Kehrordnungen berechnet.
-b) Entnahmen von mehr als 1000 l/min:
+b. Entnahmen von mehr als 1000 l/min:
 Einmalige
 Verleihungsgebühr:
 
@@ -156,13 +156,13 @@ Wasserbezug des Vorjahres
 pro 1000 m3
 Bestehende Wiesenbewässerungsanlagen sind von der Entrichtung
 von Gebühren befreit, wenn keine Pumpen verwendet werden.
-§ 13. Für Wärmeentnahmen aus dem Gewässer und für Kühl- Nutzung für
+§ 13. 1 Für Wärmeentnahmen aus dem Gewässer und für Kühl- Nutzung für
 wassereinleitungen bis 800 kW in das Gewässer sind eine Verleihungs- Wärme- und
 gebühr und eine jährliche Nutzungsgebühr von Fr. 5.50 pro kW maxi- Kälteanlagen
 mal zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu
 entrichten.7
 
-1. 1. 02 - 35
+1. 10. 07 - 58
 
 3
 
@@ -170,7 +170,7 @@ entrichten.7
 
 Gebührenverordnung zum Wasserwirtschaftsgesetz
 
-Für Kühlwassereinleitungen über 800 kW in das Gewässer wird
+2 Für Kühlwassereinleitungen über 800 kW in das Gewässer wird
 eine Verleihungsgebühr von Fr. 5.50 pro kW maximal zulässigem
 Wärmeeintrag und eine jährliche Nutzungsgebühr, die sich aus einem
 Leistungspreis und einem Arbeitspreis zusammensetzt, erhoben. Der
@@ -178,32 +178,31 @@ Leistungspreis beträgt Fr. 2.75 pro kW maximal zulässigem Wärmeeintrag. Der A
 Monaten Januar bis März und Oktober bis Dezember des Vorjahres
 eingetragen wurde, bzw. Fr. 278 pro GWh, die in den Monaten April
 bis September des Vorjahres eingetragen wurde.7
-Die Baudirektion kann in Sonderfällen die Gebühren pauschal
+3 Die Baudirektion kann in Sonderfällen die Gebühren pauschal
 festsetzen, wobei die vorstehenden Bemessungsregeln Richtwerte sind.
-Findet mit der gleichen Anlage sowohl eine Wärmeentnahme als
+4 Findet mit der gleichen Anlage sowohl eine Wärmeentnahme als
 auch ein Wärmeeintrag in das Gewässer statt, so wird für die Gebührenerhebung nur der Sachverhalt berücksichtigt, der die höhere
 Gebühr ergibt.
+
 Grundwasserabsenkungen
 
-§ 14. Für Grundwasserabsenkungen zur Erstellung von Bauten
+§ 14. 1 Für Grundwasserabsenkungen zur Erstellung von Bauten
 und Anlagen sind folgende Gebühren pro Jahr zu entrichten:
-a) Bei Pumpenleistungen bis 1000 l/min:
+a. Bei Pumpenleistungen bis 1000 l/min:
 Fr. 4 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen;
-b) Bei Pumpenleistungen von mehr als 1000 l/min:
+b. Bei Pumpenleistungen von mehr als 1000 l/min:
 Fr. 2 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 16.65 pro 1000 m3 geförderten Wassers. Fehlen
 Messeinrichtungen, wird ein Dauerbetrieb mit der vollen Höchstleistungsfähigkeit der Pumpen verrechnet.7
-Die Gebühren werden pro rata temporis in Rechnung gestellt. Sie
+2 Die Gebühren werden pro rata temporis in Rechnung gestellt. Sie
 betragen in jedem einzelnen Fall jedoch mindestens Fr. 300.
-Bei Erteilung der Konzession bzw. der Bewilligung ist der voraussichtliche Gebührenbetrag zu entrichten. Abrechnungsdifferenzen,
+3 Bei Erteilung der Konzession bzw. der Bewilligung ist der voraussichtliche Gebührenbetrag zu entrichten. Abrechnungsdifferenzen,
 die grösser als Fr. 100 sind, werden zurückvergütet oder nachbezogen.
-Für rückversickertes Wasser wird keine Gebühr erhoben.
+4 Für rückversickertes Wasser wird keine Gebühr erhoben.
 
 III. Gebühren für die Wasserkraftnutzung
 Wasserzinse
 
-§ 15. Die Nutzungsgebühren bemessen sich nach dem jeweiligen
-bundesrechtlichen Höchstansatz pro Kilowatt wasserzinspflichtiger
-Bruttoleistung (BkW):
+§ 15. 1 Die Nutzungsgebühren bemessen sich nach dem jeweiligen bundesrechtlichen Höchstansatz pro Kilowatt wasserzinspflichtiger Bruttoleistung (BkW):
 0– 70 BkW: 60% des Höchstansatzes
 70– 500 BkW: 70% des Höchstansatzes
 500–1000 BkW: 80% des Höchstansatzes
@@ -214,9 +213,9 @@ Gebührenverordnung zum Wasserwirtschaftsgesetz
 
 724.21
 
-Bei Anlagen mit nur teilweise zinspflichtiger Leistung ist für den
+2 Bei Anlagen mit nur teilweise zinspflichtiger Leistung ist für den
 Gebührenansatz die Gesamtleistung massgebend.
-Bei Anlagen mit einer Gesamtleistung von weniger als 500 BkW
+3 Bei Anlagen mit einer Gesamtleistung von weniger als 500 BkW
 kann auf die Erhebung des Wasserzinses ganz oder teilweise verzichtet
 werden, wenn der Konzessionsinhaber nachweist, dass die Anlage den
 Grundsätzen von § 2 des Gesetzes entspricht.
@@ -224,7 +223,8 @@ Grundsätzen von § 2 des Gesetzes entspricht.
 IV. Gebühren für die Inanspruchnahme von öffentlichen Oberflächengewässern
 § 16. Für die Gebührenberechnung ist diejenige Fläche mass- Beanspruchte
 gebend, welche faktisch oder auf Grund von Abgrenzungseinrichtun- Fläche
-gen, wie Pfähle, Ketten, schwimmende Balken, Ufermauern, dem Gemeingebrauch weitgehend entzogen wird. Die beanspruchte Fläche
+gen, wie Pfähle, Ketten, schwimmende Balken, Ufermauern, dem
+Gemeingebrauch weitgehend entzogen wird. Die beanspruchte Fläche
 wird in der Regel in der Konzession planlich festgelegt.
 § 17. Für bewilligungspflichtige langdauernde und intensive In- Lang
 anspruchnahmen, insbesondere zu baulichen Zwecken, ist eine jähr- andauernde
@@ -237,21 +237,20 @@ rückliegender Grundstücke in der Bauzone und wird periodisch der
 Entwicklung angepasst.
 § 18. Hängt die Intensität der erlaubten Nutzung vom Geschäfts- Gewerbliche
 gang des vom Konzessionär betriebenen Gewerbes ab, können neben Nutzung
-der Grundgebühr für die übliche Nutzung variable Abgaben festgesetzt werden, die in ihrer Höhe von dem die Nutzung beeinflussenden
-wirtschaftlichen Sachverhalt abhängig sind.
+der Grundgebühr für die übliche Nutzung variable Abgaben festgesetzt werden, die in ihrer Höhe von dem die Nutzung beeinflussenden wirtschaftlichen Sachverhalt abhängig sind.
 § 19.7 Für Bootsunterstände, Bootssteganlagen, Pontons, Boots- Anlagen
 liegeplätze und ähnliche Anlagen zu privater Nutzung wird eine jähr- zu privater
 liche Nutzungsgebühr von Fr. 16.65 je beanspruchten Quadratmeter Nutzung
 erhoben.
-§ 20.7 Für im öffentlichen Interesse liegende Bootsstationierungs- Anlagen
-anlagen wird eine jährliche Nutzungsgebühr von Fr. 6.60 je bean- im öffentlichen
+§ 20.7 1 Für im öffentlichen Interesse liegende Bootsstationie- Anlagen
+rungsanlagen wird eine jährliche Nutzungsgebühr von Fr. 6.60 je bean- im öffentlichen
 Interesse
 spruchten Quadratmeter erhoben.
-Bei Bootsvermietungsanlagen sowie bei Stationierungsanlagen
+2 Bei Bootsvermietungsanlagen sowie bei Stationierungsanlagen
 von Sportvereinen kann die jährliche Nutzungsgebühr bis auf Fr. 3.30
 je beanspruchten Quadratmeter reduziert werden.
 
-1. 1. 02 - 35
+1. 10. 07 - 58
 
 5
 
@@ -265,19 +264,19 @@ Stationierungsbojen
 
 Leitungen
 
-§ 22.7 Für im Gewässergebiet verlegte Leitungen sind folgende
+§ 22.7 1 Für im Gewässergebiet verlegte Leitungen sind folgende
 einmalige Nutzungsgebühren geschuldet:
-a) bis zu Lichtweiten von 200 mm
+a. bis zu Lichtweiten von 200 mm
 Fr. 13 je Laufmeter
-b) bei Lichtweiten von 201 bis 500 mm
+b. bei Lichtweiten von 201 bis 500 mm
 Fr. 18 je Laufmeter
-c) bei Lichtweiten von 501 bis 800 mm
+c. bei Lichtweiten von 501 bis 800 mm
 Fr. 22 je Laufmeter
-d) bei Lichtweiten von 801 bis 1200 mm
+d. bei Lichtweiten von 801 bis 1200 mm
 Fr. 27 je Laufmeter
-e) bei Lichtweiten über 1200 mm
+e. bei Lichtweiten über 1200 mm
 Fr. 40 je Laufmeter
-Für Leitungen, die innerhalb dreier Monate wieder entfernt werden, werden keine Nutzungsgebühren erhoben.
+2 Für Leitungen, die innerhalb dreier Monate wieder entfernt werden, werden keine Nutzungsgebühren erhoben.
 
 Vorübergehende
 Inanspruchnahmen
@@ -295,7 +294,7 @@ und Steinen
 VI. Übergangs- und Schlussbestimmungen
 Übergangsbestimmungen
 
-§ 25. Innerhalb dreier Jahre nach Inkrafttreten dieser Verordnung sind bei bestehenden Nutzungen gemäss § 12 Abs. 1 lit. b Einrichtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse
+§ 25. 1 Innerhalb dreier Jahre nach Inkrafttreten dieser Verordnung sind bei bestehenden Nutzungen gemäss § 12 Abs. 1 lit. b Einrichtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse
 eines vollen Kalenderjahres wird für die Bestimmung der jährlichen
 Nutzungsgebühren ein dauernder Betrieb mit einem Viertel der
 Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen.
@@ -310,26 +309,29 @@ Gebührenverordnung zum Wasserwirtschaftsgesetz
 
 724.21
 
-Bei bestehenden Kühlwassereinleitungen gemäss § 13 Abs. 2 sind
+2 Bei bestehenden Kühlwassereinleitungen gemäss § 13 Abs. 2 sind
 innerhalb dreier Jahre nach Inkrafttreten dieser Verordnung Einrichtungen zur Messung des Wärmeeintrags in das Gewässer zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahres wird für die Bestimmung der jährlichen Nutzungsgebühren ein
 dauernder Betrieb mit der Hälfte des maximal zulässigen Wärmeeintrags in kW angenommen. Fehlen bei bestehenden Einleitungen
 nach vier Jahren seit Inkrafttreten dieser Verordnung die Messergebnisse eines vollen Kalenderjahres, wird für die Bestimmung der jährlichen Nutzungsgebühren ein Dauerbetrieb mit dem maximal zulässigen Wärmeeintrag in kW angenommen. Die gleiche Regelung gilt,
 wenn nach Ablauf eines vollen Kalenderjahres seit der Betriebsaufnahme bei neuen Nutzungen keine Messergebnisse vorliegen.
+
 § 26. Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den Inkrafttreten
 gleichen Zeitpunkt werden aufgehoben: . . .3
 
 1
 
 OS 52, 269.
-724.11.
+LS 724.11.
 3 Text siehe OS 52, 269.
 4 Fassung gemäss Verfügung vom 20. April 1994 (OS 52, 654). In Kraft seit
 1. Januar 1995.
 5 Eingefügt durch RRB vom 8. Mai 1996 (OS 53, 351). In Kraft seit 1. Juni 1996.
 6 Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 351). In Kraft seit 1. Juni 1996.
 7 Fassung gemäss Verfügung vom 9. Mai 2001 (OS 56, 616). In Kraft seit 1. Januar 2002.
+8 Fassung gemäss RRB vom 15. August 2007 (OS 62, 347; ABl 2007, 1483). In
+Kraft seit 1. Oktober 2007.
 2
 
-1. 1. 02 - 35
+1. 10. 07 - 58
 
 7
