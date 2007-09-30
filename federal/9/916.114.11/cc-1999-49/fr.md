@@ -4,8 +4,8 @@ sr: "916.114.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/49"
 title: "Ordonnance du 7 décembre 1998 sur la culture et la transformation des betteraves sucrières (Ordonnance sur le sucre)"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20051001-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/49/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-49-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des betteraves sucrières
 916.114.11
 
 (Ordonnance sur le sucre)
-du 7 décembre 1998 (Etat le 28 juin 2005)
+du 7 décembre 1998 (Etat le 1er octobre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 54 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -36,9 +36,8 @@ Art. 23
 Rémunération
 
 Pour accomplir le mandat de transformation selon l’art. 54 LAgr, la SAF obtient de
-la Confédération, entre le 1er octobre 2005 et le 30 septembre 2007 (période de
-rémunération), un montant annuel de 28,8 millions de francs la première année et de
-26,3 millions de francs la deuxième année.
+la Confédération, entre le 1er octobre 2007 et le 30 septembre 2009 (période de
+rémunération), un montant annuel de 15 millions de francs.
 Art. 3
 
 Organisation des planteurs; production suisse
@@ -60,6 +59,7 @@ nance.
 2 Il contrôle chaque année l’accomplissement du mandat de transformation par la
 
 SAF.
+
 RO 1999 413
 1
 RS 910.1
@@ -67,8 +67,8 @@ RS 910.1
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er oct. 2004
 (RO 2004 567).
 3
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 2537).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er oct. 2007
+(RO 2007 6263).
 
 1
 
