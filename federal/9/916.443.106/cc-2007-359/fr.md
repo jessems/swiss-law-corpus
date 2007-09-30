@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20070701-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ d’animaux et de produits animaux
 
 916.443.106
 
-(Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er juillet 2007)
+(Ordonnance sur les contrôles, OITE)
+du 16 mai 2007 (Etat le 1er octobre 2007)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -122,7 +122,6 @@ Les ordonnances ci-dessous sont modifiées comme suit:
 1. Ordonnance du DFE du 22 septembre 1997 sur l’agriculture biologique7
 Art. 16d, al. 1
 ...
-
 Annexe 9, ch. 17
 ...
 
@@ -134,7 +133,8 @@ Annexe 9, ch. 17
 
 RS 0.916.026.81
 http://www.bvet.admin.ch/ein_ausfuhr/?lang=fr
-RS 910.181. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 910.181. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 Ordonnance sur les contrôles OITE
 
@@ -202,7 +202,7 @@ RS 817.190.1. La modification mentionnée ci-dessous est insérée dans ladite o
 
 Agriculture
 
-Annexe 1
+Annexe 19
 (art. 3, al. 1)
 
 Actes de la Communauté européenne relatifs aux conditions
@@ -237,12 +237,11 @@ et de la Roumanie
 
 2. bovins vivants
 
-Règlement 339/2006 de la Commission du 24 février 2006
-modifiant l’annexe XI du règlement (CE) no 999/2001 du
-Parlement européen et du Conseil en ce qui concerne les règles
-d’importation des bovins vivants et des produits d’origine
-bovine, ovine et caprine
-(JO L 55 du 25.2.2006, p. 5)
+Décision 2007/453/CE de la Commission du 29 juin 2007
+déterminant le statut au regard de l’ESB des Etats membres ou
+des pays tiers, ou de leurs régions, en fonction de leur risque
+d’ESB
+(JO L 172 du 30.6.2007, p. 84)
 
 3. équidés vivants
 
@@ -258,10 +257,12 @@ de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
 la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
-(législation vétérinaire et phytosanitaire), de la pêche, de la
-politique des transports, de la fiscalité, des statistiques, de la
+
+9
 
 4
+
+Mise à jour selon le ch. I de l'O du DFE du 5 sept. 2007 (RO 2007 4385).
 
 Ordonnance sur les contrôles OITE
 
@@ -271,6 +272,8 @@ Catégorie
 
 Texte législatif communautaire
 
+(législation vétérinaire et phytosanitaire), de la pêche, de la
+politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
@@ -316,8 +319,8 @@ règlements et décisions adoptés dans les domaines de la libre
 circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la concurrence,
 de l’agriculture (y compris la législation vétérinaire et phytosanitaire), de la politique des transports, de la fiscalité, des
 statistiques, de l’énergie, de l’environnement, de la coopération
-dans les domaines de la justice et des affaires intérieures, de
-l’union douanière, des relations extérieures, de la politique
+dans les domaines de la justice et des affaires intérieures,
+de l’union douanière, des relations extérieures, de la politique
 étrangère et de sécurité commune et des institutions, en raison
 de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
@@ -330,10 +333,6 @@ Décision 2004/639/CE de la Commission du 6 septembre 2004
 établissant les conditions d’importation de sperme d’animaux
 domestiques de l’espèce bovine
 (JO L 292 du 15.9.2004, p. 21)
-modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
-la Commission du 23 octobre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation des
 
 5
 
@@ -345,6 +344,10 @@ Agriculture
 
 Texte législatif communautaire
 
+modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
+la Commission du 23 octobre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de
+la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
@@ -402,8 +405,19 @@ la Communauté et les conditions de quarantaine qui leur sont
 applicables
 (JO L 84 du 24.3.2007, p. 7)
 
-10. viandes de gibier sauvage, de gibier d’élevage et
-de lapin
+6
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
+10. viandes de gibier
+sauvage, de gibier d’élevage
+et de lapin
 
 Décision 2000/585/CE de la Commission du 7 septembre 2000
 définissant les conditions sanitaires et de police sanitaire ainsi
@@ -412,17 +426,6 @@ viandes de gibier sauvage, de gibier d’élevage et de lapin en
 provenance de pays tiers et abrogeant les décisions 97/217/CE,
 97/218/CE, 97/219/CE et 97/220/CE de la Commission
 (JO L 251 du 6.10.2000, p. 1)
-
-6
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -434,6 +437,7 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 11. produits destinés à la
 consommation humaine
 
@@ -474,15 +478,6 @@ les matières de catégorie 3 et le lisier utilisés dans les usines de
 compostage
 (JO L 117 du 13.05.2003 p. 10)
 
-14. gélatine photographique
-
-Décision 2004/407/CE de la Commission du 26 avril 2004
-portant mesures sanitaires et de certification transitoires, en
-vertu du règlement (CE) no 1774/2002 du Parlement européen
-et du Conseil, en ce qui concerne l’importation de gélatine
-photographique en provenance de certains pays tiers
-(JO L 151 du 30.04.2004, p. 63)
-
 7
 
 916.443.106
@@ -492,6 +487,15 @@ Agriculture
 Catégorie
 
 Texte législatif communautaire
+
+14. gélatine photographique
+
+Décision 2004/407/CE de la Commission du 26 avril 2004
+portant mesures sanitaires et de certification transitoires, en
+vertu du règlement (CE) no 1774/2002 du Parlement européen
+et du Conseil, en ce qui concerne l’importation de gélatine
+photographique en provenance de certains pays tiers
+(JO L 151 du 30.04.2004, p. 63)
 
 15. lait
 
@@ -544,12 +548,6 @@ Décision 2004/616/CE de la Commission du 26 juillet 2004
 pour les importations de sperme d’équidés en provenance de
 pays tiers
 (JO L 278 du 27.08.2004, p. 64)
-modifiée en dernier lieu par le règlement (CE) no 1792/2006
-de la Commission du 23 octobre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation des
-personnes, de la politique de la concurrence, de l’agriculture
-(législation vétérinaire et phytosanitaire), de la pêche, de la
 
 8
 
@@ -561,6 +559,12 @@ Catégorie
 
 Texte législatif communautaire
 
+modifiée en dernier lieu par le règlement (CE) no 1792/2006
+de la Commission du 23 octobre 2006 portant adaptation de
+certains règlements et décisions adoptés dans les domaines de
+la libre circulation des marchandises, de la libre circulation des
+personnes, de la politique de la concurrence, de l’agriculture
+(législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
@@ -616,14 +620,6 @@ douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
 
-6. produits d’origine animale
-
-Règlement (CE) no 854/2004 du Parlement Européen et du
-Conseil du 29 avril 2004 fixant les règles spécifiques
-d’organisation des contrôles officiels concernant les produits
-d’origine animale destinés à la consommation humaine
-(JO L 139 du 30.4.2004, p. 206)
-
 9
 
 916.443.106
@@ -633,6 +629,14 @@ Agriculture
 Catégorie
 
 Texte législatif communautaire
+
+6. produits d’origine animale
+
+Règlement (CE) no 854/2004 du Parlement Européen et du
+Conseil du 29 avril 2004 fixant les règles spécifiques
+d’organisation des contrôles officiels concernant les produits
+d’origine animale destinés à la consommation humaine
+(JO L 139 du 30.4.2004, p. 206)
 
 7. viandes
 de volaille
@@ -681,6 +685,17 @@ Décision 97/468/CE de la Commission du 7 juillet 1997
 en provenance desquels les Etats membres autorisent les
 importations de viandes de gibier sauvage
 (JO L 199 du 26.7.1997, p. 62)
+
+10
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
 la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -692,17 +707,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-10
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 10. viandes hachées et
 préparations de viande
 
@@ -750,6 +754,17 @@ en provenance desquels les Etats membres autorisent les
 importations de lait et de produits à base de lait destinés à la
 consommation humaine
 (JO L 101 du 18.4.1997, p. 46)
+
+11
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -761,17 +776,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-11
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 13. sperme d’animaux
 domestiques de l’espèce
 bovine
@@ -828,6 +832,16 @@ produits de la pêche et de l’aquaculture destinés à la
 consommation humaine et importés du Myanmar
 (JO L 84 du 28.3.2002, p. 73)
 
+12
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
 17. produits de la pêche
 
 Décision 2006/236/CEE de la Commission du 21 mars 2006
@@ -842,16 +856,6 @@ Décision 2006/199/CEE de la Commission du 22 février 2006
 fixant les conditions particulières d’importation des produits de
 la pêche originaires des Etats-Unis d’Amérique
 (JO L 71 du 10.3.2006, p. 17)
-
-12
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
 
 19. mollusques, leurs œufs et
 leurs gamètes
@@ -900,6 +904,17 @@ Décision 92/260/CEE de la Commission du 10 avril 1992,
 relative aux conditions sanitaires et à la certification sanitaire
 requises pour l’admission temporaire de chevaux enregistrés
 (JO L 130 du 15.5.1992, p. 67)
+
+13
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -911,17 +926,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-13
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 4. chevaux enregistrés
 en vue des courses,
 de la compétition et de
@@ -972,6 +976,17 @@ relative aux conditions sanitaires et à la certification sanitaire
 requises pour les importations d’équidés enregistrés ainsi que
 d’équidés d’élevage et de rente
 (JO L 86 du 6.4.1993, p. 16)
+
+14
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -983,17 +998,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
-
-14
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif communautaire
-
 7. équidés
 
 Décision 94/467/CE de la Commission du 13 juillet 1994,
@@ -1034,6 +1038,16 @@ certification vétérinaire, et modifiant les décisions 93/342/CEE,
 2000/585/CE et 2003/812/CE
 (JO L 295 du 25.10.2006, p. 1)
 
+15
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 10. œufs
 
 Décision 2006/696/CE de la Commission du 28 août 2006
@@ -1057,17 +1071,6 @@ mollusques, de leurs œufs et de leurs gamètes, aux fins
 d’élevage, d’engraissement, de reparcage ou de consommation
 humaine
 (JO L 302 du 20.11.2003, p. 22)
-
-15
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par la décision 2007/158/CE de la
 Commission du 7 mars 2007 modifiant les décisions
 2003/804/CE et 2003/858/CE de la Commission en ce qui
@@ -1075,6 +1078,7 @@ concerne l’importation de poissons et de mollusques vivants
 destinés à la consommation humaine en provenance des pays
 tiers dont la liste figure dans le règlement (CE) no 2076/2005
 (JO L 68 du 8.3.2007, p. 10)
+
 12. poissons d’aquaculture
 vivants, leurs œufs et leurs
 gamètes
@@ -1109,19 +1113,6 @@ la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
-politique sociale et de l’emploi, de l’environnement, de l’union
-douanière et des relations extérieures, en raison de l’adhésion
-de la Bulgarie et de la Roumanie
-(JO L 362 du 20.12.2006, p. 1)
-
-14. sperme d’animaux
-domestiques de l’espèce
-bovine
-
-Décision 2004/639/CE de la Commission du 6 septembre 2004
-établissant les conditions d’importation de sperme d’animaux
-domestiques de l’espèce bovine
-(JO L 292 du 15.09.2004, p. 21)
 
 16
 
@@ -1133,6 +1124,18 @@ Catégorie
 
 Texte législatif communautaire
 
+politique sociale et de l’emploi, de l’environnement, de l’union
+douanière et des relations extérieures, en raison de l’adhésion
+de la Bulgarie et de la Roumanie
+(JO L 362 du 20.12.2006, p. 1)
+14. sperme d’animaux
+domestiques de l’espèce
+bovine
+
+Décision 2004/639/CE de la Commission du 6 septembre 2004
+établissant les conditions d’importation de sperme d’animaux
+domestiques de l’espèce bovine
+(JO L 292 du 15.09.2004, p. 21)
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -1144,6 +1147,7 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 15. sperme d’animaux
 domestiques de l’espèce
 porcine
@@ -1181,23 +1185,23 @@ concernant les exigences sanitaires et la certification
 vétérinaire applicables aux importations dans la Communauté
 européenne d’ovules et d’embryons de l’espèce équine
 (JO L 230 du 11.9.1996, p. 28)
+
+17
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif communautaire
+
 modifiée en dernier lieu par la décision 2000/284/CE de la
 Commission, du 31 mars 2000, établissant la liste des centres
 agréés de collecte de sperme pour les importations de sperme
 d’équidés en provenance de pays tiers et modifiant les
 décisions 96/539/CE et 96/540/CE
 (JO L 94 du 14.4.2000, p. 35)
-
-17
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
-
 18. échanges et importations
 d’animaux, de spermes,
 d’ovules et d’embryons
@@ -1254,6 +1258,16 @@ vétérinaire, et modifiant les décisions 93/342/CEE,
 2000/585/CE et 2003/812/CE
 (JO L 295 du 25.10.2006, p. 1)
 
+18
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
 22. viandes de gibier
 sauvage, de gibier
 d’élevage et de lapin
@@ -1265,17 +1279,6 @@ viandes de gibier sauvage, de gibier d’élevage et de lapin en
 provenance de pays tiers et abrogeant les décisions 97/217/CE,
 97/218/CE, 97/219/CE et 97/220/CE de la Commission
 (JO L 251 du 06.10.2000, p. 1)
-
-18
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -1287,6 +1290,7 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 23. produits à base de viande
 
 Décision 2005/432/CE de la Commission du 3 juin 2005
@@ -1324,6 +1328,16 @@ certification vétérinaire pour les préparations de viandes en
 transit ou temporairement entreposées dans la Communauté
 (JO L 154 du 30.4.2004, p. 66)
 
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif communautaire
+
 25. lait
 
 Décision 2004/438/CE de la Commission du 29 avril 2004
@@ -1332,17 +1346,6 @@ la certification vétérinaire requises à l’introduction dans la
 Communauté de lait traité thermiquement, de produits à base
 de lait et de lait cru destinés à la consommation humaine
 (JO L 154 du 30.4.2004, p. 76)
-
-19
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif communautaire
-
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
@@ -1354,6 +1357,7 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 26. boyaux d’animaux
 
 Décision 2003/779/CE de la Commission du 31 octobre 2003
@@ -1392,22 +1396,22 @@ en vertu du règlement (CE) no 1774/2002 du Parlement
 européen et du Conseil, en ce qui concerne l’importation de
 gélatine photographique en provenance de certains pays tiers
 (JO L 151 du 30.4.2004, p. 11)
-modifiée en dernier lieu par la décision 2006/311/CE de la
-Commission du 21 avril 2006 modifiant la décision
-2004/407/CE en ce qui concerne l’importation de gélatine
-photographique
-(JO L 115 du 28.4.2006, p. 40)
 
 20
 
 Ordonnance sur les contrôles OITE
 
-916.443.106
-
 Catégorie
+
+916.443.106
 
 Texte législatif communautaire
 
+modifiée en dernier lieu par la décision 2006/311/CE de la
+Commission du 21 avril 2006 modifiant la décision
+2004/407/CE en ce qui concerne l’importation de gélatine
+photographique
+(JO L 115 du 28.4.2006, p. 40)
 29. produits d’origine
 animale
 

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20070701-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° luglio 2007)
+del 16 maggio 2007 (Stato 1° ottobre 2007)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -192,7 +192,7 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 
 8
 
-RS 817.190.1. La modifica qui appresso è stata inserita nell'O menzionata.
+RS 817.190.1. La modifica qui appresso è stata inserita nell’O menzionata.
 
 3
 
@@ -200,7 +200,7 @@ RS 817.190.1. La modifica qui appresso è stata inserita nell'O menzionata.
 
 Agricoltura
 
-Allegato 1
+Allegato 19
 (art. 3 cpv. 1)
 
 Testi normativi della Comunità europea concernenti
@@ -231,12 +231,11 @@ a motivo dell’adesione della Bulgaria e della Romania
 
 2. bovini vivi
 
-Regolamento 339/2006 della Commissione, del
-24 febbraio 2006, che modifica l’allegato XI del regolamento
-(CE) n. 999/2001 del Parlamento europeo e del Consiglio per
-quanto concerne le norme relative all’importazione di bovini
-vivi e di prodotti di origine bovina, ovina e caprina
-(GU L 55 del 25.02.2006, pag. 5)
+Decisione 2007/453/CE della Commissione,
+del 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE
+(GU L 172 del 30.6.2007, pag. 84)
 
 3. equidi vivi
 
@@ -258,7 +257,11 @@ esterne, politica estera e di sicurezza comune e istituzioni,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
 
+9
+
 4
+
+Aggiornato giusta il n. I dell'O del DFE del 5 set. 2007 (RU 2007 4385).
 
 916.443.106
 

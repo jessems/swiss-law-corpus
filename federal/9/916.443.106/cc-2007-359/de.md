@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20070701-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Juli 2007)
+vom 16. Mai 2007 (Stand am 1. Oktober 2007)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -197,7 +197,7 @@ SR 817.190.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Landwirtschaft
 
-Anhang 1
+Anhang 19
 (Art. 3 Abs. 1)
 
 Erlasse der Europäischen Gemeinschaft betreffend Ein- und
@@ -226,20 +226,18 @@ anlässlich des Beitritts Bulgariens und Rumäniens
 
 2. lebende Rinder
 
-Verordnung (EG) Nr. 339/2006 der Kommission vom
-24. Februar 2006 zur Änderung des Anhangs XI der
-Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
-und des Rates hinsichtlich der Bestimmungen über die Einfuhr
-lebender Rinder sowie von aus Rindern, Schafen und Ziegen
-gewonnenen Erzeugnissen
-(ABl. L 55 vom 25.2.2006, S. 5)
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko
+(ABl. L 172 vom 30.6.2007, S. 84)
 
 3. Equiden
 
 Entscheidung 2004/211/EG der Kommission vom
 6. Januar 2004 zur Erstellung der Liste von Drittländern und
 Teilen von Drittländern, aus denen die Mitgliedstaaten die
-Einfuhr von lebenden Equiden sowie von Equidensperma, eizellen und -embryonen zulassen, und zur Änderung der
+Einfuhr von lebenden Equiden sowie von Equidensperma,
+-eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG
 (ABl. L 73 vom 11.3.2004, S. 1)
 zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
@@ -250,7 +248,11 @@ Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 
+9
+
 4
+
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385).
 
 916.443.106
 
@@ -1085,7 +1087,8 @@ Entscheidung 2006/696/EG der Kommission vom
 28. August 2006 zur Erstellung der Liste von Drittländern, aus
 denen die Einfuhr von Hausgeflügel, Bruteiern und Eintagsküken, von Fleisch von Hausgeflügel, Laufvögeln und Wildgeflügel sowie von Eiern, Eiprodukten und spezifiziert
 pathogenfreien Eiern in die Gemeinschaft und die Durchfuhr
-dieser Tiere und Erzeugnisse durch die Gemeinschaft zugelassen ist, zur Festlegung der diesbezüglichen Veterinärbescheinigungen und zur Änderung der Entscheidungen
+dieser Tiere und Erzeugnisse durch die Gemeinschaft
+zugelassen ist, zur Festlegung der diesbezüglichen Veterinärbescheinigungen und zur Änderung der Entscheidungen
 93/342/EWG, 2000/585/EG und 2003/812/EG
 (ABl. L 295 vom 25.10.2006, S. 1)
 
@@ -1199,8 +1202,11 @@ Nebenprodukte
 zuletzt geändert durch Verordnung (EG) Nr. 2007/2006 der
 Kommission vom 22. Dezember 2006 zur Durchführung der
 Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
-und des Rates hinsichtlich der Einfuhr und Durchfuhr bestimmter aus Material der Kategorie 3 gewonnener Zwischenerzeugnisse für technische Verwendungszwecke in Medizinprodukten, In-vitro-Diagnostika und Laborreagenzien sowie
-zur Änderung der genannten Verordnung
+und des Rates hinsichtlich der Einfuhr und Durchfuhr
+bestimmter aus Material der Kategorie 3 gewonnener
+Zwischenerzeugnisse für technische Verwendungszwecke in
+Medizinprodukten, In-vitro-Diagnostika und Laborreagenzien
+sowie zur Änderung der genannten Verordnung
 (ABl. L 379 vom 28.12.2006, S. 98)
 
 28. Fotogelatine
@@ -1551,7 +1557,8 @@ ex 3101
 
 Abfälle von Wolle oder feinen oder groben Tierhaaren, roh, von
 Huftieren
-Trophäen von Vögeln oder Huftieren, keiner vollständigen taxodermischen Behandlung unterzogen
+Trophäen von Vögeln oder Huftieren, keiner vollständigen
+taxodermischen Behandlung unterzogen
 Stroh
 Heu
 Tierdung, unbehandelt
