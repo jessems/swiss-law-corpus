@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Ordonnance du 24 septembre 2004 sur les jeux de hasard et les maisons de jeu (Ordonnance sur les maisons de jeu, OLMJ)"
 short: "OLMJ"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20041101-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les jeux de hasard et les maisons de jeu
 935.521
 
 (Ordonnance sur les maisons de jeu, OLMJ)
-du 24 septembre 2004 (Etat le 26 octobre 2004)
+du 24 septembre 2004 (Etat le 1er octobre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 58 et 59 de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)1,
@@ -529,7 +529,8 @@ e.
 inobservation de l’obligation de communiquer prévue à l’art. 19;
 
 RS 955.0
-RS 955.021
+[RO 2000 808. RO 2007 2955 art. 30 al. 1]. Voir actuellement l’O du 12 juin 2007
+(RS 955.021)
 
 7
 
@@ -753,7 +754,8 @@ forme appropriée et conservés en lieu sûr pendant quatre semaines au moins.
 10
 
 RS 955.0
-RS 955.021
+[RO 2000 808. RO 2007 2955 art. 30 al. 1]. Voir actuellement l’O du 12 juin 2007
+(RS 955.021)
 
 Ordonnance sur les maisons de jeu
 
@@ -1548,6 +1550,10 @@ Jeux de table
 1 Le secteur réservé aux jeux de table doit être ouvert durant la moitié au moins de la
 
 période d’ouverture journalière de la maison de jeu.
+1bis La commission peut autoriser des dérogations pour les maisons de jeu bénéfi-
+
+ciant d’une concession B dont la région d’implantation dépend d’une activité touristique saisonnière et qui, malgré une saine gestion, n’obtiennent pas un rendement
+approprié, pendant 60 jours par an.9
 2 Durant toute la période d’ouverture journalière du secteur réservé aux jeux de
 
 table, la maison de jeu met à disposition au moins les deux tiers des types de jeux de
@@ -1588,19 +1594,24 @@ gagnant le surlendemain au plus tard pour autant qu’il s’agisse d’un jour 
 pour les banques. La présente disposition est aussi applicable lorsque les systèmes
 de jackpot de diverses maisons de jeu sont interconnectés. Le montant du gain doit
 être payé par la maison de jeu dans laquelle le jackpot a été déclenché.
+
+9
+
+22
+
+Introduit par le ch. I de l'O du 5 sept. 2007 (RO 2007 4387).
+
+Ordonnance sur les maisons de jeu
+
 Art. 72
+
+935.521
 
 Prescriptions d’exécution
 
 Le département édicte des prescriptions relatives à l’exploitation des jeux de table et
 des appareils à sous servant aux jeux de hasard ainsi que des prescriptions relatives à
 l’exploitation et à l’interconnexion de systèmes de jackpot et de SEDC.
-
-22
-
-Ordonnance sur les maisons de jeu
-
-935.521
 
 Chapitre 7
 Comptes annuels, prescriptions en matière de bilan et de comptabilité
@@ -1651,6 +1662,12 @@ outre le compte d’entreprise, des comptes annuels séparés pour la maison de 
 les établissements annexes. La commission peut autoriser des simplifications dans la
 présentation des comptes annuels des établissements annexes d’une maison de jeu.
 
+23
+
+935.521
+
+Services
+
 Chapitre 8
 
 Révision
@@ -1663,17 +1680,7 @@ Contrôle
 
 au contrôle d’un organe de révision économiquement et juridiquement indépendant
 de l’établissement et remplissant les conditions fixées dans l’ordonnance du 15 juin
-1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés9.
-9
-
-RS 221.302
-
-23
-
-935.521
-
-Services
-
+1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés10.
 2 La commission définit les critères supplémentaires que les organes de révision et
 
 les réviseurs responsables doivent remplir.
@@ -1718,14 +1725,23 @@ maison de jeu.
 
 répondre.
 
+10
+
+24
+
+[RO 1992 1210]. Voir actuellement l'O du 22 août 2007 sur la surveillance de la révision
+(RS 221.302.3).
+
+Ordonnance sur les maisons de jeu
+
 Chapitre 9
 Section 1
+Art. 77
+
+935.521
 
 Impôt
 Objet et taux de l’impôt
-
-Art. 77
-
 Objet de l’impôt
 (art. 40 LMJ)
 
@@ -1737,13 +1753,6 @@ Produit brut des jeux
 1 Le produit brut des jeux est constitué par la différence entre les mises des joueurs
 
 et les gains réglementaires versés par la maison de jeu.
-
-24
-
-Ordonnance sur les maisons de jeu
-
-935.521
-
 2 Un gain est réputé réglementaire lorsqu’il a été obtenu dans le respect des règles du
 
 jeu, des prescriptions techniques et des tables de paiement.
@@ -1787,18 +1796,6 @@ aux jeux de hasard
 1 La maison de jeu définit la procédure de décompte applicable aux appareils à sous
 
 servant aux jeux de hasard dans un règlement. Elle soumet ce règlement à l’approbation de la commission.
-2 Pour permettre la vérification du produit brut des jeux, la maison de jeu établit
-
-quotidiennement, au moyen du SEDC, le procès-verbal des données dont l’enregistrement est prescrit par les dispositions de l’OJH10. La durée de conservation des
-données est réglée à l’art. 24.
-3 Le relevé des compteurs électroniques, des compteurs électromécaniques et des
-
-compteurs des SEDC fait l’objet d’un procès-verbal au moins une fois par mois.
-Tout écart par rapport aux données prescrites par les dispositions de l’OJH est enregistré et annoncé à la commission. L’origine de l’écart et les données correctes doivent être déterminées.
-
-10
-
-RS 935.521.21
 
 25
 
@@ -1806,6 +1803,14 @@ RS 935.521.21
 
 Services
 
+2 Pour permettre la vérification du produit brut des jeux, la maison de jeu établit
+
+quotidiennement, au moyen du SEDC, le procès-verbal des données dont l’enregistrement est prescrit par les dispositions de l’OJH11. La durée de conservation des
+données est réglée à l’art. 24.
+3 Le relevé des compteurs électroniques, des compteurs électromécaniques et des
+
+compteurs des SEDC fait l’objet d’un procès-verbal au moins une fois par mois.
+Tout écart par rapport aux données prescrites par les dispositions de l’OJH est enregistré et annoncé à la commission. L’origine de l’écart et les données correctes doivent être déterminées.
 4 La maison de jeu établit chaque mois un décompte global qu’elle remet à la com-
 
 mission.
@@ -1847,7 +1852,17 @@ sion B est de 40 %. Il est perçu sur le produit brut des jeux jusqu’à concur
 2 Le taux de base progresse de 0,5 % par million de francs supplémentaire de produit
 brut des jeux jusqu’à concurrence de la limite maximale de 80 %.
 
+11
+
+26
+
+RS 935.521.21
+
+Ordonnance sur les maisons de jeu
+
 Art. 84
+
+935.521
 
 Réduction durant les quatre premières années d’exploitation
 (art. 41, al. 4, LMJ)
@@ -1865,13 +1880,6 @@ ou d’utilité publique
 bénéficiant d’une concession B qui, en vertu de leurs statuts, de dispositions légales
 ou d’autres règles impératives, investissent l’essentiel de leurs produits dans des
 projets d’intérêt général pour la région ou dans des projets d’utilité publique.
-
-26
-
-Ordonnance sur les maisons de jeu
-
-935.521
-
 2 Après consultation du canton d’implantation, le Conseil fédéral fixe l’allégement
 
 fiscal dans la concession dans le respect des statuts et des règles impératives en vertu
@@ -1921,16 +1929,16 @@ jeu dépend directement du tourisme saisonnier.
 2 Le Conseil fédéral fixe l’allégement fiscal dans la concession en tenant compte de
 
 l’importance et de la durée de la saison touristique.
-3 Il tient compte également de la durée de fermeture annuelle de la maison de jeu
-
-bénéficiant d’une concession B et de la façon dont le personnel est rémunéré hors
-saison.
-
 27
 
 935.521
 
 Services
+
+3 Il tient compte également de la durée de fermeture annuelle de la maison de jeu
+
+bénéficiant d’une concession B et de la façon dont le personnel est rémunéré hors
+saison.
 
 Section 2
 
@@ -1986,7 +1994,14 @@ procédure.
 7 Le département peut régler la procédure de taxation et de perception de l’impôt de
 
 façon plus précise.
+
+28
+
+Ordonnance sur les maisons de jeu
+
 Art. 89
+
+935.521
 
 Prescription
 
@@ -1994,19 +2009,12 @@ Prescription
 
 période fiscale. L’ouverture d’une procédure de perception d’un supplément d’impôt
 en vertu de l’art. 45 LMJ est réservée.
-
-28
-
-Ordonnance sur les maisons de jeu
-
-935.521
-
 2 Les créances d’impôts se prescrivent par cinq ans à compter de l’entrée en force de
 
 la taxation.
 3 Les art. 120 et 121 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
 
-direct11 sont applicables par analogie à la suspension et à l’interruption de la prescription.
+direct12 sont applicables par analogie à la suspension et à l’interruption de la prescription.
 Art. 90
 
 Exigibilité et paiement
@@ -2050,13 +2058,13 @@ d’impôts à partir de la date d’exigibilité de l’impôt.
 
 correspondent aux pourcentages fixés par le Département fédéral des finances dans
 l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en matière d’impôt
-fédéral direct12.
+fédéral direct13.
 
-11
 12
+13
 
 RS 642.11
-RS 642.123
+RS 642.124
 
 29
 
@@ -2111,9 +2119,9 @@ les décisions à la place de la commission.
 tives aux affaires courantes de moindre importance et de prendre les mesures provisionnelles nécessaires dans les cas urgents (art. 50, al. 3, LMJ).
 4 La commission a qualité d’autorité de surveillance instituée par une loi spéciale au
 
-sens de l’art. 16 LBA13.
+sens de l’art. 16 LBA14.
 
-13
+14
 
 30
 
@@ -2171,12 +2179,14 @@ tions applicables aux finances de la Confédération.
 2 Le secrétariat général du département peut inclure dans son budget un crédit global
 
 au sens de l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de la
-Confédération14. Il peut imputer sur ce crédit les dépenses de personnel et de biens
+Confédération15. Il peut imputer sur ce crédit les dépenses de personnel et de biens
 et services de la commission et de son secrétariat.
 
-14
+15
 
-RS 611.01
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l'O du 5 avril 2006 (RS 611.01).
 
 31
 
@@ -2212,7 +2222,7 @@ documents aux autorités étrangères compétentes en matière d’exécution de
 2 La commission et le secrétariat sont habilités à communiquer aux autorités étrangè-
 
 res compétentes en matière d’exécution de la législation sur les jeux de hasard, dans
-le respect de l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données15, des renseignements et des documents non destinés au public, à condition
+le respect de l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données16, des renseignements et des documents non destinés au public, à condition
 d’avoir la garantie:
 a.
 
@@ -2244,7 +2254,7 @@ But
 
 La commission tient un registre afin de faciliter l’exécution de ses tâches légales.
 
-15
+16
 
 32
 
@@ -2357,7 +2367,7 @@ compter de la date de mutation ou de la date d’expiration ou de retrait de la 
 3 Lorsqu’une procédure est engagée avant l’expiration des délais visés aux al. 1 et 2,
 
 les données ne sont effacées qu’une fois la procédure close.
-4 Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage16 sont applica-
+4 Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage17 sont applica-
 
 bles à la conservation des données collectées au cours de la procédure d’octroi de la
 concession.
@@ -2392,7 +2402,7 @@ Art. 107
 Les frais de surveillance sont couverts par les taxes de surveillance acquittées par les
 maisons de jeu bénéficiant d’une concession et par les émoluments.
 
-16
+17
 
 34
 
@@ -2558,7 +2568,7 @@ d’émoluments.
 
 correspondent aux pourcentages fixés par le Département fédéral des finances dans
 l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en matière d’impôt
-fédéral direct17.
+fédéral direct18.
 Art. 119
 
 Prescription
@@ -2581,7 +2591,7 @@ Pouvoirs
 
 La commission peut ordonner toutes les mesures nécessaires à la vérification du respect des dispositions légales. Elle peut en particulier:
 
-17
+18
 
 a.
 
@@ -2642,7 +2652,7 @@ publics.
 
 le mandat est de nature technique, la commission s’assure le concours
 d’organismes accrédités conformément à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation18 ou d’organismes titulaires d’une accréditation
+l’accréditation et la désignation19 ou d’organismes titulaires d’une accréditation
 équivalente.
 
 4 Elle prend les mesures propres à garantir une exécution uniforme des mandats. Elle
@@ -2666,7 +2676,7 @@ Lorsqu’ils constatent une violation des prescriptions légales ou d’autres i
 les experts mandatés ou les fonctionnaires cantonaux chargés de la surveillance des
 maisons de jeu en informent immédiatement la commission.
 
-18
+19
 
 38
 
@@ -2696,7 +2706,7 @@ Art. 125
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 février 2000 sur les maisons de jeu19 est abrogée.
+L’ordonnance du 23 février 2000 sur les maisons de jeu20 est abrogée.
 Art. 126
 
 Poursuite de l’exploitation d’appareils à sous servant aux jeux
@@ -2720,13 +2730,13 @@ Entrée en vigueur
 l’al. 2.
 2 Les art. 83, 88, al. 5, et chapitre 11, sections 1 à 3 (art. 106 à 111) entrent en
 
-vigueur avec effet rétroactif le 1er janvier 200420.
+vigueur avec effet rétroactif le 1er janvier 200421.
 
-19
 20
+21
 
 [RO 2000 766, 2002 3954]
-Ces dispositions remplacent les art. 80 et 103 à 107 de l'O du 23 fév. 2000 sur les
+Ces dispositions remplacent les art. 80 et 103 à 107 de l’O du 23 fév. 2000 sur les
 maisons de jeu (RO 2000 766).
 
 39

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Verordnung vom 24. September 2004 über Glücksspiele und Spielbanken (Spielbankenverordnung, VSBG)"
 short: "VSBG"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20041101-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.521
 
 (Spielbankenverordnung, VSBG)
-vom 24. September 2004 (Stand am 26. Oktober 2004)
+vom 24. September 2004 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 58 und 59 des Spielbankengesetzes vom
@@ -518,7 +518,8 @@ e.
 die Meldepflicht nach Artikel 19 nicht erfüllt wurde;
 
 SR 955.0
-SR 955.021
+[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute: die V vom 12. Juni 2007
+(SR 955.021)
 
 7
 
@@ -734,7 +735,8 @@ Kommission gemeldet.
 10
 
 SR 955.0
-SR 955.021
+[AS 2000 808. AS 2007 2955 Art. 30 Abs. 1]. Siehe heute: die V vom 12. Juni 2007
+(SR 955.021)
 
 Spielbankenverordnung
 
@@ -1478,6 +1480,10 @@ Tischspiele
 1 Der Tischspielbereich muss mindestens während der Hälfte der täglichen Spiel-
 
 bankenöffnungszeiten geöffnet sein.
+1bis Die Kommission kann Spielbanken mit einer Konzession B, deren Standort-
+
+region wirtschaftlich von ausgeprägt saisonalem Tourismus abhängig ist und die
+trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 60 Tagen im Jahr Ausnahmen bewilligen.9
 2 Die Spielbank muss während der gesamten täglichen Öffnungszeit des Tischspiel-
 
 bereichs mindestens zwei Drittel der angebotenen Tischspielarten spielbereit halten.
@@ -1498,6 +1504,17 @@ Glücksspielautomaten
 
 Hard- und Software jedes in Betrieb genommenen Glücksspielautomatentyps oder
 weist nach, dass bereits eine Kopie hinterlegt wurde.
+
+9
+
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4387).
+
+21
+
+935.521
+
+Dienstleistungsgewerbe
+
 2 Wird
 
 ein Glücksspielautomat ausgetauscht oder modifiziert, so hinterlegt die
@@ -1506,13 +1523,7 @@ Spielbank bei der Kommission eine Kopie der aktuellen Hard- und Software.
 3 Das Departement kann andere Vorschriften bezüglich der Hinterlegung der Kopien
 
 der Hard- und Software erlassen.
-
-21
-
-935.521
 Art. 71
-
-Dienstleistungsgewerbe
 
 Sicherstellung des Jackpots
 
@@ -1557,21 +1568,20 @@ nungslegung so aufgestellt, dass die tatsächliche Vermögens-, Finanz- und Ertr
 2 Die Spielbank und die Annexbetriebe wenden auf ihre Rechnungslegung folgende
 
 Rechnungslegungsnormen an:
+a.
 
 22
-
-a.
 
 die Generally Accepted Accounting Principles der Vereinigten Staaten (US
 GAAP); oder
 
-b.
-
-die International Financial Reporting Standards (IFRS).
-
 Spielbankenverordnung
 
+b.
+
 935.521
+
+die International Financial Reporting Standards (IFRS).
 
 3 Die Kommission kann im Hinblick auf die Ermittlung und die Überprüfung des
 
@@ -1590,7 +1600,8 @@ Prüfung
 
 1 Die Spielbanken haben ihre Jahresrechnung jedes Jahr von einer wirtschaftlich
 
-und rechtlich unabhängigen Revisionsstelle, welche die Voraussetzungen der Verordnung vom 15. Juni 19929 über die fachlichen Anforderungen an besonders befähigte Revisoren erfüllt, prüfen zu lassen.
+und rechtlich unabhängigen Revisionsstelle, welche die Voraussetzungen der Verordnung vom 15. Juni 199210 über die fachlichen Anforderungen an besonders
+befähigte Revisoren erfüllt, prüfen zu lassen.
 2 Die Kommission legt fest, welche zusätzlichen Kriterien die Revisionsstellen und
 
 die Hauptrevisoren erfüllen müssen.
@@ -1617,7 +1628,16 @@ und die ausgewiesenen Eigenmittel vorhanden sind.
 
 den Punkten Stellung zu nehmen:
 
-9
+10
+
+[AS 1992 1210]. Siehe heute: der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(SR 221.302.3).
+
+23
+
+935.521
+
+Dienstleistungsgewerbe
 
 a.
 
@@ -1628,14 +1648,7 @@ b.
 Zusammenstellung aller Risiken und der nötigen Wertberichtigungen auf
 den Aktiven sowie der zu ihrer Deckung vorhandenen Rückstellungen;
 
-SR 221.302
-
-23
-
-935.521
 c.
-
-Dienstleistungsgewerbe
 
 Gesetzmässigkeit, Zweckmässigkeit und Funktionalität der inneren Organisation der Spielbank unter Berücksichtigung der Überwachung und Kontrolle der Geschäftstätigkeit und Rechnungslegung durch betriebliche Organisationsmassnahmen.
 
@@ -1684,19 +1697,19 @@ Kommission zu.
 4 Die Kommission legt den Inhalt der Gesamtabrechnung sowie die Modalitäten der
 
 Übermittlung fest. Sie kann andere Periodizitäten für die Übermittlung der Gesamtabrechnung festlegen, wenn sie es für notwendig erachtet.
-5 Die
-
-Spielbanken müssen die Gesamtabrechnungen während fünf Jahren nach
-Überweisung der Spielbankenabgabe aufbewahren, sofern andere Bundesgesetze
-keine längeren Fristen vorschreiben.
 
 24
 
 Spielbankenverordnung
 
-Art. 80
-
 935.521
+
+5 Die
+
+Spielbanken müssen die Gesamtabrechnungen während fünf Jahren nach
+Überweisung der Spielbankenabgabe aufbewahren, sofern andere Bundesgesetze
+keine längeren Fristen vorschreiben.
+Art. 80
 
 Dokumentationspflicht und Abrechnungen bei Glücksspielautomaten
 
@@ -1706,7 +1719,7 @@ Glücksspielautomaten fest. Sie unterbreiten es der Kommission zur Genehmigung.
 2 Zur
 
 Überprüfung des Bruttospielertrags protokollieren die Spielbanken täglich
-mittels des EAKS die nach den Bestimmungen der GSV10 zu erhebenden Daten. Die
+mittels des EAKS die nach den Bestimmungen der GSV11 zu erhebenden Daten. Die
 Aufbewahrung der Daten richtet sich nach Artikel 24.
 
 3 Sie
@@ -1751,20 +1764,21 @@ Abgabesatz für Spielbanken mit einer Konzession B
 1 Für Spielbanken mit einer Konzession B beträgt der Basisabgabesatz 40 Prozent.
 
 Er wird auf Bruttospielerträgen bis 10 Millionen Franken erhoben.
-2 Für jede weitere Million Franken Bruttospielertrag steigt der Grenzabgabesatz um
 
-0,5 Prozent bis zum Höchstsatz von 80 Prozent.
-
-10
+11
 
 SR 935.521.21
 
 25
 
 935.521
-Art. 84
 
 Dienstleistungsgewerbe
+
+2 Für jede weitere Million Franken Bruttospielertrag steigt der Grenzabgabesatz um
+
+0,5 Prozent bis zum Höchstsatz von 80 Prozent.
+Art. 84
 
 Reduktion in den ersten vier Betriebsjahren
 (Art. 41 Abs. 4 SBG)
@@ -1817,7 +1831,14 @@ des Tourismus.
 5 Bei der jährlichen definitiven Veranlagung prüft die Kommission, ob die Bedin-
 
 gungen für die Gewährung der Steuerermässigung weiterhin erfüllt sind.
+
+26
+
+Spielbankenverordnung
+
 Art. 86
+
+935.521
 
 Vom saisonalen Tourismus abhängige Spielbanken
 mit einer Konzession B
@@ -1828,13 +1849,6 @@ mit einer Konzession B
 mit einer Konzession B profitieren, die in einer Standortregion angesiedelt sind, in
 welcher der Tourismus eine wesentliche Rolle spielt, einen ausgeprägt saisonalen
 Charakter aufweist und die Spielbank direkt vom saisonalen Tourismus abhängig ist.
-
-26
-
-Spielbankenverordnung
-
-935.521
-
 2 Der Bundesrat legt die Abgabeermässigung in der Konzession fest; er berück-
 
 sichtigt dabei die Bedeutung sowie die Dauer der Touristensaison.
@@ -1877,6 +1891,13 @@ sind.
 können die Bruttospielerträge mangels zuverlässiger Unterlagen nicht einwandfrei
 ermittelt werden, so bestimmt die Kommission den Bruttospielertrag und nimmt die
 amtliche Veranlagung vor.
+
+27
+
+935.521
+
+Dienstleistungsgewerbe
+
 5 Der Betrag für die Entschädigung der Kosten für die Abgabenerhebung entspricht
 
 20 Prozent der nicht durch die Gebühren nach den Artikeln 112–117 gedeckten
@@ -1885,13 +1906,6 @@ Kosten der Kommission. Er wird jährlich vom Betrag, der zu Gunsten des Ausgleic
 
 suchungsmassnahmen oder der Beizug von Sachverständigen erforderlich, so können die daraus resultierenden Kosten ganz oder teilweise der Spielbank auferlegt
 werden.
-
-27
-
-935.521
-
-Dienstleistungsgewerbe
-
 7 Das
 
 Departement kann das Veranlagungs- und das Erhebungsverfahren näher
@@ -1908,7 +1922,7 @@ beperiode. Vorbehalten bleibt die Eröffnung eines Nachsteuerverfahrens nach Art
 geworden ist.
 3 Betreffend Stillstand und Unterbrechung der Verjährung sind die Artikel 120 und
 
-121 des Bundesgesetzes vom 14. Dezember 199011 über die direkte Bundessteuer
+121 des Bundesgesetzes vom 14. Dezember 199012 über die direkte Bundessteuer
 sinngemäss anwendbar.
 Art. 90
 
@@ -1936,7 +1950,17 @@ Bund abzuliefern.
 
 abgezogen. Übersteigen die Akontozahlungen die geschuldete Abgabe, so wird der
 Überschuss an die Spielbank zurückerstattet.
+12
+
+28
+
+SR 642.11
+
+Spielbankenverordnung
+
 Art. 92
+
+935.521
 
 Zinsen
 
@@ -1946,20 +1970,9 @@ ein Verzugszins geschuldet.
 2 Auf zu viel bezogenen Akontozahlungen und Abgaben wird ab Fälligkeit der
 
 Abgaben ein Rückerstattungszins gewährt.
-
-11
-
-28
-
-SR 642.11
-
-Spielbankenverordnung
-
-935.521
-
 3 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den vom Eid-
 
-genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199212 über
+genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199213 über
 Fälligkeit und Verzinsung der direkten Bundessteuer festgelegten Sätzen.
 Art. 93
 
@@ -1999,6 +2012,17 @@ Aufgaben der Kommission
 (Art. 15 und 48 SBG)
 
 1 Die Kommission erlässt die zum Vollzug des Gesetzes notwendigen Verfügungen.
+
+13
+
+SR 642.124
+
+29
+
+935.521
+
+Dienstleistungsgewerbe
+
 2 In
 
 dringenden Fällen und wichtigen laufenden Geschäften kann der Präsident
@@ -2008,21 +2032,10 @@ anstelle der Kommission verfügen.
 
 Geschäften an ihrer Stelle zu verfügen und in dringenden Fällen die notwendigen
 vorsorglichen Massnahmen anzuordnen (Art. 50 Abs. 3 SBG).
-
-12
-
-SR 642.123
-
-29
-
-935.521
-
-Dienstleistungsgewerbe
-
 4 Die
 
 Kommission gilt als spezialgesetzliche Aufsichtsbehörde nach Artikel 16
-GwG13.
+GwG14.
 Art. 97
 
 Organisation der Kommission
@@ -2061,31 +2074,28 @@ vollzieht ihre Entscheide.
 auch mit den Kantonen, mit Botschaften und Konsulaten, mit in- und ausländischen
 Behörden sowie mit internationalen Organisationen.
 Art. 100
+1 Für
 
 Rechnungswesen
-
-1 Für
 
 das Rechnungswesen der Spielbankenkommission und ihres Sekretariates
 gelten die Erlasse über den Finanzhaushalt des Bundes.
 
-2 Das Generalsekretariat des Departementes kann in seinem Budget einen Global-
-
-kredit nach Artikel 25 Absatz 1 der Finanzhaushaltsverordnung vom 11. Juni 199014
-einstellen. Es darf diesem Sach- und Personalausgaben der Spielbankenkommission
-und ihres Sekretariates belasten.
-
-13
 14
 
 30
 
 SR 955.0
-SR 611.01
 
 Spielbankenverordnung
 
 935.521
+
+2 Das Generalsekretariat des Departementes kann in seinem Budget einen Global-
+
+kredit nach Artikel 25 Absatz 1 der Finanzhaushaltsverordnung vom 11. Juni 199015
+einstellen. Es darf diesem Sach- und Personalausgaben der Spielbankenkommission
+und ihres Sekretariates belasten.
 
 2. Abschnitt: Amtshilfe
 Art. 101
@@ -2111,7 +2121,7 @@ ersuchen.
 2 Die Kommission und das Sekretariat dürfen ausländischen Behörden, die für den
 
 Vollzug der Glücksspielgesetzgebung zuständig sind, unter Beachtung von Artikel 6
-des Bundesgesetzes vom 19. Juni 199215 über den Datenschutz Daten, Auskünfte
+des Bundesgesetzes vom 19. Juni 199216 über den Datenschutz Daten, Auskünfte
 und Unterlagen, welche nicht öffentlich zugänglich sind, übermitteln, sofern sichergestellt ist, dass:
 a.
 
@@ -2134,23 +2144,29 @@ keine Fabrikations- oder Geschäftsgeheimnisse offen gelegt werden.
 
 3 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
+15
+
+16
+
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
+1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
+2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom 5. April 2006
+(SR 611.01).
+SR 235.1
+
+31
+
+935.521
+
+Dienstleistungsgewerbe
+
 3. Abschnitt: Register
 Art. 103
 
 Zweck
 
 Die Kommission führt ein Register, das ihr die Erfüllung ihrer gesetzlichen Aufgaben erleichtern soll.
-
-15
-
-SR 235.1
-
-31
-
-935.521
 Art. 104
-
-Dienstleistungsgewerbe
 
 Inhalt des Registers
 
@@ -2216,6 +2232,8 @@ Berichte über Kontrollen sowie Akten von Zivil-, Straf- und Verwaltungsverfahre
 m. Entscheide im Zusammenhang mit Glücks- und Geschicklichkeitsspielen;
 n.
 
+32
+
 Meldungen in- und ausländischer Behörden;
 
 o.
@@ -2227,19 +2245,16 @@ p.
 weitere Informationen, welche nach Auffassung der Kommission für die
 Erfüllung ihrer Aufgaben von Bedeutung sind.
 
+Spielbankenverordnung
+
+935.521
+
 2 Die Kommission darf Daten über Drittpersonen nur erfassen, wenn es der Zweck
 
 nach Artikel 103 verlangt. Als Drittpersonen gelten Einheiten, die keine Spielbanken
 sind, oder Personen, die weder Eigentümerin, Teilhaberin, Mitglied, Angestellte
 noch Hilfskraft einer Spielbank sind.
-
-32
-
-Spielbankenverordnung
-
 Art. 105
-
-935.521
 
 Aufbewahrungsdauer
 
@@ -2254,7 +2269,7 @@ Mutation, dem Ablauf oder dem Entzug der Konzession aufbewahrt.
 3 Wird vor Ablauf der Fristen nach den Absätzen 1 und 2 ein Verfahren eingeleitet,
 
 so werden die Daten erst nach Abschluss des Verfahrens gelöscht.
-4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199816 über die Archivierung
+4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199817 über die Archivierung
 
 sind auf die Aufbewahrung von Daten anwendbar, die während des Verfahrens zur
 Konzessionserteilung gesammelt wurden.
@@ -2286,8 +2301,7 @@ die Kosten für die Abgabenerhebung nach Artikel 88 Absatz 5.
 Art. 107
 Die Aufsichtskosten werden durch die Aufsichtsabgaben der konzessionierten
 Spielbanken und durch Gebühren gedeckt.
-
-16
+17
 
 SR 152.1
 
@@ -2443,7 +2457,7 @@ gewährt.
 
 5 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den vom Eid-
 
-genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199217 über
+genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199218 über
 Fälligkeit und Verzinsung der direkten Bundessteuer festgelegten Sätzen.
 Art. 119
 
@@ -2467,7 +2481,7 @@ Befugnisse
 Die Kommission kann alle Massnahmen, die zur Überwachung der Einhaltung der
 gesetzlichen Vorschriften erforderlich sind, anordnen. Sie kann insbesondere:
 
-17
+18
 
 36
 
@@ -2526,7 +2540,7 @@ das öffentliche Beschaffungswesen.
 3 Bei Aufträgen technischer Natur zieht die Kommission Stellen bei, die in der
 
 Schweiz nach Massgabe der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 199618 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
+17. Juni 199619 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
 4 Sie ergreift Massnahmen zur Sicherstellung einer einheitlichen Ausführung der
 
 Aufträge. Sie kann insbesondere die Sachverständigen aus- und weiterbilden.
@@ -2565,7 +2579,7 @@ Erhebung der Spielbankenabgabe kann Beschwerde bei der Eidgenössischen Steuerre
 
 und 2 ist auch die Kommission berechtigt.
 
-18
+19
 
 SR 946.512
 
@@ -2580,7 +2594,7 @@ Art. 125
 
 Aufhebung bisherigen Rechts
 
-Die Spielbankenverordnung vom 23. Februar 200019 wird aufgehoben.
+Die Spielbankenverordnung vom 23. Februar 200020 wird aufgehoben.
 Art. 126
 
 Übergangsbestimmungen über den Weiterbetrieb von bisherigen
@@ -2604,10 +2618,10 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 83, 88 Absatz 5 sowie 11. Kapitel, 1.-3. Abschnitt (Art. 106–111)
 
-treten rückwirkend auf den 1. Januar 2004 in Kraft.20
+treten rückwirkend auf den 1. Januar 2004 in Kraft.21
 
-19
 20
+21
 
 38
 
