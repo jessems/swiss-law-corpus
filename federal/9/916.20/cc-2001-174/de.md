@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20070601-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 28. Februar 2001 (Stand am 1. Juni 2007)
+vom 28. Februar 2001 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 149 Absatz 2, 152, 153, 168, 177 und 180 Absatz 3 des
@@ -2481,8 +2481,8 @@ aussereuropäischen Ländern
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
-Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des
-EVD vom 14. Febr. 2005 (AS 2005 1103).
+Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD
+vom 14. Febr. 2005 (AS 2005 1103) und vom 4. Okt. 2007 (AS 2007 4723).
 
 916.20
 
@@ -3059,12 +3059,7 @@ Mill., Mespilus L., Pyracantha Roem.,
 Pyrus L. und Sorbus L.
 
 Kantone VD,
-VS, FR, BE
-(ausgenommen
-die Bezirke
-Signau und
-Trachselwald)
-und GR
+VS und FR
 
 ...
 
@@ -3157,8 +3152,8 @@ Pflanzenschutzmassnahmen entsprechen, als frei von Synchytrium endobioticum (Sch
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858), Ziff. I
-Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) und Ziff. I der V des EVD
-vom 14. Febr. 2005 (AS 2005 1103).
+Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD vom
+14. Febr. 2005 (AS 2005 1103) und vom 4. Okt. 2007 (AS 2007 4723).
 
 41
 
@@ -3257,7 +3252,7 @@ Waren, deren Einfuhr in Schutzgebiete verboten ist
 
 Bezeichnung
 
-Ursprungsland
+Schutzgebiete
 
 Unbeschadet der Verbote, die für Pflanzen in
 Anhang 3 Teil A Nummern 9, 9.1, 9.2 und 18
@@ -3288,8 +3283,7 @@ Schutzgebiete in Bezug auf Erwinia amylovora (Burr.) Winsl. et al. der Mitglieds
 der Europäischen Gemeinschaft
 zugelassen sind.
 
-Kantone VD, VS, FR, BE (ausgenommen die Bezirke Signau und
-Trachselwald) und GR
+Kantone VD, VS und FR
 
 43
 
@@ -3367,8 +3361,8 @@ Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
 vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
 Ziff. II Abs. 1 der V vom 16. Juni 2003 (AS 2004 1435), Ziff. I Abs. 1 der V des EVD
 vom 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD vom 14. Febr. 2005
-(AS 2005 1103) und vom 16. Mai 2007 (AS 2007 2369). Siehe auch die SchlB Änd. vom
-20. 4. 2004 hievor.
+(AS 2005 1103), vom 16. Mai 2007 (AS 2007 2369) und vom 4. Okt. 2007 (AS 2007
+4723). Siehe auch die SchlB Änd. vom 20. 4. 2004 hievor.
 
 44
 
@@ -7207,12 +7201,7 @@ Bezug auf Erwinia amylovora (Burr.)
 Schutzgebiete
 
 Kantone VD,
-VS, FR, BE
-(ausgenommen
-die Bezirke
-Signau und
-Trachselwald)
-und GR
+VS und FR
 
 916.20
 
