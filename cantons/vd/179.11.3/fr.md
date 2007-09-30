@@ -3,414 +3,329 @@ jurisdiction: "VD"
 number: "179.11.3"
 title: "TARIF des honoraires d'agent d'affaires breveté dus à titre de dépens"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/118653/fr"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/118662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21523"
 format: "pdf"
 ---
 
-  ( %% )%
+Adopté le 22.02.1972, entrée en vigueur le 22.02.1972 - Etat au 01.10.2007 (en vigueur)
+
+TARIF
+des honoraires d'agent d'affaires breveté dus à titre de dépens
+(TAg)
+
+179.11.3
+
+du 22 février 1972
+
+LE TRIBUNAL CANTONAL DU CANTON DE VAUD
+
+vu les articles 7 de la loi sur les agents d'affaires brevetés du 20 mai 1957 Aet 93 al. 2 du Code de procédure civile vaudois
+du 14 décembre 1966 B
+arrête
+
+Chapitre I
+
+Honoraires
+
+Art. 1
+1
+
+Toutes les opérations nécessaires à l'ouverture et à l'avancement du procès ou provoquées par celui-ci donnent droit à des
+honoraires à titre de dépens.
+Art. 2 1, 3, 4, 5
+1
+
+Les honoraires d'agent d'affaires breveté dus à titre de dépens sont fixés comme il suit pour chacune des opérations
+indiquées ci-après :
+A. Valeur litigieuse jusqu'à 8'000 francs non compris
+
+de
+à
+francs francs
+100.- 700.-
+
+1. Requête d'ouverture d'action ou de mesures
+provisionnelles
+2. Requête ou détermination en cours de procès
+50.200.3. Recours et mémoire sur recours
+100.- 500.4. Traduction de pièces produites, de commissions
+50.200.rogatoires exécutées
+5. Audience
+150.- 700.6. Rédaction d'une transaction ou d'une convention hors
+50.300.audience, mais déposée pour approbation ou ratification
+7. Pourparlers transactionnels sans résultat, désistement
+50.200.8. Requête d'expulsion pour non-paiement de loyer
+100.- 300.9. Audience y relative
+100.- 250.10. Requête d'exécution forcée
+50.150.11. Participation à l'exécution forcée
+100.- 250.12. Opération de poursuite (art. 62, al. 1 de l'ordonnance sur 50.400.les émoluments perçus en application de la loi fédérale
+sur la poursuite pour dettes et la faillite,
+du 23 septembre 1996, OELP A)
+B. Autres interventions (valeur litigieuse égale ou de francs de
+à
+à francs supérieure à 8'000 francs ou indéterminée)
+francs francs
+1. Requête de preuve à futur
+200.- 1'000.2. Audience ou séance y relative
+150.- 1'000.3. Requête en matière de droit foncier et rural
+150.- 500.(art. 107 et 108 du Code rural et foncier
+du 7 décembre 1987 B)
+4. Audience y relative
+150.- 500.5. Requête de citation en conciliation
+100.- 300.6. Audience y relative
+150.- 800.7. Requête d'expulsion pour non-paiement de loyer
+150.- 500.8. Audience y relative
+150.- 600.9. Requête d'exécution forcée
+150.- 300.10. Participation à l'exécution forcée
+150.- 300.11. Opération de poursuite (art. 62, al. 1 OELP)
+150.- 1'000.12. Requête d'ouverture d'action ou de mesures
+150.- 800.provisionnelles
+13. Audience y relative
+150.- 800.-
 
-%&    ( %% )%
+179.11.3
 
-% * +  ) )' %))' ! "
-
-
-          
-!"
-  
- 
-
-
-
-
-
-
-
-
-  
-
-                
-$
- "  
-##
-
-
-
-
-
-   
-
-
-
-       ! 
-
-
-
-
-
- 
-
-
-
-#  
-
-$
-
-
-%    !    
-*   &    ! 
-
- & 
-
-
-
- &      ! '  !  (  !   )      &  
-
-        
-& &'
-
- %
-
-+  *       
-  &    !    , 
- (   )! '  .      /(& 0    ! 
- 1
-&1
- 2 (3         
-))
-))
-!     
- 2 (3          ! '
-))
-))
- 2       
-))
-))
-" %    ! '  !   4    
-))
-))
-  , 
-  
-))
-))
-# 2          
-))
-))
-*    4   ! ! !!   
-   
- 5 !        4
-))
-))
-   
-0 2 (3  ,!  !  !    6
-))
-))
-   6 
-))
-))
- 2 (3  ,   
-))
-))
- 5   !  &  ,   
-))
-))
- 7!    !   8  #0    
-))
-"))
-     !!  &       !  
-
-!         4   /    71+59
-$   
-  8        
- 1
-&1
-!  & 0       9
- 2 (3  !  & 
-))
-))
-     6 
-))
-))
- 2 (3   '     
-   8  
-))
-))
- 0          
-$
-09
-"   6 
-))
-))
- 2 (3         
-))
-))
-#   6 
-))
-0))
- 2 (3  ,!  ! )!    6
-))
-"))
-0   6 
-))
-#))
- 2 (3  ,   
-))
-))
- 5   !  &  ,   
-))
-))
- 7!    !   8  #0 71+5
-))
-))
- 2 (3         
-))
-0))
-!     
-   6 
-))
-0))
-
-   ! *   !  
+T. honoraires d'agent d'affaires à titre de dépens
 
-
-+  *     ,          ,                  ! , 
-  (               (                    
+Art. 3 1
+1
 
-/     
-
+Les honoraires sont fixés entre les minima et les maxima en considération des difficultés de la cause et de la complexité
+des questions de fait et de droit débattues ainsi que de la valeur litigieuse calculée conformément au tarif des frais
+judiciaires civils A.
+2
 
-+  !       &     !     
+Les opérations mentionnées à l'article 2 comprennent les correspondances, conférences et autres opérations accessoires.
 
-
+Art. 3bis 4
+1
 
-
+Le maximum des honoraires dus à titre de dépens est augmenté en raison de la valeur litigieuse dans la proportion
+ci-après.
+2
 
-
+Pour une valeur litigieuse
+– De Fr. 100'000.-- à Fr. 400'000.--, le maximum est doublé;
+– de Fr. 400'000.-- à Fr. 800'000.--, il est triplé;
+– à partir de Fr. 800'000.--, il est quadruplé.
 
-'
+Art. 4 1, 3, 4
+1
 
-+ ,    * 
- )! '
-
+Dans le procès devant le juge de paix (art. 113 OJV) A, la somme des honoraires dus à titre de dépens, compte tenu des
+autres éléments énumérés à l'article 3, alinéa 2, ne peut excéder, en première instance, le 35 % de la valeur litigieuse, les
+minima prévus à l'article 2 lettre A restant réservés. En seconde instance, la somme des honoraires dus à titre de dépens ne
+peut excéder le 10 % de la valeur des prétentions qui demeurent litigieuses.
+2
 
-! 4       !    
+Les règles spéciales concernant les contestations de droit civil relatives aux contrats de travail sont réservés.
 
-  &  
+Art. 5
+1
 
- !                  ! !  
+Lorsque le client est assisté d'un avocat, la somme des honoraires de mandataire et d'avocat (art. 91, litt. c CPC) Ane peut
+dépasser, en pour-cent de la valeur litigieuse, ce qui est prévu à l'article 5 du tarif des honoraires d'avocat dus à titre de
+dépens B.
 
-5       
-: ; 1  )) & 1  "))4  ,   <
-:  1  ")) & 1  0))4    !<
-: & !   1  0))4   ( !
+Chapitre II
 
-  01
-& &'
+Déboursés
 
- '
+Art. 6
+1
 
-;  ! '    /  ! , 8   7=.9 4     *    &    ! 4 !    
-      &    4   4  !  , 4  !  '  4   >         4  
-   !   &           ?    4     *    &    !  
-!  ,   >       !    (         
-
+En plus des honoraires, les dépens comprennent, conformément à l'article 91 CPC A:
+a. les frais et les émoluments de l'office payés par la partie;
+b. les déboursés d'agent d'affaires breveté arrêtés globalement.
 
-+  '  !              
+Art. 7 2, 5
+1
 
-
+L'indemnité de déplacement est fixée à 70 centimes par kilomètre parcouru.
 
-
+2
 
- ,         
+La distance est calculée par la voie la plus directe, depuis la localité où l'agent d'affaires breveté a son bureau.
 
-
+3
 
- ,
+L'indemnité doit être répartie entre toutes les affaires qui ont donné lieu au même déplacement.
 
-+ (         4     *    
-   8   4    5 9  ! 
-! 4  ! )          4  (  !   &          *      &   
-$
-! 
+Chapitre III
 
-#  
+Dispositions diverses
 
--
+Art. 8
+1
 
- .
-? !   *  4   !  !  4    &    
-              !6 !  !  <
-         
-  3   
+Le présent tarif est également applicable lorsque les travaux donnant lieu à des dépens ont été exécutés par un employé
+agréé.
+Art. 9
+1
 
-5
+L'agent d'affaires breveté qui défend sa propre cause, ou qui la fait défendre par son employé agréé, ne peut prétendre à
+des honoraires à titre de dépens.
+Art. 10
+1
 
--
+Le présent tarif entre en vigueur dès sa publication. Il abroge celui du 27 juin 1967.
 
-%
-
-
-
-+     !     , & #     ! @ '
-
-
-+  
-
-+      3
-
-  !    ! 
-
-#  
-
-! 
-
-
-
-!  
-
- 4  !     A   
-
-    
-
-
-
-    
-
- (      3 !  
-
--  
-
- /
-+ !         !!   (     ,    &   !    , !  !6
- 
-
-+    
- (    ! !
-  *   &    ! 
-
-
- 4  (     
-
-!  !6  4  !  !  
-
-)
-
-+ !     
-
-
-
-  '  !   B       /  #
-
-&
-
-Historique des modifications (TAg)
+Tableau des modifications ( TAg )
 
 179.11.3
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.10.2007
 
-lien vers arborescence systématique
-actes liés
+Tarif des honoraires d'agent d'affaires breveté dus à titre de
+dépens (TAg)
 
-Tarif des honoraires d'agent d'affaires breveté dus à titre de dépens (TAg)
-lien vers acte en vigueur
+179.11.3-01
 
 du 22.02.1972
 
-179.11.3-01
+(RA/FAO 1972 379)
+
+ev le 22.02.1972
+
+(RA/FAO 1972 379)
+
+modif. en
+
+(RA/FAO 1981 96)
+
+ev le 01.05.1981
+
+(RA/FAO 1981 96)
+
+bloc le 07.04.1981
 Art.
 2
 3
 4
 
-modif. en bloc le 04.11.1986
-
 Alinéa(s)
-1
 
-ev le 01.05.1981
+179.11.3-02
 
-(RA/FAO 1972 379)
+En vigueur le
 
-(RA/FAO 1981 96)
+modif. en
+
+Etat
+Modification
+Modification
+Modification
 
 (RA/FAO 1986 393)
 
-Modification
-
-modif. en bloc le 22.11.1994
-
-(RA/FAO 1994 376)
-
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.1987
 
 (RA/FAO 1986 393)
 
-historique article
+bloc le 04.11.1986
+Art.
+7
+
+Alinéa(s)
+1
+
+179.11.3-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 1994 376)
+
+historique
 
 ev le 01.01.1995
 
 (RA/FAO 1994 376)
 
+bloc le 22.11.1994
+Art.
+2
+4
+
 Alinéa(s)
 
 179.11.3-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Modification
+
+(RA/FAO 2000 505)
+
+historique
+historique
+
+ev le 01.10.2000
+
+(RA/FAO 2000 505)
+
+bloc le 15.08.2000
 Art.
 2
 3bis
 4
 
-(RA/FAO 1981 96)
-
-modif. en bloc le 07.04.1981
-
-Modification
-Modification
-Modification
-
-179.11.3-03
-Art.
-2
-4
-
-Entrée en vigueur le 22.02.1972
-
 Alinéa(s)
 
-179.11.3-02
-Art.
-7
+179.11.3-05
 
-(RA/FAO 1972 379)
+En vigueur le
 
-Modification
-Modification
+modif. en
 
-modif. en bloc le 15.08.2000
-
-(RA/FAO 2000 505)
-
-historique article
-historique article
-
-ev le 01.10.2000
-
-Alinéa(s)
+Etat
 Modification
 Introduction
 Modification
 
-historique article
-historique article
-historique article
+(RA/FAO 28.09.2007)
 
-(RA/FAO 2000 505)
+historique
+historique
+historique
+
+ev le 01.10.2007
+
+(RA/FAO 28.09.2007)
+
+bloc le 11.09.2007
+Actes liés
+Art.
+2
+7
+
+Alinéa(s)
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique
+historique
 
 179.11.3
 
@@ -418,39 +333,43 @@ Tableau des commentaires (TAg)
 
 en vigueur
 
-actes liés
 lien vers acte en vigueur
 
 Tarif des honoraires d'agent d'affaires breveté dus à titre de dépens (TAg)
 du 22.02.1972
 Préambule
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-Comm. B : Code de procédure civile du 14.12.1966 (RSV 270.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 2
 
 lien vers article
-Comm. A : Actuellement art. 62 de l'ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi
-fédérale du 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. B : Code rural et foncier du 08.12.1987 (RSV 211.41)
+
+Comm. A : Actuellement art. 62 de l'ordonnance du 23.09.1996 sur les émoluments perçus en application
+de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
+Comm. B : Code rural et foncier du 08.12.1987 ( RSV 211.41)
 
 Art. 3
 
 lien vers article
-Comm. A : Tarif des frais judiciaires en matière civile du 04.12.1984 (RSV 270.11.5)
+
+Comm. A : Tarif des frais judiciaires en matière civile du 04.12.1984 ( RSV 270.11.5)
 
 Art. 4
 
 lien vers article
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 
 Art. 5
 
 lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 (RSV 270.11)
-Comm. B : Tarif du 17.06.1986 des honoraires d'avocat dus à titre de dépens (RSV 177.11.3)
+
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. B : Tarif du 17.06.1986 des honoraires d'avocat dus à titre de dépens ( RSV 177.11.3)
 
 Art. 6
 
 lien vers article
-Comm. A : Code de procédure civile du 14.12.1966 (RSV 270.11)
+
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
