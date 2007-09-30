@@ -3,24 +3,25 @@ jurisdiction: "BL"
 number: "178.111"
 title: "Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/11384/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/11386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2966"
 format: "pdf"
 ---
 
-1
-
 178.111
+
+1
 
 Reglement
 über die Anwaltsprüfung und die Erteilung des
 Anwaltspatentes
 Vom 28. Oktober 2002
+
 GS 34.0673
 
 Die Geschäftsleitung des Kantonsgerichts Basel-Landschaft, gestützt auf § 8
-Absatz 4 des Anwaltsgesetzes vom 25. Oktober 20011 (AnwG), beschliesst:
+Absatz 4 des Anwaltsgesetzes vom 25. Oktober 2001 1 (AnwG), beschliesst:
 §1
 Termine der Anwaltsprüfungen
 Die Anwaltsprüfungen finden zweimal jährlich statt, nämlich in den Zeitperioden
@@ -29,8 +30,9 @@ Januar bis Juni und Juli bis Dezember.
 Anmeldung zur Anwaltsprüfung
 Die Anmeldung für die im ersten Halbjahr stattfindenden Prüfungen hat bis 30.
 November des Vorjahres, für die im zweiten Halbjahr stattfindenden Prüfungen
-bis 31. Mai des laufenden Jahres an das Kantonsgericht, z.H. der Anwaltsprüfungskommission zu erfolgen. Der Anmeldung sind die Unterlagen, aus welchen
-sich die Erfüllung der Zulassungsvoraussetzungen von § 7 AnwG ergibt, beizulegen.
+bis 31. Mai des laufenden Jahres an das Kantonsgericht, z.H. der Anwaltsprüfungskommission zu erfolgen. Der Anmeldung sind die Unterlagen, aus
+welchen sich die Erfüllung der Zulassungsvoraussetzungen von § 7 AnwG ergibt,
+beizulegen.
 §3
 Fächer der Prüfung
 Prüfungsfächer sind das eidgenössische und basellandschaftliche Privatrecht,
@@ -46,15 +48,14 @@ andererseits die beobachtenden und protokollierenden Mitglieder der Anwaltsprüf
 
 GS 34.523, SGS 178
 
-70 - 1.1.2003
-
-2
+80 - 1.1.2008
 
 178.111
 
+2
+
 §5
 Ablauf der Prüfung
-1
 Die Anwaltsprüfung besteht aus einem schriftlichen und einem mündlichen Teil.
 Der schriftliche Teil umfasst eine Hausarbeit mit einer Prüfungsdauer von 14
 Tagen sowie zwei Klausuren mit einer Prüfungsdauer von je zehn Stunden. Die
@@ -70,52 +71,67 @@ Die Aufgabenstellung in den Klausuren soll praxisbezogen sein. Die Examinatorinn
 den Kandidatinnen und Kandidaten das für die Ausarbeitung von Rechtsschriften
 nötige Prozessmaterial.
 4
-Die Kandidatinnen und Kandidaten haben das Versprechen abzugeben, keine
-anderen als die erlaubten Hilfsmittel zu gebrauchen und keine fremde Hilfe bei
-der Lösung der Prüfungsaufgaben in Anspruch zu nehmen.
+Die Kandidatinnen und Kandidaten haben vor Beginn der Prüfung eine schriftliche Erklärung abzugeben, keine anderen als die erlaubten Hilfsmittel zu gebrauchen und keine fremde Hilfe bei der Lösung der Prüfungsaufgaben in Anspruch
+zu nehmen. Bei einer Zuwiderhandlung gilt das Anwaltsexamen als nicht bestanden.1
 5
 Der Entscheid über die Zulassung zur mündlichen Prüfung obliegt dem Präsidium der Anwaltsprüfungskommission nach Vorliegen der Noten der schriftlichen
 Arbeiten. Kandidatinnen und Kandidaten, welche aus der Summe aller schriftlichen Arbeiten die Durchschnittsnote vier erreichen und höchstens eine ungenügende Note aufweisen, werden zur mündlichen Prüfung zugelassen. Sind die
 notenmässigen Voraussetzungen für die Zulassung zur mündlichen Prüfung nicht
 erfüllt, wird die Zulassung zur mündlichen Prüfung verweigert und die Prüfung gilt
-als nicht bestanden. Ein auf Verweigerung der Zulassung zur mündlichen Prüfung
-lautender Entscheid wird der Kandidatin bzw. dem Kandidaten vom Präsidium der
-Anwaltsprüfungskommission schriftlich mitgeteilt. Wer die Prüfung nicht bestanden hat, kann gegen den Entscheid innert 10 Tagen seit der schriftlichen
+als nicht bestanden. Ein auf Verweigerung der Zulassung zur mündlichen Prüfung lautender Entscheid wird der Kandidatin bzw. dem Kandidaten vom Präsidium der Anwaltsprüfungskommission schriftlich mitgeteilt. Wer die Prüfung nicht
+bestanden hat, kann gegen den Entscheid innert 10 Tagen seit der schriftlichen
 Mitteilung des Prüfungsergebnisses beim Kantonsgericht Abt. Verfassungs- und
 Verwaltungsrecht Beschwerde erheben (§ 9 Absatz 5 Anwaltsgesetz vom 25.
-Oktober 20011).
+Oktober 2001 2 ).
 6
 Der mündliche Teil umfasst fünf mündliche Prüfungen mit einer Prüfungsdauer
 von je 20 Minuten bei Einzelprüfung bzw. von 30 Minuten bei paarweiser Prüfung
 der Kandidatinnen und Kandidaten.
+
+1
+
 §6
 Beurteilung der Prüfung
-1
 Die schriftlichen und mündlichen Prüfungen werden nach folgender Notenskala
 bewertet:
-1 sehr schlecht
-5 befriedigend
-2 schlecht
-6 gut
-3 ungenügend
-7 gut bis sehr gut
+
 1
 
-GS 34.523, SGS 178
+1
+2
 
-3
+Fassung vom 27. August 2007 (GS 36.279), in Kraft seit 1. Oktober 2007.
+GS 34.523, SGS 178
 
 178.111
 
-4 genügend
-8 sehr gut
-2
-Für nicht abgegebene schriftliche Arbeiten wird die Note 1 gesetzt.
 3
+1 sehr schlecht
+2 schlecht
+3 ungenügend
+4 genügend
+
+5 befriedigend
+6 gut
+7 gut bis sehr gut
+8 sehr gut
+
+178.111
+
+4
+
+Das Reglement vom 27. Mai 19971 über die Advokaturprüfung, die Erteilung des
+Fähigkeitsausweises und die Zulassung zur Advokatur wird aufgehoben.
+
+2
+
+Für nicht abgegebene schriftliche Arbeiten wird die Note 1 gesetzt.
 Die Noten werden durch die prüfenden Mitglieder der Anwaltsprüfungskommission gesetzt.
+
+3
+
 §7
 Ergebnis der Prüfung
-1
 Die Examinatorinnen und Examinatoren entscheiden sofort nach Beendigung
 der mündlichen Prüfung, ob die Kandidatinnen und Kandidaten die Prüfung
 bestanden haben. Kandidatinnen und Kandidaten, welche aus der Summe aller
@@ -127,8 +143,11 @@ Anwaltsaufsichtskommission über die bestandenen Prüfungen.
 3
 Erklären die Examinatorinnen und Examinatoren eine Prüfung als nicht bestanden, wird dieser Entscheid der Kandidatin bzw. dem Kandidaten vom Präsidium der Anwaltsprüfungskommission mit Bekanntgabe der Noten schriftlich
 mitgeteilt. Wer die Prüfung nicht bestanden hat, kann gegen den Entscheid innert
-10 Tagen seit der schriftlichen Mitteilung des Prüfungsergebnisses beim Kantonsgericht Abt. Verfassungs- und Verwaltungsrecht Beschwerde erheben (§ 9 Absatz
-5 Anwaltsgesetz vom 25. Oktober 20011).
+10 Tagen seit der schriftlichen Mitteilung des Prüfungsergebnisses beim Kantonsgericht Abt. Verfassungs- und Verwaltungsrecht Beschwerde erheben (§ 9
+Absatz 5 Anwaltsgesetz vom 25. Oktober 2001 1 ).
+
+1
+
 §8
 Wiederholung der Prüfung
 Schriftliche Arbeiten, welche im erfolglosen Versuch mit Note vier oder mehr
@@ -141,14 +160,15 @@ von der Anwaltsaufsichtskommission das Anwaltspatent.
 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2003 in Kraft.
 § 11
-Aufhebung früheren Rechts
-Das Reglement vom 27. Mai 19972 über die Advokaturprüfung, die Erteilung des
-Fähigkeitsausweises und die Zulassung zur Advokatur wird aufgehoben.
 
 1
-2
+
+Aufhebung früheren Rechts
 
 GS 34.523, SGS 178
-GS 32.923, SGS 178.111
 
-70 - 1.1.2003
+80 - 1.1.2008
+
+1
+
+GS 32.923, SGS 178.111
