@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.211"
 title: "Konzessionsverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/724.211-054.html"
+version: "2007-10-01"
+source: "https://zh.odat.ch/cc/724.211-058.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22342"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -139,7 +139,7 @@ Die Bewilligungen nach dem Fischereirecht und dem Naturschutzrecht sind in der K
 - c. Wasserkraftnutzung 40–60 Jahre;
 - d. Inanspruchnahmen von Gewässern 15–40 Jahre.
 
-<sup>2</sup> Sind für die Nutzung hohe Investitionskosten erforderlich und sind die Auswirkungen der Nutzungen auf das Gewässer für längere Zeit überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden. Dauernde Eingriffe in Grundwasserleiter, Inanspruchnahmen von Oberflächengewässern für Auffüllungen und Ufermauern sowie für Strassenbauvorhaben und Leitungen im Sinne von § 76 Abs. 2 des Gesetzes werden nicht befristet.
+<sup>2</sup> Sind für die Nutzung hohe Investitionskosten erforderlich und sind die Auswirkungen der Nutzungen auf das Gewässer für längere Zeit überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden.[^5]
 
 ###### § 14 Ausführungskontrolle
 
@@ -177,16 +177,22 @@ Die Bewilligungen nach dem Fischereirecht und dem Naturschutzrecht sind in der K
 
 ###### § 18 Plangenehmigungsverfahren nach Bundesrecht
 
-Bei Anlagen über 73,6 kW (= 100 PS) Bruttoleistung ist vor Baubeginn im Sinn von Art. 21 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte[^5] ein Planauflageverfahren mit den von der Baudirektion vorläufig genehmigten Plänen durchzuführen. Die Bestimmungen der §§ 7 und 10 gelten sinngemäss. Eine Lokalverhandlung über Einsprachen findet nicht statt. Gegen das Nutzungsrecht kann im Plangenehmigungsverfahren nur Einsprache erhoben werden, wenn die konzessionierte Nutzung überschritten wird.
+Bei Anlagen über 73,6 kW (= 100 PS) Bruttoleistung ist vor Baubeginn im Sinn von Art. 21 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte[^6] ein Planauflageverfahren mit den von der Baudirektion vorläufig genehmigten Plänen durchzuführen. Die Bestimmungen der §§ 7 und 10 gelten sinngemäss. Eine Lokalverhandlung über Einsprachen findet nicht statt. Gegen das Nutzungsrecht kann im Plangenehmigungsverfahren nur Einsprache erhoben werden, wenn die konzessionierte Nutzung überschritten wird.
 
 ## 2. Grundwassernutzung
 
-###### § 19 Bestehende Rechte
+###### § 18a[^7] Öffentliche Grundwasservorkommen
 
-<sup>1</sup> Grundwassernutzungsanlagen bleiben im ursprünglichen Umfang unbefristet, wenn sie
+Grundwasservorkommen mit einer Abflussmenge Q<sub>347</sub>
 
-- a. vor dem 2. Februar 1919 im Sinne von § 137 <sup>bis</sup> EG zum ZGB[^6] an Grundwasservorkommen mit einer mittleren Stärke von mehr als 300 l/min erstellt, im Aufgebotsverfahren vom 18. Februar 1920 angemeldet und seither ständig genutzt wurden oder wenn sie
-- b. vor dem 1. Januar 1968 im Sinne von § 45 des Wassergesetzes (Fassung vom 2. Juli 1967)[^7] in Grundwasservorkommen bis 300 l/min mittlere Stärke erstellt und seither ständig genutzt wurden.
+von über 10 l/min und aus solchen aufstossende Quellen sind öffentlich.
+
+###### § 19[^7] Bestehende Rechte
+
+<sup>1</sup> Anlagen zur Nutzung von Grundwasser unter Einschluss des Quellwassers bleiben im ursprünglichen Umfang unbefristet, wenn sie
+
+- a. vor dem 2. Februar 1919 im Sinne von § 137 <sup>bis</sup> EG zum ZGB[^8] an Grundwasservorkommen mit einer mittleren Stärke von mehr als 300 l/min erstellt, im Aufgebotsverfahren vom 18. Februar 1920 angemeldet und seither ständig genutzt wurden oder wenn sie
+- b. vor dem 1. Januar 1968 (Inkrafttreten der vom 2. Juli 1967 datierten Revision des Wasserbaugesetzes vom 15. Dezember 1901[^9]) bei Grundwasservorkommen mit einer Abflussmenge Q <sub>347</sub> über 10 l/min und einer mittleren Stärke nicht über 300 l/min erstellt und seither ständig genutzt wurden.
 
 <sup>2</sup> Umbauten und Nutzungsänderungen unterstehen den neuen Bestimmungen. Für wesentliche Erweiterungen und für die Erhöhung der Förderleistung um mindestens 20% wird eine neue Konzession erteilt, wobei die bisherigen Rechte erlöschen.
 
@@ -214,11 +220,11 @@ Nutzbare Grundwasservorkommen dürfen durch Bauten nicht dauernd geschmälert we
 
 ## 4. Wasserentnahmen aus Fliessgewässern
 
-###### § 24[^8] Entnahmegrenze
+###### § 24[^10] Entnahmegrenze
 
-<sup>1</sup> Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q<sub>347</sub> ohne Rückgabe werden nach Art. 30 lit. a des Bundesgesetzes über den Schutz der Gewässer[^9] beurteilt.
+<sup>1</sup> Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q<sub>347</sub> ohne Rückgabe werden nach Art. 30 lit. a des Bundesgesetzes über den Schutz der Gewässer[^11] beurteilt.
 
-<sup>2</sup> Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q<sub>347</sub> mit Rückgabe werden nach Art. 30 lit. b des Bundesgesetzes über den Schutz der Gewässer[^9] beurteilt, wobei eine angemessene Restwassermenge festzusetzen ist.
+<sup>2</sup> Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q<sub>347</sub> mit Rückgabe werden nach Art. 30 lit. b des Bundesgesetzes über den Schutz der Gewässer[^11] beurteilt, wobei eine angemessene Restwassermenge festzusetzen ist.
 
 ## 5. Inanspruchnahme von Gewässern
 
@@ -238,15 +244,27 @@ Gesuche für Bauten auf Landanlagen, für die in der Landanlagekonzession ein Be
 
 ###### § 28 Inkrafttreten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt werden aufgehoben: . . .[^10]
+Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt werden aufgehoben: . . .[^12]
+
+# Übergangsbestimmung zur Änderung vom 15. August 2007
+
+(OS 62, 348)
+
+<sup>1</sup> Bestehende noch unbefristete Konzessionen sind nachträglich zu befristen.
+
+<sup>2</sup> Bei der Festlegung der Restlaufzeit sind insbesondere die bisherige Konzessionsdauer sowie der Zeitpunkt und der Umfang der neuesten Investitionen zu berücksichtigen.
+
+<sup>3</sup> Für die Erneuerung nachträglich befristeter Konzessionen gelten dieselben Bestimmungen wie für Konzessionen, die von Anfang an befristet waren.
 
 [^1]: OS 52, 276.
 [^2]: Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 98). In Kraft seit 1. März 1999.
 [^3]: LS 724.11.
 [^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^5]: SR 721.80.
-[^6]: LS 230.
-[^7]: LS 724.11; OS 42, 738.
-[^8]: Fassung gemäss RRB vom 4. Januar 2005 (OS 60, 28). In Kraft seit 1. Februar 2005.
-[^9]: SR 814.20.
-[^10]: Text siehe OS 52, 276.
+[^5]: Fassung gemäss RRB vom 15. August 2007 (OS 62, 348; ABl 2007, 1483). In Kraft seit 1. Oktober 2007.
+[^6]: SR 721.80.
+[^7]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 348; ABl 2007, 1483). In Kraft seit 1. Oktober 2007.
+[^8]: LS 230.
+[^9]: LS 724.11; OS 42, 738.
+[^10]: Fassung gemäss RRB vom 4. Januar 2005 (OS 60, 28). In Kraft seit 1. Februar 2005.
+[^11]: SR 814.20.
+[^12]: Text siehe OS 52, 276.
