@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordinanza del 15 ottobre 2003 concernente la guerra elettronica (OGEL)"
 short: "OGEL"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20061001-it-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20071001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la guerra elettronica
 510.292
 
 (OGEL)1
-del 15 ottobre 2003 (Stato 19 settembre 2006)
+del 15 ottobre 2003 (Stato 1° ottobre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19952 (LM);
@@ -49,17 +49,17 @@ elettronica.
 
 RU 2003 3971
 1
-Nuovo testo giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+Nuovo testo giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3719).
 2
 RS 510.10
 3
 RS 120
 4
-Nuova espr. giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+Nuova espr. giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3719). Di detta modifica é stato tenuto conto in tutto il presente testo.
 5
-Nuova espr. giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+Nuova espr. giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3719). Di detta modifica é stato tenuto conto in tutto il presente testo.
 
 1
@@ -190,7 +190,7 @@ elettronica.
 6
 7
 
-Nuovo testo giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+Nuovo testo giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
 (RU 2006 3719).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
@@ -324,19 +324,20 @@ b.
 chiedere al dipartimento del mandante la sospensione di mandati di esplorazione radio che non soddisfano o non soddisfano più i principi della legalità
 e della proporzionalità e presentare raccomandazioni sull’elaborazione ulteriore o sulla cancellazione dei risultati già acquisiti.
 
-4 L’ICI sottopone annualmente al capo del DDPS un rapporto all’attenzione della
+5
 
-Giunta del Consiglio federale in materia di sicurezza.
+510.292
+
+Organizzazione e amministrazione
+
+4 L’ICI presenta annualmente un rapporto al capo del DDPS e al capo del DFGP. Il
+
+capo del DDPS informa il Consiglio federale.9
 5 L’ICI
 
 garantisce la protezione delle informazioni ricevute conformemente alle
 norme in vigore per i mandanti e la GE.
-5
-
-510.292
 Art. 16
-
-Organizzazione e amministrazione
 
 Obbligo di notifica e di informazione
 
@@ -371,35 +372,41 @@ maggioranza dei membri e non ne assume la presidenza.
 2 I membri dell’ICI eseguono il loro compito personalmente e non sono vincolati da
 
 istruzioni. Prima dell’entrata in carica, sono sottoposti a un controllo di sicurezza
-ampliato con audizione, conformemente all’ordinanza del 19 dicembre 20019 sui
+ampliato con audizione, conformemente all’ordinanza del 19 dicembre 200110 sui
 controlli di sicurezza relativi alle persone.
-3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone alla
+3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone al
 
-Giunta del Consiglio federale in materia di sicurezza i nominativi dei dipendenti
-dell’amministrazione federale di cui propone la nomina nell’ICI. La Giunta nomina i
-membri dell’ICI per un periodo di quattro anni.
+Consiglio federale i nominativi dei dipendenti dell’Amministrazione federale di cui
+propone la nomina nell’ICI. Il Consiglio federale nomina i membri dell’ICI per un
+periodo di quattro anni.11
+
+9
+10
+11
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
+(RU 2007 4309).
+RS 120.4
+Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
+(RU 2007 4309).
+
+Guerra elettronica
+
+510.292
 
 Sezione 7: Costi
 Art. 19
 La compensazione delle prestazioni della GE a favore di terzi può avvenire
 conformemente alla legislazione sulle finanze della Confederazione.
 
-9
-
-6
-
-RS 120.4
-
-Guerra elettronica
-
-510.292
-
 Sezione 8: Disposizioni finali
 Art. 20
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 200110 sulle misure per la salvaguardia della sicurezza
+L’ordinanza del 27 giugno 200112 sulle misure per la salvaguardia della sicurezza
 interna è modificata come segue:
 Art. 9a
 ...
@@ -409,7 +416,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2003.
 
-10
+12
 
 RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
 
