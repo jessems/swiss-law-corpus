@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/581"
 title: "Verordnung vom 26. September 2003 über die Nachrichtendienste im Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (Nachrichtendienstverordnung VBS, VND)"
 short: "VND"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/581/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-581-20040101-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/581/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-581-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Nachrichtendienste im Eidgenössischen
-Departement für Verteidigung, Bevölkerungsschutz
-und Sport
+über die Nachrichtendienste
+im Eidgenössischen Departement für Verteidigung,
+Bevölkerungsschutz und Sport
 
 510.291
 
 (Nachrichtendienstverordnung VBS, VND)
-vom 26. September 2003 (Stand am 18. November 2003)
+vom 26. September 2003 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 Absatz 3 des Militärgesetzes vom 3. Februar 19951,
@@ -50,7 +50,7 @@ Strategischer Nachrichtendienst
 Zusammenarbeit mit anderen Bundesstellen Informationen über das Ausland, die für
 die Sicherheit der Eidgenossenschaft bedeutsam sind, wertet diese aus und verbreitet
 sie.
-3 Der Sicherheitsausschuss des Bundesrates erteilt dem SND den Grundauftrag.
+3 Der Bundesrat erteilt dem SND alle fünf Jahre den Grundauftrag.2
 
 Art. 3
 
@@ -67,6 +67,9 @@ Truppe und der verantwortlichen nationalen, kantonalen und gegebenenfalls multin
 AS 2003 4001
 1
 SR 510.10
+2
+Fassung gemäss Ziff. I der V vom 29. Aug. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4307).
 
 1
 
@@ -189,38 +192,40 @@ für die Überprüfung der für die Aufgabenerfüllung notwendigen Nachrichtenzu
 3 Die
 
 Datensammlungen der Nachrichtendienste werden nicht im Register der
-Datensammlungen nach Artikel 11 des Bundesgesetzes vom 19. Juni 19922 über den
+Datensammlungen nach Artikel 11 des Bundesgesetzes vom 19. Juni 19923 über den
 Datenschutz aufgeführt, wenn dies die Informationsbeschaffung gefährden würde.
-Die Nachrichtendienste informieren den Eidgenössischen Datenschutzbeauftragten
-in einer allgemeinen Form über diese Datensammlungen.
+Die Nachrichtendienste informieren den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten4 in einer allgemeinen Form über diese Datensammlungen.
 
 4 Die Nachrichtendienste im VBS und die zivilen Stellen von Bund und Kantonen
 
-dürfen von Fall zu Fall untereinander Personendaten austauschen sowie gegebenenfalls multinationalen Behörden und Kommandostellen bekanntgeben, sofern dies zur
-Erfüllung einer gesetzlichen Aufgabe notwendig ist.
+dürfen von Fall zu Fall untereinander Personendaten austauschen sowie gegebenenfalls multinationalen Behörden und Kommandostellen bekannt geben, sofern dies
+zur Erfüllung einer gesetzlichen Aufgabe notwendig ist.
 Art. 10
 
 Schutz und Sicherheit
 
 Die Nachrichtendienste können für die Sicherstellung des Personen-, Informations-,
 Quellen- und Objektschutzes in ihren Tätigkeitsbereichen Schutz und Sicherheitsmassnahmen treffen.
+
+3
+4
+
+SR 235.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+3
+
+510.291
 Art. 11
+
+Organisation und Verwaltung
 
 Quellenschutz
 
 1 Nachrichtendienstliche Quellen sind insbesondere Personen, die sensitive Informa-
 
 tionen weitergeben, die Nachrichtendienste im In- und Ausland sowie die Signalaufklärung.
-2
-
-SR 235.1
-
-3
-
-510.291
-
-Organisation und Verwaltung
-
 2 Der Quellenschutz ist den jeweiligen Schutzbedürfnissen anzupassen. Umfassend
 
 zu schützen sind in Bezug auf Identität, Standorte, Infrastruktur, Zugänge und Aufträge die besonders schützenswerten Quellen wie Personen, die sensitive Informationen weitergeben.
@@ -248,13 +253,13 @@ Art. 14
 
 Schlussbestimmungen
 
-1 Die Verordnung vom 4. Dezember 20003 über den Nachrichtendienst im Eid-
+1 Die Verordnung vom 4. Dezember 20005 über den Nachrichtendienst im Eid-
 
 genössischen Departement für Verteidigung, Bevölkerungsschutz und Sport wird
 aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-3
+5
 
 4
 
