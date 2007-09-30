@@ -4,8 +4,8 @@ sr: "861.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/45"
 title: "Verordnung vom 9. Dezember 2002 über Finanzhilfen für familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20030201-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/45/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-45-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 861.1
 
-vom 9. Dezember 2002 (Stand am 4. Februar 2003)
+vom 9. Dezember 2002 (Stand am 1. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 9 des Bundesgesetzes vom 4. Oktober 20021 über Finanzhilfen
@@ -24,12 +24,24 @@ verordnet:
 
 1. Abschnitt: Beitragsberechtigte
 Art. 1
-1 Beitragsberechtigt sind die Trägerschaften der Einrichtungen nach den Artikeln 2
+1 Beitragsberechtigt sind:
 
-und 5 sowie die Strukturen nach Artikel 8.
+a.
+
+die Trägerschaften der Einrichtungen nach den Artikeln 2 und 5;
+
+b.
+
+die Strukturen nach Artikel 8;
+
+c.
+
+Kantone und Gemeinden für Projekte nach Artikel 14a.2
+
 2 Nicht beitragsberechtigt sind Trägerschaften, deren Einrichtungen nicht der Ver-
 
-einbarkeit von Beruf oder Ausbildung mit den Familienpflichten dienen, sowie Einzelpersonen und gewinnorientierte Gesuchstellende.
+einbarkeit von Beruf oder Ausbildung mit den Familienpflichten dienen, sowie
+Einzelpersonen und gewinnorientierte Gesuchstellende.
 
 2. Abschnitt: Finanzhilfen an Kindertagesstätten
 Art. 2
@@ -47,6 +59,19 @@ b.
 
 während mindestens 25 Stunden pro Woche und 45 Wochen pro Jahr geöffnet sind.
 
+AS 2003 258
+1
+SR 861
+2
+Fassung gemäss Ziff. I der V vom 29. Aug. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4383).
+
+1
+
+861.1
+
+Schutz der Familie
+
 3 Als wesentliche Erhöhung des Angebotes gilt:
 
 a.
@@ -59,21 +84,12 @@ b.
 eine Ausdehnung der Öffnungszeiten um einen Drittel, mindestens aber um
 375 Stunden pro Jahr.
 
-4 Wird eine bestehende Kindertagesstätte ohne eine wesentliche Änderung des Be-
+4 Wird
 
-triebskonzeptes unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt sie
-nicht als neue Institution.
-AS 2003 258
-1
-SR 861
-
-1
-
-861.1
-
+eine bestehende Kindertagesstätte ohne eine wesentliche Änderung des
+Betriebskonzeptes unter neuer Trägerschaft weitergeführt oder neu eröffnet, so gilt
+sie nicht als neue Institution.
 Art. 3
-
-Schutz der Familie
 
 Langfristige Finanzierung
 
@@ -123,33 +139,31 @@ pro Woche an mindestens 4 Tagen und pro Jahr während mindestens
 
 c.
 
-Betreuungseinheiten anbieten, die am Morgen mindestens 1 Stunde, am
-Mittag mindestens 2 Stunden (inklusive Verpflegung) oder am Nachmittag
-mindestens 2 Stunden umfassen.
+Betreuungseinheiten anbieten, die am Morgen mindestens 1 Stunde, am Mittag mindestens 2 Stunden (inklusive Verpflegung) oder am Nachmittag mindestens 2 Stunden umfassen.
 
 3 Als wesentliche Erhöhung des Angebotes gilt:
 
 a.
 
+2
+
 eine Erhöhung der Anzahl Plätze um einen Drittel, mindestens aber um
 10 Plätze; oder
 
+Finanzhilfen für familienergänzende Kinderbetreuung - V
+
 b.
 
-eine Ausdehnung der Öffnungszeiten durch eine Erhöhung der Anzahl Betreuungseinheiten um einen Drittel, mindestens aber um 50 Betreuungseinheiten pro Jahr.
+861.1
+
+eine Ausdehnung der Öffnungszeiten durch eine Erhöhung der Anzahl
+Betreuungseinheiten um einen Drittel, mindestens aber um 50 Betreuungseinheiten pro Jahr.
 
 4 Wird eine bestehende Einrichtung für die schulergänzende Betreuung ohne eine
 
 wesentliche Änderung des Betriebskonzeptes unter neuer Trägerschaft weitergeführt
 oder neu eröffnet, so gilt sie nicht als neue Institution.
-
-2
-
-Finanzhilfen für familienergänzende Kinderbetreuung - V
-
 Art. 6
-
-861.1
 
 Langfristige Finanzierung
 
@@ -159,11 +173,12 @@ Art. 7
 
 Bemessung und Dauer der Finanzhilfen
 
-1 Finanzhilfen an Einrichtungen für die schulergänzende Betreuung werden als Pau-
+1 Finanzhilfen
 
-schalbeiträge ausgerichtet. Bei bestehenden Einrichtungen für die schulergänzende
-Betreuung, die ihr Angebot wesentlich erhöhen, sind nur die neuen Plätze und die
-zusätzlich angebotenen Betreuungseinheiten massgebend.
+an Einrichtungen für die schulergänzende Betreuung werden als
+Pauschalbeiträge ausgerichtet. Bei bestehenden Einrichtungen für die schulergänzende Betreuung, die ihr Angebot wesentlich erhöhen, sind nur die neuen Plätze und
+die zusätzlich angebotenen Betreuungseinheiten massgebend.
+
 2 Die Pauschalbeiträge werden gemäss Anhang 2 berechnet.
 3 Die Finanzhilfen werden wie folgt ausgerichtet:
 
@@ -183,13 +198,13 @@ Art. 8
 
 Strukturen für die Koordination der Betreuung in Tagesfamilien
 
-1 Als Strukturen für die Koordination der Betreuung in Tagesfamilien gelten Tage-
+1 Als Strukturen für die Koordination der Betreuung in Tagesfamilien gelten Tages-
 
-selternvereine, Fachverbände, spezialisierte private gemeinnützige Organisationen
+elternvereine, Fachverbände, spezialisierte private gemeinnützige Organisationen
 oder die öffentliche Hand.
-2 Strukturen für die Koordination der Betreuung in Tagesfamilien können Finanz-
+2 Strukturen für die Koordination der Betreuung in Tagesfamilien können Finanzhil-
 
-hilfen für folgende Massnahmen erhalten:
+fen für folgende Massnahmen erhalten:
 a.
 
 die Aus- und Weiterbildung der von ihnen beschäftigten Tageseltern und der
@@ -201,6 +216,12 @@ Projekte zur Verbesserung der Koordination, wie Projektierung eines Netzwerkes o
 den Tagesfamilien, wie Entwicklung eines Ausbildungsmoduls oder von
 Qualitätsnormen.
 
+3
+
+861.1
+
+Schutz der Familie
+
 3 Keine Finanzhilfen werden ausgerichtet für einzelne Pflegeverhältnisse, für einzel-
 
 ne Tagesfamilien sowie für Löhne der mit der Koordination betrauten Personen.
@@ -208,20 +229,13 @@ Art. 9
 
 Bemessung und Dauer der Finanzhilfen
 
-1 Als Finanzhilfe für die Aus- und Weiterbildung werden bis zu 85 Franken pro be-
+1 Als Finanzhilfe für die Aus- und Weiterbildung werden bis zu 85 Franken pro
 
-schäftigte Tagesfamilie, höchstens aber ein Drittel der effektiven jährlichen Kosten
-ausgerichtet. Die Finanzhilfen werden während höchstens 3 Jahren ausgerichtet.
-
-3
-
-861.1
-
-Schutz der Familie
-
+beschäftigte Tagesfamilie, höchstens aber ein Drittel der effektiven jährlichen Kosten ausgerichtet. Die Finanzhilfen werden während höchstens 3 Jahren ausgerichtet.
 2 Als Finanzhilfe an Projekte zur Verbesserung der Koordination oder der Qualität
-der Betreuung in den Tagesfamilien wird ein Drittel der anrechenbaren Kosten ausgerichtet. Anrechenbar sind die Kosten, die bei einer einfachen und zweckmässigen
-Durchführung anfallen.
+
+der Betreuung in den Tagesfamilien wird ein Drittel der anrechenbaren Kosten
+ausgerichtet. Anrechenbar sind die Kosten, die bei einer einfachen und zweckmässigen Durchführung anfallen.
 
 5. Abschnitt: Verfahren, Ausrichtung der Finanzhilfen und Evaluation
 Art. 10
@@ -252,19 +266,23 @@ beschäftigter Tagesfamilien.
 der entsprechenden Massnahme beim Bundesamt für Sozialversicherung (Bundesamt) einzureichen. In begründeten Ausnahmefällen kann ein Gesuch später eingereicht werden, sofern vor Ablauf der normalen Einreichefrist eine entsprechende
 Anfrage mit Begründung eingereicht wird.
 3 Das Bundesamt erlässt eine Wegleitung über die Gesuchseinreichung und erstellt
-die entsprechenden Formulare.
 
+die entsprechenden Formulare.
 Art. 11
 
 Prüfung durch den Kanton
 
-1 Das Bundesamt
+1 Das Bundesamt übermittelt das Beitragsgesuch der zuständigen Behörde jenes
 
-übermittelt das Beitragsgesuch der zuständigen Behörde jenes
 Kantons zur Stellungnahme, in dem die Betreuung angeboten oder die Massnahme
-durchgeführt werden soll. Die kantonale Behörde hat sich insbesondere dazu zu äussern:
+durchgeführt werden soll. Die kantonale Behörde hat sich insbesondere dazu zu
+äussern:
 
 4
+
+Finanzhilfen für familienergänzende Kinderbetreuung - V
+
+861.1
 
 a.
 
@@ -279,14 +297,10 @@ c.
 
 ob aus Sicht des Kantons die Qualitätsanforderungen erfüllt sind;
 
-Finanzhilfen für familienergänzende Kinderbetreuung - V
-
-861.1
-
 d.
 
 ob eine allenfalls notwendige Bewilligung im Sinne der Verordnung vom
-19. Oktober 19772 über die Aufnahme von Pflegekindern voraussichtlich
+19. Oktober 19773 über die Aufnahme von Pflegekindern voraussichtlich
 erteilt werden wird;
 
 e.
@@ -301,7 +315,8 @@ Art. 12
 
 Entscheid über die Beitragsberechtigung
 
-Das Bundesamt entscheidet durch Verfügung über die Beitragsberechtigung und deren Dauer.
+Das Bundesamt entscheidet durch Verfügung über die Beitragsberechtigung und
+deren Dauer.
 Art. 13
 
 Ausrichtung der Finanzhilfen
@@ -323,53 +338,104 @@ Grund der ausgewiesenen jährlichen Aus- und Weiterbildungskosten sowie
 der Anzahl beschäftigter Tagesfamilien bzw. der Schlussabrechnung des
 Projektes.
 
-3 Dem Bundesamt sind die entsprechenden Unterlagen innert 3 Monaten nach Ab-
+3 Dem
 
-lauf des Beitragsjahres bzw. nach Beendigung des Projektes einzureichen. Bei Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches Gesuch
-hin um maximal 1 Monat erstreckt werden. Wird die ordentliche oder erstreckte
-Frist ohne triftigen Grund nicht eingehalten, so wird die auszurichtende Finanzhilfe
-bei einer Verspätung bis zu 1 Monat um einen Fünftel und für jeden weiteren Monat
-um einen weiteren Fünftel gekürzt.
+Bundesamt sind die entsprechenden Unterlagen innert 3 Monaten nach
+Ablauf des Beitragsjahres bzw. nach Beendigung des Projektes einzureichen. Bei
+Vorliegen zureichender Gründe kann die Frist vor ihrem Ablauf auf schriftliches
+Gesuch hin um maximal 1 Monat erstreckt werden. Wird die ordentliche oder
+erstreckte Frist ohne triftigen Grund nicht eingehalten, so wird die auszurichtende
+Finanzhilfe bei einer Verspätung bis zu 1 Monat um einen Fünftel und für jeden
+weiteren Monat um einen weiteren Fünftel gekürzt.
+
 4 Das Bundesamt kann auf schriftlichen Antrag hin Vorschüsse gewähren. Diese
 
 werden an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung
 erst ausgerichtet, nachdem die Gesuchstellenden dem Bundesamt eine Kopie einer
 allenfalls notwendigen Bewilligung im Sinne der Verordnung vom 19. Oktober
-19773 über die Aufnahme von Pflegekindern vorgelegt und schriftlich mitgeteilt haben, dass die Betriebsaufnahme oder Erhöhung des Angebotes erfolgt ist.
-5 Die Empfänger von Finanzhilfen sind verpflichtet, das Bundesamt umgehend über
-wesentliche Änderungen zu informieren.
 
-2
 3
 
-SR 211.222.338
 SR 211.222.338
 
 5
 
 861.1
 
-Art. 14
-
 Schutz der Familie
+
+19774 über die Aufnahme von Pflegekindern vorgelegt und schriftlich mitgeteilt
+haben, dass die Betriebsaufnahme oder Erhöhung des Angebotes erfolgt ist.
+5 Die Empfänger von Finanzhilfen sind verpflichtet, das Bundesamt umgehend über
+
+wesentliche Änderungen zu informieren.
+Art. 14
 
 Evaluation
 
-1 Das
+1 Das Bundesamt sorgt für eine regelmässige Evaluation der Auswirkungen der
 
-Bundesamt sorgt für eine regelmässige Evaluation der Auswirkungen der
-Finanzhilfen. Es kann zur Erfüllung dieser Aufgabe aussenstehende Fachleute beiziehen.
-
+Finanzhilfen. Es kann zur Erfüllung dieser Aufgabe aussenstehende Fachleute
+beiziehen.
 2 Die Empfänger von Finanzhilfen haben für die statistische Erfassung ihrer Leis-
 
-tungen zu sorgen und diese regelmässig dem Bundesamt einzureichen. Dieses erstellt die entsprechenden Formulare.
+tungen zu sorgen und diese regelmässig dem Bundesamt einzureichen. Dieses
+erstellt die entsprechenden Formulare.
+
+5a.5 Abschnitt:
+Finanzhilfen an Pilotprojekte zur Einführung
+von Betreuungsgutscheinen
+Art. 14a
+1 Der Bund kann, in Abweichung von Artikel 2 des Bundesgesetzes vom 4. Oktober
+
+2002 über Finanzhilfen für familienergänzende Kinderbetreuung, Finanzhilfen an
+Pilotprojekte von Kantonen und Gemeinden ausrichten, bei denen Gutscheine für die
+Betreuung von Kindern in Kindertagesstätten an Einzelpersonen abgegeben werden.
+2 Die Pilotprojekte müssen dazu dienen, Erfahrungen mit Gutscheinsystemen zu
+
+sammeln, die durch eine Umlagerung der Subventionen von den Anbietern zu den
+nachfragenden Eltern den Ausbau des Angebotes fördern sollen.
+3 Der Bund beteiligt sich während höchstens drei Jahren mit bis zu 30 Prozent an
+
+den Kosten der Pilotprojekte. Anrechenbar als Kosten der Pilotprojekte sind die
+Kosten für die Betreuungsgutscheine sowie für die Projektdurchführung und die
+Evaluation.
+4 Die
+
+Kantone und Gemeinden müssen selber für Kindertagesstätten und Pilotprojekte zusammen jährlich mindestens dieselbe Subventionssumme aufwenden,
+welche sie im Kalenderjahr vor dem Projektstart für Kindertagesstätten aufgewendet
+haben.
+
+5 Das Bundesamt schliesst mit den Kantonen und Gemeinden Leistungsverträge ab
+
+über die zu erreichenden Ziele des Pilotprojekts, die finanzielle Beteiligung des
+Bundes, die Zahlungsmodalitäten, die wissenschaftliche Projektbegleitung, die
+Berichterstattung sowie die durchzuführende Evaluation.
+
+4
+5
+
+6
+
+SR 211.222.338
+Eingefügt durch Ziff. I der V vom 29. Aug. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4383).
+
+Finanzhilfen für familienergänzende Kinderbetreuung - V
+
+861.1
+
+6 Der im Rahmen der Evaluation ausgearbeitete Bericht wird dem Eidgenössischen
+
+Departement des Innern zur Kenntnis gebracht.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 15
 
 Übergangsbestimmung
 
-Institutionen, die zwischen dem 1. Februar 2003 und dem 23. Mai 2003 ihren Betrieb aufnehmen, ihr Angebot erhöhen oder Massnahmen durchführen, müssen ihr
+Institutionen, die zwischen dem 1. Februar 2003 und dem 23. Mai 2003 ihren
+Betrieb aufnehmen, ihr Angebot erhöhen oder Massnahmen durchführen, müssen ihr
 Beitragsgesuch bis spätestens am 28. Februar 2003 beim Bundesamt einreichen.
 Art. 16
 
@@ -378,14 +444,13 @@ Inkrafttreten und Geltungsdauer
 Diese Verordnung tritt am 1. Februar 2003 in Kraft und gilt bis zum 31. Januar
 2011.
 
-6
-
-Finanzhilfen für familienergänzende Kinderbetreuung - V
+7
 
 861.1
 
-Anhang 1
+Schutz der Familie
 
+Anhang 1
 1
 
 Bemessung der Pauschalbeiträge für Kindertagesstätten
@@ -398,11 +463,13 @@ Der Pauschalbeitrag für ein Vollzeitangebot beträgt pro Platz und Jahr
 1.2
 
 Ein Vollzeitangebot entspricht einer jährlichen Öffnungszeit von mindestens
-225 Tagen zu mindestens 9 Stunden. Dies entspricht mindestens 2025 Betriebsstunden im Jahr.
+225 Tagen zu mindestens 9 Stunden. Dies entspricht mindestens 2025
+Betriebsstunden im Jahr.
 
 1.3
 
-Für Angebote mit kürzeren Öffnungszeiten wird der Betrag proportional gekürzt (Zeitfaktor t).
+Für Angebote mit kürzeren Öffnungszeiten wird der Betrag proportional
+gekürzt (Zeitfaktor t).
 
 2
 
@@ -417,14 +484,13 @@ Stunden» geteilt durch «Anzahl Betriebsstunden pro Jahr» ≤ a
 t = Zeitfaktor = «Anzahl Betriebsstunden pro Jahr» geteilt durch «2025 Stunden»
 (Vollzeitangebot) ≤ 1
 
-7
+8
 
 861.1
 
-Schutz der Familie
+Finanzhilfen für familienergänzende Kinderbetreuung - V
 
 Anhang 2
-
 1
 
 Bemessung der Pauschalbeiträge für Einrichtungen für die
@@ -512,11 +578,11 @@ Pauschalbeitrag Jahr 1 = (ap + aq + ar + bp + bq + br)/2 × t × 3000 Fr
 Pauschalbeitrag Jahr 2 = (bp + bq + br) × t × 3000 Fr
 Pauschalbeitrag Jahr 3 = (bp + bq + br)/2 × t × 3000 Fr
 
-8
-
-Finanzhilfen für familienergänzende Kinderbetreuung - V
+9
 
 861.1
+
+Schutz der Familie
 
 Legende:
 a = durchschnittliche Anzahl geschaffene Plätze pro Tag
@@ -537,10 +603,4 @@ t = Zeitfaktor = «Anzahl Betriebstage pro Jahr» geteilt durch «225 Tage»
 (Vollzeitangebot) ≤ 1
 ∑ = Summe der Anzahl Plätze pro Betreuungseinheit pro Woche
 
-9
-
-861.1
-
 10
-
-Schutz der Familie
