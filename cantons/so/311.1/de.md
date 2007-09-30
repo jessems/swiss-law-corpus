@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78840/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/78843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das kantonale Strafrecht
 und die Einführung des Schweizerischen
 Strafgesetzbuches
-Vom 14. September 1941 (Stand 1. Januar 2007)
+Vom 14. September 1941 (Stand 1. Oktober 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 335 und 391 des Schweizerischen Strafgesetzbuches
@@ -252,8 +252,7 @@ Fünfter Titel
 Wer sein vermeintliches oder wirkliches Recht, wenn es bestritten ist, eigenmächtig und mit Umgehung amtlicher Hilfe geltend macht, ist mit
 Haft oder Busse zu bestrafen. Die Bestrafung findet nur auf Antrag des
 Verletzten statt.
-§ 22. Beschädigung von Bekanntmachungen
-Wer öffentlich angeschlagene amtliche Bekanntmachungen (Verordnungen, Befehle, Anzeigen usw.) oder befugterweise angebrachte
+
 ________________
 1
 
@@ -265,6 +264,21 @@ SVG.
 5
 
 311.1
+bis 1
+
+§ 21 . ) Vermummungsverbot
+1
+Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen
+und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Ausgenommen sind Umzüge und Versammlungen, bei welchen das traditionelle Maskieren des Gesichtes den
+eigentlichen Zweck der Veranstaltung darstellt.
+2
+Ausnahmen können bewilligt werden, wenn berechtigte Gründe geltend
+gemacht werden, sich unkenntlich zu machen.
+3
+Die Polizei kann ausnahmsweise auf die Identifikation von vermummten
+Personen verzichten, wenn die Umstände dies erfordern.
+§ 22. Beschädigung von Bekanntmachungen
+Wer öffentlich angeschlagene amtliche Bekanntmachungen (Verordnungen, Befehle, Anzeigen usw.) oder befugterweise angebrachte
 Plakate böswillig wegnimmt, abreisst, entstellt oder besudelt, wird mit
 Haft oder Busse bestraft.
 § 23. Ruhestörung, Trunkenheit und unanständiges Benehmen
@@ -278,23 +292,23 @@ Zustande Skandal verübt,
 wird mit Haft bis 8 Tage oder Busse bestraft.
 4
 Ist der Täter von Alkohol, Betäubungsmitteln oder Arzneimitteln abhängig, so kann der Richter bei Rückfall eine Suchtbehandlung nach Artikel 60
-1
+2
 StGB anordnen. )
 § 24. Öffentliche Belästigung
 1
-2
+3
 ... )
 2
 wer aus Arbeitsscheu oder Habsucht bettelt, oder Kinder oder Personen,
 die von ihm abhängig sind, trotz vorangegangener behördlicher Verwarnung zum Bettel ausschickt,
 3
-3
+4
 ... )
 4
 wird mit Haft oder Busse bestraft.
 5
 6
-4
+5
 - ... )
 § 25. Beunruhigung der Bevölkerung und falscher Alarm
 Wer vorsätzlich die Bevölkerung durch falsche Nachrichten oder falschen
@@ -302,56 +316,56 @@ Alarm in Angst und Schrecken versetzt,
 2
 wer durch wissentlich falsche Meldung Organe des öffentlichen oder
 gemeinnützigen Sicherheits- oder Hilfsdienstes (Polizei, Feuerwehr, Sanität, Rettungsstationen usw.) alarmiert,
-3
-wer durch wissentlich falsche Meldung Medizinalpersonen (Ärzte, Tierärzte, Apotheker) und Hebammen alarmiert,
-4
-wird mit Haft oder Busse bestraft.
-5
-Handelt der Täter fahrlässig, so ist die Strafe Busse.
 1
 
-§ 26. Missbrauch des Telefons und von Alarmvorrichtungen
-1
-5
-Wer aus Bosheit oder Mutwillen die telefonischen Einrichtungen ), Läutwerke oder Alarmvorrichtungen zu Beunruhigung oder Belästigung eines
-andern missbraucht,
-2
-wer mit seinem Radioapparat oder einer ähnlichen Einrichtung die Nachbarschaft stört, sofern nicht eine strengere Strafbestimmung in Anwendung kommt,
-3
-wird mit Haft bis 8 Tage oder Busse bis 100 Franken bestraft.
 ________________
 1
 
 )
 )
-
-2
-
 3
-
 )
+2
 
 4
 
 )
-)
 
 5
 
+)
+
 6
 
+bis
+
+§ 21 eingefügt am 15. Mai 2007.
 § 23 Absatz 4 Fassung vom 16. Mai 2006.
 § 24 Absatz 1 aufgehoben durch § 36 Buchstabe a EG füF vom 2. Dezember
 1984. GS 89, 613.
 § 24 Absatz 3 aufgehoben durch § 36 Buchstabe a EG füF vom 2. Dezember
 1984.
 § 24 Absätze 5-6 aufgehoben am 16. Mai 2006.
-septies
-Artikel 179
-StGB gilt nur für dem Telefonregal unterstellte Telefonanlagen.
 
 311.1
+3
+
+wer durch wissentlich falsche Meldung Medizinalpersonen (Ärzte, Tierärzte, Apotheker) und Hebammen alarmiert,
+4
+wird mit Haft oder Busse bestraft.
+5
+Handelt der Täter fahrlässig, so ist die Strafe Busse.
+§ 26. Missbrauch des Telefons und von Alarmvorrichtungen
+1
+1
+Wer aus Bosheit oder Mutwillen die telefonischen Einrichtungen ), Läutwerke oder Alarmvorrichtungen zu Beunruhigung oder Belästigung eines
+andern missbraucht,
+2
+wer mit seinem Radioapparat oder einer ähnlichen Einrichtung die Nachbarschaft stört, sofern nicht eine strengere Strafbestimmung in Anwendung kommt,
+3
+wird mit Haft bis 8 Tage oder Busse bis 100 Franken bestraft.
 § 27. Unbefugtes Herstellen von Schlüsseln, Siegeln und Stempeln
+1
 Wer Schlüssel, Stempel oder Siegel anfertigt oder anfertigen lässt, in der
 Absicht, sie rechtswidrig zu gebrauchen,
 2
@@ -361,8 +375,6 @@ diese Gegenstände anfertigt oder liefert,
 wird mit Haft oder Busse bestraft.
 4
 Handelt der Täter fahrlässig, so ist die Strafe Busse.
-1
-
 § 28.
 
 Unbefugtes Erbrechen von Verschlüssen oder Siegeln und Öffnen
@@ -381,17 +393,13 @@ beisetzen lässt, wird mit Busse bestraft.
 Wer böswillig den Unterricht einer öffentlichen Lehranstalt stört, wird,
 sofern nicht eine strengere Bestimmung in Anwendung kommt, mit Busse,
 im Wiederholungsfalle mit Haft oder Busse bestraft.
-bis 1
+bis 2
 
 § 30 . ) Verbotene Filme
 Wer Filme, die eine verrohende Wirkung ausüben, zur Begehung von
 Verbrechen oder Vergehen aufreizen oder in gemeiner Weise Menschen
 oder Menschengruppen verächtlich machen, herstellt, verleiht, öffentlich
 aufführt oder sonstwie in Verkehr bringt, wird mit Haft oder Busse bestraft.
-ter 2
-
-§ 30 . ) Störung der Bundesfeier
-Wer die Bundesfeier oder eine andere vom Regierungsrat oder den Gemeinden angeordnete Gedenkfeier stört, wird mit Haft oder Busse bestraft.
 
 ________________
 1
@@ -401,15 +409,20 @@ ________________
 
 2
 
-bis
+septies
 
+Artikel 179
+StGB gilt nur für dem Telefonregal unterstellte Telefonanlagen.
+bis
 § 30 eingefügt am 6. Juni 1971; GS 85, 572.
-ter
-§ 30 eingefügt am 16. März 2004.
 
 7
 
 311.1
+ter 1
+
+§ 30 . ) Störung der Bundesfeier
+Wer die Bundesfeier oder eine andere vom Regierungsrat oder den Gemeinden angeordnete Gedenkfeier stört, wird mit Haft oder Busse bestraft.
 Sechster Titel
 
 Übertretungen gegen die staatliche Ordnung
@@ -429,7 +442,7 @@ Wer vorsätzlich die Entweichung von Straf- oder Untersuchungsgefangenen sowie v
 Unterschlupf gewährt oder Zivilkleider zur Verfügung stellt, wird, sofern
 nicht eine strengere Strafbestimmung in Anwendung kommt, mit Haft
 oder Busse bestraft.
-1
+2
 
 § 34. ... )
 § 35. Verbotene Kollekten
@@ -440,12 +453,6 @@ wird mit Busse bestraft.
 2
 Das gesammelte Geld und die Unterschriftenbogen können konfisziert
 werden.
-Siebenter Titel
-
-Übertretung der Fiskalhoheit
-2
-
-§ 36. ... )
 
 ________________
 1
@@ -457,85 +464,107 @@ ________________
 
 8
 
+ter
+
+§ 30 eingefügt am 16. März 2004.
 § 34 aufgehoben durch § 216 GG vom 16. Februar 1992; GS 92, 325.
-Aufgehoben durch § 9 Absatz 2 Buchstabe d G über das Salzregal vom 7. Dezember 1969; GS 84, 406.
 
 311.1
+Siebenter Titel
+
+Übertretung der Fiskalhoheit
+1
+
+§ 36. ... )
 Zweiter Teil
 
 Einführungsbestimmungen
 Erster Abschnitt
 
 Zuständigkeit und Verfahren
-1
+2
 
 § 37. ... )
-2
+3
 
 § 38. ... )
 § 39. Zuständigkeit des Regierungsrates
 Der Regierungsrat ist in folgenden im Strafgesetzbuch vorgesehenen Fällen zuständig:
-3
+4
 1. ... )
 2. Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35, 36
-4
-und 106 StGB); )
 5
-3. ... )
+und 106 StGB); )
 6
-4. ... )
+3. ... )
 7
-5. ... )
+4. ... )
 8
-6. ... )
-7. Verfügung über Geldstrafen, Bussen und Einziehungen (Art. 374 Abs. 1
+5. ... )
 9
-StGB); )
-10
-8. ... )
-11
-9. ... )
-12
-10. ... )
+6. ... )
 ________________
 1
 
 )
 
+2
+
+)
+
+3
+
+)
+)
+
+4
+
+5
+
+)
+)
+
+6
+
+7
+
+)
+
+8
+
+)
+)
+
+9
+
+Aufgehoben durch § 9 Absatz 2 Buchstabe d G über das Salzregal vom 7. Dezember 1969; GS 84, 406.
 § 37 aufgehoben durch § 117 Absatz 2 Buchstabe b GO vom 13. März 1977. GS
 87, 195.
-) § 38 aufgehoben durch § 117 Absatz 2. Buchstabe b GO.
-3
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-4
-) § 39 Ziffer 2 Fassung vom 16. Mai 2006.
-5
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-6
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-7
-) § 39 Ziffer 5 aufgehoben am 16. Mai 2006.
-8
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-9
-) § 39 Ziffer 7 Fassung vom 16. Mai 2006.
-10
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-11
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-12
-) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-2
+§ 38 aufgehoben durch § 117 Absatz 2. Buchstabe b GO.
+Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
+§ 39 Ziffer 2 Fassung vom 16. Mai 2006.
+Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
+Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
+§ 39 Ziffer 5 aufgehoben am 16. Mai 2006.
+Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
 
 9
 
 311.1
+7. Verfügung über Geldstrafen, Bussen und Einziehungen (Art. 374 Abs. 1
 1
-
+StGB); )
+2
+8. ... )
+3
+9. ... )
+4
+10. ... )
+5
 11. ... )
 12. Bezeichnung des Facharztes zur Entgegennahme der Anzeige nach
 Artikel 120 StGB.
-bis 2
+bis 6
 
 § 39 . ) Zuständigkeit des Departementes des Innern
 Zum Entscheid über die Einschränkung oder Aufhebung eines Berufsverbotes nach Artikel 67a Absatz 3 StGB ist das Departement des Innern zuständig.
@@ -544,13 +573,13 @@ Der Regierungsrat erlässt die nötig werdenden Vollzugsverordnungen.
 2
 Er erlässt je eine Verordnung über
 3
-3
+7
 die Jugendrechtspflege; )
 4
-4
+8
 ... )
 5
-5
+9
 die Führung des Strafregisters (Art. 365 ff. StGB). )
 1
 
@@ -559,57 +588,53 @@ die Führung des Strafregisters (Art. 365 ff. StGB). )
 Zuständigkeit des Regierungsrates zum Erlass einer Verordnung
 über die Abgabe von Waffen
 Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und
-Sprengstoffen durch solche Personen sowie über die Konfiskation dersel6
+Sprengstoffen durch solche Personen sowie über die Konfiskation dersel10
 ben zu erlassen. )
-7
+11
 
 § 42. ... )
-8
+12
 
 § 43. ... )
-§ 44. Hinweis auf die Strafprozessordnung
-Alle Verfahrensvorschriften sind im Gesetz über die Strafprozessordnung
-für den Kanton Solothurn geordnet, soweit nicht in diesem Gesetze Sondervorschriften enthalten sind.
-
 ________________
 1
 
 )
-
-2
-
-)
-)
 )
 
+§ 39 Ziffer 7 Fassung vom 16. Mai 2006.
+Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
 3
+) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
 4
-
+) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
 5
-
-)
-)
-)
-8
-)
+) Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
 6
+bis
+) § 39 Fassung vom 16. Mai 2006.
 7
+) § 40 Absatz 3 Fassung vom 16. Mai 2006.
+8
+) § 40 Absatz 4 aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug
+von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991 GS 92, 49.
+9
+) § 40 Absatz 5 Fassung vom 16. Mai 2006.
+10
+) BGS 512.215.
+11
+) Aufgehoben durch das SVG.
+12
+) § 43 aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von
+Freiheitsstrafen und sichernden Massnahmen vom 3 März 1991.
+2
 
 10
 
-Aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991; GS 92, 49.
-bis
-§ 39 Fassung vom 16. Mai 2006.
-§ 40 Absatz 3 Fassung vom 16. Mai 2006.
-§ 40 Absatz 4 aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug
-von Freiheitsstrafen und sichernden Massnahmen vom 3. März 1991 GS 92, 49.
-§ 40 Absatz 5 Fassung vom 16. Mai 2006.
-BGS 512.215.
-Aufgehoben durch das SVG.
-§ 43 aufgehoben durch § 45 Absatz 2 Buchstabe a G über den Vollzug von
-Freiheitsstrafen und sichernden Massnahmen vom 3 März 1991.
-
 311.1
+§ 44. Hinweis auf die Strafprozessordnung
+Alle Verfahrensvorschriften sind im Gesetz über die Strafprozessordnung
+für den Kanton Solothurn geordnet, soweit nicht in diesem Gesetze Sondervorschriften enthalten sind.
 Zweiter Abschnitt
 
 Die Jugendrechtspflege
@@ -711,4 +736,5 @@ Sonn- und Feiertagen vom 13. Februar 1869 durch das Gesetz über die öffentlich
 Inkrafttreten der Änderungen vom:
 - 7. Februar 1999 am 1. August 1999;
 - 16. März 2004 am 31. August 2004;
-- 16. Mai 2006 am 1. Januar 2007.
+- 16. Mai 2006 am 1. Januar 2007;
+- 15. Mai 2007 am 1. Oktober 2007.
