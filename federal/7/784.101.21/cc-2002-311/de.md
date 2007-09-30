@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20070601-de-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20071001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Juni 2007)
+vom 14. Juni 2002 (Stand am 1. Oktober 2007)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -435,7 +435,9 @@ RIR0507
 RIR0601
 RIR0603
 RIR0604
+RIR0702
 RIR0703
+RIR0705
 RIR0806
 RIR0808
 RIR1001
@@ -447,9 +449,6 @@ RIR1006
 RIR1007
 RIR1008
 RIR1009
-RIR1010
-RIR1011
-RIR1012
 
 Technische Schnittstellenanforderungen: Basisdokument
 Bodenfunkstellen des Flugfunkdienstes
@@ -467,7 +466,9 @@ Betriebsfunkanlagen PMR/PAMR
 Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
 Maritime Kommunikation
 Maritime Navigation
+Wettersonden
 Wetterradar
+Wind-Profiler
 Terrestrische stationäre Satellitenfunkanlagen
 Terrestrische bewegliche Satellitenfunkanlagen
 Alarmanlagen (SRD)
@@ -479,15 +480,12 @@ Medizinal-Implantate (SRD)
 Modell-Fernsteuerungen (SRD)
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen (SRD)
-Drahtlose lokale Netze (SRD)
-Hochfrequenz-Identifikationsanlagen (SRD)
-Strassentransport- und Verkehrstelematik (SRD)
 
 2
 2
 2
 2
-3
+4
 3
 3
 6
@@ -501,52 +499,70 @@ Strassentransport- und Verkehrstelematik (SRD)
 3
 2
 2
+2
 3
-3
+4
 3
 2
 4
 4
 3
 5
-5
-3
-4
-2
+6
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
 V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
 19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
 (AS 2005 4627), vom 21. Nov. 2005 (AS 2005 5139), vom 3. Juli 2006 (AS 2006 2915),
-vom 15. Nov. 2006 (AS 2006 4665) und vom 2. Mai 2007 (AS 2007 2263).
+vom 15. Nov. 2006 (AS 2006 4665), vom 2. Mai 2007 (AS 2007 2263) und vom
+17. Sept. 2007 (AS 2007 4427).
 
 7
 
 784.101.21
 
+Fernmeldeverkehr
+
 Nr.
 
 Titel der technischen Anforderung
 
-RIR1013 Drahtlose Audioanlagen (SRD)
-RIR1020 Drahtlose Videoübertragung (SRD)
-RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
+Ausgabe
+
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1021
+
+Drahtlose lokale Netze (SRD)
+Hochfrequenz-Identifikationsanlagen (SRD)
+Strassentransport- und Verkehrstelematik (SRD)
+Drahtlose Audioanlagen (SRD)
+Fernsteuerung, Fernmessung und Datenübertragung mit höheren
 Leistungen
-RIR1022 Biotelemetrie-Anwendungen (SRD)
-RIR1101 Amateurfunkanlagen
-RIR1102 CB-Funkanlagen
-RIR1108 Funkortung (zivil)
+Biotelemetrie-Anwendungen (SRD)
+Ultra-Breitband-Anwendungen (UWB)
+Amateurfunkanlagen
+CB-Funkanlagen
+Funkortung (zivil)
+
+3
+4
+3
+6
+
+RIR1022
+RIR1023
+RIR1101
+RIR1102
+RIR1108
 
 8
 
-Fernmeldeverkehr
-
-Ausgabe
-
-6
-2
 3
+
 4
 
 784.101.21
