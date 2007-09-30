@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "221.1"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76224/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/76226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15247"
 format: "pdf"
 ---
 
 221.1
 Zivilprozessordnung
-Vom 11. September 1966 (Stand 1. Januar 2007)
+Vom 11. September 1966 (Stand 1. Oktober 2007)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 17 Ziffer 1 und Artikel 40 ff. der Kantonsverfassung
@@ -2539,8 +2539,8 @@ f) ausserkantonale und ausländische Urteile im Vollstreckungsverfahren
 g) gerichtliche Durchsetzung des Gegendarstellungsrechtes (Art. 28 l
 2
 ZGB; )
-3
-h) ... )
+h) Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellun3
+gen (Art. 28b ZGB); )
 i) Sicherungsmassnahmen nach Artikel 598 Absatz 2 ZGB bei Erbschafts4
 klage;
 k) Verfügungen nach Artikel 712 c Absatz 3, Artikel 712 q und Artikel
@@ -2579,7 +2579,7 @@ ________________
 
 § 237 Absatz 2 litera f und g Fassung vom 7. Dezember 1986; GS 90, 646.
 § 237 Absatz 2 litera f und g Fassung vom 7. Dezember 1986; GS 90, 646.
-§ 237 Absatz 2 litera h aufgehoben am 7. September 1999.
+§ 237 Absatz 2 Buchstabe h Fassung vom 15. Mai 2007.
 § 237 Absatz 2 litera i-m eingefügt am 7. Dezember 1986.
 § 237 Absatz 2 litera i-m eingefügt am 7. Dezember 1986.
 § 237 Absatz 2 litera i-m eingefügt am 7. Dezember 1986.
@@ -2587,9 +2587,8 @@ ________________
 § 237 Absatz 2 litera n eingefügt am 7. Dezember 1986.
 
 221.1
-o) Erstreckung der landwirtschaftlichen Pacht (Art. 26-28 des
-1
-Bundesgesetzes über die landwirtschaftliche Pacht; )
+o) Erstreckung der landwirtschaftlichen Pacht (Art. 26-28 des Bundesge1
+setzes über die landwirtschaftliche Pacht; )
 2
 p) ... )
 3
@@ -3574,7 +3573,8 @@ im übrigen gilt § 336;
 - 7. September 1999 am 1. Januar 2000;
 - 10. Mai 2000 (Anwaltsgesetz) am 1. Januar 2001;
 - 16. Mai 2006 am 1. Januar 2007;
-- 28. Juni 2006 am 1. Januar 2007.
+- 28. Juni 2006 am 1. Januar 2007;
+- 15. Mai 2007 am 1. Oktober 2007.
 Bundesgenehmigung der Änderungen vom:
 - 7. Dezember 1986 am 22. Januar 1987;
 - 7. September 1999 am 20.Oktober 1999.
