@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20070901-fr-pdf-a.pdf"
+version: "2007-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20071001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er septembre 2007)
+du 29 septembre 1995 (Etat le 1er octobre 2007)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75,
@@ -2419,20 +2419,6 @@ En cas de réexamen d’une préparation originale suite à une extension des in
 selon l’art. 66 OAMal, le titulaire de l’autorisation doit fournir à l’OFSP, au plus
 tard sept ans après l’admission de la préparation originale dans la liste des spécialités, la décision correspondante et les documents visés à l’art. 30a, al. 1, let. b à f.
 Art. 37c143
-
-Mesure extraordinaire de maîtrise des coûts
-
-1 Par analogie avec l’art. 65b OAMal, l’OFSP examine les prix de fabrique des pré-
-
-parations originales qui ont été inscrites dans la liste des spécialités avant le
-31 décembre 1989 et les prix de fabrique des génériques interchangeables. Il adapte
-les prix avec effet au 1er juillet 2006.
-2 Les prix de fabrique des génériques doivent être de 15 % inférieurs aux prix de
-
-fabrique des préparations originales correspondantes.
-3 L’OFSP définit la procédure nécessaire à l’exécution de la présente disposition et
-
-en informe les titulaires des autorisations des préparations originales et des génériques concernés.
 Art. 37d144
 
 Etendue et moment des réexamens
@@ -2444,24 +2430,7 @@ ballage, des dosages et des formes galéniques de la préparation originale.
 
 première forme galénique d’une préparation originale dans la liste des spécialités
 détermine le moment du réexamen.
-
-141
-142
-143
-144
-
-36
-
-Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
-Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
-Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
-Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
-
-Prestations de l’assurance des soins
-
 Art. 38
-
-832.112.31
 
 Emoluments
 
@@ -2475,6 +2444,26 @@ traitée de manière rapide par l’OFSP, l’émolument s’élève à 2400 fra
 d’augmentation de prix, d’extension de la limitation, de modification du dosage de
 la substance active ou de la taille de l’emballage, ainsi que pour toute demande de
 réexamen.146
+
+141
+142
+143
+
+Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
+Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
+Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757). Abrogé par le ch. I
+de l’O du DFI du 24 sept. 2007 (RO 2007 4443 4633).
+144 Introduit par le ch. I de l’O du DFI du 26 avril 2006 (RO 2006 1757).
+145 Nouvelle teneur selon le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
+146 Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 3088).
+
+36
+
+Prestations de l’assurance des soins
+
+832.112.31
+
 3 Un émolument, variant de 100 à 1600 francs en fonction des frais, est perçu pour
 
 toute autre décision de l’OFSP.
@@ -2503,8 +2492,12 @@ sément, une préparation originale, l’al. 1 n’est pas applicable.152
 3 Le médecin ou le chiropraticien informe le patient lorsqu’au moins un générique
 
 interchangeable avec la préparation originale figure dans la liste des spécialités.153
-145
-146
+
+Titre 2
+Conditions du droit de fournir des prestations
+Chapitre 1154 ...
+Art. 39
+
 147
 148
 149
@@ -2512,10 +2505,8 @@ interchangeable avec la préparation originale figure dans la liste des spécial
 151
 152
 153
+154
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
-Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 3088).
 Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2006 23).
 Voir la disp. fin. mod. 12.12.2005, à la fin du présent texte.
@@ -2524,19 +2515,15 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
 RS 812.212.23
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
+Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 
 37
 
 832.112.31
 
-Assurance-maladie
-
-Titre 2
-Conditions du droit de fournir des prestations
-Chapitre 1154 ...
-Art. 39
-
 Chapitre 2
+
+Assurance-maladie
 
 Ecoles de chiropratique
 
@@ -2564,23 +2551,6 @@ OAMal, des études universitaires complètes en médecine dentaire, médecine v�
 diplôme de «laborantin médical avec une formation spécialisée supérieure» décerné
 par une institution de formation reconnue par la Croix-Rouge suisse ou un diplôme
 jugé équivalent par celle-ci.
-
-154
-155
-
-Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
-Nouvelle teneur selon l’art. 2 de l’O du DFI du 20 août 2007 sur les filières d’études de
-chiropratique reconnues offertes par des hautes écoles universitaires étrangères
-(RS 811.115.4).
-156 RS 811.115.4
-157 Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
-
-38
-
-Prestations de l’assurance des soins
-
-832.112.31
-
 3 Est réputée formation postgraduée au sens de l’art. 54, al. 3, let. b, OAMal, recon-
 
 nue par l’Association suisse des chefs de laboratoire d’analyses médicales (FAMH)
@@ -2596,6 +2566,29 @@ Exigences supplémentaires en matière de génétique médicale
 1 Les analyses répertoriées au chapitre Génétique de la liste des analyses ne peuvent
 
 être effectuées que dans des laboratoires:
+155
+
+156
+157
+158
+159
+
+38
+
+Nouvelle teneur selon l’art. 2 de l’O du DFI du 20 août 2007 sur les filières d’études de
+chiropratique reconnues offertes par des hautes écoles universitaires étrangères
+(RS 811.115.4).
+RS 811.115.4
+Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
+Abrogé par le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
+Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 5283). Voir aussi les disp. fin. de cette modification, à la fin
+du présent texte.
+
+Prestations de l’assurance des soins
+
+832.112.31
+
 a.
 
 dont le chef peut justifier d’une formation reconnue conforme aux conditions fixées à l’art. 42, al. 1, et d’une formation postgraduée en génétique
@@ -2623,13 +2616,13 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-158
-159
-
 160
 161
 162
 163
+164
+165
+166
 
 a.
 
@@ -2641,21 +2634,6 @@ b.
 
 l’ordonnance 3 du DFI du 5 mai 1965163 sur l’assurance-maladie concernant
 l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
-
-Abrogé par le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
-Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 5283). Voir aussi les disp. fin. de cette modification, à la fin
-du présent texte.
-Nouvelle teneur selon le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
-Voir aussi les disp. fin. mod. 4.4.2007, à la fin du présent texte.
-[RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
-[RO 1965 429, 1968 1052, 1974 688, 1986 891]
-
-39
-
-832.112.31
-
-Assurance-maladie
 
 c.
 
@@ -2670,6 +2648,21 @@ e.
 
 l’ordonnance 7 du DFI du 13 décembre 1965166 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
 par les caisses-maladie reconnues;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
+Voir aussi les disp. fin. mod. 4.4.2007, à la fin du présent texte.
+[RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
+[RO 1965 429, 1968 1052, 1974 688, 1986 891]
+[RO 1965 619, 1986 1487 ch. II]
+[RO 1965 1211, 1986 1487 ch. II, 1988 973]
+[RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349,
+1995 890]
+
+39
+
+832.112.31
+
+Assurance-maladie
 
 f.
 
@@ -2703,9 +2696,15 @@ Entrée en vigueur173
 2 ...174
 3 ...175
 
-164
-165
-166
+Disposition finale de la modification du 17 novembre 2003176
+Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la
+FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en
+vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses
+visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la
+FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience
+en génétique médicale, conformément au point 8.4 des dispositions transitoires du
+règlement et du programme de formation postgraduée pour spécialiste FAMH en
+analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»)177.
 167
 168
 169
@@ -2715,13 +2714,11 @@ Entrée en vigueur173
 173
 174
 175
+176
+177
 
 40
 
-[RO 1965 619, 1986 1487 ch. II]
-[RO 1965 1211, 1986 1487 ch. II, 1988 973]
-[RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349,
-1995 890]
 [RO 1986 87]
 [RO 1991 519, 1995 891]
 [RO 1968 1543, 1986 1487]
@@ -2732,20 +2729,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depu
 le 1er juin 1996 (RO 1996 1232).
 Abrogé par le ch. I de l’O du DFI du 15 janv. 1996 (RO 1996 909).
 Abrogé par le ch. I de l’O du DFI du 26 fév. 1996 (RO 1996 1232).
+RO 2003 5283
+Non publié au RO. Ce règlement peut être consulté à l’Office fédéral des assurances
+sociales, Effingerstrasse 20, 3003 Berne.
 
 Prestations de l’assurance des soins
 
 832.112.31
-
-Disposition finale de la modification du 17 novembre 2003176
-Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la
-FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en
-vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses
-visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la
-FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience
-en génétique médicale, conformément au point 8.4 des dispositions transitoires du
-règlement et du programme de formation postgraduée pour spécialiste FAMH en
-analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»)177.
 
 Disposition finale de la modification du 12 décembre 2005178
 Les assureurs appliquent la réglementation prévue à l’art. 38a d’ici au 1er avril 2006.
@@ -2768,8 +2758,18 @@ qui ont été autorisés en vertu du droit antérieur à effectuer certaines ana
 
 modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 
-176
-177
+Dispositions transitoires de la modification du 19 septembre 2007186
+1 L’OFSP réexamine les prix de fabrique des préparations originales inscrites dans la
+
+liste des spécialités entre le 1er janvier 1993 et le 31 décembre 2002 et ceux des
+génériques interchangeables.
+2 L’entreprise qui distribue une préparation originale soumise à réexamen détermine
+
+les prix de fabrique pratiqués en Allemagne, au Danemark, en Grande-Bretagne et
+aux Pays-Bas pour l’emballage le plus vendu en Suisse, en se basant sur les réglementations émanant des autorités ou des associations compétentes. Elle fait attester
+ces prix de fabrique par une personne habilitée dans la filiale du pays concerné.
+L’entreprise qui distribue un générique n’est pas tenu de faire parvenir de comparaison de prix à l’OFSP.
+
 178
 179
 180
@@ -2778,10 +2778,8 @@ modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 183
 184
 185
+186
 
-RO 2003 5283
-Non publié au RO. Ce règlement peut être consulté à l’Office fédéral des assurances
-sociales, Effingerstrasse 20, 3003 Berne.
 RO 2006 21
 RO 2006 2957
 RO 2006 23
@@ -2790,6 +2788,7 @@ RO 1995 4964
 Cette modification entre en vigueur le 1er janv. 2007.
 RO 2007 1367
 Cette modification entre en vigueur le 1er avril 2007.
+RO 2007 4443
 
 41
 
@@ -2797,7 +2796,43 @@ Cette modification entre en vigueur le 1er avril 2007.
 
 Assurance-maladie
 
-Annexe 1186
+3 L’entreprise qui distribue une préparation originale communique à l’OFSP, d’ici au
+
+30 novembre 2007, les prix de fabrique valables au 1er octobre 2007. L’OFSP détermine le prix de fabrique moyen sur la base des prix pratiqués en Allemagne, au
+Danemark, en Grande-Bretagne et aux Pays-Bas, calcule le cours de change moyen
+d’avril à septembre 2007, puis convertit le prix de fabrique en francs suisses.
+
+4 L’OFSP abaisse le prix de fabrique d’une préparation originale, avec effet au
+
+1er mars 2008, au niveau du prix calculé à l’al. 3 si:
+a.
+
+le prix de fabrique d’une préparation originale dépasse, au 1er octobre 2007
+(prix initial), de plus de 8 % le prix calculé à l’al. 3;
+
+b.
+
+l’entreprise n’a déposé aucune demande au 30 novembre 2007 pour
+l’abaisser, avec effet au 1er mars 2008, à un prix ne dépassant pas de 8 % au
+plus le prix calculé à l’al. 3.
+
+5 La baisse de prix mentionnée à l’al. 4 peut être échelonnée. Si la baisse de prix au
+
+sens de l’al. 4 excède 30 % du prix initial, le prix valable au 1er mars 2008 sera fixé
+à 70 % du prix initial, puis abaissé au niveau du prix moyen calculé à l’al. 3 à compter du 1er janvier 2009. Si la baisse de prix selon la demande au sens de l’al. 4, let. b,
+excède 20 % du prix initial, l’entreprise peut demander de fixer le prix à 80 % du
+prix initial au 1er mars 2008 et de l’abaisser au prix voulu, conformément à l’al. 4,
+let. b, au 1er janvier 2009.
+6 Si l’OFSP décide, après réexamen, d’adapter le prix d’une préparation originale, il
+
+adapte également les prix des génériques interchangeables conformément aux dispositions en vigueur.
+
+42
+
+Prestations de l’assurance des soins
+
+832.112.31
+Annexe 1187
 (art. 1)
 
 Prise en charge par l’assurance obligatoire
@@ -2806,9 +2841,7 @@ Remarques préliminaires
 La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestations de l’assurance des soins. Elle ne contient pas une énumération exhaustive des prestations
 fournies par les médecins, à la charge ou non de l’assurance-maladie. Elle indique:
 
-186
-
-42
+187
 
 –
 
@@ -2833,7 +2866,7 @@ Mise à jour selon le ch. II de l’O du DFI du 3 juillet 2006 (RO 2006 2957), l
 de l’O du DFI du 20 déc. 2006 (RO 2006 5769) et 28 juin 2007, en vigueur depuis le
 1er août 2007 (RO 2007 3581).
 
-Prestations de l’assurance des soins
+43
 
 832.112.31
 
@@ -2932,19 +2965,23 @@ Réadaptation
 
 Index alphabétique
 
-43
+44
+
+Assurance-maladie
 
 832.112.31
+
+Prestations de l’assurance des soins
 
 Mesure
 
 1
 
-Assurance-maladie
-
 Obligatoirement à la
 charge de
 l’assurance
+
+Conditions
 
 Décision
 valable à
@@ -3007,10 +3044,6 @@ de l’adiposité (pontage
 gastrique par Roux-en-Y,
 anneau gastrique, gastroplastie verticale)
 
-44
-
-Conditions
-
 En cours d’évaluation
 a. Après en avoir référé au médecinconseil.
 b. Le patient ne doit pas avoir plus de
@@ -3039,11 +3072,13 @@ patiente en âge de procréer.
 1.1.2005/
 1.1.2007
 
+45
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -3113,6 +3148,8 @@ l’infrastructure nécessaire et de l’expérience adéquate («fréquence min
 en moyenne dix transplantations de foie
 par année).
 
+46
+
 1.7.2002
 1.1.2004
 
@@ -3128,11 +3165,9 @@ par année).
 31.8.1989/
 1.3.1995
 
-45
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -3249,15 +3284,15 @@ la surface corporelle totale.
 1.1.1997/
 1.1.2001
 
-46
-
 1.1.2003
+
+47
 
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -3337,6 +3372,8 @@ choc extracorporelles
 (lithotripsie) appliquée à
 l’appareil locomoteur
 
+48
+
 16.1.1969
 
 25.3.1971
@@ -3349,11 +3386,9 @@ l’appareil locomoteur
 1.1.2000/
 1.1.2002
 
-47
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -3429,8 +3464,6 @@ Uroflowmétrie (mesure
 Oui
 du flux urinaire par enregistrement de courbes)
 
-48
-
 – Fractures récentes, douloureuses, du
 corps vertébral qui ne répondent pas
 au traitement analgésique et qui montrent une déformation ayant besoin
@@ -3457,9 +3490,11 @@ Limité aux adultes
 
 3.12.1981
 
+49
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -3522,6 +3557,8 @@ laser dirigé par ultrasons
 Traitement par microondes transurétrales à
 haute énergie (HE-TUMT)
 
+50
+
 Non
 Oui
 
@@ -3553,11 +3590,9 @@ Non
 
 1.1.2004
 
-49
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -3637,8 +3672,6 @@ la paroi vésicale
 Stents urologiques
 Oui
 
-50
-
 Si une opération chirurgicale est contreindiquée en raison de comorbidité ou
 d’atteinte corporelle grave ou pour des
 motifs techniques.
@@ -3651,23 +3684,21 @@ jusqu’au
 
 1.8.2007
 
-832.112.31
+51
 
-Prestations de l’assurance des soins
+832.112.31
 
 Mesure
 
 2
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
 l’assurance
 
 Conditions
-
-Décision
-valable à
-partir du
 
 Médecine interne
 
@@ -3677,9 +3708,10 @@ Thérapie par injection
 Non
 d’ozone
 Oui
-– lésions actiniques chroniques ou tardiTraitement par O2
+– lésions actiniques chroniques ou
+Traitement par O2
 hyperbare
-ves;
+tardives;
 – ostéomyélite de la mâchoire;
 – ostéomyélite chronique;
 – maladie de la décompression lorsque
@@ -3737,6 +3769,12 @@ extrêmement labile;
 – son affection ne peut pas être stabilisée de manière satisfaisante par la
 méthode des injections multiples;
 
+52
+
+Décision
+valable à
+partir du
+
 13.5.1976
 1.4.1994
 1.9.1988
@@ -3759,13 +3797,11 @@ méthode des injections multiples;
 27.8.1987/
 1.1.2000
 
-51
-
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
@@ -3798,8 +3834,6 @@ Non
 Non
 Greffe de cellules
 souches hématopoïétiques
-
-52
 
 1.1.1997
 
@@ -3848,9 +3882,11 @@ des données quantitatives et une statistique des coûts.
 1.1.2005
 1.1.2007
 
+53
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -3929,6 +3965,8 @@ Oui
 
 Oui
 
+54
+
 1.1.2002
 1.1.2002 et
 jusqu’au
@@ -3942,14 +3980,12 @@ jusqu’au
 1.1.2002 et
 jusqu’au
 31.12.2007
-
-53
 
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
@@ -3968,8 +4004,6 @@ Oui
 Non
 
 Non
-
-54
 
 Conditions
 
@@ -4032,9 +4066,11 @@ incertain.
 1.1.2002/
 1.4.2003
 
+55
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -4095,6 +4131,8 @@ Capsule-endoscopie
 
 Oui
 
+56
+
 Oui
 
 Décision
@@ -4152,13 +4190,11 @@ se sont révélées négatives
 1.1.2004/
 1.1.2006
 
-55
-
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
@@ -4183,9 +4219,9 @@ péristaltique
 Enregistrement de l’ECG Oui
 Comme indications, entrent avant tout
 par télémétrie
-en ligne de compte les troubles du rythme et de la transmission, les troubles de
-la circulation du sang dans le myocarde
-(maladies coronariennes).
+en ligne de compte les troubles du
+rythme et de la transmission, les troubles
+de la circulation du sang dans le myocarde (maladies coronariennes).
 L’appareil peut aussi servir au contrôle
 de l’efficacité du traitement.
 Système implantable
@@ -4225,8 +4261,6 @@ avec les compétences requises en électrophysiologie cardiaque et de l’infras
 console de programmation, laboratoire
 de cathétérisme cardiaque).
 
-56
-
 27.6.1968
 27.3.1969/
 1.1.1996
@@ -4242,9 +4276,11 @@ de cathétérisme cardiaque).
 1.1.2003/
 1.1.2004
 
+57
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -4324,6 +4360,8 @@ Examens et opérations dans des centres
 et du noyau subthalamispécialisés qui disposent des infrastrucque)
 tures nécessaires (neurochirurgie fonctionnelle, neurologie, neuroradiologie).
 
+58
+
 1.1.2005
 
 23.3.1972
@@ -4337,11 +4375,9 @@ tures nécessaires (neurochirurgie fonctionnelle, neurologie, neuroradiologie).
 
 1.7.2000
 
-57
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -4411,8 +4447,6 @@ somatique à l’aide d’un
 doseur implantable de
 médicament
 
-58
-
 Oui
 
 Oui
@@ -4423,11 +4457,13 @@ partir du
 
 1.1.1991
 
+59
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -4465,6 +4501,8 @@ Traitement électrotherNon
 mique intradiscal
 Cryoneurolyse
 Non
+
+60
 
 Conditions
 
@@ -4523,11 +4561,9 @@ articulations intervertébrales lombaires
 
 1.1.1997
 
-59
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -4546,8 +4582,6 @@ Non
 Prothèse de disque
 
 Oui
-
-60
 
 Oui
 
@@ -4602,11 +4636,13 @@ neurochirurgie.
 jusqu’au
 31.12.2007
 
+61
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -4666,6 +4702,8 @@ Traitement par laser pour Oui
 chirurgie palliative à
 minima
 
+62
+
 Décision
 valable à
 partir du
@@ -4688,11 +4726,9 @@ jusqu’au
 27.8.1987
 1.1.1993
 
-61
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -4768,8 +4804,6 @@ Gynécologie, obstétrique
 Echographie
 Oui
 
-62
-
 1.1.2001
 1.1.1997
 1.7.2002/
@@ -4786,9 +4820,11 @@ grossesse.
 23.3.1972/
 1.1.1997
 
+63
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -4879,6 +4915,8 @@ let. c, OPAS)
 
 Non
 
+64
+
 Oui
 
 Pour le traitement des ménorragies fonctionnelles résistant à la thérapie chez les
@@ -4903,13 +4941,11 @@ En cours d’évaluation
 
 1.7.2002
 
-63
-
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
@@ -4992,8 +5028,6 @@ Photothérapie sélective
 Oui
 par ultraviolets
 
-64
-
 Décision
 valable à
 partir du
@@ -5014,9 +5048,11 @@ médecin.
 
 11.12.1980
 
+65
+
 832.112.31
 
-Prestations de l’assurance des soins
+Assurance-maladie
 
 Mesure
 
@@ -5076,6 +5112,8 @@ rétinienne)
 Correction de
 l’anisométropie par chirurgie réfractive
 
+66
+
 1.1.1993
 En cours d’évaluation
 
@@ -5127,11 +5165,9 @@ Prise en charge seulement si l’assureur a
 donné préalablement une garantie spéciale et avec l’autorisation expresse du
 médecin-conseil.
 
-65
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -5179,8 +5215,6 @@ Oui
 Traitement du kératoOui
 cône au moyen
 d’anneaux intra-cornéens
-
-66
 
 Décision
 valable à
@@ -5235,11 +5269,13 @@ jusqu’au
 
 1.8.2007
 
+67
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -5271,6 +5307,8 @@ d’audition
 Implantation d’un appa- Oui
 reil auditif par
 ancrage osseux percutané
+
+68
 
 Conditions
 
@@ -5326,11 +5364,9 @@ fonctionnement.
 
 1.1.1996
 
-67
-
 832.112.31
 
-Assurance-maladie
+Prestations de l’assurance des soins
 
 Mesure
 
@@ -5372,8 +5408,6 @@ Traitement de la toxicomanie
 Traitement de
 substitution en cas de
 dépendance aux opiacés
-
-68
 
 Non
 Oui
@@ -5420,21 +5454,19 @@ avec prescription d’héroïne; directives, recommandations, informations», se
 1.1.2001/
 1.1.2007
 
+69
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
 l’assurance
 
 Conditions
-
-Décision
-valable à
-partir du
 
 2. La substance ou la préparation utilisées doivent figurer sur la liste des
 médicaments avec tarif (LMT) ou sur
@@ -5482,13 +5514,17 @@ l’intention des autorités et de
 l’assureur-maladie;
 – contrôle de la qualité;
 
-69
+70
+
+Décision
+valable à
+partir du
 
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
@@ -5555,8 +5591,6 @@ Non
 
 11.12.1980
 
-70
-
 Non
 
 1.1.2001
@@ -5588,13 +5622,15 @@ Oui
 22.3.1973
 7.3.1974
 
-832.112.31
+71
 
-Prestations de l’assurance des soins
+832.112.31
 
 Mesure
 
 9
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -5691,6 +5727,8 @@ nucléaire (SSMN).
 2. Pour les indications suivantes:
 a. en cardiologie:
 
+72
+
 1.1.2003/
 1.8.2006
 1.1.2003/
@@ -5705,21 +5743,17 @@ a. en cardiologie:
 1.1.2004/
 1.1.2005/
 
-71
-
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
 l’assurance
 
 Non
-
-72
 
 Conditions
 
@@ -5778,13 +5812,15 @@ a. en cardiologie:
 1.8.2006/
 1.1.2007
 
-832.112.31
+73
 
-Prestations de l’assurance des soins
+832.112.31
 
 Mesure
 
 Magnétoencéphalographie
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -5856,17 +5892,17 @@ parties molles et ostéosarcomes,
 carcinomes non différenciés, tumeurs
 rares telles que les paragangliomes)
 
-73
+74
 
 832.112.31
+
+Prestations de l’assurance des soins
 
 Mesure
 
 Radiochirurgie
 (LINAC, couteau
 gamma)
-
-Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -5883,8 +5919,6 @@ Oui
 Radiochirurgie par couteau gamma
 
 Non
-
-74
 
 Conditions
 
@@ -5953,11 +5987,13 @@ partir du
 1.1.2000/
 1.4.2003
 
+75
+
 832.112.31
 
-Prestations de l’assurance des soins
-
 Mesure
+
+Assurance-maladie
 
 Obligatoirement à la
 charge de
@@ -6012,6 +6048,8 @@ Oui
 patients souffrant de
 maladies cardio-vasculaires
 
+76
+
 Prise en charge seulement si l’assureur
 a donné préalablement une garantie spéciale et avec l’autorisation expresse du
 médecin-conseil.
@@ -6042,21 +6080,17 @@ mauvaise fonction ventriculaire.
 1.1.2000/
 1.1.2003
 
-75
-
 832.112.31
 
-Mesure
+Prestations de l’assurance des soins
 
-Assurance-maladie
+Mesure
 
 Obligatoirement à la
 charge de
 l’assurance
 
 Réadaptation pulmonaire Oui
-
-76
 
 Conditions
 
@@ -6101,37 +6135,34 @@ Prise en charge seulement si l’assureur
 a donné préalablement une garantie spéciale et avec l’autorisation expresse du
 médecin-conseil.
 
-Prestations de l’assurance des soins
-
-832.112.31
-Annexe 2187
-(art. 20a)
-
-Liste des moyens et appareils (LiMA)
-
-Annexe 3188
-(art. 28)
-
-Liste des analyses
-
-Annexe 4189
-(art. 29)
-
-Liste des médicaments avec tarif
-
-187
-
-Non publiée au RO, cette annexe est applicable dans sa teneur du 1er août 2007
-(voir RO 2007 3581 ch. II al. 2).
-188 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er août 2007
-(voir RO 2007 3581 ch. II al. 3).
-189 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er juillet 2005
-(voir RO 2005 2875 ch. II al. 2).
-
 77
 
 832.112.31
 
-78
-
 Assurance-maladie
+
+Annexe 2188
+(art. 20a)
+
+Liste des moyens et appareils (LiMA)
+
+Annexe 3189
+(art. 28)
+
+Liste des analyses
+
+Annexe 4190
+(art. 29)
+
+Liste des médicaments avec tarif
+
+188
+
+Non publiée au RO, cette annexe est applicable dans sa teneur du 1er août 2007
+(voir RO 2007 3581 ch. II al. 2).
+189 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er août 2007
+(voir RO 2007 3581 ch. II al. 3).
+190 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er juillet 2005
+(voir RO 2005 2875 ch. II al. 2).
+
+78
