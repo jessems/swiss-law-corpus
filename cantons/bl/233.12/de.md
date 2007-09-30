@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "233.12"
 title: "Verordnung über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/10457/de"
+version: "2007-10-01"
+source: "https://www.lexfind.ch/tolv/10458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2826"
 format: "pdf"
 ---
@@ -38,25 +38,10 @@ Restanz und Verlust sowie Status des Betreibungsverfahrens;
 b. Verlustscheine: Gläubigerschaft, Gläubigervertretung, Art des Verlustscheins,
 Verlustscheinsbetrag, Grund und Datum der Löschung des Verlustscheins;
 c. Konkurse: Die öffentlich publizierten Verfahrensschritte wie Datum Konkurseröffnung, Datum Konkursschluss usw. sowie die KonkursverlustscheinSumme.
-§ 23
-Berechtigte Gerichts- und Verwaltungsbehörden
-Einen Online-Zugriff erhalten:
-a. das Amt für Migration;
-b. das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
-c. das Besondere Untersuchungsrichteramt;
-1
-2
-3
-
-GS 29.276, SGS 100
-GS 32.753, SGS 233
-Fassung vom 5. September 2006 (GS 35.987), in Kraft seit 1. November 2006.
-
-78 - 1.1.2007
-
-2
 
 233.12
+
+2
 
 d. die Bezirksgerichte: Inkasso;
 e. die Bezirksschreibereien: Inkasso, Betreibungsämter, Erbschaftsämter,
@@ -80,38 +65,61 @@ Bewilligung und Modalitäten des Online-Datenbezugs
 Die Leitungsperson reicht einen unterzeichneten Antrag ein für diejenigen
 Personen, die den Online-Zugriff zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
 2
-Das Inspektorat der Bezirksschreibereien bewilligt den Online-Zugriff auf die
-Betreibungs- und Konkursdaten und definiert das Suchschema.
+Der Bereich Zivilrecht bewilligt den Online-Zugriff auf die Betreibungs- und
+Konkursdaten und definiert das Suchschema.1
 3
 Mit der Bewilligung des Online-Zugriffs werden Benutzungsrechte vergeben.
 §4
 Zugriffskontrolle
-1
-Das Inspektorat der Bezirksschreibereien überprüft stichprobeweise, ob der
-Online-Datenbezug bestimmungsgemäss erfolgt ist.
+Der Bereich Zivilrecht überprüft stichprobenweise, ob der Online-Datenbezug
+bestimmungsgemäss erfolgt ist.2
 2
 Zu Lasten der zugriffsberechtigten Gerichts- und Verwaltungsbehörden können
 externe Fachleute für die Kontrolle beigezogen werden.
 3
 Bei Missbrauch kann der Online-Zugriff entzogen werden.
-§5
-Rechtswirkungen der Online-Daten
-Die im Abrufverfahren bezogenen Daten der Betreibungs- und Konkursämter
-stellen nur ein Informationsmittel dar.
 
 1
 
-78 - 1.1.2007
+§ 23
+Berechtigte Gerichts- und Verwaltungsbehörden
+Einen Online-Zugriff erhalten:
+a. das Amt für Migration;
+b. das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
+c. das Besondere Untersuchungsrichteramt;
+
+§5
+1
+2
+3
+
+GS 29.276, SGS 100
+GS 32.753, SGS 233
+Fassung vom 5. September 2006 (GS 35.987), in Kraft seit 1. November 2006.
+
+80 - 1.1.2008
+
+1
+2
+
+Rechtswirkungen der Online-Daten
+
+Fassung vom 23. Oktober 2007 (GS 36.327), rückwirkendin Kraft seit 1. Oktober 2007.
+Fassung vom 23. Oktober 2007 (GS 36.327), rückwirkendin Kraft seit 1. Oktober 2007.
+
+80 - 1.1.2008
 
 233.12
 
 3
+1
+
+Die im Abrufverfahren bezogenen Daten der Betreibungs- und Konkursämter
+stellen nur ein Informationsmittel dar.
 2
-
 Für die Richtigkeit dieser Daten wird jede Gewährleistung ausgeschlossen.
-Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern ausgestellten Registerauszüge.
 3
-
+Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern ausgestellten Registerauszüge.
 §6
 In-Kraft-Treten
 Sobald die Genehmigung des Bundes vorliegt1 , legt der Regierungsrat den
@@ -123,4 +131,4 @@ Zeitpunkt des In-Kraft-Tretens fest2 .
 Vom Bund genehmigt am 11. Januar 2006.
 Vom Regierungsrat am 24. Januar 2006 auf den 1. Februar 2006 in Kraft gesetzt.
 
-78 - 1.1.2007
+80 - 1.1.2008
