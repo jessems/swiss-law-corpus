@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2006-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20060816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20060816-de-pdf-a.pdf"
+version: "2007-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20071002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20071002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 5. September 2006)
+(Stand am 2. Oktober 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -436,7 +436,7 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich am 16. August 20065
+Geltungsbereich am 2. Oktober 20075
 Vertragsstaaten
 
 Ratifikation
@@ -448,12 +448,16 @@ Afghanistana
 Ägyptena
 Albaniena
 Algerien* a
+Andorra* a
 Argentinienb
+Armenien* a
 Aserbaidschana
+Australienb
 Bahraina
 Bangladescha
 Barbadosa
 Belarusa
+Belgiena
 Benina
 Bhutana
 Boliviena
@@ -465,6 +469,7 @@ Burkina Fasoa
 Chilea
 China
 Hongkonga c
+Costa Ricaa
 Dänemarka d
 Deutschlandb
 Dschibutia
@@ -479,11 +484,6 @@ Georgiena
 Ghanaa
 Grenadaa
 Griechenlandb
-Guatemalaa
-Guineaa
-Honduras* a
-Indien* b
-Irlanda
 
 1. Oktober
 2003
@@ -491,10 +491,16 @@ Irlanda
 1993
 20. Oktober 2004 B
 14. November 1996 B
+17. Mai
+2006 B
 8. März
 1999
+22. Juli
+2005 B
 4. Juli
 2000 B
+26. Juni
+2007 B
 30. Januar
 1996 B
 16. August
@@ -502,6 +508,8 @@ Irlanda
 12. September 2002 B
 1. Februar
 2002
+16. April
+2007
 30. März
 2004 B
 26. August
@@ -525,9 +533,14 @@ Irlanda
 19. Dezember 2004
 21. Juni
 1998
+16. Juli
+2006
 7. Mai
 1999
+20. September 2005
 2. September 2000
+28. August
+2007
 21. Juni
 1998
 15. Oktober
@@ -535,6 +548,8 @@ Irlanda
 11. November 2002
 7. April
 2002
+15. Juni
+2007
 29. Mai
 2004
 25. Oktober
@@ -552,6 +567,8 @@ Irlanda
 
 22. März
 2001
+17. Juli
+2005
 5. Oktober
 1998
 17. Dezember 1998
@@ -575,17 +592,10 @@ Irlanda
 15. Januar
 2002 B
 30. Oktober 1995
-26. November 1997 B
-23. Januar
-2004
-18. Februar
-2004
-16. November 1999 B
-15. Juli
-2003 B
 
 1. Juli
 1997
+10. September 2005
 4. Dezember 1998
 15. Februar
 1999
@@ -613,22 +623,13 @@ Irlanda
 2002
 21. Juni
 1998
-21. Juni
-1998
-23. März
-2004
-18. April
-2004
-15. Januar
-2000
-13. September 2003
 
 5
 
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.748.710.4
 
@@ -641,10 +642,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guatemalaa
+Guineaa
+Honduras* a
+Indien* b
+Irlanda
 Islanda
 Italiena
 Jamaikaa
 Japanb
+Jemen* a
 Jordaniena
 Kameruna
 Kanadab
@@ -654,7 +661,7 @@ Katara
 Keniaa
 Kirgisistana
 Korea (Süd-)* b
-Kroatien
+Kroatiena
 Kuba* a
 Kuwaita
 Lettlanda
@@ -662,6 +669,7 @@ Libanona
 Libyena
 Liechtensteina
 Litauena
+Luxemburga
 Madagaskara
 Maledivena
 Malia
@@ -679,20 +687,23 @@ Naurua
 Neuseelanda e
 Nicaraguaa
 Niederlandea
-Nigeriaa
-Norwegenb
-Omana
-Österreichb
-Palaua
-Panamaa
-Paraguaya
 
+26. November 1997 B
+23. Januar
+2004
+18. Februar
+2004
+16. November 1999 B
+15. Juli
+2003 B
 24. Mai
 2002 B
 26. September 2002 B
 18. August
 2005 B
 26. September 1997 B
+4. Juli
+2007 B
 23. Mai
 1996
 3. Juni
@@ -718,6 +729,7 @@ Paraguaya
 10. Oktober 2002 B
 4. Dezember 2002 B
 21. November 1996 B
+6. November 2006 B
 23. Dezember 2003
 22. März
 1999 B
@@ -744,18 +756,16 @@ Paraguaya
 2006
 4. Mai
 1998
-10. Mai
-2002 B
-9. Juli
-1992
-13. Dezember 2001 B
-31. Mai
-1999
-30. November 2001 B
-12. April
-1996 B
-15. Oktober 2004 B
 
+21. Juni
+1998
+23. März
+2004
+18. April
+2004
+15. Januar
+2000
+13. September 2003
 23. Juli
 2002
 25. November 2002
@@ -763,6 +773,7 @@ Paraguaya
 2005
 21. Juni
 1998
+2. September 2007
 21. Juni
 1998
 2. August
@@ -794,6 +805,8 @@ Paraguaya
 2003
 21. Juni
 1998
+5. Januar
+2007
 21. Februar
 2004
 21. Mai
@@ -825,19 +838,6 @@ Paraguaya
 2006
 3. Juli
 1998
-9. Juli
-2002
-21. Juni
-1998
-11. Februar
-2002
-30. Juli
-1999
-29. Januar
-2002
-21. Juni
-1998
-14. Dezember 2004
 11
 
 0.748.710.4
@@ -851,14 +851,24 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nigeriaa
+Norwegenb
+Omana
+Österreichb
+Palaua
+Panamaa
+Paraguaya
 Peru* a
 Philippinena
+Polenb
 Portugala
 Rumäniena
+Russlandb
 St. Kitts und Nevisa
 Sambiaa
 Samoaa
 Saudi-Arabien* a
+Schwedenb
 Schweizb
 Senegala
 Serbiena
@@ -875,6 +885,7 @@ Swasilanda
 Syrien* a
 Tadschikistana
 Tansaniaa
+Thailand* a
 Togoa
 Tongaa
 Trinidad und Tobagoa
@@ -885,22 +896,25 @@ Turkmenistana
 Ugandaa
 Ukrainea
 Ungarna
-Uruguaya
-Usbekistana
-Vereinigte Arabische Emiratea
-Vereinigte Staatenb
-Vereinigtes Königreichb
-Britische Jungferninseln
-Falklandinseln
-Guernsey
-Insel Man
-Jersey
 
+10. Mai
+2002 B
+9. Juli
+1992
+13. Dezember 2001 B
+31. Mai
+1999
+30. November 2001 B
+12. April
+1996 B
+15. Oktober 2004 B
 7. Februar
 1996
 17. Dezember 2003
+26. September 2006 B
 9. Oktober 2002 B
 21. September 1998 B
+19. September 2007
 9. Mai
 2002 B
 31. Mai
@@ -909,6 +923,8 @@ Jersey
 1998 B
 11. Juli
 1996 B
+5. April
+2007
 3. April
 1995
 11. Februar
@@ -938,6 +954,8 @@ Jersey
 2006 B
 11. Februar
 2003 B
+25. Januar
+2006 B
 22. Juli
 2003
 10. Dezember 2002 B
@@ -956,31 +974,28 @@ Jersey
 1999
 11. Januar
 1994
-14. Juni
-2001 B
-9. Juni
-1999 B
-21. Dezember 1992 B
-9. April
-1997
-28. April
-1997
-27. November 2000
-31. August
-1999
-31. August
-1999
-31. August
-1999
-31. August
-1999
 
+9. Juli
+2002
+21. Juni
+1998
+11. Februar
+2002
+30. Juli
+1999
+29. Januar
+2002
+21. Juni
+1998
+14. Dezember 2004
 21. Juni
 1998
 15. Februar
 2004
+25. November 2006
 8. Dezember 2002
 20. November 1998
+18. November 2007
 8. Juli
 2002
 21. Juni
@@ -988,6 +1003,8 @@ Jersey
 7. September 1998
 21. Juni
 1998
+4. Juni
+2007
 21. Juni
 1998
 11. April
@@ -1017,6 +1034,8 @@ Jersey
 16. September 2006
 12. April
 2003
+26. März
+2006
 20. September 2003
 8. Februar
 2003
@@ -1036,10 +1055,67 @@ Jersey
 1999
 21. Juni
 1998
+
+12
+
+0.748.710.4
+
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Uruguaya
+Usbekistana
+Vanuatua
+Vereinigte Arabische Emiratea
+Vereinigte Staatenb
+Vereinigtes Königreichb
+Britische Jungferninseln
+Falklandinseln
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Zyperna
+
+14. Juni
+2001 B
+9. Juni
+1999 B
+25. Januar
+2006 B
+21. Dezember 1992 B
+9. April
+1997
+28. April
+1997
+27. November 2000
+31. August
+1999
+31. August
+1999
+31. August
+1999
+31. August
+1999
+31. August
+1999
+31. August
+1999
+20. September 2002 B
+
 13. August
 2001
 8. August
 1999
+26. März
+2006
 21. Juni
 1998
 21. Juni
@@ -1056,30 +1132,6 @@ Jersey
 1999
 30. Oktober
 1999
-
-12
-
-0.748.710.4
-
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Kaimaninseln
-Montserrat
-Zyperna
-
-31. August
-1999
-31. August
-1999
-20. September 2002 B
-
 30. Oktober
 1999
 30. Oktober
@@ -1094,10 +1146,11 @@ c
 d
 e
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+Zivilluftfahrtsorganisation: http://www.icao.int/icao/fr/leb/treaty_f.htm eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein
 Herstellerstaat ist.
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein
