@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20060601-de-pdf-a.pdf"
+version: "2007-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20071002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20071002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,19 +21,17 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 22. August 2006)
+(Stand am 20. November 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
 bezeichnet) und andere damit zusammenhängende Übereinkünfte zur Harmonisierung des internationalen Luftprivatrechts geleistet haben,
 in der Erkenntnis, dass es notwendig ist, das Warschauer Abkommen und die damit
 zusammenhängenden Übereinkünfte zu modernisieren und zusammenzuführen;
-in Anerkennung der Bedeutung des Schutzes der Verbraucherinteressen bei der
-Beförderung im internationalen Luftverkehr und eines angemessenen Schadenersatzes nach dem Grundsatz des vollen Ausgleichs;
+in Anerkennung der Bedeutung des Schutzes der Verbraucherinteressen bei der Beförderung im internationalen Luftverkehr und eines angemessenen Schadenersatzes
+nach dem Grundsatz des vollen Ausgleichs;
 in Bekräftigung des Wunsches nach einer geordneten Entwicklung des internationalen Luftverkehrs und einer reibungslosen Beförderung von Reisenden, Reisegepäck
-und Gütern in Übereinstimmung mit den Grundsätzen und Zielen des am
-7. Dezember 19444 in Chicago beschlossenen Abkommens über die Internationale
-Zivilluftfahrt;
+und Gütern in Übereinstimmung mit den Grundsätzen und Zielen des am 7. Dezember 19444 in Chicago beschlossenen Abkommens über die Internationale Zivilluftfahrt;
 in der Überzeugung, dass gemeinsames Handeln der Staaten zur weiteren Harmonisierung und Kodifizierung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr durch ein neues Übereinkommen das beste Mittel ist, um
 einen gerechten Interessenausgleich zu erreichen
 sind wie folgt übereingekommen:
@@ -65,15 +63,14 @@ Anwendungsbereich
 Reisegepäck oder Gütern, die durch Luftfahrzeuge gegen Entgelt erfolgt. Es gilt
 auch für unentgeltliche Beförderungen durch Luftfahrzeuge, wenn sie von einem
 Luftfahrtunternehmen ausgeführt werden.
-2 Als
+2 Als «internationale Beförderung» im Sinne dieses Übereinkommens ist jede Be-
 
-«internationale Beförderung» im Sinne dieses Übereinkommens ist jede
-Beförderung anzusehen, bei der nach den Vereinbarungen der Parteien der Abgangsort und der Bestimmungsort, gleichviel ob eine Unterbrechung der Beförderung oder
+förderung anzusehen, bei der nach den Vereinbarungen der Parteien der Abgangsort
+und der Bestimmungsort, gleichviel ob eine Unterbrechung der Beförderung oder
 ein Fahrzeugwechsel stattfindet oder nicht, in den Hoheitsgebieten von zwei Vertragsstaaten liegen oder, wenn diese Orte zwar im Hoheitsgebiet nur eines Vertragsstaats liegen, aber eine Zwischenlandung in dem Hoheitsgebiet eines anderen Staates
 vorgesehen ist, selbst wenn dieser Staat kein Vertragsstaat ist. Die Beförderung
 zwischen zwei Orten innerhalb des Hoheitsgebiets nur eines Vertragsstaats ohne
 eine Zwischenlandung im Hoheitsgebiet eines anderen Staates gilt nicht als internationale Beförderung im Sinne dieses Übereinkommens.
-
 3 Ist eine Beförderung von mehreren aufeinander folgenden Luftfrachtführern auszu-
 
 führen, so gilt sie, gleichviel ob der Beförderungsvertrag in der Form eines einzigen
@@ -165,13 +162,13 @@ die Angabe des Abgangs- und Bestimmungsorts;
 
 b)
 
-falls Abgangs- und Bestimmungsort im Hoheitsgebiet desselben Vertragsstaats liegen, jedoch eine oder mehrere Zwischenlandungen im Hoheitsge3
+falls Abgangs- und Bestimmungsort im Hoheitsgebiet desselben Vertragsstaats liegen, jedoch eine oder mehrere Zwischenlandungen im Hoheits3
 
 0.748.411
 
 Luftfahrt
 
-biet eines anderen Staates vorgesehen sind, die Angabe von zumindest
+gebiet eines anderen Staates vorgesehen sind, die Angabe von zumindest
 einem dieser Zwischenlandepunkte;
 c)
 
@@ -193,11 +190,9 @@ Luftfrachtbrief
 Absender unterzeichnet. Die zweite Ausfertigung trägt den Vermerk «für den Empfänger»; sie wird vom Absender und vom Luftfrachtführer unterzeichnet. Die dritte
 Ausfertigung wird vom Luftfrachtführer unterzeichnet und nach Annahme der Güter
 dem Absender ausgehändigt.
-3 Die
+3 Die Unterschrift des Luftfrachtführers und diejenige des Absenders können ge-
 
-Unterschrift des Luftfrachtführers und diejenige des Absenders können
-gedruckt oder durch einen Stempel ersetzt werden.
-
+druckt oder durch einen Stempel ersetzt werden.
 4 Wird der Luftfrachtbrief auf Verlangen des Absenders vom Luftfrachtführer aus-
 
 gestellt, so wird bis zum Beweis des Gegenteils vermutet, dass der Luftfrachtführer
@@ -277,9 +272,8 @@ am Abgangs- oder Bestimmungsflughafen sich zurückgeben, unterwegs während
 einer Landung aufhalten, am Bestimmungsort oder unterwegs an eine andere Person
 als den ursprünglich bezeichneten Empfänger abliefern oder zum Abgangsflughafen
 zurückbringen lässt. Dieses Recht kann nur insoweit ausgeübt werden, als dadurch
-der Luftfrachtführer oder die anderen Absender nicht geschädigt werden; der
-Absender ist zur Erstattung der durch die Ausübung dieses Rechts entstehenden
-Kosten verpflichtet.
+der Luftfrachtführer oder die anderen Absender nicht geschädigt werden; der Absender ist zur Erstattung der durch die Ausübung dieses Rechts entstehenden Kosten
+verpflichtet.
 
 2 Ist die Ausführung der Weisungen des Absenders unmöglich, so hat der Luftfracht-
 
@@ -477,8 +471,7 @@ im internationalen Luftverkehr – Übereink.
 
 b)
 
-dieser Schaden ausschliesslich auf eine unrechtmässige Handlung oder
-Unterlassung eines Dritten, sei sie auch nur fahrlässig begangen, zurückzuführen ist.
+dieser Schaden ausschliesslich auf eine unrechtmässige Handlung oder Unterlassung eines Dritten, sei sie auch nur fahrlässig begangen, zurückzuführen ist.
 
 Art. 22
 
@@ -700,7 +693,9 @@ Art. 32
 
 Tod des Schadenersatzpflichtigen
 
-Stirbt die zum Schadenersatz verpflichtete Person, so kann der Anspruch auf Schadenersatz nach diesem Übereinkommen gegen ihre Rechtsnachfolger geltend gemacht werden.
+Stirbt die zum Schadenersatz verpflichtete Person, so kann der Anspruch auf
+Schadenersatz nach diesem Übereinkommen gegen ihre Rechtsnachfolger geltend
+gemacht werden.
 Art. 33
 
 Gerichtsstand
@@ -723,8 +718,8 @@ Eigentümer er selbst oder ein anderer Luftfrachtführer ist, mit dem er eine ge
 
 a)
 
-«geschäftliche Vereinbarung» einen Vertrag zwischen Luftfrachtführern
-über die Erbringung gemeinsamer Beförderungsdienstleistungen für Reisende im Luftverkehr mit Ausnahme eines Agenturvertrags,
+«geschäftliche Vereinbarung» einen Vertrag zwischen Luftfrachtführern über die Erbringung gemeinsamer Beförderungsdienstleistungen für Reisende
+im Luftverkehr mit Ausnahme eines Agenturvertrags,
 
 b)
 
@@ -891,8 +886,7 @@ Soweit der ausführende Luftfrachtführer die Beförderung vorgenommen hat, darf
 der Betrag, den dieser Luftfrachtführer, der vertragliche Luftfrachtführer und ihre
 Leute, sofern diese in Ausführung ihrer Verrichtungen gehandelt haben, als Schadenersatz zu leisten haben, den höchsten Betrag nicht übersteigen, der nach diesem
 Übereinkommen von dem vertraglichen oder dem ausführenden Luftfrachtführer als
-Schadenersatz beansprucht werden kann; keine der genannten Personen haftet
-jedoch über den für sie geltenden Höchstbetrag hinaus.
+Schadenersatz beansprucht werden kann; keine der genannten Personen haftet jedoch über den für sie geltenden Höchstbetrag hinaus.
 Art. 45
 
 Beklagter
@@ -1075,8 +1069,7 @@ internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober
 1929 (im Folgenden als «Warschauer Abkommen» bezeichnet);
 b) Protokoll zur Änderung des Abkommens zur Vereinheitlichung von
 Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929, beschlossen in Den Haag
-am 28. September 19555 (im Folgenden als «Haager Protokoll»
-bezeichnet);
+am 28. September 19555 (im Folgenden als «Haager Protokoll» bezeichnet);
 c) Zusatzabkommen zum Warschauer Abkommen zur Vereinheitlichung
 von Regeln über die von einem anderen als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr,
 
@@ -1098,14 +1091,11 @@ Luftfahrt
 
 unterzeichnet in Guadalajara am 18. September 19616 (im Folgenden
 als «Abkommen von Guadalajara» bezeichnet);
-Protokoll zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die
-Beförderung im internationalen Luftverkehr in der Fassung des Haager
+Protokoll zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager
 Protokolls vom 28. September 1955, unterzeichnet in Guatemala-Stadt
 am 8. März 1971 (im Folgenden als «Protokoll von Guatemala-Stadt»
 bezeichnet);
-Zusatzprotokolle Nr. 1 bis 3 und Protokoll von Montreal Nr. 4 zur
-Änderung des Warschauer Abkommens in der Fassung des Haager Protokolls oder des Warschauer Abkommens in der Fassung des Haager
-Protokolls und des Protokolls von Guatemala-Stadt, unterzeichnet in
+Zusatzprotokolle Nr. 1 bis 3 und Protokoll von Montreal Nr. 4 zur Änderung des Warschauer Abkommens in der Fassung des Haager Protokolls oder des Warschauer Abkommens in der Fassung des Haager Protokolls und des Protokolls von Guatemala-Stadt, unterzeichnet in
 Montreal am 25. September 19757 (im Folgenden als «Protokolle von
 Montreal» bezeichnet) oder
 
@@ -1177,7 +1167,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 1. Juni 20068
+Geltungsbereich am 20. November 20078
 Vertragsstaaten
 
 Ratifikation
@@ -1192,13 +1182,17 @@ Barbados
 Belgien*
 Belize
 Benin
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
 Chinaa
 Macau
+Cook-Inseln
 Dänemarkb
 Deutschland*
+Dominikanische Republik
+Ecuador
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
@@ -1221,10 +1215,6 @@ Kuba
 Kuwait
 Lettland
 Libanon
-Litauen*
-Luxemburg*
-Malediven
-Malta
 
 24. Februar
 2005 B
@@ -1240,6 +1230,8 @@ Malta
 1999
 30. März
 2004
+9. März
+2007 B
 28. März
 2001 B
 19. Mai
@@ -1249,10 +1241,15 @@ Malta
 2005
 1. Juni
 2005
+22. Mai
+2007 B
 29. April
 2004
 29. April
 2004
+21. September 2007
+27. Juni
+2006 B
 10. April
 2003
 
@@ -1266,6 +1263,8 @@ Malta
 4. November 2003
 29. Mai
 2004
+8. Mai
+2007
 4. November 2003
 18. Juli
 2006
@@ -1275,10 +1274,15 @@ Malta
 2005
 31. Juli
 2005
+21. Juli
+2007
 28. Juni
 2004
 28. Juni
 2004
+20. November 2007
+26. August
+2006
 4. November 2003
 
 29. April
@@ -1317,13 +1321,6 @@ Malta
 17. Dezember 2004 B
 15. März
 2005 B
-30. November 2004
-29. April
-2004
-31. Oktober
-2005 B
-5. Mai
-2004
 
 28. Juni
 2004
@@ -1356,20 +1353,13 @@ Malta
 2005
 14. Mai
 2005
-29. Januar
-2005
-28. Juni
-2004
-30. Dezember 2005
-4. Juli
-2004
 
 8
 
 22
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.748.411
 
@@ -1383,6 +1373,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen*
+Luxemburg*
+Madagaskar
+Malediven
+Malta
 Mazedonien
 Mexiko
 Monaco
@@ -1393,7 +1388,9 @@ Tokelau
 Niederlande*
 Nigeria
 Norwegen
+Oman
 Österreich*
+Pakistan
 Panama
 Paraguay
 Peru
@@ -1404,9 +1401,11 @@ St. Vincent und die Grenadinen
 Saudi-Arabien
 Schweden
 Schweiz
+Singapur*
 Slowakei
 Slowenien
 Spanien*
+Südafrika
 Syrien
 Tansania
 Tonga
@@ -1416,8 +1415,15 @@ Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
-Zypern
 
+30. November 2004
+29. April
+2004
+28. Dezember 2006
+31. Oktober
+2005 B
+5. Mai
+2004
 15. Mai
 2000 B
 20. November 2000
@@ -1434,8 +1440,11 @@ Zypern
 2002
 29. April
 2004 B
+28. Mai
+2007 B
 29. April
 2004 B
+19. Dezember 2006
 13. September 2002
 29. März
 2001
@@ -1455,12 +1464,14 @@ Zypern
 2004
 7. Juli
 2005
+17. September 2007 B
 11. Oktober
 2000
 27. März
 2002
 29. April
 2004
+22. November 2006
 18. Juli
 2002 B
 11. Februar
@@ -1474,8 +1485,16 @@ Zypern
 5. September 2003
 29. April
 2004
-20. November 2002 B
 
+29. Januar
+2005
+28. Juni
+2004
+26. Februar
+2007
+30. Dezember 2005
+4. Juli
+2004
 4. November 2003
 4. November 2003
 17. Oktober
@@ -1489,8 +1508,12 @@ Zypern
 4. November 2003
 28. Juni
 2004
+27. Juli
+2007
 28. Juni
 2004
+17. Februar
+2007
 4. November 2003
 4. November 2003
 4. November 2003
@@ -1504,10 +1527,13 @@ Zypern
 28. Juni
 2004
 5. September 2005
+16. November 2007
 4. November 2003
 4. November 2003
 28. Juni
 2004
+21. Januar
+2007
 4. November 2003
 4. November 2003
 19. Januar
@@ -1521,12 +1547,32 @@ Zypern
 4. November 2003
 28. Juni
 2004
+
+23
+
+0.748.411
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Zypern
+
+20. November 2002 B
+
 4. November 2003
 
 *
 
 a
 b
+
+24
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
@@ -1535,11 +1581,3 @@ http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei de
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Das Übereink. gilt nicht für die Färöer.
-
-23
-
-0.748.411
-
-24
-
-Luftfahrt
