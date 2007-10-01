@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2006-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20060816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20060816-it-pdf-a.pdf"
+version: "2007-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20071002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20071002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
 Entrata in vigore per la Svizzera il 21 giugno 1998
 
-(Stato 5 settembre 2006)
+(Stato 2 ottobre 2007)
 
 Gli Stati contraenti alla presente Convenzione,
 consapevoli delle incidenze degli atti di terrorismo sulla sicurezza nel mondo,
@@ -70,8 +70,7 @@ l’espressione «esplosivi» significa i prodotti esplosivi comunemente denomin
 
 2.
 
-l’espressione «fattore di rilevamento» significa una sostanza descritta
-nell’annesso tecnico alla presente Convenzione che viene aggiunta ad un esplosivo per renderlo identificabile;
+l’espressione «fattore di rilevamento» significa una sostanza descritta nell’annesso tecnico alla presente Convenzione che viene aggiunta ad un esplosivo per renderlo identificabile;
 
 3.
 
@@ -108,9 +107,8 @@ detto Stato parte esercita un controllo in conformità al paragrafo 1 dell’art
 Art. IV
 1. Ogni Stato parte adotta i necessari provvedimenti per esercitare un controllo
 rigoroso ed effettivo sulla detenzione e sugli scambi di esplosivi non contrassegnati
-che sono stati fabbricati o introdotti sul suo territorio anteriormente alla data
-dell’entrata in vigore della presente Convenzione nei confronti di detto Stato, al fine
-di impedire che siano dirottati o utilizzati a fini contrari agli obiettivi della presente
+che sono stati fabbricati o introdotti sul suo territorio anteriormente alla data dell’entrata in vigore della presente Convenzione nei confronti di detto Stato, al fine di
+impedire che siano dirottati o utilizzati a fini contrari agli obiettivi della presente
 Convenzione.
 
 2
@@ -135,8 +133,7 @@ il prima possibile, sul suo territorio di esplosivi non contrassegnati che vi po
 venire scoperti e che non sono sottoposti alle norme dei paragrafi precedenti del
 presente articolo, diversi dai depositi di esplosivi non contrassegnati detenuti dalle
 sue autorità che esercitano funzioni militari o di polizia e che sono incorporati in
-quanto parte integrante in dispositivi militari debitamente autorizzati alla data
-dell’entrata in vigore della presente Convenzione per detto Stato.
+quanto parte integrante in dispositivi militari debitamente autorizzati alla data dell’entrata in vigore della presente Convenzione per detto Stato.
 5. Ogni Stato parte adotta i provvedimenti necessari per esercitare un controllo
 rigoroso ed effettivo sulla detenzione e sugli scambi degli esplosivi di cui al paragrafo II della I a Parte dell’annesso tecnico alla presente Convenzione per impedire che
 siano dirottati o utilizzati a fini contrari agli obiettivi della presente Convenzione.
@@ -459,7 +456,7 @@ Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
 0.748.710.4
 
-Campo d’applicazione il 16 agosto 20065
+Campo d’applicazione il 2 ottobre 20075
 Stati partecipanti
 
 Ratifica
@@ -470,20 +467,24 @@ di successione (S)
 Afghanistana
 Albaniaa
 Algeria*a
+Andorra* a
 Arabia Saudita*a
 Argentinab
+Armenia* a
+Australiab
 Austriab
 Azerbaigiana
 Bahreina
 Bangladesha
 Barbadosa
 Belarusa
+Belgioa
 Benina
 Bhutana
 Boliviaa
 Bosnia e Erzegovinab
 Botswanaa
-Brasile*b
+Brasile* b
 Bulgariab
 Burkina Fasoa
 Cameruna
@@ -493,31 +494,31 @@ Cilea
 Cina
 Hong Konga c
 Ciproa
-Corea (Sud)*b
-Croazia
+Corea (Sud)* b
+Costa Ricaa
+Croaziaa
 Cuba*a
 Danimarcaa d
 Ecuadora
 Egittoa
 El Salvadora
 Emirati Arabi Unitia
-Eritreaa
-Estoniaa
-Filippinea
-Finlandiab
-Franciab
 
 1° ottobre
 20 ottobre
 14 novembre
+17 maggio
 11 luglio
 8 marzo
+22 luglio
+26 giugno
 31 maggio
 4 luglio
 30 gennaio
 16 agosto
 12 settembre
-1° febbraio
+6° febbraio
+16 aprile
 30 marzo
 26 agosto
 1° febbraio
@@ -534,14 +535,18 @@ Franciab
 2003
 2004 A
 1996 A
+2006 A
 1996 A
 1999
+2005 A
+2007 A
 1999
 2000 A
 1996 A
 2005 A
 2002 A
 2002
+2007
 2004 A
 2005 A
 2002
@@ -558,14 +563,18 @@ Franciab
 30 novembre
 19 dicembre
 21 giugno
+16 luglio
 21 giugno
 7 maggio
+20 settembre
+28 agosto
 30 luglio
 2 settembre
 21 giugno
 15 ottobre
 11 novembre
 7 aprile
+15 giugno
 29 maggio
 25 ottobre
 2 aprile
@@ -582,14 +591,18 @@ Franciab
 2003
 2004
 1998
+2006
 1998
 1999
+2005
+2007
 1999
 2000
 1998
 2005
 2002
 2002
+2007
 2004
 2005
 2002
@@ -606,6 +619,7 @@ Franciab
 22 marzo
 20 settembre
 2 gennaio
+17 luglio
 24 febbraio
 30 novembre
 5 ottobre
@@ -613,15 +627,11 @@ Franciab
 19 luglio
 18 febbraio
 21 dicembre
-1° dicembre
-5 marzo
-17 dicembre
-5 dicembre
-21 maggio
 
 2001
 2002 A
 2002
+2005
 2005 A
 2001 A
 1998
@@ -629,15 +639,11 @@ Franciab
 1993
 2000 A
 1992 A
-1994 A
-1996 A
-2003
-2001
-1997
 
 1° luglio
 19 novembre
 3 marzo
+10 settembre
 25 aprile
 29 gennaio
 4 dicembre
@@ -645,15 +651,11 @@ Franciab
 21 giugno
 18 aprile
 21 giugno
-21 giugno
-21 giugno
-15 febbraio
-3 febbraio
-21 giugno
 
 1997
 2002
 2002
+2005
 2005
 2002
 1998
@@ -661,18 +663,13 @@ Franciab
 1998
 2000
 1998
-1998
-1998
-2004
-2002
-1998
 
 5
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -687,6 +684,11 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Eritreaa
+Estoniaa
+Filippinea
+Finlandiab
+Franciab
 Gambiaa
 Georgiaa
 Germaniab
@@ -700,7 +702,7 @@ Grenadaa
 Guatemalaa
 Guineaa
 Honduras* a
-India*b
+India* b
 Irlandaa
 Islandaa
 Italiaa
@@ -713,6 +715,7 @@ Libanoa
 Libiaa
 Liechtensteina
 Lituaniaa
+Lussemburgoa
 Macedoniaa
 Madagascara
 Maldivea
@@ -725,13 +728,12 @@ Moldaviaa
 Monacoa
 Mongoliaa
 Mozambico* a
-Myanmar* a
-Naurua
-Nicaraguaa
-Nigeriaa
-Norvegiab
-Nuova Zelandaa e
 
+1° dicembre
+5 marzo
+17 dicembre
+5 dicembre
+21 maggio
 20 giugno
 25 aprile
 17 dicembre
@@ -758,6 +760,7 @@ Nuova Zelandaa e
 10 ottobre
 4 dicembre
 21 novembre
+6 novembre
 21 settembre
 23 dicembre
 22 marzo
@@ -770,17 +773,16 @@ Nuova Zelandaa e
 14 maggio
 22 settembre
 15 marzo
-1° settembre
-3 aprile
-10 gennaio
-10 maggio
-9 luglio
-19 dicembre
 
 12
 
 Entrata in vigore
 
+1994 A
+1996 A
+2003
+2001
+1997
 2000 A
 2000 A
 1998
@@ -807,6 +809,7 @@ Entrata in vigore
 2002 A
 2002 A
 1996 A
+2006 A
 1998 A
 2003
 1999 A
@@ -819,13 +822,12 @@ Entrata in vigore
 1998 A
 1999 A
 2006 A
-2004 A
-2006 A
-2006
-2002 A
-1992
-2003
 
+21 giugno
+21 giugno
+15 febbraio
+3 febbraio
+21 giugno
 19 agosto
 24 giugno
 15 febbraio
@@ -852,6 +854,7 @@ Entrata in vigore
 9 dicembre
 2 febbraio
 21 giugno
+5 gennaio
 20 novembre
 21 febbraio
 21 maggio
@@ -864,13 +867,12 @@ Entrata in vigore
 13 luglio
 21 novembre
 14 maggio
-31 ottobre
-2 giugno
-11 marzo
-9 luglio
-21 giugno
-17 febbraio
 
+1998
+1998
+2004
+2002
+1998
 2000
 2000
 1999
@@ -897,6 +899,7 @@ Entrata in vigore
 2002
 2003
 1998
+2007
 1998
 2004
 1999
@@ -909,12 +912,6 @@ Entrata in vigore
 1998
 1999
 2006
-2004
-2006
-2006
-2002
-1998
-2004
 
 Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
@@ -925,12 +922,19 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Myanmar* a
+Naurua
+Nicaraguaa
+Nigeriaa
+Norvegiab
+Nuova Zelandaa e
 Omana
 Paesi Bassia
 Palaua
 Panamaa
 Paraguaya
-Perù*a
+Perù* a
+Poloniab
 Portogalloa
 Qatara
 Regno Unitob
@@ -943,6 +947,7 @@ Jersey
 Montserrat
 Repubblica Cecab
 Romaniaa
+Russiab
 Saint Kitts e Nevisa
 Samoaa
 Seicellea
@@ -958,24 +963,23 @@ Stati Unitib
 Sudafricab
 Sudana
 Surinamea
+Sveziab
 Svizzerab
 Swazilanda
-Tagikistana
-Tanzaniaa
-Togoa
-Tongaa
-Trinidad e Tobagoa
-Tunisiaa
-Turchia*
-Turkmenistana
-Ucrainaa
 
+1° settembre
+3 aprile
+10 gennaio
+10 maggio
+9 luglio
+19 dicembre
 13 dicembre
 4 maggio
 30 novembre
-12 aprile
+21 aprile
 15 ottobre
 7 febbraio
+26 settembre
 9 ottobre
 9 novembre
 28 aprile
@@ -988,6 +992,7 @@ Ucrainaa
 31 agosto
 25 marzo
 21 settembre
+19 settembre
 9 maggio
 9 luglio
 14 agosto
@@ -1003,28 +1008,27 @@ Ucrainaa
 1° dicembre
 25 maggio
 27 marzo
+5 aprile
 3 aprile
 13 maggio
-18 luglio
-11 febbraio
-22 luglio
-10 dicembre
-3 aprile
-28 maggio
-14 dicembre
-14 gennaio
-18 marzo
 
 0.748.710.4
 
 Entrata in vigore
 
+2004 A
+2006 A
+2006
+2002 A
+1992
+2003
 2001 A
 1998
 2001 A
 1996 A
 2004 A
 1996
+2006 A
 2002 A
 1998 A
 1997
@@ -1037,6 +1041,7 @@ Entrata in vigore
 1999
 1993 S
 1998 A
+2007
 2002 A
 1998 A
 2003 A
@@ -1052,24 +1057,23 @@ Entrata in vigore
 1999 A
 2000 A
 2003 A
+2007
 1995
 2003 A
-2006 A
-2003 A
-2003
-2002 A
-2001 A
-1997 A
-1994
-2005 A
-1999
 
+31 ottobre
+2 giugno
+11 marzo
+9 luglio
+21 giugno
+17 febbraio
 11 febbraio
 3 luglio
 29 gennaio
 21 giugno
 14 dicembre
 21 giugno
+25 novembre
 8 dicembre
 8 gennaio
 21 giugno
@@ -1082,6 +1086,7 @@ Entrata in vigore
 30 ottobre
 21 giugno
 20 novembre
+18 novembre
 8 luglio
 7 settembre
 13 ottobre
@@ -1089,7 +1094,7 @@ Entrata in vigore
 21 agosto
 21 marzo
 28 novembre
-21 giugno
+21 luglio
 4 agosto
 21 giugno
 10 dicembre
@@ -1097,24 +1102,23 @@ Entrata in vigore
 30 gennaio
 24 luglio
 26 maggio
+4 giugno
 21 giugno
 12 luglio
-16 settembre
-12 aprile
-20 settembre
-8 febbraio
-2 giugno
-21 giugno
-21 giugno
-16 marzo
-17 maggio
 
+2004
+2006
+2006
+2002
+1998
+2004
 2002
 1998
 2002
 1998
 2004
 1998
+2006
 2002
 1999
 1998
@@ -1127,6 +1131,7 @@ Entrata in vigore
 1999
 1998
 1998
+2007
 2002
 1998
 2003
@@ -1142,17 +1147,9 @@ Entrata in vigore
 2000
 2000
 2003
+2007
 1998
 2003
-2006
-2003
-2003
-2003
-2001
-1998
-1998
-2005
-1999
 13
 
 0.748.710.4
@@ -1166,16 +1163,40 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Tagikistana
+Tanzaniaa
+Thailandia* a
+Togoa
+Tongaa
+Trinidad e Tobagoa
+Tunisiaa
+Turchia*
+Turkmenistana
+Ucrainaa
 Ugandaa
 Ungheriaa
 Uruguaya
 Uzbekistana
+Vanuatua
+Yemen* a
 Zambiaa
 
+18 luglio
+11 febbraio
+25 gennaio
+22 luglio
+10 dicembre
+3 aprile
+28 maggio
+14 dicembre
+14 gennaio
+18 marzo
 2 luglio
 11 gennaio
 14 giugno
 9 giugno
+25 gennaio
+4 luglio
 31 maggio
 
 *
@@ -1191,33 +1212,70 @@ e
 
 Entrata in vigore
 
+2006 A
+2003 A
+2006 A
+2003
+2002 A
+2001 A
+1997 A
+1994
+2005 A
+1999
 2004 A
 1994
 2001 A
 1999 A
+2006 A
+2007 A
 1995 A
 
+16 settembre
+12 aprile
+26 marzo
+20 settembre
+8 febbraio
+2 giugno
+21 giugno
+21 giugno
+16 marzo
+17 maggio
 31 agosto
 21 giugno
 13 agosto
 8 agosto
+26 marzo
+2 settembre
 21 giugno
 
+2006
+2003
+2006
+2003
+2003
+2001
+1998
+1998
+2005
+1999
 2004
 1998
 2001
 1999
+2006
+2007
 1998
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono
-essere consultati sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-Conformemente all’art. XIII par. 2 della Conv., questo Stato parte dichiara di non essere
-uno Stato produttore.
-Conformemente al par. 2 dell’art. XIII della Conv., questo Stato Parte dichiara di essere
-uno Stato produttore.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo in inglese può essere consultato sul sito Internet dell’Organizzazione
+dell’aviazione civile internazionale: http://www.icao.int/icao/fr/leb/treaty_f.htm oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Conformemente al par. 2 dell’art. XIII della Convenzione questo Stato Parte dichiara di
+non essere uno Stato produttore.
+Conformemente al par. 2 dell’art. XIII della Convenzione questo Stato Parte dichiara di
+essere uno Stato produttore.
 In base di una dichiarazione della Repubblica popolare cinese del 22 mar. 2001, la
 convenzione è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di
 Hong Kong.
