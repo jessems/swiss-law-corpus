@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20060601-fr-pdf-a.pdf"
+version: "2007-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20071002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20071002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 22 août 2006)
+(Etat le 20 novembre 2007)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -1193,12 +1193,13 @@ et aux Protocoles de Montréal.
 
 Aviation
 
-Champ d’application le 1er juin 20067
+Champ d’application le 20 novembre 20077
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afrique du Sud
 Albanie
 Allemagne*
 Arabie Saoudite
@@ -1208,6 +1209,7 @@ Barbade
 Belgique*
 Belize
 Bénin
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
@@ -1224,6 +1226,7 @@ Cuba
 Danemarkb
 Egypte
 Emirats arabes unis
+Equateur
 Espagne*
 Estonie
 Etats-Unis*
@@ -1232,14 +1235,12 @@ France
 Gambie
 Grèce
 Hongrie
+Iles Cook
 Irlande
 Islande
 Italie
-Japon*
-Jordanie
-Kenya
-Koweït
 
+22 novembre
 20 octobre
 29 avril
 15 octobre
@@ -1249,6 +1250,7 @@ Koweït
 29 avril
 28 mai
 30 mars
+9 mars
 28 mars
 19 mai
 10 novembre
@@ -1260,6 +1262,7 @@ Koweït
 20 novembre
 28 mars
 
+2006
 2004 A
 2004
 2003
@@ -1269,6 +1272,7 @@ Koweït
 2004
 1999
 2004
+2007 A
 2001 A
 2006
 2003 A
@@ -1280,6 +1284,7 @@ Koweït
 2002 A
 2003
 
+21 janvier
 19 décembre
 28 juin
 14 décembre
@@ -1289,6 +1294,7 @@ Koweït
 28 juin
 4 novembre
 29 mai
+8 mai
 4 novembre
 18 juillet
 9 janvier
@@ -1300,6 +1306,7 @@ Koweït
 4 novembre
 4 novembre
 
+2007
 2004
 2004
 2003
@@ -1309,6 +1316,7 @@ Koweït
 2004
 2003
 2004
+2007
 2003
 2006
 2004
@@ -1325,6 +1333,7 @@ Koweït
 29 avril
 24 février
 7 juillet
+27 juin
 29 avril
 10 avril
 5 septembre
@@ -1333,19 +1342,17 @@ Koweït
 10 mars
 22 juillet
 8 novembre
+22 mai
 29 avril
 17 juin
 29 avril
-20 juin
-12 avril
-7 janvier
-11 juin
 
 2004
 2005
 2004
 2005 A
 2000 A
+2006 A
 2004
 2003
 2003
@@ -1354,19 +1361,17 @@ Koweït
 2004 A
 2002
 2004 A
+2007 A
 2004
 2004
 2004
-2000 A
-2002
-2002
-2002
 
 28 juin
 13 décembre
 28 juin
 25 avril
 4 novembre
+26 août
 28 juin
 4 novembre
 4 novembre
@@ -1375,19 +1380,17 @@ Koweït
 9 mai
 4 novembre
 7 janvier
+21 juillet
 28 juin
 16 août
 28 juin
-4 novembre
-4 novembre
-4 novembre
-4 novembre
 
 2004
 2005
 2004
 2005
 2003
+2006
 2004
 2003
 2003
@@ -1396,13 +1399,10 @@ Koweït
 2004
 2003
 2005
+2007
 2004
 2004
 2004
-2003
-2003
-2003
-2003
 
 7
 
@@ -1411,7 +1411,7 @@ Koweït
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 Unification de certaines règles relatives au transport aérien international - Conv.
 
@@ -1420,87 +1420,102 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Japon*
+Jordanie
+Kenya
+Koweït
 Lettonie
-17 décembre
 Liban
-15 mars
-30 novembre
 Lituanie*
 Luxembourg*
-29 avril
 Macédoine
-15 mai
+Madagascar
 Maldives
-31 octobre
 Malte
-5 mai
 Mexique
-20 novembre
 Monaco
-18 août
 Mongolie
-5 octobre
 Namibie
-27 septembre
 Nigéria
-10 mai
 Norvège
-29 avril
 Nouvelle-Zélande
-18 novembre
 Tokelau
-18 novembre
+Oman
+Pakistan
 Panama
-13 septembre
 Paraguay
-29 mars
 Pays-Bas*
-29 avril
 Pérou
-11 avril
 Pologne
-17 janvier
 Portugal
-28 février
 Qatar*
-15 novembre
-16 novembre
+République dominicaine
 République tchèque*
 Roumanie
-20 mars
 Royaume-Uni
-29 avril
-Saint-Vincent-et-les Grenadines 29 mars
+Saint-Vincent-et-les Grenadines
+Singapour*
 Slovaquie
-11 octobre
 Slovénie
-27 mars
 Suède
-29 avril
 Suisse
-7 juillet
 Syrie
-18 juillet
-Tanzanie
-11 février
-Tonga
-20 novembre
-Vanuatu
-9 novembre
-*
 
-a
-b
+20 juin
+12 avril
+7 janvier
+11 juin
+17 décembre
+15 mars
+30 novembre
+29 avril
+15 mai
+28 décembre
+31 octobre
+5 mai
+20 novembre
+18 août
+5 octobre
+27 septembre
+10 mai
+29 avril
+18 novembre
+18 novembre
+28 mai
+19 décembre
+13 septembre
+29 mars
+29 avril
+11 avril
+17 janvier
+28 février
+15 novembre
+21 septembre
+16 novembre
+20 mars
+29 avril
+29 mars
+17 septembre
+11 octobre
+27 mars
+29 avril
+7 juillet
+18 juillet
 
 0.748.411
 
 Entrée en vigueur
 
+2000 A
+2002
+2002
+2002
 2004 A
 2005 A
 2004
 2004
 2000 A
+2006
 2005 A
 2004
 2000
@@ -1511,6 +1526,8 @@ Entrée en vigueur
 2004 A
 2002
 2002
+2007 A
+2006
 2002
 2001
 2004
@@ -1518,24 +1535,28 @@ Entrée en vigueur
 2006
 2003
 2004 A
+2007
 2000
 2001
 2004
 2004 A
+2007 A
 2000
 2002
 2004
 2005
 2002 A
-2003 A
-2003 A
-2005 A
 
+4 novembre
+4 novembre
+4 novembre
+4 novembre
 15 février
 14 mai
 29 janvier
 28 juin
 4 novembre
+26 février
 30 décembre
 4 juillet
 4 novembre
@@ -1546,6 +1567,8 @@ Entrée en vigueur
 28 juin
 4 novembre
 4 novembre
+27 juillet
+17 février
 4 novembre
 4 novembre
 28 juin
@@ -1553,24 +1576,28 @@ Entrée en vigueur
 18 mars
 4 novembre
 14 janvier
+20 novembre
 4 novembre
 4 novembre
 28 juin
 28 mai
+16 novembre
 4 novembre
 4 novembre
 28 juin
 5 septembre
 4 novembre
-4 novembre
-19 janvier
-8 janvier
 
+2003
+2003
+2003
+2003
 2005
 2005
 2005
 2004
 2003
+2007
 2005
 2004
 2003
@@ -1581,6 +1608,8 @@ Entrée en vigueur
 2004
 2003
 2003
+2007
+2007
 2003
 2003
 2004
@@ -1588,32 +1617,61 @@ Entrée en vigueur
 2006
 2003
 2005
+2007
 2003
 2003
 2004
 2004
+2007
 2003
 2003
 2004
 2005
 2003
+
+23
+
+0.748.411
+
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tanzanie
+Tonga
+Vanuatu
+
+11 février
+20 novembre
+9 novembre
+
+*
+
+a
+b
+
+24
+
+Entrée en vigueur
+
+2003 A
+2003 A
+2005 A
+
+4 novembre
+19 janvier
+8 janvier
+
 2003
 2004
 2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
-internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou
-obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/icao/fr/leb/treaty_f.htm ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 La convention ne s’applique pas aux Iles Féroé.
-
-23
-
-0.748.411
-
-24
-
-Aviation
