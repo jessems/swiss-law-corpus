@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20050630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20050630-fr-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20071004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 16 août 2005)
+(Etat le 5 novembre 2007)
 
 Les Etats Parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2 concernant le maintien de la paix et de la sécurité internationales et le développement de
@@ -29,7 +29,8 @@ relations amicales et de la coopération entre les Etats,
 reconnaissant en particulier que chacun a droit à la vie, à la liberté et à la sécurité de
 sa personne, ainsi qu’il est prévu dans la Déclaration universelle des droits de
 l’homme et dans le Pacte international relatif aux droits civils et politiques,
-profondément préoccupés par l’escalade, dans le monde entier, des actes de terrorisme, sous toutes ses formes, qui mettent en danger ou anéantissent des vies humaines innocentes, compromettent les libertés fondamentales et portent gravement atteinte à la dignité des personnes,
+profondément préoccupés par l’escalade, dans le monde entier, des actes de terrorisme, sous toutes ses formes, qui mettent en danger ou anéantissent des vies humaines innocentes, compromettent les libertés fondamentales et portent gravement
+atteinte à la dignité des personnes,
 considérant que les actes illicites dirigés contre la sécurité de la navigation maritime
 compromettent la sécurité des personnes et des biens, gênent sérieusement l’exploitation des services maritimes et minent la confiance des peuples du monde dans la
 sécurité de la navigation maritime,
@@ -40,9 +41,7 @@ les Etats en ce qui concerne l’élaboration et l’adoption de mesures efficac
 rappelant la résolution 40/61 de l’Assemblée générale des Nations Unies du 9 décembre 1985, par laquelle il est notamment «demandé instamment à tous les Etats,
 unilatéralement et en collaboration avec les autres Etats, ainsi qu’aux organes compétents de l’Organisation des Nations Unies, de contribuer à l’élimination progressive des causes sous-jacentes du terrorisme international et de prêter une attention
 spéciale à toutes les situations – notamment le colonialisme, le racisme, les situations qui révèlent des violations massives et flagrantes des droits de l’homme et des
-libertés fondamentales et celles qui sont liées à l’occupation étrangère – qui pour-
-
-RO 1993 1910; FF 1992 II 1533
+libertés fondamentales et celles qui sont liées à l’occupation étrangère – qui pourRO 1993 1910; FF 1992 II 1533
 1
 Art. 1 al.1 let. a de l’AF du 28 sept. 1992 (RO 1993 1909).
 2
@@ -54,7 +53,8 @@ RS 0.120
 
 Navigation
 
-raient susciter des actes de terrorisme international et compromettre la paix et la sécurité internationales»,
+raient susciter des actes de terrorisme international et compromettre la paix et la
+sécurité internationales»,
 rappelant en outre que la résolution 40/61 «condamne sans équivoque comme criminels tous les actes, méthodes et pratiques de terrorisme, où qu’ils se produisent et
 quels qu’en soient les auteurs, notamment ceux qui compromettent les relations amicales entre les Etats et la sécurité de ceux-ci»,
 rappelant également que, par la résolution 40/61, l’Organisation maritime internationale était invitée à «étudier le problème du terrorisme exercé à bord de navires ou
@@ -210,7 +210,8 @@ acte quelconque ou à s’en abstenir.
 
 3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 le notifie
 au Secrétaire général de l’Organisation maritime internationale (dénommé ci-après
-«le Secrétaire général»). Si ledit Etat Partie abroge ensuite cette législation, il le notifie au Secrétaire général.
+«le Secrétaire général»). Si ledit Etat Partie abroge ensuite cette législation, il le
+notifie au Secrétaire général.
 4. Tout Etat Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions prévues à l’art. 3 dans les cas où l’auteur présumé
 de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un quel-
@@ -227,7 +228,8 @@ conque des Etats Parties qui ont établi leur compétence conformément aux par.
 Art. 7
 1. S’il estime que les circonstances le justifient et conformément à sa législation,
 tout Etat Partie sur le territoire duquel se trouve l’auteur ou l’auteur présumé de
-l’infraction assure la détention de cette personne ou prend toutes autres mesures nécessaires pour assurer sa présence pendant le délai nécessaire à l’engagement de
+l’infraction assure la détention de cette personne ou prend toutes autres mesures
+nécessaires pour assurer sa présence pendant le délai nécessaire à l’engagement de
 poursuites pénales ou d’une procédure d’extradition.
 2. Ledit Etat procède immédiatement à une enquête à titre préliminaire en vue
 d’établir les faits, conformément à sa propre législation.
@@ -276,8 +278,9 @@ l’infraction présumée qui sont en sa possession.
 5. Un Etat destinataire qui a accepté la remise d’une personne conformément aux
 dispositions du par. 3 peut à son tour demander à l’Etat du pavillon d’accepter la
 remise de cette personne. L’Etat du pavillon examine une telle demande et, s’il y
-donne suite, agit conformément aux dispositions de l’art. 7. Si l’Etat du pavillon rejette une demande, il communique à l’Etat destinataire les raisons qui motivent cette
-décision.
+donne suite, agit conformément aux dispositions de l’art. 7. Si l’Etat du pavillon
+rejette une demande, il communique à l’Etat destinataire les raisons qui motivent
+cette décision.
 Art. 9
 Aucune disposition de la présente Convention n’affecte de quelque façon que ce soit
 les règles du droit international concernant l’exercice de la compétence des Etats en
@@ -315,7 +318,10 @@ dans les conditions prévues par le droit de l’Etat requis.
 4. Si nécessaire, entre Etats Parties, les infractions prévues à l’art. 3 sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration qu’en un lieu relevant de la juridiction de l’Etat Partie qui demande l’extradition.
 5. Un Etat Partie qui reçoit plus d’une demande d’extradition émanant d’Etats qui
 ont établi leur compétence conformément aux dispositions de l’art. 7 et qui décide de
-ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers lequel l’auteur ou l’auteur présumé de l’infraction doit être extradé, des intérêts et responsabilités de l’Etat Partie dont le navire battait le pavillon au moment de la perpétration de l’infraction.
+ne pas engager des poursuites tient dûment compte, lorsqu’il choisit l’Etat vers
+lequel l’auteur ou l’auteur présumé de l’infraction doit être extradé, des intérêts et
+responsabilités de l’Etat Partie dont le navire battait le pavillon au moment de la
+perpétration de l’infraction.
 6. Lorsqu’il examine une demande d’extradition soumise en vertu de la présente
 Convention au sujet de l’auteur présumé d’une infraction, l’Etat requis tient dûment
 compte de la question de savoir si cette personne peut exercer ses droits, tels que
@@ -381,7 +387,8 @@ autre procédure judiciaire.
 de l’infraction en communique, conformément à sa législation nationale, le résultat
 définitif au Secrétaire général.
 3. Les renseignements communiqués conformément aux par. 1 et 2 sont transmis
-par le Secrétaire général à tous les Etats Parties, aux Membres de l’Organisation maritime internationale (ci-après dénommée «l’Organisation»), aux autres Etats
+par le Secrétaire général à tous les Etats Parties, aux Membres de l’Organisation
+maritime internationale (ci-après dénommée «l’Organisation»), aux autres Etats
 concernés et aux organisations intergouvernementales internationales appropriées.
 Art. 16
 1. Tout différend entre des Etats Parties concernant l’interprétation ou l’application
@@ -428,7 +435,8 @@ c)
 
 adhésion.
 
-3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général.
+3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
+dépôt d’un instrument à cet effet auprès du Secrétaire général.
 Art. 18
 1. La présente Convention entre en vigueur quatre-vingt-dix jours après la date à
 laquelle quinze Etats ont, soit signé la Convention sans réserve quant à la ratification, l’acceptation ou l’approbation, soit déposé un instrument de ratification,
@@ -457,7 +465,8 @@ modifier la présente Convention.
 2. Le Secrétaire général convoque une conférence des Etats Parties à la présente
 Convention pour réviser ou modifier la Convention, à la demande d’un tiers des
 Etats Parties ou de dix Etats Parties, si ce dernier chiffre est plus élevé.
-3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date d’entrée en vigueur d’un amendement à la présente Convention
+3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
+déposé après la date d’entrée en vigueur d’un amendement à la présente Convention
 est réputé s’appliquer à la Convention telle que modifiée.
 Art. 21
 1. La présente Convention est déposée auprès du Secrétaire général.
@@ -471,7 +480,8 @@ ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
 ii) de la date de l’entrée en vigueur de la présente Convention;
 iii) du dépôt de tout instrument de dénonciation de la présente Convention
-ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
+ainsi que de la date à laquelle il a été reçu et de la date à laquelle la
+dénonciation prend effet;
 iv) de la réception de toute déclaration ou notification faite en vertu de la
 présente Convention;
 
@@ -481,11 +491,12 @@ transmet des copies certifiées conformes de la présente Convention à tous les
 Etats qui l’ont signée ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
-en est transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations Unies pour être enregistrée et publiée conformément à l’Article 102 de la
+en est transmise par le Dépositaire au Secrétaire général de l’Organisation des
+Nations Unies pour être enregistrée et publiée conformément à l’Art. 102 de la
 Charte des Nations Unies.
 Art. 22
-La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
-foi.
+La présente Convention est établie en un seul exemplaire original en langues
+anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
 
 10
 
@@ -504,26 +515,32 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application le 30 juin 2005
+Champ d'application le 5 novembre 20074
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan
+Afrique du Sud
 Albanie
 Algérie*
 Allemagne
 Argentine*
+Arménie*
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
+Bahreïn
+Bangladesh
 Barbade
 Bélarus
 Belgique
 Bolivie
 Bosnie et Herzégovine
 Botswana
+Brésil
 Brunéi
 Bulgarie
 Burkina Faso
@@ -534,14 +551,201 @@ Chine*
 Chypre
 Corée (Sud)
 Costa Rica
+Croatie
 Cuba*
 Danemark*
 Djibouti
 Dominique
 Egypte*
 El Salvador
+Emirats arabes unis*
 Equateur
 Espagne
+
+23 septembre
+8 juillet
+19 juin
+11 février
+6 novembre
+17 août
+8 septembre
+19 février
+28 décembre
+26 janvier
+25 octobre
+21 octobre
+9 juin
+6 mai
+4 décembre
+11 avril
+13 février
+28 juillet
+14 septembre
+25 octobre
+4 décembre
+8 juillet
+15 janvier
+18 juin
+3 janvier
+22 avril
+20 août
+2 février
+14 mai
+25 mars
+18 août
+20 novembre
+25 août
+9 juin
+31 août
+8 janvier
+7 décembre
+15 septembre
+10 mars
+7 juillet
+
+4
+
+12
+
+Entrée en vigueur
+
+2003 A
+2005 A
+2002 A
+1998 A
+1990 A
+1993
+2005 A
+1993 A
+1989
+2004 A
+2005
+2005 A
+2005
+1994 A
+2002 A
+2005
+2002 A
+2003
+2000 A
+2005
+2003
+1999
+2004 A
+1993
+2003 A
+1994
+1991
+2000 A
+2003 A
+2003
+2005 A
+2001 A
+1995
+2004 A
+2001 A
+1993
+2000 A
+2005 A
+2003
+1989
+
+22 décembre
+6 octobre
+17 septembre
+12 mai
+1er mars
+15 novembre
+6 septembre
+20 mai
+1er mars
+25 avril
+23 janvier
+19 janvier
+7 septembre
+4 août
+4 mars
+10 juillet
+14 mai
+26 octobre
+13 décembre
+23 janvier
+3 mars
+6 octobre
+14 avril
+16 septembre
+3 avril
+21 juillet
+1er mars
+2 mai
+12 août
+23 juin
+16 novembre
+18 février
+23 novembre
+7 septembre
+29 novembre
+8 avril
+7 mars
+14 décembre
+8 juin
+1er mars
+
+2003
+2005
+2002
+1998
+1992
+1993
+2005
+1993
+1992
+2004
+2006
+2006
+2005
+1994
+2002
+2005
+2002
+2003
+2000
+2006
+2004
+1999
+2004
+1993
+2003
+1994
+1992
+2000
+2003
+2003
+2005
+2002
+1995
+2004
+2001
+1993
+2001
+2005
+2003
+1992
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+Répression d’actes illicites contre la sécurité de la navigation maritime
+
+0.747.71
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
 Estonie
 Etats-Unis
 Finlande
@@ -553,204 +757,19 @@ Grenade
 Guinée
 Guinée équatoriale
 Guyana
-
-23 septembre
-19 juin
-11 février
-6 novembre
-17 août
-19 février
-28 décembre
-26 janvier
-6 mai
-4 décembre
-11 avril
-13 février
-28 juillet
-14 septembre
-4 décembre
-8 juillet
-15 janvier
-18 juin
-3 janvier
-22 avril
-20 août
-2 février
-14 mai
-25 mars
-20 novembre
-25 août
-9 juin
-31 août
-8 janvier
-7 décembre
-10 mars
-7 juillet
-15 février
-6 décembre
-12 novembre
-2 décembre
-1er novembre
-1er novembre
-11 juin
-9 janvier
-1er février
-14 janvier
-2 janvier
-
-12
-
-Entrée en vigueur
-
-2003 A
-2002 A
-1998 A
-1990 A
-1993
-1993 A
-1989
-2004 A
-1994 A
-2002 A
-2005
-2002 A
-2003
-2000 A
-2003
-1999
-2004 A
-1993
-2003 A
-1994
-1991
-2000 A
-2003 A
-2003
-2001 A
-1995
-2004 A
-2001 A
-1993
-2000 A
-2003
-1989
-2002 A
-1994
-1998
-1991
-1991 A
-2002 A
-1993
-2002 A
-2005 A
-2004 A
-2003 A
-
-22 décembre
-17 septembre
-12 mai
-1er mars
-15 novembre
-20 mai
-1er mars
-25 avril
-4 août
-4 mars
-10 juillet
-14 mai
-26 octobre
-13 décembre
-3 mars
-6 octobre
-14 avril
-16 septembre
-3 avril
-21 juillet
-1er mars
-2 mai
-12 août
-23 juin
-18 février
-23 novembre
-7 septembre
-29 novembre
-8 avril
-7 mars
-8 juin
-1er mars
-16 mai
-6 mars
-10 février
-1er mars
-1er mars
-30 janvier
-9 septembre
-9 avril
-2 mai
-13 avril
-2 avril
-
-2003
-2002
-1998
-1992
-1993
-1993
-1992
-2004
-1994
-2002
-2005
-2002
-2003
-2000
-2004
-1999
-2004
-1993
-2003
-1994
-1992
-2000
-2003
-2003
-2002
-1995
-2004
-2001
-1993
-2001
-2003
-1992
-2002
-1995
-1999
-1992
-1992
-2003
-1993
-2002
-2005
-2004
-2003
-
-Répression d’actes illicites contre la sécurité de la navigation maritime
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
 Honduras
 Hongrie
+Iles Marshall
 Inde*
 Irlande
 Islande
 Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
 Kenya
+Kiribati
 Koweït
 Lettonie
 Liban
@@ -758,17 +777,188 @@ Libéria
 Libye
 Liechtenstein
 Lituanie
+Macédoine
 Mali
 Malte
 Maroc
-Marshall, Iles
 Maurice
 Mexique*
 Micronésie
+Moldova
 Monaco
 Mozambique*
 Myanmar*
 Namibie
+Nauru
+Nicaragua
+
+15 février
+2002 A
+6 décembre 1994
+12 novembre 1998
+2 décembre 1991
+1er novembre 1991 A
+1er novembre 2002 A
+11 juin
+1993
+9 janvier
+2002 A
+1er février
+2005 A
+14 janvier
+2004 A
+2 janvier
+2003 A
+17 mai
+2005 A
+9 novembre 1989
+29 novembre 1994 A
+15 octobre
+1999 A
+10 septembre 2004 A
+28 mai
+2002 A
+26 janvier
+1990
+17 août
+2005 A
+24 avril
+1998 A
+2 juillet
+2004 A
+24 novembre 2003 A
+21 janvier
+2002 A
+17 novembre 2005 A
+30 juin
+2003 A
+4 décembre 2002 A
+16 décembre 1994 A
+5 octobre
+1995
+8 août
+2002 A
+8 novembre 2002 A
+30 janvier
+2003 A
+7 août
+2007 A
+29 avril
+2002 A
+20 novembre 2001 A
+8 janvier
+2002
+3 août
+2004 A
+13 mai
+1994 A
+10 février
+2003 A
+11 octobre
+2005 A
+25 janvier
+2002 A
+8 janvier
+2003 A
+19 septembre 2003 A
+20 juillet
+2004 A
+11 août
+2005 A
+4 juillet
+2007 A
+
+16 mai
+2002
+6 mars
+1995
+10 février
+1999
+1er mars
+1992
+1er mars
+1992
+30 janvier
+2003
+9 septembre 1993
+9 avril
+2002
+2 mai
+2005
+13 avril
+2004
+2 avril
+2003
+15 août
+2005
+1er mars
+1992
+27 février
+1995
+13 janvier
+2000
+9 décembre 2004
+26 août
+2002
+1er mars
+1992
+15 novembre 2005
+23 juillet
+1998
+30 septembre 2004
+22 février
+2004
+21 avril
+2002
+16 février
+2006
+28 septembre 2003
+4 mars
+2003
+16 mars
+1995
+3 janvier
+1996
+6 novembre 2002
+6 février
+2003
+30 avril
+2003
+5 novembre 2007
+28 juillet
+2002
+18 février
+2002
+8 avril
+2002
+1er novembre 2004
+11 août
+1994
+11 mai
+2003
+9 janvier
+2006
+25 avril
+2002
+8 avril
+2003
+18 décembre 2003
+18 octobre
+2004
+9 novembre 2005
+2 octobre
+2007
+13
+
+0.747.71
+
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Nigéria
 Norvège
 Nouvelle-Zélande
@@ -786,35 +976,35 @@ Pologne
 Portugal*
 Qatar*
 République tchèque
+Roumanie
+Royaume-Uni
+Ile de Man
+Russie*
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Samoa
+Sénégal
+Serbie
+Seychelles
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie*
 
-17 mai
-9 novembre
-15 octobre
-10 septembre
-28 mai
-26 janvier
-24 avril
-2 juillet
-24 novembre
-21 janvier
-30 juin
-4 décembre
-16 décembre
-5 octobre
-8 août
-8 novembre
-30 janvier
-29 avril
-20 novembre
-8 janvier
-29 novembre
-3 août
-13 mai
-10 février
-25 janvier
-8 janvier
-19 septembre
-20 juillet
 24 février
 18 avril
 10 juin
@@ -832,39 +1022,39 @@ République tchèque
 5 janvier
 18 septembre
 10 décembre
+2 juin
+3 mai
+8 février
+4 mai
+20 mai
+17 janvier
+9 octobre
+18 mai
+9 août
+10 mai
+24 janvier
+3 février
+8 décembre
+18 juillet
+22 mai
+4 septembre
+13 septembre
+12 mars
+17 avril
+24 mars
+12 août
+11 mai
+10 mars
+6 décembre
+27 juillet
+6 mars
+8 juin
+6 mars
 
-0.747.71
+14
 
 Entrée en vigueur
 
-2005 A
-1989
-1999 A
-2004 A
-2002 A
-1990
-1998 A
-2004 A
-2003 A
-2002 A
-2003 A
-2002 A
-1994 A
-1995
-2002 A
-2002 A
-2003 A
-2002 A
-2001 A
-2002
-1994 A
-2004 A
-1994 A
-2003 A
-2002 A
-2003 A
-2003 A
-2004 A
 2004
 1991
 1999
@@ -882,178 +1072,6 @@ Entrée en vigueur
 1996 A
 2003 A
 2004 A
-
-15 août
-1er mars
-13 janvier
-9 décembre
-26 août
-1er mars
-23 juillet
-30 septembre
-22 février
-21 avril
-28 septembre
-4 mars
-16 mars
-3 janvier
-6 novembre
-6 février
-30 avril
-28 juillet
-18 février
-8 avril
-27 février
-1er novembre
-11 août
-11 mai
-25 avril
-8 avril
-18 décembre
-18 octobre
-24 mai
-1er mars
-8 septembre
-1er mars
-9 février
-24 décembre
-19 décembre
-4 mars
-1er octobre
-10 février
-3 juin
-17 octobre
-5 avril
-1er mars
-4 avril
-17 décembre
-10 mars
-
-2005
-1992
-2000
-2004
-2002
-1992
-1998
-2004
-2004
-2002
-2003
-2003
-1995
-1996
-2002
-2003
-2003
-2002
-2002
-2002
-1995
-2004
-1994
-2003
-2002
-2003
-2003
-2004
-2004
-1992
-1999
-1992
-2004
-2000
-2000
-2002
-2002
-2005
-1992
-2001
-2004
-1992
-1996
-2003
-2005
-13
-
-0.747.71
-
-Etats parties
-
-Navigation
-
-Ratification
-Adhésion (A)
-
-Roumanie
-2 juin
-Royaume-Uni
-3 mai
-Ile de Man
-8 février
-Russie*
-4 mai
-Sainte-Lucie
-20 mai
-Saint-Kitts-et-Nevis
-17 janvier
-Saint-Vincent-et-les Grenadines 9 octobre
-Samoa
-18 mai
-Sénégal
-9 août
-Serbie-et-Monténégro
-10 mai
-Seychelles
-24 janvier
-Singapour
-3 février
-Slovaquie
-8 décembre
-Slovénie
-18 juillet
-Soudan
-22 mai
-Sri Lanka
-4 septembre
-Suède
-13 septembre
-Suisse
-12 mars
-Swaziland
-17 avril
-Syrie
-24 mars
-Tanzanie
-11 mai
-Togo
-10 mars
-Tonga
-6 décembre
-Trinité-et-Tobago
-27 juillet
-Tunisie*
-6 mars
-Turkménistan
-8 juin
-Turquie*
-6 mars
-Ukraine
-21 avril
-Uruguay
-10 août
-Vanuatu
-18 février
-Vietnam*
-12 juillet
-Yémen
-30 juin
-*
-
-14
-
-Entrée en vigueur
-
 1993 A
 1991
 1999
@@ -1074,6 +1092,7 @@ Entrée en vigueur
 1993
 2003
 2003 A
+2005
 2005 A
 2003 A
 2002 A
@@ -1081,12 +1100,24 @@ Entrée en vigueur
 1998 A
 1999 A
 1998
-1994
-2001 A
-1999 A
-2002 A
-2000 A
 
+24 mai
+1er mars
+8 septembre
+1er mars
+9 février
+24 décembre
+19 décembre
+4 mars
+1er octobre
+10 février
+3 juin
+17 octobre
+5 avril
+1er mars
+4 avril
+17 décembre
+10 mars
 31 août
 1er mars
 7 mai
@@ -1107,6 +1138,7 @@ Entrée en vigueur
 10 juin
 16 juillet
 22 juin
+10 novembre
 9 août
 8 juin
 6 mars
@@ -1114,12 +1146,24 @@ Entrée en vigueur
 4 juin
 6 septembre
 4 juin
-20 juillet
-8 novembre
-19 mai
-10 octobre
-28 septembre
 
+2004
+1992
+1999
+1992
+2004
+2000
+2000
+2002
+2002
+2005
+1992
+2001
+2004
+1992
+1996
+2003
+2005
 1993
 1992
 1999
@@ -1141,12 +1185,56 @@ Entrée en vigueur
 2003
 2003
 2005
+2005
 2003
 2003
 1992
 1998
 1999
 1998
+
+Répression d’actes illicites contre la sécurité de la navigation maritime
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Vietnam*
+Yémen
+
+2 décembre
+21 avril
+10 août
+18 février
+12 juillet
+30 juin
+
+*
+
+0.747.71
+
+Entrée en vigueur
+
+2005 A
+1994
+2001 A
+1999 A
+2002 A
+2000 A
+
+2 mars
+20 juillet
+8 novembre
+19 mai
+10 octobre
+28 septembre
+
+2006
 1994
 2001
 1999
@@ -1155,7 +1243,15 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus à
-la Direction du droit international public (DDIP), Section des traités internationaux,
+être consultés à l’adresse du site Internet de l’Organisation maritime internationale
+(OMI): http://www.imo.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux,
 3003 Berne.
+
+15
+
+0.747.71
+
+16
+
+Navigation

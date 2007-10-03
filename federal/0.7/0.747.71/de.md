@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20050630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20050630-de-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20071004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 16. August 2005)
+(Stand am 5. November 2007)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -87,11 +87,16 @@ Völkerrechts gelten,
 in der Erkenntnis, dass alle Staaten bei der Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt die Regeln und Grundsätze des allgemeinen, Völkerrechts streng einhalten müssen – sind wie folgt übereingekommen:
 Art. 1
 Im Sinne dieses Übereinkommens bedeutet «Schiff» ein nicht dauerhaft am Meeresboden befestigtes Wasserfahrzeug jeder Art, einschliesslich Fahrzeuge mit dynamischem Auftrieb, Unterwassergerät und anderes schwimmendes Gerät.
-Art. 2
-1. Dieses Übereinkommen findet keine Anwendung auf
 
 2
 
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt
+
+0.747.71
+
+Art. 2
+1. Dieses Übereinkommen findet keine Anwendung auf
 a)
 
 Kriegsschiffe oder
@@ -100,12 +105,7 @@ b)
 
 einem Staat gehörende oder von ihm eingesetzte Schiffe, wenn sie als Flottenhilfsschiffe oder für Zoll oder Polizeizwecke benutzt werden, oder
 
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
-der Seeschifffahrt
-
 c)
-
-0.747.71
 
 Schiffe, die aus dem Verkehr gezogen oder aufgelegt sind.
 
@@ -120,7 +120,8 @@ Einschüchterung ein Schiff in Besitz nimmt oder die Herrschaft darüber ausübt
 b)
 
 eine gewalttätige Handlung gegen eine Person an Bord eines Schiffes verübt,
-wenn diese Handlung geeignet ist, die sichere Führung des Schiffes zu gefährden, oder
+wenn diese Handlung geeignet ist, die sichere Führung des Schiffes zu
+gefährden, oder
 
 c)
 
@@ -158,19 +159,20 @@ eine der in Absatz 1 genannten Straftaten zu begehen versucht oder
 
 b)
 
-eine Person zur Begehung einer der in Absatz 1 genannten Straftaten anstiftet, sofern die Straftat tatsächlich begangen wird, oder sich sonst an der Begehung einer solchen Straftat beteiligt oder
+eine Person zur Begehung einer der in Absatz 1 genannten Straftaten anstiftet, sofern die Straftat tatsächlich begangen wird, oder sich sonst an der
+Begehung einer solchen Straftat beteiligt oder
 
 c)
 
 droht, eine der in Absatz 1 Buchstaben b, c und e genannten Straftaten zu
-begehen, sofern diese Drohung geeignet ist, die sichere Führung des betreffenden Schiffes zu gefährden, gleichviel ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft ist, die darauf abzielt, eine natürliche oder juristische Person zu einem Tun oder Unterlassen zu nötigen.
-
-3
+begehen, sofern diese Drohung geeignet ist, die sichere Führung des betref3
 
 0.747.71
 
 Schifffahrt
 
+fenden Schiffes zu gefährden, gleichviel ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft ist, die darauf abzielt, eine
+natürliche oder juristische Person zu einem Tun oder Unterlassen zu nötigen.
 Art. 4
 1. Dieses Übereinkommen findet Anwendung, wenn das Schiff in Gewässer einfährt, Gewässer durchfährt oder aus Gewässern kommt, die jenseits der seewärtigen
 Grenze des Küstenmeers eines einzelnen Staates oder jenseits der seitlichen Grenzen
@@ -206,28 +208,27 @@ Aufenthalt in diesem Staat hat, oder
 
 b)
 
-wenn bei ihrer Begehung ein Angehöriger dieses Staates festgehalten, bedroht, verletzt oder getötet wird oder
+wenn bei ihrer Begehung ein Angehöriger dieses Staates festgehalten,
+bedroht, verletzt oder getötet wird oder
 
 c)
 
-wenn sie mit dem Ziel begangen wird, diesen Staat zu einem Tun oder Unterlassen zu nötigen.
+wenn sie mit dem Ziel begangen wird, diesen Staat zu einem Tun oder
+Unterlassen zu nötigen.
 
 3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
 notifiziert dies dem Generalsekretär der Internationalen Seeschifffahrts-Organisation
-(im folgenden als «Generalsekretär» bezeichnet). Hebt der Vertragsstaat diese Gerichtsbarkeit später wieder auf, so notifiziert er dies dem Generalsekretär.
+(im folgenden als «Generalsekretär» bezeichnet). Hebt der Vertragsstaat diese
+Gerichtsbarkeit später wieder auf, so notifiziert er dies dem Generalsekretär.
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
-über die in Artikel 3 genannten Straftaten für den Fall zu begründen,
-dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
-der Vertragsstaaten ausliefert, die in Übereinstimmung mit den Absätzen 1 und 2 des
-vorliegenden Artikels ihre Gerichtsbarkeit begründet haben.
-
-4
+über die in Artikel 3 genannten Straftaten für den Fall zu begründen, dass der Ver4
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
 der Seeschifffahrt
 
 0.747.71
 
+dächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet haben.
 5. Dieses Übereinkommen schliesst eine Strafgerichtsbarkeit, die nach innerstaatlichem Recht ausgeübt wird, nicht aus.
 Art. 7
 1. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder der Verdächtige befindet, es in Anbetracht der Umstände für gerechtfertigt, so nimmt er ihn nach
@@ -260,18 +261,20 @@ Umstände an, welche die Haft rechtfertigen. Der Staat, der die vorläufige Unte
 über das Ergebnis der Untersuchung und teilt ihnen mit, ob er seine Gerichtsbarkeit
 auszuüben beabsichtigt.
 Art. 8
-1. Der Kapitän eines Schiffes eines Vertragsstaats («Flaggenstaat») kann den Behörden eines anderen Vertragsstaats («Empfangsstaat») jede Person übergeben, bei
-der er begründeten Anlass zu der Annahme hat, dass sie eine der in Artikel 3 genannten Straftaten begangen hat.
+1. Der Kapitän eines Schiffes eines Vertragsstaats («Flaggenstaat») kann den
+Behörden eines anderen Vertragsstaats («Empfangsstaat») jede Person übergeben,
+bei der er begründeten Anlass zu der Annahme hat, dass sie eine der in Artikel 3
+genannten Straftaten begangen hat.
 2. Der Flaggenstaat stellt sicher, dass der Kapitän seines Schiffes, wenn er eine
 Person an Bord mitführt, die er in Übereinstimmung mit Absatz 1 zu übergeben
-beabsichtigt, verpflichtet ist, die Behörden des Empfangsstaats sofern praktisch
-durchführbar, nach Möglichkeit vor Einlaufen in das Küstenmeer des Empfangsstaats, von dieser Absicht sowie den Gründen dafür zu unterrichten.
 5
 
 0.747.71
 
 Schifffahrt
 
+beabsichtigt, verpflichtet ist, die Behörden des Empfangsstaats sofern praktisch
+durchführbar, nach Möglichkeit vor Einlaufen in das Küstenmeer des Empfangsstaats, von dieser Absicht sowie den Gründen dafür zu unterrichten.
 3. Der Empfangsstaat übernimmt die Person, sofern er nicht Gründe zu der Annahme hat, dass das Übereinkommen auf die Handlungen, die zu der Übergabe Anlass
 geben, nicht anwendbar ist, und verfährt in Übereinstimmung mit Artikel 7. Die
 Ablehnung der Übernahme ist mit einer Darstellung der Gründe zu versehen.
@@ -291,9 +294,9 @@ Art. 10
 ausliefert, verpflichtet, den Fall unverzüglich ohne irgendeine Ausnahme und unabhängig davon, ob die Tat in seinem Hoheitsgebiet begangen wurde, seinen zuständigen Behörden zum Zweck der Strafverfolgung in einem Verfahren nach seinem
 Recht zu unterbreiten. Diese Behörden treffen ihre Entscheidung in der gleichen
 Weise wie im Fall einer anderen Straftat schwerer Art nach dem Recht dieses Staates.
-2. Jedem, gegen den ein Verfahren wegen einer der in Artikel 3 genannten Straftaten durchgeführt wird, ist während des gesamten Verfahrens eine gerechte Behandlung zu gewährleisten, die den Genuss aller Rechte und Garantien einschliesst,
-die das Recht des Staates, in dessen Hoheitsgebiet er sich befindet, für das Verfahren
-vorsieht.
+2. Jedem, gegen den ein Verfahren wegen einer der in Artikel 3 genannten Straftaten durchgeführt wird, ist während des gesamten Verfahrens eine gerechte
+Behandlung zu gewährleisten, die den Genuss aller Rechte und Garantien einschliesst, die das Recht des Staates, in dessen Hoheitsgebiet er sich befindet, für das
+Verfahren vorsieht.
 Art. 11
 1. Die in Artikel 3 genannten Straftaten gelten als in jeden zwischen Vertragsstaaten
 bestehenden Auslieferungsvertrag einbezogene, der Auslieferung unterliegende
@@ -330,9 +333,9 @@ gebührend die Interessen und Verantwortlichkeiten des Vertragsstaats, dessen Fl
 diesem Übereinkommen berücksichtigt der ersuchte Staat gebührend, ob die in
 Artikel 7 Absatz 3 genannten Rechte des Verdächtigen in dem ersuchenden Staat
 wahrgenommen werden können.
-7. Hinsichtlich der Straftaten im Sinne dieses Übereinkommens werden die Bestimmungen aller zwischen den Vertragsstaaten anwendbaren Auslieferungsverträge
-und -übereinkommen im Verhältnis zwischen den Vertragsstaaten geändert, soweit
-sie mit dem vorliegenden Übereinkommen unvereinbar sind.
+7. Hinsichtlich der Straftaten im Sinne dieses Übereinkommens werden die
+Bestimmungen aller zwischen den Vertragsstaaten anwendbaren Auslieferungsverträge und -übereinkommen im Verhältnis zwischen den Vertragsstaaten geändert,
+soweit sie mit dem vorliegenden Übereinkommen unvereinbar sind.
 Art. 12
 1. Die Vertragsstaaten gewähren einander die weitestgehende Hilfe im Zusammenhang mit Verfahren, die in bezug auf die in Artikel 3 genannten Straftaten eingeleitet
 werden, einschliesslich der Hilfe bei der Beschaffung der ihnen zur Verfügung
@@ -356,8 +359,9 @@ alle durchführbaren Massnahmen treffen, um Vorbereitungen in ihren jeweiligen H
 
 b)
 
-nach ihrem innerstaatlichen Recht Informationen austauschen sowie die getroffenen Verwaltungs- und anderen Massnahmen, soweit geeignet, miteinander abstimmen, um die Begehung der in Artikel 3 genannten Straftaten zu
-verhindern.
+nach ihrem innerstaatlichen Recht Informationen austauschen sowie die
+getroffenen Verwaltungs- und anderen Massnahmen, soweit geeignet, miteinander abstimmen, um die Begehung der in Artikel 3 genannten Straftaten
+zu verhindern.
 
 2. Ist wegen der Begehung einer in Artikel 3 genannten Straftat die Fahrt eines
 Schiffes verzögert oder unterbrochen worden, so ist jeder Vertragsstaat, in dessen
@@ -385,7 +389,8 @@ die nach Artikel 13 Absatz 2 getroffenen Massnahmen;
 c)
 
 die in bezug auf den Täter oder den Verdächtigen getroffenen Massnahmen
-und insbesondere das Ergebnis eines Auslieferungsverfahrens oder eines anderen Verfahrens.
+und insbesondere das Ergebnis eines Auslieferungsverfahrens oder eines
+anderen Verfahrens.
 
 2. Der Vertragsstaat, in dem der Verdächtige strafrechtlich verfolgt wird, teilt nach
 seinem innerstaatlichen Recht den Ausgang des Verfahrens dem Generalsekretär
@@ -476,8 +481,10 @@ a)
 
 10
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation über
-i) jede neue Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
+oder ihm beigetreten sind, sowie alle Mitglieder der Organisation über
+i) jede neue Unterzeichnung oder Hinterlegung einer Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen
 Zeitpunkt,
 ii) den Zeitpunkt des Inkrafttretens dieses Übereinkommens,
 iii) die Hinterlegung jeder Kündigungsurkunde zu diesem Übereinkommen
@@ -511,13 +518,13 @@ Geschehen zu Rom am 10. März 1988.
 
 Schifffahrt
 
-Geltungsbereich am 30. Juni 2005
+Geltungsbereich am 5. November 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten*
@@ -525,14 +532,19 @@ Albanien
 Algerien*
 Äquatorialguinea
 Argentinien*
+Armenien*
 Aserbaidschan
 Australien
+Bahamas
+Bahrain
+Bangladesch
 Barbados
 Belarus
 Belgien
 Bolivien
 Bosnien und Herzegowina
 Botsuana
+Brasilien
 Brunei
 Bulgarien
 Burkina Faso
@@ -554,14 +566,6 @@ Grenada
 Griechenland
 Guinea
 Guyana
-Honduras
-Indien*
-Irland
-Island
-Italien
-Japan
-Jemen
-Jordanien
 
 23. September 2003 B
 8. Januar
@@ -574,10 +578,17 @@ Jordanien
 2004 B
 17. August
 1993
+8. September 2005 B
 26. Januar
 2004 B
 19. Februar
 1993 B
+25. Oktober
+2005
+21. Oktober
+2005 B
+9. Juni
+2005
 6. Mai
 1994 B
 4. Dezember 2002 B
@@ -588,6 +599,8 @@ Jordanien
 28. Juli
 2003
 14. September 2000 B
+25. Oktober
+2005
 4. Dezember 2003
 8. Juli
 1999
@@ -623,21 +636,6 @@ Jordanien
 2005 B
 2. Januar
 2003 B
-17. Mai
-2005 B
-15. Oktober
-1999 B
-10. September 2004 B
-28. Mai
-2002 B
-26. Januar
-1990
-24. April
-1998 B
-30. Juni
-2000 B
-2. Juli
-2004 B
 
 22. Dezember 2003
 8. April
@@ -648,10 +646,16 @@ Jordanien
 13. April
 2004
 15. November 1993
+6. September 2005
 25. April
 2004
 20. Mai
 1993
+23. Januar
+2006
+19. Januar
+2006
+7. September 2005
 4. August
 1994
 4. März
@@ -663,6 +667,8 @@ Jordanien
 26. Oktober
 2003
 13. Dezember 2000
+23. Januar
+2006
 3. März
 2004
 6. Oktober
@@ -701,21 +707,13 @@ Jordanien
 2005
 2. April
 2003
-15. August
-2005
-13. Januar
-2000
-9. Dezember 2004
-26. August
-2002
-1. März
-1992
-23. Juli
-1998
-28. September 2000
-30. September 2004
+
+5
 
 12
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.747.71
 
@@ -727,14 +725,25 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Honduras
+Indien*
+Irland
+Island
+Italien
+Jamaika
+Japan
+Jemen
+Jordanien
 Kanada
 Kap Verde
 Kasachstan
 Katar*
 Kenia
+Kiribati
 Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait
 Lettland
@@ -748,32 +757,38 @@ Malta
 Marokko
 Marshallinseln
 Mauritius
+Mazedonien
 Mexiko*
 Mikronesien
+Moldau
 Monaco
 Mosambik*
 Myanmar*
 Namibia
+Nauru
 Neuseeland
+Nicaragua
 Niederlande
 Nigeria
 Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal*
-Rumänien
-Russland*
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 
+17. Mai
+2005 B
+15. Oktober
+1999 B
+10. September 2004 B
+28. Mai
+2002 B
+26. Januar
+1990
+17. August
+2005 B
+24. April
+1998 B
+30. Juni
+2000 B
+2. Juli
+2004 B
 18. Juni
 1993
 3. Januar
@@ -782,8 +797,11 @@ St. Vincent und die Grenadinen
 18. September 2003 B
 21. Januar
 2002 B
+17. November 2005 B
 14. Mai
 2003 B
+18. August
+2005 B
 20. November 2001 B
 30. Juni
 2003 B
@@ -804,10 +822,14 @@ St. Vincent und die Grenadinen
 29. November 1994 B
 3. August
 2004 B
+7. August
+2007 B
 13. Mai
 1994 B
 10. Februar
 2003 B
+11. Oktober
+2005 B
 25. Januar
 2002 B
 8. Januar
@@ -815,40 +837,33 @@ St. Vincent und die Grenadinen
 19. September 2003 B
 20. Juli
 2004 B
+11. August
+2005 B
 10. Juni
 1999
+4. Juli
+2007 B
 5. März
 1992
 24. Februar
 2004
 18. April
 1991
-24. September 1990 B
-28. Dezember 1989
-20. September 2000 B
-4. Dezember 2001 B
-3. Juli
-2002 B
-12. November 2004 B
-19. Juli
-2001 B
-6. Januar
-2004
-25. Juni
-1991
-5. Januar
-1996 B
-2. Juni
-1993 B
-4. Mai
-2001
-17. Januar
-2002 B
-20. Mai
-2004 B
-9. Oktober
-2001 B
 
+15. August
+2005
+13. Januar
+2000
+9. Dezember 2004
+26. August
+2002
+1. März
+1992
+15. November 2005
+23. Juli
+1998
+28. September 2000
+30. September 2004
 16. September 1993
 3. April
 2003
@@ -857,8 +872,11 @@ St. Vincent und die Grenadinen
 17. Dezember 2003
 21. April
 2002
+16. Februar
+2006
 12. August
 2003
+16. November 2005
 18. Februar
 2002
 28. September 2003
@@ -882,10 +900,13 @@ St. Vincent und die Grenadinen
 27. Februar
 1995
 1. November 2004
+5. November 2007
 11. August
 1994
 11. Mai
 2003
+9. Januar
+2006
 25. April
 2002
 8. April
@@ -893,13 +914,152 @@ St. Vincent und die Grenadinen
 18. Dezember 2003
 18. Oktober
 2004
+9. November 2005
 8. September 1999
+2. Oktober
+2007
 3. Juni
 1992
 24. Mai
 2004
 1. März
 1992
+13
+
+0.747.71
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal*
+Rumänien
+Russland*
+Samoa
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien*
+Türkei*
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+
+24. September 1990 B
+28. Dezember 1989
+20. September 2000 B
+4. Dezember 2001 B
+3. Juli
+2002 B
+12. November 2004 B
+19. Juli
+2001 B
+6. Januar
+2004
+25. Juni
+1991
+5. Januar
+1996 B
+2. Juni
+1993 B
+4. Mai
+2001
+18. Mai
+2004 B
+13. September 1990
+12. März
+1993
+9. August
+2004 B
+10. Mai
+2004 B
+24. Januar
+1989
+3. Februar
+2004 B
+8. Dezember 2000 B
+18. Juli
+2003 B
+7. Juli
+1989
+4. September 2000 B
+17. Januar
+2002 B
+20. Mai
+2004 B
+9. Oktober
+2001 B
+8. Juli
+2005 B
+22. Mai
+2000 B
+17. April
+2003
+24. März
+2003 B
+12. August
+2005
+11. Mai
+2005 B
+10. März
+2003 B
+6. Dezember 2002 B
+27. Juli
+1989 B
+10. Dezember 2004 B
+6. März
+1998 B
+6. März
+1998
+8. Juni
+1999 B
+2. Dezember 2005 B
+11. November 2003 B
+21. April
+1994
+9. November 1989
+10. August
+2001 B
+25. September 2000 B
+
 1. März
 1992
 1. März
@@ -923,117 +1083,6 @@ St. Vincent und die Grenadinen
 1993
 2. August
 2001
-17. April
-2002
-18. August
-2004
-7. Januar
-2002
-13
-
-0.747.71
-
-Schifffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Samoa
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Sudan
-Swasiland
-Syrien
-Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien*
-Turkmenistan
-Türkei*
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Vereinigte Staaten
-Vereinigtes Königreich
-Insel Man
-Vietnam*
-Zypern
-
-18. Mai
-2004 B
-13. September 1990
-12. März
-1993
-9. August
-2004 B
-10. Mai
-2004 B
-24. Januar
-1989
-3. Februar
-2004 B
-8. Dezember 2000 B
-18. Juli
-2003 B
-7. Juli
-1989
-4. September 2000 B
-22. Mai
-2000 B
-17. April
-2003
-24. März
-2003 B
-11. Mai
-2005 B
-10. März
-2003 B
-6. Dezember 2002 B
-27. Juli
-1989 B
-10. Dezember 2004 B
-6. März
-1998 B
-8. Juni
-1999 B
-6. März
-1998
-11. November 2003 B
-21. April
-1994
-9. November 1989
-10. August
-2001 B
-25. September 2000 B
-18. Februar
-1999 B
-6. Dezember 1994
-3. Mai
-1991
-8. Februar
-1999
-12. Juli
-2002 B
-2. Februar
-2000 B
-
 16. August
 2004
 1. März
@@ -1054,12 +1103,21 @@ Zypern
 1. März
 1992
 3. Dezember 2000
+17. April
+2002
+18. August
+2004
+7. Januar
+2002
+6. Oktober
+2005
 20. August
 2000
 16. Juli
 2003
 22. Juni
 2003
+10. November 2005
 9. August
 2005
 8. Juni
@@ -1072,9 +1130,11 @@ Zypern
 2005
 4. Juni
 1998
-6. September 1999
 4. Juni
 1998
+6. September 1999
+2. März
+2006
 9. Februar
 2004
 20. Juli
@@ -1083,8 +1143,45 @@ Zypern
 1992
 8. November 2001
 24. Dezember 2000
+
+14
+
+0.747.71
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vanuatu
+Vereinigte Arabische Emirate*
+Vereinigte Staaten
+Vereinigtes Königreich*
+Insel Man
+Vietnam*
+Zypern
+
+18. Februar
+1999 B
+15. September 2005 B
+6. Dezember 1994
+3. Mai
+1991
+8. Februar
+1999
+12. Juli
+2002 B
+2. Februar
+2000 B
+
 19. Mai
 1999
+14. Dezember 2005
 6. März
 1995
 1. März
@@ -1098,11 +1195,16 @@ Zypern
 
 *
 
-14
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(IMO): http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+(OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+
+15
+
+0.747.71
+
+16
+
+Schifffahrt
