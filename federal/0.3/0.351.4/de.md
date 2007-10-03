@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Internationales Übereinkommen vom 17. Dezember 1979 gegen Geiselnahme"
 lang: "de"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-de-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Ratifikationsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 13. März 2007)
+(Stand am 2. November 2007)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -356,7 +356,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 
 Geiselnahme
 
-Geltungsbereich am 13. März 20076
+Geltungsbereich am 2. November 20076
 Vertragsstaaten
 
 Ratifikation
@@ -403,8 +403,8 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica*
+Dominikanische Republik
 Dschibuti
-Ecuador
 
 24. September 2003 B
 2. Oktober
@@ -468,10 +468,10 @@ Ecuador
 1987 B
 15. Dezember 1980
 9. September 1986 B
+3. Oktober
+2007
 1. Juni
 2004 B
-2. Mai
-1988 B
 
 24. Oktober
 2003
@@ -541,10 +541,9 @@ Ecuador
 1983
 9. Oktober
 1986
+2. November 2007
 1. Juli
 2004
-1. Juni
-1988
 
 6
 
@@ -566,6 +565,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Ecuador
 El Salvador*
 Estland
 Finnland
@@ -577,13 +577,14 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guyana
 Haiti
 Honduras
 Indien*
 Iran*
 Irland
 Island
-Italien*
+Italien* **
 Jamaika
 Japan
 Jemen
@@ -608,9 +609,9 @@ Lesotho
 Lettland
 Libanon*
 Liberia
-Libyen
-Liechtenstein*
 
+2. Mai
+1988 B
 12. Februar
 1981
 8. März
@@ -630,6 +631,7 @@ Liechtenstein*
 11. März
 1983
 22. Dezember 2004 B
+12. September 2007 B
 17. Mai
 1989
 1. Juni
@@ -679,9 +681,9 @@ Liechtenstein*
 4. Dezember 1997 B
 5. März
 2003
-25. September 2000 B
-28. November 1994 B
 
+1. Juni
+1988
 3. Juni
 1983
 7. April
@@ -703,6 +705,8 @@ Liechtenstein*
 1983
 21. Januar
 2005
+12. Oktober
+2007
 16. Juni
 1989
 3. Juni
@@ -758,9 +762,6 @@ Liechtenstein*
 1998
 4. April
 2003
-25. Oktober
-2000
-28. Dezember 1994
 
 10
 
@@ -777,12 +778,16 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Libyen
+Liechtenstein*
 Litauen
 Luxemburg
 Madagaskar
 Malawi*
+Malaysia*
 Mali
 Malta
+Marokko
 Marshallinseln
 Mauretanien
 Mauritius
@@ -817,11 +822,9 @@ Peru
 Philippinen
 Polen
 Portugal
-Ruanda
-Rumänien
-Russland*
-Saudi-Arabien*
 
+25. September 2000 B
+28. November 1994 B
 2. Februar
 2001 B
 29. April
@@ -829,9 +832,13 @@ Saudi-Arabien*
 24. September 2003 B
 17. März
 1986 B
+29. Mai
+2007 B
 8. Februar
 1990 B
 11. Dezember 2001 B
+9. Mai
+2007 B
 27. Januar
 2003 B
 13. März
@@ -889,15 +896,10 @@ Saudi-Arabien*
 2000 B
 6. Juli
 1984
-13. Mai
-2002 B
-17. Mai
-1990 B
-11. Juni
-1987 B
-8. Januar
-1991 B
 
+25. Oktober
+2000
+28. Dezember 1994
 4. März
 2001
 29. Mai
@@ -906,9 +908,13 @@ Saudi-Arabien*
 2003
 16. April
 1986
+28. Juni
+2007
 10. März
 1990
 11. Dezember 2001
+8. Juni
+2007
 26. Februar
 2003
 12. April
@@ -967,14 +973,6 @@ Saudi-Arabien*
 2000
 5. August
 1984
-12. Juni
-2002
-16. Juni
-1990
-11. Juli
-1987
-7. Februar
-1991
 11
 
 0.351.4
@@ -990,6 +988,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Saudi-Arabien*
 Schweden
 Schweiz*
 Senegal
@@ -1009,6 +1011,7 @@ Swasiland
 São Tomé und Príncipe
 Tadschikistan
 Tansania
+Thailand*
 Togo
 Tonga
 Trinidad und Tobago
@@ -1026,6 +1029,14 @@ Venezuela*
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 
+13. Mai
+2002 B
+17. Mai
+1990 B
+11. Juni
+1987 B
+8. Januar
+1991 B
 15. Januar
 1981
 5. März
@@ -1058,6 +1069,8 @@ Vereinigte Staaten
 2002 B
 22. Januar
 2003 B
+2. Oktober
+2007 B
 25. Juli
 1986
 9. Dezember 2002 B
@@ -1084,6 +1097,14 @@ Vereinigte Staaten
 24. September 2003 B
 7. Dezember 1984
 
+12. Juni
+2002
+16. Juni
+1990
+11. Juli
+1987
+7. Februar
+1991
 3. Juni
 1983
 4. April
@@ -1120,6 +1141,7 @@ Vereinigte Staaten
 2002
 21. Februar
 2003
+1. November 2007
 24. August
 1986
 8. Januar
@@ -1169,6 +1191,7 @@ Vereinigtes Königreich
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
+Zentralafrikanische Republik
 Zypern
 
 22. Dezember 1982
@@ -1178,25 +1201,31 @@ Zypern
 1983
 
 22. Dezember 1982
+9. Juli
+2007 B
 13. September 1991 B
 
 3. Juni
+8. August
 13. Oktober
 
 1983
+2007
 1991
 
 *
+**
 
 a
 
 b
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 3. Juni 1983 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das

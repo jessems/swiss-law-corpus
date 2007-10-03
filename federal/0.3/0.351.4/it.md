@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convenzione internazionale del 17 dicembre 1979 contro la presa d'ostaggi"
 lang: "it"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-it-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento di ratificazione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 13 marzo 2007)
+(Stato 2 novembre 2007)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -373,7 +373,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 18 dicembre
 
 Presa d’ostaggi
 
-Campo d’applicazione il 13 marzo 20079
+Campo d’applicazione il 2 novembre 20079
 Stati partecipanti
 
 Ratifica
@@ -389,7 +389,7 @@ Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
-Austria
+Australia
 Austria
 Azerbaigian
 Bahamas
@@ -413,6 +413,7 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cile*
 Cina*
@@ -427,7 +428,7 @@ Macaob
 8 gennaio
 18 settembre
 16 marzo
-22 agosto
+21 maggio
 22 agosto
 29 febbraio
 4 giugno
@@ -451,6 +452,7 @@ Macaob
 4 dicembre
 10 settembre
 22 febbraio
+9 luglio
 1° novembre
 12 novembre
 26 gennaio
@@ -469,7 +471,7 @@ Entrata in vigore
 1991 A
 1991 A
 2004 A
-1986
+1990
 1986
 2000 A
 1981 A
@@ -493,6 +495,7 @@ Entrata in vigore
 1985
 2002 A
 1993 S
+2007 A
 2006 A
 1981
 1993 A
@@ -507,7 +510,7 @@ Entrata in vigore
 7 febbraio
 18 ottobre
 15 aprile
-21 settembre
+20 giugno
 21 settembre
 30 marzo
 3 giugno
@@ -531,6 +534,7 @@ Entrata in vigore
 3 gennaio
 10 ottobre
 1° gennaio
+8 agosto
 1° dicembre
 3 giugno
 25 febbraio
@@ -545,7 +549,7 @@ Entrata in vigore
 1991
 1991
 2004
-1986
+1990
 1986
 2000
 1983
@@ -569,13 +573,14 @@ Entrata in vigore
 1986
 2002
 1993
+2007
 2006
 1983
 1993
 1997
 1999
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 9
@@ -602,6 +607,7 @@ Croazia
 Cuba*
 Danimarca
 Dominica*
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador*
@@ -624,6 +630,7 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guyana
 Haiti
 Honduras
 India*
@@ -631,7 +638,7 @@ Iran*
 Irlanda
 Islanda
 Isole Marshall
-Italia
+Italia* **
 Kazakstan
 
 13 settembre
@@ -645,6 +652,7 @@ Kazakstan
 15 novembre
 11 agosto
 9 settembre
+3 ottobre
 2 maggio
 2 ottobre
 12 febbraio
@@ -667,6 +675,7 @@ Kazakstan
 11 marzo
 22 dicembre
 7 febbraio
+12 settembre
 17 maggio
 1° giugno
 7 settembre
@@ -692,6 +701,7 @@ Entrata in vigore
 2001 A
 1987 A
 1986 A
+2007
 1988 A
 1981
 1981
@@ -714,6 +724,7 @@ Entrata in vigore
 1983
 2004 A
 2003 A
+2007 A
 1989
 1981
 1994 A
@@ -735,6 +746,7 @@ Entrata in vigore
 15 dicembre
 10 settembre
 9 ottobre
+2 novembre
 1° giugno
 3 giugno
 3 giugno
@@ -757,6 +769,7 @@ Entrata in vigore
 3 giugno
 21 gennaio
 9 marzo
+12 ottobre
 16 giugno
 3 giugno
 7 ottobre
@@ -778,6 +791,7 @@ Entrata in vigore
 2001
 1987
 1986
+2007
 1988
 1983
 1983
@@ -800,6 +814,7 @@ Entrata in vigore
 1983
 2005
 2003
+2007
 1989
 1983
 1994
@@ -827,7 +842,7 @@ Kiribati
 Kuwait*
 Laos*
 Lesotho
-Lettonia
+Lettonia**
 Libano*
 Liberia
 Libia
@@ -837,8 +852,10 @@ Lussemburgo
 Macedonia
 Madagascar
 Malawi*
+Malaysia*
 Mali
 Malta
+Marocco
 Mauritania
 Maurizio
 Messico*
@@ -880,8 +897,10 @@ Palau
 12 marzo
 24 settembre
 17 marzo
+29 maggio
 8 febbraio
 11 dicembre
+9 maggio
 13 marzo
 17 ottobre
 28 aprile
@@ -925,8 +944,10 @@ Entrata in vigore
 1998 S
 2003 A
 1986 A
+2007 A
 1990 A
 2001 A
+2007 A
 1998 A
 1980
 1987 A
@@ -979,9 +1000,13 @@ Entrata in vigore
 2003
 16 aprile
 1986
+28 giugno
+2007
 10 marzo
 1990
 11 dicembre 2001
+8 giugno
+2007
 12 aprile
 1998
 3 giugno
@@ -1022,7 +1047,6 @@ Entrata in vigore
 8 ottobre
 2000
 14 dicembre 2001
-
 11
 
 0.351.4
@@ -1056,7 +1080,7 @@ Romania
 17 maggio
 Ruanda
 13 maggio
-Russia*
+Russia
 11 giugno
 Saint Kitts e Nevis
 17 gennaio
@@ -1098,6 +1122,8 @@ Tagikistan
 6 maggio
 Tanzania
 22 gennaio
+Thailandia*
+2 ottobre
 Togo
 25 luglio
 Tonga
@@ -1106,8 +1132,8 @@ Trinidad e Tobago
 1° aprile
 Tunisia*
 18 giugno
-15 agosto
 Turchia*
+15 agosto
 Turkmenistan
 25 giugno
 Ucraina*
@@ -1120,7 +1146,6 @@ Uruguay
 4 marzo
 Uzbekistan
 19 gennaio
-
 12
 
 Entrata in vigore
@@ -1173,6 +1198,7 @@ Entrata in vigore
 2003 A
 2002 A
 2003 A
+2007 A
 1986
 2002 A
 1981 A
@@ -1209,6 +1235,7 @@ Entrata in vigore
 4 maggio
 5 giugno
 21 febbraio
+1° novembre
 24 agosto
 8 gennaio
 3 giugno
@@ -1245,6 +1272,7 @@ Entrata in vigore
 2003
 2002
 2003
+2007
 1986
 2003
 1983
@@ -1274,12 +1302,6 @@ Yemen
 13 dicembre
 14 luglio
 
-*
-
-a
-
-b
-
 Entrata in vigore
 
 1988 A
@@ -1291,21 +1313,28 @@ Entrata in vigore
 1989
 2000
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
-Dal 3 giu. 1983 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
+a
+Dal 3 giu. 1983 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+b
 Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 3 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
 dic. 1999.
+c
+Questo Stato ha formulato un’obiezione riguardo a una dichiarazione interpretativa di un
+altro Stato partecipante.
+d
+Questo Stato ha ritirato tutte le proprie riserve e dichiarazioni (RU 1989 130).
 
 Dichiarazione
 Svizzera10
