@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20060517-de-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20071004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20071004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 22. August 2006)
+(Stand am 9. Januar 2008)
 
 Art. 1
 
@@ -122,7 +122,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 17. Mai 20064
+Geltungsbereich am 9. Januar 20084
 Vertragsstaaten
 
 Ratifikation
@@ -132,7 +132,10 @@ Inkrafttreten
 
 Afghanistan
 Ägypten
+Albanien
+Algerien
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
 Aserbaidschan
 Australien
@@ -140,6 +143,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien
 Bhutan
 Bolivien
@@ -155,25 +159,30 @@ Dänemarka
 Deutschland
 Dominica
 Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)
+Fidschi
 Finnland
 Frankreich
 Gabun
 Georgien
-Ghana
-Grenada
-Griechenland
 
 17. Juni
 2004 B
 20. Juli
 2000
+25. Mai
+2006 B
+6. August
+2007
 10. Februar
 2000
+11. Juli
+2007 B
 15. Februar
 2001
 28. September 2000
@@ -186,6 +195,8 @@ Griechenland
 27. Juli
 2001
 10. Dezember 2002 B
+13. März
+2007
 11. August
 2004
 23. August
@@ -198,8 +209,7 @@ Griechenland
 2004
 24. November 1999
 11. November 2002
-18. Oktober
-2001
+18. Oktober 2001
 17. Juni
 1998
 22. Dezember 2003 B
@@ -211,58 +221,85 @@ Griechenland
 2006 B
 30. Juli
 1999 B
+16. Februar
+2007 B
 8. Dezember 2000 B
 5. Juli
 2005 B
 11. April
 2003 B
 
-15. September 2004
+15. September
 18. Oktober
-2000
+23. August
+4. November
 10. Mai
-2000
+9. Oktober
 16. Mai
-2001
-27. Dezember 2000
-10. November 1999
+27. Dezember
+10. November
 14. Juni
-2005
 11. Juni
-2001
 25. Oktober
-2001
 10. März
-2003
-9. November 2004
-21. November 2004
-10. November 1999
-9. November 2003
-28. September 2004
+11. Juni
+9. November
+21. November
+10. November
+9. November
+28. September
 22. Februar
-2000
 9. Februar
-2003
 16. Januar
-2002
-10. November 1999
+10. November
 23. März
-2004
 1. März
-2006
-23. Dezember 2003
-10. November 1999
+23. Dezember
+10. November
 5. Juni
-2006
-10. November 1999
+10. November
+17. Mai
 8. März
-2001
 3. Oktober
-2005
 10. Juli
+
+2004
+2000
+2006
+2007
+2000
+2007
+2001
+2000
+1999
+2005
+2001
+2001
+2003
+2007
+2004
+2004
+1999
+2003
+2004
+2000
+2003
+2002
+1999
+2004
+2006
+2003
+1999
+2006
+1999
+2007
+2001
+2005
 2003
 
 17. November 2000
+19. Februar
+2007 B
 18. Juni
 2001
 25. Juli
@@ -270,33 +307,27 @@ Griechenland
 4. Dezember 2000 B
 12. Juli
 2000 B
-8. August
-2005 B
-20. Mai
-1999 B
-27. Januar
-2006
 
 15. Februar
-2001
-16. September 2001
+20. Mai
+16. September
 23. Oktober
-2003
 4. März
-2001
 10. Oktober
+
+2001
+2007
+2001
+2003
+2001
 2000
-6. November 2005
-10. November 1999
-27. April
-2006
 
 4
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
@@ -309,10 +340,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ghana
+Grenada
+Griechenland
 Guatemala
 Guinea-Bissau
 Guyana
 Haiti
+Honduras
 Indien
 Indonesien
 Iran
@@ -324,6 +359,7 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kanada
 Kap Verde
 Kenia
@@ -338,6 +374,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Laos
 Lettland
 Libanon
 Liberia
@@ -348,13 +385,13 @@ Madagaskar
 Malaysia
 Malediven
 Mali
-Malta
-Marshallinseln
-Mauretanien
-Mauritius
-Mazedonien
-Mikronesien
 
+8. August
+2005 B
+20. Mai
+1999 B
+27. Januar
+2006
 21. Januar
 2002 B
 12. November 2002 B
@@ -362,12 +399,15 @@ Mikronesien
 1999
 29. März
 2000 B
+14. September 2007 B
 3. März
 2003 B
 26. Januar
 2006
-17. Oktober 2001
-6. Oktober 2005
+17. Oktober
+2001
+6. Oktober
+2005
 8. Februar
 2000
 28. Mai
@@ -381,6 +421,8 @@ Mikronesien
 2001 B
 3. Februar
 1999
+31. Januar
+2007 B
 27. März
 1998
 31. Juli
@@ -394,7 +436,8 @@ Mikronesien
 16. Juni
 2003 B
 2. Dezember 2002 B
-19. Oktober 2001 B
+19. Oktober
+2001 B
 23. März
 2005 B
 13. Dezember 2001 B
@@ -404,6 +447,8 @@ Mikronesien
 12. September 2005
 13. Juni
 2003 B
+28. Juni
+2006 B
 14. Juni
 2002
 31. Juli
@@ -416,21 +461,16 @@ Mikronesien
 1999
 16. Januar
 2002 B
-26. Oktober 2001
+26. Oktober
+2001
 27. September 2001
 7. März
 2003
-22. Dezember 2003
-27. Januar
-2003 B
-22. Juli
-2005
-24. März
-2003
-31. August
-1999 B
-27. November 2001 B
 
+6. November 2005
+10. November 1999
+27. April
+2006
 21. April
 2002
 10. Februar
@@ -438,6 +478,7 @@ Mikronesien
 10. November 1999
 27. Juni
 2000
+13. Dezember 2007
 1. Juni
 2003
 26. April
@@ -457,6 +498,8 @@ Mikronesien
 22. Juli
 2001
 10. November 1999
+1. Mai
+2007
 10. November 1999
 29. Oktober
 2001
@@ -478,6 +521,7 @@ Mikronesien
 7. Dezember 2000
 11. Dezember 2005
 11. September 2003
+26. September 2006
 12. September 2002
 29. Oktober
 2000
@@ -495,17 +539,6 @@ Mikronesien
 26. Dezember 2001
 5. Juni
 2003
-21. März
-2004
-27. April
-2003
-20. Oktober
-2005
-22. Juni
-2003
-29. November 1999
-25. Februar
-2002
 5
 
 0.814.021.3
@@ -519,9 +552,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malta
+Marshallinseln
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
+Namibia
 Nauru
 Neuseeland
 Tokelau
@@ -536,12 +578,14 @@ Pakistan
 Palau
 Panama
 Paraguay
+Philippinen
 Polen
 Portugal
 Ruanda
 Rumänien
 Russland
 Salomoninseln
+Sambia
 Samoa
 São Tomé und Príncipe
 Schweden
@@ -553,22 +597,29 @@ Sierra Leone
 Singapur
 Slowakei
 Slowenien
-Somalia
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-Südafrika
-Sudan
-Suriname
-Swasiland
 
+22. Dezember 2003
+27. Januar
+2003 B
+22. Juli
+2005
+24. März
+2003
+31. August
+1999 B
+28. Juli
+2006
+27. November 2001 B
 24. Mai
 2005 B
 26. Juli
 2001
 28. März
 2002
+23. Oktober
+2006 N
+1. Oktober
+2007
 10. September 2004 B
 3. Juni
 1999
@@ -576,7 +627,8 @@ Swasiland
 1999
 21. Februar
 2000
-8. Oktober 1999
+8. Oktober
+1999
 27. September 2001
 22. Dezember 2003 B
 30. Dezember 1998
@@ -591,8 +643,11 @@ Swasiland
 1999
 27. April
 2001
+23. Mai
+2006
 6. Dezember 1999
-3. Oktober 2003
+3. Oktober
+2003
 7. Januar
 2004 B
 21. Mai
@@ -600,6 +655,8 @@ Swasiland
 14. Dezember 2005
 17. August
 1999 B
+11. Oktober
+2007 B
 4. Oktober
 2001
 19. November 2001 B
@@ -618,29 +675,29 @@ Swasiland
 22. September 2000 B
 3. November 1999
 15. November 1999
-1. August
-2001 B
-11. Mai
-1999
-20. August
-1999 B
-25. Februar
-1999
-24. August
-1999 B
-11. November 2004 B
-18. Mai
-2004 B
-29. März
-2006 B
-16. Dezember 2005 B
 
+21. März
+2004
+27. April
+2003
+20. Oktober
+2005
+22. Juni
+2003
+29. November 1999
+26. Oktober
+2006
+25. Februar
+2002
 22. August
 2005
 24. Oktober
 2001
 26. Juni
 2002
+3. Juni
+2006
+30. Dezember 2007
 9. Dezember 2004
 10. November 1999
 10. November 1999
@@ -661,6 +718,8 @@ Swasiland
 10. November 1999
 26. Juli
 2001
+21. August
+2006
 5. März
 2000
 1. Januar
@@ -672,6 +731,8 @@ Swasiland
 14. März
 2006
 15. November 1999
+9. Januar
+2008
 2. Januar
 2002
 17. Februar
@@ -688,20 +749,6 @@ Swasiland
 2000
 13. Februar
 2000
-30. Oktober
-2001
-10. November 1999
-18. November 1999
-10. November 1999
-22. November 1999
-9. Februar
-2005
-16. August
-2004
-27. Juni
-2006
-16. März
-2006
 
 6
 
@@ -716,6 +763,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+Südafrika
+Sudan
+Suriname
+Swasiland
 Syrien
 Tansania
 Thailand
@@ -728,8 +784,10 @@ Tunesien
 Türkei
 Tuvalu
 Uganda
+Ukraine
 Ungarn
 Uruguay
+Usbekistan
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -737,6 +795,22 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+1. August
+2001 B
+11. Mai
+1999
+20. August
+1999 B
+25. Februar
+1999
+24. August
+1999 B
+11. November 2004 B
+18. Mai
+2004 B
+29. März
+2006 B
+16. Dezember 2005 B
 30. November 1999 B
 6. Dezember 2002
 23. Juni
@@ -755,10 +829,14 @@ Zypern
 31. August
 2000
 23. November 1999 B
+4. Mai
+2007
 26. Juli
 1999
 16. Februar
 2000 B
+31. Oktober
+2006
 13. Mai
 2002
 16. Februar
@@ -771,6 +849,20 @@ Zypern
 2. Juni
 2003
 
+30. Oktober
+2001
+10. November 1999
+18. November 1999
+10. November 1999
+22. November 1999
+9. Februar
+2005
+16. August
+2004
+27. Juni
+2006
+16. März
+2006
 28. Februar
 2000
 6. März
@@ -792,9 +884,13 @@ Zypern
 29. November 2000
 21. Februar
 2000
+2. August
+2007
 10. November 1999
 16. Mai
 2000
+29. Januar
+2007
 11. August
 2002
 17. Mai
