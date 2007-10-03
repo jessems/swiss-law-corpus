@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20060517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20060517-fr-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20071004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 22 août 2006)
+(Etat le 9 janvier 2008)
 
 Art. 1
 
@@ -128,7 +128,7 @@ ratification, d’acceptation ou d’approbation.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 17 mai 20063
+Champ d’application le 9 janvier 20083
 Etats parties
 
 Ratification
@@ -136,6 +136,8 @@ Adhésion (A)
 
 Afghanistan
 Afrique du Sud
+Albanie
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Argentine
@@ -146,6 +148,7 @@ Bahamas
 Bahreïn
 Bangladesh
 Barbade
+Bélarus
 Belgique
 Bhoutan
 Bolivie
@@ -154,6 +157,7 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Canada
 Cap-Vert
 Chili
@@ -170,13 +174,11 @@ Costa Rica
 Croatie
 Cuba
 Danemarka
-Djibouti
-Dominique
-Egypte
-El Salvador
 
 17 juin
 11 novembre
+25 mai
+6 août
 5 janvier
 10 février
 15 février
@@ -187,6 +189,7 @@ El Salvador
 13 mars
 27 juillet
 10 décembre
+13 mars
 11 août
 23 août
 12 avril
@@ -195,6 +198,7 @@ El Salvador
 24 novembre
 11 novembre
 18 octobre
+31 janvier
 27 mars
 31 juillet
 17 juin
@@ -203,6 +207,8 @@ El Salvador
 
 2004 A
 2004 A
+2006 A
+2007
 1999
 2000
 2001
@@ -213,6 +219,7 @@ El Salvador
 2001
 2001
 2002 A
+2007
 2004
 2004 A
 1999 A
@@ -221,6 +228,7 @@ El Salvador
 1999
 2002
 2001
+2007 A
 1998
 2001 A
 1998
@@ -229,6 +237,8 @@ El Salvador
 
 15 septembre
 9 février
+23 août
+4 novembre
 10 novembre
 10 mai
 16 mai
@@ -239,6 +249,7 @@ El Salvador
 11 juin
 25 octobre
 10 mars
+11 juin
 9 novembre
 21 novembre
 10 novembre
@@ -247,6 +258,7 @@ El Salvador
 22 février
 9 février
 16 janvier
+1er mai
 10 novembre
 29 octobre
 10 novembre
@@ -255,6 +267,8 @@ El Salvador
 
 2004
 2005
+2006
+2007
 1999
 2000
 2001
@@ -265,6 +279,7 @@ El Salvador
 2001
 2001
 2003
+2007
 2004
 2004
 1999
@@ -273,6 +288,7 @@ El Salvador
 2000
 2003
 2002
+2007
 1999
 2001
 1999
@@ -289,10 +305,6 @@ El Salvador
 8 septembre
 12 septembre
 24 septembre
-30 juillet
-7 mars
-20 juillet
-8 décembre
 
 2000
 2002 A
@@ -304,10 +316,6 @@ El Salvador
 2000
 2005
 2003
-1999 A
-2006 A
-2000
-2000 A
 
 15 février
 2 mars
@@ -319,10 +327,6 @@ El Salvador
 7 décembre
 11 décembre
 23 décembre
-10 novembre
-5 juin
-18 octobre
-8 mars
 
 2001
 2003
@@ -334,10 +338,6 @@ El Salvador
 2000
 2005
 2003
-1999
-2006
-2000
-2001
 
 3
 
@@ -346,7 +346,7 @@ El Salvador
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.814.021.3
 
@@ -357,11 +357,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Djibouti
+Dominique
+Egypte
+El Salvador
 Emirats arabes unis
+Equateur
 Erythrée
 Espagne
 Estonie
 Etats-Unis
+Fidji
 Finlande
 France
 Gabon
@@ -371,8 +377,10 @@ Grèce
 Grenade
 Guatemala
 Guinée-Bissau
+Guinée équatoriale
 Guyana
 Haïti
+Honduras
 Hongrie
 Iles Cook
 Iles Marshall
@@ -391,22 +399,20 @@ Kenya
 Kirghizistan
 Kiribati
 Koweït
+Laos
 Lettonie
-Liban
-Libéria
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Maldives
 
+30 juillet
+7 mars
+20 juillet
+8 décembre
+16 février
 16 février
 5 juillet
 11 mai
 11 avril
 1er octobre
+19 février
 18 juin
 25 juillet
 4 décembre
@@ -416,8 +422,10 @@ Maldives
 20 mai
 21 janvier
 12 novembre
+11 juillet
 23 juillet
 29 mars
+14 septembre
 26 juillet
 22 décembre
 27 janvier
@@ -436,24 +444,22 @@ Maldives
 13 mai
 9 août
 13 juin
+28 juin
 14 juin
-31 juillet
-30 novembre
-23 décembre
-17 mars
-8 février
-31 août
-16 janvier
-26 octobre
-27 septembre
 
 Entrée en vigueur
 
+1999 A
+2006 A
+2000
+2000 A
 2005 A
+2007 A
 2005 A
 1999
 2003 A
 2003
+2007 A
 2001
 2003
 2000 A
@@ -463,8 +469,10 @@ Entrée en vigueur
 1999 A
 2002 A
 2002 A
+2007 A
 1999
 2000 A
+2007 A
 1999
 2003 A
 2003 A
@@ -483,22 +491,20 @@ Entrée en vigueur
 2003
 2004 A
 2003 A
+2006 A
 2002
-2000 A
-2004 A
-2003
-2004
-1999
-1999 A
-2002 A
-2001
-2001
 
+10 novembre
+5 juin
+18 octobre
+8 mars
+17 mai
 17 mai
 3 octobre
 10 novembre
 10 juillet
 30 décembre
+20 mai
 16 septembre
 23 octobre
 4 mars
@@ -508,8 +514,10 @@ Entrée en vigueur
 10 novembre
 21 avril
 10 février
+9 octobre
 10 novembre
 27 juin
+13 décembre
 10 novembre
 23 mars
 27 avril
@@ -528,22 +536,20 @@ Entrée en vigueur
 11 août
 7 novembre
 11 septembre
+26 septembre
 12 septembre
-29 octobre
-28 février
-22 mars
-15 juin
-10 novembre
-29 novembre
-16 avril
-24 janvier
-26 décembre
 
+1999
+2006
+2000
+2001
 2005
+2007
 2005
 1999
 2003
 2003
+2007
 2001
 2003
 2001
@@ -553,8 +559,10 @@ Entrée en vigueur
 1999
 2002
 2003
+2007
 1999
 2000
+2007
 1999
 2004
 2003
@@ -573,16 +581,8 @@ Entrée en vigueur
 2003
 2004
 2003
+2006
 2002
-2000
-2005
-2004
-2004
-1999
-1999
-2002
-2002
-2001
 5
 
 0.814.021.3
@@ -594,14 +594,26 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Liban
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Maldives
 Mali
 Malte
 Maurice
 Mauritanie
+Mexique
 Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
+Namibie
 Nauru
 Niger
 Nigéria
@@ -611,11 +623,13 @@ Nouvelle-Zélande
 Tokelau
 Oman
 Ouganda
+Ouzbékistan
 Pakistan
 Palaos
 Panama
 Paraguay
 Pays-Bas
+Philippines
 Pologne
 Portugal
 République tchèque
@@ -625,6 +639,204 @@ Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
+
+31 juillet
+30 novembre
+23 décembre
+17 mars
+8 février
+31 août
+16 janvier
+26 octobre
+27 septembre
+7 mars
+22 décembre
+24 mars
+22 juillet
+28 juillet
+27 novembre
+24 mai
+26 juillet
+28 mars
+23 octobre
+1er octobre
+10 septembre
+8 octobre
+27 septembre
+22 décembre
+30 décembre
+3 juin
+3 juin
+19 janvier
+23 novembre
+31 octobre
+2 septembre
+29 mai
+5 mars
+27 avril
+21 février
+23 mai
+6 décembre
+3 octobre
+5 novembre
+21 mai
+12 octobre
+14 décembre
+7 janvier
+24 août
+25 février
+
+6
+
+Entrée en vigueur
+
+2000 A
+2004 A
+2003
+2004
+1999
+1999 A
+2002 A
+2001
+2001
+2003
+2003
+2003
+2005
+2006
+2001 A
+2005 A
+2001
+2002
+2006 S
+2007
+2004 A
+1999
+2001
+2003 A
+1998
+1999
+1999
+2005
+1999 A
+2006
+2005
+2001 A
+1999
+2001
+2000
+2006
+1999
+2003
+1999
+2001
+2001
+2005
+2004 A
+1999 A
+1999
+
+29 octobre
+28 février
+22 mars
+15 juin
+10 novembre
+29 novembre
+16 avril
+24 janvier
+26 décembre
+5 juin
+21 mars
+22 juin
+20 octobre
+26 octobre
+25 février
+22 août
+24 octobre
+26 juin
+3 juin
+30 décembre
+9 décembre
+6 janvier
+26 décembre
+21 mars
+10 novembre
+10 novembre
+10 novembre
+19 avril
+21 février
+29 janvier
+1er décembre
+27 août
+10 novembre
+26 juillet
+21 mai
+21 août
+5 mars
+1er janvier
+3 février
+19 août
+10 janvier
+14 mars
+6 avril
+22 novembre
+10 novembre
+
+2000
+2005
+2004
+2004
+1999
+1999
+2002
+2002
+2001
+2003
+2004
+2003
+2005
+2006
+2002
+2005
+2001
+2002
+2006
+2007
+2004
+2000
+2001
+2004
+1999
+1999
+1999
+2005
+2000
+2007
+2005
+2001
+1999
+2001
+2000
+2006
+2000
+2004
+2000
+2001
+2002
+2006
+2004
+1999
+1999
+
+0.814.021.3
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -639,38 +851,25 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
+Swaziland
+Syrie
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Venezuela
+Vietnam
+Yémen
+Zambie
 
-7 mars
-22 décembre
-24 mars
-22 juillet
-27 novembre
-24 mai
-26 juillet
-28 mars
-10 septembre
-8 octobre
-27 septembre
-22 décembre
-30 décembre
-3 juin
-3 juin
-19 janvier
-23 novembre
-2 septembre
-29 mai
-5 mars
-27 avril
-21 février
-6 décembre
-3 octobre
-5 novembre
-21 mai
-12 octobre
-14 décembre
-7 janvier
-24 août
-25 février
 4 octobre
 19 novembre
 12 août
@@ -685,42 +884,29 @@ Suisse
 20 août
 12 juillet
 28 août
+29 mars
+16 décembre
+30 novembre
+6 décembre
+30 mai
+23 juin
+26 novembre
+26 novembre
+10 juin
+19 octobre
+24 octobre
+31 août
+4 mai
+16 février
+13 mai
+3 décembre
+23 avril
+11 octobre
 
-6
+a
 
 Entrée en vigueur
 
-2003
-2003
-2003
-2005
-2001 A
-2005 A
-2001
-2002
-2004 A
-1999
-2001
-2003 A
-1998
-1999
-1999
-2005
-1999 A
-2005
-2001 A
-1999
-2001
-2000
-1999
-2003
-1999
-2001
-2001
-2005
-2004 A
-1999 A
-1999
 2001
 2001 A
 1999 A
@@ -735,38 +921,25 @@ Entrée en vigueur
 1999 A
 1999
 2002
+2006 A
+2005 A
+1999 A
+2002
+2001
+2003
+2001
+2003
+1999
+1999
+2003
+2000
+2007
+2000 A
+2002
+2004
+2001 A
+2007 A
 
-5 juin
-21 mars
-22 juin
-20 octobre
-25 février
-22 août
-24 octobre
-26 juin
-9 décembre
-6 janvier
-26 décembre
-21 mars
-10 novembre
-10 novembre
-10 novembre
-19 avril
-21 février
-1er décembre
-27 août
-10 novembre
-26 juillet
-21 mai
-5 mars
-1er janvier
-3 février
-19 août
-10 janvier
-14 mars
-6 avril
-22 novembre
-10 novembre
 2 janvier
 17 février
 10 novembre
@@ -781,117 +954,6 @@ Entrée en vigueur
 18 novembre
 10 novembre
 26 novembre
-
-2003
-2004
-2003
-2005
-2002
-2005
-2001
-2002
-2004
-2000
-2001
-2004
-1999
-1999
-1999
-2005
-2000
-2005
-2001
-1999
-2001
-2000
-2000
-2004
-2000
-2001
-2002
-2006
-2004
-1999
-1999
-2002
-2002
-1999
-2005
-2002
-2001
-2000
-2000
-2000
-2001
-2004
-1999
-1999
-2002
-
-0.814.021.3
-
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Suriname
-Swaziland
-Syrie
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Tuvalu
-Uruguay
-Venezuela
-Vietnam
-Yémen
-
-29 mars
-16 décembre
-30 novembre
-6 décembre
-30 mai
-23 juin
-26 novembre
-26 novembre
-10 juin
-19 octobre
-24 octobre
-31 août
-16 février
-13 mai
-3 décembre
-23 avril
-
-a
-
-Entrée en vigueur
-
-2006 A
-2005 A
-1999 A
-2002
-2001
-2003
-2001
-2003
-1999
-1999
-2003
-2000
-2000 A
-2002
-2004
-2001 A
-
 27 juin
 16 mars
 28 février
@@ -904,11 +966,27 @@ Entrée en vigueur
 17 janvier
 24 janvier
 29 novembre
+2 août
 16 mai
 11 août
 3 mars
 22 juillet
+9 janvier
 
+2002
+2002
+1999
+2005
+2002
+2001
+2000
+2000
+2000
+2001
+2004
+1999
+1999
+2002
 2006
 2006
 2000
@@ -921,10 +999,12 @@ Entrée en vigueur
 2000
 2004
 2000
+2007
 2000
 2002
 2005
 2001
+2008
 
 L’amendement ne s’applique pas aux Iles Féroé.
 
