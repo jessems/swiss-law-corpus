@@ -4,8 +4,8 @@ sr: "0.351.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/429_429_429"
 title: "Convention internationale du 17 décembre 1979 contre la prise d'otages"
 lang: "fr"
-version: "2007-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20070313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20070313-fr-pdf-a.pdf"
+version: "2007-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/429_429_429/20071004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-429_429_429-20071004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument de ratification déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 13 mars 2007)
+(Etat le 2 novembre 2007)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -334,7 +334,7 @@ York le 18 décembre 1979.
 
 Entraide judiciaire
 
-Champ d’application le 13 mars 20075
+Champ d’application le 2 novembre 20075
 Etats parties
 
 Ratification
@@ -569,6 +569,7 @@ Grenade
 Guatemala
 Guinée
 Guinée équatoriale
+Guyana
 Haïti
 Honduras
 Hongrie
@@ -577,7 +578,7 @@ Inde*
 Iran*
 Irlande
 Islande
-Italie
+Italie* **
 Jamaïque
 Japon
 Jordanie
@@ -613,6 +614,7 @@ Kenya*
 11 mars
 22 décembre
 7 février
+12 septembre
 17 mai
 1er juin
 2 septembre
@@ -659,6 +661,7 @@ Entrée en vigueur
 1983
 2004 A
 2003 A
+2007 A
 1989
 1981
 1987 A
@@ -703,6 +706,7 @@ Entrée en vigueur
 3 juin
 21 janvier
 9 mars
+12 octobre
 16 juin
 3 juin
 2 octobre
@@ -747,6 +751,7 @@ Entrée en vigueur
 1983
 2005
 2003
+2007
 1989
 1983
 1987
@@ -761,7 +766,6 @@ Entrée en vigueur
 1986
 1996
 1983
-
 9
 
 0.351.4
@@ -789,9 +793,11 @@ Lituanie
 Luxembourg
 Macédoine
 Madagascar
+Malaisie*
 Malawi*
 Mali
 Malte
+Maroc
 Maurice
 Mauritanie
 Mexique*
@@ -817,7 +823,6 @@ Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
-Paraguay
 
 2 octobre
 15 septembre
@@ -833,9 +838,11 @@ Paraguay
 29 avril
 12 mars
 24 septembre
+29 mai
 17 mars
 8 février
 11 décembre
+9 mai
 17 octobre
 13 mars
 28 avril
@@ -861,7 +868,6 @@ Paraguay
 14 novembre
 19 août
 30 septembre
-22 septembre
 
 10
 
@@ -881,9 +887,11 @@ Entrée en vigueur
 1991
 1998 S
 2003 A
+2007 A
 1986 A
 1990 A
 2001 A
+2007 A
 1980
 1998 A
 1987 A
@@ -909,7 +917,6 @@ Entrée en vigueur
 2001 A
 1982
 2003 A
-2004 A
 
 1er novembre 2003
 15 octobre
@@ -934,11 +941,15 @@ Entrée en vigueur
 17 novembre 1991
 24 octobre
 2003
+28 juin
+2007
 16 avril
 1986
 10 mars
 1990
 11 décembre 2001
+8 juin
+2007
 3 juin
 1983
 12 avril
@@ -980,8 +991,6 @@ Entrée en vigueur
 1983
 30 octobre
 2003
-22 octobre
-2004
 
 0.351.4
 
@@ -996,6 +1005,7 @@ succession (S)
 
 Entrée en vigueur
 
+Paraguay
 Pays-Bas*
 Antilles néerlandaises
 Aruba
@@ -1003,12 +1013,14 @@ Pérou
 Philippines
 Pologne
 Portugal
+République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Territoires sous la souveraineté
 territoriale du Royaume-Uni
-Russie*
+Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
@@ -1026,6 +1038,7 @@ Suisse*
 Suriname
 Swaziland
 Tadjikistan
+Thaïlande*
 Tanzanie
 Tchad
 Togo
@@ -1037,6 +1050,7 @@ Turquie*
 Ukraine*
 Uruguay
 
+22 septembre
 6 décembre
 6 décembre
 6 décembre
@@ -1044,10 +1058,13 @@ Uruguay
 14 octobre
 25 mai
 6 juillet
+9 juillet
+3 octobre
 22 février
 17 mai
 22 décembre
 
+2004 A
 1988
 1988
 1988
@@ -1055,10 +1072,13 @@ Uruguay
 1980
 2000 A
 1984
+2007 A
+2007
 1993 S
 1990 A
 1982
 
+22 octobre
 5 janvier
 5 janvier
 5 janvier
@@ -1066,10 +1086,13 @@ Uruguay
 3 juin
 24 juin
 5 août
+8 août
+2 novembre
 1er janvier
 16 juin
 3 juin
 
+2004
 1989
 1989
 1989
@@ -1077,6 +1100,8 @@ Uruguay
 1983
 2000
 1984
+2007
+2007
 1993
 1990
 1983
@@ -1100,6 +1125,7 @@ Uruguay
 5 novembre
 4 avril
 6 mai
+2 octobre
 22 janvier
 1er novembre
 25 juillet
@@ -1130,6 +1156,7 @@ Uruguay
 1981
 2003 A
 2002 A
+2007 A
 2003 A
 2006 A
 1986
@@ -1160,6 +1187,7 @@ Uruguay
 3 juin
 4 mai
 5 juin
+1er novembre
 21 février
 1er décembre
 24 août
@@ -1190,6 +1218,7 @@ Uruguay
 1983
 2003
 2002
+2007
 2003
 2006
 1986
@@ -1200,7 +1229,6 @@ Uruguay
 1989
 1987
 2003
-
 11
 
 0.351.4
@@ -1221,6 +1249,7 @@ Yémen
 14 juillet
 
 *
+**
 
 a
 
@@ -1238,10 +1267,11 @@ Entrée en vigueur
 2000
 
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Objections
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 3 juin 1983 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
