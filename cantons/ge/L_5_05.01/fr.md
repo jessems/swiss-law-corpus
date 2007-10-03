@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d'application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/176266/fr"
+version: "2007-10-04"
+source: "https://www.lexfind.ch/tolv/176267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -826,39 +826,38 @@ Art. 105A(24) Accès aux immeubles et aux locaux de service
 1 Les accès aux immeubles, aux locaux contenant les installations électriques générales, aux transformateurs, aux groupes de secours, aux accumulateurs, aux chaufferies, aux locaux abritant
 les installations aérauliques, aux locaux des machines d'ascenseurs et de monte-charge ainsi qu'aux aires délimitées par des chaînes, doivent être garantis depuis le domaine public pour les
 interventions :
-a) des Services industriels, du service d'incendie et de secours de la Ville de Genève, de l'inspection cantonale du feu et sécurité et du service sécurité-salubrité des constructions;
+a) des Services industriels de Genève, du service d’incendie et de secours de la Ville de Genève, de la sécurité civile et des compagnies communales de sapeurs-pompiers;(94)
 b) de la police et des entreprises d'ambulances agréées par le Conseil d'Etat, en ce qui concerne les accès aux immeubles;
-c) de la division des exploitations et de l'intervention;
-d) des entreprises privées de dépannage et d'interventions, les agences de sécurité, les agents de ville et les services techniques d'immeubles appelés à intervenir en tout temps sur les
-installations techniques précitées, sous réserve, en ce qui concerne l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3 du présent règlement.(84)
+c) du service cantonal d’intervention environnementale;(94)
 
-2 Les articles 105A à 105G ne s'appliquent pas aux villas.
+d) des entreprises privées de dépannage et d'interventions, les agences de sécurité, les agents de ville et les services techniques d'immeubles appelés à intervenir en tout temps sur les
+
+installations techniques précitées, sous réserve, en ce qui concerne l'accès depuis le domaine public, des dispositions de l'article 105E, alinéa 3 du présent règlement. (84)
+2 Les articles 105A à 105G ne s’appliquent pas aux villas.
 
 Art. 105B(24) Mode de fermeture
-1 Les accès aux immeubles et aux installations mentionnées à l'article 105A ne peuvent être verrouillés que par une serrure à double cylindre ou un système équivalent agréé par les Services
-industriels; lorsqu'il existe plusieurs accès, les « portes équipées » de la serrure à double cylindre sont déterminées par les Services industriels après consultation du service de sécurité et
-salubrité des constructions du département.(54)
-
-2 Les coffrets « feu », les coffrets de colonnes sèches et les commandes de rappel « ascenseur » doivent être munis d'un cylindre de service.
+1 Les accès aux immeubles et aux installations mentionnées à l’article 105A ne peuvent être verrouillés que par une serrure à double cylindre ou un système équivalent agréé par les Service
+industriels de Genève; lorsqu’il existe plusieurs accès, les « portes équipées » de la serrure à double cylindre sont déterminées par les Services industriels de Genève après consultation de la
+police du feu.(94)
+2 Les coffrets « feu », les coffrets de colonnes sèches et les commandes de rappel « ascenseur » doivent être munis d’un cylindre de service.
 
 Art. 105C(24) Serrure à double cylindre
 1 Par serrure à double cylindre, on entend une serrure agréée à 2 entailles pour cylindre : chaque cylindre doit pouvoir actionner indépendamment le pêne dormant; cette serrure est installée par
 le propriétaire et à ses frais.
-2 L'entaille inférieure est réservée au cylindre de service; ce dernier est posé exclusivement par les Services industriels aux frais du propriétaire.
+2 L’entaille inférieure est réservée au cylindre de service; ce dernier est pos& ?????l??eacute; exclusivement par les Services industriels de Genève aux frais du propriétaire.
+3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du propriétaire qui est responsable de sa mise en place.
 
-3 L'entaille supérieure doit être munie d'un cylindre privé dont les caractéristiques sont laissées au choix du propriétaire qui est responsable de sa mise en place.
 Art. 105D(24) Changement des cylindres
-1 Les Services industriels après consultation du département, du service d'incendie et de secours de la Ville de Genève et de l'Association professionnelle des gérants d'immeubles, décident de
-
-l'échange général ou partiel des cylindres de service lorsque les garanties de sécurité ne sont plus réunies; cette décision est publiée dans la Feuille d'avis officielle.(84)
-2 Les Services industriels effectuent l'échange des cylindres et notifient au propriétaire un bordereau de frais correspondant.
+1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours de la Ville de Genève et de l'Association professionnelle des gérants d'immeubles,
+décident de l'échange général ou partiel des cylindres de service lorsque les garanties de sécurité ne sont plus réunies; cette décision est publiée dans la Feuille d'avis officielle.(84)
+2 Les Services industriels effectuent l’échange des cylindres et notifient au propriétaire un bordereau de frais correspondant.
 
 Art. 105E(84) « Clés de service »
-1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels, le service d'incendie et de secours de la Ville de Genève, l'inspection cantonale du
+1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels de Genève, le service d’incendie et de secours de la Ville de Genève, le service
+cantonal d’intervention environnementale, la sécurité civile, les compagnies ?????l??communales de sapeurs-pompiers, la police et les entreprises d’ambulances agréées par le Conseil
 
-feu et sécurité, la division des exploitations et de l'intervention et le service sécurité-salubrité de la police des constructions, la police et les entreprises d'ambulances agréées par le Conseil d'Etat.
-2 Les « clés de service » sont également remises, par les Services industriels, aux entreprises définies sous l'article 105A, lettre d.
-
+d’Etat.(94)
+2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises définies sous l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé aux seuls services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront
 munir, à leurs frais, les accès d'un cylindre d'une hiérarchie limitant cet accès aux seuls services susmentionnés.
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
@@ -880,6 +879,7 @@ Art. 115 Vides d'étages
 2 Cette hauteur peut être réduite pour les dégagements et les locaux sanitaires.(11)
 
 3 S'agissant des locaux de travail en sous-sol, les vides d'étage doivent respecter ceux visés dans les dispositions citées à l'alinéa 1. Toutefois, dans des cas exceptionnels, le département peut
+
 autoriser pour des locaux existants des vides d'étage de 2,20 m. Demeurent réservées les dispositions en matière de législation sur le travail.(88)
 
 Art. 116(17) Locaux à ventiler
@@ -917,8 +917,8 @@ Toutes les cours et courettes doivent être maintenues dans un état constant de
 une porte.
 Art. 123 Logements en sous-sol
 Lors de toutes transformations qui permettent la création d'un nouvel appartement, les logements existant en sous-sol doivent être supprimés.
-Art. 124(46) Hauteur
 
+Art. 124(46) Hauteur
 Les locaux existants ayant moins de 2,20 m de hauteur (vide d'étage) sur la moitié ou plus de leur surface ne peuvent en aucun cas être utilisés pour l'habitation.
 
 Section 14 Eclairage
@@ -1016,10 +1016,9 @@ Art. 157(56) Compétence
 l'organisation et l'intervention des sapeurs-pompiers, du 25 juillet 1990, incombent au département de l'intérieur, de l'agriculture et de l'environnement.(74)
 
 2 Les mesures et sanctions y relatives sont prises conformément aux dispositions prévues à cet effet dans la loi susmentionnée.
-
 Art. 158(74) Application
-Les établissements actuellement en possession d'une autorisation d'exploiter peuvent être soumis en tout ou partie aux dispositions de la présente section ainsi qu'à celles des prescriptions de
 
+Les établissements actuellement en possession d'une autorisation d'exploiter peuvent être soumis en tout ou partie aux dispositions de la présente section ainsi qu'à celles des prescriptions de
 l'Association s'ils changent de propriétaire, de locataire ou d'exploitant, s'ils subissent des transformations importantes ou, enfin, si le département le juge nécessaire.
 [Art. 159, 160, 161, 162, 163, 164, 165, 166, 167](74)
 Art. 168 Eclairage
@@ -1095,8 +1094,8 @@ Art. 208(74)
 Section 4 Postes de distribution de carburant(74)
 [Art. 209, 210](74)
 Art. 211 Champ d'application
-
 1 Les articles 211 à 215 sont applicables à toutes constructions (ci-après : station) qui, par leur nature ou le trafic que provoque leur destination ou leur exploitation, peuvent créer un danger ou
+
 une gêne pour la circulation, soit notamment :
 a) les stations-service;
 b) les postes de distribution de carburants;
@@ -1111,8 +1110,8 @@ a) à proximité d'une intersection, la distance entre l'axe d'une voie de sorti
 b) les voies d'accès doivent avoir des dimensions permettant l'attente d'un nombre suffisant de véhicules (longueur théorique par véhicule : 5 m); ce nombre est égal au moins à celui des
 colonnes de distribution mais ne peut être inférieur à 5;
 c) le nombre minimum de places d'attente est augmenté de 15 au moins, s'il est adjoint à la station une installation de lavage automatique;
-d) si des places de stationnement existant sur le domaine public sont supprimées du fait de la construction de la station, elles doivent être remplacées sur le domaine privé pour l'usage
 
+d) si des places de stationnement existant sur le domaine public sont supprimées du fait de la construction de la station, elles doivent être remplacées sur le domaine privé pour l'usage
 public.
 2 Le département peut déroger à la présente disposition s'il ne s'agit pas d'une route appartenant à l'une des catégories mentionnées aux articles 213 à 215 et pour autant que la dérogation
 soit compatible avec les exigences de la circulation.
@@ -1176,6 +1175,7 @@ Art. 217 Généralités
 Champ d'application
 
 1 Le présent règlement s'applique à tout emplacement affecté durant toute l'année, ou une partie de l'année seulement, à l'installation, à titre d'habitation temporaire, de tentes, caravanes et
+
 véhicules assimilés.
 2 Une installation de campement, particulièrement une caravane, laissée à demeure sur un terrain, lors même qu'elle ne serait pas occupée de manière continue, peut être considérée, selon les
 cas, comme habitation.
@@ -1186,7 +1186,6 @@ Art. 219 Occupation du terrain
 1 Le taux d'occupation maximum d'un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins et installations sanitaires compris).
 
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par installation.
-
 Art. 220 Accès
 1 L'accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
 Limites
@@ -1398,15 +1397,14 @@ dispositions du présent chapitre.
 Exonération
 
 2 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
-
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics.
 3 Sont notamment considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
 Art. 255(39) Perception
 Le département notifie également un bordereau relatif à l'émolument administratif dont le recouvrement est effectué selon le chapitre II du titre VI de la loi.
 Art. 256 Saillies sur voie publique
 Les saillies sur le domaine public font l'objet de redevances prévues par les lois sur le domaine public, les routes et les cours d'eau.
-Art. 257 Base du tarif
 
+Art. 257 Base du tarif
 1 Pour les réponses aux demandes préalables, les autorisations de construire et les autorisations d'occuper des maisons destinées à l'habitation, au commerce ou à l'industrie, l'émolument est
 fixe ou proportionnel à la surface de plancher utile dont l'édification est projetée; l'émolument de base est calculé par unité de surface de 10 m2; il est indivisible.
 2 Pour les autorisations de construire et la mise en service de dépôts de liquides inflammables, l'émolument est fixe ou proportionnel à la contenance des réservoirs dont l'édification est
@@ -1420,13 +1418,12 @@ Art. 258 Mode de calcul
 d'étages, rez-de-chaussée et sous-sol compris.
 2 Toutefois, lorsque l'autorisation concerne la transformation, la rénovation ou l'agrandissement d'une construction, la surface prise en compte est celle des locaux transformés, rénovés ou
 nouveaux.
-3 Lorsque la transformation ou la rénovation est de peu d'importance ou que la surface ne peut être déterminée, l'émolument est fixe.
 
+3 Lorsque la transformation ou la rénovation est de peu d'importance ou que la surface ne peut être déterminée, l'émolument est fixe.
 4 La contenance des réservoirs prise en compte pour le calcul de l'émolument est égale au volume intérieur réel de ceux-ci.
 Art. 259 Tarif
 Le tarif des émoluments est le suivant :
 1 Emoluments d'enregistrement de dossier :
-
 Demande préalable Demande définitive Demande démolition
 A. Immeubles d'habitation, commerciaux, bâtiments industriels
 
@@ -1453,45 +1450,47 @@ B. Villas et habitations rurales
 55 F
 
 Demande complémentaire
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
+55 F
+
 C. Autres requêtes
 Demande complémentaire
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
-
-55 F
 
 Aucune demande d'autorisation n'est enregistrée tant que l'émolument y relatif n'a pas été acquitté.(93)
 2 Emoluments d'autorisation :
 
 I. Maisons destinées à l'habitation, au commerce ou à l'industrie
 A. Demandes préalables :
+Objet
+
 Par unité
 
 Min.
 
-1. Immeubles d'habitation, villas, habitations rurales
+Fixe
 
-Objet
+1. Immeubles d'habitation, villas, habitations rurales
 
 1,70 F
 
 550 F
 
-Fixe
 —
 
 2. Bâtiments industriels
@@ -2589,6 +2588,10 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 
 01.03.2007
 
-133/2) 133/1
+94. n.t. : 105A/1a, 105A/1c, 105B/1, 105E/1, 105E/2
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+26.09.2007
+
+04.10.2007
+
+133/2) 133/1
