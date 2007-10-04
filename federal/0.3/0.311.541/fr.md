@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20061126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20061126-fr-pdf-a.pdf"
+version: "2007-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20071005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20071005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 27 décembre 2006)
+(Etat le 9 janvier 2008)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -51,7 +51,7 @@ danger la vie ou la sécurité des migrants concernés,
 
 RO 2006 5899; FF 2005 6269
 1
-Art. 1 al. 1 let c de l'AF du 23 juin 2006 (RO 2006 5859)
+Art. 1 al. 1 let c de l’AF du 23 juin 2006 (RO 2006 5859)
 
 1
 
@@ -755,7 +755,7 @@ Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
 0.311.541
 
-Champ d’application le 10 novembre 2006
+Champ d’application le 9 janvier 20087
 Etats parties
 
 Ratification
@@ -763,15 +763,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Arabie Saoudite*
 Argentine
 Arménie
 Australie
+Autriche
 Azerbaïdjan*
 Bahreïn*
 Bélarus
@@ -794,6 +794,7 @@ Communauté européenne
 Congo (Kinshasa)
 Costa Rica
 Croatie
+Danemarka
 Djibouti
 Egypte
 El Salvador*
@@ -801,20 +802,16 @@ Equateur*
 Espagne
 Estonie
 Etats-Unis*
-Finlande
-France
-Gambie
-Géorgie
-Grenade
-Guatemala
 
 20 février
 21 août
 9 mars
 14 juin
+20 juillet
 19 novembre
 1er juillet
 27 mai
+30 novembre
 30 octobre
 7 juin
 25 juin
@@ -837,9 +834,11 @@ Guatemala
 2002
 2004
 2006
+2007
 2002
 2003
 2004
+2007
 2003
 2004 A
 2003
@@ -862,9 +861,11 @@ Guatemala
 28 janvier
 8 avril
 14 juillet
+19 août
 28 janvier
 28 janvier
 26 juin
+30 décembre
 28 janvier
 7 juillet
 28 janvier
@@ -887,9 +888,11 @@ Guatemala
 2004
 2004
 2006
+2007
 2004
 2004
 2004
+2007
 2004
 2004
 2004
@@ -912,6 +915,7 @@ Guatemala
 28 octobre
 7 août
 24 janvier
+8 décembre
 20 avril
 1er mars
 18 mars
@@ -919,17 +923,12 @@ Guatemala
 1er mars
 12 mai
 3 novembre
-7 septembre
-29 octobre
-5 mai
-5 septembre
-21 mai
-1er avril
 
 2006
 2005 A
 2003
 2003
+2006
 2005 A
 2005 A
 2004
@@ -937,17 +936,12 @@ Guatemala
 2002
 2004
 2005
-2006
-2002
-2003
-2006
-2004 A
-2004 A
 
 6 octobre
 27 novembre
 28 janvier
 28 janvier
+7 janvier
 20 mai
 31 mars
 17 avril
@@ -955,17 +949,12 @@ Guatemala
 28 janvier
 11 juin
 3 décembre
-7 octobre
-28 janvier
-28 janvier
-5 octobre
-20 juin
-1er mai
 
 2006
 2005
 2004
 2004
+2007
 2005
 2005
 2004
@@ -973,12 +962,14 @@ Guatemala
 2004
 2004
 2005
-2006
-2004
-2004
-2006
-2004
-2004
+
+7
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 15
 
 0.311.541
@@ -992,7 +983,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Finlande
+France
+Gambie
+Géorgie
+Grenade
+Guatemala
 Guinée
+Hongrie
 Italie
 Jamaïque
 Kenya
@@ -1001,7 +999,7 @@ Kiribati
 Koweït
 Laos*
 Lesotho
-Lettonie*
+Lettonie
 Liban
 Libéria
 Libye
@@ -1026,17 +1024,17 @@ Norvège
 Nouvelle-Zélandea
 Oman
 Panama
-Pays-Basb
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
-Roumanie
-Royaume-Uni
-Russie
+Pays-Bas
+Aruba
 
+7 septembre
+29 octobre
+5 mai
+5 septembre
+21 mai
+1er avril
 8 juin
+22 décembre
 2 août
 29 septembre
 5 janvier
@@ -1071,20 +1069,20 @@ Russie
 13 mai
 18 août
 27 juillet
-23 janvier
-28 mai
-26 septembre
-10 mai
-6 octobre
-4 décembre
-9 février
-26 mai
+18 janvier
 
 16
 
 Entrée en vigueur
 
+2006
+2002
+2003
+2006
+2004 A
+2004 A
 2005 A
+2006
 2006
 2003
 2005 A
@@ -1119,16 +1117,16 @@ Entrée en vigueur
 2005 A
 2004
 2005
-2002
-2002
-2003
-2004
-2006 A
-2002
-2006
-2004
+2007
 
+7 octobre
+28 janvier
+28 janvier
+5 octobre
+20 juin
+1er mai
 8 juillet
+21 janvier
 1er septembre
 28 janvier
 4 février
@@ -1163,16 +1161,16 @@ Entrée en vigueur
 12 juin
 17 septembre
 26 août
-28 janvier
-28 janvier
-28 janvier
-9 juin
-5 novembre
-28 janvier
-11 mars
-25 juin
+18 janvier
 
+2006
+2004
+2004
+2006
+2004
+2004
 2005
+2007
 2006
 2004
 2005
@@ -1207,14 +1205,7 @@ Entrée en vigueur
 2005
 2004
 2005
-2004
-2004
-2004
-2004
-2006
-2004
-2006
-2004
+2007
 
 Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
@@ -1225,6 +1216,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+République dominicaine
+Roumanie
+Royaume-Uni
+Russie
 Rwanda
 Saint-Kitts-et-Nevis
 Sao Tomé-et-Principe
@@ -1235,8 +1235,10 @@ Slovaquie
 Slovénie
 Suède
 Suisse*
+Suriname
 Tadjikistan
 Tanzanie
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
@@ -1245,6 +1247,15 @@ Uruguay
 Venezuela*
 Zambie
 
+23 janvier
+28 mai
+26 septembre
+10 mai
+6 octobre
+10 décembre
+4 décembre
+9 février
+26 mai
 4 octobre
 21 mai
 12 avril
@@ -1255,8 +1266,10 @@ Zambie
 21 mai
 6 septembre
 27 octobre
+25 mai
 8 juillet
 24 mai
+6 décembre
 14 juillet
 28 mars
 25 mars
@@ -1268,12 +1281,20 @@ Zambie
 *
 
 a
-b
 
 0.311.541
 
 Entrée en vigueur
 
+2002
+2002
+2003
+2004
+2006 A
+2007
+2002
+2006
+2004
 2006
 2004 A
 2006 A
@@ -1284,8 +1305,10 @@ Entrée en vigueur
 2004
 2006
 2006
+2007 A
 2002 A
 2006
+2007
 2003
 2005 A
 2003
@@ -1294,6 +1317,15 @@ Entrée en vigueur
 2005
 2005 A
 
+28 janvier
+28 janvier
+28 janvier
+9 juin
+5 novembre
+9 janvier
+28 janvier
+11 mars
+25 juin
 3 novembre
 20 juin
 12 mai
@@ -1304,8 +1336,10 @@ Entrée en vigueur
 20 juin
 6 octobre
 26 novembre
+24 juin
 28 janvier
 23 juin
+6 décembre
 28 janvier
 27 avril
 28 janvier
@@ -1314,18 +1348,29 @@ Entrée en vigueur
 19 mai
 24 mai
 
-2006
-2004
-2006
-2004
 2004
 2004
 2004
 2004
 2006
+2008
+2004
 2006
 2004
 2006
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2006
+2006
+2007
+2004
+2006
+2007
 2004
 2005
 2004
@@ -1339,8 +1384,13 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux Tokélaou.
-Pour le Royaume en Europe.
+Le protocole ne s’applique pas aux îles Féroé et au Groënland..
+
+17
+
+0.311.541
+
+Répression de certains délits
 
 Déclaration
 Suisse
@@ -1351,10 +1401,4 @@ Nauenstrasse 49
 Tél. +41 61 270 91 20
 comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 
-17
-
-0.311.541
-
 18
-
-Répression de certains délits

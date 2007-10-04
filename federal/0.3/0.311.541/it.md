@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20061126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20061126-it-pdf-a.pdf"
+version: "2007-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20071005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20071005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ della Convenzione delle Nazioni Unite contro
 la Criminalità organizzata transnazionale per combattere
 il traffico di migranti via terra, via mare e via aria
 Concluso a New York il 15 novembre 2000
-Approvato dall'Assemblea federale il 23 giugno 20062
+Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 27 dicembre 2006)
+(Stato 9 gennaio 2008)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -443,9 +443,9 @@ il riconoscimento e l’individuazione di documenti di viaggio fraudolenti;
 
 c)
 
-la raccolta d'informazioni nel settore della criminalità, relative in particolare
+la raccolta d’informazioni nel settore della criminalità, relative in particolare
 all’identificazione di gruppi criminali organizzati noti per essere dediti o
-sospettati d'essere dediti a commettere infrazioni di cui all'articolo 6 del presente Protocollo, al traffico di migranti, ai metodi utilizzati per il trasporto
+sospettati d’essere dediti a commettere infrazioni di cui all’articolo 6 del presente Protocollo, al traffico di migranti, ai metodi utilizzati per il trasporto
 dei migranti, all’uso improprio dei documenti di viaggio o di identità per il
 traffico di migranti ed ai mezzi di occultamento utilizzati nel traffico di migranti;
 
@@ -460,8 +460,9 @@ dal presente Protocollo.
 
 (3) Gli Stati Parte con esperienza nel settore prendono in considerazione di fornire
 assistenza tecnica agli Stati che sono frequentemente utilizzati come paesi di origine
-o di transito per atti di cui all'articolo 6 del presente Protocollo. Gli Stati Parte fanno
-il possibile per fornire le risorse necessarie, come ad esempio mezzi, sistemi informatizzati e lettori di documenti, per combattere il traffico cui all'articolo 6 del presente Protocollo
+o di transito per atti di cui all’articolo 6 del presente Protocollo. Gli Stati Parte fanno
+il possibile per fornire le risorse necessarie, come ad esempio mezzi, sistemi informatizzati e lettori di documenti, per combattere il traffico cui all’articolo 6 del
+presente Protocollo
 Art. 15
 
 Altre misure di prevenzione
@@ -708,17 +709,20 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d'applicazione il 10 novembre 2006
+Campo d’applicazione il 9 gennaio 20088
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
 Albania
 Algeria*
+Arabia Saudita*
 Argentina
 Armenia
 Australia
+Austria
 Azerbaigian*
 Bahrein*
 Belarus
@@ -741,6 +745,7 @@ Comunità europea
 Congo (Kinshasa)
 Costa Rica
 Croazia
+Danimarcaa
 Ecuador*
 Egitto
 El Salvador*
@@ -750,19 +755,14 @@ Finlandia
 Francia
 Gambia
 Georgia
-Germania
-Giamaica
-Gibuti
-Grenada
-Guatemala
-Guinea
-Italia
 
 21 agosto
 9 marzo
+20 luglio
 19 novembre
 1° luglio
 27 maggio
+30 novembre
 30 ottobre
 7 giugno
 25 giugno
@@ -783,9 +783,11 @@ Italia
 
 2002
 2004
+2007
 2002
 2003
 2004
+2007
 2003
 2004 A
 2003
@@ -806,9 +808,11 @@ Italia
 
 28 gennaio
 8 aprile
+19 agosto
 28 gennaio
 28 gennaio
 26 giugno
+30 dicembre
 28 gennaio
 7 luglio
 28 gennaio
@@ -829,9 +833,11 @@ Italia
 
 2004
 2004
+2007
 2004
 2004
 2004
+2007
 2004
 2004
 2004
@@ -854,6 +860,7 @@ Italia
 28 ottobre
 7 agosto
 24 gennaio
+8 dicembre
 17 settembre
 1° marzo
 18 marzo
@@ -863,18 +870,12 @@ Italia
 29 ottobre
 5 maggio
 5 settembre
-14 giugno
-29 settembre
-20 aprile
-21 maggio
-1° aprile
-8 giugno
-2 agosto
 
 2006
 2005 A
 2003
 2003
+2006
 2002
 2005 A
 2004
@@ -883,19 +884,13 @@ Italia
 2006
 2002
 2003
-2006
-2006
-2003
-2005 A
-2004 A
-2004 A
-2005 A
 2006
 
 6 ottobre
 27 novembre
 28 gennaio
 28 gennaio
+7 gennaio
 28 gennaio
 31 marzo
 17 aprile
@@ -905,18 +900,12 @@ Italia
 28 gennaio
 28 gennaio
 5 ottobre
-14 luglio
-28 gennaio
-20 maggio
-20 giugno
-1° maggio
-8 luglio
-1° settembre
 
 2006
 2005
 2004
 2004
+2007
 2004
 2005
 2004
@@ -926,17 +915,15 @@ Italia
 2004
 2004
 2006
-2006
-2004
-2005
-2004
-2004
-2005
-2006
+
+8
 
 14
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.311.541
 
@@ -947,14 +934,22 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
+Germania
+Giamaica
+Gibuti
+Grenada
+Guatemala
+Guinea
+Italia
 Kenya
 Kirghizistan
 Kiribati
 Kuwait
 Laos*
 Lesotho
-Lettonia*
+Lettonia
 Libano
 Liberia
 Libia
@@ -969,30 +964,29 @@ Maurizio
 Messico
 Moldova*
 Monaco
+Montenegro
 Mozambico
 Myanmar*
 Namibia
 Nicaragua
 Nigeria
 Norvegia
-Nuova Zelandaa
+Nuova Zelandab
 Oman
-Paesi Bassib
+Paesi Bassic
+Aruba
 Panama
 Perù
 Polonia
 Portogallo
-Regno Unito
-Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
 
+14 giugno
+29 settembre
+20 aprile
+21 maggio
+1° aprile
+8 giugno
+2 agosto
 5 gennaio
 2 ottobre
 15 settembre
@@ -1014,6 +1008,7 @@ Serbia
 4 marzo
 16 settembre
 5 giugno
+23 ottobre
 20 settembre
 30 marzo
 16 agosto
@@ -1023,23 +1018,21 @@ Serbia
 19 luglio
 13 maggio
 27 luglio
+18 gennaio
 18 agosto
 23 gennaio
 26 settembre
 10 maggio
-9 febbraio
-6 ottobre
-4 dicembre
-4 ottobre
-26 maggio
-21 maggio
-12 aprile
-22 giugno
-27 ottobre
-6 settembre
 
 Entrata in vigore
 
+2006
+2003
+2005 A
+2004 A
+2004 A
+2005 A
+2006
 2005 A
 2003
 2005 A
@@ -1061,6 +1054,7 @@ Entrata in vigore
 2003
 2005
 2001
+2006 S
 2006
 2004 A
 2002
@@ -1070,21 +1064,19 @@ Entrata in vigore
 2002
 2005 A
 2005
+2007
 2004
 2002
 2003
 2004
-2006
-2006 A
-2002
-2006
-2004
-2004 A
-2006 A
-2004
-2003
-2001
 
+14 luglio
+28 gennaio
+20 maggio
+20 giugno
+1° maggio
+8 luglio
+1° settembre
 4 febbraio
 28 gennaio
 15 ottobre
@@ -1106,6 +1098,7 @@ Entrata in vigore
 28 gennaio
 16 ottobre
 28 gennaio
+3 giugno
 20 ottobre
 29 aprile
 28 gennaio
@@ -1115,21 +1108,19 @@ Entrata in vigore
 28 gennaio
 12 giugno
 26 agosto
+18 gennaio
 17 settembre
 28 gennaio
 28 gennaio
 9 giugno
-11 marzo
-5 novembre
-28 gennaio
-3 novembre
-25 giugno
-20 giugno
-12 maggio
-22 luglio
-28 gennaio
-28 gennaio
 
+2006
+2004
+2005
+2004
+2004
+2005
+2006
 2005
 2004
 2005
@@ -1152,6 +1143,7 @@ Entrata in vigore
 2005
 2004
 2006
+2006
 2004
 2004
 2006
@@ -1160,17 +1152,8 @@ Entrata in vigore
 2004
 2005
 2005
+2007
 2004
-2004
-2004
-2004
-2006
-2006
-2004
-2006
-2004
-2004
-2006
 2004
 2004
 2004
@@ -1184,37 +1167,66 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
+Regno Unito
+Rep. Centrafricana
+Rep. Dominicana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti*
 Sudafrica*
+Suriname
 Svezia
 Svizzera*
 Tagikistan
 Tanzania
+Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
 Ucraina
+Ungheria
 Uruguay
 Venezuela*
 Zambia
 
+9 febbraio
+6 ottobre
+10 dicembre
+4 dicembre
+4 ottobre
+26 maggio
+21 maggio
+12 aprile
+22 giugno
+27 ottobre
+6 settembre
 21 settembre
 21 maggio
 1° marzo
 3 novembre
 20 febbraio
+25 maggio
 6 settembre
 27 ottobre
 8 luglio
 24 maggio
+6 novembre
 14 luglio
 25 marzo
 28 marzo
 21 maggio
+22 dicembre
 4 marzo
 19 aprile
 24 aprile
@@ -1223,51 +1235,118 @@ Zambia
 
 a
 b
+c
+
+16
 
 Entrata in vigore
 
+2006
+2006 A
+2007
+2002
+2006
+2004
+2004 A
+2006 A
+2004
+2003
+2001
 2004
 2004
 2002
 2005
 2004
+2007 A
 2006
 2006
 2002 A
 2006
+2007
 2003
 2003
 2005 A
 2004
+2006
 2005
 2005
 2005 A
 
+11 marzo
+5 novembre
+9 gennaio
+28 gennaio
+3 novembre
+25 giugno
+20 giugno
+12 maggio
+22 luglio
+28 gennaio
+28 gennaio
 21 ottobre
 20 giugno
 28 gennaio
 3 dicembre
 21 marzo
+24 giugno
 6 ottobre
 26 novembre
 28 gennaio
 23 giugno
+6 dicembre
 28 gennaio
 28 gennaio
 27 aprile
 20 giugno
+21 gennaio
 3 aprile
 19 maggio
 24 maggio
 
+2006
+2006
+2008
+2004
+2006
+2004
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2004
+2007
+2006
+2006
+2004
+2006
+2007
+2004
+2004
+2005
+2004
+2007
+2005
+2005
+2005
+
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni , ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
-Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.
+
+Criminalità organizzata transnazionale. Traffico di migranti –
+Prot. add
+
+0.311.541
 
 Dichiarazione
 Svizzera
@@ -1278,21 +1357,10 @@ Nauenstrasse 49
 Tel. +41 61 270 91 20
 quale autorità ai sensi del paragrafo 6 dell’articolo 8 del presente Protocollo.
 
-16
+17
 
-2004
-2004
-2004
-2005
-2004
-2006
-2006
-2004
-2006
-2004
-2004
-2005
-2004
-2005
-2005
-2005
+0.311.541
+
+18
+
+Repressione di taluni reati
