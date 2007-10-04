@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2007-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20070420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20070420-fr-pdf-a.pdf"
+version: "2007-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20071005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20071005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 20 avril 2007)
+(Etat le 7 août 2008)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -77,7 +77,7 @@ Interdiction ou limitation de l'emploi de certaines armes classiques Amendement 
 
 0.515.091.3
 
-Champ d’application le 20 avril 20075
+Champ d’application le 7 août 20085
 Etats parties
 
 Ratification
@@ -94,12 +94,15 @@ Belgique
 Bulgarie
 Burkina Faso
 Canada
+Chili
 Chine
 Hong Kong
 Macao
 Corée (Sud)
 Croatie
+Cuba
 Danemark
+El Salvador
 Espagne
 Estonie
 Finlande
@@ -115,15 +118,12 @@ Libéria
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Malte
 Mexique*
 Moldova
 Monténégro
-Norvège
-Panama
-Pays-Basa
-Pérou
-Pologne
+Nicaragua
 
 12 mai
 2006 A
@@ -140,6 +140,7 @@ Pologne
 26 novembre 2003 A
 22 juillet
 2002
+27 septembre 2007
 11 août
 2003
 11 août
@@ -150,7 +151,10 @@ Pologne
 2003
 27 mai
 2003
+17 octobre
+2007
 15 septembre 2004
+13 septembre 2007 A
 9 février
 2004
 12 mai
@@ -175,6 +179,8 @@ Pologne
 2003
 13 juin
 2005
+11 juillet
+2007 A
 24 septembre 2004 A
 22 mai
 2003
@@ -182,14 +188,7 @@ Pologne
 2005 A
 23 octobre
 2006 S
-18 novembre 2003
-16 août
-2004 A
-19 mai
-2004
-14 février
-2005
-15 septembre 2006
+6 septembre 2007
 
 12 novembre
 26 juillet
@@ -200,12 +199,15 @@ Pologne
 18 mai
 26 mai
 18 mai
+27 mars
 18 mai
 18 mai
 18 mai
 18 mai
 18 mai
+17 avril
 15 mars
+13 mars
 9 août
 18 mai
 22 décembre
@@ -221,15 +223,12 @@ Pologne
 18 décembre
 18 mai
 13 décembre
+11 janvier
 24 mars
 18 mai
 5 juillet
 3 juin
-18 mai
-16 février
-19 novembre
-14 août
-15 mars
+6 mars
 
 5
 
@@ -242,12 +241,15 @@ Pologne
 2004
 2004
 2004
+2008
 2004
 2004
 2004
 2004
 2004
+2008
 2005
+2008
 2004
 2004
 2004
@@ -263,18 +265,15 @@ Pologne
 2004
 2004
 2005
+2008
 2005
 2004
 2005
 2006
-2004
-2005
-2004
-2005
-2007
+2008
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 3
 
@@ -287,6 +286,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Niger
+Norvège
+Panama
+Pays-Basa
+Pérou
+Pologne
 République tchèque
 Roumanie
 Royaume-Uni
@@ -295,12 +300,19 @@ Saint-Siège*
 Serbie
 Sierra Leone
 Slovaquie
+Slovénie
 Sri Lanka
 Suède
 Suisse
 Turquie
 Ukraine
 
+18 septembre
+18 novembre
+16 août
+19 mai
+14 février
+15 septembre
 6 juin
 25 août
 25 juillet
@@ -309,6 +321,7 @@ Ukraine
 11 novembre
 30 septembre
 11 février
+7 février
 24 septembre
 3 décembre
 19 janvier
@@ -323,6 +336,12 @@ a
 
 Entrée en vigueur
 
+2007
+2003
+2004 A
+2004
+2005
+2006
 2006
 2003 A
 2002
@@ -331,12 +350,19 @@ Entrée en vigueur
 2003
 2004
 2004
+2008
 2004 A
 2002
 2004
 2005
 2005
 
+18 mars
+18 mai
+16 février
+19 novembre
+14 août
+15 mars
 6 décembre
 18 mai
 18 mai
@@ -345,6 +371,7 @@ Entrée en vigueur
 18 mai
 30 mars
 11 août
+7 août
 24 mars
 18 mai
 19 juillet
@@ -358,6 +385,12 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
+2008
+2004
+2005
+2004
+2005
+2007
 2006
 2004
 2004
@@ -366,6 +399,7 @@ Pour le Royaume en Europe.
 2004
 2005
 2004
+2008
 2005
 2004
 2004
