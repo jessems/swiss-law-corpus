@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation des offices des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62281/fr"
+version: "2007-10-08"
+source: "https://www.lexfind.ch/tolv/62283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant l'organisation des offices des poursuites
 et de l'office des faillites
 
+Etat au
+8 octobre 2007
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18891);
 vu la loi d'exécution de la loi fédérale sur la poursuite pour dettes et la faillite,
@@ -27,8 +30,8 @@ arrête:
 
 CHAPITRE PREMIER
 Organisation
-Article premier 1L'office des poursuites du Littoral et du Val-de-Travers a son
-siège à Neuchâtel et une antenne à Couvet.
+Article premier3) 1L'office des poursuites du Littoral et du Val-de-Travers a
+son siège à Neuchâtel et une antenne à Fleurier.
 2
 
 L'office des poursuites des Montagnes et du Val-de-Ruz a son siège à La
@@ -64,6 +67,8 @@ FO 2005 No 85
 RS 281.1
 2)
 RSN 261.1
+3)
+Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) avec effet rétroactif au 8 octobre 2007
 
 1
 
@@ -108,7 +113,7 @@ remplaçant.
 CHAPITRE 4
 Dispositions finales
 Art. 5 L'arrêté concernant l'organisation des offices des poursuites et de
-l'office des faillites, du 27 août 20033), est abrogé.
+l'office des faillites, du 27 août 20034), est abrogé.
 Art. 6
 
 1
@@ -120,7 +125,7 @@ Le présent arrêté entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-3)
+4)
 
 2
 
