@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "416.011"
 title: "Standeskommissionsbeschluss über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-02-20"
-source: "https://www.lexfind.ch/tolv/5116/de"
+version: "2007-10-09"
+source: "https://www.lexfind.ch/tolv/5118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1386"
 format: "pdf"
 ---
@@ -82,8 +82,8 @@ Eltern des Bewerbers * aus nicht innerhalb einer Stunde mit öffentlichen Verkeh
 Bietet eine Ausbildungsstätte ein Internat an, können nur diese Pensionskosten
 geltend gemacht werden.
 
-1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006 und 20.
-Februar 2007.
+1 Mit Revisionen vom 18. April 2000, 3. Februar 2004, 27. Juni 2006, 12. September 2006, 20. Februar
+2007 und 9. Oktober 2007.
 2 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
@@ -119,7 +119,20 @@ Der Gesuchsteller ist auf die Konsequenzen des provisorischen Entscheides besond
 Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
 entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, die
 weniger als drei Jahre zurückliegt.
-Art. 3 2
+Art. 2a 2
+Provisorische
+Stipendiengutsprache bei Härtefällen
+
+1
+
+Sind seit der letzten definitiven Steuereinschätzung in den Einkommens- und Vermögensverhältnissen der Eltern bzw. des Gesuchstellers besondere Verhältnisse im
+Sinne von Art. 167 Abs. 1 StG eingetreten, so wird eine provisorische Stipendiengutsprache vorgenommen.
+2
+
+Das Erziehungsdepartement kommt auf den provisorischen Entscheid zurück und
+entscheidet definitiv, sobald eine rechtskräftige Steuereinschätzung vorliegt, welche
+die neuen Verhältnisse berücksichtigt.
+Art. 3 3
 Zumutbare
 ternbeiträge
 
@@ -141,16 +154,9 @@ b) Stief- und Pflegeeltern.
 4
 
 Sofern die Eltern geschieden sind, sind die Einkommens- und Vermögensverhältnisse des Inhabers der elterlichen Sorge massgebend, es sei denn, der andere Elternteil trägt die Ausbildungskoten ganz oder teilweise.
-5
-
-Ist ein Elternteil eines Bewerbers geschieden und wieder verheiratet oder hat er
-sich nach Auflösung einer eingetragenen Partnerschaft verheiratet oder eine neue
-Partnerschaft eintragen lassen, wird das gemeinsame anrechenbare Einkommen
-des Ehepaares bzw. der eingetragenen Partner durch Zwei geteilt. Von den für die
-Bewerberin oder den Bewerber zustehenden Alimenten werden 2/3 als Eigenleistung angerechnet.
-
 1 Abgeändert durch StKB vom 18. April 2000, 27. Juni 2006 und 24. Oktober 2006.
-2 Eingefügt (Abs. 6) durch StKB vom 18. April 2000. Aufgehoben (bisheriger Abs. 2) durch StKB vom
+2 Eingefügt durch StKB vom 9. Oktober 2007.
+3 Eingefügt (Abs. 6) durch StKB vom 18. April 2000. Aufgehoben (bisheriger Abs. 2) durch StKB vom
 3. Februar 2004 (Inkrafttreten: 1. August 2004). Abgeändert (Abs. 4) durch StKB vom 27. Juni 2006.
 Abgeändert (Abs. 5) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
 
@@ -160,6 +166,13 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 3
 
+5
+
+Ist ein Elternteil eines Bewerbers geschieden und wieder verheiratet oder hat er
+sich nach Auflösung einer eingetragenen Partnerschaft verheiratet oder eine neue
+Partnerschaft eintragen lassen, wird das gemeinsame anrechenbare Einkommen
+des Ehepaares bzw. der eingetragenen Partner durch Zwei geteilt. Von den für die
+Bewerberin oder den Bewerber zustehenden Alimenten werden 2/3 als Eigenleistung angerechnet.
 Art. 4 1
 1
 
@@ -208,9 +221,22 @@ Art. 6 3
 In Ausnahmefällen entscheidet die Stipendienkommission über die zumutbaren Eigenleistungen des Bewerbers, die zumutbaren Leistungen der Eltern oder anderer
 gesetzlich Verpflichteter.
 
+1 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
+2 Aufgehoben (bisheriger Abs. 5) durch StKB vom 3. Februar 2004 (Inkrafttreten: 1. August 2004).
+Abgeändert (Abs. 3) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
+3 Abgeändert durch StKB vom 24. Oktober 2006.
+
 Ausnahmefälle
 
-Art. 7 4
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+416.011
+
+4
+
+Art. 7 1
+Studiendarlehen
+
 1
 
 Studiendarlehen werden in der Regel nur mündigen Bewerbern zugesprochen.
@@ -223,21 +249,6 @@ Sie sind innert zehn Jahren nach Abschluss der Ausbildung zurückzuzahlen.
 
 Mit der Rückzahlung ist spätestens ab drittem Jahr nach Abschluss der Ausbildung
 zu beginnen.
-
-1 Abgeändert (Abs. 2) durch StKB vom 24. Oktober 2006.
-2 Aufgehoben (bisheriger Abs. 5) durch StKB vom 3. Februar 2004 (Inkrafttreten: 1. August 2004).
-Abgeändert (Abs. 3) durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch StKB vom 24. Oktober 2006.
-3 Abgeändert durch StKB vom 24. Oktober 2006.
-4 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
-
-Studiendarlehen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-416.011
-
-4
-
 4
 
 Die Rückzahlung hat in jährlichen Raten zu erfolgen. Diese betragen mindestens
@@ -252,7 +263,7 @@ Besondere Fälle
 Die Stipendienkommission kann in besonderen Fällen:
 a) die Verzinsung ab Bezug eines Studiendarlehens anordnen;
 b) den fälligen Darlehenszins kapitalisieren lassen.
-Art. 9 1
+Art. 9 2
 
 Verweigerung
 des Elternbeitrages
@@ -266,7 +277,7 @@ Ausbildungsbeiträge
 
 Stipendium und Studiendarlehen zusammen dürfen die anrechenbaren Kosten nicht
 überschreiten.
-Art. 11 2
+Art. 11 3
 
 Ausbildungsstätten
 
@@ -274,16 +285,16 @@ Schulgeldbeiträge werden ausgerichtet an:
 a) Ausbildungsstätten, mit deren Träger Vereinbarungen bestehen;
 b) Ausbildungsstatten, welche in interkantonalen Vereinbarungen erfasst sind;
 c) weitere von der Standeskommission gemäss Anhang III anerkannte Ausbildungsstätten.
-Art. 12 3
+Art. 12 4
 
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. August
 1994 in Kraft.
-
-1 Abgeändert durch StKB vom 24. Oktober 2006.
-2 Abgeändert durch StKB vom 27. Juni 2006.
-3 Abgeändert durch StKB vom 24. Oktober 2006.
+1 Abgeändert (Abs. 5) durch StKB vom 27. Juni 2006. Abgeändert durch StKB vom 24. Oktober 2006.
+2 Abgeändert durch StKB vom 24. Oktober 2006.
+3 Abgeändert durch StKB vom 27. Juni 2006.
+4 Abgeändert durch StKB vom 24. Oktober 2006.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
