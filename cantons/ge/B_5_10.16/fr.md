@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/172491/fr"
+version: "2007-10-11"
+source: "https://www.lexfind.ch/tolv/172494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
 
 Règlement fixant le statut du corps enseignant
 HES
+(RStCE-HES)
 
 B 5 10.16
 
@@ -97,8 +98,8 @@ Art. 7 Activités de recherche-développement et transfert de technologies
 Les activités liées aux travaux de recherche-développement et transfert de technologies, respectivement de recherche fondamentale et d’expérimentation dans les domaines artistiques,
 portent également sur : (1)
 a) la gestion de projets de recherche-développement;
-b) la gestion de laboratoires et ateliers, y compris la gestion des ressources humaines et matérielles qui leur sont liées;
 
+b) la gestion de laboratoires et ateliers, y compris la gestion des ressources humaines et matérielles qui leur sont liées;
 c) l’établissement des contacts nécessaires avec les entreprises, institutions, collectivités publiques et associations professionnelles, culturelles ou scientifiques; (1)
 d) l’établissement des contacts nécessaires avec les différents partenaires pour le développement de mandats extérieurs;
 e) l’élaboration de publications et leur diffusion;
@@ -186,8 +187,8 @@ propres à leurs disciplines.
 programmes communs de recherche appliquée et de développement, respectivement de recherche fondamentale et d'expérimentation dans les domaines artistiques, avec d’autres
 écoles ou avec des entreprises, institutions, collectivités publiques et associations professionnelles, culturelles ou scientifiques, ainsi que du devoir de fidélité qu’impose l’exécution de
 mandats pour le compte de tiers.(1)
-Art. 18(1) Objectifs et contenus d’enseignement – plans d’études
 
+Art. 18(1) Objectifs et contenus d’enseignement – plans d’études
 La responsabilité d’enseignement et de recherche, et son corollaire la liberté d’enseignement, impliquent pour les membres du corps enseignant notamment la définition des objectifs à
 court et moyen termes, l’établissement des plans d’études et des contenus de l’enseignement, en collaboration avec les enseignantes et enseignants d’autres écoles HES, voire des
 professionnels ou des associations professionnelles concernés, cela dans le respect notamment des normes fédérales et intercantonales en matière d’évaluation de la qualité.
@@ -547,50 +548,54 @@ Art. 47 Service obligatoire
 traitement. Les allocations pour perte de salaire et de gain, dues par la caisse de compensation, sont acquises à l’Etat jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l’école de recrue ou le service civil de remplacement.
 3 Le Conseil d’Etat peut réduire ou supprimer le traitement lorsque le membre du corps enseignant accomplit un service volontaire ou subit une peine d’arrêt en dehors du service, ou si
+
 l’Etat devait être mis abusivement à contribution en payant le traitement entier.
 4 Durant une période d’avancement, le membre du corps enseignant a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins deux
 ans après cette période.
 
 Chapitre VIII Sanctions
-Art. 48 Enumération
-Les sanctions disciplinaires sont les suivantes, par ordre croissant de gravité :
+Art. 48(9) Enumération
+1 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
+a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
+1° le blâme;
+b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+2° la suspension d'augmentation de traitement pendant une durée déterminée,
+3° la réduction du traitement à l'intérieur de la classe de fonction;
+c) prononcés par le Conseil d'Etat à l'encontre d'un membre du corps professoral HES nommé :
+4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
+personnelles requises pour occuper le nouveau poste,
+5° la révocation, notamment en cas de violations incompatibles avec la mission d'enseignante ou d'enseignant.
+2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
+3 mois pour la fin d'un mois.
+3 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La
+prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
+Art. 49(9) Procédure pour sanctions disciplinaires
+En général
 
-a) prononcée par le supérieur hiérarchique :
-1° l’avertissement;
-b) prononcée par la directrice générale ou le directeur général HES :
-2° le blâme;
-c) prononcées par la conseillère ou le conseiller d’Etat chargé du département :
-3° la suspension d’augmentation de traitement pendant une durée déterminée;
-4° la réduction du traitement à l’intérieur de la classe de traitement;
-d) prononcées par le Conseil d’Etat à l’égard des membres nommés du corps professoral :
-5° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du corps enseignant dispose des qualifications
-professionnelles et personnelles requises pour occuper le nouveau poste;
-6° le licenciement disciplinaire avec préavis de trois mois pour la fin d’un mois. Cette mesure peut être remplacée par la démission du membre du corps enseignant si celui-ci
-la donne après y avoir été invité;
-7° la révocation lorsque les infractions sont particulièrement graves et incompatibles avec la mission d’enseignante ou d’enseignant.
-Art. 49 Procédure de sanction
-1 Les sanctions sont précédées d’une enquête interne au département dans les cas cités à l’article 48, lettres a, b et c, et d’une enquête administrative ouverte par le Conseil d’Etat
-dans les cas cités à l’article 48, lettre d.
-2 Le licenciement et la révocation entraînent la suppression du traitement et de toutes prestations à la charge de l’Etat; ces mesures ne peuvent donner lieu à aucune indemnité. Les
-statuts de la caisse de prévoyance sont réservés.
-3 Les sanctions qui sont de la compétence d’une autorité du département sont notifiées par lettre motivée après que le membre du corps enseignant intéressé a été entendu et invité à
-se prononcer sur les faits qui lui sont reprochés.
-4 Lorsqu’il s’avère qu’un membre du corps professoral nommé est passible d’une des sanctions énumérées à l’article 48, lettre d, le Conseil d’Etat ouvre une enquête administrative qu’il
-confie à un ou plusieurs magistrats ou fonctionnaires, éventuellement à un ou plusieurs anciens magistrats ou anciens fonctionnaires.
-5 L’intéressé est informé de l’enquête dès son ouverture, et il peut se faire assister d’un conseil de son choix.
-6 Le dossier de l’enquête administrative, ainsi que la sanction proposée, sont communiqués au membre du corps professoral nommé.
-7 Une sanction prononcée par le Conseil d’Etat fait l’objet d’un arrêté motivé, notifié à l’intéressée ou à l’intéressé.
-Art. 50 Suspension provisoire pour enquête
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
+Sanctions de la compétence du département
+
+2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui
+sont reprochés et la sanction envisagée.
+Sanctions de la compétence du Conseil d'Etat – Enquête administrative
+
+3 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
+visées à l'article 48, alinéa 1, lettre c. L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
+4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
+que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
+5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
+6 Le Conseil d'Etat statue à bref délai par lettre motivée.
+7 Les statuts de la caisse de prévoyance sont réservés.
+Art. 50 Suspension provisoire(9)
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressée ou de l’intéressé,
 suspendre provisoirement le membre du corps enseignant auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l’Etat.
-4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressée ou l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation
-peut cependant agir rétroactivement au jour d’ouverture de l’enquête administrative; le licenciement disciplinaire ou la démission peut également agir rétroactivement jusqu’au terme du
-délai de trois mois pour la fin d’un mois à compter de l’ouverture de l’enquête.
+4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
+devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.(9)
 5 Les statuts de la caisse de prévoyance sont réservés.
 
-Chapitre IX Invalidité, résiliation pour motif objectivement fondé
+Chapitre IX Invalidité, résiliation pour motif fondé(9)
 Art. 51 Invalidité
 1 Le Conseil d’Etat peut mettre fin aux rapports de service lorsqu’un membre du corps enseignant n’est plus en mesure, pour des raisons de santé ou d’invalidité, de remplir les devoirs
 de sa fonction.
@@ -599,23 +604,30 @@ de sa fonction.
 de service doit être constatée à la suite d’un examen médical approfondi pratiqué par le médecin-conseil de l’Etat en collaboration avec le médecin de la caisse de prévoyance et le ou
 les médecins traitants de l’intéressée ou de l’intéressé.
 4 Les statuts de la caisse de prévoyance sont réservés.
-Art. 52 Résiliation des rapports de service pour motif objectivement fondé
-1 Le Conseil d’Etat peut, pour un motif objectivement fondé, mettre fin aux rapports de service d’un membre nommé du corps professoral.
-2 La direction générale de la Haute Ecole de Genève peut, pour motif objectivement fondé, résilier les rapports de service d'un membre du corps enseignant non nommé, dans les cas
-graves, avec effet immédiat.(2)
-3 Est considéré comme objectivement fondé tout motif dûment constaté démontrant que la poursuite des rapports de service est rendue difficile en raison :
-a) de l’inadéquation des prestations;
-b) de l’inaptitude à remplir les exigences du poste;
-c) de l’inaptitude dûment constatée à observer les devoirs généraux de la fonction.
-4 Le délai de résiliation est de 3 mois pour la fin d’un mois, sous réserve de l’alinéa 2 du présent article.
-5 Cette mesure est précédée d’une enquête interne au département. Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier
-celles relatives à l’établissement des faits (art. 18 et suivants).
-6 Le droit du membre du corps enseignant de demander à l’Etat des dommages-intérêts et sa réintégration pour licenciement injustifié demeure réservé.
-7 Les statuts de la caisse de prévoyance sont réservés.
-Art. 53 Mesure provisoire interdisant des activités en contact avec les étudiantes et étudiants
-Lorsque l’intérêt des étudiantes et étudiants l’exige, le département peut prendre des mesures provisoires. Une mesure provisoire interdisant des activités en contact avec les
-étudiantes et étudiants doit être confirmée dans les meilleurs délais par le Conseil d’Etat lorsque l’intéressée ou l’intéressé est nommé. Ces mesures ne peuvent entraîner une
-diminution de traitement de l’intéressée ou de l’intéressé.
+Art. 52(9) Résiliation des rapports de service pour motif fondé
+1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un membre du corps professoral HES nommé. La décision est motivée.
+2 Le conseiller d'Etat ou la conseillère d'Etat en charge du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps enseignant non nommé, dans les
+cas graves, avec effet immédiat.
+3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'institution, soit notamment en raison de :
+a) l'insuffisance des prestations;
+b) l'inaptitude à remplir les exigences du poste;
+c) la disparition durable d'un motif d'engagement.
+4 Le délai de résiliation est de 3 mois pour la fin d'un mois, sous réserve de l'alinéa 2 du présent article.
+5 Les statuts de la caisse de prévoyance sont réservés.
+Art. 52A(9) Reclassement
+1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
+publique, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
+l’occuper.
+2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
+3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
+4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
+5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
+6 En cas de refus, d’échec ou d'absence de reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
+7 La direction des ressources humaines du département agissant d’entente avec l’office du personnel est l’organe responsable.
+Art. 53(9) Mesures provisoires
+Lorsque l'intérêt des étudiantes et étudiants l'exige, le conseiller ou la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat peut prendre
+des mesures provisoires et en particulier éloigner le membre du corps professoral HES de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de
+l'intéressé.
 
 Chapitre X Assurances
 Art. 54(4)
@@ -624,6 +636,7 @@ Art. 55 Assurance-accidents
 l’assurance-accidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge des membres du corps enseignant.
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981 et, le cas échéant, par le règlement concernant les prestations complémentaires
+
 aux magistrats et aux membres du corps enseignant de l’Etat en cas d’accidents, du 21 décembre 1983.
 
 Chapitre XI Autres garanties en faveur du personnel
@@ -640,7 +653,6 @@ personnalité et n’appartenant pas à la fonction publique le soin de procéde
 4 A l’issue de l’enquête interne, le secrétariat général communique, à bref délai, la mesure prise à la personne plaignante et à la personne mise en cause. Cette mesure peut faire l’objet
 d’un recours au Conseil d’Etat conformément à l’article 67, alinéa 6, du présent règlement.
 Art. 58 Egalité entre femmes et hommes
-
 1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation,
 conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
 2 Les dispositions de la loi d’application de la loi cantonale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
@@ -671,12 +683,22 @@ services mettent des panneaux à disposition des organisations.
 5 Les membres du corps enseignant reçoivent l’autorisation de se réunir en dehors de leurs heures d’enseignement dans un local mis à disposition par la direction de l’école.
 Art. 63 Respect de la vie privée
 Le respect par l’employeur de la vie privée des membres du corps enseignant est garanti.
+Art. 63A(9) Entretien de service
+1 Un entretien de service entre le membre du personnel enseignant HES et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
+2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
+3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
+personnel enseignant. Dans ce dernier cas, et, lorsqu'une décision de suspension provisoire ou de révocation au sens des articles 130B, alinéa 1, et 130, alinéa 1, lettre c, de la loi sur
+l'instruction publique sont envisagées, une représentante ou un représentant de la hiérarchie supérieure conduit l'entretien. Il en va de même lorsqu'en cas d'infraction aux devoirs une
+mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique sont envisagées à titre exceptionnel.
+4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
+5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
+personnel enseignant dans le délai imparti.
 Art. 64 Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l’alinéa 2.
 2 Après l’accouchement, le délai de protection de la mère est de 20 semaines. Le fait d’être enceinte au moment de l’échéance d’un contrat n’empêche pas le renouvellement de ce
 dernier s’il a été expressément prévu.
-3 Les cas de révocation selon l’article 130, alinéa 1, lettre d, 7°, de la loi sur l’instruction publique, et de résiliation pour motif objectivement fondé avec effet immédiat selon l’article 52,
-alinéa 2, du présent règlement, demeurent réservés.
+3 Les cas de révocation, selon l'article 130, alinéa 1, lettre c, chiffre 5, de la loi sur l'instruction publique, et de résiliation pour motif fondé, selon l'article 52, alinéa 2, du présent
+règlement, avec effet immédiat, demeurent réservés.(9)
 Art. 65 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 Art. 66 Certificat
@@ -696,6 +718,13 @@ c) 1 membre choisi par la recourante ou le recourant parmi les membres du corps 
 département, qui statue définitivement.
 6 Les mesures prises par le secrétariat général du département selon l’article 57, alinéa 4, du présent règlement (protection de la personnalité) ainsi que les décisions du département
 autres que celles citées aux alinéas 1 et 5 du présent article peuvent faire l’objet d’un recours au Conseil d’Etat dans un délai de 30 jours.
+
+Art. 67A(9) Proposition de réintégration faite par l'autorité de recours
+1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
+la réintégration.
+2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
+traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois.
+3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service ou de fonction.
 
 Titre II Dispositions particulières relatives au corps professoral
 Chapitre I Dispositions communes aux membres du corps professoral HES
@@ -721,7 +750,6 @@ Art. 72 Affectation
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d’autres écoles ou établissements de formation HES en Suisse romande. (2)
 2 Le droit du département de confier à l’intéressé une fonction ou un enseignement, le cas échéant dans un autre type ou niveau d’enseignement que celui pour lequel il a été engagé,
 demeure réservé.
-
 Art. 73 Contrat
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l’intéressé par la direction de l’école.
 2 La lettre d’engagement mentionne notamment :
@@ -749,7 +777,7 @@ Non-renouvellement
 
 2 Le non-renouvellement de l’engagement n’est cependant possible que dans les cas suivants :
 a) s’il résulte de l’engagement d’une ou d’un professeur HES, d’une ou d’un chargé de cours HES ou d'une ou d'un chargé d'enseignement HES nommé; (1)
-b) si les prestations sont jugées insuffisantes ou inadéquates;
+b) si les prestations sont jugées insuffisantes; (9)
 c) en cas de suppression de possibilités d’enseignement;
 d) en cas de refus de suivre la formation didactique exigée ou si l’intéressée ou l'intéressé ne la réussit pas; (1)
 e) lorsque l’intéressée ou l'intéressé cesse de remplir une autre condition d’engagement. (1)
@@ -775,6 +803,7 @@ sous-représenté.(1)
 exigés et/ou, pour les artistes, jouit d’une notoriété artistique suprarégionale, voire internationale.
 3 Au centre de Lullier, la commission de préavis est constituée par la commission consultative instaurée selon l’article 3 du règlement du centre de Lullier, du 14 octobre 1998. Elle
 s’adjoint une représentante ou un représentant du corps enseignant HES du centre.
+
 4 Les dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965, s’appliquent.
 5 Pour les candidates et candidats des écoles genevoises de la HES-SO, la direction d’école requiert en outre le préavis du conseil des écoles genevoises de la HES-SO prévu à
 l’article 12 de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998.(2)
@@ -795,17 +824,21 @@ Art. 82 Mise à la retraite
 1 La limite d’âge est fixée à 65 ans.
 2 La mise à la retraite fait l’objet d’un arrêté du Conseil d’Etat, notifié 3 mois à l’avance.
 3 Le membre du corps enseignant qui atteint la limite d'âge peut rester en fonction jusqu'à la fin de l'année académique en cours. (5)
-Art. 83 Suppression d’emploi
-1 En cas de diminution des possibilités d’emploi d’un membre du corps professoral nommé dans le domaine d’enseignement et de recherche concerné, le département prend en charge
-les frais de recyclage qu’il impose à l’intéressé.
-2 Lorsque, pour des motifs d’organisation du domaine d’enseignement et de recherche, l’ensemble des activités d’un membre du corps professoral nommé est supprimé, le Conseil
-d’Etat peut licencier l’intéressé.
-3 Toutefois, un tel licenciement ne peut intervenir que s’il se révèle impossible de confier à l’intéressé une autre fonction correspondant à ses capacités.
-4 Le délai de licenciement est de 6 mois pour la fin d’une année académique.
-5 Le département entend préalablement le membre du corps professoral concerné.
-6 Si le membre du corps professoral licencié n’a pas droit à une pension ou à un capital-épargne, il reçoit une indemnité égale à 6 fois son dernier traitement mensuel, plus une fois son
-dernier traitement mensuel par période de 5 années passées au service de l’Etat.
-7 Les statuts de la caisse de prévoyance sont réservés.
+Art. 83(9) Suppression d’emploi
+1 En cas de diminution des possibilités d'emploi d'un membre du corps professoral nommé dans le domaine de l'enseignement et de recherche concerné, le département prend en
+charge les frais de recyclage qu'il impose à l'intéressé.
+2 Lorsque pour des motifs de réorganisation ou de restructuration du domaine d'enseignement ou de recherche, l'emploi occupé par un membre du corps professoral nommé est
+supprimé, le Conseil d'Etat peut résilier les rapports de service.
+3 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier à l'intéressé un autre emploi correspondant à ses capacités.
+4 Le membre du corps professoral est entendu.
+5 En cas de résiliation, le membre du corps professoral reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base
+par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder le
+nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
+6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
+7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
+ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux,
+du 4 décembre 1997.
+8 Les statuts de la caisse de prévoyance sont réservés.
 
 Chapitre II Professeure ou professeur HES
 Art. 84 Responsabilités
@@ -833,9 +866,9 @@ Art. 85A(1) Responsable de filière
 a) responsable de filière ou d'unité d'enseignement et de recherche;
 b) responsable de la coordination de la recherche;
 c) responsable de la coordination de l'enseignement et/ou des formations postgrades.
-2 Le mandat est confié par la présidente ou le président du département, sur proposition de la directrice ou du directeur de l'école qui tient compte du préavis des membres du corps
-professoral concerné.
-3 La durée du mandat est de quatre ans, renouvelable en principe une seule fois .
+2 Le mandat est confié par la conseillère ou le conseiller d’Etat en charge du département, sur proposition de la directrice ou du directeur de l'école qui tient compte du préavis des
+membres du corps professoral concerné.
+3 La durée du mandat est de quatre ans, renouvelable en principe une seule fois.
 4 La rémunération du mandat fait l'objet d'une majoration du traitement dans les limites fixées par le département compte tenu des directives et pratiques de l'Etat de Genève en
 matière de rémunération de prestations complémentaires à la fonction de base. Cette majoration forfaitaire tient compte de la classe de traitement de professeur HES et de l'ampleur de
 la tâche dévolue.
@@ -856,6 +889,7 @@ directions d’école et les membres du corps enseignant, y compris ceux d’aut
 4 Il participe à l’élaboration et à la mise en oeuvre des mesures de la gestion de qualité et contribue, en particulier par ses suggestions, à l’amélioration des prestations d’enseignement
 aux étudiantes et étudiants et du suivi de leur formation dans l’optique de leur réussite.
 Art. 88 Autres caractéristiques liées à la fonction
+
 1 Dans la règle, la ou le chargé de cours HES exerce une activité professionnelle ou artistique dans son domaine d’enseignement à l’extérieur de l’école.
 2 Pour son enseignement HES, il est rattaché administrativement à une école genevoise HES.
 3 La ou le chargé de cours HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
@@ -890,7 +924,6 @@ Art. 90(1) Responsabilités
 La ou le professeur invité, chargé d’un enseignement et/ou d’une recherche, exerce des fonctions analogues à celles prévues aux articles 84 et 87 du présent règlement.
 Art. 91 Autres caractéristiques liées à la fonction
 1 Il est engagé pour une période de 3 mois à 1 an. Son engagement peut exceptionnellement être renouvelé mais en aucun cas dépasser 3 ans.
-
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 
 Titre III Dispositions particulières relatives au corps intermédiaire
@@ -935,6 +968,7 @@ Art. 97 Engagement – confirmation – renouvellement éventuel
 charges familiales.
 
 Chapitre III Assistante ou assistant de recherche HES
+
 Art. 98 Responsabilités
 1 L’assistante ou l’assistant de recherche HES est un diplômé récent , engagé pour collaborer à des projets de recherche appliquée ou artistique et au transfert de technologies sous la
 direction d’une ou d’un professeur HES.
@@ -968,7 +1002,6 @@ Art. 101A(8) Vacataires
 aux conditions-cadres intercantonales.
 Art. 101B(8) Remplaçante ou remplaçant
 1 Est remplaçante ou remplaçant la personne engagée ponctuellement pour remplacer un membre du corps enseignant HES absent, en principe pendant moins d'une année
-
 académique.
 2 La remplaçante ou le remplaçant est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute école de Genève, conformément aux conditionscadres intercantonales.
 Art. 101C(8) Nature de l'engagement
@@ -1012,6 +1045,7 @@ d) faire toute remarque, critique ou suggestion propres à atteindre les buts as
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
 g) se prononcer sur les problèmes du cahier des charges général des membres du corps enseignant HES;
+
 h) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l’Etat, instituée par le règlement concernant la protection de la santé et de la sécurité du travail au sein de l’administration cantonale, du 28 juillet 1999;
 i) participer aux efforts de réadaptation des invalides et d'insertion des personnes handicapées; (1)
@@ -1049,7 +1083,6 @@ f) pour le surplus, le règlement fixant le statut du corps enseignant des écol
 4 Le membre du personnel enseignant de la Haute école de travail social et de la Haute école de santé qui est promu, au 1 er janvier 2005, à l'une des fonctions du corps professoral
 HES est mis au bénéfice des dispositions du présent règlement y relatives avec effet rétroactif au 1 er octobre 2004. Toutefois, en dérogation à l'article 39, alinéa 2, dernière phrase,
 seules les dispositions sur la promotion, à l'exception de celles de l'article 36 du présent règlement, lui sont applicables.
-
 5 La mise en application progressive du présent règlement fait l’objet de directives du département.
 Modification du 27 juin 2007
 
@@ -1099,8 +1132,9 @@ n.t. : 11/1-2, 33/3, 75/3, 82/3, 96/3, 97/1
 6. n.t. : 30/1a, 30/1b, 30/1d, 30/1f, 30/1g, 30/1j
 7. n. : 106/6; n.t. : 74/1
 8. n. : titre IIIA, chap. I du titre IIIA, 101A, 101B, 101C, 101D, chap. II du titre IIIA, 101E, 101F, chap. III du titre IIIA, 101G, chap. IV du titre IIIA, 101H;
-
 n.t. : 1/1
+9. n. : 52A, 63A, 67A;
+n.t. : 48, 49, 50 (note), 50/4, chap. IX du titre I, 52, 53, 64/3, 75/2b, 83
 
 11.05.2005 01.07.2005
 23.11.2005 01.01.2006
@@ -1108,3 +1142,4 @@ n.t. : 1/1
 01.11.2006 01.01.2007
 27.06.2007 01.09.2007
 25.07.2007 01.09.2007
+03.10.2007 11.10.2007
