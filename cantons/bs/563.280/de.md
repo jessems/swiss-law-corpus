@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.280"
 title: "Taxitarifordnung"
 lang: "de"
-version: "2007-01-14"
-source: "https://www.lexfind.ch/tolv/12887/de"
+version: "2007-10-11"
+source: "https://www.lexfind.ch/tolv/12890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3185"
 format: "pdf"
 ---
@@ -23,40 +23,28 @@ i. allgemeine tarifbestimmungen
 A. Innerhalb der Stadtgrenze (Zone A):
 1. Fahrten an Werktagen (06.00–20.00 Uhr)
 Taxe 1
-Grundtaxe . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 5.80
-Zuschlag bei Bestellfahrten . . . . . . . . .
-Fr. 2.80
+Grundtaxe . . . . . . . . . . . . . . . . . . . . . . . CHF 5.80
+Zuschlag bei Bestellfahrten . . . . . . . . . CHF 2.80
 Bestellzuschlag für Taxis mit mehr als
 vier Fahrgastplätzen und/oder einem
 Kofferraumvolumen von mehr als
-Fr. 12.30
-1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . .
-Pro km . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 3.50
-(Pro 62,50 m) . . . . . . . . . . . . . . . . . . . . .
-Fr. –.22
-Wartezeit pro Stunde . . . . . . . . . . . . . .
-Fr. 70.––
+1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . . CHF 12.80
+Pro km . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 3.50
+(Pro 62,50 m) . . . . . . . . . . . . . . . . . . . . . CHF 0.22
+Wartezeit pro Stunde . . . . . . . . . . . . . . CHF 70.00
 2. Fahrten bei Nacht (20.00–06.00 Uhr), an Sonn- und Feiertagen
 sowie jeweils ab 12.00 Uhr am Gründonnerstag, am Mittwoch
 vor Auffahrt, am 24. und am 31. Dezember
 Taxe 2
-Grundtaxe . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 5.80
-Zuschlag bei Bestellfahrten . . . . . . . . .
-Fr. 2.80
+Grundtaxe . . . . . . . . . . . . . . . . . . . . . . . CHF 5.80
+Zuschlag bei Bestellfahrten . . . . . . . . . CHF 2.80
 Bestellzuschlag für Taxis mit mehr als
 vier Fahrgastplätzen und/oder einem
 Kofferraumvolumen von mehr als
-Fr. 12.30
-1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . .
-Pro km . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 4.20
-(Pro 50 m) . . . . . . . . . . . . . . . . . . . . . . .
-Fr. –.21
-Wartezeit pro Stunde . . . . . . . . . . . . . .
-Fr. 70.––
+1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . . CHF 12.80
+Pro km . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 4.20
+(Pro 50 m) . . . . . . . . . . . . . . . . . . . . . . . CHF 0.21
+Wartezeit pro Stunde . . . . . . . . . . . . . . CHF 70.00
 
 1)
 
@@ -69,11 +57,11 @@ Diese V ist aufgehoben. Massgebend ist jetzt die Taxiverordnung vom 3. 12.
 1996, insbesondere § 23 (SG 563.210).
 4)
 § 1: Abs. 1 in der Fassung des Beschlusses des Sicherheitsdepartementes vom
-5. 12. 2006 (wirksam seit 14. 1. 2007); Abs. 2 in der Fassung des Beschlusses des
+1. 10. 2007 (wirksam seit 11. 10. 2007); Abs. 2 in der Fassung des Beschlusses des
 Polizei- und Militärdepartementes vom 31. 1. 1995 (wirksam seit 1. 2. 1995, publiziert am 11. 2. 1995).
 
 1
-1. 5. 2007 76
+1. 1. 2008 78
 
 563.280
 
@@ -81,21 +69,15 @@ Dienstleistungsgewerbe
 
 B. Ausserhalb der Stadtgrenze (Zone B):
 Taxe 2
-Grundtaxe . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 5.80
-Zuschlag bei Bestellfahrten . . . . . . . . .
-Fr. 2.80
+Grundtaxe . . . . . . . . . . . . . . . . . . . . . . . CHF 5.80
+Zuschlag bei Bestellfahrten . . . . . . . . . CHF 2.80
 Bestellzuschlag für Taxis mit mehr als
 vier Fahrgastplätzen und/oder einem
 Kofferraumvolumen von mehr als
-Fr. 12.30
-1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . .
-Pro km . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 4.20
-(Pro 50 m) . . . . . . . . . . . . . . . . . . . . . . .
-Fr. –.21
-Wartezeit pro Stunde . . . . . . . . . . . . . .
-Fr. 70.––
+1500 dm3 . . . . . . . . . . . . . . . . . . . . . . . . . CHF 12.80
+Pro km . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 4.20
+(Pro 50 m) . . . . . . . . . . . . . . . . . . . . . . . CHF 0.21
+Wartezeit pro Stunde . . . . . . . . . . . . . . CHF 70.00
 2
 Bei den vorliegenden Höchsttaxen handelt es sich um Ansätze, die in
 keinem Fall überschritten, jedoch beliebig unterschritten werden dürfen. In den zur Anwendung gelangenden Ansätzen (auch Spezialfahrten) ist in jedem Falle das Service und die Mehrwertsteuer inbegriffen.
@@ -170,4 +152,4 @@ Jetzt: Taxiverordnung vom 3. 12. 1996.
 14. 9. 2004 (wirksam seit 1. 1. 2005).
 
 3
-1. 5. 2007 76
+1. 1. 2008 78
