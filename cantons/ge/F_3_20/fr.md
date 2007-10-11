@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2007-04-12"
-source: "https://www.lexfind.ch/tolv/173325/fr"
+version: "2007-10-12"
+source: "https://www.lexfind.ch/tolv/173329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
 
 Loi sur les procédés de réclame
+(LPR)
 
 F 3 20
 
@@ -92,8 +93,8 @@ Art. 15 Taxes et redevances
 1 Les autorisations concernant les procédés de réclame situés, diffusés ou faisant saillie sur le domaine public, ne sont délivrées que contre paiement d'une taxe fixe ou d'une
 redevance annuelle.
 2 Les saillies sur le domaine public sont comptées à partir de la limite de propriété. Le mur de l'immeuble, sis à front de la voie publique, est présumé limite de propriété.
-3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu'une fois lors de la délivrance de l'autorisation.
 
+3 Les taxes fixes sont perçues pour les procédés de réclame provisoires ou temporaires. Elles ne sont perçues qu'une fois lors de la délivrance de l'autorisation.
 4 Les redevances annuelles sont dues chaque année pendant toute la durée du procédé de réclame. Elles se fractionnent par trimestre de l'année civile pour la première année. Pour
 les années suivantes, elles restent dues pour l'année entière, même si le procédé de réclame n'a existé qu'une partie de l'année.
 5 Le montant des taxes fixes et des redevances annuelles varie entre 10 F et 500 F le m 2 . Les procédés de réclame sonores, olfactifs ou autres, font l'objet de taxes fixes ou de
@@ -177,8 +178,8 @@ c) la suppression du procédé de réclame.
 2 Le Conseil d'Etat peut ordonner aux communes qu'elles prennent ces mesures administratives.
 Art. 29 Procédure
 1 La commune notifie aux intéressés, par lettre recommandée, les mesures qu'elle ordonne. Elle fixe un délai pour leur exécution, à moins qu'il n'y ait urgence.
-2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
 
+2 Elle peut procéder elle-même à la suppression immédiate des procédés de réclame installés sans autorisation sur le domaine public communal et cantonal qui relève de sa
 compétence au sens de la présente loi, sur son domaine privé et sur les parcelles privées propriétés des fondations communales sises sur son territoire.(2)
 Art. 30 Travaux d'office
 1 Si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours au moins, imparti par lettre
@@ -191,7 +192,7 @@ ni ne les libère des conséquences civiles, pénales et administratives des inf
 
 Chapitre II Sanctions
 Art. 32(2) Dispositions pénales
-1 Est passible des peines de police tout contrevenant :
+1 Est passible de l'amende tout contrevenant : (3)
 a) à la présente loi;
 b) aux règlements édictés en vertu de la présente loi;
 c) aux ordres ou autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
@@ -229,13 +230,13 @@ Art. 39 Tribunal administratif
 Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
 administrative, du 12 septembre 1985.
 
-Titre IV Dispositions finales
+Titre IV Dispositions finales et transitoires
 Art. 40 Règlements
 1 Le Conseil d'Etat édicte les dispositions relatives à l'application de la présente loi.
 2 Il arrête le tarif des émoluments, taxes fixes et redevances annuelles auxquelles sont soumises les autorisations dans les limites fixées aux articles 14 et 15.
 Art. 41 Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
-Art. 42 Disposition transitoire
+Art. 42 Dispositions transitoires
 1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent être supprimés dans un délai maximum de deux ans, sous réserve de
 l'obtention d'une autorisation.
 2 Les procédés de réclame non conformes à la présente loi, mais au bénéfice d'un contrat d'une durée supérieure à deux ans au moment de l'adoption de la présente loi peuvent être
@@ -263,9 +264,12 @@ Entrée en vigueur
 28.02.2006
 12.04.2007
 
+12.10.2007
+
+12.10.2007
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6, 7)
 2. n. : 23A, 29/2;
 n.t. : 23/2, 32, 34/1, 35, 36
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 216A/3a, B 1 01 (32/1 phr. 1)
