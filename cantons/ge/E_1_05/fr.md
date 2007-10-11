@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d’application du code civil et du code des obligations"
 lang: "fr"
-version: "2007-06-19"
-source: "https://www.lexfind.ch/tolv/175892/fr"
+version: "2007-10-12"
+source: "https://www.lexfind.ch/tolv/175893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -497,8 +497,10 @@ cadastrales volontaires.
 Art. 65B(30)
 IV. Disposition transitoire
 1 Sous réserve de l’alinéa 2, les plantations existantes à l’entrée en vigueur de la présente section 2A demeurent régies par l’ancien droit dans sa teneur au 1 er janvier 1998.
-2 L’article 64, alinéa 3, est applicable aux plantations existantes situées à plus de deux mètres de la limite parcellaire et dont la hauteur, lors de l’entrée en vigueur de la présente loi,
-s’inscrit dans un gabarit tracé à 60°.
+2 L’article 64, alinéa 3, est applicable aux plantations existantes situées à plus de deux mètres de la limite parcellaire et dont la hauteur, lors de l'entrée en vigueur du présent article, ne
+dépasse pas :
+a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
+b) 16 mètres, entre 5 et 10 mètres de cette limite. (43)
 Art. 66
 B. Clôtures
 1 Tout propriétaire peut clore son fonds sous réserve du passage nécessaire prévu à l’article 694 du code civil. (30)
@@ -519,7 +521,6 @@ Section 4(30)
 Art. 69(30)
 
 Section 5 Dérivation et utilisation des sources
-
 Art. 70 Sources
 1 Le propriétaire d’une source ne peut en changer le cours, lorsqu’elle fournit aux habitants d’une commune, village ou hameau l’eau qui leur est nécessaire; mais, si les habitants n’en
 ont pas acquis ou prescrit l’usage, le propriétaire peut réclamer une indemnité, laquelle est réglée par experts (art. 709 du code civil).
@@ -602,9 +603,9 @@ d) les créances résultant, au profit de l’Etat, des communes et des particul
 12° de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968 (art. 29); (28)
 13° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6); (42)
 14° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25); (28)
+
 15° de la loi sur la gestion des déchets, du 20 mai 1999; (31)
 16° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003; (34)
-
 17° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24). (35)
 e) les émoluments et débours du registre foncier et de la direction cantonale de la mensuration officielle; (26)
 f) les frais résultant des travaux d’office ordonnés par le géomètre cantonal. (26)
@@ -679,9 +680,9 @@ foncier.(26)
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
 
 Sous-section 2(8) Introduction du feuillet fédéral
+
 Art. 92(8) Epuration des droits
 1 L’opération d’introduction du feuillet fédéral est précédée d’une épuration des droits inscrits dans le registre foncier cantonal.
-
 2 Chaque droit est examiné et réinscrit d’office :
 a) s’il est compatible avec le droit civil;
 b) s’il n’est pas impossible à exercer par suite d’une modification de l’état des lieux;
@@ -757,10 +758,10 @@ Art. 100 (26) Réunion parcellaire volontaire
 1 Les mutations consécutives à une réunion parcellaire volontaire, au sens de la loi fédérale sur l’agriculture, du 3 octobre 1951, et aux améliorations de limites, au sens de l’article 57
 de la loi fédérale sur le droit foncier rural, du 4 octobre 1991, sont inscrites au registre foncier sans suite de frais, sur la base d’un acte authentique, dressé par un ingénieur géomètre
 officiel, accompagné d’un dossier de mutation et d’une réquisition d’inscription.
+
 2 Le dossier de mutation comprend :
 a) le plan de l’état parcellaire avant l’opération;
 b) le plan du nouvel état avec description des immeubles;
-
 c) le dossier des droits réels restreints, personnels annotés et des mentions radiés, maintenus, modifiés et nouveaux;
 d) le tableau des estimations ancien état, nouvel état et des soultes;
 e) le tableau de répartition des frais;
@@ -839,10 +840,10 @@ d) ensuite d’une mutation de projet, au sens de l’article 129 de la présent
 Art. 113 (26) Respect des limites cantonales et communales
 Les limites des biens-fonds doivent coïncider avec celles du canton et celles des communes.
 Art. 114 (26) Amélioration de limites
+
 1 Dans le cadre de l’abornement précédant un premier relevé ou un renouvellement, l’ingénieur géomètre officiel peut procéder à des améliorations de limites qui sont :
 a) les modifications de limites prévues par la législation sur les améliorations foncières et sur l’aménagement du territoire, ainsi que celles consécutives à des réunions parcellaires
 volontaires, au sens de la présente loi;
-
 b) les modifications de limites destinées à adapter celles-ci à l’état des lieux et à réduire le nombre des points limites;
 c) les réunions de biens-fonds contigus, appartenant au même propriétaire.
 2 L’ingénieur géomètre officiel invite par écrit les propriétaires qui veulent procéder à des améliorations de limites à s’annoncer au début des travaux; il peut également leur proposer
@@ -920,10 +921,10 @@ Art. 127 (26) Tableau de mutation
 mutation établi par un ingénieur géomètre officiel.
 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l’enregistrement de la mutation à la direction
 de la mensuration.
+
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu’à son dépôt au registre foncier sont arrêtés dans le règlement d’exécution de la loi et dans les directives
 techniques de la direction de la mensuration.
 4 Lorsque la matérialisation ne peut avoir lieu avant l’enregistrement de la mutation à la direction de la mensuration, l’ingénieur géomètre officiel signale le fait et procède d’office à cette
-
 matérialisation dès que possible.
 Art. 128 (26) Cas particuliers
 1 L’ingénieur géomètre officiel peut établir un dossier de mutation sans matérialisation préalable de l’abornement, le cas échéant sans levé préalable :
@@ -1005,11 +1006,11 @@ pénétrer dans des bâtiments ou d’enlever des choses.
 3 Au besoin, à la demande de la direction de la mensuration, le Procureur général requiert l’intervention de la force publique.
 Art. 140 (26) Respect des signes de démarcation
 1 Il est interdit d’enlever, de déplacer ou d’endommager sans droit :
+
 a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
 d) les points fixes ou signaux de mensuration.
-
 2 Les frais de rétablissement sont à la charge des personnes responsables.
 3 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
 
@@ -1224,3 +1225,5 @@ a. : 6/1b, 16/1c-d
 17.11.2006 27.01.2007
 42. n.t. : 80/1d 13°
 22.03.2007 19.06.2007
+43. n.t. : rectification selon 216A/3a, B 1 01 (65B/2)
+12.10.2007 12.10.2007
