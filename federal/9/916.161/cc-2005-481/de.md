@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20070501-de-pdf-a.pdf"
+version: "2007-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20071015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20071015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Inverkehrbringen von Pflanzenschutzmitteln
 (Pflanzenschutzmittelverordnung, PSMV)
-vom 18. Mai 2005 (Stand am 1. Mai 2007)
+vom 18. Mai 2005 (Stand am 15. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -2300,23 +2300,60 @@ Bewilligung nach Inkrafttreten dieser Verordnung verfügt worden ist.
 34
 
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Nov. 2005 (AS 2005 5211), Ziff. II der V
-vom 8. Nov. 2006 (AS 2006 4851) und Ziff. I der V des EVD vom 19. April 2007 (AS
-2007 1843).
+vom 8. Nov. 2006 (AS 2006 4851), Ziff. I der V des EVD vom 19. April 2007 (AS 2007
+1843) und vom 10. Sept. 2007, in Kraft seit 15. Okt. 2007 (AS 2007 4541).
+
+86-87-3
+86-86-2
+94-75-7
+90-43-7
+1214-39-7
+
+1-naphthylacetic acid
+
+2-(1-naphthyl)acetamide
+(2,4-dichlorophenoxy)acetic acid
+biphenyl-2-ol
+
+N6-benzyladenine
+
+avermectin B1
+(E)-N1-[(6-chloro-3-pyridyl)methyl]-N2-cyano-N1methylacetamidine
+S-methyl benzo[1,2,3]thiadiazol-7-carbothioate
+
+2-(1-Naphthyl)acetamide
+2,4-D
+2-Phenylphenol
+
+6-Benzyladenin
+
+Abamectin
+Acetamiprid
+
+35
+
+Aclonifen
+Aethylalkohol
+Aethylenglycolmonobuthylaether
+Alachlor
+
+Acibenzolar-S-methyl
 
 112-53-8
 112-72-1
 3100-04-7
-86-87-3
 
-1-naphthylacetic acid
+12 OH
+14 OH
+1-Methylcyclopropene
+(1-MCP)
+1-Naphthylacetic acid
 
 15972-60-8
 
 2-chloro-2’,6’-diethyl-N-methoxymethylacetanilide
 
-35
-
-Ethylene glycol monobutyl ether
+ethylene glycol monobutyl ether
 
 74070-46-5
 64-17-5
@@ -2326,43 +2363,14 @@ Ethylene glycol monobutyl ether
 
 135158-54-2
 
-Aclonifen
-Aethylalkohol
-Aethylenglycolmonobuthylaether
-Alachlor
-
-Acibenzolar-S-methyl
-
-86-86-2
-94-75-7
-90-43-7
 71751-41-2
 135410-20-7
-
-2-(1-naphthyl)acetamide
-(2,4-dichlorophenoxy)acetic acid
-biphenyl-2-ol
-avermectin B1
-(E)-N1-[(6-chloro-3-pyridyl)methyl]-N2-cyano-N1methylacetamidine
-S-methyl benzo[1,2,3]thiadiazol-7-carbothioate
-
-2-(1-Naphthyl)acetamide
-2,4-D
-2-Phenylphenol
-Abamectin
-Acetamiprid
-
-12 OH
-14 OH
-1-Methylcyclopropene
-(1-MCP)
-1-Naphthylacetic acid
 
 18881-04-4
 
 [S-(1α,2α,5α)]-4,6,6-trimethylbicyclo[3.1.1]-hept3-en-2-ol
-Dodecan-1-ol
-Tetradecan-1-ol
+dodecan-1-ol
+tetradecan-1-ol
 1-methylcyclopropene
 
 (S)-cis-Verbenol
@@ -2385,11 +2393,14 @@ Pflanzenschutzmittelverordnung
 
 597
 
+495
+649
+
+-
+
 282
 1
 246
-495
-649
 
 313
 
@@ -2407,11 +2418,14 @@ Stimulator natürlicher
 Abwehrkräfte
 Herbizid
 
+Insektizid, Akarizid
+Insektizid
+
+Phytoregulator
+
 Phytoregulator
 Herbizid
 Fungizid
-Insektizid, Akarizid
-Insektizid
 
 Phytoregulator
 
@@ -2426,6 +2440,21 @@ Besondere Bedingungen
 
 916.161
 
+ethyl (Z)-N-benzyl-N-[[methyl(1methylthioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
+2-methyl-2-(methylthio)propionaldehyde
+O-methylcarbamoyloxime
+A racemate comprising (S)-α-cyano-3-phenoxybenzyl
+(1R,3R)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate and (R)-α-cyano-3phenoxybenzyl (1S,3S)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+2,6,6-Trimethylbicyclo[3.1.1]hept-2-en
+Al2O3
+aluminium phosphide
+1-(4,6-dimethoxypyrimidin-2-yl)-3mesyl(methyl)sulfamoylurea
+N-methylbis(2,4-xylyliminomethyl)amine
+anthracene-9,10-dione
+methyl 4-aminophenylsulfonylcarbamate
+
+Alanycarb
+
 36
 
 Amitraz
@@ -2434,30 +2463,11 @@ Asulam
 Ätherische Öle
 
 alpha-Pinen
-Aluminiumfosetyl
-(Fosetyl-Al)
 Aluminiumoxid
 Aluminiumphosphid
 Amidosulfuron
 
 alpha-Cypermethrin
-
-Al2O3
-aluminium phosphide
-1-(4,6-dimethoxypyrimidin-2-yl)-3mesyl(methyl)sulfamoylurea
-N-methylbis(2,4-xylyliminomethyl)amine
-anthraquinone
-methyl 4-aminophenylsulfonylcarbamate
-
-ethyl (Z)-N-benzyl-N-[[methyl(1methylthioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
-2-methyl-2-(methylthio)propionaldehyde
-O-methylcarbamoyloxime
-A racemate comprising (S)-α-cyano-3-phenoxybenzyl
-(1R,3R)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate and (R)-α-cyano-3phenoxybenzyl (1S,3S)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-2,6,6-Trimethylbicyclo[3.1.1]hept-2-en
-Aluminium-tris-(O-ethylphosphonat)
-
-Alanycarb
 
 Aldicarb
 
@@ -2472,12 +2482,10 @@ Landwirtschaft
 84-65-1
 3337-71-1
 
+2437-95-8
 1344-28-1
 20859-73-8
 120923-37-7
-
-2437-95-8
-39148-24-8
 
 67375-30-8
 
@@ -2495,8 +2503,6 @@ CAS Nr.
 227
 515
 
-384.013
-
 454
 
 215
@@ -2510,12 +2516,10 @@ Saatbeizmittel
 Herbizid
 Wildabhaltemittel
 
+Pheromon
 Fungizid
 Rodentizid
 Herbizid
-
-Pheromon
-Fungizid
 
 Insektizid, Akarizid,
 Nematizid
@@ -2542,21 +2546,22 @@ Bentazon
 
 Balsamharz
 Benalaxyl
+Benalaxyl-M
 Benoxacor
 
-(RS)-α-cyano-4-fluoro-3-phenoxybenzyl
-(1RS,3RS;1RS,3SR)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+(1RS,3RS;1RS,3SR)-3-(2,2-Dichlorvinyl)-2,2dimethylcyclopropancarboxylsäure(SR)-α-cyano-(4fluor-3-phenoxy-phenyl)methylester
 methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate
 
 dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)10-(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8[[(2E)-2-methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
 methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4yloxy]phenyl}-3-methoxyacrylate
 –
 methyl N-phenylacetyl-N-2,6-xylyl-DL-alaninate
+Methyl N-(phenylacetyl)-N-(2,6-xylyl)-D-alaninate
 (±)-4-dichloroacetyl-3,4-dihydro-3-methyl-2H-1,4benzoxamine
 3-isopropyl-1H-2,1,3-benzothiadiazin-4(3H)-one 2,2dioxide
 [(S)-1-{[(1R)-1-(6-fluoro-1,3-benzothiazol-2yl)ethyl]carbamoyl}-2-methylpropyl]carbamic acid
-Acidium benzoicum
-Benzyl-Dodecyl-Dimethyl-Ammonium-Bromid
+benzoate
+benzyl-dodecyl-dimethyl-ammonium-bromide
 
 Azadirachtin A+B
 
@@ -2575,6 +2580,20 @@ Pflanzenschutzmittelverordnung
 
 65-85-0
 
+413615-35-7
+
+25057-89-0
+
+71626-11-4
+98243-83-5
+98730-04-2
+
+131860-33-8
+
+11141-17-6
+
+CAS Nr.
+
 413
 
 482
@@ -2586,10 +2605,8 @@ Pflanzenschutzmittelverordnung
 
 366
 
-25057-89-0
-413615-35-7
-
 416
+766
 -
 
 571
@@ -2599,15 +2616,6 @@ Pflanzenschutzmittelverordnung
 A)
 
 CIPAC Nr.
-
-71626-11-4
-98730-04-2
-
-131860-33-8
-
-11141-17-6
-
-CAS Nr.
 
 Herbizid
 
@@ -2621,6 +2629,7 @@ Fungizid
 Herbizid
 
 Wildabhaltemittel
+Fungizid
 Fungizid
 Herbizid «Safener»
 
@@ -2817,7 +2826,7 @@ mate
 thio)methylcarbamate
 5,6-dihydro-2-methyl-1,4-oxathi-ine-3-carboxanilide
 5234-68-4
-Ethyl 2-chloro-3-(2-chloro-4-fluoro-5-[4128639-02-1
+ethyl 2-chloro-3-(2-chloro-4-fluoro-5-[4128639-02-1
 (difluoromethyl)-4,5,dihydro-3-methyl-5-oxo-1H
 1,2,4,triazol-1-yl]phenyl)propanoate
 2-Ethyl-1,6-dioxaspiro[4,4]nonan
@@ -2885,7 +2894,7 @@ Isopropyl 3-chlorocarbanilate
 O,O-diethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
 O,O-dimethyl O-3,5,6-trichloro-2-pyridyl phosphorothioate
 tetrachloroterephthalic acid
-Ethyl(Z)-2-chlor-3-[2-chlor-5-(1,3-dioxo-4,5,6,7tetrahydroisoindol-2-yl)phenyl]acrylat
+ethyl(Z)-2-chlor-3-[2-chlor-5-(1,3-dioxo-4,5,6,7tetrahydroisoindol-2-yl)phenyl]acrylat
 (±)-2-[(E)-1-[(E)-3-chloroallyloxyimino]propyl]-5[2-(ethylthio)propyl]-3-hydroxycyclohex-2-enone
 prop-2-ynyl (R)-2-[4-(5-chloro-3-fluoropyridin2-yloxy)phenoxy]propionate
 3,6-bis(2-chlorophenyl)-1,2,4,5-tetrazine
@@ -3039,7 +3048,7 @@ Cycloxydim
 
 N-dimethylaminosuccinamic acid
 
-Cyanamid
+aminoformonitrile
 
 Cyanamid
 
@@ -3052,12 +3061,12 @@ Kennnummer
 
 Pflanzenschutzmittelverordnung
 
-16596-84-5
+1596-84-5
 
 121552-61-2
 66215-27-8
 
-113096-99-4
+94361-06-5
 
 52315-07-8
 
@@ -3071,7 +3080,7 @@ Pflanzenschutzmittelverordnung
 
 120116-88-3
 
-21725-46-9
+21725-46-2
 
 420-04-2
 
@@ -3130,7 +3139,7 @@ Besondere Bedingungen
 916.161
 
 d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
-Decadiencarbonsäuremethylester
+methyl ester of decadiene-carboxylic acid
 
 d-Carvon
 Decadiencarbonsäuremethylester
@@ -3138,9 +3147,10 @@ Deltamethrin
 
 42
 
-Diflubenzuron
+Dimefuron
 
-Difethialone
+Diflubenzuron
+Diflufenican
 
 Dicamba
 Dichlobenil
@@ -3184,11 +3194,12 @@ isopropyl 3,4-diethoxycarbanilate
 87130-20-9
 cis,trans-3-chloro-4-[4-methyl-2-(1H-1,2,4-triazol-1119446-68-3
 ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
-3-[(1RS,3RS:1RS,3SR)-3-(4’-bromobiphenyl-4-yl)104653-34-1
-1,2,3,4-tetrahydro-1-naphthyl]-4 hydroxy-1-benzothiin-2-one where ratios of the racemates (1RS, 3 RS) to
-(1RS;3 SR) lie in the range 0-15 to 85-100
 1-(4-chlorophenyl)-3-(2,6-difluorobenzoyl)urea
 35367-38-5
+2’,4’-difluoro-2-(α,α,α-trifluoro-m83164-33-4
+tolyloxy)nicotinanilide
+3-[4-(5-tert-butyl-2,3-dihydro-2-oxo-1,3,4-oxadiazol34205-21-5
+3-yl)-3-chlorophenyl]-1,1-dimethylurea
 
 IUPAC-Bezeichnung
 
@@ -3197,9 +3208,10 @@ Kennnummer
 
 Landwirtschaft
 
-339
+279
 
-549
+339
+462
 
 85
 73
@@ -3222,9 +3234,10 @@ Landwirtschaft
 
 CIPAC Nr.
 
-Insektizid
+Herbizid
 
-Rodentizid
+Insektizid
+Herbizid
 
 Herbizid
 Herbizid
@@ -3255,6 +3268,10 @@ Besondere Bedingungen
 Diuron
 Dodemorph
 Dodine
+E2Z13-18 Ac
+E3Z13-18 Ac
+E7Z9-12 Ac
+E8-12 Ac
 
 Diquat
 Dithianon
@@ -3265,12 +3282,6 @@ Dinocap
 Dimethomorph
 
 Dimethoate
-
-Dimethenamid-P
-
-Dimethachlor
-Dimethenamid
-
 110488-70-5
 
 60-51-5
@@ -3280,13 +3291,9 @@ Dimethenamid
 50563-36-5
 87674-68-8
 
-34205-21-5
-
-83164-33-4
-
 CAS Nr.
 
-2,6-dinitro-4-octylphenyl crotonates and 2,4-dinitro-6- 131-72-6
+2,6-dinitro-4-octylphenyl crotonates and 2,4-dinitro-6- 39300-45-3
 octylphenyl crotonates in which ’octyl’ is a mixture of 1methylheptyl,1-ethylhexyl and 1 propylpentyl groups
 1,1´-ethylene-2.2´bipyridyldiylium
 2764-72-9
@@ -3297,19 +3304,26 @@ octylphenyl crotonates in which ’octyl’ is a mixture of 1methylheptyl,1-ethy
 4-cyclododecyl-2,6-dimethylmorpholine
 1593-77-7
 1-dodecylguanidinium acetate
-197143
+2439-10-3
+E,Z-2,13 Octadecadien-1-yl acetate
+086252-74-6
+E,Z-3,13 Octadecadien-1-yl acetate
+053120-26-6
+(7E, 9Z)-dodeca-7,9-dien-1-yl acetate
+55774-32-8
+(E)-dodec-8-en-1-yl acetate
+38363-29-0
 
-2’,4’-difluoro-2-(α,α,α-trifluoro-mtolyloxy)nicotinanilide
-3-[4-(5-tert-butyl-2,3-dihydro-2-oxo-1,3,4-oxadiazol3-yl)-3-chlorophenyl]-1,1-dimethylurea
 2-chloro-N-(2-methoxyethyl)aceto-2’,6’-xylidide
 (RS)-2-chloro-N-(2,4-dimethyl-3-thienyl)-N-(2methoxy-1-methylethyl)acetamide
 S-2-chloro-N-(2,4-dimethyl-3-thienyl)-N(2-methoxy-1-methylethyl)-acetamide
 O,O-dimethyl S-methylcarbamoylmethyl phosphorodithioate
 (E,Z 4-[3-(4-chlorophenyl)-3-(3,4dimethoxyphenyl)acryloyl]morpholine
 
-Diflufenican
+Dimethachlor
+Dimethenamid
 
-Dimefuron
+Dimethenamid-P
 
 IUPAC-Bezeichnung
 
@@ -3321,6 +3335,7 @@ Pflanzenschutzmittelverordnung
 100
 300
 101
+-
 
 55
 153
@@ -3338,15 +3353,15 @@ Pflanzenschutzmittelverordnung
 688
 654
 
-279
-
-462
-
 CIPAC Nr.
 
 Herbizid
 Fungizid
 Fungizid
+Pheromon
+Pheromon
+Pheromon
+Pheromon
 
 Herbizid
 Fungizid
@@ -3364,37 +3379,28 @@ Herbizid
 Herbizid
 Herbizid
 
-Herbizid
-
-Herbizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-E,Z-2,13 Octadecadien-1-yl acetate
-E,Z-3,13 Octadecadien-1-yl acetate
-(7E, 9Z)-dodeca-7,9-dien-1-yl acetate
-(E)-dodec-8-en-1-yl acetate
 (E,E)-dodeca-8,10-dien-1-ol
 ferric phosphate
 FeO4S X H2O
 (1,4,5,6,7,7-hexachloro-8,9,10-trinorborn-5-en-2,3ylenebismethylene) sulfite
 (2RS,3SR)-1-[3-(2-chlorophenyl)-2,3-epoxy-2(4-fluorophenyl)propyl]-1H-1,2,4-triazole
-Ethansäure
+acetic acid
 2-Chloroethylphosphonic acid
 (±)-2-ethoxy-2,3-dihydro-3,3-dimethylbenzofuran5-yl methanesufonate
+2-(4-ethoxyphenyl)-2-methylpropyl 3-phenoxybenzyl
+ether
 (RS)-5-tert-butyl-2-[2-(2,6-difluorophenyl)4,5-dihydro-1,3-oxazol-4-yl]phenetole
 3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3oxazolidine-2,4-dione
 (S)-1-anilino-4-methyl-2-methylthio-4phenylimidazolin-5-one
 4-tert-butylphenethyl quinazolin-4-yl ether
 4-(4-chlorophenyl)-2-phenyl-2-(1H-1,2,4-triazol-1ylmethyl)butyronitrile
+bis[tris(2-methyl-2-phenylpropyl)tin] oxide
 
-E2Z13-18 Ac
-E3Z13-18 Ac
-E7Z9-12 Ac
-E8-12 Ac
 E8E10-12 OH (Codlemone)
 Eisen-III-Phosphat
 Eisen-II-Sulfat
@@ -3402,14 +3408,19 @@ Endosulfan
 
 44
 
+Fenbutatin oxide
+
 Fenazaquin
 Fenbuconazole
 
 Fenamidone
 
+Eukalyptusöl
 Famoxadone
 
 Etoxazole
+
+Etofenprox
 
 Essigsäure
 Ethephon
@@ -3424,6 +3435,8 @@ Kennnummer
 
 Landwirtschaft
 
+13356-08-6
+
 120928-09-8
 114369-43-6
 
@@ -3433,22 +3446,22 @@ Landwirtschaft
 
 153233-91-1
 
+80844-07-1
+
 64-19-7
 16672-87-0
 26225-79-6
 
 106325-08-0
 
-086252-74-6
-053120-26-6
-55774-32-8
-38363-29-0
 33956-49-9
 10045-86-0
 13463-43-9
 115-29-7
 
 CAS Nr.
+
+359
 
 693
 694
@@ -3459,6 +3472,8 @@ CAS Nr.
 
 623
 
+471
+
 373
 233
 
@@ -3468,14 +3483,19 @@ CAS Nr.
 
 CIPAC Nr.
 
+Akarizid
+
 Acarizide
 Fungizid
 
 Fungizid
 
+Insektizid
 Fungizid
 
 Akarizid
+
+Insektizid
 
 Herbizid
 Phytoregulator
@@ -3483,10 +3503,6 @@ Herbizid
 
 Fungizid
 
-Pheromon
-Pheromon
-Pheromon
-Pheromon
 Pheromon
 Molluskizid
 Herbizid
@@ -3521,13 +3537,12 @@ Fenpropidin
 
 67564-91-4
 
-79127-80-3
+72490-01-8
 67306-00-7
 
 122-14-5
 71283-80-2
 
-13356-08-6
 126833-17-8
 
 CAS Nr.
@@ -3543,7 +3558,6 @@ c]pyrimidine-2-sulfonanilide
 butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
 pyridyloxy)phenoxy]propionat
 
-bis[tris(2-methyl-2-phenylpropyl)tin] oxide
 1-Methyl-cyclohexanecarboxyloic acid 2,3-dichloro4-hydroxy-phenyl)-amide
 O,O-dimethyl O-4-nitro-m-tolyl phosphorothioate
 (R)-2-[4-(6-chloro-2-benzoxazol-2yloxy)phenoxy]propionate
@@ -3553,7 +3567,6 @@ ethyl 2-(4-phenoxyphenoxy)ethylcarbamate
 tert-butyl (E)-α-(1,3-dimethyl-5-phenoxypyrazol4-ylmethyleneamino-oxy)-p-toluate
 fatty acids
 
-Fenbutatin oxide
 Fenhexamid
 
 Fenitrothion
@@ -3590,7 +3603,6 @@ Fungizid
 Insektizid
 Herbizid
 
-Akarizid
 Fungizid
 
 Wirkungsart/
@@ -3612,7 +3624,6 @@ Besondere Bedingungen
 35
 484.202
 
-359
 603
 
 CIPAC Nr.
@@ -3636,8 +3647,6 @@ Flupyrsulfuron-methyl-sodium methyl 2-(4,6-dimethoxypyrimidin-2ylcarbamoylsulfam
 monosodium salt
 Fluquinconazole
 3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1yl)quinazolin-4(3H)-one
-Flurenol
-9-hydroxyfluorene-9-carboxylic acid
 Flurochloridon
 (3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-1(α,α,α-trifluoro-m-tolyl)-2-pyrrolidone
 Fluroxypyr
@@ -3647,6 +3656,8 @@ Flusilazole
 bis(4-fluorophenyl) (methyl) (1H-1,2,4-triazol1-ylmethyl)silane
 Folpet
 N-(trichloromethylthio)phthalimide
+Foramsulfuron
+1-(4, 6-dimethoxypyrimidin-2yl)-3-(2dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
 
 Fluazinam
 
@@ -3660,7 +3671,6 @@ Landwirtschaft
 746
 577.501
 474
-304
 430
 431
 431.214
@@ -3671,19 +3681,20 @@ Landwirtschaft
 361377-29-9
 144740-54-5
 136426-54-5
-467-69-6
 61213-25-0
 69377-81-7
 81406-37-3
 85509-19-9
 
 75
+659
 
 522
 
 131341-86-1
 
 133-07-3
+173159-57-4
 
 521
 
@@ -3694,12 +3705,12 @@ CIPAC Nr.
 CAS Nr.
 
 Fungizid
+Herbizid
 
 Fungizid
 
 Herbizid
 
-Herbizid
 Herbizid
 
 Fungizid
@@ -3747,11 +3758,13 @@ and carbamonitrile
 (3S,3aR,4S,4aR,7R,9aR,9bR,12S)-12-hydroxy3-methyl-6-methylene-2-oxoperhydro-4a,7-methano(3,9b-propanoazuleno/9b,3-propenoazuleno)[1,2b]furan-4-carboxylic acid
 4-[hydroxy(methyl)phosphinoyl]-DL-homoalanine
 
-1-(4, 6-dimethoxypyrimidin-2yl)-3-(2dimethylcarbamoyl-5-formamidophenylsulfonyl)urea
+ethyl hydrogen phosphonate
+Variante: Aluminiumfosetyl (Fosetyl-Al)
+Aluminium-tris-(O-ethylphosphonat)
 2-(2-furyl)benzimidazole
-Butyl 2,3-dihydro-2,2-dimethylbenzofuran-7-yl N,N’dimethyl-N,N’-thiodicarbamate
+butyl 2,3-dihydro-2,2-dimethylbenzofuran-7-yl N,N’dimethyl-N,N’-thiodicarbamate
 
-Foramsulfuron
+Fosetyl
 
 Fuberidazole
 Furathiocarb
@@ -3778,7 +3791,8 @@ Pflanzenschutzmittelverordnung
 3878-19-1
 65907-30-4
 
-173159-57-4
+15845-66-6
+39148-24-8
 
 CAS Nr.
 
@@ -3796,7 +3810,8 @@ CAS Nr.
 525
 434
 
-659
+384
+384.013
 
 CIPAC Nr.
 
@@ -3816,7 +3831,7 @@ Phytoregulator
 Fungizid
 Insektizid
 
-Herbizid
+Fungizid
 
 Wirkungsart/
 Besondere Bedingungen
@@ -3842,7 +3857,7 @@ Hexythiazox
 
 Hexaflumuron
 
-Hexaconazole
+Hexaconazol
 
 7-chlorobicyclo[3.2.0]hepta-2,6-dien-6-yl dimethyl
 23560-59-0
@@ -3936,20 +3951,13 @@ Besondere Bedingungen
 
 49
 
-Kupfer (als Hydroxid)
-Kupfer (als Hydroxidcalciumchlorid)
-Kupfer (als Kalkpräparat)
-A mixture of calcium hydroxide and copper(II) sulfate
-Kupfer (als Octanoat)
-copper octanoate
-
+Japan Myths Oil
 Kaliseife
 Kaliumbicarbonat
 Kaliumnitrat (Kalisalpeter)
 Kaolin
 Kieselsand
-Kieselsäure, Tonmineralien,
-Haftmittel
+Kieselsäure
 Kreide und Weisskalkhydrat
 Kresoxim-methyl
 
@@ -3958,88 +3966,15 @@ Isoproturon
 Isoxadifen-ethyl
 Isoxaflutole
 
-methyl (E)-2-methoxyimino-[2-(otolyloxymethyl)phenyl]acetate
-copper hydroxide
+298-14-6
+7757-79-1
+1332-58-7
 
-3-(3,5-dichlorophenyl)-N-isopropyl-2,4dioxoimidazolidine-1-carboxamide
-{2-Methyl-1-[1-(4-methylphenyl)-ethylcarbonyl]propyl}-carbamic acid isopropyl ester
-(S)-2-methyl-6-methyleneocta-2,7-dien-4-ol
-3-(4-isopropylphenyl)-1,1-dimethylurea
-Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
-5-cyclopropyl-1,2-oxazol-4-yl α,α,α-trifluoro2-mesyl-p-tolyl ketone
-Kaliumsalze natürlicher Fettsäuren
-Potassium hydrogencarbonate
-KNO3
-Kaolin (CA-Name)
-
-Iprodione
-
-Iprovalicarb
-
-IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Pflanzenschutzmittelverordnung
-
-44.407
-
-8011-63-0
-20543-04-8
-
-Fungizid
-Fungizid
-
-Fungizid, Bakterizid
-Fungizid, Bakterizid
-
-Wundverschlussmittel
-Fungizid
-
-568
-44.305
--
-
-Fungizid
-Fungizid
-Rodentizid
-Insektizid
-Wildabhaltemittel
-Wundverschlussmittel
-
-Insektizid
-Herbizid
-Herbizid «Safener»
-Herbizid
-
-Fungizid
-
-Fungizid
-
-Wirkungsart/
-Besondere Bedingungen
-
-–
--
-
-336
-666.202
-575
-
-620
-
-278
-
-CIPAC Nr.
-
-20457-59-2
-
+471-34-1
 143390-89-0
 
-298-14-6
-77757-79-1
-1332-58-7
+calcium carbonate
+methyl (E)-2-methoxyimino-[2-(otolyloxymethyl)phenyl]acetate
 
 35628-00-3
 34123-59-6
@@ -4052,61 +3987,361 @@ CIPAC Nr.
 
 CAS Nr.
 
+potassium hydrogencarbonate
+KNO3
+Kaolin (CA-Name)
+
+3-(3,5-dichlorophenyl)-N-isopropyl-2,4dioxoimidazolidine-1-carboxamide
+{2-Methyl-1-[1-(4-methylphenyl)-ethylcarbonyl]propyl}-carbamic acid isopropyl ester
+(S)-2-methyl-6-methyleneocta-2,7-dien-4-ol
+3-(4-isopropylphenyl)-1,1-dimethylurea
+Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
+5-cyclopropyl-1,2-oxazol-4-yl α,α,α-trifluoro2-mesyl-p-tolyl ketone
+
+Iprodione
+
+Iprovalicarb
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Pflanzenschutzmittelverordnung
+
+–
+568
+
+336
+666.202
+575
+
+620
+
+278
+
+CIPAC Nr.
+
+Insektizid
+Fungizid
+Fungizid
+Rodentizid
+Insektizid
+Wildabhaltemittel
+Wundverschlussmittel
+Wundverschlussmittel
+Fungizid
+
+Insektizid
+Herbizid
+Herbizid «Safener»
+Herbizid
+
+Fungizid
+
+Fungizid
+
+Wirkungsart/
+Besondere Bedingungen
+
 916.161
 
-3-(3,4-dichlorophenyl)-1-methoxy-1-methylurea
-(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]-3-(2,6-difluorobenzoyl)urea
-Trimagnesiumdiphosphid
-
-L-α-Phosphatidyl choline
-3-cyclohexyl-1,5,6,7-tetrahydrocyclopentapyrimidine2,4(3H)-dione
-4-Isopropenyl-1-metyhlcyclohexen
-
 50
-
-Maleïnsäurehydrazin-cholinat 1,2-Dihydro-3,6-pyridazindion-cholinate
-
-Magnesiumphosphid
-
-Linuron
-Lufenuron
 
 Limonen
 
 Lecithin
 Lenacil
 
-12057-74-8
+Laminarin
 
-(+)-L: 598927-5
-330-55-2
-103055-07-8
+L-α-Phosphatidyl choline
+3-cyclohexyl-1,5,6,7-tetrahydrocyclopentapyrimidine2,4(3H)-dione
+4-isopropenyl-1-metyhlcyclohexene
 
-8002-43-5
-96639
-
-9008-22-4
-
-7758-98-7
-91465-08-6
-
-copper sulfate
+copper
+Variante (als Karbonat, basisch):
+[μ-[carbonato(2−)-κO:κO′]]dihydroxydicopper
+Variante (als Hydroxid): copper(II) hydroxide
+Variante (als Hydroxidcalciumchlorid)
+Variante (als Kalkpräparat): A mixture of calcium
+hydroxide and copper(II) sulfate
+Variante (als Naphthenat): copper naphthenate
+Variante (als Octanoat): copper octanoate
+Variante (als Oxychlorid): dicopper chloride
+trihydroxide
+Variante (als Sulfat): copper(II) tetraoxosulfate
+Variante (Tetrakupferhexahydroxidsulfat):
+cupric sulfate-tricupric hydroxide
 (S)-α-cyano-3-phenoxybenzyl (Z)-(1R,3R)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate and (R)-α-cyano-3phenoxybenzyl (Z)-(1S,3S)-3-(2-chloro-3,3,3trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 (1-3)-13-D-glucan
 
-Laminarin
+Kupfer
 
-1332-40-7
-7758-98-7
-
-dicopper chloride trihydroxide
-copper oxide sulfate-
-
-Kupfer (als Oxychlorid)
-Kupfer (als Oxysulfat)
-Kupfer (als Salzmischung)
-Kupfer (als Sulfat)
 Lambda-Cyhalothrin
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Landwirtschaft
+
+44.306
+-
+
+7758-98-7
+1333-22-8
+
+5989-27-5
+
+8002-43-5
+2164-08-1
+
+9008-22-4
+
+-
+
+163
+
+671
+
+Pheromon
+
+Stimulator natürlicher
+Abwehrkräfte
+Fungizid
+Herbizid
+
+Insektizid
+
+Fungizid, Bakterizid
+Fungizid
+
+44.407
+44.602
+
+1338-02-9
+20543-04-8
+1332-40-7
+
+463
+
+Fungizid
+Fungizid
+Fungizid
+
+44.604
+
+8011-63-0
+
+91465-08-6
+
+Fungizid, Bakterizid
+Fungizid, Bakterizid
+Fungizid
+
+44.305
+
+20427-59-2
+
+Fungizid
+Fungizid
+
+Wirkungsart/
+Besondere Bedingungen
+
+44
+-
+
+CIPAC Nr.
+
+12002-03-8
+12069-69-1
+
+CAS Nr.
+
+916.161
+
+3-(3,4-dichlorophenyl)-1-methoxy-1-methylurea
+(RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]-3-(2,6-difluorobenzoyl)urea
+trimagnesium diphosphide
+
+Linuron
+Lufenuron
+
+51
+
+Maleïnsäurehydrazin-cholinat 1,2-Dihydro-3,6-pyridazindion-cholinate
+Mancozeb
+manganese ethylenebis(dithiocarbamate) (polymeric)
+complex with zinc salt
+Maneb
+manganese ethylenebis(ditiocarbamate) (polymeric)
+MCPA
+(4-chloro-2-methylphenoxy)acetic acid
+MCPB
+4-(4-chloro-o-tolyloxy)butyric acid
+Mecoprop-P
+(R)-2-(4-chloro-o-tolyloxy)propionic acid
+Mefenpyr-Diethyl
+diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2pyrazoline-3,5-dicarboxylate
+Mepanipyrim
+N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
+Mepiquat
+1,1-dimethylpiperidinium
+Variante: Mepiquat-chloride
+Mepronil
+3’-isopropoxy-o-toluanilide
+Mesosulfuron-methyl
+methyl 2-[3-(4,6-dimethoxypyrimidin-2yl)ureidosulfonyl]-4methanesulfonamidomethylbenzoate
+Mesotrione
+2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione
+Metalaxyl-M
+methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
+Metaldehyd
+r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
+
+Magnesiumphosphid
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Pflanzenschutzmittelverordnung
+
+61
+2
+50
+475
+651.229
+611
+440
+440.302
+533
+663.201
+625
+580
+62
+
+110235-47-7
+15302-91-7
+24307-26-4
+55814-41-0
+208465-21-8
+104206-82-8
+70630-17-0
+108-62-3
+
+34
+
+228
+
+76
+704
+
+CIPAC Nr.
+
+12427-38-2
+94-74-6
+94-81-5
+16484-77-8
+135590-91-9
+
+8018-01-7
+
+12057-74-8
+
+330-55-2
+103055-07-8
+
+CAS Nr.
+
+Herbizid
+Fungizid
+Molluskizid
+
+Fungizid
+Herbizid
+
+Fungizid
+Phytoregulator
+
+Fungizid
+Herbizid
+Herbizid
+Herbizid
+Herbizid «Safener»
+
+Mittel zum Schutz von
+Erntegütern
+Phytoregulator
+Fungizid
+
+Herbizid
+Insektizid, Akarizid
+
+Wirkungsart/
+Besondere Bedingungen
+
+916.161
+
+52
+
+Metribuzin
+
+Metoxuron
+Metrafenon
+
+Metobromuron
+Metosulam
+
+Methiocarb (Mercaptodimethur)
+Methomyl
+Methoxyfenozide
+Methylbutenol
+Metiram
+
+Methabenzthiazuron
+Methidathion
+
+Metazachlor
+Metconazole
+
+S-methyl N-(methylcarbamoyloxy)thioacetimidate
+16752-77-5
+N-tert-butyl-N′-(3-methoxy-o-toluoyl)-3,5-xylohydrazide 161050-58-4
+2-methyl-3-buten-2-ol
+115-18-4
+zinc ammoniate ethylenebis(dithiocarbamate) – poly
+9006-42-2
+(ethylenethiuram disulfide)
+3-(4-bromophenyl)-1-methoxy-1-methylurea
+3060-89-7
+N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy139528-85-1
+[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
+3-(3-chloro-4-methoxyphenyl)-1,1-dimethylurea
+19937-59-8
+3′-bromo-2,3,4,6′-tetramethoxy-2′,6220899-03-6
+dimethylbenzophenone
+4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,421087-64-9
+triazin-5-one
+
+4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
+5-one
+2-chloro-N-(pyrazol-1-ylmethyl)acet-2’,6’-xylidide
+67129-08-2
+(1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
+(1H-1,2,4-triazol-1ylmethyl)cyclopentanol
+1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
+18691-97-9
+S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3950-37-8
+ylmethyl O,O-dimethyl phosphorodithioate
+4-methylthio-3,5-xylyl methylcarbamate
+2032-65-7
+
+Metamitron
 
 CAS Nr.
 
@@ -4117,119 +4352,44 @@ Kennnummer
 
 Landwirtschaft
 
--
+283
 
-228
+219
+752
 
-76
-704
+168
+707
 
--
+Herbizid
 
-163
+Herbizid
+Fungizid
 
-671
+Herbizid
+Herbizid
 
-44.602
-44.306
-463
+Molluskizid,
+Insektizid, Akarizid
+Insektizid, Akarizid
+Insektizid
+Pheromon
+Fungizid
 
-CIPAC Nr.
-
-Mittel zum Schutz von
-Erntegütern
-Phytoregulator
+165
+264
+656
+478
 
 Herbizid
 Insektizid, Akarizid
 
-Pheromon
-
-Stimulator natürlicher
-Abwehrkräfte
-Fungizid
 Herbizid
+Fungizid
 
-Fungizid
-Fungizid, Bakterizid
-Fungizid
-Fungizid, Bakterizid
-Insektizid
+Herbizid
 
 Wirkungsart/
 Besondere Bedingungen
-
-916.161
-
-51
-
-Methabenzthiazuron
-Methidathion
-
-Metazachlor
-Metconazole
-
-Mesotrione
-Metalaxyl-M
-Metaldehyd
-Metamitron
-
-Mepanipyrim
-Mepronil
-Mesosulfuron-methyl
-
-Maneb
-MCPA
-MCPB
-Mecoprop-P
-Mefenpyr-Diethyl
-
-manganese ethylenebis(dithiocarbamate) (polymeric)
-2234562
-complex with zinc salt
-manganese ethylenebis(ditiocarbamate) (polymeric)
-12427-38-2
-(4-chloro-2-methylphenoxy)acetic acid
-94-74-6
-4-(4-chloro-o-tolyloxy)butyric acid
-10443-70-6
-(R)-2-(4-chloro-o-tolyloxy)propionic acid
-16484-77-8
-diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2135590-91-9
-pyrazoline-3,5-dicarboxylate
-N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
-110235-47-7
-3’-isopropoxy-o-toluanilide
-55814-41-0
-Methyl 2-[3-(4,6-dimethoxypyrimidin-2208465-21-8
-yl)ureidosulfonyl]-4methanesulfonamidomethylbenzoate
-2-(4-mesyl-2-nitrobenzoyl)cyclohexane-1,3-dione
-104206-82-8
-methyl N-(methocyacetyl)-N-2,6-xylyl-D-alaninate
-70630-17-0
-r-2,c-4,c-6,c-8-tetramethyl-1,3,5,7-tetroxocane
-108-62-3
-4-amino-4,5-dihydro-3-methyl-6-phenyl-1,2,4-triazin41394-05-2
-5-one
-2-chloro-N-(pyrazol-1-ylmethyl)acet-2’,6’-xylidide
-67129-08-2
-(1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1- 125116-23-6
-(1H-1,2,4-triazol-1ylmethyl)cyclopentanol
-1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
-186913-97-9
-S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3950-37-8
-ylmethyl O,O-dimethyl phosphorodithioate
-
-Mancozeb
-
-CAS Nr.
-
-IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Pflanzenschutzmittelverordnung
 
 201
 193
@@ -4237,59 +4397,22 @@ Pflanzenschutzmittelverordnung
 411
 706
 
-625
-580
-62
 381
-
-611
-533
-663.201
-
-61
-2
-50
-475
-651.229
-
-34
 
 CIPAC Nr.
 
-Herbizid
-Insektizid, Akarizid
-
-Herbizid
-Fungizid
-
-Herbizid
-Fungizid
-Molluskizid
-Herbizid
-
-Fungizid
-Fungizid
-Herbizid
-
-Fungizid
-Herbizid
-Herbizid
-Herbizid
-Herbizid «Safener»
-
-Fungizid
-
-Wirkungsart/
-Besondere Bedingungen
-
 916.161
 
-2032-65-7
-
-52
+53
 
 Napropamide
 Natriumhexafluorosilikat
+Naturharze
+Nicosulfuron
+
+2-(4,6-dimethoxypyrimidin-2-ylcarbamoylsulfamoyl)N,N-dimethylnicotinamide
+
+111991-09-4
 
 15299-99-7
 16893-85-9
@@ -4297,7 +4420,7 @@ Natriumhexafluorosilikat
 88671-89-0
 
 271
--
+709
 
 442
 
@@ -4314,70 +4437,40 @@ Sodium silicoflurid
 
 -
 
+660
+
 441.201
-
-219
-283
-
-168
-707
-
-264
-656
-478
-
-165
 
 CIPAC Nr.
 
 Mineralöl / Petroleum oils
 
-Metsulfuron-methyl
+Milbemectin
 
-Metoxuron
-Metribuzin
-
-Metobromuron
-Metosulam
-
-4-methylthio-3,5-xylyl methylcarbamate
-
-Methiocarb (Mercaptodimethur)
-Methomyl
-Methoxyfenozide
-Methylbutenol
-Metiram
-
-CAS Nr.
-
-S-methyl N-(methylcarbamoyloxy)thioacetimidate
-16752-77-5
-N-tert-butyl-N′-(3-methoxy-o-toluoyl)-3,5-xylohydrazide 161050-58-4
-2-methyl-3-buten-2-ol
-115-18-4
-zinc ammoniate ethylenebis(dithiocarbamate) – poly
-9006-42-2
-(ethylenethiuram disulfide)
-3-(4-bromophenyl)-1-methoxy-1-methylurea
-3060-89-7
-N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy139528-85-1
-[1,2,4]triazolo[1,5-a]pyrimidine-2-sulphonamide
-3-(3-chloro-4-methoxyphenyl)-1,1-dimethylurea
-19937-59-8
-4-amino-6-tert-butyl-4,5-dihydro-3-methylthio-1,2,421087-64-9
-triazin-5-one
 methyl-2-[[[[(4-methoxy-6-methyl-1,3,5-triazin-zyl)74223-64-6
 amino]carbonyl]amino]sulfonil]benzoate
+51596-10-2
+mixture of 70% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-6′-ethyl-21,24- (milbemycin A3)
+dihydroxy-5′,11,13,22-tetramethyl-(3,7,19+ 51596-11-3
+trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
+10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
+and 30% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-21,24dihydroxy-5′,6′,11,13,22-pentamethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
+
+Metsulfuron-methyl
+
+CAS Nr.
 
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Herbizid
 Insektizid
+Wildabhaltemittel
+Herbizid
 
 Fungizid
 
@@ -4386,38 +4479,50 @@ Herbizid
 Wildabhaltemittel
 Wildabhaltemittel
 
-Herbizid
+Akarizid, Insektizid
 
 Herbizid
-Herbizid
-
-Herbizid
-Herbizid
-
-Molluskizid,
-Insektizid, Akarizid
-Insektizid, Akarizid
-Insektizid
-Pheromon
-Fungizid
 
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-53
+54
+
+Phenmedipham
 
 Paraffinöl
-Parathion-methyl
 Parfümöl
 Penconazole
 Pencycuron
+Pendimethalin
+Pethoxamid
 
 Paclobutrazol
 
 Oxychinolin
 Oxyfluorfen
+
+1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
+1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
+N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
+2-chloro-N-(2-ethoxyethyl)-N-(2-methyl-1-phenylprop1-enyl)acetamide
+methyl 3-(3-methylcarbaniloyloxy)carbanilate
+
+(Fenchelöl)
+S-2-chlorobenzyl diethylthiocarbamate
+2-phenylphenol
+3,5-dinitro-N4,N4-dipropylsulfanilamide
+oxetan-3-yl 2-[(4,6-dimethylpyridin-2-yl)carbamoylsulfamoyl]-benzoate
+8-Hydrochinolinsulfat
+2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4nitrophenyl ether
+(2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H1,2,4-triazol-1-yl) pentan-3-ol
+
+(±)-1-[3-chloro-4-(1,1,2-trifluoro-2trifluoromethoxyethoxy)phenyl-3-(2,6difluorobenzoyl)urea
+octanoic acid
+
+Novaluron
 
 Octansäure (als Na- und
 Fe-Salz)
@@ -4427,23 +4532,21 @@ Orthophenylphenol
 Oryzalin
 Oxasulfuron
 
-Novaluron
-
-Naturharze
-Nicosulfuron
+IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
-8012-95-1
-298-00-0
+13684-63-4
+
 66246-88-6
 66063-05-6
+40487-42-1
+106700-29-2
 
-1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
-1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
+8012-95-1
 
 76738-62-0
 
@@ -4459,30 +4562,14 @@ Pflanzenschutzmittelverordnung
 
 116714-46-6
 
-111991-09-4
-
 CAS Nr.
 
-O,O-dimethyl O-4-nitrophenyl phosphorothioate
+77
 
-Fenchelöl / huile de fenouil
-S-2-chlorobenzyl diethylthiocarbamate
-Orthophenylphenol
-3,5-dinitro-N4,N4-dipropylsulfanilamide
-oxetan-3-yl 2-[(4,6-dimethylpyridin-2-yl)carbamoylsulfamoyl]-benzoate
-8-Hydrochinolinsulfat
-2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4nitrophenyl ether
-(2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H1,2,4-triazol-1-yl) pentan-3-ol
-
-2-(4,6-dimethoxypyrimidin-2-ylcarbamoylsulfamoyl)N,N-dimethylnicotinamide
-(±)-1-[3-chloro-4-(1,1,2-trifluoro-2trifluoromethoxyethoxy)phenyl-3-(2,6difluorobenzoyl)urea
-octanoic acid
-
-IUPAC-Bezeichnung
-
-487
 446
 402
+357
+665
 
 445
 
@@ -4495,15 +4582,16 @@ IUPAC-Bezeichnung
 
 672
 
-709
-
 CIPAC Nr.
 
 Herbizid
-Insektizid
+
+Herbizid
 Wildabhaltemittel
 Fungizid
 Saatbeizmittel
+Herbizid
+Herbizid
 
 Phytoregulator
 
@@ -4520,21 +4608,21 @@ Wundverschlussmittel
 
 Insektizid
 
-Wildabhaltemittel
-Herbizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-54
+55
+
+Propiconazole
 
 Propachlor
+Propamocarb-hydrochlorid
+Propaquizafop
 
 Prohexadione-Calcium
 
-Polymer-Verbindungen
 Prochloraz
 
 Pirimiphos-methyl
@@ -4548,60 +4636,51 @@ Pinoxaden
 Phosmet
 Picoxystrobin
 
-29232-93-7
-
-51-03-6
-23103-98-2
-
-31393-98-3
-243973-20-8
-
-732-11-6
-117428-22-5
-
-13684-63-4
+S-6-chloro-2,3-dihydro-2-oxobenzoxazol-3-ylmethyl
 2310-17-0
-
-40487-42-1
-106700-29-2
-
-CAS Nr.
-
+O,O-diethylphosphorodithioate
+O,O-dimethyl S-phthalimidomethyl phosphorodithioate 732-11-6
+methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2117428-22-5
+pyridyloxymethyl)phenyl]acrylate
+di-1-p-menthene
+31393-98-3
+8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo243973-20-8
+7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
+2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
+51-03-6
+2-dimethylamino-5,6-dimethylpyrimidin-4-yl
+23103-98-2
+dimethylcarbamate
+O,O-dimethyl O-2-diethylamino-6-methylpyrimidin29232-93-7
+4-yl phosphorothioate
 N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]imidazole- 67747-09-5
 1-carboxamide
 calcium 3-oxido-5-oxo-4-propionylcyclohex-3127277-53-6
 enecarboxylate
 2-chloro-N-isopropylacetanilide
 1918-16-7
+propyl 3-(dimethylamino)propylcarbamate hydrochloride 25606-41-1
+2-isopropylideneamino-oxyethyl (R)-2-[4-(6111479-05-1
+chloroquinoxalin-2-yloxy)phenoxy]propionate
+(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2- 60207-90-1
+ylmethyl]-1H-1,2,4-triazole
 
-N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
-2-chloro-N-(2-ethoxyethyl)-N-(2-methyl-1-phenylprop1-enyl)acetamide
-methyl 3-(3-methylcarbaniloyloxy)carbanilate
-S-6-chloro-2,3-dihydro-2-oxobenzoxazol-3-ylmethyl
-O,O-diethylphosphorodithioate
-O,O-dimethyl S-phthalimidomethyl phosphorodithioate
-Methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2pyridyloxymethyl)phenyl]acrylate
-di-1-p-menthene
-8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
-2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
-2-dimethylamino-5,6-dimethylpyrimidin-4-yl
-dimethylcarbamate
-O,O-dimethyl O-2-diethylamino-6-methylpyrimidin4-yl phosphorothioate
+Phosalon
 
-Pendimethalin
-Pethoxamid
-
-Phenmedipham
-Phosalone
+CAS Nr.
 
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
+
+408
 
 176
+399.601
+713
 
 567.020
 
@@ -4617,19 +4696,18 @@ Landwirtschaft
 318
 628
 
-77
 109
-
-357
-665
 
 CIPAC Nr.
 
+Fungizid
+
+Herbizid
+Fungizid
 Herbizid
 
 Phytoregulator
 
-Insektizid
 Fungizid
 
 Insektizid, Akarizid
@@ -4643,18 +4721,18 @@ Herbizid
 Insektizid, Akarizid
 Fungizid
 
-Herbizid
 Insektizid, Akarizid
-
-Herbizid
-Herbizid
 
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-55
+56
+
+Pyridate
+Pyrimethanil
+Quarzsand
 
 Pyrethrine
 
@@ -4667,15 +4745,15 @@ Pymetrozine
 Proteine
 Prothioconazole
 
-Propyzamide
-Proquinazid
-Prosulfocarb
-Prosulfuron
+23950-58-5
+189278-12-4
+52888-80-9
+94125-34-5
 
-Propineb
-Propoxycarbazone-sodium
+12071-83-9
+181274-15-7
 
-Propiconazole
+CAS Nr.
 
 (RS)-2-[2-(1-chlorocyclopropyl)-3-(2-chlorophenyl)-2- 178928-70-6
 hydroxypropyl]-2,4-dihydro-1,2,4-triazole-3-thione
@@ -4685,39 +4763,38 @@ methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3175013-18-0
 yl]oxymethyl}phenyl) N-methoxy carbamate
 ethyl 2-chloro-5-(4-chloro-5-difluoromethoxy-1129630-17-7
 methylpyrazol-3-yl)-4-fluorophenoxyacetate
-Pyrethrins
-121-21-1
+(Z)-(S)-2-methyl-4-oxo-3-(penta-2,4-dienyl)cyclopent-2- 121-21-1
+enyl (1R,3R)-2,2-dimethyl-3-(2-methylprop-1enyl)cyclopropanecarboxylate
+6-chloro-3-phenylpyridazin-4-yl S-octyl thiocarbonate 55512-33-9
+N-(4,6-dimethylpyrimidin-2-yl)aniline
+53112-28-0
 
-propyl 3-(dimethylamino)propylcarbamate hydrochloride 25606-41-1
-2-isopropylideneamino-oxyethyl (R)-2-[4-(6111479-05-1
-chloroquinoxalin-2-yloxy)phenoxy]propionate
-(±)-1-[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2- 60207-90-1
-ylmethyl]-1H-1,2,4-triazole
 polymeric zinc propylenebis(dithiocarbamate)
-12071-83-9
-methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H- 181274-15-7
-1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate,
+methyl 2-(4,5-dihydro-4-methyl-5-oxo-3-propoxy-1H1,2,4-triazol-1-yl)carboxamidosulfonylbenzoate,
 sodium salt
 3,5-dichloro-N-(1,1-dimethylpropynyl)benzamide
-23950-58-5
 6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one
-189278-12-4
 S-benzyl dipropylthiocarbamate
-52888-80-9
-1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3- 94125-34-5
-trifluoropropyl)-phenylsulfonyl]-urea
+1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3trifluoropropyl)-phenylsulfonyl]-urea
 
-Propamocarb-hydrochlorid
-Propaquizafop
+Propineb
+Propoxycarbazone-sodium
 
-CAS Nr.
+Propyzamide
+Proquinazid
+Prosulfocarb
+Prosulfuron
 
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
+
+447
+714
+-
 
 32
 
@@ -4737,12 +4814,11 @@ Pflanzenschutzmittelverordnung
 177
 655.011
 
-408
-
-399.601
-713
-
 CIPAC Nr.
+
+Herbizid
+Fungizid
+Wildabhaltemittel
 
 Insektizid, Akarizid
 
@@ -4763,20 +4839,18 @@ Herbizid
 Fungizid
 Herbizid
 
-Fungizid
-
-Fungizid
-Herbizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-56
+57
+
+Spiroxamine
 
 Sojaöl epoxidiert
 Spinosad
+Spirodiclofen
 
 Schachtelhalmextrakt
 Schwefel
@@ -4790,77 +4864,79 @@ Rotenon
 Rapsöl
 Rimsulfuron
 
-6-chloro-3-phenylpyridazin-4-yl S-octyl thiocarbonate
-N-(4,6-dimethylpyrimidin-2-yl)aniline
-Quarzsand
-
-Pyridate
-Pyrimethanil
-Quarzsand
 Quassiaextrakt
 Quinoclamine
 Quinoxyfen
 Quizalofop-P-ethyl
 
-55512-33-9
-53112-28-0
-
-CAS Nr.
-
-mixture of spinosyn A and spinosyn D
-
-168316-95-8
-
-2-amino-3-chloro-1,4-naphthoquinone
-2797-51-5
-5,7-dichloro-4-quinolyl-4-fluorophenyl ether
-124495-18-7
-ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
-100646-51-3
-propionate
-rapeseed oil
-68187-84-8
-1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2122931-48-0
-pyridylsulfonyl)urea
-(2R,6aS,12aS)-1,2,6,6a,12, 12a-hexahydro-283-79-4
-isopropenyl-8,9-dimethoxychromeno[3,4-b]furo[2,3h]chromen-6-one
-Equisetum-Extrakt
-sulfur
-7704-34-9
-Aluminiumsulfate
-10043-01-3
-fatty acid glycerol ester
-Silikate
-7631-86-9
-(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
-1-methyl-ethyl)-acetamide
-
-IUPAC-Bezeichnung
-
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
+
+38
+
+83-79-4
+
+mixture of spinosyn A and spinosyn D
+3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3en-4-yl 2,2 dimethylbutyrate
+8-tert-butyl-1,4-dioxaspiro[4.5]decan-2ylmethyl(ethyl)(propyl)amine
+
+118134-30-8
+
+168316-95-8
+148477-71-8
+
+572
 
 636
+737
 
 18
 607
 
-38
-
 716
 
-447
-714
 648
 566
 641.202
 
 CIPAC Nr.
 
+68187-84-8
+122931-48-0
+
+2797-51-5
+124495-18-7
+100646-51-3
+
+CAS Nr.
+
+sulfur
+7704-34-9
+sulfuric acid
+10043-01-3
+fatty acid glycerol ester
+silicium dioxide
+7631-86-9
+(S)-2-chloro-N-(2-ethyl-6-methyl-phenyl)-N-(2methoxy- 87392-12-9
+1-methyl-ethyl)-acetamide
+
+2-amino-3-chloro-1,4-naphthoquinone
+5,7-dichloro-4-quinolyl-4-fluorophenyl ether
+ethyl (R)-2-[4-(6-chlorquinoxalin-2-yloxy) phenoxy]
+propionate
+rapeseed oil
+1-(4,6-dimethoxypyrimidin-2-yl)-3-(etylsulfonyl-2pyridylsulfonyl)urea
+(2R,6aS,12aS)-1,2,6,6a,12, 12a-hexahydro-2isopropenyl-8,9-dimethoxychromeno[3,4-b]furo[2,3h]chromen-6-one
+
+IUPAC-Bezeichnung
+
+Fungizid
+
 Insektizid
 Insektizid
+Akarizid
 
 Fungizid, Bakterizid
 Fungizid, Akarizid
@@ -4874,9 +4950,6 @@ Insektizid, Akarizid
 Insektizid
 Herbizid
 
-Herbizid
-Fungizid
-Wildabhaltemittel
 Insektizid
 Herbizid, Algizid
 Fungizid
@@ -4887,7 +4960,11 @@ Besondere Bedingungen
 
 916.161
 
-57
+58
+
+Thiabendazole
+
+Terbutryn
 
 Terbacil
 Terbufos
@@ -4908,9 +4985,10 @@ Sulfosulfuron
 Styrol-ButylacrylatCopolymerisat
 Sulcotrione
 
-118134-30-8
+Gebräuchliche Bezeichnung,
+Kennnummer
 
-148477-71-8
+Landwirtschaft
 
 CAS Nr.
 
@@ -4933,21 +5011,16 @@ hydroxy-5-(tetrahydropyran-4-yl)cyclohex-2-enon
 S-tert-butylthiomethyl O,O-diethyl phosphorodithioate 13071-79-9
 N2-tert-butyl-6-chloro-N4-ethyl-1,3,5-triazine-2,45915-41-3
 diamine
-
-3-(2,4-dichlorophenyl)-2-oxo-1-oxaspiro[4.5]dec-3en-4-yl 2,2 dimethylbutyrate
-8-tert-butyl-1,4-dioxaspiro[4.5]decan-2ylmethyl(ethyl)(propyl)amine
-Styrol-Butylacrylat-Copolymerisat
-
-Spirodiclofen
-
-Spiroxamine
+N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine886-50-0
+2,4-diamine
+2-(thiazol-4-yl)benzimidazole
+148-79-8
 
 IUPAC-Bezeichnung
 
-Gebräuchliche Bezeichnung,
-Kennnummer
+323
 
-Pflanzenschutzmittelverordnung
+212
 
 272
 459
@@ -4969,11 +5042,11 @@ Pflanzenschutzmittelverordnung
 
 -
 
-572
-
-737
-
 CIPAC Nr.
+
+Fungizid
+
+Herbizid
 
 Herbizid
 Insektizid, Nematizid
@@ -4995,16 +5068,14 @@ Herbizid
 
 Wildabhaltemittel
 
-Fungizid
-
-Akarizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-58
+59
+
+Triazamat
 
 Triasulfuron
 
@@ -5023,22 +5094,7 @@ Thiocyclam hydrogen oxalat
 
 Thifensulfuron-methyl
 
-Thiamethoxam
-
 137-26-8
-
-TiO (Titanmonoxyd)
-12137-20-1
-N-(dichlorofluoromethylthio)-N’,N’-dimethyl-N-p731-27-1
-tolylsulfamide
-2-[1-(ethoxyimino)propyl]-3-hydroxy-587820-88-0
-mesitylcyclohex-2-enone
-(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl- 55219-65-3
-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-1-[2-(2-chloroethoxy)phenylsulfonyl]-3-(4-methoxy82097-50-5
-6-methyl-1,3,5-triazin-2-yl)urea
-
-tetramethylthiuram disulfide
 
 23564-05-8
 
@@ -5048,13 +5104,25 @@ tetramethylthiuram disulfide
 
 153719-23-4
 
-148-79-8
 111988-49-9
 
-886-50-0
+CAS Nr.
 
-N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
-2-(thiazol-4-yl)benzimidazole
+titanium(II) oxide (TiO)
+12137-20-1
+N-(dichlorofluoromethylthio)-N’,N’-dimethyl-N-p731-27-1
+tolylsulfamide
+2-[1-(ethoxyimino)propyl]-3-hydroxy-587820-88-0
+mesitylcyclohex-2-enone
+(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl- 55219-65-3
+1-(1H-1,2,4-triazol-1-yl)butan-2-ol
+1-[2-(2-chloroethoxy)phenylsulfonyl]-3-(4-methoxy82097-50-5
+6-methyl-1,3,5-triazin-2-yl)urea
+ethyl(3-tert-butyl-1-dimethylcarbamoyl-1H-1,2,4-triazol- 112143-82-5
+5-ylthio)acetate
+
+tetramethylthiuram disulfide
+
 N-{3-[(6chloro-3-pyridinyl)methyl]-1,3-thiazolan-2yliden}cyanamide
 (EZ)-3-(2-chloro-1,3-thiazol-5-ylmethyl)-5-methyl1,3,5-oxadiazinan-4-ylidene(nitro)amine
 3-(4-methoxy-6-methyl-1,3,5-triazin-2ylcarbamoylsulamoyl)thiophen-2-carboxylic acid
@@ -5062,19 +5130,18 @@ N,N-dimethyl-1,2,3-trithian-5ylamine hydrogen
 oxalate
 dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
 
-Terbutryn
-
-Thiabendazole
 Thiacloprid
 
-CAS Nr.
+Thiamethoxam
 
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
+
+728
 
 480
 
@@ -5093,12 +5160,11 @@ Landwirtschaft
 
 637
 
-323
 631
 
-212
-
 CIPAC Nr.
+
+Insektizid
 
 Herbizid
 
@@ -5119,20 +5185,18 @@ Herbizid
 
 Insektizid
 
-Fungizid
 Insektizid
-
-Herbizid
 
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-59
+60
 
 Verbissmittel
 (Grundkörper)
+Vinclozolin
 
 Vamidothion
 
@@ -5151,10 +5215,10 @@ Trifloxystrobin
 
 Tribenuron-methyl
 
-Tribenuron
+(RS)-3-(3,5-dichlorophenyl)-5-methyl-5-vinyl-1,3oxazolidine-2,4-dione
 
-ethyl(3-tert-butyl-1-dimethylcarbamoyl-1H-1,2,4-triazol- 112143-82-5
-5-ylthio)acetate
+50471-44-8
+
 2-[4-methoxy-6-methyl-1,3,5-triazin-2106040-48-6
 yl(methyl)carbamoylsulfamoyl]benzoic acid
 methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
@@ -5180,7 +5244,7 @@ O,O-dimethyl S-2-(1-methylcarbamoylethylthio)ethyl
 2275-23-2
 phosphorothioate
 
-Triazamat
+Tribenuron
 
 CAS Nr.
 
@@ -5189,7 +5253,9 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
+
+280
 
 -
 
@@ -5212,9 +5278,9 @@ Pflanzenschutzmittelverordnung
 
 546
 
-728
-
 CIPAC Nr.
+
+Fungizid
 
 Wildabhaltemittel
 
@@ -5237,17 +5303,32 @@ Herbizid
 
 Herbizid
 
-Insektizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-60
+61
 
 Ziram
 Zoxamid
+
+Vinylcopolymere
+Vinylesterpolymere
+Winter Green Oil
+Wollwachs
+Z11-14 Ac
+Z-3,13 Octadienylacetat
+Z8-12 Ac
+Z8-12 OH
+Z9-12 Ac
+Z9-14Ac
+zeta-Cypermethrin
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Pflanzenschutzmittelverordnung
 
 28079-04-1
 
@@ -5267,42 +5348,16 @@ zinc bis(dimethyldithiocarbamate)
 
 20711-10-8
 
-50471-44-8
-
 CAS Nr.
 
 (Z)-tetradec-11-en-1-yl acetate
 
-Vinylesterpolymere
-
-(RS)-3-(3,5-dichlorophenyl)-5-methyl-5-vinyl-1,3oxazolidine-2,4-dione
-
-Vinclozolin
-
-Vinylcopolymere
-Vinylesterpolymere
-Wollwachs
-Z11-14 Ac
-Z-3,13 Octadienylacetat
-Z8-12 Ac
-Z8-12 OH
-Z9-12 Ac
-Z9-14Ac
-zeta-Cypermethrin
-
 IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Landwirtschaft
 
 31
 640
 
 733
-
-280
 
 CIPAC Nr.
 
@@ -5311,6 +5366,7 @@ Fungizid
 
 Wildabhaltemittel
 Wildabhaltemittel
+Insektizid
 Wildabhaltemittel
 Pheromon
 Pheromon
@@ -5320,14 +5376,12 @@ Pheromon
 Pheromon
 Insektizid
 
-Fungizid
-
 Wirkungsart/
 Besondere Bedingungen
 
 916.161
 
-Pilzlicher Gegenspieler (Antagonist)
+Pilzlicher Antagonist
 Entomopathogenes Virus
 Bakterieller Antagonist
 Entomopathogene Bakterien
@@ -5336,11 +5390,12 @@ Entomopathogene Bakterien
 Entomopathogene Bakterien
 Entomopathogener Pilz
 Entomopathogener Pilz
-Pilzlicher Gegenspieler (Antagonist)
+Pilzlicher Antagonist
 Entomopathogener Pilz
 Entomopathogener Pilz
-Pilzlicher Gegenspieler (Antagonist)
+Pilzlicher Antagonist
 Entomopathogene Bakterien
+Bakterieller Antagonist
 Entomopathogenes Virus
 Bakterieller Antagonist
 Entomopathogener Pilz
@@ -5360,12 +5415,13 @@ Metarhizium anisopliae
 Paecilomyces fumosoroseus
 Phlebia gigantea
 Photorhabdus luminescens
+Pseudomonas chlororaphis
 Schalenwicklergranulose-Virus
 Streptomyces griseoviridis
 Verticillium lecanii
 Xenorhabdus bovienii
 
-61
+62
 
 Beschreibung
 
@@ -5374,7 +5430,7 @@ Kennnummer
 
 Teil B: Mikroorganismen
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Pilz
 Viren
@@ -5389,6 +5445,7 @@ Pilz
 Pilz
 Pilz
 Pilz
+Bakterien
 Bakterien
 Viren
 Bakterien
@@ -5411,6 +5468,7 @@ Insektizid
 Insektizid
 Fungizid
 Insektizid
+Saatbeizmittel
 Insektizid
 Fungizid
 Insektizid
@@ -5432,13 +5490,13 @@ Insekten
 Insekten
 Insekten
 Insekten
+Insekt
+Insekt
 Insekten
 Nematoden
 Nematoden
 Nematoden
 Milben
-Milben
-Insekten
 
 Raubmilben
 Räuberische Wanzen
@@ -5451,15 +5509,15 @@ Parasitische Hymenopteren
 Parasitische Hymenopteren
 Parasitische Hymenopteren
 Parasitische Hymenopteren
+Parasitische Hymenopteren
+Parasitische Hymenopteren
 Räuberische Gallmücke
 Entomoparasitische Nematoden
 Entomoparasitische Nematoden
 Entomoparasitische Nematoden
 Raubmilben
-Raubmilben
-Parasitische Hymenopteren
 
-62
+63
 
 Insekten
 Milben
@@ -5481,13 +5539,13 @@ Dacnusa sibirica
 Diglyphus isaea
 Encarsia formosa
 Encyrtus lecaniorum
+Eretmocerus eremicus
+Eretmocerus mundus
 Feltiella acarisuga
 Heterorhabditis bacteriophora
 Heterorhabditis megidis
 Heterorhabditis sp.
 Hypoaspis aculeifer
-Hypoaspis miles
-Leptomastidea abnormis
 
 Organismus
 
@@ -5498,7 +5556,7 @@ Kennnummer
 
 Teil C: Makroorganismen
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Insektizid
 Insektizid
@@ -5527,6 +5585,8 @@ Besondere Bedingungen
 
 916.161
 
+Raubmilben
+Parasitische Hymenopteren
 Parasitische Hymenopteren
 Räuberische Wanzen
 Parasitische Hymenopteren
@@ -5541,7 +5601,10 @@ Entomoparasitische Nematoden
 Entomoparasitische Nematoden
 Entomoparasitische Nematoden
 Parasitische Hymenopteren
+Parasitische Hymenopteren
 
+Hypoaspis miles
+Leptomastidea abnormis
 Leptomastix dactylopii
 Macrolophus caliginosus
 Metaphycus helvolus
@@ -5556,16 +5619,19 @@ Steinernema carpocapsae
 Steinernema carpocapsae all strain
 Steinernema feltiae
 Trichogramma brassicae Bezdenko
+Trichogramma cacoeciae
 
-63
+64
 
 Beschreibung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
+Milben
+Insekten
 Insekten
 Insekten
 Insekten
@@ -5580,9 +5646,12 @@ Nematoden
 Nematoden
 Nematoden
 Insekten
+Insekt
 
 Organismus
 
+Insektizid
+Insektizid
 Insektizid
 Insektizid
 Insektizid
@@ -5597,6 +5666,7 @@ Insektizid
 Insektizid
 Insektizid
 Insektizid
+Insektizid
 
 Wirkungsart/
 Besondere Bedingungen
@@ -5605,7 +5675,7 @@ Besondere Bedingungen
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Anhang 2
 (Art. 10, 11, 26, 37)
@@ -5649,8 +5719,6 @@ Synonyme
 
 74
 
-64
-
 Physikalische und chemische Eigenschaften des Wirkstoffs
 Schmelzpunkt und Siedepunkt
 Relative Dichte
@@ -5672,9 +5740,11 @@ Explosionsfähigkeit
 
 Stoffe im Sinne der Definition nach Artikel 3 Absatz 2 Buchstabe a.
 
-Pflanzenschutzmittelverordnung
+65
 
 916.161
+
+Landwirtschaft
 
 2A-2.14 Oberflächenspannung
 2A-2.15 Brandfördernde Eigenschaften
@@ -5737,6 +5807,8 @@ Metabolismus bei Säugetieren
 2A-6.5
 2A-6.6
 
+66
+
 Rückstände in oder auf behandelten Erzeugnissen, Lebensmitteln und
 Futtermitteln
 Metabolismus, Verteilung und Berechnung der Rückstände in Pflanzen
@@ -5747,11 +5819,9 @@ Auswirkungen der industriellen Verarbeitung und/oder der Zubereitung
 im Haushalt
 Rückstände in Nachbaukulturen
 
-65
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Vorgeschlagene Höchstkonzentrationen (MRLs) und Rückstandsdefinition
 2A-6.8 Vorgeschlagene Wartezeiten bis zur Ernte für die vorgesehenen
@@ -5760,7 +5830,6 @@ Anwendung nach der Ernte
 2A-6.9 Abschätzung der möglichen und tatsächlichen Exposition über die
 Nahrung und andere Aufnahmen
 2A-6.10 Zusammenfassung und Bewertung des Rückstandsverhaltens
-
 2A-6.7
 
 2A-7
@@ -5814,8 +5883,6 @@ Einleitung
 
 75
 
-66
-
 a.
 
 Sie enthalten technische Unterlagen mit Angaben zur Beurteilung der voraussichtlichen sofortigen oder späteren Auswirkungen, die der Wirkstoff
@@ -5831,9 +5898,11 @@ zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstu-
 Abl. Nr. B 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 01/59/EG
 (Abl. Nr. L 225 vom 21.8.2001, S. 1). Der Text dieser Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel, 3003 Bern, erhältlich.
 
-Pflanzenschutzmittelverordnung
+67
 
 916.161
+
+Landwirtschaft
 
 fung, Verpackung und Kennzeichnung gefährlicher Stoffe, EPPO, CIPAC,
 SETAC) in der jeweils neuesten Fassung gewonnen worden.
@@ -5890,16 +5959,16 @@ Artikel 11 dieser Verordnung aufgeführt.
 76
 77
 
+68
+
 SR 455
 SR 813.112.1
 
-67
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-1.2
 
-Landwirtschaft
+916.161
 
 Herstellerin
 
@@ -5946,13 +6015,13 @@ Stoffe (EINECS) oder der European List of Notified Chemical Substances
 (ELINCS) und dem Collaborative International Pesticides Analytical Council
 (CIPAC) zu nennen.
 
-68
+69
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-1.7
 
-916.161
+Landwirtschaft
 
 Summen- und Strukturformel, molare Masse
 
@@ -5999,6 +6068,9 @@ Gehalt in g/kg ausgewiesen werden.
 2 Für jeden Bestandteil, der mehr als 1 g/kg ausmacht, müssen, sofern relevant,
 
 folgende Informationen vorgelegt werden:
+
+70
+
 a.
 
 chemische Bezeichnung gemäss IUPAC- und CA-Nomenklatur;
@@ -6011,11 +6083,7 @@ c.
 
 CAS-Nummer, EWG-Nummer (EINECS oder ELINCS) und CIPAC-Nummer, sofern vorhanden;
 
-69
-
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 d.
 
@@ -6028,6 +6096,8 @@ molare Masse; und
 f.
 
 Höchstkonzentration in g/kg.
+
+916.161
 
 3 Wenn der Wirkstoff auf Grund des Herstellungsprozesses Verunreinigungen und
 
@@ -6092,11 +6162,11 @@ mit einem Anteil von mehr als 1 g/kg quantitativ in g/kg ausgedrückt werden. Di
 Summe des analysierten Materials sollte mindestens 98 % ergeben. Der tatsächliche
 Gehalt an Bestandteilen, die auf Grund ihrer toxikologischen, ökotoxikologischen
 oder ökologischen Eigenschaften besonders unerwünscht sind, ist zu bestimmen und
-70
-
-Pflanzenschutzmittelverordnung
+71
 
 916.161
+
+Landwirtschaft
 
 anzugeben. Diese Daten müssen die Analysenergebnisse einzelner Proben sowie
 eine Zusammenfassung dieser Daten umfassen, die den Mindest-, Höchst- und
@@ -6154,14 +6224,14 @@ Reinigungsverfahren aufzuführen. Das Testmaterial muss so rein sein, wie unter
 Anwendung der geeignetsten Verfahren möglich; der Reinheitsgrad ist anzugeben.
 Beträgt er weniger als 980 g/kg, so ist dies ausführlich zu begründen. Die Begründung muss darlegen, dass alle technisch durchführbaren und angemessenen Möglichkeiten zur Herstellung eines reinen Wirkstoffs ausgeschöpft wurden.
 
-71
+72
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-2.1
 2A-2.1.1
 
-Landwirtschaft
+916.161
 
 Schmelzpunkt und Siedepunkt
 Schmelz- oder Gefrierpunkt
@@ -6209,14 +6279,14 @@ Ist der Wirkstoff flüssig oder fest, so muss dessen Flüchtigkeit (Henry-Konsta
 aus Wasser bestimmt oder aus der Wasserlöslichkeit und dem Dampfdruck des
 gereinigten Wirkstoffs berechnet und in Pa × m3 × mol–1 angegeben werden.
 
-72
+73
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-2.4
 2A-2.4.1
 
-916.161
+Landwirtschaft
 
 Aussehen (physikalischer Zustand, gegebenenfalls Farbe
 und Geruch)
@@ -6264,11 +6334,11 @@ neutralen Bereich durchzuführen (d.h. in destilliertem Wasser im Gleichgewicht 
 atmosphärischem Kohlendioxid). Wenn der Wirkstoff dissoziert, ist die Bestimmung
 auch in saurem (pH 4–6) und alkalischem (pH 8–10) Milieu durchzuführen und
 anzugeben. Ist die Stabilität des Wirkstoffs in wässrigen Medien derart, dass die
-73
+74
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Wasserlöslichkeit nicht bestimmt werden kann, so muss dies anhand der Testdaten
 begründet werden.
@@ -6340,11 +6410,11 @@ Stoffen mit geringer Hydrolysegeschwindigkeit kann die Bestimmung bei 50 °C
 oder einer anderen geeigneten Temperatur erfolgen.
 2 Zeigt sich bei 50 °C ein Abbau, so ist die Abbaugeschwindigkeit bei einer weiteren
 
-Temperatur zu bestimmen; ausserdem muss ein Arrhenius-Diagramm erstellt werden, um die Hydrolysegeschwindigkeit bei 20 °C zu bestimmen. Die Hydrolysepro74
-
-Pflanzenschutzmittelverordnung
+Temperatur zu bestimmen; ausserdem muss ein Arrhenius-Diagramm erstellt werden, um die Hydrolysegeschwindigkeit bei 20 °C zu bestimmen. Die Hydrolysepro75
 
 916.161
+
+Landwirtschaft
 
 dukte und die Geschwindigkeitskonstante sind anzugeben. Der geschätzte DT50Wert ist ebenfallsanzugegeben.
 
@@ -6383,17 +6453,17 @@ Handelt es sich beim Wirkstoff um ein Salz, so ist der pKa-Wert der Basisverbind
 
 78
 
+76
+
 Eine geeignete Methode ist in den «FAO Revised Guidelines on Environmental Criteria
 for the Registration of Pesticides» von Rom Dezember 1989, Food and Agriculture
 Organization of the United Nations beschrieben.
 
-75
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-2.10
 
-Landwirtschaft
+916.161
 
 Stabilität in Luft, photochemischer Abbau, Identität
 der Abbauprodukte
@@ -6446,14 +6516,14 @@ auszuschliessen ist, dass der Wirkstoff eine exotherme Reaktion mit brennbaren
 
 79
 
-76
-
 Namentlich nach dem UN-Bowes-Cameron-Cage-Test: UN-Empfehlungen über den
 Transport gefährlicher Güter, Kapitel 14 Nr. 14.3.4.
 
-Pflanzenschutzmittelverordnung
+77
 
 916.161
+
+Landwirtschaft
 
 Materialien eingehen kann. In solchen Fällen reicht diese Information als Begründung aus, die brandfördernden Eigenschaften des Stoffes nicht zu bestimmen.
 
@@ -6489,6 +6559,9 @@ sofern nichts anderes bestimmt ist.
 Wirkungsbereich
 
 Es muss einer der folgenden Wirkungsbereiche angegeben werden:
+
+78
+
 a.
 
 Akarizid;
@@ -6536,11 +6609,10 @@ Rodentizid;
 l.
 
 Talpizid;
-77
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 m. Virizid;
 n.
@@ -6600,9 +6672,6 @@ Anwendungsbereich
 
 Es ist anzugeben, für welchen der folgenden Anwendungsbereiche Zubereitungen,
 die den Wirkstoff enthalten, verwendet werden oder verwendet werden sollen:
-
-78
-
 a.
 
 Freilandanwendungen z. B. im Ackerbau, Gartenbau, Forst und Weinbau;
@@ -6627,12 +6696,14 @@ f.
 
 Sonstiges (genau angeben).
 
-Pflanzenschutzmittelverordnung
+79
+
+916.161
 
 2A-3.4
 2A-3.4.1
 
-916.161
+Landwirtschaft
 
 Zu bekämpfende Schadorganismen und zu schützende
 oder zu behandelnde Kulturen oder Erzeugnisse
@@ -6673,6 +6744,9 @@ Falls bekannt ist, dass ein in einer Zubereitung enthaltener Wirkstoff seine bea
 entfaltet, sind für den wirksamen Metaboliten oder das wirksame Abbauprodukt
 folgende, sofern relevant, belegte auf die Ziffern 5.6, 5.10, 6.1, 6.2, 6.7, 7.1, 7.2 und
 9 bezogene Angaben zu machen:
+
+80
+
 a.
 
 chemische Bezeichnung nach IUPAC und CA-Nomenklatur;
@@ -6692,13 +6766,12 @@ Summen- und Strukturformel; und
 e.
 
 molare Masse.
-79
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-3.5.3
 
-Landwirtschaft
+916.161
 
 Wirksame Metabolite
 
@@ -6754,13 +6827,13 @@ Sonstiges
 
 Wenn sonstige Verfahren zur Entsorgung von Wirkstoffen, kontaminierten Verpackungen und Materialien vorgeschlagen werden, sind sie ausführlich zu beschreiben. Für diese Verfahren sind Angaben vorzulegen, damit ihre Effektivität und
 Sicherheit geprüft werden kann.
-80
+81
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-3.9
 
-916.161
+Landwirtschaft
 
 Notfallmassnahmen bei einem Unfall
 
@@ -6817,6 +6890,8 @@ Stoffwechselprodukte von toxikologischer und/oder ökotoxikologischer oder
 
 6 Folgende Proben müssen zur Verfügung gestellt werden:
 
+82
+
 a.
 
 Analysestandards des reinen Wirkstoffs;
@@ -6833,13 +6908,11 @@ d.
 
 falls verfügbar, Proben von Referenzsubstanzen der relevanten Verunreinigungen.
 
-81
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-4.1
 
-Landwirtschaft
+916.161
 
 Methode zur Analyse des technischen Wirkstoffs
 
@@ -6885,14 +6958,14 @@ Methoden zur Bestimmung von Verunreinigungen
 
 Es sind Methoden zur Bestimmung der signifikanten und/oder relevanten Verunreinigungen und Zusatzstoffe (z. B. Stabilisatoren) im technischen Wirkstoff zu liefern.
 
-82
+83
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-4.1.3
 2A-4.1.3.1
 
-916.161
+Landwirtschaft
 
 Spezifizität, Linearität, Genauigkeit,
 und Wiederholbarkeit
@@ -6943,13 +7016,13 @@ ermittelt wurden (z. B. Dixons- oder Grubbs-Test), können verworfen werden,
 müssen aber deutlich angegeben werden. Es muss versucht werden, den Grund für
 das Auftreten von Ausreissern zu erklären.
 
-83
+84
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-4.2
 
-Landwirtschaft
+916.161
 
 Methoden zur Bestimmung von Rückständen
 
@@ -6963,8 +7036,6 @@ handeln; eine Standard-Multimethode muss geprüft und ihre Eignung zur Rückstan
 Standard-Multimethode nicht möglich ist, ist eine alternative Methode vorzuschlagen. Führt diese Anforderung zu einer übermässigen Anzahl an Einzelmethoden,
 kann auch eine Methode, die eine gemeinsame Bestimmung der einzelnen Verbindungen über ein Produkt erlaubt («common moiety method»), zugelassen werden.
 3 Für diese Ziffer gelten folgende Definitionen:
-
-84
 
 a.
 
@@ -6994,11 +7065,12 @@ Der Prozentsatz der Menge des Wirkstoffs oder des relevanten Metaboliten,
 der einer Probe der geeigneten Matrix, die keine nachweisbaren Mengen des
 zu analysierenden Stoffes enthält, ursprünglich zugegeben wurde;
 
-Pflanzenschutzmittelverordnung
-
-d.
+85
 
 916.161
+d.
+
+Landwirtschaft
 
 Bestimmungsgrenze:
 Die Bestimmungsgrenze (oft auch Quantifizierungsgrenze genannt) ist definiert als die geringste untersuchte Konzentration, bei der eine annehmbare
@@ -7052,11 +7124,11 @@ und/oder der relevanten Metaboliten zu bestimmen und gegebenenfalls Angaben
 
 schliesslich der einzelnen und durchschnittlichen Wiederfindungsraten, sind zu
 ermitteln und anzugeben. Die relative Standardabweichung der Wiederfindungsraten
-85
+86
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 ist sowohl für jede einzelne Konzentrationsstufe als auch für die Gesamtzahl der
 Konzentrationsstufen experimentell zu bestimmen und anzugeben.
@@ -7112,13 +7184,13 @@ Absicherungsverfahren enthalten.
 
 80
 
-86
-
 SR 814.201
 
-Pflanzenschutzmittelverordnung
+87
 
 916.161
+
+Landwirtschaft
 
 3 Die Wiederholbarkeit, die Wiederfindungsrate und die Bestimmungsgrenze, ein-
 
@@ -7158,6 +7230,9 @@ des Wirkstoffs
 wirkstoffhaltige Zubereitungen betreffen, müssen hinreichend sein, um eine Bewertung des Risikos für Personen, die das betreffende wirkstoffhaltige Pflanzenschutzmittel anwenden oder damit umgehen, sowie des Risikos für den Menschen durch
 Rückstände in Nahrung und Wasser zu ermöglichen. Darüber hinaus müssen die
 Angaben ausreichen, um
+
+88
+
 a.
 
 zu entscheiden, ob der Wirkstoff in Anhang 1 aufgenommen werden kann
@@ -7186,11 +7261,9 @@ f.
 die auf Verpackungen (Behältnissen) zu verwendenden Gefahrensymbole
 und Gefahrenbezeichnungen sowie Gefahrenhinweise und Sicherheitshinweise zum Schutz von Mensch, Tier und Umwelt festzulegen;
 
-87
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 g.
 
@@ -7243,11 +7316,11 @@ nicht nachgewiesen werden kann, dass die Exposition des Verbrauchers oder der
 Verbraucherin oder des Betriebspersonals keine nennenswerte Gesundheitsgefahr
 birgt. Toxikokinetische und Metabolismus-Prüfungen der Metaboliten und Abbauprodukte sollen nur dann durchgeführt werden, wenn die toxikologischen Befunde
 
-88
-
-Pflanzenschutzmittelverordnung
+89
 
 916.161
+
+Landwirtschaft
 
 zu den Metaboliten nicht mit Hilfe der zum Wirkstoff vorliegenden Ergebnisse
 bewertet werden können.
@@ -7296,6 +7369,9 @@ Akute Toxizität
 
 müssen ausreichend sein, um die Identifizierung der Auswirkungen einer einmaligen
 Wirkstoffexposition abzuschätzen, insbesondere über folgende Aspekte:
+
+90
+
 a.
 
 die Toxizität des Wirkstoffs;
@@ -7313,11 +7389,9 @@ d.
 
 die relative Gefahr entsprechend den verschiedenen Expositionswegen.
 
-89
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Auch
 
@@ -7389,13 +7463,13 @@ Wirkstoffs einschliesslich der potenziellen Reversibilität der beobachteten Aus
 
 entsprechend der Prüfrichtlinie wahrscheinlich ist, dass der Wirkstoff eine starke
 Hautreizung hervorruft oder solche Wirkungen ausgeschlossen werden können.
-90
+91
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-5.2.5
 
-916.161
+Landwirtschaft
 
 Augenreizung
 
@@ -7431,6 +7505,9 @@ sollen darüber hinaus nützliche Erkenntnisse für die Durchführung von Unters
 2 Die vorzulegenden und zu beurteilenden Untersuchungen, Daten und Angaben
 
 müssen ausreichend sein, um die Identifizierung der Auswirkungen einer wiederholten Wirkstoffexposition zu ermöglichen, insbesondere um zu ermitteln:
+
+92
+
 a.
 
 den Zusammenhang zwischen Dosis und Schadwirkung;
@@ -7464,13 +7541,11 @@ h.
 
 das relative Risiko entsprechend den verschiedenen Expositionswegen.
 
-91
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-5.3.1
 
-Landwirtschaft
+916.161
 
 Orale Studie über 28 Tage
 
@@ -7536,13 +7611,13 @@ verstehen. Das Prüfungskonzept muss genügend Spielraum und die Möglichkeit
 bieten, weitere Prüfungen vorzunehmen, je nachdem, wie die Befunde auf den
 einzelnen Stufen ausfallen.
 
-92
+93
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-5.4.1
 
-916.161
+Landwirtschaft
 
 In-vitro-Untersuchungen
 
@@ -7604,13 +7679,13 @@ Notwendigkeit der Durchführung dieser Prüfungen ist von Fall zu Fall abzuwäge
 wobei den toxikokinetischen Daten, der Anwendung und der zu erwartenden Exposition Rechnung zu tragen ist. Mit geeigneten Testverfahren sind die DNSInteraktion (z. B. Prüfung auf dominant-letale Mutationen) und das Potenzial zu
 Erbgutveränderungen zu untersuchen und die erblichen Wirkungen nach Möglichkeit quantitativ zu bestimmen. Auf Grund der Komplexität der Untersuchung muss
 für die Durchführung einer quantitativen Analyse ein besonderer Rechtfertigungsgrund vorliegen.
-93
+94
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-5.5
 
-Landwirtschaft
+916.161
 
 Langzeittoxizität und Kanzerogenität
 
@@ -7684,11 +7759,11 @@ Reaktionen die gleichzeitig (im selben Versuch) erhobenen Kontrolldaten sind,
 können historische Kontrolldaten bei der Interpretation von bestimmten Kanzerogenitätsuntersuchungen hilfreich sein. Werden historische Kontrolldaten vorgelegt,
 so sollen sie von derselben Art und demselben Stamm unter gleichen Haltungs-
 
-94
-
-Pflanzenschutzmittelverordnung
+95
 
 916.161
+
+Landwirtschaft
 
 bedingungen sein und aus zeitgemässen Untersuchungen stammen. Die Angaben zu
 den historischen Kontrolldaten müssen Folgendes umfassen:
@@ -7748,14 +7823,14 @@ von Tumoren eine Terminologie zu verwenden, wie sie von der Amerikanischen
 Gesellschaft für toxikologische Pathologie81 oder dem Hannoverschen Tumorregister (RENI) entwickelt worden ist. Dabei ist anzugeben, welche Terminologie verwendet wird.
 81
 
+96
+
 Standardized System of Nomenclature and Diagnostic Criteria Guides for Toxicologic
 Pathology.
 
-95
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 10 Für die histopathologische Untersuchung ausgewähltes Gewebsmaterial muss
 auch Material umfassen, mit dem weiterer Aufschluss über die makroskopischpathologischen Läsionen gewonnen werden kann. Soweit für die Aufdeckung der
@@ -7787,9 +7862,6 @@ Reaktionen die gleichzeitig (im selben Versuch) erhobenen Kontrolldaten sind,
 können historische Kontrolldaten bei der Interpretation bestimmter Untersuchungen
 zur Reproduktionstoxizität hilfreich sein. Werden historische Kontrolldaten vorgelegt, so sollen sie von derselben Art und demselben Stamm unter gleichen Haltungsbedingungen sein und aus zeitgemässen Untersuchungen stammen. Die Angaben zu
 den historischen Kontrolldaten müssen Folgendes umfassen:
-
-96
-
 a.
 
 Identifikation von Art und Stamm, Name der Lieferantin und Identifikation
@@ -7819,11 +7891,13 @@ f.
 Name des Labors und der Wissenschaftler und Wissenschaftlerinnen, die für
 die Ermittlung und Auswertung der Daten der toxikologischen Prüfung verantwortlich sind.
 
-Pflanzenschutzmittelverordnung
+97
+
+916.161
 
 2A-5.6.1
 
-916.161
+Landwirtschaft
 
 Mehrgenerationenuntersuchungen
 
@@ -7902,11 +7976,11 @@ Prüfung auf Entwicklungstoxizität
 
 den Wirkstoff müssen ausreichend sein, die Auswirkungen der wiederholten Wirkstoffexposition für die Embryonal- und Fötalentwicklung abzuschätzen und insbesondere ausreichend sein, um:
 
-97
+98
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 a.
 
@@ -7971,9 +8045,6 @@ Zusätzliche Wirkstoffprüfungen
 1 Zur Klärung beobachteter Auswirkungen können in bestimmten Fällen zusätzliche
 
 Prüfungen erforderlich sein. Diese Prüfungen können umfassen:
-
-98
-
 a.
 
 Untersuchung der Absorption, Verteilung, Ausscheidung und des Stoffwechsels;
@@ -7981,8 +8052,11 @@ Untersuchung der Absorption, Verteilung, Ausscheidung und des Stoffwechsels;
 b.
 
 Untersuchung des neurotoxischen Potenzials;
+99
 
-Pflanzenschutzmittelverordnung
+916.161
+
+Landwirtschaft
 
 c.
 
@@ -7991,8 +8065,6 @@ Untersuchung des immuntoxischen Potenzials;
 d.
 
 Untersuchung sonstiger Verabreichungswege.
-
-916.161
 
 2 Ob zusätzliche Untersuchungen erforderlich sind, muss von Fall zu Fall entschie-
 
@@ -8039,13 +8111,13 @@ gegebenenfalls mit Einzelheiten über eine etwaige Überempfindlichkeit. Die vor
 
 82
 
+100
+
 SR 822.113
 
-99
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 legenden Daten sollen Einzelheiten zur Häufigkeit, Ausmass und Dauer der Exposition und der Symptome sowie anderer massgeblicher klinischer Befunde umfassen.
 
@@ -8087,18 +8159,18 @@ werden; sie muss genaue Einzelheiten zum zeitlichen Verlauf der Ingestion, derma
 
 83
 
-100
-
 Guidelines for Good Epidemiology Practices for Occupational and Environmental
 Research, developed by the Chemical Manufacturers Association’s Epidemiology Task
 Group, as part of the Epidemiology Resource and Information Center (ERIC),
 Pilot Project, 1991.
 
-Pflanzenschutzmittelverordnung
+101
+
+916.161
 
 2A-5.9.5
 
-916.161
+Landwirtschaft
 
 Vorgeschlagene Behandlung: erste Hilfe, Gegengifte,
 ärztliche Behandlung
@@ -8149,13 +8221,13 @@ Werte für jede relevante Untersuchung zu begründen.
 
 die Festsetzung des ADI und der AOEL-Werte für den Wirkstoff vorzulegen.
 
-101
+102
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-6
 
-Landwirtschaft
+916.161
 
 Rückstände in oder auf behandelten Erzeugnissen,
 Lebensmitteln und Futtermitteln
@@ -8212,13 +8284,13 @@ d.
 Es sind genaue Angaben über die Zubereitung der Proben und die Lagerungsbedingungen (Temperatur und Dauer) von Proben und Extrakten vorzulegen. Weiterhin sind Angaben über die Lagerungsstabilität der Probenextrakte zu machen, sofern die Proben nicht innerhalb von 24 Stunden nach
 der Extraktion analysiert werden.
 
-102
+103
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-6.1
 
-916.161
+Landwirtschaft
 
 Metabolismus, Verteilung und Berechnung
 der Rückstände in Pflanzen
@@ -8278,13 +8350,14 @@ der Rückstände bei landwirtschaftlichen Nutztieren
 
 a.
 
+104
+
 Feststellung der Hauptbestandteile der Gesamtrückstände in zum Verzehr
 bestimmten tierischen Erzeugnissen;
-103
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 b.
 
@@ -8348,11 +8421,11 @@ zur Ernte, Rückhaltezeiten oder Lagerfristen) Rechnung tragen, dabei aber die
 realistischen Bedingungen des ungünstigsten Falles darstellen, unter denen der
 Wirkstoff verwendet werden könnte.
 
-104
-
-Pflanzenschutzmittelverordnung
+105
 
 916.161
+
+Landwirtschaft
 
 4 Es müssen ausreichende Daten gewonnen und vorgelegt werden, die bestätigen,
 
@@ -8399,11 +8472,11 @@ Fütterungsversuche an landwirtschaftlichen Nutztieren
 
 nissen tierischen Ursprungs, die von Rückständen in Futtermitteln oder Futterpflanzen herrühren.
 
-105
+106
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Fütterungsversuche sind nur erforderlich, wenn:
 
@@ -8463,11 +8536,11 @@ beitenden Pflanzen oder Pflanzenerzeugnissen keine signifikanten oder analytisch
 bestimmbaren Rückstände auftreten, oder wenn theoretische maximale tägliche
 Aufnahme (theoretical maximum daily intake, TMDI) weniger als 10 % des ADIWertes beträgt. Ausserdem sind Verarbeitungsstudien normalerweise nicht erforderlich, wenn die Pflanzen oder Pflanzenerzeugnisse meist roh verzehrt werden, ausgenommen diejenigen mit ungeniessbaren Teilen, bei denen Daten über die Verteilung
 des Rückstands in Schale und Fruchtfleisch erforderlich sein können.
-106
-
-Pflanzenschutzmittelverordnung
+107
 
 916.161
+
+Landwirtschaft
 
 3 Unter «signifikanten Rückständen» ist im Allgemeinen ein Rückstand von mehr
 
@@ -8522,11 +8595,11 @@ chungen zur Bilanzierung («balance studies») durchzuführen, die für die allg
 Verarbeitungsverfahren zu begründen. Die in den Verarbeitungsstudien angewandten Verfahren sollen stets so genau wie möglich den in der Praxis herrschenden
 Bedingungen angepasst sein. Es soll eine Bilanz aufgestellt werden, die die Massenbilanz aller Rückstände in allen Zwischen- und Endprodukten ausweist. Bei der
 Aufstellung einer derartigen Bilanz kann jede Konzentration oder Verringerung der
-107
+108
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Höhe des Rückstandsgehalts in einzelnen Erzeugnissen erkannt werden, und die
 entsprechenden Übergangsfaktoren können bestimmt werden.
@@ -8580,13 +8653,13 @@ gen werden, sind die toxikologische Bedeutung der Verbindungen, die wahrscheinli
 Zulassung) und für Überwachungszwecke vorgeschlagenen Analysemethoden zu
 berücksichtigen.
 
-108
+109
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2A-6.8
 
-916.161
+Landwirtschaft
 
 Vorgeschlagene Wartezeiten bis zur Ernte für die
 vorgesehenen Anwendungszwecke oder Rückhaltezeiten
@@ -8637,6 +8710,8 @@ und Verhalten des Wirkstoffs in der Umwelt und des Risikos für die nicht zu den
 
 85
 
+110
+
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
@@ -8646,11 +8721,9 @@ Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-109
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Zielgruppen gehörenden Arten zu erlauben, die dem Wirkstoff, seinen Metaboliten
 sowie seinen Abbau- und Reaktionsprodukten wahrscheinlich ausgesetzt werden,
@@ -8686,7 +8759,8 @@ die nicht zu den Zielgruppen gehörenden Arten und Populationen zu ermitteln, di
 
 g.
 
-Massnahmen festzulegen, um die Kontaminierung der Umwelt und die Auswirkungen auf die nicht zu den Zielgruppen gehörenden Arten möglichst
+Massnahmen festzulegen, um die Kontaminierung der Umwelt und die
+Auswirkungen auf die nicht zu den Zielgruppen gehörenden Arten möglichst
 gering zu halten.
 
 3 Jeder vorgelegten Untersuchung zur Ermittlung von Verbleib und Verhalten in der
@@ -8711,11 +8785,11 @@ Risiko für die nicht zu den Zielgruppen gehörenden Arten und die Wasser-, Bode
 dieser Untersuchungen müssen die Angaben der Ziffern 5 und 6 berücksichtigt
 werden.
 
-110
-
-Pflanzenschutzmittelverordnung
+111
 
 916.161
+
+Landwirtschaft
 
 6 Bei der Versuchsplanung und Datenanalyse sind geeignete statistische Verfahren
 
@@ -8770,11 +8844,11 @@ Jegliche Abweichung ist anzugeben und zu begründen.
 8 Felduntersuchungen sollen unter Bedingungen durchgeführt werden, die der übli-
 
 chen landwirtschaftlichen Praxis möglichst nahe kommen, wobei eine Reihe von
-111
+112
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Bodentypen und Klimabedingungen zu berücksichtigen sind, die repräsentativ für
 die Anwendungsregion(en) sind. Bei Felduntersuchungen müssen die Witterungsbedingungen angegeben werden.
@@ -8838,11 +8912,9 @@ Wirkstoff;
 b.
 
 CO2;
+113
 
-112
-
-Pflanzenschutzmittelverordnung
-
+916.161
 c.
 
 flüchtige Verbindungen ausser CO2;
@@ -8859,7 +8931,7 @@ f.
 
 nicht extrahierbare Bodenrückstände.
 
-916.161
+Landwirtschaft
 
 4 Die Untersuchung der Abbauwege muss alle möglichen Schritte einschliessen, um
 
@@ -8893,15 +8965,15 @@ berichten, ausser wenn die Art und Weise, in der wirkstoffhaltige Pflanzenschutz
 bei Verwendung im Vorratsschutz oder bei Wundbehandlungen von Bäumen:
 a.
 
+114
+
 Die Geschwindigkeit des aeroben Abbaus des Wirkstoffs muss zusätzlich zu
 dem in Ziffer 7.1.1.1.1 genannten Bodentyp für drei Bodentypen angegeben
 werden.
 
-113
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 b.
 
@@ -8957,11 +9029,11 @@ werden, so sind die Untersuchungen durchzuführen, falls der bei 10ºC und bei e
 Bodenfeuchte entsprechend einem pF-Wert von 2−2.5 (Saugspannung) ermittelte
 DT50lab-Wert grösser als 90 Tage ist.
 
-114
-
-Pflanzenschutzmittelverordnung
+115
 
 916.161
+
+Landwirtschaft
 
 4 Es
 
@@ -9023,11 +9095,11 @@ ausschliessen, beispielsweise bei Verwendung im Vorratschutz oder bei Wundbehand
 3 Die Untersuchungen über den Wirkstoff müssen für vier Bodentypen angegeben
 
 werden.
-115
+116
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 4 Über vergleichbare Untersuchungen zu mindestens drei Bodentypen ist für alle
 
@@ -9094,11 +9166,11 @@ die potenzielle Verteilung im Boden.
 2 Es muss beurteilt und begründet werden, ob Lysimeteruntersuchungen oder Feld-
 
 untersuchungen zur Versickerung durchzuführen sind, wobei die Ergebnisse der
-116
-
-Pflanzenschutzmittelverordnung
+117
 
 916.161
+
+Landwirtschaft
 
 Untersuchungen zum Abbau und der sonstigen Mobilitätsuntersuchungen sowie die
 voraussichtlichen Umweltkonzentrationen im Grundwasser (PECGW-Wert), die
@@ -9151,13 +9223,13 @@ c.
 
 Potenzial für eine Kontaminierung des Oberflächenwassers und des Grundwassers.
 
-117
+118
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-7.2.1
 
-Landwirtschaft
+916.161
 
 Abbauweg und -geschwindigkeit in aquatischen Systemen
 (sofern nicht unter Ziff. 2.9 erfasst)
@@ -9213,11 +9285,11 @@ Diese Untersuchung muss stets durchgeführt werden, es sei denn, sie wird gemäs
 den Bestimmungen der Richtlinie 67/548/EWG zur Einstufung des Wirkstoffs nicht
 verlangt.
 
-118
-
-Pflanzenschutzmittelverordnung
+119
 
 916.161
+
+Landwirtschaft
 
 2A-7.2.1.3.2 Wasser-/Sedimentuntersuchung
 Über die Untersuchung muss berichtet werden, sofern nicht gerechtfertigt werden
@@ -9267,11 +9339,11 @@ vorgesehener Verwendung wahrscheinlich ausgesetzt sind, sofern diese für die
 Umwelt von Bedeutung sind. Die Auswirkungen können auf Grund einmaliger,
 andauernder oder wiederholter Exposition eintreten und reversibel oder irreversibel
 sein.
-119
+120
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Insbesondere müssen die Daten über den Wirkstoff, die übrigen massgeblichen
 Angaben und die Angaben über eine oder mehrere wirkstoffhaltige Zubereitungen
@@ -9331,15 +9403,15 @@ werden.
 
 a.
 
-120
-
 Es muss eine genaue Beschreibung (Spezifikation) der verwendeten Substanz gemäss Ziffer 1.11 beigefügt werden. Werden Untersuchungen mit
 dem Wirkstoff durchgeführt, so muss die verwendete Substanz der Spezifikation entsprechen, die zur Herstellung der zuzulassenden Zubereitungen
 verwendet wird, ausser wenn radioaktiv markiertes Material verwendet wird.
 
-Pflanzenschutzmittelverordnung
+121
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -9390,13 +9462,13 @@ werden, es sei denn, der Wirkstoff wird nur in Zubereitungen für die ausschlies
 Wachtel [Coturnix coturnix japonica] oder Bobwhite [Colinus virginianus]) oder an
 Wildenten (Anas platyrhynchos) festgestellt werden. Die höchste Versuchsdosis soll
 nicht über 2000 mg/kg Körpergewicht liegen.
-121
+122
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-8.1.2
 
-Landwirtschaft
+916.161
 
 Kurzzeittoxizität bei Aufnahme mit dem Futter
 
@@ -9450,13 +9522,13 @@ bachteten Auswirkungen liefern.
 
 86
 
-122
-
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+123
 
 916.161
+
+Landwirtschaft
 
 3 Die akute Toxizität des Wirkstoffs muss für die Regenbogenforelle (Oncorhynchus
 
@@ -9515,13 +9587,13 @@ Toxizität bei Jungstadien von Fischen
 Die Untersuchung muss Angaben über die Auswirkungen auf die Entwicklung, das
 Wachstum und das Verhalten, den NOEC-Wert sowie Einzelheiten zu den beobachteten Auswirkungen auf die Jungstadien von Fischen liefern.
 
-123
+124
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-8.2.2.3
 
-Landwirtschaft
+916.161
 
 Lebenszyklusuntersuchungen an Fischen
 
@@ -9575,13 +9647,12 @@ Auswirkungen auf das Algenwachstum
 
 1 Die Untersuchung muss die EC50-Werte für das Wachstum und die Wachstumsrate, NOEC-Werte und die Einzelheiten der beobachteten Auswirkungen ergeben.
 
-124
-
-Pflanzenschutzmittelverordnung
-
-2 Mögliche
+125
 
 916.161
+2 Mögliche
+
+Landwirtschaft
 
 Auswirkungen der Wirkstoffe auf das Algenwachstum sind stets
 
@@ -9642,11 +9713,9 @@ d.
 
 bei nicht-systemischer Tauchbehandlung für Pflanzenmaterial und Zwiebeln;
 
-125
+126
 
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 e.
 
@@ -9661,6 +9730,8 @@ g.
 zur Verwendung im Gewächshaus ohne Bestäubungsgerät.
 
 2A-8.3.1.2
+
+916.161
 
 Fütterungsversuch mit Bienenlarven
 
@@ -9711,15 +9782,15 @@ sind, untersucht werden.
 
 87
 
-126
-
 Z. B. P.A. Oomen, A. de Ruijter und J. van der Steen: Method for honeybee brood feeding tests with insect growth-regulating insecticides. EPPO-Bulletin, Band 22, 613–616,
 1992. Der Text dieser Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel,
 3003 Bern, erhältlich.
 
-Pflanzenschutzmittelverordnung
+127
 
 916.161
+
+Landwirtschaft
 
 5 Sie sollen die beiden anderen funktionalen Hauptgruppen, boden- und blattbewoh-
 
@@ -9735,10 +9806,12 @@ Auswirkungen auf Regenwürmer
 Akute Toxizität
 
 1 Mit dieser Untersuchung muss der LC50-Wert des Wirkstoffs für Regenwürmer,
+
 sowie gegebenenfalls die höchste Konzentration, bei der noch keine Mortalität
 auftritt, und die geringste Konzentration, die 100 % Mortalität bewirkt, festgestellt
 werden. Sie muss daneben alle beobachteten morphologischen Auswirkungen und
 Auswirkungen auf das Verhalten einbeziehen.
+
 2 Die Auswirkungen auf Regenwürmer sind zu untersuchen, wenn wirkstoffhaltige
 
 Zubereitungen auf den Boden aufgebracht werden oder ihn kontaminieren können.
@@ -9769,14 +9842,14 @@ Wirkstoffs auf die Aktivität der Bodenmikroorganismen bezüglich der Stickstoff
 
 88
 
+128
+
 Aus dem Seminar ESCORT (European Standard Characteristics of beneficials Regulatory
 Testing), 28.–30. März 1994, ISBN 0-9522535-2-6.
 
-127
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Die Untersuchung ist durchzuführen, wenn wirkstoffhaltige Zubereitungen auf den
 
@@ -9835,14 +9908,13 @@ Sicherheitshinweise (S-Sätze).
 
 2A-11
 
-128
-
 Unterlagen im Sinne des Anhangs 3 Teil A für ein
 repräsentatives Pflanzenschutzmittel
-
-Pflanzenschutzmittelverordnung
+129
 
 916.161
+
+Landwirtschaft
 
 Teil B: Mikroorganismen
 Einleitung
@@ -9930,16 +10002,16 @@ In-vivo-Untersuchungen somatischer Zellen
 Gentoxizität – In-vivo-Untersuchungen von Keimzellen
 Zusammenfassung: Toxizität, Pathogenität und Infektiosität bei Säugetieren und allgemeine Bewertung
 
-129
+130
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-6
 2B-6.1
 2B-6.2
 2B-6.3
 
-Landwirtschaft
+916.161
 
 Rückstände in oder auf behandelten Erzeugnissen, Nahrungsmitteln
 und Futtermitteln
@@ -9997,11 +10069,11 @@ vorgeschlagenen Anwendungsbedingungen weder auf die Gesundheit von
 Mensch und Tier noch auf das Grundwasser noch auf die Umwelt nachteilig
 auswirkt.
 
-130
-
-Pflanzenschutzmittelverordnung
+131
 
 916.161
+
+Landwirtschaft
 
 3 Die verlangten Angaben sind nach verfügbaren Testrichtlinien zu ermitteln, die
 
@@ -10046,17 +10118,17 @@ Identifizierung und Charakterisierung liefern die wichtigsten Angaben zum Mikroo
 89
 90
 
+132
+
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 SR 814.911
 
-131
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-1.1
 
-Landwirtschaft
+916.161
 
 Gesuchstellerin
 
@@ -10112,13 +10184,13 @@ zwischen dem modifizierten Mikroorganismus und dem Elternwildstamm anzugeben.
 
 91
 
-132
-
 Abl. L 106 vom 17.4.2001, S. 1.
 
-Pflanzenschutzmittelverordnung
+133
 
 916.161
+
+Landwirtschaft
 
 5 Zur Identifizierung und Charakterisierung des Mikroorganismus auf Stammebene
 
@@ -10172,11 +10244,11 @@ Einleitung identifiziert und charakterisiert werden.
 
 medien usw.) mitzuteilen.
 
-133
+134
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 5 Im
 
@@ -10230,16 +10302,16 @@ Produktion und Isolierung und zu den Verfahren ihrer Abgrenzung vom Elternwildst
 
 92
 
-134
-
 Abl. L 106 vom 17.4.2001, S. 1.
 
-Pflanzenschutzmittelverordnung
+135
+
+916.161
 
 2B-2.2
 2B-2.2.1
 
-916.161
+Landwirtschaft
 
 Angaben zum (zu den) Zielorganismus(-men)
 Beschreibung des (der) Zielorganismus(-men)
@@ -10287,13 +10359,13 @@ Fälle von durch den Wirkstoff oder seine Produkte verursachten Haut-, Augen- od
 Atemorganreizungen bei Mensch und Tier sowie Angaben zur Allergieerzeugung
 bei Hautkontakt oder Inhalation.
 
-135
+136
 
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 2B-2.4
+
+916.161
 
 Entwicklungsstadien/Lebenszyklus des Mikroorganismus
 
@@ -10348,13 +10420,13 @@ Arten vorzulegen, von denen bekannt ist, dass sie für Menschen, Tiere, Kulturpf
 sowie über die Art der jeweiligen Erkrankung. Es ist anzugeben, ob – und wenn ja,
 auf welche Weise – der aktive Mikroorganismus klar von den pathogenen Arten
 abgegrenzt werden kann.
-136
+137
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2B-2.7
 
-916.161
+Landwirtschaft
 
 Genetische Stabilität und Einflussfaktoren
 
@@ -10404,13 +10476,13 @@ werden, ist in jedem Stadium der Entwicklung eines mikrobiologischen Pflanzensch
 für Mensch bzw. Tier nicht gesundheitschädlich ist oder dass er seine Resistenz
 gegen Antibiotika oder andere antimikrobielle Stoffe nicht übertragen kann.
 
-137
+138
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-3
 
-Landwirtschaft
+916.161
 
 Weitere Informationen über den Mikroorganismus
 
@@ -10494,13 +10566,13 @@ f.
 
 anderer Anwendungsbereich (genau angeben).
 
-138
+139
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2B-3.3
 
-916.161
+Landwirtschaft
 
 Zu schützende oder zu behandelnde Kulturen
 oder Erzeugnisse
@@ -10550,13 +10622,13 @@ verhindert wird.
 denen sich verhindern lässt, dass der Mikroorganismus seine Wirkung auf die Zielart
 verliert.
 
-139
+140
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-3.7
 
-Landwirtschaft
+916.161
 
 Empfohlene Massnahmen und Sicherheitsvorkehrungen
 für die Hantierung, Lagerung, Beförderung
@@ -10608,11 +10680,11 @@ werden.
 
 Kosten verursachen und mit allgemein verfügbaren Geräten durchzuführen sein.
 
-140
-
-Pflanzenschutzmittelverordnung
+141
 
 916.161
+
+Landwirtschaft
 
 5 Für
 
@@ -10691,11 +10763,12 @@ c.
 
 Methoden zur Differenzierung einer Mutante des Mikroorganismus vom
 Elternwildstamm;
-141
+
+142
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 d.
 
@@ -10754,14 +10827,13 @@ Wasser bewerten zu können. Die mitgeteilten Angaben müssen ferner ausreichen,
 um:
 a.
 
-142
-
 entscheiden zu können, ob der Mikroorganismus in Anhang 1 aufgenommen
 werden kann oder nicht;
-
-Pflanzenschutzmittelverordnung
+143
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -10791,8 +10863,6 @@ Einheiten (colony forming units) je kg Körpergewicht (cfu/kg) oder in anderen
 geeigneten Einheiten anzugeben.
 5 Der Mikroorganismus muss in einem stufenweisen Verfahren beurteilt werden:
 
-93
-
 a.
 
 Die erste Stufe (Stufe I) umfasst Basisangaben und Basisuntersuchungen,
@@ -10803,7 +10873,8 @@ sei denn, die Gesuchstellerin kann auf der Grundlage früherer Informationen
 nachweisen, dass der Mikroorganismus unter den vorgeschlagenen Anwendungsbedingungen für Mensch und Tier nicht gesundheitsschädigend ist. Bis
 auf internationaler Ebene spezifische Richtlinien anerkannt sind, sind die
 erforderlichen Informationen nach den bisher existierenden Testrichtlinien
-(z. B. US-EPA-OPPTS-Richtlinien, Series 885 Microbial Pesticide Test Guidelines93) zu erarbeiten.
+(z. B. US-EPA-OPPTS-Richtlinien, Series 885 Microbial Pesticide Test
+Guidelines93) zu erarbeiten.
 
 b.
 
@@ -10813,14 +10884,16 @@ Form diese Untersuchungen erfolgen, hängt von der in Stufe I festgestellten
 Wirkung ab. Bevor die Untersuchungen durchgeführt werden, muss die
 Gesuchstellerin die Zustimmung der Zulassungsstelle zur Art der Studie einholen.
 
+93
+
+144
+
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 
-143
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Stufe I
 2B-5.1
@@ -10874,13 +10947,13 @@ Gegebenenfalls Angaben zur Sensibilisierung/Allergenität
 Es sind alle verfügbaren Angaben über eine vorliegende Sensibilität und Überempfindlichkeit von Personal in Herstellungsbetrieben, von landwirtschaftlichen
 94
 
-144
-
 SR 832.321
 
-Pflanzenschutzmittelverordnung
+145
 
 916.161
+
+Landwirtschaft
 
 Arbeitskräften, Forschungspersonal und anderen dem Mikroorganismus ausgesetzten Personen vorzulegen, gegebenenfalls mit Einzelheiten über eine etwaige Hypersensibilität und chronische Überempfindlichkeit. Häufigkeit, Ausmass und Dauer
 der Exposition, die festgestellten Symptome sowie andere massgebliche klinische
@@ -10925,11 +10998,11 @@ Sensibilisierung
 ganismen ungeeignet. Die Sensibilisierung durch Inhalation von Mikroorganismen
 ist zwar mit Wahrscheinlichkeit problematischer als die Hautexposition, doch liegen
 bisher keine anerkannten Testmethoden vor. Die Entwicklung einer verlässlichen
-145
+146
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Testmethode ist daher von grosser Bedeutung. Bis sie verfügbar ist, sollen alle
 Mikroorganismen als potenzielle Sensibilisatoren angesehen werden. So werden
@@ -10992,11 +11065,11 @@ Milz, Lunge, Hirn, Blut und Verabreichungsstelle) eliminiert wurde.
 
 ten:
 
-146
-
-Pflanzenschutzmittelverordnung
+147
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -11054,11 +11127,11 @@ Chemikalie durchgeführt werden.
 Betracht gezogen werden, die Untersuchungen – je nach Expertenbeurteilung der
 Relevanz und Validität der Basisdaten – am Mikroorganismus selbst vorzunehmen.
 
-147
+148
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Im Falle eines Virus muss das Risiko einer Insertionsmutagenese in Säugetierzellen
 bzw. das Risiko der Karzinogenizität erörtert werden.
@@ -11118,11 +11191,11 @@ Angaben zur Kurzzeittoxizität und -pathogenität
 
 musmenge geben, die unter Versuchsbedingungen ohne toxische Wirkung toleriert
 werden kann, damit Rückschlüsse auf das Risiko für Personen gezogen werden
-148
-
-Pflanzenschutzmittelverordnung
+149
 
 916.161
+
+Landwirtschaft
 
 können, die mikroorganismushaltige Zubereitungen anwenden oder damit umgehen.
 Kurzzeituntersuchungen lassen insbesondere etwaige kumulative Wirkungen des
@@ -11192,11 +11265,11 @@ Nährmedium-, Zusatzstoff- und Mikroorganismusexposition geprüft werden. Es sol
 berücksichtigt werden, dass die Beistoffe des Pflanzenschutzmittels die Toxizität
 und Infektiosität eines Mikroorganismus beeinflussen können.
 
-149
+150
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Angaben zur Kurzzeitinfektiosität, -pathogenität und -toxizität (Inhalationsweg)
 
@@ -11249,11 +11322,11 @@ Untersuchungen andere massgebliche Informationen zu berücksichtigen. Der Test
 kann in-vivo oder in-vitro anhand eines anderen als dem/den zuvor verwendeten
 Metabolismussystem(en) durchgeführt werden.
 
-150
-
-Pflanzenschutzmittelverordnung
+151
 
 916.161
+
+Landwirtschaft
 
 2 Fällt der zytogenetische In-vitro-Test positiv aus, so müssen somatische Zellen
 
@@ -11301,11 +11374,11 @@ mehrere den Mikroorganismus enthaltende Zubereitungen ausreichen, um das von
 der Exposition mit dem Mikroorganismus sowie seine Rückstände und Metaboliten
 (Toxine), die in oder auf Pflanzen und Pflanzenerzeugnissen zurückbleiben, ausgehende gesundheitliche Risiko für Mensch und/oder Tier bewerten zu können.
 
-151
+152
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Die vorgelegten Angaben müssen ferner ausreichen, um:
 
@@ -11357,13 +11430,13 @@ Auf Grund des Verzehrs behandelter Nahrungsmittel können Verbraucher und
 Verbraucherinnen den Mikroorganismen über längere Zeit ausgesetzt sein; mögliche
 Auswirkungen auf die Verbraucher und Verbraucherinnen müssen daher von chronischen bzw. halbchronischen Studien abgeleitet werden, so dass toxikologische Endpunkte für das Risikomanagement, wie der ADI, festgesetzt werden können.
 
-152
+153
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2B-6.2.1
 
-916.161
+Landwirtschaft
 
 Nicht lebensfähige Rückstände
 
@@ -11414,13 +11487,13 @@ des Rückstandsverhaltens
 Die unter den Ziffern 6.1 und 6.2 erarbeiteten Daten sind zusammenzufassen und zu
 bewerten.
 
-153
+154
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-7
 
-Landwirtschaft
+916.161
 
 Verbleib und Verhalten in der Umwelt
 
@@ -11484,11 +11557,11 @@ c.
 der relevante Metabolit tritt in der Umwelt voraussichtlich in wesentlich
 höheren Konzentrationen auf als unter natürlichen Bedingungen.
 
-154
-
-Pflanzenschutzmittelverordnung
+155
 
 916.161
+
+Landwirtschaft
 
 5 Verfügbare Informationen zur Verwandtschaft mit natürlich vorkommenden Wild-
 
@@ -11543,13 +11616,13 @@ Wird befürchtet, dass Anwender und Anwenderinnen, Arbeiter und Arbeiterinnen
 oder umstehende Personen besonders exponiert sind, so kann die Zulassungsstelle
 behördliche Angaben zur Mikroorganismuskonzentration in der Luft verlangen.
 
-155
+156
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-7.2
 
-Landwirtschaft
+916.161
 
 Mobilität
 
@@ -11598,14 +11671,13 @@ sollen die Angaben über den Mikroorganismus, zusammen mit
 anderen massgeblichen Informationen und den zu einer oder mehreren mikroorganismushaltigen Zubereitungen vorgelegten Angaben, ausreichen, um
 a.
 
-156
-
 entscheiden zu können, ob der Mikroorganismus in Anhang 1 aufgenommen
 werden kann;
-
-Pflanzenschutzmittelverordnung
+157
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -11663,13 +11735,13 @@ Auswirkungen auf Vögel
 Es sind Angaben zur toxischen, infektiösen und pathogenen Wirkung auf Vögel
 mitzuteilen.
 
-157
+158
 
-916.161
+Pflanzenschutzmittelverordnung
 
 2B-8.2
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Wasserlebewesen
 
@@ -11720,13 +11792,13 @@ die biologische Schädlingsbekämpfung (biological control) eingesetzt werden, u
 Organismen, die für die integrierte Bekämpfung der Schadorganismen (integrated
 pest management) von Bedeutung sind.
 
-158
+159
 
-Pflanzenschutzmittelverordnung
+916.161
 
 2B-8.5
 
-916.161
+Landwirtschaft
 
 Auswirkungen auf Regenwürmer
 
@@ -11768,6 +11840,8 @@ und der Verlässlichkeit der Datenbank besonders Rechnung zu tragen ist. Besonde
 
 96
 
+160
+
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
@@ -11777,11 +11851,9 @@ Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-159
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 a.
 
@@ -11797,11 +11869,11 @@ c.
 Festlegung von Vorsichtsmassnahmen, die zur Vermeidung bzw. Minimierung der Umweltbelastung und zum Schutz von nicht zu den Zielgruppen
 gehörenden Arten erforderlich sind.
 
-160
+161
 
 916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Anhang 397
 (Art. 10, 11, 37)
@@ -11852,6 +11924,8 @@ zugelassen werden soll
 3A-3.7
 97
 
+162
+
 Angaben über die Anwendung
 Anwendungsbereich
 Wirkung auf Schadorganismen
@@ -11864,9 +11938,8 @@ Anzahl und Zeitpunkte der Anwendungen und Dauer des Schutzes
 Bereinigt gemäss Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 
-161
+Pflanzenschutzmittelverordnung
 
-916.161
 3A-3.8
 3A-3.9
 3A-4
@@ -11877,7 +11950,7 @@ Bereinigt gemäss Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 3A-4.5
 3A-4.6
 
-Landwirtschaft
+916.161
 
 Erforderliche Nachbaufristen und andere Vorsichtsmassnahmen zur
 Vermeidung phytotoxischer Auswirkungen auf die Folgekulturen
@@ -11954,11 +12027,12 @@ Vorgeschlagene Höchstkonzentrationen (MRLs) und Rückstandsdefinition
 3A-8.5
 3A-8.6
 
-162
+163
 
-Pflanzenschutzmittelverordnung
-
+916.161
 3A-8.7
+
+Landwirtschaft
 
 3A-8.9
 
@@ -11980,8 +12054,6 @@ Verbleib und Verhalten im Wasser
 Verbleib und Verhalten in der Luft
 
 3A-8.8
-
-916.161
 
 3A-10
 3A-10.1
@@ -12024,17 +12096,17 @@ a.
 
 98
 
+164
+
 Sie enthalten eine technische Unterlage mit Angaben zur Beurteilung der
 Wirksamkeit und der voraussichtlichen sofortigen oder späteren Gefahren,
 die das Pflanzenschutzmittel für Menschen, Tiere und Umwelt mit sich brin-
 
 SR 813.11
 
-163
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 gen kann, sowie zumindest eine Beschreibung der im Folgenden genannten
 Versuche mit Angabe ihrer Ergebnisse.
@@ -12098,11 +12170,11 @@ ABl. Nr. B 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 01/59
 100 SR 455
 101 SR 813.112.1
 
-164
-
-Pflanzenschutzmittelverordnung
+165
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -12153,14 +12225,14 @@ Alle früheren und aktuellen Handelsnamen, die vorgeschlagenen Handelsnamen und
 die Entwicklungscodenummern der Zubereitung sowie sämtliche aktuellen Bezeichnungen und Nummern sind anzugeben. Wenn sich die Handelsnamen und Codenummern auf ähnliche, jedoch nicht gleiche (möglicherweise verworfene) Zubereitungen beziehen, sind die Unterschiede genau zu beschreiben. Der vorgeschlagene
 Handelsnamen darf nicht zu Verwechslungen mit den Namen bereits zugelassener
 Pflanzenschutzmittel führen.
-165
+166
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-1.4
 3A-1.4.1
 
-Landwirtschaft
+916.161
 
 Ausführliche quantitative und qualitative Angaben
 über die Zusammensetzung der Zubereitung
@@ -12233,9 +12305,11 @@ g.
 
 Deodorant;
 
-166
+167
 
-Pflanzenschutzmittelverordnung
+916.161
+
+Landwirtschaft
 
 h.
 
@@ -12256,8 +12330,6 @@ Emulgator;
 l.
 
 Konservierungsmittel;
-
-916.161
 
 m. Geruchsstoff;
 n.
@@ -12321,9 +12393,6 @@ Zubereitung am besten zu beschreiben und zu definieren ist.
 Wirkungsbereich
 
 Es muss einer der folgenden Wirkungsbereiche angegeben werden:
-
-102
-
 a.
 
 Akarizid;
@@ -12335,16 +12404,17 @@ Bakterizid;
 c.
 
 Fungizid;
+
+102
+
+168
+
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System; die ursprüngliche Organisation «International Group of
 National Associations of Agrochemical Manufacturers» (GIFAP) heisst heute:CropLife
 International.
 
-167
-
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 d.
 
@@ -12382,6 +12452,8 @@ l.
 
 Talpizid;
 
+916.161
+
 m. Virizid;
 n.
 
@@ -12418,13 +12490,13 @@ Die brandfördernden Eigenschaften von festen Zubereitungen müssen bestimmt und
 angegeben werden. Bei anderen Zubereitungen ist das verwendete Verfahren zu
 103
 
-168
-
 Manual on Development and Use of FAO Specifications for Plant Protection Products.
 
-Pflanzenschutzmittelverordnung
+169
 
 916.161
+
+Landwirtschaft
 
 begründen. Die brandfördernden Eigenschaften müssen nicht bestimmt werden,
 wenn auf Grund der thermodynamischen Daten zweifelsfrei ersichtlich ist, dass die
@@ -12479,14 +12551,14 @@ Oberflächenspannung
 
 Für flüssige Zubereitungen ist die Oberflächenspannung zu bestimmen und
 anzugeben.
-169
+170
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-2.6
 3A-2.6.1
 
-Landwirtschaft
+916.161
 
 Relative Dichte und Schüttdichte
 Relative Dichte
@@ -12539,16 +12611,16 @@ der Lagertemperatur anzugeben. Nützliche Hinweise sind in der GIFAP Monographie
 
 104
 
-170
-
 GIFAP Technical Monograph Nr. 17, Guidelines for specitying the shelf life of plant
 protection products, Brussels, May 1993.
 
-Pflanzenschutzmittelverordnung
+171
+
+916.161
 
 3A-2.8
 
-916.161
+Landwirtschaft
 
 Technische Eigenschaften des Pflanzenschutzmittels
 
@@ -12595,14 +12667,14 @@ Ergebnisse berichtet werden.
 
 Ergebnisse berichtet werden.
 
-171
+172
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-2.8.6
 3A-2.8.6.1
 
-Landwirtschaft
+916.161
 
 Korngrössenverteilung, Staub-/Feinanteil
 Abrieb und Bruchfestigkeit
@@ -12651,13 +12723,13 @@ Ausgiessbarkeit
 Die Ausgiessbarkeit (einschliesslich des Rückstands nach Ausspülung) von Suspensionen (z. B. Suspensionskonzentraten und Suspo-Emulsionen) muss bestimmt und
 angegeben werden.
 
-172
+173
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-2.8.8.3
 
-916.161
+Landwirtschaft
 
 Verstäubbarkeit
 
@@ -12718,11 +12790,10 @@ geschützter Anbau (z. B. unter Glas/Folien);
 c.
 
 Grünanlagen;
-173
 
-916.161
+174
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 d.
 
@@ -12737,6 +12808,8 @@ f.
 Sonstiges (genau angeben).
 
 3A-3.2
+
+916.161
 
 Wirkung auf Schadorganismen
 
@@ -12800,13 +12873,13 @@ Zubereitung und den Wirkstoff angegeben werden.
 in Kilogramm/m3, und, wo angemessen, in Gramm oder Kilogramm/Tonne angegeben; im geschützten Anbau (z. B. unter Glas/Folien) und bei Verwendung in Hausund Kleingärten sind die Aufwandmengen in Gramm oder Kilogramm/100 m2 oder
 in Gramm bzw. Kilogramm/m3 anzugeben. Bei flüssigen Zubereitungen sind Milliliter oder Liter anstelle von Gramm oder Kilogramm anzugeben.
 
-174
+175
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-3.5
 
-916.161
+Landwirtschaft
 
 Konzentration des Wirkstoffs in
 den verwendeten Materialien
@@ -12861,15 +12934,15 @@ Vorgeschlagene Gebrauchsanleitung
 Die für die Zubereitung vorgeschlagene Gebrauchsanleitung, die auf die Etiketten
 oder Beipackzettel gedruckt wird, ist vorzulegen.
 
-175
+176
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-4
 3A-4.1
 3A-4.1.1
 
-Landwirtschaft
+916.161
 
 Weitere Informationen über das Pflanzenschutzmittel
 Verpackung, Verträglichkeit der Zubereitung
@@ -12917,13 +12990,13 @@ Räumen möglichst wenig Rückstände verbleiben, die Mensch und Tier gefährden
 können:
 105
 
-176
-
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+177
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -12993,11 +13066,12 @@ Abfallentsorgung;
 b.
 
 Dekontaminierung von Boden, Fahrzeugen und Gebäuden;
-177
+
+178
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 c.
 
@@ -13050,13 +13124,13 @@ Verweildauer) bei 800 °C und der Gehalt an polyhalogenierten Dibenzo-p-dioxinen
 und Dibenzo-furanen in den Verbrennungsprodukten angegeben werden. Die
 Gesuchstellerin muss genaue Anweisungen für eine sichere Entsorgung geben.
 
-178
+179
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-4.6.3
 
-916.161
+Landwirtschaft
 
 Sonstiges
 
@@ -13131,14 +13205,14 @@ falls verfügbar, Proben von Referenzsubstanzen der relevanten Verunreinigungen.
 
 7 Es gelten die Definitionen in Anhang 2 Teil A Ziffern 4.1 und 4.2.
 
-179
+180
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-5.1
 3A-5.1.1
 
-Landwirtschaft
+916.161
 
 Methoden zur Analyse der Zubereitung
 Bestimmung des Wirkstoffs
@@ -13189,13 +13263,13 @@ Alternative dazu sind jedoch auch fünf Einzelbestimmungen zulässig. Die vorgel
 sowie repräsentative und ordnungsgemäss gekennzeichnete Beschreibungen der
 Analyseunterlagen, z. B. Chromatogramme, einschliessen.
 
-180
+181
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-5.1.3.3
 
-916.161
+Landwirtschaft
 
 Genauigkeit
 
@@ -13248,11 +13322,11 @@ Bedingungen mit denen in anderen Regionen, in denen Versuche durchgeführt
 wurden, vergleichbar sind, so muss sie die Vergleichbarkeit mit entsprechenden
 Unterlagen belegen.
 
-181
+182
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 4 Zur Beurteilung etwaiger saisonbedingter Unterschiede muss sich auf Grund der
 
@@ -13296,11 +13370,11 @@ und Weise der Anwendung dem getesteten Pflanzenschutzmittel nahekommen.
 4 Die Pflanzenschutzmittel müssen unter Verhältnissen getestet werden, unter denen
 
 der betreffende Schadorganismus erwiesenermassen in einem Ausmass vorhanden
-ist, dass es zu nachteiligen Wirkungen (Ertrag, Qualität, Betriebserlös) auf unge182
-
-Pflanzenschutzmittelverordnung
+ist, dass es zu nachteiligen Wirkungen (Ertrag, Qualität, Betriebserlös) auf unge183
 
 916.161
+
+Landwirtschaft
 
 schützte Kulturen oder Anbauflächen oder auf unbehandelte Pflanzen oder Pflanzenerzeugnisse kommt, oder unter denen die Verbreitung des Schadorganismus eine
 Beurteilung des Pflanzenschutzmittels ermöglicht.
@@ -13343,13 +13417,13 @@ eingehende, kritische Bewertung der Daten enthalten.
 13 Die Ergebnisse, die sich dafür eignen, sind einer statistischen Analyse zu unterziehen; gegebenenfalls ist die verwendete Versuchsrichtlinie so anzupassen, das eine
 solche Analyse möglich ist.
 
-183
+184
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-6.3
 
-Landwirtschaft
+916.161
 
 Angaben über eine tatsächliche oder mögliche
 Resistenzentwicklung
@@ -13411,11 +13485,11 @@ andere Präparate mit identischen oder nahe verwandten Wirkstoffen erwiesenermas
 
 den Hauptkulturen, für die das Pflanzenschutzmittel vorgesehen ist und, sofern
 relevant, nach den hauptsächlichen Behandlungsmethoden durchzuführen. Werden
-184
-
-Pflanzenschutzmittelverordnung
+185
 
 916.161
+
+Landwirtschaft
 
 Auswirkungen beobachtet, so sind die Versuche mit der normalen Aufwandmenge
 zu wiederholen.
@@ -13473,13 +13547,13 @@ bestimmt werden. Sind die behandelten Pflanzen oder Pflanzenerzeugnisse voraussi
 Ertrag nach der Lagerung sowie das Lagerverhalten bestimmt werden.
 3 Diese Daten ergeben sich normalerweise aus den Versuchen gemäss Ziffer 6.2.
 
-185
+186
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-6.5
 
-Landwirtschaft
+916.161
 
 Phytotoxizität für Zielpflanzen (einschliesslich Sorten)
 oder deren Erzeugnisse
@@ -13526,14 +13600,14 @@ und aufzuzeichnen. Dies geschieht nach international anerkannten Richtlinien.
 hen. Gegebenenfalls ist die verwendete Versuchsrichtlinie so anzupassen, dass eine
 solche Analyse möglich ist.
 
-186
+187
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-6.6
 3A-6.6.1
 
-916.161
+Landwirtschaft
 
 Beobachtungen über unerwünschte oder unbeabsichtigte
 Auswirkungen
@@ -13595,13 +13669,13 @@ d.
 
 bei Knollen: Keimen und normales Wachstum.
 
-187
+188
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-6.6.4
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Nutz- und sonstige Organismen
 ausser den Zielorganismen
@@ -13665,12 +13739,11 @@ wenn möglich den Mechanismus der toxischen Wirkung; und
 e.
 
 die relative Gefahr entsprechend den verschiedenen Expositionswegen.
-
-188
-
-Pflanzenschutzmittelverordnung
+189
 
 916.161
+
+Landwirtschaft
 
 2 Auch
 
@@ -13707,8 +13780,6 @@ Inhalation
 oder des von ihm erzeugten Rauchs an der Ratte liefern.
 2 Die Prüfung ist stets durchzuführen, wenn das Pflanzenschutzmittel:
 
-106
-
 a.
 
 ein Gas oder ein verflüssigtes Gas ist;
@@ -13743,14 +13814,17 @@ h.
 einen Wirkstoff mit einem Dampfdruck von > 1 × 10–2 Pa aufweist und in
 geschlossenen Räumen wie Lagern oder Gewächshäusern ausgebracht werden soll;
 
+106
+
+190
+
 SR 813.11
 
-189
+Pflanzenschutzmittelverordnung
 
-916.161
 i.
 
-Landwirtschaft
+916.161
 
 so verwendet werden soll, dass bei seiner Anwendung ein beträchtlicher
 Anteil an Teilchen oder Tröpfchen mit einem Durchmesser von < 50 µm
@@ -13803,13 +13877,13 @@ zusätzlicher Untersuchungen ist von Fall zu Fall zu entscheiden, wobei den Erge
 der Möglichkeit der Exposition durch eine Kombination der betreffenden Mittel und
 der verfügbaren Angaben oder praktischen Erfahrung mit den betreffenden Mitteln
 oder ähnlichen Mitteln Rechnung zu tragen ist.
-190
+191
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-7.2
 
-916.161
+Landwirtschaft
 
 Expositionsdaten
 
@@ -13855,14 +13929,14 @@ Anwendungseinrichtungen.
 die Anwenderin keinerlei persönliche Schutzausrüstung verwendet. Erforderlichenfalls ist unter der Annahme, dass der Anwender oder die Anwenderin eine wirk107
 108
 
+192
+
 SR 822.113
 SR 813.11
 
-191
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 same, ohne Weiteres erhältliche und verwendbare Schutzausrüstung verwendet, eine
 zweite Abschätzung durchzuführen. Sind Schutzvorkehrungen auf dem Etikett
@@ -13918,11 +13992,11 @@ Behandlungsflächen und Sicherheitsabstände.
 Exposition umstehender Personen soll abgeschätzt werden; dazu ist, sofern vorhanden, ein geeignetes Berechnungsmodell zu benutzen.
 3 Eine Abschätzung der Exposition umstehender Personen ist stets durchzuführen.
 
-192
-
-Pflanzenschutzmittelverordnung
+193
 
 916.161
+
+Landwirtschaft
 
 4 Eine
 
@@ -13982,11 +14056,11 @@ erlauben.
 anzugeben, sofern auf Grund der Risikoabschätzung anzunehmen ist, dass ein
 gesundheitsrelevanter Grenzwert überschritten wird. Dies ist insbesondere der Fall,
 
-193
+194
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 wenn die Ergebnisse der Abschätzung der Exposition des Betriebspersonals gemäss
 Ziffer 7.2.3.1 vermuten lassen, dass:
@@ -14042,13 +14116,13 @@ In-vivo-Absorptionstests bei der Risikobewertung Rechnung getragen und verbleibe
 In-vitro-Absorptionsstudie an der Ratte und an menschlichem Hautgewebe durchgeführt werden.
 4 Es sind international anerkannte Richtlinien anzuwenden.
 
-194
+195
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-7.4
 
-916.161
+Landwirtschaft
 
 Verfügbare toxikologische Daten zu Beistoffen
 
@@ -14118,15 +14192,15 @@ Anhang 2 Teil A Ziffern 6.1 und 6.2.
 
 109
 
+196
+
 SR 813.11
 
-195
-
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-8.2
 
-Landwirtschaft
+916.161
 
 Rückstandsuntersuchungen
 
@@ -14181,14 +14255,14 @@ und/oder der Zubereitung im Haushalt
 
 a.
 
-196
-
 die Feststellung, ob sich aus den Rückständen in den Roherzeugnissen während der Verarbeitung Abbau- oder Reaktionsprodukte bilden, die eine
 getrennte Risikobewertung erfordern;
 
-Pflanzenschutzmittelverordnung
+197
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -14242,13 +14316,13 @@ Rückstandsdefinition und der erforderlichen Bewertung gemäss dem entsprechende
 Absatz in Anhang 2 Teil A Ziffer 6.7 geändert werden sollte, so kann eine erneute
 Bewertung des Wirkstoffs notwendig sein.
 
-197
+198
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-8.7
 
-Landwirtschaft
+916.161
 
 Vorgeschlagene Wartezeiten bis zur Ernte für die
 vorgesehenen Anwendungszwecke oder Rückhaltezeiten
@@ -14306,11 +14380,11 @@ Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-198
-
-Pflanzenschutzmittelverordnung
+199
 
 916.161
+
+Landwirtschaft
 
 den Zielgruppen gehörenden Arten zu erlauben, die ihm wahrscheinlich ausgesetzt
 werden.
@@ -14333,7 +14407,8 @@ die nicht zu den Zielgruppen gehörenden Arten und Populationen zu ermitteln, di
 
 d.
 
-Massnahmen festzulegen, um die Kontaminierung der Umwelt und die Auswirkungen auf die nicht zu den Zielgruppen gehörenden Arten möglichst
+Massnahmen festzulegen, um die Kontaminierung der Umwelt und die
+Auswirkungen auf die nicht zu den Zielgruppen gehörenden Arten möglichst
 gering zu halten.
 
 3 Wird
@@ -14371,12 +14446,13 @@ und chronische Exposition),
 3. Voraussichtliche Umweltkonzentration im Grundwasser (PECGW):
 Rückstandsgehalte im Grundwasser,
 
-199
+200
 
-916.161
+Pflanzenschutzmittelverordnung
+
 4.
 
-Landwirtschaft
+916.161
 
 Voraussichtliche Umweltkonzentration in der Luft (PECA):
 Rückstandsgehalte in der Luft, denen Menschen, Tiere und andere nicht
@@ -14395,7 +14471,8 @@ d.
 
 Werden für die Abschätzung der voraussichtlichen Umweltkonzentrationen
 Modelle verwendet, so müssen sie
-1. eine möglichst genaue Abschätzung aller relevanten Prozesse unter Einbeziehung realistischer Parameter und Annahmen ermöglichen,
+1. eine möglichst genaue Abschätzung aller relevanten Prozesse unter
+Einbeziehung realistischer Parameter und Annahmen ermöglichen,
 2. sofern möglich, zuverlässig mit Messungen validiert sein, die unter
 Bedingungen durchgeführt wurden, welche für die Anwendung des
 Modells relevant sind,
@@ -14432,15 +14509,15 @@ Beispiel bei Formulierungen mit verzögerter Freisetzung (slow release formulati
 
 112
 
-200
-
 OEPP/EPPO (1993). Decision-Making Schemes for the Environmental Risk Assessment
 of Plant Protection Products. Bulletin OEPP/EPPO Bulletin 23, 1–154 and Bulletin 24,
 1–87.
 
-Pflanzenschutzmittelverordnung
+201
 
 916.161
+
+Landwirtschaft
 
 3 Über die Geschwindigkeit des aeroben und/oder anaeroben Abbaus im Boden ist
 
@@ -14485,13 +14562,13 @@ gewonnen wurden, nicht extrapoliert werden können, wie zum Beispiel bei Formuli
 gleichen Bestimmungen wie in den entsprechenden Absätzen in Anhang 2 Teil A
 Ziffer 7.1.1.2.2.
 
-201
+202
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-9.1.2
 
-Landwirtschaft
+916.161
 
 Mobilität im Boden
 
@@ -14550,13 +14627,14 @@ höchster Aufwandmenge und maximaler Anzahl von Anwendungen, für die eine
 Zulassung beantragt wird. Diese Werte sind für den jeweils untersuchten Boden in
 Milligramm des Wirkstoffs und der relevanten Metaboliten, Abbau- und Reaktionsprodukte je Kilogramm Boden anzugeben.
 
-202
-
-Pflanzenschutzmittelverordnung
+203
 
 916.161
 
+Landwirtschaft
+
 2 Die zu betrachtenden Faktoren bei den Abschätzungen der PECS-Werte beziehen
+
 sich auf die direkte und indirekte Anwendung auf dem Boden, die Abtrift, den
 Oberflächenabfluss und die Versickerung, und sie schliessen Prozesse wie die Verflüchtigung, die Adsorption, die Hydrolyse, die Photolyse und den aeroben und
 anaeroben Abbau mit ein. Zum Zweck der Berechnung der PECS-Werte kann die
@@ -14622,11 +14700,11 @@ berücksichtigen sind.
 2 Es müssen geeignete Abschätzungen (Berechnungen) der vorausgesagten Umwelt-
 
 konzentration des Wirkstoffs und der relevanten Metaboliten, Abbau- und Reaktionsprodukte im Oberflächenwasser PECSW) vorgelegt werden.
-203
+204
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 3 Die PEC-Abschätzungen müssen sich auf die maximale Anzahl von Anwendungen
 
@@ -14695,12 +14773,11 @@ c.
 
 eine Abschätzung zu erlauben, ob bestimmte Vorsichtsmassnahmen zum
 Schutz der nicht zu den Zielgruppen gehörenden Arten notwendig sind.
-
-204
-
-Pflanzenschutzmittelverordnung
+205
 
 916.161
+
+Landwirtschaft
 
 3 Es sind alle potenziell nachteiligen Auswirkungen anzugeben, die im Rahmen von
 routinemässig durchgeführten Untersuchungen der Umweltauswirkungen festgestellt
@@ -14741,13 +14818,13 @@ verwendeten Substanz gemäss Ziffer 1.4 beigefügt werden.
 in den verschiedenen Toxizitätsversuchen, sofern möglich, stets der gleiche Stamm
 aller relevanten Arten zu verwenden.
 
-205
+206
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.1
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Vögel
 
@@ -14755,9 +14832,9 @@ Auswirkungen auf Vögel
 
 ausgeschlossen werden kann, dass sie direkt oder indirekt exponiert werden, beispielsweise bei Verwendung in geschlossenen Räumen oder bei Wundbehandlungen.
 2 Das Verhältnis akute Toxizität/Exposition (TERa), das Verhältnis Kurzzeittoxizität
-
 über Nahrungsaufnahme/Exposition (TERst) und das Verhältnis Langzeitaufnahme
 über die Nahrung/Exposition (TERlt) müssen angegeben werden:
+
 a.
 
 TERa = LD50 (mg Wirkstoff/kg Körpergewicht)/ETE (mg Wirkstoff/kg Körpergewicht);
@@ -14784,12 +14861,9 @@ werden.
 
 Akute orale Toxizität
 
-1 Der
-
-Versuch muss gegebenenfalls LD50-Werte, die tödliche Schwellendosis,
+1 Der Versuch muss gegebenenfalls LD50-Werte, die tödliche Schwellendosis,
 Ansprech- und Erholungszeiten und den NOEL-Wert liefern sowie die relevanten
 pathologischen Gesamtbefunde einbeziehen.
-
 2 Sofern nicht gerechtfertigt werden kann, dass Vögel dem Pflanzenschutzmittel
 
 selbst wahrscheinlich nicht ausgesetzt sind, muss die akute orale Toxizität von
@@ -14814,12 +14888,11 @@ Gefährdung unter praktischen Anwendungsbedingungen bewerten zu können.
 2 Sind der TERa- und der TERst-Wert grösser als 100 und gibt es keine andere
 
 Untersuchung über den Wirkstoff (z. B. Reproduktionsstudie), die auf ein Risiko
-
-206
-
-Pflanzenschutzmittelverordnung
+207
 
 916.161
+
+Landwirtschaft
 
 hindeutet, so sind keine weiteren Untersuchungen erforderlich. Anderenfalls muss
 durch eine Fachperson beurteilt werden, ob weitere Untersuchungen erforderlich
@@ -14868,13 +14941,13 @@ b.
 TERlt = chronischer NOEC-Wert (mg Wirkstoff/l)/Langzeit-PECSW-Wert
 (mg Wirkstoff/l).
 
-207
+208
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.2.1
 
-Landwirtschaft
+916.161
 
 Akute Toxizität für Fische, wasserbewohnende Wirbellose
 oder Auswirkungen auf das Algenwachstum
@@ -14934,11 +15007,11 @@ von Rückständen in Fischen beurteilen zu können.
 
 vorhanden.
 
-208
-
-Pflanzenschutzmittelverordnung
+209
 
 916.161
+
+Landwirtschaft
 
 3 Ist bei den Untersuchungen gemäss Anhang 2 Teil A Ziffer 8.2.3 eine Biokonzent-
 
@@ -14997,13 +15070,13 @@ Saatguts sowie die Möglichkeit der Biokonzentration.
 
 gleich 5, so müssen Käfig- oder Freilandversuche oder andere geeignete Untersuchungen durchgeführt und beschrieben werden.
 
-209
+210
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.4
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Bienen
 
@@ -15081,14 +15154,15 @@ Rückstandsuntersuchung
 von Trachtbienen auf Grund der Rückstandsspuren von Pflanzenschutzmitteln auf
 Kulturen bewerten zu können.
 2 Wenn der QHC-Wert grösser/gleich 50 ist, muss durch eine Fachperson beurteilt
+
 werden, ob die Auswirkungen der Rückstände zu bestimmen sind, es sei denn, es
 gibt Hinweise, dass auf den Kulturen keine nennenswerten Spuren von Rückständen
 
-210
-
-Pflanzenschutzmittelverordnung
+211
 
 916.161
+
+Landwirtschaft
 
 verbleiben, die Trachtbienen beeinträchtigen könnten, oder es stehen ausreichend
 Daten aus Käfig-, Tunnel- oder Freilandversuchen zur Verfügung.
@@ -15138,11 +15212,11 @@ Grösse durchzuführen. Falls sie beispielsweise mit einem Varroazid behandelt
 wurden, muss eine Wartezeit von vier Wochen eingehalten werden, bevor diese
 Völker verwendet werden können. Der Versuch ist unter Bedingungen durchzuführen, die den vorgesehenen Anwendungsbedingungen möglichst gleichen.
 
-211
+212
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 4 Werden in den Freilandversuchen besondere Auswirkungen festgestellt (Larven-
 
@@ -15207,11 +15281,11 @@ als Köder für Nager.
 3 Eine Untersuchung ist erforderlich, wenn beim Laborversuch gemäss Anhang 2
 
 Teil A Ziffer 8.3.2 bei der höchsten empfohlenen Dosis im Vergleich zur Kontrolle
-212
-
-Pflanzenschutzmittelverordnung
+213
 
 916.161
+
+Landwirtschaft
 
 signifikante Auswirkungen auf die Organismen zu beobachten sind. Die Auswirkungen auf eine bestimmte Art gelten als signifikant, wenn sie die Schwellenwerte
 gemäss den EPPO-Mustern zur Bewertung der Umweltrisiken überschreiten, sofern
@@ -15270,11 +15344,12 @@ Verbleib und Verhalten eine ständige oder wiederholte Exposition anzunehmen ist
 (beispielsweise wenn das Mittel mehr als dreimal je Vegetationsperiode in Abständen von 14 oder weniger Tagen ausgebracht wird), ist durch Fachleute zu beurteilen,
 ob über die anfänglichen Laborversuche hinaus weitere Untersuchungen erforderlich
 sind, die die vorgesehene Anwendung widerspiegeln. Diese Untersuchungen können
-213
+
+214
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 im Labor oder im Halbfreiland durchgeführt werden. Wird der Versuch im Labor
 durchgeführt, so ist ein praxisnahes Substrat wie pflanzliches Material oder naturbelassener Boden zu verwenden. Unter Umständen können jedoch Freilandversuche
@@ -15334,11 +15409,11 @@ falls die höchste Konzentration, bei der noch keine Mortalität auftritt, und d
 geringste Konzentration, die 100 % Mortalität bewirkt, festgestellt werden. Sie muss
 alle beobachteten Veränderungen in Morphologie und Verhalten einbeziehen.
 
-214
-
-Pflanzenschutzmittelverordnung
+215
 
 916.161
+
+Landwirtschaft
 
 2 Die Untersuchung muss durchgeführt werden, wenn:
 
@@ -15402,11 +15477,11 @@ gehörende Bodenmakroorganismen
 
 Pflanzenschutzmittels auf Makroorganismen zu bewerten, die am Abbau abgestorbenen Pflanzenmaterials und organischen Materials von Tieren beteiligt sind.
 
-215
+216
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Die Untersuchung ist nicht erforderlich, wenn:
 
@@ -15471,11 +15546,11 @@ Zusammenfassung der aus der ersten biologischen
 Reihenuntersuchung verfügbaren Daten
 
 Es ist eine Zusammenfassung der zugänglichen Daten aus vorangegangenen Untersuchungen vorzulegen, die zur Bewertung der biologischen Aktivität und zur
-216
-
-Pflanzenschutzmittelverordnung
+217
 
 916.161
+
+Landwirtschaft
 
 Bestimmung des Dosisbereichs (gleichgültig ob positiv oder negativ) durchgeführt
 wurden, und die Informationen über die möglichen Auswirkungen auf nicht zu den
@@ -15529,11 +15604,11 @@ Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-217
+218
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 3A-12
 3A-12.1
@@ -15589,8 +15664,6 @@ Einleitung
 3B-2.7
 3B-2.8
 
-218
-
 Identität des Pflanzenschutzmittels
 Gesuchstellerin
 Herstellerin der Zubereitung und des (der) Mikroorganismus(-men)
@@ -15611,10 +15684,11 @@ Technische Eigenschaften des Pflanzenschutzmittels
 Physikalische, chemische und biologische Verträglichkeit mit anderen
 Mitteln, einschliesslich Pflanzenschutzmitteln, mit denen seine
 Anwendung zugelassen werden soll
-
-Pflanzenschutzmittelverordnung
+219
 
 916.161
+
+Landwirtschaft
 
 3B-2.9 Haftfähigkeit und Verteilung auf Saatgut
 3B-2.10 Zusammenfassung und Bewertung der gemäss den Ziffern 2.1–2.9
@@ -15702,11 +15776,10 @@ Auswirkungen auf nicht zu den Zielgruppen gehörende Organismen
 Auswirkungen auf Vögel
 Auswirkungen auf Wasserlebewesen
 Auswirkungen auf Bienen
-219
 
-916.161
+220
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 3B-10.4
 3B-10.5
@@ -15721,6 +15794,8 @@ Zusätzliche Untersuchungen
 3B-11
 
 Zusammenfassung und Beurteilung der Umweltauswirkungen
+
+916.161
 
 Einleitung
 1 Dieser Teil regelt, welche Angaben für die Zulassung eines aus Zubereitungen aus
@@ -15760,16 +15835,16 @@ Gegenstand von Anhang 2 Teil B ist) verändern könnten.
 
 115
 
-220
-
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 
-Pflanzenschutzmittelverordnung
+221
+
+916.161
 
 3B-1.1
 
-916.161
+Landwirtschaft
 
 Gesuchstellerin
 
@@ -15819,11 +15894,11 @@ Bakterien, Viren) und alle anderen Einstufungskriterien (z. B. Stamm, Serotyp)
 anzugeben. Ferner ist die Entwicklungsphase des Mikroorganismus (z. B. Sporen,
 Mycelium) im vermarkteten Erzeugnis mitzuteilen.
 
-221
+222
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Für Zubereitungen ist Folgendes anzugeben:
 
@@ -15919,10 +15994,11 @@ Repellent;
 q.
 
 «Safener»;
+223
 
-222
+916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 r.
 
@@ -15947,8 +16023,6 @@ Netzmittel;
 w.
 
 Sonstiges (genau angeben).
-
-916.161
 
 6 Identifizierung kontaminierender Mikroorganismen und anderer während des Her-
 
@@ -15987,9 +16061,6 @@ Zubereitung am besten zu beschreiben und zu definieren ist.
 Wirkungsart
 
 Die biologische Wirkungsart muss angegeben werden:
-
-116
-
 a.
 
 Kontrolle von Bakterien;
@@ -16010,14 +16081,14 @@ e.
 
 Kontrolle von Insekten;
 
+116
+
+224
+
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System.
 
-223
-
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 f.
 
@@ -16032,6 +16103,8 @@ h.
 andere Wirkungsart (genau angeben).
 
 3B-2
+
+916.161
 
 Physikalische, chemische und technische Eigenschaften
 des Pflanzenschutzmittels
@@ -16076,15 +16149,15 @@ erforschen.
 
 117
 
-224
-
 Manual on Development and Use of FAO Specifications for Plant Protection.
 
-Pflanzenschutzmittelverordnung
+225
+
+916.161
 
 3B-2.3
 
-916.161
+Landwirtschaft
 
 Explosionsfähigkeit und brandfördernde Eigenschaften
 
@@ -16129,13 +16202,13 @@ Die Benetzbarkeit von festen Zubereitungen, die vor Gebrauch verdünnt werden
 (z. B. wasserdispergierbare Pulver und wasserdispergierbare Granulate) muss
 bestimmt und angegeben werden.
 
-225
+226
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-2.7.2
 
-Landwirtschaft
+916.161
 
 Schaumbeständigkeit
 
@@ -16194,13 +16267,13 @@ Emulgierbarkeit, Emulsionsstabilität und Reemulgierbarkeit von emulgierbaren Zu
 
 form sind zu bestimmen und anzugeben.
 
-226
+227
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-2.7.7
 
-916.161
+Landwirtschaft
 
 Fliessfähigkeit, Ausgiessbarkeit (Spülbarkeit)
 und Verstäubbarkeit
@@ -16244,13 +16317,13 @@ Aktivität des Mikroorganismus nach dem Vermischen mit anderen Mikroorganismen o
 den vorgesehenen Anwendungsbedingungen soll auf der Grundlage der Wirksamkeitsdaten untersucht werden. Zeitabstände zwischen der Anwendung des biologischen Pestizids und chemischer Pestizide sollen gegebenenfalls auch angegeben
 werden, um Wirksamkeitsverlusten vorzubeugen.
 
-227
+228
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-2.9
 
-Landwirtschaft
+916.161
 
 Haftfähigkeit und Verteilung auf Saatgut
 
@@ -16318,11 +16391,11 @@ Einzelheiten zur vorgesehenen Verwendung
 bekämpfenden Schadorganismen und/oder der zu schützenden Pflanzen und Pflanzenerzeugnisse, sind mitzuteilen.
 2 Ebenfalls mitzuteilen sind die Zeitabstände zwischen den einzelnen Anwendungen
 
-eines mikrobiellen und chemischen Pflanzenschutzmittels oder eine Liste der Wirkstoffe chemischer Pflanzenschutzmittel, die nicht zusammen mit dem Mikroorga228
-
-Pflanzenschutzmittelverordnung
+eines mikrobiellen und chemischen Pflanzenschutzmittels oder eine Liste der Wirkstoffe chemischer Pflanzenschutzmittel, die nicht zusammen mit dem Mikroorga229
 
 916.161
+
+Landwirtschaft
 
 nismen enthaltenden Pflanzenschutzmittel auf dieselbe Kultur ausgebracht werden
 dürfen.
@@ -16369,13 +16442,13 @@ möglich und notwendig ist auch der Zeitabstand zwischen den einzelnen Anwendung
 
 Höchstanzahl Anwendungen erzielte Schutzwirkung anhält.
 
-229
+230
 
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 3B-3.8
+
+916.161
 
 Erforderliche Nachbaufristen und andere
 Vorsichtsmassnahmen zur Vermeidung phytopathogener
@@ -16430,14 +16503,14 @@ Die mitgeteilten Angaben müssen sich aus den Daten über den (die) Mikroorganis
 ergeben und durch sie bestätigt werden.
 118
 
-230
-
 GIFAP Technical Monograph Nr. 17, Guidelines for specifying the shelf life of plant
 protection products, Brussels, May 1993.
 
-Pflanzenschutzmittelverordnung
+231
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -16494,11 +16567,12 @@ Massnahmen zur Begrenzung von Verschüttungen;
 b.
 
 Dekontaminierung von Flächen, Fahrzeugen und Gebäuden;
-231
+
+232
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 c.
 
@@ -16557,11 +16631,11 @@ der Grundlage einer Risikobewertung festgelegt werden.
 
 das Mittel als solches einer kontinuierlichen Qualitätskontrolle zu unterziehen. Die
 Qualitätskriterien für das Pflanzenschutzmittel sind mitzuteilen.
-232
-
-Pflanzenschutzmittelverordnung
+233
 
 916.161
+
+Landwirtschaft
 
 4 Analysemethoden, die zur Gewinnung der in dieser Verordnung vorgesehenen
 
@@ -16633,13 +16707,13 @@ e.
 
 sofern verfügbar, Proben von Bezugsstoffen der relevanten Verunreinigungen.
 
-233
+234
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-5.1
 
-Landwirtschaft
+916.161
 
 Methoden zur Analyse der Zubereitung
 
@@ -16691,11 +16765,11 @@ einer Infektion bzw. Pathogenität zu achten. Die Untersuchungen sollen auch Eli
 3 Angesichts des möglichen Einflusses von Verunreinigungen und anderen Bestand-
 
 teilen auf das toxikologische Verhalten ist es unerlässlich, dass für jede mitgeteilte
-234
-
-Pflanzenschutzmittelverordnung
+235
 
 916.161
+
+Landwirtschaft
 
 Untersuchung eine genaue Beschreibung (Spezifikation) des verwendeten Materials
 vorgelegt wird. Die Tests sind an dem zuzulassenden Pflanzenschutzmittel durchzuführen. Insbesondere muss klar sein, dass der in der Zubereitung verwendete Mikroorganismus und die Bedingungen seiner Kultivierung mit den Angaben und Daten
@@ -16757,13 +16831,13 @@ ten liefern.
 
 119
 
+236
+
 SR 813.11
 
-235
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Der Test ist durchzuführen, wenn das Pflanzenschutzmittel:
 
@@ -16831,13 +16905,13 @@ lich der potenziellen Reversibilität der beobachteten Auswirkungen, des Pflanze
 Verdacht besteht, dass die Beistoffe augenreizende Eigenschaften besitzen, es sei
 denn, der Mikroorganismus ist in jedem Falle augenreizend, oder nach der Testrichtlinie muss mit gravierenden Augenreizungen gerechnet werden.
 
-236
+237
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-7.2.3
 
-916.161
+Landwirtschaft
 
 Hautsensibilisierung
 
@@ -16891,11 +16965,11 @@ von Pflanzenschutzmitteln durchzuführen, wenn das Pflanzenschutzmittel nach den
 Angaben auf dem Etikett zusammen mit anderen Pflanzenschutzmitteln und/oder
 Adjuvantien als Tankmischung verwendet werden muss. Über die Notwendigkeit
 dieser zusätzlichen Untersuchungen ist unter Berücksichtigung der Ergebnisse der
-237
+238
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Untersuchungen der einzelnen Pflanzenschutzmittel auf akute Toxizität, der Möglichkeit der Gefährdung (Exposition) durch die betreffende Pflanzenschutzmittelkombination sowie der verfügbaren Informationen oder praktischen Erfahrungen mit
 den betreffenden Mitteln oder ähnlichen Produkten auf Fallbasis zu entscheiden.
@@ -16942,11 +17016,11 @@ Ergebnis einer einmaligen, andauernden oder wiederholten Exposition sowie revers
 2 Bei der Entscheidung über die zur Untersuchung der Umweltauswirkungen geeig-
 
 neten nicht zu den Zielgruppen gehörenden Organismen soll den gemäss Anhang 2
-238
-
-Pflanzenschutzmittelverordnung
+239
 
 916.161
+
+Landwirtschaft
 
 Teil B vorzulegenden Angaben sowie den gemäss den Ziffern 1−9 dieses Anhangs
 vorzulegenden Angaben über Beistoffe und andere Bestandteile Rechnung getragen
@@ -16995,13 +17069,13 @@ Auswirkungen auf Vögel
 Sofern die Auswirkungen des Pflanzenschutzmittels anhand der für den Mikroorganismus vorliegenden Daten nicht abgesehen werden können, sind dieselben Angaben vorzulegen, wie sie in Anhang 2 Teil B Ziffer 8.1 vorgesehen sind, es sei denn,
 es kann nachgewiesen werden, dass mit einer Exposition von Vögeln nicht zu rechnen ist.
 
-239
+240
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-10.2
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Wasserlebewesen
 
@@ -17039,13 +17113,13 @@ Auswirkungen auf Bodenmikroorganismen
 Sofern die Auswirkungen des Pflanzenschutzmittels anhand der für den Mikroorganismus vorliegenden Daten nicht abgesehen werden können, sind dieselben Angaben vorzulegen, wie sie in Anhang 2 Teil B Ziffer 8.6 vorgesehen sind, es sei denn,
 es kann nachgewiesen werden, dass mit einer Exposition von Nichtziel-Bodenorganismen nicht zu rechnen ist.
 
-240
+241
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-10.7
 
-916.161
+Landwirtschaft
 
 Zusätzliche Untersuchungen
 
@@ -17101,11 +17175,11 @@ Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-241
+242
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Anhang 4
 (Art. 40)
@@ -17156,15 +17230,15 @@ werden konnte.
 
 122
 
-242
-
 SR 813.11
+
+243
 
 916.161
 
-Pflanzenschutzmittelverordnung
-
 Code
+
+Landwirtschaft
 
 Besondere Gefahren
 
@@ -17209,14 +17283,13 @@ verwenden.
 
 123
 
+244
+
 SR 813.11
 
-243
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
-
 Anhang 5
 (Art. 40)
 
@@ -17260,6 +17333,9 @@ Betreten frisch behandelter Flächen.
 generellen Sicherheitshinweisen können Spezifikationen für technische
 Kontrollmassnahmen hinzugefügt werden. Dazu gehören namentlich folgende
 Spezifikationen:
+
+124
+
 a.
 
 Beim Umfüllen des Pflanzenschutzmittels vom Produktbehälter in den
@@ -17270,17 +17346,14 @@ b.
 Der Anwender oder die Anwenderin muss während des Ausbringens in einer
 geschlossenen Kabine arbeiten[mit Klimaanlage/Luftfiltersystem].
 
-124
-
-244
-
 SR 813.11
 
+245
+
 916.161
-
-Pflanzenschutzmittelverordnung
-
 c.
+
+Landwirtschaft
 
 Die persönliche Schutzausrüstung kann durch technische Schutzmassnahmen ersetzt werden, wenn diese ein gleichwertiges oder höheres Schutzniveau bieten.
 
@@ -17355,13 +17428,13 @@ verwendet werden, die in Gewächshäusern
 oder anderen geschlossenen Räumen wie
 z. B. Lagern verwendet werden.
 
-245
+246
 
 916.161
 
-2.2
+Pflanzenschutzmittelverordnung
 
-Landwirtschaft
+2.2
 
 Sicherheitshinweise in Bezug auf die Umwelt (SPe)
 
@@ -17411,8 +17484,6 @@ Zum Schutz von [Gewässerorganismen / Nichtzielpflanzen / Nichtzielarthropoden /
 eine unbehandelte Pufferzone von (genaue Angabe
 des Abstandes) zu [Nichtkulturland / Oberflächengewässer] einhalten.
 
-246
-
 Dieser Satz sollte verwendet werden, um
 Nichtzielpflanzen, Nichtzielarthropoden
 und/oder Gewässerorganismen zu schützen,
@@ -17420,9 +17491,11 @@ wenn eine Prüfung gemäss den einheitlichen
 Grundsätzen zeigt, dass für eine oder mehrere der zugelassenen Anwendungen Risikominderungsmassnahmen notwendig sind, um
 unannehmbare Auswirkungen zu verhindern.
 
+247
+
 916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Code
 
@@ -17482,11 +17555,11 @@ Grundsätzen zeigt, dass eine solche Risikominderungsmassnahme für eine oder me
 der zugelassenen Anwendungen erforderlich
 ist.
 
-247
+248
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Code
 
@@ -17556,21 +17629,19 @@ Dieser Satz sollte verwendet werden, wenn
 eine solche Beschränkung notwendig
 erscheint, um das Risiko der Resistenzbildung zu begrenzen.
 
-248
+249
 
 916.161
 
-Pflanzenschutzmittelverordnung
-
 2.4
+
+Landwirtschaft
 
 Sicherheitshinweise in Bezug auf Rodentizide (SPr)
 
 Code
 
 Besondere Bestimmungen
-
-Zuteilungskriterien für Standardsätze
 
 SPr 1
 
@@ -17603,14 +17674,16 @@ Einsatzperiode täglich
 vermeiden, sollte dieser Satz für alle Rodenentfernen. Nicht in
 tizide verwendet werden, die AntikoagulanAbfallbehältern entsorgen. tien als Wirkstoffe enthalten.
 
+250
+
+Zuteilungskriterien für Standardsätze
+
 Dieser Satz sollte deutlich sichtbar auf dem
 Etikett erscheinen, so dass eine versehentliche Vergiftung so weit wie möglich ausgeschlossen wird.
 
-249
-
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Anhang 6125
 (Art. 10, 13)
@@ -17689,14 +17762,14 @@ Beurteilungsstellen und die Zulassungsstelle folgendermassen vor:
 
 125
 
-250
-
 Bereinigt gemäss Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 
-Pflanzenschutzmittelverordnung
+251
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -17757,15 +17830,16 @@ nach dem jeweiligen Stand der wissenschaftlichen und technischen Kenntnisse,
 wobei sie insbesondere:
 a.
 
+252
+
 die Wirksamkeit und Phytotoxizität des Pflanzenschutzmittels bei jeder
 Anwendung, für die die Zulassung beantragt wird, beurteilen; und
 
-251
+Pflanzenschutzmittelverordnung
 
-916.161
 b.
 
-Landwirtschaft
+916.161
 
 die damit verbundenen Auswirkungen ermitteln und bewerten und die Risiken für Mensch, Tier und Umwelt abschätzen.
 
@@ -17809,15 +17883,15 @@ sein.
 6 Werden in den speziellen Grundsätzen die Metaboliten und die Abbau- bzw.
 Reaktionsprodukte genannt, so sind allein die für das vorgesehene Kriterium relevanten Produkte zu berücksichtigen.
 
-252
+253
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6B-2
 6B-2.1
 6B-2.1.1
 
-916.161
+Landwirtschaft
 
 Spezielle Grundsätze
 Wirksamkeit
@@ -17880,13 +17954,13 @@ h.
 
 Art der Ausbringungsgeräte.
 
-253
+254
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.1.4
 
-Landwirtschaft
+916.161
 
 Eignung des Pflanzenschutzmittels
 
@@ -17943,13 +18017,12 @@ andere relevante Informationen über das Pflanzenschutzmittel wie Art der
 Zubereitung, Aufwandmenge, Anwendungsverfahren, Zahl und Zeitpunkte
 der Anwendungen;
 
-254
-
-Pflanzenschutzmittelverordnung
-
-c.
+255
 
 916.161
+c.
+
+Landwirtschaft
 
 alle in Anhang 2 Teil A vorgesehenen relevanten Informationen über den
 Wirkstoff einschliesslich Wirkungsweise, Dampfdruck, Flüchtigkeit und
@@ -18009,11 +18082,11 @@ Auswirkungen auf die zu bekämpfenden Wirbeltiere
 
 anzuwenden, so bewerten die Beurteilungsstellen die Wirkungsweise des Pflanzenschutzmittels und die am Verhalten und an der Gesundheit der bekämpften Tiere zu
 erkennenden Auswirkungen. Sollen die bekämpften Tiere getötet werden, so ist zu
-255
+256
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 bewerten, wie lange es dauert, bis der Tod eintritt, und unter welchen Umständen
 dies geschieht.
@@ -18073,12 +18146,11 @@ d.
 andere in Anhang 3 Teil A vorgesehene relevante Informationen wie:
 1. Zusammensetzung der Zubereitung,
 2. Art der Zubereitung,
-
-256
-
-Pflanzenschutzmittelverordnung
+257
 
 916.161
+
+Landwirtschaft
 
 3.
 4.
@@ -18145,13 +18217,13 @@ b.
 
 bequemes Tragen in Anbetracht der körperlichen Belastungen und herrschenden Witterungsbedingungen.
 
-257
+258
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.4.1.4
 
-Landwirtschaft
+916.161
 
 Exposition von Personen
 
@@ -18204,13 +18276,13 @@ das Verhalten von Rückständen des Wirkstoffs und seiner Metaboliten ab
 dem Zeitpunkt der Behandlung bis zur Ernte oder, bei Anwendung nach der
 Ernte, bis zur Auslagerung der Pflanzenerzeugnisse.
 
-258
+259
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6B-2.4.2.2
 
-916.161
+Landwirtschaft
 
 Rückstandsversuche in Erzeugnissen
 tierischen Ursprungs
@@ -18264,13 +18336,13 @@ Rückstandsmengen in Erzeugnissen tierischen Ursprungs
 Die Beurteilungsstellen bewerten die Rückstandsmengen in Erzeugnissen tierischen
 Ursprungs und berücksichtigen dabei die in Anhang 3 Teil A Ziffer 8.4 vorgesehenen Informationen sowie die Rückstände anderer Anwendungen.
 
-259
+260
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.4.2.5
 
-Landwirtschaft
+916.161
 
 Potenzielle Exposition der Verbraucher und
 Verbraucherinnen über die Nahrung
@@ -18314,8 +18386,6 @@ a.
 
 126
 
-260
-
 die in Anhang 2 Teil A vorgesehenen speziellen Informationen über Verbleib und Verhalten im Boden sowie die Ergebnisse ihrer Bewertung;
 
 Gebundene Rückstände in Pflanzen und im Boden sind definiert als chemische Stoffe,
@@ -18325,9 +18395,11 @@ Eigenschaften dieser Rückstände nicht extrahiert werden können. Nicht zu den
 gebundenen Rückständen zählen Metaboliten, die in natürliche Stoffe umgewandelt
 werden.
 
-Pflanzenschutzmittelverordnung
+261
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -18385,13 +18457,14 @@ andere relevante Informationen über den Wirkstoff wie:
 4. Dampfdruck,
 5. Verflüchtigungsrate,
 
-261
+262
 
-916.161
+Pflanzenschutzmittelverordnung
+
 6.
 7.
 
-Landwirtschaft
+916.161
 
 Hydrolysegeschwindigkeit im Verhältnis zum pH-Wert und Identität
 der Abbauprodukte,
@@ -18453,16 +18526,14 @@ andere relevante Informationen über den Wirkstoff wie:
 2. Löslichkeit in Wasser,
 3. Verteilungskoeffizient Octanol/Wasser,
 4. Dampfdruck,
+263
 
-262
-
-Pflanzenschutzmittelverordnung
-
+916.161
 5.
 6.
 7.
 
-916.161
+Landwirtschaft
 
 Verflüchtigungsrate,
 Hydrolysegeschwindigkeit im Verhältnis zum pH-Wert und Identität
@@ -18526,12 +18597,14 @@ der Abbauprodukte,
 4. photochemischer Abbau im Wasser und in der Luft und Identität der
 Abbauprodukte,
 5. Verteilungskoeffizient Octanol/Wasser;
-263
 
-916.161
+264
+
+Pflanzenschutzmittelverordnung
+
 c.
 
-Landwirtschaft
+916.161
 
 alle in Anhang 3 Teil A vorgesehenen relevanten Informationen über das
 Pflanzenschutzmittel einschliesslich der Informationen über Verteilung und
@@ -18584,11 +18657,11 @@ c.
 gegebenenfalls Angaben über andere zugelassene Anwendungen von Pflanzenschutzmitteln in der vorgeschlagenen Anwendungsregion, wenn diese
 denselben Wirkstoff enthalten oder dieselben Rückstände hinterlassen.
 
-264
-
-Pflanzenschutzmittelverordnung
+265
 
 916.161
+
+Landwirtschaft
 
 3 Bewertet werden:
 
@@ -18642,11 +18715,11 @@ Abbauprodukte,
 8. Hydrolysegeschwindigkeit im Verhältnis zum pH-Wert und Identität
 der Abbauprodukte;
 
-265
+266
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 c.
 
@@ -18713,12 +18786,11 @@ andere relevante Informationen über den Wirkstoff wie:
 4. Geschwindigkeit des photochemischen Abbaus und Identität der
 Abbauprodukte,
 5. Wirkungsweise (z. B. Wachstumsregulierung bei Insekten);
-
-266
-
-Pflanzenschutzmittelverordnung
+267
 
 916.161
+
+Landwirtschaft
 
 c.
 
@@ -18779,14 +18851,15 @@ Pflanzenschutzmittel wie:
 2. Toxizität für Honigbienen,
 3. auf Grund der biologischen Erstüberprüfung vorliegende Daten,
 
-267
+268
 
-916.161
+Pflanzenschutzmittelverordnung
+
 4.
 5.
 d.
 
-Landwirtschaft
+916.161
 
 Höchstaufwandmenge,
 maximale Anzahl und Zeitpunkt der Anwendungen;
@@ -18845,11 +18918,11 @@ b.
 
 die vorhergesagte Anfangs- und Langzeitkonzentration in der Umwelt;
 
-268
-
-Pflanzenschutzmittelverordnung
+269
 
 916.161
+
+Landwirtschaft
 
 c.
 
@@ -18906,11 +18979,11 @@ Analyse der Zubereitung
 stoffe in der Zubereitung und gegebenenfalls die toxikologisch, ökotoxikologisch
 oder ökologisch signifikanten Verunreinigungen und weiteren Formulierungsbestandteile zu ermitteln.
 
-269
+270
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Bei dieser Bewertung werden folgende Informationen berücksichtigt:
 
@@ -18970,13 +19043,13 @@ Wirkstoffkonzentration und Lagerungsstabilität
 
 Die Beurteilungsstellen bewerten die tatsächliche Wirkstoffkonzentration des Pflanzenschutzmittels sowie seine Lagerungsstabilität.
 
-270
+271
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6B-2.7.2
 
-916.161
+Landwirtschaft
 
 Physikalisch-chemische Eigenschaften
 des Pflanzenschutzmittels
@@ -19032,11 +19105,11 @@ Gebiete innerhalb der Schweiz gewährt wird.
 
 drückt als Dosierung und Anzahl der Anwendungen, die zur Erzielung der
 gewünschten Wirkung erforderliche Mindestmenge ist, auch wenn eine grössere
-271
+272
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 Menge keine unzulässigen Auswirkungen auf die Gesundheit von Mensch und Tier
 sowie für die Umwelt mit sich bringen würde. Die bewilligte Aufwandmenge richtet
@@ -19066,8 +19139,6 @@ a.
 
 127
 
-272
-
 Wenn ein oder mehrere in den Ziffern 2.1, 2.2, 2.3 oder 2.7 genannte Entscheidungskriterien nicht voll erfüllt sind, wird die Bewilligung nur gewährt,
 wenn der Nutzen des Pflanzenschutzmittels bei den angegebenen Verwendungsbedingungen grösser ist als die potenziellen negativen Auswirkungen
 bei der Anwendung. Etwaige Anwendungsbeschränkungen des Pflanzenschutzmittels, die damit zusammenhängen, dass einige dieser Anforderungen
@@ -19086,11 +19157,12 @@ den Zielgruppen gehörende Arten;
 
 SR 813.11
 
-Pflanzenschutzmittelverordnung
-
-b.
+273
 
 916.161
+b.
+
+Landwirtschaft
 
 Wenn die in Ziffer 2.6 genannten Anforderungen nicht ganz erfüllt sind,
 weil der Stand von Wissenschaft und Analysetechnologie dies nicht erlaubt,
@@ -19143,11 +19215,11 @@ Intensität, Einheitlichkeit und Langzeitwirkung der Bekämpfung, des Schutzes o
 anderer beabsichtigter Wirkungen müssen denen vergleichbar sein, die bei Anwendung eines geeigneten Vergleichsproduktes gegeben sind. Gibt es kein geeignetes
 Vergleichsprodukt, so ist nachzuweisen, dass das Pflanzenschutzmittel unter den in
 der vorgeschlagenen Anwendungsregion herrschenden Bedingungen in Bezug auf
-Landwirtschaft, Pflanzenschutz und Umwelt – einschliesslich der Witterungsver273
+Landwirtschaft, Pflanzenschutz und Umwelt – einschliesslich der Witterungsver274
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 hältnisse – einen eindeutig feststellbaren Nutzen in Bezug auf Intensität, Einheitlichkeit und Langzeitwirkung der Bekämpfung, des Schutzes oder anderer beabsichtigter Wirkungen hat.
 
@@ -19189,13 +19261,13 @@ Sind auf dem Etikett keine Anwendungsbeschränkungen angegeben, so dürfen sich
 an den behandelten Pflanzen oder Pflanzenerzeugnissen keine entsprechenden
 phytotoxischen Auswirkungen zeigen.
 
-274
+275
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6C-2.2.2
 
-916.161
+Landwirtschaft
 
 Phytotoxische Auswirkungen
 
@@ -19238,13 +19310,13 @@ Es dürfen keine unannehmbaren Auswirkungen auf angrenzende Kulturen auftreten,
 es sei denn, das Etikett enthält den Hinweis, dass die Zubereitung nicht anzuwenden
 ist, wenn die angrenzenden Kulturen besonders empfindlich sind.
 
-275
+276
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6C-2.2.7
 
-Landwirtschaft
+916.161
 
 Tankmischung
 
@@ -19297,15 +19369,15 @@ zentration eingehalten wird, die für den Wirkstoff und/oder die toxikologisch m
 
 128
 
-276
-
 SR 817.021.23
 
-Pflanzenschutzmittelverordnung
+277
+
+916.161
 
 6C-2.4.1.2
 
-916.161
+Landwirtschaft
 
 Schutzkleidung oder -ausrüstung
 
@@ -19345,14 +19417,14 @@ Sicherheitswartezeiten zur Einhaltung der AOEL-Werte
 Die Sicherheitswartezeiten und die sonstigen Vorsichtsmassnahmen zur Einhaltung
 der AOEL-Werte und Höchstkonzentrationen müssen realistisch sein; erforderlichenfalls sind besondere Vorsichtsmassnahmen vorzusehen.
 
-277
+278
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6C-2.4.2
 6C-2.4.2.1
 
-Landwirtschaft
+916.161
 
 Auf Rückstände des Pflanzenschutzmittels
 zurückzuführende Auswirkungen
@@ -19399,15 +19471,15 @@ den Bedingungen gemäss Ziffer 2.4.2.3 anzupassen.
 
 129
 
-278
-
 SR 817.021.23
 
-Pflanzenschutzmittelverordnung
+279
+
+916.161
 
 6C-2.4.2.5
 
-916.161
+Landwirtschaft
 
 Futtermittel
 
@@ -19465,13 +19537,13 @@ Wirkstoffs oder seiner relevanten Metaboliten, Abbau- oder Reaktionsprodukte in
 Oberflächengewässern:
 130
 
+280
+
 SR 814.201
 
-279
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 a.
 
@@ -19509,6 +19581,9 @@ Risiken für Vögel und andere terrestrische Wirbeltiere
 Besteht die Möglichkeit einer Exposition von Vögeln und anderen nicht zu den
 Zielorganismen gehörenden terrestrischen Wirbeltieren, so wird die Bewilligung
 nicht erteilt, wenn:
+
+131
+
 a.
 
 das Verhältnis der akuten und Kurzzeittoxizität zur Exposition von Vögeln
@@ -19522,17 +19597,15 @@ der Biokonzentrationsfaktor (BCF, bezogen auf Fettgewebe) mehr als 1
 beträgt, es sei denn, eine geeignete Risikoabschätzung erbringt den praktischen Beweis, dass nach Anwendung des Pflanzenschutzmittels unter den
 vorgeschlagenen Bedingungen keine direkten oder indirekten unannehmbaren Auswirkungen eintreten.
 
-131
-
-280
-
 SR 814.201
 
-Pflanzenschutzmittelverordnung
+281
+
+916.161
 
 6C-2.5.2.2
 
-916.161
+Landwirtschaft
 
 Risiken für Wasserorganismen
 
@@ -19583,13 +19656,13 @@ Anwendung des Pflanzenschutzmittels unter den vorgeschlagenen Bedingungen
 keine unannehmbaren Auswirkungen auf die betreffenden Organismen eintreten.
 Angaben hinsichtlich der Selektivität und Vorschläge für die Verwendung in integrierten Bekämpfungssystemen sind entsprechend zu untermauern.
 
-281
+282
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6C-2.5.2.5
 
-Landwirtschaft
+916.161
 
 Risiken für Regenwürmer
 
@@ -19632,11 +19705,11 @@ Analyse der Rückstände
 
 ≤ 20 % zwischen 70 und 110 % liegen.
 
-282
+283
 
 916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 3 Hinsichtlich der Rückstände in Lebensmitteln muss die Wiederholbarkeit unter den
 
@@ -19713,13 +19786,13 @@ Geeignete FAO-Spezifikation vorhanden
 
 Gibt es eine geeignete FAO-Spezifikation, so ist diese zu erfüllen.
 
-283
+284
 
 916.161
 
-6C-2.7.2
+Pflanzenschutzmittelverordnung
 
-Landwirtschaft
+6C-2.7.2
 
 Keine geeignete FAO-Spezifikation vorhanden
 
@@ -19763,11 +19836,12 @@ Wird auf dem vorgeschlagenen Etikett vorgeschrieben oder empfohlen, die Zubereit
 gemacht, wie sich die Zubereitung mit den anderen Pflanzenschutzmitteln der
 Tankmischung verträgt, so müssen diese Produkte oder Zusätze in der Tankmischung chemisch und physikalisch verträglich sein.
 
-284
-
-Pflanzenschutzmittelverordnung
+285
 
 916.161
+
+Landwirtschaft
+
 Anhang 7
 (Art. 59)
 
@@ -19798,6 +19872,8 @@ Paris, February 2004.
 
 4.
 
+286
+
 Vol. 1:
 
 Introduction, general standards, general index
@@ -19824,12 +19900,9 @@ Products.
 Fifth Edition, prepared by the Group on Specifications of the FAO panel of
 Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
 
-285
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
-
 Anhang 8132
 (Art. 7, 8)
 
@@ -19842,13 +19915,21 @@ beschriebene Verfahren.
 
 132
 
-286
-
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Nov. 2005 (AS 2005 5211) , Ziff. II der
-V vom 8. Nov. 2006 (AS 2006 4851) und Ziff. I der V des EVD vom 19. April 2007 (AS
-2007 1843).
+V vom 8. Nov. 2006 (AS 2006 4851), Ziff. I der V des EVD vom 19. April 2007 (AS
+2007 1843) und vom 10. Sept. 2007, in Kraft seit 15. Okt. 2007 (AS 2007 4541).
 
-Flurenol
+287
+
+288
+
+Mepronil
+Methabenzthiazuron
+
+Hexaflumuron
+
+Heptenophos
+
 Furathiocarb
 
 Endosulfan
@@ -19857,42 +19938,40 @@ Dinocap
 
 Dimefuron
 
-Difethialone
-
 Diafenthiuron
 
-83130-01-2
+Bromopropylate
+Cyanazine
 
-CAS RN
-
+ethyl (Z)-N-benzyl-N-[[methyl(1-methyl83130-01-2
+thioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
 isopropyl 4,4’-dibromobenzilate
 18181-80-1
 2-(4-chloro-6-ethylamino-1,3,5-triazin-2-ylamino)-221725-46-9
 methyl-proprionitril
 1-tert-butyl-3-(2,6-di-isopropyl-480060-09-9
 phenoxyphenyl)thiourea
-3-[(1RS,3RS:1RS,3SR)-3-(4’-bromobiphenyl-4-yl)104653-34-1
-1,2,3,4-tetrahydro-1-naphthyl]-4 hydroxy-1-benzothi-in2-one where ratios of the racemates (1RS, 3 RS) to
-(1RS;3 SR) lie in the range 0-15 to 85-100
 3-[4-(5-tert-butyl-2,3-dihydro-2-oxo-1,3,4-oxadiazol34205-21-5
 3-yl)-3-chlorophenyl]-1,1-dimethylurea
 2,6-dinitro-4-octylphenyl crotonates and 2,4-dinitro-6- 131-72-6
 octylphenyl crotonates in which ’octyl’ is a mixture of 1methylheptyl,1-ethylhexyl and 1 propylpentyl groups
 (1,4,5,6,7,7-hexachloro-8,9,10-trinorborn-5-en-2,3115-29-7
 ylenebismethylene) sulfite
-9-hydroxyfluorene-9-carboxylic acid
-467-69-6
 Butyl 2,3-dihydro-2,2-dimethylbenzofuran-7-yl N,N’65907-30-4
 dimethyl-N,N’-thiodicarbamate
-
-ethyl (Z)-N-benzyl-N-[[methyl(1-methylthioethylideneamino-oxycarbonyl)amino]thio]-βalaninate
-Benzyl-Dodecyl-Dimethyl-Ammonium-Bromid
+7-chlorobicyclo[3.2.0]hepta-2,6-dien-6-yl dimethyl
+23560-59-0
+phosphate
+1-[3,5-dichloro-4-(1,1,2,2-tetrafluoroethoxy)phenyl]86479-06-3
+3-(2,6-difluorobenzoyl)urea
+3’-isopropoxy-o-toluanilide
+55814-41-0
+1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
+186913-97-9
 
 Alanycarb
 
-Benzyl-Dodecyl-DimethylAmmonium-Bromid
-Bromopropylate
-Cyanazine
+CAS RN
 
 IUPAC-Bezeichnung
 
@@ -19901,7 +19980,15 @@ Kennnummer
 
 Teil A: Chemische Stoffe
 
+916.161
+
+01.05.2007
+01.05.2007
+
 01.01.2007
+
+01.05.2007
+
 01.05.2007
 
 01.05.2007
@@ -19910,24 +19997,24 @@ Teil A: Chemische Stoffe
 
 01.05.2007
 
-01.12.2005
-
 01.05.2007
 
 01.05.2007
 01.02.2005
-
-01.12.2005
 
 15.09.2004
 
 Aufnahme in
 diesen Anhang
 
+Fungizid
 Herbizid
+
 Insektizid
 
-287
+Insektizid
+
+Insektizid
 
 Insectcide, Akarizid
 
@@ -19935,21 +20022,17 @@ Fungizid, Akarizid
 
 Herbizid
 
-Rodentizid
-
 Insektizid, Akarizid
 
 Akarizid
 Herbizid
-
-Desinfektionsmittel
 
 Insektizid
 
 Wirkungsart/
 Besondere Bedingungen
 
-288
+Landwirtschaft
 
 Teil C: Makroorganismen
 
@@ -19959,40 +20042,25 @@ Vamidothion
 
 Thiophanate-methyl
 
-Orbencarb
-Parathion-methyl
-Sojaöl epoxidiert
-Terbutryn
-
-Mepronil
-Methabenzthiazuron
-Methidathion
-
 O,O-dimethyl S-2-(1-methylcarbamoylethylthio)ethyl
 phosphorothioate
 
 N2-tert-butyl-N4-ethyl-6-methylthio-1,3,5-triazine2,4-diamine
 dimethyl 4,4’-(o-phenylene)bis(3-thioallophanate)
 
-7-chlorobicyclo[3.2.0]hepta-2,6-dien-6-yl dimethyl
-phosphate
-1-[3,5-dichloro-4-(1,1,2,2-tetrafluoroethoxy)phenyl]3-(2,6-difluorobenzoyl)urea
-3’-isopropoxy-o-toluanilide
-1-(1,3-benzothiazol-2-yl)-1,3-dimethylurea
 S-2,3-dehydro-5-methoxy-2-oxo-1,3,4-thiadiazol-3ylmethyl O,O-dimethyl phosphorodithioate
 S-2-chlorobenzyl diethylthiocarbamate
-O,O-dimethyl O-4-nitrophenyl phosphorothioate
 
-Heptenophos
+Methidathion
 
-Hexaflumuron
+Orbencarb
+Sojaöl epoxidiert
+Terbutryn
 
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
-
-916.161
 
 2275-23-2
 
@@ -20001,15 +20069,8 @@ Kennnummer
 886-50-0
 
 34622-58-7
-298-00-0
 
-55814-41-0
-186913-97-9
 950-37-8
-
-86479-06-3
-
-23560-59-0
 
 CAS RN
 
@@ -20018,20 +20079,15 @@ CAS RN
 01.02.2005
 
 01.05.2007
-01.01.2007
 01.05.2007
 01.05.2007
 
-01.05.2007
-01.05.2007
 01.02.2005
-
-01.01.2007
-
-01.05.2007
 
 Aufnahme in
 diesen Anhang
+
+289
 
 Fungizid,
 Wundverschlussmittel
@@ -20039,18 +20095,14 @@ Insektizid, Akarizid
 
 Herbizid
 Insektizid
-Insektizid
 Herbizid
 
-Fungizid
-Herbizid
 Insektizid, Akarizid
-
-Insektizid
-
-Insektizid
 
 Wirkungsart/
 Besondere Bedingungen
 
+290
+
+916.161
 Landwirtschaft
