@@ -4,8 +4,8 @@ sr: "916.443.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/492"
 title: "Verordnung des BVET (1/07) vom 7. August 2007 über Massnahmen zur Bekämpfung der Maul- und Klauenseuche"
 lang: "de"
-version: "2007-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20070915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20070915-de-pdf-a.pdf"
+version: "2007-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20071016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20071016-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Maul- und Klauenseuche
 
 916.443.105.1
 
-vom 7. August 2007 (Stand am 15. September 2007)
+vom 7. August 2007 (Stand am 16. Oktober 2007)
 
 Das Bundesamt für Veterinärwesen (BVET),
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -28,8 +28,8 @@ Massnahmen zum Schutz gegen die Maul- und Klauenseuche
 
 Zur Verhinderung einer Seuchenverschleppung im Zusammenhang mit der Maulund Klauenseuche im Vereinigten Königreich sind die Massnahmen gemäss Entscheidung 2007/554/EG der Kommission der Europäischen Gemeinschaft vom
 9. August 20074 mit bestimmten Massnahmen zum Schutz gegen die Maul- und
-Klauenseuche im Vereinigten Königreich in der Fassung nach der Entscheidung
-2007/608/EG vom 13. September 20075 für die Schweiz anwendbar.
+Klauenseuche im Vereinigten Königreich in der Fassung nach den Entscheidungen
+2007/663/EG und 2007/664/EG vom 12. Oktober 20075 für die Schweiz anwendbar.
 Art. 26
 
 Reiseverkehr
@@ -48,13 +48,15 @@ SR 916.40
 2
 SR 916.443.10
 3
-Fassung gemäss Ziff. I der V des BVET vom 14. Sept. 2007 (AS 2007 4451).
+Fassung gemäss Ziff. I der V des BVET vom 15. Okt. 2007 (AS 2007 4725).
 4
 ABl. L 210 vom 9.08.2007, S. 36;
 http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_210/l_21020070810de00360047.pdf
 5
-ABl. L 241 vom 14.09.2007, S. 26;
-http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_241/l_24120070914de00260027.pdf
+ABl. L 270 vom 13.10.2007, S. 18;
+http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_270/l_27020071013de00180020.pdf
+ABl. L 270 vom 13.10.2007, S. 21;
+http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_270/l_27020071013de00210026.pdf
 6
 Aufgehoben durch Ziff. I der V des BVET vom 27. Aug. 2007 (AS 2007 4137). Fassung
 gemäss Ziff. I der V des BVET vom 14. Sept. 2007 (AS 2007 4451).
