@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 55.03"
 title: "Règlement sur les commissions d'urbanisme et d'architecture"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/169918/fr"
+version: "2007-10-18"
+source: "https://www.lexfind.ch/tolv/169921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30892"
 format: "pdf"
 ---
 
 Règlement sur les commissions d'urbanisme et
 d'architecture
+(RCUA)
 
 L 1 55.03
 
@@ -23,32 +24,30 @@ vu l'article 6A de la loi sur les commissions d'urbanisme et d'architecture, du 
 arrête :
 
 Chapitre I Commission d'urbanisme
-Art. 1 (2) Attributions
-La commission d'urbanisme donne son avis et présente des suggestions au département du territoire (5) dans le cadre des attributions qui lui sont conférées par l'article 1 de la loi sur
-les commissions d'urbanisme et d'architecture, du 24 février 1961 (ci-après : loi). Elle peut, en particulier, être appelée par le département à donner son avis sur tout projet important de
-construction en collaboration notamment avec la commission d'architecture, alors même que l'examen de ce projet entre principalement dans les attributions de cette dernière.
+Art. 1 (6) Attributions de la commission
+La commission d'urbanisme donne son avis et présente des suggestions au département du territoire (ci-après : le département) dans le cadre des attributions qui lui sont conférées
+par l'article 1 de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961 (ci-après : loi). Elle peut, en particulier, être appelée par ledépartement à donner son avis
+sur tout projet important de construction en collaboration notamment avec la commission d'architecture, alors même que l'examen de ce projet entre principalement dans les attributions
+de cette dernière.
 Art. 2 Activités
 1 Dans le cadre de ses attributions, la commission d'urbanisme étudie, en collaboration avec le département, l'aménagement du canton, établit des hypothèses et dégage les principes
 généraux applicables aux projets de planification directrice ou impérative. Elle délivre également les préavis requis par la loi. (4)
 2 A cet effet, elle peut proposer au département de procéder ou de faire procéder à des études et recherches particulières.
 3 Le département peut confier à la commission d'urbanisme tous travaux d'études, de recherches ou d'élaboration de programmes ou de plans qu'il juge nécessaire de faire
 entreprendre.(4)
-Art. 3 Fonctionnement
-1 La commission d'urbanisme est convoquée par le chef du département, qui la préside.
-2 Elle élit, parmi ses membres, un vice-président qui remplace le chef du département en l'absence de celui-ci.
-3 La commission comporte une sous-commission dont elle désigne, en début de législature, les membres titulaires et les suppléants, en veillant à une complémentarité des
-compétences. La sous-commission comprend au moins un délégué de la commission d'architecture et un délégué de la commission des monuments, de la nature et des sites. Elle élit
-son président pour deux ans et décide de son mode de fonctionnement, en accord avec le département.(4)
-4 La sous-commission examine notamment :
-a) les projets de planification directrice, de plan de modification de zones, de plan localisé de quartier, de plan de site, les projets soumis à l'étude d'impact conformément au
-règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001;
-b) les requêtes en autorisation de construire qui lui sont soumises par le département ou celui des constructions et des technologies de l'information; (5)
-c) les grands projets d'infrastructures, notamment les projets routiers importants. (4)
-5 Le président de la sous-commission procède à un examen préliminaire des dossiers, qu'il communique ensuite aux membres, en proposant, le cas échéant, la constitution d'un
-groupe de travail.(4)
-6 Les préavis de la sous-commission sont diffusés aux membres de la commission. Ils valent préavis de cette dernière, à moins que, lors de la séance d'adoption du préavis, 3
-membres titulaires au minimum ou le département concerné (5) demandent que l'objet concerné soit traité en séance plénière. (4)
-7 La direction de l'aménagement du département assume le secrétariat de la commission. (2)
+Art. 3 (6) Fonctionnement
+1 La commission d'urbanisme élit, parmi ses membres, un président et un vice-président, lequel remplace le président en son absence.
+2 Elle comprend au moins un délégué de la commission d'architecture et un délégué de la commission des monuments, de la nature et des sites et se réunit à intervalles réguliers sur
+convocation de son président, comportant l'ordre du jour des séances.
+3 Le département communique au président de la commission les points qu'il souhaite voir figurer à l'ordre du jour, le président ayant, pour le surplus, la faculté d'y ajouter tout autre
+objet.
+4 La commission examine notamment :
+a) les projets de planification directrice, de plan de modification de zones, de plan directeur de zones de développement industriel, de plan localisé de quartier et de plan de site
+valant pour tout ou partie plan localisé de quartier;
+b) les demandes de renseignement portant sur un périmètre soumis ou destiné à l'adoption d'un plan de zone ou d'un plan localisé de quartier;
+c) les requêtes en autorisation de construire qui lui sont soumises par le département ou celui des constructions et des technologies de l'information;
+d) les grands projets d'infrastructures, notamment les projets routiers importants.
+5 Le domaine de l'aménagement du département assume le secrétariat de la commission.
 
 Chapitre II Commission d'architecture
 Art. 4 (2) Attributions
@@ -64,7 +63,8 @@ Art. 6 Fonctionnement
 2 Elle élit, parmi ses membres, un vice-président qui remplace le président en son absence.
 3 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés en accord avec le département des constructions
 et des technologies de l'information.(5)
-4 Le président, après un examen préliminaire des dossiers présentés par le département, les transmet aux sous-commissions respectives ou les soumet à la commission plénière. (4)
+4 Le président, après un examen préliminaire des dossiers présentés par le département des constructions et des technologies de l'information, les transmet aux sous-commissions
+respectives ou les soumet à la commission plénière.(6)
 5 La police des constructions assume le secrétariat de la commission. (4)
 
 Chapitre III Dispositions communes
@@ -78,8 +78,8 @@ Art. 9 (4) Prérogatives des membres
 Les membres titulaires assistent aux séances de la commission, délibèrent et votent. Les suppléants peuvent assister aux séances de la commission, avec voix consultative, à moins
 qu'ils ne remplacent un membre titulaire, auquel cas ils exercent toutes les prérogatives de ce dernier. Les fonctionnaires désignés par le département concerné(5) assistent également
 aux séances de la commission avec voix consultative.
-Art. 10(4) Rémunération
-Sur la base des normes générales définies par le Conseil d'Etat, le département fixe, par arrêté, la rémunération des membres des commissions.
+Art. 10(6) Rémunération
+Sur la base des normes générales définies par le Conseil d'Etat, le département concerné fixe, par arrêté, la rémunération des membres des commissions.
 
 Chapitre IV Dispositions finales
 Art. 11(4) Clause abrogatoire
@@ -93,7 +93,7 @@ Intitulé
 
 L 1 55.03
 
-R sur les commissions d'urbanisme et d'architecture
+R sur les commissions d’urbanisme et d’architecture
 
 Date d'adoption
 
@@ -114,8 +114,10 @@ Entrée en vigueur
 06.12.2001
 
 30.05.2006
+10.10.2007
 
 30.05.2006
+18.10.2007
 
 Modifications :
 1. n.t. : 4/1
@@ -126,5 +128,7 @@ Modifications :
 n.t. : 2/1, 3/3-6;
 a. : 2/3 (d. : 2/4
 2/3), 6/3 (d. : 6/4-6
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 4, 5, 7, 9)
+6. n.t. : 1, 3, 6/4, 10
+
 6/3-5)
-5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 3, 4, 5, 7, 9)
