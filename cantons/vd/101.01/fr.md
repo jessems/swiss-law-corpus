@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/92439/fr"
+version: "2007-10-21"
+source: "https://www.lexfind.ch/tolv/92461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
 
-Adopté le 14.04.2003, entrée en vigueur le 14.04.2003 - Etat au 27.11.2005 (en vigueur)
+Adopté le 14.04.2003, entrée en vigueur le 14.04.2003 - Etat au 21.10.2007 (en vigueur)
 
 CONSTITUTION
 du Canton de Vaud A
@@ -19,8 +19,8 @@ du Canton de Vaud A
 
 du 14 avril 2003
 
-Adoptée par l'Assemblée Constituante le 17 mai 2002 et acceptée en votation populaire le 22 septembre 2002 (R 2002
-449).
+Adoptée par l'Assemblée Constituante le 17 mai 2002 et acceptée en votation populaire
+le 22 septembre 2002 (R 2002 449).
 Préambule
 Pour favoriser l'épanouissement de chacun dans une société harmonieuse qui respecte la Création comme berceau des
 générations à venir,
@@ -28,6 +28,7 @@ soit ouverte au monde et s'y sente unie,
 mesure sa force au soin qu'elle prend du plus faible de ses membres,
 et conçoive l'Etat comme l'expression de sa volonté,
 le peuple du Canton de Vaud se donne la Constitution suivante :
+décrète
 
 TITRE I
 
@@ -104,6 +105,7 @@ b. garantit l'ordre public;
 c. fait prévaloir la justice et la paix, et soutient les efforts de prévention des conflits;
 d. reconnaît les familles comme éléments de base de la société;
 e. veille à une représentation équilibrée des femmes et des hommes au sein des autorités.
+
 Art. 7
 Principes de l'activité de l'Etat régie par le droit
 1
@@ -206,6 +208,7 @@ Toute personne a le droit d'être protégée contre l'utilisation abusive de don
 a. la consultation de ces données;
 b. la rectification de celles qui sont inexactes;
 c. la destruction de celles qui sont inadéquates ou inutiles.
+
 Art. 16
 Liberté de conscience et de croyance
 1
@@ -230,10 +233,10 @@ Les libertés d'opinion et d'information sont garanties.
 
 Elles comprennent :
 a. le droit de former, d'exprimer et de répandre librement son opinion, comme de s'en abstenir;
-b. le droit de recevoir librement des informations, de se les procurer aux sources généralement accessibles et de les
-diffuser;
-c. le droit de consulter les documents officiels, dans la mesure où aucun intérêt prépondérant, public ou privé, ne s'y
-oppose.
+b. le droit de recevoir librement des informations, de se les procurer aux sources généralement accessibles et de
+les diffuser;
+c. le droit de consulter les documents officiels, dans la mesure où aucun intérêt prépondérant, public ou privé, ne
+s'y oppose.
 
 101.01
 
@@ -729,10 +732,11 @@ L'Etat coordonne et organise le système de santé.
 
 Pour contribuer à la sauvegarde de la santé de la population, l'Etat et les communes :
 a. encouragent chacun à prendre soin de sa santé;
-b. assurent à chacun un accès équitable à des soins de qualité, ainsi qu'aux informations nécessaires à la protection de sa
-santé;
+b. assurent à chacun un accès équitable à des soins de qualité, ainsi qu'aux informations nécessaires à la protection
+de sa santé;
 c. favorisent le maintien des patients à domicile;
 d. soutiennent les institutions publiques et privées actives dans la prévention et les soins.
+
 3
 
 L'Etat et les communes portent une attention particulière à toute personne vulnérable, dépendante, handicapée ou en fin de
@@ -877,11 +881,12 @@ Elections
 Art. 77
 1
 
+2
+
 Le corps électoral cantonal élit :
 a. les membres du Grand Conseil;
 b. les membres du Conseil d'Etat;
 c. les membres vaudois du Conseil des Etats.
-2
 
 Les membres vaudois du Conseil des Etats sont élus en même temps et pour la même durée que les conseillers nationaux.
 Le mode de scrutin est le même que celui de l'élection du Conseil d'Etat.
@@ -904,8 +909,9 @@ Objets
 L'initiative populaire peut avoir pour objet :
 a. la révision totale ou partielle de la Constitution;
 b. l'adoption, la modification ou l'abrogation d'une loi;
-c. l'ouverture de négociations en vue de la conclusion ou de la révision ainsi que la dénonciation d'un traité international
-ou d'un concordat, lorsqu'il est sujet au référendum facultatif ou soumis au référendum obligatoire;
+c. l'ouverture de négociations en vue de la conclusion ou de la révision ainsi que la dénonciation d'un traité
+international ou d'un concordat, lorsqu'il est sujet au référendum facultatif ou soumis au référendum
+obligatoire;
 d. l'adoption, la modification ou l'abrogation d'un décret du Grand Conseil sujet au référendum facultatif.
 Art. 79
 Forme de l'initiative, signatures
@@ -955,19 +961,21 @@ Sont soumis au corps électoral :
 a. les révisions totales ou partielles de la Constitution;
 b. les traités internationaux et les concordats qui dérogent à la Constitution ou la complètent;
 c. les modifications du territoire cantonal;
-d. tout préavis, loi ou disposition générale concernant l'utilisation, le transport et l'entreposage d'énergie ou de matière
-nucléaires.
+d. tout préavis, loi ou disposition générale concernant l'utilisation, le transport et l'entreposage d'énergie ou de
+matière nucléaires.
 2
 
 Sont en outre soumises au vote du corps électoral les mesures d'assainissement financier prévues par l'article 165, alinéa
 2.
 Art. 84
-Référendum facultatif A
+Référendum facultatif
 1
 Sont sujets au référendum facultatif :
 a. les lois et les décrets;
 b. les traités internationaux et les concordats qui dérogent à la loi ou qui la complètent.
 2
+
+3
 
 Ne sont toutefois pas sujets au référendum :
 a. les objets dont le Grand Conseil prend acte;
@@ -976,7 +984,6 @@ c. les élections;
 d. la grâce;
 e. les naturalisations;
 f. les droits d'initiative et de référendum exercés par le Grand Conseil en vertu du droit fédéral.
-3
 
 La demande de référendum aboutit si elle a recueilli 12'000 signatures dans un délai de quarante jours dès la publication
 de l'acte.
@@ -1041,6 +1048,7 @@ Elles comprennent :
 a. le pouvoir législatif;
 b. le pouvoir exécutif;
 c. le pouvoir judiciaire.
+
 Art. 90
 Incompatibilités
 1
@@ -1209,6 +1217,7 @@ Il adopte par ailleurs, sur proposition du Conseil d'Etat :
 a. les crédits supplémentaires;
 b. les crédits d'investissement et leur amortissement;
 c. l'acquisition et l'aliénation de biens, dans la mesure où la loi ne délègue pas cette compétence au Conseil d'Etat.
+
 3
 
 Le Grand Conseil approuve, chaque année, les comptes de l'Etat.
@@ -1506,14 +1515,14 @@ a. en première instance les causes que la loi place dans ses compétences;
 b. en seconde instance les autres causes, à l'exception de celles que la loi confie expressément à une autre autorité.
 
 101.01
+2
 
 Constitution
-
-2
 
 En qualité d'autorité administrative, le Tribunal cantonal :
 a. dirige et surveille l'ordre judiciaire;
 b. désigne les autres magistrats et le personnel de l'ordre judiciaire.
+
 Art. 134
 Opinions dissidentes
 1
@@ -1535,12 +1544,17 @@ La Cour constitutionnelle est une section du Tribunal cantonal.
 2
 
 Elle :
-a. contrôle, sur requête déposée dans les vingt jours dès leur publication, la conformité des normes cantonales au droit
-supérieur; la loi définit la qualité pour agir;
-b. juge, sur recours et en dernière instance cantonale, les litiges relatifs à l'exercice des droits politiques en matière
-cantonale et communale;
-c. tranche les conflits de compétence entre autorités.
+a.
+b.
+c.
+
 3
+
+contrôle, sur requête déposée dans les vingt jours dès leur publication, la conformité des normes cantonales au
+droit supérieur; la loi définit la qualité pour agir;
+juge, sur recours et en dernière instance cantonale, les litiges relatifs à l'exercice des droits politiques en matière
+cantonale et communale;
+tranche les conflits de compétence entre autorités.
 
 Ses décisions sont publiées.
 
@@ -1613,8 +1627,8 @@ Droits politiques
 Font partie du corps électoral communal, s'ils sont âgés de dix-huit ans révolus et ne sont pas interdits pour cause de
 maladie mentale ou de faiblesse d'esprit :
 a. les Suissesses et les Suisses qui sont domiciliés dans la commune;
-b. les étrangères et les étrangers domiciliés dans la commune qui résident en Suisse au bénéfice d'une autorisation depuis
-dix ans au moins et sont domiciliés dans le canton depuis trois ans au moins.
+b. les étrangères et les étrangers domiciliés dans la commune qui résident en Suisse au bénéfice d'une autorisation
+depuis dix ans au moins et sont domiciliés dans le canton depuis trois ans au moins.
 2
 
 Les droits politiques ont pour objet la participation aux élections et votations, l'éligibilité ainsi que la signature des
@@ -2150,114 +2164,91 @@ Constitution.
 Toute initiative qui demande la révision partielle de la Constitution du 1er mars 1885 et qui aura été annoncée avant
 l'entrée en vigueur de la présente Constitution sera transformée par le Grand Conseil en projet de révision de cette dernière.
 
-Historique des modifications (Cst-VD)
+Tableau des modifications ( Cst-VD )
 
 101.01
 
 en vigueur
-Etat au 27.11.2005
-
-lien vers arborescence systématique
-actes liés
+Etat au 21.10.2007
 
 Constitution du Canton de Vaud (Cst-VD)
-lien vers acte en vigueur
-
 du 14.04.2003
 
 (RA/FAO 2003 229)
 
+ev le 14.04.2003
+
 (RA/FAO 2003 229)
 
-Entrée en vigueur le 14.04.2003
-
 EMPL :
-
 1er débat :
-
 2ème débat :
-
 3ème débat :
-
 07.06.1998
-
 07.02.1999
-
 juin 2001
-
 17.05.2002
-
-Le peuple a décidé de la révision le 07.06.1998, l'Assemblée constituante a été élue le 07.02.1999, l'avant-projet a été élaboré en
-juin 2001 et le projet a été adopté le 17.05.2002
+Le peuple a décidé de la révision le 07.06.1998, l'Assemblée constituante a été élue le 07.02.1999, l'avant-projet a été élaboré en juin 2001 et le projet
+a été adopté le 17.05.2002
 
 101.01-01
-lien vers version 1
-
-modif. en bloc le 27.11.2005
-
-(RA/FAO )
 
 ev le 27.11.2005
 
-(RA/FAO )
+modif. en
+bloc le 27.11.2005
 
-Trois modiﬁcations ont étés adoptées le 27.11.2005 et entrent en vigueur le 27.11.2005MODIFICATIONS 1 :EMPL : 26.04.2005 am 9335-1er débat : 03.05.2005 pm-2ème débat : 10.05.2005 am 17.05.2005 am-FAO : Adoption 31.05.2005 /
-Vigueur 02.12.2005-Le décret du 17.05.2005 ordonnant la convocation des assemblées de commune à l'eﬀet de se prononcer sur
-la modiﬁcation de l'art. 108 de la Constitution du Canton de Vaud du 14 avril 2003 (FAO 30.05.2005) a été accepté en votation
-populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 2 -EMPL : 30.08.2005 pm 2852-1er débat : 30.08.2005 pm 28632ème débat : 06.09.2005 am2975-FAO : Adoption 23.09.2005 / Vigueur 02.12.2005-Le décret du 06.09.2005 ordonnant la
-convocation du corps électoral pour se prononcer sur l'initiative populaire constitutionnelle cantonale 'Sauver
-Lavaux'(FAO 20.09.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 3EMPL : 30.08.2005 pm 2831-1er débat : 30.08.2005 pm 2846-2ème débat : 06.09.2005 am 2975-FAO : Adoption 20.09.2005 /
-Vigueur 02.12.2005-Le décret du 06.09.2005 ordonnant la convocation du corps électoral pour se prononcer sur la modiﬁcation
-des articles 131 et 178 de la Constitution (FAO 20.09.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)
-
+Trois modiﬁcations ont étés adoptées le 27.11.2005 et entrent en vigueur le 27.11.2005MODIFICATIONS 1 :-EMPL : 26.04.2005 am 9335-1er
+débat : 03.05.2005 pm-2ème débat : 10.05.2005 am 17.05.2005 am-FAO : Adoption 31.05.2005 / Vigueur 02.12.2005-Le décret
+du 17.05.2005 ordonnant la convocation des assemblées de commune à l'eﬀet de se prononcer sur la modiﬁcation de l'art. 108 de la Constitution du
+Canton de Vaud du 14 avril 2003 (FAO 30.05.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 2 EMPL : 30.08.2005 pm 2852-1er débat : 30.08.2005 pm 2863-2ème débat : 06.09.2005 am2975-FAO : Adoption 23.09.2005 / Vigueur 02.12.2005-Le
+décret du 06.09.2005 ordonnant la convocation du corps électoral pour se prononcer sur l'initiative populaire constitutionnelle cantonale 'Sauver
+Lavaux'(FAO 20.09.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 3-EMPL : 30.08.2005 pm 2831-1er
+débat : 30.08.2005 pm 2846-2ème débat : 06.09.2005 am 2975-FAO : Adoption 20.09.2005 / Vigueur 02.12.2005-Le décret du 06.09.2005 ordonnant
+la convocation du corps électoral pour se prononcer sur la modiﬁcation des articles 131 et 178 de la Constitution (FAO 20.09.2005) a été accepté en
+votation populaire le 27.11.2005 (FAO 02.12.2005)
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Introduction
+historique article
 52a
+2
+Introduction
+historique article
 108
+1,4
+Modification
+historique article
 131
+4
+Introduction
+historique article
 178
 
-Alinéa(s)
-2
-1,4
-4
-
 101.01-02
-lien vers version 2
 
+modif. en
+
+(RA/FAO 26.10.2007)
+
+ev le 21.10.2007
+
+(RA/FAO 26.10.2007)
+
+bloc le 21.10.2007
+Actes liés
 Art.
 179
 
 Alinéa(s)
 1 ch.3bis
 
+En vigueur le
+
+Etat
 Introduction
-Introduction
-Modification
-Introduction
-
-modif. en bloc le 21.10.2007
-
-Introduction
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-(RA/FAO 26.10.2007)
-lien vers texte FAO
-
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-
-ev le 21.10.2007
-
-(RA/FAO 26.10.2007)
-lien vers texte FAO
 
 historique article
 
@@ -2265,119 +2256,68 @@ historique article
 
 Tableau des commentaires (Cst-VD)
 
+en vigueur
+
 lien vers acte en vigueur
 
 Constitution du Canton de Vaud (Cst-VD)
 du 14.04.2003
 
-Comm. A :
+Comm. A : Adopté par l'Assemblée constituante le 17 mai 2002 et accepté en votation populaire
+le 22 septembre 2002 (FAO 79/02)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
 
-Art. 52a
+Art. 52a lien vers article
+Comm. A : Loi du 12.02.1979 sur le plan de protection de Lavaux ( RSV 701.43)
 
-lien vers article
+Art. 76 lien vers article
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
-Comm. A :
+Art. 81 lien vers article
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
-Art. 76
+Art. 96 lien vers article
+Comm. A : Voir art. 164 de la loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
 
-lien vers article
+Art. 100 lien vers article
+Comm. A : Voir art. 12 de la loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
 
-Comm. A :
+Art. 116 lien vers article
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
 
-Art. 81
+Art. 138 lien vers article
+Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
-lien vers article
+Art. 141 lien vers article
+Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
-Comm. A :
+Art. 142 lien vers article
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
-Art. 84
+Art. 146 lien vers article
 
-lien vers article
+Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
-Comm. A :
+Art. 151 lien vers article
+Comm. A : Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61) et décret du 25.01.2005 sur
+l'incitation financière aux fusions de communes ( RSV 175.611)
 
-Art. 96
+Art. 154 lien vers article
+Comm. A : Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
 
-lien vers article
+Art. 155 lien vers article
+Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
-Comm. A :
+Art. 159 lien vers article
+Comm. A : Loi du 27.03.2007 sur les préfets et les préfectures (RSV 172.165)
 
-Art. 100
+Art. 177 lien vers article
+Comm. A : Décret du 02.07.2003 sur la mise en Å“uvre de la nouvelle Constitution cantonale ( RSV 101.051)
 
-lien vers article
-
-Comm. A :
-
-Art. 116
-
-lien vers article
-
-Comm. A :
-
-Art. 138
-
-lien vers article
-
-Comm. A :
-
-Art. 141
-
-lien vers article
-
-Comm. A :
-
-Art. 142
-
-lien vers article
-
-Comm. A :
-
-Art. 146
-
-lien vers article
-
-en vigueur
-
-Comm. A :
-
-Art. 151
-
-lien vers article
-
-Comm. A :
-
-Art. 154
-
-lien vers article
-
-Comm. A :
-
-Art. 155
-
-lien vers article
-
-Comm. A :
-
-Art. 159
-
-lien vers article
-
-Comm. A :
-
-Art. 177
-
-lien vers article
-
-Comm. A :
-
-Art. 178
-
-lien vers article
-
-Comm. A :
+Art. 178 lien vers article
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
