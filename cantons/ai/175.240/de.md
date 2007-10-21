@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "175.240"
 title: "Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh."
 lang: "de"
-version: "1970-06-01"
-source: "https://www.lexfind.ch/tolv/187886/de"
+version: "2007-10-22"
+source: "https://www.lexfind.ch/tolv/2200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/778"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-175.230
+175.240
 
 Grossratsbeschluss
 über Grenzbeschriebe der Kirchgemeinden
@@ -36,17 +36,18 @@ Sitter fällt die Kirchgemeindegrenze mit der Kantonsgrenze zusammen, zieht sich
 dann der Sitter entlang bis zur Einmündung des Sägibaches und diesem entlang
 aufwärts zu den Grundstücken Untere und Obere Liten, Schau, Unter- und OberBuch, Fähnrichs, Bildstock, Wees, Steigerhaus, Korofel, Eugst, Obere Linde,
 Knopfweidle, Mehlersweid, Brunneren zur Kantonsgrenze (bzw. Rotbach) und dieser entlang über die Landmark Nr. 28 im Jäcklisweidle zu Punkt 1095 auf dem Hohen Hirschberg bzw. zur Landmark Nr. 45. Von hier ab folgt die Kirchgemeindegrenze wiederum der Bezirksgrenze in westlicher Richtung dem Weg entlang, die
-Grundstücke Eggmartis und Fuchsjockes zu Appenzell, das Dotschenweidle und die
-1 Mit Revisionen vom 31. Mai 1937, 25. November 1940 und 1.Juni 1970 (GrRB vom 31. Mai 1937
-über die Einverleibung des Gebietes von Leimensteig zum Kirchkreis Schlatt ausser Kraft gesetzt).
+1 Mit Revisionen vom 31. Mai 1937, 25. November 1940, 1.Juni 1970 (GrRB vom 31. Mai 1937 über
+die Einverleibung des Gebietes von Leimensteig zum Kirchkreis Schlatt ausser Kraft gesetzt) und 22.
+Oktober 2007.
 2 Abgeändert durch GrRB vom 1. Juni 1970.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-175.230
+175.240
 
 2
 
+Grundstücke Eggmartis und Fuchsjockes zu Appenzell, das Dotschenweidle und die
 Liegenschaft Dählershütten zum Kirchkreis Eggerstanden gehörig. Von der Liegenschaftsgrenze auf Dählershütten zieht sich die Kirchgemeindegrenze über Strahlhütten (einschliesslich) in südlicher Richtung in das Tobel zwischen den Liegenschaften Hag und Rothaus, erstere zu Appenzell, letztere zu Eggerstanden gehörig,
 sodann über die Liegenschaft Braunloch (Fam. Weishaupt, einschliesslich) an die
 neue Eggerstandenstrasse, hierauf wieder dem Graben entlang bis zu dessen Einmündung in den Rötelbach, diesem letzteren entlang bis zur Liegenschaft Rötelbach (einschliesslich letztere, sowie die westlich an den Graben anstossenden
@@ -71,13 +72,13 @@ Kirchgemeinde Schwende
 Die Kirchgemeindegrenze Schwende beginnt gemeinsam mit derjenigen von Appenzell bei der Wirtschaft zum «Alpstein», letztere zu Schwende gehörig, zieht sich
 zwischen den Liegenschaften Dörig, Schuhmacher (ausschliesslich) und Jägerlis
 (einschliesslich) an die Sitter, verläuft dieser entlang bis zur Einmündung des
-Weissbaches, geht weiter diesem letzteren entlang aufwärts bis zum Seckbach und
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-175.230
+175.240
 
+Weissbaches, geht weiter diesem letzteren entlang aufwärts bis zum Seckbach und
 diesem wieder aufwärts folgend bis zum Bruggerwald, bzw. bis zur Kantonsmark
 Nr. 2, so dass das Potersalperlöchle und die Potersalp inskünftig ganz zu Schwende gehören. Von hier ab folgt die Kirchgemeindegrenze von Schwende der Kantonsgrenze über die Kammhalde nach Gyrenspitz und Säntis und über den Lysengrat nach dem Altmann, wo dieselbe mit der Kirchgemeindegrenze von Brülisau
 zusammenfällt. Vom Altmann weg geht die Grenze gemeinsam mit derjenigen von
@@ -107,14 +108,14 @@ gelegenen Weiden und Alpen Schaien-Rossberg, oberer Rossberg, Alp Soll, Rainhüt
 Schwende der Schneeschmelze entlang über den Fählenschafberg auf den Hundstein, sodann hinunter auf den Bötzelgrat, dem letzteren entlang über Marwies bis
 Bogarten und obere Mans, letztere ganz zu Schwende gehörig. Von der oberen
 Mans verläuft die Grenze der Bergwand auf dem Siegel entlang bis zur Zahmen
-Gocht, von hier über die zu Brülisau gehörige Weid Bärstein zur Weid Kehr, welch
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-175.230
+175.240
 
 4
 
+Gocht, von hier über die zu Brülisau gehörige Weid Bärstein zur Weid Kehr, welch
 letztere als Pertinenz zur Liegenschaft des Josef Anton Fässler auf dem Berg ebenfalls nach Brülisau steuerpflichtig ist. Von hier ab zieht sich die Grenze über die zu
 Schwende gehörige Weid Klepfenleugangen zur Liegenschaft Leugangen, letztere
 ganz zu Brülisau gehörig, sodann über die ebenfalls nach Brülisau steuerpflichtigen
@@ -141,14 +142,14 @@ die Liegenschaften Lämmerenwies zu Appenzell gehörig, bis zum Ursprung des
 Blatterseggbächleins, diesem entlang bis zum Einfluss in den Kaubach und diesem
 letzteren entlang bis zum Einfluss des Rotbächleins an der Gontenstrasse. Von hier
 geht die Grenze dem Rotbächlein entlang bis zum Fussweg zwischen dem Schattenwald einerseits und der Liegenschaft Hundshenke anderseits, die Liegenschaften Rotbach, im Schlund, Halten oder Beslers, Beslersweid, Schatten, Hundshenke
-und Himmelberg zu Gonten, die Liegenschaften Kantenstell, Steinebrüggli, Geissfeld, Schaienhöhe, der Schattenwald und die Weiden Ritzern und Doppleren zu Appenzell gehörig. Vom Grat auf der Liegenschaft Schatten folgt die Kirchgemeinde1 Revidiert durch GrRB vom 31. Mai 1937.
+und Himmelberg zu Gonten, die Liegenschaften Kantenstell, Steinebrüggli, Geissfeld, Schaienhöhe, der Schattenwald und die Weiden Ritzern und Doppleren zu Ap1 Revidiert durch GrRB vom 31. Mai 1937.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
-175.230
+175.240
 
-grenze der Bezirksgrenze bis zur Liegenschaft Ebnet, letztere zu Gonten gehörig,
+penzell gehörig. Vom Grat auf der Liegenschaft Schatten folgt die Kirchgemeindegrenze der Bezirksgrenze bis zur Liegenschaft Ebnet, letztere zu Gonten gehörig,
 dann ins Tobel hinunter und dem Bach entlang aufwärts bis zur westlichen Grenze
 des Bauamtswaldes, letzterer entlang aufwärts bis zum Grat und diesem entlang bis
 zum Kantonsmarkstein Nr. 13 auf Steigershöhe. Von hier folgt die Kirchgemeindegrenze der Kantonsgrenze in westlicher Richtung über die Ochsenhöhe und Hundwilerhöhe, bzw. über die Kantonsmarksteine Nr. 12, 11, 10, 9, 8, 7, 6, 5, 4 bis Nr. 3
@@ -178,13 +179,12 @@ Bezirksgrenze zwischen Appenzell und Rüte am westlichen Waldrand, sodann der
 Bezirksgrenze entlang bis zur Landmark Nr. 45, bzw. zum Punkt 1095, und von da
 zur Landmark Nr. 46 bzw. Punkt 1178 auf Brandegg, von wo der Grenzbeschrieb
 begonnen wurde.
-
 1 Aufgehoben durch GrRB vom 1. Juni 1970.
 2 Ergänzt durch GrRB vom 1. Juni 1970.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-175.230
+175.240
 
 6
 
@@ -194,13 +194,13 @@ Weiler in der Gemeinde Reute ein zusammenhängendes Ganzes, mit Ausschluss
 aber der in den benannten Weilern von Katholiken bewohnten Gehöfte bildet die
 Kirchgemeinde Oberegg drei durch Gebietsteile der Gemeinde Reute voneinander
 getrennte Kreise: der südliche, der nördliche und der östliche.
-1. Der südliche Teil mit Anfang bei der Liegenschaft zum «Grünen Baum» in Steingacht. Die Grenze zieht sich in südlicher Richtung der Kantonsgrenze folgend nach
-Faulenschwendi, scheidet dort die drei Liegenschaften im Spielberg zur Kirchgemeinde Marbach und erreicht bei Oberrüte abermals die Kantonsgrenze, welcher
-sie zuerst in nördlicher Richtung bis Fegg und dann in westlicher Richtung über Herren und Kuser bis nach Gonzern folgt, wo die Kantonsgrenze südöstlich sich wendet, während die Grenze der Kirchgemeinde sich direkt südlich auf den Buschel
-oder Hoh-Altstätten zieht und den angrenzenden obereggerischen Weiler Boden der
-Kirchgemeinde Marbach zuscheidet. Vom Buschel zieht sich die Grenze in gerader
-Richtung westlich bis zur Landmark, der Kantonsgrenze folgend. Mit der Kantonsgrenze folgt die Grenze der Kirchgemeinde von der Landmark in nördlicher Richtung über Sägliweid, Hinterweid nach St. Anton, Punkt 1125 und von da über Grauenstein, Hintereschen, Bänsoll nach Reutegg, dann östlich über Hinterladern nach
-der March, Riethof, Schitter, Rickenbach, Sägen, Schwellmühle bis zum Ausgangspunkte beim «Grünen Baum» in Steingacht.
+1. Der südliche Teil mit Anfang bei der Liegenschaft zum «Grünen Baum» in Steingacht. Die Grenze zieht sich in südlicher Richtung entlang der Kantonsgrenze nach
+Faulenschwendi, dann in westlicher bzw. nördlicher Richtung bis Fegg und dann in
+westlicher Richtung über Herren und Kuser bis nach Gonzern, wo die Kantonsgrenze südöstlich sich wendet, während die Grenze der Kirchgemeinde sich direkt südlich auf den Buschel oder Hoh-Altstätten zieht und den angrenzenden obereggerischen Weiler Boden der Kirchgemeinde Marbach zuscheidet. Vom Buschel zieht
+sich die Grenze in gerader Richtung westlich bis zur Landmark, der Kantonsgrenze
+folgend. Mit der Kantonsgrenze folgt die Grenze der Kirchgemeinde von der Landmark in nördlicher Richtung über Sägliweid, Hinterweid nach St. Anton, Punkt 1125
+und von da über Grauenstein, Hintereschen, Bänsoll nach Reutegg, dann östlich
+über Hinterladern nach der March, Riethof, Schitter, Rickenbach, Sägen, Schwellmühle bis zum Ausgangspunkte beim «Grünen Baum» in Steingacht.
 2. Der nördliche Teil mit Anfang bei der grossen Strassenbrücke im Reutetobel zieht
 seine Grenze über die Landstrasse und folgt dem Plateaurande nach Wannen und
 Eschenmoos der Grenze der Kirchgemeinde Berneck entlang weiter folgend nach
@@ -217,14 +217,7 @@ begrenzt östlich durch die Weiler Bechtenreute und Grund Oberegg, während die
 südliche und die westliche Grenze durch die Kantonsgrenze gebildet wird. Die nördliche Grenze geht den obereggerischen Weilern Mitlehn und Strick entlang und fällt
 mit den Liegenschaftsgrenzen zusammen.
 In die Kirchgemeinde Berneck fallen nachstehend verzeichnete Weiler und Ortschaften des Bezirkes Oberegg: Katzenmoos, Eisenbühl, Tobelmühle, Büriswilen
-
-1 Abgeändert durch GrRB vom 9. Dezember 1968.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-7
-
-175.230
-
 mit Acker und Riesslen, Sonder, Ebni, untere Möser, Määss, Hüsli, Spielberg, Loch,
 Sulzbach, Sonderegg, Hof, Strick, Bechtenreute, Grund und Klee.
-In die Kirchgemeinde Marbach fallen: die Weiler Boden, Kapf und Spielberg.
+In die Kirchgemeinde Marbach fallen: die Weiler Boden und Kapf.
+1 Abgeändert durch GrRB vom 9. Dezember 1968 und 22. Oktober 2007.
