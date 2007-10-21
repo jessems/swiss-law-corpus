@@ -1,0 +1,208 @@
+---
+jurisdiction: "AI"
+number: "175.210"
+title: "Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell"
+lang: "de"
+version: "2007-10-22"
+source: "https://www.lexfind.ch/tolv/1891/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/710"
+format: "pdf"
+---
+
+Kanton Appenzell Innerrhoden
+
+175.210
+
+Verordnung über die Grenzen der Bezirke,
+der Schul- und Kirchgemeinden sowie der
+Feuerschaugemeinde Appenzell
+vom 22. Oktober 2007 (Stand 22. Oktober 2007)
+Der Grosse Rat des Kantons Appenzell I. Rh.,
+gestützt auf Art. 27 Abs. 2 der Kantonsverfassung vom 24. Wintermonat
+1872,
+beschliesst:
+Art. 1
+Die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell sind gestützt auf die Grossratsbeschlüsse über
+die Grenzbeschriebe der Bezirke des inneren Landesteils vom 29. November 1920, über Grenzbeschriebe der Schulgemeinden vom 29. November
+1921, über Grenzbeschriebe der Kirchgemeinden vom 13. September 1921
+und über den Grenzbeschrieb der Feuerschaugemeinde Appenzell vom
+29. November 1962 auf einem elektronischen Datenträger, welcher beim
+Vermessungsamt Appenzell I.Rh. hinterlegt ist und in geeigneter Form publiziert wird, festgehalten.
+1
+
+Änderungen an den Hoheitsgrenzen bedürfen eines Beschlusses des
+Grossen Rates.
+2
+
+Die amtliche Vermessung auf dem Datenträger wird vom Nachführungsgeometer periodisch nachgeführt.
+3
+
+Art. 2
+Der Grosse Rat hört vor der Festlegung von Grenzänderungen die betroffenen Bezirke und Gemeinden an. Vorbehalten bleiben anderslautende Bestimmungen in Gesetzen im formellen Sinne.
+1
+
+Art. 3
+1
+
+Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+1
+
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+175.210
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+22.10.2007
+
+22.10.2007
+
+Erlass
+
+Erstfassung
+
+-
+
+2
+
+175.210
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+22.10.2007
+
+22.10.2007
+
+Erstfassung
+
+-
+
+3
+
+Planbeilage: Hoheitsgrenzen
+Schulgemeinden
+
+Legende
+
+Stand: Dezember
+2017
+Januar 2018
+
+Appenzell
+Meistersrüte
+Schwende
+Steinegg
+
+§
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Kilometer
+
+Brülisau
+Eggerstanden
+Schlatt
+Haslen
+Gonten
+Vom Bezirk Oberegg aufgenommen
+
+Planbeilage: Hoheitsgrenzen
+Katholische Kirchgemeinden
+
+Legende
+
+Stand: Dezember
+2017
+Januar 2018
+
+Appenzell
+Schwende
+Brülisau
+
+§
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Kilometer
+
+Eggerstanden
+Haslen
+Gonten
+Oberegg
+Marbach (pastorale Zugehörigkeit)
+Berneck (pastorale Zugehörigkeit)
+
+Planbeilage: Hoheitsgrenzen
+Bezirke / Feuerschaugemeinde
+
+Legende
+
+Januar 2018
+Stand: Dezember
+2017
+
+Appenzell
+
+§
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Kilometer
+
+Schwende
+Rüte
+Schlatt-Haslen
+Gonten
+Oberegg
+Feuerschaugemeinde
