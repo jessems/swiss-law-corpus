@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2007-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20070424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20070424-it-pdf-a.pdf"
+version: "2007-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20071023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20071023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 24 aprile 2007)
+del 22 giugno 2005 (Stato 23 ottobre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -229,7 +229,7 @@ ALIAS
 DATA/LUOGO DI
 NASCITA
 
-Nuovo testo giusta il n. I dell’O del DFE del 17 apr. 2007 (RU 2007 1807).
+Nuovo testo giusta il n. I dell’O del DFE del 16 ott. 2007 (RU 2007 4757).
 
 NOME
 
@@ -244,7 +244,7 @@ Congolese
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
 
@@ -258,16 +258,16 @@ activities of RCD-ML forces,
 one of the armed groups and
 militias referred to in paragraph 20 of Res. 1493 (2003),
 responsible for trafficking of
-arms, in violation of the arms
-embargo.
+arms, in violation of the arms embargo.
 Former President of
 UCD/FAPC. FAPC’s control
-of illegal border posts between
-Uganda and the DRC - a key
-transit route for arms flows.
-As President of the FAPC, he
-exercises influence over
-policies and maintains command and control over the
+of illegal border posts
+between Uganda and the DRC
+– a key transit route for arms
+flows. As President of the
+FAPC, he exercises influence
+over policies and maintains
+command and control over the
 activities of FAPC forces,
 which have been involved in
 
@@ -287,7 +287,7 @@ NOME
 
 Germain
 
-Kambale
+Kisoni
 
 Thomas
 
@@ -295,11 +295,15 @@ COGNOME
 
 KATANGA
 
-KISONI
+KAMBALE
 
 LUBANGA
 
 946.231.12
+
+Kambale KISONI
+
+Kidubai
 
 Dr. Kisoni
 
@@ -314,13 +318,14 @@ DATA/LUOGO DI
 NASCITA
 
 Arrested in Kinshasa in
-March 2005 for UPC/L involvement in human rights
-abuses.
+March 2005 for UPC/L involvement in human rights abuses.
 
 Congolese
 
-Resident of Butembo. Gold
-trader, owner of Butembo
+Deceased on 5 July 2007 in
+Butembo, DRC.
+
+Gold trader, owner of Butembo
 Airlines and Congocom Trading
 House in Butembo.
 
@@ -337,7 +342,7 @@ Congolese
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 Kisoni participated in militia
 financing through gold trading
@@ -352,20 +357,17 @@ the arms embargo of resolutions 1493 (2003) and 1596
 (2005).
 President of the UPC/L, one of
 the armed groups and militias
-referred to in
-paragraph 20 of Res. 1493
-(2003), involved in the
-trafficking of arms, in violation of the arms embargo.
+referred to in paragraph 20 of
+Res. 1493 (2003), involved in
+the trafficking of arms, in
+violation of the arms embargo.
 
 arms trafficking and, consequently, in violations of the
 arms embargo. Given the rank
 of General in the FARDC in
 December 2004.
-FRPI chief. Appointed
-General in the FARDC in
-December 2004. Involved in
-weapons transfers, in violation
-of the arms embargo.
+FRPI chief. Appointed General in the FARDC in December 2004. Involved in weapons transfers, in violation of
+the arms embargo.
 
 FUNZIONE/
 GIUSTIFICAZIONE
@@ -374,7 +376,7 @@ Commercio con l'estero
 
 NOME
 
-Kahwa Panga
+Khawa Panga
 
 Iruta Douglas
 
@@ -445,7 +447,7 @@ Congolese
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 7
 
@@ -477,7 +479,9 @@ paragraph 20 of Res. 1493
 (2003) involved in arms
 trafficking, in violation of the
 arms embargo. In prison in
-Bunia since 04/05 for sabotage of the Ituri peace process.
+Bunia since 04/05 for
+sabotage of the Ituri peace
+process.
 
 FUNZIONE/
 GIUSTIFICAZIONE
@@ -525,8 +529,7 @@ Ngoma, Butare
 (Rwanda)
 
 14 May 1963,
-Butera
-(Rwanda)
+Butera (Rwanda)
 
 DATA/LUOGO DI
 NASCITA
@@ -538,7 +541,10 @@ Currently detained in Rwanda.
 
 Congolese (South Kivu)
 
-Based in Germany
+Resident in Neuffen, Germany
+
+Rwandan passport expired on
+10 September 2004
 
 Resident in Germany
 
@@ -546,7 +552,7 @@ Rwandan
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 involved in trafficking of
 arms, in violation of the arms
@@ -572,10 +578,11 @@ combatants belonging to those
 groups, in breach of resolution
 1649 (2005).
 Former FARDC Deputy
-Military Regional Commander of 10th MR in April
-2004, dismissed for indiscipline and joined forces with
-other renegade elements of
-former RCD-G to take town of
+Military Regional Commander of 10th MR in April 2004,
+dismissed for indiscipline and
+joined forces with other
+renegade elements of former
+RCD-G to take town of
 Bukavu in May 2004 by force.
 
 FUNZIONE/
@@ -589,32 +596,13 @@ Matthieu, Cui
 
 Floribert Ngabu
 
-Laurent
-
 COGNOME
 
 NGUDJOLO
 
 NJABU
 
-NKUNDA
-
 Provvedimenti nei confronti del Congo
-
-2 February 1967
-
-Laurent Nkunda Mahoro
-
-Laurent Nkundabatware
-
-6 February
-1967, North
-Kivu/Rutshuru
-
-DATA/LUOGO DI
-NASCITA
-
-Laurent Nkunda Bwatare
 
 Floribert Ngabu Ndjabu
 
@@ -626,10 +614,8 @@ Cui Ngudjolo
 
 ALIAS
 
-Currently unlocated. Sightings
-in Rwanda and Goma.
-
-Congolese
+DATA/LUOGO DI
+NASCITA
 
 Arrested and placed under house
 arrest in Kinshasa since
@@ -639,7 +625,7 @@ March 2005, for FNI involvement in human rights abuses.
 
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 9
 
@@ -652,41 +638,32 @@ in violation of the arms
 embargo.
 FNI Chief of Staff and former
 Chief of Staff of the FRPI,
-exercising influence over
-policies and maintaining
-command and control over the
+exercising influence over policies and maintaining command and control over the
 activities of FRPI forces, one
-of the armed groups and
-militias referred to in paragraph 20 of Res. 1493 (2003),
-responsible for trafficking of
-arms, in violation of the arms
-embargo. Arrested by
-MONUC in Bunia in October
-2003.
+of the armed groups and militias referred to in paragraph 20
+of Res. 1493 (2003), responsible for trafficking of arms, in
+violation of the arms embargo.
+Arrested by MONUC in Bunia
+in October 2003.
 President of FNI, one of the
 armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003), involved in
 the trafficking of arms, in
 violation of the arms embargo.
-Former RCD-G General.
-Joined forces with other
-renegade elements of former
-RCD-G to take Bukavu in
-May 2004 by force. In receipt
 
 FUNZIONE/
 GIUSTIFICAZIONE
 
 946.231.12
 
+Laurent
+
 James
 
-Dieudonné
+NKUNDA
 
 NYAKUNI
-
-OZIA MAZIO
 
 10
 
@@ -696,35 +673,47 @@ COGNOME
 
 946.231.12
 
-Ozia Mazio
+2 February 1967
 
+Laurent Nkunda Mahoro
+Batware
 Laurent Nkunda Batware
 
-Batware
+Laurent Nkundabatware
 
-ALIAS
-
-6 June 1949,
-Ariwara, DRC
+6 February
+1967, North
+Kivu/Rutshuru
 
 DATA/LUOGO DI
 NASCITA
 
-Known as:
-«Omari»
-«Mr Omari»
+Laurent Nkunda Bwatare
 
-Congolese
+ALIAS
 
 Ugandan
 
 Known as:
 «General Nkunda»
 
+Currently unlocated. Sightings
+in Rwanda and Goma.
+
+Congolese
+
 NUMERO DI PASSAPORTO/
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
+Former RCD-G General.
+Joined forces with other
+renegade elements of former
+RCD-G to take Bukavu in
+May 2004 by force. In receipt
+of weapons outside of
+FARDC in violation of the
+arms embargo.
 Founder, National Congress
 for the People’s Defense,
 2006; Senior Officer, Rally
@@ -733,28 +722,18 @@ for Congolese Democracy-Goma (RCD-G),
 Patriotic Front (RPF),
 1992-1998.
 Trade partnership with
-Commandant Jérôme, particularly smuggling across the
-DRC/Uganda border, including suspected smuggling of
-weapons and military material
-in unchecked trucks. Violation
-of the arms embargo and
-provision of assistance to
+Commandant Jérôme,
+particularly smuggling across
+the DRC/Uganda border,
+including suspected smuggling of weapons and military
+material in unchecked trucks.
+Violation of the arms embargo
+and provision of assistance to
 armed groups and militia
 referred to in paragraph 20 of
 Res. 1493 (2003), including
 financial support that allows
 them to operate militarily.
-President of FEC in Aru
-territory. Financial schemes
-with Commandant Jérôme and
-FAPC and smuggling across
-the DRC/Uganda border,
-allowing supplies and cash to
-be made available to Com-
-
-of weapons outside of
-FARDC in violation of the
-arms embargo.
 
 FUNZIONE/
 GIUSTIFICAZIONE
@@ -763,9 +742,13 @@ Commercio con l'estero
 
 NOME
 
+Dieudonné
+
 Bosco
 
 COGNOME
+
+OZIA MAZIO
 
 TAGANDA
 
@@ -777,22 +760,39 @@ Known as:
 
 Bosco Ntagenda
 
-NUMERO DI PASSAPORTO/
-INFORMAZIONI PER
-L’IDENTIFICAZIONE
+Known as:
+«Omari»
+«Mr Omari»
 
 Congolese
+
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’’IDENTIFICAZIONE
+
+Congolese
+
+6 June 1949,
+Ariwara, DRC
 
 DATA/LUOGO DI
 NASCITA
 
 Bosco Ntaganda
 
+Ozia Mazio
+
 ALIAS
 
 11
 
-mandant Jérôme and his
+President of FEC in Aru
+territory. Financial schemes
+with Commandant Jérôme and
+FAPC and smuggling across
+the DRC/Uganda border,
+allowing supplies and cash to
+be made available to Commandant Jérôme and his
 troops. Violation of the arms
 embargo, including by
 providing assistance to armed
@@ -854,42 +854,38 @@ B. Imprese e organizzazioni
 
 Gold trading house in Butembo
 
-Privately-owned airline, operates out
-of Butembo
+Privately-owned airline, operates
+out of Butembo
 
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 Kambale Kisoni used his airline to
-transport FNI gold, rations and
-weapons between Mongbwalu and
-Butembo. This constitutes «provision
-of assistance» to illegal armed groups
-in breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-Congocom is owned by Kambale
-Kisoni. Kisoni acquires almost all the
-gold production in the Mongbwalu
-district, which is controlled by the
-FNI. The FNI derive substantial
-income from taxes imposed on this
-production. This constitutes «provision of assistance» to illegal armed
-groups in breach of the arms embargo
-of resolutions 1493 (2003) and 1596
-(2005).
-CAGL is a company owned by
-Douglas Mpamo. CAGL was used to
-transport arms and ammunition in
-violation of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-GLBC is a company owned by
-Douglas Mpamo. GLBC was used to
-transport arms and ammunition in
-violation of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
+transport FNI gold, rations and weapons
+between Mongbwalu and Butembo. This
+constitutes «provision of assistance» to
+illegal armed groups in breach of the arms
+embargo of resolutions 1493 (2003) and
+1596 (2005).
+Congocom is owned by Kambale Kisoni.
+Kisoni acquires almost all the gold
+production in the Mongbwalu district,
+which is controlled by the FNI. The FNI
+derive substantial income from taxes
+imposed on this production. This constitutes «provision of assistance» to illegal
+armed groups in breach of the arms
+embargo of resolutions 1493 (2003) and
+1596 (2005).
+CAGL is a company owned by Douglas
+Mpamo. CAGL was used to transport
+arms and ammunition in violation of the
+arms embargo of resolutions 1493 (2003)
+and 1596 (2005).
+GLBC is a company owned by Douglas
+Mpamo. GLBC was used to transport
+arms and ammunition in violation of the
+arms embargo of resolutions 1493 (2003)
+and 1596 (2005).
 
 GIUSTIFICAZIONE
 
@@ -905,7 +901,7 @@ Uganda; Tel.: +256 41 533 578/9
 MACHANGA
 
 TOUS POUR LA PAIX ET LE
-DEVELOPPEMENT (NGO)
+DEVELOPPEMENT (TPD)
 
 UGANDA COMMERCIAL IMPEX
 (UCI) LTD
@@ -925,32 +921,32 @@ Gold export company in Kampala
 (Director: Mr. Rajua)
 
 INFORMAZIONI PER
-L’IDENTIFICAZIONE
+L’’IDENTIFICAZIONE
 
 13
 
-Machanga bought gold through a
-regular commercial relationship with
-traders in the DRC tightly linked to
-militias. This constitutes «provision of
-assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
-Implicated in violation of the arms
-embargo, by providing assistance to
-RCD-G, particularly in supplying
-trucks to transport arms and troops,
-and also by transporting weapons to
-be distributed to parts of the population in Masisi and Rutshuru, North
-Kivu, in early 2005.
+Machanga bought gold through a regular
+commercial relationship with traders in
+the DRC tightly linked to militias. This
+constitutes «provision of assistance» to
+illegal armed groups in breach of the arms
+embargo of resolutions 1493 (2003) and
+1596 (2005).
+NGO implicated in violation of the arms
+embargo, by providing
+assistance to RCD-G, particularly in
+supplying trucks to transport arms and
+troops, and also by transporting weapons
+to be distributed to parts of the population
+in Masisi and
+Rutshuru, North Kivu, in early 2005.
 UCI bought gold through a regular
-commercial relationship with traders
-in the DRC tightly linked to militias.
-This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of
-resolutions 1493 (2003) and 1596
-(2005).
+commercial relationship with traders in
+the DRC tightly linked to militias. This
+constitutes «provision of
+assistance» to illegal armed groups in
+breach of the arms embargo of resolutions
+1493 (2003) and 1596 (2005).
 
 GIUSTIFICAZIONE
 
@@ -972,6 +968,7 @@ PUSIC
 RCD-G
 RCD-ML
 RPF
+TPD
 UCD
 UCI
 UPC/L
@@ -990,6 +987,7 @@ Parti pour l’unité et la sauvegarde de l’intégrité du Congo
 Rassemblement congolais pour la démocratie-Goma
 Rassemblement congolais pour la démocratie-Mouvement de libération
 Rwandan Patriotic Front
+Tous pour la paix et le développement
 Union des Congolais pour la démocratie
 Uganda Commercial Impex
 Union des patriotes congolais/faction Lubanga
