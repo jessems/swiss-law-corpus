@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-fr-pdf-a.pdf"
+version: "2007-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20071023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20071023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Soudan
 
 946.231.18
 
-du 25 mai 2005 (Etat le 23 mai 2005)
+du 25 mai 2005 (Etat le 23 octobre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -39,9 +39,10 @@ accessoires et pièces de rechange, sont interdits.
 2 La fourniture, la vente et le courtage de conseils techniques et de moyens de for-
 
 mation ou d’assistance liés à la fourniture, à la production, à l’entretien et à l’utilisation des biens visés par l’al. 1 sont interdits.
-3 Le Secrétariat d’Etat à l’économie (seco) peut, après consultation des offices com-
+3 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
 
-pétents du Département fédéral des affaires étrangères (DFAE), autoriser des exceptions aux interdictions prévues aux al. 1 et 2:
+compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
+exceptions aux interdictions prévues aux al. 1 et 2:
 a.
 
 pour des fournitures destinées exclusivement à la Mission des Nations Unies
@@ -93,7 +94,7 @@ sonnes, entreprises et entités citées à l’annexe sont gelés.
 
 gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des
 avoirs ou des ressources économiques.
-3 Le seco peut, exceptionnellement, après avoir consulté les offices compétents du
+3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
 
 DFAE et du Département fédéral des finances, autoriser des versements prélevés sur
 des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des
@@ -161,14 +162,15 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le seco surveille l’exécution des mesures de coercition selon les art. 1 et 2.
+1 Le SECO surveille l’exécution des mesures de coercition selon les art. 1 et 2.
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit selon l’art. 4.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instructions du seco, les autorités compétentes prennent les mesures nécessai-
+4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
-res pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
+saires pour le gel des ressources économiques, p.ex. la mention d’un blocage du
+registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 6
 
 Déclaration obligatoire
@@ -176,7 +178,7 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel selon l’art. 2, al. 1, doivent les déclarer sans délai au seco.
+coup du gel selon l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -191,7 +193,9 @@ Dispositions pénales
 LEmb.
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 LEmb.
-3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
+
+ordonner des saisies ou des confiscations.
 
 Section 3
 
@@ -202,24 +206,84 @@ La présente ordonnance entre en vigueur le 26 mai 2005.
 
 3
 
-946.231.18
-
-Commerce extérieur
-
-Annexe5
-(art. 2, al. 1, et art. 4, al. 1)
-
-Personnes physiques, entreprises et entités soumises aux mesures
-de coercition prévues aux art. 2 et 4
-Major General Gaffar Mohamed Elhassan (Commander of the Western Military
-Region for the Sudanese Armed Forces)
-Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
-Adam Yacub Shant (Sudanese Liberation Army Commander)
-Gabril Abdul Kareem Badri (National Movement for Reform and Development
-Field Commander)
+4
 
 5
 
-4
+Gaffar
+Mohammed
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 10 mai 2006 (RO 2006 2001).
+(Sheikh)
+Musa
+
+Adam
+Yacub
+
+Gabril
+Abdul
+Kareem
+
+ELHASSAN
+
+HILAL
+
+SHANT
+
+BADRI
+
+General Gibril Abdul
+Kareem Barey
+
+Adam Yacub Sharif,
+Adam Yacoub
+
+Gaffar
+Mohmed
+Elhassan
+
+ALIAS
+
+Circa 1976
+
+24 June 1953
+
+DATE/LIEU DE
+NAISSANCE
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 16 oct. 2007 (RO 2007 4769).
+
+PRÉNOM
+
+NOM
+
+PASSEPORT/INFORMATIONS
+D’’IDENTIFICATION
+
+946.231.18
+Annexe5
+(art. 2, al. 1, et art. 4, al. 1)
+
+National Movement for
+Reform and Development
+(NMRD) Field Commander.
+
+Sudanese Liberation Army
+(SLA) Commander.
+
+Paramount Chief of the Jalul
+Tribe in North Darfur.
+
+Major-General and Commander of the Western
+Military Region for the
+Sudanese Armed Forces
+(SAF).
+Elhassan held this position as
+Western Military Area
+Commander from November
+2004 (approx.) to early 2006.
+
+FONCTION/JUSTIFICATION
+
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+
+Commerce extérieur
