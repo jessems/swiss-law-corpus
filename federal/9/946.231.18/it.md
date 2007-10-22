@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-it-pdf-a.pdf"
+version: "2007-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20071023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20071023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 23 maggio 2006)
+del 25 maggio 2005 (Stato 23 ottobre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -33,10 +33,10 @@ destinazione del Sudan.
 2 Sono vietate l’offerta, la vendita e la mediazione di consulenza tecnica, istruzione
 
 o assistenza connesse con la fornitura, la produzione, la manutenzione o l’utilizzazione del materiale d’armamento di cui al capoverso 1, a destinazione del Sudan.
-3 Il Segretariato di Stato dell’economia (Seco) può, d’intesa con i competenti uffici
+3 La Segreteria di Stato dell’economia (SECO)3 può, d’intesa con i competenti uffici
+
 del Dipartimento federale degli affari esteri (DFAE), accordare deroghe ai divieti di
 cui ai capoversi 1 e 2 per:
-
 a.
 
 l’esclusiva utilizzazione da parte della Missione delle Nazioni Unite nel
@@ -66,6 +66,10 @@ RU 2005 2223
 RS 946.231
 2
 http://www.un.org./french/documents/scres.htm
+3
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -73,8 +77,8 @@ http://www.un.org./french/documents/scres.htm
 
 Commercio con l'estero
 
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
 
 Art. 2
 
@@ -87,18 +91,17 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bl
 
 sottostanno al blocco, oppure mettere altrimenti a loro disposizione, direttamente o
 indirettamente, averi e risorse economiche.
-3 Per tutelare interessi svizzeri o per prevenire casi di rigore, il Seco, d’intesa con gli
-uffici competenti del DFAE e del Dipartimento federale delle finanze, può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali
-bloccati nonché la liberazione delle risorse economiche bloccate.
+3 Per tutelare interessi svizzeri o per prevenire casi di rigore, la SECO, d’intesa con
 
+gli uffici competenti del DFAE e del Dipartimento federale delle finanze, può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate.
 Art. 3
 
 Definizioni
 
 Nella presente ordinanza si intende per:
 
-3
 4
+5
 
 2
 
@@ -151,7 +154,7 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 Il Seco sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e
 
 di transito di cui all’articolo 4.
@@ -160,19 +163,19 @@ di transito di cui all’articolo 4.
 controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
 
-4 Su ordine del Seco, le autorità competenti adottano i provvedimenti necessari al
-
+4 Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al
 blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
 divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
 lusso.
+
 Art. 6
 
 Dichiarazioni obbligatorie
 
 1 Le persone e le istituzioni che detengono o amministrano averi oppure sono a
 
-conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 li dichiarano senza indugio al
-Seco.
+conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 li dichiarano senza indugio alla
+SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
@@ -182,9 +185,9 @@ Disposizioni penali
 
 1 Chiunque viola l’articolo 1, 2 o 4 è punito conformemente all’articolo 9 LEmb.
 2 Chiunque viola l’articolo 6 è punito conformemente all’articolo 10 LEmb.
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
-esso può ordinare sequestri e confische.
+SECO; esso può ordinare sequestri e confische.
 
 3
 
@@ -198,27 +201,89 @@ La presente ordinanza entra in vigore il 26 maggio 2005.
 
 Commercio con l'estero
 
-946.231.18
+5
+
+6
+
+Gaffar
+Mohammed
+
+(Sheikh)
+Musa
+
+Adam
+Yacub
+
+Gabril
+Abdul
+Kareem
+
+ELHASSAN
+
+HILAL
+
+SHANT
+
+BADRI
+
+General Gibril Abdul
+Kareem Barey
+
+Adam Yacub Sharif,
+Adam Yacoub
+
+Gaffar
+Mohmed
+Elhassan
+
+ALIAS
+
+Circa 1976
+
+24 June 1953
+
+DATA/LUOGO DI
+NASCITA
+
+Nuovo testo giusta il n. I dell’O del DFE del 16 ott. 2007 (RU 2007 4769).
+
+NOME
+
+COGNOME
+
+NUMERO DI PASSAPORTO/
+INFORMAZIONI PER
+L’IDENTIFICAZIONE
+
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
 
 Provvedimenti nei confronti del Sudan
 
-Allegato5
+National Movement for
+Reform and Development
+(NMRD) Field Commander.
+
+Sudanese Liberation Army
+(SLA) Commander.
+
+Paramount Chief of the Jalul
+Tribe in North Darfur.
+
+Major-General and Commander of the Western Military
+Region for the Sudanese
+Armed Forces (SAF).
+Elhassan held this position as
+Western Military Area
+Commander from November
+2004 (approx.) to early 2006.
+
+FUNZIONE/
+GIUSTIFICAZIONE
+
+Allegato6
 (art. 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni interessate
-dai provvedimenti di cui agli art. 2 e 4
-Major General Gaffar Mohamed Elhassan (Commander of the Western Military
-Region for the Sudanese Armed Forces)
-Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
-Adam Yacub Shant (Sudanese Liberation Army Commander)
-Gabril Abdul Kareem Badri (National Movement for Reform and Development Field
-Commander)
-
-5
-
-Nuovo testo giusta in n. I dell'O del DFE del 10 mag. 2006 (RU 2006 2001).
-
-5
+946.231.18
 
 946.231.18
 
