@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2006-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-de-pdf-a.pdf"
+version: "2007-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20071023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20071023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.18
 
-vom 25. Mai 2005 (Stand am 23. Mai 2006)
+vom 25. Mai 2005 (Stand am 23. Oktober 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -38,10 +38,10 @@ Gewährung, der Verkauf und die Vermittlung von technischer Beratung,
 Ausbildung oder Unterstützung an Sudan im Zusammenhang mit der Lieferung, der
 Herstellung, dem Unterhalt oder der Verwendung von Rüstungsgütern nach Absatz 1 sind verboten.
 
-3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+3 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-(EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
 a.
 
 zur ausschliesslichen Verwendung durch die Mission der Vereinten Nationen in Sudan (UNMIS);
@@ -93,9 +93,11 @@ befinden, sind gesperrt.
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
-3 Ausnahmsweise kann das seco nach Rücksprache mit den zuständigen Stellen des
+3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
+des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
+Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter
+wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
 Art. 3
 
 Begriffsbestimmungen
@@ -158,17 +160,17 @@ Art. 5
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
 und 2.
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreisever-
 
 bots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-4 Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
-wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung
-von Luxusgütern.
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
+Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 6
 
 Meldepflichten
@@ -176,7 +178,7 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 2 Absatz 1 fallen, müssen dies dem seco unverzüglich melden.
+nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -186,9 +188,9 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom seco verfolgt und beur-
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
-teilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 3. Abschnitt: Inkrafttreten
 Art. 8
@@ -196,25 +198,84 @@ Diese Verordnung tritt am 26. Mai 2005 in Kraft.
 
 3
 
-946.231.18
+4
+
+5
+
+Gaffar
+Mohammed
+
+(Sheikh)
+Musa
+
+Adam
+Yacub
+
+Gabril
+Abdul
+Kareem
+
+ELHASSAN
+
+HILAL
+
+SHANT
+
+BADRI
+
+General Gibril Abdul
+Kareem Barey
+
+Adam Yacub Sharif,
+Adam Yacoub
+
+Gaffar
+Mohmed
+Elhassan
+
+ALIAS
+
+Circa 1976
+
+24 June 1953
+
+GEBURTSDATUM/-ORT
+
+Fassung gemäss Ziff. I der V des EVD vom 16. Okt. 2007 (AS 2007 4769).
+
+VORNAME
+
+NACHNAME
+
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
 
 Aussenhandel
+
+REISEPASS/IDENTIFIZIERUNGSINFORMATIONEN
+
+National Movement for
+Reform and Development
+(NMRD) Field Commander.
+
+Sudanese Liberation Army
+(SLA) Commander.
+
+Paramount Chief of the Jalul
+Tribe in North Darfur.
+
+Major-General and Commander of the Western
+Military Region for the
+Sudanese Armed Forces
+(SAF).
+Elhassan held this position as
+Western Military Area
+Commander from November
+2004 (approx.) to early 2006.
+
+FUNKTION/BEGRÜNDUNG
 
 Anhang5
 (Art. 2 Abs. 1 und 4 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach den
-Artikeln 2 und 4 richten
-Major General Gaffar Mohamed Elhassan (Commander of the Western Military
-Region for the Sudanese Armed Forces)
-Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
-Adam Yacub Shant (Sudanese Liberation Army Commander)
-Gabril Abdul Kareem Badri (National Movement for Reform and Development
-Field Commander)
-
-5
-
-4
-
-Fassung gemäss Ziff. I der V des EVD vom 10. Mai 2006 (AS 2006 2001).
+946.231.18
