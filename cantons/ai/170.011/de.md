@@ -3,24 +3,25 @@ jurisdiction: "AI"
 number: "170.011"
 title: "Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern"
 lang: "de"
-version: "2004-08-16"
-source: "https://www.lexfind.ch/tolv/187445/de"
+version: "2007-10-23"
+source: "https://www.lexfind.ch/tolv/3812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1123"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
-158
+170.011
 
 Standeskommissionsbeschluss
 über die Entschädigung von Behördenmitgliedern
 vom 1. Dezember 1998 1
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 8 der Behördenverordnung vom 15. Juni 1998, 2
 beschliesst:
-Art. 13
+Art. 1 3
 Für die amtliche Tätigkeit, wie Augenscheine, Inspektionen (ausgenommen die
 normale Aufsichts- und Inspektionstätigkeit in den Verwaltungen, Anstalten und Betrieben), Delegationen, Konferenzen etc. werden, soweit keine andere Regelung
 besteht, folgende Entschädigungen ausgerichtet:
@@ -34,9 +35,9 @@ Fr. 80.—
 Fr. 240.— )
 b) Reiseentschädigungen:
 – Für Reisen werden die Fahrspesen für die Bahn 1. Klasse vergütet.
-– Für die Benützung eines privaten Motorfahrzeuges werden 60 Rappen je
+– Für die Benützung eines privaten Motorfahrzeuges werden 70 Rappen je
 Kilometer vergütet. Ist für einen Einsatz die Verwendung eines privaten
-Allradfahrzeuges aufgrund der Umstände angezeigt, wird für die Benützung dieses Fahrzeuges 70 Rappen je Kilometer vergütet.
+Allradfahrzeuges aufgrund der Umstände angezeigt, wird für die Benützung dieses Fahrzeuges 80 Rappen je Kilometer vergütet.
 c) Übernachtung inkl. Morgenessen:
 effektive Auslagen
 d) Entschädigung für Verpflegung, soweit diese nicht von dritter Seite offeriert
@@ -50,12 +51,11 @@ gehen diese zu Lasten des Kantons.
 
 1 Mit Revisionen vom 23. Januar 2001, 1. Juli 2003, 3. Februar 2004 und 16. August 2004.
 2 Titel abgeändert durch StKB vom 1. Juli 2003.
-3 Abgeändert durch StKB vom 23. Januar 2001 (Inkrafttreten: 1. Januar 2001) und 3. Februar 2004
-(Inkrafttreten: 1. Januar 2004)
+3 Abgeändert durch StKB vom 23. Januar 2001 (Inkrafttreten: 1. Januar 2001), 3. Februar 2004 (Inkrafttreten: 1. Januar 2004) und 23. Oktober 2007.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
-158
+170.011
 
 2
 
@@ -84,6 +84,7 @@ Ein Anspruch auf Mittagessen, Abendessen sowie Übernachtung besteht bei Aufenth
 
 Beim Empfang von auswärtigen Behördenmitgliedern, Gästen, Beamten und Angestellten gelten diese Bestimmungen sinngemäss.
 Art. 4
+
 Bei der Benützung eines privaten Motorfahrzeuges sind folgende Bestimmungen zu
 beachten:
 a) Mitfahrende in einem vom Kanton gestellten oder von ihm entschädigten Motorfahrzeug haben keinen Anspruch auf Reiseentschädigung.
@@ -95,14 +96,14 @@ e) Die Geltendmachung der Taggelder, Reise- und Logisentschädigungen hat auf
 offiziellem Formular zu erfolgen. Soweit es sich um Entschädigungen von Behörden und Kommissionen handelt, sind sie vom Präsidenten zu visieren.
 f) Eine Entschädigung von anderer Seite schliesst eine gleichartige kantonale Entschädigung aus.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
-Art. 54
-Art. 65
+170.011
+
+Art. 5 4
+Art. 6 5
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
 4 Aufgehoben durch StKB vom 16. August 2004.
 5 Abgeändert durch StKB vom 1. Juli 2003.
-
-158
