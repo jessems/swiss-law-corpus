@@ -3,27 +3,30 @@ jurisdiction: "ZG"
 number: "414.22"
 title: "Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/114148/de"
+version: "2007-10-27"
+source: "https://www.lexfind.ch/tolv/114169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21033"
 format: "pdf"
 ---
 
+Kanton Zug
+
 414.22
 
 Reglement
-über die Anerkennung der Abschlüsse
-von Fachmittelschulen
-vom 12. Juni 20031)
-Die Schweizerische Konferenz
-der kantonalen Erziehungsdirektoren (EDK),
+über die Anerkennung der Abschlüsse von
+Fachmittelschulen
+Vom 12. Juni 2003 (Stand 27. Oktober 2007)
+
+Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die
 Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (Diplomvereinbarung) und auf das EDK-Statut vom 2. März 1995,
 beschliesst:
 
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 Art. 1
 Grundsatz
+1
 Kantonale oder kantonal anerkannte Abschlüsse von Fachmittelschulen
 (FMS) werden von der EDK anerkannt, wenn sie die in diesem Reglement
 festgelegten Mindestanforderungen erfüllen.
@@ -32,58 +35,72 @@ Fachmittelschulen
 1
 Fachmittelschulen im Sinne dieses Reglements sind Vollzeitschulen der
 Sekundarstufe II, die
-1)
+a) eine vertiefte Allgemeinbildung vermitteln,
+b) die Persönlichkeitsentwicklung durch Stärkung von Sozial- und
+Selbstkompetenz fördern,
+c) berufsfeldbezogene Fächer anbieten,
+d) den Berufsentscheid unterstützen,
+e) auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten und
+f)
+einen Fachmittelschulausweis und ein Fachmaturitätszeugnis mit Ausrichtung auf ein bestimmtes Berufsfeld beziehungsweise mit Ausrichtung auf bestimmte Studiengänge im nichtuniversitären Tertiärbereich
+verleihen.
 
 GS 28, 293
 
 1
-2. A. – 1. 1. 2007 – 0
 
 414.22
-a) eine vertiefte Allgemeinbildung vermitteln,
-b) die Persönlichkeitsentwicklung durch Stärkung von Sozial- und Selbstkompetenz fördern,
-c) berufsfeldbezogene Fächer anbieten,
-d) den Berufsentscheid unterstützen,
-e) auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten und
-f) einen Fachmittelschulausweis und ein Fachmaturitätszeugnis mit Ausrichtung auf ein bestimmtes Berufsfeld beziehungsweise mit Ausrichtung
-auf bestimmte Studiengänge im nichtuniversitären Tertiärbereich verleihen.
 2
-Die Studiengänge an Fachmittelschulen können sich insbesondere auf
-Berufsfelder oder Studiengänge in den Bereichen Gesundheit, Soziales, Pädagogik, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater sowie Angewandte Psychologie beziehen.
+
+Die Studiengänge an Fachmittelschulen können sich insbesondere auf Berufsfelder oder Studiengänge in den Bereichen Gesundheit, Soziales, Pädagogik, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater sowie Angewandte Psychologie beziehen.
+3
+Fachmittelschulen im Sinne dieses Reglements können auch kantonale
+oder kantonal anerkannte Vollzeit- oder Teilzeitschulen für Erwachsene
+sein. *
 Art. 3
 Wirkung der Anerkennung
+1
 Der Abschluss an einer Fachmittelschule
-a) öffnet mit dem Fachmittelschulausweis den Zugang zu bestimmten Höheren Fachschulen,
-b) öffnet mit dem Fachmaturitätszeugnis den Zugang zu bestimmten Fachhochschulstudiengängen und
-c) erweitert durch ergänzende Allgemeinbildung den Zugang zu Pädagogischen Hochschulstudiengängen.
+a) öffnet mit dem Fachmittelschulausweis den Zugang zu bestimmten
+Höheren Fachschulen,
+b) öffnet mit dem Fachmaturitätszeugnis den Zugang zu bestimmten
+Fachhochschulstudiengängen und
+c) erweitert durch ergänzende Allgemeinbildung den Zugang zu
+Pädagogischen Hochschulstudiengängen.
 
-II. Anerkennungsvoraussetzungen
-1. Ausbildung
+2. Anerkennungsvoraussetzungen
+2.1. Ausbildung
 Art. 4
 Ziel der Ausbildung
-Der Leistungsauftrag der Fachmittelschule beinhaltet im Wesentlichen die
-Vermittlung einer vertieften Allgemeinbildung, die Einführung in Berufsfelder sowie die Förderung von Selbst- und Sozialkompetenz im Hinblick auf
-den Erwerb eines Fachmittelschulausweises oder eines Fachmaturitätszeugnisses für den Zugang zu tertiären Berufsbildungen.
-2
-
-414.22
+1
+Der Bildungsauftrag der Fachmittelschulen beinhaltet im Wesentlichen die
+Vermittlung einer vertieften Allgemeinbildung, die Einführung in eines oder
+zwei Berufsfelder sowie die Förderung von Selbst- und Sozialkompetenz im
+Hinblick auf den Erwerb eines Fachmittelschulausweises oder eines Fachmaturitätszeugnisses für den Zugang zu tertiären Berufsbildungen. *
 Art. 5
 Lehrpläne
 1
 Die Ausbildung richtet sich nach einem vom Kanton erlassenen oder genehmigten Lehrplan.
 2
 Der Lehrplan stützt sich auf den Rahmenlehrplan der EDK für Fachmittelschulen und umfasst die Fächer der Lernbereiche im Rahmen der Allgemeinbildung und die Fächer der Berufsfelder.
+
+2
+
+414.22
 3
-Er berücksichtigt bei der Festlegung der Bestimmungen für ausgewiesene Praktika im gewählten Berufsfeld beziehungsweise für praktische individuelle Leistungen im Sinne von Art. 17 die Anforderungen der tertiären Ausbildungsinstitutionen.
+
+Er berücksichtigt bei der Festlegung der Bestimmungen für ausgewiesene
+Praktika im gewählten Berufsfeld beziehungsweise für praktische individuelle Leistungen im Sinne von Art. 17 die Anforderungen der tertiären Ausbildungsinstitutionen.
 Art. 6
 Allgemeinbildung
 1
-In den vier Lernbereichen Sprachen und Kommunikation, Mathematik
-und Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten
-und Sport wird mit dem Ziel des Erwerbs einer für die Höheren Fachschulen,
+In den vier Lernbereichen Sprachen und Kommunikation, Mathematik und
+Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten und
+Sport wird mit dem Ziel des Erwerbs einer für die Höheren Fachschulen,
 Fachhochschulen oder Pädagogischen Hochschulen notwendigen Studierfähigkeit eine vertiefte Allgemeinbildung vermittelt.
 2
-Jedem der Lernbereiche werden bestimmte Grundlagenfächer zugeordnet, die je nach Fach während einem, zwei oder drei Jahren besucht werden.
+Jedem der Lernbereiche werden bestimmte Grundlagenfächer zugeordnet,
+die je nach Fach während einem, zwei oder drei Jahren besucht werden.
 Art. 7
 Berufsfeldbezogener Unterricht
 1
@@ -101,17 +118,16 @@ Obligatorischer Bestandteil der Ausbildung an Fachmittelschulen ist ein
 betreutes ausserschulisches Praktikum von mindestens 2 Wochen, welches
 der Stärkung der Sozial- und Selbstkompetenz dient und als Orientierungspraktikum vor der Berufswahl den Entscheid für ein bestimmtes Berufsfeld
 unterstützen kann.
-3
-2. A. – 1. 1. 2007 – 0
-
-414.22
 2
 Für den Erwerb der Fachmaturität kommen ausgewiesene Praktika im
 gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer
 oder ausgewiesene praktische Leistungen von mindestens 120 Lektionen
 Dauer hinzu.
 
-2. Dauer der Fachmittelschule, Qualifikation der Lehrpersonen,
+3
+
+414.22
+2.2. Dauer der Fachmittelschule, Qualifikation der Lehrpersonen,
 Unterrichtsgestaltung und Infrastruktur
 Art. 9
 Dauer der Ausbildung
@@ -129,20 +145,20 @@ Ausbildung abgeschlossen haben.
 Die Schulen fördern die Weiterbildung ihrer Lehrkräfte.
 Art. 11
 Unterrichtsgestaltung und Infrastruktur
+1
 Die Schulen gestalten im Rahmen der Qualitätssicherung den Unterricht,
 die Arbeitsformen und die Infrastruktur im Hinblick auf das zu erreichende
 Ausbildungsziel.
 
-3. Fachmittelschulausweis
-und Fachmaturitätszeugnis
+2.3. Fachmittelschulausweis und Fachmaturitätszeugnis
 Art. 12
 Reglement
+1
 Jede Fachmittelschule verfügt über ein vom Kanton oder von mehreren
-Kantonen erlassenes oder genehmigtes Reglement, das insbesondere die Modalitäten für die Erteilung des Fachmittelschulausweises und des Fachmaturitätszeugnisses sowie die Rechtsmittel enthält.
-4
+Kantonen erlassenes oder genehmigtes Reglement, das insbesondere die
+Modalitäten für die Erteilung des Fachmittelschulausweises und des Fachmaturitätszeugnisses sowie die Rechtsmittel enthält.
 
-414.22
-A. Fachmittelschulausweis
+2.3.1. Fachmittelschulausweis
 Art. 13
 Abschluss mit Fachmittelschulausweis
 1
@@ -152,34 +168,38 @@ a) einer ersten Landessprache,
 b) einer zweiten Landessprache,
 c) einer dritten Sprache,
 d) Mathematik,
-e) je einem Fach oder integrierten Fach aus den drei Lernbereichen Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten und
-Sport,
-f) einem berufsfeldbzogenen Fach gemäss gewähltem Berufsfeld, welches
-nicht identisch ist mit den Fächern gemäss Unterabsatz a bis e, und
+4
+
+414.22
+e)
+
+je einem Fach oder integrierten Fach aus den drei Lernbereichen Naturwissenschaften, Sozialwissenschaften sowie Musische Aktivitäten
+und Sport,
+f)
+einem berufsfeldbzogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss Unterabsatz a bis e,
+und
 g) einer selbstständigen Arbeit.
 2
-In den Fächern, in welchen eine Abschlussprüfung abgelegt wird, entspricht die Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. In allen andern Fächern entspricht sie der Erfahrungsnote. Die Erfahrungsnote ergibt sich aus dem arithmetischen Mittel der Zeugnisnoten des
-letzten Jahres, in welchem das jeweilige Fach unterrichtet worden ist.
+In den Fächern, in welchen eine Abschlussprüfung abgelegt wird, entspricht die Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. In allen andern Fächern entspricht sie der Erfahrungsnote. Die
+Erfahrungsnote ergibt sich aus dem arithmetischen Mittel der Zeugnisnoten
+des letzten Jahres, in welchem das jeweilige Fach unterrichtet worden ist.
 3
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 a) der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht,
 b) höchstens drei Fachnoten ungenügend sind und
-c) die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0
-Punkte beträgt.
+c) die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als
+2,0 Punkte beträgt.
 4
-Erfolgt die Leistungsbewertung nicht in Form von Noten, sondern in anderen schriftlichen Beurteilungsformen, sind die vorstehenden Bestimmungen sinngemäss anzuwenden.
+Erfolgt die Leistungsbewertung nicht in Form von Noten, sondern in anderen schriftlichen Beurteilungsformen, sind die vorstehenden Bestimmungen
+sinngemäss anzuwenden.
 Art. 14
 Selbstständige Arbeit
 1
-Im Rahmen der selbstständigen Arbeit sollen die Schülerinnen und
-Schüler nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus den Lernbereichen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich selbstständig zu lösen und zu präsentieren.
+Im Rahmen der selbstständigen Arbeit sollen die Schülerinnen und Schüler
+nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus
+den Lernbereichen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich selbstständig zu lösen und zu präsentieren.
 2
-Das Verfassen der selbstständigen Arbeit und die Präsentation erfolgen
-innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet.
-5
-2. A. – 1. 1. 2007 – 0
-
-414.22
+Das Verfassen der selbstständigen Arbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet.
 Art. 15
 Abschlussprüfung
 1
@@ -187,97 +207,144 @@ Geprüft werden mindestens 6 Fächer, nämlich
 a) eine erste Landessprache,
 b) eine Fremdsprache,
 c) Mathematik und
-d) drei Fächer aus den vier Lernbereichen Sprachen, Naturwissenschaften,
-Gesellschaftswissenschaften sowie Musische Aktivitäten und Sport.
+d) drei Fächer aus den vier Lernbereichen Sprachen, Naturwissenschaften, Gesellschaftswissenschaften sowie Musische Aktivitäten und
+Sport.
+
+5
+
+414.22
 2
-Mindestens eines und höchstens zwei der Fächer gemäss Abs. 1 lit. d
-müssen berufsfeldbezogene Fächer sein.
+
+Mindestens eines und höchstens zwei der Fächer gemäss Abs. 1 lit. d müssen berufsfeldbezogene Fächer sein.
 3
 Die Prüfung wird in der ersten Landessprache und einer Fremdsprache
 schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern
 schriftlich oder mündlich oder praktisch durchgeführt.
 Art. 16
 Fachmittelschulausweis
+1
 Der Fachmittelschulausweis enthält
 a) die Bezeichnung der Schule und des Sitzkantons der Schule,
 b) die persönlichen Angaben der Absolventin oder des Absolventen,
 c) den Vermerk gesamtschweizerisch anerkannter Fachmittelschulausweis,
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
 e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
-f) das Thema und die Bewertung der selbstständigen Arbeit,
+f)
+das Thema und die Bewertung der selbstständigen Arbeit,
 g) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde sowie
 h) den Ort und das Datum.
-B. Fachmaturität
+
+2.3.2. Fachmaturität
 Art. 17
 Abschluss mit Fachmaturität
 1
 Das Fachmaturitätszeugnis umfasst:
 a) den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
-b) ausgewiesene Praktika im gewählten Berufsfeld von mindestens 12 und
-höchstens 40 Wochen Dauer oder praktische individuelle Leistungen von
-mindestens 120 Lektionen Dauer (z.B. Sprach-, Informatik-, Gestaltungs-,
-Instrumental-, Gesangs- oder Theaterunterricht) oder eine ergänzende
-Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen
-und
+b) * die zusätzlichen Leistungen im gewählten Berufsfeld gemäss den Artikeln 17bis bis 17octies und
+c) * eine eigenständige Fachmaturitätsarbeit im gewählten Berufsfeld in
+Form einer spezifischen Arbeit aus dem Bereich der zusätzlichen Leistungen, die schriftlich oder praktisch vorzulegen und schriftlich oder
+mündlich zu verteidigen ist.
+
 6
 
 414.22
-c) eine Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumsberichts mit Evaluation oder in Form einer spezifischen Arbeit aus
-dem Bereich der praktischen Leistungen, die schriftlich oder praktisch
-vorzulegen und schriftlich oder mündlich zu verteidigen ist.
 2
-Als ausgewiesene Praktika bzw. praktische Leistungen zählen
-a) für das Berufsfeld Gesundheit: ein berufsspezifisches Praktikum,
-b) für das Berufsfeld Soziale Arbeit: eine qualifizierte Arbeitspraxis,
-c) für das Berufsfeld Pädagogik: eine ergänzte Allgemeinbildung,
-d) für das Berufsfeld Kommunikation und Information: ein Vorstudienpraktikum beziehungsweise fortgeschrittene Sprachkenntnisse,
-e) für das Berufsfeld Gestaltung und Kunst: eine gestalterische Arbeitspraxis,
-f) für das Berufsfeld Musik und Theater: Instrumental-, Gesangs- oder Theaterunterricht,
-g) für das Berufsfeld Angewandte Psychologie: eine qualifizierte Arbeitspraxis von mindestens einem Jahr Dauer.
+
+Die zusätzlichen Leistungen zum Fachmittelschulausweis gemäss Absatz 1
+sind nicht Teil der dreijährigen Ausbildung; für die Berufsfelder Musik,
+Theater und Kunst (Gestaltung und Bildende Kunst) ist bei Vorliegen einer
+ausserordentlichen künstlerischen Begabung eine abweichende Regelung
+zulässig. Zusatzleistungen müssen nachweisbar und nachvollziehbar sein,
+die Begleitung und Validierung dieser Leistungen obliegt den Fachmittelschulen in Zusammenarbeit mit den Fachhochschulen und den Praktikumsverantwortlichen. *
 3
-Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der
-Fachmittelschule in Zusammenarbeit mit den Betreuern des Praktikums oder
-der individuellen Leistungen bewertet.
+Die Ziele der zusätzlichen Leistungen gemäss Absatz 1 litera b, deren
+Dauer, Struktur und Organisation kann der Vorstand der EDK für jedes Berufsfeld in Richtlinien festlegen. *
 4
-Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet
+Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die zusätzlichen Leistungen sowie die Fachmaturitätsarbeit mindestens mit «genügend» bewertet
 werden.
+Art. 17bis * Zusätzliche Leistung im Berufsfeld Gesundheit
+1
+Die zusätzliche Leistung im Berufsfeld Gesundheit ist ein begleiteter,
+strukturierter und ausgewerteter Einsatz in einer Institution des Gesundheitswesens.
+Art. 17ter * Zusätzliche Leistung im Berufsfeld Soziale Arbeit
+1
+Die zusätzliche Leistung im Berufsfeld Soziale Arbeit ist ein begleiteter,
+strukturierter und ausgewerteter Einsatz in einer Institution im Sozialbereich.
+Art. 17quater *
+Zusätzliche Leistung im Berufsfeld Angewandte
+Psychologie
+1
+Die zusätzliche Leistung im Berufsfeld Angewandte Psychologie ist ein
+begleiteter, strukturierter und ausgewerteter Einsatz in einer von der entsprechenden Fachhochschule bezeichneten Institution.
+Art. 17quinquies *
+Zusätzliche Leistung im Berufsfeld Kommunikation
+und Information
+1
+Die zusätzliche Leistung im Berufsfeld Kommunikation und Information
+sind ein Vorstudienpraktikum beziehungsweise ein Fremdsprachenaufenthalt sowie dem Gemeinsamen europäischen Referenzrahmen für Sprachen
+(GER) entsprechend fortgeschrittene Kenntnisse in mindestens zwei Fremdsprachen.
+7
+
+414.22
+Art. 17sexies *
+Zusätzliche Leistung im Berufsfeld Musik und
+Theater
+1
+Die zusätzliche Leistung im Berufsfeld Musik und Theater umfasst Instrumental-, Gesangs- oder Theaterunterricht.
+Art. 17septies *
+Zusätzliche Leistung im Berufsfeld Gestaltung und
+Kunst
+1
+Die zusätzliche Leistung im Berufsfeld Gestaltung und Kunst ist das erfolgreiche Absolvieren des gestalterischen Vorkurses oder eines berufsspezifischen Praktikums.
+Art. 17octies *
+Zusätzliche Leistung im Berufsfeld Pädagogik
+1
+Die zusätzliche Leistung im Berufsfeld Pädagogik umfasst Unterricht in
+den Fächern Erstsprache, zweite Sprache, Mathematik, Naturwissenschaften
+sowie Geistes- und Sozialwissenschaften. Sie schliesst mit einer Prüfung ab,
+zu deren Zulassung das Verfassen und erfolgreiche Präsentieren einer Fachmaturitätsarbeit Voraussetzung ist.
 Art. 18
 Fachmaturitätszeugnis
+1
 Das Fachmaturitätszeugnis enthält
 a) die Bezeichnung der Schule und des Sitzkantons der Schule,
 b) die persönlichen Angaben der Absolventin oder des Absolventen,
 c) den Vermerk gesamtschweizerisch anerkanntes Fachmaturitätszeugnis,
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
 e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
-f) die Bestätigung von Thema und Bewertung der selbstständigen Arbeit,
-g) die Bestätigung und Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen,
+f)
+die Bestätigung von Thema und Bewertung der selbstständigen Arbeit,
+g) die Bestätigung und Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den
+Pädagogischen Hochschulen,
 h) das Thema und die Beurteilung der Fachmaturitätsarbeit,
-i) die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde sowie
-j) den Ort und das Datum.
-7
-2. A. – 1. 1. 2007 – 0
+i)
+die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde sowie
+j)
+den Ort und das Datum.
+
+8
 
 414.22
-III. Anerkennungsverfahren
+3. Anerkennungsverfahren
 Art. 19
 Anerkennungskommission
 1
 Die Begutachtung der Gesuche um Anerkennung und die periodische
 Überprüfung der Anerkennungsvoraussetzungen sind Aufgabe einer Anerkennungskommission.
 2
-Der Vorstand der EDK ernennt eine Anerkennungskommission mit
-höchstens sieben Mitgliedern und regelt deren Vorsitz. Die drei Sprachregionen der Schweiz müssen angemessen berücksichtigt sein.
+Der Vorstand der EDK ernennt eine Anerkennungskommission mit höchstens sieben Mitgliedern und regelt deren Vorsitz. Die drei Sprachregionen
+der Schweiz müssen angemessen berücksichtigt sein.
 3
 Das Generalsekretariat der EDK führt die Geschäftsstelle der Anerkennungskommission.
 Art. 20
 Anerkennungsgesuch
 1
-Das Anerkennungsgesuch wird von einem oder mehreren Kantonen an
-die EDK gerichtet. Dem Gesuch sind alle zur Überprüfung notwendigen
-Unterlagen beizulegen.
+Das Anerkennungsgesuch wird von einem oder mehreren Kantonen an die
+EDK gerichtet. Dem Gesuch sind alle zur Überprüfung notwendigen Unterlagen beizulegen.
 2
-Im Rahmen der Gesuchsprüfung kann die Anerkennungskommission
-dem Unterricht und den Prüfungen beiwohnen und/oder ergänzende Unterlagen anfordern.
+Im Rahmen der Gesuchsprüfung kann die Anerkennungskommission dem
+Unterricht und den Prüfungen beiwohnen und/oder ergänzende Unterlagen
+anfordern.
 Art. 21
 Entscheid
 1
@@ -286,56 +353,225 @@ Der Vorstand der EDK entscheidet auf Antrag der Anerkennungskommission über die
 Wird ein Gesuch abgelehnt, ist der Entscheid zu begründen. Ausserdem
 sind jene Massnahmen festzuhalten, die zu einer späteren Anerkennung führen könnten.
 3
-Erfüllt ein Fachmittelschulabschluss oder ein Fachmaturitätsabschluss
-die Anerkennungsvoraussetzungen nicht mehr, stellt der Vorstand der EDK
-dem betreffenden Kanton eine angemessene Frist zur Behebung der Mängel.
+Erfüllt ein Fachmittelschulabschluss oder ein Fachmaturitätsabschluss die
+Anerkennungsvoraussetzungen nicht mehr, stellt der Vorstand der EDK dem
+betreffenden Kanton eine angemessene Frist zur Behebung der Mängel.
 Gleichzeitig wird die Trägerschaft der Schule orientiert.
 Art. 22
 Entzug der Anerkennung
+1
 Werden allfällige Mängel innert der gesetzten Frist nicht behoben, kann
 der Vorstand der EDK die Anerkennung entziehen. Der Entscheid ist zu begründen.
-8
+
+9
 
 414.22
 Art. 23
 Schulversuche
+1
 Die Anerkennungskommission kann Abweichungen von den Bestimmungen des vorliegenden Reglements gestatten, um den Schulen zeitlich befristete Schulversuche zu ermöglichen.
 Art. 24
 Verzeichnis
+1
 Die EDK führt ein Verzeichnis der anerkannten Fachmittelschulausweise
 und Fachmaturitätszeugnisse.
 
-IV. Schlussbestimmungen
-
+4. Schlussbestimmungen
 Art. 25
 Rechtsmittel
+1
 Gegen Entscheide der Anerkennungsbehörde stehen als Rechtsmittel die
 staatsrechtliche Klage und die staatsrechtliche Beschwerde an das Bundesgericht zur Verfügung (Art. 10 der Diplomvereinbarung).
 Art. 26
 Aufhebung bisherigen Rechts
+1
 Die Richtlinien für die Anerkennung der Diplome von Diplommittelschulen vom 11. Juni 1987 werden aufgehoben.
 Art. 27
 Übergangsbestimmungen
 1
-Die gestützt auf die Richtlinien für die Anerkennung der Diplome von
-Diplommittelschulen vom 11. Juni 1987 erfolgten Anerkennungen bleiben
+Die gestützt auf die Richtlinien für die Anerkennung der Diplome von Diplommittelschulen vom 11. Juni 1987 erfolgten Anerkennungen bleiben
 nach dem In-Kraft-Treten des vorliegenden Anerkennungsreglements noch
 drei Jahre gültig.
 2
 Spätestens drei Jahre nach In-Kraft-Treten gemäss Art. 28 haben die gemäss Abs.1 anerkannten Diplommittelschulen gestützt auf das vorliegende
 Anerkennungsreglement ein Gesuch um Anerkennung als Fachmittelschule
 einzureichen.
-9
-2. A. – 1. 1. 2007 – 0
-
-414.22
 3
-Schülerinnen und Schüler, die ihre Ausbildung gestützt auf die Richtlinien für die Anerkennung der Diplome von Diplommittelschulen vom
-11. Juni 1987 beginnen, können nach der Anerkennung der Schule als Fachmittelschule die Ausbildung gestützt auf das vorliegende Reglement beenden.
-Die Schule regelt den Übergang in die Fachmittelschule.
-
+Schülerinnen und Schüler, die ihre Ausbildung gestützt auf die Richtlinien
+für die Anerkennung der Diplome von Diplommittelschulen vom
+11. Juni 1987 beginnen, können nach der Anerkennung der Schule als Fachmittelschule die Ausbildung gestützt auf das vorliegende Reglement beenden. Die Schule regelt den Übergang in die Fachmittelschule.
 Art. 28
 Inkrafttreten
+1
 Dieses Reglement tritt am 1. August 2004 in Kraft.
-
 10
+
+414.22
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.06.2003
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+
+Inkrafttreten
+01.08.2004
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+
+Element
+Erlass
+Art. 2 Abs. 3
+Art. 4 Abs. 1
+Art. 17 Abs. 1, b)
+Art. 17 Abs. 1, c)
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17bis
+Art. 17ter
+Art. 17quater
+Art. 17quinquies
+Art. 17sexies
+Art. 17septies
+Art. 17octies
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 28, 293
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+
+11
+
+414.22
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+Art. 2 Abs. 3
+Art. 4 Abs. 1
+Art. 17 Abs. 1, b)
+Art. 17 Abs. 1, c)
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17bis
+Art. 17ter
+Art. 17quater
+Art. 17quinquies
+Art. 17sexies
+Art. 17septies
+Art. 17octies
+
+12
+
+Beschluss
+12.06.2003
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+26.10.2007
+
+Inkrafttreten
+01.08.2004
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+27.10.2007
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 28, 293
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
+GS 30, 515
