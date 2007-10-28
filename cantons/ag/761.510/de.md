@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "761.510"
 title: "Kantonaler Nutzungsplan mit Dekret über den Schutz des Rheins und seines Ufers"
 lang: "de"
-version: "2004-08-30"
-source: "https://www.lexfind.ch/tolv/2164/de"
+version: "2007-10-29"
+source: "https://www.lexfind.ch/tolv/2166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/770"
 format: "pdf"
 ---
@@ -63,12 +63,10 @@ der Sperrzone sind unter Vorbehalt weiterer Beschränkungen durch die
 Gemeinden (§ 15 Baugesetz) die in den Ufergemeinden aufliegenden,
 genehmigten Pläne massgebend.
 3
-Die Sperrzone und die Wasserzone werden gemäss den Änderungsplänen vom 2. Juli 1996, vom 2. Mai 2000 (Gemeinden Mellikon, FullReuenthal, Etzgen, Sulz, Wallbach) und vom 15. Juni 2004 (Gemeinde
-Rheinfelden) angepasst. Im Übrigen bleiben die Schutzpläne vom
-16. April 1948 beziehungsweise 1. Februar 1958 (Gemeinde Kaiseraugst)
-beziehungsweise 12. Februar 1960 (Gemeinden Rheinfelden, Möhlin,
-Wallbach und Mumpf) gültig, die Schutzzone ausgenommen. Die Pläne
-sind Bestandteile dieses Dekrets 3). 4)
+Die Sperrzone und die Wasserzone werden gemäss den Änderungsplänen vom 2. Juli 1996, vom 2. Mai 2000 (Gemeinden Mellikon, FullReuenthal, Etzgen, Sulz, Wallbach), vom 15. Juni 2004 (Gemeinde
+Rheinfelden) und vom 28. August 2007 (Gemeinde Etzgen und Schwaderloch) angepasst. Im Übrigen bleiben die Schutzpläne vom 16. April
+1948 beziehungsweise 1. Februar 1958 (Gemeinde Kaiseraugst) beziehungsweise 12. Februar 1960 (Gemeinden Rheinfelden, Möhlin, Wallbach und Mumpf) gültig, die Schutzzone ausgenommen. Die Pläne sind
+Bestandteile dieses Dekrets 3). 4)
 4
 Für die Abgrenzung der Renaturierungszone gelten die Änderungspläne
 vom 2. Mai 2000 (Gemeinden Etzgen, Full-Reuenthal, Mellikon, Sulz). 5)
@@ -84,7 +82,6 @@ Art sowie Abgrabungen, Aufschüttungen, Ablagerungen und andere Veränderungen g
 2
 Massnahmen im Bereich der bestehenden Wasserkraftwerke und
 gewerblichen Schifftransportanlegestellen bleiben vorbehalten.
-
 1) Fassung gemäss Dekret vom 2. Juli 1996, in Kraft seit 30. November 1996
 
 (AGS 1996 S. 162).
@@ -94,10 +91,10 @@ gewerblichen Schifftransportanlegestellen bleiben vorbehalten.
 3) Die Veröffentlichung erfolgt durch Verweisung gemäss § 9 lit. c des Publika-
 
 tionsgesetzes (SAR 150.500). Die Schutzpläne können eingesehen werden bei
-den betroffenen Gemeinden, beim Baudepartement (Heute: Departement Bau,
-Verkehr und Umwelt) und bei der Staatskanzlei.
-4) Fassung gemäss Dekret vom 15. Juni 2004, in Kraft seit 30. August 2004 (AGS
-2004 S. 88).
+den betroffenen Gemeinden, beim Departement Bau, Verkehr und Umwelt und
+bei der Staatskanzlei.
+4) Fassung gemäss Dekret vom 28. August 2007, in Kraft seit 29. Oktober 2007
+(AGS 2007 S. 220).
 5) Eingefügt durch Dekret vom 2. Mai 2000, in Kraft seit 27. Juni 2000 (AGS
 2000 S. 79).
 6) Fassung gemäss Dekret vom 2. Juli 1996, in Kraft seit 30. November 1996
