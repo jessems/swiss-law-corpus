@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.130"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2007-08-27"
-source: "https://www.lexfind.ch/tolv/2003/de"
+version: "2007-10-29"
+source: "https://www.lexfind.ch/tolv/2004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/733"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ AGS 2003 S. 2, 9, 133, 135, 143, 246, 363
 AGS 2004 S. 41, 84, 87, 292
 AGS 2005 S. 15, 36, 119, 130, 306, 475, 610, 664, 686, 687
 AGS 2006 S. 17, 20, 39, 43, 45, 64, 191, 375
-AGS 2007 S. 15, 112,
+AGS 2007 S. 15, 112, 218, 224,
 
 1) AGS Bd. 14 S. 469 (SAR 713.150)
 2) Heute: Departement Bau, Verkehr und Umwelt
