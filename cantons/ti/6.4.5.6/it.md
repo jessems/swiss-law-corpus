@@ -1,0 +1,42 @@
+---
+jurisdiction: "TI"
+number: "6.4.5.6"
+title: "Decreto legislativo concernente la Pianificazione dell’assistenza e cura a domicilio 2006-2009"
+lang: "it"
+version: "2007-10-30"
+source: "https://www.lexfind.ch/tolv/127119/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22713"
+format: "pdf"
+---
+
+6.4.5.6
+Decreto legislativo
+concernente la Pianificazione dell’assistenza
+e cura a domicilio 2006-2009
+(del 22 ottobre 2007)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE TICINO
+-
+
+-
+
+visto il rapporto 19 settembre 2006 del Consiglio di Stato, Dipartimento della sanità e della socialità;
+richiamato l’art. 7 della legge sull’assistenza e cura a domicilio del 16 dicembre 1997, nella versione
+giusta la modiﬁca adottata con la legge sulle competenze pianiﬁcatorie del Gran Consiglio del 7
+novembre 2006;
+visto il rapporto 28 giugno 2007 della Commissione speciale sanitaria;
+d e c r e t a :
+
+Art. 1
+La pianiﬁcazione dell’assistenza e cura a domicilio 2006-2009 è approvata nel senso dei
+considerandi e delle conclusioni del rapporto commissionale e della discussione parlamentare.
+Art. 2
+Il presente decreto legislativo è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
+ed entra immediatamente in vigore.1)
+
+Pubblicato nel BU 2007, 655.
+
+Note:
+1)
+
+Entrata in vigore: 30 ottobre 2007 - BU 2007, 655.
