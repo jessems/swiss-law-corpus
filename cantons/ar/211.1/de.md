@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/187162/de"
+version: "2007-10-30"
+source: "https://www.lexfind.ch/tolv/186919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
 
-945
+1009
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,26 +17,28 @@ Ausserrhodische Gesetzessammlung
 
 Ausserrhodische Gesetzessammlung
 
-Gesetz über die Einführung
+Gesetz
+über die Einführung
 des Schweizerischen Zivilgesetzbuches1)
-(EG zum ZGB)
-Änderung vom 26. Juni 20062)
+Änderung vom 20. August 20072)
 Der Kantonsrat von Appenzell Ausserrhoden
 beschliesst:
+
 I.
 Das Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
-Zivilgesetzbuches wird wie folgt geändert:
+Zivilgesetzbuches (EG zum ZGB) wird wie folgt geändert:
 
-Art. 227
-(Abs. 1, 3 und 4 unverändert)
-Abs. 2, aufgehoben.
+Abs. 3
+Dem Gemeinderat kommen folgende, im Zivilgesetzbuch und im Partnerschaftsgesetz (PartG; SR 211.231) enthaltene Obliegenheiten zu:
+(Ziff. 1–3 unverändert)
+3.bis Art. 9 Abs. 2 PartG (Ungültigkeit einer eingetragenen Partnerschaft)
+(Ziff. 4–26 unverändert)
 
 II.
-Diese Änderung tritt am 1. Januar 2007 in Kraft.
+Die Änderung tritt am 30. Oktober 2007 in Kraft.
 
 1)
 2)
 
 SR 210
-Änderung aufgrund von Art. 31 lit. g des Gesetzes über das kantonale Strafrecht
-(bGS 311)
+Vgl. lf. Nr. 1006 und Abl. 2007, S. 837 ff.
