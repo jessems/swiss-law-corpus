@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071001-it-pdf-a.pdf"
+version: "2007-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° ottobre 2007)
+del 16 maggio 2007 (Stato 31 ottobre 2007)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,7 +261,8 @@ a motivo dell’adesione della Bulgaria e della Romania
 
 4
 
-Aggiornato giusta il n. I dell'O del DFE del 5 set. 2007 (RU 2007 4385).
+Aggiornato dai n. I delle O del DFE del 5 set. 2007 (RU 2007 4385) e del 29 ott. 2007
+(RU 2007 5053).
 
 916.443.106
 
@@ -286,6 +287,10 @@ uova esenti da organismi patogeni specifici, definisce le
 condizioni di certificazione veterinaria applicabili e modifica le
 decisioni 93/342/CEE, 2000/585/CE e 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 5. embrioni di bovini
 
@@ -331,21 +336,21 @@ numero di regolamenti e decisioni in materia di libera
 circolazione delle merci, libera circolazione delle persone,
 politica di concorrenza, agricoltura (normativa veterinaria e
 fitosanitaria), pesca, politica dei trasporti, fiscalità, statistiche,
-politica sociale e occupazione, ambiente, unione doganale e
-relazioni esterne, a motivo dell’adesione della Bulgaria e della
-Romania
-(GU L 362 del 20.12.2006, pag. 1)
 
 5
 
 916.443.106
 
-Agricoltura
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
+politica sociale e occupazione, ambiente, unione doganale e
+relazioni esterne, a motivo dell’adesione della Bulgaria e della
+Romania
+(GU L 362 del 20.12.2006, pag. 1)
 7. sperma di animali
 domestici della specie suina
 
@@ -409,10 +414,6 @@ numero di regolamenti e decisioni in materia di libera
 circolazione delle merci, libera circolazione delle persone,
 politica di concorrenza, agricoltura (normativa veterinaria e
 fitosanitaria), pesca, politica dei trasporti, fiscalità, statistiche,
-politica sociale e occupazione, ambiente, unione doganale e
-relazioni esterne, a motivo dell’adesione della Bulgaria e della
-Romania
-(GU L 362 del 20.12.2006, pag. 1)
 
 6
 
@@ -424,6 +425,10 @@ Categoria
 
 Testo normativo comunitario
 
+politica sociale e occupazione, ambiente, unione doganale e
+relazioni esterne, a motivo dell’adesione della Bulgaria e della
+Romania
+(GU L 362 del 20.12.2006, pag. 1)
 11. prodotti destinati al
 consumo umano
 
@@ -433,7 +438,7 @@ quali gli Stati membri autorizzano l’importazione di
 determinati prodotti destinati al consumo umano disciplinati
 dalla direttiva 92/118/CEE del Consiglio
 (GU L 305 del 22.11.2003 pag. 17)
-modificata in ultimo dalla Decisione 2006/696/CE della
+modificata da ultimo dalla decisione 2006/696/CE della
 Commissione, del 28 agosto 2006, che istituisce un elenco di
 paesi terzi da cui sono consentiti le importazioni e il transito
 nella Comunità di pollame, uova da cova, pulcini di un giorno,
@@ -443,6 +448,10 @@ definisce le condizioni di certificazione veterinaria applicabili e
 modifica le decisioni 93/342/CEE, 2000/585/CE e
 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 12. sottoprodotti di origine
 animale non destinati al
@@ -453,6 +462,10 @@ Consiglio del 3 ottobre 2002 recante norme sanitarie relative ai
 sottoprodotti di origine animale non destinati al consumo
 umano
 (GU L 273 del 10.10.2002 pag. 1)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 13. stallatico
 
@@ -473,6 +486,16 @@ del Consiglio relative all’importazione di gelatina fotografica
 da alcuni paesi terzi
 (GU L 151 del 30.4.2004 pag. 63)
 
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 15. latte
 
 Decisione 2004/438/CE della Commissione, del
@@ -481,12 +504,6 @@ sanitaria e la certificazione veterinaria per l’introduzione nella
 Comunità, a fini di consumo umano, di latte trattato
 termicamente, prodotti a base di latte e latte crudo
 (GU L 154 del 30.4.2004 pag. 70)
-
-7
-
-916.443.106
-
-Agricoltura
 
 2. Aziende di Paesi terzi autorizzate
 Categoria
@@ -536,6 +553,16 @@ e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
 
+8
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 3. molluschi bivalvi,
 echinodermi, tunicati,
 gasteropodi marini
@@ -547,16 +574,6 @@ territori da cui sono autorizzate le importazioni di molluschi
 bivalvi, echinodermi, tunicati, gasteropodi marini e prodotti
 della pesca
 (GU L 320 del 18.11.2006, pag. 53)
-
-8
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
 
 4. gelatine
 
@@ -608,23 +625,24 @@ fresche di pollame
 (GU L 2 del 4.1.1997, pag. 6)
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
-concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
-pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
-e occupazione, ambiente, unione doganale e relazioni esterne,
-a motivo dell’adesione della Bulgaria e della Romania
-(GU L 362 del 20.12.2006, pag. 1)
+numero di regolamenti e decisioni in materia di libera circola-
 
 9
 
 916.443.106
 
-Agricoltura
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
+zione delle merci, libera circolazione delle persone, politica di
+concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
+pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
+e occupazione, ambiente, unione doganale e relazioni esterne,
+a motivo dell’adesione della Bulgaria e della Romania
+(GU L 362 del 20.12.2006, pag. 1)
 8. carni di coniglio e di
 selvaggina d’allevamento
 
@@ -958,6 +976,10 @@ uova esenti da organismi patogeni specifici, definisce le
 condizioni di certificazione veterinaria applicabili e modifica le
 decisioni 93/342/CEE, 2000/585/CE e 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 9. ratiti e loro uova da cova
 
@@ -1172,6 +1194,10 @@ uova esenti da organismi patogeni specifici, definisce le
 condizioni di certificazione veterinaria applicabili e modifica le
 decisioni 93/342/CEE, 2000/585/CE e 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 22. carni di selvaggina,
 carni di selvaggina da
@@ -1202,12 +1228,14 @@ sanitaria nonché i modelli dei certificati per le importazioni da
 paesi terzi di prodotti a base di carne e abroga le decisioni
 97/41/CE, 97/221/CE e 97/222/CE
 (GU L 151 del 14.6.2005, pag. 3)
-modificato in ultimo dal Regolamento (CE) n. 1792/2006
+modificato da ultimo dal regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
-concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
-pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
-e occupazione, ambiente, unione doganale e relazioni esterne,
+numero di regolamenti e decisioni in materia di libera
+circolazione delle merci, libera circolazione delle persone,
+politica di concorrenza, agricoltura (normativa veterinaria e
+fitosanitaria), pesca, politica dei trasporti, fiscalità, statistiche,
+politica sociale e occupazione, ambiente, unione doganale e
+relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
 
@@ -1221,6 +1249,10 @@ Categoria
 
 Testo normativo comunitario
 
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 24. carni macinate
 e preparazioni di carni
 
@@ -1237,6 +1269,10 @@ sanitaria e la certificazione veterinaria relative alle preparazioni
 di carni in transito o temporaneamente immagazzinate nella
 Comunità
 (GU L 154 del 30.4.2004, pag. 64)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 25. latte
 
@@ -1298,6 +1334,10 @@ di categoria 3 destinati ad usi tecnici per la fabbricazione
 di dispositivi medici, prodotti per la diagnosi in vitro e reagenti
 di laboratorio
 (GU L 379 del 28.12.2006, pag. 98)
+Decisione della Commissione del 26 ottobre 2007 recante
+misure di protezione relative all’influenza aviaria ad alta
+patogenicità in Canada
+(GU L 283 del 27.10.2007, pag. 72)
 
 28. gelatina fotografica
 
