@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Ausführungsbestimmungen vom 7. Juni 1999 zur Eisenbahn-Netzzugangsverordnung (AB-NZV)"
 short: "AB-NZV"
 lang: "de"
-version: "2006-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20061210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20061210-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Eisenbahn-Netzzugangsverordung
 742.122.4
 
 (AB-NZV)
-vom 7. Juni 1999 (Stand am 5. Dezember 2006)
+vom 7. Juni 1999 (Stand am 1. November 2007)
 
 Das Bundesamt für Verkehr (Bundesamt),
 gestützt auf die Artikel 10 und 19 der Eisenbahn-Netzzugangsverordnung
@@ -54,7 +54,8 @@ berechnet wie folgt:
 2. Fr. 3.00 in den übrigen Knotenbahnhöfen;
 
 e.3 dem Anteil für den leistungsabhängigen Unterhalt der elektrischen Anlagen,
-der 13 Rp./Zkm beträgt und für Züge mit thermischer Traktion entfällt.4
+der 13 Rp./Zkm beträgt und für Züge mit thermischer Traktion entfällt;
+
 AS 2000 1037
 1
 SR 742.122
@@ -62,15 +63,17 @@ SR 742.122
 Fassung gemäss Ziff. I der V des BAV vom 14. Nov. 2006 (AS 2006 4801).
 3
 Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2006 (AS 2006 4801).
-4
-Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
-Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
 
 1
 
 742.122.4
+f.4
 
 Eisenbahnen
+
+dem Anteil für den leistungsabhängigen Unterhalt der Anlagen für Betrieb,
+Unterhalt, Alarm und Rettung in Eisenbahntunnels von mindestens
+30 Kilometer Länge; der Ansatz beträgt Fr. 2.00/Zkm. 5
 
 2 Das Bundesamt bewilligt den Gleichstrombahnen einen abweichenden Energie-
 
@@ -85,7 +88,7 @@ in gleicher Zusammensetzung zu gleichen Fahrzeiten wiederholt geführt werden,
 können Referenzmessungen im Normalbetrieb durchgeführt werden. Unterbleibt
 eine Messung, so legt die Infrastrukturbetreiberin die Verbrauchssätze je Zugskategorie bezogen auf die Btkm fest. Sie kann einen einheitlichen Satz je Zugskategorie
 und Netzbenutzerin festlegen, der die Verteilung auf die Hoch- und Niedertarifzeiten
-berücksichtigt.5
+berücksichtigt.6
 
 Art. 2
 
@@ -126,6 +129,23 @@ bis 04.00 Uhr. In den Grenzrangierbahnhöfen wird die Zusatzleistung Rangieren i
 3 Als übliche Betriebszeit einer Strecke gilt die Zeitspanne zwischen dem ersten und
 
 dem letzten in der offiziellen Fahrplanpublikation verzeichneten Reisezug. Von
+4
+5
+6
+
+2
+
+Eingefügt durch Ziff. I der V des BAV vom 24. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4655).
+Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
+Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
+Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
+Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
+
+Ausführungsbestimmungen zur Netzzugangsverordnung
+
+742.122.4
+
 Montag bis Freitag sind die für den Güterverkehr geeigneten Strecken in der Regel
 ab 4.00 Uhr zu öffnen. Auf den Strecken nach Anhang 3 herrscht grundsätzlich ein
 24-Stunden-Betrieb.
@@ -134,17 +154,6 @@ Art. 4
 Publikation
 
 1 Die nach Artikel 10 Absatz 1 Buchstabe d NZV vorgeschriebenen Publikationen:
-
-5
-
-2
-
-Fassung gemäss Ziff. I der V des BAV vom 9. Okt. 2001, unter dem Vorbehalt gemäss
-Art. 4a in Kraft seit 1. Jan. 2002 (AS 2002 196).
-
-Ausführungsbestimmungen zur Netzzugangsverordnung
-
-742.122.4
 
 a.
 
@@ -164,12 +173,18 @@ auf seiner Homepage aufführt.
 3 Für die von den Infrastrukturbetreiberinnen festzulegenden Preise sind die Berech-
 
 nungsgrundlagen bekannt zu geben.
-Art. 4a6
+Art. 4a7
 
 Übergangsbestimmungen zur Änderung vom 9. Oktober 2001
 
 Die Änderungen vom 9. Oktober 2001 gelten ab 1. Januar 2002, für nach Artikel 6
-der Abgeltungsverordnung vom 18. Dezember 19957 bestellte Leistungen des Personenverkehrs ab 1. Januar 2003.
+der Abgeltungsverordnung vom 18. Dezember 19958 bestellte Leistungen des Personenverkehrs ab 1. Januar 2003.
+Art. 4b9
+
+Übergangsbestimmung zur Änderung vom 3. September 2007
+
+Bis zum 8. Dezember 2007 beträgt der Ansatz nach Artikel 1 Absatz 1 Buchstabe f
+Fr. 1.31/Zkm.
 Art. 5
 
 Inkrafttreten
@@ -177,12 +192,15 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 1999 in
 Kraft.
 
-6
 7
+8
+9
 
 Eingefügt durch. Ziff. I der V des BAV vom 9. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 196).
 SR 742.101.1
+Eingefügt durch Ziff. I der V des BAV vom 24. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4655).
 
 3
 
@@ -190,7 +208,7 @@ SR 742.101.1
 
 Eisenbahnen
 
-Anhang 18
+Anhang 110
 (Art. 2 Abs. 3)
 Als grosse Knoten im Sinne von Artikel 2 Absatz 2 gelten:
 Normalspur:
@@ -257,7 +275,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
-8
+10
 
 4
 
@@ -299,7 +317,7 @@ Fassung gemäss Ziff. I der V des BAV vom 19. Aug. 2005, in Kraft seit 11. Dez. 
 Ausführungsbestimmungen zur Netzzugangsverordnung
 
 742.122.4
-Anhang 29
+Anhang 211
 (Art. 3 Abs. 1)
 
 Als Rangierbahnhöfe gelten:
@@ -312,7 +330,7 @@ RB Limmattal (einschliesslich Rangieranlage Zürich Mülligen)
 Olten RB (einschliesslich Rangieranlage Däniken)
 Rotkreuz
 
-9
+11
 
 Fassung gemäss Ziff. I der V des BAV vom 19. Aug. 2005, in Kraft seit 11. Dez. 2005
 (AS 2005 4521)
@@ -323,7 +341,7 @@ Fassung gemäss Ziff. I der V des BAV vom 19. Aug. 2005, in Kraft seit 11. Dez. 
 
 Eisenbahnen
 
-Anhang 310
+Anhang 312
 (Art. 3 Abs. 3)
 Ein 24-Stunden-Betrieb gilt für die Strecken:
 La Plaine (Grenze) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
@@ -334,7 +352,7 @@ Basel (Grenze) – Olten – Bern – Thun – Brig
 Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (Grenze)
 Giubiasco – Pino (Grenze)
 
-10
+12
 
 6
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Dispositions d'exécution du 7 juin 1999 de l'ordonnance sur l'accès au réseau ferroviaire (DE-OARF)"
 short: "DE-OARF"
 lang: "fr"
-version: "2006-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20061210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20061210-fr-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20071101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’ordonnance sur l’accès au réseau ferroviaire
 742.122.4
 
 (DE-OARF)
-du 7 juin 1999 (Etat le 5 décembre 2006)
+du 7 juin 1999 (Etat le 1er novembre 2007)
 
 L’Office fédéral des transports (office fédéral),
 vu les art. 10 et 19 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau
@@ -55,7 +55,8 @@ jonction, calculée de la manière suivante:
 1. 5 fr. dans les grandes gares de jonction,
 2. 3 fr. dans les autres gares de jonction;
 
-e.3 la part de l’entretien des installations électriques, proportionnel aux prestations, qui est de 13 ct./km et qui est supprimée pour les trains à traction thermique.4
+e.3 la part de l’entretien des installations électriques, proportionnel aux prestations, qui est de 13 ct./km et qui est supprimée pour les trains à traction thermique;
+
 RO 2000 1037
 1
 RS 742.122
@@ -63,13 +64,14 @@ RS 742.122
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 14 nov. 2006 (RO 2006 4801).
 3
 Introduite par le ch. I de l’O de l’OFT du 14 nov. 2006 (RO 2006 4801).
-4
-Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
-1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
 
 742.122.4
+f.4
 
 Chemins de fer
+
+la part de l’entretien proportionnel aux prestations des installations pour
+l’exploitation, l’entretien, l’alarme et le sauvetage dans les tunnels ferroviaires d’au moins 30 kilomètres de long. Le taux est de 2 fr. par train/km.5
 
 2 L’office fédéral approuve un autre prix de l’énergie pour les chemins de fer à cou-
 
@@ -82,7 +84,7 @@ leur répartition entre les heures à haut et bas tarif est exacte. S’agissant
 circulent plusieurs fois dans la même composition et avec les mêmes temps de parcours, il suffit de procéder aux mesurages de référence durant le service normal.
 Faute de mesurages, le gestionnaire de l’infrastructure fixe le taux de consommation
 par catégorie de train en fonction des tbkm. Il peut fixer un taux unitaire par catégorie de train et par utilisateur du réseau qui prenne en compte la répartition du trafic
-entre les tarifs diurne et nocturne.5
+entre les tarifs diurne et nocturne.6
 Art. 2
 
 Gares de jonction
@@ -121,25 +123,31 @@ prestations supplémentaires sont mentionnées à l’annexe 2.
 2 Dans les gares de triage, les prestations complémentaires de triage ont lieu de 12 h
 
 à 4 h; dans les gares-frontière de triage, ces prestations s’effectuent 24 heures sur 24.
+
+4
+5
+6
+
+2
+
+Introduite par le ch. I de l'O de l'OFT du 24 sept. 2007, en vigueur depuis le 1er nov. 2007
+(RO 2007 4655).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
+1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
+
+Accès au réseau ferroviaire - Dispositions d'exécution de l'O
+
+742.122.4
+
 3 Les heures d’exploitation usuelles d’un tronçon sont comprises entre le premier et
 
 le dernier train voyageurs enregistré dans l’horaire officiel. Du lundi au vendredi, les
 tronçons convenant au trafic marchandises doivent, en règle générale, être ouverts
 dès 4 heures. Le service est assuré 24 heures sur 24 sur les tronçons figurant à
 l’annexe 3.
-
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le
-1er janv. 2002, sous réserve prévue à l’art. 4a (RO 2002 196).
-
-Accès au réseau ferroviaire - Dispositions d'exécution de l'O
-
 Art. 4
-
-742.122.4
 
 Publication
 
@@ -163,15 +171,22 @@ comme liens sur son propre site.
 3 Les bases de calcul des prix à fixer par les gestionnaires d’infrastructure doivent
 
 être communiquées.
-Art. 4a6
+Art. 4a7
 
 Dispositions transitoires concernant la modification
 du 9 octobre 2001
 
 La modification du 9 octobre 2001 est applicable à compter du 1er janvier 2002;
 pour les prestations du trafic voyageurs commandées selon l’art. 6 de l’ordonnance
-du 18 décembre 1995 sur les indemnités7, elle est valable à partir du 1er janvier
+du 18 décembre 1995 sur les indemnités8, elle est valable à partir du 1er janvier
 2003.
+Art. 4b9
+
+Disposition transitoire relative à la modification du 3 septembre
+2007
+
+Jusqu’au 8 décembre 2007, le taux mentionné à l’art. 1, al. 1, let. f est de 1,31 fr. par
+train/km.
 Art. 5
 
 Entrée en vigueur
@@ -179,12 +194,15 @@ Entrée en vigueur
 Les présentes dispositions d’exécution entrent en vigueur avec effet rétroactif au
 1er janvier 1999.
 
-6
 7
+8
+9
 
 Introduit par le ch. I de l’O de l’OFT du 9 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2002 196).
 RS 742.101.1
+Introduit par le ch. I de l'O de l'OFT du 24 sept. 2007, en vigueur depuis le 1er nov. 2007
+(RO 2007 4655).
 
 3
 
@@ -192,7 +210,7 @@ RS 742.101.1
 
 Chemins de fer
 
-Annexe 18
+Annexe 110
 (art. 2, al. 3)
 Sont réputées grandes gares de jonction au sens de l’art. 2, al. 2:
 Voie normale:
@@ -259,7 +277,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
-8
+10
 
 4
 
@@ -301,7 +319,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 août 2005, en vigueur 
 Accès au réseau ferroviaire - Dispositions d'exécution de l'O
 
 742.122.4
-Annexe 29
+Annexe 211
 (art. 3, al. 1)
 
 Sont réputées gares de triage:
@@ -314,7 +332,7 @@ RB Limmattal (y compris l’installation de triage de Zürich Mülligen)
 Olten RB (y compris l’installation de triage de Däniken)
 Rotkreuz
 
-9
+11
 
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 août 2005, en vigueur depuis le
 11 déc. 2005 (RO 2005 4521).
@@ -325,7 +343,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 août 2005, en vigueur 
 
 Chemins de fer
 
-Annexe 310
+Annexe 312
 (art. 3, al. 3)
 Les tronçons suivants sont exploités 24 heures sur 24:
 La Plaine (frontière) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen – Heitersberg –
@@ -336,7 +354,7 @@ Basel (frontière) – Olten – Bern – Thun – Brig
 Basel (frontière) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (frontière)
 Giubiasco – Pino (frontière)
 
-10
+12
 
 6
 
