@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071001-fr-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er octobre 2007)
+du 7 décembre 1998 (Etat le 1er novembre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -776,7 +776,7 @@ du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889)
 le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le
 ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O du DFE du
-20 sept. 2007 (RO 2007 4521) et de l'OFAG du 21 sept. 2007 (RO 2007 4537).
+20 sept. 2007 (RO 2007 4521) et de l’OFAG du 23 oct. 2007 (RO 2007 5047).
 
 13
 
@@ -1909,6 +1909,13 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 0505.9011
 0511.9919
 0713.1011
@@ -1960,23 +1967,19 @@ du tarif
 1107.1013
 1107.2013
 
-Droit de
-douane
-[1]
-
 12.00
 11.00
-0.00 *
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
 5.00
 5.00
@@ -1990,15 +1993,15 @@ douane
 0.95
 0.00
 45.90
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.25
 0.95
 28.35
-0.00 *
-2.00 *
-0.00 *
+0.00
+2.00
+0.00
 38.00
 38.00
 4.85
@@ -2011,12 +2014,9 @@ douane
 10.35
 32.75
 10.35
-0.00 *
+0.00
 0.00
 2.00
-
-Numéro
-du tarif
 
 0508.0091
 0708.9010
@@ -2074,53 +2074,53 @@ douane
 [1]
 
 11.00
-0.00 *
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 4.00
 10.00
-0.00 *
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
 0.00
 43.00
-0.00 *
+0.00
 0.95
 3.35
 0.00
 0.95
 12.00
-0.00 *
-0.00 *
-0.00 *
-2.00 *
-2.00 *
-3.00 *
-1.00 *
-2.00 *
+0.00
+0.00
+0.00
+2.00
+2.00
+3.00
+1.00
+2.00
+4.00
+2.00
+8.00
 4.00 *
 2.00 *
-8.00 *
-2.00 *
-6.00
-7.00 *
+7.00
 90.80
 18.00
-0.00 *
+0.00
 0.00
 0.00
 
@@ -2183,39 +2183,39 @@ douane
 [1]
 
 0.00
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
+0.00
 8.00
 8.00
 10.00
 0.00
-0.00 *
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
 45.90
 0.85
-0.00 *
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 0.95
-1.00
+0.00 *
 0.35
-0.00 *
+0.00
+2.00
 2.00 *
-0.00 *
 4.85
 4.85
 10.35
@@ -2292,19 +2292,19 @@ douane
 [1]
 
 11.00
-0.00 *
-0.00 *
+0.00
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 10.00
@@ -2312,29 +2312,29 @@ douane
 40.00
 55.00
 51.50
-0.00 *
+0.00
 42.00
 0.00
-0.00 *
+0.00
 0.95
 3.35
 0.95
 9.00
-0.05
+0.00 *
 57.00
 0.95
-0.00 *
-2.00 *
-2.00 *
-2.00 *
-10.00 *
-4.00 *
-3.00 *
-13.00 *
+0.00
+2.00
+2.00
 5.00 *
-13.00 *
-1.00 *
-5.00 *
+10.00
+4.00
+3.00
+13.00
+5.00
+13.00
+1.00
+5.00
 71.70
 20.00
 12.00
@@ -2347,13 +2347,6 @@ douane
 916.01
 
 Agriculture
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -2536,6 +2529,12 @@ du tarif
 1702.6022
 1905.9021
 
+24
+
+Droit de
+douane
+[1]
+
 10.35
 10.35
 10.35
@@ -2573,7 +2572,7 @@ du tarif
 12.00
 20.00
 0.00
-9.00
+7.00 *
 0.00
 0.00
 0.00
@@ -2592,6 +2591,20 @@ du tarif
 0.00
 0.00
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 1108.1220
 1108.1420
@@ -2650,12 +2663,6 @@ du tarif
 1702.9011
 2102.1091
 
-24
-
-Droit de
-douane
-[1]
-
 0.00
 3.00
 5.00
@@ -2708,13 +2715,10 @@ douane
 0.00
 34.00
 34.00
-0.00 *
 0.00
 0.00
 0.00
-
-Numéro
-du tarif
+0.00
 
 1108.1310
 1108.1911
@@ -2773,10 +2777,6 @@ du tarif
 1703.9091
 2102.2011
 
-Droit de
-douane
-[1]
-
 6.35
 6.35
 10.35
@@ -2831,12 +2831,19 @@ douane
 17.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 
 916.01
 
 Importations agricoles
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2853,24 +2860,17 @@ du tarif
 3505.1010
 3823.1210
 
-Droit de
-douane
-[1]
-
 0.00
 0.00
 0.00
 0.00
 7.00
-0.00 *
+0.00
 13.00
 12.00
 0.00
 0.00
 11.00
-
-Numéro
-du tarif
 
 2103.3011
 2302.1010
@@ -2891,14 +2891,21 @@ douane
 14.00
 0.00
 0.00
-5.00 *
-1.00
 0.00 *
+1.00
+0.00
 2.00
 0.00
-167.00 *
+167.00
 18.00
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2921,16 +2928,13 @@ douane
 23.00
 0.00
 0.00
-2.00 *
-0.00 *
+2.00
+0.00
 0.00
 6.00
 0.00
-2.00 *
+2.00
 24.00
-
-Numéro
-du tarif
 
 2301.1019
 2302.4030
@@ -2943,19 +2947,15 @@ du tarif
 2309.9089
 3823.1110
 
-Droit de
-douane
-[1]
-
 24.00
-1.00 *
-0.00 *
+1.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 3.00
-2.00 *
-2.00 *
+2.00
+2.00
 11.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -5306,7 +5306,6 @@ Animaux de l’espèce porcine
 
 0103.1010
 9110
-9210
 
 100
 
@@ -5334,7 +5333,8 @@ al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l�
 2006 (RO 2006 2995), le ch. I de l’O de l’OFAG du 25 juillet 2006 (RO 2006 3311), le
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. I de l’O du DFE du 30 janv. 2007
 (RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O de
-l’OFAG du 14 juin 2007 (RO 2007 2949) et du 23 août 2007 (RO 2007 4131).
+l’OFAG du 14 juin 2007 (RO 2007 2949), du 23 août 2007 (RO 2007 4131) et le ch. I de
+l'O du DFE du 17 oct. 2007 (RO 2007 4971).
 
 916.01
 
@@ -5360,15 +5360,23 @@ Contingent tarifaire
 [1]
 
 04
+
+Le contingent tarifaire No 04 est subdivisé
+
+9210
+
 04.1
 04.2
 
-Le contingent tarifaire No 04 est subdivisé
 comme suit:
 Animaux de l’espèce ovine
-0104.1010
 Animaux de l’espèce caprine
+
+0104.1010
 .2010
+
+500
+100
 
 12
 
@@ -5376,8 +5384,6 @@ Semences de taureaux
 
 0511.1010
 
-500
-100
 (doses)
 800 000
 
@@ -6780,11 +6786,27 @@ Céréales panifiables
 70 000
 [2]
 
+27.1
+
+Augmentation temporaire du contingent
+tarifaire pour 2007
+Augmentation temporaire du contingent tarifaire
+pour 2008
+
+27.2
 28
 
 Céréales secondaire destinées à l’alimentation de
 l’homme
 
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Dépassement du contingent tarifaire possible
+
+56
+
+30 000
+30 000
 1003. 0061
 1004. 0031
 1005. 9021
@@ -6792,9 +6814,9 @@ l’homme
 70 000
 [2]
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Dépassement du contingent tarifaire possible
+916.01
+
+Importations agricoles
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -6819,32 +6841,10 @@ Jus de raisin
 2009. 6111
 6122
 6910
-
-[2]
-
-56
-
-916.01
-
-Importations agricoles
-
-Numéro du
-contingent
-tarifaire
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 2202. 9018
 9041
-23, 24 et 25 Vin
+
+[2]
 
 2204. 2121
 2131
@@ -6855,6 +6855,8 @@ tarifaire
 2932
 
 1 700 000
+
+23, 24 et 25 Vin
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
