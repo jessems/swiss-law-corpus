@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071001-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Oktober 2007)
+vom 7. Dezember 1998 (Stand am 1. November 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -731,7 +731,7 @@ der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der V vom 1. März 2006 (AS 2006
 889), Ziff. II Abs. 1 der V vom 9. Juni 2006 (AS 2006 2507), Ziff. II 11 der V vom 28.
 Juni 2006 (AS 2006 2995), Ziff. II Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff.
 II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des EVD vom 20. Sept.
-2007 (AS 2007 4521) und des BLW vom 21. Sept. 2007 (AS 2007 4537).
+2007 (AS 2007 4521), des BLW vom 23. Okt. 2007 (AS 2007 5047).
 
 12
 
@@ -1901,23 +1901,22 @@ Tarif-Nr. Zollansatz
 1107.1013
 1107.2013
 1108.1120
-1108.1320
 
 22
 
 12.00
 11.00
-0.00 *
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
 5.00
 5.00
@@ -1931,15 +1930,15 @@ Tarif-Nr. Zollansatz
 0.95
 0.00
 45.90
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.25
 0.95
 28.35
-0.00 *
-2.00 *
-0.00 *
+0.00
+2.00
+0.00
 38.00
 38.00
 4.85
@@ -1952,10 +1951,9 @@ Tarif-Nr. Zollansatz
 10.35
 32.75
 10.35
-0.00 *
+0.00
 0.00
 2.00
-0.00
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2012,59 +2010,57 @@ Tarif-Nr. Zollansatz
 1107.1091
 1107.2091
 1108.1210
-1108.1410
 
 11.00
-0.00 *
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 4.00
 10.00
-0.00 *
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
 0.00
 43.00
-0.00 *
+0.00
 0.95
 3.35
 0.00
 0.95
 12.00
-0.00 *
-0.00 *
-0.00 *
-2.00 *
-2.00 *
-3.00 *
-1.00 *
-2.00 *
+0.00
+0.00
+0.00
+2.00
+2.00
+3.00
+1.00
+2.00
+4.00
+2.00
+8.00
 4.00 *
 2.00 *
-8.00 *
-2.00 *
-6.00
-7.00 *
+7.00
 90.80
 18.00
-0.00 *
 0.00
 0.00
-10.35
+0.00
 10.35
 
 Tarif-Nr. Zollansatz
@@ -2121,42 +2117,41 @@ Tarif-Nr. Zollansatz
 1107.1094
 1107.2094
 1108.1220
-1108.1420
 
 0.00
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 0.35
-0.00 *
+0.00
 8.00
 8.00
 10.00
 0.00
-0.00 *
-0.00 *
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
+0.00
 45.90
 0.85
-0.00 *
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 0.95
-1.00
+0.00 *
 0.35
-0.00 *
+0.00
+2.00
 2.00 *
-0.00 *
 4.85
 4.85
 10.35
@@ -2174,7 +2169,6 @@ Tarif-Nr. Zollansatz
 1.00
 3.00
 0.00
-3.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2230,22 +2224,21 @@ Tarif-Nr. Zollansatz
 1107.2011
 1108.1110
 1108.1310
-1108.1911
 
 11.00
-0.00 *
-0.00 *
+0.00
+0.00
 0.35
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
+0.00
 1.25
-0.00 *
-0.00 *
+0.00
+0.00
 4.85
-0.00 *
-0.00 *
+0.00
+0.00
 0.00
 0.00
 10.00
@@ -2253,36 +2246,35 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-0.00 *
+0.00
 42.00
 0.00
-0.00 *
+0.00
 0.95
 3.35
 0.95
 9.00
-0.05
+0.00 *
 57.00
 0.95
-0.00 *
-2.00 *
-2.00 *
-2.00 *
-10.00 *
-4.00 *
-3.00 *
-13.00 *
+0.00
+2.00
+2.00
 5.00 *
-13.00 *
-1.00 *
-5.00 *
+10.00
+4.00
+3.00
+13.00
+5.00
+13.00
+1.00
+5.00
 71.70
 20.00
 12.00
 0.00
 0.00
 10.35
-6.35
 6.35
 
 916.01
@@ -2292,6 +2284,7 @@ Agrareinfuhrverordnung
 Tarif-Nr. Zollansatz
 [1]
 
+1108.1320
 1108.1912
 1108.2020
 1201.0024
@@ -2347,8 +2340,8 @@ Tarif-Nr. Zollansatz
 1702.4011
 1802.0010
 2102.2021
-2301.2010
 
+0.00
 5.00
 6.00
 18.90
@@ -2404,11 +2397,11 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1108.1410
 1108.1991
 1201.0010
 1201.0026
@@ -2464,8 +2457,8 @@ Tarif-Nr. Zollansatz
 1702.6022
 1905.9021
 2103.3011
-2302.1010
 
+10.35
 10.35
 0.00
 0.10
@@ -2501,7 +2494,7 @@ Tarif-Nr. Zollansatz
 12.00
 20.00
 0.00
-9.00
+7.00 *
 0.00
 0.00
 0.00
@@ -2521,11 +2514,11 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 14.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1108.1420
 1108.1992
 1201.0021
 1201.0027
@@ -2581,8 +2574,8 @@ Tarif-Nr. Zollansatz
 1702.9011
 2102.1091
 2301.1011
-2302.3020
 
+3.00
 5.00
 0.10
 0.10
@@ -2633,16 +2626,16 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
 23.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1108.1911
 1108.2010
 1201.0023
 1201.0091
@@ -2698,8 +2691,8 @@ Tarif-Nr. Zollansatz
 1703.9091
 2102.2011
 2301.1019
-2302.4030
 
+6.35
 10.35
 24.70
 0.00
@@ -2752,10 +2745,9 @@ Tarif-Nr. Zollansatz
 17.00
 0.00
 0.00
-5.00 *
+5.00
 0.00
 24.00
-1.00 *
 
 23
 
@@ -2766,6 +2758,7 @@ Landwirtschaft
 Tarif-Nr. Zollansatz
 [1]
 
+2301.2010
 2302.4091
 2303.1018
 2305.0010
@@ -2775,12 +2768,12 @@ Tarif-Nr. Zollansatz
 2309.9041
 3505.1010
 3823.1210
-[1]
 
 0.00
 0.00
+0.00
 7.00
-0.00 *
+0.00
 13.00
 12.00
 0.00
@@ -2790,6 +2783,7 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
+2302.1010
 2302.5010
 2303.2010
 2306.1010
@@ -2801,18 +2795,20 @@ Tarif-Nr. Zollansatz
 3823.1910
 
 0.00
-5.00 *
-1.00
+0.00
 0.00 *
+1.00
+0.00
 2.00
 0.00
-167.00 *
+167.00
 18.00
 0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+2302.3020
 2303.1011
 2303.3010
 2306.2010
@@ -2823,17 +2819,19 @@ Tarif-Nr. Zollansatz
 3809.1010
 
 0.00
-2.00 *
-0.00 *
+0.00
+2.00
+0.00
 0.00
 6.00
 0.00
-2.00 *
+2.00
 24.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+2302.4030
 2303.1012
 2304.0010
 2306.3010
@@ -2843,16 +2841,17 @@ Tarif-Nr. Zollansatz
 2309.9089
 3823.1110
 
-0.00 *
+1.00
 0.00
-0.00 *
-0.00 *
+0.00
+0.00
+0.00
 3.00
-2.00 *
-2.00 *
+2.00
+2.00
 11.00
 
-Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
+[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
 
 13.2 Für folgende Tarifnummern ist keine GEB erforderlich
 0713.1012
@@ -5206,8 +5205,8 @@ weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetre
 vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006
 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff. I der V des
 EVD vom 30. Jan. 2007 (AS 2007 383), Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS
-2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS 2007 2949) und 23. Aug. 2007
-(AS 2007 4131).
+2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS 2007 2949), vom 23. Aug.
+2007 (AS 2007 4131) und der V des EVD vom 17. Okt. 2007 (AS 2007 4971).
 
 916.01
 
@@ -6639,6 +6638,12 @@ ex
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
+54
+
+916.01
+
+Agrareinfuhrverordnung
+
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
 Zollkontingentes
@@ -6666,7 +6671,16 @@ Brotgetreide
 70 000.00
 [2]
 
-54
+27.1
+
+Vorübergehende Erhöhung des Zollkontingentes für 2007
+Vorübergehende Erhöhung des Zollkontingentes für 2008
+
+27.2
+28
+
+Grobgetreide zur menschlichen
+Ernährung
 
 1001. 9032
 1002. 0032
@@ -6674,29 +6688,10 @@ Brotgetreide
 1008. 1021
 2021
 9022
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-[1]
-
 9051
-28
 
-Grobgetreide zur menschlichen
-Ernährung
-
+30 000
+30 000
 1003. 0061
 1004. 0031
 1005. 9021
@@ -6750,6 +6745,12 @@ Wein
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+55
+
+916.01
+
+Landwirtschaft
+
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
 Zollkontingentes
@@ -6782,12 +6783,6 @@ Ursprungserzeugnisse der EG
 6000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
-55
-
-916.01
-
-Landwirtschaft
 
 15. Marktordnung Kasein
 Nummer des
