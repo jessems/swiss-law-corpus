@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordinanza del 7 dicembre 1998 concernente la determinazione delle aliquote di dazio e l'importazione di cereali, alimenti per animali, paglia, strame e merci la cui trasformazione produce residui che servono al foraggiamento (Ordinanza sull'importazione di cereali e di alimenti per animali)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070501-it-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20071101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,16 @@ format: "pdf"
 
 Ordinanza
 
-concernente la determinazione dei dazi e l’importazione
-di cereali, alimenti per animali, paglia e merci la cui trasformazione
-produce residui che servono al foraggiamento
+concernente la determinazione delle aliquote di dazio e l’importazione
+di cereali, alimenti per animali, paglia, strame e merci la cui
+trasformazione produce residui che servono al foraggiamento
 (Ordinanza sull’importazione di cereali e di alimenti
 per animali)1
-del 7 dicembre 1998 (Stato 1° maggio 2007)
+del 7 dicembre 1998 (Stato 1° novembre 2007)
 
 Il Consiglio federale svizzero,
-visto l’articolo 177 capoverso 1 della legge del 29 aprile 19982 sull’agricoltura,3
+visti gli articoli 21 capoverso 4 e 177 capoverso 1 della legge del 29 aprile 19982
+sull’agricoltura,3
 ordina:
 Art. 1
 
@@ -29,8 +30,8 @@ Determinazione delle aliquote di dazio
 
 1 L’Ufficio federale dell’agricoltura (Ufficio federale) calcola le aliquote di dazio
 
-per i prodotti specificati nell’allegato come segue:
-a.4 per le merci con prezzo soglia è determinante la differenza fra il prezzo soglia o il valore indicativo d’importazione e il prezzo della merce franco dogana svizzera non tassata nonché il contributo del fondo di garanzia.
+per i prodotti specificati nell’allegato 1 come segue:4
+a.5 per le merci con prezzo soglia è determinante la differenza fra il prezzo soglia o il valore indicativo d’importazione e il prezzo della merce franco dogana svizzera non tassata nonché il contributo del fondo di garanzia.
 b.
 
 per le merci la cui trasformazione produce residui che servono al foraggiamento, l’aliquota di dazio risultante dalla lettera a deve essere moltiplicata
@@ -39,11 +40,11 @@ per la quota dei residui che servono al foraggiamento prodotta durante la trasfo
 2 La Direzione generale delle dogane adegua, contemporaneamente all’adeguamento
 
 delle aliquote di dazio di cui al capoverso 1, le aliquote di dazio di cui all’articolo 14
-capoverso 3 della legge del 18 marzo 20055 sulle dogane.6
+capoverso 3 della legge del 18 marzo 20056 sulle dogane.7
 3 Il Dipartimento federale dell’economia (DFE) può fissare valori di resa per i pro-
 
-dotti agricoli oleosi e i prodotti trasformati da cui derivano in base alla loro composizione.7
-4 Per i miscugli di foraggi delle voci di tariffa8 2309.9011, 2309.9081, 2309.9082 e
+dotti agricoli oleosi e i prodotti trasformati da cui derivano in base alla loro composizione.8
+4 Per i miscugli di foraggi delle voci di tariffa9 2309.9011, 2309.9081, 2309.9082 e
 2309.9089 il DFE può prevedere che le aliquote di dazio siano determinate in fun-
 
 RU 1998 3211
@@ -52,20 +53,19 @@ Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001
 2
 RS 910.1
 3
-Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4975).
 4
-Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4975).
 5
-RS 631.0
-6
-Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 52 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
+6
+RS 631.0
 7
-Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2521).
+Nuovo testo giusta il n. 52 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 8
-RS 632.10, Allegato
+Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2521).
 
 1
 
@@ -76,11 +76,11 @@ Agricoltura
 zione delle ricette standard. Può prevedere che le aliquote di dazio calcolate in
 questo modo siano aumentate di un supplemento di 4 franchi al massimo per ogni
 100 kg di miscuglio di foraggio e di 8 franchi al massimo per ogni 100 kg di latte per
-i vitelli della voce di tariffa 2309.9081.9
+i vitelli della voce di tariffa 2309.9081.10
 5
 
 Una volta fissato, un supplemento per miscugli di foraggi non può essere aumentato. Il supplemento per miscugli di foraggi può essere prelevato fino al 31 dicembre
-2011.10
+2011.11
 
 Art. 2
 
@@ -110,21 +110,21 @@ d.
 garantiscono, con una resa abituale, la fabbricazione di prodotti idonei
 all’alimentazione umana;
 
-e.11 si impegnano a pagare posticipatamente la differenza di dazio nella misura in
+e.12 si impegnano a pagare posticipatamente la differenza di dazio nella misura in
 cui i valori di resa stabiliti non siano raggiunti;
-f.12 si impegnano a utilizzare per l’alimentazione umana almeno il 15 per cento
+f.13 si impegnano a utilizzare per l’alimentazione umana almeno il 15 per cento
 dell’avena commestibile e dell’orzo commestibile nonché almeno il 45 per
 cento del granoturco commestibile.
 3 L’Ufficio federale risolve mediante decisione in merito alla domanda di autorizza-
 
 zione.
-Art. 2a13
+Art. 2a14
 
 Contingente doganale di grano duro
 
 1 La ripartizione del contingente doganale n. 26 (grano duro) non è disciplinata.
 2 È autorizzato a importare grano duro all’aliquota del contingente doganale chi
-dispone di un permesso generale di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre 198214 sull’approvvigionamento del Paese.15
+dispone di un permesso generale di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre 198215 sull’approvvigionamento del Paese.16
 
 9
 10
@@ -133,9 +133,11 @@ dispone di un permesso generale di importazione di réservesuisse secondo l’ar
 13
 14
 15
+16
 
 2
 
+RS 632.10, All.
 Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2521).
 Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2521).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
@@ -146,7 +148,7 @@ RS 531
 Nuovo testo giusta il n. 11 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
 materia di approvvigionamento economico del Paese (RS 531.12).
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 916.112.211
 
@@ -161,7 +163,7 @@ civile, nella misura almeno del 96 per cento per la fabbricazione di paste alime
 all’aliquota del contingente doganale solo alle persone che si sono impegnate nei
 confronti dell’Amministrazione federale delle dogane a rispettare i requisiti di cui al
 capoverso 3.
-Art. 2b16
+Art. 2b17
 
 Contingente doganale di cereali panificabili
 
@@ -171,42 +173,44 @@ n. 27) sono assegnate secondo l’ordine di accettazione delle dichiarazioni d�
 2 Ha diritto ad una quota di contingente doganale chi dispone di un permesso genera-
 
 le di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre
-198217 sull’approvvigionamento del Paese.
-3 L’Ufficio federale può liberare mediante ordinanza il contingente doganale in più
-parti scaglionate cronologicamente. Prima di procedere alla liberazione consulta le
-cerchie interessate.
+198218 sull’approvvigionamento del Paese.
+3 Il contingente doganale è liberato in più parti limitate e scaglionate cronologica-
 
-Art. 318
+mente ai sensi dell’allegato 2. L’Ufficio federale può modificare l’allegato 2. Prima
+di procedere consulta le cerchie interessate.19
+Art. 2c20
+
+Modifica del contingente doganale di cereali panificabili
+
+In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
+federale dell’economia può aumentare temporaneamente il contingente doganale di
+cereali panificabili dopo aver sentito le cerchie interessate.
+Art. 321
 Art. 4
 
 Pagamento posticipato dei dazi doganali
 
-1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 199819 concer-
+1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 199822 concer-
 
 nente l’importazione di prodotti agricoli le quali, all’atto dell’imposizione, sono
 dichiarate come non destinate all’alimentazione degli animali, possono essere utilizzate per il foraggiamento di questi ultimi, nella media di un anno civile, in ragione di
 10 kg al massimo per ogni 100 kg di merce lorda importata; sono esclusi i prodotti
-trasformati per i quali il DFE ha fissato valori di resa. Se la quantità massima è
-superata, il dazio previsto deve essere pagato posticipatamente sulla differenza.20
-1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2
-capoverso 2 lettera f nonché nell’articolo 2a capoverso 3 è tenuta al pagamento
-posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di
-dazio fuori del contingente doganale applicabile nel momento in cui sorge
-
-16
 17
 18
 19
 20
+21
+22
 
 Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I
 dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3531).
 RS 531
-Abrogato dal n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, con effetto dal
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4975).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4975). Applicabile fino al
+30 giu. 2008.
+Abrogato dal n. 52 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, con effetto dal
 1° mag. 2007 (RS 631.01).
 RS 916.01
-Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
 
 3
 
@@ -214,19 +218,25 @@ Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, 
 
 Agricoltura
 
+trasformati per i quali il DFE ha fissato valori di resa. Se la quantità massima è
+superata, il dazio previsto deve essere pagato posticipatamente sulla differenza.23
+1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2
+capoverso 2 lettera f nonché nell’articolo 2a capoverso 3 è tenuta al pagamento
+posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di
+dazio fuori del contingente doganale applicabile nel momento in cui sorge
 l’obbligazione doganale. Se tale momento non può essere determinato, si prelevano
-le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.21
+le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.24
 1ter L’azienda di trasformazione che, per motivi qualitativi, non raggiunge le rese
 
 stabilite nell’articolo 2a capoverso 3 è tenuta al pagamento posticipato del dazio
 sulla differenza rispetto alla resa minima secondo l’aliquota di dazio della voce di
-tariffa 1101.005922 applicabile nel momento in cui sorge l’obbligazione doganale.
+tariffa 1101.005925 applicabile nel momento in cui sorge l’obbligazione doganale.
 Se tale momento non può essere determinato, si prelevano le aliquote di dazio più
-elevate applicabili nel corso del relativo trimestre civile.23
+elevate applicabili nel corso del relativo trimestre civile.26
 2 L’Amministrazione federale delle dogane decide in merito al pagamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi
 ha effettuato.
 
-Art. 524
+Art. 527
 
 Pagamento posticipato dell’obbligazione doganale
 
@@ -241,25 +251,21 @@ Esecuzione
 non siano incaricate della sua esecuzione.
 2 L’Amministrazione federale delle dogane esegue l’ordinanza del DFE del 7 di-
 
-cembre 199825 concernente le agevolazioni doganali applicabili agli alimenti per
+cembre 199828 concernente le agevolazioni doganali applicabili agli alimenti per
 animali e ai semi oleosi.
-Art. 7
-
-Disposizione transitoria
-
-Per le merci sdoganate, immagazzinate in scorte obbligatorie prima del 1° luglio
-1995, devono essere versati al momento della riduzione i sovrapprezzi non pagati.
-L’importo corrisponde all’aliquota doganale in vigore al momento della riduzione.
-
-21
-22
 
 23
 24
 25
 
+26
+27
+28
+
 4
 
+Nuovo testo giusta il n. 52 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I
 dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
 Nuova tariffa giusta il n. 6 dell’all. all’O del 1° mar. 2006 concernente la modifica degli
@@ -267,15 +273,22 @@ all. alla L sulla tariffa delle dogane e di altri atti legislativi nell’ambito
 soppressione della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006
 (RU 2006 867).
 Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
-Nuovo testo giusta il n. 52 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 52 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 RS 916.112.231
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
-Art. 7a26
+Art. 7
 
 916.112.211
+
+Disposizione transitoria
+
+Per le merci sdoganate, immagazzinate in scorte obbligatorie prima del 1° luglio
+1995, devono essere versati al momento della riduzione i sovrapprezzi non pagati.
+L’importo corrisponde all’aliquota doganale in vigore al momento della riduzione.
+Art. 7a29
 
 Disposizione transitoria della modifica del 10 gennaio 2001
 
@@ -287,7 +300,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-26
+29
 
 Introdotto dal n. I dell’O del 15 giu. 2001 (RU 2001 1658).
 
@@ -297,7 +310,7 @@ Introdotto dal n. I dell’O del 15 giu. 2001 (RU 2001 1658).
 
 Agricoltura
 
-Allegato 27
+Allegato 130
 (art. 1 cpv. 1, art. 3 cpv. 1 e 2)
 
 Merci soggette
@@ -329,7 +342,7 @@ Voce di tariffa
 2091
 2092
 
-27
+30
 
 6
 
@@ -372,16 +385,16 @@ Legumi da granella, secchi, sgranati, anche decorticati o spezzati:
 – – fagioli delle specie Vigna mungo (L.) Hepper o Vigna radiata (L.)
 Wilczek:
 
-Aggiornato dal n. I dell’O del 26 mag. 1999 (RU 1999 1724), dal n. 15 dell’all. all’O del
-3 lug. 2001 (RU 2001 2091), dai n. 6 degli all. all’O del 22 dic. 2004 concernente la
-modifica della tariffa doganale all. alla L sulla tariffa delle dogane e altri decreti in
-correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti
-agricoli trasformati (RU 2005 503), del 1° mar. 2006 concernente la modifica degli
-all. alla L sulla tariffa delle dogane e di altri atti legislativi nell’ambito della
+Originario all. Aggiornato dal n. I dell’O del 26 mag. 1999 (RU 1999 1724), dal n. 15
+dell’all. all’O del 3 lug. 2001 (RU 2001 2091), dai n. 6 degli all. all’O del 22 dic. 2004
+concernente la modifica della tariffa doganale all. alla L sulla tariffa delle dogane e altri
+decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i
+prodotti agricoli trasformati (RU 2005 503), del 1° mar. 2006 concernente la modifica
+degli all. alla L sulla tariffa delle dogane e di altri atti legislativi nell’ambito della
 soppressione della denaturazione di cereali panificabili (RU 2006 867) e dal n. II 12
 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2995).
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -580,7 +593,7 @@ Frumento (grano) e frumento segalato:
 – – da semina
 – – per fabbricare malto per birra o birra
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -798,7 +811,7 @@ Farine di cereali diversi dal frumento (grano) o dal frumento segalato
 – – altre:
 – – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -995,7 +1008,7 @@ Malto, anche torrefatto:
 – – altro:
 – – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -1196,7 +1209,7 @@ dell’olio
 – – – per la fabbricazione dell’olio:
 – – – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -1393,7 +1406,7 @@ dell’olio
 – – – per l’alimentazione di animali, escluse quelle per la fabbricazione
 dell’olio
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -1600,7 +1613,7 @@ voce 1503:
 – – – greggi
 – – – altri
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -1785,7 +1798,7 @@ modificati chimicamente:
 – – oli greggi:
 – – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -1974,7 +1987,7 @@ vaccini della voce 3002):
 Preparazioni per salse e salse preparate; condimenti composti:
 – – farina di senape e senape preparata, per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
 
@@ -2062,6 +2075,7 @@ dell’estrazione di grassi o oli vegetali, diversi da quelli delle voci 2304 o
 2305:
 – di cotone, per l’alimentazione di animali
 – – per l’alimentazione di animali
+– di lino:
 
 23
 
@@ -2099,6 +2113,7 @@ Voce di tariffa
 1010
 2010
 3506.
+3809.
 
 24
 
@@ -2106,7 +2121,6 @@ Agricoltura
 
 Designazione della merce
 
-– di lino:
 – – per l’alimentazione di animali
 – di girasole:
 – – per l’alimentazione di animali
@@ -2158,12 +2172,13 @@ altri amidi e fecole modificati:
 – – per l’alimentazione di animali
 Colle e altri adesivi preparati, non nominati né compresi altrove; in recipienti
 eccedenti 1 kg:
+Agenti di apprettatura o di finitura e altri prodotti e preparazioni (p. es.,
+bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle
+industrie tessili, della carta, del cuoio o in industrie simili, a base di sostanze
 
-Importazione di cereali da semina e di alimenti
+Importazione di cereali e di alimenti per animali
 
 Voce di tariffa
-
-3809.
 
 1010
 3823.
@@ -2178,9 +2193,6 @@ Voce di tariffa
 
 Designazione della merce
 
-Agenti di apprettatura o di finitura e altri prodotti e preparazioni (p. es.,
-bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle
-industrie tessili, della carta, del cuoio o in industrie simili, a base di sostanze
 amilacee, non nominati ne compresi altrove:
 – – per l’alimentazione di animali
 Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
@@ -2205,6 +2217,46 @@ rifiuti menzionati alla nota 6 del presente capitolo:
 
 916.112.211
 
+Agricoltura
+
+Allegato 231
+(art. 2b cpv. 3)
+
+1. Liberazione del contingente doganale di cereali panificabili
+Quantitativo parziale del contingente doganale
+
+Periodo per l’importazione all’aliquota di dazio del contingente
+
+40 000 t lorde
+15 000 t lorde
+15 000 t lorde
+
+1° gennaio–31 dicembre
+1° luglio–31 dicembre
+1° ottobre–31 dicembre
+
+2. Liberazione del contingente doganale di cereali panificabili
+temporaneamente aumentato
+Numero del contingente
+doganale
+
+Quantitativo parziale
+del contingente doganale
+
+Periodo per l’importazione all’aliquota di dazio
+del contingente
+
+27.1
+27.2
+
+30 000 t lorde
+30 000 t lorde
+
+1° novembre–31 dicembre 2007
+1° gennaio–30 giugno 2008
+
+31
+
 26
 
-Agricoltura
+Introdotto dal n. II cpv. 2 dell’O del 17 ott. 2007 (RU 2007 4975).
