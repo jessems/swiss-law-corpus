@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/128393/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/128396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 1
 
@@ -149,7 +149,7 @@ zweckmässig und mit verhältnismässigem Aufwand möglich ist,
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 3
 
@@ -244,7 +244,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
 hätte.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 5
 
@@ -320,7 +320,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 7
 
@@ -411,7 +411,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 9
 
@@ -504,7 +504,7 @@ werte, auf der Passivseite die Verpflichtungen und das Eigenkapital.
 2 Die Vermögenswerte werden gegliedert in Finanz- und Verwaltungsvermögen. Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können. Das Verwaltungsvermögen umfasst
 jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 11
 
@@ -586,7 +586,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 13
 
@@ -675,11 +675,11 @@ ABl 2004, 89.
 8 LS 211.1.
 9 LS 614.
 10 § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62,
-376).
+376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420).
 11 Text siehe OS 62, 354.
 12 Noch nicht in Kraft.
 2
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 15
