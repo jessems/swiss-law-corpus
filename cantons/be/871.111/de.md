@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101631/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/101637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -63,8 +63,8 @@ Beherbergungs- und Gastgewerbebetriebe, einschliesslich Spitäler, Alters- und P
 c
 
 Gebäude, in denen sich vorübergehend oder ständig viele Menschen aufhalten, wie
-beispielsweise Geschäfte mit über 1000 m2 Verkaufsfläche, Schulanlagen, grössere Bürobauten,
-Theater, Kinos und Tanzbetriebe,
+beispielsweise Geschäfte mit über 1200 [Fassung vom 8. 8. 2007] m2 Verkaufsfläche,
+Schulanlagen, grössere Bürobauten, Theater, Kinos und Tanzbetriebe,
 
 d
 
@@ -117,7 +117,7 @@ in Beherbergungs- und Gastgewerbebetrieben, Tanzbetrieben, Kinos, Theatern, Spit
 Gebäuden mit grosser Personenbelegung durch.
 2 Sie führt im Weiteren periodische Feuerschutzkontrollen in Gebäuden mit gewerblicher Mischnutzung
 
-durch.
+und in Hochhäusern durch. [Fassung vom 8. 8. 2007]
 3 Alle übrigen Gebäude fallen unter die Eigenkontrolle.
 4 Die Gemeinden können von der GVB in besonderen Fällen mit Feuerschutzkontrollen beauftragt
 
@@ -668,71 +668,31 @@ Munitionslager – Ausgabe 1995
 Sämtliche im Anhang 1 erwähnten Normen, Richtlinien und Erläuterungen können bei der Vereinigung
 Kantonaler Feuerversicherungen (VKF), Bundesgasse 20, Postfach, 3001 Bern, bezogen werden (Tel. 031
 320 22 22; Homepage http://www.vkf.ch; Mail mail@vkf.ch).
-Anhang 2 [Fassung vom 20. 10. 2004]
+Anhang 2 [Fassung vom 8. 8. 2007]
 Erläuterungen der Gebäudeversicherung des Kantons Bern (GVB)
-KFE
-KFE
-
+KFE Kaminbrände, Stand 01/2007
 1
+KFE Kaminfeger-Reinigungsfristen, Stand 01/2007
 2
-
-Kaminbrände, Ausgabe 2002
-Kaminfeger-Reinigungsfristen, Ausgabe
-2002
-KFE 3
-Reinigung der Feuerungseinrichtungen
-in Alp- und Berghütten, Ausgabe 2002
-BSE 1
-Gasfeuerungen - BrandschutzErläuterungen der
-Gebäudeversicherung Bern, Ausgabe
-2002
-BSE 2
-Löscheinrichtungen - BrandschutzErläuterungen der
-Gebäudeversicherung Bern, Ausgabe
-2002
-BSE 3
-Treppenlifte, Ausgabe 2002
-BSE 4
-Schlafen im Stroh, Ausgabe 2003
-BSE 5
-Brandschutz in Baudenkmälern,
-Ausgabe 2004
+KFE Reinigung der Feuerungseinrichtungen in Alp- und Berghütten, Stand 01/2007
+3
+BSE Gasfeuerungen, Stand 01/2007
+1
+BSE Löscheinrichtungen, Stand 01/2007
+2
+BSE Treppenlifte, Stand 01/2007
+3
+BSE Schlafen im Stroh, Stand 01/2007
+4
+BSE Brandschutz in Baudenkmälern, Stand 01/2007
+5
+BSE Einstellräume und Unterstände mit einer Grundrissfläche bis 150 m2 für Motorfahrzeuge, Stand
+6
+05/2007
 Sämtliche im Anhang 2 erwähnten Erläuterungen können bei der GVB, Papiermühlestrasse 130, 3063
 Ittigen, bezogen werden (Tel. 031 925 11 11; Homepage http://www.gvb.ch; Mail info@gvb.ch).
-Anhang 3 [Fassung vom 18. 9. 2002]
+Anhang 3 [Fassung vom 8. 8. 2007]
 Feuerschutztechnische Empfehlungen anerkannter Organisationen
-
-–
-
-–
-
-SIA-Dokumentationen
-–
-
-81 Brandrisikobewertung, Ausgabe 1984
-
-–
-
-82 Feuerwiderstand von Bauteilen aus Stahl, Ausgabe 1985, Ergänzungen 1992
-
-–
-
-83 Brandschutz im Holzbau, Ausgabe1997
-
-SZS-Publikationen
-–
-
-Verbundstützen aus quadratischen und rechteckigen Hohlprofilen «C2.3», Ausgabe
-1993
-
-–
-
-Brandsichere Stahl-Beton-Verbundtragwerke «C2.4», Ausgabe 1997
-
-–
-
-Feuerwiderstand von Bauteilen aus Stahl - Euro-Nomogramm (EKS), Ausgabe 1996
-
 –
 
 Schweizerisches Brandschutzregister (VKF), Ausgabe des jeweiligen Kalenderjahres
@@ -740,39 +700,33 @@ Schweizerisches Brandschutzregister (VKF), Ausgabe des jeweiligen Kalenderjahres
 –
 
 Brandschutz bei Schweissen, Schneiden und verwandten Verfahren (SI/SVS/VKF), Ausgabe
-1997
+2001
 
 –
 
-Niederspannungs-Installations-Norm «NIN» (SN SEV 1000:2000), Ausgabe 2000
+Niederspannungs-Installations-Norm NIN (SN SEV 1000), Ausgabe 2005
 
 –
 
-Regeln für die Beurteilung der Explosionsgefahr in Anlagen mit explosionsgefährdeten Bereichen
-/ Zoneneinteilung (SN SEV 413307), Ausgabe 1984
-
-–
-
-Blitzschutznorm (SN SEV 4022:2004) [Fassung vom 20. 10. 2004]
+Blitzschutznorm (SN SEV 4022), Ausgabe 2004
 
 –
 
 Gasleitsätze «G1» für Gasinstallationen und Aufstellung von Gasapparaten mit einem
-Betriebsdruck bis 5 bar für Erdgas H und Flüssiggas-Luft-Gemische (SVGW), Ausgabe 1996
+Betriebsdruck bis 5 bar für Erdgas H und Flüssiggas-Luft-Gemische (SVGW), Ausgabe 2005
 
 –
 
 Richtlinien «G3» für Gasheizungen mit Nennwärmeleistungen grösser als 70 kW und einem
-Betriebsdruck bis 5 bar (SVGW), Ausgabe 1996
+Betriebsdruck bis 5 bar (SVGW), Ausgabe 2002
 
 –
 
-Zertifizierungsverzeichnis (Zulassungsliste; SVGW), jeweils gültige Ausgabe
+Richtlinien «G5» für Gasstrahler- und Gaslufterhitzeranlagen (SVGW), Ausgabe 1997
 
 –
 
-Richtlinien über Gebrauch und Lagern von Gasflaschen und Flaschenbündeln bei Verbrauchern
-in Industrie und Gewerbe (SVS 510.1), Ausgabe 1986
+Zertifizierungsverzeichnis Gas (SVGW), Ausgabe des jeweiligen Kalenderjahres
 
 –
 
@@ -780,30 +734,22 @@ Richtlinien für Tankanlagen (Carbura), Ausgabe 1974, Änderungen 1992
 
 –
 
-Flüssiggas Teil 1 - Behälter, Lagern, Umschlagen und Abfüllen, Richtlinie Nr. 1941 (EKAS),
-Ausgabe Juli 2001 [Fassung vom 20. 10. 2004]
+Flüssiggas Teil 1 – Behälter, Lagern, Umschlagen und Abfüllen, Richtlinie Nr. 1941 (EKAS),
+Ausgabe 2005
 
 –
 
-Flüssiggas Teil 2 - Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie, Richtlinie Nr.
-1942 (EKAS), Ausgabe 06.2000
+Flüssiggas Teil 2 – Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie, Richtlinie
+Nr. 1942 (EKAS), Ausgabe 2003
 
 –
 
-Brennbare Flüssigkeiten - Lagern und Umgang, Richtlinie 1825 (EKAS), Ausgabe 1993
+Brennbare Flüssigkeiten – Lagern und Umgang, Richtlinie Nr. 1825 (EKAS), Ausgabe 2005
 
 –
 
-Explosionsschutz - Grundsätze, Mindestvorschriften, Zonen (SUVA), Ausgabe Oktober 2003
-[Fassung vom 20. 10. 2004]
-
-–
-
-SVTI Regelwerk Band 1, Ausgabe 06/01 und Einzelvorschriften Reihe 600-900 (SVTI)
-
-–
-
-Technische Regeln für industrielle Rohrleitungen - TRIR (SVTI), Ausgabe 12/01
+Explosionsschutz – Grundsätze, Mindestvorschriften, Zonen; Merkblatt 2153 (Suva), Ausgabe
+2005
 
 Verwendete Abkürzungen
 Carbura Schweiz. Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe, Zürich
@@ -813,32 +759,20 @@ Eidg. Koordinationskommission für Arbeitssicherheit, Luzern
 
 SEV
 
-Schweiz. Elektrotechnischer Verein, Zürich
+Verband für Elektro-, Energie- und Informationstechnik, Fehraltorf
 
 SI
 
 Schweiz. Institut zur Förderung der Sicherheit, Zürich
 
-SIA
-
-Schweiz. Ingenieur- und Architektenverein, Zürich
-
 SUVA
 
-Schweizerische Unfallversicherungsanstalt, Luzern [Eingefügt am 20. 10. 2004]
+Schweiz. Unfallversicherungsanstalt, Luzern
 
 SVGW Schweiz. Verein des Gas- und Wasserfaches, Zürich
 SVS
 
 Schweiz. Verein für Schweisstechnik, Basel
-
-SVTI
-
-Schweizerischer Verein für technische Inspektionen, Wallisellen
-
-SZS
-
-Stahlbau Zentrum Schweiz, Zürich
 
 VKF
 
@@ -861,3 +795,6 @@ BAG 03–88, in Kraft am 1. 1. 2004
 Gebührenverordnung, BAG 03–96 (II.), in Kraft am 1. 1. 2004
 20.10.2004 V
 BAG 04–78, in Kraft am 1. 1. 2005
+
+8.8.2007 V
+BAG 07–81, in Kraft am 1. 11. 2007
