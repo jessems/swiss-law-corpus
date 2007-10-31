@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.773"
 title: "DÉCRET créant un fonds pour l'acquisition de droits réels et d'immeubles de réserve"
 lang: "fr"
-version: "1999-03-09"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5e88a2d1-ab0c-4bc6-a260-a9a158ee062b/html"
+version: "2007-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.773?id=c267cac6-5383-408f-b624-d42c18d46b7a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23171"
 format: "portal-html"
 ---
@@ -37,11 +37,13 @@ décrète
 
 ###### Art. 4[^1]
 
-<sup>1</sup> Le Conseil d'Etat est dispensé de requérir l'approbation du Grand Conseil, prévue à l'article 40 de la loi sur les finances du 27 novembre 1972 , pour l'acquisition et l'aliénation d'immeubles ou de droits réels, ainsi que pour des prêts et participations effectués dans le cadre du présent décret. Les aliénations d'immeubles ou de droits réels acquis au moyen du fonds précité doivent être soumises au préavis de la Commission des finances selon l'article 40 de la loi sur les finances du 27 novembre 1972, ainsi que la décision du Conseil d'Etat du 19 novembre 1979, si le montant dépasse Fr. 500 000.-.
+<sup>1</sup> Le Conseil d'Etat est dispensé de requérir l'approbation du Grand Conseil, prévue par l'article 10, lettre a) de la loi sur les finances du 20 septembre 2005 (LFin)[^2] pour l'acquisition et l'aliénation d'immeubles ou de droits réels effectués dans le cadre du présent décret.
 
-###### Art. 5[^2]
+<sup>2</sup> Les aliénations d'immeubles ou de droits réels acquis au moyen du fonds précité doivent être soumis au préavis de la Commission des finances du Grand Conseil si le montant dépasse CHF 1'000'000.-.
 
-<sup>1</sup> Le Conseil d'Etat autorise, sur le préavis du Département des finances, les acquisitions et aliénations prévues par le présent décret. La commune territorialement intéressée doit être consultée préalablement à toute opération. Elle peut revendiquer la priorité pour l'acquisition de l'immeuble ou du droit réel pour autant qu'un intérêt public prépondérant puisse être invoqué.
+###### Art. 5[^3]
+
+<sup>1</sup> Le Conseil d'Etat autorise, sur un préavis du Département en charge des opérations immobilières[^4] , les acquisitions et aliénations prévues par le présent décret. La commune territorialement intéressée doit être consultée préalablement à toute opération. Elle peut revendiquer la priorité pour l'acquisition de l'immeuble ou du droit réel pour autant qu'un intérêt public prépondérant puisse être invoqué.
 
 ###### Art. 6
 
@@ -56,6 +58,6 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Historique: Modif. 1 du 16.12.1998 (Modification Art. 4; entrée en vigueur au 09.03.1999) / Modif. 2 du 04.09.2007 (Modification Al. 1; entrée en vigueur au 01.11.2007; Introduction Al. 2; entrée en vigueur au 01.11.2007)
-[^2]: Historique: Modif. 1 du 16.12.1998 (Modification Art. 5; entrée en vigueur au 09.03.1999) / Modif. 2 du 04.09.2007 (Introduction Art. 4, Al. 2; entrée en vigueur au 01.11.2007; Modification Art. 5; entrée en vigueur au 01.11.2007)
-[^3]: Voir l'organigramme de l'Etat de Vaud
-[^4]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^2]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^3]: Historique: Modif. 1 du 16.12.1998 (Modification Art. 5; entrée en vigueur au 09.03.1999) / Modif. 2 du 04.09.2007 (Modification Art. 5; entrée en vigueur au 01.11.2007)
+[^4]: Voir l'organigramme de l'Etat de Vaud
