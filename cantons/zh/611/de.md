@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2007-10-01"
-source: "https://zh.odat.ch/cc/611-058.html"
+version: "2007-11-01"
+source: "https://zh.odat.ch/cc/611-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -582,7 +582,7 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^5]: LS 131.1.
 [^6]: Text siehe OS 62, 354.
 [^7]: LS 132.2.
-[^8]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376).
+[^8]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420).
 [^9]: LS 171.1.
 [^10]: LS 175.2.
 [^11]: LS 211.1.
