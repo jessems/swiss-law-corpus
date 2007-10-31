@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20070101-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 12. Dezember 2006)
+vom 6. Oktober 1986 (Stand am 1. November 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -112,8 +112,7 @@ d.9 ehemalige Schweizer Bürger.
 a.
 
 die Ehegatten und die eingetragenen Partnerinnen und Partner sowie die
-Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder
-denen Unterhalt gewährt wird;
+Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird;
 
 b.
 
@@ -178,8 +177,7 @@ ausgestellten Ausweis besitzt.
 
 e.
 
-Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz
-haben;
+Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz haben;
 
 f.
 
@@ -206,10 +204,9 @@ Bewilligung erforderlich ist;
 
 b.
 
-die Ehegatten und die eingetragenen Partnerinnen oder Partner sowie die
-ledigen Kinder unter 25 Jahren, die keine Erwerbstätigkeit ausüben.11
+die Ehegatten und die eingetragenen Partnerinnen oder Partner sowie die ledigen Kinder unter 25 Jahren, die keine Erwerbstätigkeit ausüben.11
 
-3 Ebenfalls ausgenommen sind die Ehegatten und die eingetragenenen Partnerinnen
+3 Ebenfalls ausgenommen sind die Ehegatten und die eingetragenen Partnerinnen
 
 oder Partner sowie die ledigen Kinder unter 21 Jahren der in Absatz 1 Buchstabe c
 genannten Personen, wenn sie mit diesen zusammen wohnen und keine Erwerbstätigkeit ausüben.12
@@ -553,8 +550,7 @@ a.
 
 b.
 
-Ausländer, die in der Schweiz invalid geworden sind und ihre bisherige
-Tätigkeit nicht weiterführen können;
+Ausländer, die in der Schweiz invalid geworden sind und ihre bisherige Tätigkeit nicht weiterführen können;
 
 c.
 
@@ -565,15 +561,13 @@ oder bildenden Kunst,
 2. Zirkus- und Variétéartisten;
 3. ...37
 
-d.38 Ausländer, die innerhalb eines Kalenderjahres insgesamt längstens vier
-Monate in der Schweiz erwerbstätig sind, sofern:
+d.38 Ausländer, die innerhalb eines Kalenderjahres insgesamt längstens vier Monate in der Schweiz erwerbstätig sind, sofern:
 1. Dauer und Zweck des Aufenthaltes zum vornherein feststehen,
 2.39 sie nicht einen andern solchen Ausländer im gleichen Betrieb ersetzen
 (Rotation),
 3.–4. ...40
 5.41 die Zahl dieser kurzfristig beschäftigten Ausländer nur in begründeten
-Ausnahmefällen einen Viertel des gesamten Personalbestandes im
-Betrieb überschreitet;
+Ausnahmefällen einen Viertel des gesamten Personalbestandes im Betrieb überschreitet;
 
 34
 35
@@ -644,16 +638,15 @@ eine fremdenpolizeiliche Bewilligung erforderlich ist:46
 1. Angehörige diplomatischer und ständiger Missionen und konsularischer
 Posten, die einen vom Eidgenössischen Departement für auswärtige
 Angelegenheiten ausgestellten Ausweis besitzen,
-2. Beamte internationaler Organisationen mit Sitz in der Schweiz, die
-einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen,
+2. Beamte internationaler Organisationen mit Sitz in der Schweiz, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten
+ausgestellten Ausweis besitzen,
 3. andere bei diesen Organisationen tätige Personen, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen;
 4. ...47
 
 o.48 der im gleichen Haushalt lebende Ehegatte und die eingetragene Partnerin
 oder der eingetragene Partner sowie die vor dem 21. Altersjahr im Rahmen
 des Familiennachzugs zugelassenen Kinder von Personen nach Buchstabe n
-Ziffer 3 beziehungsweise nach Artikel 4 Absatz 1 Buchstabe c, wenn sie
-eine Erwerbstätigkeit ausüben, für die eine fremdenpolizeiliche Bewilligung
+Ziffer 3 beziehungsweise nach Artikel 4 Absatz 1 Buchstabe c, wenn sie eine Erwerbstätigkeit ausüben, für die eine fremdenpolizeiliche Bewilligung
 erforderlich ist;
 43
 44
@@ -990,8 +983,7 @@ a.
 
 b.84
 
-Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit
-erteilt worden ist;
+Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit erteilt worden ist;
 
 Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
 Fassung gemäss Ziff. I der V vom 5. Okt. 1987 (AS 1987 1334).
@@ -1027,11 +1019,9 @@ Stelle nach den Vorschriften des Bundes nichts entgegensteht.87
 
 4bis Hat der Grenzgänger seit fünf Jahren eine Erwerbstätigkeit ausgeübt, so darf der
 Stellen-, Berufs- und Kantonswechsel nur verweigert werden, wenn schwere Störungen des Arbeitsmarktes dies erfordern.88
-4ter Dem
+4ter Dem Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen Ar-
 
-Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen
-Arbeitsplatz für den gleichen Arbeitgeber tätig bleibt.89
-
+beitsplatz für den gleichen Arbeitgeber tätig bleibt.89
 5 Stagiaires kann der Stellen- oder Kantonswechsel bewilligt werden, wenn Gründe
 
 der sprachlichen und beruflichen Weiterbildung es erfordern.
@@ -1148,8 +1138,7 @@ der Gesuchsteller die notwendigen finanziellen Mittel hat; und
 
 f.
 
-die Wiederausreise nach Beendigung des Studienaufenthalts gesichert
-erscheint.
+die Wiederausreise nach Beendigung des Studienaufenthalts gesichert erscheint.
 
 Art. 3393
 
@@ -1308,8 +1297,7 @@ Vorentscheid zu Bewilligungen
 
 erteilt, die ihn zu einer Erwerbstätigkeit berechtigt, verfügt die Arbeitsmarktbehörde,
 ob die Voraussetzungen zur Ausübung einer Erwerbstätigkeit (Art. 6–11) erfüllt
-sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und
-Arbeitsmarktlage es gestattet, dass:
+sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und Arbeitsmarktlage es gestattet, dass:
 
 98
 99
@@ -1752,10 +1740,8 @@ zum Inkrafttreten entsprechender bilateraler Regelungen erteilt werden.
 2 Ab Unterzeichnung des Zusatzprotokolls vom 25. Oktober 2004139 zum Freizügig-
 
 keitsabkommen bis zu dessen Inkrafttreten, längstens bis 31. Oktober 2006, kann für
-die Erteilung von Bewilligungen für Kurzaufenthalter nach Artikel 20 an Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien, Ungarn,
-Zypern, der Slowakischen und der Tschechischen Republik von den Voraussetzungen von Artikel 8 Absatz 3 abgewichen werden, sofern in einzelnen Branchen ein
-ausgewiesener Bedarf besteht. In diesen Fällen findet die Ausnahme von den
-Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.140
+die Erteilung von Bewilligungen für Kurzaufenthalter nach Artikel 20 an Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien, Ungarn, Zypern, der Slowakischen und der Tschechischen Republik von den Voraussetzungen
+von Artikel 8 Absatz 3 abgewichen werden, sofern in einzelnen Branchen ein ausgewiesener Bedarf besteht. In diesen Fällen findet die Ausnahme von den Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.140
 3 Für Angehörige der in Absatz 2 genannten Staaten gelten besondere Höchstzahlen
 
 für den Bund:
@@ -1859,8 +1845,10 @@ Jura
 
 Höchstzahl für den Bund: 2000
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2006 bis 31. Oktober 2007.
-3 Die durch die Änderung vom 26. Oktober 2005143 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2007 bis zum 31. Oktober
+
+2008.
+3 Die durch die Änderung vom 18. Oktober 2006143 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
@@ -1869,8 +1857,8 @@ freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin bea
 
 26
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006 (AS 2006 4225).
-AS 2005 4841
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007 (AS 2007 4967).
+AS 2006 4225
 
 823.21
 
@@ -1943,16 +1931,18 @@ Jura
 
 Höchstzahl für den Bund: 3500
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2006 bis 31. Oktober 2007.
-3 Die durch die Änderung vom 26. Oktober 2005145 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2007 bis zum 31. Oktober
+
+2008.
+3 Die durch die Änderung vom 18. Oktober 2006145 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 
 144
 145
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006 (AS 2006 4225).
-AS 2005 4841
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007 (AS 2007 4967).
+AS 2006 4225
 
 27
 
