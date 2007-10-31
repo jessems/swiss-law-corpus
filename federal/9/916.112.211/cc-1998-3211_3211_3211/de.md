@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20070501-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ Verordnung
 die Einfuhr von Getreide, Futtermitteln, Stroh und
 Waren, bei deren Verarbeitung Futtermittel anfallen
 (Einfuhrverordnung Getreide und Futtermittel)1
-vom 7. Dezember 1998 (Stand am 1. Mai 2007)
+vom 7. Dezember 1998 (Stand am 1. November 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982,3
+gestützt auf die Artikel 21 Absatz 4 und 177 Absatz 1 des Landwirtschaftsgesetzes
+vom 29. April 19982,3
 verordnet:
 Art. 1
 
@@ -28,8 +29,8 @@ Festlegung der Zollansätze
 
 1 Das Bundesamt für Landwirtschaft (Bundesamt) berechnet die Zollansätze für die
 
-im Anhang aufgeführten Erzeugnisse wie folgt:
-a.4 Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert und dem Warenpreis franko Schweizergrenze unverzollt sowie dem Garantiefondsbeitrag massgebend.
+im Anhang 1 aufgeführten Erzeugnisse wie folgt:4
+a.5 Für Waren mit Schwellenpreisen ist die Differenz zwischen dem Schwellenpreis oder dem Importrichtwert und dem Warenpreis franko Schweizergrenze unverzollt sowie dem Garantiefondsbeitrag massgebend.
 b.
 
 Für Waren, bei deren Verarbeitung Futtermittel anfallen, ist der Zollansatz
@@ -39,28 +40,29 @@ von Buchstabe a mit dem bei der Verarbeitung anfallenden Futtermittelanteil
 2 Die Oberzolldirektion passt gleichzeitig mit der Anpassung der Zollansätze nach
 
 Absatz 1 die Zollansätze nach Artikel 14 Absatz 3 des Zollgesetzes vom 18. März
-20055 an.6
+20056 an.7
 3 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann für ölhaltige land-
 
-wirtschaftliche Erzeugnisse und Verarbeitungsprodukte aufgrund deren Zusammensetzung Ausbeuteziffern festlegen.7
+wirtschaftliche Erzeugnisse und Verarbeitungsprodukte aufgrund deren Zusammensetzung Ausbeuteziffern festlegen.8
 
 AS 1998 3211
 1
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001 (AS 2001 326).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4975).
 2
 SR 910.1
 3
-Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4975).
 4
-Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4975).
 5
-SR 631.0
-6
 Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
+6
+SR 631.0
 7
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+8
 Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2521).
 
 1
@@ -71,15 +73,15 @@ Landwirtschaft
 
 4 Das
 
-EVD kann für Mischfutter der Tarifnummern8 2309.9011, 2309.9081,
+EVD kann für Mischfutter der Tarifnummern9 2309.9011, 2309.9081,
 2309.9082 und 2309.9089 vorsehen, dass die Zollansätze aufgrund von Standardrezepturen bestimmt werden. Es kann vorsehen, dass die so berechneten Zollansätze
 um einen Zuschlag von maximal 4 Franken je 100 kg für Mischfutter und von
 maximal 8 Franken je 100 kg für Kälbermilch der Tarifnummer 2309.9081 erhöht
-werden.9
+werden.10
 
 5 Ein einmal festgelegter Zuschlag für Mischfutter kann nicht erhöht werden. Der
 
-Zuschlag für Mischfutter kann bis zum 31. Dezember 2011 erhoben werden.10
+Zuschlag für Mischfutter kann bis zum 31. Dezember 2011 erhoben werden.11
 Art. 2
 
 Einfuhr von Grobgetreide zur menschlichen Ernährung
@@ -108,15 +110,15 @@ d.
 
 Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt werden, die sich zur menschlichen Ernährung eignen;
 
-e.11 sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
+e.12 sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
 Ausbeuteziffern nicht erreicht werden; und
-f.12 sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
+f.13 sich verpflichten, bei Speisehafer und Speisegerste mindestens 15 Prozent
 und bei Essmais mindestens 45 Prozent für die menschliche Ernährung zu
 verwenden.
 3 Das Bundesamt entscheidet mittels Verfügung über das Gesuch um die Berechti-
 
 gung.
-Art. 2a13
+Art. 2a14
 
 Zollkontingent Hartweizen
 
@@ -124,12 +126,12 @@ Zollkontingent Hartweizen
 
 verzichtet.
 
-8
 9
 10
 11
 12
 13
+14
 
 2
 
@@ -149,7 +151,7 @@ Einfuhrverordnung Saatgetreide und Futtermittel
 
 2 Zur Einfuhr von Hartweizen zum Zollkontingentsansatz ist berechtigt, wer über
 
-eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198214 verfügt.15
+eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198215 verfügt.16
 3 Aus dem zum Zollkontingentsansatz eingeführten Hartweizen müssen im Durch-
 
 schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
@@ -160,7 +162,7 @@ Durchschnitt eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherste
 
 Hartweizen nur an Personen weiter liefern, die sich gegenüber der Zollverwaltung
 zur Einhaltung der Anforderungen nach Absatz 3 verpflichtet haben.
-Art. 2b16
+Art. 2b17
 
 Zollkontingent Brotgetreide
 
@@ -170,41 +172,45 @@ am Zollkontingent Brotgetreide (Zollkontingent Nr. 27)
 werden in der Reihenfolge der Annahme der Einfuhrdeklarationen zugeteilt.
 2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
 
-réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198217
+réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198218
 verfügt.
-3 Das Bundesamt kann das Zollkontingent durch Verordnung in mehreren Tranchen
+3 Das Zollkontingent wird gemäss Anhang 2 in mehreren Tranchen zeitlich gestaffelt
 
-zeitlich gestaffelt freigeben. Es hört die interessierten Kreise vorgängig an.
-Art. 318
+und zeitlich beschränkt freigeben. Das Bundesamt kann den Anhang 2 ändern. Es
+hört die interessierten Kreise vorgängig an.19
+Art. 2c20
+
+Änderung des Zollkontingents Brotgetreide
+
+Das Eidgenössische Volkswirtschaftsdepartement kann das Zollkontingent Brotgetreide bei ungenügender Versorgung des inländischen Marktes nach Anhörung der
+interessierten Kreise vorübergehend erhöhen.
+Art. 321
 Art. 4
 
 Zollnachzahlung
 
-1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199819
+1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199822
 
 aufgeführten Waren bei der Veranlagung nicht zu Futterzwecken angemeldet, so
-dürfen im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware
-maximal 10 kg zu Futterzwecken verwendet werden; hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD Ausbeuteziffern festgelegt hat.
-Wird die maximale Menge überschritten, so ist auf der Differenzmenge der massgebende Zoll nachzuzahlen.20
-
-14
 15
 16
 17
 18
 19
 20
+21
+22
 
 SR 531
 Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
 der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3531).
 SR 531
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007 (AS 2007 4975).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007 (AS 2007 4975). Gilt bis 30. Juni 2008.
 Aufgehoben durch Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, mit Wirkung
 seit 1. Mai 2007 (SR 631.01).
 SR 916.01
-Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
 
 3
 
@@ -212,17 +218,20 @@ Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 
 Landwirtschaft
 
+dürfen im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware
+maximal 10 kg zu Futterzwecken verwendet werden; hiervon sind diejenigen Verarbeitungsprodukte ausgenommen, für die das EVD Ausbeuteziffern festgelegt hat.
+Wird die maximale Menge überschritten, so ist auf der Differenzmenge der massgebende Zoll nachzuzahlen.23
 1bis Hält ein Verarbeitungsbetrieb die in Artikel 2 Absatz 2 Buchstabe f und in Artikel 2a Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz
 zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
 gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
-feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.21
+feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.24
 1ter Erreicht ein Verarbeitungsbetrieb die in Artikel 2a Absatz 3 festgelegten Ausbeuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen
-Zollansatz der Tarif-Nr. 1101.005922 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.23
+Zollansatz der Tarif-Nr. 1101.005925 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.26
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
 
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
 in den Verarbeitungsbetrieben.
-Art. 524
+Art. 527
 
 Nachträgliche Bezahlung der Zollschuld
 
@@ -237,24 +246,20 @@ Vollzug
 betraut sind.
 2 Die Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom 7. De-
 
-zember 199825 über die Zollbegünstigung für Futtermittel und Ölsaaten.
-Art. 7
-
-Übergangsbestimmung
-
-Für verzollte Waren, die vor dem 1. Juli 1995 auf Pflichtlager gelegt wurden, sind
-die nicht bezahlten Preiszuschläge im Zeitpunkt der Reduktion zu entrichten. Der
-Betrag entspricht dem im Zeitpunkt der Reduktion gültigen Zollansatz.
-
-21
-22
+zember 199828 über die Zollbegünstigung für Futtermittel und Ölsaaten.
 
 23
 24
 25
 
+26
+27
+28
+
 4
 
+Fassung gemäss Anhang 4 Ziff. 52 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
 der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
 Neue Tarif- Nr. gemäss Anhang Ziff. 6 der V vom 1. März 2006 über die Änderung der
@@ -268,9 +273,16 @@ SR 916.112.231
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
-Art. 7a26
+Art. 7
 
 916.112.211
+
+Übergangsbestimmung
+
+Für verzollte Waren, die vor dem 1. Juli 1995 auf Pflichtlager gelegt wurden, sind
+die nicht bezahlten Preiszuschläge im Zeitpunkt der Reduktion zu entrichten. Der
+Betrag entspricht dem im Zeitpunkt der Reduktion gültigen Zollansatz.
+Art. 7a29
 
 Übergangsbestimmung zur Änderung vom 10. Januar 2001
 
@@ -282,7 +294,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-26
+29
 
 Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
@@ -292,7 +304,7 @@ Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
 Landwirtschaft
 
-Anhang27
+Anhang 130
 (Art. 1 Abs. 1, Art. 3 Abs. 1 und 2)
 
 Unterstellte Waren
@@ -351,7 +363,7 @@ Trockene Hülsenfrüchte, ausgelöste, auch geschält oder zerkleinert:
 2013
 2091
 2092
-27
+30
 
 6
 
@@ -376,13 +388,13 @@ Fische), Krebs- und Weichtiere, auch gemahlen, zu Futterzwecken
 
 Warenbezeichnung
 
-Bereinigt gemäss Ziff. I der V vom 26. Mai 1999 (AS 1999 1724), Anhang Ziff. 15
-der V vom 3. Juli 2001 (AS 2001 2091), Anhang Ziff. 6 der V vom 22. Dez. 2004
-über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
-Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der
-EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang Ziff. 6 der
-V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und weiterer
-Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
+Ursprünglich Anhang. Bereinigt gemäss Ziff. I der V vom 26. Mai 1999 (AS 1999 1724),
+Anhang Ziff. 15 der V vom 3. Juli 2001 (AS 2001 2091), Anhang Ziff. 6 der V vom 22.
+Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere
+Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz
+und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Anhang
+Ziff. 6 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
+weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
 (AS 2006 867) sowie Anhang 4 Ziff. II 12 der V vom 28. Juni 2006, in Kraft seit
 1. Jan. 2007 (AS 2006 2995).
 
@@ -2169,3 +2181,52 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 – – – zu Futterzwecken
 – – andere (ausgenommen Tallölfettsäuren):
 – – – zu Futterzwecken
+
+916.112.211
+
+Einfuhrverordnung Saatgetreide und Futtermittel
+
+Anhang 231
+(Art. 2b Abs. 3)
+
+1. Freigabe des Zollkontingentes Brotgetreide
+Zollkontingentsteilmenge
+
+Periode für die Einfuhr zum Kontingentszollansatz
+
+40 000 t brutto
+15 000 t brutto
+15 000 t brutto
+
+1. Januar–31. Dezember
+1. Juli–31. Dezember
+1. Oktober–31. Dezember
+
+2. Freigabe der vorübergehend erhöhten Zollkontingentsmengen
+von Brotgetreide
+Nummer des Zollkontingents
+
+Zollkontingentsteilmenge
+
+Periode für die Einfuhr zum Kontingentszollansatz
+
+27.1
+27.2
+
+30 000 t brutto
+30 000 t brutto
+
+1. November–31. Dezember 2007
+1. Januar–30. Juni 2008
+
+31
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 17. Okt. 2007 (AS 2007 4975).
+
+25
+
+916.112.211
+
+26
+
+Landwirtschaft
