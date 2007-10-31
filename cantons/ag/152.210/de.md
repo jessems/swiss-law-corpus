@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/4270/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/4273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -1431,13 +1431,16 @@ Dem Regierungsrat ist Gelegenheit zur Stellungnahme zu geben.
 2
 Das Büro oder eine Kommission erstattet dem Rat Bericht und stellt
 Antrag.
-§ 92a 3)
-1
-Bis zur Inbetriebnahme einer elektronischen Abstimmungsanlage Abstimmungen
-bezeichnet der Ratspräsident zur Feststellung von Abstimmungsergebnissen vier Stimmenzähler.
-2
-Für die konstituierende Sitzung bezeichnet das älteste der amtsältesten
-Mitglieder des Grossen Rates vier Stimmzähler.
+3
+Bei Änderungen der Steuerungsbereiche wird das im Zeitpunkt der
+Änderung
+laufende
+Rechnungsjahr
+nach
+bisherigem
+Recht
+abgeschlossen. 3)
+§ 92a 4)
 § 93
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am Inkrafttreten
 1. August 1991 in Kraft.
@@ -1448,9 +1451,12 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am Inkrafttre
 2) Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS
 
 1997 S. 83).
-3) Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS
+3) Eingefügt durch Dekret vom 18. September 2007, in Kraft seit 1. November
 
-2005 S. 82).
+2007 (AGS 2007 S. 226).
+4) Aufgehoben durch Dekret vom 18. September 2007, in Kraft seit 1. November
+
+2007 (AGS 2007 S. 226).
 
 27
 
@@ -1474,29 +1480,73 @@ Geschäftsordnung Grosser Rat
 
 152.210
 
-Anhang 2
+Anhang 2 1)
 (Anhang gemäss § 17 Abs. 3)
 Definition der Aufgabenbereiche
-Aufgabenbereich: Grosser Rat
-Beauftragte Instanz: Büro des Grossen Rats
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Sicherstellen des Parlamentsbetriebs und seiner Administration; Betreiben der Protokolldienste für den Grossen Rat und seine Organe; Informieren der Öffentlichkeit über die Angelegenheiten und die Arbeit des
+
+Ordnungsnummer:
+
+010
+
+Aufgabenbereich:
+
+Grosser Rat
+
+Beauftragte Instanz:
+
+Büro des Grossen Rats
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Sicherstellen des Parlamentsbetriebs und
+seiner Administration;
+Betreiben der Protokolldienste für den
+Grossen Rat und seine Organe;
+Informieren der Öffentlichkeit über die
+Angelegenheiten und die Arbeit des
 Grossen Rats.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Rechtsprechung
-Beauftragte Instanz: Leitungsorgan der Gerichte
-Zuständige grossrätliche Fachkommission: Kommission für Justiz
-Stichworte zum Aufgabenbereich:
-Gewährleisten sach- und rechtsrichtige sowie zeitgerechte Beurteilung
-von Streitigkeiten zwischen Privaten oder zwischen Gemeinwesen oder
-zwischen Privaten und Gemeinwesen durch die Gerichte; Beaufsichtigen
-der Geschäftsführung der Bezirksgerichte, der Friedensrichter- und der
-Statthalterämter, der Anwälte sowie der zuständigen Stellen gemäss
-Schuldbetreibungs- und Konkursrecht; Erteilen der Fähigkeitsausweise;
-Durchführen von Konkursverfahren.
-Übertragbarkeit des Globalbudgets: Nein
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+100
+
+Aufgabenbereich:
+
+Zentrale Dienstleistungen und kantonale
+Projekte
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Führen der Generalsekretariate der
+Departemente für die Departementsvorsteher und die Organisation;
+Kontenführung für den Regierungsrat;
+Leiten kantonaler Projekte für politische
+Behörden, Verwaltung und Bevölkerung.
+
+1) Fassung gemäss Dekret vom 18. September 2007, in Kraft seit 1. November
+
+2007 (AGS 2007 S. 226).
 
 29
 
@@ -1504,71 +1554,142 @@ Durchführen von Konkursverfahren.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Finanzaufsicht
-Beauftragte Instanz: Finanzkontrolle
-Zuständige grossrätliche Fachkommission: Kommission für
-Aufgabenplanung und Finanzen
-Stichworte zum Aufgabenbereich:
-Gewährleisten einer unabhängigen Überprüfung der Führung des Finanzhaushalts durch die Behörden auf Ordnungsmässigkeit, Rechtmässigkeit,
-Zweckmässigkeit und Sparsamkeit, Wirtschaftlichkeit sowie Wirksamkeit.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Zentrale Stabsleistungen
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Gestalten der Abläufe für den Regierungsrat, zwischen Regierungsrat
-und Grossem Rat und bei Wahlen und Abstimmungen; Informieren und
-dokumentieren des Regierungsrats, des Grossen Rats und der
-Bevölkerung im Sinne des Öffentlichkeitsprinzips; Rechtsberatung des
-Regierungsrats und des Grossen Rats; Erarbeiten der Strategie für die
-Langfristplanung des Regierungsrats und Aufgabencontrolling;
-Strategische Beratung und Koordination der Aussenbeziehungen.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Zentrale Dienstleistungen und kantonale Projekte
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Führen der Generalsekretariate der Departemente und der Staatskanzlei
-für die Departementsvorsteher, den Staatsschreiber und die Organisation;
-Schlichten von personalrechtlichen Streitigkeiten; Kontenführung für den
-Regierungsrat; Leiten kantonaler Projekte für politische Behörden,
-Verwaltung und Bevölkerung.
-Übertragbarkeit des Globalbudgets: Nein
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+120
+
+Aufgabenbereich:
+
+Zentrale Stabsleistungen
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Gestalten
+der
+Abläufe
+für
+den
+Regierungsrat, zwischen Regierungsrat
+und Grossem Rat und bei Wahlen und
+Abstimmungen;
+Führen des Generalsekretariats der
+Staatskanzlei für den Staatsschreiber und
+die Organisation;
+Schlichten von personalrechtlichen
+Streitigkeiten;
+Informieren und dokumentieren des
+Regierungsrats, des Grossen Rats und der
+Bevölkerung im Sinne des
+Öffentlichkeitsprinzips;
+Rechtsberatung des Regierungsrats und
+des Grossen Rats sowie
+verwaltungsinterne Rechtspflege;
+Erarbeiten der Strategie für die
+Langfristplanung des Regierungsrats;
+Bearbeiten und koordinieren von
+Aufgaben- und Finanzplan, Budget und
+Jahresbericht sowie Durchführen des
+Aufgabencontrollings, zusammen mit dem
+Departement Finanzen und Ressourcen;
+Strategische Beratung und Koordination
+der Aussenbeziehungen.
+
+Übertragbarkeit des
+Globalbudgets:
 
 30
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+210
+
+Aufgabenbereich:
+
+Polizeiliche Sicherheit
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Bekämpfen der Kriminalität;
 
 152.210
 
-Aufgabenbereich: Polizeiliche Sicherheit
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-öffentliche Sicherheit
-Stichworte zum Aufgabenbereich:
-Bekämpfen der Kriminalität; Aufrechterhalten der öffentlichen Ordnung;
-Schutz der Rechtsgüter der einzelnen Personen und Kontrolle des Verkehrs zur Gewährleistung der Sicherheit der Bevölkerung.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Verkehrszulassung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-öffentliche Sicherheit
-Stichworte zum Aufgabenbereich:
-Periodische Prüfung von Fahrzeugen; Prüfung von Lenkerinnen und Lenkern; Entzug von Ausweisen und Inkasso der Motorfahrzeugabgaben,
-damit nur verkehrstaugliche und berechtigte Fahrzeuge sowie befähigte
-Personen am Strassenverkehr teilnehmen.
-Übertragbarkeit des Globalbudgets: Ja
-Aufgabenbereich: Strafverfolgung und Strafvollzug
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-öffentliche Sicherheit
-Stichworte zum Aufgabenbereich:
-Führen von Strafuntersuchungen und Anklage von Straftaten; Vollzug
-von Strafen und Massnahmen zum Schutze der Bevölkerung vor
-Kriminalität und zur Reduktion des Risikos von Rückfällen der Verurteilten.
-Übertragbarkeit des Globalbudgets: Nein
+Aufrechterhalten der öffentlichen
+Ordnung;
+Schutz der Rechtsgüter der einzelnen
+Personen und Kontrolle des Verkehrs zur
+Gewährleistung der Sicherheit der
+Bevölkerung.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+215
+
+Aufgabenbereich:
+
+Verkehrszulassung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Periodische Prüfung von Fahrzeugen;
+Prüfung von Lenkerinnen und Lenkern;
+Entzug von Ausweisen und Inkasso der
+Motorfahrzeugabgaben,
+damit
+nur
+verkehrstaugliche
+und
+berechtigte
+Fahrzeuge sowie befähigte Personen am
+Strassenverkehr teilnehmen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Ja
 
 31
 
@@ -1576,69 +1697,162 @@ Kriminalität und zur Reduktion des Risikos von Rückfällen der Verurteilten.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Migration
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-öffentliche Sicherheit
-Stichworte zum Aufgabenbereich:
-Erteilen oder verweigern von Aufenthalts- und Arbeitsbewilligungen zur
-Steuerung des Ausländerbestandes und für die Anstellung von qualifizierten ausländischen Arbeitskräften durch die Wirtschaft; Anordnung
-und Vollzug von Wegweisungen zur Verhinderung der Anwesenheit von
-Personen ohne Aufenthaltsberechtigung.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Arbeitssicherheit und arbeitsmarktliche Integration
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Volkswirtschaft und Abgaben
-Stichworte zum Aufgabenbereich:
-Beraten und vermitteln von Stellensuchenden; Sicherstellung des
-Angebots an arbeitsmarktlichen Massnahmen zur Förderung der Wiedereingliederung in den Arbeitsmarkt; Gewährung von Arbeitslosenentschädigungen zur Verhinderung von finanziellen Notlagen der Stellensuchenden; Kontrolle der Einhaltung der rechtlichen Vorschriften des
-Arbeitsmarkts.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Registerführung und Rechtsaufsicht
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Volkswirtschaft und Abgaben
-Stichworte zum Aufgabenbereich:
-Führen von Registern und Aufsicht über die Einhaltung von gesetzlichen
-Bestimmungen zur Gewährleistung der Rechtssicherheit betreffend
-Gesellschafts-, Grundstück- und Personendaten sowie zur Sicherstellung
-der Leistungsfähigkeit von Personalvorsorgeeinrichtungen und Stiftungen.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+220
+
+Aufgabenbereich:
+
+Strafverfolgung und Strafvollzug
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Führen von Strafuntersuchungen
+Anklage von Straftaten;
+
+und
+
+Vollzug von Strafen und Massnahmen zum
+Schutze der Bevölkerung vor Kriminalität
+und zur Reduktion des Risikos von
+Rückfällen der Verurteilten.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+225
+
+Aufgabenbereich:
+
+Migration
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Erteilen oder verweigern von Aufenthaltsund Arbeitsbewilligungen zur Steuerung
+des Ausländerbestandes und für die
+Anstellung
+von
+qualifizierten
+ausländischen Arbeitskräften durch die
+Wirtschaft;
+Anordnung
+und
+Vollzug
+von
+Wegweisungen zur Verhinderung der
+Anwesenheit
+von
+Personen
+ohne
+Aufenthaltsberechtigung;
+Bekämpfen der Schwarzarbeit.
+
+Übertragbarkeit des
+Globalbudgets:
 
 32
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+230
+
+Aufgabenbereich:
+
+Arbeitssicherheit und arbeitsmarktliche
+Integration
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Volkswirtschaft und
+Abgaben
+
+Stichworte zum
+Aufgabenbereich:
+
+Beraten und vermitteln von
+Stellensuchenden;
 
 152.210
 
-Aufgabenbereich: Gemeindeaufsicht und Finanzausgleich
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Ausüben der rechtlichen und finanziellen Aufsicht zur Sicherstellung des
-ordnungsgemässen Funktionierens der Gemeinden und der Gemeindeverbände; Gewähren von Leistungen des Finanzausgleichs zur Förderung
-einer ausgewogenen Steuerbelastung, Leistungsfähigkeit und Entwicklung der Gemeinden.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Volksschule
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Vermitteln von Kenntnissen, Fähigkeiten und Fertigkeiten in einem sinnschaffenden und motivierenden Lernklima in der leistungsorientierten
-Volksschule; Schülerinnen und Schüler erwerben die Grundlage für eine
-weiterführende Ausbildung, zu ihrer Integration in die demokratische
-Gesellschaft und für ihren Berufs- und Lebenserfolg.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich : Sonderschulung, Heime und Werkstätten
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Fördern, schulen, betreuen und beschäftigen von Menschen mit besonderen Betreuungsbedürfnissen in ambulanter oder stationärer Form zur
-schulischen, beruflichen und sozialen Integration.
-Übertragbarkeit des Globalbudgets: Nein
+Sicherstellung des Angebots an
+arbeitsmarktlichen Massnahmen zur
+Förderung der Wiedereingliederung in den
+Arbeitsmarkt;
+Gewährung von Arbeitslosenentschädigungen zur Verhinderung von
+finanziellen Notlagen der Stellensuchenden;
+Kontrolle der Einhaltung der rechtlichen
+Vorschriften des Arbeitsmarkts.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+235
+
+Aufgabenbereich:
+
+Registerführung und Rechtsaufsicht
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Volkswirtschaft und
+Abgaben
+
+Stichworte zum
+Aufgabenbereich:
+
+Führen von Registern und Aufsicht über
+die Einhaltung von gesetzlichen
+Bestimmungen zur Gewährleistung der
+Rechtssicherheit betreffend Gesellschafts-,
+Grundstück- und Personendaten sowie zur
+Sicherstellung der Leistungsfähigkeit von
+Personalvorsorgeeinrichtungen und
+Stiftungen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 33
 
@@ -1646,66 +1860,149 @@ schulischen, beruflichen und sozialen Integration.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Berufsbildung und Mittelschule
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Vermitteln von Kenntnissen, Fähigkeiten und Fertigkeiten in einem sinnschaffenden und motivierenden Lernklima in der leistungsorientierten
-Sekundarstufe II; Lernende erwerben die Grundlage für ihren Studien-,
-Berufs-, und Lebenserfolg.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Hochschulen
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Vermitteln von fachlichen, interdisziplinären, methodischen und ethischen Kenntnissen, Fähigkeiten und Fertigkeiten in qualitativ herausragenden Studiengängen; Studierende erwerben die Grundlage für eine
-hochqualifizierte verantwortungsvolle Arbeit in Wirtschaft, Wissenschaft
-und Gesellschaft.
-Übertragbarkeit des Globalbudgets: Ja
-Aufgabenbereich: Bildungsberatung und Ausbildungsbeiträge
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Informieren, beraten sowie begleiten in Bezug auf Schul-, Berufs-, Studien-, Ausbildungsbeitrags- oder Laufbahnfragen zur chancengerechten
-Integration nach individuellen Fähigkeiten und Möglichkeiten. Die
-Dienste stehen auch Lehrpersonen, Institutionen und Behörden offen.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+240
+
+Aufgabenbereich:
+
+Gemeindeaufsicht und Finanzausgleich
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Ausüben der rechtlichen und finanziellen
+Aufsicht zur Sicherstellung des
+ordnungsgemässen Funktionierens der
+Gemeinden und der Gemeindeverbände;
+Gewähren von Leistungen des
+Finanzausgleichs zur Förderung einer
+ausgewogenen Steuerbelastung,
+Leistungsfähigkeit und Entwicklung der
+Gemeinden.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+245
+
+Aufgabenbereich:
+
+Standortförderung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Volkswirtschaft und
+Abgaben
+
+Stichworte zum
+Aufgabenbereich:
+
+Stärken des Wirtschafts- und
+Wohnstandorts Aargau durch gezielte
+Verbesserung der Rahmenbedingungen für
+Unternehmen und Privatpersonen;
+Betreuen der ansässigen Unternehmen;
+Fördern von Neugründungen und
+akquireren von wertschöpfungsstarken
+und/oder arbeitsplatzschaffenden
+Unternehmen aus dem Ausland.
+
+Übertragbarkeit des
+Globalbudgets:
 
 34
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+310
+
+Aufgabenbereich:
+
+Volksschule
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Vermitteln von Kenntnissen, Fähigkeiten
+und Fertigkeiten in einem sinnschaffenden
+und motivierenden Lernklima in der
+leistungsorientierten Volksschule;
 
 152.210
 
-Aufgabenbereich: Sport, Jugend
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Anleitung der Jugendlichen zu Freude an geistiger und körperlicher
-Bewegung, gesundem Leben und sozialer Integration mit Sportangeboten
-in Schulen und Vereinen; Sport- und Jugendorganisationen werden
-vernetzt und unterstützt.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Kultur
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Bildung,
-Kultur und Sport
-Stichworte zum Aufgabenbereich:
-Fördern und nutzen des kreativen Potentials der Kulturschaffenden und
-Kulturträger durch Vernetzung, Evaluation und Unterstützung der kulturellen Aktivitäten; Erforschen, bewahren und vermitteln von Werken und
-Kulturgütern; Sichern und archivieren von Unterlagen des politischen
-Lebens.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Sozialversicherungen
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Führen einer Ausgleichskasse im Bundesauftrag.
-Übertragbarkeit des Globalbudgets: Nein
+Schülerinnen und Schüler erwerben die
+Grundlage für eine weiterführende
+Ausbildung, zu ihrer Integration in die
+demokratische Gesellschaft und für ihren
+Berufs- und Lebenserfolg.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+315
+
+Aufgabenbereich:
+
+Sonderschulung, Heime und Werkstätten
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Fördern, schulen, betreuen und
+beschäftigen von Menschen mit
+besonderen Betreuungsbedürfnissen in
+ambulanter oder stationärer Form zur
+schulischen, beruflichen und sozialen
+Integration.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 35
 
@@ -1713,63 +2010,145 @@ Führen einer Ausgleichskasse im Bundesauftrag.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich : Standortmarketing und Wirtschaftsförderung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Volkswirtschaft und Abgaben
-Stichworte zum Aufgabenbereich:
-Unterstützung der wirtschaftlichen Entwicklung und Stärkung des
-Arbeitsmarkts im Wirtschaftsraum Aargau durch pflegen von ansässigen
-Unternehmen; Gezieltes Akquirieren von Unternehmen im Ausland und
-fördern von Neugründungen; Erleichtern der Kontakte zwischen
-Wirtschaft und Behörden durch den Betrieb einer gemeinsamen Anlaufstelle; Bearbeiten und analysieren von wirtschaftlichen Fragestellungen
-für Parlament, Regierungsrat und Verwaltung.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Controlling und Finanzen
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Aufgabenplanung und Finanzen
-Stichworte zum Aufgabenbereich:
-Bearbeiten und koordinieren von Aufgaben- und Finanzplan, Budget und
-Jahresbericht; Durchführen des Finanz- und Aufgabencontrollings; Aufbereiten von finanzpolitischen Grundlagen und bearbeiten von finanzpolitischen Projekten; Konzipieren und betreuen des Rechnungswesens
-und der entsprechenden Informatiksysteme; Sicherstellen des CashManagements und der Tresorerie.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+320
+
+Aufgabenbereich:
+
+Berufsbildung und Mittelschule
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Vermitteln von Kenntnissen, Fähigkeiten
+und Fertigkeiten in einem sinnschaffenden
+und motivierenden Lernklima in der
+leistungsorientierten Sekundarstufe II;
+Lernende erwerben die Grundlage für
+ihren Studien-, Berufs-, und Lebenserfolg.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+325
+
+Aufgabenbereich:
+
+Hochschulen
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Gewährleisten des Angebots an
+Studienplätzen, die für eine
+hochqualifizierte, verantwortungsvolle
+Arbeit in Wirtschaft, Wissenschaft und
+Gesellschaft befähigen;
+Fördern des Wissens- und
+Technologietransfers zur Entwicklung des
+Standorts Aargau.
+
+Übertragbarkeit des
+Globalbudgets:
 
 36
 
+Ja
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+330
+
+Aufgabenbereich:
+
+Bildungsberatung und
+Ausbildungsbeiträge
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Informieren, beraten sowie begleiten in
+Bezug auf Schul-, Berufs-, Studien-,
+Ausbildungsbeitrags- oder Laufbahnfragen
+zur chancengerechten Integration nach
+individuellen Fähigkeiten und
+Möglichkeiten.
 
 152.210
 
-Aufgabenbereich: Zentrale Informatikdienste
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Aufbauen, unterhalten und betreiben der zentralen IT-Infrastruktur und
-der Kommunikationsnetze; Unterstützen und pflegen der Querschnittsanwendungen und interkantonalen IT-Lösungen sowie anbieten
-einer Basisausbildung; Sicherstellen einer hohen Verfügbarkeit, des
-Datenschutzes und der Datensicherheit für die kantonale Verwaltung,
-Anstalten und Gemeinden.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Personal
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Gestalten von Grundlagen zur Realisierung einer ganzheitlichen, zeitgemässen und sozialen Personal- und Lohnpolitik; Entwickeln und
-betreuen von Führungsinstrumenten; Erbringen von zentralen
-Dienstleistungen zur Unterstützung der dezentralen Personalarbeit.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Steuern
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Volkswirtschaft und Abgaben
-Stichworte zum Aufgabenbereich:
-Veranlagung und Bezug der Steuern natürlicher Personen für Bund und
-Kanton; Veranlagung, Revision und Bezug der Steuern juristischer
-Personen für Bund und Kanton; Bewerten von Liegenschaften und Wertschriften; Erarbeiten von Grundlagen für die Finanzplanung.
-Übertragbarkeit des Globalbudgets: Nein
+Die Dienste stehen auch Lehrpersonen,
+Institutionen und Behörden offen.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+335
+
+Aufgabenbereich:
+
+Sport, Jugend
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Anleitung der Jugendlichen zu Freude an
+geistiger und körperlicher Bewegung,
+gesundem Leben und sozialer Integration
+mit Sportangeboten in Schulen und
+Vereinen; Sport- und
+Jugendorganisationen werden vernetzt und
+unterstützt.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 37
 
@@ -1777,68 +2156,96 @@ Personen für Bund und Kanton; Bewerten von Liegenschaften und Wertschriften; Er
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Landwirtschaft
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-Volkswirtschaft und Abgaben
-Stichworte zum Aufgabenbereich:
-Vollzug der Agrarpolitik von Bund und Kanton zur Entwicklung einer
-leistungs- und wettbewerbsfähigen, markt-, tier- und umweltgerecht
-produzierenden Landwirtschaft sowie zur Förderung des ökologischen
-Ausgleichs.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Wald, Jagd und Fischerei
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Vollzug der Wald-, Jagd- und Fischereigesetzgebung von Bund und Kanton; Erhalten und schützen des Waldes; Fördern einer nachhaltigen
-Waldbewirtschaftung; Schützen und fördern der Wild- und Wassertiere
-sowie deren Lebensräume; Verpachten der Jagdreviere und Fischenzen;
-Bewirtschaften des Staatswaldes.
-Übertragbarkeit des Globalbudgets: Ja
-Aufgabenbereich: Asylbetreuung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Vollzug von Bundesgesetzen zur Gewährleistung der Fürsorge von Asylsuchenden in Bezug auf Obdach, Ernährung, Kleidung und medizinische
-Grundversorgung.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+340
+
+Aufgabenbereich:
+
+Kultur
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Bildung, Kultur und Sport
+
+Stichworte zum
+Aufgabenbereich:
+
+Fördern und nutzen des kreativen
+Potentials der Kulturschaffenden und
+Kulturträger durch Vernetzung, Evaluation
+und Unterstützung der kulturellen
+Aktivitäten;
+Erforschen, bewahren und vermitteln von
+Werken und Kulturgütern;
+Sichern und archivieren von Unterlagen
+des politischen Lebens.
+
+Übertragbarkeit des
+Globalbudgets:
 
 38
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+410
+
+Aufgabenbereich:
+
+Finanzen, Controlling und Statistik
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Aufgabenplanung und
+Finanzen
+
+Stichworte zum
+Aufgabenbereich:
+
+Bearbeiten und koordinieren von
+Aufgaben- und Finanzplan, Budget und
+Jahresbericht;
 
 152.210
 
-Aufgabenbereich: Soziale Sicherheit
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Vollzug von Bundesgesetzen zur Unterstützung von Hilfesuchenden, die
-für ihren Lebensunterhalt und den ihrer Familienangehörigen nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen können;
-Durchsetzen von Rückerstattungsansprüchen des Kantons; Vollzug des
-Bundesgesetzes für Opferhilfe zur Unterstützung von Personen, die
-Opfer einer Straftat wurden.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Gesundheitsversorgung in den Bereichen der Akutmedizin, Spezialmedizin und Langzeitbetreuung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Sicherstellen und steuern der medizinischen Angebote im Kanton Aargau
-in den Bereichen der stationären Akut-, Spezial- und Langzeitversorgung; Vollzug der im KVG geregelten Verbilligung der
-Krankenkassenprämien.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Gesundheitsschutz, Gesundheitsvorsorge, ärztliche
-Aufsicht und diverse Bereiche Gesundheitsversorgung Humanmedizin
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Schützen und fördern der Gesundheit; Vorbeugen vor Krankheiten der
-Bevölkerung durch Überwachungs-, Bewilligungs-, Beratungs-, Vollzugs-, Konzeptions- und Führungsaufgaben im Bereich des ambulanten
-Gesundheitswesens und der Suchtberatung und -therapie; Vollzug der im
-KVG geregelten ausserkantonalen Hospitalisation.
-Übertragbarkeit des Globalbudgets: Nein
+Durchführen des Finanz- und
+Aufgabencontrollings, zusammen mit der
+Staatskanzlei;
+Aufbereiten von finanzpolitischen
+Grundlagen und bearbeiten von
+finanzpolitischen Projekten;
+Durchführen der zentralen Betreuung der
+Beteiligungen;
+Konzipieren und betreuen des
+Rechnungswesens und der entsprechenden
+Informatiksysteme;
+Sicherstellen des Cash-Managements und
+der Tresorerie;
+Durchführen von statistischen Erhebungen
+im Auftrag von Bund und Kanton;
+Bereitstellen von statistischen
+Informationen und
+Entscheidungsgrundlagen für
+Öffentlichkeit, Politik, Regierung und
+Verwaltung.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 39
 
@@ -1846,68 +2253,148 @@ KVG geregelten ausserkantonalen Hospitalisation.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Gesundheitsschutz und Prävention Veterinärmedizin
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Vollzug von Bundesgesetzen zum Schutze der Bevölkerung durch verhindern und bekämpfen von Seuchenausbrüchen in Tierbeständen;
-Überwachen von Schlachtanlagen und Fleischkontrollorganen;
-Sicherstellen des Schutzes der Tiere in Tierhaltungen.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Sicherheit von Lebensmitteln, Wasser, Chemikalien
-und Organismen
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Gesundheit und Sozialwesen
-Stichworte zum Aufgabenbereich:
-Sicherstellen des Gesundheits- und Umweltschutzes und Schutz vor
-Täuschungen für die Bevölkerung in den Bereichen Lebensmittel, Trinkwasser, Badewasser, Gebrauchsgegenstände, Chemikalien und Organismen.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Militär und Bevölkerungsschutz
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-öffentliche Sicherheit
-Stichworte zum Aufgabenbereich:
-Vollziehen der Gesetzgebungen von Bund und Kanton im Bereich Militär und Bevölkerungsschutz zum Schutze der Bevölkerung vor den Auswirkungen von ausserordentlichen Lagen; Sicherstellen der Einsatzbereitschaft zur Bewältigung von Katastrophen, Notlagen, schweren
-Mangellagen sowie kriegerischen Ereignissen in der Schweiz.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+420
+
+Aufgabenbereich:
+
+Personal
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Gestalten von Grundlagen zur Realisierung
+einer ganzheitlichen, zeitgemässen und
+sozialen Personal- und Lohnpolitik;
+Entwickeln und betreuen von
+Führungsinstrumenten;
+Erbringen von zentralen Dienstleistungen
+zur Unterstützung der dezentralen
+Personalarbeit.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+425
+
+Aufgabenbereich:
+
+Steuern
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Volkswirtschaft und
+Abgaben
+
+Stichworte zum
+Aufgabenbereich:
+
+Veranlagung und Bezug der Steuern
+natürlicher und juristischer Personen für
+Bund und Kanton;
+Bewerten von Liegenschaften und
+Wertschriften;
+Erarbeiten von Grundlagen für
+Finanzplanung und Steuerpolitik.
+
+Übertragbarkeit des
+Globalbudgets:
 
 40
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+430
+
+Aufgabenbereich:
+
+Hochbauten
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Abdecken der Raumbedürfnisse der
+kantonalen Institutionen zu
+Marktkonditionen und unter Wahrung
+kultureller Aspekte;
 
 152.210
 
-Aufgabenbereich: Raumentwicklung und Recht
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Schaffen und umsetzen der Grundlagen und Rahmenbedingungen zur
-nachhaltigen Nutzung und Entwicklung der Siedlungsgebiete und der
-Landschaft als attraktiven, vernetzten Wirtschafts- und Lebensraum mit
-hoher Wohnqualität; Sicherstellen der rechtmässigen Verfahren und der
-grenzüberschreitenden Zusammenarbeit.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Energie
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Unterstützen der effizienten Energienutzung; Nutzung einheimischer
-erneuerbarer Energien; Schaffen von Rahmenbedingungen für die
-Sicherstellung einer rationellen, sparsamen und wertigkeitsgerechten
-Energieversorgung; Wahren der finanziellen und ökologischen Interessen
-des Kantons bei der Nutzung von Energieerzeugungsanlagen.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Umweltschutz
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Veranlassen von vorsorglichen Massnahmen und Sanierungen im Vollzug des geltenden Rechts zum Schutz der natürlichen Lebensgrundlagen
-Boden, Luft, Wasser, und damit zum Schutz des Menschen und seiner
-natürlichen Umwelt vor übermässigen schädlichen oder lästigen Einwirkungen.
-Übertragbarkeit des Globalbudgets: Nein
+Gewährleistung des Substanzwerterhalts
+kantonseigener Liegenschaften.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+435
+
+Aufgabenbereich:
+
+Zentrale Informatikdienste
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Aufbauen, unterhalten und betreiben der
+zentralen IT-Infrastruktur und der
+Kommunikationsnetze;
+Unterstützen und pflegen der
+Querschnittsanwendungen und
+interkantonalen IT-Lösungen sowie
+anbieten einer Basisausbildung;
+Sicherstellen einer hohen Verfügbarkeit,
+des Datenschutzes und der Datensicherheit
+für die kantonale Verwaltung, Anstalten
+und Gemeinden.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 41
 
@@ -1915,55 +2402,747 @@ natürlichen Umwelt vor übermässigen schädlichen oder lästigen Einwirkungen.
 
 Geschäftsordnung Grosser Rat
 
-Aufgabenbereich: Umweltentwicklung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Schützen und unterstützen der Entwicklung der einheimischen Flora und
-Fauna durch ökologische Aufwertung der Landschaft, des Kulturlands
-und der Gewässer; Gewährleistung der umweltverträglichen Gewässernutzung und des Hochwasserschutzes im Interesse eines attraktiven
-Lebens-, Wirtschafts- und Wohnraums und der Bevölkerung.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Umweltsanierung
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Sanieren von belasteten Standorten und der natürlichen Lebensgrundlagen Boden, Luft, Wasser, für die der Kanton massnahmenpflichtig ist, um die Sicherheit des Lebensraums zu gewährleisten
-und die Entwicklung des Lebens-, Wirtschafts- und Wohnraums zu
-unterstützen.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Verkehrsangebot
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Sicherstellen der Mobilität durch eine verkehrsträgerübergreifende, wirtschaftliche und nachhaltige Verkehrsentwicklung und durch ein attraktives und marktgerechtes Verkehrsangebot, welche die Entwicklung des
-Lebens-, Wirtschafts- und Wohnraums unterstützen.
-Übertragbarkeit des Globalbudgets: Nein
+Ordnungsnummer:
+
+440
+
+Aufgabenbereich:
+
+Landwirtschaft
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Volkswirtschaft und
+Abgaben
+
+Stichworte zum
+Aufgabenbereich:
+
+Umsetzen der Agrarpolitik von Bund und
+Kanton zur Entwicklung einer leistungsund wettbewerbsfähigen sowie nachhaltig
+produzierenden Landwirtschaft;
+Miwirken in den mit der Agrarpolitik
+vernetzten Bereichen Raumnutzung, Tier-,
+Umwelt- und Gewässerschutz sowie
+Nahrungsmittelsicherheit.
+
+Übertragbarkeit des
+Globalbudgets:
 
 42
 
+Nein
+
 Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+510
+
+Aufgabenbereich:
+
+Soziale Sicherheit
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Vollzug von Bundesgesetzen sowie des
+kantonalen Sozialhilfe- und
+Präventionsgesetzes (SPG) zur
+Unterstützung von Hilfesuchenden, die für
+ihren Lebensunterhalt und den ihrer
+Familienangehörigen nicht hinreichend
+oder nicht rechtzeitig aus eigenen Mitteln
+aufkommen können;
 
 152.210
 
-Aufgabenbereich: Verkehrsinfrastruktur
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für Umwelt,
-Bau, Verkehr, Energie und Raumordnung
-Stichworte zum Aufgabenbereich:
-Sicherstellen der Mobilität durch einen ökonomisch und ökologisch ausgewogenen Bau, Betrieb und Substanzwerterhalt einer der Allgemeinheit
-dienenden und sicheren Verkehrsinfrastruktur.
-Übertragbarkeit des Globalbudgets: Nein
-Aufgabenbereich: Hochbau
-Beauftragte Instanz: Regierungsrat
-Zuständige grossrätliche Fachkommission: Kommission für
-allgemeine Verwaltung
-Stichworte zum Aufgabenbereich:
-Abdecken der Raumbedürfnisse der kantonalen Institutionen zu
-Marktkonditionen und unter Wahrung kultureller Aspekte; Gewährleistung des Substanzwerterhalts kantonseigener Liegenschaften.
-Übertragbarkeit des Globalbudgets: Nein
+Durchsetzen von
+Rückerstattungsansprüchen des Kantons;
+Vollzug des Bundesgesetzes für Opferhilfe
+zur Unterstützung von Personen, die Opfer
+einer Straftat wurden;
+Vollzug des Bundesgesetzes über die
+Gleichstellung von Männern und Frauen.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
 
 43
+
+152.210
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+515
+
+Aufgabenbereich:
+
+Betreuung Asylsuchende
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Gewährleisten der Sozialhilfe für
+Asylsuchende (Obdach, Ernährung,
+Kleidung und medizinische
+Grundversorgung).
+Gewährleisten der Nothilfe für illegale
+Personen (Personen mit
+Nichteintretensentscheid und rechtsgültig
+Abgewiesene).
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+520
+
+Aufgabenbereich:
+
+Gesundheitsschutz, Gesundheitsvorsorge,
+ärztliche Aufsicht und diverse Bereiche
+Gesundheitsversorgung Humanmedizin
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Schützen und fördern der Gesundheit;
+Vorbeugen vor Krankheiten der
+Bevölkerung durch Überwachungs-,
+Bewilligungs-, Beratungs-, Vollzugs-,
+Konzeptions- und Führungsaufgaben im
+Bereich des ambulanten
+Gesundheitswesens und der Suchtberatung
+und -therapie;
+Vollzug der im KVG geregelten
+ausserkantonalen Hospitalisation.
+
+Übertragbarkeit des
+Globalbudgets:
+
+44
+
+Nein
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+533
+
+Aufgabenbereich:
+
+Verbraucherschutz
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Sicherstellen des Gesundheits- und
+Umweltschutzes und Schutz vor
+Täuschungen für die Bevölkerung in den
+Bereichen Lebensmittel, Trink- und
+Badewasser, Gebrauchsgegenstände,
+Messwesen, Chemikalien und Organismen;
+
+152.210
+
+Schutz der Bevölkerung durch Verhindern
+und Bekämpfen von Seuchenausbrüchen in
+Tierbeständen;
+Überwachen von Schlachtanlagen und
+Fleischkontrollorganen sowie Sicherstellen
+des Schutzes der Tiere in Tierhaltungen.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+535
+
+Aufgabenbereich:
+
+Gesundheitsversorgung in den Bereichen
+der Akutzmedizin, Spezialmedizin und
+Langzeitbetreuung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Sicherstellen und steuern der
+medizinischen Angebote im Aargau in den
+Bereichen der stationären Akut-, Spezialund Langzeitversorgung;
+Vollzug der im KVG geregelten
+Verbilligung der Krankenkassenprämien.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+45
+
+152.210
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+540
+
+Aufgabenbereich:
+
+Militär und Bevölkerungsschutz
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Vollziehen der Gesetzgebungen von Bund
+und Kanton im Bereich Militär und
+Bevölkerungsschutz zum Schutze der
+Bevölkerung vor den Auswirkungen von
+ausserordentlichen Lagen;
+Sicherstellen der Einsatzbereitschaft zur
+Bewältigung von Katastrophen, Notlagen,
+schweren Mangellagen sowie
+kriegerischen Ereignissen in der Schweiz.
+
+46
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+545
+
+Aufgabenbereich:
+
+Sozialversicherungen
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Gesundheit und
+Sozialwesen
+
+Stichworte zum
+Aufgabenbereich:
+
+Führen einer Ausgleichskasse im
+Bundesauftrag.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+610
+
+Aufgabenbereich:
+
+Raumentwicklung und Recht
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Schaffen und umsetzen der Grundlagen
+und Rahmenbedingungen zur nachhaltigen
+Nutzung und Entwicklung der
+Siedlungsgebiete und der Landschaft als
+attraktiven, vernetzten Wirtschafts- und
+Lebensraum mit hoher Wohnqualität;
+
+152.210
+
+Sicherstellen der rechtmässigen Verfahren
+und der grenzüberschreitenden
+Zusammenarbeit.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+615
+
+Aufgabenbereich:
+
+Energie
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Unterstützen der effizienten
+Energienutzung;
+Nutzung einheimischer erneuerbarer
+Energien;
+Schaffen von Rahmenbedingungen für die
+Sicherstellung einer rationellen, sparsamen
+und wertigkeitsgerechten
+Energieversorgung;
+Wahren der finanziellen und ökologischen
+Interessen des Kantons bei der Nutzung
+von Energieerzeugungsanlagen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+47
+
+152.210
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+620
+
+Aufgabenbereich:
+
+Umweltschutz
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Veranlassen von vorsorglichen
+Massnahmen und Sanierungen im Vollzug
+des geltenden Rechts zum Schutz der
+natürlichen Lebensgrundlagen Boden,
+Luft, Wasser, und damit zum Schutz des
+Menschen und seiner natürlichen Umwelt
+vor übermässigen schädlichen oder
+lästigen Einwirkungen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+625
+
+Aufgabenbereich:
+
+Umweltentwicklung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Schützen und unterstützen der
+Entwicklung der einheimischen Flora und
+Fauna durch ökologische Aufwertung der
+Landschaft, des Kulturlands und der
+Gewässer;
+Gewährleistung der umweltverträglichen
+Gewässernutzung und des
+Hochwasserschutzes im Interesse eines
+attraktiven Lebens-, Wirtschafts- und
+Wohnraums.
+
+Übertragbarkeit des
+Globalbudgets:
+
+48
+
+Nein
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+630
+
+Aufgabenbereich:
+
+Umweltsanierung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Sanieren von belasteten Standorten und der
+natürlichen Lebensgrundlagen Boden,
+Luft, Wasser, für die der Kanton
+massnahmenpflichtig ist, um die Sicherheit
+des Lebensraums zu gewährleisten und die
+Entwicklung des Lebens-, Wirtschafts- und
+Wohnraums zu unterstützen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+635
+
+Aufgabenbereich:
+
+Verkehrsangebot
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Sicherstellen der Mobilität durch eine
+verkehrsträgerübergreifende,
+wirtschaftliche und nachhaltige
+Verkehrsentwicklung und durch ein
+attraktives und marktgerechtes
+Verkehrsangebot, welche die Entwicklung
+des Lebens-, Wirtschafts- und Wohnraums
+unterstützen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+152.210
+
+49
+
+152.210
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+640
+
+Aufgabenbereich:
+
+Verkehrsinfrastruktur
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Sicherstellen der Mobilität durch einen
+ökonomisch und ökologisch
+ausgewogenen Bau, Betrieb und
+Substanzwerterhalt einer der
+Allgemeinheit dienenden und sicheren
+Verkehrsinfrastruktur.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+645
+
+Aufgabenbereich:
+
+Wald, Jagd und Fischerei
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Umwelt, Bau, Verkehr,
+Energie und Raumordnung
+
+Stichworte zum
+Aufgabenbereich:
+
+Vollzug der Wald-, Jagd- und
+Fischereigesetzgebung von Bund und
+Kanton;
+Erhalten und schützen des Waldes;
+Fördern einer nachhaltigen
+Waldbewirtschaftung;
+Schützen und fördern der Wild- und
+Wassertiere sowie deren Lebensräume;
+Verpachten der Jagdreviere und
+Fischenzen;
+Bewirtschaften des Staatswaldes.
+
+Übertragbarkeit des
+Globalbudgets:
+
+50
+
+Ja
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+710
+
+Aufgabenbereich:
+
+Rechtsprechung
+
+Beauftragte Instanz:
+
+Leitungsorgan der Gerichte
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Justiz
+
+Stichworte zum
+Aufgabenbereich:
+
+Gewährleisten sach- und rechtsrichtige
+sowie zeitgerechte Beurteilung von
+Streitigkeiten zwischen Privaten oder
+zwischen Gemeinwesen oder zwischen
+Privaten und Gemeinwesen durch die
+Gerichte;
+
+152.210
+
+Beaufsichtigen der Geschäftsführung der
+Bezirksgerichte, der Friedensrichter- und
+der Statthalterämter, der Anwälte sowie
+der zuständigen Stellen gemäss
+Schuldbetreibungs- und Konkursrecht;
+Erteilen der Fähigkeitsausweise;
+Durchführen von Konkursverfahren.
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+810
+
+Aufgabenbereich:
+
+Finanzaufsicht
+
+Beauftragte Instanz:
+
+Finanzkontrolle
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für Aufgabenplanung und
+Finanzen
+
+Stichworte zum
+Aufgabenbereich:
+
+Gewährleisten einer unabhängigen
+Überprüfung der Führung des
+Finanzhaushalts durch die Behörden auf
+Ordnungsmässigkeit, Rechtmässigkeit,
+Zweckmässigkeit und Sparsamkeit,
+Wirtschaftlichkeit sowie Wirksamkeit.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+51
+
+152.210
+
+Geschäftsordnung Grosser Rat
+
+Ordnungsnummer:
+
+820
+
+Aufgabenbereich:
+
+Öffentlichkeitsprinzip und Datenschutz
+
+Beauftragte Instanz:
+
+Beauftragte Person für Öffentlichkeit und
+Datenschutz
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für allgemeine Verwaltung
+
+Stichworte zum
+Aufgabenbereich:
+
+Überwachen der Anwendung der
+Vorschriften über das
+Öffentlichkeitsprinzip und den
+Datenschutz;
+Beraten von Behörden bei der Anwendung
+der Vorschriften über das
+Öffentlichkeitsprinzip und den
+Datenschutz;
+Erteilen von Auskünften an Private über
+ihre Rechte und Vermittlung zwischen
+Behörden und Privaten.
+
+Übertragbarkeit des
+Globalbudgets:
+
+52
+
+Nein
