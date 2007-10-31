@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20070901-it-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20071101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 1° settembre 2007)
+del 17 novembre 1999 (Stato 1° novembre 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -426,8 +426,8 @@ Obiettivi e funzioni
 
 1 L’Ufficio federale di polizia (fedpol) è l’autorità competente della Confederazione
 
-in materia di polizia. Esso persegue, mediante provvedimenti preventivi, repressivi e
-collaterali, in particolare gli obiettivi seguenti:
+in materia di polizia e di servizio d’informazione interno. Esso persegue, mediante
+provvedimenti preventivi, repressivi e collaterali, in particolare gli obiettivi seguenti:24
 a.
 
 proteggere lo Stato di diritto svizzero e i suoi fondamenti democratici;
@@ -441,53 +441,49 @@ c.
 lottare contro la criminalità, in particolare contro i reati il cui perseguimento
 è di competenza della Confederazione;
 
-d.
-
-proteggere autorità, istituzioni, edifici e informazioni posti sotto la responsabilità della Confederazione nonché persone, edifici e beni per i quali sussiste
-un obbligo di protezione in virtù del diritto internazionale pubblico;
-
-e.
-
-intrattenere e potenziare i contatti con le autorità estere e internazionali di
-sicurezza, di polizia e di perseguimento penale.
+d.25 proteggere le autorità e gli edifici della Confederazione nonché le persone e
+gli edifici per i quali sussiste un obbligo di protezione in virtù del diritto
+internazionale pubblico;
+e.26 intrattenere e potenziare i contatti con i servizi d’informazione e le autorità
+di sicurezza, di polizia e di perseguimento penale esteri e internazionali.
 2 Per conseguire tali obiettivi, fedpol svolge le funzioni seguenti:
 
 21
 22
 23
+24
+25
+26
 
 a.
+
+dirige il servizio d’informazione interno;
+
+b.
 
 attua misure volte a tutelare la sicurezza interna, per quanto tali compiti rientrino nelle competenze della Confederazione, e dirige a tal fine
 1. il Centro di analisi per questioni nell’ambito della sicurezza interna,
 2. il Centro federale di situazione;
 
-b.
+c.
 
 è l’autorità di polizia giudiziaria della Confederazione;
 
-c.
+d.
 
 coordina e sostiene le indagini intercantonali e internazionali;
 
-d.
+e.
 
 dirige gli Uffici centrali di polizia criminale conformemente al diritto nazionale e internazionale;
 
-e.
-
-garantisce lo scambio di informazioni di polizia a livello internazionale con i
-partner esteri e gli organi internazionali;
-
-f.
-
-fornisce prestazioni a favore delle autorità federali e cantonali di sicurezza,
-di polizia e di perseguimento penale e si adopera per l’ulteriore sviluppo di
-prestazioni di tal genere;
 Introdotta dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 RS 211.112.2, 211.432.1, 221.411, 331
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 
 7
 
@@ -495,7 +491,18 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 200
 
 Cancelleria federale e Dipartimenti federali
 
+f.
+
+garantisce lo scambio di informazioni di polizia a livello internazionale con i
+partner esteri e gli organi internazionali;
+
 g.
+
+fornisce prestazioni a favore delle autorità federali e cantonali di sicurezza,
+di polizia e di perseguimento penale e si adopera per l’ulteriore sviluppo di
+prestazioni di tal genere;
+
+h.
 
 garantisce una strategia cooperativa unitaria, partecipa a strumenti di polizia
 internazionali e promuove il loro sviluppo, rappresenta gli interessi di polizia
@@ -503,9 +510,10 @@ del Paese in seno a organi nazionali, internazionali e sovranazionali e collabor
 della tecnologia, con autorità svizzere ed estere di sicurezza e di polizia e
 sostiene tali autorità;
 
-h.
+i.
 
-dirige il Servizio federale di sicurezza.
+valuta la minaccia a cui sono esposte le persone e gli edifici che ha l’incarico
+di proteggere e ordina le misure di protezione necessarie.27
 
 Art. 10
 
@@ -516,7 +524,7 @@ Compiti speciali
 a.
 
 gli Uffici centrali seguenti:
-1. armi24,
+1.28 armi,
 2. materiale nucleare,
 3. materiale bellico,
 4. esplosivi e pirotecnica;
@@ -529,24 +537,40 @@ c.
 
 l’Ufficio centrale nazionale INTERPOL;
 
-d.
+d.29 il centro nazionale di contatto con Europol;
+e.30 la Centrale d’allarme per ricevere le comunicazioni e gli allarmi provenienti
+dagli edifici civili della Confederazione, ventiquattro ore su ventiquattro,
+sette giorni su sette;
+f.31 il Centro audizioni della Confederazione;
+g.32 l’Ufficio di comunicazione in materia di riciclaggio di denaro;
+h.33 il servizio comune di coordinazione della Confederazione e dei Cantoni per
+la lotta contro la criminalità su Internet, l’individuazione dell’abuso punibile
+di Internet, la coordinazione delle procedure d’indagine e l’analisi della criminalità su Internet (SCOCI);
 
-una Centrale operativa ventiquattro ore su ventiquattro, sette giorni su sette;
+27
+28
+29
+30
+31
+32
+33
 
-e.
+8
 
-il Centro audizioni della Confederazione;
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotta dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Originaria lett. e.
+Originaria lett. f.
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 
-f.
+Organizzazione del Dipartimento federale di giustizia e polizia
 
-l’Ufficio di comunicazione in materia di riciclaggio di denaro;
+172.213.1
 
-g.
-
-il Servizio di coordinazione della Confederazione e dei Cantoni per la lotta
-contro la criminalità su Internet, l’individuazione dell’abuso punibile di
-Internet, la coordinazione delle procedure d’indagine e l’analisi della criminalità su Internet.
-
+i.34 il centro di situazione e d’analisi in materia di servizio d’informazione della
+Centrale d’annuncio e d’analisi per la sicurezza dell’informazione MELANI.
 2 Dirige il Servizio di coordinazione contro la tratta di esseri umani e il traffico di
 
 migranti con la partecipazione di tutti i servizi federali e cantonali interessati e a
@@ -555,27 +579,14 @@ questo scopo dirige il relativo ufficio centrale.
 
 materia di documenti di legittimazione e dirige il Servizio di coordinazione
 nell’ambito dei documenti d’identità e di legittimazione.
-4 Adempie compiti in materia di polizia degli stranieri connessi alla sicurezza inter-
+4 Adempie i compiti in materia di diritto degli stranieri connessi alla sicurezza interna.35
+5 Stabilisce i requisiti degli addetti alla sicurezza del traffico aereo, dirige la loro
 
-na.
-5 Coordina le misure per prevenire i reati a bordo di aerei svizzeri nel traffico aereo
-
-commerciale internazionale, dirige la formazione degli addetti alla sicurezza e
-determina il loro impiego nel traffico aereo.
+formazione ed è responsabile del loro impiego. Elabora rapporti di analisi sui rischi e
+sulle minacce che riguardano il loro impiego.36
 6 Illustra la situazione della sicurezza e assicura la prontezza d’intervento perma-
 
 nente dei suoi stati maggiori di crisi.
-
-24
-
-8
-
-Art. 39 della LF del 20 giu. 1997 sulle armi (RS 514.54).
-
-Organizzazione del Dipartimento federale di giustizia e polizia
-
-172.213.1
-
 7 Assicura la prontezza d’intervento permanente dello Stato maggiore Presa d’ostag-
 
 gi e ricatto e, in caso d’intervento, ne dirige il nucleo operativo.
@@ -590,6 +601,41 @@ promuovere la pace e rafforzare il rispetto dei diritti umani.
 10 Tratta questioni e domande d’informazioni in materia di polizia, guida le relazioni
 
 internazionali di polizia e cura la collaborazione di polizia con i tribunali internazionali.
+11 Dirige dal punto di vista amministrativo i centri comuni di cooperazione doganale
+e di polizia di Ginevra e Chiasso.37
+12 D’intesa con il DFAE, è responsabile dell’invio, dell’impiego e della direzione
+degli addetti di polizia. È fatto salvo il potere d’impartire istruzioni del capomissione.38
+13 Contribuisce al rilevamento e alla valutazione dei dati importanti in materia di
+
+sicurezza in occasione dei controlli di sicurezza relativi alle persone.39
+14 Esercita la vigilanza sui laboratori forensi di analisi del DNA e sui laboratori che
+allestiscono profili del DNA in materia civile e amministrativa.40
+
+34
+35
+36
+37
+38
+39
+40
+
+Introdotta dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Nuovo testo giusta il n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+
+9
+
+172.213.1
+
+Cancelleria federale e Dipartimenti federali
+
+15 D’intesa con il DFAE e le autorità cantonali, dirige e coordina gli interventi del
+Disaster Victim Identification Team (DVI) svizzero all’estero.41
+
 Art. 11
 
 Competenze speciali
@@ -597,16 +643,22 @@ Competenze speciali
 1 Fedpol è competente per pronunciare divieti d’entrata in Svizzera nei riguardi di
 
 stranieri che compromettono la sicurezza interna o esterna del Paese. Previa consultazione del DFAE, trasmette i casi politicamente rilevanti e le proposte di espulsione
-dalla Svizzera secondo l’articolo 121 capoverso 2 della Costituzione federale25 al
+dalla Svizzera secondo l’articolo 121 capoverso 2 della Costituzione federale42 al
 Dipartimento; quest’ultimo li può sottoporre per decisione al Consiglio federale.
 2 Dirige, in Svizzera e all’estero, le ricerche di persone e di cose nonché di persone
 
 scomparse.
 3 È l’autorità di decisione per i documenti d’identità richiesti all’estero secondo la
 
-legge del 22 giugno 200126 sui documenti d’identità.
+legge del 22 giugno 200143 sui documenti d’identità.
+4 Prende provvedimenti in collaborazione con i Cantoni per prevenire la violenza in
 
-Sezione 5:27 Ufficio federale della migrazione
+occasione di manifestazioni sportive.44
+5 È responsabile della messa al sicuro, del sequestro e della confisca del materiale di
+
+propaganda con contenuti che incitano alla violenza.45
+
+Sezione 5:46 Ufficio federale della migrazione
 Art. 12
 
 Obiettivi e funzioni
@@ -617,9 +669,14 @@ derazione in materia di immigrazione ed emigrazione, di diritto degli stranieri,
 diritto d’asilo e dei rifugiati nonché di cittadinanza svizzera. Esso persegue in particolare gli obiettivi seguenti:
 a.
 
-25
-26
-27
+41
+42
+43
+44
+45
+46
+
+10
 
 garantire una politica degli stranieri coerente, segnatamente per quanto concerne:
 1. l’ammissione e la dimora di stranieri in esecuzione degli obblighi di
@@ -628,16 +685,18 @@ ricongiungimento familiare,
 2. l’ammissione di manodopera straniera, tenuto conto degli interessi globali dell’economia, delle possibilità di integrazione professionale e
 sociale a lungo termine e delle esigenze scientifiche e culturali della
 Svizzera;
+
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 RS 101
 RS 143.1
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787).
 Nuovo testo giusta il n. I dell’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
 
-9
+Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
-
-Cancelleria federale e Dipartimenti federali
 
 b.
 
@@ -710,20 +769,19 @@ sostiene i Cantoni nell’esecuzione di allontanamenti.
 nazionale e internazionale ed elabora le basi decisionali per la politica del Consiglio
 federale in materia di migrazione.
 
-10
-
-Organizzazione del Dipartimento federale di giustizia e polizia
-
-Art. 13
+11
 
 172.213.1
+Art. 13
+
+Cancelleria federale e Dipartimenti federali
 
 Compiti speciali
 
 1 L’UFM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati
 
 internazionali concernenti la libera circolazione delle persone e il domicilio.
-Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.28
+Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.47
 
 2
 
@@ -744,21 +802,23 @@ cittadinanza svizzera.
 
 2 È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni
 
-cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.29
+cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.48
 3 È competente in materia di riconoscimento di apolidi.
 
-Sezione 6:30 ...
+Sezione 6:49 ...
 Art. 15 e 16
 
-Sezione 7:31 ...
+Sezione 7:50 ...
 Art. 17 e 18
 
-28
+47
 
-29
+48
 
-30
-31
+49
+50
+
+12
 
 Nuovo testo giusta il n. I 3 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze
 nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L
@@ -770,20 +830,18 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogata dal n. II 2 dell’O del 25 giu. 2003 (RU 2003 2122).
 Abrogata dal n. I dell’O del 28 giu. 2000 (RU 2000 1849).
 
-11
+Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-Cancelleria federale e Dipartimenti federali
-
-Sezione 8: Ufficio federale di metrologia32
+Sezione 8: Ufficio federale di metrologia51
 Art. 19
 
 Obiettivi e funzioni
 
 1 L’Ufficio federale di metrologia (METAS) è l’autorità competente della Confe-
 
-derazione in materia di metrologia.33 Esso persegue in particolare gli obiettivi
+derazione in materia di metrologia.52 Esso persegue in particolare gli obiettivi
 seguenti:
 a.
 
@@ -795,7 +853,7 @@ mettere a disposizione le infrastrutture e le competenze metrologiche e di
 valutazione della conformità necessarie all’economia svizzera o assicurarne
 la mediazione.
 
-2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:34
+2 Per conseguire tali obiettivi, il METAS assolve le funzioni seguenti:53
 
 a.
 
@@ -815,13 +873,13 @@ valide a livello internazionale e sufficientemente precise e offre loro possibil
 
 d.
 
-...35
+...54
 
 Art. 20
 
 Compiti speciali
 
-1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:36
+1 Oltre alle sue funzioni principali, il METAS assolve i compiti seguenti:55
 
 a.
 
@@ -829,23 +887,21 @@ aiuta altri servizi federali e i Cantoni a risolvere problemi metrologici;
 
 b.
 
-...37
+...56
 
-c.38 assicura il segretariato della Commissione federale di metrologia.
-2 Il METAS39 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
+c.57 assicura il segretariato della Commissione federale di metrologia.
+2 Il METAS58 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
 
-delle misure conformemente al Trattato del 20 maggio 187540 sullo stabilimento di
+delle misure conformemente al Trattato del 20 maggio 187559 sullo stabilimento di
 un Ufficio internazionale di pesi e misure.
-32
-33
-34
-35
-36
-37
-38
-39
-
-12
+51
+52
+53
+54
+55
+56
+57
+58
 
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
@@ -857,14 +913,16 @@ Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuova abbraviazione giusta il n. I dell’O del 4 dic. 2000 (RU 2001 265). Di detta
 modifica é stato tenuto conto in tutto il presente testo.
 
-Organizzazione del Dipartimento federale di giustizia e polizia
+13
 
 172.213.1
+
+Cancelleria federale e Dipartimenti federali
 
 3 Rappresenta inoltre la Svizzera in seno al Comitato dell’Organizzazione inter-
 
 nazionale di metrologia legale conformemente alla Convenzione del 12 ottobre
-195541 istitutiva di un’Organizzazione internazionale di metrologia legale.
+195560 istitutiva di un’Organizzazione internazionale di metrologia legale.
 Art. 21
 
 Competenze speciali
@@ -873,9 +931,9 @@ Competenze speciali
 
 di valutazione della conformità di strumenti e procedure di misurazione nell’ambito
 di accordi internazionali.
-2 ...42
+2 ...61
 
-Sezione 9:43 ...
+Sezione 9:62 ...
 Art. 22 a 24
 
 Capitolo 3: Unità dell’Amministrazione federale decentralizzata
@@ -901,13 +959,15 @@ a.
 
 esecuzione di sentenze della Corte penale federale;
 
-b. e c. ...44
+b. e c. ...63
 
-40
-41
-42
-43
-44
+59
+60
+61
+62
+63
+
+14
 
 RS 0.941.291
 RS 0.941.290
@@ -915,16 +975,14 @@ Abrogato dal n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Abrogata dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
 Abrogate dal n. I dell’O del 19 dic. 2003, con effetto dal 1° feb. 2004 (RU 2004 433).
 
-13
+Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-Cancelleria federale e Dipartimenti federali
-
-d.45 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
+d.64 decisione circa l’autorizzazione di perseguire penalmente funzionari federali,
 nella misura in cui tale decisione sia delegata al MPC dall’articolo 7
-capoverso 1 dell’ordinanza del 30 dicembre 195846 concernente la legge sulla responsabilità;
-...47.
+capoverso 1 dell’ordinanza del 30 dicembre 195865 concernente la legge sulla responsabilità;
+...66.
 
 e.
 Art. 27
@@ -943,27 +1001,25 @@ diritto estero e di diritto internazionale, l’Istituto svizzero di diritto com
 (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
 perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197848 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197867 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199549 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199568 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti50.
+compiti conformemente alle leggi e agli accordi internazionali vigenti69.
 2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
 
 affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
 
-45
-46
-47
+64
+65
+66
 
-48
-49
-50
-
-14
+67
+68
+69
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
@@ -975,15 +1031,17 @@ RS 425.1
 RS 172.010.31
 RS 172.010.31, 231-232.23, 0.231-0.232.162
 
-Organizzazione del Dipartimento federale di giustizia e polizia
+15
 
 172.213.1
 
+Cancelleria federale e Dipartimenti federali
+
 3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
 
-Tribunale federale.51
+Tribunale federale.70
 
-Sezione 4:52 Autorità federale di sorveglianza dei revisori
+Sezione 4:71 Autorità federale di sorveglianza dei revisori
 Art. 29a
 1 L’Autorità
 
@@ -994,8 +1052,8 @@ di società con azioni quotate in borsa e per la concessione dell’assistenza a
 
 2 Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si
 
-basano sulla legge del 16 dicembre 200553 sui revisori, sull’ordinanza del 22 agosto
-200754 sui revisori e sui pertinenti accordi internazionali.
+basano sulla legge del 16 dicembre 200572 sui revisori, sull’ordinanza del 22 agosto
+200773 sui revisori e sui pertinenti accordi internazionali.
 
 Capitolo 4: Disposizioni finali
 Art. 30
@@ -1009,100 +1067,101 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-51
+70
 
-52
-53
-54
+71
+72
+73
+
+16
 
 Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
 in vigore dal 1° gen. 2007 (RU 2006 4705).
-Introdotta dal n. II 2 dell'all. all'O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Introdotta dal n. II 2 dell’all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
 RS 221.302
 RS 221.302
 
-15
+Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
-
-Cancelleria federale e Dipartimenti federali
-
 Allegato
 (art. 30)
 
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197755 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
+Ordinanza del 7 settembre 197774 sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
 
-1. Ordinanza dell’11 agosto 199956 concernente la Commissione
+1. Ordinanza dell’11 agosto 199975 concernente la Commissione
 svizzera di ricorso in materia d’asilo
 Art. 17 Titolo e cpv. 1
 ...
 
-2. Ordinanza del 9 maggio 197957 sui compiti dei dipartimenti,
+2. Ordinanza del 9 maggio 197976 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Art. 6 e 7
 Abrogati
 
-3. Ordinanza del 28 marzo 199058 sulle competenze delegate ai
+3. Ordinanza del 28 marzo 199077 sulle competenze delegate ai
 dipartimenti e agli uffici loro subordinati (ordinanza sulla delega
 di competenze)
 Art. 9–14
 Abrogati
 
-55
-56
-57
+74
+75
+76
 
-58
-
-16
+77
 
 [RU 1977 1549]
-RS 142.317. La modifica qui appresso è inserita nell’O menzionata.
+[RU 1999 2413, 2000 291, 2001 2197, 2004 1659. RU 2006 4705 n. I 1]
 [RU 1979 684, 1983 1051, 1987 1026, 1990 606 art. 30 n. 1 1535 1611,
 1992 2 art. 2 lett. b 366 art. 31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2,
 2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1244 art. 12 n. 1 1837 art. 19 n. 1]
 [RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3,
 2000 243 all. n. 4 291 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2]
 
-Organizzazione del Dipartimento federale di giustizia e polizia
+17
 
 172.213.1
 
-4. Ordinanza del 30 dicembre 195859 concernente la legge
+Cancelleria federale e Dipartimenti federali
+
+4. Ordinanza del 30 dicembre 195878 concernente la legge
 sulla responsabilità
 Art. 7 cpv. 1
 ...
 
-5. Ordinanza del 25 novembre 199860 sull’organizzazione del Governo e
+5. Ordinanza del 25 novembre 199879 sull’organizzazione del Governo e
 dell’Amministrazione
 Allegato
 ...
 
-6. Ordinanza del 25 febbraio 199861 sul materiale bellico
+6. Ordinanza del 25 febbraio 199880 sul materiale bellico
 Sostituzione di un’espressione
 Negli articoli 13 capoverso 2, 14 capoverso 1 e 20 e nel titolo dell’articolo 20,
 l’espressione «Ministero pubblico della Confederazione» è sostituita da «Ufficio
 federale di polizia».
 
-7. Ordinanza del 14 novembre 197362 sulla navigazione aerea
+7. Ordinanza del 14 novembre 197381 sulla navigazione aerea
 Art. 122c cpv. 3
 ...
 
-8. Ordinanza del 26 marzo 198063 sugli esplosivi
+8. Ordinanza del 26 marzo 198082 sugli esplosivi
 Art. 5 cpv. 2
 ...
 
-59
-60
-61
-62
-63
+78
+79
+80
+81
+82
+
+18
 
 RS 170.321. La modificazione qui appresso è inserita nell’O menzionata.
 RS 172.010.1. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -1110,14 +1169,19 @@ RS 514.511
 RS 748.01. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 n. 9. RU 2001 334 art. 120]
 
-17
+Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
+
 Art. 15 cpv. 2
 ...
 Art. 89 cpv. 2–6
 Abrogati
 
-18
+19
+
+172.213.1
+
+20
 
 Cancelleria federale e Dipartimenti federali
