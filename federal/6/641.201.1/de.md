@@ -5,29 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/55"
 title: "Verordnung des EFD vom 30. Januar 2002 über elektronische Daten und Informationen (ElDI-V)"
 short: "ElDI-V"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/55/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-55-20020301-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/55/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-55-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-641.201.1
 Verordnung des EFD
-über elektronisch übermittelte Daten und Informationen
-(ElDI-V)
-vom 30. Januar 2002 (Stand am 19. Februar 2002)
+über elektronische Daten und Informationen1
+
+641.201.1
+
+vom 30. Januar 2002 (Stand am 1. November 2007)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf Artikel 45 der Verordnung vom 29. März 20001 zum Bundesgesetz über
+gestützt auf Artikel 45 der Verordnung vom 29. März 20002 zum Bundesgesetz über
 die Mehrwertsteuer (MWSTGV),
 verordnet:
-
-Art. 1
+Art. 13
 
 Gegenstand und Zweck
 
-Diese Verordnung regelt die technischen, organisatorischen sowie verfahrenstechnischen Anforderungen an die Beweiskraft und Kontrolle von elektronisch oder in
-vergleichbarer Weise übermittelten und aufbewahrten Daten und Informationen
-(elektronische Daten) nach den Bestimmungen der Artikel 43 und 44 MWSTGV.
+Diese Verordnung regelt die technischen, organisatorischen und verfahrenstechnischen Anforderungen an die Beweiskraft und die Kontrolle von elektronisch oder in
+vergleichbarer Weise erzeugten Daten und Informationen (elektronische Daten)
+nach den Artikeln 43 und 44 MWSTGV.
 Art. 2
 
 Begriffe
@@ -44,23 +44,60 @@ Prüfungen am Sitz der Eidgenössischen Steuerverwaltung von Daten, die ihr
 durch die Steuerpflichtigen auf Grund des geltenden Rechts zugänglich zu
 machen sind.
 
-2 Als digitale Signatur im Sinne dieser Verordnung gelten nur Signaturen, die:
+2 Als elektronische Signatur im Sinne dieser Verordnung gelten fortgeschrittene
 
+Signaturen nach Artikel 2 Buchstabe b des Bundesgesetzes vom 19. Dezember
+20034 über die elektronische Signatur (ZertES), die folgende Bedingungen erfüllen:
 a.
 
-auf einem Zertifikat beruhen, das nach den Bestimmungen der Verordnung
-vom 12. April 20002 über Dienste der elektronischen Zertifizierung
-(ZertDV) ausgegeben wurde;
+Sie beruhen auf einem Zertifikat, das von einer gemäss Artikel 3 ZertES anerkannten Anbieterin von Zertifizierungsdiensten unter Einhaltung der
+Pflichten im Sinne des 5. Abschnittes ZertES ausgestellt wurde und folgende
+Angaben enthält:
+1. die Seriennummer,
+2. den Namen der natürlichen oder juristischen Person, die den Signaturprüfschlüssel innehat,
+3. den Signaturprüfschlüssel,
+
+AS 2002 259
+1
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+2
+SR 641.201
+3
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+4
+SR 943.03
+
+1
+
+641.201.1
+
+Steuern
+
+4.
+5.
+
+die Gültigkeitsdauer,
+den Namen, den Niederlassungsstaat und die fortgeschrittene elektronische Signatur der Anbieterin von Zertifizierungsdiensten, durch die das
+Zertifikat ausgestellt wurde;
 
 b.
 
-auf einem Zertifikat beruhen, das von einem nach Artikel 3 ff. ZertDV anerkannten Zertifizierungsdiensteanbieter stammt; und
+Die Anforderungen für die Generierung von Signatur- und Signaturprüfschlüsseln nach Artikel 6 Absatz 1 ZertES sowie die Anforderungen an
+Signaturerstellungseinheiten nach Artikel 6 Absatz 2 Buchstaben b und c
+ZertES sind erfüllt.5
 
-c.
+3 Diesen elektronischen Signaturen gleichgestellt sind elektronische Signaturen, die
 
-mit Mitteln erzeugt werden, die der Inhaber unter seiner alleinigen Kontrolle
-halten kann.
+die Bestimmungen gemäss Artikel 14 Absatz 2bis des Obligationenrechts6 erfüllen,
+sofern sie keine Einschränkungen enthalten, die die Verwendung zu Zwecken dieser
+Verordnung ausschliessen.7
 
+4 Die Eidgenössische Steuerverwaltung kann technische und administrative Vor-
+
+schriften für fortgeschrittene Signaturen und Zertifikate nach Absatz 2, namentlich
+deren Erzeugung, Ausgabe sowie Verwendung erlassen.8
 Art. 3
 
 Beweiskraft
@@ -68,38 +105,46 @@ Beweiskraft
 1 Die in Artikel 43 Absatz 1 MWSTGV verlangten Voraussetzungen für die Be-
 
 weiskraft elektronischer Daten sind erfüllt, sofern:
-AS 2002 259
-1
-SR 641.201
-2
-SR 784.103
-
-1
-
-641.201.1
-
-Mehrwertsteuer
-
-a.
-
-die Übermittlung und Aufbewahrung von Daten mittels digitaler Signatur
-abgesichert ist;
-
+a.9 die Übermittlung und Aufbewahrung von Daten mittels elektronischer Signatur abgesichert ist;
 b.
 
 das durch einen Zertifizierungsdiensteanbieter gemäss den Bestimmungen
 von Artikel 2 Absatz 2 ausgestellte Zertifikat zum Zeitpunkt der Signaturerstellung gültig war;
 
-c.
+c.10 die elektronischen Daten nach abgeschlossener Übermittlung, spätestens
+aber vor ihrer Verwendung, mittels Verifikation der elektronischen Signatur
+auf Integrität, Authentizität und Signaturberechtigung geprüft werden und
+das Ergebnis dokumentiert ist;
 
-die elektronischen Daten spätestens vor ihrer Verwendung mittels Verifikation der digitalen Signatur auf Integrität, Authentizität und Signaturberechtigung geprüft werden und das Ergebnis dokumentiert ist;
+5
+6
+7
+8
+9
+10
 
-d.
+2
 
-der zur Überprüfung der digitalen Signatur notwendige öffentliche Schlüssel
-mit den abgesicherten Daten aufbewahrt wird; dies gilt auch für das durch
-einen anerkannten Anbieter von Zertifizierungsdiensten ausgestellte Zertifikat gemäss Buchstabe b, sofern letzteres nicht veröffentlicht wurde;
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+SR 220
+Eingefügt durch Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+Eingefügt durch Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
 
+Elektronische Daten und Informationen
+
+641.201.1
+
+d.11 der zur Überprüfung der elektronischen Signatur notwendige öffentliche
+Schlüssel mit den abgesicherten Daten aufbewahrt wird; dies gilt auch für
+das durch einen anerkannten Anbieter von Zertifizierungsdiensten ausgestellte Zertifikat gemäss Buchstabe b, sofern Letzteres nicht veröffentlicht
+wurde;
 e.
 
 bei Einsatz von Kryptographietechniken der Schlüssel zur Entschlüsselung
@@ -113,14 +158,16 @@ g.
 
 die Schlüssel im Zeitpunkt ihrer Verwendung unzweifelhaft als sicher betrachtet werden konnten.
 
-2 Elektronisch übermittelte Daten, die der Leistungsempfänger an die Adresse des
+2 Elektronische Daten, die der Leistungsempfänger an die Adresse des Leistungserb-
 
-Leistungserbringers richtet (z.B. Gutschriftserteilung) oder die er im Namen und für
-Rechnung des Leistungserbringers erstellt (Self-billing), bedürfen einer Empfangsbestätigung durch den Leistungserbringer. Diese muss die Voraussetzungen nach
-Absatz 1 erfüllen und eindeutig Bezug auf die empfangenen Daten nehmen.
-3 Eine Empfangsbestätigung nach Absatz 2 ist ebenfalls erforderlich, wenn der Leistungserbringer den Nachweis, dass der Leistungsempfänger seinen Wohn- oder Geschäftssitz im Ausland hat, einzig aufgrund elektronisch übermittelter Daten geltend
+ringers richtet (z.B. Gutschriftserteilung) oder die er im Namen und für Rechnung
+des Leistungserbringers erstellt (Self-billing), bedürfen einer Empfangsbestätigung
+durch den Leistungserbringer. Diese muss die Voraussetzungen nach Absatz 1
+erfüllen und eindeutig Bezug auf die empfangenen Daten nehmen.12
+3 Eine Empfangsbestätigung nach Absatz 2 ist ebenfalls erforderlich, wenn der Leis-
+
+tungserbringer den Nachweis, dass der Leistungsempfänger seinen Wohn- oder Geschäftssitz im Ausland hat, einzig aufgrund elektronisch übermittelter Daten geltend
 machen will.
-
 Art. 4
 
 Datensicherheit
@@ -129,25 +176,39 @@ Datensicherheit
 
 verarbeitenden Daten, welche für die Steuererhebung relevant sein können, erfasst
 werden und zudem nicht unbemerkt unterdrückt oder verändert werden können.
-2 Sämtliche Datenbestände und Datenverarbeitungssysteme, die für die Steuererhebung und diesbezügliche Kontrollen durch die Eidgenössische Steuerverwaltung
+2 Sämtliche Datenbestände und Datenverarbeitungssysteme, die für die Steuererhe-
+
+bung und diesbezügliche Kontrollen durch die Eidgenössische Steuerverwaltung
 relevant sein können, sind mittels systematischer Verzeichnisse sowie ausreichender
 Zugriffs- und Zugangskontrollen vor deren Unauffindbarkeit, unberechtigten Veränderung, Vernichtung sowie Diebstahl angemessen zu schützen.
-
 Art. 5
 
 Prüfbarkeit
 
-1 Für jedes Datenverarbeitungssystem (z. B. Buchführungssystem) ist eine Verfah-
+1 Für jedes Datenverarbeitungssystem (z.B. Buchführungssystem) ist eine Verfah-
 
-rensdokumentation zu erstellen. Umfang und Aufbau dieser Verfahrensdokumentation sind so zu gestalten, dass ein buchhaltungs-kundiger Dritter die Funktionsweise
+rensdokumentation zu erstellen. Für deren Ausgestaltung und Umfang gelten sinngemäss die Bestimmungen von Artikel 4 Absatz 1 der Geschäftsbücherverordnung
+vom 24. April 200213.14
 
-2
+11
+12
+13
+14
 
-Elektronisch übermittelte Daten und Informationen
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+SR 221.431
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+
+3
 
 641.201.1
 
-des Datenverarbeitungssystems, für das sie erstellt wurde, ohne zusätzliche Abklärungen verstehen kann.
+Steuern
+
 2 Stammdaten und (Steuer-)Tabellen sind zu dokumentieren. Die Lebensdauer der
 
 Einträge und alle Änderungen derselben sind festzuhalten und zu kommentieren.
@@ -155,7 +216,8 @@ Ebenso ist sicherzustellen, dass sie ohne unzumutbare zeitliche Verzögerung les
 reproduziert werden können.
 3 Die Verwendung von Schlüsselzahlen und Codes ist ausschliesslich für Artikelbe-
 
-zeichnungen zulässig und setzt voraus, dass deren Bedeutung sowohl beim Absender als auch beim Empfänger von Daten jederzeit eindeutig und ohne unzumutbare
+zeichnungen zulässig und setzt voraus, dass deren Bedeutung sowohl beim Absender
+als auch beim Empfänger von Daten jederzeit eindeutig und ohne unzumutbare
 zeitliche Verzögerung festgestellt werden kann.
 Art. 6
 
@@ -164,9 +226,13 @@ Wiedergabe
 1 Die Steuerpflichtigen haben zu gewährleisten, dass die für die Steuererhebung re-
 
 levanten Daten und die zu ihrem Verständnis erforderlichen Arbeitsanweisungen
-und sonstigen Organisationsunterlagen wie Tabelleneinstellungen ohne unzumutbare zeitliche Verzögerung lesbar gemacht werden können. Sie sind zudem verpflichtet, die zu deren Verständnis erforderlichen Unterlagen vorzulegen und nötigenfalls ohne Hilfsmittel lesbare Reproduktionen beizubringen.
-2 Die für die Steuererhebung relevanten gespeicherten Daten sind bei ihrer Wiedergabe inhaltlich unverändert und vollständig sowie leicht verständlich darzustellen.
+und sonstigen Organisationsunterlagen wie Tabelleneinstellungen ohne unzumutbare
+zeitliche Verzögerung lesbar gemacht werden können. Sie sind zudem verpflichtet,
+die zu deren Verständnis erforderlichen Unterlagen vorzulegen und nötigenfalls
+ohne Hilfsmittel lesbare Reproduktionen beizubringen.
+2 Die für die Steuererhebung relevanten gespeicherten Daten sind bei ihrer Wieder-
 
+gabe inhaltlich unverändert und vollständig sowie leicht verständlich darzustellen.
 Art. 7
 
 Zugriff auf die Daten
@@ -193,14 +259,14 @@ Prüfpfad
 ohne wesentlichen Aufwand einzeln vom Beleg über die Buchhaltung bis zur
 Mehrwertsteuerabrechnung und umgekehrt überprüft werden können.
 2 In verdichteten Zahlen enthaltene Einzelposten müssen nachweisbar bleiben.
+3 Es ist eine Abstimmung zwischen Archiv und Vorsteuerkonto vorzunehmen.
 
-3
+4
+
+Elektronische Daten und Informationen
 
 641.201.1
 
-Mehrwertsteuer
-
-3 Es ist eine Abstimmung zwischen Archiv und Vorsteuerkonto vorzunehmen.
 4 Es ist ein Transaktionsjournal zu führen, welches für sämtliche für die Steuererhe-
 
 bung relevanten elektronischen Daten den Eingang und Ausgang lückenlos festhält.
@@ -238,12 +304,32 @@ gemacht werden.
 rerer Leistungserbringer dürfen in einer Summe zusammengefasst jeweils nur die
 Leistungen eines einzigen Leistungserbringers enthalten sein.
 3 Gegenüber der Eidgenössischen Steuerverwaltung bleibt ungeachtet der zwischen
+
 dem Auftraggeber und dem eingeschalteten Dritten getroffenen Abmachungen betreffend das Tragen von Risiken oder Verantwortungen immer der Auftraggeber
 (Leistungserbringer bzw. Leistungsempfänger) haftbar.
-4 Eingeschaltete Dritte unterstehen der gleichen Auskunftspflicht wie Auskunftspflichtige gemäss Artikel 61 des Bundesgesetzes vom 2. September 19993 über die
-Mehrwertsteuer (MWSTG).
+4 Eingeschaltete Dritte unterstehen der gleichen Auskunftspflicht wie Auskunfts-
 
+pflichtige gemäss Artikel 61 des Bundesgesetzes vom 2. September 199915 über die
+Mehrwertsteuer (MWSTG).
+5 Eingeschaltete
+
+Dritte müssen im schweizerischen Handelsregister eingetragen
+
+sein.16
+
+15
+16
+
+SR 641.20
+Eingefügt durch Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+
+5
+
+641.201.1
 Art. 10
+
+Steuern
 
 Aufbewahrung
 
@@ -253,17 +339,6 @@ und vom Empfänger in der ursprünglichen Form der Übermittlung und in ihrem
 ganzen Umfange auf maschinell verwertbaren Datenträgern zu archivieren. Eine
 Aufbewahrung ausschliesslich in ausgedruckter Form oder auf Mikrofilm ist nicht
 zulässig.
-
-3
-
-4
-
-SR 641.20
-
-Elektronisch übermittelte Daten und Informationen
-
-641.201.1
-
 2 Bei Umwandlung (Konvertierung) der für die Steuererhebung relevanten elektroni-
 
 schen Daten in ein anderes Format (Inhouse-Format) müssen beide Versionen archiviert und mit demselben Index verwaltet werden. Die konvertierte Version ist als
@@ -282,44 +357,58 @@ Art. 11
 Aufbewahrungsdauer
 
 Bezüglich Aufbewahrungsdauer und Löschung von elektronischen Daten, die für die
-Erhebung der Mehrwertsteuer relevant sind, gilt Artikel 58 Absatz 2 MWSTG4
+Erhebung der Mehrwertsteuer relevant sind, gilt Artikel 58 Absatz 2 MWSTG17
 sinngemäss.
-Art. 12
+Art. 1218
 
 Übergangsbestimmungen
 
-1 Solange es den steuerpflichtigen Personen nicht möglich ist, sich Zertifikate von
+1 Solange es den steuerpflichtigen Personen nicht möglich ist, sich Zertifikate nach
 
-anerkannten Zertifizierungsdiensteanbietern gemäss ZertDV5 ausstellen zu lassen,
-akzeptiert die Eidgenössische Steuerverwaltung auch Zertifikate, die von einem
-Zertifizierungsdiensteanbieter ausgestellt werden, der die Voraussetzungen nachweislich und zweifelsfrei erfüllt, um sich dereinst gemäss Artikel 3 ff. ZertDV anerkennen lassen zu können.
-2 Von ausländischen Zertifizierungsdiensteanbietern, welche in dieser Eigenschaft in
+Artikel 2 Absatz 2 von gemäss ZertES19 anerkannten Zertifizierungsdiensteanbietern
+ausstellen zu lassen, akzeptiert die Eidgenössische Steuerverwaltung auch Zertifikate, die von einem Zertifizierungsdiensteanbieter ausgestellt werden, der die Voraussetzungen nachweislich und zweifelsfrei erfüllt, um sich dereinst durch die Anerkennungsstelle gemäss Artikel 4 ZertES anerkennen lassen zu können.
+2 Zertifikate, die von der Eidgenössischen Steuerverwaltung gestützt auf Absatz 1
 
-einem Land anerkannt werden, das nachgewiesenermassen vergleichbare Anforderungen an die Anerkennung derselben stellt wie die Schweiz, wird angenommen,
-dass sie die Voraussetzungen von Absatz 1 erfüllen.
-Art. 13
+akzeptiert wurden, behalten ihre Gültigkeit höchstens während eines Jahres ab dem
+Zeitpunkt, ab dem bei einer gemäss Artikel 3 ZertES anerkannten Anbieterin von
+Zertifizierungsdiensten Zertifikate nach Artikel 2 Absatz 2 erhältlich sind.
+
+17
+18
+19
+
+6
+
+SR 641.20
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
+SR 943.03
+
+Elektronische Daten und Informationen
+
+Art. 1320
+
+641.201.1
 
 Konsultation der Wirtschaft
 
-Die Eidgenössische Steuerverwaltung verfolgt fortlaufend die technische Entwicklung bei der Übermittlung und Aufbewahrung für die Steuererhebung relevanter
-elektronischer Daten. Sie pflegt den nötigen Kontakt mit den in diesem Bereich
-massgebenden aktiven Anwendern, um rechtzeitig gegebenenfalls erforderliche Anpassungen an den neuesten Stand der Informationstechnologien feststellen zu können.
+Die Eidgenössische Steuerverwaltung verfolgt fortlaufend die technische Entwicklung für die Steuererhebung relevanter elektronischer Daten. Sie pflegt den nötigen
+Kontakt mit den in diesem Bereich massgebenden aktiven Anwendern, um rechtzeitig gegebenenfalls erforderliche Anpassungen an den neuesten Stand der Informationstechnologien feststellen zu können.
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2002 in Kraft.
 
-4
-5
+20
 
-SR 641.20
-SR 784.103
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2007, in Kraft seit 1. Nov. 2007
+(AS 2007 4689).
 
-5
+7
 
 641.201.1
 
-6
+8
 
-Mehrwertsteuer
+Steuern
