@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.111"
 title: "Verordnung über die Steuerungsbereiche des Regierungsrats"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1251/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/1252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/443"
 format: "pdf"
 ---
@@ -28,22 +28,24 @@ Regierungsrats beauftragt:
 Aufgabenbereichen
 a) die Staatskanzlei (SK) mit dem Aufgabenbereich:
 – «Zentrale Stabsleistungen»;
-b) das Departement Volkswirtschaft und Inneres (DVI) mit den Aufgabenbereichen:
+b) 3) das Departement Volkswirtschaft und Inneres (DVI) mit den Aufgabenbereichen:
 – «Polizeiliche Sicherheit»,
-– «Verkehrszulassung» ,
+– «Verkehrszulassung»,
 – «Strafverfolgung und Strafvollzug»,
 – «Migration»,
 – «Arbeitssicherheit und arbeitsmarktliche Integration»,
 – «Registerführung und Rechtsaufsicht»,
 – «Gemeindeaufsicht und Finanzausgleich»,
-– «Standortmarketing und Wirtschaftsförderung»;
+– «Standortförderung»;
 c) das Departement Bildung, Kultur und Sport (BKS) mit den
 Aufgabenbereichen:
 – «Volksschule»,
-– «Sonderschulung, Heime und Werkstätten»,
-– «Berufsbildung und Mittelschule»,
 1) SAR 612.100
 2) SAR 153.100
+3) Fassung
+
+gemäss Verordnung vom 26. September 2007, in Kraft seit 1.
+November 2007 (AGS 2007 S. 252).
 
 1
 
@@ -51,44 +53,32 @@ Aufgabenbereichen:
 
 VO Steuerungsbereiche
 
-d)
-
-e)
-
-f)
-
-Festlegung der
-Produktegruppen
-
-Publikation und
-Inkraftsetzung
-
-2
-
+– «Sonderschulung, Heime und Werkstätten»,
+– «Berufsbildung und Mittelschule»,
 – «Hochschulen»,
 – «Bildungsberatung und Ausbildungsbeiträge»,
 – «Sport, Jugend»,
 – «Kultur»;
-das Departement Finanzen und Ressourcen (DFR) mit den Aufgabenbereichen:
-– «Controlling und Finanzen»,
-– «Zentrale Informatikdienste»,
+d) 1) das Departement Finanzen und Ressourcen (DFR) mit den Aufgabenbereichen:
+– «Finanzen, Controlling und Statistik»,
 – «Personal»,
 – «Steuern»,
-– «Landwirtschaft»,
-– «Hochbau»;
-das Departement Gesundheit und Soziales (DGS) mit den
+– «Hochbauten»,
+– «Zentrale Informatikdienste»,
+– «Landwirtschaft»;
+e) 2) das Departement Gesundheit und Soziales (DGS) mit den
 Aufgabenbereichen:
-– «Asylbetreuung»,
 – «Soziale Sicherheit»,
-– «Sozialversicherungen»,
-– «Gesundheitsversorgung in den Bereichen der Akutmedizin,
-Spezialmedizin und Langzeitbetreuung»,
+– «Betreuung Asylsuchende»,
 – «Gesundheitsschutz, Gesundheitsvorsorge, ärztliche Aufsicht
 und diverse Bereiche Gesundheitsversorgung Humanmedizin»,
-– «Gesundheitsschutz und Prävention Veterinärmedizin»,
-– «Sicherheit von Lebensmitteln, Wasser, Chemikalien und Organismen»,
+–
+«Verbraucherschutz»,
+– «Gesundheitsversorgung in den Bereichen der Akutmedizin,
+Spezialmedizin und Langzeitbetreuung»,
 – «Militär und Bevölkerungsschutz»;
-das Departement Bau, Verkehr und Umwelt (BVU) mit den
+– «Sozialversicherungen»,
+f) das Departement Bau, Verkehr und Umwelt (BVU) mit den
 Aufgabenbereichen:
 – «Raumentwicklung und Recht»,
 – «Energie»,
@@ -99,23 +89,39 @@ Aufgabenbereichen:
 – «Verkehrsinfrastruktur»,
 – «Wald, Jagd und Fischerei».
 
-§ 2
-Die Produktegruppen sind im Anhang dieser Verordnung jeweils mit ihrer
-Steuerungsinstanz und der mit dem Vollzug beauftragten Stelle festgelegt.
-§ 3
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Der
-Anhang gemäss § 2 wird durch Verweisung (§ 9 des
-1
+1) Fassung
+
+gemäss Verordnung vom 26. September 2007, in Kraft seit 1.
+November 2007 (AGS 2007 S. 252).
+2) Fassung gemäss Verordnung vom 26. September 2007, in Kraft seit 1.
+November 2007 (AGS 2007 S. 252).
+
+2
 
 VO Steuerungsbereiche
 
 612.111
 
+§ 2
+Die Produktegruppen sind im Anhang dieser Verordnung jeweils mit ihrer Festlegung der
+Steuerungsinstanz und der mit dem Vollzug beauftragten Stelle festgelegt. Produktegruppen
+§ 3
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Der Publikation und
+Anhang gemäss § 2 wird durch Verweisung (§ 9 des Inkraftsetzung
 Publikationsgesetzes) publiziert. Er kann beim Departement Finanzen und
 Ressourcen oder bei der Staatskanzlei eingesehen beziehungsweise
 bezogen werden.
 2
 Sie tritt am 1. September 2005 in Kraft.
+§ 4 1)
+Bei Änderungen der Steuerungsbereiche wird das im Zeitpunkt der Ände- Übergangsrecht
+rung laufende Rechnungsjahr nach bisherigem Recht abgeschlossen
+
+1) Eingefügt
+
+durch Verordnung vom 26. September 2007, in Kraft seit 1.
+November 2007 (AGS 2007 S. 252).
 
 3
 
@@ -123,10 +129,14 @@ Sie tritt am 1. September 2005 in Kraft.
 
 VO Steuerungsbereiche
 
-Anhang
-
-Dieser Anhang wird durch Verweisung publiziert. Er kann beim
-Departement Finanzen und Ressourcen oder bei der Staatskanzlei
+Anhang 1)
+Die Änderung des Anhangs wird durch Verweisung publiziert. Er kann
+beim Departement Finanzen und Ressourcen oder bei der Staatskanzlei
 eingesehen beziehungsweise bezogen werden.
+
+1) Fassung
+
+gemäss Verordnung vom 26. September 2007, in Kraft seit 1.
+November 2007 (AGS 2007 S. 252).
 
 4
