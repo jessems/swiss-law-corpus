@@ -3,16 +3,16 @@ jurisdiction: "VD"
 number: "132.15.1"
 title: "TABLEAU des 19 districts et des 376 communes du Canton de Vaud"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/133067/fr"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/133090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23710"
 format: "pdf"
 ---
 
-Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.07.2006 (en vigueur)
+Adopté le 16.06.1952, entrée en vigueur le 16.06.1952 - Etat au 01.09.2008 (en vigueur)
 
 TABLEAU
-des 19 districts et des 378 communes du Canton de Vaud
+des 19 districts et des 375 communes du Canton de Vaud
 (TDiCom)
 
 132.15.1
@@ -25,8 +25,9 @@ Montreux-Châtelard et de Montreux-Planches (décret du 16.05.1961), le Conseil 
 nouveau tableau qui comprenait alors 386 communes. Suite à la fusion des communes de Romainmôtier et d'Envy (décret
 du 08.09.1969), de Lussery et de Villars-Lussery (décret du 13.05.1998), de Champmartin et de Cudrefin (décret
 du 03.07.2001), de La Rogivue et de Maracon (décret du 28.05.2002), d'Arrissoules et de Rovray (décret du 29.06.2004),
-de Rossens, de Sédeilles et de Villarzel (décret du 17.05.2005) et d'Avenches et de Donatyre (décret du 20.09.2005) le
-tableau comporte actuellement 378 communes.
+de Rossens, de Sédeilles et de Villarzel (décret du 17.05.2005) d'Avenches et de Donatyre (décret du 20.09.2005) de
+Donneloye, de Mézery-près-Donneloye et de Gossens (décret du 04.09.2007) et d'Assens et de Malapalud (décret
+du 01.07.2008) le tableau comporte actuellement 375 communes.
 Les numéros indiqués sont les numéros d'archives, invariables. Suite à certaines fusions de communes, la numération n'est
 donc pas toujours consécutive.
 décrète
@@ -225,65 +226,62 @@ DISTRICT D'ECHALLENS (29 communes)
 1
 
 Assens
-Bercher
-Bioley-Orjulaz
-Bottens
-Bretigny-sur-Morrens
-Cugy (Vaud)
-Dommartin
-Echallens
-Eclagnens
-Essertines-sur-Yverdon
-Etagnières
-Fey
-Froideville
-Goumoens-la-Ville
-Goumoens-le-Jux
-Malapalud
-Morrens (Vaud)
-Naz
-Oulens-sous-Echallens
-Pailly
-Penthéréaz
-Poliez-le-Grand
-Poliez-Pittet
-Rueyres
-Saint-Barthélemy (Vaud)
-Sugnens
-Villars-le-Terroir
-Villars-Tiercelin
-Vuarrens
-Art. 6
-
 79
+Bercher
 189
+Bioley-Orjulaz
 80
+Bottens
 81
+Bretigny-sur-Morrens
 82
+Cugy (Vaud)
 83
+Dommartin
 84
+Echallens
 85
+Eclagnens
 86
-87
+Essertines-sur-Yverdon 87
+Etagnières
 88
+Fey
 89
+Froideville
 90
+Goumoens-la-Ville
 91
+Goumoens-le-Jux
 92
+Malapalud
 93
+Morrens (Vaud)
 94
+Naz
 95
+Oulens-sous-Echallens
 96
+Pailly
 97
+Penthéréaz
 98
+Poliez-le-Grand
 99
+Poliez-Pittet
 100
+Rueyres
 101
-102
+Saint-Barthélemy (Vaud) 102
+Sugnens
 103
+Villars-le-Terroir
 104
+Villars-Tiercelin
 105
+Vuarrens
 106
+Art. 6
 
 DISTRICT DE GRANDSON (20 communes)
 
@@ -530,6 +528,7 @@ Thierrens
 Villars-le-Comte
 Villars-Mendraz
 Vucherens
+Art. 12
 
 190
 191
@@ -563,12 +562,6 @@ Vucherens
 219
 220
 221
-
-132.15.1
-
-Division du territoire
-
-Art. 12
 
 DISTRICT DE NYON (32 communes)
 
@@ -606,7 +599,6 @@ Signy-Avenex
 Tannay
 Trélex
 Vich
-Art. 13
 
 222
 223
@@ -641,6 +633,12 @@ Art. 13
 251
 253
 
+132.15.1
+
+Division du territoire
+
+Art. 13
+
 DISTRICT D'ORBE (25 communes) 3
 
 1
@@ -670,6 +668,7 @@ Valeyres-sous-Rances
 Vallorbe
 Vaulion
 Vuiteboeuf
+Art. 14
 
 255
 256
@@ -697,11 +696,6 @@ Vuiteboeuf
 278
 279
 
-132.15.1
-Art. 14
-
-Tableau des districts et des communes
-
 DISTRICT D'ORON (22 communes) 6
 
 1
@@ -728,7 +722,6 @@ Ropraz
 Servion
 Vuibroye
 Vulliens
-Art. 15
 
 280
 281
@@ -752,6 +745,11 @@ Art. 15
 298
 301
 302
+
+132.15.1
+Art. 15
+
+Tableau des districts et des communes
 
 DISTRICT DE PAYERNE (18 communes) 8
 
@@ -826,6 +824,7 @@ Perroy
 Rolle
 Tartegnin
 Vinzel
+Art. 18
 
 326
 327
@@ -841,12 +840,6 @@ Vinzel
 337
 338
 
-132.15.1
-
-Division du territoire
-
-Art. 18
-
 DISTRICT DE VEVEY (10 communes) 2
 
 1
@@ -861,7 +854,6 @@ Montreux
 Saint-Légier-La Chiésaz
 Vevey
 Veytaux
-Art. 19
 
 339
 340
@@ -874,88 +866,84 @@ Art. 19
 348
 349
 
-DISTRICT D'YVERDON (38 communes) 7
+Division du territoire
+
+Art. 19
+
+132.15.1
+
+DISTRICT D'YVERDON (36 communes) 7, 10
 
 1
 
 Belmont-sur-Yverdon
-Bioley-Magnoux
-Chamblon
-Champvent
-Chanéaz
-Chavannes-le-Chêne
-Chêne-Pâquier
-Cheseaux-Noréaz
-Cronay
-Cuarny
-Démoret
-Donneloye
-Ependes (Vaud)
-Essert-Pittet
-Essert-sous-Champvent
-Gossens
-Gressy
-Mathod
-Mézery-près-Donneloye
-Molondin
-Montagny-près-Yverdon
-Oppens
-Orges
-Orzens
-Pomy
-Prahins
-Rovray
-Suchy
-Suscévaz
-Treycovagnes
-Ursins
-Valeyres-sous-Montagny
-Valeyres-sous-Ursins
-Villars-Epeney
-Villars-sous-Champvent
-Vugelles-La Mothe
-Yverdon-les-Bains
-Yvonand
-
 351
+Bioley-Magnoux
 352
+Chamblon
 353
+Champvent
 354
+Chanéaz
 355
+Chavannes-le-Chêne
 356
+Chêne-Pâquier
 357
+Cheseaux-Noréaz
 358
+Cronay
 359
+Cuarny
 360
+Démoret
 361
+Donneloye
 362
+Ependes (Vaud)
 363
+Essert-Pittet
 364
-365
-366
+Essert-sous-Champvent 365
+Gressy
 367
+Mathod
 368
-369
+Molondin
 370
-371
+Montagny-près-Yverdon 371
+Oppens
 372
+Orges
 373
+Orzens
 374
+Pomy
 375
+Prahins
 376
+Rovray
 377
+Suchy
 378
+Suscévaz
 379
+Treycovagnes
 380
+Ursins
 381
-382
+Valeyres-sous-Montagny 382
+Valeyres-sous-Ursins
 383
+Villars-Epeney
 384
-385
+Villars-sous-Champvent 385
+Vugelles-La Mothe
 386
+Yverdon-les-Bains
 387
+Yvonand
 388
-
 Art. 20
 1
 
@@ -964,157 +952,153 @@ officielles de l'administration cantonale et des administrations communales, ain
 officielles.
 Approuvé par le Conseil d'Etat dans sa séance du 06.02.1962.
 
-Historique des modifications (TDiCom)
+Tableau des modifications ( TDiCom )
 
 132.15.1
 
 en vigueur
-Etat au 01.07.2006
+Etat au 01.09.2008
 
-lien vers arborescence systématique
-actes liés
-
-Tableau des 19 districts et des 378 communes du Canton de Vaud (TDiCom)
-lien vers acte en vigueur
-
-du 16.06.1952
+Tableau des 19 districts et des 375 communes du Canton de
+Vaud (TDiCom)
 
 132.15.1-01
 
+du 16.06.1952
+
 (RA/FAO 1952 446)
 
-Entrée en vigueur le 16.06.1952
+ev le 16.06.1952
+
+(RA/FAO 1952 446)
+
+modif. en
 
 (RA/FAO 1961 69)
-
-modif. en bloc le 20.02.1961
 
 ev le 07.03.1961
 
-(RA/FAO 1952 446)
-
 (RA/FAO 1961 69)
 
-Cette modiﬁcation résulte du décret du 20.02.1961 sur la fusion des communes de Bussy-sur-Morges et de Chardonney-surMorges, devenues Bussy-Chardonney, dès la 01.04.1961
-
+bloc le 20.02.1961
+Cette modiﬁcation résulte du décret du 20.02.1961 sur la fusion des communes de Bussy-sur-Morges et de Chardonney-sur-Morges, devenues
+Bussy-Chardonney, dès le 01.04.1961
 Art.
-10
-
 Alinéa(s)
+En vigueur le
+Etat
 Modification
+historique article
+10
 
 132.15.1-02
 
-modif. en bloc le 16.05.1961
+modif. en
 
 (RA/FAO 1961 214)
-
-historique article
 
 ev le 26.05.1961
 
 (RA/FAO 1961 214)
 
-Cette modiﬁcation résulte du décret du 16.05.1961 sur la fusion des communes de Montreux-Châtelard et de Montreux-Planches,
-devenues Montreux, dès le 01.01.1962
-
+bloc le 16.05.1961
+Cette modiﬁcation résulte du décret du 16.05.1961 sur la fusion des communes de Montreux-Châtelard et de Montreux-Planches, devenues
+Montreux, dès le 01.01.1962
 Art.
-18
-
 Alinéa(s)
+En vigueur le
+Etat
 Modification
+historique article
+18
 
 132.15.1-03
 
-modif. en bloc le 08.09.1969
+modif. en
 
 (RA/FAO 1969 151)
-
-historique article
 
 ev le 23.09.1969
 
 (RA/FAO 1969 151)
 
-Cette modiﬁcation résulte du décret du 08.09.1969 sur la fusion des communes de Romainmôtier et d'Envy, devenues
-Romainmôtier-Envy, dès le 01.01.1970
-
+bloc le 08.09.1969
+Cette modiﬁcation résulte du décret du 08.09.1969 sur la fusion des communes de Romainmôtier et d'Envy, devenues Romainmôtier-Envy, dès le
+01.01.1970
 Art.
-13
-
 Alinéa(s)
+En vigueur le
+Etat
 Modification
+historique article
+13
 
 132.15.1-04
 
-modif. en bloc le 13.05.1998
+modif. en
 
 (RA/FAO 1998 224)
-
-historique article
 
 ev le 14.07.1998
 
 (RA/FAO 1998 224)
 
-Cette modiﬁcation résulte du décret du 13.05.1998 sur la fusion des communes de Lussery et de Villars-Lussery, devenues
-Lussery-Villars, dès le 01.01.1999
-
+bloc le 13.05.1998
+Cette modiﬁcation résulte du décret du 13.05.1998 sur la fusion des communes de Lussery et de Villars-Lussery, devenues Lussery-Villars, dès le
+01.01.1999
 Art.
-4
-
 Alinéa(s)
+En vigueur le
+Etat
 Modification
+historique article
+4
 
 132.15.1-05
 
-modif. en bloc le 03.07.2001
+modif. en
 
 (RA/FAO 2001 450)
-
-historique article
 
 ev le 31.08.2001
 
 (RA/FAO 2001 450)
 
-Cette modiﬁcation résulte du décret du 03.07.2001 sur la fusion des communes de Champmartin et de Cudreﬁn, devenues
-Cudrefin, dès le 01.01.2002
-
+bloc le 03.07.2001
+Cette modiﬁcation résulte du décret du 03.07.2001 sur la fusion des communes de Champmartin et de Cudreﬁn, devenues Cudreﬁn, dès le
+01.01.2002
 Art.
-3
-
 Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
+3
 
 132.15.1-06
 
-Modification
-
-modif. en bloc le 28.05.2002
+modif. en
 
 (RA/FAO 2002 251)
-
-historique article
 
 ev le 01.01.2003
 
 (RA/FAO 2002 251)
 
-Cette modiﬁcation résulte du décret du 28.05.2002 sur la fusion des communes de La Rogivue et de Maracon, devenues Maracon,
-dès le 01.01.2003
-
+bloc le 28.05.2002
+Cette modification résulte du décret du 28.05.2002 sur la fusion des communes de La Rogivue et de Maracon, devenues Maracon, dès le 01.01.2003
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 14
 
-Alinéa(s)
-historique article
-
-Modification
-
 132.15.1-07
-lien vers version 7
 
-modif. en bloc le 29.06.2004
+modif. en
+bloc le 29.06.2004
 
 (RA/FAO 2004 480)
 
@@ -1122,23 +1106,18 @@ ev le 21.09.2004
 
 (RA/FAO 2004 480)
 
-Cette modiﬁcation résulte du décret du 29.06.2004 sur la fusion des communes d'Arrissoules et de Rovray, devenues Rovray, dès
-le 01.01.2005
-
+Cette modification résulte du décret du 29.06.2004 sur la fusion des communes d'Arrissoules et de Rovray, devenues Rovray, dès le 01.01.2005
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 19
 
-Alinéa(s)
-lien vers article
-
-Modification
-
 132.15.1-08
-lien vers version 8
 
-modif. en bloc le 17.05.2005
-
-historique article
+modif. en
 
 (RA/FAO 31.05.2005)
 
@@ -1146,23 +1125,26 @@ ev le 01.09.2005
 
 (RA/FAO 23.08.2005)
 
-Cette modiﬁcation résulte du décret du 17 mai 2005 sur la fusion des communes de Rossens, de Sédeilles et de Villarzel,
-devenues Villarzel, dès le 01.07.2006
-
+bloc le 17.05.2005
+Cette modiﬁcation résulte du décret du 17.05.2005 sur la fusion des communes de Rossens, de Sédeilles et de Villarzel, devenues Villarzel, dès
+le 01.07.2006
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 15
 
-Alinéa(s)
-lien vers article
-
-Modification
-
 132.15.1-09
-lien vers version 9
 
-modif. en bloc le 20.09.2005
+modif. en
 
-historique article
+EMPL :
+13.09.2005 pm 3116
+
+1er débat :
+13.09.2005 pm 3125
 
 (RA/FAO 11.10.2005)
 
@@ -1170,53 +1152,61 @@ ev le 01.12.2005
 
 (RA/FAO 02.12.2005)
 
-EMPL :
-
-1er débat :
-
+bloc le 20.09.2005
 2ème débat :
-
-13.09.2005 pm 3116
-
-13.09.2005 pm 3125
-
 20.09.2005 am 3694
 
-Cette modiﬁcation résulte du décret du 20 septembre 2005 sur la fusion des communes d'Avenches et de Donatyre, devenues
-Avenches, dès le 01.07.2006
-
+Cette modification résulte du décret du 20.09.2005 sur la fusion des communes d'Avenches et de Donatyre, devenues Avenches, dès le 01.07.2006
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 3
 
-Alinéa(s)
-Modification
-
 132.15.1-10
-lien vers version 10
 
-lien vers article
-
-historique article
+modif. en
 
 (RA/FAO 28.09.2007)
-lien vers texte FAO
 
-modif. en bloc le 04.09.2007
+ev le 01.11.2007
 
-(RA/FAO )
+(RA/FAO 16.11.2007)
 
-Cette modiﬁcation résulte du décret du 04.09.2007 sur la fusion des communes de Donneloye, de Mézery-près-Donneloye et de
-Gossens, devenue Donneloye le 01.01.2008
-
+bloc le 04.09.2007
+Actes liés
+Cette modiﬁcation résulte du décret du 04.09.2007 sur la fusion des communes de Donneloye, de Mézery-près-Donneloye et de Gossens, devenues
+Donneloye, dès le 01.01.2008
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+Modification
+historique article
 19
 
+132.15.1-11
+
+modif. en
+
+(RA/FAO 15.07.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 05.09.2008)
+
+bloc le 01.07.2008
+Actes liés
+Cette modification résulte du décret du 01.07.2008 sur la fusion des Communes d'Assens et de Malapalud (RL 132.15.1)
+Art.
 Alinéa(s)
+En vigueur le
+Etat
 Modification
-
-lien vers article
-
 historique article
+5
 
 132.15.1
 
@@ -1224,8 +1214,7 @@ Tableau des commentaires (TDiCom)
 
 en vigueur
 
-actes liés
 lien vers acte en vigueur
 
-Tableau des 19 districts et des 378 communes du Canton de Vaud (TDiCom)
+Tableau des 19 districts et des 375 communes du Canton de Vaud (TDiCom)
 du 16.06.1952
