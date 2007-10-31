@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "816.233"
-title: "ENTSCHÄDIGUNGEN für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone"
+title: "ENTSCHÄDIGUNGEN für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone --> 816.273"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/65270/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/65274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12630"
 format: "pdf"
 ---
@@ -14,14 +14,18 @@ format: "pdf"
 ENTSCHÄDIGUNGEN
 für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone
 
-Gültig ab 1. Januar 2005
+Stand 1. November 20071
+
+1
+
+ABl 2007, 1778
 
 Inhaltsverzeichnis
 
 Seite
 Entschädigungen
 1.Tierarzt / Tierärztin............................................................ 2
-2.Hilfsorgane........................................................................ 3
+2.Hilfsorgane ....................................................................... 3
 3.Tierseuchenbekämpfung .................................................. 3
 4.Amtstierärztliche Kontrolle ................................................ 4
 
@@ -138,24 +142,19 @@ als 200 m
 .112
 
 .113
-
-Preise
-
-45.-20.-10.--
-
-Seite 3 von 4
-
 .114
 
 Fahrzeit- und Fahrtentschädigung je km
 
-2.50
+Preise
+
+45.-20.-10.-2.50
+
+Seite 3 von 4
 
 .115
 
 Marschzeit, pro 15 Minuten
-
-27.--
 
 3.12
 
@@ -169,6 +168,8 @@ Fahrtentschädigung.
 Gang zu jedem weiteren Stall desselben
 Tierhalters/derselben Tierhalterin im Umkreis von mehr
 als 200 m
+
+27.--
 
 30.-10.--
 
@@ -244,33 +245,5 @@ zusätzlicher Besuch nur mit Einverständnis VdU
 20.--
 
 pro Tier
-
-4. Blaue Kontrolle / Entschädigung an amtstierärztliche Kontrolleure und
-Kontrolleurinnen
-
-4.10
-
-In der Fallpauschale eingeschlossen sind Vorbereitung,
-Weg, eigentliche Kontrolle und Rapportierung (BKS,
-schriftlicher Bericht)
-
-.11
-
-Fallpauschale für OW, NW, SZ
-
-350.--
-
-.12
-
-Fallpauschale für UR
-
-375.--
-
-.13
-
-Fallpauschale für Teilkontrolle (Kontrolle der
-Beanstandungen)
-
-250.--
 
 Seite 4 von 4
