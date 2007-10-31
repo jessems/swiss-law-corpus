@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "725.01"
 title: "LOI sur les routes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/132663/fr"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/132694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23631"
 format: "pdf"
 ---
@@ -49,14 +49,22 @@ toutes les installations accessoires nécessaires à son entretien ou son exploi
 Les ouvrages nécessaires tels que les ponts ou tunnels font également partie de la route, ainsi que les espaces libres
 supérieurs ou inférieurs à la chaussée.
 Art. 3
-Compétences 2, 3
+Compétences 2, 3, 6
 1
 Le Conseil d'Etat exerce la haute surveillance du réseau routier, sous réserve des compétences fédérales.
 2
 
-Le Département des infrastructures, ci-après : le département administre le réseau des routes nationales situé sur le
-territoire cantonal et le réseau des routes cantonales.
+La Confédération administre le réseau des routes nationales.
+
+2bis
+
+Le Conseil d'Etat est compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l’exécution
+de l’entretien courant des routes nationales et des travaux d’entretien ne faisant pas l’objet d’un projet. Il peut conclure des
+conventions de collaboration avec d'autres cantons pour l’exécution en commun de cette tâche.
+2ter
 3
+
+Le Département des infrastructures (ci-après : le département) administre le réseau des routes cantonales.
 
 Le Service des routes procède à l'examen préalable des projets de routes communales.
 
@@ -87,8 +95,8 @@ a. routes principales de 1re classe, avec accès latéral limité;
 b. routes principales de 2e classe, qui comprennent les autres routes principales;
 c. routes secondaires à fort trafic;
 d. autres routes secondaires;
-e. routes de berges, situées sur le domaine public cantonal construites sur des berges de cours d'eau ou de canaux et
-destinées en priorité à l'entretien de ceux-ci;
+e. routes de berges, situées sur le domaine public cantonal construites sur des berges de cours d'eau ou de canaux
+et destinées en priorité à l'entretien de ceux-ci;
 f. passages publics en faveur du canton.
 2
 
@@ -103,22 +111,22 @@ c) Routes communales 4
 Art. 6
 1
 Les routes communales se subdivisent en:
-a. routes de 1re classe, qui comprennent les routes d'intérêt régional, au besoin avec accès latéral limité, et les voies de
-débord le long des routes cantonales de 1re classe;
-b. routes de 2e classe, qui comprennent les routes et chemins vicinaux servant de moyen de communication entre plusieurs
-communes ou agglomérations d'une même commune, ainsi que les rues, ruelles et places publiques;
-c. routes de 3e classe, qui comprennent les autres voies de circulation, notamment les chemins forestiers et ruraux, les
-autres routes de berge, les passages et les sentiers situés sur le domaine public communal ou qui font l'objet d'une
-servitude de passage public en faveur de la commune.
+a. routes de 1re classe, qui comprennent les routes d'intérêt régional, au besoin avec accès latéral limité, et les
+voies de débord le long des routes cantonales de 1re classe;
+b. routes de 2e classe, qui comprennent les routes et chemins vicinaux servant de moyen de communication entre
+plusieurs communes ou agglomérations d'une même commune, ainsi que les rues, ruelles et places publiques;
+c. routes de 3e classe, qui comprennent les autres voies de circulation, notamment les chemins forestiers et
+ruraux, les autres routes de berge, les passages et les sentiers situés sur le domaine public communal ou qui font
+l'objet d'une servitude de passage public en faveur de la commune.
 2
 
 La classification des routes communales, établie par les autorités communales, est soumise à l'approbation du chef de
 département concerné.
 Art. 7
-Propriété
+Propriété 6
 1
-Les routes nationales et cantonales sont la propriété du canton. Les routes communales ainsi que les routes cantonales en
-traversée de localité sont la propriété des communes territoriales.
+Les routes cantonales sont la propriété du canton. Les routes communales ainsi que les routes cantonales en traversée de
+localité sont la propriété des communes territoriales.
 
 Chapitre II
 
@@ -170,13 +178,13 @@ Règlement d'application
 Le Conseil d'Etat détermine par voie réglementaire le contenu des projets de construction et fixe les prescriptions
 techniques applicables. Il s'inspire des normes professionnelles en vigueur.
 Art. 13
-Procédure 1, 2, 3
+Procédure 1, 2, 3, 6
 1
 Les projets de construction sont mis à l'enquête publique durant trente jours dans la ou les communes territoriales
 intéressées.
 2
 
-Les projets de réaménagement de peu d'importance réalisés dans le gabarit existant sont mis à l'enquête durant 20 jours.
+Les projets de réaménagement de peu d'importance réalisés dans le gabarit existant sont mis à l'enquête durant 30 jours.
 Ils font l'objet d'un permis de construire.
 3
 
@@ -327,6 +335,7 @@ Sont notamment soumis à autorisation:
 a. les dévalages de bois sur une pente aboutissant à une route, ainsi que le transport de bois en traîne;
 b. les écoulements d'eaux captées dans le collecteur d'une route;
 c. les dépôts ou échafaudages sur la voie publique.
+
 Art. 28
 Travaux sur la voie publique
 1
@@ -442,11 +451,12 @@ a) Règle générale
 1
 A défaut de plan fixant la limite des constructions, les distances minima à observer, lors de la construction de tout
 bâtiment ou annexe de bâtiment, sont les suivantes:
-a. pour les routes cantonales principales de 1re classe, 18 mètres hors des localités et 15 mètres à l'intérieur des localités;
-b. pour les routes cantonales principales de 2e classe et secondaires à fort trafic, ainsi que pour les routes communales de
-1re classe, 13 mètres hors des localités et 10 mètres à l'intérieur des localités;
-c. pour les autres routes cantonales secondaires, les routes de berges et les routes communales de 2e classe, 10 mètres hors
-des localités et 7 mètres à l'intérieur des localités;
+a. pour les routes cantonales principales de 1re classe, 18 mètres hors des localités et 15 mètres à l'intérieur des
+localités;
+b. pour les routes cantonales principales de 2e classe et secondaires à fort trafic, ainsi que pour les routes
+communales de 1re classe, 13 mètres hors des localités et 10 mètres à l'intérieur des localités;
+c. pour les autres routes cantonales secondaires, les routes de berges et les routes communales de 2e classe, 10
+mètres hors des localités et 7 mètres à l'intérieur des localités;
 d. pour les routes communales de 3e classe, 5 mètres à l'extérieur, comme à l'intérieur des localités, sauf en ce qui
 concerne les sentiers et les servitudes de passage public.
 2
@@ -600,8 +610,8 @@ Interdiction d'entraver les travaux routiers
 Toute entrave au travail et toute atteinte à la sécurité des personnes occupées à la construction et à l'entretien des routes
 sont interdites. Il est notamment prohibé:
 a. de déplacer des matériaux déposés sur les routes;
-b. de détruire, détériorer, enlever ou déplacer les installations, piquets, jalons ou autres repères, qu'ils soient disposés sur
-les routes en vue de travaux ou sur le terrain pour des relevés.
+b. de détruire, détériorer, enlever ou déplacer les installations, piquets, jalons ou autres repères, qu'ils soient
+disposés sur les routes en vue de travaux ou sur le terrain pour des relevés.
 
 Chapitre VI
 
@@ -744,86 +754,76 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur: 01.04.1992.
 
-Historique des modifications (LRou)
+Tableau des modifications ( LRou )
 
 725.01
 
 en vigueur
 Etat au 01.01.2007
 
-lien vers arborescence systématique
-actes liés
-
 Loi sur les routes (LRou)
-lien vers acte en vigueur
-
 du 10.12.1991
 
 (RA/FAO 1991 660)
 
-(RA/FAO 1991 660)
-
-Entrée en vigueur le 01.04.1992
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 25.11.1991 pm 743
 
+1er débat :
 25.11.1991 pm 780, 797
 
-10.12.1991 am 1632, 1634, 1635
+2ème débat :
+10.12.1991 am 1632, 1634,
+1635
 
 725.01-01
 
-modif. en bloc le 09.02.1994
+modif. en
 
 (RA/FAO 1994 37)
 
-(RA/FAO 1994 37)
+ev le 01.04.1992
+
+(RA/FAO 1991 660)
 
 ev le 09.02.1994
 
-Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête
-conforme aux exigences de l'art.6 paragraphe 1 CEDH
+(RA/FAO 1994 37)
 
+bloc le 09.02.1994
+Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
+de l'art.6 paragraphe 1 CEDH
 Art.
-10
-13
-
 Alinéa(s)
+En vigueur le
+Etat
 2
+Modification
+historique article
+10
 2,3
+Modification
+historique article
+13
 
 725.01-02
 
-historique article
-historique article
-
-Modification
-Modification
-
-modif. en bloc le 20.02.1996
-
-(RA/FAO 1996 31)
+modif. en
 
 (RA/FAO 1996 31)
 
 ev le 30.04.1996
 
+(RA/FAO 1996 31)
+
+bloc le 20.02.1996
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.11.1995 pm 2542
 
+1er débat :
 07.11.1995 am 2705
 
+2ème débat :
 20.02.1996 pm 4559
 
 Art.
@@ -832,6 +832,9 @@ Art.
 10
 13
 
+En vigueur le
+
+Etat
 Introduction
 Modification
 Modification
@@ -845,175 +848,188 @@ Alinéa(s)
 
 725.01-03
 
-modif. en bloc le 11.02.2003
+modif. en
 
-historique article
-historique article
-historique article
-historique article
+EMPL :
+04.02.2003 pm 6535
+
+1er débat :
+04.02.2003 pm 7003, 7004
 
 (RA/FAO 2003 109)
 
-(RA/FAO 2003 109)
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.01.2004
 
-EMPL :
+(RA/FAO 2003 109)
 
-1er débat :
-
+bloc le 11.02.2003
 2ème débat :
-
-04.02.2003 pm 6535
-
-04.02.2003 pm 7003, 7004
-
 11.02.2003 am 7061
 
-Une erreur est intervenue lors de la publication de la loi dans la FAO et dans le recueil annuel. L'alinée 3 a été omis. Il a été
-réintroduit suite à une décision de la commission de rédaction du 22 juin 2004. Il a la teneur suivante:"Pour les plans communaux,
-l'autorité d'adoption est le conseil général ou communal. Les articles 57 à 62 LATC sont applicables par analogie".
-
+Une erreur est intervenue lors de la publication de la loi dans la FAO et dans le recueil annuel. L'alinée 3 a été omis. Il a été réintroduit suite à une
+décision de la commission de rédaction du 22 juin 2004. Il a la teneur suivante:"Pour les plans communaux, l'autorité d'adoption est le conseil général
+ou communal. Les articles 57 à 62 LATC sont applicables par analogie".
 Art.
-3
-13
-
 Alinéa(s)
+En vigueur le
+Etat
 2,3
+Modification
+historique article
+3
 2,3
-
-725.01-04
-lien vers version 4
-
 Modification
-Modification
-
-modif. en bloc le 03.05.2005
-
-lien vers article
-lien vers article
+historique article
+13
 
 (RA/FAO 24.05.2005)
 
-historique article
-historique article
+725.01-04
 
-ev le 01.07.2005
-
-(RA/FAO 08.07.2005)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 19.04.2005 pm 9071
 
-19.04.2005 pm 9265 26.04.2005 pm 9502
+1er débat :
+19.04.2005 pm 9265
+26.04.2005 pm 9502
 
+2ème débat :
 03.05.2005 pm 75
 
 Art.
 6
 23
+26
+63
 
+En vigueur le
+
+Etat
 Modification
 Modification
+Modification
+Modification
+
+ev le 01.07.2005
+
+(RA/FAO 08.07.2005)
+
+bloc le 03.05.2005
 
 Alinéa(s)
 2
 2,3
-
-lien vers article
-lien vers article
-
-historique article
-historique article
-
-26
-63
-
 2
 2
 
 725.01-05
-lien vers version 5
 
-Art.
-3a
-
-lien vers article
-lien vers article
-
-Modification
-Modification
-
-modif. en bloc le 14.11.2006
-
-historique article
-historique article
+modif. en
 
 (RA/FAO 28.11.2006)
+
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.01.2007
 
 (RA/FAO 23.01.2007)
-lien vers texte FAO
+
+bloc le 14.11.2006
+Art.
+3a
 
 Alinéa(s)
+
+En vigueur le
+
+Etat
 Introduction
+
+historique article
 
 725.01-06
-lien vers version 6
 
-lien vers article
-
-historique article
+modif. en
 
 (RA/FAO 14.09.2007)
-lien vers texte FAO
 
-modif. en bloc le 04.09.2007
+ev le 01.11.2007
 
-Délai référendaire : 24.10.2007
+(RA/FAO 06.11.2007)
 
+bloc le 04.09.2007
+Actes liés
+A l'exception des articles 3 alinéas 2 et 2ter et 7 qui entrent en vigueur le 01.01.2008
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+2
+01.01.2008
+Modification
 3
+2bis
+Introduction
 3
+2ter
+01.01.2008
+Introduction
+3
+1
+01.01.2008
+Modification
 7
+2
+Modification
 13
+
+725.01-07
+
+modif. en
+
+(RA/FAO 20.05.2008)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+
+bloc le 06.05.2008
+Actes liés
+Art.
+9
 
 Alinéa(s)
 2
-2bis-2ter
-1
-2
 
-Modification
-Introduction
-Modification
+En vigueur le
+
+Etat
 Modification
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
 historique article
-historique article
-historique article
-historique article
-
-(RA/FAO )
-
-Tableau des commentaires (LRou)
 
 725.01
 
+Tableau des commentaires (LRou)
+
 en vigueur
 
-actes liés
 lien vers acte en vigueur
 
 Loi sur les routes (LRou)
@@ -1022,56 +1038,56 @@ Art. 4 lien vers article
 Comm. A : Loi fédérale du 08.03.1960 sur les routes nationales (RS 725.11)
 
 Art. 5 lien vers article
-Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales (RSV 725.01.2)
+Comm. A : Règlement du 25.03.1998 sur la classification des routes cantonales ( RSV 725.01.2)
 
 Art. 9 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
 
 Art. 13 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
 
 Art. 14 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
 Art. 16 lien vers article
 Comm. A : Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur
-l'environnement (RSV 814.03.1)
+l'environnement ( RSV 814.03.1)
 
 Art. 25 lien vers article
-Comm. B : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
 Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+Comm. B : Loi du 25.11.1974 sur la circulation routière ( RSV 741.01)
 
 Art. 26 lien vers article
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 172.55.1)
 
 Art. 30 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 37 lien vers article
-Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes (RSV 725.01.1)
+Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
 
 Art. 38 lien vers article
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
 
 Art. 39 lien vers article
-Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes (RSV 725.01.1)
+Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
 
 Art. 40 lien vers article
-Comm. A : Loi du 19.06.1996 forestière (RSV 921.01) et règlement d'application du 16.05.1980 de la loi forestière du
-05.06.1979 (RSV 921.01.1)
+Comm. A : Loi du 19.06.1996 forestière ( RSV 921.01) et règlement d'application du 16.05.1980 de la loi
+forestière du 05.06.1979 ( RSV 921.01.1)
 
 Art. 44 lien vers article
-Comm. A : Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0),
-ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et ordonnance du
-30.03.1994 sur les installations électriques à courant fort (RS 734.2)
-Comm. B : Loi du 06.12.1988 sur les procédés de réclame (RSV 943.11) et règlement du 31.01.1990 d'application de la
-loi du 06.12.1988 sur les procédés de réclame (RSV 943.11.1)
+Comm. A : Voir loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS
+734.0), ordonnance du 30.03.1994 sur les installations électriques à courant faible (RS 734.1) et
+ordonnance du 30.03.1994 sur les installations électriques à courant fort (RS 734.2)
+Comm. B : Loi du 06.12.1988 sur les procédés de réclame ( RSV 943.11) et règlement du 31.01.1990
+d'application de la loi du 06.12.1988 sur les procédés de réclame ( RSV 943.11.1)
 
 Art. 51 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
 Art. 62 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions (RSV 312.11)
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
 Art. 63 lien vers article
-Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes (RSV 725.01.1)
+Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
