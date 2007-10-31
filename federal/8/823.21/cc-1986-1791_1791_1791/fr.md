@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20070101-fr-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20071101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 12 décembre 2006)
+du 6 octobre 1986 (Etat le 1er novembre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931
@@ -68,16 +68,9 @@ c.
 aux étrangers ayant leur domicile à l’étranger mais exerçant une activité
 lucrative en Suisse.
 
-2 Pour les étrangers dont le séjour est régi par l’accord du 21 juin 1999 entre la
-
-Communauté européenne et ses Etats membres, d’une part, et la Confédération
-suisse, d’autre part, sur la libre circulation des personnes (accord sur la libre circulation des personnes)2, la présente réglementation n’est applicable que dans la mesure
-
 RO 1986 1791
 1
 RS 142.20
-2
-RS 0.142.112.681
 
 1
 
@@ -85,6 +78,10 @@ RS 0.142.112.681
 
 Marché du travail et possibilités de travail
 
+2 Pour les étrangers dont le séjour est régi par l’accord du 21 juin 1999 entre la
+
+Communauté européenne et ses Etats membres, d’une part, et la Confédération
+suisse, d’autre part, sur la libre circulation des personnes (accord sur la libre circulation des personnes)2, la présente réglementation n’est applicable que dans la mesure
 où elle prévoit un statut juridique plus avantageux ou lorsque l’accord sur la libre
 circulation des personnes ne prévoit pas de dispositions dérogatoires.3
 3 Pour les étrangers dont le séjour est régi par l’accord du 21 juin 2001 amendant la
@@ -124,15 +121,8 @@ les ascendants des ressortissants suisses ainsi que ceux du conjoint ou du parte
 2 Pour les stagiaires qui viennent en Suisse en vertu d’accords bilatéraux, les art. 9 à
 
 11, 22, 25, al. 5, 27, 29, al. 1 et 5, et 38 ainsi que les chap. 5 à 7 sont applicables.
-Art. 4
 
-Exceptions
-
-1 La présente ordonnance n’est pas applicable aux personnes ci-après tant qu’elles
-
-n’exercent que l’activité définie ci-dessous:
-a.
-
+2
 3
 4
 5
@@ -144,9 +134,7 @@ a.
 
 2
 
-les membres de missions diplomatiques et permanentes ainsi que de postes
-consulaires, titulaires d’une pièce de légitimation établie par le Département
-fédéral des affaires étrangères;
+RS 0.142.112.681
 Introduit par le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 RS 0.632.31
@@ -163,7 +151,20 @@ relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO
 
 Limitation du nombre des étrangers
 
+Art. 4
+
 823.21
+
+Exceptions
+
+1 La présente ordonnance n’est pas applicable aux personnes ci-après tant qu’elles
+
+n’exercent que l’activité définie ci-dessous:
+a.
+
+les membres de missions diplomatiques et permanentes ainsi que de postes
+consulaires, titulaires d’une pièce de légitimation établie par le Département
+fédéral des affaires étrangères;
 
 b.
 
@@ -217,19 +218,9 @@ de moins de 25 ans, qui n’exercent pas d’activité lucrative.11
 enfants célibataires âgés de moins de 21 ans des personnes désignées à l’al. 1, let. c,
 s’ils font ménage commun avec le titulaire de la pièce de légitimation et s’ils
 n’exercent pas d’activité lucrative.12
-Art. 5
-
-Population résidante permanente de nationalité étrangère13
-
-1 La population résidante permanente de nationalité étrangère comprend les étrangers
-
-titulaires d’un permis de séjour ou d’établissement et les fonctionnaires internationaux.
-
 11
 
 12
-
-13
 
 Nouvelle teneur selon le ch. I 6 de l’O du 15 nov. 2006 sur les modifications dans le
 domaine des migrations en relation avec la loi sur le partenariat, en vigueur depuis le
@@ -237,14 +228,19 @@ domaine des migrations en relation avec la loi sur le partenariat, en vigueur de
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon le
 ch. I 6 de l’O du 15 nov. 2006 sur les modifications dans le domaine des migrations en
 relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2006 4869).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 
 3
 
 823.21
+Art. 5
 
 Marché du travail et possibilités de travail
 
+Population résidante permanente de nationalité étrangère13
+
+1 La population résidante permanente de nationalité étrangère comprend les étrangers
+
+titulaires d’un permis de séjour ou d’établissement et les fonctionnaires internationaux.
 2 Selon la présente ordonnance, ne sont pas comptés dans la population résidante
 
 permanente de nationalité étrangère:14
@@ -276,6 +272,15 @@ Notion d’activité lucrative
 qui normalement procure un gain, même si elle est exercée gratuitement.
 2 Est notamment considérée comme activité lucrative:
 
+13
+14
+15
+16
+17
+18
+
+4
+
 a.
 
 toute activité exercée pour un employeur dont le domicile est en Suisse ou à
@@ -289,24 +294,7 @@ c.
 
 une activité exercée à l’heure, à la journée ou à titre temporaire.
 
-Art. 7
-
-Priorité des travailleurs indigènes
-
-1 Les autorisations pour l’exercice d’une première activité, pour un changement de
-
-place ou de profession et pour une prolongation du séjour ne peuvent être accordées
-que si l’employeur ne trouve pas un travailleur indigène capable et désireux d’occuper le poste aux conditions de travail et de rémunération usuelles de la branche et du
-lieu.
-
-14
-15
-16
-17
-18
-
-4
-
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
@@ -320,8 +308,17 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 
 Limitation du nombre des étrangers
 
+Art. 7
+
 823.21
 
+Priorité des travailleurs indigènes
+
+1 Les autorisations pour l’exercice d’une première activité, pour un changement de
+
+place ou de profession et pour une prolongation du séjour ne peuvent être accordées
+que si l’employeur ne trouve pas un travailleur indigène capable et désireux d’occuper le poste aux conditions de travail et de rémunération usuelles de la branche et du
+lieu.
 2 Sont considérés comme travailleurs indigènes les Suisses et les étrangers titulaires
 
 d’un permis d’établissement. Il en va de même pour les personnes désignées à l’art. 3
@@ -368,17 +365,11 @@ des instituts de recherche, ou indispensables pour l’exécution de tâches ext
 s’applique pas au conjoint ou au partenaire enregistré d’étrangers et à leurs enfants
 s’ils ont reçu une autorisation de séjour en vertu du regroupement familial (art. 38
 et 39).22
-5ter L’activité lucrative des personnes admises provisoirement peut être autorisée sans
-
-examen de la priorité des travailleurs.23
-
 19
 20
 
 21
 22
-
-23
 
 Nouvelle teneur selon le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
 Nouvelle teneur selon le ch. I 4 de l’O du 8 nov. 2006 sur la modification d’ordonnances
@@ -389,10 +380,6 @@ Nouvelle teneur selon le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon le
 ch. I 6 de l’O du 15 nov. 2006 sur les modifications dans le domaine des migrations en
 relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2006 4869).
-Introduit par le ch. I 4 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
-l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
-LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 
 5
 
@@ -400,6 +387,9 @@ en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 
 Marché du travail et possibilités de travail
 
+5ter L’activité lucrative des personnes admises provisoirement peut être autorisée sans
+
+examen de la priorité des travailleurs.23
 6 S’agissant de demandes pour l’exercice d’une première activité, il est possible de
 
 faire des exceptions au principe de la priorité des travailleurs au sens de l’al. 3 en
@@ -442,14 +432,7 @@ pour une durée totale de huit mois au maximum par année civile.
 fice d’un droit de séjour permanent dans un Etat voisin.30
 6 ...31
 
-Art. 9
-
-Conditions d’engagement; contrat de travail
-
-1 Les autorisations ne peuvent être accordées que si l’employeur accorde à l’étranger
-
-les mêmes conditions de rémunération et de travail en usage dans la localité et la profession qu’il accorde aux Suisses et que si l’étranger est assuré de manière adéquate
-contre les conséquences économiques d’une maladie.
+23
 
 24
 25
@@ -462,6 +445,10 @@ contre les conséquences économiques d’une maladie.
 
 6
 
+Introduit par le ch. I 4 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
+l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
+LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
 Introduit par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
 Nouvelle teneur selon le ch. I de l’O du 21 oct. 1998 (RO 1998 2726).
 RS 0.142.112.681
@@ -474,8 +461,16 @@ Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 
 Limitation du nombre des étrangers
 
+Art. 9
+
 823.21
 
+Conditions d’engagement; contrat de travail
+
+1 Les autorisations ne peuvent être accordées que si l’employeur accorde à l’étranger
+
+les mêmes conditions de rémunération et de travail en usage dans la localité et la profession qu’il accorde aux Suisses et que si l’étranger est assuré de manière adéquate
+contre les conséquences économiques d’une maladie.
 2 Pour déterminer les salaires et les conditions de travail en usage dans la localité et
 
 la profession, il y a lieu de tenir compte des prescriptions légales, des salaires et des
@@ -524,6 +519,21 @@ Logement
 L’autorisation n’est accordée que si l’étranger peut occuper un logement convenable,
 répondant aux exigences de la police des constructions, du feu et de l’hygiène.
 
+32
+33
+34
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
+
+7
+
+823.21
+
+Marché du travail et possibilités de travail
+
 Chapitre 2
 Section 1
 
@@ -538,21 +548,7 @@ Principe
 
 a.
 
-32
-33
-34
-
 les résidents à l’année qui, pour la première fois, viennent exercer une activité lucrative ou en entreprennent une;
-Nouvelle teneur de la phrase selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
-
-7
-
-823.21
-
-Marché du travail et possibilités de travail
 
 b.
 
@@ -595,6 +591,27 @@ ou des arts plastiques;
 d.40 les étrangers qui, au total, n’exercent une activité en Suisse que durant quatre
 mois au maximum par année civile, pour autant:
 1. que la durée et le but de leur séjour soient fixés d’avance;
+
+35
+36
+37
+38
+39
+40
+
+8
+
+Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+2e phrase introduite par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
+Abrogée par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
+Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
+
+Limitation du nombre des étrangers
+
+823.21
+
 2.41 qu’ils ne remplacent pas un étranger titulaire d’une autorisation de
 séjour de courte durée dans la même entreprise (rotation);
 3. et 4. ...42
@@ -603,36 +620,7 @@ dépasse que dans des cas justifiés d’exception, le quart de l’effectif tot
 du personnel de l’entreprise;
 e.
 
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-
-8
-
 ...44
-
-Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-2e phrase introduite par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
-Abrogée par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
-Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Abrogés par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Introduit par le ch. I de l’O du 24 oct. 1990 (RO 1990 1720).
-Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5397).
-
-Limitation du nombre des étrangers
-
-823.21
 
 f.45 les étrangers qui obtiennent une autorisation de séjour dans un cas personnel
 d’extrême gravité ou en raison de considérations de politique générale;
@@ -645,11 +633,14 @@ h.
 
 ...46
 
-i.47 les étrangers qui ont séjourné provisoirement à l’étranger pour le compte de
+i.47
+
+les étrangers qui ont séjourné provisoirement à l’étranger pour le compte de
 leur employeur ou à des fins de perfectionnement professionnel pour une
 durée de quatre ans au maximum, si les autorités cantonales de police des
 étrangers, d’entente avec l’office cantonal de l’emploi, leur ont donné, avant
 le départ, l’assurance qu’ils pourraient revenir en Suisse;
+
 k.
 
 les étrangers qui ont interrompu leur activité professionnelle pour accomplir
@@ -669,31 +660,32 @@ enseignement à plein temps avec un stage pratique obligatoire, lorsque le
 stage ne représente pas plus de la moitié de la formation totale;
 n.
 
+41
+42
+43
+44
 45
 46
 47
 48
 49
-50
 
 les personnes ci-après, lorsqu’elles exercent, à titre accessoire, une activité
 lucrative exigeant une autorisation de police des étrangers:49
 1. les membres de missions diplomatiques et permanentes ainsi que de
 postes consulaires, titulaires d’une pièce de légitimation établie par le
 Département fédéral des affaires étrangères;
-2. les fonctionnaires d’organisations internationales ayant leur siège en
-Suisse, titulaires d’une pièce de légitimation établie par le Département
-fédéral des affaires étrangères;
-3. le personnel travaillant pour ces organisations, titulaire d’une pièce de
-légitimation établie par le Département fédéral des affaires étrangères;
-4. ...50
 
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Abrogés par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+Introduit par le ch. I de l’O du 24 oct. 1990 (RO 1990 1720).
+Abrogée par le ch. I de l’O du 10 déc. 2004 (RO 2004 5397).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 1990 (RO 1990 1720).
 Nouvelle teneur selon le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
-Abrogé par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
 
 9
 
@@ -701,10 +693,23 @@ Abrogé par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
 
 Marché du travail et possibilités de travail
 
-o.51 le conjoint ou le partenaire enregistré qui fait ménage commun et les enfants
+2.
+3.
+4.
+o.51
+
+les fonctionnaires d’organisations internationales ayant leur siège en
+Suisse, titulaires d’une pièce de légitimation établie par le Département
+fédéral des affaires étrangères;
+le personnel travaillant pour ces organisations, titulaire d’une pièce de
+légitimation établie par le Département fédéral des affaires étrangères;
+...50
+
+le conjoint ou le partenaire enregistré qui fait ménage commun et les enfants
 admis avant l’âge de 21 ans au titre du regroupement familial des personnes
 désignées à la let. n, ch. 3, ou à l’art. 4, al. 1, let. c, lorsqu’ils exercent une
 activité lucrative exigeant une autorisation de la police des étrangers;
+
 p.52 le personnel qualifié, engagé par des organismes officiels étrangers qui, conformément aux accords bilatéraux, assume des tâches définies au bénéfice
 des travailleurs étrangers.
 
@@ -735,10 +740,8 @@ Nombre maximum dont dispose la Confédération
 1 Le nombre maximum dont dispose la Confédération figure dans l’appendice 1,
 
 al. 1, let. b.56
-2 Il sert au rééquilibrage des besoins des cantons sur le plan de l’économie et du mar-
 
-ché du travail. 57
-
+50
 51
 
 52
@@ -746,10 +749,10 @@ ché du travail. 57
 54
 55
 56
-57
 
 10
 
+Abrogé par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334).
 Introduite par le ch. I de l’O du 5 oct. 1987 (RO 1987 1334). Nouvelle teneur selon le
 ch. I 6 de l’O du 15 nov. 2006 sur les modifications dans le domaine des migrations en
 relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2006 4869).
@@ -761,13 +764,14 @@ Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944). Nouvelle teneur 
 le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
 
 Limitation du nombre des étrangers
 
 823.21
 
+2 Il sert au rééquilibrage des besoins des cantons sur le plan de l’économie et du mar-
+
+ché du travail. 57
 3 L’Office fédéral migrations (ODM)58 peut, à la demande, répartir, entre les can-
 
 tons, le nombre maximum dont dispose la Confédération pour des autorisations à
@@ -801,10 +805,8 @@ vent, dans les limites du nombre total fixé selon l’al. 4, accorder des autor
 séjour, pour une durée de huit mois au maximum par année civile, à des danseuses de
 cabaret qui se produisent dans un spectacle. Le séjour sans activité lucrative en
 Suisse est imputé sur ce délai et ne peut s’élever qu’à un mois au maximum.66
-4 Les cantons fixent, selon les directives du Département fédéral de justice et police,
 
-le nombre maximum de danseuses de cabaret, au sens de l’al. 3, qui peuvent être
-occupées par établissement; ce département détermine les cas qui doivent être soumis à l’approbation de l’ODM, selon l’art. 50, let. a.67
+57
 58
 
 59
@@ -815,8 +817,9 @@ occupées par établissement; ce département détermine les cas qui doivent êt
 64
 65
 66
-67
 
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
 cette modification dans tout le présent texte.
@@ -832,15 +835,18 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon le
 ch. I de l’O du 30 oct. 2002 (RO 2002 3571).
-Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon
-le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 
 11
 
 823.21
-Art. 2168
 
 Marché du travail et possibilités de travail
+
+4 Les cantons fixent, selon les directives du Département fédéral de justice et police,
+
+le nombre maximum de danseuses de cabaret, au sens de l’al. 3, qui peuvent être
+occupées par établissement; ce département détermine les cas qui doivent être soumis à l’approbation de l’ODM, selon l’art. 50, let. a.67
+Art. 2168
 
 Nombre maximum dont dispose la Confédération
 
@@ -886,28 +892,28 @@ prolongation de l’autorisation ne pourra lui être refusée que si des perturb
 
 six mois au moins, son domicile régulier dans la zone frontalière voisine et fournit
 une attestation de domicile correspondante.
-3 Les frontaliers peuvent uniquement exercer une activité lucrative dans la zone
-
-frontalière; un retour hebdomadaire à leur domicile est obligatoire. Une activité temporaire hors de la zone frontalière peut être autorisée par le canton concerné (art. 43,
-al. 1, let. f) lorsque le frontalier a un engagement ferme et régulier dans une entreprise sise en zone frontalière.71
+67
 68
 69
 70
-71
 
 12
 
+Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 4869). Nouvelle teneur selon
+le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
 Introduit par le ch. I de l’O du 21 avril 1993 (RO 1993 1460).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
 
 Limitation du nombre des étrangers
 
 823.21
 
+3 Les frontaliers peuvent uniquement exercer une activité lucrative dans la zone
+
+frontalière; un retour hebdomadaire à leur domicile est obligatoire. Une activité temporaire hors de la zone frontalière peut être autorisée par le canton concerné (art. 43,
+al. 1, let. f) lorsque le frontalier a un engagement ferme et régulier dans une entreprise sise en zone frontalière.71
 4 Les cantons règlent la procédure et fixent la compétence pour l’octroi de l’autorisa-
 
 tion. Si cette compétence n’est pas attribuée à l’office de l’emploi, celui-ci participera à la procédure en rendant une décision préalable (art. 42) ou un avis en matière
@@ -944,21 +950,16 @@ l’employeur reste le même.76
 5 Les autorisations pour stagiaires selon l’art. 22 peuvent exceptionnellement être
 
 prolongées de six mois au plus sur décision de l’ODM.
-Art. 26
 
-Renouvellement
-
-1 Les autorisations pour des séjours de courte durée ne peuvent être accordées une
-
-nouvelle fois qu’après une interruption d’une année.
-2 Des exceptions sont possibles notamment lorsqu’il s’agit d’une activité périodique.
-
+71
 72
 73
 74
 75
 76
 
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 Abrogé par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
 Introduit par le ch. I de l’O du 20 oct. 1993 (RO 1993 2944).
@@ -972,6 +973,14 @@ Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er
 
 Marché du travail et possibilités de travail
 
+Art. 26
+
+Renouvellement
+
+1 Les autorisations pour des séjours de courte durée ne peuvent être accordées une
+
+nouvelle fois qu’après une interruption d’une année.
+2 Des exceptions sont possibles notamment lorsqu’il s’agit d’une activité périodique.
 3 Un étranger ne peut, sauf dans des cas exceptionnels justifiés, recevoir qu’une seule
 
 fois une autorisation de séjour de courte durée (art. 20) ou une autorisation de stagiaires (art. 22) pour un séjour au pair ou pour un séjour de formation ou de perfectionnement.77
@@ -1968,17 +1977,17 @@ Jura
 
 Nombre maximum pour la Confédération: 2000
 
-2 Les nombres maximums sont valables du 1er novembre 2006 au 31 octobre 2007.
+2 Les nombres maximums sont valables du 1er novembre 2007 au 31 octobre 2008.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 26 octobre 2005 de l’ordonnance du Conseil fédéral153 pourront être
+modification du 18 octobre 2006 de l’ordonnance du Conseil fédéral153 pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 
 152
 153
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4225).
-RO 2005 4841
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007 (RO 2007 4967).
+RO 2006 4225
 
 27
 
@@ -1996,46 +2005,45 @@ a.
 Nombre maximum pour les cantons: 3500
 Zurich
 706
+Schaffhouse
 Berne
 441
+Appenzell Rh.-Ext.
 Lucerne
 154
+Appenzell Rh.-Int.
 Uri
 13
+St-Gall
 Schwyz
 50
+Grisons
 Obwald
 13
+Argovie
 Nidwald
 16
+Thurgovie
 Glaris
 17
+Tessin
 Zoug
 64
+Vaud
 Fribourg
 90
+Valais
 Soleure
 104
+Neuchâtel
 Bâle-Ville
 146
+Genève
 Bâle-Campagne
 110
+Jura
 
 b.
-
-Schaffhouse
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-St-Gall
-Grisons
-Argovie
-Thurgovie
-Tessin
-Vaud
-Valais
-Neuchâtel
-Genève
-Jura
 
 33
 20
@@ -2053,10 +2061,10 @@ Jura
 
 Nombre maximum pour la Confédération: 3500
 
-2 Les nombres maximums sont valables du 1er novembre 2006 au 31 octobre 2007.
+2 Les nombres maximums sont valables du 1er novembre 2007 au 31 octobre 2008.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 26 octobre 2005 de l’ordonnance du Conseil fédéral155 pourront être
+modification du 18 octobre 2006 de l’ordonnance du Conseil fédéral155 pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 
 154
@@ -2064,8 +2072,8 @@ utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Conf�
 
 28
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4225).
-RO 2005 4841
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007 (RO 2007 4967).
+RO 2006 4225
 
 Limitation du nombre des étrangers
 

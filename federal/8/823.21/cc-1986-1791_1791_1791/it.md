@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20070101-it-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20071101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 12 dicembre 2006)
+del 6 ottobre 1986 (Stato 1° novembre 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -1840,7 +1840,7 @@ Ticino
 Zugo
 36
 Vaud
-Friborgo
+Friburgo
 52
 Vallese
 Soletta
@@ -1871,8 +1871,8 @@ b.
 
 Contingente a disposizione della Confederazione: 2000
 
-2 I contingenti sono validi dal 1° novembre 2006 al 31 ottobre 2007.
-3 I contingenti liberati in virtù della modifica del 26 ottobre 2005152 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2007 al 31 ottobre 2008.
+3 I contingenti liberati in virtù della modifica del 18 ottobre 2006152 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1882,8 +1882,8 @@ Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 
 26
 
-Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4225).
-RU 2005 4841
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007 (RU 2007 4967).
+RU 2006 4225
 
 823.21
 
@@ -1924,7 +1924,7 @@ Ticino
 Zugo
 64
 Vaud
-Friborgo
+Friburgo
 90
 Vallese
 Soletta
@@ -1955,8 +1955,8 @@ b.
 
 Contingente a disposizione della Confederazione: 3500
 
-2 I contingenti sono validi dal 1° novembre 2006 al 31 ottobre 2007.
-3 I contingenti liberati in virtù della modifica del 26 ottobre 2005154 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2007 al 31 ottobre 2008.
+3 I contingenti liberati in virtù della modifica del 18 ottobre 2006154 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1964,8 +1964,8 @@ Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 153
 154
 
-Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4225).
-RU 2005 4841
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007 (RU 2007 4967).
+RU 2006 4225
 
 27
 
