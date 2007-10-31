@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/122721/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/122725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Nachwahl anzuordnen.19
 leitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen auf der Wahlakten
 Grund des Berichts und Antrages des Regierungsrates.
 2 Mitglieder, deren Wahl angefochten ist, treten bei der Behandlung des Rekurses in den Ausstand.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 1
 
@@ -138,7 +138,7 @@ Geschäftsleitung oder einer Kommission strafrechtlich nicht verfolgt
 werden. Der Kantonsrat kann indessen die Immunität im Verfahren
 gemäss § 37 aufheben.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 3
 
@@ -222,7 +222,7 @@ sammen mit seinem Bericht und Antrag.
 2 Eine Erstreckung dieser Frist um höchstens ein Jahr ist auf Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen. Das Gesuch ist drei Monate vor Ablauf der
 Frist einzureichen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 5
 
@@ -316,7 +316,7 @@ Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.19
 5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
 Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.19
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 7
 
@@ -406,7 +406,7 @@ tion oder eine Anfrage unter Angabe der Gründe verweigern.
 Dieser kann den Regierungsrat beauftragen, die Interpellation oder
 die Anfrage dennoch zu beantworten.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 9
 
@@ -487,7 +487,7 @@ Finanzhaushaltes beziehungsweise der Geschäftsführung in Zusammenhang stehende
 b. ausnahmsweise und unter Wahrung der in Abs. 2 genannten besonderen schutzwürdigen Interessen ohne Einvernehmen mit
 dem zuständigen Organ in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 11
 
@@ -569,7 +569,7 @@ Verwaltung
 haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen sowie allfällige Akten zu nennen, die den
 Gegenstand der Untersuchung betreffen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 13
 
@@ -653,7 +653,7 @@ Immunität aufgehoben hat.19
 des Regierungsrates stellen.
 3 Die geschädigte Person kann ein entsprechendes Begehren einreichen, das dem Rat mit einem Antrag der Geschäftsleitung unterbreitet wird.19
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 15
 
@@ -734,7 +734,7 @@ Antrag stellen.
 § 43 a.18 Der Geschäftsleitung obliegt die Planung der Rats- b. Geschäftsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regie- planung
 rungsrates.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 17
 
@@ -821,7 +821,7 @@ Geschäfte.28
 Geschäftsbericht zur Abschreibung beantragt worden sind.19
 3 Sie überwacht die Einhaltung der Behandlungsfristen der unerledigten Überweisungen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 19
 
@@ -854,10 +854,9 @@ Regierung und Verwaltung.
 
 Vorstösse
 
-§ 49 e.23 Geschäftsleitung und ständige Kommissionen können zu
-Gegenständen ihres Aufgabenbereiches wie Mitglieder des Rates
-Motionen und Postulate einreichen. Ein solcher Beschluss bedarf einer
-Mehrheit aller Kommissionsmitglieder.
+§ 49 e.32 Geschäftsleitung und ständige Kommissionen können zu
+Gegenständen ihres Aufgabenbereichs wie Mitglieder des Rates
+Motionen und Postulate sowie Anträge für Stellungnahmen zu grundlegenden Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
 
 Kommissionsbudgets
 
@@ -918,7 +917,7 @@ den sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. Sep- bisherigen
 Rechts
 tember 19694 wird wie folgt geändert: . . .11
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 21
 
@@ -999,7 +998,9 @@ Eingefügt durch G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
 31 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+32 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
+2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 23
