@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.900"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14942/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/14944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3548"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 9. 12. 2004.
 SR 221.215.311.
 
 1
-1. 5. 2007 76
+1. 1. 2008 78
 
 215.900
 
@@ -119,7 +119,7 @@ Art. 27 Lohnzuschläge
 Der Gesamtarbeitsvertrag, der hier nicht abgedruckt wird, kann beim Wirtschafts- und Sozialdepartement, Amt für Wirtschaft und Arbeit, Abteilung Einigungsamt, eingesehen werden.
 
 3
-1. 5. 2007 76
+1. 1. 2008 78
 
 215.900
 
@@ -186,7 +186,7 @@ Mit RRB vom 6. 3. 2007 (wirksam seit 1. 4. 2007) wurde die Geltungsdauer bis
 2)
 
 5
-1. 5. 2007 76
+1. 1. 2008 78
 
 215.900
 
@@ -261,3 +261,185 @@ begründeten Fällen ist Samstagsarbeit möglich. In diesem Fall ist die
 Paritätische Kommission bis spätestens Freitag, 12.00 Uhr mit vorgedrucktem Formular schriftlich in Kenntnis zu setzen.
 
 6
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+215.900
+
+Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Nachtrages 2
+zum Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe
+im Kanton Basel-Stadt
+Vom 25. September 2007
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 7
+Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen vom 28. September 19561), beschliesst:
+Gegenstand
+§ 1. Die im Anhang wiedergegebenen Bestimmungen des Nachtrages 2 vom 12. April 2007 zum Gesamtarbeitsvertrag (GAV) für das
+Gipsergewerbe im Kanton Basel-Stadt vom 17. März 2004 werden allgemeinverbindlich erklärt.
+Bereits gewährte Lohnerhöhungen
+§ 2. Arbeitgeberinnen und Arbeitgeber, die seit dem 1. Januar 2007
+ihren Arbeitnehmenden eine allgemeine Lohnerhöhung gewährt haben, können diese an die Lohnerhöhung nach Ziff. 1 des Nachtrages 2
+anrechnen.
+Geltungsdauer
+§ 3. Dieser Beschluss ist zu publizieren; er wird nach der Genehmigung durch den Bund2) und der anschliessenden Veröffentlichung im
+Kantonsblatt des Kantons Basel-Stadt am 1. November 2007 wirksam3)
+und gilt bis zum 30. September 2009.
+
+1)
+
+SR 221.215.311.
+Das Eidgenössische Volkswirtschaftsdepartement EVD hat am 15. Oktober
+2007 diesem Beschluss die Bundesgenehmigung erteilt.
+3)
+Bei einer Genehmigung des Bundes bis zum 15. des Monats wird er am 1. Tag
+des auf die anschliessende Veröffentlichung im Kantonsblatt des Kantons Basel-Stadt folgenden Monats wirksam. Erfolgt die Genehmigung des Bundes
+nach dem 15. des Monats, tritt er nach der anschliessenden Veröffentlichung im
+Kantonsblatt des Kantons Basel-Stadt am 1. Tag des übernächsten, auf die Genehmigung folgenden Monats in Kraft.
+2)
+
+7
+1. 1. 2008 78
+
+215.900
+
+Obligationenrecht: Spezielle Erlasse
+
+Anhang
+Nachtrag Nr. 2 zum Gesamtarbeitsvertrag (GAV) für das Gipsergewerbe im Kanton Basel-Stadt
+zwischen
+dem Gipsermeisterverband Basel-Stadt
+einerseits
+und
+der Gewerkschaft Unia
+andererseits
+Per 1. April 2007, abgeschlossen am 12. April 2007
+Allgemeinverbindlich erklärte Bestimmungen
+1. Lohnanpassung
+Die Effektivlöhne der dem GAV unterstellten, voll leistungsfähigen
+Arbeitnehmer werden (...) angehoben. Dabei setzt sich die Lohnerhöhung aus einem generellen und einem individuellen Teil zusammen.
+Die Gesamthöhe der individuellen Lohnerhöhungen ergibt sich aus
+dem Total der in der jeweilige Kategorie beschäftigten Arbeitnehmer
+multipliziert mit dem entsprechenen Ansatz. Diese Summe muss in den
+entsprechenden Kategorien auf die Arbeitnehmer verteilt werden.
+pro Stunde
+
+a) Vorarbeiter smgv . . . . . . . . . . . . . . . .
+b) Gelernte Berufsarbeiter ab 2 Jahren
+Berufserfahrung . . . . . . . . . . . . . . . .
+c) Lehrabgänger im 2. Jahr . . . . . . . . . .
+d) Lehrabgänger im 1. Jahr . . . . . . . . . . .
+e) Berufsarbeiter . . . . . . . . . . . . . . . . . .
+f) Gipser mit Attest im
+2. Jahr . . . . . . . . . . . . . . . . . . . . . . . . .
+g) Gipser mit Attest im
+1. Jahr . . . . . . . . . . . . . . . . . . . . . . . . .
+h) Hilfsarbeiter . . . . . . . . . . . . . . . . . . . .
+i) Lehrling im 1. Lehrjahr . . . . . . . . . . .
+j) Lehrling im 2. Lehrjahr . . . . . . . . . . .
+k) Lehrling im 3. Lehrjahr . . . . . . . . . . .
+l) Attestlehrling im 1. Lehrjahr . . . . . . .
+m) Attestlehrling im 2. Lehrjahr . . . . . . .
+
+8
+
+generell
+
+individuell
+
+CHF 00.31
+
+CHF 00.11
+
+CHF 00.31
+CHF 00.28
+CHF 00.26
+CHF 00.28
+
+CHF 00.11
+CHF 00.10
+CHF 00.09
+CHF 00.10
+
+CHF 00.26
+
+CHF 00.09
+
+CHF 00.25
+CHF 00.25
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+
+CHF 00.09
+CHF 00.09
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+
+215.900
+
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+pro Monat
+
+a) Vorarbeiter smgv . . . . . . . . . . . . . . . .
+b) Gelernte Berufsarbeiter ab 2 Jahren
+Berufserfahrung . . . . . . . . . . . . . . . . .
+c) Lehrabgänger im 2. Jahr . . . . . . . . . .
+d) Lehrabgänger im 1. Jahr . . . . . . . . . .
+e) Berufsarbeiter . . . . . . . . . . . . . . . . . .
+f) Gipser mit Attest im
+2. Jahr . . . . . . . . . . . . . . . . . . . . . . . . .
+g) Gipser mit Attest im
+1. Jahr . . . . . . . . . . . . . . . . . . . . . . . . .
+h) Hilfsarbeiter . . . . . . . . . . . . . . . . . . . .
+i) Lehrling im 1. Lehrjahr . . . . . . . . . . .
+j) Lehrling im 2. Lehrjahr . . . . . . . . . . .
+k) Lehrling im 3. Lehrjahr . . . . . . . . . . .
+l) Attestlehrling im 1. Lehrjahr . . . . . . .
+m) Attestlehrling im 2. Lehrjahr . . . . . . .
+
+generell
+
+individuell
+
+CHF 55.00
+
+CHF 20.00
+
+CHF 55.00
+CHF 49.70
+CHF 46.50
+CHF 49.70
+
+CHF 20.00
+CHF 18.05
+CHF 16.90
+CHF 18.05
+
+CHF 46.50
+
+CHF 16.90
+
+CHF 44.60
+CHF 44.60
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+
+CHF 16.20
+CHF 16.20
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+CHF ––.––
+
+9
+1. 1. 2008 78
