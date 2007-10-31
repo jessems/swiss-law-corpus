@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3232"
 title: "REGLEMENT über die Gebühren und Entschädigungen vor Gerichtsbehörden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/89352/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/89356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18046"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ format: "pdf"
 REGLEMENT
 über die Gebühren und Entschädigungen vor Gerichtsbehörden
 (Gerichtsgebührenreglement)
-(vom 29. November 2005 1 ; Stand am 1. Januar 2007)
+(vom 29. November 2005 1 ; Stand am 1. November 2007)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 27 der Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden 2 ,
+gestützt auf Artikel 27 der Verordnung vom 16. Dezember 1987 über die
+Gebühren und Entschädigungen vor Gerichtsbehörden 2 ,
 beschliesst:
 1. Kapitel:
 
@@ -35,28 +36,40 @@ Vermittler
 
 1 Im Verfahren vor dem Vermittler beträgt die Gebühr:
 
-a) für jede Vorladung
-20 Franken
-b) für einen Vorstand
-100 Franken
+a)
+b)
+
+c)
+d)
+e)
+f)
+
+für jede Vorladung
+für einen Vorstand
 dauert die Verhandlung mehr als eine Stunde,
 für jede weitere Stunde
+für die Ausstellung eines Weisungsscheins
+für die Ausfertigung eines Vergleichs
+für einen Protokollauszug je angefangene Seite
+für einen Brief
+
 20 Franken
-c) für die Ausstellung eines Weisungsscheins
+100 Franken
+20 Franken
 50 Franken
-d) für die Ausfertigung eines Vergleichs
 50 Franken
-e) für einen Protokollauszug je angefangene Seite
 10 Franken
-f) für einen Brief
 10 Franken
-2 Neben den Gebühren hat der Vermittler Anspruch auf Ersatz aller Barauslagen.
+
+2 Neben den Gebühren hat der Vermittler Anspruch auf Ersatz aller Baraus-
+
+lagen.
 
 ___________
 1
 2
 
-AB vom 9. Dezember 2005.
+AB vom 9. Dezember 2005
 RB 2.3231
 
 1
@@ -68,12 +81,20 @@ Landgerichtspräsidium
 
 1 Im Verfahren vor dem Landgerichtspräsidium beträgt die Gerichtsgebühr:
 
-a) im Vermittlungsverfahren nach Artikel 6 Absatz 2
+a)
+b)
+
+im Vermittlungsverfahren nach Artikel 6 Absatz 2
 Zivilprozessordnung 3
-100 bis 300 Franken
-b) in den übrigen Verfahren
-250 bis 4 000 Franken
+100 bis
+in den übrigen Verfahren
+250 bis
+
+300 Franken
+4 000 Franken
+
 2 Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag
+
 von 100 bis 500 Franken berechnet.
 Artikel 3
 
@@ -81,12 +102,9 @@ Landgericht
 
 Im Verfahren vor Landgericht beträgt die Gerichtsgebühr:
 a) in Prozessen mit einem Streitwert
-über Fr.
-10 000 – 20 000
-Fr.
-500 – 4 500
-über Fr.
-20 000 – 50 000
+über Fr. 10 000 – 20 000
+Fr. 500 – 4 500
+über Fr. 20 000 – 50 000
 Fr. 1 500 – 7 500
 über Fr. 50 000 – 100 000
 Fr. 4 500 – 12 000
@@ -115,12 +133,7 @@ Artikel 6
 b) Berufung
 
 Im Berufungsverfahren richtet sich die Gebühr nach den Ansätzen von Artikel 3.
-Artikel 7
 
-c) andere Rechtsmittel
-
-Im Rekurs- und Revisionsverfahren beträgt die Gerichtsgebühr 500 bis
-5 000 Franken.
 ___________
 3
 
@@ -129,6 +142,12 @@ RB 9.2211
 2
 
 2.3232
+Artikel 7
+
+c) andere Rechtsmittel
+
+Im Rekurs- und Revisionsverfahren beträgt die Gerichtsgebühr 500 bis
+5 000 Franken.
 Artikel 8
 
 Augenschein
@@ -149,13 +168,20 @@ Jugendanwaltschaft
 
 1 Die Gebühren der Jugendanwaltschaft betragen:
 
-a) für eine Untersuchung
+a)
+b)
+c)
+
+für eine Untersuchung
+für eine Strafverfügung
+für Verfügungen im Vollzugsverfahren
+
 50 bis 200 Franken
-b) für eine Strafverfügung
 50 bis 300 Franken
-c) für Verfügungen im Vollzugsverfahren
 50 bis 200 Franken
+
 2 Im Verfahren vor der Jugendanwaltschaft kann von der Erhebung einer
+
 Gebühr abgesehen werden.
 Artikel 11
 
@@ -177,27 +203,34 @@ Im Verfahren vor Landgericht beträgt die Gerichtsgebühr 500 bis 6 000
 Franken. Im Verfahren vor Jugendgericht beträgt die Gerichtsgebühr 300
 bis 1 000 Franken. Im Verfahren vor Jugendgericht kann von der Erhebung
 einer Gerichtsgebühr abgesehen werden.
+
+3
+
+2.3232
 Artikel 14
 
 Obergerichtspräsidium
 
 Vor dem Obergerichtspräsidium als Rekursinstanz beträgt die Gebühr 200
 bis 2 000 Franken.
-
-3
-
-2.3232
 Artikel 15
 
 Obergericht, Jugendgerichtskommission
 
 1 Vor dem Obergericht beträgt die Gerichtsgebühr:
 
-a) im mündlichen Verfahren
+a)
+b)
+
+im mündlichen Verfahren
+im schriftlichen Verfahren
+
 500 bis 6 000 Franken
-b) im schriftlichen Verfahren
 300 bis 5 000 Franken
-2 Vor der Jugendgerichtskommission beträgt die Gerichtsgebühr 500 bis
+
+2 Vor
+
+der Jugendgerichtskommission beträgt die Gerichtsgebühr 500 bis
 2 000 Franken.
 3 Im Verfahren vor der Jugendgerichtskommission kann von der Erhebung
 einer Gerichtsgebühr abgesehen werden.
@@ -219,8 +252,7 @@ Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag von
 
 Artikel 18
 
-Gebühren im
-Verwaltungsgerichtsverfahren
+Gebühren im Verwaltungsgerichtsverfahren
 
 Obergericht als Verwaltungsgericht
 
@@ -231,12 +263,6 @@ bis 8 000 Franken.
 
 ze nach Artikel 3 sinngemäss. In nicht vermögensrechtlichen Streitigkeiten
 oder wo der Streitwert nicht ermittelt werden kann, gelten die Gebührenansätze nach Absatz 1.
-Artikel 19
-
-Expropriationsschätzungskommission
-
-Im Verfahren vor der Expropriationsschätzungskommission richtet sich die
-Gerichtsgebühr nach Artikel 3.
 
 ___________
 4
@@ -250,6 +276,12 @@ RB 3.9222
 4
 
 2.3232
+Artikel 19
+
+Expropriationsschätzungskommission
+
+Im Verfahren vor der Expropriationsschätzungskommission richtet sich die
+Gerichtsgebühr nach Artikel 3.
 Artikel 20
 
 Aufsichtskommission über die richterlichen Behörden
@@ -267,8 +299,9 @@ Im Moderationsverfahren beträgt die Gebühr 200 bis 1 000 Franken.
 
 Rechtskraftbescheinigung
 
-Artikel 22
-Für die Rechtskraftbescheinigung wird eine Gebühr von 50 Franken erhoben.
+Artikel 22 7
+Für die Rechtskraftbescheinigung wird eine Gebühr von 20 bis 50 Franken
+erhoben.
 2. Abschnitt:
 
 Schreibgebühren
@@ -286,6 +319,12 @@ Zeugengeld beträgt für jedes Erscheinen vor einer Gerichtsinstanz
 50 Franken.
 2 Zudem besteht ein Anspruch auf eine Reiseentschädigung, wie sie den
 Behördenmitgliedern und nebenamtlichen Beauftragten ausgerichtet wird.
+
+___________
+7
+
+Fassung gemäss RRB vom 29. August 2007, in Kraft gesetzt auf den 1. November 2007
+(AB vom 7. September 2007).
 
 5
 
@@ -342,9 +381,9 @@ höchstens
 30 %
 3 000 7 500
 22 %
-3 750 10 500
+3 750 - 10 500
 15 %
-6 000 30 000
+6 000 - 30 000
 9%
 2.25 bis 4.5 % des Streitwertes
 
@@ -359,7 +398,7 @@ Artikel 26
 
 b) summarisches Verfahren
 
-Im summarischen Verfahren nach Artikel 220 ff. Zivilprozessordnung 7 beträgt die Anwaltsentschädigung in erster Instanz 150 bis 5 000 Franken.
+Im summarischen Verfahren nach Artikel 220 ff. Zivilprozessordnung 8 beträgt die Anwaltsentschädigung in erster Instanz 150 bis 5 000 Franken.
 Artikel 27
 
 c) Berufungsverfahren
@@ -373,7 +412,7 @@ Im Rekurs- und Revisionsverfahren beträgt die Anwaltsentschädigung 150
 bis 4 500 Franken.
 
 ___________
-7
+8
 
 RB 9.2211
 
@@ -391,7 +430,7 @@ Artikel 30
 f) Strafverfahren
 
 In Strafsachen beträgt die Anwaltsentschädigung:
-a) im Zwischenverfahren nach Artikel 155 ff. Strafprozessordnung 8 und im
+a) im Zwischenverfahren nach Artikel 155 ff. Strafprozessordnung 9 und im
 Verfahren vor der Jugendanwaltschaft 150 bis 7 500 Franken;
 b) im Verfahren vor Landgericht und Jugendgericht 300 bis 15 000 Franken;
 c) im Verfahren vor Obergericht als Berufungsinstanz 300 bis 7 500 Franken;
@@ -421,7 +460,7 @@ Artikel 34
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 24. Mai 1988 über die Gebühren und Entschädigungen
-vor Gerichtsbehörden (Gerichtsgebührenreglement) 9 wird aufgehoben.
+vor Gerichtsbehörden (Gerichtsgebührenreglement) 10 wird aufgehoben.
 Artikel 35
 
 Inkrafttreten
@@ -431,7 +470,6 @@ Dieses Reglement tritt am 1. Januar 2006 in Kraft.
 Im Namen des Regierungsrats
 
 ___________
-8
 9
 
 Der Landammann: Josef Arnold
@@ -439,5 +477,7 @@ Der Kanzleidirektor: Dr. Peter Huber
 
 RB 3.9222
 RB 2.3232
+
+10
 
 7
