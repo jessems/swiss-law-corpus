@@ -1,500 +1,396 @@
 ---
 jurisdiction: "FR"
 number: "342.1"
-title: "Konkordat über den Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den westschweizerischen Kantonen und im Kanton Tessin"
+title: "Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/21499/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/21505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4909"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-342.1
-Konkordat
-vom 22. Oktober 1984
+Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz (Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen)
 
-über den Straf- und Massnahmenvollzug an Erwachsenen
-und jungen Erwachsenen in den westschweizerischen
-Kantonen und im Kanton Tessin
+vom 10.04.2006 (Fassung in Kraft getreten am 01.11.2007)
 
-Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf und
-Jura sowie der Kanton Tessin
-gestützt auf die Artikel 374, 382 und 383 des Strafgesetzbuches;
-in Anbetracht:
-der Notwendigkeit, den Straf- und Massnahmenvollzug zu harmonisieren
-und zu verbessern;
+Die Kantone Freiburg, Waadt, Wallis, Neuenburg, Genf, Jura sowie der Kanton Tessin
 
-schliessen:
-das folgende Konkordat über den Straf- und Massnahmenvollzug an
-Erwachsenen und jungen Erwachsenen in den westschweizerischen
-Kantonen und im Kanton Tessin ab (nachfolgend: das Konkordat).
-KAPITEL I
-Anwendungsbereich
-Art. 1
-Grundsätzliches
-Die gegenüber Erwachsenen und jungen Erwachsenen ausgefällten Strafen
-und Massnahmen werden durch das Konkordat vollzogen,
-a) wenn
-der
-Vollzug
-in
-den
-Zuständigkeitsbereich
-eines
-Konkordatskantons fällt und
-b) wenn der Vollzug in einer Konkordatsanstalt stattfindet.
+gestützt auf die Artikel 372 und 377–380 des Schweizerischen Strafgesetzbuches;
 
-1
+gestützt auf die Artikel 5 und 8 der Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen mit dem Ausland;
 
-Straf- und Massnahmenvollzug – Konkordat
+in Erwägung:
 
-342.1
+dass den zuständigen Behörden der Partnerkantone neue Strukturen und geeignete Anstalten für den Vollzug der Freiheitsstrafen und Massnahmen zur Verfügung gestellt werden müssen;
 
-Art. 2
-Ausnahmen
-1 Der Vollzug von Strafen unter drei Monaten und von Gefängnisstrafen in
-den Formen der Haft oder Halbgefangenschaft wird nicht durch das
-Konkordat geregelt.
-2 Dasselbe gilt für den Vollzug von Massnahmen an geistig abnormen
-Straftätern, welche nicht gefährlich sind, sowie für den Vollzug von
-Massnahmen an Trunksüchtigen.
-KAPITEL II
-Konkordatsorgane
-Art. 3
-Organe
-Die Konkordatsorgane sind:
-a) die Konferenz der in Straf- und Massnahmenvollzugsangelegenheiten
-zuständigen kantonalen Behörden (nachfolgend: die Konferenz);
+dass ein Bedürfnis besteht, die Bedingungen des Vollzugs der Strafurteile und der damit verbundenen Entscheide in einem Geiste der interkantonalen und interkonkordatären Zusammenarbeit und unter Berücksichtigung des internationalen Rechts zu harmonisieren;
+
+dass die interkantonale Zusammenarbeit weiterzuführen und zu entwickeln ist, um die Qualität, die Wirtschaftlichkeit und die Wahrung der öffentlichen Sicherheit zu gewährleisten,
+
+beschliessen:
+
+die Annahme des vorliegenden Konkordats über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jugendlichen Erwachsenen in den Kantonen der lateinischen Schweiz (das Konkordat).
+
+# I. KAPITEL Geltungsbereich
+
+###### Art. 1 Grundsätze
+
+Das Konkordat regelt:
+
+a) den Vollzug der Freiheitsstrafen, der stationären therapeutischen Massnahmen und der Verwahrung (die Massnahmen);
+
+b) den vorzeitigen Vollzug der Strafen und Massnahmen, unter Vorbehalt der Zuständigkeit der Justizbehörden.
+
+wenn dieser Vollzug einem Partnerkanton obliegt und in einer Konkordatsanstalt stattfindet.
+
+# II. KAPITEL Organe des Konkordats
+
+###### Art. 2 Organe
+
+Die Organe des Konkordats sind:
+
+a) die Konferenz der für den Vollzug von Strafen und Massnahmen zuständigen kantonalen Behörden der lateinischen Schweiz;
+
 b) das Sekretariat der Konferenz;
+
 c) die Konkordatskommission;
-d) die Westschweizerische Kommission der Schutzaufsichtsämter.
-Art. 4
 
-A) Konferenz
-I. Befugnisse
-1
-Die
-Westschweizerische
-Konferenz
-der
-in
-Strafund
-Massnahmenvollzugsangelegenheiten zuständigen kantonalen Behörden
-(die Konferenz) ist das übergeordnete Organ des Konkordats.
-2 Die Konferenz arbeitet in Bereichen, in denen sie es für notwendig
-erachtet, Reglemente zur Anwendung des Konkordates aus. Diese
-Reglemente werden von den Konkordatskantonen nach der für sie
-massgebenden Gesetzgebung übernommen.
-3 Sie gibt in Bereichen, in denen sie es für notwendig erachtet, Richtlinien
-für die Konkordatskantone heraus, um den Straf- und Massnahmenvollzug
-zu harmonisieren.
-4 Sie erlässt Verfügungen, die vom Konkordat in ihren Kompetenzbereich
-gewiesen wurden.
-5 Sie überwacht die Anwendung und die Auslegung des Konkordates. Sie
-wacht insbesondere darüber, dass die Reglemente der Konkordatsanstalten
-nichts
-dem
-Konkordat
-und
-dessen
-Vollzugsbestimmungen
-Zuwiderlaufendes enthalten.
-2
+d) die Kommission der Ämter für Bewährungshilfe.
 
-Straf- und Massnahmenvollzug – Konkordat
+###### Art. 3
 
-342.1
+Konferenz der für den Vollzug von Strafen und Massnahmen zuständigen kantonalen Behörden der lateinischen Schweiz
 
-6 Sie kann den Konkordatskantonen die Schaffung neuer Anstalten oder
+1 Die Konferenz setzt sich zusammen aus je einem Vertreter der französischsprachigen Kantone. Jede Kantonsregierung bezeichnet eines ihrer Mitglieder, um den Kanton zu vertreten und in seinem Namen zu handeln.
 
-die Empfehlung von Verbesserungen im Straf- und Massnahmenvollzug
-vorschlagen.
-7 Sie kann mit Zustimmung der betroffenen Kantonsregierung die
-Zweckbestimmung einer Konkordatsanstalt ändern, wenn die Umstände
-dies rechtfertigen.
-8 Sie ist zuständig, um Vereinbarungen über die Einweisung bestimmter
-Kategorien von Gefangenen mit einem dem Konkordat nicht zugehörigen
-Kanton zu treffen.
-9 Sie fördert die Berufs- und Weiterbildung der Anstaltsangestellten.
-Art. 5
-II. Zusammensetzung
-1 Die Konferenz setzt sich aus einem Vertreter jedes westschweizerischen
-Kantons zusammen. Jede Kantonsregierung bezeichnet einen Staatsrat, der
-sie in der Konferenz vertritt und in ihrem Namen handelt.
-2 Ein Vertreter des Kantons Tessin nimmt an den Sitzungen mit beratender
-Stimme teil.
-3 Die Mitglieder der Konferenz können sich von Mitarbeitern, die mit dem
-Straf- und Massnahmenvollzug beauftragt sind, begleiten lassen.
-Art. 6
-III. Organisation
-1 Die Konferenz bezeichnet ihren Präsidenten.
-2 Sie bestellt ein Sekretariat, dessen Kosten von den Konkordatskantonen
-gemeinsam getragen werden. Sie legt den Beitrag jedes Kantons fest.
-3 Sie tritt mindestens einmal jährlich zusammen und jedesmal, wenn ein
-Konkordatskanton dies verlangt.
-4 Sie bestimmt ihr Verfahren selbst.
-Art. 7
-B) Sekretariat der Konferenz
-1 Die Konferenz bezeichnet ihren Sekretär.
-2 Der Sekretär bereitet die Sitzungen der Konferenz vor, unterbreitet ihr
-Vorschläge und führt das Protokoll.
-3 Er achtet darauf, dass die Entscheide der Konferenz ausgeführt werden
-und erledigt die Arbeiten, die ihm die Konferenz zuteilt.
+2 Ein Mitglied der Tessiner Kantonsregierung nimmt mit beratender Stimme an den Sitzungen teil.
 
-3
+3 Die Mitglieder der Konferenz können sich von Mitarbeiterinnen oder Mitarbeitern, die sich mit dem Straf- und Massnahmenvollzug befassen, begleiten lassen.
 
-Straf- und Massnahmenvollzug – Konkordat
+###### Art. 4 Befugnisse
 
-342.1
+Die Konferenz der für den Vollzug von Strafen und Massnahmen zuständigen kantonalen Behörden der lateinischen Schweiz (die Konferenz) ist das übergeordnete Organ des Konkordats.
 
-Art. 8
+Die Konferenz hat folgende Befugnisse:
 
-C) Konkordatskommission
-I. Zusammensetzung
-1 Die Konkordatskommission setzt sich aus den mit dem Straf- und
-Massnahmenvollzug betrauten Personen der Konkordatskantone
-zusammen, welche jeweils vom Departementsvorsteher bezeichnet werden.
-2 Sie wird vom Sekretär des Konkordats geleitet.
-3 Ein von dieser bezeichneter Vertreter der Westschweizerischen
-Kommission der Schutzaufsichtsämter nimmt mit beratender Stimme an
-den Sitzungen teil.
-4 Die Kommission bestimmt ihr Verfahren selbst.
-Art. 9
-II. Aufgaben
-Aufgabe der Konkordatskommission ist es:
-a) die ihr von der Konferenz, von deren Sekretär oder von einem ihrer
-eigenen Mitglieder unterbreiteten Fragen zu studieren;
-b) der Konferenz über deren Präsidenten alle Vorschläge zu unterbreiten,
-die dem Vollzug des Konkordates dienen.
-Art. 10
+a) Sie erlässt die Verfügungen, die ihr vom Konkordat zugewiesen werden.
 
-D) Westschweizerische Kommission der Schutzaufsichtsämter
-I. Zusammensetzung
-1 Die Westschweizerische Kommission der Schutzaufsichtsämter setzt sich
-zusammen aus den Direktoren der Schutzaufsichtsämter der
-Konkordatskantone. Der Präsident wird durch die Konferenz bezeichnet.
-2 Ein Vertreter der Konkordatskommission, bezeichnet durch diese selbst,
-nimmt an den Sitzungen mit beratender Stimme teil.
-3 Die Kommission bestimmt ihr Verfahren selbst.
-Art. 11
-II. Aufgaben
-Aufgabe der Westschweizerischen Kommission der Schutzaufsichtsämter
-ist es:
-a) die Tätigkeit der Schutzaufsichtsämter der Konkordatskantone zu
-koordinieren und zu harmonisieren;
-b) alle von der Konferenz oder deren Sekretär verlangten Untersuchungen
-durchzuführen;
-c) der Konferenz über deren Sekretär alle ihr nützlich erscheinenden
-Vorschläge zu unterbreiten.
+b) Sie erarbeitet in den Bereichen, in denen sie es für nötig erachtet, Ausführungsreglemente zum Konkordat. Diese Reglemente werden von den Partnerkantonen nach deren internen Verfahrensregeln übernommen.
 
-4
+c) Sie erlässt in den Bereichen, in denen sie es für notwendig erachtet, Richtlinien und Empfehlungen zuhanden der Partnerkantone, um den Vollzug der folgenden Sanktionen zu harmonisieren:
 
-Straf- und Massnahmenvollzug – Konkordat
+– Freiheitsstrafen und Massnahmen sowie vorzeitig vollzogene Strafen und Massnahmen, wobei die Zuständigkeit der Justizbehörden vorbehalten bleibt;
 
-342.1
+– alle abweichenden Vollzugsformen.
 
-KAPITEL III
-Konkordatsanstalten
-Art. 12
-Männeranstalten
-Für den Vollzug von gegenüber Männern ausgefällten Strafen und
-Massnahmen verfügen die westschweizerischen Kantone über die
-folgenden Anstalten.
-1. Für Erstmalige: die Anstalten von Bellechasse und die Strafanstalt von
-Crêtelongue.
-Ausnahmsweise und aus wichtigen Gründen können erstmalig
-Straffällige auch in eine Anstalt für Rückfällige eingewiesen werden.
-2. Für Rückfällige: die Anstalten der Plaine de l’Orbe.
-Ausnahmsweise und aus wichtigen Gründen können Rückfällige auch
-in eine Anstalt für Erstmalige eingewiesen werden.
-3. Für Gewohnheitsverbrecher: die Anstalten der Plaine de l’Orbe.
-4. Für Verurteilte, die ans Ende ihrer Strafverbüssung gelangen :
-a) Offene Abteilungen in den Anstalten von Bellechasse, Crêtelongue
-und der Plaine de l’Orbe.
-b) Abteilungen für Halbfreiheit in Anstalten, welche durch
-Verfügungen der Konferenz im Einverständnis mit der Regierung
-des Kantons, in dem die Anstalt ihren Sitz hat, bezeichnet werden.
-5. Für Rauschgiftabhängige im Massnahmenvollzug und für zu einer
-Strafe verurteilte Rauschgiftabhängige, die im Verlaufe des
-Strafvollzuges ein echtes Interesse für eine Behandlung bekunden:
-durch eine Stiftung eingerichtete und verwaltete Anstalten, unter
-Beteiligung und finanzieller Unterstützung der Konkordatskantone.
-6. Für geistig abnorme Straftäter und für Häftlinge, welche sich im Laufe
-der Strafverbüssung als geistig abnorm erweisen: Abteilungen des
-Gefängnisses von Champ Dollon.
-7. Für Erstmalige oder Rückfällige und für Gewohnheitsverbrecher,
-welche eine besondere Betreuung benötigen: das Beobachtungs- und
-Behandlungszentrum in den Anstalten der Plaine de l’Orbe.
-8. Für Gefangene und Verwahrte, welche ärztlicher Betreuung bedürfen:
-der Zellentrakt des Kantonsspitals Genf, wenn Sicherheitsmassnahmen
-erforderlich sind.
-9. Für Gefangene und Verwahrte, die ärztlicher Pflege bedürfen, welche
-die Einweisung in eine Krankenabteilung nötig macht: die
+d) Sie überwacht die Anwendung und die Auslegung des Konkordats. Sie sorgt unter anderem dafür, dass die Reglemente der Konkordatsanstalten nichts enthalten, was dem Konkordat und dessen Ausführungsbestimmungen widerspricht.
 
-5
+e) Sie kann den Partnerkantonen die Schaffung neuer Strukturen oder, unter bestimmten Bedingungen, die Führung gewisser Anstalten durch private Organe vorschlagen (Artikel 379 StGB). Sie unterbreitet nötigenfalls den Partnerkantonen Empfehlungen für Verbesserungen und Anpassungen, namentlich beim Vollzugsregime für Strafen und Massnahmen. Dies gilt auch für den vorzeitigen Vollzug von Strafen und Massnahmen, unter Vorbehalt der Zuständigkeit der Justizbehörden.
 
-Straf- und Massnahmenvollzug – Konkordat
+f) Sie schlägt der Regierung eines betroffenen Kantons vor, die Zweckbestimmung einer Konkordatsanstalt oder einer Abteilung zu ändern.
 
-342.1
+g) Sie kann mit einem Kanton, der dem Konkordat nicht angehört, eine Vereinbarung im Hinblick auf die Einweisung bestimmter Kategorien von Gefangenen abschliessen.
 
-Krankenpflegestation des Gefängnisses von La Chaux-de-Fonds, wenn
-Sicherheitsmassnahmen erforderlich sind.
-10. Für junge Erwachsene, welche in eine Arbeitserziehungsanstalt
-eingewiesen werden:
-a) die Anstalt von Pramont für die Dauer des Aufenthalts in einer
-geschlossenen Abteilung;
-b) eine vom Kanton Genf abhängige Anstalt, eine andere vom Kanton
-Neuenburg abhängige Anstalt und die Anstalt von Pramont für die
-Dauer des Aufenthaltes in Halbfreiheit.
-Art. 13
-Frauenanstalten
-Für den Vollzug von gegenüber Frauen ausgefällten Strafen und
-Massnahmen verfügen die westschweizerischen Kantone schon jetzt oder
-zu einem späteren Zeitpunkt über die folgenden Anstalten:
-1. Für
-erstmalige
-und
-rückfällige
-Gefangene
-und
-für
-Gewohnheitsverbrecherinnen: eine vom Kanton Waadt abhängige
-Anstalt.
-2. Für Verurteilte, die ans Ende ihrer Strafverbüssung gelangen
-(Halbfreiheit);
-a) eine offene Abteilung in einer vom Kanton Waadt abhängigen
-Anstalt;
-b) eine offene und eine Abteilung für Halbfreiheit, abhängig vom
-Kanton Genf;
-c) andere, durch Entscheide der Konferenz im Einverständnis mit der
-Regierung des Kantons, in dem die Anstalt ihren Sitz hat,
-bezeichnete Anstalten.
-3. Für Rauschgiftabhängige im Massnahmenvollzug und für zu einer
-Strafe verurteilte Rauschgiftabhängige, welche im Verlaufe des
-Strafvollzuges ein echtes Interesse für eine Behandlung bekunden:
-durch eine Stiftung eingerichtete und verwaltete Anstalten, unter
-Beteiligung und finanzieller Unterstützung der Konkordatskantone.
-4. Für Gefangene und Verwahrte, welche einer ärztlichen Betreuung
-bedürfen: der Zellentrakt des Kantonsspitals Genf, wenn
-Sicherheitsmassnahmen erforderlich sind.
-5. Für junge Erwachsene, welche in eine Arbeitserziehungsanstalt
-eingewiesen werden: eine vom Kanton Genf abhängige Anstalt.
+h) Sie unterhält Beziehungen mit dem Bund, den beiden anderen Strafvollzugskonkordaten und den Kantonen, die dem Konkordat nicht angehören.
 
-6
+i) Sie unterhält die notwendigen Beziehungen mit anderen institutionellen Organen, mit interessierten Dritten und mit den Medien.
 
-Straf- und Massnahmenvollzug – Konkordat
+j) Sie fördert und unterstützt die Grundausbildung, die Weiterbildung und die berufliche Perfektionierung des Personals, das im Gebiet dieses Konkordats mit dem Vollzug der Strafen und Massnahmen betraut ist.
 
-342.1
+k) Sie erlässt in einem Reglement die Liste der Anstalten, die im Rahmen dieses Konkordats dem Vollzug der Strafen und Massnahmen dienen; dieses Reglement enthält ferner die anwendbaren Minimalregeln.
 
-KAPITEL IV
-Einweisung und Aufnahme der Verurteilten
-Art. 14
-Einweisung
-1 Die westschweizerischen Kantone verpflichten sich, ihre Gefangenen und
-Verwahrten (die Gefangenen), auf welche das Konkordat anwendbar ist, in
-die für diesen Zweck vorgesehenen Anstalten einzuweisen.
-2 Die Einweisung oder die Überführung eines Gefangenen in eine
-Nichtkonkordatsanstalt, sei sie nun in einem Konkordatskanton gelegen
-oder nicht, bleibt für ausserordentliche Umstände, etwa aus Sicherheitsoder Disziplinargründen, vorbehalten.
-Art. 15
-Aufnahme
-1 Die Kantone mit Konkordatsanstalten verpflichten sich, in ihren
-Anstalten die Gefangenen der Konkordatskantone aufzunehmen.
-2 Wenn die Anstalten über genügend Plätze verfügen, können sie
-aufnehmen:
-a) Gefangene im vorzeitigen Strafvollzug und
-b) ausnahmsweise Gefangene der Kategorie, für die die Anstalt bestimmt
-ist, aus Nichtkonkordatskantonen.
-Art. 16
-Untersuchungshaft junger Erwachsener
-Gefangene in Untersuchungshaft, für welche Artikel 100 bis StGB
-anwendbar ist, können zu Beobachtungszwecken durch die zuständige
-Behörde in die Arbeitserziehungsanstalt von Pramont oder, wenn es sich
-um Frauen handelt, in die in Artikel 13 Ziff. 5 vorgesehene Anstalt
-eingewiesen werden.
-Art. 17
-Verfahren
-1 Der für den Vollzug des Urteils oder des Entscheides zuständige Kanton
-(Urteilskanton) weist nach seinem eigenen Ermessen den Verurteilten in
-die entsprechende Anstalt ein, gemäss der im Urteil enthaltenen Angaben.
-2 Sofern es die kantonale Prozessordnung erlaubt, wird das begründete
-Urteil und der Strafregisterauszug sowie gegebenenfalls auch das im
-Verlaufe der Untersuchung erstellte psychiatrische Gutachten der
-Direktion der Anstalt zugestellt.
+###### Art. 5 Organisation
 
-7
+1 Die Konferenz bezeichnet eines ihrer Mitglieder als Präsidentin oder Präsidenten.
 
-Straf- und Massnahmenvollzug – Konkordat
+2 Sie unterhält ein Sekretariat, dessen Kosten gemeinsam von den Partnerkantonen getragen werden. Sie legt den Kostenanteil jedes Kantons fest.
 
-342.1
+3 Sie tagt so oft wie nötig, mindestens aber einmal jährlich oder wenn eines ihrer Mitglieder es verlangt.
 
-3 Kommt die Anstaltsdirektion im Verlaufe des Vollzugs zur Überzeugung,
+4 Sie bestimmt ihre Arbeitsweise selbst.
 
-dass der Gefangene oder Verwahrte überwiesen werden sollte, stellt sie der
-zuständigen Behörde des Urteilskantons ein Überweisungsbegehren.
-KAPITEL V
-Straf- und Massnahmenvollzug in den Konkordatsanstalten
-Art. 18
-Zuständigkeit
-1 Der Urteilskanton übt in bezug auf den Strafvollzug alle gesetzlichen
-Kompetenzen aus, es sei denn, er habe sie ausdrücklich an einen anderen
-Kanton delegiert.
-2 Er beschliesst insbesondere:
+###### Art. 6 Sekretariat der Konferenz
+
+1 Die Konferenz bezeichnet eine Person als Sekretärin oder Sekretär der Konferenz.
+
+2 Diese Person bereitet die Sitzungen der Konferenz vor, führt die Protokolle und sorgt für das geordnete Funktionieren des Sekretariats.
+
+3 Sie sorgt für die Umsetzung der Beschlüsse der Konferenz und gegebenenfalls für deren Veröffentlichung und Verbreitung. Sie führt im Übrigen die Aufgaben aus, die ihr übertragen werden.
+
+4 Sie unterbreitet der Konferenz Vorschläge, unter Vorbehalt der Artikel 8 und 10 dieses Konkordats.
+
+5 Sie sorgt für die Förderung der interkantonalen Zusammenarbeit und der Beziehungen zu den institutionellen Organen.
+
+###### Art. 7 Konkordatskommission
+
+1 Die Konkordatskommission setzt sich aus Personen zusammen, die in den Partnerkantonen mit dem Vollzug von Strafen und Massnahmen betraut sind. Diese werden von der jeweiligen Departementsvorsteherin oder vom jeweiligen Departementsvorsteher bezeichnet.
+
+2 Sie wird von der Sekretärin oder Sekretär der Konferenz präsidiert.
+
+3 Eine Person, die die Kommission der Ämter für Bewährungshilfe vertritt und von dieser bezeichnet wird, nimmt an den Sitzungen mit beratender Stimme teil.
+
+4 Die Kommission regelt ihre Organisation und ihre Arbeitsweise selbst.
+
+###### Art. 8 Befugnisse
+
+Die Konkordatskommission hat folgende Befugnisse:
+
+a) Sie untersucht die Fragen, die ihr von der Konferenz, von deren Sekretariat oder von einem ihrer Mitglieder unterbreitet werden.
+
+b) Sie lässt durch ihre Präsidentin oder ihren Präsidenten der Konferenz alle Vorschläge unterbreiten, die für die Anwendung oder die Anpassung des Konkordats nützlich sind.
+
+c) Sie fördert die Koordinierung und die Harmonisierung in der Praxis, insbesondere in den Bereichen des Straf- und Massnahmenvollzugs in den Partnerkantonen.
+
+###### Art. 9 Kommission der Ämter für Bewährungshilfe
+
+1 Die Kommission der Ämter für Bewährungshilfe setzt sich aus den Vorsteherinnen und den Vorstehern der Dienste oder Ämter für Bewährungshilfe der Partnerkantone zusammen. Die Präsidentin oder der Präsident der Kommission der Ämter für Bewährungshilfe wird von der Konferenz ernannt.
+
+2 Eine Person, die die Konkordatskommission vertritt und von dieser selbst bezeichnet wird, nimmt an den Sitzungen mit beratender Stimme teil.
+
+3 Die Kommission regelt ihre Organisation und ihre Arbeitsweise selbst.
+
+###### Art. 10 Befugnisse
+
+Die Kommission der Ämter für Bewährungshilfe hat folgende Befugnisse:
+
+a) Sie koordiniert und harmonisiert die Praxis der Bewährungshilfe in den Partnerkantonen.
+
+b) Sie sorgt dafür, dass die Urteile, die eine Bewährungshilfe anordnen, an die zuständige Behörde des betroffenen Kantons überwiesen werden.
+
+c) Sie führt alle Untersuchungen durch, die von der Konferenz oder von deren Sekretärin oder Sekretär verlangt werden.
+
+d) Sie unterbreitet der Konferenz über deren Sekretärin oder Sekretär alle Vorschläge, die sie für nützlich erachtet.
+
+# III. KAPITEL Konkordatsanstalten
+
+###### Art. 11 Verpflichtung der Kantone
+
+1 Unter Vorbehalt der Gewährung der notwendigen Kredite durch die Regierungen und Parlamente der betroffenen Partnerkantone sowie der Bundessubventionen verpflichten sich die Partnerkantone, gemäss der von der Konferenz beschlossenen Planung und gestützt auf dieses Konkordat, die vom Bundesrecht vorgesehenen Strukturen und Anstalten zur Verfügung zu stellen und diese mit den notwendigen Mitteln und dem notwendigen Personal auszustatten.
+
+2 Die Konferenz sorgt dafür, dass die Studien und Arbeiten für die Schaffung neuer Anstalten ohne Verzögerungen vorgenommen werden.
+
+###### Art. 12 Anforderungen an die Anstalten
+
+Die Konferenz erlässt Empfehlungen in Bezug auf die Sicherheit, die Betreuung, Unterstützung, Ausbildung und Arbeitsleistung in den verschiedenen Anstalten oder Anstaltsabteilungen, die dem Vollzug der Freiheitsstrafen und Massnahmen dienen.
+
+###### Art. 13 Trennung der Geschlechter
+
+1 Für den Vollzug von Freiheitsstrafen und Massnahmen werden Frauen und Männer in getrennten Anstalten oder in getrennten Anstaltsabteilungen untergebracht.
+
+2 Die Konferenz kann Ausnahmen vorsehen, namentlich für den Massnahmenvollzug sowie für abweichende Vollzugsformen.
+
+# IV. KAPITEL Einweisung und Aufnahme der Gefangenen
+
+###### Art. 14 Einweisung
+
+1 Die Partnerkantone verpflichten sich, ihre Gefangenen und Verwahrten, auf welche das Konkordat anwendbar ist, in die von der Konferenz anerkannten Anstalten oder Anstaltsabteilungen einzuweisen.
+
+2 Die Konferenz legt in einem Reglement fest, unter welchen Bedingungen ein Kanton befugt ist, eine zu einer kurzen Freiheitsstrafe verurteilte Person in eine Anstalt oder Anstaltsabteilung, die dem Konkordat nicht angehört, einzuweisen.
+
+3 In besonderen Fällen, namentlich aus Gründen der Betreuung, der Sicherheit, der Disziplinarordnung oder der Überbelegung, kann eine Gefangene bzw. ein Gefangener in eine Nichtkonkordatsanstalt eingewiesen oder überführt werden, ungeachtet dessen, ob diese Anstalt in einem Konkordatskanton gelegen ist oder nicht. Die Befugnisse der Justizbehörden bleiben vorbehalten.
+
+###### Art. 15 Aufnahme
+
+1 Die Kantone mit Konkordatsanstalten oder entsprechenden Abteilungen verpflichten sich, die Gefangenen der Partnerkantone in diesen Anstalten oder Abteilungen aufzunehmen.
+
+2 Sofern diese Anstalten oder Abteilungen über genügend Plätze verfügen, können sie auch Personen in Untersuchungshaft oder im vorzeitigen Straf- oder Massnahmenvollzug aufnehmen. Die Befugnisse der Justizbehörden bleiben vorbehalten.
+
+###### Art. 16 Verfahren
+
+1 Der für den Vollzug des Urteils oder der Verfügung zuständige Kanton (der Urteilskanton bzw. der für die gefangene Person verantwortliche Kanton) bezeichnet eine zuständige Behörde, die die betroffene Person nach ihrem eigenen Ermessen in die geeignete Anstalt oder Anstaltsabteilung einweist.
+
+2 Die zuständige Behörde stützt sich hierfür insbesondere auf die im Urteil oder in der Verfügung enthaltenen Angaben sowie auf die übrigen Angaben, die ihr übermittelt werden oder die sie bei einer Kommission, einer Expertin oder einem Experten oder der Justizbehörde einholt.
+
+3 Sofern es die kantonale Prozessordnung erlaubt, wird das begründete Urteil und der Strafregisterauszug sowie gegebenenfalls auch das psychiatrische Gutachten oder jedes andere Gutachten der Anstaltsdirektion zugestellt.
+
+4 Kommt die Anstaltsdirektion im Verlauf des Vollzugs zur Überzeugung, dass die gefangene Person in eine andere Anstalt überführt werden sollte, unterbreitet sie der zuständigen Behörde des Urteilskantons bzw. des für die gefangene Person verantwortlichen Kantons ein entsprechendes Gesuch.
+
+5 Die Bestimmungen des kantonalen Rechts über den Anstaltswechsel nach einer Abänderung des Urteils bleiben vorbehalten.
+
+# V. KAPITEL Straf- und Massnahmenvollzug in den Konkordatsanstalten
+
+###### Art. 17 Zuständigkeit
+
+1 Der Urteilskanton übt in Bezug auf den Strafvollzug alle gesetzlichen Zuständigkeiten aus, es sei denn, er habe sie ausdrücklich an einen anderen Kanton delegiert.
+
+2 Er beschliesst namentlich:
+
 a) über die endgültige oder bedingte Entlassung;
-b) das System des Endes der Strafverbüssung (Halbfreiheit);
-c) den Urlaub;
-d) den Unterbruch einer Strafe oder einer Massnahme;
-e) die Aufhebung einer Massnahme;
-f) die Wiedereinweisung;
-g) den Aufschub des Vollzuges einer Strafe oder Massnahme;
-h) die Überweisung in eine andere Anstalt.
-3 In dem Masse, in dem er die Schutzaufsichtskompetenzen nicht an die
-Behörden des Kantons delegiert hat, in den sich der Gefangene nach seiner
-Entlassung begibt, übt er diese Kompetenz selbst aus.
-4 Die Bestimmungen des Konkordats über die Kosten des Straf- und
-Massnahmenvollzugs bleiben für jene Kantone vorbehalten, die diesem
-Konkordat beigetreten sind.
-Art. 19
-Progressives System
-Die Strafen und Massnahmen werden gemäss einem progressiven System,
-dessen Modalitäten durch die Konferenz festgelegt werden, vollzogen.
-Art. 20
-Statut der Gefangenen
-Die in einer Konkordatsanstalt Gefangenen unterstehen den Gesetzes- und
-Reglementsvorschriften des Kantons, in dem die Anstalt ihren Sitz hat,
-insbesondere in bezug auf Disziplinarstrafen.
 
-8
+b) das Arbeitsexternat und das Wohnexternat;
 
-Straf- und Massnahmenvollzug – Konkordat
+c) den Urlaub und die verschiedenen Ausgangsbewilligungen;
 
-342.1
+d) den Unterbruch einer Strafe oder Massnahme;
 
-Art. 21
-Besuch der Anstalten
-Die zuständigen Behörden der Konkordatskantone haben das Recht, die
-Konkordatsanstalten zu besuchen.
-Art. 22
-Berichte und Stellungnahmen
-1 Die Konkordatsanstalten erstatten dem Urteilskanton unmittelbar Bericht
-im Falle des Misslingens eines Urlaubs, im Falle eines Ausbruchs, einer
-schweren Krankheit, eines Unfalls oder des Ablebens eines Gefangenen.
-2 Insbesondere nehmen sie Stellung zur bedingten Entlassung, zum System
-des Endes der Strafverbüssung, zum Urlaub und zum Unterbruch der
-Strafverbüssung.
-3 Sie antworten dem Urteilskanton auf jedes Auskunftsbegehren über die
-von diesem in ihre Anstalt eingewiesenen Gefangenen.
-Art. 23
-Fürsorge
-Die Konkordatsanstalten stellen die medizinische Versorgung und die
-soziale Betreuung der Gefangenen sicher; sie begünstigen die
-seelsorgerische Betreuung der Gefangenen.
-Art. 24
-Berufsbildung
-Die Konkordatskantone organisieren nach Möglichkeit in den ihnen
-unterstellten Anstalten Berufs- und Weiterbildungsmöglichkeiten, die die
-Erziehung der Gefangenen und ihre Rückkehr in die Freiheit erleichtern
-sollen.
-Art. 25
-Medizinische Behandlungskosten
-Sofern der Gefangene nicht selbst für die medizinischen
-Behandlungskosten aufkommt, werden diese übernommen:
-a) durch den Urteilskanton im Falle einer Krankheit;
-b) durch den Standortkanton der Anstalt im Falle eines Unfalls;
-c) durch den Urteilskanton und durch den Standortskanton der Anstalt
-laut einem durch die Konferenz festgelegten Verteilungsschlüssel im
-Falle einer Zahnbehandlung.
-Art. 26
-Pensionspreis
-1 Die Pensionskosten der Gefangenen gehen zu Lasten des Urteilskantons.
-Die Bestimmungen des Konkordats über die Kosten des Strafvollzugs
-bleiben für jene Kantone vorbehalten, die ihm beigetreten sind.
+e) den Widerruf bzw. die Aufhebung einer Massnahme;
 
-9
+f) den Verzicht auf den Vollzug einer Strafe oder Massnahme;
 
-Straf- und Massnahmenvollzug – Konkordat
+g) die Rückversetzung;
 
-342.1
+h) den Aufschub des Vollzugs einer Strafe oder Massnahme;
 
-2 Der Pensionspreis in den Konkordatsanstalten wird durch die Konferenz
+i) die Überführung in eine andere Anstalt.
 
-festgelegt. Sie berücksichtigt dabei die Bestimmung einer jeden Anstalt
-und die sich daraus ergebenden Kosten sowie die näheren
-Betriebsumstände.
-Art. 27
+3 Er ist ebenfalls für die Bewährungshilfe und die soziale Betreuung zuständig, es sei denn, er habe diese Aufgaben an die Behörde jenes Kantons delegiert, in welchen sich die gefangene Person nach ihrer Entlassung begeben wird.
 
-Anspruch der Gefangenen auf einen Teil ihres
-Arbeitseinkommens
-Die in den Konkordatsanstalten eingewiesenen Gefangenen erhalten einen
-Teil ihres Arbeitseinkommens. Die westschweizerischen Kantone erklären
-sich bereit, diesen Anteil entsprechend den Verfügungen der Konferenz
-festzusetzen.
-KAPITEL VI
-Teilweiser Beitritt des Kantons Tessin
-Art. 28
+###### Art. 18 Vollzugsplan für Strafen und Massnahmen
 
-Einweisung von Tessiner Gefangenen in die
-Konkordatsanstalten
-Die westschweizerischen Kantone nehmen die Gefangenen auf, um deren
-Einweisung der Kanton Tessin nachsucht :
-a) in den Anstalten für erstmalige oder rückfällige Gefangene sowie für
-Gewohnheitsverbrecher, wenn die Strafe mindestens ein Jahr dauert
-und sofern der Verurteilte keine Bindungen zum Kanton Tessin hat;
-b) in den Arbeitserziehungsanstalten;
-c) in den Anstalten für gefährliche, abnorme Gefangene.
-Art. 29
+1 Zur Förderung des Sozialverhaltens der gefangenen Person wird ein Vollzugsplan (bei Strafen) bzw. ein Behandlungsplan (bei Massnahmen) erstellt, welcher auch den Sicherheitsaspekten Rechnung trägt. Die Bestimmungen über die lebenslange Verwahrung bleiben vorbehalten.
 
-Einweisung von westschweizerischen Gefangenen in Tessiner
-Anstalten
-Der Kanton Tessin nimmt die von westschweizerischen Kantonen
-eingewiesenen, italienischsprachigen Gefangenen auf, die ans Ende der
-Strafverbüssung gelangen (Halbfreiheit).
-KAPITEL VII
-Schluss- und Übergangsbestimmungen
-Art. 30
-Streitigkeiten
-Alle Streitigkeiten zwischen Konkordatskantonen oder dem Konkordat
-untergeordneten Organen werden durch die Konferenz als einziger Instanz
-beigelegt.
-10
+2 Die Konferenz regelt die Bedingungen und die Modalitäten.
 
-Straf- und Massnahmenvollzug – Konkordat
+3 Die Zuständigkeit, das Verfahren und die Verantwortlichkeit der Kantone in Bezug auf den Vollzugsplan bei Strafen und Massnahmen bleiben vorbehalten.
 
-342.1
+###### Art. 19 Status der gefangenen Personen
 
-Art. 31
-Inkrafttreten
-1 Nach Genehmigung durch den Bundesrat und die zuständigen Behörden
-aller Konkordatskantone tritt dieses Konkordat in Kraft zu einem von der
-Konferenz festzulegenden Zeitpunkt.
-2 Von diesem Zeitpunkt an ist das westschweizerische Konkordat über den
-Vollzug der Strafen und Massnahmen gegenüber Erwachsenen, genehmigt
-vom Bundesrat am 2. September 1966, aufgehoben.
-3 Die Konferenz wacht darüber, dass die Studien und Arbeiten zur
-Schaffung neuer Anstalten zeitgerecht unternommen werden.
-Art. 32
-Übergangsrecht
-1 Der Straf- und Massnahmenvollzug wird zum Zeitpunkt des
-Inkrafttretens geregelt durch das vorliegende Konkordat, ausser wenn das
-alte Recht für den Gefangenen günstiger ist.
-2 Darüber hinaus erlässt die Konferenz für die Übergangszeit die
-notwendigen Bestimmungen.
-Art. 33
-Widersprechende Abmachungen
-Die Konkordatskantone verzichten auf Abmachungen, die diesem
-Konkordat widersprechen.
-Art. 34
-Kündigung
-1 Jeder Konkordatskanton kann dieses Konkordat unter Wahrung einer
-fünfjährigen Frist auf das Ende eines Kalenderjahres kündigen.
-2 Das Kündigungsschreiben hat die Kantonsregierung an den Präsidenten
-der Konferenz zu richten.
-———————
+Die in einer Konkordatsanstalt gefangenen Personen unterstehen, namentlich im Bereich des Disziplinarrechts, den gesetzlichen und reglementarischen Vorschriften des Kantons, in dem die Anstalt gelegen ist.
 
-Genehmigung
-Das Konkordat ist vom Bundesrat am 3.6.1985 genehmigt worden.
+###### Art. 20 Besuch der Anstalten
 
-Beitritt durch Dekret vom 26.9.1985
-Inkrafttreten für den Kanton Freiburg: 1.1.1989
+Die zuständigen Behörden der Partnerkantone haben das Recht, die Konkordatsanstalten zu besuchen.
 
-11
+###### Art. 21 Berichte und Stellungnahmen
+
+1 Die Konkordatsanstalten erstatten dem Urteilskanton, dem Kanton, in welchem die Anstalt gelegen ist bzw. dem Kanton, der für die gefangene Person verantwortlich ist, unverzüglich Bericht, wenn die gefangene Person sich nicht an die Bedingungen eines Urlaubs gehalten hat oder wenn sie ausgebrochen, erkrankt, schwer verunfallt oder verstorben ist.
+
+2 Sie geben unter anderem zum Urlaub, zum Arbeits- und zum Wohnexternat, zur bedingten Entlassung und zum Unterbruch der Freiheitsstrafe oder Massnahme ihre Stellungnahme ab.
+
+3 Sie beantworten alle Auskunftsgesuche, die der Urteilskanton bzw. der Kanton, der für die gefangene Person verantwortlich ist, bezüglich der unter seiner Autorität stehenden gefangenen Personen stellt.
+
+###### Art. 22 Fürsorge
+
+Der Kanton, in dem sich eine Anstalt befindet, sorgt dafür, dass die soziale, medizinische und seelsorgerische Betreuung gewährleistet ist.
+
+###### Art. 23 Arbeit, Aus- und Weiterbildung
+
+1 Die Partnerkantone sorgen dafür, dass die gefangenen Personen arbeiten und sich aus- und weiterbilden können, um die Entwicklung ihres Sozialverhaltens entsprechend zu fördern.
+
+2 Sie tragen dabei den Bedürfnissen, den Umständen, den Möglichkeiten der Anstalten und dem Schutzbedürfnis der Gesellschaft Rechnung.
+
+###### Art. 24 Medizinische Kosten
+
+1 Das Bundesrecht regelt die Übernahme der Behandlungskosten der gefangenen Personen, die diesem Recht unterstehen (gegenwärtig: KVG).
+
+2 Die Bezahlung der Prämien für die obligatorische Grundversicherung, der Franchise, des Anteils an den Kosten, die die Franchise übersteigen sowie der Spitalkosten untersteht der Gesetzgebung des Kantons, in welchem die gefangene Person im Zeitpunkt ihrer Verhaftung oder des Urteils niedergelassen war.
+
+3 Für die gefangenen Personen, die dem Bundesrecht (gegenwärtig: KVG) nicht unterstehen, werden die Behandlungskosten vom Urteilskanton bzw. vom Kanton, der für die gefangene Person verantwortlich ist, übernommen.
+
+4 Die gefangene Person trägt die Behandlungskosten, wenn sie aufgrund ihrer Vermögenslage oder ihres Arbeitseinkommens dazu in der Lage ist.
+
+5 Für die übrigen Fälle werden die Behandlungskosten übernommen:
+
+a) im Krankheitsfall vom Urteilskanton oder vom Kanton, der für die gefangene Person verantwortlich ist;
+
+b) bei Unfall vom Kanton, in dem die Anstalt liegt (der Sitzkanton).
+
+6 Die Kosten, die mit der Behandlung zusammenhängen, jedoch nicht vom Bundesrecht erfasst werden, fallen unter die Straf- oder Massnahmenvollzugskosten.
+
+###### Art. 25 Kosten für Zahnmedizin
+
+1 Die zahnmedizinischen Kosten, die weder von der gefangenen Person selbst übernommen werden, noch von der obligatorischen Pflegeversicherung gedeckt sind, werden vom Urteilskanton bzw. vom Kanton, der für die gefangene Person verantwortlich ist, übernommen, sofern es sich aus ärztlicher Sicht um absolut notwendige Leistungen handelt.
+
+2 Die Konferenz legt den Anteil fest, den die gefangene Person selbst übernehmen muss.
+
+###### Art. 26 Stationäre therapeutische Massnahme
+
+Die Übernahme der Behandlungskosten bei stationären therapeutischen Massnahmen wird gemäss Artikel 28 geregelt.
+
+###### Art. 27 Berufsunfälle, Nichtberufsunfälle und Berufskrankheiten
+
+1 Die gefangene Person wird bei der Einweisung in die Anstalt durch den Sitzkanton gegen diese Risiken versichert. Dieser trägt auch die finanziellen Konsequenzen dieser Risiken. Die Konferenz legt die Bedingungen und die Modalitäten fest.
+
+2 Die zuständige Behörde, die die gefangene Person in ein Arbeitsexternat mit bezahlter Arbeit einweist, informiert den Arbeitgeber über dessen Pflicht, die gefangene Person gegen die Risiken des Berufs- und des Nichtberufsunfalls sowie der Berufskrankheit zu versichern.
+
+###### Art. 28 Pensionspreis
+
+1 Die Pensionskosten der gefangenen Person gehen zu Lasten des Urteilskantons bzw. des Kantons, der für die gefangene Person verantwortlich ist.
+
+2 Die Pensionspreise in den Konkordatsanstalten werden von der Konferenz festgelegt. Diese berücksichtigt unter anderem:
+
+a) die Bestimmung der jeweiligen Anstalt oder der Anstaltsabteilung;
+
+b) die Anforderungen, die an die Anstalt oder Abteilung gestellt werden;
+
+c) die Betriebsbedingungen;
+
+d) den Betrag, den die gefangene Person als Beitrag an die Vollzugskosten bezahlen muss.
+
+###### Art. 29 Arbeitsentgelt, Vergütung und Beteiligung an den Vollzugskosten
+
+1 Die gefangenen Personen, die sich in den Konkordatsanstalten befinden, erhalten für ihre Arbeit ein Nettoentgelt oder, falls sie an einer Aus- oder Weiterbildung teilnehmen, eine angemessene Vergütung.
+
+2 Die Konferenz legt die Bedingungen, die Modalitäten sowie die Höhe des Arbeitsentgelts, der Vergütung und der Beteiligung der gefangenen Person an den Vollzugskosten fest.
+
+# VI. KAPITEL Teilweiser Beitritt des Kantons Tessin
+
+###### Art. 30 Einweisung durch die Tessiner Behörden von gefangenen Personen in den Partnerkantonen
+
+Die Kantone der Westschweiz nehmen auf Gesuch des Kantons Tessin gefangene Personen auf:
+
+a) in den offenen Anstalten, die über eine geschlossene Abteilung verfügen bzw. in den geschlossenen Anstalten mit einer offenen Abteilung, wenn die Strafe mindestens ein Jahr beträgt;
+
+b) in den Anstalten, die dem Vollzug von Massnahmen an jungen Erwachsenen dienen;
+
+c) in den Anstalten für gefangene Personen, die an einer psychischen Störung leiden und gemeingefährlich sind.
+
+###### Art. 31 Einweisung durch die Behörden der Westschweizer Kantone von gefangenen Personen im Kanton Tessin
+
+Der Kanton Tessin nimmt im Rahmen seiner Möglichkeiten mit Priorität gefangene Personen aus den Partnerkantonen auf.
+
+# VII. KAPITEL Schluss- und Übergangsbestimmungen
+
+###### Art. 32 Streitigkeiten innerhalb des Konkordats
+
+1 Alle Streitigkeiten zwischen Konkordatskantonen oder dem Konkordat unterstellen Organen werden durch die Konferenz als einzige Instanz beurteilt.
+
+2 Das Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (SR 172.021) ist anwendbar.
+
+###### Art. 33 Koordinierte parlamentarische Kontrolle
+
+1 Die koordinierte parlamentarische Kontrolle wird gestützt auf Artikel 8 der Vereinbarung vom 9. März 2001 über die Aushandlung, Ratifikation, Ausführung und Änderung der interkantonalen Verträge und der Vereinbarungen mit dem Ausland (die Vereinbarung) durchgeführt.
+
+2 Die interparlamentarische Kommission setzt sich aus drei Vertretern pro Kanton zusammen, welche vom jeweiligen Kantonsparlament bezeichnet werden.
+
+3 Artikel 8 der Vereinbarung umschreibt den Auftrag und die Funktionsweise dieser interparlamentarischen Kommission.
+
+###### Art. 34 Inkrafttreten
+
+1 Die Konferenz legt das Datum des Inkrafttretens des Konkordates fest, sobald dieses von den zuständigen Behörden aller Partnerkantone verabschiedet worden ist.
+
+2 Ab diesem Datum wird das Konkordat vom 22. Oktober 1984 über den Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den westschweizerischen Kantonen und im Kanton Tessin, welches vom Bundesrat am 3. Juni 1985 genehmigt wurde, sowie dessen Ausführungsgesetzgebung, mit Ausnahme des Reglements vom 10. Dezember 1987 über die Stiftung für Rauschgiftabhängige im Straf- und Massnahmenvollzug, aufgehoben.
+
+###### Art. 35 Übergangsrecht
+
+1 Der Vollzug von laufenden Freiheitsstrafen und Massnahmen untersteht ab dem Datum seines Inkrafttretens dem vorliegenden Konkordat, es sei denn, das frühere Recht wäre für die gefangene Person günstiger.
+
+2 Darüber hinaus erlässt die Konferenz für die Übergangszeit die notwendigen Bestimmungen.
+
+3 Die Reglemente, Beschlüsse, Empfehlungen und Weisungen, die gestützt auf das Konkordat vom 22. Oktober 1984 über den Straf- und Massnahmenvollzug an Erwachsenen und jungen Erwachsenen in den westschweizerischen Kantonen und im Kanton Tessin erlassen wurden, bleiben bis zum Inkrafttreten der revidierten Fassungen in Kraft, sofern deren Bestimmungen nichts enthalten, was dem vorliegenden Konkordat widerspricht.
+
+###### Art. 36 Konkordatswidrige Vereinbarungen
+
+Die Partnerkantone sehen vom Abschluss konkordatswidriger Vereinbarungen ab.
+
+###### Art. 37 Kündigung
+
+1 Jeder Partnerkanton kann dieses Konkordat unter Wahrung einer fünfjährigen Frist auf das Ende eines Kalenderjahres kündigen.
+
+2 Die Kündigungserklärung ist von der Kantonsregierung an die Präsidentin oder den Präsidenten der Konferenz zu richten.
+
+Beitritt durch Dekret vom 4.10.2006
+
+Inkrafttreten für den Kanton Freiburg: 1.11.2007
+
+Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 10.04.2006 | Erlass | Grunderlass | 01.11.2007 | 2006_113 |
+
+Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 10.04.2006 | 01.11.2007 | 2006_113 |
