@@ -3,1740 +3,619 @@ jurisdiction: "VD"
 number: "172.115"
 title: "LOI sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/116259/fr"
+version: "2007-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b07e5671-3803-4576-a814-f6874ef2a47d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21232"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 11.02.1970, entrée en vigueur le 01.04.1970 - Etat au 01.07.2007 (en vigueur)
-
 LOI
-sur l'organisation du Conseil d'Etat
-(LOCE)
 
-172.115
+sur l'organisation du Conseil d'Etat
+
+(LOCE)
 
 du 11 février 1970
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Membres du Conseil d'Etat, Election et dispositions générales
-
-Art. 1
-Election 17
-1
-Les membres du Conseil d'Etat sont élus directement par le corps électoral pour cinq ans. Ils sont rééligibles.
-2
-
-Le renouvellement intégral du Conseil d'Etat a lieu en même temps que celui du Grand Conseil.
-
-Art. 2
-1
-
-Les élections se font au scrutin de liste, à la majorité absolue au premier tour, et s'il y a lieu à un second tour, à la majorité
-relative.
-Art. 3 12
-
-…
-
-Art. 3a
-Terminologie 17
-1
-Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique
-indifféremment aux hommes et aux femmes.
-Art. 4
-Incompatibilité de fonctions 15
-1
-Les membres du Conseil d'Etat ne peuvent pas siéger aux Chambres fédérales.
-Art. 5 15
-1
-
-La personne élue à la fois au Conseil d'Etat et à l'une des deux Chambres fédérales doit opter pour l'un des deux mandats
-dans un délai de dix jours dès l'élection ayant fait naître l'incompatibilité. A défaut, elle est réputée démissionnaire du
-Conseil d'Etat.
-Art. 6 15
-
-…
-
-Art. 7 15
-
-…
-
-Art. 8
-Incompatibilité de parenté 16
-1
-Ne peuvent être en même temps membres du Conseil d'Etat :
-a. les époux, les partenaires enregistrés et les personnes menant de fait une vie de couple;
-b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une
-vie de couple avec elle;
-c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré
-inclusivement.
-Art. 9 16
-1
-
-Ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au Tribunal cantonal :
-a. les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple;
-b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une
-vie de couple avec elle;
-c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré
-inclusivement.
-Art. 10
-1
-
-Lorsqu'un cas d'incompatibilité au sens des articles 8 et 9 vient à se former entre deux membres du Conseil d'Etat ou entre
-un membre du Conseil d'Etat et un membre du Tribunal cantonal, celui qui y donne lieu doit se retirer.
-
-172.115
-
-L. organisation du Conseil d'Etat
-
-Art. 11
-Activités accessoires 15
-1
-Les membres du Conseil d'Etat ne peuvent exercer aucune autre fonction officielle ou privée lucrative.
-2
-
-Les fonctions exercées au titre d'une délégation sont réservées.
-
-Art. 12
-Missions particulières
-1
-Un membre du Conseil d'Etat peut être chargé par celui-ci d'une affaire étrangère à son département.
-2
-
-Il peut être autorisé par le Conseil d'Etat à accepter une mission particulière d'intérêt public ne relevant pas de sa charge.
-
-Art. 13
-Entrée en fonctions du gouvernement 17
-1
-Les pouvoirs de l'ancien Conseil d'Etat subsistent jusqu'à l'entrée en fonctions du nouveau gouvernement.
-2
-
-Le Conseil d'Etat nouvellement élu entre en fonctions le 1er juillet qui suit la proclamation du résultat de l'élection.
-
-Art. 14
-Démission
-1
-Un membre du Conseil d'Etat peut en tout temps résigner son mandat. En règle générale, il reste en charge jusqu'à l'entrée
-en fonctions du nouveau conseiller d'Etat. Il adresse sa démission au président du Grand Conseil par l'intermédiaire du
-Conseil d'Etat.
-Art. 15
-Election complémentaire en cas de vacance 17
-1
-En cas de vacance, il est organisé une élection complémentaire au Conseil d'Etat dans les nonante jours, à moins que
-l'élection intégrale n'intervienne dans les six mois.
-1bis
-
-En cas d'application de l'article 14, les délais mentionnés à l'alinéa 1 courent dès la réception de la démission par le
-président du Grand Conseil.
-2
-
-En cas de remplacement en cours de législature, le nouvel élu entre en fonctions dans les quarante-cinq jours après la
-proclamation du résultat de l'élection.
-Art. 16
-Promesse
-1
-Avant d'entrer en fonctions, les membres du Conseil d'Etat solennisent, devant le Grand Conseil ou devant une délégation
-de ce corps, la promesse suivante:
-– «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud.
-– »Vous promettez de maintenir et défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté et
-l'indépendance de votre pays; de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher ce qui
-pourrait lui porter perte ou dommage.
-– »Vous promettez aussi d'exercer en toute conscience la charge importante à laquelle vos concitoyens vous ont appelé;
-d'avoir toujours, dans tout ce qui sera projeté, discuté et arrêté, la vérité et la justice devant les yeux; de vous opposer
-avec toute la force et tout le zèle dont vous êtes capable à tout ce qui pourrait nuire aux principes de la religion et aux
-moeurs; de faire exécuter les lois avec courage et fermeté; de veiller au maintien de l'ordre public; de nommer toujours
-celui que vous croirez le plus éclairé, le plus honnête et le plus propre à l'emploi dont il s'agira; de tenir secrètes les
-opinions ainsi que les choses et les affaires que ne doivent se révéler, sinon en temps et lieu convenables; enfin de
-n'excéder jamais les attributions que la Constitution donne au Conseil d'Etat.»
-2
-
-Les mots «aux principes de la religion et...» sont supprimés pour le membre du Conseil d'Etat qui en fait la demande.
-
-Art. 17
-Préséance
-1
-Après le président et le vice-président, les membres du Conseil d'Etat prennent rang d'après l'ordre de leur première
-élection; s'ils ont été élus en même temps, le nombre des suffrages obtenus lors de leur première élection est déterminant.
-Art. 18
-Résidence
-1
-Les membres du Conseil d'Etat doivent résider dans le canton.
-
-Chapitre II
-
-Compétence du Conseil d'Etat
-
-Art. 19
-1
-
-Indépendamment des affaires qui lui ressortissent en vertu de la Constitution et des lois spéciales, le Conseil d'Etat exerce
-les compétences mentionnées dans le présent chapitre.
-Art. 20
-Politique cantonale - Coordination
-1
-Sous réserve des compétences du Grand Conseil, le Conseil d'Etat dirige la politique cantonale; il coordonne l'activité de
-ses membres et celle des départements.
-2
-3
-
-Il prononce sur les conflits de compétence entre les départements.
-
-Lorsqu'une affaire relève de plusieurs départements, le Conseil d'Etat charge l'un d'eux de diriger les études des
-départements intéressés et de lui présenter un rapport d'ensemble.
-
-172.115
-
-Gouvernement
-
-Art. 21
-Politique extérieure 17
-1
-Le Conseil d'Etat est chargé des relations avec la Confédération, les autres cantons, les régions voisines et les autres Etats.
-2
-
-Il prend toute initiative utile pour assurer la collaboration avec la Confédération, les autres cantons, les régions voisines et
-les autres Etats.
-3
-
-Il peut allouer aux organismes et programmes de collaboration auxquels le Canton de Vaud est partie des subventions
-sous la forme de cotisations annuelles ou de soutiens financiers à la réalisation de projets concrets.
-4
-
-Il peut allouer des subventions aux organismes actifs dans le domaine de l'aide humanitaire et de la coopération au
-développement pour la réalisation de projets concrets.
-Art. 21a
-Conférence des affaires fédérales 17
-1
-La Conférence des affaires fédérales (ci-après : la conférence) est composée des membres du Conseil d'Etat et des
-membres vaudois au Conseil national et au Conseil des Etats.
-2
-
-La conférence a pour but de contribuer à une concertation et coordination optimales entre membres de la Conférence, par
-un échange régulier et systématique d'informations sur les dossiers fédéraux d'importance pour le canton.
-3
-
-La conférence peut inviter des députés et des tiers à ses séances.
-
-4
-
-La conférence peut se réunir en délégations thématiques restreintes.
-
-Art. 21b
-Approbation des traités et conventions par le Conseil d'Etat 17
-1
-Le Conseil d'Etat peut conclure sans l'approbation parlementaire des conventions intercantonales ou des traités
-internationaux lorsqu'une telle compétence lui est attribuée par une loi, une convention intercantonale ou un traité
-international approuvés par le Grand Conseil.
-2
-
-Dans le cadre de ses compétences financières, il peut, en outre, conclure sans l'approbation parlementaire des conventions
-intercantonales ou des traités internationaux de portée mineure. Sont considérés comme conventions ou traités de portée
-mineure les accords qui :
-a. ne créent pas de nouvelles obligations pour le Canton de Vaud ni n'entraînent de renonciation à des droits existants;
-b. servent à l'exécution de conventions ou de traités antérieurs, approuvés par le Grand Conseil;
-c. s'adressent en premier lieu aux autorités et ne fixent ni droits ni obligations pour les particuliers, ni ne créent
-d'organismes communs, règlent des questions administratives ou techniques ou n'entraînent pas de dépenses
-importantes;
-d. portent sur des objets relevant du pouvoir réglementaire du Conseil d'Etat dans la mesure où l'exercice de cette
-compétence nécessite la conclusion d'une convention intercantonale ou d'un traité international.
-3
-
-Le Conseil d'Etat renseigne chaque année le Grand Conseil sur les conventions intercantonales ou les traités
-internationaux qu'il a conclus sur la base du présent article.
-Art. 22
-Trésorerie 10
-1
-Le Conseil d'Etat est compétent en matière d'emprunts à long terme (engagements d'une durée supérieure à 12 mois) pour
-le compte de l'Etat de Vaud, dans les limites d'emprunts globales fixées annuellement par le Grand Conseil.
-2
-
-Il dispose d'un compte courant à la BCV. Le montant maximum du découvert est arrêté dans le décret du Grand Conseil
-fixant le plafond des emprunts contractés par l'Etat de Vaud; il est compris dans les limites d'endettement global.
-Art. 23
-Crédits supplémentaires 7
-1
-Les autres compétences financières du Conseil d'Etat sont fixées dans la loi sur les finances A.
-Art. 24 7
-
-…
-
-Art. 24a
-Programme de législature 17
-1
-Dans les quatre mois qui suivent son entrée en fonction, le Conseil d'Etat adopte le programme de législature et la
-planification financière qui lui est liée. Il les présente au Grand Conseil qui en prend acte.
-2
-
-Le Conseil d'Etat peut décider de modifier le programme de législature et la planification financière. Ces modifications
-sont présentées au Grand Conseil, qui en prend acte.
-3
-
-Au début de chaque année, dans le cadre de son rapport annuel, le Conseil d'Etat renseigne le Grand Conseil sur l'état de
-réalisation du programme de législature.
-Art. 25
-Successions, legs et donations 11
-1
-Le Conseil d'Etat est compétent pour accepter et liquider au nom de l'Etat les successions, les legs et les donations.
-Art. 26
-Action en justice
-1
-Le Conseil d'Etat est compétent pour agir en justice au nom de l'Etat.
-
-172.115
-Chapitre IIbis
-
-L. organisation du Conseil d'Etat
-
-Garantie de l'activité gouvernementale 17
-
-Art. 26a
-Clause générale de police 17
-1
-En application de l'article 125 de la Constitution A, le Conseil d'Etat peut édicter tous les arrêtés et prendre toutes les
-décisions pour parer à des graves menaces ou à d'autres situations d'exception. Les arrêtés doivent être limités dans le
-temps.
-Art. 26b
-Prolongation des mandats et activité gouver-nementale 17
-1
-Si l'élection du Grand Conseil, du Conseil d'Etat et des autorités judiciaires ne peut avoir lieu en raison d'une situation
-extraordinaire, leur mandat est prolongé jusqu'au rétablissement d'une situation normale.
-2
-
-Si moins de quatre membres du Conseil d'Etat peuvent exercer leur charge, le Bureau du Grand Conseil désigne, en tenant
-compte de la répartition politique antérieure, les députés nécessaires pour pallier cette vacance.
-3
-
-Les personnes désignées ont les mêmes droits et obligations qu'un membre élu du Conseil d'Etat (cf. Cst A, art. 125 et
-LProP B, art. 18).
-Art. 26c
-Activité du Grand Conseil 17
-1
-Dès que les circonstances le permettent, le Conseil d'Etat convoque sans délai le Grand Conseil. Si le Grand Conseil est
-déjà convoqué, le Conseil d'Etat le saisit sans délai.
-2
-
-Il lui soumet conformément à la loi sur le Grand Conseil A, les normes constituant les bases légales expresses nécessaires
-au maintien des mesures prises en application de l'article 26a. Un rapport détaillé sur l'activité du Conseil d'Etat est joint.
-3
-
-Les mesures dont la base légale n'est ni soumise au Grand Conseil ni acceptée par celui-ci ou par le peuple, en application
-des articles 83 et 84 de la Constitution Bsont ipso facto levées.
-
-Chapitre III
-
-Présidence du Conseil d'Etat et attribution des départements 17
-
-Art. 27
-Election à la présidence et attribution des départements au début de la législature 17
-1
-Dès son entrée en fonction, le Conseil d'Etat désigne celle ou celui de ses membres qui assumera la fonction de présidente
-ou de président du Conseil d'Etat en principe pour la durée de la législature. En même temps, le Conseil d'Etat désigne la
-cheffe ou le chef de chacun des départements, ainsi que sa suppléante ou son suppléant. La doyenne ou le doyen de
-fonction dirige les débats conduisant à ces décisions. Celles-ci prises, la présidente ou le président désigné entre en
-fonction.
-2
-
-Ces décisions sont publiées dans un arrêté expirant à la fin de la législature.
-
-3
-
-Un membre du Conseil d'Etat ne peut refuser le département ou la suppléance qui lui est attribuée.
-
-Art. 28
-Attribution des départements en cours de législature 17
-1
-Durant la législature, le Conseil d'Etat procède à l'attribution des départements en cas de remplacement et lorsque le
-règlement prévu à l'article 61, alinéa 2, est substantiellement modifié. L'article 27, alinéas 2 et 3 s'applique à ses décisions.
-Art. 28a
-Désignation à la présidence en cours de législature 17
-1
-Durant la législature, la désignation d'une nouvelle présidente ou d'un nouveau président est autorisée lorsque la fonction
-ne peut, politiquement, durablement ou raisonnablement plus être exercée par le membre qui en a la charge.
-2
-
-La présidente ou le président en charge demeure en fonction jusqu'à la nouvelle décision. Toutefois, le doyen de fonction
-dirige les débats conduisant à celle-ci.
-Art. 29
-Mission de la présidence 17
-1
-La présidente ou le président assure la cohérence de l'action gouvernementale, coordonne l'activité des départements et
-veille à leur bon fonctionnement.
-2
-
-A cet effet, avec la collaboration du collège, la présidente ou le président :
-gère la planification du Conseil d'Etat et organise le suivi de ses activités;
-élabore le programme de travail et l'ordre du jour des séances du Conseil d'Etat;
-assure la représentation du Conseil d'Etat;
-conduit les relations avec les pouvoirs et autorités du canton ainsi que les relations extérieures;
-coordonne et supervise la communication du Conseil d'Etat;
-développe l'information et la collaboration entre les départements;
-conduit des démarches, projets et processus de caractère général et transversal, en particulier le programme de
-législature et sa planification financière;
-– procure son appui aux membres du Conseil d'Etat lorsque le chef du département concerné le demande ou sur décision
-du collège.
-–
-–
-–
-–
-–
-–
-–
-
-3
-
-Dans le cadre de sa responsabilité de veiller au bon fonctionnement des départements, la présidente ou le président
-propose au Conseil d'Etat toute mesure à même de remédier aux dysfonctionnements avérés.
-
-172.115
-
-Gouvernement
-
-Art. 30
-Direction des débats
-1
-Le président dirige les débats du Conseil d'Etat.
-Art. 31 17
-
-…
-
-Art. 32
-Signatures
-1
-Le président signe avec le chancelier les expéditions faites au nom du Conseil d'Etat.
-Art. 33
-Vice-présidence 17
-1
-Le Conseil d'Etat désigne en son sein, au début de la législature puis chaque année, une vice-présidente ou un
-vice-président, selon la règle du tournus.
-
-Chapitre IV
-
-Chancelier d'Etat
-
-Art. 34
-Nomination
-1
-Le chancelier d'Etat est nommé par le Conseil d'Etat au scrutin secret et à la majorité absolue des suffrages.
-Art. 35
-Incompatibilités
-1
-Les règles d'incompatibilités prévues à l'article 8 sont applicables au chancelier à l'égard des membres du Conseil d'Etat.
-L'article 10 est applicable par analogie.
-Art. 36
-Promesse
-1
-Avant d'entrer en fonctions, le chancelier solennise devant le Conseil d'Etat la promesse suivante:
-– «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud, de maintenir et de
-défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience, diligence et fidélité, et de vous
-conformer scrupuleusement aux devoirs généraux et particuliers qui vous sont ou vous seront imposés par les lois et
-leurs dispositions d'application.
-– »Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat de Vaud et de vous abstenir de
-tout ce qui pourrait lui causer perte ou dommage.»
-Art. 37
-Attributions principales 17
-1
-La chancelière ou le chancelier assiste la présidence et le Conseil d'Etat dans l'accomplissement de leurs tâches,
-particulièrement en matière de coordination. Le Conseil d'Etat lui confère les pouvoirs nécessaires à cet effet.
-3
-
-La Chancellerie d'Etat est rattachée au département dont la cheffe ou le chef assume la présidence.
-
-Art. 38
-Secrétariats du Conseil d'Etat et du Grand Conseil 14
-1
-Le chancelier assiste aux séances du Conseil d'Etat et tient le procès-verbal.
-2
-
-Le chancelier d'Etat assiste la présidence du Grand Conseil et celle du Conseil d'Etat dans la coordination des activités et
-la transmission des informations.
-Art. 39
-Sceaux
-1
-Les sceaux et les archives du Conseil d'Etat et du Grand Conseil sont sous la garde du chancelier.
-Art. 40
-Extraits des procès-verbaux
-1
-Le chancelier délivre, sur requête, des extraits du procès-verbal aux membres du Conseil d'Etat et aux départements.
-Art. 41
-1
-
-Le chancelier est secondé par un ou plusieurs vice-chanceliers.
-
-Chapitre V
-
-Mode de procéder du Conseil d'Etat
-
-Art. 42
-Quorum
-1
-Le Conseil d'Etat ne peut délibérer s'il ne compte au moins quatre membres présents.
-2
-
-Même si le quorum n'est pas réuni, le Conseil d'Etat peut liquider les affaires que les membres présents considèrent
-comme courantes ou urgentes.
-3
-
-Le procès-verbal mentionne les membres présents et absents.
-
-Art. 43
-Renvoi d'une délibération
-1
-Lorsque le Conseil d'Etat n'est pas au complet, un membre peut demander le renvoi d'une délibération.
-
-172.115
-
-L. organisation du Conseil d'Etat
-
-Art. 44
-Vote
-1
-Les décisions sont prises par le Conseil d'Etat comme corps.
-2
-
-Elles sont prises à la majorité des membres présents. La voix du président est prépondérante en cas d'égalité.
-
-3
-
-Une décision ne peut être rapportée qu'à la majorité de quatre voix au moins.
-
-Art. 45
-Récusation 16
-1
-Un membre du Conseil d'Etat ne peut prendre part à une décision qui l'intéresse à titre privé ou qui concerne son conjoint,
-son partenaire enregistré, la personne avec laquelle il mène de fait une vie de couple, l'un de ses parents ou alliés jusqu'au
-quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celle-ci est admise, le magistrat en cause se
-retire.
-2
-
-Il est fait mention de ces circonstances au procès-verbal.
-
-Art. 46
-Objets des séances
-1
-Lors des séances ordinaires, le Conseil d'Etat, après avoir adopté le procès-verbal de la séance précédente et pris
-connaissance de la correspondance, débat des problèmes de politique générale, répartit les affaires entre les départements et
-délibère sur leurs propositions.
-2
-
-Il est, en outre, renseigné par ses membres sur l'état des affaires importantes.
-
-Art. 47
-Inscriptions au procès-verbal
-1
-Tout membre du Conseil d'Etat a le droit de faire inscrire son opinion au procès-verbal.
-Art. 48
-Nominations
-1
-Les nominations ont lieu au scrutin secret si la demande en est faite par un membre du Conseil d'Etat.
-Art. 49
-Secret
-1
-Les discussions du Conseil d'Etat sont tenues secrètes, à moins que celui-ci n'en décide autrement.
-Art. 50
-Délégations
-1
-Le Conseil d'Etat peut constituer parmi ses membres des délégations chargées de l'examen préalable d'affaires
-importantes.
-Art. 51
-Forme des arrêtés et règlements
-1
-Les arrêtés et les règlements du Conseil d'Etat sont rédigés dans la forme suivante:
-
-172.115 image.jpg
-
-172.115
-
-Gouvernement
-
-Art. 52 6
-
-…
-
-Art. 53 6
-
-…
-
-Art. 54
-Commissions 17
-1
-Les membres des commissions permanentes sont nommés pour cinq ans dans l'année du renouvellement intégral du
-Conseil d'Etat.
-2
-
-Ils sont relevés de leur mandat à la fin de l'année où ils atteignent l'âge de 70 ans révolus.
-
-Art. 55
-1
-
-Le Conseil d'Etat peut instituer des commissions temporaires pour l'étude d'un objet déterminé.
-
-Art. 56
-1
-
-Le Conseil d'Etat peut en tout temps relever de son mandat un membre d'une commission, sans être tenu de lui en indiquer
-les motifs.
-Art. 57
-1
-
-Les membres des commissions sont indemnisés selon un barème Aque fixe le Conseil d'Etat.
-
-Art. 58
-Délégués de l'Etat
-1
-Sous réserve des lois spéciales, les articles 54 et 56 ci-dessus sont applicables par analogie aux personnes que le Conseil
-d'Etat délègue dans différents conseils ou institutions.
-Art. 59
-Services généraux 17
-1
-Le Conseil d'Etat et ses membres, peuvent requérir, pour l'accomplissement de leurs tâches, la collaboration de services
-généraux qui sont rattachés à des départements.
-2
-
-Quels que soient les départements auxquels ils sont rattachés, les services généraux collaborent à l'exécution des missions
-de la présidence sous l'autorité de la présidente ou du président, qui leur communique à cet effet les instructions
-nécessaires.
-Art. 60
-Préfets 13
-1
-Le Conseil d'Etat a sous ses ordres immédiats un préfet dans chaque district.
-2
-
-Le Conseil d'Etat fixe l'organisation des préfectures et détermine leur personnel.
-
-Chapitre VI
-
-Organisation de l'Administration générale 17
-
-Art. 61
-Départements 5, 13
-1
-Il y a sept départements.
-2
-
-Un règlement du Conseil d'Etat Afixe le nom des départements, leur organisation et leur coordination. Les lois spéciales
-sont réservées.
-3
-
-Les services sont groupés dans les départements selon des critères d'efficacité, de cohérence et d'équilibre.
-
-4
-
-Le Conseil d'Etat renseigne le Grand Conseil sur les modifications d'organisation qu'il décide en application de l'alinéa 2.
-
-Art. 62
-Chef du département 13
-1
-Chaque membre du Conseil d'Etat dirige un département; il prend le titre de chef du département.
-2
-
-Il a un suppléant qui le remplace en cas d'absence ou d'empêchement.
-
-3
-
-A titre spécial ou temporaire, un membre du Conseil d'Etat peut être désigné en qualité de suppléant ad hoc d'un autre
-chef de département.
-Art. 63 13, 17 …
-Art. 64
-Organisation administrative 13
-1
-Les services administratifs peuvent être subdivisés, notamment en offices et bureaux.
-2
-3
-
-Le Conseil d'Etat peut regrouper des services en une direction ou une direction générale.
-
-Le Conseil d'Etat détermine les unités budgétaires sur proposition du service général chargé du budget et de la
-comptabilité.
-
-172.115
-
-L. organisation du Conseil d'Etat
-
-Art. 64a
-Secrétariat général 13
-1
-Chaque département est doté d'un secrétariat général qui regroupe en un état-major les fonctions d'appui à la direction du
-département.
-2
-
-Au titre de ces fonctions d'état-major, le secrétariat général appuie la direction politique et administrative du département;
-il assume notamment des fonctions de coordination, d'information, de contrôle de gestion et de relais. Il collabore à la
-conception et à la mise en oeuvre de politiques communes ou coordonnées de l'Etat. Il peut aussi être chargé d'une ou
-plusieurs tâches particulières.
-3
-
-En outre, le secrétariat général peut assumer des tâches logistiques ou d'appui pour le compte des services du département,
-par exemple en matière de gestion du personnel, de finances et de comptabilité, de recherche ou d'informatique.
-Art. 65
-Propositions des départements au Conseil d'Etat
-1
-Les départements proposent à la délibération du Conseil d'Etat les projets de lois et de décrets, les rapports, les règlements
-et arrêtés qui relèvent de leurs attributions.
-2
-
-Ils soumettent à la délibération du Conseil d'Etat les propositions concernant les affaires dont il les a chargés ou qui
-relèvent de leurs attributions.
-Art. 66
-Compétences des départements
-1
-Les départements règlent les affaires qui leur ressortissent en vertu de la loi et celles que le Conseil d'Etat les a chargés de
-liquider.
-Art. 67
-Délégations de compétences
-1
-Avec l'approbation du Conseil d'Etat, un chef de département peut déléguer à un fonctionnaire supérieur certaines
-compétences dans des domaines déterminés.
-2
-
-La chancellerie d'Etat tient un registre de ces délégations de compétences.
-
-Art. 68
-Recours 6
-1
-Lorsqu'une décision prise dans le cadre de l'article 67 fait l'objet d'un recours, le chef du département dont elle relève en
-est informé et peut seul la rapporter ou la modifier durant l'instruction du recours.
-Art. 69
-Recettes et dépenses des départements
-1
-Chaque département encaisse les recettes et engage les dépenses dans le cadre de ses attributions et dans les limites du
-budget.
-2
-
-Il ne peut utiliser des crédits à d'autres fins que celles qui sont prévues par le budget ou les décrets spéciaux.
-
-3
-
-Il veille à ce que les crédits accordés ne soient pas dépassés.
-
-Art. 70
-1
-
-Les départements disposent, chacun dans le cadre de ses attributions, des fonds spéciaux conformément à leur destination.
-Sont réservés les cas où la décision du Conseil d'Etat est nécessaire.
-
-172.115
-
-Gouvernement
-
-Chapitre VII
-Art. 71 3, 13
-
-…
-
-Art. 72 3, 13
-
-…
-
-Attributions des départements
-
-Art. 73 4, 5, 13 …
-Art. 74 1, 2, 13 …
-Art. 75 8, 13
-
-…
-
-Art. 76 5, 8, 9, 13…
-Art. 77 9, 10, 11, 13
-…
-Art. 78 13
-
-…
-
-Chapitre VIII
-
-Dispositions transitoires et finales
-
-Art. 79
-1
-
-La loi sur l'exercice des droits politiques du 17 novembre 1948 Aest modifiée comme il suit:
-a. - A la réception des procès-verbaux des assemblées de commune, le Conseil d'Etat fait procéder à leur récapitulation
-dont le chancelier dresse le procès-verbal.
-b. Le procès-verbal étant signé, le chancelier le lit intégralement et publiquement. Il proclame quels sont les candidats
-élus.
-c. Le Conseil d'Etat communique les résultats de l'élection:
-a. au Grand Conseil pour l'élection des membres du Conseil d'Etat et du Conseil des Etats;
-b. aux autorités que cela concerne, conformément aux lois fédérales et cantonales, pour les autres ¿lections.
-d. Ces résultats sont communiqués ultérieurement dans la «Feuille des avis officiels».
-e. - Les réclamations au sujet de la régularité ou de la validité d'une élection ou d'une votation doivent être adressées au
-préfet, par mémoire motivé, dans un délai de six jours à compter:
-a. de la proclamation du résultat prévue aux articles 41, 96, 98 et 99, s'il s'agit d'une élection au Grand Conseil, au
-Conseil d'Etat ou au Conseil des Etats, d'une votation ou d'une élection communale;
-b. de la publication de l'arrêté du Conseil d'Etat prévue à l'article 43, s'il s'agit d'une votation cantonale ou fédérale.
-Art. 80 13
-
-…
-
-Art. 81
-1
-
-La loi sur l'organisation du Conseil d'Etat du 10 novembre 1920, modifiée le 29 août 1939, le 18 décembre 1940, le 17
-décembre 1947, le 22 mai 1951, le 19 mai 1953, le 22 mai 1956, le 18 mai 1959, le 23 mai 1961, le 13 mai 1963, le 11 mai
-1964, le 22 février 1965 et le 24 février 1969, est abrogée.
-2
-
-Les articles 1, 2, 4, 5, 6, 7, 11, 16, 31, 34, 52, 61, 71 à 78, repris textuellement des lois du 10 novembre 1920, du 23 mai
-1961, du 22 février 1965 et du 24 février 1969 sont intégrés dans la présente loi.
-Art. 82
-1
-
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur le 1er avril 1970, à
-l'exception de l'article 79 qui entrera en vigueur le 1er mars 1970.
-
-Chapitre IX
-Art. 83
-
-Dispositions transitoires de la loi du 17 juin 1997
-
-13
-
-1
-
-Le Conseil d'Etat adoptera et publiera le règlement prévu à l'article 61, alinéa 2, ci-dessus dès l'échéance du délai
-référendaire.
-Art. 84 13
-1
-
-Le budget pour l'année 1998 sera présenté et adopté par le Grand Conseil selon l'organisation actuelle des départements. Il
-sera converti selon l'organisation découlant de la présente loi et du règlement qui sera communiqué au Grand Conseil pour
-la session d'avril 1998.
-2
-
-Les coûts provoqués par les modifications d'organisation seront portés soit au budget 1998 selon la procédure applicable
-aux crédits supplémentaires, soit au budget ordinaire des exercices suivants, selon leur date de comptabilisation.
-
-172.115
-
-L. organisation du Conseil d'Etat
-
-Art. 85 13
-1
-
-Dès l'adoption de la présente loi, les départements proposent (art. 65) les adaptations législatives et réglementaires
-nécessitées par la présente loi. Ces adaptations seront effectuées par le Conseil d'Etat, cas échéant proposées à la
-délibération du Grand Conseil, dès le 30 mars 1998 et dans tous les cas avant fin juin 1999.
-2
-
-Dans la mesure où il s'agit uniquement d'attribuer compétence à un département ou à un service, le Conseil d'Etat est
-autorisé à modifier le texte légal par voie d'arrêté. Il consulte préalablement la commission de rédaction du Grand Conseil.
-Il peut procéder de même lorsque la norme légale constitue uniquement une disposition d'organisation pour laquelle le
-Conseil d'Etat est désormais compétent à teneur des articles 61 et 64 ci-dessus.
-3
-
-En l'absence d'une attribution expresse de compétence, les principes résultant de l'Annuaire officiel font règle. Sur requête
-d'un département, d'une personne ou d'un organisme intéressé, le Conseil d'Etat tranche sur les éventuels conflits de
-compétence.
-
-Historique des modifications (LOCE)
-
-172.115
-
-en vigueur
-Etat au 01.07.2007
-
-lien vers arborescence systématique
-actes liés
-
-Loi sur l'organisation du Conseil d'Etat (LOCE)
-lien vers acte en vigueur
-
-du 11.02.1970
+# Chapitre I Membres du Conseil d'Etat, Election et dispositions générales
 
-(RA/FAO 1970 43)
+###### Art. 1 Election[^1]
 
-(RA/FAO 1970 43)
+<sup>1</sup> Les membres du Conseil d'Etat sont élus directement par le corps électoral pour cinq ans. Ils sont rééligibles.
 
-Entrée en vigueur le 01.04.1970
+<sup>2</sup> Le renouvellement intégral du Conseil d'Etat a lieu en même temps que celui du Grand Conseil.
 
-EMPL :
+###### Art. 2[^2]
 
-1er débat :
+<sup>1</sup> Les élections se font au scrutin de liste, à la majorité absolue au premier tour, et s'il y a lieu à un second tour, à la majorité relative.
 
-2ème débat :
+###### Art. 3 …[^3]
 
-02.02.1970 pm 1141
+###### Art. 3a Terminologie[^4]
 
-02.02 1970 pm 1179
+<sup>1</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux hommes et aux femmes.
 
-11.02.1970 am 1397
+###### Art. 4 Incompatibilité de fonctions[^5]
 
-172.115-01
+<sup>1</sup> Les membres du Conseil d'Etat ne peuvent pas siéger aux Chambres fédérales.
 
-modif. en bloc le 05.09.1973
+###### Art. 5[^6]
 
-(RA/FAO 1973 207)
+<sup>1</sup> La personne élue à la fois au Conseil d'Etat et à l'une des deux Chambres fédérales doit opter pour l'un des deux mandats dans un délai de dix jours dès l'élection ayant fait naître l'incompatibilité. A défaut, elle est réputée démissionnaire du Conseil d'Etat.
 
-ev le 30.10.1973
+###### Art. 6 …[^7]
 
-(RA/FAO 1973 207)
+###### Art. 7 …[^8]
 
-EMPL :
+###### Art. 8 Incompatibilité de parenté[^9]
 
-1er débat :
+<sup>1</sup> Ne peuvent être en même temps membres du Conseil d'Etat :
 
-2ème débat :
+- a. les époux, les partenaires enregistrés et les personnes menant de fait une vie de couple;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+- c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au quatrième degré inclusivement.
 
-03.09.1973 am 873
+###### Art. 9[^10]
 
-03.09.1973 am 889
+<sup>1</sup> Ne peuvent siéger en même temps, l'un au Conseil d'Etat, l'autre au Tribunal cantonal :
 
-05.09.1973 am 1163
+- a. les époux, les partenaires enregistrés, les personnes menant de fait une vie de couple;
+- b. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle;
+- c. les parents et les alliés en ligne directe et, dans la ligne collatérale, les parents et les alliés jusqu'au troisième degré inclusivement.
 
-Art.
-74
+###### Art. 10
 
-Modification
+<sup>1</sup> Lorsqu'un cas d'incompatibilité au sens des articles 8 et 9 vient à se former entre deux membres du Conseil d'Etat ou entre un membre du Conseil d'Etat et un membre du Tribunal cantonal, celui qui y donne lieu doit se retirer.
 
-historique article
+###### Art. 11 Activités accessoires[^11]
 
-Alinéa(s)
-1 ch.7
+<sup>1</sup> Les membres du Conseil d'Etat ne peuvent exercer aucune autre fonction officielle ou privée lucrative.
 
-172.115-02
+<sup>2</sup> Les fonctions exercées au titre d'une délégation sont réservées.
 
-modif. en bloc le 14.05.1979
+###### Art. 12 Missions particulières
 
-(RA/FAO 1979 113)
+<sup>1</sup> Un membre du Conseil d'Etat peut être chargé par celui-ci d'une affaire étrangère à son département.
 
-ev le 10.07.1979
+<sup>2</sup> Il peut être autorisé par le Conseil d'Etat à accepter une mission particulière d'intérêt public ne relevant pas de sa charge.
 
-(RA/FAO 1979 113)
+###### Art. 13 Entrée en fonctions du gouvernement[^12]
 
-EMPL :
+<sup>1</sup> Les pouvoirs de l'ancien Conseil d'Etat subsistent jusqu'à l'entrée en fonctions du nouveau gouvernement.
 
-1er débat :
+<sup>2</sup> Le Conseil d'Etat nouvellement élu entre en fonctions le 1er juillet qui suit la proclamation du résultat de l'élection.
 
-2ème débat :
+###### Art. 14 Démission
 
-08.05.1979 am 159
+<sup>1</sup> Un membre du Conseil d'Etat peut en tout temps résigner son mandat. En règle générale, il reste en charge jusqu'à l'entrée en fonctions du nouveau conseiller d'Etat. Il adresse sa démission au président du Grand Conseil par l'intermédiaire du Conseil d'Etat.
 
-08.05.1979 am 176
+###### Art. 15 Election complémentaire en cas de vacance[^13]
 
-14.05.1979 am 388
+<sup>1</sup> En cas de vacance, il est organisé une élection complémentaire au Conseil d'Etat dans les nonante jours, à moins que l'élection intégrale n'intervienne dans les six mois.
 
-Art.
-74
+<sup>1bis</sup> En cas d'application de l'article 14, les délais mentionnés à l'alinéa 1 courent dès la réception de la démission par le président du Grand Conseil.
 
-Abrogation
+<sup>2</sup> En cas de remplacement en cours de législature, le nouvel élu entre en fonctions dans les quarante-cinq jours après la proclamation du résultat de l'élection.
 
-Alinéa(s)
-ch.6
+###### Art. 16 Promesse
 
-172.115-03
+<sup>1</sup> Avant d'entrer en fonctions, les membres du Conseil d'Etat solennisent, devant le Grand Conseil ou devant une délégation de ce corps, la promesse suivante:
 
-modif. en bloc le 15.09.1982
+- «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud.
+- »Vous promettez de maintenir et défendre, en toute occasion et de tout votre pouvoir, les droits, la liberté et l'indépendance de votre pays; de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher ce qui pourrait lui porter perte ou dommage.
+- »Vous promettez aussi d'exercer en toute conscience la charge importante à laquelle vos concitoyens vous ont appelé; d'avoir toujours, dans tout ce qui sera projeté, discuté et arrêté, la vérité et la justice devant les yeux; de vous opposer avec toute la force et tout le zèle dont vous êtes capable à tout ce qui pourrait nuire aux principes de la religion et aux moeurs; de faire exécuter les lois avec courage et fermeté; de veiller au maintien de l'ordre public; de nommer toujours celui que vous croirez le plus éclairé, le plus honnête et le plus propre à l'emploi dont il s'agira; de tenir secrètes les opinions ainsi que les choses et les affaires que ne doivent se révéler, sinon en temps et lieu convenables; enfin de n'excéder jamais les attributions que la Constitution donne au Conseil d'Etat.»
 
-historique article
+<sup>2</sup> Les mots «aux principes de la religion et...» sont supprimés pour le membre du Conseil d'Etat qui en fait la demande.
 
-(RA/FAO 1982 254)
+###### Art. 17 Préséance
 
-ev le 01.01.1983
+<sup>1</sup> Après le président et le vice-président, les membres du Conseil d'Etat prennent rang d'après l'ordre de leur première élection; s'ils ont été élus en même temps, le nombre des suffrages obtenus lors de leur première élection est déterminant.
 
-(RA/FAO 1982 254)
+###### Art. 18 Résidence
 
-EMPL :
+<sup>1</sup> Les membres du Conseil d'Etat doivent résider dans le canton.
 
-1er débat :
+# Chapitre II Compétence du Conseil d'Etat
 
-2ème débat :
+###### Art. 19
 
-08.09.1982 am 1089
+<sup>1</sup> Indépendamment des affaires qui lui ressortissent en vertu de la Constitution et des lois spéciales, le Conseil d'Etat exerce les compétences mentionnées dans le présent chapitre.
 
-08.09.1982 am 1108
+###### Art. 20 Politique cantonale - Coordination
 
-15.09.1982 am 1625
+<sup>1</sup> Sous réserve des compétences du Grand Conseil, le Conseil d'Etat dirige la politique cantonale; il coordonne l'activité de ses membres et celle des départements.
 
-Art.
-71
-72
+<sup>2</sup> Il prononce sur les conflits de compétence entre les départements.
 
-Alinéa(s)
-ch.15,ch.18-ch.20
-ch.10
+<sup>3</sup> Lorsqu'une affaire relève de plusieurs départements, le Conseil d'Etat charge l'un d'eux de diriger les études des départements intéressés et de lui présenter un rapport d'ensemble.
 
-172.115-04
+###### Art. 21 Politique extérieure[^14]
 
-Modification
-Modification
+<sup>1</sup> Le Conseil d'Etat est chargé des relations avec la Confédération, les autres cantons, les régions voisines et les autres Etats.
 
-modif. en bloc le 18.11.1985
+<sup>2</sup> Il prend toute initiative utile pour assurer la collaboration avec la Confédération, les autres cantons, les régions voisines et les autres Etats.
 
-(RA/FAO 1985 474)
+<sup>3</sup> Il peut allouer aux organismes et programmes de collaboration auxquels le Canton de Vaud est partie des subventions sous la forme de cotisations annuelles ou de soutiens financiers à la réalisation de projets concrets.
 
-historique article
-historique article
+<sup>4</sup> Il peut allouer des subventions aux organismes actifs dans le domaine de l'aide humanitaire et de la coopération au développement pour la réalisation de projets concrets.
 
-ev le 21.01.1986
+###### Art. 21a Conférence des affaires fédérales[^15]
 
-(RA/FAO 1985 474)
+<sup>1</sup> La Conférence des affaires fédérales (ci-après : la conférence) est composée des membres du Conseil d'Etat et des membres vaudois au Conseil national et au Conseil des Etats.
 
-EMPL :
+<sup>2</sup> La conférence a pour but de contribuer à une concertation et coordination optimales entre membres de la Conférence, par un échange régulier et systématique d'informations sur les dossiers fédéraux d'importance pour le canton.
 
-1er débat :
+<sup>3</sup> La conférence peut inviter des députés et des tiers à ses séances.
 
-2ème débat :
+<sup>4</sup> La conférence peut se réunir en délégations thématiques restreintes.
 
-12.11.1985 pm 134
+###### Art. 21b Approbation des traités et conventions par le Conseil d'Etat[^16]
 
-12.11.1985 pm 148
+<sup>1</sup> Le Conseil d'Etat peut conclure sans l'approbation parlementaire des conventions intercantonales ou des traités internationaux lorsqu'une telle compétence lui est attribuée par une loi, une convention intercantonale ou un traité international approuvés par le Grand Conseil.
 
-18.11.1985 pm 582
+<sup>2</sup> Dans le cadre de ses compétences financières, il peut, en outre, conclure sans l'approbation parlementaire des conventions intercantonales ou des traités internationaux de portée mineure. Sont considérés comme conventions ou traités de portée mineure les accords qui :
 
-Art.
-73
+- a. ne créent pas de nouvelles obligations pour le Canton de Vaud ni n'entraînent de renonciation à des droits existants;
+- b. servent à l'exécution de conventions ou de traités antérieurs, approuvés par le Grand Conseil;
+- c. s'adressent en premier lieu aux autorités et ne fixent ni droits ni obligations pour les particuliers, ni ne créent d'organismes communs, règlent des questions administratives ou techniques ou n'entraînent pas de dépenses importantes;
+- d. portent sur des objets relevant du pouvoir réglementaire du Conseil d'Etat dans la mesure où l'exercice de cette compétence nécessite la conclusion d'une convention intercantonale ou d'un traité international.
 
-Modification
+<sup>3</sup> Le Conseil d'Etat renseigne chaque année le Grand Conseil sur les conventions intercantonales ou les traités internationaux qu'il a conclus sur la base du présent article.
 
-172.115-05
+###### Art. 21c Conclusion de conventions-programmes avec la Confédération[^17]
 
-Alinéa(s)
-1 ch.8
+<sup>1</sup> Le Conseil d'Etat est compétent pour conclure des conventions-programmes avec la Confédération.
 
-modif. en bloc le 17.05.1988
+<sup>2</sup> Avant de les conclure, il informe le Grand Conseil en transmettant les projets de conventions-programmes au Bureau du Grand Conseil et en fixant un délai pour faire part d'observations éventuelles.
 
-(RA/FAO 1988 168)
+<sup>3</sup> De cas en cas, le Conseil d'Etat peut déléguer sa compétence de conclure une convention-programme à un département, lequel informe le Grand Conseil conformément à l'alinéa qui précède.
 
-historique article
+###### Art. 22 Trésorerie[^18]
 
-ev le 01.07.1988
+<sup>1</sup> Le Conseil d'Etat est compétent en matière d'emprunts à long terme (engagements d'une durée supérieure à 12 mois) pour le compte de l'Etat de Vaud, dans les limites d'emprunts globales fixées annuellement par le Grand Conseil.
 
-(RA/FAO 1988 168)
+<sup>2</sup> Il dispose d'un compte courant à la BCV. Le montant maximum du découvert est arrêté dans le décret du Grand Conseil fixant le plafond des emprunts contractés par l'Etat de Vaud; il est compris dans les limites d'endettement global.
 
-EMPL :
+###### Art. 23 Crédits supplémentaires[^19]
 
-1er débat :
+<sup>1</sup> Les autres compétences financières du Conseil d'Etat sont fixées dans la loi sur les finances[^20] .
 
-2ème débat :
+###### Art. 24 …[^21]
 
-09.05.1988 pm 488
+###### Art. 24a Programme de législature[^22]
 
-09.05.1988 pm 525
+<sup>1</sup> Dans les quatre mois qui suivent son entrée en fonction, le Conseil d'Etat adopte le programme de législature et la planification financière qui lui est liée. Il les présente au Grand Conseil qui en prend acte.
 
-17.05.1988 am 742
+<sup>2</sup> Le Conseil d'Etat peut décider de modifier le programme de législature et la planification financière. Ces modifications sont présentées au Grand Conseil, qui en prend acte.
 
-Art.
-61
+<sup>3</sup> Au début de chaque année, dans le cadre de son rapport annuel, le Conseil d'Etat renseigne le Grand Conseil sur l'état de réalisation du programme de législature.
 
-Alinéa(s)
-1
+###### Art. 25 Successions, legs et donations[^23]
 
-Modification
+<sup>1</sup> Le Conseil d'Etat est compétent pour accepter et liquider au nom de l'Etat les successions, les legs et les donations.
 
-historique article
+###### Art. 26 Action en justice
 
-73
+<sup>1</sup> Le Conseil d'Etat est compétent pour agir en justice au nom de l'Etat.
 
-1 ch.17-19
+# Chapitre IIbis Garantie de l'activité gouvernementale[^24]
 
-Modification
+###### Art. 26a Clause générale de police[^25]
 
-historique article
+<sup>1</sup> En application de l'article 125 de la Constitution , le Conseil d'Etat peut édicter tous les arrêtés et prendre toutes les décisions pour parer à des graves menaces ou à d'autres situations d'exception. Les arrêtés doivent être limités dans le temps.
 
-73
-76
+###### Art. 26b Prolongation des mandats et activité gouver-nementale[^26]
 
-1 ch.20
+<sup>1</sup> Si l'élection du Grand Conseil, du Conseil d'Etat et des autorités judiciaires ne peut avoir lieu en raison d'une situation extraordinaire, leur mandat est prolongé jusqu'au rétablissement d'une situation normale.
 
-Introduction
-Modification
+<sup>2</sup> Si moins de quatre membres du Conseil d'Etat peuvent exercer leur charge, le Bureau du Grand Conseil désigne, en tenant compte de la répartition politique antérieure, les députés nécessaires pour pallier cette vacance.
 
-historique article
-historique article
+<sup>3</sup> Les personnes désignées ont les mêmes droits et obligations qu'un membre élu du Conseil d'Etat (cf. Cst , art. 125 et LProP[^27] , art. 18).
 
-172.115-06
+###### Art. 26c Activité du Grand Conseil[^28]
 
-modif. en bloc le 18.12.1989
+<sup>1</sup> Dès que les circonstances le permettent, le Conseil d'Etat convoque sans délai le Grand Conseil. Si le Grand Conseil est déjà convoqué, le Conseil d'Etat le saisit sans délai.
 
-(RA/FAO 1989 610)
+<sup>2</sup> Il lui soumet conformément à la loi sur le Grand Conseil[^29] , les normes constituant les bases légales expresses nécessaires au maintien des mesures prises en application de l'article 26a. Un rapport détaillé sur l'activité du Conseil d'Etat est joint.
 
-ev le 01.07.1991
+<sup>3</sup> Les mesures dont la base légale n'est ni soumise au Grand Conseil ni acceptée par celui-ci ou par le peuple, en application des articles 83 et 84 de la Constitution sont ipso facto levées.
 
-(RA/FAO 1991 162)
+# Chapitre III Présidence du Conseil d'Etat et attribution des départements[^30]
 
-EMPL :
+###### Art. 27 Election à la présidence et attribution des départements au début de la législature[^31]
 
-1er débat :
+<sup>1</sup> Dès son entrée en fonction, le Conseil d'Etat désigne celle ou celui de ses membres qui assumera la fonction de présidente ou de président du Conseil d'Etat en principe pour la durée de la législature. En même temps, le Conseil d'Etat désigne la cheffe ou le chef de chacun des départements, ainsi que sa suppléante ou son suppléant. La doyenne ou le doyen de fonction dirige les débats conduisant à ces décisions. Celles-ci prises, la présidente ou le président désigné entre en fonction.
 
-2ème débat :
+<sup>2</sup> Ces décisions sont publiées dans un arrêté expirant à la fin de la législature.
 
-13.11.1989 pm 155
+<sup>3</sup> Un membre du Conseil d'Etat ne peut refuser le département ou la suppléance qui lui est attribuée.
 
-13.11.1989 pm 163
+###### Art. 28 Attribution des départements en cours de législature[^32]
 
-18.12.1989 pm 2037
+<sup>1</sup> Durant la législature, le Conseil d'Etat procède à l'attribution des départements en cas de remplacement et lorsque le règlement prévu à l'article 61, alinéa 2, est substantiellement modifié. L'article 27, alinéas 2 et 3 s'applique à ses décisions.
 
-Art.
-52
-53
-68
+###### Art. 28a Désignation à la présidence en cours de législature[^33]
 
-Abrogation
-Abrogation
-Modification
+<sup>1</sup> Durant la législature, la désignation d'une nouvelle présidente ou d'un nouveau président est autorisée lorsque la fonction ne peut, politiquement, durablement ou raisonnablement plus être exercée par le membre qui en a la charge.
 
-historique article
-historique article
-historique article
+<sup>2</sup> La présidente ou le président en charge demeure en fonction jusqu'à la nouvelle décision. Toutefois, le doyen de fonction dirige les débats conduisant à celle-ci.
 
-172.115-07
+###### Art. 29 Mission de la présidence[^34]
 
-Alinéa(s)
+<sup>1</sup> La présidente ou le président assure la cohérence de l'action gouvernementale, coordonne l'activité des départements et veille à leur bon fonctionnement.
 
-modif. en bloc le 16.12.1991
+<sup>2</sup> A cet effet, avec la collaboration du collège, la présidente ou le président :
 
-(RA/FAO 1991 744)
+- gère la planification du Conseil d'Etat et organise le suivi de ses activités;
+- élabore le programme de travail et l'ordre du jour des séances du Conseil d'Etat;
+- assure la représentation du Conseil d'Etat;
+- conduit les relations avec les pouvoirs et autorités du canton ainsi que les relations extérieures;
+- coordonne et supervise la communication du Conseil d'Etat;
+- développe l'information et la collaboration entre les départements;
+- conduit des démarches, projets et processus de caractère général et transversal, en particulier le programme de législature et sa planification financière;
+- procure son appui aux membres du Conseil d'Etat lorsque le chef du département concerné le demande ou sur décision du collège.
 
-ev le 01.01.1992
+<sup>3</sup> Dans le cadre de sa responsabilité de veiller au bon fonctionnement des départements, la présidente ou le président propose au Conseil d'Etat toute mesure à même de remédier aux dysfonctionnements avérés.
 
-(RA/FAO 1991 744)
+###### Art. 30 Direction des débats
 
-EMPL :
+<sup>1</sup> Le président dirige les débats du Conseil d'Etat.
 
-1er débat :
+###### Art. 31 …[^35]
 
-2ème débat :
+###### Art. 32 Signatures
 
-12.11.1991 pm 120
+<sup>1</sup> Le président signe avec le chancelier les expéditions faites au nom du Conseil d'Etat.
 
-12.11.1991 pm 138
+###### Art. 33 Vice-présidence[^36]
 
-16.12.1991 pm 1820
+<sup>1</sup> Le Conseil d'Etat désigne en son sein, au début de la législature puis chaque année, une vice-présidente ou un vice-président, selon la règle du tournus.
 
-Art.
-23
-24
+# Chapitre IV Chancelier d'Etat
 
-Modification
-Abrogation
+###### Art. 34 Nomination
 
-historique article
-historique article
+<sup>1</sup> Le chancelier d'Etat est nommé par le Conseil d'Etat au scrutin secret et à la majorité absolue des suffrages.
 
-172.115-08
+###### Art. 35 Incompatibilités
 
-Alinéa(s)
+<sup>1</sup> Les règles d'incompatibilités prévues à l'article 8 sont applicables au chancelier à l'égard des membres du Conseil d'Etat. L'article 10 est applicable par analogie.
 
-modif. en bloc le 19.06.1995
+###### Art. 36 Promesse
 
-(RA/FAO 1995 193)
+<sup>1</sup> Avant d'entrer en fonctions, le chancelier solennise devant le Conseil d'Etat la promesse suivante:
 
-ev le 29.08.1995
+- «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud, de maintenir et de défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience, diligence et fidélité, et de vous conformer scrupuleusement aux devoirs généraux et particuliers qui vous sont ou vous seront imposés par les lois et leurs dispositions d'application.
+- »Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat de Vaud et de vous abstenir de tout ce qui pourrait lui causer perte ou dommage.»
 
-(RA/FAO 1995 193)
+###### Art. 37 Attributions principales[^37]
 
-EMPL :
+<sup>1</sup> La chancelière ou le chancelier assiste la présidence et le Conseil d'Etat dans l'accomplissement de leurs tâches, particulièrement en matière de coordination. Le Conseil d'Etat lui confère les pouvoirs nécessaires à cet effet.
 
-1er débat :
+<sup>2</sup> …
 
-2ème débat :
+<sup>3</sup> La Chancellerie d'Etat est rattachée au département dont la cheffe ou le chef assume la présidence.
 
-13.06.1995 am 735
+###### Art. 38 Secrétariats du Conseil d'Etat et du Grand Conseil[^38]
 
-13.06.1995 am 752
+<sup>1</sup> Le chancelier assiste aux séances du Conseil d'Etat et tient le procès-verbal.
 
-19.06.1995 pm 958
+<sup>2</sup> Le chancelier d'Etat assiste la présidence du Grand Conseil et celle du Conseil d'Etat dans la coordination des activités et la transmission des informations.
 
-Art.
-75
-76
+###### Art. 39 Sceaux
 
-Modification
-Modification
+<sup>1</sup> Les sceaux et les archives du Conseil d'Etat et du Grand Conseil sont sous la garde du chancelier.
 
-172.115-09
+###### Art. 40 Extraits des procès-verbaux
 
-Alinéa(s)
-1 ch.7
-1 ch.11
+<sup>1</sup> Le chancelier délivre, sur requête, des extraits du procès-verbal aux membres du Conseil d'Etat et aux départements.
 
-modif. en bloc le 11.12.1995
+###### Art. 41
 
-(RA/FAO 1995 634)
+<sup>1</sup> Le chancelier est secondé par un ou plusieurs vice-chanceliers.
 
-historique article
-historique article
+# Chapitre V Mode de procéder du Conseil d'Etat
 
-ev le 01.03.1996
+###### Art. 42 Quorum
 
-(RA/FAO 1995 634)
+<sup>1</sup> Le Conseil d'Etat ne peut délibérer s'il ne compte au moins quatre membres présents.
 
-EMPL :
+<sup>2</sup> Même si le quorum n'est pas réuni, le Conseil d'Etat peut liquider les affaires que les membres présents considèrent comme courantes ou urgentes.
 
-1er débat :
+<sup>3</sup> Le procès-verbal mentionne les membres présents et absents.
 
-2ème débat :
+###### Art. 43 Renvoi d'une délibération
 
-04.12.1995 pm 3032
+<sup>1</sup> Lorsque le Conseil d'Etat n'est pas au complet, un membre peut demander le renvoi d'une délibération.
 
-04.12.1995 pm 3079
+###### Art. 44 Vote
 
-11.12.1995 pm 3502
+<sup>1</sup> Les décisions sont prises par le Conseil d'Etat comme corps.
 
-Art.
-76
-77
+<sup>2</sup> Elles sont prises à la majorité des membres présents. La voix du président est prépondérante en cas d'égalité.
 
-Introduction
-Modification
+<sup>3</sup> Une décision ne peut être rapportée qu'à la majorité de quatre voix au moins.
 
-172.115-10
+###### Art. 45 Récusation[^39]
 
-Alinéa(s)
-1 ch.18
-1 ch.7
+<sup>1</sup> Un membre du Conseil d'Etat ne peut prendre part à une décision qui l'intéresse à titre privé ou qui concerne son conjoint, son partenaire enregistré, la personne avec laquelle il mène de fait une vie de couple, l'un de ses parents ou alliés jusqu'au quatrième degré inclusivement. Le Conseil d'Etat décide de la récusation; si celle-ci est admise, le magistrat en cause se retire.
 
-modif. en bloc le 12.12.1995
+<sup>2</sup> Il est fait mention de ces circonstances au procès-verbal.
 
-(RA/FAO 1995 635)
+###### Art. 46 Objets des séances
 
-historique article
-historique article
+<sup>1</sup> Lors des séances ordinaires, le Conseil d'Etat, après avoir adopté le procès-verbal de la séance précédente et pris connaissance de la correspondance, débat des problèmes de politique générale, répartit les affaires entre les départements et délibère sur leurs propositions.
 
-ev le 01.03.1996
+<sup>2</sup> Il est, en outre, renseigné par ses membres sur l'état des affaires importantes.
 
-(RA/FAO 1995 635)
+###### Art. 47 Inscriptions au procès-verbal
 
-EMPL :
+<sup>1</sup> Tout membre du Conseil d'Etat a le droit de faire inscrire son opinion au procès-verbal.
 
-1er débat :
+###### Art. 48 Nominations
 
-2ème débat :
+<sup>1</sup> Les nominations ont lieu au scrutin secret si la demande en est faite par un membre du Conseil d'Etat.
 
-05.12.1995 am 3184
+###### Art. 49 Secret
 
-05.12.1995 am 3206
+<sup>1</sup> Les discussions du Conseil d'Etat sont tenues secrètes, à moins que celui-ci n'en décide autrement.
 
-12.12.1995 pm 3561
+###### Art. 50 Délégations
 
-Art.
-22
-77
-77
+<sup>1</sup> Le Conseil d'Etat peut constituer parmi ses membres des délégations chargées de l'examen préalable d'affaires importantes.
 
-Modification
-Modification
-Introduction
+###### Art. 51 Forme des arrêtés et règlements
 
-172.115-11
+<sup>1</sup> Les arrêtés et les règlements du Conseil d'Etat sont rédigés dans la forme suivante:
 
-Alinéa(s)
-1 ch.4
-1 ch.1bis
+[Bild]
 
-modif. en bloc le 17.12.1996
+###### Art. 52 …[^40]
 
-(RA/FAO 1996 590)
+###### Art. 53 …[^41]
 
-historique article
-historique article
-historique article
+###### Art. 54 Commissions[^42]
 
-ev le 01.01.1997
+<sup>1</sup> Les membres des commissions permanentes sont nommés pour cinq ans dans l'année du renouvellement intégral du Conseil d'Etat.
 
-(RA/FAO 1996 590)
+<sup>2</sup> Ils sont relevés de leur mandat à la fin de l'année où ils atteignent l'âge de 70 ans révolus.
 
-EMPL :
+###### Art. 55
 
-1er débat :
+<sup>1</sup> Le Conseil d'Etat peut instituer des commissions temporaires pour l'étude d'un objet déterminé.
 
-2ème débat :
+###### Art. 56[^43]
 
-03.12.1996 am 5301
+<sup>1</sup> Le Conseil d'Etat peut en tout temps relever de son mandat un membre d'une commission, sans être tenu de lui en indiquer les motifs.
 
-03.12.1996 pm 5393
+###### Art. 57
 
-17.12.1996 am 6161
+<sup>1</sup> Les membres des commissions sont indemnisés selon un barème[^44] que fixe le Conseil d'Etat.
 
-Art.
-25
-77
+###### Art. 58 Délégués de l'Etat
 
-Modification
-Abrogation
+<sup>1</sup> Sous réserve des lois spéciales, les articles 54 et 56 ci-dessus sont applicables par analogie aux personnes que le Conseil d'Etat délègue dans différents conseils ou institutions.
 
-Alinéa(s)
-1 ch.2
+###### Art. 59 Services généraux[^45]
 
-172.115-12
+<sup>1</sup> Le Conseil d'Etat et ses membres, peuvent requérir, pour l'accomplissement de leurs tâches, la collaboration de services généraux qui sont rattachés à des départements.
 
-historique article
-historique article
+<sup>2</sup> Quels que soient les départements auxquels ils sont rattachés, les services généraux collaborent à l'exécution des missions de la présidence sous l'autorité de la présidente ou du président, qui leur communique à cet effet les instructions nécessaires.
 
-(RA/FAO 1997 75)
+###### Art. 60 Préfets[^46]
 
-modif. en bloc le 12.03.1997
+<sup>1</sup> Le Conseil d'Etat a sous ses ordres immédiats un préfet dans chaque district.
 
-ev le 01.11.1997
+<sup>2</sup> Le Conseil d'Etat fixe l'organisation des préfectures et détermine leur personnel.
 
-(RA/FAO 1997 75)
+# Chapitre VI Organisation de l'Administration générale[^47]
 
-EMPL :
+###### Art. 61 Départements[^48]
 
-1er débat :
+<sup>1</sup> Il y a sept départements.
 
-2ème débat :
+<sup>2</sup> Un règlement du Conseil d'Etat fixe le nom des départements, leur organisation et leur coordination. Les lois spéciales sont réservées.
 
-04.03.1997 pm 7003
+<sup>3</sup> Les services sont groupés dans les départements selon des critères d'efficacité, de cohérence et d'équilibre.
 
-10.03.1997 pm 7204
+<sup>4</sup> Le Conseil d'Etat renseigne le Grand Conseil sur les modifications d'organisation qu'il décide en application de l'alinéa 2.
 
-12.03.1997 am 7306
+###### Art. 62 Chef du département[^49]
 
-Art.
-3
+<sup>1</sup> Chaque membre du Conseil d'Etat dirige un département; il prend le titre de chef du département.
 
-Abrogation
+<sup>2</sup> Il a un suppléant qui le remplace en cas d'absence ou d'empêchement.
 
-Alinéa(s)
+<sup>3</sup> A titre spécial ou temporaire, un membre du Conseil d'Etat peut être désigné en qualité de suppléant ad hoc d'un autre chef de département.
 
-172.115-13
+###### Art. 63 …[^50]
 
-modif. en bloc le 17.06.1997
+###### Art. 64 Organisation administrative[^51]
 
-historique article
+<sup>1</sup> Les services administratifs peuvent être subdivisés, notamment en offices et bureaux.
 
-(RA/FAO 1997 258)
+<sup>2</sup> Le Conseil d'Etat peut regrouper des services en une direction ou une direction générale.
 
-ev le 30.03.1998
+<sup>3</sup> Le Conseil d'Etat détermine les unités budgétaires sur proposition du service général chargé du budget et de la comptabilité.
 
-(RA/FAO 1997 258)
+###### Art. 64a Secrétariat général[^52]
 
-EMPL :
+<sup>1</sup> Chaque département est doté d'un secrétariat général qui regroupe en un état-major les fonctions d'appui à la direction du département.
 
-1er débat :
+<sup>2</sup> Au titre de ces fonctions d'état-major, le secrétariat général appuie la direction politique et administrative du département; il assume notamment des fonctions de coordination, d'information, de contrôle de gestion et de relais. Il collabore à la conception et à la mise en oeuvre de politiques communes ou coordonnées de l'Etat. Il peut aussi être chargé d'une ou plusieurs tâches particulières.
 
-2ème débat :
+<sup>3</sup> En outre, le secrétariat général peut assumer des tâches logistiques ou d'appui pour le compte des services du département, par exemple en matière de gestion du personnel, de finances et de comptabilité, de recherche ou d'informatique.
 
-09.06.1997pm 957
+###### Art. 65 Propositions des départements au Conseil d'Etat
 
-09.06.1997 pm 1027
+<sup>1</sup> Les départements proposent à la délibération du Conseil d'Etat les projets de lois et de décrets, les rapports, les règlements et arrêtés qui relèvent de leurs attributions.
 
-17.06.1997 am 1572
+<sup>2</sup> Ils soumettent à la délibération du Conseil d'Etat les propositions concernant les affaires dont il les a chargés ou qui relèvent de leurs attributions.
 
-Art.
-60
-61
-62
-63
-64
-64a
-71
-72
-73
-74
-75
-76
-77
-78
-80
-83
-84
-85
+###### Art. 66 Compétences des départements
 
-Alinéa(s)
-2
+<sup>1</sup> Les départements règlent les affaires qui leur ressortissent en vertu de la loi et celles que le Conseil d'Etat les a chargés de liquider.
 
-172.115-14
+###### Art. 67 Délégations de compétences
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+<sup>1</sup> Avec l'approbation du Conseil d'Etat, un chef de département peut déléguer à un fonctionnaire supérieur certaines compétences dans des domaines déterminés.
 
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Introduction
-Introduction
+<sup>2</sup> La chancellerie d'Etat tient un registre de ces délégations de compétences.
 
-modif. en bloc le 03.02.1998
+###### Art. 68 Recours[^53]
 
-(RA/FAO 1998 79)
+<sup>1</sup> Lorsqu'une décision prise dans le cadre de l'article 67 fait l'objet d'un recours, le chef du département dont elle relève en est informé et peut seul la rapporter ou la modifier durant l'instruction du recours.
 
-ev le 21.04.1998
+###### Art. 69 Recettes et dépenses des départements
 
-(RA/FAO 1998 79)
+<sup>1</sup> Chaque département encaisse les recettes et engage les dépenses dans le cadre de ses attributions et dans les limites du budget.
 
-EMPL :
+<sup>2</sup> Il ne peut utiliser des crédits à d'autres fins que celles qui sont prévues par le budget ou les décrets spéciaux.
 
-1er débat :
+<sup>3</sup> Il veille à ce que les crédits accordés ne soient pas dépassés.
 
-2ème débat :
+###### Art. 70
 
-20.01.1998 am 6831
+<sup>1</sup> Les départements disposent, chacun dans le cadre de ses attributions, des fonds spéciaux conformément à leur destination. Sont réservés les cas où la décision du Conseil d'Etat est nécessaire.
 
-26.01.1998 pm 7173
+# Chapitre VII Attributions des départements
 
-03.02.1998am 7878
+###### Art. 71 …[^54]
 
-Art.
-38
+###### Art. 72 …[^55]
 
-Modification
+###### Art. 73 …[^56]
 
-Alinéa(s)
-2
+###### Art. 74 …[^57]
 
-172.115-15
-lien vers version 15
+###### Art. 75 …[^58]
 
-modif. en bloc le 21.09.2004
+###### Art. 76 …[^59]
 
-historique article
+###### Art. 77 …[^60]
 
-(RA/FAO 2004 671)
+###### Art. 78 …[^61]
 
-ev le 01.01.2005
+# Chapitre VIII Dispositions transitoires et finales
 
-(RA/FAO 2004 671)
+###### Art. 79[^62]
 
-EMPL :
+<sup>1</sup> La loi sur l'exercice des droits politiques du 17 novembre 1948[^63] est modifiée comme il suit :
 
-1er débat :
+- a. A la réception des procès-verbaux des assemblées de commune, le Conseil d'Etat fait procéder à leur récapitulation dont le chancelier dresse le procès-verbal.
+- b. Le procès-verbal étant signé, le chancelier le lit intégralement et publiquement. Il proclame quels sont les candidats élus.
+- c. Le Conseil d'Etat communique les résultats de l'élection:
+  - a. au Grand Conseil pour l'élection des membres du Conseil d'Etat et du Conseil des Etats ;
+  - b. aux autorités que cela concerne, conformément aux lois fédérales et cantonales, pour les autres élections.
+- d. Ces résultats sont communiqués ultérieurement dans la "Feuille des avis officiels".
+- e. - Les réclamations au sujet de la régularité ou de la validité d'une élection ou d'une votation doivent être adressées au préfet, par mémoire motivé, dans un délai de six jours à compter:
+  - a. de la proclamation du résultat prévue aux articles 41, 96, 98 et 99, s'il s'agit d'une élection au Grand Conseil, au Conseil d'Etat ou au Conseil des Etats, d'une votation ou d'une élection communale ;
+  - b. de la publication de l'arrêté du Conseil d'Etat prévue à l'article 43, s'il s'agit d'une votation cantonale ou fédérale.
 
-2ème débat :
+###### Art. 80 …[^64]
 
-15.09.2004 am 3483
+###### Art. 81
 
-15.09.2004 am 3541, 3542
+<sup>1</sup> La loi sur l'organisation du Conseil d'Etat du 10 novembre 1920, modifiée le 29 août 1939, le 18 décembre 1940, le 17 décembre 1947, le 22 mai 1951, le 19 mai 1953, le 22 mai 1956, le 18 mai 1959, le 23 mai 1961, le 13 mai 1963, le 11 mai 1964, le 22 février 1965 et le 24 février 1969, est abrogée.
 
-21.09.2004 pm 3839
+<sup>2</sup> Les articles 1, 2, 4, 5, 6, 7, 11, 16, 31, 34, 52, 61, 71 à 78, repris textuellement des lois du 10 novembre 1920, du 23 mai 1961, du 22 février 1965 et du 24 février 1969 sont intégrés dans la présente loi.
 
-Art.
-4
-5
+###### Art. 82
 
-Alinéa(s)
-Modification
-Modification
+<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur le 1er avril 1970, à l'exception de l'article 79 qui entrera en vigueur le 1er mars 1970.
 
-lien vers article
-lien vers article
+# Chapitre IX Dispositions transitoires de la loi du 17 juin 1997
 
-historique article
-historique article
+###### Art. 83[^65]
 
-Abrogation
-Abrogation
-Modification
+<sup>1</sup> Le Conseil d'Etat adoptera et publiera le règlement prévu à l'article 61, alinéa 2, ci-dessus dès l'échéance du délai référendaire.
 
-lien vers article
-lien vers article
-lien vers article
+###### Art. 84[^66]
 
-modif. en bloc le 19.12.2006
+<sup>1</sup> Le budget pour l'année 1998 sera présenté et adopté par le Grand Conseil selon l'organisation actuelle des départements. Il sera converti selon l'organisation découlant de la présente loi et du règlement qui sera communiqué au Grand Conseil pour la session d'avril 1998.
 
-(RA/FAO 26.12.2006)
+<sup>2</sup> Les coûts provoqués par les modifications d'organisation seront portés soit au budget 1998 selon la procédure applicable aux crédits supplémentaires, soit au budget ordinaire des exercices suivants, selon leur date de comptabilisation.
 
-6
-7
-11
+###### Art. 85[^67]
 
-172.115-16
-lien vers version 16
+<sup>1</sup> Dès l'adoption de la présente loi, les départements proposent (art. 65) les adaptations législatives et réglementaires nécessitées par la présente loi. Ces adaptations seront effectuées par le Conseil d'Etat, cas échéant proposées à la délibération du Grand Conseil, dès le 30 mars 1998 et dans tous les cas avant fin juin 1999.
 
-historique article
-historique article
-historique article
+<sup>2</sup> Dans la mesure où il s'agit uniquement d'attribuer compétence à un département ou à un service, le Conseil d'Etat est autorisé à modifier le texte légal par voie d'arrêté. Il consulte préalablement la commission de rédaction du Grand Conseil. Il peut procéder de même lorsque la norme légale constitue uniquement une disposition d'organisation pour laquelle le Conseil d'Etat est désormais compétent à teneur des articles 61 et 64 ci-dessus.
 
-ev le 01.01.2007
+<sup>3</sup> En l'absence d'une attribution expresse de compétence, les principes résultant de l'Annuaire officiel font règle. Sur requête d'un département, d'une personne ou d'un organisme intéressé, le Conseil d'Etat tranche sur les éventuels conflits de compétence.
 
-(RA/FAO 20.02.2007)
-lien vers texte FAO
-
-L'art. 2 de la loi prévoit que "sous réserve de l'art.45 de la loi sur l'organisation du Conseil d'Etat, la présente loi ne s'applique pas
-à la composition du Conseil d'Etat à son entrée en vigueur, mais uniquement lors du renouvellement complet ou partiel du Conseil
-d'Etat".
-
-Art.
-8
-9
-45
-
-Alinéa(s)
-Modification
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 06.03.2007
-
-(RA/FAO 20.03.2007)
-lien vers texte FAO
-
-1
-
-172.115-17
-lien vers version 17
-
-Art.
-C2bis
-C3
-C6
-1
-2
-3a
-13
-15
-15
-21
-21a
-21b
-21
-24a
-26a
-26b
-26c
-27
-28
-28a
-29
-31
-33
-37
-37
-54
-59
-59
-63
-
-ev le 01.07.2007
-
-(RA/FAO 15.05.2007)
-lien vers texte FAO
-
-Alinéa(s)
-
-2
-1
-1bis
-t,1-2
-
-3-4
-
-1,3
-2
-1
-1
-2
-
-172.115-18
-lien vers version 18
-Délai référendaire : 24.10.2007
-
-Art.
-
-historique article
-historique article
-historique article
-
-Alinéa(s)
-
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Abrogation
-
-modif. en bloc le 04.09.2007
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-(RA/FAO 14.09.2007)
-lien vers texte FAO
-
-(RA/FAO )
-
-21c
-
-Introduction
-
-lien vers article
-
-historique article
-
-172.115
-
-Tableau des commentaires (LOCE)
-
-lien vers acte en vigueur
-
-Loi sur l'organisation du Conseil d'Etat (LOCE)
-du 11.02.1970
-Art. 23
-
-lien vers article
-
-Comm. A :
-
-Art. 26a
-
-lien vers article
-
-Comm. A :
-
-Art. 26b
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 26c
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 37
-
-lien vers article
-
-Comm. A :
-
-Art. 57
-
-lien vers article
-
-Comm. A :
-
-Art. 59
-
-lien vers article
-
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-
-Art. 61
-
-lien vers article
-
-Comm. A :
-
-Art. 79
-
-lien vers article
-
-Comm. A :
-
-en vigueur
+[^1]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 1; entrée en vigueur au 01.07.2007)
+[^2]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 2; entrée en vigueur au 01.07.2007)
+[^3]: Historique: Modif. 12 du 12.03.1997 (Abrogation Art. 3; entrée en vigueur au 01.11.1997)
+[^4]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 3a; entrée en vigueur au 01.07.2007)
+[^5]: Historique: Modif. 15 du 21.09.2004 (Modification Art. 4; entrée en vigueur au 01.01.2005)
+[^6]: Historique: Modif. 15 du 21.09.2004 (Modification Art. 5; entrée en vigueur au 01.01.2005)
+[^7]: Historique: Modif. 15 du 21.09.2004 (Abrogation Art. 6; entrée en vigueur au 01.01.2005)
+[^8]: Historique: Modif. 15 du 21.09.2004 (Abrogation Art. 7; entrée en vigueur au 01.01.2005)
+[^9]: Historique: Modif. 16 du 19.12.2006 (Modification Art. 8; entrée en vigueur au 01.01.2007)
+[^10]: Historique: Modif. 16 du 19.12.2006 (Modification Art. 9; entrée en vigueur au 01.01.2007)
+[^11]: Historique: Modif. 15 du 21.09.2004 (Modification Art. 11; entrée en vigueur au 01.01.2005)
+[^12]: Historique: Modif. 17 du 06.03.2007 (Modification Al. 2; entrée en vigueur au 01.07.2007)
+[^13]: Historique: Modif. 17 du 06.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 1bis; entrée en vigueur au 01.07.2007)
+[^14]: Historique: Modif. 17 du 06.03.2007 (Modification Al. t,1-2; entrée en vigueur au 01.07.2007; Introduction Al. 3-4; entrée en vigueur au 01.07.2007)
+[^15]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 21a; entrée en vigueur au 01.07.2007)
+[^16]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 21b; entrée en vigueur au 01.07.2007)
+[^17]: Historique: Modif. 18 du 04.09.2007 (Introduction Art. 21c; entrée en vigueur au 01.11.2007)
+[^18]: Historique: Modif. 10 du 12.12.1995 (Modification Art. 22; entrée en vigueur au 01.03.1996)
+[^19]: Historique: Modif. 7 du 16.12.1991 (Modification Art. 23; entrée en vigueur au 01.01.1992)
+[^20]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^21]: Historique: Modif. 7 du 16.12.1991 (Abrogation Art. 24; entrée en vigueur au 01.01.1992)
+[^22]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 24a; entrée en vigueur au 01.07.2007)
+[^23]: Historique: Modif. 11 du 17.12.1996 (Modification Art. 25; entrée en vigueur au 01.01.1997)
+[^24]: Historique: Modif. 17 du 06.03.2007 (Introduction ; entrée en vigueur au 01.07.2007)
+[^25]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 26a; entrée en vigueur au 01.07.2007)
+[^26]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 26b; entrée en vigueur au 01.07.2007)
+[^27]: Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
+[^28]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 26c; entrée en vigueur au 01.07.2007)
+[^29]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^30]: Historique: Modif. 17 du 06.03.2007 (Modification ; entrée en vigueur au 01.07.2007)
+[^31]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 27; entrée en vigueur au 01.07.2007)
+[^32]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 28; entrée en vigueur au 01.07.2007)
+[^33]: Historique: Modif. 17 du 06.03.2007 (Introduction Art. 28a; entrée en vigueur au 01.07.2007)
+[^34]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 29; entrée en vigueur au 01.07.2007)
+[^35]: Historique: Modif. 17 du 06.03.2007 (Abrogation Art. 31; entrée en vigueur au 01.07.2007)
+[^36]: Historique: Modif. 17 du 06.03.2007 (Modification Art. 33; entrée en vigueur au 01.07.2007)
+[^37]: Historique: Modif. 17 du 06.03.2007 (Modification Al. 1,3; entrée en vigueur au 01.07.2007; Abrogation Al. 2; entrée en vigueur au 01.07.2007)
+[^38]: Historique: Modif. 14 du 03.02.1998 (Modification Al. 2; entrée en vigueur au 21.04.1998)
+[^39]: Historique: Modif. 16 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^40]: Historique: Modif. 6 du 18.12.1989 (Abrogation Art. 52; entrée en vigueur au 01.07.1991)
+[^41]: Historique: Modif. 6 du 18.12.1989 (Abrogation Art. 53; entrée en vigueur au 01.07.1991)
+[^42]: Historique: Modif. 17 du 06.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007) / Modif. 20 du 12.06.2018 (Modification Al. 1,2; entrée en vigueur au 01.10.2018; Introduction Art. 54a; entrée en vigueur au 01.10.2018; Introduction Art. 57a; entrée en vigueur au 01.10.2018; Introduction Art. 57b; entrée en vigueur au 01.10.2018; Introduction Art. 57c; entrée en vigueur au 01.10.2018; Introduction Art. 57d; entrée en vigueur au 01.10.2018)
+[^43]: Historique: Modif. 20 du 12.06.2018 (Introduction Art. 54a; entrée en vigueur au 01.10.2018; Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Art. 57a; entrée en vigueur au 01.10.2018; Introduction Art. 57b; entrée en vigueur au 01.10.2018; Introduction Art. 57c; entrée en vigueur au 01.10.2018; Introduction Art. 57d; entrée en vigueur au 01.10.2018)
+[^44]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^45]: Historique: Modif. 17 du 06.03.2007 (Modification Al. 1; entrée en vigueur au 01.07.2007; Introduction Al. 2; entrée en vigueur au 01.07.2007)
+[^46]: Historique: Modif. 13 du 17.06.1997 (Introduction Al. 2; entrée en vigueur au 30.03.1998)
+[^47]: Historique: Modif. 17 du 06.03.2007 (Modification ; entrée en vigueur au 01.07.2007)
+[^48]: Historique: Modif. 5 du 17.05.1988 (Modification Al. 1; entrée en vigueur au 01.07.1988) / Modif. 13 du 17.06.1997 (Modification Art. 61; entrée en vigueur au 30.03.1998)
+[^49]: Historique: Modif. 13 du 17.06.1997 (Modification Art. 62; entrée en vigueur au 30.03.1998)
+[^50]: Historique: Modif. 13 du 17.06.1997 (Modification Art. 63; entrée en vigueur au 30.03.1998) / Modif. 17 du 06.03.2007 (Abrogation Art. 63; entrée en vigueur au 01.07.2007)
+[^51]: Historique: Modif. 13 du 17.06.1997 (Modification Art. 64; entrée en vigueur au 30.03.1998)
+[^52]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 64a; entrée en vigueur au 30.03.1998)
+[^53]: Historique: Modif. 6 du 18.12.1989 (Modification Art. 68; entrée en vigueur au 01.07.1991)
+[^54]: Historique: Modif. 3 du 15.09.1982 (Modification Al. ch.15,ch.18-ch.20; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.06.1997 (Abrogation Art. 71; entrée en vigueur au 30.03.1998)
+[^55]: Historique: Modif. 3 du 15.09.1982 (Modification Al. ch.10; entrée en vigueur au 01.01.1983) / Modif. 13 du 17.06.1997 (Abrogation Art. 72; entrée en vigueur au 30.03.1998)
+[^56]: Historique: Modif. 4 du 18.11.1985 (Modification Al. 1 ch.8; entrée en vigueur au 21.01.1986) / Modif. 5 du 17.05.1988 (Modification Al. 1 ch.17-19; entrée en vigueur au 01.07.1988; Introduction Al. 1 ch.20; entrée en vigueur au 01.07.1988) / Modif. 13 du 17.06.1997 (Abrogation Art. 73; entrée en vigueur au 30.03.1998)
+[^57]: Historique: Modif. 1 du 05.09.1973 (Modification Al. 1 ch.7; entrée en vigueur au 30.10.1973) / Modif. 2 du 14.05.1979 (Abrogation Al. ch.6; entrée en vigueur au 10.07.1979) / Modif. 13 du 17.06.1997 (Abrogation Art. 74; entrée en vigueur au 30.03.1998)
+[^58]: Historique: Modif. 8 du 19.06.1995 (Modification Al. 1 ch.7; entrée en vigueur au 29.08.1995) / Modif. 13 du 17.06.1997 (Abrogation Art. 75; entrée en vigueur au 30.03.1998)
+[^59]: Historique: Modif. 5 du 17.05.1988 (Modification Art. 76; entrée en vigueur au 01.07.1988) / Modif. 8 du 19.06.1995 (Modification Al. 1 ch.11; entrée en vigueur au 29.08.1995) / Modif. 9 du 11.12.1995 (Introduction Al. 1 ch.18; entrée en vigueur au 01.03.1996) / Modif. 13 du 17.06.1997 (Abrogation Art. 76; entrée en vigueur au 30.03.1998)
+[^60]: Historique: Modif. 9 du 11.12.1995 (Modification Al. 1 ch.7; entrée en vigueur au 01.03.1996) / Modif. 10 du 12.12.1995 (Modification Al. 1 ch.4; entrée en vigueur au 01.03.1996; Introduction Al. 1 ch.1bis; entrée en vigueur au 01.03.1996) / Modif. 11 du 17.12.1996 (Abrogation Al. 1 ch.2; entrée en vigueur au 01.01.1997) / Modif. 13 du 17.06.1997 (Abrogation Art. 77; entrée en vigueur au 30.03.1998)
+[^61]: Historique: Modif. 13 du 17.06.1997 (Abrogation Art. 78; entrée en vigueur au 30.03.1998)
+[^62]: Historique: Modif. 21 du 28.09.2021 (Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1; entrée en vigueur au 01.01.2022)
+[^63]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^64]: Historique: Modif. 13 du 17.06.1997 (Abrogation Art. 80; entrée en vigueur au 30.03.1998)
+[^65]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 83; entrée en vigueur au 30.03.1998)
+[^66]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 84; entrée en vigueur au 30.03.1998)
+[^67]: Historique: Modif. 13 du 17.06.1997 (Introduction Art. 85; entrée en vigueur au 30.03.1998)
+[^68]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^69]: Règlement du 02.07.2012 sur les départements de l'administration ( BLV 172.215.1)
