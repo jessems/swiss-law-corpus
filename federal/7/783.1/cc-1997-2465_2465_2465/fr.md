@@ -5,25 +5,26 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465"
 title: "Loi fédérale du 30 avril 1997 sur l'organisation de l'entreprise fédérale de la poste (Loi sur l'organisation de la Poste, LOP)"
 short: "LOP"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20040101-fr-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20071101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+783.1
 Loi fédérale
 sur l’organisation de l’entreprise fédérale de la poste
-
-783.1
-
 (Loi sur l’organisation de la Poste, LOP)
-du 30 avril 1997 (Etat le 23 septembre 2003)
+du 30 avril 1997 (Etat le 1er novembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 36 de la constitution fédérale1;2
 vu le message du Conseil fédéral du 10 juin 19963,
 arrête:
 
-Section 1: Dispositions générales
+Section 1
+
+Dispositions générales
+
 Art. 1
 
 Objet
@@ -32,12 +33,13 @@ La présente loi règle la constitution et l’organisation de l’entreprise f�
 poste.
 Art. 2
 
-Raison sociale, forme juridique, siège et inscription au registre du
-commerce
+Raison sociale, forme juridique, siège et inscription au registre
+du commerce
 
-1 Sous la raison sociale «La Poste Suisse» (Poste) est constitué un établissement au-
+1 Sous la raison sociale «La Poste Suisse» (Poste) est constitué un établissement
 
-tonome de droit public doté de la personnalité juridique et ayant son siège à Berne.
+autonome de droit public doté de la personnalité juridique et ayant son siège à
+Berne.
 2 La raison sociale est inscrite au registre du commerce; elle est donc protégée sur
 
 tout le territoire suisse.
@@ -52,12 +54,7 @@ aux législations sur la poste et sur les transports publics.
 
 acquérir ou aliéner des immeubles, créer des sociétés, prendre des participations ou
 coopérer d’une autre manière avec des tiers.
-Art. 4
 
-Succursales
-
-La Poste peut créer des succursales et les faire inscrire au registre du commerce du
-lieu où elles ont leur siège avec référence à l’inscription de l’établissement principal.
 RO 1997 2465
 1
 [RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 92 de la cst. du
@@ -74,7 +71,23 @@ FF 1996 III 1260
 
 Postes
 
-Section 2: Capital de dotation et objectifs stratégiques
+Art. 4
+
+Succursales
+
+La Poste peut créer des succursales et les faire inscrire au registre du commerce du
+lieu où elles ont leur siège avec référence à l’inscription de l’établissement principal.
+Art. 4a4
+
+Organisation de l’entreprise
+
+Dans son organisation, la Poste tient compte des attentes des différentes régions du
+pays.
+
+Section 2
+
+Capital de dotation et objectifs stratégiques
+
 Art. 5
 
 Capital de dotation
@@ -86,7 +99,10 @@ Objectifs stratégiques
 
 Le Conseil fédéral définit les objectifs stratégiques de la Poste tous les quatre ans.
 
-Section 3: Organes
+Section 3
+
+Organes
+
 Art. 7
 
 Organes
@@ -98,7 +114,8 @@ Conseil d’administration
 
 1 Le Conseil fédéral nomme les membres du conseil d’administration tous les quatre
 
-ans et en désigne le président. Le personnel de la Poste doit y être représenté de manière équitable.
+ans et en désigne le président. Le personnel de la Poste doit y être représenté de
+manière équitable.
 2 Le Conseil fédéral peut révoquer les membres du conseil d’administration en tout
 
 temps pour de justes motifs.
@@ -110,6 +127,8 @@ Attributions du conseil d’administration
 
 Le conseil d’administration a les attributions intransmissibles et inaliénables suivantes:
 
+4
+
 2
 
 a.
@@ -120,6 +139,13 @@ stratégie d’entreprise de la Poste, et donner les instructions nécessaires;
 b.
 
 fixer l’organisation et édicter le règlement nécessaire;
+
+Introduit par le ch. I de la LF du 20 dec. 2006, en vigueur depuis le 1er nov. 2007
+(RO 2007 4703 4704; FF 2006 3807 3819).
+
+Loi sur l’organisation de la Poste
+
+783.1
 
 c.
 
@@ -142,11 +168,7 @@ profits et pertes, rapport de l’organe de révision, comptes de groupe assorti
 de leur rapport de vérification) et le soumettre à l’approbation du Conseil
 fédéral.
 
-Loi sur l’organisation de la Poste
-
 Art. 10
-
-783.1
 
 Direction
 
@@ -155,16 +177,16 @@ Direction
 sation et exerce toutes les attributions qui ne sont pas réservées au conseil d’administration.
 2 Elle peut nommer des fondés de procuration et d’autres mandataires commerciaux.
 
-Art. 10a4
+Art. 10a5
 
 Responsabilité
 
 1 Les
 
 dispositions du droit de la société anonyme relatives à la responsabilité
-(art. 752 à 760, CO5) s’appliquent par analogie à la responsabilité des membres du
+(art. 752 à 760, CO6) s’appliquent par analogie à la responsabilité des membres du
 conseil d’administration et de la direction de la Poste. L’art. 16, al. 3, de la présente
-loi et la loi du 14 mars 1958 sur la responsabilité6 ne sont pas applicables.
+loi et la loi du 14 mars 1958 sur la responsabilité7 ne sont pas applicables.
 2 Les litiges concernant la responsabilité des membres du conseil d’administration
 ou de la direction ressortissent aux tribunaux civils. Dans une telle procédure, la
 Confédération a le statut d’actionnaire et de créancier de l’entreprise.
@@ -182,10 +204,26 @@ applique les principes régissant l’établissement régulier des comptes et se
 pour les comptes de groupe, aux normes généralement admises; elle procède à des
 amortissements et à des corrections de valeur et constitue des provisions selon les
 principes généralement admis dans le commerce.
+
+5
+6
+7
+
+Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3385 3387; FF 2002 4745).
+RS 220
+RS 170.32
+
+3
+
+783.1
+
+Postes
+
 2 Le Conseil fédéral charge un organe de révision externe particulièrement qualifié
 
 de vérifier les comptes annuels et les comptes de groupe de la Poste.
-Art. 11a7
+Art. 11a8
 
 Trésorerie
 
@@ -197,32 +235,13 @@ et d’une convention passée avec l’Administration fédérale des finances (A
 
 la gestion de la trésorerie. Elle l’autorise également à consulter les dossiers et à
 accéder à tous ses locaux.
-
-4
-5
-6
-7
-
-Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3385 3387; FF 2002 4745).
-RS 220
-RS 170.32
-Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3385 3387; FF 2002 4745).
-
-3
-
-783.1
-
-Postes
-
 3 L’AFF peut confier des expertises à des spécialistes externes. La Poste prend les
 
 coûts à sa charge.
 4 Le conseil d’administration de la Poste rend compte de l’état de la trésorerie dans
 
 le rapport annuel.
-Art. 11b8
+Art. 11b9
 
 Solvabilité et levée de fonds
 
@@ -231,7 +250,7 @@ Solvabilité et levée de fonds
 
 est autorisé, dans le cadre de la convention mentionnée à l’art. 11a, al. 1, à lever des
 fonds sur le marché.
-Art. 11c9
+Art. 11c10
 
 Placement de fonds
 
@@ -253,13 +272,30 @@ exigences de l’économie d’entreprise.
 provisions et affecté des fonds aux réserves, la Poste verse le bénéfice restant à la
 Confédération.
 
+8
+9
+10
+
+4
+
+Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3385 3387; FF 2002 4745).
+Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3385 3387; FF 2002 4745).
+Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3385 3387; FF 2002 4745).
+
+Loi sur l’organisation de la Poste
+
 Art. 13
+
+783.1
 
 Assujettissement à l’impôt
 
 La Poste est imposée sur les bénéfices qu’elle réalise en fournissant les services
-libres définis à l’art. 9 de la loi fédérale du 30 avril 199710 sur la poste. Au surplus,
-l’art. 10 de la loi fédérale du 26 mars 193411 sur les garanties politiques et de police
+libres définis à l’art. 9 de la loi fédérale du 30 avril 199711 sur la poste. Au surplus,
+l’art. 10 de la loi fédérale du 26 mars 193412 sur les garanties politiques et de police
 en faveur de la Confédération est applicable.
 Art. 14
 
@@ -268,57 +304,38 @@ Assurances
 La Poste n’est pas soumise aux dispositions du droit fédéral et des droits cantonaux
 en matière d’assurances obligatoires. Elle peut toutefois conclure librement de telles
 assurances. Sont réservées les dispositions de la législation sur les assurances sociales.
-8
-9
-10
-11
 
-4
+Section 5
 
-Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3385 3387; FF 2002 4745).
-Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3385 3387; FF 2002 4745).
-RS 783.0
-RS 170.21
+Personnel
 
-Loi sur l’organisation de la Poste
-
-783.1
-
-Section 5: Personnel
 Art. 15
 1 Les rapports de service du personnel de la Poste sont régis par la législation con-
 
 cernant le personnel de la Confédération. Le personnel est affilié à la Caisse fédérale
 de pensions. Le Conseil fédéral peut autoriser la Poste à gérer sa propre caisse de
-pensions ou à assurer ses salariés auprès d’autres institutions de prévoyance.12
+pensions ou à assurer ses salariés auprès d’autres institutions de prévoyance.13
 2 Si les circonstances le justifient, la Poste peut engager des employés conformément
 
-aux dispositions du code des obligations13.
+aux dispositions du code des obligations14.
 
-Section 6: Relations juridiques et responsabilité14
+Section 6
+
+Relations juridiques et responsabilité15
+
 Art. 16
 
-...15
+...16
 
 1 Les relations juridiques de la Poste avec sa clientèle sont régies par les législations
 
 sur la poste et sur les transports publics.
 2 Sauf disposition contraire des législations sur la poste et sur les transports publics,
 
-la responsabilité de la Poste est régie par la loi du 14 mars 1958 sur la responsabilité16.
+la responsabilité de la Poste est régie par la loi du 14 mars 1958 sur la responsabilité17.
 3 Toute action intentée directement contre le personnel de la Poste est exclue.
 
-Art. 1717
-
-Section 7: Conventions internationales
-Art. 18
-1 Les traités internationaux sur la poste sont conclus par le Conseil fédéral.
-2 Les accords avec les administrations postales et les fournisseurs de services pos-
-
-taux et de services de paiement d’autres pays sont conclus par la Poste.
-
+11
 12
 13
 14
@@ -326,6 +343,9 @@ taux et de services de paiement d’autres pays sont conclus par la Poste.
 16
 17
 
+RS 783.0
+[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
+ch. I 414, 2003 2133 annexe ch.3. RO 2003 3543 annexe ch. I 1].
 Phrase introduite par l’art. 31 ch. 3 de la loi du 23 juin 2000 sur la CFP, en vigueur depuis
 le 1er mars 2001 (RS 172.222.0).
 RS 220
@@ -333,7 +353,6 @@ Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 24 mars 2000 sur les 
 en vigueur depuis le 1er janv. 2001 (RS 272).
 Abrogé par le ch. 22 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 RS 170.32
-Abrogé par le ch. 22 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 
 5
 
@@ -341,12 +360,27 @@ Abrogé par le ch. 22 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 2
 
 Postes
 
-Section 8: Dispositions finales
+Art. 1718
+
+Section 7
+
+Conventions internationales
+
+Art. 18
+1 Les traités internationaux sur la poste sont conclus par le Conseil fédéral.
+2 Les accords avec les administrations postales et les fournisseurs de services pos-
+
+taux et de services de paiement d’autres pays sont conclus par la Poste.
+
+Section 8
+
+Dispositions finales
+
 Art. 19
 
 Organisation de l’entreprise de télécommunications
 
-Si la loi du 30 avril 199718 sur l’entreprise de télécommunications n’entre pas en
+Si la loi du 30 avril 199719 sur l’entreprise de télécommunications n’entre pas en
 vigueur en même temps que la présente loi, le Conseil fédéral, en attendant son
 entrée en vigueur, prend les dispositions nécessaires pour transformer le département
 des télécommunications de l’Entreprise des PTT en établissement autonome doté de
@@ -386,6 +420,19 @@ d’organisation.
 
 approuve, sur proposition du conseil d’administration de l’Entreprise des PTT, les
 comptes de bouclement et le dernier rapport de gestion de celle-ci.
+
+18
+19
+
+6
+
+Abrogé par le ch. 22 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+RS 784.11
+
+Loi sur l’organisation de la Poste
+
+783.1
+
 4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication peut rectifier la répartition prévue à l’al. 2, let. b, moyennant une
@@ -404,17 +451,6 @@ Reprise de l’actif et du passif
 1 Dès l’entrée en vigueur de la présente loi, la Poste reprend l’actif et le passif des
 
 secteurs de l’Entreprise des PTT qui lui sont transférés en vertu de l’art. 20, al. 1.
-
-18
-
-6
-
-RS 784.11
-
-Loi sur l’organisation de la Poste
-
-783.1
-
 2 Les mutations au registre foncier des droits de propriété immobilière et des autres
 
 droits réels de l’Entreprise des PTT transmis à la Poste sont effectuées conformément à l’annonce qui en est faite et sans qu’aucun impôt ni aucun émolument ne soit
@@ -435,7 +471,7 @@ Confédération.
 capital de dotation est inscrite à l’actif de son compte capital.
 Art. 24
 
-Engagements en matière de prévoyance professionnelle19
+Engagements en matière de prévoyance professionnelle20
 
 1 La Confédération peut prendre à sa charge, en tout ou en partie, le découvert de la
 
@@ -444,36 +480,19 @@ résulte pour la Confédération est inscrite à l’actif de son compte capital
 sur son compte de résultats dans les années suivantes.
 2 La Confédération prend à sa charge le montant du découvert à fin 2001 de la pré-
 
-voyance professionnelle des agents de la Poste soumis à des rapports de service particuliers.20
+voyance professionnelle des agents de la Poste soumis à des rapports de service particuliers.21
 3 Si les engagements de la Poste à l’égard de sa caisse de pensions augmentent
 
 lorsqu’elle applique pour la première fois les nouvelles normes de présentation des
 comptes, la Confédération est autorisée à financer les engagements supplémentaires
 en matière de prévoyance par des apports de fonds complétant le capital de dotation.
-Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisation.21
-Art. 25
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 199822
-Appendice ch. 20: 1er janvier 200123
-19
 20
 21
-22
-23
 
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 2002, en vigueur depuis le
 1er janv. 2004 (RO 2003 3385 3387; FF 2002 4745).
 Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3385 3387; FF 2002 4745).
-Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3385 3387; FF 2002 4745).
-ACF du 12 nov. 1997 (RO 1997 2470).
-ACF du 12 nov. 1997 (RO 1997 2470).
 
 7
 
@@ -481,13 +500,39 @@ ACF du 12 nov. 1997 (RO 1997 2470).
 
 Postes
 
+Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisation.22
+Art. 25
+
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er janvier 199823
+Appendice ch. 20: 1er janvier 200124
+
+22
+23
+24
+
+8
+
+Introduit par le ch. I de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3385 3387; FF 2002 4745).
+ACF du 12 nov. 1997 (RO 1997 2470).
+ACF du 12 nov. 1997 (RO 1997 2470).
+
+783.1
+
+Loi sur l’organisation de la Poste
+
 Appendice
 
 Abrogation et modification du droit en vigueur
-1. La loi du 6 octobre 196024 sur l’organisation des PTT est abrogée.
-2. La loi du 19 septembre 1978 sur l’organisation de l’administration25
+1. La loi du 6 octobre 1960 sur l’organisation des PTT25 est abrogée.
+2. La loi du 19 septembre 1978 sur l’organisation de l’administration26
 est modifiée comme suit:
-3. La loi fédérale du 16 décembre 199426 sur les marchés publics
+3. La loi fédérale du 16 décembre 1994 sur les marchés publics27
 est modifiée comme suit:
 Art. 2, al. 1, let. d
 ...
@@ -496,20 +541,18 @@ Art. 6, al. 1, let. d
 Art. 18, al. 2
 ...
 
-4. Le statut des fonctionnaires du 30 juin 192727 est modifié comme suit:
+4. Le statut des fonctionnaires du 30 juin 192728 est modifié comme suit:
 Art. 5, al. 3
 ...
 Art. 36al. 2
 ...
 
-24
-
 25
 
 26
-27
 
-8
+27
+28
 
 [RO 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 ch. 4,
 1992 288 annexe ch. 31 581 appendice ch. 3, 1993 901 annexe ch. 16, 1995 3680 ch. II 4
@@ -521,9 +564,11 @@ ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
 RS 172.056.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 172.221.10. Les modifications mentionnées ci-dessous sont insérées dans ledit statut.
 
-Loi sur l’organisation de la Poste
+9
 
 783.1
+
+Postes
 
 Art. 62a
 ...
@@ -532,83 +577,98 @@ Art. 62b
 Art. 65, al. 2
 ...
 
-5. La loi fédérale d’organisation judiciaire du 16 décembre 194328
+5. La loi fédérale d’organisation judiciaire du 16 décembre 194329
 est modifiée comme suit:
 Art. 32, al. 3
 ...
 Art. 119, al. 1
 ...
 
-6. La loi fédérale du 25 juin 195429 sur les brevets d’invention
+6. La loi fédérale du 25 juin 1954 sur les brevets d’invention30
 est modifiée comme suit:
 Art. 56, al. 2
 ...
 
-7. La loi fédérale du 15 juin 1934 sur la procédure pénale30 est modifiée
+29
+
+30
+
+10
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6, 1998 2847 annexe
+ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416
+ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11
+al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe
+ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1].
+RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+Loi sur l’organisation de la Poste
+
+783.1
+
+7. La loi fédérale du 15 juin 1934 sur la procédure pénale31 est modifiée
 comme suit:
 Art. 31, al. 1
 ...
 
-28
-29
-30
-
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-9
-
-783.1
-
-Postes
-
-8. La loi fédérale du 22 mars 1974 sur le droit pénal administratif31
+8. La loi fédérale du 22 mars 1974 sur le droit pénal administratif32
 est modifiée comme suit:
 Art. 48, al. 3
 ...
 
-9. La procédure pénale militaire du 23 mars 197932 est modifiée comme
+9. La procédure pénale militaire du 23 mars 197933 est modifiée comme
 suit:
 Art. 51, al. 2
 ...
 
-10. La loi du 9 octobre 199233 sur la statistique fédérale est modifiée
+10. La loi du 9 octobre 1992 sur la statistique fédérale34 est modifiée
 comme suit:
 Art. 2, al. 1, let. b et al. 2
 ...
 
 11. La loi fédérale du 6 octobre 1989 sur les finances de la
-Confédération34 est modifiée comme suit:
+Confédération35 est modifiée comme suit:
 Art. 1, al. 2
-...
-Art. 22, al. 3
-Abrogé
-Art. 35, al. 2, première phrase
 ...
 
 31
 32
 33
 34
+35
 
-10
-
+RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 313.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 322.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 431.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 611.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2, 1998 1202
+art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707
+art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64].
 
-Loi sur l’organisation de la Poste
+11
 
 783.1
 
-12. La loi fédérale du 4 octobre 197435 instituant des mesures destinées
-à améliorer les finances fédérales est modifiée comme suit:
+Postes
+
+Art. 22, al. 3
+Abrogé
+Art. 35, al. 2, première phrase
+...
+
+12. La loi fédérale du 4 octobre 1974 instituant des mesures destinées à
+améliorer les finances fédérales36 est modifiée comme suit:
 Art. 2, al. 1
 ...
 
-13. La loi fédérale du 1er octobre 1925 sur les douanes36 est modifiée
+13. La loi fédérale du 1er octobre 1925 sur les douanes37 est modifiée
 comme suit:
 Art. 29, al. 2, dernière ligne
 ...
@@ -621,31 +681,32 @@ Art. 89, al. 1
 Art. 139, al. 2
 ...
 
-14. La loi fédérale du 14 décembre 199037 sur l’impôt fédéral direct
+36
+37
+
+12
+
+RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
+ch. 2, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe
+ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+
+Loi sur l’organisation de la Poste
+
+783.1
+
+14. La loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct38
 est modifiée comme suit:
 Art. 112, al. 3
 ...
 
-35
-36
-37
-
-RS 611.010. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 631.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 642.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-11
-
-783.1
-
-Postes
-
-15. La loi fédérale du 19 décembre 1958 sur la circulation routière38
+15. La loi fédérale du 19 décembre 1958 sur la circulation routière39
 est modifiée comme suit:
 Art. 25, al. 2, let. f
 ...
 
-16. La loi fédérale du 20 décembre 195739 sur les chemins de fer
+16. La loi fédérale du 20 décembre 1957 sur les chemins de fer40
 est modifiée comme suit:
 Art. 38, al. 1
 ...
@@ -656,15 +717,10 @@ Art. 48, al. 2, let. b
 Art. 92
 ...
 
-17. La loi fédérale du 21 décembre 189940 concernant l’établissement
-et l’exploitation des chemins de fer secondaires est modifiée comme
+17. La loi fédérale du 21 décembre 1899 concernant l’établissement
+et l’exploitation des chemins de fer secondaires41 est modifiée comme
 suit:
 Art. 4, al. 4
-...
-
-18. La loi fédérale du 21 décembre 194841 sur l’aviation est modifiée
-comme suit:
-Art. 100bis, al. 2
 ...
 
 38
@@ -672,31 +728,35 @@ Art. 100bis, al. 2
 40
 41
 
-12
-
+RS 642.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 742.173. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 748.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-Loi sur l’organisation de la Poste
+13
 
 783.1
 
+Postes
+
+18. La loi fédérale du 21 décembre 1948 sur l’aviation42 est modifiée
+comme suit:
+Art. 100bis, al. 2
+...
 Art. 104
 ...
 
-19. La loi fédérale du 3 octobre 195142 sur les stupéfiants est modifiée
+19. La loi fédérale du 3 octobre 1951 sur les stupéfiants43 est modifiée
 comme suit:
 Art. 29, al. 1
 ...
 
-20. La loi du 8 octobre 197143 sur la durée du travail est modifiée
+20. La loi du 8 octobre 1971 sur la durée du travail44 est modifiée
 comme suit:
 Art. 1, al. 1, let. a
 ...
 
-21. La loi du 23 décembre 195344 sur la Banque nationale est modifiée
+21. La loi du 23 décembre 1953 sur la Banque nationale45 est modifiée
 comme suit:
 Art. 53, al. 4
 ...
@@ -704,15 +764,12 @@ Art. 53, al. 4
 42
 43
 44
-
-RS 812.121. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 822.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 951.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-13
-
-783.1
+45
 
 14
 
-Postes
+RS 748.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 812.121. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 822.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7, 2000 1144
+annexe ch. 4. RO 2004 1985 annexe ch. I 2].
