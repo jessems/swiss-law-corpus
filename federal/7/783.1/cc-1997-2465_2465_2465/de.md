@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465"
 title: "Bundesgesetz vom 30. April 1997 über die Organisation der Postunternehmung des Bundes (Postorganisationsgesetz, POG)"
 short: "POG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20040101-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2465_2465_2465/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2465_2465_2465-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über die Organisation der Postunternehmung
-des Bundes
+über die Organisation der
+Postunternehmung des Bundes
 
 783.1
 
 (Postorganisationsgesetz, POG)
-vom 30. April 1997 (Stand am 23. September 2003)
+vom 30. April 1997 (Stand am 1. November 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 36 der Bundesverfassung1,2
@@ -79,6 +79,12 @@ Zweigniederlassungen
 
 Die Post kann Zweigniederlassungen errichten und diese unter Bezugnahme auf die
 Eintragung der Hauptniederlassung in das Handelsregister des Ortes eintragen lassen, an dem sie sich befinden.
+Art. 4a4
+
+Betriebsorganisation
+
+Bei ihrer Organisation trägt die Post den Anliegen der verschiedenen Regionen des
+Landes Rechnung.
 
 2. Abschnitt: Dotationskapital und strategische Ziele
 Art. 5
@@ -116,13 +122,21 @@ Art. 9
 Aufgaben des Verwaltungsrates
 
 Der Verwaltungsrat hat die folgenden unentziehbaren und unübertragbaren Aufgaben:
+a.
+
+4
 
 2
 
-a.
-
 die strategischen Ziele des Bundesrates in die Unternehmungsstrategie der
 Post umzusetzen und die nötigen Weisungen zu erteilen;
+
+Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Nov. 2007
+(AS 2007 4703 4704; BBl 2006 3967 3979).
+
+Postorganisationsgesetz
+
+783.1
 
 b.
 
@@ -142,11 +156,7 @@ e.
 
 die Finanzplanung festzulegen sowie das Rechnungswesen auszugestalten;
 
-Postorganisationsgesetz
-
 f.
-
-783.1
 
 den Geschäftsbericht zu erstellen (Jahresbericht, Bilanz mit Anhang,
 Erfolgsrechnung, Prüfungsbericht der Revisionsstelle sowie Konzernrechnung mit dem Konzernprüfungsbericht) zur Genehmigung durch den Bundesrat.
@@ -160,15 +170,15 @@ Geschäftsleitung
 onsreglements und nimmt alle Aufgaben wahr, die nicht dem Verwaltungsrat vorbehalten sind.
 2 Sie kann die Prokura und andere Vollmachten erteilen.
 
-Art. 10a4
+Art. 10a5
 
 Verantwortlichkeit
 
 1 Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Geschäfts-
 
 leitung der Post gelten sinngemäss die Bestimmungen des Aktienrechts über die
-Verantwortlichkeit (Artikel 752–760 des Obligationenrechts5). Artikel 16 Absatz 3
-und das Verantwortlichkeitsgesetz vom 14. März 19586 finden keine Anwendung.
+Verantwortlichkeit (Artikel 752–760 des Obligationenrechts6). Artikel 16 Absatz 3
+und das Verantwortlichkeitsgesetz vom 14. März 19587 finden keine Anwendung.
 2 Streitigkeiten aus der Verantwortlichkeit der Mitglieder des Verwaltungsrates und
 
 der Geschäftsleitung werden durch die Zivilgerichte beurteilt. Der Bund hat in einem
@@ -185,18 +195,7 @@ Rechnungslegung und Revision
 
 dabei der Grundsätze ordnungsmässiger Rechnungslegung, berücksichtigt für die
 Konzernrechnung anerkannte Standards und nimmt Abschreibungen, Wertberichtigungen und Rückstellungen nach kaufmännischen Grundsätzen vor.
-2 Für die Prüfung von Jahres- und Konzernrechnung der Post beauftragt der Bundes-
 
-rat eine besonders befähigte externe Revisionsstelle.
-Art. 11a7
-
-Tresorerieführung
-
-1 Die Post führt auf der Grundlage der Bestimmungen dieses Gesetzes und einer
-
-Vereinbarung mit der Eidgenössischen Finanzverwaltung (EFV) sowie in enger
-Zusammenarbeit mit dieser eine eigene Tresorerie.
-4
 5
 6
 7
@@ -205,8 +204,6 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3385 3387; BBl 2002 5075).
 SR 220
 SR 170.32
-Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
-(AS 2003 3385 3387; BBl 2002 5075).
 
 3
 
@@ -214,6 +211,17 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 
 Post
 
+2 Für die Prüfung von Jahres- und Konzernrechnung der Post beauftragt der Bundes-
+
+rat eine besonders befähigte externe Revisionsstelle.
+Art. 11a8
+
+Tresorerieführung
+
+1 Die Post führt auf der Grundlage der Bestimmungen dieses Gesetzes und einer
+
+Vereinbarung mit der Eidgenössischen Finanzverwaltung (EFV) sowie in enger
+Zusammenarbeit mit dieser eine eigene Tresorerie.
 2 Die Post muss der EFV alle für die Beurteilung der Tresorerieführung erforder-
 
 lichen Auskünfte erteilen. Sie hat ihr auch Einsicht in die Akten und den Zutritt zu
@@ -224,7 +232,7 @@ trägt die Post.
 4 Der Verwaltungsrat der Post legt im Jahresbericht Rechenschaft über die Tresorerie
 
 ab.
-Art. 11b8
+Art. 11b9
 
 Zahlungsbereitschaft und Geldaufnahme
 
@@ -233,7 +241,7 @@ Zahlungsbereitschaft und Geldaufnahme
 
 Post im Rahmen der Vereinbarung gemäss Artikel 11a Absatz 1 Gelder am Markt
 aufnehmen.
-Art. 11c9
+Art. 11c10
 
 Geldanlage
 
@@ -257,18 +265,10 @@ Reserven, die der Äufnung von Eigenmitteln dienen, welche nach betriebswirtscha
 Vornahme der Abschreibungen, Wertberichtigungen und Rückstellungen
 sowie nach Äufnung der Reserven liefert die Post dem Bund den verbleibenden
 Gewinn ab.
-Art. 13
-
-Steuerpflicht
-
-Die Post wird für die Gewinne aus den Wettbewerbsdiensten nach Artikel 9 des
-Postgesetzes vom 30. April 199710 besteuert. Im übrigen gilt Artikel 10 des Bundesgesetzes vom 26. März 193411 über die politischen und polizeilichen Garantien
-zugunsten der Eidgenossenschaft.
 
 8
 9
 10
-11
 
 4
 
@@ -276,14 +276,21 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3385 3387; BBl 2002 5075).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3385 3387; BBl 2002 5075).
-SR 783.0
-SR 170.21
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3385 3387; BBl 2002 5075).
 
 Postorganisationsgesetz
 
-Art. 14
+Art. 13
 
 783.1
+
+Steuerpflicht
+
+Die Post wird für die Gewinne aus den Wettbewerbsdiensten nach Artikel 9 des
+Postgesetzes vom 30. April 199711 besteuert. Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 26. März 193412 über die politischen und polizeilichen Garantien
+zugunsten der Eidgenossenschaft.
+Art. 14
 
 Versicherungspflicht
 
@@ -296,14 +303,14 @@ Art. 15
 
 das Bundespersonal. Das Personal ist bei der Pensionskasse des Bundes versichert.
 Die Post kann mit Zustimmung des Bundesrates eine eigene Pensionskasse führen
-oder sich anderen Vorsorgeeinrichtungen anschliessen.12
-2 Die Post kann in begründeten Fällen Bedienstete nach dem Obligationenrecht13
+oder sich anderen Vorsorgeeinrichtungen anschliessen.13
+2 Die Post kann in begründeten Fällen Bedienstete nach dem Obligationenrecht14
 anstellen.
 
-6. Abschnitt: Rechtsbeziehungen und Haftung14
+6. Abschnitt: Rechtsbeziehungen und Haftung15
 Art. 16
 
-...15
+...16
 
 1 Die
 
@@ -314,12 +321,9 @@ Verkehr.
 2 Soweit die Bestimmungen der Postgesetzgebung und der Gesetzgebung über den
 
 öffentlichen Verkehr nichts anderes vorsehen, richtet sich die Haftung nach dem
-Verantwortlichkeitsgesetz16.
-3 Es kann in keinem Fall ein direkter Anspruch gegen das Personal der Post erhoben
+Verantwortlichkeitsgesetz vom 14. März 195817.
 
-werden.
-Art. 1717
-
+11
 12
 13
 14
@@ -327,6 +331,9 @@ Art. 1717
 16
 17
 
+SR 783.0
+[BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
+Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
 Dritter Satz eingefügt durch Art. 31 Ziff. 3 des PKB-Gesetzes vom 23. Juni 2000, in Kraft
 seit 1. März 2001 (SR 172.222.0).
 SR 220
@@ -335,14 +342,17 @@ seit 1. Jan. 2001 (SR 272).
 Aufgehoben durch Anhang Ziff. 22 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 SR 170.32
-Aufgehoben durch Anhang Ziff. 22 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
 
 5
 
 783.1
 
 Post
+
+3 Es kann in keinem Fall ein direkter Anspruch gegen das Personal der Post erhoben
+
+werden.
+Art. 1718
 
 7. Abschnitt: Verträge mit dem Ausland
 Art. 18
@@ -358,7 +368,7 @@ Art. 19
 
 Organisation der Telekommunikationsunternehmung
 
-Falls das Telekommunikationsunternehmungsgesetz vom 30. April 199718 nicht
+Falls das Telekommunikationsunternehmungsgesetz vom 30. April 199719 nicht
 gleichzeitig mit diesem Gesetz in Kraft tritt, erlässt der Bundesrat bis zum Inkrafttreten einer gesetzlichen Regelung die nötigen Bestimmungen für die Überführung
 des Fernmeldedepartementes der PTT-Betriebe in eine selbständige Anstalt mit
 eigener Rechtspersönlichkeit. Er bestimmt die Organe und deren Befugnisse und
@@ -373,6 +383,12 @@ Dienstleistungen nach der Postgesetzgebung und der Gesetzgebung über den öffen
 2 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind folgende Vorkehren zu
 
 treffen:
+
+18
+19
+
+6
+
 a.
 
 Der Bundesrat beschliesst die Eröffnungsbilanz der Post.
@@ -387,7 +403,15 @@ c.
 
 Der Bundesrat wählt den Verwaltungsrat der Post, bezeichnet dessen Präsidenten oder dessen Präsidentin und bestimmt die Revisionsstelle.
 
+Aufgehoben durch Anhang Ziff. 22 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+SR 784.11
+
+Postorganisationsgesetz
+
 d.
+
+783.1
 
 Der Verwaltungsrat der Post ernennt die mit der Geschäftsführung und Vertretung der Post betrauten Personen, genehmigt das Budget und erlässt das
 Organisationsreglement der Post.
@@ -396,17 +420,6 @@ Organisationsreglement der Post.
 
 desrat die letzte Rechnung und den letzten Geschäftsbericht der PTT-Betriebe; der
 Verwaltungsrat der PTT-Betriebe stellt entsprechend Antrag.
-
-18
-
-6
-
-SR 784.11
-
-Postorganisationsgesetz
-
-783.1
-
 4 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
 tion kann die Zuweisungen nach Absatz 2 Buchstabe b innert 15 Jahren nach
@@ -443,7 +456,7 @@ veanteil der PTT-Betriebe und einem allfälligen Zuschuss des Bundes zusammen.
 Bestandesrechnung des Bundes aktiviert.
 Art. 24
 
-Personalvorsorgeverpflichtungen19
+Personalvorsorgeverpflichtungen20
 
 1 Der Bund kann die Deckungslücke der Pensionskasse des Bundes zu Gunsten der
 
@@ -453,13 +466,8 @@ wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrech
 
 Bund übernimmt zu Gunsten der Post die bis Ende 2001 aufgelaufene
 Deckungslücke der beruflichen Vorsorge für besondere Dienstverhältnisse der
-Post.20
+Post.21
 
-3 Erhöhen sich die Verpflichtungen der Post gegenüber ihrer Pensionskasse, wenn
-
-sie erstmals neue Rechnungslegungsstandards anwendet, so kann der Bund die
-zusätzlichen Personalvorsorgeverpflichtungen durch einen entsprechenden Dotationskapitalzuschuss rekapitalisieren. Der Bundesrat bestimmt die Art der Durchführung, den Zeitpunkt und den Umfang der erforderlichen Rekapitalisierung.21
-19
 20
 21
 
@@ -467,29 +475,35 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3385 3387; BBl 2002 5075).
 Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
 (AS 2003 3385 3387; BBl 2002 5075).
-Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
-(AS 2003 3385 3387; BBl 2002 5075).
 
 7
 
 783.1
-Art. 25
 
 Post
+
+3 Erhöhen sich die Verpflichtungen der Post gegenüber ihrer Pensionskasse, wenn
+
+sie erstmals neue Rechnungslegungsstandards anwendet, so kann der Bund die
+zusätzlichen Personalvorsorgeverpflichtungen durch einen entsprechenden Dotationskapitalzuschuss rekapitalisieren. Der Bundesrat bestimmt die Art der Durchführung, den Zeitpunkt und den Umfang der erforderlichen Rekapitalisierung.22
+Art. 25
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:22
+Datum des Inkrafttretens:23
 Ziff. 20 des Anhanges: 1. Januar 2001
 alle übrigen Bestimmungen: 1. Januar 1998
 
 22
+23
 
 8
 
+Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3385 3387; BBl 2002 5075).
 BRB vom 12. Nov. 1997 (AS 1997 2486)
 
 783.1
@@ -499,13 +513,14 @@ Postorganisationsgesetz
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das PTT-Organisationsgesetz vom 6. Oktober 196023 wird
+1. Das PTT-Organisationsgesetz vom 6. Oktober 196024 wird
 aufgehoben.
-2. Das Verwaltungsorganisationsgesetz24 wird wie folgt geändert:
+2. Das Verwaltungsorganisationsgesetz vom 19. September 197825 wird
+wie folgt geändert:
 Art. 58 Abs. 1 Bst. E
 ...
 
-3. Das Bundesgesetz vom 16. Dezember 199425 über das öffentliche
+3. Das Bundesgesetz vom 16. Dezember 199426 über das öffentliche
 Beschaffungswesen wird wie folgt geändert:
 Art. 2 Abs. 1 Bst. d
 ...
@@ -514,16 +529,15 @@ Art. 6 Abs. 1 Bst. d
 Art. 18 Abs. 2
 ...
 
-4. Das Beamtengesetz26 wird wie folgt geändert:
+4. Das Beamtengesetz vom 30. Juni 192727 wird wie folgt geändert:
 Art. 5 Abs. 3
 ...
-
-23
-
 24
 
 25
+
 26
+27
 
 [AS 1961 17, 1970 706 1619 Art. 1, 1977 2117, 1979 114 Art. 68 679, 1987 600 Art. 17
 Ziff. 4, 1992 288 Anhang Ziff. 31 581 Anhang Ziff. 3, 1993 901 Anhang Ziff. 16,
@@ -539,6 +553,9 @@ SR 172.221.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erl
 9
 
 783.1
+
+Post
+
 Art. 36 Abs. 2
 ...
 Art. 62a
@@ -548,78 +565,97 @@ Art. 62b
 Art. 65 Abs. 2
 ...
 
-5. Das Bundesrechtspflegegesetz27 wird wie folgt geändert:
+5. Das Bundesrechtspflegegesetz vom 16. Dezember 194328 wird wie
+folgt geändert:
 Art. 32 Abs. 3
 ...
 Art. 119 Abs. 1
 ...
 
-6. Das Patentgesetz vom 25. Juni 195428 wird wie folgt geändert:
+6. Das Patentgesetz vom 25. Juni 195429 wird wie folgt geändert:
 Art. 56 Abs. 2
 ...
 
-7. Die Bundesstrafrechtspflege29 wird wie folgt geändert:
-Art. 31 Abs. 1
-...
-
-27
 28
+
 29
 
 10
 
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 312.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Post
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118
+Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355
+Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863
+Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7
+3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719
+Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Postorganisationsgesetz
 
 783.1
 
-8. Das Verwaltungsstrafrechtsgesetz30 wird wie folgt geändert:
+7. Die Bundesstrafrechtspflege vom 15. Juni 193430 wird wie folgt
+geändert:
+Art. 31 Abs. 1
+...
+
+8. Das Verwaltungsstrafrechtsgesetz vom 22. März 197431 wird wie
+folgt geändert:
 Art. 48 Abs. 3
 ...
 
-9. Der Militärstrafprozess31 wird wie folgt geändert:
+9. Der Militärstrafprozess vom 23. März 197932 wird wie folgt geändert:
 Art. 51 Abs. 2
 ...
 
-10. Das Bundesstatistikgesetz vom 9. Oktober 199232 wird wie folgt
+10. Das Bundesstatistikgesetz vom 9. Oktober 199233 wird wie folgt
 geändert:
 Art. 2 Abs. 1 Bst. b und 2
 ...
 
-11. Das Finanzhaushaltgesetz33 wird wie folgt geändert:
+11. Das Finanzhaushaltgesetz vom 6. Oktober 198934 wird wie folgt
+geändert:
 Art. 1 Abs. 2
 ...
-Art. 22 Abs. 3
-Aufgehoben
-Art. 35 Abs. 2 erster Satz
-...
 
-12. Das Bundesgesetz vom 4. Oktober 197434 über Massnahmen zur
-Verbesserung des Bundeshaushaltes wird wie folgt geändert:
-Art. 2 Abs. 1
-...
 30
 31
 32
 33
 34
 
+SR 312.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 313.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 322.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 431.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 611.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 611.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2, 1998 1202 Art. 7 Ziff. 3
+2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002
+2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985 Anhang Ziff.
+II 3 2143. AS 2006 1275 Art. 64].
 
 11
 
 783.1
 
-13. Das Zollgesetz35 wird wie folgt geändert:
+Post
+
+Art. 22 Abs. 3
+Aufgehoben
+Art. 35 Abs. 2 erster Satz
+...
+
+12. Das Bundesgesetz vom 4. Oktober 197435 über Massnahmen zur
+Verbesserung des Bundeshaushaltes wird wie folgt geändert:
+Art. 2 Abs. 1
+...
+
+13. Das Zollgesetz vom 1. Oktober 192536 wird wie folgt geändert:
 Art. 29 Abs. 2 letztes Lemma
 ...
 Art. 57 Abs. 2–4
@@ -631,32 +667,33 @@ Art. 89 Abs. 1
 Art. 139 Abs. 2
 ...
 
-14. Das Bundesgesetz vom 14. Dezember 199036 über die direkte
-Bundessteuer wird wie folgt geändert:
-Art. 112 Abs. 3
-...
-
-15. Das Strassenverkehrsgesetz37 wird wie folgt geändert:
-Art. 25 Abs. 2 Bst. f
-...
-
 35
 36
-37
 
 12
 
-SR 631.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Post
+SR 611.010. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 2, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004
+4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50.
+AS 2007 1411 Art. 131 Abs. 1].
 
 Postorganisationsgesetz
 
 783.1
 
-16. Das Eisenbahngesetz vom 20. Dezember 195738 wird wie folgt
+14. Das Bundesgesetz vom 14. Dezember 199037 über die direkte
+Bundessteuer wird wie folgt geändert:
+Art. 112 Abs. 3
+...
+
+15. Das Strassenverkehrsgesetz vom 19. Dezember 195838 wird wie folgt
+geändert:
+Art. 25 Abs. 2 Bst. f
+...
+
+16. Das Eisenbahngesetz vom 20. Dezember 195739 wird wie folgt
 geändert:
 Art. 38 Abs. 1
 ...
@@ -667,25 +704,20 @@ Art. 48 Abs. 2 Bst. b
 Art. 92
 ...
 
-17. Das Bundesgesetz vom 21. Dezember 189939 über den Bau und
+17. Das Bundesgesetz vom 21. Dezember 189940 über den Bau und
 Betrieb der schweizerischen Nebenbahnen wird wie folgt geändert:
 Art. 4 Abs. 4
 ...
 
-18. Das Luftfahrtgesetz vom 21. Dezember 194840 wird wie folgt
-geändert:
-Art. 100bis Abs. 2
-...
-Art. 104
-...
-
+37
 38
 39
 40
 
+SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [BS 7 117]
-SR 748.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 13
 
@@ -693,17 +725,24 @@ SR 748.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Post
 
-19. Das Betäubungsmittelgesetz vom 3. Oktober 195141 wird wie folgt
+18. Das Luftfahrtgesetz vom 21. Dezember 194841 wird wie folgt
+geändert:
+Art. 100bis Abs. 2
+...
+Art. 104
+...
+
+19. Das Betäubungsmittelgesetz vom 3. Oktober 195142 wird wie folgt
 geändert:
 Art. 29 Abs. 1
 ...
 
-20. Das Arbeitszeitgesetz vom 8. Oktober 197142 wird wie folgt
+20. Das Arbeitszeitgesetz vom 8. Oktober 197143 wird wie folgt
 geändert:
 Art. 1 Abs. 1 Bst. a
 ...
 
-21. Das Nationalbankgesetz vom 23. Dezember 195343 wird wie folgt
+21. Das Nationalbankgesetz vom 23. Dezember 195344 wird wie folgt
 geändert:
 Art. 53 Abs. 4
 ...
@@ -711,9 +750,12 @@ Art. 53 Abs. 4
 41
 42
 43
+44
 
 14
 
+SR 748.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 812.121. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 822.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 951.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
+Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]
