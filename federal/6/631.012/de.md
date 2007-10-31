@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20071001-de-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20071101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2007)
+vom 4. April 2007 (Stand am 1. November 2007)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -734,8 +734,8 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I
 der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom
 29. Juni 2007 (AS 2007 3413), Ziff. I der V der Oberzolldirektion vom 30. Juni 2007
 (AS 2007 3415), vom 24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311),
-Ziff. 1 der V des EFD vom 27 Sept. 2007 (AS 2007 4643) und der Oberzolldirektion vom
-28. Sept. 2007 (AS 2007 4645).
+Ziff. 1 der V des EFD vom 27 Sept. 2007 (AS 2007 4643), der V der Oberzolldirektion
+vom 28. Sept. 2007 (AS 2007 4645) und vom 31. Okt. 2007 (AS 2007 5257).
 SR 632.10 Anhang
 
 631.012
@@ -1104,7 +1104,7 @@ Futtermittelanfall
 frei
 ––.60
 4.50
-0.50
+frei
 6. ––
 frei
 frei
@@ -1437,7 +1437,7 @@ Warenbezeichnung
 
 Zollordnung im Allgemeinen
 
-3.—
+1.—
 10.—
 3.––
 10.—
