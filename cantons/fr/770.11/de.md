@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28685/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/28686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -75,11 +75,8 @@ f) Umnutzung: Ein Bauteil gilt als «von der Umnutzung betroffen», wenn
 daran durch die Umnutzung die Temperaturdifferenz aufgrund der
 Standardnutzung verändert wird.
 Art. 4
-
 Stand der Technik (Art. 11 Energiegesetz)
-
 1 Die in diesem Reglement vorgeschriebenen Massnahmen sind nach dem
-
 Stand der Technik zu planen und auszuführen.
 2 Ohne ausdrückliche anders lautende Vorschrift gelten als Stand der
 Technik die Anforderungen und Rechenmethoden der geltenden Normen
@@ -158,11 +155,8 @@ geforderten Grenzwert nicht überschreiten.
 vom Umbau oder von der Umnutzung betroffenen Bauteile. Für neue
 Bauteile gelten die Einzelanforderungen für Neubauten.
 Art. 9
-
 Befreiung und Erleichterungen
-
 1 Die Anforderungen an die Wärmedämmung der Gebäudehülle müssen
-
 nicht erfüllen:
 a) Bauten, die auf weniger als 10 Grad Celsius aktiv beheizt werden;
 b) Bauten, deren Baubewilligung auf maximal drei Jahre befristet ist
@@ -182,8 +176,11 @@ Anbauten usw.) müssen so gebaut und ausgerüstet werden, dass höchstens
 80 % des zulässigen Wärmebedarfs für Heizung und Warmwasser mit
 nicht erneuerbaren Energien gedeckt werden.
 Art. 9b
+
 Berechnungsmethode
+
 1 Der zulässige Wärmebedarf für Neubauten wird aus den Grenzwerten
+
 gemäss Standardnutzung nach SIA Norm 380/1 für den Heizwärmebedarf
 und für den Wärmebedarf für Warmwasser berechnet.
 4
@@ -291,8 +288,11 @@ berücksichtigen.
 1
 
 Art. 11
+
 Wassererwärmer und Wärmespeicher
+
 1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
+
 Bundesrecht keine energetischen Anforderungen bestehen, müssen
 6
 
@@ -307,7 +307,7 @@ Celsius auszulegen. Ausgenommen sind Wassererwärmer, deren
 Temperatur aus betrieblichen oder hygienischen Gründen höher sein muss.
 Art. 12
 Wärmeverteilung und -abgabe
-Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
+1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
 dürfen höchstens 50 Grad Celsius betragen, wenn die Aussentemperatur
 die Auslegetemperatur erreicht. Ausgenommen sind Hallenheizungen
 mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und
@@ -323,8 +323,6 @@ ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig
 zu regeln. Ausgenommen sind Räume, die überwiegend mittels
 Fussbodenheizung mit einer Vorlauftemperatur von höchstens 30 Grad
 Celsius beheizt werden.
-1 Die
-
 Art. 13
 
 Wärmedämmung von Installationen zur Wärmeverteilung und
@@ -384,6 +382,7 @@ d) Zivilschutzbauten;
 e) unabhängige Produzenten, die Elektrizität für den Eigenbedarf mit
 erneuerbaren Energien produzieren;
 f) geschützte Bauten.
+
 Art. 15
 Lüftungstechnische Anlagen (Art. 16 Energiegesetz)
 1 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer
@@ -537,8 +536,11 @@ vorhanden ist.
 6. KAPITEL
 Vorbildfunktion öffentlicher Körperschaften
 Art. 22
+
 Grundsätze
+
 1 Staats- und gemeindeeigene Gebäude sind optimal mit Heizungen und
+
 Warmwasseraufbereitungsanlagen auszustatten, die erneuerbare Energien
 oder Abwärme nutzen, sofern dies technisch und betrieblich machbar und
 wirtschaftlich tragbar ist.
@@ -554,7 +556,6 @@ Energiereglement
 Die wirtschaftlichen Aspekte werden gemäss den Empfehlungen des
 Bundesamts für Energie auf der Grundlage von Rentabilitätsberechnungen
 unter Berücksichtigung der externen Kosten geprüft.
-
 Art. 23
 
 Anwendung des Minergie-Standards (Art. 5 Abs. 3
@@ -623,24 +624,17 @@ Subventionsberechtigte Objekte
 
 durch die Bestimmungen des Kapitels 2a vorgeschrieben sind, geben
 Anspruch auf Finanzhilfen des Kantons:
-a) neue
-automatische
-Holzheizungen
-zur
-Deckung
-des
-Wärmegrundbedarfs eines neuen Gebäudes sowie zur Sanierung einer
-hauptsächlich mit fossilen Energieträgern betriebenen Heizung;
+a) automatische Holzheizungen mit einer Nennleistung über 70 kW, die
+entweder neu oder zur Sanierung einer hauptsächlich mit fossilen
+Energieträgern betriebenen Heizung eingebaut werden;
 b) neue thermische Solaranlagen zur Erzeugung von Heizwärme und zur
 Warmwasseraufbereitung;
-c) neue photovoltaische Solaranlagen, unabhängig davon, ob sie an das
-Elektrizitätsnetz angeschlossen sind oder nicht;
-d) private Neu- oder Umbauten, die die Kriterien des Minergie-Standards
-erfüllen.
+c) …
+d) private Bauten, die die Kriterien des Minergie-P-Standards erfüllen;
 2 Die Gemeinden haben nur Anspruch auf Finanzhilfen für Holzheizungen
-sowie für thermische und photovoltaische Solaranlagen für Gebäude, die
-nicht vom Staat subventioniert werden und die die Kriterien des
-Minergielabels erfüllen.
+mit einer Nennleistung über 70 kW, für Gebäude, die nicht vom Staat
+subventioniert werden und die die Kriterien des Minergie-P-Labels
+erfüllen, und für thermische Solaranlagen.
 3 Kein Anspruch auf Finanzhilfe besteht, falls das subventionsberechtigte
 Objekt bereits durch ein anderes Förderprogramm unterstützt wird, das
 gemäss Bundesgesetzgebung eine Reduktion des Globalbeitrags des
@@ -676,9 +670,9 @@ einen Sauerstoffgehalt im
 Abgas von
 Stickstoffoxide (NOx),
 ausgedrückt in
-Stickstoffdioxid (NO2)
 200 mg/m3
 150 mg/m3
+Stickstoffdioxid (NO2)
 c) die Anlage mit Holzbrennstoffen gemäss LRV beschickt wird, die vor
 allem aus der Region selber stammen;
 d) die gesamte installierte Heizleistung der Holzschnitzelheizung über
@@ -705,76 +699,69 @@ EN 12975-1 / -2 bestanden hat.
 
 Energiereglement
 
+Art. 30
+…
+
 770.11
 
-Art. 30
 c) Photovoltaische Solaranlagen
-Beiträge an photovoltaische Solaranlagen können gewährt werden, wenn:
-a) die Spitzenleistung der autonomen oder netzgekoppelten Anlage
-mindestens 1 kWp beträgt;
-b) die Anlage in einer schon bebauten Fläche installiert wird.
+
 Art. 31
-d) Minergie-Gebäude
-1 Beiträge an Minergie-Gebäude können gewährt werden, wenn diese die
+d) Minergie-P-Gebäude
+1 Beiträge an Minergie-P-Gebäude können gewährt werden, wenn diese die
 Kriterien zur Verleihung des Labels gemäss Reglement zur Nutzung der
 Qualitätsmarke des Vereins Minergie erfüllen.
 2 Gleichzeitig gebaute oder renovierte Doppeleinfamilienhäuser oder
-Reihenhäuser gelten als ein einziges beitragsberechtigtes Minergie-Haus.
+Reihenhäuser gelten als ein einziges beitragsberechtigtes Minergie-P-Haus.
 Art. 32
 
 Berechnungsgrundsätze
 a) Holzheizungen
-Die Finanzhilfen für Holzheizungen werden nach folgenden Grundsätzen
-festgelegt:
-a) für eine Nennleistung bis 20 kW wird ein Pauschalbetrag von
-2000 Franken gewährt;
-b) für eine Nennleistung zwischen 20 und 70 kW werden 100 Franken pro
-kW installierte Heizleistung gewährt;
-c) für eine Nennleistung über 70 kW werden die Förderbeiträge anhand
-der während einer Heizsaison produzierten Nutzenergie berechnet und
-betragen 70 Franken pro Megawattstunde (MWh), höchstens aber
-270 000 Franken.
+Für eine Holzheizung mit einer Nennleistung über 70 kW werden die
+Finanzhilfen aufgrund der während einer Heizsaison produzierten
+Nutzenergie berechnet; sie betragen 70 Franken pro Megawattstunde
+(MWh), höchstens aber 100 000 Franken.
 Art. 33
 b) Thermische Solaranlagen
 Finanzhilfen für thermische Solaranlagen werden nach folgenden
 Grundsätzen festgelegt:
-a) 1000 Franken pro Anlage; dazu kommen 180 Franken pro m2
-Kollektorfläche, wobei der Gesamtbetrag mit einem dem Kollektortyp
-entsprechenden Faktor multipliziert wird:
-• 1,3 für Vakuumröhrenkollektoren
-• 1,0 für selektive verglaste Kollektoren
-• 0,8 für nicht selektive verglaste Kollektoren
-• 0,55 für selektive unverglaste Kollektoren;
-b) die kantonale Finanzhilfe beträgt höchstens 18 000 Franken;
+a) Röhrenkollektoren (S1): 600 Franken pro Anlage, dazu kommen 150
+Franken pro Quadratmeter Kollektorfläche;
+b) Flachkollektoren verglast (S2): 500 Franken pro Anlage, dazu kommen
+100 Franken pro Quadratmeter Kollektorfläche;
+c) Flachkollektoren unverglast, selektiv (S3): 400 Franken pro Anlage,
+dazu kommen 60 Franken pro Quadratmeter Kollektorfläche;
+d) die kantonale Finanzhilfe beträgt höchstens 10 000 Franken.
+Art. 34
+…
+
+c) Photovoltaische Solaranlagen
+
+Art. 35
+d) Minergie-P-Gebäude
+Für Gebäude, die den Minergie-P-Standard erfüllen, werden die
+Finanzhilfen nach folgenden Grundsätzen festgelegt:
+a) Für Gebäude mit einer Energiebezugsfläche bis zu 250 m2 wird ein
+Pauschalbetrag von 10 000 Franken gewährt.
+
 15
 
 Energiereglement
 
 770.11
 
-c) …
-Art. 34
-c) Photovoltaische Solaranlagen
-Finanzhilfen für photovoltaische Solaranlagen werden nach folgenden
-Grundsätzen festgelegt:
-a) 3000 Franken pro kWp installierte Leistung;
-b) die kantonale Finanzhilfe beträgt höchstens 27 000 Franken.
-Art. 35
-d) Minergie-Gebäude
-Für Gebäude, die den Minergie-Standard erfüllen, werden die
-Finanzbeiträge nach folgenden Regeln geleistet:
-a) Neubau: ein Pauschalbetrag von 6000 Franken bis zu 250 m2; ab
-250 m2 beträgt der Beitrag 20 Franken pro zusätzlichen Quadratmeter
-Energiebezugsfläche, höchstens aber 20 000 Franken;
-b) Sanierung: ein Pauschalbetrag von 7000 Franken bis zu 250 m2; ab
-250 m2 beträgt der Beitrag 30 Franken pro zusätzlichen Quadratmeter
-Energiebezugsfläche, höchstens aber 20 000 Franken.
-Art. 35a Besondere Vorhaben
+b) Für jeden zusätzlichen Quadratmeter Energiebezugsfläche wird ein
+Beitrag von 20 Franken ausgerichtet, insgesamt jedoch höchstens
+20 000 Franken.
+Art. 35a
+
+Besondere Vorhaben
+
 1 Bei Vorhaben, die für die Umsetzung der energiepolitischen Ziele des
+
 Kantons von besonderem Interesse sind, kann der Höchstbetrag der
-Finanzhilfe angehoben werden auf maximal:
-– 300 000 Franken für Holzheizungen;
-– 100 000 Franken für photovoltaische Solaranlagen.
+Finanzhilfe für Holzheizungen auf höchstens 300 000 Franken angehoben
+werden.
 2 Die Volkswirtschaftsdirektion ist befugt, über die Gewährung von
 Finanzhilfen bis zu 100 000 Franken für Holzheizungen und bis zu
 50 000 Franken für photovoltaische Solaranlagen zu entscheiden.
@@ -785,6 +772,26 @@ Art. 36
 Gesuche
 Die vom Amt herausgegebenen offiziellen kantonalen Formulare sind in
 zwei Exemplaren beim Amt einzureichen.
+Art. 37
+Entscheid
+Über die Zusicherung von Finanzhilfen entscheidet das Amt unter
+Berücksichtigung der im Staatshaushalt zur Verfügung stehenden Mittel.
+Art. 38
+Auszahlung der Beiträge
+Finanzhilfen werden erst ausbezahlt, wenn das Amt die detaillierte
+Abrechnung erhalten und kontrolliert hat; bei Holzheizungen muss
+zusätzlich die Bestätigung des Amtes für Umwelt über die Einhaltung der
+Luftreinhalteverordnung mitgeliefert werden.
+2…
+3 Die Zahlungen werden im Rahmen der dem Staatshaushalt zur Verfügung
+stehenden Mittel ausgeführt.
+1
+
+Art. 39
+Pflichten der Beitragsempfänger
+Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
+Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese
+Anlagen vorzulegen.
 
 16
 
@@ -792,27 +799,6 @@ Energiereglement
 
 770.11
 
-Art. 37
-Entscheid
-Über die Zusicherung von Finanzhilfen entscheidet das Amt unter
-Berücksichtigung der im Staatshaushalt zur Verfügung stehenden Mittel.
-Art. 38
-Auszahlung der Beiträge
-1 Finanzhilfen werden erst ausbezahlt, wenn das Amt die detaillierte
-Abrechnung erhalten und kontrolliert hat; bei Holzheizungen muss
-zusätzlich die Bestätigung des Amtes für Umwelt über die Einhaltung der
-Luftreinhalteverordnung mitgeliefert werden.
-2 Bei Holzheizungen, deren gesamte installierte Leistung 100 kW
-übersteigt, wird ein Drittel der Finanzhilfe erst aufgrund einer Kontrolle
-des nachgewiesenen Verbrauchs während einer ganzen Heizperiode
-ausbezahlt.
-3 Die Zahlungen werden im Rahmen der dem Staatshaushalt zur Verfügung
-stehenden Mittel ausgeführt.
-Art. 39
-Pflichten der Beitragsempfänger
-Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
-Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese
-Anlagen vorzulegen.
 8. KAPITEL
 Vollzugsbestimmungen
 Art. 40
@@ -827,13 +813,6 @@ Vorliegen von Mängeln eine Gebühr zwischen 80 und 500 Franken.
 2 Das Amt legt die Gebühren aufgrund des Umfangs und des
 Schwierigkeitsgrads der Dossiers sowie der zur Prüfung der Dossiers
 benötigten Zeit fest.
-
-17
-
-770.11
-
-Energiereglement
-
 9. KAPITEL
 Schlussbestimmungen
 Art. 42
@@ -858,6 +837,13 @@ Art. 43
 Änderung
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
 ...
+
+17
+
+770.11
+
+Energiereglement
+
 Art. 44
 Inkrafttreten und Veröffentlichung
 1 Dieses Reglement wird rückwirkend auf den 1. März 2001 in Kraft
@@ -875,12 +861,6 @@ Speicherinhalt in Litern
 Dämmstärke
 
 Dämmstärke
-
-18
-
-770.11
-
-Energiereglement
 
 bei λ > 0,03 W/mK bis λ ≤
 0,05 W/mK
@@ -911,6 +891,26 @@ Anhang 2
 (Art. 12 Abs. 2)
 Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei
 Warmwasserleitungen
+Rohrnennweite
+[DN]
+
+[Zoll]
+
+Dämmstärke
+
+Dämmstärke
+
+bei λ > 0,03 W/mK bis λ ≤
+0,05 W/mK
+
+bei λ ≤ 0,03 W/mK
+
+18
+
+770.11
+
+Energiereglement
+
 Rohrnennweite
 
 Dämmstärke
@@ -980,13 +980,6 @@ Anhang 3
 (Art. 12 Abs. 5)
 Minimale Wärmedurchgangskoeffizienten für erdverlegte Leitungen
 in W/mK
-
-19
-
-770.11
-
-Energiereglement
-
 DN
 
 20
@@ -1047,4 +1040,4 @@ sowie Doppelrohre [W/mK]
 
 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
-20
+19

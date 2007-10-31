@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28685/fr"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/28686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -44,9 +44,9 @@ d’une subvention dans le cadre de la promotion de l’utilisation des
 énergies renouvelables et de l’utilisation rationnelle de l’énergie.
 1
 
-770.11
-
 Energie – R
+
+770.11
 
 2 En principe, la réalisation de constructions annexes et les transformations
 
@@ -57,11 +57,8 @@ Autorité d’exécution
 Le Service des transports et de l’énergie (ci-après : le Service) est chargé
 de l’application du présent règlement.
 Art. 3
-
 Définitions
-
 1 Les définitions formulées dans la recommandation en vigueur SIA 380/1
-
 sont applicables, pour autant qu’elles apparaissent de manière analogue
 dans le présent règlement.
 2 Au sens du présent règlement, on entend par :
@@ -86,11 +83,8 @@ f) Changement d’affectation : un élément de construction est dit « touché
 par le changement d’affectation » si ce dernier entraîne une différence
 de température en admettant des conditions normales d’utilisation.
 Art. 4
-
 Etat de la technique (art. 11 loi sur l’énergie)
-
 1 Les mesures prescrites par le présent règlement doivent être conçues et
-
 exécutées conformément à l’état de la technique.
 
 2
@@ -144,9 +138,9 @@ b) vers l’extérieur :
 
 3
 
-Energie – R
-
 770.11
+
+Energie – R
 
 c) vers le terrain ou les locaux non chauffés :
 10 degrés Celsius
@@ -158,8 +152,11 @@ inférieur ou égal à 0,15 W/m2K.
 Celsius sont dispensées du respect d’exigences en matière d’isolation
 thermique.
 Art. 8
+
 Transformations et changements d’affectation
+
 1 Lors de transformations ou de changements d’affectation, le calcul des
+
 besoins de chauffage porte au moins sur tous les locaux comprenant des
 éléments de construction touchés par les transformations ou les
 changements d’affectation. Les locaux qui ne sont pas concernés par les
@@ -287,9 +284,9 @@ bâtiments existants si la nouvelle construction compte moins de 50 m2 de
 surface de référence énergétique ou si elle représente moins de 20 % de la
 6
 
-Energie – R
-
 770.11
+
+Energie – R
 
 surface de référence énergétique du bâtiment existant, sans pour autant
 dépasser 1000 m2.
@@ -308,8 +305,11 @@ d’exploitation et de consommation enregistrées préalablement.
 1 La
 
 Art. 11
+
 Chauffe-eau et accumulateurs de chaleur
+
 1 L’isolation thermique des chauffe-eau ainsi que celle des accumulateurs
+
 d’eau chaude sanitaire et de chaleur pour lesquelles aucune exigence légale
 n’est fixée par le droit fédéral doivent respecter les épaisseurs indiquées
 dans l’annexe 1.
@@ -405,9 +405,9 @@ représente plus de 2500 m3/h et que le temps d’exploitation dépasse
 3 La vitesse de l’air, rapportée à la section nette, doit être inférieure à 2 m/s
 dans les appareils et ne pas dépasser la vitesse suivante dans les gaines de
 distribution :
+3 m/s
 jusqu’à
 1 000 m3/h :
-3 m/s
 jusqu’à
 2 000 m3/h :
 4 m/s
@@ -467,7 +467,7 @@ CHAPITRE 4
 Décompte individuel des frais de chauffage et d’eau chaude
 Art. 17
 Obligation d’équiper
-bâtiments neufs et groupes de bâtiments neufs alimentés par une
+1 Les bâtiments neufs et groupes de bâtiments neufs alimentés par une
 production de chaleur centralisée, comprenant au moins cinq unités
 d’occupation, doivent être équipés des appareils requis pour
 l’établissement du décompte individuel des frais de chauffage et d’eau
@@ -475,7 +475,6 @@ chaude.
 2 Dans le cas de surfaces chauffantes, l’élément de construction séparant le
 système d’émission de chaleur de l’unité d’occupation adjacente doit
 présenter un coefficient de transmission de chaleur inférieur à 0,8 W/m2K.
-1 Les
 
 10
 
@@ -552,7 +551,7 @@ rentabilité prenant en compte les coûts externes, selon les
 recommandations de l’Office fédéral de l’énergie.
 Art. 23
 Application du label Minergie (art. 5 al. 3 loi sur l’énergie)
-1 Les bâtiments publics neufs ou entièrement rénovés, construits ou
+Les bâtiments publics neufs ou entièrement rénovés, construits ou
 subventionnés par l’Etat, doivent répondre aux critères correspondant à
 l’octroi du label Minergie, conformément au règlement d’utilisation de la
 marque de qualité définie par l’Association Minergie.
@@ -564,6 +563,8 @@ b) des bâtiments dont l’affectation ne justifie pas l’application d’un la
 énergétique, par exemple un entrepôt de véhicules ;
 c) des bâtiments rénovés pour lesquels la pose d’une aération contrôlée
 engendre des problèmes insurmontables ;
+1
+
 12
 
 Energie – R
@@ -591,7 +592,7 @@ d’électricité pour l’éclairage, la ventilation et la réfrigération doiv
 respecter les exigences requises par les recommandations SIA en vigueur.
 Art. 26
 Annonce du projet
-Tout projet de construction, de rénovation, de transformation de
+1 Tout projet de construction, de rénovation, de transformation de
 bâtiments ou de renouvellement d’équipements techniques de bâtiments,
 susceptible d’avoir une influence sensible sur la consommation d’énergie,
 doit être annoncé au Service avant le début de la procédure relative à la
@@ -599,8 +600,6 @@ demande de permis de construire.
 2 Les documents permettant de vérifier l’application des principes énoncés
 dans le présent chapitre doivent être annexés au dossier de demande de
 permis de construire.
-1
-
 CHAPITRE 7
 Aides financières destinées à promouvoir une utilisation rationnelle de
 l’énergie et le recours aux énergies renouvelables
@@ -616,20 +615,18 @@ d’une aide financière de l’Etat :
 
 Energie – R
 
-a) les nouvelles installations de chauffage automatique au bois assurant la
-base des besoins en chaleur d’une nouvelle construction, de même que
-celles qui sont réalisées lors d’un assainissement d’une installation de
-chauffage utilisant principalement des énergies fossiles ;
+a) les installations de chauffage automatique au bois d’une puissance
+nominale supérieure à 70 kW, nouvelles ou réalisées lors d’un
+assainissement d’une installation de chauffage utilisant principalement
+des énergies fossiles ;
 b) les nouvelles installations solaires thermiques destinées à la production
 de chauffage et d’eau chaude sanitaire ;
-c) les nouvelles installations solaires photovoltaïques, raccordées ou non
-au réseau électrique ;
-d) les bâtiments privés, neufs ou à transformer, remplissant les critères du
-standard Minergie.
+c) …
+d) les bâtiments privés remplissant les critères du standard Minergie-P.
 2 Les communes n’ont droit qu’aux aides financières pour les bâtiments
-non subventionnés par l’Etat et répondant aux critères du label Minergie,
-les installations de chauffage au bois, les installations solaires thermiques
-et les installations solaires photovoltaïques.
+non subventionnés par l’Etat et répondant aux critères du label Minergie-P,
+les installations de chauffage au bois d’une puissance nominale supérieure
+à 70 kW et les installations solaires thermiques.
 3 Aucune aide financière n’est octroyée lorsque l’objet subventionnable est
 déjà au bénéfice d’un autre programme d’encouragement ayant pour effet
 une réduction de la contribution globale fédérale allouée au canton selon la
@@ -648,33 +645,28 @@ l’air (ci-après : OPair) en vigueur au moment du dépôt de la requête ;
 b) respecter, si elle est située dans une agglomération pour laquelle un
 plan des mesures conforme à l’OPair est arrêté, les valeurs limites
 d’émissions suivantes :
-
-Grandeur de référence : les valeurs
-limites se rapportent à une teneur en
-oxygène des effluents gazeux de
-Oxydes d’azote (NOx), exprimés en
-dioxyde d’azote (NO2)
-
 plus de 350 kW
 jusqu’à 1 MW
 
 plus de 1 MW
 
+Grandeur de référence : les valeurs
+limites se rapportent à une teneur en
+oxygène des effluents gazeux de
 13 % vol
-
 11 % vol
-
-200 mg/m3
-
+Oxydes d’azote (NOx), exprimés en
 150 mg/m3
+dioxyde d’azote (NO2)
+200 mg/m3
+c) être alimentée par du bois de chauffage, au sens de l’OPair, provenant
+principalement de la région même ;
 14
-
-Energie – R
 
 770.11
 
-c) être alimentée par du bois de chauffage, au sens de l’OPair, provenant
-principalement de la région même ;
+Energie – R
+
 d) correspondre, s’agissant d’une centrale de chauffage à copeaux de bois
 dont la puissance totale installée est supérieure à 70 kW, aux critères
 suivants :
@@ -696,86 +688,65 @@ air ainsi que ceux qui sont destinés au séchage du foin et aux piscines
 b) avoir passé avec succès les essais de performance et de qualité de la
 norme EN 12975-1 / -2.
 Art. 30
+…
+
 c) Installation solaire photovoltaïque
-Pour être subventionnable, l’installation solaire photovoltaïque doit :
-a) être une installation en îlot ou raccordée, dont la puissance de crête est
-supérieure ou égale à 1kWp ;
-b) être construite sur une surface bâtie.
+
 Art. 31
-d) Bâtiment Minergie
-1 Pour être subventionnable, le bâtiment Minergie doit répondre aux
+d) Bâtiment Minergie-P
+Pour être subventionnable, le bâtiment Minergie-P doit répondre aux
 critères correspondant à l’octroi du label, conformément au règlement
 d’utilisation de la marque de qualité définie par l’Association Minergie.
 2 Un ensemble de constructions jumelées ou mitoyennes, bâti ou rénové
-dans un même temps, est considéré comme un seul bâtiment Minergie
+dans un même temps, est considéré comme un seul bâtiment Minergie-P
 donnant droit à la subvention.
-
-15
-
-Energie – R
-
-770.11
+1
 
 Art. 32
 
 Principes de calcul
 a) Installation de chauffage au bois
-Pour une installation de chauffage au bois, l’aide financière est fixée selon
-les principes suivants :
-a) pour une puissance nominale jusqu’à 20 kW, montant forfaitaire de
-2000 francs ;
-b) pour une puissance nominale dès 20 kW et jusqu’à 70 kW, 100 francs
-par kW installé ;
-c) pour une puissance nominale supérieure à 70 kW, l’aide financière se
-calcule en fonction de la quantité d’énergie utile produite par
-l’installation pendant une saison de chauffage, soit 70 francs par
-mégawattheure (MWh), mais 270 000 francs au plus.
-Art. 33
-b) Installation solaire thermique
-Pour une installation solaire thermique, l’aide financière est fixée selon les
-principes suivants :
-a) 1000 francs par installation, augmentés de 180 francs par mètre carré
-de surface de capteur posée, le montant ainsi obtenu étant multiplié par
-le facteur correspondant au type de capteur, soit :
-• 1,3 pour les capteurs-tubes évacués
-• 1,0 pour les capteurs sélectifs vitrés
-• 0,8 pour les capteurs non sélectifs vitrés
-• 0,55 pour les capteurs sélectifs non vitrés ;
-b) le montant de l’aide financière cantonale est de 18 000 francs au plus ;
-c) …
-Art. 34
-c) Installation solaire photovoltaïque
-Pour une installation solaire photovoltaïque, l’aide financière est fixée
-selon les principes suivants :
-a) 3000 francs par kWp installé ;
-b) le montant de l’aide financière cantonale est de 27 000 francs au plus.
-Art. 35
-d) Bâtiment Minergie
-Pour un bâtiment répondant au standard Minergie, l’aide financière est
-fixée selon les principes suivants :
+Pour une installation de chauffage au bois d’une puissance nominale
+supérieure à 70 kW, l’aide financière se calcule en fonction de la quantité
+d’énergie utile produite par l’installation pendant une saison de chauffage,
+soit 70 francs par mégawattheure (MWh), mais 100 000 francs au plus.
 
-16
+15
 
 770.11
 
 Energie – R
 
-a) pour une construction neuve jusqu’à 250 m2, montant forfaitaire de
-6000 francs. Dès 250 m2, augmentation de 20 francs par mètre carré de
-surface de référence énergétique, mais 20 000 francs au plus ;
-b) pour une rénovation jusqu’à 250 m2, montant forfaitaire de 7000
-francs. Dès 250 m2, augmentation de 30 francs par mètre carré de
-surface de référence énergétique, mais 20 000 francs au plus.
-Art. 35a
+Art. 33
+b) Installation solaire thermique
+Pour une installation solaire thermique, l’aide financière est fixée selon les
+principes suivants :
+a) s’agissant de capteurs tubulaires (S1) : 600 francs par installation,
+augmentés de 150 francs par mètre carré de surface de capteur posée ;
+b) s’agissant de capteurs plats vitrés (S2) : 500 francs par installation,
+augmentés de 100 francs par mètre carré de surface de capteur posée ;
+c) s’agissant de capteurs plats non vitrés, sélectifs (S3) : 400 francs par
+installation, augmentés de 60 francs par mètre carré de surface de
+capteur posée ;
+d) le montant de l’aide financière cantonale est de 10 000 francs au plus.
+Art. 34
+…
 
-Projets particuliers
+c) Installation solaire photovoltaïque
 
+Art. 35
+d) Bâtiment Minergie-P
+Pour un bâtiment répondant au standard Minergie-P, l’aide financière est
+fixée selon les principes suivants :
+a) pour une construction jusqu’à 250 m2, montant forfaitaire de 10 000
+francs ;
+b) dès 250 m2, augmentation de 20 francs par mètre carré de surface de
+référence énergétique, mais 20 000 francs au plus.
+Art. 35a Projets particuliers
 1 Pour des projets présentant un intérêt particulier en vue de la réalisation
-
 des objectifs de la politique énergétique du canton, le plafond de l’aide
-financière peut être relevé au maximum à :
-– 300 000 francs pour les installations de chauffage au bois ;
-– 100 000 francs pour les installations solaires photovoltaïques.
+financière peut être relevé au maximum à 300 000 francs pour les
+installations de chauffage au bois.
 2 La Direction de l'économie et de l'emploi est compétente pour décider de
 l'octroi d'une aide financière jusqu'à concurrence de 100 000 francs pour
 les installations de chauffage au bois et de 50 000 francs pour les
@@ -783,6 +754,13 @@ installations solaires photovoltaïques.
 3 Dans les limites fixées à l'alinéa 1, le Conseil d'Etat est compétent pour
 décider de l'octroi des aides financières d'un montant supérieur.
 4 Il est tenu compte des disponibilités budgétaires de l'Etat.
+
+16
+
+Energie – R
+
+770.11
+
 Art. 36
 Requêtes
 Les formules officielles cantonales, établies par le Service, doivent lui être
@@ -792,29 +770,14 @@ Décision
 La promesse de l’octroi d’une aide financière fait l’objet d’une décision du
 Service et tient compte des disponibilités budgétaires de l’Etat.
 Art. 38
-
 Versement des aides financières
-
 1 Les aides financières ne sont versées qu’après réception et contrôle, par le
-
 Service, du décompte détaillé et, pour les installations de chauffage au
 bois, de l’attestation de conformité à l’OPair, établie par le Service de
 l’environnement.
-2 Pour les installations de chauffage au bois dont la puissance totale
-installée est supérieure à 100 kW, un tiers de l’aide financière est versé
-seulement après une période complète de chauffe, sur la base du contrôle
-de la consommation effective.
-
-17
-
-770.11
-
-Energie – R
-
+2…
 3 Les versements se font dans les limites des disponibilités budgétaires de
-
 l’Etat.
-
 Art. 39
 Obligations des bénéficiaires
 A la demande du Service, et pendant les cinq années qui suivent la date de
@@ -829,15 +792,19 @@ fournissent les renseignements et les documents nécessaires au Service, ou
 à son représentant, et garantissent l’accès à leurs installations pendant les
 heures de travail normales.
 Art. 41
-
 Emolument (art. 28 al. 2 loi sur l’énergie)
-
 1 Dans le cadre du contrôle d’application du présent règlement, et pour
-
 autant qu’un défaut ait été constaté, le Service perçoit un émolument dont
 le montant est compris entre 80 et 500 francs.
 2 Le Service fixe l’émolument en fonction de l’importance et des
 difficultés du dossier ainsi que du temps nécessaire à son examen.
+
+17
+
+770.11
+
+Energie – R
+
 CHAPITRE 9
 Dispositions finales
 Art. 42
@@ -850,13 +817,6 @@ b) l’arrêté du 10 septembre 1985 relatif à des mesures d’économie
 d’énergie (RSF 770.31) ;
 c) l’arrêté du 27 mai 1997 relatif au subventionnement des installations de
 chauffage au bois (RSF 770.43) ;
-
-18
-
-770.11
-
-Energie – R
-
 d) l’arrêté du 3 juin 1998 relatif au subventionnement des installations
 solaires thermiques (RSF 770.44).
 Art. 43
@@ -866,15 +826,26 @@ l’aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit :
 ...
 Art. 44
+
 Entrée en vigueur et publication
+
 1 Le présent règlement entre en vigueur avec effet rétroactif au 1er mars
+
 2001.
+
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
 Annexe 1
 (art. 11 al. 1)
 Epaisseur de l’isolation thermique des chauffe-eau, des accumulateurs
 d’eau chaude sanitaire et de chaleurs
+
+18
+
+770.11
+
+Energie – R
+
 Capacité en litres
 
 Epaisseur de l’isolation
@@ -905,12 +876,6 @@ supérieur à 2000 litres
 160 mm
 
 120 mm
-
-19
-
-770.11
-
-Energie – R
 
 Annexe 2
 (art. 12 al. 2)
@@ -979,6 +944,12 @@ si λ ≤ 0,03 W/mK
 
 80 mm
 
+19
+
+770.11
+
+Energie – R
+
 Annexe 3
 (art. 12 al. 5)
 Coefficient de transmission de chaleur pour les conduites enterrées en
@@ -1043,9 +1014,3 @@ souples et tubes
 jumelés [W/mK] 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
 20
-
-Energie – R
-
-770.11
-
-21
