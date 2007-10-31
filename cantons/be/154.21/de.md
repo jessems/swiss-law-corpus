@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/124473/de"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/124481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -4457,8 +4457,8 @@ werden von den Gebühren nach
 den Ziffern 4.4.1 und 4.4.4
 befreit.
 
-Anhang IV B
-Gebührentarif der Grundbuchämter
+Anhang IV B [Fassung vom 29. 8. 2007]
+Gebührentarif der Kreisgrundbuchämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -4469,314 +4469,639 @@ Allgemeine Bestimmungen
 
 1.1
 
-Das Grundbuchamt darf die
-behandelten Akten in der Regel
-erst nach Bezahlung der
-Gebühren herausgeben. Es kann
-einen Vorschuss verlangen.
+Das Kreisgrundbuchamt kann für
+seine Gebühren einen Vorschuss
+verlangen.
 
 1.2
 
-Neben den
-Verfügungsberechtigten haften
-die übrigen Vertragsparteien, die
-eine Handlung verlangen, für die
-Bezahlung der entsprechenden
-Gebühren.
+Für die Bezahlung der Gebühren
+haften neben den
+Verfügungsberechtigten die
+übrigen Vertragsparteien.
 
 1.3
 
 Abweisung und Rückzug
-Bei Abweisung und Rückzug
-eines Geschäftes ist eine Gebühr
-nach Zeitaufwand, höchstens
-aber eine solche entsprechend
-1200 Taxpunkten zu beziehen.
+Bei der Abweisung und beim
+Rückzug eines Geschäfts
+unterliegen sämtliche erbrachten
+Leistungen der Gebührenpflicht.
+Die Gebühr für die
+Abweisungsverfügung oder die
+Abwicklung des Rückzugs
+berechnet sich nach Zeitaufwand.
+Sie beträgt mindestens 100
+Taxpunkte.
 
 1.4
 
-Parzellierung
-Für alle Verrichtungen im direkten
+Planänderungen
+Für Verrichtungen im
 Zusammenhang mit einer
-Grundstückparzellierung oder zusammenlegung ist eine Gebühr
-nach Zeitaufwand zu beziehen.
-Die Gebühr für die Anlage von
-neuen Grundbuchblättern wird
-nach Ziffer 2.1.5 hienach
-bemessen.
+Planänderung, insbesondere für
+Bereinigungsarbeiten, ist eine
+Gebühr nach Zeitaufwand zu
+beziehen. Sie beträgt mindestens
+300 Taxpunkte.
+Die Gebühren für
+Eigentumsänderungen und
+andere Neueinschreibungen im
+Zusammenhang mit
+Planänderungen richten sich nach
+Ziffer 2 ff.
 
 1.5
 
-Vereinfachtes
-Verurkundungsverfahren
-Für alle Verrichtungen im
-Rahmen des Dekretes vom 16.
-November 1925 über das
-öffentliche
-Verurkundungsverfahren
-[Aufgehoben durch Notariatsdekret
-vom 28. 8. 1990, BAG 98–27; BSG
-169.111] bei Übertragung des
+Gebührenreduktionen
 
-Eigentums an kleinen
-Grundstücken ist pro
-Handänderungsurkunde einzig
-eine Gebühr nach Zeitaufwand,
-höchstens jedoch eine solche
-entsprechend 1200 Taxpunkten
-zu beziehen.
-1.6
-
-Gebührenreduktion
+1.5.1
 
 Wenn eine Verrichtung eine
 wesentliche Vereinfachung für die
-Grundbuchführung mit sich bringt,
-kann die Gebührenrechnung
-durch das Grundbuchamt
-angemessen reduziert werden.
-1.7
+Grundbuchführung mit sich bringt
+oder wenn die Gebühr in einem
+krassen Missverhältnis zur
+erbrachten Leistung steht, kann
+die Gebühr durch das
+Grundbuchamt angemessen
+reduziert werden.
+
+1.5.2
+
+Wird mit einer Anmeldung das
+Grundbuch von überflüssigen
+Eintragungen befreit, sind für jede
+vollständig gelöschte
+Dienstbarkeit oder Grundlast bis
+zu 50 Taxpunkte gutzuschreiben,
+sofern
+
+a
+
+die
+Löschungsbewilligungen im
+Rahmen eines
+gebührenpflichtigen
+Geschäfts angemeldet
+werden,
+
+b
+
+die
+Löschungsbewilligungen
+nicht in einem materiellen
+Zusammenhang
+zumgebührenpflichtigen
+Geschäft stehen und
+
+c
+
+die Löschungen im Zuge
+der Verarbeitung des
+gebührenpflichtigen
+Geschäfts tatsächlich
+vorgenommen werden
+können.
+
+Die Gutschriften entsprechen
+höchstens den Gebühren des
+Geschäfts.
+1.6
 
 Gebührenfreiheit
 Für die Löschung von
 Eintragungen, Vor- und
 Anmerkungen, die Streichung im
-Gläubigerregister und alle damit
-in direktem Zusammenhang
+Gläubigerregister und alle damit in
+direktem Zusammenhang
 stehenden
 Grundbuchverrichtungen sind
 keine Gebühren zu beziehen.
 
+1.7
+
+Persönliche Anmeldung
+
+1.7.1
+
+Die Gebühr für die
+Entgegennahme und Überprüfung
+des Geschäfts bei persönlicher
+Anmeldung berechnet sich nach
+Zeitaufwand. Sie beträgt
+mindestens 100 Taxpunkte.
+
+1.7.2
+
+Bei persönlicher Anmeldung
+20
+beträgt die Gebühr für die Prüfung
+der Identität und
+Handlungsfähigkeit für jede zu
+kontrollierende Unterschrift
+Bei Kollektivunterschriften ist die
+Gebühr für jede gezeichnete
+Unterschrift zu erheben.
+
 1.8
-
-Eigenhändige Anmeldung
-Für die Prüfung der Identität und
-Handlungsfähigkeit bei
-eigenhändiger Anmeldung von
-Grundpfandrechten,
-Dienstbarkeiten und
-Vormerkungen ist für jede zu
-kontrollierende Unterschrift eine
-Gebühr entsprechend 50
-Taxpunkten geschuldet.
-
-1.9
 
 Behandlung auf mehreren
 Grundbuchämtern
 Muss ein Geschäft auf mehr als
 einem Grundbuchamt behandelt
 werden, so bezieht jedes
-Grundbuchamt seine Gebühren,
-soweit nicht ein Amt diese bereits
-bezogen hat.
+Grundbuchamt seine Gebühren.
+
+1.9
+
+Ausdrucke im
+Selbstbedienungsverfahren
+Die Grundbuchämter können
+Besuchern gestatten,
+unbeglaubigte Auszüge über
+Grundstücke und andere
+Ausdrucke aus
+demelektronischen Grundbuch
+selbständig auf den vom
+Grundbuchamt zugewiesenen
+Geräten zu erstellen.
+Die Gebühren richten sich nach
+Ziffer 4 dieses Anhangs.
 
 1.10
 
-Blattzuschlag
-Haben Eintragungen, Vor- und
-Anmerkungen oder deren
-Abänderung auf mehr als einem
-Grundbuchblatt zu erfolgen, so ist
-für jedes weitere Blatt ein
-Zuschlag entsprechend 10
-Taxpunkten zu beziehen. Bei
-einer Mehrheit von berechtigten
-Personen ist der Zuschlag nur
-einmal zu erheben.
+Mehrere Bearbeitungswege
+Kann ein Antrag an das
+Grundbuchamt über
+unterschiedliche
+Verarbeitungsabläufe im
+Hauptbuch eingeschrieben
+werden, ist derjenige Weg zu
+wählen, der für die Kundinnen und
+Kunden die geringsten
+Gebührenfolgen nach sich zieht.
 
 2.
 
-Für Einschreibungen und
-Abänderungen im Hauptbuch
-gelten folgende Tarife
+Eröffnung und Schliessung von
+Grundstücken bei StockwerkMiteigentum im Grundbuch
 
 2.1
 
-Eigentum und Anlegung eines
-Grundbuchblattes
-
-2.1.1
-
-Eigentumsänderung pro
-Erwerberin, Erwerber oder
-Erbengemeinschaft
-
-100
-
-2.1.2
-
-Umwandlung von Gesamt- in
-Miteigentum oder umgekehrt
-sowie die Änderung des
-Gesamthandverhältnisses
-
-100
-
-2.1.3
-
-Firma- und Namensänderung
-sowie Sitzverlegung einer
-juristischen Person, einer
-Kollektiv- oder einer
-Kommanditgesellschaft
-
-100
-
-2.1.4
-
-Namensänderung einer
-natürlichen Person
-
-gebührenfrei
-
-2.1.5
-
-Anlegung eines neuen
-Grundbuchblattes, pro Blatt
-
-100
-
-2.1.6
-
-Anlegung eines besonderen
-Blattes bei gewöhnlichem
-Miteigentum, pro Blatt
-
-30
+Die Gebühr für die Eröffnung oder 100
+Schliessung eines Grundstücks
+für eine Stockwerkeinheit beträgt
 
 2.2
 
-Dienstbarkeiten und Grundlasten
-Eintragung und Abänderung einer 50
-Dienstbarkeit oder Grundlast, pro
-berechtigtes Grundstück bzw.
-berechtigte Person
+Bei
+50
+Stockwerkeigentumsgrundstücken
+beträgt die Gebühr für die
+Änderung der Beschreibung, der
+Wertquote usw. (Änderungen des
+Kopfdatensatzes)
+Werden gestützt auf denselben
+Akt gleichzeitig mehrere
+Änderungen verlangt, ist die
+Gebühr nur einmal zu beziehen.
 
 2.3
 
-Grundpfandrechte
-
-2.3.1
-
-Eintragung und Erhöhung eines
-Pfandrechtes, inklusive
-Titelausstellung, pro Pfandrecht
-bzw. Titel
-
-100
-
-2.3.2
-
-Eintrag einer leeren Pfandstelle,
-pro Grundstück
-
-100
-
-2.3.3
-
-Abänderung eines
-Pfandrechtseintrages
-(Pfandhaftverteilung,
-Pfandeinsetzung,
-Pfandentlassung, Umwandlung,
-Änderung im Rang und im
-Rechtsverhältnis usw.), pro
-beteiligtes Pfandrecht
-Werden gleichzeitig mehrere
-Abänderungen beim gleichen
-Pfandrecht beantragt, so ist die
+Bei gewöhnlichem
+30
+Miteigentumbeträgt die Gebühr für
+die Eröffnung, Änderung oder
+Schliessung eines
+Miteigentumsgrundstücks
+Werden gestützt auf denselben
+Akt gleichzeitig mehrere
+Änderungen verlangt, ist die
 Gebühr nur einmal zu beziehen.
 
+3.
+
+Einschreibungen und
+Änderungen im Hauptbuch
+
+3.1
+
+Eigentum
+
+3.1.1
+
+Die Gebühr für die Eintragung der 200
+Eigentümerin oder des
+Eigentümers beträgt für das erste
+Grundstück
+
+Wird das Grundstück
+20
+gemeinschaftlich erworben,
+beträgt die Gebühr für jede
+weitere Erwerberin oder für jeden
+weiteren Erwerber
+Erwirbt dieselbe Eigentümerin,
+20
+derselbe Eigentümer oder
+dieselbe Eigentümergemeinschaft
+mit demselben Erwerbsakt
+mehrere Grundstücke, beträgt die
+Gebühr für jedes weitere
+Grundstück
+3.1.2
+
+Die Gebühr für die Umwandlung 100
+von Gesamt in Miteigentum oder
+umgekehrt sowie für die Änderung
+des Gesamthandverhältnisses
+beträgt für das erste Grundstück
+Für jedes weitere Grundstück
+derselben Eigentümerin,
+desselben Eigentümers oder
+derselben
+Eigentümergemeinschaft beträgt
+der Zuschlag
+
+3.1.3
+
 20
 
-2.3.4
-
-Neuausstellung eines Titels
-gemäss Artikel 64 Absatz 3 der
-eidgenössischen
-Grundbuchverordnung vom 22.
-Februar 1910 [SR 211.432.1]
+Die Gebühr für die Firma- und
+100
+Namensänderung sowie
+Sitzverlegung einer juristischen
+Person, einer Kollektiv- oder einer
+Kommanditgesellschaft beträgt für
+das erste Grundstück
+Für jedes weitere Grundstück
+derselben juristischen Person,
+Kollektiv- oder
+Kommanditgesellschaft beträgt
+der Zuschlag
 
 20
 
-2.3.5
+Ist gleichzeitig sowohl eine Firmaoder Namensänderung als auch
+eine Sitzverlegung
+einzuschreiben, ist die Gebühr nur
+einmal zu beziehen.
+3.1.4
 
-Neuausstellung eines Titels
-infolge
-Schuldbriefzusammenlegung
-oder Schuldbriefteilung sowie
-Wiederausstellung eines kraftlos
-erklärten Titels
+Die Nachführung der
+Namensänderung einer
+natürlichen Person und alle damit
+in direktem Zusammenhang
+stehenden Verrichtungen sind
+gebührenfrei.
 
-50
+3.2
 
-2.3.6
+Dienstbarkeiten und Grundlasten
+Die Gebühr für die Eintragung und
+Änderung einer Dienstbarkeit oder
+Grundlast beträgt
+a
 
-Einschreibung und Abänderung
-einer Vor- oder Anmerkung.
-Bei Vormerkung ist die Gebühr für 50
-jede berechtigte Person oder
-Erbengemeinschaft zu
-berechnen.
+für die Eröffnung oder
+Änderung der
+Rechtsbeziehung
+(Kopfdaten) im Grundbuch
 
-2.4
+100
 
-Einschreibung und Abänderung
-im Gläubigerregister, inklusive
-Einschreibungsvermerk, pro
-Pfandrecht
+b
 
-30
-
-2.5
-
-Für Auszüge, Bescheinigungen
-und Mitteilungen gelten folgende
-Tarife:
-
-2.5.1
-
-für beglaubigten
-Hauptbuchauszug, pro
-Grundstück oder
-landwirtschaftliches Heimwesen
-(inklusive Bezugsgrundstücke)
-
-2.5.2
-
-für die übrigen Auszüge (Belege, nach Zeitaufwand
-Hilfsregister)
-
-2.5.3
-
-für Telefaxübermittlungen, pro
-Seite
+für jedes belastete und
+berechtigte Grundstück und
+für jede berechtigte Person
+in der Beziehungsgruppe
+oder in den
+Beziehungsgruppen des
+Rechts
 
 10
 
-2.5.4
+Für die Bestimmung der Anzahl
+Grundstücke und Personen der
+Beziehungsgruppe oder der
+Beziehungsgruppen des Rechts
+beginnt die Zählung bei jedem
+belasteten Grundstück neu.
+Identische Personen werden pro
+Rechtsbeziehung jedoch nur
+einmal gezählt.
+3.3
 
-für Bescheinigungen sowie
-Nachführung von Pfandtiteln
+Grundpfandrechte
+
+3.3.1
+
+Die Gebühr für die Eintragung
+eines Pfandrechts, einer leeren
+Pfandstelle oder von
+vorbehaltenen Vorgängen beträgt
+a
+
+für die Eröffnung der
+Grundpfandrechtsbeziehung
+im Grundbuch bei der
+Neubegründung von
+Pfandrechten sowie bei der
+Zusammenlegung oder
+Teilung von
+Grundpfandrechten
+
+b
+
+für jedes belastete
+Grundstück im Perimeter
+des Rechts
+
+100
 
 20
 
-2.5.5
+3.3.2
 
-für Mitteilungen, wie Avisierungen 20
-bei Handänderungen und
-Bereinigung, Briefe,
-Aufforderungen und dergleichen
+Die Gebühr für die Änderung
+50
+eines Pfandrechts (Erhöhung des
+Pfandbetrags oder
+Maximalzinsfusses, Änderung der
+Zins- und
+Abzahlungsbestimmungen,
+Umwandlung in eine andere
+Pfandrechtsart usw.) beträgt
+Werden gestützt auf denselben
+Akt gleichzeitig mehrere
+Änderungen des Pfandrechts
+verlangt, ist die Gebühr nur
+einmal zu beziehen.
 
-2.5.6
+3.3.3
 
-für Handänderungsanzeigen und gebührenfrei
+Die Gebühr für Änderungen der
+20
+Belastungen eines
+Grundpfandrechts
+(Pfandhaftverteilung,
+Pfandeinsetzung,
+Pfandentlassung, Änderung in der
+Pfandstelle usw.) beträgt
+Werden gestützt auf denselben
+Akt gleichzeitig mehrere
+Änderungen der Belastung eines
+Pfandrechts verlangt, ist die
+Gebühr nur einmal zu beziehen.
+
+3.3.4
+
+Die Gebühr für Änderungen im
+Rangverhältnis usw. beträgt
+a
+
+für jedes Grundpfandrecht
+
+b
+
+zusätzlich für jedes
+Grundstück im Perimeter
+
+20
+10
+
+3.3.5
+
+Die Gebühr für die Einschreibung 30
+und Änderung eines
+Gläubigerrechts beträgt pro
+Pfandrecht
+Eingeschlossen in dieser Gebühr
+sind die Neuausstellung des
+Pfandtitels sowie die
+Bescheinigung über die
+Einschreibung des Faust- oder
+Grundpfandgläubigerrechts.
+
+3.3.6
+
+Die Einschreibung, Änderung oder
+Löschung von Vermerken und
+Hinweisen zu den Pfandrechten
+ist gebührenfrei.
+
+3.4
+
+Vor- und Anmerkungen
+Die Gebühr für die Einschreibung
+oder Änderung einer Vor- oder
+Anmerkung beträgt
+a
+
+für die Eröffnung oder
+Änderung der
+Rechtsbeziehung
+(Kopfdaten) im Grundbuch
+
+b
+
+für jedes belastete und
+berechtigte Grundstück und
+für jede berechtigte Person
+in der Beziehungsgruppe
+oder in den
+Beziehungsgruppen des
+Rechts
+
+50
+
+10
+
+Für die Bestimmung der Anzahl
+Grundstücke und Personen der
+Beziehungsgruppe oder der
+Beziehungsgruppen des Rechts
+beginnt die Zählung bei jedem
+belasteten Grundstück neu.
+Identische Personen werden pro
+Rechtsbeziehung jedoch nur
+einmal gezählt.
+3.5
+
+Widmung
+10
+Die Gebühr für die Widmung von
+Grundstücken (Art. 32 der
+Verordnung des Bundesrates vom
+22. Februar 1910 betreffend das
+Grundbuch [GBV [SR 211.432.1]]),
+die Umwidmung oder Aufhebung
+der Widmung beträgt pro
+beteiligtes Grundstück
+
+4.
+
+Auszüge und Auskünfte
+
+4.1
+
+Die Gebühr für unbeglaubigte
+Voll- oder Teilauszüge aus dem
+Hauptbuch beträgt für das erste
+Grundstück
+
+20
+
+Sofern gleichzeitig Auszüge von 10
+mehreren Grundstücken bestellt
+werden, beträgt die Gebühr für
+den Hauptbuchauszug über jedes
+weitere Grundstück derselben
+Eigentümerin, desselben
+Eigentümers oder derselben
+Eigentümergemeinschaft
+In der Gebühr für Auszüge aus
+dem Hauptbuch sind die Auszüge
+über die Bezugsgrundstücke
+eingeschlossen. Als
+Bezugsgrundstücke gelten die
+Anmerkungsgrundstücke, das
+Bodengrundstück
+beimselbständigen und
+dauernden Baurecht, das
+Baurecht beim Unterbaurecht, das
+Stammgrundstück beim
+Stockwerkeigentum, das
+gemeinschaftliche Blatt beim
+Miteigentum und das
+Alpgrundstück bei geseyeten
+Alpen.
+4.2
+
+Die Gebühr für alle anderen
+10
+unbeglaubigten Auszüge aus
+demelektronischen Grundbuch
+(z.B. Eigentümerregisterauszüge,
+Auszüge aus dem Tagebuch)
+beträgt pro Auszug
+
+4.3
+
+Die Gebühren für Kopien von
+Belegen oder Teilen davon
+betragen pro Beleg
+a
+
+bis zu 10 Seiten
+
+b
+
+für jede weitere Seite
+
+10
+0.5
+
+Die Maximalgebühr pro Beleg
+beträgt
+
+50
+
+4.4
+
+Werden Auszüge, Kopien von
+Grundbuchbelegen usw. mittels
+Telefax übermittelt, ist zu den
+Gebühren nach Ziffer 4.1 bis 4.3
+ein einmaliger Zuschlag von
+pro Bestellung zu erheben.
+
+20
+
+4.5
+
+Die Gebühren für die
+Beantwortung von Voranfragen
+sind nach Zeitaufwand zu
+berechnen. Sie betragen
+mindestens
+
+50
+
+5.
+
+Bescheinigungen,
+Beglaubigungen, Schuldbriefe
+und weitere Verrichtungen
+
+5.1
+
+Auf Antrag bestätigt das
+Grundbuchamt Einschreibungen
+oder Änderungen im Hauptbuch
+(Art. 25 Abs. 5 GBV).
+
+50
+
+Die Gebühr für eine
+Eintragungsbescheinigung beträgt
+
+5.2
+
+Wird die Beglaubigung von
+20
+Auszügen oder Belegkopien
+verlangt, beträgt der Zuschlag für
+die Beglaubigung pro Bestellung
+zusätzlich zu den Gebühren nach
+Ziffer 4
+
+5.3
+
+Die Gebühr für die
+20
+Titelausstellung (erste Ausstellung
+bei der Errichtung des
+Pfandrechts, Neuausstellung
+infolge veränderter Verhältnisse
+beim Pfandrecht, Neuausstellung
+eines Titels gemäss Art. 64 Abs. 3
+GBV, Neuausstellung eines Titels
+infolge
+Schuldbriefzusammenlegung oder
+Schuldbriefteilung sowie
+Wiederausstellung eines kraftlos
+erklärten Titels) beträgt
+
+5.4
+
+Die Gebühren für standardisierte
+Mitteilungen wie Avisierungen an
+Gläubiger bei Handänderungen
+oder bei Bereinigungen betragen
+für jede vorgeschriebene
+Mitteilung
+
+20
+
+5.5
+
+Die Gebühren für
+Korrespondenzen sind nach
+Zeitaufwand zu berechnen. Sie
+betragen mindestens
+
+50
+
+5.6
+
+Handänderungsanzeigen und
 übrige Mitteilungen an
 Gemeindestellen oder
-Kreisgeometer
-
-40
+Nachführungsgeometer sind
+gebührenfrei.
 
 Anhang VA [Fassung vom 20. 12. 2000]
 Gebührentarif der Polizei- und Militärdirektion (ohne SVSA und Kapo)
@@ -4807,13 +5132,12 @@ Betreuung
 Auszug aus dem kantonalen
 Strafregister
 
+15
+
 3.
 
 Amt für Migration und
 Personenstand [Fassung vom 1.
-
-15
-
 3. 2006]
 
 3.1
@@ -4915,6 +5239,8 @@ a
 
 auf Anfrage im Einzelfall
 
+kostenfrei
+
 b
 
 systematische
@@ -4936,12 +5262,12 @@ des Bundes
 
 Amt für Bevölkerungsschutz,
 Sport und Militär [Titel Fassung
-vom 17. 9. 2003]
 
-kostenfrei
 5
 
 100
+
+vom 17. 9. 2003]
 
 5.1
 
@@ -5049,6 +5375,10 @@ Schutzräume nach den
 spezielle Schutzräume, TWS
 1982»
 
+250
+
+100
+
 5.4.1
 
 pro Schutzraum bis 150 SP
@@ -5077,16 +5407,10 @@ werden.
 Prüfung von Schutzraum180
 Befreiungsgesuchen, pro Gesuch
 
-250
-
-100
-
 5.7
 
 Prüfung von SchutzraumAufhebungsgesuchen, pro
 Gesuch
-
-210
 
 5.8
 
@@ -5114,6 +5438,8 @@ Betriebsgenehmigung von
 50
 temporären Sportschiessanlagen,
 pro Anlage
+
+210
 
 Anhang VB [Fassung vom 22. 1. 2003]
 Gebührentarif des Strassenverkehrs- und Schiffahrtsamtes (SVSA)
@@ -5209,6 +5535,8 @@ Verkehrsprüfzentrums
 
 Prüfung der körperlichen Eignung
 
+gebührenfrei
+
 1.7
 
 Prüfungen für Fahrlehrerinnen und Fahrlehrer gemäss Tarif der
@@ -5245,8 +5573,6 @@ landwirtschaftliche
 b
 
 gewerbliche
-
-gebührenfrei
 
 60.– bis 300.–
 120.– bis 600.–
@@ -5314,6 +5640,7 @@ nach Polizeirapport (alle Fahrzeugkategorien)
 1.8.13
 
 Nachkontrollen nach Beanstandungen
+
 a
 
 ohne Voranmeldung
@@ -5353,12 +5680,12 @@ a
 
 mit geringerem Aufwand
 
-30.– bis 150.– [Fassung vom 17.
-5. 2006]
-
 b
 
 mit grösserem Aufwand
+
+30.– bis 150.– [Fassung vom 17.
+5. 2006]
 
 120.– bis 600.–
 
@@ -5445,11 +5772,6 @@ Prüfungsbeginn
 
 Aufsicht
 
-2.1
-
-Autorisierte Betriebe zur Selbstabnahme von
-Neufahrzeugen und neuen Schiffen [Fassung
-
 20.– bis 100.–
 
 Ansatz gemäss Prüfungsgebühr
@@ -5458,6 +5780,10 @@ der entsprechenden Prüfung
 Ansatz gemäss Prüfungsgebühr
 der entsprechenden Prüfung
 
+2.1
+
+Autorisierte Betriebe zur Selbstabnahme von
+Neufahrzeugen und neuen Schiffen [Fassung
 vom 25. 10. 2006]
 
 2.1.1
@@ -5712,12 +6038,12 @@ a
 an Halterinnen und Halter von
 Motorfahrzeugen oder Schiffen
 
+30.– bis 150.–
+
 b
 
 an Halterinnen und Halter von
 Motorfahrrädern
-
-30.– bis 150.–
 
 5.– bis 25.–
 
@@ -5819,6 +6145,12 @@ c
 mehrjährige Bewilligungen
 entsprechend Buchstabe a
 
+50.– bis 250.–
+
+80.– bis 400.–
+
+200.– bis 1000.–
+
 d
 
 Zuschläge für Bewilligungen, bei denen
@@ -5828,22 +6160,10 @@ der Rahmen gemäss Buchstabe a
 aa Ausnahme Gewicht pro weitere Tonne
 bb Ausnahme Breite und Höhe pro weiter
 25 cm
+
 cc Ausnahme Länge pro weitere 5 m
 dd Überhang vorne und/oder hinten
 ee pro zusätzliche Strecke oder Fahrt
-
-50.– bis 250.–
-
-80.– bis 400.–
-
-200.– bis 1000.–
-
-3.– bis 15.–
-10.– bis 40.–
-
-10.– bis 40.–
-10.– bis 40.–
-10.– bis 40.–
 
 3.3.3
 
@@ -5867,6 +6187,12 @@ f
 Sonderverarbeitung zu spät
 eingereichter Gesuche
 
+3.– bis 15.–
+10.– bis 40.–
+
+10.– bis 40.–
+10.– bis 40.–
+10.– bis 40.–
 20.– bis 100.–
 60.– bis 300.–
 
@@ -5946,9 +6272,6 @@ Kontrollschilder und Kennzeichen
 Abgabe oder Ersatz von Kontrollschildern für
 ein Motorfahrzeug, Schiff, Motorfahrrad oder
 einen Anhänger
-
-3.4.2
-
 a
 
 Einzelschild
@@ -5957,12 +6280,15 @@ b
 
 Schilderpaar
 
+10.– bis 50.–
+20.– bis 100.–
+
+3.4.2
+
 Ausgabe vorübergehend hinterlegter
 Kontrollschilder für ein Motorfahrzeug oder
 einen Anhänger
 
-10.– bis 50.–
-20.– bis 100.–
 20.– bis 60.–
 
 3.4.3
@@ -6050,8 +6376,6 @@ Datenbanken (Ausser bei gleichzeitigem
 Umtausch in einen Führerausweis im
 Kreditkartenformat)
 
-gebührenfrei
-
 4.
 
 Administrativmassnahmen
@@ -6079,8 +6403,11 @@ schweizerischen Führerausweises im
 Austausch gegen einen ausländischen
 Führerschein
 
+gebührenfrei
+
 100.– bis 500.–
 100.– bis 500.–
+
 100.– bis 500.–
 
 4.1.2
@@ -6207,7 +6534,6 @@ Auftrag für Zustellung und Aushändigung nicht
 abgeholter, empfangsbedürftiger
 Postsendungen oder zur Vornahme
 besonderer Abklärungen
-
 4.4.3
 
 Andere Massnahmen/Verfügungen gegenüber 50.– bis 250.–
@@ -6287,14 +6613,14 @@ Stundungsgesuchen bei
 Fahrzeughaltern mit grossem
 Fahrzeugbestand
 
+10.– bis 50.–
+
+100.– bis 500.–
+
 c
 
 schriftliche Androhung einer
 Betreibung [Eingefügt am 20. 10. 2004]
-
-10.– bis 50.–
-
-100.– bis 500.–
 
 30.– bis 150.–
 
@@ -6318,6 +6644,9 @@ Inspektionen und Instruktionen ausserhalb der
 Verkehrsprüfzentren, Schiffs- und
 Schiffsführerprüfungen je nach Prüfungsort,
 Augenscheine, Ortsbesichtigungen usw.)
+
+5.7
+
 a
 
 Fahrt zu einem Kunden oder einer
@@ -6328,18 +6657,16 @@ b
 Fahrt zu mehreren Kundinnen oder
 Kunden
 
-2.– bis 5.–
-pro km
-25.– bis 125.–
-je Kundin oder Kunde
-entsprechend Fahrdistanz
-
-5.7
-
 Andere, in diesem Tarif nicht ausdrücklich
 genannte Bestätigungen, Bescheinigungen,
 Nachschlagungen oder Verrichtungen
 
+2.– bis 5.–
+pro km
+
+25.– bis 125.–
+je Kundin oder Kunde
+entsprechend Fahrdistanz
 20.– bis 100.–
 
 [Fassung vom 25. 10. 2006]
@@ -6465,8 +6792,6 @@ Radar- und Video-Printfotos
 
 10
 
-vom 17. 9. 2003]
-
 1.3.3
 
 a) Radarfotos und b) Fotos
@@ -6574,9 +6899,11 @@ Gutachten und Beratung in SVGAngelegenheiten, [Fassung vom 17.
 
 nach Zeitaufwand
 
-40
-
 9. 2003]
+
+vom 17. 9. 2003]
+
+40
 
 2.3
 
@@ -6629,8 +6956,6 @@ ARV-Angelegenheiten
 2.5.1
 
 Befreiungsverfügung pro Person
-
-40
 
 2.5.2
 
@@ -6701,6 +7026,8 @@ usw.
 2.9.1
 
 Arbeitsstunde vor Ort
+
+40
 
 vom 17. 9. 2003]
 
@@ -6794,8 +7121,6 @@ Farblaserkopien, Blatt A4
 
 10
 
-80
-
 2.13.3
 
 Diskette mit Datenfiles
@@ -6813,6 +7138,8 @@ Jahresstatistik (Heft)
 Suchaktionen einzelfallweise bis zu
 den effektiven Kosten
 
+80
+
 2.15 [Fassung vom 23. 3. 2005] Alarmanlagen gegen Überfall,
 Einbruch und Brand
 2.15.1
@@ -6827,9 +7154,6 @@ A)
 Einbruch/Überfallalarmsysteme (Typ
 B)
 Brandalarmsysteme (Typ F)
-
-2.15.2 [Fassung vom 23. 3.
-2005]
 
 b
 
@@ -6857,6 +7181,9 @@ Aufschaltung)
 
 600
 
+2.15.2 [Fassung vom 23. 3.
+2005]
+
 Gebühr für Fehlalarme (exkl.
 Feueralarme) aus Alarmanlagen mit
 und ohne direktem Polizeianschluss,
@@ -6883,10 +7210,6 @@ Verwendung des Alarmlinks)
 der Kantonspolizei übermittelt
 werden
 
-400
-
-450
-
 c
 
 bei Alarmanlagen, deren
@@ -6897,6 +7220,10 @@ werden (weder
 Polizeianschluss noch
 Alarmübermittlung durch eine
 private Alarmzentrale)
+
+400
+
+450
 
 500
 
@@ -7116,7 +7443,11 @@ pro Stunde
 
 Verschiedenes
 
+5
+
 5.1
+
+5.2
 
 Die Gebühren gemäss Ziffer 2 bis 4
 dieses Anhangs können reduziert
@@ -7136,11 +7467,7 @@ oder vorübergehendem
 gemeinnützigen oder
 wohltätigem Zweck erfolgt;
 
-5
-
 c
-
-5.2
 
 der Anlass im kulturellen oder
 wirtschaftlichen, insbesondere
@@ -7206,6 +7533,14 @@ bis zu einem Betrag von
 weniger als 2000 Franken
 pro Jahr
 
+gebührenfrei
+
+10 bis 40
+
+gebührenfrei
+
+gebührenfrei
+
 b
 
 ab einem Betrag von 2000
@@ -7220,14 +7555,6 @@ Franken
 Bearbeitung von
 Fristerstreckungsgesuchen in
 Steuersachen [Fassung vom 27.
-
-gebührenfrei
-
-10 bis 40
-
-gebührenfrei
-
-gebührenfrei
 
 50 bis 1000
 
@@ -7366,6 +7693,8 @@ vom 25. 6. 2003]
 
 Wiederholung
 
+200
+
 2.2.3
 
 Anerkennungsprüfung [Eingefügt 200
@@ -7375,8 +7704,6 @@ am 25. 6. 2003]
 
 Mittelschul- und
 Berufsbildungsamt
-
-200
 
 3.1
 
@@ -7482,6 +7809,8 @@ Jährliche Benützungskarte für
 AHV-Berechtigte und Personen in
 Ausbildung
 
+20
+
 3.9.3
 
 Einzelausleihen an Private (Nicht- 2
@@ -7494,8 +7823,6 @@ Mahnungen
 4.
 
 Amt für Hochschulen
-
-20
 
 10 bis 50
 
@@ -7667,8 +7994,6 @@ Privatpersonen
 Benützung von Räumlichkeiten
 und Einrichtungen
 
-Nach Mietvertrag
-
 5.
 
 Amt für Kultur
@@ -7697,6 +8022,8 @@ Mahnungen und Rückrufe ab 2.
 Mal
 
 40
+
+Nach Mietvertrag
 
 Anhang VIII
 Gebührentarif der Bau-, Verkehrs- und Energiedirektion
@@ -7729,12 +8056,13 @@ nach dem Zeitaufwand.
 1.2
 
 Bereich Energie
-
-1.3
-
 a
 
 Ausnahmebewilligungen kWerte
+
+100
+
+1.3
 
 b
 
@@ -7749,6 +8077,10 @@ kantonalen Energieverordnung
 (kEnV) sowie der
 Bundesenergiegesetzgebung
 
+50 bis 200
+
+50 bis 200
+
 Bereich Rohrleitungen
 Für Bewilligungen für den Bau und
 den Betrieb der Rohrleitungsanlagen
@@ -7756,13 +8088,6 @@ unter kantonaler Aufsicht gemäss
 Artikel 41 bis 43 des eidgenössischen
 Rohrleitungsgesetzes [SR 746.1]
 werden folgende Gebühren erhoben:
-
-100
-
-50 bis 200
-
-50 bis 200
-
 a
 
 Bearbeitungsgebühr für
@@ -7792,14 +8117,6 @@ einer bestehenden oder in
 Ausführung begriffenen
 Rohrleitungsanlage
 
-1000 bis 20 000
-
-600 bis 3000
-
-200 bis 500
-
-100 bis 500
-
 Die Kosten für die Tätigkeit des
 Eidgenössischen
 Rohrleitungsinspektorates oder
@@ -7825,6 +8142,15 @@ Vermessungswerke
 
 für den numerischen Datenbezug, je
 Hektare
+
+1000 bis 20 000
+
+600 bis 3000
+
+200 bis 500
+
+100 bis 500
+
 a
 
 Informationsebene Fixpunkte
@@ -7852,12 +8178,6 @@ Nomenklatur
 -
 
 Toleranzstufen 1 und 2
-
-8
-2
-0.5
-
-12
 
 -
 
@@ -7890,6 +8210,12 @@ d
 
 Informationsebene Höhen
 
+8
+
+2
+0.5
+
+12
 3
 0.75
 
@@ -7900,8 +8226,6 @@ Informationsebene Höhen
 gemäss Tarif des Bundesamtes für
 Landestopografie (swisstopo)
 2.1.2
-
-2.1.3
 
 für den grafischen Datenbezug je
 Plan und Grösse
@@ -7925,6 +8249,8 @@ gebührenfrei
 50
 100
 100
+
+2.1.3
 
 Der Datenbezug kann mit dem Amt
 für Geoinformation für einen längeren
@@ -7958,10 +8284,6 @@ b
 Informationsebene
 Liegenschaften und
 Nomenklatur
-
-1.2
-0.4
-0.1
 
 -
 
@@ -8010,6 +8332,19 @@ der Bund und der Kanton
 (ohne deren selbständigen
 Anstalten und Körperschaften),
 
+1.2
+
+0.4
+0.1
+
+1.8
+0.6
+0.15
+
+2.4
+0.8
+0.2
+
 b
 
 die Einwohnergemeinden, die
@@ -8050,14 +8385,6 @@ angemessen reduziert werden, wenn
 eine grosse Fläche wiederkehrend im
 Abonnement bezogen wird oder der
 Nutzen vergleichsweise gering ist.
-
-1.8
-0.6
-0.15
-
-2.4
-0.8
-0.2
 
 2.2
 
@@ -8139,7 +8466,6 @@ Hypothekarvolumen bis eine Milliarde 0.01 Promille des
 Franken
 Hypothekarvolumens,
 mindestens jedoch 5000
-
 Hypothekarvolumen über eine
 Milliarde Franken
 b
@@ -8219,12 +8545,6 @@ h
 Ausgleichskasse des Kantons
 Bern
 
-5000 bis 25000
-
-5000
-
-gebührenfrei
-
 2.7
 
 Vorgefertigte Druckerzeugnisse
@@ -8238,9 +8558,11 @@ Bearbeitungskosten pro Stunde
 
 2.10
 
-2.11
+5000 bis 25000
 
-3.
+5000
+
+gebührenfrei
 
 40 bis 200
 
@@ -8264,7 +8586,6 @@ Ausschreibungsunterlagen
 500 bis 2500
 bis 2 Prozent des
 Vergabepreises
-
 100 bis 500
 
 Werkvertragswesen
@@ -8274,11 +8595,14 @@ Administration
 Werkvertragswesen
 Grundgebühr
 
+500 bis 2500
+
 b
+2.11
+
+3.
 
 Bearbeitungsgebühr
-
-500 bis 2500
 
 bis 4 Promille der
 Abrechnungssumme
@@ -8344,13 +8668,13 @@ der Behandlung und
 Gutheissung zahlreicher und
 schwieriger Einsprachen
 
-gebührenfrei
-400 bis 4000
-
 b
 
 Behandlung mutwilliger
 Einsprachen
+
+gebührenfrei
+400 bis 4000
 
 200 bis 2000
 
@@ -8496,6 +8820,9 @@ zusätzlicher Aufwand während
 der Arbeitszeit pro Stunde (8
 bis 17 Uhr)
 
+150
+120
+
 c
 
 zusätzlicher Aufwand
@@ -8508,9 +8835,6 @@ d
 zusätzlicher Aufwand während
 der Nacht pro Stunde (22 bis 6
 Uhr)
-
-150
-120
 
 150
 
@@ -8544,6 +8868,9 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
+100 bis 4000
+gebührenfrei
+
 Für Leistungen, die im Rahmen der
 gesetzlichen Bestimmungen dauernd
 oder gelegentlich durch
@@ -8555,10 +8882,6 @@ werden.
 4.2
 
 Abteilung Abwasserentsorgung
-
-100 bis 4000
-gebührenfrei
-
 ARA-Beratung und ARA-Kontrolle:
 Gebührenfrei sind die periodischen
 Kontrollen bei Kläranlagen über 100
@@ -8585,14 +8908,15 @@ d
 
 Störungsdiagnose und behebung
 
+Die Gebühren für
+Laboruntersuchungen richten sich
+nach Ziffer 4.9
+
 200 bis 500
 200 bis 800
 300 bis 800
 100 bis 800
 
-Die Gebühren für
-Laboruntersuchungen richten sich
-nach Ziffer 4.9
 4.3
 
 Abteilung Stoffe und Bodenschutz
@@ -8642,13 +8966,6 @@ f
 Bewilligungen für
 Gemeindesammelstellen
 
-Abteilung Grundwasserschutz,
-Deponien, Materialentnahmen
-a
-
-Gewässerschutzbewilligungen
-vgl. 4.1
-
 200 bis 3000
 
 200 bis 1500
@@ -8658,6 +8975,13 @@ vgl. 4.1
 100 bis 750
 
 100 bis 300
+
+Abteilung Grundwasserschutz,
+Deponien, Materialentnahmen
+a
+
+Gewässerschutzbewilligungen
+vgl. 4.1
 
 b
 
@@ -8694,6 +9018,12 @@ c
 
 Ersatzvornahme
 
+113 bis 2700
+
+250
+
+300
+
 d
 
 Tankverfügungen
@@ -8729,12 +9059,6 @@ b
 Tarif pro Stunde oder Tag
 (ohne Personal)
 
-113 bis 2700
-
-250
-
-300
-
 100
 
 0,2 bis 0,5
@@ -8756,12 +9080,6 @@ pro Stunde
 
 Ölwehrfahrzeug, pro Stunde
 
-300 bis 1000
-
-150 bis 500
-
-150 bis 500
-
 –
 
 Tankkontrollfahrzeuge, pro
@@ -8782,6 +9100,11 @@ Stunde
 
 Mobile Ölabscheider, pro Tag
 
+300 bis 1000
+
+150 bis 500
+
+150 bis 500
 50 bis 100
 
 100 bis 300
@@ -8802,6 +9125,8 @@ Anwendung.
 c
 
 zusätzlich pro km
+
+2 bis 6
 
 4.8.2
 
@@ -8839,9 +9164,6 @@ Ziffer 4.8.5.
 4.8.5
 
 Personalaufwand
-
-4.8.6
-
 a
 
 Öl- und
@@ -8852,20 +9174,12 @@ b
 
 pro Hauptmahlzeit
 
+4.8.6
+
 Brandfälle Bei Brandfällen gilt dieser
 Tarif nur, soweit die Gesetzgebung
 über das Feuerwehrwesen keine
 Anwendung findet.
-
-2 bis 6
-
-5 bis 10
-
-50 bis 120
-
-30 bis 120
-
-25
 
 4.8.7
 
@@ -8894,6 +9208,16 @@ stehende «Gebührentarif für
 die amtlichen Laboratorien der
 Lebensmittelkontrolle der
 Schweiz» Anwendung.
+
+5 bis 10
+
+50 bis 120
+
+30 bis 120
+
+25
+
+5.
 
 b
 
@@ -8928,8 +9252,6 @@ besondere Bestimmungen des
 Bundes über die von ihm
 subventionierten
 Untersuchungen.
-
-5.
 
 e
 
@@ -9046,11 +9368,13 @@ Bearbeitungsgebühr
 Hinzu kommen
 Gebühren pro Laufmeter
 für:
+
 gebührenfrei
 –
 
 gestossene Leitungen
 
+40
 –
 
 Einzelleitungen
@@ -9058,8 +9382,6 @@ Einzelleitungen
 –
 
 Kanäle, Durchlässe usw.
-
-40
 
 50
 
@@ -9076,7 +9398,6 @@ Nationalstrassen [SR
 725.11] (NSG), Bauliche
 Massnahmen innerhalb
 Projektierungszone
-
 120
 –
 
@@ -9109,6 +9430,7 @@ Nationalstrassen [SR
 Umgestaltungen im
 Bereiche von
 Nationalstrassen
+
 120
 –
 
@@ -9158,6 +9480,7 @@ auf Grund von Art. 55
 Abs. 2 SBG, Benützung
 des Luftraumes über
 einer Strasse
+
 120
 –
 
@@ -9171,6 +9494,7 @@ Pauschal/Grundgebühr
 auf Grund von Art. 59/66
 SBG,
 Zustimmungserklärung
+
 120
 –
 
@@ -9185,7 +9509,6 @@ auf Grund von Art. 83
 SBG, übrige
 strassenbaupolizeiliche
 Verfügungen
-
 120
 –
 
@@ -9288,6 +9611,7 @@ Anhang IX
 Gebührentarif für die Regierungsstatthalterämter
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
+
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -9384,11 +9708,10 @@ erwerbsfähigen Mündel
 Jedes Mündel bezahlt zudem
 einen Zuschlag bei einem reinen
 Vermögen
-
-20
-
 von über Fr. 10 000.– bis Fr. 20
 000.–
+
+20
 
 15
 
@@ -9547,10 +9870,9 @@ von über Fr. 500 000.– bis Fr. 1
 von über Fr. 1 000 000.– bis Fr. 2 300
 000 000.–
 über Fr. 2 000 000.–
+4.9
 
 500
-
-4.9
 
 Vorbereitungsarbeiten bei der
 Anordnung eines
@@ -9637,10 +9959,6 @@ Promille der Baukosten
 generelle Baugesuche: 0,7
 Promille der Baukosten
 
-100 bis 20 000
-
-700 bis 14 000
-
 –
 
 ordentliche, der generellen
@@ -9648,6 +9966,10 @@ Baubewilligung
 nachfolgende Baugesuche
 (Ausführungsprojekt): 0,5
 Promille der Baukosten
+
+100 bis 20 000
+
+700 bis 14 000
 
 500 bis 10 000
 
@@ -9701,6 +10023,8 @@ Abs. 1 Lotteriegesetz [BSG
 
 Handel und Gewerbe
 
+nach Zeitaufwand
+
 8.1
 
 Automatenbewilligungen je Jahr
@@ -9719,8 +10043,6 @@ Dienstleistungsautomaten)
 
 Spielsalons und Jetonsapparat in
 Gastgewerbebetrieben [Eingefügt
-
-nach Zeitaufwand
 
 20 bis 400
 
@@ -9751,9 +10073,10 @@ Jährliche Gebühr für jeden
 bewilligungspflichtigen,
 aufgestellten Spielapparat,
 inklusive Jetonsapparate
-[Eingefügt am 20. 12. 1995]
 
 100–300
+
+[Eingefügt am 20. 12. 1995]
 
 8.4
 
@@ -9799,9 +10122,6 @@ gebührenfrei
 
 von über Fr. 50 000.– bis Fr. 100 80
 000.–
-
-10.
-
 von über Fr. 100 000.– bis Fr.
 200 000.–
 
@@ -9857,6 +10177,8 @@ Million gerechnet werden,
 jedoch höchstens
 
 1500
+
+10.
 
 Verschiedenes
 
@@ -9914,6 +10236,7 @@ BAG 95–86, in Kraft am 1. 1. 1996
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
+
 25.10.1995 V
 betr. die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 95–101 (II.), in Kraft am 1. 1.
 1996
@@ -9932,7 +10255,6 @@ BAG 96–41, in Kraft am 1. 8. 1996
 über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 96–49 (Art. 27), in Kraft am 1. 8. 1996
 9.10.1996 V
 über die Aufnahmeprüfungen der Universität Bern, BAG 96–85 (II.), in Kraft am 1. 1. 1997
-
 23.10.1996 V
 Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
 23.10.1996 V
@@ -9966,6 +10288,7 @@ Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
+
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
 21.10.1998 V
 BAG 98–75, in Kraft:
@@ -9984,7 +10307,6 @@ BAG 99–53, in Kraft am 1. 8. 1999
 20.10.1999 V
 BAG 99–90, in Kraft am 1. 1. 2000
 27.10.1999 V
-
 BAG 99–92, in Kraft am 1. 1. 2000
 27.10.1999 V
 betreffend die Einführung der Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, BAG
@@ -10018,6 +10340,7 @@ gebührenfrei.
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
+
 Die Ziffer 1.1.1 des Anhanges II B tritt rückwirkend auf den 1. Januar 2001 in Kraft.
 24.10.2001 V
 Gesundheitsverordnung, BAG 01–79 (Art. 90), in Kraft am 1. 1. 2002
@@ -10036,7 +10359,6 @@ BAG 03–4, in Kraft am 1. 1. 2003
 27.11.2002 V
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
 2003
-
 11.12.2002 V
 BAG 03–9, in Kraft am 1. 1. 2003
 18.12.2002 V
@@ -10070,6 +10392,7 @@ BAG 04–24, in Kraft am 1. 7. 2004
 54 (Art. 27), in Kraft am 1. 8. 2004
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
+
 20.10.2004 V
 BAG 04–77, in Kraft am 1. 1. 2005
 20.10.2004 V
@@ -10088,7 +10411,6 @@ Organisationsverordnung FIN, BAG 05–35 (II.), in Kraft am 1. 7. 2005
 über die kantonalen Fachmittelschulen mit Fachmaturität, BAG 05–32 (Art. 63), in Kraft am 1. 8. 2005
 25.5.2005 V
 Rebbauverordnung, BAG 05–57 (II.), in Kraft am 1. 9. 2005
-
 24.8.2005 V
 BAG 05–104, in Kraft am 1. 11. 2005
 Übergangsbestimmung
@@ -10122,9 +10444,12 @@ BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
+
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
 Übergangsbestimmung
 Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem
 GRUDIS berechnet sich nach dieser Änderung, sofern dies für die Gemeinde günstiger ist. Andernfalls
 berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
+29.8.2007 V
+BAG 07–93, in Kraft am 1. 11. 2007
