@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.21"
 title: "Règlement relatif à la police de la sécurité internationale"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171717/fr"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/171721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31062"
 format: "pdf"
 ---
 
 Règlement relatif à la police de la sécurité
 internationale
+(RPSI)
 
 F 1 05.21
 
@@ -34,7 +35,7 @@ d) le refoulement des personnes faisant l'objet d'une mesure d'éloignement ou n
 e) le contrôle des personnes et des véhicules se déplaçant dans les bâtiments et sur le territoire de l'aéroport, en application des règlements et des ordres de service internes;
 f) les services spéciaux de sécurité;
 g) la gestion du service asile et rapatriement aéroport (SARA);
-h) le contrôle des personnes lors du franchissement de la frontière ferroviaire (immigration gare Cornavin);
+h) (2)
 i) la collaboration avec les autres forces de police en cas d'intervention dans le secteur aéroportuaire;
 j) le contrôle des usagers, des tiers et des véhicules aux abords du périmètre de l'aéroport.
 Art. 3 Missions dans le cadre de la sécurité diplomatique
@@ -46,15 +47,8 @@ c) en première urgence, les mesures de sécurité aux abords des bâtiments dip
 d) la collaboration avec les autres forces de police en cas d'engagement en relation avec des événements relevant du domaine diplomatique.
 Art. 4 Missions générales
 Les agents peuvent être appelés à exercer d'autres tâches de sécurité et de surveillance sur l'ensemble du territoire cantonal.
-Art. 5 Attributions pénales
-1 Dans le cadre de leurs missions, les agents sont chargés de veiller à l'observation des dispositions suivantes :
-a) règlement de la circulation et du parcage sur l'aéroport (art. 8, al. 2, lettre a, art. 9, lettre a, point 6, art. 12, lettres c et d, du règlement d'exploitation de l'Aéroport international
-de Genève, du 6 avril 2001);
-b) les ordres de service;
-c) les dispositions de la loi fédérale sur les amendes d'ordre, du 24 juin 1970;
-d) les dispositions de la loi fédérale sur la circulation routière (LCR), du 19 décembre 1958.
-2 Ils dressent procès-verbal en cas d'infraction.
-3 Ils dénoncent les infractions qu'ils ne sont pas habilités à poursuivre.
+Art. 5 (2) Attributions pénales
+Dans le cadre de leurs missions, les agents sont chargés de la poursuite pénale des infractions qu'ils constatent.
 
 Chapitre II Organisation
 Art. 6 Organisation interne
@@ -85,7 +79,7 @@ b) être en possession d'un certificat fédéral de capacité ou présenter une 
 c) être âgé au maximum de 35 ans au moment de l'engagement;
 d) avoir une bonne instruction générale;
 e) jouir d'une bonne réputation;
-f) être en bonne condition physique et mesurer pour les hommes au minimum 165 cm, pour les femmes au minimum 160 cm;
+f) être en bonne condition physique; (2)
 g) être au bénéfice d'un permis de conduire, catégorie B.
 2 Les candidats sont soumis à une visite médicale complète et à des examens destinés à contrôler leurs connaissances et leurs aptitudes.
 Art. 10 Promotions
@@ -98,10 +92,10 @@ compte des besoins du service.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
-
 Le règlement concernant la police de la sécurité internationale, du 13 juin 2001, est abrogé.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur avec effet au 1 er février 2005.
+
 Art. 13 Dispositions transitoires
 1 Les contrôleurs de frontière et les chefs de groupe affectés auprès du service de la police frontière sont intégrés à la police de la sécurité internationale.
 2 Ils conservent leur statut antérieur.
@@ -124,10 +118,11 @@ Entrée en vigueur
 01.02.2005
 
 28.02.2006
+31.10.2007
 
 28.02.2006
+01.11.2007
 
 Modification :
 1. n.t. : rectification selon 7C/1, B 2 05 (7)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 5, 9/1f; a. : 2/h
