@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20071001-fr-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20071101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2007)
+du 4 avril 2007 (Etat le 1er novembre 2007)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -781,8 +781,8 @@ brut
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
 30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721), du 31 août 2007
-(RO 2007 4311), du DFF du 27 sept. 2007 4643 (RO 2007 4643) et de la DGD du 28
-sept. 2007 (RO 2007 4645).
+(RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
+(RO 2007 4645) et du 31 oct. 2007 (RO 2007 5257).
 RS 632.10 annexe
 
 11
@@ -1190,7 +1190,7 @@ exempt
 
 4.50
 
-0.50
+exempt
 
 6.00
 
@@ -1511,7 +1511,7 @@ pour l’alimentation
 humaine
 pour usages techniques
 
-3.00
+1.00
 
 pour l’alimentation
 humaine sans résidus
@@ -2004,7 +2004,7 @@ fabrication du fait de leur mélange avec
 d’autres matières de base et substances.
 Une simple refonte dans des récipients
 plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
-Fractions de l'huile de palme
+Fractions de l’huile de palme
 pour la fabrication de
 produits du numéro de
 tarif 2104.1000
@@ -2028,7 +2028,7 @@ Désignation de la marchandise
 
 1511.
 
-Fractions de l'huile de palme
+Fractions de l’huile de palme
 
 1511.
 
