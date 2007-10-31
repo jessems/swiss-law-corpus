@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.111"
 title: "Feuerschutz- und Feuerwehrverordnung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101631/fr"
+version: "2007-11-01"
+source: "https://www.lexfind.ch/tolv/101637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19786"
 format: "pdf"
 ---
@@ -67,9 +67,9 @@ médicalisés inclus,
 c
 
 bâtiments occupés momentanément ou en permanence par un grand nombre de personnes,
-comme les grands magasins d'une surface de vente supérieure à 1000 m2, les bâtiments
-scolaires, les bâtiments de grande taille abritant des bureaux, les théâtres, cinémas et
-établissements de danse,
+comme les grands magasins d'une surface de vente supérieure à 1200 m2 [Teneur du 8. 8. 2007] ,
+les bâtiments scolaires, les bâtiments de grande taille abritant des bureaux, les théâtres, cinémas
+et établissements de danse,
 
 d
 
@@ -125,7 +125,7 @@ pour les personnes, comme les établissements d'hôtellerie et de restauration, 
 danse, les cinémas, les théâtres, les hôpitaux, les foyers et les bâtiments recevant du public.
 2 Elle exécute en outre des contrôles périodiques de protection contre le feu dans des bâtiments à usage
 
-artisanal mixte. [Teneur du 18. 9. 2002]
+artisanal mixte et dans des immeubles-tours. [Teneur du 8. 8. 2007]
 3 Tous les autres bâtiments seront contrôlés par leur propriétaire (auto-contrôle). [Anciens alinéas 2 et 3]
 4 Les communes peuvent, dans des cas particuliers, être chargées par l'AIB d'effectuer des contrôles.
 
@@ -636,120 +636,91 @@ incendie (AEAI)
 Toutes les normes, directives et notes explicatives mentionnées dans l’annexe 1 peuvent être obtenues
 auprès de l’Association des établissements cantonaux d’assurance incendie (AEAI), Bundesgasse 20,
 case postale, 3001 Berne (tél. 031 320 22 22; page d’accueil http://www.vkf.ch; courriel info@vkf.ch).
-Annexe 2 [Teneur du 20. 10. 2004]
+Annexe 2 [Teneur du 8. 8. 2007]
 Notices explicatives de l'Assurance immobilière du canton de Berne (AIB)
 RAM 1
 
-Feux de cheminées, édition 2002
+Feux de cheminée et de suie, état 01/2007
 
 RAM 2
 
-Ramonage – fréquence des nettoyages, édition 2002
+Délais de contrôle et de nettoyage des
+installations de chauffage, état 01/2007
 
 RAM 3
 
-Nettoyage des installations de chauffage dans les chalets d'alpage et
-les cabanes de montagne, édition 2002
+Nettoyage des installations de chauffage dans les
+chalets d’alpage et les cabanes de montagne,
+état 01/2007
 
 NPI 1
 
-Chauffages à gaz – Directives de protection incendie de l'Assurance
-immobilière du canton de Berne, édition 2002
+Installations de chauffage à gaz, état 01/2007
 
 NPI 2
 
-Installations d'extinction – Directives de protection incendie de
-l'Assurance immobilière du canton de Berne, édition 2002
+Equipement d’extinction, état 01/2007
 
 NPI 3
 
-Montage de monte-rampe d’escalier, édition 2002
+Montage de monte-rampe d’escalier, état 01/2007
 
 NPI 4
 
-Dormir dans la paille, édition 2003
+Dormir dans la paille, état 01/2007
 
 NPI 5
 
-Protection de monuments contre les incendies, édition 2004
+Protection de monuments contre les incendies,
+état 01/2007
+
+NPI 6
+
+Garages et abris d’une surface horizontale
+jusqu’à 150 m2 pour véhicules à moteur, état
+05/2007
 
 Toutes les notices explicatives mentionnées dans l’annexe 2 peuvent être obtenues auprès de l’AIB,
 Papiermühlestrasse 130, 3063 Ittigen (tél. 031 925 11 11; page d’accueil http://www.aib.ch; courriel
 info@gvb.ch).
-Annexe 3 [Teneur du 20. 10. 2004]
+Annexe 3 [Teneur du 8. 8. 2007]
 Recommandations techniques pour la protection incendie d'organisations reconnues
+–
+
+Répertoire de la protection incendie de l’AEAI, édition de l’année civile en cours
 
 –
 
-–
-
-Documentation SIA
-–
-
-81 Evaluation du risque d'incendie, édition 1984
+La protection incendie lors des travaux de soudage, coupage et techniques connexes
+(ISPS/ASS/AEAI), édition 2001
 
 –
 
-82 La résistance au feu des parties de construction métallique, édition 1985,
-compléments 1992
+Normes pour les installations électriques à basse tension «NIBT» (ASE 1000), édition 2005
 
 –
 
-83 Protection contre l'incendie dans les constructions en bois, édition 1997
-
-Publications du Centre suisse de la construction métallique (SZS)
-–
-
-Poteaux mixtes acier-béton en profilés creux carrés et rectangulaires C2.3, édition 1993
+Norme de protection contre la foudre (SN SEV 4022), édition 2004
 
 –
 
-La construction mixte acier-béton résistant au feu C2.4, édition 1997
+Directives gaz «G1» pour installations de gaz et montage d’appareils à gaz soumis à une
+pression de service jusqu’à 5 bar pour gaz naturel et mélange air-gaz liquéfié (SSIGE), édition
+2005
 
 –
 
-Résistance au feu des constructions en acier - Euro-Nomogramme, édition 1996
+Directives «G3» pour chaufferies au gaz d’une puissance nominale supérieure à 70 kW et
+pression de service jusqu’à 5 bar (SSIGE), édition 2002
 
 –
 
-Répertoire de la protection incendie de l'AEAI, édition de l'année civile en cours
-
-–
-
-Prévention des incendies causés par le soudage et autres travaux à feux nus (ISPS/ASS/AEAI),
+Directives «G5» pour les installations de panneaux radiants et d’aérothermes à gaz (SSIGE),
 édition 1997
 
 –
 
-Normes pour les installations électriques à basse tension «NIBT» (ASE 1000:2000), édition 2000
-
-–
-
-Règles pour l'estimation du risque d'explosion dans des installations situées aux emplacements
-explosibles. Répartition en zones (ASE 413307), édition 1984
-
-–
-
-Norme de protection contre la foudre (SN SEV 4022:2004) [Teneur du 20. 10. 2004]
-
-–
-
-Directives gaz G1 pour installations de gaz et montage d'appareils à gaz soumis à une pression
-de service jusqu'à 5 bar pour gaz naturel et mélange air-gaz liquéfié (SSIGE), édition 1996
-
-–
-
-Directives G3 pour chaufferies au gaz d'une puissance nominale supérieure à 70 kW et pression
-de service jusqu'à 5 bar (SSIGE), édition 1996
-
-–
-
-Liste des homologations de la Station d'essais gaz (SSIGE), édition de l'année en cours
-
-–
-
-Directives concernant l'utilisation et le stockage des bouteilles à gaz et cadres de bouteilles chez
-le consommateur dans l'industrie et l'artisanat (ASS 510.1), édition 1986
+Liste des certifications Gaz (SSIGE), édition de l’année civile en cours
 
 –
 
@@ -757,75 +728,63 @@ Directives pour les installations de citerne (CARBURA), édition 1974, modificat
 
 –
 
-Gaz liquéfiés, 1re partie – Récipients, stockage, transvasement et remplissage, directive Nº 1941
-(CFST), édition juillet 2001 [Teneur du 20. 10. 2004]
+Gaz liquéfiés, 1ère partie – Récipients, stockage, transvasement et remplissage, directive No
+1941 (CFST), édition 2005
 
 –
 
-Gaz liquéfiés, 2e partie – Utilisation domestique, artisanale et industrielle des gaz liquéfiés,
-directive No 1942 (CFST), édition 06.2000)
-–
-
-Liquides inflammables – Entreposage et manipulation, directive No 1825 (CFST), édition
-1993
+Gaz liquéfiés, 2ème partie – Utilisation domestique, artisanale et industrielle des gaz liquéfiés,
+directive No 1942 (CFST), édition 2003
 
 –
 
-Préventions des explosions – principes, prescriptions minimales, zones (SUVA), édition
-octobre 2003 [Teneur du 20. 10. 2004]
+Liquides inflammables – Entreposage et manipulation, directive No 1825 (CFST), édition 2005
 
 –
 
-Code de l'ASIT volume 1, édition 06/01 et prescriptions diverses série 600-900
-
-–
-
-Règles techniques pour la tuyauterie industrielle – RTTI (ASIT), édition 12/01
+Prévention des explosions – principes, prescriptions minimales, zones; notice No 2153 (SUVA),
+édition 2005
 
 Liste des abréviations utilisées
 AEAI
 
-Association des établissements cantonaux d'assurance incendie,
-Berne
-
-ASE
-
-Association suisse des électriciens, Zurich
-
-ASIT
-
-Association suisse d'inspection technique, Wallisellen
+Association des établissements cantonaux
+d’assurance incendie, Berne
 
 ASS
 
-Association suisse pour la technique du soudage, Bâle
+Association suisse pour la technique du soudage,
+Bâle
 
-Carbura
+CARBURA
 
-Office central suisse pour l'importation de carburants et combustibles
-liquides, Zurich
+Office central suisse pour l’importation des
+carburants et combustibles liquides, Zurich
 
 CFST
 
-Commission fédérale de coordination pour la sécurité du travail,
-Lucerne
+Commission fédérale de coordination pour la
+sécurité du travail, Lucerne
 
 ISPS
 
 Institut suisse de promotion de la sécurité, Zurich
 
-SIA
+SEV
 
-Société suisse des ingénieurs et architectes, Zurich
+Association pour l’électrotechnique, les
+technologies de l’énergie et de l’information,
+Fehraltorf
 
 SSIGE
 
-Société suisse de l'industrie du gaz et des eaux, Zurich
+Société suisse de l’industrie du gaz et des eaux,
+Zurich
 
-SUVA [Introduit le 20. 10. 2004] Caisse nationale suisse d’assurance en cas d’accidents, Lucerne
-SZS
+SUVA
 
-Centre suisse de la construction métallique, Zurich
+Caisse nationale suisse d’assurance en cas
+d’accidents, Lucerne
 
 Appendice
 11.5.1994 O
@@ -837,6 +796,7 @@ en vigueur dès le 1. 1. 1996
 20.12.2000 O
 ROB 01–9; O sur l'adaptation de la législation aux nouvelles structures dans le domaine de compétence
 de la Direction de la police et des affaires militaires; en vigueur dès le 1. 1. 2001
+
 18.9.2002 O
 ROB 02–64; en vigueur dès le 1. 1. 2003
 17.9.2003 O
@@ -848,3 +808,5 @@ ROB 03–96 (II.); O fixant les émoluments de l'administration cantonale (Ordon
 OEmo); en vigueur dès le 1. 1. 2004
 20.10.2004 O
 ROB 04–78; en vigueur dès le 1. 1. 2005
+8.8.2007 O
+ROB 07–81; en vigueur dès le 1. 11. 2007
