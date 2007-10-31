@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "2006-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20061210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20061210-it-pdf-a.pdf"
+version: "2007-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20071101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 5 dicembre 2006)
+del 7 giugno 1999 (Stato 1° novembre 2007)
 
 L’Ufficio federale dei trasporti (Ufficio federale),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
@@ -69,7 +69,14 @@ Ferrovie
 
 e.3 la parte relativa alla manutenzione commisurata alle prestazioni degli
 impianti elettrici, che ammonta a 13 ct. per treno/km e che non si applica ai
-treni a trazione termica.4
+treni a trazione termica;
+f.4
+
+la parte relativa alla manutenzione commisurata alle prestazioni degli
+impianti legati all’esercizio, alla manutenzione, al sistema d’allarme e di
+salvataggio nella galleria ferroviaria, su un tratto di almeno 30 chilometri. La
+tariffa ammonta a fr. 2.– per treno/km. 5
+
 2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
 
 corrente continua qualora sia attestata la differenza dei costi.
@@ -82,7 +89,7 @@ Per i treni che circolano più volte con la stessa composizione e agli stessi or
 sufficiente procedere a misurazioni di riferimento durante il servizio normale. In
 mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
 di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
-tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.5
+tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.6
 Art. 2
 
 Stazioni nodali
@@ -117,20 +124,16 @@ Prestazioni complementari
 1 Le stazioni di smistamento (RB/SM), nelle quali vengono offerte prestazioni di
 
 smistamento come prestazioni complementari, sono elencate nell’allegato 2.
-2 L’orario di servizio per le prestazioni complementari di smistamento nelle stazioni
-
-di smistamento è dalle 12.00 alle 4.00. Nelle stazioni di smistamento di confine le
-prestazioni complementari di smistamento si effettuano 24 ore su 24.
-3 Si considera come orario di servizio consueto su una data tratta il periodo di tempo
-
-compreso tra il primo e l’ultimo treno passeggeri riportato nell’orario ufficiale. Da
 3
 4
 5
+6
 
 2
 
 Introdotta n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
+Introdotta n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 2007
+(RU 2007 4801).
 Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
 salva la riserva dell’art. 4a (RU 2002 196).
 Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
@@ -140,6 +143,12 @@ Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
 742.122.4
 
+2 L’orario di servizio per le prestazioni complementari di smistamento nelle stazioni
+di smistamento è dalle 12.00 alle 4.00. Nelle stazioni di smistamento di confine le
+prestazioni complementari di smistamento si effettuano 24 ore su 24.
+3 Si considera come orario di servizio consueto su una data tratta il periodo di tempo
+
+compreso tra il primo e l’ultimo treno passeggeri riportato nell’orario ufficiale. Da
 lunedì a venerdì le tratte atte al traffico merci devono essere aperte di norma dalle
 4.00. Il servizio viene effettuato 24 ore su 24 sulle tratte elencate nell’allegato 3.
 Art. 4
@@ -164,13 +173,18 @@ a richiesta degli interessati, devono essere loro inviate o messe a disposizione
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
 
 gestore dell’infrastruttura.
-Art. 4a6
+Art. 4a7
 
 Disposizioni transitorie della modifica del 9 ottobre 2001
 
 La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
 traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del
-18 dicembre 19957 sulle indennità, dal 1° gennaio 2003.
+18 dicembre 19958 sulle indennità, dal 1° gennaio 2003.
+Art. 4b9
+
+Disposizione transitoria relativa alla modifica del 3 settembre 2007
+
+Fino all’8 dicembre 2007 la tariffa di cui all’articolo 1 capoverso 1 lettera f ammonta a fr. 1.31 per treno/km.
 Art. 5
 
 Entrata in vigore
@@ -178,12 +192,15 @@ Entrata in vigore
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 1° gennaio 1999.
 
-6
 7
+8
+9
 
 Introdotto dal n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2002 196).
 RS 742.101.1
+Introdotto n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 2007
+(RU 2007 4801).
 
 3
 
@@ -191,7 +208,7 @@ RS 742.101.1
 
 Ferrovie
 
-Allegato 18
+Allegato 110
 (art. 2 cpv. 3)
 Si considerano grandi stazioni nodali ai sensi dell’articolo 2 capoverso 2:
 Scartamento normale:
@@ -258,7 +275,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
-8
+10
 
 4
 
@@ -301,7 +318,7 @@ Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall�
 
 Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
-Allegato 29
+Allegato 211
 (art. 3 cpv. 1)
 Si considerano stazioni di smistamento:
 Basel RB
@@ -313,7 +330,7 @@ RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
 Olten RB (compreso l’impianto di smistamento di Däniken)
 Rotkreuz
 
-9
+11
 
 Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall’11 dic. 2005
 (RU 2005 4521).
@@ -324,7 +341,7 @@ Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall�
 
 Ferrovie
 
-Allegato 310
+Allegato 312
 (art. 3 cpv. 3)
 Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
 La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
@@ -336,7 +353,7 @@ Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – C
 (frontiera)
 Giubiasco – Pino (frontiera)
 
-10
+12
 
 6
 
