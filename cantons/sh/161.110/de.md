@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "161.110"
 title: "Dekret über die Einteilung des Kantons Schaffhausen in Wahlkreise für die Wahl des Kantonsrates und die Zahl der in diesen Wahlkreisen zu wählenden Mitglieder"
 lang: "de"
-version: "2003-11-28"
-source: "https://www.lexfind.ch/tolv/73334/de"
+version: "2007-11-02"
+source: "https://www.lexfind.ch/tolv/73336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14505"
 format: "pdf"
 ---
@@ -80,67 +80,67 @@ Total
 
 2 Bei den aus mehreren Gemeinden bestehenden Wahlkreisen gilt die erstgenannte Gemeinde als Hauptort.
 
-§ 3
-Die 80 Sitze des Kantonsrates werden den sechs Wahlkreisen nach ihrer Einwohnerzahl zugeteilt. Bei Wahlkreisen mit den grössten Restzahlen
+§ 3 2)
+Die 60 Sitze des Kantonsrates werden den sechs Wahlkreisen nach ihrer Einwohnerzahl zugeteilt. Bei Wahlkreisen mit den grössten Restzahlen
 wird auf die nächste ganze Zahl aufgerundet. Demnach ergibt sich folgende Sitzverteilung:
-Wohnbevölkerung 73'392 : 80 = 917,4
+Wohnbevölkerung 73'392 : 60 = 1223,2
 1.
 
 Wahlkreis Schaffhausen
-33'628 : 917,4
+33'628 : 1223,2
 
-= 36,6558
+= 27,4918
 
-37 Sitze
+28 Sitze
 
 2.
 
 Wahlkreis Klettgau
-14'587 : 917,4
+14'587 : 1223,2
 
-= 15,9004
+= 11,9253
 
-16 Sitze
-
-3.
+12 Sitze
 
 Wahlkreis Neuhausen
-9'959 : 917,4
+9'959 : 1223,2
 
-= 10,8557
+= 8,1418
 
-11 Sitze
+8 Sitze
 
 4.
 
 Wahlkreis Reiat
-8'839 : 917,4
+8'839 : 1223,2
 
-= 9,6348
+= 7,2261
 
-10 Sitze
+7 Sitze
 
 5.
 
 Wahlkreis Stein
-4'986 : 917,4
+4'986 : 1223,2
 
-= 5,4349
+= 4,0762
 
-5 Sitze
-
-6.
+4 Sitze
 
 Wahlkreis Buchberg-Rüdlingen
-1'393 : 917,4
+1'393 : 1223,2
 
-= 1,5184
+= 1,1388
 
 1 Sitz
 
+3.
+
+6.
+
 Total
 
-80 Sitze
+60 Sitze
 
 § 4
 1 Dieses Dekret tritt mit der Veröffentlichung im Amtsblatt in Kraft 1) und findet erstmals Anwendung bei der Gesamterneuerung des
@@ -151,3 +151,5 @@ Kantonsrates im Jahre 2004. Es ist in die kantonale Gesetzessammlung aufzunehmen
 Fussnoten:
 Amtsblatt 2003, S. 1677
 1) In Kraft getreten am 28. November 2003 (Amtsblatt 2003, S. 1677).
+2) Fassung gemäss D vom 29. Oktober 2007, in Kraft getreten am 2. November
+2007 (Amtsblatt 2007, S. 1597).
