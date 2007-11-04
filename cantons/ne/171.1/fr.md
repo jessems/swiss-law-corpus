@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.1"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/61414/fr"
+version: "2007-11-05"
+source: "https://www.lexfind.ch/tolv/61416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11606"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les communes (LCo)
 
 Etat au
-er
-1 octobre 2007
+5 novembre 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -393,8 +392,6 @@ Conseil communal
 Composition et
 mode d'élection
 
-Bureau
-
 Art. 2612)
 
 1
@@ -405,6 +402,8 @@ Le Conseil communal se compose de trois, cinq ou sept membres.
 
 Le nombre de membres du Conseil communal et leur mode d'élection sont
 fixés par le règlement de la commune.
+Bureau
+
 Art. 27 1Le Conseil communal élit, chaque année ou pour la période
 administrative, son bureau dont les membres sortants sont immédiatement
 rééligibles.
@@ -990,7 +989,8 @@ chacun d'eux, la procédure relative à leur fonctionnement;
 e) la participation de chaque membre à la constitution du capital, aux
 bénéfices et aux déficits;
 f) la procédure relative à l'admission et à la sortie d'un membre;
-g) la procédure de liquidation en cas de dissolution.
+g) la procédure de liquidation en cas de dissolution;
+h) la suppléance éventuelle au sein du Conseil intercommunal.
 4
 
 Pour les syndicats régionaux, il contient en outre nécessairement l'énumération
@@ -1014,7 +1014,7 @@ Conseil général adoptant le règlement général le précise expressément.
 34)
 
 Teneur selon L du 26 juin 1989 (RSN 150.10)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+Teneur selon L du 24 juin 1996 (FO 1996 No 49) et L du 4 septembre 2007 (FO 2007 N° 68)
 36)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 35)
@@ -1054,14 +1054,17 @@ Conseil
 intercommunal
 A. Composition
 
-Art. 7339) Le Conseil intercommunal se compose de représentants des
+Art. 7339) 1Le Conseil intercommunal se compose de représentants des
 communes membres, soit:
 a) d'un conseiller communal en charge désigné par le Conseil communal,
 dans chacune des communes membres;
 b) éventuellement d'autres personnes choisies parmi les électeurs
 communaux; le règlement général fixe leur nombre et la procédure de
 nomination.
+2
 
+Chaque représentant a, si le règlement général du syndicat le prévoit, un
+suppléant désigné ou élu selon la même procédure.
 B. Durée du
 mandat
 
@@ -1092,18 +1095,14 @@ D. Décisions
 Art. 7640) 1Sauf dispositions contraires de la loi ou du règlement général, les
 décisions sont prises à la majorité simple des membres présents du Conseil
 intercommunal.
-2
-
-Dans le Conseil régional et pour les décisions relatives à des tâches
-secondaires, la majorité requise est calculée sur les représentants présents des
-communes concernées.
 
 37)
 
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 39)
-Teneur selon L du 31 janvier 2007 (FO 2007 No 11) avec effet au 15 août 2007
+Teneur selon L du 31 janvier 2007 (FO 2007 No 11) avec effet au 15 août 2007 et L du 4
+septembre 2007 (FO 2007 N° 68)
 40)
 Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 38)
@@ -1111,6 +1110,11 @@ Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 15
 
 171.1
+2
+
+Dans le Conseil régional et pour les décisions relatives à des tâches
+secondaires, la majorité requise est calculée sur les représentants présents des
+communes concernées.
 Conseil régional
 Incompatibilités
 relatives
@@ -1190,10 +1194,6 @@ communes concernées.
 Les décisions du Conseil intercommunal sont soumises à la sanction du
 Conseil d'Etat dans les cas et aux conditions fixés par la loi pour les décisions
 du Conseil général.
-Ressources
-
-Art. 80 Le syndicat intercommunal n'a pas le droit de lever des impôts. En
-revanche, il peut percevoir des contre-prestations pour les services qu'il rend.
 
 41)
 
@@ -1214,6 +1214,11 @@ Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 16
 
 171.1
+Ressources
+
+Art. 80 Le syndicat intercommunal n'a pas le droit de lever des impôts. En
+revanche, il peut percevoir des contre-prestations pour les services qu'il rend.
+
 Budget
 Comptes
 
@@ -1284,12 +1289,6 @@ Art. 87 Les fonds à destination spéciale, provenant notamment de dons et
 legs et dont le but ne peut plus être rempli conformément aux dispositions
 testamentaires, seront incorporés au bilan de la commune.
 
-Fonds de réserve
-et de secours des
-communes
-
-Art. 88 Le fonds de réserve et de secours des communes est supprimé.
-
 47)
 48)
 
@@ -1299,12 +1298,13 @@ Introduit par L du 28 avril 1980 (RLN VII 660)
 17
 
 171.1
+Fonds de réserve
+et de secours des
+communes
 Assemblée
 générale
 
-Art. 89 Les communes qui, lors de l'entrée en vigueur de la présente loi, ne
-possèdent pas un Conseil général électif, conserveront leur assemblée
-générale jusqu'à la fin de la période administrative en cours.
+Art. 88 Le fonds de réserve et de secours des communes est supprimé.
 
 Institutions déjà
 existantes
@@ -1313,6 +1313,10 @@ Art. 90 Les institutions intercommunales déjà existantes, que leurs
 caractéristiques apparentent aux syndicats intercommunaux régis par les
 articles 66 et suivants de la présente loi, devront être adaptées à celle-ci dans
 les cinq ans à compter de son entrée en vigueur.
+
+Art. 89 Les communes qui, lors de l'entrée en vigueur de la présente loi, ne
+possèdent pas un Conseil général électif, conserveront leur assemblée
+générale jusqu'à la fin de la période administrative en cours.
 
 TITRE VIII
 Dispositions finales
