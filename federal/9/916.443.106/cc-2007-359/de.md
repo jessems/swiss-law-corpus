@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2007-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071031-de-pdf-a.pdf"
+version: "2007-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 31. Oktober 2007)
+vom 16. Mai 2007 (Stand am 6. November 2007)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -252,8 +252,8 @@ und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beit
 
 4
 
-Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385) und vom
-29. Okt. 2007 (AS 2007 5053).
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
+29. Okt. 2007 (AS 2007 5053) und 30. Okt. 2007 (AS 2007 5051).
 
 916.443.106
 
@@ -381,6 +381,12 @@ Kategorie
 
 EU-Erlass
 
+Entscheidung 2007/25/EG der Kommission vom
+22. Dezember 2006 hinsichtlich bestimmter Massnahmen zum
+Schutz gegen die hoch pathogene Aviäre Influenza und zur
+Regelung der Verbringung von Heimvögeln, die von ihren
+Besitzern aus Drittländern mitgeführt werden
+(ABl. L 8 vom 13.1.2007, S. 29)
 10. Kaninchenfleisch,
 Fleisch von freilebendem
 Wild und Zuchtwild
@@ -420,6 +426,16 @@ Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
 
+7
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 12. tierische Nebenprodukte
 
 Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
@@ -431,16 +447,6 @@ Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
-
-7
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 13. Gülle
 
@@ -469,6 +475,12 @@ Erzeugnissen auf Milchbasis und Rohmilch für den
 menschlichen Verzehr in die Gemeinschaft
 (ABl. L 154 vom 30.4.2004, S. 76)
 
+8
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
 2. Zugelassene Betriebe in Drittstaaten
 Kategorie
 
@@ -491,17 +503,6 @@ Entscheidung 2006/168/EG der Kommission vom
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der
 Entscheidung 2005/217/EG
 (ABl. L 57 vom 28.2.2006, S. 19)
-
-8
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
-
 zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
 Kommission vom 23. Oktober 2006 zur Anpassung einiger
 Verordnungen, Beschlüsse und Entscheidungen in den
@@ -509,6 +510,7 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
+
 2. Equidensperma
 
 Entscheidung 2004/616/EG der Kommission vom 26. Juli 2004
@@ -532,6 +534,16 @@ Entscheidung 2006/766/EG der Kommission vom
 und Gebiete, aus denen die Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist
 (ABl. L 320 vom 18.11.2006,, S. 53)
 
+9
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 4. Gelatine
 
 Entscheidung 2001/556/EG der Kommission vom 11. Juli 2001
@@ -546,16 +558,6 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
-
-9
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 5. Tierdärme, Mägen
 und Blasen
@@ -596,6 +598,16 @@ Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 
+10
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
 8. Kaninchen- und
 Zuchtwildfleisch,
 Straussenvögelfleisch
@@ -612,16 +624,6 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
-
-10
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
 
 9. Wildfleisch
 
@@ -651,6 +653,16 @@ Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 
+11
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 11. Fleischerzeugnisse
 
 Entscheidung 97/569/EG der Kommission vom 16. Juli 1997
@@ -664,16 +676,6 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
-
-11
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 12. Milch
 
@@ -713,6 +715,16 @@ zuletzt geändert durch Entscheidung der Kommission vom
 2002/613/EG hinsichtlich der zugelassenen Schweinebesamungsstationen Kanadas
 (ABl. L 7 vom 12.1.2007, S. 20)
 
+12
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
 15. Erzeugnisse tierischen
 Ursprungs
 
@@ -726,16 +738,6 @@ Entscheidung 2002/994/EG über Schutzmassnahmen
 betreffend aus China eingeführte Erzeugnisse tierischen
 Ursprungs
 (ABl. L 193 vom 23.7.2005, S. 41)
-
-12
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
 
 16. Fischerei- und
 Aquakulturerzeugnisse
@@ -779,6 +781,12 @@ den in der Verordnung (EG) Nr. 2076/2005 der Kommission
 aufgeführten Drittländern
 (ABl. L 68 vom 8.3.2007, S. 10)
 
+13
+
+916.443.106
+
+Landwirtschaft
+
 3. Verzeichnis der Erlasse der EG über amtstierärztliche Zeugnisse
 Kategorie
 
@@ -799,16 +807,6 @@ Richtlinie 90/426/EWG des Rates vom 26. Juni 1990 zur
 Festlegung der tierseuchenrechtlichen Vorschriften für das
 Verbringen von Equiden und für ihre Einfuhr aus Drittländern
 (ABl. L 224 vom 18.8.1990, S. 42)
-
-13
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 3. registrierte Pferde
 
@@ -842,6 +840,16 @@ Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 
+14
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
 5. Schlachtequiden
 
 Entscheidung 93/196/EWG der Kommission vom
@@ -855,16 +863,6 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
-
-14
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
 
 6. registrierte Zucht- und
 Nutzequiden
@@ -898,6 +896,16 @@ anderen Drittland gemäss Artikel 9 Absatz 1 der Richtlinie
 91/496/EWG des Rates
 (ABl. L 232 vom 30.8.2001, S. 28)
 
+15
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 8. Geflügel und Bruteier
 
 Entscheidung 2006/696/EG der Kommission vom
@@ -912,16 +920,6 @@ Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
-
-15
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 9. lebende Laufvögel und
 ihre Bruteier
@@ -964,6 +962,16 @@ den in der Verordnung (EG) Nr. 2076/2005 der Kommission
 aufgeführten Drittländern
 (ABl. L 68 vom 8.3.2007, S. 10)
 
+16
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
 12. Fische, ihre Eier
 und Gameten
 
@@ -980,16 +988,6 @@ Verzehr bestimmten lebenden Fischen und Weichtieren aus
 den in der Verordnung (EG) Nr. 2076/2005 der Kommission
 aufgeführten Drittländern
 (ABl. L 68 vom 8.3.2007, S. 10)
-
-16
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
 
 13. Rinderembryone
 
@@ -1026,6 +1024,16 @@ zuletzt geändert durch Entscheidung der Kommission vom
 2002/613/EG hinsichtlich der zugelassenen Schweinebesamungsstationen Kanadas
 (ABl. L 7 vom 12.1.2007, S. 20)
 
+17
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 16. Equidensperma
 
 Entscheidung 96/539/EG der Kommission vom
@@ -1039,16 +1047,6 @@ die Einfuhr von Equidensperma aus Drittländern zugelassenen
 Entnahmestationen und zur Änderung der Entscheidungen
 96/539/EG und 96/540/EG
 (ABl. L 94 vom 14.4.2000, S. 35)
-
-17
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
 
 17. Eizellen und Embryonen
 von Equiden
@@ -1096,16 +1094,6 @@ Kommission vom 23. März 2007 zur Festlegung der Veterinärbedingungen für die 
 Gemeinschaft sowie der dafür geltenden Quarantänebedingungen
 (ABl. L 84 vom 24.3.2007, S. 7)
 
-20. Hunde, Katzen und
-Frettchen
-
-Entscheidung 2005/64/EG der Kommission vom
-26. Januar 2005 zur Umsetzung der Richtlinie 92/65/EWG des
-Rates hinsichtlich der Einfuhrbedingungen für Katzen, Hunde
-und Frettchen für zugelassene Einrichtungen, Institute oder
-Zentren
-(ABl. L 27 vom 29.1.2005, S. 48)
-
 18
 
 916.443.106
@@ -1115,6 +1103,22 @@ EDAV-Kontrollverordnung
 Kategorie
 
 EU-Erlass
+
+Entscheidung 2007/25/EG der Kommission vom
+22. Dezember 2006 hinsichtlich bestimmter Massnahmen zum
+Schutz gegen die hoch pathogene Aviäre Influenza und zur
+Regelung der Verbringung von Heimvögeln, die von ihren
+Besitzern aus Drittländern mitgeführt werden
+(ABl. L 8 vom 13.1.2007, S. 29)
+20. Hunde, Katzen und
+Frettchen
+
+Entscheidung 2005/64/EG der Kommission vom
+26. Januar 2005 zur Umsetzung der Richtlinie 92/65/EWG des
+Rates hinsichtlich der Einfuhrbedingungen für Katzen, Hunde
+und Frettchen für zugelassene Einrichtungen, Institute oder
+Zentren
+(ABl. L 27 vom 29.1.2005, S. 48)
 
 21. Geflügelfleisch
 
@@ -1149,6 +1153,16 @@ Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 
+19
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
+
 23. Fleischerzeugnisse
 
 Entscheidung 2005/432/EG der Kommission vom 3. Juni 2005
@@ -1165,21 +1179,11 @@ Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaf
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
-
-19
-
-916.443.106
-
-Kategorie
-
-Landwirtschaft
-
-EU-Erlass
-
 Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
+
 24. Hackfleisch und
 Fleischzubereitungen
 
@@ -1198,6 +1202,16 @@ Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
+
+20
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
 
 25. Milch
 
@@ -1229,16 +1243,6 @@ oder der vorübergehenden Lagerung von Tierdärmen in der
 Gemeinschaft
 (ABl. L 151 vom 30.4.2004, S. 65)
 
-20
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
-
 27. tierische Nebenprodukte
 
 Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
@@ -1259,6 +1263,16 @@ Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
+
+21
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
 
 28. Fotogelatine
 
@@ -1303,24 +1317,23 @@ Entscheidung 2006/236/EG der Kommission vom
 21. März 2006 über Sondervorschriften für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Indonesien
 (ABl. L 83 vom 22.3.2006, S. 16)
-
-21
-
-916.443.106
-
-Landwirtschaft
-
-Kategorie
-
-EU-Erlass
-
-32. Fischereierzeugnisse
-
 Entscheidung 2006/199/EG der Kommission vom
 22. Februar 2006 mit Sonderbedingungen für die Einfuhr von
 Fischereierzeugnissen aus den Vereinigten Staaten von
 Amerika
 (ABl. L 71 vom 10.3.2006, S. 17)
+
+32. Fischereierzeugnisse
+
+22
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
 
 33. bestimmte Weichtiere,
 ihre Eier und Gameten
@@ -1339,11 +1352,12 @@ Verordnung (EG) Nr. 2076/2005 der Kommission aufgeführten
 Drittländern
 (ABl. L 68 vom 8.3.2007, S. 10)
 
-22
-
-EDAV-Kontrollverordnung
+23
 
 916.443.106
+
+Landwirtschaft
+
 Anhang 2
 (Art. 5 und 6)
 
@@ -1415,11 +1429,11 @@ Knochen und Stirnbeinzapfen, roh, entfettet, einfach bearbeitet (aber
 nicht zugeschnitten), mit Säure behandelt oder entleimt; Mehl und
 Abfälle dieser Stoffe
 
-23
+24
+
+EDAV-Kontrollverordnung
 
 916.443.106
-
-Landwirtschaft
 
 Zolltarifnummer
 
@@ -1493,11 +1507,11 @@ Hörner, Geweihe, Hufe und Klauen von Huftieren, Krallen und
 Schnäbel von Vögeln, roh oder einfach bearbeitet, aber nicht
 zugeschnitten
 
-24
-
-EDAV-Kontrollverordnung
+25
 
 916.443.106
+
+Landwirtschaft
 
 Zolltarifnummer
 
@@ -1546,6 +1560,8 @@ ex 3502.1110/2000
 ex 4101/4102;
 4103.3000/9000
 
+26
+
 Bienenwachs zur Verwendung in der Imkerei
 Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf der Grundlage dieser
 Erzeugnisse; andere Zubereitungen und Konserven aus Fleisch,
@@ -1577,11 +1593,9 @@ Gelatine tierischen Ursprungs; Kollagen und andere tierische
 Eiweissstoffe
 Rohe Häute und Felle von Huftieren und Vögeln
 
-25
+EDAV-Kontrollverordnung
 
 916.443.106
-
-Landwirtschaft
 
 Zolltarifnummer
 
@@ -1619,4 +1633,10 @@ tierpathogene Keime, Erzeugnisse, die tierisches Blut enthalten und
 immunologische Erzeugnisse, ausgenommen medizinische Produkte
 für den Endverbrauch
 
-26
+27
+
+916.443.106
+
+28
+
+Landwirtschaft
