@@ -4,8 +4,8 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan"
 lang: "de"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-de-pdf-a.pdf"
+version: "2007-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.17
 
-vom 18. Januar 2006 (Stand am 30. Mai 2007)
+vom 18. Januar 2006 (Stand am 13. November 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -303,88 +303,11 @@ Aussenhandel
 Anhang 24
 (Art. 2 Abs. 1)
 
-Personen, gegen die sich das Ein- und
-Durchreiseverbot richtet
-1.
-
-Name, Vorname: Almatow, Sakirdschan
-Geschlecht: männlich
-Titel, Dienststellung: Ehemaliger Innenminister
-Adresse: Taschkent, Usbekistan
-Geburtsdatum: 10. Oktober 1949
-Geburtsort: Taschkent, Usbekistan
-Passnummer oder ID-Nummer: Passnummer DA 0002600 (Diplomatenpass)
-Staatsangehörigkeit: usbekisch
-
-2.
-
-Name, Vorname: Mulladschonow, Tochir Ochunowitsch
-Andere Schreibweise des Namens: Mulladschanow
-Geschlecht: männlich
-Titel, Dienststellung: Ehemaliger Erster Stellvertretender Innenminister
-Adresse: Taschkent, Usbekistan
-Geburtsdatum: 10. Oktober 1950
-Geburtsort: Ferghana, Usbekistan
-Passnummer oder ID-Nummer: Passnummer DA 0003586 (Diplomatenpass), gültig bis 5. November 2009
-Staatsangehörigkeit: usbekisch
-
-3.
-
-Name, Vorname: Mirsajew, Ruslan
-Geschlecht: männlich
-Titel, Dienststellung: Verteidigungsminister, ehemaliger Staatsberater im
-Nationalen Sicherheitsrat
-
-4.
-
-Name, Vorname: Ergaschew, Pawel Islamowitsch
-Geschlecht: männlich
-Titel, Dienststellung: Oberst, Kommandant der «Center»-Militärbrigade
+Personen, gegen die sich das Ein- und Durchreiseverbot richtet
+Dieser Anhang enthält zurzeit keine Einträge.
 
 4
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 24. Mai 2007 (AS 2007 2427).
-
-Massnahmen gegenüber Usbekistan
-
-5.
-
-946.231.17
-
-Name, Vorname: Mamo, Wladimir Adolfowitsch
-Geschlecht: männlich
-Titel, Dienststellung: Generalmajor, Stellvertretender Kommandant, Sondereinsatzbrigade des Verteidigungsministeriums
-
-6.
-
-Name, Vorname: Pak, Gregori
-Geschlecht: männlich
-Titel, Dienststellung: Oberst, Kommandant der Schnelleinsatzbrigade des
-Innenministeriums (Einheit 7332)
-
-7.
-
-Name, Vorname: Tadschijew, Waleri
-Geschlecht: männlich
-Titel, Dienststellung: Oberst, Kommandant der autonomen Einheit für Sondereinsätze des Innenministeriums (Einheit 7351)
-
-8.
-
-Name, Vorname: Inojatow, Rustam Raulowitsch
-Geschlecht: männlich
-Titel, Dienststellung: Leiter des SNB (Staatssicherheitsdienst)
-Adresse: Taschkent, Usbekistan
-Geburtsdatum: 22. Juni 1944
-Geburtsort: Scherabad, Usbekistan
-Passnummer oder ID-Nummer: Passnummer DA 0003171 (Diplomatenpass); ferner Diplomatenpass mit Passnummer 0001892 (war bis 15. September 2004 gültig)
-Staatsangehörigkeit: usbekisch
-
-7
-
-946.231.17
-
-8
-
-Aussenhandel
+Fassung gemäss Ziff. I der V des EVD vom 6. Nov. 2007 (AS 2007 5191).
