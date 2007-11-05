@@ -4,15 +4,15 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordinanza del 18 gennaio 2006 che istituisce provvedimenti nei confronti dell'Uzbekistan"
 lang: "it"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-it-pdf-a.pdf"
+version: "2007-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordinanza
 che istituisce provvedimenti nei confronti dell’Uzbekistan
-del 18 gennaio 2006 (Stato 30 maggio 2007)
+del 18 gennaio 2006 (Stato 13 novembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -61,7 +61,7 @@ RU 2006 189
 1
 RS 946.231
 2
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
 stato tenuto conto in tutto il presente testo
 
@@ -317,91 +317,10 @@ Allegato 25
 (art. 2 cpv. 1)
 
 Persone interessate dal divieto di entrata e di transito
-1.
-
-Cognome, nome: Almatov, Zakirjan
-Sesso: maschile
-Titolo, funzione: ex ministro dell’interno
-Indirizzo: Tashkent, Uzbekistan
-Data di nascita: 10 ottobre 1949
-Luogo di nascita: Tashkent, Uzbekistan
-Numero del passaporto o della carta d’identità: passaporto diplomatico
-numero DA 0002600
-Nazionalità: usbeco
-
-2.
-
-Cognome, nome: Mullajonov, Tokhir Okhunovich
-Altra grafia del cognome: Mullajonov
-Sesso: maschile
-Titolo, funzione: ex primo viceministro dell’interno
-Indirizzo: Tashkent, Uzbekistan
-Data di nascita: 10 ottobre 1950
-Luogo di nascita: Ferghana, Uzbekistan
-Numero del passaporto o della carta d’identità: passaporto diplomatico
-numero DA 0003586 valido fino al 5 novembre 2009
-Nazionalità: usbeco
-
-3.
-
-Cognome, nome: Mirzaev, Ruslan
-Sesso: maschile
-Titolo, funzione: ministro della Difesa, ex consigliere di stato presso il Consiglio di sicurezza nazionale
-
-4.
-
-Cognome, nome: Ergashev, Pavel Islamovich
-Sesso: maschile
-Titolo, funzione: colonnello, comandante della brigada «Centro»
+Al momento il presente allegato non contiene iscrizioni.
 
 5
 
 6
 
-Nuovo testo giusta il n. I dell’O del DFE del 24 mag. 2007 (RU 2007 2427).
-
-Provvedimenti nei confronti dell’Uzbekistan
-
-5.
-
-946.231.17
-
-Cognome, nome: Mamo, Vladimir Adolfovich
-Sesso: maschile
-Titolo, funzione: generale maggiore, vicecomandante, brigata delle Forze
-speciali del Ministero della difesa
-
-6.
-
-Cognome, nome: Pak, Gregori
-Sesso: maschile
-Titolo, funzione: colonnello, comandante della brigata di reazione rapida del
-ministero dell’Interno (unità 7332)
-
-7.
-
-Cognome, nome: Tadzhiev, Valeri
-Sesso: maschile
-Titolo, funzione: colonnello, comandante del distaccamento autonome delle
-forze speciali del ministero dell’Interno (unità 7351)
-
-8.
-
-Cognome, nome: Inoyatov, Rustam Raulovich
-Sesso: maschile
-Titolo, funzione: capo dell’SNB (servizio di sicurezza nazionale)
-Indirizzo: Tashkent, Uzbekistan
-Data di nascita: 22 giugno 1944
-Luogo di nascita: Sherabad, Uzbekistan
-Numero del passaporto o della carta d’identità: passaporto diplomatico
-numero DA 0003171; inoltre passaporto diplomatico numero 0001892 (già
-valido fino al 15 settembre 2004)
-Nazionalità: usbeco
-
-7
-
-946.231.17
-
-8
-
-Commercio con l'estero
+Nuovo testo giusta il n. I dell’O del DFE del 6 nov. 2007 (RU 2007 5191).
