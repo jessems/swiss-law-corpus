@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2007-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071031-it-pdf-a.pdf"
+version: "2007-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 31 ottobre 2007)
+del 16 maggio 2007 (Stato 6 novembre 2007)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,8 +261,8 @@ a motivo dell’adesione della Bulgaria e della Romania
 
 4
 
-Aggiornato dai n. I delle O del DFE del 5 set. 2007 (RU 2007 4385) e del 29 ott. 2007
-(RU 2007 5053).
+Aggiornato dai n. I delle O del DFE del 5 set. 2007 (RU 2007 4385), del 29 ott. 2007
+(RU 2007 5053) e del 30 ott. 2007 (RU 2007 5051).
 
 916.443.106
 
@@ -383,19 +383,24 @@ di sperma, ovuli ed embrioni della specie equina e che
 modifica le decisioni 93/195/CEE e 94/63/CE
 (GU L 73 del 11.3.2004, pag. 1)
 
-9. volatili diversi
-dal pollame
+9. volatili diversi dal pollame
 
 Decisione 2000/666/CE della Commissione, del
 16 ottobre 2000, relativa alle condizioni di polizia sanitaria,
 alla certificazione veterinaria e alle condizioni di quarantena
 per l’importazione di volatili diversi dal pollame
-(GU L 278 del 31.10.2000 pag. 26)
-modificato in ultimo dal Regolamento (CE) n. 318/2007 della
+(GU L 278 del 31.10.2000, pag. 26)
+modificata in ultimo dal Regolamento (CE) n. 318/2007 della
 Commissione, del 23 marzo 2007, che stabilisce le condizioni
 di polizia sanitaria per le importazioni nella Comunità di
 determinati volatili e le relative condizioni di quarantena
 (GU L 84 del 24.3.2007, pag. 7)
+Decisione 2007/25/CE della Commissione, del
+22 dicembre 2006, relativa a talune misure di protezione contro
+l’influenza aviaria ad alta patogenicità e ai movimenti di
+volatili al seguito dei rispettivi proprietari all’interno della
+Comunità
+(GU L 8 del 13.1.2007, pag. 29)
 
 10. carni di selvaggina, carni
 di selvaggina di allevamento
@@ -407,13 +412,6 @@ polizia sanitaria e di certificazione veterinaria per
 l’importazione dai paesi terzi di carni di selvaggina, carni di
 selvaggina di allevamento e carni di coniglio e che abroga le
 decisioni 97/217/CE, 97/218/CE, 97/219/CE e 97/220/CE
-(GU L 251 del 6.10.2000 pag. 1)
-modificato in ultimo dal Regolamento (CE) n. 1792/2006
-della Commissione, del 23 ottobre 2006 , che adegua un certo
-numero di regolamenti e decisioni in materia di libera
-circolazione delle merci, libera circolazione delle persone,
-politica di concorrenza, agricoltura (normativa veterinaria e
-fitosanitaria), pesca, politica dei trasporti, fiscalità, statistiche,
 
 6
 
@@ -425,6 +423,13 @@ Categoria
 
 Testo normativo comunitario
 
+(GU L 251 del 6.10.2000 pag. 1)
+modificato in ultimo dal Regolamento (CE) n. 1792/2006
+della Commissione, del 23 ottobre 2006 , che adegua un certo
+numero di regolamenti e decisioni in materia di libera
+circolazione delle merci, libera circolazione delle persone,
+politica di concorrenza, agricoltura (normativa veterinaria e
+fitosanitaria), pesca, politica dei trasporti, fiscalità, statistiche,
 politica sociale e occupazione, ambiente, unione doganale e
 relazioni esterne, a motivo dell’adesione della Bulgaria e della
 Romania
@@ -477,15 +482,6 @@ materiali di categoria 3 e dello stallatico utilizzati negli
 impianti di compostaggio
 (GU L 117 del 13.5.2003 pag. 10)
 
-14. gelatina fotografica
-
-Decisione 2004/407/CE della Commissione del 26 aprile 2004
-recante norme sanitarie e di certificazione transitorie a norma
-del regolamento (CE) n. 1774/2002 del Parlamento europeo e
-del Consiglio relative all’importazione di gelatina fotografica
-da alcuni paesi terzi
-(GU L 151 del 30.4.2004 pag. 63)
-
 7
 
 916.443.106
@@ -495,6 +491,15 @@ Agricoltura
 Categoria
 
 Testo normativo comunitario
+
+14. gelatina fotografica
+
+Decisione 2004/407/CE della Commissione del 26 aprile 2004
+recante norme sanitarie e di certificazione transitorie a norma
+del regolamento (CE) n. 1774/2002 del Parlamento europeo e
+del Consiglio relative all’importazione di gelatina fotografica
+da alcuni paesi terzi
+(GU L 151 del 30.4.2004 pag. 63)
 
 15. latte
 
@@ -546,12 +551,6 @@ in provenienza da paesi terzi
 (GU L 278 del 27.08.2004, pag. 64)
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
-concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
-pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
-e occupazione, ambiente, unione doganale e relazioni esterne,
-a motivo dell’adesione della Bulgaria e della Romania
-(GU L 362 del 20.12.2006, pag. 1)
 
 8
 
@@ -563,6 +562,12 @@ Categoria
 
 Testo normativo comunitario
 
+numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
+concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
+pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
+e occupazione, ambiente, unione doganale e relazioni esterne,
+a motivo dell’adesione della Bulgaria e della Romania
+(GU L 362 del 20.12.2006, pag. 1)
 3. molluschi bivalvi,
 echinodermi, tunicati,
 gasteropodi marini
@@ -616,6 +621,16 @@ per l’organizzazione di controlli ufficiali sui prodotti di origine
 animale destinati al consumo umano
 (GU L 139 del 30.4.2004, pag. 206)
 
+9
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 7. carni fresche di pollame
 
 Decisione 97/4/CE della Commissione del 12 dicembre 1996
@@ -625,24 +640,13 @@ fresche di pollame
 (GU L 2 del 4.1.1997, pag. 6)
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circola-
-
-9
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo comunitario
-
-zione delle merci, libera circolazione delle persone, politica di
+numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
 concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
 pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
 e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
+
 8. carni di coniglio e di
 selvaggina d’allevamento
 
@@ -687,12 +691,6 @@ di carni macinate e preparazioni di carni
 (GU L 281 del 4.11.1999, pag. 82)
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
-concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
-pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
-e occupazione, ambiente, unione doganale e relazioni esterne,
-a motivo dell’adesione della Bulgaria e della Romania
-(GU L 362 del 20.12.2006, pag. 1)
 
 10
 
@@ -704,6 +702,12 @@ Categoria
 
 Testo normativo comunitario
 
+numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
+concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
+pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
+e occupazione, ambiente, unione doganale e relazioni esterne,
+a motivo dell’adesione della Bulgaria e della Romania
+(GU L 362 del 20.12.2006, pag. 1)
 11. prodotti a base di carne
 
 Decisione 97/569/CE della Commissione del 16 luglio 1997
@@ -955,16 +959,6 @@ conformemente all’articolo 9, paragrafo 1, della direttiva
 91/496/CEE del Consiglio
 (GU L 232 del 30.8.2001, pag. 28)
 
-14
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 8. pollame e uova da cova
 
 Decisione 2006/696/CE della Commissione, del
@@ -975,12 +969,22 @@ ratiti e selvaggina da penna selvatica, uova e ovoprodotti e
 uova esenti da organismi patogeni specifici, definisce le
 condizioni di certificazione veterinaria applicabili e modifica le
 decisioni 93/342/CEE, 2000/585/CE e 2003/812/CE
+
+14
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 (GU L 295 del 25.10.2006, pag. 1)
 Decisione della Commissione del 26 ottobre 2007 recante
 misure di protezione relative all’influenza aviaria ad alta
 patogenicità in Canada
 (GU L 283 del 27.10.2007, pag. 72)
-
 9. ratiti e loro uova da cova
 
 Decisione 2006/696/CE della Commissione, del
@@ -1022,16 +1026,6 @@ umano dai paesi terzi elencati nel regolamento (CE)
 n. 2076/2005
 (GU L 68 dell’8.3.2007, pag. 10)
 
-15
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 12. pesci vivi, loro uova e
 gameti
 
@@ -1045,6 +1039,16 @@ Commissione, del 7 marzo 2007, che modifica le decisioni
 2003/804/CE e 2003/858/CE, per quanto concerne le importazioni di pesci vivi e molluschi destinati al consumo umano dai
 paesi terzi elencati nel regolamento (CE) n. 2076/2005
 (GU L 68 dell’ 8.3.2007, pag. 10)
+
+15
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
 
 13. embrioni di bovini
 
@@ -1094,16 +1098,6 @@ quanto riguarda i centri di raccolta di sperma di suini
 riconosciuti del Canada
 (GU L 7 del 12.1.2007, pag. 20)
 
-16
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 16. sperma equino
 
 Decisione 96/539/CE della Commissione del 4 settembre 1996
@@ -1117,6 +1111,16 @@ centri di raccolta dello sperma riconosciuti per l’importazione
 di sperma equino in provenienza da paesi terzi e che modifica
 le decisioni 96/539/CE e 96/540/CE
 (GU L 94 del 14.4.2000, pag. 35)
+
+16
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
 
 17. ovuli ed embrioni di
 animali della specie equina
@@ -1165,16 +1169,6 @@ di polizia sanitaria per le importazioni nella Comunità di
 determinati volatili e le relative condizioni di quarantena
 (GU L 84 del 24.3.2007, pag. 7)
 
-17
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 20. gatti, cani e furetti
 
 Decisione 2005/64/CE della Commissione, del
@@ -1194,11 +1188,21 @@ uova esenti da organismi patogeni specifici, definisce le
 condizioni di certificazione veterinaria applicabili e modifica le
 decisioni 93/342/CEE, 2000/585/CE e 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
+
+17
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 Decisione della Commissione del 26 ottobre 2007 recante
 misure di protezione relative all’influenza aviaria ad alta
 patogenicità in Canada
 (GU L 283 del 27.10.2007, pag. 72)
-
 22. carni di selvaggina,
 carni di selvaggina da
 allevamento e carni
@@ -1238,21 +1242,11 @@ politica sociale e occupazione, ambiente, unione doganale e
 relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
-
-18
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 Decisione della Commissione del 26 ottobre 2007 recante
 misure di protezione relative all’influenza aviaria ad alta
 patogenicità in Canada
 (GU L 283 del 27.10.2007, pag. 72)
+
 24. carni macinate
 e preparazioni di carni
 
@@ -1265,6 +1259,17 @@ di carni e che abroga la decisione 97/29/CE
 modificata in ultimo dalla Decisione 2004/437/CE della
 Commissione, del 29 aprile 2004, che modifica la decisione
 2000/572/CE per quanto riguarda le condizioni di polizia
+
+18
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 sanitaria e la certificazione veterinaria relative alle preparazioni
 di carni in transito o temporaneamente immagazzinate nella
 Comunità
@@ -1273,7 +1278,6 @@ Decisione della Commissione del 26 ottobre 2007 recante
 misure di protezione relative all’influenza aviaria ad alta
 patogenicità in Canada
 (GU L 283 del 27.10.2007, pag. 72)
-
 25. latte
 
 Decisione 2004/438/CE della Commissione, del
@@ -1307,16 +1311,6 @@ animale in transito o temporaneamente immagazzinati nella
 Comunità
 (GU L 151 del 30.4.2004, pag. 64)
 
-19
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 27. sottoprodotti di origine
 animale
 
@@ -1334,11 +1328,21 @@ di categoria 3 destinati ad usi tecnici per la fabbricazione
 di dispositivi medici, prodotti per la diagnosi in vitro e reagenti
 di laboratorio
 (GU L 379 del 28.12.2006, pag. 98)
+
+19
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 Decisione della Commissione del 26 ottobre 2007 recante
 misure di protezione relative all’influenza aviaria ad alta
 patogenicità in Canada
 (GU L 283 del 27.10.2007, pag. 72)
-
 28. gelatina fotografica
 
 Decisione 2004/407/CE della Commissione del 26 aprile 2004
@@ -1381,16 +1385,6 @@ sulle condizioni particolari in merito ai prodotti della pesca
 importati dall’Indonesia e destinati al consumo umano
 (GU L 83 del 22.3.2006, pag. 16)
 
-20
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 32. prodotti della pesca
 
 Decisione 2006/199/CE della Commissione, del
@@ -1410,6 +1404,17 @@ alla stabulazione o al consumo umano
 (GU L 302 del 20.11.2003, pag. 22
 modificata in ultimo dalla Decisione 2007/158/CE: Decisione
 della Commissione, del 7 marzo 2007, che modifica
+
+20
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 le decisioni 2003/804/CE e 2003/858/CE, per quanto
 concerne le importazioni di pesci vivi e molluschi destinati al
 consumo umano dai paesi terzi elencati nel regolamento (CE)
