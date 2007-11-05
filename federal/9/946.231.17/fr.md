@@ -4,15 +4,15 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordonnance du 18 janvier 2006 instituant des mesures à l'encontre de l'Ouzbékistan"
 lang: "fr"
-version: "2007-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20070530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20070530-fr-pdf-a.pdf"
+version: "2007-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordonnance
 instituant des mesures à l’encontre de l’Ouzbékistan
-du 18 janvier 2006 (Etat le 30 mai 2007)
+du 18 janvier 2006 (Etat le 13 novembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur les embargos (LEmb)1,
@@ -325,88 +325,10 @@ Annexe 24
 (art. 2, al. 1)
 
 Personnes visées par l’interdiction d’entrée et de transit
-1.
-
-Nom, prénom: Almatov, Zakirjon
-Sexe: masculin
-Titre, fonction: ancien ministre de l’intérieur
-Adresse: Tachkent, Ouzbékistan
-Date de naissance: 10 octobre 1949
-Lieu de naissance: Tachkent, Ouzbékistan
-Numéro de passeport ou de carte d’identité: passeport diplomatique numéro
-DA 0002600
-Nationalité: Ouzbek
-
-2.
-
-Nom, prénom: Moullajonov, Takhir Okhunovitch
-Autre graphie de son nom: Moullajanov
-Sexe: masculin
-Titre, fonction: ancien premier vice-ministre de l’intérieur
-Adresse: Tachkent, Ouzbékistan
-Date de naissance: 10 octobre 1950
-Lieu de naissance: Ferghana, Ouzbékistan
-Numéro de passeport ou de carte d’identité: passeport diplomatique numéro
-DA 0003586 venant à expiration le 5 novembre 2009
-Nationalité: Ouzbek
-
-3.
-
-Nom, prénom: Mirzaev, Ruslan
-Sexe: masculin
-Titre, fonction: ministre de la défense, ancien conseiller au Conseil de sécurité nationale
-
-4.
-
-Nom, prénom: Ergachev, Pavel Islamovitch
-Sexe: masculin
-Titre, fonction: colonel, commandant de la brigade «Centre»
+Actuellement, cette annexe ne contient pas d’inscriptions.
 
 4
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 24 mai 2007 (RO 2007 2427).
-
-Mesures à l'encontre de l'Ouzbékistan
-
-5.
-
-946.231.17
-
-Nom, prénom: Mamo, Vladimir Adolfovitch
-Sexe: masculin
-Titre, fonction: général de division, commandant adjoint, brigade des forces
-spéciales du ministère de la défense
-
-6.
-
-Nom, prénom: Pak, Gregori
-Sexe: masculin
-Titre, fonction: colonel, commandant de la brigade de réaction rapide du ministère de l’intérieur (unité 7332)
-
-7.
-
-Nom, prénom: Tadjiev, Valeri
-Sexe: masculin
-Titre, fonction: colonel, commandant du détachement autonome des forces
-spéciales du ministère de l’intérieur (unité 7351)
-
-8.
-
-Nom, prénom: Inoyatov, Roustam Raoulovitch
-Sexe: masculin
-Titre, fonction: président du SNB (service de sécurité nationale)
-Adresse: Tachkent, Ouzbékistan
-Date de naissance: 22 juin 1944
-Lieu de naissance: Cherabad, Ouzbékistan
-Numéro de passeport ou de carte d’identité: passeports diplomatiques numéros DA 0003171 et 0001892, le dernier étant venu à expiration le 15 septembre 2004
-Nationalité: Ouzbek
-
-7
-
-946.231.17
-
-8
-
-Commerce extérieur
+Nouvelle teneur selon le ch. I de l’O du DFE du 6 nov. 2007 (RO 2007 5191).
