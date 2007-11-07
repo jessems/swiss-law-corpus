@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.530"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/19935/de"
+version: "2007-11-08"
+source: "https://www.lexfind.ch/tolv/19936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4601"
 format: "pdf"
 ---
@@ -45,14 +45,16 @@ verleiht nach bestandenem Masterstudium den Grad eines Master of
 Arts (MA). Dem verliehenen Grad folgen die Bezeichnungen der Studienfächer (im Major und im Minor gemäss § 12 Abs. 2) bzw. des Studiengangs.
 
 1)
+
 2)
 
-SG 440.110.
+Dieses Statut ist aufgehoben. Massgebend ist jetzt das Universitätsstatut vom
+12. 12. 2007 (SG 440.110).
 Die Anhänge 1–35 werden hier nicht abgedruckt. Sie können auf der Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»,
 «Rechtserlasse» eingesehen werden.
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -153,7 +155,7 @@ Philologie nicht mit dem Studienfach Neuere Deutsche Literaturwissenschaft
 kombiniert werden. Gleiches gilt für die Studienfächer Geschichte und Osteuropäische Geschichte.
 
 3
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -180,7 +182,7 @@ Ausserfakultäre Studienfächer an der Universität Basel
 2
 Ausserfakultäre Studienfächer sind7):
 a) Geographie
-b) Wirtschaftwissenschaft
+b) 8)
 c) Rechtswissenschaft
 d) Theologie
 e) Informatik
@@ -200,8 +202,11 @@ werden.
 
 § 6 Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006 (wirksam
 seit 1. 8. 2007).
-7)
 Alle ausserfakultären Studienfächer sind in Vorbereitung und vom Universitätsrat noch nicht genehmigt.
+8)
+§ 7 Abs. 2 lit. b aufgehoben durch Fakultätsbeschluss vom 28. 6. 2007 (wirksam
+seit 8. 11. 2007).
+7)
 
 4
 
@@ -239,7 +244,7 @@ Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
 
 5
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -287,9 +292,9 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 7
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission auf Basis eines Learning
-Contracts bis zu 6 KP anrechnen8).
+Contracts bis zu 6 KP anrechnen9).
 
-8)
+9)
 
 6
 
@@ -331,14 +336,14 @@ Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
 3
 Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen
-Erwerb von Kreditpunkten ist im Anhang 19) aufgeführt.
+Erwerb von Kreditpunkten ist im Anhang 110) aufgeführt.
 
-9)
+10)
 
 Anhang 1: Siehe Fussnote 2.
 
 7
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -426,7 +431,7 @@ Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozieren
 (pass / fail).
 
 9
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -517,7 +522,7 @@ Korreferentin bzw. dem Korreferenten direkt einzureichen und hat den
 in den einzelnen Studienfächern und Studiengängen geforderten Darstellungsformen zu genügen. Der eigentliche Text soll (ohne Abbildungen, Apparat usw.) in der Regel 80 Seiten nicht übersteigen.
 
 11
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.530
 
@@ -540,7 +545,9 @@ Thema der Masterarbeit gestellt hat. Eines der beiden Gutachten muss
 von einer Inhaberin bzw. einem Inhaber einer Professur der Philosophisch-Historischen Fakultät der Universität Basel stammen. Über begründete Ausnahmen entscheidet die Studiendekanin bzw. der Studiendekan auf Antrag.
 3
 Der Entscheid über die Annahme der Masterarbeit muss innerhalb
-von zwei Wochen nach Abgabe der Arbeit erfolgen. Ohne Gegenbericht gilt die Arbeit nach Ablauf dieser Frist als angenommen.
+von drei Wochen nach dem letztmöglichen Abgabetermin der Arbeit
+erfolgen. Ohne Gegenbericht gilt die Arbeit nach Ablauf dieser Frist
+als angenommen.11)
 Benotung der Masterarbeit
 § 25. Die Arbeit wird mit dem Durchschnitt der Noten der Referentin bzw. des Referenten und der Korreferentin bzw. des Korreferenten
 bewertet.
@@ -551,6 +558,18 @@ Gutachtenden zu einem Gespräch auf. Gegebenenfalls kann ein zusätzliches Gutac
 3
 Die Masterarbeit ist angenommen, wenn keine der beiden Noten
 unter 4,0 liegt.
+
+11)
+
+12
+
+§ 24 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007 (wirksam
+seit 8. 11. 2007).
+
+Philosophisch-Historische Fakultät: MasterO
+
+446.530
+
 Nichtannahme der Masterarbeit
 § 26. Wird die Masterarbeit nicht angenommen, so kann noch einmal
 eine neue Arbeit geschrieben werden. Ein zweites Scheitern führt zum
@@ -560,17 +579,13 @@ dem gewählten Studiengang. Der Ausschluss wird von der Fakultät verfügt.
 Der Entscheid, dass eine Arbeit abgelehnt ist, wird der Kandidatin
 bzw. dem Kandidaten von der Studiendekanin bzw. vom Studiendekan
 mit einer Begründung und gestützt auf die Gutachten der Referentinnen oder Referenten schriftlich mitgeteilt, mit Kopie an die Prüfungskommission.
-
-12
-
-Philosophisch-Historische Fakultät: MasterO
-
-446.530
-
 Masterprüfungen
-§ 27. In jedem der beiden Studienfächer findet eine mündliche
-Masterprüfung bzw. im Studiengang finden zwei mündliche Masterprüfungen statt. Zur Anmeldung ist dem Prüfungssekretariat ein Formular
-mit der Angabe der Studienfächer bzw. des Studiengangs und der gewünschten Prüfenden sowie deren Unterschriften vorzulegen.
+§ 27.12) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
+eine mündliche Masterprüfung bzw. im Studiengang gemäss § 6 Abs. 2
+finden zwei mündliche Masterprüfungen statt. Zur Anmeldung ist dem
+Prüfungssekretariat ein Formular mit der Angabe der Studienfächer
+bzw. des Studiengangs und der gewünschten Prüfenden sowie deren
+Unterschriften vorzulegen.
 2
 Zu den Masterprüfungen wird zugelassen, wer eine angenommene
 Masterarbeit vorweisen kann.
@@ -582,19 +597,31 @@ diese Empfangsbestätigung gilt als verbindliche Prüfungsanmeldung.
 Die Fakultät regelt die Prüfungsabläufe und Termine in einem Reglement.
 4
 Masterprüfungen finden frühestens am Ende des Semesters statt, in
-dem die Masterarbeit abgegeben wurde, spätestens im darauf folgenden Semester. Die Prüfungen beider Studienfächer bzw. des Studiengangs schliessen unmittelbar aneinander an. Ausnahmeregelungen gelten für folgende Fälle:
-a) Studienfächer, bei denen ein abgeschlossenes, von der Fakultät
-vorgängig anerkanntes Studium übernommen wurde;
-b) ausserfakultäre und ausseruniversitäre Studienfächer gemäss
-§§ 6–7.
-Über weitere, besonders begründete Ausnahmen entscheidet auf Antrag die Prüfungskommission.
+dem die Masterarbeit abgegeben wurde, spätestens im darauf folgenden Semester. Die Prüfungen beider Studienfächer bzw. des Studiengangs schliessen unmittelbar aneinander an. Ausgenommen sind Studienfächer, bei denen ein abgeschlossenes, von der Fakultät vorgängig
+anerkanntes Studium übernommen wurde. Über weitere, besonders
+begründete Ausnahmen entscheidet auf Antrag die Prüfungskommission. Für Masterprüfungen in ausserfakultären Studienfächern gelten
+die Regeln in den entsprechenden Studienordnungen.
 5
 Die Masterprüfungen dauern in jedem Studienfach 60, in einem Studiengang zweimal 60 Minuten und werden von den Prüfenden benotet.
 6
 Prüfungsinhalte und Anzahl der zur Auswahl stehenden Themen
 sind in den Studienplänen bzw. Studienordnungen der Studienfächer
 bzw. Studiengänge geregelt.
+
+12)
+
+§ 27 Abs. 1 und 4 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007
+(wirksam seit 8. 11. 2007).
+
+13
+1. 1. 2008 78
+
+446.530
+
+Fakultäten
+
 7
+
 Als Prüfende fungieren die Dozierenden des betreffenden Studienfachs bzw. Studiengangs, die über eine Habilitation oder eine vergleichbare Qualifikation verfügen. Über Ausnahmen entscheidet die Studiendekanin bzw. der Studiendekan auf Empfehlung der für das jeweilige Studienfach bzw. Studiengang zuständigen Unterrichtskommission.
 8
 Die Prüfungen finden unter der Aufsicht einer bzw. eines Prüfungsvorsitzenden statt. Prüfungsvorsitzende müssen während der ganzen
@@ -604,14 +631,6 @@ bezeugen dies mit ihrer Unterschrift. Zur Übernahme des Prüfungsvorsitzes bere
 9
 Eine nicht bestandene Masterprüfung kann einmal wiederholt werden. Das wiederholte Nichtbestehen führt zum Ausschluss vom Studium im betreffenden Studienfach bzw. Studiengang. Der Ausschluss
 wird von der Fakultät verfügt.
-
-13
-1. 10. 2007 77
-
-446.530
-
-Fakultäten
-
 Masterabschlussnote
 § 28. Beim Masterstudium mit Studienfächern wird die Abschlussnote folgendermassen ermittelt:
 a) die Note für die Masterarbeit (50%),
@@ -630,6 +649,13 @@ insigni cum laude (5,5),
 magna cum laude (5),
 cum laude (4,5),
 rite (4).
+
+14
+
+Philosophisch-Historische Fakultät: MasterO
+
+446.530
+
 Masterurkunde und -zeugnis
 § 30. Wer das Masterstudium gemäss § 11 bestanden hat, erhält eine
 von der Dekanin bzw. dem Dekan unterzeichnete Urkunde, aus welcher die studierten Studienfächer (Major/Minor) bzw. der studierte
@@ -647,13 +673,6 @@ Bereich wird von der Fakultät erlassen.
 Einsichtsrecht
 § 31. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
 Kandidatin bzw. dem Kandidaten auf Verlangen Einblick in die schriftlichen Prüfungsunterlagen gewährt.
-
-14
-
-Philosophisch-Historische Fakultät: MasterO
-
-446.530
-
 Verschiebung, Krankheitsfall und Fernbleiben
 § 32. Studierende melden sich zu Leistungsüberprüfungen gemäss
 den §§ 15–18 an. Ein Antrag auf Verschiebung einer Modulprüfung gemäss § 15 ist unter Geltendmachung des Vorliegens triftiger Gründe
@@ -669,6 +688,14 @@ möglichst bald einen Termin für die Nachprüfung fest.
 Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung,
 Masterarbeit bzw. Masterprüfung als nicht bestanden (fail) bzw. wird
 mit der Note 1,0 bewertet.
+
+15
+1. 1. 2008 78
+
+446.530
+
+Fakultäten
+
 Unlauteres Prüfungsverhalten
 § 33. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung, die Masterarbeit, bzw. eine Masterprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, bei schriftlichen Arbeiten und der Masterarbeit insbesondere durch die unbefugte Verwertung unter Anmassung der Autorschaft, gilt die betreffende Prüfung,
 die Masterarbeit, bzw. die Masterprüfung als nicht bestanden (fail)
@@ -682,21 +709,18 @@ auch bei Fachwechseln. Die Anrechnung bei ausserfakultären Studienfächern ist 
 2
 Erworbene Kreditpunkte, die innert sechs Jahren nicht zur Verleihung eines akademischen Grades geführt haben, müssen nicht mehr
 angerechnet werden.
-
-15
-1. 10. 2007 77
-
-446.530
-
-Fakultäten
-
 3
-
 Im Falle eines Zweitstudiums können auf Antrag bereits abgeschlossene Studienfächer bzw. Studiengänge der Universität Basel oder
 gleichwertige Abschlüsse anderer Hochschulen von der fakultären
 Prüfungskommission anerkannt werden.
 4
 Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt.
+
+16
+
+Philosophisch-Historische Fakultät: MasterO
+
+446.530
 
 vi. zuständigkeit
 Zuständige Unterrichtskommission für die Studienfächer und Studiengänge
@@ -724,19 +748,19 @@ dieser Ordnung zugewiesenen Aufgaben wahr, berät und beaufsichtigt
 die Unterrichtskommissionen und entscheidet in Rücksprache mit den
 Unterrichtskommissionen in allen Fragen der Prüfungen, für welche
 diese Ordnung, das Prüfungsreglement oder die jeweilige Studienordnung keine Bestimmungen enthalten.
-
-16
-
-Philosophisch-Historische Fakultät: MasterO
-
-446.530
-
 4
-
 Die Fakultät kann auf Antrag der Prüfungskommission bestimmte
 Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission delegieren.
 5
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
+
+17
+1. 1. 2008 78
+
+446.530
+
+Fakultäten
+
 Fakultät
 § 37. In allen übrigen Fragen, für die diese Ordnung keine Bestimmungen enthält, entscheidet die Fakultätsversammlung.
 Härtefälle
@@ -750,24 +774,25 @@ Fakultät die Zulassung, den Ausschluss, die Anrechnung von Studienund Prüfungs
 2
 Die Gremien und Zuständigkeiten für die fakultären Studienfächer
 und Studiengänge sowie für die ausserfakultären Studienfächer sind in
-der Tabelle im Anhang 210) aufgeführt.
+der Tabelle im Anhang 213) aufgeführt.
 
 vii. rechtsmittel
 Verfügungen und Rekurse
-§ 40. Verfügungen gemäss dieser Ordnung bzw. der jeweiligen Studienpläne und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen,
-mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes bei der
-vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+§ 40.14) Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten
+Rekurskommission angefochten werden.
 
-10)
+13)
+14)
+
+18
 
 Anhang 2: Siehe Fussnote 2.
+§ 40 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007 (wirksam seit
+8. 11. 2007).
 
-17
-1. 10. 2007 77
+Philosophisch-Historische Fakultät: MasterO
 
 446.530
-
-Fakultäten
 
 viii. schlussbestimmungen
 Schlussbestimmungen
@@ -777,4 +802,5 @@ Wirksamkeit
 § 42. Diese Ordnung ist im Kantonsblatt zu publizieren. Sie wird am
 1. Oktober 2006 wirksam.
 
-18
+19
+1. 1. 2008 78
