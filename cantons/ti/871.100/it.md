@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "871.100"
 title: "Legge sull’assistenza sociale"
 lang: "it"
-version: "2007-05-15"
-source: "https://www.lexfind.ch/tolv/107813/it"
+version: "2007-11-09"
+source: "https://www.lexfind.ch/tolv/107814/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20378"
 format: "pdf"
 ---
@@ -180,7 +180,8 @@ Art. 2433) Le prestazioni assistenziali sono in danaro o in natura.
 e) Modo di pagamento34)
 Art. 2535)
 I pagamenti delle prestazioni in danaro sono di regola eﬀettuati dall’Autorità competente
-direttamente all’assistito o al suo rappresentante legale.
+direttamente all’assistito o al suo rappresentante legale, fatta eccezione per il pagamento del premio per
+l’assicurazione obbligatoria contro le malattie, versato direttamente all’assicuratore.
 f) Revisione36)
 1
 Art. 2637)
@@ -261,8 +262,8 @@ Art. 31g49) 1Allo scopo di favorire l'inserimento sociale e professionale, lo St
 programmi di occupazione e di formazione, stages e altre azioni.
 2Esso può chiedere la collaborazione degli enti pubblici, in particolare dei Comuni, e di organizzazioni
 private. Ne assicura il coordinamento.
-Incentivo all'assunzione
 
+Incentivo all'assunzione
 Art. 31h50) 1Lo Stato, tramite un aiuto ﬁnanziario, incentiva l'assunzione di beneﬁciari di prestazioni
 assistenziali da parte di enti e associazioni che svolgono attività di pubblica utilità senza scopo di lucro.
 2L'aiuto ﬁnanziario corrisponde al 100% degli oneri sociali (AVS/AI/IPG/AD/LPP) a carico del datore di
@@ -327,8 +328,8 @@ Il regolamento stabilisce condizioni e modalità.
 d) Prestazioni ottenute indebitamente 60)
 Art. 3661) Le prestazioni indebitamente percepite vanno restituite alle condizioni di cui all’art. 26 Laps.
 Regresso
-1. Verso il coniuge o il partner registrato 62)
 
+1. Verso il coniuge o il partner registrato 62)
 Art. 3763) Le prestazioni assistenziali assegnate a uno dei coniugi o a uno dei partner registrati devono
 essere rimborsate allo Stato dall’altro nella misura o alle condizioni alle quali lo stesso vi era obbligato
 secondo il Codice civile e la Legge federale sull’unione domestica registrata.
@@ -396,12 +397,12 @@ cantonale competente in materia di assistenza sociale.
 2
 Esso svolge i compiti e le attività assistenziali previste da questa legge, e in particolare:
 a) stabilisce la soglia d’intervento di cui all’art. 19;
-b)
-decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure sulle
 
+b)
 c)
 d)
 
+decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure sulle
 relative modificazioni;
 vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
 emana le decisioni di rimborso e promuove le azioni di regresso, rappresenta lo Stato nelle relative
@@ -467,8 +468,8 @@ contratti di inserimento sociale e professionale ai sensi del Capitolo IIa della
 amministrazione, nei suoi istituti o nelle sue aziende, o in aziende e istituti consortili.
 2
 Nel caso di contratti di inserimento professionale che si svolgono nell’amministrazione o nelle aziende del
-Comune, esso assume le corrispondenti spese organizzative e di inquadramento, come pure una quota del
 
+Comune, esso assume le corrispondenti spese organizzative e di inquadramento, come pure una quota del
 costo del lavoro (salario sociale corrisposto al beneﬁciario e relativi oneri sociali) pari, al minimo, agli oneri
 sociali a carico del datore di lavoro.
 Art. 56-57 …81)
@@ -541,13 +542,14 @@ Ogni atto procedurale in materia d’assistenza è gratuito; in particolare non 
 prelevate spese e tasse di giudizio, tranne quando il ricorso sia manifestamente infondato.
 Obbligo di informazione
 a) In generale
+
 1Il richiedente, rispettivamente l’assistito, è tenuto a dare agli organi dell’assistenza sociale ogni
 Art. 67
-
 informazione utile sulle sue condizioni personali e ﬁnanziarie; esso deve produrre, a richiesta, ogni
 documento e permettere ai rappresentanti degli organi dell’assistenza l’accesso alla sua abitazione.
 2A richiesta, l’interessato deve svincolare ogni Autorità, ente privato o pubblico e ogni terzo in genere dal
 segreto d’ufficio, rispettivamente dal segreto professionale.
+
 b) In particolare
 1L’assistito è tenuto a segnalare immediatamente agli organi dell’assistenza sociale ogni
 Art. 68
@@ -606,9 +608,9 @@ La consistenza patrimoniale del Fondo cantonale di beneﬁcenza di cui all’art
 collette e sul Fondo cantonale di beneﬁcenza dell’8 ottobre 1952, all’entrata in vigore della presente legge,
 è riversata integralmente al bilancio ordinario dello Stato.
 c) Domande e ricorsi
+
 1Le norme di questa legge si applicano a tutte le domande di assistenza presentate dopo la sua
 Art. 77
-
 entrata in vigore; le domande presentate in antecedenza sono disciplinate dalle norme della legge anteriore
 salvo che la presente sia più favorevole agli interessati.
 2I ricorsi pendenti in materia d’assistenza sono istruiti e decisi conformemente alla legge sin qui in vigore e
@@ -616,6 +618,7 @@ dall’Autorità ﬁnora competente; i ricorsi presentati contro decisioni del D
 in vigore di questa legge, sono soggetti alle norme applicabili al momento della decisione.
 3Le domande di sussidio al fondo cantonale di beneﬁcenza non ancora decise all’entrata in vigore di questa
 legge sono trattate come domande d’assistenza.
+
 Pubblicazione ed entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 78
@@ -761,8 +764,8 @@ Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; preced
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 35)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; introdotto dalla L
-3.10.1994 - BU 1995, 165.
+Art. modiﬁcato dal DL 18.9.2007; in vigore dal 9.11.2007 - BU 2007, 662; precedenti modiﬁche:
+BU 1995, 165; BU 2003, 39.
 36)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -992,5 +995,5 @@ Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 96)
-
 Entrata in vigore: 1° gennaio 1972 - BU 1971, 443.
+Approvata dal Dipartimento federale dell’Interno in data 18 febbraio 1972.
