@@ -4,18 +4,18 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordinanza del 18 gennaio 2006 che istituisce provvedimenti nei confronti dell'Uzbekistan"
 lang: "it"
-version: "2007-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-it-pdf-a.pdf"
+version: "2007-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordinanza
 che istituisce provvedimenti nei confronti dell’Uzbekistan
-del 18 gennaio 2006 (Stato 13 novembre 2007)
+del 18 gennaio 2006 (Stato 13 novembre 2007)1
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
+visto l’articolo 2 della legge federale del 22 marzo 20022 sugli embarghi (LEmb),
 ordina:
 
 Sezione 1: Misure coercitive
@@ -37,7 +37,7 @@ manutenzione e l’utilizzazione di beni di cui ai capoversi 1 e 2.
 4 Sono vietate la fornitura e la mediazione di un finanziamento connesso con attività
 
 militari in Uzbekistan nonché con beni e servizi di cui ai capoversi 1–3.
-5 La Segretariato di Stato dell’economia (SECO)2 può, d’intesa con i competenti
+5 La Segretariato di Stato dell’economia (SECO)3 può, d’intesa con i competenti
 
 uffici del Dipartimento federale degli affari esteri, autorizzare deroghe ai divieti di
 cui ai capoversi 1–4 per:
@@ -52,15 +52,12 @@ indumenti di protezione (p. es. giubbotti antiproiettile) per l’uso individual
 del personale dell’ONU, dell’UE o della Svizzera, dei rappresentanti dei
 mass media e del personale umanitario;
 
-c.
-
-l’equipaggiamento dei militari svizzeri di stanza in Afganistan nell’ambito
-dell’International Security and Assistance Force (ISAF).
-
 RU 2006 189
 1
-RS 946.231
+RU 2007 5435
 2
+RS 946.231
+3
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
 stato tenuto conto in tutto il presente testo
@@ -68,12 +65,16 @@ stato tenuto conto in tutto il presente testo
 1
 
 946.231.17
+c.
 
 Commercio con l'estero
 
+l’equipaggiamento dei militari svizzeri di stanza in Afganistan nell’ambito
+dell’International Security and Assistance Force (ISAF).
+
 6
-Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
 
 Art. 2
 
@@ -113,8 +114,8 @@ Sezione 3: Entrata in vigore
 Art. 5
 La presente ordinanza entra in vigore il 31 gennaio 2006.
 
-3
 4
+5
 
 2
 
@@ -313,13 +314,13 @@ sopraelencate.
 
 Commercio con l'estero
 
-Allegato 25
+Allegato 26
 (art. 2 cpv. 1)
 
 Persone interessate dal divieto di entrata e di transito
 Al momento il presente allegato non contiene iscrizioni.
 
-5
+6
 
 6
 
