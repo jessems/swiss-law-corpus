@@ -3,286 +3,426 @@ jurisdiction: "SG"
 number: "355.01"
 title: "Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/82433/de"
+version: "2007-11-13"
+source: "https://www.lexfind.ch/tolv/185122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16721"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 355.01
 
 Interkantonale Vereinbarung
 über die Ostschweizer BVG- und Stiftungsaufsicht
-vom 26. September 2005 1
-Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden,
-St.Gallen, Graubünden und Thurgau
-vereinbaren:
+vom 26. September 2005 (Stand 1. April 2007)
+
+Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen,
+Graubünden und Thurgau
+vereinbaren:1
 
 I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
 Träger
-Art. 1.
-1 Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden,
-St.Gallen, Graubünden und Thurgau errichten und führen gemeinsam die
-Ostschweizer BVG- und Stiftungsaufsicht.
-2 Der Kanton Schaffhausen kann sich der Ostschweizer BVG- und
-Stiftungsaufsicht jederzeit anschliessen.
+
+Die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen,
+Graubünden und Thurgau errichten und führen gemeinsam die Ostschweizer
+BVG- und Stiftungsaufsicht.
+1
+
+Der Kanton Schaffhausen kann sich der Ostschweizer BVG- und Stiftungsaufsicht jederzeit anschliessen.
+2
+
+Art. 2
+
 Rechtsnatur und Sitz
-Art. 2.
-1 Die Ostschweizer BVG- und Stiftungsaufsicht ist eine öffentlich-rechtliche
-Anstalt mit eigener Rechtspersönlichkeit. Sitz ist St.Gallen.
+
+Die Ostschweizer BVG- und Stiftungsaufsicht ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Sitz ist St.Gallen.
+1
+
+Art. 3
+
 Aufgaben
-Art. 3.
-1 Die Ostschweizer BVG- und Stiftungsaufsicht erfüllt die den Kantonen nach
-der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge übertragenen Aufgaben.
-2 Die Vereinbarungskantone können der Ostschweizer BVG- und
-Stiftungsaufsicht die nach den Bestimmungen des Schweizerischen
-Zivilgesetzbuches den Kantonen zugewiesenen Aufgaben der Oberaufsicht
-und der Aufsicht über die klassischen Stiftungen sowie die Funktionen als
-Umwandlungs- und Änderungsbehörde übertragen.
+
+Die Ostschweizer BVG- und Stiftungsaufsicht erfüllt die den Kantonen nach der
+Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge übertragenen Aufgaben.
+1
+
+Die Vereinbarungskantone können der Ostschweizer BVG- und Stiftungsaufsicht
+die nach den Bestimmungen des Schweizerischen Zivilgesetzbuches den Kantonen
+zugewiesenen Aufgaben der Oberaufsicht und der Aufsicht über die klassischen
+Stiftungen sowie die Funktionen als Umwandlungs- und Änderungsbehörde übertragen.2
+2
+
+1
+2
+
+In Vollzug ab 1. April 2007.
+Regierungsbeschluss vom 13. November 2007 (RRB 2007/782).
+
+nGS 42–48
+
+355.01
+Art. 4
+
 Anwendbares Recht
 a) Grundsatz
-Art. 4.
-1 Soweit diese Vereinbarung nichts anderes bestimmt, gilt das Recht des
-Kantons St.Gallen.
-b) Dienst- und Besoldungsrecht
-Art. 5.
+
+Soweit diese Vereinbarung nichts anderes bestimmt, gilt das Recht des Kantons
+St.Gallen.
 1
-Für die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht wird
-das Dienst- und Besoldungsrecht des Kantons St.Gallen angewendet.
-2 Mitarbeitende, die nach der Bundesgesetzgebung über die berufliche Alters, Hinterlassenen- und Invalidenvorsorge obligatorisch versichert sind, werden
-der Pensionskasse Thurgau angeschlossen.
-c) Rechtsschutz
-Art. 6.
-1 Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht, welche die
-berufliche Vorsorge betreffen, können nach Art. 74 des Bundesgesetzes über
-die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni
-1982 angefochten werden.
+
+Art. 5
+
+b) Dienst- und Besoldungsrecht
+
+Für die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht wird das
+Dienst- und Besoldungsrecht des Kantons St.Gallen angewendet.
+1
+
+Mitarbeitende, die nach der Bundesgesetzgebung über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge obligatorisch versichert sind, werden der
+Pensionskasse Thurgau angeschlossen.
 2
-Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht im Bereich der
-klassischen Stiftungen können nach Massgabe der
-Rechtspflegebestimmungen des Vereinbarungskantons, in dem sich der Sitz
-der Stiftung befindet, angefochten werden.
+
+Art. 6
+
+c) Rechtsschutz
+
+Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht, welche die berufliche Vorsorge betreffen, können nach Art. 74 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 angefochten werden.
+1
+
+Verfügungen der Ostschweizer BVG- und Stiftungsaufsicht im Bereich der klassischen Stiftungen können nach Massgabe der Rechtspflegebestimmungen des
+Vereinbarungskantons, in dem sich der Sitz der Stiftung befindet, angefochten
+werden.
+2
+
+Art. 7
+
 Amtliche Bekanntmachungen
-Art. 7.
-1 Amtliche Bekanntmachungen der Ostschweizer BVG- und Stiftungsaufsicht
-werden in den amtlichen Publikationsorganen der Vereinbarungskantone
-veröffentlicht.
+
+Amtliche Bekanntmachungen der Ostschweizer BVG- und Stiftungsaufsicht werden in den amtlichen Publikationsorganen der Vereinbarungskantone veröffentlicht.
+1
 
 II. Organisation
+Art. 8
 
 Organe
-Art. 8.
-1 Organe der Ostschweizer BVG- und Stiftungsaufsicht sind:
+
+Organe der Ostschweizer BVG- und Stiftungsaufsicht sind:
 a) die Verwaltungskommission;
 b) die Geschäftsleitung;
 c) die Revisionsstelle.
+1
+
+2
+
+(2.)
+
+355.01
+Art. 9
+
 Verwaltungskommmission
 a) Zusammensetzung
-Art. 9.
-1 Die Regierungen der Vereinbarungskantone wählen je ein
-Regierungsmitglied in die Verwaltungskommission. Die Amtsdauer beträgt
-vier Jahre.
-2
-Die Verwaltungskommission konstituiert sich selbst.
-b) Beschlussfassung
-Art. 10.
-1 Die Verwaltungskommission ist beschlussfähig, wenn die Mehrheit ihrer
-Mitglieder anwesend ist.
-2
-Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst. Bei
-Stimmengleichheit gibt die Vorsitzende oder der Vorsitzende den
-Stichentscheid.
-3
-Die Direktorin oder der Direktor ist antragsberechtigt und nimmt mit
-beratender Stimme an den Sitzungen teil.
-c) Zuständigkeit
-Art. 11.
+
+Die Regierungen der Vereinbarungskantone wählen je ein Regierungsmitglied in
+die Verwaltungskommission. Die Amtsdauer beträgt vier Jahre.
 1
+
+2
+
+Die Verwaltungskommission konstituiert sich selbst.
+
+Art. 10
+
+b) Beschlussfassung
+
+Die Verwaltungskommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
+1
+
+Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst. Bei Stimmengleichheit gibt die Vorsitzende oder der Vorsitzende den Stichentscheid.
+2
+
+Die Direktorin oder der Direktor ist antragsberechtigt und nimmt mit beratender
+Stimme an den Sitzungen teil.
+3
+
+Art. 11
+
+c) Zuständigkeit
+
 Die Verwaltungskommission:
-a) wählt die Geschäftsleitung sowie nach Massgabe des
-Organisationsreglementes der Ostschweizer BVG- und Stiftungsaufsicht
-leitende Mitarbeitende;
-b) erlässt ein Organisationsreglement der Ostschweizer BVG- und
-Stiftungsaufsicht;
-c) legt den Leistungsauftrag über die Führung der Ostschweizer BVG- und
-Stiftungsaufsicht fest;
+a) wählt die Geschäftsleitung sowie nach Massgabe des Organisationsreglementes der Ostschweizer BVG- und Stiftungsaufsicht leitende Mitarbeitende;
+b) erlässt ein Organisationsreglement der Ostschweizer BVG- und Stiftungsaufsicht;
+c) legt den Leistungsauftrag über die Führung der Ostschweizer BVG- und Stiftungsaufsicht fest;
 d) sorgt für Qualitätssicherung und Controlling;
 e) beschliesst über den Voranschlag;
-f) wählt eine Revisionsstelle und nimmt von deren jährlichen Bericht
-Kenntnis;
+f) wählt eine Revisionsstelle und nimmt von deren jährlichen Bericht Kenntnis;
 g) genehmigt Jahresrechnung und Jahresbericht;
-h) erlässt die für die Aufsichtstätigkeit erforderlichen verfahrensrechtlichen
-Bestimmungen und den Gebührentarif.
-Entschädigung
-Art. 12.
+h) erlässt die für die Aufsichtstätigkeit erforderlichen verfahrensrechtlichen Bestimmungen und den Gebührentarif.
 1
-Die Vereinbarungskantone regeln die Entschädigung ihrer Mitglieder der
-Verwaltungskommission.
+
+Art. 12
+
+Entschädigung
+
+Die Vereinbarungskantone regeln die Entschädigung ihrer Mitglieder der Verwaltungskommission.
+1
+
+Art. 13
+
 Geschäftsleitung
 a) Zusammensetzung
-Art. 13.
-1
-Die Geschäftsleitung setzt sich nach Massgabe des Organisationsreglements
-zusammen.
-2 Die Direktorin oder der Direktor führt den Vorsitz.
-b) Aufgaben
-Art. 14.
-1
-Die Geschäftsleitung:
-a) besorgt nach Massgabe der gesetzlichen Bestimmungen über die Aufsicht
-von Vorsorgeeinrichtungen und klassischen Stiftungen sowie des
-Organisationsreglements die operative Aufgabenerfüllung der
-Ostschweizer BVG- und Stiftungsaufsicht;
-b) stellt den Geschäftsgang der Ostschweizer BVG- und Stiftungsaufsicht
-sicher;
-c) wählt die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht,
-soweit nicht die Verwaltungskommission zuständig ist;
-d) bereitet die Geschäfte der Verwaltungskommission vor und stellt Antrag;
-e) erfüllt alle weiteren Aufgaben, die nicht der Verwaltungskommission
-zugewiesen sind.
-2 Die Geschäftsleitung kann unter Vorbehalt der Zustimmung der
-Verwaltungskommission mit anderen Kantonen Zusammenarbeitsverträge
-über die Bereitstellung von Dienstleistungen der Ostschweizer BVG- und
 
-Stiftungsaufsicht gegen kostendeckende Entschädigungen abschliessen.
+Die Geschäftsleitung setzt sich nach Massgabe des Organisationsreglements zusammen.
+1
+
+2
+
+Die Direktorin oder der Direktor führt den Vorsitz.
+
+3
+
+355.01
+Art. 14
+
+b) Aufgaben
+
+Die Geschäftsleitung:
+a) besorgt nach Massgabe der gesetzlichen Bestimmungen über die Aufsicht von
+Vorsorgeeinrichtungen und klassischen Stiftungen sowie des Organisationsreglements die operative Aufgabenerfüllung der Ostschweizer BVG- und Stiftungsaufsicht;
+b) stellt den Geschäftsgang der Ostschweizer BVG- und Stiftungsaufsicht sicher;
+c) wählt die Mitarbeitenden der Ostschweizer BVG- und Stiftungsaufsicht, soweit nicht die Verwaltungskommission zuständig ist;
+d) bereitet die Geschäfte der Verwaltungskommission vor und stellt Antrag;
+e) erfüllt alle weiteren Aufgaben, die nicht der Verwaltungskommission zugewiesen sind.
+1
+
+Die Geschäftsleitung kann unter Vorbehalt der Zustimmung der Verwaltungskommission mit anderen Kantonen Zusammenarbeitsverträge über die Bereitstellung von Dienstleistungen der Ostschweizer BVG- und Stiftungsaufsicht gegen
+kostendeckende Entschädigungen abschliessen.
+2
+
+Art. 15
 
 Revisionsstelle
-Art. 15.
-1 Die Revisionsstelle der Ostschweizer BVG- und Stiftungsaufsicht prüft
-jährlich die Jahresrechnung und erstattet der Verwaltungskommission Bericht
-über das Ergebnis.
+
+Die Revisionsstelle der Ostschweizer BVG- und Stiftungsaufsicht prüft jährlich
+die Jahresrechnung und erstattet der Verwaltungskommission Bericht über das
+Ergebnis.
+1
 
 III. Finanzhaushalt
+Art. 16
+
+(3.)
+
 Einnahmen
 a) Arten
-Art. 16.
-1 Der Finanzbedarf der Ostschweizer BVG- und Stiftungsaufsicht wird
-gedeckt durch:
+
+Der Finanzbedarf der Ostschweizer BVG- und Stiftungsaufsicht wird gedeckt
+durch:
 a) kostendeckende Gebühren für Amtshandlungen;
-b) kostendeckende Entschädigungen für Dienstleistungen nach Art. 14
-Abs. 2 dieser Vereinbarung.
-b) Gebühren für Amtshandlungen
-Art. 17.
+b) kostendeckende Entschädigungen für Dienstleistungen nach Art. 14 Abs. 2
+dieser Vereinbarung.
 1
-Vorsorgeeinrichtungen und klassische Stiftungen entrichten Gebühren für
-Amtshandlungen.
-2
+
+Art. 17
+
+b) Gebühren für Amtshandlungen
+
+Vorsorgeeinrichtungen und klassische Stiftungen entrichten Gebühren für Amtshandlungen.
+1
+
 Der Gebührentarif bezeichnet die Amtshandlungen sowie die Mindest- und
-Höchstansätze. Der Ansatz beträgt bei Vorsorgeeinrichtungen maximal die
-Hälfte, bei klassischen Stiftungen maximal ein Viertel der Quadratwurzel aus
-der Bilanzsumme inklusive Rückkaufswerte, mindestens aber Fr. 150.-.
-3 Die Gebühr wird bemessen nach:
+Höchstansätze. Der Ansatz beträgt bei Vorsorgeeinrichtungen maximal die Hälfte,
+bei klassischen Stiftungen maximal ein Viertel der Quadratwurzel aus der Bilanzsumme inklusive Rückkaufswerte, mindestens aber Fr. 150.–.
+2
+
+4
+
+355.01
+Die Gebühr wird bemessen nach:
 a) der Bilanzsumme einschliesslich Rückkaufswerte;
 b) Zeit- und Arbeitsaufwand.
+3
+
+Art. 18
+
 Haushaltführung und Rechnungswesen
-Art. 18.
+
+Für die Haushaltführung und das Rechnungswesen wird das Finanzhaushaltsrecht des Kantons St.Gallen sinngemäss angewendet.
 1
-Für die Haushaltführung und das Rechnungswesen wird das
-Finanzhaushaltsrecht des Kantons St.Gallen sinngemäss angewendet.
+
+Art. 19
+
 Haftung
-Art. 19.
+
+Die Ostschweizer BVG- und Stiftungsaufsicht haftet für ihre Verbindlichkeiten
+und für Schäden, welche ihre Organe und ihre Mitarbeitenden in Ausübung der
+amtlichen Tätigkeit Dritten widerrechtlich zufügen.
 1
-Die Ostschweizer BVG- und Stiftungsaufsicht haftet für ihre
-Verbindlichkeiten und für Schäden, welche ihre Organe und ihre
-Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritten widerrechtlich
-zufügen.
-2 Die Vereinbarungskantone haften subsidiär. Der Anteil des einzelnen
-Vereinbarungskantons bemisst sich nach dem Verhältnis des Vermögens der
-der Ostschweizer BVG- und Stiftungsaufsicht unterstehenden
-Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz im
-Vereinbarungskanton zum Vermögen aller ihrer Aufsicht unterstehenden
-Vorsorgeeinrichtungen und klassischen Stiftungen.
+
+Die Vereinbarungskantone haften subsidiär. Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem Verhältnis des Vermögens der der Ostschweizer BVG- und Stiftungsaufsicht unterstehenden Vorsorgeeinrichtungen
+und klassischen Stiftungen mit Sitz im Vereinbarungskanton zum Vermögen aller
+ihrer Aufsicht unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen.
+2
+
+Art. 20
+
 Steuerbefreiung
-Art. 20.
-1 Die Ostschweizer BVG- und Stiftungsaufsicht ist von allen Staats-, Bezirksund Gemeindesteuern der Vereinbarungskantone befreit.
+
+Die Ostschweizer BVG- und Stiftungsaufsicht ist von allen Staats-, Bezirks- und
+Gemeindesteuern der Vereinbarungskantone befreit.
+1
 
 IV. Streiterledigung
+Art. 21
+
+(4.)
+
 Schiedsgericht
 a) Zusammensetzung
-Art. 21.
+
+Streitigkeiten zwischen den Vereinbarungskantonen oder zwischen Vereinbarungskantonen und Ostschweizer BVG- und Stiftungsaufsicht werden einem
+Schiedsgericht unterbreitet. Jede Streitpartei bezeichnet ein Schiedsgerichtsmitglied.
 1
-Streitigkeiten zwischen den Vereinbarungskantonen oder zwischen
-Vereinbarungskantonen und Ostschweizer BVG- und Stiftungsaufsicht
-werden einem Schiedsgericht unterbreitet. Jede Streitpartei bezeichnet ein
-Schiedsgerichtsmitglied.
-2
+
 Die Streitparteien bezeichnen gemeinsam:
 a) eine Vorsitzende oder einen Vorsitzenden des Schiedsgerichts;
-b) nötigenfalls weitere Schiedsgerichtsmitglieder, damit das Schiedsgericht
-insgesamt eine ungerade Mitgliederzahl aufweist.
-3
+b) nötigenfalls weitere Schiedsgerichtsmitglieder, damit das Schiedsgericht insgesamt eine ungerade Mitgliederzahl aufweist.
+2
+
 Die Präsidentin oder der Präsident des Verwaltungsgerichtes des Kantons
 St.Gallen bezeichnet die Vorsitzende oder den Vorsitzenden oder die weiteren
 Schiedsgerichtsmitglieder, wenn sich die Streitparteien nicht einigen.
+3
+
+5
+
+355.01
+Art. 22
 
 b) ergänzendes Recht
-Art. 22.
+
+Das Schiedsgerichtsverfahren richtet sich im Übrigen nach dem Konkordat über
+die Schiedsgerichtsbarkeit vom 27. März 1969.3
 1
-Das Schiedsgerichtsverfahren richtet sich im Übrigen nach dem Konkordat
-über die Schiedsgerichtsbarkeit vom 27. März 19692.
 
 V. Kündigung und Auflösung der Vereinbarung
+Art. 23
+
+(5.)
+
 Kündigung
-Art. 23.
-1 Die Vereinbarungskantone können ihre Beteiligung an der Ostschweizer
-BVG- und Stiftungsaufsicht unter Einhaltung einer Frist von zwei Jahren auf
-das Ende eines Kalenderjahres kündigen.
-2
-Der Vereinbarungskanton haftet anteilmässig für die während seiner
-Beteiligung verursachten Haftungsfälle nach Art. 19 Abs. 2 dieser
-Vereinbarung.
-3
-Der austretende Vereinbarungskanton hat keinen Anspruch auf das
-Vermögen der Ostschweizer BVG- und Stiftungsaufsicht.
-Auflösung
-Art. 24.
+
+Die Vereinbarungskantone können ihre Beteiligung an der Ostschweizer BVGund Stiftungsaufsicht unter Einhaltung einer Frist von zwei Jahren auf das Ende
+eines Kalenderjahres kündigen.
 1
-Die Vereinbarungskantone können die Vereinbarung durch
-übereinstimmenden Beschluss ihrer zuständigen Organe unter Einhaltung
-einer Frist von zwei Jahren auf das Ende eines Kalenderjahres auflösen.
+
+Der Vereinbarungskanton haftet anteilmässig für die während seiner Beteiligung
+verursachten Haftungsfälle nach Art. 19 Abs. 2 dieser Vereinbarung.
 2
-Das vorhandene Vermögen wird anteilmässig den Vereinbarungskantonen
-übertragen.
+
+Der austretende Vereinbarungskanton hat keinen Anspruch auf das Vermögen
+der Ostschweizer BVG- und Stiftungsaufsicht.
 3
-Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem
-Verhältnis des Vermögens der der Ostschweizer BVG- und Stiftungsaufsicht
-unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz im
-Vereinbarungskanton zum Vermögen aller ihrer Aufsicht unterstehenden
-Vorsorgeeinrichtungen und klassischen Stiftungen.
+
+Art. 24
+
+Auflösung
+
+Die Vereinbarungskantone können die Vereinbarung durch übereinstimmenden
+Beschluss ihrer zuständigen Organe unter Einhaltung einer Frist von zwei Jahren
+auf das Ende eines Kalenderjahres auflösen.
+1
+
+Das vorhandene Vermögen wird anteilmässig den Vereinbarungskantonen übertragen.
+2
+
+Der Anteil des einzelnen Vereinbarungskantons bemisst sich nach dem Verhältnis des Vermögens der der Ostschweizer BVG- und Stiftungsaufsicht unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen mit Sitz im Vereinbarungskanton zum Vermögen aller ihrer Aufsicht unterstehenden Vorsorgeeinrichtungen und klassischen Stiftungen.
+3
 
 VI. Schlussbestimmungen
+Art. 25
+
+(6.)
+
 Liquiditätssicherung
-Art. 25.
+
+Der Kanton St.Gallen stellt der Ostschweizer BVG- und Stiftungsaufsicht zur Liquiditätssicherung ein Kontokorrent zur Verfügung.
 1
-Der Kanton St.Gallen stellt der Ostschweizer BVG- und Stiftungsaufsicht
-zur Liquiditätssicherung ein Kontokorrent zur Verfügung.
+
+3
+
+6
+
+nGS 19–53 (sGS 961.71), aufgehoben durch RRB über die Beendigung des Vollzugs von zwischenstaatlichen Vereinbarungen in der Zivilrechtspflege vom 2. November 20101, nGS 45–
+100 (sGS 961.20).
+
+355.01
+Art. 26
+
 Ausstattungsbeitrag
-Art. 26.
+
+Der Kanton St.Gallen leistet der Ostschweizer BVG- und Stiftungsaufsicht für
+ihre Erstausstattung an ihrem Sitz einen Ausstattungsbeitrag von Fr. 200 000.–.
 1
-Der Kanton St.Gallen leistet der Ostschweizer BVG- und Stiftungsaufsicht
-für ihre Erstausstattung an ihrem Sitz einen Ausstattungsbeitrag von
-Fr. 200 000.-.
-2 Der Beitrag wird mit Vollzugsbeginn dieser Vereinbarung fällig.
+
+2
+
+Der Beitrag wird mit Vollzugsbeginn dieser Vereinbarung fällig.
+
+Art. 27
+
 Rechtsgültigkeit
-Art. 27.
+
+Diese Vereinbarung bedarf zu ihrer Rechtsgültigkeit der Zustimmung der verfassungsmässig zuständigen Organe der Vereinbarungskantone.
 1
-Diese Vereinbarung bedarf zu ihrer Rechtsgültigkeit der Zustimmung der
-verfassungsmässig zuständigen Organe der Vereinbarungskantone.
+
+Art. 28
+
 Vollzugsbeginn
-Art. 28.
-1
+
 Die Regierungen der Vereinbarungskantone legen gemeinsam fest:
 a) den Vollzugsbeginn dieser Vereinbarung;
-b) den Termin der Tätigkeitsaufnahme der Ostschweizer BVG- und
-Stiftungsaufsicht.
-2
-Die Vereinbarungskantone stellen sicher, dass die Akten der
-Vorsorgeeinrichtungen und, soweit die Vereinbarungskantone die
-Oberaufsicht und die Aufsicht sowie die Funktionen als Umwandlungs- und
-Änderungsbehörde übertragen haben, die Akten der klassischen Stiftungen
-am Termin der Tätigkeitsaufnahme im Besitz der Ostschweizer BVG- und
-Stiftungsaufsicht sind.
+b) den Termin der Tätigkeitsaufnahme der Ostschweizer BVG- und Stiftungsaufsicht.
+1
 
-1 In Vollzug ab 1. April 2007.
-2 sGS 961.71.
+Die Vereinbarungskantone stellen sicher, dass die Akten der Vorsorgeeinrichtungen und, soweit die Vereinbarungskantone die Oberaufsicht und die Aufsicht
+sowie die Funktionen als Umwandlungs- und Änderungsbehörde übertragen haben, die Akten der klassischen Stiftungen am Termin der Tätigkeitsaufnahme im
+Besitz der Ostschweizer BVG- und Stiftungsaufsicht sind.
+2
+
+7
+
+355.01
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+42–48
+
+Erlassdatum Vollzugsbeginn
+26.09.2005
+01.04.2007
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+26.09.2005
+01.04.2007
+Erlass
+
+8
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+42–48
