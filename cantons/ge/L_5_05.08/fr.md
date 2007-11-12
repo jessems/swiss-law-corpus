@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/173644/fr"
+version: "2007-11-13"
+source: "https://www.lexfind.ch/tolv/173647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
 
-Règlement concernant les ascenseurs et montecharges
+Règlement concernant les ascenseurs et montecharges(3)
+(RAsc)
 
 L 5 05.08
 
@@ -27,13 +28,13 @@ Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement s'applique à la mise sur le marché, la transformation et l'entretien des ascenseurs de personnes, de charge et des installations assimilées avec ou sans transport
 de personnes.
-Art. 2 Définition des ascenseurs et monte-charge
+Art. 2 Définition des ascenseurs et monte-charges(3)
 1 On entend par ascenseur de personnes, ascenseur de charge et installations assimilées, avec ou sans transport de personnes, tout système correspondant à la définition selon
 l'ordonnance.
 Exceptions
 
 2 Ne relèvent pas de ce règlement :
-a) les ascenseurs et monte-charge de chantier installés provisoirement;
+a) les ascenseurs et monte-charges (3) de chantier installés provisoirement;
 b) les élévateurs de bateaux;
 c) les élévateurs d'automobiles jusqu'à 2 m de hauteur de levage au maximum;
 d) les convoyeurs et appareils de levage utilisés pour l'alimentation de machines, fours, réservoirs ou installation analogues;
@@ -50,7 +51,7 @@ a) un formulaire d'autorisation d'installer;
 b) un plan désignant, au cas où plusieurs installations seraient projetées dans un immeuble, la position de celle(s) faisant l'objet de la requête par rapport à l'entrée du bâtiment,
 avec indication du numéro de commande.
 Art. 6 Autorisation d'installer
-1 Le département statue dans le délai de 30 jours à dater du jour de l'enregistrement de la demande. Tout refus est motivé. Aucun travail, sauf le gros oeuvre, ne doit être commencé
+1 Le département statue dans le délai de 30 jours à dater du jour de l'enregistrement de la demande. Tout refus est motivé. Aucun travail, sauf le gros œuvre, ne doit être commencé
 avant que l'autorisation d'installer ait été délivrée.
 Conditions d'autorisation
 
@@ -72,12 +73,12 @@ Rappel d'incendie par commande manuelle et commande prioritaire pour sapeurs pom
 2 Les commandes incendies agréées, par le département, doivent pouvoir être actionnées à l'aide de la clé normalisée du type du service d'électricité des Services industriels de
 Genève.
 Art. 9 Mesures de sécurité à prendre concernant les ascenseurs existants à cabine sans porte
-1 Les installations ne possédant pas de portes de cabines (monte-charge) en service dans les établissements destinés au travail doivent être munies d'un dispositif de sécurité
+1 Les installations ne possédant pas de portes de cabines (monte-charges (3)) en service dans les établissements destinés au travail doivent être munies d'un dispositif de sécurité
 automatique empêchant tout coincement entre la cage et le plancher de la cabine.
 2 Lorsque ce dispositif est entré en fonction et que la cabine est arrêtée, celle-ci doit pouvoir être commandée exclusivement par la manœuvre d'un organe de commande figurant à
 l'intérieur de la cabine.
 Art. 10 Pose de séparation lors de transformations
-Lors de la transformation d'ascenseurs existant une séparation doit être placée avant le début des travaux, du côté des installations voisines, si ces dernières ne sont pas mises hors
+Lors de la transformation d'ascenseurs existants une séparation doit être placée avant le début des travaux, du côté des installations voisines, si ces dernières ne sont pas mises hors
 service pendant toute la durée des travaux.
 Art. 11 Fond de fosse et sol du local des machines
 Le fond de fosse et le sol du local des machines d'un ascenseur ou monte-charge à propulsion hydraulique doit être conforme à l'ordonnance sur la protection des eaux contre les
@@ -100,15 +101,15 @@ Portes de cage avec clé
 3 Lorsque les portes de cage s'ouvrent au moyen d'une clé, la cabine ne doit pas pouvoir être mise en marche quand la clé est dans la serrure du côté de la cage.
 
 Chapitre III Service, contrôle et entretien
-Art. 14 Service, contrôle et entretien
-Les propriétaires d'ascenseurs et monte-charge existants au moment de l'entrée en vigueur du présent règlement sont tenus de faire modifier, adapter ou remplacer leurs installations
 
-de manière à garder un niveau de sécurité optimal lorsque :
+Art. 14 Service, contrôle et entretien
+Les propriétaires d'ascenseurs et monte-charges (3) existant au moment de l'entrée en vigueur du présent règlement sont tenus de faire modifier, adapter ou remplacer leurs
+installations de manière à garder un niveau de sécurité optimal lorsque :
 a) par sa vétusté, une installation n'offre plus la sécurité requise;
 b) un accident est dû au fait que l'installation ne répond pas aux exigences en vigueur en matière de sécurité.
 Art. 15 Assainissement
-1 Les vitrages des regards des portes palières d'ascenseurs et monte-charge dont les dimensions ne sont pas conformes à la norme SIA 370/10, édition 1979, doivent être remplacés
-par un matériau garantissant une sécurité optimale.
+1 Les vitrages des regards des portes palières d'ascenseurs et monte-charges (3) dont les dimensions ne sont pas conformes à la norme SIA 370/10, édition 1979, doivent être
+remplacés par un matériau garantissant une sécurité optimale.
 2 Les ascenseurs à faces lisses doivent être équipés de portes de cabine.
 3 Les travaux suivants doivent être exécutés au plus tard en 2008 :
 a) munir les ascenseurs d'un dispositif de verrouillage des portes palières empêchant leur ouverture pendant la course de la cabine et protéger le contrôle électrique des portes
@@ -175,12 +176,13 @@ Entrée en vigueur
 
 28.02.2006
 13.12.2006
+13.11.2007
 
 28.02.2006
 01.01.2007
+13.11.2007
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 7
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2 (note), 2/2a, 9/1, 14, 15/1)
