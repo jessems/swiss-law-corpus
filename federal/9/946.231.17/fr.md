@@ -4,18 +4,18 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Ordonnance du 18 janvier 2006 instituant des mesures à l'encontre de l'Ouzbékistan"
 lang: "fr"
-version: "2007-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-fr-pdf-a.pdf"
+version: "2007-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.17
 Ordonnance
 instituant des mesures à l’encontre de l’Ouzbékistan
-du 18 janvier 2006 (Etat le 13 novembre 2007)
+du 18 janvier 2006 (Etat le 13 novembre 2007)1
 
 Le Conseil fédéral suisse,
-vu l’art. 2 de la loi fédérale du 22 mars 2002 sur les embargos (LEmb)1,
+vu l’art. 2 de la loi fédérale du 22 mars 2002 sur les embargos (LEmb)2,
 arrête:
 
 Section 1
@@ -64,6 +64,8 @@ la Force internationale d’assistance à la sécurité (FIAS).
 
 RO 2006 189
 1
+RO 2007 5435
+2
 RS 946.231
 
 1
@@ -72,9 +74,9 @@ RS 946.231
 
 Commerce extérieur
 
-6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens2 et de la
+6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
 
-loi fédérale du 13 décembre 1996 sur le matériel de guerre3 sont réservées.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
 Art. 2
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
@@ -123,8 +125,8 @@ Entrée en vigueur
 Art. 5
 La présente ordonnance entre en vigueur le 31 janvier 2006.
 
-2
 3
+4
 
 2
 
@@ -321,13 +323,13 @@ Logiciels spécialement conçus et technologies requises pour tous les articles
 
 Commerce extérieur
 
-Annexe 24
+Annexe 25
 (art. 2, al. 1)
 
 Personnes visées par l’interdiction d’entrée et de transit
 Actuellement, cette annexe ne contient pas d’inscriptions.
 
-4
+5
 
 6
 

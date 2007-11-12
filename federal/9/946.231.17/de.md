@@ -4,8 +4,8 @@ sr: "946.231.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/33"
 title: "Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan"
 lang: "de"
-version: "2007-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071106-de-pdf-a.pdf"
+version: "2007-11-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/33/20071113/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-33-20071113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung
 
 946.231.17
 
-vom 18. Januar 2006 (Stand am 13. November 2007)
+vom 18. Januar 2006 (Stand am 13. November 2007)1
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20022 (EmbG),
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -56,23 +56,24 @@ Schutzkleidung (z.B. kugelsichere Westen) zur persönlichen Verwendung
 durch Personal der UNO, der EU oder der Schweiz, Medienvertreter und
 humanitäres Personal;
 
-c.
-
-die Ausrüstung von Angehörigen der Schweizer Armee im Rahmen der International Security and Assistance Force (ISAF) in Afghanistan.
-
 AS 2006 189
 1
+AS 2007 5435
+2
 SR 946.231
 
 1
 
 946.231.17
+c.
 
 Aussenhandel
 
+die Ausrüstung von Angehörigen der Schweizer Armee im Rahmen der International Security and Assistance Force (ISAF) in Afghanistan.
+
 6 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
 
-zember 19962 und des Kriegsmaterialgesetzes vom 13. Dezember 19963.
+zember 19963 und des Kriegsmaterialgesetzes vom 13. Dezember 19964.
 Art. 2
 
 Ein- und Durchreiseverbot
@@ -107,8 +108,8 @@ kann Beschlagnahmungen oder Einziehungen anordnen.
 Art. 5
 Diese Verordnung tritt am 31. Januar 2006 in Kraft.
 
-2
 3
+4
 
 2
 
@@ -300,13 +301,13 @@ Technologie, die für die aufgeführten Güter erforderlich ist.
 
 Aussenhandel
 
-Anhang 24
+Anhang 25
 (Art. 2 Abs. 1)
 
 Personen, gegen die sich das Ein- und Durchreiseverbot richtet
 Dieser Anhang enthält zurzeit keine Einträge.
 
-4
+5
 
 6
 
