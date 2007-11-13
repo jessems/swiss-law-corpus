@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.125"
 title: "Règlement général des études des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61046/fr"
+version: "2007-11-14"
+source: "https://www.lexfind.ch/tolv/61047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11551"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement général
 des études des lycées d'enseignement professionnel
 
 Etat au
-24 mai 2006
+14 novembre 2007
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -104,7 +104,7 @@ lI. Admission
 Après la scolarité
 obligatoire
 
-Art. 6 1Sont admis aux études de la maturité professionnelle les candidats
+Art. 66) 1Sont admis aux études de la maturité professionnelle les candidats
 promus du degré 9 de la section de maturités ou de la section moderne de
 l'école secondaire ou d'une classe de raccordement.
 2
@@ -116,10 +116,16 @@ section de maturités de l'école secondaire.
 
 Les candidats peuvent être tenus de passer un examen d'admission.
 
+4
+
+Les candidats ayant suivi, avec succès, leur scolarité dans une école privée
+sont soumis à un examen d'admission. Les candidats à la maturité
+professionnelle technique, modèle intégré, doivent obtenir un résultat qualifié
+de 5.0 à cet examen.
 Après un CFC ou
 un diplôme
 
-Art. 76) 1Sont admis aux études de la maturité professionnelle les candidats
+Art. 77) 1Sont admis aux études de la maturité professionnelle les candidats
 au bénéfice, respectivement d'un CFC ou d'un diplôme après une formation de
 3 ans au minimum.
 2
@@ -142,6 +148,17 @@ Art. 9 Si le nombre de candidats dépasse la capacité d'accueil de la filière
 concernée, la direction peut introduire un concours d'entrée ou considérer
 l'examen d'admission comme un concours d'entrée.
 
+5)
+6)
+7)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 14 novembre 2007 (FO 2008 N° 28)
+Teneur selon A du 1er octobre 2001 (FO 2001 N° 75)
+
+411.125
 Cours facultatifs
 préparatoires
 
@@ -152,15 +169,6 @@ a) mathématiques;
 b) anglais;
 c) allemand;
 d) branches spécifiques à la maturité professionnelle.
-5)
-6)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 1er octobre 2001 (FO 2001 N° 75)
-
-411.125
 2
 
 Ces cours se déroulent durant 3 ans à raison d'une demi-journée
@@ -231,11 +239,17 @@ note suffisante est 4.0.
 Calcul des
 moyennes
 
-Art. 167) A l'exception de la moyenne générale, et sous réserve de l'article 33,
+Art. 168) A l'exception de la moyenne générale, et sous réserve de l'article 33,
 alinéa 3, du présent règlement, toutes les moyennes se calculent au centième
 de point et sont arrondies au demi-point supérieur à partir de vingt-cinq
 centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
+8)
 
+Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
+
+3
+
+411.125
 Moyennes
 semestrielles
 
@@ -247,16 +261,10 @@ Moyenne annuelle
 Art. 18 Dans chaque branche, une moyenne annuelle est établie sur la base
 des notes des deux semestres précédents. Cinq notes au minimum sont
 requises.
-7)
 
-Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
-
-3
-
-411.125
 Moyenne générale
 
-Art. 198) 1Au terme de chaque année scolaire, une moyenne générale est
+Art. 199) 1Au terme de chaque année scolaire, une moyenne générale est
 calculée sur la base des moyennes annuelles.
 2
 
@@ -283,8 +291,8 @@ c) la décision de promotion.
 lV. Promotion
 Conditions
 
-Art. 229) 1Pour être promu dans une année subséquente d'études, l'élève doit
-satisfaire aux conditions cumulatives suivantes:
+Art. 2210) 1Pour être promu dans une année subséquente d'études, l'élève
+doit satisfaire aux conditions cumulatives suivantes:
 a) une moyenne générale de 4.0 au moins;
 b) pas plus de deux moyennes annuelles inférieures à 4.0;
 c) une somme des écarts entre les moyennes annuelles de branches de
@@ -307,17 +315,8 @@ Exceptions
 
 Art. 24 La direction peut accorder la promotion conditionnelle lorsque, pour
 cause de maladie ou de circonstances indépendantes de la volonté de l'élève,
-les résultats ne répondraient pas à l'une ou l'autre des conditions de promotion
-de l'article 22.
-
-Répétition
-
-Art. 25 1En cas de non-promotion, l'élève peut répéter l'année. La répétition
-successive de deux années consécutives n'est pas autorisée, sous réserve
-d'un échec à l'examen final. La classe terminale peut être répétée une fois.
-
-8)
 9)
+10)
 
 4
 
@@ -325,6 +324,13 @@ Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 
 411.125
+les résultats ne répondraient pas à l'une ou l'autre des conditions de promotion
+de l'article 22.
+Répétition
+
+Art. 25 1En cas de non-promotion, l'élève peut répéter l'année. La répétition
+successive de deux années consécutives n'est pas autorisée, sous réserve
+d'un échec à l'examen final. La classe terminale peut être répétée une fois.
 2
 
 La répétition d'une année peut être refusée lorsque l'échec est dû à des
@@ -411,7 +417,7 @@ principe, ils sont précédés d'un temps de préparation.
 411.125
 Notes
 
-Art. 3310) 1Dans les branches de maturité soumises à l'examen, une note
+Art. 3311) 1Dans les branches de maturité soumises à l'examen, une note
 d'examen écrit et/ou oral est attribuée selon l'échelle des notes définie à
 l'article 15.
 2
@@ -441,7 +447,7 @@ centième et arrondie au dixième supérieur à partir de cinq centièmes.
 Conditions de
 réussite
 
-Art. 3511) 1Pour obtenir la maturité professionnelle, le candidat doit satisfaire
+Art. 3512) 1Pour obtenir la maturité professionnelle, le candidat doit satisfaire
 aux conditions cumulatives suivantes:
 a) une moyenne générale de 4.0 au moins;
 b) pas plus de deux moyennes finales de branches inférieures à 4.0;
@@ -481,8 +487,8 @@ s'appliquent également au CFC et au diplôme.
 En cas d'échec au CFC ou au diplôme et de réussite des examens de la
 maturité, le titre de maturité est remis au moment où le CFC ou le diplôme est
 acquis.
-10)
 11)
+12)
 
 6
 
@@ -516,7 +522,7 @@ cadre d'accords intercantonaux.
 
 Recours
 
-Art. 4012) 1Les décisions rendues en application du présent règlement
+Art. 4013) 1Les décisions rendues en application du présent règlement
 peuvent faire l'objet d'un recours auprès du:
 Département de l'éducation, de la culture et des sports, Château, 2001
 Neuchâtel.
@@ -557,7 +563,7 @@ f) le règlement général de la maturité professionnelle technique, du 12 mai
 g) le règlement général de la maturité professionnelle artisanale – admission,
 promotion, examens, du 12 mai 1997;
 
-12)
+13)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
