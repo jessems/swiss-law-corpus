@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-it-pdf-a.pdf"
+version: "2007-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 2 settembre 2007)
+(Stato 17 gennaio 2008)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -1213,7 +1213,7 @@ Paesi in transizione verso un’economia di mercato.
 
 Cambiamenti climatici - Prot. di Kyoto
 
-Campo d'applicazione il 2 settembre 20075
+Campo d’applicazione il 17 gennaio 20085
 Stati partecipanti
 
 Ratifica
@@ -1221,9 +1221,10 @@ Adesione (A)
 
 Albania
 Algeria
+Angola
 Antigua e Barbuda
 Arabia Saudita
-Argentina**
+Argentina*
 Armenia
 Austria
 Azerbaigian
@@ -1258,10 +1259,10 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Croazia
 
 1° aprile
 16 febbraio
+8 maggio
 3 novembre
 31 gennaio
 28 settembre
@@ -1299,7 +1300,6 @@ Croazia
 23 marzo
 27 aprile
 8 novembre
-30 maggio
 
 5
 
@@ -1307,6 +1307,7 @@ Entrata in vigore
 
 2005 A
 2005 A
+2007 A
 1998
 2005 A
 2001
@@ -1340,14 +1341,14 @@ Entrata in vigore
 1999 A
 2001 A
 2002
-2007
+2007 A
 2005 A
 2005 A
 2002
-2007
 
 30 giugno
 17 maggio
+6 agosto
 16 febbraio
 1° maggio
 16 febbraio
@@ -1385,10 +1386,10 @@ Entrata in vigore
 21 giugno
 26 luglio
 16 febbraio
-28 agosto
 
 2005
 2005
+2007
 2005
 2005
 2005
@@ -1426,7 +1427,6 @@ Entrata in vigore
 2005
 2005
 2005
-2007
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
@@ -1443,6 +1443,8 @@ Ratifica
 Adesione (A)
 
 Costa Rica
+Côte d’Ivoire
+Croazia
 Cuba
 Danimarcab
 Dominica
@@ -1485,10 +1487,10 @@ Isole Cook
 Isole Marshall
 Israele
 Italia
-Kenya
-Kirghizistan
 
 9 agosto
+23 aprile
+30 maggio
 30 aprile
 31 maggio
 25 gennaio
@@ -1531,14 +1533,14 @@ Kirghizistan
 11 agosto
 15 marzo
 31 maggio
-25 febbraio
-13 maggio
 
 26
 
 Entrata in vigore
 
 2002
+2007 A
+2007
 2002
 2002
 2005 A
@@ -1581,10 +1583,10 @@ Entrata in vigore
 2003
 2004
 2002
-2005 A
-2003 A
 
 16 febbraio
+22 luglio
+28 agosto
 16 febbraio
 16 febbraio
 25 aprile
@@ -1627,10 +1629,10 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
-26 maggio
-16 febbraio
 
 2005
+2007
+2007
 2005
 2005
 2005
@@ -1673,8 +1675,6 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
 
 0.814.011
 
@@ -1685,6 +1685,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kenya
+Kirghizistan
 Kiribati*
 Kuwait
 Laos
@@ -1728,9 +1730,9 @@ Paesi Bassid
 Pakistan
 Palau
 Panama
-Papua Nuova Guinea
-Paraguay
 
+25 febbraio
+13 maggio
 7 settembre
 11 marzo
 6 febbraio
@@ -1774,11 +1776,11 @@ Paraguay
 11 gennaio
 10 dicembre
 5 marzo
-28 marzo
-27 agosto
 
 Entrata in vigore
 
+2005 A
+2003 A
 2000 A
 2005 A
 2003 A
@@ -1822,9 +1824,9 @@ Entrata in vigore
 2005 A
 1999 A
 1999
-2002
-1999
 
+26 maggio
+16 febbraio
 16 febbraio
 9 giugno
 16 febbraio
@@ -1868,14 +1870,14 @@ Entrata in vigore
 11 aprile
 16 febbraio
 16 febbraio
-16 febbraio
-16 febbraio
 
 2005
 2005
 2005
 2005
 2005
+2005
+2005
 2007
 2005
 2006
@@ -1898,8 +1900,6 @@ Entrata in vigore
 2006
 2005
 2007
-2005
-2005
 2005
 2005
 2005
@@ -1927,6 +1927,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -1948,6 +1950,7 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1969,10 +1972,9 @@ Tunisia
 Turkmenistan
 Tuvalu
 Ucraina
-Uganda
-Ungheria
-Uruguay
 
+28 marzo
+27 agosto
 12 settembre
 13 dicembre
 31 maggio
@@ -1994,6 +1996,7 @@ Uruguay
 27 novembre
 22 luglio
 20 luglio
+19 ottobre
 10 novembre
 12 aprile
 27 gennaio
@@ -2015,14 +2018,13 @@ Uruguay
 11 gennaio
 16 novembre
 12 aprile
-25 marzo
-21 agosto
-5 febbraio
 
 28
 
 Entrata in vigore
 
+2002
+1999
 2002
 2002
 2002
@@ -2044,6 +2046,7 @@ Entrata in vigore
 2000
 2002
 2001 A
+2007 A
 2006 A
 2006 A
 2006 A
@@ -2065,10 +2068,9 @@ Entrata in vigore
 1999
 1998
 2004
-2002 A
-2002 A
-2001
 
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2090,6 +2092,7 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+17 gennaio
 8 febbraio
 11 luglio
 27 aprile
@@ -2111,10 +2114,9 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
 
+2005
+2005
 2005
 2005
 2005
@@ -2136,6 +2138,7 @@ Entrata in vigore
 2005
 2005
 2005
+2008
 2007
 2006
 2006
@@ -2157,9 +2160,6 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
 
 0.814.011
 
@@ -2170,6 +2170,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Uganda
+Ungheria
+Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -2177,6 +2180,9 @@ Vietnam
 Yemen
 Zambia
 
+25 marzo
+21 agosto
+5 febbraio
 12 ottobre
 17 luglio
 18 febbraio
@@ -2186,6 +2192,9 @@ Zambia
 
 Entrata in vigore
 
+2002 A
+2002 A
+2001
 1999
 2001 A
 2005 A
@@ -2193,6 +2202,9 @@ Entrata in vigore
 2004 A
 2006
 
+16 febbraio
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 19 maggio
@@ -2205,14 +2217,17 @@ Entrata in vigore
 2005
 2005
 2005
+2005
+2005
+2005
 2006
 
 * Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e inglesi
-possono essere consultati sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francesi e inglesi Le riserve e
+dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Macao, Regione amministrativa speciale (RAS) della Repubblica
 popolare di Cina.
 b Il Prot. non s’applica alle Isole Färöer.
