@@ -1,32 +1,32 @@
 ---
 jurisdiction: "GE"
 number: "D 3 13.01"
-title: "Règlement d'application de la loi sur l'imposition des personnes physiques (LIPP-III) – Impôt sur la fortune"
+title: "Règlement d'application de la loi sur l'imposition des personnes physiques - Impôt sur la fortune"
 lang: "fr"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/175852/fr"
+version: "2007-11-15"
+source: "https://www.lexfind.ch/tolv/175854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31459"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur l'imposition
-des personnes physiques (LIPP-III) – Impôt sur la
-fortune
+des personnes physiques - Impôt sur la fortune
+(RIPP-III)
 
 D 3 13.01
 
 Tableau historique
 du 19 décembre 2001
-(Entrée en vigueur: 29 décembre 2001)
+(Entrée en vigueur : 29 décembre 2001)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 5, 6 et 7, lettre a, de la loi sur l'imposition des personnes physiques (LIPP-III ) – Impôt sur la fortune, du 22 septembre 2000 (ci-après : LIPP-III);
-vu l'article 3, alinéa 1, de la loi sur l'imposition dans le temps des personnes physiques (LITPP-II), du 31 août 2000 (ci-après : LITPP-II),
+vu les articles 5, 6 et 7, lettre a, de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP-III ), du 22 septembre 2000 (ci-après : LIPP-III);
+vu l'article 3, alinéa 1, de la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000 (ci-après : LIPP-II),
 arrête :
 
 Chapitre I Estimation des titres non cotés
 Art. 1 Estimation des titres non cotés
-Dans la mesure où elles ne dérogent pas à l'article 3, alinéa 1, LITPP-II et aux articles 4, alinéa 1, et 5, LIPP-III, les « Instructions concernant l'estimation des titres non cotés en vue de
+Dans la mesure où elles ne dérogent pas à l'article 3, alinéa 1, LIPP-II, et aux articles 4, alinéa 1, et 5, LIPP-III, les « Instructions concernant l'estimation des titres non cotés en vue de
 l'impôt sur la fortune », éditées par la Conférence des fonctionnaires fiscaux d'Etat (actuellement, la Conférence suisse des impôts) et l'administration fédérale des contributions, section
 d'estimation des titres, sont applicables.
 
@@ -65,14 +65,14 @@ Chapitre III Taux de capitalisation servant à l'estimation des immeubles locati
 Art. 3 Principes
 1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l'article 7, lettre a, LIPP-III, sont fixés sur la base des transactions constatées
 sur le marché immobilier entre le 1er janvier de l'année précédant l'année fiscale et le 30 juin de l'année fiscale.
-2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires (LGL – I 4 05),
-pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l'année fiscale, par l'office financier du logement.
-Art. 4 (5) Taux de capitalisation
-Pour l'année fiscale 2006, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 6,05% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
-b) 6,99% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
+1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l'année fiscale, par l'office financier du logement.
+Art. 4 (6) Taux de capitalisation
+Pour l'année fiscale 2007, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 5,97% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+b) 6,80% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
 c) 7,00% pour les immeubles HBM, HLM, HCM, et HM;
-d) 6,01% pour les immeubles commerciaux et autres immeubles locatifs.
+d) 5,47% pour les immeubles commerciaux et autres immeubles locatifs.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 5 Entrée en vigueur
@@ -85,7 +85,7 @@ Intitulé
 
 D 3 13.01
 
-R d'application de la loi sur l'imposition des personnes physiques (LIPP-III) - Impôt sur la fortune
+R d'application de la loi sur l'imposition des personnes physiques – Impôt sur la fortune
 
 Date d'adoption
 
@@ -100,12 +100,14 @@ Entrée en vigueur
 29.11.2004
 23.11.2005
 06.12.2006
+07.11.2007
 
 31.12.2002
 04.12.2003
 07.12.2004
 01.12.2005
 14.12.2006
+15.11.2007
 
 Modifications :
 1. n.t. : 4
@@ -113,5 +115,4 @@ Modifications :
 3. n.t. : 4
 4. n.t. : 4
 5. n.t. : 4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 4
