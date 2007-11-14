@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-fr-pdf-a.pdf"
+version: "2007-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,15 +21,15 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 2 septembre 2007)
+(Etat le 17 janvier 2008)
 
 Les Parties au présent Protocole,
-Etant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
-Soucieuses d’atteindre l’objectif ultime de la Convention tel qu’il est énoncé à
+étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
+soucieuses d’atteindre l’objectif ultime de la Convention tel qu’il est énoncé à
 l’art. 2 de celle-ci,
-Rappelant les dispositions de la Convention,
-Guidées par l’art. 3 de la Convention,
-Agissant en application du Mandat de Berlin adopté par la Conférence des Parties à
+rappelant les dispositions de la Convention,
+guidées par l’art. 3 de la Convention,
+agissant en application du Mandat de Berlin adopté par la Conférence des Parties à
 la Convention à sa première session dans la décision 1/CP.1,
 sont convenues de ce qui suit:
 Art. 1
@@ -1133,7 +1133,7 @@ Ukraine*
 
 Pays en transition vers une économie de marché.
 
-Champ d’application le 2 septembre 20074
+Champ d’application le 17 janvier 20084
 Etats parties
 
 Ratification
@@ -1143,9 +1143,10 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentine**
+Argentine*
 Arménie
 Autriche
 Azerbaïdjan
@@ -1159,17 +1160,17 @@ Belize
 Bénin
 Bhoutan
 Bolivie
-Bosnien und Herzegowina
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
 Burkina Faso
-Burundi
 
 31 juillet
 1er avril
 16 février
 31 mai
+8 mai
 3 novembre
 31 janvier
 28 septembre
@@ -1186,12 +1187,11 @@ Burundi
 25 février
 26 août
 30 novembre
-16. April
+16 avril
 8 août
 23 août
 15 août
 31 mars
-18 octobre
 
 4
 
@@ -1201,6 +1201,7 @@ Entrée en vigueur
 2005 A
 2005 A
 2002
+2007 A
 1998
 2005 A
 2001
@@ -1217,17 +1218,17 @@ Entrée en vigueur
 2002 A
 2002 A
 1999
-2007 B
+2007 A
 2003 A
 2002
 2002
 2005 A
-2001 A
 
 16 février
 30 juin
 17 mai
 16 février
+6 août
 16 février
 1er mai
 16 février
@@ -1244,17 +1245,17 @@ Entrée en vigueur
 16 février
 16 février
 16 février
-15. Juli
+15 juillet
 16 février
 16 février
 16 février
 29 juin
-16 février
 
 2005
 2005
 2005
 2005
+2007
 2005
 2005
 2005
@@ -1276,10 +1277,9 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 25
 
@@ -1292,6 +1292,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Burundi
 Cambodge
 Cameroun
 Canada
@@ -1308,6 +1309,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemarkb
@@ -1335,9 +1337,8 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
-Haïti
-Honduras
 
+18 octobre
 22 août
 28 août
 17 décembre
@@ -1348,6 +1349,7 @@ Honduras
 16 juillet
 30 novembre
 
+2001 A
 2002 A
 2002 A
 2002
@@ -1361,6 +1363,7 @@ Honduras
 16 février
 16 février
 16 février
+16 février
 11 mai
 16 février
 16 février
@@ -1368,6 +1371,7 @@ Honduras
 16 février
 16 février
 
+2005
 2005
 2005
 2005
@@ -1384,6 +1388,7 @@ Honduras
 27 avril
 8 novembre
 9 août
+23 avril
 30 mai
 30 avril
 31 mai
@@ -1411,15 +1416,14 @@ Honduras
 16 août
 18 novembre
 5 août
-6 juillet
-19 juillet
 
 2002
-2007
+2007 A
 2005 A
 2005 A
 2002
 2002
+2007 A
 2007
 2002
 2002
@@ -1447,8 +1451,6 @@ Honduras
 2000 A
 2005 A
 2003 A
-2005 A
-2000
 
 16 février
 13 mai
@@ -1456,6 +1458,7 @@ Honduras
 26 juillet
 16 février
 16 février
+22 juillet
 28 août
 16 février
 16 février
@@ -1483,8 +1486,6 @@ Honduras
 16 février
 16 février
 16 février
-4 octobre
-16 février
 
 2005
 2007
@@ -1492,6 +1493,7 @@ Honduras
 2005
 2005
 2005
+2007
 2007
 2005
 2005
@@ -1519,8 +1521,6 @@ Honduras
 2005
 2006
 2005
-2005
-2005
 
 26
 
@@ -1535,6 +1535,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Haïti
+Honduras
 Hongrie
 Iles Cook
 Iles Marshall
@@ -1578,9 +1580,9 @@ Moldova
 Monaco
 Mongolie
 Monténégro
-Mozambique
-Myanmar
 
+6 juillet
+19 juillet
 21 août
 27 août
 11 août
@@ -1624,11 +1626,11 @@ Myanmar
 27 février
 15 décembre
 4 juin
-18 janvier
-13 août
 
 Entrée en vigueur
 
+2005 A
+2000
 2002 A
 2001
 2003
@@ -1672,9 +1674,9 @@ Entrée en vigueur
 2006
 1999 A
 2007 A
-2005 A
-2003 A
 
+4 octobre
+16 février
 16 février
 16 février
 16 février
@@ -1718,8 +1720,6 @@ Entrée en vigueur
 28 mai
 16 février
 2 septembre
-18 avril
-16 février
 
 2005
 2005
@@ -1742,6 +1742,8 @@ Entrée en vigueur
 2005
 2005
 2005
+2005
+2005
 2007
 2005
 2006
@@ -1764,8 +1766,6 @@ Entrée en vigueur
 2006
 2005
 2007
-2005
-2005
 27
 
 0.814.011
@@ -1777,6 +1777,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mozambique
+Myanmar
 Namibie
 Nauru*
 Népal
@@ -1817,12 +1819,12 @@ Sainte-Lucie
 Saint-Vincent-et-les Grenadines
 Samoa
 Sénégal
+Serbie
 Seychelles
 Sierra Leone
-Singapour
-Slovaquie
-Slovénie
 
+18 janvier
+13 août
 4 septembre
 16 août
 16 septembre
@@ -1863,16 +1865,16 @@ Slovénie
 31 décembre
 27 novembre
 20 juillet
+19 octobre
 22 juillet
 10 novembre
-12 avril
-31 mai
-2 août
 
 28
 
 Entrée en vigueur
 
+2005 A
+2003 A
 2003 A
 2001 A
 2005 A
@@ -1913,12 +1915,12 @@ Entrée en vigueur
 2004
 2000
 2001 A
+2007 A
 2002
 2006 A
-2006 A
-2002
-2002
 
+18 avril
+16 février
 16 février
 16 février
 15 décembre
@@ -1959,12 +1961,12 @@ Entrée en vigueur
 31 mars
 16 février
 16 février
+17 janvier
 16 février
 8 février
-11 juillet
-16 février
-16 février
 
+2005
+2005
 2005
 2005
 2005
@@ -2005,11 +2007,9 @@ Entrée en vigueur
 2005
 2005
 2005
+2008
 2005
 2007
-2006
-2005
-2005
 
 0.814.011
 
@@ -2020,11 +2020,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Singapour
+Slovaquie
+Slovénie
 Soudan
 Sri Lanka
 Suède
 Suisse
-Zambie
+Suriname
 Swaziland
 Syrie
 Tanzanie
@@ -2040,13 +2043,16 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Suriname
+Zambie
 
+12 avril
+31 mai
+2 août
 2 novembre
 3 septembre
 31 mai
 9 juillet
-7 juillet
+25 septembre
 13 janvier
 27 janvier
 26 août
@@ -2062,15 +2068,25 @@ Suriname
 18 février
 25 septembre
 15 septembre
-25 septembre
+7 juillet
+
+*
+
+a
+b
+c
+d
 
 Entrée en vigueur
 
+2006 A
+2002
+2002
 2004 A
 2002 A
 2002
 2003
-2006
+2006 A
 2006 A
 2006 A
 2002 A
@@ -2086,13 +2102,16 @@ Entrée en vigueur
 2005 A
 2002
 2004 A
-2006 A
+2006
 
+11 juillet
 16 février
 16 février
 16 février
 16 février
-5 octobre
+16 février
+16 février
+24 décembre
 13 avril
 27 avril
 16 février
@@ -2108,8 +2127,11 @@ Entrée en vigueur
 19 mai
 16 février
 16 février
-24 décembre
+5 octobre
 
+2006
+2005
+2005
 2005
 2005
 2005
@@ -2132,16 +2154,9 @@ Entrée en vigueur
 2005
 2006
 
-* Réserves et déclarations.
-** Objections
-
-a
-b
-c
-d
-
-Les réserves et déclarations et les objections ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le Protocole ne s’applique pas à Macao, Région administrative spéciale (RAS) de la
