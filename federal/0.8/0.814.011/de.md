@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20070329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20070329-de-pdf-a.pdf"
+version: "2007-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 2. September 2007)
+(Stand am 17. Januar 2008)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -1137,7 +1137,7 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich am 2. September 20075
+Geltungsbereich am 17. Januar 20085
 Vertragsstaaten
 
 Ratifikation
@@ -1148,9 +1148,10 @@ Inkrafttreten
 Ägypten
 Albanien
 Algerien
+Angola
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien**
+Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
@@ -1173,8 +1174,10 @@ Burundi
 Chile
 Chinaa
 Hongkong
+Macau
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemarkb
 Deutschland
 Dominica
@@ -1182,8 +1185,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Estland
 
 12. Januar
 2005
@@ -1191,6 +1192,8 @@ Estland
 2005 B
 16. Februar
 2005 B
+8. Mai
+2007 B
 3. November 1998
 16. August
 2000 B
@@ -1236,10 +1239,14 @@ Estland
 2002
 8. April
 2003
+14. Januar
+2008
 27. August
 2001
 9. August
 2002
+23. April
+2007 B
 31. Mai
 2002
 31. Mai
@@ -1253,10 +1260,6 @@ Estland
 13. Januar
 2000
 30. November 1998
-28. Juli
-2005 B
-14. Oktober
-2002
 
 12. April
 2005
@@ -1264,6 +1267,8 @@ Estland
 2005
 17. Mai
 2005
+6. August
+2007
 16. Februar
 2005
 16. Februar
@@ -1313,10 +1318,14 @@ Estland
 2005
 16. Februar
 2005
+14. Januar
+2008
 16. Februar
 2005
 16. Februar
 2005
+22. Juli
+2007
 16. Februar
 2005
 16. Februar
@@ -1331,22 +1340,25 @@ Estland
 2005
 16. Februar
 2005
-26. Oktober
-2005
-16. Februar
-2005
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 27
 
 0.814.011
 
+Schutz des ökologischen Gleichgewichts
+
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+
+Eritrea
+Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Fidschi
@@ -1390,16 +1402,16 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
-Laos
+
+28. Juli
+14. Oktober
+
 28
 
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-
 Inkrafttreten
+
+2005 B
+2002
 
 31. Mai
 2002
@@ -1465,7 +1477,7 @@ Inkrafttreten
 7. September 2000 B
 30. November 2001 B
 12. Februar
-2007
+2007 B
 23. März
 2005 B
 27. April
@@ -1475,10 +1487,12 @@ Inkrafttreten
 2007
 30. April
 2002
-11. März
-2005 B
-6. Februar
-2003 B
+
+26. Oktober
+16. Februar
+
+2005
+2005
 
 16. Februar
 2005
@@ -1563,10 +1577,6 @@ Inkrafttreten
 2007
 16. Februar
 2005
-9. Juni
-2005
-16. Februar
-2005
 
 0.814.011
 
@@ -1579,6 +1589,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kuwait
+Laos
 Lesotho
 Lettland
 Libanon
@@ -1622,9 +1634,11 @@ Pakistan
 Palau
 Panama
 Papua-Neuguinea
-Paraguay
-Peru
 
+11. März
+2005 B
+6. Februar
+2003 B
 6. September 2000 B
 5. Juli
 2002
@@ -1693,10 +1707,11 @@ Peru
 1999
 28. März
 2002
-27. August
-1999
-12. September 2002
 
+9. Juni
+2005
+16. Februar
+2005
 16. Februar
 2005
 16. Februar
@@ -1780,10 +1795,6 @@ Peru
 2005
 16. Februar
 2005
-16. Februar
-2005
-16. Februar
-2005
 29
 
 0.814.011
@@ -1797,6 +1808,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Paraguay
+Peru
 Philippinen
 Polen
 Portugal
@@ -1810,6 +1823,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Singapur
@@ -1839,8 +1853,10 @@ Uruguay
 Usbekistan
 Vanuatu
 Venezuela
-Vereinigte Arabische Emirate
 
+27. August
+1999
+12. September 2002
 20. November 2003
 13. Dezember 2002
 31. Mai
@@ -1863,6 +1879,8 @@ Vereinigte Arabische Emirate
 2003
 20. Juli
 2001 B
+19. Oktober
+2007 B
 22. Juli
 2002
 10. November 2006 B
@@ -1914,9 +1932,11 @@ Vereinigte Arabische Emirate
 2001 B
 18. Februar
 2005 B
-26. Januar
-2005 B
 
+16. Februar
+2005
+16. Februar
+2005
 16. Februar
 2005
 16. Februar
@@ -1943,6 +1963,8 @@ Vereinigte Arabische Emirate
 2005
 16. Februar
 2005
+17. Januar
+2008
 16. Februar
 2005
 8. Februar
@@ -2000,8 +2022,6 @@ Vereinigte Arabische Emirate
 2005
 19. Mai
 2005
-26. April
-2005
 
 30
 
@@ -2016,6 +2036,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Bermudas
 Falklandinseln
@@ -2027,6 +2048,8 @@ Kaimaninseln
 Vietnam
 Zypern
 
+26. Januar
+2005 B
 31. Mai
 2002
 7. März
@@ -2047,6 +2070,7 @@ Zypern
 16. Juli
 1999 B
 
+26. April
 16. Februar
 7. März
 7. März
@@ -2059,13 +2083,13 @@ Zypern
 16. Februar
 
 *
-**
 
 a
 b
 c
 d
 
+2005
 2005
 2007
 2007
@@ -2078,11 +2102,10 @@ d
 2005
 
 Vorbehalte und Erklärungen.
-Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für Macao, Besondere Verwaltungsregion (SAR) der
 Volksrepublik China.
 Das Protokoll gilt nicht für die Färöer.
