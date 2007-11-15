@@ -1,33 +1,33 @@
 ---
 jurisdiction: "TI"
 number: "7.1.2.2"
-title: "Decreto esecutivo sui provvedimenti di risparmio energetico nell’ edilizia"
+title: "Decreto esecutivo sui provvedimenti di risparmio energetico nell’edilizia"
 lang: "it"
-version: "2002-02-08"
-source: "https://www.lexfind.ch/tolv/118553/it"
+version: "2007-11-16"
+source: "https://www.lexfind.ch/tolv/118557/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21515"
 format: "pdf"
 ---
 
 7.1.2.2
 Decreto esecutivo
-sui provvedimenti di risparmio energetico nell’ edilizia
+sui provvedimenti di risparmio energetico nell’edilizia
 (del 5 febbraio 2002)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-Richiamati la Legge cantonale sull’ energia dell’ 8 febbraio 1994, la Legge edilizia cantonale del 13 marzo
-1991, il regolamento di applicazione della legge edilizia del 9 dicembre 1992, la Legge sull’ energia (LEne)
-del 26 giugno 1998, l’ Ordinanza sull’ energia del 7 dicembre 1998, la Legge federale sulla riduzione delle
-emissioni di CO2 dell’ 8 ottobre 1999 e il “Modèle de prescriptions énérgetiques des cantons” (MoPEC)
-adottato dalla Conferenza dei direttori cantonali dell’ energia il 24 agosto 2000,
+Richiamati la Legge cantonale sull’energia dell’8 febbraio 1994, la Legge edilizia cantonale del 13 marzo
+1991, il regolamento di applicazione della legge edilizia del 9 dicembre 1992, la Legge sull’energia (LEne)
+del 26 giugno 1998, l’Ordinanza sull’energia del 7 dicembre 1998, la Legge federale sulla riduzione delle
+emissioni di CO2 dell’8 ottobre 1999 e il “Modèle de prescriptions énérgetiques des cantons” (MoPEC)
+adottato dalla Conferenza dei direttori cantonali dell’energia il 24 agosto 2000,
 d e c r e t a :
 Capitolo primo
 Disposizioni generali
 Scopo e campo di applicazione
 1
 Art. 1
-Il presente decreto disciplina l’ applicazione dei provvedimenti sull’ utilizzazione razionale e
-parsimoniosa dell’ energia nell’ edilizia.
+Il presente decreto disciplina l’applicazione dei provvedimenti sull’utilizzazione razionale e
+parsimoniosa dell’energia nell’edilizia.
 2
 Le prescrizioni si applicano:
 a) a nuovi edifici, destinati ad essere riscaldati, raffreddati o umidificati;
@@ -35,11 +35,11 @@ b)
 alle trasformazioni e cambiamenti di destinazione di ediﬁci esistenti destinati ad essere riscaldati,
 raﬀreddati o umidiﬁcati, anche se i lavori intrapresi non soggiacciono ad autorizzazione in virtù delle
 disposizioni legali in materia edilizia;
-c) al montaggio di nuove installazioni dell’ ediﬁcio destinate alla produzione e alla distribuzione di calore,
-di freddo, d’ acqua calda e di aria, anche se i lavori intrapresi non soggiacciono ad autorizzazione in
-virtù delle disposizioni legali in materia edilizia;
+c) al montaggio di nuove installazioni dell’ediﬁcio destinate alla produzione e alla distribuzione di calore, di
+freddo, d’acqua calda e di aria, anche se i lavori intrapresi non soggiacciono ad autorizzazione in virtù
+delle disposizioni legali in materia edilizia;
 d)
-alla sostituzione, alla trasformazione o alla modiﬁca di installazioni dell’ ediﬁcio, anche se i lavori
+alla sostituzione, alla trasformazione o alla modiﬁca di installazioni dell’ediﬁcio, anche se i lavori
 intrapresi non soggiacciono ad autorizzazione in virtù delle disposizioni legali in materia edilizia.
 3
 Escluse le costruzioni di minore importanza, la realizzazione di ampliamenti e le trasformazioni assimilabili
@@ -47,12 +47,12 @@ alla costruzione a nuovo, come per esempio la demolizione e il rifacimento compl
 eccezione dei muri, sono considerati come nuovi edifici.
 4
 Le autorità competenti possono ridurre le esigenze nei casi previsti al capoverso 2 da lett. b) a d), quando
-l’ interesse pubblico può essere meglio salvaguardato.
+l’interesse pubblico può essere meglio salvaguardato.
 Definizioni
 1
 Art. 2
-Le deﬁnizioni formulate all’ articolo 1 dell’ Ordinanza sull’ energia (OEn) del 7 dicembre 1998,
-come pure al capitolo 1 -Terminologia- della norma SIA 380/1 “L’ energia termica nell’ edilizia”, edizione
+Le deﬁnizioni formulate all’articolo 1 dell’Ordinanza sull’energia (OEn) del 7 dicembre 1998,
+come pure al capitolo 1 -Terminologia- della norma SIA 380/1 “L’energia termica nell’edilizia”, edizione
 2001, valgono fintanto che appaiono in modo analogo nel presente decreto.
 2
 Inoltre i seguenti termini sono cosi definiti:
@@ -61,44 +61,44 @@ grado di oﬀrire degli spazi più o meno chiusi destinati a riparare persone e 
 rispondono ugualmente a questa deﬁnizione le costruzioni mobili dal momento che stazionano nello
 stesso posto per un lungo periodo di tempo;
 b) Impianto: oggetto artiﬁciale posato nel o sopra il suolo, destinato a durare, ma che non costituisce un
-edificio, come per esempio: rampe d’ accesso, parcheggi, campi sportivi, stand di tiro, teleferiche, ecc.;
+edificio, come per esempio: rampe d’accesso, parcheggi, campi sportivi, stand di tiro, teleferiche, ecc.;
 c) Apparecchiature e equipaggiamenti / installazioni tecniche : installazioni rilevanti dal proﬁlo energetico,
 che sono in relazione con un edificio o un impianto;
 d)
 Oggetto di una trasformazione: un elemento costruttivo è “toccato da una trasformazione” quando
 subisce dei lavori più importanti di un semplice rinfresco delle superfici o di una riparazione;
 e) Oggetto di un cambiamento di destinazione: un elemento costruttivo è “toccato da un cambiamento di
-destinazione” quando a causa di detto cambiamento ne consegue una variazione della temperatura d’
-uso “normale”.
+destinazione” quando a causa di detto cambiamento ne consegue una variazione della temperatura
+d’uso “normale”.
 Stato della tecnica
 Art. 3
 I provvedimenti necessari in virtù di questo decreto devono essere concepiti ed eseguiti
 conformemente allo stato della tecnica. Qualora la legge o il decreto non dispongono altrimenti, valgono
 quale “stato della tecnica” le esigenze e i metodi di calcolo delle vigenti norme e raccomandazioni edite
-dalle associazioni professionali. Le autorità competenti devono, con regolarità, designare e comunicare
 
+dalle associazioni professionali. Le autorità competenti devono, con regolarità, designare e comunicare
 ufficialmente tali documenti.
 Competenze
 1
 Art. 4
-Riservate le competenze aﬃdate al cpv. 2, l’ esecuzione del presente decreto compete al
+Riservate le competenze aﬃdate al cpv. 2, l’esecuzione del presente decreto compete al
 Dipartimento del territorio.
 2
-I Municipi provvedono alla veriﬁca del rispetto delle prescrizioni sugli ediﬁci e gli impianti nell’ ambito delle
+I Municipi provvedono alla veriﬁca del rispetto delle prescrizioni sugli ediﬁci e gli impianti nell’ambito delle
 competenze a loro assegnate dalla Legge edilizia.
 Capitolo secondo
-Esigenze in materia d’ isolamento termico degli edifici
+Esigenze in materia d’isolamento termico degli edifici
 Esigenze e verifica
 1
 Art. 5
 Le esigenze e i metodi di veriﬁca in materia di protezione termica, eccetto i locali della
-refrigerazione, sono quelli stabiliti dalla norma SIA 380/1 “L’ energia termica nell’ edilizia”, edizione 2001. Le
-esigenze, globali o puntuali, che devono essere soddisfatte si riferiscono ai valori limite.
+refrigerazione, sono stabiliti dalla norma SIA 380/1 “L’energia nell’edilizia”, edizione 2007. Le esigenze,
+globali o puntuali, che devono essere soddisfatte si riferiscono ai valori limite.1)
 2
-Per le veriﬁche delle esigenze globali di ediﬁci che si trovano ad una altitudine inferiore a 800 m.s.m. fanno
+Per le verifiche delle esigenze globali di edifici che si trovano ad una altitudine inferiore a 800 m.s.m. fanno
 stato i valori climatici della stazione di Lugano. Per gli altri ediﬁci valgono i dati climatici della stazione di
-Airolo. I dati climatici mensili di calcolo e le correzioni da apportare ai valori limite globali sono riportati nell’
-allegato 1. Per contro la correzione dei valori limite delle esigenze puntuali è facoltativa.
+Airolo. I dati climatici mensili di calcolo e le correzioni da apportare ai valori limite globali sono riportati
+nell’allegato 1. Per contro la correzione dei valori limite delle esigenze puntuali è facoltativa.
 3
 Il sistema di veriﬁca, globale o puntuale, per le trasformazioni e i cambiamenti di destinazione concerne
 tutti i locali e i rispettivi elementi costruttivi che sono oggetto di questi interventi. Nel sistema di veriﬁca
@@ -112,7 +112,7 @@ costruttivi che sono stati toccati da trasformazione, da cambiamento di destinaz
 Deroghe
 1
 Art. 6
-Sono dispensati dal rispetto delle esigenze in materia d’ isolamento termico:
+Sono dispensati dal rispetto delle esigenze in materia d’isolamento termico:
 a) gli edifici riscaldati a meno di 10° C in modo attivo, escluse le celle frigorifere;
 b) le celle frigorifere che non sono raffreddate al di sotto degli 8° C;
 c) gli edifici la cui licenza di costruzione è limitata a tre anni al massimo (costruzioni provvisorie);
@@ -125,9 +125,9 @@ essere oggetto di deroga se lo sforzo per il rispetto delle esigenze risulta spr
 Locali frigoriferi
 1
 Art. 7
-Nei locali frigoriferi o di congelamento mantenuti ad una temperatura inferiore a 8° C, l’ apporto
-di calore attraverso gli elementi costruttivi che costituiscono l’ involucro del locale non deve superare i 5
-W/m2. Per il calcolo ci si fonderà da un lato sulla temperatura preﬁssata per il locale frigorifero e, dall’ altro,
+Nei locali frigoriferi o di congelamento mantenuti ad una temperatura inferiore a 8° C, l’apporto
+di calore attraverso gli elementi costruttivi che costituiscono l’involucro del locale non deve superare i 5
+W/m2. Per il calcolo ci si fonderà da un lato sulla temperatura preﬁssata per il locale frigorifero e, dall’altro,
 sulle temperature ambiente qui elencate:
 a) verso locali riscaldati
 la temperatura di riscaldamento designata
@@ -136,119 +136,120 @@ b) verso il clima esterno
 c) verso il terreno o locali non riscaldati
 10° C
 2
-Per i locali frigoriferi o di congelamento con meno di 30 m 3 di volume utile, le esigenze sono soddisfatte se
+Per i locali frigoriferi o di congelamento con meno di 30 m3 di volume utile, le esigenze sono soddisfatte se
 gli elementi costruttivi presentano un valore U medio inferiore o uguale a 0,15 W/m2K.
 Serre
 Art. 8
 Le serre artigianali e agricole nelle quali la riproduzione, la produzione e la commercializzazione
 di piante impongono delle condizioni per la crescita ben deﬁnite, soggiacciono alle esigenze richieste nella
-raccomandazione no. 5 “Serre riscaldate” della Conferenza dei servizi cantonali dell’ energia.
+raccomandazione no. 5 “Serre riscaldate” della Conferenza dei servizi cantonali dell’energia.
 Capitolo terzo
-Esigenze accresciute a favore dell’ uso di energia rinnovabile
+Esigenze accresciute a favore dell’uso di energia rinnovabile
 Parte massima di energia non rinnovabile
 1
 Art. 9
 Gli ediﬁci nuovi e gli ampliamenti di ediﬁci esistenti (sopraelevazioni, annessi ecc.) devono
-essere costruiti ed equipaggiati in modo che l’ energia non rinnovabile copra al massimo l’ 80% del
-fabbisogno di calore ammesso per il riscaldamento e l’ acqua calda sanitaria.
-2
+essere costruiti ed equipaggiati in modo che l’energia non rinnovabile copra al massimo l’80% del
 
+fabbisogno di calore ammesso per il riscaldamento e l’acqua calda sanitaria.
 2
-
-Sono esentati dall’ esigenza del cpv. 1 del presente articolo gli ampliamenti di ediﬁci esistenti se: la parte
-nuova ha una superﬁcie di riferimento energetico inferiore a 50 m 2, oppure essa rappresenta meno del 20%
+Sono esentati dall’esigenza del cpv. 1 del presente articolo gli ampliamenti di ediﬁci esistenti se: la parte
+nuova ha una superﬁcie di riferimento energetico inferiore a 50 m2, oppure essa rappresenta meno del 20%
 della superficie di riferimento energetico della parte esistente, senza però superare 1000 m2.
 Principi di calcolo
 1
 Art. 10
 Il fabbisogno termico ammesso per gli ediﬁci nuovi è determinato sommando il valore limite del
-fabbisogno termico per il riscaldamento (Q h,li) con quello per l’ acqua calda sanitaria (Q ww) calcolato
-secondo le condizioni d’ utilizzazione standard stabilite nella norma SIA 380/1, edizione 2001.
+fabbisogno termico per il riscaldamento (Q h,li) con quello per l’acqua calda sanitaria (Q ww) calcolato secondo
+le condizioni d’utilizzazione standard stabilite nella norma SIA 380/1, edizione 2001.
 2
-L’ elettricità destinata al riscaldamento è ponderata con un fattore 2. L’ elettricità destinata all’ acqua calda
+L’elettricità destinata al riscaldamento è ponderata con un fattore 2. L’elettricità destinata all’acqua calda
 invece non è da ponderare (vale a dire che è messa sullo stesso piano delle energie fossili).
 3
 Negli ediﬁci dotati di una installazione meccanica di ventilazione, il calcolo dei fabbisogni termici per il
 riscaldamento possono essere eﬀettuati in funzione dei bisogni energetici reali per la ventilazione
-includendo la domanda d’ energia per il trasporto dell’ aria. Il tasso di ricambio d’ aria medio deve
-corrispondere a quello fissato dalle condizioni d’ utilizzazione standard.
+includendo la domanda d’energia per il trasporto dell’aria. Il tasso di ricambio d’aria medio deve
+corrispondere a quello fissato dalle condizioni d’utilizzazione standard.
 Giustificativo tramite delle soluzioni standard
 1
 Art. 11
-L’ esigenza richiesta all’ art. 9 è considerata soddisfatta quando il progetto risponde ad una
-delle soluzioni standard qui sotto elencate, realizzate secondo le regole dell’ arte e senza l’ impiego di
-resistenze elettriche fisse per il riscaldamento dei locali:
-a) Isolamento termico rinforzato dell’ involucro:
+L’esigenza richiesta all’art. 9 è considerata soddisfatta quando il progetto risponde ad una delle
+soluzioni standard qui sotto elencate, realizzate secondo le regole dell’arte e senza l’impiego di resistenze
+elettriche fisse per il riscaldamento dei locali:
+a) Isolamento termico rinforzato dell’involucro:
 - miglioramento di almeno il 30% delle esigenze globali o puntuali;
-b) Isolamento termico rinforzato dell’ involucro e utilizzazione di energia rinnovabile per la produzione d’
-acqua calda negli edifici abitativi:
+b)
+Isolamento termico rinforzato dell’involucro e utilizzazione di energia rinnovabile per la produzione
+d’acqua calda negli edifici abitativi:
 - miglioramento di almeno il 20% delle esigenze globali o puntuali;
 - a scelta, per la produzione di acqua calda, collettori solari vetrati la cui superﬁcie di assorbimento
 rappresenti almeno il 3% della superficie di riferimento energetico, o una pompa termica;
-c) Isolamento termico rinforzato dell’ involucro e ventilazione meccanica:
+c) Isolamento termico rinforzato dell’involucro e ventilazione meccanica:
 - miglioramento di almeno il 20% delle esigenze globali o puntuali;
-- ventilazione meccanica con recupero di calore e tasso di ricambio d’ aria medio almeno uguale a
-quello delle condizioni d’ utilizzazione standard, ma inferiore a 0,6/h;
+ventilazione meccanica con recupero di calore e tasso di ricambio d’aria medio almeno uguale a
+quello delle condizioni d’utilizzazione standard, ma inferiore a 0,6/h;
 d) Pompe termiche:
-- pompa termica elettrica che assicura almeno il 50% del fabbisogno termico per il riscaldamento e l’
-acqua calda sanitaria;
+- pompa termica elettrica che assicura almeno il 50% del fabbisogno termico per il riscaldamento e
+l’acqua calda sanitaria;
 e) Riscaldamento a legna:
 - focolari a legna decentralizzati che assicurano il 100% del fabbisogno termico di riscaldamento o
 caldaie a legna con le necessarie infrastrutture atte a coprire almeno il 20% del fabbisogno termico
-per il riscaldamento e l’ acqua calda;
+per il riscaldamento e l’acqua calda;
 f) Collettori solari per edifici abitativi:
-- collettori solari vetrati la cui superﬁcie d’ assorbimento rappresenti al minimo il 10% della superﬁcie
+- collettori solari vetrati la cui superﬁcie d’assorbimento rappresenti al minimo il 10% della superﬁcie
 di riferimento energetico, destinati alla produzione di acqua calda sanitaria e quale complemento al
 riscaldamento;
 g) Utilizzazione del calore residuo:
 utilizzazione diretta del calore residuo proveniente dagli impianti di refrigerazione e dai processi
 industriali o artigianali, che coprono almeno il 30% del bisogno termico ammissibile per il
-riscaldamento e l’ acqua calda sanitaria;
-h) Riscaldamento a distanza che utilizza il calore residuo di impianti d’ incenerimento dei riﬁuti o di una
+riscaldamento e l’acqua calda sanitaria;
+h) Riscaldamento a distanza che utilizza il calore residuo di impianti d’incenerimento dei riﬁuti o di una
 stazione di depurazione:
-- raccordo ad una rete di teleriscaldamento che utilizza il calore residuo di impianti d’ incenerimento
+- raccordo ad una rete di teleriscaldamento che utilizza il calore residuo di impianti d’incenerimento
 dei rifiuti o di una stazione di depurazione.
 Capitolo quarto
 Esigenze per le installazioni
 Scaldacqua e accumulatore di calore
 1
 Art. 12
-L’ isolante termico degli scaldacqua come pure quella degli accumulatori per l’ acqua calda
+L’isolante termico degli scaldacqua come pure quella degli accumulatori per l’acqua calda
 sanitaria e di riscaldamento, per i quali non esiste alcuna esigenza legale a livello federale, deve rispettare
-gli spessori prescritti nell’ allegato 2.
+gli spessori prescritti nell’allegato 2.
 2
 Gli scaldacqua devono essere regolati su una temperatura non superiore ai 60° C. Fanno eccezione gli
-scaldacqua che, per ragioni d’ esercizio o igieniche, devono essere regolati su una temperatura superiore.
+scaldacqua che, per ragioni d’esercizio o igieniche, devono essere regolati su una temperatura superiore.
 Distribuzione di calore
 1
-Art. 13
-Per i sistemi d’ emissione del calore nuovi o sostituiti, le temperature di mandata non devono
 
+1
+
+Art. 13
+Per i sistemi d’emissione del calore nuovi o sostituiti, le temperature di mandata non devono
 superare i 50° C quando la temperatura esterna raggiunge il valore di dimensionamento (temperatura
 esterna determinante t e). Fanno eccezione il riscaldamento di “halles” tramite pannelli radianti, i sistemi di
 riscaldamento di serre e costruzioni simili, in misura del bisogno eﬀettivo di una temperatura di mandata più
 elevata.
 2
-Le seguenti installazioni nuove o quelle sostituite nell’ ambito di trasformazioni, comprese la rubinetteria e
+Le seguenti installazioni nuove o quelle sostituite nell’ambito di trasformazioni, comprese la rubinetteria e
 le pompe, devono essere completamente isolate contro le perdite termiche conformemente alle esigenze
-fissate nell’ allegato 3:
+fissate nell’allegato 3:
 a) distribuzione di calore nei locali non riscaldati;
-b) condotte dell’ acqua calda nei locali non riscaldati, eccetto le piccole tratte verso i punti di prelievo che
+b) condotte dell’acqua calda nei locali non riscaldati, eccetto le piccole tratte verso i punti di prelievo che
 non dispongono di un nastro riscaldante;
-c) condotte dell’ acqua calda di sistemi di circolazione o condotte dell’ acqua calda con nastri riscaldanti
-nei locali riscaldati;
-d) condotte dell’ acqua calda tra l’ accumulatore e la batteria di distribuzione (compresa quest’ ultima).
+c) condotte dell’acqua calda di sistemi di circolazione o condotte dell’acqua calda con nastri riscaldanti nei
+locali riscaldati;
+d) condotte dell’acqua calda tra l’accumulatore e la batteria di distribuzione (compresa quest’ultima).
 3
-Si può ammettere uno spessore inferiore dell’ isolante termico nei casi giustiﬁcati, come per esempio all’
-incrocio di tubazioni, nell’ attraversamento di muri, ma anche con temperature di mandata che non
-superano i 30° C. Gli spessori isolanti indicati nell’ allegato sono validi per delle temperature d’ esercizio fino
-a 90° C. Nel caso di temperature d’ esercizio più elevate, si aumenterà l’ isolamento termico
+Si può ammettere uno spessore inferiore dell’isolante termico nei casi giustiﬁcati, come per esempio
+all’incrocio di tubazioni, nell’attraversamento di muri, ma anche con temperature di mandata che non
+superano i 30° C. Gli spessori isolanti indicati nell’allegato sono validi per delle temperature d’esercizio ﬁno
+a 90° C. Nel caso di temperature d’esercizio più elevate, si aumenterà l’isolamento termico
 proporzionalmente secondo necessità.
 4
-Per le condotte interrate, non si supereranno i valori U indicati nell’ Allegato 4.
+Per le condotte interrate, non si supereranno i valori U indicati nell’Allegato 4.
 5
 Nel caso di sostituzione di una caldaia o di uno scaldacqua, le condotte accessibili devono essere adattate
-alle esigenze indicate nell’ allegato 2, nella misura concessa dallo spazio disponibile.
+alle esigenze indicate nell’allegato 2, nella misura concessa dallo spazio disponibile.
 6
 I locali riscaldati devono essere dotati di dispositivi che consentano di ﬁssare la temperatura ambiente in
 modo indipendente e di regolarla automaticamente. Fanno eccezione i locali che beneﬁciano di un
@@ -256,44 +257,46 @@ riscaldamento a superficie radiante con una temperatura di mandata inferiore a 3
 Installazioni di ventilazione
 1
 Art. 14
-Le installazioni di ventilazione a doppio ﬂusso (espulsione e immissione d’ aria) devono essere
+Le installazioni di ventilazione a doppio ﬂusso (espulsione e immissione d’aria) devono essere
 dotate di un recupero di calore.
 2
-Le installazioni meccaniche d’ estrazione dell’ aria di locali riscaldati devono in ogni caso essere
-equipaggiate di un dispositivo di controllo dell’ immissione dell’ aria fresca e di un sistema di
-recupero del calore, quando il volume d’ aria estratta supera i 2’500 m 3/h e il tempo d’ esercizio
-supera le 500 h/anno.
+Le installazioni meccaniche d’estrazione dell’aria di locali riscaldati devono in ogni caso essere
+equipaggiate di un dispositivo di controllo dell’immissione dell’aria fresca e di un sistema di recupero
+del calore, quando il volume d’aria estratta supera i 2’500 m 3/h e il tempo d’esercizio supera le 500
+h/anno.
 3
-La velocità dell’ aria, rapportata alla sezione netta, deve essere inferiore a 2 m/s negli apparecchi mentre
+La velocità dell’aria, rapportata alla sezione netta, deve essere inferiore a 2 m/s negli apparecchi mentre
 che nei canali non deve superare le seguenti velocità:
 Fino a
 3 m/s
 1 000 m3/h
+3
 Fino a
 4 m/s
-2 000 m3/h
+2 000 m /h
 3
 Fino a
 5 m/s
 4 000 m /h
+3
 Fino a
 6 m/s
-10 000 m3/h
+10 000 m /h
 3
 Più di
 7 m/s
 10 000 m /h
-Sono ammesse velocità dell’ aria superiori, se tramite un calcolo specialistico si riesce a dimostrare che ciò
+Sono ammesse velocità dell’aria superiori, se tramite un calcolo specialistico si riesce a dimostrare che ciò
 non causa un consumo energetico supplementare, o ancora se queste velocità sono inevitabili per via di
-condizioni d’ esercizio speciﬁche dei locali interessati, o quando l’ installazione funziona meno di 1000 ore
-all’ anno.
+condizioni d’esercizio speciﬁche dei locali interessati, o quando l’installazione funziona meno di 1000 ore
+all’anno.
 Le installazioni di ventilazione che servono locali o gruppi di locali con destinazioni sensibilmente diverse,
 devono essere concepite in modo da permettere un esercizio separato.
 Installazioni di raffreddamento e/o
-umidificazione dell’ aria
+umidificazione dell’aria
 Art. 15
 La posa di una installazione di raﬀreddamento e/o umidiﬁcazione dei locali è sottoposta alla
-prova del bisogno, riservati i casi dispensati in base all’ art. 16 cpv. 2.
+prova del bisogno, riservati i casi dispensati in base all’art. 16 cpv. 2.
 Prova del bisogno di raffreddamento
 e/o umidificazione
 1
@@ -306,18 +309,19 @@ economicamente sopportabile e ciò non si opponga ad interessi preponderanti di 
 costruito.
 2
 La prova del bisogno non è richiesta nei seguenti casi:
-a) il raffreddamento, se la potenza totale necessaria a questo scopo è inferiore a 20 kW per l’ insieme dell’
 
+a)
 b)
 c)
 d)
 e)
 
-edificio;
+il raﬀreddamento, se la potenza totale necessaria a questo scopo è inferiore a 20 kW per l’insieme
+dell’edificio;
 il raffreddamento, se la prestazione è fornita con energia rinnovabile;
 il raﬀreddamento, se la potenza elettrica speciﬁca per la produzione di freddo e il trasporto tramite ﬂuidi
 non supera i 5 W/m2 di superficie utile raffreddata;
-l’ umidificazione, se la potenza di riscaldamento totale utilizzata a questo scopo è inferiore a 20 kW;
+l’umidificazione, se la potenza di riscaldamento totale utilizzata a questo scopo è inferiore a 20 kW;
 se gli edifici e le installazioni soddisfano le condizioni dello standard MINERGIE.
 
 Riscaldamento fisso a resistenza elettrica
@@ -325,43 +329,43 @@ Art. 17
 Il montaggio di riscaldamenti ﬁssi a resistenza elettrica con una potenza elettrica allacciata
 superiore a 5 kW è ammesso soltanto se:
 a)
-la potenza termica speciﬁca istallata dell’ ediﬁcio è inferiore a 30 W/m 2 di superﬁcie di riferimento
+la potenza termica speciﬁca istallata dell’ediﬁcio è inferiore a 30 W/m 2 di superﬁcie di riferimento
 energetico, oppure
 b) la posa di un altro sistema di riscaldamento non è possibile.
 Valori limite per il fabbisogno di elettricità
 1
 Art. 18
-Si devono rispettare dei valori limite per il fabbisogno d’ elettricità per l’ illuminazione, la
+Si devono rispettare dei valori limite per il fabbisogno d’elettricità per l’illuminazione, la
 ventilazione e il raﬀreddamento negli ediﬁci nuovi, che sono oggetto di una trasformazione o di un
 cambiamento di destinazione e che dispongono di una superﬁcie totale dei piani con zone destinate al
-terziario, all’ artigianato o accessibili al pubblico, superiore a 2000 m2.
+terziario, all’artigianato o accessibili al pubblico, superiore a 2000 m2.
 2
-Le esigenze richieste nel campo dei fabbisogni speciﬁci d’ elettricità per l’ illuminazione, la ventilazione e il
-raﬀreddamento di ediﬁci comprendenti uﬃci, aule, camere d’ albergo, ristoranti, spazi di circolazione,
-depositi, locali sanitari, guardaroba, esposizioni d’ automobili, si riferiscono ai valori limite della
+Le esigenze richieste nel campo dei fabbisogni speciﬁci d’elettricità per l’illuminazione, la ventilazione e il
+raﬀreddamento di ediﬁci comprendenti uﬃci, aule, camere d’albergo, ristoranti, spazi di circolazione,
+depositi, locali sanitari, guardaroba, esposizioni d’automobili, si riferiscono ai valori limite della
 raccomandazione SIA 380/4.
-Riscaldamento all’ aperto
+Riscaldamento all’aperto
 Art. 19
-La posa, il rinnovo o la modiﬁca di riscaldamenti all’ aperto (per esempio di terrazze, rampe,
-canali, panchine, ecc.) sono ammessi esclusivamente qualora sia impiegata dell’ energia rinnovabile o del
+La posa, il rinnovo o la modiﬁca di riscaldamenti all’aperto (per esempio di terrazze, rampe,
+canali, panchine, ecc.) sono ammessi esclusivamente qualora sia impiegata dell’energia rinnovabile o del
 calore residuo non utilizzabili altrimenti, oppure se:
 a)
 la sicurezza delle persone e delle cose o la protezione di equipaggiamenti tecnici esigono un
-riscaldamento all’ aperto;
-b) delle misure costruttive (protezione tramite copertura) o delle misure d’ esercizio (sgombero della neve)
+riscaldamento all’aperto;
+b) delle misure costruttive (protezione tramite copertura) o delle misure d’esercizio (sgombero della neve)
 sono impossibili o richiedono dei mezzi sproporzionati e
-c) il riscaldamento all’ aperto è equipaggiato di una regolazione termica e igrometrica.
-Piscine all’ aria aperta
+c) il riscaldamento all’aperto è equipaggiato di una regolazione termica e igrometrica.
+Piscine all’aria aperta
 1
 Art. 20
-La costruzione e il risanamento di piscine all’ aria aperta riscaldate, come pure le modiﬁche
-importanti delle installazioni per riscaldarle, sono ammesse esclusivamente se si impiega dell’ energia
+La costruzione e il risanamento di piscine all’aria aperta riscaldate, come pure le modiﬁche
+importanti delle installazioni per riscaldarle, sono ammesse esclusivamente se si impiega dell’energia
 rinnovabile o del calore residuo non utilizzabile altrimenti.
 2
-Il ricorso ad una pompa termica per riscaldare una piscina all’ aperto è ammesso quando una copertura
+Il ricorso ad una pompa termica per riscaldare una piscina all’aperto è ammesso quando una copertura
 protegge il bacino contro le perdite termiche.
 3
-Sono considerate come piscine, ai sensi del cpv. 1, i bacini che superano la capacità di 8 m 3.
+Sono considerate come piscine, ai sensi del cpv. 1, i bacini che superano la capacità di 8 m3.
 Uso di calore residuo
 Art. 21
 Il calore residuo, in particolare quello proveniente dalla produzione di freddo come pure da
@@ -369,40 +373,38 @@ processi artigianali o industriali, deve essere utilizzato nella misura in cui l
 condizioni di esercizio e i costi siano sostenibili.
 Capitolo quinto
 Conteggio individuale delle spese per il riscaldamento e
-l’ acqua calda nelle nuove costruzioni
+l’acqua calda nelle nuove costruzioni
 Equipaggiamento obbligatorio
 1
 Art. 22
-Le nuove costruzioni e gruppi d’ ediﬁci dotati di una centrale termica per cinque o più unità d’
-uso devono essere equipaggiate con i necessari apparecchi per la determinazione individuale del consumo
-termico per il riscaldamento e l’ acqua calda sanitaria.
+Le nuove costruzioni e gruppi d’ediﬁci dotati di una centrale termica per cinque o più unità d’uso
+devono essere equipaggiate con i necessari apparecchi per la determinazione individuale del consumo
+termico per il riscaldamento e l’acqua calda sanitaria.
 2
-Nel caso di superﬁci riscaldanti, l’ elemento costruttivo che separa il sistema di emissione del calore dall’
-unità d’ uso adiacente, deve presentare un valore U inferiore a 0.8 W/m2K.
+Nel caso di superﬁci riscaldanti, l’elemento costruttivo che separa il sistema di emissione del calore
+dall’unità d’uso adiacente, deve presentare un valore U inferiore a 0.8 W/m2K.
 Conteggio
 1
 Art. 23
-Negli ediﬁci o gruppi d’ ediﬁci, dove sussiste l’ obbligo di equipaggiamento con apparecchi per il
-conteggio individuale, i costi di riscaldamento ed eventualmente dell’ acqua calda, devono essere
-conteggiati per la maggiore parte sulla base del consumo misurato per ogni unità d’ uso.
-2
+Negli ediﬁci o gruppi d’ediﬁci, dove sussiste l’obbligo di equipaggiamento con apparecchi per il
+conteggio individuale, i costi di riscaldamento ed eventualmente dell’acqua calda, devono essere
 
+conteggiati per la maggiore parte sulla base del consumo misurato per ogni unità d’uso.
 2
-
 Possono essere utilizzati per allestire il conteggio unicamente gli apparecchi la cui idoneità sia stata
-certificata dall’ Ufficio federale di metrologia o da altri enti accreditati.
+certificata dall’Ufficio federale di metrologia o da altri enti accreditati.
 3
 Per la ripartizione delle spese di riscaldamento sono da rispettare i principi formulati nel Modello di
-conteggio dell’ Ufficio federale dell’ energia.
+conteggio dell’Ufficio federale dell’energia.
 Deroghe per i nuovi edifici
 Art. 24
-Negli edifici o gruppi d’ edifici sono ammesse deroghe all’ articolo 22 nei seguenti casi:
-a) quando la potenza termica installata (incluso l’ acqua calda) è inferiore a 30 W per metro quadrato di
+Negli edifici o gruppi d’edifici sono ammesse deroghe all’articolo 22 nei seguenti casi:
+a) quando la potenza termica installata (incluso l’acqua calda) è inferiore a 30 W per metro quadrato di
 superficie di riferimento energetico;
-b) quando il bisogno di calore per il riscaldamento e l’ acqua calda è coperto per almeno il 50% da energie
+b) quando il bisogno di calore per il riscaldamento e l’acqua calda è coperto per almeno il 50% da energie
 rinnovabili;
 c) quando è rispettato lo standard MINERGIE;
-d) quando la maggior parte dell’ edificio non è abitata in modo permanente.
+d) quando la maggior parte dell’edificio non è abitata in modo permanente.
 Capitolo sesto
 Recupero del calore residuo degli impianti per la produzione di elettricità
 alimentati con combustibili fossili
@@ -410,8 +412,8 @@ Recupero del calore residuo degli impianti per
 la produzione di elettricità alimentati con
 combustibili fossili
 Art. 25
-L’ esercizio d’ impianti produttori di elettricità alimentati con combustibili fossili è ammessa solo
-se la maggior parte del calore così generato è utilizzata, conformemente allo stato della tecnica. Fanno
+L’esercizio d’impianti produttori di elettricità alimentati con combustibili fossili è ammessa solo se
+la maggior parte del calore così generato è utilizzata, conformemente allo stato della tecnica. Fanno
 eccezione gli impianti non allacciati alla rete di distribuzione pubblica o gli impianti di soccorso il cui tempo
 di funzionamento, o di prova, è inferiore alle 50 ore annue.
 Capitolo settimo
@@ -419,21 +421,21 @@ Esecuzione
 Dichiarazione
 1
 Art. 26
-Per ogni progetto che comporta dei cambiamenti nell’ uso di energia, deve essere inoltrata all’
-autorità competente una dichiarazione che attesta, a livello di progetto, il rispetto delle presenti prescrizioni
-energetiche. L’ indicazione dei numeri di certiﬁcazione di conformità o del marchio MINERGIE è suﬃciente
-quale giustificativo.
+Per ogni progetto che comporta dei cambiamenti nell’uso di energia, deve essere inoltrata
+all’autorità competente una dichiarazione che attesta, a livello di progetto, il rispetto delle presenti
+prescrizioni energetiche. L’indicazione dei numeri di certiﬁcazione di conformità o del marchio MINERGIE è
+sufficiente quale giustificativo.
 2
-La dichiarazione deve essere firmata congiuntamente dall’ istante e dal progettista.
+La dichiarazione deve essere firmata congiuntamente dall’istante e dal progettista.
 Attestato di conformità della realizzazione
 1
 Art. 27
-Al termine dei lavori e prima dell’ occupazione o della messa in esercizio dell’ oggetto, l’ istante
-deve fornire all’ autorità competente un attestato dove si conferma che, dal proﬁlo delle esigenze
+Al termine dei lavori e prima dell’occupazione o della messa in esercizio dell’oggetto, l’istante
+deve fornire all’autorità competente un attestato dove si conferma che, dal proﬁlo delle esigenze
 energetiche, la costruzione corrisponde al progetto approvato.
 2
-L’ attestato di conformità deve essere allestito in forma scritta e deve essere ﬁrmato congiuntamente dall’
-istante e dal progettista.
+L’attestato di conformità deve essere allestito in forma scritta e deve essere ﬁrmato congiuntamente
+dall’istante e dal progettista.
 Capitolo ottavo
 Norme transitorie e finali
 Norme transitorie
@@ -441,19 +443,21 @@ Norme transitorie
 Art. 28
 Per le esigenze in materia di isolamento termico e di installazioni degli ediﬁci, segnatamente per
 tutti gli articoli del capitolo secondo e gli articoli da 14 a 20 del capitolo quarto, è possibile utilizzare le
-prescrizioni tecniche e le procedure ﬁnora adottate nell’ ambito delle domande di costruzione ﬁno al 31
+prescrizioni tecniche e le procedure ﬁnora adottate nell’ambito delle domande di costruzione ﬁno al 31
 dicembre 2002.
 2
 Le esigenze accresciute per i nuovi edifici, capitolo terzo, sono applicabili dal 1° gennaio 2004.
+3
+Per le esigenze e i metodi di veriﬁca in materia di protezione termica, segnatamente quelli all’art. 5 cpv 1 è
+possibile utilizzare la norma SIA 380/1 “L’energia nell’edilizia” edizione 2001 sino al 31 dicembre 2008. 2)
 Entrata in vigore
 Art. 29
 Il presente decreto è pubblicato nel Bollettino Uﬃciale delle leggi e degli atti esecutivi ed entra
-immediatamente in vigore.1)
+immediatamente in vigore.3)
 
 Pubblicato nel BU 2002, 37.
 
 Allegato 1:
-
 Temperature medie esterne [° C] di calcolo e fattori di correzione dei valori limite globali (Q h,li)
 m.s.l.m. Gennaio Febbraio Marzo Aprile Maggio Giugno Luglio Agosto Settembre Ottobre Novembre Dicembre
 
@@ -502,10 +506,10 @@ globale
 + 10 %
 
 Allegato 2:
-Spessore dell' isolante termico di scaldacqua, di accumulatori d' acqua calda sanitaria e calore
+Spessore dell'isolante termico di scaldacqua, di accumulatori d'acqua calda sanitaria e calore
 Capacità in litri
 
-Spessore dell' isolante
+Spessore dell'isolante
 termico se l > 0,03 fino a l <
 0,05 W/mK
 110 mm
@@ -516,14 +520,14 @@ Fino a 400
 > 400 fino a 2000
 > 2000
 
-Spessore dell' isolante
+Spessore dell'isolante
 termico se l < 0,03 W/mK
 90 mm
 100 mm
 120 mm
 
 Allegato 3:
-Spessore dell' isolante termico di condotte di riscaldamento e acqua calda sanitaria
+Spessore dell'isolante termico di condotte di riscaldamento e acqua calda sanitaria
 Diametro della condotta
 
 Pollici
@@ -652,5 +656,13 @@ Valore U per condotte flessibili e accoppiate [W/mK]
 
 Note:
 1)
+
+Cpv. modificato dal DE 13.11.2007; in vigore dal 16.11.2007 - BU 2007, 671.
+
+2)
+
+Cpv. introdotto dal DE 13.11.2007; in vigore dal 16.11.2007 - BU 2007, 671.
+
+3)
 
 Entrata in vigore: 8 febbraio 2002 - BU 2002, 37.
