@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.920"
 title: "Ordnung für das Masterstudium «European Studies» an der Philosophisch-Historischen Fakultät, der Juristischen Fakultät und der Wirtschaftswissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/20116/de"
+version: "2007-11-18"
+source: "https://www.lexfind.ch/tolv/20118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4628"
 format: "pdf"
 ---
@@ -38,10 +38,11 @@ Verliehener Grad
 
 1)
 
-SG 440.110.
+Dieses Statut ist aufgehoben. Massgebend ist jetzt das Universitätsstatut vom
+12. 12. 2007 (SG 440.110).
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.920
 
@@ -80,17 +81,22 @@ Sprachkenntnisse
 und 3 der Studierenden-Ordnung der Nachweis ausreichender
 Deutschkenntnisse verlangt.
 2
-Der Nachweis von Englischkenntnissen auf Niveau B2 des Europäischen Sprachenportfolios muss erbracht werden. Als Nachweis gelten
-folgende international anerkannte Sprachzertifikate: Cambridge First
-Certificate oder TOEFL-Test mit folgenden Mindestpunktzahlen: Paper-based testing: 520; computer-based testing: 190.
-Studienbeginn
-§ 5. Das Masterstudium European Studies beginnt im Herbstsemester.
+Für das Bestehen des Masterstudiums muss der Nachweis von Englischkenntnissen auf Niveau B2 des Europäischen Sprachenportfolios
+erbracht werden. Als Nachweis gelten folgende international anerkannte Sprachzertifikate: Cambridge First Certificate oder TOEFLTest mit folgenden Mindestpunktzahlen: Paper-based testing: 520;
+computer-based testing: 190.2)
+
+2)
 
 2
+
+§ 4 Abs. 2 in der Fassung der Fakultätsbeschlüsse vom 20. 9. / 2./7. 8. 2007 (wirksam seit 18. 11. 2007).
 
 Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
 
 446.920
+
+Studienbeginn
+§ 5. Das Masterstudium European Studies beginnt im Herbstsemester.
 
 II. Studium
 Studiengang
@@ -128,21 +134,21 @@ Noten von Leistungsüberprüfungen aus den Lehrveranstaltungen der
 Module gemäss lit. e) und f) fliessen ebenfalls nach KP gewichtet in die
 Masternote ein, sofern solche ausgewiesen werden. Die Endnote wird
 in einer Kommastelle ausgewiesen und mit einem Prädikat versehen.
-3
-Die Interfakultäre Kommission überprüft und bestimmt ebenfalls
-periodisch die Zusammensetzung der einzelnen Module. Die Lehrveranstaltungen der in Abs. 1 genannten Module mit Angabe der damit erwerbbaren Kreditpunkte werden in der Wegleitung und im dazu gehörigen mittelfristigen Lehrplan im Grundsatz beschrieben. Das aktuelle
-Vorlesungsverzeichnis gibt Auskunft, über die im laufenden Semester
-definitiv angebotenen Veranstaltungen pro Modul.
 
 3
-1. 10. 2007 77
+1. 1. 2008 78
 
 446.920
 
 Fakultäten
 
-4
+3
 
+Die Interfakultäre Kommission überprüft und bestimmt ebenfalls
+periodisch die Zusammensetzung der einzelnen Module. Die Lehrveranstaltungen der in Abs. 1 genannten Module mit Angabe der damit erwerbbaren Kreditpunkte werden in der Wegleitung und im dazu gehörigen mittelfristigen Lehrplan im Grundsatz beschrieben. Das aktuelle
+Vorlesungsverzeichnis gibt Auskunft, über die im laufenden Semester
+definitiv angebotenen Veranstaltungen pro Modul.
+4
 Studierenden, welche das Masterstudium bestanden haben, wird der
 Grad eines «Master of Arts in European Studies» verliehen und ein
 entsprechendes Zeugnis ausgestellt. Es enthält Angaben über die in
@@ -155,35 +161,49 @@ III. Leistungsüberprüfungen
 Erwerb von Kreditpunkten
 § 8. Kreditpunkte werden durch studentische Leistungen mit genügender Bewertung erworben, wobei für die gleiche Studienleistung nur
 einmal KP vergeben werden. Die Überprüfung studentischer Leistungen erfolgt durch folgende Arten der Leistungsüberprüfung:
-a) Anbieterbezogene Leistungsüberprüfungen2)
-b) Leistungsüberprüfungen zu Lehrveranstaltungen3)
+a) Anbieterbezogene Leistungsüberprüfungen3)
+b) Leistungsüberprüfungen zu Lehrveranstaltungen4)
 c) Masterarbeit.
 
 a. anbieterbezogene leistungsüberprüfungen
 Anbieterbezogene Leistungsüberprüfungen
-§ 9. Die nach Massgabe der Bestimmungen der anbietenden Fakultäten überprüften Module sind gemäss § 7 Abs. 1 lit. a–f im Anhang4) bezeichnet.
+§ 9.5) Die nach Massgabe der Bestimmungen der anbietenden Fakultäten überprüften Module sind gemäss § 7 Abs. 1 lit. a–f im Anhang6)
+bezeichnet.
 2
-Die für die Leistungsüberprüfung einschlägige Ordnung der Juristischen Fakultät ist die Ordnung für das Masterstudium Rechtswissenschaft an der Juristischen Fakultät der Universität Basel vom 28. April
-2005, diejenige der Wirtschaftswissenschaftlichen Fakultät ist die Ordnung für das Masterstudium Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Basel vom 6. Februar 2003. Die anwendbare Ordnung für Leistungsüberprüfungen
-nach den Bestimmungen der Philosophisch-Historischen Fakultät ist
-die Ordnung der Philosophisch-Historischen Fakultät für das Masterstudium vom 16. Februar 2006.
+Die für die Leistungsüberprüfung einschlägigen Ordnungen
+der Juristischen Fakultät sind:
 
-2)
+3)
 
 Lehrangebot, welches in Studiengängen der beteiligten Fakultäten enthalten
 ist und nach den Regeln der entsprechenden Studiengänge überprüft wird.
+4)
 Lehrangebot, welches von der Interfakultären Kommission gemäss § 6 Abs. 3
 genehmigt wird.
-4)
+5)
+§ 9 Abs. 2 in der Fassung der Fakultätsbeschlüsse vom 20. 9. / 2./7. 8. 2007 (wirksam seit 18. 11. 2007).
+6)
 Der Anhang wird hier nicht abgedruckt. Er kann auf der Homepage der Universität Basel, http://www.unibas.bs.ch unter «Dokumente», «Rechtserlasse»
 eingesehen werden.
-3)
 
 4
 
 Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
 
 446.920
+
+– Ordnung für das Bachelorstudium Rechtswissenschaft an der Juristischen Fakultät der Universität Basel vom 7. April 2004
+– Ordnung für das Masterstudium Rechtswissenschaft an der Juristischen Fakultät der Universität Basel vom 28. April 2005
+der Wirtschaftswissenschaftlichen Fakultät sind:
+– Ordnung für das Bachelorstudium Wirtschaftswissenschaften an der
+Wirtschaftswissenschaftlichen Fakultät der Universität Basel vom
+6. Februar 2003
+– Ordnung für das Masterstudium Wirtschaftswissenschaften an der
+Wirtschaftswissenschaftlichen Fakultät der Universität Basel vom
+6. Februar 2003
+der Philosophisch-Historischen Fakultät sind:
+– Ordnung der Philosophisch-Historischen Fakultät für das Bachelorstudium vom 2. Dezember 2004
+– Ordnung der Philosophisch-Historischen Fakultät für das Masterstudium vom 16. Februar 2006.
 
 b. leistungsüberprüfungen zu lehrveranstaltungen
 Leistungsüberprüfungen in einzelnen Lehrveranstaltungen
@@ -205,7 +225,16 @@ Dozierenden mit einer Note oder nach dem Prinzip «bestanden» /
 «nicht bestanden» (pass / fail) bewertet.
 3
 Die Notenskala reicht von 6 bis 1, wobei 4 genügend ist. Die Benotung erfolgt in ganzen oder halben Noten.
+
+5
+1. 1. 2008 78
+
+446.920
+
+Fakultäten
+
 4
+
 Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden:
 6
 hervorragend
@@ -216,14 +245,6 @@ gut
 4
 genügend
 3,5–1 ungenügend
-
-5
-1. 10. 2007 77
-
-446.920
-
-Fakultäten
-
 Referate, Essays, Übungsaufgaben und aktive Beteiligung
 § 12. Leistungsüberprüfungen in interaktiven Lehrveranstaltungen
 wie Seminaren, Übungen oder Kolloquien erfolgen durch aktive Beteiligung, insbesondere in Form von Referaten, Essays oder Übungsaufgaben.
@@ -255,7 +276,13 @@ legen. Sie muss innerhalb einer Frist von 16 Wochen ab dem Zeitpunkt
 der Vergabe des Themas verfasst werden.
 2
 Die Masterarbeit wird unter der Verantwortung einer Referentin
-bzw. eines Referenten und einer Korreferentin bzw. eines Korreferenten aus dem Kreis der habilitierten oder gleichwertig qualifizierten Dozierenden ausgeführt, deren Veranstaltungen Teil des Masters of European Studies sind. Über Ausnahmen entscheidet die Interfakultäre
+bzw. eines Referenten und einer Korreferentin bzw. eines Korreferenten aus dem Kreis der habilitierten oder gleichwertig qualifizierten Do6
+
+Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
+
+446.920
+
+zierenden ausgeführt, deren Veranstaltungen Teil des Masters of European Studies sind. Über Ausnahmen entscheidet die Interfakultäre
 Kommission. Diese Personen, die aus unterschiedlichen Fakultäten
 stammen müssen, legen das Thema der Masterarbeit in Absprache mit
 der/dem Studierenden fest.
@@ -263,13 +290,6 @@ der/dem Studierenden fest.
 Zur Anmeldung ist der Interfakultären Kommission ein Learning
 Contract mit dem Titel der geplanten Masterarbeit, den Unterschriften
 von Referentin bzw. Referent und Korreferentin bzw. Korreferent vorzulegen.
-
-6
-
-Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
-
-446.920
-
 Begutachtung und Benotung der Masterarbeit
 § 16. Die Masterarbeit wird von den verantwortlichen beiden Personen unabhängig begutachtet und benotet. Die Benotung erfolgt in ganzen, halben oder Zehntelsnoten. Die Note für die Masterarbeit entspricht dem auf eine Zehntelsnote gerundeten arithmetischen Mittel
 der durch die beiden Gutachter vergebenen Einzelnoten.
@@ -294,20 +314,20 @@ Anmeldung. Zur Masterarbeit melden sich die Studierenden gemäss
 § 15 bei der Interfakultären Kommission an. Ein Antrag auf Verschiebung des Abgabetermins ist unter Geltendmachung des Vorliegens triftiger Gründe schriftlich und spätestens zwei Wochen vor dem Abgabetermin bei der Interfakultären Kommission einzureichen.
 3
 Bei Verhinderung aus gesundheitlichen Gründen ist der Interfakultären Kommission ein ärztliches Zeugnis vorzulegen. Diese legt möglichst bald einen neuen Abgabetermin fest.
+
+7
+1. 1. 2008 78
+
+446.920
+
+Fakultäten
+
 Unlauteres Prüfungsverhalten
 § 19. Falls eine Studentin bzw. ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Interfakultäre Kommission kann einen Ausschluss vom
 Studium beschliessen. Der Ausschluss wird von den Fakultäten verfügt.
 2
 Das Einreichen eines Plagiats, insbesondere die unbefugte Verwertung unter Anmassung der Autorenschaft, führt zum Nichtbestehen
 der betreffenden schriftlichen Arbeit.
-
-7
-1. 10. 2007 77
-
-446.920
-
-Fakultäten
-
 Anrechnung von Studien- und Prüfungsleistungen
 § 20. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang oder an einer
 anderen Hochschule erbracht wurden bzw. werden, sowie über die Anrechnung von KP, welche in einem anderen Studiengang oder an einer
@@ -333,6 +353,12 @@ Grad eines Master of Arts (M A)verliehen.
 Die erbrachten Studienleistungen werden in einem Zeugnis aufgeführt, in welchem die besuchten Lehrveranstaltungen, die erworbenen
 KP und Noten detailliert ausgewiesen werden.
 
+8
+
+Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
+
+446.920
+
 IV. Zuständigkeiten
 Interfakultäre Kommission
 § 23. Die Interfakultäre Kommission besteht aus je zwei von den drei
@@ -344,11 +370,6 @@ Die Interfakultäre Kommission konstituiert sich selbst. Die oder der
 Vorsitzende hat bei Stimmengleichheit den Stichentscheid.
 4
 Die Interfakultäre Kommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr. Im Weiteren stehen ihr diejenigen Aufgaben zu, die nicht in die Kompetenz der beteiligten Fakultäten fallen.
-8
-
-Phil.-Hist., Jur., Wirtschaftswiss. Fak.: MasterO «European Studies»
-
-446.920
 
 V. Rechtsmittel
 Verfügungen und Rekurse
@@ -356,6 +377,13 @@ Verfügungen und Rekurse
 der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
 versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
 Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+
+9
+1. 1. 2008 78
+
+446.920
+
+Fakultäten
 
 VI. Schlussbestimmungen
 Wirksamkeit
@@ -371,5 +399,4 @@ Basel, den 11. Januar 2007
 Namens der Wirtschaftswissenschaftlichen Fakultät
 Der Dekan: Prof. Dr. Silvio Borner
 
-9
-1. 10. 2007 77
+10
