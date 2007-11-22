@@ -4,8 +4,8 @@ sr: "916.443.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/492"
 title: "Verordnung des BVET (1/07) vom 7. August 2007 über Massnahmen zur Bekämpfung der Maul- und Klauenseuche"
 lang: "de"
-version: "2007-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20071103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20071103-de-pdf-a.pdf"
+version: "2007-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20071123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20071123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Maul- und Klauenseuche
 
 916.443.105.1
 
-vom 7. August 2007 (Stand am 3. November 2007)
+vom 7. August 2007 (Stand am 23. November 2007)
 
 Das Bundesamt für Veterinärwesen (BVET),
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -29,7 +29,7 @@ Massnahmen zum Schutz gegen die Maul- und Klauenseuche
 Zur Verhinderung einer Seuchenverschleppung im Zusammenhang mit der Maulund Klauenseuche im Vereinigten Königreich sind die Massnahmen gemäss Entscheidung 2007/554/EG der Kommission der Europäischen Gemeinschaft vom
 9. August 20074 mit bestimmten Massnahmen zum Schutz gegen die Maul- und
 Klauenseuche im Vereinigten Königreich in der Fassung nach der Entscheidung
-2007/709/EG vom 31. Oktober 20075 für die Schweiz anwendbar.
+2007/746/EG vom 19. November 20075 für die Schweiz anwendbar.
 Art. 26
 
 Reiseverkehr
@@ -48,15 +48,13 @@ SR 916.40
 2
 SR 916.443.10
 3
-Fassung gemäss Ziff. I der V des BVET vom 2. Nov. 2007 (AS 2007 5179).
+Fassung gemäss Ziff. I der V des BVET vom 22. Nov. 2007 (AS 2007 6077).
 4
-ABl. L210 vom 10.08.2007, S.36;
-http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_210/l_
-21020070810de00360047.pdf
+ABl. L 210 vom 10.08.2007, S.36:
+http://eur-ex.europa.eu/LexUriServ/site/de/oj/2007/l_210/l_21020070810de00360047.pdf
 5
-ABl. L287 vom 1.11.2007, S.29;
-http://eur-lex.europa.eu/LexUriServ/site/de/oj/2007/l_287/l_
-28720071101de00290036.pdf
+ABl. L 303 vom 21.11.2007, S.24:
+http://eur-ex.europa.eu/LexUriServ/site/de/oj/2007/l_303/l_30320071121de00240036.pdf
 6
 Aufgehoben durch Ziff. I der V des BVET vom 27. Aug. 2007 (AS 2007 4137). Fassung
 gemäss Ziff. I der V des BVET vom 14. Sept. 2007 (AS 2007 4451).
