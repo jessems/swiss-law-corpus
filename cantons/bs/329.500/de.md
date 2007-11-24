@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Beschluss des Regierungsrates betreffend Genehmigung des Pflegeheim-Rahmenvertrages"
 lang: "de"
-version: "2006-11-20"
-source: "https://www.lexfind.ch/tolv/15838/de"
+version: "2007-11-25"
+source: "https://www.lexfind.ch/tolv/15840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Der Kanton gewährt Vertragsheimen mit einem hohen Liegenschaftsaufwand oder mit
 Bewohner in einer vertretbaren Höhe gehalten werden können.
 
 1
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -107,7 +107,7 @@ Ein Rechtsanspruch auf Abschluss eines Einzelvertrages besteht
 nicht.
 
 3
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -180,7 +180,7 @@ In den Einzelverträgen kann vereinbart werden, dass bei der Vergabe von Wartepo
 Heim, Religion etc.) Priorität zukommt. Eine Priorisierung nach wirtschaftlichen Kriterien (z.B. Selbstzahlerinnen und -zahler vs. Ergänzungsleistungsbezügerinnen und -bezüger) ist nicht zulässig.
 
 5
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -283,7 +283,7 @@ auf den bisherigen Wert einen Zuschlag von CHF 2.– pro Jahr, maximal
 aber den Einheitswert.
 
 7
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -349,7 +349,7 @@ sind betragsmässig auf die Höhe von drei entgangenen HE-Monatszahlungen beschr
 Heim an die Abteilung Langzeitpflege zu entrichten.
 
 9
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -413,7 +413,7 @@ Liegen die tatsächlichen Kosten für Unterhalt und Reparaturen unterhalb dieses
 Fremdkapitals zu verwenden.
 
 11
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -486,7 +486,7 @@ Pflege und Betreuung:
 Alltagsgestaltung und Aktivierung: 0,02 Stellen/Platz
 
 13
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -556,7 +556,7 @@ Folgende Abrechnungs- und Zahlungsmodalitäten werden vereinbart:
 Die Auszahlung der Liegenschaftsbeiträge erfolgt in der Regel jährlich in zwei Raten. Anfang Jahr erfolgt eine Akontozahlung, in der Jahresmitte die Differenzzahlung.
 
 15
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -625,7 +625,7 @@ dass sich die subventionierten Vertragsheime in Berücksichtigung ihrer
 in guten Treuen eingegangenen Verpflichtungen, namentlich gegenüber den Mitarbeitenden, der neuen Lage anpassen können.
 
 17
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -684,7 +684,7 @@ Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
 
 19
-1. 1. 2007 75
+1. 1. 2008 78
 
 329.500
 
@@ -730,3 +730,62 @@ im Vertrag zwischen den Bewohnerinnen und Bewohnern und dem
 Vertragsheim zu vereinbaren.
 
 20
+
+Pflegeheim-Rahmenvertrag
+
+329.500
+
+Nachtrag 1 zum Pflegeheim-Rahmenvertrag 2007–2011
+
+Beschluss des Regierungsrates betreffend
+Ermächtigung zur Unterzeichnung des Nachtrags Nr. 1
+zum Pflegeheim-Rahmenvertrag
+Vom 20. November 2007
+Der Regierungsrat des Kantons Basel-Stadt beschliesst:
+Das Gesundheitsdepartement wird zur Unterzeichnung des Nachtrags Nr. 1 zum Pflegeheim-Rahmenvertrag für die Jahre 2007 bis 2011
+vom 20./14. November 2006 zwischen dem Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP) einerseits und dem Kanton
+Basel-Stadt andererseits ermächtigt.
+Dieser Beschluss ist zu publizieren.1)
+
+1)
+
+Wirksam seit 25. 11. 2007.
+
+21
+1. 1. 2008 78
+
+329.500
+
+Spitalexterne Kranken- und Betagtenpflege
+
+Nachtrag Nr. 1 zum Pflegeheim-Rahmenvertrag
+für die Jahre 2007 bis 2011
+Vom 11. Dezember/26. November 2007
+Das Gesundheitsdepartement des Kantons Basel-Stadt und der
+Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP)
+beschliessen:
+I.
+1. Die Parteien vereinbaren auf Antrag des VAP gemäss Ziff. 5.7 des
+Pflegeheim-Rahmenvertrages 2007–2011 vom 20./14. November
+2006 per 1. Januar 2008 eine Erhöhung des Taxanteiles für Pflege auf
+CHF 33.50 pro RUG-Punkt.
+2. Mit dieser Erhöhung ist die Entschädigung der ausbildenden Institutionen für die Aufwendungen der betrieblichen Berufsausbildung im
+Pflegebereich gemäss Ziff. 8.2 des Pflegeheim-Rahmenvertrages abschliessend geregelt.
+3. Grundlage für die Diskussion allfälliger weiterer Anpassungen der
+Taxen an die Teuerung bildet der Juni-Wert 2007 (106.9) des Basler
+Index der Konsumentenpreise (Basis Mai 2000 = 100)
+II.
+Dieser Nachtrag Nr. 1 wird in drei Originalen ausgefertigt und unterzeichnet. Beide Vertragsparteien erhalten je ein Original, ein Original
+ist für die Staatskanzlei bestimmt.
+Dieser Nachtrag ist zu publizieren; er wird am 1. Januar 2008 wirksam.
+Basel, 11. Dezember 2007
+Namens des Gesundheitsdepartementes
+Der Vorsteher: Dr. Carlo Conti
+Der Leiter Gesundheitsversorgung: Guido Speck
+Basel, 26. November 2007
+Namens des Verbandes der gemeinnützigen
+Basler Alters- und Pflegeheime
+Der Präsident: Richard Widmer
+Die Geschäftsführerin: Claudia Roche
+
+22
