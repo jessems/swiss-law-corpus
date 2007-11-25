@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2007-05-20"
-source: "https://zh.odat.ch/cc/171.11-057.html"
+version: "2007-11-26"
+source: "https://zh.odat.ch/cc/171.11-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -236,11 +236,31 @@ Das Präsidium schliesst die Beratung, wenn das Wort nicht mehr verlangt wird od
 
 <sup>2</sup> Vereinigt keiner der Anträge die Mehrheit der stimmenden Mitglieder auf sich, wird entschieden, welcher der beiden Anträge, die am wenigsten Stimmen auf sich vereinigt haben, ausscheidet. In der Folge wird das Verfahren fortgesetzt, bis einer der Anträge eine Mehrheit erlangt.
 
-###### § 31 Stimmabgabe
+###### § 31[^6] Stimmabgabe – a. Im Allgemeinen
 
-<sup>1</sup> Die Stimmabgabe erfolgt, indem sich das Mitglied vom Sitz erhebt, oder sie geht unter Namensaufruf vor sich.
+<sup>1</sup> Die Stimmabgabe erfolgt mit der elektronischen Abstimmungsanlage. In besonderen Fällen kann das Abstimmungsergebnis durch Auszählen ermittelt werden.
 
-<sup>2</sup> Der Namensaufruf wird auf Verlangen von mindestens 30 Mitgliedern durchgeführt. Als Stimmende dürfen nur diejenigen Mitglieder gezählt werden, welche ihre Stimme unmittelbar nach Verlesen ihres Namens abgegeben haben. Die Abstimmungsfrage wird mit Ja, Nein oder Enthaltung beantwortet. Im Protokoll wird festgehalten, wie die beim Verlesen ihres Namens anwesenden Mitglieder gestimmt haben, und welche Mitglieder abwesend waren.
+<sup>2</sup> Die Abstimmungsfrage kann mit Ja oder Nein beantwortet werden. Stimmenthaltung ist zulässig.
+
+<sup>3</sup> Die Stimmabgabe erfolgt persönlich am Sitzplatz; wer für die Kommission Bericht erstattet, stimmt am Rednerpult. Stellvertretende Stimmabgabe ist unzulässig.
+
+<sup>4</sup> Auf Verlangen von 30 Mitgliedern des Kantonsrates wird namentlich abgestimmt.
+
+<sup>5</sup> Das Präsidium gibt das Abstimmungsergebnis bekannt.
+
+###### § 31a[^7] b. Elektronische Stimmabgabe
+
+<sup>1</sup> Das Abstimmungsverhalten und das Abstimmungsergebnis werden auf Bildschirmen angezeigt.
+
+<sup>2</sup> Bei der Schlussabstimmung und bei namentlichen Abstimmungen werden das Abstimmungsverhalten und das Abstimmungsergebnis auf Namenslisten ausgedruckt und gespeichert. Die Namenslisten werden öffentlich zugänglich gemacht.
+
+<sup>3</sup> Die Geschäftsleitung kann Richtlinien zur elektronischen Stimmabgabe erlassen.
+
+###### § 31b[^7] c. Abstimmung mit Auszählung
+
+<sup>1</sup> Bei einer Abstimmung mit Auszählung erfolgt die Stimmabgabe, indem sich die Mitglieder des Kantonsrates auf die entsprechende Frage der Vorsitzenden oder des Vorsitzenden hin von ihren Sitzen erheben.
+
+<sup>2</sup> Ist namentliche Abstimmung verlangt worden, beantworten die Mitglieder die Abstimmungsfrage mit Ja, Nein oder Stimmenthaltung. Die Stimmabgabe hat unmittelbar nach dem Namensaufruf zu erfolgen. Im Protokoll wird festgehalten, wie die Mitglieder gestimmt haben und welche Mitglieder abwesend waren.
 
 ###### § 32 Einfaches Mehr
 
@@ -250,7 +270,7 @@ Beschlüsse, für die kein Quorum vorgeschrieben ist, werden mit einfachem Mehr 
 
 <sup>1</sup> Das Präsidium enthält sich der Stimme, doch steht ihm bei Stimmengleichheit der Stichentscheid zu. Es ist berechtigt, diesen zu begründen.
 
-<sup>2</sup> Bei Beschlüssen, für die ein Quorum vorgeschrieben ist, stimmt das Präsidium mit.[^6]
+<sup>2</sup> Bei Beschlüssen, für die ein Quorum vorgeschrieben ist, stimmt das Präsidium mit.[^8]
 
 ###### § 34 Schlussabstimmung
 
@@ -266,7 +286,7 @@ Bei der Schlussabstimmung werden die Stimmen ausgezählt.
 
 ###### § 36 Grundsatz
 
-Für die durch den Rat und durch die Geschäftsleitung zu treffenden Wahlen gelten die Bestimmungen des Wahlgesetzes[^7].
+Für die durch den Rat und durch die Geschäftsleitung zu treffenden Wahlen gelten die Bestimmungen des Wahlgesetzes[^9].
 
 ###### § 37 Stimmabgabe des Präsidiums
 
@@ -356,9 +376,9 @@ Der Wortlaut der Motion oder des Postulats darf im Laufe der Beratungen nicht ge
 
 <sup>2</sup> Ein Mitglied des Rates kann eine Parlamentarische Initiative, eine Motion oder ein Postulat in den ersten vier Sitzungen, die auf das Ausscheiden der erstunterzeichneten Person folgen, aufnehmen.
 
-<sup>3</sup> ...[^8]
+<sup>3</sup> ...[^10]
 
-###### § 50a[^9] Anhörungsrecht
+###### § 50a[^11] Anhörungsrecht
 
 Das erstunterzeichnete Ratsmitglied eines abzuschreibenden Vorstosses hat das Recht auf Anhörung in der vorberatenden Kommission. Das Mitglied kann sich auch schriftlich äussern.
 
@@ -372,7 +392,7 @@ Das erstunterzeichnete Ratsmitglied eines abzuschreibenden Vorstosses hat das Re
 
 <sup>3</sup> In das Protokoll der Sitzung, an welcher die betreffenden Geschäfte behandelt werden, sind Einzelinitiativen und Parlamentarische Initiativen, ablehnende Stellungnahmen des Regierungsrates zu Motionen und Postulaten sowie Antworten auf Interpellationen aufzunehmen.
 
-<sup>4</sup> ...[^8]
+<sup>4</sup> ...[^10]
 
 ###### § 52 Einwendungen
 
@@ -404,7 +424,7 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 
 ## 2. Kommissionen
 
-###### § 58[^10] a. Aufsichtskommissionen
+###### § 58[^12] a. Aufsichtskommissionen
 
 <sup>1</sup> Die Finanzkommission, die Geschäftsprüfungskommission und die Justizkommission zählen elf Mitglieder.
 
@@ -419,7 +439,7 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 - g. Überprüfung des Beteiligungscontrollings,
 - h. Beratung der Lotteriefondsgeschäfte.
 
-###### § 59[^10] b. Aufsichtskommissionen über die selbstständigen Anstalten
+###### § 59[^12] b. Aufsichtskommissionen über die selbstständigen Anstalten
 
 <sup>1</sup> Die Aufsichtskommission über die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Gebäudeversicherung (Aufsichtskommission über die wirtschaftlichen Unternehmen) zählt elf Mitglieder.
 
@@ -427,7 +447,7 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 
 ###### § 60 c. Sachkommissionen
 
-<sup>1</sup> Die Sachkommissionen zählen je 15 Mitglieder. Sie tragen folgende Bezeichnungen:[^10]
+<sup>1</sup> Die Sachkommissionen zählen je 15 Mitglieder. Sie tragen folgende Bezeichnungen:[^12]
 
 - a. Kommission für Bildung und Kultur,
 - b. [^3] Kommission für Energie, Verkehr und Umwelt,
@@ -439,7 +459,7 @@ Die Geschäftsleitung sorgt für die redaktionelle Bereinigung von Verfassungsvo
 
 <sup>2</sup> Der Kantonsrat wählt das Präsidium und die Mitglieder. Die Kommissionen konstituieren sich im Übrigen selbst.
 
-###### § 61[^10] d. Aufgaben der Sachkommissionen
+###### § 61[^12] d. Aufgaben der Sachkommissionen
 
 Die Sachkommissionen haben folgende Aufgaben:
 
@@ -449,7 +469,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 - d. Beratung der Abrechnung von Verpflichtungskrediten, die vom Kantonsrat genehmigt werden müssen,
 - e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
 
-###### § 62[^10] e. Zuweisung der Geschäfte
+###### § 62[^12] e. Zuweisung der Geschäfte
 
 <sup>1</sup> Der Rat weist die zu behandelnden Vorlagen und Geschäfte den Kommissionen auf Antrag der Geschäftsleitung zur Vorberatung zu.
 
@@ -465,7 +485,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 ###### § 64 g. Koordinationssitzung
 
-<sup>1</sup> Das Ratspräsidium lädt die Präsidien der Aufsichtskommissionen und der Sachkommissionen zwei- bis viermal im Jahr zu einer Sitzung ein.[^10]
+<sup>1</sup> Das Ratspräsidium lädt die Präsidien der Aufsichtskommissionen und der Sachkommissionen zwei- bis viermal im Jahr zu einer Sitzung ein.[^12]
 
 <sup>2</sup> Die Sitzung bezweckt, die Ratsarbeit zu koordinieren und die Zusammenarbeit und Information der Kommissionen zu gewährleisten.
 
@@ -497,11 +517,11 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>1</sup> Die Kommissionsmitglieder sind zur Teilnahme an den Kommissionssitzungen verpflichtet.
 
-<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^11]
+<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^13]
 
 <sup>3</sup> In der Geschäftsleitung und in den Aufsichtskommissionen findet keine Stellvertretung statt. Bei längerdauernder Verhinderung eines Kommissionsmitglieds kann die Geschäftsleitung auf Antrag der Fraktion eine Stellvertretung genehmigen.
 
-###### § 68a[^6] Anhörung
+###### § 68a[^8] Anhörung
 
 Das erstunterzeichnete Ratsmitglied eines parlamentarischen Vorstosses hat das Recht auf Anhörung in der vorberatenden Kommission. Das Mitglied kann sich auch schriftlich äussern.
 
@@ -553,7 +573,7 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 <sup>1</sup> Die Interfraktionelle Konferenz bereitet insbesondere die durch den Rat zu treffenden Wahlen vor.
 
-<sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^12], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
+<sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^14], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
 
 # IV. Schlussbestimmungen
 
@@ -565,18 +585,20 @@ Mit dem Inkrafttreten dieser Änderung werden alle Kommissionen neu bestellt. Vo
 
 <sup>1</sup> Dieses Geschäftsreglement ersetzt jenes vom 22. Dezember 1980.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^13].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
 
 [^1]: OS 55, 164.
 [^2]: LS 171.1.
 [^3]: Fassung gemäss KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit 4. Juni 2002 (OS 57, 232).
 [^4]: LS 682.
 [^5]: Eingefügt durch KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit 4. Juni 2002 (OS 57, 232).
-[^6]: Eingefügt durch KRB vom 3. Juni 2002 (OS 57, 232). In Kraft seit 4. Juni 2002.
-[^7]: LS 161.
-[^8]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^9]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^10]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
-[^11]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^12]: Siehe LS 171.13.
-[^13]: In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^6]: Fassung gemäss KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
+[^7]: Eingefügt durch KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
+[^8]: Eingefügt durch KRB vom 3. Juni 2002 (OS 57, 232). In Kraft seit 4. Juni 2002.
+[^9]: LS 161.
+[^10]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^11]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^12]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
+[^13]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^14]: Siehe LS 171.13.
+[^15]: In Kraft seit 31. Mai 1999 (OS 55, 179).
