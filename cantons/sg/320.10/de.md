@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.10"
 title: "Kantonsratsbeschluss über das Globalkreditsystem im Spitalbereich"
 lang: "de"
-version: "2004-01-08"
-source: "https://www.lexfind.ch/tolv/78730/de"
+version: "2007-11-27"
+source: "https://www.lexfind.ch/tolv/78738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15818"
 format: "pdf"
 ---
@@ -64,26 +64,17 @@ b) bei den Gemeindespitälern 45 Prozent.
 3 Beim Gemeindespital entfallen 10 Prozent des Überschusses auf die
 Gemeinde. Sie reserviert die Hälfte für das Gemeindespital.
 Änderung bisherigen Rechts
-Art. 5.
-Das Gesetz über die Staatsbeiträge an die Gemeindespitäler5 wird wie folgt
-geändert:
-
-Art. 10 wird aufgehoben.
-Zusätzliche Beiträge an politische Gemeinden
-
-Art. 12bis.6
-1 Übersteigt die jährliche Belastung einer politischen Gemeinde
-aus dem Globalkredit und der Amortisation anrechenbarer
-Baukosten 10 Prozent der einfachen Steuer der natürlichen
-Personen, so übernimmt der Staat die Hälfte des Mehrbetrages.
+Art. 5.5
 Vollzug
-Art. 6.7
+Art. 6.6
 1 Dieser Beschluss wird vom 1. Januar 2000 bis 31. Dezember 2006
 angewendet.
-2 Der Kantonsrat kann die Anwendung zweimal um je ein Jahr verlängern.
+2
+Der Kantonsrat kann die Anwendung zweimal um je ein Jahr verlängern.
 Referendum
+
 Art. 7.
-1 Dieser Beschluss untersteht dem fakultativen Gesetzesreferendum 8.
+1 Dieser Beschluss untersteht dem fakultativen Gesetzesreferendum 7.
 
 1 Fassung gemäss Nachtrag.
 2 Vom Grossen Rat erlassen am 30. November 1999; nach unbenützter
@@ -92,10 +83,16 @@ Referendumsfrist rechtsgültig geworden am 13. Januar 2000; in Vollzug vom
 Verlängerung des GRB über das Globalkreditsystem im Spitalbereich vom
 28. November 2001, nGS 37-6 (sGS 320.101); GRB über die Verlängerung
 des GRB über das Globalkreditsystem im Spitalbereich vom 26. November
-2002, nGS 38-6 (sGS 320.102); Nachtrag vom 8. Januar 2004, nGS 39-35.
+2002, nGS 38-6 (sGS 320.102); Nachtrag vom 8. Januar 2004, nGS 39-35;
+für die Kantonalen Psychiatrischen Kliniken und das Bürgerspital St.Gallen
+verlängert bis 31. Dezember 2007 durch Kantonsratsbeschluss vom
+29. November 2006 (in der Gesetzessammlung nicht veröffentlicht); für die
+Kantonalen Psychiatrischen Kliniken verlängert bis 31. Dezember 2008 durch
+Kantonsratsbeschluss vom 27. November 2007 (in der Gesetzessammlung
+nicht veröffentlicht).
 3 Fassung gemäss Nachtrag.
 4 Fassung gemäss Nachtrag.
-5 sGS 323.11.
-6 Geändert durch GRB über das Globalkreditsystem im Spitalbereich.
-7 Fassung gemäss Nachtrag.
-8 Art. 5 RIG, sGS 125.1.
+5 Überholt durch Abschnnitt II des VIII. Nachtrags zum Gesundheitsgesetz,
+nGS 43-57 (sGS 311.1).
+6 Fassung gemäss Nachtrag.
+7 Art. 5 RIG, sGS 125.1.
