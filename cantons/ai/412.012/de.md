@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2007-08-22"
-source: "https://www.lexfind.ch/tolv/5549/de"
+version: "2007-11-28"
+source: "https://www.lexfind.ch/tolv/5552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Art. 3
 Schulstunden, welche infolge einer Fortbildungsveranstaltung von einer Lehrperson
 nicht gehalten werden können, sollen wenn immer möglich von einer anderen Lehrperson übernommen werden, worauf ein Stundenabtausch zu erfolgen hat.
 
-1 Mit Revision vom 22. August 2007.
+1 Mit Revisionen vom 22. August 2007 und 28. November 2007.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
@@ -193,10 +193,10 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 III. Aufnahme in das Gymnasium
 
 A. Aufnahme in die erste Gymnasialklasse
-Art. 10
+Art. 10 1
 1
 
-Schüler mit erfüllter Primarschulpflicht können die Schulbildung auf der Sekundarstufe I am Gymnasium fortführen.
+Schüler mit erfüllter Primarschulpflicht oder abgeschlossenem ersten Sekundarschuljahr können die Schulbildung auf der Sekundarstufe I am Gymnasium fortführen.
 2
 
 Für Schüler des Kantons Appenzell I. Rh. gilt für die Aufnahme grundsätzlich das
@@ -232,15 +232,16 @@ beiden Kantonen verabredeten vertraglichen Bestimmungen aufgenommen.
 3
 
 Für übrige Schüler gelten Art. 18 und 19 dieses Beschlusses.
-Art. 14
 
-Der Anmeldung sind das Sekundarschulzeugnis und eine schriftliche Stellungnahme der Klassenlehrperson beizulegen.
+1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 412.012
 
+Art. 14
+Der Anmeldung sind das Sekundarschulzeugnis und eine schriftliche Stellungnahme der Klassenlehrperson beizulegen.
 Art. 15
 Die Anmeldung hat bis anfangs Februar an die Schulleitung zu erfolgen.
 Art. 16
@@ -255,7 +256,14 @@ in diesem Fach abzulegen.
 3
 
 Die Schulleitung legt die erforderlichen Bedingungen fest.
-Art. 17
+Art. 17 1
+
+1
+
+Die Aufnahmekommissionen entscheiden über die Aufnahme von Schülern aus
+dem Kanton Appenzell I.Rh., welche sich nach Art. 13 Abs. 1 zur Aufnahme in die 3.
+Gymnasialklasse angemeldet haben.
+2
 
 Die Aufnahme in die 3. Gymnasialklasse erfolgt in der Regel für ein Jahr. Bei mangelndem Schulerfolg kann die Promotionskonferenz den Eltern empfehlen, den
 Schüler eine Klasse tiefer einzustufen oder zum Zeitpunkt der Herbstferien an die
@@ -274,6 +282,15 @@ Mathematik und in einem Schwerpunkt- resp. Ergänzungsfach zu unterziehen.
 
 Dabei stellen die Fachlehrpersonen fest, ob der Schüler über genügend Kenntnisse
 verfügt, um dem Unterricht und der entsprechenden Stufe zu folgen.
+
+1 Abgeändert durch LdsKB vom 28. November 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.012
+
+6
+
 3
 
 Aufgrund der Testergebnisse und nach Rücksprache mit den Lehrpersonen, die
@@ -287,13 +304,6 @@ D. Rechtsmittel
 Art. 20
 Gegen Aufnahmeentscheide kann innert zehn Tagen schriftlich Beschwerde bei der
 Landesschulkommission eingereicht werden.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.012
-
-6
-
 IV. Absenzen, Dispensationen und Urlaube
 
 Art. 21
@@ -322,6 +332,12 @@ b) Von der Schulleitung erteilte Sonderbewilligungen.
 Die schriftlichen Absenzmeldungen sind der Klassenlehrperson und den betroffenen Fachlehrpersonen unmittelbar nach Wiederaufnahme des Unterrichtsbesuchs
 innerhalb einer Woche unaufgefordert vorzulegen; andernfalls gelten die Absenzen
 als unentschuldigt.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+7
+
+412.012
+
 Art. 24
 1
 
@@ -338,12 +354,6 @@ Für eine längerfristige gesundheitliche Dispensation muss ein Arztzeugnis vorl
 4
 
 Die schriftlich erteilte Urlaubsbewilligung ist der Klassenlehrperson und den betroffenen Fachlehrpersonen vor der Absenz unaufgefordert vorzulegen.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-7
-
-412.012
-
 Art. 25
 Unentschuldigte Absenzen werden von der Schulleitung gemäss Art. 6 i.V. Art. 21
 GymV disziplinarisch geahndet.
@@ -382,7 +392,15 @@ Art. 29
 Die Klassenlehrperson kontrolliert die Absenzen und Entschuldigungen regelmässig.
 2
 Die erfolgte Kontrolle ist mit Datum und Visum zu bestätigen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.012
+
+8
+
 3
+
 Entschuldigungen sind von der Klassenlehrperson während eines Semesters aufzubewahren.
 4
 Am Ende jedes Semesters überträgt die Klassenlehrperson die Absenzen auf die
@@ -392,13 +410,6 @@ V. Festlegung der wöchentlichen Schultage
 Art. 30
 Am Gymnasium St. Antonius, Appenzell sind die Werktage, mit Ausnahme des
 Samstages, Schultage.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.012
-
-8
-
 Art. 31
 1
 
@@ -441,6 +452,12 @@ nicht mehr als einen halben Punkt von der Note mit üblicher Rundung abweicht.
 
 Wird ein Schüler bei einer Prüfung oder einer anderen notenrelevanten Arbeit der
 Unehrlichkeit überführt, so ist die Fachlehrperson befugt, für diese Arbeit die Note 1
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+9
+
+412.012
+
 zu verrechnen oder dann im Semesterzeugnis eine Note zu setzen, die gegenüber
 dem Durchschnitt (ohne Verrechnung einer Note für die unehrliche Arbeit) bis zu
 einem Punkt tiefer liegt. - Allfällige Disziplinarmassnahmen bleiben vorbehalten.
@@ -453,12 +470,6 @@ gemäss den Bestimmungen dieses Beschlusses die Promotionsordnung.
 
 An Entscheidungen der Promotionskonferenz über Ausnahmefälle haben der Rektor, der Prorektor und alle Lehrpersonen Stimmrecht, welche den fraglichen Schüler
 unterrichtet haben.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-9
-
-412.012
-
 Art. 35
 1
 
@@ -492,6 +503,13 @@ Zeugnis je eine (auf Zehntel gerundete) Note aufgeführt sowie die daraus berech
 
 Für das Fach Kunst wird, falls Musik und Bildnerisches Gestalten unterrichtet wurden, im Zeugnis für jedes Unterrichtsfach eine (auf Zehntel gerundete) Note aufgeführt sowie die daraus berechnete (auf eine halbe Note gerundete) Durchschnittsnote, andernfalls wird für das gewählte Fach (Musik bzw. Bildnerisches Gestalten) die
 Note gesetzt.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.012
+
+10
+
 Art. 37
 1
 
@@ -506,13 +524,6 @@ vorkommen. Wer innerhalb von drei Semestern ein zweites Mal nicht definitiv
 promoviert werden kann, wird in der Regel nicht promoviert.
 b) In das zweite Semester der Maturaklasse kann nur eintreten, wer definitiv promoviert ist. Wer die Bedingungen dafür nicht erfüllt, gilt als nicht promoviert.
 c) Ebenso wird nicht promoviert, wer einen Notendurchschnitt, bei dem die ungenügenden Noten doppelt gezählt werden, unter 3.75 erreicht.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.012
-
-10
-
 3
 
 Wer nicht promoviert wird, muss die beiden letzten Semester wiederholen bzw. die
@@ -548,6 +559,12 @@ Fleiss und Betragen werden nötigenfalls in den einzelnen Fächern mit dem Verme
 2
 
 Weitere Beanstandungen (Nicht-Beachten der Haus- und Schulordnung, etc.) können als Bemerkungen im Zeugnis aufgeführt werden.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+11
+
+412.012
+
 3
 
 Liegen drei oder mehr Beanstandungen in einem Zeugnis vor, hat die Schulleitung
@@ -559,12 +576,6 @@ Wegweisung von der Schule im Sinne von Art. 6 i.V. Art. 21 GymV auszusprechen.
 Art. 42
 Entscheide der Promotionskonferenz im Zusammenhang mit den Zeugnissen können innert zehn Tagen nach Erhalt bei der Landesschulkommission angefochten
 werden. Die Landesschulkommission entscheidet in der Sache neu und endgültig.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-11
-
-412.012
-
 VII. Maturitätsordnung
 
 A. Behörden
@@ -611,6 +622,13 @@ Art.45
 
 Der schweizerischen Maturitätskommission sind Zeitpunkt und Prüfungsplan der
 Maturaprüfungen rechtzeitig mitzuteilen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.012
+
+12
+
 2
 
 Wesentliche Änderungen der Organisation und des Lehrplans des Gymnasiums
@@ -620,13 +638,6 @@ Zu den Maturitätsprüfungen haben freien Zutritt:
 – die Mitglieder der Landesschulkommission
 – die Mitglieder der schweizerischen Maturitätskommission
 – die Lehrpersonen des Gymnasiums.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.012
-
-12
-
 Art. 47
 Die Entschädigung der Mitglieder der kantonalen Maturitätskommission und der
 Examinatoren wird durch Beschluss der Landesschulkommission geregelt.
@@ -655,6 +666,12 @@ Diese Maturaarbeit hat gemäss Art. 32 und Art. 57 dieses Beschlusses Akzesschar
 3
 
 Bei der Bewertung der Maturaarbeit werden die erbrachten schriftlichen und mündlichen Leistungen berücksichtigt. Nach der mündlichen Präsentation setzt die
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+13
+
+412.012
+
 betreuende Fachlehrperson die Note fest. Im Zweifelsfall ist eine zweite Fachlehrperson beizuziehen.
 4
 
@@ -669,12 +686,6 @@ Die Kandidaten haben ihr Gesuch um Zulassung zu den Prüfungen bis spätestens
 
 Das Zulassungsgesuch soll Auskunft geben über Namen, Vornamen, Heimatort (für
 Ausländer: Staatsangehörigkeit und Geburtsort), Wohnort, Geburtsdatum, bisherigen Schulbesuch mit Angabe der Zeit, während derer der Inhaber als regelmässiger
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-13
-
-412.012
-
 Schüler das Gymnasium St. Antonius Appenzell besucht hat; die Angabe des
 Schwerpunktfaches, des Ergänzungsfaches und des frei gewählten Maturitätsprüfungsfaches sowie das in Aussicht genommene Berufsstudium.
 3
@@ -716,6 +727,13 @@ d) Philosophie, Pädagogik und Psychologie.
 4
 
 Als Ergänzungsfächer können jene Fächer gewählt werden, welche gemäss Beschluss der Landesschulkommission an der Schule angeboten werden.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+412.012
+
+14
+
 5
 
 Schwerpunkt- und Ergänzungsfächer (gem. Abs. 3 resp. 4) werden grundsätzlich
@@ -731,18 +749,8 @@ Mündlich und schriftlich werden geprüft:
 a) Deutsch
 b) Französisch
 c) Mathematik
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.012
-
-d)
-
-14
-
-Das vom Kandidaten gewählte Schwerpunktfach, ausgenommen angewandte
+d) Das vom Kandidaten gewählte Schwerpunktfach, ausgenommen angewandte
 Mathematik und Physik.
-
 2
 
 Nur schriftlich geprüft wird das vom Kandidaten als fünftes Prüfungsfach frei gewählte Grundlagen- oder Ergänzungsfach.
@@ -783,6 +791,12 @@ Art. 56
 1
 
 Die mündlichen Prüfungen werden in Anwesenheit von Mitgliedern der Maturitätskommission von der Fachlehrperson abgenommen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+15
+
+412.012
+
 2
 
 Die einzelne Prüfung dauert fünfzehn Minuten.
@@ -800,21 +814,10 @@ Nach Abschluss der Prüfungen setzt die Maturitätskommission die Ergebnisse fes
 2
 
 Die Maturitätsnoten werden gesetzt:
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-15
-
-a)
-
-b)
-
-412.012
-
-in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr (Zeugnisnote) und der Leistung an der Maturitätsprüfung;
-in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr
+a) in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte aufgrund der Leistungen im letzten Ausbildungsjahr (Zeugnisnote) und der Leistung an der Maturitätsprüfung;
+b) in den übrigen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr
 (Zeugnisnote), in dem das Fach unterrichtet wurde.
 Art. 58
-
 Die Leistungen in den Maturitätsfächern werden in ganzen und halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 Art. 59
 Die Maturität ist bestanden, wenn in neun Maturitätsfächern:
@@ -839,24 +842,31 @@ Art. 61
 
 Der Maturitätsausweis enthält:
 a) die Aufschrift «Schweizerische Eidgenossenschaft» sowie als Untertitel: «Kanton Appenzell Innerrhoden»;
-b) den Vermerk «Maturitätsausweis ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen
-vom 16. Januar/15. Februar 1995»;
-c) den Namen der Schule, die ihn ausstellt: "Gymnasium St. Antonius Appenzell“;
-d) den Namen, Vornamen, Heimatort (für Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum des Inhabers;
-e) die Angaben der Zeit, während derer der Inhaber als regelmässiger Schüler die
-Lehranstalt besucht hat, mit dem genauen Datum des Eintrittes und Austrittes;
-f) die Noten der neuen Maturitätsfächer gemäss Art. 9 MAV 95;
-g) das Thema und die Bewertung der Maturaarbeit;
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 412.012
 
+b)
+
+c)
+d)
+e)
+f)
+g)
 h)
 i)
 
 16
 
+den Vermerk «Maturitätsausweis ausgestellt nach den Erlassen des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen
+vom 16. Januar/15. Februar 1995»;
+den Namen der Schule, die ihn ausstellt: "Gymnasium St. Antonius Appenzell“;
+den Namen, Vornamen, Heimatort (für Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum des Inhabers;
+die Angaben der Zeit, während derer der Inhaber als regelmässiger Schüler die
+Lehranstalt besucht hat, mit dem genauen Datum des Eintrittes und Austrittes;
+die Noten der neuen Maturitätsfächer gemäss Art. 9 MAV 95;
+das Thema und die Bewertung der Maturaarbeit;
 die Unterschrift des kantonalen Erziehungsdirektors und des Rektors der Schule;
 Schulcode des Schweizerischen Hochschulinformationssystems (SHIS).
 VIII. Abgabe von Lehrmitteln
@@ -887,3 +897,8 @@ Art. 65 1
 Dieser Beschluss tritt am 1. August 2007 in Kraft.
 
 1 Abgeändert durch LdsgB vom 22. August 2007.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+17
+
+412.012
