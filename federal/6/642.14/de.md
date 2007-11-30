@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG)"
 short: "StHG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20070101-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Kantone und Gemeinden
 642.14
 
 (StHG)
-vom 14. Dezember 1990 (Stand am 19. Dezember 2006)
+vom 14. Dezember 1990 (Stand am 1. Dezember 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 127 Absatz 3 und 129 Absätze 1 und 2
@@ -1570,7 +1570,11 @@ den mit dem Vollzug der Steuergesetze betrauten Behörden auf Ersuchen hin alle
 Auskünfte, die für die Anwendung dieser Gesetze erforderlich sind. Sie können
 diese Behörden von sich aus darauf aufmerksam machen, wenn sie vermuten, dass
 eine Veranlagung unvollständig ist.
-Art. 39a62
+4 Die Behörden nach den Absätzen 2 und 3 sind berechtigt, die Versichertennummer
+
+der Alters- und Hinterlassenenversicherung gemäss den Bestimmungen des Bundesgesetzes vom 20. Dezember 194662 über die Alters- und Hinterlassenenversicherung
+für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.63
+Art. 39a64
 
 Datenbearbeitung
 
@@ -1583,14 +1587,31 @@ weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
 
 mittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
 Diese Amtshilfe ist kostenlos.
-3 Es sind alle diejenigen Daten von Steuerpflichtigen weiterzugeben, die zur Veran-
-
-lagung und Erhebung der Steuer dienen können, namentlich:
 
 61
 
 62
+63
+64
 
+Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
+der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
+(AS 2001 1050; BBl 2000 3898).
+SR 831.10
+Eingefügt durch Anhang Ziff. 6 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501).
+Eingefügt durch Ziff. VI 4 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+25
+
+642.14
+
+Steuern
+
+3 Es sind alle diejenigen Daten von Steuerpflichtigen weiterzugeben, die zur Veran-
+
+lagung und Erhebung der Steuer dienen können, namentlich:
 a.
 
 die Personalien;
@@ -1602,22 +1623,13 @@ Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, die Aufenthaltsbewil
 c.
 
 Rechtsgeschäfte;
-Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
-der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
-(AS 2001 1050; BBl 2000 3898).
-Eingefügt durch Ziff. VI 4 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
-25
-
-642.14
 d.
-Art. 40
-
-Steuern
 
 Leistungen eines Gemeinwesens.
+
+Art. 40
+
 Verfahrensrechtliche Stellung der Ehegatten
 
 1 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben die nach
@@ -1657,27 +1669,19 @@ muss auf Verlangen der Veranlagungsbehörde insbesondere mündlich oder
 schriftlich Auskunft erteilen, Geschäftsbücher, Belege und weitere Bescheinigungen
 sowie Urkunden über den Geschäftsverkehr vorlegen.
 
+26
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+642.14
+
 3 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juris-
 
 tische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen
 (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder, wenn eine kaufmännische
 Buchhaltung fehlt, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und -einlagen beilegen. Die Art und Weise der Führung, der Aufbewahrung und der Edition richtet sich nach den Bestimmungen des
-Obligationenrechts63 (Art. 957 und 963 Abs. 2).64
-
-63
-64
-
-26
-
-SR 220
-Zweiter Satz eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Die kaufmännische
-Buchführung), in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
+Obligationenrechts65 (Art. 957 und 963 Abs. 2).66
 Art. 43
-
-642.14
 
 Bescheinigungspflicht Dritter
 
@@ -1711,9 +1715,25 @@ c.
 
 die einfachen Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
 
-d.65 die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge
+d.67 die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge
 massgeblich sind.
+
+65
+66
+67
+
+SR 220
+Zweiter Satz eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Die kaufmännische
+Buchführung), in Kraft seit 1. Juni 2002 (AS 2002 949 952; BBl 1999 5149).
+Fassung gemäss Anhang Ziff. II 7 des Kollektivanlagengesetzes vom 23. Juni 2006, in
+Kraft seit 1. Jan. 2007 (SR 951.31).
+
+27
+
+642.14
 Art. 46
+
+Steuern
 
 Veranlagung
 
@@ -1727,18 +1747,7 @@ bei der Eröffnung der Veranlagungsverfügung bekannt.
 
 können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei
 ermittelt werden, so nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem Ermessen vor.
-
-65
-
-Fassung gemäss Anhang Ziff. II 7 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-
-27
-
-642.14
 Art. 47
-
-Steuern
 
 Verjährung
 
@@ -1781,6 +1790,13 @@ gung über Bestand und Umfang der Steuerpflicht. Der Betroffene kann dagegen Ein
 
 gend vorgenommen, so verpflichtet ihn die Veranlagungsbehörde zur Nachzahlung.
 Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten.
+
+28
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+642.14
+
 4 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorge-
 
 nommen, so muss er dem Steuerpflichtigen die Differenz zurückzahlen.
@@ -1791,13 +1807,6 @@ Art. 50
 
 Zustellung bei einer von der Steuerbehörde unabhängigen Justizbehörde schriftlich
 Rekurs erheben.
-
-28
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
-642.14
-
 2 Der Rekurs ist zu begründen. Es können alle Mängel des angefochtenen Entschei-
 
 des und des vorangegangenen Verfahrens gerügt werden.
@@ -1841,7 +1850,13 @@ Entscheides eingereicht werden.
 4 Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig, welche die
 
 fragliche Verfügung oder den fraglichen Entscheid erlassen hat.
+
+29
+
+642.14
 Art. 52
+
+Steuern
 
 Rechnungsfehler und Schreibversehen
 
@@ -1856,12 +1871,6 @@ Nachsteuer
 nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine
 rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Steuerbehörde zurückzuführen, so wird die nicht erhobene Steuer samt Zins als Nachsteuer
 eingefordert. Wegen ungenügender Bewertung allein kann keine Nachsteuer erhoben werden.
-29
-
-642.14
-
-Steuern
-
 2 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach Ablauf
 
 der Steuerperiode, für die eine Veranlagung zu Unrecht unterblieben oder eine
@@ -1882,7 +1891,13 @@ in ungetrennter Ehe lebenden Ehegatten und der unter seiner elterlichen Gewalt s
 
 und im Inventar vorgemerkt.
 
-Sechster Titel: Steuerstrafrecht
+30
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+642.14
+
+Sechster Titel: Steuerstrafrecht68
 1. Kapitel:
 Verletzung von Verfahrenspflichten und Steuerhinterziehung
 Art. 55
@@ -1908,12 +1923,6 @@ hinterzogenen Steuer ermässigt werden.
 2 Wer Steuern zu hinterziehen versucht, wird mit einer Busse bestraft, die zwei
 
 Drittel der bei vollendeter Begehung auszufällenden Busse beträgt.
-30
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
-642.14
-
 3 Wer zu einer Steuerhinterziehung anstiftet, Hilfe leistet oder als Vertreter des Steu-
 
 erpflichtigen vorsätzlich eine Steuerhinterziehung bewirkt oder an einer solchen
@@ -1929,7 +1938,19 @@ auf die Strafbarkeit des Steuerpflichtigen mit einer Busse bis zu 10 000 Franken
 schweren Fällen oder bei Rückfall bis zu 50 000 Franken bestraft. Der Versuch einer
 Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist ebenfalls strafbar.
 Die Strafe kann milder sein als bei vollendeter Begehung.
+
+68
+
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+31
+
+642.14
 Art. 57
+
+Steuern
 
 Besondere Fälle
 
@@ -1943,7 +1964,7 @@ Absatz 3 bestraft werden.
 im Geschäftsbereich einer juristischen Person Teilnahmehandlungen
 (Anstiftung, Gehilfenschaft, Mitwirkung) an Steuerhinterziehungen Dritter begangen, so ist Artikel 56 Absatz 3 auf die juristische Person anwendbar.
 
-3 ...66
+3 ...69
 4 Der in rechtlich oder tatsächlich ungetrennter Ehe lebende Steuerpflichtige wird
 
 nur für die Hinterziehung seiner eigenen Steuerfaktoren gebüsst. Jedem Ehegatten
@@ -1967,18 +1988,6 @@ oder die versuchte Steuerhinterziehung begangen wurde.
 nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig
 erfolgte (Art. 56 Abs. 1), oder zehn Jahre nach Ablauf des Kalenderjahres, in dem
 eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde
-66
-
-Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung
-der Erben für Steuerbussen, mit Wirkung seit 1. März 2005 (AS 2005 1051 1052;
-BBl 2004 1437 1451). Siehe auch Art. 78c hiernach.
-
-31
-
-642.14
-
-Steuern
-
 (Art. 56 Abs. 1) oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite
 geschafft wurden (Art. 56 Abs. 4).
 3 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuer-
@@ -1987,6 +1996,18 @@ pflichtigen oder gegenüber einer der in Artikel 56 Absatz 3 genannten Personen
 unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen
 wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem zu laufen; sie kann aber insgesamt nicht um mehr als die
 Hälfte ihrer ursprünglichen Dauer verlängert werden.
+
+69
+
+32
+
+Aufgehoben durch Ziff. I 2 des BG vom 8. Okt. 2004 über die Aufhebung der Haftung
+der Erben für Steuerbussen, mit Wirkung seit 1. März 2005 (AS 2005 1051 1052;
+BBl 2004 1437 1451). Siehe auch Art. 78c hiernach.
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+642.14
 
 2. Kapitel: Steuervergehen
 Art. 59
@@ -1999,7 +2020,7 @@ unwahre Urkunden zur Täuschung gebraucht,
 wer als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu seinem oder eines andern Nutzen verwendet,
 wird mit Gefängnis oder mit Busse bis zu 30 000 Franken bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
-3 Die allgemeinen Bestimmungen des Strafgesetzbuches67 sind anwendbar, soweit
+3 Die allgemeinen Bestimmungen des Strafgesetzbuches70 sind anwendbar, soweit
 das Gesetz nichts anderes vorschreibt.
 
 Art. 60
@@ -2020,20 +2041,7 @@ Verfahren und Vollzug
 
 Das Strafverfahren und der Strafvollzug richten sich nach kantonalem Recht, soweit
 Bundesrecht nichts anderes bestimmt. Entscheide der letzten kantonalen Instanz
-unterliegen der Beschwerde in Strafsachen an das Bundesgericht.68
-
-67
-68
-
-32
-
-SR 311.0
-Fassung des Satzes gemäss Anhang Ziff. 13 des Bundesgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
-642.14
+unterliegen der Beschwerde in Strafsachen an das Bundesgericht.71
 
 Siebter Titel: Einjährige Veranlagung für die natürlichen Personen
 Art. 62
@@ -2049,13 +2057,26 @@ Steuerperiode
 
 gesetzt und erhoben.
 2 Als Steuerperiode gilt das Kalenderjahr.
+
+70
+71
+
+SR 311.0
+Fassung des Satzes gemäss Anhang Ziff. 13 des Bundesgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110).
+
+33
+
+642.14
+
+Steuern
+
 3 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so wird die
 
 Steuer auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei bestimmt
 sich der Steuersatz für regelmässig fliessende Einkünfte nach dem auf zwölf Monate
 berechneten Einkommen; nicht regelmässig fliessende Einkünfte unterliegen der
-vollen Jahressteuer, werden aber für die Satzbestimmungen nicht in ein Jahreseinkommen umgerechnet. Die Artikel 11 Absatz 3 und 68 Absätze 1 und 2 bleiben vorbehalten.69
-
+vollen Jahressteuer, werden aber für die Satzbestimmungen nicht in ein Jahreseinkommen umgerechnet. Die Artikel 11 Absatz 3 und 68 Absätze 1 und 2 bleiben vorbehalten.72
 Art. 64
 
 Bemessung des Einkommens
@@ -2081,25 +2102,31 @@ oder der Steuerpflicht.
 2 Für Steuerpflichtige mit selbständiger Erwerbstätigkeit und Geschäftsjahren, die
 
 nicht mit dem Kalenderjahr übereinstimmen, bestimmt sich das steuerbare Geschäftsvermögen nach dem Eigenkapital am Ende des in der Steuerperiode abgeschlossenen Geschäftsjahres.
-69
-
-Fassung des letzten Satzes gemäss Ziff. I 2 des BG vom 15. Dez. 2000 zur
-Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im
-interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898).
-
-33
-
-642.14
-
-Steuern
-
 3 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, so wird dieses erst
 
 von dem Zeitpunkt an dem übrigen Vermögen zugerechnet, in dem es anfällt. Absatz 4 gilt sinngemäss.
 4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, so wird der
 
-diesem Zeitraum entsprechende Betrag erhoben. Artikel 68 Absatz 2 bleibt vorbehalten.70
-Art. 6771
+diesem Zeitraum entsprechende Betrag erhoben. Artikel 68 Absatz 2 bleibt vorbehalten.73
+
+72
+
+73
+
+34
+
+Fassung des letzten Satzes gemäss Ziff. I 2 des BG vom 15. Dez. 2000 zur
+Koordination und Vereinfachung der Veranlagungsverfahren für die direkten Steuern im
+interkantonalen Verhältnis (AS 2001 1050; BBl 2000 3898).
+Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
+Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
+Verhältnis (AS 2001 1050; BBl 2000 3898).
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+Art. 6774
+
+642.14
 
 Verlustverrechnung
 
@@ -2110,7 +2137,7 @@ Einkommens dieser Jahre nicht berücksichtigt werden konnten.
 2 Absatz 1 gilt auch bei Verlegung des steuerrechtlichen Wohnsitzes oder des Ge-
 
 schäftsortes innerhalb der Schweiz.
-Art. 6872
+Art. 6875
 
 Wechsel der Steuerpflicht
 
@@ -2125,27 +2152,28 @@ hat. Artikel 38 Absatz 4 bleibt im Übrigen vorbehalten.
 ton als demjenigen des steuerrechtlichen Wohnsitzes besteht für die gesamte Steuerperiode, auch wenn sie im Laufe des Jahres begründet, verändert oder aufgehoben
 wird. In diesem Falle wird der Wert der Vermögensobjekte im Verhältnis zur Dauer
 dieser Zugehörigkeit vermindert. Im Übrigen werden das Einkommen und das Vermögen zwischen den beteiligten Kantonen in sinngemässer Anwendung der Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung ausgeschieden.
-Art. 6973
+Art. 6976
 
 Wechsel der zeitlichen Bemessung für die natürlichen Personen
 
 1 Die Einkommenssteuer der natürlichen Personen für die erste Steuerperiode(n)
 
 nach dem Wechsel gemäss Artikel 16 wird nach neuem Recht veranlagt.
+2 Ausserordentliche Einkünfte, die in der Steuerperiode vor dem Wechsel oder in
 
-70
+einem Geschäftsjahr erzielt werden, das in dieser Periode abgeschlossen wird, unterliegen für das Steuerjahr, in dem sie zugeflossen sind, einer vollen Jahressteuer; vorbehalten bleibt Artikel 11 Absätze 2 und 3. Aufwendungen, die mit der Erzielung
+der ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen
+werden.
+3 Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen, aperiodi-
 
-71
+sche Vermögenserträge, Lotteriegewinne sowie ausserordentliche Erträge aus selbständiger Erwerbstätigkeit.
 
-72
+74
 
-73
+75
 
-34
+76
 
-Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
-Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
-Verhältnis (AS 2001 1050; BBl 2000 3898).
 Fassung gemäss Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
 der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
 (AS 2001 1050; BBl 2000 3898).
@@ -2155,18 +2183,12 @@ der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältn
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 1310; BBl 1998 4929 4951).
 
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
+35
 
 642.14
 
-2 Ausserordentliche Einkünfte, die in der Steuerperiode vor dem Wechsel oder in
+Steuern
 
-einem Geschäftsjahr erzielt werden, das in dieser Periode abgeschlossen wird, unterliegen für das Steuerjahr, in dem sie zugeflossen sind, einer vollen Jahressteuer; vorbehalten bleibt Artikel 11 Absätze 2 und 3. Aufwendungen, die mit der Erzielung
-der ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen
-werden.
-3 Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen, aperiodi-
-
-sche Vermögenserträge, Lotteriegewinne sowie ausserordentliche Erträge aus selbständiger Erwerbstätigkeit.
 4 Die in der Steuerperiode vor dem Wechsel angefallenen ausserordentlichen Auf-
 
 wendungen sind zusätzlich abzuziehen. Der Kanton bestimmt, wie der Abzug vorgenommen wird. Dieser erfolgt:
@@ -2214,12 +2236,6 @@ Bericht und Antrag auf Vereinheitlichung der zeitlichen Bemessung
 
 Nach Ablauf der Frist nach Artikel 72 Absatz 1 erstattet der Bundesrat der Bundesversammlung Bericht und stellt Antrag auf Vereinheitlichung der zeitlichen Bemessung.
 
-35
-
-642.14
-
-Steuern
-
 Achter Titel: Schlussbestimmungen
 1. Kapitel: Durchführung durch die Kantone
 Art. 71
@@ -2229,6 +2245,13 @@ Mitwirkung
 1 Die Kantone vollziehen dieses Gesetz in Zusammenarbeit mit den Bundesbehör-
 
 den.
+
+36
+
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+642.14
+
 2 Die Kantone erteilen den zuständigen Bundesbehörden sämtliche für die Durchfüh-
 
 rung dieses Gesetzes nötigen Auskünfte und beschaffen ihnen die erforderlichen
@@ -2248,7 +2271,7 @@ Jahren nach Inkrafttreten dieses Gesetzes den Vorschriften der Titel 2–6 an.
 kantonale Steuerrecht widerspricht.
 3 Die Kantonsregierung erlässt die erforderlichen vorläufigen Vorschriften.
 
-Art. 72a74
+Art. 72a77
 
 Anpassung der kantonalen Gesetzgebung an die Änderung
 
@@ -2257,7 +2280,7 @@ Anpassung der kantonalen Gesetzgebung an die Änderung
 Änderung vom 10. Oktober 1997 den geänderten Artikeln 7 Absatz 1bis, 24 Absatz 3bis und 28 Absätze 1 und 3–5 an.
 2 Nach Ablauf dieser Frist gilt die Regelung nach Artikel 72 Absatz 2.
 
-Art. 72b75
+Art. 72b78
 
 Anpassung der kantonalen Gesetzgebung an die Änderungen
 
@@ -2266,40 +2289,44 @@ Anpassung der kantonalen Gesetzgebung an die Änderungen
 2 und 4 Buchstabe d, 8 Absatz 2, 9 Absatz 2 Buchstaben a und b, 10 Absatz 1 Buchstabe e sowie 35 Absatz 1 Buchstabe f auf den Zeitpunkt des Inkrafttretens an.
 2 Nach dem Inkrafttreten der Änderungen gilt Artikel 72 Absatz 2.
 
-74
-75
-
-36
-
-Eingefügt durch Ziff. I 2 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669 677; BBl 1997 II 1164).
-Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
-Art. 72c76
-
-642.14
+Art. 72c79
 
 Belassen des Abzugs für Kinderbetreuungskosten
 
 Bis zur Inkraftsetzung der Reform der Ehepaar- und Familienbesteuerung können
 die Kantone einen Abzug von den steuerbaren Einkünften vorsehen für die während
 der Erwerbstätigkeit der Eltern entstehenden Kinderbetreuungskosten.
-Art. 72d77
+
+77
+78
+79
+
+Eingefügt durch Ziff. I 2 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669 677; BBl 1997 II 1164).
+Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
+Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
+der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
+(AS 2001 1050; BBl 2000 3898).
+
+37
+
+642.14
+Art. 72d80
+
+Steuern
 
 Belassen des Bausparabzugs
 
 In den vier Jahren nach Ablauf der Frist von Artikel 72 Absatz 1 können die Kantone die in der Steuerperiode 2000 anwendbaren Bestimmungen über den Abzug
 von Einlagen für den erstmaligen Erwerb von Wohneigentum bei der Einkommenssteuer und über die Befreiung des so angesparten Kapitals und dessen Erträgen von
 der Einkommens- und Vermögenssteuer beibehalten.
-Art. 72e78
+Art. 72e81
 
 Anpassung der kantonalen Gesetzgebung an die Änderungen
 
 1 Die Kantone passen ihre Gesetzgebung innert dreier Jahre nach Inkrafttreten der
 
-Gesetzesänderung vom 3. Oktober 200379 den geänderten Vorschriften des zweiten
+Gesetzesänderung vom 3. Oktober 200382 den geänderten Vorschriften des zweiten
 und des dritten Titels an.
 2 Nach Ablauf dieser Frist gilt die Regelung nach Artikel 72 Absatz 2.
 
@@ -2309,7 +2336,7 @@ Beschwerde
 
 1 Entscheide der letzten kantonalen Instanz, die eine in den Titeln 2–5 und 6 Kapi-
 
-tel 1 geregelte Materie betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 200580 der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.81
+tel 1 geregelte Materie betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 200583 der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.84
 2 Beschwerdebefugt sind die Steuerpflichtigen, die nach kantonalem Recht zustän-
 
 dige Behörde und die Eidgenössische Steuerverwaltung.
@@ -2317,18 +2344,24 @@ dige Behörde und die Eidgenössische Steuerverwaltung.
 
 scheid auf und weist die Sache zur neuen Beurteilung an die Vorinstanz zurück.
 
-76
+2. Kapitel: Vollzug und Änderung des geltenden Rechts
+Art. 74
 
-77
+Vollzugsbestimmungen
 
-78
-79
+Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit
+unterschiedlicher Regelung der zeitlichen Bemessung, stellen.85
+
 80
-81
 
-Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
-der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
-(AS 2001 1050; BBl 2000 3898).
+81
+82
+83
+84
+85
+
+38
+
 Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
 der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
 (AS 2001 1050; BBl 2000 3898).
@@ -2338,25 +2371,19 @@ AS 2004 2617 Anhang Ziff. 8
 SR 173.110
 Fassung gemäss Anhang Ziff. 58 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
+Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
+Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
+Verhältnis (AS 2001 1050; BBl 2000 3898).
 
-37
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+
+Art. 75
 
 642.14
 
-Steuern
-
-2. Kapitel: Vollzug und Änderung des geltenden Rechts
-Art. 74
-
-Vollzugsbestimmungen
-
-Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit
-unterschiedlicher Regelung der zeitlichen Bemessung, stellen.82
-Art. 75
-
 Änderung des AHV-Gesetzes
 
-Das Bundesgesetz vom 20. Dezember 194683 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+Das Bundesgesetz vom 20. Dezember 194686 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
 Art. 50 Abs. 1bis
 ...
 
@@ -2365,7 +2392,7 @@ Art. 76
 
 Leistungen aus Militärversicherung
 
-Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 194984 über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
+Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 194987 über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
 Art. 77
 
 Reingewinnsteuer
@@ -2385,46 +2412,46 @@ Art. 78
 
 Arrest
 
-Die Kantone können Sicherstellungsverfügungen der zuständigen kantonalen Steuerbehörden den Arrestbefehlen nach Artikel 274 des Schuldbetreibungs- und Kon82
-
-83
-84
-
-38
-
-Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
-Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
-Verhältnis (AS 2001 1050; BBl 2000 3898).
-SR 831.10. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. 1,
-1982 1676 Anhang Ziff. 5 2184 Art 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II
-414. AS 1993 3043 Anhang Ziff. 1]
-
-Harmonisierung der direkten Steuern der Kantone und Gemeinden
-
-642.14
-
-kursgesetzes vom 11. April 1889 (SchKG)85 gleichstellen. Der Arrest wird vom
+Die Kantone können Sicherstellungsverfügungen der zuständigen kantonalen Steuerbehörden den Arrestbefehlen nach Artikel 274 des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889 (SchKG)88 gleichstellen. Der Arrest wird vom
 zuständigen Betreibungsamt vollzogen. Die Arrestaufhebungsklage nach Artikel 279
 SchKG ist nicht zulässig.
-Art. 78a86
+Art. 78a89
 
 Kapitalversicherungen mit Einmalprämie
 
 Artikel 7 Absatz 1ter ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die
 nach dem 31. Dezember 1998 abgeschlossen wurden.
-Art. 78b87
+86
+87
+
+88
+89
+
+SR 831.10. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. 1,
+1982 1676 Anhang Ziff. 5 2184 Art 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II
+414. AS 1993 3043 Anhang Ziff. 1]
+SR 281.1
+Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
+
+39
+
+642.14
+Art. 78b90
+
+Steuern
 
 Wechsel der zeitlichen Bemessung für natürliche Personen
 
 Artikel 69 Absätze 2, 3, 4 Buchstabe a und Absätze 5–7 gilt im Wegzugskanton für
 die natürlichen Personen, die ihren steuerrechtlichen Wohnsitz während der ersten
 Steuerperiode(n) nach dem Wechsel gemäss Artikel 16 innerhalb der Schweiz verlegen.
-Art. 78c88
+Art. 78c91
 
 Übergangsbestimmungen zur Änderung vom 8. Oktober 2004
 
-1 Bussen nach Artikel 57 Absatz 389 sind nicht mehr vollstreckbar und können von
+1 Bussen nach Artikel 57 Absatz 392 sind nicht mehr vollstreckbar und können von
 
 den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
 2 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betrof-
@@ -2436,20 +2463,17 @@ Art. 79
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199390
+Datum des Inkrafttretens: 1. Januar 199393
 
-85
-86
-87
-
-88
-
-89
 90
 
-SR 281.1
-Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
+91
+
+92
+93
+
+40
+
 Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
 der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
 (AS 2001 1050; BBl 2000 3898).
@@ -2458,11 +2482,3 @@ der Erben für Steuerbussen, in Kraft seit 1. März 2005 (AS 2005 1051 1052;
 BBl 2004 1437 1451).
 AS 1991 1256
 BRB vom 3. Juni 1991 (AS 1991 1286).
-
-39
-
-642.14
-
-40
-
-Steuern

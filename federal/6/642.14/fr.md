@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes (LHID)"
 short: "LHID"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20070101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des cantons et des communes
 642.14
 
 (LHID)
-du 14 décembre 1990 (Etat le 19 décembre 2006)
+du 14 décembre 1990 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 127, al. 3, et 129, al. 1 et 2, de la Constitution1,2
@@ -293,7 +293,7 @@ en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 Nouvelle teneur selon le ch. I 6 de la LF du 19 mars 1999 sur le programme de
 stabilisation 1998, en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 RS 951.31
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 Harmonisation des impôts directs
@@ -761,7 +761,7 @@ déterminante pour l’impôt sur le revenu.
 
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
 depuis le 1er juillet 2004 (RS 221.301).
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 11
@@ -906,7 +906,7 @@ b.
 elles exploitent un établissement stable dans le canton;
 
 RS 951.31
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 13
@@ -1040,9 +1040,9 @@ s’appliquent par analogie. 40
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations),
 en vigueur depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
-Introduite par le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements collectifs,
+Introduite par le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
 en vigueur depuis le 1er janv. 2007 (RS 951.31).
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 15
@@ -1317,9 +1317,9 @@ frais d’administration effectifs inférieurs ou supérieurs à ce taux. Sont r
 Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des
 procédures de taxation des impôts directs dans les rapports intercantonaux
 (RO 2001 1050; FF 2000 3587).
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 19
@@ -1704,6 +1704,8 @@ l’autre canton.
 3 Les autorités de la Confédération, des cantons, des districts, des cercles et des
 communes communiquent, sur demande, tous renseignements nécessaires à l’application de la législation fiscale aux autorités chargées de son exécution. Elles peuvent
 spontanément signaler à celles-ci les cas qui pourraient avoir fait l’objet d’une imposition incomplète.
+4 Les autorités visées aux al. 2 et 3 sont habilitées à utiliser systématiquement le
+numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformé-
 
 62
 
@@ -1717,7 +1719,8 @@ procédures de taxation des impôts directs dans les rapports intercantonaux
 
 Impôts
 
-Art. 39a63
+ment aux dispositions de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants63.64
+Art. 39a65
 
 Traitement des données
 
@@ -1774,22 +1777,28 @@ peut prendre connaissance des autres pièces une fois les faits établis et à c
 que des intérêts publics ou privés ne s’y opposent pas.
 2 Les offres de preuves du contribuable doivent être acceptées, à condition qu’elles
 soient propres à établir des faits importants.
-3 Les décisions de taxation sont notifiées au contribuable par écrit et doivent indiquer les voies de droit. Les autres décisions et prononcés doivent, en outre, être
-motivés.
 
 63
+64
+65
 
 26
 
+RS 831.10
+Introduit par le ch. 6 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 Introduit par le ch. VI 4 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 
 Harmonisation des impôts directs
 
-Art. 42
-
 642.14
+
+3 Les décisions de taxation sont notifiées au contribuable par écrit et doivent indiquer les voies de droit. Les autres décisions et prononcés doivent, en outre, être
+motivés.
+
+Art. 42
 
 Obligations du contribuable
 
@@ -1806,7 +1815,7 @@ pendante et les personnes morales doivent joindre à leur déclaration, à chaqu
 période fiscale, leurs comptes annuels signés (bilans, comptes de résultats) ou, en
 l’absence d’une comptabilité tenue selon l’usage commercial, l’état de leurs actifs et
 passifs, de leurs recettes et dépenses ainsi que de leurs prélèvements et apports privés. Le mode de tenue, de conservation et de production de ces documents est régi
-par les dispositions du code des obligations64 (art. 957 et 963, al. 2).65
+par les dispositions du code des obligations66 (art. 957 et 963, al. 2).67
 Art. 43
 
 Attestations de tiers
@@ -1831,18 +1840,12 @@ Informations de tiers
 
 Pour chaque période fiscale, une attestation doit être remise aux autorités fiscales
 par:
-
-64
-65
-
 a.
 
+66
+67
+
 les personnes morales, sur les prestations versées aux membres de l’administration et d’autres organes; les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
-
-b.
-
-les institutions de la prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations fournies à leurs preneurs de prévoyance ou
-bénéficiaires;
 
 RS 220
 Phrase introduite par le ch. II 2 de la LF du 22 déc. 1999, en vigueur depuis le
@@ -1852,15 +1855,20 @@ Phrase introduite par le ch. II 2 de la LF du 22 déc. 1999, en vigueur depuis l
 
 642.14
 
-c.
-
 Impôts
+
+b.
+
+les institutions de la prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations fournies à leurs preneurs de prévoyance ou
+bénéficiaires;
+
+c.
 
 les sociétés simples et les sociétés de personnes, sur tous les éléments qui
 revêtent de l’importance pour la taxation de leurs associés, notamment sur
 les parts de ces derniers au revenu et à la fortune de la société;
 
-d.66 les placements collectifs qui possèdent des immeubles en propriété directe,
+d.68 les placements collectifs qui possèdent des immeubles en propriété directe,
 sur les éléments déterminants pour l’imposition de ces immeubles.
 Art. 46
 
@@ -1907,12 +1915,11 @@ que dans la procédure de taxation.
 
 peut réévaluer tous les éléments de l’impôt et, après avoir entendu le contribuable,
 modifier la taxation même au désavantage de ce dernier.
-
-66
+68
 
 28
 
-Nouvelle teneur selon le ch. II 7 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 Harmonisation des impôts directs
@@ -2043,7 +2050,7 @@ Harmonisation des impôts directs
 642.14
 
 Titre 6
-Dispositions pénales67
+Dispositions pénales69
 Chapitre 1
 Violation des obligations de procédure et soustraction d’impôt
 Art. 55
@@ -2085,10 +2092,10 @@ soustraire à l’inventaire,
 
 celui qui aura incité à un tel acte, y aura prêté son assistance ou l’aura favorisé,
 
-67
+69
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 
 31
@@ -2115,7 +2122,7 @@ ou des représentants de la personne morale en vertu de l’art. 56, al. 3, est 
 
 prêté son assistance ou participé, dans l’exercice de son activité, à la soustraction
 commise par un tiers.
-3 ... 68
+3 ... 70
 4 Le contribuable marié qui vit en ménage commun avec son conjoint ne répondra
 
 que de la soustraction des éléments imposables qui lui sont propres. Chacun des
@@ -2146,7 +2153,7 @@ l’infraction introduit à l’encontre du contribuable ou de l’une des perso
 l’art. 56, al. 3. L’interruption est opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai commence à courir à chaque interruption; la prescription
 ne peut toutefois être prolongée de plus de la moitié de sa durée initiale.
 
-68
+70
 
 32
 
@@ -2173,7 +2180,7 @@ celui qui, tenu de percevoir l’impôt à la source, aura détourné à son pro
 d’un tiers les montants perçus,
 sera puni de l’emprisonnement ou d’une amende de 30 000 francs au plus.
 2 La répression de la soustraction d’impôt est réservée.
-3 Les dispositions générales du code pénal69 sont applicables, sous réserve des pres-
+3 Les dispositions générales du code pénal71 sont applicables, sous réserve des pres-
 
 criptions légales contraires.
 Art. 60
@@ -2195,7 +2202,7 @@ Procédure et exécution
 Sauf disposition contraire du droit fédéral, la procédure pénale et l’exécution de la
 peine sont régies par la législation cantonale. Les décisions de la dernière instance
 cantonale peuvent faire l’objet d’un recours en matière pénale devant le Tribunal
-fédéral.70
+fédéral.72
 
 Titre 7
 
@@ -2214,8 +2221,8 @@ Période fiscale
 
 fiscale.
 2 La période fiscale correspond à l’année civile.
-69
-70
+71
+72
 
 RS 311.0
 Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la loi du 17 juin 2005 sur le
@@ -2232,7 +2239,7 @@ période fiscale, l’impôt est prélevé sur les revenus obtenus durant cette 
 les revenus à caractère périodique, le taux de l’impôt se détermine compte tenu d’un
 revenu calculé sur douze mois. Les revenus à caractère non périodique sont soumis à
 un impôt annuel entier, mais ne sont en revanche pas convertis en un revenu annuel
-pour le calcul du taux. Les art. 11, al. 3, et 68, al. 1 et 2, sont réservés.71
+pour le calcul du taux. Les art. 11, al. 3, et 68, al. 1 et 2, sont réservés.73
 
 Art. 64
 
@@ -2269,11 +2276,11 @@ commercial clos pendant la période fiscale.
 n’est imposable qu’à partir de la date de la dévolution. L’al. 4 s’applique par analogie.
 4 Si les conditions d’assujettissement ne sont réalisées que durant une partie de la
 période fiscale, seul le montant d’impôt correspondant à cette durée est prélevé.
-L’art. 68, al. 2, est réservé.72
+L’art. 68, al. 2, est réservé.74
 
-71
+73
 
-72
+74
 
 34
 
@@ -2286,7 +2293,7 @@ intercantonaux (RO 2001 1050; FF 2000 3587).
 
 Harmonisation des impôts directs
 
-Art. 6773
+Art. 6775
 
 642.14
 
@@ -2299,7 +2306,7 @@ imposable de ces années, les pertes des sept exercices précédant la période 
 2 L’al. 1 est aussi applicable en cas de changement de domicile au regard du droit
 
 fiscal ou de transfert du lieu d’exploitation d’une entreprise à l’intérieur de la Suisse.
-Art. 6874
+Art. 6876
 
 Modification de l’assujettissement
 
@@ -2318,7 +2325,7 @@ proportionnellement à la durée du rattachement. Au surplus, le revenu et la fo
 sont répartis entre les cantons concernés conformément aux règles du droit fédéral
 relatives à l’interdiction de la double imposition intercantonale, applicables par
 analogie.
-Art. 6975
+Art. 6977
 
 Modification apportée à l’imposition dans le temps
 pour les personnes physiques
@@ -2336,11 +2343,11 @@ annuel entier pour l’année fiscale où ils ont été acquis; l’art. 11, al.
 capital, les revenus non périodiques de fortune, les gains de loterie et les revenus
 extraordinaires provenant d’une activité lucrative indépendante.
 
-73
-
-74
-
 75
+
+76
+
+77
 
 Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la
 simplification des procédures de taxation des impôts directs dans les rapports
@@ -2444,7 +2451,7 @@ titres deuxième à sixième dans les huit ans qui suivent l’entrée en vigueu
 tions du droit fiscal cantonal s’en écartent.
 3 Le gouvernement cantonal édicte les dispositions provisoires nécessaires.
 
-Art. 72a76
+Art. 72a78
 
 Adaptation des législations cantonales à la modification
 du 10 octobre 1997
@@ -2455,7 +2462,7 @@ du 10 octobre 1997
 et 3 à 5.
 2 A l’expiration de ce délai, l’art. 72, al. 2, est applicable.
 
-Art. 72b77
+Art. 72b79
 
 Adaptation de la législation cantonale aux modifications
 
@@ -2465,8 +2472,8 @@ let. d, 8, al. 2, 9, al. 2, let. a et b, 10, al. 1, let. e, 35, al. 1, let. f, p
 vigueur de ces modifications.
 2 Dès l’entrée en vigueur de ces modifications, l’art. 72, al. 2, est applicable.
 
-76
-77
+78
+79
 
 Introduit par le ch. I 2 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
 sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
@@ -2477,7 +2484,7 @@ en vigueur depuis le 1er janv. 2001 (RO 1999 2374 2385; FF 1999 3).
 
 642.14
 
-Art. 72c78
+Art. 72c80
 
 Impôts
 
@@ -2486,7 +2493,7 @@ Déduction pour frais de garde des enfants
 Jusqu’à l’entrée en vigueur de la réforme de l’imposition du couple et de la famille,
 les cantons peuvent prévoir une déduction du revenu imposable pour les frais de
 garde des enfants de parents exerçant une activité lucrative.
-Art. 72d79
+Art. 72d81
 
 Déduction pour l’épargne-logement
 
@@ -2495,13 +2502,13 @@ cantons peuvent maintenir les dispositions applicables lors de l’année fiscal
 autorisant la déduction du revenu imposable de montants destinés au financement de
 la première acquisition d’un logement et exemptant le capital épargné à cette fin et
 son rendement de l’impôt sur le revenu et la fortune.
-Art. 72e80
+Art. 72e82
 
 Adaptation de la législation cantonale aux modifications de la loi
 
 1 Les cantons adaptent leur législation dans les trois ans qui suivent l’entrée en
 
-vigueur de la modification du 3 octobre 200381 aux dispositions modifiées des titres
+vigueur de la modification du 3 octobre 200383 aux dispositions modifiées des titres
 2 et 3.
 2 Après l’expiration de ce délai, l’art. 72, al. 2, est applicable.
 
@@ -2512,7 +2519,7 @@ Recours
 1 Les décisions cantonales de dernière instance portant sur une matière réglée dans
 
 les titres 2 à 5 et 6, chap. 1, peuvent faire l’objet d’un recours en matière de droit
-public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral82.83
+public devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal fédéral84.85
 2 Le contribuable, l’administration fiscale cantonale et l’Administration fédérale des
 
 contributions ont le droit de recourir.
@@ -2520,14 +2527,14 @@ contributions ont le droit de recourir.
 
 renvoie l’affaire pour nouvelle décision à l’autorité inférieure.
 
-78
-
-79
-
 80
+
 81
+
 82
 83
+84
+85
 
 38
 
@@ -2558,12 +2565,12 @@ Application de la loi
 
 Le Conseil fédéral édicte les dispositions nécessaires à l’application de la présente
 loi. Il règle notamment les problèmes qui se posent dans les rapports intercantonaux,
-en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.84
+en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.86
 Art. 75
 
 Modification de la loi sur l’AVS
 
-La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants85
+La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants87
 est modifiée comme il suit:
 Art. 50 al. 1bis
 ...
@@ -2576,7 +2583,7 @@ Art. 76
 
 Prestations de l’assurance militaire
 
-L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire86 ne
+L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire88 ne
 s’applique pas aux rentes et aux prestations en capital qui ont commencé à courir ou
 sont devenues exigibles après l’entrée en vigueur de la présente loi.
 Art. 77
@@ -2594,10 +2601,10 @@ droit est réservée.
 années civiles n–1 et n, l’impôt correspondant à l’exercice écoulé en n–1 est calculé
 selon l’ancien droit et déduit de l’impôt calculé selon le nouveau droit, correspondant à la même période; la différence éventuelle n’est pas restituée.
 
-84
-
-85
 86
+
+87
+88
 
 Phrase introduite par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la
 simplification des procédures de taxation des impôts directs dans les rapports
@@ -2618,40 +2625,40 @@ Impôts
 Séquestre
 
 Les cantons peuvent disposer que les décisions de sûretés des autorités fiscales cantonales compétentes sont assimilées à des ordonnances de séquestre au sens de
-l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite87. Le séquestre est opéré par l’office des poursuite compétent. L’action en
+l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite89. Le séquestre est opéré par l’office des poursuite compétent. L’action en
 contestation du cas de séquestre prévue à l’art. 279 de la loi fédérale sur la poursuite
 pour dettes et la faillite est irrecevable.
-Art. 78a88
+Art. 78a90
 
 Assurances de capitaux acquittée au moyen d’une prime unique
 
 L’art. 7, al. 1ter, s’applique aux assurances de capitaux acquittées au moyen d’une
 prime unique et conclues après le 31 décembre 1998.
-Art. 78b89
+Art. 78b91
 
 Modification apportée à l’imposition dans le temps
 des personnes physiques
 
 L’art. 69, al. 2, 3, 4, let. a, et al. 5 à 7, est applicable dans le canton de domicile antérieur aux personnes physiques qui transfèrent leur domicile au regard du droit fiscal
 à l’intérieur de la Suisse au cours de la première période fiscale (n) suivant la modification mentionnée à l’art. 16.
-Art. 78c90
+Art. 78c92
 
 Dispositions transitoires de la modification du 8 octobre 2004
 
-1 Les amendes au sens de l’art. 57, al. 391, ne sont plus exécutoires et les autorités
+1 Les amendes au sens de l’art. 57, al. 393, ne sont plus exécutoires et les autorités
 
 fiscales ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
 2 Les personnes concernées peuvent exiger que les inscriptions relatives à ces amen-
 
 des soient radiées du registre des poursuites.
 
-87
-88
 89
-
 90
-
 91
+
+92
+
+93
 
 40
 
@@ -2678,9 +2685,9 @@ Art. 79
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199392
+Date de l’entrée en vigueur: 1er janvier 199394
 
-92
+94
 
 ACF du 3 juin 1991 (RO 1991 1286)
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Legge federale del 14 dicembre 1990 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID)"
 short: "LAID"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20070101-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei Cantoni e dei Comuni
 642.14
 
 (LAID)
-del 14 dicembre 1990 (Stato 19 dicembre 2006)
+del 14 dicembre 1990 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 127 cpv. 3 e 129 cpv. 1 e 2 della Costituzione federale1,2
@@ -1572,9 +1572,14 @@ delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
 
 Armonizzazione delle imposte dirette
 
-Art. 39a63
-
 642.14
+
+4 Per adempiere i loro compiti legali, le autorità di cui ai capoversi 2 e 3 sono
+
+autorizzate a utilizzare sistematicamente il numero d’assicurato dell’assicurazione
+vecchiaia e superstiti conformemente alle disposizioni della legge federale del
+20 dicembre 194663 sull’assicurazione per la vecchiaia e per i superstiti.64
+Art. 39a65
 
 Trattamento dei dati
 
@@ -1628,15 +1633,14 @@ Diritti procedurali del contribuente
 
 nare gli altri atti dopo l’accertamento dei fatti, sempreché un interesse pubblico o
 privato non vi si opponga.
-2 Le prove offerte dal contribuente devono essere ammesse, nella misura in cui siano
-
-idonee ad accertare fatti rilevanti per la tassazione.
-3 Le decisioni di tassazione vengono comunicate per scritto al contribuente e devono
-
-indicare i rimedi giuridici. Le altre decisioni e sentenze devono inoltre essere motivate.
 
 63
+64
+65
 
+RS 831.10
+Introdotto dal n. 6 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 Introdotto dal n. VI 4 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891 1913; FF 1999 7979).
@@ -1647,6 +1651,12 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 
 Imposte
 
+2 Le prove offerte dal contribuente devono essere ammesse, nella misura in cui siano
+
+idonee ad accertare fatti rilevanti per la tassazione.
+3 Le decisioni di tassazione vengono comunicate per scritto al contribuente e devono
+
+indicare i rimedi giuridici. Le altre decisioni e sentenze devono inoltre essere motivate.
 Art. 42
 
 Obblighi procedurali del contribuente
@@ -1665,7 +1675,7 @@ e perdite del periodo fiscale), oppure, in mancanza di una contabilità conforme
 all’uso commerciale, le distinte degli attivi e dei passivi, delle entrate e uscite, come
 anche degli apporti e dei prelevamenti privati. Le modalità secondo cui devono
 essere tenuti, conservati e prodotti tali documenti sono disciplinate dalle disposizioni
-del Codice delle obbligazioni64 (art. 957 e 963 cpv. 2).65
+del Codice delle obbligazioni66 (art. 957 e 963 cpv. 2).67
 Art. 43
 
 Obbligo dei terzi di rilasciare attestazioni
@@ -1687,16 +1697,23 @@ Art. 45
 Obbligo di comunicare dei terzi
 
 Devono presentare un’attestazione all’autorità di tassazione, per ogni periodo fiscale:
+a.
 
-64
-65
+66
+67
 
 26
 
-a.
-
 le persone giuridiche, sulle prestazioni pagate ai membri dell’amministrazione o di altri organi; le fondazioni, inoltre, sulle prestazioni fornite ai loro
 beneficiari;
+
+RS 220
+Per. introdotto dal n. II 2 delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
+(RU 2002 949 952; FF 1999 4457).
+
+Armonizzazione delle imposte dirette
+
+642.14
 
 b.
 
@@ -1707,15 +1724,7 @@ c.
 le società semplici e le società di persone, su tutti i rapporti importanti per la
 tassazione dei loro soci, segnatamente sulla loro quota al reddito e al patrimonio della società;
 
-RS 220
-Per. introdotto dal n. II 2 delIa LF del 22 dic. 1999, in vigore dal 1° giu. 2002
-(RU 2002 949 952; FF 1999 4457).
-
-Armonizzazione delle imposte dirette
-
-642.14
-
-d.66 gli investimenti collettivi di capitale con possesso fondiario diretto, sui rapporti determinanti per la tassazione del possesso fondiario diretto e dei suoi
+d.68 gli investimenti collettivi di capitale con possesso fondiario diretto, sui rapporti determinanti per la tassazione del possesso fondiario diretto e dei suoi
 redditi.
 Art. 46
 
@@ -1758,16 +1767,8 @@ spettano nella procedura di reclamo.
 4 L’autorità di tassazione prende la sua decisione fondandosi sui risultati dell’inchie-
 
 sta. Può determinare nuovamente tutti gli elementi imponibili e, sentito il contribuente, modificare la tassazione anche a svantaggio del medesimo.
-Art. 49
 
-Procedura di riscossione dell’imposta alla fonte
-
-1 Il contribuente e il debitore della prestazione imponibile devono fornire a richiesta
-
-informazioni sugli elementi determinanti ai fini della riscossione dell’imposta alla
-fonte.
-
-66
+68
 
 Nuovo testo giusta il n. II 7 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in
 vigore dal 1° gen. 2007 (RS 951.31).
@@ -1775,9 +1776,16 @@ vigore dal 1° gen. 2007 (RS 951.31).
 27
 
 642.14
+Art. 49
 
 Imposte
 
+Procedura di riscossione dell’imposta alla fonte
+
+1 Il contribuente e il debitore della prestazione imponibile devono fornire a richiesta
+
+informazioni sugli elementi determinanti ai fini della riscossione dell’imposta alla
+fonte.
 2 In caso di contestazione sulla ritenuta d’imposta, l’autorità di tassazione prende
 una decisione in merito all’esistenza e all’estensione dell’assoggettamento.
 L’interessato può reclamare contro questa decisione.
@@ -1826,18 +1834,19 @@ se un crimine o un delitto ha influito sulla decisione o sulla sentenza.
 2 La revisione è esclusa se l’istante, ove avesse usato la diligenza che da lui può
 
 essere ragionevolmente pretesa, avrebbe potuto far valere già nel corso della procedura ordinaria il motivo di revisione invocato.
-3 La domanda di revisione deve essere presentata entro 90 giorni dalla scoperta del
-
-motivo di revisione, ma al più tardi entro dieci anni dalla notificazione della decisione o della sentenza.
-4 La revisione compete all’autorità che ha emanato la decisione o sentenza.
 
 28
 
 Armonizzazione delle imposte dirette
 
-Art. 52
-
 642.14
+
+3 La domanda di revisione deve essere presentata entro 90 giorni dalla scoperta del
+
+motivo di revisione, ma al più tardi entro dieci anni dalla notificazione della decisione o della sentenza.
+4 La revisione compete all’autorità che ha emanato la decisione o sentenza.
+
+Art. 52
 
 Errori di calcolo e di scrittura
 
@@ -1870,7 +1879,13 @@ figli minorenni che erano sottoposti alla sua autorità parentale, esistente il 
 decesso.
 3 I fatti rilevanti per la tassazione sono accertati e annotati nell’inventario.
 
-Titolo sesto: Disposizioni penali
+29
+
+642.14
+
+Imposte
+
+Titolo sesto: Disposizioni penali69
 Capitolo 1: Violazione di obblighi procedurali e sottrazione d’imposta
 Art. 55
 
@@ -1879,13 +1894,7 @@ Violazione di obblighi procedurali
 Chiunque, nonostante diffida, viola intenzionalmente o per negligenza un obbligo
 che gli incombe giusta la presente legge oppure una disposizione presa in applicazione di quest’ultima, è punito con la multa sino a 1000 franchi e, nei casi gravi o di
 recidiva, sino a 10 000 franchi.
-
-29
-
-642.14
 Art. 56
-
-Imposte
 
 Sottrazione d’imposta
 
@@ -1920,29 +1929,28 @@ Casi particolari
 
 1 Se la violazione degli obblighi procedurali, la sottrazione o il tentativo di sottra-
 
-zione d’imposta sono stati commessi a favore di una persona giuridica, è punita quest’ultima. Sono salve le pene inflitte agli organi e ai rappresentanti della persona giuridica in virtù dell’articolo 56 capoverso 3.
-2 L’articolo 56 capoverso 3 si applica alla persona giuridica se nell’esercizio della
-
-sua attività ha istigato, prestato aiuto o partecipato alla sottrazione commessa da un
-terzo.
-3 ... 67
-4 Il contribuente che vive in comunione domestica con il proprio coniuge è multato
-
-soltanto per la sottrazione dei suoi elementi imponibili. Ciascun coniuge può addurre
-la prova che la sottrazione dei suoi elementi imponibili è stata commessa dall’altro
-
-67
+zione d’imposta sono stati commessi a favore di una persona giuridica, è punita que69
 
 30
 
-Abrogato dal n. I 2 della LF dell’8 ott. 2004 che sopprime la responsabilità degli eredi per
-le multe fiscali, con effetto dal 1° mar. 2005 (RU 2005 1051 1052; FF 2004 1239 1253).
-Vedi anche l’art. 78c qui appresso.
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 
 Armonizzazione delle imposte dirette
 
 642.14
 
+st’ultima. Sono salve le pene inflitte agli organi e ai rappresentanti della persona giuridica in virtù dell’articolo 56 capoverso 3.
+2 L’articolo 56 capoverso 3 si applica alla persona giuridica se nell’esercizio della
+
+sua attività ha istigato, prestato aiuto o partecipato alla sottrazione commessa da un
+terzo.
+3 ... 70
+4 Il contribuente che vive in comunione domestica con il proprio coniuge è multato
+
+soltanto per la sottrazione dei suoi elementi imponibili. Ciascun coniuge può addurre
+la prova che la sottrazione dei suoi elementi imponibili è stata commessa dall’altro
 coniuge a sua insaputa o ch’egli non era in grado di impedirla. Se questa prova riesce, l’altro coniuge è multato come se avesse sottratto propri elementi imponibili.
 Art. 58
 
@@ -1976,10 +1984,22 @@ documenti falsi, alterati o contenutisticamente inesatti;
 chiunque, tenuto a trattenere l’imposta alla fonte, impiega a profitto proprio o di un
 terzo le ritenute d’imposta,
 è punito con la detenzione o con la multa sino a 30 000 franchi.
-2 È salva la pena per sottrazione d’imposta.
-3 Le disposizioni generali del Codice penale svizzero68 sono applicabili, per quanto
-la presente legge non prescriva altrimenti.
+70
 
+Abrogato dal n. I 2 della LF dell’8 ott. 2004 che sopprime la responsabilità degli eredi per
+le multe fiscali, con effetto dal 1° mar. 2005 (RU 2005 1051 1052; FF 2004 1239 1253).
+Vedi anche l’art. 78c qui appresso.
+
+31
+
+642.14
+
+Imposte
+
+2 È salva la pena per sottrazione d’imposta.
+3 Le disposizioni generali del Codice penale svizzero71 sono applicabili, per quanto
+
+la presente legge non prescriva altrimenti.
 Art. 60
 
 Prescrizione dell’azione penale
@@ -1990,17 +2010,6 @@ tuosa.
 2 La prescrizione è interrotta da ogni atto del procedimento penale nei confronti
 
 dell’autore, dell’istigatore o del complice. L’interruzione è opponibile a ciascuna di
-
-68
-
-RS 311.0
-
-31
-
-642.14
-
-Imposte
-
 queste persone. Un nuovo termine decorre a contare da ogni interruzione, ma la prescrizione non può protrarsi complessivamente per più di cinque anni.
 Art. 61
 
@@ -2008,7 +2017,7 @@ Procedura e esecuzione
 
 La procedura penale e l’esecuzione della pena sono determinate dal diritto cantonale, sempreché il diritto federale non vi si opponga. Le decisioni in ultima istanza
 cantonale possono essere impugnate mediante ricorso in materia penale al Tribunale
-federale.69
+federale.72
 
 Titolo settimo: Tassazione annua per le persone fisiche
 Art. 62
@@ -2027,8 +2036,26 @@ Periodo fiscale
 periodo fiscale, l’imposta è riscossa sui proventi conseguiti durante questa parte; per
 i proventi periodici, l’aliquota d’imposta si determina in funzione del reddito calcolato su dodici mesi; i proventi non periodici sono assoggettati a un’imposta annua
 intera, ma non sono convertiti in un reddito annuo per la fissazione dell’aliquota.
-Sono fatti salvi gli articoli 11 capoverso 3 e 68 capoversi 1 e 2.70
+Sono fatti salvi gli articoli 11 capoverso 3 e 68 capoversi 1 e 2.73
+
+71
+72
+73
+
+32
+
+RS 311.0
+Nuovo testo del per. giusta n. 13 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
+semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
+intercantonali (RU 2001 1050; FF 2000 3390).
+
+Armonizzazione delle imposte dirette
+
 Art. 64
+
+642.14
 
 Determinazione del reddito
 
@@ -2043,23 +2070,7 @@ dell’esercizio commerciale chiuso durante il periodo fiscale.
 3 I contribuenti che esercitano un’attività lucrativa indipendente devono procedere
 
 alla chiusura dei conti ogni periodo fiscale.
-
-69
-70
-
-32
-
-Nuovo testo del per. giusta n. 13 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
-Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
-semplificazione delle procedure di imposizione delle imposte dirette nei rapporti
-intercantonali (RU 2001 1050; FF 2000 3390).
-
-Armonizzazione delle imposte dirette
-
 Art. 65
-
-642.14
 
 Utili da sostanza immobiliare
 
@@ -2084,8 +2095,8 @@ applicato per analogia.
 4 Se le condizioni di assoggettamento sono realizzate soltanto durante una parte del
 
 periodo fiscale, è prelevato soltanto l’importo corrispondente a questa parte. È fatto
-salvo l’articolo 68 capoverso 2.71
-Art. 6772
+salvo l’articolo 68 capoverso 2.74
+Art. 6775
 
 Deduzione delle perdite
 
@@ -2096,7 +2107,24 @@ imponibile di tali anni.
 2 Il capoverso 1 si applica anche in caso di trasferimento del domicilio fiscale o del
 
 luogo di esercizio all’interno della Svizzera.
-Art. 6873
+
+74
+
+75
+
+Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
+delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
+(RU 2001 1050; FF 2000 3390).
+Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
+semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001 1050; FF 2000 3390).
+
+33
+
+642.14
+
+Imposte
+
+Art. 6876
 
 Modifica dell’assoggettamento
 
@@ -2109,32 +2137,12 @@ Cantone di domicilio del contribuente al momento della loro scadenza. Per il rim
 2 L’assoggettamento in un Cantone diverso da quello del domicilio fiscale in virtù
 
 dell’appartenenza economica vale per l’intero periodo fiscale anche se è cominciato,
-71
-
-72
-
-73
-
-Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
-delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
-(RU 2001 1050; FF 2000 3390).
-Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
-semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001 1050; FF 2000 3390).
-Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
-semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001 1050; FF 2000 3390).
-
-33
-
-642.14
-
-Imposte
-
 è stato modificato o è stato soppresso nel corso dell’anno. In tal caso, il valore degli
 elementi della sostanza è ridotto proporzionatamente alla durata dell’appartenenza.
 Per il rimanente, il reddito e la sostanza sono ripartiti fra i Cantoni interessati sulla
 base delle regole del diritto federale concernenti il divieto di doppia imposizione
 intercantonale, applicabili per analogia.
-Art. 6974
+Art. 6977
 
 Cambiamento delle basi temporali per le persone fisiche
 
@@ -2154,6 +2162,13 @@ un’attività lucrativa indipendente.
 
 delle basi temporali sono pure deducibili. Il Cantone decide se la deduzione è
 ammessa:
+
+76
+
+77
+
+34
+
 a.
 
 dal reddito imponibile su cui si basa il periodo fiscale precedente il cambiamento delle basi temporali, sempre che il 1° gennaio dell’anno n sia dato un
@@ -2165,16 +2180,21 @@ in caso di modifica del periodo fiscale biennale, dal reddito imponibile su
 cui si basano i periodi fiscali n e n+1, fintanto che sussiste un obbligo fiscale
 nel Cantone; oppure
 
+Nuovo testo del per. giusta il n. I 2 della LF del 15 dic. 2000 sul coordinamento e la
+semplificazione delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001 1050; FF 2000 3390).
+Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999
+(RU 1999 1310; FF 1998 3901 3923).
+
+Armonizzazione delle imposte dirette
+
 c.
+
+642.14
 
 in caso di modifica del periodo fiscale annuo, dal reddito imponibile su cui
 si basa il periodo fiscale n, fintanto che sussiste un obbligo fiscale nel Cantone.
 
 5 Per spese straordinarie s’intendono:
-
-74
-
-34
 
 a.
 
@@ -2188,13 +2208,6 @@ riscatto di anni di contribuzione;
 c.
 
 le spese per malattia, infortunio, invalidità, perfezionamento e riqualificazione professionale, sempre che superino le spese già considerate.
-
-Nuovo testo giusta la LF del 9 ott. 1998, in vigore dal 1° gen. 1999
-(RU 1999 1310; FF 1998 3901 3923).
-
-Armonizzazione delle imposte dirette
-
-642.14
 
 6 Le autorità fiscali cantonali determinano il capitale proprio di indipendenti impie-
 
@@ -2237,9 +2250,15 @@ dei titoli secondo a sesto entro il termine di otto anni dall’entrata in vigor
 2 Scaduto questo termine, il diritto federale è direttamente applicabile se il diritto
 
 fiscale cantonale vi si oppone.
+35
+
+642.14
+
+Imposte
+
 3 Il governo cantonale emana le necessarie disposizioni provvisorie.
 
-Art. 72a75
+Art. 72a78
 
 Adeguamento delle legislazioni cantonali alla modifica
 
@@ -2247,22 +2266,10 @@ Adeguamento delle legislazioni cantonali alla modifica
 
 sente legge del 10 ottobre 1997 (art. 7 cpv. 1bis, 24 cpv. 3bis e 28 cpv. 1 e 3–5) entro
 il termine di cinque anni a contare dalla sua entrata in vigore.
-
-75
-
-Introdotto dal n. I 2 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
-imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
-
-35
-
-642.14
-
-Imposte
-
 2 Scaduto questo termine, dette disposizioni si applicano conformemente all’articolo
 
 72 capoverso 2.
-Art. 72b76
+Art. 72b79
 
 Adeguamento delle legislazioni cantonali
 
@@ -2271,13 +2278,13 @@ Adeguamento delle legislazioni cantonali
 capoverso 2, 9 capoverso 2 lettere a e b, 10 capoverso 1 lettera e, nonché 35 capoverso 1 lettera f, i Cantoni adeguano le loro legislazioni.
 2 Dopo l’entrata in vigore delle modifiche si applica l’articolo 72 capoverso 2.
 
-Art. 72c77
+Art. 72c80
 
 Mantenimento della deduzione delle spese di cura dei figli
 
 Fino all’entrata in vigore della riforma dell’imposizione della coppia e della famiglia, i Cantoni possono prevedere la deduzione dai redditi imponibili delle spese di
 cura dei figli per i genitori che esercitano un’attività lucrativa.
-Art. 72d78
+Art. 72d81
 
 Mantenimento della deduzione per il risparmio mirato per l’alloggio
 
@@ -2285,7 +2292,7 @@ Durante i quattro anni che seguono la scadenza prevista nell’articolo 72 capov
 i Cantoni possono mantenere le disposizioni applicabili nel periodo fiscale 2000
 relative alla deduzione dal reddito imponibile degli importi destinati al finanziamento del primo acquisto di una proprietà abitativa e all’esonero dall’imposta sul
 reddito e sulla sostanza del capitale in tal modo risparmiato e dell’utile che ne deriva.
-Art. 72e79
+Art. 72e82
 
 Adeguamento della legislazione cantonale
 
@@ -2293,7 +2300,34 @@ Adeguamento della legislazione cantonale
 
 Cantoni adeguano la loro legislazione alle disposizioni modificate dei titoli
 secondo e terzo entro tre anni dall’entrata in vigore della modifica del 3 ottobre
-200380 della presente legge.
+200383 della presente legge.
+
+78
+79
+80
+
+81
+
+82
+
+36
+
+Introdotto dal n. I 2 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione delle
+imprese, in vigore dal 1° gen. 1998 (RU 1998 669 677; FF 1997 II 963).
+Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
+in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
+delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
+(RU 2001 1050; FF 2000 3390).
+Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
+delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
+(RU 2001 1050; FF 2000 3390).
+Introdotto dal n. 8 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
+(RS 221.301).
+
+Armonizzazione delle imposte dirette
+
+642.14
 
 2 Scaduto tale termine, si applica la regolamentazione di cui all’articolo 72 capo-
 
@@ -2305,34 +2339,8 @@ Ricorsi
 1 Le decisioni cantonali d’ultima istanza su cause di diritto pubblico concernenti
 
 una materia disciplinata nei titoli da secondo a quinto e sesto, capitolo 1, possono
-76
-77
-
-78
-
-79
-80
-
-36
-
-Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
-delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
-(RU 2001 1050; FF 2000 3390).
-Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
-delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
-(RU 2001 1050; FF 2000 3390).
-Introdotto dal n. 8 dell’all. alla L del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RS 221.301).
-RU 2004 2617 all. n. 8
-
-Armonizzazione delle imposte dirette
-
-642.14
-
 essere impugnate con ricorso al Tribunale federale secondo la legge del 17 giugno
-200581 sul Tribunale federale.82
+200584 sul Tribunale federale.85
 2 Legittimati a ricorrere sono il contribuente, l’autorità competente secondo il diritto
 
 cantonale e l’Amministrazione federale delle contribuzioni.
@@ -2347,22 +2355,44 @@ Art. 74
 Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive. Disciplina, in particolare, i
-problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.83
+problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.86
 Art. 75
 
 Modificazione della legge sull’AVS
 
-La legge federale del 20 dicembre 194684 sull’assicurazione per la vecchiaia e per i
+La legge federale del 20 dicembre 194687 sull’assicurazione per la vecchiaia e per i
 superstiti è modificata come segue:
 Art. 50 cpv. 1bis
 ...
+
+83
+84
+85
+86
+
+87
+
+RU 2004 2617 all. n. 8
+RS 173.110
+Nuovo testo giusta il n. 58 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
+delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
+(RU 2001 1050; FF 2000 3390).
+RS 831.10. La modifica qui appresso é inserita nella L menzionata.
+
+37
+
+642.14
+
+Imposte
 
 Capitolo 3: Disposizioni transitorie
 Art. 76
 
 Prestazioni dell’assicurazione militare
 
-L’articolo 47 capoverso 2 della legge federale del 20 settembre 194985 sull’assicurazione militare non si applica alle rendite e alle prestazioni di capitale che decorrono
+L’articolo 47 capoverso 2 della legge federale del 20 settembre 194988 sull’assicurazione militare non si applica alle rendite e alle prestazioni di capitale che decorrono
 o diventano esigibili dopo l’entrata in vigore della presente legge.
 Art. 77
 
@@ -2371,30 +2401,6 @@ Imposta sull’utile netto
 1 L’imposta sull’utile netto delle persone giuridiche per il primo periodo fiscale dopo
 
 il cambiamento delle basi temporali viene riscossa provvisoriamente sulla base del
-81
-82
-83
-
-84
-85
-
-RS 173.110
-Nuovo testo giusta il n. 58 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
-delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
-(RU 2001 1050; FF 2000 3390).
-RS 831.10. La mod. qui appresso è inserita nella LF menzionata.
-[RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,
-1990 1882 app. n. 9, 1991 362 n. II 414; RU 1972 1069 art. 15 n. 1,
-1982 1676 all. n. 5, 1982 2184 art. 116. RU 1993 3043 all. n. 1]
-
-37
-
-642.14
-
-Imposte
-
 vecchio e del nuovo diritto. È dovuta l’imposta calcolata secondo il nuovo diritto se
 è più elevata di quella calcolata secondo quello vecchio; altrimenti è dovuta l’imposta calcolata secondo il vecchio diritto. Rimane salva l’imposizione dei redditi
 straordinari secondo il vecchio diritto.
@@ -2409,68 +2415,72 @@ Sequestro
 
 I Cantoni possono assimilare le richieste di garanzia delle autorità fiscali cantonali
 competenti ai decreti di sequestro giusta l’articolo 274 della legge federale dell’11
-aprile 188986 sull’esecuzione e il fallimento. Il sequestro è operato dal competente
+aprile 188989 sull’esecuzione e il fallimento. Il sequestro è operato dal competente
 ufficio di esecuzione. Non è ammessa l’azione di revocazione del sequestro prevista
 dall’articolo 279 della legge federale dell’11 aprile 1889 sull’esecuzione e il fallimento.
-Art. 78a87
+Art. 78a90
 
 Assicurazioni di capitali con premio unico
 
 L’articolo 7 capoverso 1ter si applica alle assicurazioni di capitali con premio unico
 concluse dopo il 31 dicembre 1998.
-Art. 78b88
+Art. 78b91
 
 Cambiamento delle basi temporali per le persone fisiche
 
 L’articolo 69 capoversi 2, 3 e 4 lettera a e capoversi 5–7 è applicabile nel Cantone di
 partenza alle persone fisiche che trasferiscono il proprio domicilio fiscale all’interno
-della Svizzera nel corso del primo periodo fiscale (n) che segue il cambiamento di
-cui all’articolo 16.
-Art. 78c89
-
-Disposizioni transitorie relative alla modifica dell’8 ottobre 2004
-
-1 Le multe ai sensi dell’articolo 57 capoverso 390 non sono più esecutive e le autorità
-
-fiscali non possono più riscuoterle in via di compensazione.
-2 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal
-
-registro delle esecuzioni.
-
-86
-87
 88
 
 89
-
 90
+91
 
 38
 
+[RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,
+1990 1882 app. n. 9, 1991 362 n. II 414; RU 1972 1069 art. 15 n. 1,
+1982 1676 all. n. 5, 1982 2184 art. 116. RU 1993 3043 all. n. 1]
 RS 281.1
 Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
 in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
 Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
 delle procedure di imposizione delle imposte dirette nei rapporti intercantonali
 (RU 2001 1050; FF 2000 3390).
-Introdotto dal n. I 2 della LF dell’8 ott. 2004 che sopprime la responsabilità degli eredi
-per le multe fiscali, in vigore dal 1° mar. 2005 (RU 2005 1051 1052;
-FF 2004 1239 1253).
-RU 1991 1256
 
 Armonizzazione delle imposte dirette
 
 642.14
+
+della Svizzera nel corso del primo periodo fiscale (n) che segue il cambiamento di
+cui all’articolo 16.
+Art. 78c92
+
+Disposizioni transitorie relative alla modifica dell’8 ottobre 2004
+
+1 Le multe ai sensi dell’articolo 57 capoverso 393 non sono più esecutive e le autorità
+
+fiscali non possono più riscuoterle in via di compensazione.
+2 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal
+
+registro delle esecuzioni.
 
 Capitolo 4: Referendum ed entrata in vigore
 Art. 79
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199391
+Data dell’entrata in vigore: 1° gennaio 199394
 
-91
+92
 
+93
+94
+
+Introdotto dal n. I 2 della LF dell’8 ott. 2004 che sopprime la responsabilità degli eredi
+per le multe fiscali, in vigore dal 1° mar. 2005 (RU 2005 1051 1052;
+FF 2004 1239 1253).
+RU 1991 1256
 DCF del 3 giu. 1991 (RU 1991 1284).
 
 39
