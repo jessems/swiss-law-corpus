@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "J 6 20.04"
 title: "Règlement sur la surveillance des mineurs"
 lang: "fr"
-version: "1993-09-01"
-source: "https://www.lexfind.ch/tolv/175668/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/175674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31444"
 format: "pdf"
 ---
 
 Règlement sur la surveillance des mineurs
+(RSM)
 
 J 6 20.04
 
@@ -32,8 +33,8 @@ c) de faire partie de sociétés dont l’activité deviendrait nuisible à leur
 d) de demeurer non accompagné d’une personne majeure ayant autorité sur eux dans les cafés-restaurants après 24 h ainsi que dans les salles de spectacles et divertissements
 sous réserve des dérogations prévues par la loi sur les spectacles et divertissements;(8)
 e) d’utiliser des appareils de jeux payants ou à prépaiement installés dans les lieux accessibles au public ou de pénétrer dans les salons de jeux; (8)
-f) d’assister à des représentations cinématographiques sous réserve des abaissements ou élèvements d’âges fixés en vertu du règlement concernant les spectacles et les
-divertissements, ainsi que la perception du droit des pauvres; (8)
+f) d'assister à des représentations cinématographiques sous réserve des abaissements ou relèvements d'âges fixés en vertu du règlement concernant les spectacles et
+divertissements, du 11 août 1993.(9)
 Art. 2 (1)
 Sous réserve des dispositions du code pénal, des lois et règlements cantonaux, il est interdit aux mineurs de moins de 18 ans :
 a) de se livrer à la mendicité;
@@ -58,12 +59,12 @@ a) les parents, représentants légaux ou les personnes ayant, en fait, la garde
 mineur de contrevenir;
 b) les chefs d’établissements dans lesquels l’infraction a été commise, sans préjudice, en cas d’avertissement resté sans effet, de sanctions administratives pouvant aller jusqu’à
 la fermeture de l’établissement.
-3 Demeurent réservées les mesures et sanctions administratives prévues par la loi sur la restauration, le débit de boissons et l’hébergement, et par la loi sur les spectacles et les
-divertissements.(8)
+3 Demeurent réservées les mesures et sanctions administratives prévues par la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, et par la loi sur les
+spectacles et les divertissements, du 4 décembre 1992.(8)
 Art. 6 (4)
-Sont abrogés : le règlement du 22 juillet 1936, modifié les 18 juin 1938, 19 novembre 1940 et 3 octobre 1941 sur la discipline en dehors de l’école et les articles 116 à 122 du règlement
-sur l’enseignement primaire; l’arrêté du 30 mars 1926, interdisant notamment l’accès aux dancings, bars, aux mineurs âgés de moins de 18 ans; l’arrêté du Conseil d’Etat, du 2 avril
-1927, interdisant l’accès des mineurs au Palais de justice.
+Sont abrogés : le règlement du 22 juillet 1936, modifié les 18 juin 1938, 19 novembre 1940 et 3 octobre 1941, sur la discipline en dehors de l’école et les articles 116 à 122 du
+règlement sur l’enseignement primaire; l’arrêté du 30 mars 1926, interdisant notamment l’accès aux dancings, bars, aux mineurs âgés de moins de 18 ans; l’arrêté du Conseil d’Etat, du
+2 avril 1927, interdisant l’accès des mineurs au Palais de justice.
 
 RSG
 
@@ -82,13 +83,11 @@ Entrée en vigueur
 10.06.1945
 
 29.03.1957
-
-15.04.1957
-
 04.06.1957
 07.01.1958
 30.12.1958
 
+15.04.1957
 09.06.1957
 10.01.1958
 01.04.1959
@@ -103,9 +102,12 @@ Entrée en vigueur
 25.04.1991
 01.09.1993
 
-Modifications :
+17.10.2007
 
-1. n. : (d. : 3
+01.12.2007
+
+Modifications :
+1. n. : (d. : 3 >> 6) 3, 4-5; n.t. : 1-2
 2. n.t. : 2/g phr. 2
 3. n. : 3bis
 4. n.t. : 6
@@ -116,5 +118,4 @@ Création du RSG
 8. n. : 3°-4°cons., 1/d, 5/3;
 n.t. : 2°cons., 1/b, 1/e-f, 2/e, 4;
 a. : 1/g, 2/f-h, 3, 3A
-
-6) 3, 4-5; n.t. : 1-2
+9. n.t. : 1/f
