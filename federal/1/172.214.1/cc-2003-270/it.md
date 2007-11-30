@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20060101-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 13 dicembre 2005)
+del 7 marzo 2003 (Stato 1° dicembre 2007)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -163,18 +163,18 @@ g.
 
 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica.
 
-Art. 6
+Art. 64
 
-Coordinatore della raccolta di informazioni e Ufficio per l’analisi
-della situazione e l’individuazione tempestiva
+Stato maggiore della Giunta del Consiglio federale in materia di
+sicurezza (Stato maggiore della GSic)
 
-1 Il coordinatore della raccolta di informazioni e l’Ufficio per l’analisi della situazione
+1 Lo Stato maggiore della GSic è subordinato al presidente della GSic e aggregato
 
-e l’individuazione tempestiva provvedono alla cooperazione tra i servizi d’informazione e all’ottimizzazione del supporto al Consiglio federale nella sua attività di
-condotta nell’ambito della sicurezza.
-2 Sono aggregati amministrativamente alla Segreteria generale e subordinati tecni-
+amministrativamente alla Segreteria generale del DDPS.
+2 I compiti dello Stato maggiore della GSic sono disciplinati dall’ordinanza del
 
-camente al presidente dell’Organo direttivo in materia di sicurezza.
+24 ottobre 20075 sull’organizzazione della condotta in materia di politica di sicurezza
+del Consiglio federale.
 
 Sezione 2: Direzione della politica di sicurezza
 Art. 7
@@ -204,6 +204,15 @@ protezione della popolazione.
 ruolo di membro del Consiglio federale negli affari rilevanti in materia di politica di
 sicurezza di altri Dipartimenti.
 
+4
+
+5
+
+Nuovo testo giusta l'art. 14 dell'O del 24 ott. 2007 sull’organizzazione della condotta
+in materia di politica di sicurezza del Consiglio federale, in vigore dal 1° dic. 2007
+(RS 120.71).
+RS 120.71
+
 3
 
 172.214.1
@@ -216,7 +225,7 @@ Art. 8
 
 alle opzioni politiche, la Direzione del Servizio informazioni
 strategico assicura in permanenza il servizio informazioni concernente l’estero
-secondo l’articolo 99 della legge federale militare del 3 febbraio 19954.
+secondo l’articolo 99 della legge federale militare del 3 febbraio 19956.
 
 2 Essa è subordinata, in qualità di stato maggiore, al capodipartimento.
 
@@ -264,7 +273,7 @@ Obiettivi e funzioni
 1 L’Aggruppamento Difesa è diretto dal capo dell’esercito.
 2 Persegue, in sintonia con le opzioni politiche, gli obiettivi seguenti:
 
-4
+6
 
 4
 
@@ -358,11 +367,11 @@ la Base logistica dell’esercito:
 adempie compiti trasversali delle Forze terrestri e delle Forze aeree e le
 appoggia nell’istruzione e nell’impiego;
 
-h.5 la Base d’aiuto alla condotta:
+h.7 la Base d’aiuto alla condotta:
 fornisce, per l’insieme dell’aiuto alla condotta dell’esercito e per l’appoggio
 tecnico alla gestione delle crisi a livello nazionale, prestazioni negli ambiti
 delle tecnologie dell’informazione e della comunicazione (TIC), dell’infrastruttura di condotta, dei metodi di condotta, della condotta della guerra elettronica, della crittologia e delle reti radio d’ambasciata; fornisce parimenti
-5
+7
 
 Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5257).
 
@@ -374,7 +383,7 @@ Cancelleria federale e Dipartimenti federali
 
 prestazioni di base nell’ambito delle TIC a favore dell’ amministrazione del
 Dipartimento.
-Art. 11a6
+Art. 11a8
 
 Competenze particolari
 
@@ -391,7 +400,7 @@ Obiettivi e funzioni
 all’esercito, al Dipartimento e a terzi, conformemente alle opzioni politiche, un
 approvvigionamento, tempestivo e fondato su principi economici, con prodotti e
 prestazioni nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle
-costruzioni.7
+costruzioni.9
 2 Per
 
 perseguire l’obiettivo di cui al capoverso 1, l’Aggruppamento armasuisse
@@ -420,15 +429,15 @@ Art. 13
 Unità amministrative subordinate e loro funzioni
 
 All’Aggruppamento armasuisse sono subordinati con le funzioni seguenti:
-a.8 l’Ufficio federale dei sistemi di condotta, telematici e d’istruzione:
+a.10 l’Ufficio federale dei sistemi di condotta, telematici e d’istruzione:
 assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
 la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
 competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
 di messa fuori servizio;
 
-6
-7
 8
+9
+10
 
 6
 
@@ -440,12 +449,12 @@ Organizzazione del DDPS
 
 172.214.1
 
-b.9 l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
+b.11 l’Ufficio federale dei sistemi d’arma, dei veicoli e del materiale:
 assicura la valutazione preliminare, la valutazione, l’acquisto, l’introduzione,
 la vendita e l’eliminazione nei settori specialistici assegnati e offre le proprie
 competenze ai responsabili dei sistemi nelle fasi di pianificazione, d’utilizzo e
 di messa fuori servizio;
-c.10 Ufficio federale di topografia (swisstopo):
+c.12 Ufficio federale di topografia (swisstopo):
 esegue la misurazione geodetica e topografica nazionale, allestisce le carte
 nazionali, esercita la direzione generale e l’alta vigilanza sulla misurazione
 ufficiale, provvede ai rilevamenti geologici nazionali e fornisce prestazioni
@@ -471,8 +480,8 @@ contribuisce, unitamente ai suoi partner, a far fronte a detti eventi.
 
 della popolazione assume le funzioni seguenti:
 
-9
-10
+11
+12
 
 a.
 
@@ -507,7 +516,7 @@ Cancelleria federale e Dipartimenti federali
 sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
 
-e.11 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+e.13 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
 funzionamento dei mezzi civili ordinari.
 
 Sezione 8: Ufficio federale dello sport
@@ -547,7 +556,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 199912 sull’organizzazione del Dipartimento federale
+1 L’ordinanza del 13 dicembre 199914 sull’organizzazione del Dipartimento federale
 
 della difesa, della protezione della popolazione e dello sport è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -557,8 +566,8 @@ Art. 18
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
-11
-12
+13
+14
 
 8
 
@@ -572,12 +581,12 @@ Allegato
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-L’allegato dell’OLOGA13 è modificato come segue:
+L’allegato dell’OLOGA15 è modificato come segue:
 ...
 
-13
+15
 
-RS 172.010.1. Questa modificazione é stata inserita nell’O menzionata.
+RS 172.010.1. La modifica qui appresso é inserita nell'O menzionata.
 
 9
 
