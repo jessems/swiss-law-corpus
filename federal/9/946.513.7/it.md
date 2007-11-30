@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
 title: "Ordinanza del 10 marzo 2006 sugli emolumenti del Servizio di accreditamento svizzero (OEm-Acc)"
 short: "OEm-Acc"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20060401-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.513.7
 Ordinanza
-sugli emolumenti del Segretariato di Stato dell’economia nel
-campo dell’accreditamento
+sugli emolumenti della Segreteria di Stato dell’economia
+nel campo dell’accreditamento
 (Oemo-Acc)
-del 10 marzo 2006 (Stato 28 marzo 2006)
+del 10 marzo 2006 (Stato 1° dicembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 della legge federale del 6 ottobre 19951 sugli ostacoli tecnici
@@ -25,17 +25,26 @@ Art. 1
 
 Scopo e campo d’applicazione
 
-1 La presente ordinanza disciplina gli emolumenti per le decisioni e le prestazioni del
+1 La presente ordinanza disciplina gli emolumenti per le decisioni e le prestazioni
 
-Segretariato di Stato dell’economia (Seco) nel campo dell’accreditamento.
+della Segreteria di Stato dell’economia (SECO)2 nel campo dell’accreditamento.
 2 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’8 settembre 20042 sugli emolumenti.
+zioni dell’ordinanza generale dell’8 settembre 20043 sugli emolumenti.
+Art. 1a4
+
+Obbligo di pagare gli emolumenti
+
+1 Chi occasiona una decisione della SECO o ne domanda una prestazione deve pagare
+
+un emolumento.
+2 L’obbligo di pagare gli emolumenti si applica anche ai Cantoni ed ai Comuni.
+
 Art. 2
 
 Supplemento
 
-Il Seco può riscuotere i seguenti supplementi:
+La SECO può riscuotere i seguenti supplementi:
 a.
 
 fino al 50 per cento per attività effettuate, a richiesta, d’urgenza o fuori delle
@@ -47,7 +56,24 @@ fino al 100 per cento per attività per il cui disbrigo vengono sfruttate partic
 persona assoggettata abbia facilitazioni finanziarie ingiustificate in rapporto a
 casi simili precedenti.
 
+RU 2006 975
+1
+RS 946.51
+2
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
+3
+RS 172.041.1
+4
+Introdotto dal n. I dell'O del 7 nov. 2007 (RU 2007 5757).
+
+1
+
+946.513.7
 Art. 3
+
+Commercio con l’estero
 
 Disborsi
 
@@ -61,25 +87,13 @@ Art. 4
 
 Preventivo
 
-Il Seco informa anticipatamente la persona assoggettata circa l’ammontare delle spese
-presumibili.
-
-RU 2006 975
-1
-RS 946.51
-2
-RS 172.041.1
-
-1
-
-946.513.7
+La SECO informa anticipatamente la persona assoggettata circa l’ammontare delle
+spese presumibili.
 Art. 5
-
-Commercio con l’estero
 
 Fatture parziali
 
-1 Per lavori di lunga durata il Seco può fatturare prestazioni parziali.
+1 Per lavori di lunga durata la SECO può fatturare prestazioni parziali.
 2 Se l’attività per cui sorge un pagamento è sospesa o interrotta per ragioni imputabili
 
 aella persona assoggettata, sono fatturati gli emolumenti esigibili a quel momento.
@@ -122,7 +136,10 @@ Emolumento annuo
 
 1 Per i lavori amministrativi ricorrenti annualmente in favore degli organismi accre-
 
-ditati il Seco riscuote ogni anno un emolumento, segnatamente per:
+ditati la SECO riscuote ogni anno un emolumento, segnatamente per:
+
+2
+
 a.
 
 l’aggiornamento dell’incartamento degli organismi accreditati;
@@ -136,14 +153,15 @@ c.
 
 il sostegno e l’informazione degli organismi accreditati.
 
+Emolumenti della SECO nel campo dell’accreditamento
+
+946.513.7
+
 2 Ammontare dell’emolumento annuo per:
 franchi
 
-2
-
-a.
-
-organismi di ispezione e di certificazione per prodotti e personale
+a.5 organismi di’ispezione e di certificazione per prodotti nonché
+per produttori di materiale di riferimento
 
 3500.–
 
@@ -159,9 +177,8 @@ laboratori di prova tipo B
 
 2200.–
 
-d.
-
-laboratori di prova tipo C
+d.6 laboratori di prova tipo C, offerenti di prove attitudinali
+e organismi di certificazione per il personale
 
 2800.–
 
@@ -177,10 +194,10 @@ e per ciascun certificato valido supplementare
 
 20.–
 
-946.513.7
+2bis I laboratori di taratura, i laboratori di prova, gli organismi d’ispezione e gli
 
-Emolumenti del Seco nel campo dell’accreditamento
-
+organismi di certificazione per prodotti pagano un importo aggiuntivo annuale di
+fr. 500.– per ogni sede.7
 3 Le organizzazioni con più organismi accreditati secondo il capoverso 2 lettere a–d
 
 usufruiscono dei seguenti ribassi:
@@ -206,6 +223,14 @@ Art. 9
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o aprile 2006.
+
+5
+6
+7
+
+Nuovo testo giusta il n. I dell'O del 7 nov. 2007 (RU 2007 5757).
+Nuovo testo giusta il n. I dell'O del 7 nov. 2007 (RU 2007 5757).
+Introdotto dal n. I dell'O del 7 nov. 2007 (RU 2007 5757).
 
 3
 
