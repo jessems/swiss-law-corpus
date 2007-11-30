@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/537_541_535"
 title: "Legge federale del 19 marzo 1965 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20060401-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)1
-del 19 marzo 1965 (Stato 28 marzo 2006)
+del 19 marzo 1965 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater capoverso 7 della Costituzione federale e l’articolo 11
@@ -163,7 +163,8 @@ ricevono una rendita di vecchiaia dell’AVS;
 b.
 
 non raggiungono la durata di contributo minimo prevista dall’articolo 29
-capoverso 1 della LF del 20 dicembre 194618 sull’assicurazione per la vecchiaia e per i superstiti (LAVS), ma sono in età di pensionamento.
+capoverso 1 della legge federale del 20 dicembre 194618 sull’assicurazione
+per la vecchiaia e per i superstiti (LAVS), ma sono in età di pensionamento.
 
 Art. 2b19
 
@@ -423,9 +424,9 @@ RS 832.10
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2952 2959; FF 1997 I 1085). Vedi anche le disp. fin. di detta modificazione alla
 fine del presente testo.
-Attualmente questi importi sono stati fissati a 16 040 franchi al minimo e 17 640 franchi
-al massimo, 24 060 franchi al minimo e 26 460 franchi al massimo, 8425 franchi al
-minimo e 9225 franchi al massimo (art. 1 dell’O 05 del 24 set. 2004 – RS 831.309).
+Attualmente questi importi sono stati fissati a 16 540 franchi al minimo e 18 140 franchi
+al massimo, 24 810 franchi al minimo e 27 210 franchi al massimo, 8680 franchi al
+minimo e 9480 franchi al massimo (art. 1 dell’O 07 del 22 set. 2006 – RS 831.310).
 
 831.30
 
@@ -507,6 +508,10 @@ c.
 
 le prestazioni pubbliche o private di natura manifestamente assistenziale;
 
+d.
+
+gli assegni per grandi invalidi dell’AVS o dell’AI;
+
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2952 2959; FF 1997 I 1085)
 RS 210
@@ -514,14 +519,9 @@ RS 210
 7
 
 831.30
+e.
 
 Prestazioni complementari all'AVS e AI
-
-d.
-
-gli assegni per grandi invalidi dell’AVS o dell’AI;
-
-e.
 
 le borse di studio e altri aiuti finanziari all’istruzione.
 
@@ -592,6 +592,7 @@ precedenza un assegno per grandi invalidi dell’AI.43
 3 Per ogni persona che vive in un istituto si può rimborsare in più della prestazione
 
 complementare annua un importo annuo di 6000 franchi.
+
 40
 41
 42
@@ -655,17 +656,12 @@ le spese personali.
 carrozzella, l’importo massimo stabilito dai Cantoni è aumentato di 3600 franchi.
 3 I Cantoni possono:
 
-a.
-
 44
 45
 46
 47
 48
 49
-
-limitare le spese prese in considerazione a causa del soggiorno in un istituto
-o in un ospedale;
 
 RS 830.1
 Introdotto dal n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
@@ -684,6 +680,11 @@ complementari all’AVS/AI – RS 831.307).
 831.30
 
 Prestazioni complementari all'AVS e AI
+
+a.
+
+limitare le spese prese in considerazione a causa del soggiorno in un istituto
+o in un ospedale;
 
 b.
 
@@ -720,14 +721,6 @@ Responsabilità per danni
 In deroga all’articolo 78 LPGA54, la responsabilità per danni è retta dal diritto
 cantonale.
 Art. 7 e 855
-Art. 9
-
-Sussidi
-
-1 I sussidi che la Confederazione concede ai Cantoni per le spese derivanti dalle
-
-prestazioni complementari sono finanziati mediante le risorse generali, per quanto
-non possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS56.57
 
 50
 51
@@ -736,7 +729,6 @@ non possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS56.5
 53
 54
 55
-56
 
 10
 
@@ -752,13 +744,19 @@ assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
 Abrogati dal n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
-Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
-(RU 1972 2314; FF 1971 II 729).
 
 831.30
 
 Legge federale
 
+Art. 9
+
+Sussidi
+
+1 I sussidi che la Confederazione concede ai Cantoni per le spese derivanti dalle
+
+prestazioni complementari sono finanziati mediante le risorse generali, per quanto
+non possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS56.57
 2 I sussidi sono graduati secondo la capacità finanziaria dei Cantoni e coprono al
 
 minimo il 10 e al massimo il 35 per cento delle spese derivanti ai singoli Cantoni
@@ -784,9 +782,8 @@ Sussidi
 
 a.63 un sussidio massimo di 12 milioni di franchi64 alla Fondazione svizzera Pro
 Senectute;
-b.65 un sussidio massimo di 8 milioni di franchi66 all’Associazione svizzera Pro
-Infirmis;
 
+56
 57
 
 58
@@ -800,10 +797,9 @@ Infirmis;
 63
 
 64
-65
 
-66
-
+Nuovo testo giusta il n. III della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
+(RU 1972 2314; FF 1971 II 729).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
 (RU 1985 2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione
 alla fine del presente testo.
@@ -823,10 +819,6 @@ Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986
 modificazione alla fine del presente testo.
 Ora 16,5 millioni di franchi (art. 3 lett. a dell’O 93 del 31 ago. 1992 –
 RS 831.305).
-Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986
-(RU 1986 699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta
-modificazione alla fine del presente testo.
-Ora 14,5 millioni di franchi (art. 2 dell’O 03 del 20 set. 2002 – RS 831.308).
 
 11
 
@@ -834,10 +826,12 @@ Ora 14,5 millioni di franchi (art. 2 dell’O 03 del 20 set. 2002 – RS 831.308
 
 Prestazioni complementari all'AVS e AI
 
+b.65 un sussidio massimo di 8 milioni di franchi66 all’Associazione svizzera Pro
+Infirmis;
+c.
+
 un sussidio massimo di 2 milioni di franchi67 alla Fondazione svizzera Pro
 Juventute.68
-
-c.
 
 1bis Nel fissare le nuove rendite in conformità dell’articolo 33ter LAVS69 il Consiglio
 
@@ -868,12 +862,10 @@ per il finanziamento di prestazioni in natura o in servizi in favore di vecchi,
 superstiti e invalidi.
 
 2 Alle persone durevolmente a carico dell’aiuto sociale74 non possono essere assegnate prestazioni conformemente al capoverso 1 lettere a e b.
-3 Le istituzioni di utilità pubblica stabiliscono direttive sull’uso dei sussidi.
-4 Il Consiglio federale può emanare disposizioni completive sull’uso dei sussidi,
 
-prevedere un ordinamento particolare, in casi rigorosi, a favore degli invalidi
-bisognosi che hanno beneficiato o probabilmente beneficeranno di una prestazione
+65
 
+66
 67
 68
 69
@@ -886,6 +878,10 @@ bisognosi che hanno beneficiato o probabilmente beneficeranno di una prestazione
 
 12
 
+Nuovo testo giusta il n. I della LF del 4 ott. 1985, in vigore dal 1° gen. 1986
+(RU 1986 699 702; FF 1985 I 80). Vedi anche il cpv. 3 delle disp. fin. di detta
+modificazione alla fine del presente testo.
+Ora 14,5 millioni di franchi (art. 2 dell’O 03 del 20 set. 2002 – RS 831.308).
 Ora 2,7 millioni di franchi (art. 3 lett. c dell’O 93 del 31 ago. 1992 –
 RS 831.305).
 Nuovo testo giusta il n. II 2 della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
@@ -907,6 +903,11 @@ Nuova espressione giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° ge
 
 Legge federale
 
+3 Le istituzioni di utilità pubblica stabiliscono direttive sull’uso dei sussidi.
+4 Il Consiglio federale può emanare disposizioni completive sull’uso dei sussidi,
+
+prevedere un ordinamento particolare, in casi rigorosi, a favore degli invalidi
+bisognosi che hanno beneficiato o probabilmente beneficeranno di una prestazione
 dell’assicurazione per l’invalidità nonché delimitare il campo di attività delle singole
 istituzioni.75
 
@@ -922,7 +923,8 @@ Art. 1378
 Applicabilità delle disposizioni della LAVS
 
 Le disposizioni della LAVS79 concernenti il trattamento e la comunicazione di dati
-personali si applicano per analogia, incluse le deroghe alla LPGA80.
+personali, incluse le deroghe alla LPGA80, e le disposizioni della LAVS concernenti
+il numero d’assicurato si applicano per analogia.
 Art. 14
 
 Vigilanza della Confederazione
@@ -937,7 +939,6 @@ presentano, ogni anno, al Consiglio federale un rapporto e un rendiconto e forni
 3 Il Consiglio federale può ridurre o sopprimere i sussidi, se essi non sono usati
 
 conformemente alle prescrizioni della presente legge o delle sue disposizioni esecutive.
-
 75
 76
 77
@@ -954,8 +955,8 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Introdotto dal n. I della LF del 20 giu. 1997 (RU 1997 2952 2959; FF 1997 I 1085).
 Abrogato dal n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
+Nuovo testo giusta il n. 8 dell'all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 RS 831.10
 RS 830.1
 Nuovo testo giusta il n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -985,7 +986,7 @@ Esclusione del regresso
 Gli articoli 72–75 LPGA84 non sono applicabili.
 Art. 16
 
-Disposizioni penali
+Disposizioni penali85
 
 1 Chiunque, mediante indicazioni inesatte o incomplete o in qualsiasi altro modo,
 
@@ -995,23 +996,25 @@ indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene indebitamen
 sussidio nel senso della presente legge, chiunque viola l’obbligo del segreto oppure,
 nell’applicazione della presente legge, abusa del suo ufficio, quale organo o funzionario, a danno di terzi o a suo vantaggio,
 è punito con la detenzione fino a sei mesi o con la multa fino a 20 000 franchi, in
-quanto non sia dato un crimine o un delitto del Codice penale svizzero85 cui è
-comminata una pena più grave. Le due pene possono essere cumulate.86
+quanto non sia dato un crimine o un delitto del Codice penale svizzero86 cui è
+comminata una pena più grave. Le due pene possono essere cumulate.87
 2 Chiunque, violando l’obbligo incombentegli, intenzionalmente fornisce informa-
 
 zioni inesatte o rifiuta di dare informazioni, chiunque si oppone a un controllo ordinato dall’autorità competente o in qualsiasi modo lo impedisce, è punito con la multa
 fino a 5000 franchi, in quanto non sia data alcuna fattispecie descritta nel capoverso
-1.87
-3 È applicabile l’articolo 90 LAVS88.
+1.88
+3 È applicabile l’articolo 90 LAVS89.
 
 82
 
 83
 84
 85
+
 86
 87
 88
+89
 
 14
 
@@ -1021,6 +1024,9 @@ legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 19
 Introdotto dal n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 RS 830.1
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 RS 311.0
 Nuovo testo dell’ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
@@ -1032,42 +1038,42 @@ Legge federale
 
 831.30
 
-4.89 Relazione con il diritto europeo
-Art. 16a90
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7191 e in relazione
+4.90 Relazione con il diritto europeo
+Art. 16a91
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7192 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-l’Accordo del 21 giugno 199992 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200493
+l’Accordo del 21 giugno 199993 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200494
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7294 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7295 nella loro
 versione aggiornata;
 
-b.95 la Convenzione del 4 gennaio 196096 istitutiva dell’Associazione europea di
+b.96 la Convenzione del 4 gennaio 196097 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
 la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-89
-
 90
 
 91
 
 92
+
 93
 94
-
 95
+
 96
+97
 
 Introdotta dal n. I 6 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta l'art. 2 n. 8 del DF del 17 dic. 2004 che approva e traspone nel diritto
+Nuovo testo giusta l’art. 2 n. 8 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
 nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
@@ -1091,13 +1097,13 @@ RS 0.632.31
 
 Prestazioni complementari all'AVS e AI
 
-5.97 Disposizioni finali e transitorie
-Art. 1798
+5.98 Disposizioni finali e transitorie
+Art. 1799
 Art. 18
 
 Modificazione della LAVS
 
-L’articolo 98 LAVS99 è abrogato.
+L’articolo 98 LAVS100 è abrogato.
 Art. 19
 
 Entrata in vigore ed esecuzione
@@ -1106,14 +1112,14 @@ Entrata in vigore ed esecuzione
 2 Il Consiglio federale è incaricato di eseguirla e, a tale scopo, emana le necessarie
 
 prescrizioni.
-Data dell’entrata in vigore: 1° gennaio 1966100
+Data dell’entrata in vigore: 1° gennaio 1966101
 
-Disposizione finale della modificazione del 5 ottobre 1984101
+Disposizione finale della modifica del 5 ottobre 1984102
 L’Assemblea federale può, con decreto federale di obbligatorietà generale non sottostante a referendum, stabilire contributi del 10 fino al 70 per cento nel caso in cui la
 soppressione del contributo cantonale al finanziamento dell’AVS, prevista nell’ambito della prima fase della nuova ripartizione dei compiti tra Confederazione e
 Cantoni, non sia attuata.
 
-Disposizioni finali della modificazione del 4 ottobre 1985102
+Disposizioni finali della modifica del 4 ottobre 1985103
 1 Oltre alle necessarie disposizioni esecutive, i Cantoni possono emanare provviso-
 
 riamente, mediante ordinanza non sottostante a referendum, disposizioni legislative
@@ -1128,12 +1134,12 @@ capoversi 1, 2 e 4 e dell’articolo 4 capoverso 1 lettere a e b.
 
 rere dal 1986.
 
-97
 98
 99
 100
 101
 102
+103
 
 16
 
@@ -1148,7 +1154,7 @@ Legge federale
 
 831.30
 
-Disposizioni finali della modificazione del 20 giugno 1997103
+Disposizioni finali della modifica del 20 giugno 1997104
 a. Fabbisogno vitale
 Il Consiglio federale può adattare gli importi previsti all’articolo 3b capoverso 1
 lettera a ai valori applicabili in base al diritto vigente al momento dell’entrata in
@@ -1184,7 +1190,7 @@ purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in
 vigore fino all’emanazione delle disposizioni legislative, ma in ogni caso non oltre
 un anno dall’entrata in vigore della presente modifica.
 
-103
+104
 
 RU 1997 2952; FF 1997 I 1085
 
