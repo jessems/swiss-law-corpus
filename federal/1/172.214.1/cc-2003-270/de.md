@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Organisationsverordnung vom 7. März 2003 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (OV-VBS)"
 short: "OV-VBS"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20060101-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verteidigung, Bevölkerungsschutz und Sport
 172.214.1
 
 (OV-VBS)
-vom 7. März 2003 (Stand am 13. Dezember 2005)
+vom 7. März 2003 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -83,8 +83,7 @@ in Zusammenarbeit mit dem EDA, in sicherheits- und verteidigungspolitischen Frag
 c.
 
 Es unterstützt das Eidgenössische Justiz- und Polizeidepartement und das
-Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und
-kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
+Eidgenössische Finanzdepartement in Fragen der inneren Sicherheit und kooperiert dabei, in Absprache mit diesen, mit den Kantonen und Gemeinden.
 
 d.
 
@@ -152,24 +151,23 @@ Es sorgt für die Informations- und Dokumentationsbeschaffung, die Informationsp
 
 f.
 
-Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im
-Departement und in der Armee.
+Es koordiniert das Bibliotheks-, Dokumentations- und Archivwesen im Departement und in der Armee.
 
 g.
 
 Es sorgt für die Rechtsetzung, Rechtsanwendung und Rechtsberatung.
 
-Art. 6
+Art. 64
 
-Nachrichtenkoordinator und Lage- und Früherkennungsbüro
+Stab Sicherheitsausschuss des Bundesrats (Stab SiA)
 
-1 Der Nachrichtenkoordinator und das Lage- und Früherkennungsbüro sorgen für die
+1 Der Stab SiA ist dem oder der Vorsitzenden des SiA unterstellt und administrativ
 
-Zusammenarbeit der Nachrichtendienste und optimieren die Unterstützung des
-Bundesrates in seiner Führungsarbeit im Sicherheitsbereich.
-2 Sie sind administrativ dem Generalsekretariat zugeordnet und fachlich dem oder
+dem Generalsekretariat VBS zugeordnet.
+2 Die Aufgaben des Stabes SiA werden durch die Verordnung vom 24. Oktober
 
-der Vorsitzenden der Lenkungsgruppe Sicherheit unterstellt.
+20075 über die Organisation der sicherheitspolitischen Führung des Bundesrats
+geregelt.
 
 2. Abschnitt: Direktion für Sicherheitspolitik
 Art. 7
@@ -180,11 +178,14 @@ Verteidigung, Bevölkerungsschutz und Rüstung.
 2 Zur Verfolgung dieses Ziels nimmt die Direktion für Sicherheitspolitik für diese
 
 Geschäfte folgende Funktionen wahr:
+
+4
+5
+
 a.
 
 Sie leitet aus den strategischen Zielen des Bundesrates und des Departementschefs oder der Departementschefin die entsprechenden sicherheitspolitischen Vorgaben zuhanden der Departementsführung ab und unterstützt
-den Departementschef oder die Departementschefin in der Steuerung der
-inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
+den Departementschef oder die Departementschefin in der Steuerung der inhaltlichen Umsetzung dieser Vorgaben durch die Gruppen und Ämter des
 Departements.
 
 b.
@@ -194,10 +195,9 @@ Durchführung der in die Kompetenz des Departements fallenden zivilen und
 militärischen Massnahmen für die Sicherheit des Landes und den Schutz der
 Bevölkerung.
 
-3 Sie unterstützt überdies den Departementschef oder die Departementschefin als
-
-Mitglied des Bundesrates in sicherheitspolitisch relevanten Geschäften anderer
-Departemente.
+Fassung gemäss Art. 14 der V vom 24. Okt. 2007 über die Organisation der
+sicherheitspolitischen Führung des Bundesrats, in Kraft seit 1. Dez. 2007 (SR 120.71).
+SR 120.71
 
 3
 
@@ -205,11 +205,16 @@ Departemente.
 
 Bundeskanzlei und eidgenössische Departemente
 
+3 Sie unterstützt überdies den Departementschef oder die Departementschefin als
+
+Mitglied des Bundesrates in sicherheitspolitisch relevanten Geschäften anderer
+Departemente.
+
 3. Abschnitt: Direktion für Strategischen Nachrichtendienst
 Art. 8
 1 Die Direktion für Strategischen Nachrichtendienst stellt entsprechend den politi-
 
-schen Vorgaben den ständigen Auslandnachrichtendienst nach Artikel 99 des Militärgesetzes vom 3. Februar 19954 sicher.
+schen Vorgaben den ständigen Auslandnachrichtendienst nach Artikel 99 des Militärgesetzes vom 3. Februar 19956 sicher.
 2 Sie ist als Stabsstelle dem Departementschef oder der Departementschefin unterstellt.
 
 4. Abschnitt: Oberauditorat
@@ -233,13 +238,11 @@ der Militärgerichte aus.
 
 b.
 
-Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für
-deren fachliche Aus- und Weiterbildung.
+Es berät und unterstützt die Angehörigen der Militärjustiz und sorgt für deren fachliche Aus- und Weiterbildung.
 
 c.
 
-Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der
-militärischen Strafverfahren.
+Es sorgt für den gesetzeskonformen und ordnungsgemässen Verlauf der militärischen Strafverfahren.
 
 d.
 
@@ -253,27 +256,26 @@ Ziele und Funktionen
 1 Die Gruppe Verteidigung wird vom Chef der Armee geführt.
 2 Sie verfolgt entsprechend den politischen Vorgaben folgende Ziele:
 
+6
+
+4
+
+SR 510.10
+
+Organisationsverordnung für das VBS
+
+172.214.1
+
 a.
-
-4
-
-4
 
 Sie stellt die Bereitschaft der Armee sicher im Hinblick auf:
 1. Raumsicherung und Verteidigung,
 2. Prävention und Bewältigung existenzieller Gefahren,
 3. Friedensförderung.
 
-SR 510.10
-
-Organisationsverordnung für das VBS
-
 b.
 
-172.214.1
-
-Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige
-Anforderungen sicher.
+Sie stellt die Weiterentwicklung der Armee im Hinblick auf zukünftige Anforderungen sicher.
 
 3 Zur Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr:
 
@@ -334,8 +336,7 @@ der Milizoffiziere.
 e.
 
 Heer:
-Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen
-sicher.
+Es stellt die Grund- und Einsatzbereitschaft der unterstellten Formationen sicher.
 
 f.
 
@@ -348,22 +349,17 @@ g.
 Logistikbasis der Armee:
 Sie erfüllt Querschnittsaufgaben des Heeres und der Luftwaffe und unterstützt diese in der Ausbildung und im Einsatz.
 
-h.5 Führungsunterstützungsbasis:
-Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Krieg5
-
-Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
-
 5
 
 172.214.1
 
 Bundeskanzlei und eidgenössische Departemente
 
-führung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
-Führungsunterstützung der Armee und die technische Unterstützung des
-nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
+h.7 Führungsunterstützungsbasis:
+Sie erbringt in den Bereichen Informations- und Kommunikationstechnologie (IKT), Führungsinfrastruktur, Führungsmethoden, elektronische Kriegführung, Kryptologie und Botschaftsfunk Leistungen für die gesamtheitliche
+Führungsunterstützung der Armee und die technische Unterstützung des nationalen Krisenmanagements sowie im IKT-Bereich Grundleistungen zu
 Gunsten der Verwaltung im Departement.
-Art. 11a6
+Art. 11a8
 
 Besondere Zuständigkeiten
 
@@ -380,11 +376,18 @@ Ziele und Funktionen
 
 Gruppe armasuisse stellt als Zentrum für militärische und zivile Systeme
 entsprechend den politischen Vorgaben eine an wirtschaftlichen Grundsätzen orientierte, zeitgerechte Versorgung der Armee, des Departements und Dritter mit Produkten und Dienstleistungen in den Bereichen Waffensysteme, Informatiksysteme,
-Material und Bauten sicher.7
+Material und Bauten sicher.9
 
 2 Zur Verfolgung dieses Ziels nimmt die Gruppe armasuisse folgende Funktionen
 
 wahr:
+
+7
+8
+9
+
+6
+
 a.
 
 Sie evaluiert und beschafft Güter und Dienstleistungen und liquidiert aus
@@ -392,8 +395,7 @@ dem militärischen Inventar ausscheidende Systeme, Material und Bauten.
 
 b.
 
-Sie unterstützt die Armee und das Departement bei der Planung, beim
-Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
+Sie unterstützt die Armee und das Departement bei der Planung, beim Betrieb und bei der Instandhaltung von Systemen, Material und Bauten.
 
 c.
 
@@ -404,38 +406,30 @@ d.
 
 Sie bietet als Kompetenzzentrum für landestopografische Belange des Bundes räumliche Referenzdaten an.
 
-Art. 13
-
-Unterstellte Verwaltungseinheiten und ihre Funktionen
-
-Der Gruppe armasuisse sind mit folgenden Funktionen unterstellt:
-a.8 Bundesamt für Führungs-, Telematik- und Ausbildungssysteme:
-Es stellt die Vorevaluation, die Evaluation, die Beschaffung, die Einführung
-sowie den Verkauf und die Entsorgung im zugewiesenen Fachbereich sicher
-und bringt seine Kompetenzen für die Systemverantwortlichen in der Planungs-, Nutzungs- und Ausserdienststellungsphase ein.
-
-6
-7
-8
-
-6
-
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
+Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
 
 Organisationsverordnung für das VBS
 
+Art. 13
+
 172.214.1
 
-b.9 Bundesamt für Waffensysteme, Fahrzeuge und Material:
+Unterstellte Verwaltungseinheiten und ihre Funktionen
+
+Der Gruppe armasuisse sind mit folgenden Funktionen unterstellt:
+a.10 Bundesamt für Führungs-, Telematik- und Ausbildungssysteme:
 Es stellt die Vorevaluation, die Evaluation, die Beschaffung, die Einführung
 sowie den Verkauf und die Entsorgung im zugewiesenen Fachbereich sicher
 und bringt seine Kompetenzen für die Systemverantwortlichen in der Planungs-, Nutzungs- und Ausserdienststellungsphase ein.
-c.10 Bundesamt für Landestopografie (swisstopo):
+b.11 Bundesamt für Waffensysteme, Fahrzeuge und Material:
+Es stellt die Vorevaluation, die Evaluation, die Beschaffung, die Einführung
+sowie den Verkauf und die Entsorgung im zugewiesenen Fachbereich sicher
+und bringt seine Kompetenzen für die Systemverantwortlichen in der Planungs-, Nutzungs- und Ausserdienststellungsphase ein.
+c.12 Bundesamt für Landestopografie (swisstopo):
 Es führt die geodätische und die topografische Landesvermessung, erstellt
-das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und
-erbringt kommerzielle Dienstleistungen in seinem Fachgebiet. Es koordiniert
+das Landeskartenwerk, übt die Oberleitung und Oberaufsicht für die amtliche Vermessung aus, stellt die geologische Landesaufnahme sicher und erbringt kommerzielle Dienstleistungen in seinem Fachgebiet. Es koordiniert
 die Datenbedürfnisse der Bundesverwaltung im Bereich der geografischen
 Informationssysteme, indem es ein Kompetenzzentrum führt; dieses ist weisungsberechtigt.
 
@@ -447,8 +441,7 @@ Bundesamt für Bevölkerungsschutz verfolgt entsprechend den politischen
 Vorgaben folgende Ziele:
 a.
 
-Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem
-umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
+Es trägt in Zusammenarbeit mit den Kantonen und Gemeinden zu einem umfassenden Schutz der Bevölkerung, ihrer Lebensgrundlagen und der Kulturgüter vor den Auswirkungen von Katastrophen, Notlagen und bewaffneten Konflikten bei.
 
 b.
 
@@ -458,14 +451,24 @@ bei.
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Bevölkerungsschutz fol-
 
 gende Funktionen wahr:
-
-9
-10
-
 a.
+
+10
+11
+12
 
 Es erkennt Bedrohungen und Gefahren für die Bevölkerung, ihrer Lebensgrundlagen und die Kulturgüter, entwickelt Strategien und Technologien zu
 deren Abwehr und sorgt für die entsprechende Forschung und Entwicklung.
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
+Fassung gemäss Ziff. II 2 der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5441).
+
+7
+
+172.214.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 b.
 
@@ -479,24 +482,14 @@ c.
 
 Es erarbeitet die Grundlagen für die Organisation und Verwaltung des Zivilschutzes, für die Ausbildung im Zivilschutz sowie für das Material und die
 Schutzbauten.
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
-Fassung gemäss Ziff. II 2 der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5441).
 
-7
-
-172.214.1
 d.
-
-Bundeskanzlei und eidgenössische Departemente
 
 Es überwacht den Vollzug der Bundesvorschriften über den Zivilschutz
 durch die Kantone und unterstützt sie bei der Ausbildung und beim Einsatz
 der Organisationen des Bevölkerungsschutzes.
 
-e.11 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen
-Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen
-technischen Infrastrukturen zur Verfügung stellt.
+e.13 Es ermöglicht die Verbreitung von Informationen in ausserordentlichen Lagen, indem es beim Ausfall der zivilen ordentlichen Mittel die nötigen technischen Infrastrukturen zur Verfügung stellt.
 
 8. Abschnitt: Bundesamt für Sport
 Art. 15
@@ -508,6 +501,11 @@ vielfältige und nachhaltige Entwicklung des Jugend-, Erwachsenen- und Seniorens
 2 Zur Verfolgung dieser Ziele nimmt das Bundesamt für Sport folgende Funktionen
 
 wahr:
+
+13
+
+8
+
 a.
 
 Es entwickelt Ziele und Strategien zur Sportförderung und evaluiert deren
@@ -528,6 +526,12 @@ d.
 
 Es erbringt kommerzielle Nebenleistungen in seinem Fachgebiet.
 
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
+
+Organisationsverordnung für das VBS
+
+172.214.1
+
 3. Kapitel: Schlussbestimmungen
 Art. 16
 
@@ -538,7 +542,7 @@ Art. 17
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Organisationsverordnung vom 13. Dezember 199912 für das Eidgenössische
+1 Die Organisationsverordnung vom 13. Dezember 199914 für das Eidgenössische
 
 Departement für Verteidigung, Bevölkerungsschutz und Sport wird aufgehoben.
 2 Die Änderung bisherigen Rechts findet sich im Anhang.
@@ -548,32 +552,26 @@ Art. 18
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-11
-12
 
-8
+14
 
-Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5257).
 [AS 2000 330, 2001 124 Art. 12 Abs. 3, 2002 723 Anh. 2 Ziff. 1 1453, 2003 237]
-
-Organisationsverordnung für das VBS
-
-172.214.1
-Anhang
-(Art. 17 Abs.2)
-
-Änderung bisherigen Rechts
-Der Anhang RVOV13 wird wie folgt geändert:
-...
-
-13
-
-SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 9
 
 172.214.1
 
+Bundeskanzlei und eidgenössische Departemente
+
+Anhang
+(Art. 17 Abs. 2)
+
+Änderung bisherigen Rechts
+Der Anhang RVOV15 wird wie folgt geändert:
+...
+
+15
+
 10
 
-Bundeskanzlei und eidgenössische Departemente
+SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
