@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er novembre 2007)
+du 7 décembre 1998 (Etat le 1er décembre 2007)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -776,7 +776,7 @@ du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889)
 le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le
 ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O du DFE du
-20 sept. 2007 (RO 2007 4521) et de l’OFAG du 23 oct. 2007 (RO 2007 5047).
+20 sept. 2007 (RO 2007 4521) et de l’OFAG du 23 nov. 2007 (RO 2007 6221).
 
 13
 
@@ -1909,13 +1909,6 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
 0505.9011
 0511.9919
 0713.1011
@@ -1967,6 +1960,10 @@ du tarif
 1107.1013
 1107.2013
 
+Droit de
+douane
+[1]
+
 12.00
 11.00
 0.00
@@ -2012,11 +2009,14 @@ du tarif
 10.35
 10.35
 10.35
-32.75
+23.55 *
 10.35
 0.00
 0.00
 2.00
+
+Numéro
+du tarif
 
 0508.0091
 0708.9010
@@ -2098,7 +2098,7 @@ douane
 0.00
 0.00
 43.00
-0.00
+3.00 *
 0.95
 3.35
 0.00
@@ -2107,19 +2107,19 @@ douane
 0.00
 0.00
 0.00
-2.00
-2.00
+5.00 *
+5.00 *
 3.00
 1.00
+5.00 *
+7.00 *
+5.00 *
+11.00 *
+8.00 *
 2.00
-4.00
-2.00
-8.00
-4.00 *
-2.00 *
-7.00
-90.80
-18.00
+10.00 *
+82.70 *
+0.00 *
 0.00
 0.00
 0.00
@@ -2183,7 +2183,7 @@ douane
 [1]
 
 0.00
-0.00
+3.00 *
 1.25
 0.00
 0.00
@@ -2207,15 +2207,15 @@ douane
 0.00
 45.90
 0.85
-0.00
+0.30 *
 0.00
 0.00
 0.95
-0.00 *
+0.00
 0.35
 0.00
-2.00
-2.00 *
+5.00 *
+5.00 *
 4.85
 4.85
 10.35
@@ -2226,8 +2226,8 @@ douane
 10.35
 37.00
 10.35
-78.05
-27.00
+68.15 *
+8.00 *
 10.00
 16.00
 1.00
@@ -2292,7 +2292,7 @@ douane
 [1]
 
 11.00
-0.00
+3.00 *
 0.00
 0.35
 0.00
@@ -2315,28 +2315,28 @@ douane
 0.00
 42.00
 0.00
-0.00
+0.75 *
 0.95
 3.35
 0.95
 9.00
-0.00 *
+0.00
 57.00
 0.95
-0.00
-2.00
+2.00 *
 2.00
 5.00 *
+8.00 *
 10.00
-4.00
+7.00 *
 3.00
 13.00
 5.00
 13.00
-1.00
+4.00 *
 5.00
-71.70
-20.00
+60.90 *
+10.00 *
 12.00
 0.00
 0.00
@@ -2572,7 +2572,7 @@ douane
 12.00
 20.00
 0.00
-7.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -2891,21 +2891,14 @@ douane
 14.00
 0.00
 0.00
-0.00 *
+0.00
 1.00
 0.00
 2.00
 0.00
-167.00
+163.45 *
 18.00
 0.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -2925,27 +2918,23 @@ douane
 2309.9082
 3809.1010
 
-23.00
-0.00
-0.00
-2.00
-0.00
-0.00
-6.00
-0.00
-2.00
-24.00
+Numéro
+du tarif
 
-2301.1019
-2302.4030
-2303.1012
-2304.0010
-2306.3010
-2306.6010
-2308.0030
-2309.9011
-2309.9089
-3823.1110
+23.00 2301.1019
+0.00 2302.4030
+0.00 2303.1012
+0.00 * 2304.0010
+0.00 2306.3010
+0.00 2306.6010
+6.00 2308.0030
+0.00 2309.9011
+0.55 * 2309.9089
+24.00 3823.1110
+
+Droit de
+douane
+[1]
 
 24.00
 1.00
@@ -2954,8 +2943,8 @@ douane
 0.00
 0.00
 3.00
-2.00
-2.00
+0.55 *
+0.55 *
 11.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -5334,7 +5323,7 @@ al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l�
 ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. I de l’O du DFE du 30 janv. 2007
 (RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I des O de
 l’OFAG du 14 juin 2007 (RO 2007 2949), du 23 août 2007 (RO 2007 4131) et le ch. I de
-l'O du DFE du 17 oct. 2007 (RO 2007 4971).
+l’O du DFE du 17 oct. 2007 (RO 2007 4971).
 
 916.01
 
