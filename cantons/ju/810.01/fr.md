@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48330/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/48331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -118,26 +118,61 @@ insèrent l’éducation à la santé dans les programmes obligatoires des
 Moyens
 
 Art. 8 1 La prévention est réalisée, notamment par :
-a) la diffusion d’informations touchant au maintien et à la protection de la
-santé;
+a)
+
+la diffusion d’informations touchant au maintien et à la protection de
+la santé;
 b) le soutien apporté aux activités de prévention déployées par les
 ligues de santé et autres institutions privées;
 c) la collaboration active avec les dispensateurs de soins;
-d) l’activité des responsables de l’éducation à la santé, en particulier de
-la médecine et de la médecine dentaire scolaires et de la police
+d) l’activité des responsables de l’éducation à la santé, en particulier
+de la médecine et de la médecine dentaire scolaires et de la police
 sanitaire;
 e) le soutien apporté à la création et au fonctionnement de centres de
 santé régionaux;
-f) la lutte contre les toxicomanies (tabac, alcool, stupéfiants,
+f)
+la lutte contre les toxicomanies (tabac, alcool, stupéfiants,
 médicaments);
 g) les mesures visant à réduire les accidents;
 h) l’encouragement à la pratique populaire du sport;
-i) la promotion et le soutien de la recherche en matière de prévention.
+i)
+la promotion et le soutien de la recherche en matière de prévention.
+28)
+le dépistage précoce des problèmes de santé;
+j)
+k)28) la recherche épidémiologique.
 2
 
 L’Etat collabore avec tous les milieux intéressés. II veille à la
 coordination et à l’utilisation judicieuse des ressources humaines et
 matérielles existantes.
+Registres et
+statistiques
+
+Art. 8a28) 1 L'Etat peut mettre en place des registres, des statistiques et
+d'autres moyens de mesure destinés au dépistage précoce des
+problèmes de santé et à la recherche épidémiologique.
+2
+
+Les dispensateurs de soins sont tenus de participer à l'établissement
+des registres, des statistiques et des autres moyens de mesure en
+fournissant les données nécessaires, conformément à l'alinéa 3 et aux
+instructions de l'autorité compétente.
+
+3
+
+Excepté les cas dans lesquels a été délivrée une autorisation habilitant
+à recevoir communication de données qui n'ont pas été rendues
+anonymes, conformément à l'ordonnance fédérale du 14 juin 1993
+concernant les autorisations de lever le secret professionnel en matière
+de recherche médicale30), et ceux dans lesquels le secret médical a été
+levé, les données personnelles sont communiquées après avoir été
+rendues anonymes.
+
+3
+
+810.01
+
 SECTION 3 : Lutte contre les maladies transmissibles, dangereuses
 ou très répandues
 Autorité
@@ -164,10 +199,8 @@ créées dans le but :
 a) d’assumer la prophylaxie des maladies transmissibles;
 b) de prendre en charge, de traiter les personnes atteintes et d’éviter
 leur exclusion sociale;
-3
-
-810.01
 c) d'assister les personnes soignées ambulatoirement.
+
 Vaccinations et
 analyses
 
@@ -191,6 +224,10 @@ Art. 1322) 1 Le Service de la santé arrête, dans le cadre des limites
 budgétaires, les montants utilisés aux fins de prévention, d'éducation à la
 santé et de lutte contre les maladies transmissibles, dangereuses ou très
 répandues.
+
+4
+
+810.01
 2
 
 Il établit chaque année un rapport à l'attention du Gouvernement sur les
@@ -217,10 +254,6 @@ Catastrophes
 Art. 16 L’Etat se donne les moyens de faire face aux catastrophes
 naturelles et écologiques et aux accidents majeurs.
 
-4
-
-810.01
-
 Service sanitaire
 coordonné
 
@@ -246,6 +279,11 @@ dangers menaçant la santé humaine.
 
 Toute intervention d’un organe de police sanitaire doit reposer sur une
 base légale et être proportionnée à l’ampleur du danger concret.
+
+5
+
+810.01
+
 Tâches
 communales
 
@@ -269,13 +307,9 @@ h) la sépulture ou la crémation des personnes décédées;
 i) l’élimination des eaux usées et des déchets.
 3
 
-Les communes peuvent se grouper en vue d’accomplir ces tâches.
-
-5
-
-810.01
-
 Moyens
+
+Les communes peuvent se grouper en vue d’accomplir ces tâches.
 
 Art. 21 1 L’autorité communale accomplit ses tâches de police sanitaire
 en procédant aux contrôles et inspections nécessaires.
@@ -302,15 +336,19 @@ Art. 23 Si un danger pour la santé, grave, imminent et impossible à
 détourner autrement, est établi, le Département prend toutes les
 mesures indispensables. II peut en particulier :
 a) interdire ou suspendre des activités;
+
+6
+
+810.01
 b) évacuer ou interdire l’accès à des immeubles, installations ou à
 d’autres zones dangereuses du territoire;
 c) interdire ou limiter la circulation des personnes et des biens;
 d) informer la population en cas de catastrophe.
 CHAPITRE IV : Soins
 SECTION 1 : Dispositions générales et droits des patients
-
 Dispensateurs
-de soins27)
+27)
+de soins
 
 Art. 24 1 Les dispensateurs de soins relèvent du secteur public (art. 33 à
 41) ou du secteur privé (art. 42 à 58).
@@ -320,13 +358,9 @@ Ils dispensent les soins conformément aux règles qui suivent et veillent
 au respect et à la dignité de la personne soignée.
 3
 
-…26)
-
-6
-
-810.01
-
 Médiateur
+
+…26)
 
 Art. 24a25) 1 Le Gouvernement nomme un médiateur auquel les patients
 peuvent s'adresser pour se plaindre d'une violation des droits qui leur
@@ -353,6 +387,11 @@ bienfaits et les risques éventuels;
 c) les moyens de conservation de la santé et de prévention des
 maladies;
 d) les conséquences économiques du traitement.
+
+7
+
+810.01
+
 2
 
 L'information peut exceptionnellement être soustraite au patient lorsqu'il
@@ -379,11 +418,6 @@ intérêts vitaux de la collectivité l’exigent.
 
 En cas de soins usuels et non invasifs, le consentement du patient peut
 être tacite.
-
-7
-
-810.01
-
 3
 
 Un patient capable de discernement peut à tout moment refuser ou
@@ -414,6 +448,11 @@ du contrat de mandat gratuit.
 
 Les directives anticipées peuvent être modifiées ou annulées à tout
 moment par leur auteur sans limitation de forme.
+
+8
+
+810.01
+
 2. Effets
 
 Art. 26c25) 1 Chaque dispensateur de soins doit respecter la volonté que
@@ -433,11 +472,6 @@ existe un conflit d’intérêts entre le patient et son représentant
 thérapeutique, il doit saisir l’autorité tutélaire. En cas d'urgence, le
 dispensateur de soins doit agir conformément aux intérêts objectifs du
 patient, en tenant compte de la volonté présumée de celui-ci.
-
-8
-
-810.01
-
 c) Personne
 incapable de
 discernement
@@ -472,6 +506,11 @@ soignée.
 
 Sont réservées les dispositions légales, conventionnelles et tarifaires
 des assurances sociales.
+
+9
+
+810.01
+
 Accès au dossier
 
 Art. 28 1 Chacun a le droit de connaître les données objectives de son
@@ -493,11 +532,6 @@ soins, ou peut en interdire la transmission.
 Le cas échéant, le nouvel intervenant veille, dans la mesure du
 possible, à assurer la continuité du traitement et à éviter la répétition
 inutile d’examens.
-
-9
-
-810.01
-
 Mesures de
 contrainte
 
@@ -527,6 +561,11 @@ l’isolement, la contention et la limitation des contacts avec l’extérieur.
 
 Le médecin responsable peut déléguer cette prérogative à un autre
 dispensateur de soins de l’établissement.
+
+10
+
+810.01
+
 Modalités et
 protection des
 patients
@@ -546,10 +585,6 @@ représentant légal, ses proches ou un conseiller accompagnant peuvent
 s’adresser au médecin cantonal pour demander l’interdiction ou la levée
 des mesures de contrainte. Le médecin cantonal décide si la plainte a
 effet suspensif dès réception de celle-ci.
-
-10
-
-810.01
 
 3
 
@@ -581,6 +616,11 @@ médecin cantonal de statuer sur les plaintes relatives aux mesures de
 contrainte (art. 28b, al. 2);
 d) procéder à des inspections et à des contrôles destinés à assurer le
 respect des dispositions générales relatives aux droits des patients.
+
+11
+
+810.01
+
 2
 
 Lorsqu'elle statue au sens de l'alinéa 1, lettre c, la commission constate
@@ -597,11 +637,6 @@ représentant des professions de la santé et un juriste. Le Gouvernement
 règle en outre le détail de ses compétences et la procédure de plainte.
 Le médiateur nommé conformément à l’article 24a est membre de cette
 commission, avec voix consultative.
-
-11
-
-810.01
-
 Médiation et
 plainte à la
 commission de
@@ -649,6 +684,10 @@ d'organes27)
 Art. 31 1 Les prélèvements de tissus et d’organes d’une personne
 décédée sont autorisés moyennant le consentement exprès du défunt ou
 de ses proches.
+
+12
+
+810.01
 2
 
 L’Etat soutient des campagnes d’information concernant les dons
@@ -668,9 +707,6 @@ effet.
 
 La législation pénale demeure réservée.
 
-12
-
-810.01
 4
 
 Les proches parents peuvent obtenir le résultat de l’autopsie, sauf si le
@@ -705,6 +741,11 @@ Dans son plan sanitaire, I’Etat tient compte de la complémentarité des
 services de soins et favorise les prises en charge qui permettent de
 réduire les placements en institutions et correspondent aux besoins des
 personnes soignées.
+
+13
+
+810.01
+
 2. Soins à
 domicile
 Mission
@@ -734,10 +775,6 @@ b) la promotion de la santé, notamment par des actions de prévention et
 d’éducation;
 c) l’engagement du personnel;
 d) la gestion administrative du service;
-
-13
-
-810.01
 e) la collaboration avec l’entourage du patient et les autres intervenants
 à domicile (médecins, aides familiales, aides de ménage, assistants
 sociaux, ligues de santé, etc.).
@@ -764,7 +801,24 @@ Service de la
 santé
 
 Art. 38 Le Service de la santé est chargé :
+a) de la surveillance générale des services de soins à domicile;
+b) de l’application et du respect de la planification cantonale;
+c) de l’approbation des comptes et budgets des services;
+d) de la fixation du statut et des conditions de travail du personnel;
+e) de l’approbation des effectifs des services;
+f) de la détermination des principes et des tarifs de facturation aux
+patients;
 
+14
+
+810.01
+g) de la conclusion d’une convention-cadre avec les caisses-maladie
+sous réserve de l’approbation du Gouvernement;
+h) de la détermination des directives et/ou de la ratification des
+conventions de collaboration entre les homes médicalisés, les
+hôpitaux ou d’autres services de soins;
+i) de la coordination générale des soins à domicile avec les autres
+services publics ou privés concernés.
 Financement
 
 Art. 3921) L’Etat assume le financement des soins à domicile.
@@ -774,31 +828,11 @@ Délégation
 Art. 40 1 Le Gouvernement règle par voie d’ordonnance les modalités
 de surveillance, de subventionnement et de gestion des services de
 soins à domicile.
-
-a) de la surveillance générale des services de soins à domicile;
-b) de l’application et du respect de la planification cantonale;
-c) de l’approbation des comptes et budgets des services;
-d) de la fixation du statut et des conditions de travail du personnel;
-e) de l’approbation des effectifs des services;
-f) de la détermination des principes et des tarifs de facturation aux
-patients;
-g) de la conclusion d’une convention-cadre avec les caisses-maladie
-sous réserve de l’approbation du Gouvernement;
-h) de la détermination des directives et/ou de la ratification des
-conventions de collaboration entre les homes médicalisés, les
-hôpitaux ou d’autres services de soins;
-i) de la coordination générale des soins à domicile avec les autres
-services publics ou privés concernés.
-
 2
 
-…7)
-
-14
-
-810.01
-
 3. Etablissements hospitaliers
+
+…7)
 
 Art. 41 1 La construction et l’exploitation des établissements hospitaliers
 sont régies par la loi sur les hôpitaux8).
@@ -824,6 +858,10 @@ L’ouverture et l’exploitation d’institutions privées dispensant des soins
 ainsi que l’exercice des professions sanitaires déterminées par la loi,
 sont soumis à autorisation dans le but de protéger le public.
 
+15
+
+810.01
+
 2. Hôpitaux
 privés
 
@@ -844,15 +882,12 @@ et les professions de la santé.
 Professions
 médicales
 
-Art. 45 Les professions médicales sont les suivantes :
+Art. 4529) Les professions médicales sont les suivantes :
 a) médecin;
-b) médecin-vétérinaire;
-c) médecin-dentiste;
-d) pharmacien.
-
-15
-
-810.01
+b) vétérinaire;
+c) dentiste;
+d) pharmacien;
+e) chiropraticien.
 
 Professions de
 la santé
@@ -863,7 +898,7 @@ ambulancier;
 b)
 chef de laboratoire d’analyses médicales;
 c)
-chiropraticien;
+…31)
 d)
 diététicien;
 e)
@@ -876,14 +911,14 @@ h)
 logopédiste-orthophoniste;
 i)
 opticien;
+29)
 j)
-pédicure;
+podologue, pédicure-podologue;
 k)
 physiothérapeute;
 l)
 psychomotricien;
-17)
-m) psychologue-psychothérapeute;
+m)17) psychologue-psychothérapeute;
 n)
 sage-femme;
 o)
@@ -898,6 +933,11 @@ r)18) hygiéniste dentaire.
 Le Gouvernement peut soumettre, par voie d’ordonnance, l’exercice
 d’autres professions de la santé à l’octroi d’une autorisation si un intérêt
 public le justifie.
+
+16
+
+810.01
+
 b) Autorisation
 Principe
 
@@ -922,9 +962,6 @@ Octroi
 
 Art. 48 1 L’autorisation d’exercer une profession médicale est délivrée
 par le Département.
-16
-
-810.01
 2
 
 Le Service de la santé délivre l’autorisation d’exercer une profession de
@@ -956,6 +993,11 @@ professionnelle concernée.
 
 Le diplôme fédéral est exigé pour la pratique des professions de la
 santé dont la formation est sanctionnée par un tel diplôme.
+
+17
+
+810.01
+
 Refus
 
 Art. 51 L’autorisation peut être refusée si le requérant :
@@ -982,11 +1024,6 @@ Elle peut aussi être retirée lorsque l’intéressé a fait preuve d’incapac
 ou de négligence grave dans l’exercice de sa profession; le retrait a lieu
 sans préjudice des sanctions pénales qui pourraient être éventuellement
 prises à l’encontre de l’intéressé.
-
-17
-
-810.01
-
 3
 
 Dans des cas de moindre gravité, le Département peut prononcer un
@@ -1019,6 +1056,9 @@ I’intéressé ou le médecin cantonal les en délie expressément.
 Ils sont tenus de s’acquitter des obligations qui découlent de la
 médecine légale et de la police sanitaire et de soutenir les autorités qui
 assument des tâches relatives à la santé publique.
+18
+
+810.01
 4
 
 Le Gouvernement, par voie d’ordonnance, détermine les conditions
@@ -1045,10 +1085,6 @@ naturelles
 Art. 55 L’Etat favorise, par une information adéquate, le recours à des
 pratiques médicales naturelles, si elles sont exercées par des médecins
 jouissant d’une autorisation.
-
-18
-
-810.01
 
 Approvisionnement en
 médicaments
@@ -1081,6 +1117,10 @@ professionnel la personne qui y est tenue en raison de sa profession.
 Le médecin cantonal décide sur proposition de la personne tenue au
 secret professionnel; il n’est pas lié par cette proposition.
 
+19
+
+810.01
+
 SECTION 4 : Formation
 Principe
 
@@ -1106,13 +1146,9 @@ Art. 62
 II encourage les associations professionnelles et les
 établissements de soins à développer la formation continue et le
 perfectionnement de leurs membres ou collaborateurs.
-
-19
-
-810.01
-
 CHAPITRE V : Tâches et organes de I’Etat et des communes
 SECTION 1 : Participation des milieux intéressés
+
 Collaboration,
 consultation
 
@@ -1140,6 +1176,9 @@ L’Etat organise et favorise la prévention.
 
 L’Etat arrête l’organisation de la médecine du travail.
 
+20
+
+810.01
 4
 
 L’Etat fixe, par voie d’ordonnance, les tâches des autorités
@@ -1164,9 +1203,6 @@ clinique dentaire scolaire sont portés à la répartition des charges de
 l'action sociale, conformément à la loi concernant la péréquation
 financière12).19)
 
-20
-
-810.01
 9
 
 L’Etat peut créer, par voie de décret, d’autres institutions sanitaires
@@ -1199,6 +1235,11 @@ Les communes prennent les mesures de lutte contre la propagation des
 maladies transmissibles; en cas d’épidémie grave, l’autorité communale
 prend les mesures d’urgence, en collaboration avec les organes de I’Etat
 et le corps médical.
+
+21
+
+810.01
+
 3
 
 Dans le cadre de la législation cantonale, les communes collaborent à
@@ -1221,10 +1262,6 @@ ou l’isolement des personnes âgées.
 6
 
 …20)
-
-21
-
-810.01
 
 SECTION 3 : Organes de la santé publique
 Organes de l'Etat
@@ -1249,8 +1286,12 @@ commune
 Art. 67 Le règlement communal, ou à défaut une ordonnance cantonale
 (art. 64, al. 4), désigne les organes communaux compétents en matière
 de santé et de salubrité publiques.
-SECTION 4 : Répartition des charges
 
+22
+
+810.01
+
+SECTION 4 : Répartition des charges
 Répartition des
 charges
 
@@ -1267,12 +1308,8 @@ recours
 Art. 69 Les décisions prises sur la base de la présente loi sont
 susceptibles d’opposition et de recours conformément au Code de
 procédure administrative.
-
-22
-
-810.01
-
 SECTION 2 : Mesures répressives
+
 Peines
 
 Art. 70 1 Celui qui exerce, sans autorisation et contre rémunération, une
@@ -1302,6 +1339,10 @@ Exécution
 
 Art. 72 1 Le Gouvernement est chargé de l’exécution de la présente loi;
 il édicte les dispositions nécessaires.
+
+23
+
+810.01
 2
 
 II règle notamment, par voie d’ordonnance :
@@ -1320,16 +1361,13 @@ a) la loi du 26 octobre 1978 concernant l’exercice des professions
 médicales;
 b) la loi du 26 octobre 1978 relative aux mesures à prendre contre la
 tuberculose;
-
-23
-
-810.01
 c) la loi du 26 octobre 1978 portant création de ressources financières
 pour lutter contre la tuberculose, la poliomyélite, les affections
 rhumatismales et d’autres maladies de longue durée;
 d) le décret du 6 décembre 1978 concernant les subsides de I’Etat en
 faveur de la lutte contre la poliomyélite, les affections rhumatismales
 et d’autres maladies de longue durée.
+
 Modification du
 droit en vigueur
 
@@ -1360,6 +1398,11 @@ Art. 76 1 Les personnes autorisées, avant l’entrée en vigueur de la
 présente loi, à exercer leur profession ou une activité actuellement
 soumise à la loi du 26 octobre 1978 concernant l’exercice des
 professions médicales, demeurent au bénéfice de cette autorisation.
+
+24
+
+810.01
+
 2
 
 Elles sont tenues de se conformer aux exigences de la présente loi
@@ -1374,13 +1417,18 @@ nouvellement soumise à autorisation doivent présenter une demande
 d’autorisation dans les six mois qui suivent l’entrée en vigueur de
 l’ordonnance relative à la profession dont il s’agit.
 
+3. Chiropraticiens
+
+Art. 77a28) Les chiropraticiens au bénéfice d'une autorisation de
+pratiquer à titre indépendant, délivrée par le Service de la santé, au
+moment de l'entrée en vigueur de la modification de l'article 45 sont
+tenus de présenter une demande d'autorisation au Département de la
+Santé et des Affaires sociales dans les six mois qui suivent l'entrée en
+vigueur de ladite modification.
+
 Référendum
 
 Art. 78 La présente loi est soumise au référendum facultatif.
-
-24
-
-810.01
 
 Entrée en
 vigueur
@@ -1394,18 +1442,25 @@ La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
 
 1)
+2)
+3)
+
+4)
 
 RSJU 101
 Loi fédérale sur les épidémies (RS 818.101)
-3)
 Ordonnance fédérale concernant la préparation du service sanitaire coordonné
 (RS 501.31) et ordonnance fédérale sur l'organe de coordination sanitaire fédéral
 (RS 501.32)
-4)
 RSJU 175.1
+
+25
+
+810.01
+
 5)
+
 RSJU 213.32
-6)
 RSJU 170.41
 7)
 Les effets de l'art. 40, al. 2, ont été suspendus par la section 2 de la loi du 20 octobre
@@ -1442,14 +1497,7 @@ péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 20)
 Abrogé par l'article 43, alinéa 5, de la loi du 20 octobre 2004 concernant la
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
-2)
-
-25
-
-810.01
-
 21)
-
 Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
 1er mars 2005
 22)
@@ -1472,5 +1520,17 @@ Abrogé par la section 1 de la loi du 20 décembre 2006 sur les droits des patie
 27)
 Nouvelle teneur selon la section 1 de la loi du 20 décembre 2006 sur les droits des
 patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
+28)
+Introduit(e) par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
+décembre 2007
+29)
+Nouvelle teneur selon le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
+décembre 2007
+30)
+RS 235.154
+31)
+Abrogée par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
+décembre 2007
+6)
 
 26
