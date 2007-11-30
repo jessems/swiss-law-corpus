@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/51932/de"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/51934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -26,63 +26,60 @@ I. Grundlagen
 
 Zuständigkeit
 
-Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März
-2002 3 (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
-1
+1 Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März
 
-Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial,
+2002 3 (Gesetz). Bei Gemeindefusionen ist das Justiz- und Sicherheitsdepartement zuständig.
+
+2 Die Dienststelle Statistik berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial,
+
 den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und die
 Übergangsregelung, zuhanden des Finanzdepartementes und des Justiz- und Sicherheitsdepartementes. Sie
 wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
-2
-
 §2
 
 Wirkungsbericht
 
-In den Jahren 2005 und 2007 wird dem Grossen Rat jeweils in der zweiten Hälfte des Jahres Bericht
-erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist
-bei der Erarbeitung mit einzubeziehen.
-1
+1 Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier
 
-Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und
+Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung
+miteinzubeziehen. 3a
+
+2 Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und
+
 beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahresbeziehungsweise Vierjahresperiode.
-2
 
-Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die
+3 Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die
+
 Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
-3
 
 II. Ressourcenausgleich
 §3
 
 Ressourcenpotenzial
 
-Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den
-Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer nicht mitberücksichtigt.
-1
+1 Bei der Berechnung des Ressourcenpotenzials für die Erbschafts- und Schenkungssteuer wird der den
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die
+Gemeinden zustehende Betrag aus der Nachkommenserbschaftssteuer nicht mitberücksichtigt.
+
+2 Die Regierungsstatthalterin oder der Regierungsstatthalter überprüft die richtige Verbuchung der für die
+
 Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach
 Rücksprache mit der Gemeinde ausgeführt.
-2
 
-3
-
-Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. 4
+3 Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+4
 
 §4
 
 Mindestausstattung
 
-Für die Festlegung der Mindestausstattung der Gemeinden wird die mittlere Wohnbevölkerung in der
+1 Für die Festlegung der Mindestausstattung der Gemeinden wird die mittlere Wohnbevölkerung in der
+
 Dreijahresperiode nach Absatz 3 berücksichtigt.
-1
 
-Die Zuschläge für Gemeinden mit zentralörtlichen Funktionen im Sinn von § 5 Absatz 2 des Gesetzes
+2 Die Zuschläge für Gemeinden mit zentralörtlichen Funktionen im Sinn von § 5 Absatz 2 des Gesetzes
+
 betragen für
-2
-
 a.
 
 Sub- und Kleinzentren 6 Prozentpunkte,
@@ -92,15 +89,15 @@ c.
 
 das Hauptzentrum 25 Prozentpunkte.
 
-Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten
+3 Als massgebende Jahre im Sinn von § 5 Absatz 3 des Gesetzes gelten die Werte des fünften bis dritten
+
 Jahres vor dem Bezugsjahr. Es wird der mittlere Steuerfuss über diese drei Jahre nach der Definition nach § 4
 Absatz 3 des Gesetzes errechnet und mit dem mittleren Steuerfuss der Gemeinden über die gleiche Periode
 verglichen.
-3
 
-Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz 3
-des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
-4
+4 Für jeden Steuerhundertstel, um den der massgebliche Steuerfuss die vorgegebene Limite nach § 5 Absatz
+
+3 des Gesetzes unterschreitet, wird der Ressourcenausgleich des Auszahlungsjahres um fünf Prozent gekürzt.
 
 III. Lastenausgleich
 
@@ -110,25 +107,23 @@ III. Lastenausgleich
 
 Berechnung und Verteilung
 
-Für die Berechnung des topografischen Lastenausgleichs werden der Höhenmedian nach der Berechnung
+1 Für die Berechnung des topografischen Lastenausgleichs werden der Höhenmedian nach der Berechnung
+
 des Bundesamtes für Statistik, die landwirtschaftliche Nutzfläche und die bestockte Fläche gemäss der
 Arealstatistik der Schweiz, der Anteil der Personen im Landwirtschaftsgebiet gemäss eidgenössischer
 Volkszählung und die Bevölkerungszahl nach kantonaler Bevölkerungsstatistik (mittlere Wohnbevölkerung)
 berücksichtigt.
-1
 
-Bei der Berechnung des Indexes nach § 9 Absatz 3 des Gesetzes werden einerseits der Höhenmedian und
+2 Bei der Berechnung des Indexes nach § 9 Absatz 3 des Gesetzes werden einerseits der Höhenmedian und
+
 anderseits die landwirtschaftliche Nutzfläche und die bestockte Fläche je zu 50 Prozent gewichtet.
-2
 
-3
+3 Anspruchsberechtigt sind Gemeinden, deren Index 120 Punkte übersteigt.
 
-Anspruchsberechtigt sind Gemeinden, deren Index 120 Punkte übersteigt.
+4 Die Mittel des topografischen Lastenausgleichs werden an die anspruchsberechtigten Gemeinden zur Hälfte
 
-Die Mittel des topografischen Lastenausgleichs werden an die anspruchsberechtigten Gemeinden zur Hälfte
 nach der indexgewichteten landwirtschaftlichen Nutzfläche und der bestockten Fläche sowie zur Hälfte nach
 der indexgewichteten Bevölkerungszahl verteilt.
-4
 
 2. Soziodemografischer Lastenausgleich
 
@@ -136,62 +131,58 @@ der indexgewichteten Bevölkerungszahl verteilt.
 
 Bildungslasten
 
-Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der
+1 Für die Berechnung des Bildungslastenausgleichs werden die Zahl der Schülerinnen und Schüler in der
+
 Wohngemeinde in der Regel gemäss eidgenössischer Zählung am Stichtag des zweiten Jahres vor dem
 Bezugsjahr, die Bevölkerungszahlen nach kantonaler Bevölkerungsstatistik (ständige Wohnbevölkerung)
 sowie der Ressourcenindex des dritten bis fünften Jahres vor dem Bezugsjahr berücksichtigt. 5
-1
 
-Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird
+2 Der Anteil der Schülerinnen und Schüler in der obligatorischen Schulpflicht an der Wohnbevölkerung wird
+
 als Index der Schüler-Intensität berechnet. Der kantonale Mittelwert wird dabei als Basiswert verwendet und
 gleich 100 gesetzt. 5
-2
 
-Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der mit dem Index der
+3 Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der mit dem Index der
+
 Schüler-Intensität gewichteten Bevölkerungszahl.
-3
 
-Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent übersteigt und deren
+4 Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent übersteigt und deren
+
 Ressourcenindex höchstens 100 Prozent beträgt.
-4
 
-Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und 100 Prozent werden
+5 Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und 100 Prozent werden
+
 die Beiträge im Bildungslastenausgleich linear um 0 bis 100 Prozent gekürzt.
-5
-
 §7
 
 Lasten aus der Bevölkerungszusammensetzung
 
-Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gestellte Betrag wird zur
+1 Der für höhere Lasten aus der Bevölkerungszusammensetzung zur Verfügung gestellte Betrag wird zur
+
 Hälfte an jene Gemeinden entrichtet, deren Anteil der ausländischen Wohnbevölkerung 115 Prozent des
 kantonalen Mittels übersteigt, und zur Hälfte an jene Gemeinden, deren Anteil der Wohnbevölkerung, die
 das 80. Altersjahr überschritten hat, 115 Prozent des kantonalen Mittels übersteigt. Es wird je ein
 entsprechender Index berechnet, wobei der kantonale Mittelwert als Basiswert dient und gleich 100 gesetzt
 wird.
-1
 
-Für die Feststellung der Personenanteile ist die kantonale Bevölkerungsstatistik massgebend (mittlere
+2 Für die Feststellung der Personenanteile ist die kantonale Bevölkerungsstatistik massgebend (mittlere
+
 Wohnbevölkerung).
-2
 
-Der Anteil der einzelnen Gemeinden bemisst sich nach der mit dem jeweiligen Index gewichteten
+3 Der Anteil der einzelnen Gemeinden bemisst sich nach der mit dem jeweiligen Index gewichteten
+
 Wohnbevölkerung (mittlere Wohnbevölkerung gemäss kantonaler Bevölkerungsstatistik).
-3
-
 §8
 
 Lasten aus der Infrastruktur
 
-Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird zur Hälfte an die
+1 Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird zur Hälfte an die
+
 Gemeinden mit einem hohen Anteil an Wegpendlerinnen und Wegpendlern an der Wohnbevölkerung
 entrichtet und zu je einem Viertel an die Gemeinden mit hoher Arbeitsplatzdichte sowie an die Gemeinden
 mit einem hohen Anteil an Zupendlerinnen und Zupendlern an der Wohnbevölkerung.
-1
 
-2
-
-Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
+2 Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
 
 a.
 
@@ -207,13 +198,13 @@ Arbeitsplatzdichte),
 e. die Wohnbevölkerung gemäss eidgenössischer Volkszählung (Berechnung der Anteile der
 Zupendlerinnen und Zupendler bzw. der Wegpendlerinnen und Wegpendler).
 
-Es wird für die drei Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als
-Basiswert verwendet und gleich 100 gesetzt.
-3
+3 Es wird für die drei Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als
 
-Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die
+Basiswert verwendet und gleich 100 gesetzt.
+
+4 Anspruchsberechtigt sind Gemeinden, deren jeweilige Indizes die Werte von 105 Punkten übersteigen. Die
+
 Verteilung erfolgt anhand der mit den jeweiligen Indizes gewichteten Wohnbevölkerung.
-4
 
 3. Finanzierung des Lastenausgleichs
 
@@ -248,14 +239,13 @@ nachhaltig gestärkt werden. Sie können in der Regel nur als einmalige Beiträg
 
 Gesuche
 
-Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen
+1 Die Gesuche der Gemeinden sind beim zuständigen Departement einzureichen und haben alle notwendigen
+
 Informationen und Unterlagen zu enthalten.
-1
 
-Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des
+2 Das Departement prüft unter Mitwirkung der Regierungsstatthalterin oder des Regierungsstatthalters des
+
 entsprechenden Amtes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
-2
-
 § 13 7
 
 Prüfung der Wirkung
@@ -289,6 +279,7 @@ g. Aufteilung der Mittel auf den topografischen Lastenausgleich sowie den soziod
 Lastenausgleich und dessen drei Teilbereiche nach § 11 Absatz 2 des Gesetzes,
 h. Verteilung der Beiträge für den Abbau von Schulden in den Gemeinden nach § 21 Absatz 4 des
 Gesetzes,
+
 i.
 
 Änderung dieser Verordnung durch den Regierungsrat.
@@ -297,21 +288,15 @@ i.
 
 Interessenvertretung
 
-1
+1 Der Verband Luzerner Gemeinden wählt eine Finanzausgleichsdelegation.
 
-Der Verband Luzerner Gemeinden wählt eine Finanzausgleichsdelegation.
+2 Die Finanzausgleichsdelegation vertritt die Interessen der Gemeinden.
 
-2
+3 Der Verband Luzerner Gemeinden sorgt dafür, dass alle wichtigen Gemeindegruppen, insbesondere auch
 
-Die Finanzausgleichsdelegation vertritt die Interessen der Gemeinden.
-
-Der Verband Luzerner Gemeinden sorgt dafür, dass alle wichtigen Gemeindegruppen, insbesondere auch
 jene, die an den Disparitätenabbau bezahlt, angemessen berücksichtigt werden.
-3
 
-4
-
-Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
+4 Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 
 VI. Übergangs- und Schlussbestimmungen
 
@@ -321,14 +306,13 @@ VI. Übergangs- und Schlussbestimmungen
 
 Berechnung
 
-Grundlage für die Berechnung der Verschuldung in den Gemeinden sind die Bestandesrechnungen der
+1 Grundlage für die Berechnung der Verschuldung in den Gemeinden sind die Bestandesrechnungen der
+
 Einwohner- und der Bürgergemeinden per 31. Dezember 2001.
-1
 
-Die Verschuldung entspricht der Differenz zwischen dem Fremdkapital (Kontogruppe 20) und dem
+2 Die Verschuldung entspricht der Differenz zwischen dem Fremdkapital (Kontogruppe 20) und dem
+
 Finanzvermögen (Kontogruppe 10) korrigiert um
-2
-
 a. allfällige durch das kantonale Schatzungsamt bestätigte Wertdifferenzen der Liegenschaften im
 Finanzvermögen,
 b. die vom Amt für Gemeinden oder von der Regierungsstatthalterin oder dem Regierungsstatthalter zur
@@ -341,16 +325,15 @@ die Vorschüsse und Verpflichtungen für Spezialfinanzierungen,
 
 d. die Bewertungsdifferenzen beim übrigen Verwaltungsvermögen nach Absatz 4.
 
-Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die
+3 Falls einzelne unter Absatz 2b aufgeführte Investitionen bis im Jahr 2008 nicht erstellt sind, wird die
+
 Zahlung für die Entschuldung im Jahr 2008 entsprechend korrigiert. Eine Restanz von den für den
 Schuldenabbau bewilligten 70 Millionen Franken wird auf die übrigen Gemeinden, die Beiträge zum Abbau
 von Schulden erhalten, aufgeteilt. Der Regierungsrat kann die Frist in begründeten Fällen verlängern. 8
-3
 
-Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert
+4 Verwaltungsvermögen, das ganz oder teilweise durch verursachergerechte Gebühren oder Taxen finanziert
+
 wird, ist dem Finanzvermögen wie folgt zuzurechnen:
-4
-
 a.
 
 Anlagen für die Abfallbeseitigung
@@ -388,33 +371,32 @@ geteilten Ressourcenindex.
 
 Berechnung
 
-Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den
+1 Die fusionierte Gemeinde erhält einen prozentualen Zuschlag bei der Mindestausstattung, welcher den
+
 Verlust, bezogen auf den Anspruch vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes
 berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue
 Gemeinde besitzstandsberechtigt ist.
-1
 
-Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die
+2 Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die
+
 Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen
 Beträge entsprechend der Entwicklung der einzelnen Gefässe angepasst.
-2
 
-Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde
+3 Falls sich durch die Fusion in der Summe ein negativer Finanzausgleichssaldo für die fusionierte Gemeinde
+
 ergibt, wird dieser ausbezahlt.
-3
 
-Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes
+4 Die Beiträge zum Ausgleich des Mittelverlustes vom und an den Ausgleichsfonds nach § 22 des Gesetzes
+
 bleiben unverändert. Die fusionierte Gemeinde erhält oder bezahlt die Summe der Ausgleichszahlungen der
 einzelnen Gemeinden vor der Fusion.
-4
 
-Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert.
+5 Die Beiträge an den Abbau von Schulden in den Gemeinden nach § 21 des Gesetzes bleiben unverändert.
+
 Die fusionierte Gemeinde erhält die Summe der Entschuldungsbeiträge der einzelnen Gemeinden vor der
 Fusion.
-5
 
 VII. Inkrafttreten
-
 § 19
 
 Inkrafttreten
@@ -432,6 +414,7 @@ Der Staatsschreiber: Viktor Baumeler
 2 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 3 SRL Nr. 610. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+3a Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Dezember 2007 (G 2007 380).
 4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33).
 5 Fassung gemäss Änderung vom 10. Juni 2003, in Kraft seit dem 1. Januar 2003 (G 2003 215).
@@ -1381,16 +1364,6 @@ Nr. der
 
 Ändernder Erlass
 
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
 1.
 2.
 3.
@@ -1409,6 +1382,22 @@ G 2007 33
 die Aufgaben der Departemente und der Staatskanzlei
 sowie die Gliederung der Departemente in Dienststellen,
 Änderung
+Änderung
+20. 11. 07
+—
+G 2007 380
+
+4.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
 
 1
 
@@ -1423,4 +1412,8 @@ Art der
 
 geändert
 geändert
+geändert
+
+§2
+
 geändert
