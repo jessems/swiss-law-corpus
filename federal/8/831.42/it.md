@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20070101-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.42
 
 (Legge sul libero passaggio)
-del 17 dicembre 1993 (Stato 28 marzo 2006)
+del 17 dicembre 1993 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34quater e 64 della Costituzione federale1;2
@@ -724,7 +724,7 @@ denza, gli istituti che gestiscono conti e polizze di libero passaggio e gli ass
 38
 39
 
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118 1142; FF 1996 I 1).
+Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998 (RU 1999 1118; FF 1996 I 1).
 Nuovo testo giusta il n. 30 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RS 211.231).
 Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° maggio 1999
@@ -808,8 +808,10 @@ Libero passaggio – LF
 
 Sezione 7: Applicabilità della LPP43
 Art. 2544
-Le disposizioni della LPP45 concernenti il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché
-l’assistenza amministrativa si applicano per analogia.
+
+Principio
+
+Le disposizioni della LPP45 concernenti l’utilizzazione sistematica del numero d’assicurato dell’AVS, il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché l’assistenza amministrativa si applicano per analogia.
 Art. 25a46
 
 Procedura in caso di divorzio
@@ -836,7 +838,6 @@ CE nonché per i loro familiari, in merito alle prestazioni comprese nel campo d
 applicazione della presente legge si applicano anche le disposizioni dell’Accordo del
 21 giugno 199950 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone
 (Accordo sulla libera circolazione), nella versione del Protocollo del 26 ottobre
-
 43
 44
 45
@@ -849,8 +850,8 @@ applicazione della presente legge si applicano anche le disposizioni dell’Acco
 
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2693; FF 2000 205).
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2693; FF 2000 205).
+Nuovo testo giusta il n. 10 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 RS 831.40
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118 1142; FF 1996 I 1).
@@ -858,7 +859,7 @@ RS 210
 RS 831.40
 Introdotta dal n. I 8 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092). Nuovo testo
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo
 giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 RS 0.142.112.681
@@ -1038,16 +1039,19 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° gennaio 199564
 
-Disposizione finale della modificazione del 18 dicembre 199865
+Disposizione finale della modifica del 18 dicembre 199865
 Gli articoli 24a e 24b della legge del 17 dicembre 199366 sul libero passaggio si
 applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o
 di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-Disposizioni finali della modificazione del 14 dicembre 2001 67
+Disposizioni finali della modifica del 14 dicembre 2001 67
 1 L’articolo 5a lettere a e b numero 1 entra in vigore 5 anni dopo l’entrata in vigore
 dell’Accordo del 21 giugno 199968 tra la Comunità europea e i suoi Stati membri, da
 una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle
 persone.
+2 L’articolo 5a lettere a e b numero 2 entra in vigore 5 anni dopo l’entrata in vigore
+dell’Accordo del 21 giugno 200169 di emendamento della Convenzione istitutiva
+dell’Associazione europea di libero scambio.
 
 63
 64
@@ -1055,6 +1059,7 @@ persone.
 66
 67
 68
+69
 
 16
 
@@ -1065,28 +1070,14 @@ RU 1999 1384
 RS 831.42
 RU 2002 685
 RS 0.142.112.681
+RS 0.632.31
 
 Libero passaggio – LF
 
 831.42
-
-2 L’articolo 5a lettere a e b numero 2 entra in vigore 5 anni dopo l’entrata in vigore
-dell’Accordo del 21 giugno 200169 di emendamento della Convenzione istitutiva
-dell’Associazione europea di libero scambio.
-
-69
-
-RS 0.632.31
-
-17
-
-831.42
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-
 Allegato
 
-Modificazione del diritto vigente
+Modifica del diritto vigente
 1. Il Codice civile70 è modificato come segue:
 Art. 89bis cpv. 471
 ...
@@ -1109,15 +1100,15 @@ Art. 362 cpv. 1
 71
 72
 
-18
-
 RS 210
 Questo disp. è ora abrogata.
-RS 220. Le modificazioni qui appresso sono inserite nel codice menzionato.
+RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
 
-Libero passaggio – LF
+17
 
 831.42
+
+Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 3. La legge federale del 25 giugno 198273 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità è modificata come segue:
@@ -1148,16 +1139,10 @@ Art. 72 cpv. 377
 76
 77
 
-RS 831.40. Le modificazioni qui appresso sono inserite nella LF menzionata.
+18
+
+RS 831.40. Le modifiche qui appresso sono inserite nella L menzionata.
 Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
 Questa disp. ha ora un nuovo testo.
-
-19
-
-831.42
-
-20
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Loi sur le libre passage, LFLP)"
 short: "LFLP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20070101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.42
 
 (Loi sur le libre passage, LFLP)
-du 17 décembre 1993 (Etat le 28 mars 2006)
+du 17 décembre 1993 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34quater et 64 de la constitution1,2
@@ -832,9 +832,12 @@ Section 7
 Applicabilité de la LPP44
 
 Art. 2545
-Les dispositions de la LPP46 sur le contentieux, le traitement et la communication de
-données personnelles, la consultation du dossier, l’obligation de garder le secret et
-l’entraide administrative sont applicables par analogie.
+
+Principe
+
+Les dispositions de la LPP46 sur l’utilisation systématique du numéro d’assuré AVS,
+le contentieux, le traitement et la communication de données personnelles, la consultation du dossier, l’obligation de garder le secret et l’entraide administrative sont
+applicables par analogie.
 Art. 25a47
 
 Procédure en cas de divorce
@@ -865,8 +868,8 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 831.40
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2693; FF 2000 219).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2693; FF 2000 219).
+Nouvelle teneur selon le ch. 10 de l'annexe à la LF du 23 juin 2006 ((Nouveau numéro
+d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 RS 831.40
 Introduit par le ch. 7 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
