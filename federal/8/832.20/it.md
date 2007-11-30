@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)"
 short: "LAINF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20070101-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.20
 
 (LAINF)
-del 20 marzo 1981 (Stato 13 giugno 2006)
+del 20 marzo 1981 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34bis della Costituzione federale1;2
@@ -341,7 +341,9 @@ Assicurazione contro gli infortuni
 3 Nel fissare l’importo massimo del guadagno assicurato conformemente all’artico-
 
 lo 18 LPGA15, il Consiglio federale determina i relativi proventi accessori e redditi
-sostitutivi.16 Esso emana disposizioni inerenti al guadagno assicurato in circostanze
+sostitutivi.16 In tal ambito, esso veglia affinché, di regola, almeno il 92 per cento, ma
+al massimo il 96 per cento dei lavoratori assicurati siano coperti per il guadagno
+integrale. Esso emana disposizioni inerenti al guadagno assicurato in circostanze
 particolari, segnatamente:
 a.
 
@@ -384,7 +386,6 @@ Ammontare
 
 all’80 per cento del guadagno assicurato.22 Essa è ridotta in proporzione in caso di
 incapacità lavorativa parziale.
-2 ...23
 
 15
 16
@@ -394,7 +395,6 @@ incapacità lavorativa parziale.
 20
 21
 22
-23
 
 6
 
@@ -410,13 +410,12 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003, in vigore dal 1�
 RS 830.1
 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
 
 832.20
 
 LF
 
+2 ...23
 3 Per il calcolo delle indennità giornaliere, il Consiglio federale allestisce tabelle
 vincolanti.
 
@@ -460,15 +459,16 @@ guadagno assicurato; esso è ridotto in proporzione in caso di invalidità parzi
 la vecchiaia e i superstiti (AVS) è assegnata una rendita complementare; questa
 corrisponde, in deroga all’articolo 69 LPGA29, alla differenza tra il 90 per cento del
 guadagno assicurato e la rendita AI o AVS, ma al massimo all’importo previsto per
-l’invalidità totale o parziale.30 La rendita complementare è fissata quando dette
+23
 24
 25
 26
 27
 28
 29
-30
 
+Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
@@ -479,8 +479,6 @@ diritto delle assicurazioni sociali (RS 830.1).
 Per. abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 diritto delle assicurazioni sociali (RS 830.1).
 RS 830.1
-Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 7
 
@@ -488,6 +486,7 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 Assicurazione contro gli infortuni
 
+l’invalidità totale o parziale.30 La rendita complementare è fissata quando dette
 rendite concorrono per la prima volta e adeguata solo in caso di eventuale modifica
 delle parti di rendita AI o AVS destinate ai familiari.
 3 Il Consiglio federale emana disposizioni particolareggiate, segnatamente circa il
@@ -542,13 +541,15 @@ riacquisterà la capacità di guadagno mercé l’assegnazione di un’indennit�
 cessano le prestazioni effettuate fino allora e l’assicurato riceve tale indennità, pari
 al massimo a tre volte il guadagno annuo assicurato.
 2 Eccezionalmente può essere erogata un’indennità unica oltre alla rendita ridotta.
-
+30
 31
 32
 33
 
 8
 
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Per. abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del
 diritto delle assicurazioni sociali (RS 830.1).
 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
@@ -1190,6 +1191,28 @@ Consultazione delle organizzazioni di datori di lavoro e di lavoratori
 Gli assicuratori devono consultare le organizzazioni interessate di datori di lavoro e
 di lavoratori in merito alla determinazione delle tariffe dei premi e alla relativa
 ripartizione in classi e gradi.
+Art. 60a80
+
+Numero d’assicurato dell’AVS
+
+Per adempiere i loro compiti legali, l’INSAI e gli assicuratori registrati secondo
+l’articolo 68 capoverso 2, nonché altri partecipanti all’esecuzione della presente
+legge, sono autorizzati a utilizzare sistematicamente il numero d’assicurato
+dell’AVS conformemente alle disposizioni della legge federale del 20 dicembre
+194681 sull’assicurazione per la vecchiaia e per i superstiti.
+
+80
+81
+
+Introdotto dal n. 12 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+RS 831.10
+
+19
+
+832.20
+
+Assicurazione contro gli infortuni
 
 Sezione 2: Istituto nazionale svizzero di assicurazione contro
 gli infortuni
@@ -1204,22 +1227,9 @@ Lucerna.
 3 Esso
 
 soggiace all’alta vigilanza della Confederazione, esercitata dal Consiglio
-federale (art. 76 LPGA80).81 I suoi regolamenti organici, le relazioni ed i conti annui
+federale (art. 76 LPGA82).83 I suoi regolamenti organici, le relazioni ed i conti annui
 devono essere approvati dal Consiglio federale.
-
-80
-81
-
-RS 830.1
-Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-
-19
-
-832.20
 Art. 62
-
-Assicurazione contro gli infortuni
 
 Organi
 
@@ -1260,21 +1270,34 @@ all’INSAI,
 periodo di sei anni. Esso tiene conto delle diverse regioni del Paese e delle categorie
 professionali; i rappresentanti dei lavoratori e dei datori di lavoro sono nominati
 previa consultazione delle rispettive organizzazioni. L’articolo 6a capoversi 1–5
-della legge del 24 marzo 200082 sul personale federale (LPers) si applica per analogia all’onorario dei membri del consiglio d’amministrazione e alle altre condizioni
-contrattuali convenute con queste persone.83
+della legge del 24 marzo 200084 sul personale federale (LPers) si applica per analogia all’onorario dei membri del consiglio d’amministrazione e alle altre condizioni
+contrattuali convenute con queste persone.85
 3 Il
 
 consiglio d’amministrazione provvede alla propria costituzione e nomina le
 proprie commissioni.
 
-4 Esso deve segnatamente:
-
 82
 83
-
 84
+85
 
 20
+
+RS 830.1
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 172.220.1
+Per. introdotto dal n. I 5 della LF del 20 giu. 2003 sulla rimunerazione e su altre
+condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
+organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
+1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
+
+832.20
+
+LF
+
+4 Esso deve segnatamente:
 
 a.
 
@@ -1284,7 +1307,7 @@ retribuzione del personale;
 b.
 
 presentare proposte al Consiglio federale sulla composizione e la nomina
-della direzione84;
+della direzione86;
 
 c.
 
@@ -1307,20 +1330,9 @@ g.
 
 determinare le tariffe dei premi;
 
-RS 172.220.1
-Per. introdotto dal n. I 5 della LF del 20 giu. 2003 sulla rimunerazione e su altre
-condizioni contrattuali convenute con i quadri di grado più elevato e i membri degli
-organi dirigenti di aziende e di stabilimenti della Confederazione, in vigore dal
-1° feb. 2004 (RU 2004 297 300; FF 2002 6688 6705).
-Introdotta dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-
-832.20
-
-LF
-
 h.
 
-...85;
+...87;
 
 i.
 
@@ -1336,10 +1348,10 @@ Direzione
 1 La direzione è nominata dal Consiglio federale, per sei anni, su proposta non
 
 vincolante del consiglio d’amministrazione; il periodo amministrativo inizia tre anni
-dopo quello del consiglio d’amministrazione86.
+dopo quello del consiglio d’amministrazione88.
 2 La direzione dirige e amministra l’INSAI e lo rappresenta verso i terzi.
-3 L’articolo 6a capoversi 1–5 della LPers87 sul personale federale si applica per
-analogia allo stipendio e alle altre condizioni contrattuali.88
+3 L’articolo 6a capoversi 1–5 della LPers89 sul personale federale si applica per
+analogia allo stipendio e alle altre condizioni contrattuali.90
 
 Art. 65
 
@@ -1354,17 +1366,31 @@ Campo d’attività
 
 seguenti:
 
-85
 86
 87
 88
-
 89
+90
+
+Introdotta dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Abrogata dal n. 38 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Introdotta dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+RS 172.220.1
+Introdotto dal n. I 5 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni
+contrattuali convenute con i quadri di grado più elevato e i membri degli organi dirigenti
+di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004
+(RU 2004 297 300; FF 2002 6688 6705).
+
+21
+
+832.20
+
+Assicurazione contro gli infortuni
 
 a.
 
 aziende industriali a norma dell’articolo 5 della legge federale del 13 marzo
-196489 sul lavoro (LL);
+196491 sul lavoro (LL);
 
 b.
 
@@ -1397,21 +1423,6 @@ h.
 
 aziende commerciali con in deposito grandi quantità di merce pesante e
 munite di mezzi meccanici;
-
-Abrogata dal n. 38 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
-Introdotta dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-RS 172.220.1
-Introdotto dal n. I 5 della LF del 20 giu. 2003 sulla rimunerazione e su altre condizioni
-contrattuali convenute con i quadri di grado più elevato e i membri degli organi dirigenti
-di aziende e di stabilimenti della Confederazione, in vigore dal 1° feb. 2004
-(RU 2004 297 300; FF 2002 6688 6705).
-RS 822.11
-
-21
-
-832.20
-
-Assicurazione contro gli infortuni
 
 i.
 
@@ -1446,6 +1457,12 @@ diritto pubblico, per quanto eseguano lavori menzionati alle lettere b–m.
 2 Il Consiglio federale precisa quali aziende sottostanno all’assicurazione obbligato-
 
 ria e definisce segnatamente il campo d’attività dell’INSAI in relazione ai lavoratori:
+
+91
+92
+
+22
+
 a.
 
 di aziende ausiliarie ed accessorie di quelle sottostanti all’assicurazione obligatoria;
@@ -1461,8 +1478,15 @@ di aziende miste;
 d.
 
 alle dipendenze di persone esercitanti in gran parte per conto proprio attività
-di cui al capoverso90 1 lettere b–m, senza che si sia in presenza di
+di cui al capoverso92 1 lettere b–m, senza che si sia in presenza di
 un’azienda.
+
+RS 822.11
+RU 1982 2096
+
+832.20
+
+LF
 
 3 Il Consiglio federale può dispensare dall’obbligo di assicurarsi presso l’INSAI i
 
@@ -1475,29 +1499,18 @@ sono assicurati d’obbligo presso l’istituto stesso, come pure per i familiar
 datori di lavoro, collaboranti nell’impresa (art. 4 e 5). Il Consiglio federale può
 inoltre autorizzare l’INSAI ad assicurare gli indipendenti che esercitano le diverse
 professioni suindicate e non occupano manodopera.
-
-90
-
-22
-
-RU 1982 2096
-
-832.20
-
-LF
-
-Art. 6791
+Art. 6793
 
 Gestione dell’assicurazione militare
 
-1 Se, in virtù dell’articolo 81 capoverso 2 della legge federale del 19 giugno 199292
+1 Se, in virtù dell’articolo 81 capoverso 2 della legge federale del 19 giugno 199294
 
 sull’assicurazione militare (LAM), il Consiglio federale gli trasferisce la gestione
 dell’assicurazione militare, l’INSAI gestisce l’assicurazione militare come assicurazione sociale specifica con contabilità separata.
 2 L’INSAI organizza l’assicurazione militare in modo ch’essa possa eseguire i suoi
 
 compiti conformemente alla LAM e sia garantito l’allestimento di rapporti annuali e
-di statistiche secondo l’articolo 77 LPGA93.
+di statistiche secondo l’articolo 77 LPGA95.
 
 Sezione 3: Altri assicuratori
 Art. 68
@@ -1507,35 +1520,25 @@ Categorie e iscrizione nel registro
 1 Le persone, la cui assicurazione esula dalla competenza dell’INSAI, devono, a
 
 norma della presente legge, essere assicurate contro gli infortuni da:
-a.94 imprese di assicurazione private sottoposte alla legge del 17 dicembre
-200495 sulla sorveglianza degli assicuratori (LSA);
-b.
+a.96 imprese di assicurazione private sottoposte alla legge del 17 dicembre
+200497 sulla sorveglianza degli assicuratori (LSA);
 
-casse pubbliche d’assicurazione contro gli infortuni;
-
-c.96 casse malati ai sensi della legge federale del 18 marzo 199497 sull’assicurazione malattie.
-2 Gli assicuratori che intendono partecipare alla gestione dell’assicurazione obbliga-
-
-toria contro gli infortuni devono iscriversi in un registro tenuto dall’Ufficio federale
-della sanità pubblica98. Questo registro è pubblico.99
-Art. 69
-
-Scelta dell’assicuratore
-
-Il datore di lavoro provvede affinché i suoi lavoratori siano assicurati presso uno
-degli assicuratori ai sensi dell’articolo 68. I lavoratori hanno diritto di partecipare
-alla scelta dell’assicuratore.
-91
-
-92
 93
+
 94
 95
 96
 97
 98
-
 99
+
+b.
+
+casse pubbliche d’assicurazione contro gli infortuni;
+
+c.98
+
+casse malati ai sensi della legge federale del 18 marzo 199499 sull’assicurazione malattie.
 
 Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1). Nuovo testo giusta in n. I 2 della LF del 18 mar. 2005 sul
@@ -1549,18 +1552,25 @@ RS 961.01
 Nuovo testo giusta il n. 4 dell’all. della LF del 18 mar. 1994 sull’assicurazione malattie,
 in vigore dal 1° gen. 1996 (RS 832.10, 832.101 art. 1).
 RS 832.10
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-Vedi anche l’art. 2 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
-della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
 
 23
 
 832.20
-Art. 70
 
 Assicurazione contro gli infortuni
+
+2 Gli assicuratori che intendono partecipare alla gestione dell’assicurazione obbliga-
+
+toria contro gli infortuni devono iscriversi in un registro tenuto dall’Ufficio federale
+della sanità pubblica100. Questo registro è pubblico.101
+Art. 69
+
+Scelta dell’assicuratore
+
+Il datore di lavoro provvede affinché i suoi lavoratori siano assicurati presso uno
+degli assicuratori ai sensi dell’articolo 68. I lavoratori hanno diritto di partecipare
+alla scelta dell’assicuratore.
+Art. 70
 
 Campo d’attività
 
@@ -1570,12 +1580,12 @@ tativo la protezione assicurativa prevista dalla presente legge.
 2 Le casse malati possono praticare l’assicurazione per la cura medica, ivi compresi i
 
 danni materiali, le spese di viaggio, di trasporto e di salvataggio, come pure l’assicurazione per l’indennità giornaliera. Esse devono accordarsi, con l’assicuratore tenuto
-alle altre prestazioni, in merito alla reciproca cooperazione.100
-Art. 71101
+alle altre prestazioni, in merito alla reciproca cooperazione.102
+Art. 71103
 
 Esenzione fiscale limitata
 
-In deroga all’articolo 80 capoverso 1 LPGA102, gli assicuratori sono esenti dalle
+In deroga all’articolo 80 capoverso 1 LPGA104, gli assicuratori sono esenti dalle
 imposte dirette federali, cantonali e comunali unicamente per gli importi destinati
 alle riserve tecniche, in quanto quest’ultime servano esclusivamente a garantire i
 diritti derivanti dalla presente legge.
@@ -1594,10 +1604,34 @@ fondazione ed i regolamenti vanno approvati dal Consiglio federale.
 
 assicuratori devono versare alla cassa suppletiva una parte dei premi
 dell’assicurazione contro gli infortuni. Questa parte è calcolata in modo che detta
-cassa possa finanziare tutte le spese non coperte da introiti diretti e costituire adeguate riserve per le prestazioni di lunga durata.
 
+100
+
+101
+102
+103
+104
+
+24
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+Vedi anche l’art. 2 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
+della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
+Vedi anche l’art. 2 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
+della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
+
+832.20
+
+LF
+
+cassa possa finanziare tutte le spese non coperte da introiti diretti e costituire adeguate riserve per le prestazioni di lunga durata.
 3 Se gli assicuratori non istituiscono la cassa suppletiva, il Consiglio federale provvede in merito. Esso emana le dovute prescrizioni se gli assicuratori non possono
-intendersi in merito alla gestione della stessa.103
+intendersi in merito alla gestione della stessa.105
 
 Art. 73
 
@@ -1609,32 +1643,16 @@ la cui assicurazione esula dalle competenze dell’INSAI, e non assicurati dal d
 di lavoro. Essa riscuote i premi sostitutivi dal datore di lavoro negligente (art. 95).
 Essa sopporta inoltre le spese delle prestazioni legali degli assicuratori ai sensi
 dell’articolo 68, divenuti insolvibili.
-
-100
-
-Vedi anche l’art. 2 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
-della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
-101 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-102 RS 830.1
-103 Vedi anche l’art. 4 dell’O del 20 set. 1982 (RS 832.201).
-
-24
-
-832.20
-
-LF
-
 2 La cassa suppletiva può attribuire ad un assicuratore i datori di lavoro che, nono-
 
 stante diffida, non hanno assicurato i loro dipendenti.
 3 Il Consiglio federale può pure conferire alla cassa suppletiva compiti non rientranti
 
 nell’ambito d’attività degli altri assicuratori.
-Art. 74104
+Art. 74106
 
 Sezione 5: Disposizioni comuni
-Art. 75105
+Art. 75107
 
 Diritto di scelta delle amministrazioni pubbliche
 
@@ -1653,6 +1671,22 @@ Cambiamento d’assicuratore
 
 previa comune richiesta delle organizzazioni di datori di lavoro e di lavoratori e
 sentiti gli assicuratori fino allora competenti, se sia opportuno modificare l’attribuzione di determinate categorie di aziende o professionali all’INSAI o agli altri assicuratori ai sensi dell’articolo 68.
+
+105
+106
+
+Vedi anche l’art. 4 dell’O del 20 set. 1982 (RS 832.201).
+Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
+107 Vedi anche l’art. 3 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
+della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
+
+25
+
+832.20
+
+Assicurazione contro gli infortuni
+
 2 La nuova attribuzione ha effetto al più presto due anni dopo l’entrata in vigore
 
 della relativa ordinanza del Consiglio federale o della modifica legislativa.
@@ -1673,19 +1707,6 @@ professionali.
 3 Il Consiglio federale regola l’obbligo di effettuare le prestazioni e la cooperazione
 
 degli assicuratori:
-104
-
-Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
-105 Vedi anche l’art. 3 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
-della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
-
-25
-
-832.20
-
-Assicurazione contro gli infortuni
-
 a.
 
 nei casi di assicurati alle dipendenze di diversi datori di lavoro;
@@ -1704,8 +1725,8 @@ d.
 ove la causa della malattia professionale si sia manifestata in più aziende
 vincolate ad assicuratori differenti.
 
-Art. 78106
-Art. 78a107
+Art. 78108
+Art. 78a109
 
 Contestazioni
 
@@ -1716,16 +1737,32 @@ Art. 79
 
 Compiti della Confederazione
 
-1 Le autorità di vigilanza (art. 76 LPGA108) provvedono all’applicazione uniforme
+1 Le autorità di vigilanza (art. 76 LPGA110) provvedono all’applicazione uniforme
 
 della legge. A tale scopo possono esigere informazioni dagli assicuratori. Esse prendono le misure adeguate in caso di manchevolezze e curano segnatamente l’allestimento di statistiche uniformi, in particolare per il calcolo delle basi attuariali e dei
-premi, come pure in materia di prevenzione degli infortuni e delle malattie professionali.109
+
+108
+
+Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
+109 Introdotto dal. n. 21 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
+essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
+dal 1° gen. 1994 (RS 173.51).
+110 RS 830.1
+
+26
+
+832.20
+
+LF
+
+premi, come pure in materia di prevenzione degli infortuni e delle malattie professionali.111
 2 In caso di grave infrazione alle prescrizioni legali, gli assicuratori ai sensi dell’arti-
 
 colo 68 possono essere esclusi dalla gestione dell’assicurazione obbligatoria contro
 gli infortuni.
 3 La cassa suppletiva è inoltre sottoposta alla vigilanza della Confederazione
-(art. 84 CC 110).
+(art. 84 CC 112).
 4 Sono riservate le disposizioni speciali sulla vigilanza degli assicuratori.
 
 Art. 80
@@ -1735,28 +1772,6 @@ Compiti dei Cantoni
 I Cantoni informano i datori di lavoro in merito al loro obbligo assicurativo e ne
 sorvegliano l’adempimento. Essi possono obbligare le loro casse di compensazione
 AVS a collaborare a tale sorveglianza.
-106
-107
-
-108
-109
-110
-
-26
-
-Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
-Introdotto dal. n. 21 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono
-essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
-dal 1° gen. 1994 (RS 173.51).
-RS 830.1
-Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 210
-
-832.20
-
-LF
 
 Titolo sesto: Prevenzione degli infortuni
 Capitolo 1: Prevenzione degli infortuni professionali e delle malattie
@@ -1765,7 +1780,7 @@ Sezione 1: Campo d’applicazione
 Art. 81
 1 Le prescrizioni inerenti alla prevenzione degli infortuni e delle malattie professio-
 
-nali si applicano a tutte le aziende che occupano lavoratori in Svizzera.111
+nali si applicano a tutte le aziende che occupano lavoratori in Svizzera.113
 2 Il Consiglio federale può limitare o escludere l’applicazione di dette prescrizioni
 
 per determinate categorie di aziende e di lavoratori.
@@ -1782,6 +1797,20 @@ lavoro deve prendere tutte le misure necessarie per esperienza, tecnicamente app
 3 I lavoratori devono assecondare il datore di lavoro nell’applicazione delle relative
 
 prescrizioni. Essi sono in particolare obbligati a utilizzare gli equipaggiamenti
+111
+
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+112 RS 210
+113 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3136 3137; FF 1993 I 609).
+
+27
+
+832.20
+
+Assicurazione contro gli infortuni
+
 personali di protezione, usare correttamente i dispositivi di sicurezza e astenersi dal
 rimuoverli o modificarli senza il permesso del datore di lavoro.
 Art. 83
@@ -1806,17 +1835,6 @@ mente interessati, possono ordinare determinate misure per prevenire infortuni e
 malattie professionali. Il datore di lavoro deve lasciar loro libero accesso a tutti i
 locali e posti di lavoro dell’azienda e consentir loro verifiche in loco e prelievi di
 campioni.
-111
-
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3136 3137; FF 1993 I 609).
-
-27
-
-832.20
-
-Assicurazione contro gli infortuni
-
 2 Gli organi esecutivi possono escludere gli assicurati particolarmente esposti ad
 infortuni professionali o malattie professionali da lavori che li mettano in pericolo. Il
 Consiglio federale definisce il risarcimento agli assicurati i quali, per l’esclusione
@@ -1828,17 +1846,30 @@ Art. 85
 
 Competenza e coordinamento
 
-1 Gli organi esecutivi della LL112 e l’INSAI applicano le disposizioni sulla preven-
+1 Gli organi esecutivi della LL114 e l’INSAI applicano le disposizioni sulla preven-
 
 zione degli infortuni professionali e delle malattie professionali. Il Consiglio federale regola la competenza e la collaborazione degli organi esecutivi. Esso tiene conto
 delle singole possibilità materiali e tecniche e delle singole disponibilità di personale.
 2 Il Consiglio federale nomina una commissione di coordinamento composta di nove
 
 a undici membri ed elegge alla presidenza un rappresentante dell’INSAI. La commissione conta un pari numero di rappresentanti degli assicuratori e degli organi
-esecutivi della legge del 13 marzo 1964 sul lavoro.113
+esecutivi della legge del 13 marzo 1964 sul lavoro.115
 3 La commissione di coordinamento delimita i singoli campi d’esecuzione, per
 quanto il Consiglio federale non abbia disposto in merito; essa provvede all’applicazione uniforme delle prescrizioni preventive nelle aziende. Può inoltre proporre al
 Consiglio federale di emanare tali prescrizioni e autorizzare l’INSAI a stipulare con
+114
+115
+
+28
+
+RS 822.11
+Vedi anche l’art. 5 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
+della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
+
+832.20
+
+LF
+
 organizzazioni qualificate contratti inerenti a determinati compiti esecutivi nel
 campo della prevenzione degli infortuni professionali e delle malattie professionali.
 4 Le decisioni della commissione di coordinamento vincolano gli assicuratori e gli
@@ -1846,7 +1877,7 @@ campo della prevenzione degli infortuni professionali e delle malattie professio
 organi d’esecuzione della legge del 13 marzo 1964 sul lavoro.
 5 La vigilanza sull’attività della commissione di coordinamento spetta al Consiglio
 
-federale (art. 76 LPGA114).115
+federale (art. 76 LPGA116).117
 Art. 86
 
 Coazione amministrativa
@@ -1859,21 +1890,6 @@ cresciute in giudicato e delle misure indifferibili degli organi esecutivi.
 la salute dei lavoratori, la competente autorità cantonale vieta l’uso di locali o
 d’impianti e, nei casi particolarmente gravi, chiude l’azienda fino al ripristino della
 sicurezza prescritta; essa può disporre il sequestro di sostanze ed oggetti.
-112
-113
-
-RS 822.11
-Vedi anche l’art. 5 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
-della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
-114 RS 830.1
-115 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-
-28
-
-832.20
-
-LF
 
 Sezione 4: Premio supplementare
 Art. 87
@@ -1900,6 +1916,20 @@ Promovimento della prevenzione degli infortuni non professionali
 professionali. Essi amministrano in comune un ente atto a contribuire, mediante
 l’informazione e misure generali di sicurezza, alla prevenzione di questi infortuni e a
 coordinare analoghi sforzi.
+
+116
+117
+
+RS 830.1
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+
+29
+
+832.20
+
+Assicurazione contro gli infortuni
+
 2 Su proposta degli assicuratori, il Consiglio federale fissa l’importo del premio
 
 supplementare per la prevenzione degli infortuni non professionali.
@@ -1930,12 +1960,6 @@ l’assicurazione obbligatoria contro gli infortuni non professionali;
 c.
 
 l’assicurazione facoltativa (art. 4 e 5).
-
-29
-
-832.20
-
-Assicurazione contro gli infortuni
 
 3 Ciascuna di queste branche deve poter provvedere al proprio finanziamento.
 4 L’esercizio contabile corrisponde all’anno civile.
@@ -1969,6 +1993,12 @@ Obbligo di pagare i premi
 1 Il datore di lavoro si assume i premi dell’assicurazione obbligatoria contro gli
 
 infortuni professionali e le malattie professionali.
+30
+
+832.20
+
+LF
+
 2 I premi dell’assicurazione obbligatoria contro gli infortuni non professionali sono a
 
 carico del lavoratore. Sono riservati patti contrari in favore del lavoratore.
@@ -1977,7 +2007,7 @@ quota parte dovuta dal lavoratore. Questa deduzione può essere fatta, per il pr
 corrispondente a un periodo salariale, soltanto sul salario di questo periodo o di
 quello immediatamente seguente. Ogni patto contrario a sfavore dell’assicurato è
 nullo.
-Art. 92116
+Art. 92118
 
 Determinazione dei premi
 
@@ -1985,19 +2015,7 @@ Determinazione dei premi
 
 consistono di un premio netto corrispondente al rischio e di supplementi per le spese
 amministrative, per i costi di prevenzione degli infortuni e delle malattie professionali e per le indennità di rincaro non finanziate con eccedenze di interessi. Gli assicuratori possono riscuotere un premio minimo indipendente dal rischio per ognuna
-
-116
-
-30
-
-Vedi anche l’art. 7 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
-della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
-
-832.20
-
-LF
-
-delle due assicurazioni obbligatorie; il Consiglio federale ne fissa il limite massimo.117
+delle due assicurazioni obbligatorie; il Consiglio federale ne fissa il limite massimo.119
 2 Per il calcolo dei premi dell’assicurazione contro gli infortuni professionali, le
 
 aziende sono ripartite in classi di tariffe dei premi e nei relativi gradi secondo il
@@ -2016,15 +2034,30 @@ dal nuovo esercizio contabile.
 6 Per il calcolo dei premi dell’assicurazione contro gli infortuni non professionali, gli
 
 assicurati possono essere ripartiti in classi tariffarie. I premi non possono tuttavia
-essere graduati secondo il sesso delle persone assicurate.118
+essere graduati secondo il sesso delle persone assicurate.120
 7 Il supplemento per le spese amministrative è riscosso a copertura degli oneri cor-
 
 renti che derivano agli assicuratori dall’esecuzione dell’assicurazione contro gli
 infortuni. Per tale supplemento il Consiglio federale può fissare aliquote massime.
+118
+
+Vedi anche l’art. 7 dell’O del 20 set. 1982 concernente l’entrata in vigore e l’attuazione
+della legge federale sull’assicurazione contro gli infortuni (RS 832.201).
+119 Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2006
+(RU 2005 5259 5260; FF 2003 5197 5284).
+120 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3136 3137; FF 1993 I 609).
+
+31
+
+832.20
+
+Assicurazione contro gli infortuni
+
 Stabilisce il termine per modificare i tariffari dei premi e procedere a una nuova
 classificazione delle aziende in classi e gradi. Emana inoltre disposizioni sul calcolo
 dei premi in casi speciali, in particolare per gli assicurati a titolo facoltativo e per gli
-affiliati a una cassa malati riconosciuta.119
+affiliati a una cassa malati riconosciuta.121
 Art. 93
 
 Riscossione dei premi
@@ -2039,21 +2072,6 @@ consultare le annotazioni e le pezze giustificative.
 
 lo comunica al datore di lavoro. In caso di modifica importante, i premi possono
 essere adeguati nel corso dell’anno.
-117
-
-Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2006
-(RU 2005 5259 5260; FF 2003 5197 5284).
-118 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3136 3137; FF 1993 I 609).
-119 Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2006
-(RU 2005 5259 5260; FF 2003 5197 5284).
-
-31
-
-832.20
-
-Assicurazione contro gli infortuni
-
 3 I premi per ogni esercizio sono pagati in anticipo. Il datore di lavoro o l’assicurato
 
 a titolo facoltativo possono pagarli in rate semestrali o trimestrali, debitamente
@@ -2074,7 +2092,7 @@ dell’assicurazione obbligatoria contro gli infortuni.
 7 Esso può emanare disposizioni derogatorie per le piccole aziende e per le economie
 
 domestiche.
-Art. 94120
+Art. 94122
 Art. 95
 
 Premi sostitutivi
@@ -2082,6 +2100,19 @@ Premi sostitutivi
 1 Per la durata dell’omissione, ma al massimo per cinque anni, il datore di lavoro che
 
 non ha assicurato i suoi lavoratori, non ha notificato all’INSAI l’apertura
+121
+
+Nuovo testo giusta il n. I della LF del 8 ott. 2004, in vigore dal 1° gen. 2006
+(RU 2005 5259 5260; FF 2003 5197 5284).
+122 Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
+
+32
+
+832.20
+
+LF
+
 dell’azienda oppure si è sottratto altrimenti all’obbligo di pagare i premi, è tenuto a
 versare all’INSAI o alla cassa suppletiva un premio sostitutivo pari alla somma di
 quelli dovuti. L’importo del premio sostitutivo è raddoppiato qualora il datore di
@@ -2091,27 +2122,17 @@ di quelli dovuti, sono riscossi anche interessi moratori. Il datore di lavoro no
 dedurre questo premio dal salario.
 2 L’INSAI e la cassa suppletiva s’informano a vicenda sulle decisioni in materia.
 
-120
-
-32
-
-Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
-
-832.20
-
-LF
-
 Titolo ottavo: Disposizioni diverse
 Capitolo 1:
-Trattamento e comunicazione di dati, assistenza amministrativa121
-Art. 96122
+Trattamento e comunicazione di dati, assistenza amministrativa123
+Art. 96124
 
 Trattamento di dati personali
 
-Gli organi incaricati di applicare la presente legge nonché di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati degni
-di particolare protezione e profili della personalità, di cui necessitano per adempiere
-i compiti conferiti loro dalla presente legge, segnatamente per:
+Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne
+l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di
+particolare protezione e profili della personalità, di cui necessitano per adempiere i
+compiti conferiti loro dalla presente legge, segnatamente per:125
 a.
 
 calcolare e riscuotere i premi;
@@ -2135,23 +2156,35 @@ sorvegliare l’esecuzione della presente legge;
 
 f.
 
-allestire statistiche.
+allestire statistiche;
 
-Art. 97 123
+g.126 assegnare o verificare il numero d’assicurato dell’AVS.
+
+123
+
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
+124 Originario: art. 97a. Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal
+1° gen. 2001 (RU 2000 2760; FF 2000 205).
+125 Nuovo testo giusta il n. 12 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+126 Introdotta dal n. 12 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+
+33
+
+832.20
+
+Assicurazione contro gli infortuni
+
+Art. 97 127
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati
 
-di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione
-possono comunicare i dati, in deroga all’articolo 33 LPGA124:
-
-121
-122
-123
-124
-125
-
+di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono
+comunicare i dati, in deroga all’articolo 33 LPGA128:129
 a.
 
 ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i
@@ -2163,47 +2196,69 @@ agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32
 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge
 federale;
 
+bbis.130 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+numero d’assicurato dell’AVS;
+
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+
+34
+
 c.
 
-alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990125
+alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990131
 sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
-
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
-Originario: art. 97a. Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal
-1° gen. 2001 (RU 2000 2760; FF 2000 205).
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-RS 830.1
-RS 642.11
-
-33
-
-832.20
-
-Assicurazione contro gli infortuni
 
 d.
 
 alle autorità incaricate dell’esecuzione della legge federale del 12 giugno
-1959126 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge;
+1959132 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge;
 
 e.
 
 agli organi della statistica federale, conformemente alla legge federale del
-9 ottobre 1992127 sulla statistica federale;
+9 ottobre 1992133 sulla statistica federale;
 
 f.
 
-agli organi esecutivi della legge federale del 19 marzo 1976128 sulla sicurezza delle installazioni e degli apparecchi tecnici, della legge federale del
-21 marzo 1969129 sul commercio dei veleni, della legge federale del
-7 ottobre 1983130 sulla protezione dell’ambiente, nonché dell’ordinanza del
-22 giugno 1994131 sulla radioprotezione, qualora ne necessitino per adempiere i compiti conferiti loro dagli atti normativi summenzionati;
+agli organi esecutivi della legge federale del 19 marzo 1976134 sulla sicurezza delle installazioni e degli apparecchi tecnici, della legge federale del
+21 marzo 1969135 sul commercio dei veleni, della legge federale del
+7 ottobre 1983136 sulla protezione dell’ambiente, nonché dell’ordinanza del
+22 giugno 1994137 sulla radioprotezione, qualora ne necessitino per adempiere i compiti conferiti loro dagli atti normativi summenzionati;
 
 g.
 
 agli enti incaricati di promuovere la prevenzione degli infortuni non professionali conformemente all’articolo 88 capoverso 1, qualora ne necessitino
 per l’adempimento dei loro compiti;
+
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453 3470; FF 2002 715).
+RS 830.1
+Nuovo testo giusta il n. 12 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+Introdotta dal n. 12 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+RS 642.11
+RS 661
+RS 431.01
+RS 819.1
+[RU 1972 360, 1977 2249, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660,
+1991 362 II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7]
+RS 814.01
+RS 814.501
+
+832.20
+
+LF
 
 h.
 
@@ -2218,45 +2273,19 @@ o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebi
 relativa al diritto di famiglia o successorio,
 3. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto,
 4. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della
-legge federale dell’11 aprile 1889132 sulla esecuzione e sul fallimento.
+legge federale dell’11 aprile 1889138 sulla esecuzione e sul fallimento.
 
 2 In
 
 deroga all’articolo 33 LPGA, i dati possono altresì essere comunicati alle
 competenti autorità fiscali nell’ambito della procedura di notificazione di cui
-all’articolo 19 della legge federale del 13 ottobre 1965133 sull’imposta preventiva.
+all’articolo 19 della legge federale del 13 ottobre 1965139 sull’imposta preventiva.
 
 3 In deroga all’articolo 33 LPGA i dati personali in relazione a un infortunio o a una
 
 malattia professionale possono essere eccezionalmente comunicati a terzi, qualora
 sia necessario per evitare un pericolo per la vita o la salute. Gli interessi privati
 preponderanti devono rimanere tutelati.
-
-126
-127
-128
-129
-130
-131
-132
-133
-
-34
-
-RS 661
-RS 431.01
-RS 819.1
-[RU 1972 360, 1977 2249, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4, 1985 660,
-1991 362 II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7]
-RS 814.01
-RS 814.501
-RS 281.1
-RS 642.21
-
-832.20
-
-LF
-
 4 In deroga all’articolo 33 LPGA, i dati d’interesse generale in relazione all’applica-
 
 zione della presente legge possono essere pubblicati. L’anonimato degli assicurati
@@ -2287,6 +2316,18 @@ dell’assicurato.
 8 Il Consiglio federale disciplina le modalità di comunicazione e d’informazione
 
 della persona interessata.
+138
+139
+
+RS 281.1
+RS 642.21
+
+35
+
+832.20
+
+Assicurazione contro gli infortuni
+
 9 I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale
 
 può prevedere la riscossione di un emolumento qualora sia necessario un particolare
@@ -2296,7 +2337,7 @@ dispendio di lavoro.
 capoverso 1 o agli specialisti della sicurezza del lavoro fatti relativi all’azienda o a
 persone, la sua identità deve essere mantenuta segreta anche nei confronti del datore
 di lavoro.
-Art. 98134
+Art. 98140
 
 Assistenza amministrativa e giudiziaria particolare
 
@@ -2305,50 +2346,20 @@ distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazion
 forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della
 presente legge, su richiesta scritta e motivata, i dati necessari per prevenire gli infortuni o le malattie professionali.
 
-134
-
-Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453 3470; FF 2002 715).
-
-35
-
-832.20
-
-Assicurazione contro gli infortuni
-
-Capitolo 2: Esecuzione forzata e responsabilità civile135
-Art. 99 136
+Capitolo 2: Esecuzione forzata e responsabilità civile141
+Art. 99 142
 
 Esecuzione forzata dei conteggi dei premi
 
 I conteggi dei premi fondati sulle decisioni passate in giudicato sono esecutivi ai
-sensi dell’articolo 54 LPGA137.
-Art. 100 138
+sensi dell’articolo 54 LPGA143.
+Art. 100 144
 
 Responsabilità per danni
 
-Le domande di risarcimento di cui all’articolo 78 LPGA139 devono essere inoltrate
+Le domande di risarcimento di cui all’articolo 78 LPGA145 devono essere inoltrate
 all’assicuratore; esso statuisce mediante decisione.
-Art. 101140
-Art. 102141
-Art. 102a142
 
-Capitolo 3: Relazioni con altre assicurazioni sociali143
-Art. 103144
-
-Assicurazione militare
-
-1 Se un assicurato ha diritto a prestazioni dell’assicurazione militare e dell’assicu-
-
-razione contro gli infortuni, ogni assicuratore versa le rendite, l’indennità per
-menomazione dell’integrità e l’assegno per grandi invalidi, nonché – in deroga
-all’articolo 65 lettera a LPGA145 – le spese funerarie in proporzione alla parte a suo
-carico rispetto all’intero danno. Tutte le altre prestazioni sono assunte esclusivamente dall’assicuratore tenuto direttamente a prestazioni secondo la legislazione applicabile.
-135
-136
-137
-138
-139
 140
 141
 142
@@ -2358,6 +2369,8 @@ carico rispetto all’intero danno. Tutte le altre prestazioni sono assunte escl
 
 36
 
+Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453 3470; FF 2002 715).
 Introdotto dal n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
@@ -2366,6 +2379,45 @@ RS 830.1
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 RS 830.1
+
+832.20
+
+LF
+
+Art. 101146
+Art. 102147
+Art. 102a148
+
+Capitolo 3: Relazioni con altre assicurazioni sociali149
+Art. 103150
+
+Assicurazione militare
+
+1 Se un assicurato ha diritto a prestazioni dell’assicurazione militare e dell’assicu-
+
+razione contro gli infortuni, ogni assicuratore versa le rendite, l’indennità per
+menomazione dell’integrità e l’assegno per grandi invalidi, nonché – in deroga
+all’articolo 65 lettera a LPGA151 – le spese funerarie in proporzione alla parte a suo
+carico rispetto all’intero danno. Tutte le altre prestazioni sono assunte esclusivamente dall’assicuratore tenuto direttamente a prestazioni secondo la legislazione applicabile.
+2 Il Consiglio federale può prevedere deroghe ed emanare disposizioni speciali
+sull’obbligo di fornire prestazioni in caso di ricadute, di lesioni degli organi geminati
+e di pneumoconiosi. Esso può disciplinare il coordinamento dell’indennità giornaliera.
+
+Art. 104152
+
+Altre assicurazioni sociali
+
+Il Consiglio federale può disciplinare il coordinamento dell’indennità giornaliera con
+quelle di altre assicurazioni sociali.
+
+146
+147
+148
+149
+150
+151
+152
+
 Abrogato dal n. I dell’O dell’Ass. fed. del 21 giu. 2002 (RU 2002 3453 3470;
 FF 2002 715).
 Abrogato dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
@@ -2377,61 +2429,8 @@ Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore
 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
-
-832.20
-
-LF
-
-2 Il Consiglio federale può prevedere deroghe ed emanare disposizioni speciali
-sull’obbligo di fornire prestazioni in caso di ricadute, di lesioni degli organi geminati
-e di pneumoconiosi. Esso può disciplinare il coordinamento dell’indennità giornaliera.
-
-Art. 104146
-
-Altre assicurazioni sociali
-
-Il Consiglio federale può disciplinare il coordinamento dell’indennità giornaliera con
-quelle di altre assicurazioni sociali.
-
-Titolo nono: Giurisdizione e disposizioni penali
-Capitolo 1: Disposizioni particolari in merito alla giurisdizione147
-Art. 105148
-
-Opposizione contro i conteggi dei premi
-
-I conteggi dei premi fondati su una decisione possono essere impugnati anche facendo opposizione (art. 52 LPGA149).
-Art. 105a150
-
-Esclusione dell’opposizione
-
-Se vi è pericolo nel ritardo, l’organo decisionale può dare ordini in materia di
-prevenzione degli infortuni e delle malattie professionali senza possibilità di opposizione ai sensi dell’articolo 52 LPGA151. È fatto salvo il ricorso previsto nell’articolo 109.
-Art. 106152
-Art. 107 a 108153
-
-146
-147
-148
-149
-150
-151
-152
-153
-
 Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 830.1
-Introdotto dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 830.1
-Abrogato dal n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogati dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
 
 37
 
@@ -2439,12 +2438,40 @@ assicurazioni sociali (RS 830.1).
 
 Assicurazione contro gli infortuni
 
-Art. 109154
+Titolo nono: Giurisdizione e disposizioni penali
+Capitolo 1: Disposizioni particolari in merito alla giurisdizione153
+Art. 105154
+
+Opposizione contro i conteggi dei premi
+
+I conteggi dei premi fondati su una decisione possono essere impugnati anche facendo opposizione (art. 52 LPGA155).
+Art. 105a156
+
+Esclusione dell’opposizione
+
+Se vi è pericolo nel ritardo, l’organo decisionale può dare ordini in materia di
+prevenzione degli infortuni e delle malattie professionali senza possibilità di opposizione ai sensi dell’articolo 52 LPGA157. È fatto salvo il ricorso previsto nell’articolo 109.
+Art. 106158
+Art. 107 a 108159
+Art. 109160
 
 Ricorsi al Tribunale amministrativo federale
 
 Il Tribunale amministrativo federale giudica in deroga all’articolo 58 capoverso 1
-LPGA155 i ricorsi contro le decisioni su opposizione concernenti:
+LPGA161 i ricorsi contro le decisioni su opposizione concernenti:
+
+153
+154
+155
+156
+157
+158
+159
+160
+161
+
+38
+
 a.
 
 la competenza dell’INSAI di assicurare i lavoratori di un’azienda;
@@ -2458,8 +2485,28 @@ c.
 
 le disposizioni per prevenire gli infortuni e le malattie professionali.
 
-Art. 110156
-Art. 111157
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+Nuovo testo giusta il n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
+delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
+Introdotto dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
+RS 830.1
+Abrogato dal n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Abrogati dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
+Nuovo testo giusta il n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 830.1
+
+832.20
+
+LF
+
+Art. 110162
+Art. 111163
 
 Effetto sospensivo
 
@@ -2468,7 +2515,7 @@ aziende e degli assicurati nei tariffari dei premi, di credito su premi o di com
 di un assicuratore ha effetto sospensivo solo se la decisione lo menziona, oppure se
 l’autorità che pronuncia sull’opposizione o sul ricorso l’accorda.
 
-Capitolo 2: Disposizioni penali158
+Capitolo 2: Disposizioni penali164
 Art. 112
 
 Delitti
@@ -2482,33 +2529,9 @@ del segreto, o abusa della sua funzione a detrimento altrui, a suo profitto o a 
 indebito di un terzo,
 chiunque, in qualità di datore di lavoro, contravviene intenzionalmente o per negligenza alle prescrizioni in materia di prevenzione degli infortuni e delle malattie
 professionali o, in qualità di lavoratore, contravviene a dette prescrizioni intenzionalmente o per negligenza mettendo altri seriamente in pericolo,
-
-154
-155
-156
-157
-158
-
-38
-
-Nuovo testo giusta il n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 830.1
-Abrogato dal n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-832.20
-
-LF
-
 è punito con la detenzione fino a sei mesi o con la multa, per quanto non si tratti di
 un crimine o di un delitto punibile con una pena più grave secondo il Codice penale
-svizzero.159
+svizzero.165
 Art. 113
 
 Contravvenzioni
@@ -2519,33 +2542,61 @@ darle, chiunque non compila affatto o compila in modo inveritiero i moduli presc
 prevenzione degli infortuni e delle malattie professionali senza mettere altri in pericolo, è punito con l’arresto o con la multa se ha agito intenzionalmente.
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 114 e 115160
+162
 
-Titolo decimo:161 Relazione con il diritto europeo
-Art. 115a162
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71163 e in relazio-
+Abrogato dal n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
+163 Nuovo testo giusta il n. 111 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+164 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+165 RS 311.0
+
+39
+
+832.20
+
+Assicurazione contro gli infortuni
+
+Art. 114 e 115166
+
+Titolo decimo:167 Relazione con il diritto europeo
+Art. 115a168
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71169 e in relazio-
 
 ne con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-159
-160
-161
-
-162
-
-163
-
-164
-165
-166
-
-l’Accordo del 21 giugno 1999164 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004165
+l’Accordo del 21 giugno 1999170 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004171
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72166 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72172 nella loro
 versione aggiornata;
-RS 311.0
+
+b.173 la Convenzione del 4 gennaio 1960174 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
+
+166
+167
+
+168
+
+169
+
+170
+171
+172
+
+173
+174
+
+40
+
 Abrogati dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
 Introdotto dal n. I 10 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
@@ -2565,20 +2616,17 @@ RS 0.142.112.681
 RU 2006 995
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
 di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
-
-39
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+RS 0.632.31
 
 832.20
 
-Assicurazione contro gli infortuni
+LF
 
-b.167 la Convenzione del 4 gennaio 1960168 istitutiva dell’Associazione europea
-di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
-2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
-
-membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
-
-Titolo undicesimo:169 Disposizioni finali
+Titolo undicesimo:175 Disposizioni finali
 Capitolo 1: Abrogazione e modificazione di disposizioni legali
 Art. 116
 
@@ -2587,12 +2635,12 @@ Abrogazioni
 1.
 
 Sono abrogati:
-a. i titoli secondo e terzo della legge federale del 13 giugno 1911170
+a. i titoli secondo e terzo della legge federale del 13 giugno 1911176
 sull’assicurazione contro le malattie e gli infortuni;
-b. la legge federale del 18 giugno 1915171 di complemento della legge
+b. la legge federale del 18 giugno 1915177 di complemento della legge
 federale del 13 giugno 1911 sull’assicurazione contro le malattie e gli
 infortuni;
-c. la legge federale del 20 dicembre 1962172 sulle indennità di rincaro ai
+c. la legge federale del 20 dicembre 1962178 sulle indennità di rincaro ai
 beneficiari di pensioni dell’Istituto nazionale svizzero di assicurazione
 contro gli infortuni e del servizio del lavoro, militare e civile.
 
@@ -2606,33 +2654,6 @@ Modificazioni
 
 Le modificazioni del diritto federale sinora in vigore sono date nell’allegato, parte
 integrante della presente legge.
-
-167
-168
-169
-170
-
-171
-172
-
-40
-
-sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
-circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 0.632.31
-Originario: Titolo decimo.
-[CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
-1964 981, 1968 65, 1977 2249 n. I 611, 1982 196 2184 art. 114, 1990 1091,
-1991 362 n. II 412, 1992 288 all. n. 37, 1995 511, 1998 3125 all. n. 4. RU 1995 1328 all.
-n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie (RS 832.10).
-[CS 8 310; CS 3 499 in fine, disp. fin. mod. 20 dic. 1968 cpv. 1 n. II]
-[RU 1963 283]
-
-832.20
-
-LF
 
 Capitolo 2: Disposizioni transitorie e entrata in vigore
 Art. 118
@@ -2657,6 +2678,23 @@ b.
 esclusione della riduzione delle prestazioni sanitarie e dei risarcimenti delle
 spese se l’infortunio o la malattia professionale sono stati provocati per
 negligenza grave (art. 37 cpv. 2);
+
+175
+176
+
+Originario: Titolo decimo.
+[CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
+1964 981, 1968 65, 1977 2249 n. I 611, 1982 196 2184 art. 114, 1990 1091,
+1991 362 n. II 412, 1992 288 all. n. 37, 1995 511, 1998 3125 all. n. 4. RU 1995 1328 all.
+n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie (RS 832.10).
+177 [CS 8 310; CS 3 499 in fine, disp. fin. mod. 20 dic. 1968 cpv. 1 n. II]
+178 [RU 1963 283]
+
+41
+
+832.20
+
+Assicurazione contro gli infortuni
 
 c.
 
@@ -2683,33 +2721,17 @@ carico della Confederazione.
 3 Per la concessione delle rendite per orfani, è considerato figlio dell’assicurato
 
 anche il figlio illegittimo, a’ sensi del Codice civile, nel tenore del 10 dicembre
-1907173, cui l’assicurato defunto era tenuto a versare contributi per il mantenimento
+1907179, cui l’assicurato defunto era tenuto a versare contributi per il mantenimento
 in forza di una decisione giudiziaria o di un contratto.
 4 Le prestazioni assicurative versate per infortuni non professionali avvenuti prima
-dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998174 sono
+dell’entrata in vigore della modifica della presente legge del 9 ottobre 1998180 sono
 rette dal diritto precedente. Le prestazioni in denaro sono tuttavia versate secondo il
 nuovo diritto se la pretesa insorge dopo l’entrata in vigore della modifica del
-9 ottobre 1998.175
+9 ottobre 1998.181
 5 Se la pretesa è insorta prima dell’entrata in vigore della modifica del 15 dicembre
-2000, la rendita d’invalidità è concessa secondo il diritto previgente.176
+2000, la rendita d’invalidità è concessa secondo il diritto previgente.182
 
-173
-174
-175
-
-[CS 2 3]
-RU 1999 1321
-Introdotto dal n. I del DF del 9 ott. 1998, in vigore dal 1° gen. 1999
-(RU 1999 1321 1322; FF 1997 III 530 539).
-176 Introdotto dal n. I della LF del 15 dic. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1491 1492; FF 2000 1184 1491).
-
-41
-
-832.20
 Art. 119
-
-Assicurazione contro gli infortuni
 
 Contratti d’assicurazione
 
@@ -2717,11 +2739,29 @@ I contratti in materia d’assicurazione contro gli infortuni dei lavoratori dec
 quanto riguarda i rischi coperti dall’assicurazione obbligatoria contro gli infortuni,
 all’entrata in vigore della presente legge. I premi pagati anticipatamente oltre tale
 data devono essere restituiti. Sono riservati i diritti relativi a infortuni occorsi prima.
+
+179
+180
+181
+
+[CS 2 3]
+RU 1999 1321
+Introdotto dal n. I del DF del 9 ott. 1998, in vigore dal 1° gen. 1999
+(RU 1999 1321 1322; FF 1997 III 530 539).
+182 Introdotto dal n. I della LF del 15 dic. 2000, in vigore dal 1° lug. 2001
+(RU 2001 1491 1492; FF 2000 1184 1491).
+
+42
+
+832.20
+
+LF
+
 Art. 120
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:177 1° gennaio 1984
+Data dell’entrata in vigore:183 1° gennaio 1984
 Art. 57 cpv. 3: 1° ottobre 1982
 Art. 6: 1° ottobre 1982
 Art. 63 cpv.: 1° ottobre 1982
@@ -2737,20 +2777,20 @@ Art. 107 cpv.: 1° ottobre 1982
 Art. 108 cpv.: 1° ottobre 1982
 Art. 109 cpv.: 1° ottobre 1982
 
-177
-
-42
+183
 
 Art. 1 dell’O del 20 set. 1982 (RS 832.201).
 
+43
+
 832.20
 
-LF
+Assicurazione contro gli infortuni
 
 Allegato
 
-Modificazione di leggi federali
-1. Legge federale del 13 giugno 1911178 sull’assicurazione contro le
+Modifica di leggi federali
+1. Legge federale del 13 giugno 1911184 sull’assicurazione contro le
 malattie e gli infortuni
 Titolo generale
 ...
@@ -2761,7 +2801,7 @@ Art. 26 cpv. 4
 Art. 41
 ...
 
-2. Legge federale del 20 dicembre 1946179 sull’assicurazione per la
+2. Legge federale del 20 dicembre 1946185 sull’assicurazione per la
 vecchiaia e per i superstiti (LAVS)
 Modificazione di termini e di rinvii
 ...
@@ -2770,20 +2810,20 @@ Art. 27 e 28
 Art. 33 cpv. 2
 ...
 
-178
+184
 
 [CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
 1964 981, 1968 65, 1977 2249 n. I 611, 1982 196 2184 art. 114, 1990 1091,
 1991 362 n. II 412, 1992 288 allegato n.. 37, 1995 511, 1998 3125 allegato n. 4.
 RU 1995 1328 allegato n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie
 (RS 832.10).
-179 RS 831.10. Le modifiche qui appresso sono inserite nel testo menzionato.
+185 RS 831.10. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-43
+44
+
+LF
 
 832.20
-
-Assicurazione contro gli infortuni
 
 Art. 43bis cpv. 1 e 4bis
 ...
@@ -2792,14 +2832,14 @@ Abrogato
 Disposizioni transitorie
 ...
 
-3. Legge federale del 25 settembre 1952180 sull’ordinamento delle
+3. Legge federale del 25 settembre 1952186 sull’ordinamento delle
 indennità di perdita di guadagno per gli obbligati al servizio militare e
 di protezione civile (LIPG)
 Art. 6 cpv. 2
 ...
 Disposizioni transitorie
 
-4. Legge federale del 19 giugno 1959181 sull’assicurazione
+4. Legge federale del 19 giugno 1959187 sull’assicurazione
 per l’invalidità
 Art. 25bis
 ...
@@ -2810,20 +2850,20 @@ Art. 44
 Art. 45
 Abrogato
 
-180
+186
 
 RS 834.1. Ora: LF 25 set. 1952 sulle indennità di perdita di guadagno per chi presta
 servizio e in caso di maternità. Le modifiche qui appresso sono inserite nel testo
 menzionato.
-181 RS 831.20. Le modifiche qui appresso sono inserite nel testo menzionato.
+187 RS 831.20. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-44
-
-LF
+45
 
 832.20
 
-5. Legge federale del 20 settembre 1949182 su l’assicurazione militare
+Assicurazione contro gli infortuni
+
+5. Legge federale del 20 settembre 1949188 su l’assicurazione militare
 Art. 25bis
 ...
 Art. 49 cpv. 2
@@ -2834,65 +2874,28 @@ Art. 51 e 52
 Art. 53 e 54
 Abrogati
 
-6. Legge federale del 3 ottobre 1951183 sull’agricoltura
+6. Legge federale del 3 ottobre 1951189 sull’agricoltura
 Art. 98
 ...
 Art. 99 e 100
 Abrogati
 
-7. Legge federale del 19 dicembre 1958184 sulla circolazione stradale
+7. Legge federale del 19 dicembre 1958190 sulla circolazione stradale
 Art. 78
 Abrogato
 
-182
+188
 
 [RU 1949 1775, 1956 815, 1959 316, 1964 245 n. I, II, 1968 588, 1972 1069 art. 15 n. 1,
 1982 2184 art. 116, 1990 1882 appendice n. 9, 1991 362 n. II 414. RU 1993 3043
 allegato n. 1].
-183 [RU 1953 1133; CS 2 193 in fine, disp. fin. e trans. tit. X art. 6 n. 7; RU 1962 1191
+189 [RU 1953 1133; CS 2 193 in fine, disp. fin. e trans. tit. X art. 6 n. 7; RU 1962 1191
 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060,
 1982 1671 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611,
 1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11,
 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2558 all. n. 2,
 1997 1187 1190, 1998 1822 art. 15. RU 1998 3033 all. lett. c]
-184 RS 741.01. Le modifiche qui appresso sono inserite nel testo menzionato.
-
-45
-
-832.20
-
-Assicurazione contro gli infortuni
-
-Art. 80
-...
-
-8. Legge federale del 23 dicembre 1959185 su l’uso pacifico dell’energia
-nucleare e la protezione contro le radiazioni
-Art. 20 cpv. 1
-...
-
-9. Legge del 13 marzo 1964186 sul lavoro
-II. Igiene e approvazione dei piani
-Art. 6 a 8
-...
-Art. 59 a 61
-...
-
-10. Legge del 21 marzo 1969187 sui veleni
-Art. 15 cpv. 4
-...
-Art. 17 cpv. 2
-...
-Art. 27
-...
-
-185
-
-[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
-n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
-186 RS 822.11. Le modifiche qui appresso sono inserite nel testo menzionato.
-187 [RU 1972 360, 1977 2249 n. I 541, 1984 1122 art. 66 n. 4, 1985 660 n. I 41,
-1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
+190 RS 741.01. Le modifiche qui appresso sono inserite nel testo menzionato.
 
 46
 
@@ -2900,29 +2903,66 @@ LF
 
 832.20
 
-11. Legge federale del 11 aprile 1889188 sull’esecuzione e sul fallimento
+Art. 80
+...
+
+8. Legge federale del 23 dicembre 1959191 su l’uso pacifico dell’energia
+nucleare e la protezione contro le radiazioni
+Art. 20 cpv. 1
+...
+
+9. Legge del 13 marzo 1964192 sul lavoro
+II. Igiene e approvazione dei piani
+Art. 6 a 8
+...
+Art. 59 a 61
+...
+
+10. Legge del 21 marzo 1969193 sui veleni
+Art. 15 cpv. 4
+...
+Art. 17 cpv. 2
+...
+Art. 27
+...
+
+191
+
+[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
+n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4].
+192 RS 822.11. Le modifiche qui appresso sono inserite nel testo menzionato.
+193 [RU 1972 360, 1977 2249 n. I 541, 1984 1122 art. 66 n. 4, 1985 660 n. I 41,
+1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004 4763 all. n. I]
+
+47
+
+832.20
+
+Assicurazione contro gli infortuni
+
+11. Legge federale del 11 aprile 1889194 sull’esecuzione e sul fallimento
 Art. 219 cpv. 4 seconda classe lett. c
 ...
 
-12. Codice delle obbligazioni189
+12. Codice delle obbligazioni195
 Art. 324b cpv. 3
 ...
 Art. 327b cpv. 3
 Abrogato
 
-13. Legge federale del 16 dicembre 1943190 sull’organizzazione
+13. Legge federale del 16 dicembre 1943196 sull’organizzazione
 giudiziaria
 Art. 129 cpv. 1 lett. e
 ...
 
-14. Legge federale del 25 marzo 1977191 sugli esplosivi
+14. Legge federale del 25 marzo 1977197 sugli esplosivi
 Art. 23 cpv. 2
 ...
 Art. 30 cpv. 3
 ...
-188
-189
-190
+194
+195
+196
 
 RS 281.1. Le modifiche qui appresso sono inserite nel testo menzionato.
 RS 220. Le modifiche qui appresso sono inserite nel testo menzionato.
@@ -2937,16 +2977,23 @@ n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art
 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-191 RS 941.41. Le modifiche qui appresso sono inserite nel testo menzionato.
+197 RS 941.41. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-47
+48
+
+LF
 
 832.20
+
 Art. 34
 ...
 Art. 40 cpv. 4
 ...
 
-48
+49
+
+832.20
+
+50
 
 Assicurazione contro gli infortuni
