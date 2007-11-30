@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/97631/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/97634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 sur la gestion et le contrôle administratifs
 et financiers du canton
 du 24 juin 1980
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu la nécessité d'une codification des principes relatifs à la gestion administrative et financière;
 vu les articles 25, 44, 53, 54 et 58 de la Constitution cantonale;
@@ -32,7 +32,7 @@ La présente loi régit la gestion administrative, financière et des prestation
 canton.
 2
 Sous réserve d'autres dispositions légales, son champ d'application s'étend
-également aux exp loitations, corporations, établissements et fonds cantonaux
+également aux exploitations, corporations, établissements et fonds cantonaux
 autonomes sur le plan juridique ou comptable.
 Art. 2
 Principes de la gestion administrative
@@ -55,10 +55,10 @@ par l'utilisateur.
 Toute dépense doit avoir une base légale. Une base légale existe notamment
 lorsque la dépense:
 a) résulte de l'application directe de dispositions impératives de droit fédéral;
+b) est issue de l'application directe et indirecte de lois ou de décrets cantonaux;
 
 611.1
--2b) est issue de l'application directe et indirecte de lois ou de décrets cantonaux;
-c) découle d'une décision judiciaire.
+-2c) découle d'une décision judiciaire.
 3
 Le compte de fonctionnement et le compte d’investissement doivent être
 équilibrés chaque année, conformément aux dispositions sur le frein aux dépenses et à l’endettement.
@@ -113,11 +113,11 @@ La comptabilité est établie selon les principes de l'annualité, de l'antério
 vote, de la publicité, de la sincérité, de l'exactitude, de la clarté, de l'universalité,
 du produit brut, de la spécialité qualitative, quantitative et temporelle, ainsi
 que de l'échéance.
-Art. 6
-Bilan
 
 611.1
--3Le bilan groupe les divers éléments du patrimoine et les engagements, ainsi que
+-3Art. 6
+Bilan
+Le bilan groupe les divers éléments du patrimoine et les engagements, ainsi que
 la fortune nette ou le découvert.
 Art. 7
 Actifs
@@ -171,11 +171,12 @@ l'accomplissement des tâches publiques. Il se subdivise en un compte de fonctio
 L'utilisation du patrimoine financier pour réaliser des tâches publiques constitue les dépenses.
 3
 Les opérations financières qui augmentent la fortune nette ou diminuent le
-découvert constituent les recettes; il en est de même du produit de la réalisation de biens du patrimoine administratif et des prestations de tiers entraînant
-la constitution de biens du patrimoine administratif.
+découvert constituent les recettes; il en est de même du produit de la réalisa-
 
 611.1
--4Art. 13
+-4tion de biens du patrimoine administratif et des prestations de tiers entraînant
+la constitution de biens du patrimoine administratif.
+Art. 13
 Compte de fonctionnement
 Le compte de fonctionnement comprend les charges et les revenus d'un exercice; leur mouvement influence la fortune nette ou le découvert.
 Art. 14
@@ -221,10 +222,12 @@ c) définissent les effets et les impacts à produire par l’Etat et son admini
 2
 Les mandats de prestations stratégiques:
 a) sont fixés entre le Conseil d’Etat et les départements sur la base des mandats de prestations politiques;
-b) sont constitués de groupes de produits;
 
 611.1
--5c) précisent les axes principaux et les points forts de la mise en œuvre des
+-5b) sont constitués de groupes de produits;
+
+611.1
+-6c) précisent les axes principaux et les points forts de la mise en œuvre des
 objectifs politiques convenus avec le Grand Conseil.
 3
 Les mandats de prestations opérationnels:
@@ -276,7 +279,7 @@ Crédit d'objet
 Le crédit d'objet est un crédit d'engagement concernant un objet unique.
 
 611.1
--6Art. 18
+-7Art. 18
 Crédit-cadre
 1
 Le crédit-cadre est un crédit d'engagement concernant un programme.
@@ -325,17 +328,20 @@ l'utilisation anticipée d'un crédit. Lors des demandes de crédits supplément
 l'urgence.
 3
 La commission des finances doit être informée régulièrement des crédits supplémentaires accordés.
-Art. 224
-Dépassement, transfert et report de crédit
+Art. 224,5 Dépassement, transfert et report de crédit
 1
 Les dépassements de crédits budgétaires sont admis pour les dépenses urgentes ou fixées impérativement dans la loi, ainsi que pour les dépenses couvertes
 durant le même exercice par des recettes correspondantes. Ces dépassements
 
 611.1
--7sont soumis au Grand Conseil dès qu'ils sont connus du Conseil d'Etat, mais
+-8sont soumis au Grand Conseil dès qu'ils sont connus du Conseil d'Etat, mais
 au plus tard avec le compte.
 2
-Il n'y a pas de transfert de crédit possible.
+Il n’y a pas de transfert de crédit possible sous réserve des exceptions ciaprès. Pour le budget des investissements propres de l’Etat et des subventions
+aux investissements de tiers, le Conseil d’Etat est compétent pour autoriser le
+transfert de crédit d’un projet à l’autre, au sein d’un même département, si un
+motif sérieux, notamment de nature juridique ou naturelle, empêche la réalisation sur l’exercice concerné d’un projet figurant au budget. Le transfert de crédit est autorisé s’il permet d’anticiper les travaux d’un projet ou le versement
+d’une subvention aux investissements de tiers décidés par l’autorité compétente.
 3
 Si les moyens prévus dans le budget d’investissement pour une acquisition
 ou la réalisation d’un projet défini dans les mandats de prestations ne sont pas
@@ -345,8 +351,9 @@ lorsque l’acquisition ou le projet est mis en œuvre ou supprimé des mandats
 de prestations. Les comptes de financement spéciaux sont dans tous les cas
 limités à la période de compensation de trois ans par projet.
 4
-Les attributions et prélèvements aux financements spéciaux font, en outre,
-l'objet d’une présentation.
+Les transferts de crédit, ainsi que les attributions et les prélèvements aux
+financements spéciaux sont rapportés spécialement dans le message du Conseil
+d’Etat accompagnant le compte.
 Art. 22bis3 Compensation
 1
 Les dépassements de crédits budgétaires du compte de fonctionnement ou du
@@ -375,7 +382,10 @@ budget.
 Art. 244
 Contenu et structure
 1
-La planification intégrée pluriannuelle doit comporter l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité, de même que les effets et les résultats à produire par l’Etat et son administration. La structure de la planification intégrée pluriannuelle reprend celle
+La planification intégrée pluriannuelle doit comporter l'inventaire des investissements et des participations aux investissements ordonnés selon leur priorité, de même que les effets et les résultats à produire par l’Etat et son admi-
+
+611.1
+-9nistration. La structure de la planification intégrée pluriannuelle reprend celle
 du mandat de prestations politique présentée à l’article 15quater.
 2
 Elle donne une vue d'ensemble sur:
@@ -383,9 +393,7 @@ a) les objectifs politiques, les priorités et les critères de qualité et de p
 b) les charges et les revenus du compte de fonctionnement nécessaires à la
 réalisation des objectifs, priorités et critères fixés;
 c) l'estimation des ressources humaines, des besoins financiers et des possibilités de financement;
-
-611.1
--8d) l'évolution de la fortune et de l'endettement.
+d) l'évolution de la fortune et de l'endettement.
 Art. 25
 Budget, compétence
 1
@@ -432,15 +440,14 @@ b) la mention des crédits supplémentaires et des dépassements de crédits, et
 leur justification
 c) un tableau synoptique des crédits d'engagement utilisés et encore disponibles;
 d) un tableau synoptique des cautionnements et des garanties fournis par
-l'Etat;
+
+611.1
+- 10 l'Etat;
 e) un tableau des recettes et des dépenses du compte de fonctionnement indiquant la marge d'autofinancement;
 f) la classification fonctionnelle des dépenses;
 g) des rapports de controlling faisant le point de la mise en œuvre des mandats
 de prestations politiques, résultant de la consolidation des rapports de
 controlling stratégiques et opérationnels.
-
-611.1
--9-
 
 Section 6: Organes et compétences
 Art. 291,3 Grand Conseil
@@ -478,7 +485,10 @@ seul objet.
 Chaque dépense doit être calculée dans sa globalité. Le fractionnement des
 coûts d'un même objet, pour rester dans les limites de compétences, n'est pas
 admis.
-3
+
+611.1
+- 11 3
+
 Pour la détermination des compétences financières, il est tenu compte de la
 dépense nette pour les participations et subventions de l'Etat, et de la dépense
 brute pour les propres engagements et dépenses. Pour le calcul de la limite de
@@ -489,10 +499,7 @@ Délégation
 1
 Le Conseil d'Etat peut déléguer ses compétences aux départements, services
 ou institutions.
-
-611.1
-- 10 2
-
+2
 Une ordonnance du Conseil d'Etat fixe les modalités d'exécution de cette délégation de compétences et les montants jusqu'à concurrence desquels les départements, services et institutions sont autorisés à s'engager et à donner des ordres de paiement dans le cadre du budget.
 Art. 334
 Départements
@@ -531,7 +538,10 @@ de la charge financière.
 4
 Il étudie à intervalles réguliers, à l'intention du Conseil d'Etat également, la
 nécessité et l'opportunité des dépenses de fonctionnement et du compte d'investissement.
-5
+
+611.1
+- 12 5
+
 Sous réserve de dispositions légales contraires, il représente le canton devant
 les tribunaux pour le recouvrement de prétentions financières ou pour la défense d'intérêts patrimoniaux.
 Art. 34bis3 Procédures d'encaissement et de recouvrement
@@ -540,10 +550,7 @@ En cas de contestation de créances de droit public de l'Etat et sous réserve d
 dispositions légales spéciales, le département dont l'affaire relève du domaine
 d'activité statue par voie de décision susceptible de recours auprès du Conseil
 d'Etat.
-
-611.1
-- 11 2
-
+2
 Pour le recouvrement des créances cantonales de droit public, les organes
 chargés des tâches d'encaissement et de recouvrement peuvent consulter et
 utiliser les données fiscales, dans la mesure où celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à la connaissance des organes chargés des tâches d’encaissement et de recouvrement sont
@@ -578,15 +585,16 @@ Art. 36
 But, contenu et genre de haute surveillance et de surveillance
 1
 La haute surveillance et la surveillance de la gestion administrative ont pour
-but de s'assurer de la juste application des principes de la gestion administrative, à savoir: la légalité, la proportionnalité, l'efficacité et la rationalité.
+but de s'assurer de la juste application des principes de la gestion administra-
+
+611.1
+- 13 tive, à savoir: la légalité, la proportionnalité, l'efficacité et la rationalité.
 2
 Entre autres tâches:
 a) elles apprécient l'organisation et la marche des services, notamment en matière de gestion du personnel, de locaux et de matériel; elles agissent de
 même pour les institutions dépendant de l'Etat ou subventionnées par lui;
 b) elles examinent la manière dont les biens de l'Etat ont été gérés.
-
-611.1
-- 12 Art. 37 But, contenu et genre de contrôle financier
+Art. 37 But, contenu et genre de contrôle financier
 1
 Le contrôle financier préalable, en cours d'exécution et postérieur a pour but
 de s'assurer de la juste application des principes de la gestion financière prévus
@@ -628,19 +636,19 @@ Art. 443,4 Inspection des finances
 1
 L'Inspection des finances est l'organe administratif supérieur du canton en
 matière de contrôle de la gestion financière et de la réalisation des mandats de
-prestations. Elle seconde el Conseil d'Etat et les départements, le Grand
+prestations. Elle seconde le Conseil d'Etat et les départements, le Grand
 Conseil et les commissions des finances et de gestion dans l'exercice de leurs
 tâches de contrôle.
 2
 L'Inspection des finances est organiquement autonome et indépendante. Elle
-est rattachée administrativement à la Présidence du Conseil d'Etat. Son chef et
+
+611.1
+- 14 est rattachée administrativement à la Présidence du Conseil d'Etat. Son chef et
 les réviseurs sont nommés par le Conseil d'Etat, la commission des finances
 entendue. L'Inspection des finances a tout pouvoir d'investigation et peut effectuer son contrôle à l'improviste et en tout temps, sur sa propre initiative ou
 sur mandat confié par le Conseil d'Etat ou les commissions des finances et de
 gestion.
-
-611.1
-- 13 Art. 454
+Art. 454
 Tâches de contrôle
 L'inspection des finances a notamment pour tâches:
 a) de contrôler sur le plan fiduciaire l'ensemble de la gestion financière du canton à toutes les phases de l'exécution du budget et de l'établissement du
@@ -687,7 +695,10 @@ Documentation et renseignements
 1
 La chancellerie d'Etat communique à l'inspection des finances les objets acceptés en votation populaire, ainsi que toutes les décisions du Grand Conseil
 et du Conseil d'Etat relatives à la gestion financière. Les départements et les
-tribunaux transmettent à l'inspection des finances les instructions et les dispositions arrêtées en exécution des décisions précitées.
+tribunaux transmettent à l'inspection des finances les instructions et les dispo-
+
+611.1
+- 15 sitions arrêtées en exécution des décisions précitées.
 2
 Sur requête directe de l'inspection des finances, les institutions soumises à
 son contrôle lui remettent toutes les pièces et renseignements utiles.
@@ -696,9 +707,7 @@ Elles sont tenues de lui apporter l'aide nécessaire à l'exécution de sa missi
 4
 L'inspection des finances peut faire appel à des experts lorsqu'un mandat de
 contrôle nécessite des connaissances particulières.
-
-611.1
-- 14 Art. 503
+Art. 503
 Rapports
 1
 L'Inspection des finances consigne par écrit le résultat de toutes ses investigations et transmet ses rapports directement au Conseil d'Etat et aux présidents
@@ -744,15 +753,15 @@ Il s'agit notamment:
 2
 En application de l'article 29, alinéa 2, de la présente loi, sont notamment
 modifiées les lois citées ci-après:
-a) sans objet par la loi du 9 octobre 1996 sur la santé;
+
+611.1
+- 16 a) sans objet par la loi du 9 octobre 1996 sur la santé;
 b) article 118bis (nouveau), de la loi du 4 juillet 1962 sur l'instruction publique: cf. loi sur l'instruction publique;
 c) abrogé par la modification de la loi sur les routes;
 d) sans objet par la loi sur l'agriculture du 28 septembre 1993;
 e) article 17, alinéa 2, de la loi du 5 juillet 1932 sur les cours d'eau: voir la loi
 sur les cours d'eau;
-
-611.1
-- 15 f) article 8, alinéa 1, de la loi du 3 février 1975 sur l'encouragement des entreprises de transports publics: voir cette loi.
+f) article 8, alinéa 1, de la loi du 3 février 1975 sur l'encouragement des entreprises de transports publics: voir cette loi.
 g) sans objet par la loi du 20 mars 1986 sur l'intégration et l'aide sociale.
 Art. 54
 Règlements existants
@@ -767,7 +776,6 @@ Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 24 juin
 1980.
 Le président du Grand Conseil: H. Dirren
 Les secrétaires: B. Bumann, A. Burrin
-
 Intitulé et modifications
 
 Publication
@@ -793,7 +801,10 @@ Modification du 13 mai 2004: n.: art. 22bis,
 Modification du 15 décembre 2004: a.: art. 40;
 n.: art. 15bis – 15quinquies; n.t.: art. 1, 3, 3bis,
 5, 22 – 24, 26, 28, 31, 33, 34, 44, 45
-BO No 2/2005
+RO/VS 2005, 43
+5
+Modification du 10 mai 2007: n.t.: art. 22
+BO No 24/2007
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -806,3 +817,4 @@ vigueur
 1.12.2004
 
 1.5.2005
+1.12.2007

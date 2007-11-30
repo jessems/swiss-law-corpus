@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/97631/de"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/97634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Gesetz
 über die Geschäftsführung und den Finanzhaushalt
 des Kantons und deren Ko ntrolle
 vom 24. Juni 1980
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 erwägend, dass es notwendig ist, die Grundsätze der Geschäftsführung und des
@@ -351,15 +352,23 @@ verausgabten Beträge unter Angabe des Dringlichkeitsgrundes zu bezeichnen.
 3
 Die Finanzkommission ist regelmässig über die gewährten Nachtragskredite
 zu informieren.
-Art. 224
-Kreditüberschreitung, Kredittransfer, Kreditübertragung
+Art. 224,5 Kreditüberschreitung, Kredittransfer und Kreditübertragung
 1
 Überschreitungen von Voranschlagskrediten sind zulässig für die dringlichen
 oder gesetzlich zwingenden Ausgaben sowie für jene Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen.
 Sie werden dem Grossen Rat unterbreitet sobald der Staatsrat davon Kenntnis
 hat, spätestens aber mit der Staatsrechnung.
 2
-Kreditübertragungen sind nicht zulässig.
+Kredittransfers sind unter Vorbehalt der folgenden Ausnahmen nicht zulässig.
+Im Rahmen des Voranschlages für eigene Investitionen des Staates oder für
+Subventionen an Investitionen Dritter ist der Staatsrat zuständig, um den Kredittransfer innerhalb des gleichen Departements von einem Projekt auf das
+andere zu bewilligen, wenn ein ernsthafter Beweggrund, insbesondere rechtlicher oder natürlicher Art, die Realisierung eines im Voranschlag vorgesehenen
+Projektes im betreffenden Rechnungsjahr verunmöglicht. Der Kredittransfer
+wird bewilligt, wenn er erlaubt, die Arbeiten eines Projektes oder die Zahlung
+einer Subvention an Investitionen Dritter, die durch die zuständige Behörde
+
+611.1
+-8bewilligt wurden, vorzuziehen.
 3
 Wurden die im Investionsbudget vorgesehenen Geldmittel zur Beschaffung
 oder zur Realisierung der in den Leistungsaufträgen festgelegten Vorhaben auf
@@ -369,12 +378,8 @@ Entnahme aus dem Spezialfinanzierungskonto erfolgt mit der tatsächlichen
 Beschaffung oder Verwirklichung der Leistung oder durch deren Verzicht im
 Leistungsauftrag. Die Spezialfinanzierungskonti sind in jedem Fall auf eine
 Ausgleichsperiode von drei Jahren pro Projekt beschränkt.
-
-611.1
--84
-
-Die Einlagen in und Entnahmen aus Spezialfinanzierungen werden überdies
-offen gelegt.
+4
+Die Kredittransfers sowie die Einlagen in und Entnahmen aus Spezialfinanzierungen werden in der Botschaft des Staatsrates zur Rechnung speziell erwähnt.
 Art. 22bis3 Ausgleich
 1
 Überschreitungen von Voranschlagskrediten in der Laufenden Rechnung oder
@@ -412,7 +417,9 @@ wird.
 Er gibt einen Überblick über:
 a) die vom Staat zu erlangenden politischen Ziele, die Prioritäten sowie die
 Qualitäts- und Leistungskriterien;
-b) den Aufwand und Ertrag der Laufenden Rechnung, die zur Umsetzung der
+
+611.1
+-9b) den Aufwand und Ertrag der Laufenden Rechnung, die zur Umsetzung der
 gesteckten Ziele, Prioritäten und Kriterien notwendig sind;
 c) die Schätzung der Personalressourcen, des Finanzbedarfs und der
 Finanzierungsmöglichkeiten;
@@ -423,9 +430,7 @@ Voranschlag, Zuständigkeit
 Der Grosse Rat beschliesst jährlich den Voranschlag.
 2
 Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die Novembersession vor.
-
-611.1
--9Art. 264
+Art. 264
 Inhalt und Gliederung
 1
 Der Entwurf des Voranschlages ist gemäss der Gliederung der Verwaltung
@@ -468,7 +473,9 @@ b) den Ausweis der Nachtragskredite und Kreditüberschreitungen und deren
 Begründung;
 c) eine Übersicht der beanspruchten und noch verfügbaren Verpflichtungskredite;
 d) eine Übersicht der Bürgschaften und Garantien des Staates;
-e) eine Übersicht der Einnahmen und Ausgaben der Laufenden Rechnung und
+
+611.1
+- 10 e) eine Übersicht der Einnahmen und Ausgaben der Laufenden Rechnung und
 der Eigenfinanzierungsmarge;
 f) die funktionelle Gliederung der Ausgaben;
 g) die Controllingberichte, die den Stand der Umsetzung der politischen
@@ -476,13 +483,8 @@ Leistungsaufträge aufzeigen, indem die strategischen und operativen
 Controllingberichte konsolidiert werden.
 
 6. Abschnitt: Organe und ihre Zuständigkeit
-Art. 291,3
-
-Grosser Rat
-
-611.1
-- 10 1
-
+Art. 291,3 Grosser Rat
+1
 Soweit Ausgaben ohne gesetzliche Grundlage gemäss Artikel 3 dieses Gesetzes nicht der Volksabstimmung unterliegen, werden sie vom Grossen Rat beschlossen und mit dem Voranschlag genehmigt.
 2
 Die aufgrund von Gesetzesbestimmungen an den Staatsrat delegierte Ausgabenkompetenz für einen Objektkredit wird einheitlich auf einen Betrag von
@@ -514,8 +516,13 @@ Rates;
 h) entscheidet über die notwendigen Anleihen zur Deckung des vom Grossen
 Rat genehmigten Finanzierungsfehlbetrags sowie zur Refinanzierung der
 fällig gewordenen Anleihen.
-Art. 31bis3 Massgebliche Zuständigkeitskriterien
-1
+Art. 31bis3
+
+Massgebliche Zuständigkeitskriterien
+
+611.1
+- 11 1
+
 Die finanziellen Zuständigkeiten werden aufgrund der Gesamtausgabe für den
 gleichen Gegenstand bestimmt.
 2
@@ -523,9 +530,7 @@ Jede Ausgabe wird global berechnet. Es ist nicht zulässig, die Kosten für den
 gleichen Gegenstand zur Erreichung einer Zuständigkeit aufzuteilen.
 3
 Zur Bestimmung der Finanzkompetenzen ist für Beteiligungen und Subventionen des Staates die Nettoausgabe, für staatseigene Verpflichtungen und
-
-611.1
-- 11 Ausgaben die Bruttoausgabe massgebend. An Zahlung gegebene Werte und
+Ausgaben die Bruttoausgabe massgebend. An Zahlung gegebene Werte und
 Gegenstände werden bei der Berechnung der Ausgabengrenze nicht verrechnet.
 Art. 323
 Delegation
@@ -564,14 +569,13 @@ f) die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögen
 g) die Erstellung der Finanzstatistik sowie die Definition von
 Leistungskriterien (Indikatoren), welche es erlauben, die Entwicklung der
 Kantonsfinanzen zu bemessen und zu evaluieren, sowohl auf Ebene der
-Bestandesrechnung wie auch der Verwaltungsrechnung;
+
+611.1
+- 12 Bestandesrechnung wie auch der Verwaltungsrechnung;
 h) die fachliche Beratung der übrigen Departemente in Finanzfragen.
 3
 Es prüft zuhanden des Staatsrates alle Vorlagen mit finanziellen Auswirkungen auf ihre Wirtschaftlichkeit, Sparsamkeit und finanzielle Tragbarkeit.
-
-611.1
-- 12 4
-
+4
 Es untersucht ebenfalls zu Händen des Staatsrates periodisch die Notwendigkeit und Zweckmässigkeit der Ausgaben der Laufenden Rechnung sowie der
 Investitionsrechnung.
 5
@@ -610,14 +614,14 @@ Unter Vorbehalt anderslautender gesetzlicher Bestimmungen erstrecken sich
 die Oberaufsicht und Aufsicht der Geschäftsführung sowie die Finanzkontrolle
 auf die gesamte Geschäftsführung und den Finanzhaushalt des Kantons. Die
 Bestimmungen dieses Gesetzes und der entsprechenden Ausführungsreglemente sind anwendbar:
-a) auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen
+a) auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaf-
+
+611.1
+- 13 ten, Anstalten und Fonds des Kantons sowie seine privatrechtlichen
 Zweckvermögen und die von ihm verwalteten Vermögen von Stiftungen und
 Anstalten mit eigener Rechtspersönlichkeit;
 b) auf Körperschaften, Anstalten und Organisationen, die nicht zur kantonalen
-Verwaltung gehören, denen aber der Staat eine öffentliche Aufgabe übertra-
-
-611.1
-- 13 gen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen,
+Verwaltung gehören, denen aber der Staat eine öffentliche Aufgabe übertragen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen,
 Vorschüsse). Vorbehalten bleiben die Bestimmungen betreffend die Gemeindeautonomie.
 2
 Bei Fehlen entsprechender gesetzlicher Bestimmungen ordnet der Staatsrat
@@ -625,8 +629,7 @@ die Kontrolle über die finanziellen Leistungen des Staates.
 Art. 36
 Zweck, Inhalt und Arten der Oberaufsicht und Aufsicht
 1
-Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der
-Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung:
+Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung:
 der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit und der
 Zweckmässigkeit.
 2
@@ -657,27 +660,23 @@ Der Staatsrat überwacht im Rahmen seiner verfassungsmässigen Befugnisse
 die Geschäftsführung, für die er verantwortlich ist und führt den Finanzhaushalt.
 2
 Er übt diese Aufgaben durch die zuständigen Departemente aus.
-Art. 392
+
+611.1
+- 14 Art. 392
 Grosser Rat
 1
 Dem Grossen Rat obliegt die Oberaufsicht über die Geschäftsführung und die
 Kontrolle des Finanzhaushalts.
 2
 Aufgehoben.
-
-611.1
-- 14 Art. 404
+Art. 404
 Aufgehoben
 Art. 41 bis 432
 Aufgehoben.
 
 3. Abschnitt: Die Kontrolle durch das Finanzinspektorat
-Art. 443,4
-
-Finanzinspektorat
-
+Art. 443,4 Finanzinspektorat
 1
-
 Das Finanzinspektorat ist das oberste kantonale Verwaltungsorgan der Finanzaufsicht und der Kontrolle über die Verwirklichung der Leistungsaufträge.
 Es dient dem Staatsrat und den Departementen sowie dem Grossen Rat, der
 Finanzkommission und der Geschäftsprüfungskommission bei der Erfüllung
@@ -704,19 +703,18 @@ Dem Finanzinspektorat obliegt die Mitarbeit an Vorschriften über den Kontroll- 
 die Führung von Inventaren.
 2
 Es begutachtet alle die Finanzkontrolle betreffenden Fragen.
-Art. 47
+
+611.1
+- 15 Art. 47
 Bereiche der Kontrolle
 1
 Der Kontrolle des Finanzinspektorates unterliegen:
 a) die Departemente mit allen Dienststellen sowie die Staatskanzlei;
 b) die diesem Gesetz unterstellten Amtsstellen, Betriebe, Körperschaften,
 Anstalten und Vermögen, sowie die finanziellen Leistungen des Staates an
-
-611.1
-- 15 Dritte im Sinne des Artikels 35.
-Der Finanzhaushalt der Gerichte ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt.
+Dritte im Sinne des Artikels 35.
 2
-
+Der Finanzhaushalt der Gerichte ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt.
 Art. 48
 Zusammenarbeit mit besonderen Organen
 1
@@ -758,13 +756,14 @@ an.
 5
 Bis zum endgültigen Entscheid dürfen weder Verpflichtungen eingegangen
 noch Zahlungen geleistet werden, welche von de Beanstandung oder dem Antrag betroffen sind.
-6
+
+611.1
+- 16 6
+
 Stellt das Finanzinspektorat eine möglicherweise strafbare Handlung fest, die
 von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen Richter,
 dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und Finanzkommission Meldung.
-
-611.1
-- 16 Art. 513
+Art. 513
 Dienstverhältnis
 1
 Das Finanzinspektorat verkehrt direkt mit der Finanzkommission und der
@@ -797,14 +796,14 @@ e) Artikel 17, Absätze 1 und 2 des Gesetzes über die Wasserläufe vom 6. Juli
 1932: vgl. das Gesetz über die Wasserläufe;
 f) Artikel 8, Absatz 1 des Gesetzes vom 3. Februar 1975 über die Förderung
 der Unternehmen des öffentlichen Verkehrs: vgl. das betreffende Gesetz;
-g) gegenstandslos geworden durch das Gesetz über die Eingliederung und die
+
+611.1
+- 17 g) gegenstandslos geworden durch das Gesetz über die Eingliederung und die
 Sozialhilfe vom 20. März 1996.
 Art. 54
 Bestehende Reglemente
 Solange die neuen Reglemente nicht angenommen sind, bleiben die alten anwendbar, soweit sie mit den Bestimmungen dieses Gesetzes nicht im Widerspruch stehen.
-
-611.1
-- 17 Art. 55
+Art. 55
 Inkraftsetzung und Übergangsbestimmungen
 Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest; er
 erlässt die Übergangsbestimmungen und erstellt in einem Zwischenabschluss
@@ -813,9 +812,8 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 24. Juni
 1980.
 Der Präsident des Grossen Rates: H. Dirren
 Die Schriftführer: B. Bumann, A. Burrin
-
 Titel und Änderungen
-G über die Geschäftsführung und den Fi nanzhaushalt des Kantons und deren Ko n trolle vom 24. Juni 1980
+G über die Geschäftsführung und den Fi nanz haushalt des Kantons und deren Ko n trolle vom 24. Juni 1980
 1
 Änderung durch die Teilrevision vom
 1. Oktober 1991 des Strassengesetzes vom
@@ -833,7 +831,10 @@ Publikation
 
 In Kraft
 
-GS/VS 1980, 11 1.5.1981
+GS/VS 1980, 11
+
+1.5.1981
+
 GS/VS 1992, 43 1.1.1993
 GS/VS 1997, 8 1.3.1997
 
@@ -843,13 +844,16 @@ GS/VS 2004,
 1.12.200
 4
 
-Abl. Nr. 2/2005
-
-1.5.2005
-
 4
 
 Änderungen vom 15. Dezember 2004: a.: Art.
 40; n.: Art. 15bis – 15quinquies; n.W.: Art. 1,
 3, 3bis, 5, 22 – 24, 26, 28, 31, 33, 34, 44, 45
+5
+Änderung vom 10. Mai 2007: n.W.: Art. 22
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+GS/VS 2005, 45 1.5.2005
+Abl. Nr. 1.12.200
+24/2007
+7
