@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.411
 
 (OAIE)
-du 1er octobre 1984 (Etat le 25 juillet 2006)
+du 1er octobre 1984 (Etat le 1er décembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1, de la loi fédérale du 16 décembre 1983 sur l’acquisition
@@ -767,8 +767,9 @@ Contingents d’autorisation
 1 Le nombre maximum, prévu pour l’ensemble du pays, des autorisations portant sur
 
 l’acquisition de logements de vacances et d’appartements dans des apparthôtels est
-fixé à 1420 par année.
+fixé à 1500 par année.
 2 Les contingents cantonaux et annuels d’autorisations sont fixés comme suit:
+
 Berne
 Lucerne
 Uri
@@ -783,7 +784,7 @@ Schaffhouse
 
 12
 
-130
+140
 50
 20
 50
@@ -802,14 +803,14 @@ Valais
 Neuchâtel
 Jura
 
-Nouvelle teneur selon le ch. I de l’O du 11 janv. 2006 (RO 2006 93).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007 (RO 2007 5235).
 
 20
 45
-270
-180
-160
-310
+290
+195
+175
+330
 35
 20
 
