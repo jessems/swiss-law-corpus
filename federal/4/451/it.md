@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20070701-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451
 
 (LPN)1
-del 1° luglio 1966 (Stato 1° luglio 2007)
+del 1° luglio 1966 (Stato 1° dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24sexies della Costituzione federale2;3
@@ -1101,48 +1101,284 @@ d.
 gli impianti infrastrutturali occorrenti per l’applicazione delle
 lettere a a c.
 
-Capo IV:73 Disposizioni penali
-Art. 2474
-Delitti
+Capo IIIb:73 Parchi d’importanza nazionale
+Art. 23e
+Definizione e
+categorie
 
-1 È punito con la detenzione fino a un anno o con la multa fino a
+1I
 
-100 000 franchi chiunque intenzionalmente e senza averne il diritto:
+parchi d’importanza nazionale sono territori con elevati valori
+naturali e paesaggistici.
+
+2 Si suddividono nelle seguenti categorie:
 
 73
 
-74
-
 16
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
-(RU 1988 254 257; FF 1985 II 1261).
+a.
+
+parco nazionale;
+
+b.
+
+parco naturale regionale;
+
+c.
+
+parco naturale periurbano.
+
+Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007
+(RU 2007 5237 5240; FF 2005 1945).
 
 451
 
 Legge federale
 
-a.75 distrugge o danneggia in modo grave una rarità naturale o un
+Art. 23f
+Parco nazionale
+
+1 Un parco nazionale è un vasto territorio che offre spazi vitali intatti
+
+alla fauna e alla flora indigene e promuove lo sviluppo naturale del
+paesaggio.
+2 Nell’ambito di tale funzione esso è inoltre utilizzato:
+
+a.
+
+per scopi ricreativi;
+
+b.
+
+ai fini dell’educazione ambientale;
+
+c.
+
+ai fini della ricerca scientifica, in particolare per quanto concerne la fauna e la flora indigene, nonché lo sviluppo naturale
+del paesaggio.
+
+3 Un parco nazionale è costituito da:
+
+a.
+
+una zona centrale, in cui la natura viene lasciata libera di svilupparsi e alla quale il pubblico può accedere solo in maniera
+limitata;
+
+b.
+
+una zona periferica, in cui il paesaggio rurale viene gestito in
+modo rispettoso della natura ed è protetto da interventi pregiudizievoli.
+
+Art. 23g
+Parco naturale
+regionale
+
+1 Un parco naturale regionale è un vasto territorio parzialmente urba-
+
+nizzato, che si contraddistingue in particolare per le sue caratteristiche
+di paesaggio naturale e rurale e presenta costruzioni ed impianti che si
+integrano nel contesto paesaggistico ed insediativo.
+2 Il parco naturale regionale costituisce uno strumento per:
+
+a.
+
+salvaguardare e valorizzare la qualità della natura e del paesaggio;
+
+b.
+
+rafforzare le attività economiche orientate allo sviluppo sostenibile ivi esercitate e promuovere la commercializzazione dei
+beni e servizi prodotti da dette attività.
+
+Art. 23h
+Parco naturale
+periurbano
+
+1 Un parco naturale periurbano è un territorio situato in prossimità di
+
+un’area densamente urbanizzata, che offre spazi vitali intatti alla fauna
+e alla flora indigene e consente al pubblico di vivere esperienze nella
+natura.
+2 Nell’ambito
+
+di tale funzione esso è inoltre utilizzato ai fini
+dell’educazione ambientale.
+
+3 Un parco naturale periurbano è costituito da:
+
+17
+
+451
+
+Protezione della natura e del paesaggio
+
+a.
+
+una zona centrale, in cui la natura viene lasciata libera di svilupparsi e alla quale il pubblico può accedere solo in maniera
+limitata;
+
+b.
+
+una zona di transizione, che offre la possibilità di vivere esperienze nella natura e funge da cuscinetto per la protezione della
+zona centrale da effetti pregiudizievoli.
+
+Art. 23i
+Sostegno delle
+iniziative
+regionali
+
+1 I Cantoni sostengono le iniziative regionali volte all’istituzione e alla
+conservazione di parchi d’importanza nazionale.
+2 Essi
+
+provvedono affinché la popolazione dei Comuni interessati
+possa partecipare in modo adeguato.
+Art. 23j
+
+Marchio Parco e 1 Su
+marchio Prodotto
+
+richiesta del Cantone, la Confederazione conferisce agli enti
+responsabili di un parco il marchio Parco se il parco:
+a.
+
+viene tutelato a lungo termine con misure adeguate;
+
+b.
+
+è conforme ai requisiti di cui agli articoli 23f, 23g o 23h e agli
+articoli 23e, 23i cpv. 2 e 23l lettere a e b.
+
+2 Gli enti responsabili di un parco al quale è stato attribuito il marchio
+
+Parco conferiscono, su richiesta, alle persone e alle aziende che vi
+producono beni o vi forniscono servizi conformi ai principi dello
+sviluppo sostenibile un marchio Prodotto per contrassegnare tali beni e
+servizi.
+3 Il marchio Parco e il marchio Prodotto sono conferiti a tempo deter-
+
+minato.
+Art. 23k
+Aiuti finanziari
+
+1 Nei limiti dei crediti stanziati e sulla base di accordi programmatici,
+
+la Confederazione concede ai Cantoni aiuti finanziari globali per
+l’istituzione, la gestione e l’assicurazione della qualità di parchi
+d’importanza nazionale se:
+a.
+
+i parchi sono conformi ai requisiti di cui all’articolo 23j capoverso 1 lettere a e b;
+
+b.
+
+le misure d’autofinanziamento ragionevolmente esigibili e gli
+altri mezzi di finanziamento non sono sufficienti;
+
+c.
+
+le misure sono economiche e vengono eseguite con perizia.
+
+2 L’entità degli aiuti finanziari dipende dall’efficacia delle misure.
+
+18
+
+451
+
+Legge federale
+
+Art. 23l
+Prescrizioni del
+Consiglio
+federale
+
+Il Consiglio federale emana prescrizioni per quanto concerne:
+a.
+
+i requisiti per il conferimento del marchio Parco e del marchio
+Prodotto ai parchi d’importanza nazionale, segnatamente le
+dimensioni del territorio, le utilizzazioni ammesse, le misure di
+protezione e la tutela del parco a lungo termine;
+
+b.
+
+il conferimento e l’impiego del marchio Parco e del marchio
+Prodotto;
+
+c.
+
+la conclusione di accordi programmatici e il controllo
+dell’efficacia degli aiuti finanziari globali della Confederazione;
+
+d.
+
+il sostegno della ricerca scientifica in materia di parchi
+d’importanza nazionale.
+
+Art. 23m
+Parco nazionale
+già esistente nel
+Cantone dei
+Grigioni
+
+1 Al parco nazionale già esistente nel Cantone dei Grigioni si applica
+
+la legge del 19 dicembre 198074 sul Parco nazionale.
+2 La Confederazione può conferire il marchio Parco alla fondazione
+
+«Parco nazionale svizzero» già prima dell’eventuale ampliamento con
+una zona periferica secondo l’articolo 23f capoverso 3 lettera b.
+3 L’eventuale ampliamento del parco con una zona periferica è incen-
+
+tivato sulla base dell’articolo 23k.
+
+Capo IV:75 Disposizioni penali
+Art. 2476
+Delitti
+
+1 È punito con la detenzione fino a un anno o con la multa fino a
+
+100 000 franchi chiunque intenzionalmente e senza averne il diritto:
+a.77 distrugge o danneggia in modo grave una rarità naturale o un
 monumento protetti giusta la presente legge, un luogo storico
 protetto, un paesaggio naturale protetto oppure un biotopo protetto;
+
+74
+75
+
+76
+77
+
+RS 454
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
+(RU 1988 254 257; FF 1985 II 1261).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+(RU 1996 214 224; FF 1991 III 897).
+
+19
+
+451
+
+Protezione della natura e del paesaggio
+
 b.
 
 dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai
 sensi dell’articolo 21.
 
-c.76 distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico77 (art. 724 cpv. 1 Codice
-civile svizzero, CC78).
-d.79 importa o esporta, fa transitare nel Paese o entra in possesso di
+c.78 distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico79 (art. 724 cpv. 1 Codice
+civile svizzero, CC80).
+d.81 importa o esporta, fa transitare nel Paese o entra in possesso di
 piante o prodotti vegetali menzionati negli allegati I–III della
-Convenzione del 3 marzo 197380 sul commercio internazionale
+Convenzione del 3 marzo 197382 sul commercio internazionale
 delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
 2 Se l’autore ha agito per negligenza, la pena è dell’arresto o della
 
 multa fino a 40 000 franchi.
-Art. 24a81
+Art. 24a83
 Contravvenzioni
 
 È punito con la multa fino a 20 000 franchi chiunque:
@@ -1151,26 +1387,37 @@ a.
 disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione
 di un sussidio federale;
 
-b.82 contravviene a una disposizione esecutiva emanata in virtù
+b.84 contravviene a una disposizione esecutiva emanata in virtù
 degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la
 cui violazione è stata dichiarata punibile.
 c.
 
-75
-76
+senza averne diritto compie un atto sottoposto all’obbligo di un
+permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
-77
+Art. 24b85
+Applicazione a
+persone
+giuridiche e a
+società
+commerciali
+
 78
+
 79
 80
 81
 82
+83
+84
+85
+86
 
-senza averne diritto compie un atto sottoposto all’obbligo di un
-permesso giusta gli articoli 19, 22 capoverso 1 o 23.
+20
 
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
+Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo
+197486 sul diritto penale amministrativo.
+
 Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo
 giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore
 dal 1° giu. 2005 (RS 444.1).
@@ -1184,52 +1431,39 @@ Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
 Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
 (RU 1997 1152 1153; FF 1995 IV 589)
-
-17
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
+(RU 1988 254 257; FF 1985 II 1261).
+RS 313.0
 
 451
 
-Protezione della natura e del paesaggio
+Legge federale
 
-Art. 24b83
-Applicazione a
-persone
-giuridiche e a
-società
-commerciali
-
-Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo
-197484 sul diritto penale amministrativo.
-
-Art. 24c85
+Art. 24c87
 Confisca
 
-È applicabile l’articolo 58 del Codice penale svizzero86 sulla confisca
+È applicabile l’articolo 58 del Codice penale svizzero88 sulla confisca
 degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
-Art. 24d87
+Art. 24d89
 
 Azione penale
 
 1 L’azione penale spetta ai Cantoni.
-2 L’Ufficio federale di veterinaria88 persegue e punisce i reati di cui
+2 L’Ufficio federale di veterinaria90 persegue e punisce i reati di cui
 
 all’articolo 24 capoverso 1 lettera d conformemente alla legge federale
-del 22 marzo 197489 sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con
-procedura abbreviata.90
-Art. 24e91
+del 22 marzo 197491 sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con
+procedura abbreviata.92
+Art. 24e93
 Ripristino
 
-83
-84
-85
-86
 87
 88
 89
 90
 91
-
-18
+92
+93
 
 Indipendentemente da un procedimento penale, chiunque danneggia
 una rarità naturale o un monumento protetti giusta la presente legge,
@@ -1250,9 +1484,6 @@ riparati.
 
 Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
-RS 313.0
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
-(RU 1988 254 257; FF 1985 II 1261).
 RS 311.0. Ora: art. 69.
 Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
@@ -1265,13 +1496,15 @@ Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nu
 giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224;
 FF 1991 III 897).
 
+21
+
 451
 
-Legge federale
+Protezione della natura e del paesaggio
 
-Capo V: Organizzazione e informazione92
-Art. 2593
-Organizzazione94
+Capo V: Organizzazione e informazione94
+Art. 2595
+Organizzazione96
 
 1 Il Consiglio federale designa una o più commissioni consultive per la
 
@@ -1280,7 +1513,7 @@ dei monumenti storici.
 2 I Cantoni designano i servizi incaricati della protezione della natura e
 
 del paesaggio e della conservazione dei monumenti storici.
-Art. 25a95
+Art. 25a97
 Informazione e
 consulenza
 
@@ -1295,7 +1528,7 @@ raccomandano misure appropriate di protezione e conserva-
 zione.
 
 Capo VI: Disposizioni finali
-Art. 25b96
+Art. 25b98
 Ripristino di
 paludi e zone
 palustri
@@ -1305,62 +1538,67 @@ palustri
 configurazione del terreno realizzati dopo il 1° giugno 1983 nelle
 paludi e nelle zone palustri di particolare bellezza e d’importanza
 nazionale contrari agli scopi della protezione e non autorizzati con
-decisione passata in giudicata in base a zone d’utilizzazione corrispondenti alla legge federale del 22 giugno 197997 sulla pianificazione del
+decisione passata in giudicata in base a zone d’utilizzazione corrispondenti alla legge federale del 22 giugno 197999 sulla pianificazione del
 territorio.
 2 Nella zona palustre di Rothenthurm i Cantoni di Svitto e Zugo desi-
 
 gnano gli impianti, le costruzioni e le modifiche della configurazione
 del terreno realizzati dopo il 1° giugno 1983 e rientranti nell’ambito
-d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale98.
-92
-93
+d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale100.
 94
-95
-96
-97
-98
 
 Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
+95
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
+96
 Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
+97
 Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
+98
 Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal
 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
+99
 RS 700
-[CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del
+100 [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del
 18 apr. 1999 (RS 101).
 
-19
+22
 
 451
 
-Protezione della natura e del paesaggio
+Legge federale
 
 3 Il ripristino dello stato originario è disposto dall’autorità cantonale o
 
 federale che sarebbe competente per decidere circa l’autorizzazione o
 l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato
 originario dev’essere osservato il principio della proporzionalità.
-Art. 25c99
+Art. 25c101
 Art. 26
 Entrata in
-vigore100
+vigore102
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della
 presente legge. Esso dà le disposizioni d’applicazione necessarie.
-Data dell’entrata in vigore: 1° gennaio 1967101
+Data dell’entrata in vigore: 1° gennaio 1967103
 
-99
+101
 
 Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91).
 Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-100 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+102 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
-101 DCF del 27 dic. 1966 (RU 1966 1687)
+103 DCF del 27 dic. 1966 (RU 1966 1687)
 
-20
+23
+
+451
+
+24
+
+Protezione della natura e del paesaggio
