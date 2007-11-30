@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20070701-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection de la nature et du paysage
 451
 
 (LPN)1
-du 1er juillet 1966 (Etat le 1er juillet 2007)
+du 1er juillet 1966 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 24sexies de la constitution2;3
@@ -1146,18 +1146,251 @@ let. a à c ci-dessus.
 
 Loi fédérale
 
+Chapitre 3b71
+
+Parcs d’importance nationale
+
+Art. 23e
+Définition et
+catégories
+
+1 Les parcs d’importance nationale sont des territoires à forte valeur
+
+naturelle et paysagère.
+2 Ils sont subdivisés en trois catégories:
+
+a.
+
+les parcs nationaux;
+
+b.
+
+les parcs naturels régionaux;
+
+c.
+
+les parcs naturels périurbains.
+
+Art. 23f
+Parc national
+
+1 Un parc national est un vaste territoire qui offre un milieu naturel
+
+préservé à la faune et à la flore indigènes et qui favorise l’évolution
+naturelle du paysage.
+2 Dans ce cadre, il a pour objet:
+
+a.
+
+d’offrir un espace de délassement;
+
+b.
+
+de promouvoir l’éducation à l’environnement;
+
+c.
+
+de permettre la recherche scientifique, en particulier sur la
+faune et la flore indigènes et sur l’évolution naturelle du
+paysage.
+
+3 Il comprend:
+
+a.
+
+une zone centrale où la nature est livrée à elle-même et à laquelle le public a un accès limité;
+
+b.
+
+une zone périphérique où le paysage rural est exploité dans le
+respect de la nature et protégé de toute intervention dommageable.
+
+Art. 23g
+Parc naturel
+régional
+
+1 Un
+
+parc naturel régional est un vaste territoire à faible densité
+d’occupation qui se distingue par un riche patrimoine naturel et culturel et où constructions et installations s’intègrent dans le paysage rural
+et dans la physionomie des localités.
+
+2 Il a pour objet:
+
+71
+
+a.
+
+de conserver et de mettre en valeur la qualité de la nature et du
+paysage;
+
+b.
+
+de renforcer les activités économiques axées sur le développement durable, qui sont exercées sur son territoire et
+
+Introduit par le ch. I de la LF du 6 oct. 2006, en vigueur depuis le 1er déc. 2007
+(RO 2007 5237 5240; FF 2005 2021).
+
+17
+
+451
+
+Protection de la nature et du paysage
+
+d’encourager la commercialisation des biens et des services
+qu’elles produisent.
+Art. 23h
+Parc naturel
+périurbain
+
+1 Un parc naturel périurbain est un territoire situé à proximité d’une
+
+région très urbanisée, qui offre un milieu naturel préservé à la faune et
+à la flore indigènes et des activités de découverte de la nature au
+public.
+2 Dans
+
+ce cadre, il sert aussi à promouvoir l’éducation à
+l’environnement.
+
+3 Il comprend:
+
+a.
+
+une zone centrale où la nature est livrée à elle-même et à laquelle le public a un accès limité;
+
+b.
+
+une zone de transition qui permet des activités de découverte
+de la nature et qui sert de tampon contre les atteintes pouvant
+nuire à la zone centrale.
+
+Art. 23i
+Soutien
+d’initiatives
+régionales
+
+1 Les cantons soutiennent les initiatives régionales visant à aménager
+
+et à gérer des parcs d’importance nationale.
+2 Ils veillent à ce que la population des communes concernées puisse
+
+participer de manière adéquate.
+Art. 23j
+Label «Parc» et
+label «Produit»
+
+1 La Confédération décerne, à la demande du canton, un label «Parc»
+
+lorsque:
+a.
+
+l’existence du parc est assurée à long terme au moyen de mesures appropriées;
+
+b.
+
+le parc est conforme aux exigences des art. 23f, 23g ou 23h
+ainsi que des art. 23e, 23i, al. 2, et 23l, let. a et b.
+
+2 Les organes responsables d’un parc labellisé attribuent, sur demande,
+
+un label «Produit» aux personnes et entreprises qui produisent des
+biens ou fournissent des services dans le parc selon les principes du
+développement durable.
+3 Les labels «Parc» et «Produit» sont attribués pour une durée limitée.
+
+Art. 23k
+Aides financières 1 La Confédération accorde aux cantons, dans la limite des crédits qui
+
+lui sont alloués et sur la base de conventions-programme, des aides
+financières globales pour la création, la gestion et l’assurance de la
+qualité de parcs d’importance nationale aux conditions suivantes:
+18
+
+451
+
+Loi fédérale
+
+a.
+
+les parcs remplissent les exigences posées à l’art. 23j, al. 1, let.
+a et b;
+
+b.
+
+les efforts d’autofinancement qu’on peut attendre du requérant
+ont été accomplis et toutes les autres possibilités de financement ont été épuisées;
+
+c.
+
+les mesures sont exécutées dans les règles de l’art et de manière économique.
+
+2 Le montant des aides financières est fixé en fonction de l’efficacité
+
+des mesures.
+Art. 23l
+Exécution
+
+Le Conseil fédéral édicte des dispositions d’exécution portant sur:
+a.
+
+les exigences auxquelles doit satisfaire tout parc d’importance
+nationale en vue d’obtenir les labels «Parc» et «Produit», notamment en ce qui concerne la taille du territoire, les utilisations admises, les mesures de protection et la garantie de
+l’existence du parc à long terme;
+
+b.
+
+les conditions d’attribution et l’emploi du label «Parc» et du
+label «Produit»;
+
+c.
+
+la conclusion de conventions-programme et le contrôle de
+l’efficacité des aides financières globales accordées par la
+Confédération;
+
+d.
+
+le soutien de la recherche scientifique sur les parcs
+d’importance nationale.
+
+Art. 23m
+Parc national des
+Grisons
+
+1 Le Parc national des Grisons est régi par la loi du 19 décembre 1980
+
+sur le Parc national72.
+2 La Confédération peut décerner un label «Parc» à la Fondation «Parc
+
+National Suisse» avant l’adjonction éventuelle d’une zone périphérique au sens de l’art. 23f, al. 3, let. b.
+3 L’éventuelle
+
+adjonction d’une zone périphérique est encouragée
+conformément à l’art. 23k.
+
+72
+
+RS 454
+
+19
+
+451
+
+Protection de la nature et du paysage
+
 Chapitre 4
 
-Dispositions pénales71
+Dispositions pénales73
 
-Art. 2472
+Art. 2474
 Délits
 
 1 Sera puni de l’emprisonnement jusqu’à un an ou de l’amende jusqu’à
 
 100 000 francs celui qui, intentionnellement et sans autorisation,
-aura:73
-a.74 détruit ou endommagé sérieusement une curiosité naturelle ou
+aura:75
+a.76 détruit ou endommagé sérieusement une curiosité naturelle ou
 un monument protégés en vertu de la présente loi, un site protégé évocateur du passé, un site naturel protégé ou un biotope
 protégé;
 b.
@@ -1165,29 +1398,31 @@ b.
 essarté, recouvert ou anéanti d’une autre manière la végétation
 riveraine au sens de l’art. 21;
 
-c.75 détruit ou endommagé sérieusement des curiosités naturelles
-ou des antiquités enfouies qui offrent un intérêt scientifique76
-(art. 724, al. 1, CC77);
-d.78 importé ou exporté, transporté ou détenu des plantes ou des
+c.77 détruit ou endommagé sérieusement des curiosités naturelles
+ou des antiquités enfouies qui offrent un intérêt scientifique78
+(art. 724, al. 1, CC79);
+d.80 importé ou exporté, transporté ou détenu des plantes ou des
 produits végétaux au sens des annexes I à III de la Convention
-du 3 mars 197379 sur le commerce international des espèces de
+du 3 mars 197381 sur le commerce international des espèces de
 faune et de flore sauvages menacées d’extinction, en violation
 de ses dispositions.
 2 Si le délinquant agit par négligence, il est passible d’arrêts ou d’une
 
 amende jusqu’à 40 000 francs.
 
-71
-
-72
 73
+
 74
 75
-
 76
 77
+
 78
 79
+80
+81
+
+20
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
@@ -1207,23 +1442,21 @@ Introduite par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juill
 (RO 1997 1152 1153; FF 1995 IV 621).
 RS 0.453
 
-17
-
 451
 
-Protection de la nature et du paysage
+Loi fédérale
 
-Art. 24a80
+Art. 24a82
 Contraventions
 
-Sera puni d’une amende jusqu’à 20 000 francs celui qui:81
+Sera puni d’une amende jusqu’à 20 000 francs celui qui:83
 a.
 
 nonobstant le renvoi à la présente disposition pénale, n’aura
 pas respecté une condition ou une charge à laquelle a été lié
 l’octroi d’une subvention fédérale;
 
-b.82 aura enfreint une disposition d’exécution édictée en vertu des
+b.84 aura enfreint une disposition d’exécution édictée en vertu des
 art. 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d, et 25a et dont la
 violation a été déclarée punissable;
 c.
@@ -1231,7 +1464,7 @@ c.
 se sera livré sans droit à un acte soumis à une autorisation en
 vertu des art. 19, 22, al. 1, ou 23.
 
-Art. 24b83
+Art. 24b85
 Application aux
 personnes
 morales et aux
@@ -1239,27 +1472,25 @@ sociétés
 commerciales
 
 Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal
-administratif84 sont applicables.
+administratif86 sont applicables.
 
-Art. 24c85
+Art. 24c87
 Confiscation
 
-L’art. 58 du code pénal suisse86 sur la confiscation d’objets et
+L’art. 58 du code pénal suisse88 sur la confiscation d’objets et
 d’avantages pécuniaires obtenus illicitement est applicable.
 
 Poursuite pénale
 
 1 La poursuite pénale incombe aux cantons.
 
-Art. 24d87
+Art. 24d89
 2 Les infractions visées à l’art. 24, al. 1, let. d, sont poursuivies et
 
-jugées par l’Office vétérinaire fédéral88 dans les conditions définies
-par la loi fédérale du 22 mars 1974 sur le droit pénal administratif89.
+jugées par l’Office vétérinaire fédéral90 dans les conditions définies
+par la loi fédérale du 22 mars 1974 sur le droit pénal administratif91.
 S’il s’y ajoute une infraction à la législation douanière, il appartient à
 
-80
-81
 82
 83
 84
@@ -1268,8 +1499,8 @@ S’il s’y ajoute une infraction à la législation douanière, il appartient 
 87
 88
 89
-
-18
+90
+91
 
 Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988
 (RO 1988 254 258; FF 1985 II 1449).
@@ -1289,13 +1520,15 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 313.0
 
+21
+
 451
 
-Loi fédérale
+Protection de la nature et du paysage
 
 l’Administration des douanes de mener l’enquête et de décerner un
-mandat de répression selon une procédure abrégée.90
-Art. 24e91
+mandat de répression selon une procédure abrégée.92
+Art. 24e93
 Remise en état
 
 Indépendamment d’une procédure pénale, celui qui porte atteinte à
@@ -1317,10 +1550,10 @@ ne peut être réparé.
 
 Chapitre 5
 
-Organisation et information92
+Organisation et information94
 
-Art. 2593
-Organisation94
+Art. 2595
+Organisation96
 
 1 Le Conseil fédéral nomme une ou plusieurs commissions consultati-
 
@@ -1328,13 +1561,23 @@ ves pour la protection de la nature, la protection du paysage et la conservation
 2 Les cantons désignent des services chargés de la protection de la
 
 nature, de la protection du paysage et de la conservation des monuments historiques.
-
-90
-91
+Art. 25a97
+Information et
+conseils
 
 92
 93
+
 94
+95
+96
+97
+
+22
+
+1 La Confédération et les cantons veillent à informer et à conseiller les
+
+autorités et le public sur l’état et l’importance de la nature et du paysage.
 
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997
 (RO 1997 1152 1153; FF 1995 IV 621).
@@ -1347,29 +1590,22 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
 Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-
-19
+Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
 
 451
 
-Protection de la nature et du paysage
+Loi fédérale
 
-Art. 25a95
-Information et
-conseils
-
-1 La Confédération et les cantons veillent à informer et à conseiller les
-
-autorités et le public sur l’état et l’importance de la nature et du paysage.
 2 Ils recommandent des mesures de protection et d’entretien appro-
 
 priées
 
 Chapitre 6
 
-Dispositions finales96
+Dispositions finales98
 
-Art. 25b97 98
+Art. 25b99 100
 1 Les cantons désignent les installations, les bâtiments et les modificaRétablissement
 de marais et de
 er
@@ -1378,63 +1614,55 @@ sites marécageux tions de la configuration du terrain réalisés après le 1 ju
 les marais et les sites marécageux d’une beauté particulière et d’importance nationale, qui sont contraires aux buts visés par la protection
 et qui n’ont pas été autorisés avec force de chose jugée sur la base de
 zones d’affectation conformes à la loi fédérale du 22 juin 1979 sur
-l’aménagement du territoire99.
+l’aménagement du territoire101.
 2 Dans le site marécageux de Rothenthurm, les cantons de Schwyz et
 
 de Zoug désignent les installations, les bâtiments et les modifications
 de la configuration du terrain réalisés après le 1er juin 1983 et qui tombent sous le coup de la disposition transitoire de l’art. 24sexies, al. 5, de
-la constitution100.
+la constitution102.
 3 L’autorité cantonale ou fédérale compétente pour prendre les déci-
 
 sions concernant les autorisations et l’exécution des projets décide du
 rétablissement de l’état initial. Lors du rétablissement de l’état initial,
 on tient compte du principe de la proportionnalité.
-
-95
-
-Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-96
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
-97
-Anciennement art. 25a.
-98
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
-(RO 1996 214 224; FF 1991 III 1137).
-99
-RS 700
-100 [RS 1 3; RO 1962 783, 1988 352]. Actuellement «l’art. 78 al. 5 de la Constitution du
-18 avril 1999» (RS 101).
-
-20
-
-451
-
-Loi fédérale
-
-Art. 25c101
+Art. 25c103
 Art. 26
 Entrée en
-vigueur102
+vigueur104
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 Il édicte les dispositions d’exécution nécessaires.
-Date de l’entrée en vigueur: 1er janvier 1967103
+Date de l’entrée en vigueur: 1er janvier 1967105
 
+98
+99
+100
 101
+102
+103
 
+104
+105
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+Anciennement art. 25a.
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
+(RO 1996 214 224; FF 1991 III 1137).
+RS 700
+[RS 1 3; RO 1962 783, 1988 352]. Actuellement «l’art. 78 al. 5 de la Constitution du
+18 avril 1999» (RS 101).
 Introduit par le ch. 2 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 (RS 814.91). Abrogé par le ch. 43 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-102 Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996
 (RO 1996 214 224; FF 1991 III 1137).
-103 ACF du 27 déc. 1966 (RO 1966 1702)
+ACF du 27 déc. 1966 (RO 1966 1702)
 
-21
+23
 
 451
 
-22
+24
 
 Protection de la nature et du paysage
