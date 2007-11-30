@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177810/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/177812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
 
 Règlement d'application de la loi fédérale sur
 l'approvisionnement économique du pays
+(RaLAEP)
 
 G 3 02.02
 
@@ -19,8 +20,8 @@ du 17 novembre 2004
 (Entrée en vigueur : 25 novembre 2004)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP – RS 531);
-vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays – RS
+vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP - RS 531);
+vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays - RS
 531.11),
 arrête :
 
@@ -30,13 +31,13 @@ Le présent règlement a pour but d'appliquer dans le canton de Genève les mesu
 
 Chapitre II Office cantonal
 Art. 2 Organisation
-1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après l'office cantonal) qui dépend du département de l'économie et de la santé (1).
-2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après le délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
+1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département de l'économie et de la santé (1).
+2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : le délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
 département de l'économie et de la santé.(1)
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
 a) le service des automobiles et de la navigation;
-b) l'office cantonal de l'inspection du commerce;
+b) le service du commerce;(2)
 c) le service cantonal de l'énergie;
 d) les offices communaux d'approvisionnement économique du pays.
 4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
@@ -86,10 +87,11 @@ Entrée en vigueur
 25.11.2004
 
 30.05.2006
+17.10.2007
 
 30.05.2006
+01.12.2007
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 2/3b
