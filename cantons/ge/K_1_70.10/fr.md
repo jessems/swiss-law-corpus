@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/174183/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/174185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
 
 Règlement sur la protection contre le bruit et les
 vibrations
+(RPBV)
 
 K 1 70.10
 
@@ -19,9 +20,9 @@ du 12 février 2003
 (Entrée en vigueur : 20 février 2003)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci-après : loi fédérale);
-vu l'ordonnance sur la protection contre le bruit, du 15 décembre 1986 (ci-après : OPB);
-vu l'ordonnance sur la protection contre les nuisances sonores et les rayons laser, lors de manifestations, du 24 janvier 1996 (ci-après : ordonnance son et laser);
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci‑après : loi fédérale);
+vu l'ordonnance sur la protection contre le bruit, du 15 décembre 1986 (ci‑après : OPB);
+vu l'ordonnance sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : ordonnance son et laser); (4)
 vu l'article 19 de la loi d'application de la loi fédérale sur la protection de l'environnement (LaLPE), du 2 octobre 1997 (ci-après : loi cantonale);
 vu le règlement sur les chantiers, du 30 juillet 1958;
 vu le règlement sur la tranquillité publique et l'exercice des libertés publiques, du 8 août 1956,
@@ -99,9 +100,9 @@ j) la gendarmerie;
 k) la Ville de Genève.
 4 La commission est présidée par un représentant du service cantonal de protection contre le bruit et les rayonnements non ionisants. Selon les projets, un ou plusieurs représentants
 de la commune concernée sont associés aux travaux de la commission. Pour le surplus, la commission s'organise librement.
+
 Art. 7 Commission de suivi et de coordination relative aux établissements publics
 1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit des établissements publics.
-
 2 Cette commission est chargée :
 a) de coordonner les décisions des autorités en matière d'octroi de permis de construire, d'aménager, d'exploiter et de diffuser de la musique dans des établissements nouveaux
 (notamment les salles de concert, cinémas, scènes laser, dancings, cabarets-dancings, buvettes, ainsi que les cafés-restaurants utilisant une animation musicale et les salles de
@@ -112,8 +113,8 @@ c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités
 a) le service cantonal de protection contre le bruit et les rayonnements non ionisants;
 b) la direction de la police des constructions;
 c) l'office cantonal de l'inspection et des relations du travail;
-d) le service des autorisations et patentes;
-e) la direction générale de la santé;
+d) le service du commerce;(4)
+e) le service de protection de la consommation; (4)
 f) la sécurité civile;
 g) la gendarmerie.(1)
 4 La commission est présidée par un représentant de la direction de la police des constructions. Pour le surplus, la commission s'organise librement.
@@ -185,6 +186,7 @@ Chapitre VI Nuisances sonores liées à des manifestations
 Art. 17 Protection contre le bruit lors de manifestations sportives ou de loisirs en plein air
 1 Le département des institutions (2) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
 2 En cas de nécessité, il requiert le préavis du service cantonal de protection contre le bruit et les rayonnements non ionisants.
+
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par la gendarmerie. Celle-ci peut faire appel au service cantonal de
 protection contre le bruit et les rayonnements non ionisants afin que celui-ci procède à des contrôles ou des expertises.
 
@@ -207,7 +209,7 @@ Art. 21 Recours au Tribunal administratif et auprès d'une commission cantonale
 1 Le recours est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
 2 Le recours préalable auprès d'une commission de recours demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
 
-Chapitre VIII Dispositions finales
+Chapitre VIII Dispositions finales et transitoires
 Art. 22 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -233,9 +235,11 @@ Entrée en vigueur
 
 30.05.2006
 22.08.2006
+17.10.2007
 
 30.05.2006
 01.09.2006
+01.12.2007
 
 Modifications :
 
@@ -243,3 +247,4 @@ Modifications :
 9/3) 9/2; n.t. : 4/1g
 2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
 3. n.t. : 8/1
+4. n.t. : 3°cons., 7/3d, 7/3e
