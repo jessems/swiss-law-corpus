@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)"
 short: "BSV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20070501-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Gewässern
 747.201.1
 
 (Binnenschifffahrtsverordnung, BSV)1
-vom 8. November 1978 (Stand am 1. Mai 2007)
+vom 8. November 1978 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 19752
@@ -26,10 +26,7 @@ und in Ausführung des Bundesgesetzes vom 6. Oktober 19953 über die technischen
 Handelshemnisse (THG),4
 verordnet:
 
-1
-
-Allgemeine Bestimmungen
-
+1 Allgemeine Bestimmungen
 Art. 1
 
 Geltungsbereich
@@ -41,21 +38,24 @@ Verordnung gilt für die Schifffahrt auf schweizerischen Gewässern einschliessl
 2 Durch internationale Vereinbarungen bedingte abweichende oder ergänzende Vor-
 
 schriften bleiben vorbehalten.
-Art. 2
+Art. 25
 
 Begriffsbestimmungen
 
-In dieser Verordnung bedeutet:
-a.5 «Schiff» ein Wasserfahrzeug oder ein anderer zur Fortbewegung auf oder
-unter der Wasseroberfläche bestimmter Schwimmkörper, oder ein schwimmendes Gerät;
-b.
+In dieser Verordnung gelten als:
+a.
 
-«Schiff mit Maschinenantrieb» oder «Motorschiff» ein Schiff mit mechanischem Antrieb;
+Fahrzeugarten
+1. «Schiff» ein Wasserfahrzeug oder ein anderer zur Fortbewegung auf
+oder unter der Wasseroberfläche bestimmter Schwimmkörper, oder ein
+schwimmendes Gerät,
+2. «Schiff mit Maschinenantrieb» oder «Motorschiff» ein Schiff mit
+mechanischem Antrieb,
 
 AS 1979 337
 1
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 2
 SR 747.201
 3
@@ -64,8 +64,8 @@ SR 946.51
 Lemma eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089)
 5
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
 1
 
@@ -73,133 +73,118 @@ Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 
 
 Binnenschifffahrt
 
-c.6 «Schleppverband» ein Verband, in dem nicht angetriebene Schiffe von mindestens einem Motorschiff geschleppt werden. Ein Verband, der ausschliesslich aus Vergnügungsschiffen, Sportbooten oder Vergnügungsschiffen und
-Sportbooten zusammengesetzt ist, gilt nicht als Schleppverband;
-d.
+3.
 
-«Schubverband» ein Verband, in dem nicht angetriebene starr untereinander
-verbundene Schiffe von mindestens einem Motorschiff geschoben werden;
+«Schleppverband» ein Verband, in dem nicht angetriebene Schiffe von
+mindestens einem Motorschiff geschleppt werden. Ein Verband, der
+ausschliesslich aus Vergnügungsschiffen, Sportbooten oder Vergnügungsschiffen und Sportbooten zusammengesetzt ist, gilt nicht als
+Schleppverband,
+«Schubverband» ein Verband, in dem nicht angetriebene starr untereinander verbundene Schiffe von mindestens einem Motorschiff geschoben werden,
+«schwimmendes Gerät» ein Schwimmkörper mit Einrichtungen für
+Arbeiten auf dem Wasser, z. B. Bagger, Hebebock, Kran,
+«Fahrgastschiff» ein Schiff, das für die gewerbsmässige Beförderung
+von mehr als zwölf Personen verwendet wird,
+«Kursschiff» ein Fahrgastschiff, das für einen Schiffsbetrieb des Bundes oder ein eidgenössisch konzessioniertes Schifffahrtsunternehmen
+verkehrt,
+«Güterschiff» ein Schiff, das für die gewerbsmässige Beförderung von
+Gütern verwendet wird,
+«Segelschiff» ein Schiff, das für die Fortbewegung mit Segeln versehen
+ist. Ein Segelschiff, das mit oder ohne gesetzte Segel unter Motor fährt,
+gilt im Sinne der Verkehrsvorschriften als Schiff mit Maschinenantrieb,
+«Segelbrett» ein Segelschiff mit geschlossenem Rumpf ohne Ruder und
+einem oder mehreren kippbaren und um 360° drehbaren Masten,
+«Ruderboot» ein Schiff, das nur mittels Ruder, Tret- oder Handkurbel,
+Paddel oder auf ähnliche Weise mit menschlicher Kraft fortbewegt
+werden kann,
+«Raft» ein nicht motorisiertes, aufblasbares Schiff, das für den Einsatz
+auf Wildwasser bestimmt ist, und bei dem die Insassen in der Regel auf
+den Längsschläuchen sitzen,
+«Schlauchboot» ein aus mehreren separaten Luftkammern mit oder
+ohne feste Bauteile bestehendes aufblasbares Schiff,
+«Vergnügungsschiff» ein Schiff, das zu Sport und Erholung verwendet
+wird und nicht ein Sportboot im Sinne von Ziffer 15 ist,
+«Sportboot» ein Schiff, das dem Geltungsbereich der Richtlinie
+94/25/EG des Europäischen Parlamentes und des Rates vom 16. Juni
+1994 zur Angleichung der Rechts- und Verwaltungsvorschriften der
+Mitgliedstaaten über Sportboote (EG-Richtlinie)6 untersteht,
+«Drachensegelbrett» ein Schiff, das von Fluggeräten (Flugdrachen,
+Drachenfallschirmen und ähnlichen, nicht motorisierten Geräten)
+geschleppt und zum Drachensegeln verwendet wird,
 
-e.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
 
-«schwimmendes Gerät» ein Schwimmkörper mit Einrichtungen für Arbeiten
-auf dem Wasser, z. B. Bagger, Hebebock, Kran;
-
-f.
-
-«Fahrgastschiff» ein Schiff, das für die gewerbsmässige Beförderung von
-mehr als 12 Personen verwendet wird;
-
-g.
-
-«Kursschiff» ein Fahrgastschiff, das für einen Schiffsbetrieb des Bundes oder ein eidgenössisch konzessioniertes Schifffahrtsunternehmen verkehrt;
-
-h.
-
-«Güterschiff» ein Schiff, das für die gewerbsmässige Beförderung von Gütern verwendet wird;
-
-i.
-
-«Segelschiff» ein Schiff, das für die Fortbewegung mit Segeln versehen ist.
-Ein Segelschiff, das mit oder ohne gesetzte Segel unter Motor fährt, gilt im
-Sinne der Verkehrsvorschriften als Schiff mit Maschinenantrieb;
-
-ibis.7 «Segelbrett» ein Segelschiff mit geschlossenem Rumpf ohne Ruder und einem oder mehreren kippbaren und um 360° drehbaren Masten;
-k.
-
-«Ruderboot» ein Schiff, das nur mittels Ruder oder auf ähnliche Weise mit
-menschlicher Kraft fortbewegt werden kann;
-
-kbis.8 «Raft» ein nicht motorisiertes, aufblasbares Schiff, das für den Einsatz auf
-Wildwasser bestimmt ist, und bei dem die Insassen in der Regel auf den
-Längsschläuchen sitzen;
-kter.9 «Schlauchboot» ein aus mehreren separaten Luftkammern mit oder ohne feste Bauteile bestehendes aufblasbares Schiff;
-l.10 «Vergnügungsschiff» ein Schiff, das zu Sport und Erholung verwendet wird
-und nicht Sportboot im Sinne von Bst. lbis ist;
+16.
 
 6
-7
-8
-9
-10
 
 2
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18). Der Text der Richtlinie kann beim Euro Info Center Schweiz, OSEC,
+Stampfenbachstr. 85 , 8035 Zürich, Internet: www.osec.ch/eics, bezogen oder auf der
+Internetadresse der offiziellen EU- Datenbank (www.europa.eu.int/eur-lex) eingesehen
+werden.
 
 Verordnung
 
 747.201.1
 
-lbis.11 «Sportboot» ein Schiff, das dem Geltungsbereich der Richtlinie 94/25/EG
-des Europäischen Parlamentes und des Rates vom 16. Juni 1994 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über
-Sportboote12 (EG-Richtlinie) untersteht;
-lter.13 «Bauteil» ein zu einem Sportboot gehörendes Bauteil, das in Anhang II der
-EG-Richtlinie aufgeführt ist;
-m.14 «Länge» grösste Länge des Schiffskörpers ohne Ruder und Bugspriet. Bauteile, die ohne Zerstörung oder den Einsatz von Werkzeugen vom Schiffskörper demontiert werden können und bei deren Demontage die Festigkeit
-des Schiffskörpers nicht beeinträchtigt wird, gehören nicht zur Länge;
-mbis.15 «Breite» die grösste Breite des Schiffskörpers. Bauteile, die ohne Zerstörung oder den Einsatz von Werkzeugen vom Schiffskörper demontiert werden können und bei deren Demontage die Festigkeit des Schiffskörpers nicht
-beeinträchtigt wird, gehören nicht zur Breite;
-n.
+17. «Schiff zu Wohnzwecken» ein Schiff, das so eingerichtet und ausgerüstet ist, dass es zum Zweck des ständigen Wohnens an Bord benutzt
+werden kann, das bewohnt ist und länger als zwei zusammenhängende
+Kalendermonate an einer Stelle liegt oder in diesem Zeitintervall immer
+wieder an den gleichen Liegeplatz zurückkehrt,
+18. «Wassermotorrad» ein Schiff mit weniger als 4 m Länge, das mit
+Strahlpumpenantrieb als Hauptantriebsquelle ausgerüstet ist und das
+von einer oder mehreren auf dem Rumpf sitzenden, stehenden oder
+knienden Personen gefahren wird. Wassermotorräder gelten im Sinne
+dieser Verordnung als Vergnügungsschiffe (andere Begriffe mit gleicher Bedeutung: Aqua-Scooter oder Jet-Bike),
+19. «Mietschiff» ein Schiff, das von seinem Eigentümer an Dritte auf Zeit
+und gegen Entgelt an Selbstfahrer überlassen wird,
+20. «Strandboot» ein aus einer zusammenhängenden Luftkammer bestehendes Schlauch-, Vergnügungs- oder Badegerät, das aus einem trägerlosen, nicht verstärkten Werkstoff hergestellt ist. Luftmatratzen,
+Schwimmhilfen und dergleichen gelten im Sinne dieser Verordnung als
+Strandboote,
+21. «Paddelboot» ein von einem oder mehreren Doppel- oder Stechpaddeln
+mit menschlicher Kraft angetriebenes Schiff. Als Paddelboote gelten
+insbesondere Kanus, Kajaks, Kanadier, Faltboote und dergleichen. Sie
+gelten im Sinne dieser Verordnung als eine Untergruppe der Ruderboote;
+b.
 
-«stilliegendes Schiff» ein Schiff, das unmittelbar oder mittelbar vor Anker
-liegt, am Ufer festgemacht oder festgefahren ist;
+7
+8
 
-o.
+schiffstechnische Begriffe
+1. «Bauteil» ein zu einem Sportboot gehörendes Bauteil, das in Anhang II
+der EG-Richtlinie aufgeführt ist,
+2. «Länge»
+– bei Sportbooten gemäss Absatz a Ziffer 15 die Rumpflänge LH
+gemäss der Norm SN EN ISO 86667,
+– bei anderen Schiffen die grösste Länge des Schiffskörpers (Lmax)
+einschliesslich aller struktureller oder integrierter Bestandteile. Zur
+Länge gehören alle Teile, die üblicherweise fest mit dem Schiff
+verbunden sind, auch wenn diese über das Heck hinausragen. Aussenbordmotoren und solche Bauteile, die ohne den Einsatz von
+Werkzeugen demontiert werden können, gehören nicht zur Länge,
+3. «Breite»
+– bei Sportbooten mit einem Schiffsrumpf die Rumpfbreite BH
+gemäss der Norm SN EN ISO 86668. Abweichend von der Norm
+ist die bei Sportbooten mit mehr als einem Rumpf die Rumpfbreite
+über alle Rümpfe zu messen,
 
-«fahrendes Schiff» oder «Schiff in Fahrt» ein Schiff, das weder unmittelbar
-noch mittelbar vor Anker liegt, am Ufer festgemacht oder festgefahren ist;
-
-p.
-
-«Nacht» den Zeitraum zwischen Sonnenuntergang und Sonnenaufgang;
-
-q.
-
-«Tag» den Zeitraum zwischen Sonnenaufgang und Sonnenuntergang;
-
-r.16 «Blinklicht» ein Licht, das pro Minute mindestens 40mal regelmässig aufleuchtet;
-s.17 «Blitzlicht» ein Licht, das pro Minute höchstens 20mal regelmässig aufleuchtet;
-t.18 «Taktlicht» ein Licht, das in einer bestimmten Abfolge von Blitzen pro Minute höchstens 20mal aufleuchtet;
-
-11
-12
-
-13
-14
-15
-16
-17
-18
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089)
-ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20. Der Text der Richtlinie kann beim Euro Info Center
-Schweiz, OSEC, Stampfenbachstr. 85, 8035 Zürich, Internet: www.osec.ch/eics, bezogen
-oder auf der Internetadresse der offiziellen EU- Datenbank (www.europa.eu.int/eur-lex)
-eingesehen werden.
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Die Norm SN EN ISO 8666 kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29 in 8400 Winterthur bezogen werden.
+Die Norm SN EN ISO 8666 kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29 in 8400 Winterthur bezogen werden.
 
 3
 
@@ -207,20 +192,47 @@ Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (A
 
 Binnenschifffahrt
 
-u.19 «Antriebsleistung» die Nennleistung nach Ziffer 2.10 der Verordnung vom
-13. Dezember 199320 über die Abgasemissionen von Schiffsmotoren auf
-schweizerischen Gewässern;
-v.21 «Inverkehrbringen» das entgeltliche oder unentgeltliche Übertragen oder
-Überlassen eines neuen oder gebrauchten Sportbootes im Hinblick auf dessen Vertrieb oder Gebrauch in der Schweiz;
-w.22 «Drachensegelbrett» ein Schiff, das von Fluggeräten (Flugdrachen, Drachenfallschirmen und ähnlichen, nicht motorisierten Geräten) geschleppt
-und zum Drachensegeln verwendet wird.
+bei anderen Schiffen die grösste Breite des Schiffskörpers (Bmax)
+einschliesslich aller struktureller oder integrierter Bestandteile.
+Bauteile, die ohne Zerstörung oder den Einsatz von Werkzeugen
+vom Schiffskörper demontiert werden können, gehören nicht zur
+Breite,
+«stilliegendes Schiff» ein Schiff, das unmittelbar oder mittelbar vor
+Anker liegt, am Ufer festgemacht oder festgefahren ist,
+«fahrendes Schiff» oder «Schiff in Fahrt» ein Schiff, das weder unmittelbar noch mittelbar vor Anker liegt, am Ufer festgemacht oder festgefahren ist,
+«Nacht» den Zeitraum zwischen Sonnenuntergang und Sonnenaufgang,
+«Tag» den Zeitraum zwischen Sonnenaufgang und Sonnenuntergang,
+«Antriebsleistung» die Nennleistung nach Ziffer 2.10 der Verordnung
+vom 13. Dezember 19939 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern (SAV);
+–
 
-2
-21
+4.
+5.
+6.
+7.
+8.
 
-Verkehrsvorschriften
-Allgemeines
+c.
 
+nautische Tafeln und Signale
+1. «Blinklicht» ein Licht, das pro Minute mindestens 40mal regelmässig
+aufleuchtet,
+2. «Blitzlicht» ein Licht, das pro Minute höchstens 20mal regelmässig aufleuchtet,
+3. «Taktlicht» ein Licht, das in einer bestimmten Abfolge von Blitzen pro
+Minute höchstens 20mal aufleuchtet;
+
+d.
+
+allgemeine Begriffe
+1. «Inverkehrbringen» das entgeltliche oder unentgeltliche Übertragen
+oder Überlassen eines neuen oder gebrauchten Sportbootes im Hinblick
+auf dessen Vertrieb oder Gebrauch in der Schweiz,
+2. «gewerbsmässiger Transport» ein Transport von Personen oder Gütern,
+bei dem die Bedingungen über die Gewerbsmässigkeit gemäss Artikel 3
+der Verordnung vom 25. November 199810 über die Personenbeförderungskonzession (VPK) erfüllt werden.
+
+2 Verkehrsvorschriften
+21 Allgemeines
 Art. 3
 
 Schiffsführer
@@ -229,6 +241,18 @@ Schiffsführer
 
 muss sich ein Schiffsführer befinden.
 2 Der Schiffsführer ist für die Einhaltung dieser Verordnung verantwortlich.
+
+9
+10
+
+4
+
+SR 747.201.3
+SR 744.11
+
+747.201.1
+
+Verordnung
 
 Art. 4
 
@@ -247,14 +271,6 @@ Allgemeine Sorgfaltspflicht
 
 Der Schiffsführer vergewissert sich, ob das Befahren eines Gewässers gefahrlos
 möglich ist. Er passt die Fahrt den örtlichen Gegebenheiten an und trifft alle Vorsichtsmassnahmen, welche die Sorgfaltspflicht gebietet; er vermeidet insbesondere:
-
-19
-20
-21
-22
-
-4
-
 a.
 
 Gefährdung oder Belästigung von Menschen,
@@ -267,24 +283,13 @@ c.
 
 Behinderung der Schifffahrt und der Fischerei,
 
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-SR 747.201.3
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-747.201.1
-
-Verordnung
-
 d.
-
-Art. 6
 
 Verunreinigung des Wassers oder sonstige nachteilige Veränderungen seiner
 Eigenschaften.
+
+Art. 6
+
 Verhalten unter besonderen Umständen
 
 Der Schiffsführer trifft bei unmittelbar drohender Gefahr alle zu deren Abwendung
@@ -305,16 +310,22 @@ noch die zur Führung nötige Sicht beeinträchtigt wird.
 
 unter 12 Jahren als 2 Erwachsene gerechnet werden. Ist ein Boot nur für 2 Personen
 zugelassen, dürfen sich eine erwachsene Person und 2 Kinder an Bord befinden.
-4 Ist die Personenzahl oder Belastung nicht festgesetzt, darf ein Schiff nicht so bela-
+4 Ist die Personenzahl oder Belastung nicht festgesetzt, darf ein Schiff nicht so belas-
 
-stet werden, dass seine Sicherheit beeinträchtigt wird.
+tet werden, dass seine Sicherheit beeinträchtigt wird.
 Art. 8
 
 Ausweise
 
 Die in dieser Verordnung vorgeschriebenen Ausweise sind mitzuführen und auf
 Verlangen den Organen der zuständigen Behörde vorzuweisen.
+
+5
+
+747.201.1
 Art. 9
+
+Binnenschifffahrt
 
 Schutz der Schifffahrtszeichen
 
@@ -335,19 +346,12 @@ ser verunreinigen oder dessen Eigenschaften nachteilig verändern können.
 hen sie, in das Gewässer zu gelangen, benachrichtigt der Schiffsführer unverzüglich
 die Polizei, sofern er nicht in der Lage ist, die Gefahr oder die Verunreinigung selber
 zu beseitigen.
-3 Wer als Schiffsführer Brennstoff, wesentliche Mengen Öl oder sonstige wasserge-
+3 Wer als Schiffsführer Brennstoff, wesentliche Mengen Öl oder sonstige wasser-
 
-fährdende Stoffe im Gewässer feststellt, muss die Polizei benachrichtigen.
-
-5
-
-747.201.1
-
-Binnenschifffahrt
-
+gefährdende Stoffe im Gewässer feststellt, muss die Polizei benachrichtigen.
 4 Für Motoren mit Gemischschmierung darf nur biologisch abbaubares Öl verwendet
 
-werden.23
+werden.11
 Art. 11
 
 Immissionsschutz
@@ -364,9 +368,9 @@ schen an Bord erforderlichen Massnahmen.
 
 son, seines Schiffes und der Art seiner Beteiligung am Unfall zur Verfügung. Beteiligt an einem Schiffsunfall ist jeder, dessen Verhalten zum Unfall beigetragen haben
 kann.
-3 Der Schiffsführer leistet Menschen oder Schiffen in Gefahr unverzüglich Hilfe, so-
+3 Der Schiffsführer leistet Menschen oder Schiffen in Gefahr unverzüglich Hilfe,
 
-weit dies mit der Sicherheit seines Schiffes vereinbar ist. Wenn nötig, ruft er Hilfe
+soweit dies mit der Sicherheit seines Schiffes vereinbar ist. Wenn nötig, ruft er Hilfe
 herbei.
 4 Wurden Menschen verletzt oder getötet oder werden Menschen vermisst, ist unver-
 
@@ -374,12 +378,25 @@ züglich die Polizei zu benachrichtigen.
 5 Ist Sachschaden entstanden, benachrichtigt der Schädiger so rasch als möglich den
 
 Geschädigten.
+
+11
+
+6
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 Art. 13
 
 Festgefahrene oder gesunkene Schiffe
 
-Ist ein Schiff festgefahren oder gesunken und wird dadurch die Sicherheit der Schifffahrt beeinträchtigt, sind die Zeichen nach den Artikeln 26 und 29 zu setzen und unverzüglich die zur Beseitigung der Gefahr erforderlichen Massnahmen zu treffen. Ist
-dies nicht möglich, ist unverzüglich die Polizei zu benachrichtigen.
+Ist ein Schiff festgefahren oder gesunken und wird dadurch die Sicherheit der Schifffahrt beeinträchtigt, sind die Zeichen nach den Artikeln 26 und 29 zu setzen und
+unverzüglich die zur Beseitigung der Gefahr erforderlichen Massnahmen zu treffen.
+Ist dies nicht möglich, ist unverzüglich die Polizei zu benachrichtigen.
 Art. 14
 
 Behördliche Anordnungen
@@ -390,20 +407,7 @@ sind, haben die Anordnungen zu befolgen, die ihnen von den Organen der zuständi
 oder Beeinträchtigungen durch die Schifffahrt abzuwenden.
 2 Die Schiffsführer und Personen, unter deren Obhut schwimmende Anlagen gestellt
 
-sind, haben die von der zuständigen Behörde erlassenen Anordnungen vorübergehender Art bei besonderen Anlässen, wie Veranstaltungen nach Artikel 72, Arbeiten
-im oder am Gewässer und Hochwasser, zu befolgen.
-
-23
-
-6
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
+sind, haben die von der zuständigen Behörde erlassenen Anordnungen vorübergehender Art bei besonderen Anlässen, wie Veranstaltungen nach Artikel 72, Arbeiten im oder am Gewässer und Hochwasser, zu befolgen.
 Art. 15
 
 Überwachung
@@ -411,21 +415,17 @@ Art. 15
 Die Schiffsführer und Personen, unter deren Obhut schwimmende Anlagen gestellt
 sind, haben den Aufsichtsorganen der zuständigen Behörde die erforderliche Unterstützung zu leisten.
 
-22
-
-Kennzeichen der Schiffe
-
+22 Kennzeichen der Schiffe
 Art. 16
 
-Kennzeichnung24
+Kennzeichnung12
 
 1 Schiffe, die auf oder über einer Wasserfläche stationiert oder auf einem öffent-
 
 lichen Gewässer eingesetzt werden, sind mit den von der zuständigen Behörde
-zugeteilten Kennzeichen nach Anhang 1 zu versehen.25
-2
+zugeteilten Kennzeichen nach Anhang 1 zu versehen.13
+2 Davon ausgenommen sind:
 
-Davon ausgenommen sind:
 a.
 
 Schiffe eidgenössisch konzessionierter Schifffahrtsunternehmen;
@@ -434,16 +434,34 @@ b.
 
 Schiffe, die kürzer sind als 2,50 m;
 
-c.
+c.14 Strandboote und dergleichen;
+d.15 Paddelboote, Rennruderboote, Segelbretter und Drachensegelbretter.16
+12
+13
+14
+15
+16
 
-Paddelboote, Strandboote und dergleichen;
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
 
-d.26 Kajaks, Rennruderboote, Segelbretter und Drachensegelbretter.27
-3
+7
 
-Schiffe nach Absatz 2 Buchstabe a tragen einen Schiffsnamen, der aus Buchstaben
-und Zahlen bestehen kann. Schiffe nach Absatz 2 Buchstaben b–d tragen gut sichtbar Namen und Adresse des Eigentümers oder Halters.28
+747.201.1
 
+Binnenschifffahrt
+
+3 Schiffe nach Absatz 2 Buchstabe a tragen einen Schiffsnamen, der aus Buchstaben
+
+und Zahlen bestehen kann. Schiffe nach Absatz 2 Buchstaben b–d tragen gut sichtbar Namen und Adresse des Eigentümers oder Halters.17
 Art. 17
 
 Anbringen der Kennzeichen
@@ -452,76 +470,74 @@ Anbringen der Kennzeichen
 
 witterungsbeständigen lateinischen Schriftzeichen und arabischen Ziffern anzubringen. Zusätzlich kann der Kanton ein nautisches Symbol oder Wappen vorsehen. Bei
 Schiffen mit Kollektiv-Schiffsausweis genügt das Mitführen der Kennzeichen an gut
-sichtbarer Stelle.29
+sichtbarer Stelle.18
 2 Die Schriftzeichen und Ziffern müssen bei Schiffen mit einer Länge bis zu 15 m
 
 mindestens 8 cm, bei den übrigen Schiffen mindestens 20 cm hoch sein. Ihre Breite
 und die Stärke der Striche sind entsprechend der Höhe zu bemessen. Die Schriftzeichen und Ziffern müssen hell auf dunklem Grund oder dunkel auf hellem Grund und
 gut lesbar sein.
-24
-25
-26
-27
-28
-29
+3 Die
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476 1643).
+zuständige Behörde kann die Verwendung von Kontrollschildern nach
+Anhang 1 vorschreiben.
 
-7
-
-747.201.1
-
-Binnenschifffahrt
-
-3 Die zuständige Behörde kann die Verwendung von Kontrollschildern nach An-
-
-hang 1 vorschreiben.
-
-23
-
-Sichtzeichen der Schiffe
-
-Art. 1830
+23 Sichtzeichen der Schiffe
+Art. 1819
 
 Allgemeines
 
 Schiffe führen bei Nacht und unsichtigem Wetter (Nebel, Schneetreiben usw.) die
 vorgeschriebenen Lichter, bei Tag die vorgeschriebenen Tafeln, Flaggen und Bälle.
 Die Zeichen sind in Anhang 2 abgebildet.
-Art. 18a31
+Art. 18a20
 
 Arten von Lichtern
 
-1 Topplichter müssen in der Mittellängsebene des Schiffes angebracht werden und
+1 Topplichter müssen weisses Licht ausstrahlen, das von vorne über einen Horizont-
 
-weisses Licht ausstrahlen, das von vorne über einen Horizontbogen von 225°, 112°
-30’ nach jeder Seite, sichtbar ist. Der Abstand der Topplichter vom Schnittpunkt der
-Verbindungslinie der Seitenlichter mit der Mittellängsebene muss mindestens 0,5 m
-betragen. Topplichter sind möglichst auf dem vorderen Teil, bei Schubverbänden
-auf dem vordersten Schiff, zu setzen.
+bogen von 225°, 112° 30’ nach jeder Seite, sichtbar ist.21
+1bis Topplichter müssen in der Mittellängebene des Schiffes angebracht werden. Auf
+
+Sportbooten und Vergnügungsschiffen dürfen sie um höchstens 5 Prozent der Breite
+seitlich aus der Mittellängsebene versetzt angebracht werden. Der Abstand der
+
+17
+18
+19
+20
+21
+
+8
+
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476 1643).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
+Topplichter vom Schnittpunkt der Verbindungslinie der Seitenlichter mit der Mittellängsebene muss mindestens 0,5 m betragen.22
 2 Als Seitenlichter sind an Steuerbord ein grünes und an Backbord ein rotes Licht
 
 auf gleicher Höhe über der Wasserlinie anzubringen. Sie müssen von vorne nach der
 betreffenden Seite über einen Horizontbogen von 112° 30’ sichtbar sein. Auf Vergnügungsschiffen und Sportbooten ist die Verwendung einer Zweifarbenlaterne am
 Bug statt der getrennten Seitenlichter zulässig, wobei diese im vorderen Bereich des
-Schiffes in der Mittellängsebene angebracht werden muss.32
-3 Hecklichter
+Schiffes in der Mittellängsebene angebracht werden muss.23
+3 Hecklichter müssen weisses Licht ausstrahlen, das von hinten über einen Horizont-
 
-müssen möglichst in der Mittellängsebene des Schiffes angebracht
-werden und weisses Licht ausstrahlen, das von hinten über einen Horizontbogen von
-135°, 67° 30’ nach jeder Seite, sichtbar ist.
+bogen von 135°, 67° 30’ nach jeder Seite, sichtbar ist.24
+3bis Hecklichter müssen in der Mittellängsebene des Schiffes angebracht werden.
 
+Auf Sportbooten und Vergnügungsschiffen dürfen sie um höchstens 5 Prozent der
+Breite seitlich aus der Mittellängsebene versetzt angebracht werden.25
 4 Rundumlichter müssen über einen Horizontbogen von 360° sichtbar sein.
 
 Art. 19
@@ -530,28 +546,8 @@ Lichter
 
 1 Die vorgeschriebenen Lichter sind gut sichtbar zu setzen und dürfen den Schiffs-
 
-führer nicht blenden. Soweit nichts anderes bestimmt ist, müssen sie ein gleichmässiges, ununterbrochenes Licht werfen.33
+führer nicht blenden. Soweit nichts anderes bestimmt ist, müssen sie ein gleichmässiges, ununterbrochenes Licht werfen.26
 2 Die Sichtweite muss bei dunkler Nacht und bei klarer Luft mindestens betragen:
-
-30
-31
-32
-33
-
-8
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
 
 Art der Lichter
 
@@ -571,6 +567,30 @@ gewöhnlich
 3 Die vorgeschriebenen Mindestsichtweiten gelten als erfüllt, wenn die Lichter die
 
 folgenden Lichtstärken aufweisen:
+
+22
+23
+24
+25
+26
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+9
+
+747.201.1
+
+Binnenschifffahrt
+
 Mindestsichtweite in Kilometern
 
 Lichtstärke in Candela
@@ -583,11 +603,11 @@ Lichtstärke in Candela
 10,0
 4,1
 1,4
-0,7.34
+0,7.27
 
 4 Für Vergnügungsschiffe und Sportboote genügen Lichter mit einer Lichtquelle von
 
-5 Watt.35
+5 Watt.28
 Art. 20
 
 Tafeln, Flaggen und Bälle
@@ -607,9 +627,11 @@ Verbotene Sichtzeichen
 1 Es ist verboten, andere als die vorgesehenen Sichtzeichen zu führen oder diese in
 
 einer Weise zu gebrauchen, für die sie nicht vorgeschrieben oder zugelassen sind.
-2 Für bestimmte Zwecke kann das Bundesamt für Verkehr andere Sichtzeichen be-
+2 Für
 
-willigen.36
+bestimmte Zwecke kann das Bundesamt für Verkehr andere Sichtzeichen
+bewilligen.29
+
 Art. 22
 
 Ersatzlichter
@@ -617,28 +639,29 @@ Ersatzlichter
 1 Wenn vorgeschriebene Lichter ausfallen, sind unverzüglich Ersatzlichter zu setzen.
 
 Als Ersatz für ein helles darf ein gewöhnliches Licht geführt werden. Der vorschriftsgemässe Zustand ist so rasch als möglich wieder herzustellen.
+2 Wenn
 
-34
-35
-36
+die Ersatzlichter nicht unverzüglich gesetzt werden können und es die
+Sicherheit erfordert, ist ein von allen Seiten sichtbares weisses gewöhnliches Licht
+zu setzen.
 
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+27
+28
+29
+
+10
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
 der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-9
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
-2 Wenn die Ersatzlichter nicht unverzüglich gesetzt werden können und es die Si-
-
-cherheit erfordert, ist ein von allen Seiten sichtbares weisses gewöhnliches Licht zu
-setzen.
 Art. 23
 
 Lampen und Scheinwerfer
@@ -653,7 +676,7 @@ b.
 blenden und dadurch die Schifffahrt oder den Verkehr an Land gefährden
 oder behindern.
 
-Art. 2437
+Art. 2430
 
 Schiffe mit Maschinenantrieb
 
@@ -671,9 +694,10 @@ c.
 
 ein gewöhnliches Hecklicht.
 
-2 Für Vergnügungsschiffe, Sportboote und Schiffe von Berufsfischern sind auch zu-
+2 Für
 
-lässig:
+Vergnügungsschiffe, Sportboote und Schiffe von Berufsfischern sind auch
+zulässig:
 a.
 
 gewöhnliche anstelle der hellen Lichter;
@@ -682,7 +706,7 @@ b.
 
 ein weisses Rundumlicht in der Mittellängsebene anstelle des Topp- und des
 Hecklichtes. Das Licht darf auch auf dem hinteren Teil des Schiffes gesetzt
-werden.38
+werden.31
 
 3 Segelschiffe, die unter Motor fahren, führen bei Nacht:
 
@@ -700,29 +724,30 @@ Hecklicht auch in einer dreifarbigen Laterne an der Mastspitze geführt werden d
 4 Beträgt die Antriebsleistung nicht mehr als 6 kW, genügt in allen Fällen ein weis-
 
 ses Rundumlicht.
-Art. 2539
+Art. 2532
 
 Schiffe ohne Maschinenantrieb
 
 1 Schiffe ohne Maschinenantrieb in Fahrt führen bei Nacht ein weisses gewöhnliches
 
 Rundumlicht.
-37
-38
-39
 
-10
+30
+31
+32
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+11
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 2 Für Segelschiffe, die nur unter Segel fahren, sind auch zulässig:
 
@@ -741,7 +766,7 @@ Schiffe beim Stilliegen
 
 1 Schiffe, ausgenommen solche, die am Ufer oder an einem behördlich bewilligten
 
-Liegeplatz festgemacht sind, führen beim Stilliegen bei Nacht ein weisses gewöhnliches Rundumlicht.40
+Liegeplatz festgemacht sind, führen beim Stilliegen bei Nacht ein weisses gewöhnliches Rundumlicht.33
 2 Wenn es die Sicherheit der Schifffahrt erfordert, sind schwimmende Geräte so zu
 beleuchten, dass ihre Umrisse erkennbar sind.
 
@@ -750,7 +775,7 @@ Art. 27
 Kursschiffe
 
 Kursschiffe führen:
-a.41 bei Nacht zusätzlich zu den Lichtern nach Artikel 24 Absatz 1 ein grünes
+a.34 bei Nacht zusätzlich zu den Lichtern nach Artikel 24 Absatz 1 ein grünes
 helles Rundumlicht, möglichst 1 m höher als das Topplicht;
 b.
 Art. 28
@@ -760,53 +785,53 @@ Schutz gegen Wellenschlag
 
 Schiffe, die in besonderem Einsatz (Messungen, Gewässeruntersuchungen und Rettungsaktionen) vor Wellenschlag geschützt werden müssen, dürfen mit Bewilligung
 der zuständigen Behörde führen:
-a.42 bei Nacht zusätzlich zu den vorgeschriebenen Lichtern ein rotes gewöhnliches Rundumlicht und etwa 1 m darunter ein weisses gewöhnliches Rundumlicht;
+a.35 bei Nacht zusätzlich zu den vorgeschriebenen Lichtern ein rotes gewöhnliches Rundumlicht und etwa 1 m darunter ein weisses gewöhnliches Rundumlicht;
 b.
 
-Art. 29
+33
+34
+35
+
+12
 
 bei Tag eine Flagge, deren obere Hälfte rot, deren untere Hälfte weiss ist.
 Die Flagge kann durch zwei Flaggen ersetzt werden, die obere rot, die untere
 weiss.
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
+Art. 29
+
 Gefährliche Verankerungen
 
 1 Schiffe, deren Verankerungen die Schifffahrt gefährden können, führen:
 
-a.43 bei Nacht zwei im Abstand von mindestens 1 m übereinander gesetzte weisse gewöhnliche Rundumlichter;
-40
-41
-42
-43
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-11
-
-747.201.1
+a.36 bei Nacht zwei im Abstand von mindestens 1 m übereinander gesetzte
+weisse gewöhnliche Rundumlichter;
 b.
-
-Binnenschifffahrt
 
 bei Tag zwei übereinander gesetzte weisse Flaggen.
 
 2 Wenn es die Sicherheit der Schifffahrt erfordert, sind die einzelnen Verankerungen
 
 bei Nacht mit weissen gewöhnlichen Rundumlichtern, bei Tag mit gelben
-Schwimmkörpern zu kennzeichnen.44
+Schwimmkörpern zu kennzeichnen.37
 Art. 30
 
 Schiffe der Polizei und von Hilfsdiensten
 
 1 Schiffe der Polizei dürfen in dringlichem Einsatz ein oder mehrere von allen Seiten
 
-sichtbare blaue Blinklichter führen. Mit Bewilligung der zuständigen Behörde dürfen auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Lichter führen.45
+sichtbare blaue Blinklichter führen. Mit Bewilligung der zuständigen Behörde dürfen auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Lichter führen.38
 2 Will ein Schiff der Polizei, der Grenzwache oder der Fischereiaufsicht mit einem
 
 anderen Schiff Verbindung aufnehmen, so zeigt es die Flagge Buchstabe «K» der
@@ -814,7 +839,7 @@ Internationalen Flaggenordnung (Flagge, deren Hälfte am Stock gelb, deren ander
 Hälfte blau ist).
 Art. 31
 
-Fischereischiffe auf Fang46
+Fischereischiffe auf Fang39
 
 1 Schiffe der Berufsfischer führen während des Setzens und Einholens der Netze:
 
@@ -824,7 +849,7 @@ bei Nacht ein gelbes gewöhnliches Rundumlicht;
 
 b.
 
-bei Tag einen gelben Ball.47
+bei Tag einen gelben Ball.40
 
 2 Schiffe, die bei Tag mit der Schleppangel fischen, führen einen weissen Ball.
 
@@ -836,50 +861,54 @@ Zeichen beim Tauchen
 
 Flaggenordnung (Doppelstander, dessen Hälfte am Stock weiss, dessen andere
 Hälfte blau ist) aufzustellen.
-2 Beim Tauchen vom Gewässer aus muss diese Tafel bei Tag am Schiff angebracht
+2 Beim Tauchen vom Gewässer aus muss die Tafel nach Absatz 1 am Schiff ange-
 
-und von allen Seiten sichtbar sein; sie ist bei Nacht und unsichtigem Wetter wirksam
-anzuleuchten.48
+bracht und von allen Seiten sichtbar sein.41
+36
+37
+38
+39
+40
+41
 
-44
-45
-46
-47
-48
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
-12
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+13
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-24
+3 Bei Nacht und unsichtigem Wetter ist die Tafel nach den Absätzen 1 und 2 wirk-
 
-Schallzeichen der Schiffe
+sam anzuleuchten.42
 
+24 Schallzeichen der Schiffe
 Art. 33
 
 Allgemeines
 
-1 Die vorgeschriebenen und zugelassenen Schallzeichen nach Anhang 3 sind zu ge-
+1 Die
 
-ben:
-a.49 auf Motorschiffen, ausgenommen auf Vergnügungsschiffen und Sportbooten, mittels mechanisch oder elektrisch betriebenen Schallgeräten;
+vorgeschriebenen und zugelassenen Schallzeichen nach Anhang 3 sind zu
+geben:
+a.43 auf Motorschiffen, ausgenommen auf Vergnügungsschiffen und Sportbooten, mittels mechanisch oder elektrisch betriebenen Schallgeräten;
 b.
 
 auf anderen Schiffen mittels einer geeigneten Hupe oder eines geeigneten
-Horns. Für Ruderboote und Segelschiffe bis zu 15 m2 Segelfläche genügt eine Mundpfeife.
+Horns. Für Ruderboote und Segelschiffe bis zu 15 m2 Segelfläche genügt
+eine Mundpfeife.
 
 2 Die Schallzeichen sind in Tönen von gleichbleibender Höhe zu geben. Ein kurzer
 
@@ -892,12 +921,19 @@ Schläge auf Metall ersetzt werden.
 4 Schiffe der Polizei dürfen in dringlichem Einsatz ein wechseltoniges Zweiklang-
 
 horn oder eine Sirene verwenden. Mit Bewilligung der zuständigen Behörde dürfen
-auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Geräte verwenden.50
+auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Geräte verwenden.44
 Art. 34
 
 Schallzeichen
 
 Die nachstehenden Schallzeichen müssen nur gegeben werden, wenn es die Sicherheit der Schifffahrt und der übrigen Benützer des Gewässers gebietet:
+
+42
+43
+44
+
+14
+
 a.
 
 Ein langer Ton:
@@ -934,6 +970,17 @@ Folge sehr kurzer Töne:
 
 «Gefahr eines Zusammenstosses».
 
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 Art. 35
 
 Verbotene Schallzeichen
@@ -941,37 +988,22 @@ Verbotene Schallzeichen
 1 Es ist verboten, andere als die vorgesehenen Schallzeichen zu geben oder diese in
 
 einer Weise zu gebrauchen, für die sie nicht vorgeschrieben oder zugelassen sind.
+2 Für
 
-49
-50
+bestimmte Zwecke kann das Bundesamt für Verkehr andere Schallzeichen
+bewilligen.45
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-13
-
-747.201.1
-
-Binnenschifffahrt
-
-2 Für bestimmte Zwecke kann das Bundesamt für Verkehr andere Schallzeichen be-
-
-willigen.51
-
-25
-
-Schifffahrtszeichen
-
+25 Schifffahrtszeichen
 Art. 36
 
 Allgemeines
 
-1 Die Schiffsführer haben über die Bestimmungen dieser Verordnung hinaus die An-
+1 Die
 
-weisungen zu befolgen und die Empfehlungen oder Hinweise zu beachten, die ihnen
-die Schifffahrtszeichen nach Anhang 4 anzeigen.
+Schiffsführer haben über die Bestimmungen dieser Verordnung hinaus die
+Anweisungen zu befolgen und die Empfehlungen oder Hinweise zu beachten, die
+ihnen die Schifffahrtszeichen nach Anhang 4 anzeigen.
+
 2 Die zuständige Behörde bestimmt, wo welche Schifffahrtszeichen angebracht oder
 
 entfernt werden.
@@ -997,7 +1029,7 @@ und Startgassen sind mit gelben, kugelförmigen Schwimmkörpern sowie mit am
 Ufer aufgestellten Tafeln E.5 gekennzeichnet. Die seeseitigen Schwimmkörper der
 Startgassen haben den doppelten Durchmesser der übrigen, und der Topp des vom
 Gewässer aus gesehen linken Schwimmkörpers ist rot, derjenige des rechten grün
-bemalt.52
+bemalt.46
 
 4 Die
 
@@ -1009,6 +1041,24 @@ Nachtbezeichnung können links rote und rechts grüne Blitzlichter angebracht se
 5 Fahrrinnen in Flüssen und Kanälen können mit Tafeln A.12 oder D. 2 gekenn-
 
 zeichnet sein.
+
+45
+46
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+15
+
+747.201.1
+
+Binnenschifffahrt
+
+6 Für das Fahren mit Drachensegelbrettern freigegebene Wasserflächen können mit
+
+am Ufer aufgestellten Tafeln E.5ter (Anhang 4) gekennzeichnet werden.47
 Art. 38
 
 Hafeneinfahrten und Landestellen
@@ -1017,21 +1067,6 @@ Hafeneinfahrten und Landestellen
 
 Einfahrten in schiffbare Flüsse und Kanäle sind bei Nacht und unsichtigem Wetter
 auf dem vom Gewässer aus gesehen rechten Molenkopf mit einem grünen, auf dem
-
-51
-52
-
-14
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 linken mit einem roten Licht gekennzeichnet. Zusätzlich kann ein gelbes Ansteuerlicht angebracht sein.
 2 Die Landestellen für Fahrgastschiffe ausserhalb der Häfen sind bei Nacht und un-
 
@@ -1040,8 +1075,13 @@ sichtigem Wetter in der Regel mit einem oder mehreren roten Lichtern gekennzeich
 mit Zustimmung der zuständigen Behörde in gleicher Weise gekennzeichnet werden.
 4 Die in den Absätzen 1 und 2 genannten Lichter, ausgenommen die Ansteuerlichter,
 
-können Blitz- oder Taktlichter sein.53
-Art. 3954
+können Blitz- oder Taktlichter sein.48
+5 Orte,
+
+an denen das Baden verboten ist (Art. 77), können mit der Tafel A.14
+(Anhang 4) gekennzeichnet werden.49
+
+Art. 3950
 
 Ortungszeichen
 
@@ -1059,10 +1099,27 @@ Zeitangabe aufmerksam. Sie wird möglichst frühzeitig ausgegeben.
 
 leuchtet) kündet unmittelbare Sturmgefahr an.
 
-26
+47
+48
+49
+50
 
-Regeln für Fahrt und Stilliegen
+16
 
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
+26 Regeln für Fahrt und Stilliegen
 Art. 41
 
 Allgemeine Verhaltensregeln
@@ -1074,31 +1131,18 @@ rechtzeitig aus.
 2 Kurs- oder Geschwindigkeitsänderungen dürfen nicht zur Gefahr eines Zusammen-
 
 stosses führen.
-3 Wer infolge körperlicher oder geistiger Mängel, des Genusses alkoholischer Ge-
+3 Wer
 
-tränke oder aus anderen Gründen ein Schiff nicht sicher führen kann, hat dies zu
+infolge körperlicher oder geistiger Mängel, des Genusses alkoholischer
+Getränke oder aus anderen Gründen ein Schiff nicht sicher führen kann, hat dies zu
 unterlassen.
-
-53
-54
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-15
-
-747.201.1
-Art. 4255
-
-Binnenschifffahrt
+Art. 4251
 
 Besondere Regeln
 
-Schiffe, die kürzer sind als 2,50 m (Art. 16 Abs. 2 Bst. b), Paddelboote, Strandboote
-und dergleichen (Art. 16 Abs. 2 Bst. c), sowie Schlauch- und ähnliche Vergnügungsund Badegeräte dürfen nur innerhalb der inneren Uferzone (150 m) verkehren.
-Art. 42a56
+Schiffe, die kürzer sind als 2,50 m (Art. 16 Abs. 2 Bst. b), Strandboote und dergleichen (Art. 16 Abs. 2 Bst. c) dürfen nur in der inneren Uferzone (150 m) oder im
+Abstand von höchstens 150 m um sie begleitende Schiffe herum verkehren.
+Art. 42a52
 
 Fahrstrasse
 
@@ -1114,6 +1158,9 @@ Art. 44
 Ausweichpflichtige Schiffe
 
 1 Unter Vorbehalt von Artikel 43 weichen beim Begegnen und Überholen aus:
+
+51
+52
 
 a.
 
@@ -1133,12 +1180,22 @@ d.
 den Segelschiffen alle Schiffe, ausgenommen Kursschiffe, Güterschiffe und
 Schiffe der Berufsfischer, welche Zeichen nach Artikel 31 führen;
 
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Art. 56 Ziff. 2 der Schiffbauverordnung vom 14. März 1994, in Kraft seit
+1. Mai 1994 (SR 747.201.7).
+
+17
+
+747.201.1
 e.
+
+Binnenschifffahrt
 
 den Ruderbooten alle Schiffe mit Maschinenantrieb, ausgenommen Kursschiffe, Güterschiffe sowie Schiffe der Berufsfischer, welche Zeichen nach
 Artikel 31 führen;
 
-f.57 die Drachensegelbretter allen anderen Schiffen.
+f.53 die Drachensegelbretter allen anderen Schiffen.
 2 Schleppverbände gelten als Kursschiffe, Schubverbände als Güterschiffe.
 
 Art. 45
@@ -1151,23 +1208,6 @@ so auf kreuzenden Kursen, dass die Gefahr eines Zusammenstosses nicht auszuschli
 2 Wenn die Kurse zweier Motorschiffe entgegengesetzt oder nahezu entgegengesetzt
 
 sind und die Gefahr eines Zusammenstosses nicht auszuschliessen ist, hält jedes
-55
-56
-57
-
-16
-
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Art. 56 Ziff. 2 der Schiffbauverordnung vom 14. März 1994, in Kraft seit
-1. Mai 1994 (SR 747.201.7).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089)
-
-747.201.1
-
-Verordnung
-
 nach Steuerbord, damit sie Backbord an Backbord aneinander vorbeifahren können.
 Im Zweifel ist anzunehmen, dass eine solche Situation besteht.
 3 Unter besonderen Umständen, insbesondere bei Landemanövern, kann der Schiffs-
@@ -1179,9 +1219,9 @@ Art. 46
 
 Überholen von Motorschiffen untereinander
 
-1 Jedes Motorschiff, das ein anderes überholt, weicht diesem aus, sofern es nach Ar-
+1 Jedes Motorschiff, das ein anderes überholt, weicht diesem aus, sofern es nach
 
-tikel 44 nicht den Vorrang hat.
+Artikel 44 nicht den Vorrang hat.
 2 Ein Schiff gilt als überholendes Schiff, wenn es sich einem anderen von hinten so
 
 nähert, dass bei Nacht nur dessen Hecklicht erkennbar wäre. Im Zweifel ist anzunehmen, dass eine solche Situation besteht.
@@ -1205,6 +1245,18 @@ b.
 wenn sie den Wind von derselben Seite haben, das luvwärtige Schiff.
 
 Die Luvseite ist diejenige Seite, die dem gesetzten Grosssegel gegenüber liegt.
+
+53
+
+18
+
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
+1089)
+
+747.201.1
+
+Verordnung
+
 Art. 48
 
 Verhalten beim Ausweichen
@@ -1215,23 +1267,13 @@ rieren notwendigen Raum. Sie halten einen Abstand von mindestens 50 m gegenüber
 wenn sie Schiffe der Berufsfischer achterlich kreuzen.
 2 Soweit wie möglich halten:
 
-a.58 Vergnügungsschiffe und Sportboote die Abstände nach Absatz 1 auch gegenüber Schiffen, die mit der Schleppangel fischen und das Zeichen nach
+a.54 Vergnügungsschiffe und Sportboote die Abstände nach Absatz 1 auch
+gegenüber Schiffen, die mit der Schleppangel fischen und das Zeichen nach
 Artikel 31 Absatz 2 führen;
 b.
 
-58
-
 Güterschiffe und Schubverbände einen Abstand von mindestens 200 m,
 wenn sie Schiffe der Berufsfischer achterlich kreuzen.
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-17
-
-747.201.1
-
-Binnenschifffahrt
 
 Bei Gefahr eines Zusammenstosses gelten die Artikel 44–46 jedoch uneingeschränkt.
 Art. 49
@@ -1244,7 +1286,8 @@ Art. 50
 
 Vermeiden von Wellenschlag
 
-Gegenüber nach Artikel 28 gekennzeichneten Schiffen wird die Geschwindigkeit angemessen herabgesetzt und möglichst grosser Abstand gehalten.
+Gegenüber nach Artikel 28 gekennzeichneten Schiffen wird die Geschwindigkeit
+angemessen herabgesetzt und möglichst grosser Abstand gehalten.
 Art. 51
 
 Manövrierunfähige Schiffe
@@ -1266,6 +1309,18 @@ anzukündigen.
 2 Schiffe, die nicht in den Hafen einfahren wollen, dürfen den für das Ein- oder Aus-
 
 fahren anderer Schiffe erforderlichen Bereich weder befahren noch sich darin aufhalten.
+
+54
+
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+19
+
+747.201.1
+
+Binnenschifffahrt
+
 3 Kursschiffe, die an einer Landestelle an- oder ablegen wollen, dürfen nicht behin-
 
 dert werden. Es ist verboten, an Landestellen anzulegen, die mit dem Zeichen A.9
@@ -1279,7 +1334,7 @@ Fahren in der Uferzone
 
 1 Motorschiffe, ausgenommen Kursschiffe, die nach dem offiziellen Fahrplan ver-
 
-kehren, dürfen:59
+kehren, Schiffe der Polizei, der Zollverwaltung und der Rettungskräfte dürfen:55
 a.
 
 die innere Uferzone nur befahren, um an- oder abzulegen, stillzuliegen oder
@@ -1291,17 +1346,6 @@ in der inneren und äusseren Uferzone nicht schneller fahren als 10 km/h.
 
 Als innere Uferzone gilt der Gewässergürtel bis zum Abstand von 150 m vom Ufer,
 als äussere Uferzone derjenige ausserhalb der inneren Uferzone bis zum Abstand
-59
-
-18
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 von 300 m vom Ufer, von Wasserpflanzenbeständen, die dem Ufer vorgelagert sind
 oder von Einbauten im Gewässer.
 2 Absatz 1 Buchstabe a gilt nicht:
@@ -1316,69 +1360,78 @@ für Schiffe der Berufsfischer auf Fang;
 
 c.
 
-für Schiffe, die mit der Schleppangel fischen, sofern die Zustimmung der zuständigen Behörde vorliegt.60
+für Schiffe, die mit der Schleppangel fischen, sofern die Zustimmung der
+zuständigen Behörde vorliegt.56
 
 3 Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befah-
 
-ren werden. In der Regel ist ein Abstand von mindestens 25 m einzuhalten.61
-4 Die zuständige Behörde kann die Höchstgeschwindigkeit von 10 km/h auf die in-
+ren werden. In der Regel ist ein Abstand von mindestens 25 m einzuhalten.57
+4 Die
 
-nere Uferzone beschränken, wenn:
+zuständige Behörde kann die Höchstgeschwindigkeit von 10 km/h auf die
+innere Uferzone beschränken, wenn:
 a.
 
 sich die Uferzonen nähern, berühren oder überschneiden und es die Sicherheit des Verkehrs erfordert;
 
 b.
 
-dadurch, namentlich längs steil abfallendem, unbewohntem Ufer, keine Beeinträchtigungen der Schifffahrt oder andere Nachteile zu erwarten sind.
+dadurch, namentlich längs steil abfallendem, unbewohntem Ufer, keine
+Beeinträchtigungen der Schifffahrt oder andere Nachteile zu erwarten sind.
 
 Art. 54
 
 Fahren mit Wasserski oder ähnlichen Geräten
 
-1 Das Fahren mit Wasserski, Drachensegelbrettern oder ähnlichen Geräten ist nur bei
+1 Das
 
-Tag und klarer Sicht gestattet, frühestens ab 08.00 Uhr und spätestens bis 21.00
-Uhr.62
+Fahren mit Wasserski, Segelbrettern, Drachensegelbrettern, geschleppten
+aufblasbaren oder ähnlichen Geräten ist nur bei Tag und klarer Sicht gestattet, frühestens ab 08.00 Uhr und spätestens bis 21.00 Uhr.58
+
+55
+56
+57
+
+20
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 2 In den Uferzonen ist das Fahren mit Wasserski oder ähnlichen Geräten ausserhalb
 
 behördlich bewilligter Startgassen und gekennzeichneter, ausschliesslich diesem
 Zweck dienender Wasserflächen verboten.
 2bis Das Fahren mit Drachensegelbrettern ausserhalb behördlich bewilligter Wasserflächen ist verboten. Wasserflächen dürfen nur dann zur Benutzung durch Drachensegelbretter freigegeben werden, wenn die Sicherheit der übrigen Seebenützer
 innerhalb der freigegebenen Fläche gewährleistet bleibt und die natürliche Umwelt
-nicht beeinträchtigt wird.63
-3 Der Schiffsführer des schleppenden Schiffes muss von einer geeigneten Person be-
+nicht beeinträchtigt wird.59
+3 Der
 
-gleitet sein, die das Schleppseil und den Wasserskifahrer beobachtet.
-4 Das schleppende Schiff und der Wasserskifahrer haben von anderen Schiffen und
+Schiffsführer des schleppenden Schiffes muss von einer geeigneten Person
+begleitet sein, die das Schleppseil der Geräte und die gezogenen Personen beobachtet.60
 
-von Badenden einen Abstand von mindestens 50 m zu halten. Das Schleppseil darf
-nicht elastisch sein und nicht leer im Wasser nachgezogen werden.
-5 Das gleichzeitige Schleppen von mehr als zwei Wasserskifahrern ist verboten.
+4 Das
 
-60
-61
-62
-63
+schleppende Schiff und der Wasserskifahrer und die geschleppten Geräte
+haben von anderen Schiffen und von Badenden einen Abstand von mindestens 50 m
+zu halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.61
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+5 Das gleichzeitige Schleppen von mehr als zwei Wasserskifahrern oder Geräten ist
 
-19
-
-747.201.1
-
-Binnenschifffahrt
-
+verboten.62
 6 Das Schleppen von Fluggeräten (Flugdrachen, Drachenfallschirmen und ähnlichen
 
 Geräten) ist verboten.
+7 Personen, die gezogen werden, müssen auf dem Zugschiff aufgenommen werden
+
+können. Dabei darf die im Schiffsausweis eingetragene höchstzulässige Personenzahl nicht überschritten werden.63
 Art. 55
 
 Fahrt bei unsichtigem Wetter
@@ -1387,11 +1440,39 @@ Fahrt bei unsichtigem Wetter
 
 und nicht über Kompass oder Radar verfügen, dürfen bei unsichtigem Wetter (z. B.
 Nebel, Schneetreiben) nicht ausfahren. Befinden sie sich beim Eintreten unsichtigen
-Wetters auf dem Gewässer, haben sie so rasch es die Umstände erlauben einen Hafen oder die Nähe des Ufers aufzusuchen.
+Wetters auf dem Gewässer, haben sie so rasch es die Umstände erlauben einen
+Hafen oder die Nähe des Ufers aufzusuchen.
 2 Schiffe ohne Radar sowie Vergnügungsschiffe und Sportboote mit Radar setzen
 
 ihre Geschwindigkeit der verminderten Sicht entsprechend herab. Wenn es die
 Umstände gebieten, hat jedes Schiff anzuhalten.64
+
+58
+59
+60
+61
+62
+63
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+21
+
+747.201.1
+
+Binnenschifffahrt
+
 3 Bei Schiffen und Verbänden, auf denen die Entfernung zwischen Steuerstand und
 
 Bug mehr als 15 m beträgt, ist ein Ausguck aufzustellen. Er muss sich in Sicht- oder
@@ -1401,8 +1482,9 @@ Art. 5665
 
 Schallzeichen während der Fahrt bei unsichtigem Wetter
 
-Bei unsichtigem Wetter geben Kursschiffe die Schallzeichen «zwei lange Töne», andere Schiffe «einen langen Ton». Diese Schallzeichen sind mindestens einmal in der
-Minute zu wiederholen.
+Bei unsichtigem Wetter geben Kursschiffe die Schallzeichen «zwei lange Töne»,
+andere Schiffe «einen langen Ton». Diese Schallzeichen sind mindestens einmal in
+der Minute zu wiederholen.
 Art. 57
 
 Verwendung von Radar
@@ -1419,12 +1501,6 @@ Art. 58
 Schiffe in Not
 
 Ein in Not befindliches Schiff kann Hilfe herbeirufen durch:
-
-64
-65
-
-20
-
 a.
 
 kreisförmiges Schwenken einer roten Flagge, eines Lichtes oder eines sonstigen geeigneten Gegenstandes;
@@ -1442,15 +1518,6 @@ d.
 das Morsezeichen . . . — — — . . . (SOS) mit akustischen oder optischen
 Mitteln;
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 e.
 
 Glockenschläge;
@@ -1466,6 +1533,24 @@ Stilliegen
 1 Liegeplätze sind so zu wählen, dass die Schifffahrt nicht behindert wird. Es ist ver-
 
 boten, im Bereich von Wasserpflanzen wie Schilf, Binsen und Seerosen stillzuliegen. In der Regel ist ein Abstand von mindestens 25 m einzuhalten.66
+
+64
+65
+66
+
+22
+
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 2 Stilliegende Schiffe sind sicher zu verankern oder festzumachen, wobei der Wel-
 
 lenschlag und die Sogwirkung fahrender Schiffe zu berücksichtigen sind. Sie müssen den Wasserstandsschwankungen folgen können.
@@ -1475,10 +1560,7 @@ lenschlag und die Sogwirkung fahrender Schiffe zu berücksichtigen sind. Sie mü
 kert oder festgemacht werden, wenn sich jemand an Bord befindet. Dies gilt nicht
 für schwimmende Geräte.67
 
-27
-
-Besondere Bestimmungen für Flüsse und Kanäle
-
+27 Besondere Bestimmungen für Flüsse und Kanäle
 Art. 6068
 
 Geltungsbereich
@@ -1494,8 +1576,8 @@ Art. 62
 
 Ausgenommene Bestimmungen
 
-Auf Flüssen und Kanälen gelten die Artikel 44 (Ausweichpflichtige Schiffe), 45 Absatz 1 (Begegnen), 46 (Überholen), 47 (Verhalten von Segelschiffen untereinander),
-52 Absatz 1 (Häfen) sowie 53 Absätze 1 und 2 (Fahren in der Uferzone) nicht.
+Auf Flüssen und Kanälen gelten die Artikel 44 (Ausweichpflichtige Schiffe), 45
+Absatz 1 (Begegnen), 46 (Überholen), 47 (Verhalten von Segelschiffen untereinander), 52 Absatz 1 (Häfen) sowie 53 Absätze 1 und 2 (Fahren in der Uferzone) nicht.
 Art. 63
 
 Begegnungen und Überholen
@@ -1503,23 +1585,6 @@ Begegnungen und Überholen
 1 Schiffe dürfen nur dann begegnen oder überholen, wenn das Fahrwasser hinrei-
 
 chend Raum für die gefahrlose Vorbeifahrt gewährt.
-66
-67
-68
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-21
-
-747.201.1
-
-Binnenschifffahrt
-
 2 Beim
 
 Begegnen hat jedes Schiff nach Steuerbord auszuweichen. Ist dies nicht
@@ -1532,6 +1597,21 @@ andere Schiffe ungeachtet von Absatz 2 aus.
 4 Segelschiffe dürfen nur dann gegen den Wind aufkreuzen, wenn andere Schiffe
 
 nicht behindert werden.
+
+67
+68
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+23
+
+747.201.1
+
+Binnenschifffahrt
+
 5 Fehlt beim Begegnen der Raum zur gefahrlosen Vorbeifahrt, hat das zu Berg fah-
 
 rende Schiff die Vorbeifahrt des zu Tal fahrenden unterhalb der Engstelle abzuwarten. Ist das Begegnen in einer Engstelle unvermeidbar, haben die Schiffsführer alle
@@ -1558,7 +1638,8 @@ Art. 6669
 
 Vorrang der Kursschiffe
 
-Kursschiffe haben abweichend von den Artikeln 63 Absätze 3 und 5 sowie 64 Absatz 1 immer Vorrang.
+Kursschiffe haben abweichend von den Artikeln 63 Absätze 3 und 5 sowie 64
+Absatz 1 immer Vorrang.
 Art. 67
 
 Überqueren
@@ -1566,21 +1647,9 @@ Art. 67
 1 Schiffe, ausgenommen Ruderboote, die überqueren, haben den zu Tal und den zu
 
 Berg fahrenden Schiffen auszuweichen.
-2 Von Fahrgastschiffen, Güterschiffen und Verbänden, die zu Tal fahren, ist minde-
+2 Von Fahrgastschiffen, Güterschiffen und Verbänden, die zu Tal fahren, ist mindes-
 
-stens 200 m, von solchen, die zu Berg fahren, mindestens 100 m Abstand zu halten.
-
-69
-
-22
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
+tens 200 m, von solchen, die zu Berg fahren, mindestens 100 m Abstand zu halten.
 Art. 68
 
 Wenden
@@ -1594,11 +1663,23 @@ Fahren mit Wasserski oder ähnlichen Geräten
 
 Das Fahren mit Wasserski oder ähnlichen Geräten ist ausschliesslich auf Strecken
 gestattet, die an beiden Ufern mit Tafeln E.5 bezeichnet sind.
+
+69
+
+24
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 Art. 70
 
 Verbotenes Stilliegen
 
-Das Stilliegen ist in Fahrwasserengen, in den Fahrrinnen und im Bereich von Brükken verboten.
+Das Stilliegen ist in Fahrwasserengen, in den Fahrrinnen und im Bereich von Brücken verboten.
 Art. 71
 
 Sichtzeichen schwimmender Geräte, von Schiffen bei der Arbeit
@@ -1610,7 +1691,8 @@ sowie festgefahrene oder gesunkene Schiffe führen:
 a.
 
 bei Nacht
-1. nach der Seite oder den Seiten, wo vorbeigefahren werden kann, ein rotes gewöhnliches und etwa 1 m darunter ein weisses gewöhnliches
+1. nach der Seite oder den Seiten, wo vorbeigefahren werden kann, ein
+rotes gewöhnliches und etwa 1 m darunter ein weisses gewöhnliches
 Licht;
 2. nach der Seite oder den Seiten, wo nicht vorbeigefahren werden kann,
 ein rotes gewöhnliches Licht in gleicher Höhe wie dasjenige auf der
@@ -1631,18 +1713,8 @@ auf der anderen Seite.
 ein gesunkenes Schiff so, dass die Zeichen nicht auf ihm angebracht werden können,
 so müssen sie in anderer geeigneter Weise gesetzt werden.
 
-23
-
-747.201.1
-
-Binnenschifffahrt
-
-28
-281
-
-Zusätzliche Bestimmungen
-Bewilligungspflichtige Veranstaltungen und Transporte
-
+28 Zusätzliche Bestimmungen
+281 Bewilligungspflichtige Veranstaltungen und Transporte
 Art. 72
 
 Nautische Veranstaltungen
@@ -1650,19 +1722,25 @@ Nautische Veranstaltungen
 1 Wettfahrten, Festlichkeiten auf dem Wasser und sonstige Veranstaltungen, die zu
 
 Ansammlungen von Schiffen oder zu Verkehrsbehinderungen führen können, bedürfen der Bewilligung der zuständigen Behörde.
+
+25
+
+747.201.1
+
+Binnenschifffahrt
+
 2 Die Bewilligung wird nur erteilt, wenn:
 
-a.
-
-keine wesentliche Beeinträchtigung der Schifffahrt, des Wassers, der Fischerei oder der Umwelt zu erwarten ist oder diese durch Auflagen oder Bedingungen verhindert werden kann;
-
+a.70 keine wesentliche Beeinträchtigung der Schifffahrt, des Wassers, der Fischerei oder der Umwelt zu erwarten ist oder diese durch Auflagen oder Bedingungen verhindert werden kann und die Sicherheit der beteiligten Personen
+gewährleistet ist;
 b.
 
 die vorgeschriebene Haftpflichtversicherung abgeschlossen ist.
 
 3 Bei der Bewilligung von nautischen Veranstaltungen kann die zuständige Behörde
 
-Ausnahmen von einzelnen Bestimmungen dieser Verordnung zulassen, wenn die Sicherheit der Schifffahrt nicht beeinträchtigt wird.
+Ausnahmen von einzelnen Bestimmungen dieser Verordnung zulassen, wenn die
+Sicherheit der Schifffahrt nicht beeinträchtigt wird.
 Art. 73
 
 Sondertransporte
@@ -1674,9 +1752,11 @@ Art. 74
 
 Personentransport mit Güterschiffen
 
-1 Für die Beförderung von Personen mit Güterschiffen ist eine Bewilligung der zu-
+1 Für
 
-ständigen Behörde erforderlich.
+die Beförderung von Personen mit Güterschiffen ist eine Bewilligung der
+zuständigen Behörde erforderlich.
+
 2 Die Bewilligung darf nur erteilt werden, wenn:
 
 a.
@@ -1695,28 +1775,34 @@ d.
 
 die vorgeschriebene Haftpflichtversicherung abgeschlossen wurde;
 
-e.70 der Schiffsführer im Besitze des Führerausweises Kategorie B oder C ist.
+e.71 der Schiffsführer im Besitz des Führerausweises der Kategorie B ist. Der
+Ausweis muss diejenige Unterkategorie beinhalten, die zur Führung der auf
+dem betreffenden Güterschiff beantragten Personenzahl erforderlich ist.
 Art. 75
 
 Transport wassergefährdender Güter
 
-Vorbehältlich der Vorschriften über die Beförderung gefährlicher Güter mit der Eisenbahn ist der Transport von wassergefährdenden Stoffen verboten. Als wassergefährdend gelten Stoffe, die schädliche Veränderungen der physikalischen oder che70
+Vorbehältlich der Vorschriften über die Beförderung gefährlicher Güter mit der
+Eisenbahn ist der Transport von wassergefährdenden Stoffen verboten. Als wassergefährdend gelten Stoffe, die schädliche Veränderungen der physikalischen oder
+chemischen Beschaffenheit des Wassers bewirken oder die darin vorkommenden
+Lebewesen schädigen können, insbesondere flüssige Brenn- und Treibstoffe sowie
+flüssige, feste und gasförmige Chemikalien.
 
-24
+70
+71
 
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+26
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
+der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
 747.201.1
 
 Verordnung
 
-mischen Beschaffenheit des Wassers bewirken oder die darin vorkommenden Lebewesen schädigen können, insbesondere flüssige Brenn- und Treibstoffe sowie flüssige, feste und gasförmige Chemikalien.
-
-282
-
-Verhalten der Fischer und Taucher
-
+282 Verhalten der Fischer und Taucher
 Art. 76
 
 Fischen
@@ -1736,14 +1822,23 @@ den Schifffahrtszeichen nicht verwechselt werden können.
 2 Auf den Fahrlinien der Kursschiffe in der Nähe von Hafeneinfahrten und von Lan-
 
 destellen von Fahrgastschiffen, sowie in Engstellen des Fahrwassers dürfen Fischnetze, Reusen und andere Fischereigeräte die Schifffahrt nicht behindern.
-Art. 77
+Art. 7772
 
-Tauchen
+Baden und Tauchen
 
-Sporttauchen ist verboten:
+1 Ausserhalb behördlich bewilligter und als solche gekennzeichneter Wasserflächen
+
+ist das Baden im Umkreis von 100 m um Hafeneinfahrten und Landestellen der
+Fahrgastschiffe verboten. Dies gilt auch für sonstige Hafeneinfahrten, wenn dadurch
+die Schifffahrt beeinträchtigt wird.
+2 Es ist verboten, unbefugt an Schiffe in Fahrt heranzuschwimmen, sich daran fest-
+
+zuhalten oder sich ihnen zu nähern.
+3 Sporttauchen ist verboten:
+
 a.
 
-auf den Fahrlinien der Kursschiffe;
+auf den Fahrstrassen der Kursschiffe;
 
 b.
 
@@ -1755,14 +1850,14 @@ bei Hafeneinfahrten;
 
 d.
 
-in der Nähe von behördlich zugelassenen Liegeplätzen.
+in der Nähe von behördlich zugelassenen Liegplätzen;
 
-3
-31
+e.
 
-Zulassungsbestimmungen
-Schiffsführer
+im Umkreis von 100 m um behördlich bewilligte Landungsstellen der Kursschiffe.
 
+3 Zulassungsbestimmungen
+31 Schiffsführer
 Art. 78
 
 Allgemeines
@@ -1779,17 +1874,19 @@ die Segelfläche nach Anhang 12 mehr als 15m2 beträgt.
 
 2 Der Führer eines Schiffes mit Maschinenantrieb muss mindestens 14 Jahre alt sein.
 
-25
+72
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+27
 
 747.201.1
 
 Binnenschifffahrt
 
-311
-
-Führerausweis
-
-Art. 7971
+311 Führerausweis
+Art. 7973
 
 Ausweiskategorien
 
@@ -1808,28 +1905,55 @@ Güterschiffe mit Maschinenantrieb, Schubschiffe und Schlepper;
 Segelschiffe;
 Schiffe von besonderer Bauart.
 
+1bis Die Ausweise der Kategorie B sind in Unterkategorien aufgeteilt. Diese richten
+sich nach den Bestimmungen des Artikels 45 der Schiffbauverordnung vom
+14. März 199474 und den dazugehörenden Ausführungsbestimmungen des Departementes.75
 2 Mit einem entsprechenden Eintrag im Führerausweis berechtigt:
 
-a.
-
-der Führerausweis der Kategorie B zum Führen von Schiffen der Kategorie
-A. Berechtigt der Ausweis der Kategorie B zum Führen von Schiffen mit
-mehr als 60 Personen, gilt er auch zum Führen von Schiffen der Kategorie
-C;
-
+a.76 der Führerausweis der Kategorie B einschliesslich aller Unterkategorien zum
+Führen von Schiffen der Kategorie A. Berechtigt der Ausweis der Kategorie
+B zum Führen von Schiffen mit mehr als 60 Personen, so gilt er auch zum
+Führen von Schiffen der Kategorie C;
 b.
 
 der Führerausweis der Kategorie C zum Führen von Schiffen der Kategorie A.
 
-3 Für den gewerbsmässigen Personentransport mit Schiffen bis zu 12 Fahrgästen
+3 Schiffsführer für den gewerbsmässigen Personentransport bis zu zwölf Fahrgästen
+(Eintrag Schiffsausweis) müssen, entsprechend der Antriebsart des Schiffes, über
+einen Führerausweis der Kategorien A, D oder E verfügen. In Zweifelsfällen legt die
+zuständige Behörde die erforderliche Ausweiskategorie fest.77
+4 Inhaber
 
-(Eintrag Schiffsausweis) genügt der Führerausweis der Kategorie A.
-4 Inhaber von Führerausweisen der Kategorien A, B oder C dürfen motorisierte Se-
+von Führerausweisen der Kategorien A, B oder C dürfen motorisierte
+Segelschiffe mit mehr als 15 m2 Segelfläche führen, sofern sie nur unter Motor
+fahren.
 
-gelschiffe mit mehr als 15 m2 Segelfläche führen, sofern sie nur unter Motor fahren.
 5 Inhaber eines Führerausweises der Kategorie D dürfen motorisierte Segelschiffe
 
 mit mehr als 6 kW Antriebsleistung führen, sofern sie nur unter Segel fahren.
+
+73
+74
+75
+76
+77
+
+28
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+SR 747.201.7
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
 Art. 80
 
 Auflagen und Beschränkungen
@@ -1838,7 +1962,7 @@ Auflagen und Beschränkungen
 2 Der Ausweis der Kategorie A kann auf Segelschiffe mit Motor, derjenige der Kate-
 
 gorie E auf eine bestimmte Schiffsart beschränkt werden.
-Art. 8172
+Art. 8178
 
 Geltungsbereich
 
@@ -1850,20 +1974,6 @@ Schiffsführer bestehen.
 2 Der Führerausweis der Kategorie B gilt nur auf den Gewässern, für die der Schiffs-
 
 führer geprüft wurde.
-71
-72
-
-26
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 3 Der Geltungsbereich ist im Führerausweis einzutragen, wenn er eingeschränkt ist
 
 oder wenn ein völkerrechtlicher Vertrag oder darauf beruhende Vorschriften für die
@@ -1883,9 +1993,39 @@ b.
 
 18 Jahre zur Führung von Schiffen der Kategorie A;
 
-c.
+c.79 20 Jahre zur Führung von Schiffen der Kategorie C und E.
+1bis Das Mindestalter für die Erlangung eines Führerausweises der Kategorie B
+einschliesslich deren Unterkategorien richtet sich nach Artikel 43 der Schiffbauverordnung vom 14. März 199480 und den dazugehörenden Ausführungsbestimmungen
+des Departementes.81
+1ter Abweichend
 
-20 Jahre zur Führung von Schiffen der Kategorien B, C und E.
+von den Bestimmungen des Absatz 1 Buchstabe b beträgt das
+Mindestalter zur Erlangung eines Führerausweises zur Führung von Schiffen der
+Kategorie A für Angehörige von Berufsfischern zur Mithilfe im Betrieb sowie von
+Auszubildenden mit gültigem Lehrvertrag als Berufsfischer, Bootbauer oder Bootfachwart 16 Jahre. Die Führerausweise dürfen nur im Zusammenhang mit der Ausübung der beruflichen Tätigkeit während der Arbeitszeit verwendet werden. Dies ist
+von der ausstellenden Behörde im Ausweis zu vermerken.82
+
+78
+79
+80
+81
+82
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+SR 747.201.7
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+29
+
+747.201.1
+
+Binnenschifffahrt
 
 2 Der Bewerber um einen Führerausweis muss:
 
@@ -1906,50 +2046,22 @@ Bewerber über 65 Jahren ist das ärztliche Zeugnis obligatorisch.
 
 vollendeten 50. Altersjahr alle fünf Jahre, vom 51. Altersjahr bis zum vollendeten
 70. Altersjahr alle drei Jahre und ab dem 71. Altersjahr alle zwei Jahre durch einen
-Vertrauensarzt untersuchen zu lassen.73
-5
+Vertrauensarzt untersuchen zu lassen.83
+5 Die Schiffsführer der Kategorie C müssen die medizinischen Mindestanforderun-
 
-Die Schiffsführer der Kategorien B oder C müssen die medizinischen Mindestanforderungen erfüllen, die in Anhang 1 der Verordnung vom 27. Oktober 197674 über
-die Zulassung von Personen und Fahrzeugen zum Strassenverkehr für die Gruppe 2
-verlangt werden.75
+gen erfüllen, die in Anhang I der Verordnung vom 27. Oktober 197684 über die
+Zulassung von Personen und Fahrzeugen zum Strassenverkehr für die Gruppe 2
+verlangt werden.85
+6 Die medizinischen Mindestanforderungen an Bewerber und Inhaber der Ausweis-
 
-Art. 8376
+kategorie B einschliesslich der Unterkategorien richten sich nach den Anforderungen an Bewerber um den Führerausweis der Kategorie D1 (Motorwagen zum Personentransport mit mehr als acht, aber nicht mehr als 16 Sitzplätzen ausser dem
+Führersitz zum berufsmässigen Personentransport) der Verordnung vom 27. Oktober
+1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.86
+Art. 8387
 
 Besondere Voraussetzungen
 
-1 Der Bewerber um den Führerausweis der Kategorie B hat nachzuweisen:
-
-73
-74
-75
-76
-
-a.
-
-mindestens 75 Tage Fahrpraxis auf dem Gewässer, für das der Ausweis gelten soll, wenn die zulässige Fahrgastzahl 60 Personen nicht übersteigt;
-
-b.
-
-150 Tage Fahrpraxis, davon mindestens 100 Tage auf dem Gewässer, für das
-der Ausweis gelten soll, bei einer Fahrgastzahl von mehr als 60 Personen.
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
-der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1089).
-SR 741.51
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
-der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998 1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-27
-
-747.201.1
-c.
-
-Binnenschifffahrt
-
-25 bzw. 50 Tage Fahrpraxis, wenn er Inhaber eines Führerausweises der Kategorie C ist.
-
+1 ...88
 2 Der Bewerber um den Führerausweis der Kategorie C hat eine Fahrpraxis von
 
 150 Tagen nachzuweisen. Ist er Inhaber eines Ausweises der Kategorie B für Schiffe
@@ -1957,14 +2069,39 @@ mit weniger als 60 Personen, genügen zehn Tage.
 3 Die Fahrpraxis muss auf einem Schiff derjenigen Kategorie geleistet worden sein,
 
 zu dessen Führung der Führerausweis berechtigen soll. Sie ist anhand eines Schiffsdienstbuches oder einer anderen Urkunde (z. B. Bestätigung des Arbeitgebers oder
+83
+84
+85
+86
+87
+88
+
+30
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
+der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1089).
+SR 741.51
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
+der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Aufgehoben durch Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
 Schiffshalters) nachzuweisen. Als Fahrzeit wird die Zeit anerkannt, während welcher sich der Bewerber auf einem im Einsatz stehenden Fahrzeug befindet und mit
 den Aufgaben der Schiffsführung vertraut gemacht wird. Ein Tag wird angerechnet,
 wenn die Ausbildungs- bzw. Fahrzeit an Bord eines Schiffes in Betrieb an diesem
 Tag mindestens fünf Stunden beträgt.
-4 Bei Führerausweisen für Schifffahrtsunternehmen, die der Aufsicht des Bundes un-
+4 Für die Führer von Fahrgastschiffen gelten die Bestimmungen der Schiffbauver-
 
-terstehen, gelten die Bestimmungen der Schiffbauverordnung vom 14. März
-199477.78
+ordnung vom 14. März 199489 und die dazugehörenden Ausführungsbestimmungen
+des Departementes.90
 Art. 84
 
 Ausfertigung
@@ -1972,40 +2109,20 @@ Ausfertigung
 1 Der Führerausweis ist nach dem Muster 1 oder 2 von Anhang 5 auszustellen. Das
 
 Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(Departement) legt Form und Inhalt des Führerausweises in Anhang 5 fest.79 80
+(Departement) legt Form und Inhalt des Führerausweises in Anhang 5 fest.91 92
 2 Soweit nicht der Bund zuständig ist, wird der Führerausweis durch den Kanton
 
-ausgestellt, in dem der Bewerber seinen Wohnsitz hat oder sich ständig aufhält. Besteht im Wohnsitz- oder Aufenthaltskanton keine Möglichkeit zum Erhalt von Ausweisen, so ist der Standortkanton des Schiffes zuständig. Fehlt ein solcher, so wird
-der Ausweis von dem durch den Bewerber gewählten Kanton ausgestellt.81
+ausgestellt, in dem der Bewerber seinen Wohnsitz hat oder sich ständig aufhält.
+Besteht im Wohnsitz- oder Aufenthaltskanton keine Möglichkeit zum Erhalt von
+Ausweisen, so ist der Standortkanton des Schiffes zuständig. Fehlt ein solcher, so
+wird der Ausweis von dem durch den Bewerber gewählten Kanton ausgestellt.93
 3 Verlegt der Inhaber eines Führerausweises, der durch eine kantonale Behörde aus-
 
-gestellt wurde, seinen Wohnsitz in einen anderen Kanton, so hat er den Ausweis innert 14 Tagen gegen einen solchen des neuen Wohnsitzkantons umzutauschen.
+gestellt wurde, seinen Wohnsitz in einen anderen Kanton, so hat er den Ausweis
+innert 14 Tagen gegen einen solchen des neuen Wohnsitzkantons umzutauschen.
 4 Auf Antrag stellt die zuständige Behörde für verlorene Führerausweise ein Dupli-
 
 kat aus, das als solches bezeichnet wird. Der Inhaber hat das Duplikat der ausstellenden Behörde unaufgefordert zurückzugeben, wenn er das Original wieder auffindet.
-
-77
-78
-79
-80
-81
-
-28
-
-SR 747.201.7
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Zweiter Satz eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 Art. 85
 
 Änderungen und Ergänzungen
@@ -2017,11 +2134,30 @@ Behörde vorgenommen werden.
 
 erfordern, sind der zuständigen Behörde unter Vorlage des Ausweises innert 14 Tagen zu melden.
 
-312
+89
+90
+91
+92
+93
 
-Prüfung
+SR 747.201.7
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Zweiter Satz eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
-Art. 8682
+31
+
+747.201.1
+
+Binnenschifffahrt
+
+312 Prüfung
+Art. 8694
 
 Allgemeines
 
@@ -2032,26 +2168,13 @@ von der zuständigen Behörde bestimmt werden, abgenommen.
 2 Auf begründetes Gesuch hin kann die Führerprüfung mit Einwilligung der nach
 
 Artikel 84 Absatz 2 zuständigen kantonalen Behörde in einem anderen Kanton abgelegt werden.
-3 Inhaber von kantonalen Führerausweisen der Kategorie B, die den Geltungsbereich
+3 Die Zulassung zur Prüfung sowie der Umfang der theoretischen und praktischen
 
-erweitern wollen, haben nur eine theoretische Prüfung abzulegen. Sie beschränkt
-sich auf die Kenntnisse der örtlichen nautischen Verhältnisse und der von dieser
-Verordnung allenfalls abweichenden Verkehrsvorschriften.83
-3bis Inhaber von kantonalen Führerausweisen der Kategorie B, die zum Führen von
-Schiffen bis 60 Personen berechtigt sind und die Schiffe mit mehr als 60 Personen
-fahren wollen, haben eine Fahrpraxis von mindestens 35 Tagen nachzuweisen und
-eine erneute praktische Prüfung abzulegen.84
-3ter Der Umfang der theoretischen Prüfung richtet sich für Inhaber von Schiffsführ-
-
-erausweisen der Kategorie B von eidgenössisch konzessionierten Schifffahrtsunternehmen nach den Vorschriften des Artikels 43 Absatz 2 der Schiffbauverordnung
-vom 14. März 199485 sowie den dazugehörenden Ausführungsbestimmungen.86
+Prüfung für Ausweise der Kategorie B einschliesslich der Unterkategorien richten
+sich nach den Artikeln 43 und 45 der Schiffbauverordnung vom 14. März 199495
+und den dazugehörenden Ausführungsbestimmungen des Departementes.96
+3bis und 3ter ...97
 4 Nur eine praktische Prüfung haben abzulegen:
-
-82
-83
-84
-85
-86
 
 a.
 
@@ -2062,37 +2185,48 @@ b.
 
 Inhaber von Führerausweisen der Kategorie D, die sich um den Führerausweis der Kategorie A bewerben;
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-SR 747.201.7
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-29
-
-747.201.1
 c.
-
-Binnenschifffahrt
 
 Inhaber von Führerausweisen der Kategorie E, die sich um den Führerausweis der Kategorie A oder D bewerben.
 
-Art. 8787
+Art. 8798
 
 Theoretische Prüfung
 
 1 An der theoretischen Prüfung wird festgestellt, ob der Bewerber die Vorschriften
 
-und Grundlagen der Schiffsführung kennt. Bei Bewerbern um den Ausweis der Kategorie B wird zudem die Kenntnis der örtlichen nautischen Verhältnisse geprüft.
+und Grundlagen der Schiffsführung kennt.99
 2 Die theoretische Prüfung ist erneut abzulegen, wenn der Bewerber nicht innert
 
 18 Monaten nach bestandener Theorieprüfung die praktische Prüfung ablegt. Diese
 Frist kann um weitere sechs Monate verlängert werden, sofern die Anmeldung vor
 Fristablauf erfolgt ist und die praktische Prüfung erst nachher abgelegt werden kann.
+
+94
+95
+96
+97
+98
+99
+
+32
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+SR 747.201.7
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1089). Aufgehoben durch
+Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
 Art. 88
 
 Praktische Prüfung
@@ -2105,10 +2239,10 @@ Verkehrsregeln sowie unter besonderen Umständen sicher führen kann.
 Bewerber den Ausweis erlangen will.
 3 Die praktische Prüfung der Kategorie D wird durchgeführt, wenn die Windstärke
 
-nach Beaufort mindestens 2 beträgt.88
+nach Beaufort mindestens 2 beträgt.100
 4 Die praktische Prüfung kann erst nach bestandener theoretischer Prüfung abgelegt
 
-werden.89
+werden.101
 Art. 89
 
 Wiederholung der Prüfung
@@ -2119,143 +2253,124 @@ Die Wiederholung erstreckt sich bei der theoretischen Prüfung auf den gesamten
 Stoff; bei der praktischen Prüfung kann sie auf den Teil beschränkt werden, den der
 Kandidat nicht bestanden hat.
 2 Die praktische Prüfung kann frühestens nach Ablauf eines Monates wiederholt
-werden. Dies gilt nicht für militärische Schiffsführerprüfungen.90
+werden. Dies gilt nicht für militärische Schiffsführerprüfungen.102
 
-87
-88
-89
-90
+313 Internationale und ausländische Dokumente
+Art. 90103
 
-30
+Ausfertigung
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+1 Auf Antrag wird Inhabern schweizerischer Führerausweise der Kategorien A, B, C
+
+und D ein internationales Zertifikat für die Führer von Vergnügungsschiffen nach
+den Mustern 1 oder 2 in Anhang 6 von der Behörde ausgefertigt, die den nationalen
+Ausweis abgegeben hat. Das Zertifikat gilt nicht als Ausweis auf schweizerischen
+Gewässern.
+2 Das in der Schweiz ausgestellte internationale Zertifikat ist solange gültig, wie der
+
+Inhaber einen gültigen schweizerischen Schiffsführerausweis vorlegen kann, höchstens aber zehn Jahre ab seiner Ausgabe.
+
+100
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+101 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+102 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+103 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+33
+
+747.201.1
+Art. 91104
+
+Binnenschifffahrt
+
+Anerkennung
+
+1 Wer sich vorübergehend in der Schweiz aufhält, darf ein schweizerisches Schiff
+
+der Kategorie führen, für die er eines der folgenden Dokumente vorweisen kann:
+a.
+
+einen nationalen Führerausweis;
+
+b.
+
+ein internationales Zertifikat, das auf der Grundlage der Resolution Nr. 40
+der Wirtschaftskommission der Vereinten Nationen für Europa ausgestellt
+wurde.
+
+2 Wer sich vorübergehend in der Schweiz aufhält, darf sein ausländisches Schiff
+
+führen, wenn aus einem der unter Absatz 1 genannten Dokumente ersichtlich ist,
+dass er in seinem Land dieses Schiff führen darf.
+3 Die in Absatz 1 und 2 umschriebenen Rechte stehen Angehörigen solcher Staaten
+
+zu, die gegenüber Inhabern von schweizerischen Führerausweisen oder Zertifikaten
+Gegenrecht halten und das in Artikel 82 vorgeschriebene Mindestalter erreicht
+haben. Das Bundesamt für Verkehr führt eine Liste dieser Staaten.
+4 Die internationalen Zertifikate müssen nach den Mustern 1 oder 2 im Anhang 6
+
+ausgefertigt sein.
+Art. 91a105
+
+Erwerb des schweizerischen Führerausweises
+
+1 Einen schweizerischen Führerausweis benötigen:
+
+a.
+
+Personen, die seit mehr als zwölf Monaten in der Schweiz Wohnsitz haben;
+
+b.
+
+Personen, die in der Schweiz immatrikulierte Schiffe der Ausweiskategorien
+B, C und E gewerbsmässig führen.
+
+2 Dem Inhaber eines gültigen internationalen oder ausländischen Ausweises wird
+
+durch den Wohnsitzkanton der schweizerische Schiffsführerausweis ohne theoretische oder praktische Prüfung erteilt. Der Ausweis muss in einem Staat erworben
+worden sein, der in Bezug auf Ausbildung und Prüfung den schweizerischen
+Bestimmungen entsprechende Anforderungen stellt und der gegenüber Inhabern
+schweizerischer Führerausweise Gegenrecht hält.
+3 Das Bundesamt für Verkehr führt eine Liste dieser Staaten. Es legt fest, welche
+
+Kategorie eines internationalen oder ausländischen Ausweises in eine entsprechende
+Kategorie eines schweizerischen Ausweises umgeschrieben wird und ob der Geltungsbereich einzuschränken ist.
+4 Beim Erwerb des schweizerischen Ausweises muss der Antragsteller die medizini-
+
+schen Voraussetzungen nach Artikel 82 erfüllen. Er muss ausserdem zum Zeitpunkt
+des Erwerbs des schweizerischen Ausweises das in Artikel 82 vorgeschriebene Mindestalter für die jeweilige Ausweiskategorie erreicht haben.
+
+104
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+105 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+34
 
 747.201.1
 
 Verordnung
 
-313
+5 Der schweizerische Ausweis wird nur solchen Personen ausgestellt, die zum Zeit-
 
-Internationale und ausländische Dokumente
-
-Art. 90
-
-Ausfertigung
-
-Auf Antrag wird Inhabern schweizerischer Führerausweise der Kategorien A, B, C
-und D ein Internationales Fähigkeitszeugnis zur Führung von Vergnügungsschiffen
-oder Sportbooten nach dem Muster 1 in Anhang 6 von der Behörde ausgefertigt, die
-den nationalen Ausweis abgegeben hat. Das Zeugnis gilt nicht als Ausweis auf
-schweizerischen Gewässern.91
-
-1
-
-2 Ist für die Führung eines Schiffes nach dieser Verordnung kein Führerausweis er-
-
-forderlich, stellt auf Antrag die Behörde des Kantons, in dem der Bewerber seinen
-Wohnsitz hat, das Internationale Fähigkeitszeugnis aus. Der Bewerber muss geistig
-und körperlich zur Führung eines Schiffes geeignet und, sofern er ein Schiff mit Maschinenantrieb führen will, mindestens 14 Jahre alt sein.
-3 Das Internationale Fähigkeitszeugnis ist ab seiner Ausgabe zehn Jahre gültig.92
-
-Art. 91
-
-Anerkennung
-
-1 Wer sich vorübergehend in der Schweiz aufhält, darf:
-
-a.
-
-ein schweizerisches Schiff der Kategorie führen, für die er einen nationalen
-Führerausweis oder die Bescheinigung in einem Internationalen Fähigkeitsausweis oder einer Internationalen Fähigkeitskarte, dass ein solcher ausgestellt ist, vorweisen kann;
-
-b.
-
-sein ausländisches Schiff führen, wenn aus einem der unter Buchstabe a genannten Dokumente ersichtlich ist, dass er in seinem Land dieses Schiff führen darf.
-
-2 Die in Absatz 1 umschriebenen Rechte stehen Angehörigen solcher Staaten zu, die
-
-gegenüber Inhabern von schweizerischen Führerausweisen oder Fähigkeitszeugnissen Gegenrecht halten. Das Bundesamt für Verkehr führt die Liste dieser Staaten.93
-3 Das Internationale Fähigkeitszeugnis muss nachdem Muster 2, die Internationale
-
-Fähigkeitskarte nach dem Muster 3 im Anhang 6 ausgefertigt sein.
-Art. 91a94
-1
-
-Erwerb des schweizerischen Führerausweises
-
-Einen schweizerischen Führerausweis benötigen:
-a.
-
-91
-92
-93
-94
-
-Personen, die seit mehr als zwölf Monaten in der Schweiz Wohnsitz haben;
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung des letzten Satzes gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan.
-1992 (AS 1992 219).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-
-31
-
-747.201.1
-b.
-
-Binnenschifffahrt
-
-Personen, die in der Schweiz immatrikulierte Schiffe der Ausweiskategorien
-B, C und E gewerbsmässig führen.
-
-2
-
-Dem Inhaber eines gültigen internationalen oder ausländischen Ausweises wird
-durch den Wohnsitzkanton der schweizerische Schiffsführerausweis ohne theoretische oder praktische Prüfung erteilt. Der Ausweis muss in einem Staat erworben
-worden sein, der in Bezug auf Ausbildung und Prüfung den schweizerischen Bestimmungen entsprechende Anforderungen stellt und der gegenüber Inhabern
-schweizerischer Führerausweise Gegenrecht hält.
-
-3
-
-Das Bundesamt für Verkehr führt eine Liste dieser Staaten. Es legt fest, welche
-Kategorie eines internationalen oder ausländischen Ausweises in eine entsprechende
-Kategorie eines schweizerischen Ausweises umgeschrieben wird und ob der Geltungsbereich einzuschränken ist.
-
-4
-
-Beim Erwerb des schweizerischen Ausweises muss der Antragsteller die medizinischen Voraussetzungen nach Artikel 82 erfüllen. Er muss ausserdem zum Zeitpunkt
-des Erwerbs des schweizerischen Ausweises das in Artikel 82 vorgeschriebene Mindestalter für die jeweilige Ausweiskategorie erreicht haben.
-
-5
-
-Der schweizerische Ausweis wird nur solchen Personen ausgestellt, die zum Zeitpunkt des Erwerbs des internationalen oder ausländischen Ausweises ihren Wohnsitz in dem Staat hatten, in dem die Prüfung abgelegt wurde. Im Ausland erworbene
+punkt des Erwerbs des internationalen oder ausländischen Ausweises ihren Wohnsitz in dem Staat hatten, in dem die Prüfung abgelegt wurde. Im Ausland erworbene
 Ausweise von Personen mit Wohnsitz in der Schweiz können ebenfalls anerkannt
 werden, wenn der Erwerb während eines Aufenthaltes von mindestens zwölf zusammenhängenden Monaten im Ausstellerstaat erfolgte.
+6 Die Behörden vermerken im internationalen oder im ausländischen Ausweis die
 
-6
-
-Die Behörden vermerken im internationalen oder im ausländischen Ausweis die
 Ungültigkeit für die Schweiz und geben ihn dem Berechtigten zurück. Der Inhalt der
 Ausweise wird registriert.
 
-32
-321
-
-Schiffe
-Schiffausweis
-
-Art. 9295
+32 Schiffe
+321 Schiffausweis
+Art. 92106
 
 Ausweis kennzeichnungspflichtiger Schiffe
 
@@ -2270,30 +2385,16 @@ a.
 
 die ordentliche Zulassung von Schiffen;
 
-b.96 die Zulassung von Schiffen, für die keine Zollveranlagung durchgeführt
+b.107 die Zulassung von Schiffen, für die keine Zollveranlagung durchgeführt
 wurde;
-95
-96
-
-32
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-747.201.1
-
-Verordnung
-
 c.
 
 die Zulassung von Schiffen von Unternehmungen des Bootbauergewerbes
-und des Handels mit Schiffen und Schiffsmotoren (Kollektiv-Schiffsausweis).97
+und des Handels mit Schiffen und Schiffsmotoren (Kollektiv-Schiffsausweis).108
 
 2 Bei den Ausweisen für die ordentliche Zulassung und bei solchen Schiffen, für die
 
-keine Zollveranlagung durchgeführt wurde, werden unterschieden:98
+keine Zollveranlagung durchgeführt wurde, werden unterschieden:109
 a.
 
 Schiffe mit Maschinenantrieb (Motorschiff, Dampfschiff usw.);
@@ -2315,7 +2416,23 @@ e.
 Schiffe besonderer Bauart (Luftkissenboot, Tragflügelboot, Unterseeboot
 usw.).
 
+106
+
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+107 Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+108 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+109 Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+35
+
+747.201.1
 Art. 94
+
+Binnenschifffahrt
 
 Auflagen und Beschränkungen
 
@@ -2327,14 +2444,14 @@ werden.
 
 Formular beantragen, dass ein Halterwechsel der Zustimmung der Leasinggesellschaft bedarf. Die Zulassungsstelle trägt diese Beschränkung im Schiffsausweis ein
 und bewahrt das Formular im Original oder auf andere Weise reproduzierbar auf,
-solange der Eintrag besteht.99
+solange der Eintrag besteht.110
 Art. 95
 
-Geltungsbereich100
+Geltungsbereich111
 
 1 Der Schiffsausweis gilt unter Vorbehalt von Artikel 94 Absatz 2 auf allen für die
 
-Schifffahrt zugelassenen Gewässern, einschliesslich der Grenzgewässer.101
+Schifffahrt zugelassenen Gewässern, einschliesslich der Grenzgewässer.112
 2 Der Schiffsausweis gilt jedoch nicht:
 
 a.
@@ -2342,82 +2459,77 @@ a.
 auf dem Bodensee, dem Untersee und dem Rhein bis Schaffhausen für Vergnügungsschiffe und Sportboote mit Motoren mit Gemischschmierung und
 einer Antriebsleistung von mehr als 7,4 kW;
 
-97
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-98
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-99
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-100 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-101 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-33
-
-747.201.1
 b.
-
-Binnenschifffahrt
 
 auf dem Rhein unterhalb der Strassenbrücke Rheinfelden bis zur Mittleren
 Rheinbrücke in Basel für Schiffe mit einer Wasserverdrängung von 100 m3
-und mehr oder einer Länge von 20 m und mehr.102
+und mehr oder einer Länge von 20 m und mehr.113
 
 3 Ausweise von Schiffen, für die keine Zollveranlagung durchgeführt wurde, bleiben
 
-nur so lange gültig wie die Zollbewilligung.103
+nur so lange gültig wie die Zollbewilligung.114
 Art. 96
 
 Voraussetzungen
 
 1 Der Schiffsausweis wird erteilt, wenn:
 
-a.104 das Schiff den Bauvorschriften entspricht;
+a.115 das Schiff den Bauvorschriften entspricht;
 b.
 
 der Haftpflichtversicherungsnachweis vorliegt;
 
-c.105 der
-
-schweizerische Ursprung des Schiffes, die Zollveranlagung oder die
-Zollbefreiung nachgewiesen ist;
-
+c.116 der schweizerische Ursprung des Schiffes, die Verzollung oder Abgabenbefreiung nachgewiesen ist;
 d.
+110
+111
+112
+113
+114
+115
+116
+
+36
 
 das Schiff geprüft worden ist.
 
-2 Schiffe, die nach ihrer Bau- oder Betriebsart überwiegend für Wohnzwecke be-
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Ursprünglich Bst. c.
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
-stimmt sind (z. B. Haus- oder Wohnboote), und amphibische Fahrzeuge sind nicht
+Verordnung
+
+747.201.1
+
+1bis Bei Sportbooten gilt die Konformitätserklärung nach Artikel 148j oder 148k
+zusammen mit der Bescheinigung über das Ergebnis der amtlichen Prüfung nach
+Artikel 100 Absatz 2 als Nachweis, dass die Bauvorschriften erfüllt sind.117
+2 Schiffe,
+
+die nach ihrer Bau- oder Betriebsart überwiegend für Wohnzwecke
+bestimmt sind (z. B. Haus- oder Wohnboote), und amphibische Fahrzeuge sind nicht
 zugelassen.
-3
 
-Für die Zulassung von Schiffen mit bisher nicht üblichen oder neuen Antriebsoder Bauarten trifft das Departement die notwendigen Anordnungen.106
+3 Für die Zulassung von Schiffen mit bisher nicht üblichen oder neuen Antriebs-
 
+oder Bauarten trifft das Departement die notwendigen Anordnungen.118
 4 Die Eidgenössische Zollverwaltung gibt den Zulassungsbehörden die Schiffsarten
 
 bekannt, für die der Nachweis der Zollveranlagung oder eine Bewilligung nicht
-erforderlich ist. Für die Erteilung eines Kollektiv-Schiffsausweises ist keine Bewilligung erforderlich.107
+erforderlich ist. Für die Erteilung eines Kollektiv-Schiffsausweises ist keine Bewilligung erforderlich.119
 5 Wird der Zulassungsstelle ein Schiffsausweis vorgelegt, der den Eintrag nach Arti-
 
 kel 94 Absatz 3 enthält, so verweigert sie:
-
-102
-103
-104
-105
-106
-107
-
-108
-
-34
-
 a.
 
 die Annullierung des Schiffsausweises;
@@ -2428,31 +2540,49 @@ die Ausstellung eines Schiffsausweises auf einen neuen Halter;
 
 c.
 
-die Löschung des Eintrags.108
+die Löschung des Eintrags.120
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Ursprünglich Bst. c.
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+6 Die Verweigerung nach Absatz 5 ist hinfällig, wenn die schriftliche Zustimmung
+
+der Leasinggesellschaft oder ein rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse vorliegt.121
+7 Als Übersiedlungsgut gilt ein Schiff, welches von einer natürlichen Person, die
+
+ihren Wohnsitz im Ausland aufgibt und in die Schweiz verlegt, in die Schweiz
+eingeführt wird. Als Nachweis gilt die zollamtlich gestempelte Kopie der «Erklärung/Abfertigungsantrag für Übersiedlungsgut» (Formular 18.44) der Zollbehörde.
+Daraus muss ersichtlich sein, dass es sich um die Einfuhr eines Schiffes im Rahmen
+der Verlegung des Wohnsitzes vom Ausland in das schweizerische Zollgebiet handelt. Das Schiff muss von der zuziehenden Person im Ausland während mindestens
+sechs Monaten persönlich benutzt worden sein. Die Einfuhr des Schiffes muss in
+zeitlichem Zusammenhang mit der Wohnsitzverlegung stehen. Der Nachweis der
+Einhaltung dieser Bestimmungen ist durch den Schiffseigner zu führen.122
+
+117
+118
+119
+
+120
+121
+122
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss Ziff. I
 der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998 1476).
 Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss
 Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007
 (SR 631.01).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+37
 
 747.201.1
+Art. 96a123
 
-Verordnung
-
-6 Die Verweigerung nach Absatz 5 ist hinfällig, wenn die schriftliche Zustimmung
-
-der Leasinggesellschaft oder ein rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse vorliegt.109
-Art. 96a110
+Binnenschifffahrt
 
 Kollektiv-Schiffsausweis
 
@@ -2465,9 +2595,10 @@ vornehmen;
 
 b.
 
-nachweisen können, dass eine im Betrieb tätige Person die nötigen fachlichen Kenntnisse und Erfahrungen zum Führen nichtgeprüfter Schiffe besitzt;
+nachweisen können, dass eine im Betrieb tätige Person die nötigen fachlichen Kenntnisse und Erfahrungen zum Führen nichtgeprüfter Schiffe
+besitzt;
 
-c.111 eine Haftpflichtversicherung für Schiffe mit Kollektiv-Schiffsausweis mit
+c.124 eine Haftpflichtversicherung für Schiffe mit Kollektiv-Schiffsausweis mit
 einer Mindestdeckungssumme von 2 Millionen Franken je Unfallereignis für
 Personen- und Sachschaden abgeschlossen haben.
 2 Berechtigt zum Führen von Schiffen mit Kollektiv-Schiffsausweisen sind:
@@ -2481,7 +2612,7 @@ b.
 Familienangehörige des Betriebsinhabers oder Betriebsleiters, wenn sie mit
 demselben im gleichen Haushalt leben;
 
-c.112 Experten der Zulassungsbehörde und der Typenprüfstelle.
+c.125 Experten der Zulassungsbehörde und der Typenprüfstelle.
 Sie müssen im Besitze des erforderlichen Führerausweises sein.
 3 Der Kollektiv-Schiffsausweis darf nur verwendet werden:
 
@@ -2491,42 +2622,45 @@ zu Fahrten für die Behebung von Pannen und zum Abschleppen;
 
 b.
 
-zum Überführen und Erproben von Schiffen im Zusammenhang mit der Typenprüfung, den amtlichen Prüfungen und dem Schiffshandel sowie mit Reparaturen, Umbauten und anderen Arbeiten an Schiffen;
+zum Überführen und Erproben von Schiffen im Zusammenhang mit der
+Typenprüfung, den amtlichen Prüfungen und dem Schiffshandel sowie mit
+Reparaturen, Umbauten und anderen Arbeiten an Schiffen;
 
-c.113 zu weiteren unentgeltlichen Fahrten, sofern für das Schiff die Zollveranlagung durchgeführt wurde.
+c.126 zu weiteren unentgeltlichen Fahrten, sofern für das Schiff die Zollveranlagung durchgeführt wurde.
 4 Der Inhaber des Kollektiv-Schiffsausweises ist wie ein Halter für den betriebssi-
 
 cheren Zustand und die vorschriftsgemässe Ausrüstung des Schiffes verantwortlich.
-
-109
-110
-111
-112
-113
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-35
-
-747.201.1
 Art. 97
-
-Binnenschifffahrt
 
 Ausfertigung
 
 1 Der Schiffsausweis ist nach Muster 1, 2, 3 oder 4 von Anhang 7 auszustellen. Das
 
-Departement legt Form und Inhalt des Schiffsausweises in Anhang 7 fest.114 115
+Departement legt Form und Inhalt des Schiffsausweises in Anhang 7 fest.127
+
+123
+124
+125
+126
+127
+
+38
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
 2 Soweit nicht der Bund zuständig ist, wird der Schiffsausweis durch den Kanton
 
 ausgestellt, in dem das Schiff seinen Standort hat. Der Standort ist in der Regel der
@@ -2534,17 +2668,18 @@ behördlich bewilligte Liegeplatz. Fehlt ein solcher, so gilt der Ort, wo das Sc
 vorwiegend verwendet wird. Trifft weder das eine noch das andere zu, so gilt der
 Ort, wo sich das Schiff üblicherweise vor und nach der Verwendung befindet.
 3 Wird der Standort eines Schiffes in einen anderen Kanton verlegt oder wechselt
+
 der Eigentümer oder Halter, ist ein neuer Ausweis auszustellen.
 4 Auf Antrag stellt die zuständige Behörde für verlorene Schiffsausweise ein Dupli-
 
 kat aus, das als solches bezeichnet wird. Der Inhaber hat das Duplikat der ausstellenden Behörde unaufgefordert zurückzugeben, wenn er das Original wieder auffindet.
 5 Der Kollektiv-Schiffsausweis wird vom Kanton, in dem das Unternehmen seinen
 
-Sitz hat, auf das Unternehmen oder seinen verantwortlichen Leiter ausgestellt.116
+Sitz hat, auf das Unternehmen oder seinen verantwortlichen Leiter ausgestellt.128
 6 Sind mehrere Personen Halter eines Schiffes, so haben sie gegenüber den Zulas-
 
 sungsbehörden eine verantwortliche Person zu bezeichnen, die im Schiffsausweis als
-Halter eingetragen wird.117
+Halter eingetragen wird.129
 Art. 98
 
 Änderungen und Ergänzungen
@@ -2556,44 +2691,38 @@ Behörde vorgenommen werden.
 
 erfordern, sind der zuständigen Behörde unter Vorlage des Ausweises innert 14 Tagen zu melden.
 
-114
-
-Zweiter Satz eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-115 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-116 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-117 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-36
-
-747.201.1
-
-Verordnung
-
-322
-
-Prüfung
-
-Art. 99118
+322 Prüfung
+Art. 99130
 
 Allgemeines
 
-1
+1 Für die Prüfung ist das Schiff in der Regel im Wasser und in unbeladenem Zustand
 
-Für die Prüfung ist das Schiff in der Regel im Wasser und in unbeladenem Zustand
-vorzuführen. Es muss sauber und in allen wesentlichen Teilen zugänglich sein.119
-
+vorzuführen. Es muss sauber und in allen wesentlichen Teilen zugänglich sein.131
 2 Die mit der Vorführung des Schiffes beauftragten Personen haben bei der Prüfung
 
 unentgeltlich die notwendige Hilfe zu leisten und das nötige Material unentgeltlich
 zur Verfügung zu stellen.
-3 Die zuständige Behörde kann verlangen, dass geschlossene Räume zugänglich ge-
+3 Die zuständige Behörde kann verlangen, dass geschlossene Räume zugänglich
 
-macht werden, wenn es die Sicherheit oder der Umweltschutz erfordert.
-Art. 100120
+gemacht werden, wenn es die Sicherheit oder der Umweltschutz erfordert.
+128
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+129 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+130 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+131 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+39
+
+747.201.1
+Art. 100132
+
+Binnenschifffahrt
 
 Amtliche Abnahmeprüfung
 
@@ -2604,60 +2733,62 @@ zu prüfen. Bei der Prüfung wird festgestellt, ob das Schiff den Bauvorschrifte
 
 Anhang 32 geprüft, ob die Bestimmungen der Artikel 18a, 19, 24, 25, 107 Absätze 1
 und 2, 108 und 109 eingehalten sind.
-3 Von der einzelnen amtlichen Prüfung befreit sind:
+3 Von der einzelnen amtlichen Prüfung sind alle in der Schweiz typengeprüften
 
-a.
-
-in der Schweiz typengeprüfte Schiffe:
-1. ohne Motor,
-2. mit Motoren bis 15 kW Antriebsleistung, die neu sind oder deren Prüfung weniger als drei Jahre zurück liegt,
-3. mit Motoren über 15 kW Antriebsleistung, bei welchen Marke und Typ
-des Motors auf dem Typenschein eingetragen sind;
-
-b.
-
-Sportboote, die nach dem Programm in Anhang 32 typengeprüft sind.
-
+Schiffe befreit.133
 4 Für jedes Schiff nach Absatz 3 ist das Abnahmeprotokoll nach Anhang 33 zu
 
 erstellen. Dieses sowie die Protokolle nach Anhang 32 sind von der Behörde während 25 Jahren seit der erstmaligen Ausstellung eines Schiffsausweises im Original
 oder auf andere Weise reproduzierbar aufzubewahren.
-5 Bei den in der Schweiz typengeprüften Schiffen, die von der amtlichen Prüfung
+5 Bei motorisierten und in der Schweiz typengeprüften Schiffen mit einer Gesamt-
 
-nicht befreit sind, beschränkt sich die Prüfung auf die Messung des Betriebsgeräusches nach Artikel 109.
-
-118
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-119 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-120 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-37
-
-747.201.1
-Art. 100a121
-
-Binnenschifffahrt
+leistung aller Antriebsmotoren von mehr als 40 kW, die nicht über ein Geräuschmessprotokoll verfügen, beschränkt sich die Prüfung auf die Geräuschemissionen
+nach Anhang 10.134
+Art. 100a135
 
 Ausfertigung des Abnahmeprotokolls
 
 1 Die Behörde kann die Ausfertigung des Abnahmeprotokolls für die erstmalige
 
-Erteilung eines Schiffsausweises von Sportbooten nach Anhang 33 auf Gesuch hin
-an Personen oder Unternehmungen delegieren, sofern diese Inhaberin eines Kollektiv-Schiffsausweises sind und eine einwandfreie Kontrolle und Überprüfung des
-Sportbootes gewährleisten können.
+Erteilung eines Schiffsausweises von Sportbooten oder Vergnügungsschiffen nach
+Anhang 33 auf Gesuch hin an Personen oder Unternehmungen delegieren, sofern
+diese Inhaberin eines Kollektiv-Schiffsausweises sind und eine einwandfreie Kontrolle und Überprüfung des Sportbootes oder Vergnügungsschiffes gewährleisten
+können.136
 2 Die ermächtigte Person oder Unternehmung hat auf dem Abnahmeprotokoll zu
 
-bestätigen, dass sie die Punkte gemäss Prüfprogramm für Sportboote kontrolliert hat
-und die erforderlichen Dokumente und Protokolle vorhanden sind. Die Behörde
-führt Stichproben durch. Sie kann die Ermächtigung entziehen, wenn schwere oder
-wiederholte Mängel festgestellt werden.
+bestätigen, dass sie die Punkte gemäss Prüfprogramm für Sportboote oder Vergnügungsschiffe kontrolliert hat und die erforderlichen Dokumente und Protokolle
+vorhanden sind. Die Behörde führt Stichproben durch. Sie kann die Ermächtigung
+entziehen, wenn schwere oder wiederholte Mängel festgestellt werden.137
 3 Elektrische Anlagen und Installationen auf Schiffen, ausgenommen auf Sportboo-
 
 ten, unterliegen der Kontrolle des Eidgenössischen Starkstrominspektorates.
+
+132
+133
+134
+135
+136
+137
+
+40
+
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
 4 Flüssiggasanlagen auf Schiffen, ausgenommen auf Sportbooten, sind durch Sach-
 
 verständige im Sinne der in Anhang 17 aufgeführten Richtlinie zu prüfen.
@@ -2668,59 +2799,34 @@ Art. 101
 
 Periodische Prüfung
 
-1
+1 Bei zugelassenen Schiffen sind in regelmässigen Zeitabständen Nachprüfungen
 
-Bei zugelassenen Schiffen sind in regelmässigen Zeitabständen Nachprüfungen
-vorzunehmen. Die Fristen für die Nachprüfung betragen bei:
+vorzunehmen. Die Fristen für die Nachprüfungen betragen:
 a.
 
-Rafts, Mietschiffen sowie Güterschiffen, deren Rumpf und Versteifungen
-nicht vollständig aus Stahl bestehen, zwei Jahre;
+bei Schiffen ohne Maschinenantrieb sechs Jahre;
 
 b.
 
-Schiffen ohne Maschinenantrieb sechs Jahre;
+bei Mietschiffen zwei Jahre;
 
 c.
 
-anderen Schiffen drei Jahre.122
+bei Rafts, Güterschiffen sowie bei anderen Schiffen drei Jahre.138
 
 2 Die zuständige Behörde kann in besonderen Fällen sowie für bestimmte Anlagen
 
-andere Fristen festlegen.123
+andere Fristen festlegen.139
 3 Die Fristen für die Nachprüfung von Flüssiggasanlagen auf zugelassenen Schiffen,
 
 ausgenommen auf Fahrgastschiffen, richten sich nach den Bestimmungen der in
 Anhang 17 aufgeführten Richtlinie. Bei Fahrgastschiffen gelten die Ausführungsbestimmungen des Departementes zu Artikel 50 der Schiffbauverordnung vom
-14. März 1994124.125
-
-121
-122
-123
-124
-125
-
-38
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-SR 747.201.7
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-747.201.1
-
-Verordnung
-
+14. März 1994140.141
 4 Die Fristen für die Nachprüfung von elektrischen Anlagen auf zugelassenen Schif-
 
 fen richten sich nach den eidgenössischen Vorschriften über die Stark- und
-Schwachstromanlagen.126
-Art. 102127
+Schwachstromanlagen.142
+Art. 102143
 
 Sonderprüfung
 
@@ -2734,53 +2840,57 @@ Prüfung von Amtes wegen
 
 Ergeben sich Zweifel, ob ein Schiff den Vorschriften entspricht, kann die zuständige
 Behörde von Amtes wegen eine Prüfung anordnen.
+
+138
+139
+140
+141
+142
+143
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+SR 747.201.7
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+41
+
+747.201.1
 Art. 104
+
+Binnenschifffahrt
 
 Massnahmen bei Feststellung von Mängeln
 
 Werden bei einem Schiff Mängel festgestellt, so kann die zuständige Behörde die
-Weiterverwendung des Schiffes beschränken oder verbieten, den Schiffsausweis zurückbehalten oder das Schiff aus dem Verkehr ziehen, bis die Beseitigung der Mängel nachgewiesen ist.
+Weiterverwendung des Schiffes beschränken oder verbieten, den Schiffsausweis
+zurückbehalten oder das Schiff aus dem Verkehr ziehen, bis die Beseitigung der
+Mängel nachgewiesen ist.
 
-323
-
-Ausländische Schiffe
-
+323 Ausländische Schiffe
 Art. 105
 
 Kennzeichen- und Bewilligungspflicht
 
-1 Für
+1 Für Schiffe mit ausländischem Standort gilt die Kennzeichenpflicht nach Arti-
 
-Schiffe mit ausländischem Standort gilt die Kennzeichenpflicht nach Artikel 16 uneingeschränkt.
+kel 16 uneingeschränkt.
+2 Zum Einsetzen oder Stationieren von Schiffen mit ausländischem Standort auf
 
-2 Zum
-
-Einsetzen oder Stationieren von Schiffen mit ausländischem Standort auf
 öffentlichen Gewässern ist eine Bewilligung erforderlich. Sie wird durch den Kanton
 erteilt, auf dessen Gebiet das ausländische Schiff nach dem Grenzübertritt erstmals
-eingesetzt oder stationiert wird.128
-
+eingesetzt oder stationiert wird.144
 3 Die Bewilligung gilt vom Ausstellungsdatum bis zum Ende des folgenden Monats
 
-auf allen für die Schifffahrt zugelassenen Gewässern.129 vorbehalten bleiben allgemeine Beschränkungen nach kantonalem oder internationalem Recht auf bestimmten
+auf allen für die Schifffahrt zugelassenen Gewässern.145 vorbehalten bleiben allgemeine Beschränkungen nach kantonalem oder internationalem Recht auf bestimmten
 Gewässern. Die Bewilligung darf innerhalb eines Kalenderjahres nicht erneuert werden.
-126
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-127 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-128 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-129 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-39
-
-747.201.1
-
-Binnenschifffahrt
-
 4 Die zuständige Behörde kann für Schiffe, die an nautischen Veranstaltungen teil-
 
 nehmen, Ausnahmen von den Absätzen 1 und 2 gestatten.
@@ -2792,26 +2902,42 @@ Voraussetzungen und Ausfertigung
 
 a.
 
-das Schiff so gebaut und ausgerüstet ist, dass die Verkehrsvorschriften befolgt werden können;
+das Schiff so gebaut und ausgerüstet ist, dass die Verkehrsvorschriften
+befolgt werden können;
 
-b.130 keine wesentlichen Gewässerverunreinigungen und Emissionen zu erwarten
+b.146 keine wesentlichen Gewässerverunreinigungen und Emissionen zu erwarten
 sind;
-c.131 der Eigentümer oder Halter einen nationalen Führerschein, ein internationales Zeugnis oder eine internationale Karte zur Führung von Vergnügungsschiffen oder Sportbooten vorweisen kann;
-d.132 der vorgeschriebene Haftpflichtversicherungsnachweis oder eine Haftpflichtversicherungspolice mit Prämienquittung für das laufende Jahr vorliegt, welche die in der Schweiz vorgeschriebene Mindestdeckung garantiert
-oder besagt, dass der Eigentümer oder Halter der Behörde die Prämie für eine Kollektivversicherung entrichtet hat;
-e.133 der Eigentümer oder Halter nachweist, dass er seinen Wohnsitz im Ausland hat.
-2 Die Bewilligung ist nach dem Muster im Anhang 8 auszustellen. Das Departement
+c.147 der Eigentümer oder Halter einen nationalen Führerschein, ein internationales Zertifikat für die Führung von Vergnügungsschiffen oder Sportbooten im
+Sinne der Bestimmungen des Artikels 91 Absatz 1 Buchstabe b vorweisen
+kann;
 
-legt Form und Inhalt der Bewilligung in Anhang 8 fest.134
+144
 
-4
-41
-411
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+145 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+146 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+147 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
-Baubestimmungen
-Gemeinsame Bestimmungen
-Allgemeines
+42
 
+747.201.1
+
+Verordnung
+
+d.148der vorgeschriebene Haftpflichtversicherungsnachweis oder eine Haftpflichtversicherungspolice mit Prämienquittung für das laufende Jahr vorliegt, welche die in der Schweiz vorgeschriebene Mindestdeckung garantiert oder
+besagt, dass der Eigentümer oder Halter der Behörde die Prämie für eine
+Kollektivversicherung entrichtet hat;
+e.149 der Eigentümer oder Halter nachweist, dass er seinen Wohnsitz im Ausland
+hat.
+2 Die Bewilligung ist nach dem Muster 1 in Anhang 7 auszustellen.150
+
+4 Baubestimmungen
+41 Gemeinsame Bestimmungen
+411 Allgemeines
 Art. 107
 
 Grundsatz
@@ -2819,15 +2945,6 @@ Grundsatz
 1 Schiffe müssen nach den Regeln der Technik so gebaut, ausgerüstet und unterhal-
 
 ten sein, dass:
-
-130
-131
-132
-133
-134
-
-40
-
 a.
 
 die Verkehrsvorschriften eingehalten werden können;
@@ -2835,21 +2952,6 @@ die Verkehrsvorschriften eingehalten werden können;
 b.
 
 die Sicherheit der Personen an Bord gewährleistet ist;
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Zweiter Satz eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
-(AS 1998 1476).
-
-747.201.1
-
-Verordnung
 
 c.
 
@@ -2860,14 +2962,42 @@ die Beschaffenheit des Wassers nicht nachteilig verändert werden kann.
 Stoffe, deren Eignung nicht bekannt ist, sind nachzuweisen.
 3 Die zuständige Behörde kann für Schiffe besonderer Bauart (Luftkissenboot, Trag-
 
-flügelboot, Unterseeboot usw.) die Klassifikation durch eine anerkannte Klassifikationsgesellschaft verlangen.135
-Art. 107a136
+flügelboot, Unterseeboot usw.) die Klassifikation durch eine anerkannte Klassifikationsgesellschaft verlangen.151
+Art. 107a152
 
 Nicht anwendbare Bestimmungen
 
 1 Die Artikel 110–120, 121 Absätze 1 und 2, 122–125, 126 Absätze 1–3 und 5–7,
 
-127, 128 und 129 gelten nicht für Sportboote im Sinne von Artikel 2 Buchstabe lbis.
+127, 128 und 129 gelten nicht für Sportboote im Sinne von Artikel 2 Buchstabe a
+Ziffer 15.153
+
+148
+149
+150
+151
+152
+153
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+43
+
+747.201.1
+
+Binnenschifffahrt
+
 2 Artikel 125 (elektrische Anlagen) gilt nicht für Vergnügungsschiffe mit Spannun-
 
 gen bis zu 24 V.
@@ -2875,15 +3005,15 @@ gen bis zu 24 V.
 
 Sportboote mit Maschinenantrieb bis zu einer Antriebsleistung von 30 kW sowie für
 Schiffe, die nur das weisse Licht nach Artikel 25 Absatz 1 führen.
-4 Artikel 134 (Rettungsgeräte) Absatz 4 gilt nicht für Ruderboote, auch dann nicht,
+4 ...154
+5 Artikel 134
 
-wenn sie als Sportboote im Sinne von Artikel 2 Buchstabe lbis gelten.
-5 Artikel 134 Absatz 5 gilt nicht für Vergnügungsschiffe oder Sportboote mit Ma-
+Absatz 5 gilt nicht für Vergnügungsschiffe oder Sportboote mit
+Maschinenantrieb bis zu einer Antriebsleistung von 30 kW.
 
-schinenantrieb bis zu einer Antriebsleistung von 30 kW.
 6 Artikel 134 Absatz 5 gilt nicht für Segelschiffe bis zu 15 m2 Segelfläche und für
-
 Ruderboote, auch dann nicht, wenn sie als Sportboote im Sinne von Artikel 2 Buchstabe lbis gelten.
+
 Art. 108
 
 Gewässerschutz
@@ -2898,33 +3028,17 @@ wassergefährdenden Stoffen dienen.
 
 anzubringen, wenn nicht durch andere Massnahmen sichergestellt ist, dass keine
 wassergefährdenden Stoffe auslaufen und ins Wasser gelangen können.
-4 ...137
+4 ...155
 
-135
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-136 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-137 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-
-41
-
-747.201.1
-Art. 109138
-
-Binnenschifffahrt
+Art. 109156
 
 Betriebsgeräusch
 
-1
+1 Das Betriebsgeräusch eines Schiffes darf 72 dB(A) nicht übersteigen. Die Messung
 
-Das Betriebsgeräusch eines Schiffes darf 72 dB(A) nicht übersteigen. Die Messung
 erfolgt nach Anhang 10.
+2 Gegen übermässige Betriebsgeräusche an Bord sind geeignete Massnahmen zu
 
-2
-
-Gegen übermässige Betriebsgeräusche an Bord sind geeignete Massnahmen zu
 treffen.
 Art. 110
 
@@ -2933,10 +3047,25 @@ Ladung
 1 Die zulässige Ladung wird je nach Schiffsart aufgrund der Stabilität, des Freibor-
 
 des, der Schwimmfähigkeit im Leckfall und der Platzverhältnisse bestimmt. Hat der
-Hersteller die zulässige Ladung bestimmt, darf diese nicht höher angesetzt werden.139
+Hersteller die zulässige Ladung bestimmt, darf diese nicht höher angesetzt werden.157
 2 Das rechnerische Gewicht einer Person einschliesslich Gepäck beträgt 75 kg.
+154
 
-Art. 111140
+Aufgehoben durch Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 2275).
+155 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
+156 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+157 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+44
+
+747.201.1
+
+Verordnung
+
+Art. 111158
 
 Baukennzeichen
 
@@ -2946,7 +3075,7 @@ a.
 
 auf der Schale:
 
-b.141 auf dem Motor:
+b.159 auf dem Motor:
 
 Marke und Typ oder Hersteller
 sowie die individuelle Schale-Nummer;
@@ -2954,9 +3083,9 @@ Marke und Typ oder Hersteller, Antriebsleistung in kW
 und Motorennummer.
 
 2 Die Schale-Nummer und die Motor-Nummer müssen unaustilgbar sein.
-3
+3 Fehlt die Angabe auf dem Motor, so muss der Hersteller oder sein Bevollmächtig-
 
-Fehlt die Angabe auf dem Motor, so muss der Hersteller oder sein Bevollmächtigter diese Antriebsleistung nachweisen.142
+ter diese Antriebsleistung nachweisen.160
 Art. 112
 
 Wohn- und Aufenthaltsräume
@@ -2964,33 +3093,7 @@ Wohn- und Aufenthaltsräume
 Wohn- und Aufenthaltsräume müssen so gestaltet und bemessen sein, dass Sicherheit und Gesundheit der sie benützenden Personen gewährleistet ist. Sie müssen ausreichend belüftet sein, direkten Zugang vom Deck haben und Fenster, Bullaugen
 oder Oberlichter aufweisen.
 
-138
-139
-140
-141
-142
-
-42
-
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-
-747.201.1
-
-Verordnung
-
-412
-
-Freibord und Stabilität
-
+412 Freibord und Stabilität
 Art. 113
 
 Freibord
@@ -3008,10 +3111,22 @@ Stabilität
 sprechend ausreichende Stabilität aufweisen.
 2 In besonderen Fällen können Nachweise über die Stabilität verlangt werden.
 
-413
+158
 
-Schiffskörper
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+159 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+160 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
 
+45
+
+747.201.1
+
+Binnenschifffahrt
+
+413 Schiffskörper
 Art. 115
 
 Grundsatz
@@ -3024,9 +3139,9 @@ Art. 116
 Bullaugen und Anschlüsse an die Schale
 
 1 Die Rahmen von Bullaugen müssen dicht auf die Schale befestigt sein.
-2 Unter der Tiefladewasserlinie angeschlossene Leitungen müssen mit gut zugängli-
+2 Unter der Tiefladewasserlinie angeschlossene Leitungen müssen mit gut zugäng-
 
-chen und möglichst direkt an der Schale angebrachten Abschlusshahnen versehen
+lichen und möglichst direkt an der Schale angebrachten Abschlusshahnen versehen
 sein. Davon sind ausgenommen:
 a.
 
@@ -3035,36 +3150,23 @@ Plichten;
 
 b.
 
-Kühlwasserleitungen über Z-Antrieb.143
+Kühlwasserleitungen über Z-Antrieb.161
 
 Art. 117
 
 Schotte
 
 Ist die Schwimmfähigkeit im Leckfall vorgeschrieben und soll sie durch Schotten
-gewährleistet werden, so müssen diese vollkommen wasserdicht sein.144 Mannlöcher
+gewährleistet werden, so müssen diese vollkommen wasserdicht sein.162 Mannlöcher
 und Durchführungen von Steuerleitungen, Wellenleitungen, elektrischen Kabeln
 usw. sind dicht abzuschliessen.
-
-143
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-144 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-43
-
-747.201.1
 Art. 118
-
-Binnenschifffahrt
 
 Notausgänge
 
 Soweit es die Sicherheit der Personen an Bord erfordert, sind Notausgänge anzubringen durch die ein unbehinderter Ausstieg gewährleistet ist. Sie müssen eine
 Mindestgrösse von 50 x 40 cm haben.
-Art. 119145
+Art. 119163
 
 Fussböden und Verkleidungen
 
@@ -3080,23 +3182,34 @@ Lenzanlagen und Lenzgeräte
 1 Die Schiffe müssen mit ausreichenden Lenzanlagen oder Lenzgeräten ausgerüstet
 
 sein. Pumpen müssen selbstansaugend sein.
-2 Auf
+161
 
-Schiffen mit wasserdichten Schotten müssen die einzelnen Räume gelenzt
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+162 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+163 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+46
+
+747.201.1
+
+Verordnung
+
+2 Auf Schiffen mit wasserdichten Schotten müssen die einzelnen Räume gelenzt
+
 werden können. Ausgenommen sind Räume von untergeordneter Bedeutung sowie
-Luftkästen und dergleichen.146
+Luftkästen und dergleichen.164
 
-414
-
-Maschinenanlagen
-
-Art. 121147
+414 Maschinenanlagen
+Art. 121165
 
 Allgemeines
 
-1 Die Leistung von Antriebsmotoren muss so bemessen sein, dass die Manövrierfä-
+1 Die Leistung von Antriebsmotoren muss so bemessen sein, dass die Manövrier-
 
-higkeit der Schiffe und Verbände unter normalen Verhältnissen gewährleistet ist.
+fähigkeit der Schiffe und Verbände unter normalen Verhältnissen gewährleistet ist.
 Zusätzlich gelten folgende Bestimmungen:
 a.
 
@@ -3112,25 +3225,10 @@ c.
 auf Vergnügungsschiffen mit Fernsteuerung müssen die Motoren vom Steuerstand aus bedienbar sein; für Motoren bis 6 kW genügt eine Abstellvorrichtung im Steuerstand.
 
 2 Innenbordmotoren, welche nicht in einem Maschinenraum aufgestellt sind, müssen
+
 zweckmässig abgedeckt und gut belüftet sein. Für Motoren mit leichtflüchtigem
 Brennstoff, die sich unter Deck oder in geschlossenen Motorenkasten befinden, ist
 eine explosionsgeschützte Ventilationsanlage vorzusehen.
-
-145
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-146 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-147 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-44
-
-747.201.1
-
-Verordnung
-
 3 Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der
 
 Brennstoff nicht mehr als 2 Volumen-Prozent Öl enthält (Mischverhältnis 1:50) und
@@ -3138,85 +3236,79 @@ wenn keine Kondensate aus dem Kurbelwellengehäuse ins Wasser gelangen können.
 4 Verbrennungsmotoren, die für den Schiffsantrieb verwendet werden, sowie ihre
 
 Auspuffanlagen müssen so gebaut und unterhalten sein, dass sie die Vorschriften der
-Verordnung vom 13. Dezember 1993148 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern erfüllen.149
-5
+Verordnung vom 13. Dezember 1993166 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern erfüllen.167
+5 Schiffe nach Artikel 16 Absatz 2 Buchstaben b, c und d sowie Schlauch- und ähn-
 
-Schiffe nach Artikel 16 Absatz 2 Buchstaben b, c und d sowie Schlauch- und ähnliche Vergnügungs- und Badegeräte dürfen nicht mit einem Motor ausgerüstet
-sein.150
+liche Vergnügungs- und Badegeräte dürfen nicht mit einem Motor ausgerüstet
+sein.168
 
+164
+165
+166
+167
+168
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+SR 747.201.3
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+47
+
+747.201.1
 Art. 122
+
+Binnenschifffahrt
 
 Abgasleitungen
 
 Die Abgasleitungen müssen gasdicht ausgeführt und so verlegt, wenn nötig auch so
 isoliert oder gekühlt sein, dass Brandgefahr und Gesundheitsschädigungen ausgeschlossen sind.
-Art. 123151
+Art. 123169
 
 Brennstoffanlagen
 
 1 Brennstoffanlagen müssen aus geeignetem Material hergestellt sein.
-2
+2 Brennstofftanks müssen freistehend, sicher befestigt und, wenn nötig, mit Schwall-
 
-Brennstofftanks müssen freistehend, sicher befestigt und, wenn nötig, mit Schwallwänden versehen sein. Die Anschlüsse an Brennstofftanks müssen zugänglich
-sein.152
+wänden versehen sein. Die Anschlüsse an Brennstofftanks müssen zugänglich
+sein.170
+3 Eingebaute
 
-3
-
-Eingebaute Tanks müssen Entlüftungsleitungen haben.153 Die Durchführungen
+Tanks müssen Entlüftungsleitungen haben.171 Die Durchführungen
 durch den Schiffskörper müssen wasserdicht sein.
 
-3bis ...154
-3ter Am Motor bzw. beim Benzineinfüllstutzen muss ein dauerhaft lesbares Schild
-mit der sinngemässen Aufschrift «NUR UNVERBLEITES BENZIN» angebracht
-werden.155
-
-148
-149
-150
-151
-152
-153
-154
-
-155
-
-SR 747.201.3
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. 16.2 der V vom 13. Dez. 1993 über die Abgasemissionen von
-Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3). Aufgehoben durch Ziff. I
-der V vom 9. März 2001 (AS 2001 1089).
-Eingefügt durch Ziff. 16.2 der V vom 13. Dez. 1993 über die Abgasemissionen von
-Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3).
-
-45
-
-747.201.1
-
-Binnenschifffahrt
-
-3quater
-
-Die Füll- und Entlüftungsleitungen von Tankanlagen müssen so ausgeführt
+3bis ...172
+3ter ...173
+3quater Die Füll- und Entlüftungsleitungen von Tankanlagen müssen so ausgeführt
 und im Schiff verlegt sein, dass es bei bestimmungsgemässer Verwendung des
-Schiffes nicht zum Austritt von Brennstoff kommen kann.156
-
+Schiffes nicht zum Austritt von Brennstoff kommen kann.174
 4 Zu den Motoren führende Leitungen müssen an gut zugänglicher Stelle mit einem
 
 Absperrventil oder Hahnen versehen sein.
-5
+5 Räume
 
-Räume und Kästen, in denen sich Brennstofftanks befinden, sind wirksam zu belüften.157
+und Kästen, in denen sich Brennstofftanks befinden, sind wirksam zu
+belüften.175
 
 6 Bei Anlagen für leichtflüchtige Brennstoffe gilt zusätzlich:
+
+169
+170
+171
+172
+
+173
+
+174
+175
+
+48
 
 a.
 
@@ -3232,6 +3324,27 @@ c.
 die Entlüftungsleitungen an Deck oder ausserbord sind so hoch wie möglich
 zu führen und mit einem Flammenschutz zu versehen;
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. 16.2 der V vom 13. Dez. 1993 über die Abgasemissionen von
+Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3). Aufgehoben durch Ziff. I
+der V vom 9. März 2001 (AS 2001 1089).
+Eingefügt durch Ziff. 16.2 der V vom 13. Dez. 1993 über die Abgasemissionen von
+Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3). Aufgehoben durch Ziff. I
+der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+747.201.1
+
+Verordnung
+
 d.
 
 die Leitungen müssen oben an die Behälter angeschlossen werden;
@@ -3243,50 +3356,30 @@ Zulässig sind die Betätigung von Hand oder über einen Schalter sowie die
 automatische Betätigung oder die elektromagnetische Betätigung über die
 Zündung.
 
-7
+7 Die Verwendung von Zapfhähnen, die mit einem Gasrückführsystem ausgerüstet
 
-Die Verwendung von Zapfhähnen, die mit einem Gasrückführsystem ausgerüstet
-sind, muss möglich sein.158
-
+sind, muss möglich sein.176
 Art. 124
 
 Druckluftanlagen
 
 Für Druckluftanlagen finden die eidgenössischen Vorschriften betreffend Aufstellung und Betrieb von Druckluftbehältern sinngemäss Anwendung.
 
-415
-
-Elektrische Anlagen
-
+415 Elektrische Anlagen
 Art. 125
 
 Anwendbare Vorschriften
 
 Erstellung, Betrieb und Unterhalt der elektrischen Anlagen richten sich nach den
 eidgenössischen Vorschriften über die Schwach- und Starkstromanlagen.
-
-156
-
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-157 Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-158 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-
-46
-
-747.201.1
-
-Verordnung
-
 Art. 126
 
 Besondere Bestimmungen
 
 1 Für elektrische Anlagen von Schiffen darf nur für den Schiffsbetrieb geeignetes
 
-Material verwendet werden; es muss klima-, wärme- und feuchtigkeitsbeständig sowie schwer entzündbar sein.
+Material verwendet werden; es muss klima-, wärme- und feuchtigkeitsbeständig
+sowie schwer entzündbar sein.
 2 Die zulässige Spannung beträgt für:
 
 a.
@@ -3308,18 +3401,28 @@ und vom Steuerstand aus bedient werden können.
 5 Elektrische Leiter und Ausrüstungsteile müssen, ausgenommen auf Vergnügungs-
 
 schiffen, so verlegt sein, dass die magnetische Beeinflussung des Kompasses weniger als 0,5° beträgt.
+
+176
+
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+49
+
+747.201.1
+
+Binnenschifffahrt
+
 6 Akkumulatoren müssen seefest und gegen Beschädigungen geschützt so aufgestellt
 
 sein, dass keine Elektrolytflüssigkeit in die Schale fliessen kann. Akkumulatorenräume und -kasten müssen wirksam durchlüftet werden können.
-7 Landanschlusskabel müssen biegsam, lang genug und gut isoliert sein. Durch ge-
+7 Landanschlusskabel
 
-eignete Massnahmen ist sicherzustellen, dass ihre Anschlüsse nicht auf Zug beansprucht werden. Der Schiffskörper ist bei einer Anschlussspannung von über 50 V
+müssen biegsam, lang genug und gut isoliert sein. Durch
+geeignete Massnahmen ist sicherzustellen, dass ihre Anschlüsse nicht auf Zug beansprucht werden. Der Schiffskörper ist bei einer Anschlussspannung von über 50 V
 wirksam zu erden. Auf der Hauptschalttafel muss angezeigt sein, ob der Landanschluss unter Spannung steht.
 
-416
-
-Ruder- und Steueranlagen
-
+416 Ruder- und Steueranlagen
 Art. 127
 
 Steuereinrichtungen
@@ -3337,34 +3440,33 @@ Steuerstände
 1 Steuerstände müssen so angeordnet sein, dass sie ein sicheres Führen des Schiffes
 
 gewährleisten und dass das Fahrwasser und die zum An- und Ablegen nötigen Einrichtungen ausreichend überblickt werden können.
-
-47
-
-747.201.1
-
-Binnenschifffahrt
-
 2 Der Eigengeräuschpegel der Schiffe, ausgenommen der Vergnügungsschiffe, darf
 
 am Steuerstand in Kopfhöhe des Rudergängers bei normalen Betriebsbedingungen
 70 dB (A) nicht übersteigen.
 
-417
-
-Flüssiggasanlagen
-
-Art. 129159
+417 Flüssiggasanlagen
+Art. 129177
 
 Andwendbare Vorschriften
 
 Erstellung, Betrieb und Unterhalt von Flüssiggasanlagen auf Schiffen müssen dem
 Anhang 17 entsprechen.
-Art. 130160
+Art. 130178
 
-418
+177
 
-Ausrüstung
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+178 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
 
+50
+
+747.201.1
+
+Verordnung
+
+418 Ausrüstung
 Art. 131
 
 Grundsatz
@@ -3379,9 +3481,9 @@ Art. 132
 
 Mindestausrüstung
 
-1 Schiffe müssen mindestens mit den in Anhang 15 aufgeführten Gegenständen aus-
+1 Kennzeichnungspflichtige Schiffe müssen mindestens mit den in Anhang 15 aufge-
 
-gerüstet sein.
+führten Gegenständen ausgerüstet sein.179
 2 Die in den Artikeln 24, 25, 27 und 30 vorgeschriebenen Lichter müssen fest ange-
 
 bracht sein.
@@ -3390,106 +3492,121 @@ bracht sein.
 müssen so angebracht sein, dass sich der Schall möglichst frei ausbreiten kann. Sie
 müssen in 1 m Entfernung vor der Mitte der Schallöffnung einen zwischen 120 und
 130 db (A) liegenden Schallpegel erzeugen.
-4 Das Tauwerk und das Ankergeschirr müssen ausreichende Haltekraft aufweisen.161
-5 ...162
+4 Das Tauwerk und das Ankergeschirr müssen ausreichende Haltekraft aufweisen.180
+5 ...181
 
-159
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-160 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-161 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-162 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-
-48
-
-747.201.1
-
-Verordnung
-
-Art. 133163
+Art. 133182
 Das Bundesamt für Verkehr bezeichnet die Radargeräte, die auf Schiffen eingesetzt
 werden dürfen. Die Radargeräte müssen den fernmelderechtlichen Vorschriften entsprechen und sind nach diesen zu betreiben.
 Art. 134
 
 Rettungsgeräte
 
-1 Als Rettungsgeräte werden Rettungswesten, -kragen, -ringe, -kissen sowie Ret-
+1 Als
 
-tungsboote und -flosse anerkannt.164
-2
+Rettungsgeräte werden Einzel- und Sammelrettungsmittel anerkannt. Als
+Einzelrettungsmittel gelten Rettungswesten mit Kragen und Rettungsringe. Rettungsinseln für den Einstieg und Rettungsboote gelten als Sammelrettungsmittel.183
 
-Einzelgeräte, ausgenommen für Personen auf Rafts, müssen mindestens 75 N Auftrieb haben.165
+2 Einzelgeräte, ausgenommen für Personen auf Rafts, müssen mindestens 75 N Auf-
 
-2bis Aufblasbare Rettungswesten und -kragen werden anerkannt, wenn der Aufblas-
+trieb haben.184
 
-vorgang automatisch oder von Hand ausgelöst wird.166
-3 Für Rettungsboote und -flosse finden die Bestimmungen der Schiffbauverordnung
+179
+180
+181
+182
+183
+184
 
-vom 14. März 1994167 Anwendung. Beiboote gelten nicht als Rettungsboote.168
-4
-
-Für jede an Bord befindliche Person muss ein Einzelgerät oder der entsprechende
-Platz auf einem Rettungsboot oder -floss vorhanden sein. Der Bestand des Rettungsmaterials auf Fahrgastschiffen richtet sich nach den Bestimmungen der Schiffbauverordnung vom 14. März 1994169.170
-
-5
-
-Zusätzlich zu den in Absatz 4 genannten Rettungsgeräten müssen, ausser auf Rafts,
-mindestens ein geeignetes Rettungswurfgerät mit 75 N Auftrieb und eine Wurfleine
-von 10 m Länge vorhanden sein.171
-
-6 Der Auftrieb der Rettungsgeräte für Kinder unter zwölf Jahren ist nicht vorge-
-
-schrieben. Es dürfen jedoch nur passende Rettungswesten mit Kragen oder Rettungskragen verwendet werden.172
-7 Auf Segelschiffen sind als Einzelgeräte nur Rettungswesten und -kragen zuläs-
-
-sig.173
-163
-164
-165
-166
-167
-168
-169
-170
-171
-172
-173
-
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
 Aufgehoben durch Ziff. II 51 der V vom 1. Dez. 1997 (AS 1997 2779). Fassung gemäss
 Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998 1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-SR 747.201.7
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-SR 747.201.7
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
 
-49
+51
 
 747.201.1
 
-42
-
 Binnenschifffahrt
 
-Besondere Bestimmungen für Vergnügungsschiffe
+2bis Aufblasbare Rettungswesten werden anerkannt, wenn der Aufblasvorgang automatisch oder von Hand ausgelöst wird.185
+3 Die
 
-Art. 135 174
-Art. 136175
+Anforderungen an Rettungsinseln für den Einstieg und an Rettungsboote
+richten sich nach der Schiffbauverordnung vom 14. März 1994186 und den dazu
+gehörenden Ausführungsbestimmungen des Departementes. Beiboote gelten nicht
+als Rettungsboote.187
+
+4 Vorbehältlich der Bestimmungen des Artikels 134a muss für jede an Bord befind-
+
+liche Person ein Einzelrettungsmittel oder ein Platz in einem Sammelrettungsmittel
+vorhanden sein. Diese Bestimmung gilt nicht für Ruderboote (Art. 2 Bst. a Ziff. 11)
+die auf Seen in der inneren oder äusseren Uferzone verkehren. Der Bestand der
+Rettungsmittel auf Fahrgastschiffen richtet sich nach den Bestimmungen der Schiffbauverordnung vom 14. März 1994.188
+5 Zusätzlich zu den in Absatz 4 genannten Rettungsgeräten müssen, ausser auf Rafts,
+
+mindestens ein geeignetes Rettungswurfgerät mit 75 N Auftrieb und eine Wurfleine
+von 10 m Länge vorhanden sein.189
+6 Der Auftrieb der Rettungswesten für Kinder unter zwölf Jahren ist nicht vorge-
+
+schrieben. Es dürfen jedoch nur passende Rettungswesten mit Kragen verwendet
+werden.190
+7 ...191
+
+Art. 134a192
+
+Rettungsmittel für wettkampftaugliche Wassersportgeräte
+
+1 Abweichend von den Bestimmungen des Artikels 134 ist auf wettkampftauglichen
+
+Wassersportgeräten das Mitführen von Schwimmhilfen zulässig. Als wettkampftaugliche Wassersportgeräte gelten Drachensegel- und Windsurfbretter, Rennruderboote, wettkampftaugliche Kajaks, Kanus und dergleichen sowie Segelschiffe, die
+nicht über ausreichenden, wasserdicht verschliessbaren Stauraum zur Mitführung
+von Rettungsgeräten im Sinne von Artikel 134 verfügen.
+2 Die Schwimmhilfe hat der Grösse der sie tragenden Person zu entsprechen.
+3 Als Schwimmhilfen gelten Rettungswesten, die der Norm SN EN 393:1994 in der
+
+Fassung vom November 1993193 entsprechen.
+185
+186
+187
+188
+189
+190
+191
+192
+
+52
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Fassung gemäss
+Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+SR 747.201.7
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1089). Aufgehoben durch
+Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
+42 Besondere Bestimmungen für Vergnügungsschiffe
+Art. 135194
+Art. 136195
 
 Freibord
 
@@ -3513,23 +3630,21 @@ für Ruderboote und Schlauchboote
 
 2 Abweichend von Artikel 113 Absatz 2 wird der Freibord nach Absatz 1 bei Schif-
 
-fen mit teilweise festem Deck auf dem Schandeck oder Waschbord auf höchstens 20
-cm Abstand von Aussenkante der festen Scheuerleiste oder, falls eine solche fehlt,
-von Aussenkante Schale gemessen.
+fen mit teilweise festem Deck auf dem Schandeck oder Waschbord auf höchstens
+20 cm Abstand von Aussenkante der festen Scheuerleiste oder, falls eine solche
+fehlt, von Aussenkante Schale gemessen.
 3 Der Freibord am Spiegel (f) sowie an Öffnungen in der Schale im hinteren Drittel
+
 des Schiffes muss mindestens 80 Prozent der vorgeschriebenen Freibordhöhe nach
 Absatz 1 betragen.
 4 Bei Schiffen mit festem, durchgehendem Deck oder geschlossenen und wasser-
 
 dichten Schwimmkörpern, ausgenommen Schlauchboote, wird ein geringerer Freibord zugelassen, wenn die Stabilität ausreichend ist.
-Art. 137176
+Art. 137196
 
 Stabilität
 
 1 Bei einseitiger Belastung darf bei:
-
-174
-175
 
 a.
 
@@ -3543,32 +3658,38 @@ Schiffsinnere gelangen;
 
 c.
 
-Schiffen nach Buchstabe b, die teilweise ein festes Deck haben, dieses höchstens über eine Breite von 20 cm eintauchen;
+Schiffen nach Buchstabe b, die teilweise ein festes Deck haben, dieses
+höchstens über eine Breite von 20 cm eintauchen;
 
 d.
 
-Schiffen nach Buchstabe b mit mehreren dichten Schwimmkörpern die Oberkante des oder der Schwimmkörper an deren tiefstem Punkt nicht eintauchen;
+Schiffen nach Buchstabe b mit mehreren dichten Schwimmkörpern die
+Oberkante des oder der Schwimmkörper an deren tiefstem Punkt nicht eintauchen;
 
-Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-176 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+193
 
-50
+Die Norm SN EN ISO 8666 kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29 in 8400 Winterthur bezogen werden.
+194 Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1089).
+195 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+196 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+53
 
 747.201.1
-
-Verordnung
-
 e.
+
+Binnenschifffahrt
 
 Ruderbooten mit festem, durchgehendem Deck die Deckkante am tiefsten
 Punkt nicht eintauchen.
 
 2 Bei der Prüfung ist an Deck oder auf dem Dollbord eine Last (P) so angebracht,
 
-dass ihr Abstand von der Mittellängsebene vierzig Prozent der grössten Breite beträgt und sich das Schiff nicht vertrimmt. Die Last beträgt:
+dass ihr Abstand von der Mittellängsebene vierzig Prozent der grössten Breite
+beträgt und sich das Schiff nicht vertrimmt. Die Last beträgt:
 a.
 
 18 kg je zulässige Person, höchstens aber 90 kg auf Schiffen nach Absatz 1
@@ -3583,7 +3704,7 @@ nach Absatz 1 Buchstaben d und e.
 3 Schiffe nach Absatz 1 Buchstaben d und e müssen so gebaut sein, dass überkom-
 
 mendes Wasser frei abfliessen kann.
-Art. 138177
+Art. 138197
 
 Schwimmfähigkeit
 
@@ -3604,10 +3725,10 @@ c.
 
 Ruderboote, die vermietet werden;
 
-d.178 Schiffe, für den gewerbsmässigen Transport von höchstens zwölf Fahrgästen.
+d.198 Schiffe, für den gewerbsmässigen Transport von höchstens zwölf Fahrgästen.
 2 Der Restauftrieb muss je zugelassene Person mindestens 15 kg betragen.
 
-Art. 138a179
+Art. 138a199
 
 Platzverhältnisse und Personenzahl
 
@@ -3617,88 +3738,87 @@ Art. 139
 
 Antriebsleistung
 
-Die zulässige Antriebsleistung von Vergnügungsschiffen mit einer Länge bis zu 6,50
-m richtet sich nach Anhang 11, darf jedoch keinesfalls die vom Hersteller des Schiffes angegebene Leistung übersteigen.
+Die zulässige Antriebsleistung von Vergnügungsschiffen mit einer Länge bis zu
+6,50 m richtet sich nach Anhang 11, darf jedoch keinesfalls die vom Hersteller des
+Schiffes angegebene Leistung übersteigen.
 
-177
+197
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-178 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-179 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+198 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+199 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
-51
+54
 
 747.201.1
-Art. 140
 
-Binnenschifffahrt
+Verordnung
+
+Art. 140
 
 Steuereinrichtungen
 
 1 Vergnügungsschiffe mit Aussenbordmotoren müssen mit einer Fernsteuerung aus-
 
-gerüstet sein, wenn die Antriebsleistung 30 kW übersteigt oder wenn es die Betriebssicherheit erfordert.
-2 ...180
+gerüstet sein, wenn die Antriebsleistung 30 kW übersteigt oder wenn es die
+Betriebssicherheit erfordert.
+2 ...200
 
-Art. 140a181
+Art. 140a201
 
 Manövrierfähigkeit der Segelschiffe
 
 Die Manövrierfähigkeit eines Segelschiffes ist genügend, wenn für seine Rückkehr
 an den Ausgangspunkt neben den Segeln grundsätzlich keine anderen Fortbewegungsmittel benötigt werden.
-Art. 140b182
+Art. 140b202
 
 Zug- und Steuerleinen für Drachensegelbretter
 
 Die Länge der Zug- und Steuerleinen für Drachensegelbretter darf höchstens 25 m
 betragen.
-Art. 141183
+Art. 141203
 
-43
-
-Besondere Bestimmungen für Güterschiffe
-und schwimmende Geräte
-
-Art. 142184
+43 Besondere Bestimmungen für Güterschiffe und
+schwimmende Geräte
+Art. 142204
 Art. 143
 
 Einsenkungsmarken
 
 1 Güterschiffe müssen auf beiden Seiten je in einem Abstand von etwa einem Sech-
 
-stel der Länge vom Bug und vom Heck Einsenkungsmarken tragen.185
+stel der Länge vom Bug und vom Heck Einsenkungsmarken tragen.205
 2 Die Einsenkungsmarken sind nach Anhang 13 zu gestalten. Sie sind unaustilgbar
 
 hell auf dunklem Grund oder dunkel auf hellem Grund so anzubringen, dass ihre
 Unterkante der tiefsten Einsenkung entspricht.
 
-180
-181
-182
-183
-184
-185
-
-52
+200
+201
+202
+203
+204
+205
 
 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
 Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1089).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+55
 
 747.201.1
+Art. 143a206
 
-Verordnung
-
-Art. 143a186
+Binnenschifffahrt
 
 Stabilität von Güterschiffen
 
@@ -3708,11 +3828,13 @@ bei denen auf Grund der Bauweise oder der Anordnung der Ladung ungünstige Stabi
 2 Der Nachweis gilt als erbracht, wenn der Krängungswinkel des betriebsbereiten,
 
 beladenen Schiffes unter Ansatz der nachfolgend aufgeführten äusseren Belastungen
-5 Grad nicht übersteigt und Seite Deck an der tiefsten Stelle nicht ins Wasser eintaucht. Die Metazentrische Höhe des betriebsbereiten, beladenen Schiffes darf 1,00
-m nicht unterschreiten.
-3 Der Einfluss allfälliger freier Flüssigkeitsoberflächen auf die Stabilität ist zu be-
+5 Grad nicht übersteigt und Seite Deck an der tiefsten Stelle nicht ins Wasser eintaucht. Die Metazentrische Höhe des betriebsbereiten, beladenen Schiffes darf
+1,00 m nicht unterschreiten.
+3 Der
 
-rücksichtigen.
+Einfluss allfälliger freier Flüssigkeitsoberflächen auf die Stabilität ist zu
+berücksichtigen.
+
 4 Sofern die Lage des Gewichtsschwerpunktes des betriebsbereiten, unbeladenen
 
 Schiffes aus einer Berechnung mit hinreichender Genauigkeit bestimmt werden
@@ -3772,29 +3894,30 @@ ebenfalls zu berücksichtigen.
 7 Lassen die örtlichen Einsatzverhältnisse höhere Winddrücke erwarten, so kann die
 
 zuständige Behörde entsprechende Zuschläge für den Winddruck vorschreiben.
-186
+206
 
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+56
 
-53
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
 
 747.201.1
-Art. 144
 
-Binnenschifffahrt
+Verordnung
+
+Art. 144
 
 Freibord
 
 1 Der Freibord der Güterschiffe richtet sich nach dem Fahrgebiet, in dem sie verkeh-
 
-ren.187 Der Genfer-, Neuenburger- und Bodensee sind Fahrgebiete der Zone 2, alle
+ren.207 Der Genfer-, Neuenburger- und Bodensee sind Fahrgebiete der Zone 2, alle
 übrigen Gewässer Fahrgebiete der Zone 3 (Einstufung gemäss Empfehlung der
 Europäischen Wirtschaftskommission).
 2 Der Freibord, gemessen von der Tiefladewasserlinie bis zum tiefsten Punkt der
-
 Oberkante Schale, beträgt:
-a.188 bei Schiffen mit festem, durchgehendem Deck ohne Decksprung und ohne
+
+a.208 bei Schiffen mit festem, durchgehendem Deck ohne Decksprung und ohne
 Aufbauten
 – 30 cm für Zone 2,
 – 15 cm für Zone 3;
@@ -3831,32 +3954,32 @@ a.
 
 b.
 
-45 cm für Zone 3.189
+45 cm für Zone 3.209
 
-6
+6 Der Freibord kann angemessen verringert werden, wenn durch eine Stabilitäts-
 
-Der Freibord kann angemessen verringert werden, wenn durch eine Stabilitätsberechnung nachgewiesen wird, dass bei ungünstigster Beladung des schwimmenden
-Gerätes und bei Ansatz der krängenden Momente nach Absatz 7 der kleinste Restfreibord im gekrängten Zustand 20 cm nicht unterschreitet. Die Stabilitätsberechnung muss auf den Ergebnissen eines Krängungsversuches mit dem vollständig
+berechnung nachgewiesen wird, dass bei ungünstigster Beladung des schwimmenden Gerätes und bei Ansatz der krängenden Momente nach Absatz 7 der kleinste
+Restfreibord im gekrängten Zustand 20 cm nicht unterschreitet. Die Stabilitätsberechnung muss auf den Ergebnissen eines Krängungsversuches mit dem vollstän-
 
-187
+207
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-188 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-189 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+208 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+209 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
-54
+57
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-ausgerüsteten, betriebsbereiten schwimmenden Gerät basieren. Der Einfluss allfälliger freier Flüssigkeitsoberflächen ist zu berücksichtigen.190
-7
+dig ausgerüsteten, betriebsbereiten schwimmenden Gerät basieren. Der Einfluss
+allfälliger freier Flüssigkeitsoberflächen ist zu berücksichtigen.210
+7 Für die krängenden Momente sind mindestens folgende Lastannahmen gleichzeitig
 
-Für die krängenden Momente sind mindestens folgende Lastannahmen gleichzeitig
 zu treffen:
 a.
 
@@ -3869,13 +3992,11 @@ im praktischen Betrieb;
 
 c.
 
-sonstige äussere Belastungen (z. B. Zentrifugalkräfte, Queranströmung, Seilzugkräfte etc).191
+sonstige äussere Belastungen (z. B. Zentrifugalkräfte, Queranströmung, Seilzugkräfte etc).211
 
-8
+8 Sofern die örtlichen Einsatzverhältnisse höhere Winddrücke erwarten lassen, kann
 
-Sofern die örtlichen Einsatzverhältnisse höhere Winddrücke erwarten lassen, kann
-die zuständige Behörde entsprechende Zuschläge vorschreiben.192
-
+die zuständige Behörde entsprechende Zuschläge vorschreiben.212
 Art. 145
 
 Sicherheitsabstand
@@ -3884,12 +4005,11 @@ Sicherheitsabstand
 
 zum tiefsten Punkt von Öffnungen wie Türen, Fenster und Bullaugen mit sprühwasser- und wetterdichtem Verschluss, muss mindestens betragen:
 – 60 cm für Zone 2,
-– 30 cm für Zone 3.193
+– 30 cm für Zone 3.213
 Die Öffnungen müssen ungeachtet des vorgeschriebenen Sicherheitsabstandes ein
 Süll von mindestens 15 cm über Deck haben.
-2 Der
+2 Der Sicherheitsabstand, gemessen von der Tiefladewasserlinie bis zum tiefsten
 
-Sicherheitsabstand, gemessen von der Tiefladewasserlinie bis zum tiefsten
 Punkt des Laderaumsülles, erhöht sich bei Schiffen, die mit offenen Laderäumen
 verkehren, gegenüber dem Sicherheitsabstand nach Absatz 1:
 a.
@@ -3907,97 +4027,98 @@ der Tabelle unter Ziffer 4 von Anhang 14 ergebende Mass.
 3 Öffnungen an Deck von schwimmenden Geräten wie Türen, Fenster, Bullaugen
 
 mit sprühwasser- und wetterdichtem Verschluss müssen ein Süll von mindestens
-15 cm über Deck haben.194
-190
-191
-192
-193
-194
+15 cm über Deck haben.214
+210
+211
+212
+213
+214
 
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+58
 
-55
-
-747.201.1
-Art. 146
-
-Binnenschifffahrt
-
-Schiffskörper
-
-1
-
-Die Dimensionierung der Bauteile der Schiffskörper von Güterschiffen und
-schwimmenden Geräten muss den Vorschriften einer anerkannten Klassifikationsgesellschaft entsprechen.195
-
-2 Die Schiffe müssen mindestens mit einem Kollisionsschott und zwei Maschinen-
-
-raumschotten versehen sein. Befindet sich der Maschinenraum am hinteren Schiffsende, so kann das zweite Maschinenraumschott entfallen.196
-3 Das Kollisionsschott muss vom Schnittpunkt des Vorstevens mit der Tiefladewas-
-
-serlinie einen Abstand von 1/12 bis 1/8 der Länge in dieser Wasserlinie aufweisen. Ist
-dieser Abstand kleiner, so ist durch eine Berechnung nachzuweisen, dass das betriebsbereite, vollständig beladene Schiff schwimmfähig bleibt, wenn die beiden
-vordersten Räume überflutet werden. Der Nachweis kann entfallen, wenn das Schiff
-im Bereich bis 1/8 der Länge in dieser Wasserlinie, gemessen ab dem Schnittpunkt
-der Tiefladewasserlinie mit dem Vorsteven, beidseitig über wasserdichte Abteilungen verfügt, deren Breite auf jeder Schiffsseite an jeder Stelle mindestens 1/5 der
-Breite des Rumpfes in der Tiefladewasserlinie aufweist.197
-4 Der Nachweis der Schwimmfähigkeit bei Überflutung der beiden vordersten Räu-
-
-me gilt als erbracht, wenn das Schiff in allen Zwischenzuständen der Überflutung
-und im Endzustand nicht so tief eintaucht, dass Seite Deck überflutet wird. Bei der
-Berechnung sind Krängungen durch allfällige einseitige Überflutungen zu berücksichtigen.198
-5 Das Kollisionsschott muss wasserdicht sein und von Bordwand zu Bordwand rei-
-
-chen. Es muss vom Schiffsboden bis zum Deck geführt werden und darf keine
-Türen, Einstiegsluken, Mannlöcher oder sonstige Öffnungen enthalten.199
-Art. 146a 200 Anker, Ankerkette
-1 Die Anzahl und das Gewicht der Anker sowie der Durchmesser der Ankerketten
-
-und deren Länge haben den Vorschriften einer vom Bundesamt für Verkehr anerkannten Klassifikationsgesellschaft zu entsprechen.
-
-195
-196
-197
-198
-199
-200
-
-56
-
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
 747.201.1
 
 Verordnung
 
+Art. 146
+
+Schiffskörper
+
+1 Die
+
+Dimensionierung der Bauteile der Schiffskörper von Güterschiffen und
+schwimmenden Geräten muss den Vorschriften einer anerkannten Klassifikationsgesellschaft entsprechen.215
+
+2 Die Schiffe müssen mindestens mit einem Kollisionsschott und zwei Maschinen-
+
+raumschotten versehen sein. Befindet sich der Maschinenraum am hinteren Schiffsende, so kann das zweite Maschinenraumschott entfallen.216
+3 Das Kollisionsschott muss vom Schnittpunkt des Vorstevens mit der Tiefladewas-
+
+serlinie einen Abstand von 1/12 bis 1/8 der Länge in dieser Wasserlinie aufweisen. Ist
+dieser Abstand kleiner, so ist durch eine Berechnung nachzuweisen, dass das
+betriebsbereite, vollständig beladene Schiff schwimmfähig bleibt, wenn die beiden
+vordersten Räume überflutet werden. Der Nachweis kann entfallen, wenn das Schiff
+im Bereich bis 1/8 der Länge in dieser Wasserlinie, gemessen ab dem Schnittpunkt
+der Tiefladewasserlinie mit dem Vorsteven, beidseitig über wasserdichte Abteilungen verfügt, deren Breite auf jeder Schiffsseite an jeder Stelle mindestens 1/5 der
+Breite des Rumpfes in der Tiefladewasserlinie aufweist.217
+4 Der Nachweis der Schwimmfähigkeit bei Überflutung der beiden vordersten Räu-
+
+me gilt als erbracht, wenn das Schiff in allen Zwischenzuständen der Überflutung
+und im Endzustand nicht so tief eintaucht, dass Seite Deck überflutet wird. Bei der
+Berechnung sind Krängungen durch allfällige einseitige Überflutungen zu berücksichtigen.218
+5 Das Kollisionsschott muss wasserdicht sein und von Bordwand zu Bordwand rei-
+
+chen. Es muss vom Schiffsboden bis zum Deck geführt werden und darf keine
+Türen, Einstiegsluken, Mannlöcher oder sonstige Öffnungen enthalten.219
+Art. 146a 220 Anker, Ankerkette
+1 Die Anzahl und das Gewicht der Anker sowie der Durchmesser der Ankerketten
+
+und deren Länge haben den Vorschriften einer vom Bundesamt für Verkehr anerkannten Klassifikationsgesellschaft zu entsprechen.
 2 Die zuständige Behörde kann für Schiffe, die auf Seen verkehren, eine Reduktion
 
 des Bugankergewichtes um maximal 50 Prozent zulassen, wenn das erforderliche
-Ankergewicht nach einer Vorschrift bestimmt wurde, die strömende Gewässer voraussetzt. Die zuständige Behörde kann dabei eine Verlängerung der Ankerkette fordern. Eine Kumulation von Gewichtsreduktionen durch Verwendung von Ankern
+Ankergewicht nach einer Vorschrift bestimmt wurde, die strömende Gewässer voraussetzt. Die zuständige Behörde kann dabei eine Verlängerung der Ankerkette for215
+216
+217
+218
+219
+220
+
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+59
+
+747.201.1
+
+Binnenschifffahrt
+
+dern. Eine Kumulation von Gewichtsreduktionen durch Verwendung von Ankern
 mit hoher Haltekraft ist nicht zulässig.
 3 Die Ankerkette muss an ihrem Ende fest mit dem Schiffskörper verbunden sein.
 
-Art. 147 201
+Art. 147221
 
 Lenzanlagen
 
@@ -4028,7 +4149,8 @@ d
 hierin bedeuten:
 L
 
-die grösste Länge des Schiffes oder des schwimmenden Gerätes ohne Anhänge in m;
+die grösste Länge des Schiffes oder des schwimmenden Gerätes ohne
+Anhänge in m;
 
 B
 
@@ -4038,7 +4160,7 @@ H
 
 die kleinste Seitenhöhe des Schiffes oder des schwimmenden Gerätes in m.
 
-Art. 147a202
+Art. 147a222
 
 Rettungsgeräte
 
@@ -4046,101 +4168,109 @@ Auf schwimmenden Geräten muss für jede an Bord arbeitende Person ein Einzelger
 Gerät arbeiten, muss überdies ein Ruder- oder Motorboot zur Verfügung stehen, auf
 dem sie alle Platz finden.
 
-201
+221
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-202 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+222 Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
-57
+60
 
 747.201.1
 
-44
+Verordnung
 
-Binnenschifffahrt
-
-Besondere Bestimmungen für Schiffe des
-gewerbsmässigen Personentransportes203
-
-Art. 148 204
+44 Besondere Bestimmungen für Schiffe des gewerbsmässigen
+Personentransportes223
+Art. 148224
 1 Für den Bau und die Ausrüstung von Fahrgastschiffen gelten die Bestimmungen
 
-der Schiffbauverordnung vom 14. März 1994205.
+der Schiffbauverordnung vom 14. März 1994225.
 2 Für Schiffe für den gewerbsmässigen Transport von höchstens zwölf Fahrgästen
 
 gelten die Artikel 107–114, 124 und 131–140a sowie die Artikel 22, 27 Absätze 1
 und 2, 28–36, 38 und 39 der Schiffbauverordnung vom 14. März 1994 und die
 dazugehörenden Ausführungsbestimmungen des Departementes.
+3 Abweichend von Absatz 2 müssen Schiffe für den gewerbsmässigen Transport von
 
-45206
+höchstens zwölf Fahrgästen die Bestimmungen des Artikels 27 Absätze 1 und 2 der
+Schiffbauverordnung und des Artikels 138 nicht erfüllen, sofern für jeden zugelassenen Fahrgast an Bord ein Einzelrettungsmittel mitgeführt sowie ein Platz in einem
+Sammelrettungsmittel für den Einstieg an Bord vorgesehen wird. Die Anforderungen an das Rettungsmaterial richten sich nach der Schiffbauverordnung vom
+14. März 1994 und den dazugehörenden Ausführungsbestimmungen des Departementes.226
+4 Güterschiffe, welche überwiegend zum gewerbsmässigen Transport von mehr als
 
-Besondere Bestimmungen für Rafts
+zwölf Personen und nur vereinzelt zum Transport von Gütern verwendet werden,
+müssen den Bestimmungen der Schiffbauverordnung vom 14. März 1994 und den
+dazugehörenden Ausführungsbestimmungen des Departementes entsprechen. Im
+Schiffsausweis sind sie als Fahrgastschiffe zu kennzeichnen.227
 
+45228 Besondere Bestimmungen für Rafts
 Art. 148a
 
 Konstruktion
 
-1
+1 Bug und Heck eines Rafts müssen nach oben gebogen sein. Die Längsschläuche ei-
 
-Bug und Heck eines Rafts müssen nach oben gebogen sein. Die Längsschläuche eines geschlossenen Rafts müssen vorn und achtern verschweisst, fest verklebt oder in
+nes geschlossenen Rafts müssen vorn und achtern verschweisst, fest verklebt oder in
 vergleichbarer Art verbunden sein. Die Konstruktion des Rafts muss so beschaffen
 sein, dass eine ausreichende Festigkeit und Manövrierfähigkeit gewährleistet ist.
+2 Einbauten im Raft müssen so beschaffen sein, dass die Bootshaut und die Luft-
 
-2
+kammern nicht durch sie beschädigt werden können.
+223
+224
+225
+226
+227
+228
 
-Einbauten im Raft müssen so beschaffen sein, dass die Bootshaut und die Luftkammern nicht durch sie beschädigt werden können.
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+SR 747.201.7
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+
+61
+
+747.201.1
 Art. 148b
+
+Binnenschifffahrt
 
 Luftkammern und Verstärkungen
 
-1
+1 Rafts müssen über eine ihrer Länge angemessenen Anzahl von unabhängigen Luft-
 
-Rafts müssen über eine ihrer Länge angemessenen Anzahl von unabhängigen Luftkammern verfügen.
+kammern verfügen.
+2 Rafts mit einer Länge von über 4,50 m müssen über mindestens zwei Querschläu-
 
-2
-
-Rafts mit einer Länge von über 4,50 m müssen über mindestens zwei Querschläuche verfügen, die mit den Längsschläuchen fest verbunden sind. Andere Einbauten,
+che verfügen, die mit den Längsschläuchen fest verbunden sind. Andere Einbauten,
 die eine ausreichende Festigkeit sicherstellen, können anerkannt werden.
+3 Stark beanspruchte und besonders gefährdete Stellen eines Rafts, wie die Flanken
 
-3
-
-Stark beanspruchte und besonders gefährdete Stellen eines Rafts, wie die Flanken
 und die Unterseite der Längsschläuche, sind zu verstärken.
 Art. 148c
 
 Lenzeinrichtung
 
 Sofern ein Raft mit einer Selbstlenzeinrichtung ausgestattet ist, muss diese unabhängig von der Fahrtrichtung des Bootes eintretendes Wasser rasch ableiten.
-
-203
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-204 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-205 SR 747.201.7
-206 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-
-58
-
-747.201.1
-
-Verordnung
-
 Art. 148d
 
 Sicherheitsleine, Beschläge
 
-1
+1 An jedem Raft ist auf der Aussenseite eine straff gespannte Sicherheitsleine anzu-
 
-An jedem Raft ist auf der Aussenseite eine straff gespannte Sicherheitsleine anzubringen.
+bringen.
+2 Bug und Heck des Rafts müssen über Beschläge für die Befestigung von Fest-
 
-2
-
-Bug und Heck des Rafts müssen über Beschläge für die Befestigung von Festmache- oder Bergeseilen verfügen.
+mache- oder Bergeseilen verfügen.
 Art. 148e
 
 Haltevorrichtung
@@ -4151,31 +4281,40 @@ Art. 148f
 
 Zulässige Personenzahl
 
-1
+1 Die zulässige Personenzahl eines Rafts richtet sich nach den Angaben des Herstel-
 
-Die zulässige Personenzahl eines Rafts richtet sich nach den Angaben des Herstellers. Sie darf die nach Anhang 18 Ziffer 1 Buchstabe c berechnete Zahl aber höchstens um 1 übersteigen.
+lers. Sie darf die nach Anhang 18 Ziffer 1 Buchstabe c berechnete Zahl aber höchstens um 1 übersteigen.
+2 Die zulässige Personenzahl muss an Bord deutlich sichtbar angeschrieben sein.
 
-2
-
-Die zulässige Personenzahl muss an Bord deutlich sichtbar angeschrieben sein.
-
-46207
-
-Besondere Bestimmungen für Sportboote
-
+46229 Besondere Bestimmungen für Sportboote
 Art. 148g
 
 Inverkehrbringen von Sportbooten, unvollständigen Sportbooten und
 Bauteilen
 
-1 Sportboote, unvollständige Sportboote oder Bauteile dürfen nur in Verkehr ge-
+1 Sportboote,
 
-bracht werden, wenn sie den grundlegenden Sicherheitsanforderungen nach Anhang I der EG-Richtlinie entsprechen.
-2 Das Bundesamt für Verkehr bezeichnet im Einvernehmen mit dem Staatssekre-
+unvollständige Sportboote oder Bauteile dürfen nur in Verkehr
+gebracht werden, wenn sie den grundlegenden Anforderungen in Bezug auf Entwurf
+und Bau von Sportbooten nach Anhang I (Teil A) der EG-Richtlinie entsprechen.230
 
-tariat für Wirtschaft die technischen Normen, die geeignet sind, die grundlegenden
-Sicherheitsanforderungen an Sportboote, unvollständige Sportboote oder Bauteile zu
-konkretisieren, und lässt sie mit Titel und Fundstelle im Bundesblatt veröffentlichen208.
+229
+
+62
+
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+747.201.1
+
+Verordnung
+
+2 Das Bundesamt für Verkehr bezeichnet im Einvernehmen mit dem Staatssekreta-
+
+riat für Wirtschaft die technischen Normen, die geeignet sind, die grundlegenden
+Anforderungen an Bauteile, an Sportboote oder unvollständige Sportboote in Bezug
+auf den Entwurf und den Bau von Sportbooten sowie in Bezug auf Geräuschemissionen zu konkretisieren. Es lässt die technischen Normen mit Titel und Fundstelle
+im Bundesblatt veröffentlichen231.232
 3 Werden Sportboote oder Bauteile gemäss den technischen Normen nach Absatz 2
 
 hergestellt, so wird vermutet, dass die grundlegenden Sicherheitsanforderungen
@@ -4184,32 +4323,22 @@ erfüllt sind.
 
 kehrbringer nachweisen können, dass die grundlegenden Sicherheitsanforderungen
 auf andere Weise eingehalten werden.
-
-207
-
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-208 Die Listen der Titel der bezeichneten Normen und deren Texte können beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen werden.
-
-59
-
-747.201.1
-
-Binnenschifffahrt
-
 5 Zum Nachweis der Erfüllung der grundlegenden Sicherheitsanforderungen muss
 
-der Inverkehrbringer während zehn Jahren seit der Herstellung technische Unterlagen nach Anhang 30 innert angemessener Frist vorlegen können. Bei Serienanfertigung beginnt die Frist von zehn Jahren mit der Herstellung des letzten Exemplars zu
-laufen.
+der Inverkehrbringer während zehn Jahren seit der Herstellung technische Unterlagen nach Anhang 30 innert angemessener Frist vorlegen können. Bei Serienanfertigung beginnt die Frist von zehn Jahren mit der Herstellung des letzten Exemplars
+zu laufen.
 6 Die Unterlagen oder die zu ihrer Beurteilung erforderlichen Auskünfte sind den
 
 zuständigen Behörden in einer schweizerischen Amtssprache oder in Englisch vorzulegen beziehungsweise zu erteilen. Bei Vorlage in Englisch kann die zuständige
 Behörde die teilweise oder vollständige Übersetzung in eine schweizerische Amtssprache verlangen.
-Art. 148h
+Art. 148h233
 
 Konformitätsbewertungsverfahren
 
-Die Verfahren zur Konformitätsbewertung richten sich nach Anhang 20.
+1 Die Verfahren zur Konformitätsbewertung richten sich nach Anhang 20.
+2 Ist am Konformitätsbewertungsverfahren eine Konformitätsbewertungsstelle betei-
+
+ligt, so ist deren Kennnummer am Sportboot oder am Bauteil anzubringen.
 Art. 148i
 
 Prüf- und Konformitätsbewertungsstellen
@@ -4219,8 +4348,31 @@ Prüf- und Konformitätsbewertungsstellen
 den Anhängen 23 und 24 sowie 26–29 beizuziehen sind, müssen für den betreffenden Fachbereich:
 a.
 
+230
+231
+
+232
+233
+234
+
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-1996209 akkreditiert sein;
+1996234 akkreditiert sein;
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Die Listen der Titel der bezeichneten Normen und deren Texte können der
+Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur,
+bezogen werden.
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+SR 946.512
+
+63
+
+747.201.1
+
+Binnenschifffahrt
 
 b.
 
@@ -4239,10 +4391,12 @@ Art. 148j
 
 Konformitätserklärung
 
-1 Wer ein neues Sportboot oder ein Bauteil in Verkehr bringt, muss eine Konformi-
+1 Wer ein Sportboot oder ein Bauteil neu in der Schweiz in Verkehr bringt, muss
 
-tätserklärung nach Anhang 31 vorlegen, aus der hervorgeht, dass das Sportboot oder
-das Bauteil den grundlegenden Sicherheitsanforderungen entspricht und ein Konformitätsbewertungsverfahren nach Artikel 148h durchgeführt worden ist.
+eine Konformitätserklärung nach Anhang 31 vorlegen, aus der hervorgeht, dass das
+Sportboot oder das Bauteil den grundlegenden Anforderungen in Bezug auf Entwurf
+und Bau von Sportbooten nach Anhang I (Teil A) der EG-Richtlinie entspricht und
+ein Konformitätsbewertungsverfahren nach Artikel 148h durchgeführt worden ist.235
 2 Wer ein unvollständiges Sportboot in Verkehr bringt, muss lediglich eine Erklä-
 
 rung nach Anhang 21 beilegen.
@@ -4253,25 +4407,52 @@ diese Frist mit der Herstellung des letzten Exemplars zu laufen.
 4 Die Erklärung nach Anhang 21 oder die Konformitätserklärung nach Anhang 31
 
 muss in einer schweizerischen Amtssprache oder in Englisch abgefasst sein. Bei
-209
+Vorlage in Englisch kann die zuständige Behörde die teilweise oder vollständige
+Übersetzung in eine schweizerische Amtssprache verlangen.
+Art. 148k236
 
-60
+Konformitätsbewertung nach Bauausführung
 
-SR 946.512
+1 Existiert für ein bereits gebautes Sportboot kein Hersteller oder Vertreter mehr
+
+oder kommt dieser den Verpflichtungen zur Bescheinigung der Konformität nicht
+nach, so kann die Konformitätserklärung für gebaute Sportboote durch jede Person,
+die das Sportboot in der Schweiz unter eigener Verantwortung in Verkehr bringt
+oder in Betrieb nimmt, ausgestellt werden. Dazu ist das Sportboot von einer Konformitätsbewertungsstelle auf seine Konformität mit den einschlägigen Anforderungen der EG-Richtlinie zu prüfen.
+2 Für die Prüfung sind der Konformitätsbewertungsstelle von der Person alle verfüg-
+
+baren Dokumente oder technischen Unterlagen, die sich auf das erstmalige Inverkehrbringen des Sportbootes im Ursprungsland beziehen, zur Verfügung zu stellen.
+3 Die
+
+Konformitätsbewertungsstelle erstellt einen Konformitätsbericht über die
+durchgeführte Bewertung. Sie unterrichtet die Person, die das Sportboot in Verkehr
+bringt oder in Betrieb nimmt, über allfällige Pflichten.
+
+235
+
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+236 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+64
 
 747.201.1
 
 Verordnung
 
-Vorlage in Englisch kann die zuständige Behörde die teilweise oder vollständige
-Übersetzung in eine schweizerische Amtssprache verlangen.
-Art. 148k
+4 Die Konformitätserklärung ist nach Anhang 31 auszustellen. Auf der Hersteller-
+
+plakette sind die Kennnummer der Konformitätsbewertungsstelle sowie der Zusatz
+«Nachträgliche Bescheinigung der Bauart» anzubringen.
+Art. 148l237
 
 Nachträgliche Kontrollen (Marktüberwachung)
 
-1 An Sportbooten, unvollständigen Sportbooten und Bauteilen, die in Verkehr ge-
+1 An
 
-bracht werden, können durch die zuständigen Behörden nachträgliche Kontrollen
+Sportbooten, unvollständigen Sportbooten und Bauteilen, die in Verkehr
+gebracht werden, können durch die zuständigen Behörden nachträgliche Kontrollen
 auch ausserhalb der in Artikel 101 für periodische Prüfungen vorgeschriebenen Fristen durchgeführt werden. Die Kontrollen stellen sicher, dass diese in Verkehr
 gebrachten Produkte den Vorschriften dieser Verordnung entsprechen. Zu diesem
 Zweck werden Stichproben durchgeführt und wird begründeten Hinweisen nachgegangen, wonach Vorschriften dieser Verordnung nicht eingehalten sind.
@@ -4295,10 +4476,13 @@ d.
 
 die Geschäftsräume während der üblichen Arbeitszeit zu betreten.
 
-3 Bringt der Inverkehrbringer die verlangten Unterlagen innerhalb der von der zu-
+3 Bringt
 
-ständigen Behörde festgesetzten Frist nicht oder nicht vollständig bei, so kann diese
-eine Überprüfung des Sportbootes, des unvollständigen Sportbootes oder des Bauteils anordnen. Der Inverkehrbringer trägt die Kosten.
+der Inverkehrbringer die verlangten Unterlagen innerhalb der von der
+zuständigen Behörde festgesetzten Frist nicht oder nicht vollständig bei, so kann
+diese eine Überprüfung des Sportbootes, des unvollständigen Sportbootes oder des
+Bauteils anordnen. Der Inverkehrbringer trägt die Kosten.
+
 4 Bevor die zuständigen Behörden die Überprüfung anordnen, geben sie dem Inver-
 
 kehrbringer Gelegenheit zur Stellungnahme.
@@ -4307,10 +4491,7 @@ kehrbringer Gelegenheit zur Stellungnahme.
 ständiger Sportboote oder Bauteile richtet sich nach den Artikeln 19 und 20 des
 THG.
 
-5
-
-Besatzung
-
+5 Besatzung
 Art. 149
 
 Allgemeines
@@ -4318,22 +4499,26 @@ Allgemeines
 1 Schiffe und schwimmende Geräte in Fahrt müssen ausser dem Schiffsführer eine
 
 nach Zahl und Eignung ausreichende Besatzung haben, um die Sicherheit der an
-Bord befindlichen Personen und der Schifffahrt zu gewährleisten.210
-2 Die Besatzungsmitglieder müssen mindestens 16 Jahre alt sein. Ein Mitglied muss
+Bord befindlichen Personen und der Schifffahrt zu gewährleisten.238
 
-den Schiffsführer vorübergehend ersetzen können und mit der Bedienung der Maschinenanlage vertraut sein.
+237
+238
 
-210
+Ursprünglich Art. 148k.
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-61
+65
 
 747.201.1
-Art. 150
 
 Binnenschifffahrt
+
+2 Die Besatzungsmitglieder müssen mindestens 16 Jahre alt sein. Ein Mitglied muss
+
+den Schiffsführer vorübergehend ersetzen können und mit der Bedienung der
+Maschinenanlage vertraut sein.
+Art. 150
 
 Güterschiffe
 
@@ -4361,7 +4546,7 @@ c.
 
 auf Schubverbänden
 – mit einer totalen Tragfähigkeit bis 1000 t 1 Matrose,
-– mit einer totalen Tragfähigkeit über 1000 t 2 Matrosen.
+– mit einer totalen Tragfähigkeit über 1000 t 2 Matrosen;
 
 3 Er kann erhöht werden, wenn
 
@@ -4375,13 +4560,47 @@ der Schiffsführer nicht ohne Schwierigkeit gleichzeitig Ruder und Antriebsmasch
 
 c.
 
-Antriebsmaschinen nicht durch den Schiffsführer ferngesteuert und die Maschinenkontrolle nicht durch ein anderes ausgebildetes und zum Sollbestand
-gehörendes Besatzungsmitglied besorgt werden kann;
+Antriebsmaschinen nicht durch den Schiffsführer ferngesteuert und die
+Maschinenkontrolle nicht durch ein anderes ausgebildetes und zum Sollbestand gehörendes Besatzungsmitglied besorgt werden kann;
 
 d.
 
 die Ladung während der Fahrt eine besondere Überwachung erfordert.
 
+4 Er kann auf Schiffen mit einer Tragfähigkeit von weniger als 350 t und bei guten
+
+Sichtverhältnissen während des Tages um einen Matrosen vermindert werden,
+sofern folgende Bedingungen erfüllt sind:
+
+66
+
+a.
+
+das betreffende Schiff verkehrt zwischen Orten, von denen es jederzeit beobachtet werden kann. Auf den Sichtkontakt kann verzichtet werden, wenn
+die Fahrt zwischen Abgangs- und Zielort auf andere geeignete Weise zuverlässig überwacht werden kann;
+
+b.
+
+die Fahrzeit zwischen Abgangs- und Zielort beträgt nicht mehr als
+45 Minuten;
+
+c.
+
+das Schiff muss im Steuerstand mit einem betriebsbereiten Funkgerät ausgerüstet sein, welches ununterbrochen den Kontakt zu einer Stelle des Betriebes an Land ermöglicht, die während der Fahrt des Schiffes ständig besetzt
+ist;
+
+747.201.1
+
+Verordnung
+
+d.
+
+am Zielort muss bei Ankunft des Schiffes eine Person zum Festmachen
+bereit stehen.239
+
+5 Sofern die örtlichen Gegebenheiten es erfordern, kann die zuständige Behörde
+
+weitere Auflagen machen.240
 Art. 151
 
 Schwimmende Geräte, Schlepp- und Schubboote
@@ -4393,29 +4612,14 @@ Fahrgastschiffe
 
 Der Bestand der Besatzung auf Fahrgastschiffen muss den eidgenössischen Vorschriften über die konzessions- und bewilligungspflichtige Schifffahrt entsprechen.
 
-6
-
-Haftpflichtversicherung
-
+6 Haftpflichtversicherung
 Art. 153
 
 Versicherungspflicht
 
 1 Ein Schiff darf auf öffentlichen Gewässern weder eingesetzt noch stationiert wer-
 
-den, bevor eine Haftpflichtversicherung abgeschlossen ist.211
-
-211
-
-62
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-747.201.1
-
-Verordnung
-
+den, bevor eine Haftpflichtversicherung abgeschlossen ist.241
 2 Sofern sie nicht gewerbsmässig eingesetzt werden, sind folgende Schiffe von der
 
 Versicherungspflicht ausgenommen:
@@ -4429,43 +4633,60 @@ Rafts unter 2,5 m Länge;
 
 c.
 
-Segelschiffe ohne Motor bis zu einer Segelfläche von 15 m2.212
+Segelschiffe ohne Motor bis zu einer Segelfläche von 15 m2.242
 
-2bis Ungeachtet der Ausnahmen von Absatz 2 unterliegen Schiffe, die als Drachensegelbretter verwendet werden, der Versicherungspflicht nach Absatz 1.213
+2bis Ungeachtet der Ausnahmen von Absatz 2 unterliegen Schiffe, die als Drachensegelbretter verwendet werden, der Versicherungspflicht nach Absatz 1.243
 3 Der Abschluss der vorgeschriebenen Haftpflichtversicherung ist durch einen Ver-
 
 sicherungsnachweis zu belegen.
+
+239
+240
+241
+242
+243
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+67
+
+747.201.1
 Art. 154
+
+Binnenschifffahrt
 
 Versicherer
 
-Die Haftpflichtversicherung ist bei einer vom Bundesrat ermächtigten Versicherungseinrichtung abzuschliessen. Für ausländische Schiffe kann die zuständige Behörde eine im Ausland abgeschlossene Versicherung anerkennen, sofern sie dieser
-Verordnung entspricht.
-Art. 155214
+Die Haftpflichtversicherung ist bei einer vom Bundesrat ermächtigten Versicherungseinrichtung abzuschliessen. Für ausländische Schiffe kann die zuständige
+Behörde eine im Ausland abgeschlossene Versicherung anerkennen, sofern sie
+dieser Verordnung entspricht.
+Art. 155244
 
 Mindestversicherung für Nichtkonzessionierte
 
-1 Die Versicherung muss für Schiffe mit Maschinenantrieb und Segelschiffe mit ei-
+1 Die Versicherung muss für Schiffe mit Maschinenantrieb und Segelschiffe mit
 
-ner Segelfläche von über 15 m2, für deren Betrieb keine Konzession nötig ist, die Ersatzrechte der Geschädigten mindestens bis zum Betrag von 2 Millionen Franken je
-Unfallereignis für Personen- und Sachschaden zusammen decken.
-2
+einer Segelfläche von über 15 m2, für deren Betrieb keine Konzession nötig ist, die
+Ersatzrechte der Geschädigten mindestens bis zum Betrag von 2 Millionen Franken
+je Unfallereignis für Personen- und Sachschaden zusammen decken.
+2 Bei Schiffen, mit denen Personen gewerbsmässig befördert werden, beträgt die
 
-Bei Schiffen, mit denen Personen gewerbsmässig befördert werden, beträgt die
 Mindestversicherungssumme pro Unfallereignis 70 000 Franken pro zugelassenem
-Passagier, mindestens aber 5 Millionen Franken.215
-
-3 ...216
+Passagier, mindestens aber 5 Millionen Franken.245
+3 ...246
 4 Bei Schiffen für den gewerbsmässigen Güterverkehr erhöht sich die Mindestversi-
 
 cherung für das Unfallereignis auf 5 Millionen Franken.
 5 Die Mindestversicherung für das Unfallereignis beträgt 750 000 Franken:
-
-212
-213
-214
-215
-216
 
 a.
 
@@ -4480,51 +4701,55 @@ c.
 bei gewerbsmässig eingesetzten Segelschiffen, die keinen Motor besitzen
 und eine Segelfläche bis zu 15 m2 aufweisen;
 
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Aufgehoben durch Ziff. I der V vom 8. April 1998 (AS 1998 1476).
-
-63
-
-747.201.1
 d.
 
-Binnenschifffahrt
-
-bei Drachensegelbrettern.217
+bei Drachensegelbrettern.247
 
 6 Bei nautischen Veranstaltungen ist eine besondere Versicherung abzuschliessen.
 
 Sie hat die Haftpflicht der Veranstalter, Teilnehmer und Hilfspersonen für Schäden
 von Schiffen, an Zuschauern und unbeteiligten Dritten zu decken, soweit sie nicht
 durch die Haftpflichtversicherung der beteiligten Schiffe gedeckt ist. Die Bewilligungsbehörde setzt die Mindestversicherung nach den Umständen fest. Die Versicherungssummen dürfen nicht geringer sein als bei der ordentlichen Versicherung.
-Art. 155a218
+Art. 155a248
 
 Versicherungsverträge der Konzessionierten
 
 1 Die Haftpflichtversicherungsverträge und deren nachträgliche Änderung sind dem
 
 Bundesamt für Verkehr mitzuteilen.
-2 Das
+244
+245
+246
+247
+248
 
-Bundesamt für Verkehr kann eine Erhöhung der Versicherung verlangen,
+68
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Aufgehoben durch Ziff. I der V vom 8. April 1998 (AS 1998 1476).
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
+2 Das Bundesamt für Verkehr kann eine Erhöhung der Versicherung verlangen,
+
 wenn diese offensichtlich ungenügend ist.
 Art. 156
 
 Versicherungsnachweis
 
-1 Der
+1 Der Versicherungsnachweis und die Meldung des Versicherers über Aussetzen
 
-Versicherungsnachweis und die Meldung des Versicherers über Aussetzen
 oder Aufhören der Versicherung sind nach den Mustern im Anhang 9 auszustellen.
-Das Departement legt in Anhang 9 Form und Inhalt der Meldeformulare fest.219
-
+Das Departement legt in Anhang 9 Form und Inhalt der Meldeformulare fest.249
 2 Ein neuer Versicherungsnachweis ist der Behörde abzugeben, wenn ein Schiff im
 
 Verkehr belassen oder erneut zum Verkehr zugelassen werden soll:
@@ -4538,7 +4763,7 @@ nach der Verlegung des Standortes in einen anderen Kanton;
 
 c.
 
-nach der Meldung des Versicherers über Aussetzen oder Aufhören der Versicherung (Art. 36 Abs. 3 des BG vom 3. Okt. 1975220 über die Binnenschifffahrt);
+nach der Meldung des Versicherers über Aussetzen oder Aufhören der Versicherung (Art. 36 Abs. 3 des BG vom 3. Okt. 1975250 über die Binnenschifffahrt);
 
 d.
 
@@ -4546,40 +4771,18 @@ bei der Ersetzung des Kennzeichens durch ein solches mit anderer Nummer.
 
 3 Der Versicherer kann den Geschädigten in den Fällen nach Absatz 2 Buchstaben a,
 
-b und d das Fehlen des neuen Versicherungsnachweises nicht entgegenhalten, solange das Schiff mit dem bisherigen Schiffsausweis versehen ist.
+b und d das Fehlen des neuen Versicherungsnachweises nicht entgegenhalten,
+solange das Schiff mit dem bisherigen Schiffsausweis versehen ist.
 4 In den Fällen nach Absatz 2 sowie bei der Ausserverkehrsetzung eines Schiffes ist
 
-der Schiffsausweis der Ausgabestelle abzugeben.221 Die Versicherung tritt an dem
+der Schiffsausweis der Ausgabestelle abzugeben.251 Die Versicherung tritt an dem
 auf die Abgabe folgenden Tag ausser Kraft, wenn nicht ein neuer Versicherungsnachweis vorgelegt wird. Die Behörde gibt dem Versicherer von der Rückgabe des
-
-217
-218
-219
-220
-221
-
-64
-
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-SR 747.201
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-747.201.1
-
-Verordnung
-
 Schiffsausweises Kenntnis. Sie führt ein Verzeichnis der zurückgegebenen Schiffsausweise, aus dem hervorgeht, von welchem Tag an die Versicherung ruht.
+5 Das Departement regelt in einer Weisung, wie die Zulassungsbehörde den Versi-
 
-7
+cherern via eine Clearingstelle elektronische Daten über das Inverkehr- und Ausserverkehrsetzen von Schiffen sowie weitere Meldungen übermittelt.252
 
-Überlassen und Vermieten von Schiffen
-
+7 Überlassen und Vermieten von Schiffen
 Art. 157
 
 Gebrauchsüberlassung
@@ -4587,9 +4790,28 @@ Gebrauchsüberlassung
 1 Dem Halter oder Verfügungsberechtigten ist es untersagt, den Gebrauch seines
 
 Schiffes durch andere zu dulden, wenn er weiss oder bei pflichtgemässer Aufmerksamkeit wissen müsste, dass das Schiff nicht verkehrsberechtigt oder der Schiffsführer nicht fahrberechtigt ist.
+249
+
+Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+250 SR 747.201
+251 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+252 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+69
+
+747.201.1
+
+Binnenschifffahrt
+
 2 Die Gebrauchsüberlassung von Schiffen, für die keine Zollveranlagung durchge-
 
-führt wurde, ist nur mit Zustimmung der Zollverwaltung gestattet.222
+führt wurde, ist nur mit Zustimmung der Zollverwaltung gestattet.253
+3 Ob eine gewerbsmässige Überlassung eines Schiffes mit Schiffsführer zum Trans-
+
+port von Personen oder Gütern vorliegt, wird gemäss Artikel 3 der VPK254 beurteilt.255
 Art. 158
 
 Vermietung
@@ -4606,7 +4828,7 @@ das 14. Altersjahr für Schiffe mit Maschinenantrieb und für Segelschiffe;
 
 b.
 
-das 10. Altersjahr für andere Schiffe.223
+das 10. Altersjahr für andere Schiffe.256
 
 3 Schiffe dürfen nicht an Personen vermietet werden, die zur sicheren Führung un-
 
@@ -4627,30 +4849,31 @@ Den Schiffen sind auch die vorgeschriebenen Lichter mitzugeben, ausser wenn sie
 vereinbarungsgemäss nur bei Tag vermietet werden. Die zulässige Personenzahl ist
 im Boot gut sichtbar anzuschreiben.
 
-222
-
-Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-223 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-65
-
-747.201.1
-
-Binnenschifffahrt
-
-8
-
-Anlagen für die Schifffahrt
-
+8 Anlagen für die Schifffahrt
 Art. 160
 
 Allgemeines
 
-1 Soweit nicht der Bund zuständig ist, dürfen Anlagen für die Schifffahrt nur mit Zu-
+1 Soweit nicht der Bund zuständig ist, dürfen Anlagen für die Schifffahrt nur mit
 
-stimmung des Kantons erstellt werden, auf dessen Gebiet sich die Anlage befindet.
+Zustimmung des Kantons erstellt werden, auf dessen Gebiet sich die Anlage befindet.
+
+253
+
+Fassung gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+254 SR 744.11
+255 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+256 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+70
+
+747.201.1
+
+Verordnung
+
 2 Sie müssen so gebaut, ausgerüstet und unterhalten sein, dass die Verpflichtungen
 
 aus dieser Verordnung erfüllt sind und die Sicherheit der Schifffahrt gewährleistet
@@ -4664,11 +4887,8 @@ Abstände
 
 Hafeneinfahrten, Schiffsvermietungsstellen, Schiffsliegeplätze sowie andere ortsfeste Anlagen im Gewässer haben von den Landestellen und Fahrlinien der Kursschiffe einen angemessenen Abstand aufzuweisen.
 
-9
-
-Sonderbestimmungen
-
-Art. 162224
+9 Sonderbestimmungen
+Art. 162257
 
 Sonderrechte
 
@@ -4677,7 +4897,8 @@ Sonderrechte
 von den Bestimmungen der Artikel 36 und 37 (Schifffahrtszeichen), 53 (Fahren in
 den Uferzonen) und 70 (Stilliegen) befreit, soweit es die Erfüllung ihrer Aufgaben
 unbedingt erfordert. Schiffe der Polizei und der Zollverwaltung sind ausserdem bei
-Überwachungseinsätzen von den Vorschriften betreffend Lichterführung befreit, sofern die Sicherheit der Schifffahrt nicht beeinträchtigt wird.
+Überwachungseinsätzen von den Vorschriften betreffend Lichterführung befreit,
+sofern die Sicherheit der Schifffahrt nicht beeinträchtigt wird.
 2 Mit Zustimmung der zuständigen Behörde können Schiffe nach Absatz 1 von ein-
 
 zelnen Bauvorschriften ausgenommen werden, wenn ihre besondere Verwendung es
@@ -4688,10 +4909,6 @@ Ausnahmen
 
 1 Die zuständige Behörde kann Ausnahmen zulassen von den Bestimmungen der:
 
-224
-
-66
-
 a.
 
 Artikel 53 Absatz 1 Buchstabe a. Sie kann Längsfahrten gestatten, wenn
@@ -4700,14 +4917,8 @@ längs steil abfallendem Ufer;
 
 b.
 
-Artikel 54 Absätze 5 und 6. Das Schleppen von mehr als zwei Wasserskifahrern sowie von Fluggeräten kann zu Trainingszwecken auf bestimmten Gewässerabschnitten gestattet werden;
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-Verordnung
-
-747.201.1
+Artikel 54 Absätze 5 und 6. Das Schleppen von mehr als zwei Wasserskifahrern sowie von Fluggeräten kann zu Trainingszwecken auf bestimmten
+Gewässerabschnitten gestattet werden;
 
 c.
 
@@ -4720,7 +4931,20 @@ Artikel 75, insbesondere beim Fehlen einer anderen Transportmöglichkeit;
 
 e.
 
-Artikel 82 Absatz 1 Buchstabe b für Angehörige von Berufsfischern zur Mithilfe im Betrieb. Die Bestimmungen von Artikel 78 gelten jedoch uneingeschränkt;
+...258
+
+257
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+258 Aufgehoben durch Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 2275).
+
+71
+
+747.201.1
+
+Binnenschifffahrt
 
 f.
 
@@ -4728,53 +4952,37 @@ Artikel 91 Absatz 1 für Teilnehmer an nautischen Veranstaltungen;
 
 g.
 
-Artikel 111 Absatz 1 Buchstabe a. Nichtgewerbsmässig gebaute Schiffe benötigen keine Baunummer;
+Artikel 111 Absatz 1 Buchstabe a. Nichtgewerbsmässig gebaute Schiffe
+benötigen keine Baunummer;
 
 h.
 
-...225
+...259
 
 i.
 
 Artikel 139. Eine höhere Antriebsleistung ist zulässig, wenn dadurch ungenügende Fahreigenschaften beseitigt werden können;
 
-k.226 Artikel 141. Sie kann im Rahmen von beaufsichtigten Veranstaltungen und
-Kursen für Kinder Rettungswesten ohne Kragen zulassen;
-l.227 Artikel 148a–f für Rafts, die nicht gewerbsmässig, sondern ausschliesslich
+k.
+
+...260
+
+l.261 Artikel 148a–f für Rafts, die nicht gewerbsmässig, sondern ausschliesslich
 für Wettkampfzwecke verwendet werden. Im Schiffsausweis ist ein Eintrag
 über den Verwendungszweck vorzunehmen;
-m.228Anhang 15, Ziffer 7 Absätze 1 erster Strich und 2 erster Strich bei Wettkampffahrten.
-2 Die Typenprüfungskommission kann für kleine Bootsarten Ausnahmen von Artikel
+m.262Anhang 15, Ziffer 7 Absätze 1 erster Strich und 2 erster Strich bei Wettkampffahrten;
+n.263 Artikel 77 Absatz 3 Buchstabe e. Sie kann den Umkreis von 100 m angemessen verkleinern, wenn dadurch die Sicherheit der Kursschifffahrt nicht in
+gefährlichem Masse eingeschränkt wird.
+2 Die Typenprüfungskommission kann für kleine Bootsarten Ausnahmen von Arti-
 
-132 gestatten, wenn vorgeschriebene Ausrüstungsgegenstände nicht zweckmässig
-untergebracht werden können.
+kel 132 gestatten, wenn vorgeschriebene Ausrüstungsgegenstände nicht zweckmässig untergebracht werden können.
 3 Weitere Ausnahmen können nur mit Zustimmung des Bundesamtes für Verkehr
 
-gestattet werden.229 Dies gilt nicht für Ausnahmen nach Artikel 72 Absatz 3 (nautische Veranstaltungen) und Artikel 73 (Sondertransporte).
-4 Sondervorschriften
+gestattet werden.264 Dies gilt nicht für Ausnahmen nach Artikel 72 Absatz 3 (nautische Veranstaltungen) und Artikel 73 (Sondertransporte).
+4 Sondervorschriften für den militärischen Schiffsverkehr sowie für Schiffsführer
 
-für den militärischen Schiffsverkehr sowie für Schiffsführer
 und Schiffe der Armee bleiben vorbehalten.
-
-225
-226
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-227 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-228 Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-229 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-67
-
-747.201.1
-Art. 164230
-
-Binnenschifffahrt
+Art. 164265
 
 Kontrolle durch die Eidgenössische Zollverwaltung
 
@@ -4785,22 +4993,45 @@ stellen melden der Oberzolldirektion die erstmalige Zulassung eines Schiffes.
 
 dungen nachzuprüfen.
 
-10
+259
+260
+261
+262
+263
+264
+265
 
-Schlussbestimmungen
+72
 
+Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
+Eingefügt durch Ziff. I der V vom 8. April 1998 (AS 1998 1476). Aufgehoben durch
+Ziff. I der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+747.201.1
+
+Verordnung
+
+10 Schlussbestimmungen
 Art. 165
 
 Vollzug
 
 1 Die Kantone vollziehen diese Verordnung.
 2 Soweit diese Verordnung ihm Aufgaben zuweist und keine besondere Regelung
+besteht, handelt für den Bund das Bundesamt für Verkehr.266
+3 Das Departement kann für die Durchführung dieser Verordnung Weisungen erlas-
 
-besteht, handelt für den Bund das Bundesamt für Verkehr.231
-3
-
-Das Departement kann für die Durchführung dieser Verordnung Weisungen erlassen. In der Regel hört es zuvor die betroffenen Fachleute und Kantone an.232
-
+sen. In der Regel hört es zuvor die betroffenen Fachleute und Kantone an.267
 Art. 166
 
 Übergangsbestimmungen
@@ -4808,150 +5039,251 @@ Art. 166
 1 Führerausweise, die vor dem 1. April 1979 erteilt waren, gelten weiter; sie müssen
 
 jedoch vor dem 1. April 1989 gegen einen Führerausweis nach Anhang 5 eingetauscht werden.
-2 ...233
-3 ...234
+2 ...268
+3 ...269
 4 Die am 1. Januar 1992 geänderten Artikel 109 Absatz 1 und 121 Absatz 1 gelten
 
 für Schiffe, die nach dem 1. Januar 1992 erstmals in Betrieb gesetzt wurden. Für
-Schiffe, die am 31. Dezember 1991 mit einem gültigen Schiffsausweis versehen waren, gelten sie sobald die Motoren ersetzt werden.235
+Schiffe, die am 31. Dezember 1991 mit einem gültigen Schiffsausweis versehen
+waren, gelten sie sobald die Motoren ersetzt werden.270
 5 Artikel 144 Absatz 5 gilt nur für schwimmende Geräte, die nach dem 1. Januar 1992
 
-bestellt wurden.236
-6 ...237
+bestellt wurden.271
+6 ...272
+7 ...273
+8 Schiffsausweise für Rafts, die vor Inkrafttreten der Änderung vom 8. April 1998
 
-230
-231
-232
-233
-234
-235
-236
-237
+ausgestellt wurden, behalten für höchstens weitere 15 Jahre nach Ausstellungsdatum
+ihre Gültigkeit, sofern die Betriebssicherheit des Rafts gewährleistet ist und die periodischen Kontrollen durchgeführt werden.274
 
-68
+266
+267
+268
+269
+270
+271
+272
+273
+274
 
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219).
 Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1089).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 Aufgehoben durch Ziff. I der V vom 9. März 2001 (AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Aufgehoben durch
+Ziff. I der V vom 9. März 2001 (AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
 
-Verordnung
-
-747.201.1
-
-7 ...238
-8
-
-Schiffsausweise für Rafts, die vor Inkrafttreten der Änderung vom 8. April 1998
-ausgestellt wurden, behalten für höchstens weitere 15 Jahre nach Ausstellungsdatum
-ihre Gültigkeit, sofern die Betriebssicherheit des Rafts gewährleistet ist und die periodischen Kontrollen durchgeführt werden.239
-
-9
-
-Artikel 123 Absatz 3quater und Absatz 7 gilt für Brennstoffanlagen auf Schiffen, die
-nach dem 1. Januar 1999 erstmalig in Betrieb genommen werden. Er gilt ausserdem
-für Brennstoffanlagen, die nach Inkrafttreten der Änderung vom 8. April 1998 umgebaut werden.240
-10
-
-Die Antriebsleistung in Schiffsausweisen, die vor dem Inkrafttreten der Änderung
-vom 8. April 1998 ausgestellt wurden, bleibt bis zum Wechsel des Motors/der Motoren unverändert.241
-11 Schiffsausweise von Sportbooten, die vor dem 1. Mai 2001 nach altem Recht für
-Vergnügungsschiffe erteilt wurden, bleiben gültig, sofern die Bestimmungen von
-Artikel 153 betreffend die Versicherungspflicht erfüllt sind. Nach Umbauten oder
-Erneuerungen, welche die Sicherheit wesentlich betreffen, ist ein neuer Ausweis
-auszustellen. Dabei unterliegen Sportboote hinsichtlich dieser Umbauten oder Erneuerungen den Bestimmungen des Abschnittes 46.242
-12 Sportboote, welche vor dem 1. Mai 2001 erstmals in der Schweiz in Verkehr
-gebracht wurden, müssen den Anforderungen des Abschnittes 46 nicht entsprechen,
-soweit nicht Mängel festgestellt werden, welche die Umwelt, die Gesundheit der
-Benützer oder anderer Personen nachteilig beeinflussen können. 243
-13 Sportboote, welche am 1. Mai 2001 bei einem in der Schweiz niedergelassenen
-Hersteller im Bau sind, sind von den Bestimmungen des Abschnitts 46 ausgenommen. Sie müssen aber vor dem 1. Januar 2002 beim Schweizerischen Bootbauerverband244 unter Angabe des Herstellers, des Bootstyps und der Baunummer registriert
-sein. Bei der Abnahme ist eine Bescheinigung über die fristgerechte Anmeldung des
-Sportbootes durch den Schweizerischen Bootbauerverband vorzulegen.245
-
-238
-239
-240
-241
-242
-243
-244
-245
-
-Eingefügt durch Ziff. I der V vom 11. Sept. 1991 (AS 1992 219). Aufgehoben durch Ziff.
-I der V vom 9. März 2001 (AS 2001 1089).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998
-1476).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-Schweizerischer Bootbauerverband, Geschäftsstelle, Postfach 74, 8117 Fällanden
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-
-69
+73
 
 747.201.1
 
 Binnenschifffahrt
 
+9 Artikel 123 Absatz 3quater und Absatz 7 gilt für Brennstoffanlagen auf Schiffen, die
+nach dem 1. Januar 1999 erstmalig in Betrieb genommen werden. Er gilt ausserdem
+für Brennstoffanlagen, die nach Inkrafttreten der Änderung vom 8. April 1998
+umgebaut werden.275
+10 Die Antriebsleistung in Schiffsausweisen, die vor dem Inkrafttreten der Änderung
+vom 8. April 1998 ausgestellt wurden, bleibt bis zum Wechsel des Motors/der Motoren unverändert.276
+11 Schiffsausweise von Sportbooten, die vor dem 1. Mai 2001 nach altem Recht für
+Vergnügungsschiffe erteilt wurden, bleiben gültig, sofern die Bestimmungen von
+Artikel 153 betreffend die Versicherungspflicht erfüllt sind. Nach Umbauten oder
+Erneuerungen, welche die Sicherheit wesentlich betreffen, ist ein neuer Ausweis
+auszustellen. Dabei unterliegen Sportboote hinsichtlich dieser Umbauten oder
+Erneuerungen den Bestimmungen des Abschnittes 46.277
+12 Sportboote, welche vor dem 1. Mai 2001 erstmals in der Schweiz in Verkehr
+gebracht wurden, müssen den Anforderungen des Abschnittes 46 nicht entsprechen,
+soweit nicht Mängel festgestellt werden, welche die Umwelt, die Gesundheit der
+Benützer oder anderer Personen nachteilig beeinflussen können.278
+13 Sportboote, welche am 1. Mai 2001 bei einem in der Schweiz niedergelassenen
+Hersteller im Bau sind, sind von den Bestimmungen des Abschnitts 46 ausgenommen. Sie müssen aber vor dem 1. Januar 2002 beim Schweizerischen Bootbauerverband279 unter Angabe des Herstellers, des Bootstyps und der Baunummer registriert
+sein. Bei der Abnahme ist eine Bescheinigung über die fristgerechte Anmeldung des
+Sportbootes durch den Schweizerischen Bootbauerverband vorzulegen.280
 14 Schiffe, die dem Geltungsbereich der EG-Richtlinie unterstehen und für welche
 die notwendige Konformitätserklärung nach Artikel 148j nicht vorliegt, können bis
-zum 1. Januar 2002 nach altem Recht als Vergnügungsschiff immatrikuliert werden.246
+zum 1. Januar 2002 nach altem Recht als Vergnügungsschiff immatrikuliert werden.281
 15 Schiffsausweise von Schiffen für den gewerbsmässigen Transport von höchstens
 zwölf Personen bleiben bis zum 31. Dezember 2007 gültig, sofern die vorgeschriebenen periodischen Prüfungen ohne Beanstandung erfolgen und die Bestimmungen
-von Artikel 153 betreffend die Versicherungspflicht erfüllt sind. Ab dem 1. Januar 2008 sind neue Schiffsausweise auszustellen. Dabei sind die Schiffe einer
-erneuten Abnahme zu unterziehen. Es gelten die Bestimmungen des Artikels 148
-Absatz 2.247
+von Artikel 153 betreffend die Versicherungspflicht erfüllt sind. Ab dem 1. Januar
+2008 sind neue Schiffsausweise auszustellen. Dabei sind die Schiffe einer erneuten
+
+275
+276
+277
+278
+279
+280
+281
+
+74
+
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 8. April 1998, in Kraft seit 15. Mai 1998
+(AS 1998 1476).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Schweizerischer Bootbauerverband, Geschäftsstelle, Postfach 74, 8117 Fällanden
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+
+Verordnung
+
+747.201.1
+
+Abnahme zu unterziehen. Es gelten die Bestimmungen des Artikels 148 Absätze 2
+und 3.282
 16 Artikel 143a gilt für alle Güterschiffe. Bei Güterschiffen, für die der Nachweis
 
 ausreichender Stabilität im Sinne von Artikel 143a nicht vorliegt, ist dieser bis spätestens zum 31. Dezember 2007 der zuständigen Behörde vorzulegen. Die zuständige Behörde kann Massnahmen zur Verbesserung der Stabilität vorschreiben. Die
 Artikel 146 Absätze 2–5, Artikel 146a und Artikel 147 gelten für Güterschiffe, welche nach dem 1. Mai 2001 erstmals in der Schweiz immatrikuliert werden. Für
 bestehende Güterschiffe gelten sie nur dann, wenn im Rahmen vom Umbauten oder
-Sanierungen die betroffenen Bereiche berührt werden.248
-17
+Sanierungen die betroffenen Bereiche berührt werden.283
+17 Die Kantone bezeichnen bis zum 30. April 2002 die nach Artikel 54 Absatz 2bis
 
-Die Kantone bezeichnen bis zum 30. April 2002 die nach Artikel 54 Absatz 2bis
-für das Drachensegeln freigegeben Wasserflächen auf ihrem Gebiet.249
+für das Drachensegeln freigegeben Wasserflächen auf ihrem Gebiet.284
+18 Internationale
 
+Fähigkeitskarten und internationale Fähigkeitsausweise, die bis
+zum Zeitpunkt der Inkraftsetzung der Änderung vom 2. Mai 2007285 im Ausland
+ausgestellt wurden, werden bis zum Ablauf der Gültigkeit anerkannt. Internationale
+Fähigkeitskarten und internationale Fähigkeitsausweise, die in der Schweiz ausgestellt wurden, werden auf Antrag des Ausweisinhabers von der ausstellenden Behörde in ein internationales Zertifikat für die Führer von Vergnügungsschiffen umgetauscht, sofern die Bedingungen des Artikels 90 erfüllt sind.286
+19 Güterschiffe, mit denen bis zum Zeitpunkt der Inkraftsetzung der Änderung vom
+2. Mai 2007 nachweislich gewerbsmässig Personen transportiert wurden und die nur
+vereinzelt zum Gütertransport eingesetzt werden, können noch bis zum
+31. Dezember 2014 für gewerbsmässige Personentransporte eingesetzt werden,
+sofern die vorgeschriebenen periodischen Prüfungen ohne Beanstandungen erfolgen
+und die Bestimmungen von Artikel 153 betreffend die Versicherungspflicht erfüllt
+sind. Ab dem 1. Januar 2015 gelten die Bestimmungen des Artikels 148 Absatz 4.287
+20 Nach Artikel 74 erteilte Bewilligungen für den Personentransport auf Güterschiffen bleiben bis zu ihrem Ablauf, jedoch längstens bis zum 31. Dezember 2010
+gültig. Danach dürfen Sie nur dann verlängert werden, wenn die Bedingungen des
+Artikels 74 erfüllt sind. Hinsichtlich der erforderlichen Ausweiskategorie für
+Schiffsführer kann die zuständige Behörde über den 31. Dezember 2010 hinaus in
+begründeten Ausnahmefällen eine weitere Friststreckung, jedoch längstens bis zum
+31. Dezember 2011, erteilen.288
+
+282
+283
+284
+285
+286
+287
+288
+
+Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1089).
+AS 2007 2275
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+75
+
+747.201.1
+
+Binnenschifffahrt
+
+21 Rettungskragen, Rettungskissen und Rettungsflosse dürfen nur durch Rettungsgeräte nach Artikel 134 Absatz 1 ersetzt werden. Sie sind spätestens bis zum
+31. Dezember 2012 zu ersetzen. In besonderen Fällen kann auf Antrag diese Frist
+durch die zuständige Behörde bis zum 31. Dezember 2017 verlängert werden.289
+22 Schiffsausweise von Schiffen die mit 2-Takt-Fremdzündungsmotoren angetrieben
+
+werden und für die weder eine Abgas-Typengenehmigung noch eine Konformitätserklärung nach der SAV290 vorliegt, bleiben bis zum 31. Dezember 2017 gültig. Ab
+dem 1. Januar 2018 dürfen Schiffe, die mit 2-Takt-Fremdzündungsmotoren angetrieben werden, nur noch dann verkehren, wenn diese Motoren den Bestimmungen
+der SAV entsprechen.291
+23 Abweichend von Artikel 96 Absatz 1 Buchstabe a und vorbehältlich der Bestimmungen der SAV, kann der Schiffsausweis für Vergnügungsschiffe oder Sportboote,
+welche im Rahmen eines Zuzugs des Schiffseigners oder -halters aus dem Ausland
+in die Schweiz eingeführt werden (Übersiedlungsgut), erteilt werden, wenn nachfolgende Bedingungen erfüllt werden:
+
+a.
+
+Sportboote, die vor dem 1. Mai 2001 hergestellt wurden, oder Vergnügungsschiffe haben die Baubestimmungen nach den Abschnitten 41 und 42 für
+Vergnügungsschiffe zu erfüllen. Wird für ein Sportboot nach Satz 1 eine
+gültige Konformitätserklärung sowie der Nachweis über die Prüfungen
+gemäss Artikel 100 Absatz 2 vorgelegt, so gelten die Bestimmungen des
+Abschnitts 46;
+
+b.
+
+Sportboote, die nach dem 30. April 2001 hergestellt wurden, haben die
+Bestimmungen des Abschnitts 46 zu erfüllen. Insbesondere muss eine gültige Konformitätserklärung sowie der Nachweis über die Prüfungen gemäss
+Artikel 100 Absatz 2 vorgelegt werden.292
+
+24 Schiffsführerausweise der Kategorie B, welche bis zum 30. November 2007
+ausgestellt wurden, sind spätestens bis zum 31. Dezember 2012 gegen neue Ausweise einzutauschen. Abhängig vom bisherigen Gültigkeitsbereich der Ausweiskategorie B werden folgende neuen Kategorien eingetragen:
+
+a.
+
+bis zu 60 Personen die neue Kategorie B I;
+
+b.
+
+mehr als 60 und bis zu 300 Personen die neue Kategorie B II/1;
+
+c.
+
+mehr als 300 Personen die neue Kategorie B II/2.
+
+Bis zum Umtausch darf der Ausweisinhaber Schiffe der Grösse führen, die er bis zu
+zum 30. November 2007 bereits geführt hat. Beantragt der Inhaber eines altrechtlichen Schiffsführerausweises die neue Kategorie B II/2, so hat er durch eine schriftliche Bescheinigung eines Schifffahrtsunternehmens nachzuweisen, dass er Fahrschiffe dieser Grösse als verantwortlicher Schiffsführer geführt hat. Auf die Vorlage
+289
+
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+290 SR 747.201.3
+291 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+292 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+76
+
+747.201.1
+
+Verordnung
+
+der Bescheinigung kann verzichtet werden, wenn der altrechtliche Ausweis zur
+Führung von Fahrgastschiffen mit mehr als 300 Personen berechtigt (Vermerk der
+zuständigen Behörde). Die Gültigkeit des neuen Ausweises ist auf das Gewässer zu
+beschränken, für das der altrechtliche Ausweis gültig war (Art. 81 Abs. 2).293
 Art. 167
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1979 in Kraft.
 
-246
+293
 
-Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-247 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-248 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
-249 Eingefügt durch Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001
-1089).
+Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
-70
+77
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 1250
+Anhang 1294
 (Art. 16, 17 und 105)
 
 Kennzeichen der Schiffe
@@ -5025,7 +5357,9 @@ M
 
 3. Besondere Kennzeichen
 
-250
+294
+
+78
 
 a.
 
@@ -5048,11 +5382,9 @@ Verfalljahres. Diese Ziffern sind weiss und 3 cm hoch.
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219) und Anhang 4 Ziff. 37
 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
 
-71
-
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 Beispiel:
 – Streifen rot
@@ -5070,13 +5402,13 @@ Beispiel:
 – Ziffern im Streifen
 weiss
 
-72
+79
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 2251
+Anhang 2295
 (Art. 18–32, 51, 58 und 71)
 
 Sichtzeichen der Schiffe
@@ -5110,18 +5442,18 @@ Tafeln oder Flaggen und Bälle:
 
 Tafel oder Flagge
 
-251
+295
+
+80
 
 Ball
 
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-73
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 Schiffe mit Maschinenantrieb
 Artikel 24 Absatz 1
@@ -5163,11 +5495,11 @@ Lichter geführt werden
 
 3
 
-74
+81
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 Buchstabe b
 weisses gewöhnliches Rundumlicht
@@ -5206,11 +5538,11 @@ weisses gewöhnliches Licht
 Seitenlichter und Hecklicht in einer dreifarbigen Laterne an der Mastspitze
 
 4c
-75
+82
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 Absatz 4
 wenn die Antriebsleistung nicht mehr als
@@ -5232,11 +5564,11 @@ weisses gewöhnliches Rundumlicht
 
 8
 
-76
+83
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 Absatz 2 Buchstabe a
 Seitenlichter:
@@ -5267,11 +5599,11 @@ Beleuchtung so, dass Umrisse erkennbar
 sind
 11
 
-77
+84
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 Kursschiffe
 Artikel 27 Buchstabe a
@@ -5293,7 +5625,8 @@ grüner Ball
 13
 Schutz gegen Wellenschlag
 Artikel 28 Buchstabe a
-zusätzlich zu den vorgeschriebenen Lichtern:
+zusätzlich zu den vorgeschriebenen
+Lichtern:
 rotes gewöhnliches Rundumlicht über
 weissem gewöhnlichem Rundumlicht
 14
@@ -5303,11 +5636,11 @@ Hälfte weiss ist
 
 15
 
-78
+85
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 oder
 zwei Flaggen, die obere rot,
@@ -5331,11 +5664,11 @@ weisse Rundumlichter als Bezeichnung
 der einzelnen Verankerungen
 19
 
-79
+86
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 gelbe Schwimmkörper als Bezeichnung
 der einzelnen Verankerungen
@@ -5354,17 +5687,17 @@ oder der Fischereiaufsicht
 
 23
 
-80
-
 wenn sie mit anderen Schiffen Verbindung
 aufnehmen wollen:
 Flagge, Buchstabe «K»
 (Flagge, deren Hälfte am Stock gelb, die
 andere Hälfte blau ist)
 
+87
+
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 Fischereischiffe
 Artikel 31 Absatz 1 Buchstabe a
@@ -5390,11 +5723,11 @@ Tafel, Buchstabe «A»
 weiss, die andere Hälfte blau ist)
 27
 
-81
+88
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 Absatz 2
 – beim Tauchen vom Gewässer aus
@@ -5417,11 +5750,11 @@ kreisförmiges Schwenken eines Lichtes
 
 31
 
-82
+89
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
 kreisförmiges Schwenken einer roten
 Flagge oder eines sonstigen geeigneten
@@ -5456,13 +5789,13 @@ wo nicht vorbeigefahren werden kann:
 
 35
 
-rote Flagge
+90
 
-83
+rote Flagge
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 oder
 – nach der Seite oder den Seiten,
@@ -5471,17 +5804,17 @@ zwei Flaggen übereinander, die obere rot,
 die untere weiss
 36
 
-84
-
 – nach der Seite oder den Seiten,
 wo nicht vorbeigefahren werden kann:
 rote Flagge
 
+91
+
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 3252
+Anhang 3296
 (Art. 34, 45, 51, 52, 56, 58, 63 und 64)
 
 Schallzeichen der Schiffe
@@ -5570,16 +5903,16 @@ und von Schiffen in Not»
 
 52 Abs. 1
 
-252
+296
 
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+92
 
-85
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 D. Zeichen bei unsichtigem Wetter
 Zeichen
@@ -5628,18 +5961,21 @@ drei kurze Töne (SOS)
 oder
 Glockenschläge
 
-86
-
-Verordnung
+93
 
 747.201.1
-Anhang 4253
+
+Binnenschifffahrt
+
+Anhang 4297
 (Art. 36–40)
 
 Schifffahrtszeichen
 Allgemeines
 
-253
+297
+
+94
 
 1.
 
@@ -5655,7 +5991,8 @@ wird, ist sie weiss zu bemalen.
 3.
 
 Kugelförmige und zylindrische, als Schwimmkörper ausgebildete Zeichen
-müssen einen Durchmesser von mindestens 40 cm, kegelförmige einen Basisdurchmesser von mindestens 45 cm haben.
+müssen einen Durchmesser von mindestens 40 cm, kegelförmige einen
+Basisdurchmesser von mindestens 45 cm haben.
 
 4.
 
@@ -5666,14 +6003,14 @@ einen Durchmesser von mindestens 30 cm, kegelförmige einen Basisdurchmesser von
 
 Die Schifffahrtszeichen können angeleuchtet werden.
 
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219) und Ziff. II Abs. 2 der
+V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-87
+Verordnung
 
 747.201.1
 
-I. Sichtzeichen254
+I. Sichtzeichen298
 A. Verbotszeichen
 A.1
 
@@ -5696,15 +6033,11 @@ A.4
 
 Verbot des Fahrens mit Segelschiffen
 
-254
-
-88
+298
 
 Farblegende siehe am Ende der Ziff. I dieses Anhangs.
 
-Binnenschifffahrt
-
-Verordnung
+95
 
 747.201.1
 
@@ -5726,9 +6059,11 @@ A.8
 
 Ankerverbot
 
-89
+96
 
-747.201.1
+Binnenschifffahrt
+
+Verordnung
 
 A.9
 
@@ -5753,13 +6088,15 @@ A.13
 Durchfahrt verboten, aber Weiterfahrt
 vorbereiten
 
-90
+747.201.1
 
-Binnenschifffahrt
-
-Verordnung
+97
 
 747.201.1
+
+A.14
+
+Badeverbot
 
 B. Gebotszeichen
 B.1
@@ -5781,13 +6118,18 @@ B.4
 
 Gebot, ein Schallzeichen zu geben
 
+98
+
+Binnenschifffahrt
+
+Verordnung
+
 B.5
+
+747.201.1
 
 Gebot, besondere Vorsicht walten zu lassen
 
-91
-
-747.201.1
 C. Zeichen für Einschränkungen
 C.1
 
@@ -5802,20 +6144,16 @@ C.3
 
 Das Fahrwasser ist eingeengt; die Zahl auf
 dem Zeichen gibt den Abstand in Metern (m) an,
-in dem sich Schiffe vom Ufer entfernt halten sollen
+in dem sich Schiffe vom Ufer entfernt halten
+sollen
 
 C.4
 
 Begrenzte Wassertiefe
 
-92
-
-Binnenschifffahrt
-
-Verordnung
+99
 
 747.201.1
-
 D. Empfehlende Zeichen
 D.1
 
@@ -5829,9 +6167,6 @@ D.2
 Empfehlung, sich auf der mit «grün»
 bezeichneten Fahrwasserseite zu halten
 
-93
-
-747.201.1
 E. Hinweiszeichen
 E.1
 
@@ -5845,6 +6180,12 @@ E.3
 
 Erlaubnis zum Ankern
 
+100
+
+Binnenschifffahrt
+
+Verordnung
+
 E.4
 
 Erlaubnis zum Festmachen
@@ -5857,11 +6198,9 @@ E.5bis
 
 Erlaubnis zum Fahren mit Segelbrettern
 
-94
+E.5ter
 
-Binnenschifffahrt
-
-Verordnung
+Erlaubnis zum Fahren mit Drachensegelbrettern
 
 E.6
 
@@ -5870,6 +6209,12 @@ Empfohlene Fahrrichtung
 E.7
 
 Nicht freifahrende Fähre
+
+747.201.1
+
+101
+
+747.201.1
 
 E.8
 
@@ -5883,12 +6228,6 @@ E.10
 
 Stelle zum Auswassern von Schiffen
 
-747.201.1
-
-95
-
-747.201.1
-
 E.11
 
 Ende eines Verbotes oder Gebotes
@@ -5897,7 +6236,7 @@ E.12
 
 Hochspannungs-Freileitung
 
-96
+102
 
 Binnenschifffahrt
 
@@ -5928,7 +6267,7 @@ werden unter dem Schifffahrtszeichen angebracht.
 Beispiel:
 Anhalten zwecks Zollabfertigung
 
-97
+103
 
 747.201.1
 G. Kennzeichnung der Untiefen und anderer Hindernisse
@@ -5954,7 +6293,8 @@ Zylinder
 Kegel
 
 Beispiel:
-Bezeichnung eines Fahrwassers in untiefem Gebiet
+Bezeichnung eines Fahrwassers in
+untiefem Gebiet
 – auf der vom Gewässer aus gesehen
 rechten Seite:
 grüne Kegel
@@ -5962,7 +6302,7 @@ grüne Kegel
 linken Seite:
 rote Zylinder
 
-98
+104
 
 Binnenschifffahrt
 
@@ -5993,9 +6333,10 @@ nach unten.
 Beispiel:
 Ausgedehnte Untiefe
 Die Zeichen zeigen an, dass sich im
-nördlichen und im westlichen Quadrant tiefes Wasser befindet.
+nördlichen und im westlichen
+Quadrant tiefes Wasser befindet.
 
-99
+105
 
 747.201.1
 H. Sturmwarnzeichen
@@ -6007,7 +6348,7 @@ H.2
 
 Sturmwarnung
 
-100
+106
 
 Binnenschifffahrt
 
@@ -6064,13 +6405,13 @@ Glocke
 oder
 heulen mit einer Sirene
 
-101
+107
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 5255
+Anhang 5299
 (Art. 84 Abs. 1)
 
 Schiffsführerausweis
@@ -6140,9 +6481,9 @@ gelten ab dem 1. Januar 2003 die Bestimmungen dieses Anhanges. Neue
 Ausweise nach den Bestimmungen dieses Anhanges können ab dem 1. März
 2002 ausgestellt werden.
 
-255
+299
 
-102
+108
 
 Fassung gemäss Ziff. I der V des UVEK vom 29. Jan. 2002, in Kraft seit 1. März 2002
 (AS 2002 545).
@@ -6232,9 +6573,9 @@ Muster 1
 Schiffsführerausweis für Schiffsführer
 eidgenössisch konzessionierter Schifffahrtsunternehmen
 
-103
+109
 
-104
+110
 2
 
 Bern,
@@ -6389,7 +6730,7 @@ Muster 2
 
 Schiffsführerausweis der Kantone
 
-105
+111
 
 den
 le
@@ -6466,7 +6807,7 @@ Unterschrift des Inhabers
 Signature du titulaire
 Firma del titolare
 
-106
+112
 A
 
 Name, Vornamen
@@ -6484,61 +6825,203 @@ Binnenschifffahrt
 
 Verordnung
 
-Anhang 6
+Anhang 6300
 (Art. 90 und 91)
 
-Internationale Dokumente256
-1. Internationale Fähigkeitszeugnisse schweizerischen Ursprungs
-a.
+Internationale Dokumente
+Die Ausweise gemäss Muster 1 und 2 dieses Anhangs haben die Abmessungen
+105 × 75 mm. Sie werden ausgestellt gemäss Norm ISO/CEI 7810.
+Der Ländercode hat dem Code ISO ALPHAn2 zu entsprechen.
+Muster 1, Seiten 1 und 4
+Bedingungen:
 
-Für Inhaber schweizerischer Ausweise der Kategorien A, B und C ist im
-Zeugnis auf Seite 2 für die Kategorie M im freien, mittleren Feld der Buchstabe a und im freien Feld rechts die Zahl 1 zu setzen. Der freie Teil des Feldes rechts ist zu streichen.
+SCHEIZERISCHE EIDGENOSSENSCHAFT
+CH
+INTERNATIONAL CERTIFICATE
+FOR OPERATORS
+OF PLEASURE CRAFT
+in conformity with resolution No 40. of the Working
+Party on Inland Water Transport
+United Nations Economic Commission for Europe
 
-b.
+INTERNATIONALES ZERTIFIKAT
+FÜR FÜHRER
+VON SPORT- UND FREIZEITSCHIFFEN
+in Übereinstimmung mit der Resolution Nr. 40 der
+Arbeitsgruppe Transport auf Wasserstrassen Wirtschaftskommission der Vereinten Nationen für Europa
 
-Für Inhaber schweizerischer Ausweise der Kategorie D ist im Zeugnis auf
-Seite 2 für die Kategorie S im freien, mittleren Feld der Buchstabe a und im
-freien Feld rechts die Zahl 1 zu setzen. Der freie Teil des Feldes rechts ist zu
-streichen.
+300
 
-c.
+Fassung gemäss Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275, 2008 3211).
 
-Für Bewerber um ein Zeugnis zur Führung von Schiffen, für die nach dieser
-Verordnung kein Führerausweis erforderlich ist, werden im Zeugnis auf Seite 2 alle freien Felder gestrichen.
-
-2. Internationale Fähigkeitszeugnisse und -karten ausländischen Ursprungs
-
-256
-
-a.
-
-Ausländische Zeugnisse werden von einer Behörde oder von durch diese betraute Organisationen ausgestellt. In einzelnen Staaten befasst sich die Behörde nicht mit der VergnügungsSchifffahrt. In diesen Fällen wird durch
-qualifizierte Organisationen anstelle des Fähigkeitszeugnisses die internationale Fähigkeitskarte ausgestellt.
-
-b.
-
-Die Dokumente werden in den Amtssprachen der Staaten ausgefertigt. Ist
-weder französisch noch englisch Amtssprache, muss zusätzlich mindestens
-eine dieser Sprachen verwendet werden, zumindest für den Titel. Die Dokumente tragen auf Seite 1 in der rechten oberen Ecke das Unterscheidungszeichen des Ausgabestaates.
-
-c.
-
-Um gültig zu sein, müssen die Dokumente vollständig ausgefüllt sein. Ganz
-oder teilweise freie Felder sind nicht zulässig. Andere als die in der Liste des
-Bundesamtes für Verkehr aufgeführten ausstellenden Organe werden nicht
-anerkannt.
-
-Die in diesem Anhang enthaltenen Muster werden in der SR nicht mehr wiedergegeben.
-Siehe die Publikation in AS 1979 337.
-
-107
+113
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 7257
-(Art. 97 Abs. 1)
+Muster 1, Seiten 2 und 3
+Ausweis Nr.
+Gültig für
+Schiffbare
+Wasserstrassen*)
+
+Küstengewässer*)
+
+Sport- und Freizeitschiff unter Motor/Segel*)
+mit folgenden Limiten
+Unterschrift des Inhabers:
+
+Länge, Schiffsgewicht
+beladen, Leistung*)
+
+(Nur gültig mit Unterschrift des Ausweisinhabers)
+
+Länge, Schiffsgewicht
+beladen, Leistung*)
+
+Name:
+Ort und Datum der Geburt:
+
+Ausstellungsdatum
+
+Nationalität:
+
+Gültig bis
+
+Adresse:
+ausgestellt durch:
+zugelassen durch:
+*) nicht zutreffendes streichen
+
+Muster 2, Vorderseite
+INTERNATIONALES ZERTIFIKAT FÜR FÜHRER
+VON SPORT- UND FREIZEITSCHIFFEN
+SCHWEIZERISCHE EIDGENOSSENSCHAFT
+1.
+2.
+3.
+4.
+7.
+
+8.
+
+114
+
+6.
+
+CH
+
+747.201.1
+
+Verordnung
+
+9.
+10.
+
+I
+
+C
+
+M
+
+S
+
+11.
+12.
+13.
+14.
+15.
+
+5.
+
+115
+
+747.201.1
+
+Binnenschifffahrt
+
+Muster 2, Rückseite
+INTERNATIONAL CERTIFICATE FOR OPERATORS
+OF PLEASURE CRAFT
+(Resolution No. 40 of the UN/ECE Working Party on Inland Water Transport)
+
+INTERNATIONALES ZERTIFIKAT FÜR FÜHRER VON
+SPORT- UND FREIZEITSCHIFFEN
+(Resolution Nr. 40 der Arbeitsgruppe Transport auf Wasserstrassen der
+Wirtschaftskommission der Vereinten Nationen für Europa)
+
+1.
+
+Namen des Ausweisinhabers
+
+2.
+
+Weitere Namen des Ausweisinhabers
+
+3.
+
+Ort und Datum der Geburt
+
+4.
+
+Datum der Ausstellung
+
+5.
+
+Ausweis Nr.
+
+6.
+
+Foto des Ausweisinhabers
+
+7.
+
+Unterschrift des Ausweisinhabers
+
+8.
+
+Adresse des Ausweisinhabers
+
+9.
+
+Nationalität des Ausweisinhabers
+
+10.
+
+Gültig für I (schiffbare Binnenwasserstrassen), C (Küstengewässer),
+M (Motorboote) und S (Segelboote)
+
+11.
+
+Schiff, das folgende Limiten nicht übersteigt (Länge, beladenes
+Schiffsgewicht, Leistung)
+
+12.
+
+Gültig bis
+
+13.
+
+Ausgestellt durch
+
+14.
+
+Zugelassen durch
+
+15.
+
+Auflagen
+
+116
+
+747.201.1
+
+Verordnung
+
+Anhang 7301
+(Art. 97 Abs. 1 und 106)
 
 Schiffsausweise
 1.
@@ -6588,7 +7071,9 @@ Inhalt der Schiffsausweise
 2.1
 
 Schiffsausweise für die ordentliche Zulassung von Schiffen unter kantonaler
-Aufsicht werden nach dem Muster 1 ausgestellt.
+Aufsicht sowie Bewilligungen für Schiffe mit ausländischem Standort
+werden nach dem Muster 1 ausgestellt. Bewilligungen für Schiffe mit ausländischem Standort werden als solche durch einen entsprechenden Vermerk
+im Ausweis gekennzeichnet.
 
 2.2
 
@@ -6596,21 +7081,21 @@ Ausweise für Schiffe eidgenössisch konzessionierter Schifffahrtsunternehmen we
 
 2.3
 
-Schiffsausweise für Schiffe, für die keine Zollveranlagung durchgeführt
-wurde, und Kollektiv-Schiffsausweise werden nach dem Muster 1 ausgestellt; sie werden als solche durch einen entsprechenden Vermerk im Ausweis gekennzeichnet. Die Muster 2 und 4 finden keine Anwendung mehr;
-ihre Abbildung entfällt.
+Schiffsausweise für unverzollte Schiffe und Kollektiv-Schiffsausweise
+werden nach dem Muster 1 ausgestellt; sie werden als solche durch einen
+entsprechenden Vermerk im Ausweis gekennzeichnet.
 
-257
-
-108
+301
 
 Fassung gemäss Ziff. I der V des UVEK vom 29. Jan. 2002 (AS 2002 545). Bereinigt
-gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai
-2007 (SR 631.01).
+gemäss Anhang 4 Ziff. 37 der Zollverordnung vom 1. Nov. 2006 (SR 631.01) und Ziff. II
+Abs. 2 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-Verordnung
+117
 
 747.201.1
+
+Binnenschifffahrt
 
 3.
 
@@ -6628,11 +7113,9 @@ gelten ab dem 1. Januar 2003 die Bestimmungen dieses Anhanges. Neue
 Ausweise nach den Bestimmungen dieses Anhanges können ab dem 1. März
 2002 ausgestellt werden.
 
-109
+118
 
 4
-
-110
 
 Ausrüstung - Equipement - Armamento
 
@@ -6694,15 +7177,18 @@ Confederazione svizzera
 
 Rilasciata da:
 
-747.201.1
-Binnenschifffahrt
+Verordnung
 
+747.201.1
 Muster 1
 
 Schiffsausweis für die ordentliche Zulassung von Schiffen unter
 kantonaler Aufsicht, Kollektivschiffsausweis und Schiffsausweis
 für Schiffe, für die keine Zollveranlagung durchgeführt wurde
 
+119
+
+120
 Marca & tipo motore
 Motore No
 Potenza
@@ -6830,18 +7316,18 @@ Wohnsitz
 
 2
 
+747.201.1
+Binnenschifffahrt
+
 Verordnung
 
 747.201.1
 
-111
-
-747.201.1
-
-Binnenschifffahrt
-
 Schiffsausweis für Schiffe eidgenössisch
 konzessionierter Schifffahrtsunternehmen
+
+Muster 3
+
 Schweizerische Eidgenossenschaft
 Confédération suisse
 Confederazione svizzera
@@ -6849,11 +7335,9 @@ für das
 pour le
 per il
 
-Muster 3
 Schiffsausweis
 Permis de navigation
 Licenza di navigazione
-
 Eigentum
 Propriété de
 Proprietà di
@@ -7007,31 +7491,29 @@ Der Chef
 Le chef
 Il capo
 
-112
-
 ______________________________________
 
-747.201.1
-
-Verordnung
-
-Anhang 8
-(Art. 105 und 106)
-
-Bewilligung für Schiffe mit ausländischem Standort258
-
-258
-
-Das in diesem Anhang enthaltene Muster wird in der SR nicht mehr wiedergegeben.
-Siehe die Publikationen in AS 1979 337, 1992 219.
-
-113
+121
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 9259
+Anhang 8302
+(Art. 105 und 106)
+
+302
+
+122
+
+Aufgehoben durch Ziff. II Abs. 1 der V vom 2. Mai 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 2275).
+
+747.201.1
+
+Verordnung
+
+Anhang 9303
 (Art. 156)
 
 Versicherungsdokumente
@@ -7090,18 +7572,17 @@ Ausserverkehrsetzung (AV):
 Datum:
 Mutationsgrund:
 
-259
-
-114
+303
 
 Fassung gemäss Ziff. I der V des UVEK vom 24. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4211).
 
-Verordnung
-
-4.
+123
 
 747.201.1
+4.
+
+Binnenschifffahrt
 
 Die Versicherer dürfen die Versicherungsausweise nach bisherigem Recht
 noch bis 30. Juni 2004 verwenden.
@@ -7136,13 +7617,13 @@ Die Versicherer dürfen für die Meldung über Aussetzen oder Aufhören der
 Versicherung das Formular nach bisherigem Recht noch bis 31. März 2004
 verwenden.
 
-115
+124
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
-Anhang 10260
+Anhang 10304
 (Art. 109)
 
 Messung des Betriebsgeräusches an Schiffen mit Maschinenantrieb
@@ -7177,16 +7658,16 @@ Für Messungen des Betriebsgeräusches der Typenprüfungskommission und bei
 Abnahmen dürfen nur Präzisions-Schallpegelmesser oder gleichwertige Messsysteme verwendet werden, die der Empfehlung Nr. 651, Klasse 1 der Internationalen Elektrotechnischen Kommission (IEC), genügen.
 Die Messungen werden mit der Schallpegelbewertung nach Kurve A und mit der
 Zeitbewertung «fast/schnell» durchgeführt.
-Es dürfen nur Messgeräte verwendet werden, die durch das Bundesamt für Messwesen typengeprüft sind. Die Geräte sind vor jeder Messung mit einem typengeprüften, akustischen Kalibrator zu justieren. Schallpegelmesser und Eichschall260
-
-116
+Es dürfen nur Messgeräte verwendet werden, die durch das Bundesamt für Messwesen typengeprüft sind. Die Geräte sind vor jeder Messung mit einem typengeprüften, akustischen Kalibrator zu justieren. Schallpegelmesser und Eichschall304
 
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219) und II Abs. 2 der V
 vom 8. April 1998, in Kraft seit 15. Mai 1998 (AS 1998 1476).
 
-Verordnung
+125
 
 747.201.1
+
+Binnenschifffahrt
 
 quellen müssen alle zwei Jahre durch das Bundesamt für Messwesen oder durch eine
 anerkannte Kalibrierstelle kontrolliert werden.
@@ -7217,18 +7698,19 @@ Messung von den Geräten abgelesenen Werte um 1 dB(A) zu verringern.
 Liegt dieser Wert höher als der zulässige Pegel, ist eine Messserie mit je zwei
 Durchfahrten in beiden Richtungen durchzuführen. In diesem Fall ist der zweithöchste Messwert massgebend.
 
-117
-
-747.201.1
-
-118
-
-Binnenschifffahrt
+126
 
 Verordnung
 
 747.201.1
-Anhang 11261
+
+127
+
+747.201.1
+
+Binnenschifffahrt
+
+Anhang 11305
 (Art. 139)
 
 Zulässige Antriebsleistung der Vergnügungsschiffe
@@ -7239,21 +7721,23 @@ Die zulässige Antriebsleistung der Vergnügungsschiffe, deren Länge mindestens
 2.
 
 Die zulässige Antriebsleistung (N) der Vergnügungsschiffe mit einer Länge
-von 3 bis 6,5 m errechnet sich nach der Formel:
-( LxB) + 2 G
-c
-In der Formel bedeutet:
-N die zulässige Antriebsleistung in Kilowatt (kW);
-L die Länge des Schiffskörpers nach Artikel 2 Buchstabe 1 in dm;
-B die Breite des Schiffes, gemessen am Spiegel in der Tiefladewasserlinie
-in dm;
-G das Gewicht des Schiffes in kg, wobei für Schiffe mit eingebauten Motoren das Gewicht mit Motoren, für Schiffe mit Aussenbordmotoren das
-Gewicht ohne Motoren massgebend ist;
-c
-den Beiwert nach Tabelle.
-
+von 3 bis 6,5 m errechnet sich nach der Formel
 N=
 
+(L ⋅ B) + 2G
+c
+
+In der Formel bedeutet:
+N die zulässige Antriebsleistung in kW;
+L die Länge des Schiffskörpers nach Artikel 2 Buchstabe b Ziffer 2 in
+dm;
+B die Breite des Schiffes, gemessen am Spiegel in der Tiefladewasserlinie
+in dm;
+G das Gewicht des Schiffes in kg, wobei für Schiffe mit eingebauten
+Motoren das Gewicht mit Motoren, für Schiffe mit Aussenbordmotoren
+das Gewicht ohne Motoren massgebend ist;
+c
+den Beiwert gemäss Tabelle.
 Schiffsart
 
 c
@@ -7266,7 +7750,9 @@ Schiffe mit einer Länge von mehr als 4 m bis 6,5 m
 
 3.
 
-261
+305
+
+128
 
 – Gleitboote mit eingebauten Motoren
 
@@ -7283,16 +7769,13 @@ mit eingebauten Motoren
 
 Die errechnete Antriebsleistung wird auf die erste Dezimale auf- oder abgerundet.
 
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219) und Ziff. II Abs. 2 der
+V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-119
+Verordnung
 
 747.201.1
-
-Binnenschifffahrt
-
-Anhang 12 262
+Anhang 12306
 (Art. 100)
 
 Bestimmung der Segelfläche
@@ -7324,6 +7807,9 @@ Das Grossegeldreieck errechnet sich nach der Formel:
 02 = c 2 2 (m 2 )
 2
 In der Formel bedeutet:
+
+306
+
 12
 
 die Länge des Grossbaumes vom Baumlümmel bis Mitte Vermessungsmarke. Fehlt eine solche Marke, wird bis zum Befestigungspunkt des Grosssegels am Baum gemessen;
@@ -7334,16 +7820,14 @@ die Höhe, gemessen von der Mitte der unteren bis zur Mitte der oberen
 Vermessungsmarke. Fehlen solche Marken, wird die Höhe vom Baumlümmel bis zum Schäkel des vollständig gehissten Grossfalls gemessen; ist der
 Baum der Höhe nach verstellbar, wird bei seiner mittleren Stellung gemessen.
 
-262
-
-120
-
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
 
-Verordnung
+129
 
 747.201.1
+
+Binnenschifffahrt
 
 4. Besondere Segelformen
 Die Bestimmung der Segelfläche im Falle besonderer Takelungen wird im Einzelfall
@@ -7351,28 +7835,29 @@ festgelegt.
 5. Überrundung der Segel
 Überrundung der Lieks wird nicht berücksichtigt.
 
-121
+130
+
+747.201.1
+
+Verordnung
+
+Anhang 13307
+(Art. 143)
+
+Einsenkungsmarken
+
+307
+
+Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+
+131
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 13263
-(Art. 143)
-
-Einsenkungsmarken
-
-263
-
-122
-
-Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-
-Verordnung
-
-747.201.1
-Anhang 14
+Anhang 14308
 (Art. 144 und 145)
 
 Freibordrechnung für Güterschiffe mit Sprung
@@ -7381,34 +7866,37 @@ und Aufbauten
 
 Der Freibord der Güterschiffe mit Sprung und Aufbauten errechnet sich
 nach der Formel:
-k × se1 + k 2 × se2
-F = Fo × (1 − c) − 1
+k ⋅ se + k ⋅ se
+F = Fo ⋅ (1 − c ) − 1 1 2 2
 15
-Σ le
+
+wobei
+c=
+
 3 le1
 3 le 2
-wobei: c =
+∑ le
+; k1 = 1 −
 und k 2 = 1 −
-; k1 = 1−
 L
 L
 L
+
 In der Formel bedeutet:
 Fo den Freibord nach Artikel 144 Absatz 2 in cm;
 c
-den Korrekturfaktor für die Aufbauten;
+den Korrekturfakor für die Aufbauten;
 k1 den Korrekturfaktor für den Sprung vorn;
 k2 den Korrekturfaktor für den Sprung hinten;
 se1 den wirksamen Sprung vorn in cm;
-se2 den wirksamen Sprung hinten in cm;
+se2 den Wirksamen Sprung hinten in cm;
 le die wirksame Länge der einzelnen Aufbauten in m;
 Σ le die wirksame Länge aller Aufbauten in m;
 le1 die wirksame Länge der vorderen Aufbauten, soweit diese zwischen
-dem vorderen Schiffsende und 0,25 L von diesem Ende liegen, in m;
+dem vorderen Schiffsende und 0,35 L von diesem Ende liegen, in m;
 le2 die wirksame Länge der hinteren Aufbauten, soweit diese zwischen
 dem hinteren Schiffsende und 0,25 L von diesem Ende liegen, in m;
-L die Länge des Schiffskörpers nach Artikel 2 Buchstabe 1.
-
+L die Länge des Schiffskörpers nach Artikel 2 Buchstabe b Ziffer 2.
 2.
 
 Der wirksame Sprung errechnet sich nach der Formel:
@@ -7419,11 +7907,16 @@ den tatsächlich vorhandenen Sprung am betreffenden Schiffsende in
 cm;
 p den Beiwert als Funktion von x/L, wobei x der Abstand vom Schiffsende bis zum Punkt ist, wo der Sprung 0,25 s beträgt.
 
-123
+308
+
+132
+
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
 x/L
 
@@ -7457,21 +7950,23 @@ Für Zwischenwerte x/L wird p durch lineare Interpolation bestimmt.
 Der für s eingesetzte Wert darf jedoch
 – vorn
 für Zone 2
-200 cm
 für Zone 3
-100 cm
 – hinten
 für Zone 2
+für Zone 3
+
+200 cm
+100 cm
 100 cm
 50 cm
-für Zone 3
+
 nicht überschreiten.
 Ist k2 × se2 grösser als k1 × se1, so wird für k2 × se2 der Wert k1 × se1 eingesetzt.
 3.
 
 Die wirksame Länge der einzelnen Aufbauten errechnet sich nach der Formel:
-h
 b
+h
 le = 1 × (2,5 ×
 − 1,5) ×
 0,6 H
@@ -7484,8 +7979,8 @@ B′ die Breite des Schiffes auf halber Länge des betreffenden Aufbaus in
 m;
 h die mittlere Höhe des betreffenden Aufbaus über Deck in m;
 Für Luken ergibt sich h jedoch, indem die Höhe des Sülls um den halben Sicherheitsabstand nach Art. 145 Abs. 1 reduziert wird.
-Der für h eingesetzte Wert darf für Zone 2 0,72 m und für Zone 3 0,36
-m keinesfalls überschreiten.
+Der für h eingesetzte Wert darf für Zone 2 0,72 m und für Zone 3
+0,36 m keinesfalls überschreiten.
 H die charakteristische Wellenhöhe. Sie beträgt
 für Zone 2
 1,20 m
@@ -7493,11 +7988,17 @@ für Zone 3
 0,60 m
 Wenn
 
-4.
-
 b
 kleiner ist als 0,6, wird die wirksame Länge le gleich Null.
 B′
+
+133
+
+747.201.1
+
+4.
+
+Binnenschifffahrt
 
 Die Erhöhung des Sicherheitsabstandes nach Artikel 145 Absatz 2 b richtet
 sich nach dem Verhältnis der Laderaumbreite an Deck (b) zur Schiffsbreite
@@ -7541,32 +8042,27 @@ in Zone 3
 20
 
 Für Zwischenwerte b/B wird die Erhöhung durch lineare Interpolation bestimmt.
-124
+5.
+
+Die Freibordrechnung ist nach folgenden Muster durchzuführen:309
+...
+
+309
+
+134
+
+Die in dieser Ziff. enthaltenen Muster werden in der SR nicht mehr wiedergegeben.
+Siehe die Publikation in AS 1979 337.
 
 Verordnung
 
-5.
-
 747.201.1
-
-Die Freibordrechnung ist nach folgenden Muster durchzuführen:264
-...
-
-264
-
-Die in dieser Ziff. enthaltenen Muster werden in der SR nicht mehr wiedergegeben. Siehe
-die Publikation in AS 1979 337.
-
-125
-
-747.201.1
-
-Binnenschifffahrt
-
-Anhang 15265
+Anhang 15310
 (Art. 132)
 
 Mindestausrüstung
+Auf kennzeichnungspflichtigen Schiffen sind Rettungsmittel nach Artikel 134 oder
+134a mitzuführen. Dazu kommen die nachfolgend aufgeführten Ausrüstungsgegenstände.
 1. Ruderboote
 
 – Schöpfer oder Eimer
@@ -7602,21 +8098,21 @@ kann
 
 – Anker mit Trosse oder Kette
 – Tauwerk
-– Lenzpumpe
-– Eimer
-– Bootshaken
-265
-
-126
+310
 
 Bereinigt gemäss Ziff. II der V vom 11. Sept. 1991 (AS 1992 219), Ziff. II Abs. 2 der
-V vom 8. April 1998 (AS 1998 1476) und Ziff. II Abs. 1 vom 9. März 2001, in Kraft seit
-1. Mai 2001 (AS 2001 1089).
+V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 vom 9. März 2001 (AS 2001 1089)
+und Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-Verordnung
+135
 
 747.201.1
 
+Binnenschifffahrt
+
+– Lenzpumpe
+– Eimer
+– Bootshaken
 – Ruder oder Paddel, sofern das Schiff damit fortbewegt oder gesteuert werden
 kann
 – Notflagge
@@ -7639,9 +8135,7 @@ Fussnote zu den Ziffern 3–6
 Kocheinrichtung vorhanden ist.
 
 7. Rafts
-1
-
-Auf Rafts oder zusammen fahrenden Konvois sind mitzuführen:
+1 Auf Rafts oder zusammen fahrenden Konvois sind mitzuführen:
 
 – 1 wasserdicht verpackter Verbandskasten (für maximal fünf Rafts);
 – 1 Wurfsack mit mindestens 20 m langem schwimmfähigem Seil (minimaler
@@ -7649,28 +8143,27 @@ Durchmesser 8 mm);
 – 1 Kappmesser (jeder Bootsführer);
 – 1 Bergeleine, ca. 3 m lang (jeder Bootsführer);
 – 1 Typenschild mit Angaben über den Hersteller, das Herstellungsjahr, die Baunummer, den Bootstyp sowie den Nenndruck der Luftkammern.
-2
+2 Jede Person an Bord eines Rafts trägt folgende Ausrüstung:
 
-Jede Person an Bord eines Rafts trägt folgende Ausrüstung:
-
-– 1 gut passende Schwimmweste mit mindestens 75 N Auftrieb für erwachsene Personen, für Kinder kann der Auftrieb angemessen verringert werden; die Weste
+– 1 gut passende Schwimmweste mit mindestens 75 N Auftrieb für erwachsene
+Personen, für Kinder kann der Auftrieb angemessen verringert werden; die Weste
 muss ein leicht bedienbares Verschlusssystem aufweisen;
 – 1 gut passender Helm (in der Regel bei Einsatz auf Wildwasser der Stufe III**
 oder höher);
 – 1 Kälteschutzanzug (in der Regel bei Einsatz auf Wildwasser der Stufe III** oder
 höher oder Wassertemperaturen unter 15° C);
 – 1 Paddel (für jede Person, die aktiv raftet).
+
+136
+
+Verordnung
+
+747.201.1
+
 Fussnote zur Ziffer 7
 ** Als Richtlinie für die Einteilung der Wildwasser in verschiedene Schwierigkeitsgrade gilt
 die Gewässerkarte des Touring Club der Schweiz. Da die Einteilung der Gewässer von
 verschiedenen Faktoren abhängt, die u. a. tages- und jahreszeitlichen Veränderungen
-
-127
-
-747.201.1
-
-Binnenschifffahrt
-
 unterworfen sind, hat sich jeder Bootsführer vor Antritt der Fahrt über das Gewässer zu
 informieren und eine den Umständen angepasste, geeignete Ausrüstung für alle Bootsinsassen zu wählen.
 Die Gewässerkarte kann beim Touring Club der Schweiz, Rad+Freizeit, Postfach 176,
@@ -7678,10 +8171,12 @@ Die Gewässerkarte kann beim Touring Club der Schweiz, Rad+Freizeit, Postfach 17
 
 8 Schiffe für den gewerbsmässigen Transport von höchstens zwölf Personen
 
+311
+
 –
 
 Anker mit Trosse oder Kette gemäss den Bestimmungen des Artikels 38 der
-Schiffbauverordnung vom 14. März 1994266 und der Ausführungsbestimmungen;
+Schiffbauverordnung vom 14. März 1994311 und der Ausführungsbestimmungen;
 
 –
 
@@ -7723,66 +8218,67 @@ Kompass;
 
 Ersatzlichter.
 
-266
-
-128
-
 SR 747.201.7
 
-Verordnung
-
-747.201.1
-Anhang 16
-
-...
-
-129
+137
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 17267
+Anhang 16
+
+...
+
+138
+
+Verordnung
+
+747.201.1
+Anhang 17312
 (Art. 129)
 
 Flüssiggasanlagen
 Erstellung, Betrieb und Unterhalt richten sich nach der Richtlinie Flüssiggas, Teil 4,
-Verwendung von Flüssiggas auf Schiffen, Ausgabe 1.89268
+Verwendung von Flüssiggas auf Schiffen, Ausgabe 1.89313
 
-267
+312
 
-Eingefügt durch Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-268 Herausgeber: EKAS
+Eingefügt durch Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219).
+313 Herausgeber: EKAS
 Eidgenössische Koordinationskommission für Arbeitssicherheit
 Richtlinienbüro
 Fluhmattstrasse 1
 Postfach
 6002 Luzern
 
-130
+139
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 18269
+Anhang 18314
 (Art. 138a und 148f)
 
 Zulässige Personenzahl der Vergnügungschiffe und der Rafts
 1.
 
-Soweit sich in Anwendung der Art. 107 (Grundsatz), 110 (Ladung), 136
-(Freibord), 137 (Stabilität), 138 (Schwimmfähigkeit), 140 (Steuereinrichtungen) und 140a (Manövrierfähigkeit der Segelschiffe) keine niedrigere
+Soweit sich in Anwendung der Artikel 107 (Grundsatz), 110 (Ladung),
+136 (Freibord), 137 (Stabilität), 138 (Schwimmfähigkeit), 140 (Steuereinrichtungen) und 140a (Manövrierfähigkeit der Segelschiffe) keine niedrigere
 Personenzahl ergibt, errechnet sich die zulässige Personenzahl:
-a. der Vergnügungsschiffe, ausgenommen Schlauchboote, nach der Formel
-L×B
-+ 0,4 × ( L − 2, 5)
+a. der Vergnügungsschiffe, ausgenommen Schlauchboote und Rafts, nach
+der Formel:
 P=
+
+L⋅B
++ 0,4 ⋅ (L − 2,5)
 c
+
 In der Formel bedeutet:
-L die Länge des Schiffskörpers nach Artikel 2 Buchstabe m in m;
-B die Breite des Schiffskörpers einschliesslich feste Scheuerleiste in m;
+L die Länge des Schiffskörpers nach Artikel 2 Buchstabe b Ziffer 2 in m;
+B die Breite des Schiffskörpers einschliesslich ferte Scheuerleiste in m;
 c
 den Beiwert nach Tabelle.
 Schiffsart
@@ -7790,21 +8286,26 @@ Schiffsart
 c
 
 Ruderboote
-Segelschiffe
-Schiffe mit Maschinenantrieb
-– ohne festes Deck und mit festem Deck
-über weniger als 0,25 L
-– andere
 
 1,5
+
+Segelschiffe
+
 3
+
+Schiffe mit Maschinenantrieb
+– ohne festes Deck und mit festem Deck über weniger
+als 0,25 L
+
+1,5
+
+– andere
+
+2
 
 b.
 
 c.
-
-1,5
-2
 
 der Schlauchboote nach der Formel
 S
@@ -7818,21 +8319,23 @@ P = (Li × Bi) / 0,45
 In der Formel bedeutet:
 Li: grösste Länge im Innern des Rafts in m, gemessen an der Stelle des
 grössten Durchmessers der Längsschläuche;
-Bi: grösste Breite im Innern des Rafts in m, gemessen an der Stelle des
-grössten Durchmessers der Längsschläuche.
-Es werden keine Abzüge für Einbauten, wie z. B. Querschläuche o. ä. gemacht.
-269
+314
+
+140
 
 Eingefügt durch Ziff. II der V vom 11. Sept. 1991 (AS 1992 219). Bereinigt gemäss
-Ziff. II Abs. 2 der V vom 8. April 1998 (AS 1998 1476) und Ziff. II Abs. 1 der V vom
-9. März 2001, in Kraft seit 1. Mai 2001 (AS 2001 1089).
+Ziff. II Abs. 2 der V vom 8. April 1998 (AS 1998 1476), Ziff. II Abs. 1 der V vom
+9. März 2001 (AS 2001 1089) und Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit
+1. Dez. 2007 (AS 2007 2275).
 
-131
+Verordnung
 
 747.201.1
 
-Binnenschifffahrt
-
+Bi: grösste Breite im Innern des Rafts in m, gemessen an der Stelle des
+grössten Durchmessers der Längsschläuche.
+Es werden keine Abzüge für Einbauten, wie z. B. Querschläuche o. ä.
+gemacht.
 Gibt der Hersteller einen Bereich an, z. B. von sieben bis zehn Personen, so
 wird der Mittelwert, allenfalls aufgerundet auf die nächst höhere Zahl,
 zugrunde gelegt.
@@ -7858,20 +8361,22 @@ mindestens 25 cm Höhe haben.
 
 Steuerstände, die nicht sicher stehend bedient werden können, müssen mit
 einem Steuersitz ausgerüstet sein. Beträgt die Antriebsleistung mehr als
-30 kW oder wenn es die Sicherheit erfordert, ist der Steuersitz mit einer Rückenlehne von mindestens 25 cm Höhe oder einem gleichwertigen Schutz zu
-versehen. Der Abstand von der Vorderkante der Lehne bis zum nächstliegenden Punkt des Steuerrades muss mindestens 50 cm betragen.
+30 kW oder wenn es die Sicherheit erfordert, ist der Steuersitz mit einer
+Rückenlehne von mindestens 25 cm Höhe oder einem gleichwertigen Schutz
+zu versehen. Der Abstand von der Vorderkante der Lehne bis zum nächstliegenden Punkt des Steuerrades muss mindestens 50 cm betragen.
 
 6.
 
-Auf Segelschiffen muss genügend Raum für die sichere Bedienung der Segel und des Ruders vorhanden sein.
+Auf Segelschiffen muss genügend Raum für die sichere Bedienung der
+Segel und des Ruders vorhanden sein.
 
-132
+141
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 19270
+Anhang 19315
 (Art. 86)
 
 Prüfungsprogramm für Führerausweis der Kategorie A
@@ -7893,7 +8398,7 @@ Gesetze und Verordnungen
 – Reglemente und Ordnungen für die Grenzgewässer
 112
 
-Grundlagen der Schiffsführung271
+Grundlagen der Schiffsführung316
 
 – Seemannschaft
 – Manövriereigenschaften der Schiffe mit Maschinenantrieb
@@ -7908,17 +8413,32 @@ Seemannschaft
 
 211
 
-Belegen des Schiffes an Klampe, Poller, Ring und Pfahl, 4 Knoten.
+Belegen des Schiffes an Klampe, Poller, Ring und Pfahl, mindestens
+4 Knoten
+Kursbestimmung auf der Seekarte
+Standortbestimmung durch Peilung
 
+212
+213
 22
 
 Schiffssicherheit
 
 221
 222
+223
+224
+225
+226
+227
 
 Brandbekämpfung
 Gefahr von Wasser im Schiff
+Massnahmen bei Havarien und Kollisionen
+Maschinenausfall
+Schiff auf Grund setzen
+Beurteilung des Wetters und allfällig notwendiger Massnahmen
+Ankermanöver
 
 23
 
@@ -7931,31 +8451,35 @@ Fahren
 241
 242
 243
-244
-245
-246
 
 Ab- und Anlegen an Steg Steuerbord und Backbord voraus und rückwärts
 Manövrieren auf engem Raum
 Bug- und Hecklandung
-Mann über Bord
-Fahren auf verschiedenen Kursen
-Auf Fliessgewässern: Aufdrehen, Landen in der Strömung und im
-«Hinterwasser», Ankermanöver
 
-270
+315
 
-Eingefügt durch Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992 (AS 1992
-219).
-271 Über dieses Gebiet kann der Kandidat während der praktischen Prüfung befragt werden.
+Eingefügt durch Ziff. II der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
+(AS 1992 219). Bereinigt gemäss Ziff. II Abs. 2 der V vom 2. Mai 2007, in Kraft seit
+1. Dez. 2007 (AS 2007 2275).
+316 Über dieses Gebiet kann der Kandidat während der praktischen Prüfung befragt werden.
 
-133
+142
+
+Verordnung
+
+244
+245
+246
 
 747.201.1
 
-Binnenschifffahrt
+Mann über Bord
+Fahren auf verschiedenen Kursen
+Auf Fliessgewässern: Aufdrehen, Landen in der Strömung und im «Hinterwasser»
 
 Prüfungsprogramm für Führerausweis der Kategorie B
+Das Prüfungsprogramm für Führerausweise der Kategorie B richtet sich nach Artikel 43 der Schiffbauverordnung vom 14. März 1994317 und den dazugehörenden
+Ausführungsbestimmungen des Departementes.
 1
 
 Theoretische Prüfung
@@ -8018,12 +8542,22 @@ Fahrkunde
 Navigation
 
 141
+
+Gewässerkenntnis
+
+317
+
+SR 747.201.7
+
+143
+
+747.201.1
+
 142
 143
 144
 145
 
-Gewässerkenntnis
 Schiffseinrichtungen und -anlagen
 Kurs
 Navigationsmittel
@@ -8039,19 +8573,15 @@ Transport- und Rechnungswesen
 Fahrplan
 Sondertransporte
 
-134
-
-Verordnung
-
 2
 
 Praktische Prüfung
 
 21
 
-Arbeit im Ruderhaus
+Binnenschifffahrt
 
-747.201.1
+Arbeit im Ruderhaus
 
 – Geraudeausfahrt
 – Ablegen Steuerbord und Backbord
@@ -8102,11 +8632,11 @@ Hilfe an Schiffe in Not
 248
 249
 
-135
+144
+
+Verordnung
 
 747.201.1
-
-Binnenschifffahrt
 
 Prüfungsprogramm für Führerausweis der Kategorie C
 1
@@ -8191,11 +8721,11 @@ Arbeit im Ruderhaus
 – Anlegen aus Achterausfahrt
 – Anlegen an stilliegendes Schiff
 – Manövrieren in engem Fahrwasser
-136
-
-Verordnung
+145
 
 747.201.1
+
+Binnenschifffahrt
 
 Auf Fliessgewässern zusätzlich:
 – Aufdrehen
@@ -8258,20 +8788,20 @@ Gesetze und Verordnungen
 – Reglemente und Ordnungen für die Grenzgewässer
 112
 
-Grundlagen der Schiffsführung272
+Grundlagen der Schiffsführung318
 
 – Seemannschaft
 – Segeltechnik
 
-272
+318
+
+146
 
 Über dieses Gebiet kann der Kandidat während der praktischen Prüfung befragt werden.
 
-137
+Verordnung
 
 747.201.1
-
-Binnenschifffahrt
 
 2
 
@@ -8283,8 +8813,13 @@ Seemannschaft
 
 211
 
-Belegen des Schiffes an Klampe, Poller, Ring und Pfahl, 4 Knoten
+Belegen des Schiffes an Klampe, Poller, Ring und Pfahl, mindestens
+4 Knoten
+Kursbestimmung auf der Seekarte
+Standortbestimmung durch Peilung
 
+212
+213
 22
 
 Schiffssicherheit
@@ -8292,11 +8827,19 @@ Schiffssicherheit
 221
 222
 223
+224
+225
+226
+227
 
 Brandbekämpfung
 Gefahr von Wasser im Schiff
 Verkleinern der Segelfläche in Fahrt (Reffen oder Wechsel der Segel),
 an Boje oder vor Anker
+Massnahmen bei Havarien und Kollisionen
+Schiff auf Grund setzen
+Beurteilung des Wetters und allfällig notwendiger Massnahmen
+Ankermanöver
 
 23
 
@@ -8320,32 +8863,37 @@ Segelsetzen und -bergen an Boje und in Fahrt
 Manövrieren mit Wenden und Halsen
 Anlegen an und Ablegen von Boje oder Steg
 
-138
+147
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-Anhang 20 273
+Anhang 20 319
 (Art. 148h)
 
 Konformitätsbewertungsverfahren
+Grundlegende Anforderungen an Entwurf und Bau von Sportbooten
+
 Vor dem Inverkehrbringen eines Sportbootes, eines unvollständigen Sportbootes
-oder eines Bauteils einer Bootskategorie nach Anhang I Ziffer 1 der EG-Richtlinie274 muss dieses einem der folgenden Verfahren unterzogen werden:
+oder eines Bauteils einer Bootskategorie nach Anhang I Ziffer 1 der EGRichtlinie320 muss dieses zum Nachweis der Erfüllung der grundlegenden Sicherheitsanforderungen an Entwurf und Bau gemäss Anhang I Teil A der EG-Richtlinie
+einem der folgenden Verfahren unterzogen werden:
 1
 
 Bootskategorien A und B nach EG-Richtlinie
 
 1.1
 
-Bei Booten mit einer Rumpflänge von weniger als 12 m: die interne Fertigungskontrolle mit Prüfungen entsprechend Anhang 23.
+Bei Booten mit einer Rumpflänge von 2,5 m bis 12 m: die interne Fertigungskontrolle mit Prüfungen entsprechend Anhang 23, die Baumusterprüfung entsprechend Anhang 24, gefolgt vom Verfahren entsprechend
+Anhang 25 (Konformität der Bauart) oder eines der Verfahren entsprechend
+den Anhängen 24 und 26, 24 und 26a, 24 und 27, 28 oder 29.
 
 1.2
 
 Bei Booten mit einer Rumpflänge von 12 m bis 24 m: die Baumusterprüfung
 entsprechend Anhang 24, gefolgt vom Verfahren entsprechend Anhang 25
 (Konformität mit der Bauart), oder einem der Verfahren entsprechend den
-Anhängen 24 und 26, 24 und 27, 28 oder 29.
+Anhängen 24 und 26, 24 und 26a, 24 und 27, 28 oder 29.
 
 2
 
@@ -8353,48 +8901,62 @@ Bootskategorie C nach EG-Richtlinie
 
 2.1
 
-Bei Booten mit einer Rumpflänge von 2,5 bis 12 m:
-–
+Bei Booten mit einer Rumpflänge von 2,5 m bis 12 m:
+– bei Einhaltung der nach Artikel 148g Absatz 2 bezeichneten Normen zu
+den Ziffern 3.2 und 3.3 des Anhangs I Teil A zur EG-Richtlinie: die
+interne Fertigungskontrolle entsprechend Anhang 22, die interne Fertigungskontrolle mit Prüfungen entsprechend Anhang 23, die Baumusterprüfung nach Anhang 24, gefolgt vom Verfahren entsprechend
+Anhang 25 (Konformität mit der Bauart) oder eines der Verfahren entsprechend den Anhängen 24 und 26, 24 und 26a, 24 und 27, 28 oder
+29;
+– bei Nichteinhaltung der nach Artikel 148g Absatz 2 bezeichneten Normen zu den Ziffern 3.2 und 3.3 des Anhangs I Teil A zur EG-Richtlinie: die interne Fertigungskontrolle mit Prüfungen entsprechend
+Anhang 23, die Baumusterprüfung entsprechend Anhang 24, gefolgt
+vom Verfahren nach Anhang 25 (Konformität mir der Bauart) oder
 
-bei Einhaltung der nach Artikel 148g Absatz 2 bezeichneten Normen
-zu den Ziffern 3.2 und 3.3 des Anhangs I zur EG-Richtlinie: die interne Fertigungskontrolle entsprechend Anhang 22;
+319
 
-–
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+320 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18). Der Text der Richtlinie kann beim Euro Info Center Schweiz, OSEC,
+Stampfenbachstr. 85, 8035 Zürich, Internet: www.osec.ch/eics, bezogen oder auf der
+Internetadresse der offiziellen EU-Datenbank (www.europa.eu.int/eur-lex) eingesehen
+werden.
 
-bei Nichteinhaltung der nach Artikel 148g Absatz 2 bezeichneten Normen zu den Ziffern 3.2 und 3.3 des Anhangs I zur EG-Richtlinie: die
-interne Fertigungskontrolle mit Prüfungen entsprechend Anhang 23.
+148
 
+747.201.1
+
+Verordnung
+
+eines der Verfahren entsprechend den Anhängen 24 und 26, 24 und
+26a, 24 und 27, 28 oder 29.
 2.2
 
 Bei Booten mit einer Rumpflänge von 12 m bis 24 m: die Baumusterprüfung
 entsprechend Anhang 24, gefolgt vom Verfahren entsprechend Anhang 25
-(Konformität mit der Bauart), oder einem der Verfahren entsprechend den
-Anhängen 24 und 26, 24 und 27, 28 oder 29.
+(Konformität mit der Bauart), oder eines der Verfahren entsprechend den
+Anhängen 24 und 26, 24 und 26a, 24 und 27, 28 oder 29.
 
 3
 
 Bootskategorie D nach EG-Richtlinie
-Bei Booten mit einer Rumpflänge von 2,5 m bis 24 m: die interne Fertigungskontrolle entsprechend Anhang 22.
+Bei Booten mit einer Rumpflänge von 2,5 m bis 24 m: die interne Fertigungskontrolle entsprechend Anhang 22, das Verfahren nach Anhang 23
+(interne Fertigungskontrolle und Prüfungen), das Verfahren nach Anhang 24
+(Baumusterprüfung), ergänzt durch das Verfahren nach Anhang 25 (Konformität mit der Bauart) oder eines der Verfahren entsprechend den Anhängen 24 und 26, 24 und 26a, 24 und 27, 28 oder 29.
 
 4
 
-Bei den in Anhang II zur EG-Richtlinie genannten Bauteilen eines der Verfahren entsprechend den Anhängen 24 und 25, 24 und 26, 24 und 27, 28
+Bei den in Anhang II zur EG-Richtlinie genannten Bauteilen eines der
+Verfahren entsprechend den Anhängen 24 und 25, 24 und 26, 24 und 27, 28
 oder 29.
 
-273
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-274 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
-
-139
+149
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 21275
+Anhang 21321
 (Art. 148j)
 
 Erklärung des Herstellers oder seines in der Schweiz
@@ -8420,9 +8982,9 @@ Beschreibung des unvollständigen Sportbootes;
 Erklärung, dass das Boot durch andere fertiggestellt werden soll und dass es
 in dieser Bauphase die grundlegenden Sicherheitsanforderungen erfüllt.
 
-275
+321
 
-140
+150
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
@@ -8430,14 +8992,14 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2
 Verordnung
 
 747.201.1
-Anhang 22276
+Anhang 22322
 (Anhang 20)
 
 Interne Fertigungskontrolle
 1.
 
 Der Hersteller oder sein in der Schweiz niedergelassener Vertreter, der die
-Verpflichtungen nach Ziffer 2 erfüllt, stellt sicher und erklärt, dass die betreffenden Produkte die für sie geltenden Anforderungen der EG-Richtlinie277
+Verpflichtungen nach Ziffer 2 erfüllt, stellt sicher und erklärt, dass die betreffenden Produkte die für sie geltenden Anforderungen der EG-Richtlinie323
 erfüllen. Der Hersteller oder sein Vertreter stellt eine Konformitätserklärung
 entsprechend Anhang 31 aus.
 
@@ -8467,61 +9029,70 @@ Unterlagen eine Kopie der Konformitätserklärung auf.
 Der Hersteller trifft alle erforderlichen Massnahmen, damit beim Fertigungsverfahren die Übereinstimmung der Produkte mit den in Ziffer 2 genannten
 technischen Unterlagen und mit den für sie geltenden Anforderungen der EGRichtlinie gewährleistet ist.
 
-276
+322
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-277 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+323 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-141
+151
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 23278
+Anhang 23324
 (Anhang 20)
 
 Interne Fertigungskontrolle und Prüfungen
-Dieses Verfahren entspricht dem Verfahren nach Anhang 22, ergänzt durch die folgenden Zusatzbestimmungen:
+Dieses Verfahren entspricht dem Verfahren nach Anhang 22, ergänzt durch die
+folgenden Zusatzbestimmungen:
+Entwurf und Bau
+
 An einem oder mehreren Booten, die repräsentativ für die Produktion eines Herstellers sind, muss der Hersteller oder sein in der Schweiz niedergelassener Vertreter
 eine bzw. mehrere der folgenden Prüfungen sowie gleichwertige Berechnungen oder
 Kontrollen vornehmen:
 –
 
-Stabilitätsprüfung gemäss Ziffer 3.2 aus Anhang I der EG-Richtlinie279
-(grundlegende Sicherheitsanforderungen);
+Stabilitätsprüfung gemäss Ziffer 3.2 aus Anhang I Teil A der EG-Richtlinie325 (grundlegende Sicherheitsanforderungen an Entwurf und Bau von
+Sportbooten);
 
 –
 
-Prüfung der Auftriebscharakteristik gemäss Ziffer 3.3 aus Anhang I der EGRichtlinie (grundlegende Sicherheitsanforderungen).
+Prüfung der Auftriebscharakteristik gemäss Ziffer 3.3 aus Anhang I Teil A
+der EG-Richtlinie (grundlegende Sicherheitsanforderungen).
 
 Diese Prüfungen, Berechnungen oder Kontrollen werden unter der Verantwortung
 einer vom Hersteller gewählten, nach Artikel 148i akkreditierten, anerkannten oder
-ermächtigten Stelle (bezeichnete Stelle) durchgeführt. Der Hersteller bringt unter der
-Verantwortung der bezeichneten Stelle deren Kennnummer während des Fertigungsprozesses an.
+ermächtigten Stelle (bezeichnete Stelle) durchgeführt.
 
-278
+324
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-279 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+325 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18). Der Text der Richtlinie kann beim Euro Info Center Schweiz, OSEC,
+Stampfenbachstr. 85 , 8035 Zürich, Internet: www.osec.ch/eics, bezogen oder auf der
+Internetadresse der offiziellen EU- Datenbank (www.europa.eu.int/eur-lex) eingesehen
+werden.
 
-142
+152
 
 747.201.1
 
 Verordnung
 
-Anhang 24280
+Anhang 24326
 (Anhang 20)
 
 Baumusterprüfung
 1.
 
-Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle (bezeichnete Stelle) prüft und bestätigt, dass ein für die betreffende Produktion repräsentatives Muster den Vorschriften des Abschnitts 46 entspricht.
+Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle
+(bezeichnete Stelle) prüft und bestätigt, dass ein für die betreffende Produktion repräsentatives Muster den Vorschriften des Abschnitts 46 entspricht.
 
 2.
 
@@ -8543,11 +9114,11 @@ bezeichneten Stelle eingereicht worden ist;
 
 die technischen Unterlagen nach Ziffer 3.
 
-Der Antragsteller stellt der bezeichneten Stelle ein für die betreffende Produktion repräsentatives Muster (Baumuster)281, zur Verfügung. Die bezeichnete Stelle kann weitere Baumuster verlangen, wenn sie diese für die Durchführung des Prüfungsprogramms benötigt.
+Der Antragsteller stellt der bezeichneten Stelle ein für die betreffende Produktion repräsentatives Muster (Baumuster)327, zur Verfügung. Die bezeichnete Stelle kann weitere Baumuster verlangen, wenn sie diese für die Durchführung des Prüfungsprogramms benötigt.
 3.
 
 Die technischen Unterlagen müssen eine Bewertung der Übereinstimmung des
-Produkts mit den grundlegenden Sicherheitsanforderungen der EG-Richtlinie282 ermöglichen. Sie müssen zu diesem Zweck Konzeption, Herstellung
+Produkts mit den grundlegenden Sicherheitsanforderungen der EG-Richtlinie328 ermöglichen. Sie müssen zu diesem Zweck Konzeption, Herstellung
 und Funktionsweise des Produkts abdecken (vgl. Anhang 30).
 
 4.
@@ -8565,18 +9136,20 @@ Normen und welche nicht nach diesen Normen entworfen wurden;
 führt, sofern die nach Artikel 148g Absatz 2 bezeichneten Normen nicht
 angewandt wurden, die erforderlichen Untersuchungen und Prüfungen durch
 oder lässt sie durchführen, um festzustellen, ob die vom Hersteller gewählten
-Lösungen die grundlegenden Sicherheitsanforderungen der EG-Richtlinie erfüllen;
+Lösungen die grundlegenden Sicherheitsanforderungen der EG-Richtlinie
+erfüllen;
 
-280
+326
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-281 Ein Baumuster kann mehrere Produktvarianten umfassen, sofern die Unterschiede zwischen den Varianten die verlangte Sicherheit und sonstige geforderte Leistungsmerkmale
+327 Ein Baumuster kann mehrere Produktvarianten umfassen, sofern die Unterschiede zwischen den Varianten die verlangte Sicherheit und sonstige geforderte Leistungsmerkmale
 des Produkts nicht beeinträchtigen.
-282 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+328 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-143
+153
 
 747.201.1
 
@@ -8607,9 +9180,10 @@ Lehnt die bezeichnete Stelle es ab, dem Hersteller eine Baumusterprüfbescheinig
 
 Der Antragsteller unterrichtet die bezeichnete Stelle, der die technischen
 Unterlagen zur Baumusterprüfbescheinigung vorliegen, über alle Änderungen
-an dem zugelassenen Produkt, welche die Übereinstimmung mit den grundlegenden Sicherheitsanforderungen oder den vorgeschriebenen Bedingungen für
-die Benutzung des Produkts beeinträchtigen könnten und darum einer erneuten Zulassung bedürfen. Diese neue Zulassung wird in Form einer Ergänzung
-der ursprünglichen Baumusterprüfbescheinigung erteilt.
+an dem zugelassenen Produkt, welche die Übereinstimmung mit den grundlegenden Sicherheitsanforderungen oder den vorgeschriebenen Bedingungen
+für die Benutzung des Produkts beeinträchtigen könnten und darum einer
+erneuten Zulassung bedürfen. Diese neue Zulassung wird in Form einer
+Ergänzung der ursprünglichen Baumusterprüfbescheinigung erteilt.
 
 7.
 
@@ -8630,19 +9204,19 @@ Produktekategorie auf. Sind weder der Hersteller noch sein Vertreter in der
 Schweiz niedergelassen, so fällt diese Verpflichtung zur Bereithaltung der
 technischen Unterlagen der Person zu, die für das Inverkehrbringen des Produkts auf dem Schweizer Markt verantwortlich ist.
 
-144
+154
 
 Verordnung
 
 747.201.1
-Anhang 25283
+Anhang 25329
 (Anhang 20)
 
 Konformität mit der Bauart
 1.
 
 Der Hersteller oder sein in der Schweiz niedergelassener Vertreter stellt sicher
-und erklärt, dass die betreffenden Produkte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die einschlägigen Anforderungen der EG-Richtlinie284 erfüllen. Der Hersteller stellt eine Konformitätserklärung aus (vgl. Anhang 31).
+und erklärt, dass die betreffenden Produkte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die einschlägigen Anforderungen der EG-Richtlinie330 erfüllen. Der Hersteller stellt eine Konformitätserklärung aus (vgl. Anhang 31).
 
 2.
 
@@ -8658,27 +9232,28 @@ so fällt diese Verpflichtung zur Bereithaltung der technischen Unterlagen der
 Person zu, die für das Inverkehrbringen des Produkts auf dem Schweizer
 Markt verantwortlich ist (vgl. Anhang 30).
 
-283
+329
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-284 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+330 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-145
+155
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 26285
+Anhang 26331
 (Anhang 20)
 
 Qualitätssicherung Produktion
 1.
 
 Der Hersteller, der die Verpflichtungen nach Ziffer 2 erfüllt, stellt sicher und
-erklärt, dass die betreffenden Produkte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die für sie geltenden Anforderungen der EG-Richtlinie286 erfüllen. Der Hersteller oder sein in der Schweiz
+erklärt, dass die betreffenden Produkte der in der Baumusterprüfbescheinigung beschriebenen Bauart entsprechen und die für sie geltenden Anforderungen der EG-Richtlinie332 erfüllen. Der Hersteller oder sein in der Schweiz
 niedergelassener Vertreter stellt eine Konformitätserklärung aus (Anhang 31).
 Der Konformitätserklärung wird die Kennnummer der nach Artikel 148i
 akkreditierten, anerkannten oder ermächtigten Stelle (bezeichnete Stelle) hinzugefügt, die für die Überwachung gemäss Ziffer 4 zuständig ist.
@@ -8718,23 +9293,25 @@ Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften
 werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
-–
 
-285
-
-Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
-Befugnisse des Managements in Bezug auf die Produktqualität;
+331
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-286 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+332 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-146
+156
 
 Verordnung
 
 747.201.1
+
+–
+
+Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
+Befugnisse des Managements in Bezug auf die Produktqualität;
 
 –
 
@@ -8785,13 +9362,11 @@ aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
 
 4.2
 
-Der Hersteller gewährt der bezeichneten Stelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und
+Der Hersteller gewährt der bezeichneten Stelle zu Inspektionszwecken
+Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und
 stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere:
-–
 
-Unterlagen über das Qualitätssicherungssystem;
-
-147
+157
 
 747.201.1
 
@@ -8799,7 +9374,12 @@ Binnenschifffahrt
 
 –
 
-Qualitätsberichte wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter
+Unterlagen über das Qualitätssicherungssystem;
+
+–
+
+Qualitätsberichte wie Prüfberichte, Prüfdaten, Eichdaten, Berichte
+über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter
 usw.
 
 4.3
@@ -8821,7 +9401,7 @@ Exemplars der Produktekategorie folgende Unterlagen für die einzelstaatlichen B
 
 6.
 
-148
+158
 
 –
 
@@ -8844,7 +9424,156 @@ Qualitätssicherungssysteme mit.
 Verordnung
 
 747.201.1
-Anhang 27287
+Anhang 26a333
+(Anhang 20)
+
+Qualitätssicherung Produkt
+1.
+
+Dieses Modul beschreibt das Verfahren, bei dem der Hersteller, der die
+Verpflichtungen nach Ziffer 2 erfüllt, sicherstellt und erklärt, dass die betreffenden Produkte der in der EG-Baumusterprüfbescheinigung beschriebenen
+Bauart entsprechen und die für sie geltenden Anforderungen der Richtlinie
+erfüllen. Der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter bringt an jedem Produkt die CE-Kennzeichnung an und stellt
+eine schriftliche Konformitätserklärung aus. Der CE-Kennzeichnung wird
+die Kennung der benannten Stelle hinzugefügt, die für die Überwachung
+gemäss Ziffer 4 zuständig ist.
+
+2.
+
+Der Hersteller unterhält ein zugelassenes Qualitätssicherungssystem für
+Endabnahme und Prüfung gemäss Ziffer 3 und unterliegt der Überwachung
+gemäss Ziffer 4.
+
+3.
+
+Qualitätssicherungssystem
+
+3.1
+
+Der Hersteller beantragt bei einer Konformitätsbewertungsstelle seiner Wahl
+die Bewertung seines Qualitätssicherungssystems für die betreffenden Produkte.
+Der Antrag enthält folgendes:
+– alle einschlägigen Angaben über die vorgesehene Produktekategorie;
+– die Unterlagen über das Qualitätssicherungssystem;
+– gegebenenfalls die technischen Unterlagen über das zugelassene Baumuster (vgl. Anhang 30) und eine Kopie der Baumusterprüfbescheinigung.
+
+3.2
+
+Im Rahmen der Qualitätssicherung ist jedes Produkt vom Hersteller zu
+prüfen; es sind entsprechende Prüfungen gemäss den einschlägigen Normen
+im Sinne des Artikels 148g Absatz 2 oder gleichwertige Prüfungen vorzunehmen, um sicherzustellen, dass das Produkt den einschlägigen Anforderungen der Richtlinie entspricht.
+Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen
+über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden.
+Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
+enthalten:
+
+333
+
+Eingefügt durch Ziff. II Abs. 4 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+
+159
+
+747.201.1
+
+Binnenschifffahrt
+
+–
+
+Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
+Befugnisse des Managements in Bezug auf die Produktqualität;
+Untersuchungen und Prüfungen, die nach der Herstellung durchgeführt
+werden;
+Mittel zur Überwachung der wirksamen Arbeitsweise des Qualitätssicherungssystems;
+Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
+
+–
+–
+–
+
+3.3
+
+Die bezeichnete Stelle bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt. Bei Qualitätssicherungssystemen, welche die entsprechende, nach Artikel 148g
+Absatz 2 bezeichnete Norm anwenden, wird von der Erfüllung dieser Anforderungen ausgegangen.
+Mindestens ein Mitglied des Bewertungsteams muss über Erfahrungen mit
+der Bewertung der betreffenden Produkttechnik verfügen. Das Bewertungsverfahren umfasst auch eine Kontrollbesichtigung des Herstellerwerks.
+Der Entscheid wird dem Hersteller mitgeteilt. Die Mitteilung enthält die
+Ergebnisse der Prüfung und eine Begründung des Entscheides.
+
+3.4
+
+Der Hersteller verpflichtet sich, die Verpflichtungen aus dem Qualitätssicherungssystem in seiner zugelassenen Form zu erfüllen und dafür zu sorgen,
+dass es stets sachgemäss und effizient funktioniert.
+Der Hersteller oder sein Vertreter unterrichtet die bezeichnete Stelle, die das
+Qualitätssicherungssystem zugelassen hat, über alle geplanten Aktualisierungen des Qualitätssicherungssystems.
+Die bezeichnete Stelle prüft die geplanten Änderungen und entscheidet, ob
+das geänderte Qualitätssicherungssystem noch den in Ziffer 3.2 genannten
+Anforderungen entspricht oder ob eine erneute Bewertung erforderlich ist.
+Sie teilt ihren Entscheid dem Hersteller mit. Die Mitteilung enthält die
+Ergebnisse der Prüfung und eine Begründung des Entscheides.
+
+4.
+
+Überwachung unter der Verantwortlichkeit der Konformitätsbewertungsstelle
+
+4.1
+
+Die Überwachung soll gewährleisten, dass der Hersteller die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig
+erfüllt.
+
+4.2
+
+Der Hersteller gewährt der Konformitätsbewertungsstelle zu Inspektionszwecken Zugang zu den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
+gehören insbesondere:
+– Unterlagen über das Qualitätssicherungssystem;
+– technische Unterlagen;
+
+160
+
+Verordnung
+
+–
+
+747.201.1
+
+Qualitätsberichte wie Prüfberichte, Prüfdaten, Eichdaten, Berichte über
+die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
+
+4.3
+
+Die bezeichnete Stelle führt regelmässig Audits durch, um sicherzustellen,
+dass der Hersteller das Qualitätssicherungssystem aufrecht erhält und
+anwendet, und übergibt ihm einen Bericht über die Audits.
+
+4.4
+
+Darüber hinaus kann die bezeichnete Stelle dem Hersteller unangemeldete
+Besuche abstatten. Während dieser Besuche kann sie erforderlichenfalls Prüfungen zur Kontrolle des ordnungsgemässen Funktionierens des Qualitätssicherungssystems durchführen oder durchführen lassen. Die bezeichnete
+Stelle stellt dem Hersteller einen Bericht über den Besuch und im Fall einer
+Prüfung einen Prüfbericht zur Verfügung.
+
+5.
+
+Der Hersteller hält mindestens zehn Jahre lang nach Herstellung des letzten
+Exemplars der Produktekategorie folgende Unterlagen für die einzelstaatlichen Behörden zur Verfügung:
+– die Unterlagen über das Qualitätssicherungssystem
+(Ziffer 3.1 zweites Lemma);
+– die Aktualisierungen des Qualitätssicherungssystems
+(Ziffer 3.4 Absatz 2);
+– die Entscheide und Berichte der Konformitätsbewertungsstelle
+(Ziffer 3.4 Absatz 4, Ziffer 4.3 und Ziffer 4.4).
+
+6.
+
+Jede Konformitätsbewertungsstelle teilt den anderen Konformitätsbewertungsstellen die einschlägigen Angaben über die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
+
+161
+
+747.201.1
+
+Binnenschifffahrt
+
+Anhang 27334
 (Anhang 20)
 
 Prüfung der Produkte
@@ -8853,19 +9582,20 @@ Prüfung der Produkte
 Dieser Anhang beschreibt das Verfahren, bei dem der Hersteller oder sein in
 der Schweiz niedergelassener Vertreter gewährleistet und erklärt, dass die
 betreffenden Produkte, auf welche die Bestimmungen nach Ziffer 3 angewendet werden, der in der Baumusterprüfbescheinigung beschriebenen Bauart
-entsprechen und die einschlägigen Anforderungen der EG-Richtlinie288 erfüllen.
+entsprechen und die einschlägigen Anforderungen der EG-Richtlinie335 erfüllen.
 
 2.
 
-Der Hersteller trifft alle erforderlichen Massnahmen, damit der Fertigungsprozess die Übereinstimmung der Produkte mit der in der Baumusterprüfbescheinigung beschriebenen Bauart und mit den einschlägigen Anforderungen
-der EG-Richtlinie gewährleistet. Der Hersteller oder sein Vertreter stellt eine
-Konformitätserklärung aus (vgl. Anhang 31).
+Der Hersteller trifft alle erforderlichen Massnahmen, damit der Fertigungsprozess die Übereinstimmung der Produkte mit der in der Baumusterprüfbescheinigung beschriebenen Bauart und mit den einschlägigen Anforderungen der EG-Richtlinie gewährleistet. Der Hersteller oder sein Vertreter stellt
+eine Konformitätserklärung aus (vgl. Anhang 31).
 
 3.
 
-Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle (bezeichnete Stelle) nimmt die entsprechenden Prüfungen und Versuche je nach
-Wahl des Herstellers entweder durch Kontrolle und Erprobung jedes einzelnen Produkts gemäss Ziffer 5 oder durch Kontrolle und Erprobung der Produkte auf statistischer Grundlage nach Ziffer 6 vor, um die Übereinstimmung
-des Produkts mit den Anforderungen der EG-Richtlinie zu prüfen.
+Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle
+(bezeichnete Stelle) nimmt die entsprechenden Prüfungen und Versuche je
+nach Wahl des Herstellers entweder durch Kontrolle und Erprobung jedes
+einzelnen Produkts gemäss Ziffer 5 oder durch Kontrolle und Erprobung der
+Produkte auf statistischer Grundlage nach Ziffer 6 vor, um die Übereinstimmung des Produkts mit den Anforderungen der EG-Richtlinie zu prüfen.
 
 4.
 
@@ -8894,22 +9624,23 @@ an bzw. lässt diese anbringen und stellt eine schriftliche Konformitätsbeschei
 
 Der Hersteller oder sein Vertreter muss auf Verlangen die Konformitätsbescheinigungen der bezeichneten Stelle vorlegen können.
 
-6.
-
-Statistische Kontrolle
-
-287
+334
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-288 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+335 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-149
+162
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
+
+6.
+
+Statistische Kontrolle
 
 6.1
 
@@ -8950,14 +9681,15 @@ Der Hersteller kann unter der Verantwortung der bezeichneten Stelle das Zeichen 
 
 6.5
 
-150
-
 Der Hersteller oder sein Vertreter muss auf Verlangen die Konformitätsbescheinigungen der bezeichneten Stelle vorlegen können.
 
-Verordnung
+163
 
 747.201.1
-Anhang 28289
+
+Binnenschifffahrt
+
+Anhang 28336
 (Anhang 20)
 
 Einzelprüfung
@@ -8970,37 +9702,40 @@ Vertreter stellt eine Konformitätserklärung aus (vgl. Anhang 31).
 
 2.
 
-Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle (bezeichnete Stelle) untersucht das Produkt und unterzieht es dabei entsprechenden Prüfungen gemäss den nach Artikel 148g Absatz 2 bezeichneten Normen
-oder gleichwertigen Prüfungen, um seine Übereinstimmung mit den einschlägigen Anforderungen der EG-Richtlinie290 zu überprüfen.
+Die nach Artikel 148i akkreditierte, anerkannte oder ermächtigte Stelle
+(bezeichnete Stelle) untersucht das Produkt und unterzieht es dabei entsprechenden Prüfungen gemäss den nach Artikel 148g Absatz 2 bezeichneten
+Normen oder gleichwertigen Prüfungen, um seine Übereinstimmung mit den
+einschlägigen Anforderungen der EG-Richtlinie337 zu überprüfen.
 Die bezeichnete Stelle bringt ihre Kennnummer an dem zugelassenen Produkt
 an oder lässt diese anbringen und stellt eine Konformitätsbescheinigung über
 die durchgeführten Prüfungen aus.
 
 3.
 
+336
+
 Zweck der technischen Unterlagen ist es, die Bewertung der Übereinstimmung mit den Anforderungen der EG-Richtlinie sowie das Verständnis der
 Konzeption der Herstellung und der Funktionsweise des Produkts zu ermöglichen (vgl. Anhang 30).
 
-289
-
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-290 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+337 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-151
+164
 
 747.201.1
 
-Binnenschifffahrt
+Verordnung
 
-Anhang 29291
+Anhang 29338
 (Anhang 20)
 
 Umfassende Qualitätssicherung
 1.
 
-Dieser Anhang beschreibt das Verfahren, bei dem der Hersteller, der die Verpflichtungen nach Ziffer 2 erfüllt, sicherstellt und erklärt, dass die betreffenden Produkte die einschlägigen Anforderungen der EG-Richtlinie292 erfüllen.
+Dieser Anhang beschreibt das Verfahren, bei dem der Hersteller, der die Verpflichtungen nach Ziffer 2 erfüllt, sicherstellt und erklärt, dass die betreffenden Produkte die einschlägigen Anforderungen der EG-Richtlinie339 erfüllen.
 Der Hersteller oder sein in der Schweiz niedergelassener Vertreter stellt eine
 schriftliche Konformitätserklärung aus (vgl. Anhang 31). Der Konformitätserklärung wird die Kennummer der für die Überwachung gemäss Ziffer 4
 zuständigen, nach Artikel 148i akkreditierten, anerkannten oder ermächtigten
@@ -9038,33 +9773,29 @@ Alle vom Hersteller berücksichtigten Grundlagen, Anforderungen und Vorschriften
 -pläne, -handbücher und -berichte, einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
-
-291
-
 –
 
 Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
 Befugnisse des Managements in Bezug auf Entwurf und Produktqualität;
 
-–
-
-technische Konstruktionsspezifikationen, einschliesslich der angewandten Normen, sowie – wenn die nach Artikel 148g Absatz 2 be-
+338
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-292 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+339 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-152
+165
 
 747.201.1
 
-Verordnung
+Binnenschifffahrt
 
-zeichneten Normen nicht vollständig angewendet wurden – die Mittel,
-mit denen gewährleistet werden soll, dass die einschlägigen grundlegenden Sicherheitsanforderungen der EG-Richtlinie erfüllt werden;
+–
 
-3.3
+technische Konstruktionsspezifikationen, einschliesslich der angewandten Normen, sowie – wenn die nach Artikel 148g Absatz 2
+bezeichneten Normen nicht vollständig angewendet wurden – die Mittel, mit denen gewährleistet werden soll, dass die einschlägigen grundlegenden Sicherheitsanforderungen der EG-Richtlinie erfüllt werden;
 
 –
 
@@ -9089,6 +9820,8 @@ Qualitätssicherungsunterlagen wie Kontrollberichte, Prüf- und Eichdaten, Beric
 
 Mittel, mit denen die Erreichung der geforderten Entwurfs- und Produktqualität sowie die wirksame Arbeitsweise des Qualitätssicherungssystems überwacht werden.
 
+3.3
+
 Die bezeichnete Stelle bewertet das Qualitätssicherungssystem, um festzustellen, ob es die in Ziffer 3.2 genannten Anforderungen erfüllt. Bei Qualitätssicherungssystemen, welche die entsprechende, nach Artikel 148g Absatz 2
 bezeichnete Normen anwenden (EN 29001), wird von der Erfüllung dieser
 Anforderungen ausgegangen.
@@ -9109,6 +9842,12 @@ erneute Bewertung erforderlich ist. Sie teilt ihren Entscheid dem Hersteller
 mit. Die Mitteilung enthält die Ergebnisse der Prüfung und eine Begründung
 des Entscheides.
 
+166
+
+747.201.1
+
+Verordnung
+
 4.
 
 Überwachung unter der Verantwortung der bezeichneten Stelle
@@ -9118,15 +9857,10 @@ des Entscheides.
 Die Überwachung soll gewährleisten, dass der Hersteller die Verpflichtungen
 aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
 
-153
-
-747.201.1
-
 4.2
 
-Binnenschifffahrt
-
-Der Hersteller gewährt der bezeichneten Stelle zu Inspektionszwecken Zugang zu den Entwicklungs-, Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
+Der Hersteller gewährt der bezeichneten Stelle zu Inspektionszwecken
+Zugang zu den Entwicklungs-, Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu
 gehören insbesondere:
 –
 
@@ -9138,7 +9872,9 @@ die vom Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen Qua
 
 –
 
-die im Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsunterlagen wie Prüfberichte, Prüf- und Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten Mitarbeiter usw.
+die im Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsunterlagen wie Prüfberichte, Prüf- und Eichdaten,
+Berichte über die Qualifikation der in diesem Bereich beschäftigten
+Mitarbeiter usw.
 
 4.3
 
@@ -9154,11 +9890,10 @@ das einwandfreie Funktionieren des Qualitätssicherungssystems zu überprüfen. 
 5.
 
 Der Hersteller hält für die Behörden, welche die nachträglichen Kontrollen
-durchführen, mindestens zehn Jahre lang nach der Fertigung des letzten Exemplars der Produktekategorie folgende Unterlagen zur Verfügung:
+durchführen, mindestens zehn Jahre lang nach der Fertigung des letzten
+Exemplars der Produktekategorie folgende Unterlagen zur Verfügung:
 
 6.
-
-154
 
 –
 
@@ -9175,131 +9910,136 @@ die Entscheide und Berichte der bezeichneten Stelle (Ziffer 3.4 Absatz 4 sowie Z
 Jede bezeichnete Stelle teilt den anderen bezeichneten Stellen die einschlägigen Angaben über die ausgestellten bzw. zurückgezogenen Zulassungen für
 Qualitätssicherungssysteme mit.
 
-747.201.1
-
-Verordnung
-
-Anhang 30293
-(Art. 148g)
-
-Vom Hersteller bereitgestellte technische Unterlagen
-Die technischen Unterlagen im Sinne der Anhänge 22, 24, 25, 26 und 28 müssen alle
-einschlägigen Daten enthalten oder im Einzelnen angeben, auf welche Weise der
-Hersteller gewährleistet, dass ein Boot oder seine Bauteile den einschlägigen grundlegenden Sicherheitsanforderungen entsprechen.
-Die technischen Unterlagen sollen Konzeption, Herstellung und Funktionsweise des
-Produkts verständlich machen und eine Bewertung der Übereinstimmung mit den
-Bestimmungen des Abschnittes 46 dieser Verordnung ermöglichen.
-Soweit dies für die Bewertung relevant ist, müssen die Unterlagen folgendes enthalten:
-–
-
-eine allgemeine Beschreibung des Produkttyps;
-
-–
-
-Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen,
-Schaltkreisen usw.;
-
-–
-
-Beschreibungen und Erläuterungen, die zum Verständnis der genannten
-Zeichnungen und Pläne sowie der Funktionsweise des Produkts erforderlich
-sind;
-
-–
-
-eine Liste der nach Artikel 148g Absatz 2 bezeichneten, ganz oder teilweise
-angewandten Normen sowie eine Beschreibung der zur Erfüllung der grundlegenden Sicherheitsanforderungen gewählten Lösungen, soweit die nach
-Artikel 148g Absatz 2 bezeichneten Normen nicht angewandt worden sind;
-
-–
-
-die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
-
-–
-
-Prüfberichte oder gleichwertige Berechnungen, namentlich über Stabilität
-gemäss Ziffer 3.2 und über Auftriebscharakteristik gemäss Ziffer 3.3 der
-grundlegenden Sicherheitsanforderungen in Anhang I der EG-Richtlinie294.
-
-293
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-294 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
-
-155
+167
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 31295
+Anhang 30340
+(Art. 148g)
+
+Vom Hersteller bereitgestellte technische Unterlagen
+1.
+
+Die technischen Unterlagen im Sinne der Anhänge 22, 24, 25, 26, 26a und
+28 müssen alle einschlägigen Daten enthalten oder im Einzelnen angeben,
+auf welche Weise der Hersteller gewährleistet, dass ein Boot oder seine Bauteile den einschlägigen grundlegenden Sicherheitsanforderungen entsprechen.
+
+2.
+
+Die technischen Unterlagen sollen Konzeption, Herstellung und Funktionsweise des Produkts verständlich machen und eine Bewertung der Übereinstimmung mit den Bestimmungen des Abschnittes 46 dieser Verordnung
+ermöglichen.
+
+3.
+
+Soweit dies für die Bewertung relevant ist, müssen die Unterlagen folgendes
+enthalten:
+a. eine allgemeine Beschreibung des Produkttyps;
+b. Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen, Schaltkreisen usw.;
+c. Beschreibungen und Erläuterungen, die zum Verständnis der genannten
+Zeichnungen und Pläne sowie der Funktionsweise des Produkts erforderlich sind;
+d. eine Liste der nach Artikel 148g Absatz 2 bezeichneten, ganz oder teilweise angewandten Normen sowie eine Beschreibung der zur Erfüllung
+der grundlegenden Sicherheitsanforderungen gewählten Lösungen,
+soweit die nach Artikel 148g Absatz 2 bezeichneten Normen nicht
+angewandt worden sind;
+e. die Ergebnisse der Entwurfsberechnungen, Prüfungen usw.;
+f. Prüfberichte oder gleichwertige Berechnungen, namentlich über Stabilität gemäss Ziffer 3.2 und über Auftriebscharakteristik gemäss Ziffer 3.3
+der grundlegenden Sicherheitsanforderungen in Anhang I Teil A der
+EG-Richtlinie341;
+g. Prüfberichte über Messungen der Abgasemissionen zum Nachweis der
+Übereinstimmung mit den Bestimmungen von Ziffer 2 der grundlegenden Anforderungen in Anhang I Teil B der EG-Richtlinie;
+
+340
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+341 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18). Der Text der Richtlinie kann beim Euro Info Center Schweiz, OSEC,
+Stampfenbachstr. 85 , 8035 Zürich, Internet: www.osec.ch/eics, bezogen oder auf der
+Internetadresse der offiziellen EU- Datenbank (www.europa.eu.int/eur-lex) eingesehen
+werden.
+
+168
+
+Verordnung
+
+747.201.1
+Anhang 31342
 (Art. 148j)
 
 Konformitätserklärung
 1.
 
+Die Erklärung der Konformität mit Abschnitt 46 dieser Verordnung ist
+beizufügen:
+a. dem Sportboot; sie muss sich in dem Handbuch für den Eigner befinden;
+b. den in Anhang II zur EG-Richtlinie343 genannten Bauteilen;
+c. den Antriebsmotoren; sie muss sich im Handbuch für den Eigner befinden.
+
 2.
 
-295
-
-Die Erklärung der Konformität mit Abschnitt 46 dieser Verordnung ist beizufügen:
-–
-
-dem Sportboot; sie muss sich in dem Handbuch für den Eigner befinden;
-
-–
-
-den in Anhang II zur EG-Richtlinie296 genannten Bauteilen.
-
 Die Konformitätserklärung muss folgende Angaben enthalten:
-–
-
-Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
-
-–
-
-Beschreibung des Sportbootes bzw. des Bauteils;
-
-–
-
-Bezugnahme auf die verwendeten einschlägigen, nach Artikel 148g
+a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
+b. Beschreibung des Sportbootes, des Bauteils bzw. des Antriebsmotors;
+c. Bezugnahme auf die verwendeten einschlägigen, nach Artikel 148g
 Absatz 2 bezeichneten Normen oder Bezugnahme auf die Spezifizierung, für welche die Konformität erklärt wird;
-
-–
-
-allenfalls Bezugnahme auf die von einer nach Artikel 148i akkreditierten, anerkannten oder ermächtigten Stelle ausgestellte Baumusterprüfbescheinigung;
-
-–
-
-allenfalls Namen und Adresse der akkreditierten, anerkannten oder
+d. allenfalls Bezugnahme auf die von einer nach Artikel 148i akkreditierten, anerkannten oder ermächtigten Stelle ausgestellte Baumusterprüfbescheinigung;
+e. allenfalls Namen und Adresse der akkreditierten, anerkannten oder
 ermächtigten Stelle;
+f. Identifikation des Unterzeichners, der zur rechtsverbindlichen Unterzeichnung für den Hersteller oder seinen in der Schweiz niedergelassenen Bevollmächtigten befugt ist;
+g. für Bauteile eine Erklärung, dass sie die grundlegenden Sicherheitsanforderung erfüllen.
 
-–
+3.
 
-Identifikation des Unterzeichners, der zur rechtsverbindlichen Unterzeichnung für den Hersteller oder seinen in der Schweiz niedergelassenen Bevollmächtigten befugt ist;
+Im Fall von:
+a. Innenbordmotoren von Motoren mit Z-Antrieb ohne integriertes Abgassystem;
+b. nach der Richtlinie 97/68/EG typgenehmigten Motoren die die Werte
+der Stufe II gemäss Anhang I Nummer 4.2.3 der genannten Richtlinie
+einhalten; und
 
-–
+342
 
-für Bauteile eine Erklärung, dass sie die grundlegenden Sicherheitsanforderung erfüllen.
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
+343 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18). Der Text der Richtlinie kann beim Euro Info Center Schweiz, OSEC,
+Stampfenbachstr. 85 , 8035 Zürich, Internet: www.osec.ch/eics, bezogen oder auf der
+Internetadresse der offiziellen EU- Datenbank (www.europa.eu.int/eur-lex) eingesehen
+werden.
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
-296 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+169
 
-156
+747.201.1
+
+Binnenschifffahrt
+
+c.
+
+nach der Richtlinie 88/77/EWG typgenehmigten Motoren
+muss die Konformitätserklärung zusätzlich zu den Angaben gemäss
+Ziffer 2 eine Erklärung des Herstellers enthalten, dass:
+– der Motor den Anforderungen der EG-Richtlinie in Bezug auf die
+Abgasemissionen genügen wird, wenn er unter Beachtung der
+mitgelieferten Anweisungen des Herstellers in ein Sportboot eingebaut wird,
+– dass der Motor erst in Betrieb genommen werden darf, wenn das
+Boot, in das er eingebaut werden soll, sofern erforderlich, für mit
+den einschlägigen Bestimmungen dieser Richtlinie konform erklärt
+wurde.
+
+170
 
 Verordnung
 
 747.201.1
-Anhang 32297
+Anhang 32344
 (Art. 100)
 
 Prüfprogramm für Sportboote
 1 Neben dem Nachweis der Erfüllung der grundlegenden Sicherheitsanforderungen
-nach Anhang I der EG-Richtlinie298 sind zusätzlich die Anforderungen an Sportboote nach Artikel 107 (Grundsatz) nach dem folgenden Programm zu prüfen.
+nach Anhang I der EG-Richtlinie345 sind zusätzlich die Anforderungen an Sportboote nach Artikel 107 (Grundsatz) nach dem folgenden Programm zu prüfen.
 
 a.
 
@@ -9323,92 +10063,63 @@ an Schiffen mit Maschinenantrieb gemäss Artikel 109 und Anhang 10.
 
 2 Die Prüfprotokolle sind in den drei Schweizer Amtssprachen abzufassen und werden von der Vereinigung kantonaler Schifffahrtsämter herausgegeben.
 
-297
+344
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
-298 ABl. Nr. L 164 vom 30.6.1994, S. 15; berichtigt in: ABl. L 127 vom 10.6.1995, S. 27 und
-L 41 vom 15. 2. 2000, S. 20.
+345 ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch die Richtlinie 2003/44/EG des
+Europäischen Parlamentes und des Rates vom 16. Juni 2003 (ABl. L 214 vom 26.8.2003,
+S. 18)(AS 2007 2275)
 
-157
+171
 
 747.201.1
 
 Binnenschifffahrt
 
-Anhang 33299
+Anhang 33346
 (Art. 100 Abs. 4)
 
 Abnahmeprotokoll
-1 Das Abnahmeprotokoll ist in den drei Schweizer Amtssprachen abzufassen und
-enthält mindestens folgende Angaben:
+1.
 
-–
-
-Hersteller des Schiffes;
-
-–
-
-Typ des Schiffes;
-
-–
-
-HIN–Nummer (Schalen–Nummer);
-
-–
-
-Angabe über die Schiffsart;
-
-–
-
-Bestätigung der Durchführung der technischen Prüfung mit Angabe der
+Das Abnahmeprotokoll ist in den drei Schweizer Amtssprachen abzufassen
+und enthält mindestens folgende Angaben:
+a. Hersteller des Schiffes;
+b. Typ des Schiffes;
+c. HIN-Nummer (Schalen-Nummer);
+d. Angabe über die Schiffsart;
+e. Bestätigung der Durchführung der technischen Prüfung mit Angabe der
 Typenschein-Nummer gemäss technischem Prüfprotokoll;
+f. Bestätigung der Durchführung der Segelvermessung bei Segelschiffen
+mit Angabe der Typenschein-Nummer gemäss Segelvermessungsprotokoll;
+g. Bestätigung der Durchführung der Geräuschmessung bei Schiffen mit
+Maschinenantrieb mit Angabe der Typenschein-Nummer gemäss
+Geräuschmessprotokoll.
+h. Bestätigung der Einhaltung der Bestimmungen von Artikel 121
+Absatz 4;
+i. Bestätigung der Vollständigkeit der Ausrüstung nach Artikel 107a
+Absätze 3–5, 132 bzw. 134;
+j. Bestätigung der Vollständigkeit der Dokumente gemäss Ziffer 1 des
+Abnahmeprotokolls;
+k. Bestätigung der Übereinstimmung des Schiffes mit der geprüften Ausführung;
+l. Bestätigung über die Durchführung der Funktionskontrolle;
+m. Ort und Datum der Ausstellung des Abnahmeprotokolls;
+n. Name und Adresse der zur Prüfung ermächtigten Person oder der zur
+Prüfung ermächtigten Unternehmung.
 
-–
+2.
 
-Bestätigung der Durchführung der Segelvermessung bei Segelschiffen mit
-Angabe der Typenschein-Nummer gemäss Segelvermessungsprotokoll;
+Das Abnahmeprotokoll wird von der Vereinigung kantonaler Schifffahrtsämter herausgegeben.
 
-–
+3.
 
-Bestätigung der Durchführung der Geräuschmessung bei Schiffen mit Maschinenantrieb mit Angabe der Typenschein-Nummer gemäss Geräuschmessprotokoll;
+In der formalen Gestaltung des Abnahmeprotokolls ist die Herausgeberin
+frei. Es muss aber mindestens die unter Absatz 1 aufgeführten Angaben enthalten.
 
-–
+346
 
-Bestätigung der Durchführung der Abgastypenprüfung nach Artikel 121 Absatz 4;
+Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001 (AS 2001 1089). Fassung gemäss
+Ziff. II Abs. 3 der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007 (AS 2007 2275).
 
-–
-
-Bestätigung der Vollständigkeit der Ausrüstung nach Artikel 107a Absätze 3–5, 132 bzw. 134;
-
-–
-
-Bestätigung der Vollständigkeit der Dokumente gemäss Ziffer 1 des Abnahmeprotokolls;
-
-–
-
-Bestätigung der Übereinstimmung des Sportbootes mit der geprüften Ausführung;
-
-–
-
-Bestätigung über die Durchführung der Funktionskontrolle;
-
-–
-
-Ort und Datum der Ausstellung des Abnahmeprotokolls;
-
-–
-
-Name und Adresse der zur Prüfung ermächtigten Person oder der zur Prüfung ermächtigten Unternehmung.
-
-2 Das Abnahmeprotokoll wird von der Vereinigung kantonaler Schifffahrtsämter
-herausgegeben.
-3 In der formalen Gestaltung des Abnahmeprotokolls ist die Herausgeberin frei. Es
-muss aber mindestens die unter Absatz 1 aufgeführten Angaben enthalten.
-
-299
-
-158
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 9. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1089).
+172
