@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.12.1"
 title: "RÈGLEMENT fixant les frais dus pour certaines interventions de la police cantonale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95934/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/95947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18945"
 format: "pdf"
 ---
 
-Adopté le 23.03.1995, entrée en vigueur le 23.03.1995 - Etat au 01.01.2007 (en vigueur)
+Adopté le 23.03.1995, entrée en vigueur le 23.03.1995 - Etat au 01.12.2008 (en vigueur)
 
 RÈGLEMENT
 fixant les frais dus pour certaines interventions de la police cantonale
@@ -27,10 +27,7 @@ vu le préavis du Département de la justice, de la police et des affaires milit
 arrête
 
 133.12.1
-
-R. frais de la police cantonale
-
-Art. 1 2, 3
+Art. 1 2, 3, 4
 1
 
 La police cantonale perçoit les frais suivants :
@@ -57,7 +54,7 @@ voir tarifs de base
 Transports de fonds ou valeurs : prime horaire spéciale Fr. 45.- à Fr. 80.2.2 Services d'ordre ou de circulation lors de
 manifestations privées, sportives, commerciales ou
 autres
-- frais de préparation du service selon le genre et le Fr. 40.- à Fr. 2¿000.but de la manifestation
+- frais de préparation du service selon le genre et le Fr. 40.- à Fr. 2'000.but de la manifestation
 ...
 2.3 Surveillance lors de manifestations nautiques (à
 voir tarif de base
@@ -75,7 +72,9 @@ Fr. 2.- à Fr. 10.- voiture
 Fr. 11.- à Fr. 50.- poids lourds
 Fr. 32.- à Fr.150.- remorque (selon taille)
 Fr. 5.50 à Fr.100.Enlèvement d'objets encombrants (frais de transport Fr. 32.- à Fr. 150.en plus)
-3. Comportement des administrés
+3. Comportement des administrés : les frais ci-après
+constituent un forfait, prélevé à l'encontre de chaque
+contrevenant
 3.1 Frais d'intervention pour :
 - fausse alarme
 - tapage nocturne
@@ -87,14 +86,28 @@ conducteurs :
 stupéfiants et/ou médicaments
 - sous défaut de permis de conduire, retrait de permis
 de conduire et interdiction d'en faire usage
-- sous défaut de permis de circulation et de plaques Fr. 200.-à Fr. 1000.4. ...
+- sous défaut de permis de circulation et de plaques Fr. 200.-à Fr. 1000.3.3 Test à l'éthylomètre, en cas de résultat positif
+Fr. 60.- à Fr. 200.3.4 Test de dépistage de drogues, en cas de résultat
+Fr. 100.-à Fr. 200.-
+
+R. frais de la police cantonale
+
+133.12.1
+
+Police
+
+positif
+4. ...
 B. ACTES DE LA SURETÉ
 Prise non judiciaire d'empreintes digitales
-Fr. 43.- à Fr. 120.C. VENTE DE DOCUMENTS
+C. VENTE DE DOCUMENTS
 a) copies de rapports
-Fr. 32.- à Fr. 200.b) photocopies, selon procédé
-Fr. 16.- à Fr. 150.c) croquis et plans, selon format
-Fr. 22.- à Fr. 1 100.Art. 2 1
+b) photocopies, selon procédé
+c) croquis et plans, selon format
+
+Fr. 43.- à Fr. 120.Fr. 32.- à Fr. 200.Fr. 16.- à Fr. 150.Fr. 22.- à Fr. 1'100.-
+
+Art. 2 1
 1
 
 Les tarifs pour actes et prestations en faveur de tiers mentionnés sous lettres A et B incluent la taxe à la valeur ajoutée.
@@ -102,10 +115,6 @@ Les tarifs pour actes et prestations en faveur de tiers mentionnés sous lettres
 2
 
 Les documents énumérés sous lettre C ne sont pas soumis à l'impôt précité.
-
-133.12.1
-
-Police
 
 Art. 3
 1
@@ -135,138 +144,156 @@ Art. 6
 Le Département de la justice, de la police et des affaires militaires Aest chargé de l'exécution du présent règlement qui
 entre immédiatement en vigueur.
 
-Historique des modifications (RE-Pol)
+en vigueur
+Etat au 01.12.2008
+
+Tableau des modifications ( RE-Pol )
 
 133.12.1
 
-en vigueur
-Etat au 01.01.2007
+Règlement fixant les frais dus pour certaines interventions de la
+police cantonale (RE-Pol)
 
-lien vers arborescence systématique
-actes liés
-
-Règlement fixant les frais dus pour certaines interventions de la police
-cantonale (RE-Pol)
-lien vers acte en vigueur
-(RA/FAO 1995 128)
+133.12.1-01
 
 du 23.03.1995
 
-133.12.1-01
-Art.
-2
-5
+(RA/FAO 1995 128)
 
-modif. en bloc le 13.12.1995
+ev le 23.03.1995
 
-modif. en bloc le 07.07.2004
+(RA/FAO 1995 128)
 
-Alinéa(s)
-ch.3
-ch.4
+modif. en
 
-133.12.1-03
-lien vers version 3
-
-Modification
-Abrogation
-
-modif. en bloc le 13.12.2006
-
-Alinéa(s)
-1 ch.2.2,ch.3
-1 ch.2.2 tt2
-1 ch.3.1-3.2
-
-133.12.1-04
-lien vers version 4
-
-Art.
-1
-1
+(RA/FAO 1995 665)
 
 ev le 01.01.1996
 
 (RA/FAO 1995 665)
 
-historique article
-historique article
-
-Modification
-Abrogation
-
-lien vers version 2
-
+bloc le 13.12.1995
 Art.
-1
-1
-1
-
-(RA/FAO 1995 665)
+2
 
 Alinéa(s)
+
+En vigueur le
+
+5
 
 133.12.1-02
 
-Art.
-1
-1
+modif. en
 
-(RA/FAO 1995 128)
-
-Entrée en vigueur le 23.03.1995
-
+Etat
 Modification
+
+historique
+
 Abrogation
-Introduction
 
-modif. en bloc le 07.11.2007
-
-Alinéa(s)
-1 ch.3
-1 ch.3.3-3.4
-
-Modification
-Introduction
+historique
 
 (RA/FAO 2004 524)
-
-lien vers article
-lien vers article
-
-(RA/FAO 22.12.2006)
-
-lien vers article
-lien vers article
-lien vers article
-
-(RA/FAO 20.11.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
 
 ev le 01.07.2004
 
 (RA/FAO 2004 524)
 
-historique article
-historique article
+bloc le 07.07.2004
+Art.
+1
+
+Alinéa(s)
+ch.3
+
+1
+
+ch.4
+
+133.12.1-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+(RA/FAO 22.12.2006)
 
 ev le 01.01.2007
 
 (RA/FAO 22.12.2006)
 
-historique article
-historique article
-historique article
+bloc le 13.12.2006
+Art.
+1
+
+Alinéa(s)
+En vigueur le
+1 ch.2.2,ch.3
+
+Etat
+Modification
+
+historique
+
+1
+
+1 ch.2.2 tt2
+
+Abrogation
+
+historique
+
+1
+
+1 ch.3.1-3.2
+
+Introduction
+
+historique
+
+133.12.1-04
+
+modif. en
+
+(RA/FAO 20.11.2007)
 
 ev le 01.12.2007
 
 (RA/FAO 20.11.2007)
 
-historique article
-historique article
+bloc le 07.11.2007
+Actes liés
+Art.
+1
+
+Alinéa(s)
+1 ch.3
+
+1
+
+1 ch.3.3-3.4
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
 
 133.12.1
 
@@ -279,12 +306,15 @@ lien vers acte en vigueur
 Règlement fixant les frais dus pour certaines interventions de la police
 cantonale (RE-Pol)
 du 23.03.1995
+
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Loi du 18.12.1934 chargeant le Conseil d’Etat de ﬁxer, par voie d’arrêtés, les émoluments à
+percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (RSV
+172.55)
+Comm. B : Actuellement Département du territoire et de l’environnement
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Département du territoire et de l’environnement
