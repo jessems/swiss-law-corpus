@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM)"
 short: "LAAM"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20070501-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’armée et l’administration militaire
 510.10
 
 (LAAM)
-du 3 février 1995 (Etat le 1er mai 2007)
+du 3 février 1995 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 18 à 22, 45bis et 69 de la constitution1,2
@@ -3160,11 +3160,27 @@ Traitement des données115
 conscrits ainsi que celles des femmes qui seront invitées à la séance d’information.116 Ils se procurent ces données auprès du contrôle des habitants et du registre des familles, ainsi qu’auprès de la personne concernée.
 2 Les commandements compétents ainsi que les unités administratives de la Confé-
 
-dération et des cantons traitent les données des personnes astreintes au service militaire et des militaires féminins.117
+dération et des cantons traitent les données des personnes astreintes au service militaire et des militaires féminins. Ils sont habilités à utiliser systématiquement le
+numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants117.118 119
 3 La Confédération contrôle l’accomplissement des obligations militaires et l’enga-
 
-gement volontaire dans l’armée. A cet effet, elle exploite un système d’information118 (PISA: système d’information du personnel de l’armée). Il contient des
+gement volontaire dans l’armée. A cet effet, elle exploite un système d’information120 (PISA: système d’information du personnel de l’armée). Il contient des
 données relatives:
+
+113
+
+114
+
+115
+
+116
+117
+118
+119
+120
+
+46
+
 a.
 
 à la personne, dans la mesure où elles sont nécessaires au contrôle;
@@ -3182,23 +3198,6 @@ d.
 
 au service des tombés et des disparus.
 
-4 Les unités administratives de la Confédération et des cantons, ainsi que les com-
-
-mandants appelés à traiter des données concernant les personnes astreintes au service militaire et les militaires de sexe féminin, peuvent être raccordés au système
-d’information. Le Conseil fédéral règle les détails.
-
-113
-
-114
-
-115
-
-116
-117
-118
-
-46
-
 Nouvelle teneur du titre selon le ch. V 3 de la LF du 24 mars 2000 sur la création et
 l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
 depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
@@ -3210,6 +3209,9 @@ l’adaptation de bases légales concernant le traitement de données personnell
 depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957 3969; FF 2002 816).
+RS 831.10
+Phrase introduite par le ch. 4 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro
+d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957 3969; FF 2002 816).
 Nouvelle désignation selon le ch. V 3 de la LF du 24 mars 2000 sur la création et
@@ -3221,6 +3223,10 @@ Armée et administration militaire
 
 510.10
 
+4 Les unités administratives de la Confédération et des cantons, ainsi que les com-
+
+mandants appelés à traiter des données concernant les personnes astreintes au service militaire et les militaires de sexe féminin, peuvent être raccordés au système
+d’information. Le Conseil fédéral règle les détails.
 5 Les données concernant les jugements de tribunaux pénaux civils et militaires peu-
 
 vent être enregistrées dans la mesure où l’exigent les décisions relatives à l’exclusion du service militaire, à l’aptitude à l’avancement ou aux contrôles de sécurité
@@ -3229,7 +3235,7 @@ Art. 147
 
 Transmission de données
 
-1 L’assurance militaire et les unités administratives de la statistique fédérale119, du
+1 L’assurance militaire et les unités administratives de la statistique fédérale121, du
 
 régime de l’allocation pour perte de gain, de la taxe d’exemption, de la protection
 civile, du service civil, de la circulation routière ainsi que des tiers, peuvent obtenir
@@ -3258,26 +3264,11 @@ concernant des militaires à des fins de recrutement de membres ou de souscripti
 d’abonnements, ainsi que pour l’activité hors du service. Les militaires peuvent exiger que les données concernant leur personne ne soient pas transmises. Le Conseil
 fédéral règle les détails.
 
-Section 2120 Données sanitaires
-Art. 148121
-
-Traitement des données sanitaires
-
-1 La Confédération gère le système d’information médicale de l’armée, qui contient
-
-les données sanitaires nécessaires à l’appréciation médicale de l’aptitude au service
-des conscrits et des militaires astreints au service.
-119
+121
 
 Nouvelle expression selon le ch. II al. 2 de la LF du 18 mars 2005 sur le transfert à la
 CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
 (RO 2005 2881 2883; FF 2004 2659).
-120 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
-2000 (RO 2000 1891 1914; FF 1999 8381).
-121 Nouvelle teneur selon le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 
 47
 
@@ -3285,6 +3276,15 @@ de bases légales concernant le traitement de données personnelles, en vigueur 
 
 Organisation et administration
 
+Section 2122 Données sanitaires
+Art. 148123
+
+Traitement des données sanitaires
+
+1 La Confédération gère le système d’information médicale de l’armée, qui contient
+
+les données sanitaires nécessaires à l’appréciation médicale de l’aptitude au service
+des conscrits et des militaires astreints au service.
 2 On entend par données sanitaires:
 
 a.
@@ -3313,7 +3313,7 @@ c.
 auprès des tribunaux pénaux civils et militaires, ainsi que des autorités dont
 relève la juridiction administrative.
 
-Art. 148a122
+Art. 148a124
 
 Traitement des données médicales sur des civils
 
@@ -3326,7 +3326,26 @@ représentants légaux et de leurs médecins traitants.
 3 Elles ne doivent pas être traitées par le système d’information médicale de l’armée
 
 et doivent être détruites au terme de la prise en charge des personnes concernées.
-Art. 148b123
+
+122
+
+Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+123 Nouvelle teneur selon le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+124 Introduit par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+
+48
+
+Armée et administration militaire
+
+Art. 148b125
+
+510.10
 
 Communication des données sanitaires
 
@@ -3355,22 +3374,7 @@ muniquées aux autorités suivantes, dans la mesure où elles sont nécessaires 
 l’accomplissement de leurs tâches légales:
 a.
 
-122
-
-à l’assurance militaire124;
-
-Introduit par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
-2000 (RO 2000 1891 1914; FF 1999 8381).
-123 Introduit par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
-2000 (RO 2000 1891 1914; FF 1999 8381).
-
-48
-
-Armée et administration militaire
-
-510.10
+à l’assurance militaire126;
 
 b.
 
@@ -3394,7 +3398,7 @@ f.
 aux tribunaux civils et militaires et aux autorités de recours agissant dans le
 cadre des procédures judiciaires et administratives, pour autant que les dispositions de procédure prévoient, dans le cas d’espèce, l’obligation des médecins de témoigner.
 
-Section 3125 Données personnelles de la médecine aéronautique
+Section 3127 Données personnelles de la médecine aéronautique
 Art. 148c
 
 Traitement des données
@@ -3406,6 +3410,24 @@ a. des candidats au service de vol militaire;
 b.
 
 des membres du service de vol militaire;
+
+125
+
+Introduit par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+126 Nouvelle expression selon le ch. II al. 1 let. b de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
+(RO 2005 2881 2883; FF 2004 2659).
+127 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+
+49
+
+510.10
+
+Organisation et administration
 
 c.
 
@@ -3426,30 +3448,12 @@ Consultation des données
 que par les personnes concernées en présence d’un médecin qui est au service de
 l’unité administrative compétente ou a été mandaté par la personne concernée.
 2 Les médecins traitants, avec le consentement de la personne concernée, ainsi que le
-service médical de l’assurance militaire126, peuvent consulter les données en présence de médecins ou de psychologues de l’unité administrative compétente.
+service médical de l’assurance militaire128, peuvent consulter les données en présence de médecins ou de psychologues de l’unité administrative compétente.
 3 En cas de recours, le médecin en chef de l’armée peut également consulter les don-
 
 nées.
 
-124
-
-Nouvelle expression selon le ch. II al. 1 let. b de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
-125 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
-2000 (RO 2000 1891 1914; FF 1999 8381).
-126 Nouvelle expression selon le ch. II al. 1 let. b de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
-
-49
-
-510.10
-
-Organisation et administration
-
-Section 4127
+Section 4129
 Données sur les personnes exerçant une profession médicale
 Art. 148e
 
@@ -3461,11 +3465,13 @@ personnel médical indispensables à l’exploitation médicale et technique des
 personnel.
 2 La Confédération recueille les données sur le personnel médical:
 
+128
+
 a.
 
-auprès des unités administratives fédérales et cantonales compétentes en vertu de la présente loi, de la loi fédérale du 27 juin 1969 sur les organes directeurs et le Conseil de la défense128 ainsi que de la loi fédérale du
+auprès des unités administratives fédérales et cantonales compétentes en vertu de la présente loi, de la loi fédérale du 27 juin 1969 sur les organes directeurs et le Conseil de la défense130 ainsi que de la loi fédérale du
 19 décembre 1877 concernant l’exercice des professions de médecin, de
-pharmacien et de vétérinaire dans la Confédération suisse129;
+pharmacien et de vétérinaire dans la Confédération suisse131;
 
 b.
 
@@ -3474,6 +3480,21 @@ auprès des associations de médecins, de dentistes, de pharmaciens et de vété
 c.
 
 auprès des associations et des fédérations des représentants des autres professions médicales.
+
+Nouvelle expression selon le ch. II al. 1 let. b de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
+(RO 2005 2881 2883; FF 2004 2659).
+129 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
+2000 (RO 2000 1891 1914; FF 1999 8381).
+130 [RO 1970 349. RO 2003 187 annexe ch. I 27]
+131 RS 811.11
+
+50
+
+Armée et administration militaire
+
+510.10
 
 3 Le
 
@@ -3486,29 +3507,11 @@ Communication des données
 Les données sur le personnel médical peuvent être communiquées aux unités administratives fédérales et cantonales compétentes en matière d’affectation du personnel
 médical.
 
-Section 5130
+Section 5132
 Données personnelles relatives au développement professionnel
 des cadres
 Art. 148g
 1 Les unités administratives fédérales et cantonales compétentes en vertu de la présente loi peuvent, avec l’accord écrit de la personne concernée, traiter les données
-
-127
-
-Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept.
-2000 (RO 2000 1891 1914; FF 1999 8381).
-128 [RO 1970 349. RO 2003 187 annexe ch. I 27]
-129 RS 811.11
-130 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-50
-
-Armée et administration militaire
-
-510.10
-
 personnelles et les profils de la personnalité qui leur sont nécessaires en vue du
 développement professionnel des cadres de l’armée. Pour ce faire, la Confédération
 exploite un système d’information.
@@ -3521,7 +3524,7 @@ qu’elles ont désignées.
 cantonaux compétents en matière d’attribution de grades militaires et de fonctions
 dans l’armée.
 
-Section 6131 Autres dispositions
+Section 6133 Autres dispositions
 Art. 148h
 Le Conseil fédéral règle notamment:
 a.
@@ -3536,41 +3539,39 @@ c.
 
 la protection des personnes concernées et la sécurité des données;
 
+132
+
+Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+133 Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+
+51
+
+510.10
 d.
+
+Organisation et administration
 
 les congés à l’étranger et le contrôle portant sur l’accomplissement des obligations militaires des Suisses de l’étranger.
 
 Titre neuvième Dispositions finales
-Art. 149132
+Art. 149134
 
 Ordonnances de l’Assemblée fédérale
 
 L’Assemblée fédérale édicte les dispositions prévues aux art. 13, al. 6, 29, al. 2, 49,
 al. 3, 51, al. 2, et 93, al. 1 et 3, ainsi que les dispositions complémentaires de la procédure administrative militaire sous la forme d’ordonnances de l’Assemblée fédérale.
-Art. 149a133
+Art. 149a135
 
 Mesures de promotion de la paix
 
 Le Conseil fédéral peut mettre à disposition des installations et des équipements de
 l’armée pour des mesures de promotion de la paix internationale. A de telles fins, il
 peut soutenir ou créer des personnes morales de droit privé, ou encore s’y associer.
-131
-
-Introduite par le ch. V 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-132 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957 3969; FF 2002 816).
-133 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999
-(RO 1999 1153 1154; FF 1998 537).
-
-51
-
-510.10
-
-Organisation et administration
-
-Art. 149b134
+Art. 149b136
 
 Controlling politique
 
@@ -3595,8 +3596,26 @@ tion et des sports la compétence d’arrêter des prescriptions sur la sauvegar
 secret militaire.
 4 Il peut conclure avec des Etats étrangers des conventions visant au maintien du
 
-secret militaire.135
-Art. 150a136
+secret militaire.137
+
+134
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957 3969; FF 2002 816).
+135 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er mars 1999
+(RO 1999 1153 1154; FF 1998 537).
+136 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957 3969; FF 2002 816).
+137 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+(RO 2003 3957 3969; FF 2002 816).
+
+52
+
+Armée et administration militaire
+
+Art. 150a138
+
+510.10
 
 Conventions sur le statut des militaires
 
@@ -3605,8 +3624,6 @@ Conventions sur le statut des militaires
 questions juridiques et administratives découlant de l’envoi temporaire de militaires
 suisses à l’étranger ou le séjour temporaire de militaires étrangers en Suisse.
 2 Il peut ce faisant déroger au droit en vigueur dans les domaines suivants:
-
-134
 
 a.
 
@@ -3622,20 +3639,7 @@ c.
 l’importation et l’exportation de matériel et de biens d’équipement ainsi que
 de combustibles et de carburants de troupes étrangères.
 
-Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957 3969; FF 2002 816).
-135 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
-(RO 2003 3957 3969; FF 2002 816).
-136 Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001
-(RO 2001 2264 2265; FF 2000 433).
-
-52
-
-Armée et administration militaire
-
-Art. 151137
-
-510.10
+Art. 151139
 
 Dispositions transitoires régissant la mise en place de la nouvelle
 organisation de l’armée
@@ -3643,7 +3647,7 @@ organisation de l’armée
 1 Le
 
 Conseil fédéral met en place progressivement la nouvelle organisation de
-l’armée après l’entrée en vigueur de la modification du 4 octobre 2002138. Il règle
+l’armée après l’entrée en vigueur de la modification du 4 octobre 2002140. Il règle
 pour une période transitoire de cinq ans au plus notamment:
 a.
 
@@ -3682,14 +3686,15 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur: 1er janvier 1996
-Annexe ch. 3: 1er juillet 1995139
+Annexe ch. 3: 1er juillet 1995141
+138
 
-137
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
+Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er sept. 2001
+(RO 2001 2264 2265; FF 2000 433).
+139 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004
 (RO 2003 3957 3969; FF 2002 816).
-138 RO 2003 3957
-139 ACF du 19 juin 1995 (RO 1995 4131)
+140 RO 2003 3957
+141 ACF du 19 juin 1995 (RO 1995 4131)
 
 53
 
@@ -3700,22 +3705,22 @@ Organisation et administration
 Annexe
 
 Modification et abrogation du droit en vigueur
-1. Loi fédérale du 20 décembre 1968 sur la procédure administrative140
+1. Loi fédérale du 20 décembre 1968 sur la procédure administrative142
 Art. 3, let. d
 ...
 
 2. Loi du 19 septembre 1978 sur l’organisation de l’administration
-fédérale141
+fédérale143
 Art. 58, al. 1, let. F
 ...
 
 3. Arrêté fédéral du 9 octobre 1992 sur la consultation des documents
-du Ministère public de la Confédération142
+du Ministère public de la Confédération144
 Art. 9, al. 2
 ...
 
-140
-141
+142
+143
 
 RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
@@ -3724,7 +3729,7 @@ RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi
 ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir
 actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de
 l’administration» (RS 172.010).
-142 [RO 1993 375, 1995 4093. RO 2001 189 art. 1]
+144 [RO 1993 375, 1995 4093. RO 2001 189 art. 1]
 
 54
 
@@ -3732,13 +3737,13 @@ Armée et administration militaire
 
 510.10
 
-4. Loi fédérale d’organisation judiciaire du 16 décembre 1943143
+4. Loi fédérale d’organisation judiciaire du 16 décembre 1943145
 Art. 99, al. 1, let. d, et al. 2
 ...
 Art. 100, al. 2
 ...
 
-5. Code pénal militaire144
+5. Code pénal militaire146
 Art. 2, ch. 10
 ...
 Art. 3, ch. 5
@@ -3748,7 +3753,7 @@ Art. 18
 Art. 191b
 ...
 
-143
+145
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450,
@@ -3763,7 +3768,7 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
-144 RS 321.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+146 RS 321.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 55
 
@@ -3772,17 +3777,17 @@ ch. III. RO 2006 1205 art. 131 al. 1].
 Organisation et administration
 
 6. Loi fédérale du 1er juillet 1966 sur la protection de la nature et
-du paysage145
+du paysage147
 Art. 11, première phrase
 ...
-Art. 22, al. 3146
+Art. 22, al. 3148
 ...
 
-7. Organisation militaire du 12 avril 1907147
+7. Organisation militaire du 12 avril 1907149
 Abrogée
 
 8. Arrêté fédéral du 30 mars 1949 concernant l’administration
-de l’armée148
+de l’armée150
 Art. 3, al. 1
 ...
 Art. 3, al. 2, 4, al. 2 et 9, al. 4
@@ -3795,9 +3800,9 @@ Abrogé
 Art. 17, al. 1
 ...
 
-145
-146
 147
+148
+149
 
 RS 451. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 La 2e phrase a été abrogée.
@@ -3806,7 +3811,7 @@ La 2e phrase a été abrogée.
 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
 1992 288 annexe ch. 20 2392 ch. I 2 2521 art. 55 ch. 3, 1993 901 annexe ch. 5 3043
 annexe ch. 2, 1994 1622 art. 22 al. 2. RO 1995 4093 annexe ch. 7].
-148 RS 510.30. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
+150 RS 510.30. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
 
 56
 
@@ -3868,10 +3873,10 @@ l’administration militaire».
 
 9. Arrêté de l’Assemblée fédérale du 12 juin 1946 fixant l’indemnité
 due aux cantons pour l’entretien et la mise en état de l’équipement
-personnel149
+personnel151
 Abrogé
 
-149
+151
 
 58
 
@@ -3882,30 +3887,30 @@ Armée et administration militaire
 510.10
 
 10. Arrêté de l’Assemblée fédérale du 28 juin 1946 concernant la
-remise de chaussures dans l’armée150
+remise de chaussures dans l’armée152
 Abrogé
 
 11. Loi fédérale du 24 juin 1904 sur le contrôle de l’importation et
-de l’emploi des pigeons voyageurs151
+de l’emploi des pigeons voyageurs153
 Abrogée
 
 12. Arrêté fédéral du 8 décembre 1961 concernant le service militaire
-des Suisses de l’étranger et des doubles nationaux152
+des Suisses de l’étranger et des doubles nationaux154
 Abrogé
 
-13. Loi fédérale du 4 octobre 1985 sur le transport public153
+13. Loi fédérale du 4 octobre 1985 sur le transport public155
 Art. 8a
 ...
 
-14. Loi fédérale du 19 juin 1992 sur l’assurance militaire154
+14. Loi fédérale du 19 juin 1992 sur l’assurance militaire156
 Art. 1, al. 1, let. e
 ...
 
-150
-151
 152
 153
 154
+155
+156
 
 [RS 5 304]
 [RS 5 383; RO 1949 43 art. 1er]
@@ -3919,19 +3924,19 @@ RS 833.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Organisation et administration
 
-15. Code des obligations155
-Art. 336, al. 1, let. e156 157
+15. Code des obligations157
+Art. 336, al. 1, let. e158 159
 ...
-Art. 336c, al 1., let. a158
+Art. 336c, al 1., let. a160
 ...
 
-155
-156
+157
+158
 
 RS 220
 Complété par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Adaptation à la modification de l’art. 336c, al. 1, let. a, CO.
-157 Cette let. a actuellement une nouvelle teneur.
-158 Cette let. a actuellement une nouvelle teneur.
+159 Cette let. a actuellement une nouvelle teneur.
+160 Cette let. a actuellement une nouvelle teneur.
 
 60
