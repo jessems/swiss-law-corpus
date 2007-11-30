@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20070715-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.0
 
 (Loi sur l’assurance-chômage, LACI)
-du 25 juin 1982 (Etat le 15 juillet 2007)
+du 25 juin 1982 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, al. 1, let. a et e, et 34novies de la constitution1,2
@@ -4242,14 +4242,19 @@ du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1)
 Assurance-chômage
 
 Art. 96332
-Art. 96a333
-Art. 96b334
+
+Utilisation du numéro d’assuré AVS
+
+Les organes chargés d’appliquer la présente loi sont habilités à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales,
+conformément aux dispositions de la LAVS333.
+Art. 96a334
+Art. 96b335
 
 Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
+Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
 données sensibles et les profils de la personnalité, qui leur sont nécessaires pour
-accomplir les tâches que leur assigne cette loi, notamment pour:
+accomplir les tâches que leur assigne la présente loi, notamment pour:336
 a.
 
 enregistrer, conseiller et placer les assurés qui demandent des prestations
@@ -4287,18 +4292,45 @@ surveiller l’exécution de la présente loi;
 
 i.
 
-établir des statistiques.
+établir des statistiques;
 
-Art. 96c335
+j.337 attribuer ou vérifier le numéro d’assuré AVS.
+
+332
+
+333
+334
+335
+336
+337
+
+62
+
+Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1). Nouvelle teneur selon le ch. 14 de l'annexe à la LF du
+23 juin 2006 ((Nouveau numéro d'assuré AVS), en vigueur depuis le 1er déc. 2007
+(RO 2007 5259 5263; FF 2006 515).
+RS 831.10
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par
+le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2772; FF 2000 219).
+Nouvelle teneur selon le ch. 14 de l'annexe à la LF du 23 juin 2006 ((Nouveau numéro
+d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+Introduite par le ch. 14 de l'annexe à la LF du 23 juin 2006 ((Nouveau numéro d'assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+
+837.0
+
+LACI
+
+Art. 96c338
 
 Procédure d’appel
 
 1 Les organes suivants peuvent accéder par une procédure d’appel aux systèmes
 
 d’information gérés par l’organe de compensation (art. 83, al. 1, let. i) pour accomplir les tâches citées à l’al. 2:
-
-332
-
 a.
 
 l’organe de compensation de l’assurance-chômage;
@@ -4318,21 +4350,6 @@ les offices régionaux de placement;
 e.
 
 les services chargés de la logistique des mesures relatives au marché du travail.
-
-Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-333 Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par
-le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
-334 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2772; FF 2000 219).
-335 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2772; FF 2000 219).
-
-62
-
-837.0
-
-LACI
 
 2 Ils peuvent accéder aux données personnelles, y compris aux données sensibles et
 
@@ -4379,15 +4396,27 @@ assurer que l’offre de mesures relatives au marché du travail est suffisante.
 
 à saisir, leur durée de conservation, l’accès aux données, l’organisation et l’exploitation des systèmes d’information, la collaboration entre les autorités désignées à
 l’al. 1 et la sécurité des données.
-Art. 96d336
-Art. 97337
-Art. 97a338
+
+338
+
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2772; FF 2000 219).
+
+63
+
+837.0
+
+Assurance-chômage
+
+Art. 96d339
+Art. 97340
+Art. 97a341
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes
 
-chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA339:
+chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA342:
 a.
 
 à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
@@ -4399,32 +4428,29 @@ b.
 aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32,
 al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 
-336
+bbis.343 à des organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
 
-Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par
-le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
-337 Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-338 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2772; FF 2000 219).
-339 RS 830.1
+339
+340
+341
+342
+343
+344
+345
+346
 
-63
-
-837.0
-
-Assurance-chômage
+64
 
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
 art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct340 et aux dispositions cantonales correspondantes;
+direct344 et aux dispositions cantonales correspondantes;
 
 d.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale341;
+1992 sur la statistique fédérale345;
 
 e.
 
@@ -4441,18 +4467,37 @@ litige relevant du droit de la famille ou des successions;
 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
 leur sont nécessaires pour établir les faits en cas de crime ou de délit;
 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
-LP342;
-5. aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer
-les lois fiscales.343
+LP346;
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par
+le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2772; FF 2000 219).
+RS 830.1
+Introduite par le ch. 14 de l'annexe à la LF du 23 juin 2006 ((Nouveau numéro d'assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+RS 642.11
+RS 431.01
+RS 281.1
 
-2 ...344
+837.0
+
+LACI
+
+5.
+
+aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer
+les lois fiscales.347
+
+2 ...348
 3 En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à
 
 l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
-être garanti.345
+être garanti.349
 4 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
 
-gation à l’art. 33 LPGA:346
+gation à l’art. 33 LPGA:350
 a.
 
 s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
@@ -4467,28 +4512,6 @@ l’intérêt de l’assuré.
 5 Seules les données qui sont nécessaires au but en question peuvent être communi-
 
 quées.
-340
-341
-342
-343
-
-RS 642.11
-RS 431.01
-RS 281.1
-Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-344 Abrogé par le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
-345 Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-346 Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-
-64
-
-837.0
-
-LACI
-
 6 Le Conseil fédéral règle les modalités de la communication et l’information de la
 
 personne concernée.
@@ -4496,17 +4519,45 @@ personne concernée.
 
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-Art. 98347
-Art. 98a348
+Art. 98351
+Art. 98a352
 
 Rapports avec l’assurance militaire
 
 En cas de concours de prestations prévues par la présente loi avec des prestations
-prévues par la loi fédérale du 19 juin 1992349 sur l’assurance militaire, la priorité est
+prévues par la loi fédérale du 19 juin 1992353 sur l’assurance militaire, la priorité est
 en principe donnée aux prestations de l’assurance militaire.
-Art. 99350
 
-Titre 7351
+347
+348
+349
+350
+351
+352
+353
+
+Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Abrogé par le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Introduit par le ch. 8 de l’annexe à la LF du 19 juin 1992 sur l’assurance militaire,
+en vigueur depuis le 1er janv. 1994 (RS 833.1).
+RS 833.1
+
+65
+
+837.0
+
+Assurance-chômage
+
+Art. 99354
+
+Titre 7355
 
 Particularités de la procédure et des voies de droit
 
@@ -4516,31 +4567,38 @@ Principes
 
 1 Une décision est rendue dans les cas relevant des art. 36, al. 4, 45, al. 4, et 59c, de
 
-même que dans les cas faisant l’objet d’une demande en réparation.352 Pour le reste,
-en dérogation à l’art. 49, al. 1, LPGA353, la procédure simplifiée prévue à l’art. 51
+même que dans les cas faisant l’objet d’une demande en réparation.356 Pour le reste,
+en dérogation à l’art. 49, al. 1, LPGA357, la procédure simplifiée prévue à l’art. 51
 LPGA est applicable, sauf si la demande a été entièrement ou partiellement rejetée.
 2 Les cantons peuvent, en dérogation à l’art. 52, al. 1, LPGA, conférer la compétence
 
-de traiter l’opposition à une autorité autre que celle qui a pris la décision.354
+de traiter l’opposition à une autorité autre que celle qui a pris la décision.358
 3 Le Conseil fédéral peut régler la compétence à raison du lieu du tribunal cantonal
+des assurances autrement qu’à l’art. 58, al. 1 et 2, LPGA.359
+4 Les oppositions, les recours et les recours de droit administratif contre les décisions
 
-des assurances autrement qu’à l’art. 58, al. 1 et 2, LPGA.355
+prises en vertu des art. 15 et 30 n’ont pas d’effet suspensif.360
+Art. 101361
 
-347
-348
-349
-350
-351
-352
-353
+Autorité particulière de recours
+
+En dérogation à l’art. 58, al. 1, LPGA362, les décisions et les décisions sur recours de
+l’OFIAMT363 ainsi que les décisions de l’organe de compensation peuvent faire
+l’objet d’un recours devant le Tribunal administratif fédéral.
+
 354
 355
+356
+357
+358
+359
+360
+361
+362
+363
 
-Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Introduit par le ch. 8 de l’annexe à la LF du 19 juin 1992 sur l’assurance militaire,
-en vigueur depuis le 1er janv. 1994 (RS 833.1).
-RS 833.1
+66
+
 Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
@@ -4552,32 +4610,26 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3475 3478; FF 2002 763).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3475 3478; FF 2002 763).
-
-65
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. 115 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 830.1
+Secrétariat d’Etat à l’économie (SECO).
 
 837.0
 
-Assurance-chômage
+LACI
 
-4 Les oppositions, les recours et les recours de droit administratif contre les décisions
-
-prises en vertu des art. 15 et 30 n’ont pas d’effet suspensif.356
-Art. 101357
-
-Autorité particulière de recours
-
-En dérogation à l’art. 58, al. 1, LPGA358, les décisions et les décisions sur recours de
-l’OFIAMT359 ainsi que les décisions de l’organe de compensation peuvent faire
-l’objet d’un recours devant le Tribunal administratif fédéral.
-Art. 102360
+Art. 102364
 
 Qualité pour recourir
 
-1 L’OFIAMT361 a également qualité pour recourir devant les tribunaux cantonaux
+1 L’OFIAMT365 a également qualité pour recourir devant les tribunaux cantonaux
 
 des assurances contre les décisions des autorités cantonales, des offices régionaux de
 placement et des caisses.
-2 L’OFIAMT362, les autorités cantonales et les caisses ont en outre qualité pour
+2 L’OFIAMT366, les autorités cantonales et les caisses ont en outre qualité pour
 recourir devant le Tribunal fédéral des assurances contre les décisions des tribunaux
 cantonaux des assurances.
 
@@ -4586,7 +4638,7 @@ Abrogés
 
 Titre 8
 
-Dispositions pénales363
+Dispositions pénales367
 
 Art. 105
 
@@ -4595,26 +4647,26 @@ Délits
 Celui qui, par des indications fausses ou incomplètes ou de toute autre manière, aura
 obtenu, pour lui-même ou pour autrui, des prestations de l’assurance auxquelles il
 n’avait pas droit,
+celui qui, par des indications fausses ou incomplètes ou de toute autre manière, aura
+obtenu du fonds de compensation des prestations en faveur du fondateur d’une
+caisse, alors que celui-ci n’y avait pas droit,
+celui qui aura violé l’obligation de garder le secret,
+celui qui, dans l’application de la présente loi, aura abusé de sa situation de fonctionnaire d’une caisse aux fins d’en tirer un avantage pour lui-même ou le fondateur
+de la caisse ou encore de désavantager un tiers,
+sera puni de l’emprisonnement pour six mois au plus ou d’une amende de 30 000
+francs au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine
+plus élevée par le code pénal368. Les deux peines peuvent être cumulées.369
 
-356
-357
-358
-359
-360
-361
+364
+365
 
-362
+366
 
-363
+367
 
-66
+368
+369
 
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. 115 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 830.1
-Secrétariat d’Etat à l’économie (SECO).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3475 3478; FF 2002 763).
 Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
@@ -4626,21 +4678,17 @@ l’organisation du Département fédéral de l’économie – RS 172.216.1)
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+67
 
 837.0
 
-LACI
-
-celui qui, par des indications fausses ou incomplètes ou de toute autre manière, aura
-obtenu du fonds de compensation des prestations en faveur du fondateur d’une
-caisse, alors que celui-ci n’y avait pas droit,
-celui qui aura violé l’obligation de garder le secret,
-celui qui, dans l’application de la présente loi, aura abusé de sa situation de fonctionnaire d’une caisse aux fins d’en tirer un avantage pour lui-même ou le fondateur
-de la caisse ou encore de désavantager un tiers,
-sera puni de l’emprisonnement pour six mois au plus ou d’une amende de 30 000
-francs au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine
-plus élevée par le code pénal364. Les deux peines peuvent être cumulées.365
 Art. 106
+
+Assurance-chômage
 
 Contraventions
 
@@ -4651,7 +4699,7 @@ l’aura rendu impossible de toute autre manière,
 celui qui aura refusé de remplir les formules prescrites ou les aura remplies contrairement à la vérité,
 celui qui, en qualité d’employé d’une caisse ou d’un organe d’exécution cantonal,
 aura intentionnellement présenté de manière fausse ou incomplète les comptes de
-ladite caisse ou d’autres documents, ou366
+ladite caisse ou d’autres documents, ou370
 celui qui, en qualité de fondateur d’une caisse d’association, n’aura pas tenu de
 compte séparé pour les mouvements de paiements ou aura utilisé un tel compte à
 d’autres fins,
@@ -4663,25 +4711,8 @@ Délits et contraventions dans la gestion d’une entreprise
 Si le délit ou la contravention est commis dans la gestion d’une personne morale,
 d’une société de personnes ou d’une entreprise à raison sociale individuelle ou dans
 la gestion d’une corporation ou d’un établissement de droit public, les art. 6 et 7 de
-la loi fédérale du 22 mars 1974 sur le droit pénal administratif367 sont applicables.
-
-364
-365
-
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-366 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-367 RS 313.0
-
-67
-
-837.0
-
-Assurance-chômage
-
-Art. 108368
+la loi fédérale du 22 mars 1974 sur le droit pénal administratif371 sont applicables.
+Art. 108372
 
 Titre 9
 Chapitre 1
@@ -4697,15 +4728,30 @@ Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution. Il entend au préalable les
 cantons et les organisations intéressées.
-Art. 110369
+
+370
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+371 RS 313.0
+372 Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+
+68
+
+837.0
+
+LACI
+
+Art. 110373
 
 Surveillance
 
-Les autorités de surveillance (art. 76 LPGA370) veillent notamment à assurer une
+Les autorités de surveillance (art. 76 LPGA374) veillent notamment à assurer une
 application uniforme du droit. Elles peuvent donner des instructions aux organes
 d’exécution.
-Art. 110a et 110b371
-Art. 111 et 112372
+Art. 110a et 110b375
+Art. 111 et 112376
 
 Section 2
 
@@ -4715,17 +4761,8 @@ Art. 113
 1 Les cantons prennent les mesures qui leur incombent en vertu de la présente loi et
 
 des ordonnances du Conseil fédéral. Ils édictent les dispositions d’exécution et les
-soumettent à l’approbation de la Confédération.373
+soumettent à l’approbation de la Confédération.377
 2 Les cantons:
-
-368
-369
-370
-371
-372
-373
-
-68
 
 a.
 
@@ -4735,8 +4772,23 @@ b.
 
 désignent les autorités compétentes et les autorités de recours;
 
-Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+c.378 instituent des offices régionaux de placement selon l’art. 85b;
+d.379 instituent des commissions tripartites selon l’art. 85c;
+e.380 règlent la procédure;
+f.381 veillent à instaurer une collaboration efficace entre les offices compétents en
+matière d’assurance et ceux dont relève le domaine du placement;
+
+373
+374
+375
+376
+377
+
+378
+379
+380
+381
+
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
@@ -4746,19 +4798,24 @@ Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+
+69
 
 837.0
 
-LACI
+Assurance-chômage
 
-c.374 instituent des offices régionaux de placement selon l’art. 85b;
-d.375 instituent des commissions tripartites selon l’art. 85c;
-e.376 règlent la procédure;
-f.377 veillent à instaurer une collaboration efficace entre les offices compétents en
-matière d’assurance et ceux dont relève le domaine du placement;
-g.378 désignent cinq jours fériés donnant droit à l’indemnité de chômage selon
+g.382 désignent cinq jours fériés donnant droit à l’indemnité de chômage selon
 l’art. 19.
-3 ...379
+3 ...383
 
 Chapitre 2
 Modification, abrogation et prorogation du droit en vigueur
@@ -4768,7 +4825,7 @@ Art. 114
 
 Loi fédérale sur l’assurance-maladie
 
-La loi fédérale du 13 juin 1911 sur l’assurance-maladie380 est modifiée comme il
+La loi fédérale du 13 juin 1911 sur l’assurance-maladie384 est modifiée comme il
 suit:
 Art. 12bis, al. 1bis et 2bis
 ...
@@ -4776,29 +4833,30 @@ Art. 115
 
 Loi fédérale sur le contrat d’assurance
 
-La loi fédérale du 2 avril 1908 sur le contrat d’assurance381 est modifiée comme il
+La loi fédérale du 2 avril 1908 sur le contrat d’assurance385 est modifiée comme il
 suit:
 Art. 9
 ...
+Art. 100, al. 2
+...
+Art. 116
 
-374
-375
-376
-377
-378
-379
-380
+Loi fédérale sur l’assurance militaire
 
-381
+La loi fédérale du 20 septembre 1949 sur l’assurance militaire386 est modifiée
+comme il suit;
+Art. 20, al. 5
+...
 
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
+382
+383
+384
+
+385
+386
+
+70
+
 Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 273 294; FF 1994 I 340).
 Abrogé par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340).
@@ -4807,36 +4865,26 @@ Abrogé par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340).
 annexe ch. 1, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511.
 RO 1995 1328 annexe ch. 1]
 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-69
+[RO 1949 1775, 1956 815, 1959 316, 1964 245, 1968 588, 1972 909, 1982 1676 2184,
+1990 1882, 1991 362. RO 1993 3043 annexe ch. 1]
 
 837.0
 
-Assurance-chômage
+LACI
 
-Art. 100, al. 2
-...
-Art. 116
-
-Loi fédérale sur l’assurance militaire
-
-La loi fédérale du 20 septembre 1949 sur l’assurance militaire382 est modifiée
-comme il suit;
-Art. 20, al. 5
-...
 Art. 117
 
 Code des obligations
 
-Le code des obligations383 est modifié comme il suit:
+Le code des obligations387 est modifié comme il suit:
 Art. 329b, al. 1
 ...
-Art. 117a384
+Art. 117a388
 
 Loi fédérale sur la prévoyance professionnelle vieillesse, survivants
 et invalidité
 
-La loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité385 est modifiée comme il suit:
+La loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité389 est modifiée comme il suit:
 Art. 2, titre médian et al. 1bis
 ...
 Art. 10, al. 1 et 2, 1re phrase, et al. 3, 2e phrase
@@ -4848,21 +4896,6 @@ Art. 47
 Art. 60, al. 2, let. e
 ...
 
-382
-
-[RO 1949 1775, 1956 815, 1959 316, 1964 245, 1968 588, 1972 909, 1982 1676 2184,
-1990 1882, 1991 362. RO 1993 3043 annexe ch. 1]
-383 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
-384 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er juillet 1997
-(RO 1996 273, 1997 60 ch. II 1 806; FF 1994 I 340).
-385 RS 831.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-70
-
-837.0
-
-LACI
-
 Section 2
 
 Abrogation du droit en vigueur
@@ -4872,18 +4905,35 @@ Art. 118
 
 a.
 
-l’arrêté fédéral du 8 octobre 1976 instituant l’assurance-chômage obligatoire386 (régime transitoire);
+l’arrêté fédéral du 8 octobre 1976 instituant l’assurance-chômage obligatoire390 (régime transitoire);
 
 b.
 
-la loi fédérale du 22 juin 1951 sur l’assurance-chômage387;
+la loi fédérale du 22 juin 1951 sur l’assurance-chômage391;
+
+387
+388
+
+RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er juillet 1997
+(RO 1996 273, 1997 60 ch. II 1 806; FF 1994 I 340).
+389 RS 831.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+390 [RO 1977 208, 1982 166 1894]
+391 [RO 1951 1167, 1959 559, 1965 325 art. 61, 1967 25, 1968 90, 1973 1535,
+1975 1078 ch. I, II, VI, 1977 208 art. 38 al. 1 let. a, 1982 1209]
+
+71
+
+837.0
+
+Assurance-chômage
 
 c.
 
 les ch. I à III et le ch. VI de l’arrêté fédéral du 20 juin 1975 instituant dans le
-domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de l’emploi et des revenus388;
+domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de l’emploi et des revenus392;
 
-d.389 l’arrêté fédéral du 19 mars 1993 sur les mesures en matière d’assurance-chômage390.
+d.393 l’arrêté fédéral du 19 mars 1993 sur les mesures en matière d’assurance-chômage394.
 2 Les dispositions abrogées continuent de s’appliquer aux faits qui se sont produits
 
 avant l’entrée en vigueur de la présente loi.
@@ -4893,45 +4943,32 @@ Section 3
 Prorogation du droit en vigueur
 
 Art. 119
-L’arrêté fédéral du 20 juin 1975391 instituant dans le domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de
+L’arrêté fédéral du 20 juin 1975395 instituant dans le domaine de l’assurance-chômage et du marché du travail des mesures propres à combattre le fléchissement de
 l’emploi et des revenus est modifié comme il suit:
-Ch. VII, al. 5392
+Ch. VII, al. 5396
 ...
-
-386
-387
-388
-389
-390
-391
-392
-
-[RO 1977 208, 1982 166 1894]
-[RO 1951 1167, 1959 559, 1965 325 art. 61, 1967 25, 1968 90, 1973 1535,
-1975 1078 ch. I, II, VI, 1977 208 art. 38 al. 1 let. a, 1982 1209]
-[RO 1975 1078, 1977 208 art. 37]
-Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-[RO 1993 1066]
-[RO 1975 1078, 1977 208 art. 37]
-Publié par erreur au RO comme al. 6.
-
-71
-
-837.0
-
-Assurance-chômage
 
 Chapitre 3
 
-Dispositions transitoires393
+Dispositions transitoires397
 
 Art. 120
 
-Caisses reconnues394
+Caisses reconnues398
 
 Parmi les caisses existantes au moment de l’entrée en vigueur de la présente loi, sont
 réputées agréées, sans qu’il soit nécessaire d’engager une nouvelle procédure d’agrément:
+
+392
+393
+394
+395
+396
+397
+398
+
+72
+
 a.
 
 les caisses publiques dont le fondateur est un canton et dont le champ d’activité s’étend au canton tout entier;
@@ -4940,7 +4977,22 @@ b.
 
 les caisses d’association à l’exception des caisses d’entreprise.
 
-Art. 120a395
+[RO 1975 1078, 1977 208 art. 37]
+Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+[RO 1993 1066]
+[RO 1975 1078, 1977 208 art. 37]
+Publié par erreur au RO comme al. 6.
+Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement
+budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+
+837.0
+
+LACI
+
+Art. 120a399
 
 Participation de la Confédération de 2006 à 2008
 
@@ -4952,29 +5004,33 @@ let. b, s’élève à 0,12 % de la somme des salaires soumis à cotisations pou
 
 le 2,5 % de la somme des salaires soumis à cotisations, la réduction de la participation de la Confédération ne sera pas poursuivie.
 
-Chapitre 4396 Relation avec le droit européen
-Art. 121397
+Chapitre 4400 Relation avec le droit européen
+Art. 121401
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71398 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71402 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
 
-393
-394
-395
-396
+399
+400
 
-397
+401
 
-398
+402
 
-72
+403
+404
+405
 
-Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement
-budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
-Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
-2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes403, dans la version du protocole du 26 octobre
+2004 relatif à l’extension de l’accord sur la libre circulation des personnes
+aux nouveaux Etats membres de la CE404, son annexe II et les règlements
+nos 1408/71 et 574/72405 dans leur version adaptée;
+
 Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
 Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
@@ -4991,54 +5047,6 @@ régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non 
 membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
 version en vigueur selon l’accord sur la libre circulations des personnes
 (RS 0.831.109.268.1) et la Convention AELE révisée.
-
-LACI
-
-837.0
-
-a.
-
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
-d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes399, dans la version du protocole du 26 octobre
-2004 relatif à l’extension de l’accord sur la libre circulation des personnes
-aux nouveaux Etats membres de la CE400, son annexe II et les règlements
-nos 1408/71 et 574/72401 dans leur version adaptée;
-
-b.402 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange403 dans la version de l’Accord du 21 juin 2001 amendant la
-Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
-1408/71 et 574/72 dans leur version adaptée.
-2 Les expressions «Etats membres de la Communauté européenne» et «Etats de la
-Communauté européenne» figurant dans des dispositions de cette loi désignent les
-Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
-
-Chapitre 5404 Référendum et entrée en vigueur
-Art. 122405
-1 La présente loi est soumise au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur:
-Art. 51 à 58 et 109: 1er janvier 1983406
-Toutes les autres dispositions: 1er janvier 1984407
-
-Dispositions transitoires de la modification du 22 mars 2002408
-1 Jusqu’au 31 décembre 2003, le taux de cotisation visé à l’art. 3, al. 2, s’élève à
-
-3 %.
-
-399
-400
-401
-
-402
-403
-404
-405
-406
-407
-408
-
 RS 0.142.112.681
 RO 2006 995
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
@@ -5047,13 +5055,6 @@ sociale aux travailleurs salariés, aux travailleurs non salariés et aux membre
 famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
 vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.11) et la Convention AELE révisée.
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
-Anciennement Chap. 4.
-Anciennement art. 121.
-ACF du 6 déc. 1982. (RO 1982 2224)
-O du 31 août 1983 (RS 837.01)
-RO 2003 1728 1755; FF 2001 2123
 
 73
 
@@ -5061,6 +5062,27 @@ RO 2003 1728 1755; FF 2001 2123
 
 Assurance-chômage
 
+b.406 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange407 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
+1408/71 et 574/72 dans leur version adaptée.
+2 Les expressions «Etats membres de la Communauté européenne» et «Etats de la
+Communauté européenne» figurant dans des dispositions de cette loi désignent les
+Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
+
+Chapitre 5408 Référendum et entrée en vigueur
+Art. 122409
+1 La présente loi est soumise au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur:
+Art. 51 à 58 et 109: 1er janvier 1983410
+Toutes les autres dispositions: 1er janvier 1984411
+
+Dispositions transitoires de la modification du 22 mars 2002412
+1 Jusqu’au 31 décembre 2003, le taux de cotisation visé à l’art. 3, al. 2, s’élève à
+
+3 %.
 2 Jusqu’au 31 décembre 2003, le taux de cotisation sur la tranche de salaire située
 
 entre le montant maximum du gain assuré et deux fois et demie ce montant s’élève à
@@ -5068,10 +5090,24 @@ entre le montant maximum du gain assuré et deux fois et demie ce montant s’é
 3 Si une extinction des dettes est prévisible dans le courant de l’année 2003, le Con-
 
 seil fédéral peut, dès le 1er janvier 2003, abaisser de manière adéquate les taux de
-cotisation visés aux al. 1 et 2.409
+cotisation visés aux al. 1 et 2.413
 
+406
+407
+408
 409
+410
+411
+412
+413
 
 74
 
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+RS 0.632.31
+Anciennement Chap. 4.
+Anciennement art. 121.
+ACF du 6 déc. 1982. (RO 1982 2224)
+O du 31 août 1983 (RS 837.01)
+RO 2003 1728 1755; FF 2001 2123
 En vigueur depuis le 1er janv. 2003 (RO 2002 4288, 2003 1755).
