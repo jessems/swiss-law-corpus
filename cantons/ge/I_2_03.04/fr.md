@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "I 2 03.04"
-title: "Règlement concernant l'installation et l'exploitation d'appareils distributeurs automatiques de marchandises"
+title: "Règlement concernant l'installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/170710/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/170712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
 
-Règlement concernant l'installation et
-l'exploitation d'appareils distributeurs
-automatiques de marchandises
+Règlement concernant l'installation, l'exploitation
+et le contrôle des appareils automatiques(12)
+(RIECA)
 
 I 2 03.04
 
@@ -30,10 +30,11 @@ Art. 1 Autorisation de construire
 1 Lorsque l'installation d'un appareil nécessite la transformation ou la création d'un local ou d'un emplacement, l'autorisation du département des constructions et des technologies de
 l'information(10) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
-Art. 2 (11) Autorisation de vente et obligation d'annonce
-1 L'installation et l'exploitation d'appareils distributeurs automatiques de marchandises sont soumises à l'autorisation du département de l'économie et de la santé, soit pour lui l'office
-cantonal de l'inspection du commerce (ci-après : l'office).
-2 Lorsqu'il s'agit de denrées alimentaires, l'exploitant est tenu d'annoncer son activité au chimiste cantonal.
+Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
+1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
+établie par le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service), au nom de l'exploitant. La patente mentionne le genre d'appareil
+autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
+2 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est tenu également d'annoncer son activité au chimiste cantonal.
 Art. 3 (11) Vente interdite
 La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
 Art. 4 Hygiène
@@ -42,12 +43,19 @@ Art. 5 Police des denrées alimentaires
 Les marchandises distribuées doivent être conformes aux lois et règlements relatifs à la police des denrées alimentaires.
 Art. 5A (3) Tranquillité publique
 1 L'exploitation des appareils peut être interdite lorsqu'elle trouble la tranquillité publique et le repos des habitants.
-2 L'office est compétent pour ordonner cette mesure. (11)
+2 Le service est compétent pour ordonner cette mesure. (12)
 Art. 6 Contrôles
 1 Les services compétents peuvent en tout temps contrôler les appareils et prélever des échantillons. (11)
-2 Le règlement du 24 octobre 1952 relatif au contrôle des appareils automatiques est applicable aux distributeurs de marchandises.
-Art. 7 Taxes
-Pour chaque appareil, il est perçu une taxe de patente et, le cas échéant, une redevance pour empiétement sur la voie publique.
+2 Tout appareil automatique doit porter visiblement :
+a) une plaque de contrôle de l'année en cours correspondant au numéro de la patente;
+b) la raison sociale ou les nom, prénom, ainsi que l'adresse de l'exploitant titulaire de la patente;
+c) les règles rédigées en français, sauf les cas où des données schématiques de fonctionnement suffisamment explicites sont affichées entre chaque partie;
+d) les conditions requises pour obtenir le cas échéant une ou plusieurs parties gratuites. (12)
+Art. 7 (12) Taxes
+1 Pour chaque appareil, il est perçu une taxe annuelle et, le cas échéant, une redevance pour empiétement sur la voie publique.
+2 Tout transfert d'un appareil automatique d'un lieu d'exploitation dans un autre doit être immédiatement communiqué au service, qui le mentionne sur la patente et perçoit un
+émolument de 50 F pour chaque opération.
+3 L'exploitant qui veut effectuer un échange de jeux entre deux établissements pour lesquels il possède déjà les patentes est dispensé de cette obligation.
 
 Chapitre II Appareils distributeurs automatiques de marchandises à l'exception des boissons et des
 aliments liquides
@@ -59,7 +67,7 @@ le faire fonctionner.
 Art. 9 Produits distribués
 Les produits distribués par les appareils exploités sur la voie publique doivent être similaires à ceux vendus par le commerçant intéressé.
 Art. 10 Patente
-1 La taxe annuelle minimum est de 30 F par distributeur pour une valeur unitaire de marchandise jusqu'à 1 F.
+1 La taxe annuelle minimum est de 50 F par distributeur pour une valeur unitaire de marchandise jusqu'à 1 F. (12)
 2 Elle est augmentée de 10 F par franc ou fraction de franc supplémentaire.
 3 On entend par distributeur chaque dispositif permettant de retirer une marchandise déterminée.
 4 Lorsque plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système progressif de l'alinéa 2.
@@ -75,15 +83,18 @@ Art. 12 Conditions pour installer
 3 Des aménagements propres à éviter une gêne pour le voisinage, notamment en raison du bruit, peuvent être exigés.
 Art. 13(7)
 Art. 14 Patente
-1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 30 F par distributeur ne débitant qu'une boisson ou aliment liquide.
+1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 F par distributeur ne débitant qu'une boisson ou aliment liquide. (12)
 2 On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
 3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 F par débit supplémentaire.
 4 Un supplément de 5 F est perçu pour chaque dispositif permettant d'apprêter la boisson ou l'aliment liquide au goût du consommateur.
 
 Chapitre IV Dispositions pénales
-Art. 15 Sanctions
-Ceux qui contreviennent au présent règlement sont passibles des arrêts ou de l'amende, sans préjudice de plus fortes peines et des mesures administratives prévues par d'autres lois
-ou règlements.
+Art. 15(12) Sanctions
+Ceux qui contreviennent au présent règlement sont passibles de l'amende, sans préjudice de plus fortes peines et des mesures administratives prévues par d'autres lois ou règlements.
+
+Chapitre V(12) Dispositions finales et transitoires
+Art. 16(12) Clause abrogatoire
+Le règlement relatif au contrôle des appareils automatiques, du 24 octobre 1952, est abrogé.
 
 RSG
 
@@ -91,8 +102,7 @@ Intitulé
 
 I 2 03.04
 
-R concernant l’installation et l’exploitation d’appareils distributeurs automatiques de
-marchandises
+R concernant l’installation, l’exploitation et le contrôle des appareils automatiques
 
 Date d'adoption
 
@@ -113,6 +123,7 @@ Entrée en vigueur
 22.12.1993
 30.05.2006
 22.11.2006
+17.10.2007
 
 07.05.1961
 24.09.1966
@@ -125,6 +136,7 @@ Entrée en vigueur
 01.01.1994
 30.05.2006
 01.12.2006
+01.12.2007
 
 Modifications :
 1. n.t. : 2°cons.
@@ -138,5 +150,5 @@ Modifications :
 9. n.t. : dénomination du département (1/1, 5A/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 5A)
 11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+12. n. : chap. V, 16;
+n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
