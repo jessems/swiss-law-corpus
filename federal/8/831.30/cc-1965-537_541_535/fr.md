@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/537_541_535"
 title: "Loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC)"
 short: "LPC"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20060401-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur les prestations complémentaires
 831.30
 
 (LPC)1
-du 19 mars 1965 (Etat le 28 mars 2006)
+du 19 mars 1965 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater, al. 7, de la constitution, et l’art. 11, al. 1, des dispositions
@@ -418,9 +418,9 @@ RS 832.10
 Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2952 2960; FF 1997 I 1137). Voir aussi les disp. fin. de cette modification,
 à la fin du présent texte.
-Actuellement ces montants sont respectivement fixées à 16 040 francs au moins et
-17 640 francs au plus, 24 060 francs au moins et 26 460 francs au plus, 8425 francs au
-moins et 9225 francs au plus (art. 1 de l’O 05 du 24 sept. 2004 – RS 831.309).
+Actuellement ces montants sont respectivement fixées à 16 540 francs au moins et
+18 140 francs au plus, 24 810 francs au moins et 27 210 francs au plus, 8680 francs au
+moins et 9480 francs au plus (art. 1 de l’O 07 du 22 sept. 2006 – RS 831.310).
 
 831.30
 
@@ -593,8 +593,6 @@ orphelins de père et de mère
 2bis Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent
 de l’AI ou de l’assurance-accidents, le montant fixé à l’al. 2, let. a, s’élève à 90 000
 francs lorsque l’impotence est grave, dans la mesure où les frais de soins et
-d’assistance ne sont pas couverts par l’allocation pour impotent. Le Conseil fédéral
-règle l’augmentation de ce montant pour les personnes dont l’impotence est
 
 39
 40
@@ -611,6 +609,8 @@ RS 832.10
 
 Loi fédérale
 
+d’assistance ne sont pas couverts par l’allocation pour impotent. Le Conseil fédéral
+règle l’augmentation de ce montant pour les personnes dont l’impotence est
 moyenne ainsi que l’augmentation du montant fixé à l’al. 2, let. b, pour les couples.42
 2ter L’augmentation prévue à l’al. 2bis subsiste en cas de versement d’une allocation
 pour impotent par l’AVS si l’assuré percevait auparavant une allocation pour impotent de l’AI.43
@@ -646,8 +646,6 @@ al. 1, let. a;
 
 b.49 le montant des frais de loyer prévu à l’art. 3b, al. 1, let. b, jusqu’à concurrence, par année, de:
 1. 12 000 francs pour les personnes seules,
-2. 13 800 francs pour les couples et les personnes qui ont des enfants
-ayant ou donnant droit à une rente;
 42
 43
 44
@@ -676,9 +674,14 @@ régime des prestations complémentaires à l’AVS/AI – RS 831.307).
 9
 
 831.30
-c.
 
 Prestations complémentaires à l'AVS et à l'AI
+
+2.
+c.
+
+13 800 francs pour les couples et les personnes qui ont des enfants
+ayant ou donnant droit à une rente;
 
 le montant qui est laissé à la disposition des pensionnaires pour leurs dépenses personnelles.
 
@@ -722,12 +725,6 @@ cantons supportent les frais d’administration.
 3 Les prestations complémentaires peuvent être versées conjointement avec la rente
 
 de l’AVS ou de l’AI.53
-Art. 6a54
-
-Responsabilité en cas de dommage
-
-En dérogation à l’art. 78 LPGA55, la responsabilité en cas de dommage est régie par
-le droit cantonal.
 
 50
 51
@@ -735,8 +732,6 @@ le droit cantonal.
 52
 
 53
-54
-55
 
 10
 
@@ -750,14 +745,17 @@ selon le ch. 9 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du
 droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
 
 831.30
 
 Loi fédérale
 
+Art. 6a54
+
+Responsabilité en cas de dommage
+
+En dérogation à l’art. 78 LPGA55, la responsabilité en cas de dommage est régie par
+le droit cantonal.
 Art. 7 et 856
 Art. 9
 
@@ -783,6 +781,8 @@ Effet suspensif
 
 L’art. 97 LAVS63 est applicable par analogie.
 
+54
+55
 56
 57
 58
@@ -796,6 +796,9 @@ L’art. 97 LAVS63 est applicable par analogie.
 
 63
 
+Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
 Abrogés par le ch. 9 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 RS 831.10
@@ -958,8 +961,8 @@ Prestations complémentaires à l'AVS et à l'AI
 
 Applicabilité de dispositions de la LAVS
 
-Les dispositions de la LAVS81 sur le traitement de données personnelles et la communication de données, y compris leurs dérogations à la LPGA82, sont applicables
-par analogie.
+Les dispositions de la LAVS81 sur le traitement de données personnelles et la communication de données, y compris leurs dérogations à la LPGA82, ainsi que les
+dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie.
 Art. 14
 
 Surveillance de la Confédération
@@ -1007,8 +1010,8 @@ Les art. 72 à 75 LPGA88 ne sont pas applicables.
 
 14
 
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+Nouvelle teneur selon le ch. 8 de l'annexe à la LF du 23 juin 2006 (Nouveau numéro
+d'assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 RS 831.10
 RS 830.1
 RS 830.1
@@ -1030,7 +1033,7 @@ Loi fédérale
 
 Art. 16
 
-Dispositions pénales
+Dispositions pénales89
 
 1 Celui qui, par des indications fausses ou incomplètes, ou de toute autre manière,
 
@@ -1040,73 +1043,60 @@ celui qui, par des indications fausses ou incomplètes, ou de toute autre maniè
 obtenu sans droit une subvention au sens de la présente loi,
 celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe, fonctionnaire ou
 employé au détriment de tiers ou pour son propre profit,
-sera puni, à moins qu’il ne s’agisse d’un crime ou délit frappé d’une peine plus élevée par le code pénal suisse89, de l’emprisonnement pour six mois au plus ou d’une
-amende de 20 000 francs au plus. Les peines peuvent être cumulées.90
+sera puni, à moins qu’il ne s’agisse d’un crime ou délit frappé d’une peine plus élevée par le code pénal suisse90, de l’emprisonnement pour six mois au plus ou d’une
+amende de 20 000 francs au plus. Les peines peuvent être cumulées.91
 2 Celui qui, en violation de son obligation, donne sciemment des renseignements
 
 inexacts ou refuse d’en donner,
 celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou le rend impossible de toute autre manière,
 sera puni d’une amende de 5000 francs au plus, à moins qu’il ne s’agisse d’un cas
-prévu par l’al. 1.91
-3 L’art. 90 LAVS92 est applicable.
-
-4.93
-
-Relation avec le droit européen
-
-Art. 16a94
-1 Sont
-
-également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/7195 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
-qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+prévu par l’al. 1.92
+3 L’art. 90 LAVS93 est applicable.
 
 89
+
 90
 91
 92
 93
 
-94
-
-95
-
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 RS 311.0
 Nouvelle teneur du dernier alinéa selon le ch. III de la LF du 30 juin 1972, en vigueur
 depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-Nouvelle teneur du dernier alinéa selon le ch. III de la LF du 30 juin 1972, en vigueur
+Nouvelle teneur du membre de phrase selon le ch. III de la LF du 30 juin 1972, en vigueur
 depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
 RS 831.10
-Introduit par le ch. I 6 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération
-suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
-en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 8 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
-1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
-Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
 
 15
 
 831.30
-a.
 
 Prestations complémentaires à l'AVS et à l'AI
 
+4.94
+
+Relation avec le droit européen
+
+Art. 16a95
+1 Sont
+
+également applicables aux personnes visées à l’art. 2 du règlement
+no 1408/7196 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
+qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
+
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)96
+circulation des personnes (accord sur la libre circulation des personnes)97
 dans la version du protocole du 26 octobre 2004 relatif à l’extension de
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE97, son annexe II et les règlements nos 1408/71 et 574/7298 dans leur
+de la CE98, son annexe II et les règlements nos 1408/71 et 574/7299 dans leur
 version adaptée;
 
-b.99 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange100 dans la version de l’Accord du 21 juin 2001 amendant la
+b.100 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange101 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -1114,16 +1104,53 @@ Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-5.101
+94
+
+Introduit par le ch. I 6 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Confédération
+suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation des personnes,
+en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+95
+Nouvelle teneur selon l’art. 2 ch. 8 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+96
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+97
+RS 0.142.112.681
+98
+RO 2006 995
+99
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.11) et la Convention AELE révisée.
+100 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+101 RS 0.632.31
+
+16
+
+831.30
+
+Loi fédérale
+
+5.102
 
 Dispositions finales et transitoires
 
-Art. 17102
+Art. 17103
 Art. 18
 
 Modification de la LAVS
 
-L’art. 98 LAVS103 est abrogé.
+L’art. 98 LAVS104 est abrogé.
 Art. 19
 
 Entrée en vigueur et exécution
@@ -1132,47 +1159,15 @@ Entrée en vigueur et exécution
 2 Le Conseil fédéral est chargé de l’exécution; il édicte les prescriptions nécessaires
 à cet effet.
 
-Date de l’entrée en vigueur: 1er janvier 1966104
+Date de l’entrée en vigueur: 1er janvier 1966105
 
-96
-97
-98
-
-99
-100
-101
-102
-103
-104
-
-16
-
-RS 0.142.112.681
-RO 2006 995
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
-d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
-sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
-famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.11) et la Convention AELE révisée.
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
-Anciennement ch. 4.
-Abrogé par le ch. I de la LF du 9 oct. 1970 (RO 1971 32; FF 1970 I 145).
-RS 831.10
-ACF du 24 juin 1965 (RO 1965 549)
-
-Loi fédérale
-
-831.30
-
-Disposition finale de la modification du 5 octobre 1984105
+Disposition finale de la modification du 5 octobre 1984106
 L’Assemblée fédérale peut prescrire par voie d’arrêté fédéral de portée générale non
 sujet à référendum des contributions d’au moins 10 % et d’au plus 70 %, dans le cas
 où la suppression de la participation des cantons au financement de l’assurancevieillesse et survivants prévue dans le cadre de la première étape de la nouvelle
 répartition des tâches n’est pas réalisée.
 
-Dispositions finales de la modification du 4 octobre 1985106
+Dispositions finales de la modification du 4 octobre 1985107
 1 Les cantons peuvent arrêter provisoirement par voie d’ordonnances non sujettes au
 
 référendum, en sus des dispositions d’exécution nécessaires, les dispositions législatives qu’ils ont la compétence d’édicter en vertu de la présente loi; ces ordonnances
@@ -1185,7 +1180,27 @@ al. 1, 2 et 4 et de l’art. 4, al. 1, let. a et b.
 3 Les subventions majorées au sens de l’art. 10, al. 1, let. a et b, de la présente loi
 valent pour la première fois en 1986.
 
-Dispositions transitoires de la modification du 20 juin 1997107
+102
+103
+104
+105
+106
+107
+
+Anciennement ch. 4.
+Abrogé par le ch. I de la LF du 9 oct. 1970 (RO 1971 32; FF 1970 I 145).
+RS 831.10
+ACF du 24 juin 1965 (RO 1965 549)
+RO 1985 2017; FF 1981 III 705
+RO 1986 699; FF 1985 I 104
+
+17
+
+831.30
+
+Prestations complémentaires à l'AVS et à l'AI
+
+Dispositions transitoires de la modification du 20 juin 1997108
 a. Besoins vitaux
 Lors de l’entrée en vigueur de la présente révision, le Conseil fédéral peut adapter
 les montants prévus à l’art. 3b, al. 1, let. a, à ceux qui se fondent sur l’ancien droit.
@@ -1198,21 +1213,6 @@ vigueur.
 2 Les cantons peuvent toutefois reporter l’application de l’art. 3b, al. 1, let. b, pour le
 calcul des frais de loyer reconnus pendant un an au plus à compter de l’entrée en
 vigueur de la présente révision.
-
-105
-106
-107
-
-RO 1985 2017; FF 1981 III 705
-RO 1986 699; FF 1985 I 104
-RO 1997 2952; FF 1997 I 1137
-
-17
-
-831.30
-
-Prestations complémentaires à l'AVS et à l'AI
-
 3 Jusqu’à ce que les cantons appliquent le calcul des frais de loyer conformément à
 l’art. 3b, al. 1, let. b, sont reconnus comme dépenses pour frais de loyer:
 
@@ -1233,4 +1233,8 @@ En plus des dispositions d’exécution nécessaires, les cantons peuvent arrêt
 législatives que la présente révision leur donne la compétence d’édicter; ces ordonnances déploient leurs effets jusqu’à l’entrée en vigueur des dispositions législatives,
 mais pendant un an au plus à compter de l’entrée en vigueur de la présente révision.
 
+108
+
 18
+
+RO 1997 2952; FF 1997 I 1137
