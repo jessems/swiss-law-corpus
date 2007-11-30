@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di persone all’estero
 211.412.411
 
 (OAFE)
-del 1° ottobre 1984 (Stato 25 luglio 2006)
+del 1° ottobre 1984 (Stato 1° dicembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831
@@ -750,7 +750,7 @@ Contingenti d’autorizzazioni
 
 numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per
 l’acquisto di abitazioni di vacanza e di unità d’abitazione in apparthotel è stabilito a
-1420 l’anno.
+1500 l’anno.
 
 2 I contingenti d’autorizzazioni cantonali annui sono stabiliti come segue:
 
@@ -768,7 +768,7 @@ Sciaffusa
 
 12
 
-130
+140
 50
 20
 50
@@ -787,14 +787,14 @@ Vallese
 Neuchâtel
 Giura
 
-Nuovo testo giusta il n. I dell’O dell’11 gen. 2006 (RU 2006 93).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007 (RU 2007 5235).
 
 20
 45
-270
-180
-160
-310
+290
+195
+175
+330
 35
 20
 
