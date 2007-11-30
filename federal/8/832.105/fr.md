@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA)"
 short: "OCA"
 lang: "fr"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20070301-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la carte d’assuré pour l’assurance obligatoire des soins
 (OCA)
-du 14 février 2007 (Etat le 27 février 2007)
+du 14 février 2007 (Etat le 1er décembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 42a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)1,
@@ -168,7 +168,7 @@ Art. 5
 
 832.105
 
-Vérification du numéro d’assuré AVS
+Numéro d’assuré AVS3
 
 1 Avant
 
@@ -177,7 +177,14 @@ d’assuré AVS auprès du service compétent et, le cas échéant, d’en deman
 
 2 L’assureur doit prendre les mesures de précaution définies à l’art. 50g de la loi
 
-fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants3 afin de protéger le numéro d’assuré.
+fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants4 afin de protéger le numéro d’assuré.
+3 Les
+
+fournisseurs de prestations annoncent à la Centrale de compensation de
+l’assurance-vieillesse, survivants et invalidité (CdC) l’utilisation systématique du
+numéro d’assuré au sens de l’art. 134ter du règlement du 31 octobre 1947 sur
+l’assurance-vieillesse et survivants5. Ils peuvent désigner un service chargé de
+remplir cette tâche sous forme d’annonce collective.6
 
 Section 4
 
@@ -236,7 +243,22 @@ ro EAN (European Article Numbering) et la date de l’enregistrement.
 
 non les données visées à l’al. 1 en accordant à cette personne des avantages ou en la
 défavorisant.
+3
+4
+5
+6
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2007 (RO 2007 5271).
+RS 831.10
+RS 831.101
+Introduit par le le ch. 2 de l’annexe à l’O du 7 nov. 2007 (RO 2007 5271).
+
+3
+
+832.105
 Art. 7
+
+Assurance-maladie
 
 Accès aux données visées à l’art. 6
 
@@ -246,16 +268,6 @@ L’étendue du traitement des données est définie dans l’annexe.
 2 L’accès aux données s’effectue au moyen d’une attestation électronique justifiant
 
 de la qualité de fournisseur de prestations.
-3
-
-RS 831.10; FF 2006 5505
-
-3
-
-832.105
-
-Assurance-maladie
-
 3 Les personnes mentionnées dans l’annexe ne sont autorisées à traiter les données
 
 visées à l’art. 6 qu’avec l’accord de la personne assurée.
@@ -309,6 +321,13 @@ Obligations de la personne assurée
 1 La personne assurée doit présenter sa carte d’assuré au fournisseur de prestations
 
 lors du recours à des prestations.
+
+4
+
+Carte d’assuré pour l’assurance obligatoire des soins
+
+832.105
+
 2 Si elle ne présente pas sa carte d’assuré et qu’elle occasionne de ce fait des dépen-
 
 ses supplémentaires lors du remboursement des prestations, l’assureur peut prélever
@@ -316,14 +335,7 @@ un émolument approprié.
 3 Lorsque le rapport d’assurance prend fin ou que la carte d’assuré arrive à expira-
 
 tion, la personne assurée doit rendre, sur demande, sa carte d’assuré à l’assureur.
-
-4
-
-Carte d’assuré pour l’assurance obligatoire des soins
-
 Art. 11
-
-832.105
 
 Droits de l’assureur
 
@@ -390,20 +402,18 @@ Reprise des données pour la facturation
 
 Le fournisseur de prestations doit reprendre les données nécessaires à la facturation
 qui figurent sur la carte d’assuré. Il peut également consulter les données en ligne.
+5
+
+832.105
 Art. 15
+
+Assurance-maladie
 
 Procédure de consultation en ligne
 
 1 L’assureur est tenu de proposer une procédure de consultation en ligne. Il doit
 
 mettre à la disposition du fournisseur de prestations les informations suivantes:
-
-5
-
-832.105
-
-Assurance-maladie
-
 a.
 
 existence d’un rapport d’assurance;
@@ -495,18 +505,18 @@ Art. 18
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 juin 1995 sur l’assurance-maladie4 est modifiée comme suit:
+L’ordonnance du 27 juin 1995 sur l’assurance-maladie7 est modifiée comme suit:
 Art. 59, al. 1, let. d et e
 Les fournisseurs de prestations doivent indiquer dans leurs factures:
 d.
 
 le numéro d’identification de la carte d’assuré visé à l’art. 3, al. 1, let. f, de
-l’ordonnance du 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire des soins5;
+l’ordonnance du 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire des soins8;
 
 e.
 
 le numéro d’assuré visé dans la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants6.
+l’assurance-vieillesse et survivants9.
 
 Art. 19
 
@@ -530,18 +540,18 @@ et 3.
 2 L’art. 5 entre en vigueur en même temps que la modification du 23 juin 2006 de la
 
 loi fédérale sur l’assurance-vieillesse et survivants (nouveau numéro d’assuré
-AVS)7.
+AVS)10.
 3 L’art. 18 entre en vigueur le 1er janvier 2009.
 
-4
-5
-6
 7
+8
+9
+10
 
 RS 832.102
 RS 832.105
-RS 831.10; FF 2006 5505
-FF 2006 5505
+RS 831.10
+RO 2007 5259
 
 7
 

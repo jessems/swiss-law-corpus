@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK)"
 short: "VVK"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20070301-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ obligatorische Krankenpflegeversicherung
 832.105
 
 (VVK)
-vom 14. Februar 2007 (Stand am 27. Februar 2007)
+vom 14. Februar 2007 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 42a des Bundesgesetzes vom 18. März 19941 über
@@ -153,24 +153,27 @@ Daten der Europäischen Krankenversicherungskarte.
 
 oder die Nichtaufnahme von Angaben über Zusatzversicherungen nach Absatz 2
 Buchstabe e weder mit Vorteilen noch mit Nachteilen beeinflussen.
-Art. 5
 
-Verifizierung der Versichertennummer der AHV
-
-1 Vor der Ausstellung der Versichertenkarte muss der Versicherer die Versicherten-
-
-nummer der AHV bei der zuständigen Stelle verifizieren und nötigenfalls deren
-Zuweisung veranlassen.
 2
 
 Versichertenkarte für die obligatorische Krankenpflegeversicherung
 
+Art. 5
+
 832.105
 
+Versichertennummer der AHV3
+
+1 Vor der Ausstellung der Versichertenkarte muss der Versicherer die Versichertennummer der AHV bei der zuständigen Stelle verifizieren und nötigenfalls deren
+Zuweisung veranlassen.
 2 Er muss zum Schutz der Versichertennummer die sichernden Massnahmen nach
 
-Artikel 50g des Bundesgesetzes vom 20. Dezember 19463 über die Alters- und
+Artikel 50g des Bundesgesetzes vom 20. Dezember 19464 über die Alters- und
 Hinterlassenenversicherung treffen.
+3 Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die syste-
+
+matische Verwendung der Versichertennummer gemäss Artikel 134ter der Verordnung vom 31. Oktober 19475 über die Alters- und Hinterlassenenversicherung. Sie
+können eine Stelle bezeichnen, welche diese Aufgabe als Sammelmeldung ausführt.6
 
 4. Abschnitt: Daten nach Artikel 42a Absatz 4 KVG
 Art. 6
@@ -226,7 +229,23 @@ Hinweis auf bestehende Patientenverfügungen.
 
 oder die Nichtaufnahme von Daten nach Absatz 1 weder mit Vorteilen noch mit
 Nachteilen beeinflussen.
+
+3
+4
+5
+6
+
+Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
+SR 831.10
+SR 831.101
+Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
+
+3
+
+832.105
 Art. 7
+
+Krankenversicherung
 
 Zugriff auf die Daten nach Artikel 6
 
@@ -240,21 +259,10 @@ gung der versicherten Person bearbeiten.
 4 Die versicherte Person kann die Daten nach Artikel 6 Absatz 1 Buchstaben a–g mit
 
 einem PIN-Code sperren.
-
-3
-
-SR 831.10; BBl 2006 5777
-
-3
-
-832.105
-
-Krankenversicherung
-
 5 Ist es für die Versorgung im Notfall erforderlich und kann die versicherte Person
+
 ihre Einwilligung nicht erteilen, so dürfen die Personen nach dem Anhang ohne
 Einwilligung der versicherten Person auf die Daten nach Artikel 6 zugreifen.
-
 Art. 8
 
 Elektronischer Leistungserbringernachweis
@@ -300,6 +308,12 @@ Bezug von Leistungen vorweisen.
 
 dadurch zusätzliche Aufwendungen bei der Vergütung von Leistungen, so kann der
 Versicherer eine angemessene Gebühr erheben.
+4
+
+Versichertenkarte für die obligatorische Krankenpflegeversicherung
+
+832.105
+
 3 Nach Beendigung des Versicherungsverhältnisses und nach Ablauf der Gültig-
 
 keitsdauer muss die versicherte Person die Versichertenkarte dem Versicherer auf
@@ -313,13 +327,7 @@ Rechte des Versicherers
 hat.
 2 Der Versicherer kann die Gültigkeit der Versichertenkarte befristen.
 
-4
-
-Versichertenkarte für die obligatorische Krankenpflegeversicherung
-
 Art. 12
-
-832.105
 
 Pflichten des Versicherers
 
@@ -375,7 +383,13 @@ Art. 14
 
 Der Leistungserbringer muss die für die Rechnungstellung erforderlichen Daten von
 der Versichertenkarte übernehmen. Er kann die Daten auch über ein Online-Verfahren abfragen.
+
+5
+
+832.105
 Art. 15
+
+Krankenversicherung
 
 Online-Verfahren
 
@@ -397,13 +411,6 @@ Daten nach Artikel 3 Absatz 1.
 2 Bei der Abfrage im Online-Verfahren kann der Versicherer dem Leistungserbrin-
 
 ger zusätzlich die Informationen nach Artikel 4 Absatz 2 zur Verfügung stellen.
-
-5
-
-832.105
-
-Krankenversicherung
-
 3 Die Abfrage im Online-Verfahren darf nur im Einverständnis der versicherten
 
 Person erfolgen.
@@ -450,35 +457,35 @@ die Zugriffsrechte auf Personendaten regeln.
 
 ton erstattet dem Bundesamt für Gesundheit über den Modellversuch Bericht.
 
-8. Abschnitt: Technische Standards
-Art. 17
-Das Eidgenössische Departement des Inneren legt unter Einbezug der interessierten
-Kreise die technischen Standards für die Versichertenkarte und das OnlineVerfahren fest. Bei der Festlegung der technischen Standards ist die internationale
-Normung zu berücksichtigen.
-
 6
 
 Versichertenkarte für die obligatorische Krankenpflegeversicherung
 
 832.105
 
+8. Abschnitt: Technische Standards
+Art. 17
+Das Eidgenössische Departement des Inneren legt unter Einbezug der interessierten
+Kreise die technischen Standards für die Versichertenkarte und das OnlineVerfahren fest. Bei der Festlegung der technischen Standards ist die internationale
+Normung zu berücksichtigen.
+
 9. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 19954 über die Krankenversicherung wird wie folgt
+Die Verordnung vom 27. Juni 19957 über die Krankenversicherung wird wie folgt
 geändert:
 Art. 59 Abs. 1 Bst. d und e
 Die Leistungserbringer haben in ihren Rechnungen folgende Angaben zu machen:
 d.
 
 Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der
-Verordnung vom 14. Februar 20075 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
+Verordnung vom 14. Februar 20078 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
 
 e.
 
-Versichertennummer nach dem Bundesgesetz vom 20. Dezember 19466 über
+Versichertennummer nach dem Bundesgesetz vom 20. Dezember 19469 über
 die Alters- und Hinterlassenenversicherung.
 
 Art. 19
@@ -499,20 +506,20 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. März 2007 in
 
 Kraft.
-2 Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 20067 des Bundesgesetzes
+2 Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 200610 des Bundesgeset-
 
-über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
+zes über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
 3 Artikel 18 tritt am 1. Januar 2009 in Kraft.
 
-4
-5
-6
 7
+8
+9
+10
 
 SR 832.102
 SR 832.105
-SR 831.10; BBl 2006 5777
-BBl 2006 5777
+SR 831.10
+AS 2007 5259
 
 7
 
