@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Verordnung vom 21. Oktober 1987 über die Förderung von Turnen und Sport (Sportförderungsverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20070101-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung)1
-vom 21. Oktober 1987 (Stand am 5. Dezember 2006)
+vom 21. Oktober 1987 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes vom 17. März 19722
@@ -100,10 +100,15 @@ Im Rahmen der Konferenz der kantonalen Verantwortlichen für Sportunterricht in
 der Schule (KVS) lädt der Bund die kantonalen Aufsichts- und Beratungsorgane für
 Turn- und Sportunterricht an Volks- und Mittelschulen periodisch zu einem Erfahrungsaustausch ein.
 
+2. Abschnitt: Turn- und Sportunterricht an Berufsschulen
+Art. 5
+Für den Turn- und Sportunterricht an Berufsschulen gilt die Verordnung vom
+14. Juni 19768 über Turnen und Sport an Berufsschulen.
 4
 5
 6
 7
+8
 
 2
 
@@ -115,15 +120,11 @@ Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
+SR 415.022
 
 Sportförderungsverordnung
 
 415.01
-
-2. Abschnitt: Turn- und Sportunterricht an Berufsschulen
-Art. 5
-Für den Turn- und Sportunterricht an Berufsschulen gilt die Verordnung vom
-14. Juni 19768 über Turnen und Sport an Berufsschulen.
 
 3. Abschnitt: Freiwilliger Schulsport
 Art. 6
@@ -154,15 +155,21 @@ und -lehrerinnen12
 
 Studiengang an einer Hochschule mit Ergänzungslehrgängen am Bundesamt für
 Sport (BASPO)13, Abteilung Eidgenössische Sportschule Magglingen (Abt.
+ESSM)14 gemäss Verordnung vom 21. Oktober 198715 über die Turn- und Sportlehrerausbildung an Hochschulen bestehen.
+2 Das Fachstudium in Sportwissenschaft mit Lizentiat oder Doktorat ist Sache der
 
-8
+Hochschulen.
+
 9
 10
 11
 12
 13
 
-SR 415.022
+14
+
+15
+
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
@@ -174,18 +181,16 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
+SR 415.023
 
 3
 
 415.01
+Art. 9
 
 Turnen und Sport
-
-ESSM)14 gemäss Verordnung vom 21. Oktober 198715 über die Turn- und Sportlehrerausbildung an Hochschulen bestehen.
-2 Das Fachstudium in Sportwissenschaft mit Lizentiat oder Doktorat ist Sache der
-
-Hochschulen.
-Art. 9
 
 Fortbildung
 
@@ -225,9 +230,16 @@ Grundsatz
 Die Förderung im Rahmen von Jugend+Sport (J+S) umfasst die Ausbildung von
 Jugendlichen in bestimmten Sportarten in J+S-Kursen und J+S-Lagern sowie die
 Kaderbildung.
-14
+Art. 11
 
-15
+Sportarten
+
+1 In J+S werden Sportarten aufgenommen, bei deren Ausübung die körperliche Leis-
+
+tungsfähigkeit gefördert wird, insbesondere im Hinblick auf die Gesamtentwicklung
+der Jugendlichen. Bei der Festlegung der Sportarten ist darauf zu achten, dass:
+a.
+
 16
 17
 18
@@ -236,9 +248,8 @@ Kaderbildung.
 
 4
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
-SR 415.023
+ein angemessener personeller, materieller und technischer Aufwand nicht
+überschritten wird;
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
@@ -252,20 +263,7 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 
 Sportförderungsverordnung
 
-Art. 11
-
 415.01
-
-Sportarten
-
-1 In J+S werden Sportarten aufgenommen, bei deren Ausübung die körperliche Leis-
-
-tungsfähigkeit gefördert wird, insbesondere im Hinblick auf die Gesamtentwicklung
-der Jugendlichen. Bei der Festlegung der Sportarten ist darauf zu achten, dass:
-a.
-
-ein angemessener personeller, materieller und technischer Aufwand nicht
-überschritten wird;
 
 b.
 
@@ -315,13 +313,6 @@ Sportverbänden angeboten. Die Arbeit mit den Jugendlichen besteht aus dem Erleb
 Lagerlebens.
 
 6 J+S-Angebote der NG 5 werden von Schulen angeboten. Ausserhalb des Pflichtpensums der Schüler und Schülerinnen können J+S-Kurse und J+S-Lager durchgeführt werden. J+S-Lager können auch während der Schulzeit durchgeführt werden. Die Bundesbeiträge werden jedoch reduziert.
-
-5
-
-415.01
-
-Turnen und Sport
-
 7 J+S-Angebote der NG 6 werden von Sportverbänden angeboten, deren Sportart
 
 nicht vollumfänglich dem J+S-Sportverständnis entspricht. Sie erhalten nur Beiträge
@@ -332,7 +323,12 @@ in den NG 1 oder 2 angeboten werden oder deren Sportarten olympische Sportarten
 der NG 6 sind und die zusätzlich die Kriterien des BASPO zur Nachwuchsförderung
 in J+S erfüllen. Die Arbeit mit den Jugendlichen besteht aus zielgerichtetem Üben
 und Anwenden unter Anleitung in einer beständigen Gruppe.
+5
+
+415.01
 Art. 14
+
+Turnen und Sport
 
 Leitung und Durchführung
 
@@ -376,13 +372,6 @@ Teilnehmer und Teilnehmerinnen der Jugendausbildung
 rige sowie in der Schweiz wohnhafte ausländische Staatsangehörige vom 1. Januar
 des Jahres, in dem sie 10 Jahre alt werden, bis zum 31. Dezember des Jahres, in dem
 sie 20 Jahre alt werden, teilnehmen.
-
-6
-
-Sportförderungsverordnung
-
-415.01
-
 2 Jugendliche, die zu Beginn eines J+S-Kurses bzw. J+S-Lagers im 10. Lebensjahr
 
 stehen, können teilnehmen, wenn sie im selben J+S-Kurs bzw. J+S-Lager 10-jährig
@@ -392,13 +381,18 @@ werden, können diesen Kurs bzw. dieses Lager beenden.
 
 keine finanziellen Leistungen.
 Art. 19
+1 Zum
 
 Kader
 
-1 Zum
-
 Kader gehören alle Personen mit einer Leiter-, Coach-, Ausbilder- oder
 Expertenanerkennung.
+
+6
+
+Sportförderungsverordnung
+
+415.01
 
 2 An
 
@@ -445,13 +439,6 @@ als J+S-Ausbilder oder -Ausbilderin oder als J+S-Experte oder -Expertin anerkann
 2 J+S-Ausbilder und -Ausbilderinnen und J+S-Experten und -Expertinnen bilden
 
 J+S-Leiter und -Leiterinnen und J+S-Coachs aus.
-
-7
-
-415.01
-
-Turnen und Sport
-
 3 Das Departement legt die Aufgaben der J+S-Ausbilder und -Ausbilderinnen und
 
 der J+S-Experten und -Expertinnen fest und regelt die Zulassung sowie die Aus- und
@@ -464,6 +451,13 @@ Entzug und Verfall der Anerkennungen
 
 -Ausbilderinnen sowie J+S-Experten und -Expertinnen die Anerkennung sistieren
 oder entziehen:
+
+7
+
+415.01
+
+Turnen und Sport
+
 a.
 
 bei vorsätzlich oder grobfahrlässig begangenen Verstössen gegen die in dieser Verordnung oder in der darauf abgestützten Departementsverordnung
@@ -496,19 +490,7 @@ Ansätzen in Anhang 3 dieser Verordnung.
 
 4. Abschnitt: Leistungen des Bundes
 Art. 2321
-
-21
-
-8
-
-Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4593).
-
-Sportförderungsverordnung
-
 Art. 23a
-
-415.01
 
 Beiträge an die Jugendausbildung
 
@@ -520,6 +502,20 @@ einen Monat nach Abschluss der J+S-Aktivität beim BASPO eingereicht werden.22
 
 2 Die Beiträge werden den Organisatoren der J+S-Angebote ausgezahlt.
 3 Das BASPO kann einem Organisator die Beiträge kürzen oder verweigern:
+
+21
+22
+
+8
+
+Aufgehoben durch Ziff. I der V vom 10. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4593).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4593).
+
+Sportförderungsverordnung
+
+415.01
 
 a.
 
@@ -573,25 +569,13 @@ Beiträge für J+S-Lager der NG 3 und 4
 Anzahl der Teilnehmer und Teilnehmerinnen und nach der Anzahl der Lagertage.
 2 Die Ansätze sind in Anhang 1 festgelegt.
 
-22
-23
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4593).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4593).
-
-9
-
-415.01
-
-Turnen und Sport
-
 Art. 23d
 
 Beiträge für J+S-Kurse und J+S-Lager der NG 5
 
 1 Die Beiträge für J+S-Kurse der NG 5 setzen sich zusammen aus:
+
+23
 
 a.
 
@@ -602,6 +586,15 @@ b.
 
 einem zusätzlichen Beitrag, der von der Trainingsdichte und der Anzahl der
 Teilnehmer und Teilnehmerinnen abhängig ist.
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4593).
+
+9
+
+415.01
+
+Turnen und Sport
 
 2 Die Beiträge für J+S-Lager der NG 5 berechnen sich nach der Anzahl der Teil-
 
@@ -657,18 +650,25 @@ Kaderbildung
 
 entrichtet den Organisatoren, welche die übrige Kaderbildung durchführen, eine
 Entschädigung.
-
-10
-
-Sportförderungsverordnung
-
-415.01
-
 1bis Die Abrechnungsunterlagen müssen spätestens einen Monat nach Abschluss der
 Kaderbildung beim BASPO eingereicht werden.24
 1ter Wird die Frist nicht eingehalten, so kann die Entschädigung verweigert wer-
 
 den.25
+24
+25
+
+10
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4593).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4593).
+
+Sportförderungsverordnung
+
+415.01
+
 2 Die Ansätze für die Entschädigungen sind in Anhang 3 festgelegt.
 3 Die von Jugendverbänden organisierte Kaderbildung wird nach Ansätzen, die im
 
@@ -713,23 +713,6 @@ Leihmaterial, Truppenunterkünfte
 
 Das Departement regelt die Abgabe von Leihmaterial, das für J+S bestimmt ist,
 sowie die Überlassung von Truppenunterkünften.
-
-24
-25
-26
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4593).
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4593).
-SR 446.1
-
-11
-
-415.01
-
-Turnen und Sport
-
 Art. 23n
 
 Drucksachen und Auszeichnungen
@@ -740,6 +723,16 @@ gung. Das BASPO bestimmt im Einzelfall den Kostenanteil des Empfängers.
 2 Das Bundesamt für Bauten und Logistik (BBL) besorgt den Druck und den Ver-
 
 trieb der Lehrmittel.
+
+26
+
+SR 446.1
+
+11
+
+415.01
+
+Turnen und Sport
 
 3. Kapitel:
 Schweizerischer Olympischer Verband27, Turnund Sportverbände und weitere Sportorganisationen
@@ -785,8 +778,14 @@ Organisation zu verwenden.28
 
 Erwachsenensportes wird pauschal festgelegt. Er ist insbesondere für die Leiterausbildung sowie für die dabei anfallenden Kosten der Planung und Organisation zu
 verwenden.
+4 ...29
+5 Das Departement regelt die Einzelheiten für die Verteilung und die Verwendung
+
+der Bundesbeiträge.
+
 27
 28
+29
 
 12
 
@@ -794,15 +793,11 @@ Bezeichnung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
+Aufgehoben durch Ziff. I der V vom 6. Nov. 2002 (AS 2002 4003).
 
 Sportförderungsverordnung
 
 415.01
-
-4 ...29
-5 Das Departement regelt die Einzelheiten für die Verteilung und die Verwendung
-
-der Bundesbeiträge.
 
 2. Abschnitt: Weitere Förderungsmassnahmen
 Art. 26
@@ -841,11 +836,24 @@ Statistik
 Das Departement kann sportstatistische Erhebungen und Untersuchungen anordnen.
 Diese werden vom Bundesamt für Statistik durchgeführt.
 
-29
+5. Kapitel: Turn- und Sportanlagen
+Art. 29
+1 Der Bund kann Beiträge an die Erstellung neuer und die Erweiterung bestehender
+
+Anlagen für sportliche Ausbildung leisten, wenn:
+
 30
 31
 
-Aufgehoben durch Ziff. I der V vom 6. Nov. 2002 (AS 2002 4003).
+a.
+
+die Anlage in planerischer, funktioneller und technischer Hinsicht einem
+Bedürfnis von gesamtschweizerischer Bedeutung entspricht;
+
+b.
+
+Bau und Betrieb finanziell gesichert sind;
+
 SR 420.1
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
@@ -855,20 +863,6 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 415.01
 
 Turnen und Sport
-
-5. Kapitel: Turn- und Sportanlagen
-Art. 29
-1 Der Bund kann Beiträge an die Erstellung neuer und die Erweiterung bestehender
-
-Anlagen für sportliche Ausbildung leisten, wenn:
-a.
-
-die Anlage in planerischer, funktioneller und technischer Hinsicht einem
-Bedürfnis von gesamtschweizerischer Bedeutung entspricht;
-
-b.
-
-Bau und Betrieb finanziell gesichert sind;
 
 c.
 
@@ -905,11 +899,6 @@ oder Defizitgarantien für Sportanlässe von weltweiter oder gesamteuropäischer
 Bedeutung in der Schweiz.32
 2 Das Departement entscheidet auf Antrag der ESK über Bundesbeiträge für:33
 
-32
-33
-
-14
-
 a.
 
 die zivilen Turn- und Sportverbände sowie die weiteren Sportorganisationen;
@@ -918,12 +907,6 @@ b.
 
 Turn- und Sportanlagen;
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
-Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018).
-
-Sportförderungsverordnung
-
 c.
 
 die Fortbildung der Lehrkräfte;
@@ -931,8 +914,6 @@ die Fortbildung der Lehrkräfte;
 d.
 
 sportwissenschaftliche Forschungsvorhaben.
-
-415.01
 
 3 Die ESK überwacht die vorschriftsgemässe Verwendung der Bundesbeiträge.34
 
@@ -946,6 +927,23 @@ eingereicht werden.
 2 Das BASPO prüft die Abrechnung sowie die Durchführung des Vorhabens und
 
 zahlt den Beitrag aus.
+
+32
+33
+34
+
+14
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
+Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018).
+Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018).
+
+Sportförderungsverordnung
+
+415.01
+
 3 In begründeten Fällen kann das BASPO bis zu 80 Prozent des endgültigen Beitrags
 
 vorzeitig auszahlen.
@@ -988,13 +986,22 @@ unterstützt es Sport im Dienst der Erziehung, der Gesundheit und der Freizeitge
 
 gaben. Es leitet insbesondere J + S. Es wirkt in Zusammenarbeit mit der UG Pers A
 bei der Prüfung der körperlichen Leistungsfähigkeit bei der Rekrutierung mit.36
+2bis Es bietet in Zusammenarbeit mit der Berner Fachhochschule einen eidgenössischen Fachhochschul-Studiengang für Sport an. Der Bund und der Kanton Bern
+regeln die Zusammenarbeit in einem Vertrag.37
+3 Es erfüllt Verwaltungsaufgaben der ESK und bezeichnet Delegierte, welche in den
 
-34
+Arbeits- und Projektgruppen mitarbeiten.38
+
 35
+36
+37
+38
 
-Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018).
 Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
+Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
 
 15
 
@@ -1002,11 +1009,6 @@ Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4593).
 
 Turnen und Sport
 
-2bis Es bietet in Zusammenarbeit mit der Berner Fachhochschule einen eidgenössischen Fachhochschul-Studiengang für Sport an. Der Bund und der Kanton Bern
-regeln die Zusammenarbeit in einem Vertrag.37
-3 Es erfüllt Verwaltungsaufgaben der ESK und bezeichnet Delegierte, welche in den
-
-Arbeits- und Projektgruppen mitarbeiten.38
 4 Es bearbeitet zuhanden des Bundesamtes für Berufsbildung und Technologie39 und
 des Bundesamtes für Landwirtschaft Fachfragen des Turn- und Sportunterrichts an
 Berufsschulen.
@@ -1020,12 +1022,7 @@ Ausbildungs- und Kurszentrum
 
 Das BASPO führt selbständig oder in Zusammenarbeit mit den zuständigen Institutionen folgende Ausbildungsgänge und Kurse durch:
 a.40 Angebote der Kaderbildung in J+S;
-b.
-
-einen eidgenössischen Fachhochschul-Studiengang mit dem Diplomstudium
-Sport, mit Ausbildungsmodulen für die Sportstudierenden der universitären
-Hochschulen (Ergänzungslehrgänge) sowie mit Angeboten im Nachdiplombereich;
-
+b.41 Bachelor- und Masterstudiengänge Sport, Ausbildungsmodule für die Sportstudierenden der universitären Hochschulen und der pädagogischen Hochschulen sowie Angebote im Nachdiplombereich;
 c.
 
 Trainerlehrgänge;
@@ -1040,7 +1037,7 @@ nationale und internationale Tagungen;
 
 f.
 
-Kaderkurse für den Militärsport.41
+Kaderkurse für den Militärsport.42
 
 2 Das BASPO erarbeitet die Ausbildungskonzepte für die Kaderausbildung im Mili-
 
@@ -1052,37 +1049,36 @@ für J + S.
 
 für höhere Leiterausbildung sowie für National- und Nachwuchsmannschaften zur
 Verfügung.
+4 Das BASPO bearbeitet allgemeine Entwicklungsfragen im Bereich von Turnen
 
-36
-37
-38
+und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trainerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
+fachlich zusammenarbeiten.43
+
 39
 40
 41
+42
+43
 
 16
 
-Fassung gemäss Anhang 2 Ziff. 2 der V vom 10. April 2002 über die Rekrutierung
-(SR 511.11).
-Eingefügt durch Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4003).
+Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4297).
 Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
 
 Sportförderungsverordnung
 
+Art. 3744
+
 415.01
 
-4 Das BASPO bearbeitet allgemeine Entwicklungsfragen im Bereich von Turnen
-
-und Sport. Es kann Lehrmittel herausgeben, in besonderen Fällen Trainer und Trainerinnen für den Spitzensport zur Verfügung stellen und mit regionalen Sportzentren
-fachlich zusammenarbeiten.42
-Art. 3743
-
-Fachhochschulstudiengänge Sport
+Bachelor- und Masterstudiengänge Sport45
 
 1 Das BASPO bietet durch die Organisationseinheit Eidgenössische Hochschule für
 
@@ -1100,62 +1096,49 @@ ist zuständig für die Akkreditierung und kann Richtlinien dazu erlassen.
 
 a.
 
-«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen»;
+«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in
+Sport» oder «Bachelor of Science Eidgenössische Hochschule für Sport
+Magglingen in Sports»;
 
 b.
 
-«Master of Science Eidgenössische Hochschule für Sport Magglingen».
+«Master of Science Eidgenössische Hochschule für Sport Magglingen in
+Sport» oder «Master of Science Eidgenössische Hochschule für Sport
+Magglingen in Sports».46
 
-5 Der Titel wird durch die Angabe folgender Spezialisierungen ergänzt:
+5 ...47
+6 Der bisherige Titel «Sportlehrerin FH/Sportlehrer FH» bleibt geschützt. «Sportleh-
 
-a.
+rerinnen FH» und «Sportlehrer FH» sind gleichzeitig berechtigt, den Titel «Bachelor
+of Science Eidgenössische Hochschule für Sport Magglingen in Sport» oder
+«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen in Sports»
+zu führen.48
+Art. 37a49
 
-«in Sport und Bildung» («in Sport and Education»);
-
-b.
-
-«in Sport und Gesundheitsförderung» («in Sport and Health Promotion»);
-
-c.
-
-«in Leistungssport» («in Competitive Sports»);
-
-d.
-
-«in Sportmanagement» («in Sports Management»).
-
-6 Der bisherige Titel «Sportlehrerin FH»/«Sportlehrer FH» bleibt geschützt. «Sport-
-
-lehrerinnen FH» und «Sportlehrer FH» sind gleichzeitig berechtigt, den Titel
-«Bachelor of Science Eidgenössische Hochschule für Sport Magglingen» zu führen.
-Art. 37a44
-
-Fachbrevet
-
-Das BASPO kann ein Fachbrevet für eine bestimmte Sportart an eine Person vergeben, die:
-
-42
-43
 44
+45
+46
+47
+48
+49
 
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
-Eingefügt durch Ziff. I der V vom 12. Jan. 2005 (AS 2005 257).
+Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4297).
+Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4297).
+Aufgehoben durch Ziff. I der V vom 22. Aug. 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 4297).
+Fassung gemäss Ziff. I der V vom 22. Aug. 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 4297).
+Eingefügt durch Ziff. I der V vom 12. Jan. 2005 (AS 2005 257). Aufgehoben durch Ziff. I
+der V vom 22. Aug. 2007, mit Wirkung seit 1. Dez. 2007 (AS 2007 4297).
 
 17
 
 415.01
 
 Turnen und Sport
-
-a.
-
-über ein Diplom eines privaten Sportverbandes verfügt, das sie zu einer Ausbildungstätigkeit in dieser Sportart ermächtigt; und
-
-b.
-
-mindestens 60 Kreditpunkte im Bachelorstudiengang erworben hat.
 
 Art. 38
 
@@ -1171,7 +1154,7 @@ Das Departement erlässt eine Gebührenordnung für die Dienstleistungen des
 BASPO.
 
 8. Kapitel: Eidgenössische Sportkommission
-Art. 4045
+Art. 4050
 
 Zusammensetzung, Wahl und Unterstellung
 
@@ -1189,7 +1172,7 @@ Art. 41
 
 Aufgaben als Fachorgan
 
-1 Als Fachorgan des Bundes hat die ESK46 insbesondere folgende Aufgaben:
+1 Als Fachorgan des Bundes hat die ESK51 insbesondere folgende Aufgaben:
 
 a.
 
@@ -1206,8 +1189,8 @@ unterstützt nationale und internationale Fachtagungen in der Schweiz.
 
 eigenem Ermessen aus. Ihre Stellungnahme ist vom Departement vor wichtigen Entscheiden einzuholen.
 
-45
-46
+50
+51
 
 18
 
@@ -1218,37 +1201,37 @@ Bezeichnung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 
 Sportförderungsverordnung
 
-Art. 4247
+Art. 4252
 
 415.01
 
 Aufgaben der ESK als Aufsichtsorgan der Abteilung ESSM und
-der Fachhochschule Sport48
+der Fachhochschule Sport53
 
 1 Die ESK übt die Aufsicht über die Abteilung ESSM, insbesondere über den Fach-
 
-hochschulbereich Sport, aus.49 Sie besucht diese periodisch und lässt sich von ihr
+hochschulbereich Sport, aus.54 Sie besucht diese periodisch und lässt sich von ihr
 über wichtige Geschäfte informieren.
 2 Die ESK ist in grundsätzlichen Fragen der Organisation und der Aufgaben anzu-
 
-hören und erstattet zuhanden des Departementes Bericht.50
-Art. 4351
+hören und erstattet zuhanden des Departementes Bericht.55
+Art. 4356
 
 Aufsicht über J+S
 
 1 Die ESK überwacht die Durchführung von J+S.
 2 Sie bezeichnet einen Delegierten oder eine Delegierte, welcher oder welche der
 
-Kommission regelmässig Bericht erstattet.52
-Art. 4453
+Kommission regelmässig Bericht erstattet.57
+Art. 4458
 
 Oberaufsicht über die Ausbildung von eidgenössisch diplomierten
 Turn- und Sportlehrern und -lehrerinnen
 
 Die ESK koordiniert und überwacht die Ausbildung der eidgenössisch diplomierten
 Turn- und Sportlehrer und -lehrerinnen nach der Verordnung vom 21. Oktober
-198754 über die Turn- und Sportlehrerausbildung an Hochschulen.
-Art. 4555
+198759 über die Turn- und Sportlehrerausbildung an Hochschulen.
+Art. 4560
 
 Oberaufsicht für Turnen und Sport an Berufsschulen
 
@@ -1257,18 +1240,24 @@ Oberaufsicht für Turnen und Sport an Berufsschulen
 die Oberaufsicht über Turnen und Sport an Berufsschulen aus.
 2 Sie kann dazu einen Delegierten oder eine Delegierte bezeichnen, der oder die ihr
 
-regelmässig Bericht erstattet.56
+regelmässig Bericht erstattet.61
+Art. 46
 
-47
-48
-49
-50
-51
+Aufgaben im Bereich Turn- und Sportunterricht an
+Volks und Mittelschulen
+
+1 Die ESK gibt Lehrmittel heraus und führt periodisch die KVS durch.62
 52
 53
 54
 55
 56
+57
+58
+59
+60
+61
+62
 
 Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3018).
@@ -1285,6 +1274,8 @@ SR 415.023
 Fassung gemäss Ziff. I der V vom 13. Mai 1998 (AS 1998 1472).
 Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966). Fassung gemäss Ziff. I
 der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
+Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3018).
 
 19
 
@@ -1292,12 +1283,6 @@ der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
 Turnen und Sport
 
-Art. 46
-
-Aufgaben im Bereich Turn- und Sportunterricht an
-Volks und Mittelschulen
-
-1 Die ESK gibt Lehrmittel heraus und führt periodisch die KVS durch.57
 2 Sie koordiniert die Ausbildung der mit dem Turn- und Sportunterricht der Volks-
 
 schule betrauten Lehrkräfte.
@@ -1311,7 +1296,7 @@ Koordination der sportwissenschaftlichen Forschung
 
 Die ESK koordiniert die sportwissenschaftliche Forschung und arbeitet insbesondere
 mit der Schweizerischen Hochschulkonferenz zusammen.
-Art. 4858
+Art. 4863
 
 Organisation
 
@@ -1328,31 +1313,12 @@ für besondere Aufgaben Delegierte und Projektgruppen bestimmen.
 
 2 Sie führt das Generalsekretariat und bestimmt den Generalsekretär oder die Gene-
 
-ralsekretärin. Das Generalsekretariat ist administrativ dem BASPO unterstellt.59
+ralsekretärin. Das Generalsekretariat ist administrativ dem BASPO unterstellt.64
 
 9. Kapitel: Rechtspflege
-Art. 4960
+Art. 4965
 Das Beschwerdeverfahren gegen erstinstanzliche Verfügungen des BASPO richtet
 sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-57
-58
-59
-60
-
-20
-
-Fassung gemäss Ziff. I der V vom 13. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 3018).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
-Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4003).
-Fassung gemäss Ziff. II 28 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-Sportförderungsverordnung
-
-415.01
 
 10. Kapitel: Schlussbestimmungen
 Art. 50
@@ -1360,24 +1326,46 @@ Art. 50
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+63
+64
+65
+
+66
+67
+
+20
+
 1.
 
-die Verordnung vom 26. Juni 197261 zum Bundesgesetz über die Förderung
+die Verordnung vom 26. Juni 197266 zum Bundesgesetz über die Förderung
 von Turnen und Sport;
 
 2.
 
-die Verordnung des EMD vom 21. Dezember 197262 über Turnen und Sport
+die Verordnung des EMD vom 21. Dezember 197267 über Turnen und Sport
 in der Schule;
+
+Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2966).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4003).
+Fassung gemäss Ziff. II 28 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+[AS 1972 1009, 1976 1403 Art. 18, 1977 2273 I 51, 1983 1055 Art. 3 Bst. a, 10]
+[AS 1973 323, 1978 38, 1983 1055 Art. 15 Abs. 2 Bst. a]
+
+Sportförderungsverordnung
+
+415.01
 
 3.
 
-die Verordnung vom 20. Dezember 197263 über Beiträge an Anlagen für
+die Verordnung vom 20. Dezember 197268 über Beiträge an Anlagen für
 sportliche Ausbildung;
 
 4.
 
-die Verordnung des EMD vom 27. Februar 197364 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
+die Verordnung des EMD vom 27. Februar 197369 über Gesuche für Beiträge an Anlagen für sportliche Ausbildung.
 
 Art. 51
 
@@ -1385,13 +1373,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1988 in Kraft.
 
-61
-62
-63
-64
+68
+69
 
-[AS 1972 1009, 1976 1403 Art. 18, 1977 2273 I 51, 1983 1055 Art. 3 Bst. a, 10]
-[AS 1973 323, 1978 38, 1983 1055 Art. 15 Abs. 2 Bst. a]
 [AS 1973 183, 1977 2273 I 52, 1983 1055 Art. 3 Bst. b]
 [AS 1976 505, 1978 39, 1983 1055 Art. 15 Abs. 2 Bst. f]
 
@@ -1518,7 +1502,7 @@ JK/SK
 
 JK/SK
 
-Anhang 165
+Anhang 170
 (Art. 23b–23e)
 
 Eingefügt durch V vom 6. Nov. 2002 (AS 2002 4003). Fassung gemäss Ziff. II der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4593).
@@ -1527,7 +1511,7 @@ maximal
 
 Lagertag
 
-65
+70
 
 Kategorie
 maximal
@@ -2002,13 +1986,13 @@ JK
 
 Turnen und Sport
 
-Anhang 266
+Anhang 271
 (Art. 23f)
 
 Entschädigung für patentierte Bergführer und Bergführerinnen
 mit J+S-Anerkennung
 
-66
+71
 
 26
 
@@ -2029,7 +2013,7 @@ Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
 Sportförderungsverordnung
 
-Anhang 367
+Anhang 372
 (Art. 23h)
 
 Entschädigung für die Kaderbildung
@@ -2081,7 +2065,7 @@ Der Bund leistet folgende Entschädigungen an die Organisatoren:
 – 40 Franken pro Tag für jeden Teilnehmer und jede Teilnehmerin von
 Weiterbildungsmodulen für J+S-Leiter und -Leiterinnen und J+SCoachs;
 
-67
+72
 
 Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
@@ -2102,12 +2086,12 @@ der Teilnehmer und Teilnehmerinnen, die Kursleitung und das Kurspersonal.
 
 Sportförderungsverordnung
 
-Anhang 468
+Anhang 473
 (Art. 23i)
 
 Entschädigung der beratenden Kommissionen
 
-68
+73
 
 1.
 
@@ -2134,7 +2118,7 @@ Eingefügt durch V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4003).
 
 Turnen und Sport
 
-Anhang 569
+Anhang 574
 (Art. 23j)
 
 Pauschalentschädigung an die Verbände
@@ -2149,7 +2133,7 @@ b.
 c.
 2.
 
-69
+74
 
 30
 

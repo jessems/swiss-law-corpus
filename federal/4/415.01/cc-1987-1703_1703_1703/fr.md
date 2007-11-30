@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordonnance du 21 octobre 1987 concernant l'encouragement de la gymnastique et des sports (Ordonnance sur l'encouragement des sports)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20070101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des sports
 415.01
 
 (Ordonnance sur l’encouragement des sports)1
-du 21 octobre 1987 (Etat le 5 décembre 2006)
+du 21 octobre 1987 (Etat le 1er décembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 2, de la loi fédérale du 17 mars 1972 encourageant la gymnastique et
@@ -556,8 +556,7 @@ d’enseignement;
 
 b.
 
-d’une indemnité supplémentaire qui dépend de la fréquence des entraînements, du nombre de compétitions, du nombre de jours de camp
-d’entraînement et du nombre de participants.
+d’une indemnité supplémentaire qui dépend de la fréquence des entraînements, du nombre de compétitions, du nombre de jours de camp d’entraînement et du nombre de participants.
 
 2 Les subsides pour les cours J+S du GU 2 se composent:
 
@@ -1022,20 +1021,16 @@ Centre de formation et de cours
 
 compétentes, les filières de formation et cours suivants:
 a.31 des offres de formation de cadres J+S;
-
+b.32 des filières d’études bachelor en sport et master en sport, des modules de
+formation destinés aux étudiants en sport des hautes écoles universitaires et
+des hautes écoles pédagogiques, ainsi que des formations postgrades;
+c.
 27
 28
 29
 30
 31
-
-b.
-
-une filière d’études fédérale HES comportant des études de diplôme en sport,
-des modules de formation destinés aux étudiants en sport des hautes écoles
-universitaires (stages complémentaires) et des possibilités de formation postgrade;
-
-c.
+32
 
 des cours d’entraîneurs;
 Nouvelle teneur selon le ch. 2 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
@@ -1046,6 +1041,8 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4003).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 4297).
 
 15
 
@@ -1063,7 +1060,7 @@ des congrès nationaux ou internationaux;
 
 f.
 
-des cours de cadres pour le sport militaire.32
+des cours de cadres pour le sport militaire.33
 
 2 L’OFSPO élabore les programmes de formation des cadres du sport militaire. Il
 planifie et organise les cours de sport militaire ordonnés par le chef de l’instruction
@@ -1078,9 +1075,9 @@ des équipes nationales et des équipes de relève.
 gymnastique et des sports. Il peut éditer des manuels d’enseignement, mettre des
 entraîneurs à la disposition du sport d’élite dans des cas particuliers et collaborer sur
 le plan technique avec les centres sportifs régionaux.
-Art. 3733
+Art. 3734
 
-Filières d’études HES en sport
+Etudes bachelor en sport et master en sport35
 
 1 L’OFSPO propose, via l’unité d’organisation Haute école fédérale de sport Macolin
 
@@ -1101,61 +1098,41 @@ l’accréditation et peut édicter des directives.
 
 a.
 
-«Bachelor of Science Haute école fédérale de sport Macolin»;
+«Bachelor of Science Haute école fédérale de sport Macolin en sport» ou
+«Bachelor of Science Haute école fédérale de sport Macolin in Sports»;
 
 b.
 
-«Master of Science Haute école fédérale de sport Macolin».
+«Master of Science Haute école fédérale de sport Macolin en sport» ou
+«Master of Science Haute école fédérale de sport Macolin in Sports».36
 
-5 Le titre est complété par la mention des spécialisations suivantes:
+5 ...37
 
-32
 33
+34
+35
+36
+37
 
 16
 
-a.
-
-«en sport et éducation» («in Sport and Education»);
-
-b.
-
-«en sport et promotion de la santé» («in Sport and Health Promotion»);
-
-c.
-
-«en sport de performance» («in Competitive Sports»);
-
-d.
-
-«en management du sport» («in Sports Management»).
-
 Nouvelle teneur selon le ch. I de l’O du 13 mai 1998 (RO 1998 1472).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2005 (RO 2005 257).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 4297).
+Nouvelle teneur selon le ch. I de l’O du 22 août 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 4297).
+Abrogé par le ch. I de l’O du 22 août 2007, avec effet au 1er déc. 2007 (RO 2007 4297).
 
 Encouragement des sports – O
 
 415.01
 
-6 Le titre de «maître de sport HES»/«maîtresse de sport HES» décerné précédem-
+6 Le titre de «maître de sport HES/maîtresse de sport HES» décerné précédemment
 
-ment reste protégé. Les titulaires de ce titre ont également le droit de porter le titre de
-«Bachelor of Science Haute école fédérale de sport Macolin».
-Art. 37a34
-
-Brevet spécialisé
-
-L’OFSPO peut décerner un brevet spécialisé pour une discipline sportive à toute
-personne qui:
-a.
-
-détient un diplôme délivré par une fédération sportive privée l’habilitant à
-exercer une activité de formation dans ladite discipline, et
-
-b.
-
-a obtenu au moins 60 crédits dans la filière bachelor.
-
+reste protégé. Les titulaires de ce titre ont également le droit de porter le titre de
+«Bachelor of Science Haute école fédérale de sport Macolin en sport» ou de «Bachelor of Science Haute école fédérale de sport Macolin in Sports».38
+Art. 37a39
 Art. 38
 
 Tâches de documentation, de consultation et d’encadrement
@@ -1173,32 +1150,37 @@ Chapitre 8
 
 Commission fédérale de sport
 
-Art. 4035
+Art. 4040
 
 Composition, nominations et subordination
 
 1 La CFS est composée de représentants des cantons, des communes, des domaines
 
 de l’école et de la formation, de la recherche, de l’AOS, des fédérations de gymnastique et de sport, de l’armée, ainsi que d’autres personnalités compétentes.
-2 Le département nomme le président et les membres de la CFS. ...36
+2 Le département nomme le président et les membres de la CFS. ...41
 3 La CFS est subordonnée directement au chef du département.
 
 Art. 41
 
 Tâches assumées en tant qu’organe technique
 
-1 En sa qualité d’organe technique de la Confédération, la CFS37 assume notamment
+1 En sa qualité d’organe technique de la Confédération, la CFS42 assume notamment
 
 les tâches suivantes:
 a.
 
-34
-35
-36
-37
+38
+39
+40
+41
+42
 
 elle conseille le département dans toutes les questions fondamentales concernant la gymnastique et les sports;
-Introduit par le ch. I de l’O du 12 janv. 2005 (RO 2005 257).
+
+Nouvelle teneur selon le ch. I de l’O du 22 août 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 4297).
+Introduit par le ch. I de l’O du 12 janv. 2005 (RO 2005 257). Abrogé par le ch. I de l’O du
+22 août 2007, avec effet au 1er déc. 2007 (RO 2007 4297).
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
 Phrase abrogée par le ch. I de l’O du 4 déc. 2000 (RO 2000 2966).
@@ -1220,25 +1202,25 @@ internationales spécialisées et soutient les congrès nationaux et internation
 2 La CFS accomplit sa tâche consultative sur mandat du département ou de manière
 
 discrétionnaire. Le département doit la consulter avant toute décision importante.
-Art. 4238
+Art. 4243
 
 Tâches assumées par la CFS en qualité d’organe de surveillance et de
 consultation de la division de l’EFSM et de la Haute école
-spécialisée fédérale de sport39
+spécialisée fédérale de sport44
 
 1 La CFS exerce la surveillance sur la division de l’EFSM, en particulier en ce qui
 
-concerne la Haute école spécialisée fédérale de sport.40 Elle y effectue des visites
+concerne la Haute école spécialisée fédérale de sport.45 Elle y effectue des visites
 périodiques et elle est tenue au courant des affaires importantes.
 2 La CFS est consultée sur toute question fondamentale ayant trait à l’organisation et
 
-aux tâches de l’EFSM et elle fait rapport au département.41
-Art. 4342
+aux tâches de l’EFSM et elle fait rapport au département.46
+Art. 4347
 
 Surveillance de J+S
 
 1 La CFS s’assure du bon fonctionnement de J+S.
-2 Elle désigne un délégué, qui fait régulièrement rapport à la commission.43
+2 Elle désigne un délégué, qui fait régulièrement rapport à la commission.48
 
 Art. 44
 
@@ -1246,8 +1228,8 @@ Haute surveillance exercée en matière de formation
 des maîtres d’éducation physique
 
 La CFS coordonne et surveille la formation des maîtres d’éducation physique au sens
-de l’ordonnance du 21 octobre 198744 sur la formation des maîtres d’éducation physique dans les universités.
-Art. 4545
+de l’ordonnance du 21 octobre 198749 sur la formation des maîtres d’éducation physique dans les universités.
+Art. 4550
 
 Haute surveillance exercée en matière d’éducation physique
 dans les écoles professionnelles
@@ -1258,16 +1240,16 @@ fessionnelles, en collaboration avec l’Office fédéral de la formation profes
 et de la technologie.
 2 A cet effet, la CFS peut désigner un délégué qui lui présente régulièrement des
 
-comptes rendus.46
-38
-39
-40
-41
-42
+comptes rendus.51
 43
 44
 45
 46
+47
+48
+49
+50
+51
 
 18
 
@@ -1292,7 +1274,7 @@ Art. 46
 Tâches en matière d’éducation physique dans les écoles primaires
 et dans les écoles secondaires inférieures et supérieures
 
-1 La CFS édite des manuels et organise périodiquement la CRSE.47
+1 La CFS édite des manuels et organise périodiquement la CRSE.52
 2 Elle coordonne la formation des enseignants chargés de l’éducation physique dans
 
 les écoles primaires.
@@ -1305,7 +1287,7 @@ Art. 47
 Coordination de la recherche scientifique en matière de sport
 
 La CFS coordonne la recherche scientifique en matière de sport et collabore en particulier avec la Conférence universitaire suisse.
-Art. 4848
+Art. 4853
 
 Organisation
 
@@ -1326,15 +1308,15 @@ nistratif, le secrétariat général est soumis à l’OFSPO.
 
 Chapitre 9
 
-juridiction
+Juridiction
 
-Art. 4949
+Art. 4954
 La procédure de recours contre les décisions prises en première instance par
 l’OFSPO est régie par les dispositions générales de la procédure fédérale.
 
-47
-48
-49
+52
+53
+54
 
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3018).
@@ -1358,21 +1340,21 @@ Sont abrogées:
 1.
 
 l’ordonnance du 26 juin 1972 concernant la loi fédérale sur l’encouragement
-de la gymnastique et des sports50;
+de la gymnastique et des sports55;
 
 2.
 
 l’ordonnance du DMF du 21 décembre 1972 sur l’éducation physique à
-l’école51;
+l’école56;
 
 3.
 
 l’ordonnance du 20 décembre 1972 réglant l’octroi de subventions pour les
-places de sport52;
+places de sport57;
 
 4.
 
-l’ordonnance du DMF du 27 février 1973 concernant les demandes de subventions pour les places de sport53.
+l’ordonnance du DMF du 27 février 1973 concernant les demandes de subventions pour les places de sport58.
 
 Art. 51
 
@@ -1380,10 +1362,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1988.
 
-50
-51
-52
-53
+55
+56
+57
+58
 
 20
 
@@ -1515,7 +1497,7 @@ CA/CS
 
 CA/CS
 
-Annexe 154
+Annexe 159
 (art. 23b à 23e)
 
 415.01
@@ -1526,7 +1508,7 @@ Maximum
 
 Jour de camp
 
-54
+59
 
 Catégorie
 Maximum
@@ -2004,13 +1986,13 @@ JK
 Encouragement des sports – O
 
 415.01
-Annexe 255
+Annexe 260
 (art. 23f)
 
 Indemnisation des guides de montagne patentés
 au bénéfice d’une reconnaissance J+S
 
-55
+60
 
 1.
 
@@ -2031,7 +2013,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 356
+Annexe 361
 (art. 23h)
 
 Subsides pour la formation des cadres
@@ -2086,7 +2068,7 @@ La Confédération verse aux organisateurs les indemnités suivantes:
 pour moniteur ou coach J+S;
 – des bons demi-tarif pour les déplacements des participants, de la direction et du personnel des cours avec les transports publics.
 
-56
+61
 
 26
 
@@ -2096,12 +2078,12 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Encouragement des sports – O
 
-Annexe 457
+Annexe 462
 (art. 23i)
 
 Indemnisation des commissions consultatives
 
-57
+62
 
 1.
 
@@ -2130,7 +2112,7 @@ Introduite par l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 200
 
 Gymnastique et sports
 
-Annexe 558
+Annexe 563
 (art. 23j)
 
 Indemnisation forfaitaire des fédérations
@@ -2146,7 +2128,7 @@ b.
 c.
 2.
 
-58
+63
 
 28
 
