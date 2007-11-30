@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA)"
 short: "OTeA"
 lang: "it"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20070301-it-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20071201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla tessera d’assicurato per l’assicurazione obbligatoria
 delle cure medico-sanitarie
 (OTeA)1
-del 14 febbraio 2007 (Stato 1° marzo 2007)
+del 14 febbraio 2007 (Stato 1° dicembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 42a della legge federale del 18 marzo 19942 sull’assicurazione
@@ -162,7 +162,7 @@ Art. 5
 
 832.105
 
-Verifica del numero d’assicurato AVS
+Numero d’assicurato AVS4
 
 1 Prima
 
@@ -171,7 +171,12 @@ assicurato AVS presso il servizio competente e, se del caso, ne dispone l’attr
 
 2 L’assicuratore prende le misure di garanzia di cui all’articolo 50g della legge fede-
 
-rale del 20 dicembre 19464 sull’assicurazione vecchiaia e superstiti al fine di proteggere il numero d’assicurato.
+rale del 20 dicembre 19465 sull’assicurazione vecchiaia e superstiti al fine di proteggere il numero d’assicurato.
+3 I fornitori di prestazioni annunciano all’Ufficio centrale di compensazione del-
+
+l’AVS l’utilizzazione sistematica del numero d’assicurato conformemente all’articolo 134ter dell’ordinanza del 31 ottobre 19476 sull’assicurazione per la vecchiaia e i
+superstiti. Possono designare un servizio incaricato di adempiere questo compito
+sotto forma di annuncio collettivo.7
 
 Sezione 4: Dati ai sensi dell’articolo 42a capoverso 4 LAMal
 Art. 6
@@ -225,6 +230,23 @@ lettere a–g.
 
 3 Le persone indicate nell’allegato non sono obbligate a memorizzare i dati di cui al
 capoverso 1.
+
+4
+5
+6
+7
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 7 nov. 2007 (RU 2007 5271).
+RS 831.10
+RS 831.101
+Introdotto dal n. 2 dell’all. all’O del 7 nov. 2007(RU 2007 5271).
+
+3
+
+832.105
+
+Assicurazione contro le malattie
+
 4 L’assicuratore non può influenzare la decisione dell’assicurato di memorizzare o
 
 meno i dati di cui al capoverso 1 concedendogli vantaggi né penalizzandolo
@@ -236,17 +258,6 @@ Accesso ai dati di cui all’articolo 6
 
 portata del trattamento dei dati è disciplinata nell’allegato.
 2 Per l’accesso è necessario il certificato elettronico di fornitore di prestazioni.
-
-4
-
-RS 831.10
-
-3
-
-832.105
-
-Assicurazione contro le malattie
-
 3 Le persone indicate nell’allegato sono autorizzate a trattare i dati di cui all’artico-
 
 lo 6 unicamente con il consenso dell’assicurato.
@@ -294,21 +305,20 @@ Obblighi dell’assicurato
 1 Quando fruisce di una prestazione l’assicurato presenta la sua tessera d’assicurato
 
 al fornitore di prestazioni.
+4
+
+Tessera d’assicurato per l’assicurazione obbligatoria
+delle cure medico-sanitarie
+
+832.105
+
 2 Se l’assicurato non presenta la tessera d’assicurato e occasiona in tal modo costi
 
 supplementari al momento del rimborso delle prestazioni, l’assicuratore può prelevare una tassa adeguata.
 3 Al termine del rapporto d’assicurazione e alla scadenza della tessera d’assicurato,
 
 l’assicurato, su richiesta, restituisce la sua tessera all’assicuratore.
-
-4
-
-Tessera d’assicurato per l’assicurazione obbligatoria
-delle cure medico-sanitarie
-
 Art. 11
-
-832.105
 
 Diritti dell’assicuratore
 
@@ -368,20 +378,18 @@ Dati per la fatturazione
 
 Il fornitore di prestazioni riprende i dati necessari per la fatturazione dalla tessera
 d’assicurato. Può consultare i dati anche per mezzo di una procedura di consultazione on line.
+5
+
+832.105
 Art. 15
+
+Assicurazione contro le malattie
 
 Consultazione on line
 
 1 L’assicuratore ha l’obbligo di proporre una procedura di consultazione on line.
 
 Deve mettere le informazioni seguenti a disposizione del fornitore di prestazioni:
-
-5
-
-832.105
-
-Assicurazione contro le malattie
-
 a.
 
 indicazione dell’esistenza di un rapporto d’assicurazione;
@@ -464,19 +472,19 @@ Art. 18
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 19955 sull’assicurazione malattie è modificata come
+L’ordinanza del 27 giugno 19958 sull’assicurazione malattie è modificata come
 segue:
 Art. 59 cpv. 1 lett. d ed e
 I fornitori di prestazioni devono indicare nelle loro fatture:
 d.
 
 il numero d’identificazione della tessera d’assicurato ai sensi dell’articolo 3
-capoverso 1 lettera f dell’ordinanza del 14 febbraio 20076 sulla tessera
+capoverso 1 lettera f dell’ordinanza del 14 febbraio 20079 sulla tessera
 d’assicurato per l’assicurazione obbligatoria delle cure medico-sanitarie;
 
 e.
 
-il numero d’assicurato ai sensi della legge federale del 20 dicembre 19467
+il numero d’assicurato ai sensi della legge federale del 20 dicembre 194610
 sull’assicurazione per la vecchiaia e per i superstiti.
 
 Art. 19
@@ -497,19 +505,19 @@ Entrata in vigore
 1 Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° marzo 2007.
 2 L’articolo 5 entra in vigore contemporaneamente alla modifica del 23 giugno
 
-20068 della legge federale sull’assicurazione per la vecchiaia e per i superstiti
+200611 della legge federale sull’assicurazione per la vecchiaia e per i superstiti
 (Nuovo numero d’assicurato dell’AVS).
 3 L’articolo 18 entra in vigore il 1° gennaio 2009.
 
-5
-6
-7
 8
+9
+10
+11
 
 RS 832.102
 RS 832.105
-RS 831.10; FF 2006 5307
-FF 2006 5307
+RS 831.10
+RU 2007 5259
 
 7
 
