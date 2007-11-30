@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/174933/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/174935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur les ventes
 volontaires aux enchères publiques
+(RVVE)
 
 I 2 30.01
 
@@ -23,29 +24,28 @@ vu l'article 21 de la loi sur les ventes volontaires aux enchères publiques, du
 arrête :
 Art. 1 Autorisation
 1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de l'économie et de la santé,
-soit pour lui l'office cantonal de l'inspection du commerce (ci-après l'office), sur la formule délivrée par ce dernier. (5)
+soit pour lui le service du commerce (ci-après : le service), sur la formule délivrée par ce dernier.(6)
 2 Il joint à la requête les documents et attestations établissant qu'aucun des motifs prévus à l'article 3, alinéa 2, de la loi ne s'oppose à la vente, notamment les attestations de l'office
 des poursuites, de l'office des faillites, de la justice de paix, et, en cas de vente d'armes, une copie de l'annonce faite aux services de la police.
 Art. 2 Vente d'armes et de munitions
 1 L'huissier requis de prêter son ministère pour une vente d'armes et de munitions doit en informer les services de la police et leur fournir toutes indications utiles à l'identification des
 armes.
 2 Il veille à ce que les armes et les munitions soient conservées en lieu sûr, de leur exposition publique jusqu'à leur remise aux adjudicataires.
-Art. 3 (5) Dispense du concours d'un huissier
-Sur demande écrite et motivée, l'office peut autoriser les corporations de droit public à procéder elles-mêmes aux enchères qui interviennent pour leur propre compte.
+Art. 3 (6) Dispense du concours d'un huissier
+Sur demande écrite et motivée, le service peut autoriser les corporations de droit public à procéder elles-mêmes aux enchères qui interviennent pour leur propre compte.
 Art. 4 Exceptions au devoir du ministère
 L'huissier peut refuser de prêter son ministère notamment dans les cas suivants :
 a) en cas de maladie, de service militaire, de vacances ou pour d'autres raisons impératives;
 b) lorsque l'organisation de la vente, mise sur pied par le vendeur lui-même ou par un tiers mandaté à cet effet, est insuffisante pour lui permettre d'exercer consciencieusement
 ses fonctions d'officier public.
-Art. 5 (5) Emolument
-1 Lors de la délivrance de l'autorisation de vente, l'office perçoit un émolument de base de 10 F, ainsi qu'un émolument de 50 F par vendeur.
-2 Les corporations de droit public autorisées à procéder à des ventes sans le concours d'un huissier sont dispensées du paiement de cet émolument.
+Art. 5 (6) Emolument
+Lors de la délivrance de l'autorisation de vente, le service perçoit un émolument de base de 10 F, ainsi qu'un émolument de 50 F par vendeur.
 Art. 6 Ventes groupées
 1 Pour autant qu'il n'en résulte ni dépréciation des objets à vendre ni confusion sur leur provenance, l'huissier requis de prêter son ministère est autorisé à procéder à des ventes
 groupées, pour le compte de plusieurs vendeurs.
 2 Le vendeur peut néanmoins exiger de l'huissier qu'il procède à la vente dans les 6 mois à compter du jour où il l'a requis de prêter son ministère.
-Art. 7 (5) Dispense de l'exposition publique
-A la demande de l'huissier, l'office peut dispenser le vendeur d'exposer publiquement les objets à vendre avant la vente, à condition que ceux-ci soient décrits avec précision dans le
+Art. 7 (6) Dispense de l'exposition publique
+A la demande de l'huissier, le service peut dispenser le vendeur d'exposer publiquement les objets à vendre avant la vente, à condition que ceux-ci soient décrits avec précision dans le
 catalogue de la vente et que le vendeur n'exclue pas sa garantie en raison des défauts.
 Art. 8 Clauses essentielles des conditions de vente
 1 L'huissier détermine de cas en cas les clauses essentielles des conditions de vente. Sont notamment considérées comme telles les clauses dérogeant au système de la vente à tout
@@ -75,17 +75,17 @@ criée de l'objet suivant.
 2 Les objets retirés faute d'enchères suffisantes ou dont l'adjudication provisoire n'a pas été confirmée selon le mode prévu par les conditions de vente peuvent également être remis à
 la criée au cours de la même vente.
 Art. 15 Procès-verbal
-1 Le procès-verbal est établi sur une formule délivrée par l'office. (5)
+1 Le procès-verbal est établi sur une formule délivrée par le service. (6)
 2 Il désigne sommairement les objets mis en vente avec, le cas échéant, leur numéro dans le catalogue de la vente et renseigne sur l'identité du vendeur par référence au numéro
 correspondant à son nom dans la requête, sur l'identité de l'adjudicataire, sur le prix d'adjudication ou sur le sort des objets mis en vente, sur le prix de réserve pour les objets retirés,
 ainsi que sur les contestations éventuelles et sur les décisions prises à leur sujet par l'huissier. Il porte en outre le sceau et la signature de l'huissier.
 3 L'huissier conserve les procès-verbaux des ventes pour lesquelles il a prêté son ministère, de même que les pièces justificatives, pendant au moins 10 ans. Passé ce délai, la
-destruction des procès-verbaux et des pièces justificatives est subordonnée à l'autorisation préalable de l'office.(5)
+destruction des procès-verbaux et des pièces justificatives est subordonnée à l'autorisation préalable du service.(6)
 Art. 16 Communication du procès-verbal
 1 Des extraits du procès-verbal ne peuvent être communiqués, sur demande écrite et motivée, qu'aux personnes justifiant d'un intérêt légitime à l'obtention des renseignements qu'ils
 contiennent.
 2 Le vendeur a droit à la communication des extraits du procès-verbal relatifs aux objets qu'il a mis en vente.
-3 La communication d'extraits du procès-verbal est décidée par l'office. (5)
+3 La communication d'extraits du procès-verbal est décidée par le service. (6)
 Art. 17 Emoluments dus à l'huissier
 1 Les émoluments maximaux dus à l'huissier pour les prestations qu'il fournit dans l'exercice de ses fonctions d'officier public sont perçus sur le produit brut et total de la vente des
 objets mis en vente par le même vendeur et sur le dixième du prix de réserve total des objets appartenant au même vendeur retirés faute d'enchères suffisantes. Ils sont calculés selon
@@ -444,11 +444,11 @@ au-dessus de 1 000 000
 Art. 18 Honoraires et remboursement des frais
 Sont réservées les prétentions que peut faire valoir l'huissier mandaté aux fins d'assurer en outre l'organisation de la vente (art. 4 de la loi).
 Art. 19(5) Autorisation de crieur
-1 L'office sollicite une enquête de police et statue sur la demande écrite d'autorisation de crieur, à laquelle est jointe un extrait du casier judiciaire central, dans le délai d'un mois à
-compter du jour où tous les renseignements lui ont été fournis.
+1 Le service sollicite une enquête de police et statue sur la demande écrite d'autorisation de crieur, à laquelle est joint un extrait du casier judiciaire central, dans le délai d'un mois à
+compter du jour où tous les renseignements lui ont été fournis. (6)
 2 L'autorisation ponctuelle de crieur peut être accordée à des personnes non domiciliées en Suisse, notamment si la nature des objets mis en vente nécessite l'intervention d'un crieur
 spécialisé, ainsi que dans les cas où il est fait usage de langues étrangères. Un extrait du casier judiciaire de lieu du domicile est demandé.
-3 L'office perçoit un émolument de 300 F lors de la délivrance de l'autorisation de crieur. L'émolument est de 150 F dans les cas prévus à l'alinéa 2.
+3 Le service perçoit un émolument de 300 F lors de la délivrance de l'autorisation de crieur. L'émolument est de 150 F dans les cas prévus à l'alinéa 2. (6)
 Art. 20 Définitions
 Au sens de la loi et du présent règlement, on entend par :
 a) proches de l'huissier ou du crieur, leur conjoint, leur partenaire enregistré, leurs parents en ligne directe, leurs frères et soeurs germains, consanguins ou utérins, leurs parents
@@ -488,12 +488,14 @@ Entrée en vigueur
 30.05.2006
 01.11.2006
 22.11.2006
+17.10.2007
 
 13.12.1984
 01.01.1994
 30.05.2006
 01.01.2007
 01.12.2006
+01.12.2007
 
 Modifications :
 1. n.t. : 17/5
@@ -501,5 +503,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : 20/a
 5. n.t. : 1/1, 3, 5, 7, 15/1, 15/3, 16/3, 19
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 1/1, 3, 5, 7, 15/1, 15/3, 16/3, 19/1, 19/3
