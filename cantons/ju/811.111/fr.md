@@ -1,360 +1,243 @@
 ---
 jurisdiction: "JU"
 number: "811.111"
-title: "Ordonnance concernant l’exercice de la médecine"
+title: "Ordonnance concernant l'exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/48992/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/48995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9248"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-811.111
+Ordonnance concernant l'exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire
 
-Ordonnance
-concernant l’exercice de la médecine
-du 7 septembre 1993
+du 2 octobre 2007
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 45, lettre a, et 47 à 58 de la loi sanitaire du 14 décembre
-19901),
+
+vu les articles 45, lettres a, b, c et e, et 47 à 58 de la loi sanitaire du 14 décembre 1990[^1],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Champ
-d'application
-
-Article premier La présente ordonnance régit l’exercice de la profession
-de médecin à titre indépendant.
-
-Profession
-médicale
-
-Art. 2 1 La pratique de la profession médicale consiste à prévenir,
-dépister, diagnostiquer et soigner les atteintes à la santé de l’être
-humain.
-2
-
-Celui qui exerce la profession de médecin met son savoir et son
-expérience au service des personnes qui le lui demandent.
-SECTION 2 : Autorisation de pratiquer la profession de médecin
-Exigence et
-portée de
-l'autorisation
-
-Art. 3 1 La pratique à titre indépendant de la profession de médecin
-nécessite une autorisation.
-2
-
-Seule une personne physique autorisée à exercer la profession de
-médecin a qualité pour pratiquer l’art médical, délivrer les attestations qui
-relèvent de son activité et exploiter les locaux et installations appropriés.
-Pratique
-indépendante
-
-Art. 4 1 L’autorisation est requise pour l’exercice à titre indépendant de
-la profession de médecin.
-2
-
-Les médecins engagés par les établissements hospitaliers sont soumis
-à la législation sur les hôpitaux; ils ont toutefois besoin d’une autorisation
-pour les activités suivantes :
-− activité de médecin-chef/médecin-chef adjoint;
-− exploitation annexe d’un cabinet privé;
-
-1
-
-811.111
-− exploitation d’un hôpital privé;
-− consultations régulières à l’hôpital en tant que médecin pratiquant hors
-Canton.
-3
-
-Les médecins engagés par un médecin autorisé à pratiquer ont
-également besoin d’une autorisation, même si l’engagement n’est que
-temporaire (assistant, remplaçant).
-4
-
-Lorsqu’un cabinet est exploité en commun par plusieurs médecins,
-chacun d’eux a besoin d’une autorisation.
-Conditions
-a) en général
-
-Art. 5 L’autorisation est accordée si le médecin bénéficie de la formation
-requise, s’il dispose des locaux et installations appropriés et s’il offre
-toutes les garanties d’un exercice irréprochable de sa profession.
-
-b) formation
-requise
-
-Art. 6 L’autorisation de pratiquer la médecine est accordée uniquement
-aux médecins titulaires du diplôme fédéral ou d’un diplôme suisse ou
-étranger jugé équivalent.
-
-c) locaux et
-installations
-
-Art. 7 1 L’autorisation de pratiquer la médecine s’étend également à
-I’exploitation des locaux et installations nécessaires à l’exercice de la
-profession.
-2
-
-Les locaux doivent être adaptés à la pratique médicale. Ils sont munis
-des installations et appareils exigés par les activités du médecin.
-3
-
-Le Service de la santé peut en tout temps contrôler l’état des locaux et
-installations.
-d) autres
-conditions
-
-Art. 8 1 Seule une personne intègre offrant toute garantie d’un exercice
-irréprochable de la médecine peut bénéficier de l’autorisation de
-pratiquer la profession.
-2
-
-L’autorisation est refusée :
-
-a) si le requérant a été condamné pénalement pour des actes portant
-atteinte à la probité et à l’honneur de la profession ou pour des
-infractions graves ou répétées aux dispositions réglant la profession
-de médecin;
-b) s’il ne jouit pas pleinement de ses droits civils;
-c) s’il n’est pas couvert par une assurance responsabilité civile
-professionnelle.
-3
+# SECTION 1 : Dispositions générales
 
-L’autorisation peut être refusée :
-
-a) si le requérant présente des déficiences psychiques ou physiques
-incompatibles avec l’exercice de sa profession;
+###### Article premier Objet
 
-2
+La présente ordonnance régit l'exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire.
 
-811.111
+###### Art. 2 Terminologie
 
-b) s’il s’est vu retirer l’autorisation d’exercer dans un autre canton ou
-dans un autre pays en raison d’infractions graves ou répétées à la
-législation sanitaire.
-Procédure
-a) demande
-d'autorisation
-
-Art. 9 1 Les demandes d’autorisation de pratiquer la médecine sont
-adressées au Service de la santé.
-2
-
-La demande indique le titre de formation du requérant et, le cas
-échéant, le lieu exact des locaux de son cabinet. Les documents
-nécessaires (diplôme, plans des locaux) sont joints à la demande.
-b) décision
+Les termes désignant des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 10 1 Le Service de la santé vérifie si le requérant remplit les
-conditions posées par la présente ordonnance; il invite la Société
-médicale à donner son préavis sur les demandes, exception faite des
-demandes de remplacement de moins de trois mois.
-2
-
-Le Département de la Santé et des Affaires sociales (dénommé ciaprès : "Département") statue sur les demandes d’autorisation de
-pratiquer la médecine.
-3
+# SECTION 2 : Autorisations
 
-Le Service de la santé statue sur les demandes d’autorisation de
-remplacer ou d’assister un médecin (art. 21 et 22).
-4
+###### Art. 3 1. Autorisation de pratiquer a) Principe
 
-Les décisions du Département et du Service de la santé sont sujettes à
-opposition et à recours conformément au Code de procédure
-administrative2).
-c) retrait
+<sup>1</sup> Sont soumis à autorisation du Département de la Santé et des Affaires sociales (ci-après : "Département") :
 
-Art. 11 1 Le Département peut retirer l’autorisation accordée par lui ou
-par le Service de la santé si le titulaire ne remplit plus les conditions
-exigées par la présente ordonnance, ou s’il existe un motif de refus (art.
-8).
-2
+- a) l'exercice à titre indépendant des professions de médecin, de dentiste, de chiropraticien et de vétérinaire;
+- b) l'activité de médecin-chef et de médecin-chef adjoint dans un établissement de soins;
+- c) les consultations régulières à l'hôpital de médecins et de chiropraticiens pratiquant hors du Canton.
 
-II peut la retirer lorsque le titulaire a fait preuve d’incapacité ou de
-négligence grave dans l’exercice de sa profession.
-3
+<sup>2</sup> Lorsqu'un cabinet médical, dentaire, de chiropratique ou vétérinaire est exploité en commun, chaque médecin, dentiste, chiropraticien ou vétérinaire a besoin d'une autorisation.
 
-S’il envisage le retrait temporaire ou définitif, le Département entend
-I’intéressé dans tous les cas; il prend également l’avis de la Société
-médicale et des associations de patients lorsque la mesure envisagée
-est motivée par des faits relevant de l’exercice de la médecine.
-4
+###### Art. 4 b) Requête
 
-Dans les cas de moindre gravité, le Département peut prononcer un
-avertissement ou une menace de retrait.
-5
+Celui qui entend exercer une activité soumise à autorisation au sens de l'article 3 présente une requête écrite au moyen du formulaire adéquat au Service de la santé, à l'intention du Département, accompagnée des documents suivants :
 
-Les décisions du Département sont sujettes à opposition et à recours
-conformément au Code de procédure administrative2).
+- a) un curriculum vitae;
+- b) le diplôme de la profession pour l'exercice de laquelle l'autorisation est demandée et, pour les diplômes étrangers, la reconnaissance fédérale;
+- c) un extrait de son casier judiciaire;
+- d) les plans des locaux et la description de leurs aménagements et installations;
+- e) une copie de son contrat d'assurance responsabilité civile professionnelle ou une attestation adéquate.
 
-3
+###### Art. 5 c) Instruction du dossier et préavis
 
-811.111
+<sup>1</sup> Le Service de la santé instruit le dossier.
 
-SECTION 3 : Exercice de la profession de médecin
-Principe
+<sup>2</sup> Il peut requérir le préavis de l'association professionnelle concernée et, pour les vétérinaires, du Service vétérinaire.
 
-Art. 12 1 Le médecin exerce sa profession au mieux de ses
-connaissances et de ses capacités.
-2
+###### Art. 6 d) Conditions
 
-II maintient ses connaissances à jour, dans le cadre de sa formation
-continue.
-3
+<sup>1</sup> L'autorisation est délivrée si le requérant :
 
-Publicité, titres
+- a) est titulaire du diplôme fédéral requis ou d'un diplôme étranger pour lequel il a obtenu la reconnaissance fédérale;
+- b) est intègre et possède les facultés physiques et psychiques nécessaires à l'exercice irréprochable de sa profession;
+- c) n'a pas été condamné pénalement pour des actes contraires à la probité ou à l'honneur de la profession ou pour des infractions graves ou répétées aux dispositions régissant sa profession;
+- d) dispose de locaux adaptés et des installations nécessaires à l'exercice de sa profession;
+- e) a conclu une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à son activité.
 
-II respecte les règles d’éthique et de déontologie médicales.
+<sup>2</sup> L'exercice de la profession de médecin ou de chiropraticien à titre indépendant requiert en outre un diplôme postgrade correspondant ou, pour les titulaires de diplômes étrangers, la reconnaissance fédérale.
 
-Art. 13 1 Le médecin s’abstient de tout acte publicitaire. Seules
-l’ouverture et la fermeture définitive ou temporaire du cabinet sont
-annoncées au public.
-2
+###### Art. 7 e) Portée de l'autorisation
 
-Seuls les titres de spécialistes délivrés par la FMH ou des titres
-équivalents, acceptés par le Département sur préavis de la Société
-médicale, peuvent être portés et annoncés.
-3
+<sup>1</sup> L'autorisation est délivrée à titre personnel au requérant pour son activité. Elle s'étend à l'exploitation des locaux et installations désignés dans la requête. Elle est incessible.
 
-Les médecins sans titre de spécialiste portent le titre de médecin,
-médecin praticien ou docteur en médecine.
-Secret
-professionnel
-a) en général
+<sup>2</sup> Elle n'est pas limitée dans le temps.
 
-Art. 14 1 Le médecin garde le secret sur toute information obtenue dans
-le cadre de ses relations avec les patients.
-2
+###### Art. 8 f) Modification
 
-II prend les mesures nécessaires pour assurer que le personnel
-engagé par lui respecte également le secret professionnel.
-3
+Toute modification significative dans les locaux, dans les installations ou dans l'équipement d'un cabinet médical, dentaire, de chiropratique ou vétérinaire est soumise à autorisation. L'article 4 s'applique par analogie.
 
-Le médecin et son personnel peuvent être déliés du secret
-professionnel par le patient, par le médecin cantonal ou par une
-disposition légale qui les autorise ou oblige à communiquer des
-informations tombant sous le secret.
-b) refus de
-témoigner
+###### Art. 9 g) Retrait
 
-Art. 15 Le médecin et son personnel peuvent refuser de témoigner dans
-la mesure où les règles de procédure les y autorisent.
+L'autorisation peut être retirée temporairement ou définitivement conformément à l'article 52 de la loi sanitaire[^1].
 
-c) renseignements à l'autorité
+###### Art. 10 2. Remplaçants
 
-Art. 16 1 Le médecin annonce les cas de maladies transmissibles
-conformément au droit fédéral.
-2
+<sup>1</sup> En cas d'absence passagère, les médecins, dentistes, chiropraticiens et vétérinaires peuvent se faire remplacer par une personne ayant une formation adéquate.
 
-II peut informer l’autorité judiciaire sur des faits lui permettant de
-supposer qu’il y a eu crime ou délit, s’il estime que l’intérêt à la
-découverte des actes l’emporte sur l’intérêt au maintien du secret
-professionnel. En cas de doute, il consulte le médecin cantonal.
+<sup>2</sup> Le remplaçant doit être au bénéfice d'une autorisation délivrée par le Service de la santé.
 
-4
+<sup>3</sup> Les candidats médecins, dentistes, chiropraticiens et vétérinaires peuvent effectuer des remplacements de moins d'un mois.
 
-811.111
+###### Art. 11 3. Assistants a) Principes
 
-Médecine légale
-et police
-sanitaire
+<sup>1</sup> Les médecins, dentistes, chiropraticiens et vétérinaires peuvent engager un assistant qui exerce son activité sous leur responsabilité.
 
-Art. 17 Le médecin exécute les tâches de médecine légale et de police
-sanitaire qui lui sont commandées par les autorités.
+<sup>2</sup> L'assistant doit être au bénéfice de la formation requise et d'une autorisation délivrée par le Service de la santé.
 
-Cabinet médical
+<sup>3</sup> Les candidats vétérinaires peuvent être engagés comme assistants, notamment pour effectuer des vaccinations, des prises de sang ou des tâches analogues.
 
-Art. 18 1 Le médecin exploite lui-même et personnellement son cabinet
-médical, sauf s’il est autorisé à exploiter un cabinet commun (art. 4, al.
-4).
-2
+###### Art. 12 b) Durée de l'autorisation
 
-Toute modification importante des locaux et installations et tout
-déménagement de cabinet doivent être annoncés par écrit au Service de
-la santé.
-3
+L'autorisation délivrée à l'assistant est valable pour une durée d'une année au maximum. Elle peut être renouvelée.
 
-Les locaux et installations sont conçus et entretenus de façon à garantir
-toute sécurité aux usagers.
-Dossiers
+# SECTION 3 : Exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire
 
-Art. 19 1 Le médecin établit un dossier pour chaque patient.
-2
+###### Art. 13 Médecin
 
-II le conserve pendant dix ans au moins; les dispositions légales
-spéciales demeurent réservées (radiologie notamment)
-3
+La pratique de la profession de médecin consiste à prévenir, dépister, diagnostiquer et soigner les atteintes à la santé de l'être humain.
 
-Le médecin communique au patient à sa demande les données
-objectives de son dossier et lui fournit les explications nécessaires.
-4
+###### Art. 14 Dentiste
 
-Lorsqu’il cesse son activité, le médecin ou ses héritiers transmettent les
-dossiers personnels des patients à son successeur, à la Société
-médicale ou au médecin cantonal.
-5
+La pratique de la profession de dentiste consiste à donner les soins et à effectuer les interventions que nécessitent les affections odonto-stomatologiques ainsi qu'à utiliser et prescrire les médicaments exigés par le traitement de ces affections.
 
-Le médecin cantonal peut édicter des directives portant sur
-I’établissement, le traitement, la conservation et la transmission des
-dossiers médicaux.
-Assurance RC
+###### Art. 15 Chiropraticien
 
-Art. 20 1 Le médecin conclut une assurance responsabilité civile en
-rapport avec son activité professionnelle.
-2
+La pratique de la profession de chiropraticien consiste à prévenir, à diagnostiquer et à traiter certains troubles fonctionnels et états douloureux de la colonne vertébrale et de l'appareil locomoteur, ainsi que leurs conséquences biomécaniques et neurophysiologiques.
 
-Le Service de la santé peut exiger une attestation d’assurance.
+###### Art. 16 Vétérinaire
 
-SECTION 4 : Remplaçants et assistants
-Remplaçants
+La pratique de la profession de vétérinaire consiste à prévenir, dépister, diagnostiquer et soigner les atteintes à la santé des animaux.
 
-Art. 21 1 En cas d’absence passagère, le médecin peut se faire
-remplacer par un médecin ayant la formation requise (art. 6).
-2
+###### Art. 17 Cabinet
 
-Les candidats médecins peuvent effectuer des remplacements de
-moins d’un mois.
+<sup>1</sup> Les médecins, dentistes, chiropraticiens et vétérinaires autorisés à pratiquer à titre indépendant exploitent personnellement leur cabinet.
 
-5
+<sup>2</sup> Cette obligation vaut pour chaque personne autorisée à pratiquer dans l'exploitation d'un cabinet en commun.
 
-811.111
+<sup>3</sup> Les médecins, dentistes, chiropraticiens et vétérinaires peuvent être autorisés à exploiter alternativement deux cabinets. Dans ce cas, les heures d'ouvertures doivent éviter toute exploitation simultanée des deux cabinets.
 
-3
+###### Art. 18 Obligations générales
 
-Assistants
+<sup>1</sup> Le médecin, le dentiste, le chiropraticien et le vétérinaire mettent leurs connaissances et leur expérience au service des personnes qui le leur demandent.
 
-Le Service de la santé délivre l’autorisation au remplaçant.
+<sup>2</sup> Ils exercent leur profession au mieux de leurs connaissances et de leurs capacités.
 
-Art. 22 1 Le médecin peut engager pour un an au maximum un assistant
-qui pratique la médecine en sa présence et sous sa responsabilité.
-2
+<sup>3</sup> Ils maintiennent leurs connaissances à jour, dans le cadre de la formation continue.
 
-L’assistant doit être au bénéfice de la formation requise (art. 6).
+<sup>4</sup> Ils respectent les règles d'éthique et de déontologie professionnelles.
 
-3
+###### Art. 19 Titres
 
-Le Service de la santé délivre l’autorisation à l’assistant.
+Seuls les titres officiellement reconnus et correspondant à la formation de l'intéressé peuvent être portés et annoncés.
 
-SECTION 5 : Disposition finale
-Entrée en
-vigueur
+###### Art. 20 Publicité
 
-Art. 23 La présente ordonnance entre en vigueur le 1er janvier 1994.
-Delémont, le 7 septembre 1993
+Les médecins, dentistes, chiropraticiens et vétérinaires s'abstiennent de toute publicité qui n'est pas objective et qui ne répond pas à l'intérêt général; la publicité ne doit en outre ni induire en erreur ni importuner.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le vice-chancelier : Jean-Claude Montavon
+###### Art. 21 Secret professionnel a) En général
 
-1)
-2)
+<sup>1</sup> Les médecins, dentistes et chiropraticiens, ainsi que le personnel qu'ils emploient, sont tenus d'observer le secret professionnel, conformément aux prescriptions applicables. Ils gardent en particulier le secret sur toute information obtenue dans le cadre de leurs relations professionnelles avec leurs patients.
 
-RSJU 810.01
-RSJU 175.1
+<sup>2</sup> Ils peuvent être déliés du secret professionnel par le patient ou par une disposition légale qui les autorise ou les oblige à communiquer des informations tombant sous le secret.
 
-6
+<sup>3</sup> Les médecins, dentistes et chiropraticiens, ainsi que leur personnel peuvent également être déliés du secret professionnel par le médecin cantonal.
+
+###### Art. 22 b) Refus de témoigner
+
+Les médecins, dentistes et chiropraticiens, ainsi que le personnel qu'ils emploient peuvent refuser de témoigner, dans la mesure où les règles de procédure les y autorisent.
+
+###### Art. 23 c) Renseignements à l'autorité
+
+<sup>1</sup> Les médecins, dentistes, chiropraticiens et vétérinaires annoncent les maladies transmissibles, conformément aux dispositions applicables en la matière.
+
+<sup>2</sup> Ils peuvent informer l'autorité judiciaire sur des faits lui permettant de supposer la commission d'un crime ou d'un délit, si l'intérêt à la découverte de l'acte l'emporte sur l'intérêt au maintien du secret professionnel. En cas de doute, les médecins, dentistes et chiropraticiens prennent l'avis du médecin cantonal, les vétérinaires celui du vétérinaire cantonal.
+
+###### Art. 24 Médecine légale et police sanitaire et vétérinaire
+
+Les médecins, dentistes, chiropraticiens et vétérinaires exécutent les tâches de médecine légale, de police sanitaire et de police vétérinaire qui leur sont demandées par les autorités.
+
+###### Art. 25 Dossiers
+
+<sup>1</sup> Les médecins, les dentistes et les chiropraticiens établissent un dossier pour chaque patient.
+
+<sup>2</sup> Ils le conservent pendant dix ans au moins, sous réserve de dispositions particulières (en matière de radiologie notamment).
+
+<sup>3</sup> A la demande du patient, ils lui communiquent les données objectives de son dossier et lui fournissent les explications nécessaires.
+
+<sup>4</sup> Lorsqu'ils cessent leur activité, les médecins, les dentistes et les chiropraticiens, ou, le cas échéant, leurs héritiers transmettent les dossiers personnels des patients directement à ces derniers. A défaut, ils les transmettent à leur successeur, à l'association professionnelle correspondante ou au médecin cantonal.
+
+<sup>5</sup> Le médecin cantonal peut édicter des directives sur la forme, l'établissement, le traitement, la conservation et la transmission des dossiers.
+
+###### Art. 26 Service des urgences
+
+<sup>1</sup> Les médecins et les dentistes ont l'obligation de participer aux services des urgences mis sur pied par l'association professionnelle concernée.
+
+<sup>2</sup> L'association professionnelle peut prévoir des motifs de dispense, eu égard notamment à l'âge de l'intéressé ou à la spécialité exercée.
+
+<sup>3</sup> En cas de divergence sur l'organisation des services des urgences, le Service de la santé tranche, après consultation de l'association professionnelle concernée.
+
+# SECTION 4 : Personnel engagé par les dentistes
+
+###### Art. 27 Hygiénistes dentaires
+
+L'activité des hygiénistes dentaires est régie par l'ordonnance concernant l'exercice des professions de la santé[^2].
+
+###### Art. 28 Assistants dentaires
+
+<sup>1</sup> Les assistants dentaires travaillent exclusivement en collaboration directe avec le dentiste.
+
+<sup>2</sup> Le dentiste est responsable du choix, de la formation et de l'activité des assistants dentaires.
+
+###### Art. 29 Techniciens-dentistes
+
+L'activité des techniciens-dentistes est régie par l'ordonnance concernant l'exercice des professions de la santé[^2].
+
+# SECTION 5 : Dispositions disciplinaires et pénales et voies de droit
+
+###### Art. 30 Dispositions pénales
+
+<sup>1</sup> En cas d'infraction aux dispositions de la présente ordonnance, l'auteur encourt les sanctions disciplinaires et pénales prévues dans les législations fédérale et cantonale régissant son activité.
+
+<sup>2</sup> Sous réserve de dispositions contraires du droit fédéral ou cantonal, la poursuite pénale incombe aux autorités de la justice pénale.
+
+###### Art. 31 Opposition et recours
+
+<sup>1</sup> Les décisions prises en vertu de la présente ordonnance sont sujettes à opposition conformément au Code de procédure administrative[^3].
+
+<sup>2</sup> Les décisions rendues sur opposition sont sujettes à recours auprès de la Chambre administrative du Tribunal cantonal.
+
+# SECTION 6 : Dispositions finales
+
+###### Art. 32 Abrogation
+
+Sont abrogées :
+
+- 1. l'ordonnance du 7 septembre 1993 concernant l'exercice de la médecine;
+- 2. l'ordonnance du 30 novembre 1993 concernant l'exercice de la médecine vétérinaire;
+- 3. l'ordonnance du 7 septembre 1993 concernant l'exercice de la médecine dentaire;
+- 4. l'ordonnance du 13 décembre 1994 concernant l'exercice de la profession de chiropraticien.
+
+###### Art. 33 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er décembre 2007.
+
+Delémont, le 2 octobre 2007
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Laurent Schaffter Le chancelier : Sigismond Jacquod
+
+[^1]: RSJU 810.01
+[^2]: RSJU 811.213
+[^3]: RSJU 175.1
