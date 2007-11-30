@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20070101-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch Personen im Ausland
 211.412.411
 
 (BewV)
-vom 1. Oktober 1984 (Stand am 25. Juli 2006)
+vom 1. Oktober 1984 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831
@@ -33,11 +33,9 @@ Erwerb von Grundstücken
 
 a.2 die Beteiligung an der Gründung und, sofern der Erwerber damit seine Stellung verstärkt, an der Kapitalerhöhung von juristischen Personen, deren tatsächlicher Zweck der Erwerb von Grundstücken ist (Art. 4 Abs. 1 Bst. e
 BewG), die nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden können;
-b.3 die Übernahme eines Grundstückes, das nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden kann, zusammen mit
-einem Vermögen oder Geschäft (Art. 181 Obligationenrecht, OR4) oder
-durch Fusion, Spaltung, Umwandlung oder Vermögensübertragung nach
-dem Fusionsgesetz vom 3. Oktober 20035 (FusG), sofern sich dadurch die
-Rechte des Erwerbers an diesem Grundstück vermehren;
+b.3 die Übernahme eines Grundstückes, das nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden kann, zusammen mit einem Vermögen oder Geschäft (Art. 181 Obligationenrecht, OR4) oder durch
+Fusion, Spaltung, Umwandlung oder Vermögensübertragung nach dem Fusionsgesetz vom 3. Oktober 20035 (FusG), sofern sich dadurch die Rechte
+des Erwerbers an diesem Grundstück vermehren;
 c.
 
 der Erwerb von Anteilen an einer Gesellschaft, der eine Wohnung gehört,
@@ -220,15 +218,13 @@ Art. 9
 
 Bewilligungskontingente
 
-1 Der
+1 Der Anhang 1 dieser Verordnung führt die jährliche gesamtschweizerische Höchst-
 
-Anhang 1 dieser Verordnung führt die jährliche gesamtschweizerische
-Höchstzahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in Apparthotels sowie die kantonalen Jahreskontingente auf (Art. 11 und 39 BewG).
-
+zahl an Bewilligungen für Ferienwohnungen und Wohneinheiten in Apparthotels
+sowie die kantonalen Jahreskontingente auf (Art. 11 und 39 BewG).
 2 Die Bewilligungen werden im Zeitpunkt der Zusicherung an den Veräusserer durch
 
-die zuständige Behörde (Grundsatzbewilligung) oder, wenn keine Zusicherung
-vorliegt, im Zeitpunkt der Erteilung an den Erwerber auf das Kontingent angerechnet.
+die zuständige Behörde (Grundsatzbewilligung) oder, wenn keine Zusicherung vorliegt, im Zeitpunkt der Erteilung an den Erwerber auf das Kontingent angerechnet.
 3 In einem Jahr nicht gebrauchte Kontingentseinheiten werden auf das folgende Jahr
 
 übertragen.18
@@ -284,8 +280,7 @@ Buchstabe c BewG, Ferienwohnungen und Wohneinheiten in Apparthotels darf
 
 3 Ausserdem darf für Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c
 
-BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die
-Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.25
+BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die Gesamtfläche des Grundstückes 1000 m2 in der Regel nicht übersteigen.25
 4 Ein nachträglicher Mehrerwerb darf nur im Rahmen der zulässigen Fläche erfol-
 
 gen.
@@ -342,8 +337,7 @@ für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweck
 b.
 
 bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen
-und für alle erheblichen Änderungen der Baupläne die Einwilligung der
-Bewilligungsbehörde einzuholen;
+und für alle erheblichen Änderungen der Baupläne die Einwilligung der Bewilligungsbehörde einzuholen;
 
 c.27 bei Grundstücken, die als Kapitalanlage ausländischer Versicherer, der Personalvorsorge, gemeinnützigen Zwecken oder dem sozialen Wohnungsbau
 dienen, eine vom Erwerb an gerechnete zehnjährige Sperrfrist für die Wiederveräusserung;
@@ -367,10 +361,8 @@ und dem Verwaltungs- und Nutzungsreglement (Art. 7) zu überlassen;
 
 h.
 
-beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die
-Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden,
-und die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer
-Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
+beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden, und
+die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
 
 3 Die Bewilligungsbehörde kann weitergehende Auflagen verfügen, um die Verwen-
 
@@ -413,11 +405,7 @@ Erwerb von Grundstücken durch Personen im Ausland – Verordnung
 serer (Grundsatzbewilligungen).
 4 Grundsatzbewilligungen,
 
-die nicht befristet worden sind, verfallen
-31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.29
-
-am
-
+die nicht befristet worden sind, verfallen am 31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.29
 Art. 13–1430
 
 3. Kapitel: Behörden und Verfahren
@@ -482,14 +470,12 @@ Ergänzungs- und Ausführungserlasse zum ZGB
 
 Prüfung und Beweiserhebung
 
-1 Grundbuchamt,
+1 Grundbuchamt, Handelsregisteramt und Steigerungsbehörde überlassen, unter Vor-
 
-Handelsregisteramt und Steigerungsbehörde überlassen, unter
-Vorbehalt der Artikel 18a und 18b, eine nähere Prüfung der Bewilligungspflicht und
+behalt der Artikel 18a und 18b, eine nähere Prüfung der Bewilligungspflicht und
 gegebenenfalls die Beweiserhebung darüber der Bewilligungsbehörde, an die sie den
 Erwerber verweisen (Art. 18 Abs. 1 und 2 sowie 19 Abs. 2 BewG; Art. 15 Abs. 3
 Bst. a).32
-
 2 Öffentliche Urkunden erbringen für durch sie bezeugte Tatsache vollen Beweis,
 
 wenn die Urkundsperson darin bescheinigt, sich über die Tatsachen aus eigener
@@ -521,8 +507,7 @@ er bei einem Grundstück, das nicht überbaut ist, schriftlich erklärt, es zu d
 
 c.
 
-die Landreserven für einen Ausbau des Unternehmens einen Drittel der
-gesamten Fläche nicht übersteigen.
+die Landreserven für einen Ausbau des Unternehmens einen Drittel der gesamten Fläche nicht übersteigen.
 
 2 Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe b BewG (Hauptwohnung) ist
 
@@ -609,8 +594,7 @@ gemeinnützigen Zwecken handelt (Art. 8 Abs. 1 Bst. c BewG);
 d.
 
 der zuständigen kantonalen Behörde, wenn das Grundstück dem sozialen
-Wohnungsbau dient oder sich darauf solche neu erstellten Wohnungen
-befinden (Art. 9 Abs. 1 Bst. a BewG);
+Wohnungsbau dient oder sich darauf solche neu erstellten Wohnungen befinden (Art. 9 Abs. 1 Bst. a BewG);
 
 e.40 der zuständigen kantonalen und Bundesbehörden darüber, ob Interessen vorliegen, die den Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1
 Buchstabe c BewG rechtfertigen.
@@ -747,7 +731,7 @@ Anhang 153
 Bewilligungskontingente
 1 Die jährliche gesamtschweizerische Höchstzahl an Bewilligungen für Ferienwoh-
 
-nungen und Wohneinheiten in Apparthotels wird auf 1420 festgesetzt.
+nungen und Wohneinheiten in Apparthotels wird auf 1500 festgesetzt.
 2 Die jährlichen kantonalen Bewilligungskontingente werden wie folgt festgesetzt:
 
 Bern
@@ -764,7 +748,7 @@ Schaffhausen
 
 12
 
-130
+140
 50
 20
 50
@@ -783,14 +767,14 @@ Wallis
 Neuenburg
 Jura
 
-Fassung gemäss Ziff. I der V vom 11. Jan. 2006 (AS 2006 93).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007 (AS 2007 5235).
 
 20
 45
-270
-180
-160
-310
+290
+195
+175
+330
 35
 20
 
@@ -904,7 +888,7 @@ Bewilligungspflicht
 
 6
 
-Bewilligungs-oderVerweigerungsgründe
+Bewilligungs- oder Verweigerungsgründe
 (Art. 8–13 BewG, Art. 3–14 BewV)
 
 7
