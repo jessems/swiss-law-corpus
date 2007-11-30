@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045"
 title: "Ordonnance de la Commission fédérale des banques du 25 juin 1997 sur les bourses et le commerce des valeurs mobilières (Ordonnance de la CFB sur les bourses, OBVM-CFB)"
 short: "OBVM-CFB"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20070701-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2045_2045_2045/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2045_2045_2045-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Ordonnance
 de la Commission fédérale des banques
 sur les bourses et le commerce des valeurs mobilières
 (Ordonnance de la CFB sur les bourses, OBVM-CFB)
-du 25 juin 1997 (Etat le 1er juillet 2007)
+du 25 juin 1997 (Etat le 1er décembre 2007)
 
-La Commission fédérale des banques (Commission des banques),
+La Commission fédérale des banques (CFB),
 vu les art. 15, al. 3, 19, al. 3, 20, al. 5, et 32, al. 2 et 6, de la loi du 24 mars 1995
 sur les bourses1 (LBVM, loi),
 arrête:
@@ -94,12 +94,8 @@ la date valeur.
 4 Les ordres reçus et les transactions effectuées – même celles qui n’ont pas à être
 
 déclarées selon la section 2 – doivent être enregistrés en principe sous une forme
-standardisée, de manière à ce que des informations complètes puissent immédiatement être transmises à la Commission des banques lorsque celle-ci en fait la
-demande.
-5 La Commission des banques édicte dans une circulaire les dispositions de détail
-
-concernant en particulier le champ d’application de l’obligation de tenir un journal
-ainsi que la présentation et le contenu du journal.
+standardisée, de manière à ce que des informations complètes puissent immédiatement être transmises à la CFB lorsque celle-ci en fait la demande.
+5 La CFB édicte dans une circulaire les dispositions de détail concernant en particulier le champ d’application de l’obligation de tenir un journal ainsi que la présentation et le contenu du journal.
 
 Section 2
 
@@ -258,11 +254,11 @@ Destinataire des déclarations
 tions de tous les négociants.
 2 Le destinataire des déclarations peut exiger un dédommagement proportionné à
 
-l’ampleur des tâches déléguées par la Commission des banques en matière de réception et de traitement des déclarations; le montant de ce dédommagement doit être
-approuvé par la Commission des banques.
-3 Si plusieurs bourses en Suisse bénéficient d’une autorisation de la Commission des
+l’ampleur des tâches déléguées par la CFB en matière de réception et de traitement
+des déclarations; le montant de ce dédommagement doit être approuvé par la CFB.
+3 Si plusieurs bourses en Suisse bénéficient d’une autorisation de la CFB, les décla-
 
-banques, les déclarations sont transmises:
+rations sont transmises:
 a.
 
 lorsqu’il s’agit de transactions en bourse effectuées par des membres d’une
@@ -271,8 +267,7 @@ bourse: conformément aux règlements boursiers;
 b.
 
 lorsqu’il s’agit d’autres transactions: à la bourse à laquelle la valeur mobilière est admise au négoce. Lorsque la valeur mobilière est admise au négoce
-de plusieurs bourses, le négociant indique à la Commission des banques la
-bourse auprès de laquelle il s’acquitte de son obligation de déclarer.
+de plusieurs bourses, le négociant indique à la CFB la bourse auprès de laquelle il s’acquitte de son obligation de déclarer.
 
 Chapitre 2
 
@@ -286,7 +281,7 @@ sont en principe applicables aux éléments à vérifier et au contenu du rappor
 2 Le rapport de révision doit mentionner le résultat des vérifications prescrites à
 
 l’art. 19, al. 1, de la loi.
-3 La Commission des banques peut:
+3 La CFB peut:
 
 2
 
@@ -351,18 +346,50 @@ d.
 tout autre procédé qui confère le droit de vote sur les titres de participation, à
 l’exception des procurations conférées exclusivement à des fins de représentation à une assemblée générale.
 
+4 Ne sont pas soumises à l’obligation de déclarer les participations qui, au cours
+
+d’une journée (intraday), atteignent, dépassent ou descendent temporairement endessous des seuils.3
 Art. 10
 
-Naissance de l’obligation de déclarer
+Naissance et calcul4
 (art. 20, al. 1 et 5, LBVM)
 
 1 L’obligation de déclarer naît au moment de la constitution du droit d’acquérir ou
 
 d’aliéner des titres de participation (notamment par la conclusion d’un contrat). Le
 fait de manifester une intention d’acquérir ou d’aliéner ne donne pas lieu à une obligation de déclarer lorsqu’elle ne comporte pas d’obligations juridiques.
+3
+4
+
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+
+5
+
+954.193
+
+Crédits
+
 2 Les seuils se calculent sur la base de l’ensemble des droits de vote inscrits au regis-
 
 tre du commerce.
+3 Quiconque atteint, dépasse ou descend en-dessous d’un seuil dans l’une ou les
+
+deux positions ci-après doit déterminer la taille de chaque position séparément et
+indépendamment l’une de l’autre puis les annoncer simultanément:
+a.
+
+l’acquisition ou l’aliénation de titres de participation, de droits d’échange et
+d’acquisition, d’instruments financiers au sens de l’art. 13, al. 1ter, ainsi que
+l’émission de droits d’aliénation (positions d’acquisition);
+
+b
+
+l’acquisition ou l’aliénation de droit d’aliénation ainsi que l’émission de
+droits d’échange et d’acquisition (positions d’aliénation).5
+
 Art. 11
 
 Usufruit
@@ -370,12 +397,7 @@ Usufruit
 
 La constitution ou la fin d’un usufruit est assimilée à l’acquisition ou à l’aliénation
 de titres de participation pour l’obligation de déclarer.
-5
-
-954.193
 Art. 12
-
-Crédits
 
 Prêts de titres et opérations analogues
 (art. 20, al. 1 et 5, LBVM)
@@ -390,33 +412,52 @@ accompagnée d’une obligation de rachat (opérations de mise et de prise en pe
 ne sont soumises à l’obligation de déclarer que si l’acquéreur des titres de participation peut exercer le droit de vote.
 Art. 13
 
-Droits d’échange, d’acquisition et d’aliénation
-(art. 20, al. 2 et 5, LBVM)
+Instruments financiers 6
+(art. 20, al. 2, 2bis et 5, LBVM)
 
 1 Sont soumises à l’obligation de déclarer:
 
 a.
 
-l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier d’options «call»);
+l’acquisition ou l’aliénation de droits d’échange ou d’acquisition (en particulier d’options «call») ainsi que de droits d’aliénation (en particulier
+d’options «put»);
 
 b.
 
-l’émission de droits d’aliénation (en particulier d’options «put»).3
+l’émission de droits d’échange ou d’acquisition (en particulier d’options
+«call») ainsi que de droits d’aliénation (en particulier d’options «put»).7
 
-2 Les droits déjà déclarés en application de l’al. 1 doivent en outre être déclarés de
+1bis L’obligation de déclarer existe indépendamment du fait que les instruments
+financiers prévoient ou permettent une exécution en nature ou non.8
 
-nouveau si, du fait qu’ils sont exercés ou non, la participation atteint, dépasse ou
-descend en-dessous d’un seuil.
-3 ...4
-4 Ne sont pas soumises à l’obligation de déclarer:
+5
+6
+7
+8
 
-a.
+6
 
-l’émission de droits d’échange ou d’acquisition;
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
 
-b.
+Ordonnance de la CFB sur les bourses
 
-l’acquisition et l’aliénation de droits d’aliénation.
+954.193
+
+1ter Sont notamment soumises à l’obligation de déclarer les opérations portant sur
+
+des instruments financiers au sens de l’art. 20, al. 2bis, de la loi.9
+2 Les droits déjà déclarés en application des al. 1 ou 1ter doivent en outre être décla-
+
+rés à nouveau si, en raison de leur exercice ou de la renonciation à celui-ci, la participation atteint, dépasse ou descend en-dessous d’un seuil.10
+3 ...11
+4 ...12
 
 Art. 14
 
@@ -425,13 +466,6 @@ Autres obligations de déclarer
 
 Une obligation de déclarer existe en particulier lorsqu’une participation atteint,
 dépasse ou descend en-dessous d’un seuil:
-
-3
-4
-5
-
-6
-
 a.
 
 parce qu’une société augmente, réduit ou restructure son capital;
@@ -441,26 +475,14 @@ b.
 parce qu’une société procède à l’acquisition ou à l’aliénation de ses propres
 titres de participation;
 
-c.
-
-parce que des titres de participation font l’objet d’une acquisition ou d’une
-aliénation pour des portefeuilles collectifs internes des banques au sens de
-l’art. 4 de la loi fédérale du 18 mars 1994 sur les fonds de placement5; ces
-titres de participation doivent être ajoutés aux titres détenus par la banque
-pour son propre compte.
-Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2953).
-Abrogé par le ch. I de l'O de la CFB du 23 mai 2007, avec effet au 1er juillet 2007
-(RO 2007 2953).
-[RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4. RO 2006 5379
-annexe ch. I]. Voir actuellement la loi du 23 juin 2006 sur les placements collectifs
-(RS 951.31).
-
-Ordonnance de la CFB sur les bourses
-
+c.13 parce que des titres de participation sont achetés ou vendus pour des portefeuilles collectifs internes des banques au sens de l’art. 4 de la loi du 23 juin
+2006 sur les placements collectifs (LPCC)14; ces titres de participation doivent être ajoutés aux titres détenus par la banque ou par le négociant en
+valeurs mobilières pour son propre compte;
+d.15 par les seuls droits de vote relatifs aux actions (que l’actionnaire soit habilité
+à en faire usage ou non), indépendamment du fait que l’ensemble des droits
+de vote relatifs aux instruments financiers au sens de l’art. 13 atteigne,
+dépasse ou descende en dessous d’un seuil.
 Art. 15
-
-954.193
 
 Action de concert avec des tiers et groupes organisés
 (art. 20, al. 1, 3 et 5, LBVM)
@@ -469,6 +491,35 @@ Action de concert avec des tiers et groupes organisés
 
 tres mesures prises de manière organisée pour acquérir ou aliéner des titres de participation ou exercer des droits de vote est réputé agir de concert avec des tiers ou
 constituer un groupe organisé.
+
+9
+10
+11
+12
+13
+14
+15
+
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+Abrogé par le ch. I de l’O de la CFB du 23 mai 2007, avec effet au 1er juillet 2007
+(RO 2007 2953).
+Abrogé par le ch. I de l'O de la CFB du 1er nov. 2007, avec effet au 1er déc. 2007
+(RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+RS 951.31
+Introduite par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+
+7
+
+954.193
+
+Crédits
+
 2 Représentent notamment un tel accord:
 
 a.
@@ -496,15 +547,87 @@ bale ne sont pas soumises à l’obligation de déclarer.
 tion ou de groupe doivent être déclarées.
 Art. 16
 
-Fonds de placement
+Placements collectifs de capitaux16
 (art. 20, al. 1, 3 et 5, LBVM)
 
-1 Les directions de fonds de placement suisses et étrangers procèdent à une déclara-
+1 Les titulaires d’une autorisation (art. 13, al. 2, let. a à d, LPCC et art. 15 en relation
 
-tion globale pour tous les fonds qu’elles gèrent, en indiquant de plus, par fonds de
-placement, les participations qui atteignent, dépassent ou descendent en-dessous des
-seuils.
+avec l’art. 120, al. 1, LPCC) doivent procéder aux déclarations pour les participations des placements collectifs de capitaux autorisés en vertu de la LPCC17.18
+1bis Les règles suivantes s’appliquent à l’obligation de déclarer:
+
+16
+17
+18
+19
+
+8
+
+a.
+
+en présence de plusieurs placements collectifs de capitaux du même titulaire
+d’une autorisation, l’obligation de déclarer se fait de manière globale et
+individuelle pour chaque placement collectif de capitaux dont la participation franchit, dépasse ou descend en-dessous des seuils;
+
+b.
+
+les directions dans un groupe de sociétés n’ont pas l’obligation de consolider
+leur participations avec celles du groupe;
+
+c.
+
+la direction de fonds procède à la déclaration pour les SICAV à gestion
+externe;
+
+d.
+
+chaque compartiment d’un placement collectif ouvert divisé en compartiments constitue en soi un placement collectif de capitaux au sens de l’al. 1.19
+
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+RS 951.31
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+
+Ordonnance de la CFB sur les bourses
+
+954.193
+
+1ter Les placements collectifs de capitaux non autorisés à la distribution peuvent
+
+remplir leurs obligations de déclarer selon les al. 1 et 1bis dans la mesure où ils
+apportent au préalable la preuve qu’ils remplissent les conditions de l’art. 120
+LPCC.20
 2 Des indications sur l’identité des investisseurs ne sont pas requises.
+
+Art. 16a21
+
+Banques et négociants en valeurs mobilières
+(art 20, al. 5, LBVM)
+
+1 Sous réserve de l’al. 2, les banques et les négociants en valeurs mobilières ne
+
+prennent pas en considération, pour le calcul des droits de vote, les titres de participation qui:
+a.
+
+sont détenus dans leur position de négoce pour autant que la part des droits
+de vote n’atteigne pas 5 %;
+
+b.
+
+sont détenus dans le cadre de prêts de titres, de cessions à titre de garantie ou
+d’opérations analogues pour autant que la part des droits de vote n’atteigne
+pas 5 %;
+
+c.
+
+sont détenus aux seules fins de la compensation ou du règlement de transactions et pour une durée maximale de trois jours de bourse.
+
+2 Le calcul au sens de l’al. 1 est autorisé s’il n’existe aucune intention d’exercer les
+
+droits de vote pour ces participations (ou d’influencer d’une autre manière la gestion
+des affaires de l’émetteur) et si l’ensemble des droits de vote n’excèdent pas 10 %.
 
 Section 2
 Art. 17
@@ -515,18 +638,32 @@ Contenu de la déclaration
 
 1 La déclaration contient les indications suivantes:
 
-a.
+a.22 le pourcentage des droits de vote, le type et le nombre de tous les titres de
+participation ou instruments financiers au sens de l’art. 13 détenus par les
+personnes concernées et les droits de vote qu’ils confèrent. Lorsque la participation descend en-dessous du seuil de 3 %, il suffit de déclarer que le seuil
+est franchi, sans indiquer le pourcentage de droits de vote;
 
-le pourcentage des droits de vote, le type et le nombre des titres de participation ou des droits d’échange, d’acquisition et d’aliénation détenus par les
-personnes concernées et les droits de vote qu’ils confèrent. Lorsque la participation descend en-dessous du seuil de 5 pour cent, il suffit de déclarer que
-le seuil est franchi, sans indiquer le pourcentage de droits de vote;
+20
+21
+22
 
-7
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+
+9
 
 954.193
 
 Crédits
 
+abis.23 les faits qui déclenchent l’obligation de déclarer, comme par exemple l’acquisition, l’aliénation, le prêt de titres et opérations analogues au sens de
+l’art. 12, la modification du capital de la société, l’exercice ou le nonexercice d’instruments financiers au sens de l’art. 13, la constitution d’un
+groupe organisé ou la modification du cercle des personnes au sein d’un
+groupe;
 b.
 
 le moment (date) de l’acquisition, de l’aliénation ou de la concertation par
@@ -552,6 +689,12 @@ f.
 les indications supplémentaires prévues pour les actions de concert avec des
 tiers ou les groupes organisés selon l’art. 15.
 
+1bis S’agissant des instruments financiers au sens de l’art. 13 cotés auprès d’une
+bourse suisse, la déclaration contient également le code boursier (ISIN). Pour les
+instruments non cotés auprès d'une bourse suisses, elle portera les indications sur les
+conditions essentielles, en particulier l’identité de l’émetteur, le sous-jacent, les
+conditions d’exercice, le prix d’exercice, la durée de l’exercice et le genre
+d’exercice.24
 2 Pour l’acquisition ou l’aliénation indirectes (art. 9), la déclaration contient des
 indications complètes concernant tant l’acquéreur ou l’aliénateur direct qu’indirect.
 Elle doit permettre de constater les rapports entre l’ayant droit économique et l’acquéreur ou l’aliénateur direct.
@@ -569,17 +712,39 @@ naissance de l’obligation de déclarer à la société et aux bourses.
 2 La société doit publier la déclaration dans les deux jours de bourse suivant sa
 
 réception.
+
+23
+24
+
+10
+
+Introduite par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+
+Ordonnance de la CFB sur les bourses
+
 Art. 19
+
+954.193
 
 Publication
 (art. 20, al. 5, art. 21 LBVM)
 
-1 La société publie la déclaration sans les indications de l’art. 17, al. 1, let. b, c et e,
+1 La société publie la déclaration de l’art. 17, al. 1 et 1bis, sur une plate-forme élec-
 
-dans la Feuille officielle suisse du commerce (FOSC) et dans au moins un des médias électroniques importants qui diffusent des informations boursières.
-2 La transmission de la déclaration aux médias électroniques est déterminante pour
+tronique publique exploitée par l’Instance pour la publicité des participations compétente.25
+1bis Si une Instance pour la publicité des participations n’exploite pas de plate-forme
 
-le respect du délai.
+électronique publique, la société publie la déclaration de l’art. 17, al. 1 et 1bis, dans
+la Feuille officielle suisse du commerce (FOSC) et dans au moins un des médias
+électroniques importants qui diffusent des informations boursières.26
+2 Si la publication est effectuée conformément à l’al. 1bis, le moment de la commu-
+
+nication de la déclaration aux médias électroniques est déterminant pour le respect
+du délai de l’art. 18, al. 2. La publication doit être transmise simultanément à
+l’Instance pour la publicité des participations compétente.27
 Art. 20
 
 Exemptions et allégements
@@ -589,9 +754,6 @@ Exemptions et allégements
 
 publier peuvent être accordés pour de justes motifs, en particulier lorsqu’il s’agit
 d’opérations:
-
-8
-
 a.
 
 à court terme;
@@ -603,10 +765,6 @@ qui ne sont liées à aucune intention d’exercer le droit de vote, ou
 c.
 
 qui sont assorties de conditions.
-
-Ordonnance de la CFB sur les bourses
-
-954.193
 
 2 Aucune exemption de l’obligation de déclarer n’est accordée pour des opérations
 
@@ -622,7 +780,24 @@ Décision préalable
 Les demandes de décision préalable relatives à l’obligation de déclarer doivent être
 adressées en temps utile à la bourse, avant l’opération prévue. Elles doivent être
 motivées et contenir toutes les indications prévues à l’art. 17.
+
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
+Nouvelle teneur selon le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis
+le 1er déc. 2007 (RO 2007 5759).
+
+11
+
+954.193
 Art. 22
+
+Crédits
 
 Instance pour la publicité des participations et procédure
 (art. 20, al. 5 et 6, art. 21 LBVM)
@@ -632,17 +807,18 @@ Instance pour la publicité des participations et procédure
 participations) pour traiter les demandes d’exemptions ou d’allégements (art. 20) et
 de décisions préalables (art. 21). Une bourse peut transférer cette tâche à une autre
 bourse, si l’institution d’une telle instance est disproportionnée; l’accord réglant leur
-collaboration doit être soumis pour approbation à la Commission des banques.
-2 La Commission des banques et la Commission des offres publiques d’acquisition
+collaboration doit être soumis pour approbation à la CFB.
+2 La CFB et la Commission des offres publiques d’acquisition mettent à la disposi-
 
-mettent à la disposition de l’instance pour la publicité des participations les informations et documents nécessaires à l’accomplissement de sa tâche.
+tion de l’instance pour la publicité des participations les informations et documents
+nécessaires à l’accomplissement de sa tâche.
 3 L’instance
 
 pour la publicité des participations émet une recommandation à
 l’adresse du requérant; celle-ci doit être motivée et communiquée également à la
-Commission des banques.
+CFB.
 
-4 La Commission des banques rend une décision si:
+4 La CFB rend une décision si:
 
 a.
 
@@ -656,29 +832,22 @@ c.
 
 la bourse lui demande de rendre une décision.
 
-5 Si la Commission des banques veut statuer elle-même, elle le déclare dans un délai
+5 Si la CFB veut statuer elle-même, elle le déclare dans un délai de cinq jours bour-
 
-de cinq jours boursiers.
+siers.
 6 S’il rejette une recommandation, le requérant doit le motiver par écrit dans un délai
 
 de cinq jours de bourse auprès de l’instance pour la publicité des participations.
-Celle-ci peut prolonger ce délai. Le dossier doit être transmis à la Commission des
-banques.
+Celle-ci peut prolonger ce délai. Le dossier doit être transmis à la CFB.
 7 Les bourses peuvent exiger pour l’examen des demandes un dédommagement pro-
 
-portionné à l’ampleur des tâches déléguées par la Commission des banques; celle-ci
-doit approuver le montant de ce dédommagement.
+portionné à l’ampleur des tâches déléguées par la CFB; celle-ci doit approuver le
+montant de ce dédommagement.
 8 Si une société omet une publication, sans avoir déposé une demande d’exemption,
 
 la bourse peut immédiatement procéder à la publication des informations prescrites
 par la loi.
-
-9
-
-954.193
 Art. 23
-
-Crédits
 
 Surveillance
 (art. 4, art. 20, al. 4 et 5, art. 21 LBVM)
@@ -687,18 +856,22 @@ Surveillance
 
 surveillance de l’obligation de déclarer et de publier ainsi que l’organisation de
 l’instance pour la publicité des participations.
-2 La Commission des banques peut ordonner aux bourses ou aux sociétés de révision
+2 La CFB peut ordonner aux bourses ou aux sociétés de révision prévues par la loi de
 
-prévues par la loi de procéder à des enquêtes.
+procéder à des enquêtes.
+
+12
+
+Ordonnance de la CFB sur les bourses
 
 Chapitre 4
 Section 1
-
-Obligation de présenter une offre
-Obligation de présenter une offre
-
 Art. 24
 
+954.193
+
+Obligation de présenter une offre
+Obligation de présenter une offre
 Dispositions applicables
 (art. 32, al. 6, LBVM)
 
@@ -739,13 +912,7 @@ du commerce.
 
 prend tous les titres de participation dont il est propriétaire ou qui lui procurent un
 droit de vote, qu’il soit habilité à en faire usage ou non, à l’exception des procurations conférées exclusivement à des fins de représentation à une assemblée générale.
-10
-
-Ordonnance de la CFB sur les bourses
-
 Art. 29
-
-954.193
 
 Objet de l’offre obligatoire
 (art. 32, al. 1 et 6, LBVM)
@@ -753,11 +920,18 @@ Objet de l’offre obligatoire
 1 L’offre obligatoire doit s’étendre à toutes les catégories de titres de participation
 
 cotés de la société visée.
-2 Elle doit également s’étendre aux titres de participation qui proviennent de droits
 
+13
+
+954.193
+
+Crédits
+
+2 Elle doit également s’étendre aux titres de participation qui proviennent de droits
 d’échange ou d’acquisition, lorsque ces droits sont exercés avant l’échéance finale
 de l’offre; elle peut également porter sur les droits d’échange ou d’acquisition qui ne
 peuvent pas encore être exercés pendant l’offre.
+
 Art. 30
 
 Passage à l’acquéreur de l’obligation de présenter une offre
@@ -803,12 +977,7 @@ c.
 l’offrant exige que la substance économique, désignée concrètement, de la
 société visée ne soit pas modifiée.
 
-11
-
-954.193
 Art. 33
-
-Crédits
 
 Dérogations générales
 (art. 32, al. 2, 3 et 6, LBVM)
@@ -817,21 +986,26 @@ Dérogations générales
 
 a.
 
+14
+
 lors d’une opération d’assainissement, le dépassement du seuil résulte directement de la réduction de capital suivie de sa réaugmentation immédiate
 pour absorber une perte;
 
+Ordonnance de la CFB sur les bourses
+
 b.
+
+954.193
 
 des banques ou des négociants, seuls ou sous forme de syndicat, prennent
 ferme des titres de participation lors d’une émission et s’engagent à revendre
 le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, et que cette revente a effectivement lieu dans le délai.
-Sur demande, la Commission des banques peut prolonger le délai si les circonstances le justifient.
+Sur demande, la CFB peut prolonger le délai si les circonstances le justifient.
 
-2 Celui qui fait valoir une exception au sens de l’al. 1 doit l’annoncer à la Commis-
+2 Celui qui fait valoir une exception au sens de l’al. 1 doit l’annoncer à la CFB et à la
 
-sion des banques et à la Commission des offres publiques d’acquisition. Celles-ci
-peuvent s’y opposer dans les cinq jours boursiers lorsque les conditions de l’al. 1 ne
-sont pas satisfaites.
+Commission des offres publiques d’acquisition. Celles-ci peuvent s’y opposer dans
+les cinq jours boursiers lorsque les conditions de l’al. 1 ne sont pas satisfaites.
 3 Les dérogations prévues à l’art. 32, al. 3, de la loi ne doivent pas être annoncées.
 
 Art. 34
@@ -867,20 +1041,9 @@ société visée ne soient pas lésés.
 peut se voir imposer certaines obligations pour l’avenir. Ces conditions passent à
 l’ayant cause qui acquiert une participation de plus de 331/3 % et qui est dispensé de
 présenter une offre en vertu de l’art. 32, al. 3, de la loi.
-4 ...6
-
-6
-
-12
-
-Abrogé par le ch. I de l’O de la CFB du 29 juin 2005, avec effet au 1er janv. 2006
-(RO 2005 5671).
-
-Ordonnance de la CFB sur les bourses
+4 ...28
 
 Art. 35
-
-954.193
 
 Procédure
 (art. 32, al. 2 et 6, LBVM)
@@ -889,21 +1052,33 @@ Procédure
 
 tions et dérogations particulières doivent être adressées à la Commission des offres
 publiques d’acquisition.
+
+28
+
+Abrogé par le ch. I de l’O de la CFB du 29 juin 2005, avec effet au 1er janv. 2006
+(RO 2005 5671).
+
+15
+
+954.193
+
+Crédits
+
 2 La Commission des offres publiques d’acquisition invite la société visée à prendre
 
 position et édicte une recommandation. Celle-ci doit être motivée et communiquée
-au requérant, aux autres parties et à la Commission des banques.7
+au requérant, aux autres parties et à la CFB.29
 2bis Si la Commission des offres publiques d’acquisition constate l’absence d’une
 
 obligation de présenter une offre ou est d’avis qu’il convient d’octroyer une dérogation particulière, la société visée devra publier sa prise de position qui reprendra la
-teneur de l’art. 35, al. 2quater. L’art. 29, al. 1, de la loi est applicable par analogie.8
+teneur de l’art. 35, al. 2quater. L’art. 29, al. 1, de la loi est applicable par analogie.30
 2ter La constatation de l’absence d’une obligation de présenter une offre ou l’octroi
 
-d’une dérogation particulière est publié dans la FOSC.9
+d’une dérogation particulière est publié dans la FOSC.31
 2quater Les détenteurs d’une participation dans la société visée peuvent demander
-dans les dix jours de bourse à la Commission des banques de rendre une décision. Le
-délai court dès le premier jour de bourse qui suit la publication dans la FOSC.10
-3 La Commission des banques rend une décision si:
+dans les dix jours de bourse à la CFB de rendre une décision. Le délai court dès le
+premier jour de bourse qui suit la publication dans la FOSC.32
+3 La CFB rend une décision si:
 
 a.
 
@@ -918,7 +1093,7 @@ c.
 la Commission des offres publiques d’acquisition lui demande de rendre une
 décision.
 
-4 Si la Commission des banques veut statuer elle-même, elle le déclare:
+4 Si la CFB veut statuer elle-même, elle le déclare:
 
 a.
 
@@ -927,37 +1102,15 @@ l’existence d’une obligation de présenter une offre;
 
 b.
 
-dans les cinq jours de bourse dans les autres cas.11
+dans les cinq jours de bourse dans les autres cas.33
 
 5 S’il rejette une recommandation, le requérant doit le motiver par écrit, dans un
 
-délai de cinq jours de bourse, auprès de la Commission des offres publiques d’acquisition. Celle-ci peut prolonger le délai. Le dossier doit être transmis à la Commission des banques.
+délai de cinq jours de bourse, auprès de la Commission des offres publiques d’acquisition. Celle-ci peut prolonger le délai. Le dossier doit être transmis à la CFB.
 6 La Commission des offres publiques d’acquisition peut exiger pour l’examen des
 
 requêtes un dédommagement proportionné à l’ampleur des tâches à exécuter.
-7
-8
-9
-10
-11
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5671).
-Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5671).
-Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5671).
-Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5671).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5671).
-
-13
-
-954.193
 Art. 36
-
-Crédits
 
 Délai
 (art. 32, al. 1 et 6, LBVM)
@@ -965,16 +1118,38 @@ Délai
 1 L’offre obligatoire doit être présentée dans les deux mois qui suivent le dépasse-
 
 ment du seuil.
+
+29
+30
+31
+32
+33
+
+16
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5671).
+Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5671).
+Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5671).
+Introduit par le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5671).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 29 juin 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5671).
+
+Ordonnance de la CFB sur les bourses
+
+954.193
+
 2 La Commission des offres publiques d’acquisition peut accorder une prolongation
 
 de ce délai pour de justes motifs.
 
 Section 2
-
-Calcul du prix de l’offre
-
 Art. 37
 
+Calcul du prix de l’offre
 Cours de bourse
 (art. 32, al. 4, 5 et 6, LBVM)
 
@@ -984,17 +1159,17 @@ catégorie de titres de participation.
 2 Le cours de bourse au sens de l’art. 32, al. 4 LBVM correspond au cours moyen,
 
 calculé en fonction de la pondération des volumes, des transactions en bourse des
-60 jours de bourse précédant la publication de l’offre ou l’annonce préalable.12
+60 jours de bourse précédant la publication de l’offre ou l’annonce préalable.34
 3 Les événements particuliers survenus durant cette période, comme des paiements
 
 de dividende ou des transactions portant sur le capital, qui influencent considérablement le cours, ne sont pas pris en compte dans le calcul de ce dernier. Dans son
 rapport, l’organe de contrôle (art. 25 LBVM) atteste que les corrections ont été
-correctement effectuées et expose les bases de calculs.13
+correctement effectuées et expose les bases de calculs.35
 4 Si les titres de participation cotés ne sont pas liquides avant la publication de
 
 l’offre ou l’annonce préalable, l’organe de contrôle (art. 25 LBVM) procède à leur
 évaluation. L’organe de contrôle indique la méthode de calcul ainsi que les bases de
-calcul dans son rapport.14
+calcul dans son rapport.36
 Art. 38
 
 Prix de l’acquisition préalable
@@ -1004,32 +1179,33 @@ Prix de l’acquisition préalable
 
 prix de l’acquisition préalable correspond au prix le plus élevé payé par
 l’acquéreur pour des titres de participation de la société visée pendant les douze
-mois précédant la publication de l’offre ou l’annonce préalable.15
+mois précédant la publication de l’offre ou l’annonce préalable.37
 
 2 Il doit être calculé séparément pour chaque catégorie de titres de participation. Le
 
 rapport raisonnable entre les prix de plusieurs catégories de titres de participation au
 sens de l’art. 32, al. 5, de la loi se détermine en fonction du prix le plus élevé payé
 pour un titre de participation par rapport à sa valeur nominale.
-12
-13
-14
-15
 
-14
+34
+35
+36
+37
 
-Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la CFB du 23 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2953).
-Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la CFB du 23 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2953).
-Introduit par le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+Introduit par le ch. I de l’O de la CFB du 23 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2953).
-Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la CFB du 23 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2953).
 
-Ordonnance de la CFB sur les bourses
+17
 
 954.193
+
+Crédits
 
 3 Lorsque le prix de l’acquisition préalable inclut non seulement la valeur des titres
 
@@ -1039,7 +1215,7 @@ nature, le prix minimum peut être augmenté ou diminué du montant correspondan
 la valeur de ces autres prestations.
 4 Dans son rapport, l’organe de contrôle (art. 25 LBVM) atteste que l’augmentation
 
-ou la diminution selon l’al. 3 a été correctement effectuée et expose son calcul.16
+ou la diminution selon l’al. 3 a été correctement effectuée et expose son calcul.38
 Art. 39
 
 Règlement du prix de l’offre
@@ -1087,16 +1263,16 @@ Evaluation des titres de participation
 
 participation offerts en échange; l’évaluation doit être vérifiée par un organe de
 contrôle.
-16
+38
 
-Nouvelle teneur selon le ch. I de l'O de la CFB du 23 mai 2007, en vigueur depuis le
+18
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 23 mai 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2953).
 
-15
+Ordonnance de la CFB sur les bourses
 
 954.193
-
-Crédits
 
 2 Lorsque des titres de participation non cotés, ou des titres de participation cotés
 
@@ -1107,9 +1283,8 @@ Art. 43
 Dérogations
 (art. 32, al. 4, 5 et 6, LBVM)
 
-En accord avec la Commission des banques, la Commission des offres publiques
-d’acquisition peut, pour de justes motifs, accorder à l’offrant des dérogations aux
-dispositions de cette section (art. 37 à 42) dans des cas particuliers.
+En accord avec la CFB, la Commission des offres publiques d’acquisition peut, pour
+de justes motifs, accorder à l’offrant des dérogations aux dispositions de cette section (art. 37 à 42) dans des cas particuliers.
 
 Chapitre 5
 
@@ -1119,7 +1294,7 @@ Art. 44
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la CFB du 21 octobre 1996 sur les bourses17 est abrogée.
+L’ordonnance de la CFB du 21 octobre 1996 sur les bourses39 est abrogée.
 Art. 45
 
 Publicité des participations
@@ -1146,34 +1321,37 @@ peut plus être invoquée.
 de concert avec des tiers ou des membres d’un groupe organisé ne sont pas soumises
 à l’obligation de déclarer, sauf si elles entraînent un changement important du type
 de concertation ou de groupe.
-
-17
-
-16
-
-[RO 1997 108]
-
-Ordonnance de la CFB sur les bourses
-
 Art. 46
-
-954.193
 
 Contenu de la déclaration selon l’art. 51 de la loi
 (art. 51 LBVM)
 
 La déclaration selon l’art. 51 de la loi doit contenir toutes les indications de l’art. 17,
 sauf la date d’acquisition si celle-ci est antérieure à l’entrée en vigueur de la loi.
+39
+
+[RO 1997 108]
+
+19
+
+954.193
+Art. 46a40
+
+Crédits
+
+Disposition transitoire de la modification du 1er novembre 2007
+(art. 20, al. 5, LBVM)
+
+Les obligations de déclarer modifiées doivent être effectuées d’ici au 29 février 2008.
 Art. 47
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-17
+40
 
-954.193
+20
 
-18
-
-Crédits
+Introduit par le ch. I de l'O de la CFB du 1er nov. 2007, en vigueur depuis le
+1er déc. 2007 (RO 2007 5759).
