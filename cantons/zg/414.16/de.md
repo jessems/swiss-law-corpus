@@ -3,153 +3,216 @@ jurisdiction: "ZG"
 number: "414.16"
 title: "Disziplinarordnung für die Kantonsschule Zug"
 lang: "de"
-version: "1998-01-16"
-source: "https://www.lexfind.ch/tolv/113895/de"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/113910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20989"
 format: "pdf"
 ---
 
+Kanton Zug
+
 414.16
 
-Disziplinarordnung
-für die Kantonsschule Zug
-vom 22. Juni 19921)
-Die Schulkommission der Kantonsschule Zug,
-gestützt auf § 6 Abs. 1 des Gesetzes über die kantonalen Schulen vom
-27. September 19902),
+Disziplinarordnung für die Kantonsschule Zug
+Vom 30. November 2007 (Stand 1. Dezember 2007)
+
+Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
+27. September 19901),
 beschliesst:
-§1
+§ 1
 Zweck
+1
 Zur Sicherstellung eines geordneten und zielgerichteten Schulbetriebes an
 der Kantonsschule wird eine Disziplinarordnung erlassen.
-§2
+§ 2
 Verstösse
+1
 Als Verstösse, die nach den Richtlinien dieser Disziplinarordnung zu behandeln sind, gelten insbesondere:
-1. Störung des Unterrichts;
-2. Verstösse gegen die Bestimmungen über Schulbesuch und Absenzenwesen sowie Missachtung der Anstandspflichten gegenüber Lehrern und
-Mitschülern (§ 9 des Gesetzes über die kantonalen Schulen);
-3. Verstösse gegen die Hausordnung;
-4. Missachtung von Anordnungen der Schulleitung und Lehrerschaft;
-5. vorsätzliche Sachbeschädigung;
-6. Beschimpfung und Verunglimpfung von Organen der Schule;
-7. Eindringen in geschützte Datenbereiche;3)
-GS 24, 83
-BGS 414.11
-3)
-Fassung gemäss Änderung vom 28. Nov. 1997 (GS 26, 1); in Kraft am 16. Jan. 1998.
+1.
+Missachtung von Anordnungen der Schulleitung und Lehrerschaft;
+2.
+Störung des Unterrichts;
+3.
+Beschimpfung und Verunglimpfung von Personen und Organen der
+Schule;
+4.
+Verstösse gegen die Bestimmungen über Schulbesuch und Absenzenwesen sowie Missachtung der Anstandspflichten gegenüber Lehrpersonen und Mitschülerinnen und -schülern;
+5.
+Verstösse gegen die Hausordnung;
+6.
+Vorsätzliche Sachbeschädigung; Diebstahl;
+7.
+Verstösse gegen Vereinbarungen und Bestimmungen, welche schulische Anlässe betreffen, die ausserhalb des Stundenplanes stattfinden
+(Lager, Schul- und Maturareisen, Projektwochen, etc.);
+8.
+Verstösse gegen die Bestimmungen über das Verfassen einer schriftlichen Arbeit (Plagiat);
+9.
+Eindringen in geschützte Datenbereiche;
 1)
-2)
+
+BGS 414.11
+
+GS 29, 657
 
 1
-2. A. – 1. 1. 2007 – 0
 
 414.16
-8. Die Verwendung der Infrastruktur der Kantonsschule zur Aufbewahrung
-und Verbreitung von Material und Daten, die den Erziehungsidealen der
-Schule zuwiderlaufen. Dies gilt insbesondere für Drogen und Alkohol sowie für Druckerzeugnisse, Filme und Daten mit rassistischem oder unsittlichem Inhalt.1)
-§3
+10.
+
+Verwendung der Infrastruktur der Kantonsschule Zug zur Aufbewahrung und Verbreitung von Material und Daten, die den Leitideen der
+Schule zuwiderlaufen. Dies gilt insbesondere für Drogen und Alkohol
+sowie für Druckerzeugnisse, Filme und Daten mit Gewalt verherrlichendem, rassistischem oder pornographischem Inhalt.
+
+§ 3
 Leichte Fälle
 1
-Bei leichten Verfehlungen stehen dem Lehrer in eigener Verantwortung
-folgende Massnahmen zu:
-a) mündlicher Verweis;
-b) Wegweisung aus der Unterrichtsstunde; Strafarbeit; Strafstunde, mit Meldung an den Klassenlehrer.
+Bei leichten Fällen stehen der Lehrperson in eigener Verantwortung folgende Massnahmen zu:
+a) Antrag an die zuständige Rektorin bzw. den zuständigen Rektor für
+das Erteilen eines mündlichen Verweises;
+b) Wegweisung aus der Unterrichtsstunde; Strafarbeit; eine oder mehrere
+Strafstunden, mit Meldung an die Klassenlehrperson.
 2
-Die Massnahme soll der Art und Schwere der Verfehlung angemessen
-sein. Die Strafarbeit und die Beschäftigung in der Strafstunde sollen erzieherisch sinnvoll sein.
+Die Wahl der Massnahme soll der Art und Schwere des Verstosses angemessen sein. Die Strafarbeit und die Beschäftigung in Strafstunden sollen
+erzieherisch sinnvoll sein.
 3
-Wenn der Schüler sich entschuldigt und die Massnahme akzeptiert, gilt
-der Fall als erledigt.
+Stellt die Klassenlehrperson eine Häufung leichter Fälle fest, so lädt sie die
+Schülerin bzw. den Schüler, bei Minderjährigen auch die Erziehungsberechtigten, zu einem Gespräch ein und trifft eine schriftliche Vereinbarung mit
+Bewährungsfrist.
 4
-Fühlt sich ein Schüler ungerecht behandelt, kann er eine Aussprache mit
-dem betreffenden Lehrer verlangen. Er kann den Fall auch mit dem Klassenlehrer, dem Rektor oder dem Schülerberater besprechen.
-§4
+Wenn die Schülerin bzw. der Schüler sich entschuldigt und die Massnahme
+nach Abs. 1 akzeptiert und die Bewährungsfrist nach Abs. 3 einhält, gilt der
+Fall als erledigt.
+5
+Verläuft ein Gespräch mit einer Lehrperson erfolglos oder fühlt sich eine
+Schülerin bzw. ein Schüler ungerecht behandelt, kann sie bzw. er eine Aussprache mit der betreffenden Lehrperson verlangen. Sie bzw. er kann den
+Fall auch mit der Klassenlehrperson, der Rektorin bzw. dem Rektor oder der
+Schülerberatung besprechen.
+§ 4
 Schwere Fälle
 1
-Stellt ein Lehrer eine schwere Verfehlung fest oder eine Häufung leichter Verfehlungen, so hat er dies nach Rücksprache mit dem Klassenlehrer dem
-Rektor zu melden. Dieser wird unter gleichzeitiger Meldung an die Eltern
-a) gegen den Schüler eine der Massnahmen unter § 3 Abs. 1 anordnen oder
-b) einen schriftlichen Verweis erteilen oder
-c) den Fall zur Behandlung der Disziplinarkommission übergeben.
-2
-Sofern der Rektor eine Massnahme nach Bst. a anordnet, liegt der Vollzug beim Klassenlehrer.
-3
-Sofern der Rektor den Fall gemäss Abs. 1 Bst. c der Disziplinarkommission übergeben will, hat er vorgängig zusammen mit dem Klassenlehrer des
-betreffenden Schülers den Tatbestand durch Einvernahme des beschuldigten
-Schülers und eventueller Zeugen zu ermitteln. Dabei ist ein Einvernahmeprotokoll zu erstellen, das von allen Beteiligten zu unterzeichnen ist. Zudem ist
-ein kurzer Bericht über das bisherige Verhalten des Schülers sowie über allfällige weitere Umstände, die zur gerechten Beurteilung des Schülers beitragen können, zu verfassen.
-1)
+Hält sich eine Schülerin bzw. ein Schüler nicht an die Vereinbarung nach
+§ 3 Abs. 3 oder stellt eine Lehrperson einen schweren Fall fest, so hat sie
+dies nach Rücksprache mit der Klassenlehrperson der Rektorin bzw. dem
+Rektor zu melden. Aufgrund dieser Besprechung stehen der zuständigen
+Rektorin bzw. dem zuständigen Rektor unter gleichzeitiger Mitteilung an
+die Erziehungsberechtigten folgende Massnahmen zu:
+a) Schriftlicher Verweis;
+b) Weiterleitung an die Disziplinarkommission.
 
 2
-
-Fassung gemäss Änderung vom 28. Nov. 1997 (GS 26, 1); in Kraft am 16. Jan. 1998.
 
 414.16
+2
+
+Sofern die zuständigen Rektorin bzw. der zuständige Rektor den Fall der
+Disziplinarkommission übergeben will, hat sie vorgängig zusammen mit der
+Klassenlehrperson den Tatbestand durch Anhörung der beschuldigten Schülerin bzw. des beschuldigten Schülers zu ermitteln. Dabei ist ein Protokoll
+zu erstellen, das von allen Beteiligten zu unterzeichnen ist. Zudem ist ein
+kurzer Bericht über das bisherige Verhalten der Schülerin bzw. des Schülers
+sowie über allfällige weitere Umstände, die zur gerechten Beurteilung der
+Schülerin bzw. des Schülers beitragen können, zu verfassen.
+3
+Die Disziplinarkommission fällt den Entscheid über Fehlbarkeit und Massnahmen.
 4
-Die Disziplinarkommission fällt den Entscheid über Fehlbarkeit und
-Massnahmen.
-5
 Sie stützt sich dabei auf
 a) die Ergebnisse der Ermittlungen;
-b) die Einvernahme des Schülers und allfälliger weiterer Zeugen;
-c) das Votum des Verteidigers.
-6
+b) die Einvernahme der Schülerin bzw. des Schülers und allfälliger weiterer Zeugen;
+c) das Votum der Verteidigerin bzw. des Verteidigers.
+5
 Der Disziplinarkommission stehen folgende Massnahmen zu:
-a) schriftlicher Verweis;
+a) Androhung der Wegweisung von der Schule (Ultimatum) mit einer
+Bewährungsfrist von mindestens einem Semester;
 b) Ausschluss vom Unterricht für höchstens 14 Tage;
-c) Androhung der Wegweisung aus der Schule (Ultimatum) mit mindestens
-einem Semester Bewährungsfrist.
-In den Fällen a und b kann sie zusätzlich eine Massnahme gemäss § 3
-Abs. 1 ergreifen.
+c) Antrag auf Wegweisung an die Schulkommission, sofern die Schülerin
+bzw. der Schüler noch schulpflichtig bzw. schulberechtigt ist.
+d) Antrag auf Wegweisung von der Schule an die Schulleitung, sofern
+die Schülerin bzw. der Schüler nicht mehr schulpflichtig bzw. schulberechtigt ist.
+6
+Der Entscheid der Disziplinarkommission ist der betreffenden Schülerin
+bzw. dem betreffenden Schüler und bei Minderjährigen auch den Erziehungsberechtigten mitzuteilen. Ein Entscheid nach Abs. 5 muss eine
+Rechtsmittelbelehrung enthalten. Lehrpersonen sowie Schülerinnen und
+Schüler sind angemessen zu informieren.
 7
-Der Entscheid wird in geheimer Sitzung gefällt und ist dem betreffenden
-Schüler und seinen Eltern mit einer Rechtsmittelbelehrung bekanntzugeben.
-Lehrer und Schüler sind ebenfalls angemessen zu informieren.
+Sofern die Disziplinarkommission zum Schluss gelangt, es handle sich um
+einen leichten Fall, weist sie die Sache an die zuständige Rektorin bzw. den
+zuständigen Rektor zurück.
 8
-Sofern die Disziplinarkommission zum Schluss gelangt, es handle sich
-nur um einen leichten Fall, weist sie die Sache dem zuständigen Rektor zurück, der in Berücksichtigung der Erwägungen der Kommission eine Massnahme gemäss § 3 Abs. 1 ergreift.
-9
-Sofern der Disziplinarkommission ein Ultimatum nicht ausreichend erscheint, hat sie den Fall mit Antrag auf Wegweisung von der Schule der
-Schulkommission zu überweisen. In gleicher Weise kann sie verfahren, wenn
-die Verfehlung eines Schülers in die Bewährungsfrist zu einem Ultimatum
-fällt.
+Bei Verstössen gegen § 2 Ziff. 5 kann die verantwortliche Lehrperson die
+Wegweisung vom Anlass (Lager, Schul- oder Maturareise, Projektwoche,
+etc.) anordnen. Sie hat die Schulleitung umgehend zu informieren. Die weiteren Massnahmen richten sich nach Abs. 1 – 7.
 
-§5
-Organe
-1. Verteidiger: Der Schüler kann sich vor der Disziplinarkommission selber verteidigen oder aus der Lehrerschaft einen Verteidiger wählen. Sofern
-sich der Schüler vor den Ermittlungen für einen Verteidiger entscheidet, ist
-dieser auch zu den Ermittlungen des Rektors und des Klassenlehrers beizuziehen. Wenn erst nach Abschluss der Ermittlungen ein Verteidiger beigezogen wird, ist ihm Einsicht in die Ermittlungsergebnisse zu gewähren.
-2. Disziplinarkommission: Sie wird von der Lehrerschaft für vier Schuljahre bestimmt, wobei eine Verlängerung des Auftrags um 4 Jahre und ausnahmsweise um weitere 4 Jahre möglich ist. Sie besteht aus 5 Mitgliedern und
-5 Ersatzleuten, wobei beide Geschlechter vertreten sein müssen. Mitglieder
-der Schulleitung sind nicht wählbar. Die Kommission konstituiert sich im
-Übrigen selbst; die Protokollführung obliegt dem Schulsekretariat.
 3
-2. A. – 1. 1. 2007 – 0
 
 414.16
-§6
+§ 5
+Organe
+1
+Die Schülerin bzw. der Schüler kann sich vor der Disziplinarkommission
+selber verteidigen oder aus der Lehrerschaft eine Verteidigerin bzw. einen
+Verteidiger wählen. Sofern sich die Schülerin bzw. der Schüler vor den Ermittlungen für eine Verteidigerin bzw. einen Verteidiger entscheidet, ist dieser zu den Ermittlungen beizuziehen. Wenn erst nach Abschluss der Ermittlungen eine Verteidigerin bzw. ein Verteidiger beigezogen wird, ist ihr bzw.
+ihm Einsicht in die Ermittlungsergebnisse zu gewähren.
+2
+Die Disziplinarkommission wird von der Lehrerschaft für vier Schuljahre
+bestimmt; eine Verlängerung des Auftrags um vier Jahre und ausnahmsweise um weitere vier Jahre ist möglich. Die Disziplinarkommission besteht
+aus fünf Mitgliedern und fünf Ersatzleuten, wobei beide Geschlechter vertreten sein müssen. Mitglieder der Schulleitung sind nicht wählbar. Die
+Schülerinnen- und Schülerorganisation (SO) hat das Recht, der Lehrerkonferenz zwei Lehrpersonen als Mitglieder der Disziplinarkommission vorzuschlagen. Die Kommission konstituiert sich im übrigen selbst. Die Protokollführung obliegt dem Schulsekretariat.
+§ 6
 Kollektive Massnahmen
+1
 Kollektive Massnahmen dürfen nur ergriffen werden, wenn feststeht, dass
-alle Schüler der betreffenden Gruppe sich eines Verstosses schuldig gemacht
-haben. Dies gilt sowohl für schwere wie für leichte Verstösse.
-§7
-Beschwerderecht
+alle Schülerinnen und Schüler der betreffenden Gruppe sich eines Verstosses schuldig gemacht haben. Dies gilt sowohl für schwere wie für leichte
+Verstösse.
+§ 7
+Schlussbestimmungen
 1
-Gegen den Entscheid der Disziplinarkommission kann innert 20 Tagen
-bei der Schulkommission Beschwerde erhoben werden.
+Die Disziplinarordnung tritt am 1. Dezember 2007 in Kraft.
 2
-Gegen den Entscheid der Schulkommission kann innert 20 Tagen beim
-Regierungsrat Beschwerde erhoben werden.
-§8
-Inkrafttreten
-1
-Die Disziplinarordnung tritt auf den 1. August 1992 in Kraft.
-2
-Gleichzeitig wird die Disziplinarordnung für die Kantonsschule Zug
-vom 27. Oktober 19771) aufgehoben.
+Die Disziplinarordnung für die Kantonsschule Zug vom 22. Juni 1992 1) ist
+aufgehoben.
 
 1)
 
 4
 
-GS 21, 83
+GS 24, 83
+
+414.16
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.11.2007
+
+Inkrafttreten
+01.12.2007
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 657
+
+5
+
+414.16
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+6
+
+Beschluss
+30.11.2007
+
+Inkrafttreten
+01.12.2007
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 657
