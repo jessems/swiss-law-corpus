@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20070101-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.20
 
 (LAA)
-du 20 mars 1981 (Etat le 13 juin 2006)
+du 20 mars 1981 (Etat le 1er décembre 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1;2
@@ -1264,6 +1264,14 @@ Consultation des organisations d’employeurs et de travailleurs
 
 Les assureurs consultent les organisations intéressées d’employeurs et de travailleurs
 sur la fixation des tarifs de primes et leur échelonnement en classes et degrés.
+Art. 60a78
+
+Numéro d’assuré AVS
+
+La CNA, les assureurs enregistrés selon l’art. 68, al. 2, et les tiers impliqués dans
+l’application de la présente loi sont habilités à utiliser systématiquement le numéro
+d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi
+fédérale du 20 décembre 1946 sur l’assurance-vieillesse, survivants et invalidité79.
 
 Section 2
 
@@ -1279,7 +1287,7 @@ son siège à Lucerne.
 2 La CNA pratique l’assurance selon le principe de la mutualité.
 3 La CNA est soumise à la haute surveillance de la Confédération, exercée par le
 
-Conseil fédéral (art. 76 LPGA78).79 Ses règlements organiques, ses rapports et ses
+Conseil fédéral (art. 76 LPGA80).81 Ses règlements organiques, ses rapports et ses
 comptes annuels doivent être soumis à l’approbation du Conseil fédéral.
 Art. 62
 
@@ -1306,7 +1314,25 @@ Conseil d’administration
 
 –
 
+78
+79
+80
+81
+
+20
+
 seize représentants des travailleurs assurés auprès de la CNA,
+
+Introduit par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+RS 831.10
+RS 830.1
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+
+832.20
+
+Loi fédérale
 
 –
 
@@ -1322,25 +1348,10 @@ Conseil fédéral nomme les membres du conseil d’administration pour une
 période de six ans. Il tient compte des différentes régions du pays et des diverses
 catégories professionnelles; avant de nommer les représentants des travailleurs et des
 employeurs, il consulte leurs associations. L’art. 6a, al. 1 à 5, de la loi du 24 mars
-2000 sur le personnel de la Confédération80 s’applique par analogie aux honoraires
-
-78
-79
-80
-
-20
-
-RS 830.1
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 172.220.1
-
-832.20
-
-Loi fédérale
-
+2000 sur le personnel de la Confédération82 s’applique par analogie aux honoraires
 et aux autres conditions contractuelles convenues avec les membres du Conseil
-d’administration.81
+d’administration.83
+
 3 Le conseil d’administration se constitue lui-même et nomme ses commissions.
 4 Le conseil d’administration est notamment chargé:
 
@@ -1351,7 +1362,7 @@ d’édicter les règlements organiques de la CNA et ceux qui concernent le stat
 b.
 
 de faire des propositions au Conseil fédéral touchant la composition et la
-nomination de la direction;82
+nomination de la direction;84
 
 c.
 
@@ -1375,7 +1386,7 @@ de fixer les tarifs de primes;
 
 h.
 
-...83
+...85
 
 i.
 
@@ -1392,19 +1403,16 @@ Direction
 
 nistration, pour une période de six ans qui débute trois ans après celle du conseil
 d’administration; la proposition du conseil d’administration ne lie pas le Conseil
-fédéral.84
+fédéral.86
 2 La direction gère et administre la CNA et la représente.
-3 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération85
-s’applique par analogie au salaire et aux autres conditions contractuelles.86
-
-81
-
 82
 83
+
 84
 85
 86
 
+RS 172.220.1
 Phrase introduite par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
 conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et établissements de la Confédération,
@@ -1412,17 +1420,15 @@ en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
 Introduit par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Abrogée par le ch. 38 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
 Introduit par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RS 172.220.1
-Introduit par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
-conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
-les membres des organes dirigeants des entreprises et établissements de la Confédération,
-en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
 
 21
 
 832.20
 
 Assurance-accidents
+
+3 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération87
+s’applique par analogie au salaire et aux autres conditions contractuelles.88
 
 Art. 65
 
@@ -1438,7 +1444,7 @@ Domaine d’activité
 administrations suivantes:
 a.
 
-entreprises industrielles selon l’art. 5 de la loi du 13 mars 1964 sur le travail87;
+entreprises industrielles selon l’art. 5 de la loi du 13 mars 1964 sur le travail89;
 
 b.
 
@@ -1485,6 +1491,14 @@ l.
 entreprises de distribution d’électricité, de gaz et d’eau ainsi que les entreprises d’enlèvement des ordures et d’épuration des eaux;
 
 m. entreprises de préparation, de direction ou de surveillance techniques des travaux mentionnés aux lettres b à l;
+
+87
+88
+
+89
+
+22
+
 n.
 
 écoles de métiers et ateliers protégés;
@@ -1497,6 +1511,17 @@ p.
 
 administration fédérale, entreprises et établissements de la Confédération;
 
+RS 172.220.1
+Introduit par le ch. I 5 de la LF du 20 juin 2003 sur la rémunération et sur d’autres
+conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et
+les membres des organes dirigeants des entreprises et établissements de la Confédération,
+en vigueur depuis le 1er fév. 2004 (RO 2004 297 300; FF 2002 6972 6990).
+RS 822.11
+
+832.20
+
+Loi fédérale
+
 q.
 
 services des administrations publiques des cantons, communes et corporations de droit public, dans la mesure où ils exécutent des travaux mentionnés
@@ -1507,16 +1532,7 @@ aux let. b à m.
 rance obligatoire et définit le domaine d’activité de la CNA pour les travailleurs:
 a.
 
-87
-
-22
-
 des entreprises auxiliaires ou accessoires d’entreprises soumises à l’assurance obligatoire;
-RS 822.11
-
-832.20
-
-Loi fédérale
 
 b.
 
@@ -1543,19 +1559,37 @@ d’une association professionnelle lorsque cette institution garantit une couve
 assurés à titre obligatoire auprès d’elle ainsi que celle des membres de la famille
 collaborant à l’entreprise de ces employeurs (art. 4 et 5). Le Conseil fédéral peut
 autoriser la CNA à assurer à titre facultatif les personnes exerçant une activité lucrative indépendante qui exercent une des professions visées ci-dessus mais n’emploient pas de travailleur.
-Art. 6788
+Art. 6790
 
 Gestion de l’assurance militaire
 
 1 Si le Conseil fédéral transfère à la CNA la gestion de l’assurance militaire en vertu
 
 de l’art. 81, al. 2, de la loi fédérale du 19 juin 1992 sur l’assurance militaire
-(LAM)89, la CNA gère l’assurance militaire comme une assurance sociale à part
+(LAM)91, la CNA gère l’assurance militaire comme une assurance sociale à part
 entière avec une comptabilité distincte.
 2 La CNA organise l’assurance militaire de manière à ce que celle-ci puisse accom-
 
 plir ses tâches conformément à la LAM et que l’établissement de rapports annuels et
-de statistiques selon l’art. 77 LPGA90 soit garanti.
+de statistiques selon l’art. 77 LPGA92 soit garanti.
+
+90
+
+91
+92
+
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I 2 de la LF du 18 mars 2005
+sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le
+1er juillet 2005 (RO 2005 2881 2883; FF 2004 2659).
+RS 833.1
+RS 830.1
+
+23
+
+832.20
+
+Assurance-accidents
 
 Section 3
 
@@ -1569,36 +1603,16 @@ Catégories et inscription au registre
 
 à la présente loi, être assurées contre les accidents par une des entreprises désignées
 ci-après:
-a.91 entreprises d’assurance privées soumises à la loi du 17 décembre 2004 sur la
+a.93 entreprises d’assurance privées soumises à la loi du 17 décembre 2004 sur la
 surveillance des assurances (LSA);
-88
-
-89
-90
-91
-
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I 2 de la LF du 18 mars 2005
-sur le transfert à la CNA de la gestion de l’assurance militaire, en vigueur depuis le
-1er juillet 2005 (RO 2005 2881 2883; FF 2004 2659).
-RS 833.1
-RS 830.1
-Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
-
-23
-
-832.20
 b.
-
-Assurance-accidents
 
 caisses publiques d’assurance-accidents;
 
-c.92 caisses-maladie au sens de la loi fédérale du 18 mars 1994 sur l’assurancemaladie93.
+c.94 caisses-maladie au sens de la loi fédérale du 18 mars 1994 sur l’assurancemaladie95.
 2 Les assureurs qui désirent participer à la gestion de l’assurance-accidents obliga-
 
-toire doivent s’inscrire dans un registre tenu par l’Office fédéral de la santé publique94. Ce registre est public.95
+toire doivent s’inscrire dans un registre tenu par l’Office fédéral de la santé publique96. Ce registre est public.97
 Art. 69
 
 Choix de l’assureur
@@ -1617,27 +1631,20 @@ dans la présente loi aux personnes assurées à titre obligatoire ou facultatif
 
 les dommages matériels, les frais de voyage, de transport et de secours ainsi que
 l’assurance d’une indemnité journalière. Elles sont tenues de passer un accord
-réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.96
-Art. 7197
+réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.98
 
-Exemption d’impôts limitée
-
-En dérogation à l’art. 80, al. 1, LPGA98, les assureurs ne sont exonérés des impôts
-directs fédéraux, cantonaux et communaux pour les montants qu’ils affectent aux
-réserves mathématiques, que dans la mesure où celles-ci servent exclusivement à
-garantir des droits fondés sur la présente loi.
-
-92
 93
 94
-
 95
 96
+
 97
 98
 
 24
 
+Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 18 mars 1994 sur l’assurancemaladie, en vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1).
 RS 832.10
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
@@ -1647,13 +1654,19 @@ Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’in
 sur l’assurance-accidents (RS 832.201).
 Voir aussi l’art. 2 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
 sur l’assurance-accidents (RS 832.201).
-Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
 
 832.20
 
 Loi fédérale
+
+Art. 7199
+
+Exemption d’impôts limitée
+
+En dérogation à l’art. 80, al. 1, LPGA100, les assureurs ne sont exonérés des impôts
+directs fédéraux, cantonaux et communaux pour les montants qu’ils affectent aux
+réserves mathématiques, que dans la mesure où celles-ci servent exclusivement à
+garantir des droits fondés sur la présente loi.
 
 Section 4
 
@@ -1675,7 +1688,7 @@ financer toutes les dépenses qui ne sont pas couvertes par des recettes directe
 constituer des réserves convenables pour les prestations de longue durée.
 3 Le Conseil fédéral crée la caisse supplétive si les assureurs ne l’ont pas fait. Il
 
-édicte les prescriptions nécessaires si les assureurs ne peuvent s’entendre sur la gestion de la caisse.99
+édicte les prescriptions nécessaires si les assureurs ne peuvent s’entendre sur la gestion de la caisse.101
 Art. 73
 
 Domaine d’activité
@@ -1691,13 +1704,29 @@ mation, n’ont pas assuré leurs travailleurs.
 3 Le Conseil fédéral peut confier à la caisse supplétive des tâches qui ne relèvent pas
 
 du domaine d’activité des autres assureurs.
-Art. 74100
+Art. 74102
+
+99
+
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+100 RS 830.1
+101 Voir aussi l’art. 4 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RS 832.201).
+102 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+
+25
+
+832.20
+
+Assurance-accidents
 
 Section 5
 
 Dispositions communes
 
-Art. 75101
+Art. 75103
 
 Droit des administrations publiques de choisir leur assureur
 
@@ -1706,22 +1735,6 @@ Droit des administrations publiques de choisir leur assureur
 nes et autres corporations de droit public peuvent choisir, pour leur personnel qui
 n’est pas déjà assuré auprès de la CNA, entre celle-ci et l’un des assureurs désignés à
 l’art. 68.
-
-99
-
-Voir aussi l’art. 4 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents (RS 832.201).
-100 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-101 Voir aussi l’art. 3 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
-sur l’assurance-accidents (RS 832.201).
-
-25
-
-832.20
-
-Assurance-accidents
-
 2 Les administrations et les entreprises formant une unité sont assurées auprès du
 
 même assureur.
@@ -1754,6 +1767,11 @@ time de l’accident était aussi assurée en dernier lieu contre les accidents 
 3 Le Conseil fédéral édicte des prescriptions sur l’obligation d’allouer les prestations
 
 et sur la collaboration des assureurs:
+
+103
+
+26
+
 a.
 
 pour les assurés qui travaillent pour plusieurs employeurs;
@@ -1771,26 +1789,20 @@ d.
 
 lorsque la cause d’une maladie professionnelle s’est manifestée dans plusieurs entreprises relevant de divers assureurs.
 
-Art. 78102
-Art. 78a103
+Voir aussi l’art. 3 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
+sur l’assurance-accidents (RS 832.201).
+
+832.20
+
+Loi fédérale
+
+Art. 78104
+Art. 78a105
 
 Contestations
 
 L’Office fédéral de la santé publique statue sur les contestations pécuniaires entre
 assureurs.
-102
-
-Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-103 Introduit par le ch. 21 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 (RS 173.51).
-
-26
-
-832.20
-
-Loi fédérale
 
 Chapitre 2
 
@@ -1800,19 +1812,19 @@ Art. 79
 
 Tâches de la Confédération
 
-1 Les autorités de surveillance (art. 76 LPGA104) veillent à une application uniforme
+1 Les autorités de surveillance (art. 76 LPGA106) veillent à une application uniforme
 
 du droit. A cet effet, elles peuvent demander des renseignements aux assureurs. Elles
 prennent les mesures nécessaires pour remédier aux manquements et veillent
 notamment à ce que les statistiques soient établies de manière uniforme afin de
 pouvoir être utilisées en particulier pour l’établissement de bases actuarielles, pour le
-calcul des primes et pour la prévention des accidents et des maladies professionnelles. 105
+calcul des primes et pour la prévention des accidents et des maladies professionnelles. 107
 2 Les assureurs désignés à l’art. 68 peuvent être privés du droit de pratiquer l’as-
 
 surance-accidents obligatoire s’ils ont gravement manqué aux prescriptions légales.
 3 La caisse supplétive est placée sous la surveillance de la Confédération (art. 84
 
-CC106).
+CC108).
 4 Les dispositions spéciales sur la surveillance des assureurs sont réservées.
 
 Art. 80
@@ -1824,9 +1836,32 @@ et veillent à ce que cette obligation soit respectée. Ils peuvent charger leur
 de compensation de l’assurance-vieillesse et survivants de collaborer au contrôle
 exercé sur l’observation de ladite obligation.
 
+104
+105
+
+106
+107
+108
+
+Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Introduit par le ch. 21 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RS 173.51).
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
+RS 210
+
+27
+
+832.20
+
 Titre 6
 Chapitre 1
 Section 1
+
+Assurance-accidents
 
 Prévention des accidents
 Prévention des accidents et maladies professionnels
@@ -1835,26 +1870,10 @@ Champ d’application
 Art. 81
 1 Les prescriptions sur la prévention des accidents et maladies professionnels s’ap-
 
-pliquent à toutes les entreprises qui emploient des travailleurs en Suisse.107
+pliquent à toutes les entreprises qui emploient des travailleurs en Suisse.109
 2 Le Conseil fédéral peut limiter ou exclure l’application de ces prescriptions pour
 
 certaines catégories d’entreprises ou de travailleurs.
-
-104
-105
-
-RS 830.1
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-106 RS 210
-107 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
-le 1er janv. 1994 (RO 1993 3136 3137; FF 1993 I 757).
-
-27
-
-832.20
-
-Assurance-accidents
 
 Section 2
 
@@ -1897,18 +1916,23 @@ d’exécution peuvent ordonner certaines mesures visant à prévenir les accide
 maladies professionnels. L’employeur doit permettre à ces organes d’accéder à tous
 les locaux et emplacements de travail de l’entreprise et les autoriser à effectuer des
 vérifications et à prélever des échantillons.
+109
+
+28
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
+le 1er janv. 1994 (RO 1993 3136 3137; FF 1993 I 757).
+
+832.20
+
+Loi fédérale
+
 2 Les organes d’exécution peuvent exclure d’un travail qui les mettrait en danger, les
 
 assurés particulièrement exposés aux accidents et maladies professionnels. Le Conseil fédéral règle la question des indemnités à verser aux assurés qui, par suite de
 leur exclusion de l’activité qu’ils exerçaient précédemment, subissent un préjudice
 considérable dans leur avancement et ne peuvent pas prétendre d’autres prestations
 d’assurance.
-
-28
-
-832.20
-
-Loi fédérale
 
 Section 3
 
@@ -1918,7 +1942,7 @@ Art. 85
 
 Compétence et coordination
 
-1 Les organes d’exécution de la loi du 13 mars 1964 sur le travail108 et la CNA exé-
+1 Les organes d’exécution de la loi du 13 mars 1964 sur le travail110 et la CNA exé-
 
 cutent les prescriptions sur la prévention des accidents et maladies professionnels.
 Le Conseil fédéral règle la compétence des organes d’exécution et leur collaboration. Il tient compte de leurs possibilités matérielles et techniques ainsi que de leurs
@@ -1926,7 +1950,7 @@ ressources en personnel.
 2 Le Conseil fédéral nomme une commission de coordination de neuf à onze mem-
 
 bres et désigne comme président un représentant de la CNA. La commission se
-compose pour une moitié de représentants des assureurs et pour une moitié de représentants des organes d’exécution de la loi sur le travail.109
+compose pour une moitié de représentants des assureurs et pour une moitié de représentants des organes d’exécution de la loi sur le travail.111
 3 La commission de coordination délimite les différents domaines d’exécution, dans
 
 la mesure où le Conseil fédéral n’a pas édicté de dispositions; elle veille à l’application uniforme, dans les entreprises, des prescriptions sur la prévention des accidents
@@ -1938,7 +1962,7 @@ contrats concernant certaines tâches spéciales d’exécution dans le domaine 
 d’exécution de la loi sur le travail.
 5 Le Conseil fédéral surveille l’activité de la commission de coordination (art. 76
 
-LPGA110).111
+LPGA112).113
 Art. 86
 
 Mesures de contrainte administrative
@@ -1949,17 +1973,14 @@ par les organes d’exécution et qui ont passé en force, ainsi que des mesures
 2 Lorsque l’inobservation de prescriptions de sécurité met sérieusement en danger la
 
 vie et la santé des travailleurs, l’autorité cantonale interdit l’utilisation de locaux ou
-d’installations et, dans les cas particulièrement graves, ferme l’entreprise jusqu’à ce
-que le danger soit écarté; elle peut ordonner la saisie de substances et d’objets.
-
-108
-109
+110
+111
 
 RS 822.11
 Voir aussi l’art. 5 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
 sur l’assurance-accidents (RS 832.201).
-110 RS 830.1
-111 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+112 RS 830.1
+113 Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 29
@@ -1967,6 +1988,9 @@ du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1)
 832.20
 
 Assurance-accidents
+
+d’installations et, dans les cas particulièrement graves, ferme l’entreprise jusqu’à ce
+que le danger soit écarté; elle peut ordonner la saisie de substances et d’objets.
 
 Section 4
 
@@ -2020,11 +2044,15 @@ Normes comptables et classification des comptes
 surance-accidents. Le Conseil fédéral édicte les directives.
 2 Les assureurs tiennent un compte distinct:
 
-30
-
 a.
 
+30
+
 pour l’assurance obligatoire contre les accidents et les maladies professionnelles;
+
+832.20
+
+Loi fédérale
 
 b.
 
@@ -2033,10 +2061,6 @@ pour l’assurance obligatoire contre les accidents non professionnels;
 c.
 
 pour l’assurance facultative (art. 4 et 5).
-
-832.20
-
-Loi fédérale
 
 3 Chacune de ces branches doit pourvoir à son propre financement.
 4 L’exercice comptable est l’année civile.
@@ -2082,7 +2106,7 @@ réservées.
 salaire. Cette déduction ne peut être opérée, pour une période de salaire, que sur le
 salaire de cette période ou de la période qui suit immédiatement. Toute convention
 contraire en défaveur du travailleur est nulle.
-Art. 92112
+Art. 92114
 
 Fixation des primes
 
@@ -2091,9 +2115,7 @@ Fixation des primes
 sent de primes nettes correspondant au risque et de suppléments destinés aux frais
 administratifs, aux frais de prévention des accidents et des maladies professionnelles
 et aux allocations de renchérissement qui ne sont pas financées par des excédents
-d’intérêts. Les assureurs peuvent prélever pour chacune des branches de l’assurance
-
-112
+114
 
 Voir aussi l’art. 7 de l’O du 20 sept. 1982 sur la mise en vigueur et l’introduction de la loi
 sur l’assurance-accidents (RS 832.201).
@@ -2104,8 +2126,9 @@ sur l’assurance-accidents (RS 832.201).
 
 Assurance-accidents
 
+d’intérêts. Les assureurs peuvent prélever pour chacune des branches de l’assurance
 obligatoire une prime minimale indépendamment du risque couvert; le Conseil
-fédéral fixe la limite supérieure des primes minimales.113
+fédéral fixe la limite supérieure des primes minimales.115
 2 En vue de la fixation des primes pour l’assurance des accidents professionnels, les
 
 entreprises sont classées dans l’une des classes du tarif des primes et, à l’intérieur de
@@ -2128,7 +2151,7 @@ début de l’exercice comptable.
 6 En vue de la fixation des primes pour l’assurance des accidents non professionnels,
 
 les assurés peuvent être répartis en classes de tarif. Les primes ne peuvent toutefois
-être échelonnées en fonction du sexe des personnes assurées.114
+être échelonnées en fonction du sexe des personnes assurées.116
 7 Le supplément de prime destiné aux frais administratifs doit couvrir les dépenses
 
 ordinaires résultant de la pratique de l’assurance-accidents. Le Conseil fédéral peut
@@ -2136,7 +2159,7 @@ fixer les taux maximaux de ce supplément. Il détermine le délai pour modifier
 tarifs de primes et pour procéder à une nouvelle répartition des entreprises en classes
 et degrés. Il édicte des dispositions sur le calcul des primes dans des cas spéciaux,
 notamment pour les assurés facultatifs et pour ceux qui sont assurés auprès d’une
-caisse-maladie reconnue.115
+caisse-maladie reconnue.117
 Art. 93
 
 Perception des primes
@@ -2146,13 +2169,13 @@ Perception des primes
 travailleur, des renseignements exacts sur le mode d’occupation, le salaire, le nombre et les dates des jours de travail. Il donne à l’assureur, sur demande, des renseignements complémentaires concernant tout ce qui intéresse l’assurance et lui permet
 de consulter les relevés de salaires ainsi que les pièces justificatives.
 
-113
+115
 
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5259 5260; FF 2003 5443 5536).
-114 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
+116 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis
 le 1er janv. 1994 (RO 1993 3136 3137; FF 1993 I 757).
-115 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
+117 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5259 5260; FF 2003 5443 5536).
 
 32
@@ -2188,7 +2211,7 @@ l’assurance-vieillesse et survivants de percevoir les primes et d’assumer d�
 tâches dans le cadre de l’assurance-accidents obligatoire.
 7 Il peut édicter des dispositions spéciales pour les petites entreprises et les ménages.
 
-Art. 94116
+Art. 94118
 Art. 95
 
 Primes spéciales
@@ -2207,7 +2230,7 @@ sont perçus. L’employeur ne peut déduire les primes spéciales du salaire de
 
 cernant les primes spéciales.
 
-116
+118
 
 Abrogé par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
@@ -2221,14 +2244,14 @@ Assurance-accidents
 Titre 8
 Dispositions diverses
 Chapitre 1
-Traitement et communication de données, assistance administrative117
-Art. 96118
+Traitement et communication de données, assistance administrative119
+Art. 96120
 
 Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les
-données sensibles et les profils de la personnalité, qui leur sont nécessaires pour
-accomplir les tâches que leur assigne cette loi, notamment pour:
+Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller
+l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires
+pour accomplir les tâches que leur assigne la présente loi, notamment pour:121
 a.
 
 calculer et percevoir les primes;
@@ -2253,25 +2276,16 @@ surveiller l’exécution de la présente loi;
 
 f.
 
-établir des statistiques.
+établir des statistiques;
 
-Art. 97119
+g.122 attribuer ou vérifier le numéro d’assuré AVS.
+Art. 97123
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes
 
-chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA120:
-
-117
-118
-119
-120
-121
-122
-
-34
-
+chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA124:
 a.
 
 à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
@@ -2283,42 +2297,57 @@ b.
 aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32,
 al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 
-c.
+bbis.125 aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
+119
+120
+121
+122
+123
+124
+125
 
-aux autorités compétentes en matière d’impôt à la source, conformément aux
-art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct121 et aux dispositions cantonales correspondantes;
-
-d.
-
-aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir122, conformément à l’art. 24 de ladite
-loi;
+34
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 Anciennement art. 97a. Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis
 le 1er janv. 2001 (RO 2000 2760; FF 2000 219).
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro
+d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+Introduite par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 RS 830.1
-RS 642.11
-RS 661
+Introduite par le ch. 12 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
 
 Loi fédérale
 
 832.20
 
+c.
+
+aux autorités compétentes en matière d’impôt à la source, conformément aux
+art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct126 et aux dispositions cantonales correspondantes;
+
+d.
+
+aux autorités chargées d’appliquer la loi fédérale du 12 juin 1959 sur la taxe
+d’exemption de l’obligation de servir127, conformément à l’art. 24 de ladite
+loi;
+
 e.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale123;
+1992 sur la statistique fédérale128;
 
 f.
 
 aux organes d’exécution de la loi fédérale du 19 mars 1976 sur la sécurité
-d’installations et d’appareils techniques124, de la loi du 21 mars 1969 sur les
-toxiques125, de la loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement126 et de l’ordonnance du 22 juin 1994 sur la radioprotection127, lorsque les données sont nécessaires à l’accomplissement des tâches
+d’installations et d’appareils techniques129, de la loi du 21 mars 1969 sur les
+toxiques130, de la loi fédérale du 7 octobre 1983 sur la protection de
+l’environnement131 et de l’ordonnance du 22 juin 1994 sur la radioprotection132, lorsque les données sont nécessaires à l’accomplissement des tâches
 que leur assignent ces actes législatifs;
 
 g.
@@ -2341,29 +2370,26 @@ litige relevant du droit de la famille ou des successions;
 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
 leur sont nécessaires pour établir les faits en cas de crime ou de délit;
 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la
-loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite128.
+loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite133.
 
 2 En dérogation à l’art. 33 LPGA, des données peuvent également être communi-
 
 quées à l’autorité fiscale compétente dans le cadre de la procédure de déclaration
-prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé129.
-3 En dérogation à l’art. 33 LPGA, des données personnelles se rapportant à un acci-
-
-dent ou à une maladie professionnelle peuvent exceptionnellement être communiquées à des tiers lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.
-4 En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à
-
-l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
-être garanti.
-
-123
-124
-125
+prévue à l’art. 19 de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé134.
 
 126
 127
 128
 129
+130
 
+131
+132
+133
+134
+
+RS 642.11
+RS 661
 RS 431.01
 RS 819.1
 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
@@ -2381,6 +2407,13 @@ RS 642.21
 
 Assurance-accidents
 
+3 En dérogation à l’art. 33 LPGA, des données personnelles se rapportant à un acci-
+
+dent ou à une maladie professionnelle peuvent exceptionnellement être communiquées à des tiers lorsqu’il s’agit d’écarter un danger pour la vie ou la santé. Les intérêts privés prépondérants doivent être sauvegardés.
+4 En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à
+
+l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
+être garanti.
 5 Les médecins auxquels il est fait appel en tant que spécialistes de la sécurité au tra-
 
 vail sont tenus au secret médical. Ils peuvent toutefois, en dérogation à l’art. 33
@@ -2414,7 +2447,7 @@ particulièrement importants.
 aux spécialistes de la sécurité au travail des faits ayant trait à l’entreprise ou à des
 personnes, son identité doit également être tenue secrète à l’égard de l’employeur.
 
-Art. 98130
+Art. 98135
 
 Assistance administrative dans des cas particuliers
 
@@ -2422,7 +2455,7 @@ Les autorités administratives et judiciaires de la Confédération, des cantons
 loi, dans des cas d’espèce et sur demande écrite et motivée, les données qui leur sont
 nécessaires pour veiller à la prévention des accidents et des maladies professionnelles.
 
-130
+135
 
 36
 
@@ -2435,49 +2468,49 @@ Loi fédérale
 
 Chapitre 2
 
-Exécution forcée et responsabilité131
+Exécution forcée et responsabilité136
 
-Art. 99132
+Art. 99137
 
 Exécution forcée des décomptes de primes
 
 Les décomptes de primes fondés sur des décisions entrées en force sont exécutoires
-conformément à l’art. 54 LPGA133.
-Art. 100134
+conformément à l’art. 54 LPGA138.
+Art. 100139
 
 Responsabilité découlant de dommages
 
-Les demandes en réparation au sens de l’art. 78 LPGA135 doivent être déposées
+Les demandes en réparation au sens de l’art. 78 LPGA140 doivent être déposées
 auprès de l’assureur, qui statue par décision.
-Art. 101136
-Art. 102137
-Art. 102a138
+Art. 101141
+Art. 102142
+Art. 102a143
 
 Chapitre 3
 
-Relations avec d’autres assurances sociales139
+Relations avec d’autres assurances sociales144
 
-Art. 103140
+Art. 103145
 
 Assurance militaire
 
 1 Lorsqu’un assuré a droit à la fois aux prestations de l’assurance militaire et à celles
 
-de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA141, des indemnités pour frais funéraires correspondant à
+de l’assurance-accidents, chaque assurance verse une fraction des rentes, des indemnités pour atteinte à l’intégrité et des allocations pour impotent ainsi que, en dérogation à l’art. 65, let. a, LPGA146, des indemnités pour frais funéraires correspondant à
 la part du dommage total lui incombant. Pour les autres prestations, seul intervient
 l’assureur tenu directement à prestations selon la législation applicable.
 
-131
-132
-133
-134
-135
 136
 137
 138
 139
 140
 141
+142
+143
+144
+145
+146
 
 Introduit par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
@@ -2509,7 +2542,7 @@ Assurance-accidents
 lières sur l’obligation d’allouer des prestations en cas de rechutes, de lésions
 d’organes pairs et de pneumoconioses. Il peut régler la coordination des indemnités
 journalières des deux assurances.
-Art. 104142
+Art. 104147
 
 Autres assurances sociales
 
@@ -2520,33 +2553,33 @@ Titre 9
 Chapitre 1
 
 Voies de droit et dispositions pénales
-Dispositions spéciales relatives aux voies de droit143
+Dispositions spéciales relatives aux voies de droit148
 
-Art. 105144
+Art. 105149
 
 Opposition à des décomptes de primes
 
 Les décomptes de primes fondés sur des décisions peuvent également être attaqués
-par voie d’opposition (art. 52 LPGA145).
-Art. 105a146
+par voie d’opposition (art. 52 LPGA150).
+Art. 105a151
 
 Exclusion de l’opposition
 
 S’il y a péril en la demeure, l’institution qui rend la décision peut ordonner des
 mesures destinées à prévenir les accidents ou les maladies professionnels sans
-qu’elles soient attaquables par voie d’opposition (art. 52 LPGA147). Le recours prévu
+qu’elles soient attaquables par voie d’opposition (art. 52 LPGA152). Le recours prévu
 à l’art. 109 est réservé.
-Art. 106148
-Art. 107 et 108149
+Art. 106153
+Art. 107 et 108154
 
-142
-143
-144
-145
-146
 147
 148
 149
+150
+151
+152
+153
+154
 
 38
 
@@ -2569,11 +2602,11 @@ assurances sociales (RS 830.1).
 
 Loi fédérale
 
-Art. 109150
+Art. 109155
 
 Recours au Tribunal administratif fédéral
 
-En dérogation à l’art. 58, al. 1, LPGA151, le Tribunal administratif fédéral statue sur
+En dérogation à l’art. 58, al. 1, LPGA156, le Tribunal administratif fédéral statue sur
 les recours contre les décisions prises sur opposition concernant:
 a.
 
@@ -2588,8 +2621,8 @@ c.
 
 les mesures destinées à prévenir les accidents et maladies professionnels.
 
-Art. 110152
-Art. 111153
+Art. 110157
+Art. 111158
 
 Effet suspensif
 
@@ -2600,7 +2633,7 @@ ou le tribunal l’accorde et que la décision le mentionne.
 
 Chapitre 2
 
-Dispositions pénales154
+Dispositions pénales159
 
 Art. 112
 
@@ -2615,11 +2648,11 @@ celle de garder le secret, ou aura abusé de sa fonction au détriment d’un ti
 procurer un avantage ou pour procurer à un tiers un avantage illicite,
 celui qui, en qualité d’employeur, aura contrevenu intentionnellement ou par négligence aux prescriptions sur la prévention des accidents et des maladies professionnels ou celui qui, en qualité de travailleur, aura contrevenu à ces prescriptions intentionnellement ou par négligence, mettant ainsi gravement en danger d’autres personnes,
 
-150
-151
-152
-153
-154
+155
+156
+157
+158
+159
 
 Nouvelle teneur selon le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -2629,7 +2662,7 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 111 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 
 39
@@ -2639,7 +2672,7 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 Assurance-accidents
 
 sera puni, à moins qu’il ne s’agisse d’un crime ou d’un délit passible d’une peine
-plus lourde selon le code pénal suisse155, de l’emprisonnement pour six mois au plus
+plus lourde selon le code pénal suisse160, de l’emprisonnement pour six mois au plus
 ou d’une amende.
 Art. 113
 
@@ -2654,35 +2687,35 @@ personnes,
 sera, s’il a agi intentionnellement, puni des arrêts ou de l’amende.
 2 Si l’auteur a agi par négligence, il sera passible de l’amende.
 
-Art. 114 et 115156
+Art. 114 et 115161
 
-Titre 10157
+Titre 10162
 
 Relation avec le droit européen
 
-Art. 115a158
+Art. 115a163
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71159 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71164 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 a.
 
-155
-156
-157
-
-158
-
-159
-
 160
+161
+162
+
+163
+
+164
+
+165
 
 40
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)160
+circulation des personnes (accord sur la libre circulation des personnes)165
 dans la version du protocole du 26 octobre 2004 relatif à l’extension de
 RS 311.0
 Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
@@ -2707,10 +2740,10 @@ RS 0.142.112.681
 Loi fédérale
 
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE161, son annexe II et les règlements nos 1408/71 et 574/72162 dans
+de la CE166, son annexe II et les règlements nos 1408/71 et 574/72167 dans
 leur version adaptée;
-b.163 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange164 dans la version de l’Accord du 21 juin 2001 amendant la
+b.168 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange169 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -2718,7 +2751,7 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Titre 11165
+Titre 11170
 Chapitre 1
 
 Dispositions finales
@@ -2732,18 +2765,18 @@ Abrogations
 
 a.
 
-le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents166;
+le deuxième et le troisième titres de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents171;
 
 b.
 
 la loi fédérale du 18 juin 1915 complétant la loi fédérale du 13 juin 1911 sur
-l’assurance en cas de maladie et d’accidents167;
+l’assurance en cas de maladie et d’accidents172;
 
 c.
 
 la loi fédérale du 20 décembre 1962 relative au paiement d’allocations de
 renchérissement aux rentiers de la Caisse nationale suisse d’assurance en cas
-d’accidents et du service du travail, militaire ou civil168.
+d’accidents et du service du travail, militaire ou civil173.
 
 2 Sont aussi abrogées les dispositions cantonales sur l’assurance-accidents obliga-
 
@@ -2754,16 +2787,16 @@ Modifications
 
 Le droit fédéral en vigueur est modifié selon les dispositions reproduites en annexe;
 celle-ci fait partie intégrante de la présente loi.
-161
-162
-
-163
-164
-165
 166
-
 167
+
 168
+169
+170
+171
+
+172
+173
 
 RO 2006 995
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
@@ -2840,18 +2873,18 @@ aux frais de la Confédération.
 3 Lorsque l’assuré décédé était tenu, par décision judiciaire ou par convention, de
 
 verser des contributions d’entretien à un enfant illégitime au sens du code civil dans
-sa teneur du 10 décembre 1907169, cet enfant est assimilé à un enfant de l’assuré
+sa teneur du 10 décembre 1907174, cet enfant est assimilé à un enfant de l’assuré
 pour l’allocation d’une rente d’orphelin.
 4 Les prestations d’assurance allouées pour les accidents non professionnels qui sont
 
-survenus avant l’entrée en vigueur de la modification du 9 octobre 1998170 sont
+survenus avant l’entrée en vigueur de la modification du 9 octobre 1998175 sont
 régies par l’ancien droit. Les prestations en espèces seront toutefois servies selon le
 nouveau droit si la prétention naît après l’entrée en vigueur de la modification du
-9 octobre 1998.171
+9 octobre 1998.176
 
-169
-170
-171
+174
+175
+176
 
 42
 
@@ -2866,7 +2899,7 @@ Loi fédérale
 
 5 Si la prétention naît avant l’entrée en vigueur de la modification du 15 décembre
 
-2000, la rente d’invalidité est allouée d’après l’ancien droit.172
+2000, la rente d’invalidité est allouée d’après l’ancien droit.177
 Art. 119
 
 Contrats d’assurance
@@ -2879,7 +2912,7 @@ Art. 120
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1984173
+Date de l’entrée en vigueur: 1er janvier 1984178
 Art. 57, al. 3: 1er octobre 1982
 Art. 60: 1er octobre 1982
 Art. 63, al. 2: 1er octobre 1982
@@ -2894,11 +2927,11 @@ Art. 107, al. 1: 1er octobre 1982
 Art. 108, al. 2: 1er octobre 1982
 Art. 109, al. 2: 1er octobre 1982
 
-172
+177
 
 Introduit par le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 1er juillet 2001
 (RO 2001 1491 1492; FF 2000 1253 1263).
-173 Art. 1 de l’O du 20 sept. 1982 (RS 832.201)
+178 Art. 1 de l’O du 20 sept. 1982 (RS 832.201)
 
 43
 
@@ -2910,7 +2943,7 @@ Annexe
 
 Modifications du droit fédéral
 1. Loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et
-d’accidents174
+d’accidents179
 Titre
 ...
 Intitulé du Titre premier: ...
@@ -2921,7 +2954,7 @@ Art. 41
 ...
 
 2. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants (LAVS)175
+survivants (LAVS)180
 Modification de termes et de renvois
 ...
 Art. 27
@@ -2931,12 +2964,12 @@ Art. 28
 Art. 33, al. 2
 ...
 
-174
+179
 
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1481 ch. II art. 6 ch. 2 disp. fin. et
 trans. tit. X, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1
 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-175 RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+180 RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 44
 
@@ -2953,13 +2986,13 @@ Dispositions transitoires
 
 3. Loi fédérale du 25 septembre 1952 sur le régime des allocations pour
 perte de gain en faveur des personnes astreintes au service militaire
-ou à la protection civile (LAPG)176
+ou à la protection civile (LAPG)181
 Art. 6, al. 2
 ...
 Dispositions transitoires
 ...
 
-4. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité177
+4. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité182
 Art. 25bis
 ...
 Art. 42, al. 1 et 4
@@ -2969,11 +3002,11 @@ Art. 44
 Art. 45
 Abrogé
 
-176
+181
 
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
 maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-177 RS 831.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+182 RS 831.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 45
 
@@ -2981,7 +3014,7 @@ maternité». Les modifications mentionnées ci-dessous sont insérées dans lad
 
 Assurance-accidents
 
-5. Loi fédérale du 20 septembre 1949 sur l’assurance militaire178
+5. Loi fédérale du 20 septembre 1949 sur l’assurance militaire183
 Art. 25bis
 ...
 Art. 49, al. 2
@@ -2994,18 +3027,18 @@ Art. 52
 Art. 53 et 54
 Abrogés
 
-6. Loi fédérale du 3 octobre 1951 sur l’agriculture179
+6. Loi fédérale du 3 octobre 1951 sur l’agriculture184
 Art. 98
 ...
 Art. 99 et 100
 Abrogés
 
-178
+183
 
 [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1979 909 art. 15 ch. 1,
 1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 appendice ch. 9, 1991 362 ch. II 414 .
 RO 1993 3043 annexe ch. 1].
-179 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1481 ch. II art. 6 ch. 7 disp.
+184 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1481 ch. II art. 6 ch. 7 disp.
 fin. et trans. tit. X, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060,
 1982 1676 annexe ch. 6, 1988 640, 1989 504 art. 33 let. c, 1991 362 ch. II 51 857
 appendice ch. 25 2611, 1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4
@@ -3019,18 +3052,18 @@ Loi fédérale
 
 832.20
 
-7. Loi fédérale du 19 décembre 1958 sur la circulation routière180
+7. Loi fédérale du 19 décembre 1958 sur la circulation routière185
 Art. 78
 Abrogé
 Art. 80
 ...
 
 8. Loi fédérale du 23 décembre 1959 sur l’utilisation pacifique de
-l’énergie atomique et la protection contre les radiations181
+l’énergie atomique et la protection contre les radiations186
 Art. 20, al. 1
 ...
 
-9. Loi du 13 mars 1964 sur le travail182
+9. Loi du 13 mars 1964 sur le travail187
 II. Hygiène et approbation des plans
 Art. 6
 ...
@@ -3043,13 +3076,13 @@ Art. 59
 Art. 60
 ...
 
-180
-181
+185
+186
 
 RS 741.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-182 RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+187 RS 822.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 47
 
@@ -3060,7 +3093,7 @@ Assurance-accidents
 Art. 61
 ...
 
-10. Loi fédérale du 21 mars 1969 sur le commerce des toxiques183
+10. Loi fédérale du 21 mars 1969 sur le commerce des toxiques188
 Art. 15, al. 4
 ...
 Art. 17, al. 2
@@ -3069,23 +3102,23 @@ Art. 27
 ...
 
 11. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite184
+faillite189
 Art. 219, al. 4, deuxième classe, let. c
 ...
 
-12. Code des obligations185
+12. Code des obligations190
 Art. 324b, al. 3
 ...
 Art. 327b, al. 3
 Abrogé
 
-183
+188
 
 [RO 1972 435, 1977 2249 ch. I 541, 1982 1676 annexe ch. 10, 1984 1122 art. 66 ch. 4,
 1985 660 ch. I 41, 1991 362 ch. II 403, 1997 1155 annexe ch. 4, 1998 3033 annexe ch. 7.
 RO 2004 4763 annexe ch. I, 2005 2293]
-184 RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-185 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
+189 RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+190 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
 
 48
 
@@ -3093,11 +3126,11 @@ Loi fédérale
 
 832.20
 
-13. Loi fédérale d’organisation judiciaire du 16 décembre 1943186
+13. Loi fédérale d’organisation judiciaire du 16 décembre 1943191
 Art. 129, al. 1, let. e
 ...
 
-14. Loi fédérale du 25 mars 1977 sur les explosifs187
+14. Loi fédérale du 25 mars 1977 sur les explosifs192
 Art. 23, al. 2
 ...
 Art. 30, al. 3
@@ -3107,7 +3140,7 @@ Art. 34
 Art. 40, al. 4
 ...
 
-186
+191
 
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
@@ -3121,7 +3154,7 @@ let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch.
 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7
 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719
 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1].
-187 RS 941.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+192 RS 941.41. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 49
 
