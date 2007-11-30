@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB)"
 short: "VSB"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20010801-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 120.72
 
 (VSB)
-vom 27. Juni 2001 (Stand am 31. Juli 2001)
+vom 27. Juni 2001 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 23 Absatz 1, 29 und 30 des Bundesgesetzes vom 21. März
-19971 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
+gestützt auf die Artikel 23 Absatz 1, 29 und 30 des Bundesgesetzes vom
+21. März 19971 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
 verordnet:
 
 1. Abschnitt: Gegenstand und Geltungsbereich
@@ -49,6 +49,7 @@ Einsatz privater Schutzdienste
 
 in Artikel 23 Absatz 2 BWIS genannten Bundesstellen können für ihre
 Schutzaufgaben private Schutzdienste beiziehen.
+
 2 Der Dienst kann private Schutzdienste einsetzen:
 
 a.
@@ -70,17 +71,17 @@ SR 120
 
 Sicherheit der Eidgenossenschaft
 
-3 Das Eidgenössische Justiz- und Polizeidepartement (Departement) legt die Anfor-
+3 ...2
 
-derungen an die privaten Schutzdienste fest, die diese für einen Einsatz beim Bund
-erfüllen müssen.
 Art. 4
 
 Sicherheitsbeauftragte
 
 1 Die zivilen Departemente, Gruppen und Ämter bezeichnen Sicherheitsbeauftragte
 
-und melden sie dem Dienst. Diesen Personen obliegen Sicherheitsaufgaben im Bereich von Personen- und Gebäudeschutz. Diese Sicherheitsaufgaben umfassen insbesondere:
+und melden sie dem Dienst. Diesen Personen obliegen Sicherheitsaufgaben im
+Bereich von Personen- und Gebäudeschutz. Diese Sicherheitsaufgaben umfassen
+insbesondere:
 a.
 
 Beratung und Unterstützung der Vorgesetzten aller Stufen in Sicherheitsfragen;
@@ -102,8 +103,10 @@ e.
 Beantragung und Koordination von Massnahmen und Kontrolle der Durchführung;
 
 f.
+
 Meldung von Ereignissen und Vorkommnissen an die vorgesetzten Stellen
 sowie an den Dienst.
+
 2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 (VBS) regelt seine Sicherheitsorganisation selber.
@@ -115,7 +118,9 @@ Verantwortlichkeiten für Sicherheitsmassnahmen
 
 der Sicherheitsmassnahmen wahrzunehmen und die Sicherheitsmassnahmen in ihrer
 Verwaltungseinheit durchzusetzen. Für die Durchführung der Sicherheitsmassnahmen sind die einzelnen Mitarbeiterinnen und Mitarbeiter verantwortlich.
-2 Bei Gefahr in Verzug kann der Dienst die unmittelbar notwendigen Sicherheitsmassnahmen zum Schutz von Personen und Gebäuden anordnen.
+2 Bei Gefahr in Verzug kann der Dienst die unmittelbar notwendigen Sicherheits-
+
+massnahmen zum Schutz von Personen und Gebäuden anordnen.
 
 3. Abschnitt: Aufgaben
 Art. 6
@@ -123,6 +128,8 @@ Art. 6
 Personenschutz im Inland
 
 1 Der Dienst sorgt für den Schutz folgender Personen:
+
+2
 
 2
 
@@ -143,11 +150,15 @@ d.
 
 völkerrechtlich geschützte Personen.
 
+Aufgehoben durch Art. 17 der V vom 31. Okt. 2007 über den Einsatz privater
+Sicherheitsfirmen, mit Wirkung seit 1. Dez. 2007 (SR 124).
+
 Sicherheitswesen in Bundesverantwortung
 
 120.72
 
 2 Er beurteilt die Gefährdung und bereitet Sicherheitsmassnahmen vor. Er ordnet die
+
 Massnahmen an und führt sie durch, soweit er in Gebäuden des Bundes eigenes Personal eingesetzt hat. Wenn das eigene Personal nicht genügend Schutz bieten kann,
 beauftragt er das zuständige Polizeikommando oder private Schutzdienste und koordiniert die Schutzmassnahmen, wenn mehrere Stellen beauftragt werden müssen.
 3 Ausserhalb der bundeseigenen Gebäude arbeitet er mit den zuständigen Polizei-
@@ -155,20 +166,25 @@ beauftragt er das zuständige Polizeikommando oder private Schutzdienste und koo
 kommandos zusammen oder beauftragt private Schutzdienste. Wenn mehrere Stellen
 beauftragt werden müssen, koordiniert der Dienst die Schutzmassnahmen und achtet
 darauf, dass die Ausführung dieser Massnahmen seinem Auftrag entspricht.
-4 Sind zum Schutz von Personen nach Absatz 1 Buchstaben b – d bauliche und tech-
+4 Sind zum Schutz von Personen nach Absatz 1 Buchstaben b–d bauliche und tech-
 
 nische Sicherheitsmassnahmen erforderlich, so berät der Dienst die gefährdeten Personen. Der Bund kann eine volle oder teilweise Übernahme der Kosten vornehmen.
-5 Private müssen die Kosten für Schutzmassnahmen im Rahmen von Anlässen, an
+5 Private müssen die Kosten für Schutzmassnahmen im Rahmen von Anlässen, an die
 
-die sie gefährdete Personen einladen, selber tragen; vorbehalten bleibt Artikel 4 Absatz 1 der Verordnung vom 1. Dezember 19992 über die finanziellen Leistungen an
-die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung).
+sie gefährdete Personen einladen, selber tragen; vorbehalten bleibt Artikel 4 Absatz 1
+der Verordnung vom 1. Dezember 19993 über die finanziellen Leistungen an die
+Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung).
 Art. 7
 
 Personenschutz im Ausland
 
 1 Der Dienst sorgt für den Schutz der Personen nach Artikel 6 Absatz 1 Buchstaben
 
-a–c auch im Ausland, wo er dies als notwendig erachtet. Er kann dazu bundeseigenes oder kantonales Personal einsetzen. Die Organisation des Schutzes der besonders gefährdeten, im Ausland weilenden Bediensteten des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des VBS obliegt dem entsprechenden Departement.
+a–c auch im Ausland, wo er dies als notwendig erachtet. Er kann dazu bundeseigenes
+oder kantonales Personal einsetzen. Die Organisation des Schutzes der besonders
+gefährdeten, im Ausland weilenden Bediensteten des Eidgenössischen Departements
+für auswärtige Angelegenheiten (EDA) und des VBS obliegt dem entsprechenden
+Departement.
 2 Das von den Kantonen für den Personenschutz im Ausland zur Verfügung gestellte
 
 Personal bleibt dienstrechtlich während des Einsatzes für den Bund dem eigenen
@@ -176,23 +192,13 @@ Kanton unterstellt. Operativ unterstehen die Polizeibeamten während des Einsatz
 der Weisungsbefugnis des Bundes
 3 Die Entschädigung der Kantone durch den Bund richtet sich nach Artikel 3 der
 
-BWIS-Abgeltungsverordnung3. Wird die Schwelle von Artikel 3 Absatz 1 der
+BWIS-Abgeltungsverordnung 4 . Wird die Schwelle von Artikel 3 Absatz 1 der
 BWIS-Abgeltungsverordnung nicht erreicht, vergütet der Bund den Kantonen die
-Gehaltskosten einschliesslich der Arbeitgeberbeiträge und der Prämien der
-obligatorischen Berufsunfallversicherung für die Dauer des Einsatzes. Der Bund
-übernimmt ebenfalls die während des Einsatzes entstehenden ordentlichen Auslagen
-und Aufwendungen.
-Art. 8
+Gehaltskosten einschliesslich der Arbeitgeberbeiträge und der Prämien der obligatorischen Berufsunfallversicherung für die Dauer des Einsatzes. Der Bund übernimmt
+ebenfalls die während des Einsatzes entstehenden ordentlichen Auslagen und Aufwendungen.
 
-Verantwortlichkeit des Bundes für Personal im Zusammenhang mit
-Personenschutz im Ausland
-
-1 Für Schäden, welche das Personal der Kantone in Ausübung der Tätigkeiten für
-
-den Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März
-
-2
 3
+4
 
 SR 120.6
 SR 120.6
@@ -203,13 +209,22 @@ SR 120.6
 
 Sicherheit der Eidgenossenschaft
 
-19584 über die Verantwortlichkeit des Bundes sowie seiner Behördenmitglieder und
-Beamten (Verantwortlichkeitsgesetz).
-2 Personenrisiken, die in unmittelbarem Zusammenhang mit der dienstlichen
-Tätigkeit im Ausland stehen, werden von den Kantonen versichert. Der Bund vergütet den Kantonen im gegenseitigen Einvernehmen die Kosten einer Versicherung
-für darüber hinausgehende besondere Risiken. Die Wahlbehörde wird ermächtigt,
-allfällige Zusatzversicherungen für das Bundespersonal abzuschliessen.
+Art. 8
 
+Verantwortlichkeit des Bundes für Personal im Zusammenhang mit
+Personenschutz im Ausland
+
+1 Für Schäden, welche das Personal der Kantone in Ausübung der Tätigkeiten für den
+
+Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März 19585
+über die Verantwortlichkeit des Bundes sowie seiner Behördenmitglieder und
+Beamten (Verantwortlichkeitsgesetz).
+2 Personenrisiken, die in unmittelbarem Zusammenhang mit der dienstlichen Tätig-
+
+keit im Ausland stehen, werden von den Kantonen versichert. Der Bund vergütet den
+Kantonen im gegenseitigen Einvernehmen die Kosten einer Versicherung für darüber
+hinausgehende besondere Risiken. Die Wahlbehörde wird ermächtigt, allfällige
+Zusatzversicherungen für das Bundespersonal abzuschliessen.
 Art. 9
 
 Gebäudeschutz
@@ -249,19 +264,12 @@ Bewachungsdienst und Alarmwesen
 
 anderer vom Bundesrat bezeichneter Verwaltungsgebäude. Im Bereich des Parlamentsgebäudes können die Eidgenössischen. Räte den Dienst mit dieser Aufgabe
 betrauen.
-2 Er betreibt eine Alarmzentrale (24h-Betrieb), welche die eingehenden Alarme an
-die zuständigen Interventionsstellen weiterleitet, die ersten Einsätze koordiniert und
-den Kontakt zu wichtigen Entscheidungsträgern sicherstellt.
+2 Er betreibt eine Alarmzentrale (24h-Betrieb), welche die eingehenden Alarme an die
 
-Art. 11
+zuständigen Interventionsstellen weiterleitet, die ersten Einsätze koordiniert und den
+Kontakt zu wichtigen Entscheidungsträgern sicherstellt.
 
-Ausweise für die Zutrittsberechtigung
-
-1 Personen, welche in Bundesgebäuden tätig sind oder solche regelmässig aufsu-
-
-chen, erhalten zum Nachweis ihrer Zutrittsberechtigung einen Ausweis. Dieser ist
-
-4
+5
 
 4
 
@@ -269,17 +277,25 @@ SR 170.32
 
 Sicherheitswesen in Bundesverantwortung
 
+Art. 11
+
 120.72
 
-beim Betreten der Gebäude auf Verlangen vorzuweisen. Der Dienst erlässt die erforderlichen Weisungen.
+Ausweise für die Zutrittsberechtigung
+
+1 Personen, welche in Bundesgebäuden tätig sind oder solche regelmässig aufsuchen,
+
+erhalten zum Nachweis ihrer Zutrittsberechtigung einen Ausweis. Dieser ist beim
+Betreten der Gebäude auf Verlangen vorzuweisen. Der Dienst erlässt die erforderlichen Weisungen.
 2 Der Dienst kann Verwaltungseinheiten von der Ausweispflicht befreien, wenn eine
 
 Personalidentifikation nicht erforderlich ist. Ausserdem kann er den Ämtern eine
 anderweitige Nutzung des Ausweises gestatten, insbesondere für die Erfassung der
 Arbeitszeit.
-3 Die für die Ausstellung des Personalausweises erforderlichen Daten werden von
-den Personaldiensten der betroffenen Verwaltungseinheiten geliefert. Alle Daten auf
-dem Personalausweis müssen dem Karteninhaber bekannt sein.
+3 Die für die Ausstellung des Personalausweises erforderlichen Daten werden von den
+
+Personaldiensten der betroffenen Verwaltungseinheiten geliefert. Alle Daten auf dem
+Personalausweis müssen dem Karteninhaber bekannt sein.
 4 Die Personaldienste der betroffenen Verwaltungseinheiten sind für die Abgabe und
 
 den Rückzug der Personalausweise und insbesondere für deren Rücknahme bei
@@ -294,11 +310,11 @@ Ausbildung
 
 1 In seinem Zuständigkeitsbereich bildet der Dienst Sicherheitsbeauftragte, weitere
 
-mit Sicherheitsaufgaben betraute Personen des Bundes sowie gefährdete Personen
-für den Eigenschutz aus.
-2 Für die Ausbildung von Personen, welche mit der Ausübung von Sicherheitsaufga-
+mit Sicherheitsaufgaben betraute Personen des Bundes sowie gefährdete Personen für
+den Eigenschutz aus.
+2 Für die Ausbildung von Personen, welche mit der Ausübung von Sicherheitsauf-
 
-ben betraut sind, kann der Dienst mit den Bundesstellen und kantonalen Stellen ein
+gaben betraut sind, kann der Dienst mit den Bundesstellen und kantonalen Stellen ein
 Ausbildungskonzept erarbeiten.
 
 4. Abschnitt: Informationsbearbeitung
@@ -326,29 +342,30 @@ d.
 Daten der verschiedenen Sicherheitsorgane, welche zur Ausarbeitung von
 Gefährdungsbeurteilungen erforderlich sind.
 
-2 Der Dienst führt eine ereignisbezogene Dokumentation sowie eine Datensammlung
-
-über gefährdete Personen, soweit es zur Erfüllung seiner Schutzaufgaben nötig ist.
-Daten aus öffentlich zugänglichen Quellen werden gelöscht, sobald sie zur Erfüllung
-der Schutzaufgaben nicht mehr benötigt werden. Daten über gefährdete Personen
-
 5
 
 120.72
 
 Sicherheit der Eidgenossenschaft
 
-werden zwei Jahre nach Erlöschen des Schutzbedarfs vernichtet. Die Verwendung
-der Datensammlung im Einzelnen regelt das Departement.
+2 Der Dienst führt eine ereignisbezogene Dokumentation sowie eine Datensammlung
+
+über gefährdete Personen, soweit es zur Erfüllung seiner Schutzaufgaben nötig ist.
+Daten aus öffentlich zugänglichen Quellen werden gelöscht, sobald sie zur Erfüllung
+der Schutzaufgaben nicht mehr benötigt werden. Daten über gefährdete Personen
+werden zwei Jahre nach Erlöschen des Schutzbedarfs vernichtet. Die Verwendung der
+Datensammlung im Einzelnen regelt das Eidgenössische Justiz- und Polizeidepartement.
 3 Der Dienst kann an Behörden, die Personenschutz- und Gebäudeschutzaufgaben
 
-erfüllen, sowie an private Schutzdienste personenbezogene Daten übermitteln, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+erfüllen, sowie an private Schutzdienste personenbezogene Daten übermitteln, soweit
+dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 Art. 14
 
 Geheimhaltungsvereinbarung
 
 Natürliche und juristische Personen, die als Geheimnisträger oder im Rahmen einer
-Auftragserteilung mit Informationen im Sinne von Artikel 2 Absatz 1 der Verordnung vom 10. Dezember 19905 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
+Auftragserteilung mit Informationen im Sinne von Artikel 2 Absatz 1 der Verordnung
+vom 10. Dezember 19906 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
 Art. 15
 
 Videoüberwachung und -aufzeichnung
@@ -356,39 +373,46 @@ Videoüberwachung und -aufzeichnung
 1 Der Dienst kann an öffentlichen und allgemein zugänglichen Orten Bildaufnahme-
 
 und Bildaufzeichnungsgeräte einsetzen, um Gefahren zu erkennen für Personen und
-ihre Sachen, für Gebäude des Bundes sowie für ausländische Vertretungen und internationale Organisationen, sofern diese mit der Aufzeichnung von Daten einverstanden sind.
-2 Der Dienst kann auf Veranlassung der Inhaber des Hausrechts bundeseigener Gebäude (Artikel 23 Absatz 2 BWIS) innerhalb dieser Gebäude Bildaufnahme- und
+ihre Sachen, für Gebäude des Bundes sowie für ausländische Vertretungen und
+internationale Organisationen, sofern diese mit der Aufzeichnung von Daten einverstanden sind.
+2 Der
+
+Dienst kann auf Veranlassung der Inhaber des Hausrechts bundeseigener
+Gebäude (Artikel 23 Absatz 2 BWIS) innerhalb dieser Gebäude Bildaufnahme- und
 Bildaufzeichnungsgeräte einsetzen, soweit dies zum Schutz der Gebäude und ihrer
 Benützer erforderlich ist.
+
 3 Sofern die Aufzeichnungen auf Bild- oder Datenträgern personenbezogene Daten
 
 enthalten, dürfen sie nur für die in Absatz 1 und 2 genannten Zwecke verwendet
 werden und müssen spätestens nach 24 Stunden vernichtet werden. Vorbehalten
-bleibt die Verwendung für ein straf- oder zivilrechtliches Verfahren. Die Aufzeichnungen sind zusammen mit der Anzeige oder der Klage den zuständigen Behörden
-zu übergeben.
+bleibt die Verwendung für ein straf- oder zivilrechtliches Verfahren. Die Aufzeichnungen sind zusammen mit der Anzeige oder der Klage den zuständigen Behörden zu
+übergeben.
 Art. 16
 
 Archivierung
 
 1 Nicht mehr benötigte Daten werden dem Bundesarchiv gemäss Bundesgesetz vom
 
-26. Juni 19986 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
+26. Juni 19987 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
 Archivierung angeboten.
-2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Unterlagen werden
 
-vernichtet.
-
-5
 6
+7
 
 6
 
-SR 172.015
+[AS 1991 44, 1999 2424 Art. 27 Ziff. 1. AS 2007 3401 Art. 22 Abs. 1 Bst. a]. Siehe heute:
+die Informationsschutzverordnung vom 4. Juli 2007 (SR 510.411).
 SR 152.1
 
 Sicherheitswesen in Bundesverantwortung
 
 120.72
+
+2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Unterlagen werden
+
+vernichtet.
 
 5. Abschnitt: Inkrafttreten
 Art. 17
