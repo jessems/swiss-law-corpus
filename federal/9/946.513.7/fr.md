@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
 title: "Ordonnance du 10 mars 2006 sur les émoluments du Service d’accréditation suisse (OEmol-Acc)"
 short: "OEmol-Acc"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20060401-fr-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20071201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les émoluments du Secrétariat d’Etat à l’économie
 dans le domaine de l’accréditation
 (Oem-Acc)
-du 10 mars 2006 (Etat le 28 mars 2006)
+du 10 mars 2006 (Etat le 1er décembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques
@@ -27,16 +27,25 @@ Objet et champ d’application
 
 1 La présente ordonnance régit les émoluments à verser lorsque le Secretariat d’Etat
 
-à l’économie (seco) prend une décision ou fournit des prestations de services qui
+à l’économie (SECO) prend une décision ou fournit des prestations de services qui
 relèvent du domaine de l’accréditation.
 2 Pour autant que la présente ordonnance n’en dispose pas autrement, les dispo-
 
 sitions de l’ordonnance générale du 8 septembre 2004 sur les émoluments2 sont applicables.
+Art. 1a3
+
+Régime des émoluments
+
+1 Quiconque occasionne une décision administrative du SECO ou a recours aux
+
+prestations du SECO doit payer un émolument.
+2 Le régime des émoluments vaut également pour les cantons et les communes.
+
 Art. 2
 
 Supplément sur les émolument
 
-Le seco peut percevoir les suppléments suivants sur les émoluments:
+Le SECO peut percevoir les suppléments suivants sur les émoluments:
 a.
 
 jusqu’à 50 % pour des travaux qui sont fournis sur demande d’urgence ou en
@@ -47,7 +56,20 @@ b.
 jusqu’à 100 % lorsqu’il s’agit de travaux qui sont effectués sut la base d’expériences acquises, et ce pour éviter que l’assujetti ne profite d’avantages
 indus par rapport aux assujettis précédents.
 
+RO 2006 975
+1
+RS 946.51
+2
+RS 172.041.1
+3
+Introduit par le ch I de l'O du 7 nov. 2007 (RO 2007 5757).
+
+1
+
+946.513.7
 Art. 3
+
+Commerce extérieur
 
 Débours
 
@@ -58,29 +80,18 @@ pour des dispositifs d’essai, des installations complémentaires, de la docume
 spéciale et des logiciels utilisables une seule fois.
 2 En cas de réutilisation les frais peuvent être partagés.
 
-RO 2006 975
-1
-RS 946.51
-2
-RS 172.041.1
-
-1
-
-946.513.7
 Art. 4
-
-Commerce extérieur
 
 Devis
 
-Le seco informe préalablement l’assujetti du montant des coûts à prévoir.
+Le SECO informe préalablement l’assujetti du montant des coûts à prévoir.
 Art. 5
 
 Factures partielles
 
-1 Le seco peut facturer des prestations partielles si les travaux s’étendent sur une du-
+1 Le SECO peut facturer des prestations partielles si les travaux s’étendent sur une
 
-rée assez longue.
+durée assez longue.
 2 Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée
 
 par la faute de l’assujetti, les émoluments déjà dus seront facturés.
@@ -125,9 +136,13 @@ Primes annuelles
 
 1 Pour les travaux administratifs effectués chaque année en faveur des organismes
 
-accrédités, le seco perçoit une prime annuelle notamment pour:
+accrédités, le SECO perçoit une prime annuelle notamment pour:
 
 2
+
+Emoluments du Secrétariat d'Etat à l'économie dans le domaine de l'accréditation
+
+946.513.7
 
 a.
 
@@ -142,17 +157,11 @@ c.
 
 le soutien et l’information des organismes accrédités.
 
-Emoluments du Secrétariat d'Etat à l'économie dans le domaine de l'accréditation
-
-946.513.7
-
 2 La prime annuelle est de:
 Francs
 
-a.
-
-pour les organismes d’inspection et de certification des produits et
-le personnel
+a.4 pour les organismes d’inspection et de certification des produits
+et les producteurs de matériaux de référence
 
 3500.–
 
@@ -168,9 +177,8 @@ pour les laboratoires d’essais de type B
 
 2200.–
 
-d.
-
-pour les laboratoires d’essais de type C
+d.5 pour les laboratoires d’essais de type C, les organisateurs d’essais
+d’aptitude et les organismes de certification de personnes
 
 2800.–
 
@@ -186,9 +194,13 @@ et pour chaque certificat valide supplémentaire
 
 20.–
 
-3 Les organisations ayant plusieurs des organismes visées à al. 2, let. a à d, bénéfi-
+2bis Les
 
-cient des rabais suivants:
+laboratoires d’étalonnage et d’essais, les organismes d’inspection et de
+certification des produits payent pour chaque site une prime annuelle additionnelle
+de 500 francs.6
+3 Les organisations ayant plusieurs des organismes visées à al. 2, let. a à d, bénéficient des rabais suivants:
+
 a.
 
 pour les organisations ayant deux organismes
@@ -212,6 +224,14 @@ Art. 9
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2006.
+
+4
+5
+6
+
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2007 (RO 2007 5757).
+Nouvelle teneur selon le ch. I de l'O du 7 nov. 2007 (RO 2007 5757).
+Introduit par le ch I de l'O du 7 nov. 2007 (RO 2007 5757).
 
 3
 

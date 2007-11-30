@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
 title: "Verordnung vom 10. März 2006 über die Gebühren der Schweizerischen Akkreditierungsstelle (GebV-Akk)"
 short: "GebV-Akk"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20060401-de-pdf-a.pdf"
+version: "2007-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-177-20071201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Wirtschaft im Bereich der Akkreditierung
 946.513.7
 
 (GebV-Akk)
-vom 10. März 2006 (Stand am 28. März 2006)
+vom 10. März 2006 (Stand am 1. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 des Bundesgesetzes vom 6. Oktober 19951 über
@@ -29,15 +29,25 @@ Gegenstand und Geltungsbereich
 
 1 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des
 
-Staatssekretariats für Wirtschaft (seco) auf dem Gebiet der Akkreditierung.
+Staatssekretariats für Wirtschaft (SECO) auf dem Gebiet der Akkreditierung.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
 mungen der Allgemeinen Gebührenverordnung vom 8. September 20042.
+Art. 1a3
+
+Gebührenpflicht
+
+1 Wer eine Verfügung des SECO veranlasst oder eine Dienstleistung des SECO
+
+beansprucht, muss eine Gebühr bezahlen.
+2 Die Gebührenpflicht gilt auch für Kantone und Gemeinden.
+
 Art. 2
 
 Gebührenzuschlag
 
-Das seco kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz erheben:
+Das SECO kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz
+erheben:
 a.
 
 bis zu 50 Prozent für Tätigkeiten, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden; und
@@ -47,7 +57,20 @@ b.
 bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige
 Person ohne Gebührenzuschlag im Vergleich zu Vorgängern einen ungerechtfertigten Gebührenvorteil hätte.
 
+AS 2006 975
+1
+SR 946.51
+2
+SR 172.041.1
+3
+Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
+
+1
+
+946.513.7
 Art. 3
+
+Aussenhandel
 
 Auslagen
 
@@ -56,27 +79,16 @@ Auslagen
 pflichtige Tätigkeit zusätzlich anfallen, namentlich Kosten für besondere Versuchsmaterialien, Zusatzeinrichtungen, Unterlagen und Software, die nur einmal verwendet werden können.
 2 Bei Wiederverwendung können die Kosten aufgeteilt werden.
 
-AS 2006 975
-1
-SR 946.51
-2
-SR 172.041.1
-
-1
-
-946.513.7
 Art. 4
-
-Aussenhandel
 
 Voranschlag
 
-Das seco unterrichtet die gebührenpflichtige Person vorgängig über die voraussichtlich anfallenden Kosten.
+Das SECO unterrichtet die gebührenpflichtige Person vorgängig über die voraussichtlich anfallenden Kosten.
 Art. 5
 
 Teilrechnungen
 
-1 Für länger dauernde Arbeiten kann das seco Teilleistungen in Rechnung stellen.
+1 Für länger dauernde Arbeiten kann das SECO Teilleistungen in Rechnung stellen.
 2 Verursacht
 
 die gebührenpflichtige Person einen Unterbruch oder Abbruch der
@@ -119,16 +131,20 @@ gestellt.
 3 Bei Abbruch des Akkreditierungsverfahrens bleibt die volle Einschreibegebühr
 
 geschuldet.
+
+2
+
+Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung
+
 Art. 8
+
+946.513.7
 
 Jahresgebühren
 
 1 Für jährlich wiederkehrende administrative Arbeiten zu Gunsten der akkreditierten
 
-Stellen erhebt das seco jährlich eine Gebühr, namentlich für:
-
-2
-
+Stellen erhebt das SECO jährlich eine Gebühr, namentlich für:
 a.
 
 die Nachführung der Dossiers der akkreditierten Stellen;
@@ -141,16 +157,11 @@ c.
 
 die Unterstützung und Information der akkreditierten Stellen.
 
-Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung
-
-946.513.7
-
 2 Die Jahresgebühr beträgt für:
 Franken
 
-a.
-
-Inspektions- und Zertifizierungsstellen für Produkte und Personal
+a.4 Inspektions- und Zertifizierungsstellen für Produkte sowie
+Hersteller von Referenzmaterialien
 
 3500.–
 
@@ -166,9 +177,8 @@ Prüfstellen Typ B
 
 2200.–
 
-d.
-
-Prüfstellen Typ C
+d.5 Prüfstellen Typ C, Anbieter von Eignungsprüfungen sowie
+Personalzertifizierungsstellen
 
 2800.–
 
@@ -184,6 +194,8 @@ und zusätzlich für jedes gültige Zertifikat der Stelle
 
 20.–
 
+2bis Kalibrier-, Prüf-, Inspektions- und Zertifizierungsstellen für Produkte bezahlen
+für jede Geschäftsstelle zusätzlich eine Jahresgebühr von Fr. 500.–.6
 3 Organisationen mit mehreren akkreditierten Stellen nach Absatz 2 Buchstaben a–d
 
 erhalten folgende Rabatte:
@@ -209,6 +221,14 @@ Art. 9
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2006 in Kraft.
+
+4
+5
+6
+
+Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5757).
 
 3
 
