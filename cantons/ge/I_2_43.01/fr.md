@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2006-06-15"
-source: "https://www.lexfind.ch/tolv/174113/fr"
+version: "2007-12-01"
+source: "https://www.lexfind.ch/tolv/174116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'exécution de la loi sur les prêteurs
 professionnels, les prêts d'argent et l'octroi de
 crédits
+(RPrêt)
 
 I 2 43.01
 
@@ -25,11 +26,11 @@ vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation,
 vu la loi sur les prêteurs professionnels, les prêts d'argent etl'octroi decrédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : loi cantonale),
 arrête :
 Art. 1 Conditions d'octroi
-1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de l'économie et de la santé, soit pour lui l'Office cantonal de l'inspection du
-commerce(ci-après : l'office) est compétent pour instruire et délivrer les demandes d'autorisation. Le département des institutions peut être chargé de recueillir des éléments
-d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation.(2)
-2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès de l'office,
-conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (2)
+1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après :
+le service) est compétent pour recevoir et instruire les demandes d'autorisation et délivrer les autorisations. Le département des institutions peut être chargé de recueillir des éléments
+d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation.(3)
+2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès du service,
+conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
 3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance sont respectées. Le requérant doit présenter un extrait du casier
 judiciaire central ainsi qu'une attestation de l'office des poursuites et faillites certifiant qu'aucun acte de défaut de biens n'a été délivré à son encontre.
 Art. 2 (2) Assurance responsabilité civile professionnelle et sûretés équivalentes
@@ -37,12 +38,12 @@ Les conditions prévues aux articles 7 et 7a de l'ordonnance doivent être respe
 Art. 3 Titulaire de l'autorisation
 1 L'autorisation est personnelle et non transmissible.
 2 Lorsque l'entreprise est exploitée sous la forme collective, l'autorisation est libellée au nom de toutes les personnes participant à la gestion des affaires. Nul ne peut devenir associé,
-administrateur, gérant, directeur ou fondé de pouvoir d'une entreprise déjà autorisée s'il n'est agréé en cette qualité par le Conseil d'Etat.
+administrateur, gérant, directeur ou fondé de pouvoir d'une entreprise déjà autorisée s'il n'est agréé en cette qualité par le service.(3)
 Art. 4 Locaux
 Toute personne ou entreprise autorisée en vertu du présent règlement doit disposer de locaux accessibles au public pendant les heures normalement consacrées aux affaires.
 Art. 5 Exercice et étendue de la surveillance
-1 L'office exerce la surveillance des activités des prêteurs professionnels et des courtiers en crédit, conformément à la loi fédérale et à son ordonnance. Dans ce but, il a libre accès aux
-locaux de l'entreprise pendant les heures normalement consacrées aux affaires. (2)
+1 Le service exerce la surveillance des activités des prêteurs professionnels et des courtiers en crédit, conformément à la loi fédérale et à son ordonnance. Dans ce but, il a libre accès
+aux locaux de l'entreprise pendant les heures normalement consacrées aux affaires.(3)
 2 Toutes les pièces se rapportant aux affaires traitées doivent lui être présentées sur simple réquisition.
 3 Sont compris sous le terme d'affaires traitées, au sens du présent article :
 a) les contrats en vue desquels des pourparlers sont engagés entre une personne déterminée et l'entreprise soumise à la surveillance;
@@ -51,21 +52,21 @@ c) les contrats déjà exécutés. Pour ceux-ci, les pièces doivent être conse
 libéré à l'égard de son cocontractant.
 4 Sont notamment compris sous le terme de pièces : la correspondance, les contrats, les reconnaissances de dettes, les actes de poursuite, les formules et conditions, ainsi que tous
 les documents annexes.
-Art. 6 (2) Comptabilité
-L'office a également accès en tout temps à la comptabilité de l'entreprise qui peut être astreinte à produire ses états financiers.
+Art. 6 (3) Comptabilité
+Le service a également accès en tout temps à la comptabilité de l'entreprise qui peut être astreinte à produire ses états financiers.
 Art. 7 Emoluments d'autorisation
-1 Conformément à l'article 1, alinéa 3, de la loi cantonale, l'office perçoit un émolument de 1 000 F, payable d'avance, pour l'octroi d'une autorisation officielle à un prêteur ou à un
-courtier en crédit.(2)
+1 Conformément à l'article 1, alinéa 3, de la loi cantonale, le service perçoit un émolument de 1000 F, payable d'avance, pour l'octroi d'une autorisation officielle à un prêteur ou à un
+courtier en crédit.(3)
 2 Pour chaque renouvellement d'autorisation, il est perçu un émolument de 250 F.
-Art. 8 (2) Emolument de surveillance
-1 En couverture des frais que comportent, pour l'office, les mesures de surveillance, il est perçu un émolument de 50 F à 500 F selon l'importance et la complexité du travail accompli.
-Le Conseil d'Etat peut, sur demande justifiée par l'office, autoriser un émolument supérieur conforme au principe juridique de la couverture des frais.
-2 L'office établit et notifie les bordereaux. Leur recouvrement a lieu conformément aux dispositions de l'article 40 de la loi d'application dans le canton de Genève de la loi fédérale sur
-la poursuite pour dettes et la faillite, du 16 mars 1912.
-Art. 9 (2) Recours
-Les décisions de l'office sont susceptibles de recours au Tribunal administratif dans les 30 jours.
-Art. 10(2) Peines de police
-Tout contrevenant aux dispositions du présent règlement est passible des peines prévues aux articles 4 et 5 de la loi cantonale, sans préjudice du retrait de l'autorisation pour les
+Art. 8 (3) Emolument de surveillance
+1 En couverture des frais que comportent, pour le service, les mesures de surveillance, il est perçu un émolument de 50 F à 500 F selon l'importance et la complexité du travail
+accompli. Le Conseil d'Etat peut, sur demande justifiée par le service, autoriser un émolument supérieur conforme au principe juridique de la couverture des frais.
+2 Le service établit et notifie les bordereaux. Leur recouvrement a lieu conformément aux dispositions de l'article 40 de la loi d'application dans le canton de Genève de la loi fédérale
+sur la poursuite pour dettes et la faillite, du 16 mars 1912.
+Art. 9 (3) Recours
+Les décisions du service sont susceptibles de recours au Tribunal administratif dans les 30 jours.
+Art. 10(3) Amende
+Tout contrevenant aux dispositions du présent règlement est passible de l'amende prévue aux articles 4 et 5 de la loi cantonale, sans préjudice du retrait de l'autorisation pour les
 prêteurs et courtiers en crédit concernés.
 Art. 11(2) Clause abrogatoire
 Le règlement concernant les abus en matière d'intérêt conventionnel ainsi que les prêteurs professionnels, les prêts d'argent et l'octroi de crédits, du 20 août 1958, est abrogé.
@@ -97,12 +98,13 @@ Entrée en vigueur
 03.06.2004
 15.06.2006
 
+17.10.2007
+
+01.12.2007
+
 Modifications :
 1. n. : 2/3-6
-2. n. : (d.: 9-12
+2. n. : (d.: 9-12 >> 10-13) 9;
 n.t. : 1/1-2, 2, 5/1, 6, 7/1, 8;
 a. : chap. I-V
-
-10-13) 9;
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 1/1, 1/2, 3/2, 5/1, 6, 7/1, 8, 9, 10
