@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20071201-it-pdf-a.pdf"
+version: "2007-12-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20071203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20071203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Assemblea federale
 171.10
 
 (Legge sul Parlamento, LParl)
-del 13 dicembre 2002 (Stato 1° dicembre 2007)
+del 13 dicembre 2002 (Stato 3 dicembre 2007)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettera g della Costituzione federale1;
@@ -330,11 +330,9 @@ b.
 
 i giudici da essa non eletti dei tribunali della Confederazione;
 
-c.
-
-il personale dell’Amministrazione federale centrale e decentralizzata, dei
-Servizi del Parlamento e dei tribunali della Confederazione, sempre che leggi speciali non dispongano altrimenti;
-
+c.6 il personale dell’Amministrazione federale centrale e decentralizzata, dei
+Servizi del Parlamento e dei tribunali della Confederazione, nonché i membri delle commissioni extraparlamentari con competenze decisionali, sempre
+che leggi speciali non dispongano altrimenti;
 d.
 
 i membri della direzione dell’esercito;
@@ -359,15 +357,21 @@ Procedura
 1 Se subentra un motivo d’incompatibilità secondo l’articolo 14 lettera a, l’interes-
 
 sato dichiara per quale delle due cariche opta.
-2 Se subentra un motivo d’incompatibilità secondo l’articolo 14 lettera b–f, il man-
 
-dato parlamentare dell’interessato decade sei mesi dopo l’accertamento dell’incompatibilità, sempre che nel frattempo non abbia cessato di esercitare l’altra funzione.
+6
+
+Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 3 dic. 2007
+(RU 2007 4129 4130; FF 2006 7351).
 
 5
 
 171.10
 
 Assemblea federale
+
+2 Se subentra un motivo d’incompatibilità secondo l’articolo 14 lettera b–f, il man-
+
+dato parlamentare dell’interessato decade sei mesi dopo l’accertamento dell’incompatibilità, sempre che nel frattempo non abbia cessato di esercitare l’altra funzione.
 
 Capitolo 3. Immunità e garanzia di partecipazione alle sessioni
 Art. 16
@@ -402,7 +406,7 @@ e autorizzazione di ulteriori provvedimenti investigativi
 1 Per
 
 togliere il segreto postale o il segreto delle telecomunicazioni a tenore
-dell’articolo 321ter del Codice penale6 è necessaria un’autorizzazione delle presidenze delle Camere se:
+dell’articolo 321ter del Codice penale7 è necessaria un’autorizzazione delle presidenze delle Camere se:
 a.
 
 si tratta di perseguire un reato commesso da un parlamentare;
@@ -419,8 +423,7 @@ investigativi o d’istruzione penale nei confronti di un parlamentare.
 
 essere richiesta, per il procedimento penale, l’autorizzazione dell’Assemblea federale, salvo che la procedura venga sospesa.
 4 L’incarcerazione è inammissibile senza l’autorizzazione dell’Assemblea federale.
-
-6
+7
 
 6
 
@@ -440,7 +443,7 @@ cessione dell’autorizzazione secondo l’articolo 18 richiede il consenso di a
 cinque membri.
 2 L’autorizzazione di togliere il segreto postale o il segreto delle telecomunicazioni
 può essere data soltanto se l’autorità competente approva l’ordine di effettuare la
-sorveglianza conformemente all’articolo 7 della legge federale del 6 ottobre 20007
+sorveglianza conformemente all’articolo 7 della legge federale del 6 ottobre 20008
 concernente la sorveglianza della corrispondenza postale e delle telecomunicazioni.
 
 Art. 20
@@ -484,7 +487,7 @@ importanti che contengono norme di diritto.
 norme di diritto o, sempre che autorizzata dalla Costituzione federale o dalla legge,
 emanarle sotto forma di ordinanza.
 
-7
+8
 
 RS 780.1
 
@@ -531,11 +534,11 @@ Finanze
 
 1 L’Assemblea federale stabilisce le spese e le uscite per investimenti nel preventivo
 
-e nelle relative aggiunte.8 Approva il consuntivo.
+e nelle relative aggiunte.9 Approva il consuntivo.
 2 A tal fine si avvale della forma del decreto federale semplice.
 3 Nei decreti di stanziamento, l’Assemblea federale specifica lo scopo e l’ammontare
 
-dei crediti. Vi può inoltre precisare le condizioni quadro d’impiego, i tempi d’attuazione del progetto e le modalità di resoconto da parte del Consiglio federale.9
+dei crediti. Vi può inoltre precisare le condizioni quadro d’impiego, i tempi d’attuazione del progetto e le modalità di resoconto da parte del Consiglio federale.10
 Art. 26
 
 Alta vigilanza
@@ -545,8 +548,8 @@ Alta vigilanza
 e dell’Amministrazione federale, dei Tribunali federali e di altri enti incaricati di
 compiti federali.
 
-8
 9
+10
 
 8
 
@@ -560,7 +563,7 @@ Legge sul Parlamento
 171.10
 
 2 Esercita l’alta vigilanza sulla gestione finanziaria nell’ambito dell’articolo 8 della
-legge federale del 28 giugno 196710 sul controllo federale delle finanze.
+legge federale del 28 giugno 196711 sul controllo federale delle finanze.
 3 L’Assemblea federale esercita l’alta vigilanza attenendosi ai seguenti criteri:
 
 a.
@@ -643,7 +646,7 @@ Singoli atti
 1 L’Assemblea federale emana singoli atti non sottostanti al referendum sotto forma
 
 di decreto federale semplice.
-10
+11
 
 RS 614.0
 
@@ -847,7 +850,7 @@ corredato di proposta.
 
 prendere visione delle domande nonché degli atti istruttori, giudiziari ed
 esecutivi.
-Art. 40a11
+Art. 40a12
 
 Commissione giudiziaria
 
@@ -858,7 +861,7 @@ destituzione dei giudici dei Tribunali della Confederazione.
 
 indicato il grado di occupazione, per quanto la legge consenta l’esercizio a tempo
 parziale della funzione di giudice.
-11
+12
 
 12
 
@@ -1070,10 +1073,10 @@ quali membri della Delegazione delle finanze (DelFin). La Delegazione si costitu
 2 La Delegazione delle finanze è incaricata dell’esame di dettaglio e della sorveglianza dell’intera gestione finanziaria.
 3 Le relazioni della Delegazione delle finanze con il Controllo federale delle finanze
 
-sono rette dagli articoli 14, 15 e 18 della legge federale del 28 giugno 196712 sul
+sono rette dagli articoli 14, 15 e 18 della legge federale del 28 giugno 196713 sul
 controllo federale delle finanze.
 
-12
+13
 
 RS 614.0
 
@@ -1175,9 +1178,11 @@ versione definitiva per la votazione finale.
 
 volontà dell’Assemblea federale. Bada affinché vi sia concordanza delle versioni
 nelle tre lingue ufficiali.
-3 La Commissione di redazione non procede a modifiche materiali. Se accerta lacu-
+3 La
 
-ne, imprecisioni o contraddizioni materiali, ne informa i presidenti delle Camere.
+Commissione di redazione non procede a modifiche materiali. Se accerta
+lacune, imprecisioni o contraddizioni materiali, ne informa i presidenti delle
+Camere.
 Art. 58
 
 Rettifiche dopo la votazione finale
@@ -1240,9 +1245,9 @@ Compiti e diritti
 parlamentari e sottostanno al segreto d’ufficio giusta l’articolo 8.
 5 I gruppi ricevono un contributo a copertura delle spese di segreteria. I particolari
 
-sono disciplinati dalla legge del 18 marzo 198813 sulle indennità parlamentari.
+sono disciplinati dalla legge del 18 marzo 198814 sulle indennità parlamentari.
 
-13
+14
 
 18
 
@@ -1343,10 +1348,12 @@ Collaborazione dell’Amministrazione federale
 1 Gli organi dell’Assemblea federale e, su loro mandato, i Servizi del Parlamento
 
 possono far capo, per l’adempimento dei loro compiti, ai servizi dell’Amministrazione federale.
-2 Le modalità di collaborazione sono stabilite d’intesa con il dipartimento competente o la Cancelleria federale.
-3 In caso di divergenze decide la Delegazione amministrativa, sentito il Consiglio
-federale.
+2 Le modalità di collaborazione sono stabilite d’intesa con il dipartimento compe-
 
+tente o la Cancelleria federale.
+3 In caso di divergenze decide la Delegazione amministrativa, sentito il Consiglio
+
+federale.
 Art. 69
 
 Diritto di polizia
@@ -1469,7 +1476,7 @@ Assemblea federale
 
 porti di gestione, consuntivi, reclami sollevati contro trattati intercantonali o contro
 trattati conclusi dai Cantoni con l’estero, conferimento della garanzia a costituzioni
-cantonali e programma di legislatura.14
+cantonali e programma di legislatura.15
 4 Terminata la prima deliberazione di dettaglio, nella Camera si procede alla vota-
 
 zione sul complesso. Non vi è votazione sul complesso se l’entrata in materia è
@@ -1520,7 +1527,7 @@ votazione sul complesso.
 
 le, hanno il diritto di proporre lo stralcio dal ruolo del disegno di legge prima ancora
 che si proceda alla votazione finale.
-14
+15
 
 22
 
@@ -1682,9 +1689,11 @@ Procedura in caso di divergenze
 
 le Camere, le decisioni discordanti di una Camera ritornano per decisione all’altra
 Camera, fintanto che sia raggiunta un’intesa.
-2 Dopo la prima deliberazione in ciascuna Camera, l’ulteriore deliberazione si re-
+2 Dopo
 
-stringe esclusivamente alle questioni per le quali non è stata raggiunta un’intesa.
+la prima deliberazione in ciascuna Camera, l’ulteriore deliberazione si
+restringe esclusivamente alle questioni per le quali non è stata raggiunta un’intesa.
+
 3 Una Camera può rivenire su altre questioni soltanto se necessario in seguito a
 
 nuove decisioni ovvero se le commissioni delle due Camere incaricate dell’esame
@@ -1748,7 +1757,7 @@ e di crediti aggiuntivi
 Se per il decreto federale sul preventivo della Confederazione o su un’aggiunta al
 medesimo viene respinta una proposta di conciliazione, prevale la decisione della
 terza deliberazione che prevede l’importo più basso.
-Art. 94a15
+Art. 94a16
 
 Appianamento delle divergenze in materia di programma
 di legislatura
@@ -1769,7 +1778,7 @@ Appianamento delle divergenze in casi speciali
 Se le decisioni divergenti delle due Camere si riferiscono a un oggetto nel suo complesso, la seconda decisione di reiezione da parte di una Camera è definitiva. Ciò
 vale in particolare per:
 
-15
+16
 
 26
 
@@ -2026,22 +2035,23 @@ c.
 l’elaborazione di un disegno di atto legislativo non può essere verosimilmente conseguita in modo più tempestivo di quanto consentito dalla via della
 mozione.
 
-3 La commissione esamina come un disegno di atto legislativo possa essere elabora-
+3 La commissione esamina come un disegno di atto legislativo possa essere elabo-
 
-to tempestivamente e correttamente da una commissione con i mezzi a disposizione.
+rato tempestivamente e correttamente da una commissione con i mezzi a disposizione.
+
+30
+
+Legge sul Parlamento
+
 Art. 111
+
+171.10
 
 Elaborazione di un progetto di atto legislativo
 
 1 Se si dà seguito all’iniziativa, la commissione competente della Camera in cui è
 
 stata depositata l’iniziativa elabora entro due anni un proprio progetto.
-30
-
-Legge sul Parlamento
-
-171.10
-
 2 Se non è membro della commissione, l’autore dell’iniziativa può partecipare alle
 
 sedute della commissione della propria Camera con voto consultivo durante l’elaborazione del progetto.
@@ -2059,7 +2069,7 @@ per ottenere tutte le informazioni giuridiche e tecniche necessarie per l’elab
 di un progetto di atto legislativo.
 2 Pone in consultazione il progetto preliminare e il relativo rapporto esplicativo
 
-secondo le disposizioni della legge del 18 marzo 200516 sulla consultazione.17
+secondo le disposizioni della legge del 18 marzo 200517 sulla consultazione.18
 3 Trasmette il suo rapporto e il suo progetto di atto legislativo che sottopone alla
 
 Camera simultaneamente al Consiglio federale, invitandolo ad esprimere il proprio
@@ -2094,8 +2104,8 @@ Trattazione del progetto di atto legislativo nelle Camere
 
 commissione della Camera prioritaria.
 
-16
 17
+18
 
 RS 172.061
 Nuovo testo giusta l’art. 12 n. 1 della L del 18 mar. 2005 sulla consultazione, in vigore
@@ -2373,7 +2383,7 @@ dell’Amministrazione federale, dei Tribunali federali e di altri enti incarica
 compiti federali sono trasmesse per risposta diretta alle Commissioni della gestione
 o delle finanze.
 
-Capitolo 8:18
+Capitolo 8:19
 Procedura in caso di reclamo contro trattati intercantonali
 o contro trattati conclusi dai Cantoni con l’estero
 Art. 129a
@@ -2392,7 +2402,7 @@ Principi
 1 L’Assemblea federale elegge a scrutinio segreto.
 2 Risultano eletti i candidati il cui nome figura su più della metà delle schede valide.
 
-18
+19
 
 36
 
@@ -2552,11 +2562,14 @@ legge attenendosi alle norme applicabili all’elezione del Consiglio federale.
 Capitolo 5: Conferma di elezioni
 Art. 140
 1 L’Assemblea federale procede alle conferme di elezioni demandatele per legge.
-2 Una commissione dell’Assemblea federale plenaria dà il proprio preavviso sul-
+2 Una
 
-l’elezione, eccettuata quella del segretario generale dell’Assemblea federale. La
-commissione può a tal fine sentire la persona interessata e una rappresentanza dell’organo che l’ha eletta. La commissione propone all’Assemblea federale plenaria di
-confermare o no l’elezione.
+commissione dell’Assemblea federale plenaria dà il proprio preavviso
+sull’elezione, eccettuata quella del segretario generale dell’Assemblea federale. La
+commissione può a tal fine sentire la persona interessata e una rappresentanza
+dell’organo che l’ha eletta. La commissione propone all’Assemblea federale plenaria
+di confermare o no l’elezione.
+
 3 L’Assemblea federale plenaria decide a scrutinio segreto, a maggioranza dei mem-
 
 bri votanti, circa la conferma o non conferma dell’elezione. In caso di mancata
@@ -2629,7 +2642,7 @@ della Confederazione
 
 1 Il Consiglio federale sottopone all’Assemblea federale:
 
-a.19 il disegno di preventivo della Confederazione;
+a.20 il disegno di preventivo della Confederazione;
 b.
 
 i disegni di aggiunte ordinarie al preventivo e crediti aggiuntivi, due mesi
@@ -2652,7 +2665,7 @@ dalla Delegazione delle finanze.
 4 Il Consiglio federale fa allestire entro il 30 giugno e il 30 settembre di ogni anno
 
 un calcolo approssimativo del risultato prevedibile dell’esercizio. Ne riferisce alle
-commissioni delle finanze.20
+commissioni delle finanze.21
 Art. 143
 
 Piano finanziario
@@ -2663,9 +2676,9 @@ concernente il piano finanziario relativo ai tre anni seguenti a quello del prev
 due mesi prima dell’inizio della sessione in cui dev’essere trattato.
 2 L’articolazione e il contenuto del piano finanziario assicurano la connessione tra
 
-pianificazione materiale e pianificazione finanziaria.21
-19
+pianificazione materiale e pianificazione finanziaria.22
 20
+21
 
 40
 
@@ -2686,7 +2699,7 @@ sessione successiva.
 3bis Se l’Assemblea federale accoglie una mozione concernente il piano finanziario,
 il Consiglio federale riferisce, in occasione del piano finanziario successivo, su come
 ha realizzato la mozione. Se si scosta da quanto indicato nella mozione, presenta una
-proposta motivata di togliere dal ruolo la mozione.22
+proposta motivata di togliere dal ruolo la mozione.23
 4 Il piano finanziario annuale scade all’inizio di ogni legislatura.
 
 Art. 144
@@ -2706,7 +2719,7 @@ governativa nell’anno considerato. Informa altresì sul conseguimento degli ob
 determinanti nell’anno in questione, sull’attuazione del programma di legislatura e
 del programma legislativo, nonché sullo stato degli indicatori rilevanti ai fini della
 valutazione generale della situazione e ai fini della verifica del conseguimento degli
-obiettivi. Eventuali deroghe, nonché progetti non pianificati devono essere motivati.23
+obiettivi. Eventuali deroghe, nonché progetti non pianificati devono essere motivati.24
 
 Art. 145
 
@@ -2717,7 +2730,7 @@ Trattazione del rapporto di gestione
 Consiglio federale sulla sua gestione.
 2 L’Assemblea federale approva questo rapporto mediante decreto federale semplice.
 
-Art. 14624
+Art. 14625
 
 Programma di legislatura
 
@@ -2726,10 +2739,10 @@ Programma di legislatura
 un messaggio sul programma di legislatura, con relativo disegno di decreto federale
 semplice.
 
-21
 22
 23
 24
+25
 
 Nuovo testo giusta l’art. 65 n. 1 della LF del 7 ott. 2005 sulle finanze della
 Confederazione, in vigore dal 1° mag. 2006 (RS 611.0).
@@ -2760,7 +2773,7 @@ all’Assemblea federale nel corso della legislatura (programma legislativo).
 sce il fabbisogno finanziario per la legislatura e mostra in che modo si prevede di
 coprirlo. Gli obiettivi e i provvedimenti del programma di legislatura e il piano
 finanziario di legislatura sono coordinati quanto a materia e durata.
-Art. 14725
+Art. 14726
 
 Trattazione del programma di legislatura
 
@@ -2803,7 +2816,7 @@ Trasmissione di messaggi e rapporti del Consiglio federale
 il più tardi quattordici giorni prima della seduta della commissione incaricata
 dell’esame preliminare.
 
-25
+26
 
 42
 
@@ -2912,7 +2925,7 @@ informa altresì sullo stato di realizzazione dei progetti e sul proseguimento d
 negoziati.
 3bis Il Consiglio federale consulta le commissioni competenti prima di applicare a
 titolo provvisorio un trattato internazionale la cui approvazione è di competenza
-dell’Assemblea federale.26
+dell’Assemblea federale.27
 4 In casi urgenti il Consiglio federale consulta i presidenti delle commissioni compe-
 
 tenti per la politica estera. I presidenti informano immediatamente le loro commissioni.
@@ -2930,14 +2943,14 @@ altri titolari di compiti federali, nonché di ottenere da essi qualsiasi docume
 informazione utile ai loro lavori.
 2 Possono raccogliere informazioni e ricevere documenti da persone e servizi esterni
 
-all’Amministrazione federale, sempreché necessario per l’esercizio dell’alta vigilanza. È applicabile per analogia il diritto di rifiutare la testimonianza in virtù dell’articolo 42 della legge federale del 4 dicembre 194727 di procedura civile federale.
+all’Amministrazione federale, sempreché necessario per l’esercizio dell’alta vigilanza. È applicabile per analogia il diritto di rifiutare la testimonianza in virtù dell’articolo 42 della legge federale del 4 dicembre 194728 di procedura civile federale.
 3 Le commissioni di vigilanza informano preventivamente il Consiglio federale sugli
 
 interrogatori di persone che gli sono subordinate. Sentono il Consiglio federale, a
 sua richiesta, prima di raccogliere informazioni presso persone o prima di farsi
 consegnare documenti.
-26
 27
+28
 
 44
 
@@ -2979,7 +2992,7 @@ interrogare persone in veste di testimoni.
 3 La Delegazione delle finanze riceve correntemente e regolarmente tutte le decisio-
 
 ni del Consiglio federale, corapporti inclusi.
-Art. 154a28
+Art. 154a29
 
 Ripercussioni delle inchieste della Delegazione delle Commissioni
 della gestione su altri procedimenti o indagini
@@ -2999,7 +3012,7 @@ dei due terzi di tutti i membri, la Delegazione delle Commissioni della gestione
 
 l’esecuzione di procedimenti giudiziari civili e amministrativi né di istruzioni preparatorie e procedimenti giudiziari in materia penale.
 
-28
+29
 
 Introdotto dal I n. I della LF del 17 dic. 2004, in vigore dal 1° mag. 2005
 (RU 2005 4793 4794; FF 2004 1271 1279).
@@ -3027,7 +3040,7 @@ essere interrogata soltanto in veste di persona informata sui fatti.
 
 persone informate sui fatti, sul loro diritto di non rispondere. È fatto salvo il diritto
 di non deporre secondo l’articolo 42 capoverso 1 della legge federale del 4 dicembre
-194729 di procedura civile federale.
+194730 di procedura civile federale.
 5 Gli interrogatori sono registrati su un supporto del suono ai fini della verbalizza-
 
 zione. I verbali sono presentati per firma alle persone interrogate.
@@ -3042,7 +3055,7 @@ Statuto delle persone al servizio della Confederazione
 zione in maniera veridica e completa, nonché a indicare qualsiasi documento utile.
 2 È applicabile per analogia il diritto di non deporre secondo l’articolo 42 capover-
 
-so 1 della legge federale del 4 dicembre 194730 di procedura civile federale.
+so 1 della legge federale del 4 dicembre 194731 di procedura civile federale.
 3 Alle persone al servizio della Confederazione non può derivare alcun pregiudizio
 
 da quanto abbiano veridicamente dichiarato a una commissione. Possono essere
@@ -3062,12 +3075,12 @@ Art. 158
 
 Raccomandazione all’autorità responsabile
 
-1 Nell’ambito dell’alta vigilanza, una commissione di vigilanza o una sua delegazio-
+1 Nell’ambito dell’alta vigilanza, una commissione di vigilanza o una sua delega-
 
-ne può rivolgere raccomandazioni all’autorità responsabile.
+zione può rivolgere raccomandazioni all’autorità responsabile.
 
-29
 30
+31
 
 46
 
@@ -3135,15 +3148,17 @@ b.
 
 rapporto di gestione (art. 144 cpv. 2 e 145 cpv. 2);
 
-c.
-
-relazioni delle commissioni con il Consiglio federale (titolo settimo, capitolo 2);
 47
 
 171.10
-d.
 
 Assemblea federale
+
+c.
+
+relazioni delle commissioni con il Consiglio federale (titolo settimo, capitolo 2);
+
+d.
 
 commissione parlamentare d’inchiesta (titolo nono).
 
@@ -3183,7 +3198,7 @@ Camera.
 lo 43 capoversi 1–3 e, per la procedura decisionale, l’articolo 92 capoversi 1 e 2.
 3 La commissione d’inchiesta dispone di una propria segreteria. Il personale necessa-
 
-rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni31.
+rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni32.
 Art. 165
 
 Procedura
@@ -3196,7 +3211,7 @@ indagini in conformità del suo mandato e della presente legge.
 giudiziaria alla commissione d’inchiesta.
 3 Sugli atti di procedura più importanti è steso processo verbale.
 
-31
+32
 
 48
 
@@ -3226,7 +3241,7 @@ testimoni.
 rifiutarsi di consegnare documenti. In questo caso, vengono interrogate dalla commissione d’inchiesta.
 5 All’assunzione delle prove si applicano per analogia gli articoli 42–48 e 51–54
 
-della legge federale del 4 dicembre 194732 di procedura civile federale, sempre che
+della legge federale del 4 dicembre 194733 di procedura civile federale, sempre che
 la presente legge non disponga altrimenti.
 Art. 167
 
@@ -3261,10 +3276,8 @@ di esprimersi e di proporre prove ulteriori.
 3 Contro le persone implicate non si possono usare prove che non sono state loro
 
 comunicate.
-4 La commissione d’inchiesta può consentire alle persone implicate, se ne fanno
 
-richiesta, di farsi patrocinare da un avvocato per l’intera procedura o per singole
-32
+33
 
 RS 273
 
@@ -3274,6 +3287,9 @@ RS 273
 
 Assemblea federale
 
+4 La commissione d’inchiesta può consentire alle persone implicate, se ne fanno
+
+richiesta, di farsi patrocinare da un avvocato per l’intera procedura o per singole
 sedute, qualora la protezione dei loro interessi legittimi sembri richiederlo. Il patrocinatore può unicamente proporre prove e porre domande completive.
 5 Chiuse le indagini e prima della presentazione del rapporto alle Camere, alle per-
 
@@ -3296,7 +3312,7 @@ documentazione.
 natura confidenziale delle sedute di commissione.
 3 Sulle domande di consultazione degli atti durante il termine di protezione secondo
 
-gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199833 decidono il
+gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199834 decidono il
 presidente e il vicepresidente della commissione d’inchiesta o, se essi non fanno più
 parte della Camera, il presidente e il vicepresidente della Delegazione delle Commissioni della gestione.
 Art. 170
@@ -3306,7 +3322,7 @@ Falsa testimonianza, falsa perizia
 1 Chiunque, come testimone, fa una falsa deposizione o, come perito, fa un falso
 
 accertamento o fornisce una falsa perizia nella procedura davanti alla commissione
-d’inchiesta è punito in conformità dell’articolo 307 del Codice penale34.
+d’inchiesta è punito in conformità dell’articolo 307 del Codice penale35.
 2 Chiunque, senza un motivo previsto dalla legge, si rifiuta di fare una dichiarazione
 
 o di consegnare un documento è punito in conformità dell’articolo 292 del Codice
@@ -3323,8 +3339,8 @@ Ripercussioni su altri procedimenti e indagini
 esclude che altre commissioni si occupino di chiarire ulteriormente i fatti menzionati
 nel mandato conferito alla commissione d’inchiesta.
 
-33
 34
+35
 
 50
 
@@ -3385,7 +3401,7 @@ in vigore della presente legge.
 
 Assemblea federale
 
-5. 35 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
+5. 36 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
 1 Alla Commissione giudiziaria compete la prima costituzione delle corti del Tri-
 
 bunale amministrativo federale.
@@ -3401,15 +3417,15 @@ Entrata in vigore
 3 Gli articoli 14, 15 e 61 entrano in vigore all’inizio della prima sessione che segue il
 
 rinnovo integrale del Consiglio nazionale successivo all’entrata in vigore della
-presente legge36. Allo stesso momento è abrogato l’articolo 18 della legge federale
-del 17 dicembre 197637 sui diritti politici (allegato n. II 1).
-Data dell’entrata in vigore: 1° dicembre 200338
-
-35
+presente legge37. Allo stesso momento è abrogato l’articolo 18 della legge federale
+del 17 dicembre 197638 sui diritti politici (allegato n. II 1).
+Data dell’entrata in vigore: 1° dicembre 200339
 
 36
+
 37
 38
+39
 
 52
 
@@ -3420,10 +3436,9 @@ I° giorno della sessione invernale del 2007.
 RS 161.1
 Dec. della Conferenza di coordinazione dell’AF del 16 set. 2003 (RU 2003 3593).
 
-171.10
-
 Legge sul Parlamento
 
+171.10
 Allegato
 (art. 172)
 
@@ -3432,45 +3447,49 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 26 marzo 193439 sulle garanzie;
+la legge federale del 26 marzo 193440 sulle garanzie;
 
 2.
 
-la risoluzione federale del 15 novembre 184840 sul giuramento da prestarsi
+la risoluzione federale del 15 novembre 184841 sul giuramento da prestarsi
 dalle supreme autorità federali;
 
 3.
 
-la legge del 23 marzo 196241 sui rapporti fra i Consigli. L’articolo 8septies
+la legge del 23 marzo 196242 sui rapporti fra i Consigli. L’articolo 8septies
 conserva la sua vigenza fino all’entrata in vigore dell’articolo 61 della legge
 sul Parlamento (art. 174 cpv. 3).
 
 II
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 17 dicembre 1976 42 sui diritti politici
+1. Legge federale del 17 dicembre 1976 43 sui diritti politici
 Art. 18
 Abrogato
 Art. 59
 ...
 
-2. Legge del 14 marzo 1958 43 sulla responsabilità
+2. Legge del 14 marzo 1958 44 sulla responsabilità
 Art. 1 cpv. 1 lett. a
 Abrogata
-Art. 2 cpv. 2
-...
-39
 40
 41
 42
+
 43
+44
 
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273
 all. n. I 414 , 2003 2133 all. n.3].
 [CS 1 431]
-RS 171.11
-RS 161.1. La modifica qui appresso é inserita nella L menzionata.
-RS 170.32. La modifica qui appresso é inserita nella L menzionata.
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
+688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360
+2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646
+1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1, 2003
+2119. RU 2003 3543 all. n. I 3].
+RS 161.1. La modifica qui appresso é inserita nella legge menzionata.
+RS 170.32. La modifica qui appresso é inserita nella legge menzionata.
 
 53
 
@@ -3478,13 +3497,15 @@ RS 170.32. La modifica qui appresso é inserita nella L menzionata.
 
 Assemblea federale
 
+Art. 2 cpv. 2
+...
 Art. 14 cpv. 1, 3 e 4
 ...
 3 Abrogato
 
 ...
 
-3. Legge federale del 21 marzo 1997 44 sull’organizzazione
+3. Legge federale del 21 marzo 1997 45 sull’organizzazione
 del Governo e dell’Amministrazione
 Art. 7a
 ...
@@ -3502,56 +3523,57 @@ Art. 62e
 ...
 Titolo prima dell’art. 62f
 ...
-Art. 62f
-...
 
-44
+45
 
 54
 
-RS 172.010. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 172.010. Le modifiche qui appresso sono inserite nella legge menzionata.
 
 Legge sul Parlamento
 
 171.10
 
+Art. 62f
+...
+
 4. Legge federale del 16 dicembre 1943 sull’organizzazione
 giudiziaria, legge sul Tribunale federale e legge del 4 ottobre 2002
 sul Tribunale penale federale
-a. Legge federale del 16 dicembre 194345 sull’organizzazione giudiziaria
+a. Legge federale del 16 dicembre 194346 sull’organizzazione giudiziaria
 Art. 5a
 ...
-b. Se la legge sul Tribunale federale46 prevista nel disegno di revisione totale
+b. Se la legge sul Tribunale federale47 prevista nel disegno di revisione totale
 dell’organizzazione giudiziaria federale sostituisce la legge federale
 del 16 dicembre 1943 sull’organizzazione giudiziaria, la legge sul Tribunale federale
-è completata con un articolo 10a del tenore seguente: 47
+è completata con un articolo 10a del tenore seguente: 48
 ...
-c. Legge del 4 ottobre 200248 sul Tribunale penale federale
+c. Legge del 4 ottobre 200249 sul Tribunale penale federale
 Art. 11a
 ...
 
-5. Codice penale 49
+5. Codice penale 50
 Art. 340 n. 1 comma 1
 ...
 
-45
-
 46
+
 47
 48
 49
+50
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art.
-36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504
-art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995
-1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997
-1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I
-2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n.
-3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003
-2133 all. n. 7 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7.
-RU 2006 1205 art. 131 cpv. 1].
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
+art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
+1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
+all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
+all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
+all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719,
+2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36
+n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 4557 all. n. II 1, 2004 1985
+all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
 RS 173.110
 Questo art. è diventato privo d’oggetto con l’art. 11 della L del 17 giu. 2005
 sul Tribunale federale.
@@ -3564,29 +3586,29 @@ RS 311.0. La modifica qui appresso é inserita nella L menzionata.
 
 Assemblea federale
 
-6. Procedura penale militare del 23 marzo 1979 50
+6. Procedura penale militare del 23 marzo 1979 51
 Art. 15a
 ...
 
-7. Legge federale del 6 ottobre 198951 sulle finanze della Confederazione
+7. Legge federale del 6 ottobre 198952 sulle finanze della Confederazione
 Art. 23 cpv. 2–4
 Abrogati
 Art. 27
 ...
 
-8. Legge federale del 21 giugno 193252 sull’alcool
+8. Legge federale del 21 giugno 193253 sull’alcool
 Art. 71 cpv. 3
 ...
 
-9. Decreto del 9 ottobre 199153 sul transito alpino
+9. Decreto del 9 ottobre 199154 sul transito alpino
 Art. 20 cpv. 3 secondo periodo
 …
 
-50
 51
-
 52
+
 53
+54
 
 56
 
@@ -3595,4 +3617,4 @@ RS 322.1. La modifica qui appresso é inserita nella L menzionata.
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
 RS 680. La modifica qui appresso é inserita nella L menzionata.
-RS 742.104. La modifica qui appresso é inserita nel D menzionato.
+RS 742.104. La modificazione qui appresso é stata inserita nella L menzionata.
