@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "2.5.5.1.1"
 title: "Regolamento della Cassa pensioni dei dipendenti dello Stato"
 lang: "it"
-version: "2005-10-07"
-source: "https://www.lexfind.ch/tolv/114834/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/114836/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21091"
 format: "pdf"
 ---
@@ -609,7 +609,7 @@ Sovrassicurazione e coordinamento con altre
 assicurazioni sociali (art. 19 Lcpd) 24)
 1
 Art. 14
-Di regola le prestazioni secondo la Legge federale sull’assicurazione vecchiaia, superstiti e
+Di regola le prestazioni secondo l a Legge federale sull’assicurazione vecchiaia, superstiti e
 invalidità, sull’assicurazione contro gli infortuni o secondo la Legge federale sull’assicurazione militare sono
 preminenti.
 2
@@ -850,16 +850,20 @@ compensato in misura proporzionale.
 Anticipo prestazioni d’invalidità (art. 29a Lcpd)
 Art. 19a36) Per la procedura di accertamento dell’invalidità, il calcolo delle prestazioni e la compensazione
 del supplemento sostitutivo AVS/AI versato, valgono le disposizioni dell’art. 19 del presente regolamento.
-Pensione alle vedove e agli orfani. Diritto
-(art. 35 Lcpd)
+Pensione al coniuge superstite,
+al partner registrato superstite e agli orfani
+(art. 35 Lcpd) 37)
 1
 Art. 20
-Il diritto e l’ammontare delle rendite alle vedove e agli orfani è stabilito al momento del decesso.
+Il diritto e l’ammontare delle rendite al coniuge superstite, al partner registrato superstite e agli
+orfani è stabilito al momento del decesso.38)
 2
+
+2
+
 Tuttavia e quale unica eccezione, il ﬁglio nato dopo la morte del padre ha diritto alla pensione, a contare
 dal giorno della nascita, alla condizione che la vedova era incinta alla morte del marito. Se il ﬁglio nasce
 entro i 300 giorni seguenti la morte del marito, si presume che la vedova era incinta alla morte del marito.
-
 Pensione vedovile (art. 37 Lcpd)
 1
 Art. 21
@@ -867,39 +871,43 @@ Per i pensionati al 31 dicembre 1994 la pensione vedovile è calcolata nella mis
 pensione di vecchiaia a 65 anni rispettivamente a 62 anni.
 2
 Per i pensionati prima del 1° novembre 1976 viene considerato il 40% dello stipendio assicurato.
-Rendita vedovile ex coniuge (art. 38 Lcpd)
+Rendita vedovile al coniuge superstite
+e al partner registrato superstite
+(art. 38 Lcpd) 39)
 1
-Art. 2237)
-L’ex coniuge dell’assicurato(a) o del pensionato(a) deceduto(a) deve comprovare direttamente
-alla Cassa il diritto alle prestazioni, producendo la seguente documentazione:
-a) l’atto di famiglia;
-b) la sentenza di divorzio;
+Art. 2240)
+L’ex coniuge superstite e l’ex partner registrato superstite dell’assicurato(a) o del
+pensionato(a) devono comprovare direttamente alla Cassa il diritto alle prestazioni, producendo la seguente
+documentazione:
+a) l’atto di famiglia o il certificato dell’unione domestica registrata;
+b) la sentenza di divorzio o la sentenza di scioglimento dell’unione domestica registrata;
 c)
 il documento attestante l’obbligo del versamento della pensione alimentare alla data del decesso
-dell’ex coniuge;
-d) le decisioni dell’Istituto delle assicurazioni sociali inerente alla rendita AVS/AI;
+dell’ex coniuge o dell’ex partner registrato;
+d) le decisioni inerenti il diritto alla rendita AVS/AI;
 e) eventuale altra documentazione necessaria su richiesta della Cassa.
 2
-In caso di riconoscimento in favore dell’ex coniuge superstite di una rendita AVS/AI, prima del veriﬁcarsi
-dell’evento, quest’ultime vanno aggiunte alla pensione alimentare versata dal defunto per determinare le
-prestazioni della Cassa.
+In caso di riconoscimento in favore dell’ex coniuge superstite o dell’ex partner registrato superstite di una
+rendita AVS/AI, prima del veriﬁcarsi dell’evento, quest’ultime vanno aggiunte alla pensione alimentare
+versata dal defunto per determinare le prestazioni della Cassa.
 3
-In ogni caso le prestazioni in favore dell’ex coniuge superstite non possono superare i 2/3 della pensione di
-vecchiaia del beneficiario primario.
+In ogni caso le prestazioni in favore dell’ex coniuge superstite o dell’ex partner registrato superstite non
+possono superare i 2/3 della pensione di vecchiaia del beneficiario primario.
 Pensione degli orfani (art. 40 Lcpd)
 1
 Art. 23
 Il diritto alla pensione orfani nasce in caso di decesso del padre o della madre. Per quanto non
 disciplinato dalla Lcpd e dal presente regolamento, per stabilire il diritto alla pensione d’orfano valgono le
-disposizioni in materia di rendita AVS/AI.38)
+disposizioni in materia di rendita AVS/AI.41)
 2
 Per lo stesso orfano non può essere assegnata una doppia pensione in particolare:
-a) se ambedue i coniugi sono deceduti = prestazione art. 40, cpv. 3 Lcpd sul guadagno assicurato più
-alto;
-b) se uno dei coniugi è deceduto e l’altro esplica attività lucrativa = prestazione art. 40, cpv. 1 Lcpd sul
-guadagno assicurato del defunto;
-c) se uno dei coniugi è deceduto e l’altro è al beneﬁcio di una rendita della Cassa = prestazione secondo
-l’art. 40, cpv. 1 Lcpd se superiore a quella dell’art. 22, cpv. 4 o dell’art. 25, cpv. 2 Lcpd.
+a) se ambedue i coniugi o ambedue i partner registrati sono deceduti = prestazione art. 40 cpv. 3 Lcpd
+sullo stipendio assicurato o determinante più alto;
+b) se uno dei coniugi o uno dei partner registrati è deceduto e l’altro esplica attività lucrativa = prestazione
+art. 40 cpv. 1 Lcpd sullo stipendio assicurato o determinante più alto del defunto;
+c) se uno dei coniugi o uno dei partner registrati è deceduto e l’altro è al beneﬁcio di una rendita della
+Cassa = prestazione secondo l’art. 40 cpv. 1 Lcpd se superiore a quella dell’art. 22 cpv. 4 Lcpd o
+dell’art. 25 cpv. 5 Lcpd.42)
 Capitolo IV
 Amministrazione della Cassa
 Commissione della Cassa (art. 42 Lcpd)
@@ -927,30 +935,30 @@ Presidente. Una convocazione straordinaria può essere chiesta dal/dalla Preside
 membri.
 2
 Le decisioni della Commissione della Cassa sono valide se sono presenti almeno sei rappresentanti dei
+
 datori di lavoro e sei rappresentanti del personale e dei pensionati.
 3
 In caso di impedimento, il membro è sostituito dal supplente. Il membro deve informare per tempo il
 supplente della sua assenza e ragguagliarlo sulle trattande previste all’ordine del giorno.
-4...39)
+4...43)
 Comitato (art. 42a Lcpd)
 1
 Art. 27
 Il Comitato si riunisce tutte le volte che le esigenze lo richiedono, su convocazione del/della
-
 Presidente o su richiesta di almeno tre membri.
 2
 L’Amministratore ha diritto di voto consultivo. Il Capo uﬃcio amministrazione è il segretario amministrativo
 del Comitato.
-3...40)
+3...44)
 Indennità
-Art. 27a41) 1Le indennità dei membri e dei supplenti della Commissione della Cassa e del Comitato, come
+Art. 27a45) 1Le indennità dei membri e dei supplenti della Commissione della Cassa e del Comitato, come
 pure quelle degli esperti, sono stabilite dalla Commissione della Cassa con apposito regolamento.
 2L’appartenenza dei dipendenti dello Stato alla Commissione della Cassa e al Comitato o la loro
 designazione quali esperti, non soggiace dell’autorizzazione dell’Autorità di nomina.
 Competenze della Commissione della Cassa
 (art. 43 Lcpd)
 1
-Art. 2842)
+Art. 2846)
 La Commissione della Cassa ﬁssa le modalità e le competenze di gestione del patrimonio
 della Cassa, mediante direttive interne separate.
 2
@@ -1002,9 +1010,10 @@ del certificato o della perizia.
 La Cassa non è tenuta a produrre estratti di certiﬁcati o perizie mediche, riservate le richieste di tribunali o
 autorità competenti a stabilire il diritto e l’ammontare delle prestazioni; in questi casi l’interessato libera
 esplicitamente la Cassa dal segreto d’ufficio.
+
 Art. 32
 
-...43)
+...47)
 
 Abrogazione, entrata in vigore (art. 64 e 65 Lcpd)
 1
@@ -1016,7 +1025,7 @@ vigore il 1° gennaio 1996.
 
 Pubblicato nel BU 1996, 155.
 
-Allegato44)1 al Regolamento della Cassa pensioni dei dipendenti dello Stato
+Allegato48)1 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Esempi di calcolo della prestazione di libero passaggio
 (art. 5 cpv. 3 Rcpd)
 Assicurato(a) A - con età inferiore a 48 anni al verificarsi dell’evento
@@ -1097,12 +1106,16 @@ Uomo: fr. 14'018.-x tasso di conversione 7.657
 
 Allegato 2 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Esempi di calcolo dello stipendio determinante
+
 I. Stipendio determinante per il calcolo della prestazione di libero passaggio
 Art. 5a cpv. 1 Rcpd
 
 Evento assicurato
 Data di nascita
 Iscrizione CPDS
+Anni acquisiti al 30.06.2005
+Anni acquisiti al 31.12.1999
+Anni non acquisiti al 30.06.2005
 
 Assicurato A - Iscritto alla Cassa pensioni prima del
 01.01.2000 con il compimento dei 48 anni prima del
@@ -1110,19 +1123,14 @@ Assicurato A - Iscritto alla Cassa pensioni prima del
 = 30.06.2005
 = 10.06.1950
 = 01.07.1990
-
-Anni acquisiti al 30.06.2005
-
 = 2000+2001+2002+2003+2004+2005
-
 = 6 anni
-
-Anni acquisiti al 31.12.1999
-Anni non acquisiti al 30.06.2005
-
 = 48 + 49 anni
+= 2 anni
 = 10 anni - 8 anni
+= 2 anni
 Totale
+= 10 anni
 
 Modalità di calcolo dello stipendio determinante al 100%
 - - Stipendi assicurati acquisiti
@@ -1132,10 +1140,6 @@ al 30.06.2005 (6 anni) = fr. 60'000+61'000+62'000+63'000+64'000+65'000
 - - Stipendi assicurati non acquisiti
 al 30.06.2005 (2 anni)
 = fr. 65'000 x 2 anni
-
-= 2 anni
-= 2 anni
-= 10 anni
 
 = fr. 375'000.-= fr. 118'000.-= fr. 130'000.-= fr. 623'000.-= fr. 62'300.--
 
@@ -1245,9 +1249,7 @@ fr.
 60'000+61'000+62'000+63'000+64'000+65'000
 - Stipendi assicurati non acquisiti
 al 31.12.1999 (4 anni)
-
 = fr. 59'000 x 4 anni
-
 Stipendio determinante al 30.06.2005
 
 = fr. 611'000 : 10
@@ -1258,30 +1260,27 @@ Stipendio determinante al 30.06.2005
 
 Allegato 2 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Art. 22 cpv. 1 Lcpd
-Evento assicurato
-Data di nascita
 
 Assicurato E - Iscritto alla Cassa pensioni dopo il 31.12.1999 con 48 anni non ancora
 compiuti alla data di iscrizione alla Cassa
+Evento assicurato
 = 01.07.2010
+Data di nascita
 = 15.06.1952
-
 Iscrizione CPDS
-Compimento 48 anni
-Anni acquisiti al 01.07.2010
-
 = 01.01.2000
+Compimento 48 anni
 = 15.06.2000
+Anni acquisiti al 01.07.2010
 = 2001+2002+2003+2004+2005+2006+2007+2008+2009+2010
 (10 anni periodo completo)
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2010 (10 anni)
-61'000+62'000+63'000+64'000+65'000+66'000+67'000+68'000+69'000+70'000
-Stipendio
+= fr. 655'000.61'000+62'000+63'000+64'000+65'000+66'000+67'000+68'000+69'000+70'000 Stipendio
 determinante
 al = fr. 655'000 : 10
-30.06.2010
+= fr. 65'500.-30.06.2010
 Art. 16 Rcpd
 
 Evento assicurato
@@ -1313,8 +1312,6 @@ al 30.06.2005
 al 31.12.2001
 = fr. 61'000 x 5 anni
 Stipendio determinante al 30.06.2005
-
-= fr. 655'000.= fr. 65'500.--
 
 = fr. 620 000 : 10
 
@@ -1464,32 +1461,47 @@ Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
 
 37)
 
-Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
 
 38)
 
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
 
 39)
 
-Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
 
 40)
-
-Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
-
+Art. modiﬁcato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699; precedente modiﬁca:
+BU 2001, 136.
 41)
 
-Art. introdotto dal R.9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
 
 42)
 
-Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
 
 43)
 
-Art. abrogato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
 
 44)
+
+Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+
+45)
+
+Art. introdotto dal R.9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+
+46)
+
+Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
+47)
+
+Art. abrogato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
+48)
 
 Allegato 1 e 2 introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 144.
