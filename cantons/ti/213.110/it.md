@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.110"
 title: "Regolamento d’applicazione della Legge sull’organizzazione e la procedura in materia di tutele e curatele dell’8 marzo 1999"
 lang: "it"
-version: "2006-10-13"
-source: "https://www.lexfind.ch/tolv/122895/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/122898/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22136"
 format: "pdf"
 ---
@@ -214,7 +214,8 @@ cpv.2, 318 segg., 368, 392 cvp.2 CCS) ed eseguire quelle ordinate dal giudice de
 protezione dell’unione coniugale (art. 315a CCS);
 p) decidere delle relazioni personali dei ﬁgli con i genitori o terzi che non esercitano l’autorità o la custodia
 parentale (art. 275 CCS) e della loro modiﬁca dopo il divorzio o la separazione legale pronunciata dal
-giudice (art. 134 CCS);
+giudice (art. 134 CCS), o in caso di sospensione della vita comune o di scioglimento dell’unione
+domestica registrata (art. 27 LUD);8)
 q) attribuire l’autorità parentale comune in caso di richiesta congiunta dei genitori non coniugati (art. 298a
 cpv.1 CCS), decidere della modiﬁca dell’attribuzione dell’autorità parentale tra genitori consenzienti,
 trasferire l’autorità parentale al padre (art. 298 cpv.2 CCS), chiedere al giudice la modiﬁca
@@ -245,7 +246,7 @@ La Commissione tutoria e l’autorità di vigilanza sulle tutele hanno accesso a
 Movpop dove necessario per l’esercizio delle proprie funzioni.
 Autorità di vigilanza
 1. Designazione art. 2 cpv.2 LT
-Art. 108)
+Art. 109)
 L’Uﬃcio di vigilanza sulle tutele della Sezione degli enti locali è l’autorità di cui all’art. 2 cpv. 2
 della legge.
 2. Competenze Vigilanza in genere
@@ -254,11 +255,12 @@ L’autorità di vigilanza è competente per:
 a) consigliare ed assistere le commissioni tutorie e, ove necessario, impartire le necessarie istruzioni;
 b) ispezionare gli atti ed i registri di tutela o curatela presso gli uffici delle commissioni tutorie regionali;
 c) studiare e proporre all’autorità competente le norme o eventuali modifiche di norme;
-d) vigilare ad un’applicazione regolare ed uniforme delle norme in materia di tutele e curatele;
 
+d)
 e)
 f)
 
+vigilare ad un’applicazione regolare ed uniforme delle norme in materia di tutele e curatele;
 decidere in caso di conflitto o contestazione tra commissioni tutorie;
 sostituirsi nelle decisioni alle commissioni tutorie o al tutore ove l’opera, l’inazione, il conﬂitto d’interessi
 o, in generale, le circostanze lo impongono;
@@ -292,7 +294,7 @@ di mancata conferma, il mandato si intende rinnovato di anno in anno.
 Ufficio del tutore ufficiale art. 4 LT
 1
 Art. 14
-L’Ufficio del tutore ufficiale è attribuito al Dipartimento della sanità e della socialità. 9)
+L’Ufficio del tutore ufficiale è attribuito al Dipartimento della sanità e della socialità. 10)
 2
 Il tutore uﬃciale non può invocare i motivi di dispensa previsti dall’art. 383 cifre 1, 3 e 4 CCS, può tuttavia
 contestare la nomina (art. 388 CCS) per violazione del principio di sussidiarietà del suo uﬃcio rispetto al
@@ -333,11 +335,9 @@ a) annualmente l’1% del reddito lordo del pupillo e
 b) il 2‰ della sostanza attiva netta.
 3
 Se la remunerazione calcolata in base al capoverso precedente appare eccessiva tenuto conto del lavoro
+
 svolto, l’autorità tutoria può, con decisione motivata, ridurla proporzionalmente.
 4
-
-4
-
 Per le trasferte con autoveicoli viene riconosciuta un’indennità di fr. 0.55/Km; per le altre il costo del
 biglietto di seconda classe dei mezzi di trasporto pubblici e, ove indicato dal criterio di economicità,
 eventuali abbonamenti.
@@ -418,11 +418,9 @@ Rendiconti art. 413 cpv.2 CCS
 Art. 24
 Ogni anno, entro la ﬁne del mese di febbraio, il tutore o curatore deve presentare alla
 commissione tutoria il rapporto morale e/o il rendiconto ﬁnanziario. Per giustiﬁcati motivi la commissione
+
 tutoria può accordare una proroga.
 2
-
-2
-
 Il tutore o curatore deve sottoporre i rapporti al pupillo che ha compiuto i sedici anni per esame e ﬁrma.
 Ove ciò non fosse possibile ne darà motivazione e la commissione tutoria ne prenderà atto a verbale.
 3
@@ -481,8 +479,12 @@ Cpv. modificato dal R 6.4.2004; in vigore dal 9.4.2004 - BU 2004, 172.
 
 8)
 
-Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
+Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
 
 9)
+
+Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412.
+
+10)
 Cpv. modiﬁcato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 412; precedente
 modifica: BU 2002, 76.
