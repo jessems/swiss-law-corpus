@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut des Internationalen Gerichtshofs vom 26. Juni 1945"
 lang: "de"
-version: "2004-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20041203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20041203-de-pdf-a.pdf"
+version: "2007-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ format: "pdf"
 
 Statut des Internationalen Gerichtshofs
 vom 26. Juni 1945
-Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 19482
+Von der Bundesversammlung genehmigt am 12. März 19482
+Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1948
 In Kraft getreten für die Schweiz am 28. Juli 1948
 
-(Stand am 15. Februar 2005)
+(Stand am 7. Dezember 2007)
 
 Art. 1
 Der durch die Satzung der Vereinten Nationen3 als richterliches Hauptorgan der
@@ -35,8 +36,7 @@ Art. 3
 1. Der Gerichtshof besteht aus fünfzehn Mitgliedern. Er darf nicht mehr als einen
 Angehörigen des gleichen Staates zählen.
 2. Eine Person, die als Angehörige von mehr als einem Staat betrachtet werden
-kann, gilt im Hinblick hierauf als Angehörige desjenigen Staates, in dem sie
-gewöhnlich ihre bürgerlichen und politischen Rechte ausübt.
+kann, gilt im Hinblick hierauf als Angehörige desjenigen Staates, in dem sie gewöhnlich ihre bürgerlichen und politischen Rechte ausübt.
 Art. 4
 1. Die Mitglieder des Gerichtshofs werden, den nachstehenden Bestimmungen
 gemäss, durch die Generalversammlung und durch den Sicherheitsrat aus einer von
@@ -47,7 +47,7 @@ AS 1948 1048; BBl 1947 II 510
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
-Siehe den im Anschluss an dieses Statut veröffentlichten BB vom 12. März 1948.
+AS 1948 1045
 3
 SR 0.120
 
@@ -58,9 +58,7 @@ SR 0.120
 Regelung internationaler Streitigkeiten
 
 2. Was die im Ständigen Schiedshof nicht vertretenen Mitglieder der Vereinten
-Nationen anbelangt, so werden die Kandidaten durch die von ihren Regierungen
-bezeichneten nationalen Gruppen aufgestellt. Diese Gruppen werden unter den
-gleichen Bedingungen, wie sie in Artikel 44 des Haager Abkommens von 19074 zur
+Nationen anbelangt, so werden die Kandidaten durch die von ihren Regierungen bezeichneten nationalen Gruppen aufgestellt. Diese Gruppen werden unter den gleichen Bedingungen, wie sie in Artikel 44 des Haager Abkommens von 19074 zur
 friedlichen Erledigung internationaler Streitfälle für die Mitglieder des Ständigen
 Schiedshofs vorgesehen sind, bestellt.
 3. Fehlt eine besondere Vereinbarung, so wird die Generalversammlung auf Empfehlung des Sicherheitsrats die Bedingungen festsetzen, unter denen ein Staat, der
@@ -69,8 +67,7 @@ sein, an der Wahl der Mitglieder des Gerichtshofs teilnehmen kann.
 Art. 5
 1. Mindestens drei Monate vor der Wahl ladet der Generalsekretär der Vereinten
 Nationen die Mitglieder des Ständigen Schiedshofs, die den Staaten angehören, die
-Teilnehmer am vorliegenden Statut sind, sowie die gemäss Artikel 4 Ziffer 2
-bezeichneten Mitglieder der nationalen Gruppen ein, innerhalb einer gegebenen Frist
+Teilnehmer am vorliegenden Statut sind, sowie die gemäss Artikel 4 Ziffer 2 bezeichneten Mitglieder der nationalen Gruppen ein, innerhalb einer gegebenen Frist
 durch die nationalen Gruppen Personen in Vorschlag zu bringen, die in der Lage
 sind, das Amt eines Mitglieds des Gerichtshofs zu versehen.
 2. Eine Gruppe darf nicht mehr als vier Personen vorschlagen, worunter höchstens
@@ -120,18 +117,16 @@ Bleiben nach der ersten Wahlversammlung noch Sitze frei, so wird auf die gleiche
 Art und Weise zu einer zweiten und, wenn nötig, zu einer dritten geschritten.
 Art. 12
 1. Bleiben nach der dritten Wahlversammlung noch Sitze frei, so kann jederzeit, auf
-das Ansuchen entweder der Generalversammlung oder des Sicherheitsrats, eine
-Vermittlungskommission von sechs Mitgliedern bestellt werden, von denen drei von
-der Generalversammlung und drei vom Sicherheitsrat zu ernennen sind, mit dem
-Auftrag, mit absolutem Mehr für jeden freien Sitz der Generalversammlung und dem
+das Ansuchen entweder der Generalversammlung oder des Sicherheitsrats, eine Vermittlungskommission von sechs Mitgliedern bestellt werden, von denen drei von der
+Generalversammlung und drei vom Sicherheitsrat zu ernennen sind, mit dem Auftrag, mit absolutem Mehr für jeden freien Sitz der Generalversammlung und dem
 Sicherheitsrat einen Kandidaten vorzuschlagen, über dessen Ernennung Generalversammlung und Sicherheitsrat getrennt entscheiden.
 2. Die Vermittlungskommission kann durch einstimmigen Beschluss auf ihre Liste
 alle diejenigen Personen aufnehmen, welche die gestellten Bedingungen erfüllen,
 selbst wenn sie nicht auf der in Artikel 7 vorgesehenen Liste der Vorgeschlagenen
 eingetragen sind.
-3. Stellt die Vermittlungskommission fest, dass es ihr nicht gelingt, die Wahl
-sicherzustellen, so werden die schon gewählten Mitglieder des Gerichtshofs innerhalb einer vom Sicherheitsrat festzusetzenden Frist die vakanten Sitze besetzen,
-indem sie die Wahl unter denjenigen Personen treffen, die entweder in der Generalversammlung oder im Sicherheitsrat Stimmen erhalten haben.
+3. Stellt die Vermittlungskommission fest, dass es ihr nicht gelingt, die Wahl sicherzustellen, so werden die schon gewählten Mitglieder des Gerichtshofs innerhalb
+einer vom Sicherheitsrat festzusetzenden Frist die vakanten Sitze besetzen, indem
+sie die Wahl unter denjenigen Personen treffen, die entweder in der Generalversammlung oder im Sicherheitsrat Stimmen erhalten haben.
 4. Im Falle von Stimmengleichheit unter den Richtern entscheidet die Stimme des
 ältesten von ihnen.
 
@@ -161,13 +156,11 @@ Art. 15
 Das an Stelle eines Mitgliedes, dessen Mandat noch nicht abgelaufen ist, gewählte
 Mitglied des Gerichtshofs beendigt die Amtsperiode seines Vorgängers.
 Art. 16
-1. Die Mitglieder des Gerichtshofs dürfen weder ein politisches noch ein administratives Amt bekleiden, noch sich irgendeiner anderen Tätigkeit beruflicher Art
-widmen.
+1. Die Mitglieder des Gerichtshofs dürfen weder ein politisches noch ein administratives Amt bekleiden, noch sich irgendeiner anderen Tätigkeit beruflicher Art widmen.
 2. Bestehen Zweifel, so entscheidet der Gerichtshof.
 Art. 17
 1. Die Mitglieder des Gerichtshofs dürfen weder die Funktionen eines Agenten
-noch eines Rechtsbeistandes oder eines Anwaltes in irgendeiner Angelegenheit
-ausüben.
+noch eines Rechtsbeistandes oder eines Anwaltes in irgendeiner Angelegenheit ausüben.
 2. Sie dürfen an der Behandlung keiner Angelegenheit teilnehmen, mit der sie sich
 früher als Agenten, Rechtsbeistände oder Anwälte einer der Parteien, als Mitglieder
 eines nationalen oder internationalen Gerichtshofs, einer Untersuchungskommission
@@ -231,8 +224,7 @@ Gerichtshofs vorsehen, dass je nach den Umständen und der Reihenfolge nach eine
 oder mehrere Richter von der Teilnahme befreit werden können.
 3. Neun Richter genügen zur Bildung des Gerichtshofs.
 Art. 26
-1. Der Gerichtshof kann zu jeder Zeit eine oder mehrere, je nach seiner Entscheidung aus drei oder mehr Richtern zusammengesetzte Kammern einsetzen, um
-bestimmte Arten von Angelegenheiten zu entscheiden, zum Beispiel solche, die sich
+1. Der Gerichtshof kann zu jeder Zeit eine oder mehrere, je nach seiner Entscheidung aus drei oder mehr Richtern zusammengesetzte Kammern einsetzen, um bestimmte Arten von Angelegenheiten zu entscheiden, zum Beispiel solche, die sich
 auf die Arbeit, den Transit und Verkehr beziehen.
 2. Der Gerichtshof kann jederzeit eine Kammer zur Entscheidung einer bestimmten
 Angelegenheit einsetzen. Die Zahl der Richter dieser Kammer wird vom Gerichtshof
@@ -244,17 +236,16 @@ Jedes von einer der in den Artikeln 26 und 29 vorgesehenen Kammern ausgesprochen
 Art. 28
 Die in den Artikeln 26 und 29 vorgesehenen Kammern können, mit Zustimmung der
 Parteien, anderswo als im Haag tagen und ihre Tätigkeit ausüben.
-Art. 29
-Zum Zwecke der raschen Erledigung der Angelegenheiten bestellt der Gerichtshof
-jährlich eine Kammer von fünf Richtern, die berufen sind, auf Ansuchen der Par6
+
+6
 
 Statut des Internationalen Gerichtshofes
 
 0.193.501
 
-teien in abgekürzten Verfahren zu entscheiden. Überdies werden zwei Richter
-bezeichnet, die einen an der Teilnahme an einer Sitzung verhinderten Richter zu
-ersetzen hätten.
+Art. 29
+Zum Zwecke der raschen Erledigung der Angelegenheiten bestellt der Gerichtshof
+jährlich eine Kammer von fünf Richtern, die berufen sind, auf Ansuchen der Parteien in abgekürzten Verfahren zu entscheiden. Überdies werden zwei Richter bezeichnet, die einen an der Teilnahme an einer Sitzung verhinderten Richter zu ersetzen hätten.
 Art. 30
 1. Der Gerichtshof setzt durch ein Reglement fest, in welcher Weise er seine Befugnisse ausübt. Er regelt namentlich sein Verfahren.
 2. Das Reglement des Gerichtshofs kann Beisitzer vorsehen, die an den Sitzungen
@@ -265,8 +256,7 @@ und Stimme bei Behandlung der dem Gerichtshof vorgelegten Angelegenheit.
 2. Hat eine der Parteien einen ihrer Staatsangehörigen im Gerichtshof, so kann jede
 andere Partei nach ihrer Wahl eine Person bezeichnen, die in der Eigenschaft eines
 Richters mitwirkt und die vorzugsweise aus dem Kreise derjenigen Personen zu
-nehmen ist, die gemäss den Bestimmungen der Artikel 4 und 5 in Vorschlag
-gekommen sind.
+nehmen ist, die gemäss den Bestimmungen der Artikel 4 und 5 in Vorschlag gekommen sind.
 3. Hat keine der Parteien einen ihrer Staatsangehörigen im Gerichtshof, so kann
 jede Partei die Bezeichnung eines Richters auf die in der vorhergehenden Ziffer
 bezeichnete Art und Weise vornehmen.
@@ -284,8 +274,6 @@ die in den Artikeln 2, 17 Absatz 2, 20 und 24 dieses Statuts aufgestellten Bedin
 Art. 32
 1. Die Mitglieder des Gerichtshofs erhalten eine Jahresbesoldung.
 2. Der Präsident erhält eine besondere jährliche Zulage.
-3. Der Vizepräsident erhält eine besondere Zulage für jeden Tag, wo er das Amt des
-Präsidenten ausübt.
 
 7
 
@@ -293,10 +281,12 @@ Präsidenten ausübt.
 
 Regelung internationaler Streitigkeiten
 
+3. Der Vizepräsident erhält eine besondere Zulage für jeden Tag, wo er das Amt des
+Präsidenten ausübt.
 4. Die in Anwendung von Artikel 31 bezeichneten Richter, die nicht Mitglieder des
 Gerichtshofs sind, erhalten eine Entschädigung für jeden Tag, wo sie ihr Amt ausüben.
 5. Diese Besoldungen, Zulagen und Entschädigungen werden von der Generalversammlung festgesetzt. Sie können während der Amtsdauer nicht herabgesetzt werden.
-6. Die Besoldung des Gerichtsscheibers wird von der Generalversammlung auf
+6. Die Besoldung des Gerichtsschreibers wird von der Generalversammlung auf
 Antrag des Gerichtshofs festgesetzt.
 7. Ein Reglement, das der Genehmigung der Generalversammlung bedarf, setzt die
 Bedingungen fest, unter denen den Mitgliedern des Gerichtshofs und dem Gerichtsschreiber Ruhegehälter ausgerichtet werden, sowie die Bedingungen, unter denen
@@ -322,13 +312,13 @@ hievon und übermittelt ihr die Protokolle des gesamten schriftlichen Verfahrens
 Art. 35
 1. Der Gerichtshof steht den Staaten, die Teilnehmer an diesem Statut sind, offen.
 2. Die Bedingungen, unter denen er den übrigen Staaten offen steht, werden, unter
-Vorbehalt der besondern Bestimmungen der bestehenden Verträge, vom Sicherheitsrat festgesetzt, und zwar so, dass unter keinen Umständen für die Parteien Ungleichheiten daraus entstehen dürfen.
-8
+Vorbehalt der besondern Bestimmungen der bestehenden Verträge, vom Sicherheits8
 
 Statut des Internationalen Gerichtshofes
 
 0.193.501
 
+rat festgesetzt, und zwar so, dass unter keinen Umständen für die Parteien Ungleichheiten daraus entstehen dürfen.
 3. Tritt in einer Angelegenheit ein Staat als Partei auf, der nicht Mitglied der Vereinten Nationen ist, so setzt der Gerichtshof den von dieser Partei an die Kosten des
 Gerichtshofs zu entrichtenden Beitrag fest. Diese Bestimmung findet indessen nicht
 Anwendung, wenn jener Staat die Ausgaben des Gerichtshofs bestreiten hilft.
@@ -368,10 +358,7 @@ obligatorischen Gerichtsbarkeit des Internationalen Gerichtshofs für die Dauer 
 noch nicht abgelaufenen Frist und im Rahmen ihrer Bedingungen.
 6. Ist die Zuständigkeit des Gerichtshofs bestritten, so entscheidet der Gerichtshof
 über diese Frage.
-Art. 37
-Ist in einem bestehenden Vertrag oder in einer bestehenden Übereinkunft die Überweisung an ein vom Völkerbund zu errichtendes Gericht oder an den Ständigen
-Internationalen Gerichtshof vorgesehen, so bildet zwischen den Teilnehmern am
-vorliegenden Statut der Internationale Gerichtshof dieses Gericht.
+
 5
 6
 
@@ -384,13 +371,16 @@ SR 0.120
 
 Regelung internationaler Streitigkeiten
 
+Art. 37
+Ist in einem bestehenden Vertrag oder in einer bestehenden Übereinkunft die Überweisung an ein vom Völkerbund zu errichtendes Gericht oder an den Ständigen
+Internationalen Gerichtshof vorgesehen, so bildet zwischen den Teilnehmern am
+vorliegenden Statut der Internationale Gerichtshof dieses Gericht.
 Art. 38
 1. Der Gerichtshof, dessen Aufgabe es ist, die ihm unterbreiteten Streitigkeiten nach
 Völkerrecht zu entscheiden, wendet an:
 a.
 
-die internationalen Übereinkünfte, allgemeiner oder besonderer Natur, in
-denen von den streitenden Parteien ausdrücklich anerkannte Normen aufgestellt worden sind;
+die internationalen Übereinkünfte, allgemeiner oder besonderer Natur, in denen von den streitenden Parteien ausdrücklich anerkannte Normen aufgestellt worden sind;
 
 b.
 
@@ -423,17 +413,16 @@ und englischer Sprache treffen. In diesem Fall bestimmt der Gerichtshof gleichze
 andern Sprache als der französischen oder englischen durch die betreffende Partei.
 Art. 40
 1. Je nach dem im Einzelfall massgebenden Recht werden die Streitigkeiten beim
-Gerichtshof entweder durch Notifikation der Schiedsordnung oder durch eine Klageerhebung anhängig gemacht, die beide dem Gerichtsschreiber einzureichen sind; in
-beiden Fällen müssen der Streitgegenstand und die streitenden Parteien bezeichnet
-werden.
-2. Der Gerichtsschreiber teilt die Eingabe sofort allen Beteiligten mit.
-
-10
+Gerichtshof entweder durch Notifikation der Schiedsordnung oder durch eine Klage10
 
 Statut des Internationalen Gerichtshofes
 
 0.193.501
 
+erhebung anhängig gemacht, die beide dem Gerichtsschreiber einzureichen sind; in
+beiden Fällen müssen der Streitgegenstand und die streitenden Parteien bezeichnet
+werden.
+2. Der Gerichtsschreiber teilt die Eingabe sofort allen Beteiligten mit.
 3. Er gibt auch den Mitgliedern der Vereinten Nationen durch Vermittlung des
 Generalsekretärs davon Kenntnis, desgleichen den andern zum Gerichtshof zugelassenen Staaten.
 Art. 41
@@ -461,7 +450,6 @@ Art. 44
 Anwälte wendet sich der Gerichtshof unmittelbar an die Regierung des Staates, auf
 dessen Gebiet die Zustellung erfolgen soll.
 2. Das gleiche gilt, wenn es sich um Beweisaufnahmen an Ort und Stelle handelt.
-
 11
 
 0.193.501
@@ -470,8 +458,8 @@ Regelung internationaler Streitigkeiten
 
 Art. 45
 Die Verhandlungen werden vom Präsidenten und, wenn dieser dazu nicht in der
-Lage ist, durch den Vizepräsidenten geleitet; im Falle der Verhinderung beider
-Übernimmt der älteste anwesende Richter den Vorsitz.
+Lage ist, durch den Vizepräsidenten geleitet; im Falle der Verhinderung Beider
+übernimmt der älteste anwesende Richter den Vorsitz.
 Art. 46
 Die Sitzung ist öffentlich, wenn nicht der Gerichtshof anders beschliesst oder beide
 Parteien verlangen, dass das Publikum nicht zugelassen werden soll.
@@ -483,8 +471,7 @@ Der Gerichtshof erlässt Verfügungen betreffend die Leitung des Prozesses und d
 Festsetzung der Formen und der Fristen, innerhalb welcher jede Partei ihre Schlussanträge zu stellen hat; er trifft alle auf die Beweisaufnahme bezüglichen Massnahmen.
 Art. 49
 Der Gerichtshof kann, sogar vor jeder Verhandlung, von den Agenten die Vorlegung
-jeder Art von Dokumenten und irgendwelche Auskunft verlangen. Im Falle der
-Verweigerung wird davon Vormerk genommen.
+jeder Art von Dokumenten und irgendwelche Auskunft verlangen. Im Falle der Verweigerung wird davon Vormerk genommen.
 Art. 50
 Der Gerichtshof kann jederzeit irgendeine Person, eine Körperschaft, ein Büro, eine
 Kommission oder ein anderes Organ, deren Wahl ihm freisteht, mit der Vornah nie
@@ -539,8 +526,8 @@ zwar nur für den Fall, über den entschieden worden ist.
 Regelung internationaler Streitigkeiten
 
 Art. 60
-Der Entscheid ist endgültig; Berufung ist ausgeschlossen. Bei Meinungsverschiedenheiten über den Sinn oder die Tragweite des Entscheides steht dem Gerichtshof
-auf Ansuchen irgendeiner Partei das Recht zu, ihn auszulegen.
+Der Entscheid ist endgültig; Berufung ist ausgeschlossen. Bei Meinungsverschiedenheiten über den Sinn oder die Tragweite des Entscheides steht dem Gerichtshof auf
+Ansuchen irgendeiner Partei das Recht zu, ihn auszulegen.
 Art. 61
 1. Ein Gesuch um Revision des Entscheids kann beim Gerichtshof nur auf Grund
 der Entdeckung einer Tatsache gestellt werden, die geeignet wäre, einen entscheidenden Einfluss auszuüben, und die vor dem Erlass des Entscheids sowohl dem
@@ -560,8 +547,7 @@ Intervention ermächtigt zu werden.
 2. Der Gerichtshof trifft den Entscheid.
 Art. 63
 1. Handelt es sich um die Auslegung eines Vertrags, an dem andere Staaten als die
-im Streite liegenden teilgenommen haben, so gibt der Gerichtsschreiber ihnen
-unverzüglich Kenntnis von der Angelegenheit.
+im Streite liegenden teilgenommen haben, so gibt der Gerichtsschreiber ihnen unverzüglich Kenntnis von der Angelegenheit.
 2. Jeder dieser Staaten ist befugt, am Prozess teilzunehmen. Wenn einer von diesem
 Recht Gebrauch macht, so gilt die im Urteil enthaltene Auslegung als für denselben
 ebenfalls verbindlich.
@@ -590,8 +576,7 @@ Art. 66
 unverzüglich allen zum Gerichtshof zugelassenen Staaten Kenntnis.
 2. Alle zum Gerichtshof zugelassenen Staaten und jede internationale Organisation,
 die nach der Ansicht des Gerichtshofs oder, wenn er nicht tagt, nach der seitens
-Präsidenten über die Frage Aufschluss geben können, werden ausserdem vorn
-Gerichtsschreiber durch besondere und direkte Mitteilung davon in Kenntnis gesetzt,
+Präsidenten über die Frage Aufschluss geben können, werden ausserdem vorn Gerichtsschreiber durch besondere und direkte Mitteilung davon in Kenntnis gesetzt,
 dass der Gerichtshof bereit ist, ihre Exposés entgegenzunehmen, entweder schriftlich
 binnen einer vom Präsidenten festgesetzten Frist oder mündlich in einer zu diesem
 Zwecke anberaumten öffentlichen Sitzung.
@@ -602,8 +587,7 @@ Gerichtshof oder, wenn er nicht tagt, sein Präsident in jedem einzelnen Fall fe
 Zu diesem Zwecke teilt der Gerichtsschreiber die schriftlichen Exposés zu gegebener Zeit den Staaten oder Organisationen mit, die selber solche eingereicht haben.
 Art. 67
 Der Gerichtshof gibt seine Gutachten in öffentlicher Sitzung ab, nachdem der Generalsekretär und die Vertreter der Mitglieder der Vereinten Nationen sowie der andern
-Staaten und internationalen Organisationen, die es unmittelbar angeht, vorher
-benachrichtigt worden sind.
+Staaten und internationalen Organisationen, die es unmittelbar angeht, vorher benachrichtigt worden sind.
 
 7
 
@@ -643,8 +627,10 @@ SR 0.120
 
 Statut des Internationalen Gerichtshofes
 
-Geltungsbereich des Statuts am 3. Dezember 2004
-Vertragsstaaten
+Geltungsbereich am 7. Dezember 20079
+Teilnehmerstaaten
+
+Teilnahme seit
 
 Afghanistan
 Ägypten*
@@ -668,10 +654,10 @@ Belgien*
 Belize
 Benin
 Bhutan
-Bolivien
+Bolivienf
 Bosnien und Herzegowinaa
-Botsuana
-Brasilien
+Botsuana*
+Brasilienf
 Brunei
 Bulgarien*
 Burkina Faso
@@ -681,142 +667,139 @@ China
 Hongkongb
 Macauc
 Costa Rica* **
-Côte d'Ivoire*
+Côte d’Ivoire
 Dänemark*
 Deutschland
-Dominica
-Dominikanische Republik*
-Dschibuti
-Ecuador
-El Salvador*
 
-Ratifikation
-
-In-Kraft-Treten
-
-1. November
-
-1945
-
-22. Mai
-
-1992
-
-25. Oktober
-1. Juli
-20. Dezember
-2. November
-20. September
-
-1971
-1997
-1999
-1945
-1960
-
-19. November
+19. November 1946
 24. Oktober
-14. Dezember
+1945
+14. Dezember 1955
 8. Oktober
+1962
 28. Juli
-1. Dezember
-11. November
-12. November
-24. Oktober
-2. März
-2. März
-13. November
-22. März
-18. September
-21. September
-17. September
-9. Dezember
-24. Oktober
-27. Dezember
-25. September
-20. September
-21. September
-14. November
-
-1946
-1945
-1955
-1962
 1993
-1976
-1981
-1968
+1. Dezember 1976
+11. November 1981
+12. November 1968
+24. Oktober
 1945
+2. März
 1992
+2. März
 1992
+13. November 1945
+1. November 1945
+18. September 1973
+21. September 1971
+17. September 1974
+9. Dezember 1966
+24. Oktober
 1945
-2002
-1973
-1971
-1974
-1966
-1945
-1945
-1981
-1960
-1971
-1945
-
+27. Dezember 1945
+25. September 1981
+20. September 1960
+21. September 1971
+14. November 1945
+22. Mai
+1992
 17. Oktober
-24. Oktober
-21. September
-14. Dezember
-20. September
-18. September
-24. Oktober
-
 1966
+24. Oktober
 1945
-1984
-1955
-1960
-1962
+21. September 1984
+14. Dezember 1955
+20. September 1960
+18. September 1962
+24. Oktober
 1945
+25. Oktober
+1971
+1. Juli
+1997
+20. Dezember 1999
+2. November 1945
+20. September 1960
+24. Oktober
+1945
+18. September 1973
+
+9
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
+22. Juli
+
+1957
+
+22. März
+
+2002
+
+1. August
+
+1980
+
+17. Juni
+
+1958
+
+16. März
+
+1970
+
+24. Juni
+
+1992
 
 20. Februar
+1973
 29. August
-24. Oktober
-18. September
-18. Dezember
-24. Oktober
-20. September
-21. Dezember
-24. Oktober
-
-1973
 2001
-1945
-1973
-1978
-1945
-1977
-1945
-1945
+10. Dezember 1956
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 17
 
 0.193.501
 
-Vertragsstaaten
+Regelung internationaler Streitigkeiten
 
+Teilnehmerstaaten
+
+Teilnahme seit
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
+Dominica*
+Dominikanische Republik*
+Dschibuti*
+Ecuador
+El Salvador*
 Eritrea
 Estland*
 Fidschi
-Finnland*
-Frankreich
+Finnland
+Frankreichg
 Gabun
 Gambia*
 Georgien*
 Ghana
 Grenada
 Griechenland*
-Guatemala
-Guinea*
-Guinea-Bissau*
+Guatemalaf
+Guinea
+Guinea-Bissau
 Guyana
 Haiti*
 Honduras*
@@ -826,7 +809,7 @@ Irak
 Iran
 Irland
 Island
-Israel
+Israelh
 Italien
 Jamaika
 Japan*
@@ -834,153 +817,135 @@ Jemend
 Jordanien
 Kambodscha*
 Kamerun*
-Kanada*
+Kanada
 Kap Verde
 Kasachstan
 Katar
 Kenia*
 Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)*
-Korea (Nord-)
-Korea (Süd-)
-Kroatiena
-Kuba
+
+18. Dezember 1978
+24. Oktober
+1945
+20. September 1977
+21. Dezember 1945
+24. Oktober
+1945
+28. Mai
+1993
+13. September 1991
+13. Oktober
+1970
+14. Dezember 1955
+24. Oktober
+1945
+20. September 1960
+21. September 1965
+31. Juli
+1992
+8. März
+1957
+17. September 1974
+25. Oktober
+1945
+21. November 1945
+12. Dezember 1958
+17. September 1974
+20. September 1966
+24. Oktober
+1945
+17. Dezember 1945
+30. Oktober
+1945
+28. September 1950
+21. Dezember 1945
+24. Oktober
+1945
+14. Dezember 1955
+19. November 1946
+11. Mai
+1949
+14. Dezember 1955
+18. September 1962
+18. Dezember 1956
+30. September 1947
+14. Dezember 1955
+14. Dezember 1955
+20. September 1960
+9. November 1945
+16. September 1975
+2. März
+1992
+21. September 1971
+16. Dezember 1963
+2. März
+1992
+
+24. März
+2006
+30. September 1924
+2. September 2005
 
 18
 
-Regelung internationaler Streitigkeiten
+27. November 1978
+21. Oktober
 
-Ratifikation
+1991
 
-In-Kraft-Treten
-
-31. Juli
-
-1992
-
-12. Dezember
+25. Juni
 
 1958
 
-30. September
-
-1947
-
-20. September
-9. November
-
-1960
-1945
-
-5. November
-
-1945
-
-22. Mai
-
-28. Mai
-13. September
-13. Oktober
-14. Dezember
-24. Oktober
-20. September
-21. September
+22. Juni
 20. Juni
-8. März
-17. September
-25. Oktober
-21. November
-4. Dezember
-17. September
-20. September
-24. Oktober
-17. Dezember
-30. Oktober
-28. September
-21. Dezember
-24. Oktober
-14. Dezember
-19. November
-11. Mai
-14. Dezember
-18. September
-18. Dezember
 
-1993
-1991
-1970
-1955
-1945
-1960
-1965
-1995
-1957
-1974
-1945
-1945
-1998
-1974
 1966
-1945
-1945
-1945
-1950
-1945
-1945
-1955
-1946
-1949
-1955
-1962
-1956
+1995
 
-14. Dezember
-14. Dezember
+10. Januar
+
+1994
+
+4. Dezember 1998
+7. August
+1989
+4. Oktober
+1921
+6. Juni
+1986
+15. September 1974
+
+9. Juli
+
+2007
+
+19. September 1957
 3. März
+1994
 10. Mai
-16. September
-2. März
-21. September
-16. Dezember
-2. März
-
-1955
-1955
 1994
-1994
-1975
-1992
-1971
-1963
-1992
 
-12. November
-20. September
-20. September
-13. September
-13. September
+19. April
 
-1975
-1960
-1960
-1991
-1991
-
-24. Oktober
-
-1945
-
-1992
+1965
 
 0.193.501
 
 Statut des Internationalen Gerichtshofes
 
-Vertragsstaaten
+Teilnehmerstaaten
 
+Teilnahme seit
+
+Kolumbieni
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kroatiena
+Kuba
 Kuwait
 Laos
 Lesotho*
@@ -1007,6 +972,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro*
 Mosambik
 Myanmar
 Namibia
@@ -1014,6 +980,127 @@ Nauru*
 Nepal
 Neuseeland*
 Nicaragua*
+
+5. November 1945
+12. November 1975
+20. September 1960
+20. September 1960
+13. September 1991
+13. September 1991
+22. Mai
+1992
+24. Oktober
+1945
+14. Mai
+1963
+14. Dezember 1955
+17. Oktober
+1966
+13. September 1991
+24. Oktober
+1945
+2. November 1945
+14. Dezember 1955
+29. März
+1950
+13. September 1991
+24. Oktober
+1945
+20. September 1960
+1. Dezember 1964
+17. September 1957
+21. September 1965
+28. September 1960
+1. Dezember 1964
+12. November 1956
+13. September 1991
+27. Oktober
+1961
+24. April
+1968
+8. April
+1993
+7. November 1945
+13. September 1991
+2. März
+1992
+28. Mai
+1993
+27. Oktober
+1961
+28. Juni
+2006
+16. September 1975
+19. April
+1948
+23. April
+1990
+29. Januar
+1988
+14. Dezember 1955
+24. Oktober
+1945
+24. Oktober
+1945
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
+8. Februar
+
+1989
+
+6. September 2000
+20. März
+
+1952
+
+29. März
+
+1950
+
+15. September 1930
+2. Juli
+1992
+12. Dezember 1966
+
+1. September 1983
+
+23. September 1968
+28. Oktober
+
+1947
+
+25. April
+
+1999
+
+29. Januar
+
+1993
+
+22. September 1977
+24. April
+1929
+19
+
+0.193.501
+
+Regelung internationaler Streitigkeiten
+
+Teilnehmerstaaten
+
+Teilnahme seit
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
 Niederlande*
 Niger
 Nigeria*
@@ -1026,144 +1113,8 @@ Panama*
 Papua-Neuguinea
 Paraguay*
 Peru*
-
-Ratifikation
-
-In-Kraft-Treten
-
-17. Oktober
-
-1966
-
-8. April
-
-1993
-
-24. Oktober
-
-1945
-
-7. Oktober
-27. November
-
-1960
-1945
-
-15. Dezember
-
-1994
-
-24. Oktober
-31. Oktober
-
-1945
-1945
-
-14. Mai
-14. Dezember
-6. September
-13. September
-24. Oktober
-2. November
-14. Dezember
-29. März
-13. September
-24. Oktober
-20. September
-1. Dezember
-17. September
-21. September
-28. September
-1. Dezember
-12. November
-13. September
-27. Oktober
-24. April
-
-1963
-1955
-2000
-1991
-1945
-1945
-1955
-1950
-1991
-1945
-1960
-1964
-1957
-1965
-1960
-1964
-1956
-1991
-1961
-1968
-
-7. November
-13. September
-2. März
-28. Mai
-27. Oktober
-16. September
-19. April
-23. April
-29. Januar
-14. Dezember
-24. Oktober
-24. April
-10. Dezember
-20. September
-30. April
-24. Juni
-7. Oktober
-14. Dezember
-30. September
-
-1945
-1991
-1992
-1993
-1961
-1975
-1948
-1990
-1988
-1955
-1945
-1929
-1945
-1960
-1998
-1996
-1971
-1955
-1947
-
-13. November
-10. Oktober
-25. September
-7. Juli
-
-1945
-1975
-1996
-2003
-
-19
-
-0.193.501
-
-Vertragsstaaten
-
-Regelung internationaler Streitigkeiten
-
-Ratifikation
-
 Philippinen*
 Polen*
-24. Oktober
 Portugal*
 Ruanda
 Rumänien
@@ -1180,161 +1131,252 @@ Saudi-Arabien
 Schweden*
 Schweiz*
 Senegal*
-1. November
-Serbien und Montenegroe
+Serbien* e
 Seychellen
 Sierra Leone
 Simbabwe
 Singapur
 Slowakei*
-19. Januar
-22. Mai
 Sloweniena
 Somalia*
 Spanien*
 Sri Lanka
-Südafrika
+Südafrikaj
 Sudan*
+
+10. Dezember 1945
+20. September 1960
+7. Oktober
+1960
+27. November 1945
+7. Oktober
+1971
+14. Dezember 1955
+30. September 1947
+15. Dezember 1994
+13. November 1945
+10. Oktober
+1975
+24. Oktober
+1945
+31. Oktober
+1945
+24. Oktober
+1945
+24. Oktober
+1945
+14. Dezember 1955
+18. September 1962
+14. Dezember 1955
+24. Oktober
+1945
+19. September 1978
+1. Dezember 1964
+15. Dezember 1976
+2. März
+1992
+23. September 1983
+18. September 1979
+16. September 1980
+16. September 1975
+24. Oktober
+1945
+19. November 1946
+28. Juli
+1948
+28. September 1960
+1. November 2000
+21. September 1976
+27. September 1961
+25. August
+1980
+21. September 1965
+19. Januar
+1993
+22. Mai
+1992
+20. September 1960
+14. Dezember 1955
+14. Dezember 1955
+7. November 1945
+12. November 1956
+
+1. August
+
+1956
+
+30. April
+24. Juni
+
+1998
+1996
+
+20
+
+19. Mai
+1971
+13. September 1960
+25. Oktober
+
+1921
+
+25. September 1996
+7. Juli
+2003
+18. Januar
+1972
+25. März
+1996
+25. Februar
+2005
+
+6. April
+28. Juli
+22. Oktober
+25. April
+
+1957
+1948
+1985
+1999
+
+28. Mai
+
+2004
+
+11. April
+29. Oktober
+
+1963
+1990
+
+2. Januar
+
+1958
+
+0.193.501
+
+Statut des Internationalen Gerichtshofes
+
+Teilnehmerstaaten
+
+Teilnahme seit
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
 Suriname*
 Swasiland*
 Syrien
 Tadschikistan
 Tansania
-Thailand
+Thailandf
 Togo*
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
 Turkmenistan
-Türkei
+Türkeik
 Uganda*
 Ukraine
-
-20
-
-In-Kraft-Treten
-
-1945
-
-2000
-
-1993
-1992
-
-24. Oktober
-25. März
-14. Dezember
-18. September
-14. Dezember
-24. Oktober
-19. September
-1. Dezember
-15. Dezember
-2. März
-23. September
-18. September
-16. September
-16. September
-24. Oktober
-19. November
-28. Juli
-28. September
-25. April
-21. September
-27. September
-25. August
-21. September
-28. Mai
-
-1945
-1996
-1955
-1962
-1955
-1945
-1978
-1964
-1976
-1992
-1983
-1979
-1980
-1975
-1945
-1946
-1948
-1960
-1999
-1976
-1961
-1980
-1965
-2004
-
-20. September
-14. Dezember
-14. Dezember
-7. November
-12. November
-4. Dezember
-24. September
-24. Oktober
-2. März
-26. April
-16. Dezember
-20. September
-18. September
-20. September
-19. Januar
-12. November
-2. März
-24. Oktober
-25. Oktober
-24. Oktober
-
-1960
-1955
-1955
-1945
-1956
-1975
-1968
-1945
-1992
-1964
-1946
-1960
-1962
-1960
-1993
-1956
-1992
-1945
-1962
-1945
-
-0.193.501
-
-Statut des Internationalen Gerichtshofes
-
-Vertragsstaaten
-
-Ratifikation
-
 Ungarn*
 Uruguay*
 Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich*
-24. Oktober
+Vereinigte Staatenl
+Vereinigtes Königreich* m
 Vietnam
 Zentralafrikanische Republik
+
+4. Dezember 1975
+24. September 1968
+24. Oktober
+1945
+2. März
+1992
+26. April
+1964
+16. Dezember 1946
+20. September 1960
+18. September 1962
+20. September 1960
+19. Januar
+1993
+12. November 1956
+2. März
+1992
+24. Oktober
+1945
+25. Oktober
+1962
+24. Oktober
+1945
+14. Dezember 1955
+18. Dezember 1945
+2. März
+1992
+15. September 1981
+15. November 1945
+9. Dezember 1971
+24. Oktober
+1945
+24. Oktober
+1945
+20. September 1977
+20. September 1960
+
+31. August
+26. Mai
+
+1987
+1969
+
+24. Oktober
+
+1979
+
+3. Oktober
+
+1963
+
+22. Oktober
+19. Januar
+
+1992
+1921
+
+5. Juli
+
+2004
+
+21
+
+0.193.501
+
+Regelung internationaler Streitigkeiten
+
+Teilnehmerstaaten
+
+Teilnahme seit
+
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der
+obligatorischen Gerichtsbarkeit gemäss Artikel 36
+des Statuts
+
 Zypern*
-20. September
+
+20. September 1960
+
+3. September 2002
+
 *
 **
 
@@ -1347,46 +1389,33 @@ c
 d
 e
 
-In-Kraft-Treten
+f
 
-1945
-1960
+g
 
-14. Dezember
-18. Dezember
-2. März
-15. September
-15. November
-9. Dezember
-24. Oktober
-5. Juli
-20. September
-20. September
-3. September
+h
+i
 
-1955
-1945
-1992
-1981
-1945
-1971
-1945
-2004
-1977
-1960
-2002
+j
+k
+l
+m
 
-Vorbehalte und Erklärungen, sowie Erklärungen gemäss Art. 36, siehe hiernach.
-Einwendungen siehe hiernach.
+22
+
+Vorbehalte und Erklärungen, sowie Erklärungen gemäss Art. 36.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen sowie die Erklärungen nach Art. 36 des
-Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die
-französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
+Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien,
 Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik
-Jugoslawien (heute: Serbien und Montenegro) betreffend Art. 36 Abs. 2 vom 25. April
-1999.
-Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+Jugoslawien (heute: Serbien und Montenegro) betreffend Art. 36 Abs. 2 vom
+25. April 1999.
+Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Statut
 seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 13. Dez. 1999 bis zum 19. Dez. 1999 war das Statut auf Grund einer
@@ -1401,16 +1430,32 @@ der ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta
 (RS 0.120 Ratifikation: 19.10.1945/In-Kraft-Treten: 24.10.1945) und dieses Statuts
 (Teilnahme seit 24.10.1945). Am 04.02.2003 wird die Bundesrepublik Jugoslawien zu
 Serbien und Montenegro.
+Die von Bolivien, Brasilien, Guatemala (in der AS nicht veröffentlicht) und Thailand
+(AS 1959 296) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden.
+Die französische Regierung hat am 10. Januar 1974 dem Generalsekretär der Vereinten
+Nationen die Aufhebung ihrer Erklärung vom 20. Mai 1966 (AS 1970 1340) notifiziert.
+Diese Aufhebung ist am 10. Januar 1974 in Kraft getreten.
+Die Erklärung von Israel vom 17. Okt. 1956 (AS 1959 281, 1984 977) wurde am
+19. Nov. 1985 mit Wirkung vom gleichen Tag zurückgezogen.
+Die kolumbianische Regierung hat am 5. Dezember 2001 dem Generalsekretär der
+Vereinten Nationen die Aufhebung ihrer Erklärung vom 30. Oktober 1937
+(AS 1970 1340) notifiziert. Diese Aufhebung ist am 5. Dezember 2001 in Kraft getreten.
+Die Erklärung der Südafrikanischen Union vom 12. September 1955 (AS 1959 295)
+wurde am 12. April 1967 mit Wirkung vom gleichen Tag zurückgezogen.
+Die von der Türkei (AS 1959, 992, 1970 1339) befristet abgegebenen Erklärungen sind
+infolge Zeitablaufs gegenstandslos geworden.
+Die Erklärung der Vereinigten Staaten von Amerika vom 26. Aug. 1946 (AS 1959 298,
+1984 977) wurde am 7. Okt. 1985 mit Wirkung ab 7. April 1986 zurückgezogen.
+Das Vereinigte Königreich hat die Erklärung vom 1. Januar 1969 (AS 1970 1336) mit
+Wirkung ab 5. Juli 2004 geändert.
 
-21
+Statut des Internationalen Gerichtshofes
 
 0.193.501
 
-Regelung internationaler Streitigkeiten
-
 Erklärungen gemäss Artikel 36 des Statuts
 Schweiz
-Der Schweizerische Bundesrat, zu diesem Zwecke durch einen am 12. März 19489
+Der Schweizerische Bundesrat, zu diesem Zwecke durch einen am 12. März 194810
 von der Bundesversammlung der Schweizerischen Eidgenossenschaft gefassten
 Bundesbeschluss, der am 17. Juni 1948 in Kraft getreten ist, gehörig ermächtigt,
 erklärt hiermit, dass die Schweizerische Eidgenossenschaft von Rechts wegen und
@@ -1436,91 +1481,14 @@ Diese Erklärung, die auf Artikel 36 des Statuts des Internationalen Gerichtshof
 beruht, ist vom Tage an gültig, an dem die Schweizerische Eidgenossenschaft Teilnehmerin dieses Statutes wird, und bleibt so lange in Kraft, als sie nicht durch eine
 ein Jahr im voraus erfolgte Kündigung aufgehoben wird.
 
-9
-
-22
-
-Siehe hiernach.
-
-Statut des Internationalen Gerichtshofes
-
-0.193.501
-
-Bundesbeschluss
-über den Beitritt der Schweiz zum Statut des Internationalen
-Gerichtshofes und die Anerkennung der obligatorischen
-Gerichtsbarkeit dieses Gerichtshofes gemäss Artikel 36 des Statuts
-vom 12. März 1948
-
-Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-nach Einsicht in eine Botschaft des Bundesrates vom 8. Juli 194710
-beschliesst:
-Art. 1
-Der Bundesrat ist ermächtigt, beim Generalsekretär der Vereinten Nationen eine
-Beitrittsurkunde11 zum Statut des Internationalen Gerichtshofes zu hinterlegen, die
-enthält:
-a.
-
-Annahme der Bestimmungen des Statuts des Internationalen Gerichtshofes;
-
-b.
-
-Annahme aller Verpflichtungen, die einem Mitglied der Vereinten Nationen
-aus Artikel 94 der Satzung12 erwachsen;
-
-c.
-
-Verpflichtung zur Zahlung eines Beitrages an die Ausgaben des Gerichtshofes, dessen Höhe die Generalversammlung von Zeit zu Zeit nach Konsultation der schweizerischen Regierung der Billigkeit entsprechend festsetzt.
-
-Art. 2
-1 Der Bundesrat ist ermächtigt, dem Generalsekretär der Vereinten Nationen eine
-Erklärung13 abzugeben, laut der die Schweiz von Rechts wegen und ohne besonderes Abkommen gegenüber jedem in gleicher Weise sich verpflichtenden Staat die
-Gerichtsbarkeit des Gerichtshofes in allen nachfolgenden Arten von Streitigkeiten
-rechtlicher Natur als obligatorisch anerkennt:
-
-a.
-
-die Auslegung eines Staatsvertrages;
-
-b.
-
-irgendwelche Fragen des internationalen Rechts;
-
-c.
-
-die Existenz einer Tatsache, die, wenn sie bewiesen wäre, der Verletzung
-einer internationalen Verpflichtung gleichkommen würde;
+10
 
 AS 1948 1045
-10
-BBl 1947 II 510
-11
-Die Beitrittsurkunde wurde am 28. Juli 1948 hinterlegt. Somit ist die Schweiz Teilnehmer
-am Statut des Internationalen Gerichtshofes geworden.
-12
-SR 0.120
-13
-Diese Erklärung wurde am 28. Juli 1948 abgegeben.
 
 23
 
 0.193.501
-d.
-
-Regelung internationaler Streitigkeiten
-
-die Art oder der Umfang einer wegen Verletzung einer internationalen Verpflichtung geschuldeten Wiedergutmachung.
-
-2 Diese Erklärung ist für die Schweiz verbindlich bis zu ihrer Aufhebung mittels
-
-einer Kündigungsfrist von einem Jahr.
-Art. 3
-Dieser Bundesbeschluss untersteht den Bestimmungen von Artikel 89 Absatz 4 der
-Bundesverfassung14 betreffend die Unterstellung der Staatsverträge unter das Referendum.
-
-14
 
 24
 
-[BS 1 3]. Siehe heute Art. 141 Abs. 1 Bst. d der Bundesverfassung vom 18. April 1999
-(SR 101).
+Regelung internationaler Streitigkeiten
