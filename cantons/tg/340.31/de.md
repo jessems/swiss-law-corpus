@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "340.31"
 title: "Verordnung des Regierungsrates über den Justizvollzug"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/88664/de"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/88665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17940"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Bewährungsdienst
 1) 311.1
 2) SR 311.0
 
-1/2007
+1/2008
 
 1
 
@@ -118,7 +118,7 @@ fördert die eingewiesenen Personen in ihrer persönlichen Entwicklung.
 
 2
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -169,7 +169,7 @@ Einweisung
 
 1) 312.1
 
-1/2007
+1/2008
 
 3
 
@@ -224,7 +224,7 @@ Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert
 der Straf- und Massnahmenvollzug die verurteilte Person und setzt ihr
 Frist zur Gesuchsstellung an.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -263,7 +263,7 @@ der früheren Beurteilung bestehen.
 Der Straf- und Massnahmenvollzug entscheidet, in welcher Einrichtung
 der Vollzug erfolgt.
 
-1/2007
+1/2008
 
 340.31
 
@@ -335,7 +335,7 @@ zum Verfahren gemäss § 113c Absätze 1 bis 4 StPO.
 
 6
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -384,7 +384,7 @@ Grundsatz
 
 1) SR 311.0
 
-1/2007
+1/2008
 
 7
 
@@ -438,7 +438,7 @@ ihrer Wohnung einhält.
 Ausländische Staatsangehörige, die nach der Verbüssung ihrer Strafe das
 Land zu verlassen haben, werden zum Arbeitsexternat und zum Wohnexternat nicht zugelassen.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -482,7 +482,7 @@ kein Arbeitsexternat, in Ausnahmefällen
 bis 36 Monate
 3 - 4 Monate
 
-1/2007
+1/2008
 
 340.31
 
@@ -549,7 +549,7 @@ Sie sorgt dafür, dass dem Straf- und Massnahmenvollzug rechtzeitig ein
 Gesuch um bedingte Entlassung samt Führungsbericht über die eingewiesene Person eingereicht wird.
 1
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -590,7 +590,7 @@ Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, di
 oder wiederholt verstösst. Der Straf- und Massnahmenvollzug entscheidet
 über die Rückversetzung in den Normalvollzug.
 
-1/2007
+1/2008
 
 340.31
 
@@ -655,7 +655,7 @@ Die Weisungen sind im Entlassungsentscheid zu begründen.
 Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten
 Person oder von Amtes wegen geprüft. Die Leitung der Vollzugseinrichtung reicht einen Führungsbericht ein und stellt Antrag.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -693,7 +693,7 @@ kantonale Koordinationsstelle. Diese nimmt die Eintragungen in das automatisiert
 Die kantonale Koordinationsstelle leitet die Gerichtsurteile an das zuständige Bezirksamt weiter. Dieses erstellt die Judizialkostennote und
 überweist die Akten wieder an den Straf- und Massnahmenvollzug.
 
-1/2007
+1/2008
 
 Anhörung
 
@@ -754,7 +754,7 @@ Auflagen bewilligen. Er kann im Einzelfall ausnahmsweise den Einsatz
 zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle
 der Tätigkeit gewährleistet ist.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -797,7 +797,7 @@ Zuständig für die Erteilung von Mahnungen ist der Straf- und Massnahmenvollzug
 Er beantragt dem zuständigen Gericht die Umwandlung in eine Geldoder Freiheitsstrafe beziehungsweise die Vollstreckung der Busse.
 1
 
-1/2007
+1/2008
 
 Informationspflicht
 
@@ -856,7 +856,7 @@ erteilt werden.
 
 16
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -906,7 +906,7 @@ Verlust der Beschäftigung während des Strafvollzugs innerhalb von
 vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern
 die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
 
-1/2007
+1/2008
 
 Kostgeld
 
@@ -960,7 +960,7 @@ durch Personen des gleichen Geschlechts.
 Bei Verdacht auf schwere Disziplinarvergehen oder strafbare Handlungen sowie aus Sicherheitsgründen können solche Untersuchungen
 während des Vollzugs wiederholt werden.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1013,7 +1013,7 @@ und Wertsachen
 1
 Die eingewiesene Person erhält für ihre Arbeit ein von den Anforderungen des Arbeitsplatzes und seiner Leistung abhängiges Entgelt.
 
-1/2007
+1/2008
 
 Grundsatz
 
@@ -1069,7 +1069,7 @@ legt die prozentuale Aufteilung fest.
 Auf dem Sperrkonto wird für die Zeit nach der Entlassung eine Rücklage
 gebildet. Dem Sperrkonto werden zwischen 30 bis 50 Prozent des Arbeitsentgelts gutgeschrieben.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1109,7 +1109,7 @@ Die Abrechnung über die Höhe des Arbeitsentgelts und die Gutschriften
 erfolgt monatlich und wird der eingewiesenen Person auf Anfrage bekannt
 gegeben.
 
-1/2007
+1/2008
 
 Freikonto
 
@@ -1172,7 +1172,7 @@ werden, wenn:
 2. sie den Vollzugsplan einhält und bei den Eingliederungsbemühungen
 aktiv mitwirkt;
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1215,7 +1215,7 @@ Ausgänge pro Monat.
 Im geschlossenen Vollzug sind Ausgänge nur als Bestandteil therapeutischer Programme zulässig. Sie dauern längstens acht Stunden.
 Gruppenausgänge werden beaufsichtigt.
 
-1/2007
+1/2008
 
 Ausgang
 
@@ -1274,7 +1274,7 @@ Beziehungen bestehen;
 3. anderen Personen, wenn die enge Beziehung nach der Entlassung
 eine echte Hilfe sein kann.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1327,7 +1327,7 @@ Die Durchführung der Untersuchungs- und Sicherheitshaft erfolgt nach
 den Bestimmungen der Abschnitte II und IV dieser Verordnung, soweit
 nachfolgend nicht abweichende Regelungen getroffen werden.
 
-1/2007
+1/2008
 
 Anwendbare
 Bestimmungen
@@ -1395,7 +1395,7 @@ Einrichtung delegieren.
 Die Strafverfolgungsbehörde kann telefonische Kontakte bewilligen und
 deren Überwachung oder Aufzeichnung veranlassen.
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1448,7 +1448,7 @@ VII. Disziplinarwesen
 1
 Bei Verletzung der Anstaltsdisziplin werden gegenüber den eingewiesenen Personen Disziplinarmassnahmen angeordnet.
 
-1/2007
+1/2008
 
 Grundsatz
 
@@ -1505,7 +1505,7 @@ Arbeits- und Wohnexternat rückversetzt werden.
 
 28
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1548,7 +1548,7 @@ werden bei:
 2. ausserordentlich hoher Verschuldung;
 3. fehlender Arbeitsperspektive;
 
-1/2007
+1/2008
 
 Zweck
 
@@ -1614,7 +1614,7 @@ weiter geführt werden.
 
 30
 
-1/2007
+1/2008
 
 Justizvollzugsverordnung - RRV
 
@@ -1631,10 +1631,11 @@ Wenn der Straf- und Massnahmenvollzug die Bewilligung der gemeinnützigen Arbeit
 das neue Recht, insbesondere Artikel 79 Absatz 1 StGB, wonach solche
 Kurzstrafen in der Regel in Form der Halbgefangenschaft vollzogen
 werden.
-§ 105
-Für die bedingte Entlassung und deren Widerruf auf Grund von Urteilen,
-die vor dem 1. Januar 2007 ausgesprochen worden sind, gilt das bisherige
-Recht.
+
+Gemeinnützige
+Arbeit
+
+§ 105 2)
 § 106
 Die Bussen, die in Anwendung des alten Rechts verhängt wurden, werden
 nach bisherigem Recht vollzogen.
@@ -1649,13 +1650,6 @@ Sorge und der Vormundschaft, Landesverweisung und Wirtshausverbot
 nach Inkrafttreten des neuen Rechts aufgehoben und entsprechende
 Registereinträge gelöscht werden. Dies gilt insbesondere für alle Landesverweisungen, die in EDV-Fahndungssystemen ausgeschrieben sind.
 
-Gemeinnützige
-Arbeit
-
-Bedingte
-Entlassung,
-Widerruf
-
 Bussen
 
 Mehrere
@@ -1664,8 +1658,9 @@ Freiheitsstrafen
 Nebenstrafen
 
 1) SR 311.0
+2) Fassung gemäss RRV vom 4. Dezember 2007.
 
-1/2007
+1/2008
 
 31
 
@@ -1694,4 +1689,4 @@ Grossen Rates über den Vollzug freiheitsentziehender Strafen und Massnahmen gem
 betreffend Beitritt des Kantons Thurgau zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen
 treten am 1. Januar 2007 in Kraft.
 
-1/2007
+1/2008
