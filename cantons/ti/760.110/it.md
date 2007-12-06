@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale"
 lang: "it"
-version: "2006-12-15"
-source: "https://www.lexfind.ch/tolv/117079/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/117082/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Competenza
 Autorità competenti
 1
 Art. 1
-Il Dipartimento delle istituzioni, la Sezione della circolazione e gli organi di polizia, sono le
+Il Dipartimento delle istituzioni, l a Sezione della circolazione e gli organi di polizia, sono le
 autorità competenti per l’applicazione delle normative in materia di circolazione stradale e di tassa sul
 traffico pesante commisurata alle prestazioni, riservato quanto previsto ai capoversi seguenti.1)
 2
@@ -323,8 +323,8 @@ Assegnazione targhe tramite asta
 Art. 15
 Determinati numeri di targa possono essere messi all’asta ed assegnati al miglior offerente.
 2
-I numeri di targa così acquistati possono essere ceduti unicamente al coniuge, ai genitori e ai ﬁgli; per le
-persone giuridiche agli organi delle stesse.20)
+I numeri di targa così acquistati possono essere ceduti unicamente al coniuge, al partner registrato, ai
+genitori e ai figli; per le persone giuridiche agli organi delle stesse.20)
 3
 La Sezione della circolazione emana apposite direttive.
 Capitolo II
@@ -715,9 +715,8 @@ Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 20)
-
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-
+Cpv. modiﬁcato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702; precedente modiﬁca:
+BU 2003, 361.
 21)
 
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
