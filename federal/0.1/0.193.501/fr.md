@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut de la Cour internationale de Justice, du 26 juin 1945"
 lang: "fr"
-version: "2004-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20041203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20041203-fr-pdf-a.pdf"
+version: "2007-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Texte original
 
 Statut de la Cour internationale de Justice
 du 26 juin 1945
-Instrument d’adhésion déposé par la Suisse le 28 juillet 19481
+Approuvé par l'Assemblée fédérale le 12 mars 19481
+Instrument d’adhésion déposé par la Suisse le 28 juillet 1948
 Entré en vigueur pour la Suisse le 28 juillet 1948
 
-(Etat le 15 février 2005)
+(Etat le 7 décembre 2007)
 
 Art. 1
 La Cour internationale de Justice instituée par la Charte des Nations Unies2 comme
@@ -30,7 +31,8 @@ Art. 2
 La Cour est un corps de magistrats indépendants, élus, sans égard à leur nationalité,
 parmi les personnes jouissant de la plus haute considération morale, et qui réunissent
 les conditions requises pour l’exercice, dans leurs pays respectifs, des plus hautes
-fonctions judiciaires, ou qui sont des jurisconsultes possédant une compétence notoire en matière de droit international.
+fonctions judiciaires, ou qui sont des jurisconsultes possédant une compétence
+notoire en matière de droit international.
 Art. 3
 1. La Cour se compose de quinze membres. Elle ne pourra comprendre plus d’un
 ressortissant du même Etat.
@@ -44,7 +46,7 @@ permanente d’Arbitrage, conformément aux dispositions Suivantes.
 
 RO 1948 1037; FF 1947 II 525
 1
-Voir l’AF du 12 mars 1948 publié à la fin du présent statut.
+RO 1948 1033
 2
 RS 0.120
 
@@ -67,8 +69,10 @@ membre des Nations Unies.
 Art. 5
 1. Trois mois au moins avant la date de l’élection, le Secrétaire général des Nations
 Unies invite par écrit les membres de la Cour permanente d’Arbitrage appartenant
-aux Etats qui sont parties au présent Statut, ainsi que les membres des groupes nationaux désignés conformément au par. 2 de l’art. 4, à procéder dans un délai déterminé, par groupes nationaux, à la présentation de personnes en situation de remplir
-les fonctions de membre de la Cour.
+aux Etats qui sont parties au présent Statut, ainsi que les membres des groupes
+nationaux désignés conformément au par. 2 de l’art. 4, à procéder dans un délai
+déterminé, par groupes nationaux, à la présentation de personnes en situation de
+remplir les fonctions de membre de la Cour.
 2. Chaque groupe ne peut, en aucun cas, présenter plus de quatre personnes, dont
 deux au plus de sa nationalité. En aucun cas, il ne peut être présenté un nombre de
 candidats plus élevé que le double des sièges à pourvoir.
@@ -101,8 +105,8 @@ mais assurent dans l’ensemble la représentation des grandes formes de civilis
 des principaux systèmes juridiques du monde.
 Art. 10
 1. Sont élus ceux qui ont réuni la majorité absolue des voix dans l’Assemblée générale et dans le Conseil de Sécurité.
-2. Le vote au Conseil de Sécurité, soit pour l’élection des juges, soit pour la nomination des membres de la commission visée à l’art. 12 ci-après, ne comportera aucune distinction entre membres permanents et membres non permanents du Conseil
-de Sécurité.
+2. Le vote au Conseil de Sécurité, soit pour l’élection des juges, soit pour la nomination des membres de la commission visée à l’art. 12 ci-après, ne comportera
+aucune distinction entre membres permanents et membres non permanents du Conseil de Sécurité.
 3. Au cas où le double scrutin de l’Assemblée générale et du Conseil de Sécurité se
 porterait sur plus d’un ressortissant du même Etat, le plus âgé est seul élu.
 Art. 11
@@ -175,7 +179,8 @@ Art. 20
 Tout membre de la Cour doit, avant d’entrer en fonction, en séance publique, prendre l’engagement solennel d’exercer ses attributions en pleine impartialité et en toute
 conscience.
 Art. 21
-1. La Cour nomme, pour trois ans, son Président et son Vice-Président ; ils sont rééligibles.
+1. La Cour nomme, pour trois ans, son Président et son Vice-Président ; ils sont
+rééligibles.
 2. Elle nomme son Greffier et peut pourvoir à la nomination de tels autres fonctionnaires qui seraient nécessaires.
 Art. 22
 1. Le siège de la Cour est fixé à La Haye. La Cour peut toutefois siéger et exercer
@@ -184,8 +189,9 @@ ses fonctions ailleurs lorsqu’elle le juge désirable.
 Art. 23
 1. La Cour reste toujours en fonction, excepté pendant les vacances judiciaires, dont
 les périodes et la durée sont fixées par la Cour.
-2. Les membres de la Cour ont droit à des congés périodiques dont la date et la durée seront fixées par la Cour, en tenant compte de la distance qui sépare La Haye de
-leurs foyers.
+2. Les membres de la Cour ont droit à des congés périodiques dont la date et la
+durée seront fixées par la Cour, en tenant compte de la distance qui sépare La Haye
+de leurs foyers.
 3. Les membres de la Cour sont tenus, à moins de congé, d’empêchement pour
 cause de maladie ou autre motif grave dûment justifié auprès du Président, d’être à
 tout moment à la disposition de la Cour.
@@ -204,7 +210,8 @@ décide.
 Règlements des conflits internationaux
 
 Art. 25
-1. Sauf exception expressément prévue par le présent Statut, la Cour exerce ses attributions en séance plénière.
+1. Sauf exception expressément prévue par le présent Statut, la Cour exerce ses
+attributions en séance plénière.
 2. Sous la condition que le nombre des juges disponibles pour constituer la Cour ne
 soit pas réduit à moins de onze, le Règlement de la Cour pourra prévoir que, selon
 les circonstances et à tour de rôle, un ou plusieurs juges pourront être dispensés de
@@ -214,7 +221,8 @@ Art. 26
 1. La Cour peut, à toute époque, constituer une ou plusieurs chambres composées de
 trois juges au moins selon ce qu’elle décidera, pour connaître de catégories déterminées d’affaires, par exemple d’affaires de travail et d’affaires concernant le transit
 et les communications.
-2. La Cour peut, à toute époque, constituer une chambre pour connaître d’une affaire déterminée. Le nombre des juges de cette chambre sera fixé par la Cour avec
+2. La Cour peut, à toute époque, constituer une chambre pour connaître d’une
+affaire déterminée. Le nombre des juges de cette chambre sera fixé par la Cour avec
 l’assentiment des parties.
 3. Les chambres prévues au présent article statueront, si les parties le demandent.
 Art. 27
@@ -286,8 +294,9 @@ Art. 34
 1. Seuls les Etats ont qualité pour se présenter devant la Cour.
 2. La Cour, dans les conditions prescrites par son Règlement, pourra demander aux
 organisations internationales publiques des renseignements relatifs aux affaires portées devant elle, et recevra également lesdits renseignements qui lui seraient présentés par ces organisations de leur propre initiative.
-3. Lorsque l’interprétation de l’acte constitutif d’une organisation internationale publique ou celle d’une convention internationale adoptée en vertu de cet acte est mise
-en question dans une affaire soumise à la Cour, le Greffier en avise cette organisation et lui communique toute la procédure écrite.
+3. Lorsque l’interprétation de l’acte constitutif d’une organisation internationale
+publique ou celle d’une convention internationale adoptée en vertu de cet acte est
+mise en question dans une affaire soumise à la Cour, le Greffier en avise cette organisation et lui communique toute la procédure écrite.
 Art. 35
 1. La Cour est ouverte aux Etats parties au présent Statut.
 2. Les conditions auxquelles elle est ouverte aux autres Etats sont, sous réserve des
@@ -400,7 +409,8 @@ Art. 40
 compromis, soit par une requête, adressées au Greffier-, dans les deux cas, l’objet du
 différend et les parties doivent être indiqués.
 2. Le Greffier donne immédiatement communication de la requête à tous intéressés.
-3. Il en informe également les Membres des Nations Unies par l’entremise du Secrétaire général, ainsi que les autres Etats admis à ester en justice devant la Cour.
+3. Il en informe également les Membres des Nations Unies par l’entremise du
+Secrétaire général, ainsi que les autres Etats admis à ester en justice devant la Cour.
 Art. 41
 1. La Cour a le pouvoir d’indiquer, si elle estime que les circonstances l’exigent,
 quelles mesures conservatoires du droit de chacun doivent être prises à titre provisoire.
@@ -424,7 +434,8 @@ des contre-mémoires, et, éventuellement, des répliques, ainsi que de toute pi
 document à l’appui.
 3. La communication se fait par l’entremise du Greffier dans l’ordre et les délais
 déterminés par la Cour.
-4. Toute pièce produite par l’une des parties doit être communiquée à l’autre en copie certifiée conforme.
+4. Toute pièce produite par l’une des parties doit être communiquée à l’autre en
+copie certifiée conforme.
 5. La procédure orale consiste dans l’audition par la Cour des témoins, experts,
 agents, conseils et avocats.
 Art. 44
@@ -533,8 +544,7 @@ S’il n’en est autrement décidé par la Cour, chaque partie supporte ses fra
 Chapitre IV
 Avis consultatifs
 Art. 65
-1. La Cour peut donner un avis consultatif sur toute question juridique, à la
-demande de tout organe ou institution qui aura été autorisé par la Charte des Nations
+1. La Cour peut donner un avis consultatif sur toute question juridique, à la demande de tout organe ou institution qui aura été autorisé par la Charte des Nations
 Unies6 ou conformément à ses dispositions, à demander cet avis.
 2. Les questions sur lesquelles l’avis consultatif de la Cour est demandé sont exposées à la Cour par une requête écrite qui formule, en termes précis, la question sur
 laquelle l’avis de la Cour est demandé. Il y est joint tout document pouvant servir à
@@ -544,10 +554,13 @@ Art. 66
 les Etats admis à ester en justice devant la Cour.
 2. En outre, à tout Etat admis à ester devant la Cour et à toute organisation internationale jugés, par la Cour ou par le Président si elle ne siège pas, susceptibles de
 fournir des renseignements sur la question, le Greffier fait connaître, par communication spéciale et directe, que la Cour est disposée à recevoir des exposés écrits dans
-un délai à fixer par le Président, ou à entendre des exposés oraux au cours d’une audience publique tenue à cet effet.
+un délai à fixer par le Président, ou à entendre des exposés oraux au cours d’une
+audience publique tenue à cet effet.
 3. Si un de ces Etats, n’ayant pas été l’objet de la communication spéciale visée au
-par. 2 du présent article, exprime le désir de soumettre un exposé écrit ou d’être entendu, la Cour statue.
-4. Les Etats ou organisations qui ont présenté des exposés écrits ou oraux sont admis à discuter les exposés faits par d’autres Etats et organisations dans les formes,
+par. 2 du présent article, exprime le désir de soumettre un exposé écrit ou d’être
+entendu, la Cour statue.
+4. Les Etats ou organisations qui ont présenté des exposés écrits ou oraux sont
+admis à discuter les exposés faits par d’autres Etats et organisations dans les formes,
 mesures et délais fixés, dans chaque cas d’espèce, par la Cour ou, si elle ne siège
 pas, par le Président. A cet effet, le Greffier communique, en temps voulu, les exposés écrits aux Etats ou organisations qui en ont eux-mêmes présenté.
 Art. 67
@@ -566,7 +579,8 @@ Statut de la Cour internationale de Justice
 
 Art. 68
 Dans l’exercice de ses attributions consultatives, la Cour s’inspirera en outre des
-dispositions du présent Statut qui s’appliquent en matière contentieuse, dans la mesure où elle les reconnaîtra applicables.
+dispositions du présent Statut qui s’appliquent en matière contentieuse, dans la
+mesure où elle les reconnaîtra applicables.
 
 Chapitre V
 Amendements
@@ -591,11 +605,13 @@ RS 0.120
 
 Règlements des conflits internationaux
 
-Champ d’application du statut le 3 décembre 2004
+Champ d’application le 7 décembre 20078
 Etats parties
 
+Participation dès le
+
 Afghanistan
-Afrique du Sud
+Afrique du Sudf
 Albanie
 Algérie
 Allemagne
@@ -617,141 +633,114 @@ Belgique*
 Belize
 Bénin
 Bhoutan
-Bolivie
+Bolivieg
 Bosnie et Herzégovinea
 Botswana*
-Brésil
+Brésilg
 Brunéi
 Bulgarie*
 Burkina Faso
 Burundi
 Cambodge*
 Cameroun*
-Canada*
+Canada
 Cap-Vert
 Chili
 Chine
 Hong Kongb
-Macaoc
-Chypre*
-Colombie
-Comores
-Congo (Brazzaville)
+
+19 novembre 1946
+7 novembre 1945
+14 décembre 1955
+8 octobre
+1962
+18 septembre 1973
+28 juillet
+1993
+1er décembre 1976
+11 novembre 1981
+24 octobre
+1945
+24 octobre
+1945
+2 mars
+1992
+1er novembre 1945
+14 décembre 1955
+2 mars
+1992
+18 septembre 1973
+21 septembre 1971
+17 septembre 1974
+9 décembre 1966
+24 octobre
+1945
+27 décembre 1945
+25 septembre 1981
+20 septembre 1960
+21 septembre 1971
+14 novembre 1945
+22 mai
+1992
+17 octobre
+1966
+24 octobre
+1945
+21 septembre 1984
+14 décembre 1955
+20 septembre 1960
+18 septembre 1962
+14 décembre 1955
+20 septembre 1960
+9 novembre 1945
+16 septembre 1975
+24 octobre
+1945
+25 octobre
+1971
+1er juillet
+1997
+
+8
+
 16
 
-Ratification
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
 
-Entrée en vigueur
-
-1er novembre
-
-1945
-
-22 mai
-
-1992
-
-20 septembre
-9 novembre
-
-1960
-1945
-
-25 octobre
-1er juillet
-20 décembre
-20 septembre
-5 novembre
-
-1971
-1997
-1999
-1960
-1945
-
-19 novembre
-7 novembre
-14 décembre
-8 octobre
-18 septembre
-28 juillet
-1er décembre
-11 novembre
-24 octobre
-24 octobre
-2 mars
 22 mars
-14 décembre
-2 mars
-18 septembre
-21 septembre
-17 septembre
-9 décembre
-24 octobre
-27 décembre
-25 septembre
-20 septembre
-21 septembre
-14 novembre
+19 mai
 
-1946
-1945
-1955
-1962
-1973
-1993
-1976
-1981
-1945
-1945
-1992
 2002
-1955
-1992
-1973
 1971
-1974
-1966
-1945
-1945
-1981
-1960
-1971
-1945
 
-17 octobre
-24 octobre
-21 septembre
-14 décembre
-20 septembre
-18 septembre
-14 décembre
+1er août
+
+1980
+
+17 juin
+
+1958
+
+16 mars
+
+1970
+
+24 juin
+
+1992
+
+19 septembre 1957
 3 mars
+1994
 10 mai
-16 septembre
-24 octobre
-
-1966
-1945
-1984
-1955
-1960
-1962
-1955
 1994
-1994
-1975
-1945
 
-3 septembre
-
-2002
-
-12 novembre
-20 septembre
-
-1975
-1960
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 0.193.501
 
@@ -759,84 +748,63 @@ Statut de la Cour internationale de Justice
 
 Etats parties
 
-Congo (Kinshasa) *
+Participation dès le
+
+Macaoc
+Chypre*
+Colombieh
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica* **
-Côte d'Ivoire*
+Côte d’Ivoire
 Croatiea
 Cuba
-Danemark*
-Djibouti
-Dominique
-Egypte*
+Danemark
+Djibouti*
+Dominique*
+Egypte
 El Salvador*
 Emirats arabes unis
 Equateur
 Erythrée
 Espagne*
 Estonie*
-Etats-Unis
+Etats-Unisi
 Ethiopie
 Fidji
-Finlande*
-France
+Finlande
+Francej
 Gabon
 Gambie*
 Géorgie*
 Ghana
 Grèce*
 Grenade
-Guatemala
-Guinée*
-Guinée-Bissau*
+Guatemalag
+Guinée
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Haïti*
 Honduras*
 Hongrie*
 Inde*
 Indonésie
-Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
 
-Ratification
-
+20 décembre
+20 septembre
+5 novembre
+12 novembre
+20 septembre
+20 septembre
+13 septembre
+13 septembre
 2 novembre
 20 septembre
 22 mai
-
-Entrée en vigueur
-
-1945
-1960
-1992
-
-31 juillet
-
-1992
-
-12 décembre
-
-1958
-
-20 septembre
-13 septembre
-13 septembre
-20 février
-29 août
-
-1960
-1991
-1991
-1973
-2001
-
 24 octobre
 24 octobre
 20 septembre
@@ -855,28 +823,38 @@ Entrée en vigueur
 24 octobre
 20 septembre
 21 septembre
-20 juin
+31 juillet
 8 mars
 25 octobre
 17 septembre
 21 novembre
-4 décembre
-17 septembre
+12 décembre
 12 novembre
+17 septembre
 20 septembre
 24 octobre
 17 décembre
 14 décembre
 30 octobre
 28 septembre
-24 octobre
-21 décembre
-14 décembre
-19 novembre
-11 mai
-14 décembre
-18 septembre
 
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
+
+1999
+1960
+1945
+1975
+1960
+1960
+1991
+1991
+1945
+1960
+1992
 1945
 1945
 1977
@@ -895,34 +873,100 @@ Entrée en vigueur
 1945
 1960
 1965
-1995
+1992
 1957
 1945
 1974
 1945
-1998
-1974
+1958
 1968
+1974
 1966
 1945
 1945
 1955
 1945
 1950
-1945
-1945
-1955
-1946
-1949
-1955
-1962
+
+3 septembre 2002
+
+8 février
+
+1989
+
+20 février
+29 août
+
+1973
+2001
+
+10 décembre
+2 septembre
+24 mars
+22 juillet
+27 novembre
+
+1956
+2005
+2006
+1957
+1978
+
+29 octobre
+21 octobre
+
+1990
+1991
+
+25 juin
+
+1958
+
+22 juin
+20 juin
+
+1966
+1995
+
+10 janvier
+
+1994
+
+4 décembre
+
+1998
+
+7 août
+
+1989
+
+4 octobre
+6 juin
+22 octobre
+15 septembre
+
+1921
+1989
+1992
+1974
 
 17
 
 0.193.501
 
+Règlements des conflits internationaux
+
 Etats parties
 
+Participation dès le
+
+Iran
+Iraq
+Irlande
+Islande
+Israëlk
+Italie
+Jamaïque
 Japon*
 Jordanie
 Kazakhstan
@@ -954,33 +998,19 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro*
 Mozambique
 Myanmar
 Namibie
 Nauru*
-Népal
-Nicaragua*
-Niger
-Nigéria*
-Norvège*
-Nouvelle-Zélande*
-Oman
-Ouganda*
-Ouzbékistan
-Pakistan*
 
-18
-
-Règlements des conflits internationaux
-
-Ratification
-
-Entrée en vigueur
-
-17 octobre
-
-1966
-
+24 octobre
+21 décembre
+14 décembre
+19 novembre
+11 mai
+14 décembre
+18 septembre
 18 décembre
 14 décembre
 2 mars
@@ -988,7 +1018,7 @@ Entrée en vigueur
 2 mars
 14 mai
 14 décembre
-6 septembre
+17 octobre
 13 septembre
 24 octobre
 2 novembre
@@ -996,26 +1026,7 @@ Entrée en vigueur
 29 mars
 13 septembre
 24 octobre
-
-1956
-1955
-1992
-1963
-1992
-1963
-1955
-2000
-1991
-1945
-1945
-1955
-1950
-1991
-1945
-
 8 avril
-
-1993
 20 septembre
 17 septembre
 1er décembre
@@ -1031,21 +1042,43 @@ Entrée en vigueur
 2 mars
 28 mai
 27 octobre
+28 juin
 16 septembre
 19 avril
 23 avril
 29 janvier
-14 décembre
-24 avril
-20 septembre
-30 avril
-24 juin
-24 octobre
-7 octobre
-25 octobre
-2 mars
-30 septembre
 
+18
+
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
+
+1945
+1945
+1955
+1946
+1949
+1955
+1962
+1956
+1955
+1992
+1963
+1992
+1963
+1955
+1966
+1991
+1945
+1945
+1955
+1950
+1991
+1945
+1993
 1960
 1957
 1964
@@ -1061,30 +1094,51 @@ Entrée en vigueur
 1992
 1993
 1961
+2006
 1975
 1948
 1990
 1988
-1955
-1929
-1960
-1998
-1996
-1945
-1971
-1962
+
+9 juillet
+
+2007
+
+19 avril
+
+1965
+
+6 septembre 2000
+20 mars
+
+1952
+
+29 mars
+
+1950
+
+15 septembre 1930
+2 juillet
+
 1992
+
+12 décembre
+
+1966
+
+1er septembre 1983
+23 septembre 1968
+28 octobre
+
 1947
 
-24 octobre
+25 avril
 
-1945
+1999
 
-7 octobre
-27 novembre
+29 janvier
 
-1960
-1945
+1988
 
 0.193.501
 
@@ -1092,30 +1146,35 @@ Statut de la Cour internationale de Justice
 
 Etats parties
 
-Ratification
+Participation dès le
 
+Népal
+Nicaragua*
+Niger
+Nigéria*
+Norvège*
+Nouvelle-Zélande*
+Oman
+Ouganda*
+Ouzbékistan
+Pakistan*
 Palaos
-15 décembre
 Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay*
-24 octobre
 Pays-Bas*
 Pérou*
-31 octobre
 Philippines*
 Pologne*
-24 octobre
 Portugal*
 Qatar
 République centrafricaine
 République dominicaine*
 République tchèque
 Roumanie
-Royaume-Uni*
-24 octobre
-Rwanda
+Royaume-Uni* l
 Russie
+Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
@@ -1124,17 +1183,171 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal*
-Serbie-et-Monténégrod
-1er novembre
+Serbie* d
 Seychelles
 Sierra Leone
 Singapour
 Slovaquie*
-19 janvier
 Slovéniea
-22 mai
 Somalie*
 Soudan*
+
+14 décembre
+24 octobre
+20 septembre
+7 octobre
+27 novembre
+24 octobre
+7 octobre
+25 octobre
+2 mars
+30 septembre
+15 décembre
+13 novembre
+10 octobre
+24 octobre
+10 décembre
+31 octobre
+24 octobre
+24 octobre
+14 décembre
+21 septembre
+20 septembre
+24 octobre
+19 janvier
+14 décembre
+24 octobre
+24 octobre
+18 septembre
+23 septembre
+2 mars
+16 septembre
+18 septembre
+19 septembre
+15 décembre
+16 septembre
+28 septembre
+1er novembre
+21 septembre
+27 septembre
+21 septembre
+19 janvier
+22 mai
+20 septembre
+12 novembre
+
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
+
+1955
+1945
+1960
+1960
+1945
+1945
+1971
+1962
+1992
+1947
+1994
+1945
+1975
+1945
+1945
+1945
+1945
+1945
+1955
+1971
+1960
+1945
+1993
+1955
+1945
+1945
+1962
+1983
+1992
+1980
+1979
+1978
+1976
+1975
+1960
+2000
+1976
+1961
+1965
+1993
+1992
+1960
+1956
+
+24 avril
+
+1929
+
+30 avril
+1998
+24 juin
+1996
+22 septembre 1977
+3 octobre
+
+1963
+
+13 septembre 1960
+25 octobre
+
+1921
+
+25 septembre
+1er août
+7 juillet
+18 janvier
+25 mars
+25 février
+
+1996
+1956
+2003
+1972
+1996
+2005
+
+30 septembre 1924
+5 juillet
+
+2004
+
+22 octobre
+25 avril
+
+1985
+1999
+
+28 mai
+
+2004
+
+11 avril
+2 janvier
+
+1963
+1958
+19
+
+0.193.501
+
+Règlements des conflits internationaux
+
+Etats parties
+
+Participation dès le
+
 Sri Lanka
 Suède*
 Suisse*
@@ -1144,86 +1357,21 @@ Syrie
 Tadjikistan
 Tanzanie
 Tchad
-Thaïlande
+Thaïlandeg
 Togo*
 Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquiem
+Ukraine
+Uruguay*
+Vanuatu
+Venezuela
+Vietnam
+Yémene
+Zambie
+Zimbabwe
 
-Entrée en vigueur
-
-1994
-1945
-1945
-1945
-
-1945
-
-2000
-
-1993
-1992
-
-13 novembre
-10 octobre
-25 septembre
-10 décembre
-7 juillet
-24 octobre
-25 mars
-14 décembre
-21 septembre
-20 septembre
-24 octobre
-19 janvier
-14 décembre
-5 juillet
-18 septembre
-24 octobre
-23 septembre
-2 mars
-16 septembre
-18 septembre
-19 septembre
-15 décembre
-16 septembre
-28 septembre
-25 avril
-21 septembre
-27 septembre
-21 septembre
-28 mai
-
-1945
-1975
-1996
-1945
-2003
-1945
-1996
-1955
-1971
-1960
-1945
-1993
-1955
-2004
-1962
-1945
-1983
-1992
-1980
-1979
-1978
-1976
-1975
-1960
-1999
-1976
-1961
-1965
-2004
-
-20 septembre
-12 novembre
 14 décembre
 19 novembre
 28 juillet
@@ -1236,9 +1384,35 @@ Entrée en vigueur
 16 décembre
 20 septembre
 18 septembre
+12 novembre
+2 mars
+24 octobre
+24 octobre
+18 décembre
+15 septembre
+15 novembre
+20 septembre
+30 septembre
+1er décembre
+25 août
 
-1960
-1956
+*
+**
+
+a
+
+b
+
+c
+
+20
+
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
+
 1955
 1946
 1948
@@ -1251,42 +1425,6 @@ Entrée en vigueur
 1946
 1960
 1962
-
-19
-
-0.193.501
-
-Etats parties
-
-Tunisie
-Turkménistan
-Turquie
-Ukraine
-Uruguay*
-Vanuatu
-Venezuela
-Vietnam
-Yémene
-Zambie
-Zimbabwe
-
-Règlements des conflits internationaux
-
-Ratification
-
-30 septembre
-
-Entrée en vigueur
-
-12 novembre
-2 mars
-24 octobre
-24 octobre
-18 décembre
-15 septembre
-15 novembre
-20 septembre
-
 1956
 1992
 1945
@@ -1295,94 +1433,117 @@ Entrée en vigueur
 1981
 1945
 1977
-
-1er décembre
-25 août
-
+1947
 1964
 1980
 
-1947
+6 avril
+28 juillet
+31 août
+25 mai
 
-* Réserves et déclarations ainsi que déclarations concernant l’art. 36 du Statut, voir ci-après.
-** Objections, voir ci-après.
+1957
+1948
+1987
+1969
 
-a
+24 octobre
 
-b
+1979
 
-c
+19 janvier
+
+1921
+
+Réserves et déclarations ainsi que déclarations concernant l’art. 36 du Statut.
+Objections.
+Les réserves, déclarations et objections ainsi que les déclarations concernant l’art. 36
+du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes
+en français et en anglais pourront être consultés à l’adresse du site Internet des Nations
+Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et
+de Macédoine ont déposé une communication concernant la déclaration selon l’art. 36
+de la République fédéral de Yougoslavie (aujourd’hui Serbie-et-Monténégro)
+daté du 25 avril 1999.
+Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire
+de Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également
+applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
+
+0.193.501
+
+Statut de la Cour internationale de Justice
+
+Etats parties
 
 d
 
 e
+f
+g
+h
 
-20
+i
+j
 
-Les réserves, déclarations et objections ainsi que les déclarations concernant l’art. 36
-du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes
-en français et en anglais pourront être consultés à l’adresse du site Internet des Nations
-Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et
-de Macédoine ont déposé une communication concernant la déclaration selon l'art. 36
-de la République fédéral de Yougoslavie (aujourd'hui Serbie-et-Monténégro)
-daté du 25 avril 1999.
-Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d'une
-déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong
-est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également applicable à la
-RAS Hong Kong à partir du 1er juillet 1997.
-Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d'une
-déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue
-une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de
-la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la RAS Macao à
-partir du 20 déc. 1999.
-Jusqu'à son démembrement, la République fédérale de Yougoslavie fut l'un des membres
-originaires des Nations Unies selon l'art. 3 de la Charte (RS 0.120, ratification: 19.10.1945 /
-entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le 24.10.1945).
+k
+l
+m
+
+Participation dès le
+
+Date du dépôt de la
+dernière déclaration
+de reconnaissance
+obligatoire selon
+l’art. 36 du Statut
+
+Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres
+originaires des Nations Unies selon l’art. 3 de la Charte (RS 0.120, ratification:
+19.10.1945 / entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le
+24.10.1945).
 Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la
 Serbie-et-Monténégro.
 Le 22 mai 1990: Unification de la République Arabe du Yémen et la République
 démocratique populaire du Yémen en la République du Yémen.
+La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO 1959 310) a été retirée le
+12 avril 1967; ce retrait prend effet à compter de la même date.
+Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la
+Thaïlande (RO 1959 310), faites pour des durées limitées, sont venues à expiration.
+Le 5 décembre 2001, le Gouvernement colombien a notifié au Secrétaire général des
+Nations Unies l’abrogation de sa déclaration du 30 octobre 1937 (RO 1970 1337). Cette
+abrogation a pris effet le 5 décembre 2001.
+La déclaration des Etats-Unis du 26 août 1946 (RO 1959 294, 1984 977) a été retirée le
+7 oct. 1985 avec effet le 7 avril 1986.
+Le 10 janv. 1974, le Gouvernement français a notifié au Secrétaire général des Nations
+Unies l’abrogation de sa déclaration du 20 mai 1966 (RO 1970 1337). Cette abrogation a
+pris effet le 10 janv. 1974.
+La déclaration d’Israël du 17 oct. 1956 (RO 1959 298, 1984 977) a été retirée le
+19 nov. 1985; ce retrait prend effet à compter de la même date.
+Le Royaume-Uni a amendé sa déclaration du 1er janvier 1969 (RO 1970 1332) avec effet
+au 5 juillet 2004.
+La déclaration de la Turquie (RO 1959 1031, 1970 1335), faite pour une durée limitée, est
+venue à expiration.
 
-Statut de la Cour internationale de Justice
-
-0.193.501
-
-Réserves et déclarations
+Réserves et déclarations, ainsi que les déclarations selon
+art. 36 du Statut
 Suisse
 Le Conseil fédéral suisse, dûment autorisé à cet effet par un arrêté fédéral pris le
-12 mars 19488 par l’Assemblée fédérale de la Confédération suisse et entré en vigueur le 17 juin 1948.
-Déclare par les présentes que la Confédération suisse reconnaît comme obligatoire
-de plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la
+12 mars 19489 par l’Assemblée fédérale de la Confédération suisse et entré en vigueur le 17 juin 1948,
+déclare par les présentes que la Confédération suisse reconnaît comme obligatoire de
+plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la
 même obligation, la juridiction de la Cour internationale de Justice sur tous les différends d’ordre juridique ayant pour objet:
-a.
 
-L’interprétation d’un traité,
+9
 
-b.
-
-Tout point de droit international
-
-c.
-
-La réalité de tout fait qui, s’il était établi, constituerait la violation d’un
-engagement international,
-
-d.
-
-La nature ou l’étendue de la réparation due pour la rupture d’un engagement
-international,
-
-Cette déclaration, qui est fondée sur l’art. 36 du Statut de la Cour internationale de
-Justice, portera effet dès la date à laquelle la Confédération suisse sera devenue
-partie à ce Statut et aussi longtemps qu’elle n’aura pas été abrogée moyennant un
-préavis d’un an.
-
-8
-
-Voir ci-après.
+RO 1948 1033
 
 21
 
@@ -1390,90 +1551,26 @@ Voir ci-après.
 
 Règlements des conflits internationaux
 
-Arrêté fédéral
-concernant l’adhésion de la Suisse au statut
-de la Cour internationale de justice et la reconnaissance
-de la juridiction obligatoire de cette cour aux termes
-de l’article 36 du statut
-du 12 mars 1948
-
-L’Assemblée fédérale de la Confédération suisse,
-vu le message du Conseil fédéral du 8 juillet 19479
-arrêté:
-Art. 1
-Le Conseil fédéral est autorisé à déposer entre les mains du secrétaire général des
-Nations Unies un instrument d’adhésion10 au statut de la Cour internationale de justice portant:
-a.
-
-Acceptation des dispositions du statut;
-
-b.
-
-Acceptation de toutes les obligations qui découlent pour un membre des
-Nations Unies de l’art. 94 de la charte11;
-
-c.
-
-Engagement de verser une contribution aux frais de la cour, dont l’assemblée
-générale des Nations Unies fixera équitablement le montant de temps à autre
-après consultation du Conseil fédéral.
-
-Art. 2
-1 Le Conseil fédéral est autorisé à remettre au secrétaire général des Nations Unies
-
-une déclaration12 aux termes de laquelle la Suisse reconnaît comme obligatoire de
-plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la
-même obligation, la juridiction de la Cour internationale de justice sur tous les différends d’ordre juridique ayant pour objet:
 a.
 
 L’interprétation d’un traité;
 
 b.
 
-Tout point de droit international,
-
-RO 1948 1033
-9
-FF 1947 II 525
-10
-L’instrument d’adhésion a été déposé le 28 juillet 1948. La Suisse est ainsi devenue
-partie au statut de la Cour internationale de justice.
-11
-RS 0.120
-12
-Cette déclaration a été remise le 28 juillet 1948.
-
-22
-
-Statut de la Cour internationale de Justice
-
-0.193.501
+Tout point de droit international;
 
 c.
 
-La réalité de tout fait qui, s’il était établi, constituerait la violation d’un
-engagement international;
+La réalité de tout fait qui, s’il était établi, constituerait la violation d’un engagement international;
 
 d.
 
 La nature ou l’étendue de la réparation due pour la rupture d’un engagement
 international.
 
-2 Cette déclaration liera la Suisse jusqu’à son abrogation moyennant un préavis d’un
+Cette déclaration, qui est fondée sur l’art. 36 du Statut de la Cour internationale de
+Justice, portera effet dès la date à laquelle la Confédération suisse sera devenue
+partie à ce Statut et aussi longtemps qu’elle n’aura pas été abrogée moyennant un
+préavis d’un an.
 
-an.
-Art. 3
-Le présent arrêté est soumis aux dispositions de l’art. 89, al. 4, de la constitution fédérale13 concernant le référendum en matière de traités internationaux.
-
-13
-
-[RS 1 3]. Voir actuellement l'art. 141 al. 1 let. d la Constitution du 18 avril 1999
-(RS 101).
-
-23
-
-0.193.501
-
-24
-
-Règlements des conflits internationaux
+22
