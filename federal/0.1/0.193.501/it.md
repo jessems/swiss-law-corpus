@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statuto della Corte internazionale di Giustizia, del 26 giugno 1945"
 lang: "it"
-version: "2004-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20041203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20041203-it-pdf-a.pdf"
+version: "2007-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20071207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20071207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Traduzione1
 
 Statuto
 della Corte internazionale di Giustizia del 26 giugno 1945
-Atto d’adesione depositato dalla Svizzera il 28 luglio 19482
+Atto d’adesione depositato dalla Svizzera il 28 luglio 1948
+Approvato dall'AF il 12 marzo 19482
 Entrato in vigore per la Svizzera il 28 luglio 1948
 
-(Stato 15 febbraio 2005)
+(Stato 7 dicembre 2007)
 
 Art. 1
 La Corte internazionale di Giustizia istituita dalla Carta delle Nazioni Unite3 come
@@ -42,14 +43,13 @@ Art. 4
 1. I membri della Corte sono eletti dall’Assemblea generale e dal Consiglio di
 Sicurezza sopra una lista di candidati proposti dai gruppi nazionali della Corte
 permanente d’Arbitrato, in conformità delle seguenti disposizioni.
-2. Per ciò che riguarda i Membri delle Nazioni Unite non rappresentati nella Corte
-permanente d’Arbitrato, i candidati saranno presentati da gruppi nazionali designati
+
 RU 1948 1010; FF 1947 II 510 ediz. ted. 525 ediz. franc.
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta
 2
-Vedi il DF de 12 mar. 1948 pubblicato alla fine del presente Statuto.
+RU 1948 1007
 3
 RS 0.120
 
@@ -59,6 +59,8 @@ RS 0.120
 
 Componimento di conflitti internazionali
 
+2. Per ciò che riguarda i Membri delle Nazioni Unite non rappresentati nella Corte
+permanente d’Arbitrato, i candidati saranno presentati da gruppi nazionali designati
 a tal uopo dai loro governi nelle stesse condizioni come quelle previste per i membri
 della Corte permanente d’Arbitrato nell’articolo 44 della Convenzione dell’Aja del
 19074 sulla soluzione pacifica dei conflitti internazionali.
@@ -90,9 +92,6 @@ Consiglio di Sicurezza.
 Art. 8
 L’Assemblea generale ed il Consiglio di Sicurezza procedono, indipendentemente
 l’una dall’altro, all’elezione dei membri della Corte.
-Art. 9
-In ogni elezione, gli elettori veglieranno a che le persone chiamate a far parte della
-Corte non soltanto posseggano individualmente le condizioni richieste, ma altresì
 
 4
 
@@ -104,6 +103,9 @@ Statuto della Corte internazionale di Giustizia
 
 0.193.501
 
+Art. 9
+In ogni elezione, gli elettori veglieranno a che le persone chiamate a far parte della
+Corte non soltanto posseggano individualmente le condizioni richieste, ma altresì
 che nel loro complesso siano rappresentate le grandi forme di civiltà ed i principali
 sistemi giuridici del mondo.
 Art. 10
@@ -131,11 +133,6 @@ sulla lista di presentazione prevista nell’articolo 7.
 un termine da stabilirsi dal Consiglio di Sicurezza, scegliendo i titolari fra le persone
 che hanno ottenuto dei voti sia nell’Assemblea generale sia nel Consiglio di Sicurezza.
 4. In caso di parità di voti fra i giudici, decide il voto del più anziano dì essi per età.
-Art. 13
-1. I membri della Corte sono eletti per un periodo di nove anni e sono rieleggibili;
-tuttavia, per quanto concerne i giudici nominati nella prima elezione della Corte, le
-funzioni di cinque giudici giungono a termine dopo tre anni, e quelle di cinque altri
-giudici, dopo sei anni.
 
 3
 
@@ -143,6 +140,11 @@ giudici, dopo sei anni.
 
 Componimento di conflitti internazionali
 
+Art. 13
+1. I membri della Corte sono eletti per un periodo di nove anni e sono rieleggibili;
+tuttavia, per quanto concerne i giudici nominati nella prima elezione della Corte, le
+funzioni di cinque giudici giungono a termine dopo tre anni, e quelle di cinque altri
+giudici, dopo sei anni.
 2. I giudici, la cui durata in carica giunge a termine dopo trascorsi i periodi iniziali
 di tre e sei anni indicati qui sopra, sono designati dal Segretario generale immediatamente dopo la prima elezione, mediante estrazione a sorte.
 3. I membri della Corte rimangono in carica fino alla loro sostituzione. Dopo questa, essi continuano a giudicare sui casi che erano stati loro affidati in precedenza.
@@ -152,8 +154,7 @@ notificazione ha per effetto di rendere vacante un seggio.
 Art. 14
 Si provvede all’occupazione dei seggi divenuti vacanti col procedimento seguito per
 la prima elezione, con riserva della disposizione qui appresso: nel mese dopo che il
-seggio si è reso vacante, il Segretario generale procede all’invito prescritto
-nell’articolo 5, e la data dell’elezione è fissata dal Consiglio di Sicurezza.
+seggio si è reso vacante, il Segretario generale procede all’invito prescritto nell’articolo 5, e la data dell’elezione è fissata dal Consiglio di Sicurezza.
 Art. 15
 Il membro della Corte, eletto in sostituzione d’un membro il cui mandato non è
 ancora scaduto, termina il periodo di nomina del suo predecessore.
@@ -168,11 +169,6 @@ occupati anteriormente come agenti, consulenti o avvocati di una delle parti, co
 membri di un tribunale nazionale o internazionale, di una commissione d’inchiesta
 od a qualsiasi altro titolo.
 3. In caso di dubbio, decide la Corte.
-Art. 18
-1. Un membro della Corte non può essere rimosso dalle sue funzioni se non quando,
-per giudizio unanime degli altri membri, egli abbia cessato di soddisfare alle condizioni richieste.
-2. Il Segretario generale ne è informato ufficialmente dal Cancelliere della Corte.
-3. Con questa comunicazione il seggio di cui si tratta diventa vacante.
 
 4
 
@@ -180,6 +176,11 @@ Statuto della Corte internazionale di Giustizia
 
 0.193.501
 
+Art. 18
+1. Un membro della Corte non può essere rimosso dalle sue funzioni se non quando,
+per giudizio unanime degli altri membri, egli abbia cessato di soddisfare alle condizioni richieste.
+2. Il Segretario generale ne è informato ufficialmente dal Cancelliere della Corte.
+3. Con questa comunicazione il seggio di cui si tratta diventa vacante.
 Art. 19
 Nell’esercizio delle loro funzioni, i membri della Corte fruiscono dei privilegi e
 delle immunità di ordine diplomatico.
@@ -205,16 +206,14 @@ domicilio dei giudici.
 causa di malattia o d’altro motivo grave debitamente giustificato presso il Presidente, ad essere in ogni tempo a disposizione della Corte.
 Art. 24
 1. Se, per una ragione speciale, un membro della Corte ritiene di non poter partecipare al giudizio di una determinata questione, ne informerà il Presidente.
-2. Se il Presidente ritiene che uno dei membri della Corte non debba, per una ragione speciale, partecipare al giudizio di una questione, ne lo avverte.
-3. Quando, in casi siffatti, il membro della Corte e il Presidente non siano
-d’accordo, decide la Corte.
-
 5
 
 0.193.501
 
 Componimento di conflitti internazionali
 
+2. Se il Presidente ritiene che uno dei membri della Corte non debba, per una ragione speciale, partecipare al giudizio di una questione, ne lo avverte.
+3. Quando, in casi siffatti, il membro della Corte e il Presidente non siano d’accordo, decide la Corte.
 Art. 25
 1. Salvo eccezione espressamente prevista dal presente Statuto, la Corte esercita le
 sue attribuzioni in seduta plenaria.
@@ -244,8 +243,6 @@ nell’impossibilità di assistere alla seduta.
 Art. 30
 1. La Corte determina con un regolamento il modo secondo il quale essa esercita le
 proprie attribuzioni. Essa regola segnatamente la sua procedura.
-2. Il Regolamento della Corte può prevedere che i giudici della Corte o delle camere
-siano assistiti da assessori senza diritto di voto.
 
 6
 
@@ -253,6 +250,8 @@ Statuto della Corte internazionale di Giustizia
 
 0.193.501
 
+2. Il Regolamento della Corte può prevedere che i giudici della Corte o delle camere
+siano assistiti da assessori senza diritto di voto.
 Art. 31
 1. I giudici della nazionalità di ciascuna delle parti conservano il diritto di sedere
 nell’affare onde la Corte è adita.
@@ -288,14 +287,16 @@ alle quali sono corrisposte pensioni ai membri della Corte e al Cancelliere, com
 pure le condizioni alle quali i membri della Corte e il Cancelliere sono rimborsati
 delle loro spese di viaggio.
 8. Gli onorari, le indennità e le diarie sono esenti da qualsiasi imposta.
-Art. 33
-Le spese della Corte vengono sostenute dalle Nazioni Unite nel modo che sarà
-stabilito dall’Assemblea generale.
+
 7
 
 0.193.501
 
 Componimento di conflitti internazionali
+
+Art. 33
+Le spese della Corte vengono sostenute dalle Nazioni Unite nel modo che sarà
+stabilito dall’Assemblea generale.
 
 Capo II
 Competenza della Corte
@@ -336,6 +337,12 @@ b.
 
 qualsivoglia questione di diritto internazionale;
 
+RS 0.120
+
+Statuto della Corte internazionale di Giustizia
+
+0.193.501
+
 c.
 
 l’esistenza di qualunque fatto il quale, se fosse provato, costituirebbe violazione di un impegno internazionale;
@@ -343,12 +350,6 @@ l’esistenza di qualunque fatto il quale, se fosse provato, costituirebbe viola
 d.
 
 la natura o la portata della riparazione dovuta per la violazione di un impegno internazionale.
-
-RS 0.120
-
-Statuto della Corte internazionale di Giustizia
-
-0.193.501
 
 3. Le surriferite dichiarazioni possono essere fatte puramente e semplicemente o
 sotto condizione di reciprocità da parte di parecchi o di certi Stati ovvero anche per
@@ -374,8 +375,7 @@ le convenzioni internazionali, generali o speciali, che istituiscono delle regol
 
 b.
 
-la consuetudine internazionale che attesta una pratica generale accettata
-come diritto;
+la consuetudine internazionale che attesta una pratica generale accettata come diritto;
 
 c.
 
@@ -605,10 +605,9 @@ Capo V
 Emendamenti
 Art. 69
 Gli emendamenti al presente Statuto saranno eseguiti seguendo una procedura analoga a quella prevista per gli emendamenti alla Carta delle Nazioni Unite8, con
-riserva delle disposizioni che potrebbe adottare l’Assemblea generale, su
-raccomandazione del Consiglio di Sicurezza, per regolare la partecipazione a questa
-procedura degli Stati che, pur avendo accettato il presente Statuto, non sono Membri
-delle Nazioni Unite.
+riserva delle disposizioni che potrebbe adottare l’Assemblea generale, su raccomandazione del Consiglio di Sicurezza, per regolare la partecipazione a questa procedura
+degli Stati che, pur avendo accettato il presente Statuto, non sono Membri delle
+Nazioni Unite.
 Art. 70
 La Corte può proporre gli emendamenti che essa reputerà necessario di apportare al
 presente Statuto, mediante comunicazioni scritte dirette al Segretario generale,
@@ -624,8 +623,10 @@ RS 0.120
 
 Componimento di conflitti internazionali
 
-Campo d'applicazione dello Statuto il 3 dicembre 2004
+Campo d’applicazione il 7 dicembre 20079
 Stati partecipanti
+
+Dal
 
 Afghanistan
 Albania
@@ -648,59 +649,20 @@ Belgio*
 Belize
 Benin
 Bhutan
-Bolivia
+Boliviaf
 Bosnia e Erzegovinaa
-Botswana
-Brasile
+Botswana*
+Brasilef
 Brunei
 Bulgaria*
 Burkina Faso
 Burundi
 Cambogia*
 Camerun*
-Canada*
+Canada
 Capo Verde
 Ciad
 Cile
-Cina
-Hong Kongb
-Macaoc
-Cipro*
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)*
-16
-
-Ratifica
-
-Entrata in vigore
-
-1° novembre
-
-1945
-
-22 maggio
-
-1992
-
-20 settembre
-9 novembre
-
-1960
-1945
-
-25 ottobre
-1° luglio
-20 dicembre
-20 settembre
-5 novembre
-
-1971
-1997
-1999
-1960
-1945
 
 19 novembre
 14 dicembre
@@ -711,7 +673,7 @@ Entrata in vigore
 24 ottobre
 24 ottobre
 2 marzo
-22 marzo
+1° novembre
 14 dicembre
 2 marzo
 18 settembre
@@ -724,6 +686,28 @@ Entrata in vigore
 20 settembre
 21 settembre
 14 novembre
+22 maggio
+17 ottobre
+24 ottobre
+21 settembre
+14 dicembre
+20 settembre
+18 settembre
+14 dicembre
+20 settembre
+9 novembre
+16 settembre
+20 settembre
+24 ottobre
+
+9
+
+16
+
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
 
 1946
 1955
@@ -734,7 +718,7 @@ Entrata in vigore
 1945
 1945
 1992
-2002
+1945
 1955
 1992
 1973
@@ -747,20 +731,7 @@ Entrata in vigore
 1960
 1971
 1945
-
-17 ottobre
-24 ottobre
-21 settembre
-14 dicembre
-20 settembre
-18 settembre
-14 dicembre
-3 marzo
-10 maggio
-16 settembre
-20 settembre
-24 ottobre
-
+1992
 1966
 1945
 1984
@@ -768,23 +739,44 @@ Entrata in vigore
 1960
 1962
 1955
-1994
-1994
+1960
+1945
 1975
 1960
 1945
 
-3 settembre
+22 marzo
+19 maggio
 
 2002
+1971
 
-12 novembre
-20 settembre
-20 settembre
+1° agosto
 
-1975
-1960
-1960
+1980
+
+17 giugno
+
+1958
+
+16 marzo
+
+1970
+
+24 giugno
+
+1992
+
+19 settembre
+3 marzo
+10 maggio
+
+1957
+1994
+1994
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.193.501
 
@@ -792,16 +784,26 @@ Statuto della Corte internazionale di Giustizia
 
 Stati partecipanti
 
+Dal
+
+Cina
+Hong Kongb
+Macaoc
+Cipro*
+Colombiag
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica* **
 Croaziaa
 Cuba
-Côte d'Ivoire*
-Danimarca*
-Dominica
+Côte d’Ivoire
+Danimarca
+Dominica*
 Ecuador
-Egitto*
+Egitto
 El Salvador*
 Emirati Arabi Uniti
 Eritrea
@@ -809,8 +811,8 @@ Estonia*
 Etiopia
 Figi
 Filippine*
-Finlandia*
-Francia
+Finlandia
+Franciah
 Gabon
 Gambia*
 Georgia*
@@ -818,58 +820,29 @@ Germania
 Ghana
 Giamaica
 Giappone*
-Gibuti
+Gibuti*
 Giordania
 Grecia*
 Grenada
-Guatemala
-Guinea*
+Guatemalaf
+Guinea
 Guinea equatoriale
-Guinea-Bissau*
-Guyana
-Haiti*
-Honduras*
-India*
-Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Marshall
-Israele
+Guinea-Bissau
 
-Ratifica
-
-Entrata in vigore
-
+25 ottobre
+1° luglio
+20 dicembre
+20 settembre
+5 novembre
+12 novembre
+20 settembre
+20 settembre
+13 settembre
+13 settembre
 2 novembre
 22 maggio
-
-1945
-1992
-
-20 settembre
-
-1960
-
-31 luglio
-
-1992
-
-12 dicembre
-
-1958
-
-13 settembre
-13 settembre
-20 febbraio
-
-1991
-1991
-1973
-
 24 ottobre
-29 agosto
+20 settembre
 24 ottobre
 18 dicembre
 21 dicembre
@@ -885,7 +858,7 @@ Entrata in vigore
 24 ottobre
 20 settembre
 21 settembre
-20 giugno
+31 luglio
 18 settembre
 8 marzo
 18 settembre
@@ -895,23 +868,29 @@ Entrata in vigore
 25 ottobre
 17 settembre
 21 novembre
-4 dicembre
+12 dicembre
 12 novembre
 17 settembre
-20 settembre
-24 ottobre
-17 dicembre
-30 ottobre
-28 settembre
-24 ottobre
-21 dicembre
-14 dicembre
-19 novembre
-13 settembre
-11 maggio
 
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
+
+1971
+1997
+1999
+1960
 1945
-2001
+1975
+1960
+1960
+1991
+1991
+1945
+1992
+1945
+1960
 1945
 1978
 1945
@@ -927,7 +906,7 @@ Entrata in vigore
 1945
 1960
 1965
-1995
+1992
 1973
 1957
 1962
@@ -937,27 +916,90 @@ Entrata in vigore
 1945
 1974
 1945
-1998
+1958
 1968
 1974
-1966
-1945
-1945
-1945
-1950
-1945
-1945
-1955
-1946
-1991
-1949
 
+3 settembre
+
+2002
+
+8 febbraio
+
+1889
+
+20 febbraio
+
+1973
+
+29 agosto
+10 dicembre
+24 marzo
+
+2001
+1956
+2006
+
+22 luglio
+27 novembre
+
+1957
+1978
+
+21 ottobre
+
+1991
+
+18 gennaio
+25 giugno
+
+1972
+1958
+
+22 giugno
+20 giugno
+
+1966
+1995
+
+9 luglio
+2 settembre
+
+2007
+2005
+
+10 gennaio
+
+1994
+
+4 dicembre
+
+1998
+
+7 agosto
+
+1989
 17
 
 0.193.501
 
+Componimento di conflitti internazionali
+
 Stati partecipanti
 
+Dal
+
+Guyana
+Haiti*
+Honduras*
+India*
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Marshall
+Israelei
 Italia
 Kazakstan
 Kenya*
@@ -980,67 +1022,34 @@ Maldive
 Mali
 Malta*
 Marocco
-Mauritania*
-Maurizio
+Mauritania
+Maurizio*
 Messico*
 Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro*
 Mozambico
-Myanmar
-Namibia
-Nauru*
-Nepal
-Nicaragua*
-Niger
-Nigeria*
-Norvegi*a
-Nuova Zelanda*
-Oman
-Paesi Bassi*
-Pakistan*
-Palau
-Panama*
-Papua Nuova Guinea
 
-18
-
-Componimento di conflitti internazionali
-
-Ratifica
-
-Entrata in vigore
-
-17 ottobre
-
-1966
-
-8 aprile
-
-1993
-
+20 settembre
 24 ottobre
-
-1945
-
-7 ottobre
-27 novembre
-
-1960
-1945
-
-15 dicembre
-
-1994
-
+17 dicembre
+30 ottobre
+28 settembre
+24 ottobre
+21 dicembre
+14 dicembre
+19 novembre
+13 settembre
+11 maggio
 14 dicembre
 2 marzo
 16 dicembre
 2 marzo
 14 maggio
 14 dicembre
-6 settembre
+17 ottobre
 13 settembre
 24 ottobre
 2 novembre
@@ -1048,22 +1057,7 @@ Entrata in vigore
 29 marzo
 13 settembre
 24 ottobre
-
-1955
-1992
-1963
-1992
-1963
-1955
-2000
-1991
-1945
-1945
-1955
-1950
-1991
-1945
-
+8 aprile
 20 settembre
 1° dicembre
 17 settembre
@@ -1078,20 +1072,42 @@ Entrata in vigore
 2 marzo
 28 maggio
 27 ottobre
+28 giugno
 16 settembre
-19 aprile
-23 aprile
-29 gennaio
-14 dicembre
-24 aprile
-20 settembre
-30 aprile
-24 giugno
-24 ottobre
-7 ottobre
-10 dicembre
-30 settembre
 
+18
+
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
+
+1966
+1945
+1945
+1945
+1950
+1945
+1945
+1955
+1946
+1991
+1949
+1955
+1992
+1963
+1992
+1963
+1955
+1966
+1991
+1945
+1945
+1955
+1950
+1991
+1945
+1993
 1960
 1964
 1957
@@ -1106,25 +1122,56 @@ Entrata in vigore
 1992
 1993
 1961
+2006
 1975
-1948
-1990
-1988
-1955
-1929
-1960
-1998
-1996
-1945
-1971
-1945
+
+4 ottobre
+6 giugno
+15 settembre
+
+1921
+1986
+1974
+
+19 aprile
+
+1965
+
+6 settembre
+
+2000
+
+20 marzo
+
+1952
+
+29 marzo
+
+1950
+
+15 settembre
+
+1930
+
+2 luglio
+12 dicembre
+
+1992
+1966
+
+1° settembre
+
+1983
+
+23 settembre
+28 ottobre
+
+1968
 1947
 
-13 novembre
-10 ottobre
+25 aprile
 
-1945
-1975
+1999
 
 0.193.501
 
@@ -1132,16 +1179,29 @@ Statuto della Corte internazionale di Giustizia
 
 Stati partecipanti
 
-Ratifica
+Dal
 
-Entrata in vigore
-
+Myanmar
+Namibia
+Nauru*
+Nepal
+Nicaragua*
+Niger
+Nigeria*
+Norvegia*
+Nuova Zelanda*
+Oman
+Paesi Bassi*
+Pakistan*
+Palau
+Panama*
+Papua Nuova Guinea
 Paraguay*
 Perù*
 Polonia*
 Portogallo*
 Qatar
-Regno Unito*
+Regno Unito* j
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana*
@@ -1156,60 +1216,35 @@ Samoa
 San Marino
 Seicelle
 Senegal*
-Serbia e Montenegrod
+Serbia* d
 Sierra Leone
 Singapore
 Siria
 Slovacchia*
 Sloveniaa
 Somalia*
-Spagna*
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan*
-Suriname*
-Svezia*
-Svizzera*
-Swaziland*
-São Tomé e Príncipe
-Tagikistan
-Tanzania
-Thailandia
-Togo*
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
 
+19 aprile
+23 aprile
+29 gennaio
+14 dicembre
+24 ottobre
+20 settembre
+7 ottobre
+27 novembre
+24 ottobre
+7 ottobre
+10 dicembre
+30 settembre
+15 dicembre
+13 novembre
+10 ottobre
 24 ottobre
 31 ottobre
 24 ottobre
-
-1945
-1945
-1945
-
-24 ottobre
-
-1945
-
-1° novembre
-
-2000
-
-19 gennaio
-22 maggio
-
-1993
-1992
-
-25 settembre
-7 luglio
-25 marzo
 14 dicembre
 21 settembre
-5 luglio
+24 ottobre
 20 settembre
 19 gennaio
 24 ottobre
@@ -1224,18 +1259,40 @@ Turkmenistan
 2 marzo
 21 settembre
 28 settembre
-25 aprile
+1° novembre
 27 settembre
 21 settembre
 24 ottobre
-28 maggio
+19 gennaio
+22 maggio
+20 settembre
 
-1996
-2003
-1996
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
+
+1948
+1990
+1988
+1955
+1945
+1960
+1960
+1945
+1945
+1971
+1945
+1947
+1994
+1945
+1975
+1945
+1945
+1945
 1955
 1971
-2004
+1945
 1960
 1993
 1945
@@ -1250,13 +1307,111 @@ Turkmenistan
 1992
 1976
 1960
-1999
+2000
 1961
 1965
 1945
+1993
+1992
+1960
+
+29 gennaio
+
+1988
+
+24 aprile
+
+1929
+
+30 aprile
+24 giugno
+22 settembre
+
+1998
+1996
+1977
+
+1° agosto
+13 settembre
+
+1956
+1960
+
+25 ottobre
+
+1921
+
+25 settembre
+7 luglio
+25 marzo
+25 febbraio
+
+1996
+2003
+1996
+2005
+
+5 luglio
+
 2004
 
-20 settembre
+30 settembre
+
+1924
+
+2 ottobre
+25 aprile
+
+1985
+1999
+
+28 maggio
+
+2004
+
+11 aprile
+
+1963
+19
+
+0.193.501
+
+Componimento di conflitti internazionali
+
+Stati partecipanti
+
+Dal
+
+Spagna*
+Sri Lanka
+Stati Unitik
+Sudafrical
+Sudan*
+Suriname*
+Svezia*
+Svizzera*
+Swaziland*
+São Tomé e Príncipe
+Tagikistan
+Tanzania
+Thailandiaf
+Togo*
+Trinidad e Tobago
+Tunisia
+Turchiam
+Turkmenistan
+Ucraina
+Uganda*
+Ungheria*
+Uruguay*
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemene
+Zambia
+Zimbabwe
+
 14 dicembre
 14 dicembre
 24 ottobre
@@ -1275,8 +1430,32 @@ Turkmenistan
 12 novembre
 24 ottobre
 2 marzo
+24 ottobre
+25 ottobre
+14 dicembre
+18 dicembre
+2 marzo
+15 settembre
+15 novembre
+20 settembre
+30 settembre
+1° dicembre
+25 agosto
 
-1960
+*
+**
+
+a
+
+b
+
+20
+
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
+
 1955
 1955
 1945
@@ -1295,53 +1474,6 @@ Turkmenistan
 1956
 1945
 1992
-
-19
-
-0.193.501
-
-Stati partecipanti
-
-Ucraina
-Uganda*
-Ungheria*
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemene
-Zambia
-Zimbabwe
-*
-**
-a
-
-b
-
-c
-
-d
-
-e
-
-Componimento di conflitti internazionali
-
-Ratifica
-
-30 settembre
-
-Entrata in vigore
-
-24 ottobre
-25 ottobre
-14 dicembre
-18 dicembre
-2 marzo
-15 settembre
-15 novembre
-20 settembre
-
 1945
 1962
 1955
@@ -1350,17 +1482,44 @@ Entrata in vigore
 1981
 1945
 1977
-
-1° dicembre
-25 agosto
-
+1947
 1964
 1980
 
-1947
+29 ottobre
 
-Riserve e dichiarazioni, nonché dichiarazioni previste dall’art. 36, vedi qui appresso.
-Obiezioni, vedi qui appresso.
+1990
+
+2 gennaio
+31 agosto
+6 aprile
+28 luglio
+26 maggio
+
+1958
+1987
+1957
+1948
+1969
+
+24 ottobre
+
+1979
+
+3 ottobre
+22 ottobre
+28 gennaio
+
+1963
+1992
+1921
+
+Riserve e dichiarazioni, nonché dichiarazioni previste dall’art. 36.
+Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’articolo 36
+dello Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi
+francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle
+Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno
 depositato una comunicazione concernente la dichiarazione prevista dall’articolo 36
 paragrafo 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia e Montenegro) il
@@ -1370,6 +1529,36 @@ dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
 Cinese. In virtù della dichiarazione cinese del 20 giu. 1997 lo Statuto è applicabile dal
 1° lug. 1997 anche alla RAS Hong Kong.
+
+0.193.501
+
+Statuto della Corte internazionale di Giustizia
+
+Stati partecipanti
+
+c
+
+d
+
+e
+f
+g
+
+h
+
+i
+j
+k
+l
+m
+
+Dal
+
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
+
 Dal 13 dic. 1999 al 19 dic. 1999 lo Statuto era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla
@@ -1381,28 +1570,36 @@ presente Statuto (partecipazione: dal 24.10.1945). Il 4 feb. 2003 la Repubblica 
 Jugoslavia è diventata Serbia e Montenegro.
 22 mag. 1990: Unificazione della Repubblica araba dello Yemen e della Repubblica
 democratica popolare dello Yemen che diventano Repubblica dello Yemen.
+Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia
+(RU 1959 288), limitate nel tempo, sono giunte a scadenza.
+Il 5 dicembre 2001, il Governo columbiano ha notificato al Segretario generale delle
+Nazioni Unite l’abrogazione della sua dichiarazione del 30 ottobre 1937 (RU 1970 1337).
+L’abrogazione ha preso effetto il 5 dicembre 2001.
+Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni
+Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU 1970 1337). L’abrogazione ha preso effetto il 10 gen. 1974.
+La dichiarazione d’Israele del 17 ott. 1956 (RU 1959 285, 1984 977) è stata ritirata il 19
+nov. 1985 con effetto dalla stessa data.
+Il Regno-Unito (RU 1970 1333) ha emendato la dichiarazione del 1° gennaio 1969 con
+effetto il 5 luglio 2004.
+La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU 1959 287, 1984 977) è stata
+ritirata il 7 ott. 1985 con effetto dal 7 apr. 1986.
+La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU 1959 288) è stata revocata
+il 12 apr. 1967 con effetto immediato.
+La dichiarazione della Turchia (RU 1959 1019, 1970 1336), limitata nel tempo, è giunta a
+scadenza.
 
 Riserve e dichiarazioni, obiezioni e dichiarazioni previste
 dall’articolo 36
-Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’articolo 36
-dello Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I
-testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Svizzera10
+Il Consiglio federale autorizzato da un decreto federale dell'Assemblea federale del
+12 marzo 1948 ed entrato in vigore il 17 giugno 1948,
+dichiara con la presente che la Confederazione riconosce come obbligatoria, di pieno
+diritto e senza convenzione speciale, in confronto di ogni altro Stato che accetti lo
+stesso obbligo, la giurisdizione della Corte internazionale di giustizia su tutte le
+divergenze di ordine giuridico aventi per oggetto:
+10
 
-20
-
-Statuto della Corte internazionale di Giustizia
-
-0.193.501
-
-Svizzera9
-Durante un intervallo di tempo indeterminato, contando dal 28 luglio 1948, sino al
-decorso di un termine di 1 anno a contare dalla data della notificazione della disdetta.
-
-9
-
-Vedi il DF del 12 mar. 1948 qui di seguito.
+RU 1948 1007
 
 21
 
@@ -1410,40 +1607,6 @@ Vedi il DF del 12 mar. 1948 qui di seguito.
 
 Componimento di conflitti internazionali
 
-Decreto federale
-concernente l’adesione della Svizzera allo Statuto
-della Corte internazionale di giustizia e il riconoscimento
-della giurisdizione obbligatoria di questa Corte
-conformemente all’articolo 36 dello Statuto
-del 12 marzo 1948
-
-L’Assemblea Federale
-della Confederazione svizzera,
-visto il messaggio del Consiglio federale dell’8 luglio 194710,
-decreta:
-Art. 1
-Il Consiglio federale è autorizzato a depositare presso il Segretariato generale delle
-Nazioni Unite un atto di adesione11 allo Statuto della Corte internazionale di giustizia con il quale esso dichiara:
-a.
-
-di accettare le disposizioni dello Statuto;
-
-b.
-
-di accettare tutti gli obblighi che risultano per un membro delle Nazioni Unite dall’articolo 94 della Carta12;
-
-c.
-
-d’impegnarsi a pagare un contributo alle spese della Corte, il cui importo
-sarà di quando in quando fissato equamente dall’Assemblea generale delle
-Nazioni Unite dopo aver sentito il Consiglio federale.
-
-Art. 2
-1 Il Consiglio federale è autorizzato a consegnare al Segretario generale delle Nazio-
-
-ni Unite una dichiarazione13 secondo la quale la Svizzera riconosce come obbligatoria, di pieno diritto e senza convenzione speciale, in confronto di ogni altro Stato che
-accetti lo stesso obbligo, la giurisdizione della Corte internazionale di giustizia su
-tutte le divergenze di ordine giuridico aventi per oggetto:
 a.
 
 l’interpretazione di un trattato;
@@ -1451,23 +1614,6 @@ l’interpretazione di un trattato;
 b.
 
 qualsivoglia questione di diritto internazionale;
-
-RU 1948 1007
-10
-FF 1947 Il 510 ediz. ted. 525 ediz. franc.
-11
-L’atto di adesione è stato depositato il 28 lug. 1948. La Svizzera è in tal modo diventata
-parte allo statuto della Corte internazionale di giustizia.
-12
-RS 0.120
-13
-Questa dichiarazione è stata consegnata il 28 lug. 1948.
-
-22
-
-Statuto della Corte internazionale di Giustizia
-
-0.193.501
 
 c.
 
@@ -1477,23 +1623,9 @@ d.
 
 la natura e la portata della riparazione dovuta per la violazione di un impegno internazionale.
 
-2 La
+La Confederazione sarà vincolata da questa dichiarazione che è fondata sull'articolo
+36 dello Statuto della Corte internazionale di Giustizia, durante un intervallo di
+tempo indeterminato, contando dal 28 luglio 1948, sino al decorso di un termine di 1
+anno a contare dalla data della notificazione della disdetta.
 
-Svizzera sarà vincolata da questa dichiarazione fino alla sua abrogazione
-mediante preavviso di un anno.
-Art. 3
-
-Il presente decreto è sottoposto alle disposizioni dell’articolo 89, quarto capoverso,
-della Costituzione federale14 concernenti il referendum in materia di trattati internazionali.
-
-14
-
-[CS 1 3]. Vedi ora l'art. 141 cpv. 1 lett. d della Cst. del 18 aprile 1999 (RS 101).
-
-23
-
-0.193.501
-
-24
-
-Componimento di conflitti internazionali
+22
