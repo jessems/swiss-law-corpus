@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "144.110"
 title: "Regolamento concernente il controllo degli abitanti e la banca dati movimento della popolazione"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119942/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/119954/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21725"
 format: "pdf"
 ---
@@ -302,15 +302,18 @@ I seguenti servizi comunicano tempestivamente all’UCA:
 a)
 b)
 c)
+
 d)
 
 e)
 f)
 
-gli Uffici dello stato civile le nascite, le morti, i matrimoni e i riconoscimenti;
+gli Uﬃci dello stato civile le nascite, le morti, i matrimoni, le unioni domestiche registrate e i
+riconoscimenti;3)
 l’Ufficio di vigilanza sullo stato civile le adozioni, i cambiamenti di nome, di attinenza e di cittadinanza;
-le Preture gli estratti delle sentenze di accertamento e disconoscimento della paternità, di divorzio, di
-separazione, di nullità di matrimonio e di scomparsa;
+le Preture gli estratti delle sentenze di accertamento e di disconoscimento della paternità, di divorzio, di
+scioglimento dell’unione domestica registrata, di separazione, di nullità di matrimonio, di annullamento
+dell’unione domestica registrata e di scomparsa;4)
 la Sezione dei permessi e dell’immigrazione ogni genere di permesso rilasciato, le decisioni di riﬁuto, di
 revoca, di decadenza, di autorizzazione di assenza, di rimpatrio, di espulsione e le notiﬁche di
 partenza, le domande intese ad ottenere dei permessi di dimora senza attività lucrativa, come pure
@@ -378,10 +381,12 @@ Art. 32
 La Sezione degli enti locali concede eccezionalmente a terzi l’autorizzazione all’accesso della
 banca dati.
 2
+
+2
+
 L’autorizzazione viene concessa nella misura in cui:
 a) la richiesta avviene sulla scorta di un compito stabilito dalla legge o per scopi scientifici;
 b) la richiesta è limitata a quei dati necessari a svolgere detto compito o per adempiere allo scopo;
-
 c) viene garantita l’anonimità dei dati.
 3
 Per il resto fanno stato gli art. 11, 15 e 16 LPDP.
@@ -451,14 +456,11 @@ Ogni uﬃcio dell’Amministrazione che utilizza la banca dati è tenuto proporz
 all’utilizzazione, a contribuire al finanziamento del servizio Movpop.
 2
 I contributi necessari per coprire i costi di gestione del servizio Movpop sono calcolati sulla base di una
+
 chiave suscettibile di adeguamento in funzione dell’evoluzione degli allacciamenti eﬀettivamente operativi
 ad inizio anno.
 3
-
-3
-
 Sono applicate per analogia le norme relative al calcolo delle tariffe per i terzi.
-
 Tariffe per i terzi
 I. Visualizzazione dei dati
 1
@@ -525,6 +527,7 @@ del Cantone Ticino ed entra in vigore il 1. ottobre 2001.
 Pubblicato nel BU 2001, 283.
 
 Note:
+
 1)
 
 Cpv. modificato dal R 19.12.2006; in vigore dal 1.1.2007 - BU 2006, 571.
@@ -532,3 +535,11 @@ Cpv. modificato dal R 19.12.2006; in vigore dal 1.1.2007 - BU 2006, 571.
 2)
 
 Cpv. modificato dal R 19.12.2006; in vigore dal 1.1.2007 - BU 2006, 571.
+
+3)
+
+Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
+
+4)
+
+Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
