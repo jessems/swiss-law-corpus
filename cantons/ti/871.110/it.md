@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "871.110"
 title: "Regolamento sull’assistenza sociale"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/102963/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/102981/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19899"
 format: "pdf"
 ---
+
+6.4.11.1.1: R sull'assistenza sociale - 18 febbraio 2003
 
 6.4.11.1.1
 Regolamento
@@ -61,22 +63,26 @@ b) Decorrenza (art. 61 Las)
 Art. 5
 La retroattività delle prestazioni assistenziali è limitata a tre mesi.
 c) Versamento (art. 25 Las)
+[1]
 1
-Art. 61)
+Art. 6
 Le prestazioni assistenziali vengono di regola versate anticipatamente al richiedente entro il
 dieci di ogni mese.
 2
-Se il richiedente non provvede al sostentamento della propria unità di riferimento o se i coniugi vivono
-separati, la prestazione può essere versata a un altro membro dell’unità di riferimento, all’altro coniuge o a
-terzi.
+Se il richiedente non provvede al sostentamento della propria unità di riferimento o se i coniugi o i partner
+registrati vivono separati, la prestazione può essere versata a un altro membro dell’unità di riferimento,
+[2]
+all’altro coniuge, all’altro partner registrato o a terzi.
 3
 La quota parte delle prestazioni ordinarie relativa a una spesa vincolata o alla spesa per l’alloggio può
 essere versata direttamente al creditore.
 4
 Se il richiedente è minorenne la prestazione viene di regola versata al suo rappresentante legale.
 5
-Le prestazioni speciali possono essere versate direttamente al terzo che fornisce la relativa
 
+5
+
+Le prestazioni speciali possono essere versate direttamente al terzo che fornisce la relativa
 controprestazione.
 2. Prestazioni ordinarie
 Art. 7
@@ -144,11 +150,9 @@ Art. 14
 Dopo aver ricevuto le informazioni necessarie dal proprio Comune, la domanda per l’ottenimento
 di prestazioni ordinarie va inoltrata allo sportello previsto dalla legge sull’armonizzazione e il coordinamento
 delle prestazioni sociali (Laps) e dal relativo regolamento.
+
 II. Urgenze (art. 52 lett. e) e 63 Las)
 1
-
-1
-
 Art. 15
 L’aiuto immediato fornito dall’USSI viene concesso all’utente tramite il suo Comune di domicilio.
 2
@@ -161,8 +165,9 @@ Art. 16
 La richiesta di prestazioni speciali o aiuto immediato va presentata direttamente all’USSI.
 Capitolo III
 C. Preavviso comunale
-1
-Art. 16a2) L’USSI trasmette al Comune la tabella di calcolo con i dati ﬁnanziari per il preavviso ai sensi
+[3] 1
+Art. 16a
+L’USSI trasmette al Comune la tabella di calcolo con i dati ﬁnanziari per il preavviso ai sensi
 dell’art. 52 lett. f) della legge.
 2
 Il preavviso va notificato all’USSI entro 14 giorni dalla ricezione del documento.
@@ -216,12 +221,10 @@ vigore il 1° febbraio 2003.
 
 Pubblicato nel BU 2003, 73 e 85.
 
-Note:
-
-1)
+[1]
+[2]
+[3]
 
 Art. modificato dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 464.
-
-2)
-
+Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702.
 Art. introdotto dal R 25.5.2004; in vigore dal 28.5.2004 - BU 2004, 231.
