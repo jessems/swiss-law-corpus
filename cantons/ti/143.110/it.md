@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.110"
 title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi beneficiari dell’accordo sulla libera circolazione delle persone"
 lang: "it"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/101530/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/101531/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19777"
 format: "pdf"
 ---
@@ -233,14 +233,14 @@ Notificazione
 
 Persona straniera
 a) Modifiche dei dati personali (art. 6)
-Art. 24
-Il cambiamento d’indirizzo, di nazionalità, la modiﬁca del cognome e del nome, il trasferimento in
-un altro Comune o Cantone, la partenza per l’estero, ogni e qualsiasi modiﬁca dello stato civile o
-composizione familiare (segnatamente matrimonio, nascita, adozione, divorzio, ricongiungimento familiare),
-devono essere notificati entro 30 giorni all’Ufficio degli stranieri competente.
+Art. 2424) Il cambiamento d’indirizzo, di nazionalità, la modiﬁca del cognome e del nome, il trasferimento
+in un altro Comune o Cantone, la partenza per l’estero, ogni e qualsiasi modiﬁca dello stato civile o
+composizione familiare (segnatamente matrimonio, unione domestica registrata, nascita, adozione,
+divorzio, scioglimento dell’unione domestica registrata, ricongiungimento familiare), devono essere notiﬁcati
+entro 30 giorni all’Ufficio degli stranieri competente.
 b) Notifiche (art.6)
 1
-Art. 2524)
+Art. 2525)
 La partenza per l’estero, per i titolari di permessi “C”-CE-AELS, deve essere da questi
 notificata entro 30 giorni solo se l’assenza supera i 6 mesi.
 2
@@ -252,7 +252,7 @@ giorni solo se, durante la validità del permesso, l’assenza supera i 6 mesi. 
 soggiorno per i titolari di detto permesso deve essere effettuata sempre dai medesimi entro 8 giorni.
 4
 Nell’ambito della prestazione transfrontaliera di servizio il cambiamento del genere di prestazione deve
-essere notificato prima dell’inizio della nuova attività.25)
+essere notificato prima dell’inizio della nuova attività.26)
 5
 La notiﬁca della cessazione dell’attività per i titolari dei permessi “G”-CE-AELS deve essere eﬀettuata da
 questi entro 30 giorni. In ogni caso la menzionata notiﬁca della cessazione dell’attività deve avvenire prima
@@ -263,7 +263,7 @@ producendo il contratto di lavoro.
 Le notifiche non esentano dall’obbligo di annuncio presso altre autorità.
 c) rinnovo e proroga dei permessi (art. 6)
 1
-Art. 2626)
+Art. 2627)
 Il rinnovo del termine di controllo dei permessi di domicilio “C”-CE-AELS deve essere chiesto
 almeno 15 giorni prima della scadenza.
 2
@@ -276,8 +276,10 @@ Il rinnovo dei permessi per frontalieri “G”-CE-AELS deve essere chiesto cong
 lavoro e dallo straniero almeno 15 giorni prima della scadenza. A tale richiesta deve essere annesso il
 contratto di lavoro solo se il lavoratore è frontaliere da meno di 1 anno.
 5
-Il rinnovo o la proroga del permesso di dimora temporanea “L”-CE-AELS dev’essere chiesto almeno 15
 
+5
+
+Il rinnovo o la proroga del permesso di dimora temporanea “L”-CE-AELS dev’essere chiesto almeno 15
 giorni prima della scadenza.
 Datore di lavoro (art. 6)
 1
@@ -309,7 +311,7 @@ TITOLO VI
 Tasse
 Capitolo I
 Tasse della Sezione dei permessi e dell’immigrazione
-Art. 3027) Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono percepite le
+Art. 3028) Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono percepite le
 seguenti tasse:
 a)
 
@@ -333,9 +335,9 @@ fr. 65.-fr. 30.--
 
 fr. 25.-fr. 12.50
 
-c) …28)
-d) …29)
-e) …30)
+c) …29)
+d) …30)
+e) …31)
 f)
 
 documento attestante il mantenimento della validità del permesso di
@@ -346,7 +348,7 @@ ragazzi minori di 18 anni non coniugati
 
 fr. 65.-fr. 30.--
 
-Art. 3131)
+Art. 3132)
 La tassa di rilascio, rinnovo, proroga ecc. (fr. 65.-- per gli adulti e fr. 30.-- per i ragazzi minori di
 18 anni non coniugati) comprende anche eventuali modifiche.
 2
@@ -357,15 +359,14 @@ Non sono applicabili tasse di famiglia.
 Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tassa di gruppo unitaria.
 Essa ammonta al massimo a dodici tasse singole.
 Altre tasse
-Art. 3232)
+Art. 3233)
 a)
 
 Le altre tasse di decisione sono stabilite come segue:
 
 per il rilascio, la proroga o la modifica di un visto
-minori di 18 anni non coniugati
 
-fr. 45.-fr. 22.50
+fr. 45.--
 
 b)
 c)
@@ -375,6 +376,7 @@ f)
 g)
 h)
 
+minori di 18 anni non coniugati
 per la proroga tardiva di un visto
 minori di 18 anni non coniugati
 per una decisione negativa
@@ -385,6 +387,7 @@ per una revoca o sospensione di espulsione
 per la richiesta di un estratto del casellario
 minori di 18 anni non coniugati
 
+fr. 22.50
 fr. 145.-fr. 122.50
 da fr. 50.-- a fr. 100.-da fr. 50.-- a fr. 100.-fr. 150.-fr. 150.-fr. 150.-fr. 25.–
 fr. 12.50
@@ -392,7 +395,7 @@ fr. 12.50
 Capitolo II
 Tasse del mercato del lavoro
 Istanza di massima
-Art. 3333) Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro di cittadini dei
+Art. 3334) Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro di cittadini dei
 nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
 1 permesso
@@ -408,7 +411,7 @@ fr. 200.-d) permesso per frontalieri
 fr. 70.-2 o più permessi
 fr. 140.--.
 Domande nominative
-Art. 3434) Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i permessi di lavoro di
+Art. 3435) Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i permessi di lavoro di
 cittadini dei nuovi Stati membri della CE sono stabilite come segue:
 a) permesso di dimora annuale contingentato
 fr. 250.--;
@@ -443,9 +446,9 @@ Legge federale concernente la dimora e il domicilio degli stranieri (LDDS), le c
 infrazioni al presente regolamento e alle disposizioni in materia di persone straniere.
 Contravvenzioni dell’Ufficio manodopera
 estera (art. 12)
-Art. 3935)
-L’Uﬃcio della manodopera estera emette le contravvenzioni, giusta l’art. 23 cpv. 6 LDDS,
 
+Art. 3936)
+L’Uﬃcio della manodopera estera emette le contravvenzioni, giusta l’art. 23 cpv. 6 LDDS,
 relative alle infrazioni alle disposizioni di sua competenza del presente regolamento.
 Cauzione (art. 12 e 13)
 Art. 40
@@ -464,7 +467,7 @@ del 9 febbraio 1999 è abrogato.
 Entrata in vigore
 Art. 43
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.36)
+entra immediatamente in vigore.37)
 
 Pubblicato nel BU 2002, 180.
 
@@ -556,22 +559,22 @@ Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
 24)
+
+Art. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
+
+25)
 Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
 2004, 240.
-25)
+26)
 
 Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
 
-26)
+27)
 Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca: BU
 2004, 240.
-27)
-
-Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-
 28)
 
-Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
+Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
 
 29)
 
@@ -583,23 +586,27 @@ Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
 31)
 
-Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
 32)
+
+Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
+
+33)
 2003, 77.
 
 Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
 
-33)
-Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
-BU 2004, 240; BU 2006, 129.
 34)
 Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
-BU 2003, 77; BU 2004, 240; BU 2006, 129.
+BU 2004, 240; BU 2006, 129.
 35)
+Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
+BU 2003, 77; BU 2004, 240; BU 2006, 129.
+36)
 
 Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
 
-36)
+37)
 
 Entrata in vigore: 5 luglio 2002 - BU 2002, 187.
