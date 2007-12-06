@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "870.110"
 title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps) del 5 giugno 2000"
 lang: "it"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/118118/it"
+version: "2007-12-07"
+source: "https://www.lexfind.ch/tolv/118121/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21460"
 format: "pdf"
 ---
@@ -62,7 +62,8 @@ VI. Persone economicamente dipendenti8)
 Art. 2
 Una persona maggiorenne non è economicamente indipendente se, cumulativamente:
 a) ha meno di 30 anni;
-b) non è sposata, legalmente separata, divorziata o vedova;
+b) non è sposata, legalmente divorziata, separata o vedova, non è o non è stata vincolata da un’unione
+domestica registrata;9)
 c) non ha figli;
 d) è in prima formazione.
 2
@@ -76,26 +77,23 @@ c)
 terziario di tipo universitario professionale e accademico compresa la frequenza del biennio che
 completa la laurea breve o del master che completa il bachelor, se non possiede già un titolo di livello
 terziario;
+
 d) perfezionamento linguistico dopo una formazione di livello secondario 2.
-3
-
-3
-
-…9)
-
+3 10)
+…
 VII. Partner conviventi
-Art. 2a10) La convivenza è considerata stabile se, alternativamente:
+Art. 2a11) La convivenza è considerata stabile se, alternativamente:
 a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza è durata almeno 6 mesi.
 VIII. Frontalieri (art. 4d Laps)
-Art. 2b11) Se il richiedente e il suo coniuge o partner convivente sono entrambi frontalieri, essi hanno
+Art. 2b12) Se il richiedente e il suo coniuge o partner convivente sono entrambi frontalieri, essi hanno
 diritto alle prestazioni della legge se hanno intrapreso le formalità per l’ottenimento del permesso di dimora
 (permesso B) ai sensi della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli
 stranieri.
 B. Reddito computabile (art. 6 Laps)
 1
-Art. 312)
+Art. 313)
 Per quanto concerne i minorenni, dal reddito computabile è escluso il reddito da lavoro
 dipendente, mentre ne fanno parte tutti gli altri redditi.
 2
@@ -107,7 +105,7 @@ viene computata.
 C. Rinuncia a redditi o sostanza
 (art. 6 cpv. 2 Laps)
 1
-Art. 3a13)
+Art. 3a14)
 Sussiste rinuncia ai sensi dell’art. 6 cpv. 2 della legge allorquando, nei 5 anni precedenti la
 richiesta, il beneﬁciario ha rinunciato a redditi o a valori patrimoniali oppure a valersi interamente di diritti
 contrattuali senza obbligo legale o motivi imperativi e non è stata conclusa nessuna controprestazione di
@@ -118,7 +116,7 @@ L’importo computabile delle parti di sostanza alle quali si è rinunciato è r
 Gli elementi di reddito ai quali il beneficiario ha rinunciato sono interamente computati.
 D. Premio per l’assicurazione obbligatoria
 contro le malattie
-(art. 8 Laps)14)
+(art. 8 Laps)15)
 Art. 4
 Quale premio per l’assicurazione obbligatoria contro le malattie ai sensi dell’art. 8 cpv. 1 lett. g)
 della legge va inteso il premio riconosciuto per il sussidio per la riduzione dei premi dell’assicurazione di
@@ -126,7 +124,7 @@ base contro le malattie.
 E. Spese per il conseguimento del reddito
 dei salariati (art. 8 cpv. 1 lett. a) Laps)
 1
-Art. 4a15)
+Art. 4a16)
 Per spesa di trasporto si intende il trasferimento dal luogo di domicilio al luogo di lavoro
 allorquando la distanza fra i due è di almeno due chilometri.
 2
@@ -139,7 +137,7 @@ sopportate dal richiedente.
 F. Interessi maturati su debiti
 (art. 8 cpv. 1 lett. b) Laps)
 1
-Art. 4b16) In caso di debito precedente la costituzione dell’usufrutto o del diritto di abitazione gli interessi
+Art. 4b17) In caso di debito precedente la costituzione dell’usufrutto o del diritto di abitazione gli interessi
 passivi sono computati all’usufruttuario o al titolare del diritto di abitazione.
 2
 In caso di debito successivo alla costituzione dell’usufrutto o del diritto di abitazione gli interessi passivi
@@ -147,14 +145,14 @@ sono computati al proprietario dell’abitazione.
 G. Spese di manutenzione della sostanza
 (art. 8 cpv. 2 Laps)
 1
-Art. 4c17)
+Art. 4c18)
 Le spese di manuntenzione ordinaria della sostanza gravata da usufrutto o diritto di abitazione
 sono computate all’usufruttuario o al titolare del diritto di abitazione.
 2
 Le spese di manutenzione straordinaria della sostanza gravata da usufrutto o diritto di abitazione sono
-computate al proprietario dell’abitazione.
 
-H. Spesa per l’alloggio (art. 9 Laps)18)
+computate al proprietario dell’abitazione.
+H. Spesa per l’alloggio (art. 9 Laps)19)
 Art. 5
 La spesa per l’alloggio è definita come segue:
 a) per l’inquilino, la pigione netta maggiorata del 15% per le spese accessorie;
@@ -163,26 +161,26 @@ per il proprietario, il valore locativo dell’abitazione primaria, maggiorato d
 accessorie.
 I. Informazione e consulenza
 (art. 18 cpv. 3 Laps)
-Art. 5a19)
+Art. 5a20)
 Possono essere fatturate le spese amministrative di cancelleria per la riproduzione di
 documenti. L’ammontare dell’emolumento corrisponde agli importi ﬁssati negli articoli 14 e 16 dell’ordinanza
 federale del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa (RS 172.041.0).
 L. Decorrenza delle prestazioni
-(art. 23 Laps)20)
-Art. 621) Per il calcolo della decorrenza delle prestazioni fa stato la data in cui il richiedente si annuncia al
+(art. 23 Laps)21)
+Art. 622) Per il calcolo della decorrenza delle prestazioni fa stato la data in cui il richiedente si annuncia al
 Comune di domicilio per la domanda di prestazioni.
 M. Revisione e riconsiderazione
-(art. 24 Laps)22)
+(art. 24 Laps)23)
 Art. 7
 È considerata di notevole importanza ai sensi dell’art. 24 cpv. 2 lett. b) della legge la modiﬁca
 che comporta una variazione del reddito disponibile residuale dell’unità di riferimento di fr. 600.-- annui
 almeno.
 N. Revisione periodica e revisione straordinaria
-(art. 27 Laps)23)
-Art. 824)
+(art. 27 Laps)24)
+Art. 825)
 Le revisioni periodiche sono eﬀettuate alla scadenza di un anno dalla decorrenza del diritto o
 dalla data dell’ultima revisione periodica.
-O. Accesso ai dati protetti (art. 28 Laps)25)
+O. Accesso ai dati protetti (art. 28 Laps)26)
 1
 Art. 9
 La protezione dei dati è garantita da un controllo degli accessi alla banca dati comune tramite
@@ -198,7 +196,7 @@ consultare i dati fiscali delle persone facenti parte dell’unità di riferimen
 Tutte le operazioni di consultazione di dati ﬁscali e i nominativi di chi le eﬀettua sono registrati dal sistema
 informatico.
 P. Notificazione in caso di cambiamento
-delle condizioni (art. 30 Laps) 26)
+delle condizioni (art. 30 Laps) 27)
 Art. 10
 È considerato cambiamento rilevante:
 a)
@@ -209,7 +207,7 @@ Q. Eccezioni all’obbligo del segreto
 (art. 31 Laps)
 I. Principio
 1
-Art. 10a27) Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare
+Art. 10a28) Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare
 la legge, nonché di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente
 all’articolo 31 della legge:
 a)
@@ -221,8 +219,8 @@ reclamarne la restituzione, ﬁssare o riscuotere premi, evitare il pagamento di
 esercitare il diritto di regresso contro il terzo responsabile.
 2
 Purchè nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la legge, di
-controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente all’articolo 31 della
 
+controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente all’articolo 31 della
 legge, in singoli casi, in particolare:
 a) alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 b) ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di famiglia o
@@ -261,13 +259,13 @@ Per quanto non previsto dal presente regolamento, si applica la legge sulla prot
 del 9 marzo 1987.
 II. Vertenze relative alle eccezioni
 all’obbligo del segreto
-Art. 10b28) Alle vertenze relative alle eccezioni all’obbligo del segreto si applica la legge sulla protezione
+Art. 10b29) Alle vertenze relative alle eccezioni all’obbligo del segreto si applica la legge sulla protezione
 dei dati personali del 9 marzo 1987.
 Capitolo II
 Procedura
-A. Ruolo dei Comuni29)
+A. Ruolo dei Comuni30)
 1
-Art. 1130)
+Art. 1131)
 Prima di inoltrare una richiesta per l’ottenimento di una delle prestazioni sociali di cui all’art. 2
 cpv. 1 lett. a), d), e), f), g) e h) il cittadino si rivolge al suo Comune di domicilio per ottenere le relative
 informazioni, raccogliere la documentazione e fissare l’appuntamento presso lo sportello competente.
@@ -292,7 +290,7 @@ d) allo sportello competente negli altri casi (art. 19).
 2
 La richiesta di revisione ordinaria segue la procedura descritta dall’art. 11; la richiesta di revisione
 straordinaria ai sensi degli art. 24 cpv. 1 e 27 cpv. 5 lett. c) della legge va presentata all’organo designato
-dalla legge speciale.31)
+dalla legge speciale.32)
 
 II. Modulo di richiesta
 1
@@ -305,7 +303,7 @@ Con la ﬁrma il richiedente autorizza gli organi comunali e cantonali competent
 informazioni necessarie all’accertamento del diritto.
 III. Documentazione
 1
-Art. 1432)
+Art. 1433)
 Il richiedente deve fornire allo sportello ogni documento e informazione necessari
 all’accertamento dell’unità di riferimento, del reddito disponibile residuale e del diritto alla prestazione
 richiesta.
@@ -336,10 +334,10 @@ f) i rimedi di diritto.
 Nel caso in cui non fosse rilevabile quale tipo di prestazione viene richiesta e, conseguentemente, quale
 siano la legge speciale applicabile e l’organo ivi designato, spetta al servizio centrale delle prestazioni
 sociali dell’Istituto delle assicurazioni sociali di applicare la procedura di cui all’art. 14 cpv. 3 ed emanare la
-decisione di non entrata in materia.33)
+decisione di non entrata in materia.34)
 4
 Contro la decisione sono dati i rimedi di diritto di cui all’art. 33 della legge, ricordato che il rimedio va
-inoltrato contro ogni singola decisione.34)
+inoltrato contro ogni singola decisione.35)
 Capitolo III
 Organizzazione
 A. Principio
@@ -366,22 +364,19 @@ b) Competenze
 Art. 18
 Lo sportello ha il compito di:
 a) informare il richiedente sulle prestazioni sociali oggetto della legge;
-b) compilare la richiesta di prestazioni o di revisione periodica con il richiedente e ricevere la stessa; 35)
+b) compilare la richiesta di prestazioni o di revisione periodica con il richiedente e ricevere la stessa; 36)
 c) determinare l’unità di riferimento e il reddito disponibile residuale;
+
 d) trasmettere la richiesta all’organo competente per la decisione.
 2
-
-2
-
 Lo sportello non ha competenze decisionali.
+3
 Esso può rinunciare alla determinazione dell’unità di riferimento e del reddito disponibile residuale se i
 requisiti di legge per ottenere le prestazioni sociali manifestamente non sono dati; resta salvo il diritto del
 richiedente di chiedere una decisione formale all’organo competente in virtù dell’art. 21.
-3
-
 c) Ubicazione e comprensori
 1
-Art. 1936)
+Art. 1937)
 Gli sportelli sono così distribuiti:
 a
 Biasca per i comuni di Acquarossa, Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calpiogna,
@@ -430,7 +425,7 @@ L’Uﬃcio delle borse di studio e dei sussidi funge da sportello per le richie
 assegno di studio e di assegno complementare per il perfezionamento e la riqualificazione professionale.
 C. Servizio centrale delle prestazioni sociali
 1
-Art. 2037)
+Art. 2038)
 Il Servizio centrale delle prestazioni sociali propone al Consiglio di Stato l’emanazione di
 direttive sull’applicazione della legge. A tale scopo esso si avvale di un comitato di coordinamento
 presieduto dal responsabile del Servizio e di cui fa parte almeno un rappresentante per ogni uﬃcio
@@ -455,8 +450,8 @@ i) determinare le modalità di gestione ed archiviazione degli incarti cartacei;
 j) emanare decisioni di non entrata in materia (art. 15 cpv. 3 Reg. Laps).
 3
 La gestione del Servizio centrale delle prestazioni sociali è attribuita conformemente all’art. 63 cpv. 4 della
-Legge federale del 20 dicembre 1946 sull’assicurazione per la vecchiaia e per i superstiti alla Cassa
 
+Legge federale del 20 dicembre 1946 sull’assicurazione per la vecchiaia e per i superstiti alla Cassa
 cantonale di compensazione AVS/AI/IPG.
 D. Organi designati dalle leggi speciali
 1
@@ -521,11 +516,11 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 
 9)
 
-Cpv. abrogato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
 
 10)
 
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Cpv. abrogato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 11)
 
@@ -533,19 +528,19 @@ Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 12)
 
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 13)
 
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 14)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 15)
 
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 16)
 
@@ -557,23 +552,23 @@ Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 18)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 19)
 
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 20)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 21)
 
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 22)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 23)
 
@@ -581,11 +576,11 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 
 24)
 
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 25)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 26)
 
@@ -593,7 +588,7 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 
 27)
 
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 28)
 
@@ -601,35 +596,39 @@ Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 29)
 
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 30)
 
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 31)
 
-Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 32)
 
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 33)
 
-Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 34)
 
-Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 35)
 
-Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 
 36)
+
+Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+
+37)
 Art. modiﬁcato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396; precedente modiﬁca:
 BU 2004, 164.
-37)
+38)
 
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
