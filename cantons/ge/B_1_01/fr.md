@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2007-08-28"
-source: "https://www.lexfind.ch/tolv/174652/fr"
+version: "2007-12-11"
+source: "https://www.lexfind.ch/tolv/174654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -183,7 +183,7 @@ b) un exemplaire de la loi portant règlement du Grand Conseil; (39)
 
 c) une pièce prouvant sa qualité.
 2 Lui sont adressés régulièrement :
-a) le Mémorial des séances ;
+a) le Mémorial des séances;
 b) la Feuille d’avis officielle.
 Art. 27(19) Groupes et représentation dans les commissions
 1 Les députés élus sur une même liste forment un seul groupe qui doit être composé de 7 personnes au moins.
@@ -1068,7 +1068,7 @@ a) les questions fédérales importantes;
 b) les questions régionales importantes;
 c) la gestion du Fonds d’équipement communal;
 d) la gestion de la Fondation du Palais des expositions;
-e) la gestion de la Fondation des terrains industriels Praille et Acacias;
+e) la gestion de la Fondation pour les terrains industriels de Genève;
 f) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 g) la gestion de la Fondation de droit public pour la construction et l’exploitation de parcs de stationnement;
 h) l’activité de la commission des monuments, de la nature et des sites;
@@ -1531,8 +1531,8 @@ entendu.
 législature.
 3 Le député concerné est informé par le président du Grand Conseil des conclusions de la commission et invité, s’il y a lieu, à choisir, dans un délai de 8 jours à compter de la date
 d’expédition de l’avis, entre son mandat et la fonction déclarée incompatible.
-4 Si le député ne donne pas suite à cette injonction, le Grand Conseil se prononce sur l’incompatibilité. Le député est invité, s’il y lieu, à opter entre son mandat de député et sa fonction
-incompatible.
+4 Si le député ne donne pas suite à cette injonction, le Grand Conseil se prononce sur l’incompatibilité. Le député est invité, s’il y a lieu, à opter entre son mandat de député et sa
+fonction incompatible.
 5 Le bureau du Grand Conseil fixe le délai dans lequel le député doit se rendre compatible.
 6 Si le député ne s’exécute pas, le Grand Conseil le déclare d’office démissionnaire.
 
@@ -1611,9 +1611,20 @@ Art. 230A(28) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires communales, régionales et internationales , composée de 15 membres.
 2 La commission est compétente pour étudier et approfondir les objets que le Grand Conseil décide de lui envoyer touchant notamment :
 a) les objets cités à l’article 173, alinéa 2, lettre b, de la loi;
-b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international.
+b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international;
+c) les objets relatifs à la collaboration intercantonale et transfrontalière. (69)
 3 Cette commission exerce les tâches confiées dans chaque canton à la commission des affaires extérieures au sens de la convention relative à la négociation, à la ratification, à
-l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger.(42)
+l’exécution et à la modification des conventions intercantonales et des traités des cantons avec l’étranger, du 9 mars 2001.(69)
+4 La délégation genevoise à la commission interparlementaire prévue à l'article 5 de la convention citée à l'alinéa 3 du présent article comprend au moins deux membres de la
+commission. (69)
+5 Pour les conventions qui ne sont pas soumises à l'application de la convention précitée :
+a) la commission est consultée par le Conseil d'Etat sur les lignes directrices du mandat de négociation avant qu'il ne les arrête ou les modifie;
+b) la commission peut prendre position ou y renoncer dans un délai suffisant fixé par le Conseil d'Etat sur le résultat des négociations, avant la signature de la convention
+intercantonale ou du traité;
+c) la commission est informée par le Conseil d'Etat de la suite donnée à ses observations au plus tard lors de la signature de la convention. La commission peut toutefois
+demander au Conseil d'Etat que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions;
+d) en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
+e) en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée. (69)
 
 Section 19(13) Commission de l’environnement et de l’agriculture
 Art. 230B(13) Composition et attributions
@@ -1650,6 +1661,7 @@ et de formuler des propositions.
 Art. 230F (37) Fonctionnement
 1 Une commission d’enquête parlementaire peut solliciter du Conseil d’Etat la mise à disposition du personnel nécessaire ou faire procéder à son engagement par le bureau du Grand
 Conseil.
+
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
@@ -1660,7 +1672,6 @@ de sa mission; il ne peut s’exprimer que dans les limites tracées par la comm
 Art. 230G(37) Etablissement des faits
 1 Sauf qu’elle ne constitue pas elle-même une autorité administrative habilitée à rendre des décisions finales sur les faits faisant l’objet de sa mission, une commission d’enquête
 parlementaire établit les faits et procède en appliquant par analogie la loi sur la procédure administrative, du 12 septembre 1985.
-
 2 Elle commence ses travaux par l’audition du Conseil d’Etat.
 3 Sur requête, les autorités et leurs agents sont tenus de transmettre à la commission d’enquête parlementaire les pièces en leur possession et de lui fournir tous renseignements en
 rapport avec sa mission, sans pouvoir lui opposer le secret de fonction. Le droit fédéral reste réservé.
@@ -1688,7 +1699,7 @@ Art. 230J(37) Détermination du Grand Conseil
 2 Il peut charger la commission d’enquête parlementaire de compléter son instruction et son rapport.
 3 A défaut de décision contraire, la commission d’enquête parlementaire est réputée dissoute dès le vote du Grand Conseil sur son rapport.
 
-Titre V Dispositions finales
+Titre V Dispositions finales et transitoires
 Art. 231 Difficultés d’application
 Les difficultés auxquelles peut donner lieu l’application du présent règlement sont tranchées par le bureau qui, s’il le juge opportun, consulte la commission législative.
 Art. 232 Mode de révision
@@ -1890,6 +1901,8 @@ a. : 68, 73, 74, 77
 68. n. : (d. : 119B
 n.t. : 119;
 a. : 119A, 119B
+69. n. : 230A/2c, 230A/4, 230A/5;
+n.t. : 230A/3
 
 120A) 120A;
 
@@ -1898,3 +1911,5 @@ a. : 119A, 119B
 17.11.2006 27.01.2007
 22.03.2007 19.06.2007
 14.06.2007 28.08.2007
+
+12.10.2007 11.12.2007
