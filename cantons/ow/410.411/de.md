@@ -3,16 +3,17 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2003-08-26"
-source: "https://www.lexfind.ch/tolv/68463/de"
+version: "2007-12-11"
+source: "https://www.lexfind.ch/tolv/68465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
 
 410.411
 Verordnungen und Reglemente
-über die Anerkennung von Ausbildungsabschlüssen
-vom 26. August 20031
+über die Anerkennung von
+Ausbildungsabschlüssen
+vom 11. Dezember 20071
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung über
@@ -30,56 +31,61 @@ anerkannte Ausbildungsabschlüsse:
 1. Sekundarstufe II
 a. Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar/
 15. Februar 1995,
-b. Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003.
-2. Stufe Höhere Fachschulen
-a. Reglement für die Anerkennung der Diplome in bildender Kunst vom
-30. Mai 1996,
-b. Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit vom 6. Juni 1997,
-c. Reglement für die Anerkennung der Diplome für höhere Ausbildung in
-Musik vom 28. August 1997,
-d. Reglement für die Anerkennung der Diplome für Erwachsenenbildner
-und Erwachsenenbildnerin vom 4. Juni 1998.
-3. Stufe Fachhochschulen
-a. Reglement über die Anerkennung kantonaler Fachhochschuldiplome
-vom 10. Juni 1999,
-b. Profil der Musikhochschulen (MHS) vom 10. Juni 1999,
-c. Profil des Fachhochschulbereichs Angewandte Linguistik (FH-AL)
-vom 10. Juni 1999,
-d. Profil des Fachhochschulbereichs Angewandte Psychologie (FH-AP)
-vom 10. Juni 1999,
-e. Profil der Hochschulen für Theater (HAST) vom 10. Juni 1999,
-f. Profil der Hochschulen für Gestaltung und Kunst (HGK) vom 10. Juni
-1999,
-g. Profil des Fachhochschulbereichs Soziale Arbeit (FH-SA) vom
-4./5. November 1999.
-4. Lehrdiplome
+b. Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
+c. Richtlinien für den Vollzug des Reglements über die Anerkennung der
+Abschlüsse von Fachmittelschulen vom 22. Januar 2004,
+d. Reglement über die Anerkennung von Berufsmaturitätsausweisen für
+die Zulassung zu den universitären Hochschulen (Passerellenreglement) vom 4. März 2004.
+2. Lehrdiplome
 a. Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998,
 b. Reglement über die Anerkennung der Lehrdiplome in Schulischer
 Heilpädagogik vom 27. August 1998,
-c. Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999,
-d. Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999,
+c. Reglement über die Anerkennung von Hochschuldiplomen für
+Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999,
+d. Reglement über die Anerkennung von Hochschuldiplomen für
+Lehrkräfte der Sekundarstufe I vom 26. August 1999,
+e. Reglement über die Anerkennung der Hochschuldiplome in
+Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom
+3. November 2000,
+f. Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf vom 17. Juni 2004,
+g. Profil für die Zusatzausbildungen für Ausbildende im Bereich
+Medienpädagogik/ICT vom 10. Dezember 2004,
+h. Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen
+der Bologna-Reform (Titelreglement) vom 28. Oktober 2005,
+i. Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und
+Lehrerbildung vom 15. Dezember 2005,
+k. Profil für die Zusatzausbildung „Fachlehrerin/Fachlehrer Berufswahlunterricht“ vom 25. Oktober 2007.
 
-Verordnungen und Reglemente über die Anerkennung von
-Ausbildungsabschlüssen
+Verordnungen und Reglemente über die Anerkennung
+von Ausbildungsabschlüssen
+
+Art. 2
 
 410.411
 
-e. Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom
-3. November 2000.
-Art. 2
+Verordnungen und Reglemente GDK
 
-Verordnungen und Reglemente SDK
-
-Es gelten folgende von der Schweizerischen Sanitätsdirektorenkonferenz
-(SDK) erlassenen Verordnungen und Reglemente für anerkannte Ausbildungsabschlüsse:
+Es gelten folgende von der Schweizerischen Konferenz der kantonalen
+Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz,
+GDK) erlassenen Verordnungen und Reglemente für anerkannte
+Ausbildungsabschlüsse:
 a. Profil des Fachhochschulbereichs Gesundheit (FH-Gesundheit) vom
-24. November 2000,
-b. Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz vom 20. Mai 1999,
-c. Verordnung über die Anerkennung von ausländischen Ausbildungsabschlüssen vom 20. November 1997, in der Fassung vom 21. Juni 2001,
-Nachtrag vom 2. Mai 2002,
-d. Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im
+13. Mai 2004,
+b. Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im
 Gesundheitswesen vom 17. Mai 2001,
-e. Bildungsverordnung Fachangestellte Gesundheit/Fachangestellter Gesundheit.
+c. Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz vom 20. Mai 1999,
+d. Verordnung der SDK über die Anerkennung von ausländischen
+Ausbildungsabschlüssen vom 20. November 1997, in der Fassung vom
+21. Juni 2001, mit Nachtrag vom 2. Mai 2002,
+e. Bildungsverordnung Fachangestellte Gesundheit/Fachangestellter Gesundheit vom 6. Juni 2002,
+f. Statut der SDK für die einheitliche Prüfung von Chiropraktoren und
+Chiropraktorinnen in der Schweiz vom 19. September 1974, mit
+Änderungen vom 21. November 2002,
+g. Reglement der SDK über die interkantonale Chiropraktorenprüfung vom
+27. März 1980, mit Änderung vom 21. November 2002,
+h. Reglement der GDK für die interkantonale Prüfung von Osteopathinnen
+und Osteopathen in der Schweiz vom 23. November 2006, mit Änderung
+vom 25. Oktober 2007.
 Art. 3
 
 Verordnungen und Reglemente SRK
@@ -89,25 +95,29 @@ Verordnungen und Reglemente für anerkannte Ausbildungsabschlüsse:
 a. Reglement über die Anerkennung kantonaler Ausbildungsabschlüsse
 vom 9. Dezember 1998 (RAKA),
 b. Reglement über die Anerkennung von ausländischen Ausbildungsabschlüssen vom 12. November 1997,
-c. Bildungsverordnung Fachangestellte Gesundheit/Fachangestellter Gesundheit.
+c. Bildungsverordnung Fachangestellte Gesundheit/Fachangestellter Gesundheit vom 6. Juni 2002.
 Art. 4
 
 Einsichtnahme und Bezug
 
-Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) bzw. bei der Schweizerischen Sanitätsdirektorenkonferenz
-(SDK) eingesehen und bezogen werden.
+Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren (EDK) bzw. bei der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz, GDK) eingesehen und bezogen werden.
 Art. 5
 
 Inkrafttreten
 
-Dieser Beschluss tritt sofort in Kraft. Das Inkrafttreten der einzelnen
-Verordnungen und Reglemente richtet sich nach den in den Erlassen
-angegebenen Zeitpunkten.
+Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom
+26. August 20034. Das Inkrafttreten der einzelnen Verordnungen und
+Reglemente richtet sich nach den in den Erlassen angegebenen
+Zeitpunkten.
 
 1
 2
 3
+4
 
-ABl 2003, 1023
+ABl 2007, 2112
 GDB 410.4
 GDB 131.1
+ABl 2003, 1023
