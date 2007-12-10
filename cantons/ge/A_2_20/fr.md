@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi concernant les membres des commissions officielles"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/169519/fr"
+version: "2007-12-11"
+source: "https://www.lexfind.ch/tolv/169521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
 
 Loi concernant les membres des commissions
 officielles
+(LMCO)
 
 A 2 20
 
@@ -24,9 +25,7 @@ décrète ce qui suit :
 Chapitre I Principes généraux
 Art. 1 Champ d'application
 La présente loi s'applique aux commissions dépendant de l'Etat et des communes et aux commissions ou conseils des fondations et établissements de droit public.
-Art. 2 Limite d'âge
-1 La limite d'âge est fixée à 75 ans.
-2 Ces dispositions s'appliquent également aux membres des organes des institutions de droit privé désignés ou proposés par les pouvoirs publics.
+Art. 2 (6)
 Art. 2A (2) Durée
 Pour les commissions élues ou nommées pour une durée déterminée, les membres élus ou nommés au cours de cette période ne le sont que jusqu'à l'expiration de cette dernière.
 
@@ -60,7 +59,7 @@ reposer sur des considérations liées à la nationalité des candidats.(4)
 canton pour compléter ces commissions.
 4 Sauf situation particulière, les commissions comptent des représentants élus du personnel des entités concernées.
 
-Chapitre III Dispositions finales
+Chapitre III Dispositions finales et transitoires
 Art. 6 Clause abrogatoire
 Sont abrogées :
 a) la loi concernant la participation des femmes dans les commissions, comités et conseils de fondations de l'Etat de Genève, du 26 mars 1955;
@@ -87,12 +86,14 @@ Entrée en vigueur
 05.11.1998
 23.03.2001
 05.10.2001
+12.10.2007
 
 01.11.1977
 15.02.1997
 31.12.1998
 19.05.2001
 01.03.2002
+11.12.2007
 
 Modifications :
 1. n. : 3/3
@@ -100,5 +101,4 @@ Modifications :
 3. n. : chap. IIA, 5A
 4. n.t. : 5A/2
 5. n. : 3A; n.t. : 3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. a. : 2
