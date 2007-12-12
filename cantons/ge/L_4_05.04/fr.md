@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170953/fr"
+version: "2007-12-13"
+source: "https://www.lexfind.ch/tolv/170955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
 
 Règlement sur la conservation de la végétation
 arborée
+(RCVA)
 
 L 4 05.04
 
@@ -32,8 +33,9 @@ présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
 3 La suppression d'arbres n'est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
-Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (1) (ci-après :
+1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (1) (ci-après :
 département).
+2 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ci-après : arbres « à risque ») est soumise à autorisation du département. (2)
 
 Chapitre II Procédure
 Art. 4 Requête en abattage ou en défrichage
@@ -51,7 +53,8 @@ b) être accompagnée d'un plan précis, élaboré sur la base des directives qu
 3 Les requêtes doivent être signées par le propriétaires des arbres concernés.
 4 Les requêtes incomplètes sont retournées au requérant.
 Art. 5 Publication
-1 Les requêtes sont publiées dans la Feuille d'avis officielle.
+1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception de celles relatives à des cas de peu d'importance au sens de l'article 10 ou à des arbres
+dangereux au sens de l'article 11.(2)
 2 La publication des requêtes en autorisation de construire impliquant des abattages d'arbres vaut publication au sens de l'alinéa 1.
 Art. 6 Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d'importance cantonale ou actives
@@ -64,9 +67,10 @@ délais et voies de recours.
 2 Elles ne sont exécutoires qu'après leur entrée en force, soit après l'expiration du délai de recours, soit après l'épuisement des voies de recours, y compris devant une juridiction
 fédérale.
 Art. 8 Coordination avec les plans localisés de quartiers
-1 Les préavis délivrés par le service, dans le cadre d'un plan localisé de quartier, sous réserve de modifications ultérieures de ce dernier, fixent à la fois le principe des abattages des
-arbres dont la conservation n'est pas prévue expressément, et celui des plantations à créer, au sens des articles 3, alinéa 1, lettre e, de la loi sur l'extension des voies de communication
-et l'aménagement des quartiers ou localités, du 9 mars 1929 et 3, alinéa 1, lettre e, de la loi générale sur les zones de développement, du 29 juin 1957.
+1 Les préavis délivrés par le service dans le cadre d'un plan localisé de quartier, sous réserve des modifications ultérieures de ce dernier, fixent à la fois le principe des abattages des
+arbres dont la conservation n'est pas prévue expressément et des plantations à créer, au sens des articles 3, alinéa 1, lettre d, et 3, alinéa 3, lettre c, de la loi sur l'extension des voies
+de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et des articles 3, alinéa 1, lettre d, et 3, alinéa 3, lettre c, de la loi générale sur les zones de
+développement, du 29 juin 1957.(2)
 2 Les arbres à conserver doivent être relevés avec précision, avant d'être reportés sur les plans localisés de quartier.
 3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
 4 Lorsqu'une modification d'un plan localisé de quartier intervient, le département des constructions et des technologies de l'information (1) en informe le service, de manière à ce que ce
@@ -81,12 +85,15 @@ Art. 10 Cas de peu d'importance
 annexées au présent règlement, les cas de peu d'importance.
 2 Les autorisations relatives à ces cas sont dispensées de publication.
 Art. 11 Arbres dangereux
-1 Le département peut délivrer immédiatement une autorisation d'abattage ou d'élagage lorsqu'il constate, par lui-même, sur avis du propriétaire ou d'un tiers, qu'un arbre présente un
-danger imminent pour les personnes ou les biens sis alentour.
+1 Le département peut délivrer immédiatement une autorisation d'abattage ou d'élagage lorsqu'il constate, par lui-même, sur avis du propriétaire ou d'un tiers :
+a) qu'un arbre présente un danger imminent pour les personnes, les biens ou les milieux naturels sis alentour;
+b) qu'un arbre cause un danger d'infection ou de propagation d'une maladie à la végétation arborée;
+c) qu'un arbre est mort.(2)
 2 Le département notifie aux intéressés, par lettre recommandée, les mesures qu'il ordonne et fixe un délai pour leur exécution, à moins qu'il n'invoque l'urgence.
 3 Les articles 50 à 55 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi), relatifs, en particulier, à la procédure de mise en demeure et
 de travaux d'office, sont applicables.
 Art. 12 Requête en élagage
+
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l'adresse du propriétaire;
 b) le nom, le prénom et l'adresse ou la raison sociale du requérant si celui-ci est autre que le propriétaire;
@@ -95,9 +102,8 @@ d) l'adresse des travaux à effectuer (nom de la commune, nom et numéro de l'ar
 e) la localisation, sur un plan, des arbres à élaguer, permettant leur identification formelle;
 f) les motifs de l'élagage.
 2 Les travaux d'élagage doivent être exécutés selon les directives édictées par le département.
-
 3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
-4 La taille d'entretien régulière des arbres urbains, telle que précisée dans les directives, n'est pas soumise à requête.
+4 La taille d'entretien régulière des arbres, telle que précisée dans les directives, n'est pas soumise à requête, sauf pour les espèces désignées « à risque » par le département. (2)
 Art. 13 Caducité
 1 L'autorisation devient caduque si les abattages, coupes, défrichages ou élagages ne sont pas entrepris dans le délai de deux ans dès son entrée en force; l'article 4, alinéa 6, de la loi
 sur les constructions et les installations diverses, du 14 avril 1988 est réservé.
@@ -120,8 +126,8 @@ département.
 Art. 15 Conditions de l'autorisation
 1 L'autorisation d'abattage d'arbres ou de défrichage de haies vives et de boqueteaux est assortie, en principe, de l'obligation de réaliser des mesures compensatoires.
 2 Une valeur de remplacement est attribuée aux végétaux dont l'abattage ou le défrichage est autorisé.
-3 Le département exige une garantie bancaire appropriée, visant à assurer l'exécution correcte de ces compensations, lorsque la valeur fixée à l'alinéa 2 dépasse 20 000 F. Cette
-garantie doit parvenir au département avant l'exécution des abattages ou défrichages autorisés.
+3 Le département exige des sûretés suffisantes, visant à assurer l'exécution des compensations, lorsque la valeur fixée à l'alinéa 2 atteint ou dépasse 20 000 F, ou lorsque le
+propriétaire des végétaux n'est pas domicilié en Suisse. Ces sûretés doivent parvenir au département avant l'exécution des abattages ou défrichages autorisés.(2)
 Art. 16 Directives
 Le département édicte des directives en matière de sauvegarde des végétaux maintenus, de leur mise en valeur et de l'exécution correcte des mesures compensatoires.
 Art. 17 Compensation
@@ -130,13 +136,25 @@ replantation.
 2 Lorsque ces compensations ont été exécutées, le bénéficiaire de l'autorisation ou toute autre personne concernée, sont tenus d'en aviser le département et de lui fournir les
 justificatifs utiles.
 3 Les végétaux de compensation doivent être traités avec soin pour assurer leur pérennité. En cas de disparition ou de dépérissement, le département exige leur remplacement.
+4 Dans les cas où le département estime que la plantation d'arbres de compensation n'est pas possible, d'autres mesures en faveur de la nature, telles que les toitures végétalisées
+extensives, peuvent être prises en considération.(2)
 Art. 18 Contributions de remplacement
 1 Lorsque les conditions nécessaires à des compensations en nature ne sont pas ou que partiellement réunies, le département perçoit, en lieu et place, une contribution correspondant
 en tout ou partie à la valeur de remplacement fixée à l'article 15, alinéa 2. Cette contribution doit parvenir au département avant l'exécution des abattages autorisés.
 2 Une contribution de remplacement est également perçue par le département, après sommation et sans préjudice des sanctions prévues par la loi, en cas d'inexécution ou de
 mauvaise exécution des compensations en nature.
-3 Le produit des contributions de remplacement, qui est versé au fonds de compensation, est destiné au financement d'autres mesures, telles les toitures végétalisées, encouragées ou
-réalisées par le département, conformément au but du présent règlement.
+Art. 18A(2) Fonds de compensation
+1 Le fonds de compensation est destiné au financement des mesures encouragées ou réalisées par le département conformément au but du présent règlement.
+2 Il est alimenté par :
+a) les contributions de remplacement prévues à l'article 18;
+b) les subventions fédérales prévues par la loi fédérale sur la protection de la nature et du paysage, du 1 er juillet 1966, allouées notamment sur la base de conventionsprogrammes.
+3 Il peut notamment financer :
+a) les plantations nouvelles, ainsi que la restauration de la végétation formant les éléments majeurs du paysage urbain et rural;
+b) les études liées à la gestion du patrimoine arboré et tout ou partie des travaux que celles-ci préconisent;
+c) la veille sanitaire du patrimoine arboré;
+d) la rétribution d'experts extérieurs à l'administration, mandatés par le département.
+4 Les modalités d'exécution et la part d'aide attribuée sont fixées dans des directives édictées par le département, qui gère le fonds.
+5 Le département peut confier, sur la base de conventions, la gestion de contributions de remplacement à des fondations ou des établissements de droit public.
 Art. 19 Responsabilité
 1 Le propriétaire est responsable vis-à-vis du département de l'exécution des compensations en nature et, lorsque ces dernières ne sont pas réalisables, du paiement des montants
 compensatoires.
@@ -153,7 +171,7 @@ a) requête d'abattage :
 minimum
 maximum
 
-50 F
+150 F
 1 000 F
 
 b) requête d'élagage :
@@ -161,25 +179,26 @@ b) requête d'élagage :
 minimum
 maximum
 
-50 F
+150 F
 250 F
 
 c) requête de défrichage : minimum
 maximum
 
-100 F
+150 F
 1 000 F
 
 d) prolongation :
 
-forfaitaire
-
-50 F
+forfaitaire 50 F(2)
 
 2 L'émolument est fixé en fonction de :
 a) l'ampleur des abattages, élagages, coupes ou défrichages projetés;
 b) l'importance de l'examen et du suivi du dossier.
 3 L'émolument n'est pas remboursable en cas d'inexécution des travaux autorisés.
+4 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
+communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics; sont notamment
+considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.(2)
 
 Chapitre V Mesures, sanctions et recours
 Art. 22 Mesures administratives et sanctions
@@ -206,8 +225,13 @@ Entrée en vigueur
 04.11.1999
 
 28.02.2006
+05.12.2007
 
 28.02.2006
+13.12.2007
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8, 9)
+2. n. : 3/2, 17/4, 18A, 21/4;
+n.t. : 5/1, 8/1, 11/1, 12/4, 15/3, 21/1;
+a. : 18/3
