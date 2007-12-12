@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d'application de la loi sur les forêts"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/175166/fr"
+version: "2007-12-13"
+source: "https://www.lexfind.ch/tolv/175168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur les forêts
+(RForêts)
 
 M 5 10.01
 
@@ -22,7 +23,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département du territoire (3) (ci-après : le département) est l'autorité compétente pour l'application de la loi sur les forêts, du 20 mai 1999 (ci-après : la loi).
+1 Le département du territoire (3) (ci-après : le département) est l'autorité compétente pour l'application de la loi sur les forêts, du 20 mai 1999 (ci‑après : la loi).
 2 Il agit par l'intermédiaire de l'inspecteur cantonal des forêts (ci-après : l'inspecteur), rattaché au domaine de la nature et du paysage (4) (ci-après : le service).
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
@@ -91,8 +92,8 @@ Art. 15 Validité des autorisations de défrichement
 1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les deux ans qui suivent leur publication dans la Feuille d'avis officielle. En cas de recours,
 le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
 2 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa 1, le département peut prolonger d'une année la validité des autorisations de
-défrichement.
 
+défrichement.
 3 Sous réserve de circonstances exceptionnelles, les autorisations ne peuvent être prolongées que deux fois. La décision refusant une deuxième prolongation n'est pas susceptible de
 recours.
 4 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle; elle n'est pas susceptible de recours.
@@ -173,8 +174,8 @@ Art. 29 Plans sectoriels forestiers
 aéroportuaire), ou d'exigences importantes du point de vue de la protection de la nature et du paysage (notamment régénération des cordons boisés liés aux cours d'eau), font l'objet
 de plans sectoriels forestiers.
 2 La prise en compte des particularités de gestion de ces objets, les étapes de réalisation et leur périodicité, sont consignés dans ces plans.
-3 Les mesures prescrites doivent avoir reçu l'accord écrit des propriétaires.
 
+3 Les mesures prescrites doivent avoir reçu l'accord écrit des propriétaires.
 Art. 30 Plans de gestion forestiers
 1 Les plans de gestion forestiers, élaborés conformément aux directives du service, fixent :
 a) les objectifs à moyen terme, dans le cadre des buts assignés par le plan directeur, en tenant compte des données issues du dernier inventaire forestier établi au niveau
@@ -237,6 +238,9 @@ d) les mesures sylvicoles et d'exploitation forestière assurant la stabilité d
 e) l'amélioration des conditions de gestion, telle la création d'associations de propriétaires et de syndicats de gestion;
 f) la création et l'entretien de réserves forestières;
 g) d'autres mesures en faveur de la forêt.
+Art. 41A(6) Attributions du fonds forestier
+Les moyens du fonds forestier servent à couvrir les mesures d'encouragement et de financement prévues par la loi et le présent règlement, ainsi que le financement de la gestion
+courante du domaine forestier de l'Etat.
 Art. 42 Taux et critères
 1 Dans les limites fixées à l'article 56 de la loi, le taux de subvention des différents projets et mesures est fixé en fonction de l'intérêt public du projet ou de la mesure, du degré de
 difficulté des travaux, des surcoûts dus à des contraintes légales et du type de propriétaire forestier.
@@ -253,6 +257,7 @@ Art. 44 Affectation et montant des crédits
 a) comme crédits de construction;
 b) pour financer le solde des frais de mesures susceptibles d'être subventionnées, notamment la régénération de la chênaie et la réparation des dommages dus aux
 catastrophes naturelles;
+
 c) pour l'achat de véhicules, machines et outillage forestiers;
 d) pour les constructions destinées à l'exploitation forestière.
 2 Les modalités de l'attribution de ces crédits, telles les conditions, la durée, la restitution et les compétences sont fixées dans les directives concernant le fonds d'investissement
@@ -291,12 +296,14 @@ Entrée en vigueur
 28.02.200651
 30.05.200652
 13.12.200655
+05.12.200759
 
 01.07.2001
 14.12.2004
 28.02.2006
 30.05.2006
 21.12.2006
+13.12.2007
 
 Modifications :
 1. n.t. : 40/2
@@ -304,5 +311,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1, 16)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 5. n. : 25/4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n. : 41A
