@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d'exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2006-05-04"
-source: "https://www.lexfind.ch/tolv/176406/fr"
+version: "2007-12-13"
+source: "https://www.lexfind.ch/tolv/176408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -1311,12 +1311,13 @@ excéder 25 000 F.
 font l'objet d'un émolument complémentaire de 1 000 F par dossier.
 3 Toute demande de prolongation des prestations de l'Etat, de transfert desdites prestations à un nouveau
 propriétaire ou de modification du financement admis par le Conseil d'Etat, doit être accompagnée du
-versement d'un émolument de 500 F par dossier.
+versement d'un émolument de 1 500 F par dossier.(19)
 4 Toute demande de modification de l'état locatif agréé ou des conditions d'exploitation doit être
 
-accompagnée du versement d'un émolument correspondant à 1‰ de l'état locatif. Cet émolument ne peut
-toutefois pas être inférieur à 500 F ou supérieur à 2 000 F. Le même émolument est dû lors d'un examen
-d'office du service compétent, au sens de l'article 42 de la loi.
+accompagnée du versement d'un émolument correspondant à 1,25‰ de l'état locatif. Cet émolument ne
+peut toutefois pas être inférieur à 600 F ou supérieur à 2 500 F. Le même émolument est dû lors d'un
+examen d'office du service compétent, au sens de l'article 42 de la loi.(19)
+
 5 Un émolument de 200 F par logement est perçu lors de la demande définitive présentée par les
 
 copropriétaires visés à l'article 26, lettre d, de la loi. Un émolument de 200 F est également perçu lors de
@@ -1390,8 +1391,8 @@ règlement ou à la loi du 17 novembre 2000 modifiant la loi générale sur le l
 locataires s'appliquent par trois paliers :
 a) du 1er avril 2001 au 31 mars 2002, la subvention personnalisée équivaut au montant calculé selon le
 règlement en vigueur avant les présentes modifications, duquel sont soustraits 33% de la diminution de
-la subvention personnalisée calculée selon le présent règlement;
 
+la subvention personnalisée calculée selon le présent règlement;
 b) du 1er avril 2002 au 31 mars 2003, la subvention personnalisée équivaut au montant calculé selon le
 règlement en vigueur avant les présentes modifications, duquel sont soustraits 66% de la diminution de
 la subvention personnalisée calculée selon le présent règlement;
@@ -1478,8 +1479,8 @@ Art. 5 Résiliation ou restitution anticipée par le locataire
 a) Dès la deuxième année de location, à compter de l'entrée en vigueur du bail initial, le
 locataire peut résilier le bail moyennant un préavis écrit de 3 mois pour une échéance
 trimestrielle du bail.
-b) Lorsque le locataire restitue la chose sans observer le délai ou terme de congé, il doit
 
+b) Lorsque le locataire restitue la chose sans observer le délai ou terme de congé, il doit
 aviser le bailleur par écrit en indiquant la date de restitution de la chose et il doit présenter
 au moins un locataire solvable et qui soit disposé à reprendre le bail aux mêmes conditions
 à la date de restitution de la chose indiquée par le locataire. Si le bailleur a des objections
@@ -1566,6 +1567,7 @@ Le bailleur doit se prononcer dans les trente jours, dès réception de la deman
 réputé accepter la sous-location.
 Art. 10 Cession et transfert du bail
 Il est interdit au locataire de céder ou de transférer son bail à un tiers sans l'accord écrit du
+
 bailleur.
 
 II. Loyer et provisions
@@ -1646,8 +1648,8 @@ mentionnant le montant total des frais de chauffage, d'eau chaude, des quotes-pa
 montant des acomptes versés.
 Le bailleur, sur demande d'un locataire, lui remettra un exemplaire du compte général et du
 tableau de répartition de l'immeuble. Il doit, d'autre part, permettre au locataire ou à son
-mandataire dûment autorisé d'examiner librement au domicile du bailleur toutes les pièces
 
+mandataire dûment autorisé d'examiner librement au domicile du bailleur toutes les pièces
 originales justificatives des dépenses portées en compte et recevoir verbalement ou par
 écrit les explications utiles.
 Le locataire, ou son mandataire, est habilité à contrôler en tout temps l'état des stocks et
@@ -1720,8 +1722,8 @@ Le bailleur est tenu de délivrer la chose à la date convenue, dans un état ap
 lequel elle a été louée.
 Art. 24 Obligations et frais à la charge du bailleur
 Le bailleur est tenu d'entretenir la chose dans un état approprié à l'usage pour lequel elle a été
-louée, à l'exception des menus travaux de nettoyage ou de réparations indispensables à
 
+louée, à l'exception des menus travaux de nettoyage ou de réparations indispensables à
 l'entretien normal de la chose louée et qui incombent au locataire.
 Le bailleur supporte les frais :
 a) d'établissement du bail et de ses avenants;
@@ -1803,8 +1805,8 @@ commandés sans une autorisation écrite du bailleur ; il est dès lors tenu d'e
 factures.
 Demeurent réservés :
 a) les cas de force majeure revêtant un caractère d'extrême urgence (incendie,
-inondation);
 
+inondation);
 b) les travaux destinés à remédier à un défaut restreignant sans l'entraver
 considérablement l'usage de la chose louée lorsque le bailleur n'a pas supprimé ce défaut
 dans un délai convenable;
@@ -1882,8 +1884,8 @@ pouvant incommoder les voisins;
 f) d'entreposer des objets (motocycles, bicyclettes, poussettes, caisses à fleurs, meubles,
 etc.) dans les cages d'escalier ou en dehors des emplacements réservés à cet effet;
 g) de nourrir les pigeons, mouettes et autres animaux pouvant salir et endommager
-l'immeuble;
 
+l'immeuble;
 h) de jeter quoi que ce soit par les fenêtres ou les balcons, de secouer des tapis, nattes,
 brosses, balais, chiffons, etc., dans les escaliers et paliers, aux fenêtres et hors des
 balcons;
@@ -3204,7 +3206,7 @@ I 4 05.01
 
 Intitulé
 
-R d'exécution de la loi générale sur le logement et la
+R d’exécution de la loi générale sur le logement et la
 protection des locataires
 
 Modifications :
@@ -3215,3 +3217,9 @@ Modifications :
 
 (d. : section 4 du chap. II section 5 du chap. II) section 4 du chap. II (20A-20K);
 n.t. : 6/4, 7/4, 9/1-2, 11/3, 24/1
+
+19. n.t. : 82/3, 82/4
+
+05.12.2007
+
+13.12.2007
