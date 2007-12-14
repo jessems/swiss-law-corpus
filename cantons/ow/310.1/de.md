@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "310.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67170/de"
+version: "2007-12-15"
+source: "https://www.lexfind.ch/tolv/67172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13081"
 format: "pdf"
 ---
@@ -134,15 +134,17 @@ Auch die fahrlässige Begehung ist strafbar.
 
 II. Übertretungen gegen das Vermögen
 Art. 7
-1
 
 Schutz von fremdem Eigentum
+
+1
 
 Wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet.
 
 2
 
-Die Bestrafung einer Verunreinigung oder Verunstaltung von Privateigentum erfolgt nur auf Antrag.
+...11
+
 Art. 8
 
 Schutz vor Ausbeutung des Aberglaubens und der
@@ -163,16 +165,16 @@ Wer jemanden in erhebliche Gefahr bringt.
 
 Eine Bestrafung erfolgt nur auf Antrag.
 
-Gesetz über das kantonale Strafrecht
-
 Art. 10
 1
-
-310.1
 
 Gefährdung durch Tiere
 
 Wer im Umgang mit Tieren jemanden in erhebliche Gefahr bringt.
+
+Gesetz über das kantonale Strafrecht
+
+310.1
 
 2
 
@@ -186,36 +188,36 @@ beaufsichtigt.
 
 Auch die fahrlässige Begehung ist strafbar.
 
-Art. 1111
+Art. 1112
 IV. Übertretungen gegen die öffentliche Ordnung
-Art. 12
+Art. 1213
 
-Lärm und Unfug
+Übermässiger Lärm
 
 1
-
-Wer durch übermässigen Lärm oder groben Unfug, insbesondere zur
-Nachtruhezeit, jemanden stört oder belästigt.
+Wer vorsätzlich oder fahrlässig durch übermässigen Lärm jemanden stört
+oder belästigt oder die Nachtruhe (22.00 bis 06.00 Uhr) stört.
 2
 
-Die fahrlässige Begehung ist nur auf Antrag strafbar.
+Die Begehung ausserhalb der Nachtruhezeit wird nur auf Antrag bestraft.
 
-Art. 13
+Art. 1314
 
-Unanständiges Benehmen
+Unanständiges Benehmen und grober Unfug
 
 Wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise
-aufführt.
+aufführt oder durch groben Unfug jemanden stört oder belästigt.
 Art. 14
 
 Rauschzustand
 
 1
+
 Wer sich in angetrunkenem oder berauschtem Zustand öffentlich in einer
 Ruhe und Ordnung grob verletzenden Weise aufführt.
 2
 
-...12
+...15
 
 3
 
@@ -231,9 +233,9 @@ Bettel
 Wer aus Arbeitsscheu oder Gewinnsucht bettelt.
 
 2
+
 Wer Kinder oder Personen, die von ihm abhängig sind, zum Betteln
 ausschickt.
-
 Art. 16
 
 Falscher Alarm
@@ -248,25 +250,24 @@ Störung des Polizeidienstes
 
 Wer einem Polizeiangehörigen oder einem anderen öffentlichen
 Angestellten mit polizeilicher Aufsichtspflicht, sofern er sich gehörig
-ausweist, die Ausübung seines Dienstes erschwert oder verunmöglicht.13
+ausweist, die Ausübung seines Dienstes erschwert oder verunmöglicht.16
 2
+
 Wer einer polizeilichen Anordnung nicht nachkommt, insbesondere die
 Nennung seiner Personalien und seiner Adresse verweigert oder hierüber
 falsche Angaben macht.
-
-Gesetz über das kantonale Strafrecht
-
 Art. 18
-
-310.1
+1
 
 Verkehr mit Gefangenen
 
-1
-
 Wer ohne behördliche Erlaubnis mit Gefangenen in Verkehr tritt oder
 solchen etwas zubringt.
+
+Gesetz über das kantonale Strafrecht
 2
+
+310.1
 
 Die Gehilfenschaft ist strafbar.
 
@@ -276,7 +277,6 @@ Art. 19
 Unerlaubte Selbsthilfe
 
 1
-
 Wer unter Umgehung des Rechtsweges eigenmächtig Handlungen
 vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen.
 2
@@ -330,16 +330,16 @@ d. Verordnung über die öffentlichen Versteigerungen
 
 Die Verordnung über die öffentlichen Versteigerungen vom 20. Juni 1921
 (LB V, 477) wird wie folgt ergänzt:
-
-Gesetz über das kantonale Strafrecht
-
-310.1
-
 «Art. 28
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
 bestraft.»
+
+Gesetz über das kantonale Strafrecht
+
 Art. 25
+
+310.1
 
 e. Verordnung betreffend öffentliche Vorführungen über
 Hypnose, Magnetismus und Somnambulismus
@@ -351,27 +351,27 @@ wird wie folgt ergänzt:
 Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
 wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
 bestraft.»
-Art. 25a14
+Art. 25a17
 
 Übergangsbestimmung
 
 Als Übergangsrecht für die durch das Gesetz über die Änderung des
 Strafgesetzbuches und des Jugendstrafrechts geänderten Bestimmungen
-sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches15 als kantonales Recht anwendbar.
+sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches18 als kantonales Recht anwendbar.
 Art. 26
 
 Aufhebung bisherigen Rechts
 
 Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben,
 insbesondere:
-a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195816;
+a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195819;
 b. der Regierungsratsbeschluss betreffend den Schutz der öffentlichen
-Sittlichkeit vom 6. Juni 195217.
+Sittlichkeit vom 6. Juni 195220.
 Art. 27
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.18
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.21
 
 1
 
@@ -392,11 +392,15 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.18
 16
 17
 18
+19
+20
+21
 
 LB XVIII, 47; geändert durch das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
-2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und das Gesetz
-über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), das Gesetz über
+die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
+15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und Nachtrag vom
+25. Oktober 2007, in Kraft seit 15. Dezember 2007 (ABl 2007, 1765)
 SR 311.0
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. a.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. b.)
@@ -406,7 +410,10 @@ Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. d.)
 SR 311.0
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. e.)
 GDB 101
+Aufgehoben durch Nachtrag vom 25. Oktober 2007
 Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Fassung gemäss Nachtrag vom 25. Oktober 2007
 Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. f.)
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
 Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. g.)
