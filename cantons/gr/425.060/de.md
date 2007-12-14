@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47275/de"
+version: "2007-12-15"
+source: "https://www.lexfind.ch/tolv/47281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -267,9 +267,9 @@ des Schulortes besucht haben, wählen zwischen einer Prüfungsaufgabenkombinatio
 italiano oder rumantsch . Das Amt kann weitere Ausnahmen bewilligen.
 3
 
-34 Für die Zulassung zur vierten oder fünften Klasse wird in den Fächern Erstsprache, dritte Sprache, Mathematik,
+34 Für die Zulassung zur vierten oder fünften Klasse des Gymnasiums wird in den Fächern Erstsprache, Englisch,
 
-Schwerpunktfach und Ergänzungsfach geprüft.
+Mathematik und zwei weiteren durch das Amt auf Antrag der Schule zu bestimmenden Fächern geprüft.
 Art.
 
 11a 35
@@ -278,47 +278,71 @@ Art.
 
 12
 
-1
-
-Prüfungsfächer 36 Fach- und Handelsmittelschule
+Prüfungsfächer
+36 Fach- und Handelsmittelschule
 
 37 Die Fächer für die Aufnahmeprüfung in die erste Klasse der Fach- und Handelsmittelschule entsprechen denjenigen
-
 für die Aufnahmeprüfung in die dritte Klasse des Gymnasiums.
-38 Für die Zulassung zur zweiten oder dritten Klasse gelangen die Bestimmungen über die Aufnahmeprüfungen in die
-oberen Klassen des Gymnasiums sinngemäss zur Anwendung.
+1
+
+38 Für die Zulassung zur zweiten Klasse gelangen die Bestimmungen über die Aufnahmeprüfungen in die oberen
+Klassen des Gymnasiums sinngemäss zur Anwendung.
 2
 
 Art.
-1
 
 13 39
 
 Bewertungsgrundlagen und Bewertung
+1. Übertrittsnote
 
-40 Die Klassenlehrkraft der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
+1 Die Klassenlehrkraft der zuletzt besuchten Primar- oder Sekundarschule erteilt den zur Aufnahmeprüfung
 
-Angemeldeten eine auf halbe Noten gerundete Übertrittsnote anhand der im ersten Semesterzeugnis erzielten Noten.
-Für Primarschülerinnen und -schüler basiert diese auf der Gesamtbeurteilung der promotionswirksamen Noten, für
-Sekundarschülerinnen und -schüler auf den Fachbereichsnoten für Englisch, Mensch und Umwelt mit den Fächern
-Naturlehre, Geographie, Geschichte, Staats- und Wirtschaftskunde, sowie für den Musischen Bereich mit den Fächern
-Bildnerisches Gestalten, Singen und Musik, Sporterziehung.
-2
+Angemeldeten ausschliesslich in folgenden Konstellationen eine Übertrittsnote:
+1.
 
-41 Jedes Prüfungsfach ergibt eine auf Viertelsnoten genaue Prüfungsfachnote. Bei der Aufnahmeprüfung in die erste
+Für den Übertritt von der sechsten Primarklasse in die erste Klasse des Gymnasiums;
 
-Gymnasialklasse ergeben die Prüfungen in rumantsch und tudestg beziehungsweise in italiano und tedesco je eine
-einzige Prüfungsfachnote.
-3 Der Prüfungsdurchschnitt berechnet sich als nicht gerundeter Durchschnitt aus den Prüfungsfachnoten und der
+2.
+
+für den Übertritt von der zweiten Sekundarklasse in die dritte Klasse des Gymnasiums;
+
+3.
+
+für den Übertritt von der dritten Sekundarklasse in die erste Klasse der Fach- und Handelsmittelschule.
+
+2 Die Übertrittsnote in die erste Klasse des Gymnasiums berechnet sich anhand des ersten Semesterzeugnisses der
+
+sechsten Primarschulklasse als auf eine halbe Note gerundeter Durchschnitt der Noten in den Fächern Mathematik,
+Erstsprache und Zweitsprache sowie in den Fachbereichen "Mensch und Umwelt" mit den Fächern Geografie,
+Geschichte, Naturlehre und "Musische Fächer" mit Zeichnen und Gestalten, Singen und Musik, Sporterziehung. Die
+Notendurchschnitte der Fachbereiche "Mensch und Umwelt" sowie "Musische Fächer" fliessen als nicht gerundete
+Notendurchschnitte in die Berechnung ein.
+3 Die Übertrittsnote in die dritte Klasse des Gymnasiums sowie in die erste Klasse der Fach- und Handelsmittelschule
+
+berechnet sich anhand des zuletzt ausgestellten Semesterzeugnisses als auf eine halbe Note gerundeter Durchschnitt
+der Noten in den Fächern Geografie, Geschichte/Staats- und Wirtschaftskunde, Naturlehre, Bildnerisches Gestalten,
+Singen und Musik sowie Sporterziehung.
+Art.
+
+13a 40
+
+Art.
+
+13b 41
+
+2. Prüfungsleistungen
+
+1 Die Leistungen in den Prüfungsfächern werden mit Viertelsnoten bewertet und als Prüfungsfachnoten bezeichnet. Bei
+
+der Aufnahmeprüfung in die erste Gymnasialklasse ergeben die Prüfungen in rumantsch und tudestg beziehungsweise
+in italiano und tedesco je eine Prüfungsfachnote.
+2 Der Prüfungsdurchschnitt berechnet sich als nicht gerundeter Durchschnitt aus den Prüfungsfachnoten und der
 
 Übertrittsnote, sofern eine Übertrittsnote vorliegt.
-Art.
-
-13a 42
+14 42
 
 Art.
-
-14 43
 
 Bestehen der Aufnahmeprüfung
 
@@ -329,23 +353,36 @@ doppelt kompensiert werden.
 
 4.00 erreicht und die Abweichungen der Prüfungsfachnoten von der Note vier nach unten nicht mehr als 1.50
 Notenpunkte betragen.
-3 Die bestandene Aufnahmeprüfung in eine Mittelschulabteilung berechtigt Schülerinnen und Schüler zum Eintritt in die
+3 ... 43
 
-Mittelschule ihrer Wahl.
 Art.
 
 14a 44
 
 Art.
 
-15 45
+14b 45
 
+Wahl der Schule
+
+1 Die bestandene Aufnahmeprüfung in eine Mittelschulabteilung berechtigt Schülerinnen und Schüler zum Eintritt in die
+
+Mittelschule ihrer Wahl. Die Berechtigung gilt im Grundsatz nur für das direkt im Anschluss an die bestandene
+Aufnahmeprüfung folgende Schuljahr. Das Amt kann aus wichtigem Grund Ausnahmen bewilligen. Das entsprechende
+Gesuch ist vor Beginn des der Aufnahmeprüfung folgenden Schuljahres schriftlich einzureichen.
+2 Absolviert eine Schülerin oder ein Schüler im Anschluss an die bestandene Aufnahmeprüfung an einer
+
+Talschaftssekundarschule die classe preliceale, gilt die Berechtigung nach Absatz 1 auch für das dem erfolgreichen
+Besuch der classe preliceale folgende Schuljahr.
+Art.
 IV.
 
+15 46
 Schlussbestimmungen
-16 46
 
 Art.
+
+16 47
 
 Vollzug
 
@@ -358,7 +395,7 @@ Art.
 
 1 Die nachfolgenden Regierungsverordnungen werden wie folgt geändert:
 
-Verordnung über die Handelsmittelschule der Bündner Kantonsschule vom 8. Dezember 1992 47 :
+Verordnung über die Handelsmittelschule der Bündner Kantonsschule vom 8. Dezember 1992 48 :
 
 1.
 
@@ -367,7 +404,7 @@ Aufgehoben.
 2.
 
 Verordnung über die befristete versuchsweise Führung einer Kantonalen Diplommittelschule an der Bündner
-Kantonsschule vom 23. Dezember 1985 48 :
+Kantonsschule vom 23. Dezember 1985 49 :
 Art. 4 bis 6
 Aufgehoben.
 
@@ -375,7 +412,7 @@ Aufgehoben.
 
 Art.
 
-18 49
+18 50
 
 Endnoten
 1
@@ -512,7 +549,7 @@ Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
 
 34
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 35
 
@@ -528,27 +565,27 @@ Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
 
 38
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 39
 
-Fassung gemäss RB vom 14. November 2000
+Fassung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 40
 
-Fassung gemäss RB vom 4. Dezember 2006; tritt am 1. Januar 2007 in Kraft
+Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
 
 41
 
-Fassung gemäss RB vom 4. Dezember 2006; tritt am 1. Januar 2007 in Kraft
+Einfügung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 42
 
-Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.
+Fassung gemäss RB vom 14. November 2000
 
 43
 
-Fassung gemäss RB vom 14. November 2000
+Aufgehoben gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 44
 
@@ -556,20 +593,24 @@ Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kra
 
 45
 
-Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
+Einfügung gemäss RB vom 11. Dezember 2007; tritt am 15. Dezember 2007 in Kraft
 
 46
 
-Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
+Aufgehoben gemäss RB vom 10. August 2004; tritt am 15. August 2004 in Kraft
 
 47
 
-BR 425.130
+Fassung gemäss RB vom 25. November 2003; tritt am 1. Dezember 2003 in Kraft
 
 48
 
-Aufgehoben gemäss Art. 15 RV über die Diplommittelschule im Kanton Graubünden, BR 425.140
+BR 425.130
 
 49
+
+Aufgehoben gemäss Art. 15 RV über die Diplommittelschule im Kanton Graubünden, BR 425.140
+
+50
 
 Aufgehoben gemäss RB vom 2. Mai 2006; rückwirkend auf den 1. März 2006 in Kraft gesetzt.

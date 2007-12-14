@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47275/rm"
+version: "2007-12-15"
+source: "https://www.lexfind.ch/tolv/47281/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -272,9 +272,9 @@ dal lieu da scola elegian tranter in examen en l'emprima lingua Deutsch, italian
 ulteriuras excepziuns.
 3
 
-34 Per l'admissiun a la quarta u a la tschintgavla classa vegn examinà en ils roms emprima lingua, terza lingua,
+34 Per l'admissiun a la quarta u a la tschintgavla classa dal gimnasi vegni examinà en ils roms emprima lingua, englais,
 
-matematica, rom prioritar e rom cumplementar.
+matematica ed en dus ulteriurs roms che vegnan determinads da l'uffizi sin dumonda da la scola
 Art.
 
 11a 35
@@ -290,41 +290,64 @@ Roms d'examen per la 36 scola media professiunala e commerziala
 37 Ils roms per l'examen d'admissiun a l'emprima classa da la scola media professiunala e commerziala correspundan
 
 a quels per l'examen d'admissiun a la terza classa dal gimnasi.
-38 Per l'admissiun a la segunda u a la terza classa vegnan applitgadas las disposiziuns davart ils examens d'admissiun
-en las classas superiuras dal gimnasi confurm al senn.
+38 Per l'admissiun a la segunda classa vegnan applitgadas las disposiziuns davart ils examens d'admissiun en las
+classas superiuras dal gimnasi confurm al senn.
 2
 
 Art.
-1
 
 13 39
 
 Basa da valitaziun e valitaziun
+1. nota d'admissiun
 
-40 La persuna d'instrucziun da la classa primara u secundara ch'è vegnida frequentada sco ultima dat a las scolaras ed
+1 La persuna d'instrucziun da la classa primara u secundara ch'è vegnida frequentada sco ultima dat a las scolaras ed
 
-als scolars ch'èn annunziads per l'examen d'admissiun ina nota d'admissiun arrundada sin mesas notas che sa basa sin
-las notas ch'èn vegnidas cuntanschidas en l'attestat da l'emprim semester. Per las scolaras primaras e per ils scolars
-primars sa basa quella nota d'admissiun sin la valitaziun cumplessiva da las notas che han in effect sin la promoziun, per
-las scolaras secundaras e per ils scolars secundars sin las notas dals secturs spezials englais, uman ed ambient cun ils
-roms instrucziun da la natira, geografia, istorgia, instrucziun civica ed economica, sco er per il sectur music cun ils roms
-furmar creativ, chant e musica, educaziun sportiva.
-2
+als scolars ch'èn annunziads per l'examen d'admissiun ina nota d'admissiun exclusivamain en las suandantas
+constellaziuns:
+1.
 
-41 Mintga rom d'examen furnescha ina nota da rom d'examen cun in'exactadad d'in quart nota. Tar l'examen
+per la midada da la sisavla classa primara a l'emprima classa dal gimnasi;
 
-d'admissiun en l'emprima classa dal gimnasi dattan ils examens en rumantsch e tudestg respectivamain en italiano e
-tedesco mintgamai ina unica nota da rom d'examen.
-3 La media da l'examen vegn calculada sco media betg arrundada or da las notas dals roms d'examen e da la nota
+2.
+
+per la midada da la segunda classa secundara a la terza classa dal gimnasi;
+
+3.
+
+per la midada da la terza classa secundara a l'emprima classa da la scola media professiunala u commerziala.
+
+2 La nota d'admissiun a l'emprima classa dal gimnasi vegn calculada a maun da l'emprim attestat da semester da la
+
+sisavla classa sco media arrundada sin ina mesa nota da las notas dals roms matematica, emprima lingua e segunda
+lingua sco er dals secturs "uman ed ambient" cun ils roms geografia, istorgia, instrucziun da la natira e dals "roms
+artistics" cun dissegnar e furmar, chant e musica, educaziun sportiva. Las medias dals secturs "uman ed ambient" sco er
+dals "roms artistics vegnan duvradas per la calculaziun sco medias da las notas betg arrundadas.
+3 La nota d'admissiun a la terza classa dal gimnasi sco er a l'emprima classa d'ina scola media professiunala u
+
+commerziala vegn calculada a maun da l'attestat da semester ch'è vegnì emess sco ultim sco media arrundada sin ina
+mesa nota da las notas dals roms geografia, istorgia/instrucziun civica ed economica, instrucziun da la natira, furmar
+creativ, chant e musica sco er educaziun sportiva.
+Art.
+
+13a 40
+
+Art.
+
+13b 41
+
+2. prestaziuns d'examen
+
+1 Las prestaziuns en ils roms d'examen vegnan valitadas cun quartas notas e designadas sco notas dals roms
+
+d'examen. Tar l'examen d'admissiun en l'emprima classa dal gimnasi dattan ils examens en rumantsch e tudestg
+respectivamain en italiano e tedesco mintgamai ina nota dals roms d'examen.
+2 La media da l'examen vegn calculada sco media betg arrundada or da las notas dals roms d'examen ed or da la nota
 
 d'admissiun, sch'igl exista ina nota d'admissiun.
-Art.
-
-13a 42
+14 42
 
 Art.
-
-14 43
 
 Examen d'admissiun reussì
 
@@ -333,26 +356,38 @@ Examen d'admissiun reussì
 cumpensadas dublamain tras notas sur quatter.
 2 En tut ils auters cas succeda l'admissiun ad ina partiziun da scola media, sche la media da l'examen cuntanscha la
 
-nota 4.00 e sche las divergenzas da las notas dals roms d'examen da la nota quatter n'importan betg dapli che 1.50
+valur 4.00 e sche las divergenzas da las notas dals roms d'examen da la nota quatter n'importan betg dapli che 1.50
 puncts vers engiu.
+3 ... 43
 
-3 L'examen d'admissiun reussì ad ina partiziun da scola media autorisescha las scolaras ed ils scolars d'entrar en la
-
-scola media tenor giavisch.
 Art.
 
 14a 44
 
 Art.
 
-15 45
+14b 45
 
+Tscherna da la scola
+
+1 L'examen d'admissiun reussì ad ina partiziun da scola media autorisescha las scolaras ed ils scolars d'entrar en la
+
+scola media tenor giavisch. Quest dretg vala da princip mo per l'onn da scola che suonda directamain il termin da
+l'examen d'admissiun reussì. Per motivs impurtants po l'uffizi permetter excepziuns. La dumonda correspundenta sto
+vegnir inoltrada en scrit avant il cumenzament da l'onn da scola che suonda il termin da l'examen d'admissiun.
+2 Sch'ina scolara u sch'in scolar frequenta suenter l'examen d'admissiun reussì la classa preliceala en ina scola
+
+secundara da vallada, vala il dretg tenor l'alinea 1 er per l'onn da scola che suonda la classa preliceala ch'è vegnida
+frequentada cun success.
+Art.
 IV.
 
+15 46
 Disposiziuns finalas
-16 46
 
 Art.
+
+16 47
 
 Execuziun
 
@@ -365,7 +400,7 @@ Midada dal dretg vertent, entrada en vigur
 
 1 Las suandantas ordinaziuns da la regenza vegnan midadas sco suonda:
 
-ordinaziun davart la scola media commerziala da la scola chantunala grischuna dals 8 da december 1992 47 :
+ordinaziun davart la scola media commerziala da la scola chantunala grischuna dals 8 da december 1992 48 :
 
 1.
 
@@ -374,7 +409,7 @@ abolids
 2.
 
 ordinaziun per manar ina scola media da diplom chantunala a la scola chantunala grischuna per in temp limità
-d'emprova dals 23 da december 1985 48 :
+d'emprova dals 23 da december 1985 49 :
 Art. 4 fin 6
 abolids
 
@@ -382,7 +417,7 @@ abolids
 
 Art.
 
-18 49
+18 50
 
 annotaziun finala
 1
@@ -519,7 +554,7 @@ versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
 
 34
 
-versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
+versiun tenor CR dals 11 da december 2007; entrà en vigur ils 15 da december 2007
 
 35
 
@@ -535,27 +570,27 @@ versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
 
 38
 
-versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
+versiun tenor CR dals 11 da december 2007; entrà en vigur ils 15 da december 2007
 
 39
 
-versiun tenor CR dals 14 da november 2000
+versiun tenor CR dals 11 da december 2007; entrà en vigur ils 15 da december 2007
 
 40
 
-versiun tenor CR dals 4 da december 2006; entra en vigur il 1. da schaner 2007
+abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
 
 41
 
-versiun tenor CR dals 4 da december 2006; entra en vigur il 1. da schaner 2007
+integraziun tenor CR dals 11 da december 2007; entrà en vigur i1s 15 da december 2007
 
 42
 
-abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
+versiun tenor CR dals 14 da november 2000
 
 43
 
-versiun tenor CR dals 14 da november 2000
+abolì tenor CR dals 11 da december 2007; entrà en vigur ils 15 da december 2007
 
 44
 
@@ -563,20 +598,24 @@ abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da 
 
 45
 
-abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
+integraziun tenor CR dals 11 da december 2007; entrà en vigur ils 15 da december 2007
 
 46
 
-versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
+abolì tenor CR dals 10 d'avust 2004; entrà en vigur ils 15 d'avust 2004
 
 47
 
-DG 425.130
+versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
 
 48
 
-abolì tenor l'art. 15 da l'OR davart la scola media da diplom en il chantun Grischun, DG 425.140
+DG 425.130
 
 49
+
+abolì tenor l'art. 15 da l'OR davart la scola media da diplom en il chantun Grischun, DG 425.140
+
+50
 
 abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
