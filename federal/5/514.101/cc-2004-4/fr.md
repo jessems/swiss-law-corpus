@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Ordonnance du DDPS du 9 décembre 2003 concernant l'équipement personnel des militaires (OEPM-DDPS)"
 short: "OEPM-DDPS"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20070101-fr-pdf-a.pdf"
+version: "2007-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20071215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20071215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’équipement personnel des militaires
 514.101
 
 (OEPM-DDPS)
-du 9 décembre 2003 (Etat le 5 décembre 2006)
+du 9 décembre 2003 (Etat le 1er janvier 2008)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -44,10 +44,7 @@ b.
 
 l’habillement;
 
-c.
-
-les chaussures d’ordonnance;
-
+c.3 les chaussures;
 d.
 
 le paquetage;
@@ -67,15 +64,17 @@ Fabrication
 1 Le Groupement armasuisse ordonne le développement de produits, définit des
 
 normes relatives aux effets d’équipement déclarés d’ordonnance et édicte les prescriptions techniques pour leur acquisition d’entente avec la Base logistique de
-l’armée (BLA).3
-
+l’armée (BLA).4
 RO 2004 69
 1
 RS 510.10
 2
 RS 514.10
 3
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon l'art. 36 de l'O du DDPS du 6 déc. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6801).
+4
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
 
 1
@@ -88,14 +87,14 @@ Equipement
 
 déclarés d’ordonnance par le Département fédéral de la défense, de la protection de
 la population et des sports (DDPS).
-3 Il acquiert les effets d’équipement dans les quantités demandées par la BLA.4
+3 Il acquiert les effets d’équipement dans les quantités demandées par la BLA.5
 
-Art. 35
+Art. 36
 
 Vente
 
 La BLA règle la vente d’effets d’équipement.
-Art. 46
+Art. 47
 
 Fourniture des insignes
 
@@ -125,27 +124,27 @@ Section 1
 Remise de l’équipement
 Remise de l’équipement aux militaires
 
-Art. 67
+Art. 68
 
 Remise du premier équipement
 
 La remise du premier équipement est effectuée pendant les écoles de recrues, selon
 les tableaux d’équipement de la BLA.
 
-4
 5
 6
 7
+8
 
 2
 
-Introduit par le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le 1er janv. 2007
+Introduit par le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4795).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
 
 Equipement personnel des militaires – O du DDPS
@@ -177,7 +176,7 @@ Remise de chaussures d’ordonnance avant le service militaire
 
 Chaque conscrit reçoit une paire de bottes de combat lors du recrutement afin qu’il
 puisse s’habituer à les porter; cette remise est inscrite dans le livret de service.
-Art. 98
+Art. 99
 
 Chaussures civiles aptes à l’engagement
 
@@ -211,7 +210,7 @@ le paquetage.
 
 2 La BLA décide de la remise d’autres pièces d’équipement particulières.
 
-8
+9
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
@@ -235,7 +234,7 @@ a.
 
 par les commandants avec les moyens propres à la troupe;
 
-b.9
+b.10
 
 par des spécialistes de la BLA dans le cadre du contrôle de la disponibilité
 opérationnelle de la troupe et des systèmes.
@@ -249,7 +248,7 @@ Section 2
 
 Inspection d’armes
 
-Art. 1310
+Art. 1311
 
 Service d’instruction
 
@@ -267,7 +266,7 @@ au cours du service de perfectionnement de la troupe.
 2 Le service inscrit par le commandant dans le livret de service vaut également
 
 comme certificat d’inspection d’armes.
-Art. 14 et 1511
+Art. 14 et 1512
 Art. 16
 
 Armes personnelles remises en prêt
@@ -276,17 +275,17 @@ Seuls des spécialistes reconnus par la BLA sont habilités à exécuter des con
 l’arme personnelle remise en prêt; de plus, ces contrôles doivent être reportés dans le
 «contrôle des armes personnelles remises en prêt» de la BLA.
 
-9
 10
 11
+12
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
-Nouvelle teneur selon le ch. I de l'O du DDPS du 17 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
-Abrogés par le ch. I de l'O du DDPS du 17 nov. 2006, avec effet au 1er janv. 2007
+Abrogés par le ch. I de l’O du DDPS du 17 nov. 2006, avec effet au 1er janv. 2007
 (RO 2006 4795).
 
 Equipement personnel des militaires – O du DDPS
@@ -355,9 +354,9 @@ Contrôles et compétences
 
 1 Les détenteurs d’une autorisation en vertu de l’art. 19 sont placés sous la surveil-
 
-lance de la BLA.12
+lance de la BLA.13
 
-12
+13
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
@@ -377,7 +376,7 @@ d’ordonnance. Il est interdit de les revendre à des personnes non autorisées
 
 l’objet d’un contrôle. Le détenteur de l’autorisation assure ces armes contre
 l’incendie.
-4 ...13
+4 ...14
 
 Section 3
 
@@ -430,7 +429,7 @@ Prise en charge des frais
 
 ration.
 
-13
+14
 
 6
 
@@ -463,7 +462,7 @@ Dépôt et contrôle
 
 1 L’équipement est déposé dans un magasin de rétablissement déterminé par la
 
-BLA.14
+BLA.15
 2 Les effets d’équipement en dépôt sont contrôlés.
 
 Art. 28
@@ -472,8 +471,8 @@ Information
 
 1 Le commandement d’arrondissement compétent qui autorise ou annule un dépôt en
 
-informe la BLA.15
-2 La BLA signale au commandement d'arrondissement compétent:16
+informe la BLA.16
+2 La BLA signale au commandement d’arrondissement compétent:17
 
 a.
 
@@ -495,9 +494,9 @@ Arme personnelle
 Les déposants astreints au tir peuvent garder leur arme à feu personnelle portative ou
 de poing.
 
-14
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
@@ -518,7 +517,7 @@ Militaire habitant à l’étranger
 1 Les militaires habitant à l’étranger à proximité de la frontière et qui ne sont pas en
 
 congé déposent leur équipement dans un magasin de rétablissement déterminé par la
-BLA.17
+BLA.18
 2 Les militaires habitant dans une localité étrangère proche de la frontière, qui tra-
 
 vaillent dans des établissements fédéraux et restent astreints aux obligations militaires, peuvent déposer gratuitement leur armement personnel au poste de douane ou
@@ -529,9 +528,9 @@ Echange et remplacement
 
 En cas de dépôt, les effets d’équipement en mauvais état ou manquants sont échangés ou remplacés.
 
-Section 218
+Section 219
 
-Récupération de l'équipement déposé
+Récupération de l’équipement déposé
 
 Art. 33
 
@@ -557,12 +556,12 @@ Reprise préventive de l’arme personnelle
 1 Lorsqu’une arme personnelle a été reprise à titre préventif pour éviter le risque
 
 d’un usage abusif (art. 7 de l’O du 5 déc. 2003 concernant l’équipement personnel
-des militaires), la BLA relève l’identité de la personne qui remet l’arme et fait confirmer par écrit les motifs de la reprise.19
+des militaires), la BLA relève l’identité de la personne qui remet l’arme et fait confirmer par écrit les motifs de la reprise.20
 2 Le commandement d’arrondissement signale la reprise de l’arme:
 
-17
 18
 19
+20
 
 8
 
@@ -599,7 +598,7 @@ Reprise de l’équipement en cas de négligence ou d’usage abusif
 2 Tous les trois ans au moins, la BLA charge le commandement d’arrondissement
 
 compétent de vérifier si les conditions régissant la reprise de l’équipement sont
-toujours réunies.20
+toujours réunies.21
 3 Les dispositions de l’art. 28 sur l’information s’appliquent par analogie.
 
 Chapitre 6
@@ -615,8 +614,8 @@ Activité hors du service
 durée de leur affiliation active à une société ou à une association militaire reconnue.
 2 Les demandes dans ce sens sont adressées à la BLA avec une attestation de leur
 
-affiliation active.21
-3 Les dispositions de l’ordonnance du DDPS du 11 décembre 2003 sur le tir22
+affiliation active.22
+3 Les dispositions de l’ordonnance du DDPS du 11 décembre 2003 sur le tir23
 
 s’appliquent au retrait des armes en prêt.
 Art. 38
@@ -639,9 +638,9 @@ Restitution
 
 La BLA peut au besoin ordonner la restitution des effets d’équipement remis en prêt.
 
-20
 21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4795).
@@ -711,9 +710,9 @@ Art. 43
 
 Principe
 
-1 Sont tenus de restituer leur équipement les militaires qui:23
+1 Sont tenus de restituer leur équipement les militaires qui:24
 
-23
+24
 
 10
 
@@ -741,11 +740,11 @@ d.
 
 sont exclus du service militaire en vertu des art. 21 à 24 de la loi fédérale du
 3 février 1995 sur l’armée et l’administration militaire ou de l’art. 37 du
-code pénal militaire du 13 juin 192724;
+code pénal militaire du 13 juin 192725;
 
 e.
 
-sont exclus de l’armée en vertu des art. 12, 3625 ou 81, ch. 2, du code pénal
+sont exclus de l’armée en vertu des art. 12, 3626 ou 81, ch. 2, du code pénal
 militaire du 13 juin 1927;
 
 f.
@@ -762,7 +761,7 @@ propriété au moment de la libération des obligations militaires.
 
 commandement d’arrondissement compétent veille à ce que l’équipement
 personnel soit restitué de manière administrativement correcte. La reprise de
-l’équipement est assurée par la BLA.26
+l’équipement est assurée par la BLA.27
 
 Art. 44
 
@@ -784,25 +783,25 @@ les effets d’équipement achetables peuvent être acquis par l’intéressé.
 
 2 Le commandement d’arrondissement compétent se charge d’ordonner la restitution
 
-de l’équipement.27
-Art. 4528
+de l’équipement.28
+Art. 4529
 
 Empêchement
 
 Le commandement d’arrondissement compétent décide d’accorder ou non les demandes de dispense.
-Art. 4629
+Art. 4630
 Art. 47
 
 Remise en toute propriété
 
 1 Les effets suivants sont en tout cas exclus de la remise en toute propriété:
 
-24
 25
 26
 27
 28
 29
+30
 
 a.
 
@@ -812,7 +811,7 @@ b.
 
 la tenue de camouflage et la tenue de protection thermique;
 
-RS 321.0. Voir actuellement l'art. 35.
+RS 321.0. Voir actuellement l’art. 35.
 Aux art. 12 et 36 correspondent actuellement les art. 48 et 49.
 Introduit par le ch. I de l’O du DDPS du 17 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4795).
@@ -831,13 +830,13 @@ Equipement
 
 c.
 
-...30
+...31
 
 d.
 
 les munitions de poche;
 
-e.31
+e.32
 
 le fusil d’assaut et le pistolet, si les conditions des art. 11 et 12 de l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires
 ne sont pas remplies.
@@ -867,17 +866,17 @@ vent en acheter:
 a.
 
 s’ils sont exclus du service militaire en vertu des art. 21 à 24 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire, ou de l’art. 37
-du code pénal militaire du 13 juin 192732;
+du code pénal militaire du 13 juin 192733;
 
 b.
 
-s’ils sont exclus de l’armée en vertu des art. 12, 3633 ou 81, ch. 2, du code
+s’ils sont exclus de l’armée en vertu des art. 12, 3634 ou 81, ch. 2, du code
 pénal militaire du 13 juin 1927.
 
 2 Les personnes qui ont été déclarées inaptes au service, en vertu des chiffres NM
 
 IV (R), ou NM 2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902,
-2940–2970, 3060–3074, 3910, 3920 et 3930 de la Nosologia Militaris (NM)34,
+2940–2970, 3060–3074, 3910, 3920 et 3930 de la Nosologia Militaris (NM)35,
 Documentation 59.10, ne peuvent pas devenir propriétaires d’une arme à feu personnelle.
 
 Chapitre 9
@@ -890,17 +889,17 @@ Exécution
 
 La BLA est chargée de l’exécution de la présente ordonnance et d’édicter les instructions techniques.
 
-30
 31
 32
 33
 34
+35
 
 12
 
 Abrogée par le ch. I de l’O du DDPS du 18 mars 2005 (RO 2005 1479).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 18 mars 2005 (RO 2005 1479).
-RS 321.0. Voir actuellement l'art. 35.
+RS 321.0. Voir actuellement l’art. 35.
 Aux art. 12 et 36 correspondent actuellement les art. 48 et 49.
 Non publiée au RO.
 
@@ -913,14 +912,14 @@ Art. 51
 Abrogation du droit en vigueur
 
 L’ordonnance du DDPS du 31 octobre 1995 concernant l’équipement personnel
-(OEPers-DDPS)35 est abrogée.
+(OEPers-DDPS)36 est abrogée.
 Art. 52
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-35
+36
 
 [RO 1996 414, 2001 3335]
 

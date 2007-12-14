@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Verordnung des VBS vom 9. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA-VBS)"
 short: "VPAA-VBS"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20070101-de-pdf-a.pdf"
+version: "2007-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20071215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20071215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-514.101
 Verordnung des VBS
-über die persönliche Ausrüstung der Armeeangehörigen
+über die persönliche Ausrüstung
+der Armeeangehörigen
+
+514.101
+
 (VPAA-VBS)
-vom 9. Dezember 2003 (Stand am 5. Dezember 2006)
+vom 9. Dezember 2003 (Stand am 15. Dezember 2007)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 110 Absatz 2 und 114 Absatz 4 des Militärgesetzes vom
@@ -39,10 +42,7 @@ b.
 
 die Bekleidung;
 
-c.
-
-die Ordonnanzschuhe;
-
+c.3 das Schuhwerk;
 d.
 
 das Gepäck;
@@ -61,8 +61,7 @@ Herstellung
 1 Die Gruppe armasuisse veranlasst Produkteentwicklungen und bestimmt Normen
 
 für die Ausrüstungsgegenstände der Ordonnanz und erlässt im Einvernehmen mit
-der Logistikbasis der Armee (LBA) die fachtechnischen Vorschriften für die
-Beschaffung.3
+der Logistikbasis der Armee (LBA) die fachtechnischen Vorschriften für die Beschaffung.4
 
 AS 2004 69
 1
@@ -70,6 +69,8 @@ SR 510.10
 2
 SR 514.10
 3
+Fassung gemäss Art. 36 der Armeematerialverordnung vom 6. Dez. 2007 (SR 514.20).
+4
 Fassung gemäss Ziff. I der V des VBS vom 17. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4795).
 
@@ -85,13 +86,13 @@ Ausrüstungsgegenstände, die vom Eidgenössischen Departement für Verteidigung
 Bevölkerungsschutz und Sport (VBS) truppentauglich erklärt worden sind.
 3 Sie beschafft die Ausrüstungsgegenstände in der von der LBA beantragten Men-
 
-ge.4
-Art. 35
+ge.5
+Art. 36
 
 Verkauf
 
 Die LBA regelt den Verkauf von Ausrüstungsgegenständen.
-Art. 46
+Art. 47
 
 Lieferung von Abzeichen
 
@@ -117,16 +118,16 @@ Vorräte für das Einsatz- und Ausbildungsmaterial, bestehend aus Ausrüstungsge
 
 2. Kapitel: Abgabe der Ausrüstung
 1. Abschnitt: Abgabe an Angehörige der Armee
-Art. 67
+Art. 68
 
 Abgabe der ersten Ausrüstung
 
 Die erste Ausrüstung wird den Rekruten in der Rekrutenschule gemäss Ausrüstungstabellen der LBA abgegeben.
 
-4
 5
 6
 7
+8
 
 2
 
@@ -167,7 +168,7 @@ Art. 8
 Vordienstliche Abgabe von Ordonnanzschuhen
 
 Anlässlich der Rekrutierung wird jedem Rekruten ein Paar Kampfstiefel zum Antragen mit Eintrag im Dienstbüchlein abgegeben.
-Art. 98
+Art. 99
 
 Einsatztauglichkeit von Zivilschuhen
 
@@ -203,7 +204,7 @@ das Gepäck.
 
 stände.
 
-8
+9
 
 Fassung gemäss Ziff. I der V des VBS vom 17. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4795).
@@ -224,14 +225,14 @@ a.
 
 durch den Kommandanten mit truppeneigenen Mitteln;
 
-b.9 durch Spezialisten der LBA im Rahmen einer Überprüfung der Einsatzbereitschaft der Truppe bzw. der Systeme.
+b.10 durch Spezialisten der LBA im Rahmen einer Überprüfung der Einsatzbereitschaft der Truppe bzw. der Systeme.
 2 Die Überprüfung der Einsatzbereitschaft erfolgt auf Anordnung der Systemführung
 
 oder -betreuung oder auf Antrag des Kommandanten des Grossen Verbandes bzw.
 des Lehrverbandes an die LBA.
 
 2. Abschnitt: Waffeninspektion
-Art. 1310
+Art. 1311
 
 Ausbildungsdienst
 
@@ -250,7 +251,7 @@ im Fortbildungsdienst der Truppe.
 
 vom Kommandanten im Dienstbüchlein bescheinigte Dienstleistung gilt
 zugleich als Ausweis für die bestandene Waffeninspektion.
-Art. 14 und 1511
+Art. 14 und 1512
 
 Art. 16
 
@@ -260,9 +261,9 @@ Kontrollen von persönlichen Leihwaffen können nur durch von der LBA anerkannte
 Spezialisten vorgenommen werden und sind zwingend in der Leihwaffenkontrolle
 der LBA nachzuführen.
 
-9
 10
 11
+12
 
 4
 
@@ -334,12 +335,12 @@ Art. 21
 
 Kontrolle und Kompetenzen
 
-1 Die Bewilligungsinhaber nach Artikel 19 unterstehen der Kontrolle der LBA.12
+1 Die Bewilligungsinhaber nach Artikel 19 unterstehen der Kontrolle der LBA.13
 2 Sie dürfen die Ordonnanzbestandteile nur bei den durch die Systemführung aner-
 
 kannten Betrieben beziehen und müssen sich an die festgesetzten Tarifpreise halten.
 Diese Bestandteile dürfen nur für die Ausführung von Reparaturen an Ordonnanzfeuerwaffen verwendet werden. Der Weiterverkauf an Nichtberechtigte ist untersagt.
-12
+13
 
 Fassung gemäss Ziff. I der V des VBS vom 17. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4795).
@@ -354,7 +355,7 @@ Ausrüstung
 
 Kontrolle zu führen. Zur Reparatur oder Hinterlegung angenommene Waffen sind
 durch den Bewilligungsinhaber gegen Feuerschaden zu versichern.
-4 ...13
+4 ...14
 
 3. Abschnitt: Reparatur von Militärschuhen
 Art. 22
@@ -366,8 +367,7 @@ Grundsatz
 werden von zivilen Schuhmachern ausgeführt, die über eine entsprechende Bewilligung verfügen.
 2 Steht am Standort der Truppe oder in der Umgebung bis 20 km kein Bewilli-
 
-gungsinhaber zur Verfügung, so können ausnahmsweise andere Schuhmacher
-berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur bieten.
+gungsinhaber zur Verfügung, so können ausnahmsweise andere Schuhmacher berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur bieten.
 Art. 23
 
 Voraussetzungen
@@ -405,7 +405,7 @@ Kosten
 Kaderausbildung (HKA) und in den Fortbildungsdiensten der Truppe sowie für die
 Reparatur von Ausgangsschuhen.
 
-13
+14
 
 6
 
@@ -422,7 +422,7 @@ Art. 26
 
 Hinterlegungsgesuche
 
-Angehörige der Armee, die ihre Ausrüstung, oder Teile davon hinterlegen möchten,
+Angehörige der Armee, die ihre Ausrüstung oder Teile davon hinterlegen möchten,
 reichen ein begründetes, schriftliches Gesuch unter Beilage des Dienstbüchleins
 beim zuständigen Kreiskommando des Wohnortes ein.
 Art. 27
@@ -431,7 +431,7 @@ Hinterlegung und Kontrolle
 
 1 Die Ausrüstung ist in einer von der LBA bestimmten Retablierungsstelle zu hin-
 
-terlegen.14
+terlegen.15
 2 Über die hinterlegten Ausrüstungsgegenstände ist Kontrolle zu führen.
 
 Art. 28
@@ -440,8 +440,8 @@ Meldewesen
 
 1 Das zuständige Kreiskommando meldet der LBA die bewilligten sowie die auf-
 
-zuhebenden Hinterlegungen.15
-2 Die LBA meldet dem zuständigen Kreiskommando:16
+zuhebenden Hinterlegungen.16
+2 Die LBA meldet dem zuständigen Kreiskommando:17
 
 a.
 
@@ -469,12 +469,11 @@ Wohnsitz im Ausland
 
 1 Angehörige der Armee, die im grenznahen Ausland wohnen und nicht ausland-
 
-beurlaubt sind, hinterlegen ihre Ausrüstung in einer von der LBA bestimmten
-Retablierungsstelle.17
-14
+beurlaubt sind, hinterlegen ihre Ausrüstung in einer von der LBA bestimmten Retablierungsstelle.18
 15
 16
 17
+18
 
 Fassung gemäss Ziff. I der V des VBS vom 17. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4795).
@@ -503,7 +502,7 @@ Austausch und Ersatz
 Bei der Hinterlegung sind beschädigte oder fehlende Ausrüstungsgegenstände
 auszutauschen oder zu ersetzen.
 
-2. Abschnitt:18 Abholen der hinterlegten Ausrüstung
+2. Abschnitt:19 Abholen der hinterlegten Ausrüstung
 Art. 33
 
 Aufhebung der Hinterlegung
@@ -528,7 +527,7 @@ Vorsorgliche Abnahme der persönlichen Waffe
 
 5. Dez. 2003 über die persönliche Ausrüstung der Armeeangehörigen) hinterlegt, so
 hält die LBA die Personalien der überbringenden Person fest und lässt sich die
-Gründe der Abnahme der Waffe schriftlich bestätigen.19
+Gründe der Abnahme der Waffe schriftlich bestätigen.20
 2 Das Kreiskommando informiert über die Abnahme:
 
 a.
@@ -543,8 +542,8 @@ den Führungsstab der Armee.
 
 grundsätzlich durch diese vorzunehmen.
 
-18
 19
+20
 
 8
 
@@ -567,7 +566,7 @@ Abnahme der Ausrüstung bei Vernachlässigung oder Missbrauch
 1 Die Hinterlegung bei Vernachlässigung oder Missbrauch ist kostenpflichtig.
 2 Die LBA lässt durch das zuständige Kreiskommando mindestens alle drei Jahre
 
-überprüfen, ob die Voraussetzungen für die Abnahme noch gegeben sind.20
+überprüfen, ob die Voraussetzungen für die Abnahme noch gegeben sind.21
 3 Die Bestimmungen über das Meldewesen (Art. 28) gelten sinngemäss.
 
 6. Kapitel: Leihausrüstung für ausserdienstlichen Gebrauch
@@ -581,10 +580,10 @@ oder Verband können den Mitgliedern die erforderlichen Ausrüstungsgegenstände
 leihweise zur Verfügung gestellt werden.
 2 Entsprechende Gesuche sind zusammen mit der Bestätigung der Aktivmitglied-
 
-schaft an die LBA zu richten.21
+schaft an die LBA zu richten.22
 3 Für den Bezug von Leihwaffen gelten die Bestimmungen der Schiessverordnung
 
-VBS vom 11. Dezember 200322.
+VBS vom 11. Dezember 200323.
 Art. 38
 
 Ad-hoc-Militärspiel
@@ -605,9 +604,9 @@ Rücknahme
 Die LBA kann die leihweise abgegebenen Ausrüstungsgegenstände bei Bedarf
 zurückfordern.
 
-20
 21
 22
+23
 
 Fassung gemäss Ziff. I der V des VBS vom 17. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4795).
@@ -671,9 +670,9 @@ Art. 43
 
 Grundsatz
 
-1 Zur Rückgabe der Ausrüstung sind Angehörige der Armee verpflichtet, die:23
+1 Zur Rückgabe der Ausrüstung sind Angehörige der Armee verpflichtet, die:24
 
-23
+24
 
 10
 
@@ -698,12 +697,11 @@ Persönliche Ausrüstung der Armeeangehörigen - V des VBS
 
 d.
 
-nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder
-Artikel 3724 des Militärstrafgesetzes vom 13. Juni 192725 von der Militärdienstleistung ausgeschlossen werden;
+nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder Artikel 3725 des Militärstrafgesetzes vom 13. Juni 192726 von der Militärdienstleistung ausgeschlossen werden;
 
 e.
 
-nach den Artikeln 12, 3626 oder 81 Ziffer 2 des Militärstrafgesetzes vom
+nach den Artikeln 12, 3627 oder 81 Ziffer 2 des Militärstrafgesetzes vom
 13. Juni 1927 aus der Armee ausgeschlossen werden;
 
 f.
@@ -712,19 +710,16 @@ als Doppelbürger den Nichteingeteilten zugewiesen werden;
 
 g.
 
-im Zeitpunkt der Entlassung aus der Militärdienstpflicht die Voraussetzungen für den Übergang der Ausrüstung in ihr persönliches Eigentum nicht
-erfüllen.
+im Zeitpunkt der Entlassung aus der Militärdienstpflicht die Voraussetzungen für den Übergang der Ausrüstung in ihr persönliches Eigentum nicht erfüllen.
 
-2 Die
+2 Die Ausrüstung verstorbener Angehöriger der Armee muss von deren Erben zu-
 
-Ausrüstung verstorbener Angehöriger der Armee muss von deren Erben
-zurückgegeben werden.
-
+rückgegeben werden.
 3 Das
 
 zuständige Kreiskommando sorgt für die administrative Abwicklung der
 Rückgabe der persönlichen Ausrüstung. Die Rücknahme der Ausrüstung erfolgt
-durch die LBA.27
+durch die LBA.28
 
 Art. 44
 
@@ -747,13 +742,13 @@ können die käuflichen Ausrüstungsgegenstände erworben werden.
 2 Die
 
 Aufforderung zur Rückgabe der Ausrüstung erfolgt durch das zuständige
-Kreiskommando.28
-Art. 4529
+Kreiskommando.29
+Art. 4530
 
 Verhinderung
 
 Über Dispensationsgesuche entscheidet das zuständige Kreiskommando.
-Art. 4630
+Art. 4631
 Art. 47
 
 Überlassung zu Eigentum
@@ -761,13 +756,13 @@ Art. 47
 1 Folgende Gegenstände sind von der Überlassung zu Eigentum auf jeden Fall aus-
 
 genommen:
-24
 25
 26
 27
 28
 29
 30
+31
 
 Siehe heute: Art. 35.
 SR 321.0
@@ -797,13 +792,13 @@ der Tarn- und der Kälteschutzanzug;
 
 c.
 
-...31
+...32
 
 d.
 
 die Taschenmunition;
 
-e.32
+e.33
 
 das Sturmgewehr sowie die Pistole, sofern die Voraussetzungen nach den
 Artikeln 11 und 12 der Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen nicht erfüllt sind.
@@ -832,26 +827,25 @@ Ausnahmen
 können solche auch nicht käuflich erwerben, wenn sie:
 a.
 
-nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder
-Artikel 3733 des Militärstrafgesetzes vom 13. Juni 192734 von der Militärdienstleistung ausgeschlossen worden sind;
+nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder Artikel 3734 des Militärstrafgesetzes vom 13. Juni 192735 von der Militärdienstleistung ausgeschlossen worden sind;
 
 b.
 
-nach den Artikeln 12, 3635 oder 81 Ziffer 2 des Militärstrafgesetzes vom
+nach den Artikeln 12, 3636 oder 81 Ziffer 2 des Militärstrafgesetzes vom
 13. Juni 1927 aus der Armee ausgeschlossen worden sind.
 
 2 Wer nach den Ziffern NM IV (R) oder NM 2460–2550, 2580–2621, 2691, 2700–
 
 2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 und 3930 der
-Nosologia Militaris (NM)36, Dokumentation 59.10, dienstuntauglich erklärt worden
+Nosologia Militaris (NM)37, Dokumentation 59.10, dienstuntauglich erklärt worden
 ist, kann nicht Eigentümer einer persönlichen Waffe werden.
 
-31
 32
 33
 34
 35
 36
+37
 
 12
 
@@ -876,7 +870,7 @@ Art. 51
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 31. Oktober 199537 über die persönliche Ausrüstung
+Die Verordnung des VBS vom 31. Oktober 199538 über die persönliche Ausrüstung
 (VPAus-VBS) wird aufgehoben.
 Art. 52
 
@@ -884,7 +878,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-37
+38
 
 [AS 1996 414, 2001 3335]
 
