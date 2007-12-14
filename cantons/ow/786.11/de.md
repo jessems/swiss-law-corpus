@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65990/de"
+version: "2007-12-15"
+source: "https://www.lexfind.ch/tolv/65991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ der Regel als Grundnutzungszonen.
 3
 
 Als Naturschutzobjekte werden ästhetisch, historisch oder naturwissenschaftlich bedeutsame Baumgruppen, Einzelbäume, Wasserfälle, Findlinge,
-Höhlen usw. bezeichnet.
+Mineral- und Fossilienfundstellen, Dolinen, Höhlen usw. bezeichnet.7
 4
 
 Eine geografisch nicht begrenzte, allgemeine Unterschutzstellung
@@ -96,10 +96,12 @@ Einstufung
 
 1
 
-Naturschutzzonen und Naturschutzobjekte werden entsprechend der
-Seltenheit und Wichtigkeit der zu schützenden Objekte eingestuft in solche
-von lokaler, regionaler oder nationaler Bedeutung.
+Landschaftsschutzgebiete, Naturschutzzonen, Naturschutzobjekte und
+Elemente des ökologischen Ausgleichs werden entsprechend der Seltenheit
+und Wichtigkeit der zu schützenden Objekte eingestuft in solche von lokaler,
+regionaler oder nationaler Bedeutung.8
 2
+
 Ist die Einstufung streitig, so entscheidet bezüglich der Zuweisung zur
 lokalen oder regionalen Ebene der Regierungsrat.
 
@@ -114,6 +116,7 @@ Der Kanton erarbeitet in Absprache mit den Einwohnergemeinden sowie
 den betroffenen Grundeigentümern Inventare der schutzwürdigen Gebiete,
 Zonen und Objekte von regionaler Bedeutung.
 2
+
 Die Einwohnergemeinden erarbeiten in Absprache mit den betroffenen
 Grundeigentümern Inventare der schutzwürdigen Gebiete, Zonen und
 Objekte von lokaler Bedeutung.
@@ -147,14 +150,13 @@ Art. 7
 Artenbeobachtung
 
 1
-
 Der Kanton beobachtet in Zusammenarbeit mit privaten und öffentlichen
 Institutionen das Vorkommen wichtiger Zeigerarten der im Kanton
 heimischen Pflanzen- und Tierwelt.
 2
+
 Er registriert massgebliche Bestandesveränderungen und informiert die
 Öffentlichkeit darüber.
-
 Art. 8
 
 Wirkung
@@ -167,12 +169,12 @@ Naturschutzverordnung
 786.11
 
 III. Schutzmassnahmen und -wirkungen
-Art. 9
+Art. 99
 
 Nutzungsplanung
 a. Grundsatz
 
-Naturschutzzonen, einschliesslich Landschaftsschutzgebiete und -objekte,
+Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte
 werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung durch die
 zuständigen Behörden unter Schutz gestellt.
 Art. 10
@@ -217,12 +219,12 @@ d. Wirkungen der Naturschutzzonen
 1
 
 In Naturschutzzonen sind Massnahmen, welche eine nachteilige
-Veränderung des Biotops zur Folge haben können, unzulässig.
-Insbesondere sind Veränderungen des Wasserhaushaltes untersagt.
-Änderungen der Nutzungsweise sowie des Nährstoffhaushaltes,
-insbesondere durch Düngung oder Chemikalien, sind untersagt, wenn sie
-den schutzwürdigen Pflanzen- oder Tierbestand gefährden oder schädigen
-können.
+Veränderung des Biotops oder eine Gefährdung schützenswerter Arten zur
+Folge haben können, unzulässig. Insbesondere sind Veränderungen des
+Wasserhaushaltes untersagt. Änderungen der Nutzungsweise sowie des
+Nährstoffhaushaltes, insbesondere durch Düngung oder Chemikalien, sind
+untersagt, wenn sie den schutzwürdigen Pflanzen- oder Tierbestand
+gefährden oder schädigen können.10
 2
 
 Bauten und Anlagen werden nur bewilligt, wenn sie für Pflege und
@@ -263,7 +265,7 @@ Naturschutzobjekten sind so zu gestalten, dass sie das geschützte Objekt
 weder in seinem Bestand noch in seiner Erscheinung beeinträchtigen.
 Art. 14
 
-Artenschutz
+Wirkungen des Artenschutzes 11
 
 1
 
@@ -284,15 +286,14 @@ Die Artenschutzbestimmungen und die unter Schutz gestellten Tiere und
 Pflanzen sind auf geeignete Weise bekannt zu machen.
 Art. 15
 
-Ökologischer Ausgleich
+Wirkungen des ökologischen Ausgleichs 12
 
 1
 
-Standortgerechte Hecken, Feldgehölze, naturnahe stehende und
-fliessende Gewässer mit ihrer Ufervegetation, Waldsäume und artenreiche
-Magerwiesen sowie Böschungen dürfen weder zerstört noch in ihrem
-Umfang und Charakter verändert werden. Hecken sind periodisch zu
-pflegen.
+Standortgerechte Hecken, Feldgehölze, stehende und fliessende
+Gewässer mit ihrer Ufervegetation, Waldsäume, Magerwiesen, Trockenstandorte und Streueflächen sowie extensiv bewirtschaftete Böschungen
+dürfen weder zerstört noch in ihrem Umfang und Charakter verändert
+werden. Hecken sind periodisch zu pflegen.13
 2
 
 Der Bestand hochstämmiger freistehender Bäume ist im Sinne des
@@ -309,15 +310,17 @@ Funde von Naturgegenständen
 1
 
 Werden naturgeschichtliche Funde gemacht, so sind diese unverzüglich
-dem Bau- und Raumentwicklungsdepartement7 zu melden. Dieses
+dem Bau- und Raumentwicklungsdepartement14 zu melden. Dieses
 entscheidet über Bergung und Aufbewahrung der Gegenstände.
 2
 
 Naturgeschichtlich bedeutsame Fundgegenstände fallen ins Eigentum des
 Kantons.
-Art. 17
+Art. 1715
 
 Ausnahmen
+
+1
 
 Von den materiellen Vorschriften dieser Verordnung kann abgewichen
 werden, wenn:
@@ -328,74 +331,100 @@ können;
 c. ein insgesamt für die Erhaltung von Natur und Landschaft besseres
 Ergebnis erzielt werden kann.
 In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
+2
+Ausnahmebewilligungen für Bauten und Anlagen oder Tätigkeiten, die
+Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen
+Ausgleichs beeinträchtigen, sind mit der Auflage zu versehen, in der
+näheren Umgebung Ersatz im Sinne des ökologischen Ausgleichs zu
+schaffen.
+
+Naturschutzverordnung
+Art. 17a16
+
+786.11
+
+Ersatzabgabe
+
+1
+
+Ist für den Gesuchsteller ein Ersatz für das beeinträchtigte Gebiet oder
+Objekt nicht möglich, so hat er einen Betrag in den Fonds für ökologische
+Ersatzleistungen einzuzahlen.
+2
+Der Betrag wird durch die Bewilligungsbehörde festgelegt. Er ist in der
+Regel für den ökologischen Ausgleich in der Umgebung des Gebiets oder
+Objekts zu verwenden.
+3
+
+Die Höhe des Betrags richtet sich nach den üblichen Aufwendungen für
+einen Ersatz der beeinträchtigten Fläche. Er umfasst die Kosten für den
+erforderlichen Landerwerb, allfällige bauliche Massnahmen, Neupflanzungen
+sowie für sonstigen Aufwand.
 
 IV. Schutzumfang und Beiträge
 Art. 18
-1
 
 Schutzumfang im einzelnen
 
-Der Schutzumfang im einzelnen kann für Schutzzonen und für
-Naturschutzobjekte durch öffentlich-rechtliche Vereinbarungen zwischen der
-zuständigen Behörde und dem betroffenen Grundeigentümer geregelt
+1
+
+Der Schutzumfang im Einzelnen kann für Naturschutzzonen,
+Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch
+öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und
+Raumentwicklung und dem betroffenen Grundeigentümer geregelt werden.
+Bei Naturschutzzonen, Naturschutzobjekten und Elementen des
+ökologischen Ausgleichs von lokaler Bedeutung sind die Gemeinden
+vorgängig anzuhören. In dieser Vereinbarung sind die zu unterlassenden
+Tätigkeiten sowie Art und Umfang der erforderlichen Pflege festzulegen und
+die Abgeltung von Mehraufwand oder Ertragseinbussen durch Beiträge der
+öffentlichen Hand zu regeln.17
+2
+
+Vereinbarungen werden auf Anmeldung der zuständigen Behörde im
+Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung18 angemerkt.
+Art. 19
+
+Schutzreglement19 bzw. -verfügung
+
+1
+
+Kommt eine erforderliche Vereinbarung nicht zustande, so kann die
+zuständige Behörde von sich aus den Schutzumfang durch ein öffentlichrechtliches Schutzreglement20 bzw. durch eine öffentlich-rechtliche
+Schutzverfügung festlegen.
+2
+Im Schutzreglement21 bzw. in der Schutzverfügung ist der Umfang einer
+allfälligen Beitragszahlung zu regeln.
+3
+
+Schutzreglemente22 bzw. -verfügungen können auf Anmeldung der
+zuständigen Behörde auf den belasteten Parzellen im Grundbuch als
+öffentlich-rechtliche Eigentumsbeschränkung23 angemerkt werden.
+Art. 2024
+
+Schutzmassnahmen im Waldareal
+
+Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal
+gemäss Waldgesetzgebung25 werden im Rahmen der Waldentwicklungspläne geregelt und über Betriebspläne umgesetzt.
+Art. 21
+1
+
+Beiträge
+a. Grundsatz
+
+Ausgleichsbeiträge des Kantons und der Einwohnergemeinden werden
+ausgerichtet, sofern der Bund Beiträge leistet, bei Schutzmassnahmen, die
+zu Ertragseinbussen gegenüber der bisherigen Bewirtschaftungsweise oder
+zu einem vermehrten Pflegeaufwand führen.
 
 Naturschutzverordnung
 
 786.11
 
-werden. Bei Schutzzonen und Naturschutzobjekten von lokaler Bedeutung
-ist die kantonale Fachstelle vorgängig anzuhören. In dieser Vereinbarung
-sind die zu unterlassenden Tätigkeiten sowie Art und Umfang der
-erforderlichen Pflege festzulegen und die Abgeltung von Mehraufwand oder
-Ertragseinbussen durch Beiträge der öffentlichen Hand zu regeln.8
-2
-Vereinbarungen werden auf Anmeldung der zuständigen Behörde im
-Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung9 angemerkt.
-
-Art. 19
-
-Schutzreglement10 bzw. -verfügung
-
-1
-Kommt eine erforderliche Vereinbarung nicht zustande, so kann die
-zuständige Behörde von sich aus den Schutzumfang durch ein öffentlichrechtliches Schutzreglement11 bzw. durch eine öffentlich-rechtliche
-Schutzverfügung festlegen.
 2
 
-Im Schutzreglement12 bzw. in der Schutzverfügung ist der Umfang einer
-allfälligen Beitragszahlung zu regeln.
-3
-
-Schutzreglemente13 bzw. -verfügungen können auf Anmeldung der
-zuständigen Behörde auf den belasteten Parzellen im Grundbuch als
-öffentlich-rechtliche Eigentumsbeschränkung14 angemerkt werden.
-Art. 20
-
-Schutzmassnahmen im Waldareal
-
-Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal
-gemäss Forstgesetzgebung15 werden im Rahmen des Wirtschaftsplanes
-geregelt.
-Art. 21
-
-Beiträge
-a. Grundsatz
-
-1
-Ausgleichsbeiträge des Kantons und der Einwohnergemeinden werden
-ausgerichtet, sofern der Bund Beiträge leistet, bei Schutzmassnahmen, die
-zu Ertragseinbussen gegenüber der bisherigen Bewirtschaftungsweise oder
-zu einem vermehrten Pflegeaufwand führen.
-2
-
-Der Kanton und die Einwohnergemeinden unterstützen im Rahmen der
-eidgenössischen
-Verordnung
-über
-Bewirtschaftungsbeiträge16
-die
-angepasste Nutzung von Trockenstandorten und Streueflächen mit
-jährlichen Abgeltungen, sofern auch der Bund Beiträge leistet.
+Der Kanton und die Einwohnergemeinden unterstützen die angepasste
+Nutzung von Trockenstandorten und Streueflächen mit jährlichen
+Abgeltungen, sofern auch der Bund Beiträge leistet.26
 3
 
 Der nach Abzug des Bundesbeitrages auf Kanton und Einwohnergemeinde
@@ -412,7 +441,6 @@ Der
 Regierungsrat
 regelt
 Ausführungsbestimmungen.
-Art. 22
 
 Beitragshöhe
 
@@ -422,40 +450,34 @@ Einzelheiten
 
 in
 
+5
+
+Der Kanton kann an Pärke von nationaler Bedeutung Beiträge leisten,
+sofern auch die Gemeinden, deren Gebiet in den Park einbezogen ist, sich
+finanziell angemessen an der Einrichtung, dem Betrieb und der
+Qualitätssicherung des Parks beteiligen.27
+Art. 2228
+
 b. Verfahren
 
-Beitragsgesuche
-sind
-mit
-allen
-erforderlichen
-Angaben
-beim
-Einwohnergemeinderat17 einzureichen, welcher sie mit seinem Antrag an
-den Kanton weiterleitet.
-
-Naturschutzverordnung
-
+Beitragsgesuche sind mit allen erforderlichen Angaben beim Amt für Wald
+und Raumentwicklung einzureichen.
 Art. 23
-
-786.11
 
 c. Rückerstattung
 
 1
-
 Werden die durch den Grundeigentümer in einer Vereinbarung
-eingegangenen oder die ihm durch Schutzreglement18 oder Schutzverfügung
+eingegangenen oder die ihm durch Schutzreglement29 oder Schutzverfügung
 überbundenen Verpflichtungen missachtet, so kann die für den Schutz
 zuständige Behörde die Rückerstattung der Beiträge innert Jahresfrist,
 nachdem sie vom Anspruch Kenntnis erhalten hat, verfügen.
 2
-
 Der Anspruch auf Rückerstattung erlischt spätestens zehn Jahre nach der
 Handlung , welche die Rückerstattungspflicht begründet.
 3
+Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung30 auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
 
-Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung19 auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
 Art. 24
 
 Beiträge an Obstbäume
@@ -465,7 +487,6 @@ Beiträge an Obstbäume
 Der Kanton sowie die Einwohnergemeinden richten Pflegebeiträge aus für
 neugepflanzte hochstämmige Obstbäume.
 2
-
 Der Regierungsrat regelt Beitragshöhe und Einzelheiten in Ausführungsbestimmungen.
 
 V. Zuständigkeit und Verfahren
@@ -477,18 +498,22 @@ Landschaftsschutzgebiete werden in kantonalen Schutzplänen nach
 Baugesetz bezeichnet. Das Verfahren richtet sich nach kantonalem
 Baugesetz.
 Art. 26
+1
 
 Naturschutzzonen und Naturschutzobjekte
-
-1
 
 Naturschutzzonen und Naturschutzobjekte von regionaler und nationaler
 Bedeutung werden in kantonalen Schutzplänen nach Baugesetz bezeichnet.
 Das Verfahren richtet sich nach kantonalem Baugesetz.
+
+Naturschutzverordnung
+
+786.11
+
 2
 
 Naturschutzzonen und Naturschutzobjekte von lokaler Bedeutung werden
-von den Einwohnergemeinden im Rahmen ihrer Zonenpläne bezeichnet.
+von den Einwohnergemeinden im Rahmen ihrer Zonenpläne bezeichnet.31
 Art. 27
 
 Artenschutz
@@ -508,22 +533,17 @@ die den Schutz verfügt hat.
 Baugesuche, die unter Schutz gestellte Objekte oder solche in
 Schutzgebieten nach dieser Verordnung betreffen, sind von der
 Baubewilligungsbehörde an das Bau- und Raumentwicklungsdepartement
-zur Beurteilung weiterzuleiten. Baubewilligungen und Vereinbarungen nach
-Art. 18 dieser Verordnung sind dem Bau- und Raumentwicklungsdepartement zuzustellen.
+zur Beurteilung weiterzuleiten. Baubewilligungen sind dem Bau- und
+Raumentwicklungsdepartement zuzustellen.32
 3
-
-Der Vollzug der Schutzbestimmungen über den ökologischen Ausgleich
-obliegt den Einwohnergemeinden.
+Der Vollzug der Schutzbestimmungen über Naturschutzzonen und
+Naturschutzobjekte von lokaler Bedeutung obliegt den Einwohnergemeinden.33
 4
-Der Vollzug der Schutzbestimmungen im Waldareal gemäss
-Forstgesetzgebung und in bezug auf Hecken und Feldgehölze obliegt dem
-Amt für Wald und Raumentwicklung.
 
-Naturschutzverordnung
-
+Der Vollzug der Schutzbestimmungen über Naturschutzzonen und
+Naturschutzobjekte von regionaler Bedeutung und der Vollzug des
+ökologischen Ausgleichs obliegt dem Kanton.34
 Art. 29
-
-786.11
 
 Aufsicht und kantonale Vollzugsbehörden
 
@@ -535,9 +555,9 @@ Landschaftsschutz.
 
 Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde
 bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen
-Erlassen ergibt, vollzieht das Bau- und Raumentwicklungsdepartement die
+Erlassen ergibt, vollzieht das Amt für Wald und Raumentwicklung die
 Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die
-Information der Öffentlichkeit.
+Information der Öffentlichkeit.35
 3
 
 Für den Erlass der kantonalen Schutzpläne ist der Regierungsrat
@@ -545,7 +565,7 @@ zuständig.
 4
 
 Kantonale Schutzpläne
-Kantonsrat.20
+Kantonsrat.36
 Art. 30
 
 bedürfen
@@ -575,25 +595,33 @@ Kommissionen der Einwohnergemeinden
 Die Einwohnergemeinden sind befugt, zu ihrer Beratung eigene
 Kommissionen auf dem Gebiet des Natur- und Landschaftsschutzes
 vorzusehen.
-Art. 32
 
-Fachstelle für Natur- und Landschaftsschutz
+Naturschutzverordnung
+Art. 3237
+
+786.11
+
+Amt für Wald und Raumentwicklung
 
 1
 
-Die Fachstelle für Natur- und Landschaftsschutz ist für alle diesbezüglichen
-Belange zuständig, soweit diese Verordnung nicht eine besondere
-Vollzugsinstanz bestimmt. Sie ist dem Amt für Wald und Raumentwicklung21
-unterstellt.
+Das Amt für Wald und Raumentwicklung ist die Fachstelle im Sinne von
+Art. 25 des Gesetzes über den Natur- und Heimatschutz38.
 2
 
-Sie beurteilt alle Gesuche sowie Vereinbarungs-, Verfügungs- und
-Reglementsentwürfe22 im Anwendungsbereich dieser Verordnung zuhanden
-der zuständigen Behörde.
+Es behandelt die laufenden Geschäfte des Natur- und Landschaftsschutzes,
+erarbeitet
+Schutzund
+Nutzungsplanungen,
+schliesst
+Bewirtschaftungsverträge ab und berät die Gemeinden bei ihren Aufgaben in
+diesem Bereich.
 3
-Sie besorgt die Sekretariatsarbeiten der kantonalen Natur- und
-Landschaftsschutzkommission und kann die Kommission zur Beratung
-beiziehen.
+
+Bei wichtigen Fragen des Natur- und Landschaftsschutzes holt das Amt für
+Wald und Raumentwicklung die Stellungnahme der kantonalen Natur- und
+Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen
+werden.
 
 VI. Strafbestimmungen und Ersatzvornahme
 Art. 33
@@ -602,27 +630,42 @@ Anzeigepflicht
 
 Die Polizei, das Forstpersonal und die Wildhüter sind verpflichtet, über die
 Einhaltung der Schutzbestimmungen zu wachen und Fehlbare zu verzeigen.
-Art. 34
+Art. 3439
 
 Strafen
 
-Wer gegen Schutzbestimmungen des Natur- und Landschaftsschutzes
-verstösst, wird nach den Bestimmungen des kantonalen Strafrechtes
-bestraft.
-
-Naturschutzverordnung
-
-Art. 35
-
-786.11
+Vorsätzliche oder fahrlässige Widerhandlungen gegen Vorschriften dieser
+Verordnung sowie darauf gestützter Erlasse und Verfügungen werden mit
+Busse bestraft. Strafbar sind insbesondere:
+a. das Roden und Abbrennen von Hecken, Feld- und Ufergehölzen sowie
+weitere Massnahmen, welche zu einer vollständigen oder teilweisen
+Zerstörung führen;
+b. das Neuerstellen von Entwässerungsgräben in Feuchtgebieten;
+c. das Zerstören von Magerwiesen und -weiden, Trockenstandorten und
+Streuflächen durch Materialauftrag bzw. -abtrag;
+d. das Beeinträchtigen der Lebensräume von geschützten Tier- und
+Pflanzenarten durch Tätigkeiten und Massnahmen, welche zum
+Verschwinden von geschützten Arten führen können;
+e. das Zerstören von Naturschutzobjekten.
+Art. 3540
 
 Wiederherstellung
 
-Wer ein aufgrund des kantonalen Rechts geschütztes Naturschutzgebiet
-oder -objekt beschädigt, kann unabhängig von einem Strafverfahren
-verpflichtet werden, die widerrechtlich getroffenen Massnahmen rückgängig
-zu machen oder die Kosten zu übernehmen, die aus der Beseitigung des
-Schadens entstehen.
+1
+
+Wer ein aufgrund des kantonalen Rechts geschütztes Naturschutzgebiet,
+Naturschutzobjekt oder Element des ökologischen Ausgleichs beschädigt,
+kann unabhängig von einem Strafverfahren verpflichtet werden:
+a. die widerrechtlich getroffenen Massnahmen rückgängig zu machen;
+b. die Kosten zu übernehmen, die aus der Beseitigung des Schadens
+entstehen;
+c. angemessenen Realersatz zu leisten, wenn die Wiederherstellung nicht
+möglich ist.
+2
+Ist die Wiederherstellung bzw. ein angemessener Realersatz nicht möglich,
+so ist durch den Verursacher eine entsprechende Ersatzabgabe zuhanden
+des Fonds für ökologische Ersatzleistungen zu leisten.
+
 Art. 36
 
 Ersatzvornahme
@@ -632,17 +675,20 @@ lässt die zuständige Behörde die erforderlichen Massnahmen auf dessen
 Kosten durchführen. Die Ersatzvornahme ist vorgängig ihrer Durchführung
 rechtzeitig anzudrohen.
 
+Naturschutzverordnung
+
+786.11
+
 VII. Rechtsschutz
 Art. 37
+1
 
 Rechtsschutz
 
-1
+...41
 
-Gegen Verfügungen und Entscheide des Bau- und Raumentwicklungsdepartementes und des Amtes für Wald und Raumentwicklung23 sowie der
-Einwohnergemeinden kann innert 20 Tagen schriftlich und begründet beim
-Regierungsrat Beschwerde erhoben werden.
 2
+
 Den kantonalen Vereinigungen und den kantonalen Sektionen
 schweizerischer Vereinigungen, die sich statuarisch dem Natur- und
 Landschaftsschutz widmen, steht, sofern sie mindestens zehn Jahre vor der
@@ -651,14 +697,13 @@ Bereich des Natur- und Landschaftsschutzes die Einsprache- und
 Beschwerdebefugnis zu.
 
 VIII. Übergangs- und Schlussbestimmungen
-Art. 3824
+Art. 3842
 
 Art. 39
 
 Weitergeltung bisherigen Rechts
 
 1
-
 Schutzmassnahmen nach altem Recht sind durch die zuständigen
 Behörden mit dieser Verordnung in Übereinstimmung zu bringen.
 2
@@ -675,16 +720,12 @@ Art. 41
 Änderung bisherigen Rechts
 
 1
-Die Vollziehungsverordnung zum Baugesetz vom 18. April 197225 wird wie
+
+Die Vollziehungsverordnung zum Baugesetz vom 18. April 197243 wird wie
 folgt geändert:
 a. Art. 7 Abs. 2
 Der Gemeinderat kann vor seinem Entscheid die Stellungnahme der
 zuständigen kantonalen Fachstelle einholen.
-
-Naturschutzverordnung
-
-786.11
-
 b. Art. 8 Abs. 1
 Der Gemeinderat behandelt das Baugesuch innert drei Wochen nach
 dem Abschluss der öffentlichen Auflage, wobei aber die nötigen
@@ -698,12 +739,17 @@ betreffenden kantonalen Fachstelle herausgegeben werden.
 2
 
 Art. 23 Abs. 4 der Ausführungsbestimmungen zum Bundesgesetz über die
-Raumplanung (übergangsrechtliche Schutzmassnahmen) vom 22. Dezember 198726 wird wie folgt geändert:
+Raumplanung (übergangsrechtliche Schutzmassnahmen) vom 22. Dezember 198744 wird wie folgt geändert:
 "Zur Wahrung öffentlicher Interessen sind im Bewilligungsverfahren nach
 Art. 24 RPG beziehungsweise Art. 13 dieser Ausführungsbestimmungen
 auch die Baubewilligungsbehörden sowie die Vereinigungen des Natur- und
 Landschaftsschutzes nach Art. 37 Abs. 2 der kantonalen Naturschutzverordnung beschwerdeberechtigt."
+
+Naturschutzverordnung
+
 Art. 42
+
+786.11
 
 Aufhebung bisherigen Rechts
 
@@ -711,20 +757,20 @@ Die dieser Verordnung widersprechenden Bestimmungen werden
 aufgehoben , namentlich:
 a. Art. 1 bis 8 der Verordnung über Natur- und Heimatschutz und die
 Erhaltung von Altertümern und Kunstdenkmälern vom 8. November
-193227,
-b. die Pflanzenschutzverordnung vom 12. Juli 197328,
+193245,
+b. die Pflanzenschutzverordnung vom 12. Juli 197346,
 c. die Verordnung zum Schutz des Sarnersees und seiner Umgebung vom
-9. Juli 196429,
+9. Juli 196447,
 d. die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung,
-Gemeinde Sachseln und Kerns, vom 3. September 196630,
+Gemeinde Sachseln und Kerns, vom 3. September 196648,
 e. der Regierungsratsbeschluss über den Natur- und Heimatschutz an den
-Obwaldner Seen vom 6. November 196131.
+Obwaldner Seen vom 6. November 196149.
 Art. 43
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.32
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.50
 
 2
 
@@ -733,7 +779,7 @@ bekanntzugeben.
 3
 
 Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung
-bedürfen der Genehmigung des Bundesrates.33
+bedürfen der Genehmigung des Bundesrates.51
 
 1
 
@@ -747,27 +793,6 @@ bedürfen der Genehmigung des Bundesrates.33
 9
 10
 11
-
-LB XXI, 13; geändert durch die Verordnung zum Baugesetz (BauV) vom 7. Juli 1994,
-in Kraft seit 1. September 1994 (LB XXIII, 88), Nachtrag vom 6. Juni 1997, in Kraft seit
-1. August 1997 (LB XXIV, 313), und das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-SR 451
-GDB 101
-GDB 210.1
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
-Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
-Geändert durch Nachtrag vom 6. Juni 1997
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
-Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.)
-Art. 702 ZGB, SR 210
-Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
-Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
-
-Naturschutzverordnung
-
 12
 13
 14
@@ -790,24 +815,77 @@ Naturschutzverordnung
 31
 32
 33
+34
+35
+36
 
-786.11
-
-Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
-Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
-Art. 702 ZGB, SR 210
-SR 921.0
-AS 1990, 24
+LB XXI, 13; geändert durch die Verordnung zum Baugesetz (BauV) vom 7. Juli 1994,
+in Kraft seit 1. September 1994 (LB XXIII, 88), Nachtrag vom 6. Juni 1997, in Kraft seit
+1. August 1997 (LB XXIV, 313), das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420), und Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember
+2007 (ABl 2007, 1809)
+SR 451
+GDB 101
+GDB 210.1
 Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
 Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
+Geändert durch Nachtrag vom 6. Juni 1997
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
+Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Eingefügt durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Art. 702 ZGB, SR 210
+Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
+Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
+Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
 Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
 Art. 702 ZGB, SR 210
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+SR 921.0
+Geändert durch Nachtrag vom 25. Oktober 2007
+Eingefügt durch Nachtrag vom 25. Oktober 2007
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Geändert durch Art. 39 Bst. a BauV vom 7. Juli 1994
+Art. 702 ZGB, SR 210
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
+Geändert durch Nachtrag vom 25. Oktober 2007
 Eingefügt durch Art. 39 Bst. b BauV vom 7. Juli 1994
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
-Abs. 3)
-Geändert durch Art. 39 Bst. c BauV vom 7. Juli 1994
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 36.,
-Abs. 4); diese Änderung ist im ganzen Erlass berücksichtigt
+
+Naturschutzverordnung
+
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+SR 451
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Fassung gemäss Nachtrag vom 25. Oktober 2007
+Aufgehoben durch Nachtrag vom 25. Oktober 2007
 Aufgehoben durch Art. 40 Bst. e BauV vom 7. Juli 1994
 LB XIII, 364
 LB XX, 125
@@ -818,3 +896,5 @@ LB XI, 422
 LB X, 384
 Vom Regierungsrat auf 1. Januar 1991 in Kraft gesetzt
 Art. 962 Abs. 2 ZGB, SR 211; vom Bundesrat am 12. Juni 1990 genehmigt
+
+786.11
