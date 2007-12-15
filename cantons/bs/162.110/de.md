@@ -1,55 +1,53 @@
 ---
 jurisdiction: "BS"
 number: "162.110"
-title: "Übergangsverordnung zum Personalgesetz"
+title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/14325/de"
+version: "2007-12-16"
+source: "https://www.lexfind.ch/tolv/14326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "pdf"
 ---
 
-Übergangsverordnung zum PG
+Verordnung zum PG
 
 162.110
 
-Übergangsverordnung zum Personalgesetz
+Verordnung zum Personalgesetz1)
 Vom 27. Juni 2000
-Der Regierungsrat des Kantons Basel Stadt, gestützt auf § 3 des Personalgesetzes vom 17. November 19991), erlässt folgende Verordnung:
+Der Regierungsrat des Kantons Basel Stadt, gestützt auf § 3 des Personalgesetzes vom 17. November 19992), erlässt folgende Verordnung:
 
 A. Allgemeine Bestimmungen
 Gegenstand und Geltungsbereich
-§ 1. In dieser Übergangsverordnung werden in Ausführung des Personalgesetzes folgende Bereiche geregelt:
+§ 1.3) In dieser Verordnung werden in Ausführung des Personalgesetzes folgende Bereiche geregelt:
 a) Anstellung
 b) Nebenämter
 c) Massnahmen
-d) Vorsorgliche Massnahmen
-e) Bewährungsfrist
-f) Abfindung
-g) Personalrekurskommission
-h) Übergangs- und Schlussbestimmungen
+d) Bewährungsfrist
+e) Abfindung
+f) Personalrekurskommission
 § 2. Abweichende Bestimmungen für besondere Personalkategorien
 oder bezüglich spezieller Anstellungsvoraussetzungen sowie für Nebenämter bleiben vorbehalten.
 
 B. Die Anstellung
 Anstellungsbehörden
-§ 3. Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin bzw. einem Departementsvorsteher direkt unterstellten Funktionen sowie für nachfolgende, spezielle Funktionen:
-a) Museumsdirektorinnen / Museumsdirektoren
-b) Polizeikommandantin / Polizeikommandant Stellvertretung
-c) Stabschefin / Stabschef des Kantonalen Führungsstabes
-d) Kantonsapothekerin / Kantonsapotheker
-e) Ordinarien und Extraordinarien
-f) Vizestaatsschreiberin / Vizestaatsschreiber
-g) Leiterin / Leiter der Grossratskanzlei
-h) Leiterin / Leiter der Geschäftsstelle für Datenschutz
-i) Leiterin / Leiter Information und Öffentlichkeit
+§ 3.4) Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin bzw. einem Departementsvorsteher direkt unterstellten Funktionen sowie für nachfolgende, spezielle Funktionen:
+a) Vizestaatsschreiberin oder Vizestaatsschreiber
+b) Die in § 13 Abs. 1 der Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen vom 27. Juni 2006 genannten Funktionen.
 
 1)
 
+Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
 SG 162.100.
+§§ 1, 3, 9 und 16 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12.
+2007).
+4)
+§ 3: Siehe Fussnote 3.
+2)
+3)
 
 1
-1. 9. 2000 56
+1. 1. 2008 78
 
 162.110
 
@@ -61,8 +59,7 @@ a) Sachbearbeiterinnen / Sachbearbeiter des Bürgerrechtsdienstes
 b) Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen der Armee auszuüben haben
 c) Funktionen des Bevölkerungsschutzes Basel-Stadt, welche Verzeigungsverfahren durchführen und/oder im Instruktionsbereich
 tätig sind
-d) Kantonsärztin / Kantonsarzt
-
+d) 5)
 C. Nebenämter
 Ausschreibung und Wahl
 § 5. Die Inhaberinnen und Inhaber von Nebenämtern werden durch
@@ -86,18 +83,23 @@ Ansprüche bei Ausscheiden aus dem Nebenamt
 auf Leistungen des Kantons. Insbesondere besteht kein Anspruch auf
 eine Abfindung.
 
+5)
+
 2
 
-Übergangsverordnung zum PG
+§ 4 lit. d aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+
+Verordnung zum PG
 
 162.110
 
 D. Massnahmen
 i. allgemeine vorschriften
 Geltungsbereich
-§ 9. Diese Bestimmungen regeln die Anordnung von Massnahmen
-gemäss § 24 Abs. 2 des Personalgesetzes und vorsorgliche Massnahmen
-gemäss § 25 Abs. 1 des Personalgesetzes, welche besonderen qualifizierten Formvorschriften unterliegen.
+§ 9.6) Diese Bestimmungen regeln die Anordnung von Massnahmen
+gemäss § 24 Abs. 2 Personalgesetz, vorsorgliche Massnahmen nach § 25
+Abs. 1 Personalgesetz sowie Kündigungen und fristlose Auflösungen
+von Arbeitsverhältnissen, welche besonderen qualifizierten Formvorschriften unterliegen.
 Rechtliches Gehör
 § 10. Bevor Massnahmen angeordnet werden, ist der betroffenen
 Mitarbeiterin bzw. dem betroffenen Mitarbeiter Gelegenheit zur Stellungnahme zu geben.
@@ -117,17 +119,19 @@ mit einer Rechtsmittelbelehrung zu versehen.
 
 ii. massnahmen gemäss § 24 des personalgesetzes
 Frist bei Kürzung des Lohnanspruches
-§ 12.2) Führt eine Änderung des Aufgabengebietes zu einer Kürzung
+§ 12.7) Führt eine Änderung des Aufgabengebietes zu einer Kürzung
 des Lohnanspruches, ist für die Wirksamkeit der Lohnkürzung die
 Kündigungsfrist einzuhalten. Bei befristeten Arbeitsverhältnissen ist
 eine dreimonatige Frist einzuhalten.
 
-2)
+6)
+7)
 
+§ 9: Siehe Fussnote 3.
 § 12 redaktionell berichtigt.
 
 3
-1. 9. 2000 56
+1. 1. 2008 78
 
 162.110
 
@@ -152,6 +156,8 @@ Abs. 2 des Personalgesetzes, wenn unmittelbar Gefahr für Leib, Leben
 oder für Sachgüter besteht.
 4
 Bei unaufschiebbaren vorsorglichen Massnahmen ist nicht die vorsorgliche Massnahme der vorgesetzten Person, sondern erst der Genehmigungsbeschluss der Anstellungsbehörde anfechtbar.
+5
+Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung.8)
 
 E. Bewährungsfrist
 Zuständigkeit und Formvorschrift
@@ -164,15 +170,18 @@ Anfechtbarkeit der Bewährungsfrist
 mittels Rekurs angefochten werden. Allfällige Einwendungen gegen
 die Auferlegung einer Bewährungsfrist können im Rahmen eines nachfolgenden Rekursverfahrens gegen eine Kündigung oder eine rekursfähige Massnahme im Sinne von § 24 Abs. 2 oder § 25 des Personalgesetzes geltend gemacht werden.
 
-F. Abfindung
-§ 16. Die Abfindung wird von der Anstellungsbehörde nach den Umständen des Einzelfalles festgelegt. Dabei ist dem Alter, der Dienstzeit
-und den persönlichen Verhältnissen angemessen Rechnung zu tragen.
+8)
 
 4
 
-Übergangsverordnung zum PG
+§ 13 Abs. 5 beigefügt durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+
+Verordnung zum PG
 
 162.110
+
+F. Abfindung
+§ 16.9) Die Abfindung wird von der Anstellungsbehörde nach Massgabe der vom Regierungsrat mit Beschluss vom 13. Januar 2004 festgelegten Richttabelle und nach den Umständen des Einzelfalles festgelegt. Bei den Umständen ist dem Alter, der Dienstzeit und den persönlichen Verhältnissen angemessen Rechnung zu tragen.
 
 G. Personalrekurskommission
 Zusammensetzung
@@ -186,29 +195,34 @@ zwei Vertretern des Arbeitgebers zusammen.
 Einleitung des Verfahrens
 § 18. Rekurse sind bei der Personalrekurskommission einzureichen.
 Verhandlung
-§ 19. Die Personalrekurskommission tagt jeweils in einem Dreiergremium, bestehend aus der Präsidentin bzw. dem Präsidenten sowie je
+§ 19.10) Die Personalrekurskommission tagt jeweils in einem Dreiergremium, bestehend aus der Präsidentin bzw. dem Präsidenten sowie je
 einer Vertretung der Arbeitgeber- und der Arbeitnehmerschaft. Es
 müssen jeweils beide Geschlechter vertreten sein.
 2
-Die Verhandlung ist spätestens innert vierzehn Tagen nach Abschluss des Schriftenwechsels anzusetzen.
-3
 Die Personalrekurskommission hört die Parteien an. Über jede Verhandlung wird ein Protokoll geführt.
 Zirkulationsverfahren
 § 20. Wenn die Parteien auf die Durchführung einer mündlichen Verhandlung und auf eine mündliche Eröffnung des Entscheides verzichten, kann die Personalrekurskommission im Zirkularverfahren entscheiden.
 Entzug oder Wiederherstellung der aufschiebenden Wirkung
 § 21. Die Präsidentin bzw. der Präsident der Personalrekurskommission kann auf Antrag einer Partei die aufschiebende Wirkung des Rekurses entziehen oder die von der Anstellungsbehörde entzogene aufschiebende Wirkung wieder herstellen.
-Prozessvertretung bei Streitigkeiten über Diskriminierungen
-im Erwerbsleben
-§ 22. Wird eine Verletzung des eidgenössischen Gleichstellungsgesetzes geltend gemacht, namentlich bei Beschwerden wegen sexueller
-Belästigung am Arbeitsplatz, ist die Prozessvertretung voraussetzungslos zulässig.
+
+9)
+10)
+
+§ 16: Siehe Fussnote 3.
+§ 19: Abs. 2 aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12.
+2007); dadurch wurde der bisherige Abs. 3 zu Abs. 2.
 
 5
-1. 9. 2000 56
+1. 1. 2008 78
 
 162.110
 
 Staatspersonal: Arbeitsverhältnis
 
+Prozessvertretung bei Streitigkeiten über Diskriminierungen
+im Erwerbsleben
+§ 22. Wird eine Verletzung des eidgenössischen Gleichstellungsgesetzes geltend gemacht, namentlich bei Beschwerden wegen sexueller
+Belästigung am Arbeitsplatz, ist die Prozessvertretung voraussetzungslos zulässig.
 Beschwerdeverfahren wegen sexueller Belästigung
 § 23. Die besonderen Vorschriften zum Beschwerdeverfahren in der
 Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz bleiben vorbehalten.
@@ -234,7 +248,7 @@ aushilfsweise Anstellungen gelten als befristete Arbeitsverhältnisse.
 
 6
 
-Übergangsverordnung zum PG
+Verordnung zum PG
 
 162.110
 
@@ -248,11 +262,11 @@ sich das Arbeitsverhältnis in einem wesentlichen Punkt ändert.
 3
 Die als privatrechtlich bezeichneten Arbeitsverträge sind bis spätestens 30. Juni 2001 durch öffentlich-rechtliche Arbeitsverträge zu ersetzen. Sofern von zuständiger Behörde schriftlich eine günstigere Regelung gewährleistet worden ist und diese günstigere Regelung nicht in
 Widerspruch zu den gesetzlichen Bestimmungen steht, ist sie in den öffentlich-rechtlichen Arbeitsvertrag zu übernehmen.
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam.3)
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam.11)
 
-3)
+11)
 
 Publiziert am 8. 7. 2000.
 
 7
-1. 9. 2000 56
+1. 1. 2008 78
