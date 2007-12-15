@@ -4,15 +4,15 @@ sr: "916.443.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/492"
 title: "Ordonnance de l'OVF (1/07) du 7 août 2007 relative à des mesures de lutte contre la fièvre aphteuse"
 lang: "fr"
-version: "2007-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20071123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20071123-fr-pdf-a.pdf"
+version: "2007-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/492/20071216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-492-20071216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.443.105.1
 Ordonnance de l’OVF (1/07)
 relative à des mesures de lutte contre la fièvre aphteuse
-du 7 août 2007 (Etat le 23 novembre 2007)
+du 7 août 2007 (Etat le 16 décembre 2007)
 
 L’Office vétérinaire fédéral (OVF),
 vu l’art. 24, al. 2, de la loi du 1er juillet 1966 sur les épizooties1
@@ -26,15 +26,9 @@ Mesures de protection contre la fièvre aphteuse
 Afin d’éviter une propagation de la fièvre aphteuse apparue au Royaume-Uni, les
 mesures adoptées par la Commission européenne dans sa décision 2007/554/CE du
 9 août 20074 concernant certaines mesures de protection contre la fièvre aphteuse au
-Royaume-Uni, modifiée par la décision 2007/746/CE du 19 novembre 20075, sont
+Royaume-Uni, modifiée par la décision 2007/796/CE du 5 décembre 20075, sont
 applicables en Suisse.
 Art. 26
-
-Trafic voyageurs
-
-L’importation de produits animaux issus de bovins, d’ovins, de caprins et de porcins
-ainsi que d’autres biongulés en provenance de la Grande-Bretagne est interdite dans
-le trafic voyageurs.
 Art. 3
 
 Entrée en vigueur
@@ -47,16 +41,15 @@ RS 916.40
 2
 RS 916.443.10
 3
-Nouvelle teneur selon le ch. I de l’OVF du 22 nov. 2007 (RO 2007 6077).
+Nouvelle teneur selon le ch. I de de l'O de l’OVF du 12 déc. 2007 (RO 2007 6875).
 4
 JO L 210 du 10.08.2007, p. 36:
 http://eur-lex.europa.eu/LexUriServ/site/fr/oj/2007/l_210/l_21020070810fr00360047.pdf
 5
-JO L 303 du 21.11.2007, p. 24:
-http://eur-lex.europa.eu/LexUriServ/site/fr/oj/2007/l_303/l_30320071121fr00240036.pdf
+JO L 322 du 7.12.2007, p. 37:
+http://eur-lex.europa.eu/LexUriServ/site/fr/oj/2007/l_322/l_32220071207fr00370040.pdf
 6
-Abrogé par le ch. I de l’OVF du 27 août 2007 (RO 2007 4137). Nouvelle teneur selon le
-ch. I de l’OVF du 14 sept. 2007 (RO 2007 4451).
+Abrogé par le ch. I de l’OVF du 12 déc. 2007 (RO 2007 6875).
 
 1
 
