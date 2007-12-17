@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2007-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070904-fr-pdf-a.pdf"
+version: "2007-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20071218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20071218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 4 septembre 2007)
+du 29 novembre 2002 (Etat le 18 décembre 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -311,7 +311,8 @@ jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 20
 du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
 (RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du
 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
-(RO 2007 2423) et du 28 août 2007 (RO 2007 4155).
+(RO 2007 2423) et du 28 août 2007 (RO 2007 4155) et de l'O du 11 déc. 2007
+(RO 2007 6877).
 
 5
 
