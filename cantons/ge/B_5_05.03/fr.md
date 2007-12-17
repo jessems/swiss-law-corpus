@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 5 05.03"
 title: "Règlement sur les cadres supérieurs de l'administration cantonale"
 lang: "fr"
-version: "2001-11-22"
-source: "https://www.lexfind.ch/tolv/173678/fr"
+version: "2007-12-18"
+source: "https://www.lexfind.ch/tolv/173680/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31265"
 format: "pdf"
 ---
 
 Règlement sur les cadres supérieurs de
 l'administration cantonale
+(RCSAC)
 
 B 5 05.03
 
@@ -43,7 +44,8 @@ d'Etat peut, dans les mêmes conditions, leur confier un autre poste ou les char
 Art. 6 (1) Vacances
 Les cadres supérieurs ont droit à 6 semaines de vacances par an.
 Art. 7 (6) Heures supplémentaires
-1 Dans la mesure où elles n'excèdent pas 100 heures par année, les heures supplémentaires effectuées par les cadres supérieurs ne donnent pas lieu à une rémunération.
+1 Dans la mesure où elles n'excèdent pas 100 heures par année, les heures supplémentaires effectuées par les cadres supérieurs ne donnent pas lieu à une rémunération, sauf
+circonstances exceptionnelles.(7)
 2 Les cadres supérieurs qui, pour s'acquitter de leur mission, doivent effectuer plus de 100 heures supplémentaires par année sont mis au bénéfice d'une indemnité forfaitaire
 correspondant à 2% de leur traitement annuel de base, à l'exclusion de toute majoration. L'indemnité correspond à 3% du traitement annuel de base lorsque le nombre d'heures
 supplémentaires effectuées dépasse 200 heures par année.
@@ -53,6 +55,7 @@ dudépartement ou du directeur général de l'établissement.
 5 La liste des bénéficiaires d'une indemnité au sens de l'alinéa 2 est arrêtée chaque année par le chef du département ou le directeur général de l'établissement.
 6 Les dispositions du règlement d'application concernant l'horaire variable avec enregistrement mécanique des temps de travail, du 25 mai 1988, ne sont pas applicables aux cadres
 supérieurs.
+7 Les taux de l'alinéa 2 peuvent être majorés pour tenir compte de circonstances exceptionnelles. (7)
 Art. 8 (6) Cessation anticipée des rapports de service
 Dans toute la mesure possible, les cadres supérieurs qui viennent à prendre une retraite anticipée en informent leur supérieur hiérarchique 6 mois avant la date de leur départ.
 
@@ -62,7 +65,7 @@ Intitulé
 
 B 5 05.03
 
-R sur les cadres supérieurs de l'administration cantonale
+R sur les cadres supérieurs de l’administration cantonale
 
 Date d'adoption
 
@@ -86,6 +89,10 @@ Entrée en vigueur
 01.01.2000
 22.11.2001
 
+05.12.2007
+
+18.12.2007
+
 Modifications :
 1. n. : 6; n.t. : 2/2
 2. n. : 3/2-3; n.t. : 2/2
@@ -93,7 +100,6 @@ Modifications :
 4. n.t. : 1
 5. a. : 6/2-3
 6. n. : (d. : 7
+7. n. : 7/7; n.t. : 7/1
 
 8) 7
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
