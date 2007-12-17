@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2007-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20070605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20070605-de-pdf-a.pdf"
+version: "2007-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20071218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20071218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 5. Juni 2007)
+vom 19. Januar 2005 (Stand am 18. Dezember 2007)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -263,7 +263,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Fassung gemäss Ziff. I der V des EVD vom 11. April 2006 (AS 2006 1331).
+Fassung gemäss Ziff. I der V des EVD vom 11. Dezember 2007 (AS 2007 6879).
 
 Cyril
 
@@ -278,7 +278,8 @@ LAST NAME
 SSN: 405 41 5342 or
 467 79 1065
 Address:
-225 Syracuse Place, Richardson, Texas 75081, USA
+225 Syracuse Place, Richardson,
+Texas 75081, USA
 811 South Central Expressway
 Suite 210 Richardson, Texas
 75080, USA
@@ -319,10 +320,6 @@ Anhang 113
 
 946.231.16
 
-6
-
-FIRST NAME
-
 M. Moussa
 
 Randolph
@@ -330,13 +327,17 @@ Randolph
 
 Jenkins
 
-LAST NAME
-
 CISSE
 
 COOPER
 
 DUNBAR
+
+6
+
+FIRST NAME
+
+LAST NAME
 
 Aussenhandel
 
@@ -382,8 +383,8 @@ D001548-99
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Former Managing Director
-of Robertsfield International
+Former Managing Director of
+Robertsfield International
 Airport.
 Former Minister of Lands,
 Mines, and Energy.
@@ -400,15 +401,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-7
-
-14 DEC 1947 in
-Odessa, USSR
-
-Reginald B.
-(Senior)
-Baba
-
 Joseph Wong
 
 Ali
@@ -417,10 +409,6 @@ Gus
 
 Leonid
 Yukhimovich
-
-GOODRIDGE
-(GOODRICH)
-JOBE
 
 KIIA TAI
 
@@ -431,14 +419,28 @@ KOUWENHOVEN
 (KOUENHOVEN)
 (KOUENHAVEN)
 MININ
+
+7
+
+14 DEC 1947 in
+Odessa, USSR
+
+Reginald B.
+(Senior)
+Baba
+
+GOODRIDGE
+(GOODRICH)
+JOBE
+
 BLAVSTEIN,
 BLYUVSHTEIN,
 BLYAFSHTEIN,
 BLUVSHTEIN,
 BLYUFSHTEIN
 
-10 JULY 1970
-in Beirut
+10 JULY 1970 in
+Beirut
 15 SEPT 1942
 
 Myrtle
@@ -470,6 +472,7 @@ LAST NAME
 Massnahmen gegenüber Liberia
 
 Forged German Passports:
+5280007248D
 
 Bolivian Passport: 65118
 
@@ -491,9 +494,9 @@ Timber Company.
 
 Former Director of the
 Gambia New Millenium Air
-Company. Former member
-of Parliament of the Gambia.
-In prison in the Gambia.
+Company. Former member of
+Parliament of the Gambia. In
+prison in the Gambia.
 Executive of the Oriental
 Timber Company.
 Businessman.
@@ -501,9 +504,8 @@ Businessman.
 Ambassador of Liberia to the
 Federal Republic of Nigeria.
 Ex-Senator. Advisor to
-former Liberian
-President Charles
-Taylor.
+former Liberian President
+Charles Taylor.
 Former Minister for Culture,
 Information and Tourism.
 
@@ -547,7 +549,6 @@ Russian Passport: KI0861177
 
 Greek Passport: no details
 
-5280007248D
 18106739D
 (MININ)
 
@@ -565,12 +566,6 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-9
-
-FIRST NAME
-
-Grace Beatrice
-
 Valeriy
 
 Sanjivan
@@ -578,16 +573,18 @@ Sanjivan
 Mohamed
 Ahmad
 
-LAST NAME
-
-MINOR
-
 NAYDO
 
 RUPRAH
 
 SALAME
 (SALAMI)
+
+9
+
+FIRST NAME
+
+LAST NAME
 
 Massnahmen gegenüber Liberia
 
@@ -605,13 +602,9 @@ NAIDO, Valerii
 
 ALIAS
 
-Nationality: Lebanon
-
-22 SEP 1961
-{POB: Abengourou, Côte
-d’Ivoire}
-{(18 OCT
-1963)}
+Liberian Diplomatic Passport:
+000275
+valid 11/01/98-10/01/00
 
 Togolese Diplomatic Passport:
 004296/00409/00 valid
@@ -621,11 +614,46 @@ Ordinary Lebanese Passport:
 1622263
 valid 24/04/01-23/04/06
 
-D-001829-00
-D-002081-00
+Nationality: Lebanon
+
+22 SEP 1961
+{POB: Abengourou, Côte
+d’Ivoire}
+{(18 OCT
+1963)}
+
+A former pilot for Viktor
+Bout and one of the directors
+of Air Pass (Pietersburg
+Aviation Services and Systems). Also listed in a commercial database of UAE
+firms as CET Aviation’s
+Chief Executive Officer. CET
+is a holding company Viktor
+Bout organized to incorporate
+two of his firms: Centrafrican
+Airlines and San Air General
+Trading.
+Businessman. Former Deputy
+Commissioner of the Bureau
+of Maritime Affairs.
+Owner, Mohamed and Company Logging
+Company.
+Informal diplomatic representative of former Liberian
+President Charles Taylor.
+Ambassador Plenipotentiary
+to Chairman G. Bryant of
+Liberia since 2003, having
+previously held the same post
+under former President
+Taylor.
 
 AC251295, KC024178
 (Ukrainian)
+
+D-001829-00
+D-002081-00
+
+DESIGNATION/JUSTIFICATION
 
 PASSPORT/IDENTIFYING
 INFORMATION
@@ -636,46 +664,12 @@ INFORMATION
 Citizenship:
 Ukrainian
 c/o CET Aviation, P.O. Box
-932-20C,
-Ajman, UAE
-
-31 MAY 1942
+932-20C, Ajman,
+UAE
 
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-Advisor to former
-President Charles Taylor.
-A former pilot for Viktor
-Bout and one of the directors
-of Air Pass (Pietersburg
-Aviation Services and
-Systems). Also listed in a
-commercial database of UAE
-firms as CET Aviation’s
-Chief Executive Officer.
-CET is a holding company
-Viktor Bout organized to
-incorporate two of his firms:
-Centrafrican Airlines and
-San Air General Trading.
-Businessman. Former
-Deputy Commissioner of the
-Bureau of Maritime Affairs.
-Owner, Mohamed and
-Company Logging
-Company.
-Informal diplomatic representative of former Liberian
-President Charles Taylor.
-Ambassador Plenipotentiary
-to Chairman G. Bryant of
-Liberia since 2003, having
-previously held the same
-post under former President
-Taylor.
-
-DESIGNATION/JUSTIFICATION
 
 946.231.16
 
@@ -719,15 +713,12 @@ Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
 
-Liberian Diplomatic Passport:
-000275
-valid 11/01/98-10/01/00
-
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Director of Lonestar Airways. Associated with Lone
-Star Communications
+Director of Lonestar Airways.
+Associated with Lone Star
+Communications
 Cooperation. Former economic adviser to ex-President
 Taylor.
 Representative, Liberian
@@ -741,10 +732,11 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-11
+Agnes Reeves
 
-Benoni
-
+Charles
+«Chuckie»
+(Junior)
 Charles
 Ghankay
 (Charles
@@ -753,21 +745,21 @@ Jewel Howard
 
 TAYLOR
 
+TAYLOR
+
+Benoni
+
 UREY
 
-Charles «Chuckie» (Junior)
-
-TAYLOR
+11
 
 Tupee Enid
-
-Agnes Reeves
-
-TAYLOR
 
 TAYLOR
 (HOWARD
 TAYLOR)
+TAYLOR
+
 TAYLOR
 
 FIRST NAME
@@ -826,9 +818,9 @@ Spouse of former Liberian
 President Charles Taylor.
 
 Former Liberian Permanent
-Representative to the International Maritime Organization. Former Senior Member
-of the Liberian Government.
-Ex-wife of former Liberian
+Representative to the International Maritime Organization.
+Former Senior Member of the
+Liberian Government. Exwife of former Liberian
 President Charles Taylor.
 Adviser and son of former
 Liberian President Charles
@@ -862,21 +854,21 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Liberian Diplomatic Passport:
-D00123299
-valid 10/02/99-09/02/01
-DOB: 29 FEB 1969
-POB: Tiaplay, Nimba County
-
-PASSPORT/IDENTIFYING
-INFORMATION
+DESIGNATION/JUSTIFICATION
 
 Former head of the Special
 Security Unit in Liberia.
 Ex-Director, Special Security
 Services.
 
-DESIGNATION/JUSTIFICATION
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Liberian Diplomatic Passport:
+D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba County
 
 946.231.16
 
@@ -933,12 +925,12 @@ ADDRESS
 
 946.231.16
 
-Airbas is a commercial charter company which is run by Viktor and Sergei
-Bout. Sergei Bout has power of
+Airbas is a commercial charter company which is run by Viktor and
+Sergei Bout. Sergei Bout has power of
 attorney for all transactions. According
 to a UN report, payments for Airbas
-are made to the accounts of Irbis,
-a Viktor Bout company.
+are made to the accounts of Irbis, a
+Viktor Bout company.
 
 Company set up by Sanjivan Ruprah
 Air Cess is the only firm in Viktor
@@ -950,10 +942,12 @@ to form Air Pass. Air Cess had 90
 percent ownership of this joint venture. Records show that Viktor Bout
 owned 90 percent of the shares of Air
 Pass. According to NGO reporting,
-Viktor Bout transferred daily operational control of Air Cess to his brother,
-Sergei Bout, some time during the
-1990s. This entity can thus be considered to be owned or controlled by either
-Viktor Bout and/or Sergei Bout.
+Viktor Bout transferred daily operational control of Air Cess to his
+brother, Sergei Bout, some time during
+the 1990s. This entity can thus be
+considered to be owned or controlled
+by either Viktor Bout and/or Sergei
+Bout.
 Sergei Bout controls Air Zory as the
 majority shareholder.
 
@@ -1097,7 +1091,8 @@ The president of this company is
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer. The company
 is located at the same address in
-Richardson, Texas as Richard Chichakli’s accounting firm.
+Richardson, Texas as Richard
+Chichakli’s accounting firm.
 Daytona Pools was incorporated by
 Gloria Chichakli, wife of Richard
 Chichakli. However, a few years later,
@@ -1147,7 +1142,9 @@ COMPANY NAME
 Aussenhandel
 
 Vice-President. The company is
-located at the same address in Richardson, Texas as Richard Chichakli’s accounting firm.
+located at the same address in
+Richardson, Texas as Richard
+Chichakli’s accounting firm.
 Corporate registration documents list
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, as CEO,
@@ -1181,11 +1178,18 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Orient Star Aviation
+
+ORIENT STAR COOPERATION
+
 17
 
 Okapi Air
 
 ODESSA AIR
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
 
 Entebbe, Uganda
 
@@ -1218,9 +1222,10 @@ insured by a Viktor Bout company,
 San Air General Trading. As such,
 Moldstransavia is indirectly controlled
 by Viktor Bout.
-According to a local cooperate registry, Sergei Bout is the sole owner
-and CEO of Nordic, Ltd., incorporated
-in Bulgaria. According to a commercial database report, Sergei Bout holds
+According to a local cooperate registry, Sergei Bout is the sole owner and
+CEO of Nordic, Ltd., incorporated in
+Bulgaria. According to a commercial
+database report, Sergei Bout holds
 100 % of the voting capital of the
 company.
 According to UN reporting, Odessa
@@ -1233,6 +1238,13 @@ that Odessa Air is one of several
 aviation firms that Viktor Bout
 registered in Uganda and the Civil
 Aviation Authority.
+Texas State corporate records show
+Richard Chichakli, Viktor Bout’s
+Chief Financial Officer, as the sole
+director of this firm. Richard Chichakli
+identified himself in a 2004 filling as
+the firm’s president. The company is
+located at the same address in
 
 DESIGNATION/JUSTIFICATION
 
@@ -1254,9 +1266,6 @@ Rokman EOOD
 
 ROCKMAN, LTD.
 
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
-
 ADDRESS
 
 811 S. Central Expressway, Suite 210,
@@ -1264,25 +1273,14 @@ Richardson, Texas 75080, USA
 P.O. Box 850432, Richardson, Texas
 75085, USA
 
-Orient Star Aviation
-
-ORIENT STAR COOPERATION
+ALIAS
 
 RICHARD A. CHICHAKLI, P.C.
-
-ALIAS
 
 COMPANY NAME
 
 Aussenhandel
 
-Texas State corporate records show
-Richard Chichakli, Viktor Bout’s
-Chief Financial Officer, as the sole
-director of this firm. Richard Chichakli
-identified himself in a 2004 filling as
-the firm’s president. The company is
-located at the same address in Richardson, Texas as Richard Chichakli’s accounting firm.
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, is listed on
 corporate documents as the sole
@@ -1307,10 +1305,30 @@ The General Manager of San Air is
 Serguei Denissenko. In addition, the
 UN has identified Richard Chichakli
 as the Chief Financial Officer for San
+Air General Trading in the UAE, and
+Richard Chichakli has admitted in
+media interviews that he «set (San Air)
+up for Viktor (Bout).» As such, San
+Air is owned by Viktor Bout and
+controlled by Viktor Bout, Serguei
+Denissenko and Richard Chichakli.
+
+Richardson, Texas as Richard
+Chichakli’s accounting firm.
 
 DESIGNATION/JUSTIFICATION
 
 946.231.16
+
+1304 Boorj Building, Bank Street,
+Sharjah, UAE
+P.O. Box 3962, Sharjah, UAE
+P.O. Box 2190, Ajman, UAE
+Ostende Airport, Belgium
+
+TRANSAVIA NETWORK
+
+19
 
 811 S. Central Expressway, Suite 210,
 Richardson, Texas 75080, USA
@@ -1318,7 +1336,11 @@ Richardson, Texas 75080, USA
 TRANS AVIATION GLOBAL
 GROUP, INC.
 
-19
+NV Trans Aviation Network Group
+TAN Group
+Trans Aviation
+Transavia Travel Agency
+Transavia Travel Cargo
 
 P.O. Box 398, Suite 52 and 553
 Monrovia House, 26 Main Street,
@@ -1340,13 +1362,6 @@ COMPANY NAME
 
 Massnahmen gegenüber Liberia
 
-Air General Trading in the UAE, and
-Richard Chichakli has admitted in
-media interviews that he «set (San Air)
-up for Viktor (Bout).» As such, San
-Air is owned by Viktor Bout and
-controlled by Viktor Bout, Serguei
-Denissenko and Richard Chichakli.
 Santa Cruz Imperial has been identified by various sources as being
 owned or controlled by Viktor Bout
 and/or Sanjivan Ruprah. However,
@@ -1360,13 +1375,15 @@ Southbound, Ltd. is a major shareholder in one of Viktor Bout’s
 companies, Centrafrican Airlines.
 Documents filed when Viktor Bout
 registered Centrafrican Airlines
-indicated that Viktor Bout also
-controlled Southbound.
+indicated that Viktor Bout also controlled Southbound.
 Richard Chichakli is listed as the
 president and director of this company.
 The company is located at the same
 address in Richardson, Texas as
 Richard Chichakli’s accounting firm.
+Transavia Network is one of Viktor
+Bout’s oldest companies (it first
+appeared in Belgium in 1995).
 
 DESIGNATION/JUSTIFICATION
 
@@ -1378,27 +1395,13 @@ P.O. Box 399, 26 Main Street, Gibraltar, UK
 
 WESTBOUND, LTD.
 
-1304 Boorj Building, Bank Street,
-Sharjah, UAE
-P.O. Box 3962, Sharjah, UAE
-P.O. Box 2190, Ajman, UAE
-Ostende Airport, Belgium
-
 ADDRESS
 
 Delaware, USA
 
-NV Trans Aviation Network Group
-TAN Group
-Trans Aviation
-Transavia Travel Agency
-Transavia Travel Cargo
-
-TRANSAVIA NETWORK
+ALIAS
 
 VIAL COMPANY
-
-ALIAS
 
 COMPANY NAME
 
@@ -1421,10 +1424,6 @@ Westbound, Southbound, and ATC
 Ltd., all of Gibraltar. Accordingly,
 Westbound is indirectly controlled by
 Viktor Bout.
-
-Transavia Network is one of Viktor
-Bout’s oldest companies (it first
-appeared in Belgium in 1995).
 
 DESIGNATION/JUSTIFICATION
 
@@ -1450,7 +1449,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Fassung gemäss Ziff. I der V des EVD vom 22. Jan. 2007 (AS 2007 237).
+Fassung gemäss Ziff. I der V des EVD vom 11. Dezember 2007 (AS 2007 6879).
 
 Ammar M.
 Chichakli
@@ -1562,6 +1561,7 @@ Passport: 001546
 valid 01/08/99-30/08/01
 DOB: 24 DEC 1944
 POB: Ganta, Nimba
+County
 
 Liberian Ordinary Passport:
 0058070
@@ -1624,6 +1624,7 @@ Wesseh
 
 Gabriel
 Adolphus Saye
+(General)
 
 DENNIS
 
@@ -1645,6 +1646,7 @@ LAST NAME
 Massnahmen gegenüber Liberia
 
 General Peanut
+Butter
 
 General Mark-1
 
@@ -1652,7 +1654,7 @@ Dennis COUCOO
 
 Alexander
 GALLEY
-’Coco’ DENNIS
+«Coco» DENNIS
 
 ALIAS
 
@@ -1684,8 +1686,6 @@ DOB: 15 MAR 1941
 Liberian Diplomatic
 Passport: D/000953-98
 
-County
-
 PASSPORT/
 IDENTIFYING INFORMATION
 
@@ -1709,6 +1709,9 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Montgomery
+Orhan
+
 Belle
 Jenkins
 
@@ -1724,6 +1727,8 @@ Kai
 Martin
 
 Myrtle
+
+Reginald B.
 
 DOLO
 DRAGAS
@@ -1744,24 +1749,22 @@ GEORGE
 
 GIBSON
 
+GOODRIDGE
+
 24
-
-Butter
-
-(General)
-Montgomery
-Orhan
-
-White Flower
-B-50
-
-ALIAS
 
 FIRST NAME
 
 LAST NAME
 
 Aussenhandel
+
+White Flower
+B-50
+
+ALIAS
+
+11 NOV 1952
 
 03 NOV 1952
 
@@ -1808,6 +1811,7 @@ Federal Republic of Nigeria.
 Ex-Senator. Advisor to former
 Liberian President Charles
 Taylor.
+Former Minister for Culture,
 
 Former Minister of Lands,
 Mines, and Energy.
@@ -1819,28 +1823,14 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Reginald B.
-(Senior)
-
-GOODRIDGE
-(GOODRICH)
-GWEN
-
-Aleksic
-
-Pasti
-Joseph Wong
-
 Ali
 
 Zarr (Zack)
 (General)
 Gus
 
-JOVAN
-
-KADIMA
-KIIA TAI
+Leonid
+Yukhimovich
 
 KLEILAT
 
@@ -1850,31 +1840,25 @@ KOUWENHOVEN
 (KOUVENHOVEN)
 (KOUENHOVEN)
 (KOUENHAVEN)
+MININ
 
 25
 
-Baba
+14 DEC 1947 in
+Odessa, USSR
 
-Macifierran
-Momo
+Pasti
+Joseph Wong
 
-JIBBA
-(JEBBA)
-JOBE
+KADIMA
+KIIA TAI
 
-Sampson
-
-FIRST NAME
-
-LAST NAME
-
-Massnahmen gegenüber Liberia
-
-Momoh GIBBA
-
-ALIAS
+BLAVSTEIN,
+BLYUVSHTEIN,
 
 15 SEPT 1942
+
+Aleksic
 
 10 JULY 1970
 in Beirut
@@ -1883,13 +1867,22 @@ in Beirut
 
 1959
 
+JOVAN
+
 4 MAY 1972
 
-11 NOV 1952
+Baba
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+Momoh GIBBA
+
+JIBBA
+(JEBBA)
+JOBE
+
+Macifierran
+Momo
+
+Nationality: Israel
 
 Nationality: Lebanon
 
@@ -1897,11 +1890,8 @@ D001993-00
 
 Nationality: The Gambia
 
-Nationality:
-Liberia
-
-PASSPORT/
-IDENTIFYING INFORMATION
+Owner of Exotic Tropical
+Timber Enterprises.
 
 Owner of Hotel Africa and
 President of the Oriental Timber
@@ -1924,25 +1914,50 @@ ex-President Taylor.
 
 Former LURD «General».
 
-Former Minister for Culture,
-Information and Tourism.
+Nationality:
+Liberia
+
+Sampson
 
 DESIGNATION/JUSTIFICATION
 
-946.231.16
+Information and Tourism.
 
-Leonid
-Yukhimovich
+PASSPORT/
+IDENTIFYING INFORMATION
 
-MININ
+(Senior)
 
-26
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+(GOODRICH)
+GWEN
+
+ALIAS
 
 FIRST NAME
+
+946.231.16
+
+LAST NAME
+
+Massnahmen gegenüber Liberia
+
+26
 
 LAST NAME
 
 Aussenhandel
+
+FIRST NAME
+
+BRESLAN, Wulf
+(DOB:10 JUL NK)
+OSOLS, Igor
+(DOB: 14 DEC
+1947)
 
 KERLER, Vladamir (Vladimir)
 Abramovich
@@ -1957,20 +1972,21 @@ Abramovich
 (DOB:18 OCT
 1946)
 
-BLAVSTEIN,
-BLYUVSHTEIN,
 BLYAFSHTEIN,
 BLUVSHTEIN,
 BLYUFSHTEIN
 
 ALIAS
 
-Bolivian Passport:
-65118
+(14 DEC 1947)
+
+(10 JUL NK)
 
 (18 OCT 1946)
 
-(14 DEC 1947)
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 Russian Passport:
 KI0861177
@@ -1988,26 +2004,23 @@ Forged German Passports:
 18106739D (MININ)
 Greek Passport: no details
 
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Nationality: Israel
-
-14 DEC 1947 in
-Odessa, USSR
-
-(10 JUL NK)
-
-DESIGNATION/JUSTIFICATION
+Bolivian Passport:
+65118
 
 PASSPORT/
 IDENTIFYING INFORMATION
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+DESIGNATION/JUSTIFICATION
 
 946.231.16
+
+Simon
+
+Sanjivan
+
+ROSENBLUM
+
+RUPRAH
 
 27
 
@@ -2016,50 +2029,45 @@ John T.
 Samih
 Victoria
 
+OSSAILY
+REFELL
+(REFFEL)
+RICHARDSON
+
+Samir NASR
+
+Simão
+
+Samir HUSSEINI
+
+09 AUG 1966
+
+10 DEC 1949
+(01 DEC 1949)
+21 SEP 1943
+
 10 August 1957
-Citizenship: Ukrainian
+Citizenship:
+Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
 
 Valeriy
 
-OSSAILY
-REFELL
-(REFFEL)
-RICHARDSON
+NAIDO, Valerii
 
 1961
 
 Aziz
 
-Samir HUSSEINI
-
-NAIDO, Valerii
-
-10 DEC 1949
-(01 DEC 1949)
-
-31 MAY 1942
-
-NASSOUR
-(NASR)
-NAYDO
-
-OSOLS, Igor
-(DOB: 14 DEC
-1947)
-
-BRESLAN, Wulf
-(DOB:10 JUL NK)
-
-Grace Beatrice
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-MINOR
+NASSOUR
+(NASR)
+NAYDO
 
 ALIAS
 
@@ -2069,11 +2077,23 @@ LAST NAME
 
 Massnahmen gegenüber Liberia
 
+Brazilian Passport:
+CL 937 936
+issued on 16/01/04
+valid for 5 years
+reported lost
+D-001829-00
+D-002081-00
+
 AC251295, KC024178
 (Ukrainian)
 
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Businessman.
+Former Deputy Commissioner of
+the Bureau of Maritime Affairs.
 
 Former National Security
 Advisor.
@@ -2090,23 +2110,12 @@ organized to incorporate two of
 his firms: Centrafrican Airlines
 and San Air General Trading.
 
-Advisor to former President
-Charles Taylor.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Simon
-
-Sanjivan
-
 Mohamed
 Ahmad
-
-ROSENBLUM
-
-RUPRAH
 
 SALAME
 (SALAMI)
@@ -2129,24 +2138,26 @@ Jawad AL AMERI
 
 Ameri AL JAWAD
 
-Samir NASR
-
-Simão
-
 ALIAS
+
+Nationality: Lebanon
 
 22 SEP 1961
 POB: Abengourou,
 Côte d’Ivoire
 (18 OCT 1963)
 
-09 AUG 1966
+Ivorian Passport: no details
+available
+Liberian Diplomatic
+Passport: D/001217
 
-21 SEP 1943
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
+DOB: 18 OCT 1963
+POB: Ganta, Nimba County
 
 Liberian Diplomatic
 Passport: 000275
@@ -2159,22 +2170,13 @@ valid 21/08/02-23/08/07
 Ordinary Lebanese Passport: 1622263
 valid 24/04/01-23/04/06
 
-Nationality: Lebanon
-
-Brazilian Passport:
-CL 937 936
-issued on 16/01/04
-valid for 5 years
-reported lost
-D-001829-00
-D-002081-00
-
 PASSPORT/
 IDENTIFYING INFORMATION
 
-Businessman.
-Former Deputy Commissioner of
-the Bureau of Maritime Affairs.
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
 Owner, Mohamed and Company
 Logging company. Informal
 diplomatic representative of
@@ -2194,11 +2196,29 @@ Emmanuel (II)
 
 Edwin M., Jr.
 
+Agnes Reeves
+
+Charles
+«Chuckie»
+(Junior)
+Charles Ghankay
+(Charles
+MacArthur)
+D. Benjamin (Jr.)
+
 SHAW
 
 SNOWE
 
+TAYLOR
+
+TAYLOR
+
 29
+
+TAYLOR
+
+TAYLOR
 
 FIRST NAME
 
@@ -2206,7 +2226,16 @@ LAST NAME
 
 Massnahmen gegenüber Liberia
 
+Chuckie
+
+REEVESTAYLOR
+
 ALIAS
+
+01 SEP 1947
+(28 JAN 1948)
+
+27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -2215,24 +2244,23 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
+Nationality:
+Liberia
+
+Nationality: Liberia
+
 Nationality: Liberia
 OR/0056672-01
 
-Liberian Diplomatic
-Passport: D/001217
-
-Ivorian Passport: no details
-available
-
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01-19/06/03
-Name: Ameri AL JAWAD
-DOB: 18 OCT 1963
-POB: Ganta, Nimba County
-
 PASSPORT/
 IDENTIFYING INFORMATION
+
+Director of Passports and Visas
+at the Ministry of Foreign
+Affairs in Liberia. MODEL’s
+former Chief of Staff.
+
+Former President of Liberia.
 
 Director of Lonestar airways.
 Associated with Lone Star
@@ -2243,101 +2271,6 @@ Representative, Liberian House
 of Representatives. Managing
 Director of the Liberian Petroleum and Refining Corporation
 (LPRC).
-
-DESIGNATION/JUSTIFICATION
-
-946.231.16
-
-Charles
-«Chuckie»
-(Junior)
-Charles Ghankay
-(Charles
-MacArthur)
-D. Benjamin (Jr.)
-
-Jewel Howard
-
-Tupee Enid
-
-TAYLOR
-
-TAYLOR
-
-(HOWARD TAYLOR)
-TAYLOR
-
-30
-
-TESIC
-(TEZIC)
-
-TAYLOR
-
-Slobodan
-
-Agnes Reeves
-
-TAYLOR
-
-TAYLOR
-
-FIRST NAME
-
-LAST NAME
-
-Aussenhandel
-
-Chuckie
-
-REEVESTAYLOR
-
-ALIAS
-
-17 DEC 1960
-(17 DEC 1962)
-
-17 JAN 1963
-
-01 SEP 1947
-(28 JAN 1948)
-
-27 SEP 1965
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
-Liberian Diplomatic
-Passport: D/002216
-
-D/003835-04
-valid 04/6/04-03/6/06
-
-Nationality:
-Liberia
-
-Nationality: Liberia
-
-PASSPORT/
-IDENTIFYING INFORMATION
-
-Serbian national, director of the
-society «TEMEX», Belgrade.
-
-Ex-wife of former Liberian
-President Charles Taylor.
-
-Director of Passports and Visas
-at the Ministry of Foreign
-Affairs in Liberia. MODEL’s
-former Chief of Staff.
-Senator, Liberian Senate. Spouse
-of former Liberian President
-Charles Taylor.
-
-Former President of Liberia.
-
 Former Liberian Permanent
 Representative to the International Maritime Organization.
 Former Senior Member of the
@@ -2352,40 +2285,21 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Joseph
-
-(Joachim)
-Benoni
-
-Benjamin D.
-
-TUAH
-
-(TOUAH)
-UREY
-
-YEATEN
-(YEATON)
-
-31
-
-FIRST NAME
-
-LAST NAME
-
-Massnahmen gegenüber Liberia
-
-ALIAS
+30
 
 (29 FEB 1969)
 
 28 FEB 1969
 
-22 JUN 1957
+Former head of the Special
+Security Unit in Liberia. ExDirector, Special Security
+Services.
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
+
+Benjamin D.
 
 Liberian Diplomatic
 Passport:
@@ -2401,31 +2315,90 @@ DOB: 29 FEB 1969
 POB: Tiaplay, Nimba
 County
 
+YEATEN
+(YEATON)
+
+22 JUN 1957
+
 Liberian Diplomatic
 Passport: #D00353
 
-PASSPORT/
-IDENTIFYING INFORMATION
+(Joachim)
+Benoni
 
-Former head of the Special
-Security Unit in Liberia. ExDirector, Special Security
-Services.
+(TOUAH)
+UREY
 
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
+Ex-wife of former Liberian
+President Charles Taylor.
 
 Former deputy of Benjamin
 Yeaten.
 Former Assistent Director of
 Special Security Service.
 
+Liberian Diplomatic
+Passport: D/002216
+
+Senator, Liberian Senate. Spouse
+of former Liberian President
+Charles Taylor.
+
 DESIGNATION/JUSTIFICATION
 
+Joseph
+
+17 DEC 1960
+(17 DEC 1962)
+
+D/003835-04
+valid 04/6/04-03/6/06
+
+PASSPORT/
+IDENTIFYING INFORMATION
+
+Serbian national, director of the
+society «TEMEX», Belgrade.
+
+Tupee Enid
+
+(HOWARD TAYLOR)
+TAYLOR
+
+17 JAN 1963
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Slobodan
+
+Jewel Howard
+
+TAYLOR
+
+ALIAS
+
 946.231.16
+
+TESIC
+(TEZIC)
+TUAH
+
+FIRST NAME
+
+LAST NAME
+
+Aussenhandel
+
+31
+
+Massnahmen gegenüber Liberia
 
 946.231.16
 
 32
 
 Aussenhandel
+
+946.231.16
