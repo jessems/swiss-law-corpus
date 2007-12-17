@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070601-de-pdf-a.pdf"
+version: "2007-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20071218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20071218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 1. Juni 2007)
+(Stand am 28. Mai 2008)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -336,7 +336,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 1. Juni 20079
+Geltungsbereich am 28. Mai 20089
 Vertragsstaaten
 
 Ratifikation
@@ -346,37 +346,50 @@ Inkrafttreten
 Belize
 Bulgarien
 Dänemark
+El Salvador
 Georgien
 Honduras
 Island
+Israel*
+Kanada*
+Kroatien
 Lettland
 Liechtenstein
+Litauen
 Monaco
 Niederlandea
 Niederländische Antillen
 Arubab
 Norwegen
 Philippinen
+San Marino
 Schweiz
 Slowakei
 Tschechische Republik
 Ungarn
 Vereinigte Staaten
+Zypern
 
 3. April
 2007 B
 13. September 2006
 25. Mai
 2007
+12. September 2007
 19. März
 2007
 8. Dezember 2006
 4. August
 2006
+22. November 2007
+26. November 2007
+13. Juni
+2007
 2. April
 2007
 24. August
 2006
+28. November 2007
 12. März
 2007
 13. Dezember 2006
@@ -386,6 +399,8 @@ Vereinigte Staaten
 2006
 22. August
 2006
+22. Juni
+2007
 14. Juli
 2006
 30. Mai
@@ -395,21 +410,31 @@ Vereinigte Staaten
 15. November 2006
 8. März
 2007
+27. November 2007
 
 3. Oktober
 2007
 13. März
 2007
 25. November 2007
+12. März
+2008
 19. September 2007
 8. Juni
 2007
 4. Februar
 2007
+22. Mai
+2008
+26. Mai
+2008
+13. Dezember 2007
 2. Oktober
 2007
 24. Februar
 2007
+28. Mai
+2008
 12. September 2007
 13. Juni
 2007
@@ -421,6 +446,7 @@ Vereinigte Staaten
 2007
 22. Februar
 2007
+22. Dezember 2007
 14. Januar
 2007
 30. November 2007
@@ -428,18 +454,26 @@ Vereinigte Staaten
 15. Mai
 2007
 8. September 2007
+27. Mai
+2008
+
+*
 
 a
 b
 
+9
+
+8
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
+auf der Internet-Seite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
 innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
-9
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-8
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internet-Seite des
+EDA (www.eda.admin.ch/depositar).

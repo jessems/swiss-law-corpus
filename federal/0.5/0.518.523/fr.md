@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20070601-fr-pdf-a.pdf"
+version: "2007-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20071218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20071218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 1er juin 2007)
+(Etat le 28 mai 2008)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -337,21 +337,27 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 1er juin 20078
+Champ d’application le 28 mai 20088
 Etats parties
 
 Ratification
 
 Belize
 Bulgarie
+Canada*
+Chypre
+Croatie
 Danemark
+El Salvador
 Etats-Unis
 Géorgie
 Honduras
 Hongrie
 Islande
+Israël*
 Lettonie
 Liechtenstein
+Lituanie
 Monaco
 Norvège
 Pays-Basa
@@ -359,19 +365,26 @@ Antilles-néerlandaises
 Arubab
 Philippines
 République tchèque
+Saint-Marin
 Slovaquie
 Suisse
 
 3 avril
 13 septembre
+26 novembre
+27 novembre
+13 juin
 25 mai
+12 septembre
 8 mars
 19 mars
 8 décembre
 15 novembre
 4 août
+22 novembre
 2 avril
 24 août
+28 novembre
 12 mars
 13 juin
 13 décembre
@@ -379,8 +392,11 @@ Suisse
 13 décembre
 22 août
 23 mai
+22 juin
 30 mai
 14 juillet
+
+*
 
 a
 b
@@ -396,31 +412,44 @@ Entrée en vigueur
 2007
 2007
 2007
+2007
+2007
+2007
+2007
 2006
 2006
 2006
 2007
+2007
 2006
+2007
 2007
 2006
 2006
 2006
 2006
 2006
+2007
 2007
 2007
 2006
 
 3 octobre
 13 mars
+26 mai
+27 mai
+13 décembre
 25 novembre
+12 mars
 8 septembre
 19 septembre
 8 juin
 15 mai
 4 février
+22 mai
 2 octobre
 24 février
+28 mai
 12 septembre
 14 janvier
 13 juin
@@ -428,18 +457,26 @@ Entrée en vigueur
 13 juin
 22 février
 23 novembre
+22 décembre
 30 novembre
 14 janvier
 
 2007
 2007
+2008
+2008
+2007
+2007
+2008
 2007
 2007
 2007
 2007
 2007
+2008
 2007
 2007
+2008
 2007
 2007
 2007
@@ -451,10 +488,15 @@ Entrée en vigueur
 2007
 2007
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes pourront être consultés
+à l’adresse du site web du dépositaire www.dfae.admin.ch/depositaire ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 Pour le Royaume en Europe.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis
-son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que
-le fonctionnement des relations constitutionnelles internes au sein du Royaume.
+Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/depositaire).
