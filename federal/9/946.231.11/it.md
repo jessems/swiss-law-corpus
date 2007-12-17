@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2007-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20070904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20070904-it-pdf-a.pdf"
+version: "2007-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20071218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20071218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 4 settembre 2007)
+del 29 novembre 2002 (Stato 18 dicembre 2007)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -285,6 +285,7 @@ Namibia
 Norvegia
 Nuova Zelanda
 Repubblica del Centrafrica
+Repubblica del Congo
 Repubblica democratica del Congo
 Repubblica di Corea
 Russia
@@ -313,7 +314,7 @@ dal n. I delle O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2
 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 2004
 (RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699),
 del 28 nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509), del 24 mag. 2007
-(RU 2007 2423) e del 28 ago. 2007 (RU 2007 4155).
+(RU 2007 2423), del 28 ago. 2007 (RU 2007 4155) e dell'11 dic. 2007 (RU 2007 6877).
 
 5
 
