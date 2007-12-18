@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20050630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20050630-de-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20071219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 6. September 2005)
+(Stand am 19. Dezember 2007)
 
 Die Vertragsstaaten dieses Protokolls –
 als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt3,
@@ -139,9 +139,8 @@ c)
 
 wenn sie mit dem Ziel begangen wird, diesen Staat zu einem Tun oder Unterlassen zu nötigen.
 
-3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
-notifiziert dies dem Generalsekretär der Internationalen Seeschifffahrts-Organisation
-(im folgenden als «Generalsekretär» bezeichnet). Hebt der Vertragsstaat diese Gerichtsbarkeit später wieder auf, so notifiziert er dies dem Generalsekretär.
+3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat, notifiziert dies dem Generalsekretär der Internationalen Seeschifffahrts-Organisation (im
+folgenden als «Generalsekretär» bezeichnet). Hebt der Vertragsstaat diese Gerichtsbarkeit später wieder auf, so notifiziert er dies dem Generalsekretär.
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet haben.
 5. Dieses Protokoll schliesst eine Strafgerichtsbarkeit, die nach innerstaatlichem
@@ -170,8 +169,7 @@ indem sie ihm beitreten.
 
 3. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
 Hinterlegung einer entsprechenden Urkunde beim Generalsekretär.
-4. Nur ein Staat, der das Übereinkommen ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder der es ratifiziert, angenommen oder
-genehmigt hat oder ihm beigetreten ist, kann Vertragspartei dieses Protokolls werden.
+4. Nur ein Staat, der das Übereinkommen ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder der es ratifiziert, angenommen oder genehmigt hat oder ihm beigetreten ist, kann Vertragspartei dieses Protokolls werden.
 
 3
 
@@ -249,27 +247,32 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 30. Juni 2005
+Geltungsbereich am 19. Dezember 20075
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten*
 Albanien
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Australien
+Bahamas
+Bahrain
+Bangladesch
 Barbados
 Belarus
 Belgien
 Bolivien
 Bosnien und Herzegowina
 Botsuana
+Brasilien*
 Brunei
 Bulgarien
 Burkina Faso
@@ -292,14 +295,6 @@ Guinea
 Guyana
 Honduras
 Indien
-Irland
-Island
-Italien
-Japan
-Jemen
-Jordanien
-Kanada
-Kap Verde
 
 23. September 2003 B
 8. Januar
@@ -309,10 +304,18 @@ Kap Verde
 14. Januar
 2004 B
 26. November 2003
+8. Juni
+2005 B
 26. Januar
 2004 B
 19. Februar
 1993 B
+25. Oktober
+2005
+21. Oktober
+2005 B
+9. Juni
+2005 B
 6. Mai
 1994 B
 4. Dezember 2002 B
@@ -323,6 +326,8 @@ Kap Verde
 28. Juli
 2003 B
 14. September 2000 B
+25. Oktober
+2005
 4. Dezember 2003
 8. Juli
 1999
@@ -362,21 +367,6 @@ Kap Verde
 2005 B
 15. Oktober
 1999 B
-10. September 2004 B
-28. Mai
-2002 B
-26. Januar
-1990
-24. April
-1998 B
-30. Juni
-2000 B
-2. Juli
-2004
-18. Juni
-1993
-3. Januar
-2003 B
 
 22. Dezember 2003
 8. April
@@ -386,10 +376,16 @@ Kap Verde
 2004
 24. Februar
 2004
+6. September 2005
 25. April
 2004
 20. Mai
 1993
+23. Januar
+2006
+19. Januar
+2006
+7. September 2005
 4. August
 1994
 4. März
@@ -401,6 +397,8 @@ Kap Verde
 26. Oktober
 2003
 13. Dezember 2000
+23. Januar
+2006
 3. März
 2004
 6. Oktober
@@ -442,20 +440,13 @@ Kap Verde
 2005
 13. Januar
 2000
-9. Dezember 2004
-26. August
-2002
-1. März
-1992
-23. Juli
-1998
-28. September 2000
-30. September 2004
-16. September 1993
-3. April
-2003
+
+5
 
 6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html.
 
 0.747.711
 
@@ -466,12 +457,23 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Irland
+Island
+Italien
+Jamaika*
+Japan
+Jemen
+Jordanien
+Kanada
+Kap Verde
 Kasachstan
 Katar
 Kenia
+Kiribati
 Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait
 Lettland
@@ -485,41 +487,50 @@ Malta
 Marokko
 Marshallinseln
 Mauritius
+Mazedonien
 Mexiko*
+Moldau*
 Monaco
+Mongolei
 Mosambik
 Myanmar
+Namibia
+Nauru
 Neuseeland
+Nicaragua
 Niederlande*
 Norwegen
 Oman
 Österreich
 Pakistan
 Palau
-Panama
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-St. Lucia
-St. Vincent und die Grenadinen
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Slowakei
-Slowenien
 
+10. September 2004 B
+28. Mai
+2002 B
+26. Januar
+1990
+19. August
+2005
+24. April
+1998 B
+30. Juni
+2000 B
+2. Juli
+2004
+18. Juni
+1993
+3. Januar
+2003 B
 24. November 2003 B
 18. September 2003 B
 21. Januar
 2002 B
+17. November 2005 B
 10. Juni
 2003
+18. März
+2005 B
 20. November 2001 B
 30. Juni
 2003 B
@@ -541,15 +552,25 @@ Slowenien
 1995 B
 3. August
 2004 B
+5. August
+2007 B
 13. Mai
 1994 B
+11. Oktober
+2005 B
 25. Januar
 2002 B
+22. November 2005 B
 8. Januar
 2003 B
 19. September 2003 B
+7. September 2005 B
+11. August
+2005 B
 10. Juni
 1999
+4. Juli
+2007 B
 5. März
 1992
 18. April
@@ -558,6 +579,134 @@ Slowenien
 28. Dezember 1989 B
 20. September 2000 B
 4. Dezember 2001 B
+
+9. Dezember 2004
+26. August
+2002
+1. März
+1992
+17. November 2005
+23. Juli
+1998
+28. September 2000
+30. September 2004
+16. September 1993
+3. April
+2003
+24. Februar
+2004
+17. Dezember 2003
+21. April
+2002
+16. Februar
+2006
+8. September 2003
+16. November 2005
+18. Februar
+2002
+28. September 2003
+4. März
+2003
+16. März
+1995
+3. Januar
+1996
+6. November 2002
+6. Februar
+2003
+30. April
+2003
+28. Juli
+2002
+18. Februar
+2002
+8. April
+2002
+14. Januar
+1996
+1. November 2004
+5. November 2007
+11. August
+1994
+9. Januar
+2006
+25. April
+2002
+20. Februar
+2006
+8. April
+2003
+18. Dezember 2003
+6. Dezember 2005
+9. November 2005
+8. September 1999
+2. Oktober
+2007
+3. Juni
+1992
+1. März
+1992
+1. März
+1992
+1. März
+1992
+19. Dezember 2000
+4. März
+2002
+7
+
+0.747.711
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+St. Lucia
+St. Vincent und die Grenadinen
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Slowakei
+Slowenien
+Spanien
+Sudan
+Südafrika
+Swasiland
+Syrien
+Tadschikistan
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Vereinigte Arabische Emirate*
+Vereinigte Staaten
+Vereinigtes Königreich*
+Insel Man
+Vietnam
+
 3. Juli
 2002 B
 12. November 2004 B
@@ -589,55 +738,47 @@ Slowenien
 8. Dezember 2000 B
 18. Juli
 2003 B
-
-24. Februar
-2004
-17. Dezember 2003
+7. Juli
+1989
+22. Mai
+2000 B
+8. Juli
+2005 B
+17. April
+2003 B
+24. März
+2003 B
+12. August
+2005 B
+10. März
+2003 B
+6. Dezember 2002 B
+27. Juli
+1989 B
+10. Dezember 2004
+6. März
+1998 B
+6. März
+1998
+8. Juni
+1999 B
 21. April
-2002
-8. September 2003
-18. Februar
-2002
-28. September 2003
-4. März
-2003
-16. März
-1995
-3. Januar
-1996
-6. November 2002
-6. Februar
-2003
-30. April
-2003
-28. Juli
-2002
-18. Februar
-2002
-8. April
-2002
-14. Januar
-1996
-1. November 2004
-11. August
 1994
-25. April
-2002
-8. April
-2003
-18. Dezember 2003
-8. September 1999
-3. Juni
-1992
-1. März
-1992
-1. März
-1992
-1. März
-1992
-19. Dezember 2000
-4. März
-2002
+9. November 1989
+10. August
+2001 B
+25. September 2000 B
+18. Februar
+1999 B
+15. September 2005 B
+6. Dezember 1994
+3. Mai
+1991
+8. Februar
+1999
+12. Juli
+2002 B
+
 1. Oktober
 2002
 10. Februar
@@ -671,87 +812,17 @@ Slowenien
 2000
 16. Oktober
 2003
-7
-
-0.747.711
-
-Schifffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Spanien
-Sudan
-Swasiland
-Syrien
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei*
-Turkmenistan
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Vereinigte Staaten
-Vereinigtes Königreich*
-Insel Man
-Vietnam
-Zypern
-
-7. Juli
-1989
-22. Mai
-2000 B
-17. April
-2003 B
-24. März
-2003 B
-10. März
-2003 B
-6. Dezember 2002 B
-27. Juli
-1989 B
-10. Dezember 2004
-6. März
-1998 B
-6. März
-1998
-8. Juni
-1999 B
-21. April
-1994
-9. November 1989
-10. August
-2001 B
-25. September 2000 B
-18. Februar
-1999 B
-6. Dezember 1994
-3. Mai
-1991
-8. Februar
-1999
-12. Juli
-2002 B
-2. Februar
-2000 B
-
 1. März
 1992
 20. August
 2000
+6. Oktober
+2005
 16. Juli
 2003
 22. März
 2003
+10. November 2005
 8. Juni
 2003
 6. März
@@ -773,6 +844,7 @@ Zypern
 24. Dezember 2000
 19. Mai
 1999
+14. Dezember 2005
 6. März
 1995
 1. März
@@ -781,16 +853,42 @@ Zypern
 1999
 10. Oktober
 2002
-2. Mai
-2000
-
-*
 
 8
 
+0.747.711
+
+Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+2. Februar
+
+*
+
+Inkrafttreten
+
+2000 B
+
+2. Mai
+
+2000
+
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+9
+
+0.747.711
+
+10
+
+Schifffahrt
