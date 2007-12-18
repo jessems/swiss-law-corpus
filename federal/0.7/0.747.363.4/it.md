@@ -4,14 +4,14 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convenzione internazionale del 1989 sull'assistenza, del 28 aprile 1989"
 lang: "it"
-version: "2004-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20041116/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20041116-it-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.747.363.4
+
+Traduzione1
 
 Convenzione internazionale del 1989
 sull’assistenza
@@ -20,12 +20,14 @@ Approvata dall’Assemblea federale il 28 settembre 19922
 Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993
 Entrata in vigore per la Svizzera il 14 luglio 1996
 
-(Stato 15 marzo 2005)
+(Stato 19 dicembre 2007)
 
 Gli Stati Parte della presente Convenzione,
 riconoscendo che è auspicabile stabilire per mezzo di una convenzione regole internazionali unificate concernenti le operazioni di assistenza,
 ritenendo che nuovi importanti elementi, e in particolare una maggiore attenzione
-per la protezione dell’ambiente, hanno messo in rilievo la necessità di rivedere le regole internazionali contenute attualmente nella Convenzione per l’unificazione di alcune regole in materia di assistenza e salvataggio marittimi, stipulata a Bruxelles il
+per la protezione dell’ambiente, hanno messo in rilievo la necessità di rivedere le
+regole internazionali contenute attualmente nella Convenzione per l’unificazione di
+alcune regole in materia di assistenza e salvataggio marittimi, stipulata a Bruxelles il
 23 settembre 19103,
 consapevoli del notevole contributo che operazioni di assistenza efficaci e tempestive possono apportare alla sicurezza di navi e altri beni in pericolo, nonché alla
 protezione dell’ambiente,
@@ -34,7 +36,10 @@ operazioni di assistenza a favore di navi e altri beni in pericolo,
 hanno convenuto quanto segue:
 
 Capitolo I: Disposizioni generali
-Art. 1 Definizioni
+Art. 1
+
+Definizioni
+
 Ai fini della presente Convenzione:
 a)
 
@@ -69,9 +74,11 @@ Navigazione
 
 d)
 
-per danno ambientale s’intende un pregiudizio materiale rilevante per la salute dell’uomo, della fauna e della flora marine, oppure alle risorse del mare
-nelle acque costiere o interne oppure nelle zone adiacenti, causato da inquinamento, contaminazione, incendio, esplosione o gravi fenomeni di questo
-tipo;
+per danno ambientale s’intende un pregiudizio materiale rilevante per la
+salute dell’uomo, della fauna e della flora marine, oppure alle risorse del
+mare nelle acque costiere o interne oppure nelle zone adiacenti, causato da
+inquinamento, contaminazione, incendio, esplosione o gravi fenomeni di
+questo tipo;
 
 e)
 
@@ -85,15 +92,24 @@ g)
 
 per Segretario generale s’intende il Segretario generale dell’Organizzazione.
 
-Art. 2 Applicazione della Convenzione
+Art. 2
+
+Applicazione della Convenzione
+
 La presente Convenzione si applica qualora in uno Stato Parte fosse pendente
 un’azione giudiziaria o arbitrale attinente agli oggetti trattati nella presente Convenzione.
-Art. 3 Piattaforme e impianti di trivellazione
+Art. 3
+
+Piattaforme e impianti di trivellazione
+
 La presente Convenzione non è applicabile alle piattaforme fisse o galleggianti, né
 agli impianti mobili di trivellazione situati al largo della costa se tali piattaforme o
 impianti, nel luogo in cui si trovano, servono all’esplorazione, allo sfruttamento o
 all’estrazione di risorse minerali del fondo marino.
-Art. 4 Navi appartenenti a uno Stato
+Art. 4
+
+Navi appartenenti a uno Stato
+
 1. La presente Convenzione, restando ferme le disposizioni dell’articolo 5, non è
 applicabile alle navi da guerra o ad altre navi appartenenti a uno Stato, o al suo servizio, che non servono a scopi commerciali e che, al momento delle operazioni di
 assistenza, godono dell’immunità secondo i principi generalmente riconosciuti del
@@ -101,7 +117,10 @@ diritto internazionale, a meno che tale Stato non decida altrimenti.
 2. Qualora uno Stato Parte decidesse di applicare la Convenzione alle proprie navi
 da guerra o ad altri tipi di imbarcazione descritti al paragrafo 1, dovrà notificarlo al
 Segretario generale precisando le modalità e le condizioni di tale applicabilità.
-Art. 5 Operazioni di assistenza svolte sotto il controllo di autorità pubbliche
+Art. 5
+
+Operazioni di assistenza svolte sotto il controllo di autorità pubbliche
+
 1. La presente Convenzione non pregiudica le disposizioni del diritto nazionale o di
 una convenzione internazionale concernenti le operazioni di assistenza effettuate da
 autorità pubbliche o sotto il loro controllo.
@@ -116,19 +135,27 @@ stabilita dalla legislazione dello Stato in cui risiede tale autorità.
 
 Assistenza. Convenzione internazionale
 
+Art. 6
+
 0.747.363.4
 
-Art. 6 Contratti di assistenza
-1. La presente Convenzione è applicabile a qualsiasi operazione di assistenza, a meno che un contratto preveda espressamente o tacitamente altre condizioni.
+Contratti di assistenza
+
+1. La presente Convenzione è applicabile a qualsiasi operazione di assistenza, a
+meno che un contratto preveda espressamente o tacitamente altre condizioni.
 2. Il capitano è autorizzato a stipulare contratti d’assistenza per conto del proprietario della nave. Il capitano o il proprietario della nave sono autorizzati a stipulare tali
 contratti per conto del proprietario dei beni che si trovano a bordo della nave.
 3. Il presente articolo non contiene disposizione alcuna che pregiudichi l’applicazione dell’articolo 7 o l’obbligo di prevenire o di limitare i danni arrecati all’ambiente.
-Art. 7 Annullamento e modifica dei contratti
+Art. 7
+
+Annullamento e modifica dei contratti
+
 Un contratto o una qualunque delle sue clausole può essere annullato o modificato
 qualora:
 a)
 
-il contratto sia stato concluso sotto una pressione abusiva oppure sotto l’influenza di un pericolo imminente e le clausole del contratto siano inique; oppure qualora
+il contratto sia stato concluso sotto una pressione abusiva oppure sotto l’influenza di un pericolo imminente e le clausole del contratto siano inique;
+oppure qualora
 
 b)
 
@@ -136,9 +163,13 @@ l’importo stabilito dal contratto sia troppo elevato o troppo esiguo rispetto
 alle prestazioni effettivamente fornite.
 
 Capitolo II: Svolgimento delle operazioni di assistenza
-Art. 8 Obblighi di coloro che prestano assistenza, del proprietario e del capitano
-1. Chi presta assistenza ha l’obbligo, nei confronti del proprietario della nave o degli
-altri beni in pericolo, di:
+Art. 8
+
+Obblighi di coloro che prestano assistenza, del proprietario e del
+capitano
+
+1. Chi presta assistenza ha l’obbligo, nei confronti del proprietario della nave o
+degli altri beni in pericolo, di:
 a)
 
 effettuare le operazioni di assistenza con la dovuta accuratezza;
@@ -156,7 +187,8 @@ d)
 accettare l’intervento di altre persone che prestano assistenza qualora ciò gli
 venisse ragionevolmente richiesto dal capitano o dal proprietario della nave,
 nonché qualora lo richiedessero altri beni in pericolo; resta tuttavia inteso
-che l’entità della sua remunerazione rimarrà invariata se tale richiesta era irragionevole.
+che l’entità della sua remunerazione rimarrà invariata se tale richiesta era
+irragionevole.
 
 2. Il proprietario della nave e il capitano o il proprietario di altri beni in pericolo
 hanno l’obbligo, nei confronti delle persone che prestano assistenza, di:
@@ -167,38 +199,52 @@ collaborare strettamente con esse durante le operazioni di assistenza;
 b)
 
 agire, in tale circostanza, con la dovuta cautela in modo di prevenire o limitare i pregiudizi arrecati all’ambiente;
-
 3
 
 0.747.363.4
 c)
 
+Art. 9
+
 Navigazione
 
-accettare la restituzione della nave o degli altri beni una volta che questi sono stati tratti in salvo, se le persone che prestano assistenza lo richiedono ragionevolmente.
+accettare la restituzione della nave o degli altri beni una volta che questi
+sono stati tratti in salvo, se le persone che prestano assistenza lo richiedono
+ragionevolmente.
+Diritti degli Stati litoranei
 
-Art. 9 Diritti degli Stati litoranei
 Nessuna disposizione della presente Convenzione pregiudica il diritto dello Stato
 litoraneo interessato di adottare misure – in conformità con i principi generalmente
 riconosciuti del diritto internazionale – volte a proteggere il proprio litorale o gli
 interessi affini dall’inquinamento o da un pericolo di inquinamento derivante da un
 incidente marittimo, o da azioni da esso derivanti, che lascino ragionevolmente presagire effetti devastanti, e segnatamente il diritto di uno Stato litoraneo di dare
 istruzioni concernenti le operazioni di assistenza.
-Art. 10 Obbligo di prestare assistenza
-1. Ogni capitano è tenuto a prestare assistenza a qualsiasi persona che si trovi in pericolo di perdersi in mare, nella misura in cui ciò non arrechi gravi pregiudizi alla
+Art. 10
+
+Obbligo di prestare assistenza
+
+1. Ogni capitano è tenuto a prestare assistenza a qualsiasi persona che si trovi in
+pericolo di perdersi in mare, nella misura in cui ciò non arrechi gravi pregiudizi alla
 sua nave e alle persone a bordo.
 2. Gli Stati Parte prendono le misure necessarie atte a fare osservare l’obbligo di cui
 al paragrafo 1.
 3. Il proprietario della nave non è responsabile per l’inosservanza all’obbligo di cui
 al paragrafo 1 da parte del capitano.
-Art. 11 Collaborazione
+Art. 11
+
+Collaborazione
+
 Ogni volta che uno Stato Parte emana regolamenti o prende decisioni su questioni
 relative a operazioni di assistenza, quali l’ammissione in un porto di navi in pericolo
-di naufragio o la messa a disposizione di infrastrutture per persone che prestano assistenza, deve tener conto della necessità di collaborazione tra le persone che prestano assistenza, le altre parti interessate e le autorità pubbliche, in modo da assicurare l’efficacia e la riuscita delle operazioni di assistenza volte a salvare vite umane
+di naufragio o la messa a disposizione di infrastrutture per persone che prestano
+assistenza, deve tener conto della necessità di collaborazione tra le persone che prestano assistenza, le altre parti interessate e le autorità pubbliche, in modo da assicurare l’efficacia e la riuscita delle operazioni di assistenza volte a salvare vite umane
 o beni in pericolo e a prevenire pregiudizi per l’ambiente in generale.
 
 Capitolo III: Diritti delle persone che prestano assistenza
-Art. 12 Condizioni che danno diritto a un compenso
+Art. 12
+
+Condizioni che danno diritto a un compenso
+
 1. Le operazioni di assistenza portate a termine con successo danno diritto a un
 compenso.
 2. Conformemente alla presente Convenzione e salvo disposizione contraria, non è
@@ -210,9 +256,12 @@ la nave assistita e la nave che presta assistenza appartengono allo stesso propr
 
 Assistenza. Convenzione internazionale
 
+Art. 13
+
 0.747.363.4
 
-Art. 13 Criteri per la determinazione del compenso
+Criteri per la determinazione del compenso
+
 1. Il compenso è stabilito nell’intento di incoraggiare le operazioni di assistenza in
 base ai seguenti criteri, tenuto conto che l’ordine in cui sono elencati qui di seguito
 non è determinante:
@@ -245,8 +294,7 @@ e le perdite subite;
 
 g)
 
-il rischio di essere ritenuto responsabile e gli altri rischi corsi da chi ha
-prestato assistenza o dal suo materiale;
+il rischio di essere ritenuto responsabile e gli altri rischi corsi da chi ha prestato assistenza o dal suo materiale;
 
 h)
 
@@ -266,19 +314,23 @@ interessate, restando fermo che tale parte ha un diritto di regresso nei confron
 altre parti per ciò che concerne la loro rispettiva quota. Nessuna disposizione del
 presente articolo pregiudica l’esercizio del diritto di sollevare obiezioni o eccezioni.
 3. Il compenso, senza considerare eventuali interessi o spese procedurali ricuperabili, non dovrà oltrepassare il valore della nave e degli altri beni tratti in salvo.
-Art. 14 Indennizzo straordinario
+Art. 14
+
+Indennizzo straordinario
+
 1. Se colui che ha prestato assistenza ha effettuato operazioni di soccorso nei confronti di una nave che, come tale o in virtù del suo carico, minacciava di provocare
 danni per l’ambiente, ma non ha potuto ottenere, secondo l’articolo 13, un compenso
 equivalente almeno all’indennizzo straordinario calcolato in base al presente articolo, ha diritto a ricevere da parte del proprietario della nave un’indennizzo straordinario nella misura delle spese definite qui di seguito.
 2. Se, nelle circostanze enunciate al paragrafo 1, la persona che ha prestato assistenza ha, grazie al suo operato, prevenuto o limitato un pregiudizio per l’ambiente,
 l’indennizzo straordinario dovuto dal proprietario a colui che ha prestato assistenza
-in base al paragrafo 1 può essere maggiorato fino a un massimo del 30 per cento ri5
+in base al paragrafo 1 può essere maggiorato fino a un massimo del 30 per cento
+5
 
 0.747.363.4
 
 Navigazione
 
-spetto alle spese sostenute da chi ha prestato assistenza. Il tribunale può tuttavia,
+rispetto alle spese sostenute da chi ha prestato assistenza. Il tribunale può tuttavia,
 qualora lo ritenesse equo ed opportuno, tenuto conto dei criteri determinanti enunciati al paragrafo 1 dell’articolo 13, aumentare ulteriormente tale indennizzo straordinario a condizione che in alcun caso l’aumento globale superi di oltre il 100 per
 cento le spese sostenute da colui che ha prestato assistenza.
 3. Per spese sostenute da chi ha prestato assistenza, come enunciato ai paragrafi 1 e
@@ -288,55 +340,81 @@ effettivamente e ragionevolmente utilizzati nel corso dell’intervento, tenuto 
 dei criteri enunciati alle lettere h), i) e j) del paragrafo 1 dell’articolo 13.
 4. L’indennizzo globale previsto dal presente articolo è versato soltanto nel caso in
 cui e nella misura in cui esso eccede il compenso previsto dall’articolo 13 per le persone che prestano assistenza.
-5. Se chi presta assistenza ha agito con negligenza, fallendo in tal modo nell’obiettivo di prevenire o limitare i danni arrecati all’ambiente, può essere privato della totalità o di parte dell’indennizzo straordinario dovuto conformemente al presente articolo.
+5. Se chi presta assistenza ha agito con negligenza, fallendo in tal modo nell’obiettivo di prevenire o limitare i danni arrecati all’ambiente, può essere privato della
+totalità o di parte dell’indennizzo straordinario dovuto conformemente al presente
+articolo.
 6. Nessuna disposizione del presente articolo pregiudica il diritto di regresso del
 proprietario della nave.
-Art. 15 Ripartizione tra le persone che hanno prestato assistenza
+Art. 15
+
+Ripartizione tra le persone che hanno prestato assistenza
+
 1. La ripartizione del compenso contemplato dall’articolo 13 tra le persone che
 hanno prestato assistenza avviene sulla base dei criteri previsti da tale articolo.
 2. La ripartizione tra il proprietario, il capitano e le altre persone che si trovano al
-servizio di una nave che ha prestato assistenza viene stabilita in base alla legislazione dello Stato di bandiera della nave. Se l’operazione di assistenza non è stata effettuata a partire da una nave, la ripartizione verrà effettuata in base alla legislazione
-che regola il contratto stipulato tra la persona che presta assistenza e le persone al
-suo servizio.
-Art. 16 Salvataggio di persone
+servizio di una nave che ha prestato assistenza viene stabilita in base alla legislazione dello Stato di bandiera della nave. Se l’operazione di assistenza non è stata
+effettuata a partire da una nave, la ripartizione verrà effettuata in base alla legislazione che regola il contratto stipulato tra la persona che presta assistenza e le persone
+al suo servizio.
+Art. 16
+
+Salvataggio di persone
+
 1. Nessun compenso è dovuto dalle persone salvate, restando tuttavia ferme le prescrizioni delle leggi nazionali a tale riguardo.
 2. I salvatori di vite umane che sono intervenuti in occasione dell’incidente che ha
 dato luogo alle operazioni di assistenza hanno diritto a un’equa parte del compenso
 accordato a chi ha prestato assistenza per aver salvato la nave o altri beni, o per aver
 prevenuto o limitato i danni ambientali.
-Art. 17 Servizi resi secondo contratti esistenti
+Art. 17
+
+Servizi resi secondo contratti esistenti
+
 Nessun pagamento è dovuto conformemente alle disposizioni della presente Convenzione, a meno che i servizi resi vadano oltre quella che può esser ragionevolmente considerata la normale esecuzione di un contratto concluso prima che intervenisse il danno.
 6
 
 Assistenza. Convenzione internazionale
 
+Art. 18
+
 0.747.363.4
 
-Art. 18 Conseguenze di un comportamento errato di chi presta assistenza
+Conseguenze di un comportamento errato di chi presta assistenza
+
 Il pagamento dovuto conformemente alla presente Convenzione può venir revocato
 parzialmente o totalmente a una persona che ha prestato assistenza la quale, per
-propria causa o negligenza, abbia reso necessarie o più difficili le operazioni di assistenza o che si sia resa colpevole di frode o di disonestà.
-Art. 19 Divieto di effettuare operazioni di assistenza
+propria causa o negligenza, abbia reso necessarie o più difficili le operazioni di
+assistenza o che si sia resa colpevole di frode o di disonestà.
+Art. 19
+
+Divieto di effettuare operazioni di assistenza
+
 I servizi resi nonostante l’espresso e ragionevole divieto del proprietario o del capitano della nave, o del proprietario di qualsiasi altro bene in pericolo che non si trova
 o non si trovava a bordo della nave, non danno diritto al pagamento conformemente
 alla presente Convenzione.
 
 Capitolo IV: Diritti
-Art. 20 Privilegio marittimo
+Art. 20
+
+Privilegio marittimo
+
 1. Nessuna disposizione della presente Convenzione pregiudica il privilegio marittimo di cui godono coloro che prestano assistenza contemplato da una convenzione
 internazionale o dalla legislazione nazionale.
 2. Coloro che hanno prestato assistenza non possono far valere il proprio privilegio
 marittimo, qualora fosse stata loro debitamente offerta o fornita una garanzia sufficiente per la copertura degli interessi e dei costi.
-Art. 21 Obbligo di fornire una garanzia
-1. La persona tenuta a un pagamento secondo la presente Convenzione, dove fornire,
-su richiesta di coloro che hanno prestato assistenza, una garanzia sufficiente nella
+Art. 21
+
+Obbligo di fornire una garanzia
+
+1. La persona tenuta a un pagamento secondo la presente Convenzione, dove fornire, su richiesta di coloro che hanno prestato assistenza, una garanzia sufficiente nella
 misura della loro pretesa, interessi e costi compresi.
 2. Restando ferme le disposizioni del paragrafo 1, il proprietario della nave tratta in
 salvo deve fare il possibile per ottenere dai proprietari del carico una garanzia sufficiente nella misura della pretesa formulata nei loro confronti, interessi e costi
 compresi, prima che il carico venga liberato.
 3. La nave e gli altri beni tratti in salvo non devono venir allontanati, senza il consenso di coloro che hanno prestato assistenza, dal primo porto o luogo raggiunto
 dopo il compimento delle operazioni di assistenza, fintanto che non sia stata costituita una garanzia sufficiente a coprire la pretesa avanzata da chi ha prestato assistenza circa la nave e i relativi beni.
-Art. 22 Pagamento provvisorio
+Art. 22
+
+Pagamento provvisorio
+
 1. Il tribunale chiamato a decidere sulla pretesa di coloro che hanno prestato assistenza può ordinare, per mezzo di una decisione provvisionale, che venga loro concesso un acconto equo e ragionevole a condizioni – se del caso accompagnate da una
 garanzia – eque e ragionevoli secondo il caso in esame.
 
@@ -348,29 +426,46 @@ Navigazione
 
 2. In caso di pagamento provvisionale in virtù del presente articolo, la garanzia
 prevista all’articolo 21 viene ridotta in proporzione.
-Art. 23 Prescrizione
-1. Qualsiasi diritto di riscuotere un compenso giusta la presente Convenzione cade in
-prescrizione qualora non fosse stata avviata una procedura giudiziaria o arbitrale
+Art. 23
+
+Prescrizione
+
+1. Qualsiasi diritto di riscuotere un compenso giusta la presente Convenzione cade
+in prescrizione qualora non fosse stata avviata una procedura giudiziaria o arbitrale
 entro due anni. La prescrizione decorre dal giorno in cui sono terminate le operazioni di assistenza.
-2. La persona nei cui confronti è stata formulata una pretesa di compenso può, durante il periodo di prescrizione, prolungare tale periodo in qualunque momento per
-mezzo di una dichiarazione indirizzata a colui che ha avanzato la pretesa. Detto
+2. La persona nei cui confronti è stata formulata una pretesa di compenso può,
+durante il periodo di prescrizione, prolungare tale periodo in qualunque momento
+per mezzo di una dichiarazione indirizzata a colui che ha avanzato la pretesa. Detto
 termine può essere ulteriormente prolungato secondo le stesse modalità.
 3. Un’azione di regresso può essere intentata anche dopo la scadenza del periodo di
 prescrizione giusta i paragrafi precedenti, qualora questa sia stata inoltrata entro i
 termini previsti dalla legislazione dello Stato in cui la procedura è pendente.
-Art. 24 Interessi
-Il diritto di colui che ha prestato assistenza di percepire interessi sul pagamento dovuto, giusta la presente Convenzione, è regolato dalla legislazione dello Stato in cui
-ha sede il tribunale adito.
-Art. 25 Carico appartenente a uno Stato
+Art. 24
+
+Interessi
+
+Il diritto di colui che ha prestato assistenza di percepire interessi sul pagamento
+dovuto, giusta la presente Convenzione, è regolato dalla legislazione dello Stato in
+cui ha sede il tribunale adito.
+Art. 25
+
+Carico appartenente a uno Stato
+
 Nessuna disposizione della presente Convenzione può essere invocata per confiscare, sequestrare o trattenere per mezzo di una misura giudiziaria qualsiasi, carichi
 non commerciali appartenenti a uno Stato che godono, nel momento delle operazioni
 di assistenza, dell’immunità in base ai principi generalmente riconosciuti del diritto
 internazionale, né per avviare un’azione reale nei confronti di tale carico, senza il
 consenso dello Stato proprietario.
-Art. 26 Carico per scopi umanitari
+Art. 26
+
+Carico per scopi umanitari
+
 Nessuna disposizione della presente Convenzione può essere invocata per confiscare, sequestrare o trattenere carichi offerti da uno Stato per scopi umanitari, se tale
 Stato ha accettato di remunerare i servizi di assistenza prestati a tali carichi.
-Art. 27 Pubblicazione delle sentenze arbitrali
+Art. 27
+
+Pubblicazione delle sentenze arbitrali
+
 Gli Stati Parte favoriscono, nella misura del possibile e con il consenso delle parti, la
 pubblicazione delle sentenze arbitrali pronunciate in materia di assistenza.
 
@@ -381,7 +476,10 @@ Assistenza. Convenzione internazionale
 0.747.363.4
 
 Capitolo V: Disposizioni finali
-Art. 28 Firma, ratifica, accettazione, approvazione e adesione
+Art. 28
+
+Firma, ratifica, accettazione, approvazione e adesione
+
 1. La presente Convenzione è aperta alla firma dal 1° luglio 1989 al 30 giugno 1990
 presso la Sede dell’Organizzazione. Essa rimane poi aperta per l’adesione.
 2. Gli Stati possono esprimere il proprio consenso a essere vincolati dalla presente
@@ -400,13 +498,20 @@ c)
 
 adesione.
 
-3. La ratifica, l’accettazione, l’approvazione o l’adesione sono effettuate con il deposito di uno strumento a tal fine presso il Segretario generale.
-Art. 29 Entrata in vigore
+3. La ratifica, l’accettazione, l’approvazione o l’adesione sono effettuate con il
+deposito di uno strumento a tal fine presso il Segretario generale.
+Art. 29
+
+Entrata in vigore
+
 1. La presente Convenzione entra in vigore un anno dopo la data alla quale quindici
 Stati hanno espresso il loro consenso a essere vincolati dalla Convenzione.
 2. Per ogni Stato che esprime il suo consenso a essere vincolato dalla presente Convenzione dopo che le condizioni per l’entrata in vigore sono state soddisfatte, tale
 consenso ha effetto un anno dopo la data alla quale è stato espresso.
-Art. 30 Riserve
+Art. 30
+
+Riserve
+
 1. Ogni Stato può, al momento della firma, della ratifica, dell’accettazione, dell’approvazione o dell’adesione, riservarsi il diritto di non applicare le disposizioni della
 presente Convenzione:
 a)
@@ -438,26 +543,36 @@ Se nella notifica viene indicata una data per il ritiro di una riserva e se ques
 
 Navigazione
 
-posteriore a quella del ricezione della notifica da parte del Segretario generale, il ritiro avrà effetto a partire dalla data precisata nella notifica.
-Art. 31 Denuncia
-1. La presente Convenzione può essere denunciata da uno Stato Parte in ogni momento successivo alla scadenza di un periodo di un anno a decorrere dalla data in cui
-la presente Convenzione è entrata in vigore nei confronti di tale Stato.
-2. La denuncia si effettua mediante il deposito di uno strumento di denuncia presso il
-Segretario generale.
+posteriore a quella del ricezione della notifica da parte del Segretario generale, il
+ritiro avrà effetto a partire dalla data precisata nella notifica.
+Art. 31
+
+Denuncia
+
+1. La presente Convenzione può essere denunciata da uno Stato Parte in ogni
+momento successivo alla scadenza di un periodo di un anno a decorrere dalla data in
+cui la presente Convenzione è entrata in vigore nei confronti di tale Stato.
+2. La denuncia si effettua mediante il deposito di uno strumento di denuncia presso
+il Segretario generale.
 3. La denuncia ha effetto un anno dopo la data alla quale il Segretario generale ha
 ricevuto lo strumento di denuncia, o alla scadenza di un periodo di tempo più lungo
 se così è indicato nello strumento di denuncia.
-Art. 32 Revisione e modifiche
+Art. 32
+
+Revisione e modifiche
+
 1. L’Organizzazione può convocare una conferenza per la revisione o la modifica
 della presente Convenzione.
-2. Il Segretario generale convoca una conferenza degli Stati Parte della Convenzione
-per provvedere alla revisione o alla modifica della stessa, a richiesta di otto Stati
-Parte, o di un quarto degli Stati Parte nel caso in cui quest’ultimo numero fosse più
-elevato.
-3. Ogni consenso a essere vincolato alla presente Convenzione espresso dopo la data
-di entrata in vigore di una modifica alla presente Convenzione sarà considerato avere
-ad oggetto la Convenzione come modificata.
-Art. 33 Depositario
+2. Il Segretario generale convoca una conferenza degli Stati Parte della Convenzione per provvedere alla revisione o alla modifica della stessa, a richiesta di otto
+Stati Parte, o di un quarto degli Stati Parte nel caso in cui quest’ultimo numero fosse
+più elevato.
+3. Ogni consenso a essere vincolato alla presente Convenzione espresso dopo la
+data di entrata in vigore di una modifica alla presente Convenzione sarà considerato
+avere ad oggetto la Convenzione come modificata.
+Art. 33
+
+Depositario
+
 1. La presente Convenzione è depositata presso il Segretario generale.
 2. Il Segretario generale:
 
@@ -488,13 +603,16 @@ Assistenza. Convenzione internazionale
 conforme è trasmessa dal Depositario al Segretario generale dell’Organizzazione
 delle Nazioni Unite per essere registrata e pubblicata in conformità con l’articolo
 102 della Carta delle Nazioni Unite4.
-Art. 34 Lingue
+Art. 34
+
+Lingue
+
 La presente Convenzione è redatta in un unico esemplare originale nelle lingue
 araba, cinese, francese, inglese, russa e spagnola, ciascun testo facente ugualmente
 fede.
-In fede di che i sottoscritti, a tal fine debitamente autorizzati dai loro rispettivi Governi, hanno apposto la loro firma alla presente Convenzione.
+In fede di che i sottoscritti, a tal fine debitamente autorizzati dai loro rispettivi
+Governi, hanno apposto la loro firma alla presente Convenzione.
 Fatto a Londra, il ventotto aprile millenovecentoottantanove.
-
 (Seguono le firme)
 
 4
@@ -507,7 +625,7 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione della convenzione il 16 novembre 2004
+Campo d'applicazione il 19 dicembre 20075
 Stati partecipanti
 
 Ratifica
@@ -516,12 +634,15 @@ Adesione (A)
 Arabia Saudita*
 Australia*
 Belgio
+Bulgaria*
 Canada*
 Cina*
 Hong Kong* a
+Congo (Brazzaville)
 Croazia*
 Danimarca
 Dominica
+Ecuador*
 Egitto
 Emirati Arabi Uniti
 Estonia*
@@ -549,21 +670,20 @@ Nuova Zelanda*
 Tokelau
 Oman
 Paesi Bassi* b
-Regno Unito*
-Anguilla*
-Guernesey
-Isola di Man*
-Isole Caimane*
+Polonia
 
 16 dicembre
 8 gennaio
 30 giugno
+14 marzo
 14 novembre
 30 marzo
 5 giugno
+7 settembre
 10 settembre
 30 maggio
 31 agosto
+16 febbraio
 14 marzo
 4 ottobre
 31 luglio
@@ -591,11 +711,9 @@ Isole Caimane*
 16 ottobre
 14 ottobre
 10 dicembre
-29 settembre
-22 luglio
-14 settembre
-29 settembre
-22 luglio
+16 dicembre
+
+5
 
 12
 
@@ -604,12 +722,15 @@ Entrata in vigore
 1991 A
 1997 A
 2000 A
+2005 A
 1994
 1994 A
 1997
+2004 A
 1998 A
 1995
 2001 A
+2005 A
 1991 A
 1993 A
 2001 A
@@ -637,21 +758,20 @@ Entrata in vigore
 2002 A
 1991 A
 1997
-1994
-1998
-2001
-1994
-1998
+2005
 
 14 luglio
 8 gennaio
 30 giugno
+14 marzo
 14 luglio
 14 luglio
 1° luglio
+7 settembre
 10 settembre
 14 luglio
 31 agosto
+16 febbraio
 14 luglio
 14 luglio
 31 luglio
@@ -679,21 +799,23 @@ Entrata in vigore
 16 ottobre
 14 luglio
 10 dicembre
-14 luglio
-22 luglio
-14 settembre
-14 luglio
-22 luglio
+16 dicembre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1996
 1998
-2005
+2000
+2006
 1996
 1996
 1997
+2005
 1999
 1996
 2002
+2006
 1996
 1996
 2002
@@ -721,11 +843,7 @@ Entrata in vigore
 2003
 1996
 1998
-1996
-1998
-2001
-1996
-1998
+2006
 
 0.747.363.4
 
@@ -736,39 +854,56 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito*
+29 settembre
+22 luglio
+Anguilla*
+gruppo Pitcairn (Ducie, Oeno,
+22 luglio
+Henderson e Pitcairn)*
+Guernesey
+14 settembre
+29 settembre
+Isola di Man*
+Isole Caimane*
+22 luglio
 Isole Falkland e dipendenze
 (Georgia del Sud e Isole
 Sandwich del Sud)*
 29 settembre
+22 luglio
 Isole Turche e Caicos*
-22 luglio
-22 luglio
 Isole Vergini britanniche*
+22 luglio
 Jersey*
 29 settembre
-Montserrat*
 29 settembre
-Sant'Elena e dipendenze
-(Ascension e Tristan da
-Cunha)*
+Montserrat*
+Sant'Elena e dipendenze (Ascen22 luglio
+sion e Tristan da Cunha)*
 22 luglio
-Terra antartica britannica* 22 luglio
-Territorio britannico
+Terra antartica britannica*
+Territorio britannico dell'Oceano
 22 luglio
-dell'Oceano Indiano*
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)* 22 luglio
+Indiano*
 Romania
 18 maggio
-Russia*
 25 maggio
+Russia*
+Saint Kitts e Nevis
+7 ottobre
 Sierra Leone
 26 luglio
 Siria*
 19 marzo
+Slovenia
+23 dicembre
+Spagna
+27 gennaio
 Stati Uniti
 27 marzo
-19 dicembre
 Svezia*
+19 dicembre
 Svizzera
 12 marzo
 Tonga
@@ -787,6 +922,30 @@ Entrata in vigore
 
 1994
 1998
+
+14 luglio
+22 luglio
+
+1996
+1998
+
+1998
+2001
+1994
+1998
+
+22 luglio
+14 settembre
+14 luglio
+22 luglio
+
+1998
+2001
+1996
+1998
+
+1994
+1998
 1998
 1994
 1994
@@ -810,19 +969,16 @@ Entrata in vigore
 22 luglio
 
 1998
-1998
-
-1998
-
-22 luglio
-
 1998
 
 1998
 2001 A
 1999
+2004 A
 2001 A
 2002 A
+2005 A
+2005
 1992
 1995
 1993
@@ -833,8 +989,11 @@ Entrata in vigore
 22 luglio
 18 maggio
 25 maggio
+7 ottobre
 26 luglio
 19 marzo
+23 dicembre
+27 gennaio
 14 luglio
 19 dicembre
 14 luglio
@@ -845,8 +1004,11 @@ Entrata in vigore
 1998
 2002
 2000
+2005
 2002
 2003
+2006
+2006
 1996
 1996
 1996
@@ -855,15 +1017,14 @@ Entrata in vigore
 2000
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni i non sono pubblicate nella RU. I testi inglesi si possono consultare sul Sito Internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 od ottenere presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
-Dal 29 mag. 1997 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
-è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 5 giu. 1997, la Convenzione è applicabile anche
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo inglese può essere
+consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese de 5 giugno 1997, la Convenzione è applicabile anche
 alla RAS Hong Kong dal 1° lug. 1997.
-La Convenzione vale per il Regno in Europa.
+La Conv. vale per il Regno in Europa.
 
 13
 
