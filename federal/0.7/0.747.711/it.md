@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20050630/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20050630-it-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20071219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 28 settembre 19922
 Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
 Entrato in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 6 settembre 2005)
+(Stato 19 dicembre 2007)
 
 Gli Stati Parti del presente Protocollo,
 essendo Parti della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -48,7 +48,7 @@ RU 1993 1923; FF 1992 II 1313
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909)
+Art. 1 lett. b del DF del 28 sett. 1992 (RU 1993 1909).
 3
 RS 0.747.71
 
@@ -254,7 +254,7 @@ RS 0.120
 
 Navigazione
 
-Campo d’applicazione il 30 giugno 2005
+Campo d'applicazione il 19 dicembre 20075
 Stati partecipanti
 
 Ratifica
@@ -263,37 +263,223 @@ Adesione (A)
 Afghanistan
 Albania
 Argentina
+Armenia
 Australia
 Austria
 Azerbaigian
+Bahamas
+Bahrein
+Bangladesh
 Barbados
 Belarus
 Belgio
 Bolivia
 Bosnia e Erzegovina
 Botswana
+Brasile*
 Brunei
 Bulgaria
 Burkina Faso
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Cipro
 Corea (Sud)
 Costa Rica
+Croazia
 Cuba*
 Danimarca*
 Dominica
 Ecuador
 Egitto*
 El Salvador
+Emirati Arabi Uniti*
 Estonia
 Filippine
+
+23 settembre
+19 giugno
+26 novembre
+8 giugno
+19 febbraio
+28 dicembre
+26 gennaio
+25 ottobre
+21 ottobre
+9 giugno
+6 maggio
+4 dicembre
+11 aprile
+13 febbraio
+28 luglio
+14 settembre
+25 ottobre
+4 dicembre
+8 luglio
+15 gennaio
+18 giugno
+3 gennaio
+10 dicembre
+22 aprile
+20 agosto
+2 febbraio
+10 giugno
+25 marzo
+18 marzo
+20 novembre
+25 agosto
+12 ottobre
+10 marzo
+8 gennaio
+7 dicembre
+15 settembre
+28 gennaio
+6 gennaio
+
+5
+
+6
+
+Entrata in vigore
+
+2003 A
+2002 A
+2003
+2005 A
+1993 A
+1989 A
+2004 A
+2005
+2005 A
+2005 A
+1994 A
+2002 A
+2005
+2002 A
+2003 A
+2000 A
+2005
+2003
+1999
+2004 A
+1993
+2003 A
+2004
+1994
+1991
+2000 A
+2003
+2003
+2005 A
+2001 A
+1995
+2004 A
+2003 A
+1993
+2000 A
+2005 A
+2004 A
+2004
+
+22 dicembre
+17 settembre
+24 febbraio
+6 settembre
+20 maggio
+1° marzo
+25 aprile
+23 gennaio
+19 gennaio
+7 settembre
+4 agosto
+4 marzo
+10 luglio
+14 maggio
+26 ottobre
+13 dicembre
+23 gennaio
+3 marzo
+6 ottobre
+14 aprile
+16 settembre
+3 aprile
+10 marzo
+21 luglio
+1° marzo
+2 maggio
+8 settembre
+23 giugno
+16 novembre
+18 febbraio
+23 novembre
+10 gennaio
+8 giugno
+8 aprile
+7 marzo
+14 dicembre
+27 aprile
+5 aprile
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE http://www.dfae.admin.ch/trattati.
+
+2003
+2002
+2004
+2005
+1993
+1992
+2004
+2006
+2006
+2005
+1994
+2003
+2005
+2002
+2003
+2000
+2006
+2004
+1999
+2004
+1993
+2003
+2005
+1994
+1992
+2000
+2003
+2003
+2005
+2002
+1995
+2005
+2003
+1993
+2001
+2005
+2004
+2004
+
+Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
+
+0.747.711
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Entrata in vigore
+
 Finlandia
 Francia*
 Germania
 Ghana
+Giamaica*
 Giappone
 Gibuti
 Giordania
@@ -303,194 +489,6 @@ Guinea
 Guinea equatoriale
 Guyana
 Honduras
-
-23 settembre
-19 giugno
-26 novembre
-19 febbraio
-28 dicembre
-26 gennaio
-6 maggio
-4 dicembre
-11 aprile
-13 febbraio
-28 luglio
-14 settembre
-4 dicembre
-8 luglio
-15 gennaio
-18 giugno
-3 gennaio
-22 aprile
-20 agosto
-2 febbraio
-10 giugno
-25 marzo
-20 novembre
-25 agosto
-12 ottobre
-10 marzo
-8 gennaio
-7 dicembre
-28 gennaio
-6 gennaio
-28 aprile
-2 dicembre
-6 novembre
-1° novembre
-24 aprile
-9 giugno
-2 luglio
-11 giugno
-9 gennaio
-1° febbraio
-14 gennaio
-30 gennaio
-17 maggio
-
-6
-
-Entrata in vigore
-
-2003 A
-2002 A
-2003
-1993 A
-1989 A
-2004 A
-1994 A
-2002 A
-2005
-2002 A
-2003 A
-2000 A
-2003
-1999
-2004 A
-1993
-2003 A
-1994
-1991
-2000 A
-2003
-2003
-2001 A
-1995
-2004 A
-2003 A
-1993
-2000 A
-2004 A
-2004
-2000 A
-1991
-1990 A
-2002 A
-1998 A
-2004 A
-2004
-1993
-2002 A
-2005 A
-2004 A
-2003 A
-2005 A
-
-22 dicembre
-17 settembre
-24 febbraio
-20 maggio
-1° marzo
-25 aprile
-4 agosto
-4 marzo
-10 luglio
-14 maggio
-26 ottobre
-13 dicembre
-3 marzo
-6 ottobre
-14 aprile
-16 settembre
-3 aprile
-21 luglio
-1° marzo
-2 maggio
-8 settembre
-23 giugno
-18 febbraio
-23 novembre
-10 gennaio
-8 giugno
-8 aprile
-7 marzo
-27 aprile
-5 aprile
-27 luglio
-1° marzo
-1° marzo
-30 gennaio
-23 luglio
-7 settembre
-30 settembre
-9 settembre
-9 aprile
-2 maggio
-13 aprile
-30 aprile
-15 agosto
-
-2003
-2002
-2004
-1993
-1992
-2004
-1994
-2003
-2005
-2002
-2003
-2000
-2004
-1999
-2004
-1993
-2003
-1994
-1992
-2000
-2003
-2003
-2002
-1995
-2005
-2003
-1993
-2001
-2004
-2004
-2000
-1992
-1992
-2003
-1998
-2004
-2004
-1993
-2002
-2005
-2004
-2003
-2005
-
-Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
 India
 Irlanda
 Islanda
@@ -498,6 +496,7 @@ Isole Marshall
 Italia
 Kazakstan
 Kenya
+Kiribati
 Kuwait
 Lettonia
 Libano
@@ -505,14 +504,180 @@ Liberia
 Libia
 Liechtenstein
 Lituania
+Macedonia
 Mali
 Malta
 Marocco
 Maurizio
 Messico*
+Moldova*
 Monaco
+Mongolia
 Mozambico
 Myanmar
+Namibia
+Nauru
+Nicaragua
+
+28 aprile
+2000 A
+2 dicembre 1991
+6 novembre 1990 A
+1° novembre 2002 A
+19 agosto
+2005
+24 aprile
+1998 A
+9 giugno
+2004 A
+2 luglio
+2004
+11 giugno
+1993
+9 gennaio
+2002 A
+1° febbraio 2005 A
+14 gennaio
+2004 A
+30 gennaio
+2003 A
+17 maggio
+2005 A
+15 ottobre
+1999 A
+10 settembre 2004 A
+28 maggio
+2002 A
+16 ottobre
+1995 A
+26 gennaio
+1990
+24 novembre 2003 A
+21 gennaio
+2002 A
+17 novembre 2005 A
+30 giugno
+2003 A
+4 dicembre 2002 A
+16 dicembre 1994 A
+5 ottobre
+1995
+8 agosto
+2002 A
+8 novembre 2002 A
+30 gennaio
+2003 A
+5 agosto
+2007 A
+29 aprile
+2002 A
+20 novembre 2001 A
+8 gennaio
+2002
+3 agosto
+2004 A
+13 maggio
+1994 A
+11 ottobre
+2005 A
+25 gennaio
+2002 A
+22 novembre 2005 A
+8 gennaio
+2003 A
+19 settembre 2003 A
+7 settembre 2005 A
+11 agosto
+2005 A
+4 luglio
+2007 A
+
+27 luglio
+2000
+1° marzo
+1992
+1° marzo
+1992
+30 gennaio
+2003
+17 novembre 2005
+23 luglio
+1998
+7 settembre 2004
+30 settembre 2004
+9 settembre 1993
+9 aprile
+2002
+2 maggio
+2005
+13 aprile
+2004
+30 aprile
+2003
+15 agosto
+2005
+13 gennaio
+2000
+9 dicembre 2004
+26 agosto
+2002
+14 gennaio
+1996
+1° marzo
+1992
+24 febbraio
+2004
+21 aprile
+2002
+16 febbraio
+2006
+28 settembre 2003
+4 marzo
+2003
+16 marzo
+1995
+3 gennaio
+1996
+6 novembre 2002
+6 febbraio
+2003
+30 aprile
+2003
+5 novembre 2007
+28 luglio
+2002
+18 febbraio
+2002
+8 aprile
+2002
+1° novembre 2004
+11 agosto
+1994
+9 gennaio
+2006
+25 aprile
+2002
+20 febbraio
+2006
+8 aprile
+2003
+18 dicembre 2003
+6 dicembre 2005
+9 novembre 2005
+2 ottobre
+2007
+
+7
+
+0.747.711
+
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Norvegia
 Nuova Zelanda
 Oman
@@ -527,38 +692,36 @@ Portogallo
 Qatar
 Regno Unito*
 Isola di Man
-Repubblica Ceca
 Romania
 Russia
+Saint Lucia
 Saint Vincent e Grenadine
-Santa Lucia
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Siria
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia*
+Turkmenistan
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
 
-15 ottobre
-10 settembre
-28 maggio
-16 ottobre
-26 gennaio
-24 novembre
-21 gennaio
-30 giugno
-4 dicembre
-16 dicembre
-5 ottobre
-8 agosto
-8 novembre
-30 gennaio
-29 aprile
-20 novembre
-8 gennaio
-3 agosto
-13 maggio
-25 gennaio
-8 gennaio
-19 settembre
 18 aprile
 10 giugno
 24 settembre
@@ -573,42 +736,40 @@ Siria
 18 settembre
 3 maggio
 8 febbraio
-10 dicembre
 2 giugno
 4 maggio
-9 ottobre
 20 maggio
+9 ottobre
 24 gennaio
 9 agosto
 2 marzo
 24 marzo
+8 dicembre
+18 luglio
+7 luglio
+6 dicembre
+8 luglio
+22 maggio
+13 settembre
+12 marzo
+17 aprile
+12 agosto
+10 marzo
+6 dicembre
+27 luglio
+6 marzo
+6 marzo
+8 giugno
+21 aprile
+9 novembre
+10 agosto
+25 settembre
+18 febbraio
 
-0.747.711
+8
 
 Entrata in vigore
 
-1999 A
-2004 A
-2002 A
-1995 A
-1990
-2003 A
-2002 A
-2003 A
-2002 A
-1994 A
-1995
-2002 A
-2002 A
-2003 A
-2002 A
-2001 A
-2002
-2004 A
-1994 A
-2002 A
-2003 A
-2003 A
 1991
 1999
 1990 A
@@ -623,38 +784,36 @@ Entrata in vigore
 2003 A
 1991
 1999
-2004
 1993 A
 2001
-2001 A
 2004 A
+2001 A
 1989
 2004 A
 2005 A
 2003 A
+2000 A
+2003 A
+1989
+1994
+2005 A
+2000 A
+1990
+1993
+2003 A
+2005 A
+2003 A
+2002 A
+1989 A
+1998 A
+1998
+1999 A
+1994
+1989
+2001 A
+2000 A
+1999 A
 
-13 gennaio
-9 dicembre
-26 agosto
-14 gennaio
-1° marzo
-24 febbraio
-21 aprile
-28 settembre
-4 marzo
-16 marzo
-3 gennaio
-6 novembre
-6 febbraio
-30 aprile
-28 luglio
-18 febbraio
-8 aprile
-1° novembre
-11 agosto
-25 aprile
-8 aprile
-18 dicembre
 1° marzo
 8 settembre
 1° marzo
@@ -669,152 +828,24 @@ Entrata in vigore
 17 dicembre
 1° marzo
 7 maggio
-10 marzo
 31 agosto
 2 agosto
-7 gennaio
 18 agosto
+7 gennaio
 1° marzo
 7 novembre
 31 maggio
 22 marzo
-
-2000
-2004
-2002
-1996
-1992
-2004
-2002
-2003
-2003
-1995
-1996
-2002
-2003
-2003
-2002
-2002
-2002
-2004
-1994
-2002
-2003
-2003
-1992
-1999
-1992
-1992
-2000
-2002
-2002
-2005
-2001
-1992
-1996
-2003
-1992
-1999
-2005
-1993
-2001
-2002
-2004
-1992
-2004
-2005
-2003
-7
-
-0.747.711
-
-Navigazione
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Sudan
-Svezia
-Svizzera
-Swaziland
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia*
-Turkmenistan
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Vietnam
-Yemen
-
-8 dicembre
-18 luglio
-7 luglio
-6 dicembre
-22 maggio
-13 settembre
-12 marzo
-17 aprile
-10 marzo
-6 dicembre
-27 luglio
-6 marzo
-6 marzo
-8 giugno
-21 aprile
-9 novembre
-10 agosto
-25 settembre
-18 febbraio
-12 luglio
-30 giugno
-
-*
-
-8
-
-Entrata in vigore
-
-2000 A
-2003 A
-1989
-1994
-2000 A
-1990
-1993
-2003 A
-2003 A
-2002 A
-1989 A
-1998 A
-1998
-1999 A
-1994
-1989
-2001 A
-2000 A
-1999 A
-2002 A
-2000 A
-
 8 marzo
 16 ottobre
 1° marzo
 6 marzo
+6 ottobre
 20 agosto
 1° marzo
 10 giugno
 16 luglio
+10 novembre
 8 giugno
 6 marzo
 1° marzo
@@ -826,17 +857,39 @@ Entrata in vigore
 8 novembre
 24 dicembre
 19 maggio
-10 ottobre
-28 settembre
 
+1992
+1999
+1992
+1992
+2000
+2002
+2002
+2005
+2001
+1992
+1996
+2003
+1992
+1999
+1993
+2001
+2004
+2002
+1992
+2004
+2005
+2003
 2000
 2003
 1992
 1995
+2005
 2000
 1992
 1993
 2003
+2005
 2003
 2003
 1992
@@ -848,10 +901,45 @@ Entrata in vigore
 2001
 2000
 1999
+
+Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vietnam
+Yemen
+
+12 luglio
+30 giugno
+
+*
+
+0.747.711
+
+Entrata in vigore
+
+2002 A
+2000 A
+
+10 ottobre
+28 settembre
+
 2002
 2000
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO):
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazione e obiezioni non sono pubblicate nella RU. Il testo inglese può
+essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione
+marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+9
+
+0.747.711
+
+10
+
+Navigazione
