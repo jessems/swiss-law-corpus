@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989"
 lang: "de"
-version: "2004-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20041116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20041116-de-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,18 +20,15 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 Inkrafttreten für die Schweiz am 14. Juli 1996
 
-(Stand am 15. März 2005)
+(Stand am 19. Dezember 2007)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in der Erkenntnis, dass es wünschenswert ist, durch eine Übereinkunft einheitliche
 internationale Regeln für Bergungsmassnahmen festzulegen,
 in Anbetracht dessen, dass wichtige neue Umstände, insbesondere die zunehmende
-Sorge um den Schutz der Umwelt, die Notwendigkeit der Überarbeitung der internationalen Regeln deutlich gemacht haben, die gegenwärtig in dem am
-23. September 19103 in Brüssel beschlossenen Übereinkommen zur einheitlichen
-Feststellung einzelner Regeln über die Hilfeleistung und Bergung in Seenot enthalten sind,
+Sorge um den Schutz der Umwelt, die Notwendigkeit der Überarbeitung der internationalen Regeln deutlich gemacht haben, die gegenwärtig in dem am 23. September 19103 in Brüssel beschlossenen Übereinkommen zur einheitlichen Feststellung einzelner Regeln über die Hilfeleistung und Bergung in Seenot enthalten sind,
 eingedenk des bedeutenden Beitrags, den wirksame und rechtzeitige Bergungsmassnahmen zur Sicherheit von in Gefahr befindlichen Schiffen und anderen Vermögensgegenständen und zum Schutz der Umwelt leisten können,
-überzeugt von der Notwendigkeit sicherzustellen, dass ausreichende Anreize für
-diejenigen vorhanden sind, die für in Gefahr befindliche Schiffe und andere Vermögensgegenstände Bergungsmassnahmen unternehmen –
+überzeugt von der Notwendigkeit sicherzustellen, dass ausreichende Anreize für diejenigen vorhanden sind, die für in Gefahr befindliche Schiffe und andere Vermögensgegenstände Bergungsmassnahmen unternehmen –
 sind wie folgt übereingekommen:
 
 Kapitel I
@@ -49,6 +46,11 @@ bedeutet Bergungsmassnahme jede Handlung oder Tätigkeit, die unternommen wird, 
 sich in schiffbaren oder sonstigen Gewässern in Gefahr befinden, Hilfe zu
 leisten;
 
+b)
+
+bedeutet Schiff jedes See- oder Binnenschiff oder schwimmende Gerät oder
+jedes schwimmfähige Bauwerk;
+
 AS 1996 1635; BBl 1992 II 1561
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -62,12 +64,7 @@ SR 0.747.363.2
 
 0.747.363.4
 
-Seeschiffahrt
-
-b)
-
-bedeutet Schiff jedes See- oder Binnenschiff oder schwimmende Gerät oder
-jedes schwimmfähige Bauwerk;
+Seeschifffahrt
 
 c)
 
@@ -86,7 +83,7 @@ nach diesem Übereinkommen geschuldet werden;
 
 f)
 
-bedeutet Organisation die Internationale Seeschiffahrts-Organisation;
+bedeutet Organisation die Internationale Seeschifffahrts-Organisation;
 
 g)
 
@@ -96,28 +93,32 @@ Art. 2
 
 Anwendung des Übereinkommens
 
-Dieses Übereinkommen ist anzuwenden, wenn in einem Vertragsstaat ein gerichtliches oder schiedsgerichtliches Verfahren anhängig gemacht wird, das sich auf Regelungsgegenstände des Übereinkommens bezieht.
+Dieses Übereinkommen ist anzuwenden, wenn in einem Vertragsstaat ein gerichtliches oder schiedsgerichtliches Verfahren anhängig gemacht wird, das sich auf
+Regelungsgegenstände des Übereinkommens bezieht.
 Art. 3
 
 Plattformen und Bohreinrichtungen
 
 Dieses Übereinkommen ist auf feste oder schwimmende Plattformen oder der Küste
 vorgelagerte bewegliche Bohreinrichtungen nicht anzuwenden, wenn sich diese
-Plattformen oder Einrichtungen zur Erforschung, Ausbeutung oder Gewinnung mineralischer Ressourcen des Meeresbodens vor Ort im Einsatz befinden.
+Plattformen oder Einrichtungen zur Erforschung, Ausbeutung oder Gewinnung
+mineralischer Ressourcen des Meeresbodens vor Ort im Einsatz befinden.
 Art. 4
 
 Staatsschiffe
 
 1. Dieses Übereinkommen ist unbeschadet des Artikels 5 auf einem Staat gehörende
 oder von ihm betriebene Kriegsschiffe oder sonstige nicht Handelszwecken dienende Schiffe, die im Zeitpunkt der Bergungsmassnahmen nach den allgemein anerkannten Grundsätzen des Völkerrechts Staatenimmunität geniessen, nicht anzuwenden, sofern dieser Staat nicht etwas anderes beschliesst.
-2. Beschliesst ein Vertragsstaat, dieses Übereinkommen auf seine Kriegsschiffe oder
-andere in Absatz 1 bezeichnete Schiffe anzuwenden, so hat er dies dem Generalsekretär unter Angabe der Bedingungen einer solchen Anwendung zu notifizieren.
+2. Beschliesst ein Vertragsstaat, dieses Übereinkommen auf seine Kriegsschiffe
+oder andere in Absatz 1 bezeichnete Schiffe anzuwenden, so hat er dies dem Generalsekretär unter Angabe der Bedingungen einer solchen Anwendung zu notifizieren.
 Art. 5
 
 Behördlich überwachte Bergungsmassnahmen
 
 1. Dieses Übereinkommen lässt die Bestimmungen des innerstaatlichen Rechts oder
 internationaler Übereinkommen über behördliche oder behördlich überwachte Bergungsmassnahmen unberührt.
+2. Jedoch stehen Bergern, die solche Bergungsmassnahmen durchführen, die Rechte
+und Rechtsbehelfe zu, die dieses Übereinkommen für Bergungsmassnahmen vorsieht.
 
 2
 
@@ -125,11 +126,9 @@ internationaler Übereinkommen über behördliche oder behördlich überwachte B
 
 Bergung
 
-2. Jedoch stehen Bergern, die solche Bergungsmassnahmen durchführen, die Rechte
-und Rechtsbehelfe zu, die dieses Übereinkommen für Bergungsmassnahmen vorsieht.
-3. Inwieweit die in diesem Übereinkommen vorgesehenen Rechte und Rechtsbehelfe
-einer zur Durchführung von Bergungsmassnahmen verpflichteten Behörde zustehen,
-wird durch das Recht des Staates bestimmt, in dem sich diese Behörde befindet.
+3. Inwieweit die in diesem Übereinkommen vorgesehenen Rechte und Rechtsbehelfe einer zur Durchführung von Bergungsmassnahmen verpflichteten Behörde
+zustehen, wird durch das Recht des Staates bestimmt, in dem sich diese Behörde
+befindet.
 Art. 6
 
 Bergungsverträge
@@ -143,7 +142,8 @@ Art. 7
 
 Nichtigerklärung und Abänderung von Verträgen
 
-Ein Vertrag oder einzelne seiner Bestimmungen können für nichtig erklärt oder abgeändert werden,
+Ein Vertrag oder einzelne seiner Bestimmungen können für nichtig erklärt oder
+abgeändert werden,
 a)
 
 wenn der Vertrag infolge unzulässiger Beeinflussung oder unter dem Einfluss der Gefahr eingegangen worden ist und seine Bestimmungen unbillig
@@ -181,14 +181,15 @@ d)
 das Eingreifen anderer Berger hinzunehmen, wenn er von dem Kapitän oder
 dem Eigentümer des Schiffes oder der sonstigen Vermögensgegenstände, die
 sich in Gefahr befinden, vernünftigerweise darum ersucht wird, jedoch mit
+der Massgabe, dass die Höhe seines Bergelohns nicht beeinträchtigt wird,
+wenn sich ein solches Ersuchen als nicht vernünftig erweisen sollte.
+
 3
 
 0.747.363.4
 
-Seeschiffahrt
+Seeschifffahrt
 
-der Massgabe, dass die Höhe seines Bergelohns nicht beeinträchtigt wird,
-wenn sich ein solches Ersuchen als nicht vernünftig erweisen sollte.
 2. Der Eigentümer und der Kapitän des Schiffes oder der Eigentümer der sonstigen
 Vermögensgegenstände, die sich in Gefahr befinden, sind gegenüber dem Berger
 verpflichtet,
@@ -210,9 +211,9 @@ Rechte der Küstenstaaten
 
 Dieses Übereinkommen berührt nicht das Recht des betroffenen Küstenstaats, in
 Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts für
-seine Küste oder in bezug auf verwandte Interessen Massnahmen zum Schutz vor
+seine Küste oder in Bezug auf verwandte Interessen Massnahmen zum Schutz vor
 Verschmutzung oder drohender Verschmutzung zu treffen, die sich aus einem Seeunfall oder aus damit zusammenhängenden Handlungen ergibt, von denen bei vernünftiger Betrachtungsweise schädliche Auswirkungen erheblichen Ausmasses zu
-erwarten sind, und zwar einschliesslich des Rechts eines Küstenstaats, in bezug auf
+erwarten sind, und zwar einschliesslich des Rechts eines Küstenstaats, in Bezug auf
 Bergungsmassnahmen Weisungen zu erteilen.
 Art. 10
 
@@ -268,7 +269,7 @@ der Wert des geborgenen Schiffes und der sonstigen geborgenen Vermögensgegenst�
 
 b)
 
-die Sachkunde und die Anstrengungen der Berger in bezug auf die Verhütung oder Begrenzung von Umweltschäden;
+die Sachkunde und die Anstrengungen der Berger in Bezug auf die Verhütung oder Begrenzung von Umweltschäden;
 
 c)
 
@@ -280,13 +281,14 @@ Art und Erheblichkeit der Gefahr;
 
 e)
 
-die Sachkunde und die Anstrengungen der Berger in bezug auf die Bergung
+die Sachkunde und die Anstrengungen der Berger in Bezug auf die Bergung
 des Schiffes und der sonstigen Vermögensgegenstände sowie die Rettung
 von Menschenleben;
 
 f)
 
-die von den Bergern aufgewendete Zeit sowie die ihnen entstandenen Unkosten und Verluste;
+die von den Bergern aufgewendete Zeit sowie die ihnen entstandenen
+Unkosten und Verluste;
 
 g)
 
@@ -316,7 +318,7 @@ erheben, unberührt.
 
 0.747.363.4
 
-Seeschiffahrt
+Seeschifffahrt
 
 3. Der Bergelohn ohne die möglicherweise zu entrichtenden Zinsen und erstattungsfähigen Verfahrenskosten darf den Wert des geborgenen Schiffes und der
 sonstigen geborgenen Vermögensgegenstände nicht übersteigen.
@@ -324,16 +326,15 @@ Art. 14
 
 Sondervergütung
 
-1. Hat der Berger für ein Schiff, das als solches oder durch seine Ladung eine Gefahr
-für die Umwelt darstellte, Bergungsmassnahmen durchgeführt und hat er nicht einen
-Bergelohn nach Artikel 13 erlangt, der mindestens der nach dem vorliegenden
+1. Hat der Berger für ein Schiff, das als solches oder durch seine Ladung eine Gefahr für die Umwelt darstellte, Bergungsmassnahmen durchgeführt und hat er nicht
+einen Bergelohn nach Artikel 13 erlangt, der mindestens der nach dem vorliegenden
 Artikel zu berechnenden Sondervergütung entspricht, so kann er von dem Schiffseigentümer eine den nachstehend bezeichneten Unkosten entsprechende Sondervergütung verlangen.
 2. Hat der Berger unter den in Absatz 1 dargelegten Umständen durch seine Bergungsmassnahmen einen Umweltschaden verhütet oder begrenzt, so kann die nach
 Absatz 1 von dem Eigentümer an den Berger zu zahlende Sondervergütung um bis
 zu 30 v. H. der dem Berger entstandenen Unkosten erhöht werden. Das Gericht kann
 eine solche Sondervergütung aber auch, wenn es dies für billig und gerecht erachtet,
-unter Berücksichtigung der in Artikel 13 Absatz 1 dargelegten massgeblichen Kriterien weiter erhöhen, doch darf die Erhöhung insgesamt keinesfalls mehr als 100
-v. H. der dem Berger entstandenen Unkosten betragen.
+unter Berücksichtigung der in Artikel 13 Absatz 1 dargelegten massgeblichen Kriterien weiter erhöhen, doch darf die Erhöhung insgesamt keinesfalls mehr als
+100 v. H. der dem Berger entstandenen Unkosten betragen.
 3. Im Sinn der Absätze 1 und 2 bedeutet Unkosten des Bergers die von ihm im
 Rahmen der Bergungsmassnahmen vernünftigerweise aufgewendeten Auslagen
 sowie einen angemessenen Betrag für Ausrüstung und Personal, die tatsächlich und
@@ -343,15 +344,16 @@ sind.
 4. Die gesamte Sondervergütung nach diesem Artikel ist nur zu zahlen, wenn und
 soweit sie den Bergelohn übersteigt, den der Berger nach Artikel 13 zu erlangen
 vermag.
-5. Hat der Berger nachlässig gehandelt und es dadurch versäumt, Umweltschäden zu
-verhüten oder zu begrenzen, so kann ihm die nach diesem Artikel geschuldete Sondervergütung ganz oder teilweise versagt werden.
+5. Hat der Berger nachlässig gehandelt und es dadurch versäumt, Umweltschäden
+zu verhüten oder zu begrenzen, so kann ihm die nach diesem Artikel geschuldete
+Sondervergütung ganz oder teilweise versagt werden.
 6. Dieser Artikel lässt Rückgriffsrechte des Schiffseigentümers unberührt.
 Art. 15
 
 Aufteilung zwischen Bergern
 
-1. Die Aufteilung eines Bergelohns nach Artikel 13 zwischen Bergern erfolgt auf der
-Grundlage der in jenem Artikel dargelegten Kriterien.
+1. Die Aufteilung eines Bergelohns nach Artikel 13 zwischen Bergern erfolgt auf
+der Grundlage der in jenem Artikel dargelegten Kriterien.
 2. Die Aufteilung zwischen dem Eigentümer, dem Kapitän und anderen im Dienst
 eines bergenden Schiffes stehenden Personen wird durch das Recht der Flagge des
 Schiffes bestimmt. Ist die Bergung nicht von einem Schiff aus durchgeführt worden,
@@ -391,8 +393,8 @@ Art. 19
 Verbot von Bergungsmassnahmen
 
 Leistungen, die gegen das ausdrückliche und vernünftige Verbot des Eigentümers
-oder Kapitäns des Schiffes oder des Eigentümers eines sonstigen in Gefahr befindlichen Vermögensgegenstands, der sich nicht an Bord des Schiffes befindet oder befunden hat, erbracht werden, begründen keinen Anspruch auf Zahlung nach diesem
-Übereinkommen.
+oder Kapitäns des Schiffes oder des Eigentümers eines sonstigen in Gefahr befindlichen Vermögensgegenstands, der sich nicht an Bord des Schiffes befindet oder
+befunden hat, erbracht werden, begründen keinen Anspruch auf Zahlung nach diesem Übereinkommen.
 
 Kapitel IV
 
@@ -416,12 +418,13 @@ Kosten eine ausreichende Sicherheit leisten.
 
 0.747.363.4
 
-Seeschiffahrt
+Seeschifffahrt
 
 2. Der Eigentümer des geborgenen Schiffes hat unbeschadet des Absatzes 1 nach
 besten Kräften sicherzustellen, dass die Eigentümer der Ladung für die gegen sie
 gerichteten Forderungen einschliesslich Zinsen und Kosten eine ausreichende Sicherheit leisten, bevor die Ladung freigegeben wird.
-3. Das geborgene Schiff und die sonstigen geborgenen Vermögensgegenstände dürfen von dem Hafen oder Ort, den sie nach Abschluss der Bergungsmassnahmen zuerst erreicht haben, nicht ohne Zustimmung des Bergers entfernt werden, solange
+3. Das geborgene Schiff und die sonstigen geborgenen Vermögensgegenstände dürfen von dem Hafen oder Ort, den sie nach Abschluss der Bergungsmassnahmen
+zuerst erreicht haben, nicht ohne Zustimmung des Bergers entfernt werden, solange
 nicht für dessen Forderung hinsichtlich des betreffenden Schiffes oder Vermögensgegenstands eine ausreichende Sicherheit geleistet worden ist.
 Art. 22
 
@@ -437,7 +440,8 @@ Art. 23
 Verjährung
 
 1. Jeder Anspruch auf Zahlung nach diesem Übereinkommen verjährt, wenn nicht
-innerhalb von zwei Jahren ein gerichtliches oder schiedsgerichtliches Verfahren anhängig gemacht wird. Die Verjährungsfrist beginnt mit dem Tag, an dem die Bergungsmassnahmen abgeschlossen worden sind.
+innerhalb von zwei Jahren ein gerichtliches oder schiedsgerichtliches Verfahren
+anhängig gemacht wird. Die Verjährungsfrist beginnt mit dem Tag, an dem die Bergungsmassnahmen abgeschlossen worden sind.
 2. Während des Laufs der Verjährungsfrist kann derjenige, der in Anspruch genommen wird, diese Frist jederzeit durch eine Erklärung gegenüber dem Anspruchsteller verlängern. Die Frist kann in gleicher Weise weiter verlängert werden.
 3. Der Rückgriff eines Haftenden kann auch nach Ablauf der in den Absätzen 1 und
 2 bestimmten Verjährungsfrist innerhalb der Frist erfolgen, die das Recht des Staates
@@ -455,7 +459,7 @@ Staatseigene Ladung
 Dieses Übereinkommen darf ohne Zustimmung des Eigentümerstaats nicht als
 Grundlage für ein Verfahren zur Beschlagnahme, Sicherungsbeschlagnahme oder
 Zurückbehaltung von staatseigener nichtgewerblicher Ladung, die im Zeitpunkt der
-Bergungsmassnahmen nach den allgemein anerkannten Grundsätzen des Völkerrechts Staatenimmunität geniesst, oder für ein dingliches Verfahren in bezug auf
+Bergungsmassnahmen nach den allgemein anerkannten Grundsätzen des Völkerrechts Staatenimmunität geniesst, oder für ein dingliches Verfahren in Bezug auf
 solche Ladung herangezogen werden.
 8
 
@@ -467,7 +471,9 @@ Art. 26
 
 Ladung für humanitäre Zwecke
 
-Dieses Übereinkommen darf nicht als Grundlage für eine Beschlagnahme, Sicherungsbeschlagnahme oder Zurückbehaltung von Ladung, die ein Staat für humanitäre Zwecke spendet, herangezogen werden, wenn sich ein solcher Staat bereit erklärt hat, die im Hinblick auf diese Ladung erbrachten Bergungsleistungen zu bezahlen.
+Dieses Übereinkommen darf nicht als Grundlage für eine Beschlagnahme, Sicherungsbeschlagnahme oder Zurückbehaltung von Ladung, die ein Staat für humanitäre Zwecke spendet, herangezogen werden, wenn sich ein solcher Staat bereit
+erklärt hat, die im Hinblick auf diese Ladung erbrachten Bergungsleistungen zu
+bezahlen.
 Art. 27
 
 Veröffentlichung von Schiedssprüchen
@@ -516,17 +522,18 @@ Art. 30
 
 Vorbehalte
 
-1. Jeder Staat kann sich im Zeitpunkt der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder des Beitritts das Recht vorbehalten, dieses Übereinkommen nicht anzuwenden,
+1. Jeder Staat kann sich im Zeitpunkt der Unterzeichnung, der Ratifikation, der
+Annahme, der Genehmigung oder des Beitritts das Recht vorbehalten, dieses Übereinkommen nicht anzuwenden,
 
 9
 
 0.747.363.4
 
-Seeschiffahrt
+Seeschifffahrt
 
 a)
 
-wenn die Bergungsmassnahmen in Binnenwässern stattfinden und alle beteiligten Schiffe zur Schiffahrt auf Binnengewässern bestimmt sind;
+wenn die Bergungsmassnahmen in Binnenwässern stattfinden und alle beteiligten Schiffe zur Schifffahrt auf Binnengewässern bestimmt sind;
 
 b)
 
@@ -557,7 +564,8 @@ Kündigung
 
 1. Dieses Übereinkommen kann von jedem Vertragsstaat nach Ablauf eines Jahres
 seit dem Zeitpunkt, in dem es für ihn in Kraft getreten ist, jederzeit gekündigt werden.
-2. Die Kündigung erfolgt durch Hinterlegung einer Kündigungsurkunde beim Generalsekretär.
+2. Die Kündigung erfolgt durch Hinterlegung einer Kündigungsurkunde beim
+Generalsekretär.
 3. Die Kündigung wird nach Ablauf eines Jahres oder eines in der Kündigungsurkunde genannten längeren Zeitabschnitts nach Eingang der Kündigungsurkunde
 beim Generalsekretär wirksam.
 Art. 32
@@ -586,8 +594,7 @@ Depositar
 2. Der Generalsekretär
 a)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
 i) von jeder weiteren Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde unter Angabe
 des Zeitpunkts;
 ii) vom Zeitpunkt des Inkrafttretens dieses Übereinkommens;
@@ -601,8 +608,12 @@ b)
 übermittelt allen Staaten, die dieses Übereinkommen unterzeichnet haben
 oder ihm beigetreten sind, beglaubigte Abschriften des Übereinkommens.
 
-3. Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Depositar dem Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen4.
-Art. 34 Sprachen
+3. Sobald dieses Übereinkommen in Kraft tritt, übermittelt der Depositar dem
+Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen4.
+Art. 34
+
+Sprachen
+
 Dieses Übereinkommen ist in einer Urschrift in arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut
 gleichermassen verbindlich ist.
@@ -618,9 +629,9 @@ SR 0.120
 
 0.747.363.4
 
-Seeschiffahrt
+Seeschifffahrt
 
-Geltungsbereich des Übereinkommens am 16. November 2004
+Geltungsbereich des Übereinkommens am 19. Dezember 20075
 Vertragsstaaten
 
 Ratifikation
@@ -629,11 +640,13 @@ Beitritt (B)
 Ägypten
 Australien*
 Belgien
+Bulgarien*
 China*
 Hongkong* a
 Dänemark
 Deutschland*
 Dominica
+Ecuador*
 Estland*
 Frankreich*
 Georgien
@@ -648,6 +661,7 @@ Italien
 Jordanien
 Kanada*
 Kenia
+Kongo (Brazzaville)
 Kroatien*
 Lettland
 Litauen*
@@ -660,24 +674,20 @@ Niederlande* b
 Nigeria
 Norwegen*
 Oman
+Polen
 Rumänien
 Russland*
-Saudi-Arabien*
-Schweden*
-Schweiz
-Sierra Leone
-Syrien*
-Tonga
-Tunesien*
 
 14. März
 8. Januar
 30. Juni
+14. März
 30. März
 5. Juni
 30. Mai
 8. Oktober
 31. August
+16. Februar
 31. Juli
 21. Dezember
 25. August
@@ -692,6 +702,7 @@ Tunesien*
 3. Oktober
 14. November
 21. Juli
+7. September
 10. September
 17. März
 15. November
@@ -704,28 +715,26 @@ Tunesien*
 11. Oktober
 3. Dezember
 14. Oktober
+16. Dezember
 18. Mai
 25. Mai
-16. Dezember
-19. Dezember
-12. März
-26. Juli
-19. März
-18. September
-5. Mai
+
+5
 
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
 1991 B
 1997 B
 2004 B
+2005 B
 1994 B
 1997
 1995
 2001
 2001 B
+2005 B
 2001 B
 2001 B
 1995 B
@@ -740,6 +749,7 @@ In-Kraft-Treten
 1995 B
 1994
 1999 B
+2004 B
 1998 B
 1999 B
 1999 B
@@ -752,24 +762,20 @@ In-Kraft-Treten
 1990
 1996
 1991 B
+2005
 2001 B
 1999
-1991 B
-1995
-1993
-2001 B
-2002 B
-2003 B
-1999 B
 
 14. Juli
 8. Januar
 30. Juni
+14. März
 14. Juli
 1. Juli
 14. Juli
 8. Oktober
 31. August
+16. Februar
 31. Juli
 21. Dezember
 25. August
@@ -784,6 +790,7 @@ In-Kraft-Treten
 3. Oktober
 14. Juli
 21. Juli
+7. September
 10. September
 17. März
 15. November
@@ -796,24 +803,20 @@ In-Kraft-Treten
 14. Juli
 3. Dezember
 14. Juli
+16. Dezember
 18. Mai
 25. Mai
-14. Juli
-19. Dezember
-14. Juli
-26. Juli
-19. März
-18. September
-5. Mai
 
 1996
 1998
 2005
+2006
 1996
 1997
 1996
 2002
 2002
+2006
 2002
 2002
 1996
@@ -828,6 +831,7 @@ In-Kraft-Treten
 1996
 1996
 2000
+2005
 1999
 2000
 2000
@@ -840,15 +844,12 @@ In-Kraft-Treten
 1996
 1997
 1996
+2006
 2002
 2000
-1996
-1996
-1996
-2002
-2003
-2004
-2000
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.747.363.4
 
@@ -859,6 +860,26 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Saudi-Arabien*
+16. Dezember
+Schweden*
+19. Dezember
+Schweiz
+12. März
+Sierra Leone
+26. Juli
+Slowenien
+23. Dezember
+Spanien
+27. Januar
+St. Kitts und Nevis
+7. Oktober
+Syrien*
+19. März
+Tonga
+18. September
+Tunesien*
+5. Mai
 Vanuatu
 18. Februar
 Vereinigte Arabische Emirate 4. Oktober
@@ -866,44 +887,49 @@ Vereinigte Staaten
 27. März
 Vereinigtes Königreich*
 29. September
-22. Juli
 Anguilla*
-Britische Jungferninseln*
 22. Juli
+Britische Jungferninseln* 22. Juli
 Britisches AntarktisTerritorium*
 22. Juli
 Britisches Territorium im
-22. Juli
 Indischen Ozean*
-Falkland-Inseln und abhängige Gebiete (Südgeorgien
-und Südliche SandwichInseln)*
+22. Juli
+Falkland-Inseln und
+abhängige Gebiete (Südgeorgien und Südliche
+Sandwich-Inseln)*
 29. September
 Guernsey
 14. September
 Insel Man*
 29. September
-29. September
 Jersey*
+29. September
 Kaimaninseln*
 22. Juli
 Montserrat*
 29. September
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* 22. Juli
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und
+Pitcairn)*
+22. Juli
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)*
 22. Juli
-Turks- und Caicosinseln*
-22. Juli
-*
 
-a
+Inkrafttreten
 
-b
-
-In-Kraft-Treten
-
+1991 B
+1995
+1993
+2001 B
+2005 B
+2005
+2004 B
+2002 B
+2003 B
+1999 B
 1999 B
 1993 B
 1992
@@ -911,6 +937,16 @@ In-Kraft-Treten
 1998
 1998
 
+14. Juli
+19. Dezember
+14. Juli
+26. Juli
+23. Dezember
+27. Januar
+7. Oktober
+19. März
+18. September
+5. Mai
 18. Februar
 14. Juli
 14. Juli
@@ -918,6 +954,16 @@ In-Kraft-Treten
 22. Juli
 22. Juli
 
+1996
+1996
+1996
+2002
+2006
+2006
+2005
+2003
+2004
+2000
 2000
 1996
 1996
@@ -965,30 +1011,49 @@ In-Kraft-Treten
 1998
 
 1998
-1998
 
-22. Juli
 22. Juli
 
 1998
+
+13
+
+0.747.363.4
+
+Vertragsstaaten
+
+Turks- und Caicosinseln*
+*
+
+a
+
+b
+
+14
+
+Seeschifffahrt
+
+Ratifikation
+Beitritt (B)
+
+22. Juli
+
+Inkrafttreten
+
+1998
+
+22. Juli
+
 1998
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 29. Mai 1997 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Das Übereink. gilt für das Königreich in Europa.
-
-13
-
-0.747.363.4
-
-14
-
-Seeschiffahrt

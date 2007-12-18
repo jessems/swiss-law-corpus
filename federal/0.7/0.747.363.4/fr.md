@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convention internationale de 1989 sur l'assistance, du 28 avril 1989"
 lang: "fr"
-version: "2004-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20041116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20041116-fr-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,16 +20,16 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 14 juillet 1996
 
-(Etat le 15
+(Etat le 19
 
-mars 2005)
+décembre 2007)
 
 Les Etats Parties à la présente Convention,
 reconnaissant qu’il est souhaitable de fixer par voie de convention des règles internationales uniformes concernant les opérations d’assistance,
-notant que d’importants éléments nouveaux et, en particulier, une préoccupation accrue pour la protection de l’environnement, ont démontré la nécessité de revoir les
+notant que d’importants éléments nouveaux et, en particulier, une préoccupation
+accrue pour la protection de l’environnement, ont démontré la nécessité de revoir les
 règles internationales contenues actuellement dans la Convention pour l’unification
-de certaines règles en matière d’assistance et de sauvetage maritimes, faite à
-Bruxelles le 23 septembre 19102,
+de certaines règles en matière d’assistance et de sauvetage maritimes, faite à Bruxelles le 23 septembre 19102,
 conscients de la contribution considérable que des opérations d’assistance efficaces
 et entreprises en temps utile peuvent apporter à la sécurité des navires et des autres
 biens en danger et à la protection de l’environnement,
@@ -55,7 +55,8 @@ n’importe quelles autres eaux.
 
 b)
 
-Navire signifie tout bâtiment de mer, bateau ou engin, ou toute structure capable de naviguer.
+Navire signifie tout bâtiment de mer, bateau ou engin, ou toute structure
+capable de naviguer.
 
 c)
 
@@ -109,21 +110,21 @@ Art. 4
 
 Navires appartenant à un Etat
 
-1. Sans préjudice des dispositions de l’article 5, la présente Convention ne s’applique pas aux navires de guerre ou autres navires non commerciaux appartenant à un
-Etat ou exploités par lui et ayant droit, lors des opérations d’assistance, à l’immunité
+1. Sans préjudice des dispositions de l’art. 5, la présente Convention ne s’applique
+pas aux navires de guerre ou autres navires non commerciaux appartenant à un Etat
+ou exploités par lui et ayant droit, lors des opérations d’assistance, à l’immunité
 souveraine en vertu des principes généralement reconnus du droit international, à
 moins que cet Etat n’en décide autrement.
 2. Lorsqu’un Etat Partie décide d’appliquer la Convention à ses navires de guerre ou
-autres navires décrits au paragraphe 1, il le notifie au Secrétaire général en précisant
-les modalités et les conditions de cette application.
+autres navires décrits au par. 1, il le notifie au Secrétaire général en précisant les
+modalités et les conditions de cette application.
 Art. 5
 
 Opérations d’assistance effectuées sous le contrôle
 d’autorités publiques
 
 1. La présente Convention ne porte atteinte à aucune des dispositions de la législation nationale ou d’une convention internationale relatives aux opérations d’assistance effectuées par des autorités publiques ou sous leur contrôle.
-2. Toutefois, les assistants effectuant de telles opérations sont habilités à se prévaloir
-des droits et des recours prévus par la présente Convention pour les opérations
+2. Toutefois, les assistants effectuant de telles opérations sont habilités à se prévaloir des droits et des recours prévus par la présente Convention pour les opérations
 d’assistance.
 3. La mesure dans laquelle une autorité publique qui est obligée d’exécuter des opérations d’assistance peut se prévaloir des droits et des recours prévus par la présente
 Convention est déterminée par la législation de l’Etat où cette autorité est située.
@@ -133,10 +134,14 @@ Convention est déterminée par la législation de l’Etat où cette autorité 
 
 Assistance
 
-Art. 6 Contrats d’assistance
-1. La présente Convention s’applique à toute opération d’assistance sauf dans la mesure où un contrat en dispose autrement, soit expressément, soit implicitement.
+Art. 6
+
+Contrats d’assistance
+
+1. La présente Convention s’applique à toute opération d’assistance sauf dans la
+mesure où un contrat en dispose autrement, soit expressément, soit implicitement.
 2. Le capitaine a le pouvoir de conclure des contrats d’assistance au nom du propriétaire du navire. Le capitaine ou le propriétaire du navire ont le pouvoir de conclure de tels contrats au nom du propriétaire des biens se trouvant à bord du navire.
-3. Aucune disposition du présent article ne porte atteinte à l’application de l’article 7
+3. Aucune disposition du présent article ne porte atteinte à l’application de l’art. 7
 ou à l’obligation de prévenir ou de limiter les dommages à l’environnement.
 Art. 7
 
@@ -164,7 +169,8 @@ d’effectuer les opérations d’assistance avec le soin voulu;
 
 b)
 
-lorsqu’il s’acquitte de l’obligation visée à l’alinéa a), d’agir avec le soin voulu pour prévenir ou limiter les dommages à l’environnement;
+lorsqu’il s’acquitte de l’obligation visée à l’al. a), d’agir avec le soin voulu
+pour prévenir ou limiter les dommages à l’environnement;
 
 c)
 
@@ -201,7 +207,8 @@ Navigation
 
 Droits des Etats côtiers
 
-Aucune disposition de la présente Convention ne porte atteinte au droit de l’Etat côtier concerné de prendre des mesures, conformément aux principes généralement
+Aucune disposition de la présente Convention ne porte atteinte au droit de l’Etat
+côtier concerné de prendre des mesures, conformément aux principes généralement
 reconnus du droit international, afin de protéger son littoral ou les intérêts connexes
 contre la pollution ou une menace de pollution résultant d’un accident de mer, ou
 d’actes liés à un tel accident, dont on peut raisonnablement attendre de graves conséquences préjudiciables, et notamment au droit d’un Etat côtier de donner des instructions concernant les opérations d’assistance.
@@ -209,17 +216,19 @@ Art. 10
 
 Obligation de prêter assistance
 
-1. Tout capitaine est tenu, autant qu’il peut le faire sans danger sérieux pour son navire et les personnes à bord, de prêter assistance à toute personne en danger de disparaître en mer.
-2. Les Etats Parties prennent les mesures nécessaires pour faire observer l’obligation
-énoncée au paragraphe 1.
+1. Tout capitaine est tenu, autant qu’il peut le faire sans danger sérieux pour son
+navire et les personnes à bord, de prêter assistance à toute personne en danger de
+disparaître en mer.
+2. Les Etats Parties prennent les mesures nécessaires pour faire observer l’obligation énoncée au par. 1.
 3. Le propriétaire du navire n’est pas responsable de la violation par le capitaine de
-l’obligation énoncée au paragraphe 1.
+l’obligation énoncée au par. 1.
 Art. 11
 
 Coopération
 
 Chaque fois qu’il édicte des règles ou prend des décisions sur des questions relatives
-à des opérations d’assistance, telles que l’admission dans les ports de navires en détresse ou la fourniture de moyens aux assistants, un Etat Partie prend en considération la nécessité d’une coopération entre les assistants, les autres parties intéressées
+à des opérations d’assistance, telles que l’admission dans les ports de navires en
+détresse ou la fourniture de moyens aux assistants, un Etat Partie prend en considération la nécessité d’une coopération entre les assistants, les autres parties intéressées
 et les autorités publiques, afin d’assurer une exécution efficace et réussie des opérations d’assistance pour sauver des vies ou des biens en danger, aussi bien que pour
 prévenir les dommages à l’environnement en général.
 
@@ -232,6 +241,12 @@ Conditions ouvrant droit à une rémunération
 2. Sauf disposition contraire, aucun paiement n’est dû en vertu de la présente Convention si les opérations d’assistance n’ont pas eu de résultat utile.
 3. Les dispositions du présent chapitre s’appliquent même si le navire assisté et le
 navire assistant appartiennent au même propriétaire.
+Art. 13
+
+Critères d’évaluation de la rémunération
+
+1. La rémunération est fixée en vue d’encourager les opérations d’assistance compte
+tenu des critères suivants, sans égard à l’ordre dans lequel ils sont présentés ci-dessous:
 
 4
 
@@ -239,12 +254,6 @@ navire assistant appartiennent au même propriétaire.
 
 Assistance
 
-Art. 13
-
-Critères d’évaluation de la rémunération
-
-1. La rémunération est fixée en vue d’encourager les opérations d’assistance compte
-tenu des critères suivants, sans égard à l’ordre dans lequel ils sont présentés ci-dessous:
 a)
 
 la valeur du navire et des autres biens sauvés;
@@ -289,9 +298,12 @@ j)
 l’état de préparation ainsi que l’efficacité et la valeur du matériel de
 l’assistant.
 
-2. Le paiement d’une rémunération fixée conformément au paragraphe 1 doit être
-effectué par toutes les parties intéressées au navire et aux autres biens sauvés en proportion de leur valeur respective. Toutefois, un Etat Partie peut prévoir, dans sa législation nationale, que le paiement d’une rémunération doit être effectué par l’une des
-parties intéressées, étant entendu que cette partie a un droit de recours contre les autres parties pour leur part respective. Aucune disposition du présent article ne porte
+2. Le paiement d’une rémunération fixée conformément au par. 1 doit être effectué
+par toutes les parties intéressées au navire et aux autres biens sauvés en proportion
+de leur valeur respective. Toutefois, un Etat Partie peut prévoir, dans sa législation
+nationale, que le paiement d’une rémunération doit être effectué par l’une des parties
+intéressées, étant entendu que cette partie a un droit de recours contre les autres
+parties pour leur part respective. Aucune disposition du présent article ne porte
 préjudice à l’exercice de tout droit de défense.
 3. Les rémunérations, à l’exclusion de tous intérêts et frais juridiques récupérables
 qui peuvent être dus à cet égard, ne dépassent pas la valeur du navire et des autres
@@ -302,39 +314,40 @@ Indemnité spéciale
 
 1. Si l’assistant a effectué des opérations d’assistance à l’égard d’un navire qui par
 lui-même ou par sa cargaison menaçait de causer des dommages à l’environnement
-et n’a pu obtenir en vertu de l’article 13 une rémunération équivalant au moins à
+et n’a pu obtenir en vertu de l’art. 13 une rémunération équivalant au moins à
 l’indemnité spéciale calculée conformément au présent article, il a droit de la part du
 propriétaire du navire à une indemnité spéciale équivalant à ses dépenses telles
 qu’ici définies.
-2. Si, dans les circonstances énoncées au paragraphe 1, l’assistant a prévenu ou limité les dommages à l’environnement par ses opérations d’assistance, l’indemnité
-spéciale due par le propriétaire à l’assistant en vertu du paragraphe 1 peut être augmentée jusqu’à un maximum de 30 pour cent des dépenses engagées par l’assistant.
-Toutefois, si le tribunal le juge équitable et juste, compte tenu des critères pertinents
+2. Si, dans les circonstances énoncées au par. 1, l’assistant a prévenu ou limité les
+dommages à l’environnement par ses opérations d’assistance, l’indemnité spéciale
+due par le propriétaire à l’assistant en vertu du paragraphe 1 peut être augmentée
+jusqu’à un maximum de 30 % des dépenses engagées par l’assistant. Toutefois, si le
+tribunal le juge équitable et juste, compte tenu des critères pertinents énoncés au
+par. 1 de l’art. 13, il peut encore augmenter cette indemnité spéciale, mais l’augmentation totale ne doit en aucun cas représenter plus de 100 % des dépenses engagées
+par l’assistant.
+
 5
 
 0.747.363.4
 
 Navigation
 
-énoncés au paragraphe 1 de l’article 13, il peut encore augmenter cette indemnité
-spéciale, mais l’augmentation totale ne doit en aucun cas représenter plus de 100
-pour cent des dépenses engagées par l’assistant.
-3. Les dépenses de l’assistant visent, aux fins des paragraphes 1 et 2, les débours
-raisonnablement engagés par l’assistant dans les opérations d’assistance ainsi qu’une
-somme équitable pour le matériel et le personnel effectivement et raisonnablement
-utilisés dans les opérations d’assistance, compte tenu des critères énoncés aux alinéas h), i) et j) du paragraphe 1 de l’article 13.
+3. Les dépenses de l’assistant visent, aux fins des par. 1 et 2, les débours raisonnablement engagés par l’assistant dans les opérations d’assistance ainsi qu’une somme
+équitable pour le matériel et le personnel effectivement et raisonnablement utilisés
+dans les opérations d’assistance, compte tenu des critères énoncés aux al. h), i) et j)
+du par. 1 de l’art. 13.
 4. L’indemnité totale visée au présent article n’est payée que dans le cas et dans la
 mesure où elle excède la rémunération pouvant être obtenue par l’assistant en vertu
-de l’article 13.
-5. Si l’assistant a été négligent et n’a pu, de ce fait, prévenir ou limiter les dommages
-à l’environnement, il peut être privé de la totalité ou d’une partie de toute indemnité
-spéciale due en vertu du présent article.
+de l’art. 13.
+5. Si l’assistant a été négligent et n’a pu, de ce fait, prévenir ou limiter les dommages à l’environnement, il peut être privé de la totalité ou d’une partie de toute
+indemnité spéciale due en vertu du présent article.
 6. Aucune disposition du présent article ne porte atteinte aux droits de recours du
 propriétaire du navire.
 Art. 15
 
 Répartition entre assistants
 
-1. La répartition entre assistants d’une rémunération visée à l’article 13 se fait sur la
+1. La répartition entre assistants d’une rémunération visée à l’art. 13 se fait sur la
 base des critères prévus dans cet article.
 2. La répartition entre le propriétaire, le capitaine et les autres personnes au service
 de chaque navire assistant est déterminée par la législation du pavillon du navire. Si
@@ -357,13 +370,6 @@ Services rendus en vertu de contrats existants
 
 Aucun paiement n’est dû en vertu des dispositions de la présente Convention à
 moins que les services rendus ne dépassent ce qui peut raisonnablement être considéré comme l’exécution normale d’un contrat conclu avant que le danger ne survienne.
-
-6
-
-0.747.363.4
-
-Assistance
-
 Art. 18
 
 Conséquences de la faute de l’assistant
@@ -372,6 +378,12 @@ Un assistant peut être privé de la totalité ou d’une partie du paiement dû
 la présente Convention dans la mesure où les opérations d’assistance ont été rendues
 nécessaires ou plus difficiles par sa faute ou sa négligence, ou s’il est rendu coupable
 de fraude ou de malhonnêteté.
+6
+
+0.747.363.4
+
+Assistance
+
 Art. 19
 
 Défense d’effectuer des opérations d’assistance
@@ -386,30 +398,26 @@ Art. 20
 
 Privilège maritime
 
-1. Aucune disposition de la présente Convention ne porte atteinte au privilège maritime de l’assistant résultant d’une convention internationale ou de la législation nationale.
-2. L’assistant ne peut pas faire valoir son privilège maritime lorsqu’une garantie suffisante lui a été dûment offerte ou fournie pour le montant de sa créance, intérêts et
-frais compris.
+1. Aucune disposition de la présente Convention ne porte atteinte au privilège maritime de l’assistant résultant d’une convention internationale ou de la législation
+nationale.
+2. L’assistant ne peut pas faire valoir son privilège maritime lorsqu’une garantie
+suffisante lui a été dûment offerte ou fournie pour le montant de sa créance, intérêts
+et frais compris.
 Art. 21
 
 Obligation de fournir une garantie
 
 1. A la demande de l’assistant, la personne redevable d’un paiement en vertu de la
 présente Convention fournit une garantie suffisante au titre de la créance de l’assistant, intérêts et frais compris.
-2. Sans préjudice des dispositions du paragraphe 1, le propriétaire du navire sauvé
-fait de son mieux pour obtenir des propriétaires de la cargaison, avant que celle-ci ne
-soit libérée, une garantie suffisante au titre des créances formées contre eux, intérêts
-et frais compris.
+2. Sans préjudice des dispositions du par. 1, le propriétaire du navire sauvé fait de
+son mieux pour obtenir des propriétaires de la cargaison, avant que celle-ci ne soit
+libérée, une garantie suffisante au titre des créances formées contre eux, intérêts et
+frais compris.
 3. Le navire et les autres biens sauvés ne doivent pas, sans le consentement de
 l’assistant, être enlevés du premier port ou lieu où ils sont arrivés après l’achèvement
 des opérations d’assistance, jusqu’à ce qu’ait été constituée une garantie suffisante
 au titre de la créance de l’assistant sur le navire ou les biens concernés.
-
-7
-
-0.747.363.4
 Art. 22
-
-Navigation
 
 Paiement provisoire
 
@@ -417,7 +425,7 @@ Paiement provisoire
 de modalités, y compris d’une garantie s’il y a lieu, qui soient équitables et justes
 suivant les circonstances de l’affaire.
 2. En cas de paiement provisoire en vertu du présent article, la garantie prévue à
-l’article 21 est réduite proportionnellement.
+l’art. 21 est réduite proportionnellement.
 Art. 23
 
 Prescription des actions
@@ -425,9 +433,14 @@ Prescription des actions
 1. Toute action en paiement en vertu de la présente Convention est prescrite si une
 procédure judiciaire ou arbitrale n’a pas été engagée dans un délai de deux ans. Le
 délai de prescription court du jour où les opérations d’assistance ont été terminées.
-2. La personne contre laquelle une créance a été formée peut à tout moment, pendant
-le délai de prescription, prolonger celui-ci par une déclaration adressée au créancier.
-Le délai peut de la même façon être à nouveau prolongé.
+7
+
+0.747.363.4
+
+Navigation
+
+2. La personne contre laquelle une créance a été formée peut à tout moment, pendant le délai de prescription, prolonger celui-ci par une déclaration adressée au
+créancier. Le délai peut de la même façon être à nouveau prolongé.
 3. Une action récursoire peut être intentée même après l’expiration du délai de prescription prévu aux paragraphes précédents, si elle est introduite dans le délai fixé par
 la législation de l’Etat où la procédure est engagée.
 Art. 24
@@ -448,19 +461,15 @@ Art. 26
 
 Cargaisons humanitaires
 
-Aucune disposition de la présente Convention ne peut être invoquée pour saisir, arrêter ou détenir des cargaisons humanitaires données par un Etat, si cet Etat a accepté de rémunérer les services d’assistance rendus à ces cargaisons.
+Aucune disposition de la présente Convention ne peut être invoquée pour saisir,
+arrêter ou détenir des cargaisons humanitaires données par un Etat, si cet Etat a
+accepté de rémunérer les services d’assistance rendus à ces cargaisons.
 Art. 27
 
 Publication des sentences arbitrales
 
 Les Etats Parties encouragent, dans la mesure du possible et avec le consentement
 des parties, la publication des sentences arbitrales rendues en matière d’assistance.
-
-8
-
-0.747.363.4
-
-Assistance
 
 Chapitre V Clauses finales
 Art. 28
@@ -472,8 +481,14 @@ Signature, ratification, acceptation, approbation et adhésion
 2. Les Etats peuvent exprimer leur consentement à être liés par la présente Convention par:
 a)
 
+8
+
 signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
 ou
+
+0.747.363.4
+
+Assistance
 
 b)
 
@@ -484,7 +499,8 @@ c)
 
 adhésion.
 
-3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général.
+3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
+dépôt d’un instrument à cet effet auprès du Secrétaire général.
 Art. 29
 
 Entrée en vigueur
@@ -519,13 +535,6 @@ d)
 lorsqu’il s’agit d’un bien maritime culturel présentant un intérêt préhistorique, archéologique ou historique et qui se trouve au fond de la mer.
 
 2. Une réserve faite au moment de la signature doit être confirmée lors de la ratification, de l’acceptation ou de l’approbation.
-
-9
-
-0.747.363.4
-
-Navigation
-
 3. Tout Etat qui a formulé une réserve à l’égard de la présente Convention peut la
 retirer à tout moment au moyen d’une notification adressée au Secrétaire général. Ce
 retrait prend effet à la date à laquelle la notification est reçue. S’il est indiqué dans la
@@ -535,10 +544,18 @@ Art. 31
 
 Dénonciation
 
-1. La présente Convention peut être dénoncée par l’un quelconque des Etats Parties à
-tout moment après l’expiration d’une période de un an à compter de la date à laquelle la présente Convention entre en vigueur à l’égard de cet Etat.
+1. La présente Convention peut être dénoncée par l’un quelconque des Etats Parties
+à tout moment après l’expiration d’une période de un an à compter de la date à
+laquelle la présente Convention entre en vigueur à l’égard de cet Etat.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
+
+9
+
+0.747.363.4
+
+Navigation
+
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
 reçu l’instrument de dénonciation ou à l’expiration de tout délai plus long énoncé
 dans cet instrument.
@@ -560,8 +577,6 @@ Dépositaire
 2. Le Secrétaire général:
 a)
 
-10
-
 informe tous les Etats qui ont signé la présente Convention ou y ont adhéré
 ainsi que tous les Membres de l’Organisation:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
@@ -569,13 +584,10 @@ ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
 ii) de la date de l’entrée en vigueur de la présente Convention;
 iii) du dépôt de tout instrument de dénonciation de la présente Convention,
-ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
-iv) de tout amendement adopté conformément à l’article 32;
+ainsi que de la date à laquelle il a été reçu et de la date à laquelle la
+dénonciation prend effet;
+iv) de tout amendement adopté conformément à l’art. 32;
 v) de la réception de toute réserve, déclaration ou notification faite en vertu de la présente Convention;
-
-0.747.363.4
-
-Assistance
 
 b)
 
@@ -583,22 +595,29 @@ transmet des copies certifiées conformes de la présente Convention à tous les
 Etats qui l’ont signée ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
-en est transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations Unies pour être enregistrée et publiée conformément à l’Article 102 de la
+en est transmise par le Dépositaire au Secrétaire général de l’Organisation des
+Nations Unies pour être enregistrée et publiée conformément à l’Art. 102 de la
 Charte des Nations Unies3.
 Art. 34
 
 Langues
 
-La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
-foi.
+La présente Convention est établie en un seul exemplaire original en langues
+anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
+3
+
+10
+
+RS 0.120
+
+Assistance
+
+0.747.363.4
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont apposé leur signature à la présente Convention.
 Fait à Londres ce vingt-huit avril mil neuf cent quatre-vingt-neuf.
 (Suivent les signatures)
-
-3
-
-RS 0.120
 
 11
 
@@ -606,7 +625,7 @@ RS 0.120
 
 Navigation
 
-Champ d’application de la convention le 16 novembre 2004
+Champ d’application le 19 décembre 20074
 Etats parties
 
 Ratification
@@ -616,14 +635,18 @@ Allemagne*
 Arabie Saoudite*
 Australie*
 Belgique
+Bulgarie*
 Canada*
 Chine*
 Hong Kong* a
+Congo (Brazzaville)
 Croatie*
 Danemark
 Dominique
 Egypte
 Emirats arabes unis
+Equateur*
+Espagne
 Estonie*
 Etats-Unis
 France*
@@ -648,26 +671,23 @@ Norvège*
 Nouvelle-Zélande*
 Tokelau
 Oman
-Pays-Bas* b
-Roumanie
-Royaume-Uni*
-Anguilla*
-Guernesey
-Ile de Man*
-Iles Cayman*
 
 8 octobre
 16 décembre
 8 janvier
 30 juin
+14 mars
 14 novembre
 30 mars
 5 juin
+7 septembre
 10 septembre
 30 mai
 31 août
 14 mars
 4 octobre
+16 février
+27 janvier
 31 juillet
 27 mars
 21 décembre
@@ -692,13 +712,8 @@ Iles Cayman*
 16 octobre
 16 octobre
 14 octobre
-10 décembre
-18 mai
-29 septembre
-22 juillet
-14 septembre
-29 septembre
-22 juillet
+
+4
 
 12
 
@@ -708,14 +723,18 @@ Entrée en vigueur
 1991 A
 1997 A
 2004 A
+2005 A
 1994
 1994 A
 1997
+2004 A
 1998 A
 1995
 2001 A
 1991 A
 1993 A
+2005 A
+2005
 2001 A
 1992
 2001 A
@@ -740,26 +759,23 @@ Entrée en vigueur
 2002 A
 2002 A
 1991 A
-1997
-2001 A
-1994
-1998
-2001
-1994
-1998
 
 8 octobre
 14 juillet
 8 janvier
 30 juin
+14 mars
 14 juillet
 14 juillet
 1er juillet
+7 septembre
 10 septembre
 14 juillet
 31 août
 14 juillet
 14 juillet
+16 février
+27 janvier
 31 juillet
 14 juillet
 21 décembre
@@ -784,26 +800,24 @@ Entrée en vigueur
 16 octobre
 16 octobre
 14 juillet
-10 décembre
-18 mai
-14 juillet
-22 juillet
-14 septembre
-14 juillet
-22 juillet
 
 2002
 1996
 1998
 2005
+2006
 1996
 1996
 1997
+2005
 1999
 1996
 2002
 1996
 1996
+2006
+2006
+
 2002
 1996
 2002
@@ -828,13 +842,9 @@ Entrée en vigueur
 2003
 2003
 1996
-1998
-2002
-1996
-1998
-2001
-1996
-1998
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+http://www.dfae.admin.ch/traites.
 
 0.747.363.4
 
@@ -845,6 +855,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas* b
+10 décembre
+Pologne
+16 décembre
+Roumanie
+18 mai
+Royaume-Uni*
+29 septembre
+Anguilla*
+22 juillet
+Guernesey
+14 septembre
+Ile de Man*
+29 septembre
+Iles Cayman*
+22 juillet
 Iles Falkland et dépendances
 (Géorgie du Sud et îles
 Sandwich du Sud)*
@@ -853,39 +879,74 @@ Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)* 22 juillet
 Iles Turques et Caïques*
 22 juillet
-Iles Vierges britanniques*
-22 juillet
-29 septembre
+Iles Vierges britanniques* 22 juillet
 Jersey*
+29 septembre
 Montserrat*
 29 septembre
 Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)*
 22 juillet
 Territoire antarctique
+22 juillet
 britannique*
-22 juillet
 Territoire britannique de
-22 juillet
 l’Océan Indien*
-25 mai
+22 juillet
 Russie*
+25 mai
+Saint-Kitts-et-Nevis
+7 octobre
 Sierra Leone
 26 juillet
+Slovénie
+23 décembre
 Suède*
 19 décembre
 Suisse
 12 mars
-19 mars
 Syrie*
+19 mars
 Tonga
 18 septembre
 Tunisie*
 5 mai
 Vanuatu
 18 février
+*
+
+a
+
+b
 
 Entrée en vigueur
+
+1997
+2005
+2001 A
+1994
+1998
+2001
+1994
+1998
+
+10 décembre
+16 décembre
+18 mai
+14 juillet
+22 juillet
+14 septembre
+14 juillet
+22 juillet
+
+1998
+2006
+2002
+1996
+1998
+2001
+1996
+1998
 
 1994
 
@@ -925,7 +986,9 @@ Entrée en vigueur
 
 1998
 1999
+2004 A
 2001 A
+2005 A
 1995
 1993
 2002 A
@@ -935,7 +998,9 @@ Entrée en vigueur
 
 22 juillet
 25 mai
+7 octobre
 26 juillet
+23 décembre
 19 décembre
 14 juillet
 19 mars
@@ -945,7 +1010,9 @@ Entrée en vigueur
 
 1998
 2000
+2005
 2002
+2006
 1996
 1996
 2003
@@ -953,19 +1020,18 @@ Entrée en vigueur
 2000
 2000
 
-*
-
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
-consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-http://www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
+l’Organisation maritime internationale (OMI): http://www.imo.org/ ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b La Convention s’applique au Royaume en Europe.
+La Convention s’applique au Royaume en Europe.
 
 13
 
