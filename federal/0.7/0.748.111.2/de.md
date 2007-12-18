@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Vereinbarung vom 7. Dezember 1944 über den Transit internationaler Luftverkehrslinien"
 lang: "de"
-version: "2004-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20040908/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20040908-de-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20071219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Chicago am 7. Dezember 1944
 Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945
 In Kraft getreten für die Schweiz am 6. Juli 1945
 
-(Stand am 15. März 2005)
+(Stand am 19. Dezember 2007)
 
 Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation
 diese Vereinbarung über den Transit internationaler Luftverkehrslinien
@@ -27,7 +27,7 @@ unterzeichnen und annehmen, erklären:
 Art. I
 1. Abschnitt
 Jeder Vertragsstaat gewährt den andern Vertragsstaaten die folgenden Luftfreiheiten
-in bezug auf regelmässige internationale Luftverkehrslinien:
+in Bezug auf regelmässige internationale Luftverkehrslinien:
 1.
 
 das Vorrecht, sein Gebiet ohne Zwischenlandung zu überfliegen;
@@ -36,7 +36,7 @@ das Vorrecht, sein Gebiet ohne Zwischenlandung zu überfliegen;
 
 das Vorrecht zu nichtkommerziellen Landungen.
 
-Die Vorrechte dieses Abschnittes sind nicht anwendbar in bezug auf Flugplätze, die
+Die Vorrechte dieses Abschnittes sind nicht anwendbar in Bezug auf Flugplätze, die
 zu militärischen Zwecken, unter Ausschluss internationaler regelmässiger Luftverkehrslinien, gebraucht werden. In Gegenden, wo Feindseligkeiten ausgebrochen
 oder die militärisch besetzt sind sowie in Kriegszeiten längs der Nachschublinien zu
 solchen Gegenden, soll die Ausübung dieser Vorrechte der Genehmigung der zuständigen militärischen Stellen unterliegen.
@@ -109,8 +109,8 @@ Transit internationaler Luftverkehrslinien
 dem der Rat feststellt, dass die betreffenden Massnahmen durch diesen Staat getroffen worden sind.
 2. Abschnitt
 Wenn eine Streitigkeit zwischen zwei oder mehreren Vertragsstaaten betreffend die
-Auslegung oder Anwendung dieser Vereinbarung nicht durch Verhandlung geschlichtet werden kann, sind die Bestimmungen des Kapitels XVIII des vorgenannten Abkommens in gleicher Weise anwendbar wie dort vorgesehen in bezug auf eine
-Streitigkeit betreffend die Auslegung oder Anwendung des genannten Abkommens.
+Auslegung oder Anwendung dieser Vereinbarung nicht durch Verhandlung geschlichtet werden kann, sind die Bestimmungen des Kapitels XVIII des vorgenannten Abkommens in gleicher Weise anwendbar wie dort vorgesehen in Bezug auf
+eine Streitigkeit betreffend die Auslegung oder Anwendung des genannten Abkommens.
 Art. III
 Diese Vereinbarung soll so lange in Kraft bleiben, wie das vorgenannte Abkommen,
 vorausgesetzt indessen, dass jeder an dieser Vereinbarung beteiligte Vertragsstaat
@@ -139,7 +139,6 @@ Jeder Mitgliedstaat der Internationalen Zivilluftfahrtsorganisation kann die vor
 ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll
 rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die
 vorgenannte Regierung.
-
 3
 
 0.748.111.2
@@ -174,14 +173,12 @@ Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.
 
 Transit internationaler Luftverkehrslinien
 
-Geltungsbereich der Vereinbarung am 8. September 2004
+Geltungsbereich am 4. Januar 20084
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-
-In-Kraft-Treten
 
 Afghanistan
 Ägypten
@@ -210,8 +207,9 @@ Chile
 China*
 Hongkonga
 Macaub
+Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Ecuador
@@ -221,10 +219,6 @@ Fidschi
 Finnland
 Frankreich
 Gabun
-Griechenland
-Guatemala
-Guinea
-Guyana*
 
 17. Mai
 13. März
@@ -328,6 +322,7 @@ Guyana*
 
 3. Juni
 6. Oktober
+18. April
 1. Mai
 20. März
 1. Dezember
@@ -339,13 +334,10 @@ Guyana*
 9. April
 24. Juni
 15. Januar
-21. September
-28. April
-5. November
-28. April
 
 1997
 1999
+2005 B
 1958
 1961
 1948
@@ -357,13 +349,10 @@ Guyana*
 1957
 1948
 1970
-1945
-1947
-1998 B
-1986
 
 1. Juli
 20. Dezember
+18. April
 1. Mai
 20. März
 1. Dezember
@@ -375,13 +364,10 @@ Guyana*
 9. April
 24. Juni
 15. Januar
-21. September
-28. April
-5. November
-28. April
 
 1997
 1999
+2005
 1958
 1961
 1948
@@ -393,10 +379,14 @@ Guyana*
 1957
 1948
 1970
-1945
-1947
-1998
-1986
+
+4
+
+Inkrafttreten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA http://www.eda.admin.ch/vertraege.
+
 5
 
 0.748.111.2
@@ -409,6 +399,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Griechenland
+Guatemala
+Guinea
+Guyana*
 Honduras
 Indien
 Irak
@@ -421,6 +415,7 @@ Jamaika
 Japan
 Jordanien
 Kamerun
+Kasachstan
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -443,17 +438,16 @@ Mazedonien
 Mexiko
 Moldau
 Monaco
+Montenegro
 Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande
-Aruba
-Niger
-Nigeria
-Norwegen
-Oman
 
+21. September
+28. April
+5. November
+28. April
 13. November
 2. Mai
 15. Juni
@@ -466,6 +460,7 @@ Oman
 20. Oktober
 18. März
 30. März
+9. Juli
 8. Februar
 22. Juni
 12. Juni
@@ -488,21 +483,20 @@ Oman
 25. Juni
 21. November
 3. Januar
+5. Oktober
 25. August
 23. November
 19. April
 28. Dezember
-12. Januar
-9. Juni
-16. März
-25. Januar
-30. Januar
-23. Februar
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
+1945
+1947
+1998 B
+1986
 1945
 1945
 1945
@@ -515,6 +509,7 @@ In-Kraft-Treten
 1953
 1947
 1960
+2007 B
 1995 B
 1960
 1993 N
@@ -537,17 +532,16 @@ In-Kraft-Treten
 1946
 1994 B
 1996 B
+2007 B
 1975 B
 1965
 1945
 1945
-1945
-1996
-1962 N
-1961
-1945
-1973 B
 
+21. September
+28. April
+5. November
+28. April
 13. November
 2. Mai
 15. Juni
@@ -560,6 +554,7 @@ In-Kraft-Treten
 20. Oktober
 18. März
 30. März
+9. Juli
 8. Februar
 22. Juni
 8. Oktober
@@ -582,17 +577,16 @@ In-Kraft-Treten
 25. Juni
 21. November
 3. Januar
+5. Oktober
 24. September
 23. November
 19. April
 28. Dezember
-12. Januar
-1. Januar
-3. August
-25. Januar
-30. Januar
-23. Februar
 
+1945
+1947
+1998
+1986
 1945
 1945
 1945
@@ -605,6 +599,7 @@ In-Kraft-Treten
 1953
 1947
 1960
+2007
 1995
 1960
 1991
@@ -627,16 +622,11 @@ In-Kraft-Treten
 1946
 1994
 1996
+2007
 1975
 1965
 1945
 1945
-1945
-1986
-1960
-1961
-1945
-1973
 
 0.748.111.2
 
@@ -648,6 +638,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Niederlande
+Aruba
+Niger
+Nigeria
+Norwegen
+Oman
 Österreich
 Pakistan
 Palau
@@ -661,7 +657,7 @@ Sambia
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Singapur
 Slowakei
@@ -670,7 +666,9 @@ Somalia
 Spanien
 Sri Lanka
 Südafrika
+Suriname
 Swasiland
+Syrien
 Thailand
 Togo
 Trinidad und Tobago
@@ -684,9 +682,13 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Zypern
 
+12. Januar
+9. Juni
+16. März
+25. Januar
+30. Januar
+23. Februar
 10. Dezember
 24. März
 3. November
@@ -709,7 +711,9 @@ Zypern
 30. Juli
 1. April
 30. November
+4. Januar
 30. April
+25. November
 6. März
 16. September
 13. April
@@ -723,13 +727,15 @@ Zypern
 28. März
 25. Mai
 8. Februar
-31. März
-12. Oktober
 
-*
+Inkrafttreten
 
-In-Kraft-Treten
-
+1945
+1996
+1962 N
+1961
+1945
+1973 B
 1958
 1948 N
 1995 B
@@ -743,7 +749,7 @@ In-Kraft-Treten
 1945
 1945
 1961
-2002
+2002 N
 1979
 1966
 1995 N
@@ -752,7 +758,9 @@ In-Kraft-Treten
 1945
 1957 N
 1945
+2008
 1973 B
+2005
 1947
 1965 N
 1963
@@ -766,9 +774,13 @@ In-Kraft-Treten
 1946
 1972 B
 1945
-1945
-1961
 
+12. Januar
+1. Januar
+3. August
+25. Januar
+30. Januar
+23. Februar
 10. Dezember
 15. August
 3. November
@@ -791,7 +803,9 @@ In-Kraft-Treten
 30. Juli
 4. Februar
 30. November
+4. Januar
 30. April
+25. November
 6. März
 27. April
 13. April
@@ -805,9 +819,13 @@ In-Kraft-Treten
 28. März
 25. Mai
 8. Februar
-31. März
-12. Oktober
 
+1945
+1986
+1960
+1961
+1945
+1973
 1958
 1947
 1995
@@ -830,7 +848,9 @@ In-Kraft-Treten
 1945
 1948
 1945
+2008
 1973
+2005
 1947
 1960
 1963
@@ -844,6 +864,40 @@ In-Kraft-Treten
 1946
 1972
 1945
+7
+
+0.748.111.2
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vereinigtes Königreich*
+Zypern
+
+31. März
+12. Oktober
+
+*
+
+a
+
+b
+
+8
+
+Inkrafttreten
+
+1945
+1961
+
+31. März
+12. Oktober
+
 1945
 1961
 
@@ -852,19 +906,6 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die engl
 Texte können auf der Internet-Seite der Vereinigten Staaten von Amerika, Depositar für
 dieses Übereink.: http://www.state.gov/s/l/c9841.htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-7
-
-0.748.111.2
-
-a
-
-b
-
-8
-
-Luftfahrt
-
 Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
@@ -872,6 +913,6 @@ Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist 
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 1. Sept. 1959 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 6. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.

@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accordo del 7 dicembre 1944 concernente il transito dei servizi aerei internazionali"
 lang: "it"
-version: "2004-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20040908/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20040908-it-pdf-a.pdf"
+version: "2007-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20071219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Chicago il 7 dicembre 1944
 Firmato e accettato dalla Svizzera il 6 luglio 1945
 Entrato in vigore per la Svizzera il 6 luglio 1945
 
-(Stato 15 marzo 2005)
+(Stato 19 dicembre 2007)
 
 Gli Stati che, in quanto membri dell’Organizzazione internazionale dell’aviazione
 civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei internazionali, hanno convenuto quanto segue:
@@ -170,15 +170,13 @@ Tali traduzioni, che fanno parimente fede, non sono mai state aperte alle firme.
 
 Aviazione civile internazionale
 
-Campo d'applicazione dell’accordo l'8 settembre 2004
+Campo d'applicazione il 4 gennaio 20083
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Afghanistan
 Albania
@@ -203,24 +201,22 @@ Bulgaria
 Burkina Faso
 Burundi
 Camerun
+Ceca, Repubblica
 Cile
-Cina
+Cina*
 Hong Konga
 Macaob
 Cipro
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
 Ecuador
 Egitto
 El Salvador
-Emirati Arabi Uniti
-Estonia
-Etiopia
 
 17 maggio
 21 ottobre
@@ -245,6 +241,7 @@ Etiopia
 25 settembre
 18 febbraio
 30 marzo
+13 dicembre
 24 aprile
 
 1945
@@ -256,7 +253,7 @@ Etiopia
 1945
 1958
 2000 A
-1975 S
+1975 A
 1971
 1979
 1970
@@ -270,6 +267,7 @@ Etiopia
 1992 A
 1968
 1960
+1994 S
 1974
 
 17 maggio
@@ -295,6 +293,7 @@ Etiopia
 25 settembre
 18 febbraio
 30 marzo
+1° gennaio
 24 aprile
 
 1945
@@ -320,6 +319,7 @@ Etiopia
 1992
 1968
 1960
+1993
 1974
 
 3 giugno
@@ -328,16 +328,13 @@ Etiopia
 8 febbraio
 22 giugno
 1° maggio
+20 marzo
 12 giugno
 20 giugno
-20 marzo
 1° dicembre
 28 luglio
 13 marzo
 1° giugno
-25 maggio
-16 agosto
-22 marzo
 
 1997
 1999
@@ -345,15 +342,12 @@ Etiopia
 1995 A
 1960
 1958
+1961
 1993 S
 1947
-1961
 1948
 1983
 1947
-1945
-1972 A
-1995 A
 1945
 
 1° luglio
@@ -362,16 +356,13 @@ Etiopia
 8 febbraio
 22 giugno
 1° maggio
+20 marzo
 8 ottobre
 20 giugno
-20 marzo
 1° dicembre
 28 luglio
 13 marzo
 1° giugno
-25 maggio
-16 agosto
-22 marzo
 
 1997
 1999
@@ -379,16 +370,21 @@ Etiopia
 1995
 1960
 1958
+1961
 1991
 1947
-1961
 1948
 1983
 1947
 1945
-1972
-1995
-1945
+
+3
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 5
 
 0.748.111.2
@@ -402,6 +398,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Emirati Arabi Uniti
+Estonia
+Etiopia
 Figi
 Filippine*
 Finlandia
@@ -421,8 +420,10 @@ Iran
 Iraq
 Irlanda
 Islanda
+Isole Cook
 Israele
 Italia
+Kazakstan
 Kuwait
 Lesotho
 Lettonia
@@ -441,12 +442,10 @@ Maurizio
 Messico
 Moldova
 Monaco
-Nauru
-Nepal
-Nicaragua
-Niger
-Nigeria
 
+25 maggio
+16 agosto
+22 marzo
 14 febbraio
 22 marzo
 9 aprile
@@ -466,8 +465,10 @@ Nigeria
 15 giugno
 15 novembre
 21 marzo
+18 aprile
 16 giugno
 27 giugno
+9 luglio
 17 giugno
 2 ottobre
 21 maggio
@@ -486,16 +487,14 @@ Nigeria
 25 giugno
 21 novembre
 3 gennaio
-25 agosto
-23 novembre
-28 dicembre
-16 marzo
-25 gennaio
 
 6
 
 Entrata in vigore
 
+1972 A
+1995 A
+1945
 1973 S
 1946
 1957
@@ -515,8 +514,10 @@ Entrata in vigore
 1945
 1957
 1947
+2005 A
 1954
 1984 A
+2007 A
 1960
 1975 A
 1997 A
@@ -535,12 +536,10 @@ Entrata in vigore
 1946
 1994 A
 1996 A
-1975 A
-1965
-1945
-1962 S
-1961
 
+25 maggio
+16 agosto
+22 marzo
 14 febbraio
 22 marzo
 9 aprile
@@ -560,8 +559,10 @@ Entrata in vigore
 15 giugno
 15 novembre
 21 marzo
+18 aprile
 16 giugno
 27 giugno
+9 luglio
 17 giugno
 2 ottobre
 21 maggio
@@ -580,12 +581,10 @@ Entrata in vigore
 25 giugno
 21 novembre
 3 gennaio
-24 settembre
-23 novembre
-28 dicembre
-3 agosto
-25 gennaio
 
+1972
+1995
+1945
 1973
 1946
 1957
@@ -605,8 +604,10 @@ Entrata in vigore
 1945
 1957
 1947
+2005
 1954
 1984
+2007
 1960
 1975
 1997
@@ -625,11 +626,6 @@ Entrata in vigore
 1946
 1994
 1996
-1975
-1965
-1945
-1960
-1961
 
 0.748.111.2
 
@@ -642,6 +638,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Montenegro
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
 Norvegia
 Nuova Zelanda
 Oman
@@ -653,13 +655,13 @@ Panama
 Paraguay
 Polonia
 Portogallo
-Regno Unito*
-Repubblica Ceca
+Rego Unito*
 Ruanda
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -667,6 +669,7 @@ Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica
+Suriname
 Svezia
 Svizzera
 Swaziland
@@ -679,9 +682,13 @@ Ucraina
 Ungheria
 Uzbekistan
 Vanuatu
-Venezuela
-Zambia
 
+5 ottobre
+25 agosto
+23 novembre
+28 dicembre
+16 marzo
+25 gennaio
 30 gennaio
 19 aprile
 23 febbraio
@@ -694,12 +701,12 @@ Zambia
 6 aprile
 1° settembre
 31 maggio
-13 dicembre
 6 luglio
 16 ottobre
 8 marzo
 10 luglio
 22 agosto
+25 novembre
 6 marzo
 28 dicembre
 10 giugno
@@ -707,6 +714,7 @@ Zambia
 1° aprile
 8 febbraio
 30 novembre
+4 gennaio
 19 novembre
 6 luglio
 30 aprile
@@ -719,13 +727,15 @@ Zambia
 15 gennaio
 17 febbraio
 14 gennaio
-28 marzo
-13 ottobre
-
-*
 
 Entrata in vigore
 
+2007 A
+1975 A
+1965
+1945
+1962 S
+1961
 1945
 1945
 1973 A
@@ -738,12 +748,12 @@ Entrata in vigore
 1945
 1959
 1945
-1994 S
 1964
 1979
 1961
-2002
+2002 S
 1966
+2005
 1995 S
 1992 S
 1964
@@ -751,6 +761,7 @@ Entrata in vigore
 1957 S
 1945
 1945
+2008
 1945
 1945
 1973 A
@@ -763,9 +774,13 @@ Entrata in vigore
 1973 A
 1997 A
 1988
-1946
-1965
 
+5 ottobre
+24 settembre
+23 novembre
+28 dicembre
+3 agosto
+25 gennaio
 30 gennaio
 19 aprile
 23 febbraio
@@ -778,12 +793,12 @@ Entrata in vigore
 6 aprile
 1° settembre
 31 maggio
-1° gennaio
 6 luglio
 16 ottobre
 8 marzo
 13 gennaio
 22 agosto
+25 novembre
 1° gennaio
 25 giugno
 10 giugno
@@ -791,6 +806,7 @@ Entrata in vigore
 4 febbraio
 8 febbraio
 30 novembre
+4 gennaio
 19 novembre
 6 luglio
 30 aprile
@@ -803,9 +819,13 @@ Entrata in vigore
 15 gennaio
 17 febbraio
 14 gennaio
-28 marzo
-13 ottobre
 
+2007
+1975
+1965
+1945
+1960
+1961
 1945
 1945
 1973
@@ -818,12 +838,12 @@ Entrata in vigore
 1945
 1959
 1945
-1993
 1964
 1979
 1961
 2001
 1966
+2005
 1993
 1991
 1964
@@ -831,6 +851,7 @@ Entrata in vigore
 1948
 1945
 1945
+2008
 1945
 1945
 1973
@@ -843,6 +864,35 @@ Entrata in vigore
 1973
 1997
 1988
+7
+
+0.748.111.2
+
+Aviazione civile internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela
+Zambia
+
+28 marzo
+13 ottobre
+
+*
+
+Entrata in vigore
+
+1946
+1965
+
+28 marzo
+13 ottobre
+
 1946
 1965
 
@@ -850,20 +900,14 @@ Riserve e dichiarazioni.
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
 essere consultati sul sito internet degli Stati Uniti d’America, depositario per questa Convenzione: http://www.state.gov/s/l/c9841.htm oppure ottenuti presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-7
-
-0.748.111.2
-
-a
-
-Aviazione civile internazionale
-
-Dal 31 mag. 1945 al 30 giu. 1997 la Convenzione era applicabile a Hong Kong in base a una
+a Dal 31 mag. 1945 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 3 giu. 1997 la Convenzione è applicabile dal 1° lug. 1997 anche
-alla RAS Hong Kong.
-b Dal 1° set. 1959 al 19 dic. 1999 la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 ott. 1999 la Convenzione è applicabile dal 20 dic. 1999 anche alla RAS
+della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla
+RAS Hong Kong.
+b Dal 1° set. 1959 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 6 ott. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS
 Macao.
 
 8
