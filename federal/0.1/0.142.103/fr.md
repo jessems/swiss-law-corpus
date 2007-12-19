@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Accord européen du 13 décembre 1957 sur le régime de la circulation des personnes entre les pays membres du Conseil de l'Europe (avec annexe)"
 lang: "fr"
-version: "2006-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20061002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20061002-fr-pdf-a.pdf"
+version: "2007-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entré en vigueur pour la Suisse le 1er janvier 1967
 
-(Etat le 20 février 2007)
+(Etat le 20
+
+décembre 2007)
 
 Les gouvernements signataires, Membres du Conseil de l’Europe, Désireux de faciliter les déplacements des personnes entre leurs pays,
 Sont convenus de ce qui suit:
@@ -30,20 +32,21 @@ Art. 1
 frontières sous le couvert de l’un des documents énumérés à l’Annexe au présent
 Accord, qui fait partie intégrante de celui-ci.2
 2. Les facilités prévues au paragraphe précédent ne jouent que pour les séjours inférieurs ou égaux à trois mois.3
-3. Le passeport en cours de validité et le visa peuvent être exigés pour tous les séjours d’une durée supérieure ou pour toute entrée sur le territoire d’une autre Partie
-en vue d’y exercer une activité lucrative.
+3. Le passeport en cours de validité et le visa peuvent être exigés pour tous les
+séjours d’une durée supérieure ou pour toute entrée sur le territoire d’une autre
+Partie en vue d’y exercer une activité lucrative.
 4. Le terme «territoire» d’une Partie Contractante aura, en ce qui concerne le présent Accord, la signification que cette Partie lui attribuera dans une déclaration
 adressée au Secrétaire Général du Conseil de l’Europe, qui la communiquera à chacune des autres Parties Contractantes.
 
 RO 1967 886; FF 1966 I 465
 1
-Art. 1 al. 1 de l’AF du 27 sept. 1966 (RO 1967 845)
+Art. 1, al. 1, de l’AF du 27 sept. 1966 (RO 1967 845)
 2
-Temporairement suspendu à l’égard de la Turquie par décision du Conseil fédéral avec
-effet dès le 15 juillet 1982 (RO 1983 97).
+Temporairement suspendu à l’égard de la Turquie par D du CF avec effet dès le 15 juillet
+1982 (RO 1983 97).
 3
-Temporairement suspendu à l’égard de la Turquie par décision du Conseil fédéral avec
-effet dès le 15 juillet 1982 (RO 1983 97).
+Temporairement suspendu à l’égard de la Turquie par D du CF avec effet dès le 15 juillet
+1982 (RO 1983 97).
 
 1
 
@@ -59,7 +62,8 @@ Les dispositions figurant aux articles précédents ne portent pas atteinte aux 
 chacune des Parties Contractantes.
 Art. 4
 Les dispositions du présent Accord ne portent pas atteinte aux dispositions des législations nationales, des traités, conventions ou accords bilatéraux ou multilatéraux
-qui sont ou entreront en vigueur, en vertu desquels des mesures plus favorables seraient appliquées aux ressortissants d’une ou de plusieurs autres Parties Contractantes en ce qui concerne le franchissement de la frontière.
+qui sont ou entreront en vigueur, en vertu desquels des mesures plus favorables
+seraient appliquées aux ressortissants d’une ou de plusieurs autres Parties Contractantes en ce qui concerne le franchissement de la frontière.
 Art. 5
 Chacune des Parties Contractantes réadmettra sans formalité sur son territoire tout
 titulaire de l’un des documents énumérés dans la liste établie par elle et figurant à
@@ -71,9 +75,9 @@ sur son territoire aux ressortissants d’une autre Partie qu’elle considère 
 Art. 7
 Chacune des Parties Contractantes se réserve la faculté pour des raisons relatives à
 l’ordre public, à la sécurité ou à la santé publique de ne pas appliquer immédiatement le présent Accord ou d’en suspendre temporairement l’application à l’égard
-des autres Parties ou de certaines d’entre elles sauf en ce qui concerne les dispositions de l’article 5. Cette mesure sera immédiatement notifiée au Secrétaire Général
-du Conseil de l’Europe qui en donnera communication aux autres Parties. Il en sera
-de même dès que la mesure en question sera levée.
+des autres Parties ou de certaines d’entre elles sauf en ce qui concerne les dispositions de l’art. 5. Cette mesure sera immédiatement notifiée au Secrétaire Général du
+Conseil de l’Europe qui en donnera communication aux autres Parties. Il en sera de
+même dès que la mesure en question sera levée.
 Toute Partie Contractante qui se prévaudra de l’une des facultés prévues au paragraphe précédent ne pourra prétendre à l’application du présent Accord par une autre
 Partie que dans la mesure où elle l’appliquera elle-même à l’égard de cette Partie.
 
@@ -97,7 +101,8 @@ La signature sous réserve de ratification suivie de ratification.
 Les instruments de ratification seront déposés près le Secrétaire Général du Conseil
 de l’Europe.
 Art. 9
-Le présent Accord entrera en vigueur le premier jour du mois suivant la date à laquelle trois Membres du Conseil, conformément aux dispositions de l’art. 8, auront
+Le présent Accord entrera en vigueur le premier jour du mois suivant la date à
+laquelle trois Membres du Conseil, conformément aux dispositions de l’art. 8, auront
 signé l’Accord sans réserve de ratification ou l’auront ratifié.
 Pour tout Membre qui ultérieurement signera l’Accord sans réserve de ratification
 ou le ratifiera, l’Accord entrera en vigueur le premier jour du mois suivant la signature ou le dépôt de l’instrument de ratification.
@@ -107,9 +112,9 @@ l’Europe peut inviter tout Etat non membre du Conseil à y adhérer. L’adhé
 du Secrétaire Général du Conseil de l’Europe.
 Art. 11
 Tout gouvernement, qui désire signer le présent Accord ou y adhérer et qui n’a pas
-encore établi sa liste des documents visés au paragraphe 1 de l’article premier et figurant à l’Annexe, présentera aux Parties Contractantes une liste de ces documents
-par l’intermédiaire du Secrétaire Général du Conseil de l’Europe. Cette liste sera
-considérée comme approuvée par toutes les Parties Contractantes et sera ajoutée à
+encore établi sa liste des documents visés au par. 1 de l’article premier et figurant à
+l’Annexe, présentera aux Parties Contractantes une liste de ces documents par
+l’intermédiaire du Secrétaire Général du Conseil de l’Europe. Cette liste sera considérée comme approuvée par toutes les Parties Contractantes et sera ajoutée à
 l’Annexe au présent Accord si aucune objection n’a été soulevée dans un délai de
 deux mois après sa transmission par le Secrétaire Général.
 La même procédure sera appliquée lorsqu’un gouvernement signataire sera désireux
@@ -143,12 +148,12 @@ Art. 13
 Toute Partie Contractante pourra mettre fin, en ce qui la concerne, à l’application du
 présent Accord, moyennant un préavis de trois mois, donné par une notification au
 Secrétaire Général du Conseil de l’Europe.
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
+Accord.
 Fait à Paris, le 13 décembre 1957, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil en enverra copie certifiée conforme aux
 gouvernements signataires.
-
 (Suivent les signatures)
 
 4
@@ -156,19 +161,23 @@ gouvernements signataires.
 Circulation des personnes
 
 0.142.103
-Annexe
+Annexe4
 
 République
 Fédérale
-d’Allemagne4:
+d’Allemagne:
 
-– Passeport national ou certificat de voyage pour enfant de la
-République fédérale d’Allemagne en cours de validité ou périmé
-depuis moins d’un an;
-– Carte d’identité provisoire en cours de validité de la République
-fédérale d’Allemagne;
-– Carte d’identité de la République fédérale d’Allemagne en cours
-de validité.
+– Passeport en cours de
+validité ou périmé depuis moins d’un an;
+– passeport provisoire en cours de
+validité ou périmé depuis moins d’un an;
+– passeport pour enfant ou certificat de voyage pour enfant de la
+République fédérale d’Allemagne en cours de
+validité ou périmé depuis moins d’un an;
+– carte d’identité officielle de la République fédérale d’Allemagne
+en cours de validité;
+– carte d’identité provisoire en cours de validité de la
+République fédérale d’Allemagne.
 
 Autriche:
 
@@ -186,57 +195,60 @@ d’immatriculation, émanant d’un agent diplomatique ou consulaire
 de Belgique à l’étranger;5
 Carte d’identité provisoire;6
 Carte d’identité provisoire;7
-Certificat d’identité avec photographie, délivré par une administration communale belge à un enfant de moins de 12 ans;
+Certificat d’identité avec photographie, délivré par une
+administration communale belge à un enfant de moins de 12 ans;
 Pièce d’identité sans photographie délivrée aux enfants de moins
 de 12 ans, par une administration communale belge; toutefois,
-ce document ne sera admis que pour les enfants voyageant en compagnie de leurs parents;
+ce document ne sera admis que pour les enfants voyageant en
+compagnie de leurs parents;
 Carte d’identité pour étrangers en cours de validité, délivrée par
 l’autorité compétente du pays de résidence, pour les Belges
 résidant régulièrement en France, au Luxembourg et en Suisse,
 mentionnant que le titulaire est de nationalité belge.
 
-Espagne8:
-
-Passeport en cours de validité ou périmé depuis moins de cinq ans;
-Carte nationale d’identité en cours de validité;
-Pour les moins de 18 ans, carte nationale d’identité en cours de validité accompagnée de l’autorisation donnée par la personne exerçant la puissance paternelle ayant comparu devant le
-Commissariat central de police, Juge d’instruction, Notaire, Maire
-ou Commandant d’un poste de la Garde civile.
-
 4
 5
 6
 7
-8
 
-RO 2004 3215
+RO 2012 2895
 RO 1989 2433
 RO 1989 2433
 RO 1989 2433
-RO 1982 1934
 
 5
 
 0.142.103
 
-France9:
-
 Amitié. Etablissement et séjour
 
-– Passeport national de la République française en cours de validité ou périmé depuis moins de cinq ans (un nouveau modèle a
-été mis en circulation depuis le 28 avril 1999; l’ancien modèle,
+Espagne8:
+
+Passeport en cours de validité ou périmé depuis moins de cinq ans;
+Carte nationale d’identité en cours de validité;
+Pour les moins de 18 ans, carte nationale d’identité en cours de
+validité accompagnée de l’autorisation donnée par la personne
+exerçant la puissance paternelle ayant comparu devant le
+Commissariat central de police, Juge d’instruction, Notaire, Maire
+ou Commandant d’un poste de la Garde civile.
+
+France9:
+
+– Passeport national de la République française en cours de
+validité ou périmé depuis moins de cinq ans (un nouveau modèle
+a été mis en circulation depuis le 28 avril 1999; l’ancien modèle,
 délivré dans certaines hypothèses, demeure valable);
 – Carte officielle d’identité de la République française, en cours de
 validité;
 – Carte d’identité provisoire valable trois mois;
 – Carte d’identité pour étrangers, en cours de validité, délivrée par
-l’autorité compétente du pays de résidence, pour les Français résidant régulièrement en Belgique, au Luxembourg et en Suisse;
-cette carte devra mentionner la nationalité du titulaire.
+l’autorité compétente du pays de résidence, pour les Français
+résidant régulièrement en Belgique, au Luxembourg et en Suisse; cette carte devra mentionner la nationalité du titulaire.
 
 Grèce10:
 
 Passeport national en cours de validité;
-Carte d’identité touristique.
+Carte d’identité personnelle.
 
 Italie:
 
@@ -249,6 +261,27 @@ Carte personnelle d’identité délivrée aux fonctionnaires de l’Etat12
 
 Liechtenstein13 – le passeport national de la Principauté de Liechtenstein;
 – la carte d’identité de la Principauté de Liechtenstein.
+
+8
+9
+10
+11
+12
+13
+
+6
+
+RO 1982 1934
+RO 2004 3215
+RO 2008 651
+RO 1989 2433
+RO 1971 728
+RO 2004 3215
+
+Circulation des personnes
+
+0.142.103
+
 Luxembourg:
 
 Passeport en cours de validité ou périmé depuis moins de 5 ans;
@@ -265,27 +298,7 @@ Malte14:
 Passeport national en cours de validité;
 Carte d’identité officielle en cours de validité.
 
-9
-10
-11
-12
-13
-14
-
-6
-
-RO 2004 3215
-RO 1971 728
-RO 1989 2433
-RO 1971 728
-RO 2004 3215
-RO 1971 728
-
-Circulation des personnes
-
 Pays-Bas15:
-
-0.142.103
 
 – passeport national;
 – carte d’identité néerlandaise;
@@ -314,6 +327,22 @@ Slovénie17
 – passeport diplomatique en cours de validité;
 – passeport de service en cours de validité.
 
+14
+15
+16
+17
+
+RO 1971 728
+RO 2004 3215
+RO 2004 3215
+RO 2004 3215
+
+7
+
+0.142.103
+
+Amitié. Etablissement et séjour
+
 Suisse:
 
 Passeport national en cours de validité ou périmé depuis moins de
@@ -330,23 +359,32 @@ Passeport national en cours de validité;
 Certificat de voyage (pour un seul voyage et pour rentrer en
 Turquie).
 
-15
-16
-17
+Ukraine19
+
+– le passeport du citoyen de l’Ukraine pour le voyage à l’étranger;
+– le passeport diplomatique;
+– le passeport de service;
+– le document de voyage de l’enfant;
+– la carte d’identité du marin (en cas de présence
+d’nscription au role du navire ou relevé dudit role);
+– le certificat de membre de l’équipage (en cas de présence
+d’inscription à la mission de vol);
+– le certificat pour le retour en Ukraine (seulement pour le retour
+en Ukraine).
+
 18
+19
 
-RO 2004 3215
-RO 2004 3215
-RO 2004 3215
+8
+
 RO 1981 499
-
-7
+RO 2008 651.
 
 0.142.103
 
-Amitié. Etablissement et séjour
+Circulation des personnes
 
-Champ d'application le 2 octobre 200619
+Champ d’application le 2 octobre 200620
 Etats parties
 
 Ratification
@@ -387,6 +425,9 @@ Ukraine*
 20 décembre
 25 mai
 21 juin
+
+*
+**
 
 Entrée en vigueur
 
@@ -441,37 +482,39 @@ Entrée en vigueur
 1961
 2006
 
-* Réserves et déclarations.
-** Objections.
-
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
-Suisse20
+Suisse21
 La Suisse et l’Ukraine sont Parties à l’Accord européen du 13 décembre 1957 sur le
-régime de la circulation des personnes entre les pays membres du Conseil de l’Europe. Conformément à l’art. 7 de cet Accord, la Suisse a décidé la suspension temporaire avec effet immédiat de son application à l’égard de l’Ukraine, sauf en ce qui
-concerne les dispostions de l’art. 5.
+régime de la circulation des personnes entre les pays membres du Conseil de
+l’Europe. Conformément à l’art. 7 de cet Accord, la Suisse a décidé la suspension
+temporaire avec effet immédiat de son application à l’égard de l’Ukraine, sauf en ce
+qui concerne les dispostions de l’art. 5.
 L’application de cet Accord à l’égard de l’Ukraine est imcompatible avec le Règlement CE no 539/2001 dont l’annexe I dispose que l’Ukraine figure parmi les Etats
 dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières
 extérieures des Etats membres.
-19
-20
 
-8
+20
+21
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.eda.admin.ch/traites).
 RO 2007 421
 
-Circulation des personnes
+9
 
 0.142.103
 
+Amitié. Etablissement et séjour
+
 Objection relative à l’art. 11
-Suisse21
+Suisse22
 Objection partielle du 19 décembre 2001
 Par notification de modification d’annexe, datée du 26 octobre 2001, le Secrétariat a
 transmis aux Etats parties à l’accord une déclaration contenue dans une note verbale,
@@ -522,14 +565,8 @@ En conséquence, la Suisse fait objection à la modification envisagée de l’a
 dans la mesure où elle se rapporte au passeport de réfugié et au passeport pour
 étrangers.
 
-21
-
-RO 2004 3215
-
-9
-
-0.142.103
+22
 
 10
 
-Amitié. Etablissement et séjour
+RO 2004 3215
