@@ -4,13 +4,14 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Accordo europeo del 13 dicembre 1957 sulla circolazione delle persone fra i Paesi membri del Consiglio d'Europa (con All.)"
 lang: "it"
-version: "2006-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20061002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20061002-it-pdf-a.pdf"
+version: "2007-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.142.103
 Traduzione dai testi originali francese e inglese 1
+
+0.142.103
 
 Accordo
 europeo sulla circolazione delle persone fra i paesi membri
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 27 settembre 19662
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrato in vigore per la Svizzera il 1° gennaio 1967
 
-(Stato 20 febbraio 2007)
+(Stato 20 dicembre 2007)
 
 I governi firmatari, Membri del Consiglio d’Europa,
 animati dal desiderio di agevolare gli spostamenti delle persone fra i loro paesi,
@@ -56,7 +57,7 @@ Il Consiglio federale ha deciso di sospendere temporaneamente, con effetto dal
 
 0.142.103
 
-Amicizia · Domicilio · Dimora
+Amicizia Domicilio Dimora
 
 Art. 2
 Nella misura in cui sia ritenuto necessario da una o più Parti Contraenti, il passaggio
@@ -136,7 +137,8 @@ la data dell’entrata in vigore del presente Accordo e i nomi dei membri aventi
 
 b.
 
-il deposito di ogni strumento di adesione effettuato in applicazione del Particolo 10;
+il deposito di ogni strumento di adesione effettuato in applicazione
+dell’articolo 10;
 
 c.
 
@@ -147,7 +149,7 @@ e la data alla quale essa esplicherà effetto.
 
 0.142.103
 
-Amicizia · Domicilio · Dimora
+Amicizia Domicilio Dimora
 
 Art. 13
 Ciascuna Parte Contraente potrà mettere fine, per quanto la concerne, all’applicazione del presente Accordo, mediante un preavviso di tre mesi, dato con la notificazione al Segretario Generale del Consiglio d’Europa.
@@ -175,30 +177,39 @@ Belgio:
 
 Passaporto nazionale del Belgio valido o scaduto da meno di 5 anni;
 carta d’identità ufficiale;
-carta d’identità, valida come certificato d’immatricolazione, rilasciata a un cittadino belga da un agente diplomatico o consolare del
-Belgio all’estero;5
-certificato d’identità con fotografia, rilasciato da un’amministrazione comunale belga a un bambino di età inferiore ai 12 anni;
+carta d’identità, valida come certificato d’immatricolazione,
+rilasciata a un cittadino belga da un agente diplomatico o consolare
+del Belgio all’estero;5
+certificato d’identità con fotografia, rilasciato da
+un’amministrazio-ne comunale belga a un bambino di età inferiore
+ai 12 anni;
 carta d’identità senza fotografia, rilasciata ai bambini di età inferiore
 ai 12 anni, da un’amministrazione comunale belga; tuttavia,
 il documento sarà ammesso soltanto per i bambini che viaggiano in
 compagnia dei loro genitori;
-carta d’identità per stranieri valida, rilasciata dall’autorità competente del paese di residenza, per i Belgi residenti regolarmente in Francia, Lussemburgo e Svizzera, menzionante che il titolare è di cittadinanza belga;
+carta d’identità per stranieri valida, rilasciata dall’autorità
+competente del paese di residenza, per i Belgi residenti
+regolarmente in Francia, Lussemburgo e Svizzera, menzionante che
+il titolare è di cittadinanza belga;
 carta d’identità provvisoria.6
 
 Francia:7
 
 – Passaporto nazionale della Repubblica francese valido o scaduto
-da meno di cinque anni (un nuovo modello è stato messo in circolazione il 28 aprile 1999; il vecchio modello, rilasciato ancora
-a determinate condizioni, rimane valido);
+da meno di cinque anni (un nuovo modello è stato messo in
+circolazione il 28 aprile 1999; il vecchio modello, rilasciato
+ancora a determinate condizioni, rimane valido);
 – carta ufficiale d’identità della Repubblica francese valida;
 – carta d’identità provvisoria valida tre mesi;
-– carta d’identità per stranieri valida, rilasciata dall’autorità competente del Paese di residenza, per i Francesi che risiedono regolarmente in Belgio, nel Lussemburgo e in Svizzera; questa carta
+– carta d’identità per stranieri valida, rilasciata dall’autorità
+competente del Paese di residenza, per i Francesi che risiedono
+regolarmente in Belgio, nel Lussemburgo e in Svizzera; questa carta
 deve menzionare la nazionalità del titolare.
 
 Grecia:8
 
-Passaporto nazionale valido;
-carta turistica d’identità.
+– Passaporto nazionale valido;
+– carta personale d’identità.
 
 5
 6
@@ -208,14 +219,15 @@ carta turistica d’identità.
 RU 1989 2433
 RU 1989 2433
 RU 2004 3215
-RU 1983 1492
+RU 2008 651
 
 5
 
 0.142.103
+
 Italia:
 
-Amicizia · Domicilio · Dimora
+Amicizia Domicilio Dimora
 
 Passaporto nazionale della Repubblica italiana valido;
 carta d’identità ufficiale della Repubblica italiana, vidimata dalle
@@ -273,15 +285,18 @@ Circolazione delle persone
 
 0.142.103
 
-– Passaporto nazionale o certificato di viaggio per bambini della
 Repubblica
-Repubblica federale di Germania valido o scaduto da meno di un
+– Passaporto valido o scaduto da meno di un anno;
 federale
-anno;
+– passaporto provvisorio valido o scaduto da meno di
 di Germania:15
-– carta d’identità provvisoria della Repubblica federale di Germania
-valida;
-– carta d’identità della Repubblica federale di Germania valida.
+un anno;
+– passaporto per bambini o certificato di viaggio per
+bambini della Repubblica federale di Germania valido o scaduto
+da meno di un anno;
+– carta d’identità ufficiale della Repubblica federale di Germania
+valida o scaduta da meno di un anno;
+– carta d’identità provvisoria della Repubblica federale di Germania valida.
 Slovenia:16
 
 – Passaporto nazionale valido;
@@ -291,39 +306,55 @@ Slovenia:16
 Spagna:17
 
 Passaporto valido o scaduto da meno di cinque anni;
-per i minori di 18 anni, carta nazionale d’identità valida accompagnata da autorizzazione rilasciata da una persona che esercita la
-patria potestà davanti al Commissariato centrale di polizia, Giudice
-istruttore, Notaio, Sindaco o Comandante d’un posto della Guardia
-civile.
+per i minori di 18 anni, carta nazionale d’identità valida
+accompagnata da autorizzazione rilasciata da una persona che
+esercita la patria potestà davanti al Commissariato centrale di
+polizia, Giudice istruttore, Notaio, Sindaco o Comandante d’un
+posto della Guardia civile.
 
 Svizzera:
 
 Passaporto svizzero valido o scaduto da meno di cinque anni;
 carta d’identità svizzera valida, rilasciata da un’autorità cantonale o
 comunale;
-per minori di 15 anni, privi di passaporto o carta d’identità, un
-certificato rilasciato da una autorità cantonale.
+per minori di 15 anni, privi di passaporto o carta d’identità,
+un certificato rilasciato da una autorità cantonale.
 
 Turchia:
 
 Passaporto nazionale valido;
 visto di viaggio (per un solo viaggio di andata e ritorno in Turchia).
 
+Ucraina:18
+
+– Passaporto di viaggio di cittadino ucraino per il viaggio all’estero;
+– passaporto diplomatico;
+– passaporto di servizio;
+– documento di viaggio per bambini;
+– carta d’identità di marinaio (se sussiste un’iscrizione sulla lista di
+bordo o su un estratto della stessa);
+– certificato di personale navigante (se sussiste un’iscrizione sulla
+lista di volo);
+– documento di viaggio di ritorno in Ucraina (soltanto per il ritorno
+in Ucraina).
+
 15
 16
 17
+18
 
-RU 2004 3215
+RU 2012 2895
 RU 2004 3215
 RU 1982 1934
+RU 2008 651
 
 7
 
 0.142.103
 
-Amicizia · Domicilio · Dimora
+Amicizia Domicilio Dimora
 
-Campo d'applicazione il 2 ottobre 200618
+Campo d’applicazione il 2 ottobre 200619
 Stati partecipanti
 
 Ratifica
@@ -428,7 +459,7 @@ Consiglio d’Europa: http://conventions.coe.int od ottenere presso la Direzione
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera19
+Svizzera20
 La Svizzera e l’Ucraina sono parti dell’Accordo europeo del 13 dicembre 1957 sulla
 circolazione delle persone fra i Paesi membri del Consiglio d’Europa. Conformemente all’articolo 7 di tale Accordo, la Svizzera ha deciso di sospenderne temporaneamente l’applicazione rispetto all’Ucraina, salvo per quanto concerne le disposizioni dell’articolo 5.
 L’applicazione dell’Accordo nei confronti dell’Ucraina non è compatibile con il
@@ -436,13 +467,13 @@ Regolamento CE no 539/2001 il cui allegato I stabilisce che l’Ucraina figura t
 Stati i cui cittadini sottostanno all’obbligo del visto per varcare le frontiere esterne
 degli Stati membri dell’UE.
 
-18
 19
+20
 
 8
 
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.eda.admin.ch/trattati).
 RU 2007 421
 
 Circolazione delle persone
@@ -450,7 +481,7 @@ Circolazione delle persone
 0.142.103
 
 Obiezione
-Obiezione relativa all’articolo 1120
+Obiezione relativa all’articolo 1121
 Obiezione parziale del 19 dicembre 2001
 Con la notifica del 26 ottobre 2001 relativa alla modifica dell’Allegato, il Segretariato ha trasmesso agli Stati parte all’Accordo una dichiarazione contenuta in una nota
 verbale del 21 settembre 2001 del Ministero degli affari esteri dei Paesi Bassi.
@@ -499,7 +530,7 @@ Di conseguenza, la Svizzera fa un’obiezione alla modifica prevista nell’Alle
 nella misura in cui essa si riferisce al passaporto di rifugiato e al passaporto per
 stranieri.
 
-20
+21
 
 RU 2004 3215
 
@@ -509,4 +540,4 @@ RU 2004 3215
 
 10
 
-Amicizia · Domicilio · Dimora
+Amicizia Domicilio Dimora

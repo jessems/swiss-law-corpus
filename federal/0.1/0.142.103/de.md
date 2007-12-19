@@ -4,12 +4,12 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Europäisches Übereinkommen vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen den Mitgliedstaaten des Europarates (mit Anlage)"
 lang: "de"
-version: "2006-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20061002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20061002-de-pdf-a.pdf"
+version: "2007-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20071220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20071220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung aus dem englischen und französischen Orginaltext1
+Übersetzung aus dem englischen und französischen Originaltext1
 
 0.142.103
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 1. Januar 1967
 
-(Stand am 20. Februar 2007)
+(Stand am 20. Dezember 2007)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates,
 in dem Wunsch, den Personenverkehr zwischen ihren Staaten zu erleichtern,
@@ -115,7 +115,8 @@ Art. 11
 Jede Regierung, die dieses Übereinkommen zu unterzeichnen oder ihm beizutreten
 wünscht und ihre für die Anlage bestimmte Liste der in Artikel 1 Absatz 1 vorgesehenen Dokumente noch nicht aufgestellt hat, legt den Vertragsparteien eine solche
 durch Vermittlung des Generalsekretärs des Europarates vor. Diese Liste gilt als von
-allen Vertragsparteien genehmigt und wird der Anlage zu diesem Übereinkommenbeigefügt, wenn binnen zwei Monaten, nachdem sie der Generalsekretär übermittelt
+allen Vertragsparteien genehmigt und wird der Anlage zu diesem Übereinkommen
+beigefügt, wenn binnen zwei Monaten, nachdem sie der Generalsekretär übermittelt
 hat, keine Einwendungen dagegen erhoben werden.
 Das gleiche Verfahren wird angewendet, wenn eine Unterzeichnerregierung die von
 ihr aufgestellt und in der Anlage enthaltene Liste der Dokumente zu ändern wünscht.
@@ -181,28 +182,21 @@ Frankreich7
 
 – Gültiger oder seit weniger als fünf Jahren abgelaufener Reisepass der französischen Republik (ein neues Modell wurde am
 28. April 1999 in Umlauf gebracht, das alte Modell, das unter
-gewissen Voraussetzungen noch ausgestellt wird , bleibt weiterhin gültig);
+gewissen Voraussetzungen noch ausgestellt wird , bleibt
+weiterhin gültig);
 – Gültige amtliche Identitätskarte der Französischen Republik;
 – Für drei Monate gültige behelfsmässige Identitätskarte;
-– gültige Identitätskarte für Ausländer, aus der die Staatsangehörigkeit des Inhabers hervorgeht, ausgestellt von der zuständigen Behörde des Aufenthaltsstaates für Franzosen, die ordnungsgemäss in Belgien, Luxemburg und der Schweiz
+– gültige Identitätskarte für Ausländer, aus der die Staatsangehörigkeit des Inhabers hervorgeht, ausgestellt von der
+zuständigen Behörde des Aufenthaltsstaates für Franzosen,
+die ordnungsgemäss in Belgien, Luxemburg und der Schweiz
 wohnhaft sind.
-
-Bundesrepublik
-Deutschland8
-
-– Gültiger oder seit weniger als einem Jahr abgelaufener Reisepass oder Kinderausweis der Bundesrepublik Deutschland;
-– gültige behelfsmässige Identitätskarte der Bundesrepublik
-Deutschland
-– gültige Identitätskarte der Bundesrepublik Deutschland
 
 5
 6
 7
-8
 
 AS 1989 2433
 AS 1989 2433
-AS 2004 3215
 AS 2004 3215
 
 5
@@ -211,10 +205,21 @@ AS 2004 3215
 
 Freundschaft. Niederlassung und Aufenthalt
 
+Bundesrepublik
+Deutschland8
+
+– gültiger oder seit weniger als einem Jahr abgelaufener Reisepass;
+– gültiger oder seit weniger als einem Jahr abgelaufener behelfsmässiger Reisepass;
+– gültiger oder seit weniger als einem Jahr abgelaufener Reisepass für Kinder oder Kinderausweis der
+Bundesrepublik Deutschland;
+– gültige behelfsmässige Identitätskarte der Bundesrepublik
+Deutschland;
+– gültige Identitätskarte der Bundesrepublik Deutschland
+
 Griechenland9
 
-Gültiger griechischer Reisepass;
-Touristen-Identitätskarte.
+– Gültiger griechischer Reisepass;
+– persönliche Identitätskarte.
 
 Italien
 
@@ -247,6 +252,26 @@ Malta13
 Gültiger maltesischer Reisepass;
 gültige amtliche Identitätskarte.
 
+8
+9
+10
+11
+12
+13
+
+6
+
+AS 2012 2895
+AS 2008 651
+AS 1989 2433
+AS 1971 727
+AS 2004 3215
+AS 1971 727
+
+0.142.103
+
+Personenverkehr
+
 Niederlande14
 
 – Gültiger Pass;
@@ -256,26 +281,6 @@ Niederlande14
 – Dienstpass;
 – Passierschein;
 – behelfsmässiger Pass;
-
-9
-10
-11
-12
-13
-14
-
-6
-
-AS 1971 727
-AS 1989 2433
-AS 1971 727
-AS 2004 3215
-AS 1971 727
-AS 2004 3215
-
-0.142.103
-
-Personenverkehr
 
 Österreich
 
@@ -295,7 +300,9 @@ Gültiger oder seit weniger als fünf Jahren abgelaufener
 Schweizerpass;
 gültige schweizerische Identitätskarte, ausgestellt durch eine
 Kantons- oder Gemeindebehörde;
-für Kinder unter fünfzehn Jahren, die weder Pass noch Identitätskarte besitzen: Kinderausweis, ausgestellt durch eine Kantonsbehörde.
+für Kinder unter fünfzehn Jahren, die weder Pass noch
+Identitätskarte besitzen: Kinderausweis, ausgestellt durch eine
+Kantonsbehörde.
 
 Slowenien16
 
@@ -312,21 +319,15 @@ beilgelegter Bewilligung der Person, welche die elterliche Gewalt wahrnimmt, wob
 Notar, einem Bürgermeister oder dem Kommandanten eines
 Postens der Zivilgarde abgegeben worden sein muss.
 
-Türkei18
-
-Gültiger Reisepass;
-amtliche Identitäts- und Reisepapiere (nur für eine einzige
-Aus- und Rückreise in der Türkei).
-
+14
 15
 16
 17
-18
 
 AS 2004 3215
 AS 2004 3215
+AS 2004 3215
 AS 1982 1934
-AS 1981 499
 
 7
 
@@ -334,13 +335,46 @@ AS 1981 499
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Geltungsbereich des Übereinkommens am 2. Oktober 200619
+Türkei18
+
+Gültiger Reisepass;
+amtliche Identitäts- und Reisepapiere (nur für eine einzige
+Aus- und Rückreise in der Türkei).
+
+Ukraine19
+
+– Reisepass eines Ukrainischen Staatsbürgers für die Reise ins
+Ausland;
+– Diplomatenpass;
+– Dienstpass;
+– Reisedokument für Kinder;
+– Identitätsdokument für Seemänner (sofern eine Registrierung
+auf der Bordliste oder einem Auszug davon vorliegt)
+– Ausweis für Besatzungsmitglieder (sofern eine Registrierung
+auf der Flugliste vorliegt);
+– Identitätsausweis für die Rückkehr in die Ukraine (nur für die
+Rückkehr in die Ukraine).
+
+18
+19
+
+8
+
+AS 1981 499
+AS 2008 651
+
+0.142.103
+
+Personenverkehr
+
+Geltungsbereich des Übereinkommens am 2. Oktober 200620
 Vertragsstaaten
 
 Ratifikation
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Belgien* **
 Deutschland* **
@@ -359,40 +393,28 @@ Spanien* **
 Türkei*
 Ukraine*
 
-13. Dezember
+13. Dezember 1957 U
 30. Mai
-13. Dezember
-13. Dezember
-13. Dezember
-25. September
-24. April
-7. Mai
-24. Februar
-13. Dezember
-22. November
-20. Dezember
-11. Dezember
-18. Mai
-25. Mai
-21. Juni
-
-Inkrafttreten
-
-1957 U
 1958
-1957 U
-1957 U
-1957 U
-1998 U
+13. Dezember 1957 U
+13. Dezember 1957 U
+13. Dezember 1957 U
+25. September 1998 U
+24. April
 1961
+7. Mai
 1968
+24. Februar
 1961
-1957
-1979
-1966
-2001
+13. Dezember 1957
+22. November 1979
+20. Dezember 1966
+11. Dezember 2001
+18. Mai
 1982
+25. Mai
 1961 U
+21. Juni
 2006
 
 1. Januar
@@ -412,6 +434,9 @@ Inkrafttreten
 1. Juni
 1. Juli
 
+*
+**
+
 1958
 1958
 1958
@@ -429,41 +454,39 @@ Inkrafttreten
 1961
 2006
 
-*
-**
-
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der
 Einwendung der Schweiz, in der SR nicht veröffentlicht. Über die Texte dieser
 Vorbehalte, Erklärungen und Einwendungen gibt die Internetseite des Europarates
 (http://conventions.coe.int) oder die Sektion Staatsverträge, Direktion für Völkerrecht,
-Eidgenössisches Departement für auswärtige Angelegenheiten, 3003 Bern
-(DV-STAATSVERTRAEGE@eda.admin.ch), Auskunft.
-
-19
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-8
-
-Personenverkehr
-
-0.142.103
+Eidgenössisches Departement für auswärtige Angelegenheiten, 3003 Bern, Auskunft.
 
 Vorbehalte und Erklärungen
-Schweiz20
+Schweiz21
 Die Schweiz und die Ukraine sind Vertragsparteien des Europäischen Übereinkommens vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen
 den Mitgliedstaaten des Europarates. Gestützt auf Artikel 7 dieses Übereinkommens
 hat die Schweiz beschlossen, die Anwendung dieses Übereinkommens, mit Ausnahme der Bestimmungen des Artikels 5, gegenüber der Ukraine mit sofortiger
 Wirkung vorübergehend einzustellen.
 Die Anwendung dieses Übereinkommens gegenüber der Ukraine ist unvereinbar mit
 der Verordnung (EG) Nr. 539/2001, deren Anhang I festlegt, dass die Ukraine zu
+20
+21
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+AS 2007 421
+
+9
+
+0.142.103
+
+Freundschaft. Niederlassung und Aufenthalt
+
 den Staaten gehört, deren Angehörige beim Überschreiten der Aussengrenzen der
 Mitgliedstaaten im Besitz eines Visums sein müssen.
 
-Einwendung gemäss Artikel 1121
+Einwendung gemäss Artikel 1122
 Schweiz
 Partielle Einwendung vom 19. Dezember 2001
 Mit Notifikation vom 26. Oktober 2001 über die Änderung der Anlage hat das
@@ -501,20 +524,7 @@ behelfsmässiger Pass.
 
 Dagegen können die schweizerischen Behörden nicht akzeptieren, dass der Reiseausweis für Flüchtlinge und der Pass für ausländische Personen, die in der zitierten
 Erklärung gleichfalls erwähnt werden, in diesem Übereinkommen geregelt werden.
-In der Tat sind die im Übereinkommen vorgesehenen Erleichterungen für die Einreise in das Hoheitsgebiet der anderen Partei nicht anwendbar, sofern die Inhaberinnen
-20
-21
-
-AS 2007 421
-AS 2004 3215
-
-9
-
-0.142.103
-
-Freundschaft. Niederlassung und Aufenthalt
-
-und Inhaber dieser Dokumente nicht das Bürgerrecht der einen oder der anderen
+In der Tat sind die im Übereinkommen vorgesehenen Erleichterungen für die Einreise in das Hoheitsgebiet der anderen Partei nicht anwendbar, sofern die Inhaberinnen und Inhaber dieser Dokumente nicht das Bürgerrecht der einen oder der anderen
 Vertragspartei besitzen (vgl. Art. 1 Absatz 1 der Vereinbarung).
 Übrigens präzisiert das Übereinkommen in Artikel 5 wie folgt: «Jede Vertragspartei
 gestattet dem Inhaber eines Dokumentes, das in der von ihr erstellten und in der
@@ -522,8 +532,25 @@ Anlage zu diesem Übereinkommen enthaltenen Liste aufgeführt ist, ohne weiteres
 die Wiedereinreise in in ihr Hoheitsgebiet, auch wenn die Staatsangehörigkeit des
 Betreffenden strittig ist.» Indessen kommt keine Formulierung vor, welche die
 Auslegung erlauben würde, der Reiseausweis für Flüchtlinge und der Pass für ausländische Personen seien für die Wiedereinreise in die Niederlande ebenfalls bedingungslos und ohne weiteres gültig.
+
+22
+
+10
+
+AS 2004 3215
+
+Personenverkehr
+
+0.142.103
+
 Deshalb macht die Schweiz eine Einwendung gegen die vorgesehene Änderung der
 Anlage, soweit sich diese auf den Reiseausweis für Flüchtlinge und den Pass für
 ausländische Personen bezieht.
 
-10
+11
+
+0.142.103
+
+12
+
+Freundschaft. Niederlassung und Aufenthalt
