@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/115505/it"
+version: "2007-12-21"
+source: "https://www.lexfind.ch/tolv/115507/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -262,17 +262,17 @@ c) singoli oneri lavorativi imputabili direttamente al progetto che possono esse
 del 15% al massimo dei costi computabili.
 Mercati del bestiame da macello
 1
-Art. 20
+Art. 201)
 All’Unione dei contadini ticinesi (in seguito UCT) è versato un contributo annuo di 280’000.-franchi per l’organizzazione dei mercati del bestiame da macello.
 2
 Il contributo copre in primo luogo i costi organizzativi dei mercati e di trasporto degli animali alle piazze di
 mercato.
 3
-Per il bestiame da macello venduto a terzi e macellato entro 30 giorni dall’acquisto sulla piazza di mercato
-è versato un contributo unico fissato dall’organizzazione nell’ambito del contributo versato dal Cantone.
-4
-L’UCT emana un regolamento relativo ai mercati del bestiame da macello che deve essere approvato dal
+L’UCT emana un regolamento relativo ai mercati del bestiame da macello che è approvato dal
 Dipartimento.
+4
+Per il bestiame da macello venduto a terzi sulla piazza di mercato e in seguito macellato è versato un
+contributo unico secondo il regolamento dell’UCT nell’ambito del contributo versato dal Cantone.
 5
 L’UCT presenta alla Sezione entro il 31 marzo un rendiconto ﬁnanziario sull’esercizio dell’anno precedente
 che comprende pure il numero dei mercati, dei capi presentati e sussidiati suddivisi per specie.
@@ -653,8 +653,8 @@ Limitazione della produzione
 1
 Art. 53
 Sentiti l’Ordine della DOC e l’IVT, la Sezione può ﬁssare limiti di produzione inferiori a quelli
-previsti dal diritto federale per le uve delle categorie 1, 2 e 3.1)
-2 2)
+previsti dal diritto federale per le uve delle categorie 1, 2 e 3.2)
+2 3)
 …
 3
 I limiti di produzione si riferiscono alla superﬁcie occupata dal vigneto e alla varietà; in caso di vigneti
@@ -662,14 +662,14 @@ estensivi è ammesso un computo massimo di 3 m 2/ceppo per le forme di allevamen
 m2/ceppo per quelle a pergola.
 4
 Per il computo pieno possono venire prese in considerazione unicamente viti con un’età minima di 3 anni;
-per le viti con più di 2 anni viene computato solo il 50% dei limiti di produzione fissati.3)
+per le viti con più di 2 anni viene computato solo il 50% dei limiti di produzione fissati.4)
 Certificato di produzione
 1
 Art. 54
 Sulla base del Catasto, la Sezione rilascia i Certificati di produzione.
 2
 Di principio, per produttore, vigneto, varietà e destinatario è rilasciato un Certiﬁcato di produzione se vi è
-uva destinata alla produzione di vino commerciale o vinificazione ad uso proprio presso terzi.4)
+uva destinata alla produzione di vino commerciale o vinificazione ad uso proprio presso terzi.5)
 3
 Nessuna fornitura e elaborazione d’uva può avvenire senza che una copia del Certiﬁcato di produzione sia
 stata depositata in precedenza presso chi ritira o trasforma le uve.
@@ -697,9 +697,9 @@ n) eventualmente firma del viticoltore o di un suo rappresentante.
 3
 La trasmissione giornaliera degli Attestati di controllo alla Sezione può essere omessa previo accordo
 
-scritto della Sezione, se i dati sono trasmessi alla stessa tramite supporto elettronico.5)
+scritto della Sezione, se i dati sono trasmessi alla stessa tramite supporto elettronico.6)
 4
-Per l’emissione degli Attestati di controllo sono usati solo i moduli uﬃciali o moduli approvati dalla Sezione.
+Per l’emissione degli Attestati di controllo sono usati solo i moduli ufficiali o moduli approvati dalla Sezione.
 5
 Nessuna elaborazione dell’uva può iniziare se non è stato emesso l’Attestato di controllo.
 6
@@ -768,10 +768,10 @@ b) categoria 2: vini con denominazione di provenienza;
 c) categoria 3: vini senza indicazione d’origine, né di provenienza.
 2
 I vini ottenuti con uve prodotte in Mesolcina e viniﬁcate in Ticino possono portare una DOC cantonale a
-condizione che per la loro produzione siano rispettati i criteri vigenti per i vini DOC ticinesi.6)
+condizione che per la loro produzione siano rispettati i criteri vigenti per i vini DOC ticinesi.7)
 Denominazione di origine controllata (DOC)
 1
-Art. 627)
+Art. 628)
 I vini della prima categoria sono vini ottenuti con uve prodotte e viniﬁcate nel Cantone, per la
 
 produzione dei quali sono state rispettate le corrispondenti norme vigenti e i disposti emanati dall’Ordine
@@ -792,15 +792,15 @@ Denominazione di provenienza (DP)
 1
 Art. 63
 Il limite di produzione previsto dall’art. 372 cpv. 2 dell’Ordinanza sulle derrate alimentari è
-fissato in 1,4 kg/m2 e concerne solo le uve di ceppo europeo, esclusi gli incroci interspecifici. 8)
-2 9)
+fissato in 1,4 kg/m2 e concerne solo le uve di ceppo europeo, esclusi gli incroci interspecifici. 9)
+2 10)
 ...
 Capitolo IV
 Vini DOC
 Condizioni per l’uso delle DOC
 1
 Art. 64
-L’Ordine della DOC può emanare direttive per l’uso delle DOC. 10)
+L’Ordine della DOC può emanare direttive per l’uso delle DOC. 11)
 2
 L’Ordine della DOC, oltre a quelle previste dalle norme federali e cantonali, può prevedere altre misure
 volte a garantire l’uso, la gestione e il controllo ottimali delle DOC, in particolare può:
@@ -890,7 +890,7 @@ quale la gestione del terreno è di maggior utilità per la propria base azienda
 Rilascio dell’autorizzazione
 1
 Art. 73
-Se la domanda è accolta, la Sezione rilascia l’autorizzazione di coltivare che implica per il
+Se la domanda è accolta, l a Sezione rilascia l’autorizzazione di coltivare che implica per il
 proprietario l’obbligo di tollerare.
 2
 La Sezione può fissare condizioni relative alla gestione del terreno tenendo conto delle sue particolarità.
@@ -912,21 +912,15 @@ Specie animali
 Art. 75
 Il presente Regolamento si applica all’allevamento di animali delle specie bovina, caprina, ovina,
 suina ed equina.
-Organizzazioni nazionali di allevamento
-1
 Art. 76
-Il Cantone, giusta l’art. 6 cpv. 2 dell’Ordinanza federale concernente l’allevamento di animali del
-7 dicembre 1998, versa un contributo uguale a quello della Confederazione per sostenere i provvedimenti
-citati negli art. da 7 a 13 dell’Ordinanza federale concernente l’allevamento di animali.
-2
 
-2
+…12)
 
-Il Cantone versa un contributo che unitamente a quello federale corrisponda all’importo ﬁssato dall’Uﬃcio
-federale dell’agricoltura per il periodo di conteggio per sostenere il provvedimento citato nell’art. 7 cpv. 4
-dell’Ordinanza federale concernente l’allevamento di animali.
 Inseminazione dei bovini
 1
+
+1
+
 Art. 77
 A copertura dei costi dell’inseminazione artiﬁciale (in seguito IA) dei bovini il Cantone versa alle
 aziende agricole possessori di bovini un contributo annuo.
@@ -998,13 +992,13 @@ disporre dell’autorizzazione al libero esercizio nel Cantone.
 Il concorso per l’assunzione del veterinario di Condotta è pubblicato sul Foglio ufficiale.
 3
 Il veterinario di Condotta può essere chiamato a svolgere, su incarico dell’Uﬃcio del veterinario cantonale,
-
 le mansioni uﬃciali in conformità alla legislazione federale e cantonale sulla lotta contro le epizoozie e
 l’igiene delle carni.
 Tariffa di condotta
 1
 Art. 85
 La tariﬀa di Condotta per unità bestiame grosso (in seguito UBG) è stabilita annualmente
+
 tenendo conto del fabbisogno finanziario della Condotta e delle UBG presenti nel comprensorio.
 2
 Essa soggiace all’approvazione del Dipartimento.
@@ -1014,7 +1008,7 @@ Art. 86
 Al ﬁnanziamento delle Condotte concorrono i gestori di aziende agricole con animali delle
 specie bovina, ovina, caprina, suina ed equina.
 2
-Per la determinazione degli eﬀettivi del bestiame la Condotta fa capo ai dati del censimento ai ﬁni dei
+Per la determinazione degli eﬀettivi del bestiame l a Condotta fa capo ai dati del censimento ai ﬁni dei
 pagamenti diretti.
 Contributo cantonale
 1
@@ -1075,16 +1069,16 @@ d) la percentuale per il calcolo dell’indennizzo in caso di morte o macellazio
 suo delegato;
 e) la modalità di valutazione e di vendita dell’animale da macellare o macellato;
 f) a chi spetta il ricavo dalla macellazione;
-
-g)
-
-le eventuali prestazioni supplementari della Cassa, quali la partecipazione alle spese di visita e cura
+g) le eventuali prestazioni supplementari della Cassa, quali la partecipazione alle spese di visita e cura
 veterinaria, pareggio delle unghie, ecc.;
 h) le condizioni assicurative per il bestiame venduto o di nuovo acquisto;
 i)
 le norme disciplinari verso soci che non rispettano lo Statuto o si rendono colpevoli di atti dannosi alla
 Cassa;
-l) la nomina di una commissione per l’evasione dei ricorsi proponibili contro le decisioni degli organi della
+
+l)
+
+la nomina di una commissione per l’evasione dei ricorsi proponibili contro le decisioni degli organi della
 Cassa;
 m) lo scioglimento e la relativa devoluzione del patrimonio sociale.
 2
@@ -1149,13 +1143,13 @@ Contributo cantonale
 Art. 100
 Il contributo annuo alle Casse è pari al 40% dei contributi versati dai possessori nell’anno
 precedente.
-
 TITOLO XV
 Organizzazioni agricole
 Incasso quota per l’UCT
 1
 Art. 101
 Su richiesta dell’UCT, la Sezione trattiene dall’ammontare dei pagamenti diretti le quote
+
 volontarie di cui all’art. 31 della Legge sull’agricoltura. Nel rispetto della Legge sulla protezione dei dati
 personali la Sezione mette a disposizione dell’UCT annualmente entro il 30 giugno l’elenco delle aziende
 richiedenti i pagamenti diretti. L’UCT fornisce annualmente entro il 30 settembre l’elenco delle aziende
@@ -1190,7 +1184,7 @@ La Sezione può inoltre condurre indagini statistiche supplementari.
 Forma delle rilevazioni e trasmissioni dei dati
 1
 Art. 105
-La Sezione può impiegare questionari propri o altri mezzi per l’esecuzione delle rilevazioni .
+La Sezione può impiegare questionari propri o altri mezzi per l’esecuzione delle rilevazioni.
 2
 I dati rilevati dalla Sezione possono essere utilizzati per l’applicazione di disposizioni federali e cantonali
 nell’ambito agricolo, veterinario, fitosanitario e statistico.
@@ -1218,7 +1212,6 @@ Le misure amministrative in violazione del presente Regolamento sono pronunciate
 Dipartimento, o dalla Scuola secondo le disposizioni della Legge sull’agricoltura.
 2
 La Sezione revoca il riconoscimento delle forme di azienda qualora le condizioni deﬁnite dall’Ordinanza
-
 federale sulla terminologia agricola del 7 dicembre 1998 (OTerm) non siano più date.
 3
 Chiunque, intenzionalmente o per negligenza, fornisce indicazioni false o inesatte per l’ottenimento dei
@@ -1227,6 +1220,9 @@ contributi può essere escluso, per un periodo di 5 anni al massimo, dal diritto
 A chi viola in modo grave o ripetutamente le normative sull’uso delle DOC, l’Ordine della DOC vieta l’uso
 delle medesime fino ad un massimo di 5 anni.
 5
+
+5
+
 Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono a carico
 dell’ente o della persona responsabile.
 Vigneti impiantati illecitamente
@@ -1291,10 +1287,10 @@ Art. 116
 L’autorità competente può respingere la domanda se le informazioni richieste non vengono
 fornite in tempo utile, sono incomplete o tendenziose oppure se non vengono concessi gli accessi agli
 edifici o alle superfici.
-
 Decisioni
 Art. 117 L’autorità competente esamina la domanda, determina l’ammontare di un eventuale contributo e
 comunica la decisione al gestore che ha fatto la domanda.
+
 Direttive e istruzioni
 1
 Art. 118
@@ -1372,22 +1368,21 @@ a) Abbonamento annuo
 200.-- fr.
 b) Tariffa oraria
 40.-- fr./ora
-
-c)
-d)
-e)
-
-Tariffa forfetaria per trasferta
+c) Tariffa forfetaria per trasferta
 20.-- fr.
-Piano di foraggiamento
-10.-- fr./vacca massimo fr. 100.-Piano di concimazione
+d) Piano di foraggiamento
+10.-- fr./vacca massimo fr. 100.-e) Piano di concimazione
 aziendale
 100.-- fr.
 particellare
 10.-- fr./parcella
-f) Preventivo aziendale (budget)
+
+f)
+g)
+
+Preventivo aziendale (budget)
 250.-- fr.
-g) Perizie, stime, studi agronomici per enti
+Perizie, stime, studi agronomici per enti
 pubblici o organizzazioni private
 80.-- fr./ora
 2
@@ -1408,9 +1403,9 @@ Le superﬁci vitate computate, deﬁnite dal previgente Regolamento sulla vitic
 Registro dei vigneti al momento dell’entrata in vigore del presente Regolamento, sono iscritte d’uﬃcio nel
 Catasto viticolo a condizione che la loro produzione per l’uso commerciale di vino non sia espressamente
 stata limitata.
-2 11)
+2 13)
 …
-3 12)
+3 14)
 …
 Condotte veterinarie
 Art. 126
@@ -1448,22 +1443,22 @@ ticinesi del 24 settembre 2002.
 Capitolo V
 Entrata in vigore
 Entrata in vigore
-
 Art. 128
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.13)
+entra immediatamente in vigore.15)
 
 Pubblicato nel BU 2004, 3.
 
 Note:
 1)
-Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
-vendemmia 2004 - BU 2004, 409.
+
+Art. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 615.
+
 2)
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 3)
-Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 4)
 Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
@@ -1475,23 +1470,30 @@ vendemmia 2004 - BU 2004, 409.
 Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 7)
-Art. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 8)
-Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+Art. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 9)
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
-vendemmia 2004 - BU 2004, 409.
-10)
 Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
-11)
+10)
 Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+vendemmia 2004 - BU 2004, 409.
+11)
+Cpv. modiﬁcato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
 12)
+
+Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
+
+13)
 Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
 vendemmia 2004 - BU 2004, 409.
-13)
+14)
+Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla
+vendemmia 2004 - BU 2004, 409.
+15)
 
 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
