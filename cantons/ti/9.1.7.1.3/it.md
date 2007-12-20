@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.1.7.1.3"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE e dello sfruttamento delle energie rinnovabili indigene"
 lang: "it"
-version: "2007-06-15"
-source: "https://www.lexfind.ch/tolv/125277/it"
+version: "2007-12-21"
+source: "https://www.lexfind.ch/tolv/125280/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22455"
 format: "pdf"
 ---
@@ -37,17 +37,14 @@ Art. 21)
 La ripartizione indicativa del credito quadro tra le componenti del programma promozionale è la
 seguente:
 Impianti a legna
-1'200'000.-Promozione energia del legno AELSI
-200'000.-Minergie nuovo
-950'000.-Minergie risanamento
-700'000.-Minergie-P e Minergie ECO
-60'000.-Solare termico
-850'000.-Solare fotovoltaico
-400'000.-Biogas/recupero calore
-150'000.-Promozione delle attività d’informazione
-e di politica energetica dei Comuni
-140'000.-Gestione programma promozionali
-150'000.-Capitolo II
+1 200 000.-Promozione energia del legno AELSI
+200 000.-Minergie nuovo, Minergie risanamenti, Minergie P, Minergie ECO
+1 575 000.-Solare termico
+850 000.-Solare fotovoltaico
+535 000.-Biogas/recupero calore
+150 000.-Promozione delle attività d’informazione e di politica energetica dei Comuni
+140 000.-Gestione programma promozionali
+150 000.-Capitolo II
 Autorità competente
 SPAAS
 1
@@ -69,14 +66,15 @@ superficie (SRE) minima 100 mq;
 certificato definitivo che ne attesti lo standard MINERGIE;
 pagamento della tassa di certificazione;
 B) Impianti solari termici
-
--
-
 licenza edilizia cresciuta in giudicato;
 superﬁcie minima netta di riferimento del collettore solare 8 mq ponderati in funzione dell’eﬃcienza
 energetica;
+
+C)
+-
+
 qualità provata secondo la norma europea EN 12975.
-C) Impianti solari fotovoltaici
+Impianti solari fotovoltaici
 licenza edilizia cresciuta in giudicato;
 potenza elettrica di picco minima 1 kW;
 allacciamento alla rete di distribuzione pubblica;
@@ -157,23 +155,20 @@ o del rinnovo del label)
 fr.
 6'000.-massimo
 certificazione fase B
-
--
-
 (ottenimento o rinnovo del label)
 50% dei costi effettivi
 fr.
+6'000.-massimo
 analisi secondo lo strumento «Fattore21»
+
+-
+
 50% dei costi effettivi
 fr.
 singole misure adottate nel quadro del programma
 SvizzeraEnergia per i comuni
 fr.
 Contributo complessivo massimo per comune fr.
-
-6'000.--
-
-massimo
 
 6'000.--
 
@@ -217,9 +212,8 @@ Pubblicato nel BU 2006, 305.
 
 Note:
 1)
-
-Art. modificato dal DE 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 483.
-
+Art. modiﬁcato dal DE 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 727; precedente
+modifica: BU 2007, 483.
 2)
 
 Titolo modificato dal DE 13.3.2007; in vigore dal 16.3.2007 - BU 2007, 98.
