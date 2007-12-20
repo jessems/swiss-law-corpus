@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "921.110"
 title: "Regolamento della Legge cantonale sulle foreste"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/115398/it"
+version: "2007-12-21"
+source: "https://www.lexfind.ch/tolv/115400/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21144"
 format: "pdf"
 ---
@@ -589,8 +589,8 @@ osservazioni e approva definitivamente il piano o parti di esso.
 III. Modifiche
 5
 Il piano forestale cantonale è aggiornato periodicamente. Importanti modiﬁche sono sottoposte alla
-procedura di approvazione di cui al cpv. 4. La Sezione decide sulla necessità di un aggiornamento del piano
-forestale cantonale.
+procedura di approvazione di cui al cpv. 4. L a Sezione decide sulla necessità di un aggiornamento del
+piano forestale cantonale.
 F. Piano di gestione (art. 21 LCFo)
 I. In generale
 1
@@ -730,30 +730,31 @@ D. Sussidi cantonali e federali (art. 30 LCFo)
 Art. 51
 La Sezione veriﬁca gli eﬀetti dei progetti forestali come pure l’eﬃcacia degli interventi e ne
 assicura la gestione finanziaria.
-E. Sussidi cantonali (art. 31 LCFo)
+E. Provvedimenti sussidiabili
+(art. 30 LCFo) 8)
 1
-Art. 52
-Gli interventi selvicolturali ai sensi dell’art. 31 cpv. 1 LCFo sono sussidiati sulla base di prezzi
-forfettari. Eccezionalmente, in situazioni particolarmente difficili, sono riconosciuti i costi effettivi.
+Art. 529)
+Il Cantone sussidia i costi di cui all’art. 30 cpv. 1 LCFo nella misura in cui sono riconosciuti
+negli accordi programmatici stipulati con la Confederazione.
 2
-Gli interventi selvicolturali sussidiabili sono in particolare:
-a) la cura dei popolamenti giovani;
-b) i diradamenti e le misure di ringiovanimento compreso l’esbosco qualora i ricavi non coprano i costi;
-c) la cura e la gestione dei boschi a favore della fauna selvatica.
+Nei limiti determinati dalla pianiﬁcazione ﬁnanziaria e dai crediti stanziati, il Cantone può continuare a
+sussidiare i costi di un prodotto elencato all’art. 30 cpv. 1 LCFo anche qualora, a seguito di una modiﬁca del
+relativo accordo programmatico, gli stessi non venissero più riconosciuti dalla Confederazione.
 3
-Le strutture di raccordo e per il miglioramento della gestione del bosco sussidiabili ai sensi dell’art. 31 cpv.
-1 let. b) LCFo sono:
-a) la costruzione ed il ripristino di strade, piste, sentieri e depositi per il legname;
-b) la posa e lo smontaggio di teleferiche forestali inclusi gli ancoraggi fissi;
-c) la costruzione di sedi logistiche;
-d) la separazione bosco - pascolo;
-e) il miglioramento della struttura della proprietà.
-4
-Gli interventi sussidiabili ai sensi dell’art. 31 cpv. 2 let. a) LCFo sono:
-a) il recupero delle selve castanili;
-b)
-la cura e gestione dei boschi di golena e formazioni forestali di particolare pregio naturalistico e
-ricreativo.
+Per i provvedimenti sussidiati dal Cantone ai sensi dell’art. 30 cpv. 2 LCFo sono riconosciuti i seguenti
+costi:
+a) Accessibilità al bosco:
+- le infrastrutture di accesso per la produzione di legname, incluso il miglioramento e il potenziamento
+dell’infrastruttura forestale esistente;
+- il montaggio, lo spostamento e lo smontaggio di impianti di teleferica per l’esbosco.
+b) Gestione dei boschi di svago:
+- i provvedimenti selvicolturali volti alla creazione e al mantenimento dei boschi di svago;
+- la realizzazione di infrastrutture per l’escursionismo e lo svago in bosco.
+c) Provvedimenti previsti dal Piano forestale cantonale:
+- gli impianti a scopo energetico che utilizzano legna indigena;
+- la promozione dell’utilizzo del legno da parte di associazioni di categoria;
+- la copertura del deficit di tagli di produzione;
+- i piani di gestione forestale.
 F. Mutuo di investimento (art. 31 LCFo)
 1
 Art. 53
@@ -781,12 +782,10 @@ L’autorità che decide sul reato decide anche sull’importo del risarcimento.
 2
 Le domande di risarcimento devono essere presentate dal proprietario o dal danneggiato.
 CAPITOLO VII
+
 Disposizioni finali
 Entrata in vigore
 1
-
-1
-
 Art. 56
 Il presente regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
 ed entra in vigore in data 1° gennaio 2003.
@@ -794,7 +793,7 @@ ed entra in vigore in data 1° gennaio 2003.
 L’entrata in vigore degli articoli 21 e 22 (utilizzazioni dannose) come pure degli articoli 41 (piano forestale
 cantonale) e 42 (piano di gestione) del Regolamento della Legge cantonale sulle foreste è sospesa ﬁno
 all’ottenimento dell’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni. 8)
+comunicazioni. 10)
 
 Pubblicato nel BU 2002, 351.
 
@@ -829,5 +828,13 @@ Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 
 8)
+
+Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+
+9)
+
+Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+
+10)
 
 Approvazione federale: 23 dicembre 2002; entrata in vigore: 1° gennaio 2003 - BU 2003, 2.
