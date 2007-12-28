@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d'application de la loi sur la faune"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/178207/fr"
+version: "2007-12-29"
+source: "https://www.lexfind.ch/tolv/178208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur la faune
+(RFaune)
 
 M 5 05.01
 
@@ -97,8 +98,8 @@ Produits de traitement
 
 2 A proximité de biotopes indispensables à la conservation de la faune, il peut être demandé aux intéressés de limiter ou de supprimer l'emploi de produits toxiques pour celle-ci. Un
 dédommagement peut leur être versé.
-Art. 14(3) Réserve d'oiseaux d'eau et de migrateurs d'importance internationale, Rade/Rhône
 
+Art. 14(3) Réserve d'oiseaux d'eau et de migrateurs d'importance internationale, Rade/Rhône
 Le périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale est jalonné de panneaux officiels verts rappelant notamment les restrictions à observer, à
 savoir :
 a) toute navigation autre que celle des bateaux assurant un service public, concessionné ou utilisé à des fins scientifiques, de même que les sports nautiques et l'usage de
@@ -154,13 +155,13 @@ Art. 24 Concours des agents du service
 Pour la mise en place des mesures préventives visées à l'article 23, ainsi que pour la remise en état de cultures ayant fait l'objet de dommages importants causés par une espèce de
 gibier au sens de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, par le castor et le lynx, le concours des agents du service peut être
 sollicité.
-Art. 25 Subventions
+Art. 25(5) Subventions
 Les mesures préventives pour les dommages aux cultures, nécessaires et reconnues préalablement comme telles par le service, mises en place par le propriétaire, l'usufruitier ou le
-locataire, peuvent faire l'objet d'une subvention jusqu'à concurrence de 50% des frais d'acquisition de matériels et produits.
+locataire, font l'objet d'une subvention pour les frais d'acquisition de matériels et produits, compte tenu des moyens financiers du canton.
 Art. 26 Estimation des dégâts
 1 L'estimation est faite sur la base des normes utilisées dans l'agriculture, la viticulture, la sylviculture, l'arboriculture, l'horticulture et la floriculture. Elle tient compte de l'implantation
 des cultures, des mesures préventives qui auront été prises et des dommages précédemment subis.
-2 Les dégâts occasionnés par les étourneaux, corneilles et pies ne font pas l'objet de dédommagements.
+2 Les dégâts aux cultures occasionnés par les étourneaux, corneilles et pies ne font pas l'objet de dédommagements, les dégâts causés aux installations étant réservés. (5)
 
 Chapitre V Surveillance
 Art. 27 Tarif des dommages-intérêts
@@ -285,7 +286,7 @@ Intitulé
 
 M 5 05.01
 
-R d'application de la loi sur la faune
+R d’application de la loi sur la faune
 
 Date d'adoption
 
@@ -299,14 +300,17 @@ Entrée en vigueur
 25.08.2004
 06.12.200447
 30.05.200652
+17.12.200759
 
 04.11.1999
 02.09.2004
 14.12.2004
 30.05.2006
+29.12.2007
 
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
 2. n.t. : 17/2
 3. n.t. : 9/3, 14
 4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n.t. : 25, 26/2
