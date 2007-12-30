@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "155.350"
-title: "Dekret über die Organisation der Bezirksgerichte Aarau, Bremgarten, Lenzburg und Zofingen"
+title: "Dekret über die Organisation der Bezirksgerichte Aarau, Bremgarten, Brugg, Lenzburg und Zofingen"
 lang: "de"
-version: "2003-10-31"
-source: "https://www.lexfind.ch/tolv/714/de"
+version: "2007-12-31"
+source: "https://www.lexfind.ch/tolv/715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/180"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Dekret
 über die Organisation der Bezirksgerichte Aarau,
-Bremgarten, Lenzburg und Zofingen
+Bremgarten, Brugg, Lenzburg und Zofingen 1)
 Vom 26. August 2003
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 26 Abs. 2 und 32 Abs. 1 des Gerichtsorganisationsgesetzes (Gesetz über die Organisation der ordentlichen richterlichen
-Behörden) (GOG) vom 11. Dezember 1984 1),
+Behörden) (GOG) vom 11. Dezember 1984 2),
 beschliesst:
 § 1
 1
@@ -33,26 +33,42 @@ Das Gericht wählt eine Vizepräsidentin oder zwei Vizepräsidentinnen
 respektive einen oder zwei Vizepräsidenten aus der Mitte der Bezirksrichterinnen und Bezirksrichter.
 § 2
 1
-Bezirksgerichte
-In den Bezirken Bremgarten, Lenzburg und Zofingen sind zu wählen:
+In den Bezirken Bremgarten, Brugg, Lenzburg und Zofingen sind zu Bezirksgerichte
 Bremgarten,
+wählen 4):
+Brugg, Lenzburg,
+Zofingen 3)
 a) eine Gerichtspräsidentin I oder ein Gerichtspräsident I im Vollamt;
-Lenzburg,
-b) eine Gerichtspräsidentin II oder ein Gerichtspräsident II im Voll- Zofingen
-oder Teilamt;
-c) vier Bezirksrichterinnen oder Bezirksrichter;
-d) zwei Ersatzrichterinnen oder Ersatzrichter.
-2
-Das Gericht wählt eine Vizepräsidentin oder einen Vizepräsidenten aus
-der Mitte der Bezirksrichterinnen und Bezirksrichter.
+b) eine Gerichtspräsidentin II oder ein Gerichtspräsident II im Volloder Teilamt;
+1) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 31. Dezember
 
-1) SAR 155.100
+2007 (AGS 2007 S. 537).
+2) SAR 155.100
+3) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 31. Dezember
+
+2007 (AGS 2007 S. 537).
+4) Fassung des Einleitungssatzes gemäss Dekret vom 20. November 2007, in Kraft
+
+seit 31. Dezember 2007 (AGS 2007 S. 537).
 
 1
 
 155.350
 
-Bezirksgerichte Aarau, Bremgarten, Lenzburg, Zofingen
+Bezirksgerichte Aarau, Bremgarten, Brugg, Lenzburg, Zofingen
+
+c) vier Bezirksrichterinnen oder Bezirksrichter;
+d) zwei Ersatzrichterinnen oder Ersatzrichter.
+2
+Das Gericht wählt eine Vizepräsidentin oder einen Vizepräsidenten aus
+der Mitte der Bezirksrichterinnen und Bezirksrichter.
+§ 3
+Die einzelnen Gerichte erlassen ein Reglement über den Einsatz der
+Gerichtspräsidentinnen und Gerichtspräsidenten und der Richterinnen und
+Richter. Das Reglement muss vom Obergericht genehmigt werden.
+2
+Das Gericht soll ein Geschäft nach Möglichkeit in gleich bleibender
+personeller Zusammensetzung behandeln.
 
 Organisation
 
@@ -72,14 +88,6 @@ Aufhebung
 bisherigen Rechts
 
 Übergangsbestimmung
-
-§ 3
-Die einzelnen Gerichte erlassen ein Reglement über den Einsatz der
-Gerichtspräsidentinnen und Gerichtspräsidenten und der Richterinnen und
-Richter. Das Reglement muss vom Obergericht genehmigt werden.
-2
-Das Gericht soll ein Geschäft nach Möglichkeit in gleich bleibender
-personeller Zusammensetzung behandeln.
 
 § 5
 Die
