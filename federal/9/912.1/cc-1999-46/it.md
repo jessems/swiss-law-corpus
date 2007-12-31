@@ -4,8 +4,8 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Ordinanza del 7 dicembre 1998 concernente il catasto della produzione agricola e la delimitazione di zone (Ordinanza sulle zone agricole)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-46-20040101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-46-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,19 @@ e la delimitazione di zone
 912.1
 
 (Ordinanza sulle zone agricole)
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 3 e 177 capoverso 1 della legge federale del 29 aprile
 19981 sull’agricoltura,
 ordina:
-Art. 1
+Art. 12 Regioni e zone
+1 Nel catasto della produzione agricola la superficie utilizzata per l’agricoltura è
 
-Zone e regioni
+suddivisa in regioni e zone.
+2 La regione d’estivazione comprende la superficie tradizionalmente utilizzata per
 
-1 La superficie utilizzata per l’agricoltura comprende la regione d’estivazione e la
-
-superficie agricola utile. Essa è suddivisa in zone e regioni, tenuto conto delle
-condizioni di produzione e di vita.
-2 La regione d’estivazione comprende la superficie d’estivazione.2
+l’economia alpestre.
 3 La regione di montagna comprende:
 
 a.
@@ -57,15 +55,7 @@ la zona collinare;
 
 b.
 
-la zona intermedia;
-
-c.
-
-la zona intermedia ampliata;
-
-d.
-
-la zona campicola.
+la zona di pianura.
 
 5 La regione di montagna e collinare comprende le zone di montagna da I a IV e la
 
@@ -78,12 +68,16 @@ e di pianura
 1 Per la delimitazione e la suddivisione della regione di montagna occorre tenere
 
 conto, in ordine decrescente, dei seguenti criteri:
+a.
+
+le condizioni climatiche, segnatamente la durata del periodo di vegetazione;
+
 RU 1999 404
 1
 RS 910.1
 2
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1379).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6185).
 
 1
 
@@ -91,34 +85,22 @@ Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 200
 
 Agricoltura
 
-a.
-
-le condizioni climatiche;
-
 b.
 
-le vie di comunicazione; e
+le vie di comunicazione, segnatamente i collegamenti con il paese e il centro
+più vicini; e
 
 c.
 
-la configurazione del terreno.
+la configurazione del terreno, segnatamente la quota di zone declive e di
+zone in forte pendenza.3
 
-2 Per la suddivisione della regione di pianura in zone occorrono:
+2 Per la delimitazione della zona collinare occorre tenere conto dei criteri del capo-
 
-a.
+verso 1; particolare importanza è data alla configurazione del terreno.4
+3 La zona di pianura comprende la superficie utilizzata per l’agricoltura che non è
 
-per la zona collinare i criteri del capoverso 1, con particolare importanza per
-la configurazione del terreno. Anche le condizioni estreme del terreno
-possono essere prese in considerazione;
-
-b.
-
-per la zona intermedia e la zona intermedia ampliata le difficoltà inerenti alla
-coltivazione e al raccolto in campicoltura.
-
-3 La zona campicola comprende le superfici della regione di pianura situate fuori
-
-della zona collinare, della zona intermedia e della zona intermedia ampliata.
+attribuita a una delle altre zone.5
 4 Le superfici situate all’estero sono assegnate alla zona in cui si trova la maggior
 
 parte delle superfici in Svizzera di un’azienda.
@@ -130,8 +112,8 @@ principale della superficie agricola utile.
 
 6 Le aziende senza superficie agricola utile sono assegnate alla zona in cui si trova il
 
-centro aziendale.3
-Art. 34
+centro aziendale.6
+Art. 37
 
 Delimitazione della regione d’estivazione
 
@@ -157,10 +139,19 @@ federale si avvale del catasto alpestre e della delimitazione stabilita dai Cant
 
 3
 4
+5
+6
+7
 
 2
 
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6185).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6185).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6185).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1379).
 
@@ -204,13 +195,14 @@ dev’essere consultato.
 2 Autonomamente o su domanda del gestore, l’Ufficio federale può modificare i
 
 limiti della regione d’estivazione tenendo conto dei criteri enunciati negli articoli 3
-e 4. Il Cantone sul cui territorio passa il limite in questione dev’essere consultato. Le
-domande dei gestori devono essere inoltrate presso il Cantone; questo le trasmette
-all’Ufficio federale con un parere motivato.5
+e 4. L’Ufficio federale entra in materia su una domanda di esclusione dalla regione
+di estivazione soltanto se la superficie in questione non è stata utilizzata come pascolo d’estivazione né come pascolo comunitario nel periodo 1990–1998. Le domande
+dei gestori devono essere inoltrate presso il Cantone; questo le trasmette all’Ufficio
+federale con un parere motivato.8
 3 L’Ufficio federale pubblica la decisione relativa a una modifica dei limiti delle
 
 zone e delle regioni su un Foglio ufficiale del Cantone sul cui territorio passa il
-limite in questione.6
+limite in questione.9
 4 Queste decisioni sono conservate:
 
 a.
@@ -221,23 +213,22 @@ b.
 
 dai servizi designati dai Cantoni per il territorio cantonale.
 
-Art. 77
+Art. 710
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-5
-6
-7
+8
+9
+10
 
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6185).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1379).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1379).
-Abrogato dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4881).
+Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4881).
 
 3
 
