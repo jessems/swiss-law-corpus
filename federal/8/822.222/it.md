@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Ordinanza del 6 maggio 1981 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti (OLR 2)"
 short: "OLR 2"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ il trasporto di persone e di automobili pesanti
 822.222
 
 (OLR2)1
-del 6 maggio 1981 (Stato 1° luglio 2007)
+del 6 maggio 1981 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 103 della legge federale del 19 dicembre 19582
@@ -182,9 +182,9 @@ veicoli noleggiati con autista.20
 2 Se un conducente circola all’estero con un veicolo immatricolato in Svizzera, per il
 
 quale, oltre a quello del conducente, è ammesso un numero di posti a sedere di
-8 persone al massimo, la presente ordinanza è applicabile nella misura in cui gli
-accordi internazionali ratificati dalla Svizzera non contengano prescrizioni più
-severe. Per conducenti di veicoli con più di 8 posti a sedere oltre a quello del conducente è applicabile l’OLR 1.21
+8 persone al massimo, la presente ordinanza è applicabile nella misura in cui gli accordi internazionali ratificati dalla Svizzera non contengano prescrizioni più severe.
+Per conducenti di veicoli con più di 8 posti a sedere oltre a quello del conducente è
+applicabile l’OLR 1.21
 3 I conducenti che circolano in Svizzera con veicoli immatricolati all’estero (condu-
 
 centi di veicoli stranieri) sono tenuti a osservare gli articoli 7–11 della presente
@@ -939,22 +939,17 @@ Disposizioni penali
 particolare chi:46
 a.47 non fa uso dei mezzi di controllo oppure non li usa correttamente;
 b.48 non mantiene l’odocronografo in funzione, lo adopera scorrettamente o falsifica le registrazioni;
-c.
-
-chi fa iscrizioni inveritiere o incomplete su un documento di controllo, in
-particolare sul disco dell’odocronografo, nel registro della durata del lavoro,
-della guida e del riposo, nel libretto di lavoro o nell’elenco di conducenti,
-oppure ne rende difficile la lettura;
-
+c.49 fa iscrizioni inveritiere o incomplete su un documento di controllo, in particolare sul disco dell’odocronografo, nel registro della durata del lavoro, della
+guida e del riposo, nel libretto di lavoro o nell’elenco di conducenti, oppure
+ne rende difficile la lettura;
 d.
 
-chi ostacola l’autorità d’esecuzione nei suoi controlli, rifiuta a essa l’accesso
-all’azienda o la consegna dei documenti di controllo o le informazioni necessarie oppure le rilascia informazioni inveritiere.
+...50
 
 3 Chiunque
 
 contravviene agli obblighi o alle prescrizioni da osservare giusta le
-disposizioni speciali (art. 25 e 27) è punito con la multa.49
+disposizioni speciali (art. 25 e 27) è punito con la multa.51
 
 4 Il datore di lavoro che induce un conducente a commettere un atto punibile ai sensi
 
@@ -976,6 +971,8 @@ zione del Cantone nel quale il veicolo è immatricolato.
 47
 48
 49
+50
+51
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2193).
@@ -985,6 +982,9 @@ Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 200
 (RU 2007 2193).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2193).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+Abrogata dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2193).
 
@@ -1008,13 +1008,11 @@ Compiti dei Cantoni
 
 1 I Cantoni applicano la presente ordinanza. Essi designano le autorità competenti
 
-per l’esecuzione e presentano ogni due anni una relazione all’Ufficio federale.
-2 Le autorità d’esecuzione effettuano controlli sulla strada e nelle aziende.
-3 I controlli delle aziende sono effettuati presso la sede sociale delle imprese o nelle
+per l’esecuzione.52
+2 Il controllo dei periodi di riposo e di lavoro sulla strada e nelle aziende è retto
 
-succursali (art. 23 cpv. 4). Se la sede sociale dell’azienda non si trova nel Cantone
-dove il veicolo è immatricolato, il Cantone d’immatricolazione informa l’autorità
-competente per il controllo dell’impresa.
+dall’ordinanza del 28 marzo 200753 sul controllo della circolazione stradale.54
+3 ...55
 4 L’autorità
 
 d’esecuzione stabilisce un elenco delle imprese aventi la loro sede
@@ -1026,7 +1024,7 @@ impongono. Se, in caso di denuncia, essa non interviene o prende provvedimenti
 insufficienti, l’autorità superiore e se necessario l’Ufficio federale ne possono essere
 investiti.
 
-Art. 3250
+Art. 3256
 
 Compiti della Confederazione
 
@@ -1037,10 +1035,20 @@ sente ordinanza da parte dei Cantoni; può impartire alle autorità d’esecuzio
 
 nanza.
 
-50
+52
+53
+54
+55
+56
 
 16
 
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+RS 741.013
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2193).
+Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2193).
 Nuovo testo giusta il n. 13 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
 (RS 172.217.1).
@@ -1053,14 +1061,14 @@ Art. 33
 
 Abrogazione del diritto precedente
 
-L’ordinanza del 18 gennaio 196651 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
+L’ordinanza del 18 gennaio 196657 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore è abrogata.
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1981.
 
-51
+57
 
 [RU 1966 39, 1969 811 art. 36 n. 2, 1973 949, 1975 375]
 
