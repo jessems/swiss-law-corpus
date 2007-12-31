@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/397"
 title: "Verordnung der Eidgenössischen Spielbankenkommission vom 12. Juni 2007 über die Sorgfaltspflichten der Spielbanken zur Bekämpfung der Geldwäscherei (Geldwäschereiverordnung ESBK, GwV ESBK)"
 short: "GwV ESBK"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/397/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-397-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
