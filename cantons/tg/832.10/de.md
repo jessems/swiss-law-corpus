@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/86789/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -44,6 +44,8 @@ Zuweisung
 1) SR 832.10
 2) 832.1
 3) Fassung gemäss RRV vom 19. Dezember 2006.
+
+1/2008
 
 1
 
@@ -100,6 +102,8 @@ praktizierenden Zahnärzte und Zahnärztinnen.
 
 2
 
+1/2008
+
 Krankenversicherung - RRV
 
 § 4b 1)
@@ -143,6 +147,8 @@ Ausstand
 1) Fassung gemäss RRV vom 23. Oktober 2007.
 2) SR 832.10
 
+1/2008
+
 3
 
 832.10
@@ -164,50 +170,56 @@ und Grenzgänger
 
 § 6 1)
 Die Prämienverbilligungen betragen:
-1. Fr. 1 360.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu
+1. Fr. 1 390.– bis zum Steuerbetrag von Fr. 400.– einfache Steuer zu
 100%;
-2. Fr. 1 020.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu
+2. Fr. 1 040.– bis zum Steuerbetrag von Fr. 600.– einfache Steuer zu
 100%;
-3. Fr. 680.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
+3. Fr. 695.– bis zum Steuerbetrag von Fr. 800.– einfache Steuer zu
 100%;
-4. Fr. 510.– für Kinder;
-5. Fr. 2 370.– für erwachsene Sozialhilfeempfänger.
+4. Fr. 520.– für Kinder;
+5. Fr. 2 420.– für erwachsene Sozialhilfeempfänger.
 § 6a 2)
 1
 Solange keine definitive Einschätzung vorliegt, wird die Prämienverbilligung aufgrund der vorjährigen provisorischen Steuerrechnung bemessen.
-1)2 Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person
+3)2 Lassen sich gestützt auf die definitive Steuerveranlagung verschlechterte wirtschaftliche Verhältnisse nachweisen, kann die versicherte Person
 spätestens innert 30 Tagen seit Rechtskraft der Schlussrechnung eine
 Neubemessung der Prämienverbilligung verlangen. Differenzbeträge von
 weniger als Fr. 30.– werden weder ausbezahlt noch zurückgefordert.
-§ 6b 3)
-4)1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit
+§ 6b 4)
+5)1 Bemessungsgrundlage für Kurzaufenthalter und Grenzgänger mit
 Wohnsitz in einem Mitgliedstaat der EG oder EFTA und Kurzaufenthalter
 mit Wohnsitz in einem Drittstaat, welche für sich allein eine Prämienverbilligung beanspruchen, ist das in der Schweiz erzielte und nach der
 Kaufkraft bereinigte quellensteuerpflichtige Einkommen.
-2
-Wird die Prämienverbilligung von EG- oder EFTA-Bürgern und -Bürgerinnen mit Aufenthalt in der Schweiz auch für die in einem EG- oder
-EFTA-Staat wohnhaften nicht erwerbstätigen Familienangehörigen beantragt, ist auf das gesamte im In- und Ausland erzielte und nach der
-Kaufkraft bereinigte Einkommen und Vermögen abzustellen.
 
-1) Fassung gemäss RRV vom 19. Dezember 2006.
+1) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
 2) Fassung gemäss RRV vom 14. Dezember 2004, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2005.
 
-3) Fassung gemäss RRV vom 17. Dezember 2002.
-4) Fassung gemäss RRV vom 9. Dezember 2003.
+3) Fassung gemäss RRV vom 19. Dezember 2006.
+4) Fassung gemäss RRV vom 17. Dezember 2002.
+5) Fassung gemäss RRV vom 9. Dezember 2003.
 
 4
+
+1/2008
 
 Krankenversicherung - RRV
 
 832.10
 
+Wird die Prämienverbilligung von EG- oder EFTA-Bürgern und -Bürgerinnen mit Aufenthalt in der Schweiz auch für die in einem EG- oder
+EFTA-Staat wohnhaften nicht erwerbstätigen Familienangehörigen beantragt, ist auf das gesamte im In- und Ausland erzielte und nach der
+Kaufkraft bereinigte Einkommen und Vermögen abzustellen.
+3
 Für das erzielte Einkommen und Vermögen sind die neuesten Daten wie
 Steuerveranlagung, Liegenschaftenbewertung, Bankbelege usw. heranzuziehen.
 4
 Die antragstellende Person trägt für die Feststellung des erzielten Einkommens und Vermögens die volle Mitwirkungs- und Beweispflicht.
-3
+2
 
 § 6c 1)
 Für die Berechnung der Prämienverbilligung des Jahres 2005, die auf der
@@ -229,13 +241,6 @@ und dem Versicherer zur Deckung der Ausstände überweisen.
 Reicht eine berechtigte Person mit ausstehenden Prämien ihren Antrag
 nicht oder unvollständig ein, kann die Wohnsitz- oder Aufenthaltsgemeinde die Prämienverbilligung beantragen und direkt dem Versicherer zur
 Deckung der Ausstände überweisen.
-§ 7 3)
-1
-Versicherte Kinder, deren Eltern ein steuerbares Vermögen von mehr als
-dem einfachen Vermögenssteuerfreibetrag für Steuerpflichtige in ungetrennter Ehe mit zwei nicht selbständig besteuerten Kindern ausweisen,
-erhalten keine Prämienverbilligung.
-2
-Der Prämienverbilligungsanspruch für Kinder beträgt 50% der effektiven Prämie, maximal jedoch 50% der vom Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie für Kinder.
 
 Prämienverbilligung
 2005 gemäss
@@ -245,23 +250,35 @@ Steuerrechnung
 
 Prämienverbilligung bei Zahlungsausständen
 
-Kinder und junge
-Erwachsene in
-Ausbildung
-
 1) Fassung gemäss RRV vom 14. Dezember 2004, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2005.
 
 2) Fassung gemäss RRV vom 20. Dezember 2005.
-3) Fassung gemäss RRV vom 19. Dezember 2006.
+
+1/2008
 
 5
 
 832.10
 
+Kinder und junge
+Erwachsene in
+Ausbildung
+
+Prämienverbilligung 2008
+für Kinder
+
+Sozialhilfeempfänger
+
 Krankenversicherung - RRV
 
+§ 7 1)
+2)1 Versicherte Kinder, deren Eltern ein steuerbares Vermögen ausweisen,
+erhalten keine Prämienverbilligung.
+2
+Der Prämienverbilligungsanspruch für Kinder beträgt 50% der effektiven Prämie, maximal jedoch 50% der vom Eidgenössischen Departement des Innern errechneten kantonalen Durchschnittsprämie für Kinder.
+3
 Junge Erwachsene mit einem Steuerbetrag von maximal Fr. 800.–
 einfache Steuer zu 100%, welche das 18., aber noch nicht das 25. Altersjahr vollendet und sich am Ende des Jahres, für das die Prämienverbilligung geltend gemacht wird, in einer Ausbildung im Sinne des
 kantonalen Steuerrechts befunden haben, haben Anspruch auf eine
@@ -269,9 +286,58 @@ Verbilligung von 50% der effektiven Prämie, maximal von 50% der vom
 Eidgenössischen Departement des Innern errechneten kantonalen
 Durchschnittsprämie von Fr. 2 736.– für junge Erwachsene. Für die
 Geltendmachung dieser Prämienverbilligung gilt § 6a Absatz 2.
-3
+§ 7a 2)
+Versicherte Kinder, deren Eltern gemäss provisorischer Steuerrechnung
+2007 ein steuerbares Vermögen von mehr als dem einfachen Vermögenssteuerfreibetrag für Steuerpflichtige in ungetrennter Ehe mit zwei nicht
+selbständig besteuerten Kindern ausweisen, erhalten keine Prämienverbilligung.
+§ 8 3)
+Die Versicherungsprämien für Sozialhilfeempfänger werden von der
+Gemeindefürsorge übernommen. Das kantonale Amt für AHV und IV
+erstattet die Prämienverbilligung den Berechtigten oder der Gemeinde.
 
-Sozialhilfeempfänger
+1) Fassung gemäss RRV vom 19. Dezember 2006.
+2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+3) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
+
+ber 1997.
+
+6
+
+1/2008
+
+Krankenversicherung - RRV
+
+§ 9 1)
+1
+Das kantonale Amt für AHV und IV stellt den Gemeinden zu Beginn des
+Jahres eine Liste der Empfänger von Ergänzungsleistungen zur AHV und
+IV zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung nach §§ 4 und 5 des Gesetzes 2) aus.
+3)2 Das Amt erstattet den Empfängern die Prämie monatlich im Ausmass
+der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien.
+§ 10
+1
+Die Ansprüche von Personen, die Sozialhilfe oder Ergänzungsleistungen
+zur AHV/IV erhalten, bestehen unabhängig von der Bezugsfrist und der
+Verwirkungsfrist nach § 9 Absatz 2 des Gesetzes 2).
+4)2 Trotz Ablauf der Bezugsfrist und Verwirkungsfrist nach § 9 Absatz 2
+des Gesetzes lebt der Anspruch einer versicherten Person unter den Voraussetzungen gemäss § 6a Absatz 2 wieder auf.
+4)3 Der Anspruch erlischt für die Zeit der Sistierung der Versicherungspflicht gemäss Artikel 3 Absatz 4 des Bundesgesetzes 5). Die Rückforderung richtet sich nach § 12 des Gesetzes 2).
+§ 10a 6)
+1
+Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss dem
+Bundesgesetz über die Krankenversicherung 5) obligatorisch grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder
+Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf
+Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
+2
+Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss dem
+Bundesgesetz über die Krankenversicherung obligatorisch grundversichert
+sind und Leistungen aus der schweizerischen Arbeitslosenversicherung
+erhalten, verfällt der Anspruch auf Prämienverbilligung mit dem Erlöschen der Versicherungspflicht.
+
+832.10
 
 Empfänger
 von Ergänzungsleistungen
@@ -282,55 +348,28 @@ Schweizer und
 Ausländer sowie
 Jahresaufenthalter
 
-§ 8 1)
-Die Versicherungsprämien für Sozialhilfeempfänger werden von der
-Gemeindefürsorge übernommen. Das kantonale Amt für AHV und IV
-erstattet die Prämienverbilligung den Berechtigten oder der Gemeinde.
-§ 9 2)
-1
-Das kantonale Amt für AHV und IV stellt den Gemeinden zu Beginn des
-Jahres eine Liste der Empfänger von Ergänzungsleistungen zur AHV und
-IV zu. Die Gemeinden schliessen diese Personen von der Prämienverbilligung nach §§ 4 und 5 des Gesetzes 3) aus.
-4)2 Das Amt erstattet den Empfängern die Prämie monatlich im Ausmass
-der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämien.
-§ 10
-1
-Die Ansprüche von Personen, die Sozialhilfe oder Ergänzungsleistungen
-zur AHV/IV erhalten, bestehen unabhängig von der Bezugsfrist und der
-Verwirkungsfrist nach § 9 Absatz 2 des Gesetzes 3).
-5)2 Trotz Ablauf der Bezugsfrist und Verwirkungsfrist nach § 9 Absatz 2
-des Gesetzes lebt der Anspruch einer versicherten Person unter den Voraussetzungen gemäss § 6a Absatz 2 wieder auf.
+Anspruch für
+Kurzaufenthalter
+und Grenzgänger
 
-1) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
-
-ber 1997.
-
-2) Fassung gemäss RRV vom 15. Januar 1996.
-3) 832.1
-4) Fassung gemäss RRV vom 7. Januar 1997, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss RRV vom 15. Januar 1996.
+2) 832.1
+3) Fassung gemäss RRV vom 7. Januar 1997, in Kraft gesetzt auf den 1. Januar
 
 1997.
 
-5) Fassung gemäss RRV vom 5. Dezember 2000.
+4) Fassung gemäss RRV vom 5. Dezember 2000.
+5) SR 832.10
+6) Fassung gemäss RRV vom 17. Dezember 2002.
 
-6
+1/2008
 
-Krankenversicherung - RRV
+7
 
 832.10
 
-1)3 Der Anspruch erlischt für die Zeit der Sistierung der Versicherungspflicht gemäss Artikel 3 Absatz 4 des Bundesgesetzes 2). Die Rückforderung richtet sich nach § 12 des Gesetzes 3).
+Krankenversicherung - RRV
 
-§ 10a 4)
-Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss dem
-Bundesgesetz über die Krankenversicherung 2) obligatorisch grundversichert sind und Leistungen aus der schweizerischen Sozialhilfe oder
-Ergänzungsleistungen zur AHV/IV erhalten, verfällt der Anspruch auf
-Prämienverbilligung nach erfolgter Abreise aus der Schweiz.
-2
-Für EG- oder EFTA-Bürger und -Bürgerinnen, die aufgrund der Bilateralen Abkommen bei einem Schweizer Krankenversicherer gemäss dem
-Bundesgesetz über die Krankenversicherung obligatorisch grundversichert
-sind und Leistungen aus der schweizerischen Arbeitslosenversicherung
-erhalten, verfällt der Anspruch auf Prämienverbilligung mit dem Erlöschen der Versicherungspflicht.
 3
 Kurzaufenthalter haben den Antrag auf die Prämienverbilligung bis spätestens 30 Tage vor Ablauf der Aufenthaltsbewilligung beziehungsweise
 bis spätestens 30 Tage vor ihrer Abreise ins Ausland zu stellen, ansonsten
@@ -339,42 +378,23 @@ der Anspruch auf die Prämienverbilligung verfällt.
 Grenzgänger haben den Antrag auf die Prämienverbilligung bis 31. Dezember des Jahres zu stellen, für das die Prämienverbilligung geltend
 gemacht wird. Mit Ablauf dieser Frist verfällt der Anspruch auf die
 Prämienverbilligung.
-1
 
-§ 11 4)
+Kurzaufenthalter
+und Grenzgänger
+
+Abrechnung
+
+§ 11 1)
 Personen ohne Wohnsitz in der Schweiz, die gemäss dem Bundesgesetz
 über die Krankenversicherung 2) bei einem Schweizer Krankenversicherer
 obligatorisch grundversichert sind, haben Anspruch auf Prämienverbilligung, sofern sie die Anspruchsvoraussetzungen im Sinne dieser Verordnung erfüllen und bei der zuständigen Gemeinde einen Antrag auf
 Prämienverbilligung stellen.
-
-Anspruch für
-Kurzaufenthalter
-und Grenzgänger
-
-Kurzaufenthalter
-und Grenzgänger
-
-1) Fassung gemäss RRV vom 5. Dezember 2000.
-2) SR 832.10
-3) 832.1
-4) Fassung gemäss RRV vom 17. Dezember 2002.
-
-7
-
-832.10
-
-Krankenversicherung - RRV
-
-Abrechnung
-
-§ 12 1)
+§ 12 3)
 Der Kanton stellt den Gemeinden Rechnung über den Gemeindeanteil der
 ausgerichteten Prämienverbilligungen.
 
 IV. Leistungserbringer
 Spitalliste
-
-Kostengutsprache
 
 § 13
 1
@@ -385,6 +405,19 @@ Spitäler sowie von Pflegeheimen und anderen Einrichtungen.
 Er regelt in Zusammenarbeit mit anderen Kantonen die Kostenabgeltung
 und das Verfahren für ausserkantonale stationäre Hospitalisationen in der
 allgemeinen Abteilung.
+
+1) Fassung gemäss RRV vom 17. Dezember 2002.
+2) SR 832.10
+3) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
+
+ber 1997.
+
+8
+
+1/2008
+
+Krankenversicherung - RRV
+
 § 14
 1
 Kostengutsprachen für ausserkantonale Hospitalisationen in öffentlichen
@@ -406,15 +439,6 @@ Hospitalisationen von mehr als 30 Tagen bedürfen einer neuen Kostengutsprache.
 6
 Vorbehalten bleiben besondere Kostengutspracheregelungen mit anderen
 Kantonen.
-
-1) Fassung gemäss RRV über die Sanierung des Finanzhaushaltes vom 17. Dezem-
-
-ber 1997.
-
-8
-
-Krankenversicherung - RRV
-
 § 15
 Liegt keine Kostengutsprache vor, kommt der Kanton für die Behandlungskosten nicht auf.
 2
@@ -433,42 +457,43 @@ Spital überwiesen werden, beschränkt auf eine Dauer von 30 Tagen.
 2
 Notfälle und Überweisungen gemäss Absatz 1 sind dem Kantonsarzt
 innert 7 Tagen zu melden.
-3
+1
+
+1/2008
+
+832.10
+
+Kostengutsprache
+
+Zahlungsstopp
+
+Ausnahmen
+
+9
+
+832.10
+
+Krankenversicherung - RRV
+
 Der Kantonsarzt ist berechtigt, die Behandlung auf ihre medizinische
 Notwendigkeit hin zu prüfen und eine Verlegung der Patientin oder des
 Patienten anzuordnen, sofern diese sich nicht gesundheitsschädigend auswirken kann.
 4
 Ergibt die Prüfung, dass kein Notfall vorlag, oder wird die Verlegung
 nicht vorgenommen, gilt für die Kostenfolgen § 15.
-1
+3
+
+Spitexorganisationen
+
+Medikamentenabgabe
 
 § 17
 Die von den Gemeinden gestützt auf § 11 des Gesundheitsgesetzes 1)
 beauftragten privaten oder öffentlich-rechtlichen Spitexorganisationen
 oder gemeindeeigene Spitexdienste werden als Leistungserbringer im
 Sinne des Bundesgesetzes 2) zugelassen.
-
-832.10
-
-Zahlungsstopp
-
-Ausnahmen
-
-Spitexorganisationen
-
-1) 810.1
-2) SR 832.1
-
-9
-
-832.10
-
-Medikamentenabgabe
-
-Krankenversicherung - RRV
-
 § 18
-1)1 Die Abgabe ärztlich verordneter Medikamente erfolgt durch die öffentlichen Apotheken, durch die praktizierenden Ärzte, die Privatkliniken und
+3)1 Die Abgabe ärztlich verordneter Medikamente erfolgt durch die öffentlichen Apotheken, durch die praktizierenden Ärzte, die Privatkliniken und
 Pflegeheime mit einer Privatapotheke sowie durch die Apotheke der
 Spital Thurgau AG.
 2
@@ -479,17 +504,21 @@ Die Einzelheiten legt eine Regelung fest, welche der Thurgauische
 Apothekerverein und die Thurgauische Ärztegesellschaft vereinbaren.
 4
 Diese Regelung ist dem Departement zur Genehmigung zu unterbreiten.
-§ 19 2)
+§ 19 4)
 
 Inkrafttreten
 
 § 20
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-1) Fassung
+1) 810.1
+2) SR 832.1
+3) Fassung gemäss
 
-gemäss RRV zum G über den Verbund der kantonalen Krankenanstalten vom 28. September 1999, in Kraft gesetzt auf den 1. Januar 2000;
+RRV zum G über den Verbund der kantonalen Krankenanstalten vom 28. September 1999, in Kraft gesetzt auf den 1. Januar 2000;
 ABl. 1999, Seite 2047.
-2) Aufhebung bisherigen Rechtes, ABl. 1995, Seite 2623.
+4) Aufhebung bisherigen Rechtes, ABl. 1995, Seite 2623.
 
 10
+
+1/2008
