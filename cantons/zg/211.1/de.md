@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106832/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ BGS 222.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 §2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 20
 1)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 §8
@@ -188,7 +188,7 @@ ist der Bürgerrat zudem für folgende Fälle zuständig:
 4. Art. 368–372 ZGB (Errichtung einer Vormundschaft);
 5. Art. 392–395 ZGB (Errichtung einer Beistandschaft und Beiratschaft).
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 3
@@ -265,7 +265,7 @@ BGS 171.1
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 III. Abschnitt
@@ -340,7 +340,7 @@ BGS 213.2
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 IV. Abschnitt
@@ -421,7 +421,7 @@ Aufgehoben durch Änderung vom 30. Aug. 2001 (GS 27, 203).
 1)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 771)
@@ -509,7 +509,7 @@ vgl. Anhang zu BGS 731.1
 1)
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 871)
@@ -594,7 +594,7 @@ Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text 
 (SH III, 13).
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 darin befindlichen, ihrer Konstruktion nach für das Werk berechneten
@@ -682,7 +682,7 @@ sowie durch RRB vom 24. Juni 1975 betr. die Ersatz-Bauvorschriften für die Geme
 Unterägeri, Baar und Cham (ABl 1975, 816, Ziff. 1468).
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 2
@@ -769,7 +769,7 @@ Ersatz zu leisten.
 Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
 
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 108
@@ -853,7 +853,7 @@ Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug v
 Dieser Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 1161)
@@ -937,7 +937,7 @@ Privatwege, Brücken und Stege, deren Benützung mehreren Grundbesitzern zusteht
 ist, in der Regel auf gemeinsame Kosten im Verhältnis der Benutzung zu
 unterhalten.
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 125
@@ -1016,7 +1016,7 @@ Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
 2)
 
 25
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 133
@@ -1108,7 +1108,7 @@ am 17. Nov. 2001.
 2)
 
 27
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 1401)
@@ -1200,7 +1200,7 @@ BG vom 25. Juni 1930 über die Ausgabe von Pfandbriefen – SR 211.423.4).
 2)
 
 29
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 148
@@ -1244,7 +1244,6 @@ BGS 154.21
 § 1531)
 Öffentliches Gut – Art. 944
 Das allgemeine öffentliche Gut, welches dem Kanton oder den Gemeinden gehört, ist ebenfalls ins Grundbuch aufzunehmen.
-
 IX. Amtliche Vermessung
 § 1541)
 Zweck
@@ -1260,20 +1259,24 @@ b) regelt den Vollzug der laufenden Nachführung und schliesst für alle Gemeind
 c) bezeichnet die zuständigen Behörden und umschreibt deren Aufgaben;
 d) regelt die Abgabe von Auszügen und Auswertungen der amtlichen Vermessung und legt die Gebühren fest;
 e) ordnet den direkten Zugriff mit Informatikmitteln auf die Daten der amtlichen Vermessung;
-f) vereinbart mit dem Bund den Realisierungsplan der Vermessungsvorhaben und sorgt für dessen Umsetzung;
+f) ist zuständig für den Abschluss von Programmvereinbarungen im Sinne
+der Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung (FVAV) vom 6. Oktober 20062);3)
 g) genehmigt die erneuerten Bestandteile der amtlichen Vermessung.
 § 1561)
 2. Zuständigkeit der Vermessungsaufsicht
-Das Grundbuch- und Vermessungsamt2) unter der Leitung eines patentierten Ingenieur-Geometers oder einer patentierten Ingenieur-Geometerin führt
+Das Grundbuch- und Vermessungsamt4) unter der Leitung eines patentierten Ingenieur-Geometers oder einer patentierten Ingenieur-Geometerin führt
 die Vermessungsaufsicht.
+Fassung gemäss Änderung vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 2005.
+SR 211.432.27
+3)
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 331); in Kraft am 1. Jan. 2008.
+4)
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 1)
 2)
 
-Fassung gemäss Änderung vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 2005.
-Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
-
 31
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 1571)
@@ -1356,7 +1359,7 @@ Fassung gemäss Änderung vom 16. Dez. 2004 (GS 28, 303); in Kraft am 26. Febr. 
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 
 33
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 1641)
@@ -1439,7 +1442,7 @@ Aufgehoben durch Änderung vom 30. Aug. 2001 (GS 27, 203).
 1)
 
 35
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 § 174
@@ -1530,7 +1533,7 @@ Heute binnen 20 Tagen (§ 43 VRG).
 2)
 
 37
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 211.1
 a) für die Eigentumsübertragung die auf öffentlicher Beurkundung beruhende Vormerkung am Hypothekenprotokoll und Eintragung im Kaufsregister;
@@ -1565,12 +1568,3 @@ Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21)
 2)
 
 38
-
-211.1
-
-39
-2. A. – 1. 1. 2007 – 0
-
-211.1
-
-40
