@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.11"
 title: "Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23510/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5336"
 format: "pdf"
 ---
@@ -36,8 +36,11 @@ droit aux mêmes prestations prévues par la loi.
 2 Le cas des enfants des travailleurs agricoles donnant droit aux allocations
 familiales conformément à la loi fédérale du 20 juin 1952 demeure réservé.
 Art. 3
+
 Concours de droit (art. 8 al. 2 LAFC)
+
 1 Si l’une des personnes mentionnées à l’article 8 alinéa 2 de la loi et qui
+
 disposent d’un droit prioritaire ne peut prétendre elle-même au même
 genre d’allocations complètes en raison de son temps d’activité, le droit
 
@@ -113,8 +116,11 @@ doivent être utilisées exclusivement pour l’entretien des enfants à charge.
 4 Le tiers ou l’autorité qui reçoit les allocations doit, à la demande de la
 caisse de compensation, lui faire rapport sur leur emploi.
 Art. 8
+
 Restitution des allocations indûment perçues (art. 14 LAFC)
+
 1 Les autorités, auxquelles les allocations ont été versées conformément à
+
 l’article 7, ne peuvent invoquer le fait qu’elles seraient mises dans une
 situation difficile.
 2 La remise est décidée par la caisse de compensation, sur demande écrite
@@ -177,8 +183,11 @@ Le nombre d’enfants qui entre en ligne de compte pour l’octroi des
 allocations en faveur du troisième enfant et des suivants est celui des
 enfants qui donnent droit aux allocations.
 Art. 12
+
 Fractionnement (art. 20 LAFC)
+
 1 La durée de travail est considérée comme complète dès qu’elle atteint
+
 vingt jours effectifs ou 160 heures par mois. Toutefois, lorsque la durée de
 travail d’une personne salariée atteint au moins quinze jours effectifs ou
 120 heures par mois, l’allocation complète pour enfant ou de formation
@@ -226,21 +235,25 @@ dont le revenu global n’atteint pas la limite prévue par la loi fédérale su
 les allocations familiales dans l’agriculture (LFA) pour le droit des petits
 paysans à l’allocation entière et dont la fortune nette n’atteint pas
 150 000 francs.
+1bis Les limites de revenu, au sens de l’alinéa 1 ci-dessus, sont celles qui
+sont appliquées par la LFA, dans sa version valable en 2007, pour le droit
+à l’allocation entière.
 2 On entend par revenu global l’ensemble des revenus des parents et de
 l’enfant, qu’ils proviennent d’une activité, du rendement de la fortune
 mobilière et immobilière ou de toute autre source de revenus.
-3 Ne font pas partie du revenu déterminant les prestations de l’assistance
-publique, les prestations provenant de personnes ou d’institutions
-publiques ou privées et qui ont manifestement le caractère d’assistance,
-ainsi que les bourses d’études et autres aides financières à l’instruction.
+
 5
 
 Allocations familiales – R
 
 836.11
 
-4 Sont déduits du revenu les frais nécessaires à son obtention, les intérêts
+3 Ne font pas partie du revenu déterminant les prestations de l’assistance
 
+publique, les prestations provenant de personnes ou d’institutions
+publiques ou privées et qui ont manifestement le caractère d’assistance,
+ainsi que les bourses d’études et autres aides financières à l’instruction.
+4 Sont déduits du revenu les frais nécessaires à son obtention, les intérêts
 des dettes, de même que les frais d’entretien d’immeubles.
 III. Financement
 Art. 14a
@@ -251,8 +264,11 @@ Les contributions des employeurs affiliés à la Caisse cantonale sont fixées
 annuellement par le Conseil d’Etat, sur la proposition de la commission
 administrative de l’Etablissement cantonal des assurances sociales.
 Art. 15
+
 b) Prescription
+
 1 Le droit d’une caisse de compensation de réclamer les contributions se
+
 prescrit par cinq ans à compter de la naissance de la créance. Si le droit de
 réclamer les contributions non versées naît d’un acte punissable pour
 lequel la loi pénale prévoit un délai de prescription plus long, ce délai est
@@ -263,7 +279,7 @@ tous les cas, par cinq ans à compter de la fin de l’année civile au cours de
 laquelle le paiement indu a eu lieu.
 Art. 16
 Remise des contributions arriérées
-1 L’employeur qui pouvait croire de bonne foi qu’il ne devait pas les
+L’employeur qui pouvait croire de bonne foi qu’il ne devait pas les
 contributions réclamées en sera exonéré en totalité ou en partie lorsque le
 paiement de celles-ci lui imposerait une charge trop lourde.
 2 La remise est accordée par la caisse de compensation, sur demande écrite
@@ -272,12 +288,7 @@ doit être motivée et lui être adressée dans les trente jours à compter de l
 notification de la décision réclamant les contributions arriérées.
 3 S’il est manifeste que les conditions posées à l’alinéa 1 sont remplies, la
 caisse de compensation peut aussi prononcer d’office la remise.
-Art. 17
-
-Allocations familiales en faveur des personnes sans activité
-lucrative de condition modeste (art. 24 LAFC)
-1 L’Etat avance à la Caisse cantonale les allocations qu’elle verse aux
-personnes sans activité lucrative de condition modeste.
+1
 
 6
 
@@ -285,8 +296,13 @@ Allocations familiales – R
 
 836.11
 
-2 La Caisse cantonale présente, trimestriellement, ses demandes d’avance à
+Art. 17
 
+Allocations familiales en faveur des personnes sans activité
+lucrative de condition modeste (art. 24 LAFC)
+1 L’Etat avance à la Caisse cantonale les allocations qu’elle verse aux
+personnes sans activité lucrative de condition modeste.
+2 La Caisse cantonale présente, trimestriellement, ses demandes d’avance à
 l’Administration des finances. Le décompte final intervient à la fin de
 l’année.
 IV. Organisation
@@ -319,14 +335,13 @@ Sont abrogés :
 a) l’arrêté du 27 janvier 1948 d’exécution de la loi du 14 février 1945
 créant en faveur des salariés une caisse cantonale de compensation
 pour allocations familiales ;
-b) l’arrêté du 10 octobre 1989 fixant le montant des allocations familiales.
-
 7
 
 Allocations familiales – R
 
 836.11
 
+b) l’arrêté du 10 octobre 1989 fixant le montant des allocations familiales.
 Art. 22
 Exécution et entrée en vigueur (art. 49 et 50 LAFC)
 1 La Direction de la santé et des affaires sociales est chargée de l’exécution
