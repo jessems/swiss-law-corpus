@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.31"
 title: "Règlement d'exécution de la loi sur l'assistance pénale, civile et administrative"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56938/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10779"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Règlement d’exécution
 de la loi sur l’assistance pénale, civile et administrative
 (RELAPCA)
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin
@@ -35,44 +39,48 @@ pénale, civile et administrative (LAPCA), du 27 juin 2006.
 
 2. Services
 
-Art. 2 Le service de la justice et le service financier sont les organes
-d'exécution du département.
+Art. 22) Le service de la justice est l'organe d'exécution du département.
 
 a) Service de la
 justice
 
-Art. 3 Le service de la justice a notamment pour tâche:
-a) de veiller à une application uniforme de la loi (art. 3 LAPCA), en particulier
-en ce qui concerne les conditions d'octroi de l'assistance (indigence,
-chances de succès, nécessité d'un avocat) et la rémunération des avocats
-chargés des mandats d'assistance;
+Art. 33) Le service de la justice a notamment pour tâche:
+a) de veiller à une application uniforme de loi (art. 3 LAPCA), en particulier en
+ce qui concerne les conditions d’octroi de l’assistance (indigence, chances
+de succès, nécessité d’un avocat) et la rémunération des avocats chargés
+des mandats d’assistance;
 b) de verser la rémunération due aux avocats (art. 31 ss LAPCA);
-c) d'exercer le droit de recours du département (art. 42 LAPCA).
-
-b) Service
-financier
-
-Art. 4 Le service financier a notamment pour tâche:
-a) de procéder à l'encaissement des frais auxquels l'adverse partie du
+c) d’exercer le droit de recours du département (art. 42 LAPCA);
+d) de procéder à l’encaissement des frais auxquels l’adverse partie du
 bénéficiaire a été condamnée, ainsi que des dépens alloués au bénéficiaire,
-à concurrence de la rémunération accordée à l'avocat chargé du mandat
-d'assistance (art. 29 LAPCA);
-b) de réclamer au bénéficiaire le remboursement des prestations de l'Etat, si
-l'assistance a été accordée ou maintenue à tort (art. 38, al. 3, LAPCA);
-c) de convenir avec le bénéficiaire des modalités de paiement des frais mis à
-sa charge et du remboursement des prestations accordées par l'Etat au titre
-de l'assistance, et de suivre le respect des conventions ainsi passées
-(art. 37 et 38, al. 1, LAPCA);
-d) de recouvrer les sommes dues à l'Etat par voie d'exécution forcée, à défaut
-d'entente avec le bénéficiaire ou lorsque celui-ci ne se tient pas à
-l'arrangement convenu (art. 39 LAPCA).
+à concurrence de la rémunération accordée à l’avocat chargé du mandat
+d’assistance (art. 29 LAPCA);
+e) de réclamer au bénéficiaire le remboursement des prestations de l’Etat, si
+l’assistance a été accordée ou maintenue à tort (art. 38, al. 3, LAPCA);
+f) de convenir avec le bénéficiaire des modalités de paiement des frais mis à
+sa charge et du remboursement des prestations accordées par l’Etat au titre
+de l’assistance, et de suivre le respect des conventions ainsi passées (art.
+37 et 38, al. 1, LAPCA);
+g) de recouvrer les sommes dues à l’Etat par voie d’exécution forcée, à défaut
+d’entente avec le bénéficiaire ou lorsque celui-ci ne se tient pas à
+l’arrangement convenu (art. 39 LAPCA).
+
 FO 2006 No 98
 1)
 RSN 161.3
+2)
+Teneur selon A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
+3)
+Teneur selon A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
 
 1
 
 161.31
+b) Service
+financier
+
+Art. 44)
+
 Communication
 
 Art. 5 Les autorités saisies communiquent d'office au service de la justice:
@@ -89,8 +97,8 @@ LAPCA).
 Transmission du
 dossier
 
-Art. 6 Les autorités saisies transmettent sur requête le dossier de la cause au
-service de la justice et au service financier pour consultation.
+Art. 65) Les autorités saisies transmettent sur requête le dossier de la cause
+au service de la justice pour consultation.
 
 Obligation de
 collaborer
@@ -144,18 +152,23 @@ a) pour l'activité d'un avocat indépendant ...................................
 b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... 125 francs
 c) pour l'activité d'un avocat-stagiaire ............................................. 75 francs
 taxe sur la valeur ajoutée (TVA) non comprise.
-
-3. Frais de
-déplacement
+4)
+5)
 
 2
 
-Art. 12 S'il est appelé à exercer son activité hors de la commune où il a son
-étude, l'avocat a droit au remboursement de ses frais de déplacement,
+Abrogé par A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
+Teneur selon A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
 
 161.31
+3. Frais de
+déplacement
+
+Art. 12 S'il est appelé à exercer son activité hors de la commune où il a son
+étude, l'avocat a droit au remboursement de ses frais de déplacement,
 conformément à la réglementation applicable aux titulaires de fonctions
 publiques.
+
 4. Autres débours
 
 Art. 13 Le montant des autres débours est fixé selon le principe du coût
@@ -165,7 +178,7 @@ intérêts qui ont été confiés à l'avocat.
 Abrogation
 
 Art. 14 Le règlement d'exécution de la loi sur l'assistance judiciaire et
-administrative (RELAJA), du 1er décembre 19992), est abrogé.
+administrative (RELAJA), du 1er décembre 19996), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -181,7 +194,7 @@ Le présent règlement entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+6)
 
 FO 1999 N° 95
 
