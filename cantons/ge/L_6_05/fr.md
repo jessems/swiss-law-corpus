@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05"
 title: "Accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "1997-12-09"
-source: "https://www.lexfind.ch/tolv/172679/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/172681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31167"
 format: "pdf"
 ---
@@ -19,10 +19,12 @@ du 25 novembre 1994 (a)
 (Entrée en vigueur pour Genève : 9 décembre 1997) (b)
 
 Section 1 Dispositions générales
-Art. 1 But
-1 Le présent accord règle l'ouverture réciproque des marchés publics entre les cantons.
-2 Il vise à harmoniser les règles cantonales de passation des marchés conformément à des principes définis en commun et aux obligations internationales de la Suisse. Il poursuit
-notamment les objectifs suivants :
+Art. 1 (1) But
+1 Le présent accord vise l'ouverture des marchés publics des cantons, des communes et des autres organes assumant des tâches cantonales ou communales. Il s'applique également
+aux tiers, dans la mesure où ceux-ci sont obligés par des accords internationaux.
+2 Il vise à harmoniser les règles de passation des marchés conformément à des principes définis en commun, ainsi qu'à transposer les obligations découlant de l'Accord relatif aux
+marchés publics (OMC) et de l'Accord entre la Communauté européenne et la Confédération suisse sur certains aspects relatifs aux marchés publics.
+3 Il poursuit notamment les objectifs suivants :
 a) assurer une concurrence efficace entre les soumissionnaires;
 b) garantir l'égalité de traitement à tous les soumissionnaires et assurer l'impartialité de l'adjudication;
 c) assurer la transparence des procédures de passation des marchés;
@@ -36,73 +38,80 @@ Art. 3 Exécution
 Les autorités compétentes de chaque canton édictent des dispositions d'exécution, qui doivent être conformes au présent accord.
 
 Section 2 Application de l'accord
-Art. 4 Autorité intercantonale
+Art. 4 (1) Autorité intercantonale
 1 Les membres de la Conférence suisse des directeurs cantonaux des travaux publics, de l'aménagement du territoire et de la protection de l'environnement représentant les cantons
-parties au présent accord, forment l'autorité intercantonale.
+parties au présent accord, forment l'autorité intercantonale pour les marchés publics (AiMp).
 2 L'autorité intercantonale est compétente pour :
 a) modifier le présent accord, sous réserve de l'approbation des cantons parties;
 b) édicter des règles concernant les procédures d'adjudication;
-c) adapter périodiquement les valeurs seuils aux dispositions de l'Accord GATT;
-d) déterminer la clause de minimis selon l'article 7, alinéa 2, du présent accord;
-e) surveiller l'exécution du présent accord, en particulier l'établissement des dossiers nécessaires, ainsi que l'arbitrage des litiges entre les cantons concernant l'application du
-présent accord;
-f) adopter un règlement fixant les règles d'organisation et de procédure pour l'application du présent accord.
-3 L'autorité intercantonale prend ses décisions à la majorité des trois quarts des représentants présents, pour autant que la moitié des cantons soit représentée. Chaque canton partie à
-l'accord dispose d'une voix, qui doit être exprimée par un membre de son gouvernement.
-4 L'autorité intercantonale collabore avec les Conférences des chefs de départements cantonaux concernées, plus particulièrement avec la Conférence des chefs de départements
-cantonaux de l'économie publique. Cette collaboration est assurée par des consultations préalables ou par la participation des chefs de départements concernés aux séances de
-l'autorité intercantonale.
-Art. 5 Collaboration avec la Confédération
-L'autorité intercantonale cherche avec la Confédération des solutions communes en vue de coordonner les procédures cantonales et fédérales de passation des marchés.
+c) adapter les valeurs seuils mentionnées dans les annexes;
+cbis) prendre acte et transmettre une demande d'exemption des adjudicateurs de l'assujettissement au présent accord, lorsque d'autres entités sont libres d'offrir les mêmes
+services dans la même aire géographique à des conditions substantiellement identiques (clause d'exemption);
+d) abrogée
+e) surveiller l'exécution du présent accord par les cantons et désigner un organe de contrôle;
+f) adopter un règlement fixant les règles d'organisation et de procédure pour l'application du présent accord;
+g) agir comme organe de contact dans le cadre des traités internationaux;
+h) désigner les délégués cantonaux aux commissions nationales et internationales et approuver les règles de fonctionnement.
+3 L'autorité intercantonale prend ses décisions à la majorité des trois-quarts des représentants présents, pour autant que la moitié des cantons soit représentée. Chaque canton partie à
+l'accord dispose d'une voix, qui est exprimée par un membre de son gouvernement.
+4 L'autorité intercantonale collabore avec les Conférences des chefs de départements cantonaux concernées et avec la Confédération.
+Art. 5 (1)
 
 Section 3 Champ d'application
-Art. 6 Types de marchés
-1 Le présent accord s'applique à la passation des marchés suivants :
-a) marchés de construction, c'est-à-dire un contrat entre un adjudicateur et un soumissionnaire concernant la réalisation de travaux de construction de bâtiments ou de génie civil
-au sens du chiffre 51 de la Classification centrale des produits (liste CPC) selon l'appendice I, annexe 5, de l'Accord GATT;
-b) marchés de fournitures, c'est-à-dire un contrat entre un adjudicateur et un soumissionnaire concernant l'acquisition de biens mobiliers, notamment sous forme d'achat, de
-crédit-bail (leasing), de bail à loyer, de bail à ferme ou de location-vente;
-c) marchés de service, c'est-à-dire un contrat entre un adjudicateur et un soumissionnaire concernant la fourniture d'une prestation selon l'appendice I, annexe 4, de l'Accord
-GATT.
-2 Un ouvrage est le résultat de l'ensemble des travaux de construction de bâtiments ou de génie civil selon l'alinéa 1, lettre a.
-Art. 7 Seuils
-1 Le présent accord s'applique aux offres si la valeur estimée du marché public à adjuger atteint le seuil ci-après, sans la taxe sur la valeur ajoutée :
-a) 9 575 000 F pour les ouvrages;
-b) 383 000 F pour les fournitures et les services;
-c) 766 000 F pour les fournitures et les services qui se rapportent à un adjudicateur désigné à l'article 8 du présent accord et qui ressortissent aux secteurs de l'eau, de l'énergie,
-des transports ou des télécommunications.
-2 Si un adjudicateur adjuge plusieurs marchés de construction pour la réalisation d'un ouvrage, leur valeur totale est déterminante. L'autorité intercantonale détermine le pourcentage de
-la valeur que chacun des marchés de construction doit représenter dans l'ensemble de l'ouvrage, pour être dans tous les cas soumis au présent accord (clause de minimis).
-Art. 8 Adjudicateur
-1 Sont soumis au présent accord les pouvoirs adjudicateurs suivants :
-a) l'Etat, ses établissements de droit public et régies, ainsi que les collectivités de droit public auxquelles il participe;
-b) les communes, associations de communes et autres collectivités de droit public dans leurs rapports avec les cantons et les Etats signataires de l'Accord GATT qui leur
-accordent la réciprocité;
-c) les organismes ou entreprises, quelle que soit leur forme juridique, opérant dans les secteurs de l'eau, de l'énergie, des transports ou des télécommunications et qui sont
-majoritairement dominés par un ou des pouvoirs adjudicateurs énumérés aux lettres a ou b indépendamment du droit de réciprocité. Sont seuls soumis au présent accord les
-marchés en relation avec l'exécution, en Suisse, de leurs tâches dans les domaines précités;
-d) d'autres organismes qui sont soumis à l'Accord GATT ou à d'autres traités internationaux analogues.
-2 Sont également soumis au présent accord les marchés publics dont le coût total est subventionné à plus de 50% par la Confédération ou par des organismes ou pouvoirs
-adjudicateurs énumérés à l'alinéa 1, lettres a et b.
-Art. 9 Soumissionnaires
+Art. 5A (1) Délimitation
+1 Il y a lieu de faire une distinction entre les marchés publics soumis aux traités internationaux et les marchés publics non soumis aux traités internationaux.
+2 Les dispositions des marchés publics soumis aux traités internationaux transposent les accords internationaux dans le droit cantonal.
+3 Les dispositions des marchés publics non soumis aux traités internationaux harmonisent les règles cantonales.
+Art. 6 (1) Types de marchés
+1 Le présent accord s'applique à la passation des marchés soumis aux traités internationaux suivants :
+a) marchés de construction (réalisation de travaux de construction de bâtiments ou de génie civil);
+b) marchés de fournitures (acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail/leasing, de bail à loyer, de bail à ferme ou de location-vente);
+c) marchés de services.
+2 abrogé
+3 Les dispositions des marchés publics non soumis aux traités internationaux s'appliquent à tous les marchés des adjudicateurs publics.
+Art. 7 (1) Seuils
+1 Les seuils de marchés soumis aux traités internationaux sont mentionnés dans l'annexe 1.
+1bis Les seuils des marchés publics non soumis aux traités internationaux sont mentionnés dans l'annexe 2.
+1ter La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
+2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités internationaux pour la réalisation d'un ouvrage, la valeur totale des travaux de bâtiment et de génie
+civil est déterminante. Les marchés de construction soumis aux traités internationaux qui n'atteignent pas séparément la valeur de deux millions de francs et, calculés ensemble, ne
+dépassent pas 20 pour cent de la valeur totale de l'ouvrage, sont passés selon les dispositions applicables aux marchés publics non soumis aux traités internationaux (clause de
+minimis).
+Art. 8 (1) Adjudicateur
+1 Sont soumis aux dispositions des accords internationaux les pouvoirs adjudicateurs suivants :
+a) les cantons, les communes, de même que les autres collectivités de droit public cantonal ou communal, dans la mesure où elles n'ont pas un caractère commercial ou
+industriel;
+b) abrogée
+c) les autorités, de même que les entreprises publiques et privées opérant au moyen d'un droit exclusif ou particulier dans les domaines de l'approvisionnement en eau, en
+énergie et dans celui des transports et des télécommunications. Sont seuls soumis au présent accord les marchés en relation avec l'exécution, en Suisse, de leurs tâches dans
+les domaines précités;
+d) les autres adjudicateurs selon les traités internationaux en vigueur.
+2 Sont en outre soumis aux dispositions relatives aux marchés non soumis aux traités internationaux, lorsqu'ils adjugent d'autres marchés publics :
+a) les autres collectivités assumant des tâches cantonales ou communales dans la mesure où elles n'ont pas de caractère commercial ou industriel;
+b) les projets et prestations qui sont subventionnés à plus de 50 pour-cent du coût total par des fonds publics.
+3 Les marchés auxquels participent plusieurs adjudicateurs visés aux alinéas 1 et 2 sont soumis au droit applicable au lieu du siège de l'adjudicateur principal. Les marchés lancés par
+une organisation commune sont soumis au droit applicable au lieu du siège de cette organisation. Si celle-ci n'a pas de siège, le droit applicable est celui du lieu où l'activité principale
+est déployée ou au lieu d'exécution. Une convention contraire reste réservée.
+4 Les marchés d'un adjudicateur visé aux alinéas 1 et 2, dont l'exécution n'a pas lieu au siège de l'adjudicateur, sont soumis au droit du lieu du siège de l'adjudicateur ou du lieu de
+l'activité principale.
+Art. 9 (1) Soumissionnaires, réciprocité
+
 Le présent accord s'applique aux soumissionnaires ayant leur domicile ou leur siège :
 a) dans un canton partie à l'accord;
-b) dans un Etat signataire de l'Accord GATT sur les marchés publics, sous réserve de réciprocité;
-c) dans d'autres Etats, pour autant que des accords contractuels ad hoc aient été conclus.
-Art. 10 Exceptions
+b) dans un Etat signataire d'un accord international sur les marchés publics.
+Art. 10(1) Exceptions
 1 Le présent accord n'est pas applicable :
 a) aux marchés passés avec des institutions pour handicapés, des œuvres de bienfaisance ou des établissements pénitentiaires;
 b) aux marchés passés dans le cadre de programmes agricoles ou d'aide alimentaire;
-c) aux marchés passés sur la base d'un traité international entre les Etats signataires de l'Accord GATT ou la Suisse et d'autres Etats, qui se rapportent à un objet à réaliser et à
-supporter en commun;
+c) aux marchés passés sur la base d'un traité international, qui se rapportent à un objet à réaliser et à supporter en commun;
 d) aux marchés passés avec une organisation internationale sur la base d'une procédure spéciale;
 e) à l'acquisition d'armes, de munitions ou de matériel de guerre et à la réalisation d'infrastructures de combat et de commandement pour la défense générale et l'armée.
 2 L'adjudicateur n'est pas tenu d'adjuger un marché selon les dispositions du présent accord :
-a) lorsque celui-ci risque d'être contraire aux bonnes mœurs ou qu'il met en danger l'ordre et la sécurité publics;
-b) lorsque la protection de la santé et de la vie de personnes, d'animaux ou de plantes l'exige, ou
+a) lorsque celui-ci risque de mettre en danger l'ordre ou la sécurité publics;
+b) lorsque la protection de la santé et de la vie de personnes, d'animaux ou de plantes l'exige;
 c) lorsqu'il porte atteinte aux droits de la propriété intellectuelle.
 
-Section 4 Procédure d'adjudication
+Section 4 Procédure
 Art. 11 Principes généraux
 Lors de la passation de marchés, les principes suivants doivent être respectés :
 a) non-discrimination et égalité de traitement de chaque soumissionnaire;
@@ -112,34 +121,51 @@ d) respect des conditions de récusation des personnes concernées;
 e) respect des dispositions relatives à la protection des travailleurs et aux conditions de travail;
 f) égalité de traitement entre hommes et femmes;
 g) traitement confidentiel des informations.
-Art. 12 Types de procédures
+Art. 12(1) Types de procédures
 1 Sont applicables les procédures de mise en concurrence suivantes :
 a) la procédure ouverte : l'adjudicateur lance un appel d'offres public pour le marché prévu. Chaque soumissionnaire peut présenter une offre;
 b) la procédure sélective : l'adjudicateur lance un appel d'offres public pour le marché prévu. Chaque candidat peut présenter une demande de participation. L'adjudicateur
 détermine, en fonction de critères d'aptitude, les candidats qui peuvent présenter une offre. Il peut limiter le nombre de candidats invités à présenter une offre s'il n'est pas
 compatible avec un fonctionnement efficace du mécanisme d'adjudication des marchés. Une concurrence réelle doit cependant être garantie;
+b bis) la procédure sur invitation : l'adjudicateur invite des soumissionnaires à présenter une offre dans un délai donné, sans publication. L'adjudicateur doit si possible demander
+au moins trois offres;
 c) la procédure de gré à gré : l'adjudicateur adjuge le marché directement à un soumissionnaire, sans procéder à un appel d'offres.
-2 Les cantons règlent dans leurs dispositions d'exécution les conditions auxquelles les types de procédures peuvent être choisis, en conformité avec l'Accord GATT.
-Art. 13 Les dispositions d'exécution cantonales
-Les dispositions d'exécution cantonales doivent garantir :
-a) une publication appropriée, au moins dans la feuille officielle cantonale de l'adjudicateur;
+2 abrogé
+3 Les concours d'études ou les concours portant sur les études et la réalisation doivent respecter les principes du présent accord. Pour le surplus, l'organisateur peut se référer aux
+règles établies par les organisations professionnelles concernées.
+Art. 12A(1) Choix de la procédure
+1 Les marchés soumis aux traités internationaux peuvent, au choix, être passés selon la procédure ouverte ou la procédure sélective. Dans des cas particuliers déterminés par les
+traités eux-mêmes, ils peuvent être passés selon la procédure de gré à gré.
+2 Les marchés publics non soumis aux traités internationaux peuvent en outre être passés selon la procédure sur invitation ou la procédure de gré à gré selon l'annexe 2.
+3 Les cantons ont la faculté d'abaisser les valeurs-seuils non soumis aux traités internationaux, mais ne peuvent pas invoquer la clause de réciprocité.
+Art. 13(1) Les dispositions d'exécution cantonales
+Ces dispositions d'exécution cantonales doivent garantir :
+a) les publications obligatoires, ainsi que la publication des valeurs-seuils;
 b) le recours à des spécifications techniques non discriminatoires;
 c) la fixation d'un délai suffisant pour la remise des offres;
 d) une procédure d'examen de l'aptitude des soumissionnaires selon des critères objectifs et vérifiables;
-e) la reconnaissance mutuelle de la qualification des soumissionnaires, inscrits sur des listes permanentes tenues par les cantons parties au présent accord;
+e) la reconnaissance mutuelle de la qualification des soumissionnaires, inscrits sur les listes permanentes tenues par les cantons parties au présent accord;
 f) des critères d'attribution propres à adjuger le marché à l'offre économiquement la plus avantageuse;
 g) l'adjudication par voie de décision;
 h) la notification et la motivation sommaire des décisions d'adjudication;
-i) la possibilité d'interrompre et de répéter la procédure de passation en cas de justes motifs uniquement.
+i) la possibilité d'interrompre et de répéter la procédure de passation en cas de justes motifs uniquement;
+j) l'archivage.
 Art. 14 Conclusion du contrat
 1 Le contrat ne peut être conclu avec l'adjudicataire qu'après l'écoulement du délai de recours et, en cas de recours, que si l'autorité juridictionnelle cantonale n'a pas accordé au
 recours l'effet suspensif.
 2 Si une procédure de recours est en cours sans que l'effet suspensif ait été prononcé, l'adjudicateur informe immédiatement l'autorité juridictionnelle de la conclusion du contrat.
 
 Section 5 Voies de droit
-Art. 15 Droit et délai de recours
+Art. 15(1) Droit et délai de recours
 1 Les décisions de l'adjudicateur peuvent faire l'objet d'un recours auprès d'une autorité juridictionnelle cantonale. Celle-ci statue de manière définitive.
-2 Le recours, dûment motivé, doit être déposé dans les 10 jours dès la notification de la décision d'adjudication.
+1bis Sont réputées décisions sujettes à recours :
+a) l'appel d'offres;
+b) la décision concernant l'inscription des soumissionnaires sur la liste prévue à l'article 13, lettre e;
+c) la décision concernant le choix des participants à la procédure sélective;
+d) l'exclusion de la procédure;
+e) l'adjudication, sa révocation ou l'interruption d'une procédure d'adjudication.
+2 Le recours, dûment motivé, doit être déposé dans les dix jours dès la notification de la décision d'adjudication.
+2bis Les féries judiciaires ne s'appliquent pas.
 3 En l'absence de dispositions d'exécution cantonales, le Tribunal fédéral est compétent pour connaître de tous recours concernant l'application du présent accord.
 Art. 16 Motifs du recours
 1 Le recours peut être formé :
@@ -170,14 +196,145 @@ Art. 20 Adhésion et dénonciation
 1 Chaque canton peut adhérer à l'accord. Sa déclaration d'adhésion est remise à l'autorité intercantonale qui la communique à la Confédération.
 2 Le présent accord peut être dénoncé pour la fin d'une année civile moyennant un préavis de 6 mois adressé à l'autorité intercantonale. Celle-ci communique la dénonciation à la
 Confédération.
-Art. 21 Entrée en vigueur
+Art. 21(1) Entrée en vigueur
 1 L'accord, dès que deux cantons au moins y auront adhéré, entrera en vigueur lors de sa publication dans le Recueil officiel des lois fédérales et, pour les cantons qui y adhèrent
-ultérieurement, lors de la publication de leur adhésion dans ledit recueil.
+ultérieurement, lors de la publication de leur adhésion dans ledit Recueil.
 2 Il en est de même des compléments et modifications apportés à l'accord.
+3 L'accord du 25 novembre 1994 reste en vigueur dans sa version initiale pour tous les cantons qui n'auront pas adhéré à ses modifications du 15 mars 2001.
 Art. 22 Droit transitoire
 1 Le présent accord s'applique à la passation de marchés qui sont mis en soumission ou adjugés après son entrée en vigueur.
 2 En cas de dénonciation, le présent accord continue à s'appliquer à la passation de marchés dont l'appel d'offres ou l'invitation à déposer une demande de participation sont publiés
 avant la fin de l'année civile pour laquelle la dénonciation est applicable.
+
+ANNEXE 1 (1)
+Valeurs-seuils selon des dispositions des traités internationaux
+a) Accord relatif aux marchés publics (OMC)
+Valeurs-seuils en CHF
+(valeurs-seuils en DTS)
+
+Adjudicateurs
+
+Marchés de
+Marchés de Marchés de
+construction
+fournitures services
+(valeur totale)
+Cantons
+
+9 575 000
+(5 000 000)
+
+383 000
+(200 000)
+
+383 000
+(200 000)
+
+Autorités/entreprises publiques dans les secteurs de l'eau, de l'énergie, des transports et des télécommunications
+
+9 575 000
+(5 000 000)
+
+766 000
+(400 000)
+
+766 000
+(400 000)
+
+b) En vertu de l'accord entre la Communauté européenne et la Confédération, les adjudicateurs suivants sont également soumis aux dispositions des traités
+internationaux
+Valeurs-seuils en CHF
+(valeurs-seuils en Euro)
+
+Adjudicateurs
+
+Marchés de
+Marchés Marchés
+construction
+de
+de
+(valeur
+fournitures services
+totale)
+Communes / districts
+
+9 575 000 383 000 383 000
+(6 000 000) (240 000) (240 000)
+
+Entreprises privées disposant d'un droit spécial ou exclusif, dans les secteurs de l'eau, de l'énergie et du transport (y compris les téléphériques et
+les remonte-pentes)
+
+9 575 000 766 000 766 000
+(6 000 000) (480 000) (480 000)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur énergétique
+(approvisionnement en gaz et en chaleur)
+
+8 000 000 640 000 640 000
+(5 000 000) (400 000) (400 000)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications
+
+8 000 000 960 000 960 000
+(5 000 000) (600 000) (600 000)
+
+ANNEXE 2 (1)
+Valeurs-seuils et procédures applicables aux marchés non soumis aux traités internationaux
+
+Champ d'application
+
+Fournitures
+Services
+(valeurs-seuils (valeurs-seuils
+en CHF)
+en CHF)
+
+Construction
+(valeurs-seuils
+en CHF)
+Second œuvre Gros œuvre
+
+Procédure de gré à gré
+
+jusqu'à
+100 000
+
+jusqu'à
+150 000
+
+jusqu'à
+150 000
+
+jusqu'à
+300 000
+
+Procédure sur invitation
+
+jusqu'à
+250 000
+
+jusqu'à
+250 000
+
+jusqu'à
+250 000
+
+jusqu'à
+500 000
+
+Procédure ouverte /sélective
+
+dès
+250 000
+
+dès
+250 000
+
+dès
+250 000
+
+dès
+500 000
 
 RSG
 
@@ -186,18 +343,38 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 L 6 05
 
 Accord intercantonal sur les marchés publics
 
 25.11.1994 21.05.1996
 
-a. adoption par la Conférence suisse des directeurs cantonaux des travaux publics, de l'aménagement du territoire et de la protection de l'environnement et par la
-Conférence des chefs des départements cantonaux de l'économie publique
-b. approbation par le Conseil fédéral et le Département fédéral de l'économie publique
-Modification : néant
+a. adoption par la Conférence suisse des directeurs cantonaux des travaux publics, de l’aménagement du territoire et de la protection de l’environnement et par la
+Conférence des chefs des départements cantonaux de l’économie publique
+b. approbation par le Conseil fédéral et le Département fédéral de l’économie publique
+Modifications :
 
-Cantons parties à l'accord intercantonal
+—
+
+1. n. : 5A, 12A, annexe 1, annexe 2;
+n.t. : 1, 4, 6, 7, 8, 9, 10, 12, 13, 15, 21;
+a. : 5
+
+15.03.2001 01.01.2008
+
+Cantons parties à l’accord intercantonal
+
+Date
+Entrée en
+d'adhésion vigueur
+01.01.1996 21.05.1996
+22.01.1996 21.05.1996
+06.02.1996 21.05.1996
+01.05.1996 21.05.1996
+
 91. Fribourg
 92. Schaffhouse
 93. Tessin
@@ -225,26 +402,10 @@ Cantons parties à l'accord intercantonal
 925. Bâle-Campagne
 926. Appenzell Rhodes-Intérieures
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+—
 
-Entrée en
-vigueur
+14.03.1996 —
 
--
-
--
-
-14.03.1996
-
--
-
-Date
-Entrée en
-d'adhésion vigueur
-01.01.1996 21.05.1996
-22.01.1996 21.05.1996
-06.02.1996 21.05.1996
-01.05.1996 21.05.1996
 22.05.1996
 03.09.1996
 10.09.1996
