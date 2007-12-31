@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1421"
 title: "VERORDNUNG über den Schulärztlichen Dienst im Kanton Uri"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/89611/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/89614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18087"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 10.1421
 VERORDNUNG
 über den Schulärztlichen Dienst im Kanton Uri
-(vom 8. Juni 1977; Stand am 1. Januar 2007)
+(vom 8. Juni 1977 1 ; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 67 des Schulgesetzes 1 und auf Artikel 90 Absatz 2 der
-Kantonsverfassung 2 ,
-beschliesst: 3
+gestützt auf Artikel 67 des Schulgesetzes 2 und auf Artikel 90 Absatz 2 der
+Kantonsverfassung 3 ,
+beschliesst: 4
 I.
 
 Allgemeines
@@ -46,15 +46,16 @@ des Kantons Uri ein obligatorischer Schuldienst, der von allen betroffenen
 Schulträgern zu unterhalten ist.
 2 Er gilt für Schüler und Lehrkräfte folgender Schularten gemäss Artikel 17
 der Schulordnung des Kantons Uri:
-a) Kindergarten
-b) Volksschulen
-c) Mittelschulen
+a) Kindergarten;
+b) Volksschulen;
 ___________
 1
 
+AB vom 16. Juni 1977
 RB 10.1111
-RB 1.1101
 3
+RB 1.1101
+4
 Fassung gemäss LRB vom 31. März 2004, in Kraft gesetzt auf den 1. Januar 2006
 (AB vom 16. April 2004).
 2
@@ -62,13 +63,12 @@ Fassung gemäss LRB vom 31. März 2004, in Kraft gesetzt auf den 1. Januar 2006
 1
 
 10.1421
-3 Privatschulen der in Absatz 2 genannten Schularten sind verpflichtet, ei-
-
-nen dieser Verordnung entsprechenden Dienst einzurichten.
+c) Mittelschulen.
+3 Privatschulen der in Absatz 2 genannten Schularten sind verpflichtet, einen dieser Verordnung entsprechenden Dienst einzurichten.
 II. Organisation
 Artikel 3
 
-Schularzt:
+Schularzt
 a) Wahl
 
 Für jede Schule wählt der Schulrat bzw. der Schulträger einen oder mehrere
@@ -87,43 +87,44 @@ Schulärztliche Kommission
 
 des Schulärztlichen Dienstes im Kanton ist eine vom Erziehungsrat gewählte Schulärztliche Kommission, die 7 bis 9 Mitglieder umfasst.
 2 Aufgaben und Kompetenzen dieser Kommission werden in einem entsprechenden Reglement festgelegt, das vom Erziehungsrat erlassen wird.
-Artikel 6 4
+Artikel 6 5
 
 Rekurse
 
 1 Gegen Verfügungen des Schularztes kann Verwaltungsbeschwerde erho-
 
-ben werden, und zwar
+ben werden, und zwar:
 a) beim Kantonsarzt, wenn die Verfügung in fachlicher Hinsicht angefochten wird;
 b) beim Schulrat bzw. beim betreffenden Schulträger, wenn die Verfügung
 in administrativer Hinsicht angefochten wird.
-2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 5 .
+2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 6 .
+
+___________
+5
+
+Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
+(AB vom 8. April 1994).
+6
+RB 2.2345
+
+2
+
+10.1421
 III. Aufgaben des Schularztes
 Artikel 7
 
 Aufgaben des Schularztes
 
 Die schulärztliche Betreuung umfasst insbesondere folgende Aufgaben:
-___________
-4
-
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-5
-RB 2.2345
-
-2
-
-10.1421
 a) Überwachung des Gesundheitszustandes der Schüler und Lehrer;
 b) Überwachung der baulichen Einrichtungen und des Schulbetriebes in
 bezug auf Hygiene und Unfallverhütung;
-c) Kontrolle des Impfstatus; 6
+c) Kontrolle des Impfstatus; 7
 d) Tuberkuloseprophylaxe;
 e) Massnahmen bei ansteckenden Krankheiten;
 f) Zusammenarbeit mit dem schulpsychologischen und logopädischen
 Dienst und den Fürsorgeinstitutionen;
-g) Schriftliche Orientierung der Eltern und gegebenenfalls der Lehrerschaft;
+g) schriftliche Orientierung der Eltern und gegebenenfalls der Lehrerschaft;
 h) Beratung der Schulbehörden, Lehrer und Eltern über Fragen der
 Gesundheit;
 i) Führung der ärztlichen Schülerkarte;
@@ -136,7 +137,7 @@ Durchführung der Untersuchungen
 
 Schularzt führt während der obligatorischen Schulzeit in der Regel
 drei Reihenuntersuchungen durch: die erste Untersuchung hat nach Möglichkeit im Kindergarten, spätestens aber zu Beginn der 1. Klasse stattzufinden. Die zweite Untersuchung erfolgt in der 4. Klasse und die letzte
-Untersuchung im 8. Schuljahr. 7
+Untersuchung im 8. Schuljahr. 8
 2 Die Untersuchung hat mindestens die auf der Schülerkarte aufgeführten
 Punkte zu umfassen. Das Untersuchungsergebnis ist in die für jeden Schüler geführte ärztliche Schülerkarte einzutragen.
 3 Eine ausserordentliche Kontrolle durch den Schularzt kann vom Lehrer,
@@ -145,28 +146,26 @@ Eltern und gegebenenfalls der Schulrat sind vom Schularzt in geeigneter
 Weise über die Schlussfolgerung zu orientieren.
 4 Die Möglichkeit zu einer ausserordentlichen Kontrolle besteht auch für die
 Schüler der Mittel- und Berufsschulen.
-Artikel 9 8
+
+___________
+7
+
+Fassung gemäss LRB vom 2. Juni 1999, in Kraft gesetzt auf den 1. August 1999
+(AB vom 18. Juni 1999).
+8
+Fassung gemäss LRB vom 9. Juni 1993, in Kraft gesetzt auf den 1. August 1993
+(AB vom 18. Juni 1993).
+
+3
+
+10.1421
+Artikel 9 9
 
 Impfungen
 
 Der Schularzt führt anlässlich der Reihenuntersuchungen die Kontrolle des
 Impfstatus durch und gibt den Eltern zuhanden der Hausärzte eine Empfehlung der fälligen Impfungen ab.
-___________
-6
-
-Fassung gemäss LRB vom 2. Juni 1999, in Kraft gesetzt auf den 1. August 1999
-(AB vom 18. Juni 1999).
-7
-Fassung gemäss LRB vom 9. Juni 1993, in Kraft gesetzt auf den 1. August 1993
-(AB vom 18. Juni 1993).
-8
-Fassung gemäss LRB vom 2. Juni 1999, in Kraft gesetzt auf den 1. August 1999
-(AB vom 18. Juni 1999).
-
-3
-
-10.1421
-Artikel 10 9
+Artikel 10 10
 
 Tbc-Prophylaxe
 
@@ -197,9 +196,22 @@ Orientierungspflicht, Beratung und Antragsrecht
 1 Befunde oder Krankheiten, die eine ärztliche Behandlung, Überwachung
 
 oder weitere Abklärungen als notwendig erscheinen lassen, sind den Eltern
-— wenn angezeigt auch der Lehrkraft — in angemessener Form zur Weiterleitung an den Arzt ihrer Wahl mitzuteilen.
+- wenn angezeigt auch der Lehrkraft - in angemessener Form zur Weiterleitung an den Arzt ihrer Wahl mitzuteilen.
 2 Der Schularzt berät Lehrerschaft, Schulbehörden und Fürsorgestellen in
 Fragen der Gesundheitspflege und der Gesundheitserziehung. Er ist berechtigt, entsprechende Anträge zu stellen.
+
+___________
+9
+
+Fassung gemäss LRB vom 2. Juni 1999, in Kraft gesetzt auf den 1. August 1999
+(AB vom 18. Juni 1999).
+10
+Fassung gemäss LRB vom 9. Juni 1993, in Kraft gesetzt auf den 1. August 1993
+(AB vom 18. Juni 1993).
+
+4
+
+10.1421
 Artikel 14
 
 Schülerkarte
@@ -214,22 +226,9 @@ sind im Lehrmittelverlag zu beziehen.
 3 Die Schulärztliche Kommission oder auch der Kantonsarzt können die
 Schülerkarten ändern oder ergänzen je nach Notwendigkeit bestimmter
 Untersuchungen.
-___________
-9
-
-Fassung gemäss LRB vom 9. Juni 1993, in Kraft gesetzt auf den 1. August 1993
-(AB vom 18. Juni 1993).
-
-4
-
-10.1421
 4 Der Schularzt trägt seine Befunde in die Schülerkarte ein.
-5 Die Schülerkarte ist nach der Schulentlassung dem Schüler auszuhändi-
-
-gen.
-6 Bei Wohnorts- bzw. Schulwechsel ist die Karte in verschlossenem
-
-Umschlag an den Schulrat des neuen Schulortes weiterzuleiten.
+5 Die Schülerkarte ist nach der Schulentlassung dem Schüler auszuhändigen.
+6 Bei Wohnorts- bzw. Schulwechsel ist die Karte in verschlossenem Umschlag an den Schulrat des neuen Schulortes weiterzuleiten.
 7 Die ärztliche Schülerkarte ist ein amtliches Dokument. Ihr Inhalt untersteht
 dem Amts- und Berufsgeheimnis. Sie dient nur schulärztlichen Zwecken.
 Artikel 15
@@ -252,30 +251,11 @@ die Eltern grundsätzlich kostenlos.
 sis des kantonalen Krankenkassentarifs des Verbandes der Urner Ärzte. Die
 Honorierung der Schulärzte erfolgt durch die Gemeinden. Die Schulärztliche
 Kommission regelt die Details.
-Artikel 17 10
-
-Kantonale Beitragsleistung
-
-1 Der
-
-Kanton leistet den Gemeinden einen Beitrag von 15 Franken pro
-Schülerin und Schüler, welche von den Massnahmen dieser Verordnung betroffen sind. Der Ansatz basiert auf dem Stand der Kosten im Jahr 2002.
-Der Regierungsrat passt diesen Ansatz periodisch der Kostenentwicklung
-im Bereich des Schulärztlichen Dienstes an.
-2 Der Kanton trägt die Kosten für die Schülerinnen und Schüler an der Kantonalen Mittelschule. Für die Schülerinnen und Schüler der Sonderschule
-gilt der Kostenverteiler nach Artikel 2 der Verordnung über Beiträge an Sonderschulen 11 .
-
-___________
-10
-
-Fassung gemäss LRB vom 31. März 2004, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 16. April 2004).
-11
-RB 10.1611
 
 5
 
 10.1421
+Artikel 17 11
 V. Schlussbestimmungen
 Artikel 18
 
@@ -289,9 +269,14 @@ Verordnung über den Schulärztlichen Dienst im Kanton Uri vom
 
 2 Die
 
-Altdorf, 8. Juni 1977
 Im Namen des Landrates des Kantons Uri
 Der Präsident: Paul Tresch
 Der Kanzleidirektor: Dr. Hans Muheim
+
+___________
+11
+
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
+2008 (AB vom 5. Oktober 2007).
 
 6
