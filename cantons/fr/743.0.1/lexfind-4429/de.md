@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "743.0.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19088/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4429"
 format: "pdf"
 ---
@@ -35,8 +35,11 @@ Bundes- und Kantonsgesetzgebung über die Forstpolizei, den Schutz der
 Gewässer gegen Verunreinigung, den Natur- und Landschaftsschutz, die
 Schiffahrt, die Fischerei und die öffentlichen Sachen.
 Art. 2
+
 Wasserbaupolizei
+
 1 Der Staatsrat übt die Wasserbaupolizei aus, jedoch unter Vorbehalt der
+
 dem Bund gemäss Verfassung und Bundesgesetzgebung übertragenen
 Befugnisse.
 2 Ausgenommen die vom Gesetz vorgesehenen Fälle übt der Staatsrat diese
@@ -110,15 +113,17 @@ Ausführung der Erhaltungsarbeiten, ist dem Ausbau gleichgestellt.
 2. Erhaltungs- und Ausbaupflicht
 Art. 7
 a) Pflicht der Anstösser
-1 Der Unterhalt im Sinne von Artikel 4 obliegt den Eigentümern der
+Der Unterhalt im Sinne von Artikel 4 obliegt den Eigentümern der
 anstossenden Grundstücke, ausgenommen wenn diese Pflicht Sache eines
 bestehenden (Art. 8 Abs. 2) oder zu schaffenden (Art. 8 Abs. 1)
 Wasserbauunternehmens ist.
 2 Die Eingliederung der Ufer in die öffentlichen Sachen des Staates heben
 die in diesem Artikel enthaltene Pflicht nicht auf.
+1
+
 Art. 8
 b) Pflichten des Wasserbauunternehmens
-Das Wasserbauunternehmen übernimmt ebenfalls den Unterhalt von
+1 Das Wasserbauunternehmen übernimmt ebenfalls den Unterhalt von
 nicht ausgebauten Wasserläufen, wenn die Kosten dieser Arbeiten die
 finanziellen Möglichkeiten der Anstösser übersteigen oder wenn diese
 Handlungsweise eine rationellere und wirtschaftlichere Ausführung der
@@ -128,8 +133,6 @@ Wasserbauunternehmens ist, werden von diesem Unternehmen
 übernommen.
 3 Die Ausbauarbeiten im Sinne von Artikel 6 obliegen dem
 Wasserbauunternehmen.
-1
-
 Art. 9
 c) Pflicht der Bauwerkeigentümer
 Die Pflicht der Erhaltungs- und Ausbauarbeiten, die zufolge des Bestehens
@@ -167,12 +170,17 @@ Verteilung der Kosten durch Vereinbarung zu regeln, bleibt vorbehalten.
 2 Eine solche Vereinbarung muss von der Direktion genehmigt werden.
 Art. 12
 Direkte Aufsicht der Wasserläufe
-1 Die direkte Aufsicht der Wasserläufe, welche Gegenstand eines
+Die direkte Aufsicht der Wasserläufe, welche Gegenstand eines
 Wasserbauunternehmens sind, obliegt diesem Unternehmen.
 2 Für die anderen Wasserläufe obliegt diese Aufsicht der Gemeinde.
+1
+
 Art. 13
+
 Mangelhafte Pflichterfüllung der Eigentümer
+
 1 Wenn die unter Artikel 7 und 9 genannten Eigentümer ihre Pflichten
+
 vernachlässigen oder nicht ausführen wollen, so muss das die direkte
 Aufsicht ausübende Organ, nach vorheriger Mahnung, die notwendigen
 Arbeiten zu deren Lasten ausführen.
@@ -193,7 +201,7 @@ Arbeiten notwendig machten.
 
 Art. 14
 Dringliche Massnahmen
-1 Im Falle einer unmittelbaren Gefahr trifft die Gemeinde die den
+Im Falle einer unmittelbaren Gefahr trifft die Gemeinde die den
 Umständen entsprechenden Sicherheitsmassnahmen.
 2
 Sie benachrichtigt sofort das Amt und gegebenenfalls das
@@ -202,6 +210,8 @@ Wasserbauunternehmen.
 oder durch Dritte werden die Interventionskosten durch die Gemeinde
 geregelt, die sie ganz oder teilweise unter die betroffenen Eigentümer
 aufteilen kann. ...
+1
+
 Art. 15
 Schadenanzeige
 Die Anstösser haben bei Beschädigung eines Wasserlaufes oder seiner
@@ -275,11 +285,14 @@ Gemeinderates vertreten.
 4 Die Kommission ist mit der Ausführung der Aufgaben betraut, welche
 dem Wasserbauunternehmen obliegen, unter Vorbehalt der der
 Schätzungskommission übertragenen Kompetenzen.
-
 Art. 22
+
 b) Klassifikationskommission
+
 1 Der Staatsrat bestellt eine Klassifikationskommission von drei bis fünf
+
 Mitgliedern.
+
 6
 
 Wasserbau – G
@@ -306,7 +319,7 @@ bekanntgemacht.
 eingeschriebenen Brief mit.
 Art. 24
 Einsprachen
-1 Während der Auflagefrist kann jeder Beteiligte mit eingeschriebenem
+Während der Auflagefrist kann jeder Beteiligte mit eingeschriebenem
 Brief an den Gemeinderat oder an das Oberamt eine begründete
 schriftliche Einsprache gegen die Festlegung des Perimeters und seines
 Beitragssatzes einreichen.
@@ -318,8 +331,10 @@ Einsprecher
 entscheidet
 die
 Klassifikationskommission über die Einsprachen. Die Beschwerde an das
-Verwaltungsgericht (Art. 62) bleibt vorbehalten.
+Kantonsgericht (Art. 62) bleibt vorbehalten.
 3…
+1
+
 Art. 25
 Zahlung der Beiträge
 1 Die ausführende Kommission stellt aufgrund der festgelegten Sätze die
@@ -329,9 +344,11 @@ kann aufgrund der Erfordernisse des Unternehmens Zahlungen vor
 Fälligkeit verlangen.
 Art. 26
 Gesetzliches Grundpfandrecht – Anmerkung im Grundbuch
-1 Die Zahlung der Perimeterbeiträge ist durch ein gesetzliches
+Die Zahlung der Perimeterbeiträge ist durch ein gesetzliches
 Grundpfandrecht, ohne Eintragung im Grundbuch, im Sinne von Artikel
 324 des Einführungsgesetzes zum ZGB, sichergestellt.
+
+1
 
 7
 
@@ -346,13 +363,15 @@ vermerkt.
 
 Art. 27
 Teilung von Grundstücken
-1 Bei der Teilung von Grundstücken wird der darauf lastende
+Bei der Teilung von Grundstücken wird der darauf lastende
 Perimeterbeitrag auf das alte Grundstück und die neugeschaffenen
 Grundstücke entsprechend der Aufteilung übertragen.
 2 Diese Übertragung wird auf Kosten der beteiligten Eigentümer durch die
 Klassifikationskommission oder, nach deren Auflösung, von der
 ausführenden Kommission vorgenommen.
 3…
+1
+
 Art. 28
 Revision
 1 Erweist sich ein Perimeter infolge wesentlicher Veränderungen
@@ -365,16 +384,21 @@ Natur oder der Zweckbestimmung der Grundstücke, Bauwerke und
 Anlagen im Wasserbauunternehmen eingetreten sind.
 Art. 29
 Verteilung nachträglicher Arbeitskosten
-1 Die im Perimeter eines bestehenden Unternehmens getätigten
+Die im Perimeter eines bestehenden Unternehmens getätigten
 nachträglichen Arbeitskosten für Erhaltung und Ausbau werden von der
 ausführenden Kommission auf der Grundlage der letzten Tabelle der
 Beitragssätze verteilt.
 2 Die beim Inkrafttreten dieses Gesetzes bestehenden Tabellen der
 Beitragssätze werden, unter Vorbehalt des Artikels 43, beibehalten.
 3 Die Artikel 11, 25, 26, 27 und 28 sind vorbehalten.
+1
+
 Art. 30
+
 Vorprojekt und provisorischer Perimeter
+
 1 Der Entscheid zur Ausarbeitung eines Projektes für den Ausbau eines
+
 Wasserlaufes wird auf der Grundlage eines Vorprojektes getroffen, das
 einen vom Amt erstellten Voranschlag und einen provisorischen Perimeter
 enthält.
@@ -392,7 +416,6 @@ anzuhören.
 
 Art. 31
 Kosten des Vorprojekts
-1
 Die
 Kosten
 des
@@ -408,14 +431,18 @@ verteilt.
 3 Verzögert sich die Ausarbeitung des Projektes, so leisten der Staat und
 die betroffenen Gemeinden im obgenannten Verhältnis den Vorschuss der
 Kosten des Vorprojektes.
+1
+
 4. Ausführung der Arbeiten
 Art. 32
 Entscheid zur Ausarbeitung eines Projektes
-1
 Die Direktion entscheidet über die Ausarbeitung eines
 Ausführungsprojektes aufgrund des Dringlichkeitsgrades der Arbeiten,
 ihrer Notwendigkeit und der finanziellen Möglichkeiten.
 2 ...
+
+1
+
 Art. 33
 Ausführungsprojekt
 1 Das Wasserbauunternehmen lässt das Ausführungsprojekt entsprechend
@@ -426,7 +453,9 @@ befähigt ist.
 3 Im Rahmen ihrer Möglichkeiten kann das Amt mit der Studie beauftragt
 werden.
 Art. 34
+
 Genehmigungsverfahren – Öffentliche Auflage
+
 1 Das Ausführungsprojekt ist dem Amt zur Vorprüfung zu unterbreiten.
 2 Das Baubewilligungsverfahren (Art. 172 ff. RPBG) ist anwendbar.
 3 ...
@@ -461,7 +490,7 @@ Die Oberleitung der Arbeiten, welche im Genusse von Bundes- und
 Kantonsbeiträgen stehen, wird vom Amt sichergestellt.
 Art. 38
 Zugang zu den Grundstücken Dritter
-1 Die Eigentümer von anstossenden Grundstücken und andere sind
+Die Eigentümer von anstossenden Grundstücken und andere sind
 gehalten, ihre Grundstücke für erforderliche Arbeiten zur Verfügung zu
 stellen, namentlich um Material heranzuführen, zu entfernen oder
 provisorisch zu lagern.
@@ -473,6 +502,8 @@ Stand wiederherzustellen.
 der auf dem betreffenden Grundstück ausgeführten Arbeiten den Ersatz des
 erlittenen Schadens verlangen. Kommt keine Einigung zustande, so wird
 die Entschädigung vom Enteignungsrichter festgesetzt.
+1
+
 Art. 39
 Enteignungsrecht
 1 Das Wasserbauunternehmen ist berechtigt, Grundstücke und Rechte, die
@@ -547,7 +578,7 @@ Grossen Rat in einer Parlamentsverordnung festgelegt.
 fest, unterhalb dem der Staatsrat für die Gewährung zuständig ist.
 Art. 43
 Beteiligung der Gemeinde
-1 Übersteigen die Kosten der Erhaltungs- und Ausbauarbeiten die
+Übersteigen die Kosten der Erhaltungs- und Ausbauarbeiten die
 finanziellen Möglichkeiten von bestimmten betroffenen Eigentümern, so
 beteiligen sich die Gemeinden, auf deren Gebiet die Arbeiten auszuführen
 sind oder welche im Perimeter liegen, an der Finanzierung.
@@ -558,6 +589,8 @@ gedeckt wird.
 Gemeinde berechtigt.
 4 Jede andere finanzielle Beteiligung der Gemeinde, welche hinsichtlich
 Form und Umfang durch Vereinbarung festgelegt ist, bleibt vorbehalten.
+1
+
 Art. 44
 Berücksichtigte Ausgaben
 Die für die Berechnung des Kantonsbeitrages zu berücksichtigenden
@@ -701,10 +734,15 @@ Die in den vorangehenden Artikeln genannten Häfen und Anlagen sind
 gemäss den einschlägigen eidgenössischen und kantonalen Vorschriften zu
 bauen, zu erneuern und zu erhalten.
 Art. 55
+
 Bewilligung des Bundes / Bewilligung des Kantons
+
 1 Die in den Artikeln 50 und 52 vorgesehenen Anlagen und Bauwerke
+
 unterstehen einer Bewilligung des Bundes.
+
 2 Die in den Artikeln 52 und 53 vorgesehenen Häfen und Anlegeplätze
+
 sind gemäss Gesetz über die öffentlichen Sachen einer Konzession oder
 Bewilligung unterstellt.
 
@@ -738,10 +776,12 @@ Diese Beteiligungen werden nach dem Interessegrad festgelegt. Für die
 Gemeinden wird deren Klasse berücksichtigt.
 Art. 59
 Zuständige Behörde
-1 Die Direktion bezeichnet, nach deren Anhören, jene Gemeinden und
+Die Direktion bezeichnet, nach deren Anhören, jene Gemeinden und
 interessierte Dritte, die zur Kostenbeteiligung herangezogen werden, und
 setzt deren Beitragssatz fest.
 2…
+1
+
 Art. 60
 Vorbehalt des Bundesgesetzes über die Eisenbahnen
 Vereinbarungen, die aufgrund von Artikel 95 und 56 des Bundesgesetzes
@@ -768,8 +808,8 @@ Rechtsmittel
 1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
-2 Insbesondere können mit Beschwerde an das Verwaltungsgericht
-angefochten werden die Entscheide der ausführenden Kommission und der
+2 Insbesondere können mit Beschwerde an das Kantonsgericht angefochten
+werden die Entscheide der ausführenden Kommission und der
 Klassifikationskommission
 eines
 Wasserbauunternehmens
@@ -778,7 +818,6 @@ diejenigen des Gemeinderates, wenn eine Gemeinde ein solches
 Unternehmen ersetzt (Art. 10 Abs. 2).
 Art. 63
 Widerhandlungen
-1
 Wer
 den
 Bestimmungen
@@ -792,13 +831,14 @@ bis 10 000 Franken bestraft.
 3…
 4 Alle anderen Bestimmungen sowohl des Bundes- wie des kantonalen
 Rechtes bleiben vorbehalten.
+1
+
 Art. 64
 Verfahren
 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
 2 Die Pflicht zur Wiedergutmachung des angerichteten Schadens bleibt in
 jedem Fall vorbehalten.
-
 1
 
 KAPITEL V
