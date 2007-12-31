@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78564/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15771"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz oder diese
 Verordnung nichts anderes bestimmt.
 
 2. Information und Alarmierung der Bevölkerung5
-Departement des Innern
+Sicherheits- und Justizdepartement
 Art. 2.6
-1 Das Departement des Innern informiert die Bevölkerung über
+1 Das Sicherheits- und Justizdepartement informiert die Bevölkerung über
 Notwendigkeit und Wirksamkeit der Bevölkerungsschutz- und
 Zivilschutzmassnahmen.
 2 Es regelt in Zusammenarbeit mit dem Amt für Feuerschutz und der
@@ -140,7 +140,7 @@ a) beurteilt die Dienstfähigkeit von Schutzdienstpflichtigen;
 b) sorgt für die ärztliche Betreuung während Dienstleistungen.
 Vertrauensärztliche Kommission
 Art. 10.18
-1 Das Departement für Inneres und Militär wählt im Einvernehmen mit dem
+1 Das Sicherheits- und Justizdepartement wählt im Einvernehmen mit dem
 Gesundheitsdepartement eine vertrauensärztliche Kommission von drei
 Ärzten.
 2
@@ -197,9 +197,9 @@ Bedeutung.25
 Einsätze von kantonaler Bedeutung
 Art. 15bis.27
 1
-Das Departement des Innern, bei Kostenfolgen für den Kanton die
-Regierung, bewilligt Einsätze zu Gunsten der Gemeinschaft von kantonaler
-Bedeutung, wenn sie:
+Das Sicherheits- und Justizdepartement, bei Kostenfolgen für den Kanton
+die Regierung, bewilligt Einsätze zu Gunsten der Gemeinschaft von
+kantonaler Bedeutung, wenn sie:
 a) mit Zweck und Aufgaben des Zivilschutzes übereinstimmen;
 b) die Privatwirtschaft die Leistung nicht anbietet oder der Veranstalter
 nachweist, dass kein Angebot zum Abschluss eines auf die Leistung
@@ -207,12 +207,12 @@ ausgerichteten Vertrages eingegangen ist.
 2
 Wer um einen Einsatz zu Gunsten der Gemeinschaft auf kantonaler Ebene
 nachsucht, reicht das Gesuch spätestens ein Jahr vor Beginn der
-Veranstaltung dem Departement des Innern ein.
+Veranstaltung dem Sicherheits- und Justizdepartement ein.
 Einsätze von nationaler Bedeutung
 Art. 15ter.28
 1
-Das Departement des Innern, bei Kostenfolgen für den Kanton die
-Regierung, regelt Einsätze zu Gunsten der Gemeinschaft von nationaler
+Das Sicherheits- und Justizdepartement, bei Kostenfolgen für den Kanton
+die Regierung, regelt Einsätze zu Gunsten der Gemeinschaft von nationaler
 Bedeutung.
 
 7. Verwaltung
@@ -282,9 +282,9 @@ Verfahrens nicht zu weiteren Schutzdienstleistungen aufgeboten.
 Vermögensrechtliche Ansprüche
 Art. 22.36
 1
-Das Departement für Inneres und Militär entscheidet über
-Schadenersatzansprüche und Rückgriffsforderungen für Schäden, die während
-Schutzdienstleistungen entstanden sind.
+Das Sicherheits- und Justizdepartement entscheidet über
+Schadenersatzansprüche und Rückgriffsforderungen für Schäden, die
+während Schutzdienstleistungen entstanden sind.
 
 III. Schutzbauten
 1. Grundsatz
@@ -448,29 +448,21 @@ IV. Schlussbestimmungen
 Art. 42.
 1 Anhang B der Verordnung über die Vergütungen an Kommissionen und
 Experten der staatlichen Verwaltung vom 10. Februar 197057 wird wie folgt
-ergänzt:
-Anhang B
-24
-
-Militärdepartement
-
-240.0
-
-Ausbildungskommission
-
+ergänzt:58
 Aufhebung bisherigen Rechts
 Art. 43.
-1 Aufgehoben werden:
+1
+Aufgehoben werden:
 a) Regierungsratsbeschluss über den Vollzug der Bundesgesetzgebung über
-den Zivilschutz vom 6. Dezember 1994;58
+den Zivilschutz vom 6. Dezember 1994;59
 b) Verordnung über die geschützten sanitätsdienstlichen Anlagen vom 28.
-September 1976.59
+September 1976.60
 Vollzugsbeginn
 Art. 44.
 1
 Diese Verordnung wird ab 1. Januar 1997 angewendet.
 
-Anhang60
+Anhang61
 Sanitätsdienstliches Dispositiv
 für Art und Ort der sanitätsdienstlichen Anlagen
 
@@ -492,6 +484,13 @@ Spital Linth
 Spitalregion Fürstenland-Toggenburg
 Wil
 
+Kantonsspital
+kantonales Spital
+Klinik Stephanshorn
+kantonales Spital
+kantonales Spital
+kantonales Spital
+
 Tabelle 2
 Geschützte Sanitätsstellen
 Standortgemeinde
@@ -503,55 +502,45 @@ Rorschach
 Widnau
 Altstätten
 Oberriet
+Bad Ragaz
+Kaltbrunn
+Uznach
+Rapperswil
+Wattwil
 
 Schulhaus Steig
 Mühletobel
 Schlatt
 kantonales Spital
 Werkhof, Altstätter Strasse
-
-Kantonsspital
-kantonales Spital
-Klinik Stephanshorn
-kantonales Spital
-kantonales Spital
-kantonales Spital
-
-Bad Ragaz
-Kaltbrunn
-Uznach
-Rapperswil
-Wattwil
-Uzwil
-Flawil
-
 Alters- und Pflegeheim, Fläscher Sstrasse
 Mehrzweckhalle, Pfarreisaal
 kantonales Spital (vormaliges geschütztes Spital)
 Schulhaus Hanfländer
 kantonales Spital (vormaliges geschütztes Spital)
+
+Uzwil
+Flawil
+
 Pflegeheim Sonnmatt
 Enzenbüel
 
-1 In Vollzug ab 1. Januar 1997. Geändert durch Nachtrag vom 26. Juni
-2001, nGS 36-69; II. Nachtrag vom 14. November 2006, nGS 42-17.
-2 BG über den Zivilschutz (Zivilschutzgesetz) vom 17. Juni 1994, SR 520.1;
-eidgV über den Zivilschutz (Zivilschutzverordnung) vom 19. Oktober 1994,
-SR 520.11; BG über die baulichen Massnahmen im Zivilschutz
-(Schutzbautengesetz) vom 4. Oktober 1963, SR 520.2; eidgV über die
-baulichen Massnahmen im Zivilschutz (Schutzbautenverordnung) vom
-27. November 1978, SR 520.21; BG über den Schutz der Kulturgüter bei
-bewaffneten Konflikten vom 6. Oktober 1966, SR 520.3; eidgV über den
-Schutz der Kulturgüter bei bewaffneten Konflikten
+1 nGS 31-126. In Vollzug ab 1. Januar 1997. Geändert durch Nachtrag vom
+26. Juni 2001, nGS 36-69; II. Nachtrag vom 14. November 2006, nGS 42-17;
+Abschnitt II Ziff. 22 des VI. Nachtrags zum GeschR vom 30. Oktober 2007,
+nGS 42-101 (sGS 141.3).
+2 BG über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und
+Zivilschutzgesetz) vom 4. Oktober 2002, SR 520.1; eidgV über den
+Zivilschutz (Zivilschutzverordnung) vom 5. Dezember 2003; BG über den
+Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966, SR
+520.3; eidgV über den Schutz der Kulturgüter bei bewaffneten Konflikten
 (Kulturgüterschutzverordnung) vom 17. Oktober 1984, SR 520.31; eidgV
-über das Kontrollwesen im Zivilschutz vom 19. Oktober 1994, SR 521.5;
-eidgV des Eidgenössischen Justiz- und Polizeidepartementes über die
-ärztliche Beurteilung der Schutzdienstpflichtigen vom 19. Oktober 1994, SR
-522.5.
+über die ärztliche Beurteilung der Schutzdienstpflichtigen vom 5. Dezember
+2003, SR 520.15.
 3 sGS 413.1.
 4 Fassung gemäss Nachtrag.
 5 Art. 6 EG zur Bundesgesetzgebung über den Zivilschutz, sGS 413.1.
-6 Fassung gemäss II. Nachtrag.
+6 Geändert durch VI. Nachtrag zum GeschR.
 7 Fassung gemäss II Nachtrag.
 8 Fassung gemäss II. Nachtrag.
 9 Fassung gemäss II. Nachtrag.
@@ -563,7 +552,7 @@ eidgV des Eidgenössischen Justiz- und Polizeidepartementes über die
 15 Fassung gemäss II. Nachtrag.
 16 Fassung gemäss Nachtrag.
 17 Fassung gemäss II. Nachtrag.
-18 Fassung gemäss Nachtrag.
+18 Geändert durch VI. Nachtrag zum GeschR.
 19 Fassung gemäss II Nachtrag.
 20 Fassung gemäss Nachtrag.
 21 Fassung gemäss II. Nachtrag.
@@ -574,8 +563,8 @@ eidgV des Eidgenössischen Justiz- und Polizeidepartementes über die
 Konflikten (Kulturgüterschutzverordnung) vom 17. Oktober 1984, SR
 520.31.
 26 Eingefügt durch II. Nachtrag.
-27 Eingefügt durch II. Nachtrag.
-28 Eingefügt durch II. Nachtrag.
+27 Geändert durch VI. Nachtrag zum GeschR.
+28 Geändert durch VI. Nachtrag zum GeschR.
 29 Fassung gemäss Nachtrag.
 30 Eingefügt durch II. Nachtrag.
 31 Fassung gemäss II. Nachtrag.
@@ -583,7 +572,7 @@ Konflikten (Kulturgüterschutzverordnung) vom 17. Oktober 1984, SR
 33 Fassung gemäss II. Nachtrag.
 34 Fassung gemäss II. Nachtrag.
 35 Eingefügt durch II. Nachtrag.
-36 Fassung gemäss Nachtrag.
+36 Geändert durch VI. Nachtrag zum GeschR.
 37 Fassung gemäss Nachtrag.
 38 Fassung gemäss Nachtrag.
 39 Fassung gemäss II. Nachtrag.
@@ -595,31 +584,25 @@ Konflikten (Kulturgüterschutzverordnung) vom 17. Oktober 1984, SR
 45 Aufgehoben durch II. Nachtrag.
 46 Aufgehoben durch II. Nachtrag.
 47 Aufgehoben durch II. Nachtrag.
+48 Aufgehoben durch II. Nachtrag.
+49 Aufgehoben durch II. Nachtrag.
+50 Fassung gemäss Nachtrag.
+51 Fassung gemäss Nachtrag.
+52 Fassung gemäss II. Nachtrag.
+53 Fassung gemäss II. Nachtrag.
+54 Fassung gemäss Nachtrag.
+55 Eingefügt durch II. Nachtrag.
 
-48
-49
-50
-51
-52
-53
-54
-55
 56
 57
 58
 59
 60
+61
 
-Aufgehoben durch II. Nachtrag.
-Aufgehoben durch II. Nachtrag.
-Fassung gemäss Nachtrag.
-Fassung gemäss Nachtrag.
-Fassung gemäss II. Nachtrag.
-Fassung gemäss II. Nachtrag.
-Fassung gemäss Nachtrag.
-Eingefügt durch II. Nachtrag.
 Fassung gemäss II. Nachtrag.
 sGS 145.1.
+Überholt durch VI. Nachtrag zum GeschR, nGS 41-101 (sGS 141.3).
 nGS 30-17 (sGS 413.10).
 nGS 11-85 (sGS 413.16).
 Fassung gemäss II. Nachtrag.
