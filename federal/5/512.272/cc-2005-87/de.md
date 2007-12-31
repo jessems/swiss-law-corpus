@@ -4,8 +4,8 @@ sr: "512.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/87"
 title: "Verordnung vom 26. Januar 2005 über die Aufsichtskommission für die fliegerische Ausbildung von Anwärterinnen und Anwärtern auf die Tätigkeit als Militärpiloten, Berufspiloten, Fluglehrer oder Fallschirmaufklärer"
 lang: "de"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20060301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 über die Aufsichtskommission für die fliegerische
 Ausbildung von Anwärterinnen und Anwärtern auf die Tätigkeit als
 Militärpiloten, Berufspiloten, Fluglehrer oder Fallschirmaufklärer
-vom 26. Januar 2005 (Stand am 14. Februar 2006)
+vom 26. Januar 2005 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 103a Absatz 4 des Luftfahrtgesetzes vom 21. Dezember 19481
@@ -93,12 +93,10 @@ beurteilt in erster Instanz streitige verwaltungs- und vermögensrechtliche
 Ansprüche des Bundes oder gegen den Bund im Zusammenhang mit der Auswahl
 von Anwärterinnen und Anwärtern.
 
-4 Diese Entscheide der Aufsichtskommission können mit Beschwerde an die Rekurs-
-
-kommission VBS weitergezogen werden.
-5 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19685 über
-
+4 ...5
+5 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19686 über
 das Verwaltungsverfahren.
+
 Art. 4
 
 Beratung
@@ -129,19 +127,21 @@ Art. 6
 Entschädigung
 
 Die Taggelder für Sitzungen der Kommission, die Erstattung von Reisekosten und
-weitere Entschädigungen sowie die Entschädigungen für beigezogene Sachverständige richten sich nach der Kommissionenverordnung vom 3. Juni 19966.
+weitere Entschädigungen sowie die Entschädigungen für beigezogene Sachverständige richten sich nach der Kommissionenverordnung vom 3. Juni 19967.
 Art. 7
 
 Berichterstattung
 
 Die Kommission erstattet dem Departement am Ende jedes Jahres einen kurzen
 schriftlichen Bericht über ihre Tätigkeit.
-
 5
 6
+7
 
 2
 
+Aufgehoben durch Ziff. IV 12 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 SR 172.021
 SR 172.31
 
@@ -164,12 +164,12 @@ liche Tatsachen zu wahren, die ihnen in ihrer Tätigkeit im Dienst der Kommissio
 zur Kenntnis gelangen.
 2 Für die Entbindung vom Amtsgeheimnis ist die Kommission vorgesetzte Behörde
 
-im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuches7.
+im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuches8.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 8. Dezember 19808 über die Aufsichtskommission für die
+Das Reglement vom 8. Dezember 19809 über die Aufsichtskommission für die
 Fliegerische Vorschulung wird aufgehoben.
 Art. 11
 
@@ -177,8 +177,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Februar 2005 in Kraft.
 
-7
 8
+9
 
 SR 311.0
 In der AS nicht veröffentlicht.
