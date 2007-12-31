@@ -1,102 +1,207 @@
 ---
 jurisdiction: "NE"
 number: "415.516"
-title: "Arrêté concernant l'engagement des formateurs d'adultes dans les écoles professionnelles"
+title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "1999-12-01"
-source: "https://www.lexfind.ch/tolv/58049/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
 
 415.516
-1er
-décembre
-1999
+5
+novembre
+2007
 
 Arrêté
-concernant l'engagement des formateurs
-d'adultes dans les écoles professionnelles
+concernant les formatrices et formateurs d'adultes
+des établissements scolaires et institutions formatrices
+actifs dans la formation professionnelle
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la formation professionnelle, du 23 juin 19811);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952);
+vu le règlement des fonctionnaires (RDF), du 9 mars 20053);
+vu le règlement général d'application de la loi sur le statut de la fonction
+publique dans l'enseignement (RSten), du 21 décembre 20054);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie et
+de la conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
+des sports,
 arrête:
 
-Article premier 1Les écoles professionnelles, avec l'approbation de leur
-autorité de surveillance respective, sont habilitées à engager des formateurs
-d'adultes.
+Champ
+d’application
+
+Article premier Le présent arrêté est applicable aux formatrices et aux
+formateurs d'adultes (ci-après: FA) engagés par des établissements scolaires
+et des institutions formatrices de la formation professionnelle.
+
+Description de
+fonction
+
+Art. 2 1La fonction du FA, au sens reconnu par la Conférence suisse des
+directeurs cantonaux de l'instruction publique (CDIP), est d’accompagner les
+apprenants adultes en formation continue.
 2
 
-Les procédures d'engagement sont effectuées par contrat de droit privé.
+Cet accompagnement pédagogique peut être complété par une:
 
-Art. 2 Les obligations des formateurs s'inscrivent dans le cadre d'une charge
-globale équivalant à 50 périodes hebdomadaires de 45 minutes.
-Art. 3 Les activités des formateurs comprennent notamment: l'évaluation des
-besoins y inclus sous la forme d'audit dans les entreprises, la planification des
-actions de formation, la création de supports didactiques, la conduite d'un
-enseignement selon des modalités diverses, l'évaluation des acquis.
-Art. 4 Des possibilités de formation continue et de recherche doivent être
-accessibles aux formateurs pendant le temps de travail.
-Art. 5 Les formateurs doivent pouvoir se prévaloir des qualifications
-professionnelles similaires à celles qui sont exigées des membres du corps
-enseignant des écoles professionnelles.
-Art. 6 1Les formateurs doivent être détenteurs des titres pédagogiques
-reconnus par les instances compétentes en matière de formation d'adultes.
-2
+a) mise en situation professionnelle;
+b) aide à l'insertion professionnelle.
+3
 
-Ces titres peuvent être acquis parallèlement à l'exercice de l'activité
-professionnelle en qualité de formateur.
-Art. 7 1Le droit aux vacances des formateurs est fixé à six semaines par
-année.
-2
+Les activités du FA comprennent notamment l'évaluation des besoins y inclus
+sous la forme d'audit dans les entreprises, la planification des actions
+d'encadrement, la création de supports didactiques, la conduite d'un
+enseignement selon des modalités diverses, l'évaluation des acquis et de la
+qualité des prestations.
+4
 
-Les vacances sont fixées d'entente avec le supérieur hiérarchique.
+La fonction du FA est décrite par une spécification de fonction et des missions
+accompagnant son contrat d'engagement.
+Nature du contrat
 
-FO 1999 No 95
+Art. 3 Les procédures d'engagement sont réglées par application de la
+législation sur le statut de la fonction publique.
+
+FO 2007 No 84
 1)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+RSN 414.10
+2)
+RSN 152.510
+3)
+RSN 152.512
+4)
+RSN 152.513
 
 1
 
 415.516
+Qualifications et
+titre requis
+
+Art. 4 1Le FA doit pouvoir se prévaloir des qualifications professionnelles
+définies dans le cahier des charges relatif à sa fonction.
+2
+
+Il doit également être détenteur d'un titre pédagogique reconnu par les
+instances compétentes en matière de formation d'adultes.
+Charge globale
+
+Art. 5 1Les obligations des FA au bénéfice d'un poste à temps complet
+s'inscrivent dans le cadre d'une charge globale équivalant à 40 heures
+hebdomadaires.
+2
+
+Des possibilités de formation continue et de recherche doivent être
+accessibles aux formateurs pendant le temps de travail.
+Evaluation
+
+Art. 6 Les prestations fournies par le FA donnent lieu à une évaluation
+permanente tenant compte:
+a) de la réglementation officielle applicable en la matière;
+b) des objectifs fixés dans les mandats;
+c) du degré de satisfaction des différents partenaires.
+
+Vacances
+
+Art. 7 Le droit aux vacances du FA est réglé conformément au chapitre 4 du
+règlement des fonctionnaires (RDF).
+
+Congés
+compensatoires
+
+Art. 8 Afin de tenir compte des contraintes liées à la fonction, le FA a droit à
+un congé compensatoire de 10 jours au maximum par année civile.
+
+Traitement
+
+Art. 9 1Le FA est mis au bénéfice des classes des traitements des membres
+du personnel enseignant.
+2
+
+Sur la base de sa spécification de fonction, le FA est colloqué sur une seule
+classe de traitement en fonction prioritairement de sa mission principale et
+ensuite de:
+a) ses titres professionnels;
+b) ses titres pédagogiques;
+c) son expérience professionnelle.
 3
 
-Les formateurs bénéficient des jours fériés légaux des fonctionnaires
-cantonaux.
+Un tableau des fonctions du FA définit la classe de traitement retenue à
+l'engagement.
 4
 
-Les jours fériés se trouvant dans une période de vacances peuvent être
-repris.
-Art. 8 En cas d'absence pour cause de maladie ou d'accident excédant trois
-jours de travail consécutifs (attestée par un certificat médical) durant les
-vacances, le formateur concerné a droit à un congé compensatoire moyennant
-une franchise des trois premiers jours.
-Art. 9 Les classes de rémunération applicables aux formateurs sont alignées,
-à qualifications équivalentes, sur celles retenues pour les membres du corps
-enseignant des écoles professionnelles.
-Art. 10 A moins que les activités des formateurs ne relèvent du
-perfectionnement
-professionnel
-et
-n'en
-respectent
-les
-critères
-organisationnels, les traitements servis aux formateurs ne peuvent être mis au
-bénéfice des subventions cantonales.
-Art. 11 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent arrêté qui entre en vigueur
-immédiatement et remplace l'arrêté concernant l'engagement des formateurs
-d'adultes dans les écoles professionnelles, du 8 novembre 19952).
+Le traitement initial d'un FA correspond en règle générale au traitement
+minimum de la classe prévue pour la fonction.
+5
+
+En l'absence d'un ou plusieurs critères mentionnés à l'alinéa 2, une réduction
+peut être appliquée.
+Prévoyance
+professionnelle
+
+Art. 10 Le FA est assuré contre les conséquences économiques de la
+retraite, du décès et de l'invalidité par l'institution de prévoyance qui couvre le
+personnel de la fonction publique.
+
+Frais de
+remplacement
+
+Art. 11 Le FA fait d'office partie de la Caisse cantonale de remplacement du
+personnel des établissements d'enseignement public, du 2 octobre 19685).
+
+5)
+
+2
+
+RSN 410.423.1
+
+415.516
+Renvoi à d’autres
+dispositions
+
+Art. 12 Sous réserve des dispositions de la loi sur la formation
+professionnelle, des règlements d'application et du présent arrêté, la législation
+et la réglementation sur le statut de la fonction publique sont applicables pour
+le surplus.
+
+Disposition
+transitoire
+
+Art. 13 1Les obligations liées au présent arrêté s'appliquent, dès son entrée
+en vigueur, à l'ensemble des collaborateurs et collaboratrices des institutions
+formatrices de la formation professionnelle ayant une mission
+d'accompagnement, ainsi qu'à l'ensemble des FA des établissements scolaires
+de la formation professionnelle.
+2
+
+Le statut antérieur et la progression salariale sont garantis dans les limites
+des nouvelles dispositions.
+3
+
+Il est, cas échéant, laissé un temps suffisant aux FA qui ne remplissent pas
+les conditions de l'article 4 pour acquérir les compléments de formation et les
+titres requis.
+Abrogation
+
+Art. 14 Le présent arrêté abroge l'arrêté concernant l'engagement des
+formateurs d'adultes dans les écoles professionnelles, du 1er décembre 19996).
+
+Exécution, entrée
+en vigueur et
+publication
+
+Art. 15 1Le Département de l'éducation, de la culture et des sports est chargé
+de l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+6)
 
-2
+FO 1999 N° 95
 
-FO 1995 N° 87
+3
