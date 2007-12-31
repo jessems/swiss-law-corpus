@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/106617/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -65,19 +65,22 @@ Toute action de nature à empêcher la police, en particulier les organes de con
 tâche, est interdite.
 Art. 7
 Constats effectués sur des véhicules
-1 Si des véhicules en circulation présentent des défauts de peu de gravité, la police peut agir selon une
+1 Si des véhicules en circulation présentent des défauts de peu de gravité, la Police cantonale [Teneur du
 
-procédure simplifiée pour contrôler s’il y a eu réparation. Tous les autres cas doivent être annoncés à
-l’autorité compétente en matière de circulation routière qui assurera le contrôle des réparations.
-2 La police peut ordonner la saisie ou la destruction de véhicules, de composants de véhicules ou d'objets
+17. 10. 2007] peut agir selon une procédure simplifiée pour contrôler s’il y a eu réparation. Tous les autres
 
-d’équipement s'ils contreviennent aux prescriptions, sont utilisés de manière abusive ou n’ont pas été
-remis en état dans les délais impartis.
+cas doivent être annoncés à l’autorité compétente en matière de circulation routière qui assurera le
+contrôle des réparations.
+2 La Police cantonale [Teneur du 17. 10. 2007] peut ordonner la saisie ou la destruction de véhicules, de
+
+composants de véhicules ou d'objets d’équipement s'ils contreviennent aux prescriptions, sont utilisés de
+manière abusive ou n’ont pas été remis en état dans les délais impartis.
 Art. 8
 Stationnement non conforme de véhicules
-La police est autorisée de faire enlever, aux frais des contrevenants, des véhicules stationnés en
-infraction sur la voie publique. Si l’identité du contrevenant ou de la contrevenante ne peut pas être établie,
-les frais seront mis à la charge du détenteur ou de la détentrice.
+Les organes de police du canton et des communes sont autorisés [Teneur du 17. 10. 2007] de faire
+enlever, aux frais des contrevenants, des véhicules stationnés en infraction sur la voie publique. Si
+l’identité du contrevenant ou de la contrevenante ne peut pas être établie, les frais seront mis à la charge
+du détenteur ou de la détentrice.
 3. Admission des personnes à la circulation routière
 Art. 9
 Examens de conduite et courses de contrôle
@@ -118,9 +121,9 @@ déterminée.
 3 Les examens de conduite pour les cyclistes et les voituriers relèvent de la compétence de la police ou
 
 d’un autre organe désigné par l’autorité compétente en matière de circulation routière.
+
 4. Contrôle médical et examen psychologique
 Art. 12
-
 Autorité de désignation [Teneur du 17. 5. 2006]
 1 L’autorité compétente en matière de circulation routière désigne les médecins-conseils chargés
 
@@ -208,7 +211,6 @@ de circulation routière doit en être avisée immédiatement.
 
 Art. 12d [Introduit le 17. 5. 2006]
 4. Déroulement de l’examen
-
 1 Les médecins-conseils s’engagent à respecter les prescriptions légales qui s’appliquent aux examens
 
 médicaux pour les contrôles qu’ils pratiquent.
@@ -275,7 +277,6 @@ l’autorité compétente en matière de circulation routière.
 
 réglant l’admission des personnes et des véhicules à la circulation routière (OAC) [RS 741.51], l’autorité
 compétente en matière de circulation routière transmet la demande et le dossier de candidature à la
-
 commission d’examen intercantonale afin qu’elle procède à l’organisation des examens. Une décision est
 prononcée par l’autorité compétente en matière de circulation routière si les conditions requises ne sont
 pas remplies.
@@ -329,8 +330,8 @@ l’immatriculation de véhicules qui font partie d’un grand parc de véhicule
 ne peut être établi qu’au prix d'un très important travail administratif en raison de leur mise en service au
 niveau intercantonal ou international.
 Art. 20
-Contrôle des véhicules
 
+Contrôle des véhicules
 L’autorité compétente en matière de circulation routière est responsable de l’organisation correcte des
 contrôles de véhicules.
 Art. 21
@@ -387,8 +388,8 @@ Art. 26
 1 Le détenteur ou la détentrice d’un véhicule peut demander que lui soient attribuées des plaques de
 
 contrôle portant un numéro d’immatriculation déterminé. La demande doit être adressée, par écrit et à
-l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les formulaires qui
 
+l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les formulaires qui
 ne sont pas remplis correctement ou qui ne sont pas annexés des documents nécessaires ne sont pas
 admis.
 2 En cas d’attribution d’un numéro d’immatriculation déterminé, une taxe supplémentaire est perçue pour
@@ -1231,3 +1232,5 @@ les dispositions suivantes entrent en vigueur le 1er janvier 2007: les articles 
 
 4.4.2007 O
 ROB 07–44; en vigueur dès le 1. 7. 2007
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008

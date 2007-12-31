@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/106617/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -61,20 +61,23 @@ Handlungen, die darauf abzielen, die Polizei, insbesondere die Kontrollorgane, a
 Aufgabe zu hindern, sind verboten.
 Art. 7
 Beanstandung von Fahrzeugen
-1 Werden Mängel an Fahrzeugen im Verkehr beanstandet, kann die Polizei bei geringfügigen
+1 Werden Mängel an Fahrzeugen im Verkehr beanstandet, kann die Kantonspolizei [Fassung vom 17. 10.
 
-Beanstandungen ein vereinfachtes Verfahren zur Überprüfung der Mängelbehebung festlegen. In allen
-anderen Fällen erfolgt die Meldung an die zuständige kantonale Strassenverkehrsbehörde, welche die
-Nachkontrolle vornimmt.
-2 Die Polizei kann den Vorschriften nicht entsprechende oder missbräuchlich verwendete Fahrzeuge,
+2007] bei geringfügigen Beanstandungen ein vereinfachtes Verfahren zur Überprüfung der
 
-Fahrzeugteile oder Ausrüstungsgegenstände sicherstellen oder vernichten, wenn sie weiter verwendet
-werden oder die Mängel nicht innert der festgesetzten Frist behoben worden sind.
+Mängelbehebung festlegen. In allen anderen Fällen erfolgt die Meldung an die zuständige kantonale
+Strassenverkehrsbehörde, welche die Nachkontrolle vornimmt.
+2 Die Kantonspolizei [Fassung vom 17. 10. 2007] kann den Vorschriften nicht entsprechende oder
+
+missbräuchlich verwendete Fahrzeuge, Fahrzeugteile oder Ausrüstungsgegenstände sicherstellen oder
+vernichten, wenn sie weiter verwendet werden oder die Mängel nicht innert der festgesetzten Frist
+behoben worden sind.
 Art. 8
 Vorschriftswidrig abgestellte Fahrzeuge
-Die Polizei ist befugt, vorschriftswidrig auf öffentlichen Verkehrsflächen abgestellte Fahrzeuge auf Kosten
-der Fehlbaren zu entfernen. Kann die fehlbare Person nicht festgestellt werden, hat die Fahrzeughalterin
-oder der Fahrzeughalter die Kosten zu tragen.
+Die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 17. 10. 2007] sind befugt,
+vorschriftswidrig auf öffentlichen Verkehrsflächen abgestellte Fahrzeuge auf Kosten der Fehlbaren zu
+entfernen. Kann die fehlbare Person nicht festgestellt werden, hat die Fahrzeughalterin oder der
+Fahrzeughalter die Kosten zu tragen.
 3. Zulassung von Personen zum Strassenverkehr
 Art. 9
 Führerprüfung und Kontrollfahrt
@@ -116,8 +119,8 @@ Zeit von der Teilnahme an Führerprüfungen ausgeschlossen werden.
 
 anderen durch die Strassenverkehrsbehörde bezeichneten Stelle durchgeführt.
 4. Medizinische und psychologische Untersuchungen
-Art. 12
 
+Art. 12
 Ernennungsbehörde [Fassung vom 17. 5. 2006]
 1 Die Strassenverkehrsbehörde ernennt die mit der Vornahme von vertrauensärztlichen Untersuchungen
 
@@ -204,6 +207,7 @@ Untersuchungsergebnisse erlassen.
 4 Fallen die Voraussetzungen für die Ernennung nachträglich weg, so ist die Strassenverkehrsbehörde
 
 umgehend zu benachrichtigen.
+
 5 Die Liste der Vertrauensärztinnen und Vertrauensärzte wird veröffentlicht.
 
 Art. 12d [Eingefügt am 17. 5. 2006]
@@ -269,8 +273,8 @@ auf Ende des Jahres, in dem das 70. Altersjahr vollendet ist.
 eingereicht werden.
 5. Fahrlehrerinnen und Fahrlehrer, Fahrschulen
 Art. 13
-Zulassung
 
+Zulassung
 1 Das Gesuch um Erteilung des Fahrlehrerausweises ist bei der Strassenverkehrsbehörde einzureichen.
 2 Erfüllt die Gesuchstellerin oder der Gesuchsteller die in der Verkehrszulassungsverordnung vom 27.
 
@@ -325,8 +329,8 @@ Strassenverkehrsbehörde zu immatrikulieren.
 Fahrzeuge aufgrund ihres interkantonalen oder internationalen Einsatzes nur mit sehr grossem
 Verwaltungsaufwand erheben lässt, pauschale Abkommen über die Immatrikulation dieser Fahrzeuge
 treffen.
-Art. 20
 
+Art. 20
 Fahrzeugprüfung
 Die Strassenverkehrsbehörde ist für die ordnungsgemässe Durchführung der Fahrzeugprüfungen
 verantwortlich.
@@ -382,8 +386,8 @@ Art. 26
 
 Kontrollschildnummer beantragen. Das Gesuch ist schriftlich auf amtlichem Formular bei der
 Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare oder solche mit fehlenden
-Unterlagen werden zurückgewiesen.
 
+Unterlagen werden zurückgewiesen.
 2 Bei der Zuteilung einer bestimmten Kontrollschildnummer wird neben den ordentlichen Gebühren für die
 
 Erstellung eines Fahrzeugausweises und die Ausgabe der Kontrollschilder eine Sonderabgabe für die
@@ -499,9 +503,9 @@ Art. 26b [Eingefügt am 4. 4. 2007]
 4. Rücknahme einer Kontrollschildnummer zur unbeschränkten Neuzuteilung
 Die Strassenverkehrsbehörde kann eine Kontrollschildnummer zur unbeschränkten Neuzuteilung
 zurücknehmen und die Kontrollschilder kostenlos gegen solche mit anderer Nummer austauschen. Für die
+
 Rücknahme zur unbeschränkten Neuzuteilung kann sie zudem eine Entschädigung bis maximal 2000
 Franken ausrichten. Voraussetzung ist die gegenseitige Einigung über die Bedingungen der Rücknahme
-
 sowie eine schriftliche Verzichtserklärung der Fahrzeughalterin oder des Fahrzeughalters.
 Art. 27
 Kontrollschildübertragung
@@ -639,9 +643,9 @@ Abrechnungswesen abhängig machen.
 5 Auf die Bezeichnung als Ausgabestelle oder die Beibehaltung einer Ausgabestelle besteht kein
 
 Anspruch.
+
 Art. 34
 Entschädigung
-
 1 Den mit der Verteilung der Fahrradvignetten oder Motorfahrradkontrollmarken sowie mit der Abrechnung
 
 betrauten Stellen wird eine Entschädigung ausgerichtet.
@@ -694,11 +698,11 @@ Strassenverkehrsbehörde an die betroffenen Motorfahrzeughaftpflicht-Versicherun
 Verträge Dritter mit einzelnen Versicherungsgesellschaften entfalten oder verlieren ihre Gültigkeit mit dem
 Vorliegen oder der Aufhebung der entsprechenden Verfügung.
 Art. 41
+
 2. Datenlieferung
 1 Die Strassenverkehrsbehörde legt Inhalt und Umfang der Datenlieferung, Verwendungszweck sowie
 
 den zugriffsberechtigten Personenkreis schriftlich fest.
-
 2 Die Datenlieferung bezieht sich auf den Inhalt des Fahrzeugausweises oder der entsprechenden
 
 Datenbanken (Fahrzeugausweis-, Fahrzeug- und Kontrollschilddaten) hinsichtlich der eigenen
@@ -850,10 +854,10 @@ Rechtsgrundlage bleibt vorbehalten.
 
 öffentlichen oder ausserhalb öffentlicher Strassen.
 Art. 45a [Eingefügt am 17. 5. 2006]
+
 Verkehrskonzept
 Ist durch die Veranstaltung mit einem erheblichen Verkehrsaufkommen zu rechnen, hat die Veranstalterin
 oder der Veranstalter mit dem Gesuch um Bewilligungserteilung ein Verkehrskonzept einzureichen, in
-
 welchem die Massnahmen zur Sicherung des Verkehrs, die erforderlichen Umleitungen, der
 Ordnungsdienst und die Parkraumbewirtschaftung festgelegt werden.
 Art. 46
@@ -921,6 +925,7 @@ durch die Sportverbände nachweisbar geprüft worden sind.
 Lizenzen je zu berechtigende Kategorie und des für die Teilnahme festgelegten Mindestalters.
 Art. 50
 Kartveranstaltungen
+
 1 Die Verwendung von Kartfahrzeugen mit Verbrennungsmotor wird nur abseits von bewohnten Gebieten
 
 und auf speziell für diesen Zweck gebauten oder hergerichteten Pisten bewilligt.
@@ -1051,9 +1056,9 @@ Fahrräder und fahrzeugähnliche Geräte
 Für die Verwendung von Fahrrädern und fahrzeugähnlichen Geräten können die Gemeinden in
 Zusammenarbeit mit den örtlichen Tourismusorganisationen Verhaltensrichtlinien erlassen, empfohlene
 Routen bekannt geben sowie spezielle Routen festlegen und signalisieren. Die betroffenen kantonalen
+
 Amtsstellen sind anzuhören.
 15. Lautsprecher
-
 Art. 62
 Bewilligungspflicht
 Die Benützung von Lautsprechern von Fahrzeugen aus ist bewilligungspflichtig.
@@ -1108,11 +1113,11 @@ deren Haushalt sicherstellen, Parkierungserleichterungen gewähren.
 2 Die Bewilligungsbehörden orientieren sich hinsichtlich der Voraussetzungen und des Umfangs der
 
 Parkierungserleichterungen sowie des Ausstellens und des Entzugs der Parkkarten an den Richtlinien der
+
 Interkantonalen Kommission für den Strassenverkehr.
 3 Der Geltungsbereich der gewährten Erleichterungen beschränkt sich in der Regel auf das
 
 Gemeindegebiet der Bewilligungsgemeinde. Ein darüber hinausgehender Geltungsumfang ist im Einzelfall
-
 durch die Bewilligungsnehmerin oder den Bewilligungsnehmer abzuklären.
 4 Es besteht kein Anspruch auf die Erteilung von Parkierungserleichterungen für die medizinische
 
@@ -1169,7 +1174,6 @@ Auflagen mit Busse bestraft.
 
 18. Schlussbestimmungen
 Art. 71
-
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
@@ -1216,3 +1220,5 @@ die Artikel 26, 26a, 28, 29, 29a, 42a bis 42d
 
 4.4.2007 V
 BAG 07–44, in Kraft am 1. 7. 2007
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
