@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.113"
 title: "Verordnung über Strukturverbesserungen in der Landwirtschaft"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/100990/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19697"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les améliorations structurelles dans l'agriculture (OASA)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture [RSB 910.1] (LCAB),
+vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB) [RSB 910.1],
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Objet
@@ -25,7 +25,7 @@ Article premier
 concernant les améliorations structurelles.
 2 Pour les détails de la procédure des améliorations foncières, les dispositions de l'ordonnance du 5
 
-novembre 1997 sur la procédure des améliorations foncières et forestières [RSB 913.111] (OPAF) sont
+novembre 1997 sur la procédure des améliorations foncières et forestières (OPAF) [RSB 913.111]sont
 réservées.
 2. Subventions non remboursables
 Art. 2
@@ -37,7 +37,7 @@ jusqu'à concurrence des taux maximaux suivants:
 Type d'amélioration
 Taux maximum
 foncière et de bâtiments hors des régions
-agricolesn
+agricoles
 de montagne
 
 Régions de
@@ -223,6 +223,15 @@ chemins
 
 40
 
+17. [Introduit le 24. Projets de
+40
+10. 2007]
+développement régional
+
+40
+
+40
+
 2 Pour les améliorations structurelles au sens des chiffres 8 et 10 à 14, les subventions cantonales sont
 
 versées sous forme de forfait, dans les limites des montants maximaux.
@@ -230,6 +239,11 @@ versées sous forme de forfait, dans les limites des montants maximaux.
 
 cantonales calculées par analogie selon les montants maximaux déterminants, à condition qu'il ne soit pas
 possible d'obtenir des subventions ou des prêts suffisants en application d'autres actes législatifs.
+4 Si les subventions sont versées dans le cadre d’une convention-programme conclue avec la
+
+Confédération, le taux maximum prévu à l’alinéa 1 subit une augmentation équivalente à la part fédérale.
+[Introduit le 24. 10. 2007]
+
 Art. 3
 2. Autres objets donnant droit aux subventions
 Des subventions cantonales calculées par analogie selon les taux prévus à l'article 2, 1er alinéa peuvent
@@ -250,11 +264,15 @@ Art. 4
 Subventions extraordinaires
 1 Dans les régions de montagne, les améliorations structurelles urgentes peuvent être financées au
 
-moyen de subventions cantonales dépassant les taux prévus à l'article 2, 1er alinéa s'il n'existe pas d'autre
-moyen de financement de telles mesures.
+moyen de subventions cantonales dépassant les taux prévus à l'article 2, alinéas 1 et 4 [Teneur du 24. 10.
+2007] s'il n'existe pas d'autre moyen de financement de telles mesures.
 2 Ajoutées aux subventions ordinaires, les subventions extraordinaires ne peuvent dépasser 50 pour cent
 
 des coûts donnant droit à subvention.
+3 Si les subventions sont allouées dans le cadre d’une convention-programme conclue avec la
+
+Confédération, les subventions extraordinaires et ordinaires, ajoutées à la part fédérale, peuvent atteindre
+100 pour cent des coûts donnant droit à subvention. [Introduit le 24. 10. 2007]
 Art. 5
 Etude de projets
 Le Service des améliorations structurelles (SAS) [Teneur du 27. 1. 1999] peut procéder à une étude
@@ -265,13 +283,12 @@ Calcul de la subvention
 1 Les subventions cantonales sont calculées en fonction de la capacité financière de la personne, de la
 
 communauté de personnes ou de la collectivité bénéficiaires.
-2 Le 1er alinéa ne s'applique pas lorsqu'il s'agit d'améliorations globales ou d'améliorations foncières
+2 L’alinéa 1 ne s’applique pas lorsqu’il s’agit d’améliorations globales ou d’améliorations foncières
 
-écologiques.
+écologiques ainsi que de projets de développement régional. [Teneur du 24. 10. 2007]
 Art. 7
 Frais non subventionnés
 Les éléments suivants n'entrent pas dans le calcul des subventions:
-
 a
 
 les frais administratifs;
@@ -345,13 +362,13 @@ versement des subventions.
 sans autorisation.
 Art. 11
 Conditions particulières pour les bâtiments agricoles
+
 1. Exploitations procurant un revenu accessoire
 Dans la zone préalpine des collines et dans les régions de montagne, les subventions cantonales peuvent
 être allouées pour soutenir des exploitations procurant un revenu accessoire et donnant droit à des
 paiements directs.
 Art. 12
 2. Qualité de requérants ou requérantes et critères appliqués aux exploitations
-
 1 Les requérants et requérantes doivent avoir acquis une formation agricole ou une formation équivalente,
 
 présenter un programme pour la gestion prospective de leur exploitation et, en règle générale, justifier
@@ -450,7 +467,6 @@ l'obligation de reconstruction n'est pas remplie.
 
 2 La personne tenue au remboursement répond des dommages dus à son manquement.
 3 Pour le calcul du montant à rembourser, le périmètre peut être subdivisé en zones à taux échelonnés.
-
 4 Le SAS [Teneur du 27. 1. 1999] communique aux communes qui soutiennent le projet les décisions
 
 rendues à son sujet.
@@ -501,6 +517,7 @@ Art. 21
 Commission d'experts
 Pour l'expertise des demandes de crédit d'investissement portant sur des équipements communautaires
 d'économie laitière, la CAB fait appel à la commission d'experts en matière d'économie laitière dont les
+
 membres sont nommés par l'OAN [Teneur du 22. 10. 2003] .
 Art. 22
 Participation d'autres services
@@ -509,7 +526,6 @@ Participation d'autres services
 gratuitement au SAS [Teneur du 27. 1. 1999] les informations nécessaires au traitement des requêtes; les
 expertises des services de vulgarisation qui doivent être présentées par les requérants et requérantes sont
 à leur charge.
-
 2 Aucune redevance ne peut être prélevée pour l'enregistrement et la modification de droits de gage
 
 immobilier destinés à garantir les aides d'investissement.
@@ -564,6 +580,7 @@ L'ordonnance du 10 mars 1964 sur les crédits d'investissement dans l'agricultur
 exploitations paysannes est abrogée.
 Art. 28
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 Berne, 5 novembre 1997
 Au nom du Conseil-exécutif,
@@ -571,7 +588,6 @@ la présidente: Zölch
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 21 novembre 1997
 Appendice
-
 5.11.1997 O
 ROB 97–113; en vigueur dès le 1. 1. 1998
 Modifications
@@ -581,3 +597,7 @@ ROB 99–19; en vigueur dès le 1. 1. 1999
 ROB 03–97; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
+24.10.2007 Oi
+ROB 07–128 (art. 2); O portant introduction de la réforme de la péréquation financière et de la répartition
+des tâches entre la Confédération et les cantons dans le domaine des améliorations structurelles (OiNPF
+améliorations structurelles); en vigueur dès le 1. 1. 2008
