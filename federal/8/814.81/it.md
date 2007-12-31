@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20070501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° maggio 2007)
+del 18 maggio 2005 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -959,7 +959,7 @@ d.
 alle sostanze e ai preparati per scopi di analisi e ricerca.
 
 Aggiornato giusta il n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, in vigore dal 1° gennaio 2006 (RS 817.02).
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 RS 817.02
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
@@ -1424,7 +1424,7 @@ impieghi se:
 
 Il testo di questa Dec. può essere ordinato contro pagamento o visionato gratuitamente
 presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultato al sito
-internet www.cheminfo.ch.
+Internet www.cheminfo.ch.
 
 21
 
@@ -1985,11 +1985,11 @@ agli apparecchi elettrici ed elettronici di cui all’articolo 3 lettera a della
 direttiva 2002/95/CE del Parlamento europeo e del Consiglio del 27 gennaio
 2003 35 , sulla restrizione dell’uso di determinate sostanze pericolose, che
 rientrano nelle categorie 8 (dispositivi medicali) e 9 (strumenti di moniAggiornato giusta il n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, in vigore dal 1° gennaio 2006 (RS 817.02).
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 RS 817.02
-GU L 37 del 13/2/2003, pag. 19. I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere ordinati contro pagamento o visionati gratuitamente presso
-l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet
+GU L 37 del 13/2/2003, pag. 19. I testi degli atti giuridici dell’UE citati nel presente all.
+possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito Internet
 www.cheminfo.ch.
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
@@ -2198,7 +2198,7 @@ c.
 ai prodotti per la lavorazione dei metalli destinati all’impiego in sistemi
 controllati e chiusi nei quali il liquido detergente è riciclato o incenerito.
 Aggiornato giusta il n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, in vigore dal 1° gennaio 2006 (RS 817.02).
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 RS 817.02
 
 33
@@ -2386,9 +2386,9 @@ c.
 
 pezzi di ricambio per oggetti di cui alle lettere a e b.
 
-GU L 37 del 13/2/2003, pag. 19. I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere ordinati contro pagamento o visionati gratuitamente presso
-l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet
+GU L 37 del 13/2/2003, pag. 19. I testi degli atti giuridici dell’UE citati nel presente all.
+possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito Internet
 www.cheminfo.ch.
 GU L 37 del 13/2/2003, pag. 24.
 
@@ -2531,8 +2531,8 @@ d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 GU L 196 del 16/8/1967, pag. 1, modificata da ultimo dalla direttiva 2004/73/CE
 (GU 152 del 30/04/2004, pag. 1 rettificata nella GU L 216 del 16/06/2004, pag. 3 e nella
 GU L 236 del 7/7/2004, pag. 18). I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere ordinati contro pagamento o visionati gratuitamente presso
-l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet
+all. possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito Internet
 www.cheminfo.ch.
 RS 813.11
 
@@ -2814,7 +2814,7 @@ mercato e all’impiego a scopi di analisi e di ricerca.
 52
 
 Aggiornato giusta il n. II 2 dell’all. 2 all’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, in vigore dal 1° gennaio 2006 (RS 817.02).
+oggetti d’uso, in vigore dal 1° gen. 2006 (RS 817.02).
 
 43
 
@@ -3034,10 +3034,10 @@ f.
 
 sbiancanti a base di ossigeno;
 GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della
-Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
-dell’UE citati nel presente allegato possono essere ordinati contro pagamento presso
-l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere visionati
-gratuitamente oppure consultati al seguente sito internet: www.cheminfo.ch
+Commissione, del 20 giu. 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
+dell’UE citati nel presente all. possono essere ordinati contro pagamento presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, possono essere visionati
+gratuitamente oppure consultati al seguente sito Internet: www.cheminfo.ch
 International Union of Pure and Applied Chemistry.
 
 47
@@ -3471,10 +3471,9 @@ g.
 sbiancanti a base di ossigeno;
 
 GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della
-Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
-dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati
-gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
-consultati al sito internet www.cheminfo.ch.
+Commissione, del 20 giu. 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
+dell’UE citati nel presente all. possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
+consultati al sito Internet www.cheminfo.ch.
 International Union of Pure and Applied Chemistry.
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
@@ -4383,10 +4382,11 @@ che vuole smaltire a una persona tenuta a riprenderli o a un centro di raccolta 
 
 66
 
+814.81
+
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
-814.81
-Allegato 2.6
+Allegato 2.673
 (art. 3)
 
 Concimi
@@ -4396,7 +4396,7 @@ Definizioni
 
 1 Nel
 
-presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 200173 sui concimi (OCon).
+presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 200174 sui concimi (OCon).
 
 2 Le superfici coltivate a foraggio sono prati e pascoli, nonché superfici agricole, il cui
 
@@ -4405,26 +4405,14 @@ Fanno eccezione le superfici agricole dalle quali si raccolgono soltanto i chicc
 pannocchie.
 
 2
-
-Prescrizioni di fornitura particolari
-
 2.1
 
-Compost, digestato, acqua di processo, concimi minerali,
-prodotti derivati da rifiuti animali e fanghi di depurazione
+Prescrizioni di fornitura particolari
+Fornitura di concimi
 
-1I
+1 I concimi possono essere forniti soltanto se, oltre ai requisiti posti dall’OCon,
 
-seguenti concimi possono essere forniti soltanto se, oltre ai requisiti posti
-dall’OCon, soddisfano anche quelli di cui ai numeri 2.2 e 2.3:
-a.
-
-compost, digestato, acqua di processo o prodotti derivati da rifiuti animali;
-
-b.
-
-concimi minerali.
-
+soddisfano anche quelli di cui al numero 2.2.
 2 I fanghi di depurazione non possono essere forniti; sono fatte salve le disposizioni di
 
 cui al numero 5.
@@ -4433,57 +4421,96 @@ cui al numero 5.
 2.2.1
 
 Requisiti di qualità
-Compost, digestato e acqua di processo
+Concimi organici, concimi ottenuti dal riciclaggio e
+concimi aziendali
 
-1 Il tenore di inquinanti nel compost, nel digestato e nell’acqua di processo non deve
+1 Il tenore di inquinanti nei concimi organici, nei concimi ottenuti dal riciclaggio e nei
 
-superare i seguenti valori limite; sono fatte salve le deroghe di cui all’articolo 30a
-capoverso 2 OCon:
+concimi aziendali non deve superare i seguenti valori limite:
+Inquinante
+
+Valore limite in grammi per tonnellata di sostanza
+secca
+
+Cadmio (Cd)
+
+1
+
+Rame (Cu)
+
+100*
+
+Mercurio (Hg)
+
+1
+
+Nichel (Ni)
+
+30
+
+Piombo (Pb)
+
+120
+
+Zinco (Zn)
+
+400**
 
 73
+74
 
+Aggiornato dall'all. dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 RS 916.171
 
 67
 
 814.81
-
-Inquinante
-
-Piombo (Pb)
-Cadmio (Cd)
-Rame (Cu)
-Nichel (Ni)
-Mercurio (Hg)
-Zinco (Zn)
+*
 
 Protezione dell'equilibrio ecologico
 
-Valore limite in grammi
-per tonnellata di sostanza secca
+a partire da una quota superiore al 50 % di escrementi di suini rispetto
+alla sostanza secca 150 g/t TS
+a partire da una quota superiore al 50 % di escrementi di suini rispetto
+alla sostanza secca 600 g/t TS
 
-120
-1
-100
-30
-1
-400
+**
+2
 
-2 Per il compost, il digestato e l’acqua di processo si applicano i seguenti valori
-indicativi:
+Per il compost e il digestato si applicano in via suppletiva le seguenti esigenze
+relative ai corpi estranei inerti:
+a.
+
+i corpi estranei (metallo, vetro, materiali sintetici, ecc.) con un diametro
+superiore a 2 mm possono rappresentare al massimo lo 0,5 per cento del peso
+della sostanza secca;
+
+b.
+
+il tenore di fogli di materiali sintetici (pezzi o fogli di plastica, sacchi, corde,
+stiroporo, ecc.) e di fogli di alluminio con un diametro superiore a 2 mm può
+rappresentare al massimo lo 0,1 per cento del peso della sostanza secca;
+
+a.
+
+il tenore di pietre con un diametro superiore a 5 mm deve essere il minore
+possibile in modo da non compromettere la qualità del concime.
+
+3 Per il compost e il digestato si applicano i seguenti valori indicativi:
 Inquinante
 
 Valore indicativo
 
 Idrocarburi aromatici policiclici
 (PAH: Polyciclic Aromatic Hydrocarbons)
-Diossine (PCDD) e furani (PCDF)
 
 4 grammi per tonnellata di
 sostanza secca1
+
+Diossine (PCDD) e furani (PCDF)
+
 20 nanogrammi I-TEQ2 per
-chilogrammo di sostanza
-secca
+chilogrammo di sostanza secca
 
 1
 
@@ -4495,37 +4522,54 @@ benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pi
 indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene
 I-TEQ = equivalente internazionale di tossicità
 
-3 È vietato aggiungere fanghi di depurazione al compost, al digestato e all’acqua di
-processo.
+4 Le disposizioni di cui al capoverso 1 non si applicano per i concimi aziendali
+
+destinati ad essere utilizzati nella propria azienda né per quelli forniti da un’azienda
+con allevamento di animali da reddito direttamente al consumatore finale. Sono fatte
+salve parimenti le disposizioni di cui all’articolo 30a capoverso 2 OCon.
 
 2.2.2
 
-Concimi minerali e prodotti derivati da rifiuti animali
+Concimi minerali e prodotti derivati da sottoprodotti di
+origine animale
 
-1 Il tenore di inquinanti nei concimi minerali e nei prodotti derivati da rifiuti animali
-
-non deve superare i seguenti valori limite:
-Inquinante
-
-Valore limite in grammi per tonnellata
-Sostanza secca
-
-Cadmio (Cd) in concimi fosfatici con un tenore di
-fosforo superiore all’1 per cento
-Cromo (Cr)
-Vanadio (V)
+Il tenore di inquinanti nei concimi minerali e nei prodotti derivati da sottoprodotti di
+origine animale non deve superare i seguenti valori limite:
 
 68
 
-Fosforo
-
-50
-2000
-4000
+814.81
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
-814.81
+Inquinante
+
+Valore limite in grammi per
+tonnellata
+Sostanza secca
+
+Cadmio (Cd) in concimi fosfatici con un tenore di fosforo
+superiore all’1 per cento
+
+50
+
+Cromo (Cr)
+
+2000
+
+Vanadio (V)
+
+4000
+
+2.2.3
+
+Fosforo (P)
+
+Concimi organo-minerali
+
+Il tenore di inquinanti nei concimi organo-minerali non deve superare i valori limite di
+cui al numero 2.2.1; se la quota di fosforo supera il 5 per cento si applica il valore
+limite per il cadmio di cui al numero 2.2.2.
 
 2.3
 
@@ -4578,6 +4622,13 @@ Registro degli acquirenti
 1 I detentori degli impianti di cui al numero 2.3.1 capoverso 1 devono tenere un
 registro degli acquirenti che annualmente ritirano più di 5 tonnellate di sostanza secca
 di compost, digestato o acqua di processo.
+
+69
+
+814.81
+
+Protezione dell'equilibrio ecologico
+
 2 Nel registro devono figurare almeno le seguenti indicazioni:
 
 a.
@@ -4600,12 +4651,6 @@ le altre indicazioni del bollettino di consegna.
 
 domanda, devono metterli a disposizione dell’UFAG, dell’autorità cantonale e di terzi
 designati dall’UFAG.
-
-69
-
-814.81
-
-Protezione dell'equilibrio ecologico
 
 2.3.3
 
@@ -4630,14 +4675,14 @@ adempiuti.
 all’UFAG e all’autorità cantonale.
 
 3
-
-Impiego
-
 3.1
 
+Utilizzazione
 Principi
 
 1 Chi impiega concimi deve tener conto:
+
+70
 
 a.
 
@@ -4656,49 +4701,46 @@ d.
 delle limitazioni imposte o concordate in base alla legislazione concernente la
 protezione delle acque, la protezione della natura e del paesaggio e la protezione dell’ambiente.
 
-2 Chi dispone di concimi aziendali può impiegare concimi ottenuti dal riciclaggio e
-concimi minerali soltanto se il concime aziendale non è sufficiente o non è adatto a
-coprire il fabbisogno nutritivo delle piante.
-
-3.2
-
-Limitazioni
-
-3.2.1
-
-Concimi contenenti azoto e concimi liquidi
-
-1 I concimi contenenti azoto possono essere sparsi soltanto nei periodi in cui le piante
-
-sono in grado di assimilare l’azoto. Se tuttavia esigenze particolari della coltivazione
-richiedono una concimazione al di fuori di tali periodi, detti concimi possono essere
-sparsi, purché non pregiudichino la qualità delle acque.
-
-70
-
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-2 I concimi liquidi possono essere sparsi soltanto quando il suolo è in grado di rice-
+2 Chi dispone di concimi aziendali può impiegare concimi ottenuti dal riciclaggio e
+concimi minerali soltanto se il concime aziendale non è sufficiente o non è adatto a
+coprire il fabbisogno nutritivo delle piante.
+3 L’immissione di sostanze inquinanti nei terreni utilizzati a scopi agricoli dev’essere
 
-verli e di assorbirli. Di conseguenza, non possono essere sparsi in particolare quando
-il suolo è saturo d’acqua, gelato, ricoperto di neve o troppo secco.
+per quanto possibile evitata.
+
+3.2
+3.2.1
+
+Limitazioni
+Concimi azotati e concimi fluidi
+
+1 I concimi azotati possono essere sparsi soltanto nei periodi in cui le piante sono in
+
+grado di assimilare l’azoto. Se tuttavia esigenze particolari della coltivazione richiedono una concimazione al di fuori di tali periodi, detti concimi possono essere
+sparsi, purché non pregiudichino la qualità delle acque.
+2 I concimi fluidi possono essere sparsi soltanto quando il suolo è in grado di riceverli
+
+e di assorbirli. Di conseguenza, non possono essere sparsi in particolare quando il
+suolo è saturo d’acqua, gelato, ricoperto di neve o troppo secco.
 
 3.2.2
 
-Compost, digestato e acqua di processo
+Compost e digestato
 
 1 Per ettaro di superficie e su un arco di 3 anni si possono impiegare come concime
 
-fino a 25 tonnellate di compost e digestato (quantità riferita alla sostanza secca) o fino
-a 200 m3 di acqua di processo, purché il tenore di azoto e di fosforo non superi il
+fino a 25 tonnellate di compost e digestato solido (quantità riferita alla sostanza secca)
+o fino a 200 m3 di digestato liquido, purché il tenore di azoto e di fosforo non superi il
 fabbisogno delle piante.
 2 Per ettaro di superficie e su un arco di 10 anni non possono essere impiegate più di
 
-100 tonnellate di compost e digestato (quantità riferita alla sostanza secca) come
-ammendante del suolo, sostrato, protezione contro l’erosione, nelle ricoltivazioni o
-per le terre da coltura artificiali.
+100 tonnellate di ammendanti organici e organo-minerali, di compost e di digestato
+solido come ammendante del suolo, sostrato, protezione contro l’erosione, nelle
+ricoltivazioni o per le terre da coltura artificiali.
 
 3.2.3
 
@@ -4707,12 +4749,18 @@ delle acque e da pozzi neri non agricoli senza scarico
 
 1 I residui provenienti da impianti di depurazione non agricoli delle acque di scarico
 
-con un massimo di 200 abitanti equivalenti e dai pozzi neri non agricoli senza scarico
+con un massimo di 200 abitanti-equivalenti e dai pozzi neri non agricoli senza scarico
 possono essere impiegati, con l’autorizzazione delle autorità cantonali, su campi
 coltivati a foraggio ubicati in zone distanti o con infrastrutture viarie carenti.
-2 Sono vietati il loro impiego su superfici coltivate a ortaggi e il deposito in fosse per il
+2 Sono vietati la loro utilizzazione su superfici coltivate a ortaggi e il deposito in fosse
 
-colaticcio; sono inoltre fatte salve le prescrizioni di cui al numero 3.3.
+per il colaticcio; sono inoltre fatte salve le prescrizioni di cui al numero 3.3.
+
+71
+
+814.81
+
+Protezione dell'equilibrio ecologico
 
 3.3
 3.3.1
@@ -4725,8 +4773,7 @@ Divieti
 a.
 
 nelle regioni protette in virtù del diritto federale o cantonale sulla protezione
-della natura, a meno che prescrizioni o accordi determinanti non stabiliscano
-altrimenti;
+della natura, salvo che prescrizioni o accordi determinanti stabiliscano altrimenti;
 
 b.
 
@@ -4741,30 +4788,24 @@ d.
 nelle acque superficiali e in una striscia di tre metri di larghezza lungo le rive
 delle stesse;
 
-71
-
-814.81
 e.
 
-Protezione dell'equilibrio ecologico
+nella zona S1 di protezione delle acque sotterranee (art. 29 cpv. 2
+dell’ordinanza del 28 ott. 199875 sulla protezione delle acque; OPAc); fa eccezione l’erba falciata non raccolta.
 
-nella zona S1 di protezione delle acque sotterranee (art. 29 cpv. 2 dell’O del
-28 ott. 1998 74 sulla protezione delle acque; OPAc); fa eccezione l’erba
-falciata non raccolta.
+2 I concimi aziendali fluidi e i concimi ottenuti dal riciclaggio fluidi non possono
 
-2 I concimi aziendali liquidi non possono essere impiegati nella zona S2 di protezione
-
-delle acque sotterranee (art. 29 cpv. 2 OPAc).
-3 Per l’impiego di concimi nei settori di alimentazione Zu e Zo (art. 29 cpv. 1 lett. c e d
-
-OPAc) l’autorità cantonale fissa limitazioni che vanno oltre i requisiti dei capoversi 1
-e 2 se ciò è necessario per la protezione delle acque.
+essere impiegati nella zona S2 di protezione delle acque sotterranee (art. 29 cpv. 2
+OPAc).
+3 Per l’utilizzazione di concimi nei settori di alimentazione Zu e Zo (art. 29 cpv. 1 lett.
+c e d OPAc) l’autorità cantonale fissa limitazioni che vanno oltre i requisiti dei
+capoversi 1 e 2 se ciò è necessario per la protezione delle acque.
 4 I fanghi di depurazione non possono essere impiegati; sono fatte salve le disposi-
 
 zioni di cui al numero 5.
-5 È vietato l’impiego di concimi nel bosco e in una striscia larga tre metri lungo il suo
+5 È vietata l’utilizzazione di concimi nel bosco e in una striscia larga tre metri lungo il
 
-margine.
+suo margine.
 
 3.3.2
 
@@ -4773,22 +4814,28 @@ Deroghe
 1 In deroga al divieto di cui al numero 3.3.1 capoverso 2, l’autorità cantonale può
 
 permettere che, in ogni periodo vegetativo, nella zona S2 di protezione delle acque
-sotterranee i concimi aziendali liquidi vengano sparsi fino a tre volte e a intervalli
-adeguati, per una quantità di 20 m3 per ha al massimo se grazie alla configurazione del
-suolo è garantito che microrganismi patogeni non pervengano negli impianti di
-captazione o di ravvenamento delle acque sotterranee.
+sotterranee i concimi aziendali fluidi e i concimi ottenuti dal riciclaggio fluidi vengano sparsi fino a tre volte e a intervalli adeguati, per una quantità di 20 m3 per ha al
+massimo se grazie alla configurazione del suolo è garantito che microrganismi
+patogeni non pervengano negli impianti di captazione o di ravvenamento delle acque
+sotterranee.
 2 In deroga al divieto di cui al numero 3.3.1 capoverso 5 e fatto salvo il numero 3.3.1
-capoversi 1–4, l’impiego di concimi nel bosco e in una striscia larga tre metri lungo il
-suo margine può essere autorizzato (art. 4–6) al di fuori di zone di protezione delle
-acque sotterranee per:
+capoversi 1–4, l’utilizzazione di concimi nel bosco e in una striscia larga tre metri
+lungo il suo margine può essere autorizzata (art. 4–6) al di fuori di zone di protezione
+delle acque sotterranee per:
 
-74
+75
 
 72
 
+RS 814.201
+
+814.81
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
 a.
 
-l’impiego di compost e di concimi minerali:
+l’utilizzazione di compost, di digestato solido e di concimi minerali:
 1. nei vivai forestali,
 2. nei rimboschimenti e nelle piantagioni, nonché per la semina,
 3. per sviluppare la vegetazione lungo i margini delle strade forestali e per
@@ -4797,14 +4844,8 @@ la sistemazione con tecniche vegetali,
 
 b.
 
-lo spargimento di concimi aziendali, di compost e di concimi minerali privi di
-azoto su pascoli alberati.
-
-RS 814.201
-
-814.81
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+lo spargimento di concimi aziendali, di compost, di digestato solido e di
+concimi minerali privi di azoto su pascoli alberati.
 
 4
 
@@ -4812,14 +4853,13 @@ Analisi effettuate dalle autorità
 
 1 L’UFAM esamina a intervalli dettati dalle conoscenze scientifiche il tenore di PAH,
 
-di diossine e di furani nel compost, nel digestato e nell’acqua di processo. Pubblica un
-riassunto dei risultati analizzati dopo averli comunicati all’autorità cantonale,
-all’UFAG e ai detentori degli impianti esaminati.
+di diossine e di furani nel compost e nel digestato. Pubblica un riassunto dei risultati
+analizzati dopo averli comunicati all’autorità cantonale, all’UFAG e ai detentori degli
+impianti esaminati.
 2 Le autorità cantonali accertano le cause del superamento dei valori indicativi di cui
 
-al numero 2.2.1 capoverso 2 e provvedono affinché il compost, il digestato o l’acqua
-di processo non vengano forniti se il loro impiego può danneggiare la fertilità del
-suolo.
+al numero 2.2.1 capoverso 3 e provvedono affinché il compost e il digestato non
+vengano forniti se la loro utilizzazione può danneggiare la fertilità del suolo.
 
 5
 
@@ -4833,6 +4873,8 @@ Fornitura
 
 sempre che:
 a.
+
+b.
 
 il loro tenore di inquinanti non superi i seguenti valori limite:
 Inquinante
@@ -4863,11 +4905,13 @@ Composti organici alogenati adsorbibili
 2000
 500 (valore indicativo)
 
-b.
-
 non vengano aggiunti prodotti fitosanitari o prodotti che influiscono sui processi biologici del suolo; e
+73
 
+814.81
 c.
+
+Protezione dell'equilibrio ecologico
 
 gli acquirenti provino che possono impiegare i fanghi di depurazione conformemente alle prescrizioni.
 
@@ -4875,13 +4919,6 @@ gli acquirenti provino che possono impiegare i fanghi di depurazione conformemen
 OCon sulle istruzioni per l’uso a seconda del caso. Per i detentori di impianti centrali
 di depurazione delle acque di scarico che forniscono fanghi di depurazione si applicano i numeri 2.3.1 e 2.3.2 a seconda del caso; sul bollettino di consegna va inoltre
 indicato il tenore di azoto ammoniacale.
-
-73
-
-814.81
-
-Protezione dell'equilibrio ecologico
-
 3 I detentori di impianti centrali di depurazione delle acque di scarico devono, conformemente alle istruzioni dell’UFAG, eseguire analisi per garantire che i requisiti di
 cui al capoverso 1 lettere a e b siano adempiuti. Essi devono trasmettere immediatamente i risultati delle analisi all’UFAG e all’autorità cantonale.
 
@@ -4918,6 +4955,8 @@ Compiti e competenze dell’UFAG
 1 L’UFAG può autorizzare per un periodo limitato la fornitura di fanghi di depurazione i cui valori limite superano al massimo del 100 per cento i valori limite di cui al
 numero 5.1 capoverso 1 lettera a se:
 
+74
+
 a.
 
 i valori limite vengono superati in via eccezionale o per un periodo massimo
@@ -4927,6 +4966,10 @@ b.
 
 l’autorità cantonale presenta un’apposita domanda e provvede alle necessarie
 misure di risanamento nel comprensorio dell’impianto in questione.
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
 
 2 Se l’UFAG accorda un’autorizzazione secondo il capoverso 1, riduce la quantità che
 
@@ -4938,12 +4981,6 @@ ettaro non sia superiore a quello ottenuto rispettando i valori limite di cui al
 superato, l’UFAG informa l’autorità cantonale ed esige che essa ne chiarisca il
 motivo. Accerta inoltre che i fanghi di depurazione non vengano forniti come concimi
 se ciò può arrecare pregiudizio al suolo o alle colture.
-74
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
-
-814.81
-
 4 L’UFAG e i laboratori di analisi riconosciuti secondo l’articolo 30a capoverso 1
 
 lettera c OCon possono in ogni momento prelevare campioni presso gli impianti
@@ -5058,7 +5095,7 @@ altre procedure contro superfici ghiacciate e neve gelata.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 2.875
+Allegato 2.876
 (art. 3)
 
 Pitture e lacche
@@ -5107,7 +5144,7 @@ oggetti trattati con pitture o lacche secondo la lettera a.
 
 2 Il divieto secondo il numero 2 capoverso 2 non si applica per:
 
-75
+76
 
 78
 
@@ -5149,7 +5186,7 @@ possono essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006
 
 Protezione dell'equilibrio ecologico
 
-Allegato 2.976
+Allegato 2.977
 (art. 3)
 
 Materie plastiche e additivi
@@ -5205,7 +5242,7 @@ contengono oli diluenti che superano i valori limite di cui alla lettera d.
 1bis I metodi di verifica e di analisi per la determinazione dei valori limite di cui al
 capoverso 1 lettere d ed e si fondano sulla direttiva 76/769/CEE del Consiglio concernente il ravvicinamento delle disposizioni legislative, regolamentari ed ammini-
 
-76
+77
 
 80
 
@@ -5216,7 +5253,7 @@ Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 814.81
 
 strative degli Stati membri relative alle restrizioni in materia di immissione sul
-mercato e di uso di talune sostanze e preparati pericolosi77.
+mercato e di uso di talune sostanze e preparati pericolosi78.
 2 Per le confezioni spray destinate alla fabbricazione di materie plastiche espanse si
 
 applica l’allegato 2.12.
@@ -5276,7 +5313,7 @@ Etichettatura particolare
 zioni sugli agenti schiumogeni contenuti in tali materie mediante un’etichetta o
 un’altra indicazione scritta equivalente.
 
-77
+78
 
 GU L 262 del 27/9/1976, p. 201, modificata da ultimo dalla direttiva 2005/90/CE
 (GU L 33 del 4/2/2006, p. 28).
@@ -5349,7 +5386,7 @@ mercato di pneumatici e battistrada per la rigenerazione fabbricati prima del
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-Allegato 2.1078
+Allegato 2.1079
 (art. 3)
 
 Prodotti refrigeranti
@@ -5398,7 +5435,7 @@ strato di ozono.
 privati dei seguenti apparecchi e impianti che funzionano con prodotti refrigeranti
 stabili nell’aria:
 
-78
+79
 
 a.
 
@@ -5939,7 +5976,7 @@ pressione contenutovi con o senza liquido, pasta o polvere. Dette confezioni son
 dotate di un dispositivo per il prelievo che permette la fuoriuscita del contenuto sotto
 forma di gas o di particelle solide o liquide sospese nel gas come schiuma, pasta,
 polvere o allo stato liquido. Possono essere provviste di uno o più serbatoi.
-2 Sono considerate sostanze combustibili le sostanze altamente infiammabili, facilmente infiammabili o infiammabili ai sensi dell’articolo 4 lettere c–e dell’OPChim79.
+2 Sono considerate sostanze combustibili le sostanze altamente infiammabili, facilmente infiammabili o infiammabili ai sensi dell’articolo 4 lettere c–e dell’OPChim80.
 3 È considerata una produzione a scopi d’intrattenimento o decorazione in particolare
 
 la produzione di:
@@ -5992,7 +6029,7 @@ contengono basi o acidi in fase liquida o solventi e devono essere contrassegnat
 seguenti frasi R:
 1.
 
-79
+80
 
 R 23,
 
@@ -6054,7 +6091,7 @@ permanenza nell’aria è il più breve possibile.
 3 Il divieto di cui al numero 2 capoverso 3 non si applica alle confezioni spray men-
 
 zionate nell’articolo 9a della direttiva 75/324/CEE del Consiglio, del 20 maggio
-1975 80 , per il ravvicinamento delle legislazioni degli Stati membri relative agli
+1975 81 , per il ravvicinamento delle legislazioni degli Stati membri relative agli
 aerosol, e conformi alle esigenze ivi elencate.
 4 L’UFAM,
 
@@ -6063,7 +6100,7 @@ fabbricante una deroga temporanea ai divieti di cui al numero 2 capoverso 1 per
 confezioni spray contenenti sostanze stabili nell’aria e destinate a impieghi diversi da
 quelli menzionati nei capoversi 1 e 2 se:
 
-80
+81
 
 92
 
@@ -6082,10 +6119,10 @@ sono impiegate soltanto sostanze stabili nell’aria il cui periodo medio di
 permanenza nell’aria è il più breve possibile.
 
 GU L 147 del 9/6/1975, pag. 40, modificata da ultimo dalla direttiva 94/1/CE (GU L 23 del
-28 gennaio 1994, pag. 28). I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere ordinati contro pagamento presso l’Organo di notifica per i
+28 gen. 1994, pag. 28). I testi degli atti giuridici dell’UE citati nel presente
+all. possono essere ordinati contro pagamento presso l’Organo di notifica per i
 prodotti chimici, 3003 Berna, possono essere visionati gratuitamente oppure consultati al
-seguente sito internet:www. cheminfo.ch
+seguente sito Internet:www. cheminfo.ch
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6178,9 +6215,9 @@ tura.
 Aggiunta a combustibili
 
 Per l’aggiunta di additivi a combustibili si applicano i requisiti di cui all’allegato 5
-dell’ordinanza del 16 dicembre 198581 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 198582 contro l’inquinamento atmosferico.
 
-81
+82
 
 94
 
@@ -6238,7 +6275,7 @@ trasformatori contenenti inquinanti.
 
 Protezione dell'equilibrio ecologico
 
-Allegato 2.1582
+Allegato 2.1583
 (art. 3)
 
 Pile e accumulatori
@@ -6292,7 +6329,7 @@ Cadmio
 
 con un contenuto in massa di mercurio superiore al 2 per cento.
 
-82
+83
 
 96
 
@@ -6310,9 +6347,9 @@ Accumulatori al nichel-cadmio per veicoli elettrici
 1 È vietata l’immissione sul mercato di accumulatori al nichel-cadmio per veicoli
 
 elettrici secondo la direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del
-18 settembre 200083, relativa ai veicoli fuori uso appartenenti alle categorie M1 o N1
+18 settembre 200084, relativa ai veicoli fuori uso appartenenti alle categorie M1 o N1
 dell’allegato II parte A della direttiva 70/156/CEE del Consiglio, del 6 febbraio
-197084, concernente il ravvicinamento delle legislazioni degli Stati membri relative
+197085, concernente il ravvicinamento delle legislazioni degli Stati membri relative
 all’omologazione dei veicoli a motore e dei loro rimorchi.
 2 È inoltre vietata l’immissione sul mercato di veicoli elettrici nuovi secondo il
 
@@ -6338,10 +6375,10 @@ loro totalità.
 
 se:
 
-83
-
 84
+
 85
+86
 
 a.
 
@@ -6352,13 +6389,12 @@ b.
 
 la protezione dell’utilizzatore o un interesse preponderante al buon funzionamento dell’oggetto richiede pile o accumulatori fissi e contenenti, per
 quanto possibile, quantità minime di mercurio, cadmio o piombo. Si applicano le disposizioni di cui all’allegato II della direttiva 91/157/CEE, del
-Consiglio, del 18 marzo 199185, relativa alle pile e agli accumulatori contenenti sostanze pericolose.
+Consiglio, del 18 marzo 199186, relativa alle pile e agli accumulatori contenenti sostanze pericolose.
 
 GU L 269 del 21/10/2000, p. 34, modificata da ultimo dalla decisione 2005/673/CE del
-Consiglio, del 20 settembre 2005 (GU L 254 del 30/9/2005, p. 69). I testi degli atti giuridici
-dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati
-gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
-consultati al sito internet www.cheminfo.ch.
+Consiglio, del 20 set. 2005 (GU L 254 del 30/9/2005, p. 69). I testi degli atti giuridici
+dell’UE citati nel presente all. possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
+consultati al sito Internet www.cheminfo.ch.
 GU L 42 del 23/2/1970, pag. 1, nella versione della direttiva 2001/56/CE (GU L 292 del
 9/11/2001, pag. 21).
 GU L 78 del 26/3/1991, pag. 38.
@@ -6377,14 +6413,14 @@ Etichettatura particolare e istruzioni per l’uso
 
 1 Sulle pile e sugli accumulatori deve essere indicato il nome del fabbricante o il
 
-marchio registrato secondo la legge del 28 agosto 199286 sulla protezione dei marchi
-o l’accordo di Madrid sulla registrazione internazionale dei marchi, rivisto a Stoccolma il 14 luglio 196787.
+marchio registrato secondo la legge del 28 agosto 199287 sulla protezione dei marchi
+o l’accordo di Madrid sulla registrazione internazionale dei marchi, rivisto a Stoccolma il 14 luglio 196788.
 2 Sulle pile e sugli accumulatori con un contenuto in massa superiore allo 0,025 per
 
 cento di cadmio o allo 0,4 per cento di piombo o che contengono più di 25 milligrammi di mercurio per cellula devono essere apposte in modo duraturo indicazioni
 supplementari relative al tenore di metalli pesanti e allo smaltimento. In merito a tali
 indicazioni si applicano le disposizioni della direttiva 93/86/CEE della Commissione,
-del 4 ottobre 1993 88 , recante adeguamento al progresso tecnico della direttiva
+del 4 ottobre 1993 89 , recante adeguamento al progresso tecnico della direttiva
 91/157/CEE del Consiglio, del 18 marzo 1991, relativa alle pile e agli accumulatori
 contenenti sostanze pericolose.
 3 Le prescrizioni concernenti l’etichettatura di cui ai capoversi 1 e 2 non si applicano
@@ -6423,15 +6459,15 @@ del loro smaltimento.
 
 2 La pubblicità per le pile e per gli accumulatori deve attirare l’attenzione del consumatore sull’obbligo della riconsegna delle pile e degli accumulatori usati.
 
-86
 87
 88
+89
 
 98
 
 RS 232.11
 RS 0.232.112.3
-GU L 264 del 23 ottobre 1993, pag. 51.
+GU L 264 del 23 ott. 1993, pag. 51.
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6755,7 +6791,7 @@ notificate conformemente al numero 7.3 capoverso 1.
 3 Le imprese di smaltimento autorizzate a prendere in consegna pile e accumulatori in
 
 virtù di un’autorizzazione secondo l’articolo 8 capoverso 1 dell’ordinanza del 22
-giugno 200589 sul traffico di rifiuti devono notificare entro il 30 aprile di ogni anno:
+giugno 200590 sul traffico di rifiuti devono notificare entro il 30 aprile di ogni anno:
 a.
 
 all’UFAM: le quantità di piccoli accumulatori al nichel-cadmio usati che
@@ -6781,7 +6817,7 @@ Disposizioni transitorie
 
 agli accumulatori al nichel-cadmio che vengono immessi sul mercato come pezzi di
 ricambio per veicoli elettrici secondo il capoverso 3.
-89
+90
 
 RS 814.610
 
@@ -6812,7 +6848,7 @@ capoverso 1.
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-Allegato 2.1690
+Allegato 2.1691
 (art. 3)
 
 Disposizioni particolari concernenti i metalli
@@ -6847,13 +6883,13 @@ cromo(VI) solubile superiore allo 0,0002 per cento rispetto alla massa anidra de
 cemento stesso devono essere muniti di un’etichetta con la dicitura «Contiene cromo(VI). Può provocare reazioni allergiche».
 2 L’etichetta di cui al capoverso 1 non può essere impiegata se, a causa della presenza
 
-di altri componenti, i preparati contenenti cemento sono classificati come sensibilizzanti ai sensi dell’articolo 5 lettera f dell’ OPChim91 e devono essere contrassegnati
+di altri componenti, i preparati contenenti cemento sono classificati come sensibilizzanti ai sensi dell’articolo 5 lettera f dell’ OPChim92 e devono essere contrassegnati
 con la frase R 43 conformemente alle disposizioni dell’allegato 1 numero 2.1 OPChim.
 3 Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è
 necessario indicare sull’imballaggio:
 
-90
 91
+92
 
 a.
 
@@ -7032,7 +7068,7 @@ condizioni di cui all’allegato 2.9 numero 3 capoverso 1 lettera b.
 
 altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate
 sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del
-Consiglio, del 20 dicembre 199492, sugli imballaggi e sui rifiuti d’imballaggio, come
+Consiglio, del 20 dicembre 199493, sugli imballaggi e sui rifiuti d’imballaggio, come
 pure dello stato della tecnica.
 
 5
@@ -7043,9 +7079,9 @@ Definizioni
 
 Sono considerati veicoli gli autoveicoli e gli autoveicoli industriali leggeri secondo la
 direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre
-2000 93 , relativa ai veicoli fuori uso, che sono catalogati alle classi M1 o N1
+2000 94 , relativa ai veicoli fuori uso, che sono catalogati alle classi M1 o N1
 dell’allegato II paragrafo A della direttiva 70/156/CEE del Consiglio, del 6 febbraio
-1970 94 , concernente il ravvicinamento delle legislazioni degli Stati membri
+1970 95 , concernente il ravvicinamento delle legislazioni degli Stati membri
 all’omologazione dei veicoli a motore e dei loro rimorchi.
 
 5.2
@@ -7066,19 +7102,19 @@ all’allegato 2.9.
 
 cui all’allegato 2.15.
 
-92
-
 93
+
 94
+95
 
 108
 
-GU L 365 del 31/12/1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente
-allegato possono essere ordinati contro pagamento o visionati gratuitamente presso
-l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet
+GU L 365 del 31/12/1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente all.
+possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito Internet
 www.cheminfo.ch.
 GU L 269 del 21/10/2000, p. 34, modificata da ultimo dalla decisione 2005/673/CE del
-Consiglio, del 20 settembre 2005 (GU L 254 del 30/9/2005, p. 69).
+Consiglio, del 20 set. 2005 (GU L 254 del 30/9/2005, p. 69).
 GU L 42 del 23/2/1970, pag. 1, nella versione della direttiva 2001/56/CE (GU L 292 del
 9/11/2001, pag. 21).
 
@@ -7133,10 +7169,10 @@ Sono considerate apparecchi elettrici ed elettronici:
 a.
 
 gli apparecchi di cui all’articolo 3 lettera a della direttiva 2002/95/CE del
-Parlamento europeo e del Consiglio, del 27 gennaio 200395, sulla restrizione
+Parlamento europeo e del Consiglio, del 27 gennaio 200396, sulla restrizione
 dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, contemplati dall’allegato IA della direttiva 2002/96/CE del
-Parlamento europeo e del Consiglio, del 27 gennaio 200396, sui rifiuti di
+Parlamento europeo e del Consiglio, del 27 gennaio 200397, sui rifiuti di
 apparecchiature elettriche ed elettroniche (dir. 2002/96/CE);
 
 b.
@@ -7151,11 +7187,11 @@ Divieti
 
 elettrici ed elettronici non possono essere immessi sul mercato se i loro materiali o
 componenti hanno un contenuto in massa di piombo o cromo(VI) superiore allo
-95
 96
+97
 
 GU L 37 del 13/2/2003, p. 19, modificata da ultimo dalla decisione 2006/310/CE della
-Commissione del 21 aprile 2006 (GU L 115 del 28.4.2006, p. 38).
+Commissione del 21 apr. 2006 (GU L 115 del 28.4.2006, p. 38).
 GU L 37 del 13/2/2003, pag. 24.
 
 109
