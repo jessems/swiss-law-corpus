@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.61"
 title: "Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/26119/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5722"
 format: "pdf"
 ---
@@ -54,6 +54,7 @@ Kommissionen des Staates, Organisation und Arbeitsweise – R
 diesem Reglement insoweit unterstellt, als ihre Zusammensetzung, ihre
 Organisation oder ihre Arbeitsweise in die Zuständigkeit der
 freiburgischen Behörden fällt.
+
 Art. 3
 b) Nicht unterstellte Kommissionen
 Diesem Reglement sind nicht unterstellt:
@@ -87,9 +88,10 @@ Altersgruppen.
 liefert die zuständige Direktion eine schriftliche Begründung dafür.
 Art. 6
 Vorzeitiges Ausscheiden aus dem Amt
-1 Die Mitglieder informieren die Ernennungsbehörde unverzüglich, wenn
-sich Bedingungen, die für ihre Ernennung massgebend waren, wesentlich
-geändert haben.
+1
+Die Mitglieder informieren die Ernennungsbehörde und das
+Kommissionspräsidium unverzüglich, wenn sich Bedingungen, die für ihre
+Ernennung massgebend waren, wesentlich geändert haben.
 
 2
 
@@ -101,8 +103,13 @@ Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 ist, längstens aber ein Jahr, im Amt belassen.
 3 Sie kann eine Person, die der Arbeit oder dem Ansehen der Kommission
-schadet, ihres Amtes entheben. Dieser Verfügung muss, ausser in schweren
-Fällen, eine Verwarnung vorausgehen.
+schadet, ihres Amtes entheben. Dieser Verfügung muss, ausser in
+schweren Fällen, eine Verwarnung vorausgehen.
+4 Ein Mitglied, das nicht mehr der vertretenen Personengruppe angehört,
+muss von seinem Amt zurücktreten. Ist jedoch diese Zugehörigkeit
+gesetzlich nicht vorgeschrieben, so kann die betreffende Personengruppe
+der Ernennungsbehörde beantragen, dass dieses Mitglied sein Amt weiter
+ausübt.
 Art. 7
 Informationen
 1 Die Staatskanzlei führt ein Verzeichnis der Kommissionen und ihrer
@@ -128,15 +135,17 @@ Art. 8
 Zuweisung
 1 Besteht keine anders lautende gesetzliche Bestimmung, so ist die
 Kommission der Direktion, der sie angehört, administrativ zugewiesen.
-2 Die Zuweisung muss auf der Korrespondenz angegeben werden, es sei
-denn, die Kommission übe auf Grund des Gesetzes ihre Befugnisse
-unabhängig aus.
 
 3
 
 Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 122.0.61
+
+2 Die Zuweisung muss auf der Korrespondenz angegeben werden, es sei
+
+denn, die Kommission übe auf Grund des Gesetzes ihre Befugnisse
+unabhängig aus.
 
 Art. 9
 Sekretariat
@@ -180,18 +189,15 @@ Entscheidungsbefugnissen ist eine ausdrückliche Ermächtigung durch die
 Spezialgesetzgebung erforderlich.
 2 Die Kommission kann ein Büro einsetzen, das eine Vorprüfung der
 Beratungsgegenstände vornimmt und ihr Antrag stellt sowie Geschäfte
-erledigt, die von untergeordneter Bedeutung oder dringlich sind. Im
-letztgenannten Fall ist Artikel 10 Abs. 3 sinngemäss anwendbar.
-
 4
 
 Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 122.0.61
 
-3
-
-Sie kann die Präsidentin oder den Präsidenten, ein Mitglied, einen
+erledigt, die von untergeordneter Bedeutung oder dringlich sind. Im
+letztgenannten Fall ist Artikel 10 Abs. 3 sinngemäss anwendbar.
+3 Sie kann die Präsidentin oder den Präsidenten, ein Mitglied, einen
 Ausschuss oder das Sekretariat mit der Instruktion von Angelegenheiten
 betrauen.
 Art. 12
@@ -214,11 +220,8 @@ Direktion dafür, dass die geeigneten Instrumente verwendet werden.
 4. KAPITEL
 Arbeitsweise
 Art. 14
-
 Sitzungen
-
 1 Die Präsidentin oder der Präsident beruft die Kommission so oft ein, wie
-
 die Behandlung der Geschäfte es erfordert.
 2 Die Kommission wird ausserdem einberufen:
 a) auf Verlangen eines Viertels der Mitglieder,
@@ -226,10 +229,6 @@ b) oder auf Verlangen der Direktion, es sei denn, es handle sich um eine
 Kommission, die ihre Befugnisse unabhängig ausübt.
 3 Die Sitzungen werden soweit möglich über einen gewissen Zeitraum
 hinweg geplant.
-Art. 15
-Einberufung
-1 Die Einberufung wird mindestens zehn Tage vor dem Sitzungstermin
-verschickt. Dringende Fälle bleiben vorbehalten.
 
 5
 
@@ -237,8 +236,11 @@ Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 122.0.61
 
+Art. 15
+Einberufung
+1 Die Einberufung wird mindestens zehn Tage vor dem Sitzungstermin
+verschickt. Dringende Fälle bleiben vorbehalten.
 2 Die Einberufung gibt Datum, Zeit, Ort und Traktandenliste der Sitzung
-
 sowie gegebenenfalls die vorgesehene Sitzungsdauer an. Die benötigten
 Dokumente werden der Einberufung beigelegt oder gemäss den Angaben
 in der Einberufung zur Verfügung gestellt.
@@ -274,14 +276,16 @@ und gibt die Reihenfolge an, in der sie behandelt werden.
 Sitzung die Traktandenliste der nächsten Sitzung fest und lässt sie ins
 Protokoll aufnehmen; sie oder er bestimmt zudem Datum und Ort der
 nächsten Sitzung bzw. ruft diese in Erinnerung.
-3 Jedes Mitglied kann vor der Sitzung oder bei Sitzungsbeginn eine
-Änderung der Traktandenliste beantragen.
-
 6
 
 Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 122.0.61
+
+3
+
+Jedes Mitglied kann vor der Sitzung oder bei Sitzungsbeginn eine
+Änderung der Traktandenliste beantragen.
 
 Art. 19
 Drittpersonen und Sachverständige
@@ -325,7 +329,6 @@ a) Grundsätze
 Stimmenthaltungen werden nicht berücksichtigt.
 2 Bei Stimmengleichheit gibt die Präsidentin oder der Präsident den
 Stichentscheid.
-
 7
 
 Kommissionen des Staates, Organisation und Arbeitsweise – R
@@ -397,9 +400,10 @@ Information der Öffentlichkeit
 1 In der Regel informiert die Direktion die Öffentlichkeit; sie kann die
 Kommission ermächtigen, Informationen, auch politischer Art, selber zu
 erteilen.
-2 Ist die Kommission ermächtigt, Informationen selber zu erteilen, so ist sie
-einer Verwaltungseinheit gleichgestellt, und es gelten die Regeln über die
-Information der Öffentlichkeit über die Tätigkeit der Kantonsverwaltung.
+2 Ist die Kommission ermächtigt, Informationen selber zu erteilen, so ist
+sie einer Verwaltungseinheit gleichgestellt, und es gelten die Regeln über
+die Information der Öffentlichkeit über die Tätigkeit der
+Kantonsverwaltung.
 3 In diesem Fall übt die Präsidentin oder der Präsident die Befugnisse aus,
 die den Vorsteherinnen und Vorstehern der Verwaltungseinheiten
 zugewiesen sind; für das Sekretariat und die Mitglieder gelten die auf die
@@ -411,15 +415,16 @@ Art. 28
 Behörden
 Die nichtständigen Kommissionen werden eingesetzt:
 a) durch eine Verfügung des Staatsrats;
-b) durch eine Verfügung einer Direktion oder einer Anstalt mit eigener
-Rechtspersönlichkeit, die auf Grund einer besonderen gesetzlichen
-Ermächtigung getroffen wurde.
+
 9
 
 Kommissionen des Staates, Organisation und Arbeitsweise – R
 
 122.0.61
 
+b) durch eine Verfügung einer Direktion oder einer Anstalt mit eigener
+Rechtspersönlichkeit, die auf Grund einer besonderen gesetzlichen
+Ermächtigung getroffen wurde.
 Art. 29
 Inhalt der Verfügung
 Die Einsetzungsverfügung hat insbesondere folgenden Inhalt:
