@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.2"
 title: "Gesetz über die Mietgerichtsbarkeit"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/25659/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5661"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ vom 18. Mai 1989
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 59 der Staatsverfassung des Kantons Freiburg;
-gestützt auf Artikel 1 Bst. k des Gesetzes vom 22. November 1949 über die
-Gerichtsorganisation;
+gestützt auf Artikel 1 Bst. k des Gesetzes vom 22. November 1949 über
+die Gerichtsorganisation;
 nach Einsicht in die Botschaft des Staatsrates vom 11. April 1989;
 auf Antrag dieser Behörde,
 
@@ -64,26 +64,28 @@ Präsidenten eines anderen Gerichts oder dessen Stellvertreter.
 Art. 4
 Gerichtsschreiberei
 Ein Gerichtsschreiber eines Bezirksgerichts amtet als Gerichtsschreiber.
-2. Wählbarkeit, Ernennung, Unvereinbarkeit und Ausstand
+II. Wählbarkeit, Unvereinbarkeit und Ausstand
 Art. 5
 
-Wählbarkeit und Ernennung
-a) Allgemeine Bedingungen
-Die Artikel 11 und 12 des Gesetzes über die Gerichtsorganisation sind auf
-die Stellvertreter der Präsidenten, die Beisitzer und die Ersatzbeisitzer
-anwendbar.
+Wählbarkeit
+a) Im Allgemeinen
+Die Wahl der Stellvertreter der Präsidenten, der Beisitzer und der
+Ersatzbeisitzer wird in einem Spezialgesetz geregelt.
 Art. 6
 b) Stellvertreter des Präsidenten
-1 Der Stellvertreter des Präsidenten muss Inhaber eines Lizentiats oder
-Doktorats in Rechtswissenschaften sein.
-2 Das Wahlkollegium ernennt ihn für fünf Jahre.
+Der Stellvertreter des Präsidenten muss Lizentiat oder Master der Rechte
+sein.
 Art. 7
 c) Beisitzer und Ersatzbeisitzer
 1 Ein Beisitzer und zwei Ersatzbeisitzer werden aus einer Organisation
 gewählt, die die Eigentümer vertritt; der andere Beisitzer und die beiden
 anderen Ersatzbeisitzer werden aus einer Organisation gewählt, die die
 Mieter vertritt.
-2 Das Wahlkollegium ernennt sie für fünf Jahre.
+2…
+Art. 8
+…
+
+Eid
 
 2
 
@@ -91,17 +93,13 @@ Mietgerichtsbarkeit – G
 
 132.2
 
-Art. 8
-Eid
-Sind die Stellvertreter der Präsidenten, die Beisitzer und die Ersatzbeisitzer
-nicht bereits vereidigte Gerichtsbeamte, so werden sie vom Oberamtmann
-vereidigt.
 Art. 9
 Unvereinbarkeit
 1
 Die Unvereinbarkeitsbestimmungen des Gesetzes über die
-Gerichtsorganisation sind auf die Stellvertreter der Präsidenten, die
-Beisitzer und Ersatzbeisitzer nicht anwendbar.
+Gerichtsorganisation bezüglich Ausübung eines Amtes oder eines Berufes
+sind auf die Stellvertreter der Präsidenten, die Beisitzer und die
+Ersatzbeisitzer nicht anwendbar.
 2 Für die Richter und die Beamten der Mietgerichte bleiben die Artikel 47–
 52 des Gesetzes über die Gerichtsorganisation vorbehalten.
 Art. 10
@@ -116,9 +114,9 @@ c) Zuständigkeit
 Im Streitfall entscheidet über den Ausstand:
 a) wenn es sich um den Gerichtspräsidenten handelt: sein Stellvertreter
 oder, wenn auch dieser abgelehnt wird, das Kantonsgericht;
-b) wenn es sich um einen Beisitzer handelt: das Gericht, dem der Beisitzer
-angehört, nachdem sich der Betroffene zurückgezogen hat und durch
-einen Ersatzbeisitzer ersetzt worden ist;
+b) wenn es sich um einen Beisitzer handelt: das Gericht, dem der
+Beisitzer angehört, nachdem sich der Betroffene zurückgezogen hat
+und durch einen Ersatzbeisitzer ersetzt worden ist;
 c) wenn es sich um den Gerichtsschreiber handelt: das Gericht;
 d) wenn es sich um die Mehrheit der Gerichtsmitglieder einschliesslich
 der Ersatzbeisitzer handelt: das Kantonsgericht.
@@ -162,20 +160,23 @@ Gerichtsorganisation (Art. 85–92) sind anwendbar, soweit sie die interne
 Organisation der Gerichtsbehörden regeln.
 2 Die Mietgerichte kennen jedoch keine Gerichtsferien.
 Art. 17
-
-Aufsicht, Disziplin, Verantwortlichkeit
-a) Im Allgemeinen
-Die Bestimmungen des Gerichtsorganisationsgesetzes über die
-Unabhängigkeit der Gerichte (Art. 93), die Aufsicht (Art. 95 Abs. 1 und 4,
-96 und 97) und die Verantwortlichkeit (Art. 98–115) sind anwendbar.
+Aufsicht und Verantwortlichkeit
+Die Bestimmungen des Gerichtsorganisationsgesetzes über die Tätigkeit
+der Gerichte und die Aufsicht über sie sind anwendbar. Die Aufsicht über
+die Richter wird in einem Spezialgesetz geregelt.
 Art. 18
-b) Bericht an das Kantonsgericht
-Der Gerichtspräsident erstattet dem Kantonsgericht alljährlich einen
-Tätigkeitsbericht.
+…
+
+Bericht an das Kantonsgericht
+
 Art. 19
 Tagungsort
 Der Präsident und das Gericht tagen in der Regel in den Räumlichkeiten
 des Gerichts desjenigen Bezirks, in dem sich der Mietgegenstand befindet.
+Art. 20
+Gerichtskosten
+Der Staatsrat setzt in einem Tarif die Gerichtskosten fest, soweit solche
+erhoben werden können.
 
 4
 
@@ -183,10 +184,6 @@ Mietgerichtsbarkeit – G
 
 132.2
 
-Art. 20
-Gerichtskosten
-Der Staatsrat setzt in einem Tarif die Gerichtskosten fest, soweit solche
-erhoben werden können.
 2. KAPITEL
 Zuständigkeit und Verfahren
 1. Zuständigkeit
@@ -216,6 +213,10 @@ auf das Verfahren dieses Gesetzes anwendbar, soweit es nicht ausdrücklich
 abweichende Bestimmungen vorsieht.
 Art. 26 und 27
 ...
+Art. 28
+Beschränkung der Verhandlungen
+Erfordern strittige Fragen eine sofortige Beurteilung, so kann der Richter
+das Verfahren teilen und ein separates Urteil über diese Fragen fällen.
 
 5
 
@@ -223,10 +224,6 @@ Mietgerichtsbarkeit – G
 
 132.2
 
-Art. 28
-Beschränkung der Verhandlungen
-Erfordern strittige Fragen eine sofortige Beurteilung, so kann der Richter
-das Verfahren teilen und ein separates Urteil über diese Fragen fällen.
 Art. 28a Widerklage
 Eine Widerklage, die sich auf das Mietverhältnis oder das
 nichtlandwirtschaftliche Pachtverhältnis stützt, kann gegebenenfalls ohne
@@ -261,16 +258,17 @@ unterliegen der Berufung an das Kantonsgericht.
 
 Streitigkeiten
 
+Art. 33a Mitteilung an die Bundesbehörden
+Die richterlichen Behörden des Kantons stellen dem Eidgenössischen
+Volkswirtschaftsdepartement ein Doppel der Urteile über angefochtene
+Mietzinse oder andere Forderungen der Vermieter zu.
+
 6
 
 Mietgerichtsbarkeit – G
 
 132.2
 
-Art. 33a Mitteilung an die Bundesbehörden
-Die richterlichen Behörden des Kantons stellen dem Eidgenössischen
-Volkswirtschaftsdepartement ein Doppel der Urteile über angefochtene
-Mietzinse oder andere Forderungen der Vermieter zu.
 3. KAPITEL
 Schlussbestimmungen
 Art. 34
