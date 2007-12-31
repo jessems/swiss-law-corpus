@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33968/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/33970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6893"
 format: "pdf"
 ---
@@ -172,27 +172,17 @@ Wird der Kanton vom Bund für die Deckung von Schäden
 belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu.
 
 III. Finanzierung
-Art. 14 *
-Kostenteilung
-zwischen
-Kanton und
-Gemeinden
+Art. 14 **
+......
+** Aufgehoben LG 6. Mai 2007 per 1. Januar 2008
 
-1 Die alljährlich wiederkehrenden Leistungen des Kantons an
-den Bund werden zu zwei Dritteln vom Kanton, zu einem Drittel
-von den Gemeinden getragen.
-
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 3
 
 VIII D/112/1
 
 Alters- und Hinterlassenenversicherung – EG zum BG
-
-2 Der auf die Ortsgemeinden entfallende Anteil wird aufgrund
-
-der aktuellsten mittleren Einwohnerzahl berechnet.
 
 IV. Schlussbestimmungen
 Art. 15
@@ -205,12 +195,13 @@ Inkraftsetzung
 
 Vollzug
 
-1
+1 Dieses
 
-Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung
+Gesetz tritt unter dem Vorbehalt der Genehmigung
 durch den Bundesrat rückwirkend auf den 1. Januar 1948 in
 Kraft.
-2 Der Regierungsrat wird mit dem Vollzug beauftragt.
+2
+Der Regierungsrat wird mit dem Vollzug beauftragt.
 Änderungen des Einführungsgesetzes:
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 225)
@@ -220,7 +211,10 @@ LG 5. Mai 2002
 Art. 6 Abs. 2 und 3 in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61 Bst. q)
 LG 5. Mai 2002
 (SBE 9. Bd. Heft 4 S. 225)
-Art. 14 Abs. 2 in Kraft ab 1. Januar 2005 (rückwirkend)
+(Art. 14 Abs. 2) in Kraft ab 1. Januar 2005 (rückwirkend)
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 5 in Kraft ab LG 7. Mai 2006
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 324)
+Art. 14 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (NFA)
 
 4
