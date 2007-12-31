@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "421.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/65718/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12729"
 format: "pdf"
 ---
@@ -243,10 +243,9 @@ FINANZIELLE BESTIMMUNGEN
 
 Art. 21
 
-Kostentragung durch die politischen Gemeinden
+Kostentragung durch die politischen Gemeinden 13
 
-1 Die politischen Gemeinden tragen insbesondere:
-
+Die politischen Gemeinden tragen insbesondere:
 1.
 
 die Kosten für die Unterstützung des Kantons bei der Vorbereitung und Durchführung von Massnahmen gemäss
@@ -254,39 +253,16 @@ der eidgenössischen und kantonalen Zivilschutzgesetzgebung;
 
 2.
 
-die Hälfte der Kosten für die Erstellung und Erneuerung von Ausbildungsanlagen des Kantons;
-
-3.
-
-die Hälfte der Kosten des Kantons für den Betrieb und die Ausbildung der kantonalen Zivilschutzorganisation;
-
-4.
-
-die Hälfte der Bau- und Betriebskosten für Material- und Einsatzlokale gemäss Art. 11;
-
-5.
-
-die Hälfte der Kosten von innerkantonalen Katastrophen- und Nothilfeeinsätzen der kantonalen
-Zivilschutzorganisation;
-
-6.
-
 die Kosten von Einsätzen der kantonalen Zivilschutzorganisation zu Gunsten der Gemeinschaft, wenn die Einsätze
 kommunale Bedeutung haben;
 
-7.
+3.
 
 die Kosten der Gemeinde für Schutzbauten;
 
-8.
+4.
 
-die weiteren Kosten gemäss den Bestimmungen dieses Gesetzes.
-
-2 Die Beiträge gemäss Abs. 1 Ziff. 2–5 werden den politischen Gemeinden aufgrund der Einwohnerzahlen in
-Rechnung gestellt. Massgebend ist die kantonale Einwohnerstatistik vom 31. Dezember des vorangehenden Jahres.
-3 Die politischen Gemeinden haben dem Kanton für diese Beiträge Akontozahlungen zu leisten. Die Akontozahlungen
-sind jeweils auf die Jahresmitte und auf das Jahresende hin gestützt auf die bisherigen Aufwendungen des Kantons
-unter Berücksichtigung der für das betreffende Jahr massgeblichen Einwohnerzahlen zu berechnen.
+weitere Kosten gemäss den Bestimmungen dieses Gesetzes.
 
 Art. 22
 
@@ -297,22 +273,21 @@ Der Kanton trägt:
 
 die Kosten für die kantonalen Zivilschutzinstanzen;
 
-2.
+2. 13
 
-die Hälfte der Kosten für die Erstellung und Erneuerung von Ausbildungsanlagen des Kantons;
+die Kosten für die Erstellung und Erneuerung von Ausbildungsanlagen des Kantons;
 
-3.
+3. 13
 
-die Hälfte der Kosten für den Betrieb und die Ausbildung der kantonalen Zivilschutzorganisation;
+die Kosten für den Betrieb und die Ausbildung der kantonalen Zivilschutzorganisation;
 
-4.
+4. 13
 
-die Hälfte der Bau- und Betriebskosten für Material- und Einsatzlokale gemäss Art. 11;
+die Bau- und Betriebskosten für Material- und Einsatzlokale gemäss Art. 11;
 
-5.
+5. 13
 
-die Hälfte der Kosten von innerkantonalen Katastrophen- und Nothilfeeinsätzen der kantonalen
-Zivilschutzorganisation;
+die Kosten von innerkantonalen Katastrophen- und Nothilfeeinsätzen der kantonalen Zivilschutzorganisation;
 
 6.
 
@@ -377,7 +352,6 @@ Art. 28
 Zivilschutzmaterial
 
 1 Das mobile standardisierte Zivilschutzmaterial geht auf den 1. Januar 2004 entschädigungslos ins Eigentum des
-
 Kantons über.
 2 Das anlagebezogene Material der kommunalen Schutzanlagen bleibt im Eigentum der Gemeinden.
 
@@ -394,6 +368,7 @@ Art. 30
 Das Gesetz vom 28. April 1974 für den Fall von Katastrophen und kriegerischen Ereignissen (Notstandsgesetz) 4 wird
 wie folgt geändert:
 Art. 1 Ziffer 2 ...
+
 Art. 18 ...
 Art. 31
 
@@ -482,3 +457,7 @@ A 1986, 1349, 1635
 12
 
 A 1972, 263, 690
+
+13
+
+Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1130, 1580; in Kraft seit 1. Januar 2008
