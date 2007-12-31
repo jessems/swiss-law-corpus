@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Förderung der Universitäten und über die Zusammenarbeit im Hochschulbereich (Universitätsförderungsgesetz, UFG)"
 short: "UFG"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20040501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und über die Zusammenarbeit im Hochschulbereich
 414.20
 
 (Universitätsförderungsgesetz, UFG)
-vom 8. Oktober 1999 (Stand am 20. April 2004)
+vom 8. Oktober 1999 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 63 und 64 der Bundesverfassung1,
@@ -60,8 +60,8 @@ Besondere Förderungsziele des Bundes
 
 a.
 
-den Studierenden das Studium ihrer Wahl unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in
-der Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 ermöglichen;
+den Studierenden das Studium ihrer Wahl unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in der
+Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 ermöglichen;
 
 b.
 
@@ -74,7 +74,7 @@ SR 101
 2
 BBl 1999 297
 3
-SR 414.23
+AS 1999 1503
 
 1
 
@@ -307,8 +307,7 @@ ihre Eingliederung in eine bestehende Universität nicht zweckmässig ist.
 
 a.
 
-qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz
-anerkannt sind;
+qualitativ hochstehende Leistungen erbringen, die vom Organ für Qualitätssicherung überprüft und von der Schweizerischen Universitätskonferenz anerkannt sind;
 
 b.
 
@@ -428,7 +427,10 @@ Art. 175
 
 Feste Beiträge an Institutionen
 
-Die Gruppe für Wissenschaft und Forschung kann mit beitragsberechtigten Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen nach Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf 45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
+Das Staatssekretariat für Bildung und Forschung6 kann mit beitragsberechtigten
+Institutionen Leistungsverträge abschliessen und ihnen an Stelle von Beiträgen nach
+Artikel 15 feste Beträge an den Betriebsaufwand ausrichten. Dieser Betrag darf
+45 Prozent der tatsächlichen Betriebsaufwendungen nicht übersteigen.
 
 4. Abschnitt: Investitionsbeiträge
 Art. 18
@@ -443,9 +445,13 @@ der Lehre, Forschung sowie weiteren universitären Einrichtungen zugute kommen.
 
 6
 
+6
+
 Fassung gemäss Anh. Ziff. II 3 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
 (AS 2003 187 188; BBl 2001 3845).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Universitätsförderungsgesetz
 
@@ -465,9 +471,9 @@ im Einzelfall 300 000 Franken übersteigen.
 3 Beiträge werden gewährt an Vorhaben, die wirtschaftlich sind und die Erforder-
 
 nisse der Arbeitsteilung und Zusammenarbeit unter den Hochschulen erfüllen.
-4 Der vom Bund finanzierte Anteil beträgt höchstens 30 bis 55 Prozent der Aufwen-
+4 Der vom Bund finanzierte Anteil beträgt höchstens 30 Prozent der Aufwendungen;
 
-dungen, je nach Finanzkraft der Universitätskantone; für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.
+für beitragsberechtigte Institutionen beträgt er höchstens 45 Prozent.7
 5 Nicht beitragsberechtigt sind insbesondere:
 
 a.
@@ -491,9 +497,9 @@ Berechnung und Auszahlungsverfahren
 kann für alle Investitionsarten eine pauschale Berechnungsmethode vorsehen. Für
 Bauten werden die Höchstansätze je Quadratmeter Nutzfläche vorgesehen.
 2 Der Bundesrat regelt das Auszahlungsverfahren.
-3 Das beim Eidgenössischen Departement des Innern (Departement) entscheidet über
+3 Das Eidgenössische Departement des Innern (Departement) entscheidet über die
 
-die Gesuche um Investitionsbeiträge. Es kann den Entscheid dem zuständigen Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht übersteigt.
+Gesuche um Investitionsbeiträge. Es kann den Entscheid dem zuständigen Bundesamt übertragen, wenn der Betrag 5 Millionen Franken nicht übersteigt.
 
 5. Abschnitt: Projektgebundene Beiträge
 Art. 20
@@ -512,15 +518,21 @@ Projektes während einer bestimmten Zeit.
 2 Die an den Projekten beteiligten Universitätskantone, Universitäten oder Institu-
 
 tionen haben grundsätzlich eine angemessene Eigenleistung zu erbringen.
-3 Der Bundesrat regelt die Berechnung der beitragsberechtigten Aufwendungen. Er
 
-bemisst die nach Absatz 2 zu erbringenden Eigenleistungen.
+7
+
+Fassung gemäss Ziff. II 5 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 7
 
 414.20
 
 Hochschule
+
+3 Der Bundesrat regelt die Berechnung der beitragsberechtigten Aufwendungen. Er
+
+bemisst die nach Absatz 2 zu erbringenden Eigenleistungen.
 
 4. Kapitel: Kompetenz zum Abschluss internationaler Verträge
 Art. 22
@@ -564,17 +576,16 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Das Hochschulförderungsgesetz vom 22. März 19916 wird aufgehoben.
+Das Hochschulförderungsgesetz vom 22. März 19918 wird aufgehoben.
 Art. 25
 
 Änderung bisherigen Rechts
 
-Das Bundesstatistikgesetz vom 9. Oktober 19927 wird wie folgt geändert:
+Das Bundesstatistikgesetz vom 9. Oktober 19929 wird wie folgt geändert:
 Art. 10 Abs. 3ter
 ...
-
-6
-7
+8
+9
 
 8
 
@@ -591,9 +602,9 @@ Art. 26
 Entstehung und Auflösung der Schweizerischen
 Universitätskonferenz
 
-1 Die Schweizerische Universitätskonferenz erfüllt ihre Aufgaben, sobald und solan-
+1 Die Schweizerische Universitätskonferenz erfüllt ihre Aufgaben, sobald und so
 
-ge mehr als die Hälfte der möglichen Vertragspartner auf Seiten der Kantone dem
+lange mehr als die Hälfte der möglichen Vertragspartner auf Seiten der Kantone dem
 Vertragswerk beigetreten sind.
 2 Wenn die Schweizerische Universitätskonferenz ihre Aufgaben nicht aufnehmen
 
@@ -604,30 +615,33 @@ Berechnung der Grundbeiträge
 
 1 Die Einführung der Berechnungsart nach diesem Gesetz erfolgt schrittweise.
 2 Im ersten Jahr werden 25 Prozent, im zweiten Jahr 50 Prozent, im dritten Jahr
-75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 19918 verteilt.
+75 Prozent und im vierten 100 Prozent der Grundbeiträge nach Artikel 15 ausgerichtet. Der verbleibende Betrag wird nach den Artikeln 5 und 6 des Hochschulförderungsgesetzes vom 22. März 199110 verteilt.
 
 Art. 28
 
 Laufende Investitionen
 
-Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament
-verabschiedeten Erlass eingegangen ist, werden in den Jahren 2000 bis 2002 nach
-dem Hochschulförderungsgesetz vom 22. März 19919 subventioniert.
+Die Verpflichtungen, die ein Universitätskanton vor der Inkraftsetzung dieses Gesetzes nach Treu und Glauben gestützt auf einen von einem kantonalen Parlament verabschiedeten Erlass eingegangen ist, werden in den Jahren 2000 bis 2002 nach dem
+Hochschulförderungsgesetz vom 22. März 199111 subventioniert.
 
 3. Abschnitt: Referendum, Inkrafttreten und Geltungsdauer
 Art. 29
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Das Gesetz gilt bis zum 31. Dezember 2007.
 3 Der Bundesrat bestimmt das Inkrafttreten.
+4 Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2011 verlängert.12
 
-Datum des Inkrafttretens: 1. April 200010
+Datum des Inkrafttretens: 1. April 200013
 
-8
-9
 10
+11
+12
+13
 
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
 [AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565]
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2008 307; BBl 2007 1223).
 BRB vom 13. März 2000 (AS 2000 957)
 
 9
