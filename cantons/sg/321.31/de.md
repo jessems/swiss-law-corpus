@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.31"
 title: "Verordnung über die Fonde der kantonalen Spitäler und Psychiatrischen Kliniken"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/77884/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15649"
 format: "pdf"
 ---
@@ -46,37 +46,38 @@ wird zur Erfüllung des Fondzweckes nach den Vorschriften dieser
 Verordnung verwendet.
 Fondverwaltung
 a) Anlage der Gelder
-Art. 4.
-1 Die Anlage der Fondgelder obliegt der Finanzverwaltung 7.
+Art. 4.7
+1 Die Anlage der Fondgelder obliegt dem Amt für Finanzdienstleistungen.
 b) Verfügung über die Mittel
 Art. 5.8
-1
-Die Spital- oder Klinikverwaltung beschliesst:
+1 Die Spital- oder Klinikverwaltung beschliesst:
 a) im Einvernehmen mit dem zuständigen Chefarzt die Verwendung der
 Mittel nach Art. 13 Abs. 1 lit. a bis ebis und f dieser Verordnung;
 b) die Verwendung der Mittel nach Art. 13 Abs. 1 lit. e ter dieser Verordnung.
 Besteht ein Sozialdienst, so stellt dieser Antrag.
-2 Sie legt der Spitalkommission jährlich eine Aufstellung vor.
+2
+Sie legt der Spitalkommission jährlich eine Aufstellung vor.
 c) Rechnung
 Art. 6.
-1
-Der Vermögensstand, die Einnahmen und Ausgaben während eines
+1 Der Vermögensstand, die Einnahmen und Ausgaben während eines
 Kalenderjahres sowie die Höhe des unantastbaren Kapitals werden in der
 Staatsrechnung ausgewiesen.
 d) Kosten
-Art. 7.
+Art. 7.9
 1 Die Kosten für die Verwaltung der Fonde werden dem Fondvermögen nicht
 belastet.
-2
-Vorbehalten bleiben die Vergütung besonderer Barauslagen sowie eine
+2 Vorbehalten bleiben die Vergütung besonderer Barauslagen sowie eine
 jährliche Entschädigung von 0,75 Promille des am 1. Januar ausgewiesenen
-Fondvermögens für die Anlage der Fondmittel durch die Finanzverwaltung9.
+Fondvermögens für die Anlage der Fondmittel durch das Amt für
+
+Finanzdienstleistungen.
 
 Beiträge10
 Art. 8.
 1 Gesuche um Beiträge 11 sollen in der Regel durch eine sachverständige
 Vertrauensperson eingereicht oder begutachtet werden.
-2 Die Beiträge 12 dürfen nicht zur Entlastung von Versicherungen dienen.
+2
+Die Beiträge 12 dürfen nicht zur Entlastung von Versicherungen dienen.
 Personen, die nach den Vorschriften des Gesetzes über die öffentliche
 Fürsorge13 unterstützt werden, dürfen Beiträge nur zugesprochen werden,
 soweit dadurch die Leistungspflicht der öffentlichen Hand nicht geschmälert
@@ -89,14 +90,16 @@ Annahme von Vergabungen
 Art. 9.14
 1 Das Gesundheitsdepartement beschliesst über die Annahme von
 Vergabungen.
-2 Die Zuwendung zum unantastbaren Teil kann auf Anordnung des Stifters
+2
+Die Zuwendung zum unantastbaren Teil kann auf Anordnung des Stifters
 und für Vergabungen über 10 000 Franken erfolgen.
 Art. 10 bis 12. 15
 1
 
 Beiträge
 Art. 13.
-1 Zinsen und verfügbares Kapital des Patientenfondes werden zugunsten
+1
+Zinsen und verfügbares Kapital des Patientenfondes werden zugunsten
 bedürftiger Patienten verwendet für Beiträge an die Kosten:16
 a) der Behandlung auf der Allgemeinen Abteilung;
 b) der ambulanten Behandlung im Spital oder in der Psychiatrischen Klinik;
@@ -118,7 +121,8 @@ Art. 14. 21
 
 Aufhebung bisherigen Rechts
 Art. 15.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a) die Verordnung über die Fonde der staatlichen Krankenanstalten und
 kantonalen Psychiatrischen Kliniken vom 14. Januar 196422;
 b) die Verordnung über die Ernst-Girsberger-Stiftung vom 11. August
@@ -127,7 +131,8 @@ c) die Verordnung über den Melanie-Wagner-Fond zur Fürsorge für
 bedürftige seelisch kranke Patienten vom 11. März 196324.
 Vollzugsbeginn
 Art. 16.
-1 Diese Verordnung wird ab 1. Mai 1978 angewendet.
+1
+Diese Verordnung wird ab 1. Mai 1978 angewendet.
 
 Anhänge25
 Schlussbestimmungen des II. Nachtrags vom 7. Januar 199226
@@ -370,17 +375,18 @@ August 1987, nGS 22-71; II. Nachtrag vom 7. Januar 1992, nGS 27-6;
 Abschnitt III Ziff. 2 des XII. Nachtrags zur VV zur Gesetzgebung über die
 Krankenversicherung vom 9. Februar 1993, nGS 28-28 (sGS 331.111);
 Abschnitt II des VI. Nachtrags zur Spitalorganisationsverordnung vom
-17. Dezember 2002, nGS 38-7 (sGS 321.11).
-2 bGS 2, 3 (aufgehoben); siehe nunmehr Art. 30 GesG, sGS 311.1.
+17. Dezember 2002, nGS 38-7 (sGS 321.11); Abschnitt II Ziff. 20 des VI.
+Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 
+2 bGS 2, 3 (aufgehoben); siehe nunmehr Art. 30 GesG, sGS 311.1.
 3 bGS 2, 119 (aufgehoben); siehe nunmehr Spitalorganisationsverordnung,
 sGS 321.11.
 4 Geändert durch VI. Nachtrag zur Spitalorganisationsverordnung.
 5 Fassung gemäss II. Nachtrag.
 6 Fassung des zweiten Satzes gemäss II. Nachtrag.
-7 Fassung gemäss II. Nachtrag.
+7 Geändert durch VI. Nachtrag zum GeschR.
 8 Fassung gemäss II. Nachtrag.
-9 Fassung gemäss II. Nachtrag.
+9 Geändert durch VI. Nachtrag zum GeschR.
 10 Fassung gemäss II. Nachtrag.
 11 Fassung gemäss II. Nachtrag.
 12 Fassung gemäss II. Nachtrag.
