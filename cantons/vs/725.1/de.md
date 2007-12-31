@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/94652/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -139,11 +139,10 @@ Art. 102
 Aufgehoben.
 Art. 112
 Privatstrassen und -wege
-Die von Privaten auf ihrem eigenen oder auf fremdem Grund und Boden erbauten und dem Gemeingebrauch gewidmeten Strassen und Wege sind öffent-
+Die von Privaten auf ihrem eigenen oder auf fremdem Grund und Boden erbauten und dem Gemeingebrauch gewidmeten Strassen und Wege sind öffentlich im Sinne des vorliegenden Gesetzes.
 
 725.1
--4lich im Sinne des vorliegenden Gesetzes.
-Art. 122
+-4Art. 122
 Güter-, Forststrassen und -wege
 1
 Die Forststrassen und -wege sowie die Güterstrassen und -wege sind durch
@@ -187,19 +186,22 @@ Ausserdem kann vom Staat und den Gemeinden eine jährliche Abgabe erhoben werden
 8
 Der Staat und die Gemeinden können sich am Werk finanziell beteiligen.
 Diesbezüglich ist Artikel 17, Absatz 3, sinngemäss anzuwenden.
-Art. 162 Strasseneigentum und Vermarkung
+Art. 162,6
+Strasseneigentum und Vermarkung
 1
-Die Nationalstrassen, die kantonalen Strassen und Wege, inbegriffen die
+Die Nationalstrassen sind Eigentum des Bundes.
+2
+Die kantonalen Strassen und Wege, einschliesslich der Innerortsabschnitte,
+gehören zum Kantonsgut. Kommunale Strassen und Wege gehören zum Ge-
 
 725.1
--5Innerortsstrecken, stehen im Eigentum des Kantons. Strassen und Wege einer
-Gemeinde gehören zum Gemeindegut.
-2
+-5meindegut.
+3
 Die kantonalen Strassen sowie die Gemeindestrassen und -wege sind auf
 Kosten des Werkes zu vermarchen. Ihr Eintrag ins Grundbuch ist durch die
 Bundesgesetzgebung geregelt. Bei den Kreuzungen ist die höher klassierte
 Strasse durchgehend zu vermarchen.
-Art. 172,3
+Art. 172,3,6
 
 Neubau, Korrektion, Ausbau und Unterhalt der öffentlichen
 Verkehrswege
@@ -207,12 +209,11 @@ Verkehrswege
 Der Neubau, die Korrektion, der Ausbau und der Unterhalt der Nationalstrassen werden durch die einschlägige Gesetzgebung ge regelt. Subsidiär ist
 das vorliegende Gesetz sinngemäss anwendbar.
 2
-Der Neubau, die Korrektion, der Ausbau und der Unterhalt von kantonalen
+Der Neubau, die Korrektion, der Ausbau und der Unterhalt der kan tonalen
 Verkehrswegen wird beschlossen:
-a) durch den Grossen Rat, wenn der Kostenvoranschlag den Betrag von einer
-Million Franken übersteigt;
-b) durch den Staatsrat, wenn der Kostenvoranschlag den Betrag von einer
-Million Franken nicht übersteigt.
+a) durch den Grossen Rat, wenn die Kostenschätzung den Betrag von zwei
+Millionen Franken übersteigt ;
+b) durch den Staatsrat, wenn die Kostenschätzung den Betrag von zwei Millionen Franken nicht übersteigt .
 3
 Der Grosse Rat kann diese Kompetenzordnung mittels Beschluss abändern.
 4
@@ -240,14 +241,13 @@ gemäss Artikel 17 in seine Zuständigkeit fällt.
 4
 Ein bestehender Verkehrsweg kann zu einem kantonalen klassiert werden,
 wenn der zu klassierende Verkehrsweg vermarcht ist und der Nachweis erbracht ist, dass der Verkehrsweg grundbuchrechtlich im Eigentum des Gesuchstellers steht.
-
-725.1
--62
-
-Art. 19
+Art. 192
 Übergang kantonaler Verkehrswege an die Gemeinden
 1
-Wird beschlossen, einen Verkehrsweg oder ein Teilstück davon vom kantonalen Strassennetz zu streichen, so geht die Anlage ohne Entgelt auf die Gemeinde über, wenn letztere sie als kommunalen Verkehrsweg zu benützen
+Wird beschlossen, einen Verkehrsweg oder ein Teilstück davon vom kanto-
+
+725.1
+-6nalen Strassennetz zu streichen, so geht die Anlage ohne Entgelt auf die Gemeinde über, wenn letztere sie als kommunalen Verkehrsweg zu benützen
 wünscht und ein allgemeines Interesse daran besteht. Ist dies nicht der Fall, so
 wird der Verkehrsweg ausser Betrieb gesetzt und der Boden verbleibt im Eigentum des Staates. Die dem Staat gemäss Artikel 69 unentgeltlich zur Verfügung gestellten Grundstücke fallen in jedem Fall an den früheren Eigentümer
 zurück.
@@ -291,13 +291,13 @@ Absätze 4, 5 und 6.
 3
 Die Errichtung von Dienstbarkeiten zugunsten der Öffentlichkeit gilt als
 Widmung zum Gemeingebrauch.
-
-725.1
--7Art. 222
+Art. 222
 Löschung öffentlicher Verkehrswege: a) Zuständigkeit
 1
 Die ausser Betrieb gesetzten kantonalen Verkehrswege können ohne einen
-Beschluss des zuständigen Departementes der Benützung durch die Anstösser
+
+725.1
+-7Beschluss des zuständigen Departementes der Benützung durch die Anstösser
 nicht entzogen werden.
 2
 Dasselbe gilt ohne einen entsprechenden Beschluss des Gemeinderates für
@@ -340,12 +340,12 @@ namentlich auf folgenden Gebieten zu berücksichtigen:
 a) der Schutz des Menschen und seiner natürlichen und bebauten Umwelt;
 b) die Verkehrssicherheit;
 c) der Schutz der Verkehrsteilnehmer, insbesondere der Fussgänger, Radfahrer und Behinderten;
-
-725.1
--8d) die öffentlichen Verkehrsmittel;
+d) die öffentlichen Verkehrsmittel;
 e) der Ortsbild- und Heimatschutz;
 f) der Natur- und Landschaftsschutz;
-g) die sparsame Verwendung des Bodens.
+
+725.1
+-8g) die sparsame Verwendung des Bodens.
 Art. 27
 Unterführungen
 Strassenunterführungen sollen grundsätzlich eine lichte Höhe von mindestens
@@ -393,11 +393,10 @@ Im Streitfalle entscheidet der Staatsrat.
 Die gesetzlichen Bestimmungen über die Nationalstrassen bleiben vorbehalten.
 Art. 31
 Brücken
-Wenn bei der Erstellung oder beim Wiederaufbau von Brücken die Verbesse-
+Wenn bei der Erstellung oder beim Wiederaufbau von Brücken die Verbesserung des Flusslaufes vermehrte Kosten erheischt, so gehen dieselben zu Lasten dieser Korrektion.
 
 725.1
--9rung des Flusslaufes vermehrte Kosten erheischt, so gehen dieselben zu Lasten dieser Korrektion.
-Art. 32
+-9Art. 32
 Übergabe an den Verkehr
 Die öffentlichen Verkehrswege dürfen dem Verkehr erst übergeben werden,
 wenn der Stand der Bauarbeiten und die getroffenen Sicherheitsmassnahmen
@@ -443,12 +442,11 @@ und die mit der Planungszone verbundene Planungsabsicht.
 Mit schriftlicher Einsprache kann innert 30 Tagen seit der Bekanntmachung
 geltend gemacht werden, die verfügte Planungszone und ihre Dauer seien
 nicht notwendig oder der geplante Verkehrsweg sei nicht zweckmässig.
+3
+Über unerledigte Einsprachen entscheidet der Staatsrat unter Vorbehalt der
 
 725.1
-- 10 3
-
-Über unerledigte Einsprachen entscheidet der Staatsrat unter Vorbehalt der
-Beschwerde an das Kantonsgericht.
+- 10 Beschwerde an das Kantonsgericht.
 Art. 372
 Aufgehoben.
 Art. 382
@@ -495,7 +493,7 @@ Das Ausführungsprojekt ist generell im Massstab des Katasterplanes, mindestens 
 Annahme der Pläne: a) Öffentliche Auflage, persönliche Anzeige
 1
 Der generelle Strassenplan und das Ausführungsprojekt werden vom zuständigen Departement oder von der Gemeinde während 30 Tagen auf dem Gemeindebüro öffentlich aufgelegt, wo sie jeder Beteiligte einsehen kann. Die
-Linienführung ist vorgängi g im Gelände abzustecken.
+Linienführung ist vorgängig im Gelände abzustecken.
 2
 Diese Auflage ist durch die vorgenannte Behörde im Amtsblatt und durch
 öffentlichen Ausruf oder Anschlag in den an dem Verkehrswege gelegenen
@@ -535,17 +533,16 @@ der gemäss Artikel 42, Absatz 2 durchgeführten Veröffentlichung.
 Art. 472
 f) Genehmigung der Pläne; Rechtsmittel
 1
-Der Staatsrat entscheidet über die im Verlaufe der Planauflage einge gangenen Einsprachen, sofern sie nicht privatrechtlicher Natur sind. Er genehmigt
+Der Staatsrat entscheidet über die im Verlaufe der Planauflage eingegangenen Einsprachen, sofern sie nicht privatrechtlicher Natur sind. Er genehmigt
 oder verweigert das Projekt. Die Genehmigung kann von Bedingungen und
 Auflagen abhängig gemacht werden. Der Genehmigungsentscheid ist dem
 Gesuchsteller und den Einsprechern schriftlich zu eröffnen.
 2
 Dieser Entscheid kann mit Beschwerde ans Kantonsgericht weitergezogen
-werden.
 
 725.1
-- 12 3
-
+- 12 werden.
+3
 Bewirkt der Genehmigungsentscheid des Staatsrates eine wesentliche Änderung des Planes, ist ein neues Verfahren durchzuführen.
 Art. 482
 g) Rechtskraft
@@ -736,7 +733,7 @@ zu diesem Zeitpunkt zu verzinsen.
 Mit der Ganz- oder Teilzahlung der Entschädigung erwirbt der Enteigner die
 enteigneten Rechte. Er kann sofort nach Leistung der Entschädigung verlangen, dass der Rechtserwerb im Grundbuch eingetragen wird. Ist die Eintragung abhängig von einer Vermarchung, kann vorgängig zugunsten des Enteigners eine Verfügungsbeschränkung im Grundbuch angemerkt werden.
 4
-Die Enteignungsentschädigung darf dem Berechtigten nur mit Zustimmung
+Die Enteignungsentschädigung darf dem Berechtigt en nur mit Zustimmung
 der Berechtigten aus beschränkten dinglichen oder vorgemerkten persönlichen
 Rechten ausbezahlt werden.
 Art. 652
@@ -827,7 +824,7 @@ Artikel 76, Absatz 2, Buchstabe a im Verhältnis ihres Kostenanteils beschlossen
 3
 Für die kommunalen Verkehrswege erfolgt der Beschluss zur Erhebung eines Beitrages durch den Gemeinderat.
 Art. 721,2 Verfahren
-Das Verfahren über die Strassenbeiträge ist im kantonalen Raumplanungsgesetz und im Ausführungsdekret über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke geregelt
+Das Verfahren über die Strassenbeiträge ist im kantonalen Raumplanungsgesetz und im Ausführungsdekret über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke gerege lt
 (Grundeigentümerbeitragsdekret).
 
 725.1
@@ -861,12 +858,13 @@ Art. 77-791
 Aufgehoben.
 
 9. Abschnitt: Neubau und Unterhalt der Verkehrswege
-Art. 802
-Nationalstrassen
+Art. 802,6 Nationalstrassen
 1
-Bund und Kanton tragen die Kosten für den Bau und Unterhalt der Nationalstrassen.
+Bund und Kanton tragen die Kosten für die Fertigstellung der Nationalstrasse
+St. Maurice – Brig.
 2
-Der Anteil des Kantons an die Bau- und Unterhaltskosten der Nationalstrassen ist im Staatsvoranschlag jährlich aufzuführen.
+Der Anteil des Kantons an den Baukosten der Nationalstrasse St. Maurice –
+Brig ist im Staatsvoranschlag jährlich aufzuführen.
 Art. 81
 Kantonale Strassen: a) Merkmale, Breite
 1
@@ -910,10 +908,11 @@ Art. 862
 Die Ausschreibung der Strassenarbeiten und die Bauleitung obliegen dem
 zuständigen Departement. Unter Vorbehalt gegenteiliger Bestimmungen ist
 der Staatsrat zuständig für die Vergebung der Bauarbeiten.
-Art. 872,3 e) Finanzierung - im Allgemeinen
+Art. 872,3,6 e) Kostenverteilung - im Allgemeinen
 1
-Nach Abzug allfälliger Bundesbeiträge und Beiträge Dritter werden die Kosten für den Neubau, die Korrektion und den Ausbau der kantonalen Verkehrswege zu 75 Prozent vom Kanton und zu 25 Prozent von den Gemeinden
-getragen.
+Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter
+werden die Kosten für den Neubau, die Korrektion und den Ausbau der kantonalen Verkehrswege zu 75 Prozent vom Kanton und zu 25 Prozent von den
+Gemeinden getragen.
 2
 Dagegen werden die Kosten für den Neubau, die Korrektion und den Ausbau
 in vollem Umfange vom Staat getragen:
@@ -924,10 +923,10 @@ zwischen dem Ausgang der beidseits durchfahrenen letzten Ortschaften;
 c) für die Hauptstrassen, die durch einen Strassen- oder durch einen Eisenbahntunnel mit Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten Ortschaft vor dem Tunnel.
 Art. 882,3 - beitragspflichtige Gemeinden
 Die Gemeinden, welche sich nach den in Artikel 89 genannten Kriterien an
-den Kosten des Neubaus, der Korrektion und des Ausbaus der kantonalen
 
 725.1
-- 20 öffentlichen Verkehrswege zu beteiligen haben, sind:
+- 20 den Kosten des Neubaus, der Korrektion und des Ausbaus der kantonalen
+öffentlichen Verkehrswege zu beteiligen haben, sind:
 a) für die Kantonsstrasse St. Gingolph - Oberwald, die interkantonalen und
 internationalen Strassen alle Gemeinden des Kantons;
 b) für die übrigen Verkehrswege, die Gemeinden, welche von der gemäss
@@ -1019,10 +1018,11 @@ Art. 102 Grundsatz
 Die öffentlichen Verkehrswege und ihre technischen Einrichtungen sind so
 zu unterhalten und zu gebrauchen, dass sie sich nach Möglichkeit stets in gutem Zustand befinden und die Sicherheit des Verkehrs gewährleisten.
 2
-Der Unterhalt und die Reinigung der öffentlichen kantonalen oder kommunalen Verkehrswege ist Sache der in diesem Gesetz jeweils bezeichneten Körperschaft, es sei denn, die Pflicht hiezu laste nach öffentlich-rechtlichen oder
+Der Unterhalt und die Reinigung der öffentlichen kantonalen oder kommunalen Verkehrswege ist Sache der in diesem Gesetz jeweils bezeichneten Kör-
 
 725.1
-- 22 privatrechtlichen Bestimmungen auf anderen Personen oder Grundeigentümern.
+- 22 perschaft, es sei denn, die Pflicht hiezu laste nach öffentlich-rechtlichen oder
+privatrechtlichen Bestimmungen auf anderen Personen oder Grundeigentümern.
 3
 Der Unterhalt und die Reinigung der dem Gemeingebrauch gewidmeten
 Privatstrassen und -wege obliegen dem zuständigen öffentlichen Gemeinwesen.
@@ -1100,24 +1100,38 @@ In dringlichen Fällen ist eine Mahnung nicht erforderlich.
 Die Kosten dieser Arbeiten können ganz oder teilweise dem fehlbaren Eigentümer auferlegt werden.
 
 2. Abschnitt: Nationalstrassen
-Art. 1112
-Aufgehoben.
+Art. 1112,6 Leistungsvereinbarungen
+1
+Im Bereich der Nationalstrassen kann der Staat mit dem Bund Leistungsvereinbarungen abschliessen über die Ausführung des ordentlichen Unterhalts
+und der Unterhaltsarbeiten, die nicht Gegenstand eines Projektes im Sinne von
+Artikel 49a Absatz 2 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen bilden.
+2
+Die Kompetenz zum Abschluss solcher Vereinbarungen mit dem Bund liegt
+beim Staatsrat, unter Vorbehalt der Genehmigung durch den Grossen Rat für jene
+Verträge, deren Bruttoausgaben zu Lasten des Kantons zehn Millionen Franken
+übersteigen.
+3
+Der Staatsrat kann seine Kompetenz weder an das Departement noch an die
+Dienststellen delegieren.
+4
+Die Leistungsvereinbarungen müssen die integrierte Mehrjahresplanung
+einhalten.
+
+725.1
+- 24 -
 
 3. Abschnitt: kantonale Verkehrswege
-Art. 1122,3 Ausserortsstrecken: a) Kostenverteilung
+Art. 1122,3,6 Ausserortsstrecken: a) Kostenverteilung
 1
-Nach Abzug allfälliger Bundesbeiträge und Beiträge Dritter werden die
-Kosten für den Unterhalt der kantonalen Verkehrswege zu 75 Prozent vom
-Staat und zu 25 Prozent von den Gemeinden getragen.
+Nach Abzug allfälliger Beteiligungen oder Beiträge des Bundes oder Dritter
+werden die Kosten für den Unterhalt der kantonalen Verkehrswege zu 75 Prozent vom Kanton und zu 25 Prozent von den Gemeinden getragen.
 2
 Dagegen werden die Kosten für den Unterhalt in vollem Umfange vom Staat
 getragen:
 a) für die Hauptstrassen, die aus dem Wallis hinausführen, vom Ausgang der
 letzten Ortschaft auf Walliser Gebiet bis zur Kantonsgrenze;
 b) für die Hauptstrassen über einen Pass im Innern des Kantons die Strecke
-
-725.1
-- 24 zwischen dem Ausgang der beidseits durchfahrenden letzten Ortschaften;
+zwischen dem Ausgang der beidseits durchfahrenden letzten Ortschaften;
 c) für die Hauptstrassen, die durch einen Strassen- oder Eisenbahntunnel mit
 Verladerampe aus dem Kanton hinausführen, vom Ausgang der letzten
 Ortschaft vor dem Tunnel.
@@ -1152,7 +1166,10 @@ Immerhin kann das zuständige Departement vorübergehend davon absehen,
 wenn die Arbeiten im Verhältnis zum erzielten Nutzen sich als zu kostspielig
 erweisen oder wenn sie mit übermässigen Gefahren verbunden sind (Lawinen,
 usw.). Artikel 103, Absatz 3 ist anwendbar.
-4
+
+725.1
+- 25 4
+
 Die Wege werden dem Verkehr nach Massgabe der lokalen Bedürfnisse geöffnet.
 Art. 118 - Gemeindematerial durch den Staat
 1
@@ -1161,9 +1178,7 @@ zu stellen.
 2
 Ein Beschluss des Staatsrates legt die Bedingungen für die Benützung dieses
 Materials fest.
-
-725.1
-- 25 Art. 119 Innerortsstrecken: a) Pflichten
+Art. 119 Innerortsstrecken: a) Pflichten
 1
 Innerorts obliegt, mit Ausnahme des Winterdienstes, der Unterhalt der Fahrbahn der kantonalen Strassen zu 50 Prozent dem Staat und zu 50 Prozent der
 Gemeinde. Die Arbeiten selbst werden durch den Staat ausgeführt.
@@ -1196,7 +1211,9 @@ Die Gemeinden sind verpflichtet, die kommunalen Verkehrswege, insbesondere die d
 120 anwendbar.
 2
 Durch Gemeindereglement können den Eigentümern überbauter Grundstücke die Schneeräumungskosten der kommunalen Verkehrswege durch Leistung einer entsprechenden Abgabe auferlegt werden. Die Höhe dieser Abgabe
-darf im Maximum 50 Prozent der effektiven Kosten betragen.
+
+725.1
+- 26 darf im Maximum 50 Prozent der effektiven Kosten betragen.
 
 5. Abschnitt: Privatstrassen und -wege im Gemeingebrauch
 Art. 124 Anwendbares Recht
@@ -1204,9 +1221,7 @@ Die allgemeinen Bestimmungen des vorliegenden Kapitels und Artikels 15
 finden auf den Unterhalt der privaten Strassen und Wege Anwendung, die
 dem Gemeingebrauch gewidmet sind. Im übrigen ist ihr Unterhalt durch das
 Privatrecht geregelt.
-
-725.1
-- 26 Art. 125 Mangelhafter Unterhalt
+Art. 125 Mangelhafter Unterhalt
 1
 Wird eine Privatstrasse, die dem Gemeingebrauch gewidmet ist, nicht fachgemäss unterhalten oder beleuchtet oder befindet sie sich in einem unsauberen
 Zustand, so kann die Aufsichtsbehörde den oder die betreffenden Eigentümer
@@ -1244,7 +1259,10 @@ Nach Anhören der Gemeinden beschliesst die gemäss Artikel 17 zuständige
 Behörde hierüber.
 Art. 1282,4 Bau
 Die Bestimmungen des kantonalen Gesetzes über den öffentlichen Verkehr
-sind für den Bau und die Renovation der unter Artikel 127 erwähnten Verkehrsmittel anwendbar.
+sind für den Bau und die Renovation der unter Artikel 127 erwähnten Ver-
+
+725.1
+- 27 kehrsmittel anwendbar.
 Art. 1292 Geschäftsführung und Betriebsreglement
 1
 Der Betrieb der öffentlichen Transportmittel wird durch das zuständige Departement gewährleistet. Der Staatsrat kann ihn jedoch unter Aufsicht des
@@ -1254,9 +1272,7 @@ Die Betriebsvorschriften werden vom Staatsrat auf dem Reglementswege
 festgelegt.
 3
 Die durch die SBB gewährten Tarifermässigungen sind gültig für die durch
-
-725.1
-- 27 das vorliegende Gesetz betroffenen Luftseilbahnen und andere Seilbahnanlagen.
+das vorliegende Gesetz betroffenen Luftseilbahnen und andere Seilbahnanlagen.
 4
 Ist die Geschäftsführung der betreffenden Gemeinde oder Gemeinden mangelhaft, so kann der Staatsrat die Rücknahme des Betriebes durch das zuständige Departement anordnen.
 5
@@ -1289,7 +1305,9 @@ Art. 133 Enteignung
 1
 Die zum Bau der öffentlichen Transportmittel benötigten Rechte können
 durch Enteignung gemäss einschlägigem Gesetz und den Bestimmungen des
-1. Kapitels 6. Abschnitt erworben werden.
+
+725.1
+- 28 1. Kapitels 6. Abschnitt erworben werden.
 2
 Sie können in einem dem generellen Strassenplan oder Ausführungsprojekt
 analogen Plan vorbehalten werden.
@@ -1300,9 +1318,7 @@ Art. 134 Anwendbares Recht
 Die Bestimmungen des vorliegenden Gesetzes sind sinngemäss auf den Bau
 und den Unterhalt von öffentlichen Transportmitteln durch den Staat oder die
 Gemeinden anzuwenden, soweit es die Natur des Werkes erlaubt, und sie
-
-725.1
-- 28 nicht gegen die einschlägige Sondergesetzgebung verstossen.
+nicht gegen die einschlägige Sondergesetzgebung verstossen.
 Art. 1352 Bestehende öffentliche Transportmittel
 Die bestehenden, vom Staate aufgrund des Gesetzes vom 18. Mai 1927 betreffend den Bau von Bergstrassen oder des Strassengesetzes vom 1. Februar
 1933 an Stelle einer auszuführenden Strasse subventionierten, jedoch vom
@@ -1333,7 +1349,10 @@ Das öffentliche Eigentum darf im Rahmen seiner Zweckbestimmung und der
 geltenden Vorschriften durch jedermann unentgeltlich und ohne besondere
 Erlaubnis benutzt werden.
 2
-Der Gemeingebrauch kann allgemein verbindlichen Einschränkungen unterstellt werden.
+Der Gemeingebrauch kann allgemein verbindlichen Einschränkungen unter-
+
+725.1
+- 29 stellt werden.
 Art. 1382 Sondergebrauch
 1
 Sondergebrauch ist die Benutzung des öffentlichen Eigentums in einem den
@@ -1343,10 +1362,7 @@ Der Sondergebrauch bedarf einer Bewilligung (Art. 139) oder einer Konzession (Ar
 3
 Bewilligungen und Konzessionen können an Bedingungen geknüpft, mit
 Auflagen versehen und zeitlich befristet werden.
-
-725.1
-- 29 4
-
+4
 Bewilligungen und Konzessionen sind ohne Zustimmung der zuständigen
 Behörde nicht übertragbar, die Konzession überdies nur nach Massgabe der
 vertraglichen Bestimmungen.
@@ -1381,18 +1397,20 @@ Art. 1412 Zuständigkeit
 Die Bewilligung wird erteilt:
 a) für die Benützung des kantonalen öffentlichen Eigentums vom zuständigen
 Departement, dem die Verwaltung des Staatseigentums obliegt. Die Standortgemeinde ist anzuhören;
-b) für die Benützung des öffentlichen Eigentums der Gemeinde vom Gemeinderat.
-2
+b) für die Benützung des öffentlichen Eigentums der Gemeinde vom Ge-
+
+725.1
+- 30 meinderat.
 Unter Vorbehalt von Artikel 79 der Kantonsverfassung sowie spezialgesetzlicher Bestimmungen wird die Konzession erteilt:
 a) für die Inanspruchnahme des öffentlichen Eigentums des Kantons vom
 Staatsrat. Die Standortgemeinde ist anzuhören;
 b) für das öffentliche Eigentum der Gemeinde vom Gemeinderat.
+2
+
 Art. 1422 Verfahren
 1
 Gesuche für bewilligungs- oder konzessionspflichtige Nutzungen sind einzureichen:
-
-725.1
-- 30 a) für öffentliches Eigentum des Kantons beim hiefür zuständigen Departement;
+a) für öffentliches Eigentum des Kantons beim hiefür zuständigen Departement;
 b) für öffentliches Eigentum der Gemeinde beim Gemeinderat.
 2
 Das Gesuch hat alle für die Beurteilung notwendigen Angaben und Unterlagen zu enthalten.
@@ -1426,16 +1444,17 @@ der Verkehrsweg vorwiegend für andere Zwecke als diejenigen des Verkehrs
 benützt wird.
 3
 Aufgehoben.
-4
+
+725.1
+- 31 4
+
 Wenn jedoch der Anschluss eines Anstössers an einen öffentlichen Verkehrsweg infolge seiner Aufhebung oder Verlegung oder wegen Beseitigung
 des Seitenanschlusses wegfällt, so muss der Strasseneigentümer dem Anstösser einen anderen angemessenen Anschluss zum öffentlichen Strassennetz
 verschaffen oder, falls dies nicht möglich ist, ihn entsprechend entschädigen.
 Art. 150 Einschränkungen: a) Verkehr, Gesamtgewicht und Ausmass
 Das zuständige Departement oder die Gemeinden können ohne Entschädigung
 den Verkehr auf einem Verkehrsweg vorübergehend untersagen, sowie das
-
-725.1
-- 31 Gesamtgewicht und die Ausmasse der darauf verkehrenden Fahrzeuge einschränken, wenn die Bauarbeiten, der Zustand der Fahrbahn oder der Kunstbauten oder andere wichtige Gründe (Veranstaltungen, Unfälle und dergleichen) dies notwendig machen.
+Gesamtgewicht und die Ausmasse der darauf verkehrenden Fahrzeuge einschränken, wenn die Bauarbeiten, der Zustand der Fahrbahn oder der Kunstbauten oder andere wichtige Gründe (Veranstaltungen, Unfälle und dergleichen) dies notwendig machen.
 Art. 151 b) Fahrzeugtypen und seitliche Zufahrt
 Wo das Vorhandensein einer Sammel- oder einer andern Strasse es erlaubt,
 kann der Verkehr auf einem kantonalen Verkehrsweg bestimmten Kategorien
@@ -1465,7 +1484,10 @@ der er diese Tätigkeit auszuüben gedenkt. Die Behörde vergewissert sich, dass
 der Bewerber die moralischen und beruflichen Voraussetzungen erfüllt und ob
 das oder die Dienstfahrzeuge den Erfordernissen entsprechen.
 2
-Nur Personen im Besitze dieser Bewilligung sind berechtigt, ihr Dienstfahrzeug als «Taxi» zu bezeichnen und es mit einem Fahrtschreiber auszustatten.
+Nur Personen im Besitze dieser Bewilligung sind berechtigt, ihr Dienstfahr-
+
+725.1
+- 32 zeug als «Taxi» zu bezeichnen und es mit einem Fahrtschreiber auszustatten.
 3
 Das Parkieren von Taxis in besonders reservierten Flächen von öffentlichen
 Verkehrswegen oder Plätzen bedarf ausserdem einer gemäss Artikel 139 ausgestellten Bewilligung oder Konzession der zuständigen Behörde. Die Zahl
@@ -1473,10 +1495,7 @@ dieser Bewilligungen oder Konzessionen hängt vom verfügbaren Raum, vom
 Verkehr und von den Bedürfnissen des Publikums ab.
 4
 Im Falle der Verweigerung oder des Rückzuges der Bewilligung oder Konzession ist Artikel 233 anwendbar.
-
-725.1
-- 32 5
-
+5
 Im Rahmen dieser Vorschriften sind die Gemeinden berechtigt, eigene Reglemente zu erlassen.
 6
 Vorbehalten bleibt die Bundesgesetzgebung.
@@ -1512,7 +1531,9 @@ Die diesbezüglichen Schäden, sowie die Reparatur- und Reinigungskosten
 gehen zu Lasten des Zuwiderhandelnden.
 3
 Die Strafklage bleibt vorbehalten.
-Art. 160 Bewilligung zur Materialablagerung
+
+725.1
+- 33 Art. 160 Bewilligung zur Materialablagerung
 1
 Ablagerungen für den Bau und Unterhalt von Gebäulichkeiten und anderer
 Werke, besonders im Innern von Ortschaften, können bewilligt werden.
@@ -1523,9 +1544,7 @@ signalisiert sein.
 3
 Ausnahmsweise können vorübergehende Ablagen von Holz, usw. gestattet
 werden, wenn der Verkehrsweg, besonders in den Bergen, für den Verkehr
-
-725.1
-- 33 geschlossen ist.
+geschlossen ist.
 4
 Unerlaubte Ablagerungen müssen vom Eigentümer auf Verlangen der Behörde entfernt werden. Bei Nichtbefolgung dieses Befehls veranlasst die Behörde die Wegschaffung auf Kosten des Fehlbaren, unter Vorbehalt allfälliger
 Straffolgen.
@@ -1557,7 +1576,10 @@ in dringenden Fällen ist das zuständige Departement hie- von vorgängig in
 Kenntnis zu setzen.
 3
 In der Regel sind Leitungen und Kabel ins Strassenbankett zu verlegen.
-4
+
+725.1
+- 34 4
+
 Die Masten für elektrische sowie für Telegrafen- und Telefonleitungen sollen möglichst ausserhalb der Bankette aufgestellt werden.
 5
 Die elektrischen Linien und Leitungsdrähte haben sich mindestens sechs
@@ -1566,9 +1588,7 @@ Art. 164 Bedingungen für Bewilligungen oder Konzessionen
 1
 Die Bewilligung oder Konzession wird aufgrund eines Gesuches erteilt, dem
 ein aussagekräftiger Plan beizulegen ist. Sie bestimmt das Datum des Arbeitsbeginns und setzt die Ausführungsbedingungen fest, wie Garantieleistungen,
-
-725.1
-- 34 Haftpflichtversicherung, Signalisation und alle andern für die Sicherheit des
+Haftpflichtversicherung, Signalisation und alle andern für die Sicherheit des
 Verkehrsweges als notwendig erachteten Massnahmen.
 2
 Die Kosten des Werkes sowie diejenigen der Wiederinstandstellung der
@@ -1602,12 +1622,15 @@ zerstören, zu beschädigen oder zu entfernen.
 
 2. Kapitel: An öffentliche Verkehrswege angrenzendes Gebiet
 1. Abschnitt: Mauern, Zäune, Pflanzungen usw.
-Art. 1662 M auern und Zäune: a) Abstand und Höhe
+Art. 1662 Mauern und Zäune: a) Abstand und Höhe
 1
 Die Mauern und Abschrankungen dürfen nur in einem Abstand von mindestens 1,20 m vom Fahrbahnrand der kantonalen Verkehrswege und in einem
 solchen von 60 cm von den übrigen Verkehrswegen erstellt, wiedererstellt
 oder erhöht werden.
-2
+
+725.1
+- 35 2
+
 Für die Mauern und die Zäune, welche kantonale oder kommunale Verkehrswege innerorts einsäumen, können diese Mindestabstände mittels Gemeindereglementen ausgedehnt werden.
 3
 Innerhalb der mit Bauverbot belegten Zone längs der Verkehrswege beträgt
@@ -1617,9 +1640,7 @@ Diese Höhe bemisst sich jeweils vom Fahrbahn-, Gehsteigrand oder vom
 Rand der Radpiste aus.
 5
 Ausnahmen können durch die zuständige Behörde bewilligt werden.
-
-725.1
-- 35 Art. 167 b) Unterhalt
+Art. 167 b) Unterhalt
 1
 Ist eine Mauer oder Einfriedung längs eines öffentlichen Verkehrsweges in
 schlechtem Zustand, so kann die Aufsichtsbehörde nach vorausgegangener
@@ -1659,7 +1680,9 @@ nicht übersteigt bei einem Abstand von weniger als 2 m vom Strassenrand.
 Diese Höhen bemessen sich vom Niveau des Fahrbahnrandes aus.
 Art. 170 Besondere Fälle
 In Kurven, Kreuzungen, und ganz allgemein bei ungenügender Übersicht
-kann die Behörde die Art der Einfriedung vorschreiben und für die Mauern,
+
+725.1
+- 36 kann die Behörde die Art der Einfriedung vorschreiben und für die Mauern,
 Einfriedungen und Lebhäge die vorgenannten Höhen herabsetzen und die
 Mindestdistanzen vergrössern.
 Art. 1712 Baumgärten: a) Abstand
@@ -1669,11 +1692,8 @@ Ebene kein Fruchtbaum näher als 3 m, längs der Gebirgsstrassen näher als 2 m
 vom Strassenbord entfernt gepflanzt werden, und kein Waldbaum (Nuss- und
 Kastanienbäume inbegriffen) näher als 5 m. Für die Spaliere, kurzstämmigen
 Bäume und Sträucher beträgt die vorgeschriebene Distanz 2 m.
-
-725.1
-- 36 2
-
-In Kurven, Kreuzungen und im allgemeinen bei ungenügender Übersicht
+2
+In Kurven, Kreuzungen und im allge meinen bei ungenügender Übersicht
 kann die Aufsichtsbehörde grössere Distanzen verlangen und das Fällen der
 zu nahen Bäume anordnen. In diesem Falle hat der Eigentümer Anrecht auf
 eine Entschädigung. Kommt keine Einigung zustande, so wird sie auf dem
@@ -1701,7 +1721,10 @@ b) Holz in der Nähe eines Verkehrsweges zu fällen und zu verarbeiten, wenn
 diesem oder dem Verkehr daraus eine Gefahr erwächst.
 Art. 175 Verschiedene Einrichtungen
 In der Nähe der öffentlichen Verkehrswege dürfen keinerlei Einrichtungen
-oder Gegenstände angebracht werden, deren Bestimmung, Aussehen, Bewegung, Lärm oder Ausdünstung den Verkehr stören, die Passanten belästigen
+oder Gegenstände angebracht werden, deren Bestimmung, Aussehen, Bewe-
+
+725.1
+- 37 gung, Lärm oder Ausdünstung den Verkehr stören, die Passanten belästigen
 oder Pferde oder andere Zugtiere erschrecken könnten. Bienenstöcke gehören
 zu den obenerwähnten Einrichtungen.
 Art. 176 Brunnen, Misthöfe, Teiche usw.
@@ -1709,10 +1732,7 @@ Art. 176 Brunnen, Misthöfe, Teiche usw.
 Das Anlegen von Misthöfen, Jauche- und Abortgruben, das Schaffen von
 Tümpeln und Teichen in der mit Bauverbot belegten Zone längs der öffentlichen Verkehrswege sind verboten.
 2
-Die bereits vorhandenen Misthöfe und Gruben sind abzudichten und in diesem Zustande zu erhalten. Sie sind so auszubauen, dass sie weder die Ver-
-
-725.1
-- 37 kehrswege noch ihre Benützer beeinträchtigen.
+Die bereits vorhandenen Misthöfe und Gruben sind abzudichten und in diesem Zustande zu erhalten. Sie sind so auszubauen, dass sie weder die Verkehrswege noch ihre Benützer beeinträchtigen.
 3
 Tümpel und Teiche sind durch einen Schutzzaun von 1,20 m Höhe gegen
 den Verkehrsweg hin abzuschranken.
@@ -1751,17 +1771,16 @@ sowie mit einem ausserhalb des Streifens und des Verkehrsweges befindlichen
 Parkraum für Fahrzeuge zu versehen.
 2
 Artikel 177, Absatz 3 ist sinngemäss anwendbar.
-Art. 179 Verkaufsstände
+
+725.1
+- 38 Art. 179 Verkaufsstände
 Die Errichtung von Verkaufsständen am Rand solcher Strassen ohne besondere Anlagen für das Abstellen der Fahrzeuge ist untersagt.
 Art. 180 Zuständigkeitsvorbehalt
 1
 Die weiteren Bestimmungen betreffend die Errichtung von Tankstellen, Warenautomaten, Verkaufsständen, usw. längs der öffentlichen Verkehrswege
 werden, namentlich was den Abstand vom Strassenbord und ihre Gestaltung
 betrifft, auf dem Verordnungswege durch den Staatsrat erlassen.
-
-725.1
-- 38 2
-
+2
 Im Rahmen der kantonalen Bestimmungen können die Gemeinden ihre eigenen Reglemente erlassen.
 3
 Nötigenfalls werden die Bedingungen der Bewilligung von Fall zu Fall nach
@@ -1800,16 +1819,15 @@ die doppelte Breite ihrer Höhe haben.
 Aushübe im Abstand von weniger als 6 m von der Strassengrenze müssen
 zum Schutze des Verkehrs und zur Vermeidung von Unfällen während der
 Arbeiten mit Abschrankungen versehen werden.
-Art. 185 Unterirdischer Aushub
+
+725.1
+- 39 Art. 185 Unterirdischer Aushub
 Unterirdische Aushubarbeiten innerhalb einer horizontalen Entfernung von
 50 m von der Strassengrenze bedürfen einer Bewilligung.
 Art. 186 Bauten und Installationen am Strassenrand
 1
 Am Strassenrand müssen neue Bauten, sowie Mauern, Sockel, Umzäunungen, Keller, Leitungen und dergleichen so ausgeführt werden, dass sie dem
-Erddruck und denjenigen des Verkehrs und des Strassenunterhaltes, insbeson-
-
-725.1
-- 39 dere auch den Auswirkungen der Schneeräumung standhalten.
+Erddruck und denjenigen des Verkehrs und des Strassenunterhaltes, insbesondere auch den Auswirkungen der Schneeräumung standhalten.
 2
 Die längs der öffentlichen Verkehrswege befindlichen Bauten und Anlagen
 sind so zu unterhalten, dass sie keine Gefahr für den Verkehrsweg und den
@@ -1845,7 +1863,10 @@ Art. 190 Dachwasser
 1
 Das Dachwasser muss mittels Dachtraufen und Fallröhren bis auf den Grund
 abgeleitet werden.
-2
+
+725.1
+- 40 2
+
 Die Behörde kann nach schriftlicher Mahnung das Anbringen der Traufen
 und Fallröhren auf Kosten des Eigentümers anordnen.
 Art. 191 Zuleitung des Abwassers
@@ -1853,9 +1874,7 @@ Die Zuleitung von Abwasser, Dach- und Vorplatzwasser in eine Strassenentwässeru
 Art. 1922 Druckleitungen und Berieselungsanlagen
 1
 Die Bewässerungskanäle und andere Bewässerungsanlagen längs der Verkehrswege müssen so unterhalten werden, dass sie am Verkehrsweg keinen
-
-725.1
-- 40 Schaden verursachen und den Verkehr nicht stören.
+Schaden verursachen und den Verkehr nicht stören.
 2
 Die zuständige Behörde kann die Versetzung dieser Kanäle verlangen und
 alle Massnahmen ergreifen.
@@ -1888,7 +1907,10 @@ Entwässerungsschalen, Rinnen, Sickergräben oder Durchlässe erfolgt.
 Im Falle nennenswerter Schäden und, falls daraus keine unverhältnismässigen Kosten entstehen, können die Eigentümer auf Kosten des Werkes die Errichtung einer Wasserleitung durch ihr Grundstück verlangen.
 3
 Der vom Verkehrsweg weggeräumte Schnee muss ebenfalls vom Nachbargrundstück aufgenommen werden.
-4
+
+725.1
+- 41 4
+
 Vorbehalten bleibt bei Eintritt eines nennenswerten Schadens der Anspruch
 der Eigentümer auf Entschädigung.
 Art. 197 Abzugskanäle auf privaten Grundstücken
@@ -1897,9 +1919,7 @@ Anstösser müssen die Durchleitungen durch ihre Grundstücke zur Ableitung
 des Wassers vom Verkehrsweg gegen volle Entschädigung dulden. Vorbehalten bleiben die bestehenden Vereinbarungen und Verpflichtungen.
 2
 Solche Einrichtungen bilden Bestandteil des Verkehrsweges.
-
-725.1
-- 41 Art. 1982 Künstliche Strassenentwässerung
+Art. 1982 Künstliche Strassenentwässerung
 1
 Der Strasseneigentümer hat das Strassenwasser in Entwässerungsanlagen zu
 fassen und wegzuleiten, wenn:
@@ -1929,14 +1949,16 @@ genehmigten Plan einzutragen.
 Die Baulinien müssen nicht parallel zum Verkehrsweg verlaufen. Bei ihrer
 Aufstellung ist besonders auf die Verkehrssicherheit, die Wohnhygiene sowie
 auf die Möglichkeit einer späteren Strassenverbreiterung Rücksicht zu nehmen.
-Art. 2002 Baulinienabstände
+Art. 2002,6 Baulinienabstände
 1
 Für die Nationalstrassen wird der Baulinienabstand gemäss dem einschlägigen Bundesgesetz und den eidgenössischen und kantonalen Ausführungsbestimmungen bestimmt.
 2
-Für die kantonalen Hauptstrassen in der Ebene und für die als Hauptstrassen
-vom Bund subventionierten Bergstrassen beträgt der Abstand für zweispurige
-Strassen grundsätzlich 30 m und grundsätzlich 40 m für drei- oder vierspurige
-Strassen.
+Für die kantonalen Hauptstrassen in der Ebene und im Gebirge, die zu dem
+
+725.1
+- 42 vom Bund festgelegten Ergänzungsnetz gehören, beträgt der Abstand für
+zweispurige Strassen grundsätzlich 30 m und für drei- oder vierspurig gebaute
+oder geplante Strassen grundsätzlich 40.
 3
 Für die andern Bergstrassen beträgt der Abstand, im allgemeinen nicht weniger als 18 m, wenn sie zweispurig sind und 20 m, wenn sie als dreispurige
 Verkehrswege geplant oder ausgebaut sind.
@@ -1945,9 +1967,7 @@ Für die Nebenstrassen in der Ebene gilt grundsätzlich ein Abstand von 16 m
 und für die Nebenstrassen im Gebirge ein solcher von 12 m.
 5
 Für die befahrbaren Gemeindestrassen werden die Baulinien von Fall zu Fall
-
-725.1
-- 42 entsprechend der Verkehrsdichte und den örtlichen Verhältnissen bestimmt.
+entsprechend der Verkehrsdichte und den örtlichen Verhältnissen bestimmt.
 6
 Dasselbe gilt für Radwege und -streifen, die ausserhalb der Schutzzone des
 Verkehrsweges liegen.
@@ -1985,7 +2005,9 @@ Fehlen reglementarische Vorschriften, so beträgt er für Verkehrswege mit
 Motorfahrzeugverkehr 2 m vom Fahrbahn- oder Gehsteigrand und 1,50 m für
 Radwege und -streifen, die sich nicht in der Schutzzone des Verkehrsweges
 befinden.
-Art. 204 Anordnung der Gebäude
+
+725.1
+- 43 Art. 204 Anordnung der Gebäude
 Die Front der Gebäude soll der Baulinie und beim Fehlen einer solchen, der
 Fahrbahnachse möglichst parallel verlaufen.
 Art. 2052 Garagen, Reparaturwerkstätten und Karosserien
@@ -1994,9 +2016,7 @@ Der Mindestabstand einer Garage, deren Eingang gegen die Strasse führt,
 beträgt fünf Meter vom Fahrbahn- resp. Gehsteigrand. Längs einer Bergstrasse, wo das Gelände stark fällt, kann diese Distanz auf 4 m reduziert werden.
 Befindet sich der Garageausgang rechtwinklig zur Strasse und übersteigt seine
 Tiefe 5 m, so erhöht sich der gesetzliche Abstand entsprechend bis auf 11 m,
-
-725.1
-- 43 sofern nicht besondere Verhältnisse eine andere gleichwertige Lösung rechtfertigen.
+sofern nicht besondere Verhältnisse eine andere gleichwertige Lösung rechtfertigen.
 2
 Der Mindestabstand zwischen einer Reparaturwerkstätte (Garage) oder einer
 Karosserie bis zum Fahrbahn- bzw. Gehsteigrand beträgt längs der kantonalen
@@ -2030,15 +2050,15 @@ e) für leichte Bauten wie Kioske, Gartenhäuschen und dergleichen.
 2
 Die Bewilligung zu diesen Einrichtungen und Anlagen wird jedoch lediglich
 auf Zusehen hin erteilt. Wenn die Verkehrssicherheit es erheischt oder wenn
-innerhalb der Bauverbotszone Landerwerb zur Strassenverbreiterung oder zur
+
+725.1
+- 44 innerhalb der Bauverbotszone Landerwerb zur Strassenverbreiterung oder zur
 Anlage von Fusswegen notwendig wird, so müssen die erwähnten Bauten und
 Anlagen auf Kosten des Eigentümers entweder den neuen Verhältnissen angepasst oder entfernt werden.
 Art. 209 c) Gemeindereglement
 Die Gemeinden können in bezug auf ihre eigenen Verkehrswege auf dem
 Reglementswege von den Vorschriften der Artikel 207 und 208 abweichen.
-
-725.1
-- 44 Art. 210 Baubewilligung: a) Kompetenz des Departementes
+Art. 210 Baubewilligung: a) Kompetenz des Departementes
 1
 Keine Baute oder Anlage irgendwelcher Art kann ohne Bewilligung des zuständigen Departementes näher als 30 m von einer kantonalen Strasse oder
 einer seiner Aufsicht unterstellten Privatstrasse (Art. 229, Abs. 1) und näher
@@ -2072,7 +2092,9 @@ widerruflich.
 Art. 213 Bewilligung
 Die Erstellung neuer und die wesentliche Veränderung bestehender Zufahrten
 zu einem öffentlichen Verkehrsweg bedürfen einer Bewilligung.
-Art. 214 Vorschriften für die Erstellung
+
+725.1
+- 45 Art. 214 Vorschriften für die Erstellung
 1
 Die Zufahrten sind gemäss den technischen Anforderungen und nach den
 Weisungen der Aufsichtsbehörde so anzulegen, dass durch ihre Lage und ihre
@@ -2081,9 +2103,7 @@ noch wesentlich behindert wird. Sie sollen gut unterbaut und wenn nötig mit
 einem Belag versehen sein.
 2
 In der Regel dürfen Garageausfahrten auf öffentliche Verkehrswege ein Gefälle von höchstens 15 Prozent aufweisen. Ihr Anschluss an den Strassenrand
-
-725.1
-- 45 muss auf mindestens 3 m und jener an den Gehsteigrand auf mindestens 1 m
+muss auf mindestens 3 m und jener an den Gehsteigrand auf mindestens 1 m
 horizontal verlaufen. Sofern es die Verkehrssicherheit verlangt, muss die horizontale Strecke noch länger sein. Die Sicht ist in der Regel nach beiden Seiten
 bis auf eine Entfernung von 3 m von der Fahrbahn unter einem Winkel von 45
 Grad freizuhalten.
@@ -2115,18 +2135,16 @@ Art. 217 c) Ausnahmen
 1
 Ausnahmen können aus triftigen Gründen bewilligt werden, namentlich
 wenn die Erstellung eines den gesetzlichen Vorschriften entsprechenden Abstellplatzes oder einer Zufahrt materiell unmöglich ist oder für den Eigentümer übermässige Kosten zur Folge hätte, ohne dass man billigerweise von ihm
-verlangen könnte, sein Grundstück entgegen seinem Wunsch zu Zwecken zu
+
+725.1
+- 46 verlangen könnte, sein Grundstück entgegen seinem Wunsch zu Zwecken zu
 benützen, die einen weniger bedeutenden Abstellplatz benötigen würden.
 2
 Die Artikel 220 und 221 bleiben vorbehalten.
 Art. 218 Ausmasse, Lage, Ausbau
 Die Strassenaufsichtsbehörde bestimmt nach Massgabe der Verkehrsbedürfnisse und der einschlägigen Vorschriften Lage, Grösse und Ausgestaltung der
 Abstellplätze und Zufahrten.
-
-725.1
-- 46 2
-
-Art. 219 Hilfslösungen a) Abstellplätze auf fremdem Grundstück
+Art. 2192 Hilfslösungen a) Abstellplätze auf fremdem Grundstück
 1
 Der Eigentümer kann seiner Pflicht, Abstell- und Wendeplätze auf Privatboden zu erstellen auch genügen, indem er sie auf fremden Grundstücken errichten lässt oder sich an der Schaffung gemeinsamer Abstellflächen beteiligt,
 dies jedoch unter der Bedingung, dass sie nicht zu weit von seinem Grundstück entfernt sind und die Berechtigten sie zu jeder Zeit benützen können.
@@ -2164,7 +2182,9 @@ Die Gemeinden können auf dem Reglementswege bestimmen, dass die Bauherrschaft, 
 eine angemessene, zweckgebundene Ersatzabgabe zu leisten hat.
 2
 Die Höhe der Abgabe richtet sich:
-a) nach den durchschnittlichen Kosten privater Plätze im entsprechenden
+
+725.1
+- 47 a) nach den durchschnittlichen Kosten privater Plätze im entsprechenden
 Gebiet;
 b) danach, ob die privaten Plätze offen oder gedeckt angelegt werden könnten
 oder müssten;
@@ -2172,9 +2192,7 @@ c) nach den Wertverlusten, die für das pflichtige Grundstück ohne angemessene 
 d) nach der Lage des pflichtigen Grundstückes zu einer bestehenden oder
 vorgesehenen öffentlichen Anlage und deren Art;
 e) nach den mutmasslichen Einnahmen des Gemeinwesens.
-
-725.1
-- 47 Art. 2222
+Art. 2222
 
 Gewährleistung für die Erhaltung der Zweckbestimmung
 der Parkräume
@@ -2210,7 +2228,9 @@ Art. 2262 Materielle Enteignung
 1
 Die öffentlich-rechtlichen Eigentumsbeschränkungen, die sich aus diesem
 Gesetz und den sich darauf stützenden Erlassen und Verfügungen ergeben,
-begründen Anspruch auf volle Entschädigung:
+
+725.1
+- 48 begründen Anspruch auf volle Entschädigung:
 a) wenn sie in ihrer Wirkung einer Enteignung gleichkommen;
 b) wenn ein solcher Anspruch im Gesetz ausdrücklich vorgesehen ist.
 2
@@ -2220,12 +2240,9 @@ Für die Berechnung der Entschädigung sind die Verhältnisse im Zeitpunkt
 des Eintritts der Rechtskraft der Eigentumsbeschränkung massgebend. Dieser
 Stichtag ist auch ausschlaggebend für die Anmeldung und Verzinsung der
 Entschädigungsforderung.
-
-725.1
-- 48 4
-
+4
 Entschädigungsansprüche sind an die Schatzungskommission zu richten. Im
-Übrigen sind die Grundsätze der formellen Enteignung anwendbar.
+übrigen sind die Grundsätze der formellen Enteignung anwendbar.
 Art. 2272 Verjährung
 Enteignungsrechtliche Entschädigungsansprüche verjähren nach Ablauf von
 fünf Jahren seit Eintritt der Rechtskraft der Eigentumsbeschränkung, spätestens aber zehn Jahre nach ihrer Entstehung.
@@ -2255,16 +2272,17 @@ Art. 2302 Aufgaben der Behörden
 Die für den Neubau, den Ausbau, die Korrektion, den Unterhalt und die Aufsicht der öffentlichen Verkehrswege zuständigen Behörden sorgen dafür, dass
 dieselben so gebaut, unterhalten und benützt werden, dass dem Verkehrsweg
 und dem Verkehr keine Gefahren erwachsen.
-2
+
+725.1
+- 49 2
+
 Der Artikel 141 gilt für die Erteilung der im vorliegenden Gesetz vorgesehenen Bewilligungen und Konzessionen.
 3
 Kommt eine Gemeinde ihren Verpflichtungen nicht nach, so kann das zuständige Departement, unter Vorbehalt der Beschwerde an den Staatsrat, die
 erforderlichen Massnahmen anordnen und sie nötigenfalls selbst ergreifen.
 4
 Die seitens der Gemeinden im Widerspruch zum vorliegenden Gesetz erteilten Bewilligungen können vom Staatsrat auf Ersuchen des zuständigen Departementes sowie auf Beschwerde jedes Betroffenen aufgehoben werden.
-
-725.1
-- 49 Art. 2312 Strassenbaupolizei
+Art. 2312 Strassenbaupolizei
 Die vereidigten Kantons- und Gemeindepolizisten und die Strassenwärter
 haben auf dem Dienstwege bei Verstössen gegen das vorliegende Gesetz
 Strafanzeige zu erstatten.
@@ -2301,18 +2319,17 @@ Art. 234 Massnahmen
 1
 Kommen Gemeinden oder Privatpersonen einer Verfügung nicht nach, die
 aufgrund dieses Gesetzes oder seiner Vollziehungsvorschriften ergangen ist,
-so trifft die Aufsichtsbehörde die nötigen Massnahmen an Stelle und auf Kosten der Säumigen (Ersatzvornahme).
+so trifft die Aufsichtsbehörde die nötigen Massnahmen an Stelle und auf Kos-
+
+725.1
+- 50 ten der Säumigen (Ersatzvornahme).
 2
 Liegt Gefahr im Verzug, so sind die getroffenen Verfügungen sofort vollstreckbar, andernfalls erst nach unbenütztem Ablauf der Beschwerdefrist.
 3
 Rechtskräftige Verfügungen sind auch für Rechtsnachfolger von Grundeigentümern oder Betriebsinhabern verbindlich.
 4
 Die Gemeindebehörde kann sich zur Vollstreckung ihrer Verfügungen nötigenfalls an das zuständige Departement wenden.
-
-725.1
-- 50 2
-
-Art. 235 Strafbestimmungen
+Art. 2352 Strafbestimmungen
 1
 Widerhandlungen gegen das vorliegende Gesetz, gegen die sich hierauf beziehenden Ausführungsbestimmungen und Gemeindereglemente sowie Übertretungen gegen erteilte Bewilligungen und getroffene Verfügungen werden
 kraft vorliegenden Gesetzes mit Bussen bis zu 100 000 Franken und, in
@@ -2349,7 +2366,9 @@ Widerhandlungen und Strafen verjähren in drei Jahren seit Erkennbarkeit.
 Die absolute Verjährung tritt nach fünf Jahren ein.
 Art. 2382
 Aufgehoben.
-Art. 2392 Schäden
+
+725.1
+- 51 Art. 2392 Schäden
 1
 Die Schäden werden, wenn nötig nach Durchführung einer Expertise durch
 die für die Beurteilung der Übertretung zuständige Behörde festgestellt.
@@ -2360,9 +2379,7 @@ Art. 2402 Verfahren
 Die Anzeigen werden im Doppel der zuständigen Aufsichtsbehörde überwiesen.
 2
 Diese benachrichtigt den Fehlbaren und fordert ihn auf, seine Einwände innert 14 Tagen geltend zu machen. Sie führt die Untersuchung durch, verhört
-
-725.1
-- 51 die von ihr zuvor vereidigten Zeugen und setzt, wenn nötig nach Anordnung
+die von ihr zuvor vereidigten Zeugen und setzt, wenn nötig nach Anordnung
 einer Expertise, die Höhe der Schäden fest. Die Zeugen werden nach Massgabe des Dekretes vom 17. November 1977 betreffend den Tarif der Kosten und
 Entschädigungen in Verwaltungssachen entschädigt. Die Verfahrenskosten
 hat der Zuwiderhandelnde zu tragen. Sind mehrere Schuldige vorhanden, so
@@ -2394,7 +2411,9 @@ Instruktionsorgan bezeichnet.
 2
 Dem Enteignungsgesuch sind beizulegen:
 a) ein Erläuterungsbericht über Art, Zweck und Nutzung des geplanten Werkes;
-b) die Pläne, aus denen Umfang und Lage des Werkes ersichtlich sind;
+
+725.1
+- 52 b) die Pläne, aus denen Umfang und Lage des Werkes ersichtlich sind;
 c) der Landerwerbsplan, aus dem hervorgeht, welche Grundstücke vom Enteigner beansprucht werden;
 d) die Liste der Grundeigentümer, der Dienstbarkeitsberechtigten und der
 Inhaber von vorgemerkten persönlichen Rechten, soweit diese aus dem
@@ -2402,10 +2421,7 @@ Grundbuch ersichtlich sind;
 e) eine summarische Kostenschätzung des Werkes und der Ent- scheid bezüglich des Werkes und seine Finanzierung.
 3
 Das Instruktionsorgan kann die Absteckung, Profile, Modelle, usw. verlangen, welche den Umfang des Enteignungsrechtes näher bezeichnen.
-
-725.1
-- 52 4
-
+4
 Nach Abschluss der öffentlichen Vernehmlassung entscheidet der Staatsrat
 über das Enteignungsgesuch und über die Einsprachen. Er entscheidet zugleich über den Umfang des Enteignungsrechtes.
 5
@@ -2416,7 +2432,8 @@ Beschlusses bilden.
 Der Enteignungsbeschluss des Staatsrates kann innert 30 Tagen seit der Eröffnung mit Verwaltungsgerichtsbeschwerde ans Kantonsgericht weitergezogen werden.»
 b) Artikel 29 des Gesetzes vom 24. Juni 1980 über die Geschäftsführung und
 den Finanzhaushalt des Kantons und deren Kontrolle wird wie folgt abgeändert:
-«1 Soweit Ausgaben ohne gesetzliche Grundlage gemäss Artikel 3 dieses Gesetzes nicht der Volksabstimmung unterliegen, werden sie vom Grossen Rat
+1
+« Soweit Ausgaben ohne gesetzliche Grundlage gemäss Artikel 3 dieses Gesetzes nicht der Volksabstimmung unterliegen, werden sie vom Grossen Rat
 beschlossen und mit dem Voranschlag genehmigt.
 2
 Die aufgrund von Gesetzesbestimmungen an den Staatsrat delegierte Ausgabenkompetenz für einen Objektkredit wird einheitlich auf einen Betrag von
@@ -2431,7 +2448,6 @@ Er kann namentlich die technischen Vorschriften in diesem Gesetz abändern
 oder anpassen.
 Art. 2472,3 Übergangsbestimmungen
 1
-
 Die beim Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 bereits
 geplanten Verkehrswege können nach bisherigem Recht ausgeführt werden,
 wenn dafür ein rechtskräftiger Strassenplan besteht.
@@ -2441,17 +2457,17 @@ Enteignungsverfahren, die vor dem Inkrafttreten der Gesetzesrevision vom
 geführt.
 3
 Enteignungsrechte, welche mehr als fünf Jahre vor Inkrafttreten der Gesetzesrevision vom 2. Oktober 1991 verliehen wurden und für welche das Schatzungsverfahren nicht eingeleitet und fortgesetzt worden ist, sind verwirkt.
-4
+
+725.1
+- 53 4
+
 Dekrete und Beschlüsse betreffend den Neubau, die Korrektion und den
 Ausbau klassierter Verkehrswege bleiben in Kraft, solange sie rechtsgültig
 sind. Dagegen finden die Vorschriften über die Kostenverteilung betreffend
 den Neubau, die Korrektion und den Ausbau der kantonalen öffentlichen Verkehrswege im Zeitpunkt des Inkrafttretens der Revision des Strassengesetzes
 vom 11. Februar 1998 Anwendung, mit Ausnahme der Dekrete und Beschlüsse, welche vor dem 1. Januar 1993 erlassen und mit den Arbeiten noch nicht
 begonnen wurde.
-
-725.1
-- 53 5
-
+5
 Auf Entschädigungsforderungen, die sich aus materieller Enteignung ergeben, findet die Gesetzesrevision Anwendung, auch wenn der Eintritt der die
 Enteignung begründenden Eigentumsbeschränkung vor ihrem Inkrafttreten
 erfolgt.
@@ -2459,36 +2475,11 @@ So angenommen in zweiter Lesung in der Sitzung vom 3. September 1965.
 Der Präsident des Grossen Rates: A. Copt
 Die Schriftführer: H. Parchet, Dr. W. Perrig
 Titel und Änderungen
+Strassengesetz vom 5. September 1965
 
 Publikation
 
 In Kraft
-
-Strassengesetz vom 5. September 1965
-1
-Grundeigentümerbeitragsdekret vom 15. November 1988: a.: Art.72-75, 77-79
-2
-Änderung vom 2. Oktober 1991: n.W .: Art. 1-5,
-11, 12, 14-26, 29, 30, 33-36, 38, 39, 41-50, 52-55,
-58, 62-71, 76, 80, 84-87, 99, 100, 103, 106, 109,
-112, 114-116, 123, 127-129, 131, 135-143, 149,
-156, 158, 162, 166, 168, 169, 171, 178, 181, 189,
-192, 193, 198, 200, 205, 207, 219, 220, 225-228,
-230-232, 235-237, 240, 244-247; n.: Art. 2bis,
-9bis, 9ter, 28bis, 72, 221bis, 227bis; a.: Art. 10,
-13, 37, 40, 51, 56, 57, 59-61, 82, 88-97, 111, 113,
-122, 144-148, 155, 157, 222 Abs. 2, 233 Abs 2,
-238, 239 Abs. 2, 241-243
-3
-Änderung vom 11. Februar 1998: n.W.: Art. 17,
-18, 87, 106, 107, 112, 115, 131, 247; n.: Art. 88,
-89; a.: Art. 114
-4
-G über den öffentlichen Verkehr vom 28. September 1998: n.W.: Art. 128, 136
-5
-Änderung vom 6. Dezember 2006: n.W.: Art.
-9ter
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 GS/VS 1965, 231
 
@@ -2513,3 +2504,37 @@ GS/VS 1999, 6
 Abl. Nr. 17/2006
 
 1.5.2006
+
+Abl. Nr. 52/2007
+
+1.1.2008
+
+1
+
+Grundeigentümerbeitragsdekret vom 15. November 1988: a.: Art.72-75, 77-79
+2
+Änderung vom 2. Oktober 1991: n.W .: Art. 1-5,
+11, 12, 14-26, 29, 30, 33-36, 38, 39, 41-50, 52-55,
+58, 62-71, 76, 80, 84-87, 99, 100, 103, 106, 109,
+112, 114-116, 123, 127-129, 131, 135-143, 149,
+156, 158, 162, 166, 168, 169, 171, 178, 181, 189,
+192, 193, 198, 200, 205, 207, 219, 220, 225-228,
+230-232, 235-237, 240, 244-247; n.: Art. 2bis,
+9bis, 9ter, 28bis, 72, 221bis, 227bis; a.: Art. 10,
+13, 37, 40, 51, 56, 57, 59-61, 82, 88-97, 111, 113,
+122, 144-148, 155, 157, 222 Abs. 2, 233 Abs 2,
+238, 239 Abs. 2, 241-243
+3
+Änderung vom 11. Februar 1998: n.W.: Art. 17,
+18, 87, 106, 107, 112, 115, 131, 247; n.: Art. 88,
+89; a.: Art. 114
+4
+G über den öffentlichen Verkehr vom 28. September 1998: n.W.: Art. 128, 136
+5
+Änderung vom 6. Dezember 2006: n.W.: Art.
+9ter
+6
+Änderung vom 13. September 2007: n.W.: Art.
+16, 17, 80, 87, 111, 112, 200 (gültig bis
+31.12.2010)
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
