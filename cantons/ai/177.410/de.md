@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "177.410"
 title: "Verordnung über die Honorare der Anwälte"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4987/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/4988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1359"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 177.410
@@ -54,13 +54,13 @@ Art. 3
 Vom Honorar nach dieser Honorarordnung kann abgewichen werden, soweit dieses
 in einem krassen Missverhältnis zu den Bemühungen des Rechtsanwalts steht.
 
-1 Mit Revisionen vom 23. Juni 2003 und 20. November 2006.
+1 Mit Revisionen vom 23. Juni 2003, 20. November 2006 und 26. November 2007.
 2 Titel und Ingress abgeändert durch GrRB vom 23. Juni 2003.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Abweichungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 177.410
 
@@ -136,7 +136,7 @@ e) über 100'000.— bis 500'000.—
 f) über 500'000.— bis 1'000'000.—
 12'600.— + 2,6 % des Streitwertes
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 177.410
 
@@ -197,7 +197,7 @@ bemessen.
 
 Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 177.410
 
@@ -263,7 +263,7 @@ Es kann zur Berücksichtigung besonderer Umstände um bis zu einem Viertel unter
 2 Abs. 2 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 3 Abs. 3 ergänzt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 177.410
@@ -275,14 +275,14 @@ a) über Fr. 250'000.— auf Fr. 300.—;
 b) über Fr. 500'000.— auf Fr. 350.—;
 c) über Fr. 1'000'000.— auf Fr. 400.—.
 4. Unentgeltliche Rechtspflege oder amtliche Verteidigung
-Art. 21
-Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung wird das Honorar um
-einen Fünftel herabgesetzt.
+Art. 21 1
+Bei unentgeltlicher Rechtspflege oder amtlicher Verteidigung beträgt das Honorar
+Fr. 170.— je Stunde plus Mehrwertsteuer.
 
 Allgemeiner
 Grundsatz
 
-Art. 22 1
+Art. 22 2
 1
 
 Das Honorar des unentgeltlichen Vertreters in Ehe-, Familien- und Verwandtschaftssachen und des amtlichen Verteidigers wird grundsätzlich als Pauschale
@@ -316,12 +316,13 @@ Obsiegen
 Art. 24
 Der unentgeltliche Vertreter und der amtliche Verteidiger dürfen von ihrem Mandanten kein zusätzliches Honorar fordern.
 
-1 Abs. 4 angefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
+1 Abgeändert durch GrRB vom 22. Oktober 2007 (Inkrafttreten: 1. Januar 2008).
+2 Abs. 4 angefügt durch GrRB vom 20. November 2006 (Inkrafttreten: 1. Januar 2007).
 
 Anspruch gegenüber dem
 Mandanten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 177.410
 
@@ -390,7 +391,7 @@ Versand-, Fernmelde- und Kopierkosten können pauschal mit vier Prozent des Hono
 Soweit Untersuchungs- oder Parteiakten einen ausserordentlichen Umfang haben,
 können zusätzliche Kopierkosten berechnet werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
 177.410
