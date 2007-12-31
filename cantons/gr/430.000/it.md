@@ -1,539 +1,786 @@
 ---
 jurisdiction: "GR"
 number: "430.000"
-title: "Gesetz über die Berufsbildung im Kanton Graubünden"
+title: "Gesetz über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "it"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/46749/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/46755/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
 
-430.000 Legge sulla formazione professionale del Cantone dei Grigioni (Legge cantonale sulla formazione
-professionale)
-accettata dal Popolo il 6 giugno 1982 1
+430.000 Legge sulla formazione professionale e sulle offerte di formazione continua (LFPFC)
+del 17 aprile 2007
+Il Gran Consiglio del Cantone dei Grigioni,
+visto l'art. 31 della Costituzione cantonale 1 ,
+visto il messaggio del Governo del 9 gennaio 2007 2 ,
+decide 3 :
 I.
-
-Campo di validità
-
 Art.
 
+Disposizioni generali
 1
 
-Campo di validità
+Oggetto, campo d'applicazione
 
-1 La presente legge disciplina, attuando e completando la legislazione federale sulla formazione professionale: 2
+1 La presente legge disciplina l'esecuzione della legislazione federale in materia di formazione professionale secondo gli
 
-a)
+obiettivi di quest'ultima e in singoli settori l'esecuzione della legislazione in materia di scuole universitarie.
+2 Essa stabilisce i presupposti per il riconoscimento cantonale di formazioni e di diplomi scolastici e professionali che non
 
-l'orientamento professionale;
-
-b)
-
-la creazione e la promozione di istituzioni di passaggio dalla scuola popolare alla formazione professionale;
-
-c)
-
-la formazione professionale di base per le professioni soggette alla legge federale e il perfezionamento
-professionale.
-
-2 Il Governo può estendere il campo di validità della legge o determinate parti di essa a professioni non soggette alla
-
-legge sulla formazione professionale. Esso può emanare per tali professioni delle norme di formazione e d'esame.
-1bis 3
-
+sono assoggettati alla legislazione federale in materia di formazione professionale o di scuole universitarie.
 Art.
 
-Parificazione dei sessi
+2
 
-Le designazioni di persone, funzioni e professioni nella presente legge si riferiscono ad ambedue i sessi, nella misura in
-cui dal senso della legge non risulti altrimenti.
-II.
+Riconoscimento cantonale di formazioni e di diplomi scolastici e professionali
 
-Autorità, organi di vigilanza e commissioni
-2 4
+1 Nell'ambito della valutazione di una domanda di riconoscimento cantonale vengono applicate per analogia le
 
-Art.
+disposizioni contenute nel diritto di rango superiore relative ai presupposti per il riconoscimento e alla procedura.
+2 Per il riconoscimento nell'ambito della formazione professionale è competente il Governo. Esso può emanare
 
-Organi di vigilanza e d'esecuzione
+prescrizioni di formazione e d'esame.
+3 Per il riconoscimento a livello di scuola universitaria il Gran Consiglio può emanare regolamentazioni più dettagliate.
 
-1 Gli organi di vigilanza e d'esecuzione della presente legge sono:
-
-a)
-
-il Governo;
-
-b)
-
-il Dipartimento dell'educazione (Dipartimento);
-
-c) 5
-
-l'Ufficio;
-
-d)
-
-... 6
-
-e)
-
-la Commissione cantonale per la formazione professionale;
-
-f)
-
-le Commissioni cantonali d'esame;
-
-g) 7
-
-la Commissione cantonale per l'orientamento professionale.
-
-2 Sono riservate altre competenze in disposizioni singole della presente legge o in altri atti legislativi cantonali.
-3 ... 8
-4 ... 9
-
+Esso può esigere che l'esistenza dell'istituto sia durevolmente garantita e che l'offerta sia a livello di scuola universitaria.
 Art.
 
 3
 
-Governo
+Riconoscimento di istituti dal punto di vista del diritto a contributi
 
-Il Governo soprintende alla formazione professionale nel suo complesso.
+1 Gli istituti scolastici con offerta di formazione riconosciuta vengono riconosciuti dal punto di vista del diritto a contributi
+
+se al Cantone viene concesso un diritto di codecisione adeguato e se l'offerta corrisponde a un'esigenza dell'economia e
+della società.
+2 Il Governo è di regola competente per il riconoscimento dal punto di vista del diritto a contributi di istituti scolastici privi
+
+di ente responsabile cantonale.
+3 Il Gran Consiglio disciplina il riconoscimento dal punto di vista del diritto a contributi di istituti scolastici nel settore delle
+
+scuole universitarie con diplomi scolastici e professionali riconosciuti a livello cantonale. Se esso prevede la concessione
+di contributi cantonali sotto forma di forfettarie orientate alle prestazioni, provvede affinché nella loro determinazione si
+tenga adeguatamente conto in particolare dell'interesse del Cantone quale sede, del numero di studenti grigionesi e del
+numero di cattedre occupate nella formazione di base.
 Art.
 
 4
 
-Dipartimento
+Collaborazione
 
-Il Dipartimento competente è il Dipartimento dell'educazione. Esso prende le disposizioni e le decisioni che gli
-competono secondo la presente legge e provvede all'esecuzione della stessa.
+1 Nell'adempimento dei compiti cantonali il Dipartimento competente per la formazione e gli uffici collaborano con i
+
+fornitori di prestazioni, le organizzazioni del mondo del lavoro, altri Cantoni, con la Confederazione o con l'estero.
+2 Entro il campo d'applicazione della presente legge il Governo decide in merito alla stipulazione di accordi di diritto
+
+amministrativo, in particolare in merito ad accordi sulle tasse scolastiche e ad accordi sulla collaborazione, nonché al
+coordinamento con altri Cantoni e con l'estero, incluso il relativo finanziamento.
 Art.
 
 5
 
-Ufficio
+Organi della scuola
 
-All'Ufficio spetta la diretta vigilanza sulla formazione professionale sottoposta al campo di validità della presente legge.
-Esso è organo cantonale d'esecuzione, ove la legislazione federale 10 e cantonale sulla formazione professionale non
-dispongano diversamente.
+Gli enti responsabili non cantonali delle scuole riconosciute designano:
+1.
+
+un organo al quale compete la direzione strategica della scuola;
+
+2.
+
+un'autorità alla quale compete la direzione operativa, aziendale e pedagogica della scuola;
+
+3.
+
+un ufficio di revisione al quale compete il controllo della gestione contabile e che presenta rapporto agli organi
+competenti della scuola e all'Ufficio.
+
 Art.
 
 6
+
+Regolamenti scolastici
+
+1 Per le scuole cantonali il Governo emana un regolamento scolastico e disciplinare, a meno che una legislazione
+
+speciale non preveda una competenza diversa. Per le scuole sovvenzionate l'organo competente della scuola emana un
+regolamento scolastico e disciplinare.
+2 Il regolamento disciplinare può prevedere ammonimenti, multe disciplinari, lavoro di pubblica utilità e altri provvedimenti
+
+fino all'espulsione dalla scuola in caso di infrazioni gravi. Se una scuola professionale di base pronuncia un'espulsione
+dalla scuola, l'Ufficio deve valutare lo scioglimento del contratto di tirocinio.
+3 Il Governo può emanare disposizioni su un servizio medico scolastico.
+
+Art.
+
+7
+
+Delega dell'adempimento dei compiti
+
+Qualora il Cantone non adempia esso stesso ai compiti risultanti dalla presente legge, il Governo delega a terzi
+l'adempimento dei compiti.
+Art.
+
+8
+
+Gestione delle prestazioni tramite mandato di prestazioni
+
+1 Il Governo stipula con i fornitori di prestazioni contratti quadro pluriennali.
+2 Il contratto quadro disciplina le prestazioni da fornire, le direttive di qualità a ciò legate, gli standard e i mezzi finanziari,
+
+le responsabilità, nonché i requisiti posti al rapporto.
+3 Il Dipartimento è competente per la stipulazione di contratti annuali con i fornitori di prestazioni. Esso approva i
+
+preventivi dei fornitori di prestazioni nei limiti dei crediti autorizzati. Il Governo può delegare all'Ufficio la competenza per
+la stipulazione del contratto.
+II.
+Art.
+
+Disposizioni organizzative
+9
+
+Governo
+
+Il Governo esercita la vigilanza sui settori di formazione soggetti alla presente legge e adempie ai compiti affidatigli dalla
+presente legge.
+Art.
+
+10
+
+Dipartimento
+
+Il Dipartimento emana le decisioni e le disposizioni che gli spettano secondo la presente legge e provvede all'esecuzione
+di quest'ultima.
+Art.
+
+11
+
+Uffici
+
+Agli uffici del Dipartimento competente per la formazione spetta l'immediata vigilanza sulle formazioni subordinate al
+campo d'applicazione della presente legge. Essi sono gli organi esecutivi cantonali, per quanto le legislazioni di
+Confederazione e Cantone non dispongano diversamente.
+Art.
+
+12
 
 Commissioni
 
-Il Governo su proposta degli ambienti interessati nomina le seguenti commissioni:
-
-1.
-
-la Commissione cantonale per la formazione professionale. Essa consiglia il Dipartimento sulle questioni riguardanti
-la formazione professionale e le istituzioni di pretirocinio;
-
-2.
-
-le Commissioni cantonali d'esame dei singoli circondari d'esame. Esse organizzano gli esami di fine tirocinio delle
-professioni artigiane e industriali;
-
-3.
-
-11 la Commissione d'esame di circondario per le professioni commerciali dei Grigioni. Essa organizza gli esami di
-
-fine tirocinio delle professioni commerciali, delle professioni del personale di vendita nonché di altre professioni
-assegnatele;
-4.
-
-12 la Commissione cantonale per l'orientamento professionale. Essa consiglia il Dipartimento nelle questioni
-
-dell'orientamento professionale.
+Il Dipartimento nomina la Commissione della formazione professionale, le commissioni d'esame, nonché altre
+commissioni necessarie e stabilisce i loro compiti.
 III.
 Art.
 
-Orientamento professionale
-7
+Preparazione alla formazione professionale di base
+13
 
-Organizzazione responsabile
+Formazioni transitorie
 
-Il Cantone è l'organizzatore responsabile dell'orientamento professionale pubblico.
-Art.
+1 Le formazioni transitorie devono essere offerte in caso di necessità per preparare alla formazione professionale di base
 
-8 13
+le persone che denotano lacune formative ed esigenze formative individuali al termine della scuola dell'obbligo.
+2 Esse comprendono in particolare gli anni di preparazione alla professione incentrati sulla ricerca e sulla scelta della
 
-Art.
-
-9 14
-
-Offerta di orientamento professionale
-
-Il Cantone provvede a un'offerta decentralizzata di orientamento professionale e un orientamento professionale
-accademico. Il Governo disciplina l'organizzazione dell'orientamento professionale in un'ordinanza.
-Art.
-
-10 15
-
-Art.
-
-11 16
-
-Art.
-
-12 17
-
+professione, su un campo professionale o sull'integrazione.
 IV.
-Art.
-
-Istituzioni per il passaggio dalla scuola popolare alla formazione professionale
-13 18
-
-Istituzioni di pretirocinio, organizzazione responsabile
-
-1 Il Cantone può promuovere mediante sussidi le istituzioni di pretirocinio quali le classi di opzione professionale, l'anno
-
-di pratica, le classi di economia domestica, i corsi di economia domestica e altre istituzioni simili, nella misura in cui esse
-rispondano ad una necessità regionale equilibrata e comprovata.
-2 I sussidi vengono versati a comuni, unioni di comuni, scuole medie private e a istituzioni di utilità pubblica.
-
-Art.
-
-14 19
-
-Classe di opzione professionale, anno di pratica, classe di economia domestica, corsi di
-economia domestica
-
-1 La classe di opzione professionale, l'anno di pratica, la classe di economia domestica, il corso di economia domestica e
-
-altre istituzioni simili preparano di regola al tirocinio professionale, alla formazione empirica oppure a scuole per una
-formazione postobbligatoria.
-2 La frequenza di queste istituzioni di pretirocinio segue di regola il nono anno scolastico e comprende un anno di scuola
-
-o un anno di pratica oppure un corso di economia domestica.
-3 La vigilanza sulle istituzioni ai sensi del capoverso 1 spetta:
-
-1.
-
-al Governo;
-
-2.
-
-al Dipartimento dell'educazione;
-
-3.
-
-alla Commissione cantonale per la formazione professionale;
-
-4.
-
-all'Ufficio;
-
-5.
-
-agli ispettori scolastici;
-
-6.
-
-all'organo di vigilanza dell'organizzatore responsabile della scuola.
-
-4 Il servizio medico scolastico viene organizzato secondo le norme della Confederazione e del Cantone.
-5 Il Cantone può riconoscere istituzioni di pretirocinio ai sensi del capoverso 1, se le condizioni quadro emanate dal
-
-Governo sono adempite.
-6
-
-20 Il Cantone versa agli istituti di pretirocinio riconosciuti di cui al capoverso 1 sussidi per un ammontare pari all'85
-
-percento delle spese computabili e delle aliquote massime computabili. Il Governo può ridurre annualmente l'aliquota di
-sussidio di 2 punti percentuali al massimo, complessivamente di 4 punti percentuali al massimo. Gli articoli 51bis, 51ter e
-51quater vengono applicati per analogia. Le spese non coperte dai sussidi federali e cantonali, dalle rette scolastiche
-nonché da altre entrate, salvo le assegnazioni volontarie di terzi, vengono ripartite tra i comuni tenendo conto della
-capacita finanziaria e in rapporto al numero di abitanti; l'aliquota per abitante dei comuni del gruppo di capacità
-finanziaria 1 può ammontare al massimo al triplo di quella per abitante dei comuni del gruppo di capacità finanziaria 5. Il
-Governo regola i particolari. La retta scolastica massima viene fissata dal Governo dopo aver ascoltato l'organizzatore
-responsabile della scuola.
-15 21
-
-Art.
-V.
 
 Formazione professionale di base
 
 1.
 
-IL TIROCINIO
+FORMAZIONE PROFESSIONALE PRATICA
 
-a)
+Art.
 
-Disposizioni generali
+14
 
+Autorizzazione di formazione
+
+Chi offre una formazione professionale pratica e intende formare apprendisti in una determinata professione, necessita
+di un'autorizzazione di formazione dell'Ufficio.
+Art.
+
+15
+
+Formatori
+
+Il Governo provvede a un'offerta adeguata alle esigenze per la formazione di formatori nella formazione professionale
+pratica, a norma delle disposizioni del diritto federale.
 Art.
 
 16
 
-Autorizzazione di formazione
+Contratto di tirocinio
 
-1 Un maestro di tirocinio che intende formare per la prima volta degli apprendisti in una determinata professione o che da
+Il contratto di tirocinio deve essere inoltrato all'Ufficio per approvazione prima dell'inizio della formazione professionale.
+L'approvazione è necessaria anche per modifiche al contratto.
 
-più di 10 anni non ha più formato degli apprendisti deve chiedere all'Ufficio un'autorizzazione di formazione, prima di
-stipulare il contratto di tirocinio.
-2 L'Ufficio esamina i presupposti aziendali e personali del richiedente. Esso comunica per iscritto la decisione al
-
-richiedente.
-3 L'autorizzazione può essere subordinata a degli oneri.
-4 Se mutano le basi di una decisione, l'Ufficio può revocare o modificare l'approvazione in ogni momento. Al riguardo va
-
-tenuto conto debitamente degli interessi legittimi delle parti contraenti.
+2.
 Art.
 
+FORMAZIONE SCOLASTICA
 17
 
-Formazione dei maestri di tirocinio e degli istruttori
+Principio
 
-1 L'Ufficio organizza in collaborazione con le associazioni professionali dei corsi di formazione per maestri di tirocinio.
+1 Le scuole gestite dal Cantone, nonché quelle gestite da terzi riconosciute dal Governo dal punto di vista del diritto a
 
-22 Il Dipartimento può delegare l'organizzazione di corsi per maestri di tirocinio alle associazioni professionali o a
-istituzioni artigiane riconosciute dall'Ufficio federale se esse offrono la garanzia di uno svolgimento ineccepibile.
-2
+contributi forniscono un'offerta decentrale sufficiente di scuole professionali di base. Le scuole preparano gli apprendisti
+a un diploma riconosciuto nella formazione professionale di base.
+2 Il Governo può obbligare i comuni politici a gestire e mantenere scuole professionali di base o singoli cicli di studio.
 
-3 Il Cantone si assume le spese dei corsi per maestri di tirocinio dopo deduzione del sussidio federale e di un contributo
-
-dei partecipanti, stabilito dal Governo. 23
-4 Gli organizzatori responsabili di scuole professionali mettono a disposizione gratuitamente, a seconda delle possibilità, i
-
-locali d'insegnamento per i corsi.
 Art.
 
 18
 
-Regolamenti cantonali
+Assegnazione degli apprendisti
 
-Il Governo è competente per emanare regolamenti cantonali di formazione e d'esame. 24
+1 Il Governo stabilisce i criteri per l'assegnazione degli apprendisti alle scuole.
+2 L'Ufficio assegna gli apprendisti a scuole professionali di base cantonali o extracantonali o a corsi professionali
+
+intercantonali.
 Art.
 
 19
 
-Numero massimo di apprendisti in un'azienda
+Durata dell'anno scolastico
 
-Il maestro di tirocinio che temporaneamente desidera formare nello stesso tempo più apprendisti di quelli ammessi dalle
-norme di formazione, deve inoltrare all'Ufficio una domanda motivata, prima di stipulare un contratto di tirocinio
-supplementare.
+La durata dell'anno scolastico si conforma alle ordinanze sulla formazione professionale di base.
 Art.
 
 20
 
-Corsi d'introduzione
+Scuole di maturità professionale
 
-1 ... 25
-2
+1 Il Cantone provvede a un'offerta decentralizzata e sufficiente di scuole di maturità professionale con cicli di formazione
 
-26 I corsi devono essere organizzati possibilmente nelle aule della scuola professionale. Un eventuale canone d'affitto
+durante e dopo l'apprendistato.
+2 Il Governo decide in merito a offerte cantonali o al riconoscimento dal punto di vista del diritto a contributi di offerte di
 
-può essere riscosso soltanto nel quadro delle prestazioni proprie fornite dall'organizzatore responsabile della scuola.
-3 Se per una professione non esiste un'associazione, l'Ufficio dispone in collaborazione con i maestri di tirocinio la
-
-frequenza di corsi d'introduzione.
-
+terzi.
 Art.
 
-21 27
+21
 
-Sussidi didattici per la formazione
+Scuole d'arti e mestieri e formazioni ad impostazione scolastica
 
-L'Ufficio può acquistare o far acquistare sussidi didattici per la formazione.
+1 In caso di bisogno comprovato, il Cantone può gestire o sostenere tramite contributi scuole d'arti e mestieri e
+
+formazioni professionali di base ad impostazione scolastica.
+2 Il Governo decide in merito alla costituzione e alla soppressione di offerte cantonali, nonché in merito alla concessione
+
+di contributi a terzi.
 Art.
 
 22
 
-Tirocinio di andicappati
+Scuole private non sovvenzionate
 
-1 Il datore di lavoro deve notificare immediatamente all'Ufficio i rapporti di formazione con andicappati.
-2 La formazione professionale degli andicappati viene promossa dal Cantone.
+1 Le scuole private non sovvenzionate che preparano gli apprendisti alla procedura di qualificazione per l'ottenimento
 
-b)
+dell'attestato federale di capacità o del certificato federale di formazione pratica necessitano di un'autorizzazione.
+2 Il Dipartimento rilascia l'autorizzazione se:
 
-Rapporto di tirocinio
+1.
 
-Art.
+sono osservate le direttive federali, in particolare per quanto concerne le esigenze poste ai responsabili della
+formazione professionale e all'offerta di formazione;
 
-23 28
+2.
 
-Art.
+è garantita la collaborazione nella procedura di qualificazione.
 
-24 29
+3.
 
-Art.
-
-25 30
-
-Obbligo di notifica
-
-1 Il maestro di tirocinio è obbligato a notificare immediatamente all'Ufficio, a colui che è soggetto alla formazione e al suo
-
-rappresentante legale tutti i fatti che possono modificare sostanzialmente il rapporto di tirocinio.
-2 Le modifiche sostanziali del contratto di tirocinio richiedono l'approvazione dell'Ufficio.
+CORSI INTERAZIENDALI
 
 Art.
 
+23
+
+Corsi interaziendali
+
+1 Le organizzazioni del mondo del lavoro offrono corsi interaziendali e corsi di formazione equivalenti organizzati fuori
+
+sede. L'Ufficio sostiene le organizzazioni nell'adempimento di questo compito e provvede affinché tutti gli apprendisti
+abbiano accesso ai corsi obbligatori all'interno o all'esterno del Cantone.
+2 Le aziende i cui apprendisti sono stati esentati dall'Ufficio dai corsi obbligatori non hanno diritto a contributi del Cantone
+
+per i corsi che svolgono esse stesse.
+
+4.
+Art.
+
+PROCEDURA DI QUALIFICAZIONE
+24
+
+Organizzazione e svolgimento
+
+Le commissioni d'esame provvedono all'organizzazione e allo svolgimento delle procedure di qualificazione.
+Art.
+
+25
+
+Ammissione
+
+1 L'Ufficio decide sull'ammissione alla procedura di qualificazione, dopo aver conferito con i luoghi di formazione.
+2 In considerazione dei contenuti di apprendimento della rispettiva professione, l'Ufficio decide anche in merito alle
+
+domande di esonero dall'esame o da sue parti e in merito al riconoscimento di prestazioni di formazione già fornite.
+V.
+Art.
+
+Formazione professionale superiore
 26
 
-Durata del lavoro e del riposo, vacanze, lavori vietati
+Scuole specializzate superiori
 
-1 Per la durata del lavoro e del riposo nonché del tempo libero, per il lavoro straordinario, notturno e domenicale, per il
-
-diritto alle vacanze dell'apprendista e del praticante nonché per la definizione dei lavori vietati fanno stato le disposizioni
-della legislazione federale. 31 Nella misura in cui la stessa lasci questa regolamentazione ai Cantoni, il Gran Consiglio
-emanerà le relative norme.
-2 Il Dipartimento decide i casi eccezionali previsti nel diritto federale.
-3 Le vacanze devono avere luogo durante le vacanze scolastiche. Le eccezioni sono possibili solo con il consenso della
-
-competente direzione della scuola.
+Il Governo è competente per il riconoscimento dal punto di vista del diritto a contributi di scuole specializzate superiori o
+istituti che offrono una formazione professionale continua quale componente essenziale della loro attività.
 Art.
 
 27
 
-Esami intermedi, assunzione delle spese
+Corsi preparatori
 
-1 I maestri di tirocinio delle professioni artigiane e industriali che per la prima volta formano un apprendista, devono far
-
-esaminare quest'ultimo circa il suo stato di formazione al più tardi prima dello scadere della metà del periodo di tirocinio.
-Questo esame è obbligatorio per l'apprendista.
-2 Ulteriori rapporti di tirocinio di regola possono essere proposti all'Ufficio solo dopo che è stato presentato il rapporto dei
-
-periti sull'esame intermedio.
-3 In casi motivati gli esami intermedi possono essere disposti anche dall'Ufficio nonché proposti dalle parti contraenti e
-
-dagli organi competenti delle scuole professionali e dei corsi d'introduzione.
-4 Le spese rimanenti dell'esame intermedio obbligatorio ai sensi del capoverso 1 dopo deduzione del sussidio cantonale
-
-vanno a carico dell'azienda di tirocinio. Negli altri casi le spese rimanenti vengono ripartite fra le parti contraenti.
+Il Dipartimento decide quali corsi preparatori agli esami federali di professione e agli esami professionali federali
+superiori vengono offerti dal Cantone o sostenuti tramite contributi.
+VI.
 Art.
 
+Formazione continua
 28
 
-Controversie tra le parti contraenti
+Promozione
 
-In caso di controversie tra le parti che stipulano il contratto di tirocinio o di formazione empirica l'Ufficio effettua di propria
-iniziativa o su richiesta di una delle parti, un tentativo di conciliazione, prima dell'avvio di un'azione giudiziaria. Se non
-viene raggiunta un'intesa, l'Ufficio rilascia alle parti un'attestazione in tal senso.
-c)
+1 Il Cantone promuove un'offerta di formazione continua decentrale adeguata alle esigenze.
+2 Il Dipartimento decide quali offerte di formazione continua il Cantone gestisce direttamente o sostiene tramite contributi.
 
-Insegnamento professionale
+Vengono sostenute tramite contributi offerte di particolare interesse pubblico e che non potrebbero venire offerte senza il
+sostegno del Cantone. Si tratta segnatamente di offerte
+1.
+
+che servono all'acquisizione e alla conservazione della concorrenzialità sul mercato del lavoro, a qualifiche
+superiori, nonché al reinserimento e all'integrazione nel mondo del lavoro e nella società;
+
+2.
+
+per gruppi e regioni abituati alla formazione e svantaggiati per via della loro situazione.
+
+VII.
+
+Scuole universitarie
 
 Art.
 
 29
 
-Circondari scolastici
+Scuole universitarie, partecipazione
 
-32 Ai fini dell'organizzazione razionale dell'insegnamento il Dipartimento, consultate le scuole professionali, stabilisce le
-competenze territoriali delle singole scuole secondo le professioni, cercando di creare classi uniche della stessa
-professione.
-1
+1 L'istituzione e la gestione di una scuola universitaria senza ente responsabile statale necessita dell'approvazione del
 
-2 Le scuole professionali nelle valli devono per quanto possibile essere mantenute.
-3
+Governo. L'autorizzazione d'esercizio necessaria per scuole universitarie e istituti simili che conferiscono titoli
+accademici può essere rilasciata se l'istituto dimostra a proprie spese che:
+1.
 
-33 Per la frequenza di una scuola fa stato di regola il luogo di tirocinio. L'Ufficio decide l'assegnazione alla scuola
+è data la garanzia per l'adempimento duraturo dei compiti;
 
-professionale.
-4 In caso di professioni per le quali la scuola territorialmente competente non può organizzare delle classi con corsi
+2.
 
-specializzati l'Ufficio, consultati il maestro di tirocinio e la scuola professionale, assegna gli apprendisti alle classi con
-corsi specializzati nel Cantone o fuori di esso. L'assegnazione può concernere tutte o solo parte delle materie.
-5 Per l'insegnamento professionale gli apprendisti con luogo di tirocinio nel Distretto Moesa possono essere assegnati
+esiste il bisogno di un istituto di questo tipo a livello universitario;
 
-dall'Ufficio alle corrispondenti scuole professionali del Cantone Ticino.
+3.
+
+la formazione offerta corrisponde ai requisiti svizzeri per una formazione universitaria.
+
+2 Il Cantone può versare contributi alla gestione di scuole universitarie cantonali ed extracantonali.
+3 Il Cantone può partecipare a soluzioni associative sovracantonali per la gestione di scuole universitarie, nei limiti dei
+
+mezzi messi a disposizione annualmente nel preventivo.
+VIII.
+
+Altre offerte e misure
+
 Art.
 
 30
 
-Organizzazione
+Pensionati e mense
 
-1 Il Dipartimento provvede a dare la possibilità agli apprendisti e ai praticanti delle aziende site nel territorio del Cantone
+1 Il Governo è competente per la concessione di contributi alla costruzione, alle attrezzature e all'esercizio di pensionati,
 
-di frequentare l'insegnamento obbligatorio. In caso di comprovata necessità e per quanto possibile si deve offrire agli
-apprendisti dotati e applicati la possibilità di frequentare la scuola media professionale, agli apprendisti applicati la
-possibilità di frequentare l'insegnamento di materie facoltative e agli apprendisti più deboli in quanto a rendimento
-scolastico la possibilità di frequentare dei corsi di ricupero. Devono essere ammessi all'insegnamento anche quei
-ripetenti che non hanno superato l'esame di fine tirocinio e che si sono iscritti per l'esame di ripetizione nonché le
-persone senza tirocinio che si preparano all'esame di fine tirocinio.
-2 I comuni politici possono venir obbligati a costruire, gestire e mantenere delle scuole professionali, ove ciò risulti
-
-necessario.
-3 Il Governo riconosce le scuole professionali artigiane. Ne sono organizzatori responsabili i comuni, le unioni di comuni
-
-oppure le organizzazioni artigiane.
-34 Il Governo riconosce le scuole professionali di commercio. Le sezioni della Società svizzera degli impiegati di
-commercio, i comuni o le unioni di comuni sono considerati organizzatori responsabili.
-4
+se il pensionato è necessario.
+2 Esso è competente per la concessione di contributi alla costruzione e alle attrezzature di mense scolastiche.
 
 Art.
 
 31
 
-Obblighi dei comuni
+Altri provvedimenti
 
-1 ... 35
-2
+1 Il Governo può adottare o sostenere provvedimenti per la conservazione e per la creazione di posti di formazione
 
-36 Le spese dell'insegnamento professionale e del servizio medico scolastico non coperte da sussidi federali e
+professionale pratica, se sul mercato si delinea uno squilibrio per la formazione professionale di base.
+2 Il Governo può promuovere tramite contributi altri provvedimenti e progetti nell'interesse della formazione professionale.
 
-cantonali nonché da altre entrate, vengono ripartite tra i comuni tenendo conto della capacità finanziaria in ragione del
-numero di abitanti; l'aliquota per abitante per i comuni del gruppo di capacità finanziaria 1 può essere al massimo tre
-volte superiore a quella del gruppo di capacità finanziaria 5. Il Governo regola i particolari.
-3
+Tra questi rientrano in particolare
+1.
 
-37 I comuni d'ubicazione delle scuole professionali dell'artigianato e del commercio versano un contributo d'ubicazione.
+il sostegno individuale speciale per apprendisti in formazione di base con attestato;
 
-Quest'ultimo ammonta al 10 per cento del sussidio cantonale alla scuola professionale del comune d'ubicazione. Il
-Governo regola i particolari.
+2.
+
+i concorsi di formazione professionale e fiere professionali di organizzazioni del mondo del lavoro;
+
+3.
+
+le organizzazioni e i progetti per il coordinamento e la collaborazione;
+
+4.
+
+i progetti per lo sviluppo della qualità;
+
+5.
+
+particolari prestazioni di interesse pubblico.
+
+IX.
+
+Orientamento professionale, negli studi e nella carriera
+
 Art.
 
 32
 
-Durata minima dell'anno scolastico
+Offerta
 
-1 La durata annua della scuola professionale comporta almeno 38 settimane effettive d'insegnamento.
-2 Il Dipartimento dell'educazione decide le eccezioni.
-3
+Il Governo provvede a un'offerta decentrale di orientamento professionale, negli studi e nella carriera adeguata alle
+esigenze.
+X.
 
-38 Il Dipartimento può stabilire l'inizio dell'anno scolastico.
+Finanziamento
+
+1.
+
+ASSUNZIONE DELLE SPESE E CONTRIBUTI
 
 Art.
 
 33
 
-Tassa scolastica, testi didattici
+Composizione dei fondi
 
-1 L'insegnamento obbligatorio nelle scuole professionali, la frequenza della scuola media professionale,
+I fondi necessari all'adempimento dei compiti vengono forniti da:
+1.
 
-dell'insegnamento delle materie facoltative e dei corsi di ricupero sono gratuiti per tutti gli apprendisti e ripetenti con
-luogo di tirocinio nel Cantone.
-2 Le spese per i testi didattici e il materiale scolastico personale sono a carico dell'apprendista se non vengono assunte
+contributi della Confederazione;
 
-dal maestro di tirocinio o dall'organizzatore responsabile della scuola
-3 Dagli allievi può essere riscossa una cauzione e un importo per il materiale.
+2.
+
+contributi del Cantone;
+
+3.
+
+contributi dei comuni d'ubicazione;
+
+4.
+
+contributi dei comuni;
+
+5.
+
+contributi degli enti responsabili;
+
+6.
+
+contributi derivanti da accordi sulle tasse scolastiche;
+
+7.
+
+tasse scolastiche e tasse per i corsi;
+
+8.
+
+compensi per servizi;
+
+9.
+
+contributi e donazioni di terzi;
+
+10.
+
+altre entrate.
 
 Art.
 
 34
 
-Regolamento scolastico, ordinamento scolastico e disciplinare, consiglio scolastico
+Principi per il versamento di contributi
 
-1 Gli organizzatori responsabili delle scuole professionali emanano un regolamento che disciplina la nomina del consiglio
+1 Sono computabili per il sovvenzionamento esclusivamente le spese effettivamente sostenute in caso di adeguata
 
-scolastico e l'organizzazione nella scuola. Essi emanano un ordinamento scolastico e disciplinare. Sia il regolamento
-che l'ordinamento scolastico e disciplinare sono subordinati all'approvazione del Dipartimento.
-2
+gestione economica dell'esercizio e che si trovano in relazione alla formazione professionale e alla formazione
+professionale continua.
+2 Il Governo disciplina i dettagli sul preventivo e sul rendiconto, sulle spese e sui ricavi computabili, sui contratti quadro e
 
-39 Il consiglio scolastico nomina gli insegnanti e la direzione della scuola stabilendo i loro stipendi. Esso è responsabile
+annuali, sul resoconto, sulla costituzione e sull'utilizzo di accantonamenti e riserve, sulla valutazione della sostanza,
+sull'utilizzazione di eventuali eccedenze dei ricavi, nonché sul versamento di pagamenti parziali o di anticipi.
+Art.
 
-della gestione regolare della scuola nell'ambito del suo incarico legale d'insegnamento. I comuni sedi della scuola, i
-datori di lavoro e i lavoratori nonché l'Ufficio hanno diritto di essere rappresentati adeguatamente nel consiglio scolastico.
-3 Le norme dell'organizzazione responsabile della scuola che prevedono l'obbligo di domicilio degli insegnanti e della
+35
 
-direzione della scuola in un determinato comune o che in tale relazione contemplano differenti aliquote di stipendio e
+Disavanzo d'esercizio computabile
 
-supplementi, sono inammissibili.
-34bis 40
+L'importo delle spese computabili rimanente dopo deduzione delle tasse di studio e per i corsi, dei contributi risultanti
+dagli accordi sulle tasse scolastiche, dei compensi per servizi e delle altre entrate è considerato quale disavanzo
+d'esercizio computabile per il sovvenzionamento.
+Art.
+
+36
+
+Versamento di contributi da parte di comuni
+1. Formazioni transitorie
+
+1 I comuni si assumono il 43 percento del totale dei disavanzi d'esercizio delle formazioni transitorie con ente
+
+responsabile non cantonale.
+2 Le quote parti cantonali vengono calcolate in considerazione della capacità finanziaria proporzionalmente al numero di
+
+abitanti; l'aliquota per abitante dei comuni del gruppo di capacità finanziaria 1 può essere al massimo il triplo dell'aliquota
+del gruppo di capacità finanziaria 5.
+Art.
+
+37
+
+2. Scuola professionale di base, contributo d'ubicazione
+
+Il comune d'ubicazione si assume, quale contributo d'ubicazione, il due percento del disavanzo d'esercizio di una scuola
+professionale di base con ente responsabile non cantonale.
+Art.
+
+38
+
+Altri contributi comunali
+
+1 I comuni si assumono il 53 percento del totale dei disavanzi d'esercizio delle scuole professionali di base con ente
+
+responsabile non cantonale e del contributo a scuole professionali di base extracantonali e a corsi professionali
+intercantonali.
+2 Il calcolo delle quote parti dei comuni avviene secondo le regole valide per le formazioni transitorie.
 
 Art.
+
+39
+
+Contributi di enti responsabili privati
+
+Gli enti responsabili della Scuola specializzata per l'industria alberghiera dei Grigioni, di scuole specializzate superiori o
+di istituti, riconosciuti dal punto di vista del diritto a contributi, che offrono una formazione professionale continua quale
+parte essenziale della loro attività, forniscono una prestazione propria pari al 2,5 percento del disavanzo d'esercizio.
+Art.
+
+40
+
+Copertura del disavanzo da parte del Cantone
+
+Il Cantone si fa carico dei disavanzi d'esercizio rimanenti dopo deduzione dei contributi d'ubicazione, comunali e degli
+enti responsabili di formazioni transitorie, di scuole professionali di base e di altri istituti riconosciuti dal punto di vista del
+diritto a contributi.
+Art.
+
+41
+
+Assunzione delle spese da parte del Cantone
+
+1 Il Cantone si fa carico delle spese che risultano da accordi di diritto amministrativo dopo deduzione di eventuali
+
+contributi comunali.
+2 Il Cantone si fa carico delle spese risultanti dallo svolgimento di esami e di altre procedure di qualificazione e dalla
+
+verifica dello stato di formazione della formazione professionale di base, se la legge non dispone diversamente.
+Art.
+
+42
+
+Contributi del Cantone
+1. In generale
+
+1 Il Cantone versa contributi dal 40 all'80 percento delle spese definite computabili dal Governo di
+
+1.
+
+scuole d'arti e mestieri;
+
+2.
+
+corsi interaziendali;
+
+3.
+
+corsi di formazione professionale superiore;
+
+4.
+
+altri corsi di formazione continua riconosciuti dal Dipartimento dal punto di vista del diritto a contributi;
+
+5.
+
+pensionati.
+
+2 Il Governo stabilisce l'ammontare dell'aliquota di contributo. I contributi possono anche venire versati in forma di
+
+forfettarie orientate alle prestazioni o nell'ambito di un preventivo globale.
+3 In caso di comprovato stato di necessità il Gran Consiglio può decidere nei limiti del preventivo contributi supplementari
+
+a favore di istituti per la formazione professionale situati sul territorio del Cantone, le cui spese d'esercizio non sono
+coperte da prestazioni pubbliche.
+Art.
+
+43
+
+2. Contributi per altri provvedimenti
+
+1 Il Dipartimento è competente per il sostegno di ulteriori provvedimenti tramite contributi fino al massimo all'80 percento
+
+delle spese definite computabili dal Governo.
+2 Il Dipartimento può concedere forfettariamente contributi fino a 50'000 franchi.
+
+Art.
+
+44
+
+Procedura
+
+1 L'Ufficio decide l'ammontare dei contributi d'esercizio di Cantone e comuni nei limiti del preventivo approvato
+
+dell'istituto. Possono essere effettuati pagamenti parziali fino al 100 percento del contributo cantonale presumibile e del
+contributo dei comuni a scuole professionali di base e a formazioni transitorie.
+2 La riduzione o il rimborso di contributi si conforma alle disposizioni della legislazione sulla gestione finanziaria.
+
+Art.
+
+45
+
+Contributi edilizi
+
+1 I contributi del Cantone a nuove costruzioni, trasformazioni, ampliamenti, risanamenti, nonché alle relative attrezzature
+
+per offerte secondo la presente legge ammontano al massimo all'80 percento delle spese computabili, se i contributi
+d'esercizio annuali non contengono già una quota destinata all'infrastruttura. Il Governo disciplina i dettagli.
+2 Per la concessione di contributi edilizi a istituti fuori Cantone sono fatte salve le competenze finanziarie secondo la
+
+Costituzione cantonale.
+
+2.
+Art.
+
+TASSE E ADDEBITO DELLE SPESE
+46
+
+Tasse
+
+1 Per quanto il diritto federale, cantonale o di concordato non prevedano la gratuità, il Governo stabilisce le tasse per le
+
+seguenti prestazioni:
+1.
+
+frequenza di formazioni transitorie;
+
+2.
+
+frequenza della scuola professionale di base per persone che frequentano la scuola al di fuori di un ciclo di
+formazione disciplinato;
+
+3.
+
+procedura d'ammissione e d'esame al di fuori della formazione professionale di base;
+
+4.
+
+procedura per stabilire l'equivalenza di una formazione professionale non formalizzata;
+
+5.
+
+offerte di orientamento professionale, negli studi e nella carriera per adulti;
+
+6.
+
+altri sevizi del Cantone o di terzi per il campo d'applicazione della presente legge.
+
+2 Nella determinazione delle tasse devono essere considerati l'onere di tempo e le spese risultate; per quanto riguarda le
+
+tasse scolastiche e per i corsi deve essere considerato il numero di lezioni per semestre. Le tasse non devono coprire le
+spese.
+Art.
+
+47
+
+Addebito
+1. Materiale didattico e spese
+
+Le spese per il materiale didattico e d'insegnamento personale, nonché le spese per le settimane tematiche e le
+escursioni sono a carico degli apprendisti.
+Art.
+
+48
+
+2. Procedura di qualificazione
+
+1 Le spese per il materiale e l'affitto dei locali che risultano in occasione di esami per il conseguimento dell'attestato di
+
+capacità e del certificato federale di formazione pratica vengono fatturate proporzionalmente a chi offre la formazione
+professionale pratica.
+2 Nella procedura di qualificazione di persone prive di contratto di tirocinio l'Ufficio fattura loro proporzionalmente le
+
+spese per il materiale e l'affitto dei locali.
+3 La totalità delle spese delle procedure di qualificazione per candidati di scuole private non sovvenzionate vengono
+
+fatturate alla scuola.
+
+3.
+Art.
+
+INDENNITà
+49
+
+Collaboratori a titolo accessorio
+
+Il Governo disciplina l'indennità per esperti per le procedure di qualificazione. I membri di commissioni e altri collaboratori
+a titolo accessorio vengono indennizzati secondo l'ordinanza per i dipendenti in servizio parziale del Cantone dei
+Grigioni 4 .
+XI.
+
+Rimedi giuridici
+
+Art.
+
+50
+
+Vie legali
+
+1 I ricorsi contro voti di semestre di scuole professionali di base di cui si tiene conto per gli esami di fine tirocinio possono
+
+essere inoltrati entro dieci giorni all'organo competente della scuola. Quest'ultimo decide in via definitiva.
+2 Le decisioni concernenti la mancata ammissione, la mancata promozione e il mancato superamento degli esami finali
+
+possono essere impugnate entro dieci giorni tramite ricorso amministrativo al Dipartimento. Quest'ultimo decide in via
+definitiva.
+3 Le decisioni di offerenti con mandato cantonale possono essere impugnate dinanzi al Dipartimento tramite ricorso
+
+amministrativo.
+Art.
+
+51
+
+Autorità penale
+
+Contravvenzioni alle prescrizioni della legge federale sulla formazione professionale 5 vengono punite dal Dipartimento.
+La procedura si conforma alle disposizioni della legge sulla giustizia penale 6 concernenti la procedura penale dinanzi ad
+autorità amministrative.
+Art.
+
+52
 
 Revoca dell'autorizzazione all'insegnamento
 
@@ -545,936 +792,109 @@ revoca e rilasciare alla persona interessata un diploma di insegnante senza anno
 
 dell'autorizzazione all'insegnamento e le notifica all'ufficio incaricato della gestione di una lista nazionale degli insegnanti
 ai quali è stata ritirata l'autorizzazione all'insegnamento.
-3 … 41
+XII.
+
+Disposizioni finali
 
 Art.
 
-35
+53
 
-Ulteriore istruzione degli insegnanti
+Abrogazione del diritto previgente
 
-1 D'intesa con i competenti organi federali l'Ufficio può organizzare corsi per l'ulteriore istruzione degli insegnanti delle
-
-scuole professionali, dei corsi d'introduzione e dei laboratori per apprendisti o promuovere la frequenza di corsi svolti da
-altri uffici oppure organizzazioni.
-2 Il Dipartimento può dichiarare obbligatoria la frequenza di corsi di ulteriore istruzione.
-
+Viene abrogata la legge sulla formazione professionale del Cantone dei Grigioni (Legge cantonale sulla formazione
+professionale) del 6 giugno 1982 7 .
 Art.
 
-36
+54
 
-Servizio medico scolastico
+Modifica del diritto previgente
 
-Le scuole professionali regolano il servizio medico scolastico. Tutti gli allievi all'inizio del primo anno scolastico devono
-essere sottoposti a visita medica a seconda delle possibilità. Nel caso di professioni con particolare minaccia per la
-salute la visita ha luogo ogni anno.
-d)
+La legge sugli istituti di formazione in ambito sanitario e sociale del 22 settembre 2002 (CSC 432.000) è modificata come
+segue:
 Art.
 
-Esami di fine tirocinio
-37
+1 cpv. 1
 
-Svolgimento, assunzione delle spese
+1 La presente legge disciplina la direzione del centro cantonale di formazione in ambito sanitario e sociale e la
 
-1 Gli esami di fine tirocinio nelle professioni artigiane e industriali nonché in quelle commerciali sono organizzati dalle
-
-competenti commissioni esaminatrici dei singoli circondari d'esame sotto la vigilanza del Dipartimento.
-2 Il Governo emana i necessari regolamenti sull'organizzazione e l'esecuzione degli esami di fine tirocinio.
-3 Le spese rimanenti degli esami di fine tirocinio dopo la deduzione del sussidio federale vanno a carico del Cantone.
-
+stipulazione di concordati in questo settore dell'istruzione.
 Art.
-
-38
-
-Locali
-
-1 Il comune sede dell'esame è obbligato a mettere gratuitamente a disposizione per gli esami pratici e teorici i locali e le
-
-attrezzature occorrenti delle sue scuole, compreso il riscaldamento, l'illuminazione e la pulizia.
-2 Gli esami pratici hanno luogo, dove ciò sia possibile, nei locali adatti delle scuole o in quelli adibiti ai corsi. Dove
-
-mancano tali locali, questi esami si svolgono di regola, d'intesa con i titolari d'azienda, nelle loro officine e aziende.
-Art.
-
-39 42
-
-Ammissione all'esame, esonero
-
-1 In casi dubbi l'Ufficio decide sull'ammissione all'esame.
-2 Esso valuta anche le domande di esonero dall'esame.
-3 Prima di decidere devono essere ascoltati la competente direzione della scuola, il maestro di tirocinio, colui che è
-
-soggetto alla formazione, il suo rappresentante legale e la commissione d'esame.
-Art.
-
-40
-
-Esame per allievi di scuole specializzate private
-
-Gli allievi di scuole specializzate private vengono ammessi di regola agli esami solo se alla loro formazione scolastica è
-abbinata quella pratica. Tale formazione pratica dev'essere concordata per iscritto con l'azienda dove essa ha luogo
-prima del suo inizio. Il relativo contratto dev'essere sottoposto all'Ufficio per l'approvazione.
-Art.
-
-41
-
-Carattere gratuito
-
-1 Gli esami degli apprendisti con luogo di tirocinio nel Cantone sono gratuiti.
-2 Ai candidati senza tirocinio le spese d'esame vengono addebitate dall'ufficio.
-3 Le spese d'esame per i candidati di scuole private riconosciute sono a carico della relativa scuola.
-
-Art.
-
-42
-
-Periti
-
-I periti sono tenuti a frequentare i corsi per periti organizzati dalla Confederazione o dal Cantone. Le spese rimanenti
-dopo la deduzione del sussidio federale vanno a carico del Cantone.
-e)
-Art.
-
-Laboratori per apprendisti
-43
-
-Laboratori per apprendisti
-
-1 Il Cantone può erogare dei sussidi alla costruzione e all'esercizio di laboratori per apprendisti situati sul territorio
-
-cantonale.
-2 Il Cantone può erogare dei sussidi all'esercizio di laboratori per apprendisti situati fuori Cantone.
-3 Il Cantone può da solo, insieme con imprese e/o associazioni professionali costruire e gestire laboratori per apprendisti;
-
-le competenze finanziarie restano riservate ai sensi della Costituzione cantonale.
-
-2.
-Art.
-
-FORMAZIONE EMPIRICA
-44 43
-
-Formazione empirica
-
-1 Il contratto di formazione empirica deve essere inviato con il programma d'istruzione all'Ufficio per l'approvazione.
-2 L'Ufficio si accerta della struttura e dello svolgimento della formazione empirica. Esso esamina la possibilità di
-
-trasformare il rapporto di formazione empirica in un regolare rapporto di tirocinio.
-3 L'Ufficio esamina prima della fine del rapporto di formazione empirica insieme con un perito se l'obiettivo della stessa
-
-sia stato raggiunto. Se ciò è il caso, l'Ufficio rilascia un attestato a chi ha assolto la formazione empirica.
-4 L'Ufficio decide, dopo aver consultato la scuola professionale e l'azienda di formazione empirica, se ed eventualmente
-
-in quale misura il periodo di formazione empirica possa essere computato in caso di un successivo tirocinio.
-5 Le norme sul rapporto di tirocinio e sull'insegnamento professionale valgono per analogia anche per il rapporto di
-
-formazione empirica.
-6 Coloro che hanno assolto una formazione empirica e che la dopo conclusione della stessa hanno lavorato esercitando
-
-la professione imparata, possono sostenere l'esame pratico di fine tirocinio. Essi ricevono un attestato cantonale.
-
-3.
-Art.
-
-44 Scuola specializzata per l'industria alberghiera dei Grigioni
-
-44bis 45
-
-Scuola specializzata per l'industria alberghiera dei Grigioni
-
-1 Il Cantone può riconoscere e sostenere con sussidi quale formazione di base la Scuola specializzata per l'industria
-
-alberghiera dei Grigioni, se gli viene concesso un adeguato diritto di essere consultato. L'organizzatore responsabile non
-può perseguire alcuno scopo di lucro.
-46 Il Cantone versa alle scuole riconosciute il 55 percento delle spese computabili e delle aliquote massime
-computabili. Il Governo può ridurre annualmente tale aliquota di sussidio di 2 punti percentuali al massimo,
-complessivamente di 4 punti percentuali al massimo. Gli articoli 51bis, 51ter, 51quater e 51quinquies capoverso 4
-vengono applicati per analogia. Il Cantone può assumersi inoltre una parte della retta scolastica.
-2
-
-3 L'organizzatore responsabile della scuola versa un contributo pari al 10 per cento delle spese d'esercizio.
-4 Il Governo emana le prescrizioni sulla formazione e sugli esami. Esso stabilisce il numero minimo di allievi per classe e
-
-fissa la retta scolastica dopo essersi consultato con l'organizzatore responsabile della scuola. Esso può emanare altre
-disposizioni di attuazione.
-5 Le disposizioni valide per le scuole professionali ai sensi dell'articolo 31 capoverso 2, articolo 32, articolo 36, articolo
-
-48, articolo 49, articolo 52bis, e articolo 53 vengono applicate per analogia.
-Art.
-
-44ter 47
-
-Diploma e titolo
-
-1 Chi ha superato l'esame finale, riceve un diploma della Scuola specializzata per l'industria alberghiera dei Grigioni. Il
-
-Governo riconosce il diploma, se la formazione corrisponde alle prescrizioni sulla formazione e sugli esami emanate dal
-Cantone.
-2 Il diploma riconosciuto autorizza a far uso del titolo. Il Governo stabilisce il titolo dopo essersi consultato con
-
-l'organizzatore responsabile della Scuola.
-
-VI.
-Art.
-1
-
-Perfezionamento professionale
-45 48
-
-Promovimento
-
-49 Il Cantone può promuovere tramite il versamento di contributi le manifestazioni e i corsi di perfezionamento per
-
-apprendisti, praticanti, personale professionale qualificato e lavoratori con formazione empirica organizzati dalle scuole
-professionali, dalle scuole di economia domestica e per contadine, dai laboratori per apprendisti, dalle scuole
-specializzate, dalle associazioni professionali e da altre organizzazioni.
-2
-
-50 Esso appoggia inoltre la riqualificazione professionale e i corsi di preparazione agli esami professionali, agli esami
-
-professionali superiori e agli esami d'ammissione a scuole per tecnici nonché ad altre scuole superiori specializzate.
-3 Il Dipartimento può organizzare tali corsi per suo conto.
-4 Fanno stato per analogia le disposizioni sull'insegnamento professionale.
-
-Art.
-
-46 51
-
-Scuole superiori specializzate, partecipazione
-
-1 Il Cantone può riconoscere la creazione e la gestione di scuole per tecnici nonché altre scuole superiori specializzate
-
-con sede nel Cantone e sostenerle mediante sussidi, se gli viene concesso un adeguato diritto di essere consultato e di
-prendere visione del conto annuale.
-2
-
-52 Il Cantone può concedere sussidi alla gestione di scuole fuori Cantone ai sensi del capoverso 1.
 
 3
 
-53 Il Cantone può partecipare alle scuole ai sensi del capoverso 1. In caso d'una coorganizzazione responsabile
-
-cantonale restano riservate le competenze finanziarie ai sensi della Costituzione cantonale.
+Abrogato
 Art.
 
-46bis 54
+4
 
-Istituti superiori, partecipazione
+1 Abrogato
+2 Il Gran Consiglio decide di propria competenza in merito alla direzione di una scuola universitaria professionale nel
 
-1 Il Cantone può riconoscere e sostenere mediante sussidi l'istituzione e la gestione di istituti superiori, se gli viene
-
-concesso un adeguato diritto di essere consultato.
-2 Il Cantone può versare sussidi alla gestione di istituti superiori extracantonali giusta il capoverso 1.
-3 Il Cantone può partecipare a soluzioni associative extracantonali per la gestione di istituti superiori nel quadro dei mezzi
-
-annui messi a disposizione nel preventivo.
-4 Le disposizioni valide per le scuole superiori specializzate ai sensi dell'articolo 45 capoverso 2 e degli articoli da 47 a 55
-
-vengono applicate per analogia.
+centro cantonale di formazione.
 Art.
 
-46ter 55
+5 cpv. 1 e 2
 
-Maturità professionale/Riconoscimento dei certificati
-
-Il Governo può riconoscere la maturità professionale. Esso emana le necessarie disposizioni di attuazione.
-VII.
-
-Sussidi cantonali
+1 Abrogato
+2 Abrogato
 
 Art.
 
-47
+18
 
-Principio
-
-Di regola un sussidio viene concesso solo se anche la Confederazione versa un sussidio.
+Abrogato
 Art.
-
-48 56
-
-Art.
-
-49 57 ,
-
-Sussidi edilizi, affitto
-
-1 58 Il Cantone versa sussidi pari al 50 percento delle spese computabili per nuove costruzioni, trasformazioni,
-
-ampliamenti nonché per le relative attrezzature di istituzioni di pretirocinio, di scuole professionali, scuole per tecnici,
-altre scuole superiori specializzate, laboratori per apprendisti e di locali adibiti allo svolgimento di corsi.
-2 In caso di necessità generale tali sussidi vengono versati anche per le case dell'apprendista e i pensionati di istituzioni
-
-di pretirocinio e di scuole d'economia domestica e per contadine gestiti su basi di utilità pubblica.
-3 In casi motivati può essere erogato un sussidio cantonale anche alle spese d'affitto di un edificio, se l'affitto comporta
-
-una spesa notevolmente inferiore a quella di una nuova costruzione o di un ampliamento. Fa stato l'aliquota di sussidio
-per le costruzioni.
-4 Il Governo regola i particolari in una speciale ordinanza.
-
-Art.
-
-50 59
-
-Altri sussidi
-
-Il Cantone sussidia inoltre:
-1.
-
-l'esercizio delle scuole professionali e delle classi intercantonali con corsi specializzati riconosciute dal Governo;
-
-2.
-
-l'organizzazione di corsi professionali specializzati nel Cantone;
-
-3.
-
-lo svolgimento di classi professionali e corsi professionali specializzati obbligatori fuori Cantone;
-
-4.
-
-l'organizzazione di corsi d'introduzione riconosciuti;
-
-5.
-
-60
-
-6.
-
-61
-
-7.
-
-l'organizzazione di esami intermedi;
-
-8.
-
-l'esercizio di laboratori per apprendisti;
-
-9.
-
-62 lo svolgimento di corsi di riqualificazione professionale e di preparazione agli esami professionali, agli esami
-
-professionali superiori e agli esami d’ammissione a scuole per tecnici e ad altre scuole superiori specializzate.
-10.
-
-63
-
-11.
-
-64 l'esercizio di scuole per tecnici e di altre scuole superiori specializzate;
-
-12.
-
-65 l'esercizio di classi di opzione professionale, di classi di anno di pratica, di classi di economia domestica, di
-
-corsi di economia domestica e di simili istituzioni ai sensi dell'articolo 14 capoverso 6.
-13.
-
-66 l'esercizio di case dell'apprendista e di pensionati di istituzioni di pretirocinio e di scuole di economia domestica
-
-e per contadine gestiti su basi di utilità pubblica.
-14.
-
-altre attrezzature e provvedimenti al servizio della formazione professionale.
-
-Art.
-
-51 67
-
-1
-
-Aliquote di sussidio
-
-68 Valgono le seguenti aliquote di sussidio:
-
-65
-
-percento per l'esercizio delle scuole per tecnici e di altre scuole superiori specializzate riconosciute dal Governo;
 
 55
 
-percento per l'esercizio delle scuole professionali riconosciute dal Governo. Il Governo può ridurre annualmente
-l'aliquota di sussidio di 2 punti percentuali al massimo, complessivamente di 4 punti percentuali al massimo;
+Diritto transitorio
 
-47
+1 Riconoscimenti cantonali di formazioni e di diplomi scolastici e professionali, nonché riconoscimenti dal punto di vista
 
-percento per l'esercizio di laboratori per apprendisti e lo svolgimento di corsi d'introduzione;
+del diritto a contributi secondo il diritto previgente rimangono validi anche dopo l'entrata in vigore della presente legge.
 
-40
+2 Per le procedure pendenti al momento dell'entrata in vigore della presente legge vengono applicate le disposizioni della
 
-percento per l'esercizio di classi specializzate intercantonali, per la gestione di classi professionali e corsi
-specializzati extracantonali, per lo svolgimento di corsi specializzati nel Cantone, di corsi di riqualificazione, di
-esami intermedi, come pure di corsi di perfezionamento professionale e di preparazione, per la gestione di case
-dell'apprendista e di pensionati di istituzioni di pretirocinio e di scuole di economia domestica e per contadine. Il
-Governo può ridurre annualmente di 2 punti percentuali al massimo, complessivamente di 4 punti percentuali al
-massimo le aliquote di sussidio per la gestione di case dell'apprendista e di pensionati di istituzioni di pretirocinio
-e di scuole di economia domestica e per contadine.
-
-2 Se le aliquote per vitto e alloggio delle case dell'apprendista e dei pensionati delle istituzioni di pretirocinio e delle
-
-scuole d'economia domestica e per contadine differiscono sostanzialmente dalle tariffe usuali del luogo di istituzioni
-uguali o simili, il Governo può ridurre adeguatamente l'aliquota di sussidio.
-3
-
-69 Per ulteriori misure e istituzioni che servono alla formazione professionale il Governo può concedere sussidi fino al
-
-40 percento. Esso può stanziare sussidi forfettari fino a 10‘000 franchi.
-Art.
-
-51bis 70 Spese e aliquote computabili
-a) Principio
-
-Sono computabili esclusivamente le spese effettivamente causate dall'organizzazione aziendale opportuna ed
-economica e direttamente connesse con la formazione e il perfezionamento professionali.
-Art.
-
-51ter 71
-
-b) Gruppi di spese e aliquote massime computabili
-
-1 Sono considerate spese computabili gli stipendi della direzione della scuola e del corpo insegnanti, come pure i mezzi
-
-didattici generali. Il Governo regola i particolari in una speciale ordinanza.
-2 Il Governo stabilisce le spese computabili per i sussidi alla gestione di case dell'apprendista e di pensionati delle
-
-istituzioni di pretirocinio e delle scuole d'economia domestica e per contadine.
-3 In casi speciali il Governo può dichiarare computabili altre spese.
-4 Il Governo stabilisce in una speciale ordinanza le aliquote massime computabili. All'atto di adeguare queste aliquote
-
-esso tiene conto di regola dell'evoluzione degli stipendi del personale dello Stato.
-5 Il Governo può emanare istruzioni più dettagliate in modo particolare per quanto riguarda la procedura d'allestimento
-
-del preventivo, l'organico e le grandezze indicative delle classi.
-Art.
-
-51quater 72
-
-Determinazione dei sussidi e anticipi
-
-1 Il dipartimento fissa i sussidi e disciplina la procedura di computo.
-2
-
-73 Vengono versati anticipi semestrali scolastici fino all'80 percento del presumibile sussidio cantonale e del sussidio
-
-alle spese residue dei comuni alle scuole professionali e alle istituzioni di pretirocinio.
-Art.
-
-51quinquies 74
-
-Riduzioni o rifiuto del versamento
-
-1 Per gli allievi extracantonali che frequentano unicamente la scuola professionale o un'istituzione di pretirocinio nel
-
-Cantone dei Grigioni i sussidi d'esercizio vengono di regola ridotti. Il Governo regola i particolari.
-75 Gli studenti delle scuole superiori specializzati provenienti dal Principato del Liechtenstein sono parificati agli
-studenti provenienti da altri cantoni. Nel caso delle scuole superiori specializzate è il Governo a stabilire il numero
-massimo ammesso e le rette scolastiche computabili degli studenti domiciliati all'estero.
-2
-
-3 I sussidi d'esercizio a pensionati vengono decurtati in rapporto agli allievi extracantonali rispetto al numero complessivo
-
-degli allievi.
-4 I sussidi cantonali possono essere ridotti o rifiutati, se il destinatario viola ripetutamente o in modo grave le prescrizioni
-
-della presente legge.
-Art.
-
-52 76
-
-Sussidi speciali ai costi residui
-
-1 Per le istituzioni situate sul territorio del Cantone, che sono organizzatrici responsabili di scuole superiori specializzate
-
-oppure offrono perfezionamento professionale come parte integrante essenziale della loro attività, il Cantone si assume i
-costi residui. Nell'accertamento dei costi residui non vengono incluse le assegnazioni facoltative di terzi. L'organizzatore
-responsabile della scuola partecipa con un contributo pari almeno al 5 percento dei costi residui.
-2 In caso di comprovata situazione finanziaria d'emergenza il Gran Consiglio può decidere sussidi aggiuntivi nel quadro
-
-del preventivo a favore di istituzioni per la formazione professionale situate sul territorio del Cantone, le cui spese
-d'esercizio non sono coperte da contributi pubblici.
-Art.
-
-52bis 77
-
-Condizioni e oneri per l'assunzione di costi residui
-
-1 L'assunzione di costi residui può essere munita di condizioni e oneri.
-2 In caso di istituzioni, i cui costi residui vengono assunti dai comuni o dal Cantone ai sensi degli articoli 14 capoverso 6,
-
-31 capoverso 2 e 52 capoverso 1, il preventivo dei costi e il conto annuale necessitano dell'approvazione del
-dipartimento. I costi residui da assumersi da parte dei comuni o del Cantone non possono superare le spese riconosciute
-dal dipartimento nel quadro del preventivo dei costi e del conto annuale approvati. L'articolo 51bis e 51quinquies
-capoverso 4 fanno stato per analogia.
-3 Il Governo disciplina i particolari, segnatamente gli stipendi massimi riconosciuti, in una speciale ordinanza. Per la
-
-retribuzione fanno stato le aliquote localmente applicate. Esso emana inoltre delle direttive sulla contabilità nonché
-sull'approvazione dei preventivi dei costi e dei conti annuali.
-VIII.
-
-Contenzioso
-
-Art.
-
-53 78
-
-Vie legali
-
-79 Il diretto interessato o il suo rappresentante legale possono inoltrare ricorso al consiglio scolastico competente entro
-dieci giorni contro i voti semestrali delle scuole professionali, dei quali si tiene conto per gli esami di fine tirocinio. La
-decisione del consiglio scolastico è definitiva.
-1
-
-2
-
-80 Decisioni concernenti la non ammissione a scuole professionali, scuole professionali superiori e scuole universitarie
-
-professionali, nonché decisioni concernenti il mancato superamento dell'esame di fine tirocinio, dell'esame di maturità
-professionale e dell'esame finale di scuole professionali superiori e scuole universitarie professionali possono essere
-impugnate entro dieci giorni presso il Dipartimento. Quest'ultimo decide in via definitiva.
-3 ... 81
-4 ... 82
-
-Art.
-
-53a 83
-
-Art.
-
-54 84
-
-Autorità penale
-
-Le contravvenzioni alle norme della legge federale sulla formazione professionale 85 vengono punite dal Dipartimento
-dell'educazione, della cultura e della protezione dell'ambiente. La procedura si conforma alle disposizioni della legge
-sulla giustizia penale 86 sulla procedura penale dinanzi ad autorità amministrative.
-IX.
-
-Disposizioni finali
-55 87
-
-Art.
-
-Stipulazione di convenzioni
-
-1 Nell'ambito della presente legge il Governo viene autorizzato a stipulare convenzioni di diritto amministrativo con altri
-
-cantoni o con l'estero.
-2 Per la concessione di sussidi edilizi restano riservate le competenze finanziarie ai sensi della Costituzione
-
-cantonale. 88
+presente legge.
 Art.
 
 56
 
-Esecuzione
+Referendum, entrata in vigore
 
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 89
-Art.
-
-57
-
-Entrata in vigore
-
-1 Il Governo stabilisce la data d'entrata in vigore della presente legge una volta accettata dal Popolo. 90
-2 A tal data vengono abrogate tutte le norme cantonali in contraddizione con la presente legge e in modo particolare la
-
-legge cantonale di attuazione della legge federale sulla formazione professionale 91 del 4 aprile 1965 e la legge
-sull'orientamento professionale e l'assistenza 92 agli apprendisti nel Cantone dei Grigioni del 22 ottobre 1961.
-... 93
-
-X.
-Art.
-
-58 94
+1 La presente legge è soggetta a referendum facoltativo.
+2 Il Governo stabilisce la data dell'entrata in vigore della presente legge 8 .
 
 Note finali
 1
 
-M 1o giu. 1981, 215; PGC 1981/82, 711 (1a lettura); PGC 1981/82, 933 (2a lettura)
+CSC 110.100
 
 2
 
-RS 412.10 e 412.101
+Pagina 1937
 
 3
 
-Introduzione giusta decreto popolare del 12 mar. 1995; M del 24 mag. 1994, 133; PGC 1994/95, 296
+PGC 2006/2007, 981
 
 4
 
-Testo riveduto con decreto popolare 3 mar. 1991; M 21 mag. 1990; PGC 1990/91, 375; dichiarato in vigore per il 1o lug.
-1991 con DG 19 mag. 1991
+CSC 170.420
 
 5
 
-Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+RS 412.10
 
 6
 
-Abrogazione giusta decreto popolare del 26 nov. 2000
+CSC 350.000
 
 7
 
-Testo giusta decreto popolare del 26 nov. 2000; M del 14 dic. 1999, 413; PGC 1999/2000, 939
+AGS 1982, 966 e modifiche secondo indice AGS
 
 8
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-9
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-10
-
-RS 412.10 e 412.101
-
-11
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-12
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-13
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-14
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-15
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-16
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-17
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-18
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-19
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-20
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-21
-
-Abrogazione giusta decreto popolare, del 12 mar. 1995; vedi nota all'art. 1bis
-
-22
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-23
-
-Cfr. CSC 430.470
-
-24
-
-Cfr. CSC 430.150
-
-25
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-26
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-27
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-28
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-29
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-30
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-31
-
-RS 412.10 e 220
-
-32
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-33
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-34
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-35
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-36
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-37
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-38
-
-Testo giusta decreto popolare del 3 mar. 1991; 26 nov. 2000; vedi nota all'art. 2
-
-39
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-40
-
-Testo giusta art. 1 della legge sull'adeguamento di atti normativi all'Accordo intercantonale sul riconoscimento dei
-diplomi scolastici e professionali del 25 aprile 2006, AGS 2006, FUC 2006_1799; entrato in vigore il 1° gen. 2007.
-
-41
-
-Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
-il 1° gen. 2007.
-
-42
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-43
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-44
-
-Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-45
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-46
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-47
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-48
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-49
-
-Testo giusta decisione popolare del 30 nov. 2003; M dell'11 mar. 2003 sul riesame delle strutture e delle prestazioni
-per il risanamento delle finanze cantonali, 3; PGC 2003/2004; 252 entra in vigore il 1° ago. 2004
-
-50
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-51
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-52
-
-Testo giusta decreto popolare 3 mar. 1991; vedi la nota all'art. 2
-
-53
-
-Testo giusta decreto popolare 3 mar. 1991; vedi la nota all'art. 2
-
-54
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-55
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-56
-
-Abrogazione giusta l'art. 25 della legge sulle borse di studio; CSC 450.200; entrata in vigore con l'anno scolastico
-2007/2008
-
-57
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-58
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-59
-
-Testo giusta decreto popolare del 3 mar. 1991; vedi nota 4 all'art. 2
-
-60
-
-Abrogazione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-61
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-62
-
-Testo giusta decisione popolare del 30 nov. 2003; M dell'11 mar. 2003 sul riesame delle strutture e delle prestazioni
-per il risanamento delle finanze cantonali, 3; PGC 2003/2004; 252 entra in vigore il 1° ago. 2004
-
-63
-
-Abrogazione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-64
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-65
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-66
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-67
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-68
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-69
-
-Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-70
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-71
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-72
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-73
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-74
-
-Introduzione giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-75
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-76
-
-Testo giusta decreto popolare del 12 mar. 1995; vedi nota all'art. 1bis
-
-77
-
-Introduzione 12 mar. 1995; vedi nota all'art. 1bis
-
-78
-
-Testo giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posto in vigore il 15 ago. 2004 con DG del 10 ago. 2004
-
-79
-
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrato in vigore il
-1° gen. 2007.
-
-80
-
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrato in vigore il
-1° gen. 2007.
-
-81
-
-Abrogazione giusta DGC del 20 apr. 2004, 741; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 560; PGC 2003/2004, 760; posta in vigore il 15 ago. 2004 con DG del 10 ago. 2004
-
-82
-
-Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
-il 1° gen. 2007.
-
-83
-
-Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3410; entrata in vigore
-il 1° gen. 2007.
-
-84
-
-Testo giusta revisione tramite art. 1 cif. 7 della legge sull'adeguamento di leggi all'art. 6 cif. 1 CEDU e art. 98a OG
-
-85
-
-RS 412.10
-
-86
-
-CSC 350.000
-
-87
-
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2; convenzione intercantonale sulle università
-professionali, vedi AGS 2000, 4901 (in tedesco)
-
-88
-
-CSC 110.100
-
-89
-
-CSC 430.010
-
-90
-
-Dichiarata in vigore con DG 21 giu. 1982 il 1o gen. 1983 e per l'inizio dell'anno scolastico 1982/83. Pubblicata nel FU
-no. 25/82
-
-91
-
-RC 1965, 37 e modifiche secondo l'indice
-
-92
-
-RC 1961, 292
-
-93
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
-
-94
-
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2
+Posta in vigore il 1° gen. 2008 con DG del 27 nov. 2007
