@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23946/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -69,8 +69,11 @@ des tâches concernant l’application de la législation sur la circulation
 routière ;
 j) il arrête les dispositions d’exécution de la présente loi.
 Art. 3
+
 Direction principalement responsable
+
 1 La Direction en charge de l’admission des personnes et des véhicules à la
+
 circulation 1) prend les décisions et les mesures qui ne sont pas attribuées
 par la présente loi ou ses dispositions d’exécution à une autre autorité.
 2 ...
@@ -105,9 +108,9 @@ de circulation publique appartenant à des particuliers.
 attribuées par les dispositions d’exécution de la présente loi.
 1) Actuellement :
 
-constructions.
-
 Direction de l’aménagement, de l’environnement et des
+
+constructions.
 
 Art. 6
 Préfets
@@ -141,7 +144,7 @@ b) l’interdiction de conduire un cycle ou un véhicule à traction animale ;
 c) l’interdiction de faire usage d’un permis de conduire étranger ou
 international.
 2 La Commission est composée de cinq membres et de trois suppléants.
-Elle peut faire appel à des experts qui ont voix consultative.....
+Elle peut faire appel à des experts qui ont voix consultative. ....
 3 La Commission est présidée par le directeur de l’Office de la circulation
 et de la navigation ou son adjoint. Son secrétariat est assumé par cet
 Office.
@@ -197,8 +200,7 @@ Principe
 recours conformément au code de procédure et de juridiction
 administrative.
 2 En particulier, les décisions de la Commission des mesures
-administratives peuvent faire l’objet d’un recours au Tribunal
-administratif.
+administratives peuvent faire l’objet d’un recours au Tribunal cantonal.
 Art. 13
 ...
 
@@ -246,8 +248,11 @@ Lorsque l’autorité compétente pour connaître de l’infraction la plus grav
 si l’infraction devait se révéler moins grave par la suite et entrer de ce fait
 dans la compétence d’une autre autorité.
 Art. 21
+
 Constatation de l’incapacité de conduire
+
 1 Les mesures visant à constater l’incapacité de conduire sont ordonnées
+
 par le juge d’instruction, un officier de police judiciaire ou les agents de la
 Police cantonale, conformément aux dispositions ci-après.
 2 Les tests préliminaires et le contrôle de l’alcoolémie au moyen d’un
@@ -258,8 +263,11 @@ b) pour ordonner de recueillir les urines ;
 c) pour libérer le médecin de l’obligation de procéder à un examen dans
 les cas prévus par le droit fédéral.
 Art. 22
+
 Contraventions de droit cantonal
+
 1 Les dispositions d’exécution de la présente loi peuvent prévoir pour les
+
 infractions qu’elles définissent une amende de 50 à 2000 francs.
 2 L’amende est prononcée par le préfet conformément au code de
 procédure pénale.
@@ -293,14 +301,19 @@ conditions, la compétence d’infliger d’autres amendes d’ordre, aux
 communes qui en font la demande. Il arrête, dans chaque cas, la liste des
 amendes qui peuvent être infligées.
 Art. 25
+
 b) Procédure
+
 1 L’amende d’ordre est perçue par l’agent communal préposé à cette tâche
+
 par la commune.
-2 A défaut de paiement immédiat ou dans les trente jours qui suivent,
+A défaut de paiement immédiat ou dans les trente jours qui suivent,
 l’infraction est dénoncée au conseil communal.
 3…
 4 Pour le surplus, l’article 86 de la loi du 25 septembre 1980 sur les
 communes est applicable.
+2
+
 Art. 26
 c) Produit de l’amende
 Le produit des amendes d’ordre que les communes encaissent leur est
