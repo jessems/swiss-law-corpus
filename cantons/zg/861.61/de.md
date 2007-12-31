@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.61"
 title: "Richtlinien für die Ausgestaltung und die Bemessung von Soziallöhnen im Rahmen von Integrationsprojekten"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/110495/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20645"
 format: "pdf"
 ---
@@ -17,12 +17,13 @@ von Soziallöhnen
 im Rahmen von Integrationsprojekten
 vom 15. Dezember 19981)
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 4 Abs. 1 Bst. b und Abs. 2 des Kantonsratsbeschlusses betreffend Soziallöhne im Rahmen von Integrationsprojekten vom 29. Oktober
-19982),
+gestützt auf § 4 Abs. 1 Bst. b und Abs. 2 des Kantonsratsbeschlusses betreffend
+Soziallöhne im Rahmen von Integrationsprojekten vom 29. Oktober 19982),
 erlässt folgende Richtlinien:
 1. Geltungsbereich
-Die Richtlinien gelten für Soziallöhne, die im Rahmen von Integrationsprojekten im Sinne von § 2 Abs. 1 des Kantonsratsbeschlusses und für die
-direkte Beschäftigung bei Gemeinden gemäss § 2 Abs. 4 des Kantonsratsbeschlusses zu entrichten sind.
+Die Richtlinien gelten für die Bemessung der Soziallöhne im Rahmen von
+Integrationsprojekten und bei direkter Beschäftigung in Gemeinden gemäss § 15bis Abs. 3 Sozialhilfegesetz. Im Übrigen gelten die Vorschriften
+zur Anwendung der SKOS-Richtlinien.3)
 2. Massgebende Kriterien für die Bemessung des Bruttosoziallohnes
 Die Höhe des Bruttosoziallohnes bemisst sich nach der Art und dem Umfang der zu erbringenden Leistung, der Berufserfahrung, sowie der Einsatzbereitschaft und der Leistung.
 3. Anforderungskategorien und Leistungsstufen
@@ -30,14 +31,15 @@ a) Hinsichtlich Art und Umfang der Leistung sowie der Berufserfahrung sind
 folgende Anforderungskategorien zu unterscheiden:
 Kategorie D: Einfache, nicht bis wenig qualifizierte Tätigkeit mit geringem Verantwortungsgrad für Ungelernte und Angelernte
 Kategorie C: Mässig komplexe, teilweise qualifizierte Tätigkeit mit mittlerem Verantwortungsgrad für Gelernte mit etwas Berufserfahrung oder Angelernte mit grosser Erfahrung
+GS 26, 259
+BGS 861.6
+3)
+Fassung gemäss Änderung vom 27. Nov. 2007 (GS 29, 475); in Kraft am 1. Jan. 2008.
 1)
 2)
 
-GS 26, 259
-BGS 861.6
-
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 861.61
 Kategorie B: Komplexere, qualifizierte, selbstständig ausgeführte und
@@ -121,7 +123,7 @@ neues Arztzeugnis oder eine Untersuchung durch einen Vertrauensarzt / eine
 Vertrauensärztin verlangen. Dieses Recht der Projektträgerschaft sowie die
 Verpflichtung der Beschäftigten, die Ärztin / den Arzt von der Schweigepflicht betreffend die Diagnose zu entbinden, sind im Arbeitsvertrag ausdrücklich zu statuieren.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 861.61
 Die Projektträgerschaft erstellt in Zusammenarbeit mit den Gemeinden
