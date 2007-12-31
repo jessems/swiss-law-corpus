@@ -3,165 +3,105 @@ jurisdiction: "GR"
 number: "912.010"
 title: "Viehwirtschaftsverordnung"
 lang: "it"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/40447/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/263453/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7818"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-912.010 Ordinanza concernente l'economia animale
-emanata dal Gran Consiglio il 28 marzo 2000 1
-ai sensi dell'art. 15 cpv. 3 e 4 della Costituzione cantonale 2 nonché dell'art. 35 della legge sulla conservazione e il
-promovimento dell'agricoltura 3
-I.
-Art.
+Ordinanza concernente l'economia animale
 
-Allevamento di animali e promovimento dell'economia animale
-1
+del 28 marzo 2000 (stato 1 gennaio 2008)
 
-Parificazione dei sessi
+emanata dal Gran Consiglio il 28 marzo 2000[^1]
 
-Le designazioni di persone, di funzioni e professioni nella presente ordinanza si riferiscono ad ambedue i sessi, per
-quanto non risulti altrimenti dal senso dell'ordinanza.
-Art.
+ai sensi dell'art. 15 cpv. 3 e 4 della Costituzione cantonale[^2] nonché dell'art. 35 della legge sulla conservazione e il promovimento dell'agricoltura[^3]
 
-2
+# 1. Allevamento di animali e promovimento dell'economia animale
 
-Sussidi
+###### Art. 1 Parificazione dei sessi
 
-Il Cantone versa sussidi per esami funzionali e ad organizzazioni di allevamento di bestiame per un ammontare pari alle
-aliquote fissate nell'ordinanza concernente l'allevamento di animali della Confederazione.
-Art.
+<sup>1</sup> Le designazioni di persone, di funzioni e professioni nella presente ordinanza si riferiscono ad ambedue i sessi, per quanto non risulti altrimenti dal senso dell'ordinanza.
 
-3
+###### Art. 2 \*…
 
-Commissione per l'economia animale
+###### Art. 3 Commissione per l'economia animale
 
-1 Il Governo designa una commissione per l'economia animale composta da un massimo di sette membri e ne nomina il
+<sup>1</sup> Il Governo designa una commissione per l'economia animale composta da un massimo di sette membri e ne nomina il presidente. La carica di presidente è limitata a quattro anni. La durata in carica dei membri della commissione è al massimo di 12 anni.
 
-presidente. La carica di presidente è limitata a quattro anni. La durata in carica dei membri della commissione è al
-massimo di 12 anni.
-2 Le diverse organizzazioni operanti nell'ambito dell'economia animale vanno tenute in considerazione in misura
+<sup>2</sup> Le diverse organizzazioni operanti nell'ambito dell'economia animale vanno tenute in considerazione in misura appropriata.
 
-appropriata.
-3 La commissione per l'economia animale esamina questioni concernenti l'allevamento, la tenuta degli animali e la
+<sup>3</sup> La commissione per l'economia animale esamina questioni concernenti l'allevamento, la tenuta degli animali e la vendita e, se del caso, presenta proposte al Dipartimento competente.
 
-vendita e, se del caso, presenta proposte al Dipartimento competente.
-Art.
+###### Art. 4 Esposizioni cantonali
 
-4
+<sup>1</sup> Il Governo è autorizzato a svolgere esposizioni cantonali di bestiame, combinandole possibilmente con un'esposizione agricola generale.
 
-Esposizioni cantonali
+###### Art. 5 Sussidi alle esposizioni
 
-Il Governo è autorizzato a svolgere esposizioni cantonali di bestiame, combinandole possibilmente con un'esposizione
-agricola generale.
-Art.
+<sup>1</sup> Il Cantone può accordare sussidi per esposizioni e presentazioni di animali di portata regionale e sovraregionale.
 
-5
+###### Art. 6 Provvedimenti supplementari
 
-Sussidi alle esposizioni
+<sup>1</sup> Il Cantone può accordare sussidi per provvedimenti particolari atti a promuovere l'allevamento o la tenuta di bovini o di bestiame minuto nonché di equini.
 
-Il Cantone può accordare sussidi per esposizioni e presentazioni di animali di portata regionale e sovraregionale.
-Art.
+###### Art. 7 Determinazione dei sussidi
 
-6
+<sup>1</sup> Il Gran Consiglio stabilisce annualmente il credito complessivo per i sussidi ai sensi degli articoli dal 4 al 6.
 
-Provvedimenti supplementari
+<sup>2</sup> Il Governo disciplina i particolari.
 
-Il Cantone può accordare sussidi per provvedimenti particolari atti a promuovere l'allevamento o la tenuta di bovini o di
-bestiame minuto nonché di equini.
-Art.
+###### Art. 8 Vendita di bestiame
 
-7
+<sup>1</sup> Il Cantone promuove la vendita di animali da reddito e contribuisce ai provvedimenti della Confederazione per la vendita del bestiame.
 
-Determinazione dei sussidi
+<sup>2</sup> Può erogare contributi per la sorveglianza del mercato, la pubblicità e provvedimenti atti a sgravare il mercato; le caratteristiche qualitative possono essere tenute in speciale considerazione.
 
-1 Il Gran Consiglio stabilisce annualmente il credito complessivo per i sussidi ai sensi degli articoli dal 4 al 6.
-2 Il Governo disciplina i particolari.
+<sup>3</sup> Esso può delegare a un'organizzazione agricola l'attuazione di questi provvedimenti.
 
-Art.
+###### Art. 9 Elenco dei mercati
 
-8
+<sup>1</sup> Dopo aver sentito gli ambienti interessati, l'Ufficio dell'agricoltura[^4] redige annualmente un elenco dei mercati di bestiame da reddito e dei mercati di prodotti rurali.
 
-Vendita di bestiame
+<sup>2</sup> Dopo ogni mercato riportato nell'elenco, il comune deve notificare all'Ufficio dell'agricoltura il numero degli animali che vi sono stati esposti.
 
-1 Il Cantone promuove la vendita di animali da reddito e contribuisce ai provvedimenti della Confederazione per la
+# 2. Disposizioni transitorie
 
-vendita del bestiame.
-2 Può erogare contributi per la sorveglianza del mercato, la pubblicità e provvedimenti atti a sgravare il mercato; le
+###### Art. 10 \*…
 
-caratteristiche qualitative possono essere tenute in speciale considerazione.
-3 Esso può delegare a un'organizzazione agricola l'attuazione di questi provvedimenti.
+###### Art. 11 \*…
 
-Art.
+# 3. Disposizioni finali
 
-9
+###### Art. 12 Abrogazione del diritto previgente
 
-Elenco dei mercati
+<sup>1</sup> L'ordinanza sull'allevamento, lo smercio e l'assicurazione del bestiame del 26 maggio 1994[^5] è abrogata al momento dell'entrata in vigore della presente ordinanza.
 
-1 Dopo aver sentito gli ambienti interessati, l'Ufficio dell'agricoltura 4 redige annualmente un elenco dei mercati di
+###### Art. 13 Entrata in vigore
 
-bestiame da reddito e dei mercati di prodotti rurali.
-2 Dopo ogni mercato riportato nell'elenco, il comune deve notificare all'Ufficio dell'agricoltura il numero degli animali che
+<sup>1</sup> La presente ordinanza entra in vigore insieme con la revisione parziale della legge sulla conservazione e il promovimento dell'agricoltura[^6].
 
-vi sono stati esposti.
-II.
+Tabella modifiche - Secondo decisione
 
-Disposizioni transitorie
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 28.03.2000 | 01.01.2001 | atto normativo | prima versione | - |
+| 18.04.2007 | 01.01.2008 | Art. 2 | abrogazione | - |
+| 18.04.2007 | 01.01.2008 | Art. 10 | abrogazione | - |
+| 18.04.2007 | 01.01.2008 | Art. 11 | abrogazione | - |
 
-Art.
+Tabella modifiche - Secondo articolo
 
-10
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 28.03.2000 | 01.01.2001 | prima versione | - |
+| Art. 2 | 18.04.2007 | 01.01.2008 | abrogazione | - |
+| Art. 10 | 18.04.2007 | 01.01.2008 | abrogazione | - |
+| Art. 11 | 18.04.2007 | 01.01.2008 | abrogazione | - |
 
-Raggruppamento
-
-Per cinque anni il Cantone promuove il raggruppamento delle assicurazioni comunali in assicurazioni regionali del
-bestiame.
-Art.
-
-11
-
-Esperti di bestiame
-
-Il Governo nomina esperti di bestiame fino a quando un altro ente non si assumerà questo compito, ma al più tardi fino al
-31 dicembre 2005.
-III.
-
-Disposizioni finali
-
-Art.
-
-12
-
-Abrogazione del diritto previgente
-
-L'ordinanza sull'allevamento, lo smercio e l'assicurazione del bestiame del 26 maggio 1994 è abrogata al momento
-dell'entrata in vigore della presente ordinanza.
-Art.
-
-13
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore insieme con la revisione parziale della legge sulla conservazione e il
-promovimento dell'agricoltura 5 .
-Note finali
-1
-
-M 14 dic. 1999, 413, PGC 1999/2000, 939
-
-2
-
-CSC 110.100
-
-3
-
-CSC 910.000
-
-4
-
-Ora Ufficio per l'agricoltura e la geoinformazione
-
-5
-
-1o gennaio 2001
+[^1]: M 14 dic. 1999, 413, PGC 1999/2000, 939
+[^2]: Nella nuova Cost. cant. art. 32 cpv. 1; CSC 110.100
+[^3]: CSC 910.000
+[^4]: Ora Ufficio per l'agricoltura e la geoinformazione
+[^5]: AGS 1994, 3170
+[^6]: 1° gennaio 2001
