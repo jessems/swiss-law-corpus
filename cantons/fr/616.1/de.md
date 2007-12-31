@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20091/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4623"
 format: "pdf"
 ---
@@ -241,7 +241,7 @@ Subventionsgesetz
 2
 
 Sollte das Gesamtvolumen der veranschlagten Nettosubventionen für
-Funktionsausgaben 22 % des gesamten kantonalen Steueraufkommens
+Funktionsausgaben 41 % des gesamten kantonalen Steueraufkommens
 erreichen, so beantragt der Staatsrat dem Grossen Rat Änderungen von
 gesetzlichen Bestimmungen über Subventionen. Der Staatsrat regelt den
 Vollzug dieser Bestimmung im Einzelnen.
@@ -249,11 +249,8 @@ Vollzug dieser Bestimmung im Einzelnen.
 Unmittelbar auf die Subventionen anwendbare Bestimmungen
 1. Allgemeine Grundsätze
 Art. 22
-
 Anrechenbare Ausgaben
-
 1 Anrechenbar sind nur Ausgaben, die tatsächlich entstanden sind und die
-
 für die wirtschaftliche und rationelle Erfüllung der Aufgabe erforderlich
 sind.
 2 Ausgaben, die die vom Staat angewandten Normen übersteigen, sind
@@ -559,3 +556,9 @@ das Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2001 (StRB 20.3.2000).
 
 12
+
+Subventionsgesetz
+
+616.1
+
+13
