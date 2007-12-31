@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/743"
 title: "Ordonnance du 7 novembre 2007 sur les parcs d'importance nationale (Ordonnance sur les parcs, OParcs)"
 short: "OParcs"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20071201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/743/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-743-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les parcs d’importance nationale
 451.36
 
 (Ordonnance sur les parcs, OParcs)
-du 7 novembre 2007 (Etat le 1er décembre 2007)
+du 7 novembre 2007 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 23l et 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -129,14 +129,25 @@ Convention-programme
 
 de programme au maximum dans le cas des parcs nationaux et pour une période de
 programme dans le cas des parcs naturels régionaux et des parcs naturels périurbains.
-Art. 6
+Art. 62
 
-Compte rendu
+Autres dispositions de procédure
 
-Le canton présente à l’OFEV tous les ans un compte rendu de l’utilisation des aides
-financières globales.
+Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
+du paysage3 s’appliquent par analogie au versement, au compte rendu et au contrôle,
+ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de
+présenter un compte rendu et de fournir une prestation.
 
 2
+
+3
+
+2
+
+Nouvelle teneur selon le ch. I 25 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 451.1
 
 Ordonnance sur les parcs
 
@@ -230,7 +241,7 @@ Attribution
 1 L’organe responsable attribue le label «Produit» après qu’un organisme de certifi-
 
 cation accrédité pour le champ d’application de la présente ordonnance selon
-l’art. 14 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation2 a
+l’art. 14 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation4 a
 certifié le respect des conditions d’attribution.
 2 Il attribue le label pour la durée de la certification.
 3 Si la certification est révoquée pendant cette période, l’organe responsable retire le
@@ -272,7 +283,7 @@ nationaux se distingue en outre par la singularité et la qualité particulière
 rural ainsi que par les lieux et monuments significatifs d’un point de vue historique
 et culturel.
 
-2
+4
 
 4
 
@@ -375,7 +386,7 @@ Protection de la nature et du paysage
 
 4 La zone centrale est inscrite sur la carte aéronautique visée à l’art. 61, let. a, de
 
-l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique3 avec mention
+l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique5 avec mention
 de l’obligation de vigilance en cas de survol.
 Art. 18
 
@@ -430,7 +441,7 @@ Superficie
 
 ce principe si:
 
-3
+5
 
 6
 
@@ -555,7 +566,7 @@ b.
 
 d’accéder avec un véhicule quel qu’il soit, à l’exception des véhicules non
 motorisés sur les itinéraires signalés selon l’art. 54a de l’ordonnance du
-5 septembre 1979 sur la signalisation routière4;
+5 septembre 1979 sur la signalisation routière6;
 
 c.
 
@@ -591,7 +602,7 @@ Zone de transition
 Pour permettre des activités de découverte de la nature et pour garantir la fonction
 tampon par rapport à la zone centrale, il faut dans la zone de transition:
 
-4
+6
 
 8
 
@@ -682,12 +693,12 @@ Garantie territoriale et activités ayant un effet sur l’organisation
 du territoire
 
 1 Le parc doit être inscrit au plan directeur approuvé conformément à l’art. 11, al. 1,
-de la loi du 22 juin 1979 sur l’aménagement du territoire5.
+de la loi du 22 juin 1979 sur l’aménagement du territoire7.
 2 Les autorités chargées de l’aménagement du territoire conformément à la loi sur
 
 l’aménagement du territoire doivent:
 
-5
+7
 
 a.
 
@@ -743,7 +754,7 @@ politique régionale, les infrastructures, la défense nationale, le sport, la p
 patrimoine culturel et des monuments historiques, ainsi qu’avec les cantons.
 4 Il veille à la protection du label «Parc» et du label «Produit» conformément à la loi
 
-du 28 août 1992 sur la protection des marques6, au contrôle de leur utilisation et à
+du 28 août 1992 sur la protection des marques8, au contrôle de leur utilisation et à
 leur promotion.
 5 Il édicte, après avoir pris l’avis des cantons, des directives sur les conditions
 
@@ -763,7 +774,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2007.
 
-6
+8
 
 10
 
