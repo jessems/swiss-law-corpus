@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20071001-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er octobre 2007)
+du 9 mars 2007 (Etat le 1er janvier 2008)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -36,38 +36,7 @@ Exceptions au régime de la concession
 1 Les exceptions au régime de la concession au sens de l’art. 8, al. 1, let. a à d, OGC
 
 sont réglées dans l’annexe 1 de la présente ordonnance.
-2 L’utilisation de fréquences au sens de l’art. 8, al. 1, let. e, OGC est une utilisation
-
-de fréquences au moyen d’installations réceptrices de radiocommunication exclusivement utilisées pour la réception:
-a.
-
-de signaux émis par des stations de radiophare et par des satellites d’aide à la
-navigation;
-
-b.
-
-d’émissions du service mobile aéronautique sur des fréquences situées entre
-108 et 137 MHz, ainsi que sur la fréquence de 1090 MHz;
-
-c.
-
-d’émissions de radiocommunication d’amateurs;
-
-d.
-
-d’émissions de radiocommunication à usage général;
-
-e.
-
-d’annonces météorologiques;
-
-f.
-
-de services d’observation de la Terre;
-
-g.
-
-de fréquences étalon et de signaux horaires.
+2 ...2
 
 Art. 2
 
@@ -85,14 +54,6 @@ b.
 
 l’utilisation se fait en accord avec le pilote de l’aéronef.
 
-RO 2007 1023
-1
-RS 784.102.1
-
-784.102.11
-
-Télécommunications
-
 2 L’utilisation d’installations de radiocommunication exemptées du régime de la
 
 concession n’est soumise à aucune autre restriction.
@@ -107,6 +68,18 @@ Identification des émetteurs et des récepteurs
 
 ment, le code d’identification ou d’appel déterminé dans la concession pour chaque
 émetteur ou récepteur participant aux radiocommunications.
+
+RO 2007 1023
+1
+RS 784.102.1
+2
+Abrogé par le ch. I de l’O de l’OFCOM du 30 nov. 2007, avec effet au 1er janv. 2008
+(RO 2007 7087).
+
+784.102.11
+
+Télécommunications
+
 2 Il doit émettre le code d’identification ou d’appel au moment où la liaison est éta-
 
 blie, puis toutes les dix minutes.
@@ -149,14 +122,7 @@ Art. 6
 Bandes de fréquences
 
 Les bandes de fréquences suivantes peuvent être utilisées par les radioamateurs:
-
-2
-
-Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
-
 a.
-
-784.102.11
 
 pour les titulaires d’une concession de radioamateur CEPT ou d’une concession de radioamateur 1 ou 2:
 
@@ -171,6 +137,46 @@ Bande de fréquences
 7100,000 – 7200,000 kHz
 10100,000 – 10150,000 kHz
 14000,000 – 14250,000 kHz
+2
+
+Statut pour les
+liaisons terrestres
+
+Statut pour les liaisons Puissance maximale
+de radioamateurs par d’émissiona
+satellite
+
+Secondaireb
+Primaire
+Secondaireb
+Secondaireb
+Primaire
+Secondaireb
+Secondaireb
+Primaire
+
+Non autorisé
+Non autorisé
+Non autorisé
+Non autorisé
+Primaire
+Secondaireb
+Non autorisé
+Primaire
+
+1 W ERPe
+1000 W
+1000 W
+1000 W
+1000 W
+100 W ERPe
+1000 W
+1000 W
+
+Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
+
+Bande de fréquences
+
 14250,000 – 14350,000 kHz
 18068,000 – 18168,000 kHz
 21000,000 – 21450,000 kHz
@@ -219,6 +225,8 @@ Bande de fréquences
 248,000 –
 250,000 GHz
 
+784.102.11
+
 Statut pour les
 liaisons terrestres
 
@@ -226,14 +234,6 @@ Statut pour les liaisons Puissance maximale
 de radioamateurs par d’émissiona
 satellite
 
-Secondaireb
-Primaire
-Secondaireb
-Secondaireb
-Primaire
-Secondaireb
-Secondaireb
-Primaire
 Primaire
 Primaire
 Primaire
@@ -268,14 +268,6 @@ Secondaireb
 Secondaireb
 Primaire
 
-Non autorisé
-Non autorisé
-Non autorisé
-Non autorisé
-Primaire
-Secondaireb
-Non autorisé
-Primaire
 Non autorisé
 Primaire
 Primaire
@@ -310,14 +302,6 @@ Secondaireb
 Secondaireb
 Primaire
 
-1 W ERPe
-1000 W
-1000 W
-1000 W
-1000 W
-100 W ERPe
-1000 W
-1000 W
 1000 W
 1000 W
 1000 W
@@ -355,18 +339,20 @@ Primaire
 3
 
 784.102.11
-b.
 
 Télécommunications
 
-pour les titulaires d’une concession de radioamateur 3:
+b.3 pour les titulaires d’une concession de radioamateur 3:
+Bandes de fréquences
 
-Bande de fréquences
+Statut pour les liaisons
+terrestres
 
-144,000
-430,000
-435,000
-438,000
+1810,000 – 1850,000 kHz Primaire
+1850,000 – 2000,000 kHz Secondaireb
+3500,000 – 3800,000 kHz Secondaireb
+21000,000 – 21450,000 kHz Primaire
+28000,000 – 29700,000 kHz Primaire
 a
 
 b
@@ -374,37 +360,20 @@ c
 d
 e
 
-–
-–
-–
-–
+Statut pour les liaisons de Puissance maximale
+radioamateurs par satellite d’émissiona
 
-146,000 MHz
-435,000 MHz
-438,000 MHz
-440,000 MHz
-
-Statut pour les
-liaisons terrestres
-
-Statut pour les liaisons Puissance maximale
-de radioamateurs par d’émissiona
-satellite
-
-Primaire
-Secondaireb
-Primaire
-Secondaireb
-
-Primaire
 Non autorisé
-Secondaireb
 Non autorisé
+Non autorisé
+Primaire
+Primaire
 
-50 W
-50 W
-50 W
-50 W
+100 W
+100 W
+100 W
+100 W
+100 W
 
 La puissance de crête à la sortie d’un émetteur est la moyenne de la puissance qu’un
 émetteur peut fournir au cours d’un cycle de radiofréquence correspondant à l’amplitude
@@ -459,13 +428,21 @@ oblique.
 Principauté de Liechtenstein avec une concession de radioamateur CEPT ou une
 concession de radioamateur 1 ou 2 doit faire précéder son indicatif d’appel de
 l’adjonction «HBØ/» (HB zéro barre oblique).
-4 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
-Principauté de Liechtenstein avec une concession de radioamateur 3 doit faire précéder son indicatif d’appel de l’adjonction «HBØY/» (HB zéro Yankee barre oblique).
+3
 
 4
 
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 7087).
+
 Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
+
+784.102.11
+
+4 Le concessionnaire qui exploite son installation de radiocommunication dans la
+
+Principauté de Liechtenstein avec une concession de radioamateur 3 doit faire précéder son indicatif d’appel de l’adjonction «HBØY/» (HB zéro Yankee barre oblique).
 
 Chapitre 3
 
@@ -474,8 +451,6 @@ Examens d’opérateur en radiocommunications
 Art. 8
 
 Inscription à l’examen
-
-784.102.11
 
 1 Toute personne qui veut passer l’examen doit s’inscrire par écrit à l’OFCOM. Elle
 
@@ -521,19 +496,18 @@ Condition requise pour réussir l’examen
 pline.
 2 Un résultat est suffisant lorsque le candidat obtient au moins 70 points sur 100.
 
+5
+
+784.102.11
 Art. 13
+
+Télécommunications
 
 Prescriptions d’examen
 
 L’annexe 2 règle en détail les examens pour l’obtention des certificats au sens de
 l’art. 56, al. 1, OGC.
-
-5
-
-784.102.11
 Art. 14
-
-Télécommunications
 
 Examen complémentaire
 
@@ -554,7 +528,7 @@ Perception des émoluments
 
 1 Les émoluments au sens des art. 6 à 9 de l’ordonnance de l’Office fédéral de la
 
-communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications2 doivent être versés au plus tard 8 jours avant l’examen.
+communication du 22 décembre 1997 sur les redevances dans le domaine des télécommunications4 doivent être versés au plus tard 8 jours avant l’examen.
 2 Les candidats qui ne se présentent pas à l’examen doivent acquitter l’émolument
 
 de base, à moins qu’ils ne se désistent par écrit au plus tard 8 jours avant l’examen.
@@ -571,26 +545,28 @@ Art. 17
 Abrogation du droit en vigueur
 
 L’ordonnance de l’Office fédéral de la communication du 9 décembre 1997 sur la
-gestion des fréquences et les concessions de radiocommunication3 est abrogée.
+gestion des fréquences et les concessions de radiocommunication5 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-2
-3
+4
+5
 
 6
 
-RS 784.106.11
+[RO 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
+2006 4671, 2007 1051. RO 2007 7101 art. 32 let. b].
 [RO 1998 494, 1999 602, 2000 1090 3021, 2001 3392, 2002 2122, 2003 5197,
 2005 687 4629 5143, 2006 2917 4667]
 
 7
 
-4
-5
+7
+
+6
 
 1
 
@@ -608,8 +584,6 @@ RS 784.106.11
 
 – 5000,000 kHz
 
-–
-
 59,750
 
 60,250
@@ -623,8 +597,6 @@ RS 784.106.11
 140,000
 
 148,500
-
-315,000
 
 dBµA/m (10m)
 
@@ -642,10 +614,7 @@ dBµA/m (10m); réduction
 
 nW ERP
 
-–5
-
 –15
-dBµA/m (10m)
 
 dBµA/m (10m)
 
@@ -663,8 +632,6 @@ dBµA/m (10m)
 
 dBµA/m (10m)
 dBµA/m (10m)
-
-Implants médicaux
 
 Applications inductives
 
@@ -690,10 +657,38 @@ Applications inductives
 
 Utilisation
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429).
-Voir RS 784.101.21 annexe 2
+1005-09
 
-600,000 kHz
+1005-08
+
+1005-07
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-06
+
+1006-01
+
+1005-01
+
+RIR7
+
+Annexe 16
+(art. 1, al. 1)
+
+784.102.11
+
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429). Mise à jour selon le ch. II de l’O de l’OFCOM du 30 nov. 2007,
+en vigueur depuis le 1er janv. 2008 (RO 2007 7087).
+Voir RS 784.101.21 annexe 2
 
 148,500 kHz
 
@@ -745,36 +740,7 @@ Liste des exceptions au régime de la concession au sens de l’art. 8, al. 1, l
 
 Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
 
-1006-03
-
-1005-09
-
-1005-08
-
-1005-07
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-06
-
-1006-01
-
-1005-01
-
-RIR5
-
-Annexe 14
-(art. 1, al. 1)
-
-784.102.11
+– 6795,000 kHz
 
 – 8800,000 kHz
 
@@ -796,7 +762,7 @@ Annexe 14
 
 – 27760,000 kHz
 
-– 27200,000 kHz
+6765,000
 
 7400,000
 
@@ -818,29 +784,25 @@ Annexe 14
 
 26990,000
 
-26990,000
-
 8
 
-– 6795,000 kHz
-
-6765,000
+– 30000,000 kHz
 
 – 3400,000 kHz
 
 3155,000
 
-– 30000,000 kHz
+– 6795,000 kHz
 
 – 6700,000 kHz
 
 1600,000
 
-– 6795,000 kHz
+6765,000
 
 – 7000,000 kHz
 
-6765,000
+5000,000
 
 457,200 kHz
 
@@ -850,11 +812,15 @@ Annexe 14
 
 1500,000
 
-5000,000
+600,000 kHz
 
 600,000 kHz
 
 –
+
+–
+
+315,000
 
 400,000
 
@@ -871,7 +837,7 @@ dBµA/m (10m)
 
 dBµA/m (10m)
 
-100
+dBµA/m (10m)
 
 100
 
@@ -898,8 +864,6 @@ dBµA/m (10m)
 42
 
 –20
-
-mW ERP
 
 mW ERP
 
@@ -937,6 +901,8 @@ dBµA/m (10m)
 
 –8
 
+–5
+
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
@@ -968,16 +934,13 @@ ou valeur de champ maximale
 
 1005-14
 
+1006-03
+
 RIR
 
 1008-03
 
 1005-05
-
-Télécommande de modèles réduits
-
-1007-01
-
 Télécommande, transmission de données et télémétrie 1021-02
 
 Applications à courte portée non spécifiques
@@ -1014,23 +977,17 @@ Détection de victimes d’avalanche
 
 Applications inductives (RFID et EAS)
 
+Implants médicaux
+
 Utilisation
 
 784.102.11
 
 9
 
-40,990 MHz
-
 –
 
-–
-
-40,665
-
-40,710
-
-40,700 MHz
+148,100
 
 148,775 MHz
 
@@ -1042,17 +999,11 @@ Utilisation
 
 169,5875 MHz
 
-–
+169,6000 MHz
+
+170,5125 MHz
 
 –
-
-–
-
-87,500
-
-121,450
-
-148,100
 
 161,2875 –
 
@@ -1062,47 +1013,59 @@ Utilisation
 
 169,4875 –
 
-169,6000 MHz
-
-170,5125 MHz
-
-173,1125 MHz
-
 169,5875 –
 
 170,4875 –
 
-173,0875 –
-
 121,550 MHz
-
-72,2625 MHz
 
 108,000 MHz
 
-72,2375 –
+–
+
+87,500
+
+40,710
 
 40,695 MHz
 
 40,700 MHz
 
-–
+121,450
 
 –
+
+40,665
+
+40,990 MHz
+
+–
+
+40,660
+
+40,700 MHz
 
 35,225 MHz
 
-39,600 MHz
-
-40,660
+72,2625 MHz
 
 –
 
 40,660
+
+–
 
 –
 
 34,995
+
+39,600 MHz
+
+72,2375 –
+
+–
+
+– 27880,000 kHz
 
 27810,000
 
@@ -1110,14 +1073,11 @@ Utilisation
 
 – 27100,000 kHz
 
-– 27880,000 kHz
-
 27090,000
 
-Gamme de fréquences
-(fréquences collectives)
+100
 
-dBµA/m (10m)
+mW ERP
 
 mW ERP
 
@@ -1139,20 +1099,6 @@ mW ERP
 
 mW ERP
 
-mW ERP
-
-mW ERP
-
-mW ERP
-
-mW ERP
-
-mW ERP
-
-mW ERP
-
-2,5 W ERP
-
 1
 
 10
@@ -1162,6 +1108,16 @@ mW ERP
 10
 
 10
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
+
+mW ERP
 
 2,5 W ERP
 
@@ -1185,12 +1141,23 @@ mW ERP
 
 100
 
+dBµA/m (10m)
+
+mW ERP
+
 100
+
+– 27200,000 kHz
+
+26990,000
 
 42
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
+
+Gamme de fréquences
+(fréquences collectives)
 
 Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
 
@@ -1206,31 +1173,9 @@ Gestion des fréquences et concessions de radiocommunication. O de l'OFCOM
 
 1002-02
 
+1007-01
+
 RIR
-
-1001-01
-
-1001-08
-
-1009-08
-
-1001-07
-
-1009-07
-
-0504-01
-
-1022-02
-
-0504-02
-
-1013-19
-
-1021-08
-
-1007-04
-
-Télécommande, transmission de données et télémétrie 1021-09
 
 Systèmes d’alarme
 
@@ -1254,6 +1199,28 @@ Applications sylvicoles
 
 Télécommande de modèles réduits (aéronef)
 
+1001-01
+
+1001-08
+
+1009-08
+
+1001-07
+
+1009-07
+
+0504-01
+
+1022-02
+
+0504-02
+
+1013-19
+
+1021-08
+
+1007-04
+
 Télécommande, transmission de données et télémétrie 1021-03
 
 Télécommande de modèles réduits
@@ -1268,6 +1235,8 @@ Applications audio sans fil (surveillance de bébés)
 
 Applications ferroviaires (Eurobalise, Euroloop)
 
+Télécommande de modèles réduits
+
 Utilisation
 
 784.102.11
@@ -1276,13 +1245,15 @@ Utilisation
 
 434,790 MHz
 
-434,5125 MHz
-
 –
 
 –
 
 –
+
+–
+
+402,000
 
 406,000
 
@@ -1290,9 +1261,15 @@ Utilisation
 
 433,050
 
-433,2375 –
+216,000 MHz
 
-243,050 MHz
+434,790 MHz
+
+433,6375 –
+
+–
+
+–
 
 –
 
@@ -1302,23 +1279,17 @@ Utilisation
 
 –
 
-863,000
-
-863,000
-
-863,000
-
-–
+434,040
 
 446,000
 
 446,100
 
-434,790 MHz
+863,000
 
-–
+863,000
 
-434,040
+863,000
 
 870,000 MHz
 
@@ -1330,9 +1301,11 @@ Utilisation
 
 446,100 MHz
 
+434,5125 MHz
+
 434,2125 MHz
 
-433,6375 –
+433,2375 –
 
 434,790 MHz
 
@@ -1340,25 +1313,25 @@ Utilisation
 
 405,000 MHz
 
-–
+243,050 MHz
 
 –
 
-216,000 MHz
-
-173,350 MHz
-
-402,000
-
 –
-
-174,000
 
 242,950
+
+173,350 MHz
 
 –
 
 173,100
+
+174,000
+
+173,1125 MHz
+
+173,0875 –
 
 Gamme de fréquences
 (fréquences collectives)
@@ -1423,10 +1396,14 @@ mW ERP
 
 100
 
+2,5 W ERP
+
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
 
 RIR
+
+1022-01
 
 1008-05
 
@@ -1437,8 +1414,6 @@ RIR
 1006-02
 
 0504-02
-
-1022-01
 
 Applications à courte portée non spécifiques
 (FHSS / voix et audio exclus)
@@ -1485,6 +1460,8 @@ Equipements radio pour services d’urgences
 Applications de biotélémétrie médicale
 
 Télécommande, transmission de données et télémétrie 1021-04
+
+Télécommande, transmission de données et télémétrie 1021-09
 
 Utilisation
 
@@ -2757,11 +2734,7 @@ RIR
 
 17
 
-27,000
-
-77,000
-
-81,000
+–
 
 –
 
@@ -2772,6 +2745,10 @@ RIR
 –
 
 –
+
+75,000
+
+76,000
 
 77,000
 
@@ -2779,34 +2756,16 @@ RIR
 
 244,000
 
-246,000
-
-123,000
-
-85,000
-
-61,500
-
-64,000
-
-34,500
-
-76,000
-
 –
 
 34,200
 
-75,000
+61,000
 
 –
 
 24,050
 
-24,250
-
-24,250
-
 –
 
 –
@@ -2819,11 +2778,7 @@ RIR
 
 24,000
 
-24,250
-
-26,650
-
-61,000
+59,000
 
 –
 
@@ -2837,6 +2792,36 @@ RIR
 
 Gamme de fréquences
 (fréquences collectives)
+
+246,000
+
+123,000
+
+81,000
+
+77,000
+
+85,000
+
+61,500
+
+63,000
+
+64,000
+
+34,500
+
+27,000
+
+24,250
+
+24,250
+
+24,250
+
+26,650
+
+GHz
 
 GHz
 
@@ -2873,7 +2858,10 @@ mW EIRP
 mW peak EIRP
 
 mW EIRP
+
 mW EIRP
+
+dBW EIRP
 
 100
 
@@ -2894,6 +2882,8 @@ W peak EIRP
 –41,3 dBm EIRP/MHz
 
 100
+
+25
 
 –41,3 dBm EIRP/MHz
 
@@ -2926,6 +2916,8 @@ Cuve avec détection de niveau par onde radio
 
 Applications à courte portée non spécifiques
 
+Faisceaux hertziens point à point
+
 Cuve avec détection de niveau par onde radio
 
 Radiolocalisation civile (sécurité routière)
@@ -2954,6 +2946,8 @@ Utilisation
 
 1008-14
 
+0302-47
+
 1004-12
 
 1108-02
@@ -2980,7 +2974,7 @@ Annexe 2
 (art.13)
 
 Liste des prescriptions d’examen 5
-6
+8
 
 No
 
@@ -3001,7 +2995,7 @@ de radioamateur novice
 03
 04
 
-6
+8
 
 5
 
