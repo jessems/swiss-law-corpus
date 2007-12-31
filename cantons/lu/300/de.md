@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "300"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54815/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10314"
 format: "pdf"
 ---
@@ -36,33 +36,25 @@ soll.
 
 Strafen
 
-1
+1 Zuwiderhandlungen gegen dieses Gesetz werden mit Busse bestraft. 3
 
-Zuwiderhandlungen gegen dieses Gesetz werden mit Busse bestraft. 3
+2 In leichten Fällen kann ein Verweis ausgesprochen werden.
 
-2
-
-In leichten Fällen kann ein Verweis ausgesprochen werden.
-
-3
-
-Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse. 3
+3 Enthalten behördliche Erlasse nur eine allgemeine Strafandrohung, ist die Strafe Busse. 3
 
 §4
 
 Gemeindestrafrecht
 
-Die Gemeinden haben die Befugnis, zur Durchsetzung der von ihnen erlassenen Rechtssätze
+1 Die Gemeinden haben die Befugnis, zur Durchsetzung der von ihnen erlassenen Rechtssätze
+
 Strafbestimmungen für bestimmte Tatbestände aufzustellen.
-1
 
-2
+2 Strafbestimmungen von Gemeinden bedürfen der Genehmigung durch den Regierungsrat.
 
-Strafbestimmungen von Gemeinden bedürfen der Genehmigung durch den Regierungsrat.
+3 Die Strafverfolgung wird im ordentlichen Verfahren durchgeführt. Sie erfolgt jedoch nur auf Anzeige der
 
-Die Strafverfolgung wird im ordentlichen Verfahren durchgeführt. Sie erfolgt jedoch nur auf Anzeige des
-Gemeinderates.
-3
+Gemeinde. 3a
 
 §54
 
@@ -74,13 +66,11 @@ II. Die einzelnen Übertretungen
 
 Vernachlässigung von Aufsicht und Pflege
 
-Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse 4a bestraft, wenn die Tat
+1 Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse 4a bestraft, wenn die Tat
+
 nicht unter die Art. 134 und 219 StGB 5 fällt.
-1
 
-2
-
-Der Richter verständigt die Vormundschaftsbehörde.
+2 Der Richter verständigt die Vormundschaftsbehörde.
 
 §7
 
@@ -93,18 +83,15 @@ wird mit Busse bestraft.
 2. Übertretungen gegen das Vermögen
 
 §8
-1
 
 Verunreinigungen fremden Eigentums
 
-Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder Plakate anbringt,
+1 Wer unbefugt auf öffentlichem oder privatem Eigentum Zeichen, Inschriften oder Plakate anbringt,
 
 wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet,
 wird mit Busse bestraft.
 
-2
-
-Die Verletzung privaten Eigentums wird nur auf Antrag verfolgt.
+2 Die Verletzung privaten Eigentums wird nur auf Antrag verfolgt.
 
 3. Übertretungen gegen die Sicherheit
 
@@ -119,14 +106,12 @@ erheblich gefährdet, wird mit Busse bestraft.
 
 Vermummung
 
-Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen oder sonstigen
+1 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen oder sonstigen
+
 bewilligungspflichtigen Menschenansammlungen auf öffentlichem Grund durch Vermummung unkenntlich
 macht, wird mit Busse bestraft.
-1
 
-2
-
-Die zuständige Behörde kann in begründeten Fällen Ausnahmen bewilligen.
+2 Die zuständige Behörde kann in begründeten Fällen Ausnahmen bewilligen.
 
 § 10
 
@@ -137,29 +122,26 @@ Wer behördliche oder Firmenstempel ohne Berechtigung bestellt oder bestellen l�
 
 Verbrecherwerkzeug
 
-Wer Waffen, Werkzeuge oder Geräte, von denen er weiss oder annehmen muss, dass sie zur Begehung
+1 Wer Waffen, Werkzeuge oder Geräte, von denen er weiss oder annehmen muss, dass sie zur Begehung
+
 eines Verbrechens bestimmt sind, herstellt, herstellen lässt, in Gewahrsam hat, verwahren lässt oder einem
 andern überlässt, wird mit Busse bestraft.
-1
 
 Absatz 2 7
 § 12
 
 Halten gefährlicher Tiere
 
-Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt, wird mit Busse
+1 Wer ein gefährliches oder ein bösartiges Tier nicht gehörig verwahrt oder beaufsichtigt, wird mit Busse
+
 bestraft.
-1
 
-2
+2 Der Richter kann das Tier töten lassen.
 
-Der Richter kann das Tier töten lassen.
+3 Der Regierungsrat wird im übrigen ermächtigt, eine Verordnung über das Halten von wilden und
 
-Der Regierungsrat wird im übrigen ermächtigt, eine Verordnung über das Halten von wilden und
 gefährlichen Tieren zu erlassen. Der Regierungsrat kann in dieser Verordnung weitere Straftatbestände
 aufstellen.
-3
-
 § 13
 
 Unbefugtes Schiessen
@@ -188,6 +170,7 @@ Missbrauch von Läutwerken und Alarmvorrichtungen
 
 Wer Läutwerke oder Alarmvorrichtungen zur Beunruhigung oder Belästigung missbraucht, wird auf Antrag
 mit Busse bestraft.
+
 § 18
 
 Ruhestörung und unanständiges Benehmen
@@ -196,16 +179,14 @@ Wer durch Lärm oder groben Unfug die Nachtruhe stört,
 wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise aufführt,
 wird mit Busse bestraft.
 § 19
-1
 
 Trunkenheit
 
-Wer durch Trunkenheit öffentliches Ärgernis erregt, wird mit Busse bestraft. 10
+1 Wer durch Trunkenheit öffentliches Ärgernis erregt, wird mit Busse bestraft. 10
 
-Die Polizei kann Betrunkene, die öffentliches Ärgernis erregen, zur Vermeidung weiterer Störungen nach
+2 Die Polizei kann Betrunkene, die öffentliches Ärgernis erregen, zur Vermeidung weiterer Störungen nach
+
 Hause oder in Spitalpflege bringen oder bis zu 24 Stunden in Gewahrsam nehmen.
-2
-
 § 20
 
 Übertretung allgemeiner Verbote
@@ -238,13 +219,11 @@ wird mit Busse bestraft.
 
 Beseitigung einer Leiche
 
-Wer eine Leiche oder Teile einer Leiche heimlich auf die Seite schafft, aussetzt oder verbrennt, wird mit
+1 Wer eine Leiche oder Teile einer Leiche heimlich auf die Seite schafft, aussetzt oder verbrennt, wird mit
+
 Busse bestraft.
-1
 
-2
-
-Versuch und Gehilfenschaft sind strafbar.
+2 Versuch und Gehilfenschaft sind strafbar.
 
 § 25
 
@@ -252,26 +231,24 @@ Unbefugte Berufsausübung und Titelanmassung
 
 Wer ohne die erforderliche Bewilligung einen Beruf ausübt, ein Gewerbe oder ein Handelsgeschäft betreibt
 oder die in der Bewilligung enthaltenen Befugnisse überschreitet,
-wer unberechtigt einen Titel oder eine Berufsbezeichnung (einen akademischen Titel, Diplom, Patent usw.)
 
+wer unberechtigt einen Titel oder eine Berufsbezeichnung (einen akademischen Titel, Diplom, Patent usw.)
 führt, um den Anschein besonderer Auszeichnungen oder Fähigkeiten zu erwecken,
 wird mit Busse bestraft.
 § 26
 
 Unerlaubte Sammlungen
 
-Wer öffentlich oder von Haus zu Haus ohne Bewilligung Gaben sammelt oder Abzeichen und dergleichen
-verkauft, wird mit Busse bestraft.
-1
+1 Wer öffentlich oder von Haus zu Haus ohne Bewilligung Gaben sammelt oder Abzeichen und dergleichen
 
-Das Ergebnis der Sammlung wird eingezogen und ist für gemeinnützige Zwecke zu verwenden, sofern die
+verkauft, wird mit Busse bestraft.
+
+2 Das Ergebnis der Sammlung wird eingezogen und ist für gemeinnützige Zwecke zu verwenden, sofern die
+
 Rückerstattung an die Spender nicht mehr möglich ist oder die Kosten der Rückerstattung in keinem
 tragbaren Verhältnis zu den Spenden stehen würden.
-2
 
-3
-
-Der Regierungsrat regelt das Sammeln von Gaben und den Verkauf von Abzeichen durch eine Verordnung.
+3 Der Regierungsrat regelt das Sammeln von Gaben und den Verkauf von Abzeichen durch eine Verordnung.
 
 § 27 11
 § 28 12
@@ -297,17 +274,13 @@ vermeintliches Recht durchzusetzen, wird, auf Antrag, mit Busse bestraft.
 
 Unerlaubter Verkehr mit Gefangenen
 
-Wer ohne Erlaubnis mit Gefangenen in Verkehr tritt oder Sachen in die Anstalt hinein- oder
+1 Wer ohne Erlaubnis mit Gefangenen in Verkehr tritt oder Sachen in die Anstalt hinein- oder
+
 herausschmuggelt, wird mit Busse bestraft.
-1
 
-2
+2 Versuch und Gehilfenschaft sind strafbar.
 
-Versuch und Gehilfenschaft sind strafbar.
-
-3
-
-Das Schmuggelgut verfällt dem Staat. Der Regierungsrat regelt das weitere auf dem Verordnungsweg.
+3 Das Schmuggelgut verfällt dem Staat. Der Regierungsrat regelt das weitere auf dem Verordnungsweg.
 
 § 33
 
@@ -315,53 +288,50 @@ Unterlassen der Notwehranzeige
 
 Wer in Notwehr oder Notstand eine Person getötet oder erheblich verletzt hat und dies nicht sofort der
 Polizei meldet, wird mit Busse bestraft.
-
 § 34
 
 Nichtanzeige verbrecherischer Vorhaben
 
-Wer vom Vorhaben eines Verbrechens zu einer Zeit, da dessen Verhütung möglich ist, glaubhafte Kenntnis
+1 Wer vom Vorhaben eines Verbrechens zu einer Zeit, da dessen Verhütung möglich ist, glaubhafte Kenntnis
+
 erhält und es unterlässt, davon der Polizei oder dem Bedrohten unverzüglich Anzeige zu machen, wird, wenn
 die Tat begangen oder versucht worden ist, mit Busse bestraft.
-1
 
-Diese Anzeigepflicht gilt für Verbrechen gegen Leib und Leben, gegen die Freiheit, gegen die öffentliche
+2 Diese Anzeigepflicht gilt für Verbrechen gegen Leib und Leben, gegen die Freiheit, gegen die öffentliche
+
 Gesundheit, gegen den Staat und die Landesverteidigung sowie für gemeingefährliche Verbrechen.
-2
 
-Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass sein Verhalten entschuldbar ist, so kann
-der Richter von einer Bestrafung Umgang nehmen (Art. 305 Abs. 2 StGB).
-3
+3 Steht der Täter in so nahen Beziehungen zu dem Begünstigten, dass sein Verhalten entschuldbar ist, so
+
+kann der Richter von einer Bestrafung Umgang nehmen (Art. 305 Abs. 2 StGB).
 
 III. Schlussbestimmungen
 § 35
 
 Bereinigung des kantonalen Strafrechts
 
-Das Gesetz über die Einführung des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 im
-Kanton Luzern vom 18. Dezember 1940 14 wird aufgehoben.
-1
+1 Das Gesetz über die Einführung des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937
 
-Soweit Strafbestimmungen kantonaler Erlasse als Strafen Arbeitshaus oder Gefängnis androhen, treten an
+im Kanton Luzern vom 18. Dezember 1940 14 wird aufgehoben.
+
+2 Soweit Strafbestimmungen kantonaler Erlasse als Strafen Arbeitshaus oder Gefängnis androhen, treten an
+
 deren Stelle Busse.
-2
-
 § 36
 
 Genehmigung und Bereinigung von Gemeindestrafrecht 15
 
-Vor Inkrafttreten dieses Gesetzes erlassene Strafbestimmungen der Gemeinden bedürfen der Genehmigung
+1 Vor Inkrafttreten dieses Gesetzes erlassene Strafbestimmungen der Gemeinden bedürfen der Genehmigung
+
 des Regierungsrates, auch wenn der betreffende Erlass schon früher genehmigt worden ist.
-1
 
-Geltende Strafbestimmungen, die innert Jahresfrist seit Inkrafttreten dieses Gesetzes nicht genehmigt
+2 Geltende Strafbestimmungen, die innert Jahresfrist seit Inkrafttreten dieses Gesetzes nicht genehmigt
+
 werden, treten auf diesen Zeitpunkt ausser Kraft.
-2
 
-Soweit Strafbestimmungen kommunaler Erlasse als Strafe Haft oder Busse androhen, tritt an deren Stelle
+3 Soweit Strafbestimmungen kommunaler Erlasse als Strafe Haft oder Busse androhen, tritt an deren Stelle
+
 Busse. 15
-3
-
 § 37
 
 Änderung des Verwaltungsrechtspflegegesetzes
@@ -370,10 +340,10 @@ Das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 16 wird wie folgt 
 
 § 71 Abs. 3:
 
-Für unrichtige Beweisauskünfte kann die Behörde die Straffolgen nach dem Übertretungsstrafgesetz
+3 Für unrichtige Beweisauskünfte kann die Behörde die Straffolgen nach dem Übertretungsstrafgesetz
+
 androhen. In diesem Falle sind die Vorschriften über das Recht zur Verweigerung der Zeugenaussage
 sinngemäss anwendbar (§§ 77–79).
-3
 
 § 95:
 
@@ -388,9 +358,7 @@ Das Gesetz über die Strafprozessordnung vom 3. Juni 1957 17 wird wie folgt erg�
 
 § 230 Abs. 3 (neu):
 
-3
-
-Für die Kosten dieser Massnahme gilt § 299.
+3 Für die Kosten dieser Massnahme gilt § 299.
 
 § 39
 
@@ -408,6 +376,7 @@ Die Sekretäre: Heinz Brönnimann, Kurt Stalder
 1 SR 311.0
 2 GR 1976 172
 3 Fassung gemäss Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 4 Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
 4a Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26,
 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
@@ -452,6 +421,8 @@ Steuergesetz
 3. 5. 04
 Strafprozess11. 9. 06
 ordnung, Änderung
+Änderung
+19. 3. 07
 
 2.
 3.
@@ -459,6 +430,7 @@ ordnung, Änderung
 5.
 6.
 7.
+8.
 
 Datum
 
@@ -511,14 +483,20 @@ G 2000 1
 G 2004 349
 G 2006 277
 
+K 2007 740
+
+G 2007 108
+
 § 30
 § 9a
 §§ 5, 14
 §§ 3, 11, 16, 19, 36
+§4
 
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 geändert
 
 1
