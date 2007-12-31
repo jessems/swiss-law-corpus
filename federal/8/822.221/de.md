@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1)"
 short: "ARV 1"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Motorfahrzeugführer und -führerinnen
 822.221
 
 (Chauffeurverordnung, ARV 1)
-vom 19. Juni 1995 (Stand am 1. Juli 2007)
+vom 19. Juni 1995 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes
@@ -1339,33 +1339,34 @@ oder sie nicht ist;
 
 g.
 
-die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
-Betrieb, die Herausgabe der Kontrolldokumente und der gespeicherten Daten
-oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige
-Angaben erteilt;
+...52
 
 h.
 
-das Gesamtsystem des digitalen Fahrtschreibers derart manipuliert, dass dieser falsche Daten liefert.52
+das Gesamtsystem des digitalen Fahrtschreibers derart manipuliert, dass dieser falsche Daten liefert.53
 
 3 Wer die nach den Sonderbestimmungen (Art. 19 und 20) bestehenden Pflichten
 
-oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.53
+oder anzuwendenden Vorschriften verletzt, wird mit Busse bestraft.54
 4 Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Füh-
 
 rers oder einer Führerin veranlasst oder nicht nach seinen Möglichkeiten verhindert,
 untersteht der gleichen Strafandrohung wie der Führer oder die Führerin. Der Richter kann den Führer oder die Führerin milder bestrafen oder von einer Bestrafung
 absehen, wenn die Umstände es rechtfertigen.
+
 50
 51
 52
 53
+54
 
 20
 
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2191).
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2191).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 2191).
 Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 1689).
@@ -1388,28 +1389,17 @@ handlung begangen wurde, ist auch der Kanton zuständig, der sie feststellt.
 über die Strafverfolgung unterrichtet.
 
 7. Abschnitt: Vollzug
-Art. 2354
+Art. 2355
 
 Aufgaben der Kantone
 
 1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für die Erteilung,
 
-den Entzug und die Ungültigkeitserklärung der Fahrer-, Unternehmens- und Kontrollkarten zuständigen Stellen sowie die für den Vollzug zuständigen Behörden.
-Letztere erstatten dem Bundesamt für Strassen alle zwei Jahre Bericht.
-2 Die Vollzugsbehörden führen auf der Strasse und in den Betrieben Kontrollen
+den Entzug und die Ungültigerklärung der Fahrer-, Unternehmens- und Kontrollkarten zuständigen Stellen sowie die für den Vollzug zuständigen Behörden.56
+2 Die Kontrolle der Arbeits- und Ruhezeiten auf der Strasse und in den Betrieben
 
-durch. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation bestimmt deren Mindestanzahl.
-3 Die
-
-Betriebskontrollen werden am Geschäftssitz des Betriebs oder in dessen
-Zweigniederlassungen (Art. 18 Abs. 4) durchgeführt. Liegt der Geschäftssitz des
-Betriebs nicht in dem Kanton, wo das Fahrzeug immatrikuliert ist, so orientiert der
-Immatrikulationskanton die zur Betriebskontrolle zuständige Behörde. Erfasst der
-Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13 Buchstaben b, c und d,
-so können die Daten der Kontrollbehörde in der von ihr verlangten Form und unter
-Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg
-übermittelt werden.
-
+richtet sich nach der Strassenverkehrskontrollverordnung vom 28. März 200757.58
+3 ...59
 4 Die Vollzugsbehörden erstellen ein Verzeichnis der Betriebe, die im Kanton ihren
 
 Geschäftssitz oder eine Zweigniederlassung haben. Sie führen eine Liste der jedem
@@ -1420,19 +1410,40 @@ Aufgaben des Bundes
 
 1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion55 kann generelle Weisungen für den Vollzug dieser Verordnung erlassen.
-2 Das Bundesamt für Strassen56 kann im Einzelfall aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
+tion60 kann generelle Weisungen für den Vollzug dieser Verordnung erlassen.
+2 Das Bundesamt für Strassen61 kann im Einzelfall aus zwingenden Gründen Abwei-
 
-54
+chungen von einzelnen Bestimmungen gestatten.
+3 Das
+
+Bundesamt für Strassen legt in Übereinstimmung mit den internationalen
+Vorschriften die Form und das Aussehen der Fahrtschreiberkarten fest und gibt sie
+heraus.62
+
 55
 56
+57
+58
+59
+60
+61
+62
 
 Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 1689).
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2191).
+SR 741.013
+Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 2191).
+Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 2191).
 Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796).
 Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796).
+Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1689).
 
 21
 
@@ -1440,31 +1451,22 @@ Ausdruck gemäss Art. 1 Ziff. 21 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 
 
 Arbeitnehmerschutz
 
-3 Das
-
-Bundesamt für Strassen legt in Übereinstimmung mit den internationalen
-Vorschriften die Form und das Aussehen der Fahrtschreiberkarten fest und gibt sie
-heraus.57
-
 4 Die Eidgenössische Zollverwaltung ist zuständig für die Erteilung, den Entzug und
 
-die Ungültigkeitserklärung der Werkstattkarten.58
+die Ungültigkeitserklärung der Werkstattkarten.63
 
 8. Abschnitt: ...
-Art. 25−2859
+Art. 25−2864
 
 9. Abschnitt: Inkrafttreten
 Art. 29
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-57
-58
-59
+63
+64
 
 22
 
-Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1689).
 Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 1689).
 Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006
