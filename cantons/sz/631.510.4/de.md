@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.4"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/84667/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17167"
 format: "pdf-layout"
 ---
@@ -33,7 +33,9 @@ Die allgemeinen Studiengebühren für die immatrikulierten Studierenden der Päd
 
 ###### Art. 3[^5] Vorbereitungskurs
 
-Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in einem anderen Kanton 8'400 Franken. Für die Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
+<sup>1</sup> Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in einem anderen Kanton 8'400 Franken. Für die Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
+
+<sup>2</sup> Für Studierende, die infolge Nichtbestehens der Eintrittsprüfung gemäss Art. 10 und 11 des PHZ-Aufnahmereglements den Vorbereitungskurs oder Teile davon wiederholen, beträgt die Kursgebühr unabhängig vom Wohnsitz 500 Franken.
 
 ###### Art. 4 Gaststudierende
 
@@ -117,12 +119,12 @@ Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen 
 
 Diese Verordnung tritt auf den 1. April 2003 in Kraft.[^9] Sie ist zu veröffentlichen.
 
-[^1]: GS 20-405 mit Änderungen vom 19. September 2003 (GS 20-425) und vom 17. November 2005 (GS 21-42).
+[^1]: GS 20-405 mit Änderungen vom 19. September 2003 (GS 20-425), vom 17. November 2005 (GS 21-42) und vom 7. Dezember 2007 (GS 21-171).
 [^2]: SRSZ 631.510.1.
 [^3]: Bisheriger Abs. 2 aufgehoben am 17. November 2005.
 [^4]: Fassung vom 17. November 2005.
-[^5]: Fassung vom 17. November 2005.
+[^5]: Abs. 1 in der Fassung vom 17. November 2005; Abs. 2 neu eingefügt am 7. Dezember 2007.
 [^6]: Abs. 1 in der Fassung vom 19. September 2003.
 [^7]: Fassung vom 17. November 2005.
 [^8]: Neu eingefügt am 17. November 2005.
-[^9]: Abl 2003 731; Änderungen vom 19. September 2003 sind am 1. Mai 2003 (Abl 2003 1610) und vom 17. November 2005 am 1. August 2006 (Abl 2005 1938) in Kraft getreten.
+[^9]: Abl 2003 731; Änderungen vom 19. September 2003 sind am 1. Mai 2003 (Abl 2003 1610), vom 17. November 2005 am 1. August 2006 (Abl 2005 1938) und vom 7. Dezember 2007 am 1. Januar 2008 (Abl 2008 66) in Kraft getreten.
