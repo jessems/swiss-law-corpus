@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "160.310.1"
 title: "Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/85583/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17402"
 format: "pdf-layout"
 ---
@@ -33,7 +33,7 @@ Kirche ist überall, wo Menschen im Namen Jesu Christi zusammengekommen, wo Gott
 
 ###### § 3 Evangelisch-reformierte Kantonalkirche
 
-<sup>1</sup> Die Evangelisch-reformierte Kantonalkirche Schwyz hat ihren Grund im Evangelium Jesu Christi und ist darauf verpflichtet. Das Evangelium ist Richtpunkt des Glaubens, Lebens und Handelns in unserer Welt. Die Evangelischreformierte Kantonalkirche bekennt dieses Evangelium in der Gemeinschaft mit der gesamten christlichen Kirche aller Zeiten.
+<sup>1</sup> Die Evangelisch-reformierte Kantonalkirche Schwyz hat ihren Grund im Evangelium Jesu Christi und ist darauf verpflichtet. Das Evangelium ist Richtpunkt des Glaubens, Lebens und Handelns in unserer Welt. Die Evangelisch-reformierte Kantonalkirche bekennt dieses Evangelium in der Gemeinschaft mit der gesamten christlichen Kirche aller Zeiten.
 
 <sup>2</sup> Im Sinne der Reformation ist sie bereit, ihren Auftrag und ihre Gestalt in unserer Welt immer wieder am Evangelium zu überprüfen. Sie ist sich ihrer Vorläufigkeit als Gemeinschaft unvollkommener, aber von Gott geliebter Menschen bewusst.
 
@@ -379,7 +379,7 @@ In den Aufgabenbereich der Synode fallen:
 
 <sup>3</sup> Der Kirchenratspräsident führt zusammen mit einem anderen Kirchenratsmitglied die rechtsverbindliche Unterschrift.
 
-###### § 42 Aufgaben
+###### § 42[^7] Aufgaben
 
 <sup>1</sup> Der Kirchenrat leitet die Evangelisch-reformierte Kantonalkirche, vollzieht die Beschlüsse der Synode und vertritt die Kantonalkirche nach aussen.
 
@@ -390,8 +390,9 @@ In den Aufgabenbereich der Synode fallen:
 - c) Vorbereitung und Antragstellung zu den Geschäften der Synode,
 - d) Jahresbericht zu Handen der Synode,
 - e) Entscheide bei Streitigkeiten zwischen Kirchgemeinden und die Verwaltungsrechtspflege,
-- f) Vernehmlassungen,
-- g) Vereidigung der Kirchgemeinderatspräsidenten.
+- f) Entscheide bei Konflikten zwischen Pfarrern, Pfarrern und Kirchgemeinden sowie innerhalb von Kirchgemeinden einschliesslich dem Erlass von Disziplinarmassnahmen,
+- g) Vernehmlassungen,
+- h) Vereidigung der Kirchgemeinderatspräsidenten.
 
 ###### § 43 Finanzkompetenzen
 
@@ -433,13 +434,15 @@ Die Geschäftsprüfungskommission der Kantonalkirche besteht aus dem Präsidente
 
 # VI. Gemeinsame Bestimmungen
 
-###### § 49 Amtsdauer und Amtsantritt
+###### § 49[^8] Amtsdauer – Beginn und Beendigung
 
-<sup>1</sup> Die Amtsdauer der Synodalen, aller Kirchenbehörden und Amtsträger beträgt vier Jahre.
+<sup>1</sup> Die Amtsdauer der Synodalen und aller Kirchenbehörden beträgt vier Jahre, eine Wiederwahl ist möglich.
 
 <sup>2</sup> Die Amtsdauer beginnt jeweils am 1. Januar nach den Erneuerungswahlen.
 
-<sup>3</sup> Für Pfarrer kann eine stille Wiederwahl erfolgen.
+<sup>3</sup> Pfarrer werden auf unbefristete Zeit gewählt.
+
+<sup>4</sup> Über Begründung und Beendigung des Dienstverhältnisses der Pfarrer erlässt die Synode eine besondere Regelung.
 
 ###### § 50 Unvereinbarkeit
 
@@ -473,13 +476,13 @@ Sofern das kirchliche Recht keine entsprechende Vorschrift enthält, kommt sinng
 
 ###### § 55 Inkrafttreten
 
-<sup>1</sup> Diese Verfassung bedarf der Zustimmung der stimmberechtigten Mitglieder der Kirchgemeinden[^7] und der Genehmigung durch den Kantonsrat.
+<sup>1</sup> Diese Verfassung bedarf der Zustimmung der stimmberechtigten Mitglieder der Kirchgemeinden[^9] und der Genehmigung durch den Kantonsrat.
 
 <sup>2</sup> Die Verfassung tritt auf den 1. Januar des nach der Genehmigung durch den Kantonsrat folgenden Jahres in Kraft.
 
 ###### § 56 Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verfassung[^8] werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verfassung[^10] werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
 
 <sup>2</sup> Davon ausgenommen sind die Statuten und Reglemente der Kirchgemeinden, welche innert 5 Jahren der Verfassung anzupassen sind.
 
@@ -489,11 +492,13 @@ Sofern das kirchliche Recht keine entsprechende Vorschrift enthält, kommt sinng
 
 <sup>2</sup> Die Neuwahlen haben spätestens an der ersten Kirchgemeindeversammlung nach Inkrafttreten dieser Verfassung bzw. an der ersten Synode stattzufinden. Bis dahin bleiben die bisherigen Amtsträger im Amt.
 
-[^1]: Nicht im Abl veröffentlicht; mit Änderung vom 10. November 2001 (Abl 2001 1966).
+[^1]: Nicht im Abl veröffentlicht. Mit Änderungen vom 10. November 2001 (GS 20-330) und vom 21. April 2007 (GS 21-165).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 in der Fassung vom 10. November 2001.
 [^4]: Abs. 1 Bst. a in der Fassung vom 10. November 2001.
 [^5]: Bst. c und k in der Fassung vom 10. November 2001.
 [^6]: Abs. 1 und 2 in der Fassung vom 10. November 2001.
-[^7]: Angenommen in der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein (Abl 1996 1672).
-[^8]: 1. Januar 1998 (Abl 1997 1862); Änderung vom 10. November 2001 gemäss § 55 Abs. 2 auf den 1. Januar 2003 in Kraft getreten.
+[^7]: Abs. 2 Bst. f, g und h (neu) in der Fassung vom 21. April 2007.
+[^8]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 21. April 2007.
+[^9]: Angenommen in der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein (Abl 1996 1672).
+[^10]: 1. Januar 1998 (Abl 1997 1862); Inkrafttreten der Änderungen: vom 10. November 2001 am 1. Januar 2003 und vom 21. April 2007 am 1. Januar 2008 (Abl 2007 2424).
