@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/26825/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "pdf"
 ---
@@ -80,12 +80,14 @@ die ihm zur Verfügung standen, um sich der schädigenden Handlung oder
 Unterlassung zu widersetzen, nicht ergriffen hat.
 Art. 7
 Genugtuung
-1 Bei Körperverletzung oder Tötung eines Menschen steht, wenn die
+Bei Körperverletzung oder Tötung eines Menschen steht, wenn die
 Umstände es rechtfertigen, dem Verletzten oder den Angehörigen des
 Getöteten ein Anspruch auf eine angemessene Geldsumme als Genugtuung
 zu.
 2 Wird jemand auf andere Weise widerrechtlich in seiner Persönlichkeit
 verletzt, so steht ihm ebenfalls ein Anspruch auf eine Geldsumme als
+1
+
 2
 
 Haftung der Gemeinwesen – G
@@ -117,18 +119,23 @@ Der Amtsträger haftet dem Gemeinwesen für den Schaden, den er ihm
 durch vorsätzliche oder grobfahrlässige Verletzung seiner Amtspflichten
 unmittelbar zufügt.
 Art. 11
+
 Indirekter Schaden
+
 1 Hat ein Gemeinwesen einem Dritten auf Grund dieses oder eines andern
+
 Gesetzes eine Entschädigung geleistet, so steht ihm der Rückgriff auf den
 Amtsträger zu, der den Schaden durch vorsätzliche oder grobfahrlässige
 Verletzung seiner Amtspflichten verschuldet hat.
 2 Dieses Recht bleibt auch nach der Auflösung des Rechtsverhältnisses
 zwischen dem Amtsträger und dem Gemeinwesen bestehen.
+
 Art. 12
 Haftung mehrerer
-1 Haben mehrere Amtsträger einen Schaden gemeinsam verschuldet, so
+Haben mehrere Amtsträger einen Schaden gemeinsam verschuldet, so
 haften sie dem Gemeinwesen bei Vorsatz solidarisch und bei grober
 Fahrlässigkeit anteilmässig nach der Grösse ihres Verschuldens.
+1
 
 3
 
@@ -149,8 +156,7 @@ Geltendmachung der Ansprüche einer Körperschaft gemäss Artikel 10 oder
 11 obliegt deren vollziehendem Organ.
 2 Der Entscheid obliegt jedoch:
 a) dem Grossen Rat in bezug auf die Ansprüche des Staates gegen die
-Mitglieder des Grossen Rates, des Staatsrates, des Kantonsgerichts und
-des Verwaltungsgerichts;
+Mitglieder des Grossen Rates, des Staatsrate und des Kantonsgerichts;
 b) der Gemeindeversammlung oder dem Generalrat in bezug auf die
 Ansprüche der Gemeinde gegen die Mitglieder dieser Organe oder des
 Gemeinderates;
@@ -168,14 +174,21 @@ gegen die Mitglieder eines ihrer Organe;
 b) dem Gemeinderat in bezug auf die Ansprüche einer Anstalt der
 Gemeinde gegen die Mitglieder eines Organs dieser Anstalt.
 Art. 15
+
 c) Verfahren vor dem Grossen Rat
+
 1 Obliegt der Entscheid dem Grossen Rat, so hört eine Kommission den
+
 Amtsträger an und holt die sachdienlichen Auskünfte ein.
+
 2 Der Grosse Rat entscheidet nach Anhörung des Berichts der Kommission
+
 in geheimer Abstimmung.
+
 Art. 16
 Ergänzendes Recht
 Im Übrigen sind die Bestimmungen des Obligationenrechts anwendbar.
+
 4
 
 Haftung der Gemeinwesen – G
@@ -187,18 +200,29 @@ Zuständigkeit und Verfahren
 Art. 17
 Zuständigkeit
 1 Für die Beurteilung von Klagen, die sich auf dieses Gesetz stützen, ist
-das Verwaltungsgericht zuständig.
+das Kantonsgericht zuständig.
 2 Die Klagen Dritter gegen den Staat wegen einer Schädigung durch ein
 Mitglied des Grossen Rates, des Staatsrates, des Kantonsgerichts oder des
 Verwaltungsgerichts sowie die Klagen des Staates gegen die Mitglieder
-dieser Behörden fallen jedoch in die Zuständigkeit des Bundesgerichts.
+dieser Behörden fallen jedoch in die Zuständigkeit des Bundesgerichts. 1)
+1) Der Absatz 2 wird später an das Bundesgerichtsgesetz angepasst.
+
 Art. 18
 Verfahren im Allgemeinen
 1 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren
-vor dem Verwaltungsgericht nach dem Gesetz über die
+vor
+dem
+Kantonsgericht
+nach
+dem
+Gesetz
+über
+die
 Verwaltungsrechtspflege.
 2 Das Verfahren vor dem Bundesgericht wird durch Bundesrecht geregelt.
-Die Artikel 20 bis 26 dieses Gesetzes finden jedoch Anwendung.
+Die Artikel 20 bis 26 dieses Gesetzes finden jedoch Anwendung. 1)
+1) Der Absatz 2 wird später an das Bundesgerichtsgesetz angepasst.
+
 Art. 19
 …
 
@@ -216,29 +240,31 @@ b) beim Gemeinderat oder beim Vorstand des Gemeindeverbandes für
 Ansprüche gegen die Gemeinde oder gegen den Gemeindeverband;
 c) beim vollziehenden Organ einer andern öffentlich-rechtlichen
 Körperschaft für Ansprüche gegen diese;
-d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für Ansprüche
-gegen diese.
+d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für
+Ansprüche gegen diese.
 2 Das angegangene Organ hat innerhalb sechs Monaten seit dem Tag, an
 welchem der Geschädigte seinen Anspruch geltend gemacht hat, schriftlich
-zum Anspruch Stellung zu nehmen. Diese Frist kann durch ausdrückliche
-Vereinbarung unter den Beteiligten verlängert werden.
-
 5
 
 Haftung der Gemeinwesen – G
 
 16.1
 
+zum Anspruch Stellung zu nehmen. Diese Frist kann durch ausdrückliche
+Vereinbarung unter den Beteiligten verlängert werden.
 3 Bestreitet das Organ den Anspruch ganz oder teilweise, so muss es den
-
 Geschädigten auf die Frist zur Klageeinreichung und auf die zuständige
 Behörde hinweisen.
 Art. 21
+
 b) Klageeinreichung
+
 1 Hat das angegangene Organ den Anspruch bestritten oder innert der Frist
+
 des Artikels 20 Abs. 2 nicht dazu Stellung genommen, so kann beim
 Gericht Klage eingereicht werden.
 2 ...
+
 Art. 22
 c) Überprüfung der Rechtmäsigkeit
 Die Rechtmässigkeit einer Verfügung oder eines Urteils kann in einem
@@ -266,9 +292,6 @@ Ereignisses.
 der Geschädigte bei Verwirkungsfolge innerhalb sechs Monaten seit der
 Mitteilung der Anspruchsbestreitung Klage einreichen. Solange das
 Gemeinwesen nicht Stellung genommen hat, beginnt kein Fristenlauf.
-Art. 25
-b) Anspruch des Gemeinwesens
-Der Anspruch des Gemeinwesens erlischt:
 
 6
 
@@ -276,6 +299,9 @@ Haftung der Gemeinwesen – G
 
 16.1
 
+Art. 25
+b) Anspruch des Gemeinwesens
+Der Anspruch des Gemeinwesens erlischt:
 a) bei direktem Schaden (Art. 10) mit Ablauf eines Jahres seit dem Tag,
 an dem das gemäss den Artikeln 13 und 14 zuständige Organ vom
 Schaden und von dessen Verursacher Kenntnis erlangt hat, jedenfalls
@@ -311,16 +337,17 @@ b) Gesetz über die freiburgische Staatsbank
 Das Gesetz vom 20. November 1913 über die freiburgische Staatsbank
 wird wie folgt geändert:
 ...
-Art. 30
-c) Gesetz über die Gerichtsorganisation
-Das Gesetz vom 22. November 1949 über die Gerichtsorganisation wird
-wie folgt geändert:
+
 7
 
 Haftung der Gemeinwesen – G
 
 16.1
 
+Art. 30
+c) Gesetz über die Gerichtsorganisation
+Das Gesetz vom 22. November 1949 über die Gerichtsorganisation wird
+wie folgt geändert:
 …
 Art. 31
 d) Gesetz über die Organisation des Vormundschaftswesens
@@ -352,11 +379,6 @@ i) Gesetz über die Pensionskasse des Staatspersonals
 Das Gesetz vom 22. Mai 1975 über die Pensionskasse des Staatspersonals
 wird wie folgt geändert:
 …
-Art. 37
-j) Gesetz über die Gemeinden
-Das Gesetz vom 25. September 1980 über die Gemeinden wird wie folgt
-geändert:
-...
 
 8
 
@@ -364,6 +386,11 @@ Haftung der Gemeinwesen – G
 
 16.1
 
+Art. 37
+j) Gesetz über die Gemeinden
+Das Gesetz vom 25. September 1980 über die Gemeinden wird wie folgt
+geändert:
+...
 Art. 38
 k) Raumplanungs- und Baugesetz
 Das Raumplanungs- und Baugesetz vom Mai 1983 wird wie folgt
@@ -382,9 +409,9 @@ den Kirchen und dem Staat wird wie folgt geändert: 1)
 ...
 1) Gegenstandslos
 
-gewordene Bestimmung (s. Volksabstimmung vom 27.
-
 September 1986).
+
+gewordene Bestimmung (s. Volksabstimmung vom 27.
 
 Art. 41
 n) Gesetz über die Viehversicherung
@@ -403,19 +430,18 @@ beziehungsweise des Artikels 25 vor dem Tag des Inkrafttretens dieses
 Gesetzes, so wird er auf diesen Tag verlegt.
 3 Ferner werden die hängigen Gesuche um Bewilligung der Belangung
 dem gemäss Artikel 20 Abs. 1 zuständigen Organ überwiesen. Dieses setzt
-gegebenenfalls dem geschädigten Dritten eine Frist zur Begründung seines
-Anspruchs.
-Art. 43
-Inkrafttreten
-1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 9
 
 Haftung der Gemeinwesen – G
 
 16.1
 
+gegebenenfalls dem geschädigten Dritten eine Frist zur Begründung seines
+Anspruchs.
+Art. 43
+Inkrafttreten
+1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2 Er bestimmt den Zeitpunkt seines Inkrafttretens. 1) Die Artikel 17 Abs. 2
-
 und 18 Abs. 2 können jedoch erst nach ihrer Genehmigung durch die
 Bundesversammlung in Kraft treten.
 1) Datum des Inkrafttretens: 1. Januar 1987 (StRB 9.1.1987).
