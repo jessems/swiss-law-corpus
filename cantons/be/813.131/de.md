@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.131"
 title: "Verordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105126/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20110"
 format: "pdf"
 ---
@@ -97,12 +97,10 @@ c
 
 die Beratung der Ärzte.
 
-Art. 6 [Fassung vom 17. 2. 1993]
-Kommission zur Bekämpfung des Suchtmittelmissbrauchs
-Der Gesundheits- und Fürsorgedirektion ist die Kantonale Kommission zur Bekämpfung des
-Suchtmittelmissbrauchs beigeordnet. Die Tätigkeit dieser Kommission richtet sich nach den Vorschriften
-der Verordnung vom 30. Mai 1990 über die Kantonale Kommission zur Bekämpfung des
-Suchtmittelmissbrauchs.
+Art. 6 [Fassung vom 19. 9. 2007]
+Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen
+Der Gesundheits- und Fürsorgedirektion ist die Kantonale Kommission für Gesundheitsförderungs- und
+Suchtfragen beigeordnet.
 II. Massnahmen gegen den Betäubungsmittelmissbrauch
 Art. 7
 Massnahmen; Kostentragung
@@ -158,10 +156,10 @@ mit Betäubungsmitteln bewilligen.
 
 desselben Arztes durchzuführende Behandlungsprogramme beziehen und sind zeitlich zu befristen. Die
 Einzelheiten einschliesslich der Behandlungsauswertung sind in der Bewilligung zu regeln.
-
 3 Sobald die Ergebnisse der versuchsweise durchgeführten Behandlungsprogramme dies erlauben,
 
 können für deren Durchführung ordentliche Bewilligungen gemäss Artikel 8 erteilt werden. Im übrigen
+
 gelten auch in diesen Fällen die Bestimmungen dieser Verordnung.
 Art. 8 b [Eingefügt am 17. 2. 1993]
 c Voraussetzungen
@@ -255,6 +253,7 @@ durchzuführen.
 
 Kantons Bern zu beziehen.
 Art. 9 a [Eingefügt am 17. 2. 1993]
+
 f Betreuung
 Dem Betäubungsmittelabhängigen ist die erforderliche psychosoziale Betreuung und Sachhilfe gemäss
 den Richtlinien der Gesundheits- und Fürsorgedirektion zu gewähren.
@@ -313,9 +312,9 @@ Einsicht in die über sie geführten Behandlungsakten sowie Verzeichniseintragun
 
 Einsichtsrechte orientiert.
 Art. 10
-
 Zwangshospitalisierung betäubungsmittelabhängiger Personen
 Die Unterbringung oder Zurückbehaltung betäubungsmittelabhängiger Personen im Sinne von Artikel 15
+
 Buchstabe b Betäubungsmittelgesetz [SR 812.121 ] richten sich nach den einschlägigen Bestimmungen
 des Schweizerischen Zivilgesetzbuches [SR 210] über die fürsorgerische Freiheitsentziehung und den
 kantonalen Einführungsbestimmungen.
@@ -451,9 +450,9 @@ Betäubungsmittelverkehr beteiligten Firmen, Personen, Anstalten und Instituten 
 gesetzlichen Bestimmungen.
 V. Gebühren
 Art. 18
-
 ... [Aufgehoben am 22. 2.1995]
 VI. Rechtsmittel
+
 Art. 19
 Rechtsmittel
 1 Für Rechtsmittel gegen Verfügungen aufgrund dieser Verordnung gelten die Bestimmungen des
@@ -501,3 +500,6 @@ BAG 01–15, in Kraft am 1. 2. 2001
 BAG 04–52, in Kraft am 1. 9. 2004
 26.10.2005 V
 über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 05–124 (II.), in Kraft am 1. 1. 2006
+19.9.2007 V
+über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen, BAG 07–98 (Art. 13), in
+Kraft am 1. 1. 2008
