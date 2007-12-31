@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV)"
 short: "ZDV"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20070801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ Verordnung
 824.01
 
 (Zivildienstverordnung, ZDV)
-vom 11. September 1996 (Stand am 1. August 2007)
+vom 11. September 1996 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 79 Absatz 1 des Zivildienstgesetzes vom 6. Oktober 19951
 (ZDG),
 auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes vom
 21. März 19972 (RVOG),
-auf Artikel 81 Absätze 3–5 des Militärstrafgesetzes3 (MStG),
+auf Artikel 81 Absätze 3–5 des Militärstrafgesetzes vom 13. Juni 19273 (MStG),
 auf die Artikel 9 Absatz 2 und 27 Absatz 2 des Militärgesetzes vom
 3. Februar 19954 (MG),
 sowie auf Artikel 13 des Zuständigkeitsgesetzes vom 24. Juni 19775 (ZUG),6
@@ -258,7 +258,7 @@ Mitglieder die Voraussetzungen von Buchstaben a.
 
 d.
 
-Sömmerungsbetriebe entsprechen den Artikeln 7-9 der Landwirtschaftlichen
+Sömmerungsbetriebe entsprechen den Artikeln 7–9 der Landwirtschaftlichen
 Begriffsverordnung vom 7. Dezember 1998 und deren Bewirtschafterinnen
 und Bewirtschafter erhalten Sömmerungsbeiträge.
 
@@ -673,11 +673,10 @@ Sicht aufdrängen.
 dauernd arbeitsunfähig gilt insbesondere eine zivildienstpflichtige Person,
 welcher durch die zuständigen Stellen ein Invaliditätsgrad von mindestens 70 Prozent bescheinigt wurde. Die Vollzugsstelle zieht in diesen Fällen keinen Vertrauensarzt bei.
 
-4 Die Vollzugsstelle kann eine zivildienstpflichtige Person als dauernd arbeitsun-
+4 Die
 
-fähig bezeichnen, die unter einer schweren Krankheit mit schubhaftem Verlauf oder
-periodischem Auftreten leidet, welche wiederholt zu Phasen der Arbeitsunfähigkeit
-führt. Sie zieht einen Vertrauensarzt bei.
+Vollzugsstelle kann eine zivildienstpflichtige Person als dauernd arbeitsunfähig bezeichnen, die unter einer schweren Krankheit mit schubhaftem Verlauf
+oder periodischem Auftreten leidet, welche wiederholt zu Phasen der Arbeitsunfähigkeit führt. Sie zieht einen Vertrauensarzt bei.
 Art. 19
 
 Wiedereinteilung in die Armee
@@ -959,8 +958,7 @@ Grundsätze
 1 Die zivildienstpflichtige Person plant und leistet ihre Einsätze so, dass sie die
 
 Gesamtheit der nach Artikel 8 ZDG verfügten ordentlichen Zivildienstleistungen vor
-der Entlassung aus der Zivildienstpflicht erbracht hat. Vorbehalten bleibt Artikel
-118quater.58
+der Entlassung aus der Zivildienstpflicht erbracht hat. Vorbehalten bleibt Artikel 118quater.58
 2 Die Vollzugsstelle bietet die zivildienstpflichtige Person entsprechend auf.
 3 Sie bietet die zivildienstpflichtige Person so auf, dass der Einsatz in der Regel an
 
@@ -2055,10 +2053,11 @@ Eingefügt durch Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
 
 Arbeitsleistung im öffentlichen Interesse
 
-4 Will die zivildienstleistende Person eine durch den Einsatzbetrieb angebotene, nä-
+4 Will
 
-her gelegene Unterkunft nicht benützen, so verwirkt sie den Anspruch auf eine Entschädigung der Mehrkosten des längeren Arbeitswegs, es sei denn, die Benützung
-der angebotenen Unterkunft könne ihr nicht zugemutet werden.
+die zivildienstleistende Person eine durch den Einsatzbetrieb angebotene,
+näher gelegene Unterkunft nicht benützen, so verwirkt sie den Anspruch auf eine
+Entschädigung der Mehrkosten des längeren Arbeitswegs, es sei denn, die Benützung der angebotenen Unterkunft könne ihr nicht zugemutet werden.
 Art. 68
 
 Zusätzliche Kosten im Zusammenhang mit Einsätzen im Ausland
@@ -2094,9 +2093,9 @@ Urlaub
 a. Verfahren, Urlaubspass
 (Art. 30 ZDG)
 
-1 Urlaub wird auf Gesuch der zivildienstleistenden Person hin durch den Einsatzbe-
+1 Urlaub wird auf Gesuch der zivildienstleistenden Person hin durch den Einsatz-
 
-trieb gewährt oder durch die Vollzugsstelle im Aufgebot bewilligt.
+betrieb gewährt oder durch die Vollzugsstelle im Aufgebot bewilligt.
 112
 113
 114
@@ -2551,9 +2550,9 @@ Reisen zum ermässigten Fahrpreis
 1 Die zivildienstleistende Person reist im Urlaub (Art. 70–71) und während Ferienta-
 
 gen (Art. 72) mit den öffentlichen Verkehrsmitteln zu einem ermässigten Fahrpreis.
-2 Der Urlaubspass berechtigt zusammen mit dem Zivildienstausweis mit Einsatzkar-
+2 Der Urlaubspass berechtigt zusammen mit dem Zivildienstausweis mit Einsatz-
 
-te zum Bezug von Fahrkarten zum ermässigten Preis.
+karte zum Bezug von Fahrkarten zum ermässigten Preis.
 Art. 86
 
 Kosten des Gepäcktransports
@@ -2876,11 +2875,11 @@ Höhe der Abgaben des Einsatzbetriebes
 1 Die Vollzugsstelle legt im Aufgebot die Höhe der Abgabe nach Anhang 2a, die
 
 Fälligkeit und die Verzugszinsen fest.
-2 Die Abgabe beträgt höchstens 25 Prozent des orts- und berufsüblichen Bruttoloh-
+2 Die Abgabe beträgt höchstens 25 Prozent des orts- und berufsüblichen Brutto-
 
-nes, den der Einsatzbetrieb einer Arbeitnehmerin oder einem Arbeitnehmer für eine
-vergleichbare Tätigkeit bezahlen müsste, mindestens jedoch acht Franken pro anrechenbaren Tag. Die Höhe der Abgaben nach Anhang 2a wird der Lohnentwicklung
-145
+lohnes, den der Einsatzbetrieb einer Arbeitnehmerin oder einem Arbeitnehmer für
+eine vergleichbare Tätigkeit bezahlen müsste, mindestens jedoch acht Franken pro
+anrechenbaren Tag. Die Höhe der Abgaben nach Anhang 2a wird der Lohnentwick145
 146
 147
 148
@@ -2900,7 +2899,7 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-angepasst, sobald der Lohnkostenindex um 5 Basispunkte gestiegen ist (Basis:
+lung angepasst, sobald der Lohnkostenindex um 5 Basispunkte gestiegen ist (Basis:
 1.1.2004 = 100 Prozent).
 3 Der Einsatzbetrieb schuldet während den ersten 26 Tagen des Einsatzes die halbe
 
@@ -3371,22 +3370,7 @@ Zivildienstverordnung
 13. Kapitel:184 Übergangsbestimmungen
 Art. 112–117
 Aufgehoben
-Art. 118
-
-Erhebung der Abgaben nach neuem Recht
-(Art. 46 ZDG)
-
-Die Vollzugsstelle erhebt während sechs Monaten nach Inkrafttreten dieser Verordnung keine Abgaben bei Einsatzbetrieben, die vor dem 31. Dezember 2003 anerkannt wurden und nach altem Recht abgabebefreit waren.
-Art. 118bis
-
-Anpassung der Dauer der ordentlichen Zivildienstleistungen
-(Art. 81 ZDG)
-
-Die Vollzugsstelle reduziert die Anzahl der am 1.1.2004 noch nicht geleisteten
-Zivildiensttage um das 1,1-Fache der Herabsetzung der Anzahl der Militärdiensttage
-nach der revidierten Militärgesetzgebung, wenn es sich um zivildienstpflichtige
-Personen handelt, deren Dauer der ordentlichen Zivildienstleistungen anlässlich der
-Zulassung zum Zivildienst unter Anwendung des Faktors 1,1 festgelegt wurde.
+Art. 118 und 118bis 185
 Art. 118ter
 
 Personen, die zu einer Arbeitsleistung verpflichtet wurden
@@ -3398,16 +3382,12 @@ leistung vollständig, unabhängig davon, ob sie die Altersgrenze nach Artikel 1
 Absatz 2 ZDG überschritten haben.
 2 Artikel 103 kommt zur Anwendung.
 
-Art. 118quater185 Zivildiensteinsätze von Personen, die dreissigjährig oder älter sind
+Art. 118quater186 Zivildiensteinsätze von Personen, die dreissigjährig oder älter sind
 (Art. 20 ZDG)
 1 Die Vollzugsstelle kann einer zivildienstpflichtigen Person auf deren Gesuch hin
 
 das Leisten von jährlichen Zivildiensteinsätzen von 26 Tagen Dauer bewilligen,
 sofern:
-
-184
-185
-
 a.
 
 sie vor dem 1. Januar 2004 zum Zivildienst zugelassen wurde;
@@ -3425,16 +3405,7 @@ d.
 sie ihren langen Einsatz nach Artikel 37 oder die Rekrutenschule bestanden
 hat; und
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-
-49
-
-824.01
 e.
-
-Arbeitsleistung im öffentlichen Interesse
 
 sie glaubwürdig darlegt, dass die Verpflichtung zu längeren Einsätzen für
 sie, ihre engsten Angehörigen oder ihren Arbeitgeber mit erheblichen
@@ -3444,6 +3415,21 @@ Nachteilen verbunden wäre.
 
 der Vollzugsstelle einzureichen.
 3 Artikel 46 Absatz 5 Buchstabe b ist sinngemäss anwendbar.
+
+184
+185
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. IV 41 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+186 Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+
+49
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
 
 14. Kapitel: Inkrafttreten
 Art. 119
@@ -3463,7 +3449,7 @@ jahr 1997 anwendbar.
 
 Zivildienstverordnung
 
-Anhang 1186
+Anhang 1187
 (Art. 9 Abs. 1 und 3)
 
 Maximale Anzahl zivildienstleistender Personen
@@ -3558,7 +3544,7 @@ Maximum
 Bei Betrieben mit mehr als 50 Mitarbeitenden wird die maximale Anzahl zivildienstleistender Personen zudem pro Bereich des Einsatzbetriebes festgelegt. Es gelten
 dabei die gleichen Regeln wie für den gesamten Einsatzbetrieb.
 
-186
+187
 
 Fassung gemäss Ziff. III Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5215).
 
@@ -3568,7 +3554,7 @@ Fassung gemäss Ziff. III Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-Anhang 2187
+Anhang 2188
 (Art. 53 Abs. und 54 Abs. 2)
 
 Anrechnung von arbeitsfreien Tagen (Art. 53 Abs. 3) und
@@ -3578,7 +3564,7 @@ von Abwesenheitstagen infolge von Krankheit oder Unfall
 
 2.
 
-187
+188
 
 52
 
@@ -3666,7 +3652,7 @@ Fassung gemäss Ziff. III Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Zivildienstverordnung
 
-Anhang 2a188
+Anhang 2a189
 (Art. 95 Abs. 1 und 2)
 
 Höhe der Abgaben in Abhängigkeit vom Bruttolohn
@@ -3757,7 +3743,7 @@ in Sfr.
 Abgabe pro Diensttag errechnet sich wie folgt: vergleichbarer Bruttolohn pro Monat mal
 % Abgabe geteilt durch 30 Tage
 
-188
+189
 
 Eingefügt durch Ziff. III Abs. 2 der V vom 5. Dez. 2003 (AS 2003 5215).
 
@@ -3770,37 +3756,37 @@ Arbeitsleistung im öffentlichen Interesse
 Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Verordnung vom 1. Juli 1992189 über die Arbeitsleistung infolge
+1. Die Verordnung vom 1. Juli 1992190 über die Arbeitsleistung infolge
 Militärdienstverweigerung (VAL) wird aufgehoben.
-2. Verordnung vom 9. Mai 1979190 über die Aufgaben der
+2. Verordnung vom 9. Mai 1979191 über die Aufgaben der
 Departemente, Gruppen und Ämter
 Art. 13 Ziff. 3 Bst. l
 ...
 
-3. RIPOL-Verordnung vom 19. Juni 1995191
+3. RIPOL-Verordnung vom 19. Juni 1995192
 Art. 3 Abs. 1 Bst. g und h
 ...
 
-4. Verordnung vom 24. November 1993192 über die medizinische
+4. Verordnung vom 24. November 1993193 über die medizinische
 Beurteilung der Diensttauglichkeit und Dienstfähigkeit
 Art. 18 Abs. 3bis
 ...
 
-5. Verordnung vom 30. August 1995193 über den Militärpflichtersatz
+5. Verordnung vom 30. August 1995194 über den Militärpflichtersatz
 (MPEV)
 Titel:
 ...
-189
 190
+191
 
 [AS 1992 1516, 1994 3094, 1996 1477]
 [AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
 Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang
 Ziff. 3 291 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
 AS 2001 267 Art. 32 Bst. a]
-191 SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-192 [AS 1993 3306, 1994 2646 Art. 74. AS 1998 2656 Art. 55].
-193 SR 661.1. Heute: WPEV. Die hiernach aufgeführten Änd. sind eingefügt im genannten
+192 SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+193 [AS 1993 3306, 1994 2646 Art. 74. AS 1998 2656 Art. 55].
+194 SR 661.1. Heute: WPEV. Die hiernach aufgeführten Änd. sind eingefügt im genannten
 Erlass.
 
 54
@@ -3809,25 +3795,33 @@ Zivildienstverordnung
 
 824.01
 
-Im Ingress und in den Artikeln 2 Absatz 2, 13, 16 Absatz 1, 17 Absatz 1, 18 Absätze 1–3, 37 Absätze 3 und 4, 38 Absatz 1, 48 Absatz 2, 49 Absätze 1 und 3, 51 Absatz 1, 53 Absatz 1 und 54 Absatz 2 wird der Ausdruck «Militärpflichtersatz» ersetzt
+Im Ingress und in den Artikeln 2 Absatz 2, 13, 16 Absatz 1, 17 Absatz 1, 18 Absätze 1–3, 37 Absätze 3 und 4, 38 Absatz 1, 48 Absatz 2, 49 Absätze 1 und 3, 51 Absatz
+1, 53 Absatz 1 und 54 Absatz 2 wird der Ausdruck «Militärpflichtersatz» ersetzt
 durch «...».
 In den Artikeln 2, 28 Absatz 3 und 54 Absatz 1 wird der Ausdruck «Militärdienst»
-ersetzt durch «.. ».
+ersetzt durch «...».
 In den Artikeln 4, 14 Absatz 2, 18 Absatz 1, 50 Absatz 1 und 54 Absatz 4 wird der
 Ausdruck «militärisch» ersetzt durch «militärisch oder zivildienstlich» und in den
 Artikeln 15 Absatz 2, 17 Absätze 1, 2 und 4 sowie 54 Absatz 1 durch «...».
+
+55
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 Art. 15 Abs. 1 Bst. d und e
 ...
 Art. 54 Abs. 2 zweiter Satz
 ...
 
-6. Verordnung vom 26. Januar 1972194 zum Arbeitszeitgesetz (AZGV)
+6. Verordnung vom 26. Januar 1972195 zum Arbeitszeitgesetz (AZGV)
 Art. 14 Abs. 6 Einleitungssatz
 ...
 Art. 23 Bst. a
 ...
 
-7. Verordnung vom 20. Dezember 1982195 über die Unfallversicherung
+7. Verordnung vom 20. Dezember 1982196 über die Unfallversicherung
 (UVV)
 Art. 1 Bst. d
 Aufgehoben
@@ -3836,39 +3830,46 @@ Art. 23 Abs. 1
 Art. 24 Abs. 1
 ...
 
-194
-195
-
-SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-55
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
-8. Verordnung vom 10. November 1993196 über die Militärversicherung
+8. Verordnung vom 10. November 1993197 über die Militärversicherung
 (MVV)
 Art. 7a
 ...
+
+195
+196
+197
+
+56
+
+SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 833.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Zivildienstverordnung
+
+824.01
+
 Art. 10 Abs. 2 und 4 erster Satz
 ...
 
-9. Verordnung vom 24. Dezember 1959197 zur Erwerbsersatzordnung
+9. Verordnung vom 24. Dezember 1959198 zur Erwerbsersatzordnung
 (EOV)
 Art. 14 Abs. 4 und 5
 ...
 Art. 15 Abs. 1bis
 ...
 
-196
-197
+198
 
-56
-
-SR 833.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1959 2143, 1964 337, 1969 315 , 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
 1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377.
 AS 2005 1251 Art. 44 Bst. a]
+
+57
+
+824.01
+
+58
+
+Arbeitsleistung im öffentlichen Interesse
