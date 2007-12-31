@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/95048/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -449,7 +449,7 @@ Organisation, Zuständigkeit oder Aufgaben der Behörden regeln oder ein Verfahr
 Art. 40
 Ausführungsgesetz und -dekret
 1
-Die für die Anwendung übergeordneten Rechts absolut notwendigen gesetzgeberischen Erlasse werden in Forum von Ausführungsgesetzen, die dem Referendum nicht unterliegen, erlassen. Artikel 42 dieses Gesetzes bleibt vorbehalten.
+Die für die Anwendung übergeordneten Rechts absolut notwendigen gesetzgeberischen Erlasse werden in Form von Ausführungsgesetzen, die dem Referendum nicht unterliegen, erlassen. Artikel 42 dieses Gesetzes bleibt vorbehalten.
 2
 Für die Ausführung übergeordneten Rechts als unbedingt notwendig gelten
 die Normen, die im vorgegebenen Rahmen desselben bleiben, die praktische
@@ -547,7 +547,7 @@ Staatsrat zurück, muss er die Art der Abänderungen darlegen.
 171.1
 - 11 -
 
-4. Kapitel: Wahlbefugnisse
+4. Ka pitel: Wahlbefugnisse
 Art. 491
 Grundsatz
 Der Grosse Rat nimmt in der Maisession die Wahlen und Ernennungen vor,
@@ -570,7 +570,7 @@ jene der durch die Fraktionen angemeldeten Kandidaten, validiert worden
 sind.
 
 4. Titel: Sitzungen des Grossen Rates
-4. Kapitel: Sessionen: a) Allgemeines
+1. Kapitel: Sessionen: a) Allgemeines
 Art. 52
 Sitzungsort
 1
@@ -1285,8 +1285,7 @@ Die Frage betrifft nur einen einzigen Gegenstand.
 3. Kapitel: Spezialverfahren: a) Volksinitiativen
 Art. 115 Prüfung der Gültigkeit
 1
-Sobald der Staatsrat das Zustandekommen der Initiative festgestellt hat,
-überweist er sie zur Prüfung ihrer Gültigkeit an die Justizkommission.
+Sobald der Staatsrat das Zustandekommen der Initiative festgestellt hat, überweist er sie zur Prüfung ihrer Gültigkeit an die Justizkommission.
 2
 Beantragt die Justizkommission die vollständige oder teilweise Ungültigkeit,
 teilt sie es sofort dem Grossen Rat mit.
@@ -1408,20 +1407,18 @@ von Rechts wegen Dringlichkeit zu.
 - 27 -
 
 d) Petitionen
-Art. 125
-
-Begriff
-
+Art. 125 Begriff
 Petitionen sind Begehren von Behörden oder Einzelpersonen, die Vorschläge
 oder Kritiken beinhalten und die nicht in einer besonderen Rechtsform eingereicht werden müssen.
 
 e) Begnadigungs- und Einbürgerungsgesuche
-Art. 126
-
-Begnadigungsgesuche und Einbürgerungsbegehren
-
+Art. 1263 Begnadigungsgesuche, Einbürgerungsbegehren
+1
 Die Begnadigungsgesuche und Einbürgerungsbegehren werden gemäss der
 Spezialgesetzgebung in der Mai- und Novembersession behandelt.
+2
+Falls nötig, und um das Einbürgerunsverfahren zu beschleunigen, können die
+Einbürgerungsbegehren auch anlässlich anderer Sessionen behandelt werden.
 
 2. Titel: Beziehungen zwischen dem Grossen Rat und den
 Gerichtsbehörden
@@ -1453,10 +1450,7 @@ oder Behörden betreffen.
 Der Präsident des Kantonsgerichts kann Anträge unterbreiten.
 3
 Im übrigen ist Artikel 103, Absatz 5 dieses Gesetzes anwendbar.
-Art. 129
-
-Internes Reglement
-
+Art. 129 Internes Reglement
 Das interne Organisationsreglement des Kantonsgerichts wird vom Grossen
 Rat mit einer Botschaft des Staatsrates und der Vormeinung der Justizkommission zur Genehmigung unterbreitet.
 
@@ -1680,30 +1674,32 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. März
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
-Titel und Änderungen
+
+171.1
+- 33 Titel und Änderungen
+
+Publikation
+
 G über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996
+GS/VS 1997, 8
 1
 Änderung vom 28. Juni 2001: n.: Art. 70bis, 71bis,
 133bis, 133ter; n.W.: Art. 2, 12, 16, 18, 24 bis 27, 31,
 32, 49, 50, 57, 62 bis 64, 69, 97, 102, 113, 132, 133,
 136, 138, 139.
+Abl. Nr.33/2001
 2
 Änderung vom 15. Dezember 2004: a.: Art. 97, 98;
 n.: Art. 130bis; n.W.: Art. 26, 96
+GS/VS 2005, 45
+3
+Änderung vom 12. September 2007: n.W.: Art. 126
+Abl. Nr. 40/2007
 a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
 
-Publikation
-
 In Kraft
-
-GS/VS 1997, 8
-
 1.3.1997
 
-GS/VS 2002
-
 1.5.2002
-
-Abl. Nr. 2/2005
-
 1.5.2005
+1.1.2008

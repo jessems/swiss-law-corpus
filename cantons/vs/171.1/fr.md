@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/95048/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Loi
 sur l'organisation des Conseils
 et les rapports entre les pouvoirs
 du 28 mars 1996
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu les articles 30 et suivants, 100 à 102 et 104 de la Constitution cantonale;
@@ -107,7 +108,7 @@ Conseil et à celles des organes auxquels ils appartiennent.
 171.1
 -3Art. 10
 Serment
-Aucun député ne peut p articiper aux délibérations sans avoir fait le serment ou
+Aucun député ne peut participer aux délibérations sans avoir fait le serment ou
 la promesse; celui qui refuse est réputé démissionnaire.
 Art. 11
 Tenue et comportement
@@ -839,7 +840,7 @@ Présence obligatoire
 Les membres du Conseil d'Etat sont tenus d'assister à toutes les séances, sauf
 empêchement légitime.
 Art. 76
-Collégialité
+Collégi alité
 1
 Le Conseil d'Etat est une autorité collégiale.
 2
@@ -1033,7 +1034,7 @@ Art. 95
 Information
 Le Conseil d'Etat assure une information régulière, complète et opportune du
 public sur toute activité ou décision susceptible de l'intéresser, à moins que
-l'intérêt général ou des intérêts privés p répondérants ne s'y opposent.
+l'intérêt général ou des intérêts privés prépondérants ne s'y opposent.
 
 Partie 4: Rapports entre les Conseils
 Titre 1: Rapports entre le Grand Conseil et le Conseil d'Etat
@@ -1235,7 +1236,7 @@ La résolution est une requête écrite visant à ce que le Grand Conseil exprim
 son opinion sur des événements importants.
 2
 Une proposition susceptible d'être l'objet d'une initiative parlementaire, d'une
-motion et d'un postulat ne peut tendre au vote d'une résolution.
+motion et d'un postulat ne p eut tendre au vote d'une résolution.
 3
 En cas d’événements politiques particulièrement graves pour le canton, le
 président du Grand Conseil, en accord avec le bureau et le Conseil d’Etat,
@@ -1374,8 +1375,12 @@ pas être présentées sous une forme juridique particulière.
 
 e) Recours en grâce et naturalisations
 Art. 126 Recours en grâce, naturalisations
+1
 Les recours en grâce et les demandes de naturalisations sont traités selon la
 législation spéciale en sessions de mai et de novembre.
+2
+En cas de besoin et pour permettre d’accélérer la procédure de naturalisation,
+les demandes de naturalisation peuvent être également traitées à d’autres sessions.
 
 Titre 2:
 
@@ -1396,14 +1401,15 @@ concernant l'administration de la justice.
 Art. 128 Participation en commissions
 1
 En règle générale, le président du Tribunal cantonal est invité à participer,
-avec voix consultative, aux délibérations des commissions chargées de l'examen d'objets ou de questions qui ont trait aux affaires ou aux autorités judiciaires.
+avec voix consultative, aux délibérations des commissions chargées de l'examen d'objets ou de questions qui ont trait aux affaires ou aux autorités judi-
+
+171.1
+- 26 ciaires.
 2
 Le président du Tribunal cantonal peut formuler des propositions.
 3
 Pour le surplus, l'article 103, alinéa 5 de la présente loi est applicable
-
-171.1
-- 26 Art. 129 Règlement interne
+Art. 129 Règlement interne
 Le règlement d'organisation interne du Tribunal cantonal, accompagné d'un
 message, est soumis à l'approbation du Grand Conseil avec un rapport du
 Conseil d'Etat et le préavis de la commission de justice.
@@ -1439,12 +1445,13 @@ a) entendre des représentants du ministère public ainsi que des membres des
 autorités judiciaires, en général après avoir entendu le président du Tribunal cantonal;
 b) exiger la production de dossiers administratifs des autorités judiciaires et
 les consulter.
-2
-La commission de justice peut également exercer les droits prévus à l'article
-130.
 
 171.1
-- 27 Art. 1321 Coopération
+- 27 2
+
+La commission de justice peut également exercer les droits prévus à l'article
+130.
+Art. 1321 Coopération
 Les commissions de haute surveillance se communiquent les constatations
 importantes qui ne relèvent pas de leurs compétences.
 
@@ -1458,7 +1465,7 @@ c) demander des renseignements écrits ou oraux à des services de l'administrat
 d) faire appel à des experts lorsque son mandat nécessite des connaissances
 particulières, la présidence entendue;
 e) exiger la production de tous documents de l'administration cantonale et du
-Conseil d'Etat, ainsi que des dossiers administratifs des autorités judiciaires ;
+Conseil d'Etat, ainsi que des dossiers administratifs des autorités judiciaires;
 f) procéder à des inspections des lieux.
 2
 L’administration des preuves est au surplus régie par les sections 1, 2 et 4 du
@@ -1485,25 +1492,36 @@ Une fois achevées les investigations et avant la présentation du rapport, les
 personnes auxquelles des reproches sont adressés en sont informées, ont
 l’occasion de consulter la partie du projet qui les concerne et peuvent
 s’exprimer dans un délai approprié.
-Art. 133ter1
+
+171.1
+- 28 1
+
+Art. 133ter
+
 Dossier d’enquête
+
 1
+
 Le dossier de l'enquête est secret, sous réserve d'une éventuelle action civile
 ou pénale dirigée contre les membres de la commission.
 2
 Le dossier est conservé durant dix ans.
 
-171.1
-- 28 -
-
 Chapitre 2: Secret de fonction
-Art. 134 Principe
+Art. 134
+
+Principe
+
 Dans la mesure où les députés et les membres de commissions ainsi que les
 autres personnes participant aux séances ont connaissance de déclarations ou
 de dossiers soumis au secret de fonction au sens de l'article 14 de la présente
 loi, ils sont liés par le secret de fonction.
-Art. 135 Libération du secret de fonction
+Art. 135
+
+Libération du secret de fonction
+
 1
+
 Seul le Conseil d'Etat peut libérer du secret de fonction auquel ils sont liés
 les conseillers d'Etat et les fonctionnaires de l'administration cantonale pour
 leur permettre de répondre aux questions des commissions et de leurs sections
@@ -1515,16 +1533,23 @@ rapport au lieu de produire des dossiers.
 3
 Le président du Tribunal cantonal dispose de la même compétence en ce qui
 concerne les demandes émanant de la commission de justice.
-Art. 1361 Consultation des documents
+Art. 1361
+
+Consultation des documents
+
 1
+
 Dans la mesure où l’exercice de la haute surveillance l’exige, les commissions de haute surveillance et leurs sections peuvent consulter des dossiers
 soumis au secret de fonction, après que le rapport au sens de l'article 135,
 alinéa 2 a été présenté et après que le Conseil d’Etat ou le président du Tribunal cantonal a été entendu.
 2
 Les autorités ne peuvent pas invoquer le secret de fonction pour refuser la
 consultation de ces dossiers.
-Art. 137 Cas particulier
+Art. 137
 1
+
+Cas particulier
+
 La libération du secret de fonction au sens de l'article 135 est superflue lorsque la commission d'enquête parlementaire demande à se faire communiquer
 des renseignements, à consulter des documents et lorsqu'elle cite des témoins
 à comparaître.
@@ -1534,6 +1559,9 @@ commission d'enquête parlementaire détermine quels sont les documents et
 déclarations soumis au secret de fonction au sens de l'article 14 de la présente
 loi.
 
+171.1
+- 29 -
+
 Partie 5: Dispositions finales et transitoires
 Titre 1: Publication - législation
 Art. 1381 Publication des actes du Grand Conseil
@@ -1542,10 +1570,7 @@ Le Conseil d'Etat organise les publications officielles par la voie du Bulletin
 officiel, qui paraît chaque semaine en français et en allemand. Il peut charger
 un éditeur de cette publication, l'Etat restant dans tous les cas propriétaire des
 matières publiées et des supports utilisés pour leur publication.
-
-171.1
-- 29 2
-
+2
 Les actes législatifs ne sont réputés connus et ne lient les particuliers que s'ils
 sont publiés au Bulletin officiel. Le texte de la publication de ces actes mentionne le nombre de signatures requises pour une demande de référendum
 ainsi que le délai référendaire.
@@ -1583,7 +1608,9 @@ Art. 142 Abrogation
 La présente loi abroge, dès son entrée en vigueur, toutes les dispositions
 contraires existantes, notamment:
 a) l'article 77 de la loi du 17 mai 1972 sur les élections et votations;
-b) les articles 39, alinéa 2, 41, 42 et 43 de la loi du 24 juin 1980 sur la gestion
+
+171.1
+- 30 b) les articles 39, alinéa 2, 41, 42 et 43 de la loi du 24 juin 1980 sur la gestion
 et le contrôle administratifs et financiers du canton.
 2
 La présente loi s'applique en lieu et place des dispositions qu'elle abroge et
@@ -1593,9 +1620,7 @@ Est en outre modifiée la loi d'application du 16 mai 1990 du Code pénal
 suisse:
 Article 16:
 alinéa 1 littera e: la commission de justice.
-
-171.1
-- 30 alinéa 2 littera c: la commission de justice.
+alinéa 2 littera c: la commission de justice.
 Article 23:
 alinéa 1: abrogé.
 alinéa 2: La commission de justice a notamment pour tâches:
@@ -1623,7 +1648,9 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
 28 mars 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
+
+171.1
+- 31 Intitulé et modifications
 L sur l’organisation des Conseils et les rapports
 entre les pouvoirs du 28 mars 1996
 1
@@ -1632,8 +1659,10 @@ Modification du 28 juin 2001: n.: art. 70bis, 71bis,
 32, 49, 50, 57, 62 à 64, 69, 97, 102, 113, 132, 133,
 136, 138, 139
 2
-Modification du 15 décembre 2004; a.: art. 97, 98;
+Modification du 15 décembre 2004: a.: art. 97, 98;
 n.: art. 130bis; n.t.; art. 26, 96
+3
+Modification du 12 septembre 2007: n.t.: art. 126
 a.: abrogé: n.: nouveau: n.t.: nouvelle teneur
 
 Publication
@@ -1645,10 +1674,12 @@ RO/VS 1997, 7
 
 1.3.1997
 
-RO/VS 2002
+BO No 33/2001
 
 1..5.2002
 
-BO No 2/2005
+RO/VS 2005, 43
+BO No 40/2007
 
 1.5.2005
+1.1.2008
