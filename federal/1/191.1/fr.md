@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Règlement du Service diplomatique et consulaire suisse, du 24 novembre 1967"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20040701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ du Service diplomatique et consulaire suisse
 
 191.1
 
-du 24 novembre 1967 (Etat le 22 juin 2004)
+du 24 novembre 1967 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 45bis et 102, ch. 8, de la constitution1,
@@ -47,7 +47,8 @@ les postes
 1 Le chef de mission exerce la surveillance des postes dans L’Etat où il
 
 Art. 3
-est accrédité. Il leur rend périodiquement visite, avec l’accord du Département fédéral des affaires étrangères, auquel il fait rapport.
+est accrédité. Il leur rend périodiquement visite, avec l’accord du
+Département fédéral des affaires étrangères, auquel il fait rapport.
 2 Le chef de mission coordonne l’activité des postes; il les renseigne
 
 sur les problèmes importants touchant aux relations entre la Suisse et
@@ -64,7 +65,7 @@ RO 1967 2039
 1
 [RS 1 3]
 2
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
 1
@@ -88,7 +89,9 @@ les noms des personnes chargées de fonctions consulaires.
 Art. 5
 Chefs
 honoraires de
-poste et personnel honoraire
+poste et
+personnel
+honoraire
 
 1 Des ressortissants suisses ou, exceptionnellement, des étrangers peu-
 
@@ -115,7 +118,8 @@ Art. 6
 Relations des
 postes avec
 les autorités
-de l’Etat accréditaire
+de l’Etat
+accréditaire
 
 1 Les chefs de poste qui relèvent d’une mission n’entrent pas, en règle
 
@@ -136,7 +140,7 @@ Nouvelle teneur selon le ch I de l’O du 6 sept. 1978, en vigueur depuis le 1er
 (RO 1978 1402).
 Nouvelle teneur selon le ch I de l’O du 6 sept. 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 1402).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié). Il a été tenu compte
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
 decette modification dans tout le présent texte.
 
 Règlement du Service diplomatique et consulaire suisse
@@ -305,7 +309,8 @@ lorsque l’intéressé renonce à son domicile dans la circonscription consulai
 
 b.
 
-lorsque la représentation constate l’existence d’un second domicile déterminant hors de la circonscription consulaire;
+lorsque la représentation constate l’existence d’un second
+domicile déterminant hors de la circonscription consulaire;
 
 c.
 
@@ -388,8 +393,8 @@ recouvrement dans les cas prévus par le Département fédéral des affaires ét
 
 6
 
-Abrogé par l'art. 99 al. 2 de l'O du 28 avril 2004 sur l'état civil, avec effet au 1er juillet
-2004 (RS 211.112.2).
+Abrogé par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
+1er juillet 2004 (RS 211.112.2).
 
 Règlement du Service diplomatique et consulaire suisse
 
@@ -409,7 +414,8 @@ sont inconnus;
 
 b.
 
-peuvent accepter de conserver temporairement des espèces, valeurs, documents ou autres objets, tant qu’il n’existe pas
+peuvent accepter de conserver temporairement des espèces,
+valeurs, documents ou autres objets, tant qu’il n’existe pas
 d’autre moyen de les mettre en sécurité et si elles sont convaincues de la nécessité ou de l’urgence de cette mesure.
 
 2 A l’exception des dispositions pour cause de mort, les dépôts ne sont
@@ -511,7 +517,7 @@ quant à leur validité et à leur contenu.
 
 8
 
-Abrogés par l'art. 99 al. 2 de l'O du 28 avril 2004 sur l'état civil, avec effet au
+Abrogés par l’art. 99 al. 2 de l’O du 28 avril 2004 sur l’état civil, avec effet au
 1er juillet 2004 (RS 211.112.2).
 
 Règlement du Service diplomatique et consulaire suisse
@@ -562,6 +568,8 @@ Certificats
 portant sur le
 droit suisse
 
+15
+
 Si les lois ou l’usage de l’Etat accréditaire ne s’y opposent pas, les
 représentations sont habilitées à délivrer des certificats portant sur le
 droit suisse. En cas de doute sur le droit applicable en l’espèce
@@ -577,14 +585,7 @@ Département fédéral de justice et police pour les affaires de sa
 compétence et au Département fédéral des affaires étrangères
 dans les autres cas.
 
-Art. 31
-Emoluments
-
-15
-
-Les représentations perçoivent des émoluments selon les tarifs officiels.
-
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 9
 
@@ -592,6 +593,7 @@ Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
 
 Relations diplomatiques et consulaires
 
+Art. 3116
 Art. 32
 Propriété de la
 Confédération
@@ -612,12 +614,15 @@ dispositions
 antérieures
 
 16
+17
 
 10
 
 1 Le présent règlement entre en vigueur le 1er janvier 1968.
-2 Le règlement consulaire du 26 octobre 192316, avec les modifications
+2 Le règlement consulaire du 26 octobre 192317, avec les modifications
 
 qui lui ont été apportées, est abrogé.
 
+Abrogé par le ch. IV 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RS 1 325. RO 1949 I 852, 1956 1219, 1957 310, 1963 702. RO 1965 157 art. 107]
