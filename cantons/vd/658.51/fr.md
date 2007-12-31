@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.51"
 title: "LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "1999-01-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f890400f-5db9-4b96-980f-36fdf9d7563e/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/384b0d9b-4b6b-46a6-9e6c-cf69ecfdb9c2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18498"
 format: "portal-html"
 ---
@@ -79,13 +79,13 @@ décrète
 
 ###### Art. 10 Recours[^4]
 
-<sup>1</sup> Les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir, peuvent faire l'objet d'un recours au Tribunal administratif.
+<sup>1</sup> Les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir, peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
 
 <sup>2</sup> Le recours s'exerce par acte écrit et motivé, adressé à l'autorité de recours ou à l'autorité qui a pris la décision attaquée dans les trente jours dès la notification de cette décision.
 
 <sup>3</sup> Dans la procédure de recours, l'autorité de recours a les mêmes compétences que l'autorité de taxation dans la procédure de taxation.
 
-<sup>4</sup> Dans son arrêt, le Tribunal administratif peut aller au-delà des conclusions des parties, à l'avantage ou au détriment de celles-ci.
+<sup>4</sup> Dans son arrêt, la Cour de droit administratif et public peut aller au-delà des conclusions des parties, à l'avantage ou au détriment de celles-ci.
 
 ###### Art. 11 Rappels et infractions
 
