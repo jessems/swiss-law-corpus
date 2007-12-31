@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110420/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 621); in Kraft am 1. Jan. 19
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 §3
@@ -132,7 +132,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 §9
@@ -222,7 +222,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 3)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 2
@@ -281,10 +281,11 @@ Obergerichts und des Verwaltungsgerichts.
 Der Justizprüfungskommission obliegen ausserdem:
 a) die Prüfung der Begnadigungsgesuche;
 b) die Begutachtung von Petitionen, sofern diese vom Kantonsrat nicht der
-Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden.
+Regierung zur Berichterstattung und Antragstellung oder zur direkten Erledigung überwiesen werden;
+c) die Oberaufsicht über den Strafvollzug.2)
 3
-Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.2)
-§ 19bis 3)
+Für die Behandlung von Geschäften aus dem Bereich der Justizgesetzgebung wird die Justizprüfungskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.3)
+§ 19bis 4)
 Konkordatskommission
 1
 Die Konkordatskommission besteht aus sieben Mitgliedern. Sie wirkt
@@ -303,24 +304,24 @@ Redaktionskommission
 Die Redaktionskommission besorgt die sprachliche Bereinigung der vom
 Kantonsrat durchberatenen Gesetze und Beschlüsse. Sie hat alle Änderungen
 dem Kantonsrat vorzulegen.
-§ 20bis 4)
-Begleitkommission Pragma
-1
-Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die
-Entwicklung des Pilotprojektes Pragma.
 Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
+Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 166); in Kraft am 1. Jan. 2008.
 3)
-Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
+Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
 4)
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
+Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 1)
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
+§ 20bis 1)
+Begleitkommission Pragma
+1
+Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die
+Entwicklung des Pilotprojektes Pragma.
 2
 Der Kantonsrat setzt für die Dauer des Pilotprojektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget) eine Begleitkommission ein.
 3
@@ -329,8 +330,7 @@ des Projektes zu informieren.
 4
 Sie nimmt Einsicht in die erarbeiteten Leistungsaufträge der Pilotämter
 und -abteilungen und gibt dem Regierungsrat Empfehlungen dazu ab.
-
-§ 211)
+§ 212)
 Nichtständige Kommissionen, besondere Untersuchungskommissionen
 1
 Der Kantonsrat kann für jedes in seine Kompetenz fallende Geschäft
@@ -338,7 +338,7 @@ eine Kommission zur Vorberatung und Antragstellung ernennen.
 2
 Der Kantonsrat kann aus seiner Mitte auch besondere Untersuchungskommissionen wählen. Diese sind befugt, alle im Dienste des Kantons stehenden Personen zur Sache einzuvernehmen. Die Einvernommenen sind vom
 Amtsgeheimnis entbunden.
-§ 221)
+§ 222)
 Wahl, Aufgaben und Organisation der Kommissionen
 1
 Die Kommissionen und ihre Präsidenten werden in geheimer oder in offener Abstimmung gewählt. Der Präsident ist dafür verantwortlich, dass die
@@ -346,20 +346,16 @@ Kommission die gestellten Aufgaben rechtzeitig erfüllt. Als Mitglieder der
 Kommissionen können nur Mitglieder des Kantonsrates gewählt werden.
 2
 Die Fraktionen sollen in den Kommissionen angemessen, d.h. proportional zur Anzahl ihrer Parlamentssitze, vertreten sein. Die Zuteilung der
-Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer Anwendung der §§ 61 und 62 des Gesetzes über die Wahlen und Abstimmungen2).3)
+Kommissionssitze erfolgt auf Antrag der Fraktionschefkonferenz in sinngemässer Anwendung der §§ 61 und 62 des Gesetzes über die Wahlen und Abstimmungen3).4)
 2 bis
 In die Kommissionen sind auch Ratsmitglieder wählbar, die keiner
 Fraktion angehören. Eine Gruppe von mindestens drei Ratsmitgliedern kann
-eine Fraktion bilden, in dem sie sich als solche konstituiert und beim Büro anmeldet.3)
-3
-Das Sekretariat der Kommissionen wird, je nach Zuständigkeitsbereich,
-von einem Beamten der Verwaltung oder der Gerichte besorgt.
-4
-Die Kommissionen verhandeln nach der Debattenordnung des Rates.
-Die Beratungen sind nicht öffentlich. Die Materialien der Kommissionen sind
-nach Abschluss der Beratungen allen Mitgliedern des Kantonsrates zugängFassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
-BGS 131.1
+eine Fraktion bilden, in dem sie sich als solche konstituiert und beim Büro anmeldet.4)
+Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 3)
+BGS 131.1
+4)
 Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 2005.
 1)
 2)
@@ -367,11 +363,18 @@ Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 311); in Kraft am 5. März 
 8
 
 141.1
-lich, soweit sie nicht dem Amtsgeheimnis unterliegen. Über eine allfällige
+3
+Das Sekretariat der Kommissionen wird, je nach Zuständigkeitsbereich,
+von einem Beamten der Verwaltung oder der Gerichte besorgt.
+4
+Die Kommissionen verhandeln nach der Debattenordnung des Rates.
+Die Beratungen sind nicht öffentlich. Die Materialien der Kommissionen sind
+nach Abschluss der Beratungen allen Mitgliedern des Kantonsrates zugänglich, soweit sie nicht dem Amtsgeheimnis unterliegen. Über eine allfällige
 Orientierung der Öffentlichkeit entscheidet die Kommission.
 5
 Bei Abstimmungen stimmt der Präsident der Kommission mit. Ergibt
 sich Stimmengleichheit, so zählt die Stimme des Präsidenten doppelt.
+
 § 231)
 Teilnahme Dritter an Kommissionssitzungen
 1
@@ -396,14 +399,11 @@ Verweigert eine Direktion bzw. ein Gericht die verlangte Auskunft oder
 Akteneinsicht, entscheidet nach Anhörung eines Vertreters der Regierung
 bzw. des zuständigen Gerichts das Büro des Kantonsrates.
 3
-Soweit Kommissionsmitglieder und übrige Teilnehmer an Kommissionssitzungen Kenntnis von Akten oder Äusserungen erhalten, die dem
-Amtsgeheimnis unterstehen, sind sie ihrerseits an das Amtsgeheimnis gebunden.
+Soweit Kommissionsmitglieder und übrige Teilnehmer an Kommissionssitzungen Kenntnis von Akten oder Äusserungen erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an das Amtsgeheimnis gebunden.
 § 24bis 2)
 Sachverständige
 1
 Die Kommissionen können im Rahmen bewilligter Budgetkredite externe Sachverständige beiziehen.
-2
-Diesen stehen bezüglich Auskunfts- und Akteneinsichtsrecht die gleichen Befugnisse zu wie den Kommissionen.
 1)
 2)
 
@@ -411,9 +411,11 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
+2
+Diesen stehen bezüglich Auskunfts- und Akteneinsichtsrecht die gleichen Befugnisse zu wie den Kommissionen.
 3
 Sie sind auf ihr Berufs- und Geschäftsgeheimnis ausdrücklich zu verpflichten.
 § 251)
@@ -442,7 +444,6 @@ Die Sitzungen beginnen in der Regel um 8.30 Uhr und dauern bis
 2
 Der Präsident kann mit Zustimmung des Rates ohne vorherige Ankündigung eine weitere Sitzung auf den Nachmittag oder auf einen der folgenden
 Tage ansetzen.
-
 Aufgehoben durch Änderung vom 31. Okt. 1991 (GS 23, 841).
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 3)
@@ -491,7 +492,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 § 31bis 1)
@@ -505,8 +506,7 @@ Im Übrigen bedürfen Ton- und Bildaufnahmen der Bewilligung des Rates.
 Die Wiedergabe der Verhandlungen in Radio und Fernsehen sowie Fotound Filmaufnahmen sind zulässig, sofern der Rat nicht das Gegenteil beschliesst.
 4
 Die Bewilligung kann entzogen werden, wenn sie missbraucht wird,
-oder wenn die Verhandlungen durch die Ton- und Bildaufnahmen gestört
-werden.
+oder wenn die Verhandlungen durch die Ton- und Bildaufnahmen gestört werden.
 § 32
 Präsenzpflicht
 1
@@ -581,7 +581,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 2)
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 2
@@ -665,7 +665,7 @@ die Erledigung der Eingaben ist den Gesuchstellern Bericht zu geben.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 3. Die Beratung
@@ -740,7 +740,7 @@ Sitzung verfügen.
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 § 491)
@@ -821,7 +821,7 @@ Fassung gemäss Änderung vom 29. März 1990 (GS 23, 499).
 2)
 
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 3
@@ -906,7 +906,7 @@ Präsident setzt den Wortlaut der Stimmabgabe fest.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 2
@@ -987,7 +987,7 @@ Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 141.1
 2
