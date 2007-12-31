@@ -1,127 +1,99 @@
 ---
 jurisdiction: "UR"
 number: "50.5115"
-title: "VERORDNUNG zum Verkehrsgesetz"
+title: "Verordnung zum Verkehrsgesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/87236/de"
+version: "2008-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.5115/versions/972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17706"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.5115
-VERORDNUNG
-zum Verkehrsgesetz
-(vom 4. Juni 1997 1 ; Stand am 1. Januar 2007)
+
+Verordnung<br>zum Verkehrsgesetz
+
+Vom 04.06.1997 (Stand 01.01.2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 8 und 10 des Gesetzes über die Förderung des öffentlichen Verkehrs 2 ,
+
+gestützt auf Artikel 8 und 10 des Gesetzes über die Förderung des öffentlichen Verkehrs (RB 50.5111),
+
 beschliesst:
-Artikel 1
 
-Bestellung des Leistungsangebots
+###### Artikel 1 Bestellung des Leistungsangebots
 
-Im Rahmen einer ganzheitlichen Verkehrspolitik und im Einvernehmen mit
-den direkt interessierten Gemeinden bestellt der Regierungsrat bei Transportunternehmungen Verkehrsleistungen.
-Artikel 2
+<sup>1</sup> Im Rahmen einer ganzheitlichen Verkehrspolitik und im Einvernehmen mit den direkt interessierten Gemeinden bestellt der Regierungsrat bei Transportunternehmungen Verkehrsleistungen.
 
-Gemeindeanteil
+###### Artikel 2 \* Gemeindeanteil
 
-1 Die an der betreffenden Transportunternehmung direkt interessierten Ge-
+<sup>1</sup> Die an der betreffenden Transportunternehmung direkt interessierten Gemeinden beteiligen sich am Anteil, den der Kanton für bestellte Verkehrsleistungen zu bezahlen hat. Davon übernehmen sie:
 
-meinden beteiligen sich am Anteil, den der Kanton für bestellte Verkehrsleistungen zu bezahlen hat. Davon übernehmen sie:
-a) 5 Prozent bei Abgeltungen zugunsten der Furka-Oberalp-Bahn;
-b) 30 Prozent bei Abgeltungen zugunsten der SBB, des Postautodienstes,
-der Schiffahrtsgesellschaft Vierwaldstättersee, der Treib-SeelisbergBahn und der Luftseilbahn Schattdorf-Haldi;
-c) 50 Prozent bei Abgeltungen zugunsten der Auto AG Uri.
-2 Bevor der Regierungsrat mit Transportunternehmungen, die in Absatz 1
-nicht erwähnt sind, Angebotsvereinbarungen abschliesst, legt er im Einvernehmen mit den direkt interessierten Gemeinden deren Beitragssatz fest.
-Bei vorwiegend lokalem Charakter der neuen Leistung beträgt er 50 Prozent, bei vorwiegend regionalem Charakter 30 Prozent.
-Artikel 3
+- a) 10 Prozent bei Abgeltungen zugunsten der Matterhorn-Gotthard-Bahn
+- b) 30 Prozent bei Abgeltungen zugunsten der SBB, der Auto AG Uri, des Postautodienstes, der Schifffahrtsgesellschaft Vierwaldstättersee, der Treib-Seelisberg-Bahn und der Luftseilbahn Schattdorf-Haldi
 
-Aufteilung unter den Gemeinden
+<sup>2</sup> Bevor der Regierungsrat mit Transportunternehmungen, die in Absatz 1 nicht erwähnt sind, Angebotsvereinbarungen abschliesst, legt er im Einvernehmen mit den direkt interessierten Gemeinden deren Beitragssatz fest.
 
-Sind mehrere Gemeinden an der betreffenden Transportunternehmung direkt interessiert, wird der Gemeindeanteil auf sie nach folgenden Kriterien
-und folgender Gewichtung aufgeteilt:
-___________
-1
-2
+###### Artikel 3 \* Aufteilung unter den Gemeinden
 
-AB vom 13. Juni 1997.
-RB 50.5111
+<sup>1</sup> Sind mehrere Gemeinden an der betreffenden Transportunternehmung direkt interessiert, wird der Gemeindeanteil auf sie nach folgenden Kriterien und folgender Gewichtung aufgeteilt:
 
-1
+- a) Einwohner:
+- b) Haltestellen:
+- c) Arbeitsplätze:
 
-50.5115
-a) Einwohner
-b) Haltestellen
-c) Steuerkraft
-d) Arbeitsplätze
-Artikel 4
+###### Artikel 4 Kantonale Verkehrskommission: Zusammensetzung
 
-50 Prozent
-20 Prozent
-15 Prozent
-15 Prozent
+<sup>1</sup> Als Mittel der Zusammenarbeit zwischen dem Kanton und den Gemeinden wählt der Regierungsrat die kantonale Verkehrskommission.
 
-Kantonale Verkehrskommission
-a) Zusammensetzung
+<sup>2</sup> Diese besteht aus:
 
-1 Als Mittel der Zusammenarbeit zwischen dem Kanton und den Gemeinden
+- a) dem Vorsteher oder der Vorsteherin der zuständigen Direktion[^1], die den Vorsitz hat
+- b) dem Vizepräsidium gemäss Absatz 3
+- c) je einer Person als Vertretung der Regionen Ursern, oberes Reusstal, Seegemeinden und Schächental
+- d) zwei Personen als Vertretung des unteren Reusstals
+- e) einem Verkehrsexperten oder einer Verkehrsexpertin
 
-wählt der Regierungsrat die kantonale Verkehrskommission.
-2 Diese besteht aus:
+<sup>3</sup> Das Vizepräsidium ist aus der Vertretung der Regionen zu wählen. Im übrigen konstituiert sich die Verkehrskommission selbständig.
 
-a) dem Vorsteher oder der Vorsteherin der zuständigen Direktion 3 , die den
-Vorsitz hat;
-b) dem Vizepräsidium gemäss Absatz 3;
-c) je einer Person als Vertretung der Regionen Ursern, oberes Reusstal,
-Seegemeinden und Schächental;
-d) zwei Personen als Vertretung des unteren Reusstals;
-e) einem Verkehrsexperten oder einer Verkehrsexpertin.
-3 Das Vizepräsidium ist aus der Vertretung der Regionen zu wählen. Im
-übrigen konstituiert sich die Verkehrskommission selbständig.
-4 Die zuständige Direktion 4 führt das Sekretariat.
-5 Die Mitglieder der Verkehrskommission werden nach der Nebenamtsverordnung 5 entschädigt. 6
-Artikel 5
+<sup>4</sup> Die zuständige Direktion[^2] führt das Sekretariat.
 
-b) Aufgaben
+<sup>5</sup> Die Mitglieder der Verkehrskommission werden nach der Nebenamtsverordnung (RB 2.2251) entschädigt. \*
 
-1 Die Verkehrskommission berät den Regierungsrat:
+###### Artikel 5 Kantonale Verkehrskommission: Aufgaben
 
-a) bei der Bestellung des Leistungsangebotes;
-b) bei Massnahmen zur Förderung des öffentlichen Verkehrs;
-c) bei der Erarbeitung der Verkehrsplanung.
-2 Der Regierungsrat kann der Verkehrskommission weitere Aufgaben übertragen.
+<sup>1</sup> Die Verkehrskommission berät den Regierungsrat:
 
-___________
-3
+- a) bei der Bestellung des Leistungsangebotes
+- b) bei Massnahmen zur Förderung des öffentlichen Verkehrs
+- c) bei der Erarbeitung der Verkehrsplanung
 
-Volkswirtschaftsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-Volkswirtschaftsdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-5
-RB 2.2251
-6
-Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 24. Dezember 1999).
-4
+<sup>2</sup> Der Regierungsrat kann der Verkehrskommission weitere Aufgaben übertragen.
 
-2
+###### Artikel 6 Inkrafttreten
 
-50.5115
-Artikel 6
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^3].
 
-Inkrafttreten
+AB 13.06.1997
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 7
+# Änderungstabelle - Nach Beschluss
 
-Im Namen des Landrates
-Die Präsidentin: Maria Baumann
-Der Kanzleidirektor: Dr. Peter Huber
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 04.06.1997 | 01.10.1997 | Erlass | Erstfassung | AB 13.06.1997 |
+| 15.12.1999 | 01.01.2001 | Artikel 4 Abs. 5 | geändert | AB 24.12.1999 |
+| 24.09.2007 | 01.01.2008 | Artikel 2 | totalrevidiert | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 3 | totalrevidiert | AB 05.10.2007 |
 
-___________
-7
+# Änderungstabelle - Nach Artikel
 
-Vom Regierungsrat in Kraft gesetzt auf den 1. Oktober 1997 (AB vom 10. Oktober 1997).
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.06.1997 | 01.10.1997 | Erstfassung | AB 13.06.1997 |
+| Artikel 2 | 24.09.2007 | 01.01.2008 | totalrevidiert | AB 05.10.2007 |
+| Artikel 3 | 24.09.2007 | 01.01.2008 | totalrevidiert | AB 05.10.2007 |
+| Artikel 4 Abs. 5 | 15.12.1999 | 01.01.2001 | geändert | AB 24.12.1999 |
 
-3
+[^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Vom Regierungsrat in Kraft gesetzt auf den 1. Oktober 1997 (AB vom 10. Oktober 1997).
