@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "834.2.41"
-title: "Beschluss über die Liste der Pflegeheime des Kantons Freiburg"
+title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/23353/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Betten für Langzeitaufenthalte
 1.5 Foyer Jean-Paul II, 1752 Villars-sur-Glâne
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 
-100
+110
 88
 70
 80
@@ -63,14 +63,14 @@ Liste der Pflegeheime – V
 1.9 Home du Gibloux, 1726 Farvagny
 1.10 Le Manoir, 1762 Givisiez
 1.11 Villa Beausite, 1700 Freiburg
-1.12 Maison Sainte Jeanne-Antide, 1762 Givisiez
+1.12 Maison Sainte-Jeanne-Antide, 1762 Givisiez
 
 50
 69
 48
 55
 55
-21
+23
 
 Betten für Kurzaufenthalte
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
@@ -112,18 +112,20 @@ Betten für Kurzaufenthalte
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
 2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
+2.7 Pflegeheim Auried, 3175 Flamatt
 
-1
+3
 1
 1
 1
 3
+1
 
-Betreuungsplätze im Tagesheim
 2
 
 Liste der Pflegeheime – V
 
+Betreuungsplätze im Tagesheim
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 (Tagesheim St. Wolfgang, 3186 Düdingen)
 2.8 La Famille au Jardin, 1717 St. Ursen
@@ -162,10 +164,10 @@ Betten für Kurzaufenthalte
 42
 44
 34
-25
-23
+28
+31
 6
-10
+15
 
 3
 
@@ -185,7 +187,6 @@ Betten für Langzeitaufenthalte
 32
 32
 10
-
 3
 
 Liste der Pflegeheime – V
@@ -214,7 +215,7 @@ Betten für Langzeitaufenthalte
 
 89
 55
-30
+37
 
 Betten für Kurzaufenthalte
 5.3 Foyer Sainte-Marguerite, 1687 Vuisternens-devant-Romont
@@ -234,13 +235,13 @@ Betten für Langzeitaufenthalte
 76
 48
 28
-30
+35
 
 Betten für Kurzaufenthalte
 6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
 6.4 Les Fauvettes, 1776 Montagny-la-Ville
 
-3
+4
 5
 
 Betreuungsplätze im Tagesheim
@@ -268,8 +269,10 @@ Betten für Langzeitaufenthalte
 
 Betten für Kurzaufenthalte
 7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
+7.2 Le Châtelet, 1616 Attalens
 
 3
+1
 
 Betreuungsplätze im Tagesheim
 7.1 Maison Saint-Joseph, 1618 Châtel-Saint-Denis
