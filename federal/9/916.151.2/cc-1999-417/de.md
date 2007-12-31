@@ -4,8 +4,8 @@ sr: "916.151.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/417"
 title: "Verordnung des WBF vom 11. Juni 1999 über die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut von Obst und Beerenobst (Obst- und Beerenobstpflanzgutverordnung des WBF)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EVD
 von anerkanntem Vermehrungsmaterial und Pflanzgut
 von Obst und Beerenobst
 (Obst- und Beerenobstpflanzgutverordnung des EVD)1
-vom 11. Juni 1999 (Stand am 12. Dezember 2006)
+vom 11. Juni 1999 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 21 Absatz 1 der Saatgutverordnung vom 7. Dezember 19982,
@@ -636,10 +636,8 @@ Etikette
 1 Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach
 
 Anhang 5 entsprechenden offiziellen Etikette zu versehen.
-2 Die Bezeichnung einer Sorte muss den Anforderungen nach Artikel 6 des Sorten-
+2 ...13
 
-schutzgesetzes vom 20. März 197513 genügen. Die nicht geschützten Sorten dürfen
-mit der herkömmlichen Bezeichnung benannt werden.
 Art. 24
 
 Ausländisches Vermehrungsmaterial und Pflanzgut
@@ -671,7 +669,8 @@ Art. 25-2616
 SR 916.20
 Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5189).
-SR 232.16
+Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 SR 916.20
 Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5189).
@@ -695,32 +694,7 @@ Art. 28
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 29
-
-Übergangsbestimmungen
-
-1 Eine Sorte von Obst- und Beerenarten, die vor dem Inkrafttreten dieser Verord-
-
-nung in Verkehr gebracht worden ist, kann bis zum 30. Juni 2005 provisorisch in die
-Sortenliste aufgenommen werden, wenn:
-a.
-
-sie die Bedingung nach Artikel 9 Absatz 1 Buchstabe b erfüllt; und
-
-b.
-
-eine detaillierte Beschreibung der Sorte vor dem 30. Juni 2000 beim Bundesamt eingereicht wird.
-
-2 Das Bundesamt bestätigt die Aufnahme der Sorte in die Liste, wenn die Beschrei-
-
-bung offiziell anerkannt worden ist.
-3 Das Bundesamt kann Parzellen für die Produktion von Basismaterial registrieren,
-
-die nach dem 1. Januar 1993 und vor Inkrafttreten dieser Verordnung angelegt wurden, wenn sie die Registrierungsbedingungen erfüllen.
-4 Das Inverkehrbringen von Vermehrungsmaterial und Pflanzgut mit einer nicht den
-Bestimmungen nach Artikel 23 entsprechenden Etikette ist bis zum 30. Juni 2000
-erlaubt.
-
+Art. 2918
 Art. 30
 
 Inkrafttreten
@@ -728,17 +702,20 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 17
+18
 
 10
 
 Aufgehoben durch Ziff. I der V des EVD vom 2. Nov. 2006, mit Wirkung seit
 1. Jan. 2007 (AS 2006 5189).
+Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 916.151.2
 
 Obst-, Beerenobst- und Rebenpflanzgutverordnung
 
-Anhang 118
+Anhang 119
 (Art. 6, 7, 17)
 
 Anforderungen an die Vermehrungsparzellen für die Produktion
@@ -798,7 +775,7 @@ c.
 In Steinobst-Vermehrungsparzellen dürfen die Pflanzen nicht zum Blühen
 kommen.
 
-18
+19
 
 Bereinigt gemäss Ziff. II der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5189).
@@ -1007,7 +984,7 @@ Die zur Prüfung der Sortenechtheit verwendeten Pflanzen sind in der Vermehrungs
 
 Obst-, Beerenobst- und Rebenpflanzgutverordnung
 
-Anhang 219
+Anhang 220
 (Art. 6, 7, 9, 13, 15, 19)
 
 Anforderungen für die Zulassung von Vermehrungsparzellen für
@@ -1017,7 +994,7 @@ die Produktion von anerkanntem Material
 Allgemeine Anforderungen
 
 Die Vermehrungsparzellen dürfen keine der Schadorganismen aufweisen, die im
-Anhang 1 der Verordnung vom 5. März 196220 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198221 über die Meldung von gemeingefährlichen
+Anhang 1 der Verordnung vom 5. März 196221 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198222 über die Meldung von gemeingefährlichen
 Schädlingen beschrieben sind.
 
 2
@@ -1044,10 +1021,10 @@ Synanthedon myopaeformis
 Operophthera brumata
 Capnodis tenebrionis
 
-19
 20
-
 21
+
+22
 
 Pfirsichmotte
 Blutlaus
@@ -1920,7 +1897,7 @@ Diplocarpon earliana
 
 Obst-, Beerenobst- und Rebenpflanzgutverordnung
 
-Anhang 322
+Anhang 323
 (Art. 5−7, 17, 22)
 
 Anforderungen für das Inverkehrbringen von anerkanntem
@@ -1930,7 +1907,7 @@ Vermehrungsmaterial und Pflanzgut
 Pflanzenschutzanforderungen
 a.
 
-Vermehrungsmaterial und Pflanzgut darf keine der Schadorganismen aufweisen, die im Anhang 1 der Verordnung vom 5. März 196223 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198224 über die
+Vermehrungsmaterial und Pflanzgut darf keine der Schadorganismen aufweisen, die im Anhang 1 der Verordnung vom 5. März 196224 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198225 über die
 Meldung von gemeingefährlichen Schädlingen beschrieben sind.
 
 b.
@@ -1968,10 +1945,10 @@ entsprechen:
 Tischveredelte Pflanze 1-jährig
 Tischveredelte Pflanze 2-jährig
 Okulierte Pflanze 1-jährig
-22
 23
-
 24
+
+25
 
 Höhe
 
@@ -2120,7 +2097,7 @@ gebracht, müssen diese frei von jeglicher Erde sein.
 
 Landwirtschaft
 
-Anhang 425
+Anhang 426
 (Art. 21)
 
 Anforderungen an die Verpackung von anerkanntem Vermehrungsmaterial und Pflanzgut
@@ -2139,7 +2116,7 @@ Zertifizierte Edelreiser
 Pflanzgut
 1
 
-25
+26
 
 26
 
