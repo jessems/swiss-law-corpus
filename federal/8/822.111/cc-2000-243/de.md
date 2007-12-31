@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20050101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 11. Mai 2004)
+vom 10. Mai 2000 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -64,13 +64,7 @@ SR 235.1
 Arbeitnehmerschutz
 
 2. Abschnitt: Betrieblicher Geltungsbereich
-Art. 3
-
-Familienbetriebe
-(Art. 4 Abs. 3 ArG)
-
-Auf jugendliche Familienmitglieder, die neben anderen Arbeitnehmern und Arbeitnehmerinnen beschäftigt werden, sind Artikel 29 Absätze 1–3 sowie die Artikel 30
-und 31 des Gesetzes anwendbar.
+Art. 34
 Art. 4
 
 Betriebe des Bundes, der Kantone und der Gemeinden
@@ -93,7 +87,7 @@ c.
 
 für die Abfuhr, für die Verbrennung oder Verarbeitung von Kehricht, Betriebe der Wasserversorgung und der Abwasserreinigung.
 
-Art. 4a4
+Art. 4a5
 
 Öffentliche Krankenanstalten und Kliniken
 
@@ -111,6 +105,7 @@ Zahn- oder Tiermedizin, die nach erworbenem Staatsexamen eine Weiterbildung
 absolvieren:
 
 4
+5
 
 2
 
@@ -122,6 +117,8 @@ b.
 
 für die Zulassung zur Eröffnung einer eigenen Praxis.
 
+Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007,
+mit Wirkung seit 1. Jan. 2008 (SR 822.115).
 Eingefügt durch Ziff. I der V vom 7. April 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2411).
 
@@ -167,9 +164,8 @@ c.
 
 Baumschulen und Obstbau, einschliesslich Stauden und Kleingehölze.
 
-2 Auf Betriebe im Sinne von Absatz 1, die Lehrlinge ausbilden, sind die Artikel 6–8,
+2 ...6
 
-29–32 und 45–65 des Gesetzes anwendbar.
 Art. 7
 
 Öffentliche Anstalten und Körperschaften
@@ -186,10 +182,12 @@ in einem privatrechtlichen Arbeitsverhältnis stehen, dann ist auf diese Arbeitn
 und Arbeitnehmerinnen das Gesetz auch bezüglich der Arbeits- und Ruhezeiten
 anwendbar, soweit das öffentliche Dienstrecht für den Arbeitnehmer oder die
 Arbeitnehmerin nicht günstigere Bestimmungen vorsieht.
-3 Die Artikel 4 und 4a bleiben vorbehalten.5
+3 Die Artikel 4 und 4a bleiben vorbehalten.7
+6
+7
 
-5
-
+Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007,
+mit Wirkung seit 1. Jan. 2008 (SR 822.115).
 Eingefügt durch Ziff. I der V vom 7. April 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 2411).
 
@@ -262,7 +260,8 @@ Verordnung 1 zum Arbeitsgesetz
 
 3 Auf das technische und das administrative Personal in der Forschung sind die
 
-Arbeits- und Ruhezeitbestimmungen des Gesetzes und seiner Verordnungen anwendbar.
+Arbeits- und Ruhezeitbestimmungen des Gesetzes und seiner Verordnungen
+anwendbar.
 Art. 11
 
 Selbstständige künstlerische Tätigkeit
@@ -276,7 +275,7 @@ Art. 12
 Assistenzärzte, Erzieher und Fürsorger
 (Art. 3 Bst. e ArG)
 
-1 ...6
+1 ...8
 2 Erzieher und Erzieherinnen sind Personen mit einer anerkannten pädagogischen
 
 Fachausbildung oder einer gleichwertigen Aus- und Weiterbildung.
@@ -306,7 +305,7 @@ der Zeitraum der täglichen Arbeitszeit oder die wöchentliche Höchstarbeitszei
 Eintreffen des Arbeitnehmers oder der Arbeitnehmerin an seinem bzw. ihrem
 Wohnort zu laufen.
 
-6
+8
 
 Aufgehoben durch Ziff. I der V vom 7. April 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 2411).
@@ -679,15 +678,15 @@ c.
 Ereignisse kultureller, gesellschaftlicher oder sportlicher Art in Abhängigkeit von den örtlichen Verhältnissen und Gebräuchen oder den spezifischen
 Bedürfnissen von Kunden die Erbringung von zeitlich begrenzten Arbeitseinsätzen in der Nacht oder am Sonntag erfordern.
 
-2 Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des
-
-Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
 11
 
 822.111
 
 Arbeitnehmerschutz
 
+2 Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des
+
+Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
 a.
 
 aus Gründen der täglichen Auslastung regelmässig auf eine Betriebszeit von
@@ -972,16 +971,17 @@ a.
 
 die einzelne Schichtdauer darf 10 Stunden, Pausen inbegriffen, nicht überschreiten;
 
-b.
-
-der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen. Eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn dadurch der Arbeitnehmer oder die Arbeitneh15
+15
 
 822.111
 
 Arbeitnehmerschutz
 
-merin regelmässig längere wöchentliche Ruhezeiten von drei und mehr
+b.
+
+der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen. Eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn dadurch der Arbeitnehmer oder die Arbeitnehmerin regelmässig längere wöchentliche Ruhezeiten von drei und mehr
 Tagen erhält;
+
 c.
 
 die Leistung von Überzeitarbeit nach Artikel 25 ist nur an sonst arbeitsfreien
@@ -1035,23 +1035,22 @@ Zeit von 6–16 Uhr umfassen.
 
 tag 23 Uhr umfasst, kann die Zahl der auf einen Sonntag fallenden Ruhetage wie
 folgt herabgesetzt werden:
+a.
 
 16
-
-a.
 
 auf 17, wenn die tägliche Arbeitszeit des einzelnen Arbeitnehmers oder der
 einzelnen Arbeitnehmerin 8 Stunden nicht übersteigt;
 
+Verordnung 1 zum Arbeitsgesetz
+
 b.
+
+822.111
 
 auf 13, wenn zusätzlich zu der in Buchstabe a genannten Voraussetzung die
 durchschnittliche wöchentliche Arbeitszeit einschliesslich der Pausen nicht
 mehr als 42 Stunden beträgt.
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 3 Kann aus betrieblichen oder organisatorischen Gründen nicht in jeder Woche ein
 
@@ -1094,14 +1093,18 @@ Zusammengesetzter ununterbrochener Betrieb
 nen Betriebssystems nur in einzelnen Schichten oder an bestimmten Tagen eingesetzt werden, sind die Artikel 37 und 38 nicht anwendbar.
 2 Die Beschäftigung von Arbeitnehmern oder Arbeitnehmerinnen in Wochenend-
 
-schichten zwischen Donnerstagabend (20 Uhr) und Montagmorgen (5 Uhr bis 7
-Uhr) ist zulässig, sofern:
+schichten zwischen Donnerstagabend (20 Uhr) und Montagmorgen (5 Uhr bis
+7 Uhr) ist zulässig, sofern:
 a.
 
 die Arbeitnehmer oder die Arbeitnehmerinnen – abgesehen von Ausnahmefällen wie Ferienablösungen – in der übrigen Zeit der Woche keiner weiteren
 Erwerbstätigkeit als Arbeitnehmer oder Arbeitnehmerin nachgehen;
+17
 
+822.111
 b.
+
+Arbeitnehmerschutz
 
 die Arbeitnehmer oder die Arbeitnehmerinnen in keiner Schicht mehr als
 10 Stunden Arbeitszeit innerhalb von 12 Stunden leisten müssen;
@@ -1109,11 +1112,6 @@ die Arbeitnehmer oder die Arbeitnehmerinnen in keiner Schicht mehr als
 c.
 
 die tägliche Ruhezeit von 11 Stunden nicht verkürzt wird;
-17
-
-822.111
-
-Arbeitnehmerschutz
 
 d.
 
@@ -1182,6 +1180,10 @@ b.
 die Zahl der beteiligten Arbeitnehmer und Arbeitnehmerinnen, getrennt nach
 Männern, Frauen und Jugendlichen;
 
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 c.
 
 den vorgesehenen Stundenplan, mit Einschluss der Ruhezeit und Pausen
@@ -1190,10 +1192,6 @@ sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, f�
 d.
 
 die vorgesehene Dauer der Bewilligung;
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 e.
 
@@ -1405,304 +1403,13 @@ Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach
 
 822.111
 
-Arbeitnehmerschutz
-
-4. Kapitel:
-Sonderschutz der jugendlichen Arbeitnehmer und Arbeitnehmerinnen
-1. Abschnitt: Unzulässige Arbeiten
-Art. 47
-
-Für alle Jugendlichen verbotene Arbeiten
-(Art. 29 Abs. 3 ArG)
-
-Jugendliche nach Artikel 29 Absatz 1 ArG dürfen zu folgenden Arbeiten nicht herangezogen werden:
-a.
-
-Bedienung und Unterhalt von Betriebseinrichtungen, wie Maschinen,
-Antrieben und Transporteinrichtungen, und die Handhabung von Werkzeugen, sofern erfahrungsgemäss damit eine erhebliche Unfallgefahr verbunden
-ist oder die körperliche und geistige Leistungsfähigkeit der Jugendlichen
-dadurch übermässig beansprucht wird;
-
-b.
-
-Arbeiten, bei denen eine erhebliche Brand-, Explosions-, Unfall-, Erkrankungs- oder Vergiftungsgefahr besteht;
-
-c.
-
-Bedienung und Unterhalt von Dampfkesseln und Heisswasserkesseln; ausgenommen sind die in Artikel 8 Absatz 1 Buchstaben a und b der Verordnung
-vom 9. April 19257 betreffend Aufstellung und Betrieb von Dampfkesseln
-und Dampfgefässen genannten, mit gasförmigen oder flüssigen Brennstoffen
-oder elektrisch geheizten Dampfkessel sowie die Heisswasserkessel, die in
-Anlage, Inhalt und Druck solchen Dampfkesseln gleichzustellen sind;
-
-d.
-
-Bedienung und Unterhalt von Druckbehältern mit gesundheitsschädlichem,
-brand- oder explosionsgefährlichem Inhalt;
-
-e.
-
-Untertagearbeit im Stollenbau und in Bergwerken.
-
-Art. 48
-
-Für Jugendliche unter 16 Jahren verbotene Arbeiten
-(Art. 29 Abs. 3 ArG)
-
-Vor dem vollendeten 16. Altersjahr dürfen Jugendliche zusätzlich ausser zu den
-Arbeiten nach Artikel 47 dieser Verordnung auch zu den folgenden Arbeiten nicht
-herangezogen werden:
-
-7
-
-22
-
-a.
-
-Arbeiten, die mit heftiger Erschütterung verbunden sind;
-
-b.
-
-Arbeiten mit Schweiss- und Schneidbrennern und Bedienung der zugehörigen Gasapparate sowie Elektroschweissen;
-
-c.
-
-Sortieren von Altmaterial, wie Hadern, Papier und Karton, von ungereinigter
-und nicht desinfizierter Wäsche sowie von Haaren, Borsten und Fellen;
-
-d.
-
-Arbeiten bei grosser Hitze und bei grosser Kälte;
-
-e.
-
-Heben, Tragen und Fortbewegen schwerer Lasten.
-
-SR 832.312.11
-
-Verordnung 1 zum Arbeitsgesetz
-
-Art. 49
-
-822.111
-
-Verbotene Beschäftigungen für Jugendliche
-(Art. 29 Abs. 3 ArG)
-
-Jugendliche dürfen nicht beschäftigt werden:
-a.
-
-vor dem vollendeten 16. Altersjahr:
-1. in Betrieben der Filmvorführung, in Zirkus- und Schaustellungsbetrieben;
-2. für die Bedienung von Gästen in Betrieben der Beherbergung und
-Bewirtung;
-
-b.
-
-vor dem vollendeten 18. Altersjahr für die Bedienung von Gästen in Betrieben der Unterhaltung, wie Nachtlokalen, Dancings, Discotheken und Barbetrieben.
-
-Art. 50
-
-Bewilligung von Ausnahmen
-(Art. 29 Abs. 3 ArG)
-
-1 Für bestimmte Lern- und Anlernberufe können aus zwingenden Gründen vom
-
-Bundesamt Ausnahmen von den Artikeln 47, 48 Buchstabe b und 49 bewilligt werden. Solche Bewilligungen können mit besonderen Auflagen zum Schutz der
-Jugendlichen verbunden werden.
-2 Wird die Lehrabschlussprüfung vor Erreichung der nach den Artikeln 47 und 49
-
-Buchstabe b dieser Verordnung massgebenden Altersgrenzen bestanden, so gelten
-die darin aufgestellten Beschäftigungsverbote für die Ausübung des erlernten Berufes nicht.
-
-2. Abschnitt: Ärztliches Zeugnis
-Art. 51
-
-(Art. 29 Abs. 4 ArG)
-
-1 Das Eidgenössische Volkswirtschaftsdepartement kann nach Einholung des Gut-
-
-achtens der Eidgenössischen Arbeitskommission die Arbeiten bezeichnen, zu denen
-Jugendliche nur auf Grund eines ärztlichen Zeugnisses zugelassen werden dürfen.
-Aus dem Zeugnis muss hervorgehen, dass der oder die Jugendliche für die vorgesehene Arbeit mit oder ohne Vorbehalt geeignet ist.
-2 Weitergehende kantonale Vorschriften über die Beibringung eines ärztlichen Zeug-
-
-nisses oder einer ärztlichen Untersuchung bleiben vorbehalten.
-
-3. Abschnitt: Beschäftigung von Jugendlichen unter 15 Jahren
-Art. 52
-
-Beschäftigung schulpflichtiger Jugendlicher von mehr als 13 Jahren
-(Art. 30 Abs. 2 ArG)
-
-1 Sofern Gesundheit und Schulleistung nicht beeinträchtigt werden und die Sittlich-
-
-keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten 13. Altersjahr zu Botengängen ausserhalb des Betriebes, zu Handreichungen beim Sport
-23
-
-822.111
+4. 9 Kapitel
 
 Arbeitnehmerschutz
 
-sowie zu leichten Arbeiten in Betrieben des Detailhandels und in Forstbetrieben
-herangezogen werden.
-2 Eine Beschäftigung nach Absatz 1 ist nur zulässig in der Zeit zwischen 6 und
+...
 
-20 Uhr und in der Regel nur an Werktagen, ausnahmsweise, bei besonderen Anlässen oder zu Handreichungen beim Sport, auch an Sonn- und Feiertagen.
-3 Die Dauer der Beschäftigung darf höchstens betragen:
-
-a.
-
-während der Schulzeit 2 Stunden an ganzen Schultagen, 3 Stunden an schulfreien Halbtagen und insgesamt 9 Stunden in der Woche;
-
-b.
-
-während der Schulferien 3 Stunden im Tag und insgesamt 15 Stunden in der
-Woche.
-
-4 Die Kantone können die Beschäftigung von einer Bewilligung abhängig machen
-
-oder eine Meldepflicht des Arbeitgebers vorschreiben.
-Art. 53
-
-Beschäftigung schulpflichtiger Jugendlicher von mehr als 14 Jahren
-(Art. 30 Abs. 2 ArG)
-
-1 Sofern Gesundheit und Schulleistung nicht beeinträchtigt werden und die Sittlich-
-
-keit gewahrt wird, dürfen schulpflichtige Jugendliche nach dem vollendeten
-14. Altersjahr zusätzlich zu Arbeiten nach Artikel 52 oder während längstens der
-Hälfte von wenigstens drei Wochen dauernden Schulferien mit leichten Arbeiten
-beschäftigt werden.
-2 Eine Beschäftigung nach Absatz 1 ist nur an Werktagen zulässig und darf höchs-
-
-tens 8 Stunden im Tag und insgesamt höchstens 40 Stunden in der Woche dauern.
-Beginn und Ende der Beschäftigung müssen zwischen 6 und 20 Uhr liegen. Die tägliche Ruhezeit muss mindestens 12 aufeinander folgende Stunden betragen.
-3 Die Kantone können die Beschäftigung von einer Bewilligung abhängig machen
-
-oder eine Meldepflicht des Arbeitgebers vorschreiben.
-Art. 54
-
-Beschäftigung schulpflichtiger Jugendlicher zur Vorbereitung
-der Berufswahl
-(Art. 30 Abs. 2 ArG)
-
-1 Sofern Gesundheit und Schulleistung nicht beeinträchtigt werden und die Sittlich-
-
-keit gewahrt wird, dürfen schulpflichtige Jugendliche vom Kalenderjahr an, in dem
-sie das 14. Altersjahr vollenden, zur Vorbereitung der Berufswahl im Rahmen eines
-vom Betrieb oder von der Berufsberatung aufgestellten Programms kurzfristig mit
-leichten Arbeiten beschäftigt werden.
-2 Eine Beschäftigung nach Absatz 1 ist nur an Werktagen zulässig und darf höchs-
-
-tens 8 Stunden im Tag und insgesamt höchstens 40 Stunden in der Woche dauern.
-Beginn und Ende der Beschäftigung müssen zwischen 6 und 20 Uhr liegen. Die tägliche Ruhezeit muss mindestens 12 aufeinander folgende Stunden betragen.
-3 Die Kantone können die Beschäftigung von einer Bewilligung abhängig machen
-
-oder eine Meldepflicht des Arbeitgebers vorschreiben. Mit der Bewilligung von
-Berufswahlpraktika im Sinne von Absatz 1 können besondere Auflagen zum Schutz
-
-24
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
-der Jugendlichen verbunden werden, wie namentlich eine ausreichende Sicherstellung für Unfallfolgen.
-Art. 55
-
-Beschäftigung schulentlassener Jugendlicher unter 15 Jahren
-(Art. 30 Abs. 3 ArG)
-
-1 In Kantonen, in denen die Schulpflicht vor dem vollendeten 15. Altersjahr endet,
-
-kann die kantonale Behörde im Einzelfall die regelmässige Beschäftigung von schulentlassenen Jugendlichen, die das 14. Altersjahr vollendet haben, bewilligen.
-2 Dem Bewilligungsgesuch ist ein ärztliches Zeugnis beizulegen, das sich darüber
-
-ausspricht, ob der vorgesehenen Beschäftigung der oder des Jugendlichen nicht
-Krankheiten, Gebrechen oder Entwicklungsstörungen entgegenstehen.
-3 Die kantonale Behörde darf die Bewilligung nur erteilen, wenn der Gesundheitszu-
-
-stand der oder des Jugendlichen die vorzeitige Aufnahme einer regelmässigen
-Beschäftigung erlaubt, die vorgesehene Tätigkeit die Gesundheit der oder des
-Jugendlichen nicht gefährdet und die Sittlichkeit gewahrt wird.
-4 Auf schulentlassene Jugendliche, die vorzeitig eine regelmässige Beschäftigung
-
-aufnehmen, sind die Artikel 56–59 anwendbar.
-
-4. Abschnitt: Arbeits- und Ruhezeit für Jugendliche über 15 Jahren
-Art. 56
-
-Tägliche Ruhezeit
-(Art. 31 Abs. 2 ArG)
-
-1 Jugendlichen von mehr als 15 Jahren ist eine tägliche Ruhezeit von mindestens 12
-
-aufeinanderfolgenden Stunden zu gewähren.
-2 Beträgt die zusammenhängende wöchentliche Ruhezeit mindestens 36 Stunden, so
-
-darf die tägliche Ruhezeit einmal in der Woche auf 11 Stunden herabgesetzt werden.
-Art. 57
-
-Überzeitarbeit
-(Art. 31 Abs. 3 ArG)
-
-Jugendliche von mehr als 16 Jahren dürfen nur an Werktagen und nur innerhalb der
-Grenzen der Tagesarbeit zu Überzeitarbeit herangezogen werden.
-Art. 58
-
-Nachtarbeit
-(Art. 31 Abs. 4 ArG)
-
-1 Für Jugendliche von mehr als 16 Jahren kann von der zuständigen Behörde Nacht-
-
-arbeit bewilligt werden:
-a.
-
-soweit sie für die Berufsbildung unentbehrlich ist;
-
-b.
-
-soweit die Mitwirkung Jugendlicher zur Behebung einer Betriebsstörung
-infolge höherer Gewalt notwendig ist.
-
-2 Das Bundesamt kann die besonderen Voraussetzungen festsetzen, unter denen wei-
-
-tere Ausnahmen vom Verbot der Nachtarbeit bewilligt werden dürfen.
-25
-
-822.111
-
-Arbeitnehmerschutz
-
-3 Mit der Bewilligung von Nachtarbeit können besondere Auflagen zum Schutz der
-
-Jugendlichen verbunden werden.
-Art. 59
-
-Sonntagsarbeit
-(Art. 31 Abs. 4 ArG)
-
-1 Für Jugendliche von mehr als 16 Jahren kann von der zuständigen Behörde Sonn-
-
-tagsarbeit bewilligt werden:
-a.
-
-soweit sie für die Berufsbildung unentbehrlich ist;
-
-b.
-
-soweit sie im betreffenden Beruf in nicht industriellen Betrieben üblich ist;
-
-c.
-
-soweit die Mitwirkung Jugendlicher zur Behebung einer Betriebsstörung
-infolge höherer Gewalt notwendig ist.
-
-2 Mit der Bewilligung von Sonntagsarbeit ist die Auflage zu verbinden, dass den
-Jugendlichen während der vorhergehenden oder der folgenden Woche im Anschluss
-an die tägliche Ruhezeit eine entsprechende, auf einen Arbeitstag fallende Ersatzruhe gewährt wird. Fällt die Sonntagsarbeit auf den Vormittag und den Nachmittag
-oder dauert sie länger als 5 Stunden, so hat die Ersatzruhe mindestens 24 aufeinander folgende Stunden zu betragen.
+Art. 47-59
 
 5. Kapitel: Sonderschutz von Frauen
 1. Abschnitt: Beschäftigung bei Mutterschaft
@@ -1743,12 +1450,6 @@ Beschäftigungserleichterung
 dem vierten Schwangerschaftsmonat eine tägliche Ruhezeit von 12 Stunden und
 nach jeder zweiten Stunde zusätzlich zu den Pausen nach Artikel 15 des Gesetzes
 eine Kurzpause von 10 Minuten zu gewähren.
-26
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 2 Ab dem sechsten Schwangerschaftsmonat sind stehende Tätigkeiten auf insgesamt
 
 4 Stunden pro Tag zu beschränken.
@@ -1763,6 +1464,17 @@ und Mutterschaft
 1 Der Arbeitgeber darf schwangere Frauen und stillende Mütter zu gefährlichen und
 
 beschwerlichen Arbeiten nur beschäftigen, wenn auf Grund einer Risikobeurteilung
+9
+
+22
+
+Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007,
+mit Wirkung seit 1. Jan. 2008 (SR 822.115).
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 feststeht, dass dabei keine konkrete gesundheitliche Belastung für Mutter und Kind
 vorliegt, oder wenn eine solche durch geeignete Schutzmassnahmen ausgeschaltet
 werden kann. Vorbehalten bleiben weitere Ausschlussgründe nach Absatz 4.
@@ -1813,13 +1525,7 @@ wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu
 beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf
 Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen
 Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden Müttern verboten sind.
-
-27
-
-822.111
 Art. 63
-
-Arbeitnehmerschutz
 
 Risikobeurteilung und Unterrichtung
 (Art. 35 und 48 ArG)
@@ -1827,11 +1533,22 @@ Risikobeurteilung und Unterrichtung
 1 Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind
 
 nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person
-nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 19838
+nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198310
 über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
 2 Die Risikobeurteilung erfolgt erstmals vor Beginn der Beschäftigung von Frauen
 
 in einem Betrieb oder Betriebsteil nach Artikel 62 und bei jeder bedeutenden Änderung der Arbeitsbedingungen.
+
+10
+
+SR 832.30
+
+23
+
+822.111
+
+Arbeitnehmerschutz
+
 3 Das Ergebnis der Risikobeurteilung ist schriftlich festzuhalten, ebenso die vom
 Spezialisten der Arbeitssicherheit vorgeschlagenen Schutzmassnahmen. Bei der
 Risikobeurteilung sind zu beachten:
@@ -1842,7 +1559,7 @@ die Vorschriften nach Artikel 62 Absatz 4;
 
 b.
 
-die Vorschriften der Verordnung 3 vom 18. August 19939 zum Arbeitsgesetz; und
+die Vorschriften der Verordnung 3 vom 18. August 199311 zum Arbeitsgesetz; und
 
 c.
 
@@ -1871,23 +1588,11 @@ ihre Leistungsfähigkeit übersteigen.
 sie ungefährlichen und gleichwertigen Arbeitsplatz zu versetzen, wenn:
 a.
 
-8
-9
-
-28
-
 die Risikobeurteilung eine Gefahr für die Sicherheit und Gesundheit von
 Mutter oder Kind ergibt und keine geeignete Schutzmassnahme getroffen
 werden kann; oder
 
-SR 832.30
-SR 822.113
-
-Verordnung 1 zum Arbeitsgesetz
-
 b.
-
-822.111
 
 feststeht, dass die betroffene Frau Umgang hat mit Stoffen, Mikroorganismen oder Arbeiten ausführt, die mit einem hohen Gefahrenpotenzial nach
 Artikel 62 Absatz 4 verbunden sind.
@@ -1899,7 +1604,18 @@ Verbotene Arbeiten während der Mutterschaft
 
 Ist eine Versetzung nach Artikel 64 Absatz 2 nicht möglich, darf die betroffene Frau
 im von der Gefahr betroffenen Betrieb oder Betriebsteil nicht mehr beschäftigt werden.
+
+11
+
+24
+
+SR 822.113
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 66
+
+822.111
 
 Verbotene Arbeiten
 (Art. 36a ArG)
@@ -1932,7 +1648,7 @@ Vereinbarte oder erlassene Betriebsordnung
 
 1 Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grund-
 
-sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199310 erfolgt
+sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199312 erfolgt
 ist.
 2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf
 
@@ -1947,12 +1663,16 @@ Bekanntmachung der Betriebsordnung
 1 Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitneh-
 
 mern oder Arbeitnehmerinnen auszuhändigen.
-2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.11
-10
+2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.13
+
+12
+13
 
 SR 822.14
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
 
-29
+25
 
 822.111
 
@@ -2002,12 +1722,7 @@ Bei unangemeldeten Betriebsbesuchen sind die Arbeitnehmer und Arbeitnehmerinnen 
 
 tretung im Betrieb von Anordnungen der Vollzugsbehörde Kenntnis zu geben.
 
-11
-
-30
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
+26
 
 Verordnung 1 zum Arbeitsgesetz
 
@@ -2090,7 +1805,7 @@ nisse und Unterlagen, soweit das für die Erfüllung ihrer Aufgaben notwendig is
 Sofern es für die Ermittlung notwendig ist, kann die zuständige Behörde diese
 Unterlagen und Verzeichnisse mitnehmen. Nach Abschluss der Ermittlungen sind
 diese dem Arbeitgeber zurückzugeben.
-31
+27
 
 822.111
 Art. 74
@@ -2116,11 +1831,11 @@ Bundesamt
 
 1 Das Bundesamt ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat
 
-namentlich folgende Aufgaben:12
+namentlich folgende Aufgaben:14
 
-12
+14
 
-32
+28
 
 a.
 
@@ -2175,7 +1890,7 @@ j.
 
 Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
 Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199713
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199715
 durch.
 
 2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu
@@ -2188,7 +1903,7 @@ oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
 4 Für Gesuche, Bewilligungen und Genehmigungen kann das Bundesamt einheit-
 
 liche Formulare vorschreiben.
-Art. 7614
+Art. 7616
 
 Gebietszuständigkeit der Eidgenössischen Arbeitsinspektion
 
@@ -2215,32 +1930,30 @@ darüber Bericht zu erstatten hat.
 
 angeordneten Massnahmen nach, so ergreift das Bundesamt die zur Durchsetzung
 notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 Gegen Verfügungen des Bundesamtes
+4 ...17
 
-kann nach dem Verwaltungverfahrensgesetz vom 20. Dezember 196815 Beschwerde bei der Rekurskommission EVD
-erhoben werden.
+15
+16
+17
+
+SR 172.010
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+29
+
+822.111
 Art. 78
+
+Arbeitnehmerschutz
 
 Massnahmen der Oberaufsicht
 (Art. 42 ArG)
 
 Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
-widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundes13
-14
-15
-
-SR 172.010
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-SR 172.021
-
-33
-
-822.111
-
-Arbeitnehmerschutz
-
-amt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
+widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
 zur Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
@@ -2292,14 +2005,19 @@ gewährleistet.
 dards und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in
 Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben
 sowie ihrer Komplexität.
+
+30
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 80
+
+822.111
 
 Mitteilungen und Berichterstattung
 (Art. 41 ArG)
 
 1 Die Kantone haben dem Bundesamt mitzuteilen:
-
-34
 
 a.
 
@@ -2310,10 +2028,6 @@ b.
 
 die nach Artikel 20a Absatz 1 des Gesetzes den Sonntagen gleichgestellten
 Feiertage;
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 c.
 
@@ -2335,7 +2049,7 @@ Ablauf des Berichtsjahres einzureichen.
 
 kantonale Behörde hat dem Bundesamt eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
-und 53 des Gesetzes getroffen hat.16
+und 53 des Gesetzes getroffen hat.18
 
 3. Abschnitt: Eidgenössische Arbeitskommission
 Art. 81
@@ -2361,27 +2075,28 @@ die Frauenorganisationen mit zwei Mitgliedern.
 
 2 Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat
 
-für Wirtschaft oder der Stellvertreter oder die Stellverteterin.
+für Wirtschaft oder der Stellvertreter oder die Stellvertreterin.
 3 Die Mitglieder werden für die jeweilige Dauer der für die Bundesbehörden gelten-
 
 den Amtsperiode gewählt.
+
+18
+
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+31
+
+822.111
+
+Arbeitnehmerschutz
+
 4 Die Kommission kann für die Behandlung bestimmter Fragen Ausschüsse bestel-
 
 len und Sachverständige beiziehen.
 5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom Eid-
 
 genössischen Volkswirtschaftsdepartement erlassen.
-
-16
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-35
-
-822.111
-
-Arbeitnehmerschutz
 
 8. Kapitel: Datenschutz und Datenverwaltung
 1. Abschnitt: Schweigepflicht, Datenbekanntgabe und Auskunftsrecht
@@ -2419,7 +2134,13 @@ nur in anonymisierter Form möglich ist.
 wird vorausgesetzt, wenn die Datenbekanntgabe von grosser Dringlichkeit für den
 Adressaten ist, diese im Interesse der betroffenen Person erfolgt und eine Stellungnahme der betroffenen Person nicht innert nützlicher Frist erfolgen kann.
 
+32
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 84
+
+822.111
 
 Bekanntgabe bei nicht besonders schützenswerten Personendaten
 (Art. 44a ArG)
@@ -2431,12 +2152,6 @@ erfolgt an die Vollzugs- und Aufsichtsbehörden des Arbeits- und Unfallversicher
 
 schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches oder
 ein erhebliches privates Interesse geltend gemacht werden kann.
-
-36
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
 
 2. Abschnitt: Informations- und Dokumentationssysteme
 Art. 85
@@ -2507,7 +2222,13 @@ den Grund des Eintrages.
 
 soweit es zur Aufgabenerfüllung notwendig ist. Das kantonale BR enthält die in
 Absatz 2 genannten Daten.
+
+33
+
+822.111
 Art. 86
+
+Arbeitnehmerschutz
 
 Automatisiertes Informations- und Dokumentationssystem
 (Art. 44b ArG, Art. 97a UVG)
@@ -2535,12 +2256,8 @@ Arbeits- und Ruhezeitbewilligungen;
 e.
 
 die arbeitsrechtliche Datenbank (Auskünfte und Kartothek);
-37
 
-822.111
 f.
-
-Arbeitnehmerschutz
 
 die Vollzugsdatenbank der Eidgenössischen Koordinationskommission für
 Arbeitssicherheit;
@@ -2587,7 +2304,14 @@ erfolgt die Verwaltung durch die zuständige Behörde.
 
 nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
 worden sind, gilt diese Frist nicht.
+
+34
+
+Verordnung 1 zum Arbeitsgesetz
+
 Art. 89
+
+822.111
 
 Datenschutz
 (Art. 16 Abs. 2 DSG, Art. 44–46 ArG)
@@ -2603,16 +2327,10 @@ Strafbestimmung
 Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 
-38
-
-Verordnung 1 zum Arbeitsgesetz
-
-822.111
-
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196617 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196619 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2621,41 +2339,28 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 93
-
-Einführung des neuen Rechts
-
-1 Betriebe, die für die Einführung der Änderung vom 20. März 199818 des Gesetzes
-
-und dieser Verordnung umfangreiche organisatorische oder vertragliche Anpassungen vornehmen müssen wie namentlich von Gesamtarbeitsverträgen, Betriebshandbüchern oder –reglementen, ISO-Zertifizierungen, Stunden- und Schichtplänen,
-haben ab Inkrafttreten der Änderung vom 20. März 1998 des Gesetzes und dieser
-Verordnung bis zum 31. Januar 2001 Zeit für die betriebliche Umsetzung, sofern
-sich die Anpassungen nicht auf den Zeitpunkt des Inkrafttretens hin verwirklichen
-lassen.
-2 Auf den Umsetzungszeitpunkt hin können die Änderungen vom 20. März 1998 des
-
-Gesetzes und dieser Verordnung nur als Ganzes in den Betrieben eingeführt werden.
-3 Während der Übergangsfrist gilt das bisherige Recht weiter.
+Art. 9320
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200019 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200021 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
-17
-18
 19
+20
+21
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
-AS 2000 1569
+Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2000 1891 1914. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
 
-39
+35
 
 822.111
 
@@ -2691,7 +2396,7 @@ sie einen hohen Aktualitätsbezug aufweisen.
 Extrudieren, inkl. direkt damit verbundene Veredelungsverfahren
 Nacht- und Sonntagsarbeit für alle direkten Herstellverfahren.
 
-40
+36
 
 Verordnung 1 zum Arbeitsgesetz
 
@@ -2734,7 +2439,7 @@ Nacht- und Sonntagsarbeit für Vortriebs- und Sicherungsarbeiten.
 15. Uhrenindustrie
 Teilweise Sonntagsarbeit für die Überprüfung von mechanischen und automatischen
 Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
-41
+37
 
 822.111
 
@@ -2745,4 +2450,4 @@ Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise (Mikroel
 17. Glasindustrie
 Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 
-42
+38
