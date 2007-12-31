@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.11"
 title: "Gesetz betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103329/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19931"
 format: "pdf"
 ---
@@ -24,14 +24,16 @@ sur proposition du Conseil-exécutif,
 arrête:
 I. Assurance-maladie
 1. Obligation de s'assurer
-Article premier
-Exécution
+Art. 1
+Exécution en procédure [Teneur du 28. 11. 2006]
 1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques (JCE) veille au respect de l'obligation de s'assurer pour les soins en cas de maladie.
 2 Il statue sur les exceptions à l'obligation de s'assurer et affilie à un assureur les personnes qui ne
 
 respectent pas leur obligation de s'assurer, ou qui ne la respectent pas en temps opportun.
+3 Le Conseil-exécutif règle la procédure. [Introduit le 28. 11. 2006]
+
 Art. 2
 Attestation d'assurance
 1 Toute personne domiciliée ou séjournant dans le canton doit attester qu'elle est assurée.
@@ -58,6 +60,7 @@ Participation des fournisseurs de prestations
 1 Les fournisseurs de prestations annoncent au service compétent de la JCE toutes les personnes
 
 soumises à l'obligation de s'assurer dans le canton mais non assurées qui recourent à leurs prestations.
+
 2 Dans ce cas, ils sont déliés du secret professionnel.
 
 2. Fournisseurs de prestations
@@ -92,7 +95,7 @@ Prise en charge des coûts en cas de recours aux services d'un hôpital situé h
 1 Le Conseil-exécutif règle les détails de la prise en charge des coûts en cas de recours aux services d'un
 
 hôpital situé hors du canton conformément à l'article 41, 3e alinéa LAMal [RS 832.10].
-2 La mise en oeuvre de la prise en charge des coûts incombe au service compétent de la SAP.
+2 La mise en œuvre de la prise en charge des coûts incombe au service compétent de la SAP.
 
 Art. 11
 Garantie de traitement
@@ -163,11 +166,29 @@ Situation financière
 1 La situation financière est en principe déterminée d'après la loi du 21 mai 2000 sur les impôts (LI) [RSB
 
 661.11].
-2 Le revenu net, auquel s'ajoutent cinq pour cent de la fortune nette, est déterminant.
-3 Les revenus exonérés d'impôt sont pris en compte dans le calcul du revenu net. L'entretien effectif des
+2 Le revenu net est déterminant. Le calcul tient en outre compte [Alinéa 2 selon teneur du 28. 11. 2006]
 
-biens-fonds est pris en considération; le Conseil-exécutif détermine une valeur maximale.
-42 Pour le calcul de la fortune nette, les biens-fonds sont pris en compte à leur valeur vénale. Cette valeur
+a
+
+de cinq à dix pour cent de la fortune nette conformément aux prescriptions que le Conseilexécutif arrête par voie d'ordonnance;
+
+b
+
+des revenus exonérés d'impôts;
+
+c
+
+des charges d'entretien de biens-fonds, dans la mesure où la valeur-limite que fixe le Conseilexécutif par voie d'ordonnance est dépassée, et
+
+d
+
+des autres revenus, rendements et charges que le Conseil-exécutif désigne par voie
+d'ordonnance.
+
+3 Les personnes dont la fortune brute dépasse le montant que le Conseil-exécutif détermine par voie
+
+d'ordonnance n'ont pas droit à la réduction de leurs primes. [Teneur du 28. 11. 2006]
+4 Pour le calcul de la fortune nette, les biens-fonds sont pris en compte à leur valeur vénale. Cette valeur
 
 est déterminée selon les règles applicables à l'évaluation des immeubles dans les procédures de
 répartition intercantonale de l'impôt.
@@ -178,6 +199,7 @@ Art. 17
 1 La situation financière peut être déterminée en dérogation à l'article 16 si les données fiscales ne
 
 reflètent qu'insuffisamment la situation d'une personne assurée en raison de circonstances particulières et
+
 que d'autres données fiables sont disponibles.
 2 Le Conseil-exécutif règle les détails dans une ordonnance.
 
@@ -188,27 +210,51 @@ comparables qui sont pris en compte lors de l'imposition. Les articles 16 et 17 
 analogie.
 Art. 19
 Situation personnelle et familiale
-
 1 La situation personnelle et familiale actuelle est déterminante.
-2 La famille est considérée comme un tout. Sont réputés membres de la famille les époux, les partenaires
+2 La famille est considérée comme un tout. Sont réputés membres de la famille [Alinéa 2 selon teneur du
 
-enregistrés ou le parent seul et les enfants pour lesquels il existe une obligation d'entretien ou qui ne
-subviennent pas eux-mêmes durablement à leur entretien. [Teneur du 8. 9. 2005]
+28. 11. 2006]
+
+a
+
+les époux ou les partenaires enregistrés,
+
+b
+
+le parent seul,
+
+c
+
+les enfants,
+
+d
+
+les jeunes adultes, s'ils sont célibataires et qu'ils ne subviennent pas durablement à leur entretien
+par un revenu propre. Le Conseil-exécutif détermine le montant de ce revenu par voie
+d'ordonnance.
+
 3 Lors de la détermination de la situation financière, il est tenu compte de manière appropriée des charges
 
 supplémentaires pesant sur les familles, conformément aux principes de l'aide sociale et du droit des
 assurances sociales.
-Art. 20
+Art. 20 [Teneur du 28. 11. 2006]
 Montants de la réduction des primes
-1 Les montants de la réduction des primes sont échelonnés en fonction de la situation économique des
+1 Le Conseil-exécutif échelonne les montants de la réduction des primes en fonction des revenus
 
-assurés et des régions déterminantes pour la fixation des primes.
-2 Le montant de la réduction des primes ne doit en principe pas dépasser 80 pour cent de la prime
+déterminants et de régions de primes.
+2 Le montant de la réduction individuelle des primes est fixé sur la base du revenu déterminant calculé en
+
+application des articles 15 à 19 ainsi qu'en fonction de la région de primes dans laquelle est domiciliée la
+personne qui y a droit.
+3 Le montant de la réduction des primes ne doit en principe pas dépasser 80 pour cent de la prime
 
 moyenne fixée par la Confédération pour le canton de Berne.
-3 Les primes des bénéficiaires d'aides sociales ou de prestations complémentaires à l'AVS et à l'AI
+4 Les primes des bénéficiaires d'aides sociales ou de prestations complémentaires à l'AVS et à l'AI
 
 peuvent être intégralement couvertes. Les primes moyennes peuvent servir de référence.
+5 Les primes des enfants et des jeunes adultes en formation sont réduites, le cas échéant, de 50 pour
+
+cent au moins.
 4.2 Exécution et procédure
 Art. 21
 Exécution
@@ -223,10 +269,8 @@ Participation des établissements, des autorités et des assureurs
 
 communes communiquent au service compétent de la JCE le nom des bénéficiaires d'aides sociales ou de
 prestations complémentaires à l'AVS et à l'AI.
-2 Les assureurs communiquent au service compétent de la JCE le nom de tous les assurés contre
+2 ... [Abrogé le 28. 11. 2006]
 
-lesquels ils ont engagé une procédure de poursuite afin de recouvrer une créance dans le domaine de
-l'assurance obligatoire des soins.
 3 Les données nécessaires à la mise en oeuvre de la réduction des primes peuvent être mises à la
 
 disposition du service compétent de la JCE par le biais d'une procédure d'appel.
@@ -247,10 +291,10 @@ Constatation du droit
 2 Le Conseil-exécutif définit le cercle des personnes dont le droit à la réduction des primes n'est constaté
 
 que sur demande.
-3 Une demande de réduction des primes peut être formulée en tout temps. Le Conseil-exécutif précise qui
+3 Une demande de réduction des primes ne peut être formulée que pour l'année civile en cours. Le
 
-peut déposer une telle demande au nom de la personne assurée.
-
+Conseil-exécutif précise par voie d'ordonnance qui peut déposer une telle demande au nom de la
+personne assurée. [Teneur du 28. 11. 2006]
 Art. 25
 Versement de la réduction des primes
 1 La réduction des primes est en règle générale versée à l'assureur qui diminue ensuite le montant des
@@ -258,41 +302,37 @@ Versement de la réduction des primes
 primes mensuelles en conséquence.
 2 Le Conseil-exécutif fixe les exceptions.
 
-Art. 26
+Art. 26 [Teneur du 28. 11. 2006]
 Prescription
-Le droit à la réduction des primes se prescrit dans un délai de cinq ans à compter de sa naissance.
+Le droit à la réduction des primes se prescrit dans un délai de trois ans à compter de sa naissance.
 Art. 27
 Restitution
 1 Les montants indûment perçus au titre de la réduction des primes doivent être restitués.
 2 La prétention en restitution se prescrit dans un délai d'un an à compter du moment où le service
 
-compétent de la JCE en a eu connaissance, mais au plus tard cinq ans après le versement.
+compétent de la JCE en a eu connaissance, mais au plus tard trois ans après le versement. Si cette
+prétention découle d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long,
+ce dernier est déterminant. [Teneur du 28. 11. 2006]
 3 Il peut être renoncé entièrement ou en partie à la restitution si elle donne lieu à un cas de rigueur
 
 économique.
 Art. 28
 Pertes subies par les assureurs
-1 Les assureurs ne peuvent pas compenser les primes et les participations aux coûts qu'ils n'arrivent pas
-
-à recouvrer avec la rémunération au sens de l'article 42 LAMal [RS 832.10].
+1 ... [Abrogé le 28. 11. 2006]
 2 Les assureurs peuvent demander au service compétent de la JCE la compensation des primes et des
 
-participations aux coûts qu'ils n'arrivent pas à recouvrer s'ils
-a
-
-subissent des pertes lors de l'encaissement des primes d'assurance obligatoire des soins alors
-qu'ils ont fait preuve de la diligence requise et qu'ils
-
-b
-
-renoncent à suspendre la prise en charge des prestations.
-
+participations aux coûts qu'ils n'arrivent pas à recouvrer s'ils subissent des pertes lors de l'encaissement
+des primes d'assurance obligatoire des soins alors qu'ils ont fait preuve de la diligence requise. [Teneur du
+28. 11. 2006]
 3 Les prétentions de l'assureur à l'égard de la personne assurée passent au canton lorsque ce dernier
 
 compense une perte. Les actes de défaut de biens sont transmis au service compétent de la JCE.
-4 Les prestations compensatoires sont imputées sur les subsides au sens de l'article 66 LAMal.
+4 Les prestations compensatoires sont imputées sur les subsides au sens de l'article 66 LAMal [RS
+
+832.10].
 
 Art. 29
+
 Obligation de rendre compte
 1 Les assureurs qui répercutent les montants de la réduction des primes en faveur de leurs assurés au
 
@@ -300,13 +340,11 @@ sens de l'article 25, 1er alinéa ou qui invoquent des pertes conformément à l
 compte au service compétent de la JCE de l'utilisation des montants.
 2 Le décompte des réductions de primes accordées sera accompagné d'un rapport de révision.
 
-Art. 30
+Art. 30 [Teneur du 28. 11. 2006]
 Contribution cantonale
-1 Le subside mis à la disposition du canton par la Confédération au sens de l'article 66, 4e alinéa LAMal
-
-[RS 832.10] doit être exploité intégralement.
-2 Le Conseil-exécutif peut réduire le subside compte tenu de la situation financière du canton.
-
+Le canton doit exploiter intégralement le subside mis à sa disposition par la Confédération en application
+de l'article 66 LAMal [RS 832.10]. Il est tenu de le compléter par une contribution propre afin de garantir la
+réduction individuelle des primes au sens de la présente loi.
 Art. 31
 Décomptes
 1 Le service compétent de la JCE procède au décompte des subsides fédéraux avec la Confédération.
@@ -317,6 +355,11 @@ avancées aux bénéficiaires d'aides sociales ou de prestations complémentaire
 3 Le service compétent de la JCE verse des avances aux communes, aux autorités qui accordent des
 
 aides sociales et à la Caisse de compensation du canton de Berne.
+4a. Prévention des cas de rigueur [Introduit le 28. 11. 2006]
+Art. 31a [Introduit le 28. 11. 2006]
+Afin de prévenir les cas de rigueur, le Conseil-exécutif peut prévoir par voie d'ordonnance le paiement
+provisoire de primes et de participations aux coûts par le canton en faveur d'assurés concernés ou
+immédiatement menacés par une suspension des prestations au sens de l'article 64a LAMal [RS 832.10].
 5. Système de traitement des données
 Art. 32
 1 Le service compétent de la JCE exploite un système de traitement des données pour accomplir ses
@@ -343,6 +386,7 @@ Tribunal des assurances
 1 Le Tribunal administratif connaît, en qualité de tribunal cantonal des assurances, des litiges opposant un
 
 assureur à un autre assureur, à une personne assurée ou à un tiers.
+
 2 Les membres du Tribunal administratif connaissent, en qualité de juges uniques (art. 128 LPJA [RSB
 
 155.21]),
@@ -375,7 +419,6 @@ Art. 38
 Le Tribunal arbitral des assurances sociales connaît des litiges entre les assureurs d'une part et les
 personnes exerçant une activité dans le domaine médical, les laboratoires, les établissements hospitaliers
 ou les établissements de cure d'autre part.
-
 III. Assurance militaire
 Art. 39
 Le Tribunal arbitral des assurances sociales connaît des litiges entre l'assurance militaire d'une part et les
@@ -469,6 +512,7 @@ accordé pour ce faire, la demande est déclarée irrecevable.
 
 des autorités de justice administrative indépendantes de l'administration.
 Art. 48
+
 Indemnités
 Les membres du Tribunal arbitral des assurances sociales perçoivent les indemnités prévues pour
 l'administration de la justice et des tribunaux.
@@ -495,8 +539,8 @@ Les actes législatifs suivants sont modifiés:
 2. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI) [RSB
 841.21]:
 3. Loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (Loi sur les
-allocations pour enfants; LAE) [RSB 832.71]:
-
+allocations pour enfants; LAE) [Abrogée par L cantonale du 11. 6. 2008 sur les allocations familiales
+(LCAFam); RSB 832.71]:
 Art. 51
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -516,7 +560,10 @@ entrée en vigueur le 1er janvier 2001
 Appendice
 6.6.2000 Li
 ROB 00–135; en vigueur dès le 1. 1. 2001
-Modification
+Modifications
 8.9.2005 L
+
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.11.2006 L
+ROB 07–86; en vigueur dès le 1. 1. 2008
