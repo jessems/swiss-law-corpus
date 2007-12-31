@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordinanza del 5 dicembre 2003 sul tiro fuori del servizio (Ordinanza sul tiro)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul tiro fuori del servizio
 512.31
 
 (Ordinanza sul tiro)
-del 5 dicembre 2003 (Stato 5 dicembre 2006)
+del 5 dicembre 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 63 capoversi 3 e 4, 125 capoverso 3 e 150 capoverso 1 della
@@ -100,9 +100,10 @@ gli esercizi federali:
 b.
 
 gli esercizi di tiro facoltativi:
-1. allenamenti delle società, gare di tiro ed esercizi preliminari agli esercizi federali secondo la grandezza dell’impianto di tiro, il numero dei
-tiratori che lo utilizzano, il numero di membri delle società che vi si allenano nonché il livello di emissioni foniche; qualora le emissioni foniche raggiungano un valore critico, per un impianto di tiro di media
-grandezza occorre considerare annualmente
+1.2 allenamenti delle società, gare di tiro ed esercizi preliminari agli esercizi federali. Secondo la grandezza dell’impianto di tiro, il numero dei
+tiratori che lo utilizzano, il numero di membri delle società che vi si
+allenano nonché il livello di emissioni foniche, si possono prevedere
+annualmente:
 – sette mezze giornate di tiro per gli allenamenti delle società e le
 gare di tiro,
 – quattro mezze giornate di tiro per gli esercizi preliminari agli esercizi federali,
@@ -119,20 +120,41 @@ tiratori,
 5. corsi di tiro per ritardatari,
 6. corsi di tiro per «rimasti».
 
-2 Sono considerate armi d’ordinanza le seguenti armi non modificate:
+2 Sono considerate armi d’ordinanza le armi acquistate da armasuisse per l’esercito,
 
+non modificate, elencate qui di seguito:
 a.
 
-i fucili d’assalto, i moschetti e i fucili (armi da fuoco portatili);
+2
+
+2
+
+armi da fuoco portatili:
+1. fucili 11 e 96/11,
+2. moschetto 11,
+3. moschetto 31,
+4. fucile d’assalto 57,
+5. fucile d’assalto 90;
+Nuovo testo giusta il n. I dell'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6795).
+
+Tiro fuori del servizio – O
 
 b.
 
-le pistole (armi corte da fuoco).
+512.31
 
-3 Il DDPS stabilisce quali armi sono parificate alle armi d’ordinanza.
+armi corte da fuoco:
+1. pistola 00,
+2. pistola 06,
+3. pistola 06/29,
+4. pistola 49 (SIG P 210),
+5. pistola 75 (SIGSAUER P 220),
+6. pistola 03 (SIG Pro SPC 2009).3
+
+3 Sono considerate armi d’ordinanza anche le armi punzonate con una «P», cedute in
+proprietà ai militari in occasione del proscioglimento dagli obblighi militari.4
 4 Sono considerate munizioni d’ordinanza:
-
-2
 
 a.
 
@@ -142,11 +164,7 @@ b.
 
 le cartucce per pistola 03 e 41.
 
-Tiro fuori del servizio – O
-
 Art. 5
-
-512.31
 
 Consegna di armi d’ordinanza
 
@@ -184,9 +202,23 @@ Cessione in proprietà di armi in prestito
 1 Chi detiene da almeno sei anni un fucile d’assalto 57 come arma personale in
 
 prestito, può diventarne gratuitamente proprietario.
+3
+4
+
+Nuovo testo giusta il n. I dell'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6795).
+Nuovo testo giusta il n. I dell'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6795).
+
+3
+
+512.31
+
+Istruzione
+
 2 Le disposizioni di cui agli articoli 11 capoverso 1 lettere c a d e capoverso 4, non-
 
-ché 14 e 15 dell’ordinanza del 5 dicembre 20032 sull’equipaggiamento personale dei
+ché 14 e 15 dell’ordinanza del 5 dicembre 20035 sull’equipaggiamento personale dei
 militari sono applicabili per analogia.
 Art. 7
 
@@ -198,16 +230,6 @@ Art. 8
 Tiri per i giovani
 
 La Confederazione può sostenere i tiri per i giovani d’importanza nazionale, cantonale o regionale e destinati a partecipanti a partire da 10 anni d’età mediante la consegna di munizione a pagamento e il prestito di fucili d’assalto 90.
-
-2
-
-RS 514.10
-
-3
-
-512.31
-
-Istruzione
 
 Sezione 2: Tiro obbligatorio e partecipazione volontaria
 Art. 9
@@ -249,6 +271,38 @@ tirare il programma obbligatorio a 300 m.
 
 conformemente alle prescrizioni devono adempiere il tiro obbligatorio con il fucile
 d’assalto in un corso di tiro per ritardatari.
+
+5
+
+4
+
+RS 514.10
+
+Tiro fuori del servizio – O
+
+Art. 10a6
+
+512.31
+
+Eccezioni concernenti il tiro obbligatorio
+
+Sono esentati dal tiro obbligatorio gli ufficiali subalterni:
+a.
+
+del Servizio psicopedagogico dell’esercito (SPP);
+
+b.
+
+della Giustizia militare;
+
+c.
+
+del personale militare professionista della Sicurezza militare;
+
+d.
+
+che non sono stati istruiti al fucile d’assalto.
+
 Art. 11
 
 Dispensa
@@ -273,8 +327,6 @@ Partecipazione volontaria
 
 1 Possono essere ammessi a partecipare agli esercizi federali:
 
-4
-
 a.
 
 gli Svizzeri che non appartengono all’esercito;
@@ -283,21 +335,17 @@ b.
 
 gli stranieri con un permesso di domicilio, sempre che la società di tiro interessata abbia ricevuto un’autorizzazione da parte dell’autorità militare cantonale per la loro partecipazione;
 
-Tiro fuori del servizio – O
-
 c.
-
-512.31
 
 gli stranieri senza permesso di domicilio, sempre che abbiano presentato
 all’autorità militare cantonale un’attestazione ufficiale conformemente
-all’articolo 12 capoverso 3 della legge sulle armi del 20 giugno 19973 e tale
+all’articolo 12 capoverso 3 della legge sulle armi del 20 giugno 19977 e tale
 autorità abbia concesso alla società di tiro interessata un’autorizzazione per
 la loro partecipazione.
 
 2 I cittadini degli Stati menzionati all’articolo 9 capoverso 1 dell’ordinanza sulle
 
-armi del 21 settembre 19984 necessitano inoltre di un’autorizzazione dell’Ufficio
+armi del 21 settembre 19988 necessitano inoltre di un’autorizzazione dell’Ufficio
 centrale Armi (art. 9 cpv. 2 dell’ordinanza sulle armi).
 
 Sezione 3: Corsi di tiro
@@ -309,6 +357,19 @@ Corsi per monitori di tiro e per monitori dei giovani tiratori
 
 monitori dei giovani tiratori.
 2 È ammesso a questi corsi chi:
+6
+7
+8
+
+Introdotto dal n. I dell'O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6795).
+RS 514.54
+RS 514.541
+
+5
+
+512.31
+
+Istruzione
 
 a.
 
@@ -337,7 +398,7 @@ federali secondo l’articolo 12; e
 
 c.
 
-dispongano di un’autorizzazione eccezionale secondo l’articolo 5 capoverso 3 della legge sulle armi del 20 giugno 19975.
+dispongano di un’autorizzazione eccezionale secondo l’articolo 5 capoverso 3 della legge sulle armi del 20 giugno 19979.
 
 Art. 14
 
@@ -353,21 +414,6 @@ Corsi per giovani tiratori
 1 La Confederazione sostiene l’organizzazione di corsi per giovani tiratori a 300 m
 
 da parte di società di tiro riconosciute.
-
-3
-4
-5
-
-RS 514.54
-RS 514.541
-RS 514.54
-
-5
-
-512.31
-
-Istruzione
-
 2 Sono ammessi ai corsi per giovani tiratori gli Svizzeri a partire dall’anno in cui
 
 compiono 17 anni e fino all’entrata nella scuola reclute, ma al più tardi fino all’anno
@@ -390,6 +436,16 @@ marcia personale, a un corso di tiro per «rimasti» di un giorno, con diritto a
 Tale corso è compiuto in abiti civili ed è computato sul totale obbligatorio di giorni
 di servizio d’istruzione.
 
+9
+
+6
+
+RS 514.54
+
+Tiro fuori del servizio – O
+
+512.31
+
 Sezione 4: Associazioni nazionali di tiratori e società di tiro
 Art. 18
 
@@ -400,7 +456,7 @@ Riconoscimento e compiti delle associazioni nazionali di tiratori
 che:
 a.
 
-hanno una forma giuridica secondo gli articoli 60 segg. del Codice civile6;
+hanno una forma giuridica secondo gli articoli 60 segg. del Codice civile10;
 
 b.
 
@@ -424,10 +480,6 @@ sono rappresentate in numerose regioni del Paese.
 
 2 Le associazioni nazionali di tiratori riconosciute sorvegliano l’esecuzione:
 
-6
-
-6
-
 a.
 
 del tiro in campagna;
@@ -440,13 +492,7 @@ c.
 
 delle manifestazioni di tiro facoltative.
 
-RS 210
-
-Tiro fuori del servizio – O
-
 Art. 19
-
-512.31
 
 Riconoscimento delle società di tiro
 
@@ -456,9 +502,12 @@ tanto se sono state riconosciute dalle autorità militari cantonali; quest’ult
 il parere della commissione cantonale di tiro e dell’ufficiale federale di tiro competente.
 2 Possono essere riconosciute soltanto le società che:
 
+10
+11
+
 a.
 
-hanno una forma giuridica secondo gli articoli 60 segg. del Codice civile7;
+hanno una forma giuridica secondo gli articoli 60 segg. del Codice civile11;
 
 b.
 
@@ -488,7 +537,15 @@ g.
 dispongono di un impianto di tiro per l’esecuzione degli esercizi di tiro fuori
 del servizio.
 
+RS 210
+RS 210
+
+7
+
+512.31
 Art. 20
+
+Istruzione
 
 Sezioni di tiro all’estero
 
@@ -519,17 +576,6 @@ partecipazione gratuita agli esercizi federali.
 2 In casi giustificati, segnatamente quando la capacità dell’impianto di tiro è limitata
 
 per motivi di protezione dall’inquinamento fonico, esse possono rifiutare la partecipazione agli obbligati al tiro domiciliati in altri Comuni.
-
-7
-
-RS 210
-
-7
-
-512.31
-
-Istruzione
-
 3 Per motivi gravi, segnatamente quando non si sottopongono alle disposizioni degli
 
 organi competenti della società o degli organi di sorveglianza, gli obbligati al tiro
@@ -553,12 +599,20 @@ dei lavori amministrativi conforme alle prescrizioni.
 2 Sono responsabili della tenuta corretta dei fogli di stand, dell’iscrizione dei risultati
 
 nel libretto delle prestazioni o nel libretto di tiro nonché dell’allestimento dei rapporti conformemente alle prescrizioni.
-Art. 24
 
-Armi, munizioni, bersagli
+8
 
-Gli esercizi federali possono essere eseguiti unicamente con armi d’ordinanza o con
-armi parificate a quelle d’ordinanza, nonché con mezzi ausiliari autorizzati e munizione d’ordinanza non modificata e soltanto su bersagli d’ordinanza.
+Tiro fuori del servizio – O
+
+Art. 2412
+
+512.31
+
+Armi e munizioni
+
+Gli esercizi federali possono essere eseguiti unicamente con armi d’ordinanza o altre
+armi ammesse dal DDPS, nonché con mezzi ausiliari autorizzati e unicamente con
+munizione d’ordinanza non modificata.
 Art. 25
 
 Programma obbligatorio per armi da fuoco portatili
@@ -578,13 +632,7 @@ di tiro e dei monitori dei giovani tiratori. Essi devono partecipare a un corso 
 di tiro.
 3 La direzione dei tiri può essere affidata unicamente a monitori di tiro.
 
-8
-
-Tiro fuori del servizio – O
-
 Art. 27
-
-512.31
 
 Ordine cronologico delle mezze giornate di tiro per il programma
 obbligatorio
@@ -604,6 +652,17 @@ Controllo e rapporto
 
 I membri delle commissioni cantonali di tiro verificano la completezza e l’esattezza
 del rapporto di tiro e dei relativi fogli di stand.
+
+12
+
+Nuovo testo giusta il n. I dell'O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6795).
+
+9
+
+512.31
+
+Istruzione
 
 Sezione 6: Impianti di tiro
 Art. 29
@@ -643,12 +702,7 @@ Aggruppamento Difesa
 1 Il tiro fuori del servizio è subordinato all’Aggruppamento Difesa del DDPS.
 2 L’Aggruppamento Difesa sorveglia il tiro fuori del servizio.
 
-9
-
-512.31
 Art. 32
-
-Istruzione
 
 Ufficiali federali di tiro
 
@@ -670,7 +724,13 @@ provvedono alla loro sorveglianza. Il DDPS disciplina i compiti degli ufficiali 
 5 Gli ufficiali federali di tiro formano la Commissione federale di tiro, organo con-
 
 sultivo dell’Aggruppamento Difesa.
+10
+
+Tiro fuori del servizio – O
+
 Art. 33
+
+512.31
 
 Perito federale degli impianti di tiro
 
@@ -718,14 +778,7 @@ ordinano le misure necessarie conformemente all’articolo 29.
 punto di vista tecnico, organizzativo o della comunicazione, esse possono rimuovere
 i presidenti e i membri di una commissione cantonale di tiro. Prima della decisione,
 alla persona interessata è garantito il diritto di essere sentita.
-
-10
-
-Tiro fuori del servizio – O
-
 Art. 35
-
-512.31
 
 Circondari di tiro cantonali
 
@@ -743,6 +796,12 @@ devono per quanto possibile essere quadri dell’esercito e vantare un’attivit
 3 Ogni membro può sorvegliare al massimo otto società di tiro; la sorveglianza sulla
 
 propria società è esclusa.
+
+11
+
+512.31
+
+Istruzione
 
 Sezione 8: Prestazioni della Confederazione
 Art. 37
@@ -790,12 +849,7 @@ b.
 le aliquote delle indennità e delle retribuzioni per gli ufficiali federali di tiro
 e per i membri delle commissioni cantonali di tiro;
 
-11
-
-512.31
 c.
-
-Istruzione
 
 le aliquote delle indennità e delle retribuzioni per i partecipanti e i funzionari
 dei corsi d’istruzione e di ripetizione destinati ai monitori di tiro e ai monitori dei giovani tiratori.
@@ -822,7 +876,13 @@ dei partecipanti ai corsi per giovani tiratori.
 
 esercizi federali con il fucile d’assalto 90, la pistola 75 oppure, se ne è equipaggiato,
 con il fucile d’assalto 57 o la pistola 49.
+12
+
+Tiro fuori del servizio – O
+
 Art. 41
+
+512.31
 
 Calcolo dei costi della munizione
 
@@ -841,7 +901,7 @@ Copertura assicurativa
 
 1 I partecipanti agli esercizi federali, ai relativi esercizi preliminari e ai corsi di tiro
 
-sono assicurati conformemente alla legge federale del 19 giugno 19928 sull’assicurazione militare.
+sono assicurati conformemente alla legge federale del 19 giugno 199213 sull’assicurazione militare.
 2 I partecipanti agli esercizi federali, ai relativi esercizi preliminari e ai corsi di tiro
 
 (eccettuati i corsi di tiro per ritardatari e i corsi di tiro per «rimasti») sono assicurati
@@ -852,15 +912,6 @@ Franchigia di tassa
 
 Per le decisioni che concernono il tiro fuori del servizio non è consentito riscuotere
 alcuna tassa.
-8
-
-12
-
-RS 833.1
-
-Tiro fuori del servizio – O
-
-512.31
 
 Sezione 9: Tributi e vendita di munizione
 Art. 44
@@ -882,13 +933,24 @@ Vendita di munizione d’ordinanza
 
 possibile domandare una tassa per la cartuccia soltanto se si informa il tiratore sul
 prezzo della munizione e sull’ammontare della tassa.
+
+13
+
+RS 833.1
+
+13
+
+512.31
+
+Istruzione
+
 2 L’ammontare massimo della tassa per la cartuccia si fonda sull’ordinanza del
 
-DDPS del 12 dicembre 19959 concernente l’amministrazione dell’esercito.
+DDPS del 12 dicembre 199514 concernente l’amministrazione dell’esercito.
 
 Sezione 10: Procedure amministrative
-Art. 46 e 4710
-Art. 4811
+Art. 46 e 4715
+Art. 4816
 L’Aggruppamento Difesa decide sulle pretese litigiose di natura patrimoniale della
 Confederazione o contro la Confederazione concernenti il tiro fuori del servizio.
 
@@ -899,11 +961,6 @@ Provvedimenti contro tiratori e membri del comitato
 
 1 L’autorità militare cantonale decide su:
 
-9
-10
-
-11
-
 a.
 
 l’adempimento del tiro obbligatorio nel corso di tiro per ritardatari (art. 16)
@@ -912,21 +969,6 @@ in caso di comportamento irregolare del tiratore;
 b.
 
 la chiamata al corso di tiro per «rimasti» (art. 17);
-
-RS 510.301.1
-Abrogati dal n. II 37 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. II 37 dell’O dell’8 nov. 2006 concernente la modifica di
-ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005
-della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la
-vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
-
-13
-
-512.31
-
-Istruzione
 
 c.
 
@@ -949,7 +991,28 @@ tiratori
 L’Aggruppamento Difesa revoca il riconoscimento ai monitori di tiro e ai monitori
 dei giovani tiratori che omettono di frequentare un corso di ripetizione oppure sono
 soggetti a una limitazione in materia di consegna di armi in prestito.
+
+14
+15
+
+16
+
+14
+
+RS 510.301.1
+Abrogati dal n. II 37 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. II 37 dell’O dell’8 nov. 2006 concernente la modifica di
+ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005
+della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la
+vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+
+Tiro fuori del servizio – O
+
 Art. 51
+
+512.31
 
 Provvedimenti contro le società di tiro
 
@@ -998,14 +1061,7 @@ In caso di disbrigo lacunoso dei lavori amministrativi oppure di mancato rispett
 termini, l’Aggruppamento Difesa può ridurre o cancellare l’indennità forfettaria per
 gli oneri amministrativi degli ufficiali federali di tiro nonché dei presidenti e dei
 membri di commissioni cantonali di tiro.
-
-14
-
-Tiro fuori del servizio – O
-
 Art. 54
-
-512.31
 
 Sanzioni penali
 
@@ -1022,16 +1078,22 @@ Art. 55
 Esecuzione
 
 Il DDPS è incaricato dell’esecuzione della presente ordinanza ed emana le necessarie disposizioni esecutive.
+
+15
+
+512.31
 Art. 56
+
+Istruzione
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 febbraio 199112 sul tiro fuori del servizio è abrogata.
+L’ordinanza del 27 febbraio 199117 sul tiro fuori del servizio è abrogata.
 Art. 57
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 novembre 199313 sull’assicurazione militare è modificata come
+L’ordinanza del 10 novembre 199318 sull’assicurazione militare è modificata come
 segue:
 Art. 4
 ...
@@ -1041,16 +1103,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-12
-13
-
-[RU 1991 662, 1996 759, 1997 2624]
-RS 833.11. La modifica qui appresso è inserita nell’O menzionata.
-
-15
-
-512.31
+17
+18
 
 16
 
-Istruzione
+[RU 1991 662, 1996 759, 1997 2624]
+RS 833.11. La modifica qui appresso è inserita nell’O menzionata.
