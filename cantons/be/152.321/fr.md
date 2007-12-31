@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/126495/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
@@ -139,9 +139,9 @@ Sécurité et ordre public
 
 communes les mesures nécessaires afin de prévenir ou de supprimer tout fait pouvant les troubler ou les
 compromettre.
-2 Il ou elle dispose à cet effet de la police cantonale, de la police communale [Teneur du 8. 6. 1997] , des
+2 Il ou elle dispose à cet effet des organes de police du canton et des communes [Teneur du 11. 3. 2007] ,
 
-sapeurs-pompiers [Teneur du 25. 3. 2002] , de la protection civile ainsi que d'autres ressources en
+des sapeurs-pompiers [Teneur du 25. 3. 2002] , de la protection civile ainsi que d'autres ressources en
 personnel et en matériel.
 Art. 13
 Exécution et entraide judiciaire
@@ -155,7 +155,8 @@ Autopsie
 juge d'instruction.
 2 Il ou elle ordonne l'autopsie officielle du cadavre si les proches du défunt ou de la défunte le demandent,
 
-puis remet le corps à la police communale [Teneur du 8. 6. 1997] ou à ces derniers afin qu'il soit enseveli.
+puis remet le corps aux organes de police de la commune ou aux proches [Teneur du 11. 3. 2007] afin qu'il
+soit enseveli.
 Art. 15
 Assermentations et légalisations
 1 Le préfet ou la préfète fait prêter serment aux personnes soumises à cette obligation en vertu de la
@@ -194,8 +195,8 @@ domiciliaire. Les prescriptions du Code de procédure pénale sont applicables p
 
 Art. 18
 Réglementation détaillée des tâches préfectorales
-Le Conseil-exécutif règle en détail les tâches et le degré d'occupation des préfets et des préfètes par voie
 
+Le Conseil-exécutif règle en détail les tâches et le degré d'occupation des préfets et des préfètes par voie
 d'ordonnance, conformément aux dispositions de la présente loi.
 Art. 19
 Protection juridique
@@ -240,8 +241,8 @@ Appendice
 16.3.1995 L
 ROB 95–66; en vigueur dès le 1. 1. 1997
 Modifications
-8.6.1997 L
 
+8.6.1997 L
 ROB 97–135 (art. 65); L sur la police; en vigueur dès le 1. 1. 1998
 25.3.2002 L
 ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP); en vigueur dès le 1.
@@ -253,3 +254,5 @@ ROB 04–100 (art. 82); L cantonale sur la protection de la population et sur la
 vigueur dès le 1. 1. 2005
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
