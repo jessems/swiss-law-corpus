@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordonnance du 11 septembre 1996 sur le service civil (OSCi)"
 short: "OSCi"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20070801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.01
 
 (OSCi1)
-du 11 septembre 1996 (Etat le 1er août 2007)
+du 11 septembre 1996 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 79, al. 1, de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)2,
@@ -69,7 +69,8 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3083).
 9
-Abrogé par le ch. II 88 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Abrogé par le ch. II 88 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 10
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -212,12 +213,9 @@ b.
 à des travaux d’entretien de la forêt et exceptionnellement à des travaux de
 réfection des équipements de desserte qui servent à l’exploitation permanente des forêts.
 
-2 Il
+2 Il prend en considération les programmes en faveur des établissements d’affecta-
 
-prend en considération les programmes en faveur des établissements
-d’affectation des exploitants autorisés à recevoir des subventions visées à l’art. 2 de
-l’ordonnance sur les paiements directs et dont les paiements directs ne sont pas
-
+tion des exploitants autorisés à recevoir des subventions visées à l’art. 2 de l’ordonnance sur les paiements directs et dont les paiements directs ne sont pas réduits ou
 17
 18
 19
@@ -234,8 +232,8 @@ RS 910.13
 
 Travail d’intérêt général
 
-réduits ou supprimés en vertu des art. 22 et 23 de l’ordonnance du 7 décembre 1998
-sur les paiements directs.
+supprimés en vertu des art. 22 et 23 de l’ordonnance du 7 décembre 1998 sur les
+paiements directs.
 Art. 621
 
 Programmes d’amélioration des conditions de production
@@ -1332,8 +1330,6 @@ demeure.
 
 d’exécution réaffecte immédiatement celle-ci, sauf lorsqu’il s’agissait d’une période
 d’affectation à l’essai.
-4bis En cas d’interruption d’une longue affectation ou d’une partie de celle-ci, la personne astreinte accomplit le solde des jours restants dans les deux années civiles au
-cours desquelles l’affectation longue doit être accomplie.74
 
 71
 72
@@ -1349,6 +1345,8 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Service civil – O
 
+4bis En cas d’interruption d’une longue affectation ou d’une partie de celle-ci, la personne astreinte accomplit le solde des jours restants dans les deux années civiles au
+cours desquelles l’affectation longue doit être accomplie.74
 5 La personne astreinte, l’établissement d’affectation et les tiers ne peuvent faire
 
 valoir aucun droit à des dommages-intérêts du fait de l’interruption de la période
@@ -1403,15 +1401,10 @@ lorsqu’elle est fondée sur des motifs importants.
 3 Il peut accepter la demande de report présentée par une personne astreinte, notam-
 
 ment lorsque celle-ci:
-a.
-
 74
 75
 76
 77
-
-doit passer un examen important pendant la période d’affectation ou dans les
-trois mois qui suivent;
 
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -1421,9 +1414,15 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 19
 
 824.01
-b.
 
 Travail d’intérêt général
+
+a.
+
+doit passer un examen important pendant la période d’affectation ou dans les
+trois mois qui suivent;
+
+b.
 
 suit une formation scolaire ou professionnelle dont l’interruption entraînerait
 des inconvénients insupportables;
@@ -1475,9 +1474,7 @@ convocation qu’il lui a notifiée. La personne astreinte lui renvoie la convoc
 les annexes.
 2 Il peut joindre une nouvelle convocation à la décision accordant le report. Il n’est
 pas lié par le délai prévu à l’art. 22 LSC.
-3 Dans la décision accordant le report, il peut fixer un délai avant lequel l’affectation
 
-reportée doit être accomplie et adapter le plan d’affectation.
 78
 79
 80
@@ -1499,6 +1496,9 @@ Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Service civil – O
 
+3 Dans la décision accordant le report, il peut fixer un délai avant lequel l’affectation
+
+reportée doit être accomplie et adapter le plan d’affectation.
 4 La personne astreinte, l’établissement d’affectation et des tiers ne peuvent faire
 
 valoir aucun droit à des dommages-intérêts du fait de l’admission d’une demande de
@@ -1543,7 +1543,6 @@ l’obligation de servir (LTEO)86.87
 
 se verra accorder le congé à l’étranger que lorsqu’elle aura accompli son affectation
 ou lorsque l’organe d’exécution aura approuvé sa demande de report de service.88
-
 84
 85
 86
@@ -1588,9 +1587,8 @@ Obligation de s’annoncer
 
 1 La personne astreinte avise l’organe d’exécution, en lui remettant le livret de ser-
 
-vice, lorsqu’elle renonce à son congé à l’étranger ou le reporte. L’organe
-d’exécution annule le congé à l’étranger lorsqu’il n’est pas pris dans les deux mois
-qui suivent le début du congé autorisé.
+vice, lorsqu’elle renonce à son congé à l’étranger ou le reporte. L’organe d’exécution annule le congé à l’étranger lorsqu’il n’est pas pris dans les deux mois qui
+suivent le début du congé autorisé.
 2 La personne astreinte qui est en congé à l’étranger indique à l’organe d’exécution
 
 son domicile à l’étranger ou, lorsqu’elle n’en a pas, une adresse en Suisse pour les
@@ -1859,12 +1857,10 @@ Travail d’intérêt général
 Vacances annuelles
 (art. 24 LSC)
 
-1 Les
+1 Les jours qui tombent pendant les vacances annuelles de l’établissement d’affecta-
 
-jours qui tombent pendant les vacances annuelles de l’établissement
-d’affectation ne sont pas pris en compte au titre de jours de service civil ordinaire
-accomplis, à moins que la personne en service ne prenne alors ses vacances.98
-
+tion ne sont pas pris en compte au titre de jours de service civil ordinaire accomplis,
+à moins que la personne en service ne prenne alors ses vacances.98
 2 Les
 
 jours fériés qui tombent dans les vacances annuelles de l’établissement
@@ -1984,7 +1980,7 @@ paiement de la dernière prestation d’assistance.
 105
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 106 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
@@ -2100,11 +2096,9 @@ Indemnité pour les frais de déplacement
 1 La personne en service a droit au remboursement par l’établissement d’affectation
 
 des frais effectifs de transports publics selon justificatifs.
-1bis Si
+1bis Si la personne en service utilise un abonnement privé, l’établissement d’affecta-
 
-la personne en service utilise un abonnement privé, l’établissement
-d’affectation prend en charge les frais qu’il devrait assumer dans le cadre de
-l’al. 1.110
+tion prend en charge les frais qu’il devrait assumer dans le cadre de l’al. 1.110
 2 La personne en service qui utilise un véhicule privé alors que l’on peut raisonna-
 
 blement exiger d’elle qu’elle utilise les transports publics ne peut prétendre à aucune
@@ -2185,14 +2179,14 @@ de preuve éventuels.
 
 30
 
-Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998
 (RO 1998 2519).
 RS 220
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 
 824.01
@@ -2413,7 +2407,7 @@ munique à l’organe d’exécution.
 130
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 131 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 
@@ -2740,7 +2734,7 @@ secteur concerné;
 
 38
 
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
@@ -2963,15 +2957,15 @@ décision de révocation.163
 163
 
 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Nouvelle teneur selon le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
 (RO 2007 3461).
 
 41
@@ -3502,38 +3496,7 @@ disposition particulière de la présente ordonnance.
 Chapitre 13201 Dispositions transitoires
 Art. 112 à 117
 Abrogés
-Art. 118
-
-Prélèvement des contributions selon le nouveau droit
-(art. 46 LSC)
-
-Pendant les six premiers mois qui suivent l’entrée en vigueur de la présente ordonnance, l’organe d’exécution ne prélève aucune contribution auprès des établissements d’affectation reconnus avant le 31 décembre 2003 et libérés de l’obligation de
-payer la contribution selon l’ancien droit.
-Art. 118bis
-
-Adaptation de la durée du service civil ordinaire
-(art. 81 LSC)
-
-Pour les personnes astreintes dont la durée du service civil a été fixée par une décision d’admission au service civil en application du facteur 1,1, l’organe d’exécution
-réduit le nombre de jours de service civil qui n’ont pas été accomplis au 1er janvier
-2004 en multipliant par 1,1 le nombre de jours de service militaire qui est soustrait
-en vertu de la législation militaire révisée.
-
-198
-
-Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2687).
-199 Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2687).
-200 RS 172.041.1
-201 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-
-49
-
-824.01
-
-Travail d’intérêt général
-
+Art. 118 et 118bis 202
 Art. 118ter
 
 Personnes ayant été condamnées à une astreinte au travail
@@ -3547,7 +3510,7 @@ LSC.
 
 2 L’art. 103 est applicable.
 
-Art. 118quater 202
+Art. 118quater 203
 
 Affectations de service civil de personnes ayant au moins 30 ans
 (art. 20 LSC)
@@ -3557,6 +3520,31 @@ Affectations de service civil de personnes ayant au moins 30 ans
 d’exécution peut autoriser une personne astreinte au service civil à
 accomplir, à sa demande, des périodes d’affectation de service civil annuelles d’une
 durée de 26 jours, à condition toutefois:
+
+198
+199
+200
+201
+202
+203
+
+Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2687).
+Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2687).
+RS 172.041.1
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+Abrogés par le ch. IV 41 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3461).
+
+49
+
+824.01
+
+Travail d’intérêt général
+
 a.
 
 qu’elle ait été admise au service civil avant le 1er janvier 2004;
@@ -3597,18 +3585,13 @@ pendice 3, ch. 5.
 2 L’appendice 3, ch. 5, entre en vigueur le 1er janvier 1997 et s’applique pour la
 première fois à l’année d’exemption de 1997.
 
-202
-
 50
-
-Introduit par le ch. I de l'O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3461).
 
 824.01
 
 Service civil – O
 
-Annexe 1203
+Annexe 1204
 (art. 9, al. 1 et 3)
 
 Effectif maximal des personnes en service
@@ -3703,7 +3686,7 @@ Pour les établissements de plus de 50 employés, l’effectif maximal des perso
 service est fixé par secteur de l’établissement d’affectation. Sont valables les mêmes
 règles que pour l’ensemble de l’établissement d’affectation.
 
-203
+204
 
 Anciennement appendice 1. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 déc. 2003
 (RO 2003 5215).
@@ -3714,7 +3697,7 @@ Anciennement appendice 1. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 d
 
 Travail d’intérêt général
 
-Annexe 2204
+Annexe 2205
 (art. 53, al. 3, et 54, al. 2)
 
 Jours chômés (art. 53, al. 3) et jours d’absence pour cause de
@@ -3723,7 +3706,7 @@ maladie ou d’accident (art. 54, al. 2) pris en compte
 
 2.
 
-204
+205
 
 52
 
@@ -3812,7 +3795,7 @@ Anciennement appendice 2. Nouvelle teneur selon le ch. III al. 1 de l’O du 5 d
 
 Service civil – O
 
-Annexe 2a205
+Annexe 2a206
 (art. 95, al. 1 et 2)
 
 Montant des contributions en fonction du salaire brut
@@ -3904,7 +3887,7 @@ en sfr.
 La contribution par jour de service est calculée comme suit: salaire brut comparable par
 mois multiplié par le % de la contribution divisé par 30 jours
 
-205
+206
 
 Introduite par le ch. III al. 2 de l’O du 5 déc. 2003 (RO 2003 5215).
 
@@ -3914,32 +3897,32 @@ Introduite par le ch. III al. 2 de l’O du 5 déc. 2003 (RO 2003 5215).
 
 Travail d’intérêt général
 
-Annexe 3206
+Annexe 3207
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 1er juillet 1992 sur l’astreinte au travail pour les
-objecteurs de conscience (OAST)207 est abrogée.
+objecteurs de conscience (OAST)208 est abrogée.
 2. Ordonnance du 9 mai 1979 réglant les tâches des départements,
-des groupements et des offices208
+des groupements et des offices209
 Art. 13, ch. 3, let. l
 ...
 
-3. Ordonnance RIPOL du 19 juin 1995209
+3. Ordonnance RIPOL du 19 juin 1995210
 Art. 3, al. 1, let. g et h
 ...
 
 4. Ordonnance du 24 novembre 1993 sur l’appréciation médicale de
-l’aptitude au service et de la capacité à faire service (OAMAS)210
+l’aptitude au service et de la capacité à faire service (OAMAS)211
 Art. 18, al. 3bis
 ...
 
 5. Ordonnance du 30 août 1995 sur la taxe d’exemption du service
-militaire (OTEM)211
+militaire (OTEM)212
 Titre:
 ...
-206
 207
 208
+209
 
 Anciennement appendice.
 [RO 1992 1516, 1994 3094, 1996 1477]
@@ -3947,10 +3930,10 @@ Anciennement appendice.
 art. 31 al. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243 annexe ch. 3
 291 annexe ch. II 2 330 art. 18 al. 2 1239 art. 12 ch. 1 1837 art. 19 ch. 1. RO 2001 267
 art. 32 let. a]
-209 RS 172.213.61. La modification mentionnée ci-dessous est insérée dans ladite
+210 RS 172.213.61. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
-210 [RO 1993 3306, 1994 2646 art. 74. RO 1998 2656 art. 55]
-211 RS 661.1. Actuellement «O sur la taxe d’exemption de l’obligation de servir (OTEO)».
+211 [RO 1993 3306, 1994 2646 art. 74. RO 1998 2656 art. 55]
+212 RS 661.1. Actuellement «O sur la taxe d’exemption de l’obligation de servir (OTEO)».
 Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 54
@@ -3973,24 +3956,24 @@ Art. 54, al 2., deuxième phrase
 ...
 
 6. Ordonnance du 26 janvier 1972 sur le travail dans les entreprises de
-transports publics (OLDT)212
+transports publics (OLDT)213
 Art. 14, al. 6, phrase introductive
 ...
 Art. 23, let. a
 ...
 
 7. Ordonnance du 20 décembre 1982 sur l’assurance-accidents
-(OLAA)213
+(OLAA)214
 Art. 1, let. d
 Abrogée
 Art. 23, al. 1
 ...
 
-212
+213
 
 RS 822.211. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-213 RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite
+214 RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
 55
@@ -4003,24 +3986,24 @@ Art. 24, al. 1
 ...
 
 8. Ordonnance du 10 novembre 1993 sur l’assurance militaire
-(OAM)214
+(OAM)215
 Art. 7a
 ...
 Art. 10, al 2 et 4., première phrase
 ...
 
 9. Règlement du 24 décembre 1959 sur les allocations pour perte de
-gain (RAPG)215
+gain (RAPG)216
 Art. 14, al. 4 et 5
 ...
 Art. 15, al. 1bis
 ...
 
-214
+215
 
 RS 833.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-215 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020 art. 5,
+216 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 appendice 3 ch. 9,
 1999 1854, 2002 723 appendice 2 ch. 8 3350, 3942, 2003 5215 ch. II, 2004 4377.
 RO 2005 1251 art. 44 let. a]
