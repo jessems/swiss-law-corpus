@@ -3,26 +3,20 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2001-01-16"
-source: "https://www.lexfind.ch/tolv/82060/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf"
 ---
 
 171.111
-Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundes1
-steuer
+Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer 1
 (Vom 20. Dezember 1994)
 
-Der Regierungsrat des Kantons Schwyz,
-
-2
-
+Der Regierungsrat des Kantons Schwyz,2
 gestützt auf Art. 104 des Bundesgesetzes über die direkte Bundessteuer vom
-3
-14. Dezember 1990 (DBG) und § 231 des Steuergesetzes vom 9. Februar
-4
-2000 (StG),
+14. Dezember 1990 (DBG)3 und § 231 des Steuergesetzes vom 9. Februar
+2000 (StG),4
 
 beschliesst:
 
@@ -48,9 +42,7 @@ die Vorschriften des kantonalen Rechts sinngemäss Anwendung (Art. 104 Abs. 4
 DBG).
 
 II. Behörden
-§4
-
-5
+§45
 
 1. Organe
 
@@ -61,45 +53,57 @@ Schwyz folgenden Organen übertragen:
 3. dem kantonalen Finanzdepartement und seinem EDV-Dienst;
 4. den Bezirken und Gemeinden;
 5. dem kantonalen Verwaltungsgericht.
-SRSZ 31.1.2001
+SRSZ 1.2.2008
 
 1
 
 171.111
-§5
-
-6
+§56
 
 2. Aufgaben
 a) kantonale Steuerverwaltung
 
 Der kantonalen Steuerverwaltung obliegen insbesondere:
-1. die Veranlagung der direkten Bundessteuer inkl. Durchführung von Nachsteuerverfahren (Art. 153 Abs. 3 DBG) und Verfolgung von Steuerhinterziehungen sowie von Verletzungen von Verfahrenspflichten (Art. 182 Abs. 4
-DBG);
-2. der Erlass der für die Durchführung der Veranlagung der direkten Bundessteuer erforderlichen Weisungen;
-3. der Bezug der Quellensteuern und die Abrechnung über die an der Quelle
+1.
+die Veranlagung der direkten Bundessteuer inkl. Durchführung von Nachsteuerverfahren (Art. 153 Abs. 3 DBG) und Verfolgung von Steuerhinterziehungen sowie von Verletzungen von Verfahrenspflichten (Art. 182
+Abs. 4 DBG);
+2.
+der Erlass der für die Durchführung der Veranlagung der direkten Bundessteuer erforderlichen Weisungen;
+3.
+der Bezug der Quellensteuern und die Abrechnung über die an der Quelle
 erhobene direkte Bundessteuer (Art. 89, 101 und 196 Abs. 3 DBG);
-4. die Führung des Registers der Steuerpflichtigen (Art. 122 Abs. 1 DBG);
-5. der Entscheid über Steuerbefreiungen (Art. 56 DBG) und der Erlass von
+4.
+die Führung des Registers der Steuerpflichtigen (Art. 122 Abs. 1 DBG);
+5.
+der Entscheid über Steuerbefreiungen (Art. 56 DBG) und der Erlass von
 Vorbescheiden;
-6. die Durchführung der Repartitionen (Art. 111 Abs. 2 und 197 DBG);
-7. die Antragstellung im Steuererlassverfahren (Art. 167 Abs. 2 DBG);
-8. die Bezeichnung des kantonalen Vertreters in der Eidgenössischen Erlasskommission (Art. 102 Abs. 4 DBG);
-9. die Vertretung des Staates im Beschwerdeverfahren sowie die Erhebung von
-Beschwerden (Art. 140 ff. und 146 DBG);
+6.
+die Durchführung der Repartitionen (Art. 111 Abs. 2 und 197 DBG);
+7.
+die Antragstellung im Steuererlassverfahren (Art. 167 Abs. 2 DBG);
+8.
+die Bezeichnung des kantonalen Vertreters in der Eidgenössischen Erlasskommission (Art. 102 Abs. 4 DBG);
+9.
+die Vertretung des Staates im Beschwerdeverfahren sowie die Erhebung
+von Beschwerden (Art. 140 ff. und 146 DBG);
 10. die Anzeige an die Strafuntersuchungsbehörden in Fällen von Steuerbetrug
 und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG) und die Vertretung des Staates vor Strafuntersuchungsbehörden und Gerichten;
 11. die Mitwirkung bei besonderen Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung (Art. 190 DBG);
-12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG).
-§6
+12. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG);
+13. die Entgegennahme der von den AHV-Ausgleichskassen einkassierten
+Steuerzahlungen aus dem vereinfachten Abrechnungsverfahren gemäss
+Bundesgesetz gegen die Schwarzarbeit7, das Inkasso der geschuldeten,
+aber von den Arbeitgebern nicht abgelieferten Steuern und die Abrechnung
+über die an der Quelle erhobene direkte Bundessteuer (Art. 37a DBG).
+§68
 
 b) Vorsteher der kantonalen Steuerverwaltung
 
 Der Vorsteher der kantonalen Steuerverwaltung entscheidet über Einsprachen
-(Art. 135 DBG).
-§7
-
-7
+(Art. 135 DBG). Für den Fall seiner Verhinderung gilt die gleiche Regelung wie
+für die Stellvertretung des Präsidenten der kantonalen Steuerkommission (§ 126
+Abs. 2 StG).
+§79
 
 c) kantonale Finanzverwaltung
 
@@ -109,32 +113,28 @@ Der kantonalen Finanzverwaltung obliegen insbesondere:
 2. die Bekanntgabe der allgemeinen Fälligkeits- und Zahlungstermine sowie der
 kantonalen Einzahlungsstellen auf den Zeitpunkt der Fälligkeit der direkten
 Bundessteuer (Art. 163 Abs. 3 DBG);
+2
+
+171.111
 3. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und Art. 173
 DBG);
 4. die Abrechnung über die direkte Bundessteuer mit Ausnahme der Quellensteuern;
 5. der Erlass von Weisungen über die Mitwirkung der Gemeinden beim Bezug
 der direkten Bundessteuer.
-2
-
-171.111
-§8
-
-8
+§ 8 10
 
 d) kantonales Finanzdepartement
 
 1
-
 Der Vorsteher des kantonalen Finanzdepartements entscheidet über Steuererlassgesuche, soweit sie in der Kompetenz des Kantons liegen (Art. 167 Abs. 3
 DBG).
 2
 Der EDV-Dienst des kantonalen Finanzdepartements bereitet die statistischen
 Angaben zuhanden der Eidgenössischen Steuerverwaltung auf.
+
 §9
 
 e) Bezirke und Gemeinden
-
-1
 
 Die Bezirke und Gemeinden haben bei den Vorbereitungsarbeiten und beim
 Bezug der direkten Bundessteuer nach den Weisungen der kantonalen Steuerverwaltung und der kantonalen Finanzverwaltung mitzuwirken. Sie können auch
@@ -142,6 +142,8 @@ für die Beschaffung von Informationen sowie zur Vorbereitung von Veranlagungen 
 2
 Die Inventaraufnahme und die Siegelung erfolgen durch die Vormundschaftsbehörden der Gemeinden nach Weisung der kantonalen Steuerverwaltung (Art.
 159 DBG).
+1
+
 § 10
 
 f) Verwaltungsgericht
@@ -154,109 +156,115 @@ III. Besondere Bestimmungen
 1. Löschung im Handelsregister
 
 1
-
 Das kantonale Handelsregister gibt der kantonalen Steuerverwaltung von jeder
 Anmeldung der Löschung einer juristischen Person Kenntnis.
 2
 Das Handelsregister darf eine juristische Person erst löschen, wenn ihm die
 kantonale Steuerverwaltung angezeigt hat, dass die geschuldete Steuer bezahlt
 oder sichergestellt ist (Art. 171 DBG).
+
 § 12
 
 2. Eintrag im Grundbuch
 
 1
-
 Die Grundbuchämter geben der kantonalen Steuerverwaltung von jeder angemeldeten Handänderung derjenigen Grundstücke Kenntnis, deren Eigentümer
 ausschliesslich aufgrund von Grundbesitz (Art. 4 Abs. 1 lit. c und Art. 51 Abs. 1
 lit. c DBG) steuerpflichtig sind (Art. 172 Abs. 1 DBG).
-2
+
+SRSZ 1.2.2008
+
+3
+
+171.111
 Die kantonale Steuerverwaltung bescheinigt dem Veräusserer zuhanden des
 Grundbuchamtes ihre Zustimmung oder Ablehnung zum Eintrag (Art. 172 Abs.
 2 DBG).
-§ 12 a
+2
 
-9
+§ 12 a 11
 
 3. Zeitliche Bemessung bei natürlichen Personen
 
 Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von
 Art. 41 und 208 ff. DBG veranlagt und erhoben.
-SRSZ 31.1.2001
-
-3
-
-171.111
 IV. Schlussbestimmungen
 § 13
 
 1. Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung wird die kantonale Vollziehungsverordnung
-vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direk10
-ten Bundessteuer aufgehoben.
-§ 14
-
-11
+vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer 12 aufgehoben.
+§ 14 13
 
 2. Übergangsbestimmungen
 a) zur Totalrevision 1994
 
-Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbe12
-schluss über die Erhebung einer direkten Bundessteuer bleibt anwendbar,
+Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer14 bleibt anwendbar,
 soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung einer
 direkten Bundessteuer vom 9. Dezember 1940 anwendbar bleiben.
-§ 14 a
+§ 14 a 15
 
-13
+b)
+Personen
 
-b) Wechsel der zeitlichen Bemessung bei natürlichen Personen
+Wechsel der zeitlichen Bemessung bei natürlichen
 
 Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen
 Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen
 (Art. 218 Abs. 4 Bst. a DBG). Im Kalenderjahr 2001 ist eine nach dem bisherigen Bemessungssystem ausgefüllte Steuererklärung einzureichen. Sie wird zur
 Ermittlung des voraussichtlichen Steuerbetrages für die provisorische Steuerrechnung nach Art. 162 Abs. 1 DBG berücksichtigt. Im Übrigen richtet sich das
 Verfahren sinngemäss nach der Verordnung über den Wechsel der zeitlichen
-Bemessung bei natürlichen Personen (Übergangsverordnung) vom 19. Dezem14
-ber 2000.
+Bemessung bei natürlichen Personen (Übergangsverordnung) vom 19. Dezember 2000.16
 § 15
 
 3. Inkrafttreten und Publikation
-15
 
-Diese Verordnung tritt am 1. Januar 1995 in Kraft. Sie wird im Amtsblatt
+Diese Verordnung tritt am 1. Januar 1995 in Kraft.17 Sie wird im Amtsblatt
 veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
-
-GS 18-531 mit Änderung vom 16. Januar 2001 (Abl 2001 292).
+GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51) und vom 18. Dezember 2007
+(GS 21-170).
+2
 Ingress in der Fassung vom 16. Januar 2001.
-3
-SR 642.11.
+
 4
+
+171.111
+3
+
+SR 642.11.
 SRSZ 172.200.
 5
 Ziffer 3 in der Fassung vom 16. Januar 2001.
 6
-Ziffer 1 und 7 in der Fassung vom 16. Januar 2001.
+Ziffer 1 und 7 in der Fassung vom 16. Januar 2001 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
 7
-Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
+SR 822.41.
 8
-Fassung vom 16. Januar 2001.
+Fassung vom 18. Dezember 2007.
 9
-Neu eingefügt am 16. Januar 2001.
+Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
 10
-GS 17-630.
+Fassung vom 16. Januar 2001.
 11
-Überschrift in der Fassung vom 16. Januar 2001.
+Neu eingefügt am 16. Januar 2001.
 12
 GS 17-630.
 13
-Neu eingefügt am 16. Januar 2001.
+Überschrift in der Fassung vom 16. Januar 2001.
 14
-SRSZ 172.219.
+GS 17-630.
 15
-In Kraft getreten am 1. Januar 1995; Änderung vom 16. Januar 2001 am 16. Januar 2001
-(Abl 2001 293).
-2
-
+Neu eingefügt am 16. Januar 2001.
+16
+SRSZ 172.219.
+17
+In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar
+2001 (Abl 2001 293) und vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) in Kraft
+getreten.
 4
+
+SRSZ 1.2.2008
+
+5
