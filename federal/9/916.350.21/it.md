@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20070901-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ latte intero in polvere1
 
 916.350.21
 
-del 7 dicembre 1998 (Stato 1° settembre 2007)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 sul sostegno del
@@ -33,9 +33,9 @@ Importo degli aiuti
 e l’importo degli aiuti all’esportazione per il formaggio sono fissati nell’allegato.
 2 L’aiuto all’esportazione per i latticini secondo l’articolo 12 capoverso 1 lettera b
 
-OSL ammonta a 16 centesimi per equivalente-composizione. Un equivalente-composizione corrisponde al contenuto in grasso e proteine di un chilogrammo di latte
-(73 g). Per il latte scremato in polvere (voce di tariffa 0402.10) non è versato alcun
-aiuto all’esportazione.6
+OSL ammonta a 11 centesimi per equivalente-composizione. Un equivalentecomposizione corrisponde al contenuto in grasso e proteine di un chilogrammo di
+latte (73 g). Per il latte scremato in polvere (voce di tariffa 0402.10) non è versato
+alcun aiuto all’esportazione.6
 3 ...7
 
 Art. 2 e 38
@@ -55,8 +55,8 @@ Nuovo testo giusta il n. I dell’O del DFE del 10 nov. 2004, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFE del 21 dic. 2001, del 1° mag. 2002
 (RU 2002 1100).
 6
-Nuovo testo giusta il n. I dell’O del DFE del 4 lug. 2007, in vigore dal 1° set. 2007
-(RU 2007 3727).
+Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6433).
 7
 Introdotto dal n. I dell’O del DFE del 26 nov. 2003 (RU 2003 5495). Abrogato dal
 n. I dell’O del DFE del 10 nov. 2004, con effetto dal 1° mag. 2005 (RU 2004 4979).
@@ -138,14 +138,14 @@ Importo degli aiuti per i latticini nonché prescrizioni relative
 al settore del burro e all’importazione di latte intero in polvere
 
 Allegato9
-(art. 1 cpv. 1)
+art. 1 cpv. 1)
 
 Importo degli aiuti
 Designazione del prodotto
 
 Aiuto in franchi
 al chilogrammo
-dal 1° gennaio 2007
+dal 1° gennaio 2008
 
 1
 
@@ -159,23 +159,23 @@ Burro (per uso artigianale e industriale)
 – grandi imballaggi da 1 kg (lastre)
 – grandi imballaggi maggiori a 1 kg
 
-0.40
-0.51
-0.80
+0.20
+0.31
+0.60
 
 Burro disidratato
 – burro fuso (BF) e frazioni semplici del grasso
 del latte
 – crema per arrostire
 
-1.73
-1.73
+1.49
+1.49
 
 Grasso di latte nel gelato commestibile
 – trasformazione di panna 35 % grasso in gelato
 commestibile
 
-0.62
+0.53
 
 1.2
 
@@ -206,17 +206,17 @@ di rinuncia all’importazione
 0.055
 0.055
 0.605
-0.055
-0.055
-0.055
-0.055
-0.055
-0.055
+0.035
+0.035
+0.035
+0.035
+0.035
+0.035
 
-0.53
+0.30
 
-Nuovo testo giusta il n. II dell’O del DFE del 1° mar. 2006, in vigore dal 1° gen. 2007
-(RU 2006 1141).
+Nuovo testo giusta il n. II dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6433).
 
 3
 
@@ -228,7 +228,7 @@ Designazione del prodotto
 
 Aiuto in franchi
 al chilogrammo
-dal 1° gennaio 2007
+dal 1° gennaio 2008
 
 2
 
