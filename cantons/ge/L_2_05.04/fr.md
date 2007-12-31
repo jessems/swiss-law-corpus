@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 2 05.04"
 title: "Règlement sur l'utilisation des eaux superficielles et souterraines"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/176240/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/176242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31496"
 format: "pdf"
 ---
 
 Règlement sur l'utilisation des eaux superficielles
 et souterraines
+(RUESS)
 
 L 2 05.04
 
@@ -18,7 +19,7 @@ Tableau historique
 du 5 mars 2003
 (Entrée en vigueur : 6 mars 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D'ETAT de la République et canton de Genève,
 vu les articles 1 et suivants de la loi sur le domaine public, du 24 juin 1961; vu les articles 1 et 30 à 42 de la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
@@ -48,9 +49,9 @@ transmis au département dans un délai maximum de trois ans après la réalisat
 blocage ou une serrure.
 4 Les forages destinés à l'utilisation géothermique (pompe à chaleur) doivent être déclarés par l'entreprise exécutante au département 48 heures au moins avant le début des travaux.
 Les forages font l'objet d'un suivi et d'un rapport géologique décrivant les terrains traversés, transmis au département, dès la mise en fonction de l'installation.
-Art. 4 (1) Préavis
-Les requêtes sont soumises au service de protection de la consommation lorsque les eaux sont destinées à la consommation ou si les travaux prévus sont de nature à modifier la
-qualité des eaux souterraines exploitées pour la fourniture d'eau potable.
+Art. 4 (3) Préavis
+Les requêtes sont soumises au préavis du chimiste cantonal, service de la consommation et des affaires vétérinaires, lorsque les eaux sont destinées à la consommation ou si les
+travaux prévus sont de nature à modifier la qualité des eaux souterraines exploitées pour la fourniture d'eau potable.
 Art. 5 Travaux et constructions atteignant les nappes d'eau souterraines
 Lorsqu'il apparaît que les travaux ou constructions faisant l'objet de la requête peuvent nuire à la qualité des eaux souterraines, aux possibilités naturelles d'écoulement ou provoquer
 des variations de niveau, le département écarte la requête, exige la modification du projet ou impose des précautions spéciales pendant les travaux.
@@ -91,8 +92,8 @@ Art. 12 Autorisation provisoire
 2 Dès la délivrance de l'autorisation provisoire, le requérant dispose alors d'un délai de 30 jours pour déposer une demande en bonne et due forme, conformément au présent
 règlement.
 Art. 13 Durée de l'autorisation
-1 L'autorisation est valable une année.
 
+1 L'autorisation est valable une année.
 2 Celle-ci est tacitement renouvelée d'année en année, sauf dénonciation écrite par l'une des parties au moins un mois avant l'échéance du délai.
 Art. 14 Refus
 1 L'autorisation peut être refusée lorsque la qualité biologique ou hygiénique de l'eau ou le débit du cours d'eau est jugé insuffisant ou que le prélèvement peut avoir un impact négatif
@@ -141,14 +142,16 @@ Art. 22 Mode de calcul de la redevance annuelle
 1 La redevance annuelle est calculée :
 a) pour l'utilisation de l'eau comme force motrice, conformément à la loi fédérale sur l'utilisation des forces hydrauliques, du 22 décembre 1916, et au règlement du Conseil
 fédéral concernant le calcul des redevances en matière de droits d'eau, du 12 février 1918;
-b) pour l'utilisation hydrothermique et les autres utilisations des eaux superficielles à raison de 2,20 F par litre/minute de capacité de la pompe, le montant de la redevance ne
-devant dans tous les cas pas être inférieur à 100 F;
-c) pour le captage des eaux du domaine public, à raison de 2 centimes par m 3 d'eau pompée.
-2 S'agissant de captages d'eau destinée à être traitée en vue de la production d'eau potable, aucune redevance n'est perçue.
+b) pour le prélèvement dans les eaux superficielles à des fins industrielles, agricoles ou hydrothermiques à raison de 2,20 F par litre/minute de capacité de la pompe, le montant
+de la redevance ne devant dans tous les cas pas être inférieur à 100 F;(4)
+c) pour le captage des eaux souterraines du domaine public, à raison de 2 centimes par m 3 d'eau pompée. (4)
+2 Le produit des redevances annuelles perçues en vertu de l'article 22, alinéa 1, du présent règlement alimente le fonds cantonal de renaturation. (4)
+Art. 22A(4) Eau potable
+Pour le prélèvement d'eau dans le lac destiné à la production d'eau potable, la redevance annuelle est calculée à raison de 9 centimes par m 3 d'eau pompée.
 Art. 23(1) Emolument administratif
-1 L’émolument administratif varie entre 100 F et 500 000 F. Il est calculé en fonction de la complexité du dossier et de l’ampleur du travail occasionné.
-2 Pour les procédures d’ampleur inhabituelle, de difficulté particulière, à caractère urgent, ou lorsque la prestation présente un intérêt financier particulier pour le requérant, il peut être
-perçu un supplément d’au maximum 50% du tarif ordinaire des émoluments en application du principe de la couverture des frais.
+1 L'émolument administratif varie entre 100 F et 500 000 F. Il est calculé en fonction de la complexité du dossier et de l'ampleur du travail occasionné.
+2 Pour les procédures d'ampleur inhabituelle, de difficulté particulière, à caractère urgent, ou lorsque la prestation présente un intérêt financier particulier pour le requérant, il peut être
+perçu un supplément d'au maximum 50% du tarif ordinaire des émoluments en application du principe de la couverture des frais.
 Art. 24 Financement spécial de la nappe du Genevois
 1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle.
 2 Il est constitué un financement spécial qui assure la couverture des coûts de réalimentation artificielle au moyen d'une taxe spéciale, laquelle est adaptée chaque année en fonction
@@ -171,7 +174,6 @@ Les redevances annuelles prévues par le présent règlement sont applicables au
 Chapitre III Contrôle
 Art. 28 Registre des droits d'eau
 Le département tient un registre des autorisations et concessions délivrées qui est accessible au public.
-
 Art. 29 Secteurs de protection des eaux
 En dehors des zones de protection des captages et des zones réservées à la réalimentation artificielle des nappes (zone S), le canton est divisé en trois secteurs de protection des
 eaux (secteurs Au, Ao et B). Ces secteurs sont définis par la carte de protection des eaux qui fait partie intégrante du présent règlement. Cette carte est également prise en
@@ -209,10 +211,16 @@ Entrée en vigueur
 
 15.03.2006
 30.05.2006
+10.12.2007
+17.12.2007
 
 23.03.2006
 30.05.2006
+01.01.2008
+01.01.2008
 
 Modifications :
 1. n.t. : 4, 17/1, 23
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 4
+4. n. : 22A; n.t. : 22/1b, 22/1c, 22/2
