@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.7"
 title: "Verordnung über die Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/79699/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/79702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16076"
 format: "pdf"
 ---
@@ -984,16 +984,18 @@ und 42 werden sachgemäss angewendet.
 
 G. Verwaltung und Rechtsschutz
 Verwaltung
-Art. 89.
-1
-Zuständig für die Versicherungskasse ist das Finanzdepartement. Die versicherungsmässige
-Geschäftsführung obliegt dem Personalamt, die Vermögensverwaltung der Finanzverwaltung.
-2 Die paritätische Kommission nach Art. 51 BVG 142 besteht aus dem Vorsteher des
-Finanzdepartementes als Präsident, drei von der Regierung143 und vier von der
-Präsidentenkonferenz der Verbände des st.gallischen Staatspersonals gewählten Mitgliedern.
+Art. 89.142
+1 Zuständig für die Versicherungskasse ist das Finanzdepartement. Die versicherungsmässige
+Geschäftsführung obliegt dem Personalamt, die Vermögensverwaltung dem Amt für
+Vermögensverwaltung.
+2
+Die paritätische Kommission nach Art. 51 BVG 143 besteht aus dem Vorsteher des
+Finanzdepartementes als Präsident, drei von der Regierung und vier von der Präsidentenkonferenz
+der Verbände des st.gallischen Staatspersonals gewählten Mitgliedern.
 Verwaltungsreglement
 Art. 90.
-1 Das Finanzdepartement erlässt nach Anhören der paritätischen Kommission ein Reglement über
+1
+Das Finanzdepartement erlässt nach Anhören der paritätischen Kommission ein Reglement über
 deren Aufgaben sowie über Geschäftsführung und Vermögensverwaltung.
 Versicherungstechnische Überprüfung
 Art. 91.
@@ -1002,8 +1004,7 @@ Rechtsschutz
 Art. 92.
 1 Über Streitigkeiten aus der Anwendung dieser Verordnung auf Magistratspersonen entscheidet die
 Regierung144. In den übrigen Fällen entscheidet das Finanzdepartement.
-2
-Das Recht, Klage vor dem Versicherungsgericht zu erheben, bleibt vorbehalten.
+2 Das Recht, Klage vor dem Versicherungsgericht zu erheben, bleibt vorbehalten.
 
 H. Schlussbestimmungen
 Art. 93. 145
@@ -1017,11 +1018,13 @@ wird aufgehoben.
 a) Wahrung des Besitzstandes
 Art. 95.
 1 Der Ende des Jahres 1989 nach bisherigem Recht bestehende anwartschaftliche
+
 Altersrentenanspruch bleibt dem Rentenversicherten gewahrt.
 
 b) Frauen
 Art. 96.
-1 Für Frauen werden Art. 9 Abs. 3, Art. 15 Abs. 3 und Art. 21 bis 22bis der bisherigen
+1
+Für Frauen werden Art. 9 Abs. 3, Art. 15 Abs. 3 und Art. 21 bis 22bis der bisherigen
 Verordnung147 weiterhin angewendet, wenn sie 1939 oder früher geboren sind.
 2 Sie erwerben zusätzlich den Anspruch auf eine Ehegattenrente nach dieser Verordnung.
 c) Männer
@@ -1094,14 +1097,14 @@ Dozenten, die Ende des Jahres 1989 im Dienste der Hochschule St.Gallen standen, 
 Art. 17 dieser Verordnung. Es erfolgt kein Koordinationsabzug.
 Bisherige Leistungsbezüger
 Art. 100.
-1 Ansprüche bisheriger Leistungsbezüger und künftige Ansprüche ihrer Angehörigen richten sich
+1
+Ansprüche bisheriger Leistungsbezüger und künftige Ansprüche ihrer Angehörigen richten sich
 nach bisherigem Recht.
 Vollzugsbeginn
 Art. 101.
 1 Diese Verordnung wird ab 1. Januar 1990 angewendet.
 
 Schlussbestimmungen des Nachtrags vom 25. Oktober 1994149
-
 1. Die nach früherem Recht bestimmten bis zum Ende der Beitragspflicht erreichbaren
 Altersrentensätze am 31. Dezember 1994 bereits Versicherter bleiben unverändert. Die
 Zuordnung der diesen Altersrentensätzen entsprechenden Versicherungsdauer im Sinn des
@@ -1193,8 +1196,8 @@ der Versicherungskasse zu tragenden Umfang ausgerichtet.
 Schlussbestimmungen des III. Nachtrags vom 7. Oktober 1997152
 II.
 Schlussbestimmungen
-1. Am 31. Dezember 1997 laufende Zusatzrenten verheirateter Invalidenrentenbezüger bleiben
 
+1. Am 31. Dezember 1997 laufende Zusatzrenten verheirateter Invalidenrentenbezüger bleiben
 betragsmässig gewahrt, solange die Voraussetzungen für ihre Ausrichtung nach Art. 52 dieser
 Verordnung erfüllt sind.
 2. Die erstmalige Änderung der Teuerungszulagen nach Art. 72 Abs. 1 dieser Verordnung bezieht
@@ -2068,7 +2071,8 @@ II. Nachtrag vom 9. Januar 1996, nGS 31-33; Art. 26 BesV vom 27. Februar 1996, n
 143.2); III. Nachtrag vom 7. Oktober 1997, nGS 32-84; IV. Nachtrag vom 30. Oktober 1997, nGS
 33-87; V. Nachtrag vom 20. November 2001, nGS 37-81; VI. Nachtrag vom 8. Oktober 2002, nGS
 38-30; VII. Nachtrag vom 3. Oktober 2006, nGS 42-3; Art. 23 der V über die Besoldung der
-Kaderärztinnen und Kaderärzte vom 19. September 2006, nGS 42-9 (sGS 320.41).
+Kaderärztinnen und Kaderärzte vom 19. September 2006, nGS 42-9 (sGS 320.41); Abschnitt II
+Ziff. 3 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 Fassung gemäss II. Nachtrag.
 3 nGS 27-1 (sGS 143.2).
 4 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
@@ -2110,8 +2114,8 @@ Wirtschafts- und Sozialwissenschaften, sGS 217.31.
 34 Art. 10 Abs. 3 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
 25. Juni 1982, SR 831.40.
 35 Fassung gemäss II. Nachtrag.
-36 Fassung von Abs. 2 gemäss Nachtrag.
 
+36 Fassung von Abs. 2 gemäss Nachtrag.
 37 Abs. 3 aufgehoben durch Nachtrag.
 38 Art. 35 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25.
 Juni 1982, SR 831.40; Art. 7 und 31 des BG über die Invalidenversicherung vom 19. Juni 1959, SR
@@ -2183,8 +2187,8 @@ Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 90 Fassung gemäss Nachtrag.
 91 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
 831.40.
-92 Fassung gemäss Nachtrag.
 
+92 Fassung gemäss Nachtrag.
 93 Eingefügt durch Nachtrag.
 94 Fassung von Abs. 2 gemäss Nachtrag.
 95 Fassung gemäss Nachtrag.
@@ -2246,9 +2250,9 @@ vom 17. Dezember 1993, SR 831.42.
 139 Eingefügt durch II. Nachtrag.
 140 Fassung gemäss II. Nachtrag.
 141 Fassung gemäss II. Nachtrag.
-142 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
+142 Geändert durch VI. Nachtrag zum GeschR.
+143 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
 831.40.
-143 Fassung gemäss II. Nachtrag.
 144 Fassung gemäss II. Nachtrag.
 145 Überholt durch Art. 27 BesV, sGS 143.2.
 146 nGS 20-20 und 23-66 (sGS 143.7).
@@ -2256,24 +2260,14 @@ vom 17. Dezember 1993, SR 831.42.
 148 Fassung gemäss Nachtrag.
 149 nGS 30-4.
 150 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
+
 vom 17. Dezember 1993, SR 831.42.
-
-151
-152
-153
-154
-155
-156
-157
-158
-159
-
-nGS 31-33.
-nGS 32-84.
-nGS 33-87.
-Aufgehoben durch Nachtrag.
-Aufgehoben durch Nachtrag.
-Fassung von Anhang 4 gemäss Nachtrag.
-Anhang 5 eingefügt durch Nachtrag; Fassung gemäss IV. Nachtrag.
-Eingefügt durch II. Nachtrag
-Eingefügt durch II. Nachtrag.
+151 nGS 31-33.
+152 nGS 32-84.
+153 nGS 33-87.
+154 Aufgehoben durch Nachtrag.
+155 Aufgehoben durch Nachtrag.
+156 Fassung von Anhang 4 gemäss Nachtrag.
+157 Anhang 5 eingefügt durch Nachtrag; Fassung gemäss IV. Nachtrag.
+158 Eingefügt durch II. Nachtrag
+159 Eingefügt durch II. Nachtrag.
