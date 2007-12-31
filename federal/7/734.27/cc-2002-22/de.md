@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20020101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 734.27
 
 (Niederspannungs-Installationsverordnung, NIV)
-vom 7. November 2001 (Stand am 22. Januar 2002)
+vom 7. November 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom 24. Juni
-19021 (EleG)
+gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
+24. Juni 19021 (EleG)
 und auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen zur
 Verbesserung des Bundeshaushaltes,
 verordnet:
@@ -38,12 +38,13 @@ Installationen.
 
 a.
 
-mit Starkstrom, höchstens jedoch mit 1000 V Wechselspannung oder 1500
-V Gleichspannung, betrieben werden;
+mit Starkstrom, höchstens jedoch mit 1000 V Wechselspannung oder
+1500 V Gleichspannung, betrieben werden;
 
 b.
 
-mit Spannungen nach Buchstaben a gespeist, jedoch mit Hochspannung betrieben werden (Röntgen-, Neon-, Ionisations-, Lackierungs-, Viehhütinstallationen usw.).
+mit Spannungen nach Buchstaben a gespeist, jedoch mit Hochspannung
+betrieben werden (Röntgen-, Neon-, Ionisations-, Lackierungs-, Viehhütinstallationen usw.).
 
 3 Für elektrische Installationen mit einer maximalen Betriebsspannung von 50 V
 
@@ -94,8 +95,7 @@ b.
 
 Installationen, die aus einer Hausinstallation gespeist werden, mit ihr örtlich
 zusammenhängen und sich auf einem Areal befinden, über das der Inhaber
-der speisenden Hausinstallation das Verfügungsrecht hat, sowie Verbindungsleitungen zwischen Hausinstallationen, die über privaten oder
-öffentlichen Grund führen;
+der speisenden Hausinstallation das Verfügungsrecht hat, sowie Verbindungsleitungen zwischen Hausinstallationen, die über privaten oder öffentlichen Grund führen;
 
 c.
 
@@ -137,23 +137,25 @@ der elektrischen Installation sind die Eingangsklemmen am Anschlussüberstromunt
 
 welche ein Elektrizitätsverteilnetz für die Belieferung von Endverbraucherinnen und
 -verbrauchern betreiben.
-Art. 3
 
-Grundlegende Anforderungen an die Sicherheit
-
-1 Elektrische Installationen müssen nach den anerkannten Regeln der Technik er-
-
-stellt, geändert, in Stand gehalten und kontrolliert werden. Sie dürfen bei bestim2
+2
 
 Niederspannungs-Installationsverordnung
 
+Art. 3
+
 734.27
 
-mungsgemässem und möglichst auch bei voraussehbarem unsachgemässem Betrieb
-oder Gebrauch sowie in voraussehbaren Störungsfällen weder Personen noch
-Sachen gefährden.
-2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC3 und
+Grundlegende Anforderungen an die Sicherheit
 
+1 Elektrische
+
+Installationen müssen nach den anerkannten Regeln der Technik
+erstellt, geändert, in Stand gehalten und kontrolliert werden. Sie dürfen bei bestimmungsgemässem und möglichst auch bei voraussehbarem unsachgemässem Betrieb
+oder Gebrauch sowie in voraussehbaren Störungsfällen weder Personen noch Sachen
+gefährden.
+
+2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC3 und
 CENELEC4. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen5.
 3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
 
@@ -164,20 +166,21 @@ Grundlegende Anforderungen zur Vermeidung von Störungen
 
 1 Elektrische Installationen müssen, soweit dies ohne aussergewöhnlichen Aufwand
 
-möglich ist, so erstellt, geändert und in Stand gehalten werden, dass sie den bestimmungsgemässen Gebrauch von anderen elektrischen Installationen, elektrischen Erzeugnissen und Schwachstrominstallationen nicht in unzumutbarer Weise stören.
-2 Störungsgefährdete elektrische Installationen müssen, soweit dies ohne ausserge-
+möglich ist, so erstellt, geändert und in Stand gehalten werden, dass sie den bestimmungsgemässen Gebrauch von anderen elektrischen Installationen, elektrischen
+Erzeugnissen und Schwachstrominstallationen nicht in unzumutbarer Weise stören.
+2 Störungsgefährdete
 
-wöhnlichen Aufwand möglich ist, so erstellt, geändert und in Stand gehalten werden, dass ihr bestimmungsgemässer Gebrauch nicht durch andere elektrischen
+elektrische Installationen müssen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, so erstellt, geändert und in Stand gehalten werden, dass ihr bestimmungsgemässer Gebrauch nicht durch andere elektrischen
 Installationen oder elektrische Erzeugnisse in unzumutbarer Weise gestört wird.
+
 3 Für die elektromagnetische Verträglichkeit von Erzeugnissen, die in die elektri-
 
 schen Installationen eingebaut oder daran angeschlossen werden, gelten die
 Bestimmungen der Verordnung vom 9. April 19976 über die elektromagnetische
 Verträglichkeit.
-4 Für den Schutz vor nichtionisierender Strahlung gelten die Bestimmungen der
+4 Für den Schutz vor nichtionisierender Strahlung gelten die Bestimmungen der Ver-
 
-Verordnung vom 23. Dezember 19997 über den Schutz vor nichtionisierender
-Strahlung.
+ordnung vom 23. Dezember 19997 über den Schutz vor nichtionisierender Strahlung.
 5 Treten trotz Beachtung der anerkannten Regeln der Technik unzumutbare Beein-
 
 flussungen auf, die nur mit grossem Aufwand beseitigt werden können, so suchen
@@ -191,9 +194,7 @@ Pflichten des Eigentümers einer elektrischen Installation
 
 trischen Installationen ständig den Anforderungen der Artikel 3 und 4 entsprechen.
 Er muss auf Verlangen den entsprechenden Sicherheitsnachweis erbringen.
-2 Er hat zu diesem Zweck die technischen Unterlagen der Installation (z. B. Installa-
-
-tionsschema, Installationspläne, Betriebsanleitungen usw.), die ihm vom Anlagener3
+3
 4
 5
 
@@ -214,10 +215,13 @@ SR 814.710
 
 Energie
 
-steller oder Elektroplaner8 ausgehändigt werden müssen, während ihrer ganzen
+2 Er hat zu diesem Zweck die technischen Unterlagen der Installation (z. B. Installa-
+
+tionsschema, Installationspläne, Betriebsanleitungen usw.), die ihm vom Anlagenersteller oder Elektroplaner8 ausgehändigt werden müssen, während ihrer ganzen
 Lebensdauer und die Grundlagen für den Sicherheitsnachweis nach Artikel 37 während mindestens einer Kontrollperiode gemäss Anhang aufzubewahren.
 3 Er muss Mängel unverzüglich beheben lassen.
 4 Wer eine elektrische Installation, die im Eigentum eines Dritten steht, unmittelbar
+
 betreibt und nutzt, muss festgestellte Mängel dem Eigentümer bzw. dessen Vertreter
 nach Massgabe der Regelung seines Nutzungsrechtes unverzüglich melden und
 deren Behebung veranlassen.
@@ -261,11 +265,6 @@ oder einen gleichwertigen Abschluss an einer anderen Lehranstalt (Höhere
 Technische Lehranstalt [HTL]) besitzt und eine Praxisprüfung bestanden
 hat;
 
-c.
-
-eine Berufslehre als Elektromonteur oder -zeichner und ein Studium der
-Energie-Elektrotechnik an einer Technikerschule TS abgeschlossen hat oder
-einen gleichwertigen Abschluss an einer anderen Lehranstalt besitzt und sich
 In dieser V sind mit der maskulinen Form der Berufsbezeichnungen und Funktionen stets
 Personen beiderlei Geschlechts gemeint.
 
@@ -273,35 +272,41 @@ Niederspannungs-Installationsverordnung
 
 734.27
 
+c.
+
+eine Berufslehre als Elektromonteur oder -zeichner und ein Studium der
+Energie-Elektrotechnik an einer Technikerschule TS abgeschlossen hat oder
+einen gleichwertigen Abschluss an einer anderen Lehranstalt besitzt und sich
 zusätzlich über drei Jahre Praxis im Installieren unter Aufsicht einer fachkundigen Person ausweist und eine Praxisprüfung bestanden hat;
+
 d.
 
 eine Berufslehre in einem dem Elektromonteur oder -zeichner nahe verwandten Beruf oder die Matura und ein Studium der Energie-Elektrotechnik
 an einer eidgenössischen technischen Hochschule, einer Fachhochschule
-oder einer Technikerschule abgeschlossen hat oder einen gleichwertigen Abschluss an einer anderen Lehranstalt besitzt und sich zusätzlich über fünf
+oder einer Technikerschule abgeschlossen hat oder einen gleichwertigen
+Abschluss an einer anderen Lehranstalt besitzt und sich zusätzlich über fünf
 Jahre Praxis im Installieren unter Aufsicht einer fachkundigen Person ausweist und eine Praxisprüfung bestanden hat;
 
 e.
 
-das Diplom der höheren Fachprüfung eines dem diplomierten Elektro-Installateur nahe verwandten Berufes besitzt und sich zusätzlich über fünf Jahre Praxis im Installieren unter Aufsicht einer fachkundigen Person ausweist
-und eine Praxisprüfung bestanden hat; oder
+das Diplom der höheren Fachprüfung eines dem diplomierten ElektroInstallateur nahe verwandten Berufes besitzt und sich zusätzlich über fünf
+Jahre Praxis im Installieren unter Aufsicht einer fachkundigen Person ausweist und eine Praxisprüfung bestanden hat; oder
 
 f.
 
-eine mit der höheren Fachprüfung als Elektro-Installateur vergleichbare
-Prüfung in einem Land abgelegt hat, welches Mitglied der CENELEC ist
-und Gegenrecht hält, sowie eine dreijährige Praxis im Installieren in der
-Schweiz unter Aufsicht einer fachkundigen Person nachweist. Das Inspektorat entscheidet in Zweifelsfällen nach Anhören des Bundesamtes für Berufsbildung und Technologie (BBT); es kann eine Prüfung anordnen.
+eine mit der höheren Fachprüfung als Elektro-Installateur vergleichbare Prüfung in einem Land abgelegt hat, welches Mitglied der CENELEC ist und
+Gegenrecht hält, sowie eine dreijährige Praxis im Installieren in der Schweiz
+unter Aufsicht einer fachkundigen Person nachweist. Das Inspektorat entscheidet in Zweifelsfällen nach Anhören des Bundesamtes für Berufsbildung
+und Technologie (BBT); es kann eine Prüfung anordnen.
 
 2 Die Einzelheiten der Praxisprüfung werden von der Berufs- und Meisterprüfungs-
 
 kommission VSEI9/VSE10 unter Mitwirkung des BBT festgelegt. Dabei können je
 nach Art der Vorbildung verschiedene Prüfungsinhalte definiert werden; die Fachbereiche Normen, Messtechnik und Installationskontrolle sind in jedem Fall zu
 prüfen.
-3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur
-oder -zeichner nahestehenden Berufe entscheidet das Inspektorat nach Anhören des
-BBT.
+3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur oder
 
+-zeichner nahestehenden Berufe entscheidet das Inspektorat nach Anhören des BBT.
 Art. 9
 
 Bewilligung für Betriebe
@@ -310,9 +315,8 @@ Bewilligung für Betriebe
 
 a.
 
-eine fachkundige Person beschäftigen, die in den Betrieb so eingegliedert
-ist, dass sie die technische Aufsicht über die Installationsarbeiten wirksam
-ausüben kann (fachkundiger Leiter);
+eine fachkundige Person beschäftigen, die in den Betrieb so eingegliedert ist,
+dass sie die technische Aufsicht über die Installationsarbeiten wirksam ausüben kann (fachkundiger Leiter);
 
 b.
 
@@ -326,6 +330,15 @@ so wird die allgemeine Installationsbewilligung nur erteilt, wenn:
 9
 10
 
+Verband Schweizerischer Elektro-Installationsfirmen
+Verband Schweizerischer Elektrizitätsunternehmen
+
+5
+
+734.27
+
+Energie
+
 a.
 
 dessen Beschäftigungsgrad mindestens 20 Prozent beträgt;
@@ -334,19 +347,12 @@ b.
 
 seine Arbeitsbelastung dem Beschäftigungsgrad entspricht; und
 
-Verband Schweizerischer Elektro-Installationsfirmen
-Verband Schweizerischer Elektrizitätsunternehmen
-
-5
-
-734.27
-
 c.
-Art. 10
-
-Energie
 
 er insgesamt nicht mehr als drei Betriebe betreut.
+
+Art. 10
+
 Betriebsorganisation
 
 1 Betriebe müssen pro zwanzig in der Installation beschäftigte Elektro-Kontrolleure/
@@ -374,6 +380,7 @@ nen oder von Personen nach Absatz 3 Buchstabe a in Betrieb genommen werden.
 
 Aufsicht von fachkundigen Personen oder Personen nach Absatz 3 ausführen.
 6 Die fachkundigen Personen und Personen nach Absatz 3 dürfen höchstens fünf
+
 Lehrlinge oder Hilfskräfte beaufsichtigen.
 7 Der fachkundige Leiter sorgt dafür, dass die Installationsarbeiten regelmässig kon-
 
@@ -386,14 +393,19 @@ Ersatzbewilligung
 
 Inspektorat eine Ersatzbewilligung erteilen, wenn der Betrieb mindestens einen
 Elektro-Kontrolleur/Chefmonteur oder eine Person beschäftigt, welche die Voraussetzungen als Betriebselektriker (Art. 13) erfüllt. Diese Person ist in der Ersatzbewilligung aufzuführen.
-2 Die
+2 Die Ersatzbewilligung ist sechs Monate gültig; sie kann um höchstens sechs Mona-
 
-Ersatzbewilligung ist sechs Monate gültig; sie kann um höchstens sechs
-Monate verlängert werden.
-
+te verlängert werden.
 3 Solange der Betrieb eine Ersatzbewilligung besitzt, muss das Inspektorat dessen
+
 Installationstätigkeit besonders beaufsichtigen. Der Inhaber der Ersatzbewilligung
 trägt die Kosten.
+
+6
+
+Niederspannungs-Installationsverordnung
+
+734.27
 
 3. Abschnitt: Eingeschränkte Installationsbewilligungen
 Art. 12
@@ -401,10 +413,6 @@ Art. 12
 Arten
 
 1 Das Inspektorat kann eingeschränkte Installationsbewilligungen erteilen:
-
-6
-
-Niederspannungs-Installationsverordnung
 
 a.
 
@@ -418,8 +426,6 @@ c.
 
 für den Anschluss von elektrischen Erzeugnissen (Art. 15);
 
-734.27
-
 2 Eingeschränkte Bewilligungen nach Absatz 1 Buchstaben b und c können nicht
 
 kumuliert werden.
@@ -432,13 +438,16 @@ Bewilligung für innerbetriebliche Installationsarbeiten
 erteilt, der zur Ausführung von Installationsarbeiten Betriebsangehörige (Betriebselektriker) einsetzt, die:
 a.
 
-das eidgenössische Fähigkeitszeugnis als Elektromonteur besitzen und zusätzlich mindestens drei Jahre praktische Tätigkeit in elektrischen Installationen unter Aufsicht einer fachkundigen Person nachweisen können;
+das eidgenössische Fähigkeitszeugnis als Elektromonteur besitzen und
+zusätzlich mindestens drei Jahre praktische Tätigkeit in elektrischen Installationen unter Aufsicht einer fachkundigen Person nachweisen können;
 
 b.
 
 das eidgenössische Fähigkeitszeugnis in einem dem Elektromonteur oder
--zeichner nahestehenden Beruf besitzen oder einen gleichwertigen Abschluss haben und zusätzlich mindestens fünf Jahre praktische Tätigkeit in
-elektrischen Installationen unter Aufsicht einer fachkundigen Person nachweisen können; oder
+-zeichner nahestehenden Beruf besitzen oder einen gleichwertigen
+Abschluss haben und zusätzlich mindestens fünf Jahre praktische Tätigkeit
+in elektrischen Installationen unter Aufsicht einer fachkundigen Person
+nachweisen können; oder
 
 c.
 
@@ -449,6 +458,7 @@ die Betriebselektrikerprüfung bestanden haben.
 die dem Elektromonteur oder -zeichner nahestehenden Berufe und die
 Gleichwertigkeit des Abschlusses nach Absatz 1 Buchstabe b entscheidet das
 Inspektorat.
+
 3 Die Bewilligung berechtigt zu folgenden innerbetrieblichen Installationsarbeiten:
 
 a.
@@ -474,19 +484,19 @@ Bewilligung für Installationsarbeiten an besonderen Anlagen
 1 Eine Bewilligung für Installationsarbeiten an Anlagen, deren Erstellung spezielle
 
 Kenntnisse erfordert (z. B. Hebe- und Förderanlagen, Alarmanlagen, Leuchtschriften, Schiffe), wird einem Betrieb erteilt, der zur Ausführung der Arbeiten Betriebsangehörige einsetzt, welche:
+7
+
+734.27
+
+Energie
+
 a.
 
 die Voraussetzungen als Betriebselektriker (Art. 13 Abs. 1) erfüllen und drei
 Jahre praktische Tätigkeit in solchen Installationen unter Aufsicht einer
 fachkundigen Person oder einer Person nachweisen, welche die entsprechende Prüfung des Inspektorates bestanden hat; oder
 
-7
-
-734.27
-
 b.
-
-Energie
 
 drei Jahre praktische Tätigkeit in solchen Installationen unter Aufsicht einer
 fachkundigen Person oder einer Person nachweisen, welche die entsprechende Prüfung des Inspektorates bestanden hat, und die selber diese Prüfung bestanden haben.
@@ -497,13 +507,17 @@ Art. 15
 
 Anschlussbewilligung
 
-1 Die Bewilligung wird
+1 Die
 
-einem Betrieb erteilt, der zur Ausführung der Arbeiten
+Bewilligung wird einem Betrieb erteilt, der zur Ausführung der Arbeiten
 Betriebsangehörige einsetzt, welche die Voraussetzungen als Betriebselektriker
 (Art. 13 Abs. 1) erfüllen.
-2 Die Bewilligung berechtigt zum Anschliessen und Auswechseln von fest angeschlossenen elektrischen Erzeugnissen.
+
+2 Die Bewilligung berechtigt zum Anschliessen und Auswechseln von fest ange-
+
+schlossenen elektrischen Erzeugnissen.
 3 In besonderen Fällen kann das Inspektorat Anschlussbewilligungen an Betriebe
+
 erteilen, welche die Bewilligungsvoraussetzungen nicht in allen Teilen erfüllen. Die
 Bewilligungserteilung wird davon abhängig gemacht, dass die Betriebsangehörigen,
 die für die Arbeiten eingesetzt werden sollen, eine vom Inspektorat durchgeführte
@@ -531,8 +545,15 @@ Beleuchtungskörper und zugehörige Schalter in von ihnen bewohnten
 Wohn- und zugehörigen Nebenräumen montieren und demontieren.
 
 3 Elektrische Installationen nach Absatz 1 und Absatz 2 Buchstabe a müssen vom
+
 Inhaber einer Kontrollbewilligung kontrolliert werden. Die kontrollierende Person
 muss dem Eigentümer den Sicherheitsnachweis übergeben.
+
+8
+
+Niederspannungs-Installationsverordnung
+
+734.27
 
 5. Abschnitt: Gemeinsame Bestimmungen
 Art. 17
@@ -540,12 +561,6 @@ Art. 17
 Inhalt der Installationsbewilligung
 
 1 Die allgemeine Installationsbewilligung für Betriebe legt fest:
-
-8
-
-Niederspannungs-Installationsverordnung
-
-734.27
 
 a.
 
@@ -604,9 +619,10 @@ b.
 
 der Bewilligungsinhaber oder sein Personal trotz Mahnung in schwerwiegender Weise gegen diese Verordnung verstösst.
 
-3 Das Inspektorat kann den Widerruf einer Installationsbewilligung öffentlich be-
+3 Das
 
-kannt geben.
+Inspektorat kann den Widerruf einer Installationsbewilligung öffentlich
+bekannt geben.
 Art. 20
 
 Verzeichnis der Installationsbewilligungen
@@ -614,17 +630,17 @@ Verzeichnis der Installationsbewilligungen
 1 Das Inspektorat führt ein Verzeichnis der Installationsbewilligungen; dieses Ver-
 
 zeichnis ist öffentlich.
-2 Widerrufene Installationsbewilligungen sind unverzüglich aus dem Verzeichnis zu
-
-entfernen.
 
 9
 
 734.27
 
-Art. 21
-
 Energie
+
+2 Widerrufene Installationsbewilligungen sind unverzüglich aus dem Verzeichnis zu
+
+entfernen.
+Art. 21
 
 Prüfungen
 
@@ -669,37 +685,41 @@ monteure mit einem eidgenössischen Fähigkeitszeugnis oder Personen mit einer
 gleichwertigen Ausbildung arbeiten. Sie müssen für solche Arbeiten entsprechend
 den neuesten Erkenntnissen speziell ausgebildet und ausgerüstet sein.
 3 Für Arbeiten an elektrischen Installationen, die unter Spannung stehen, sind immer
-zwei Personen einzusetzen. Eine von diesen ist als verantwortlich zu bestimmen.
 
+zwei Personen einzusetzen. Eine von diesen ist als verantwortlich zu bestimmen.
 Art. 23
 
 Meldepflichten bei allgemeinen Installationsbewilligungen
 
 1 Die
 
-in der allgemeinen Installationsbewilligung oder Ersatzbewilligung aufgeführte Person muss Installationsarbeiten vor der Ausführung der Netzbetreiberin,
-aus deren Niederspannungsverteilnetz die elektrische Installation mit Energie versorgt wird, mit einer Anzeige melden. Das gilt nicht für elektrische Installationen,
-deren Anschlusswert insgesamt weniger als 3,6 kVA beträgt. Der Sicherheitsnachweis ist in jedem Fall auszustellen.
+in der allgemeinen Installationsbewilligung oder Ersatzbewilligung aufgeführte Person muss Installationsarbeiten vor der Ausführung der Netzbetreiberin, aus
+deren Niederspannungsverteilnetz die elektrische Installation mit Energie versorgt
+wird, mit einer Anzeige melden. Das gilt nicht für elektrische Installationen, deren
+Anschlusswert insgesamt weniger als 3,6 kVA beträgt. Der Sicherheitsnachweis ist
+in jedem Fall auszustellen.
+
 2 Nach erfolgter Schlusskontrolle meldet der Eigentümer der Netzbetreiberin den
 
 Abschluss der Installationsarbeiten mit dem Sicherheitsnachweis.
+
+10
+
+Niederspannungs-Installationsverordnung
+
 Art. 24
+
+734.27
 
 Baubegleitende Erstprüfung und betriebsinterne Schlusskontrolle
 
 1 Vor der Inbetriebnahme von Teilen oder ganzen elektrischen Installationen ist eine
 
 baubegleitende Erstprüfung durchzuführen.
+2 Vor der Übergabe an den Eigentümer muss eine fachkundige Person nach Artikel 8
 
-10
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
-2 Vor der Übergabe an den Eigentümer muss eine fachkundige Person nach Artikel
-8 oder ein Elektro-Kontrolleur/Chefmonteur eine Schlusskontrolle durchführen und
-in einem Sicherheitsnachweis die Ergebnisse dieser Kontrolle festhalten.
+oder ein Elektro-Kontrolleur/Chefmonteur eine Schlusskontrolle durchführen und in
+einem Sicherheitsnachweis die Ergebnisse dieser Kontrolle festhalten.
 3 Bei elektrischen Installationen, an denen gemeinsam mehrere Unternehmen mit je
 
 einem fachkundigen Leiter zusammengearbeitet haben, muss die Schlusskontrolle
@@ -755,21 +775,21 @@ a.
 hiefür eine rechtlich und finanziell unabhängige Organisationseinheit bilden;
 oder
 
+11
+
+734.27
 b.
+
+Energie
 
 nur Anlagen, die nicht von ihrem Netz versorgt werden, als unabhängiges
 Kontrollorgan oder akkreditierte Kontrollstelle technisch kontrollieren. In
 diesem Fall muss für die technische Kontrolle eine eigene Rechnung geführt
 werden.
 
-11
+4 Die Akkreditierung der Inspektionsstellen richtet sich nach der Akkreditierungs-
 
-734.27
-
-Energie
-
-4 Die Akkreditierung der Inspektionsstellen richtet sich nach der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 199611. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
-
+und Bezeichnungsverordnung vom 17. Juni 199611. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
 Art. 27
 
 Kontrollbewilligung
@@ -828,6 +848,10 @@ Art. 28
 melden, die eine Änderung der Kontrollbewilligung erfordert.
 2 Die Kontrollbewilligung wird widerrufen, wenn:
 
+11
+
+12
+
 a.
 
 die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind;
@@ -836,6 +860,12 @@ b.
 
 der Bewilligungsinhaber oder sein Personal trotz Mahnung in schwerwiegender Weise gegen diese Verordnung verstossen.
 
+SR 946.512
+
+Niederspannungs-Installationsverordnung
+
+734.27
+
 3 Die Kontrollbewilligung für eine Unternehmung erlischt, wenn in der Unterneh-
 
 mung kein Personal mehr angestellt ist, das über die erforderlichen Fachkenntnisse
@@ -843,17 +873,6 @@ verfügt.
 4 Das Inspektorat kann den Widerruf einer Kontrollbewilligung öffentlich bekannt
 
 machen.
-
-11
-
-12
-
-SR 946.512
-
-734.27
-
-Niederspannungs-Installationsverordnung
-
 Art. 29
 
 Verzeichnis der Kontrollbewilligungen
@@ -861,11 +880,9 @@ Verzeichnis der Kontrollbewilligungen
 1 Das Inspektorat führt ein Verzeichnis der Kontrollbewilligungen; dieses Verzeich-
 
 nis ist öffentlich
-2 Widerrufene Kontrollbewilligungen
+2 Widerrufene Kontrollbewilligungen sind unverzüglich aus dem Verzeichnis zu ent-
 
-sind unverzüglich aus dem Verzeichnis zu
-
-entfernen.
+fernen.
 Art. 30
 
 Anforderungen für Netzbetreiberinnen und Inspektorat
@@ -877,7 +894,8 @@ Art. 31
 Unabhängigkeit der Kontrollen
 
 Wer an der Planung, Erstellung, Änderung oder Instandstellung der zu kontrollierenden elektrischen Installationen beteiligt war, darf nicht mit der Abnahmekontrolle
-nach Artikel 35 Absatz 3, der periodischen Kontrolle oder mit Stichprobenkontrollen beauftragt werden.
+nach Artikel 35 Absatz 3, der periodischen Kontrolle oder mit Stichprobenkontrollen
+beauftragt werden.
 
 2. Abschnitt: Zuständigkeiten und Aufgaben der Kontrollorgane
 Art. 32
@@ -905,7 +923,13 @@ Erteilung eines entsprechenden Auftrages. Sie können die Kontrollen dieser Inst
 4 Die Zuständigkeiten für die Kontrollen elektrischer Installationen sind im Anhang
 
 festgelegt.
+
+13
+
+734.27
 Art. 33
+
+Energie
 
 Aufgaben der Netzbetreiberinnen
 
@@ -913,19 +937,10 @@ Aufgaben der Netzbetreiberinnen
 
 elektrischen Installationen, die aus ihren Niederspannungsverteilnetzen versorgt und
 für die der Sicherheitsnachweis nicht nach Artikel 34 Absatz 3 dem Inspektorat eingereicht werden muss.
+2 Sie prüfen die Sicherheitsnachweise stichprobenweise auf ihre Richtigkeit und
 
-13
-
-734.27
-
-Energie
-
-2 Sie prüfen die Sicherheitsnachweise stichprobenweise auf ihre Richtigkeit
-
-und
 ordnen gegebenenfalls die erforderlichen Massnahmen zur Mängelbehebung an. Sie
 informieren das Inspektorat, wenn sie feststellen, dass Inhaber von Installationsbewilligungen ihre Pflichten in schwerwiegender Weise verletzen.
-
 3 Sie bewahren die Sicherheitsnachweise bis zur Beendigung der nächsten periodi-
 
 schen Kontrolle, mindestens jedoch während fünf Jahren, auf.
@@ -967,6 +982,7 @@ Aufgaben des Inspektorates
 
 Inhaber einer Ersatzbewilligung in der Durchführung der Überwachung der Installationskontrolle; es kann die dafür notwendigen Massnahmen anordnen.
 2 Es kontrolliert die elektrischen Installationen nach Artikel 32 Absatz 2, sofern der
+
 Eigentümer nicht eine akkreditierte Inspektionsstelle beauftragt hat.
 3 Soweit die Durchführung technischer Kontrollen von elektrischen Installationen
 
@@ -976,6 +992,12 @@ stichprobenweise auf ihre Richtigkeit. Artikel 33 Absätze 3 und 4 gelten sinnge
 4 Das Inspektorat entscheidet in Streitfällen, ob eine elektrische Installation den
 
 Vorschriften dieser Verordnung entspricht.
+
+14
+
+Niederspannungs-Installationsverordnung
+
+734.27
 
 3. Abschnitt: Nachweis der Sicherheit
 Art. 35
@@ -988,22 +1010,15 @@ Kontrollperiode von 20 Jahren gemäss Anhang, so muss er der Netzbetreiberin bei
 der Übernahme der Installation vom Ersteller mit dem Sicherheitsnachweis nach
 Artikel 37 nachweisen, dass die Installation den Vorschriften dieser Verordnung und
 den Regeln der Technik entspricht und nach Artikel 24 kontrolliert wurde.
+2 Handelt es sich um eine Eigenversorgungsanlage nach Artikel 2 Absatz 1 Buchstabe
 
-14
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
-2 Handelt es sich um eine Eigenversorgungsanlage nach Artikel 2 Absatz 1 Buchstabe c
-
-ohne Verbindung mit einem Niederspannungsverteilnetz zur Einspeisung in eine
+c ohne Verbindung mit einem Niederspannungsverteilnetz zur Einspeisung in eine
 feste Installation, so muss der Eigentümer den Sicherheitsnachweis bei der Inbetriebnahme dem Inspektorat einreichen.
 3 Übernimmt der Eigentümer vom Ersteller eine elektrische Installation mit einer
+
 Kontrollperiode von weniger als 20 Jahren gemäss Anhang, so veranlasst er innerhalb von sechs Monaten eine Abnahmekontrolle durch ein unabhängiges Kontrollorgan oder eine akkreditierte Inspektionsstelle und reicht innerhalb dieser Frist
 den Sicherheitsnachweis der Netzbetreiberin und bei Installationen nach Artikel 32
 Absatz 2 dem Inspektorat ein.
-
 Art. 36
 
 Periodische Nachweise
@@ -1012,19 +1027,18 @@ Periodische Nachweise
 
 aus ihrem Niederspannungsverteilnetz versorgt werden, mindestens sechs Monate
 vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis nach Artikel 37 bis zum Ende der Kontrollperiode einzureichen.
-2 Das Inspektorat fordert die Eigentümer von Spezialinstallationen (Anhang Zif-
+2 Das Inspektorat fordert die Eigentümer von Spezialinstallationen (Anhang Ziffer 1)
 
-fer 1) und die Inhaber einer eingeschränkten Installationsbewilligung (Art. 12 Abs.
-1) sowie die Eigentümer von Eigenversorgungsanlagen nach Artikel 35 Absatz 2,
-mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den
-Sicherheitsnachweis einzureichen.
-3 Diese Frist kann bis längstens ein Jahr nach Ablauf der festgelegten Kontrollperiode verlängert werden. Wird der Sicherheitsnachweis trotz zweimaliger Mahnung
-nicht innerhalb der festgesetzten Frist eingereicht, so übergibt die Netzbetreiberin
-dem Inspektorat die Durchsetzung der periodischen Kontrolle.
+und die Inhaber einer eingeschränkten Installationsbewilligung (Art. 12 Abs. 1)
+sowie die Eigentümer von Eigenversorgungsanlagen nach Artikel 35 Absatz 2,
+mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis einzureichen.
+3 Diese Frist kann bis längstens ein Jahr nach Ablauf der festgelegten Kontroll-
+
+periode verlängert werden. Wird der Sicherheitsnachweis trotz zweimaliger Mahnung nicht innerhalb der festgesetzten Frist eingereicht, so übergibt die Netzbetreiberin dem Inspektorat die Durchsetzung der periodischen Kontrolle.
 4 Die Kontrollperioden für die einzelnen elektrischen Installationen sind im Anhang
+
 festgelegt. Das Inspektorat kann in Ausnahmefällen Abweichungen von diesen
 Kontrollperioden bewilligen.
-
 Art. 37
 
 Anforderungen an den Sicherheitsnachweis
@@ -1042,6 +1056,11 @@ Beschreibung der Installation einschliesslich allfälliger Besonderheiten;
 c.
 
 Kontrollperiode;
+15
+
+734.27
+
+Energie
 
 d.
 
@@ -1058,15 +1077,9 @@ Name und Adresse des Inhabers der Kontrollbewilligung und Ergebnis seiner Kontro
 2 Der Sicherheitsnachweis muss von der Person, welche die Kontrolle durchgeführt
 
 hat, und vom Inhaber der Installationsbewilligung sowie gegebenenfalls vom Inhaber der Kontrollbewilligung, unterzeichnet werden.
-15
-
-734.27
-
-Energie
-
 3 Das Departement legt den technischen Inhalt des Sicherheitsnachweises fest. Es
-hört dabei das Inspektorat und die Fachorganisationen an.
 
+hört dabei das Inspektorat und die Fachorganisationen an.
 Art. 38
 
 Ungenügende Sicherheitsnachweise
@@ -1075,6 +1088,7 @@ Ungenügende Sicherheitsnachweise
 
 Netzbetreiberinnen weisen unvollständige oder offensichtlich unrichtige
 Sicherheitsnachweise zurück und ordnen die notwendigen Massnahmen an.
+
 2 Sie können zusätzliche Angaben und die Vorlage der technischen Unterlagen der
 
 Installation verlangen.
@@ -1090,7 +1104,8 @@ mit Stichproben und wenn Grund zur Annahme besteht, dass sie dieser Verordnung
 nicht entsprechen. Sie können hiefür andere Kontrollorgane beiziehen.
 2 Die Kosten der Stichprobenkontrollen sind vom Eigentümer der Installation zu
 
-tragen, wenn Mängel an der Installation festgestellt werden. Ist die Installation mängelfrei, so geht die Stichprobenkontrolle zu Lasten derjenigen Stelle, welche sie angeordnet hat.
+tragen, wenn Mängel an der Installation festgestellt werden. Ist die Installation mängelfrei, so geht die Stichprobenkontrolle zu Lasten derjenigen Stelle, welche sie
+angeordnet hat.
 Art. 40
 
 Mängelbehebung
@@ -1099,20 +1114,25 @@ Mängelbehebung
 
 ben werden. Besteht eine unmittelbare und erhebliche Gefahr, unterbricht das Kontrollorgan die Stromzufuhr zum personen- oder sachgefährdenden Installationsteil
 sofort.
-2 Die Netzbetreiberinnen oder das Inspektorat setzen für die Behebung von Mängeln, die im Rahmen der Überprüfung des Sicherheitsnachweises oder bei Stichprobenkontrollen festgestellt werden, eine angemessene Frist.
+2 Die Netzbetreiberinnen oder das Inspektorat setzen für die Behebung von Män-
+
+geln, die im Rahmen der Überprüfung des Sicherheitsnachweises oder bei Stichprobenkontrollen festgestellt werden, eine angemessene Frist.
 3 Werden innerhalb der festgesetzten Frist die Mängel nicht behoben oder die ange-
 
 ordneten Massnahmen nicht durchgeführt, so übergibt die Netzbetreiberin die
 Durchsetzung dem Inspektorat.
-4 Das Inspektorat kann weitere interessierte Stellen, insbesondere die kantonale
-Feuerpolizei, über die Mängel der elektrischen Installationen und die Weigerung des
-Eigentümers der Installation, diese zu beheben, informieren.
 
 16
 
 Niederspannungs-Installationsverordnung
 
 734.27
+
+4 Das
+
+Inspektorat kann weitere interessierte Stellen, insbesondere die kantonale
+Feuerpolizei, über die Mängel der elektrischen Installationen und die Weigerung des
+Eigentümers der Installation, diese zu beheben, informieren.
 
 5. Kapitel: Gebühren, Rechtsmittel, Strafbestimmungen
 Art. 41
@@ -1152,14 +1172,7 @@ Art. 44
 
 Übergangsbestimmungen
 
-1 Die Netzbetreiberinnen melden dem Inspektorat innerhalb eines Jahres seit dem
-
-Inkrafttreten dieser Verordnung alle von ihnen bis jetzt erteilten Installationsbewilligungen.
-2 Das
-
-Inspektorat übermittelt innerhalb eines weiteren Jahres allen gemeldeten
-Bewilligungsinhabern eine Installationsbewilligung nach den Vorschriften dieser
-Verordnung.
+1 und 2... 14
 3 Nach bisherigem Recht ausgestellte Anerkennungen der Fachkundigkeit behalten
 
 ihre Gültigkeit.
@@ -1167,13 +1180,15 @@ ihre Gültigkeit.
 
 war, kann bis zur Erteilung der Kontrollbewilligung, längstens aber zwei Jahre nach
 dem Inkrafttreten dieser Verordnung, Installationskontrollen durchführen.
-
 12
 13
+14
 
 SR 734.24
 [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
 Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4]
+Aufgehoben durch Ziff. IV 24 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 17
 
@@ -1182,22 +1197,24 @@ Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4]
 Energie
 
 5 Das Inspektorat erstellt innerhalb von zwei Jahren seit dem Inkrafttreten dieser
-Verordnung die Verzeichnisse der Inhaber von Installations- und Kontrollbewilligungen.
-6 Die laufenden Kontrollperioden auf Grund des bisherigen Rechts werden unverändert weitergeführt. Ist eine Installationskontrolle noch nach bisherigem Recht fällig
-geworden und im Zeitpunkt des Inkrafttretens dieser Verordnung noch nicht erledigt, so muss sie nach den bisherigen Verfahrensvorschriften durchgeführt werden:
 
+Verordnung die Verzeichnisse der Inhaber von Installations- und Kontrollbewilligungen.
+6 Die laufenden Kontrollperioden auf Grund des bisherigen Rechts werden unverän-
+
+dert weitergeführt. Ist eine Installationskontrolle noch nach bisherigem Recht fällig
+geworden und im Zeitpunkt des Inkrafttretens dieser Verordnung noch nicht erledigt, so muss sie nach den bisherigen Verfahrensvorschriften durchgeführt werden:
 a.
 
 für elektrische Installationen mit einer Kontrollperiode von 20 Jahren innerhalb von fünf Jahren;
 
 b.
 
-für elektrische Installationen mit einer Kontrollperiode von weniger als 20
-Jahren innerhalb von zwei Jahren.
+für elektrische Installationen mit einer Kontrollperiode von weniger als
+20 Jahren innerhalb von zwei Jahren.
 
-7 Installationskontrollen nach Absatz 6, die innerhalb dieser Übergangszeit nicht er-
+7 Installationskontrollen nach Absatz 6, die innerhalb dieser Übergangszeit nicht
 
-ledigt werden, lässt das Inspektorat auf Kosten der säumigen Netzbetreiberinnen
+erledigt werden, lässt das Inspektorat auf Kosten der säumigen Netzbetreiberinnen
 ausführen.
 8 Netzbetreiberinnen dürfen die Aufgaben eines unabhängigen Kontrollorganes oder
 
@@ -1214,7 +1231,6 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 Niederspannungs-Installationsverordnung
 
 734.27
-
 Anhang
 (Art. 32 Abs. 4)
 
@@ -1236,21 +1252,23 @@ Tankstellen und Fahrzeugreparaturwerkstätten,
 5. die elektrischen Installationen in medizinisch genutzten Räumen
 der Kategorien 3 und 4,
 6. die elektrischen Installationen in Räumen, in denen Sprengstoff
-oder pyrotechnische Produkte hergestellt oder verarbeitet oder gelagert werden,
+oder pyrotechnische Produkte hergestellt oder verarbeitet oder
+gelagert werden,
 7. die elektrischen Installationen in Bergwerken,
 8. die elektrischen Installationen, die von Inhabern einer Bewilligung
 für innerbetriebliche Installationsarbeiten (Art. 13) erstellt, geändert oder in Stand gestellt werden.
 b. Der Kontrolle alle fünf Jahre unterliegen:
 1. die elektrischen Installationen an Nationalstrassen 1. und 2. Klasse,
 2. die elektrischen Installationen in den klassifizierten Anlagen und
-Bauten des Militärs, die nicht der Kontrolle nach Buchstabe a unterliegen,
+Bauten des Militärs, die nicht der Kontrolle nach Buchstabe a
+unterliegen,
 3. die nicht bahnspezifischen elektrischen Installationen der Eisenbahnen und der übrigen konzessionierten Transportunternehmungen, die am Erdungssystem der Bahn oder der Transportunternehmung angeschlossen sind, auch wenn sie nicht von der Bahn- oder
 Transportunternehmung selbst angespeist werden. Es sind dies
-Anlagen mit Potentialtrennungen, Aussen- und Gleisanlagen,
-Tunnel, Werkstätten und Waschanlagen.
+Anlagen mit Potentialtrennungen, Aussen- und Gleisanlagen, Tunnel, Werkstätten und Waschanlagen.
 4. die elektrischen Installationen, die von Inhabern einer Bewilligung
 für Installationsarbeiten an besonderen Anlagen (Art. 14) oder für
-den Anschluss von elektrischen Erzeugnissen (Art. 15) erstellt, geändert oder in Stand gestellt werden.
+den Anschluss von elektrischen Erzeugnissen (Art. 15) erstellt,
+geändert oder in Stand gestellt werden.
 
 19
 
@@ -1267,7 +1285,8 @@ c.
 Der Kontrolle alle zehn Jahre unterliegen:
 1. die elektrischen Installationen in Zivilschutzbauten, welche mit
 Eigenstromversorgungsanlagen ausgerüstet sind oder gegenüber
-den Wirkungen des NEMP (Nuclear ElectroMagnetical Pulse) geschützt sind,
+den Wirkungen des NEMP (Nuclear ElectroMagnetical Pulse)
+geschützt sind,
 2. die elektrischen Installationen auf Schiffen für gewerbsmässigen
 Personen- oder Warentransport,
 3. Hochspannungsanlagen, die aus elektrischen Installationen gespeist
@@ -1315,7 +1334,8 @@ d.
 
 die elektrischen Installationen in medizinisch genutzten Räumen
 der Kategorie 1,
-3. die elektrischen Installationen in feuergefährdeten, gewerblich benutzten Räumen,
+3. die elektrischen Installationen in feuergefährdeten, gewerblich
+benutzten Räumen,
 4. die elektrischen Installationen in gewerblichen Werkstätten,
 5. die elektrischen Installationen in Bürogebäuden,
 6. die elektrischen Installationen in Kirchen,
@@ -1326,7 +1346,8 @@ der Kontrolle nach Ziffer 1 Buchstabe c unterliegen,
 10. die elektrischen Installationen auf Sportbooten und Vergnügungsschiffen,
 11. die elektrischen Installationen, die von Eigenversorgungsanlagen
 nach Artikel 2 Absatz 1 Buchstabe c versorgt werden.
-Der Kontrolle alle 20 Jahre unterliegen alle übrigen elektrischen Installationen.
+Der Kontrolle alle 20 Jahre unterliegen alle übrigen elektrischen
+Installationen.
 
 Elektrische Installationen mit zehn- oder zwanzigjähriger Kontrollperiode
 müssen ausserdem bei jeder Handänderung nach Ablauf von fünf Jahren seit
