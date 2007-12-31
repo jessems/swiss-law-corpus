@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit international privé
 291
 
 (LDIP)
-du 18 décembre 1987 (Etat le 1er juillet 2007)
+du 18 décembre 1987 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1,
@@ -2979,10 +2979,11 @@ Droit international privé
 inscrire au registre du commerce est régie par le droit suisse dès qu’apparaît clairement sa volonté d’être régie par celui-ci, qu’elle a un lien
 suffisant avec la Suisse et qu’elle s’est adaptée à l’une des formes
 d’organisation du droit suisse.
-3 Avant de se faire inscrire, une société de capitaux est tenue de prou-
+3 Avant de s’inscrire, une société de capitaux est tenue de prouver, en
 
-ver, en produisant un rapport délivré par un réviseur particulièrement
-qualifié au sens de l’art. 727b CO29, que son capital est couvert conformément au droit suisse.30
+produisant un rapport délivré par un expert-réviseur agréé au sens de la
+loi du 16 décembre 2005 sur la surveillance de la révision29, que son
+capital est couvert conformément au droit suisse.30
 Art. 16331
 2. Transfert
 d’une société de
@@ -3018,6 +3019,7 @@ suisse (combinaison par immigration) si le droit applicable à la société
 
 29
 30
+
 31
 32
 33
@@ -3025,9 +3027,11 @@ suisse (combinaison par immigration) si le droit applicable à la société
 
 44
 
-RS 220
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
-depuis le 1er juillet 2004 (RS 221.301).
+RS 221.302
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
 depuis le 1er juillet 2004 (RS 221.301).
 RS 221.301
@@ -3127,10 +3131,9 @@ commerce
 
 1 Une société inscrite au registre du commerce en Suisse ne peut être
 
-radiée que si le rapport d’un réviseur particulièrement qualifié atteste
-que les créanciers ont obtenu des sûretés ou ont été désintéressés
-conformément à l’art. 46 de la loi du 3 octobre 2003 sur la fusion40 ou
-encore qu’ils consentent à la radiation.
+radiée que si le rapport d’un expert-réviseur agréé atteste que les
+créanciers ont obtenu des sûretés ou ont été désintéressés conformément à l’art. 46 de la loi du 3 octobre 2003 sur la fusion40 ou encore
+qu’ils consentent à la radiation.41
 2 Lorsqu’une
 
 société étrangère reprend une société suisse, qu’elle
@@ -3141,15 +3144,11 @@ a.
 
 de prouver que la fusion ou la scission est devenue juridiquement valable en vertu du droit applicable à la société étrangère;
 
-b.
-
-qu’un réviseur particulièrement qualifié atteste que la société
-étrangère a attribué aux associés de la société suisse les parts
-sociales ou les droits de sociétariat auxquels ils ont droit, ou
-qu’elle a versé ou garanti une éventuelle soulte ou un éventuel
-dédommagement.
-
-Art. 164a41
+b.42 qu’un expert-réviseur agréé atteste que la société étrangère a
+attribué aux associés de la société suisse les parts sociales ou
+les droits de sociétariat auxquels ils ont droit, ou qu’elle a
+versé ou garanti une éventuelle soulte ou un éventuel dédommagement.
+Art. 164a43
 b. Lieu de la
 poursuite et for
 
@@ -3159,23 +3158,34 @@ société étrangère reprend une société suisse, qu’elle
 s’unit à elle pour fonder une nouvelle société étrangère ou qu’une
 société suisse se scinde au profit de sociétés étrangères, l’action
 demandant l’examen des parts sociales ou des droits de sociétariat
-conformément à l’art. 105 de la loi du 3 octobre 2003 sur la fusion42
+conformément à l’art. 105 de la loi du 3 octobre 2003 sur la fusion44
 peut également être introduite au siège suisse du sujet transférant.
 2 Le lieu de la poursuite et le for en Suisse subsistent aussi longtemps
 
 que les créanciers ou les titulaires de parts n’ont pas été désintéressés
 ou que leurs créances n’ont pas été garanties.
-
 39
 40
 41
+
 42
+
+43
+44
 
 46
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
 depuis le 1er juillet 2004 (RS 221.301).
 RS 221.301
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791 4838; FF 2002 2949, 2004 3745).
 Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
 1er juillet 2004 (RS 221.301).
 RS 221.301
@@ -3184,7 +3194,7 @@ RS 221.301
 
 Loi fédérale
 
-Art. 164b43
+Art. 164b45
 c. Transfert,
 fusion, scission
 et transfert de
@@ -3197,7 +3207,7 @@ sont valables en vertu des ordres juridiques concernés.
 Art. 165
 
 VII. Décisions
-étrangères44
+étrangères46
 
 1 Les décisions étrangères relatives à une prétention relevant du droit
 
@@ -3244,11 +3254,11 @@ rendue.
 2 Si le débiteur a une succursale en Suisse, la procédure prévue à
 
 l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite45 est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
+dettes et la faillite47 est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
 
-43
-44
 45
+46
+47
 
 Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
 1er juillet 2004 (RS 221.301).
@@ -3285,7 +3295,7 @@ conservatoires
 Dès le dépôt de la requête en reconnaissance de la décision de faillite
 rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165
 et 170 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite46.
+la faillite48.
 Art. 169
 
 3. Publication
@@ -3299,7 +3309,7 @@ publiée.
 
 lites, au conservateur du registre foncier, au préposé au registre du
 commerce du lieu de situation des biens et, le cas échéant, à l’Institut
-fédéral de la Propriété intellectuelle47. Il en va de même de la clôture
+fédéral de la Propriété intellectuelle49. Il en va de même de la clôture
 et de la suspension de la procédure de faillite ainsi que de la révocation
 de la faillite.
 Art. 170
@@ -3316,8 +3326,8 @@ la présente loi, les effets de la faillite tels que les prévoit le droit suiss
 cation de la décision de la reconnaissance.
 3 Il n’y a ni assemblée de créanciers ni commissions de surveillance.
 
-46
-47
+48
+49
 
 48
 
@@ -3333,7 +3343,7 @@ Art. 171
 révocatoire
 
 L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite48. Elle peut
+du 11 avril 1889 sur la poursuite pour dettes et la faillite50. Elle peut
 également être intentée par l’administration de la faillite étrangère ou
 par l’un des créanciers qui en ont le droit.
 
@@ -3345,9 +3355,9 @@ Art. 172
 a.
 
 les créanciers gagistes désignés à l’art. 219 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite49 et
+du 11 avril 1889 sur la poursuite pour dettes et la faillite51 et
 
-b.50 les créanciers non-gagistes privilégiés qui ont leur domicile en
+b.52 les créanciers non-gagistes privilégiés qui ont leur domicile en
 Suisse.
 2 Seuls les créanciers mentionnés à l’al. 1 peuvent intenter l’action en
 
@@ -3375,9 +3385,9 @@ faillite étrangère l’est aussi pour la reconnaissance de l’état de colloc
 Suisse ont été admis équitablement à l’état de collocation étranger. Les
 créanciers concernés sont entendus.
 
-48
-49
 50
+51
+52
 
 RS 281.1
 RS 281.1
@@ -3398,9 +3408,9 @@ collocation
 
 1 Lorsque l’état de collocation étranger ne peut pas être reconnu, le
 
-solde est réparti entre les créanciers de la troisième classe51, selon
+solde est réparti entre les créanciers de la troisième classe53, selon
 l’art. 219, al. 4, de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite52, s’ils sont domiciliés en Suisse.
+dettes et la faillite54, s’ils sont domiciliés en Suisse.
 2 Il en va de même lorsque l’état de collocation n’est pas déposé aux
 
 fins de reconnaissance dans le délai fixé par le juge.
@@ -3441,8 +3451,8 @@ dominée ou une organisation contrôlée par lui, cette partie ne peut
 invoquer son propre droit pour contester l’arbitrabilité d’un litige ou sa
 capacité d’être partie à un arbitrage.
 
-51
-52
+53
+54
 
 50
 
@@ -3590,7 +3600,7 @@ Art. 186
 VII. Compétence 1 Le tribunal arbitral statue sur sa propre compétence.
 1bis Il statue sur sa compétence sans égard à une action ayant le même
 objet déjà pendante entre les mêmes parties devant un autre tribunal
-étatique ou arbitral, sauf si des motifs sérieux commandent de suspendre la procédure.53
+étatique ou arbitral, sauf si des motifs sérieux commandent de suspendre la procédure.55
 2 L’exception d’incompétence doit être soulevée préalablement à toute
 
 défense sur le fond.
@@ -3633,7 +3643,7 @@ définitif.
 Recours
 1. Principe
 
-53
+55
 
 1 La sentence est définitive dès sa communication.
 2 Elle ne peut être attaquée que:
@@ -3675,12 +3685,12 @@ lorsque la sentence est incompatible avec l’ordre public.
 
 l’al. 2, let. a et b, est ouvert; le délai court dès la communication de la
 décision.
-Art. 19154
+Art. 19156
 2. Autorité de
 recours
 
 Le recours n’est ouvert que devant le Tribunal fédéral. La procédure
-est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral55.
+est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral57.
 
 X. Renonciation
 au recours
@@ -3697,7 +3707,7 @@ l’art. 190, al. 2.
 
 celles-ci doivent être exécutées en Suisse, la convention de New York
 du 10 juin 1958 pour la reconnaissance et l’exécution des sentences
-arbitrales étrangères56 s’applique par analogie.
+arbitrales étrangères58 s’applique par analogie.
 Art. 193
 XI. Dépôt et
 certificat de
@@ -3714,9 +3724,9 @@ est exécutoire.
 été rendue conformément aux dispositions de la présente loi; un tel
 certificat vaut dépôt.
 
-54
-55
 56
+57
+58
 
 54
 
@@ -3736,7 +3746,7 @@ arbitrales
 
 La reconnaissance et l’exécution des sentences arbitrales étrangères
 sont régies par la convention de New York du 10 juin 1958 pour la
-reconnaissance et l’exécution des sentences arbitrales étrangères57.
+reconnaissance et l’exécution des sentences arbitrales étrangères59.
 
 Chapitre 13 Dispositions finales
 Section 1
@@ -3778,7 +3788,7 @@ la présente loi, peuvent à nouveau être introduites après son entrée en
 vigueur, si la compétence d’une autorité suisse est dorénavant établie
 par la nouvelle loi et si la prétention litigieuse peut encore être invoquée.
 
-57
+59
 
 RS 0.277.12
 
@@ -3810,9 +3820,9 @@ Art. 200
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198958
+Date de l’entrée en vigueur: 1er janvier 198960
 
-58
+60
 
 56
 
@@ -3828,44 +3838,44 @@ Abrogation et modification du droit en vigueur
 I. Abrogation du droit en vigueur
 Sont abrogées dès l’entrée en vigueur de la présente loi:
 
-59
-60
 61
 62
 63
 64
 65
+66
+67
 
 a.
 
-la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour59;
+la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour61;
 
 b.
 
-l’art. 418b, al. 2, du code des obligations60;
+l’art. 418b, al. 2, du code des obligations62;
 
 c.
 
-l’art. 14 des dispositions finales et transitoires du code des obligations61;
+l’art. 14 des dispositions finales et transitoires du code des obligations63;
 
 d.
 
-l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière62;
+l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière64;
 
 e.
 
 l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des
 marques de fabrique et de commerce, des indications de provenance et des
-mentions de récompenses industrielles63;
+mentions de récompenses industrielles65;
 
 f.
 
 l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles
-industriels64;
+industriels66;
 
 g.
 
-l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales65.
+l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales67.
 
 [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
 RS 220
@@ -3883,7 +3893,7 @@ RS 232.16
 Droit international privé
 
 II. Modifications du droit en vigueur
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194366
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194368
 Art. 43, titre marginal et al. 1
 ...
 Art. 43a
@@ -3901,7 +3911,7 @@ Art. 60, al. 1, let c
 Art. 61, al. 1
 ...
 
-66
+68
 
 58
 
@@ -3927,16 +3937,16 @@ Art. 68 al. 1 et 1bis
 Art. 85, let. c
 ...
 
-2. Loi fédérale du 25 juin 1954 sur les brevets d’invention67
+2. Loi fédérale du 25 juin 1954 sur les brevets d’invention69
 Art. 75, al. 1, let. b
 ...
 
-3. Loi fédérale de procédure civile fédérale du 4 décembre 194768
+3. Loi fédérale de procédure civile fédérale du 4 décembre 194770
 Art. 2, al. 2
 ...
 
-67
-68
+69
+70
 
 RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
