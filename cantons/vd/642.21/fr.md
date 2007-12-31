@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/119529/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
 format: "pdf"
 ---
 
-Adopté le 18.11.1935, entrée en vigueur le 01.01.1937 - Etat au 01.07.2006 (en vigueur)
+Adopté le 18.11.1935, entrée en vigueur le 01.01.1937 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur l'estimation fiscale des immeubles
@@ -33,8 +33,9 @@ Art. 1
 
 Il est établi une estimation dite «estimation fiscale» en vue de déterminer la valeur d'imposition:
 a. des immeubles (biens-fonds, droits distincts et permanents, mines);
-b. des installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des tiers, de
-circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.).
+b. des installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des
+tiers, de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.).
+
 2
 
 Cette estimation représente l'estimation officielle au sens de l'article 19 de la Constitution A.
@@ -171,11 +172,11 @@ Art. 14 2
 
 …
 
-Art. 15 2, 3
+Art. 15 2, 3, 5
 1
 
-Les décisions sur réclamation prises par la commission peuvent faire l'objet d'un recours au Tribunal administratif.
-
+Les décisions sur réclamation prises par la commission peuvent faire l'objet d'un recours à la Cour de droit administratif et
+public.
 2
 
 Le recours s'exerce par acte écrit et motivé, adressé à l'autorité de recours dans les trente jours dès la notification de cette
@@ -193,12 +194,10 @@ Art. 18 2
 …
 
 Chapitre VI
-Art. 19
 
 Inscription
 
-3
-
+Art. 19 3
 1
 
 Une fois la décision entrée en force, le conservateur du registre foncier procède à l'inscription définitive des estimations.
@@ -287,6 +286,7 @@ Art. 25
 Les frais résultant des opérations prévues par la présente loi sont supportés:
 – 2/3 par l'Etat,
 – 1/3 par la commune intéressée.
+
 2
 
 Les frais provoqués par une demande injustifiée ou abusive de revision peuvent être mis en tout ou en partie à la charge
@@ -326,64 +326,62 @@ Art. 29
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi qui entrera en vigueur le 1er janvier 1937.
 
-Historique des modifications (LEFI)
+Tableau des modifications ( LEFI )
 
 642.21
 
 en vigueur
-Etat au 01.07.2006
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur l'estimation fiscale des immeubles (LEFI)
-lien vers acte en vigueur
-
 du 18.11.1935
-EMPL :
 
 (RA/FAO 1935 180)
 
+ev le 01.01.1937
+
+EMPL :
+04.09.1935 am 1190
+
 1er débat :
+04.09.1935 am 1238, 1242,
+12.11.1935 pm 205, 206
 
 2ème débat :
+12.11.1935 pm 206, 209
 
-04.09.1935 am 1190 04.09.1935 am 1238, 1242, 12.11.1935 pm 205, 206
+3ème débat :
+18.11.1935 pm 263, 264
 
 642.21-01
 
-(RA/FAO 1935 180)
-
-Entrée en vigueur le 01.01.1937
-
-modif. en bloc le 26.09.1989
+modif. en
 
 (RA/FAO 1989 383)
-
-3ème débat :
-
-12.11.1935 pm 206, 209 18.11.1935 pm 263, 264
 
 ev le 01.01.1990
 
+(RA/FAO 1935 180)
+
 (RA/FAO 1989 383)
 
+bloc le 26.09.1989
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 13.09.1989 am 1652
 
+1er débat :
 13.09.1989 am 1663
 
+2ème débat :
 26.09.1989 am 2059
 
 Art.
 9
 9
 
+En vigueur le
+
+Etat
 Modification
 Abrogation
 
@@ -391,30 +389,21 @@ Alinéa(s)
 2
 3
 
+(RA/FAO 1989 692)
+
 642.21-02
 
-modif. en bloc le 18.12.1989
-
-historique article
-historique article
-
-(RA/FAO 1989 692)
-
-ev le 01.07.1991
-
-(RA/FAO 1989 692)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 21.11.1989 am 514, 661
 
+1er débat :
 22.11.1989 am 831
 
-12.12.1989 pm 1957, 18.12.1989 pm 2042
+2ème débat :
+12.12.1989 pm 1957,
+18.12.1989 pm 2042
 
 Art.
 9
@@ -427,16 +416,29 @@ Art.
 21
 24
 
+En vigueur le
+
+Etat
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+
+historique article
+historique article
+
+ev le 01.07.1991
+
+(RA/FAO 1989 692)
+
+bloc le 18.12.1989
+
 Alinéa(s)
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
 
 2
 
@@ -445,7 +447,7 @@ Modification
 
 642.21-03
 
-modif. en bloc le 04.07.2000
+modif. en
 
 (RA/FAO 2000 328)
 
@@ -463,16 +465,14 @@ ev le 01.01.2001
 
 (RA/FAO 2000 328)
 
+bloc le 04.07.2000
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 30.05.2000 pm 723
 
+1er débat :
 20.06.2000 pm 1681, 1682
 
+2ème débat :
 04.07.2000 am 1874
 
 Art.
@@ -485,11 +485,9 @@ Art.
 21
 24
 
-Alinéa(s)
-5
+En vigueur le
 
-1
-
+Etat
 Introduction
 Modification
 Modification
@@ -497,115 +495,148 @@ Modification
 Modification
 Modification
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Modification
 
-historique article
+Alinéa(s)
+5
 
-642.21-04
-lien vers version 4
-
-modif. en bloc le 21.03.2006
+1
 
 (RA/FAO 21.03.2006)
 
-ev le 01.07.2006
+642.21-04
 
-(RA/FAO 16.06.2006)
+modif. en
 
 EMPL :
+07.03.2006 pm 8432
 
 1er débat :
+07.03.2006 pm 8432
 
 2ème débat :
-
-07.03.2006 pm 8432
-
-07.03.2006 pm 8432
-
 21.03.2006 pm 9271
 
 Art.
 10
 
-Alinéa(s)
+En vigueur le
+
+Etat
 Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.07.2006
+
+(RA/FAO 16.06.2006)
+
+bloc le 21.03.2006
 
 642.21-05
-lien vers version 5
-
-Art.
-15
 
 Alinéa(s)
-1
 
-modif. en bloc le 12.06.2007
-
-Modification
-
-lien vers article
+modif. en
+bloc le 12.06.2007
 
 (RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
 
 historique article
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
 
+Actes liés
+Art.
+15
+
+Alinéa(s)
+1
+
+642.21-06
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+historique article
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Art.
+C5
+12
+13
+15
+15
+21
+
+Alinéa(s)
+
+1
+2
+2
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
 historique article
 
 642.21
 
 Tableau des commentaires (LEFI)
 
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur l'estimation fiscale des immeubles (LEFI)
 du 18.11.1935
-Art. 1
+Art. 1 lien vers article
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
-lien vers article
+Art. 3 lien vers article
+Comm. A : Loi du 05.12.1956 sur les impôts communaux ( RSV 650.11)
+Comm. B : Voir art.730 ss du Code civil suisse du 10.12.1907 (RS 210)
+Comm. C : Voir art.745 ss du Code civil suisse du 10.12.1907 (RS 210)
 
-Comm. A :
+Art. 4 lien vers article
+Comm. A : Règlement du 22.12.1936 sur l'estimation fiscale des immeubles ( RSV 642.21.1)
 
-Art. 3
+Art. 26 lien vers article
+Comm. A : Règlement du 22.12.1936 sur l'estimation fiscale des immeubles ( RSV 642.21.1)
 
-lien vers article
-
-Comm. A :
-Comm. B :
-Comm. C :
-
-Art. 4
-
-lien vers article
-
-Comm. A :
-
-Art. 26
-
-lien vers article
-
-Comm. A :
-
-Art. 27
-
-lien vers article
-
-Comm. A :
-
-en vigueur
+Art. 27 lien vers article
+Comm. A : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
+successions et donations ( RSV 648.11)
