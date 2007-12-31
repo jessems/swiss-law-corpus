@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "722.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/64371/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/64373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12336"
 format: "pdf"
 ---
@@ -310,8 +310,8 @@ Sanierungsplan, Kanalisationsrichtplan und generelles Kanalisationsprojekt
 1 Der Kanton erstellt für die Anpassung oder Aufhebung aller verunreinigenden Einleitungen und Versickerungen einen
 kantonalen Sanierungsplan.
 2 Die Gemeinden haben gemäss den Bestimmungen der Bundesgesetzgebung einen Kanalisationsrichtplan und ein
-generelles Kanalisationsprojekt zu erstellen; die bestehenden generellen Kanalisationsprojekte, die den Vorschriften des
-Bundesrechtes nicht entsprechen, müssen diesen angepasst werden.
+generelles Kanalisa-tionsprojekt zu erstellen; die bestehenden generellen Kanalisationsprojekte, die den Vorschriften
+des Bundesrechtes nicht entsprechen, müssen diesen angepasst werden.
 3 Die Fristen für die Erstellung von Kanalisationsrichtplänen und generellen Kanalisationsprojekten sowie für die
 Anpassung bestehender Kanalisationsprojekte werden durch den Regierungsrat festgesetzt.
 4 Das generelle Kanalisationsprojekt und der Zonenplan der Gemeinde sind in Übereinstimmung zu bringen; der
@@ -582,18 +582,9 @@ wo mindestens 20 Einwohner ganzjährig angeschlossen sind;
 Pumpwerke und Regenklärbecken, Regenüberläufe, Rückhaltebecken samt Ableitungen, sofern sie an einer
 subventionierten Hauptsammelkanalisation liegen;
 
-3. 12
+3.–5.
 
-Abwasseranlagen mit Ableitungen, sofern das daran angeschlossene Gebiet von mindestens 30 Einwohnern
-ganzjährig bewohnt wird;
-
-4. 12
-
-Anlagen und Einrichtungen, die der Vorbehandlung und Entwässerung von Klärschlamm dienen;
-
-5. 12
-
-Abwasseranlagen, für die Bundesbeiträge gewährt werden.
+... 18
 
 § 38
 
@@ -641,13 +632,13 @@ Kosten für Fachleute
 Kosten, die durch den Beizug nicht der Verwaltung angehörender Fachleute entstehen, können den Gemeinden,
 Gemeindeverbänden oder Privaten überbunden werden; sie werden gemäss den Ansätzen der Art. 9 und 10 des
 Gewässerschutzgesetzes 3 vom Kanton subventioniert.
+§ 44
 
 Gebühren 14
 
-§ 44
-
 Die Erhebung der amtlichen Kosten für das Bewilligungsverfahren und die Beaufsichtigung richtet sich nach der
 Gebührengesetzgebung 15 .
+
 IX.
 
 STRAF- UND SCHLUSSBESTIMMUNGEN
@@ -739,3 +730,7 @@ Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 153, 1258; in Kra
 17
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+18
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
