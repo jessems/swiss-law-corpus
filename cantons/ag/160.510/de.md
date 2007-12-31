@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "160.510"
-title: "Dekret über die Unfallversicherungskasse des Staatspersonals"
+title: "Dekret über die Kantonale Unfallversicherung"
 lang: "de"
-version: "1928-04-01"
-source: "https://www.lexfind.ch/tolv/848/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/243"
 format: "pdf"
 ---
@@ -12,98 +12,93 @@ format: "pdf"
 160.510
 
 Dekret
-über die Unfallversicherungskasse
-des Staatspersonals
-Vom 5. Januar 1928
+über die Kantonale Unfallversicherung
+(Unfallversicherungsdekret, UVD)
+Vom 13. November 2007 (Stand 1. Januar 2008)
 
-Der Grosse Rat des Kantons Aargau
+Der Grosse Rat des Kantons Aargau,
+gestützt auf § 5d des Gesetzes über die Organisation des Regierungsrates und der
+kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1) und § 5 des
+Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG)
+vom 19. September 2006 2),
 beschliesst:
 § 1
+Übertragung der KUV an die AGV
+Die Aargauische Gebäudeversicherung (nachfolgend AGV) betreibt die Kantonale
+Unfallversicherung (nachfolgend KUV) für
+a)
+das kantonale Personal und die vom Kanton ganz oder teilweise besoldete
+Lehrerschaft sowie das Personal gemeinnütziger Institutionen, soweit dafür
+nicht im Rahmen des Bundesgesetzes über die Unfallversicherung (UVG)
+vom 20. März 1981 3) die SUVA zuständig ist,
+b)
+die Schülerinnen und Schüler beziehungsweise die Studentinnen und
+Studenten der aargauischen Lehranstalten sowie der gemeinnützigen
+Institutionen gegen Unfälle in Zusammenhang mit dem Schulbetrieb
+(Schulversicherung).
 1
-Der Staat unterhält eine kantonale Unfallversicherungskasse. Sie
-bezweckt die Versicherung der im Dienste des Staates stehenden Personen
-gegen Unfälle, welche eine vorübergehende Arbeitsunfähigkeit (Krankheit), einen bleibenden körperlichen Nachteil (Invalidität) oder den Tod
-zur Folge haben, sowie die Versicherung für die dem Staate oder dessen
-Organen aus kantonalen oder Bundesgesetzen erwachsende Haftpflicht
-gegenüber dem Personal oder Drittpersonen.
-2
-Im Weitern kann sie mit Ermächtigung des Regierungsrates im gleichen
-Rahmen die Versicherung der Lehrer und Schüler der öffentlichen
-Schulen und des Personals und der Zöglinge der gemeinnützigen Anstalten und Vereinigungen übernehmen.
-3
-Die Kasse ist eine selbstständige juristische Person des öffentlichen
-Rechts. Für ihre Verbindlichkeiten haftet allein das Vermögen der Kasse,
-vorbehältlich der subsidiären Haftung des Staates gegenüber dem
-Personal.
+
 § 2
 1
-Die Versicherung kann sich auf Betriebs- und Nichtbetriebsunfälle
-erstrecken. Hinsichtlich der Nichtbetriebsunfälle ist der Regierungsrat
-befugt, ausserordentliche Gefahren und Wagnisse im Allgemeinen nach
-den Bestimmungen und der Praxis der Schweizerischen Unfallversicherungsanstalt von der Versicherung auszuschliessen oder dafür einen
-Prämienzuschlag zu erheben.
-2
-Die Leistung der Kasse kann sich erstrecken auf Ersatz der Heilungskosten, Leistung einer Tagesentschädigung während der Zeit der ärztlichen Behandlung, Zahlung einer Rente oder Kapitalabfindung an den
-Verunglückten für den Fall dauernder, gänzlicher oder teilweiser Invali1
+
+1)
+2)
+3)
+
+Grundsätze der Führung
+
+Die KUV bildet eine Versicherungssparte der AGV.
+
+SAR 153.100
+SAR 673.100
+SR 832.20
+
+AGS 2007 S. 485
+
+1
 
 160.510
+2
 
-Unfallversicherungskasse des Staatspersonals
-
-dität, oder an die Hinterlassenen für den Todesfall, Ersatz der Bestattungskosten.
+Die Versicherung nach UVG und die Schulversicherung sind selbsttragend und mit
+eigenen Rechnungen zu führen.
 3
-Unter allen Umständen übernimmt die Unfallversicherungskasse alle
-Ersatzleistungen, zu denen der Staat auf Grund gesetzlicher Vorschriften
-dem versicherten Personal gegenüber auf Dienstunfällen verpflichtet
-werden kann.
+Die Prämiensätze werden vom Verwaltungsrat der AGV nach versicherungstechnischen Grundsätzen festgelegt.
 4
-Wird dem Beamten die Besoldung vom Staat ganz oder teilweise weiter
-ausgerichtet, so fallen Taggelder und Unfallrenten, soweit und solang sie
-zusammen mit der nach dem Unfall ausgerichteten Besoldung die im
-Zeitpunkt des Unfalles bezogene Besoldung übersteigen, dem Staate zu.
+Die versicherten Risiken sind in angemessener Weise rückzuversichern.
 § 3
-Für die im Hauptberuf tätigen Beamten und Angestellten des Staates, die
-nicht bei der Schweizerischen Unfallversicherungsanstalt versichert werden müssen, ist die Versicherung der Betriebs- und Nichtbetriebsunfälle
-bei der staatlichen Unfallversicherungskasse obligatorisch.
+Rechenschaft
+1
+Die Rechnung der KUV ist Bestandteil des alljährlichen Geschäftsberichts samt
+Jahresrechnung der AGV.
 § 4
+Übergangsrecht
 1
-Die Versicherungsbedingungen werden vom Regierungsrat nach Anhören der Direktion des Versicherungsamtes festgesetzt, desgleichen die
-Versicherungsprämien unter Berücksichtigung der Gefahren und der Leistungen der Kasse.
+Rechte und Pflichten sowie Aktiven und Passiven der Kantonalen
+Unfallversicherungskasse gehen per 1. Januar 2008 auf die AGV über.
 2
-Die Prämien für sein Personal trägt der Staat, soweit es sich um die
-Versicherung der Betriebsunfälle handelt. Die Prämien für die Versicherung der Nichtbetriebsunfälle können ganz oder teilweise den Versicherten auferlegt werden.
+Dieses Dekret wird den Versicherungsnehmerinnen beziehungsweise Versicherungsnehmer von der Kantonalen Unfallversicherungskasse bis spätestens
+30. November 2007 zugestellt.
+3
+Die Versicherungsnehmerinnen beziehungsweise Versicherungsnehmer können
+sodann bestehende Versicherungsverträge, die bei einer anderern Versicherung
+abgeschlossen werden dürfen, ohne Einhaltung einer Kündigungsfrist bis
+31. Dezember 2007 kündigen.
 § 5
-Die Verwaltung der Kasse geschieht durch das Aargauische Versicherungsamt, das sie nach aussen vertritt. Hiebei sind die nachfolgenden
-Grundsätze zu beachten.
-2
-Die Kasse hat sich selbst zu erhalten.
-3
-Aus den sich ergebenden Betriebsüberschüssen ist ein Reservefonds zu
-äufnen. Betriebsdefizite sind durch Rückzüge aus dem Reservefonds zu
-decken, ausserdem sind nötigenfalls die Prämien angemessen zu erhöhen.
-Die Erhöhung der Prämien im Bedarfsfalle ist in den Policen ausdrücklich
-vorzubehalten.
-4
-Die Kasse ist verpflichtet, einen Teil ihrer Risiken in angemessener
-Weise rückzuversichern.
-5
-Über die Organisation erlässt der Regierungsrat die erforderlichen Vorschriften.
+Publikation und Inkrafttreten
+Dieses Dekret ist in der Gesetzessammlung zu publizieren. § 4 Abs. 2 und 3 treten
+10 Tage nach Publikation in Kraft. Die übrigen Bestimmungen treten am 1. Januar
+2008 in Kraft.
+
 1
 
+Aarau, 13. November 2007
+
+Präsident des Grossen Rats
+SCHÖNI
+Protokollführer
+SCHMID
+
+Datum der Veröffentlichung: 21. Dezember 2007
+
 2
-
-Unfallversicherungskasse des Staatspersonals
-
-160.510
-
-§ 6
-Der Regierungsrat hat die Rechnung der staatlichen Unfallversicherungskasse zu prüfen und zu genehmigen und mit dem allgemeinen
-Rechenschaftsbericht alljährlich auch dem Grossen Rat über die
-Geschäftsführung und die Betriebsergebnisse Bericht zu erstatten.
-§ 7
-Dieses Dekret ersetzt dasjenige vom 5. November 1917; mit dem Vollzug
-und der Inkraftsetzung wird der Regierungsrat beauftragt.
-
-Inkrafttreten: 1. April 1928
-
-3
