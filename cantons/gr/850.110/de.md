@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41075/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -166,20 +166,20 @@ Kreise Disentis, Ilanz, Lugnez, Ruis, Safien;
 
 Schätzungsbezirk 5:
 
-Kreise Bregaglia, Brusio, Oberengadin (ohne Gemeinden
-La Punt - Chamues-ch, Madulain, S-chanf und Zuoz),
-Poschiavo;
+Kreise Bregaglia, Brusio, Oberengadin (ohne
+Gemeinden La Punt - Chamues-ch, Madulain, S-chanf
+und Zuoz), Poschiavo;
 
 Schätzungsbezirk 6:
 
 Kreise Ramosch, Suot Tasna, Sur Tasna, Val Müstair,
-Gemeinden La Punt - Chamues-ch, Madulain, S-chanf und
-Zuoz;
+Gemeinden La Punt - Chamues-ch, Madulain, S-chanf
+und Zuoz;
 
 Schätzungsbezirk 7:
 
-Kreise Avers, Calanca, Domleschg, Mesocco, Rheinwald,
-Roveredo, Schams, Thusis.
+Kreise Avers, Calanca, Domleschg, Mesocco,
+Rheinwald, Roveredo, Schams, Thusis.
 
 Art.
 
@@ -228,12 +228,13 @@ Durchführung der Schätzung
 
 Einleitung
 
-1 Eigentümer und Eigentümerinnen, die Gebäudeversicherungsanstalt und die kantonalen Steuerbehörden können
+1 Eigentümer und Eigentümerinnen, die Gebäudeversicherungsanstalt 4 und die kantonalen Steuerbehörden können
 
 jederzeit auf eigene Kosten beim zuständigen Schätzungsbezirk schriftlich eine Neuschätzung des Grundstückes
-beantragen.
 
+beantragen.
 2 Unterlassen es die Eigentümer oder Eigentümerinnen, für ihr Gebäude innert sechs Monaten nach Abschluss von
+
 wesentlichen Bauarbeiten die Schätzung zu beantragen, ist das Grundstück von Amtes wegen oder auf Antrag der
 Gemeinde zu schätzen.
 3 Als wesentlich gelten Um- und Erneuerungsbauten, wenn der aufgewendete Betrag 15 Prozent des Neuwertes oder
@@ -535,21 +536,22 @@ Gewichtskoeffizient
 
 a)
 
-0-1
+0–1
 
 für Villen, Landhäuser, Ein- und Zweifamilienhäuser;
 
 b)
 
-0.2 - 2
+0.2–2
 
 für Wohnhäuser mit drei und mehr Wohnungen;
 
 c)
 
-1 -6
+1–6
 
-für Gastgewerbe, Geschäfts-, Gewerbe- und Industrieliegenschaften.
+für Gastgewerbe, Geschäfts-, Gewerbe- und
+Industrieliegenschaften.
 
 V.
 
@@ -634,9 +636,6 @@ a)
 
 b)
 
-4.
-Art.
-
 zuzüglich:
 –
 
@@ -662,6 +661,9 @@ kalkulatorische Abschreibungen;
 –
 
 betriebsfremde Gewinne beziehungsweise Erträge.
+
+4.
+Art.
 
 BETRIEBE DES GASTGEWERBES
 34
@@ -811,8 +813,8 @@ Kostenanteile
 
 Verfügung veranlagt und periodisch in Rechnung gestellt.
 2 Bei der Gebäudeversicherungsanstalt und bei der kantonalen Steuerverwaltung werden die Kostenanteile jeweils per
-Ende Trimester, bei den übrigen kantonalen Ämtern per Ende Jahr in Rechnung gestellt.
 
+Ende Trimester, bei den übrigen kantonalen Ämtern per Ende Jahr in Rechnung gestellt.
 Art.
 
 41
@@ -821,11 +823,11 @@ Gebühren für Schätzungsverfahren
 
 1 Eigentümer und Eigentümerinnen oder Antragstellende haben folgende Gebühren zu entrichten:
 
+5 für die erstmalige Schätzung von Grundstücken sowie bei Neubauten, einschliesslich Bestandteile und Zugehör
+
 a)
 
-für die erstmalige Schätzung von Grundstücken sowie bei Neubauten, einschliesslich Bestandteile und Zugehör 1,0
-Promille des Verkehrswertes;
-
+1,2 Promille des Verkehrswertes;
 b)
 
 für die erstmalige Schätzung von Stockwerkeigentum, Miteigentum mit Nutzungs- und Verwaltungsordnung,
@@ -840,10 +842,10 @@ des Verkehrswertes;
 
 d)
 
-für Revisions- und Neuschätzungen, wenn am Grundstück seit der letzten Schätzung Umbauten oder Renovationen
-vorgenommen wurden, 1,0 Promille des aufgewendeten Betrages, wobei die Gebühr nicht den Betrag für eine
-erstmalige Schätzung übersteigen darf;
+6 für Revisions- und Neuschätzungen, wenn am Grundstück seit der letzten Schätzung Umbauten oder
 
+Renovationen vorgenommen wurden, 1,2 Promille des aufgewendeten Betrages, wobei die Gebühr nicht den
+Betrag für eine erstmalige Schätzung übersteigen darf;
 e)
 
 für Revisions- und Neuschätzungen, wenn seit der letzten Schätzung eine Umwandlung in Stockwerkeigentum oder
@@ -864,15 +866,15 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden mit dem Inkrafttreten dieser Verordnung aufgehoben:
 1.
 
-Ausführungsbestimmungen zur Verordnung über die amtlichen Schätzungen vom 25. September 2001 4 ;
+Ausführungsbestimmungen zur Verordnung über die amtlichen Schätzungen vom 25. September 2001 7 ;
 
 2.
 
-Schätzungsreglement vom 25. September 2001 5 ;
+Schätzungsreglement vom 25. September 2001 8 ;
 
 3.
 
-Kosten- und Gebührentarif für die amtlichen Schätzungen vom 29. November 1999 6 .
+Kosten- und Gebührentarif für die amtlichen Schätzungen vom 29. November 1999 9 .
 
 Art.
 
@@ -880,7 +882,7 @@ Art.
 
 Inkrafttreten
 
-Diese Verordnung tritt gleichzeitig mit dem Gesetz über die amtlichen Schätzungen in Kraft 7 .
+Diese Verordnung tritt gleichzeitig mit dem Gesetz über die amtlichen Schätzungen in Kraft 10 .
 Endnoten
 1
 
@@ -896,16 +898,28 @@ SR 211.412.110
 
 4
 
-AGS 2001, KA 2001_4191 und AGS 2004, KA 2004_2186
+Nunmehr Gebäudeversicherung Graubünden
 
 5
 
-AGS 2001, KA 2001_4180; AGS 2002, KA 2002_3050 und AGS 2003, KA_2003_3842
+Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 
 6
 
-AGS 1999, 4559; AGS 2003, KA 2003_3843 und AGS 2003, KA 2003_3970
+Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 
 7
+
+AGS 2001, KA 2001_4191 und AGS 2004, KA 2004_2186
+
+8
+
+AGS 2001, KA 2001_4180; AGS 2002, KA 2002_3050 und AGS 2003, KA_2003_3842
+
+9
+
+AGS 1999, 4559; AGS 2003, KA 2003_3843 und AGS 2003, KA 2003_3970
+
+10
 
 1. Januar 2007
