@@ -1,82 +1,71 @@
 ---
 jurisdiction: "AR"
 number: "122.21"
-title: "Verordnung zur Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer"
+title: "Verordnung zur Bundesgesetzgebung über Ausländerinnen und Ausländer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8568/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/8570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2353"
 format: "pdf"
 ---
 
-972
-
-Ausserrhodische Gesetzessammlung
-
 122.21
 
 Verordnung
-zur Bundesgesetzgebung über Aufenthalt
-und Niederlassung der Ausländer
-vom 14. November 19881)
+zur Bundesgesetzgebung über
+Ausländerinnen und Ausländer
+vom 29. Oktober 2007 (Stand 1. Januar 2008)
 
-Der Kantonsrat des Kantons Appenzell A. Rh.,
-gestützt auf Art. 25 Abs. 3 des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer2) und auf Art. 48 Ziff. 4 der Kantonsverfassung3),
+Der Kantonsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen
+und Ausländer1) und Art. 74 Abs. 2 der Kantonsverfassung2),
 verordnet:
-
-I. Zuständigkeit
-Art. 14)
+Art. 1
 
 Departement Sicherheit und Justiz
 
-Der Vollzug der Bundesgesetzgebung über Aufenthalt und Niederlassung der
-Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
-Art. 25)
+1
+
+Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
+Art. 2
 
 Amt für Ausländerfragen
 
 1
 
-Das Amt für Ausländerfragen vollzieht die Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer, soweit diese Verordnung fremdenpolizeiliche Aufgaben nicht einer anderen Behörde zuweist6).
-
+Das Amt für Ausländerfragen vollzieht die Bundesgesetzgebung über die
+Ausländerinnen und Ausländer, soweit diese Verordnung fremdenpolizeiliche Aufgaben nicht einer anderen Behörde zuweist.
 2
-Es ordnet nötigenfalls die im Bundesrecht7) vorgesehenen Zwangsmassnahmen an.
+
+Es ordnet nötigenfalls die im Bundesrecht vorgesehenen Zwangsmassnahmen3) an.
 3
 
 Es kann die Hilfe der Kantonspolizei in Anspruch nehmen, namentlich beim
 Vollzug von Zwangsmassnahmen.
 
-Bereinigte Fassung. Stand: 1. Januar 2007
 1)
-Vom Bundesrat genehmigt am 6. Dezember 1988
-2)
-ANAG, SR 142.20
-3)
+
+AuG (SR 142.20)
 bGS 111.1
-4)
-Geändert am 13. Juni 1994 (lf. Nr. 492) und 29. November 2004 (lf. Nr. 903; OrG)
-5)
-Geändert am 13. Juni 1994 (lf. Nr. 492) und 31. Mai 2005 (lf. Nr. 904; OrV)
-6)
-Art. 15 Abs. 1 ANAG
-7)
-Vgl. Art. 3a Abs. 1, Art. 13a ff., Art. 13g Abs. 1 sowie Art. 13i Abs. 1 ANAG
+3)
+Vgl. Art. 73 ff. AuG, SR 142.20
+2)
+
+997
 
 1
 
 122.21
+Art. 3
 
-Art. 31)
-
-Verordnung zur Bundesgesetzgebung
-über Aufenthalt und Niederlassung der Ausländer
-
-972
+Ausserrhodische Gesetzessammlung
 
 Richterliche Behörde
 
-Als richterliche Behörde im Sinne der Bundesgesetzgebung2) amtet ein Mitglied des Verwaltungsgerichts.
+1
 
+Zuständige richterliche Behörde für Zwangsmassnahmen im Sinne des
+Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Verwaltungsgerichts1).
 Art. 4
 
 Gemeinderat
@@ -84,99 +73,40 @@ Gemeinderat
 1
 
 Der Gemeinderat ist zuständig für die Kontrolle des Aufenthaltsverhältnisses.
-
 2
 
 Er nimmt Stellung zu den Gesuchen um Einreise, Aufenthalt und Niederlassung.
-
-II. Ergänzende Bestimmungen
-
-Art. 53)
-
-Sicherheitsleistung
-
-1
-
-Das Amt für Ausländerfragen kann von Personen ohne anerkannte und gültige heimatliche Ausweispapiere Sicherheit für die öffentlich-rechtlichen Ansprüche und für die Erfüllung auferlegter Bedingungen verlangen4).
-
-2
-
-Die Sicherheit beträgt:
-
-a) für eine Einzelperson höchstens Fr. 50 000.–
-b) für eine Familie höchstens Fr. 100 000.–.
-3
-
-Das Amt für Ausländerfragen entscheidet über die Art der Sicherstellung.
-
-Art. 6
-
-Meldepflicht
-
-Die Anmeldefrist für Orts- oder Wohnungswechsel innerhalb des Kantons
-oder der Gemeinde beträgt acht Tage5).
-1)
-
-Geändert am 13. Juni 1994 (lf. Nr. 492)
-Art. 3a Abs. 5, Art. 13b Abs. 2 und 4, Art. 13c Abs. 2–4, Art. 13e Abs. 3, Art. 14 Abs.
-4 ANAG
-3)
-Geändert am 31. Mai 2005 (lf. Nr. 904; OrV)
-4)
-Art. 5 Abs. 3 und 6 Abs. 2 ANAG
-5)
-Art. 2 Abs. 11 ANAV
-2)
-
-2
-
-972
-
-Verordnung zur Bundesgesetzgebung
-über Aufenthalt und Niederlassung der Ausländer
-
-122.21
-
-III. Schlussbestimmungen
-
-Art. 7
+Art. 5
 
 Gebühren
 
-Der Regierungsrat setzt im Rahmen der bundesrechtlichen Vorschriften1) die
-Gebühren in einer Verordnung2) fest.
+1
 
-Art. 8
+Der Regierungsrat setzt im Rahmen der bundesrechtlichen Vorschriften die
+Gebühren in einer Verordnung2) fest.
+Art. 6
 
 Aufhebung bisherigen Rechts
 
-Diese Verordnung ersetzt die Verordnung des Regierungsrates vom 4. Juli
-1935 zum Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer sowie zur eidgenössischen Vollziehungsverordnung vom
-5. Mai 1933 (Fremdenpolizeiverordnung)3).
+1
 
-Art. 9
+Diese Verordnung ersetzt die Verordnung des Kantonsrates vom 14. November 1988 zur Bundesgesetzgebung über Aufenthalt und Niederlassung
+der Ausländer3).
+Art. 7
 
 Inkrafttreten
 
-Die Verordnung tritt nach ihrer Genehmigung durch den Bundesrat4) am
-1. Januar 1989 in Kraft.
+1
+
+Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 1)
 
-SR 142.241
+Vgl. Art. 47 Abs. 1 lit. c Gesetz über die Verwaltungsrechtspflege (bGS 143.1)
 bGS 122.22
-3)
-bGS 122.21 (aGS I/78 und IV/640 sowie lfd. Nr. 269)
-4)
-6. Dezember 1988
+bGS 122.21 (lf. Nr. 972)
+
 2)
+3)
 
-3
-
-122.21
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-972
+2
