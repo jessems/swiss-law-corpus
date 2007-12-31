@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF)"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20070201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le domaine des écoles polytechniques fédérales
 414.110.3
 
 (Ordonnance sur le domaine des EPF)
-du 19 novembre 2003 (Etat le 13 février 2007)
+du 19 novembre 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
@@ -100,13 +100,13 @@ durée de fonction2.
 loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)3.
 Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà
 de l’âge ordinaire de la retraite, d’entente avec le président.
-3 La présidence du Conseil des EPF est une charge à temps complet.
+3 ...4
 4 La rémunération est régie par l’art. 4, al. 1, de l’ordonnance du 17 octobre 2001 sur
 
 la durée de fonction.
 5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
 
-domaine des EPF4 s’appliquent par analogie.
+domaine des EPF5 s’appliquent par analogie.
 Art. 4
 
 Planification, pilotage et controlling stratégique
@@ -122,11 +122,14 @@ contrats d’objectifs.
 2
 3
 4
+5
 
 2
 
 RS 172.220.111.6
 RS 831.10
+Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008
+(RO 2007 6709).
 RS 172.220.113
 
 Domaine des EPF
@@ -163,7 +166,7 @@ la création et la suppression d’établissements de recherche.
 
 Art. 6
 
-Auditions5
+Auditions6
 
 Avant de prendre des décisions sur des affaires mentionnées à l’art. 5, let. a, c et e, le
 Conseil des EPF prend connaissance de l’avis des EPF et des établissements de
@@ -184,8 +187,8 @@ des établissements de recherche
 tion.
 2 La naissance et la fin des rapports de travail sont régies par l’art. 2, al. 1 et 3, et
 
-l’art. 3 de l’ordonnance du 17 octobre 2001 sur la durée de fonction6.
-3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS7. Excep-
+l’art. 3 de l’ordonnance du 17 octobre 2001 sur la durée de fonction7.
+3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS8. Excep-
 
 tionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de
 l’âge ordinaire de la retraite, d’entente avec la personne concernée.
@@ -194,14 +197,14 @@ l’âge ordinaire de la retraite, d’entente avec la personne concernée.
 la durée de fonction.
 5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
 
-domaine des EPF8 s’appliquent par analogie.
+domaine des EPF9 s’appliquent par analogie.
 
-5
 6
 7
 8
+9
 
-Nouvelle teneur selon le ch. I de l'O du 31 janv. 2007 (RO 2007 355).
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
 RS 172.220.111.6
 RS 831.10
 RS 172.220.113
@@ -213,9 +216,9 @@ RS 172.220.113
 Haute école
 
 6 Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un
-engagement selon le code des obligations9.
+engagement selon le code des obligations10.
 
-Art. 810
+Art. 811
 
 Droit de proposition
 
@@ -231,7 +234,7 @@ des autres membres de la direction
 
 établissements de recherche prévoit que la cessation de toute collaboration fructueuse avec le président de l’école ou le directeur d’établissement constitue un motif
 de résiliation ordinaire du contrat selon l’art. 12, al. 6, let. f, de la loi du 24 mars
-2000 sur le personnel de la Confédération (LPers)11.
+2000 sur le personnel de la Confédération (LPers)12.
 2 Avant la décision, la personne concernée est entendue par le Conseil des EPF.
 3 Si le contrat est résilié pour le motif visé à l’al. 1, une indemnité peut être versée
 
@@ -265,14 +268,14 @@ prestations.
 
 de prestations.
 
-9
 10
 11
+12
 
 4
 
 RS 220
-Nouvelle teneur selon le ch. I de l'O du 31 janv. 2007 (RO 2007 355).
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
 RS 172.220.1
 
 Domaine des EPF
@@ -420,7 +423,7 @@ l’Administration fédérale des finances et le domaine des EPF.
 2 Le trafic des paiements du domaine des EPF se fait par l’intermédiaire de comptes
 
 ouverts auprès d’instituts financiers de droit privé ou public.
-Art. 19a12
+Art. 19a13
 
 Gestion des risques
 
@@ -481,9 +484,9 @@ Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-12
+13
 
-Introduit par le ch. I de l'O du 31 janv. 2007 (RO 2007 355).
+Introduit par le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
 
 7
 
@@ -499,8 +502,8 @@ Dispositions transitoires
 domaine des EPF au 1er janvier 2005 et passent au patrimoine des EPF et des établissements de recherche.
 2 Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur
 
-le domaine des EPF13 restent en vigueur jusqu’à leur remplacement par de nouvelles
-dispositions fondées sur la modification du 21 mars 200314 de la loi sur les EPF ou
+le domaine des EPF14 restent en vigueur jusqu’à leur remplacement par de nouvelles
+dispositions fondées sur la modification du 21 mars 200315 de la loi sur les EPF ou
 sur la présente ordonnance.
 3 Les dispositions de la législation sur les finances fédérales s’appliquent subsidiai-
 
@@ -512,8 +515,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-13
 14
+15
 
 8
 
@@ -532,45 +535,45 @@ Sont abrogées:
 1.
 
 l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques
-fédérales15;
+fédérales16;
 
 2.
 
-l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales16;
+l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales17;
 
 3.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux17;
+l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux18;
 
 4.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer18;
+l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer19;
 
 5.
 
 l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches
-sur la forêt, la neige et le paysage19;
+sur la forêt, la neige et le paysage20;
 
 6.
 
 l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai
-des matériaux et de recherche20.
+des matériaux et de recherche21.
 
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
 1. Ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration21
+gouvernement et de l’administration22
 Annexe
 ...
 
-15
 16
 17
 18
 19
 20
 21
+22
 
 [RO 2000 198, 2001 2197 annexe ch. II 5]
 [RO 1993 832, 1995 3852]
@@ -587,7 +590,7 @@ RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite o
 Haute école
 
 2. Ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération22
+l’immobilier et la logistique de la Confédération23
 Art. 6, al. 1, let. b
 ...
 Art. 15, al. 1, phrase introductive
@@ -596,7 +599,7 @@ Annexe
 ...
 
 3. Ordonnance du 28 juin 2000 sur l’organisation du Département
-fédéral de l’intérieur23
+fédéral de l’intérieur24
 Art. 13, al. 1
 ...
 Art. 14, al. 2, let. d, et 3, let. e
@@ -604,8 +607,8 @@ Art. 14, al. 2, let. d, et 3, let. e
 Art. 16
 ...
 
-22
 23
+24
 
 10
 
