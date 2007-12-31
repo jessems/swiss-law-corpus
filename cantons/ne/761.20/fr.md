@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/56068/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des remorques et des bateaux
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -178,6 +178,7 @@ total, en plus .................................................................
 1.3.
 
 1.68
+
 0.74
 
 Camions, véhicules articulés lourds, véhicules à plateforme pivotante, autocars:
@@ -554,10 +555,91 @@ c) des frais d'entretien du réseau routier et de la signalisation routière;
 d) des frais nets de fonctionnement des services des automobiles, des ponts
 et chaussées et de la police neuchâteloise liés au trafic routier.
 
+Ia. Mises aux enchères ou ventes à prix différenciés des plaques de
+contrôle des véhicules automobiles9)
+Attribution des
+plaques de
+contrôle
+
+Art. 16a10) 1Chaque véhicule automobile est muni de plaques de contrôle
+dont le numéro est attribué par l'autorité désignée par le Conseil d'Etat (ciaprès: l’autorité).
+2
+
+Nul ne peut prétendre se voir attribuer un numéro particulier, sous réserve des
+exceptions prévues par la présente loi.
+Interdiction de
+cession: principe
+et exceptions
+
+Art. 16b11) 1Les détenteurs de plaques de contrôle ne peuvent les céder, ni à
+titre gratuit, ni à titre onéreux.
+2
+
+Cette interdiction ne s'applique pas aux cessions intervenant entre époux ou
+partenaires enregistrés au sens des lois fédérale ou cantonale sur le
+partenariat enregistré.
+Enchères ou
+ventes de plaques
+de contrôle
+
+Art. 16c12) 1Les numéros des plaques de contrôle des véhicules automobiles
+peuvent tous être mis aux enchères ou vendus à un tarif défini par l’autorité.
+2
+
+Les numéros particuliers, notamment les petits numéros et les numéros
+faciles à retenir, doivent être mis aux enchères.
+3
+
+Les enchères se font par le biais d'Internet.
+
+4
+
+L'autorité tient la liste des numéros disponibles et des numéros mis aux
+enchères.
+Usage exclusif des Art. 16d13)
+plaques de
+contrôle.
+contrôle
+
+1
+
+L'autorité peut limiter le droit à l'usage exclusif des plaques de
+
+2
+
+A l'échéance de ce droit, les plaques de contrôle doivent être mises aux
+enchères ou vendues à un tarif défini par l’autorité.
+8)
+
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 20 février 2007 (RSN 561.1) avec
+effet au 1er septembre 2007
+9)
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+10)
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+11)
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+12)
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+13)
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+
+6
+
+761.20
+3
+
+En cas de perte ou de vol des plaques de contrôle, le détenteur ne peut se
+voir attribuer le numéro de plaques de contrôle dont il avait acquis l'usage
+exclusif qu'après l’écoulement du délai légal d'attente.
+4
+
+Il n'a pas droit à un remplacement par équivalent.
+
 II Taxe sur les bateaux
 1. Assujettissement
 
-Art. 179) 1Les bateaux qui sont soumis à la surveillance du canton et qui ont
+Art. 1714) 1Les bateaux qui sont soumis à la surveillance du canton et qui ont
 leur port d'attache dans le canton sont assujettis à une taxe prélevée
 conformément à la présente loi.
 2
@@ -578,7 +660,7 @@ l’année en cours et suivre nécessairement le bateau pour lequel elle a été
 payée.
 2. Montant
 
-Art. 1810) Le montant annuel de la taxe est le suivant:
+Art. 1815) Le montant annuel de la taxe est le suivant:
 Fr.
 
 1. Bateaux à rames .........................................................................
@@ -587,39 +669,30 @@ Fr.
 2. Bateaux à voiles d'une surface vélique de 15 m au maximum
 – supplément pour chaque m2 de surface vélique entier ou
 entamé, en plus ......................................................................
+
+3. Perception
+
+10.—
+33.—
+8.—
+
 3. Bateaux à moteur
 – jusqu'à 6 kW ...........................................................................
 – supplément par kW entier ou entamé, jusqu'à 100 kW,
 en plus ....................................................................................
 – supplément par kW entier ou entamé, dès 101 kW, en plus ..
 
-8)
-
-10.—
-33.—
-8.—
-39.—
 9.—
 11.—
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 20 février 2007 (RSN 561.1) avec
-effet au 1er septembre 2007
-9)
-Teneur selon L du 26 mars 1996 (FO 1996 No 26)
-10)
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
-
-6
-
-761.20
 4. Chalands, avec ou sans moteur
 – jusqu'à 10 tonnes de charge utile ...........................................
 – supplément par tonne entière ou entamée, en plus ...............
 
-3. Perception
-
 165.—
 2.—
+
+39.—
 
 5. Remorqueurs, pousseurs, dragues, machines de travail ...........
 6. Bateaux dont le détenteur est un pêcheur professionnel titulaire
@@ -641,6 +714,15 @@ l'autorisation provisoire de naviguer.
 
 Elle est perçue par le service cantonal des automobiles et de la navigation.
 
+14)
+15)
+
+Teneur selon L du 26 mars 1996 (FO 1996 No 26)
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
+
+7
+
+761.20
 3
 
 Son produit revient intégralement à l'Etat.
@@ -648,7 +730,7 @@ Son produit revient intégralement à l'Etat.
 4. Dispositions
 diverses
 
-Art. 2011) Les articles premier, 2, alinéa 1, 5, alinéa 2, 9, alinéa 1, 12, 14 et 15
+Art. 2016) Les articles premier, 2, alinéa 1, 5, alinéa 2, 9, alinéa 1, 12, 14 et 15
 de la présente loi sont applicables au surplus par analogie.
 
 5. Opérations de
@@ -666,9 +748,9 @@ abrogées
 
 Art. 22 Sont abrogées:
 1. la loi sur la taxe des véhicules automobiles, des remorques, des cycles et
-des bateaux, du 28 juin 198212);
+des bateaux, du 28 juin 198217);
 2. toutes autres dispositions contraires.
-Art. 22a13) L'attribution de 3% du produit de la taxe au "fonds des routes
+Art. 22a18) L'attribution de 3% du produit de la taxe au "fonds des routes
 communales", prévue à l'article 16, alinéa 1, est réduite à 1,5% durant l'année
 2007.
 
@@ -692,26 +774,21 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
 janvier 1993.
 
-11)
-
-Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-RLN IX 30
-13)
-Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
-12)
-
-7
-
-761.20
-Disposition finale à la modification du 28 mars 199514)
+Disposition finale à la modification du 28 mars 199519)
 La date d'entrée en vigueur est fixée avec effet au 1er janvier 1996 à condition
 que le décret portant octroi d'un crédit de 47,8 millions de francs pour la
 dixième étape de restauration et d'aménagement des routes cantonales et
 ouvrages pour piétons et cyclistes soit accepté par le Grand Conseil puis le
 peuple neuchâtelois.
 
-14)
+16)
+
+Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
+RLN IX 30
+18)
+Introduit par L du 6 décembre 2006 (FO 2006 N° 95)
+19)
+FO 1995 No 27
+17)
 
 8
-
-FO 1995 No 27
