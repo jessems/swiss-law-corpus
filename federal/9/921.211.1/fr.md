@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Règlement du 2 août 1994 sur la formation forestière pratique des diplômés des hautes écoles dans le domaine forestier"
 lang: "fr"
-version: "2006-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20061212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20061212-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ des hautes écoles dans le domaine forestier1
 
 921.211.1
 
-du 2 août 1994 (Etat le 12 décembre 2006)
+du 2 août 1994 (Etat le 1er janvier 2008)
 
-Le Département fédéral de l’environnement, des transports, de l'énergie et de la
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication,2
 vu les art. 36 et 37 de l’ordonnance du 30 novembre 1992 sur les forêts (OFo)3,
 arrête:
@@ -60,15 +60,15 @@ propriétaires de forêt et la population.
 
 RO 1994 2085
 1
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 2
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 3
 RS 921.01
 4
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 5
-Introduite par le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Introduite par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 1
 
@@ -145,8 +145,8 @@ après le début du stage.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 Formation forestière pratique des diplômés des hautes écoles
 
@@ -209,10 +209,10 @@ rapport;
 12
 
 RS 414.711
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 3
 
@@ -286,9 +286,9 @@ aux stagiaires.
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 Formation forestière pratique des diplômés des hautes écoles
 
@@ -363,8 +363,8 @@ c.
 
 une appréciation indiquant si les buts de la formation ont été atteints.
 
-Abrogé par le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Abrogé par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 5
 
@@ -426,8 +426,8 @@ qu’ils communiquent au stagiaire.
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 Formation forestière pratique des diplômés des hautes écoles
 
@@ -442,18 +442,8 @@ Abrogation du droit en vigueur
 921.211.1
 
 Le règlement du 23 mai 197320 concernant le stage forestier est abrogé.
-Art. 17
-
-Dispositions transitoires
-
-1 Les personnes qui ont commencé leur stage avant l’entrée en vigueur du présent
-
-règlement l’achèvent sous le régime de l’ancien droit.
-2 Les maîtres de stage qui ont formé des stagiaires sous le régime de l’ancien droit
-
-doivent suivre un cours de formation dans les deux ans suivant l’entrée en vigueur du
-présent règlement.
-Art. 17a21
+Art. 1721
+Art. 17a22
 
 Disposition transitoire de la modification du 30 novembre 2006
 
@@ -467,9 +457,12 @@ Le présent règlement entre en vigueur le 1er juillet 1995.
 
 20
 21
+22
 
 [RO 1973 968]
-Introduit par le ch. I de l'O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Abrogé par le ch. V 22 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Introduit par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 7
 
