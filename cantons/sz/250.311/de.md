@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "250.311"
 title: "Haft-, Straf- und Massnahmevollzugsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84684/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17172"
 format: "pdf-layout"
 ---
@@ -13,9 +13,9 @@ format: "pdf-layout"
 
 (Vom 19. Dezember 2006)
 
-Der Regierungsrat des Kantons Schwyz,
+Der Regierungsrat des Kantons Schwyz,[^2]
 
-in Ausführung von Art. 372 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB),[^2] Art. 3a und 13a ff. des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 (ANAG),[^3] Art. 73 ff. des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) sowie Art. 115 des Asylgesetzes vom 26. Juni 1998 (AsylG),[^4] Art. 28 ff. und 189 ff. des Militärstrafgesetzes vom 13. Juni 1927 (MStG),[^5] Art. 49 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen vom 20. März 1981 (IRSG),[^6] und gestützt auf § 182 der Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974 (StPO)[^7] und § 4 des Gesetzes über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999 (SSBG),[^8]
+in Ausführung von Art. 372 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB), Art. 73 ff. des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) sowie Art. 115 des Asylgesetzes vom 26. Juni 1998 (AsylG), Art. 28 ff. und 189 ff. des Militärstrafgesetzes vom 13. Juni 1927 (MStG), Art. 49 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen vom 20. März 1981 (IRSG), und gestützt auf § 182 der Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974 (StPO) und § 4 des Gesetzes über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999 (SSBG),
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen des Militärstraf-, Ausländer- und Asylrechts.
 
-<sup>3</sup> Wo sie innerhalb des Strafvollzugskonkordats verbindlich erklärt sind oder wo im kantonalen Recht nichts anderes bestimmt ist, gelten die Richtlinien des Strafvollzugskonkordats der Nordwest- und Innerschweiz (Konkordatsrichtlinien).[^9]
+<sup>3</sup> Wo sie innerhalb des Strafvollzugskonkordats verbindlich erklärt sind oder wo im kantonalen Recht nichts anderes bestimmt ist, gelten die Richtlinien des Strafvollzugskonkordats der Nordwest- und Innerschweiz (Konkordatsrichtlinien).[^3]
 
 <sup>4</sup> Personenbezeichnungen in diesem Erlass beziehen sich in gleicher Weise auf Männer wie auf Frauen.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 - a) Polizei-, Untersuchungs-, Sicherheits- und Auslieferungshaft sowie prozessualem Freiheitsentzug;
 - b) Freiheits- und Ersatzfreiheitsstrafen an Erwachsenen und Freiheitsentzug an Jugendlichen;
-- c) Arreststrafen gemäss Militärstrafgesetzgebung;[^10]
+- c) Arreststrafen gemäss Militärstrafgesetzgebung;[^4]
 - d) Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie kurzfristige Festhaltungen gemäss Ausländer- und Asylgesetzgebung.
 
 <sup>2</sup> Vorübergehend können weitere Freiheitsentzüge oder für den Vollzug im Kantonsgefängnis geeignete Massnahmen vollzogen werden.
@@ -261,7 +261,7 @@ Gegenstände, die bei der Begehung von Disziplinarverstössen verwendet, mitgef�
 
 <sup>2</sup> Entscheidet das Kantonsgericht im Berufungsverfahren in der Sache, obliegt der Vollzug der Dienststelle Strafvollzug und die ausgefällten Geldbeträge verfallen dem Kanton.
 
-<sup>3</sup> Vorbehalten bleibt der Regierungsratsbeschluss betreffend den Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 27. November 1972.[^11]
+<sup>3</sup> Vorbehalten bleibt der Regierungsratsbeschluss betreffend den Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 27. November 1972.[^5]
 
 ## B. Vollzug von Freiheitsstrafen und Massnahmen
 
@@ -489,27 +489,22 @@ Die Auftraggeber der Dienststelle werden über den Verlauf einer Betreuung wie f
 
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) Gefängnisordnung, vom 18. August 1981;[^12]
-- b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987;[^13]
-- c) Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit, vom 30. Juni 1992;[^14]
-- d) Verordnung über die Bewährungshilfe im Kanton Schwyz, vom 5. Dezember 1989.[^15]
+- a) Gefängnisordnung, vom 18. August 1981;[^6]
+- b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987;[^7]
+- c) Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit, vom 30. Juni 1992;[^8]
+- d) Verordnung über die Bewährungshilfe im Kanton Schwyz, vom 5. Dezember 1989.[^9]
 
 ###### § 56 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2007 in Kraft. Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.[^10] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-106.
-[^2]: SR 311.0.
-[^3]: SR 142.20.
-[^4]: SR 142.31.
-[^5]: SR 321.0.
-[^6]: SR 351.1.
-[^7]: SRSZ 233.110.
-[^8]: SRSZ 250.110.
-[^9]: SRSZ 250.210 und 250.210.1; www.prison.ch/int/handbuch.html.
-[^10]: SR 321.0 und 322.2.
-[^11]: SRSZ 233.411.
-[^12]: SRSZ 250.311; GS 17-311.
-[^13]: SRSZ 250.411; GS 17-673.
-[^14]: SRSZ 250.412; GS 18-263.
-[^15]: SRSZ 250.511; GS 17-870.
+[^1]: GS 21-106 mit Änderung vom 18. Dezember 2007 (VzBG über die Ausländerinnen und Ausländer und zum Asylgesetz; GS 21-169a)
+[^2]: Ingress in der Fassung vom 18. Dezember 2007.
+[^3]: SRSZ 250.210 und 250.210.1; www.prison.ch/int/handbuch.html.
+[^4]: SR 321.0 und 322.2.
+[^5]: SRSZ 233.411.
+[^6]: SRSZ 250.311; GS 17-311.
+[^7]: SRSZ 250.411; GS 17-673.
+[^8]: SRSZ 250.412; GS 18-263.
+[^9]: SRSZ 250.511; GS 17-870.
+[^10]: Änderung vom 18. Dezember 2007 ist am 1. Januar 2008 (Abl 2008 33) in Kraft getreten.
