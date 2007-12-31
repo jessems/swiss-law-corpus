@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35162/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/35164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7073"
 format: "pdf"
 ---
@@ -277,7 +277,6 @@ Art. 18 *
 Kantonsbeiträge
 1 . . . . . .**
 2
-
 Der Kanton kann ausnahmsweise Beiträge an den Bau neuer öffentlicher
 Gewässerschutzanlagen leisten, wenn
 a. eine deutliche Verbesserung bezüglich des Gewässerschutzes zu erwarten ist oder an den Anlagen ein spezielles öffentliches Interesse besteht
@@ -287,9 +286,12 @@ c. die Gemeinden einen Beitrag ausrichten und die Anlage in öffentlichen
 Besitz nehmen.
 Der Beitragssatz beträgt maximal 40 Prozent der vom Kanton anerkannten
 Kosten. Das Einzelne regelt die landrätliche Verordnung.
-Art. 19 **
-......
-Art. 20 **
+3 Der Kanton leistet im Rahmen der bewilligten Budgetkredite nach Massgabe von Artikel 62 a des Bundesgesetzes und auf der Grundlage von
+Programmvereinbarungen mit dem Bund Beiträge an Massnahmen der
+Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung
+von Stoffen.
+
+Art. 19 und 20**
 ......
 Art. 21
 Förderungsmassnahmen
@@ -300,7 +302,7 @@ b. durch Beratung und Begutachtung von Projekten, die dem Gewässerschutz dienen
 ** Art. 18 Abs. 1 aufgehoben LG 2. Mai 2004 per 1. Mai 2004; Art. 19 aufgehoben LG
 2. Mai 1999 per 1. Juli 1999; Art. 20 aufgehoben LG 7. Mai 2006 per sofort
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 7
 
@@ -387,11 +389,14 @@ das Gesuch mit allen notwendigen Unterlagen vor dem 1. Mai 2004
 eingereicht worden und das Vorhaben spätestens am 31. Dezember
 2004 abgeschlossen ist.
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 70)
 Art. 2, 3, 4 Abs. 1 und 3, 5, 7, 8 Abs. 2, 8a (n), 9, 9a (n), 10, 11 Abs. 2,
 11a (n), 11b (n), 11c (n), 11d (n), 12, 13 Abs. 1, 2 und 4, 14 Abs. 1 und 3,
 15, 16 (+), 20 (+), 23 in Kraft ab sofort (RVO)
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 324)
+Art. 18 Abs. 3 (n) in Kraft ab 1. Januar 2008 (NFA)
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 9
