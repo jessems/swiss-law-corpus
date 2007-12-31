@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/20115/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -171,6 +171,8 @@ c) Zusammenarbeit mit Dritten
 1 Die Agglomeration kann mit Dritten zusammenarbeiten.
 2 Sie kann die Ausführung gewisser Aufgaben an Dritte delegieren, wenn
 die Statuten dies vorsehen.
+3 Die Kompetenzdelegationen können nach Artikel 84bis Abs. 3 GG
+eingesehen werden.
 
 Art. 14
 
@@ -179,7 +181,6 @@ a) Reglemente und Entscheide
 1 Die Agglomeration kann allgemeinverbindliche Reglemente erlassen und
 gegenüber den Mitgliedern ihres Personals und den Bürgern Verfügungen
 treffen.
-
 4
 
 Agglomerationen – G
@@ -221,24 +222,27 @@ stimmberechtigt sind.
 Art. 18
 b) Befugnisse
 1 Die Gesamtheit der Stimmbürger beschliesst über:
-a) die Aufnahme neuer Gemeinden;
-b) die Übernahme neuer wichtiger Aufgaben;
+a) die Aufnahme neuer Gemeinden, sofern ein Referendum zustande
+kommt;
+b) die Übernahme neuer wichtiger Aufgaben gemäss den Modalitäten
+nach Artikel 29;
 c) weitere Änderungen der Statuten, sofern ein Referendum zustande
 kommt;
 d) die allgemeinverbindlichen Reglemente, sofern ein Referendum
 zustande kommt;
-e) Ausgaben, die den in den Statuten festgesetzten Betrag übersteigen,
-sofern ein Referendum zustande kommt;
 5
 
 Agglomerationen – G
 
 140.2
 
+e) Ausgaben, die den in den Statuten festgesetzten Betrag übersteigen,
+sofern ein Referendum zustande kommt;
 f) Bürgschaften oder ähnliche Sicherheiten, die solche Ausgaben nach
-sich ziehen könnten;
+sich ziehen könnten, sofern ein Referendum zustande kommt;
 g) Volksinitiativen;
-h) die Auflösung der Agglomeration.
+h) die Auflösung der Agglomeration, sofern ein Referendum zustande
+kommt.
 2 Sie entscheidet durch Urnenabstimmung, die in allen Gemeinden
 gleichzeitig stattfindet.
 Art. 19
@@ -271,31 +275,37 @@ a) Er wählt die Mitglieder des Agglomerationsvorstandes, unter
 Vorbehalt von Artikel 23.
 b) Er wählt die Mitglieder der Finanzkommission, deren Zahl er
 vorgängig festsetzt.
-c) Er beschliesst den Voranschlag und genehmigt die Rechnung und den
-Rechenschaftsbericht des Agglomerationsvorstandes.
-d) Er beschliesst den Finanzplan.
+
 6
 
 Agglomerationen – G
 
 140.2
 
+bbis)Er bezeichnet die Revisionsstelle.
+c) Er beschliesst den Voranschlag und genehmigt die Rechnung und den
+Rechenschaftsbericht des Agglomerationsvorstandes.
+d) Er nimmt Kenntnis vom Finanzplan und dessen Nachführungen.
 e) Er bewilligt die Schaffung von Stellen und erlässt Vorschriften über
 das Personalwesen.
 f) Er setzt die Beiträge der Gemeinden an die Kosten der einzelnen
 Aufgaben gemäss den Statuten fest.
 g) Er schliesst gegebenenfalls Verträge über Dienstleistungen mit
 Gemeinden oder Gemeindeverbänden ab.
-h) Er beschliesst gegebenenfalls, den Stimmbürgern die Auflösung der
-Agglomeration zur Abstimmung zu unterbreiten.
+h) …
 i) Er beaufsichtigt die Verwaltung der Agglomeration.
 3 Unter Vorbehalt des Referendums hat der Agglomerationsrat zudem
 folgende Befugnisse:
 a) Er beschliesst die Investitionsausgaben und die entsprechenden
 Zusatzkredite.
+bis
+a )Er beschliesst Bürgschaften und ähnliche Sicherheiten, die solche
+Ausgaben nach sich ziehen könnten.
 b) Er beschliesst die nicht im Voranschlag vorgesehenen Ausgaben.
-c) Er beschliesst Statutenänderungen.
+c) Er beschliesst Statutenänderungen und entscheidet über den Beitritt
+neuer Mitglieder.
 d) Er verabschiedet die allgemeinverbindlichen Reglemente.
+e) Er beschliesst die Auflösung der Agglomeration.
 4 Die Statuten können dem Agglomerationsrat weitere Aufgaben zuweisen.
 Art. 22
 
@@ -310,6 +320,12 @@ b) Wahl
 Amtsperiode oder deren Rest gewählt.
 2 Die Statuten können jedoch die Volkswahl vorsehen; ist nichts anderes
 vorgesehen, so findet diese nach dem Majorzsystem statt, sofern nicht
+7
+
+Agglomerationen – G
+
+140.2
+
 mindestens 40 Personen, die im Agglomerationsperimeter in
 Gemeindeangelegenheiten stimmberechtigt sind, die Durchführung der
 Wahl nach dem Proporzsystem verlangen. Die Bestimmungen des
@@ -325,15 +341,9 @@ in
 den
 Agglomerationsvorstand gewählt, so muss es sein Amt als
 Agglomerationsrat niederlegen.
-7
-
-Agglomerationen – G
-
-140.2
-
 Art. 24
 c) Befugnisse
-1 Der Agglomerationsvorstand leitet die Agglomeration und vertritt sie
+Agglomerationsvorstand leitet die Agglomeration und vertritt sie
 nach aussen.
 2 Er bereitet die Beratungen des Agglomerationsrates vor und vollzieht
 dessen Beschlüsse.
@@ -341,6 +351,8 @@ dessen Beschlüsse.
 die Verwaltung und das Personal verantwortlich.
 4 Er nimmt zudem alle Aufgaben wahr, die das Gesetz oder die Statuten
 nicht einem anderen Organ übertragen.
+1 Der
+
 Art. 25
 Finanzkommission
 1 Die Finanzkommission setzt sich aus mindestens fünf Mitgliedern
@@ -348,6 +360,9 @@ zusammen, die vom Agglomerationsrat für eine Amtsperiode oder deren
 Rest aus seiner Mitte gewählt werden.
 2 Die Kommission wählt ihren Präsidenten und ihren Sekretär. Sie
 organisiert sich selbst.
+Art. 25a Revisionsstelle
+Die Artikel 98–98f des Gesetzes über die Gemeinden gelten sinngemäss
+für die Rechnungsprüfung der Agglomeration.
 5. KAPITEL
 Statuten
 Art. 26
@@ -355,22 +370,27 @@ Obligatorischer Inhalt
 Die Statuten bestimmen:
 a) den Namen und den Sitz der Agglomeration;
 b) die Mitgliedgemeinden;
-c) die Aufgaben;
-d) den Leistungsauftrag für jede Aufgabe;
-e) die Zahl der Agglomerationsräte jeder Gemeinde;
-f) die Bestimmungen über die Einberufung des Agglomerationsrates;
-g) die Zahl der Mitglieder des Agglomerationsvorstandes und die
-Grundzüge seiner Organisation;
-h) die finanziellen Mittel der Agglomeration;
-i) die Kriterien für die Beiträge der Gemeinden;
-j) die Höhe der dem Referendum unterstellten Ausgaben.
-
 8
 
 Agglomerationen – G
 
 140.2
 
+c)
+d)
+e)
+f)
+g)
+
+die Aufgaben;
+den Leistungsauftrag für jede Aufgabe;
+die Zahl der Agglomerationsräte jeder Gemeinde;
+die Bestimmungen über die Einberufung des Agglomerationsrates;
+die Zahl der Mitglieder des Agglomerationsvorstandes und die
+Grundzüge seiner Organisation;
+h) die finanziellen Mittel der Agglomeration;
+i) die Kriterien für die Beiträge der Gemeinden;
+j) die Höhe der dem Referendum unterstellten Ausgaben.
 Art. 27
 Fakultativer Inhalt
 Bestimmungen über die nachfolgend aufgezählten Gegenstände bedürfen
@@ -394,18 +414,6 @@ b) eine Bürgschaft oder ähnliche Sicherheiten, die eine solche Ausgabe
 nach sich ziehen könnten;
 c) ein allgemeinverbindliches Reglement;
 d) eine Statutenänderung.
-2 Die Beschlüsse nach Absatz 1 bedürfen der Mehrheit der Gemeinden und
-der stimmenden Bürger.
-3 Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung
-der politischen Rechte in Bezug auf die Initiative auf Gemeindeebene
-sinngemäss.
-Art. 29
-Obligatorisches Referendum
-1 Die Gesamtheit der Stimmbürger muss über die Aufnahme weiterer
-Gemeinden, die Übernahme neuer wichtiger Aufgaben und die Auflösung
-der Agglomeration abstimmen.
-2 Die Beschlüsse nach Absatz 1 bedürfen der Mehrheit der Gemeinden und
-der stimmenden Bürger.
 
 9
 
@@ -413,9 +421,28 @@ Agglomerationen – G
 
 140.2
 
+2 Die Beschlüsse nach Absatz 1 bedürfen der Mehrheit der Gemeinden und
+
+der stimmenden Bürger.
+3 Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung
+der politischen Rechte in Bezug auf die Initiative auf Gemeindeebene
+sinngemäss.
+Art. 29
+Obligatorisches Referendum
+1 Die Gesamtheit der Stimmbürger muss über die Übernahme neuer
+wichtiger Aufgaben der Agglomeration abstimmen.
+2 Der Beschluss muss von allen Mitgliedgemeinden und der Mehrheit der
+stimmenden Bürger angenommen werden. Artikel 110 des Gesetzes über
+die Gemeinden gilt sinngemäss. Bei der Anwendung von Artikel 110 des
+Gesetzes über die Gemeinden berücksichtigt der Staatsrat angemessen die
+bestehende Zusammenarbeit zwischen Gemeinden und die bestehenden
+Gemeindeverbände.
 Art. 30
+
 Fakultatives Referendum
+
 1 Ein Zehntel der Stimmbürger der Agglomeration oder die Gemeinderäte
+
 eines Drittels der Mitgliedgemeinden können eine Volksabstimmung über
 einen Beschluss des Agglomerationsrates verlangen, wenn dieser folgende
 Gegenstände betrifft:
@@ -425,13 +452,22 @@ b) eine Bürgschaft oder ähnliche Sicherheiten, die eine solche Ausgabe
 nach sich ziehen könnten;
 c) ein allgemeinverbindliches Reglement;
 d) eine Statutenänderung in anderen Fällen als den in Artikel 29
-vorgesehenen.
+vorgesehenen;
+e) die Aufnahme weiterer Gemeinden;
+f) die Auflösung der Agglomeration.
 2 Das Referendum kann nicht gegen einen negativen Beschluss ergriffen
 werden.
 3 Die Bestimmungen des Gesetzes über die Ausübung der politischen
 Rechte in Bezug auf das Referendum auf Gemeindeebene gelten
 sinngemäss. Die Frist für die Einreichung des Referendumsbegehrens
 beträgt jedoch 60 Tage.
+
+10
+
+Agglomerationen – G
+
+140.2
+
 7. KAPITEL
 Finanzielle Bestimmungen
 Art. 31
@@ -442,7 +478,7 @@ Rechnung.
 zwischen Aufwand und Ertrag jeder Aufgabe und Dienstleistung.
 3 Der Voranschlag wird den Mitgliedgemeinden bis zum 15. Oktober
 zugestellt.
-4 Die Rechnung wird innert sechs Monaten nach Abschluss des
+4 Die Rechnung wird innert fünf Monaten nach Abschluss des
 Rechnungsjahrs genehmigt.
 Art. 32
 Beiträge der Gemeinden
@@ -450,27 +486,28 @@ Beiträge der Gemeinden
 beteiligten Gemeinden verteilt werden.
 2 Die Statuten können je nach Aufgabe unterschiedliche Kriterien
 vorsehen.
-10
-
-Agglomerationen – G
-
-140.2
-
 Art. 33
 Finanzplan
-Die Agglomeration erstellt nach den Grundsätzen der rollenden Planung
-einen Finanzplan für die Dauer von fünf Jahren.
+Die Agglomeration erstellt einen Finanzplan über 5 Jahre. Artikel 86d des
+Gesetzes über die Gemeinden gilt sinngemäss.
 8. KAPITEL
 Ergänzendes Recht
 Art. 34
 1 Folgende Bestimmungen des Gesetzes über die Gemeinden gelten
 sinngemäss:
 a) der Artikel 7bis über die massgebliche Bevölkerungszahl;
-b) die Artikel 56 Abs. 2, 59, 64, 65 und 66 über den Gemeinderat;
+b) die Artikel 56 Abs. 2, 59, 61, 61a und 64–66 über den Gemeinderat;
 c) der Artikel 83 über die Vertretung;
 d) der Artikel 83bis über das Amtsgeheimnis;
 e) der Artikel 83ter über die Haftung;
 f) der Artikel 84 über die Reglemente;
+
+11
+
+Agglomerationen – G
+
+140.2
+
 g) die Artikel 85 und 86 über die Zwangsmittel;
 h) die Artikel 87, 88, Abs. 4 ausgenommen, und 95, Abs. 4
 ausgenommen, über den Voranschlag und die Rechnung;
@@ -479,6 +516,8 @@ j) der Artikel 92 über die Vermögensanlagen;
 k) der Artikel 93 über die Schuldentilgung;
 l) die Artikel 97, Abs. 1 Bst. d ausgenommen, und 97bis über die
 Finanzkommission;
+bis
+l ) die Artikel 98–98f über die Revisionsstelle;
 m) der Artikel 99 über die Arbeiten und Lieferungen;
 n) der Artikel 103 über das Archiv;
 o) der Artikel 103bis über das Einsichtsrecht;
@@ -489,33 +528,29 @@ folgende Bestimmungen des Gesetzes über die Gemeinden sinngemäss:
 a) die Artikel 16, 17 und 117 Abs. 1 und 3 über die Beratungen;
 b) der Artikel 18 Abs. 1, 2 und 4 über die Beschlussfassung;
 c) der Artikel 19 über die Wahlen;
-11
-
-Agglomerationen – G
-
-d)
-e)
-f)
-g)
-h)
-i)
-
-140.2
-
-der Artikel 22 über das Protokoll;
-die Artikel 62 und 63 über die Sitzungen des Gemeinderates;
-der Artikel 67 über die Kommissionen;
-die Artikel 69–76 über das Gemeindepersonal;
-der Artikel 90 über die unvorhersehbaren und dringlichen Ausgaben;
-der Artikel 91 über die Kompetenz des Gemeinderates im Bereich der
+d) der Artikel 22 über das Protokoll;
+dbis)der Artikel 29a über die Vereidigung der Generalratsmitglieder;
+e) die Artikel 57, 58, 62 und 63 über den Gemeinderat;
+f) die Artikel 15bis und 67 über die Kommissionen;
+g) die Artikel 69–76 über das Gemeindepersonal;
+h) der Artikel 90 über die unvorhersehbaren und dringlichen Ausgaben;
+i) der Artikel 91 über die Kompetenz des Gemeinderates im Bereich der
 Ausgaben.
-
 9. KAPITEL
 Oberaufsicht des Staates
 Art. 35
 Grundsatz
 1 Die Agglomeration untersteht der Oberaufsicht des Staates.
-2 Umfasst die Agglomeration Gemeinden aus mehreren Bezirken, so
+
+12
+
+Agglomerationen – G
+
+140.2
+
+2
+
+Umfasst die Agglomeration Gemeinden aus mehreren Bezirken, so
 bezeichnet der Staatsrat den zuständigen Oberamtmann im Beschluss über
 die Genehmigung der Statuten (Art. 8). Der zuständige Oberamtmann hört
 vor Aufsichtsentscheiden die Oberamtmänner der anderen Bezirke an.
@@ -537,18 +572,11 @@ Genehmigung
 des Staatsrates, die gegebenenfalls vor der Volksabstimmung erfolgt.
 2 Der betroffene Oberamtmann bzw. die betroffenen Oberamtmänner
 nehmen zu diesen Geschäften Stellung.
-
-12
-
-Agglomerationen – G
-
-140.2
-
 10. KAPITEL
 Beitritt, Austritt und Auflösung
 Art. 38
 Beitritt neuer Gemeinden
-1 Die Agglomeration schliesst mit der bzw. den interessierten Gemeinden
+Die Agglomeration schliesst mit der bzw. den interessierten Gemeinden
 einen Vertrag ab, der die Beitrittsbedingungen regelt.
 2 Der Agglomerationsrat beschliesst die durch den Beitritt bedingten
 Statutenänderungen, unter Vorbehalt der Absätze 3 und 4.
@@ -556,19 +584,24 @@ Statutenänderungen, unter Vorbehalt der Absätze 3 und 4.
 Generalrat jeder beitrittswilligen Gemeinde genehmigt werden.
 4 Der
 Beitrittsvertrag und die Statutenänderungen werden den
-Stimmbürgern der Agglomeration gemäss den Artikeln 18 und 29 zur
-Abstimmung unterbreitet.
+Stimmbürgern der Agglomeration zur Abstimmung unterbreitet, wenn das
+Referendum verlangt wird (Art. 18 und 30).
+1
+
+13
+
+Agglomerationen – G
+
+140.2
+
 Art. 39
 Austritt
 Eine Gemeinde kann nur aus der Agglomeration austreten, wenn der
 Fortbestand der Agglomeration und die Erfüllung ihrer Aufgaben dadurch
 nicht übermässig erschwert werden.
 Art. 40
-
 Auflösung
-
 1 Die Auflösung der Agglomeration bedarf einer Urnenabstimmung. Die
-
 Agglomeration wird aufgelöst, wenn der Auflösungsbeschluss von der
 Mehrheit der Gemeinden und der stimmenden Bürger angenommen wird.
 2 Der Artikel 129 des Gesetzes über die Gemeinden gilt sinngemäss.
@@ -580,24 +613,30 @@ Entscheide des Agglomerationsvorstandes
 unterstellten Organs, der einen Bürger oder ein Mitglied des Personals der
 Agglomeration betrifft, kann innert 30 Tagen mit Einsprache an den
 Agglomerationsvorstand angefochten werden.
-2
-Die Einspracheentscheide können mit Beschwerde an das
-Verwaltungsgericht angefochten werden.
+2 Die Einspracheentscheide können mit Beschwerde an das Kantonsgericht
+angefochten werden.
 3 Die Einsprache oder die Beschwerde kann von den Bürgern oder den
 Mitgliedern des Personals der Agglomeration erhoben werden.
-13
+Art. 42
+Beschlüsse des Agglomerationsrates
+Jeder Beschluss des Agglomerationsrates kann innert 30 Tagen seit
+Ablauf der Frist für die Erstellung des Protokolls mit Beschwerde an das
+Kantonsgericht angefochten werden.
+2 Beschwerdeberechtigt sind die Mitglieder des Agglomerationsrates und
+des Agglomerationsvorstandes.
+1
+
+Art. 42a Beschwerde eines Mitglieds des Agglomerationsvorstandes
+Artikel 153a des Gesetzes über die Gemeinden gilt sinngemäss für
+Entscheide, die gegen ein Mitglied des Agglomerationsvorstandes gefasst
+werden. Beschwerdeinstanz ist jedoch das Kantonsgericht.
+
+14
 
 Agglomerationen – G
 
 140.2
 
-Art. 42
-Beschlüsse des Agglomerationsrates
-1 Jeder Beschluss des Agglomerationsrates kann innert 30 Tagen seit
-Ablauf der Frist für die Erstellung des Protokolls mit Beschwerde an das
-Verwaltungsgericht angefochten werden.
-2 Beschwerdeberechtigt sind die Mitglieder des Agglomerationsrates und
-des Agglomerationsvorstandes.
 12. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 43
@@ -620,4 +659,4 @@ Vollzug und Inkrafttreten
 2 Er bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 9.1.1996).
 
-14
+15
