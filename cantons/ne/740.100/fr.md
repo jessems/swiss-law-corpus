@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/59083/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les subventions sur l'énergie
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -199,6 +199,7 @@ particulières et peut refuser la subvention.
 
 Si une nouvelle installation de chauffage au bois ou de capteurs solaires
 thermiques est prévue dans un bâtiment existant particulièrement mal isolé, le
+
 6)
 
 2
@@ -314,17 +315,23 @@ Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
+Disposition transitoire à la modification du 28 novembre 20078)
+Les demandes de subventions déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
 7)
+8)
 
 4
 
 FO 2006 N° 98
+FO 2007 N° 91
 
 740.100
 ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-8
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 2007 )
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 20089)
 SELON MODELE HARMONISE DES CANTONS
 BATIMENTS
 Critères
@@ -348,110 +355,105 @@ propriétaires existants rénovés
 –
 
 Villas individuelles:
-7000 francs (forfait)
+7.000 francs (forfait)
 
 –
 
 Villas jumelées ou en
 chaînettes:
 30 francs/m2 SRE
-2
-
-max. 180 m par unité
+max. 180 m2 par unité
 d'habitation
 
-INSTALLATIONS
-Dans des bâtiments
-existants
-
-Exigences sur les composants remplies
-(par ex. label de qualité Energie-bois Suisse et SPF,
-garantie de performance SuisseEnergie…)
-Chauffage central automatique au bois
-jusqu’à 70 kW
 –
-–
-
-Nouv. inst. <20 kW: 3000 francs (forfait)
-Nouv. inst. >20 kW 1000 francs + 100 francs/kW
-
-–
-
-Remplacement:
 
 Habitat collectif:
 2
 
 30 francs/m SRE
 max. 130 m2 par logement
-max. 800 m2 par immeuble
-Taxe d'attribution du label:
-offerte par le canton
-Les cas des lotissements sont
-réservés
+max. 800 m2 par
+immeuble
 
-400 francs + 40 francs/kW
-
-2
-
-max. 50 W/m SRE pour bât. postérieur à 1980
-2
-max. 70 W/m SRE pour bât. antérieur à 1980
-Chauffage automatique au bois de plus de 70 kW
-–
-–
-
-Nouvelle installation: 100 francs /MWh*a
-Remplacement:
-40 francs /MWh*a
-
-Réseau de chaleur à distance au bois
-–
-
-–
+INSTALLATIONS
+Dans des bâtiments
+existants
 
 Pour des réseaux de chaleur
 à distance
 
-Nouveaux ou
-extensions:
-
-40 francs /MWh*a
-
-Capteurs solaires de 3 à 30 m2 de surface
-d’absorption
+Exigences sur les composants remplies
+(par ex. label de qualité Energie-bois Suisse et SPF,
+garantie de performance SuisseEnergie…)
+Chauffage central automatique au bois
+jusqu’à 70 kW
+– Nouv. inst. <20 kW: 3000 francs (forfait minimum)
+– Nouv. inst. >20 kW 700 francs + 100 francs/kW
+– Remplacement:
+280 francs + 40 francs/kW
+2
+max. 50 W/m SRE pour bât. postérieur à 1980
+max. 70 W/m2 SRE pour bât. antérieur à 1980
+Chauffage automatique au bois de plus de 70 kW
+– Les 200 premiers MWh/a:
+75 ou 150 francs/MWh*a
 –
 
-Habitat individuel:
-
-2000 francs (forfait)
+Dès le 201e MWh/a, par MWh/a suppl.:
+55 ou 70 francs/MWh*a
 
 –
 
-Habitat collectif:
-2
-Capteurs tubulaires: 1000 francs + 200 francs/m
-2
-Capteurs plats vitrés:1000 francs + 150 francs/m
-Capteurs plats non
-vitrés, sélectifs:
-1000 francs + 100 francs/m2
-2
+Dès le 401e MWh/a, par MWh/a suppl.:
+45 ou 55 francs/MWh*a
 
-Max. 8m par unité d'habitation
-En cas de remplacement: 50% des valeurs.
+–
+
+Dès le 1001e MWh/a, par MWh/a suppl.:
+5 francs/MWh*a
+
+En cas de remplacement: 40% des valeurs
+Les valeurs minimales s'appliquent aux installations
+qui ne respectent pas les exigences de l'OPAIR pour
+2012
+
+Les cas des lotissements sont Les valeurs maximales s'appliquent aux installations
+réservés
+qui respectent les exigences de l'OPAIR pour 2012
+Emolument d'attribution du
+label:
+A payer par les requérants
+selon les tarifs du règlement
+MINERGIE
 
 Facteurs
 cantonaux
 
-8)
+9)
+
+Réseau de chaleur à distance au bois
+– Nouveaux ou
+extensions:
+30 francs /MWh*a
+Capteurs solaires de 3 à 30 m2 de surface
+d’absorption
+– Habitat individuel: 1500 francs (forfait)
+– Habitat collectif: (le forfait est le minimum)
+Capteurs tubulaires: 750 francs + 150 francs/m2
+2
+Capteurs plats vitrés: 500 francs + 100 francs/m
+Capteurs plats non
+vitrés, sélectifs:
+500 francs + 75 francs/m2
+2
+Max. 7m par unité d'habitation
 
 Dans le cadre du modèle de promotion harmonisé des cantons, le canton de Neuchâtel
-subventionne environ 20% des surcoûts par rapport à des systèmes conventionnels. Le
-60% constitue une limite maximale ne pouvant en aucun cas être dépassée. Les
+subventionne de 10 à 20% des surcoûts par rapport à des systèmes conventionnels.
+Le 60% constitue une limite maximale ne pouvant en aucun cas être dépassée. Les
 subventions supérieures à 100.000 francs sont examinées indépendamment des tarifs
 ci-dessus.
 
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 
 5
