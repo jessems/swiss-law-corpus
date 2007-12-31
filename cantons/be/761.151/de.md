@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.151"
 title: "Verordnung über die Strassensignalisation"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/106515/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20251"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Verordnung
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 86 Absätze 2 und 3 des Gesetzes vom 2. Februar 1964 über Bau und Unterhalt der
 Strassen (Strassenbaugesetz, SBG [BSG 732.11]), sowie Artikel 4 des Kantonalen
-Strassenverkehrsgesetzes vom 4. März 1973 (KSVG) [Aufgehoben durch Kantonales
-Strassenverkehrsgesetz vom 27. 3. 2006, BSG 761.11],
+Strassenverkehrsgesetzes vom 4. März 1973 (KSVG [Aufgehoben durch Kantonales Strassenverkehrsgesetz
+vom 27. 3. 2006, BSG 761.11]),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -55,13 +55,14 @@ ermächtigt, erteilt das Tiefbauamt die erforderlichen Weisungen. Vorbehalten bl
 Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0]).
 Art. 5
 2. Ortspolizeibehörde
-1 Die zuständige Ortspolizeibehörde erlässt die erforderlichen Verkehrsmassnahmen auf den
+1 Die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] erlässt die erforderlichen
 
-Gemeindestrassen. Sie trifft auf öffentlichen Strassen privater Eigentümerinnen oder Eigentümer nach
-Anhören der Eigentümerinnen oder Eigentümer die für die Sicherheit des Verkehrs erforderlichen
-Massnahmen. In folgenden Fällen bedürfen die Verfügungen der Zustimmung des Tiefbauamts, sofern es
-sich nicht um kurzfristige Massnahmen handelt, die längstens 60 Tage beibehalten werden sollen:
+Verkehrsmassnahmen auf den Gemeindestrassen. Sie trifft auf öffentlichen Strassen privater
+Eigentümerinnen oder Eigentümer nach Anhören der Eigentümerinnen oder Eigentümer die für die
+Sicherheit des Verkehrs erforderlichen Massnahmen. In folgenden Fällen bedürfen die Verfügungen der
+Zustimmung des Tiefbauamts, sofern es sich nicht um kurzfristige Massnahmen handelt, die längstens 60
 
+Tage beibehalten werden sollen:
 a
 
 Regelung der Vortrittsverhältnisse,
@@ -82,14 +83,14 @@ e
 
 Markierung von Parkfeldern auf Hauptstrassen.
 
-2 Die Ortspolizeibehörden sind auf ihrem Gemeindegebiet, einschliesslich Kantonsstrassenstrecken, die
+2 Die Gemeindebehörden [Fassung vom 17. 10. 2007] sind auf ihrem Gemeindegebiet, einschliesslich
 
-innerhalb der Ortschaftstafeln liegen, zuständig für das Anordnen und das Anbringen der Wegweisung zu
-wichtigen örtlichen Verkehrspunkten sowie für die örtliche Parkplatz- und Betriebswegweisung. Bei der
-Bewilligung von Betriebswegweisern an Kantonsstrassen sind die Grundsätze der Signalisation,
-namentlich das Vorliegen eines öffentlichen Interesses an der Signalisation, besonders zu beachten. Einer
-zonen- oder quartierbezogenen Sammelwegweisung ist in der Regel gegenüber der Kennzeichnung
-einzelner Betriebe der Vorzug zu geben.
+Kantonsstrassenstrecken, die innerhalb der Ortschaftstafeln liegen, zuständig für das Anordnen und das
+Anbringen der Wegweisung zu wichtigen örtlichen Verkehrspunkten sowie für die örtliche Parkplatz- und
+Betriebswegweisung. Bei der Bewilligung von Betriebswegweisern an Kantonsstrassen sind die
+Grundsätze der Signalisation, namentlich das Vorliegen eines öffentlichen Interesses an der Signalisation,
+besonders zu beachten. Einer zonen- oder quartierbezogenen Sammelwegweisung ist in der Regel
+gegenüber der Kennzeichnung einzelner Betriebe der Vorzug zu geben.
 Art. 6
 3. Privatstrassen
 Zur Sicherung des Verkehrs auf der öffentlichen Strasse können Verkehrsmassnahmen auch auf
@@ -97,9 +98,10 @@ Einmündungen von Privatstrassen durch die gemäss Artikel 4 und 5 zuständige B
 werden.
 Art. 7
 4. Besondere Fälle
-Vorbehalten bleiben in allen Fällen die Befugnisse der Verkehrspolizei sowie der Strassenbau- und
-Ortspolizeibehörden. Namentlich die Bezeichnung der Kantonsstrassenstrecken mit eingeschränktem
-Winterdienst obliegt den zuständigen Kreisoberingenieuren.
+Vorbehalten bleiben in allen Fällen die Befugnisse der Verkehrspolizei sowie der Strassenbaubehörden
+und der zuständigen Gemeindebehörden [Fassung vom 17. 10. 2007] . Namentlich die Bezeichnung der
+Kantonsstrassenstrecken mit eingeschränktem Winterdienst obliegt den zuständigen
+Kreisoberingenieuren.
 Art. 8
 Motorfahrzeugfreie Tage
 1. Bewilligungspflicht
@@ -132,6 +134,7 @@ Ausnahmebewilligungen
 1 Das Befahren von ganz oder teilweise gesperrten öffentlichen Strassen sowie Ausnahmen von andern
 
 örtlichen Beschränkungen und Anordnungen können in Einzelfällen bewilligt werden. Die
+
 Strasseneigentümerin oder der Strasseneigentümer ist in der Regel anzuhören.
 2 Zuständig zur Erteilung der Bewilligung ist die Behörde, welche die Verkehrsmassnahme verfügt hat.
 
@@ -157,11 +160,11 @@ Ermächtigung angebracht. Vorbehalten bleibt Artikel 14.
 2 Die vorübergehende Wegweisung anlässlich von Veranstaltungen, Erntedirektverkäufen und
 
 dergleichen ist auf allen Strassen, mit Ausnahme der Nationalstrassen und Autobahnen, Sache der
-zuständigen Ortspolizeibehörde.
+zuständigen Gemeindebehörde [Fassung vom 17. 10. 2007] .
 3 Die Pflicht zum Anbringen von Signalen in Ausführung bestehender gesetzlicher Vorschriften obliegt auf
 
 den Kantonstrassen dem Tiefbauamt, auf den übrigen öffentlichen Strassen der zuständigen
-Ortspolizeibehörde.
+Gemeindebehörde [Fassung vom 17. 10. 2007] .
 Art. 14
 Anbringung durch Private
 1 Sind Private ermächtigt, Signale anzubringen, so kann die zuständige Behörde Weisungen in Bezug auf
@@ -170,8 +173,9 @@ die Art und Weise der Anbringung der Signale erlassen.
 2 Sind Verbände des Strassenverkehrs oder andere Organisationen ermächtigt, Signale anzubringen,
 
 bedarf der Plan der Genehmigung des Tiefbauamts.
-3 Die zuständige Ortspolizeibehörde erteilt Weisungen zur Signalisation auf privaten Strassen.
+3 Die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] erteilt Weisungen zur Signalisation auf
 
+privaten Strassen.
 Art. 15
 Baustellen
 1 Baustellen sind gemäss den bundesrechtlichen Vorschriften und Weisungen zu kennzeichnen,
@@ -188,6 +192,7 @@ Unterhalt
 Die für die Signalisation zuständigen Behörden oder Privaten sind für den zweckmässigen Unterhalt
 verantwortlich.
 Art. 17
+
 Anschaffungs- und Unterhaltskosten
 1. Grundsatz
 1 Die Kosten der Anschaffung und des Unterhalts der Signale trägt in der Regel die Eigentümerin oder der
@@ -249,10 +254,12 @@ umleiten. Sie stellen auch die erforderlichen Signale auf.
 2 Verkehrsmassnahmen, die länger als acht Tage beibehalten werden sollen, müssen durch die
 
 zuständige Behörde (Artikel 4 oder 5) genehmigt werden.
-3 Die Verkehrsregelung in den Ortschaften obliegt den Ortspolizeibehörden.
+
+3 Die Verkehrsregelung in den Ortschaften obliegt den zuständigen Gemeindebehörden [Fassung vom 17.
+
+10. 2007].
 
 4. Benutzung der öffentlichen Strassen
-
 Art. 23
 Schlittelwege
 Die für Verkehrsmassnahmen zuständige Behörde kann bestimmte Strassen als Schlittelwege
@@ -275,6 +282,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 20.10.2004 V
 BAG 04–87, in Kraft am 1. 1. 2005
-Änderung
+Änderungen
 17.5.2006 V
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
