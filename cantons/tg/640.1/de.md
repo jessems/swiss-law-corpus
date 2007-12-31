@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.1"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/90785/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18285"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Gegenrechtsvereinbarungen
 1) In Kraft gesetzt auf den 1. Januar 1993.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
 1
 
@@ -104,7 +104,7 @@ Heilzwecken begründet keinen steuerlichen Wohnsitz.
 
 2
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -160,7 +160,7 @@ Anknüpfung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
 3
 
@@ -218,7 +218,7 @@ Doppelbesteuerung ausgeschieden.
 
 4
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -226,10 +226,14 @@ Staats- und Gemeindesteuern - G
 1
 Einkommen sowie Vermögen von Ehegatten in rechtlich und tatsächlich
 ungetrennter Ehe werden ohne Rücksicht auf den Güterstand zusammengerechnet.
-1)2 Einkommen und Vermögen von Kindern unter elterlicher Sorge werden
+1)1bis Einkommen und Vermögen von Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, werden zusammengerechnet. Die Stellung eingetragener Partnerinnen oder Partner
+entspricht in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch
+bezüglich der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung der
+eingetragenen Partnerschaft.
+2)2 Einkommen und Vermögen von Kindern unter elterlicher Sorge werden
 bis zum Beginn der Steuerperiode, in der sie mündig werden, dem Inhaber
 der elterlichen Sorge zugerechnet. Für ihr Erwerbs- oder Ersatzeinkommen werden die Kinder jedoch selbständig besteuert.
-1)3 Üben Eltern, die nicht zusammen veranlagt werden, die elterliche
+2)3 Üben Eltern, die nicht zusammen veranlagt werden, die elterliche
 Sorge gemeinsam aus, versteuert derjenige Elternteil das Einkommen und
 Vermögen des Kindes, dem der Kinderabzug gemäss § 36 Absatz 2 Ziffer
 1 zusteht.
@@ -243,10 +247,51 @@ Personen geltenden Regeln besteuert.
 1
 
 § 14
-1
 Ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit, die kraft wirtschaftlicher
 Zugehörigkeit steuerpflichtig sind, entrichten ihre Steuern nach den für
 die juristischen Personen geltenden Bestimmungen.
+
+640.1
+
+Ehegatten;
+eingetragene
+Partnerinnen oder
+Partner; Kinder
+unter elterlicher
+Sorge
+
+Erbengemeinschaften,
+Personengesellschaften
+
+Ausländische
+Handelsgesellschaften und
+andere Personengesamtheiten
+ohne juristische
+Persönlichkeit
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+5
+
+640.1
+
+Steuernachfolge
+
+Mithaftung des
+Ehegatten und
+der Kinder
+
+Mithaftung von
+anderen Personen
+
+Staats- und Gemeindesteuern - G
+
 § 15
 1
 Stirbt der Steuerpflichtige, treten die Erben in seine Rechte und Pflichten
@@ -258,43 +303,11 @@ Höhe ihres Erbteils unter Einschluss der Vorempfänge.
 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den
 er aufgrund ehelichen Güterrechtes nach schweizerischem Recht vom
 Vorschlag oder Gesamtgut über den gesetzlichen Anteil hinaus erhält.
-
-640.1
-
-Ehegatten,
-Kinder unter
-elterlicher Sorge
-
-Erbengemeinschaften,
-Personengesellschaften
-
-Ausländische
-Handelsgesellschaften und
-andere Personengesamtheiten
-ohne juristische
-Persönlichkeit
-
-Steuernachfolge
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2007
-
-5
-
-640.1
-
-Mithaftung des
-Ehegatten und
-der Kinder
-
-Mithaftung von
-anderen Personen
-
-Staats- und Gemeindesteuern - G
-
+1)4 Die überlebenden eingetragenen Partnerinnen oder Partner haften mit
+ihrem Erbteil und dem Betrag, den sie aufgrund einer vermögensrechtlichen Regelung im Sinne von Artikel 25 Absatz 1 des
+Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare 2) erhalten haben.
 § 16
-1)1 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe haften solidarisch für die Gesamtsteuer. Ferner haften sie solidarisch für denjenigen
+3)1 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe haften solidarisch für die Gesamtsteuer. Ferner haften sie solidarisch für denjenigen
 Teil an der Gesamtsteuer, der auf das Einkommen und Vermögen der
 Kinder entfällt.
 2
@@ -302,7 +315,7 @@ Jeder Ehegatte haftet nur für seinen Anteil an der Gesamtsteuer, wenn
 der eine von ihnen zahlungsunfähig ist.
 3
 Bei rechtlicher oder tatsächlicher Trennung der Ehe entfällt die Solidarhaftung für alle noch offenen Steuerschulden.
-1)4 Die unter elterlicher Sorge stehenden Kinder haften bis zum Betrag des
+3)4 Die unter elterlicher Sorge stehenden Kinder haften bis zum Betrag des
 auf sie entfallenden Anteils an der Gesamtsteuer solidarisch.
 § 17
 1
@@ -310,7 +323,25 @@ Mit dem Steuerpflichtigen haften solidarisch:
 1. die in der Schweiz wohnenden Teilhaber einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft bis zum Betrag ihrer
 Gesellschaftsanteile für die Steuern der im Ausland wohnenden
 Teilhaber;
-2. die Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) SR 211.231
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+6
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
+2.
+
+die Personen, die Geschäftsbetriebe oder Betriebsstätten im Kanton
 auflösen oder im Kanton gelegene Grundstücke oder durch solche
 gesicherte Forderungen veräussern oder verwerten, bis zum Betrag
 des Reinerlöses, wenn der Steuerpflichtige keinen steuerrechtlichen
@@ -325,16 +356,7 @@ die Beteiligten unbeschränkt und solidarisch.
 1)3 Mit dem Steuernachfolger haften für die Steuer des Erblassers solidarisch der Erbschaftsverwalter und der Willensvollstrecker bis zum Betrag, der nach dem Stand des Nachlassvermögens im Zeitpunkt des Todes
 auf die Steuer entfällt. Die Haftung entfällt, wenn der Haftende nachweist,
 dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-6
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-§ 17a 1)
+§ 17a 2)
 1
 Natürliche Personen, die erstmals oder nach mindestens zehnjähriger
 Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt in der
@@ -358,7 +380,24 @@ Einschluss der durch Grundpfand gesicherten Forderungen, und von
 dessen Erträgen;
 4. der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen
 Rechte und von deren Erträgen;
-5. der Ruhegehälter, Renten und Pensionen, die aus schweizerischen
+
+Besteuerung nach
+dem Aufwand
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+7
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+5.
+
+der Ruhegehälter, Renten und Pensionen, die aus schweizerischen
 Quellen fliessen;
 6. der Einkünfte, für die der Steuerpflichtige aufgrund eines von der
 Schweiz abgeschlossenen Doppelbesteuerungsabkommens gänzliche
@@ -371,21 +410,6 @@ Entlastung von den Steuern eines ausländischen Staates zu ermöglichen,
 mit dem die Schweiz ein Doppelbesteuerungsabkommen abgeschlossen
 hat.
 
-640.1
-
-Besteuerung nach
-dem Aufwand
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-7
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
 II. Einkommenssteuer
 A. Steuerbare Einkünfte
 Grundsatz
@@ -395,6 +419,8 @@ Erwerbstätigkeit
 
 Selbständige
 Erwerbstätigkeit
+
+8
 
 § 18
 1
@@ -414,6 +440,13 @@ aus freiberuflicher sowie jeder anderen selbständigen Erwerbstätigkeit.
 Zu den Einkünften aus selbständiger Erwerbstätigkeit zählen auch:
 1. Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger
 Aufwertung von Geschäftsvermögen;
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
 2. 1) Kapitalgewinne aus der Überführung von Geschäftsvermögen in das
 Privatvermögen oder in ausländische Betriebe oder Betriebsstätten.
 2)3 Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder
@@ -423,18 +456,15 @@ einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentümer sie
 im Zeitpunkt des Erwerbs zum Geschäftsvermögen erklärt.
 3)4 Gewinne auf Grundstücken sind nur in dem Ausmass steuerbar, als
 Abschreibungen zugelassen worden sind.
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-8
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-§ 21 1)
+§ 20a 4)
+1
+Die Verpachtung eines Geschäftsbetriebs gilt nur auf Antrag der
+steuerpflichtigen Person als Überführung in das Privatvermögen.
+2
+Wird bei einer Erbteilung der Geschäftsbetrieb nicht von allen Erben
+fortgeführt, so wird die Besteuerung der stillen Reserven auf Gesuch der
+den Betrieb übernehmenden Erben bis zur späteren Realisierung aufgeschoben, soweit diese die bisherigen für die Einkommenssteuer massgebenden Werte übernehmen.
+§ 21 5)
 1
 Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der
 Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
@@ -444,15 +474,45 @@ Personenunternehmung;
 juristische Person;
 3. beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen im Sinne von § 79 Absatz 1 oder
 von fusionsähnlichen Zusammenschlüssen.
+
+Aufschubstatbestände
+
+Umstrukturierungen
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+4) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+5) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+9
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 2
 Bei einer Umstrukturierung nach Absatz 1 Ziffer 2 werden die übertragenen stillen Reserven im Verfahren nach den §§ 204 bis 206 nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über
 dem übertragenen steuerlichen Eigenkapital liegenden Preis veräussert
 werden; die juristische Person kann in diesem Fall entsprechende, als
 Gewinn versteuerte stille Reserven geltend machen.
+
+Einkünfte aus
+beweglichem
+Vermögen;
+Grundsatz
+
+Besondere Fälle
+
 § 22
 Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 1. Zinsen aus Guthaben;
-2. 2) Ausbezahlte Erträge aus rückkaufsfähigen Kapitalversicherungen mit
+2. 1) Ausbezahlte Erträge aus rückkaufsfähigen Kapitalversicherungen mit
 Einmalprämie im Erlebensfall oder bei Rückkauf, ausser wenn diese
 Kapitalversicherungen der Vorsorge dienen. Als der Vorsorge dienend
 gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60.
@@ -461,27 +521,7 @@ Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres
 begründet wurde. In diesem Fall ist die Leistung steuerfrei;
 3. Einkünfte des Inhabers aus der Veräusserung oder Rückzahlung von
 Obligationen mit Einmalverzinsung;
-
-640.1
-
-Umstrukturierungen
-
-Einkünfte aus
-beweglichem
-Vermögen
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-1/2007
-
-9
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-4. 1) Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
+4. 2) Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
 Vorteile aus Beteiligungen aller Art einschliesslich Gratisaktien,
 Gratisnennwerterhöhungen und dergleichen. Ein bei der Rückgabe
 von Beteiligungsrechten im Sinne von Artikel 4a des Bundesgesetzes
@@ -492,46 +532,89 @@ Nutzung beweglicher Sachen oder nutzbarer Rechte;
 6. Einkünfte aus Anteilen an Anlagefonds, soweit deren Gesamterträge
 gemäss § 67 Absatz 3 die Erträge aus direktem Grundbesitz übersteigen;
 7. Einkünfte aus immateriellen Gütern.
+§ 22a 3)
+1
+Als Ertrag aus beweglichem Vermögen im Sinne von § 22 Ziffer 4 gilt
+auch:
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+10
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
+1.
+
+der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder
+Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen
+einer anderen natürlichen oder einer juristischen Person, soweit
+innert fünf Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die
+im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich
+ausschüttungsfähig war. Dies gilt sinngemäss auch, wenn innert fünf
+Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent
+verkauft werden. Die ausgeschüttete Substanz wird beim Verkäufer
+gegebenenfalls im Verfahren nach den §§ 204 Absatz 1, 205 und 206
+nachträglich besteuert;
+2. der Erlös aus der Übertragung einer Beteiligung von mindestens
+5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft
+oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen
+Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die
+gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen
+Beteiligung übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+2
+Mitwirkung im Sinne von Absatz 1 Ziffer 1 liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt
+werden.
+§ 23
+Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
+1. alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder
+sonstiger Nutzung;
+
+1
+
+1/2008
 
 Einkünfte aus
 unbeweglichem
 Vermögen
 
-§ 23
-1
-Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
-1. alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder
-sonstiger Nutzung;
-2. 2) der Mietwert von Liegenschaften oder Liegenschaftsteilen, die dem
+11
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+2. 1) der Mietwert von Liegenschaften oder Liegenschaftsteilen, die dem
 Steuerpflichtigen aufgrund von Eigentum oder eines unentgeltlichen
 Nutzungsrechtes für den Eigengebrauch zur Verfügung stehen; die
 unterpreisliche Vermietung an eine nahestehende Person ist dem
 Eigengebrauch gleichgestellt;
 3. Einkünfte aus Baurecht;
 4. Einkünfte aus der Ausbeutung von Kies, Sand oder anderen Bestandteilen des Bodens.
-3)2 Der Mietwert von am Wohnsitz selbstgenutztem Wohneigentum ist
+2)2 Der Mietwert von am Wohnsitz selbstgenutztem Wohneigentum ist
 aufgrund der ortsüblichen Verhältnisse und tatsächlichen Nutzung festzulegen.
-3)3 Zur Bildung und Förderung von am Wohnsitz selbstgenutztem Wohneigentum und zur Begünstigung der Selbstvorsorge wird von dem gemäss
+2)3 Zur Bildung und Förderung von am Wohnsitz selbstgenutztem Wohneigentum und zur Begünstigung der Selbstvorsorge wird von dem gemäss
 Absatz 2 festgelegten Mietwert ein Abzug von 40 Prozent vorgenommen.
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-3) Fassung gemäss G vom 12. Mai 1997, in Kraft gesetzt auf den 1. Januar 1999.
+Einkünfte
+aus Vorsorge
 
-10
+Übrige Einkünfte
 
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-§ 24 1)
+§ 24 3)
 1
 Steuerbar sind alle Einkünfte aus Alters-, Hinterlassenen- und Invalidenversicherung, aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge, mit Einschluss der Kapitalabfindungen und Rückzahlungen von Einlagen, Prämien und Beiträgen.
 2
 Als Einkünfte aus beruflicher Vorsorge gelten insbesondere Leistungen
 aus Vorsorgekassen, aus Spar- oder Gruppenversicherungen sowie aus
 Freizügigkeitspolicen.
-2)3 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent
+4)3 Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 Prozent
 steuerbar. Bei Rückkauf einer Leibrentenversicherung während der
 Aufschubzeit wird lediglich die Differenz zwischen den Prämien und dem
 Rückzahlungsbetrag nach § 22 Ziffer 1 besteuert, sofern der Pflichtige
@@ -544,20 +627,26 @@ Steuerbar sind zudem:
 1. alle sonstigen Einkünfte, soweit sie an die Stelle der Einkünfte aus
 Erwerbstätigkeit treten;
 2. Entschädigungen für Aufgabe oder Nichtausübung einer Tätigkeit;
-3. Entschädigung für Nichtausübung eines Rechtes;
-4. Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen;
-5. 2) periodische Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie
-Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen
-Sorge stehenden Kinder erhält;
-6. 1) einmalige oder wiederkehrende Zahlungen bei Tod sowie für
-bleibende körperliche oder gesundheitliche Nachteile.
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 12. Mai 1997, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+4) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+12
+
+1/2008
+
+Staats- und Gemeindesteuern - G
 
 640.1
 
-Einkünfte
-aus Vorsorge
-
-Übrige Einkünfte
+3. Entschädigung für Nichtausübung eines Rechtes;
+4. Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen;
+5. 1) periodische Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie
+Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen
+Sorge stehenden Kinder erhält;
+6. 2) einmalige oder wiederkehrende Zahlungen bei Tod sowie für
+bleibende körperliche oder gesundheitliche Nachteile.
 
 B. Steuerfreie Einkünfte
 § 26
@@ -565,62 +654,59 @@ Steuerfrei sind:
 01. Vermögensanfälle infolge Erbschaft, Vermächtnis, Schenkung oder
 güterrechtlicher Auseinandersetzung;
 0
+2. 2)Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von
+Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn
+sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung
+der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice
+verwendet;
+03. 2)Vermögensanfälle aus rückkaufsfähiger privater Kapitalversicherung,
+ausgenommen aus Freizügigkeitspolicen; vorbehalten bleibt § 22 Ziffer 2;
+04. 2)Erlöse aus Bezugsrechten, die zum Privatvermögen des Steuerpflichtigen gehören;
+05. Kapitalgewinne aus Veräusserung von beweglichem Privatvermögen;
+06. 2)Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
+07. Leistungen der Sozialhilfe aus öffentlichen oder privaten Mitteln;
+08. Leistungen aus familienrechtlicher Verpflichtung mit Ausnahme von
+Unterhaltsbeiträgen nach § 25 Ziffer 5;
+09. 2)Soldzahlungen für Militär-, Zivilschutz- oder Feuerwehrdienst sowie
+das Taschengeld für Zivildienst;
+10. Genugtuungszahlungen;
+11. 3)Gewinne bei Glücksspielen in Spielbanken im Sinne des Spielbankengesetzes 4).
 
 Steuerfreie
 Einkünfte
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+4) SR 935.52
 
-1/2007
+1/2008
 
-11
+13
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
-2. 1)Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von
-Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn
-sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung
-der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice
-verwendet;
-03. 1)Vermögensanfälle aus rückkaufsfähiger privater Kapitalversicherung,
-ausgenommen aus Freizügigkeitspolicen; vorbehalten bleibt § 22 Ziffer 2;
-04. 1)Erlöse aus Bezugsrechten, die zum Privatvermögen des Steuerpflichtigen gehören;
-05. Kapitalgewinne aus Veräusserung von beweglichem Privatvermögen;
-06. 1)Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-07. Leistungen der Sozialhilfe aus öffentlichen oder privaten Mitteln;
-08. Leistungen aus familienrechtlicher Verpflichtung mit Ausnahme von
-Unterhaltsbeiträgen nach § 25 Ziffer 5;
-09. 1)Soldzahlungen für Militär-, Zivilschutz- oder Feuerwehrdienst sowie
-das Taschengeld für Zivildienst;
-10. Genugtuungszahlungen;
-11. 2)Gewinne bei Glücksspielen in Spielbanken im Sinne des Spielbankengesetzes 3).
 § 27 1)
 
 C. Ermittlung des Reineinkommens
 Grundsatz
 
+Unselbständige
+Erwerbstätigkeit
+
+Selbständige
+Erwerbstätigkeit
+
 § 28
 Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünften die Aufwendungen und allgemeinen Abzüge nach den
 §§ 29 bis 34 abgezogen.
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-3) SR 935.52
-
-12
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 29
 Als Berufskosten werden abgezogen:
 1. die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte sowie die notwendigen Mehrkosten für Verpflegung und Unterkunft ausserhalb der Wohnstätte oder bei Schichtarbeit. Der Regierungsrat legt dafür Pauschalansätze fest;
-2. 1) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten mit Einschluss der Wiedereinstiegskosten;
-3. 2) die übrigen für die Ausübung des Berufes erforderlichen Kosten. Der
+2. 2) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten mit Einschluss der Wiedereinstiegskosten;
+3. 3) die übrigen für die Ausübung des Berufes erforderlichen Kosten. Der
 Regierungsrat legt dafür Pauschalansätze fest. Der Nachweis höherer
 Kosten steht dem Steuerpflichtigen offen. Die Abzüge können für
 einzelne Berufsgruppen und für behördliche Tätigkeit einheitlich
@@ -635,49 +721,33 @@ Dazu gehören insbesondere:
 3. die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
 4. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen
 Personals, sofern zweckwidrige Verwendung ausgeschlossen ist;
-5. 3) die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an
+5. 1) die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an
 Dritte bis zu 10 Prozent des steuerbaren Geschäftsertrages, insgesamt
 jedoch höchstens bis zu Fr. 1 000 000.–;
-6. 4) die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 20 Absatz 3 entfallen.
-4)3 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des
-schweizerischen Strafrechtes an schweizerische oder fremde Amtsträger.
 1
 
-640.1
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 6. Juli 2005, in Kraft gesetzt auf den 1. Januar 2006.
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-Unselbständige
-Erwerbstätigkeit
+14
 
-Selbständige
-Erwerbstätigkeit
-
-1) Fassung gemäss G vom 6. Juli 2005, in Kraft gesetzt auf den 1. Januar 2006.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-4) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-1/2007
-
-13
-
-640.1
-
-Ersatzbeschaffung
-
-Verlustverrechnung
-
-Arbeitsbeschaffungsreserven
-
-Allgemeine
-Abzüge
+1/2008
 
 Staats- und Gemeindesteuern - G
 
-§ 31 1)
-Gewinne aus der Veräusserung von betriebsnotwendigem Anlagevermögen können für Abschreibungen auf funktionell gleichem Anlagevermögen verwendet werden, wenn dieses innert in der Regel zwei Jahren
-für den gleichen Geschäftsbetrieb innerhalb der Schweiz angeschafft
-wird.
-§ 32 2)
+640.1
+
+6. 1) die Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 20 Absatz 3 entfallen.
+1)3 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des
+schweizerischen Strafrechtes an schweizerische oder fremde Amtsträger.
+§ 31 2)
+Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt,
+so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter
+übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich
+in der Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz
+von Liegenschaften durch Gegenstände des beweglichen Vermögens.
+§ 32 3)
 1
 Vom Geschäftseinkommen können Verlustüberschüsse aus den sieben
 der Steuerperiode vorangegangenen Geschäftsjahren abgezogen werden,
@@ -690,8 +760,35 @@ Einkommen verrechnet werden konnten.
 § 33
 Unternehmen mit mindestens zehn Mitarbeitern sind zur Bildung von
 Reserven gemäss Bundesgesetz über die Bildung steuerbegünstigter
-Arbeitsbeschaffungsreserven vom 20. Dezember 1985 3) berechtigt.
+Arbeitsbeschaffungsreserven vom 20. Dezember 1985 4) berechtigt.
+
+Ersatzbeschaffung
+
+Verlustverrechnung
+
+Arbeitsbeschaffungsreserven
+
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+4) SR 823.33
+
+1/2008
+
+15
+
+640.1
+
+Allgemeine
+Abzüge
+
+Staats- und Gemeindesteuern - G
+
 § 34
+1
 Von den Einkünften werden abgezogen:
 01. die Kosten für den Unterhalt, einschliesslich jener für Energiesparen
 und Umweltschutz, und für die Versicherung von Liegenschaften
@@ -700,25 +797,9 @@ gedeckten Kosten denkmalpflegerischer Arbeiten, sofern der Steuerpflichtige solc
 Einvernehmen mit den Behörden oder auf deren Anordnung hin
 vorgenommen hat;
 02. die für die Verwaltung des Vermögens notwendigen Ausgaben;
-03. 4)die privaten Schuldzinsen im Umfang des nach den §§ 22 und 23
+03. 1)die privaten Schuldzinsen im Umfang des nach den §§ 22 und 23
 steuerbaren Vermögensertrages und weiterer Fr. 50 000.–, soweit sie
-nicht zu den Anlagekosten gehören;
-0
-1
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-3) SR 823.33
-4) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-14
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
+nicht zu den Anlagekosten gehören;0
 4. 1)die dauernden Lasten sowie 40 Prozent der bezahlten Leibrenten;
 05. 2)die periodischen Unterhaltsbeiträge an den geschiedenen oder an den
 gerichtlich oder tatsächlich getrennten Ehegatten sowie die periodischen Unterhaltsbeiträge an einen Elternteil für die unter dessen
@@ -738,42 +819,40 @@ vertretenen Personen bis zum Gesamtbetrag von:
 a. Fr. 2 600.– für verheiratete Personen, die in ungetrennter Ehe
 leben;
 b. Fr. 1 300.– für die übrigen Steuerpflichtigen;
-c. zusätzlich Fr. 200.– für jede Person, für die der Steuerpflichtige
-einen Abzug nach § 36 Absatz 2 Ziffern 1 oder 2 geltend machen
-kann;
-10. 2)die Krankheits- und Unfallkosten des Steuerpflichtigen und der von
-ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten
-selber trägt und diese 5 Prozent des Reineinkommens übersteigen;
-11. 4)die freiwilligen Zuwendungen an juristische Personen mit Sitz in der
-Schweiz, die im Hinblick auf öffentliche oder ausschliesslich
-gemeinnützige Zwecke von der Steuerpflicht befreit sind, soweit sie
-gesamthaft Fr. 200.– übersteigen, bis zu zehn Prozent des
-Reineinkommens, mindestens aber Fr. 8000.–;
+
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 3) Fassung gemäss G über die Krankenversicherung vom 25. Oktober 1995
 
 (832.1), in Kraft gesetzt auf den 1. Januar 1997.
-auf Artikel 72 des Bundesgesetzes über die Harmonisierung der
-direkten Steuern der Kantone und Gemeinden (SR 642.14) findet die
-Bestimmung keine Anwendung mehr; siehe stattdessen §§ 63 und 63a der
-Verordnung (640.11).
 
-4) Gestützt
+16
 
-1/2007
-
-15
-
-640.1
+1/2008
 
 Staats- und Gemeindesteuern - G
 
+640.1
+
+c.
+
+zusätzlich Fr. 200.– für jede Person, für die der Steuerpflichtige
+einen Abzug nach § 36 Absatz 2 Ziffern 1 oder 2 geltend machen
+kann;
+10. 1)die Krankheits- und Unfallkosten des Steuerpflichtigen und der von
+ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten
+selber trägt und diese 5 Prozent des Reineinkommens übersteigen;
+11. 2)die freiwilligen Leistungen von Geld und übrigen Vermögenswerten
+an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf
+ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht
+befreit sind, soweit sie gesamthaft Fr. 200.– übersteigen, bis zu
+Fr. 8 000.– oder 20 Prozent des Reineinkommens. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund,
+Kantone, Gemeinden und deren Anstalten;
 12. 1)die behinderungsbedingten Kosten des Steuerpflichtigen oder der
 von ihm unterhaltenen Personen mit Behinderungen im Sinne des
-Behindertengleichstellungsgesetzes 2), soweit der Steuerpflichtige die
+Behindertengleichstellungsgesetzes 3), soweit der Steuerpflichtige die
 Kosten selber trägt;
-13. 3)die nachgewiesenen Kosten, höchstens aber Fr. 4 000.– pro Kind und
+13. 4)die nachgewiesenen Kosten, höchstens aber Fr. 4 000.– pro Kind und
 Jahr, für die während der Erwerbstätigkeit der Eltern erfolgte Drittbetreuung von Kindern, die das 16. Altersjahr noch nicht überschritten haben und mit den Eltern im gleichen Haushalt leben:
 a. für Alleinerziehende;
 b. 1) wenn ein Elternteil erwerbsunfähig oder in Ausbildung ist;
@@ -783,14 +862,32 @@ der Familie nicht in der Lage ist, die Betreuung der Kinder
 wahrzunehmen.
 Der Regierungsrat regelt diesen Abzug.
 1)2 ...
-
-Besteuerung nach
-dem Aufwand
-
 § 35
 1
 Kann das Reineinkommen nicht zuverlässig ermittelt werden, gilt der
 Aufwand der daran beteiligten Personen als Reineinkommen des Steuerpflichtigen.
+
+Besteuerung nach
+dem Aufwand
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+3) SR 151.3
+4) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+
+2002.
+
+1/2008
+
+17
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 2
 Vorbehalten bleibt der Nachweis, dass der Aufwand aus steuerfreien
 Einkünften oder aus dem Vermögen bestritten wurde.
@@ -808,21 +905,6 @@ Fr. 7 000.–;
 der Abzug erhöht sich für jedes in Ausbildung stehende
 Kind nach Vollendung des 16. Altersjahres auf
 Fr. 8 000.–;
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) SR 151.3
-3) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-16
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
 und nach Vollendung des 20. Altersjahres bis höchstens
 zum vollendeten 26. Altersjahr auf
 Fr. 10 000.–;
@@ -851,8 +933,22 @@ oder unterstützungsbedürftigen Personen, für die gemäss
 Absatz 2 Ziffern 1 oder 2 das Recht auf einen Abzug
 besteht, einen Haushalt führen,
 Fr. 4 000.–.
-3)3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
-3)4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode,
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+
+2002.
+
+18
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+1)3 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
+1)4 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode,
 werden die Sozialabzüge anteilsmässig gewährt; für die Satzbestimmung
 werden sie voll angerechnet.
 5
@@ -861,38 +957,15 @@ gewährt.
 6
 Im internationalen Verhältnis werden die Sozialabzüge nur dem unbeschränkt Steuerpflichtigen gewährt. Vorbehalten bleibt das Bundesrecht
 einschliesslich der staatsvertraglichen Bestimmungen.
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-17
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-1)7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden
+2)7 Erhält ein Elternteil für die unter seiner elterlichen Sorge stehenden
 Kinder Unterhaltsbeiträge, die er gemäss § 25 Ziffer 5 zu versteuern hat,
 stehen die Abzüge gemäss Absatz 2 Ziffer 1 ihm zu. Bei getrennt
 besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge regelt der
 Regierungsrat die Zuteilung der Abzüge.
 
 E. Steuerberechnung
-Tarif
-
-Kapitalabfindungen für
-wiederkehrende
-Leistungen
-
-§ 37 1)
-1
-Die einfache Steuer vom Einkommen beträgt:
+§ 37 2)
+3)1 Die einfache Steuer vom Einkommen beträgt:
 Fr.
 0.– bis Fr. 11 700.– und 2 % für den Mehrbetrag
 Fr.
@@ -904,67 +977,126 @@ Fr.
 Fr.
 286.– für Fr. 20 000.– und 6 % für den Mehrbetrag
 Fr.
-346.– für Fr. 21 000.– und 7 % für den Mehrbetrag
+766.– für Fr. 28 000.– und 7 % für den Mehrbetrag
 Fr.
-3 776.– für Fr. 70 000.– und 8 % für den Mehrbetrag
+3 006.– für Fr. 60 000.– und 7,5 % für den Mehrbetrag
 Fr.
-7 376.– für Fr. 115 000.– und 8,5 % für den Mehrbetrag
+5 631.– für Fr. 95 000.– und 8 % für den Mehrbetrag
 Fr.
-16 726.– für Fr. 225 000.– und 9 % für den Mehrbetrag
+8 431.– für Fr. 130 000.– und 8,5 % für den Mehrbetrag
 Fr.
-50 476.– für Fr. 600 000.– und 8,5 % für den Mehrbetrag.
+16 506.– für Fr. 225 000.– und 9 % für den Mehrbetrag
+Fr.
+50 256.– für Fr. 600 000.– und 8,5 % für den Mehrbetrag.
 2
 Für gemeinsam steuerpflichtige Ehepaare wird der Steuersatz ermittelt,
 indem das steuerbare Einkommen durch den Divisor 1,9 geteilt wird.
 Massgebend sind die Verhältnisse am Ende der Steuerperiode oder der
 Steuerpflicht.
-2)3 Ausgeschüttete, versteuerte Gewinne aus Kapitalgesellschaften und
+
+Tarif
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+3) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
+19
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+1)3 Ausgeschüttete, versteuerte Gewinne aus Kapitalgesellschaften und
 Genossenschaften mit Sitz in der Schweiz werden zum halben Satz des
 steuerbaren Gesamteinkommens besteuert, sofern die steuerpflichtige
 Person mit mindestens 5 Prozent am Aktien-, Grund- oder Stammkapital
 beteiligt ist.
+
+Kapitalabfindungen für
+wiederkehrende
+Leistungen
+
+Vereinfachtes
+Abrechnungsverfahren
+
 § 38
 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen, wird die Einkommenssteuer unter Berücksichtigung der übrigen
 Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der
 sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende
 jährliche Leistung ausgerichtet würde.
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
+§ 38a 2)
+1
+Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die
+Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben.
+Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des
+vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit entrichtet. Damit sind die Einkommenssteuern von Kanton und Gemeinden
+abgegolten.
+2
+§ 122 Absatz 1 Ziffer 1 gilt sinngemäss.
+3
+Der Schuldner der steuerbaren Leistung ist verpflichtet, die Steuern periodisch der zuständigen AHV-Ausgleichskasse abzuliefern.
+4
+Die AHV-Ausgleichskasse stellt dem Steuerpflichtigen eine Aufstellung
+oder eine Bestätigung über den Steuerabzug aus. Sie überweist der zuständigen Steuerbehörde die einkassierten Steuerzahlungen.
+5
+Das Recht auf eine Bezugsprovision nach § 122 Absatz 3 wird auf die
+zuständige AHV-Ausgleichskasse übertragen.
+
+1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
 2007.
 
-18
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-1/2007
+2008.
+
+20
+
+1/2008
 
 Staats- und Gemeindesteuern - G
 
-§ 39 1)
+§ 38b 1)
 1
+Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr oder wegen Unfähigkeit zur Weiterführung infolge Invalidität
+definitiv aufgegeben, so sind die in den letzten zwei Geschäftsjahren
+realisierten stillen Reserven zusammen, aber getrennt vom übrigen Einkommen zu besteuern. Für die Satzbestimmung ist ein Fünftel der realisierten stillen Reserven massgebend, mindestens aber eine einfache
+Steuer zum Satz von 3 Prozent.
+2
+Absatz 1 gilt auch für den überlebenden Ehegatten, die anderen Erben
+und die Vermächtnisnehmer, sofern sie die übernommene Unternehmung
+nicht fortführen. Die steuerliche Abrechnung erfolgt spätestens fünf
+Kalenderjahre nach Ablauf des Todesjahres des Erblassers.
+§ 39 2)
 Kapitalleistungen aus Vorsorgeeinrichtungen gemäss § 24 sowie
 Zahlungen bei Tod oder für bleibende körperliche oder gesundheitliche
 Nachteile werden gesondert besteuert. Sie unterliegen stets einer vollen
 Jahressteuer für das Kalenderjahr, in dem sie zugeflossen sind.
-2)2 Die Steuer wird zu dem Satz berechnet, der sich ergäbe, wenn anstelle
-der einmaligen eine jährliche Leistung von einem Siebzehntel der
-Kapitalleistung ausgerichtet würde; die einfache Steuer beträgt jedoch
-mindestens 2 Prozent für Verheiratete in ungetrennter Ehe und 2,5 Prozent
-für die übrigen Steuerpflichtigen.
+1)2 Die einfache Steuer beträgt 2 Prozent für Verheiratete in ungetrennter
+Ehe und 2,4 Prozent für die übrigen Steuerpflichtigen.
 3
 Die Sozialabzüge gemäss § 36 werden nicht gewährt.
-2)4 ...
+3)4 ...
+1
+
 § 40
 1
 Verändert sich der Landesindex der Konsumentenpreise seit der letzten
 Anpassung um mindestens sieben Prozent, beschliesst der Grosse Rat
 unter Berücksichtigung der Teuerung, der Wirtschaftslage sowie der
 Finanzlage des Kantons und der Gemeinden die Höhe des Ausgleichs.
-1)2 Der Ausgleich erfolgt auf den Beginn einer Steuerperiode. Berücksichtigt wird dabei die Veränderung des Landesindexes der Konsumentenpreise bis Ende Juni des Vorjahres.
-1)3 Der Regierungsrat ändert den Tarif der Einkommenssteuer und die
+2)2 Der Ausgleich erfolgt auf den Beginn einer Steuerperiode. Berücksichtigt wird dabei die Veränderung des Landesindexes der Konsumentenpreise bis Ende Juni des Vorjahres.
+2)3 Der Regierungsrat ändert den Tarif der Einkommenssteuer und die
 Sozialabzüge gemäss § 36 einheitlich nach Massgabe des Beschlusses des
 Grossen Rates.
 
 640.1
+
+Liquidationsgewinne
 
 Kapitalleistungen
 aus Vorsorge
@@ -972,30 +1104,33 @@ aus Vorsorge
 Anpassung
 an den Index
 
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+21
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 III. Vermögenssteuer
 A. Steuerobjekt
+Grundsatz
+
+Steuerfreies
+Vermögen
+
 § 41
 1
 Der Steuer unterliegt das gesamte Reinvermögen.
 2
 Nutzniessungsvermögen wird dem Nutzniesser zugerechnet.
-
-Grundsatz
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2007
-
-19
-
-640.1
-
-Steuerfreies
-Vermögen
-
-Staats- und Gemeindesteuern - G
-
 § 42
 Von der Vermögenssteuer sind ausgenommen:
 1. 1) Hausrat und persönliche Gebrauchsgegenstände;
@@ -1005,13 +1140,6 @@ B. Aktiven
 Bewertung
 
 Landwirtschaftliche Grundstücke
-
-Fahrnis im
-Geschäftsvermögen
-
-Forderungs- oder
-Beteiligungsrechte, Anteilscheine an
-Immoblienfonds
 
 § 43
 1
@@ -1031,42 +1159,47 @@ wenn sie Bestandteil eines gesamthaft existenzfähigen Betriebes sind, der
 vom Eigentümer oder Nutzniesser hauptberuflich selbst bewirtschaftet
 wird, oder wenn ein existenzfähiger Betrieb gesamthaft verpachtet und
 hauptberuflich als Einheit bewirtschaftet wird.
-§ 45
-Fahrnis des Geschäftsvermögens wie Waren, Maschinen, Fahrzeuge,
-Instrumente, Mobiliar, Viehhabe, wird, mit Ausnahme von Wertpapieren,
-zu dem für die Einkommenssteuer massgebenden Wert bewertet.
-§ 46
-1
-Bei Forderungs- oder Beteiligungsrechten mit regelmässiger Kursnotierung gilt diese als Verkehrswert.
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-20
+22
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
-640.1
-
+§ 45 1)
+Fahrnis des Geschäftsvermögens wie Waren, Maschinen, Fahrzeuge, Instrumente, Mobiliar, Viehhabe, wird zu dem für die Einkommenssteuer
+massgebenden Wert besteuert.
+§ 46
+Bei Forderungs- oder Beteiligungsrechten mit regelmässiger Kursnotierung gilt diese als Verkehrswert.
+2
 Bei Forderungs- oder Beteiligungsrechten ohne Kurswert ist der Verkehrswert zu schätzen, wobei für Beteiligungsrechte der Ertrags- und der
 Substanzwert des Unternehmens angemessen zu berücksichtigen sind.
 3
 Anteilscheine an Anlagefonds gemäss § 67 Absatz 3 sind steuerbar,
 soweit die Gesamtaktiven des Anlagefonds den Wert des direkten Grundbesitzes übersteigen.
-2
+1
 
 § 47
 1
 Immaterielle Güter sind als Vermögen steuerbar, sofern sie nicht selbst
 geschaffen worden sind. Als Verkehrswert gilt in der Regel der Kaufpreis.
-2
-Immaterielle Güter, die zum Geschäftsvermögen gehören, werden zu
-dem für die Einkommenssteuer massgebenden Wert besteuert.
-§ 48 1)
+1)2 Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen der steuerpflichtigen Person gehören, werden zu den für die
+Einkommenssteuer massgebenden Werten besteuert.
+§ 48 2)
 Kapital- und Rentenversicherungen unterliegen der Vermögenssteuer mit
 ihrem Rückkaufswert.
+
+640.1
+
+Fahrnis im
+Geschäftsvermögen
+
+Forderungs- oder
+Beteiligungsrechte, Anteilscheine an
+Immoblienfonds
 
 Immaterielle
 Güter
@@ -1087,35 +1220,37 @@ Schuld berücksichtigt, wenn die Rente gegen Entgelt zugesichert wurde.
 Abzug von
 Schulden
 
-D. Ergänzende Vermögenssteuer
-§ 50
-1
-Wird eine Liegenschaft, die zum Ertragswert bewertet worden ist, ganz
-oder zum Teil veräussert oder der bisherigen land- und forstwirtschaftlichen Bewirtschaftung entfremdet, wird auf diesen Zeitpunkt vom bisherigen Eigentümer eine ergänzende Vermögenssteuer erhoben.
-2
-Die ergänzende Vermögenssteuer wird in einem besonderen, vom ordentlichen Einschätzungsverfahren unabhängigen Verfahren festgesetzt.
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-Gegenstand
+2008.
 
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2007
+1/2008
 
-21
+23
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
-1)3 Der Betrag der ergänzenden Vermögenssteuer wird in den Fällen von
-§ 44 Absatz 2 veranlagt. Die Fälligkeit tritt erst bei der Veräusserung des
-Grundstückes ein. Mit der Veräusserung beginnt die Bezugsverjährung.
+D. Ergänzende Vermögenssteuer
+Gegenstand
 
 Aufschub der
 Besteuerung
 
 Berechnung
 
+§ 50
+1
+Wird eine Liegenschaft, die zum Ertragswert bewertet worden ist, ganz
+oder zum Teil veräussert oder der bisherigen land- und forstwirtschaftlichen Bewirtschaftung entfremdet, wird auf diesen Zeitpunkt vom bisherigen Eigentümer eine ergänzende Vermögenssteuer erhoben.
+2
+Die ergänzende Vermögenssteuer wird in einem besonderen, vom ordentlichen Einschätzungsverfahren unabhängigen Verfahren festgesetzt.
+1)3 Der Betrag der ergänzenden Vermögenssteuer wird in den Fällen von
+§ 44 Absatz 2 veranlagt. Die Fälligkeit tritt erst bei der Veräusserung des
+Grundstückes ein. Mit der Veräusserung beginnt die Bezugsverjährung.
 § 51
 In den Fällen von § 129 wird die Erhebung der ergänzenden Vermögenssteuer aufgeschoben.
 § 52
@@ -1133,56 +1268,45 @@ Beträge
 § 53
 2)1 Vom Reinvermögen werden abgezogen:
 1. bei Steuerpflichtigen in ungetrennter Ehe
-Fr. 100 000.–
+Fr. 200 000.–
 2. bei allen übrigen Steuerpflichtigen
-Fr. 050 000.–
-3. für jedes nicht selbständig besteuerte Kind zusätzlich Fr. 040 000.–
+Fr. 100 000.–
+3. für jedes nicht selbständig besteuerte Kind zusätzlich Fr. 100 000.–
 1)2 Die steuerfreien Beträge werden nach den Verhältnissen am Ende der
 Steuerperiode oder der Steuerpflicht festgesetzt.
-1)3 Bei beschränkter Steuerpflicht werden die steuerfreien Beträge anteilsmässig gewährt.
-3)4 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge
-regelt der Regierungsrat die Zuteilung des Abzuges gemäss Absatz 1
-Ziffer 3.
-
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-2002.
+2008.
 
-3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+24
 
-22
-
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
-§ 54 1)
+640.1
+
+1)3 Bei beschränkter Steuerpflicht werden die steuerfreien Beträge anteilsmässig gewährt.
+2)4 Bei getrennt besteuerten Pflichtigen mit gemeinsamer elterlicher Sorge
+regelt der Regierungsrat die Zuteilung des Abzuges gemäss Absatz 1
+Ziffer 3.
+
+§ 54 3)
 1
-Die Vermögenssteuer beträgt
-bis Fr. 0 500 000.–
-1,1 Promille
-von Fr. 0 500 001.– bis Fr. 1 500 000.–
-1,6 Promille
-von Fr. 1 500 001.– bis Fr. 2 000 000.–
-2,1 Promille
+Die Vermögenssteuer beträgt 1,1 Promille des steuerbaren Vermögens.
 2
-Über Fr. 2 000 000.– beträgt die Steuer für das gesamte Vermögen
-1,6 Promille.
-3
 Die ergänzende Vermögenssteuer beträgt 1,1 Promille. Massgebend ist
 der Steuerfuss, der im Jahr der Veräusserung oder der Beendigung der
 bisherigen landwirtschaftlichen Nutzung gilt.
-
-640.1
 
 Steuersätze,
 ergänzende
 Vermögenssteuer
 
 IV. Zeitliche Bemessung
-A. 2)
-§ 55 2)
+A. 1)
+§ 55 1)
 1
 Die Einkommens- und Vermögenssteuern werden für jede Steuerperiode
 festgesetzt und erhoben.
@@ -1196,21 +1320,20 @@ fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht re
 4
 Besteht die Steuerpflicht für das Vermögen nur während eines Teils der
 Steuerperiode, wird die diesem Zeitraum entsprechende Steuer erhoben.
-3)5 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, gilt
+2)5 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, gilt
 Absatz 4 sinngemäss.
 
 Steuerperiode
 
-1) Fassung gemäss G vom 12. September 2001, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+3) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-2002.
+2008.
 
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+1/2008
 
-1/2007
-
-23
+25
 
 640.1
 
@@ -1273,9 +1396,9 @@ Ersatzeinkommen oder wenn sie nicht unter elterlicher Sorge stehen.
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-24
+26
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -1317,9 +1440,9 @@ Zugehörigkeit
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) SR 951.31
 
-1/2007
+1/2008
 
-25
+27
 
 640.1
 
@@ -1365,19 +1488,7 @@ oder mit dem Wegfall der im Kanton steuerbaren Werte.
 Verlegt eine juristische Person während einer Steuerperiode ihren Sitz
 oder die tatsächliche Verwaltung in einen anderen Kanton, so ist sie in den
 beteiligten Kantonen für die gesamte Steuerperiode steuerpflichtig.
-1
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-26
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
+4
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit in einem
 anderen Kanton als demjenigen des Sitzes oder der tatsächlichen
 Verwaltung besteht für die gesamte Steuerperiode, auch wenn sie während
@@ -1387,7 +1498,16 @@ In den Fällen gemäss Absatz 3 oder 4 werden der Gewinn und das
 Kapital zwischen den beteiligten Kantonen in sinngemässer Anwendung
 der Grundsätze des Bundesrechts über das Verbot der interkantonalen
 Doppelbesteuerung ausgeschieden.
-4
+1
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+28
+
+1/2008
+
+Staats- und Gemeindesteuern - G
 
 § 73
 1
@@ -1416,6 +1536,8 @@ Von der Steuerpflicht befreit sind:
 2. der Kanton und seine Anstalten mit Ausnahme der Kantonalbank;
 3. die politischen, Schul- und Kirchgemeinden sowie die Zweckverbände;
 
+640.1
+
 Steuernachfolge
 
 Mithaftung
@@ -1424,9 +1546,9 @@ Steuerbefreiung
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
-27
+29
 
 640.1
 
@@ -1467,9 +1589,9 @@ von Gegenständen des Anlagevermögens,
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-28
+30
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -1482,7 +1604,7 @@ c. Einlagen in die Reserven,
 d. Zuweisungen in das Eigenkapital aus Mitteln der juristischen
 Person, soweit sie nicht aus als Gewinn 1) versteuerten Reserven
 erfolgen,
-e. offenen und verdeckten Gewinnausschüttungen und geschäftsmässig nicht begründeten Zuwendungen an Dritte;
+e. offenen und verdeckten Gewinnausschüttungen und geschäftsmässig nicht begründeten Zuwendungen an Dritte.
 3. 2) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Liquidations- und Aufwertungsgewinne, unter
 Vorbehalt von Ersatzbeschaffungen. Der Liquidation ist die Verlegung des Sitzes, der Verwaltung, eines Geschäftsbetriebes oder
 einer Betriebsstätte ins Ausland gleichgestellt. Als Liquidationswert
@@ -1498,9 +1620,12 @@ soweit sie nicht mehr begründet sind;
 2. eidgenössische, kantonale und kommunale Steuern, ausgenommen
 Strafsteuern und Steuerbussen;
 3. Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern eine zweckwidrige Verwendung ausgeschlossen ist;
-4. 3) freiwillige Zuwendungen bis zu 20 Prozent des steuerbaren Reingewinnes 1) an juristische Personen mit Sitz in der Schweiz, die im
-Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke
-von der Steuerpflicht befreit sind;
+4. 3) freiwillige Leistungen von Geld und übrigen Vermögenswerten bis zu
+20 Prozent des steuerbaren Reingewinnes an juristische Personen mit
+Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind, sowie an
+Bund, Kantone, Gemeinden und deren Anstalten;
+5. Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf
+dem Entgelt für Lieferungen oder Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
 1
 
 Geschäftsmässig
@@ -1509,24 +1634,18 @@ Aufwand
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
-3) Gestützt auf Artikel 72 des Bundesgesetzes über die Harmonisierung der
+3) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-direkten Steuern der Kantone und Gemeinden (SR 642.14) findet die
-Bestimmung keine Anwendung mehr; siehe stattdessen §§ 63 und 63a der
-Verordnung (640.11).
+2008.
 
-1/2007
+1/2008
 
-29
+31
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
-5.
-
-Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf
-dem Entgelt für Lieferungen oder Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
 6. 1) Rücklagen für künftige Forschungs- und Entwicklungsaufträge an
 Dritte bis zu 10 Prozent des steuerbaren Gewinnes, insgesamt jedoch
 höchstens bis zu Fr. 1 000 000.–.
@@ -1558,26 +1677,22 @@ oder mehrere Betriebe oder Teilbetriebe übertragen werden und
 soweit die nach der Spaltung bestehenden juristischen Personen einen
 Betrieb oder Teilbetrieb weiterführen;
 3. beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
-
+4. bei der Übertragung von Betrieben oder Teilbetrieben sowie von
+Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am
+Grund- oder Stammkapital beteiligt ist.
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
 4) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-30
+32
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-4.
-
-bei der Übertragung von Betrieben oder Teilbetrieben sowie von
-Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am
-Grund- oder Stammkapital beteiligt ist.
-2
 Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Ziffer
 4 werden die übertragenen stillen Reserven im Verfahren nach den §§ 204
 bis 206 nachträglich besteuert, soweit während den der Umstrukturierung
@@ -1609,10 +1724,11 @@ Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft
 übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein
 Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird
 besteuert.
+2
 
-1/2007
+1/2008
 
-31
+33
 
 640.1
 
@@ -1669,9 +1785,9 @@ anwendbar.
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-32
+34
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -1723,9 +1839,9 @@ Beteiligungsgesellschaften
 
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
-33
+35
 
 640.1
 
@@ -1773,16 +1889,17 @@ Ziffer 1 können nur mit Erträgen gemäss Ziffer 1 verrechnet werden.
 
 2006.
 
-34
+36
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
 1)2 Kapitalgesellschaften oder Genossenschaften, deren Geschäftstätigkeit
-überwiegend auslandbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer
+überwiegend auslandbezogen ist und die in der Schweiz nur eine
+untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer
 gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz
 1 Ziffer 3 werden nach Massgabe des Umfanges der Geschäftstätigkeit in
 der Schweiz besteuert.
@@ -1823,9 +1940,9 @@ Personen
 
 2006.
 
-1/2007
+1/2008
 
-35
+37
 
 640.1
 
@@ -1881,9 +1998,9 @@ Für die Berechnung des Steuersatzes gemäss § 85 ist das Dotationskapital mite
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-36
+38
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -1914,45 +2031,55 @@ Vereine, Stiftungen, übrige
 juristische
 Personen
 
+§ 100a 2)
+Die Gewinnsteuer wird an die Kapitalsteuer angerechnet.
+
+Anrechnung
+Gewinnsteuer
+
 IV. Minimalsteuer
 § 101
-Juristische Personen und Anlagefonds entrichten anstelle der Gewinn 2)und der Kapitalsteuer eine Minimalsteuer auf den im Kanton gelegenen
-Grundstücken, wenn diese Steuer höher ist als die Summe von Gewinn 2)und Kapitalsteuer.
+Juristische Personen und Anlagefonds entrichten anstelle der Gewinn 3)und der Kapitalsteuer eine Minimalsteuer auf den im Kanton gelegenen
+Grundstücken, wenn diese Steuer höher ist als die Summe von Gewinn 3)und Kapitalsteuer.
 § 102
 Von der Minimalsteuer ausgenommen sind:
 1. juristische Personen für Grundstücke, die zur Hauptsache dem
 Betrieb des eigenen Unternehmens dienen;
-2. Genossenschaften und Vereine für Grundstücke, mit denen sie Aufgaben im sozialen Wohnungsbau erfüllen.
-§ 103
-1
-Bemessungsgrundlage ist der Verkehrswert der Grundstücke. Dieser
-wird nach den Bestimmungen für die Vermögenssteuer der natürlichen
-Personen ermittelt.
 
 Voraussetzungen,
 Objekt
 
 Ausnahmen
 
-Bemessung,
-Steuersatz
-
 1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-1/2007
+2008.
 
-37
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+39
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
-2
+2. 1) juristische Personen, welche Beiträge im Rahmen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum erhalten.
 
+Bemessung,
+Steuersatz
+
+§ 103
+1
+Bemessungsgrundlage ist der Verkehrswert der Grundstücke. Dieser
+wird nach den Bestimmungen für die Vermögenssteuer der natürlichen
+Personen ermittelt.
+2
 Die Minimalsteuer beträgt 0,6 Promille des Verkehrswertes.
 
 V. Zeitliche Bemessung
@@ -1964,18 +2091,16 @@ Reingewinnes
 Bemessung des
 Eigenkapitals
 
-Steuerfüsse
-
 § 104
 1
 Die Steuern von Reingewinn und Eigenkapital werden für eine Steuerperiode festgesetzt und bezogen.
-1)2 Als Steuerperiode gilt das Geschäftsjahr.
-1)3 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein
+2)2 Als Steuerperiode gilt das Geschäftsjahr.
+2)3 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein
 Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden.
 Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung des
 Sitzes, der Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte
 ins Ausland sowie bei Abschluss der Liquidation.
-§ 105 1)
+§ 105 2)
 1
 Der steuerbare Reingewinn bemisst sich nach dem Ergebnis der Steuerperiode.
 2
@@ -1987,26 +2112,34 @@ Wird eine juristische Person aufgelöst oder verlegt sie ihren Sitz, die
 Verwaltung, einen Geschäftsbetrieb oder eine Betriebsstätte ins Ausland,
 werden die aus nicht versteuertem Gewinn gebildeten stillen Reserven
 zusammen mit dem Reingewinn des letzten Geschäftsjahres besteuert.
-§ 106 1)
+§ 106 2)
 1
 Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der
 Steuerperiode.
-2
-Bei unter- oder überjährigen Geschäftsabschlüssen wird eine der Dauer
-des Geschäftsjahres entsprechende Kapitalsteuer erhoben.
-§ 107 1)
-Anwendbar sind die am Ende der Steuerperiode geltenden Tarife und
-Steuerfüsse.
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2008.
 
-38
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+40
+
+1/2008
 
 Staats- und Gemeindesteuern - G
 
 640.1
+
+Bei unter- oder überjährigen Geschäftsabschlüssen wird eine der Dauer
+des Geschäftsjahres entsprechende Kapitalsteuer erhoben.
+
+2
+
+§ 107 1)
+Anwendbar sind die am Ende der Steuerperiode geltenden Tarife und
+Steuerfüsse.
+
+Steuerfüsse
 
 § 108 1)
 
@@ -2015,11 +2148,11 @@ Personen
 I. Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton
 § 109
-1
-Ausländische Arbeitnehmer ohne Niederlassungsbewilligung, aber mit
+2)1 Ausländische Arbeitnehmer ohne Niederlassungsbewilligung, aber mit
 steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton, unterliegen für
 ihr Einkommen aus unselbständiger Erwerbstätigkeit einem Steuerabzug
-an der Quelle.
+an der Quelle. Davon ausgenommen sind Einkünfte, die der Besteuerung
+nach § 38a unterstehen.
 2
 Ehegatten, die in ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizerbürgerrecht oder
 die Niederlassungsbewilligung hat.
@@ -2040,32 +2173,33 @@ der für die Einkommenssteuer natürlicher Personen geltenden Steuersätze.
 
 Steuertarif
 
-§ 112
-1
-Bei der Festsetzung der Steuertarife werden Pauschalen für Berufsauslagen und Versicherungsprämien sowie Abzüge für Familienlasten
-berücksichtigt.
-
-Ausgestaltung
-
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-1/2007
+2008.
 
-39
+1/2008
+
+41
 
 640.1
 
-Staats- und Gemeindesteuern - G
-
-1)2 Der Steuerabzug für in ungetrennter Ehe lebende Ehegatten, die beide
-erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen
-Rechnung tragen und die Pauschalen und Abzüge gemäss Absatz 1
-berücksichtigen.
+Ausgestaltung
 
 Vorbehalt der
 ordentlichen
 Veranlagung
 
+Staats- und Gemeindesteuern - G
+
+§ 112
+1
+Bei der Festsetzung der Steuertarife werden Pauschalen für Berufsauslagen und Versicherungsprämien sowie Abzüge für Familienlasten
+berücksichtigt.
+1)2 Der Steuerabzug für in ungetrennter Ehe lebende Ehegatten, die beide
+erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen
+Rechnung tragen und die Pauschalen und Abzüge gemäss Absatz 1
+berücksichtigen.
 § 113
 1
 Die gemäss § 109 der Quellensteuer unterstehenden Personen werden für
@@ -2098,17 +2232,19 @@ auch für Einkünfte und Entschädigungen, die einem Dritten zufliessen.
 2)2 Die Steuer beträgt 15 Prozent der steuerbaren Leistungen.
 2)3 Als steuerbare Leistungen gelten die Bruttoeinkünfte, einschliesslich
 aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
-2)4 Der Regierungsrat kann für die abzugsfähigen Gewinnungskosten eine
-Pauschale festlegen.
-
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-40
+42
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
+
+640.1
+
+1)4 Der Regierungsrat kann für die abzugsfähigen Gewinnungskosten eine
+Pauschale festlegen.
 
 § 116
 1
@@ -2140,18 +2276,7 @@ Im Ausland wohnhafte Personen, die Pensionen, Ruhegehälter oder
 Kapitalabfindungen aus Einrichtungen der beruflichen Vorsorge oder aus
 anerkannten Formen der gebundenen Selbstvorsorge von Versicherungseinrichtungen oder Bankstiftungen mit Sitz im Kanton erhalten, sind
 hierfür steuerpflichtig.
-2
-Die Steuer beträgt 10 Prozent der Bruttoeinkünfte.
-§ 120
-Im Ausland wohnhafte Arbeitnehmer, die bei einem Arbeitgeber mit Sitz
-oder Betriebsstätte im Kanton für Arbeit im internationalen Verkehr an
-Bord eines Schiffes oder Luftfahrzeuges oder bei einem Transport auf der
-Strasse Lohn oder andere Vergütungen beziehen, werden hierfür nach den
-§§ 110 bis 113 besteuert.
-
-1/2007
-
-640.1
+2)2 Die Steuer beträgt 7 Prozent der Bruttoeinkünfte.
 
 Verwaltungsräte
 
@@ -2161,15 +2286,29 @@ Grundstückvermittler
 
 Renten, Kapitalabfindungen
 
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
+43
+
+640.1
+
 Arbeitnehmer im
 internationalen
 Transportverkehr
 
-41
-
-640.1
-
 Staats- und Gemeindesteuern - G
+
+§ 120
+Im Ausland wohnhafte Arbeitnehmer, die bei einem Arbeitgeber mit Sitz
+oder Betriebsstätte im Kanton für Arbeit im internationalen Verkehr an
+Bord eines Schiffes oder Luftfahrzeuges oder bei einem Transport auf der
+Strasse Lohn oder andere Vergütungen beziehen, werden hierfür nach den
+§§ 110 bis 113 besteuert.
 
 III. Allgemeine Bestimmungen
 Abgegoltene
@@ -2179,6 +2318,8 @@ Mitwirkung des
 Schuldners der
 steuerbaren
 Leistung
+
+44
 
 § 121
 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Kantons und der Gemeinden; im ganzen Kanton ist
@@ -2202,10 +2343,14 @@ Steuern haftet der Steuerpflichtige solidarisch.
 Der Schuldner der steuerbaren Leistung erhält eine vom Regierungsrat
 festgelegte Bezugsprovision.
 
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
 5. Abschnitt: Steuern vom Grundeigentum
 I. Liegenschaftensteuer
-Steuerobjekt
-
 § 123
 1
 Die Liegenschaftensteuer wird jährlich auf den im Kanton gelegenen
@@ -2213,28 +2358,22 @@ Liegenschaften erhoben.
 1)2 Liegenschaften der gemäss § 75 Absatz 1 Ziffer 7 steuerbefreiten juristischen Personen sind von der Liegenschaftensteuer ausgenommen, sofern
 die Liegenschaften zur unmittelbaren Erfüllung der steuerbefreiten
 Zwecke dienen.
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-42
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 124
-1
 Steuerpflichtig ist, wer zu Beginn des Steuerjahres Eigentümer oder
 Nutzniesser der Liegenschaft ist.
 2
 Bei Kollektiv- oder Kommanditgesellschaften wird die Steuer von der
 Gesellschaft erhoben.
+
+Steuerobjekt
+
+1
+
+Steuersubjekt
+
 § 125
 Die Liegenschaftensteuer beträgt 0,5 Promille des Wertes gemäss den
 §§ 43 und 44 ohne Schuldenabzug.
-
-640.1
-
-Steuersubjekt
 
 Steuersatz
 
@@ -2251,6 +2390,22 @@ befreit sind.
 2
 Der Veräusserung von Grundstücken ist die Veräusserung von Anteilen
 an solchen gleichgestellt.
+
+Steuerobjekt
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+45
+
+640.1
+
+Steuerbegründende
+Veräusserung
+
+Staats- und Gemeindesteuern - G
+
 § 127
 1
 Die Steuerpflicht wird durch jede Veräusserung begründet, mit der
@@ -2260,29 +2415,10 @@ jede Handänderung getrennt steuerpflichtig.
 Als Veräusserung gelten auch:
 1. Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke wirtschaftlich wie eine Veräusserung im Sinne von Absatz 1
 wirken;
-
-Steuerobjekt
-
-Steuerbegründende
-Veräusserung
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-43
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-2.
-
-die Belastung von Grundstücken mit Dienstbarkeiten oder Eigentumsbeschränkungen gegen Entgelt, wenn diese die Bewirtschaftung
+2. die Belastung von Grundstücken mit Dienstbarkeiten oder Eigentumsbeschränkungen gegen Entgelt, wenn diese die Bewirtschaftung
 oder den Veräusserungswert der Grundstücke dauernd und wesentlich
 beeinträchtigen. Wird das Entgelt nur während beschränkter Zeit
 ausgerichtet, unterliegt es der Einkommens- oder Gewinnsteuer 1).
-
 § 128 1)
 
 Steueraufschiebende
@@ -2297,49 +2433,48 @@ Umwandlung nach § 21, soweit die Steuerpflicht in der Schweiz
 fortbesteht und die bisher für die Einkommenssteuer massgeblichen
 Werte übernommen werden;
 04. 2)...;
-05. 2)...;
-06. 1)Landumlegungen zwecks Güterzusammenlegung, Quartierplanung,
+05. 2)...;0
+6. 1) Landumlegungen zwecks Güterzusammenlegung, Quartierplanung,
 Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen
 sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung; ausgenommen bleiben allfällige Aufzahlungen
 und der freihändige Verkauf;
 07. 3)Ersatzbeschaffung von betriebsnotwendigem Anlagevermögen, soweit der Erlös innert angemessener Frist zum Erwerb eines Ersatzobjektes mit gleicher Funktion in der Schweiz verwendet wird;0
-8. 3)vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Erlös innert angemessener
-Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstückes
-oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder
-forstwirtschaftlichen Grundstücke in der Schweiz verwendet wird;
-09. 3)Veräusserung einer dauernd und ausschliesslich selbstgenutzten
-Wohnliegenschaft, soweit der Erlös innert angemessener Frist vor
-und nach der Veräusserung zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird;
-10. 1)...
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
 
-44
+46
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-1)2 Der Steueraufschub gemäss Absatz 1 Ziffern 7 bis 9 gilt nur soweit, als
+8. 1)vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Erlös innert angemessener
+Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstückes
+oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder
+forstwirtschaftlichen Grundstücke in der Schweiz verwendet wird;
+09. 1)Veräusserung einer dauernd und ausschliesslich selbstgenutzten
+Wohnliegenschaft, soweit der Erlös innert angemessener Frist vor
+und nach der Veräusserung zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird;
+10. 2)...
+3)2 Der Steueraufschub gemäss Absatz 1 Ziffern 7 bis 9 gilt nur soweit, als
 der in die Ersatzliegenschaft reinvestierte Betrag die Anlagekosten der
 veräusserten Liegenschaft übersteigt.
-1)3 Bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine
+3)3 Bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine
 juristische Person nach Absatz 1 Ziffer 3 werden die übertragenen stillen
 Reserven auf Liegenschaften im Verfahren nach den §§ 204 bis 206
 nachträglich besteuert, soweit während den der Umstrukturierung
 nachfolgenden fünf Jahren Beteiligungs- oder Mitgliedschaftsrechte zu
 einem über dem übertragenen steuerlichen Eigenkapital liegenden Preis
 veräussert werden.
-1)4 Die aufgeschobene Besteuerung nach Absatz 1 Ziffern 7 bis 9 wird im
+3)4 Die aufgeschobene Besteuerung nach Absatz 1 Ziffern 7 bis 9 wird im
 Nachsteuerverfahren nach den §§ 204 bis 206 nachgeholt, wenn das
 Ersatzgrundstück innert fünf Jahren seit der Veräusserung des ersetzten
 Grundstückes veräussert oder dauernd einer anderen Nutzung zugeführt
 wird.
-
 § 130
 1
 Steuerpflichtig ist der Veräusserer.
@@ -2352,38 +2487,39 @@ Als Grundstückgewinn gilt der Betrag, um den der Erlös die Anlagekosten übers
 2
 Massgebend für die Berechnung des Gewinnes und der Besitzesdauer ist
 die letzte steuerbegründende Handänderung.
+
+Steuersubjekt
+
+Grundstückgewinn
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+47
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 1)3 Wird das Ersatzgrundstück nach einer aufgeschobenen Besteuerung
 veräussert, ist der Grundstückgewinn in dem Kanton steuerbar, in dem das
 Ersatzgrundstück liegt. Vorbehalten bleiben § 129 Absätze 3 und 4.
+
+Veräusserungserlös
+
+Anlagekosten
+
+Verlustverrechnung
+
 § 132
 1
 Als Erlös gilt der Verkaufspreis unter Einschluss aller weiteren Leistungen des Erwerbers.
 2
 Bei Tausch ist der Verkehrswert der eingetauschten Vermögensobjekte
 massgebend.
-
-Steuersubjekt
-
-Grundstückgewinn
-
-Veräusserungserlös
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2007
-
-45
-
-640.1
-
-Anlagekosten
-
-Verlustverrechnung
-
-Steuersatz
-
-Staats- und Gemeindesteuern - G
-
 § 133
 1
 Zu den Anlagekosten gehören der Erwerbspreis mit Einschluss aller
@@ -2391,36 +2527,35 @@ weiteren Leistungen des Erwerbers, die mit dem Erwerb und der
 Veräusserung unmittelbar zusammenhängenden Kosten und die wertvermehrenden Aufwendungen seit dem Erwerb.
 2
 Als Erwerbspreis gilt bei entgeltlichem Erwerb der vertraglich beurkundete oder der tatsächlich bezahlte niedrigere Preis.
-1)3 Bei Erwerb mit Steueraufschub ist der Erwerbspreis bei der letzten
+2)3 Bei Erwerb mit Steueraufschub ist der Erwerbspreis bei der letzten
 Veräusserung massgebend, die keinen Steueraufschub bewirkt hat oder
 bewirkt hätte.
-2)4 Wird nach einer aufgeschobenen Besteuerung gemäss § 129 Absatz 1
+1)4 Wird nach einer aufgeschobenen Besteuerung gemäss § 129 Absatz 1
 Ziffern 7 bis 9 oder einer entsprechenden Bestimmung eines anderen
 Kantons das Ersatzgrundstück veräussert, ist bei der Ermittlung des
 Grundstückgewinnes der aufgeschobene Gewinn von den Anlagekosten
 des Ersatzgrundstückes abzuziehen.
-1)5 Liegt die massgebliche Handänderung bei natürlichen Personen mehr
+2)5 Liegt die massgebliche Handänderung bei natürlichen Personen mehr
 als 20 Jahre zurück, kann der Steuerpflichtige den durch die Steuerschätzung festgelegten Wert des Grundstückes vor 20 Jahren in Anrechnung bringen.
-1)6 Bei Erwerb durch einen Pfandgläubiger oder Pfandbürgen, der das
+2)6 Bei Erwerb durch einen Pfandgläubiger oder Pfandbürgen, der das
 Grundstück im Zwangsverwertungsverfahren erworben hat, gelten die
 erlittenen Verluste als Teil des Erwerbspreises.
 § 134
 Grundstückgewinne können verrechnet werden mit Grundstückverlusten,
 die der Pflichtige im Kalenderjahr und in den dem Steuerjahr vorausgegangenen vier Kalenderjahren erlitten hat.
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+48
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
 § 135
 1
 Die Grundstückgewinnsteuer beträgt 40 Prozent des Grundstückgewinns.
 1)2 ...
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-46
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 136
 1
 War das veräusserte Grundstück während weniger als drei Jahren im
@@ -2433,6 +2568,8 @@ ermässigt sich die Steuer um vier Prozent, höchstens jedoch um 72 Prozent.
 
 640.1
 
+Steuersatz
+
 Zuschläge
 und Abzüge
 
@@ -2440,8 +2577,7 @@ III. Handänderungssteuer
 § 137
 Der Handänderungssteuer unterliegen Eigentumsübertragungen gemäss
 § 127.
-§ 138 1)
-1
+§ 138 2)
 Die in § 129 Absatz 1 Ziffern 1 bis 9 genannten Veräusserungen sowie
 Handänderungen zwischen Eltern und Kindern, Stief- oder Schwiegerkindern und zwischen Geschwistern sind von der Handänderungssteuer
 befreit; ausgenommen sind Aufzahlungen und freihändiger Verkauf
@@ -2450,16 +2586,11 @@ gemäss Ziffer 6 sowie die Nachbesteuerung nach den Absätzen 3 und 4.
 Bei der Ersatzbeschaffung nach § 129 Absatz 1 Ziffern 7 bis 9 gilt die
 Steuerbefreiung soweit, als der in die Ersatzliegenschaft reinvestierte
 Betrag die Anlagekosten der veräusserten Liegenschaft umfasst.
+1
+
 § 139
 Die Steuer wird von der Gesamtsumme der Leistungen erhoben, die dem
 Veräusserer zufliessen oder die der Erwerber zu dessen Gunsten gegenüber Dritten übernimmt.
-§ 140 1)
-Der Steuersatz beträgt 1 Prozent.
-§ 141
-Die Steuer ist vom Erwerber zu entrichten.
-2
-Der Veräusserer haftet solidarisch.
-1
 
 Steuertatbestand
 
@@ -2467,19 +2598,29 @@ Steuerbefreiung
 
 Steuerobjekt
 
-Steuersatz
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-Steuersubjekt
+1/2008
 
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2007
-
-47
+49
 
 640.1
 
 Staats- und Gemeindesteuern - G
+
+Steuersatz
+
+§ 140 1)
+Der Steuersatz beträgt 1 Prozent.
+
+Steuersubjekt
+
+§ 141
+1
+Die Steuer ist vom Erwerber zu entrichten.
+2
+Der Veräusserer haftet solidarisch.
 
 6. Abschnitt: Steuerbehörden
 Veranlagungsbehörden
@@ -2491,8 +2632,8 @@ Einspracheinstanz
 
 § 142
 Veranlagungsbehörden sind:
-1. 1) ...;
-2. 2) ...;
+1. 2) ...;
+2. 1) ...;
 3. für die Handänderungssteuer das Grundbuchamt für die Steuerverwaltung;
 4. in den übrigen Fällen die Steuerverwaltung.
 § 143
@@ -2501,11 +2642,11 @@ Personen beiziehen.
 § 144
 1
 Einspracheinstanz ist die Veranlagungsbehörde.
-1)2 ...
+2)2 ...
 3
 Über Einsprachen betreffend die Handänderungssteuer entscheidet die
 Steuerverwaltung.
-§ 145 1)
+§ 145 2)
 
 Bezug und
 Kontrolle
@@ -2517,12 +2658,12 @@ Der Regierungsrat bestimmt die Bezugsbehörden und regelt die Mitarbeit der Geme
 Er regelt die Überprüfung des Steuerbezugs und die Abrechnung der
 Gemeinden.
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-48
+50
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -2573,9 +2714,9 @@ getrennter Ehe
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2007
+1/2008
 
-49
+51
 
 640.1
 
@@ -2626,9 +2767,9 @@ Ablauf des Jahres, in dem die Steuern rechtskräftig veranlagt worden sind.
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-50
+52
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -2677,9 +2818,9 @@ Steuererklärung
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
-51
+53
 
 640.1
 
@@ -2729,9 +2870,9 @@ Sicherstellung von Forderungen;
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 2) SR 220
 
-52
+54
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -2776,12 +2917,12 @@ D. Veranlagung
 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die
 erforderlichen Abklärungen vor.
 
-1/2007
+1/2008
 
 Prüfung der
 Steuererklärung
 
-53
+55
 
 640.1
 
@@ -2809,8 +2950,6 @@ spätestens bei der Eröffnung des Veranlagungsentscheides bekanntgegeben.
 E. Einsprache
 Voraussetzungen
 
-Verfahren
-
 § 164
 1
 Gegen den Veranlagungsentscheid kann der Steuerpflichtige innert
@@ -2818,7 +2957,25 @@ Gegen den Veranlagungsentscheid kann der Steuerpflichtige innert
 2)2 Eine Einschätzung nach pflichtgemässem Ermessen kann nur wegen
 offensichtlicher Unrichtigkeit angefochten werden. Die Einsprache ist zu
 begründen und muss allfällige Beweismittel nennen.
+
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+56
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
+1)3 Auf verspätete Einsprachen wird nur eingetreten, wenn der Steuerpflichtige nachweist, dass er durch Militär-, Schutz- oder Zivildienst,
+Krankheit, Landesabwesenheit oder andere erhebliche Gründe an der
+rechtzeitigen Einreichung verhindert war und dass die Einsprache innert
+30 Tagen nach Wegfall der Hinderungsgründe eingereicht wurde.
+
 § 165
+1
 Das Einspracheverfahren ist in der Regel mündlich und kostenlos. Auf
 Antrag des Steuerpflichtigen oder der Veranlagungsbehörde wird es
 schriftlich durchgeführt.
@@ -2828,17 +2985,6 @@ Veranlagungsverfahren.
 3
 Ein Rückzug der Einsprache ist unbeachtlich, wenn anzunehmen ist,
 dass die Veranlagung unrichtig war.
-1
-
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-54
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 166
 1
 Die Behörde kann alle Steuerfaktoren neu festsetzen. Nach Anhören des
@@ -2848,7 +2994,7 @@ abändern.
 Der Entscheid ist kurz zu begründen. Der Einsprecher kann auf eine
 schriftliche Begründung verzichten.
 
-640.1
+Verfahren
 
 Entscheid
 
@@ -2861,18 +3007,26 @@ folgende finden sinngemäss auf die Grundsteuern Anwendung.
 Die Grundbuchämter und Notariate haben bei der Veranlagung der
 Grundstückgewinnsteuer mitzuwirken. Insbesondere sind sie verpflichtet,
 jede Übertragung von Grundeigentum der zuständigen Veranlagungsbehörde innert 14 Tagen schriftlich zu melden.
-1)2 Die Veranlagungsbehörde setzt den zur Sicherung des Steueranspruches notwendigen Betrag in allen Fällen fest; § 196 findet sinngemäss
-Anwendung. Mit der Eröffnung des Sicherstellungsentscheides oder der
-definitiven Veranlagung wird das Verfahren eingeleitet.
-§ 169
-Der Betrag der Handänderungssteuer ist vor Übertragung von Grundeigentum zu entrichten oder sicherzustellen.
-§ 170
-Der Steuerpflichtige hat jede steuerbegründende Veräusserung, die nicht
-durch Eintragung im Grundbuch erfolgt, innert 30 Tagen der Veranlagungsbehörde schriftlich zu melden.
 
 Allgemeines
 
 Grundstückgewinnsteuer
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
+57
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+1)2 Die Veranlagungsbehörde setzt den zur Sicherung des Steueranspruches notwendigen Betrag in allen Fällen fest; § 196 findet sinngemäss
+Anwendung. Mit der Eröffnung des Sicherstellungsentscheides oder der
+definitiven Veranlagung wird das Verfahren eingeleitet.
 
 Handänderungssteuer
 
@@ -2880,15 +3034,11 @@ Meldepflicht bei
 Handänderung
 ohne Grundbucheintrag
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-55
-
-640.1
-
-Staats- und Gemeindesteuern - G
+§ 169
+Der Betrag der Handänderungssteuer ist vor Übertragung von Grundeigentum zu entrichten oder sicherzustellen.
+§ 170
+Der Steuerpflichtige hat jede steuerbegründende Veräusserung, die nicht
+durch Eintragung im Grundbuch erfolgt, innert 30 Tagen der Veranlagungsbehörde schriftlich zu melden.
 
 IV. Verfahren bei Erhebung der Quellensteuer
 Verfahrenspflichten
@@ -2896,9 +3046,6 @@ Verfahrenspflichten
 Entscheid
 
 Nachforderung
-
-Einsprache und
-Rechtsmittel
 
 § 171
 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung haben
@@ -2915,34 +3062,47 @@ Entscheid zum Steuerabzug verpflichtet.
 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder
 ungenügend vorgenommen, verpflichtet ihn die Veranlagungsbehörde zur
 Nachzahlung der Steuer.
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+58
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 § 174
 Dem Steuerpflichtigen und dem Schuldner der steuerbaren Leistung
 stehen Einsprachemöglichkeit und Rechtsmittel zu.
 
-8. Abschnitt: Rechtsmittel, Berichtigung
+Einsprache und
+Rechtsmittel
+
+8. Abschnitt: Rechtsmittel, Berichtigung, Revision 1)
 I. Rechtsmittel
-Rekurs
-
 § 175 1)
+1
 Gegen Einspracheentscheide der Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung Rekurs bei der Steuerrekurskommission erheben.
-
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-56
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-§ 176
-Gegen Entscheide der Steuerrekurskommission kann neben dem Steuerpflichtigen auch die Steuerverwaltung Beschwerde führen.
+2
+§ 164 Absatz 3 gilt sinngemäss.
+§ 176 1)
+1
+Gegen Entscheide der Steuerrekurskommission kann innert 30 Tagen seit
+der Eröffnung Beschwerde beim Verwaltungsgericht erhoben werden. Zur
+Beschwerde berechtigt ist auch die Steuerverwaltung.
+2
+Die Gerichtsferien gemäss § 63 des Gesetzes über die Verwaltungsrechtspflege 2) haben im Steuerverfahren keine Geltung.
+3
+§ 164 Absatz 3 gilt sinngemäss.
 § 177
 Beweismittel, deren Vorlage im Veranlagungsverfahren trotz Aufforderung verweigert wurde, können im Rechtsmittelverfahren nicht mehr
 gewürdigt werden.
 § 178
 Eine Ermessensveranlagung kann nur auf Willkür überprüft werden.
 
-640.1
+Rekurs
 
 Beschwerde
 
@@ -2950,7 +3110,23 @@ Beweismittel
 
 Ermessensveranlagung
 
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) 170.1
+
+1/2008
+
+59
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 II. Berichtigung
+Berichtigung
+
 § 179
 1
 Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden
@@ -2960,7 +3136,40 @@ wegen berichtigt werden.
 Gegen die Berichtigung oder deren Ablehnung können Einsprache und
 Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
-Berichtigung
+III. Revision 1)
+Revision
+
+§ 179a 1)
+1
+Eine rechtskräftige Verfügung oder ein rechtskräftiger Entscheid kann
+auf Antrag oder von Amtes wegen zu Gunsten des Steuerpflichtigen revidiert werden:
+a. wenn erhebliche Tatsachen oder Beweismittel entdeckt werden;
+b. wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein
+mussten, ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
+c. wenn ein Verbrechen oder ein Vergehen die Verfügung oder den Entscheid beeinflusst hat.
+2
+Die Revision ist ausgeschlossen, wenn der Antragssteller als Revisionsgrund vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im
+ordentlichen Verfahren hätte geltend machen können.
+3
+Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des
+Revisionsgrundes, spätestens aber innert zehn Jahren nach Eröffnung der
+Verfügung oder des Entscheides eingereicht werden.
+4
+Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig,
+welche die fragliche Verfügung oder den fraglichen Entscheid erlassen
+hat.
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+60
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
 
 9. Abschnitt: Inventar
 § 180
@@ -2975,27 +3184,6 @@ Die Inventaraufnahme erfolgt durch den Notar. Die Gemeinde ist bei der
 Inventaraufnahme vertreten.
 2
 Die Steuerverwaltung kann an der Inventaraufnahme teilnehmen.
-
-1/2007
-
-Pflicht zur
-Inventaraufnahme
-
-Inventarbehörde
-
-57
-
-640.1
-
-Gegenstand
-
-Sicherung der
-Inventaraufnahme
-
-Mitwirkungspflicht
-
-Staats- und Gemeindesteuern - G
-
 § 182
 1)1 In das Inventar wird das am Todestag bestehende Vermögen des Erblassers, seines in ungetrennter Ehe lebenden Ehegatten und der unter
 seiner elterlichen Sorge stehenden minderjährigen Kinder aufgenommen.
@@ -3018,7 +3206,29 @@ Erblassers von Bedeutung sein können, Auskunft zu erteilen,
 Nachlass Aufschluss verschaffen können, vorzuweisen,
 3. alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur
 Verfügung gestanden haben.
-2
+
+Pflicht zur
+Inventaraufnahme
+
+Inventarbehörde
+
+Gegenstand
+
+Sicherung der
+Inventaraufnahme
+
+Mitwirkungspflicht
+
+1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+61
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 Erhalten sie nach Aufnahme des Inventars Kenntnis von Gegenständen
 des Nachlasses, die nicht im Inventar verzeichnet sind, haben sie diese
 innert zehn Tagen der Inventarbehörde bekanntzugeben.
@@ -3030,14 +3240,13 @@ und Behältnisse zu gewähren.
 Der Inventaraufnahme hat mindestens ein handlungsfähiger Erbe und in
 der Regel der gesetzliche Vertreter unmündiger oder entmündigter Erben
 beizuwohnen.
+2
 
-1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+Auskunfts-,
+Bescheinigungspflicht
 
-58
-
-1/2007
-
-Staats- und Gemeindesteuern - G
+Mitteilungspflich
+t
 
 § 185
 1
@@ -3057,22 +3266,23 @@ Verstorbenen.
 2
 Ordnet die Vormundschaftsbehörde oder der Richter eine Inventaraufnahme an, ist diese der Inventarbehörde zur Verfügung zu stellen.
 
-640.1
-
-Auskunfts-,
-Bescheinigungspflicht
-
-Mitteilungspflicht
-
 10. Abschnitt: Bezug und Sicherung der Steuer
 I. Fälligkeit der Steuer
+Fälligkeit
+
+62
+
 § 187
 1
 Der Regierungsrat bestimmt den Zeitpunkt der Fälligkeit der Steuer.
 2
 Die Steuer kann in Raten bezogen werden.
 
-Fälligkeit
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
 
 II. Steuerbezug
 § 188 1)
@@ -3083,33 +3293,53 @@ von Gewinn und Kapital juristischer Personen werden in jeder Steuerperiode provi
 Die provisorische Steuerrechnung wird nach Massgabe des mutmasslich
 geschuldeten Steuerbetrages ausgestellt. Dabei können insbesondere die
 letzte Veranlagung oder die letzte Steuererklärung berücksichtigt werden.
-
-Provisorischer
-Bezug
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-59
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
 3
 Gegen die provisorische Steuerrechnung kann der Steuerpflichtige bei
 der Gemeinde innert 30 Tagen seit Zustellung schriftlich Einsprache
 erheben. Dabei kann er nur die Steuerpflicht bestreiten oder geltend
 machen, der mutmassliche Steuerbetrag entspreche nicht dem in Rechnung gestellten.
-4
-Der Einspracheentscheid der Gemeinde ist endgültig.
+2)4 Einspracheentscheide der Gemeinde können mit Rekurs bei der Steuerrekurskommission angefochten werden; deren Entscheide sind endgültig.
+§ 188a 3)
+Die Schlussrechnung wird dem Steuerpflichtigen nach Vornahme der
+Veranlagung zugestellt. Bisher erfolgte Zahlungen werden an die veranlagte Steuer angerechnet.
+§ 189 3)
+1
+Mit der Schlussrechnung werden Ausgleichszinsen berechnet:
+1. zugunsten des Steuerpflichtigen auf allen Zahlungen, die er aufgrund
+einer provisorischen Steuerrechnung bis zur Schlussrechnung geleistet hat;
+2. zulasten des Steuerpflichtigen auf dem veranlagten Steuerbetrag ab
+dem Verfalltag in der Steuerperiode.
+4)2 Auf Kapitalleistungen nach § 39 sowie auf der ergänzenden Vermögenssteuer nach § 50 werden keine Ausgleichszinsen berechnet.
+
+Provisorischer
+Bezug
 
 Schlussrechnung
 
 Ausgleichszinsen
 
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+4) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+1/2008
+
+63
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 Verzugszins
+
+§ 190 1)
+Auf dem veranlagten Steuerbetrag wird nach Ablauf der Zahlungsfrist,
+ungeachtet eines allfälligen Einsprache- oder Rechtsmittelverfahrens, ein
+Verzugszins geschuldet.
 
 Rückerstattungszins
 
@@ -3118,21 +3348,13 @@ an ungetrennt
 lebende
 Ehegatten
 
-§ 188a 1)
-Die Schlussrechnung wird dem Steuerpflichtigen nach Vornahme der
-Veranlagung zugestellt. Bisher erfolgte Zahlungen werden an die veranlagte Steuer angerechnet.
-§ 189 1)
-1
-Mit der Schlussrechnung werden Ausgleichszinsen berechnet:
-1. zugunsten des Steuerpflichtigen auf allen Zahlungen, die er aufgrund
-einer provisorischen Steuerrechnung bis zur Schlussrechnung geleistet hat;
-2. zulasten des Steuerpflichtigen auf dem veranlagten Steuerbetrag ab
-dem Verfalltag in der Steuerperiode.
-2)2 Auf Kapitalleistungen nach § 39 sowie auf der ergänzenden Vermögenssteuer nach § 50 werden keine Ausgleichszinsen berechnet.
-§ 190 1)
-Auf dem veranlagten Steuerbetrag wird nach Ablauf der Zahlungsfrist,
-ungeachtet eines allfälligen Einsprache- oder Rechtsmittelverfahrens, ein
-Verzugszins geschuldet.
+Steuerrückerstattung an
+geschiedene oder
+getrennt lebende
+Ehegatten
+
+Zinsen, Limiten
+
 § 190a 1)
 Auf Steuerrückerstattungen gemäss § 195 werden Zinsen gewährt.
 § 190b 1)
@@ -3142,15 +3364,6 @@ ungetrennter Ehe leben, gilt jeder Ehegatte als berechtigt, Zahlungen
 entgegenzunehmen.
 2
 Steuerrückerstattungen können mit offenen Steuerforderungen verrechnet werden.
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-60
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 190c 1)
 1
 Wurden die Ehegatten geschieden oder haben sie sich rechtlich oder
@@ -3171,49 +3384,30 @@ Der Regierungsrat bestimmt den Zinsfuss für Ausgleichs-, Verzugs- und
 Rückerstattungszinsen.
 2
 Der Regierungsrat kann für Steuern, Ausgleichs-, Verzugs- oder Rückerstattungszinsen untere Limiten festlegen.
+
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+
+64
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
 § 191a 1)
+1
 Gegen die Schlussrechnung sowie gegen Entscheide über Verzugs- oder
 Rückerstattungszinsen kann bei der Bezugsbehörde Einsprache erhoben
 werden.
-2
-Einspracheentscheide der kommunalen Bezugsbehörde können mit
-Rekurs bei der Steuerverwaltung, jene der kantonalen Bezugsbehörde
-beim Departement angefochten werden; deren Entscheide sind endgültig.
+2)2 Einspracheentscheide der kommunalen und kantonalen Bezugsbehörden können mit Rekurs bei der Steuerrekurskommission
+angefochten werden; deren Entscheide sind endgültig.
 3
 Im Übrigen gelten die Bestimmungen über das Einsprache- und Rekursverfahren sinngemäss.
-1
-
 § 192
 1
 Wird der Steuerbetrag trotz Mahnung nicht bezahlt, ist Betreibung einzuleiten.
 2
 Die Mahnung kann durch persönlichen Brief oder durch Bekanntgabe
 von Fälligkeit und Aufforderung zur Zahlung im amtlichen Publikationsorgan der Gemeinde erfolgen.
-
-640.1
-
-Steuerrückerstattung an
-geschiedene oder
-getrennt lebende
-Ehegatten
-
-Zinsen, Limiten
-
-Einsprache,
-Rekurs
-
-Zwangsvollstreckung
-
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-1/2007
-
-61
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
 3
 Hat der Zahlungspflichtige keinen Wohnsitz in der Schweiz oder wurde
 ein Arrest gelegt, kann ohne vorgängige Mahnung Betreibung eingeleitet
@@ -3221,27 +3415,53 @@ werden.
 1)4 Rechtskräftige Entscheide der Steuer- oder Gerichtsbehörden über
 Steuerveranlagungen, provisorische Steuerrechnungen, Bussen, Zinsen
 und Kosten sowie Pfandrechtsentscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und
-Konkurs 2) gleichgestellt. Die gleichen Wirkungen haben Sicherstellungsentscheide, sobald sie eröffnet sind.
+Konkurs 3) gleichgestellt. Die gleichen Wirkungen haben Sicherstellungsentscheide, sobald sie eröffnet sind.
+
+640.1
+
+Einsprache,
+Rekurs
+
+Zwangsvollstreckung
 
 III. Stundung und Erlass
-Stundung
-
-Erlass
-
 § 193
-1
-Ist ein Steuerpflichtiger in Zahlungsschwierigkeiten, kann auf schriftlich
-begründetes Gesuch hin Stundung gewährt werden.
+2)1 Ist ein Steuerpflichtiger in Zahlungsschwierigkeiten, kann ihm auf
+schriftlich begründetes Gesuch hin Stundung oder Ratenzahlung gewährt
+werden.
 2
 Gestundete Beträge sind in der Regel zu verzinsen.
-3
-Gesuche um Stundung bis 16 Monate entscheidet die Bezugsbehörde, in
-den übrigen Fällen die Steuerverwaltung. Deren Entscheide sind endgültig.
+
+Stundung
+
+1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+3) SR 281.1
+
+1/2008
+
+65
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+1)3 Über Gesuche um Stundung bis 16 Monate oder um Ratenzahlungen
+für das laufende Steuerjahr entscheidet die Bezugsbehörde, in den übrigen
+Fällen die Steuerverwaltung; deren Entscheide sind endgültig.
 4
 Die Stundung kann von einer angemessenen Sicherheitsleistung abhängig gemacht werden.
 5
 Die Stundung ist zu widerrufen, wenn ihre Voraussetzungen wegfallen
 oder wenn die Bedingungen, an die sie geknüpft ist, nicht erfüllt werden.
+
+Erlass
+
+Rückforderung
+
 § 194
 1
 Liegen Verhältnisse vor, bei denen die Bezahlung der Steuer oder einer
@@ -3252,91 +3472,59 @@ Als Erlassgründe gelten insbesondere Erwerbsunfähigkeit, andauernde
 Krankheit, Unglücksfälle oder Unterstützungsbedürftigkeit.
 3
 Über Erlassgesuche entscheidet:
-1. 3) die Bezugsbehörde bis Fr. 5 000.– pro Steuerjahr;
-2. 3) die Steuerverwaltung in den übrigen Fällen.
-
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-2) SR 281.1
-3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-62
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
-Entscheide der Gemeinde können bei der Steuerverwaltung angefochten
-werden, Entscheide der Steuerverwaltung über Fr. 5000.– pro Steuerjahr
-beim Departement; dieses entscheidet endgültig.
-5
-Entscheide der Gemeinden gemäss Absatz 3 Ziffer 1 können von der
-Steuerverwaltung beim Departement angefochten werden.
-4
-
+1. 2) die Bezugsbehörde bis Fr. 5 000.– pro Steuerjahr;
+2. 2) die Steuerverwaltung in den übrigen Fällen.
+1)4 Entscheide der Bezugsbehörde sowie der Steuerverwaltung können mit
+Rekurs bei der Steuerrekurskommission angefochten werden; deren Entscheide sind endgültig.
+1)5 Entscheide der kommunalen Bezugsbehörden können von der Steuerverwaltung bei der Steuerrekurskommission angefochten werden.
 § 195
 Die Rückforderung bezahlter Steuern ist innert fünf Jahren nach Ablauf
 des Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der
 zuständigen Bezugsbehörde geltend zu machen. Deren Entscheid unterliegt dem Rekurs an das Departement.
 
-Rückforderung
-
 IV. Steuersicherung
+Sicherstellung,
+Arrest
+
 § 196
 1
 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheint
 die von ihm geschuldete Steuer als gefährdet, kann die Steuerverwaltung
-auch vor der rechtskräftigen Feststellung des Steuerbetrages die Sicherstellung verlangen. Im Sicherstellungsentscheid ist der sicherzustellende
+auch vor der rechtskräftigen Feststellung des Steuerbetrages die Sicher1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+66
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
+stellung verlangen. Im Sicherstellungsentscheid ist der sicherzustellende
 Betrag anzugeben.
 2
 Die Sicherstellung ist in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften, Grundpfand oder Bankbürgschaft zu leisten.
-3
-Der Sicherstellungsentscheid kann durch Rekurs beim Departement
-angefochten werden; dieses entscheidet endgültig. Der Rekurs hemmt die
-Vollstreckung des Sicherstellungsentscheides nicht.
+1)3 Der Sicherstellungsentscheid kann mit Rekurs bei der Steuerrekurskommission angefochten werden; deren Entscheid ist endgültig.
+Der Rekurs hemmt die Vollstreckung des Sicherstellungsentscheides
+nicht.
 4
 Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des
-Bundesgesetzes über Schuldbetreibung und Konkurs 1).
+Bundesgesetzes über Schuldbetreibung und Konkurs 2).
 § 197
 Einträge im Handelsregister über juristische Personen sowie Zweigniederlassungen ausländischer Unternehmungen dürfen nur mit Zustimmung der
 Steuerverwaltung gelöscht werden.
 § 198
 1
-Die Steuern vom Grundeigentum sind gemäss § 68 EG ZGB 2) grundpfandgesichert.
-
-Sicherstellung,
-Arrest
-
-Löschung im
-Handelsregister
-
-Gesetzliches
-Pfandrecht
-
-1) SR 281.1
-2) 210
-
-1/2007
-
-63
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
+Die Steuern vom Grundeigentum sind gemäss § 68 EG ZGB 3) grundpfandgesichert.
 2
 Das Grundpfand besteht auch für Steuerforderungen, die bei Veräusserungen nach § 127 Absatz 2 entstehen.
 3
 Der Erwerber kann von der Steuerverwaltung Auskunft über die anfallenden Steuern verlangen.
-
-Ausübung des
-Pfandrechtes
-
-Wirkung des
-Pfandrechtsentscheides
-
-§ 199 1)
+§ 199 4)
 1
 Will die Steuerverwaltung das Pfandrecht geltend machen, erlässt sie vor
 Einleitung der Betreibung auf Pfandverwertung gegenüber dem Pfandeigentümer einen Entscheid.
@@ -3346,10 +3534,39 @@ und der Pfandeigentümer zur Tilgung der Steuerschuld angehalten.
 3
 Das Pfandrecht ist nach Rechtskraft des Entscheides gemäss Absatz 1
 beim Grundbuchamt zur Anmerkung anzumelden.
+
+Löschung im
+Handelsregister
+
+Gesetzliches
+Pfandrecht
+
+Ausübung des
+Pfandrechtes
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) SR 281.1
+3) 210
+4) Vom Bund genehmigt am 29. Juni 2001.
+
+1/2008
+
+67
+
+640.1
+
+Wirkung des
+Pfandrechtsentscheides
+
+Staats- und Gemeindesteuern - G
+
 § 200
 1
 Der Erlass des Pfandrechtsentscheides hemmt den Lauf der Fristen
-gemäss § 68 EG ZGB 2).
+gemäss § 68 EG ZGB 1).
 2
 Die Fristen laufen weiter, wenn innerhalb von drei Monaten seit Eintritt
 der Rechtskraft die Betreibung auf Pfandverwertung nicht eingeleitet
@@ -3358,8 +3575,14 @@ wird.
 V. Ablieferung und Aufteilung
 Mitwirkungsentschädigung
 
+Aufteilung der
+Quellensteuer
+
+Aufteilung der
+Grundsteuern
+
 § 201
-3)1 Für die Mithilfe bei der Veranlagung der Steuerpflichtigen sowie für
+2)1 Für die Mithilfe bei der Veranlagung der Steuerpflichtigen sowie für
 den Bezug und die Ablieferung der Staatssteuer erhalten die Politischen
 Gemeinden jährlich eine Entschädigung von insgesamt zwei Prozent der
 einfachen Staatssteueranlage zu 100 Prozent. Die Aufteilung auf die
@@ -3369,46 +3592,38 @@ Staatssteueranlage des Vorjahres vorgenommen.
 2
 Soweit die Gemeinde bei der Veranlagung natürlicher Personen mitwirkt, wird eine zusätzliche Entschädigung vergütet, deren Höhe der
 Regierungsrat festlegt.
+3
+Einer Gemeinde, die den Steuerbezug oder die Ablieferung der Steuer an
+den Staat nicht vorschriftsgemäss durchführt, wird die Mitwirkungsentschädigung nicht oder nur zum Teil ausgerichtet.
+§ 202
+Der Regierungsrat regelt die Aufteilung der Quellensteuer zwischen
+Kanton und Gemeinden nach Massgabe der durchschnittlichen Steuerfüsse.
+§ 203 3)
+2)1 Der Ertrag der Liegenschaftensteuer fällt zu 55 Prozent an die
+Politische Gemeinde und zu 45 Prozent an den Kanton.
 
-1) Vom Bund genehmigt am 29. Juni 2001.
-2) 210
-3) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+1) 210
+2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
+3) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-64
+68
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
 640.1
 
-Einer Gemeinde, die den Steuerbezug oder die Ablieferung der Steuer an
-den Staat nicht vorschriftsgemäss durchführt, wird die Mitwirkungsentschädigung nicht oder nur zum Teil ausgerichtet.
-
-3
-
-§ 202
-Der Regierungsrat regelt die Aufteilung der Quellensteuer zwischen
-Kanton und Gemeinden nach Massgabe der durchschnittlichen Steuerfüsse.
-§ 203 1)
-2)1 Der Ertrag der Liegenschaftensteuer fällt zu 55 Prozent an die
-Politische Gemeinde und zu 45 Prozent an den Kanton.
-3)2 Der Ertrag der Grundstückgewinnsteuer fällt zu 45 Prozent an den
+1)2 Der Ertrag der Grundstückgewinnsteuer fällt zu 45 Prozent an den
 Kanton, zu 25 Prozent an die Politische Gemeinde und zu 25 Prozent an
 die Schulgemeinden. Die restlichen 5 Prozent fallen an die Kirchgemeinde jener Konfession, welcher der Steuerpflichtige angehört. Gehört
 ein Steuerpflichtiger keiner staatlich anerkannten Kirche an, fällt dieser
 Anteil an die Politische Gemeinde. Die Aufteilung zwischen Sekundarund Primarschulgemeinde erfolgt im Verhältnis der Steuerfüsse.
 
-Aufteilung der
-Quellensteuer
-
-Aufteilung der
-Grundsteuern
-
 11. Abschnitt: Nachsteuer- und Steuerstrafverfahren
 I. Nachsteuern
 § 204
-1)1 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der
+2)1 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der
 Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht
 unterblieben oder eine rechtskräftige Veranlagung unvollständig ist, oder
 ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder Vergehen gegen die Steuerbehörde zurückzuführen, wird die
@@ -3417,39 +3632,39 @@ nicht erhobene Steuer samt Zins als Nachsteuer eingefordert.
 Bei nichtperiodischen Steuern gilt eine Veranlagung als unterblieben,
 wenn der Steuertatbestand am Ende des Kalenderjahres, welches auf das
 steuerbare Ereignis folgt, nicht gemeldet ist.
-
-Voraussetzungen
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
-3) Fassung gemäss G vom 23. Februar 2005 betreffend die Änderung des G über
-
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-1/2007
-
-65
-
-640.1
-
-Verwirkung
-
-Verfahren
-
-Staats- und Gemeindesteuern - G
-
 § 205
-1)1 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre
+2)1 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre
 nach Ablauf der Steuerperiode, für die eine Veranlagung zu Unrecht
 unterblieben oder eine rechtskräftige Veranlagung unvollständig ist.
 2
 Die Eröffnung des Verfahrens wegen Steuerhinterziehung oder Steuervergehens gilt zugleich als Einleitung des Nachsteuerverfahrens.
-1)3 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf
+2)3 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf
 der Steuerperiode, auf die sie sich bezieht.
 § 206
 1
 Die Einleitung eines Nachsteuerverfahrens wird dem Steuerpflichtigen
 schriftlich mitgeteilt.
+
+Voraussetzungen
+
+Verwirkung
+
+Verfahren
+
+1) Fassung gemäss G vom 23. Februar 2005 betreffend die Änderung des G über
+
+die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+69
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 2
 Das Verfahren, das beim Tod des Steuerpflichtigen noch nicht eingeleitet
 oder noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet
@@ -3476,17 +3691,12 @@ wird mit Busse bestraft.
 Die Busse beträgt bis zu Fr. 1000.–, in schweren Fällen oder bei Rückfall
 bis zu Fr. 10 000.–.
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-66
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
 B. Steuerhinterziehung
+Vollendete
+Begehung
+
+70
+
 § 208
 1
 Mit Busse wird bestraft, wer
@@ -3499,10 +3709,18 @@ Erlass erwirkt.
 Die Busse entspricht in der Regel der hinterzogenen Steuer. Sie kann bei
 leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem
 Verschulden bis auf das Dreifache erhöht werden.
-3
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
 Zeigt der Fehlbare die Steuerhinterziehung an, bevor die Steuerbehörde
 davon Kenntnis hat, wird die Busse auf einen Fünftel der hinterzogenen
 Steuer ermässigt.
+3
+
 § 209
 Wer eine Steuerhinterziehung zu begehen versucht, wird mit Busse
 bestraft.
@@ -3518,9 +3736,21 @@ des Steuerpflichtigen mit Busse bestraft und haftet überdies solidarisch
 für die hinterzogene Steuer.
 2
 Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder bei Rückfall bis zu Fr. 50 000.–.
+§ 211
+Wer als Erbe, Erbenvertreter, Testamentsvollstrecker oder als Dritter
+Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet
+ist, verheimlicht oder in der Absicht beiseite schafft, sie der Inventaraufnahme zu entziehen, oder wer dazu anstiftet, Hilfe leistet oder eine solche
+Tat begünstigt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft.
+2
+Der Versuch ist strafbar.
+3
+Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder bei Rückfall bis zu Fr. 50 000.–.
+1
 
-Vollendete
-Begehung
+§ 212
+Unterliegt ein verheirateter Steuerpflichtiger der gemeinsamen Besteuerung, wird er nur für die Hinterziehung von eigenem Einkommen und
+Vermögen gebüsst.
+1
 
 Versuchte
 Begehung
@@ -3530,14 +3760,6 @@ Gehilfenschaft,
 sonstige
 Mitwirkung
 
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-67
-
-640.1
-
 Verheimlichen
 oder Beiseiteschaffen von
 Nachlasswerten
@@ -3546,40 +3768,28 @@ im Inventarverfahren
 Steuerhinterziehung von
 Ehegatten
 
-Erbenhaftung
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-Juristische
-Personen
+1/2008
 
-68
+71
+
+640.1
 
 Staats- und Gemeindesteuern - G
 
-§ 211
-1
-Wer als Erbe, Erbenvertreter, Testamentsvollstrecker oder als Dritter
-Nachlasswerte, zu deren Bekanntgabe er im Inventarverfahren verpflichtet
-ist, verheimlicht oder in der Absicht beiseite schafft, sie der Inventaraufnahme zu entziehen, oder wer dazu anstiftet, Hilfe leistet oder eine solche
-Tat begünstigt, wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft.
-2
-Der Versuch ist strafbar.
-3
-Die Busse beträgt bis zu Fr. 10 000.–, in schweren Fällen oder bei Rückfall bis zu Fr. 50 000.–.
-§ 212
-1
-Unterliegt ein verheirateter Steuerpflichtiger der gemeinsamen Besteuerung, wird er nur für die Hinterziehung von eigenem Einkommen und
-Vermögen gebüsst.
 2
 Jedem Ehegatten steht der Nachweis offen, dass die Hinterziehung
 seines Einkommens und Vermögens durch den anderen Ehegatten ohne
 sein Wissen erfolgte oder dass er ausserstande war, die Hinterziehung zu
 verhindern. Gelingt dieser Nachweis, wird der andere Ehegatte wie für die
 Hinterziehung eigenen Einkommens und Vermögens gebüsst.
-§ 213
-Die Erben des Steuerpflichtigen, der eine Steuerhinterziehung begangen
-hat, haften solidarisch ohne Rücksicht auf eigenes Verschulden für die im
-Zeitpunkt des Todes rechtskräftig festgesetzte Busse bis zum Betrag ihres
-Erbteils mit Einschluss der Vorempfänge.
+
+§ 213 1)
+
+Juristische
+Personen
+
 § 214
 1
 Werden in bezug auf eine juristische Person Verfahrenspflichten verletzt,
@@ -3597,13 +3807,12 @@ Bei Körperschaften oder Anstalten des ausländischen Rechtes und bei
 ausländischen Personengesamtheiten ohne juristische Persönlichkeit sind
 die Absätze 1 bis 3 sinngemäss anwendbar.
 
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-640.1
-
 C. Steuervergehen
+Steuerbetrug
+
+Nichtablieferung
+von Quellensteuern
+
 § 215
 1
 Wer zum Zweck einer Steuerhinterziehung im Sinne der §§ 208 bis 210
@@ -3615,10 +3824,17 @@ Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 Wer zum Steuerabzug an der Quelle verpflichtet ist und die Steuern nicht
 abliefert, wird mit Gefängnis oder mit Busse bis zu Fr. 30 000.– bestraft.
 
-Steuerbetrug
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
 
-Nichtablieferung
-von Quellensteuern
+2008.
+
+72
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
 
 D. Verfahren
 § 217
@@ -3642,20 +3858,7 @@ Die Strafverfolgung verjährt:
 1. bei Verletzung von Verfahrenspflichten zwei Jahre nach rechtskräftigem Abschluss des Veranlagungsverfahrens;
 2. bei versuchter Steuerhinterziehung vier Jahre nach rechtskräftigem
 Abschluss des Veranlagungsverfahrens;
-
-1/2007
-
-Verletzung
-von Verfahrenspflichten,
-Steuerhinterziehung
-
-69
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-3. 1) bei vollendeter Steuerhinterziehung zehn Jahre nach Ablauf der
+3. 1)bei vollendeter Steuerhinterziehung zehn Jahre nach Ablauf der
 Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig
 veranlagt wurde oder der Steuerabzug an der Quelle unvollständig
 erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahres, in dem
@@ -3665,16 +3868,30 @@ Erlass erwirkt oder Vermögenswerte im Inventarverfahren verheimlicht oder beise
 Die Verjährung wird durch jede Verfolgungshandlung unterbrochen. Mit
 jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen, sie kann
 insgesamt nicht um mehr als die Hälfte ihrer gesetzlichen Dauer verlängert werden.
-
-Steuervergehen
-
 § 220
-1
 Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn
 Jahren, seit der Täter die letzte strafbare Handlung ausgeführt hat.
 2
 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber
 dem Täter, dem Anstifter oder dem Gehilfen mit Wirkung für alle diese
+1
+
+Verletzung
+von Verfahrenspflichten,
+Steuerhinterziehung
+
+Steuervergehen
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+73
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 Personen unterbrochen. Mit der Unterbrechung beginnt die Verjährung
 neu zu laufen; sie kann insgesamt nicht um mehr als fünf Jahre verlängert
 werden.
@@ -3692,26 +3909,24 @@ Die Verjährung richtet sich nach § 153.
 Steuerarten,
 Gemeindesteuerfuss
 
+Bestand und
+Umfang der
+Steuerpflicht
+
+Kirchensteuer
+juristischer
+Personen
+
 § 222
-1
-Die Munizipal-, Orts-, Schul- und Kirchgemeinden können Gemeindesteuern in Prozenten der einfachen Steuer erheben.
+1)1 Politische Gemeinden, Schul- und Kirchgemeinden können Gemeindesteuern in Prozenten der einfachen Steuer erheben.
 2
 Sie bestimmen jährlich den Steuerfuss.
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-70
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
 § 223
 1
 Die Entscheide für die Staatssteuer über Bestand und Umfang der
 Steuerpflicht sowie über die Fälligkeit der Steuern gelten auch für die
 Gemeindesteuern.
-1)2 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im interkommunalen Verhältnis kann der Regierungsrat die interkantonalen
+2)2 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im interkommunalen Verhältnis kann der Regierungsrat die interkantonalen
 Grundsätze sinngemäss als anwendbar erklären.
 3
 Bei Steuerpflicht in mehreren thurgauischen Gemeinden erfolgt eine
@@ -3721,18 +3936,24 @@ mindestens Fr. 100.– beträgt.
 1
 Die juristischen Personen haben sowohl den evangelischen als auch den
 katholischen Kirchgemeinden Steuern zu entrichten.
-2
-Massgebend für die Kirchensteuer ist das Verhältnis von Niedergelassenen und Aufenthaltern der beiden Konfessionen der Munizipalgemeinde, in der die juristische Person steuerpflichtig ist.
+
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+
+74
+
+1/2008
+
+Staats- und Gemeindesteuern - G
 
 640.1
 
-Bestand und
-Umfang der
-Steuerpflicht
+Massgebend für die Kirchensteuer ist das Verhältnis von Niedergelassenen und Aufenthaltern der beiden Konfessionen der Munizipalgemeinde, in der die juristische Person steuerpflichtig ist.
 
-Kirchensteuer
-juristischer
-Personen
+2
 
 3. Teil: Übergangs- und Schlussbestimmungen
 § 225
@@ -3748,6 +3969,10 @@ Steuerpflichtigen beruht, nur zum Teil, mindestens aber zu 20 Prozent vom Steuer
 2
 Den Leistungen des Steuerpflichtigen sind die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von Dritten, wenn
 der Steuerpflichtige den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
+§ 226
+Beiträge des Versicherten für den Einkauf von Beitragsjahren können
+abgezogen werden, wenn die Altersleistungen nach dem 31. Dezember
+2001 zu laufen beginnen oder fällig werden.
 
 Renten und
 Kapitalabfindungen aus
@@ -3755,44 +3980,49 @@ Einrichtungen
 der beruflichen
 Vorsorge
 
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-
-1/2007
-
-71
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
 Einkauf von
 Beitragsjahren
 
-§ 226
-Beiträge des Versicherten für den Einkauf von Beitragsjahren können
-abgezogen werden, wenn die Altersleistungen nach dem 31. Dezember
-2001 zu laufen beginnen oder fällig werden.
 § 227 1)
+§ 228
+Das Gesetz über die Staats- und Gemeindesteuern vom 9. Juli 1964 wird
+aufgehoben.
+2
+Veranlagungen für frühere Steuerjahre oder für Tatbestände, die sich vor
+Inkrafttreten dieses Gesetzes ereignet haben, werden aufgrund des bisherigen Rechtes vorgenommen.
+1
 
 Bisheriges Recht
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+75
+
+640.1
 
 Inkrafttreten
 
 Übergang von der
 Wertzerlegungszur Präponderanzmethode
 
-§ 228
-1
-Das Gesetz über die Staats- und Gemeindesteuern vom 9. Juli 1964 wird
-aufgehoben.
-2
-Veranlagungen für frühere Steuerjahre oder für Tatbestände, die sich vor
-Inkrafttreten dieses Gesetzes ereignet haben, werden aufgrund des bisherigen Rechtes vorgenommen.
+Kapitalversicherungen
+mit Einmalprämie
+
+Wechsel der
+zeitlichen
+Bemessung
+für natürliche
+Personen
+
+Staats- und Gemeindesteuern - G
+
 § 229
 1
 Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-2)2 Die §§ 25 Ziffer 5 und 34 Ziffer 5 dürfen, soweit sie die Kinderunterhaltsbeiträge betreffen, nicht vor dem 1. Januar 1997 in Kraft treten.
-§ 230 1)
+1)2 Die §§ 25 Ziffer 5 und 34 Ziffer 5 dürfen, soweit sie die Kinderunterhaltsbeiträge betreffen, nicht vor dem 1. Januar 1997 in Kraft treten.
+§ 230 2)
 1
 Wurden auf teilweise geschäftlich und teilweise privat genutzten
 Vermögenswerten, die nach ihrer überwiegenden Nutzung neu ausschliesslich als Privatvermögen gelten, Abschreibungen vorgenommen,
@@ -3804,17 +4034,7 @@ allein ergibt. Die Sozialabzüge gemäss § 36 werden nicht gewährt.
 3
 Die Jahressteuer wird veranlagt. Die Fälligkeit tritt erst bei der Veräusserung der Vermögenswerte ein. Mit der Veräusserung beginnt die
 Bezugsverjährung.
-
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) In Kraft gesetzt auf den 1. Januar 1997, 640.11, § 64 Absatz 3.
-
-72
-
-1/2007
-
-Staats- und Gemeindesteuern - G
-
-§ 231 1)
+§ 231 3)
 Bei Kapitalversicherungen gemäss § 22 Ziffer 2, die vor dem 1. Januar
 1999 abgeschlossen wurden, bleiben die Erträge steuerfrei, sofern bei
 Auszahlung das Vertragsverhältnis mindestens zehn Jahre gedauert oder
@@ -3823,7 +4043,19 @@ der Versicherte das 60. Altersjahr vollendet hat.
 1
 Die Einkommens- und Vermögenssteuer natürlicher Personen für die
 erste Steuerperiode nach Inkrafttreten dieser Bestimmung (Übergangsperiode) wird nur nach neuem Recht erhoben. Vorbehalten bleibt Absatz 3.
-2
+
+1) In Kraft gesetzt auf den 1. Januar 1997, 640.11, § 64 Absatz 3.
+2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+
+76
+
+1/2008
+
+Staats- und Gemeindesteuern - G
+
+640.1
+
 In der Übergangsperiode sowie im folgenden Steuerjahr können
 zusätzlich je hälftig die ausserordentlichen Kosten für den Unterhalt von
 privaten Liegenschaften in den beiden Kalenderjahren vor Inkrafttreten
@@ -3846,39 +4078,7 @@ Vorjahren ungewöhnlich hohe Dividenden, ferner Lotteriegewinne und
 realisierte stille Reserven auf Geschäftsvermögen, wie Kapital- und
 Aufwertungsgewinne, Auflösung von Rückstellungen oder Unterlassung
 geschäftsmässig notwendiger Abschreibungen und Rückstellungen.
-
-640.1
-
-Kapitalversicherungen
-mit Einmalprämie
-
-Wechsel der
-zeitlichen
-Bemessung
-für natürliche
-Personen
-
-1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-2) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-
-1/2007
-
-73
-
-640.1
-
-Wechsel der
-zeitlichen
-Bemessung für
-juristische
-Personen
-
-Gewinnsteuersatz 2006
-
-Kapitalgewinne
-auf Beteiligungen
-
-Staats- und Gemeindesteuern - G
+2
 
 § 233 1)
 1
@@ -3892,7 +4092,23 @@ das unmittelbar vor Inkrafttreten dieser Bestimmung abgeschlossen
 wurde, unterliegen für die Übergangsperiode einer separaten Jahressteuer
 zu einem Steuersatz von 6 Prozent, soweit sie die ausserordentlichen
 Aufwendungen sowie die verrechenbaren Verluste übersteigen.
-3
+
+Wechsel der
+zeitlichen
+Bemessung für
+juristische
+Personen
+
+1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+
+1/2008
+
+77
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
 Als ausserordentliche Erträge gelten insbesondere realisierte stille
 Reserven, wie Kapital- und Aufwertungsgewinne, Auflösung von Rückstellungen oder Unterlassung geschäftsmässig notwendiger Abschreibungen und Rückstellungen.
 4
@@ -3900,10 +4116,17 @@ Soweit die im Kalenderjahr des Inkrafttretens dieser Bestimmung zu
 Ende gehende Steuerperiode in das vorangegangene Kalenderjahr zurückreicht, werden die auf diesen Zeitraum entfallenden Steuern des vorangegangenen Steuerjahres an die für den gleichen Zeitraum berechneten
 Steuern der Übergangsperiode angerechnet; ein Überschuss wird nicht
 zurückerstattet. Die Anrechnung erfolgt aufgrund der einfachen Steuer.
-§ 234 2)
+3
+
+Gewinnsteuersatz 2006
+
+Kapitalgewinne
+auf Beteiligungen
+
+§ 234 1)
 In Abweichung zu den §§ 85, 87 Absatz 2 und 89 Absatz 2 beträgt der
 Gewinnsteuersatz für die Steuerperiode 2006 4,5 Prozent.
-§ 235 3)
+§ 235 2)
 1
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von
 zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrages
@@ -3913,16 +4136,16 @@ oder Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2009 erzi
 Für Beteiligungen, die vor dem 1. Januar 1999 im Besitz der Kapitalgesellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu
 Beginn des Geschäftsjahres, das im Kalenderjahr 1999 endet, als
 Gestehungskosten (§ 77 Ziffer 1 und § 86 Absatz 5 Ziffer 1).
-1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
-2) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
+
+1) Fassung gemäss G vom 14. September 2005, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
-3) Eingefügt durch G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
+2) Eingefügt durch G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-74
+78
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -3969,6 +4192,10 @@ In Abweichung von § 36 Absatz 2 können für die Steuerjahre 1999 und
 stehende oder erwerbsunfähige Kinder, für deren
 Unterhalt der Steuerpflichtige aufkommt, je Kind
 Fr. 3 700.–;
+der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
+Fr. 4 700.–;
+und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
+Fr. 6 700.–;
 
 Aufschub
 des Ausgleichs
@@ -3977,19 +4204,17 @@ Progression
 
 1) Fassung gemäss G vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2007
+1/2008
 
-75
+79
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
-der Abzug erhöht sich für jedes in Ausbildung stehende Kind nach Vollendung des 16. Altersjahres auf
-Fr. 4 700.–;
-und nach Vollendung des 20. Altersjahres bis höchstens zum vollendeten 26. Altersjahr auf
-Fr. 6 700.–;
-2. für erwerbsunfähige und unterstützungsbedürftige
+2.
+
+für erwerbsunfähige und unterstützungsbedürftige
 Personen, für deren Unterhalt der Steuerpflichtige zur
 Hauptsache aufkommt und für die kein Abzug gemäss
 Absatz 1 oder Absatz 2 Ziffer 1 gewährt wird,
@@ -4034,9 +4259,9 @@ Mit der Inkraftsetzung des Gesetzes vom 30. Juni 2004 betreffend
 1) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 2) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-76
+80
 
-1/2007
+1/2008
 
 Staats- und Gemeindesteuern - G
 
@@ -4063,9 +4288,9 @@ Versicherungsprämien
 
 1) Fassung gemäss G vom 30. Juni 2004, in Kraft gesetzt auf den 1. Januar 2005.
 
-1/2007
+1/2008
 
-77
+81
 
 640.1
 
@@ -4076,41 +4301,11 @@ Tabelle der Einfachen Einkommenssteuer 1)
 Steuerbares
 Einkommen
 
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
 11600
 11700
 11800
 11900
 12000
-
-0.–
-0.–
-2.–
-4.–
-6.–
-
-0,0000
-0,0000
-0,0169
-0,0336
-0,0500
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
 12100
 12200
 12300
@@ -4121,18 +4316,58 @@ zu 100 %
 12800
 12900
 13000
+13100
+13200
+13300
+13400
+13500
 
-8.–
-10.–
-12.–
-14.–
-16.–
-18.–
-20.–
-22.–
-24.–
-26.–
+Gemeinsam Besteuerte/
+Alleinerziehende
 
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+0.—
+0.—
+2.—
+4.—
+6.—
+8.—
+10.—
+12.—
+14.—
+16.—
+18.—
+20.—
+22.—
+24.—
+26.—
+28.—
+30.—
+32.—
+34.—
+36.—
+
+0,0000
+0,0000
+0,0169
+0,0336
+0,0500
 0,0661
 0,0820
 0,0976
@@ -4143,120 +4378,74 @@ zu 100 %
 0,1719
 0,1860
 0,2000
+0.2137
+0.2273
+0.2406
+0.2537
+0.2667
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-13100
-13200
-13300
-13400
-13500
+1) Stand 2008.
 
-28.–
-30.–
-32.–
-34.–
-36.–
+82
 
-0,2137
-0,2273
-0,2406
-0,2537
-0,2667
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-1) Stand 2005.
-
-78
-
-1/2007
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
 
 13600
 13700
 13800
 13900
 14000
-
-38.–
-40.–
-42.–
-44.–
-46.–
-
-0,2794
-0,2920
-0,3043
-0,3165
-0,3286
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
 14100
 14200
 14300
@@ -4267,51 +4456,6 @@ zu 100 %
 14800
 14900
 15000
-
-49.–
-52.–
-55.–
-58.–
-61.–
-64.–
-67.–
-70.–
-73.–
-76.–
-
-0,3475
-0,3662
-0,3846
-0,4028
-0,4207
-0,4384
-0,4558
-0,4730
-0,4899
-0,5067
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 15100
 15200
 15300
@@ -4323,17 +4467,61 @@ zu 100 %
 15900
 16000
 
-79.–
-82.–
-85.–
-88.–
-91.–
-94.–
-97.–
-100.–
-103.–
-106.–
+1/2008
 
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+38.—
+40.—
+42.—
+44.—
+46.—
+49.—
+52.—
+55.—
+58.—
+61.—
+64.—
+67.—
+70.—
+73.—
+76.—
+79.—
+82.—
+85.—
+88.—
+91.—
+94.—
+97.—
+100.—
+103.—
+106.—
+
+0,2794
+0,2920
+0,3043
+0,3165
+0,3286
+0,3475
+0,3662
+0,3846
+0,4028
+0,4207
+0,4384
+0,4558
+0,4730
+0,4899
+0,5067
 0,5232
 0,5395
 0,5556
@@ -4345,43 +4533,67 @@ zu 100 %
 0,6478
 0,6625
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-1/2007
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-79
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+
+83
 
 640.1
 
@@ -4389,15 +4601,30 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-80
-
 Steuerbares
 Einkommen
+
+84
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
 
 16100
 16200
@@ -4409,17 +4636,47 @@ zu 100 %
 16800
 16900
 17000
+17100
+17200
+17300
+17400
+17500
+17600
+17700
+17800
+17900
+18000
+18100
+18200
+18300
+18400
+18500
 
-110.–
-114.–
-118.–
-122.–
-126.–
-130.–
-134.–
-138.–
-142.–
-146.–
+110.—
+114.—
+118.—
+122.—
+126.—
+130.—
+134.—
+138.—
+142.—
+146.—
+150.—
+154.—
+158.—
+162.—
+166.—
+170.—
+174.—
+178.—
+182.—
+186.—
+191.—
+196.—
+201.—
+206.—
+211.—
 
 0,6832
 0,7037
@@ -4431,51 +4688,6 @@ zu 100 %
 0,8214
 0,8402
 0,8588
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-17100
-17200
-17300
-17400
-17500
-17600
-17700
-17800
-17900
-18000
-
-150.–
-154.–
-158.–
-162.–
-166.–
-170.–
-174.–
-178.–
-182.–
-186.–
-
 0,8772
 0,8953
 0,9133
@@ -4486,116 +4698,101 @@ zu 100 %
 1,0000
 1,0168
 1,0333
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-18100
-18200
-18300
-18400
-18500
-
-191.–
-196.–
-201.–
-206.–
-211.–
-
 1,0552
 1,0769
 1,0984
 1,1196
 1,1405
 
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-Steueransatz
-in % des
-Gesamteinkommens
+18600
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+216.—
 
-1/2007
+1,1613
+
+—
+
+—
+
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-18600
+Steuersatz
+in % des
+Gesamteinkommens
+
 18700
 18800
 18900
 19000
-
-216.–
-221.–
-226.–
-231.–
-236.–
-
-1,1613
-1,1818
-1,2021
-1,2222
-1,2421
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
 19100
 19200
 19300
@@ -4606,51 +4803,6 @@ zu 100 %
 19800
 19900
 20000
-
-241.–
-246.–
-251.–
-256.–
-261.–
-266.–
-271.–
-276.–
-281.–
-286.–
-
-1,2618
-1,2813
-1,3005
-1,3196
-1,3385
-1,3571
-1,3756
-1,3939
-1,4121
-1,4300
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 20100
 20200
 20300
@@ -4662,17 +4814,45 @@ zu 100 %
 20900
 21000
 
-292.–
-298.–
-304.–
-310.–
-316.–
-322.–
-328.–
-334.–
-340.–
-346.–
+221.—
+226.—
+231.—
+236.—
+241.—
+246.—
+251.—
+256.—
+261.—
+266.—
+271.—
+276.—
+281.—
+286.—
+292.—
+298.—
+304.—
+310.—
+316.—
+322.—
+328.—
+334.—
+340.—
+346.—
 
+1,1818
+1,2021
+1,2222
+1,2421
+1,2618
+1,2813
+1,3005
+1,3196
+1,3385
+1,3571
+1,3756
+1,3939
+1,4121
+1,4300
 1,4527
 1,4752
 1,4975
@@ -4684,43 +4864,82 @@ zu 100 %
 1,6268
 1,6476
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
 
-1/2007
+21100
+21200
 
-Steueransatz
-in % des
-Gesamteinkommens
+352.—
+358.—
 
-Verheiratete/Alleinerziehende
+1,6682
+1,6887
+
+—
+—
+
+—
+—
+
+1/2008
+
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-81
+85
 
 640.1
 
@@ -4728,18 +4947,31 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-82
-
 Steuerbares
 Einkommen
+
+86
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-21100
-21200
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 21300
 21400
 21500
@@ -4748,51 +4980,6 @@ zu 100 %
 21800
 21900
 22000
-
-353.–
-360.–
-367.–
-374.–
-381.–
-388.–
-395.–
-402.–
-409.–
-416.–
-
-1,6730
-1,6981
-1,7230
-1,7477
-1,7721
-1,7963
-1,8203
-1,8440
-1,8676
-1,8909
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 22100
 22200
 22300
@@ -4803,138 +4990,157 @@ zu 100 %
 22800
 22900
 23000
-
-423.–
-430.–
-437.–
-444.–
-451.–
-458.–
-465.–
-472.–
-479.–
-486.–
-
-1,9140
-1,9369
-1,9596
-1,9821
-2,0044
-2,0265
-2,0485
-2,0702
-2,0917
-2,1130
-
-–
-–
-–
-–
-3.80
-3.80
-7.65
-11.40
-11.45
-15.20
-
-–
-–
-–
-–
-0,0169
-0,0169
-0,0336
-0,0500
-0,0500
-0,0661
-
 23100
 23200
 23300
 23400
 23500
 
-493.–
-500.–
-507.–
-514.–
-521.–
+364.—
+370.—
+376.—
+382.—
+388.—
+394.—
+400.—
+406.—
+412.—
+418.—
+424.—
+430.—
+436.—
+442.—
+448.—
+454.—
+460.—
+466.—
+472.—
+478.—
+484.—
+490.—
+496.—
 
-2,1342
-2,1552
-2,1760
-2,1966
-2,2170
+1,7089
+1,7290
+1,7488
+1,7685
+1,7880
+1,8073
+1,8265
+1,8455
+1,8643
+1,8829
+1,9013
+1,9196
+1,9378
+1,9558
+1,9736
+1,9912
+2,0087
+2,0261
+2,0433
+2,0603
+2,0773
+2,0940
+2,1106
 
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+3.80
+3.80
+7.65
+11.40
+11.45
+15.20
 15.25
-19.–
+19.—
 19.10
 22.85
 22.95
 
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+—
+0,0169
+0,0169
+0,0336
+0,0500
+0,0500
+0,0661
 0,0661
 0,0820
 0,0820
 0,0976
 0,0976
 
-Steueransatz
-in % des
-Gesamteinkommens
+23600
+23700
+23800
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+502.—
+508.—
+514.—
 
-1/2007
+2,1271
+2,1435
+2,1597
+
+26.65
+26.75
+30.45
+
+0,1129
+0,1129
+0,1280
+
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-23600
-23700
-23800
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
 23900
 24000
-
-528.–
-535.–
-542.–
-549.–
-556.–
-
-2,2373
-2,2574
-2,2773
-2,2971
-2,3167
-
-26.65
-26.75
-30.45
-30.60
-34.30
-
-0,1129
-0,1129
-0,1280
-0,1280
-0,1429
-
 24100
 24200
 24300
@@ -4945,51 +5151,6 @@ zu 100 %
 24800
 24900
 25000
-
-563.–
-570.–
-577.–
-584.–
-591.–
-598.–
-605.–
-612.–
-619.–
-626.–
-
-2,3361
-2,3554
-2,3745
-2,3934
-2,4122
-2,4309
-2,4494
-2,4677
-2,4859
-2,5040
-
-34.45
-38.10
-38.25
-41.95
-42.10
-45.75
-49.40
-49.60
-53.20
-53.45
-
-0,1429
-0,1575
-0,1575
-0,1719
-0,1719
-0,1860
-0,2000
-0,2000
-0,2137
-0,2137
-
 25100
 25200
 25300
@@ -5001,28 +5162,64 @@ zu 100 %
 25900
 26000
 
-633.–
-640.–
-647.–
-654.–
-661.–
-668.–
-675.–
-682.–
-689.–
-696.–
+520.—
+526.—
+532.—
+538.—
+544.—
+550.—
+556.—
+562.—
+568.—
+574.—
+580.—
+586.—
+592.—
+598.—
+604.—
+610.—
+616.—
+622.—
+628.—
+634.—
+640.—
+646.—
 
-2,5219
-2,5397
-2,5573
-2,5748
-2,5922
-2,6094
-2,6265
-2,6434
-2,6602
-2,6769
+2,1757
+2,1917
+2,2075
+2,2231
+2,2387
+2,2541
+2,2694
+2,2846
+2,2996
+2,3145
+2,3293
+2,3440
+2,3586
+2,3730
+2,3874
+2,4016
+2,4157
+2,4297
+2,4436
+2,4574
+2,4710
+2,4846
 
+30.60
+34.30
+34.45
+38.10
+38.25
+41.95
+42.10
+45.75
+49.40
+49.60
+53.20
+53.45
 57.05
 57.30
 60.85
@@ -5034,6 +5231,18 @@ zu 100 %
 72.35
 72.65
 
+0,1280
+0,1429
+0,1429
+0,1575
+0,1575
+0,1719
+0,1719
+0,1860
+0,2000
+0,2000
+0,2137
+0,2137
 0,2273
 0,2273
 0,2406
@@ -5045,21 +5254,38 @@ zu 100 %
 0,2794
 0,2794
 
-1/2007
+26100
+26200
+26300
+26400
 
-Steueransatz
+652.—
+658.—
+664.—
+670.—
+
+2,4981
+2,5115
+2,5247
+2,5379
+
+76.20
+76.50
+80.05
+80.35
+
+0,2920
+0,2920
+0,3043
+0,3043
+
+1/2008
+
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-83
+87
 
 640.1
 
@@ -5067,71 +5293,37 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-84
-
 Steuerbares
 Einkommen
+
+88
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-26100
-26200
-26300
-26400
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 26500
 26600
 26700
 26800
 26900
 27000
-
-703.–
-710.–
-717.–
-724.–
-731.–
-738.–
-745.–
-752.–
-759.–
-766.–
-
-2,6935
-2,7099
-2,7262
-2,7424
-2,7585
-2,7744
-2,7903
-2,8060
-2,8216
-2,8370
-
-76.20
-76.50
-80.05
-80.35
-83.85
-87.40
-87.75
-93.15
-93.50
-98.85
-
-0,2920
-0,2920
-0,3043
-0,3043
-0,3165
-0,3286
-0,3286
-0,3475
-0,3475
-0,3662
-
 27100
 27200
 27300
@@ -5142,32 +5334,65 @@ zu 100 %
 27800
 27900
 28000
+28100
+28200
+28300
+28400
+28500
 
-773.–
-780.–
-787.–
-794.–
-801.–
-808.–
-815.–
-822.–
-829.–
-836.–
+676.—
+682.—
+688.—
+694.—
+700.—
+706.—
+712.—
+718.—
+724.—
+730.—
+736.—
+742.—
+748.—
+754.—
+760.—
+766.—
+773.—
+780.—
+787.—
+794.—
+801.—
 
-2,8524
-2,8676
-2,8828
-2,8978
-2,9127
-2,9275
-2,9422
-2,9568
-2,9713
-2,9857
+2,5509
+2,5639
+2,5768
+2,5896
+2,6022
+2,6148
+2,6273
+2,6397
+2,6520
+2,6642
+2,6764
+2,6884
+2,7004
+2,7122
+2,7240
+2,7357
+2,7509
+2,7660
+2,7809
+2,7958
+2,8105
 
+83.85
+87.40
+87.75
+93.15
+93.50
+98.85
 99.25
 104.60
-105.–
+105.—
 110.35
 110.75
 116.10
@@ -5175,7 +5400,18 @@ zu 100 %
 121.90
 122.30
 127.60
+128.10
+133.40
+133.85
+139.15
+144.40
 
+0,3165
+0,3286
+0,3286
+0,3475
+0,3475
+0,3662
 0,3662
 0,3846
 0,3846
@@ -5186,63 +5422,11 @@ zu 100 %
 0,4384
 0,4384
 0,4558
-
-28100
-28200
-28300
-28400
-28500
-
-843.–
-850.–
-857.–
-864.–
-871.–
-
-3,0000
-3,0142
-3,0283
-3,0423
-3,0561
-
-128.10
-133.40
-133.85
-139.15
-144.40
-
 0,4558
 0,4730
 0,4730
 0,4899
 0,5067
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
 
 28600
 28700
@@ -5250,17 +5434,17 @@ zu 100 %
 28900
 29000
 
-878.–
-885.–
-892.–
-899.–
-906.–
+808.—
+815.—
+822.—
+829.—
+836.—
 
-3,0699
-3,0836
-3,0972
-3,1107
-3,1241
+2,8252
+2,8397
+2,8542
+2,8685
+2,8828
 
 144.90
 150.15
@@ -5274,6 +5458,37 @@ zu 100 %
 0,5395
 0,5395
 
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 29100
 29200
 29300
@@ -5284,51 +5499,6 @@ zu 100 %
 29800
 29900
 30000
-
-913.–
-920.–
-927.–
-934.–
-941.–
-948.–
-955.–
-962.–
-969.–
-976.–
-
-3,1375
-3,1507
-3,1638
-3,1769
-3,1898
-3,2027
-3,2155
-3,2282
-3,2408
-3,2533
-
-161.70
-162.25
-167.40
-168.–
-173.20
-173.80
-178.95
-179.55
-184.70
-185.35
-
-0,5556
-0,5556
-0,5714
-0,5714
-0,5871
-0,5871
-0,6026
-0,6026
-0,6178
-0,6178
-
 30100
 30200
 30300
@@ -5340,28 +5510,58 @@ zu 100 %
 30900
 31000
 
-983.–
-990.–
-997.–
-1004.–
-1011.–
-1018.–
-1025.–
-1032.–
-1039.–
-1046.–
+843.—
+850.—
+857.—
+864.—
+871.—
+878.—
+885.—
+892.—
+899.—
+906.—
+913.—
+920.—
+927.—
+934.—
+941.—
+948.—
+955.—
+962.—
+969.—
+976.—
 
-3,2658
-3,2781
-3,2904
-3,3026
-3,3148
-3,3268
-3,3388
-3,3506
-3,3625
-3,3742
+2,8969
+2,9110
+2,9249
+2,9388
+2,9525
+2,9662
+2,9798
+2,9933
+3,0067
+3,0200
+3,0332
+3,0464
+3,0594
+3,0724
+3,0852
+3,0980
+3,1107
+3,1234
+3,1359
+3,1484
 
+161.70
+162.25
+167.40
+168.—
+173.20
+173.80
+178.95
+179.55
+184.70
+185.35
 190.50
 191.15
 196.30
@@ -5373,6 +5573,16 @@ zu 100 %
 217.45
 224.40
 
+0,5556
+0,5556
+0,5714
+0,5714
+0,5871
+0,5871
+0,6026
+0,6026
+0,6178
+0,6178
 0,6329
 0,6329
 0,6478
@@ -5384,81 +5594,26 @@ zu 100 %
 0,7037
 0,7239
 
-1/2007
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-85
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-86
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
 31100
 31200
 31300
 31400
 31500
 31600
-31700
-31800
-31900
-32000
 
-1053.–
-1060.–
-1067.–
-1074.–
-1081.–
-1088.–
-1095.–
-1102.–
-1109.–
-1116.–
+983.—
+990.—
+997.—
+1004.—
+1011.—
+1018.—
 
-3,3859
-3,3974
-3,4089
-3,4204
-3,4317
-3,4430
-3,4543
-3,4654
-3,4765
-3,4875
+3,1608
+3,1731
+3,1853
+3,1975
+3,2095
+3,2215
 
 225.15
 232.10
@@ -5466,10 +5621,6 @@ Gesamteinkommens
 239.75
 240.55
 247.45
-248.25
-255.15
-255.95
-262.85
 
 0,7239
 0,7439
@@ -5477,11 +5628,46 @@ Gesamteinkommens
 0,7636
 0,7636
 0,7831
-0,7831
-0,8024
-0,8024
-0,8214
 
+1/2008
+
+89
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Einfache
+Steuer
+zu 100 %
+
+90
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+31700
+31800
+31900
+32000
 32100
 32200
 32300
@@ -5492,29 +5678,56 @@ Gesamteinkommens
 32800
 32900
 33000
+33100
+33200
+33300
+33400
+33500
 
-1123.–
-1130.–
-1137.–
-1144.–
-1151.–
-1158.–
-1165.–
-1172.–
-1179.–
-1186.–
+1025.—
+1032.—
+1039.—
+1046.—
+1053.—
+1060.—
+1067.—
+1074.—
+1081.—
+1088.—
+1095.—
+1102.—
+1109.—
+1116.—
+1123.—
+1130.—
+1137.—
+1144.—
+1151.—
 
-3,4984
-3,5093
-3,5201
-3,5309
-3,5415
-3,5521
-3,5627
-3,5732
-3,5836
-3,5939
+3,2334
+3,2453
+3,2571
+3,2688
+3,2804
+3,2919
+3,3034
+3,3148
+3,3262
+3,3374
+3,3486
+3,3598
+3,3708
+3,3818
+3,3927
+3,4036
+3,4144
+3,4251
+3,4358
 
+248.25
+255.15
+255.95
+262.85
 263.65
 270.55
 277.40
@@ -5525,7 +5738,16 @@ Gesamteinkommens
 293.65
 300.50
 301.40
+308.15
+309.10
+315.90
+316.85
+323.60
 
+0,7831
+0,8024
+0,8024
+0,8214
 0,8214
 0,8402
 0,8588
@@ -5536,96 +5758,83 @@ Gesamteinkommens
 0,8953
 0,9133
 0,9133
-
-33100
-33200
-33300
-33400
-33500
-
-1193.–
-1200.–
-1207.–
-1214.–
-1221.–
-
-3,6042
-3,6145
-3,6246
-3,6347
-3,6448
-
-308.15
-309.10
-315.90
-316.85
-323.60
-
 0,9310
 0,9310
 0,9486
 0,9486
 0,9659
-
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
 
 33600
 33700
 33800
 33900
 34000
+34100
+34200
 
-1228.–
-1235.–
-1242.–
-1249.–
-1256.–
+1158.—
+1165.—
+1172.—
+1179.—
+1186.—
+1193.—
+1200.—
 
-3,6548
-3,6647
-3,6746
-3,6844
-3,6941
+3,4464
+3,4570
+3,4675
+3,4779
+3,4882
+3,4985
+3,5088
 
 324.55
 331.30
 332.30
-339.–
-340.–
+339.—
+340.—
+346.75
+353.40
 
 0,9659
 0,9831
 0,9831
 1,0000
 1,0000
+1,0168
+1,0333
 
-34100
-34200
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 34300
 34400
 34500
@@ -5634,51 +5843,6 @@ Gesamteinkommens
 34800
 34900
 35000
-
-1263.–
-1270.–
-1277.–
-1284.–
-1291.–
-1298.–
-1305.–
-1312.–
-1319.–
-1326.–
-
-3,7038
-3,7135
-3,7230
-3,7326
-3,7420
-3,7514
-3,7608
-3,7701
-3,7794
-3,7886
-
-346.75
-353.40
-354.40
-363.–
-364.05
-372.60
-373.70
-382.25
-383.35
-391.85
-
-1,0168
-1,0333
-1,0333
-1,0552
-1,0552
-1,0769
-1,0769
-1,0984
-1,0984
-1,1196
-
 35100
 35200
 35300
@@ -5690,29 +5854,53 @@ Gesamteinkommens
 35900
 36000
 
-1333.–
-1340.–
-1347.–
-1354.–
-1361.–
-1368.–
-1375.–
-1382.–
-1389.–
-1396.–
+1207.—
+1214.—
+1221.—
+1228.—
+1235.—
+1242.—
+1249.—
+1256.—
+1263.—
+1270.—
+1277.—
+1284.—
+1291.—
+1298.—
+1305.—
+1312.—
+1319.—
+1326.—
 
-3,7977
-3,8068
-3,8159
-3,8249
-3,8338
-3,8427
-3,8515
-3,8603
-3,8691
-3,8778
+3,5190
+3,5291
+3,5391
+3,5491
+3,5591
+3,5690
+3,5788
+3,5886
+3,5983
+3,6080
+3,6176
+3,6271
+3,6366
+3,6461
+3,6555
+3,6648
+3,6741
+3,6833
 
-393.–
+354.40
+363.—
+364.05
+372.60
+373.70
+382.25
+383.35
+391.85
+393.—
 401.45
 402.60
 411.10
@@ -5721,8 +5909,16 @@ Gesamteinkommens
 421.90
 430.35
 431.55
-440.–
+440.—
 
+1,0333
+1,0552
+1,0552
+1,0769
+1,0769
+1,0984
+1,0984
+1,1196
 1,1196
 1,1405
 1,1405
@@ -5734,37 +5930,6 @@ Gesamteinkommens
 1,2021
 1,2222
 
-1/2007
-
-87
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-88
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
 36100
 36200
 36300
@@ -5773,30 +5938,24 @@ Gesamteinkommens
 36600
 36700
 36800
-36900
-37000
 
-1403.–
-1410.–
-1417.–
-1424.–
-1431.–
-1438.–
-1445.–
-1452.–
-1459.–
-1466.–
+1333.—
+1340.—
+1347.—
+1354.—
+1361.—
+1368.—
+1375.—
+1382.—
 
-3,8864
-3,8950
-3,9036
-3,9121
-3,9205
-3,9290
-3,9373
-3,9457
-3,9539
-3,9622
+3,6925
+3,7017
+3,7107
+3,7198
+3,7288
+3,7377
+3,7466
+3,7554
 
 448.40
 449.65
@@ -5806,8 +5965,6 @@ Gesamteinkommens
 468.95
 477.30
 478.60
-486.95
-488.25
 
 1,2421
 1,2421
@@ -5817,9 +5974,44 @@ Gesamteinkommens
 1,2813
 1,3005
 1,3005
-1,3196
-1,3196
 
+1/2008
+
+91
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Einfache
+Steuer
+zu 100 %
+
+92
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+36900
+37000
 37100
 37200
 37300
@@ -5830,29 +6022,50 @@ Gesamteinkommens
 37800
 37900
 38000
+38100
+38200
+38300
+38400
+38500
 
-1473.–
-1480.–
-1487.–
-1494.–
-1501.–
-1508.–
-1515.–
-1522.–
-1529.–
-1536.–
+1389.—
+1396.—
+1403.—
+1410.—
+1417.—
+1424.—
+1431.—
+1438.—
+1445.—
+1452.—
+1459.—
+1466.—
+1473.—
+1480.—
+1487.—
+1494.—
+1501.—
 
-3,9704
-3,9785
-3,9866
-3,9947
-4,0027
-4,0106
-4,0186
-4,0265
-4,0343
-4,0421
+3,7642
+3,7730
+3,7817
+3,7903
+3,7989
+3,8075
+3,8160
+3,8245
+3,8329
+3,8413
+3,8496
+3,8579
+3,8661
+3,8743
+3,8825
+3,8906
+3,8987
 
+486.95
+488.25
 496.60
 497.90
 506.20
@@ -5863,7 +6076,14 @@ Gesamteinkommens
 526.90
 535.20
 543.40
+544.85
+554.95
+556.40
+566.50
+567.95
 
+1,3196
+1,3196
 1,3385
 1,3385
 1,3571
@@ -5874,149 +6094,99 @@ Gesamteinkommens
 1,3939
 1,4121
 1,4300
-
-38100
-38200
-38300
-38400
-38500
-
-1543.–
-1550.–
-1557.–
-1564.–
-1571.–
-
-4,0499
-4,0576
-4,0653
-4,0729
-4,0805
-
-544.85
-554.95
-556.40
-566.50
-567.95
-
 1,4300
 1,4527
 1,4527
 1,4752
 1,4752
 
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
 38600
 38700
 38800
 38900
 39000
+39100
+39200
+39300
+39400
 
-1578.–
-1585.–
-1592.–
-1599.–
-1606.–
+1508.—
+1515.—
+1522.—
+1529.—
+1536.—
+1543.—
+1550.—
+1557.—
+1564.—
 
-4,0881
-4,0956
-4,1031
-4,1105
-4,1179
+3,9067
+3,9147
+3,9227
+3,9306
+3,9385
+3,9463
+3,9541
+3,9618
+3,9695
 
 578.05
 579.55
 589.60
 591.10
 601.20
+602.75
+612.75
+614.30
+624.30
 
 1,4975
 1,4975
 1,5196
 1,5196
 1,5415
+1,5415
+1,5631
+1,5631
+1,5845
 
-39100
-39200
-39300
-39400
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 39500
 39600
 39700
 39800
 39900
 40000
-
-1613.–
-1620.–
-1627.–
-1634.–
-1641.–
-1648.–
-1655.–
-1662.–
-1669.–
-1676.–
-
-4,1253
-4,1327
-4,1399
-4,1472
-4,1544
-4,1616
-4,1688
-4,1759
-4,1830
-4,1900
-
-602.75
-612.75
-614.30
-624.30
-625.90
-635.90
-637.50
-647.45
-657.40
-659.05
-
-1,5415
-1,5631
-1,5631
-1,5845
-1,5845
-1,6058
-1,6058
-1,6268
-1,6476
-1,6476
-
 40100
 40200
 40300
@@ -6028,80 +6198,73 @@ Gesamteinkommens
 40900
 41000
 
-1683.–
-1690.–
-1697.–
-1704.–
-1711.–
-1718.–
-1725.–
-1732.–
-1739.–
-1746.–
+1571.—
+1578.—
+1585.—
+1592.—
+1599.—
+1606.—
+1613.—
+1620.—
+1627.—
+1634.—
+1641.—
+1648.—
+1655.—
+1662.—
+1669.—
+1676.—
 
-4,1970
-4,2040
-4,2109
-4,2178
-4,2247
-4,2315
-4,2383
-4,2451
-4,2518
-4,2585
+3,9772
+3,9848
+3,9924
+4,0000
+4,0075
+4,0150
+4,0224
+4,0299
+4,0372
+4,0446
+4,0519
+4,0591
+4,0663
+4,0735
+4,0807
+4,0878
 
-670.85
-672.55
-684.35
-686.05
-697.80
-699.55
-711.30
-713.05
-724.80
-726.55
+625.90
+635.90
+637.50
+647.45
+657.40
+659.05
+668.95
+670.60
+680.55
+682.25
+692.10
+693.80
+703.70
+705.45
+715.25
+717.—
 
-1,6730
-1,6730
-1,6981
-1,6981
-1,7230
-1,7230
-1,7477
-1,7477
-1,7721
-1,7721
-
-1/2007
-
-89
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-90
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+1,5845
+1,6058
+1,6058
+1,6268
+1,6476
+1,6476
+1,6682
+1,6682
+1,6887
+1,6887
+1,7089
+1,7089
+1,7290
+1,7290
+1,7488
+1,7488
 
 41100
 41200
@@ -6114,49 +6277,84 @@ Gesamteinkommens
 41900
 42000
 
-1753.–
-1760.–
-1767.–
-1774.–
-1781.–
-1788.–
-1795.–
-1802.–
-1809.–
-1816.–
+1683.—
+1690.—
+1697.—
+1704.—
+1711.—
+1718.—
+1725.—
+1732.—
+1739.—
+1746.—
 
-4,2652
-4,2718
-4,2785
-4,2850
-4,2916
-4,2981
-4,3046
-4,3110
-4,3174
-4,3238
+4,0949
+4,1019
+4,1090
+4,1159
+4,1229
+4,1298
+4,1367
+4,1435
+4,1504
+4,1571
 
-738.30
-740.10
-751.80
-753.60
-765.25
-767.10
-778.80
-790.40
-792.30
-803.90
+726.85
+728.60
+738.45
+740.25
+750.05
+751.85
+761.65
+771.40
+773.25
+783.—
 
-1,7963
-1,7963
-1,8203
-1,8203
-1,8440
-1,8440
-1,8676
-1,8909
-1,8909
-1,9140
+1,7685
+1,7685
+1,7880
+1,7880
+1,8073
+1,8073
+1,8265
+1,8455
+1,8455
+1,8643
+
+1/2008
+
+93
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Einfache
+Steuer
+zu 100 %
+
+94
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
 
 42100
 42200
@@ -6168,193 +6366,171 @@ Gesamteinkommens
 42800
 42900
 43000
-
-1823.–
-1830.–
-1837.–
-1844.–
-1851.–
-1858.–
-1865.–
-1872.–
-1879.–
-1886.–
-
-4,3302
-4,3365
-4,3428
-4,3491
-4,3553
-4,3615
-4,3677
-4,3738
-4,3800
-4,3860
-
-805.80
-817.35
-819.30
-830.85
-832.85
-844.35
-846.35
-857.90
-859.90
-871.40
-
-1,9140
-1,9369
-1,9369
-1,9596
-1,9596
-1,9821
-1,9821
-2,0044
-2,0044
-2,0265
-
 43100
 43200
 43300
 43400
 43500
 
-1893.–
-1900.–
-1907.–
-1914.–
-1921.–
+1753.—
+1760.—
+1767.—
+1774.—
+1781.—
+1788.—
+1795.—
+1802.—
+1809.—
+1816.—
+1823.—
+1830.—
+1837.—
+1844.—
+1851.—
 
-4,3921
-4,3981
-4,4042
-4,4101
-4,4161
+4,1639
+4,1706
+4,1773
+4,1840
+4,1906
+4,1972
+4,2037
+4,2103
+4,2168
+4,2233
+4,2297
+4,2361
+4,2425
+4,2488
+4,2552
 
-873.40
-884.95
-887.–
-898.45
-900.55
+784.85
+794.60
+796.45
+806.15
+808.05
+817.75
+819.65
+829.40
+831.30
+841.—
+842.95
+852.60
+854.55
+864.20
+866.15
 
-2,0265
-2,0485
-2,0485
-2,0702
-2,0702
-
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+1,8643
+1,8829
+1,8829
+1,9013
+1,9013
+1,9196
+1,9196
+1,9378
+1,9378
+1,9558
+1,9558
+1,9736
+1,9736
+1,9912
+1,9912
 
 43600
 43700
 43800
 43900
 44000
-
-1928.–
-1935.–
-1942.–
-1949.–
-1956.–
-
-4,4220
-4,4279
-4,4338
-4,4396
-4,4455
-
-912.–
-923.40
-925.50
-936.90
-939.05
-
-2,0917
-2,1130
-2,1130
-2,1342
-2,1342
-
 44100
 44200
 44300
 44400
 44500
 44600
+
+1858.—
+1865.—
+1872.—
+1879.—
+1886.—
+1893.—
+1900.—
+1907.—
+1914.—
+1921.—
+1928.—
+
+4,2615
+4,2677
+4,2740
+4,2802
+4,2864
+4,2925
+4,2986
+4,3047
+4,3108
+4,3169
+4,3229
+
+875.80
+885.40
+887.45
+897.—
+899.05
+908.60
+910.65
+920.25
+922.30
+931.85
+933.90
+
+2,0087
+2,0261
+2,0261
+2,0433
+2,0433
+2,0603
+2,0603
+2,0773
+2,0773
+2,0940
+2,0940
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 44700
 44800
 44900
 45000
-
-1963.–
-1970.–
-1977.–
-1984.–
-1991.–
-1998.–
-2005.–
-2012.–
-2019.–
-2026.–
-
-4,4512
-4,4570
-4,4628
-4,4685
-4,4742
-4,4798
-4,4855
-4,4911
-4,4967
-4,5022
-
-950.45
-952.60
-963.95
-966.15
-977.50
-979.70
-991.–
-993.20
-1004.55
-1006.80
-
-2,1552
-2,1552
-2,1760
-2,1760
-2,1966
-2,1966
-2,2170
-2,2170
-2,2373
-2,2373
-
 45100
 45200
 45300
@@ -6366,80 +6542,65 @@ Gesamteinkommens
 45900
 46000
 
-2033.–
-2040.–
-2047.–
-2054.–
-2061.–
-2068.–
-2075.–
-2082.–
-2089.–
-2096.–
+1935.—
+1942.—
+1949.—
+1956.—
+1963.—
+1970.—
+1977.—
+1984.—
+1991.—
+1998.—
+2005.—
+2012.—
+2019.—
+2026.—
 
-4,5078
-4,5133
-4,5188
-4,5242
-4,5297
-4,5351
-4,5405
-4,5459
-4,5512
-4,5565
+4,3289
+4,3348
+4,3408
+4,3467
+4,3525
+4,3584
+4,3642
+4,3700
+4,3758
+4,3816
+4,3873
+4,3930
+4,3987
+4,4043
 
-1018.10
-1020.35
-1031.60
-1033.90
-1045.20
-1056.40
-1058.75
-1069.95
-1072.25
-1083.50
+943.45
+945.55
+955.05
+957.20
+966.70
+968.85
+978.35
+980.50
+989.95
+999.40
+1001.60
+1011.05
+1013.25
+1022.65
 
-2,2574
-2,2574
-2,2773
-2,2773
-2,2971
-2,3167
-2,3167
-2,3361
-2,3361
-2,3554
-
-1/2007
-
-91
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-92
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+2,1106
+2,1106
+2,1271
+2,1271
+2,1435
+2,1435
+2,1597
+2,1597
+2,1757
+2,1917
+2,1917
+2,2075
+2,2075
+2,2231
 
 46100
 46200
@@ -6451,53 +6612,96 @@ Gesamteinkommens
 46800
 46900
 47000
-
-2103.–
-2110.–
-2117.–
-2124.–
-2131.–
-2138.–
-2145.–
-2152.–
-2159.–
-2166.–
-
-4,5618
-4,5671
-4,5724
-4,5776
-4,5828
-4,5880
-4,5931
-4,5983
-4,6034
-4,6085
-
-1085.85
-1097.–
-1099.40
-1110.55
-1112.95
-1124.10
-1126.50
-1137.65
-1140.10
-1151.20
-
-2,3554
-2,3745
-2,3745
-2,3934
-2,3934
-2,4122
-2,4122
-2,4309
-2,4309
-2,4494
-
 47100
 47200
+
+2033.—
+2040.—
+2047.—
+2054.—
+2061.—
+2068.—
+2075.—
+2082.—
+2089.—
+2096.—
+2103.—
+2110.—
+
+4,4100
+4,4156
+4,4212
+4,4267
+4,4323
+4,4378
+4,4433
+4,4487
+4,4542
+4,4596
+4,4650
+4,4703
+
+1024.85
+1034.30
+1036.50
+1045.90
+1048.15
+1057.55
+1059.80
+1069.20
+1071.50
+1080.80
+1083.10
+1092.45
+
+2,2231
+2,2387
+2,2387
+2,2541
+2,2541
+2,2694
+2,2694
+2,2846
+2,2846
+2,2996
+2,2996
+2,3145
+
+1/2008
+
+95
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Einfache
+Steuer
+zu 100 %
+
+96
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 47300
 47400
 47500
@@ -6506,138 +6710,73 @@ Gesamteinkommens
 47800
 47900
 48000
-
-2173.–
-2180.–
-2187.–
-2194.–
-2201.–
-2208.–
-2215.–
-2222.–
-2229.–
-2236.–
-
-4,6136
-4,6186
-4,6237
-4,6287
-4,6337
-4,6387
-4,6436
-4,6485
-4,6534
-4,6583
-
-1153.65
-1164.75
-1167.20
-1178.30
-1189.40
-1191.90
-1202.95
-1205.45
-1216.50
-1219.05
-
-2,4494
-2,4677
-2,4677
-2,4859
-2,5040
-2,5040
-2,5219
-2,5219
-2,5397
-2,5397
-
 48100
 48200
 48300
 48400
 48500
 
-2243.–
-2250.–
-2257.–
-2264.–
-2271.–
+2117.—
+2124.—
+2131.—
+2138.—
+2145.—
+2152.—
+2159.—
+2166.—
+2173.—
+2180.—
+2187.—
+2194.—
+2201.—
 
-4,6632
-4,6680
-4,6729
-4,6777
-4,6825
+4,4757
+4,4810
+4,4863
+4,4916
+4,4969
+4,5021
+4,5073
+4,5125
+4,5177
+4,5228
+4,5280
+4,5331
+4,5381
 
-1230.05
-1232.60
-1243.65
-1246.20
-1257.20
+1094.75
+1104.10
+1113.40
+1115.75
+1125.05
+1127.40
+1136.65
+1139.05
+1148.35
+1150.75
+1159.95
+1162.35
+1171.60
 
-2,5573
-2,5573
-2,5748
-2,5748
-2,5922
-
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+2,3145
+2,3293
+2,3440
+2,3440
+2,3586
+2,3586
+2,3730
+2,3730
+2,3874
+2,3874
+2,4016
+2,4016
+2,4157
 
 48600
 48700
 48800
 48900
 49000
-
-2278.–
-2285.–
-2292.–
-2299.–
-2306.–
-
-4,6872
-4,6920
-4,6967
-4,7014
-4,7061
-
-1259.80
-1270.80
-1273.40
-1284.35
-1287.–
-
-2,5922
-2,6094
-2,6094
-2,6265
-2,6265
-
 49100
 49200
 49300
@@ -6646,53 +6785,96 @@ Gesamteinkommens
 49600
 49700
 49800
+
+2208.—
+2215.—
+2222.—
+2229.—
+2236.—
+2243.—
+2250.—
+2257.—
+2264.—
+2271.—
+2278.—
+2285.—
+2292.—
+
+4,5432
+4,5483
+4,5533
+4,5583
+4,5633
+4,5682
+4,5732
+4,5781
+4,5830
+4,5879
+4,5927
+4,5976
+4,6024
+
+1174.05
+1183.25
+1185.70
+1194.90
+1197.35
+1206.60
+1209.05
+1218.20
+1227.40
+1229.90
+1239.05
+1241.55
+1250.75
+
+2,4157
+2,4297
+2,4297
+2,4436
+2,4436
+2,4574
+2,4574
+2,4710
+2,4846
+2,4846
+2,4981
+2,4981
+2,5115
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 49900
 50000
-
-2313.–
-2320.–
-2327.–
-2334.–
-2341.–
-2348.–
-2355.–
-2362.–
-2369.–
-2376.–
-
-4,7108
-4,7154
-4,7201
-4,7247
-4,7293
-4,7339
-4,7384
-4,7430
-4,7475
-4,7520
-
-1297.90
-1300.55
-1311.50
-1322.40
-1325.05
-1336.–
-1338.65
-1349.55
-1352.25
-1363.10
-
-2,6434
-2,6434
-2,6602
-2,6769
-2,6769
-2,6935
-2,6935
-2,7099
-2,7099
-2,7262
-
 50100
 50200
 50300
@@ -6704,80 +6886,57 @@ Gesamteinkommens
 50900
 51000
 
-2383.–
-2390.–
-2397.–
-2404.–
-2411.–
-2418.–
-2425.–
-2432.–
-2439.–
-2446.–
+2299.—
+2306.—
+2313.—
+2320.—
+2327.—
+2334.—
+2341.—
+2348.—
+2355.—
+2362.—
+2369.—
+2376.—
 
-4,7565
-4,7610
-4,7654
-4,7698
-4,7743
-4,7787
-4,7830
-4,7874
-4,7917
-4,7961
+4,6072
+4,6120
+4,6168
+4,6215
+4,6262
+4,6310
+4,6356
+4,6403
+4,6450
+4,6496
+4,6542
+4,6588
 
-1365.85
-1376.70
-1379.45
-1390.30
-1393.05
-1403.85
-1406.60
-1417.45
-1420.25
-1431.05
+1253.25
+1262.35
+1264.85
+1274.05
+1276.55
+1285.65
+1288.20
+1297.35
+1299.90
+1309.—
+1311.60
+1320.70
 
-2,7262
-2,7424
-2,7424
-2,7585
-2,7585
-2,7744
-2,7744
-2,7903
-2,7903
-2,8060
-
-1/2007
-
-93
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-94
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+2,5115
+2,5247
+2,5247
+2,5379
+2,5379
+2,5509
+2,5509
+2,5639
+2,5639
+2,5768
+2,5768
+2,5896
 
 51100
 51200
@@ -6789,193 +6948,171 @@ Gesamteinkommens
 51800
 51900
 52000
-
-2453.–
-2460.–
-2467.–
-2474.–
-2481.–
-2488.–
-2495.–
-2502.–
-2509.–
-2516.–
-
-4,8004
-4,8047
-4,8090
-4,8132
-4,8175
-4,8217
-4,8259
-4,8301
-4,8343
-4,8385
-
-1433.85
-1444.65
-1455.40
-1458.20
-1469.–
-1471.85
-1482.55
-1485.40
-1496.15
-1499.05
-
-2,8060
-2,8216
-2,8370
-2,8370
-2,8524
-2,8524
-2,8676
-2,8676
-2,8828
-2,8828
-
 52100
 52200
 52300
 52400
-52500
-52600
-52700
-52800
-52900
-53000
 
-2523.–
-2530.–
-2537.–
-2544.–
-2551.–
-2558.–
-2565.–
-2572.–
-2579.–
-2586.–
+2383.—
+2390.—
+2397.—
+2404.—
+2411.—
+2418.—
+2425.—
+2432.—
+2439.—
+2446.—
+2453.—
+2460.—
+2467.—
+2474.—
 
-4,8426
-4,8467
-4,8509
-4,8550
-4,8590
-4,8631
-4,8672
-4,8712
-4,8752
-4,8792
+4,6634
+4,6680
+4,6725
+4,6770
+4,6816
+4,6860
+4,6905
+4,6950
+4,6994
+4,7038
+4,7083
+4,7126
+4,7170
+4,7214
 
-1509.75
-1512.65
-1523.35
-1526.25
-1536.95
-1539.85
-1550.55
-1553.50
-1564.15
-1567.10
+1323.30
+1332.35
+1341.40
+1344.—
+1353.05
+1355.70
+1364.70
+1367.35
+1376.40
+1379.05
+1388.05
+1390.70
+1399.75
+1402.45
 
-2,8978
-2,8978
-2,9127
-2,9127
-2,9275
-2,9275
-2,9422
-2,9422
-2,9568
-2,9568
+2,5896
+2,6022
+2,6148
+2,6148
+2,6273
+2,6273
+2,6397
+2,6397
+2,6520
+2,6520
+2,6642
+2,6642
+2,6764
+2,6764
 
-53100
-53200
-53300
-53400
-53500
+1/2008
 
-2593.–
-2600.–
-2607.–
-2614.–
-2621.–
-
-4,8832
-4,8872
-4,8912
-4,8951
-4,8991
-
-1577.75
-1588.40
-1591.40
-1602.–
-1605.–
-
-2,9713
-2,9857
-2,9857
-3,0000
-3,0000
-
-1/2007
+97
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+98
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+52500
+52600
+52700
+52800
+52900
+53000
+53100
+53200
+53300
+53400
+53500
+
+2481.—
+2488.—
+2495.—
+2502.—
+2509.—
+2516.—
+2523.—
+2530.—
+2537.—
+2544.—
+2551.—
+
+4,7257
+4,7300
+4,7343
+4,7386
+4,7429
+4,7472
+4,7514
+4,7556
+4,7598
+4,7640
+4,7682
+
+1411.40
+1414.10
+1423.10
+1425.80
+1434.75
+1437.45
+1446.45
+1455.40
+1458.15
+1469.—
+1471.75
+
+2,6884
+2,6884
+2,7004
+2,7004
+2,7122
+2,7122
+2,7240
+2,7357
+2,7357
+2,7509
+2,7509
 
 53600
 53700
 53800
 53900
 54000
-
-2628.–
-2635.–
-2642.–
-2649.–
-2656.–
-
-4,9030
-4,9069
-4,9108
-4,9147
-4,9185
-
-1615.60
-1618.65
-1629.25
-1632.25
-1642.85
-
-3,0142
-3,0142
-3,0283
-3,0283
-3,0423
-
 54100
 54200
 54300
@@ -6987,49 +7124,100 @@ Gesamteinkommens
 54900
 55000
 
-2663.–
-2670.–
-2677.–
-2684.–
-2691.–
-2698.–
-2705.–
-2712.–
-2719.–
-2726.–
+2558.—
+2565.—
+2572.—
+2579.—
+2586.—
+2593.—
+2600.—
+2607.—
+2614.—
+2621.—
+2628.—
+2635.—
+2642.—
+2649.—
+2656.—
 
-4,9224
-4,9262
-4,9300
-4,9338
-4,9376
-4,9414
-4,9452
-4,9489
-4,9526
-4,9564
+4,7724
+4,7765
+4,7807
+4,7848
+4,7889
+4,7930
+4,7970
+4,8011
+4,8051
+4,8092
+4,8132
+4,8172
+4,8212
+4,8251
+4,8291
 
-1645.90
-1656.40
-1659.45
-1670.05
-1673.10
-1683.65
-1686.75
-1697.25
-1700.35
-1710.90
+1482.60
+1485.35
+1496.10
+1498.90
+1509.75
+1512.55
+1523.30
+1526.10
+1536.90
+1539.75
+1550.50
+1553.30
+1564.10
+1566.95
+1577.70
 
-3,0423
-3,0561
-3,0561
-3,0699
-3,0699
-3,0836
-3,0836
-3,0972
-3,0972
-3,1107
+2,7660
+2,7660
+2,7809
+2,7809
+2,7958
+2,7958
+2,8105
+2,8105
+2,8252
+2,8252
+2,8397
+2,8397
+2,8542
+2,8542
+2,8685
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
 
 55100
 55200
@@ -7042,80 +7230,49 @@ Gesamteinkommens
 55900
 56000
 
-2733.–
-2740.–
-2747.–
-2754.–
-2761.–
-2768.–
-2775.–
-2782.–
-2789.–
-2796.–
+2663.—
+2670.—
+2677.—
+2684.—
+2691.—
+2698.—
+2705.—
+2712.—
+2719.—
+2726.—
 
-4,9601
-4,9638
-4,9675
-4,9711
-4,9748
-4,9784
-4,9820
-4,9857
-4,9893
-4,9929
+4,8330
+4,8370
+4,8409
+4,8448
+4,8486
+4,8525
+4,8564
+4,8602
+4,8640
+4,8679
 
-1721.40
-1724.50
-1735.05
-1738.20
-1748.65
-1751.80
-1762.25
-1765.40
-1775.90
-1779.05
+1588.40
+1591.30
+1602.—
+1604.90
+1615.60
+1618.50
+1629.15
+1632.10
+1642.80
+1645.75
 
-3,1241
-3,1241
-3,1375
-3,1375
-3,1507
-3,1507
-3,1638
-3,1638
-3,1769
-3,1769
-
-1/2007
-
-95
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-96
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+2,8828
+2,8828
+2,8969
+2,8969
+2,9110
+2,9110
+2,9249
+2,9249
+2,9388
+2,9388
 
 56100
 56200
@@ -7127,193 +7284,171 @@ Gesamteinkommens
 56800
 56900
 57000
-
-2803.–
-2810.–
-2817.–
-2824.–
-2831.–
-2838.–
-2845.–
-2852.–
-2859.–
-2866.–
-
-4,9964
-5,0000
-5,0036
-5,0071
-5,0106
-5,0141
-5,0176
-5,0211
-5,0246
-5,0281
-
-1789.50
-1792.65
-1803.10
-1806.30
-1816.75
-1819.95
-1830.40
-1833.60
-1844.–
-1854.40
-
-3,1898
-3,1898
-3,2027
-3,2027
-3,2155
-3,2155
-3,2282
-3,2282
-3,2408
-3,2533
-
 57100
 57200
 57300
 57400
 57500
 57600
-57700
-57800
-57900
-58000
 
-2873.–
-2880.–
-2887.–
-2894.–
-2901.–
-2908.–
-2915.–
-2922.–
-2929.–
-2936.–
+2733.—
+2740.—
+2747.—
+2754.—
+2761.—
+2768.—
+2775.—
+2782.—
+2789.—
+2796.—
+2803.—
+2810.—
+2817.—
+2824.—
+2831.—
+2838.—
 
-5,0315
-5,0350
-5,0384
-5,0418
-5,0452
-5,0486
-5,0520
-5,0554
-5,0587
-5,0621
+4,8717
+4,8754
+4,8792
+4,8830
+4,8867
+4,8905
+4,8942
+4,8979
+4,9016
+4,9053
+4,9089
+4,9126
+4,9162
+4,9199
+4,9235
+4,9271
 
-1857.65
-1868.05
-1871.30
-1881.65
-1884.90
-1895.25
-1898.55
-1908.90
-1912.20
-1922.60
+1656.35
+1659.30
+1669.95
+1672.95
+1683.60
+1686.55
+1697.20
+1700.20
+1710.80
+1721.40
+1724.40
+1735.—
+1738.—
+1748.65
+1751.70
+1762.20
 
-3,2533
-3,2658
-3,2658
-3,2781
-3,2781
-3,2904
-3,2904
-3,3026
-3,3026
-3,3148
+2,9525
+2,9525
+2,9662
+2,9662
+2,9798
+2,9798
+2,9933
+2,9933
+3,0067
+3,0200
+3,0200
+3,0332
+3,0332
+3,0464
+3,0464
+3,0594
 
-58100
-58200
-58300
-58400
-58500
+1/2008
 
-2943.–
-2950.–
-2957.–
-2964.–
-2971.–
-
-5,0654
-5,0687
-5,0720
-5,0753
-5,0786
-
-1925.90
-1936.20
-1939.50
-1949.85
-1953.20
-
-3,3148
-3,3268
-3,3268
-3,3388
-3,3388
-
-1/2007
+99
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+100
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+57700
+57800
+57900
+58000
+58100
+58200
+58300
+58400
+58500
+
+2845.—
+2852.—
+2859.—
+2866.—
+2873.—
+2880.—
+2887.—
+2894.—
+2901.—
+
+4,9307
+4,9343
+4,9378
+4,9414
+4,9449
+4,9485
+4,9520
+4,9555
+4,9590
+
+1765.25
+1775.85
+1778.90
+1789.40
+1792.50
+1803.05
+1806.15
+1816.65
+1819.75
+
+3,0594
+3,0724
+3,0724
+3,0852
+3,0852
+3,0980
+3,0980
+3,1107
+3,1107
 
 58600
 58700
 58800
 58900
 59000
-
-2978.–
-2985.–
-2992.–
-2999.–
-3006.–
-
-5,0819
-5,0852
-5,0884
-5,0917
-5,0949
-
-1963.45
-1966.80
-1977.15
-1987.40
-1990.80
-
-3,3506
-3,3506
-3,3625
-3,3742
-3,3742
-
 59100
 59200
 59300
@@ -7324,53 +7459,112 @@ Gesamteinkommens
 59800
 59900
 60000
-
-3013.–
-3020.–
-3027.–
-3034.–
-3041.–
-3048.–
-3055.–
-3062.–
-3069.–
-3076.–
-
-5,0981
-5,1014
-5,1046
-5,1077
-5,1109
-5,1141
-5,1173
-5,1204
-5,1235
-5,1267
-
-2001.05
-2004.45
-2014.65
-2018.05
-2028.30
-2031.70
-2042.–
-2045.40
-2055.60
-2059.–
-
-3,3859
-3,3859
-3,3974
-3,3974
-3,4089
-3,4089
-3,4204
-3,4204
-3,4317
-3,4317
-
 60100
 60200
+
+2908.—
+2915.—
+2922.—
+2929.—
+2936.—
+2943.—
+2950.—
+2957.—
+2964.—
+2971.—
+2978.—
+2985.—
+2992.—
+2999.—
+3006.—
+3013.50
+3021.—
+
+4,9625
+4,9659
+4,9694
+4,9728
+4,9763
+4,9797
+4,9831
+4,9865
+4,9899
+4,9933
+4,9966
+5,0000
+5,0033
+5,0067
+5,0100
+5,0141
+5,0183
+
+1830.30
+1833.45
+1843.90
+1854.40
+1857.55
+1868.05
+1871.20
+1881.65
+1884.80
+1895.25
+1898.45
+1908.90
+1912.10
+1922.50
+1925.70
+1936.10
+1939.35
+
+3,1234
+3,1234
+3,1359
+3,1484
+3,1484
+3,1608
+3,1608
+3,1731
+3,1731
+3,1853
+3,1853
+3,1975
+3,1975
+3,2095
+3,2095
+3,2215
+3,2215
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 60300
 60400
 60500
@@ -7380,80 +7574,41 @@ Gesamteinkommens
 60900
 61000
 
-3083.–
-3090.–
-3097.–
-3104.–
-3111.–
-3118.–
-3125.–
-3132.–
-3139.–
-3146.–
+3028.50
+3036.—
+3043.50
+3051.—
+3058.50
+3066.—
+3073.50
+3081.—
 
-5,1298
-5,1329
-5,1360
-5,1391
-5,1421
-5,1452
-5,1483
-5,1513
-5,1544
-5,1574
+5,0224
+5,0265
+5,0306
+5,0347
+5,0387
+5,0428
+5,0468
+5,0508
 
-2069.25
-2072.70
-2082.95
-2086.40
-2096.55
-2100.05
-2110.25
-2120.40
-2123.90
-2134.–
+1949.75
+1952.95
+1963.40
+1966.65
+1977.05
+1987.45
+1990.70
+2001.05
 
-3,4430
-3,4430
-3,4543
-3,4543
-3,4654
-3,4654
-3,4765
-3,4875
-3,4875
-3,4984
-
-1/2007
-
-97
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-98
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+3,2334
+3,2334
+3,2453
+3,2453
+3,2571
+3,2688
+3,2688
+3,2804
 
 61100
 61200
@@ -7465,51 +7620,6 @@ Gesamteinkommens
 61800
 61900
 62000
-
-3153.–
-3160.–
-3167.–
-3174.–
-3181.–
-3188.–
-3195.–
-3202.–
-3209.–
-3216.–
-
-5,1604
-5,1634
-5,1664
-5,1694
-5,1724
-5,1753
-5,1783
-5,1812
-5,1842
-5,1871
-
-2137.50
-2147.70
-2151.20
-2161.35
-2164.85
-2175.05
-2178.55
-2188.65
-2192.20
-2202.30
-
-3,4984
-3,5093
-3,5093
-3,5201
-3,5201
-3,5309
-3,5309
-3,5415
-3,5415
-3,5521
-
 62100
 62200
 62300
@@ -7518,140 +7628,163 @@ Gesamteinkommens
 62600
 62700
 62800
-62900
-63000
 
-3223.–
-3230.–
-3237.–
-3244.–
-3251.–
-3258.–
-3265.–
-3272.–
-3279.–
-3286.–
+3088.50
+3096.—
+3103.50
+3111.—
+3118.50
+3126.—
+3133.50
+3141.—
+3148.50
+3156.—
+3163.50
+3171.—
+3178.50
+3186.—
+3193.50
+3201.—
+3208.50
+3216.—
 
-5,1900
-5,1929
-5,1958
-5,1987
-5,2016
-5,2045
-5,2073
-5,2102
-5,2130
-5,2159
+5,0548
+5,0588
+5,0628
+5,0668
+5,0707
+5,0747
+5,0786
+5,0825
+5,0864
+5,0903
+5,0942
+5,0981
+5,1019
+5,1058
+5,1096
+5,1134
+5,1172
+5,1210
 
-2205.85
-2216.–
-2219.55
-2229.70
-2233.25
-2243.35
-2253.40
-2256.95
-2267.05
-2270.65
+2004.30
+2014.65
+2017.95
+2028.30
+2031.60
+2041.90
+2045.25
+2055.60
+2058.90
+2069.20
+2072.55
+2082.85
+2086.20
+2096.50
+2099.90
+2110.10
+2120.40
+2123.75
 
-3,5521
-3,5627
-3,5627
-3,5732
-3,5732
-3,5836
-3,5939
-3,5939
-3,6042
-3,6042
+3,2804
+3,2919
+3,2919
+3,3034
+3,3034
+3,3148
+3,3148
+3,3262
+3,3262
+3,3374
+3,3374
+3,3486
+3,3486
+3,3598
+3,3598
+3,3708
+3,3818
+3,3818
 
-63100
-63200
-63300
-63400
-63500
+1/2008
 
-3293.–
-3300.–
-3307.–
-3314.–
-3321.–
-
-5,2187
-5,2215
-5,2243
-5,2271
-5,2299
-
-2280.75
-2284.35
-2294.35
-2298.–
-2308.05
-
-3,6145
-3,6145
-3,6246
-3,6246
-3,6347
-
-1/2007
+101
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+102
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+62900
+63000
+63100
+63200
+63300
+63400
+63500
+
+3223.50
+3231.—
+3238.50
+3246.—
+3253.50
+3261.—
+3268.50
+
+5,1248
+5,1286
+5,1323
+5,1361
+5,1398
+5,1435
+5,1472
+
+2134.—
+2137.40
+2147.65
+2151.10
+2161.30
+2164.75
+2174.95
+
+3,3927
+3,3927
+3,4036
+3,4036
+3,4144
+3,4144
+3,4251
 
 63600
 63700
 63800
 63900
 64000
-
-3328.–
-3335.–
-3342.–
-3349.–
-3356.–
-
-5,2327
-5,2355
-5,2382
-5,2410
-5,2438
-
-2311.65
-2321.75
-2325.40
-2335.40
-2339.05
-
-3,6347
-3,6448
-3,6448
-3,6548
-3,6548
-
 64100
 64200
 64300
@@ -7662,55 +7795,122 @@ Gesamteinkommens
 64800
 64900
 65000
-
-3363.–
-3370.–
-3377.–
-3384.–
-3391.–
-3398.–
-3405.–
-3412.–
-3419.–
-3426.–
-
-5,2465
-5,2492
-5,2519
-5,2547
-5,2574
-5,2601
-5,2628
-5,2654
-5,2681
-5,2708
-
-2349.05
-2352.75
-2362.75
-2366.45
-2376.45
-2386.40
-2390.10
-2400.05
-2403.75
-2413.80
-
-3,6647
-3,6647
-3,6746
-3,6746
-3,6844
-3,6941
-3,6941
-3,7038
-3,7038
-3,7135
-
 65100
 65200
 65300
 65400
+
+3276.—
+3283.50
+3291.—
+3298.50
+3306.—
+3313.50
+3321.—
+3328.50
+3336.—
+3343.50
+3351.—
+3358.50
+3366.—
+3373.50
+3381.—
+3388.50
+3396.—
+3403.50
+3411.—
+
+5,1509
+5,1546
+5,1583
+5,1620
+5,1656
+5,1693
+5,1729
+5,1765
+5,1801
+5,1837
+5,1873
+5,1909
+5,1944
+5,1980
+5,2015
+5,2051
+5,2086
+5,2121
+5,2156
+
+2178.35
+2188.60
+2192.05
+2202.25
+2205.70
+2215.95
+2219.40
+2229.60
+2233.05
+2243.25
+2253.40
+2256.85
+2267.05
+2270.55
+2280.70
+2284.25
+2294.40
+2297.90
+2308.05
+
+3,4251
+3,4358
+3,4358
+3,4464
+3,4464
+3,4570
+3,4570
+3,4675
+3,4675
+3,4779
+3,4882
+3,4882
+3,4985
+3,4985
+3,5088
+3,5088
+3,5190
+3,5190
+3,5291
+
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
+
 65500
 65600
 65700
@@ -7718,80 +7918,33 @@ Gesamteinkommens
 65900
 66000
 
-3433.–
-3440.–
-3447.–
-3454.–
-3461.–
-3468.–
-3475.–
-3482.–
-3489.–
-3496.–
+3418.50
+3426.—
+3433.50
+3441.—
+3448.50
+3456.—
 
-5,2734
-5,2761
-5,2787
-5,2813
-5,2840
-5,2866
-5,2892
-5,2918
-5,2944
-5,2970
+5,2191
+5,2226
+5,2260
+5,2295
+5,2329
+5,2364
 
-2417.50
-2427.40
-2431.10
-2441.10
-2444.85
-2454.75
-2458.50
-2468.40
-2472.15
-2482.15
+2311.55
+2321.65
+2325.20
+2335.30
+2338.85
+2349.—
 
-3,7135
-3,7230
-3,7230
-3,7326
-3,7326
-3,7420
-3,7420
-3,7514
-3,7514
-3,7608
-
-1/2007
-
-99
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-100
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+3,5291
+3,5391
+3,5391
+3,5491
+3,5491
+3,5591
 
 66100
 66200
@@ -7803,51 +7956,6 @@ Gesamteinkommens
 66800
 66900
 67000
-
-3503.–
-3510.–
-3517.–
-3524.–
-3531.–
-3538.–
-3545.–
-3552.–
-3559.–
-3566.–
-
-5,2995
-5,3021
-5,3047
-5,3072
-5,3098
-5,3123
-5,3148
-5,3174
-5,3199
-5,3224
-
-2485.90
-2495.80
-2499.60
-2509.50
-2519.40
-2523.20
-2533.05
-2536.85
-2546.75
-2550.55
-
-3,7608
-3,7701
-3,7701
-3,7794
-3,7886
-3,7886
-3,7977
-3,7977
-3,8068
-3,8068
-
 67100
 67200
 67300
@@ -7859,49 +7967,124 @@ Gesamteinkommens
 67900
 68000
 
-3573.–
-3580.–
-3587.–
-3594.–
-3601.–
-3608.–
-3615.–
-3622.–
-3629.–
-3636.–
+3463.50
+3471.—
+3478.50
+3486.—
+3493.50
+3501.—
+3508.50
+3516.—
+3523.50
+3531.—
+3538.50
+3546.—
+3553.50
+3561.—
+3568.50
+3576.—
+3583.50
+3591.—
+3598.50
+3606.—
 
-5,3249
-5,3274
-5,3299
-5,3323
-5,3348
-5,3373
-5,3397
-5,3422
-5,3446
-5,3471
+5,2398
+5,2432
+5,2466
+5,2500
+5,2534
+5,2568
+5,2601
+5,2635
+5,2668
+5,2701
+5,2735
+5,2768
+5,2801
+5,2834
+5,2867
+5,2899
+5,2932
+5,2965
+5,2997
+5,3029
 
-2560.45
-2564.30
-2574.15
-2578.–
-2587.80
-2591.65
-2601.50
-2605.35
-2615.15
-2619.–
+2352.55
+2362.70
+2366.25
+2376.30
+2386.40
+2390.—
+2400.05
+2403.65
+2413.75
+2417.35
+2427.40
+2431.05
+2441.05
+2444.65
+2454.70
+2458.35
+2468.40
+2472.05
+2482.10
+2485.75
 
-3,8159
-3,8159
-3,8249
-3,8249
-3,8338
-3,8338
-3,8427
-3,8427
-3,8515
-3,8515
+3,5591
+3,5690
+3,5690
+3,5788
+3,5886
+3,5886
+3,5983
+3,5983
+3,6080
+3,6080
+3,6176
+3,6176
+3,6271
+3,6271
+3,6366
+3,6366
+3,6461
+3,6461
+3,6555
+3,6555
+
+1/2008
+
+103
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Einfache Einkommenssteuer
+
+Steuerbares
+Einkommen
+
+Einfache
+Steuer
+zu 100 %
+
+104
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
+Einfache
+Steuer
+zu 100 %
+
+Steuersatz
+in % des
+Gesamteinkommens
 
 68100
 68200
@@ -7909,87 +8092,35 @@ Gesamteinkommens
 68400
 68500
 
-3643.–
-3650.–
-3657.–
-3664.–
-3671.–
+3613.50
+3621.—
+3628.50
+3636.—
+3643.50
 
-5,3495
-5,3519
-5,3543
-5,3567
-5,3591
+5,3062
+5,3094
+5,3126
+5,3158
+5,3190
 
-2628.85
-2632.70
-2642.60
-2652.40
-2656.30
+2495.75
+2499.40
+2509.40
+2519.40
+2523.05
 
-3,8603
-3,8603
-3,8691
-3,8778
-3,8778
-
-1/2007
-
-640.1
-
-Staats- und Gemeindesteuern - G
-
-Einfache Einkommenssteuer
-Steuerbares
-Einkommen
-
-Alleinstehende
-Einfache
-Steuer
-zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+3,6648
+3,6648
+3,6741
+3,6833
+3,6833
 
 68600
 68700
 68800
 68900
 69000
-
-3678.–
-3685.–
-3692.–
-3699.–
-3706.–
-
-5,3615
-5,3639
-5,3663
-5,3687
-5,3710
-
-2666.05
-2669.95
-2679.75
-2683.65
-2693.50
-
-3,8864
-3,8864
-3,8950
-3,8950
-3,9036
-
 69100
 69200
 69300
@@ -8000,136 +8131,156 @@ Gesamteinkommens
 69800
 69900
 70000
-
-3713.–
-3720.–
-3727.–
-3734.–
-3741.–
-3748.–
-3755.–
-3762.–
-3769.–
-3776.–
-
-5,3734
-5,3757
-5,3781
-5,3804
-5,3827
-5,3851
-5,3874
-5,3897
-5,3920
-5,3943
-
-2697.40
-2707.15
-2711.10
-2720.85
-2724.75
-2734.60
-2738.50
-2748.25
-2752.15
-2762.–
-
-3,9036
-3,9121
-3,9121
-3,9205
-3,9205
-3,9290
-3,9290
-3,9373
-3,9373
-3,9457
-
 70100
 70200
 70300
 70400
 70500
 70600
-70700
-70800
-70900
-71000
 
-3784.–
-3792.–
-3800.–
-3808.–
-3816.–
-3824.–
-3832.–
-3840.–
-3848.–
-3856.–
+3651.—
+3658.50
+3666.—
+3673.50
+3681.—
+3688.50
+3696.—
+3703.50
+3711.—
+3718.50
+3726.—
+3733.50
+3741.—
+3748.50
+3756.—
+3763.50
+3771.—
+3778.50
+3786.—
+3793.50
+3801.—
 
-5,3980
-5,4017
-5,4054
-5,4091
-5,4128
-5,4164
-5,4201
-5,4237
-5,4274
-5,4310
+5,3222
+5,3253
+5,3285
+5,3316
+5,3348
+5,3379
+5,3410
+5,3442
+5,3473
+5,3504
+5,3534
+5,3565
+5,3596
+5,3627
+5,3657
+5,3688
+5,3718
+5,3748
+5,3778
+5,3809
+5,3839
 
-2765.95
-2775.65
-2785.45
-2789.40
-2799.15
-2803.10
-2812.80
-2816.80
-2826.50
-2830.50
+2533.05
+2536.75
+2546.75
+2550.45
+2560.40
+2564.10
+2574.10
+2577.80
+2587.80
+2591.50
+2601.45
+2605.20
+2615.15
+2618.85
+2628.80
+2632.55
+2642.45
+2652.40
+2656.20
+2666.10
+2669.90
 
-3,9457
-3,9539
-3,9622
-3,9622
-3,9704
-3,9704
-3,9785
-3,9785
-3,9866
-3,9866
+3,6925
+3,6925
+3,7017
+3,7017
+3,7107
+3,7107
+3,7198
+3,7198
+3,7288
+3,7288
+3,7377
+3,7377
+3,7466
+3,7466
+3,7554
+3,7554
+3,7642
+3,7730
+3,7730
+3,7817
+3,7817
 
-1/2007
-
-101
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-102
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
+
+70700
+70800
+70900
+71000
+
+3808.50
+3816.—
+3823.50
+3831.—
+
+5,3868
+5,3898
+5,3928
+5,3958
+
+2679.75
+2683.55
+2693.40
+2697.20
+
+3,7903
+3,7903
+3,7989
+3,7989
 
 71100
 71200
@@ -8141,51 +8292,6 @@ Gesamteinkommens
 71800
 71900
 72000
-
-3864.–
-3872.–
-3880.–
-3888.–
-3896.–
-3904.–
-3912.–
-3920.–
-3928.–
-3936.–
-
-5,4346
-5,4382
-5,4418
-5,4454
-5,4490
-5,4525
-5,4561
-5,4596
-5,4631
-5,4667
-
-2840.25
-2844.25
-2853.95
-2857.95
-2867.60
-2871.60
-2881.35
-2885.35
-2895.05
-2899.10
-
-3,9947
-3,9947
-4,0027
-4,0027
-4,0106
-4,0106
-4,0186
-4,0186
-4,0265
-4,0265
-
 72100
 72200
 72300
@@ -8196,138 +8302,161 @@ Gesamteinkommens
 72800
 72900
 73000
-
-3944.–
-3952.–
-3960.–
-3968.–
-3976.–
-3984.–
-3992.–
-4000.–
-4008.–
-4016.–
-
-5,4702
-5,4737
-5,4772
-5,4807
-5,4841
-5,4876
-5,4911
-5,4945
-5,4979
-5,5014
-
-2908.75
-2918.40
-2922.45
-2932.15
-2936.20
-2945.80
-2949.90
-2959.55
-2963.60
-2973.20
-
-4,0343
-4,0421
-4,0421
-4,0499
-4,0499
-4,0576
-4,0576
-4,0653
-4,0653
-4,0729
-
 73100
 73200
-73300
-73400
-73500
 
-4024.–
-4032.–
-4040.–
-4048.–
-4056.–
+3838.50
+3846.—
+3853.50
+3861.—
+3868.50
+3876.—
+3883.50
+3891.—
+3898.50
+3906.—
+3913.50
+3921.—
+3928.50
+3936.—
+3943.50
+3951.—
+3958.50
+3966.—
+3973.50
+3981.—
+3988.50
+3996.—
 
-5,5048
-5,5082
-5,5116
-5,5150
-5,5184
+5,3987
+5,4017
+5,4046
+5,4076
+5,4105
+5,4134
+5,4163
+5,4192
+5,4221
+5,4250
+5,4279
+5,4307
+5,4336
+5,4365
+5,4393
+5,4421
+5,4450
+5,4478
+5,4506
+5,4534
+5,4562
+5,4590
 
-2977.30
-2986.95
-2991.–
-3000.65
-3004.75
+2707.15
+2710.95
+2720.80
+2724.60
+2734.50
+2738.35
+2748.20
+2752.—
+2761.90
+2765.75
+2775.55
+2785.40
+2789.25
+2799.05
+2802.90
+2812.75
+2816.60
+2826.45
+2830.35
+2840.15
+2844.05
+2853.85
 
-4,0729
-4,0805
-4,0805
-4,0881
-4,0881
+3,8075
+3,8075
+3,8160
+3,8160
+3,8245
+3,8245
+3,8329
+3,8329
+3,8413
+3,8413
+3,8496
+3,8579
+3,8579
+3,8661
+3,8661
+3,8743
+3,8743
+3,8825
+3,8825
+3,8906
+3,8906
+3,8987
 
-1/2007
+1/2008
+
+105
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+106
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+73300
+73400
+73500
+
+4003.50
+4011.—
+4018.50
+
+5,4618
+5,4646
+5,4673
+
+2857.75
+2867.50
+2871.40
+
+3,8987
+3,9067
+3,9067
 
 73600
 73700
 73800
 73900
 74000
-
-4064.–
-4072.–
-4080.–
-4088.–
-4096.–
-
-5,5217
-5,5251
-5,5285
-5,5318
-5,5351
-
-3014.35
-3018.45
-3028.10
-3032.20
-3041.75
-
-4,0956
-4,0956
-4,1031
-4,1031
-4,1105
-
 74100
 74200
 74300
@@ -8338,51 +8467,6 @@ Gesamteinkommens
 74800
 74900
 75000
-
-4104.–
-4112.–
-4120.–
-4128.–
-4136.–
-4144.–
-4152.–
-4160.–
-4168.–
-4176.–
-
-5,5385
-5,5418
-5,5451
-5,5484
-5,5517
-5,5550
-5,5582
-5,5615
-5,5648
-5,5680
-
-3051.35
-3055.50
-3065.10
-3069.20
-3078.85
-3083.–
-3092.50
-3096.65
-3106.25
-3110.40
-
-4,1179
-4,1179
-4,1253
-4,1253
-4,1327
-4,1327
-4,1399
-4,1399
-4,1472
-4,1472
-
 75100
 75200
 75300
@@ -8391,83 +8475,148 @@ Gesamteinkommens
 75600
 75700
 75800
-75900
-76000
 
-4184.–
-4192.–
-4200.–
-4208.–
-4216.–
-4224.–
-4232.–
-4240.–
-4248.–
-4256.–
+4026.—
+4033.50
+4041.—
+4048.50
+4056.—
+4063.50
+4071.—
+4078.50
+4086.—
+4093.50
+4101.—
+4108.50
+4116.—
+4123.50
+4131.—
+4138.50
+4146.—
+4153.50
+4161.—
+4168.50
+4176.—
+4183.50
+4191.—
 
-5,5712
-5,5745
-5,5777
-5,5809
-5,5841
-5,5873
-5,5905
-5,5937
-5,5968
-5,6000
+5,4701
+5,4729
+5,4756
+5,4783
+5,4811
+5,4838
+5,4865
+5,4892
+5,4919
+5,4946
+5,4973
+5,5000
+5,5027
+5,5053
+5,5080
+5,5107
+5,5133
+5,5159
+5,5186
+5,5212
+5,5238
+5,5264
+5,5290
 
-3119.95
-3124.10
-3133.70
-3137.85
-3147.45
-3151.60
-3161.15
-3165.35
-3174.90
-3184.40
+2881.20
+2885.15
+2894.95
+2898.90
+2908.65
+2918.45
+2922.35
+2932.10
+2936.05
+2945.80
+2949.75
+2959.45
+2963.45
+2973.15
+2977.15
+2986.90
+2990.85
+3000.55
+3004.55
+3014.25
+3018.25
+3028.—
+3032.—
 
-4,1544
-4,1544
-4,1616
-4,1616
-4,1688
-4,1688
-4,1759
-4,1759
-4,1830
-4,1900
+3,9147
+3,9147
+3,9227
+3,9227
+3,9306
+3,9385
+3,9385
+3,9463
+3,9463
+3,9541
+3,9541
+3,9618
+3,9618
+3,9695
+3,9695
+3,9772
+3,9772
+3,9848
+3,9848
+3,9924
+3,9924
+4,0000
+4,0000
 
-1/2007
-
-103
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-104
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
+
+75900
+76000
+
+4198.50
+4206.—
+
+5,5316
+5,5342
+
+3041.70
+3051.40
+
+4,0075
+4,0150
 
 76100
 76200
@@ -8479,51 +8628,6 @@ Gesamteinkommens
 76800
 76900
 77000
-
-4264.–
-4272.–
-4280.–
-4288.–
-4296.–
-4304.–
-4312.–
-4320.–
-4328.–
-4336.–
-
-5,6032
-5,6063
-5,6094
-5,6126
-5,6157
-5,6188
-5,6219
-5,6250
-5,6281
-5,6312
-
-3188.60
-3198.10
-3202.30
-3211.85
-3216.05
-3225.55
-3229.75
-3239.25
-3243.50
-3253.–
-
-4,1900
-4,1970
-4,1970
-4,2040
-4,2040
-4,2109
-4,2109
-4,2178
-4,2178
-4,2247
-
 77100
 77200
 77300
@@ -8534,138 +8638,161 @@ Gesamteinkommens
 77800
 77900
 78000
-
-4344.–
-4352.–
-4360.–
-4368.–
-4376.–
-4384.–
-4392.–
-4400.–
-4408.–
-4416.–
-
-5,6342
-5,6373
-5,6404
-5,6434
-5,6465
-5,6495
-5,6525
-5,6555
-5,6585
-5,6615
-
-3257.25
-3266.70
-3270.95
-3280.45
-3284.70
-3294.20
-3298.45
-3307.90
-3317.35
-3321.65
-
-4,2247
-4,2315
-4,2315
-4,2383
-4,2383
-4,2451
-4,2451
-4,2518
-4,2585
-4,2585
-
 78100
 78200
 78300
 78400
-78500
 
-4424.–
-4432.–
-4440.–
-4448.–
-4456.–
+4213.50
+4221.—
+4228.50
+4236.—
+4243.50
+4251.—
+4258.50
+4266.—
+4273.50
+4281.—
+4288.50
+4296.—
+4303.50
+4311.—
+4318.50
+4326.—
+4333.50
+4341.—
+4348.50
+4356.—
+4363.50
+4371.—
+4378.50
+4386.—
 
-5,6645
-5,6675
-5,6705
-5,6735
-5,6764
+5,5368
+5,5394
+5,5419
+5,5445
+5,5471
+5,5496
+5,5522
+5,5547
+5,5572
+5,5597
+5,5623
+5,5648
+5,5673
+5,5698
+5,5723
+5,5747
+5,5772
+5,5797
+5,5822
+5,5846
+5,5871
+5,5895
+5,5920
+5,5944
 
-3331.10
-3335.40
-3344.80
-3349.10
-3358.60
+3055.40
+3065.05
+3069.10
+3078.85
+3082.85
+3092.50
+3096.55
+3106.25
+3110.30
+3119.95
+3124.—
+3133.65
+3137.70
+3147.30
+3151.40
+3161.05
+3165.10
+3174.80
+3184.40
+3188.50
+3198.10
+3202.20
+3211.80
+3215.90
 
-4,2652
-4,2652
-4,2718
-4,2718
-4,2785
+4,0150
+4,0224
+4,0224
+4,0299
+4,0299
+4,0372
+4,0372
+4,0446
+4,0446
+4,0519
+4,0519
+4,0591
+4,0591
+4,0663
+4,0663
+4,0735
+4,0735
+4,0807
+4,0878
+4,0878
+4,0949
+4,0949
+4,1019
+4,1019
 
-1/2007
+1/2008
+
+107
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+108
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
+78500
+
+4393.50
+
+5,5968
+
+3225.55
+
+4,1090
 
 78600
 78700
 78800
 78900
 79000
-
-4464.–
-4472.–
-4480.–
-4488.–
-4496.–
-
-5,6794
-5,6823
-5,6853
-5,6882
-5,6911
-
-3362.90
-3372.30
-3376.60
-3386.05
-3390.35
-
-4,2785
-4,2850
-4,2850
-4,2916
-4,2916
-
 79100
 79200
 79300
@@ -8676,51 +8803,6 @@ Gesamteinkommens
 79800
 79900
 80000
-
-4504.–
-4512.–
-4520.–
-4528.–
-4536.–
-4544.–
-4552.–
-4560.–
-4568.–
-4576.–
-
-5,6941
-5,6970
-5,6999
-5,7028
-5,7057
-5,7085
-5,7114
-5,7143
-5,7171
-5,7200
-
-3399.80
-3404.10
-3413.55
-3417.85
-3427.25
-3431.55
-3440.95
-3450.40
-3454.70
-3464.15
-
-4,2981
-4,2981
-4,3046
-4,3046
-4,3110
-4,3110
-4,3174
-4,3238
-4,3238
-4,3302
-
 80100
 80200
 80300
@@ -8732,80 +8814,124 @@ Gesamteinkommens
 80900
 81000
 
-4584.–
-4592.–
-4600.–
-4608.–
-4616.–
-4624.–
-4632.–
-4640.–
-4648.–
-4656.–
+4401.—
+4408.50
+4416.—
+4423.50
+4431.—
+4438.50
+4446.—
+4453.50
+4461.—
+4468.50
+4476.—
+4483.50
+4491.—
+4498.50
+4506.—
+4513.50
+4521.—
+4528.50
+4536.—
+4543.50
+4551.—
+4558.50
+4566.—
+4573.50
+4581.—
 
-5,7228
-5,7257
-5,7285
-5,7313
-5,7342
-5,7370
-5,7398
-5,7426
-5,7454
-5,7481
+5,5992
+5,6017
+5,6041
+5,6065
+5,6089
+5,6113
+5,6136
+5,6160
+5,6184
+5,6208
+5,6231
+5,6255
+5,6278
+5,6302
+5,6325
+5,6348
+5,6372
+5,6395
+5,6418
+5,6441
+5,6464
+5,6487
+5,6510
+5,6533
+5,6556
 
-3468.50
-3477.85
-3482.20
-3491.60
-3495.95
-3505.35
-3509.70
-3519.10
-3523.45
-3532.80
+3229.65
+3239.20
+3243.35
+3252.95
+3257.10
+3266.65
+3270.80
+3280.40
+3284.55
+3294.10
+3298.25
+3307.85
+3317.35
+3321.50
+3331.10
+3335.30
+3344.80
+3349.—
+3358.55
+3362.75
+3372.30
+3376.50
+3386.—
+3390.20
+3399.75
 
-4,3302
-4,3365
-4,3365
-4,3428
-4,3428
-4,3491
-4,3491
-4,3553
-4,3553
-4,3615
+4,1090
+4,1159
+4,1159
+4,1229
+4,1229
+4,1298
+4,1298
+4,1367
+4,1367
+4,1435
+4,1435
+4,1504
+4,1571
+4,1571
+4,1639
+4,1639
+4,1706
+4,1706
+4,1773
+4,1773
+4,1840
+4,1840
+4,1906
+4,1906
+4,1972
 
-1/2007
-
-105
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-106
-
-Alleinstehende
 Einfache
 Steuer
 zu 100 %
-
-Steueransatz
-in % des
-Gesamteinkommens
-
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
 
 81100
 81200
@@ -8817,51 +8943,6 @@ Gesamteinkommens
 81800
 81900
 82000
-
-4664.–
-4672.–
-4680.–
-4688.–
-4696.–
-4704.–
-4712.–
-4720.–
-4728.–
-4736.–
-
-5,7509
-5,7537
-5,7565
-5,7592
-5,7620
-5,7647
-5,7674
-5,7702
-5,7729
-5,7756
-
-3537.20
-3546.55
-3550.95
-3560.25
-3564.65
-3574.10
-3583.35
-3587.75
-3597.15
-3601.50
-
-4,3615
-4,3677
-4,3677
-4,3738
-4,3738
-4,3800
-4,3860
-4,3860
-4,3921
-4,3921
-
 82100
 82200
 82300
@@ -8872,106 +8953,166 @@ Gesamteinkommens
 82800
 82900
 83000
-
-4744.–
-4752.–
-4760.–
-4768.–
-4776.–
-4784.–
-4792.–
-4800.–
-4808.–
-4816.–
-
-5,7783
-5,7810
-5,7837
-5,7864
-5,7891
-5,7918
-5,7944
-5,7971
-5,7998
-5,8024
-
-3610.85
-3615.25
-3624.65
-3629.05
-3638.35
-3642.75
-3652.10
-3656.55
-3665.85
-3670.25
-
-4,3981
-4,3981
-4,4042
-4,4042
-4,4101
-4,4101
-4,4161
-4,4161
-4,4220
-4,4220
-
 83100
 83200
 83300
 83400
 83500
 
-4824.–
-4832.–
-4840.–
-4848.–
-4856.–
+1/2008
 
-5,8051
-5,8077
-5,8103
-5,8129
-5,8156
+Gemeinsam Besteuerte/
+Alleinerziehende
 
-3679.60
-3684.–
-3693.35
-3697.80
-3707.05
+Alleinstehende
 
-4,4279
-4,4279
-4,4338
-4,4338
-4,4396
+4588.50
+4596.—
+4603.50
+4611.—
+4618.50
+4626.—
+4633.50
+4641.—
+4648.50
+4656.—
+4663.50
+4671.—
+4678.50
+4686.—
+4693.50
+4701.—
+4708.50
+4716.—
+4723.50
+4731.—
+4738.50
+4746.—
+4753.50
+4761.—
+4768.50
 
-1/2007
+Steuersatz
+in % des
+Gesamteinkommens
+
+5,6578
+5,6601
+5,6624
+5,6646
+5,6669
+5,6691
+5,6714
+5,6736
+5,6758
+5,6780
+5,6803
+5,6825
+5,6847
+5,6869
+5,6891
+5,6913
+5,6935
+5,6957
+5,6978
+5,7000
+5,7022
+5,7043
+5,7065
+5,7086
+5,7108
+
+Einfache
+Steuer
+zu 100 %
+
+3403.95
+3413.40
+3417.60
+3427.20
+3431.40
+3440.90
+3450.45
+3454.65
+3464.10
+3468.35
+3477.85
+3482.05
+3491.60
+3495.80
+3505.25
+3509.50
+3519.05
+3523.30
+3532.80
+3537.05
+3546.45
+3550.75
+3560.25
+3564.50
+3573.95
+
+Steuersatz
+in % des
+Gesamteinkommens
+
+4,1972
+4,2037
+4,2037
+4,2103
+4,2103
+4,2168
+4,2233
+4,2233
+4,2297
+4,2297
+4,2361
+4,2361
+4,2425
+4,2425
+4,2488
+4,2488
+4,2552
+4,2552
+4,2615
+4,2615
+4,2677
+4,2677
+4,2740
+4,2740
+4,2802
+
+109
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+110
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
 83600
@@ -8979,31 +9120,6 @@ Gesamteinkommens
 83800
 83900
 84000
-
-4864.–
-4872.–
-4880.–
-4888.–
-4896.–
-
-5,8182
-5,8208
-5,8234
-5,8260
-5,8286
-
-3716.45
-3720.90
-3730.10
-3734.55
-3743.90
-
-4,4455
-4,4455
-4,4512
-4,4512
-4,4570
-
 84100
 84200
 84300
@@ -9014,51 +9130,6 @@ Gesamteinkommens
 84800
 84900
 85000
-
-4904.–
-4912.–
-4920.–
-4928.–
-4936.–
-4944.–
-4952.–
-4960.–
-4968.–
-4976.–
-
-5,8312
-5,8337
-5,8363
-5,8389
-5,8414
-5,8440
-5,8465
-5,8491
-5,8516
-5,8541
-
-3748.35
-3757.70
-3762.15
-3771.40
-3775.90
-3785.15
-3789.65
-3798.85
-3803.35
-3812.70
-
-4,4570
-4,4628
-4,4628
-4,4685
-4,4685
-4,4742
-4,4742
-4,4798
-4,4798
-4,4855
-
 85100
 85200
 85300
@@ -9070,82 +9141,151 @@ Gesamteinkommens
 85900
 86000
 
-4984.–
-4992.–
-5000.–
-5008.–
-5016.–
-5024.–
-5032.–
-5040.–
-5048.–
-5056.–
+4776.—
+4783.50
+4791.—
+4798.50
+4806.—
+4813.50
+4821.—
+4828.50
+4836.—
+4843.50
+4851.—
+4858.50
+4866.—
+4873.50
+4881.—
+4888.50
+4896.—
+4903.50
+4911.—
+4918.50
+4926.—
+4933.50
+4941.—
+4948.50
+4956.—
 
-5,8566
-5,8592
-5,8617
-5,8642
-5,8667
-5,8692
-5,8716
-5,8741
-5,8766
-5,8791
+5,7129
+5,7151
+5,7172
+5,7193
+5,7214
+5,7235
+5,7257
+5,7278
+5,7299
+5,7320
+5,7340
+5,7361
+5,7382
+5,7403
+5,7424
+5,7444
+5,7465
+5,7485
+5,7506
+5,7526
+5,7547
+5,7567
+5,7587
+5,7608
+5,7628
 
-3817.15
-3826.40
-3830.90
-3840.20
-3849.40
-3853.90
-3863.20
-3867.70
-3876.90
-3881.45
+3583.45
+3587.70
+3597.10
+3601.40
+3610.80
+3615.10
+3624.55
+3628.85
+3638.30
+3642.65
+3652.10
+3656.40
+3665.80
+3670.15
+3679.55
+3683.90
+3693.25
+3697.60
+3707.05
+3716.45
+3720.80
+3730.10
+3734.45
+3743.85
+3748.20
 
-4,4855
-4,4911
-4,4911
-4,4967
-4,5022
-4,5022
-4,5078
-4,5078
-4,5133
-4,5133
+4,2864
+4,2864
+4,2925
+4,2925
+4,2986
+4,2986
+4,3047
+4,3047
+4,3108
+4,3108
+4,3169
+4,3169
+4,3229
+4,3229
+4,3289
+4,3289
+4,3348
+4,3348
+4,3408
+4,3467
+4,3467
+4,3525
+4,3525
+4,3584
+4,3584
 
-1/2007
+86100
 
-107
+4963.50
+
+5,7648
+
+3757.60
+
+4,3642
+
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-108
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-86100
 86200
 86300
 86400
@@ -9155,51 +9295,6 @@ Gesamteinkommens
 86800
 86900
 87000
-
-5064.–
-5072.–
-5080.–
-5088.–
-5096.–
-5104.–
-5112.–
-5120.–
-5128.–
-5136.–
-
-5,8815
-5,8840
-5,8864
-5,8889
-5,8913
-5,8938
-5,8962
-5,8986
-5,9010
-5,9034
-
-3890.70
-3895.20
-3904.40
-3908.90
-3918.20
-3922.70
-3931.95
-3936.45
-3945.70
-3950.25
-
-4,5188
-4,5188
-4,5242
-4,5242
-4,5297
-4,5297
-4,5351
-4,5351
-4,5405
-4,5405
-
 87100
 87200
 87300
@@ -9210,138 +9305,165 @@ Gesamteinkommens
 87800
 87900
 88000
-
-5144.–
-5152.–
-5160.–
-5168.–
-5176.–
-5184.–
-5192.–
-5200.–
-5208.–
-5216.–
-
-5,9059
-5,9083
-5,9107
-5,9130
-5,9154
-5,9178
-5,9202
-5,9226
-5,9249
-5,9273
-
-3959.50
-3964.–
-3973.20
-3982.40
-3986.95
-3996.15
-4000.70
-4009.90
-4014.50
-4023.70
-
-4,5459
-4,5459
-4,5512
-4,5565
-4,5565
-4,5618
-4,5618
-4,5671
-4,5671
-4,5724
-
 88100
 88200
 88300
 88400
 88500
 
-5224.–
-5232.–
-5240.–
-5248.–
-5256.–
+4971.—
+4978.50
+4986.—
+4993.50
+5001.—
+5008.50
+5016.—
+5023.50
+5031.—
+5038.50
+5046.—
+5053.50
+5061.—
+5068.50
+5076.—
+5083.50
+5091.—
+5098.50
+5106.—
+5113.50
+5121.—
+5128.50
+5136.—
+5143.50
 
-5,9296
-5,9320
-5,9343
-5,9367
-5,9390
+5,7668
+5,7688
+5,7708
+5,7728
+5,7748
+5,7768
+5,7788
+5,7808
+5,7828
+5,7847
+5,7867
+5,7887
+5,7906
+5,7926
+5,7945
+5,7965
+5,7984
+5,8003
+5,8023
+5,8042
+5,8061
+5,8080
+5,8100
+5,8119
 
-4028.30
-4037.45
-4042.–
-4051.20
-4055.80
+3761.95
+3771.30
+3775.70
+3785.05
+3789.45
+3798.85
+3803.25
+3812.55
+3816.95
+3826.30
+3830.70
+3840.05
+3849.35
+3853.75
+3863.15
+3867.55
+3876.90
+3881.30
+3890.65
+3895.10
+3904.35
+3908.80
+3918.15
+3922.60
 
-4,5724
-4,5776
-4,5776
-4,5828
-4,5828
+4,3642
+4,3700
+4,3700
+4,3758
+4,3758
+4,3816
+4,3816
+4,3873
+4,3873
+4,3930
+4,3930
+4,3987
+4,4043
+4,4043
+4,4100
+4,4100
+4,4156
+4,4156
+4,4212
+4,4212
+4,4267
+4,4267
+4,4323
+4,4323
 
-1/2007
+88600
+88700
+
+5151.—
+5158.50
+
+5,8138
+5,8157
+
+3931.90
+3936.35
+
+4,4378
+4,4378
+
+1/2008
+
+111
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+112
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-88600
-88700
 88800
 88900
 89000
-
-5264.–
-5272.–
-5280.–
-5288.–
-5296.–
-
-5,9413
-5,9436
-5,9459
-5,9483
-5,9506
-
-4064.95
-4069.55
-4078.65
-4083.25
-4092.50
-
-4,5880
-4,5880
-4,5931
-4,5931
-4,5983
-
 89100
 89200
 89300
@@ -9352,51 +9474,6 @@ Gesamteinkommens
 89800
 89900
 90000
-
-5304.–
-5312.–
-5320.–
-5328.–
-5336.–
-5344.–
-5352.–
-5360.–
-5368.–
-5376.–
-
-5,9529
-5,9552
-5,9574
-5,9597
-5,9620
-5,9643
-5,9666
-5,9688
-5,9711
-5,9733
-
-4097.10
-4106.25
-4115.40
-4120.–
-4129.15
-4133.80
-4142.90
-4147.50
-4156.70
-4161.35
-
-4,5983
-4,6034
-4,6085
-4,6085
-4,6136
-4,6136
-4,6186
-4,6186
-4,6237
-4,6237
-
 90100
 90200
 90300
@@ -9408,84 +9485,153 @@ Gesamteinkommens
 90900
 91000
 
-5384.–
-5392.–
-5400.–
-5408.–
-5416.–
-5424.–
-5432.–
-5440.–
-5448.–
-5456.–
+5166.—
+5173.50
+5181.—
+5188.50
+5196.—
+5203.50
+5211.—
+5218.50
+5226.—
+5233.50
+5241.—
+5248.50
+5256.—
+5263.50
+5271.—
+5278.50
+5286.—
+5293.50
+5301.—
+5308.50
+5316.—
+5323.50
+5331.—
 
-5,9756
-5,9778
-5,9801
-5,9823
-5,9845
-5,9868
-5,9890
-5,9912
-5,9934
-5,9956
+5,8176
+5,8195
+5,8213
+5,8232
+5,8251
+5,8270
+5,8289
+5,8307
+5,8326
+5,8344
+5,8363
+5,8382
+5,8400
+5,8418
+5,8437
+5,8455
+5,8473
+5,8492
+5,8510
+5,8528
+5,8546
+5,8564
+5,8582
 
-4170.45
-4175.10
-4184.25
-4188.85
-4198.–
-4202.65
-4211.75
-4216.40
-4225.50
-4230.15
+3945.65
+3950.10
+3959.35
+3963.80
+3973.15
+3982.40
+3986.90
+3996.20
+4000.65
+4009.85
+4014.35
+4023.65
+4028.15
+4037.40
+4041.85
+4051.15
+4055.60
+4064.90
+4069.40
+4078.70
+4083.20
+4092.40
+4096.90
 
-4,6287
-4,6287
-4,6337
-4,6337
-4,6387
-4,6387
-4,6436
-4,6436
-4,6485
-4,6485
+4,4433
+4,4433
+4,4487
+4,4487
+4,4542
+4,4596
+4,4596
+4,4650
+4,4650
+4,4703
+4,4703
+4,4757
+4,4757
+4,4810
+4,4810
+4,4863
+4,4863
+4,4916
+4,4916
+4,4969
+4,4969
+4,5021
+4,5021
 
-1/2007
+91100
+91200
+91300
 
-109
+5338.50
+5346.—
+5353.50
+
+5,8600
+5,8618
+5,8636
+
+4106.15
+4115.40
+4119.90
+
+4,5073
+4,5125
+4,5125
+
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-110
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-91100
-91200
-91300
 91400
 91500
 91600
@@ -9493,51 +9639,6 @@ Gesamteinkommens
 91800
 91900
 92000
-
-5464.–
-5472.–
-5480.–
-5488.–
-5496.–
-5504.–
-5512.–
-5520.–
-5528.–
-5536.–
-
-5,9978
-6,0000
-6,0022
-6,0044
-6,0066
-6,0087
-6,0109
-6,0131
-6,0152
-6,0174
-
-4239.25
-4248.35
-4253.05
-4262.15
-4266.85
-4275.90
-4280.55
-4289.70
-4294.40
-4303.50
-
-4,6534
-4,6583
-4,6583
-4,6632
-4,6632
-4,6680
-4,6680
-4,6729
-4,6729
-4,6777
-
 92100
 92200
 92300
@@ -9548,138 +9649,161 @@ Gesamteinkommens
 92800
 92900
 93000
-
-5544.–
-5552.–
-5560.–
-5568.–
-5576.–
-5584.–
-5592.–
-5600.–
-5608.–
-5616.–
-
-6,0195
-6,0217
-6,0238
-6,0260
-6,0281
-6,0302
-6,0324
-6,0345
-6,0366
-6,0387
-
-4308.15
-4317.25
-4321.95
-4330.95
-4335.65
-4344.80
-4349.50
-4358.55
-4363.25
-4372.30
-
-4,6777
-4,6825
-4,6825
-4,6872
-4,6872
-4,6920
-4,6920
-4,6967
-4,6967
-4,7014
-
 93100
 93200
 93300
 93400
 93500
 
-5624.–
-5632.–
-5640.–
-5648.–
-5656.–
+5361.—
+5368.50
+5376.—
+5383.50
+5391.—
+5398.50
+5406.—
+5413.50
+5421.—
+5428.50
+5436.—
+5443.50
+5451.—
+5458.50
+5466.—
+5473.50
+5481.—
+5488.50
+5496.—
+5503.50
+5511.—
+5518.50
 
-6,0408
-6,0429
-6,0450
-6,0471
-6,0492
+5,8654
+5,8672
+5,8690
+5,8708
+5,8725
+5,8743
+5,8761
+5,8779
+5,8796
+5,8814
+5,8831
+5,8849
+5,8866
+5,8883
+5,8901
+5,8918
+5,8935
+5,8953
+5,8970
+5,8987
+5,9004
+5,9021
 
-4381.40
-4386.10
-4395.20
-4399.90
-4408.90
+4129.20
+4133.70
+4142.90
+4147.40
+4156.70
+4161.25
+4170.45
+4175.—
+4184.15
+4188.65
+4197.90
+4202.45
+4211.75
+4216.25
+4225.45
+4230.—
+4239.20
+4248.45
+4253.—
+4262.15
+4266.70
+4275.95
 
-4,7061
-4,7061
-4,7108
-4,7108
-4,7154
+4,5177
+4,5177
+4,5228
+4,5228
+4,5280
+4,5280
+4,5331
+4,5331
+4,5381
+4,5381
+4,5432
+4,5432
+4,5483
+4,5483
+4,5533
+4,5533
+4,5583
+4,5633
+4,5633
+4,5682
+4,5682
+4,5732
 
-1/2007
+93600
+93700
+93800
+
+5526.—
+5533.50
+5541.—
+
+5,9038
+5,9055
+5,9072
+
+4280.50
+4289.70
+4294.25
+
+4,5732
+4,5781
+4,5781
+
+1/2008
+
+113
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+114
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-93600
-93700
-93800
 93900
 94000
-
-5664.–
-5672.–
-5680.–
-5688.–
-5696.–
-
-6,0513
-6,0534
-6,0554
-6,0575
-6,0596
-
-4413.60
-4422.75
-4427.45
-4436.50
-4441.20
-
-4,7154
-4,7201
-4,7201
-4,7247
-4,7247
-
 94100
 94200
 94300
@@ -9690,51 +9814,6 @@ Gesamteinkommens
 94800
 94900
 95000
-
-5704.–
-5712.–
-5720.–
-5728.–
-5736.–
-5744.–
-5752.–
-5760.–
-5768.–
-5776.–
-
-6,0616
-6,0637
-6,0657
-6,0678
-6,0698
-6,0719
-6,0739
-6,0759
-6,0780
-6,0800
-
-4450.25
-4455.–
-4464.05
-4468.80
-4477.80
-4482.55
-4491.60
-4496.35
-4505.40
-4514.40
-
-4,7293
-4,7293
-4,7339
-4,7339
-4,7384
-4,7384
-4,7430
-4,7430
-4,7475
-4,7520
-
 95100
 95200
 95300
@@ -9746,84 +9825,149 @@ Gesamteinkommens
 95900
 96000
 
-5784.–
-5792.–
-5800.–
-5808.–
-5816.–
-5824.–
-5832.–
-5840.–
-5848.–
-5856.–
+5548.50
+5556.—
+5563.50
+5571.—
+5578.50
+5586.—
+5593.50
+5601.—
+5608.50
+5616.—
+5623.50
+5631.—
+5639.—
+5647.—
+5655.—
+5663.—
+5671.—
+5679.—
+5687.—
+5695.—
+5703.—
+5711.—
 
-6,0820
-6,0840
-6,0860
-6,0881
-6,0901
-6,0921
-6,0940
-6,0960
-6,0980
-6,1000
+5,9089
+5,9106
+5,9123
+5,9140
+5,9157
+5,9174
+5,9190
+5,9207
+5,9224
+5,9241
+5,9257
+5,9274
+5,9295
+5,9317
+5,9339
+5,9361
+5,9382
+5,9404
+5,9425
+5,9447
+5,9468
+5,9490
 
-4519.15
-4528.20
-4532.95
-4542.–
-4546.75
-4555.70
-4560.50
-4569.45
-4574.25
-4583.35
+4303.45
+4308.—
+4317.20
+4321.80
+4330.90
+4335.50
+4344.75
+4349.35
+4358.45
+4363.10
+4372.25
+4381.40
+4386.—
+4395.20
+4399.80
+4408.90
+4413.55
+4422.65
+4427.25
+4436.50
+4441.15
+4450.20
 
-4,7520
-4,7565
-4,7565
-4,7610
-4,7610
-4,7654
-4,7654
-4,7698
-4,7698
-4,7743
+4,5830
+4,5830
+4,5879
+4,5879
+4,5927
+4,5927
+4,5976
+4,5976
+4,6024
+4,6024
+4,6072
+4,6120
+4,6120
+4,6168
+4,6168
+4,6215
+4,6215
+4,6262
+4,6262
+4,6310
+4,6310
+4,6356
 
-1/2007
+96100
+96200
+96300
 
-111
+5719.—
+5727.—
+5735.—
+
+5,9511
+5,9532
+5,9553
+
+4454.80
+4463.95
+4468.60
+
+4,6356
+4,6403
+4,6403
+
+1/2008
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-112
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-96100
-96200
-96300
 96400
 96500
 96600
@@ -9831,51 +9975,6 @@ Gesamteinkommens
 96800
 96900
 97000
-
-5864.–
-5872.–
-5880.–
-5888.–
-5896.–
-5904.–
-5912.–
-5920.–
-5928.–
-5936.–
-
-6,1020
-6,1040
-6,1059
-6,1079
-6,1098
-6,1118
-6,1138
-6,1157
-6,1176
-6,1196
-
-4588.10
-4597.10
-4601.90
-4610.80
-4615.60
-4624.65
-4629.40
-4638.35
-4647.40
-4652.20
-
-4,7743
-4,7787
-4,7787
-4,7830
-4,7830
-4,7874
-4,7874
-4,7917
-4,7961
-4,7961
-
 97100
 97200
 97300
@@ -9886,138 +9985,161 @@ Gesamteinkommens
 97800
 97900
 98000
-
-5944.–
-5952.–
-5960.–
-5968.–
-5976.–
-5984.–
-5992.–
-6000.–
-6008.–
-6016.–
-
-6,1215
-6,1235
-6,1254
-6,1273
-6,1292
-6,1311
-6,1331
-6,1350
-6,1369
-6,1388
-
-4661.20
-4666.–
-4674.95
-4679.80
-4688.80
-4693.60
-4702.50
-4707.30
-4716.35
-4721.15
-
-4,8004
-4,8004
-4,8047
-4,8047
-4,8090
-4,8090
-4,8132
-4,8132
-4,8175
-4,8175
-
 98100
 98200
 98300
 98400
 98500
 
-6024.–
-6032.–
-6040.–
-6048.–
-6056.–
+5743.—
+5751.—
+5759.—
+5767.—
+5775.—
+5783.—
+5791.—
+5799.—
+5807.—
+5815.—
+5823.—
+5831.—
+5839.—
+5847.—
+5855.—
+5863.—
+5871.—
+5879.—
+5887.—
+5895.—
+5903.—
+5911.—
 
-6,1407
-6,1426
-6,1445
-6,1463
-6,1482
+5,9575
+5,9596
+5,9617
+5,9638
+5,9659
+5,9680
+5,9701
+5,9722
+5,9743
+5,9764
+5,9784
+5,9805
+5,9826
+5,9846
+5,9867
+5,9888
+5,9908
+5,9929
+5,9949
+5,9969
+5,9990
+6,0010
 
-4730.10
-4734.90
-4743.85
-4748.70
-4757.65
+4477.80
+4482.45
+4491.50
+4496.15
+4505.25
+4514.40
+4519.05
+4528.15
+4532.80
+4541.95
+4546.65
+4555.70
+4560.35
+4569.45
+4574.10
+4583.30
+4587.95
+4596.95
+4601.65
+4610.75
+4615.45
+4624.60
 
-4,8217
-4,8217
-4,8259
-4,8259
-4,8301
+4,6450
+4,6450
+4,6496
+4,6496
+4,6542
+4,6588
+4,6588
+4,6634
+4,6634
+4,6680
+4,6680
+4,6725
+4,6725
+4,6770
+4,6770
+4,6816
+4,6816
+4,6860
+4,6860
+4,6905
+4,6905
+4,6950
 
-1/2007
+98600
+98700
+98800
+
+5919.—
+5927.—
+5935.—
+
+6,0030
+6,0051
+6,0071
+
+4629.25
+4638.30
+4647.35
+
+4,6950
+4,6994
+4,7038
+
+1/2008
+
+115
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+116
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-98600
-98700
-98800
 98900
 99000
-
-6064.–
-6072.–
-6080.–
-6088.–
-6096.–
-
-6,1501
-6,1520
-6,1538
-6,1557
-6,1576
-
-4762.50
-4771.45
-4780.45
-4785.30
-4794.15
-
-4,8301
-4,8343
-4,8385
-4,8385
-4,8426
-
 99100
 99200
 99300
@@ -10028,51 +10150,6 @@ Gesamteinkommens
 99800
 99900
 100000
-
-6104.–
-6112.–
-6120.–
-6128.–
-6136.–
-6144.–
-6152.–
-6160.–
-6168.–
-6176.–
-
-6,1594
-6,1613
-6,1631
-6,1650
-6,1668
-6,1687
-6,1705
-6,1723
-6,1742
-6,1760
-
-4799.–
-4807.95
-4812.75
-4821.80
-4826.65
-4835.60
-4840.45
-4849.30
-4854.15
-4863.10
-
-4,8426
-4,8467
-4,8467
-4,8509
-4,8509
-4,8550
-4,8550
-4,8590
-4,8590
-4,8631
-
 100100
 100200
 100300
@@ -10084,53 +10161,119 @@ Gesamteinkommens
 100900
 101000
 
-6184.–
-6192.–
-6200.–
-6208.–
-6216.–
-6224.–
-6232.–
-6240.–
-6248.–
-6256.–
+5943.—
+5951.—
+5959.—
+5967.—
+5975.—
+5983.—
+5991.—
+5999.—
+6007.—
+6015.—
+6023.—
+6031.—
+6039.—
+6047.—
+6055.—
+6063.—
+6071.—
+6079.—
+6087.—
+6095.—
+6103.—
+6111.—
 
-6,1778
-6,1796
-6,1815
-6,1833
-6,1851
-6,1869
-6,1887
-6,1905
-6,1923
-6,1941
+6,0091
+6,0111
+6,0131
+6,0151
+6,0171
+6,0191
+6,0211
+6,0231
+6,0251
+6,0271
+6,0290
+6,0310
+6,0330
+6,0349
+6,0369
+6,0388
+6,0408
+6,0427
+6,0447
+6,0466
+6,0486
+6,0505
 
-4867.95
-4876.95
-4881.80
-4890.70
-4895.55
-4904.45
-4913.35
-4918.25
-4927.15
-4932.05
+4652.05
+4661.20
+4665.95
+4674.90
+4679.60
+4688.70
+4693.40
+4702.50
+4707.25
+4716.25
+4720.95
+4730.—
+4734.75
+4743.75
+4748.50
+4757.55
+4762.30
+4771.35
+4780.45
+4785.20
+4794.15
+4798.90
 
-4,8631
-4,8672
-4,8672
-4,8712
-4,8712
-4,8752
-4,8792
-4,8792
-4,8832
-4,8832
+4,7038
+4,7083
+4,7083
+4,7126
+4,7126
+4,7170
+4,7170
+4,7214
+4,7214
+4,7257
+4,7257
+4,7300
+4,7300
+4,7343
+4,7343
+4,7386
+4,7386
+4,7429
+4,7472
+4,7472
+4,7514
+4,7514
 
-1/2007
+101100
+101200
+101300
 
-113
+6119.—
+6127.—
+6135.—
+
+6,0524
+6,0543
+6,0563
+
+4807.90
+4812.65
+4821.70
+
+4,7556
+4,7556
+4,7598
+
+1/2008
 
 640.1
 
@@ -10138,31 +10281,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-114
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-101100
-101200
-101300
 101400
 101500
 101600
@@ -10170,51 +10311,6 @@ Gesamteinkommens
 101800
 101900
 102000
-
-6264.–
-6272.–
-6280.–
-6288.–
-6296.–
-6304.–
-6312.–
-6320.–
-6328.–
-6336.–
-
-6,1958
-6,1976
-6,1994
-6,2012
-6,2030
-6,2047
-6,2065
-6,2083
-6,2100
-6,2118
-
-4940.95
-4945.85
-4954.80
-4959.70
-4968.55
-4973.40
-4982.40
-4987.30
-4996.15
-5001.05
-
-4,8872
-4,8872
-4,8912
-4,8912
-4,8951
-4,8951
-4,8991
-4,8991
-4,9030
-4,9030
-
 102100
 102200
 102300
@@ -10225,138 +10321,161 @@ Gesamteinkommens
 102800
 102900
 103000
-
-6344.–
-6352.–
-6360.–
-6368.–
-6376.–
-6384.–
-6392.–
-6400.–
-6408.–
-6416.–
-
-6,2135
-6,2153
-6,2170
-6,2188
-6,2205
-6,2222
-6,2240
-6,2257
-6,2274
-6,2291
-
-5009.95
-5014.85
-5023.75
-5028.65
-5037.55
-5046.40
-5051.30
-5060.25
-5065.15
-5074.–
-
-4,9069
-4,9069
-4,9108
-4,9108
-4,9147
-4,9185
-4,9185
-4,9224
-4,9224
-4,9262
-
 103100
 103200
 103300
 103400
 103500
 
-6424.–
-6432.–
-6440.–
-6448.–
-6456.–
+6143.—
+6151.—
+6159.—
+6167.—
+6175.—
+6183.—
+6191.—
+6199.—
+6207.—
+6215.—
+6223.—
+6231.—
+6239.—
+6247.—
+6255.—
+6263.—
+6271.—
+6279.—
+6287.—
+6295.—
+6303.—
+6311.—
 
-6,2308
-6,2326
-6,2343
-6,2360
-6,2377
+6,0582
+6,0601
+6,0620
+6,0639
+6,0658
+6,0677
+6,0696
+6,0715
+6,0734
+6,0753
+6,0771
+6,0790
+6,0809
+6,0828
+6,0846
+6,0865
+6,0883
+6,0902
+6,0921
+6,0939
+6,0957
+6,0976
 
-5078.90
-5087.75
-5092.70
-5101.55
-5106.50
+4826.45
+4835.45
+4840.20
+4849.25
+4854.05
+4863.10
+4867.85
+4876.80
+4881.60
+4890.65
+4895.45
+4904.40
+4913.40
+4918.20
+4927.20
+4932.—
+4940.90
+4945.70
+4954.75
+4959.55
+4968.45
+4973.30
 
-4,9262
-4,9300
-4,9300
-4,9338
-4,9338
+4,7598
+4,7640
+4,7640
+4,7682
+4,7682
+4,7724
+4,7724
+4,7765
+4,7765
+4,7807
+4,7807
+4,7848
+4,7889
+4,7889
+4,7930
+4,7930
+4,7970
+4,7970
+4,8011
+4,8011
+4,8051
+4,8051
 
-1/2007
+103600
+103700
+103800
+
+6319.—
+6327.—
+6335.—
+
+6,0994
+6,1013
+6,1031
+
+4982.35
+4987.15
+4996.10
+
+4,8092
+4,8092
+4,8132
+
+1/2008
+
+117
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+118
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-103600
-103700
-103800
 103900
 104000
-
-6464.–
-6472.–
-6480.–
-6488.–
-6496.–
-
-6,2394
-6,2411
-6,2428
-6,2445
-6,2462
-
-5115.35
-5120.30
-5129.15
-5134.10
-5143.–
-
-4,9376
-4,9376
-4,9414
-4,9414
-4,9452
-
 104100
 104200
 104300
@@ -10367,51 +10486,6 @@ Gesamteinkommens
 104800
 104900
 105000
-
-6504.–
-6512.–
-6520.–
-6528.–
-6536.–
-6544.–
-6552.–
-6560.–
-6568.–
-6576.–
-
-6,2478
-6,2495
-6,2512
-6,2529
-6,2545
-6,2562
-6,2579
-6,2595
-6,2612
-6,2629
-
-5147.95
-5156.75
-5161.70
-5170.50
-5179.45
-5184.40
-5193.20
-5198.20
-5207.05
-5212.–
-
-4,9452
-4,9489
-4,9489
-4,9526
-4,9564
-4,9564
-4,9601
-4,9601
-4,9638
-4,9638
-
 105100
 105200
 105300
@@ -10423,53 +10497,119 @@ Gesamteinkommens
 105900
 106000
 
-6584.–
-6592.–
-6600.–
-6608.–
-6616.–
-6624.–
-6632.–
-6640.–
-6648.–
-6656.–
+6343.—
+6351.—
+6359.—
+6367.—
+6375.—
+6383.—
+6391.—
+6399.—
+6407.—
+6415.—
+6423.—
+6431.—
+6439.—
+6447.—
+6455.—
+6463.—
+6471.—
+6479.—
+6487.—
+6495.—
+6503.—
+6511.—
 
-6,2645
-6,2662
-6,2678
-6,2694
-6,2711
-6,2727
-6,2744
-6,2760
-6,2776
-6,2792
+6,1049
+6,1067
+6,1085
+6,1104
+6,1122
+6,1140
+6,1158
+6,1176
+6,1194
+6,1212
+6,1230
+6,1248
+6,1265
+6,1283
+6,1301
+6,1319
+6,1336
+6,1354
+6,1372
+6,1389
+6,1407
+6,1425
 
-5220.85
-5225.80
-5234.55
-5239.55
-5248.40
-5253.40
-5262.15
-5267.15
-5275.95
-5280.90
+5000.90
+5009.90
+5014.70
+5023.70
+5028.50
+5037.40
+5046.40
+5051.25
+5060.15
+5065.—
+5074.—
+5078.85
+5087.80
+5092.65
+5101.55
+5106.40
+5115.25
+5120.10
+5129.10
+5133.95
+5142.95
+5147.80
 
-4,9675
-4,9675
-4,9711
-4,9711
-4,9748
-4,9748
-4,9784
-4,9784
-4,9820
-4,9820
+4,8132
+4,8172
+4,8172
+4,8212
+4,8212
+4,8251
+4,8291
+4,8291
+4,8330
+4,8330
+4,8370
+4,8370
+4,8409
+4,8409
+4,8448
+4,8448
+4,8486
+4,8486
+4,8525
+4,8525
+4,8564
+4,8564
 
-1/2007
+106100
+106200
+106300
 
-115
+6519.—
+6527.—
+6535.—
+
+6,1442
+6,1460
+6,1477
+
+5156.65
+5161.55
+5170.45
+
+4,8602
+4,8602
+4,8640
+
+1/2008
 
 640.1
 
@@ -10477,31 +10617,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-116
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-106100
-106200
-106300
 106400
 106500
 106600
@@ -10509,51 +10647,6 @@ Gesamteinkommens
 106800
 106900
 107000
-
-6664.–
-6672.–
-6680.–
-6688.–
-6696.–
-6704.–
-6712.–
-6720.–
-6728.–
-6736.–
-
-6,2809
-6,2825
-6,2841
-6,2857
-6,2873
-6,2889
-6,2905
-6,2921
-6,2937
-6,2953
-
-5289.85
-5294.80
-5303.65
-5312.45
-5317.45
-5326.15
-5331.15
-5340.–
-5345.–
-5353.85
-
-4,9857
-4,9857
-4,9893
-4,9929
-4,9929
-4,9964
-4,9964
-5,0000
-5,0000
-5,0036
-
 107100
 107200
 107300
@@ -10564,138 +10657,161 @@ Gesamteinkommens
 107800
 107900
 108000
-
-6744.–
-6752.–
-6760.–
-6768.–
-6776.–
-6784.–
-6792.–
-6800.–
-6808.–
-6816.–
-
-6,2969
-6,2985
-6,3001
-6,3017
-6,3033
-6,3048
-6,3064
-6,3080
-6,3095
-6,3111
-
-5358.85
-5367.60
-5372.60
-5381.40
-5386.40
-5395.15
-5400.20
-5408.95
-5414.–
-5422.80
-
-5,0036
-5,0071
-5,0071
-5,0106
-5,0106
-5,0141
-5,0141
-5,0176
-5,0176
-5,0211
-
 108100
 108200
 108300
 108400
 108500
 
-6824.–
-6832.–
-6840.–
-6848.–
-6856.–
+6543.—
+6551.—
+6559.—
+6567.—
+6575.—
+6583.—
+6591.—
+6599.—
+6607.—
+6615.—
+6623.—
+6631.—
+6639.—
+6647.—
+6655.—
+6663.—
+6671.—
+6679.—
+6687.—
+6695.—
+6703.—
+6711.—
 
-6,3127
-6,3142
-6,3158
-6,3173
-6,3189
+6,1494
+6,1512
+6,1529
+6,1546
+6,1564
+6,1581
+6,1598
+6,1615
+6,1632
+6,1650
+6,1667
+6,1684
+6,1701
+6,1718
+6,1735
+6,1752
+6,1769
+6,1785
+6,1802
+6,1819
+6,1836
+6,1853
 
-5427.80
-5436.60
-5445.45
-5450.45
-5459.20
+5179.45
+5184.30
+5193.25
+5198.10
+5206.95
+5211.80
+5220.75
+5225.60
+5234.60
+5239.45
+5248.30
+5253.20
+5262.20
+5267.05
+5275.95
+5280.85
+5289.75
+5294.65
+5303.55
+5312.45
+5317.35
+5326.15
 
-5,0211
-5,0246
-5,0281
-5,0281
-5,0315
+4,8679
+4,8679
+4,8717
+4,8717
+4,8754
+4,8754
+4,8792
+4,8792
+4,8830
+4,8830
+4,8867
+4,8867
+4,8905
+4,8905
+4,8942
+4,8942
+4,8979
+4,8979
+4,9016
+4,9053
+4,9053
+4,9089
 
-1/2007
+108600
+108700
+108800
+
+6719.—
+6727.—
+6735.—
+
+6,1869
+6,1886
+6,1903
+
+5331.05
+5340.—
+5344.90
+
+4,9089
+4,9126
+4,9126
+
+1/2008
+
+119
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+120
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-108600
-108700
-108800
 108900
 109000
-
-6864.–
-6872.–
-6880.–
-6888.–
-6896.–
-
-6,3204
-6,3220
-6,3235
-6,3251
-6,3266
-
-5464.20
-5473.05
-5478.10
-5486.80
-5491.85
-
-5,0315
-5,0350
-5,0350
-5,0384
-5,0384
-
 109100
 109200
 109300
@@ -10706,51 +10822,6 @@ Gesamteinkommens
 109800
 109900
 110000
-
-6904.–
-6912.–
-6920.–
-6928.–
-6936.–
-6944.–
-6952.–
-6960.–
-6968.–
-6976.–
-
-6,3281
-6,3297
-6,3312
-6,3327
-6,3342
-6,3358
-6,3373
-6,3388
-6,3403
-6,3418
-
-5500.60
-5505.65
-5514.40
-5519.45
-5528.20
-5533.25
-5542.05
-5547.10
-5555.90
-5560.95
-
-5,0418
-5,0418
-5,0452
-5,0452
-5,0486
-5,0486
-5,0520
-5,0520
-5,0554
-5,0554
-
 110100
 110200
 110300
@@ -10762,53 +10833,119 @@ Gesamteinkommens
 110900
 111000
 
-6984.–
-6992.–
-7000.–
-7008.–
-7016.–
-7024.–
-7032.–
-7040.–
-7048.–
-7056.–
+6743.—
+6751.—
+6759.—
+6767.—
+6775.—
+6783.—
+6791.—
+6799.—
+6807.—
+6815.—
+6823.—
+6831.—
+6839.—
+6847.—
+6855.—
+6863.—
+6871.—
+6879.—
+6887.—
+6895.—
+6903.—
+6911.—
 
-6,3433
-6,3448
-6,3463
-6,3478
-6,3493
-6,3508
-6,3523
-6,3538
-6,3553
-6,3568
+6,1919
+6,1936
+6,1952
+6,1969
+6,1985
+6,2002
+6,2018
+6,2035
+6,2051
+6,2067
+6,2084
+6,2100
+6,2116
+6,2132
+6,2149
+6,2165
+6,2181
+6,2197
+6,2213
+6,2229
+6,2245
+6,2261
 
-5569.65
-5578.45
-5583.50
-5592.20
-5597.25
-5606.–
-5611.05
-5619.80
-5624.85
-5633.60
+5353.75
+5358.65
+5367.60
+5372.55
+5381.40
+5386.30
+5395.15
+5400.10
+5409.—
+5413.90
+5422.80
+5427.75
+5436.50
+5445.40
+5450.35
+5459.15
+5464.10
+5473.05
+5478.—
+5486.80
+5491.75
+5500.60
 
-5,0587
-5,0621
-5,0621
-5,0654
-5,0654
-5,0687
-5,0687
-5,0720
-5,0720
-5,0753
+4,9162
+4,9162
+4,9199
+4,9199
+4,9235
+4,9235
+4,9271
+4,9271
+4,9307
+4,9307
+4,9343
+4,9343
+4,9378
+4,9414
+4,9414
+4,9449
+4,9449
+4,9485
+4,9485
+4,9520
+4,9520
+4,9555
 
-1/2007
+111100
+111200
+111300
 
-117
+6919.—
+6927.—
+6935.—
+
+6,2277
+6,2293
+6,2309
+
+5505.55
+5514.40
+5519.35
+
+4,9555
+4,9590
+4,9590
+
+1/2008
 
 640.1
 
@@ -10816,31 +10953,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-118
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-111100
-111200
-111300
 111400
 111500
 111600
@@ -10848,51 +10983,6 @@ Gesamteinkommens
 111800
 111900
 112000
-
-7064.–
-7072.–
-7080.–
-7088.–
-7096.–
-7104.–
-7112.–
-7120.–
-7128.–
-7136.–
-
-6,3582
-6,3597
-6,3612
-6,3627
-6,3641
-6,3656
-6,3671
-6,3685
-6,3700
-6,3714
-
-5638.65
-5647.40
-5652.50
-5661.25
-5666.30
-5675.10
-5680.15
-5688.85
-5693.90
-5702.70
-
-5,0753
-5,0786
-5,0786
-5,0819
-5,0819
-5,0852
-5,0852
-5,0884
-5,0884
-5,0917
-
 112100
 112200
 112300
@@ -10903,138 +10993,161 @@ Gesamteinkommens
 112800
 112900
 113000
-
-7144.–
-7152.–
-7160.–
-7168.–
-7176.–
-7184.–
-7192.–
-7200.–
-7208.–
-7216.–
-
-6,3729
-6,3743
-6,3758
-6,3772
-6,3787
-6,3801
-6,3815
-6,3830
-6,3844
-6,3858
-
-5711.40
-5716.50
-5725.15
-5730.25
-5739.10
-5744.20
-5752.90
-5758.–
-5766.60
-5771.70
-
-5,0949
-5,0949
-5,0981
-5,0981
-5,1014
-5,1014
-5,1046
-5,1046
-5,1077
-5,1077
-
 113100
 113200
 113300
 113400
 113500
 
-7224.–
-7232.–
-7240.–
-7248.–
-7256.–
+6943.—
+6951.—
+6959.—
+6967.—
+6975.—
+6983.—
+6991.—
+6999.—
+7007.—
+7015.—
+7023.—
+7031.—
+7039.—
+7047.—
+7055.—
+7063.—
+7071.—
+7079.—
+7087.—
+7095.—
+7103.—
+7111.—
 
-6,3873
-6,3887
-6,3901
-6,3915
-6,3930
+6,2325
+6,2341
+6,2357
+6,2372
+6,2388
+6,2404
+6,2420
+6,2435
+6,2451
+6,2467
+6,2482
+6,2498
+6,2513
+6,2529
+6,2544
+6,2560
+6,2575
+6,2591
+6,2606
+6,2621
+6,2637
+6,2652
 
-5780.45
-5785.55
-5794.30
-5799.40
-5808.15
+5528.25
+5533.20
+5541.95
+5546.90
+5555.80
+5560.75
+5569.55
+5578.45
+5583.40
+5592.20
+5597.20
+5606.—
+5610.95
+5619.80
+5624.75
+5633.60
+5638.60
+5647.40
+5652.40
+5661.15
+5666.15
+5675.—
 
-5,1109
-5,1109
-5,1141
-5,1141
-5,1173
+4,9625
+4,9625
+4,9659
+4,9659
+4,9694
+4,9694
+4,9728
+4,9763
+4,9763
+4,9797
+4,9797
+4,9831
+4,9831
+4,9865
+4,9865
+4,9899
+4,9899
+4,9933
+4,9933
+4,9966
+4,9966
+5,0000
 
-1/2007
+113600
+113700
+113800
+
+7119.—
+7127.—
+7135.—
+
+6,2667
+6,2682
+6,2698
+
+5680.—
+5688.75
+5693.75
+
+5,0000
+5,0033
+5,0033
+
+1/2008
+
+121
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+122
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-113600
-113700
-113800
 113900
 114000
-
-7264.–
-7272.–
-7280.–
-7288.–
-7296.–
-
-6,3944
-6,3958
-6,3972
-6,3986
-6,4000
-
-5813.25
-5821.90
-5827.–
-5835.65
-5844.45
-
-5,1173
-5,1204
-5,1204
-5,1235
-5,1267
-
 114100
 114200
 114300
@@ -11045,51 +11158,6 @@ Gesamteinkommens
 114800
 114900
 115000
-
-7304.–
-7312.–
-7320.–
-7328.–
-7336.–
-7344.–
-7352.–
-7360.–
-7368.–
-7376.–
-
-6,4014
-6,4028
-6,4042
-6,4056
-6,4070
-6,4084
-6,4098
-6,4111
-6,4125
-6,4139
-
-5849.55
-5858.25
-5863.35
-5872.05
-5877.15
-5885.85
-5891.–
-5899.70
-5904.85
-5913.40
-
-5,1267
-5,1298
-5,1298
-5,1329
-5,1329
-5,1360
-5,1360
-5,1391
-5,1391
-5,1421
-
 115100
 115200
 115300
@@ -11101,53 +11169,119 @@ Gesamteinkommens
 115900
 116000
 
-7384.50
-7393.–
-7401.50
-7410.–
-7418.50
-7427.–
-7435.50
-7444.–
-7452.50
-7461.–
+7143.—
+7151.—
+7159.—
+7167.—
+7175.—
+7183.—
+7191.—
+7199.—
+7207.—
+7215.—
+7223.—
+7231.—
+7239.—
+7247.—
+7255.—
+7263.—
+7271.—
+7279.—
+7287.—
+7295.—
+7303.—
+7311.—
 
-6,4157
-6,4175
-6,4193
-6,4211
-6,4229
-6,4247
-6,4265
-6,4283
-6,4301
-6,4319
+6,2713
+6,2728
+6,2743
+6,2758
+6,2773
+6,2788
+6,2803
+6,2818
+6,2833
+6,2848
+6,2863
+6,2878
+6,2893
+6,2908
+6,2923
+6,2938
+6,2952
+6,2967
+6,2982
+6,2997
+6,3011
+6,3026
 
-5918.55
-5927.25
-5932.40
-5941.15
-5946.30
-5954.90
-5960.05
-5968.80
-5977.45
-5982.60
+5702.65
+5711.40
+5716.40
+5726.10
+5731.10
+5740.95
+5745.95
+5755.65
+5760.70
+5770.40
+5775.45
+5785.20
+5790.20
+5799.95
+5805.—
+5814.65
+5819.70
+5829.50
+5834.50
+5844.20
+5853.90
+5858.95
 
-5,1421
-5,1452
-5,1452
-5,1483
-5,1483
-5,1513
-5,1513
-5,1544
-5,1574
-5,1574
+5,0067
+5,0100
+5,0100
+5,0141
+5,0141
+5,0183
+5,0183
+5,0224
+5,0224
+5,0265
+5,0265
+5,0306
+5,0306
+5,0347
+5,0347
+5,0387
+5,0387
+5,0428
+5,0428
+5,0468
+5,0508
+5,0508
 
-1/2007
+116100
+116200
+116300
 
-119
+7319.—
+7327.—
+7335.—
+
+6,3040
+6,3055
+6,3070
+
+5868.60
+5873.70
+5883.40
+
+5,0548
+5,0548
+5,0588
+
+1/2008
 
 640.1
 
@@ -11155,31 +11289,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-120
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-116100
-116200
-116300
 116400
 116500
 116600
@@ -11187,51 +11319,6 @@ Gesamteinkommens
 116800
 116900
 117000
-
-7469.50
-7478.–
-7486.50
-7495.–
-7503.50
-7512.–
-7520.50
-7529.–
-7537.50
-7546.–
-
-6,4337
-6,4355
-6,4372
-6,4390
-6,4408
-6,4425
-6,4443
-6,4461
-6,4478
-6,4496
-
-5991.20
-5996.40
-6005.05
-6010.20
-6018.85
-6024.–
-6032.70
-6037.85
-6046.55
-6051.70
-
-5,1604
-5,1604
-5,1634
-5,1634
-5,1664
-5,1664
-5,1694
-5,1694
-5,1724
-5,1724
-
 117100
 117200
 117300
@@ -11242,138 +11329,161 @@ Gesamteinkommens
 117800
 117900
 118000
-
-7554.50
-7563.–
-7571.50
-7580.–
-7588.50
-7597.–
-7605.50
-7614.–
-7622.50
-7631.–
-
-6,4513
-6,4531
-6,4548
-6,4566
-6,4583
-6,4600
-6,4618
-6,4635
-6,4652
-6,4669
-
-6060.30
-6065.45
-6074.15
-6079.30
-6087.90
-6093.10
-6101.80
-6110.40
-6115.60
-6124.20
-
-5,1753
-5,1753
-5,1783
-5,1783
-5,1812
-5,1812
-5,1842
-5,1871
-5,1871
-5,1900
-
 118100
 118200
 118300
 118400
 118500
 
-7639.50
-7648.–
-7656.50
-7665.–
-7673.50
+7343.—
+7351.—
+7359.—
+7367.—
+7375.—
+7383.—
+7391.—
+7399.—
+7407.—
+7415.—
+7423.—
+7431.—
+7439.—
+7447.—
+7455.—
+7463.—
+7471.—
+7479.—
+7487.—
+7495.—
+7503.—
+7511.—
 
-6,4687
-6,4704
-6,4721
-6,4738
-6,4755
+6,3084
+6,3099
+6,3113
+6,3128
+6,3142
+6,3157
+6,3171
+6,3185
+6,3200
+6,3214
+6,3228
+6,3243
+6,3257
+6,3271
+6,3285
+6,3299
+6,3314
+6,3328
+6,3342
+6,3356
+6,3370
+6,3384
 
-6129.40
-6138.–
-6143.20
-6151.85
-6157.–
+5888.45
+5898.15
+5903.20
+5912.95
+5918.—
+5927.65
+5932.70
+5942.45
+5947.55
+5957.20
+5962.30
+5971.95
+5977.—
+5986.70
+5996.35
+6001.45
+6011.15
+6016.25
+6025.95
+6031.05
+6040.65
+6045.75
 
-5,1900
-5,1929
-5,1929
-5,1958
-5,1958
+5,0588
+5,0628
+5,0628
+5,0668
+5,0668
+5,0707
+5,0707
+5,0747
+5,0747
+5,0786
+5,0786
+5,0825
+5,0825
+5,0864
+5,0903
+5,0903
+5,0942
+5,0942
+5,0981
+5,0981
+5,1019
+5,1019
 
-1/2007
+118600
+118700
+118800
+
+7519.—
+7527.—
+7535.—
+
+6,3398
+6,3412
+6,3426
+
+6055.50
+6060.60
+6070.20
+
+5,1058
+5,1058
+5,1096
+
+1/2008
+
+123
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+124
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-118600
-118700
-118800
 118900
 119000
-
-7682.–
-7690.50
-7699.–
-7707.50
-7716.–
-
-6,4772
-6,4789
-6,4806
-6,4823
-6,4840
-
-6165.65
-6170.85
-6179.50
-6184.70
-6193.35
-
-5,1987
-5,1987
-5,2016
-5,2016
-5,2045
-
 119100
 119200
 119300
@@ -11384,51 +11494,6 @@ Gesamteinkommens
 119800
 119900
 120000
-
-7724.50
-7733.–
-7741.50
-7750.–
-7758.50
-7767.–
-7775.50
-7784.–
-7792.50
-7801.–
-
-6,4857
-6,4874
-6,4891
-6,4908
-6,4925
-6,4941
-6,4958
-6,4975
-6,4992
-6,5008
-
-6198.55
-6207.10
-6212.30
-6221.–
-6226.20
-6234.75
-6243.45
-6248.65
-6257.20
-6262.45
-
-5,2045
-5,2073
-5,2073
-5,2102
-5,2102
-5,2130
-5,2159
-5,2159
-5,2187
-5,2187
-
 120100
 120200
 120300
@@ -11440,53 +11505,119 @@ Gesamteinkommens
 120900
 121000
 
-7809.50
-7818.–
-7826.50
-7835.–
-7843.50
-7852.–
-7860.50
-7869.–
-7877.50
-7886.–
+7543.—
+7551.—
+7559.—
+7567.—
+7575.—
+7583.—
+7591.—
+7599.—
+7607.—
+7615.—
+7623.—
+7631.—
+7639.—
+7647.—
+7655.—
+7663.—
+7671.—
+7679.—
+7687.—
+7695.—
+7703.—
+7711.—
 
-6,5025
-6,5042
-6,5058
-6,5075
-6,5091
-6,5108
-6,5124
-6,5141
-6,5157
-6,5174
+6,3440
+6,3454
+6,3468
+6,3482
+6,3495
+6,3509
+6,3523
+6,3537
+6,3551
+6,3564
+6,3578
+6,3592
+6,3605
+6,3619
+6,3633
+6,3646
+6,3660
+6,3673
+6,3687
+6,3700
+6,3714
+6,3727
 
-6271.–
-6276.25
-6284.85
-6290.05
-6298.65
-6303.90
-6312.50
-6317.70
-6326.35
-6331.55
+6075.30
+6084.95
+6090.05
+6099.70
+6104.80
+6114.45
+6119.60
+6129.25
+6138.95
+6144.05
+6153.65
+6158.75
+6168.45
+6173.60
+6183.20
+6188.30
+6197.90
+6203.05
+6212.65
+6217.80
+6227.45
+6232.60
 
-5,2215
-5,2215
-5,2243
-5,2243
-5,2271
-5,2271
-5,2299
-5,2299
-5,2327
-5,2327
+5,1096
+5,1134
+5,1134
+5,1172
+5,1172
+5,1210
+5,1210
+5,1248
+5,1286
+5,1286
+5,1323
+5,1323
+5,1361
+5,1361
+5,1398
+5,1398
+5,1435
+5,1435
+5,1472
+5,1472
+5,1509
+5,1509
 
-1/2007
+121100
+121200
+121300
 
-121
+7719.—
+7727.—
+7735.—
+
+6,3741
+6,3754
+6,3768
+
+6242.20
+6247.40
+6257.—
+
+5,1546
+5,1546
+5,1583
+
+1/2008
 
 640.1
 
@@ -11494,31 +11625,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-122
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-121100
-121200
-121300
 121400
 121500
 121600
@@ -11526,51 +11655,6 @@ Gesamteinkommens
 121800
 121900
 122000
-
-7894.50
-7903.–
-7911.50
-7920.–
-7928.50
-7937.–
-7945.50
-7954.–
-7962.50
-7971.–
-
-6,5190
-6,5206
-6,5223
-6,5239
-6,5255
-6,5271
-6,5288
-6,5304
-6,5320
-6,5336
-
-6340.20
-6345.45
-6353.95
-6359.15
-6367.80
-6376.45
-6381.70
-6390.25
-6395.50
-6404.–
-
-5,2355
-5,2355
-5,2382
-5,2382
-5,2410
-5,2438
-5,2438
-5,2465
-5,2465
-5,2492
-
 122100
 122200
 122300
@@ -11581,138 +11665,161 @@ Gesamteinkommens
 122800
 122900
 123000
-
-7979.50
-7988.–
-7996.50
-8005.–
-8013.50
-8022.–
-8030.50
-8039.–
-8047.50
-8056.–
-
-6,5352
-6,5368
-6,5384
-6,5400
-6,5416
-6,5432
-6,5448
-6,5464
-6,5480
-6,5496
-
-6409.25
-6417.80
-6423.05
-6431.75
-6437.–
-6445.55
-6450.85
-6459.40
-6464.65
-6473.25
-
-5,2492
-5,2519
-5,2519
-5,2547
-5,2547
-5,2574
-5,2574
-5,2601
-5,2601
-5,2628
-
 123100
 123200
 123300
 123400
 123500
 
-8064.50
-8073.–
-8081.50
-8090.–
-8098.50
+7743.—
+7751.—
+7759.—
+7767.—
+7775.—
+7783.—
+7791.—
+7799.—
+7807.—
+7815.—
+7823.—
+7831.—
+7839.—
+7847.—
+7855.—
+7863.—
+7871.—
+7879.—
+7887.—
+7895.—
+7903.—
+7911.—
 
-6,5512
-6,5528
-6,5543
-6,5559
-6,5575
+6,3781
+6,3794
+6,3808
+6,3821
+6,3834
+6,3847
+6,3861
+6,3874
+6,3887
+6,3900
+6,3913
+6,3927
+6,3940
+6,3953
+6,3966
+6,3979
+6,3992
+6,4005
+6,4018
+6,4031
+6,4044
+6,4057
 
-6478.50
-6486.95
-6492.25
-6500.85
-6509.45
+6262.20
+6271.85
+6281.35
+6286.55
+6296.20
+6301.40
+6310.95
+6316.10
+6325.70
+6330.85
+6340.45
+6345.60
+6355.20
+6360.40
+6370.—
+6375.20
+6384.80
+6390.—
+6399.50
+6404.70
+6414.35
+6423.85
 
-5,2628
-5,2654
-5,2654
-5,2681
-5,2708
+5,1583
+5,1620
+5,1656
+5,1656
+5,1693
+5,1693
+5,1729
+5,1729
+5,1765
+5,1765
+5,1801
+5,1801
+5,1837
+5,1837
+5,1873
+5,1873
+5,1909
+5,1909
+5,1944
+5,1944
+5,1980
+5,2015
 
-1/2007
+123600
+123700
+123800
+
+7919.—
+7927.—
+7935.—
+
+6,4070
+6,4082
+6,4095
+
+6429.05
+6438.70
+6443.90
+
+5,2015
+5,2051
+5,2051
+
+1/2008
+
+125
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+126
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-123600
-123700
-123800
 123900
 124000
-
-8107.–
-8115.50
-8124.–
-8132.50
-8141.–
-
-6,5591
-6,5606
-6,5622
-6,5638
-6,5653
-
-6514.70
-6523.20
-6528.45
-6537.10
-6542.35
-
-5,2708
-5,2734
-5,2734
-5,2761
-5,2761
-
 124100
 124200
 124300
@@ -11723,51 +11830,6 @@ Gesamteinkommens
 124800
 124900
 125000
-
-8149.50
-8158.–
-8166.50
-8175.–
-8183.50
-8192.–
-8200.50
-8209.–
-8217.50
-8226.–
-
-6,5669
-6,5684
-6,5700
-6,5715
-6,5731
-6,5746
-6,5762
-6,5777
-6,5793
-6,5808
-
-6550.85
-6556.15
-6564.65
-6569.95
-6578.60
-6583.85
-6592.40
-6597.70
-6606.20
-6611.50
-
-5,2787
-5,2787
-5,2813
-5,2813
-5,2840
-5,2840
-5,2866
-5,2866
-5,2892
-5,2892
-
 125100
 125200
 125300
@@ -11779,53 +11841,119 @@ Gesamteinkommens
 125900
 126000
 
-8234.50
-8243.–
-8251.50
-8260.–
-8268.50
-8277.–
-8285.50
-8294.–
-8302.50
-8311.–
+7943.—
+7951.—
+7959.—
+7967.—
+7975.—
+7983.—
+7991.—
+7999.—
+8007.—
+8015.—
+8023.—
+8031.—
+8039.—
+8047.—
+8055.—
+8063.—
+8071.—
+8079.—
+8087.—
+8095.—
+8103.—
+8111.—
 
-6,5823
-6,5839
-6,5854
-6,5869
-6,5884
-6,5900
-6,5915
-6,5930
-6,5945
-6,5960
+6,4108
+6,4121
+6,4134
+6,4147
+6,4159
+6,4172
+6,4185
+6,4197
+6,4210
+6,4223
+6,4235
+6,4248
+6,4261
+6,4273
+6,4286
+6,4298
+6,4311
+6,4323
+6,4336
+6,4348
+6,4361
+6,4373
 
-6620.05
-6625.35
-6633.90
-6642.45
-6647.75
-6656.15
-6661.45
-6670.05
-6675.35
-6683.90
+6453.45
+6458.65
+6468.20
+6473.45
+6483.—
+6488.20
+6497.80
+6503.—
+6512.60
+6517.80
+6527.25
+6532.50
+6542.10
+6547.35
+6556.80
+6566.45
+6571.70
+6581.20
+6586.45
+6595.95
+6601.20
+6610.70
 
-5,2918
-5,2918
-5,2944
-5,2970
-5,2970
-5,2995
-5,2995
-5,3021
-5,3021
-5,3047
+5,2086
+5,2086
+5,2121
+5,2121
+5,2156
+5,2156
+5,2191
+5,2191
+5,2226
+5,2226
+5,2260
+5,2260
+5,2295
+5,2295
+5,2329
+5,2364
+5,2364
+5,2398
+5,2398
+5,2432
+5,2432
+5,2466
 
-1/2007
+126100
+126200
+126300
 
-123
+8119.—
+8127.—
+8135.—
+
+6,4385
+6,4398
+6,4410
+
+6615.95
+6625.50
+6630.75
+
+5,2466
+5,2500
+5,2500
+
+1/2008
 
 640.1
 
@@ -11833,31 +11961,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-124
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-126100
-126200
-126300
 126400
 126500
 126600
@@ -11865,51 +11991,6 @@ Gesamteinkommens
 126800
 126900
 127000
-
-8319.50
-8328.–
-8336.50
-8345.–
-8353.50
-8362.–
-8370.50
-8379.–
-8387.50
-8396.–
-
-6,5975
-6,5990
-6,6006
-6,6021
-6,6036
-6,6051
-6,6066
-6,6080
-6,6095
-6,6110
-
-6689.25
-6697.70
-6703.–
-6711.60
-6716.90
-6725.35
-6730.70
-6739.15
-6744.50
-6753.10
-
-5,3047
-5,3072
-5,3072
-5,3098
-5,3098
-5,3123
-5,3123
-5,3148
-5,3148
-5,3174
-
 127100
 127200
 127300
@@ -11920,138 +12001,161 @@ Gesamteinkommens
 127800
 127900
 128000
-
-8404.50
-8413.–
-8421.50
-8430.–
-8438.50
-8447.–
-8455.50
-8464.–
-8472.50
-8481.–
-
-6,6125
-6,6140
-6,6155
-6,6170
-6,6184
-6,6199
-6,6214
-6,6228
-6,6243
-6,6258
-
-6758.40
-6766.90
-6775.40
-6780.75
-6789.25
-6794.55
-6803.10
-6808.40
-6816.95
-6822.25
-
-5,3174
-5,3199
-5,3224
-5,3224
-5,3249
-5,3249
-5,3274
-5,3274
-5,3299
-5,3299
-
 128100
 128200
 128300
 128400
 128500
 
-8489.50
-8498.–
-8506.50
-8515.–
-8523.50
+8143.—
+8151.—
+8159.—
+8167.—
+8175.—
+8183.—
+8191.—
+8199.—
+8207.—
+8215.—
+8223.—
+8231.—
+8239.—
+8247.—
+8255.—
+8263.—
+8271.—
+8279.—
+8287.—
+8295.—
+8303.—
+8311.—
 
-6,6272
-6,6287
-6,6302
-6,6316
-6,6331
+6,4422
+6,4435
+6,4447
+6,4459
+6,4472
+6,4484
+6,4496
+6,4508
+6,4520
+6,4533
+6,4545
+6,4557
+6,4569
+6,4581
+6,4593
+6,4605
+6,4617
+6,4629
+6,4641
+6,4653
+6,4665
+6,4677
 
-6830.70
-6836.–
-6844.55
-6849.90
-6858.45
+6640.30
+6645.55
+6655.10
+6660.35
+6669.80
+6675.05
+6684.65
+6689.90
+6699.35
+6708.85
+6714.10
+6723.70
+6729.—
+6738.45
+6743.75
+6753.25
+6758.55
+6768.05
+6773.30
+6782.85
+6788.10
+6797.50
 
-5,3323
-5,3323
-5,3348
-5,3348
-5,3373
+5,2534
+5,2534
+5,2568
+5,2568
+5,2601
+5,2601
+5,2635
+5,2635
+5,2668
+5,2701
+5,2701
+5,2735
+5,2735
+5,2768
+5,2768
+5,2801
+5,2801
+5,2834
+5,2834
+5,2867
+5,2867
+5,2899
 
-1/2007
+128600
+128700
+128800
+
+8319.—
+8327.—
+8335.—
+
+6,4689
+6,4701
+6,4713
+
+6802.80
+6812.35
+6817.65
+
+5,2899
+5,2932
+5,2932
+
+1/2008
+
+127
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+128
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-128600
-128700
-128800
 128900
 129000
-
-8532.–
-8540.50
-8549.–
-8557.50
-8566.–
-
-6,6345
-6,6360
-6,6374
-6,6389
-6,6403
-
-6863.75
-6872.20
-6877.55
-6886.10
-6891.45
-
-5,3373
-5,3397
-5,3397
-5,3422
-5,3422
-
 129100
 129200
 129300
@@ -12062,51 +12166,6 @@ Gesamteinkommens
 129800
 129900
 130000
-
-8574.50
-8583.–
-8591.50
-8600.–
-8608.50
-8617.–
-8625.50
-8634.–
-8642.50
-8651.–
-
-6,6418
-6,6432
-6,6446
-6,6461
-6,6475
-6,6489
-6,6503
-6,6518
-6,6532
-6,6546
-
-6899.90
-6908.45
-6913.80
-6922.25
-6927.60
-6936.05
-6941.40
-6949.90
-6955.25
-6963.70
-
-5,3446
-5,3471
-5,3471
-5,3495
-5,3495
-5,3519
-5,3519
-5,3543
-5,3543
-5,3567
-
 130100
 130200
 130300
@@ -12118,53 +12177,119 @@ Gesamteinkommens
 130900
 131000
 
-8659.50
-8668.–
-8676.50
-8685.–
-8693.50
-8702.–
-8710.50
-8719.–
-8727.50
-8736.–
+8343.—
+8351.—
+8359.—
+8367.—
+8375.—
+8383.—
+8391.—
+8399.—
+8407.—
+8415.—
+8423.—
+8431.—
+8439.50
+8448.—
+8456.50
+8465.—
+8473.50
+8482.—
+8490.50
+8499.—
+8507.50
+8516.—
 
-6,6560
-6,6575
-6,6589
-6,6603
-6,6617
-6,6631
-6,6645
-6,6659
-6,6673
-6,6687
+6,4725
+6,4736
+6,4748
+6,4760
+6,4772
+6,4784
+6,4795
+6,4807
+6,4819
+6,4831
+6,4842
+6,4854
+6,4869
+6,4885
+6,4900
+6,4916
+6,4931
+6,4946
+6,4962
+6,4977
+6,4992
+6,5008
 
-6969.05
-6977.55
-6982.90
-6991.40
-6996.75
-7005.25
-7010.60
-7019.10
-7024.50
-7033.–
+6827.20
+6832.50
+6841.90
+6851.35
+6856.65
+6866.20
+6871.55
+6881.—
+6886.30
+6895.75
+6901.05
+6910.55
+6915.85
+6925.35
+6930.65
+6940.15
+6945.45
+6954.85
+6960.15
+6969.70
+6975.—
+6984.40
 
-5,3567
-5,3591
-5,3591
-5,3615
-5,3615
-5,3639
-5,3639
-5,3663
-5,3663
-5,3687
+5,2965
+5,2965
+5,2997
+5,3029
+5,3029
+5,3062
+5,3062
+5,3094
+5,3094
+5,3126
+5,3126
+5,3158
+5,3158
+5,3190
+5,3190
+5,3222
+5,3222
+5,3253
+5,3253
+5,3285
+5,3285
+5,3316
 
-1/2007
+131100
+131200
+131300
 
-125
+8524.50
+8533.—
+8541.50
+
+6,5023
+6,5038
+6,5053
+
+6993.90
+6999.25
+7008.65
+
+5,3348
+5,3348
+5,3379
+
+1/2008
 
 640.1
 
@@ -12172,31 +12297,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-126
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-131100
-131200
-131300
 131400
 131500
 131600
@@ -12204,51 +12327,6 @@ Gesamteinkommens
 131800
 131900
 132000
-
-8744.50
-8753.–
-8761.50
-8770.–
-8778.50
-8787.–
-8795.50
-8804.–
-8812.50
-8821.–
-
-6,6701
-6,6715
-6,6729
-6,6743
-6,6757
-6,6771
-6,6784
-6,6798
-6,6812
-6,6826
-
-7041.40
-7046.75
-7055.25
-7060.65
-7069.05
-7074.40
-7082.95
-7088.35
-7096.75
-7102.15
-
-5,3710
-5,3710
-5,3734
-5,3734
-5,3757
-5,3757
-5,3781
-5,3781
-5,3804
-5,3804
-
 132100
 132200
 132300
@@ -12259,138 +12337,161 @@ Gesamteinkommens
 132800
 132900
 133000
-
-8829.50
-8838.–
-8846.50
-8855.–
-8863.50
-8872.–
-8880.50
-8889.–
-8897.50
-8906.–
-
-6,6840
-6,6853
-6,6867
-6,6881
-6,6894
-6,6908
-6,6922
-6,6935
-6,6949
-6,6962
-
-7110.55
-7115.95
-7124.50
-7129.85
-7138.30
-7143.70
-7152.15
-7157.50
-7165.95
-7174.40
-
-5,3827
-5,3827
-5,3851
-5,3851
-5,3874
-5,3874
-5,3897
-5,3897
-5,3920
-5,3943
-
 133100
 133200
 133300
 133400
 133500
 
-8914.50
-8923.–
-8931.50
-8940.–
-8948.50
+8550.—
+8558.50
+8567.—
+8575.50
+8584.—
+8592.50
+8601.—
+8609.50
+8618.—
+8626.50
+8635.—
+8643.50
+8652.—
+8660.50
+8669.—
+8677.50
+8686.—
+8694.50
+8703.—
+8711.50
+8720.—
+8728.50
 
-6,6976
-6,6989
-6,7003
-6,7016
-6,7030
+6,5068
+6,5084
+6,5099
+6,5114
+6,5129
+6,5144
+6,5159
+6,5174
+6,5189
+6,5204
+6,5219
+6,5234
+6,5249
+6,5264
+6,5279
+6,5293
+6,5308
+6,5323
+6,5338
+6,5353
+6,5367
+6,5382
 
-7179.80
-7190.15
-7195.55
-7205.85
-7211.25
+7014.—
+7023.40
+7028.75
+7038.30
+7043.65
+7053.10
+7058.45
+7067.90
+7073.25
+7082.55
+7087.90
+7097.35
+7102.70
+7112.20
+7117.55
+7127.05
+7136.40
+7141.75
+7151.25
+7156.60
+7166.—
+7171.35
 
-5,3943
-5,3980
-5,3980
-5,4017
-5,4017
+5,3379
+5,3410
+5,3410
+5,3442
+5,3442
+5,3473
+5,3473
+5,3504
+5,3504
+5,3534
+5,3534
+5,3565
+5,3565
+5,3596
+5,3596
+5,3627
+5,3657
+5,3657
+5,3688
+5,3688
+5,3718
+5,3718
 
-1/2007
+133600
+133700
+133800
+
+8737.—
+8745.50
+8754.—
+
+6,5397
+6,5411
+6,5426
+
+7180.75
+7186.10
+7195.50
+
+5,3748
+5,3748
+5,3778
+
+1/2008
+
+129
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+130
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-133600
-133700
-133800
 133900
 134000
-
-8957.–
-8965.50
-8974.–
-8982.50
-8991.–
-
-6,7043
-6,7057
-6,7070
-6,7084
-6,7097
-
-7221.60
-7227.–
-7237.40
-7242.80
-7253.15
-
-5,4054
-5,4054
-5,4091
-5,4091
-5,4128
-
 134100
 134200
 134300
@@ -12401,51 +12502,6 @@ Gesamteinkommens
 134800
 134900
 135000
-
-8999.50
-9008.–
-9016.50
-9025.–
-9033.50
-9042.–
-9050.50
-9059.–
-9067.50
-9076.–
-
-6,7110
-6,7124
-6,7137
-6,7150
-6,7164
-6,7177
-6,7190
-6,7203
-6,7216
-6,7230
-
-7258.55
-7268.80
-7274.25
-7284.60
-7290.05
-7300.30
-7305.70
-7316.15
-7326.40
-7331.85
-
-5,4128
-5,4164
-5,4164
-5,4201
-5,4201
-5,4237
-5,4237
-5,4274
-5,4310
-5,4310
-
 135100
 135200
 135300
@@ -12457,53 +12513,119 @@ Gesamteinkommens
 135900
 136000
 
-9084.50
-9093.–
-9101.50
-9110.–
-9118.50
-9127.–
-9135.50
-9144.–
-9152.50
-9161.–
+8762.50
+8771.—
+8779.50
+8788.—
+8796.50
+8805.—
+8813.50
+8822.—
+8830.50
+8839.—
+8847.50
+8856.—
+8864.50
+8873.—
+8881.50
+8890.—
+8898.50
+8907.—
+8915.50
+8924.—
+8932.50
+8941.—
 
-6,7243
-6,7256
-6,7269
-6,7282
-6,7295
-6,7308
-6,7321
-6,7334
-6,7347
-6,7360
+6,5441
+6,5455
+6,5470
+6,5484
+6,5499
+6,5513
+6,5528
+6,5542
+6,5557
+6,5571
+6,5586
+6,5600
+6,5614
+6,5629
+6,5643
+6,5657
+6,5672
+6,5686
+6,5700
+6,5714
+6,5728
+6,5743
 
-7342.15
-7347.60
-7357.90
-7363.30
-7373.65
-7379.10
-7389.40
-7394.85
-7405.20
-7410.65
+7200.85
+7210.40
+7215.80
+7225.20
+7230.60
+7239.85
+7245.25
+7254.65
+7260.05
+7269.50
+7278.95
+7284.35
+7293.65
+7299.05
+7308.50
+7313.90
+7323.25
+7328.65
+7338.10
+7343.50
+7352.85
+7358.30
 
-5,4346
-5,4346
-5,4382
-5,4382
-5,4418
-5,4418
-5,4454
-5,4454
-5,4490
-5,4490
+5,3778
+5,3809
+5,3809
+5,3839
+5,3839
+5,3868
+5,3868
+5,3898
+5,3898
+5,3928
+5,3958
+5,3958
+5,3987
+5,3987
+5,4017
+5,4017
+5,4046
+5,4046
+5,4076
+5,4076
+5,4105
+5,4105
 
-1/2007
+136100
+136200
+136300
 
-127
+8949.50
+8958.—
+8966.50
+
+6,5757
+6,5771
+6,5785
+
+7367.65
+7373.05
+7382.40
+
+5,4134
+5,4134
+5,4163
+
+1/2008
 
 640.1
 
@@ -12511,31 +12633,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-128
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-136100
-136200
-136300
 136400
 136500
 136600
@@ -12543,51 +12663,6 @@ Gesamteinkommens
 136800
 136900
 137000
-
-9169.50
-9178.–
-9186.50
-9195.–
-9203.50
-9212.–
-9220.50
-9229.–
-9237.50
-9246.–
-
-6,7373
-6,7386
-6,7399
-6,7412
-6,7425
-6,7438
-6,7451
-6,7463
-6,7476
-6,7489
-
-7420.85
-7426.30
-7436.65
-7442.10
-7452.35
-7457.80
-7468.05
-7478.45
-7483.90
-7494.15
-
-5,4525
-5,4525
-5,4561
-5,4561
-5,4596
-5,4596
-5,4631
-5,4667
-5,4667
-5,4702
-
 137100
 137200
 137300
@@ -12598,138 +12673,161 @@ Gesamteinkommens
 137800
 137900
 138000
-
-9254.50
-9263.–
-9271.50
-9280.–
-9288.50
-9297.–
-9305.50
-9314.–
-9322.50
-9331.–
-
-6,7502
-6,7515
-6,7527
-6,7540
-6,7553
-6,7565
-6,7578
-6,7591
-6,7603
-6,7616
-
-7499.65
-7509.90
-7515.40
-7525.65
-7531.15
-7541.45
-7546.90
-7557.10
-7562.55
-7572.90
-
-5,4702
-5,4737
-5,4737
-5,4772
-5,4772
-5,4807
-5,4807
-5,4841
-5,4841
-5,4876
-
 138100
 138200
 138300
 138400
 138500
 
-9339.50
-9348.–
-9356.50
-9365.–
-9373.50
+8975.—
+8983.50
+8992.—
+9000.50
+9009.—
+9017.50
+9026.—
+9034.50
+9043.—
+9051.50
+9060.—
+9068.50
+9077.—
+9085.50
+9094.—
+9102.50
+9111.—
+9119.50
+9128.—
+9136.50
+9145.—
+9153.50
 
-6,7629
-6,7641
-6,7654
-6,7666
-6,7679
+6,5799
+6,5813
+6,5827
+6,5841
+6,5855
+6,5869
+6,5883
+6,5897
+6,5911
+6,5925
+6,5939
+6,5953
+6,5967
+6,5980
+6,5994
+6,6008
+6,6022
+6,6035
+6,6049
+6,6063
+6,6077
+6,6090
 
-7578.40
-7588.70
-7594.20
-7604.40
-7609.90
+7387.85
+7397.20
+7402.65
+7412.—
+7421.40
+7426.85
+7436.20
+7441.65
+7450.90
+7456.35
+7465.75
+7471.20
+7480.60
+7486.05
+7495.35
+7500.80
+7510.10
+7515.55
+7525.—
+7530.45
+7539.75
+7545.20
 
-5,4876
-5,4911
-5,4911
-5,4945
-5,4945
+5,4163
+5,4192
+5,4192
+5,4221
+5,4250
+5,4250
+5,4279
+5,4279
+5,4307
+5,4307
+5,4336
+5,4336
+5,4365
+5,4365
+5,4393
+5,4393
+5,4421
+5,4421
+5,4450
+5,4450
+5,4478
+5,4478
 
-1/2007
+138600
+138700
+138800
+
+9162.—
+9170.50
+9179.—
+
+6,6104
+6,6118
+6,6131
+
+7554.55
+7563.85
+7569.30
+
+5,4506
+5,4534
+5,4534
+
+1/2008
+
+131
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+132
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-138600
-138700
-138800
 138900
 139000
-
-9382.–
-9390.50
-9399.–
-9407.50
-9416.–
-
-6,7691
-6,7704
-6,7716
-6,7729
-6,7741
-
-7620.10
-7630.45
-7635.95
-7646.15
-7651.65
-
-5,4979
-5,5014
-5,5014
-5,5048
-5,5048
-
 139100
 139200
 139300
@@ -12740,51 +12838,6 @@ Gesamteinkommens
 139800
 139900
 140000
-
-9424.50
-9433.–
-9441.50
-9450.–
-9458.50
-9467.–
-9475.50
-9484.–
-9492.50
-9501.–
-
-6,7753
-6,7766
-6,7778
-6,7791
-6,7803
-6,7815
-6,7827
-6,7840
-6,7852
-6,7864
-
-7661.90
-7667.40
-7677.65
-7683.15
-7693.45
-7698.95
-7709.20
-7714.70
-7724.85
-7730.40
-
-5,5082
-5,5082
-5,5116
-5,5116
-5,5150
-5,5150
-5,5184
-5,5184
-5,5217
-5,5217
-
 140100
 140200
 140300
@@ -12796,53 +12849,119 @@ Gesamteinkommens
 140900
 141000
 
-9509.50
-9518.–
-9526.50
-9535.–
-9543.50
-9552.–
-9560.50
-9569.–
-9577.50
-9586.–
+9187.50
+9196.—
+9204.50
+9213.—
+9221.50
+9230.—
+9238.50
+9247.—
+9255.50
+9264.—
+9272.50
+9281.—
+9289.50
+9298.—
+9306.50
+9315.—
+9323.50
+9332.—
+9340.50
+9349.—
+9357.50
+9366.—
 
-6,7877
-6,7889
-6,7901
-6,7913
-6,7925
-6,7937
-6,7950
-6,7962
-6,7974
-6,7986
+6,6145
+6,6158
+6,6172
+6,6185
+6,6199
+6,6212
+6,6226
+6,6239
+6,6253
+6,6266
+6,6279
+6,6293
+6,6306
+6,6320
+6,6333
+6,6346
+6,6359
+6,6373
+6,6386
+6,6399
+6,6412
+6,6426
 
-7740.65
-7746.20
-7756.50
-7762.–
-7772.20
-7782.35
-7787.90
-7798.20
-7803.75
-7813.95
+7578.65
+7584.10
+7593.45
+7598.95
+7608.30
+7613.75
+7623.10
+7628.60
+7637.80
+7643.30
+7652.65
+7658.15
+7667.55
+7673.—
+7682.25
+7687.75
+7697.—
+7706.45
+7711.90
+7721.20
+7726.65
+7735.95
 
-5,5251
-5,5251
-5,5285
-5,5285
-5,5318
-5,5351
-5,5351
-5,5385
-5,5385
-5,5418
+5,4562
+5,4562
+5,4590
+5,4590
+5,4618
+5,4618
+5,4646
+5,4646
+5,4673
+5,4673
+5,4701
+5,4701
+5,4729
+5,4729
+5,4756
+5,4756
+5,4783
+5,4811
+5,4811
+5,4838
+5,4838
+5,4865
 
-1/2007
+141100
+141200
+141300
 
-129
+9374.50
+9383.—
+9391.50
+
+6,6439
+6,6452
+6,6465
+
+7741.45
+7750.75
+7756.25
+
+5,4865
+5,4892
+5,4892
+
+1/2008
 
 640.1
 
@@ -12850,31 +12969,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-130
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-141100
-141200
-141300
 141400
 141500
 141600
@@ -12882,51 +12999,6 @@ Gesamteinkommens
 141800
 141900
 142000
-
-9594.50
-9603.–
-9611.50
-9620.–
-9628.50
-9637.–
-9645.50
-9654.–
-9662.50
-9671.–
-
-6,7998
-6,8010
-6,8022
-6,8034
-6,8046
-6,8058
-6,8070
-6,8082
-6,8094
-6,8106
-
-7819.50
-7829.70
-7835.25
-7845.45
-7851.–
-7861.20
-7866.75
-7877.–
-7882.55
-7892.65
-
-5,5418
-5,5451
-5,5451
-5,5484
-5,5484
-5,5517
-5,5517
-5,5550
-5,5550
-5,5582
-
 142100
 142200
 142300
@@ -12937,138 +13009,161 @@ Gesamteinkommens
 142800
 142900
 143000
-
-9679.50
-9688.–
-9696.50
-9705.–
-9713.50
-9722.–
-9730.50
-9739.–
-9747.50
-9756.–
-
-6,8118
-6,8129
-6,8141
-6,8153
-6,8165
-6,8177
-6,8189
-6,8200
-6,8212
-6,8224
-
-7898.20
-7908.45
-7914.–
-7924.30
-7934.40
-7939.95
-7950.10
-7955.65
-7965.95
-7971.55
-
-5,5582
-5,5615
-5,5615
-5,5648
-5,5680
-5,5680
-5,5712
-5,5712
-5,5745
-5,5745
-
 143100
 143200
 143300
 143400
 143500
 
-9764.50
-9773.–
-9781.50
-9790.–
-9798.50
+9400.—
+9408.50
+9417.—
+9425.50
+9434.—
+9442.50
+9451.—
+9459.50
+9468.—
+9476.50
+9485.—
+9493.50
+9502.—
+9510.50
+9519.—
+9527.50
+9536.—
+9544.50
+9553.—
+9561.50
+9570.—
+9578.50
 
-6,8235
-6,8247
-6,8259
-6,8271
-6,8282
+6,6478
+6,6491
+6,6504
+6,6517
+6,6530
+6,6543
+6,6556
+6,6569
+6,6582
+6,6595
+6,6608
+6,6621
+6,6634
+6,6647
+6,6660
+6,6672
+6,6685
+6,6698
+6,6711
+6,6724
+6,6736
+6,6749
 
-7981.70
-7987.25
-7997.45
-8003.–
-8013.20
+7765.55
+7771.05
+7780.35
+7785.85
+7795.15
+7800.65
+7810.—
+7815.50
+7824.85
+7830.35
+7839.55
+7848.90
+7854.40
+7863.75
+7869.30
+7878.50
+7884.—
+7893.25
+7898.75
+7908.15
+7913.65
+7922.90
 
-5,5777
-5,5777
-5,5809
-5,5809
-5,5841
+5,4919
+5,4919
+5,4946
+5,4946
+5,4973
+5,4973
+5,5000
+5,5000
+5,5027
+5,5027
+5,5053
+5,5080
+5,5080
+5,5107
+5,5107
+5,5133
+5,5133
+5,5159
+5,5159
+5,5186
+5,5186
+5,5212
 
-1/2007
+143600
+143700
+143800
+
+9587.—
+9595.50
+9604.—
+
+6,6762
+6,6775
+6,6787
+
+7928.45
+7937.70
+7943.20
+
+5,5212
+5,5238
+5,5238
+
+1/2008
+
+133
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+134
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-143600
-143700
-143800
 143900
 144000
-
-9807.–
-9815.50
-9824.–
-9832.50
-9841.–
-
-6,8294
-6,8305
-6,8317
-6,8329
-6,8340
-
-8018.75
-8028.95
-8034.55
-8044.75
-8050.30
-
-5,5841
-5,5873
-5,5873
-5,5905
-5,5905
-
 144100
 144200
 144300
@@ -13079,51 +13174,6 @@ Gesamteinkommens
 144800
 144900
 145000
-
-9849.50
-9858.–
-9866.50
-9875.–
-9883.50
-9892.–
-9900.50
-9909.–
-9917.50
-9926.–
-
-6,8352
-6,8363
-6,8375
-6,8386
-6,8398
-6,8409
-6,8421
-6,8432
-6,8444
-6,8455
-
-8060.50
-8066.10
-8076.20
-8086.40
-8092.–
-8102.25
-8107.85
-8117.90
-8123.55
-8133.65
-
-5,5937
-5,5937
-5,5968
-5,6000
-5,6000
-5,6032
-5,6032
-5,6063
-5,6063
-5,6094
-
 145100
 145200
 145300
@@ -13135,53 +13185,119 @@ Gesamteinkommens
 145900
 146000
 
-9934.50
-9943.–
-9951.50
-9960.–
-9968.50
-9977.–
-9985.50
-9994.–
-10002.50
-10011.–
+9612.50
+9621.—
+9629.50
+9638.—
+9646.50
+9655.—
+9663.50
+9672.—
+9680.50
+9689.—
+9697.50
+9706.—
+9714.50
+9723.—
+9731.50
+9740.—
+9748.50
+9757.—
+9765.50
+9774.—
+9782.50
+9791.—
 
-6,8467
-6,8478
-6,8489
-6,8501
-6,8512
-6,8523
-6,8535
-6,8546
-6,8557
-6,8568
+6,6800
+6,6813
+6,6825
+6,6838
+6,6850
+6,6863
+6,6875
+6,6888
+6,6900
+6,6913
+6,6925
+6,6938
+6,6950
+6,6963
+6,6975
+6,6988
+6,7000
+6,7012
+6,7025
+6,7037
+6,7049
+6,7062
 
-8139.25
-8149.50
-8155.10
-8165.25
-8170.85
-8180.95
-8186.60
-8196.75
-8202.35
-8212.50
+7952.50
+7958.—
+7967.30
+7972.80
+7982.10
+7991.40
+7996.90
+8006.20
+8011.75
+8021.05
+8026.60
+8035.75
+8041.30
+8050.60
+8056.15
+8065.50
+8071.05
+8080.20
+8085.75
+8095.10
+8100.65
+8109.85
 
-5,6094
-5,6126
-5,6126
-5,6157
-5,6157
-5,6188
-5,6188
-5,6219
-5,6219
-5,6250
+5,5264
+5,5264
+5,5290
+5,5290
+5,5316
+5,5342
+5,5342
+5,5368
+5,5368
+5,5394
+5,5394
+5,5419
+5,5419
+5,5445
+5,5445
+5,5471
+5,5471
+5,5496
+5,5496
+5,5522
+5,5522
+5,5547
 
-1/2007
+146100
+146200
+146300
 
-131
+9799.50
+9808.—
+9816.50
+
+6,7074
+6,7086
+6,7098
+
+8115.40
+8124.65
+8133.85
+
+5,5547
+5,5572
+5,5597
+
+1/2008
 
 640.1
 
@@ -13189,31 +13305,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-132
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-146100
-146200
-146300
 146400
 146500
 146600
@@ -13221,51 +13335,6 @@ Gesamteinkommens
 146800
 146900
 147000
-
-10019.50
-10028.–
-10036.50
-10045.–
-10053.50
-10062.–
-10070.50
-10079.–
-10087.50
-10096.–
-
-6,8580
-6,8591
-6,8602
-6,8613
-6,8625
-6,8636
-6,8647
-6,8658
-6,8669
-6,8680
-
-8218.15
-8228.30
-8238.45
-8244.10
-8254.10
-8259.75
-8269.90
-8275.55
-8285.75
-8291.40
-
-5,6250
-5,6281
-5,6312
-5,6312
-5,6342
-5,6342
-5,6373
-5,6373
-5,6404
-5,6404
-
 147100
 147200
 147300
@@ -13276,138 +13345,161 @@ Gesamteinkommens
 147800
 147900
 148000
-
-10104.50
-10113.–
-10121.50
-10130.–
-10138.50
-10147.–
-10155.50
-10164.–
-10172.50
-10181.–
-
-6,8691
-6,8702
-6,8714
-6,8725
-6,8736
-6,8747
-6,8758
-6,8769
-6,8780
-6,8791
-
-8301.45
-8307.10
-8317.30
-8322.95
-8333.–
-8338.65
-8348.75
-8354.40
-8364.50
-8370.15
-
-5,6434
-5,6434
-5,6465
-5,6465
-5,6495
-5,6495
-5,6525
-5,6525
-5,6555
-5,6555
-
 148100
 148200
 148300
 148400
 148500
 
-10189.50
-10198.–
-10206.50
-10215.–
-10223.50
+9825.—
+9833.50
+9842.—
+9850.50
+9859.—
+9867.50
+9876.—
+9884.50
+9893.—
+9901.50
+9910.—
+9918.50
+9927.—
+9935.50
+9944.—
+9952.50
+9961.—
+9969.50
+9978.—
+9986.50
+9995.—
+10003.50
 
-6,8801
-6,8812
-6,8823
-6,8834
-6,8845
+6,7111
+6,7123
+6,7135
+6,7147
+6,7159
+6,7172
+6,7184
+6,7196
+6,7208
+6,7220
+6,7232
+6,7244
+6,7256
+6,7268
+6,7280
+6,7292
+6,7304
+6,7316
+6,7328
+6,7340
+6,7352
+6,7364
 
-8380.25
-8390.35
-8396.–
-8406.10
-8411.80
+8139.40
+8148.75
+8154.35
+8163.55
+8169.15
+8178.35
+8183.95
+8193.20
+8198.75
+8208.—
+8213.55
+8222.70
+8228.25
+8237.50
+8243.10
+8252.40
+8257.95
+8267.25
+8276.40
+8281.95
+8291.25
+8296.85
 
-5,6585
-5,6615
-5,6615
-5,6645
-5,6645
+5,5597
+5,5623
+5,5623
+5,5648
+5,5648
+5,5673
+5,5673
+5,5698
+5,5698
+5,5723
+5,5723
+5,5747
+5,5747
+5,5772
+5,5772
+5,5797
+5,5797
+5,5822
+5,5846
+5,5846
+5,5871
+5,5871
 
-1/2007
+148600
+148700
+148800
+
+10012.—
+10020.50
+10029.—
+
+6,7376
+6,7387
+6,7399
+
+8306.—
+8311.60
+8320.90
+
+5,5895
+5,5895
+5,5920
+
+1/2008
+
+135
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+136
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-148600
-148700
-148800
 148900
 149000
-
-10232.–
-10240.50
-10249.–
-10257.50
-10266.–
-
-6,8856
-6,8867
-6,8878
-6,8889
-6,8899
-
-8421.90
-8427.55
-8437.70
-8443.35
-8453.50
-
-5,6675
-5,6675
-5,6705
-5,6705
-5,6735
-
 149100
 149200
 149300
@@ -13418,51 +13510,6 @@ Gesamteinkommens
 149800
 149900
 150000
-
-10274.50
-10283.–
-10291.50
-10300.–
-10308.50
-10317.–
-10325.50
-10334.–
-10342.50
-10351.–
-
-6,8910
-6,8921
-6,8932
-6,8942
-6,8953
-6,8964
-6,8975
-6,8985
-6,8996
-6,9007
-
-8459.20
-8469.20
-8474.85
-8485.–
-8490.70
-8500.70
-8506.40
-8516.60
-8522.25
-8532.30
-
-5,6735
-5,6764
-5,6764
-5,6794
-5,6794
-5,6823
-5,6823
-5,6853
-5,6853
-5,6882
-
 150100
 150200
 150300
@@ -13474,53 +13521,119 @@ Gesamteinkommens
 150900
 151000
 
-10359.50
-10368.–
-10376.50
-10385.–
-10393.50
-10402.–
-10410.50
-10419.–
-10427.50
-10436.–
+10037.50
+10046.—
+10054.50
+10063.—
+10071.50
+10080.—
+10088.50
+10097.—
+10105.50
+10114.—
+10122.50
+10131.—
+10139.50
+10148.—
+10156.50
+10165.—
+10173.50
+10182.—
+10190.50
+10199.—
+10207.50
+10216.—
 
-6,9017
-6,9028
-6,9039
-6,9049
-6,9060
-6,9070
-6,9081
-6,9092
-6,9102
-6,9113
+6,7411
+6,7423
+6,7435
+6,7446
+6,7458
+6,7470
+6,7482
+6,7493
+6,7505
+6,7517
+6,7528
+6,7540
+6,7552
+6,7563
+6,7575
+6,7586
+6,7598
+6,7610
+6,7621
+6,7633
+6,7644
+6,7656
 
-8542.35
-8548.05
-8558.25
-8563.95
-8574.–
-8579.70
-8589.75
-8595.45
-8605.55
-8611.25
+8326.50
+8335.65
+8341.25
+8350.45
+8356.—
+8365.20
+8370.80
+8380.15
+8385.75
+8394.95
+8400.55
+8409.75
+8418.95
+8424.55
+8433.80
+8439.40
+8448.45
+8454.10
+8463.30
+8468.95
+8478.15
+8483.80
 
-5,6911
-5,6911
-5,6941
-5,6941
-5,6970
-5,6970
-5,6999
-5,6999
-5,7028
-5,7028
+5,5920
+5,5944
+5,5944
+5,5968
+5,5968
+5,5992
+5,5992
+5,6017
+5,6017
+5,6041
+5,6041
+5,6065
+5,6089
+5,6089
+5,6113
+5,6113
+5,6136
+5,6136
+5,6160
+5,6160
+5,6184
+5,6184
 
-1/2007
+151100
+151200
+151300
 
-133
+10224.50
+10233.—
+10241.50
+
+6,7667
+6,7679
+6,7690
+
+8493.05
+8498.65
+8507.75
+
+5,6208
+5,6208
+5,6231
+
+1/2008
 
 640.1
 
@@ -13528,31 +13641,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-134
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-151100
-151200
-151300
 151400
 151500
 151600
@@ -13560,51 +13671,6 @@ Gesamteinkommens
 151800
 151900
 152000
-
-10444.50
-10453.–
-10461.50
-10470.–
-10478.50
-10487.–
-10495.50
-10504.–
-10512.50
-10521.–
-
-6,9123
-6,9134
-6,9144
-6,9155
-6,9165
-6,9175
-6,9186
-6,9196
-6,9207
-6,9217
-
-8621.30
-8627.–
-8636.95
-8642.65
-8652.75
-8658.50
-8668.60
-8674.30
-8684.25
-8694.40
-
-5,7057
-5,7057
-5,7085
-5,7085
-5,7114
-5,7114
-5,7143
-5,7143
-5,7171
-5,7200
-
 152100
 152200
 152300
@@ -13615,138 +13681,161 @@ Gesamteinkommens
 152800
 152900
 153000
-
-10529.50
-10538.–
-10546.50
-10555.–
-10563.50
-10572.–
-10580.50
-10589.–
-10597.50
-10606.–
-
-6,9227
-6,9238
-6,9248
-6,9259
-6,9269
-6,9279
-6,9289
-6,9300
-6,9310
-6,9320
-
-8700.10
-8710.10
-8715.80
-8725.95
-8731.70
-8741.70
-8747.40
-8757.45
-8763.15
-8773.35
-
-5,7200
-5,7228
-5,7228
-5,7257
-5,7257
-5,7285
-5,7285
-5,7313
-5,7313
-5,7342
-
 153100
 153200
 153300
 153400
 153500
 
-10614.50
-10623.–
-10631.50
-10640.–
-10648.50
+10250.—
+10258.50
+10267.—
+10275.50
+10284.—
+10292.50
+10301.—
+10309.50
+10318.—
+10326.50
+10335.—
+10343.50
+10352.—
+10360.50
+10369.—
+10377.50
+10386.—
+10394.50
+10403.—
+10411.50
+10420.—
+10428.50
 
-6,9331
-6,9341
-6,9351
-6,9361
-6,9371
+6,7701
+6,7713
+6,7724
+6,7736
+6,7747
+6,7758
+6,7770
+6,7781
+6,7792
+6,7804
+6,7815
+6,7826
+6,7837
+6,7849
+6,7860
+6,7871
+6,7882
+6,7894
+6,7905
+6,7916
+6,7927
+6,7938
 
-8779.05
-8789.10
-8794.80
-8804.85
-8810.60
+8513.35
+8522.65
+8528.25
+8537.35
+8543.—
+8552.25
+8561.40
+8567.05
+8576.15
+8581.80
+8591.10
+8596.75
+8605.90
+8611.50
+8620.65
+8626.30
+8635.45
+8641.10
+8650.30
+8655.95
+8665.10
+8670.75
 
-5,7342
-5,7370
-5,7370
-5,7398
-5,7398
+5,6231
+5,6255
+5,6255
+5,6278
+5,6278
+5,6302
+5,6325
+5,6325
+5,6348
+5,6348
+5,6372
+5,6372
+5,6395
+5,6395
+5,6418
+5,6418
+5,6441
+5,6441
+5,6464
+5,6464
+5,6487
+5,6487
 
-1/2007
+153600
+153700
+153800
+
+10437.—
+10445.50
+10454.—
+
+6,7949
+6,7960
+6,7971
+
+8679.95
+8685.60
+8694.80
+
+5,6510
+5,6510
+5,6533
+
+1/2008
+
+137
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+138
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-153600
-153700
-153800
 153900
 154000
-
-10657.–
-10665.50
-10674.–
-10682.50
-10691.–
-
-6,9382
-6,9392
-6,9402
-6,9412
-6,9422
-
-8820.65
-8826.40
-8836.45
-8846.35
-8852.05
-
-5,7426
-5,7426
-5,7454
-5,7481
-5,7481
-
 154100
 154200
 154300
@@ -13757,51 +13846,6 @@ Gesamteinkommens
 154800
 154900
 155000
-
-10699.50
-10708.–
-10716.50
-10725.–
-10733.50
-10742.–
-10750.50
-10759.–
-10767.50
-10776.–
-
-6,9432
-6,9442
-6,9452
-6,9462
-6,9472
-6,9483
-6,9493
-6,9503
-6,9513
-6,9523
-
-8862.15
-8867.90
-8877.95
-8883.70
-8893.80
-8899.55
-8909.50
-8915.25
-8925.35
-8931.10
-
-5,7509
-5,7509
-5,7537
-5,7537
-5,7565
-5,7565
-5,7592
-5,7592
-5,7620
-5,7620
-
 155100
 155200
 155300
@@ -13813,53 +13857,119 @@ Gesamteinkommens
 155900
 156000
 
-10784.50
-10793.–
-10801.50
-10810.–
-10818.50
-10827.–
-10835.50
-10844.–
-10852.50
-10861.–
+10462.50
+10471.—
+10479.50
+10488.—
+10496.50
+10505.—
+10513.50
+10522.—
+10530.50
+10539.—
+10547.50
+10556.—
+10564.50
+10573.—
+10581.50
+10590.—
+10598.50
+10607.—
+10615.50
+10624.—
+10632.50
+10641.—
 
-6,9533
-6,9543
-6,9552
-6,9562
-6,9572
-6,9582
-6,9592
-6,9602
-6,9612
-6,9622
+6,7982
+6,7994
+6,8005
+6,8016
+6,8027
+6,8038
+6,8049
+6,8060
+6,8070
+6,8081
+6,8092
+6,8103
+6,8114
+6,8125
+6,8136
+6,8147
+6,8158
+6,8168
+6,8179
+6,8190
+6,8201
+6,8212
 
-8941.05
-8946.80
-8956.75
-8962.55
-8972.65
-8978.45
-8988.40
-8998.40
-9004.15
-9014.15
+8703.95
+8709.60
+8718.65
+8724.35
+8733.55
+8739.20
+8748.40
+8754.05
+8763.15
+8768.80
+8778.05
+8783.70
+8792.75
+8798.45
+8807.70
+8813.35
+8822.45
+8828.10
+8837.20
+8846.30
+8852.—
+8861.25
 
-5,7647
-5,7647
-5,7674
-5,7674
-5,7702
-5,7702
-5,7729
-5,7756
-5,7756
-5,7783
+5,6556
+5,6556
+5,6578
+5,6578
+5,6601
+5,6601
+5,6624
+5,6624
+5,6646
+5,6646
+5,6669
+5,6669
+5,6691
+5,6691
+5,6714
+5,6714
+5,6736
+5,6736
+5,6758
+5,6780
+5,6780
+5,6803
 
-1/2007
+156100
+156200
+156300
 
-135
+10649.50
+10658.—
+10666.50
+
+6,8222
+6,8233
+6,8244
+
+8866.95
+8876.05
+8881.75
+
+5,6803
+5,6825
+5,6825
+
+1/2008
 
 640.1
 
@@ -13867,31 +13977,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-136
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-156100
-156200
-156300
 156400
 156500
 156600
@@ -13899,51 +14007,6 @@ Gesamteinkommens
 156800
 156900
 157000
-
-10869.50
-10878.–
-10886.50
-10895.–
-10903.50
-10912.–
-10920.50
-10929.–
-10937.50
-10946.–
-
-6,9632
-6,9641
-6,9651
-6,9661
-6,9671
-6,9681
-6,9690
-6,9700
-6,9710
-6,9720
-
-9019.95
-9029.90
-9035.70
-9045.70
-9051.50
-9061.50
-9067.30
-9077.30
-9083.10
-9093.15
-
-5,7783
-5,7810
-5,7810
-5,7837
-5,7837
-5,7864
-5,7864
-5,7891
-5,7891
-5,7918
-
 157100
 157200
 157300
@@ -13954,138 +14017,161 @@ Gesamteinkommens
 157800
 157900
 158000
-
-10954.50
-10963.–
-10971.50
-10980.–
-10988.50
-10997.–
-11005.50
-11014.–
-11022.50
-11031.–
-
-6,9729
-6,9739
-6,9749
-6,9759
-6,9768
-6,9778
-6,9788
-6,9797
-6,9807
-6,9816
-
-9098.90
-9108.80
-9114.60
-9124.65
-9130.45
-9140.50
-9150.40
-9156.20
-9166.25
-9172.05
-
-5,7918
-5,7944
-5,7944
-5,7971
-5,7971
-5,7998
-5,8024
-5,8024
-5,8051
-5,8051
-
 158100
 158200
 158300
 158400
 158500
 
-11039.50
-11048.–
-11056.50
-11065.–
-11073.50
+10675.—
+10683.50
+10692.—
+10700.50
+10709.—
+10717.50
+10726.—
+10734.50
+10743.—
+10751.50
+10760.—
+10768.50
+10777.—
+10785.50
+10794.—
+10802.50
+10811.—
+10819.50
+10828.—
+10836.50
+10845.—
+10853.50
 
-6,9826
-6,9836
-6,9845
-6,9855
-6,9864
+6,8254
+6,8265
+6,8276
+6,8287
+6,8297
+6,8308
+6,8318
+6,8329
+6,8340
+6,8350
+6,8361
+6,8371
+6,8382
+6,8393
+6,8403
+6,8414
+6,8424
+6,8435
+6,8445
+6,8455
+6,8466
+6,8476
 
-9181.95
-9187.80
-9197.70
-9203.50
-9213.45
+8890.85
+8896.55
+8905.70
+8911.35
+8920.50
+8926.20
+8935.35
+8941.05
+8950.20
+8955.90
+8965.05
+8970.75
+8979.75
+8988.90
+8994.60
+9003.75
+9009.50
+9018.50
+9024.20
+9033.40
+9039.10
+9048.15
 
-5,8077
-5,8077
-5,8103
-5,8103
-5,8129
+5,6847
+5,6847
+5,6869
+5,6869
+5,6891
+5,6891
+5,6913
+5,6913
+5,6935
+5,6935
+5,6957
+5,6957
+5,6978
+5,7000
+5,7000
+5,7022
+5,7022
+5,7043
+5,7043
+5,7065
+5,7065
+5,7086
 
-1/2007
+158600
+158700
+158800
+
+10862.—
+10870.50
+10879.—
+
+6,8487
+6,8497
+6,8508
+
+9053.85
+9063.05
+9068.75
+
+5,7086
+5,7108
+5,7108
+
+1/2008
+
+139
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+140
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-158600
-158700
-158800
 158900
 159000
-
-11082.–
-11090.50
-11099.–
-11107.50
-11116.–
-
-6,9874
-6,9883
-6,9893
-6,9902
-6,9912
-
-9219.25
-9229.35
-9235.15
-9245.10
-9250.95
-
-5,8129
-5,8156
-5,8156
-5,8182
-5,8182
-
 159100
 159200
 159300
@@ -14096,51 +14182,6 @@ Gesamteinkommens
 159800
 159900
 160000
-
-11124.50
-11133.–
-11141.50
-11150.–
-11158.50
-11167.–
-11175.50
-11184.–
-11192.50
-11201.–
-
-6,9921
-6,9931
-6,9940
-6,9950
-6,9959
-6,9969
-6,9978
-6,9987
-6,9997
-7,0006
-
-9260.90
-9266.70
-9276.70
-9282.50
-9292.45
-9302.45
-9308.25
-9318.25
-9324.10
-9333.90
-
-5,8208
-5,8208
-5,8234
-5,8234
-5,8260
-5,8286
-5,8286
-5,8312
-5,8312
-5,8337
-
 160100
 160200
 160300
@@ -14152,53 +14193,119 @@ Gesamteinkommens
 160900
 161000
 
-11209.50
-11218.–
-11226.50
-11235.–
-11243.50
-11252.–
-11260.50
-11269.–
-11277.50
-11286.–
+10887.50
+10896.—
+10904.50
+10913.—
+10921.50
+10930.—
+10938.50
+10947.—
+10955.50
+10964.—
+10972.50
+10981.—
+10989.50
+10998.—
+11006.50
+11015.—
+11023.50
+11032.—
+11040.50
+11049.—
+11057.50
+11066.—
 
-7,0016
-7,0025
-7,0034
-7,0044
-7,0053
-7,0062
-7,0072
-7,0081
-7,0090
-7,0099
+6,8518
+6,8528
+6,8539
+6,8549
+6,8559
+6,8570
+6,8580
+6,8590
+6,8601
+6,8611
+6,8621
+6,8631
+6,8641
+6,8652
+6,8662
+6,8672
+6,8682
+6,8692
+6,8703
+6,8713
+6,8723
+6,8733
 
-9339.75
-9349.75
-9355.60
-9365.60
-9371.45
-9381.30
-9387.15
-9397.15
-9403.–
-9412.85
+9077.80
+9083.50
+9092.70
+9098.45
+9107.50
+9113.20
+9122.30
+9131.35
+9137.10
+9146.15
+9151.90
+9161.10
+9166.85
+9175.95
+9181.65
+9190.75
+9196.50
+9205.60
+9211.30
+9220.25
+9226.—
+9235.10
 
-5,8337
-5,8363
-5,8363
-5,8389
-5,8389
-5,8414
-5,8414
-5,8440
-5,8440
-5,8465
+5,7129
+5,7129
+5,7151
+5,7151
+5,7172
+5,7172
+5,7193
+5,7214
+5,7214
+5,7235
+5,7235
+5,7257
+5,7257
+5,7278
+5,7278
+5,7299
+5,7299
+5,7320
+5,7320
+5,7340
+5,7340
+5,7361
 
-1/2007
+161100
+161200
+161300
 
-137
+11074.50
+11083.—
+11091.50
+
+6,8743
+6,8753
+6,8763
+
+9240.85
+9250.—
+9255.70
+
+5,7361
+5,7382
+5,7382
+
+1/2008
 
 640.1
 
@@ -14206,31 +14313,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-138
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-161100
-161200
-161300
 161400
 161500
 161600
@@ -14238,51 +14343,6 @@ Gesamteinkommens
 161800
 161900
 162000
-
-11294.50
-11303.–
-11311.50
-11320.–
-11328.50
-11337.–
-11345.50
-11354.–
-11362.50
-11371.–
-
-7,0109
-7,0118
-7,0127
-7,0136
-7,0146
-7,0155
-7,0164
-7,0173
-7,0182
-7,0191
-
-9418.70
-9428.75
-9434.60
-9444.50
-9454.35
-9460.25
-9470.10
-9476.–
-9486.05
-9491.90
-
-5,8465
-5,8491
-5,8491
-5,8516
-5,8541
-5,8541
-5,8566
-5,8566
-5,8592
-5,8592
-
 162100
 162200
 162300
@@ -14293,138 +14353,161 @@ Gesamteinkommens
 162800
 162900
 163000
-
-11379.50
-11388.–
-11396.50
-11405.–
-11413.50
-11422.–
-11430.50
-11439.–
-11447.50
-11456.–
-
-7,0200
-7,0210
-7,0219
-7,0228
-7,0237
-7,0246
-7,0255
-7,0264
-7,0273
-7,0282
-
-9501.80
-9507.70
-9517.60
-9523.45
-9533.40
-9539.25
-9549.20
-9555.05
-9564.85
-9570.70
-
-5,8617
-5,8617
-5,8642
-5,8642
-5,8667
-5,8667
-5,8692
-5,8692
-5,8716
-5,8716
-
 163100
 163200
 163300
 163400
 163500
 
-11464.50
-11473.–
-11481.50
-11490.–
-11498.50
+11100.—
+11108.50
+11117.—
+11125.50
+11134.—
+11142.50
+11151.—
+11159.50
+11168.—
+11176.50
+11185.—
+11193.50
+11202.—
+11210.50
+11219.—
+11227.50
+11236.—
+11244.50
+11253.—
+11261.50
+11270.—
+11278.50
 
-7,0291
-7,0300
-7,0309
-7,0318
-7,0327
+6,8773
+6,8783
+6,8793
+6,8803
+6,8813
+6,8823
+6,8833
+6,8843
+6,8853
+6,8863
+6,8873
+6,8883
+6,8893
+6,8903
+6,8913
+6,8923
+6,8933
+6,8942
+6,8952
+6,8962
+6,8972
+6,8982
 
-9580.65
-9586.55
-9596.50
-9606.45
-9612.35
+9264.85
+9274.—
+9279.70
+9288.70
+9294.45
+9303.60
+9309.35
+9318.30
+9324.05
+9333.20
+9338.95
+9348.—
+9353.75
+9362.90
+9368.65
+9377.65
+9383.40
+9392.45
+9398.20
+9407.40
+9416.40
+9422.20
 
-5,8741
-5,8741
-5,8766
-5,8791
-5,8791
+5,7403
+5,7424
+5,7424
+5,7444
+5,7444
+5,7465
+5,7465
+5,7485
+5,7485
+5,7506
+5,7506
+5,7526
+5,7526
+5,7547
+5,7547
+5,7567
+5,7567
+5,7587
+5,7587
+5,7608
+5,7628
+5,7628
 
-1/2007
+163600
+163700
+163800
+
+11287.—
+11295.50
+11304.—
+
+6,8991
+6,9001
+6,9011
+
+9431.20
+9437.—
+9446.—
+
+5,7648
+5,7648
+5,7668
+
+1/2008
+
+141
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+142
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-163600
-163700
-163800
 163900
 164000
-
-11507.–
-11515.50
-11524.–
-11532.50
-11541.–
-
-7,0336
-7,0345
-7,0354
-7,0363
-7,0372
-
-9622.15
-9628.–
-9638.–
-9643.90
-9653.70
-
-5,8815
-5,8815
-5,8840
-5,8840
-5,8864
-
 164100
 164200
 164300
@@ -14435,51 +14518,6 @@ Gesamteinkommens
 164800
 164900
 165000
-
-11549.50
-11558.–
-11566.50
-11575.–
-11583.50
-11592.–
-11600.50
-11609.–
-11617.50
-11626.–
-
-7,0381
-7,0390
-7,0399
-7,0408
-7,0416
-7,0425
-7,0434
-7,0443
-7,0452
-7,0461
-
-9659.60
-9669.55
-9675.45
-9685.30
-9691.20
-9701.20
-9707.10
-9716.95
-9722.85
-9732.70
-
-5,8864
-5,8889
-5,8889
-5,8913
-5,8913
-5,8938
-5,8938
-5,8962
-5,8962
-5,8986
-
 165100
 165200
 165300
@@ -14491,53 +14529,119 @@ Gesamteinkommens
 165900
 166000
 
-11634.50
-11643.–
-11651.50
-11660.–
-11668.50
-11677.–
-11685.50
-11694.–
-11702.50
-11711.–
+11312.50
+11321.—
+11329.50
+11338.—
+11346.50
+11355.—
+11363.50
+11372.—
+11380.50
+11389.—
+11397.50
+11406.—
+11414.50
+11423.—
+11431.50
+11440.—
+11448.50
+11457.—
+11465.50
+11474.—
+11482.50
+11491.—
 
-7,0469
-7,0478
-7,0487
-7,0496
-7,0505
-7,0513
-7,0522
-7,0531
-7,0539
-7,0548
+6,9021
+6,9030
+6,9040
+6,9050
+6,9060
+6,9069
+6,9079
+6,9089
+6,9098
+6,9108
+6,9118
+6,9127
+6,9137
+6,9146
+6,9156
+6,9166
+6,9175
+6,9185
+6,9194
+6,9204
+6,9213
+6,9223
 
-9738.60
-9748.45
-9758.30
-9764.20
-9774.25
-9780.15
-9790.05
-9795.95
-9805.85
-9811.75
+9451.80
+9460.85
+9466.60
+9475.65
+9481.40
+9490.50
+9496.25
+9505.30
+9511.10
+9520.15
+9525.95
+9535.—
+9540.80
+9549.90
+9558.95
+9564.75
+9573.70
+9579.45
+9588.55
+9594.35
+9603.45
+9609.25
 
-5,8986
-5,9010
-5,9034
-5,9034
-5,9059
-5,9059
-5,9083
-5,9083
-5,9107
-5,9107
+5,7668
+5,7688
+5,7688
+5,7708
+5,7708
+5,7728
+5,7728
+5,7748
+5,7748
+5,7768
+5,7768
+5,7788
+5,7788
+5,7808
+5,7828
+5,7828
+5,7847
+5,7847
+5,7867
+5,7867
+5,7887
+5,7887
 
-1/2007
+166100
+166200
+166300
 
-139
+11499.50
+11508.—
+11516.50
+
+6,9232
+6,9242
+6,9251
+
+9618.20
+9624.—
+9633.10
+
+5,7906
+5,7906
+5,7926
+
+1/2008
 
 640.1
 
@@ -14545,31 +14649,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-140
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-166100
-166200
-166300
 166400
 166500
 166600
@@ -14577,51 +14679,6 @@ Gesamteinkommens
 166800
 166900
 167000
-
-11719.50
-11728.–
-11736.50
-11745.–
-11753.50
-11762.–
-11770.50
-11779.–
-11787.50
-11796.–
-
-7,0557
-7,0566
-7,0574
-7,0583
-7,0592
-7,0600
-7,0609
-7,0618
-7,0626
-7,0635
-
-9821.50
-9827.40
-9837.30
-9843.25
-9853.15
-9859.05
-9868.95
-9874.90
-9884.80
-9890.75
-
-5,9130
-5,9130
-5,9154
-5,9154
-5,9178
-5,9178
-5,9202
-5,9202
-5,9226
-5,9226
-
 167100
 167200
 167300
@@ -14632,138 +14689,161 @@ Gesamteinkommens
 167800
 167900
 168000
-
-11804.50
-11813.–
-11821.50
-11830.–
-11838.50
-11847.–
-11855.50
-11864.–
-11872.50
-11881.–
-
-7,0643
-7,0652
-7,0660
-7,0669
-7,0678
-7,0686
-7,0695
-7,0703
-7,0712
-7,0720
-
-9900.50
-9910.45
-9916.35
-9926.15
-9932.10
-9942.05
-9947.95
-9957.75
-9963.70
-9973.65
-
-5,9249
-5,9273
-5,9273
-5,9296
-5,9296
-5,9320
-5,9320
-5,9343
-5,9343
-5,9367
-
 168100
 168200
 168300
 168400
 168500
 
-11889.50
-11898.–
-11906.50
-11915.–
-11923.50
+11525.—
+11533.50
+11542.—
+11550.50
+11559.—
+11567.50
+11576.—
+11584.50
+11593.—
+11601.50
+11610.—
+11618.50
+11627.—
+11635.50
+11644.—
+11652.50
+11661.—
+11669.50
+11678.—
+11686.50
+11695.—
+11703.50
 
-7,0729
-7,0737
-7,0746
-7,0754
-7,0763
+6,9261
+6,9270
+6,9280
+6,9289
+6,9299
+6,9308
+6,9317
+6,9327
+6,9336
+6,9345
+6,9355
+6,9364
+6,9374
+6,9383
+6,9392
+6,9401
+6,9411
+6,9420
+6,9429
+6,9439
+6,9448
+6,9457
 
-9979.60
-9989.40
-9995.35
-10005.15
-10011.10
+9638.90
+9647.85
+9653.65
+9662.75
+9668.55
+9677.55
+9683.35
+9692.30
+9701.45
+9707.25
+9716.25
+9722.05
+9731.—
+9736.85
+9745.80
+9751.65
+9760.80
+9766.60
+9775.60
+9781.45
+9790.45
+9796.25
 
-5,9367
-5,9390
-5,9390
-5,9413
-5,9413
+5,7926
+5,7945
+5,7945
+5,7965
+5,7965
+5,7984
+5,7984
+5,8003
+5,8023
+5,8023
+5,8042
+5,8042
+5,8061
+5,8061
+5,8080
+5,8080
+5,8100
+5,8100
+5,8119
+5,8119
+5,8138
+5,8138
 
-1/2007
+168600
+168700
+168800
+
+11712.—
+11720.50
+11729.—
+
+6,9466
+6,9475
+6,9485
+
+9805.25
+9811.10
+9820.10
+
+5,8157
+5,8157
+5,8176
+
+1/2008
+
+143
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+144
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-168600
-168700
-168800
 168900
 169000
-
-11932.–
-11940.50
-11949.–
-11957.50
-11966.–
-
-7,0771
-7,0779
-7,0788
-7,0796
-7,0805
-
-10020.90
-10026.85
-10036.70
-10042.65
-10052.65
-
-5,9436
-5,9436
-5,9459
-5,9459
-5,9483
-
 169100
 169200
 169300
@@ -14774,51 +14854,6 @@ Gesamteinkommens
 169800
 169900
 170000
-
-11974.50
-11983.–
-11991.50
-12000.–
-12008.50
-12017.–
-12025.50
-12034.–
-12042.50
-12051.–
-
-7,0813
-7,0822
-7,0830
-7,0838
-7,0847
-7,0855
-7,0863
-7,0872
-7,0880
-7,0888
-
-10062.45
-10068.40
-10078.25
-10084.20
-10094.05
-10100.–
-10109.70
-10115.65
-10125.55
-10131.50
-
-5,9506
-5,9506
-5,9529
-5,9529
-5,9552
-5,9552
-5,9574
-5,9574
-5,9597
-5,9597
-
 170100
 170200
 170300
@@ -14830,53 +14865,119 @@ Gesamteinkommens
 170900
 171000
 
-12059.50
-12068.–
-12076.50
-12085.–
-12093.50
-12102.–
-12110.50
-12119.–
-12127.50
-12136.–
+11737.50
+11746.—
+11754.50
+11763.—
+11771.50
+11780.—
+11788.50
+11797.—
+11805.50
+11814.—
+11822.50
+11831.—
+11839.50
+11848.—
+11856.50
+11865.—
+11873.50
+11882.—
+11890.50
+11899.—
+11907.50
+11916.—
 
-7,0897
-7,0905
-7,0913
-7,0921
-7,0930
-7,0938
-7,0946
-7,0954
-7,0963
-7,0971
+6,9494
+6,9503
+6,9512
+6,9521
+6,9530
+6,9540
+6,9549
+6,9558
+6,9567
+6,9576
+6,9585
+6,9594
+6,9603
+6,9612
+6,9621
+6,9630
+6,9639
+6,9648
+6,9657
+6,9666
+6,9675
+6,9684
 
-10141.35
-10147.30
-10157.20
-10163.15
-10173.05
-10179.–
-10188.75
-10194.70
-10204.60
-10214.35
+9825.95
+9834.95
+9843.80
+9849.65
+9858.70
+9864.50
+9873.55
+9879.35
+9888.40
+9894.25
+9903.30
+9909.15
+9918.—
+9923.85
+9932.90
+9938.75
+9947.65
+9953.50
+9962.55
+9968.40
+9977.50
+9986.40
 
-5,9620
-5,9620
-5,9643
-5,9643
-5,9666
-5,9666
-5,9688
-5,9688
-5,9711
-5,9733
+5,8176
+5,8195
+5,8213
+5,8213
+5,8232
+5,8232
+5,8251
+5,8251
+5,8270
+5,8270
+5,8289
+5,8289
+5,8307
+5,8307
+5,8326
+5,8326
+5,8344
+5,8344
+5,8363
+5,8363
+5,8382
+5,8400
 
-1/2007
+171100
+171200
+171300
 
-141
+11924.50
+11933.—
+11941.50
+
+6,9693
+6,9702
+6,9711
+
+9992.25
+10001.15
+10007.—
+
+5,8400
+5,8418
+5,8418
+
+1/2008
 
 640.1
 
@@ -14884,31 +14985,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-142
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-171100
-171200
-171300
 171400
 171500
 171600
@@ -14916,51 +15015,6 @@ Gesamteinkommens
 171800
 171900
 172000
-
-12144.50
-12153.–
-12161.50
-12170.–
-12178.50
-12187.–
-12195.50
-12204.–
-12212.50
-12221.–
-
-7,0979
-7,0987
-7,0995
-7,1004
-7,1012
-7,1020
-7,1028
-7,1036
-7,1044
-7,1052
-
-10220.30
-10230.25
-10236.20
-10245.95
-10251.95
-10261.85
-10267.85
-10277.60
-10283.55
-10293.35
-
-5,9733
-5,9756
-5,9756
-5,9778
-5,9778
-5,9801
-5,9801
-5,9823
-5,9823
-5,9845
-
 172100
 172200
 172300
@@ -14971,138 +15025,161 @@ Gesamteinkommens
 172800
 172900
 173000
-
-12229.50
-12238.–
-12246.50
-12255.–
-12263.50
-12272.–
-12280.50
-12289.–
-12297.50
-12306.–
-
-7,1060
-7,1069
-7,1077
-7,1085
-7,1093
-7,1101
-7,1109
-7,1117
-7,1125
-7,1133
-
-10299.30
-10309.25
-10315.25
-10325.05
-10331.05
-10340.80
-10346.80
-10356.60
-10366.40
-10372.40
-
-5,9845
-5,9868
-5,9868
-5,9890
-5,9890
-5,9912
-5,9912
-5,9934
-5,9956
-5,9956
-
 173100
 173200
 173300
 173400
 173500
 
-12314.50
-12323.–
-12331.50
-12340.–
-12348.50
+11950.—
+11958.50
+11967.—
+11975.50
+11984.—
+11992.50
+12001.—
+12009.50
+12018.—
+12026.50
+12035.—
+12043.50
+12052.—
+12060.50
+12069.—
+12077.50
+12086.—
+12094.50
+12103.—
+12111.50
+12120.—
+12128.50
 
-7,1141
-7,1149
-7,1157
-7,1165
-7,1173
+6,9720
+6,9729
+6,9738
+6,9747
+6,9756
+6,9764
+6,9773
+6,9782
+6,9791
+6,9800
+6,9809
+6,9817
+6,9826
+6,9835
+6,9844
+6,9853
+6,9861
+6,9870
+6,9879
+6,9887
+6,9896
+6,9905
 
-10382.20
-10388.20
-10398.–
-10404.–
-10413.80
+10016.10
+10021.95
+10030.90
+10036.70
+10045.65
+10051.50
+10060.60
+10066.45
+10075.40
+10081.25
+10090.25
+10096.10
+10105.05
+10110.90
+10119.85
+10128.85
+10134.70
+10143.65
+10149.50
+10158.50
+10164.35
+10173.35
 
-5,9978
-5,9978
-6,0000
-6,0000
-6,0022
+5,8437
+5,8437
+5,8455
+5,8455
+5,8473
+5,8473
+5,8492
+5,8492
+5,8510
+5,8510
+5,8528
+5,8528
+5,8546
+5,8546
+5,8564
+5,8582
+5,8582
+5,8600
+5,8600
+5,8618
+5,8618
+5,8636
 
-1/2007
+173600
+173700
+173800
+
+12137.—
+12145.50
+12154.—
+
+6,9914
+6,9922
+6,9931
+
+10179.20
+10188.20
+10194.05
+
+5,8636
+5,8654
+5,8654
+
+1/2008
+
+145
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+146
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-173600
-173700
-173800
 173900
 174000
-
-12357.–
-12365.50
-12374.–
-12382.50
-12391.–
-
-7,1181
-7,1189
-7,1197
-7,1205
-7,1213
-
-10419.80
-10429.65
-10435.65
-10445.50
-10451.50
-
-6,0022
-6,0044
-6,0044
-6,0066
-6,0066
-
 174100
 174200
 174300
@@ -15113,51 +15190,6 @@ Gesamteinkommens
 174800
 174900
 175000
-
-12399.50
-12408.–
-12416.50
-12425.–
-12433.50
-12442.–
-12450.50
-12459.–
-12467.50
-12476.–
-
-7,1221
-7,1228
-7,1236
-7,1244
-7,1252
-7,1260
-7,1268
-7,1276
-7,1284
-7,1291
-
-10461.15
-10467.15
-10477.–
-10483.–
-10492.85
-10498.85
-10508.55
-10518.40
-10524.45
-10534.15
-
-6,0087
-6,0087
-6,0109
-6,0109
-6,0131
-6,0131
-6,0152
-6,0174
-6,0174
-6,0195
-
 175100
 175200
 175300
@@ -15169,53 +15201,119 @@ Gesamteinkommens
 175900
 176000
 
-12484.50
-12493.–
-12501.50
-12510.–
-12518.50
-12527.–
-12535.50
-12544.–
-12552.50
-12561.–
+12162.50
+12171.—
+12179.50
+12188.—
+12196.50
+12205.—
+12213.50
+12222.—
+12230.50
+12239.—
+12247.50
+12256.—
+12264.50
+12273.—
+12281.50
+12290.—
+12298.50
+12307.—
+12315.50
+12324.—
+12332.50
+12341.—
 
-7,1299
-7,1307
-7,1315
-7,1323
-7,1330
-7,1338
-7,1346
-7,1354
-7,1362
-7,1369
+6,9940
+6,9948
+6,9957
+6,9966
+6,9974
+6,9983
+6,9991
+7,0000
+7,0009
+7,0017
+7,0026
+7,0034
+7,0043
+7,0051
+7,0060
+7,0068
+7,0077
+7,0085
+7,0094
+7,0102
+7,0111
+7,0119
 
-10540.15
-10550.–
-10556.05
-10565.75
-10571.75
-10581.65
-10587.70
-10597.40
-10603.45
-10613.15
+10203.05
+10208.95
+10217.95
+10223.80
+10232.80
+10238.70
+10247.50
+10253.40
+10262.40
+10271.40
+10277.30
+10286.35
+10292.20
+10301.05
+10306.95
+10316.—
+10321.85
+10330.70
+10336.60
+10345.65
+10351.55
+10360.40
 
-6,0195
-6,0217
-6,0217
-6,0238
-6,0238
-6,0260
-6,0260
-6,0281
-6,0281
-6,0302
+5,8672
+5,8672
+5,8690
+5,8690
+5,8708
+5,8708
+5,8725
+5,8725
+5,8743
+5,8761
+5,8761
+5,8779
+5,8779
+5,8796
+5,8796
+5,8814
+5,8814
+5,8831
+5,8831
+5,8849
+5,8849
+5,8866
 
-1/2007
+176100
+176200
+176300
 
-143
+12349.50
+12358.—
+12366.50
+
+7,0128
+7,0136
+7,0145
+
+10366.30
+10375.20
+10381.05
+
+5,8866
+5,8883
+5,8883
+
+1/2008
 
 640.1
 
@@ -15223,31 +15321,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-144
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-176100
-176200
-176300
 176400
 176500
 176600
@@ -15255,51 +15351,6 @@ Gesamteinkommens
 176800
 176900
 177000
-
-12569.50
-12578.–
-12586.50
-12595.–
-12603.50
-12612.–
-12620.50
-12629.–
-12637.50
-12646.–
-
-7,1377
-7,1385
-7,1393
-7,1400
-7,1408
-7,1416
-7,1423
-7,1431
-7,1439
-7,1446
-
-10619.20
-10629.10
-10635.10
-10644.85
-10650.90
-10660.65
-10670.40
-10676.40
-10686.20
-10692.20
-
-6,0302
-6,0324
-6,0324
-6,0345
-6,0345
-6,0366
-6,0387
-6,0387
-6,0408
-6,0408
-
 177100
 177200
 177300
@@ -15310,138 +15361,161 @@ Gesamteinkommens
 177800
 177900
 178000
-
-12654.50
-12663.–
-12671.50
-12680.–
-12688.50
-12697.–
-12705.50
-12714.–
-12722.50
-12731.–
-
-7,1454
-7,1462
-7,1469
-7,1477
-7,1485
-7,1492
-7,1500
-7,1507
-7,1515
-7,1522
-
-10702.–
-10708.–
-10717.80
-10723.85
-10733.60
-10739.65
-10749.45
-10755.50
-10765.25
-10771.30
-
-6,0429
-6,0429
-6,0450
-6,0450
-6,0471
-6,0471
-6,0492
-6,0492
-6,0513
-6,0513
-
 178100
 178200
 178300
 178400
 178500
 
-12739.50
-12748.–
-12756.50
-12765.–
-12773.50
+12375.—
+12383.50
+12392.—
+12400.50
+12409.—
+12417.50
+12426.—
+12434.50
+12443.—
+12451.50
+12460.—
+12468.50
+12477.—
+12485.50
+12494.—
+12502.50
+12511.—
+12519.50
+12528.—
+12536.50
+12545.—
+12553.50
 
-7,1530
-7,1538
-7,1545
-7,1553
-7,1560
+7,0153
+7,0161
+7,0170
+7,0178
+7,0187
+7,0195
+7,0203
+7,0212
+7,0220
+7,0228
+7,0237
+7,0245
+7,0253
+7,0262
+7,0270
+7,0278
+7,0287
+7,0295
+7,0303
+7,0311
+7,0320
+7,0328
 
-10781.10
-10787.15
-10796.80
-10802.85
-10812.65
+10390.15
+10396.05
+10404.90
+10413.80
+10419.70
+10428.80
+10434.70
+10443.60
+10449.50
+10458.40
+10464.30
+10473.20
+10479.10
+10488.05
+10493.95
+10502.85
+10508.75
+10517.70
+10523.60
+10532.55
+10538.45
+10547.40
 
-6,0534
-6,0534
-6,0554
-6,0554
-6,0575
+5,8901
+5,8901
+5,8918
+5,8935
+5,8935
+5,8953
+5,8953
+5,8970
+5,8970
+5,8987
+5,8987
+5,9004
+5,9004
+5,9021
+5,9021
+5,9038
+5,9038
+5,9055
+5,9055
+5,9072
+5,9072
+5,9089
 
-1/2007
+178600
+178700
+178800
+
+12562.—
+12570.50
+12579.—
+
+7,0336
+7,0344
+7,0352
+
+10556.35
+10562.25
+10571.20
+
+5,9106
+5,9106
+5,9123
+
+1/2008
+
+147
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+148
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-178600
-178700
-178800
 178900
 179000
-
-12782.–
-12790.50
-12799.–
-12807.50
-12816.–
-
-7,1568
-7,1575
-7,1583
-7,1590
-7,1598
-
-10822.45
-10828.50
-10838.15
-10844.20
-10854.–
-
-6,0596
-6,0596
-6,0616
-6,0616
-6,0637
-
 179100
 179200
 179300
@@ -15452,51 +15526,6 @@ Gesamteinkommens
 179800
 179900
 180000
-
-12824.50
-12833.–
-12841.50
-12850.–
-12858.50
-12867.–
-12875.50
-12884.–
-12892.50
-12901.–
-
-7,1605
-7,1613
-7,1620
-7,1628
-7,1635
-7,1643
-7,1650
-7,1657
-7,1665
-7,1672
-
-10860.10
-10869.75
-10875.80
-10885.65
-10891.70
-10901.35
-10907.45
-10917.30
-10923.35
-10933.–
-
-6,0637
-6,0657
-6,0657
-6,0678
-6,0678
-6,0698
-6,0698
-6,0719
-6,0719
-6,0739
-
 180100
 180200
 180300
@@ -15508,53 +15537,119 @@ Gesamteinkommens
 180900
 181000
 
-12909.50
-12918.–
-12926.50
-12935.–
-12943.50
-12952.–
-12960.50
-12969.–
-12977.50
-12986.–
+12587.50
+12596.—
+12604.50
+12613.—
+12621.50
+12630.—
+12638.50
+12647.—
+12655.50
+12664.—
+12672.50
+12681.—
+12689.50
+12698.—
+12706.50
+12715.—
+12723.50
+12732.—
+12740.50
+12749.—
+12757.50
+12766.—
 
-7,1680
-7,1687
-7,1694
-7,1702
-7,1709
-7,1717
-7,1724
-7,1731
-7,1739
-7,1746
+7,0361
+7,0369
+7,0377
+7,0385
+7,0393
+7,0401
+7,0409
+7,0418
+7,0426
+7,0434
+7,0442
+7,0450
+7,0458
+7,0466
+7,0474
+7,0482
+7,0490
+7,0498
+7,0506
+7,0514
+7,0522
+7,0530
 
-10939.10
-10948.75
-10954.85
-10964.70
-10974.40
-10980.50
-10990.15
-10996.25
-11005.95
-11012.05
+10577.10
+10586.05
+10591.95
+10600.95
+10606.85
+10615.80
+10621.75
+10630.50
+10636.45
+10645.40
+10651.35
+10660.30
+10666.25
+10675.25
+10681.15
+10689.95
+10698.95
+10704.90
+10714.60
+10720.55
+10730.45
+10736.40
 
-6,0739
-6,0759
-6,0759
-6,0780
-6,0800
-6,0800
-6,0820
-6,0820
-6,0840
-6,0840
+5,9123
+5,9140
+5,9140
+5,9157
+5,9157
+5,9174
+5,9174
+5,9190
+5,9190
+5,9207
+5,9207
+5,9224
+5,9224
+5,9241
+5,9241
+5,9257
+5,9274
+5,9274
+5,9295
+5,9295
+5,9317
+5,9317
 
-1/2007
+181100
+181200
+181300
 
-145
+12774.50
+12783.—
+12791.50
+
+7,0538
+7,0546
+7,0554
+
+10746.30
+10752.25
+10762.15
+
+5,9339
+5,9339
+5,9361
+
+1/2008
 
 640.1
 
@@ -15562,31 +15657,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-146
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-181100
-181200
-181300
 181400
 181500
 181600
@@ -15594,51 +15687,6 @@ Gesamteinkommens
 181800
 181900
 182000
-
-12994.50
-13003.–
-13011.50
-13020.–
-13028.50
-13037.–
-13045.50
-13054.–
-13062.50
-13071.–
-
-7,1753
-7,1760
-7,1768
-7,1775
-7,1782
-7,1790
-7,1797
-7,1804
-7,1811
-7,1819
-
-11021.75
-11027.85
-11037.75
-11043.80
-11053.55
-11059.60
-11069.35
-11075.45
-11085.–
-11091.10
-
-6,0860
-6,0860
-6,0881
-6,0881
-6,0901
-6,0901
-6,0921
-6,0921
-6,0940
-6,0940
-
 182100
 182200
 182300
@@ -15649,138 +15697,161 @@ Gesamteinkommens
 182800
 182900
 183000
-
-13079.50
-13088.–
-13096.50
-13105.–
-13113.50
-13122.–
-13130.50
-13139.–
-13147.50
-13156.–
-
-7,1826
-7,1833
-7,1840
-7,1848
-7,1855
-7,1862
-7,1869
-7,1876
-7,1884
-7,1891
-
-11100.80
-11106.90
-11116.65
-11126.40
-11132.50
-11142.25
-11148.35
-11158.10
-11164.20
-11173.80
-
-6,0960
-6,0960
-6,0980
-6,1000
-6,1000
-6,1020
-6,1020
-6,1040
-6,1040
-6,1059
-
 183100
 183200
 183300
 183400
 183500
 
-13164.50
-13173.–
-13181.50
-13190.–
-13198.50
+12800.—
+12808.50
+12817.—
+12825.50
+12834.—
+12842.50
+12851.—
+12859.50
+12868.—
+12876.50
+12885.—
+12893.50
+12902.—
+12910.50
+12919.—
+12927.50
+12936.—
+12944.50
+12953.—
+12961.50
+12970.—
+12978.50
 
-7,1898
-7,1905
-7,1912
-7,1919
-7,1926
+7,0562
+7,0570
+7,0578
+7,0586
+7,0594
+7,0602
+7,0610
+7,0618
+7,0626
+7,0634
+7,0641
+7,0649
+7,0657
+7,0665
+7,0673
+7,0681
+7,0689
+7,0696
+7,0704
+7,0712
+7,0720
+7,0728
 
-11179.90
-11189.65
-11195.80
-11205.35
-11211.50
+10768.10
+10777.85
+10783.75
+10793.70
+10799.65
+10809.40
+10815.35
+10825.30
+10831.25
+10841.—
+10851.—
+10856.95
+10866.70
+10872.65
+10882.45
+10888.40
+10898.20
+10904.15
+10914.15
+10920.10
+10929.90
+10935.85
 
-6,1059
-6,1079
-6,1079
-6,1098
-6,1098
+5,9361
+5,9382
+5,9382
+5,9404
+5,9404
+5,9425
+5,9425
+5,9447
+5,9447
+5,9468
+5,9490
+5,9490
+5,9511
+5,9511
+5,9532
+5,9532
+5,9553
+5,9553
+5,9575
+5,9575
+5,9596
+5,9596
 
-1/2007
+183600
+183700
+183800
+
+12987.—
+12995.50
+13004.—
+
+7,0735
+7,0743
+7,0751
+
+10945.70
+10951.65
+10961.45
+
+5,9617
+5,9617
+5,9638
+
+1/2008
+
+149
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+150
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-183600
-183700
-183800
 183900
 184000
-
-13207.–
-13215.50
-13224.–
-13232.50
-13241.–
-
-7,1934
-7,1941
-7,1948
-7,1955
-7,1962
-
-11221.25
-11227.40
-11237.15
-11243.30
-11252.90
-
-6,1118
-6,1118
-6,1138
-6,1138
-6,1157
-
 184100
 184200
 184300
@@ -15791,51 +15862,6 @@ Gesamteinkommens
 184800
 184900
 185000
-
-13249.50
-13258.–
-13266.50
-13275.–
-13283.50
-13292.–
-13300.50
-13309.–
-13317.50
-13326.–
-
-7,1969
-7,1976
-7,1983
-7,1990
-7,1997
-7,2004
-7,2011
-7,2018
-7,2025
-7,2032
-
-11259.–
-11268.60
-11278.40
-11284.55
-11294.15
-11300.30
-11310.10
-11316.25
-11325.85
-11332.–
-
-6,1157
-6,1176
-6,1196
-6,1196
-6,1215
-6,1215
-6,1235
-6,1235
-6,1254
-6,1254
-
 185100
 185200
 185300
@@ -15847,53 +15873,119 @@ Gesamteinkommens
 185900
 186000
 
-13334.50
-13343.–
-13351.50
-13360.–
-13368.50
-13377.–
-13385.50
-13394.–
-13402.50
-13411.–
+13012.50
+13021.—
+13029.50
+13038.—
+13046.50
+13055.—
+13063.50
+13072.—
+13080.50
+13089.—
+13097.50
+13106.—
+13114.50
+13123.—
+13131.50
+13140.—
+13148.50
+13157.—
+13165.50
+13174.—
+13182.50
+13191.—
 
-7,2039
-7,2046
-7,2053
-7,2060
-7,2067
-7,2074
-7,2081
-7,2088
-7,2095
-7,2102
+7,0759
+7,0766
+7,0774
+7,0782
+7,0789
+7,0797
+7,0805
+7,0813
+7,0820
+7,0828
+7,0836
+7,0843
+7,0851
+7,0859
+7,0866
+7,0874
+7,0881
+7,0889
+7,0897
+7,0904
+7,0912
+7,0919
 
-11341.65
-11347.75
-11357.40
-11363.55
-11373.20
-11379.30
-11389.15
-11395.30
-11404.95
-11411.10
+10967.45
+10977.25
+10983.20
+10993.05
+11002.90
+11008.85
+11018.70
+11024.70
+11034.55
+11040.50
+11050.35
+11056.35
+11066.—
+11072.—
+11081.85
+11087.85
+11097.70
+11103.70
+11113.40
+11119.40
+11129.30
+11135.25
 
-6,1273
-6,1273
-6,1292
-6,1292
-6,1311
-6,1311
-6,1331
-6,1331
-6,1350
-6,1350
+5,9638
+5,9659
+5,9659
+5,9680
+5,9701
+5,9701
+5,9722
+5,9722
+5,9743
+5,9743
+5,9764
+5,9764
+5,9784
+5,9784
+5,9805
+5,9805
+5,9826
+5,9826
+5,9846
+5,9846
+5,9867
+5,9867
 
-1/2007
+186100
+186200
+186300
 
-147
+13199.50
+13208.—
+13216.50
+
+7,0927
+7,0934
+7,0942
+
+11145.15
+11154.85
+11160.85
+
+5,9888
+5,9908
+5,9908
+
+1/2008
 
 640.1
 
@@ -15901,31 +15993,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-148
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-186100
-186200
-186300
 186400
 186500
 186600
@@ -15933,51 +16023,6 @@ Gesamteinkommens
 186800
 186900
 187000
-
-13419.50
-13428.–
-13436.50
-13445.–
-13453.50
-13462.–
-13470.50
-13479.–
-13487.50
-13496.–
-
-7,2109
-7,2116
-7,2123
-7,2130
-7,2137
-7,2144
-7,2151
-7,2157
-7,2164
-7,2171
-
-11420.75
-11430.45
-11436.60
-11446.25
-11452.40
-11462.10
-11468.25
-11477.95
-11484.05
-11493.60
-
-6,1369
-6,1388
-6,1388
-6,1407
-6,1407
-6,1426
-6,1426
-6,1445
-6,1445
-6,1463
-
 187100
 187200
 187300
@@ -15988,138 +16033,161 @@ Gesamteinkommens
 187800
 187900
 188000
-
-13504.50
-13513.–
-13521.50
-13530.–
-13538.50
-13547.–
-13555.50
-13564.–
-13572.50
-13581.–
-
-7,2178
-7,2185
-7,2192
-7,2199
-7,2205
-7,2212
-7,2219
-7,2226
-7,2233
-7,2239
-
-11499.75
-11509.45
-11515.60
-11525.30
-11531.45
-11541.15
-11547.30
-11556.85
-11563.–
-11572.70
-
-6,1463
-6,1482
-6,1482
-6,1501
-6,1501
-6,1520
-6,1520
-6,1538
-6,1538
-6,1557
-
 188100
 188200
 188300
 188400
 188500
 
-13589.50
-13598.–
-13606.50
-13615.–
-13623.50
+13225.—
+13233.50
+13242.—
+13250.50
+13259.—
+13267.50
+13276.—
+13284.50
+13293.—
+13301.50
+13310.—
+13318.50
+13327.—
+13335.50
+13344.—
+13352.50
+13361.—
+13369.50
+13378.—
+13386.50
+13395.—
+13403.50
 
-7,2246
-7,2253
-7,2260
-7,2266
-7,2273
+7,0950
+7,0957
+7,0965
+7,0972
+7,0980
+7,0987
+7,0995
+7,1002
+7,1010
+7,1017
+7,1025
+7,1032
+7,1039
+7,1047
+7,1054
+7,1062
+7,1069
+7,1077
+7,1084
+7,1091
+7,1099
+7,1106
 
-11582.45
-11588.60
-11598.15
-11604.30
-11614.05
+11170.75
+11176.75
+11186.50
+11192.50
+11202.20
+11208.20
+11218.15
+11224.15
+11233.85
+11239.85
+11249.60
+11255.65
+11265.55
+11271.55
+11281.35
+11287.35
+11297.10
+11306.90
+11312.90
+11322.65
+11328.70
+11338.45
 
-6,1576
-6,1576
-6,1594
-6,1594
-6,1613
+5,9929
+5,9929
+5,9949
+5,9949
+5,9969
+5,9969
+5,9990
+5,9990
+6,0010
+6,0010
+6,0030
+6,0030
+6,0051
+6,0051
+6,0071
+6,0071
+6,0091
+6,0111
+6,0111
+6,0131
+6,0131
+6,0151
 
-1/2007
+188600
+188700
+188800
+
+13412.—
+13420.50
+13429.—
+
+7,1113
+7,1121
+7,1128
+
+11344.50
+11354.25
+11360.30
+
+6,0151
+6,0171
+6,0171
+
+1/2008
+
+151
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+152
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-188600
-188700
-188800
 188900
 189000
-
-13632.–
-13640.50
-13649.–
-13657.50
-13666.–
-
-7,2280
-7,2287
-7,2293
-7,2300
-7,2307
-
-11620.20
-11629.75
-11635.95
-11645.70
-11651.85
-
-6,1613
-6,1631
-6,1631
-6,1650
-6,1650
-
 189100
 189200
 189300
@@ -16130,51 +16198,6 @@ Gesamteinkommens
 189800
 189900
 190000
-
-13674.50
-13683.–
-13691.50
-13700.–
-13708.50
-13717.–
-13725.50
-13734.–
-13742.50
-13751.–
-
-7,2314
-7,2320
-7,2327
-7,2334
-7,2340
-7,2347
-7,2354
-7,2360
-7,2367
-7,2374
-
-11661.40
-11667.60
-11677.35
-11683.50
-11693.10
-11699.25
-11708.85
-11715.05
-11724.80
-11734.40
-
-6,1668
-6,1668
-6,1687
-6,1687
-6,1705
-6,1705
-6,1723
-6,1723
-6,1742
-6,1760
-
 190100
 190200
 190300
@@ -16186,53 +16209,119 @@ Gesamteinkommens
 190900
 191000
 
-13759.50
-13768.–
-13776.50
-13785.–
-13793.50
-13802.–
-13810.50
-13819.–
-13827.50
-13836.–
+13437.50
+13446.—
+13454.50
+13463.—
+13471.50
+13480.—
+13488.50
+13497.—
+13505.50
+13514.—
+13522.50
+13531.—
+13539.50
+13548.—
+13556.50
+13565.—
+13573.50
+13582.—
+13590.50
+13599.—
+13607.50
+13616.—
 
-7,2380
-7,2387
-7,2394
-7,2400
-7,2407
-7,2413
-7,2420
-7,2427
-7,2433
-7,2440
+7,1136
+7,1143
+7,1150
+7,1158
+7,1165
+7,1172
+7,1179
+7,1187
+7,1194
+7,1201
+7,1209
+7,1216
+7,1223
+7,1230
+7,1238
+7,1245
+7,1252
+7,1259
+7,1266
+7,1274
+7,1281
+7,1288
 
-11740.60
-11750.20
-11756.35
-11765.95
-11772.15
-11781.95
-11788.10
-11797.75
-11803.90
-11813.55
+11370.10
+11376.10
+11385.90
+11391.90
+11401.75
+11407.75
+11417.55
+11423.60
+11433.40
+11439.45
+11449.05
+11458.90
+11464.95
+11474.75
+11480.80
+11490.45
+11496.50
+11506.35
+11512.35
+11522.05
+11528.05
+11537.95
 
-6,1760
-6,1778
-6,1778
-6,1796
-6,1796
-6,1815
-6,1815
-6,1833
-6,1833
-6,1851
+6,0191
+6,0191
+6,0211
+6,0211
+6,0231
+6,0231
+6,0251
+6,0251
+6,0271
+6,0271
+6,0290
+6,0310
+6,0310
+6,0330
+6,0330
+6,0349
+6,0349
+6,0369
+6,0369
+6,0388
+6,0388
+6,0408
 
-1/2007
+191100
+191200
+191300
 
-149
+13624.50
+13633.—
+13641.50
+
+7,1295
+7,1302
+7,1309
+
+11543.95
+11553.65
+11559.70
+
+6,0408
+6,0427
+6,0427
+
+1/2008
 
 640.1
 
@@ -16240,31 +16329,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-150
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-191100
-191200
-191300
 191400
 191500
 191600
@@ -16272,51 +16359,6 @@ Gesamteinkommens
 191800
 191900
 192000
-
-13844.50
-13853.–
-13861.50
-13870.–
-13878.50
-13887.–
-13895.50
-13904.–
-13912.50
-13921.–
-
-7,2446
-7,2453
-7,2459
-7,2466
-7,2473
-7,2479
-7,2486
-7,2492
-7,2499
-7,2505
-
-11819.75
-11829.35
-11835.55
-11845.15
-11851.35
-11861.–
-11867.20
-11876.85
-11886.50
-11892.65
-
-6,1851
-6,1869
-6,1869
-6,1887
-6,1887
-6,1905
-6,1905
-6,1923
-6,1941
-6,1941
-
 192100
 192200
 192300
@@ -16327,138 +16369,161 @@ Gesamteinkommens
 192800
 192900
 193000
-
-13929.50
-13938.–
-13946.50
-13955.–
-13963.50
-13972.–
-13980.50
-13989.–
-13997.50
-14006.–
-
-7,2512
-7,2518
-7,2525
-7,2531
-7,2538
-7,2544
-7,2551
-7,2557
-7,2564
-7,2570
-
-11902.15
-11908.35
-11918.–
-11924.20
-11933.85
-11940.05
-11949.70
-11955.90
-11965.60
-11971.80
-
-6,1958
-6,1958
-6,1976
-6,1976
-6,1994
-6,1994
-6,2012
-6,2012
-6,2030
-6,2030
-
 193100
 193200
 193300
 193400
 193500
 
-14014.50
-14023.–
-14031.50
-14040.–
-14048.50
+13650.—
+13658.50
+13667.—
+13675.50
+13684.—
+13692.50
+13701.—
+13709.50
+13718.—
+13726.50
+13735.—
+13743.50
+13752.—
+13760.50
+13769.—
+13777.50
+13786.—
+13794.50
+13803.—
+13811.50
+13820.—
+13828.50
 
-7,2576
-7,2583
-7,2589
-7,2596
-7,2602
+7,1317
+7,1324
+7,1331
+7,1338
+7,1345
+7,1352
+7,1359
+7,1366
+7,1374
+7,1381
+7,1388
+7,1395
+7,1402
+7,1409
+7,1416
+7,1423
+7,1430
+7,1437
+7,1444
+7,1451
+7,1458
+7,1465
 
-11981.30
-11987.50
-11997.15
-12003.35
-12013.05
+11569.55
+11575.60
+11585.30
+11591.35
+11601.20
+11610.90
+11616.95
+11626.65
+11632.70
+11642.40
+11648.45
+11658.40
+11664.45
+11674.15
+11680.20
+11689.95
+11696.—
+11705.70
+11711.80
+11721.50
+11727.60
+11737.30
 
-6,2047
-6,2047
-6,2065
-6,2065
-6,2083
+6,0447
+6,0447
+6,0466
+6,0466
+6,0486
+6,0505
+6,0505
+6,0524
+6,0524
+6,0543
+6,0543
+6,0563
+6,0563
+6,0582
+6,0582
+6,0601
+6,0601
+6,0620
+6,0620
+6,0639
+6,0639
+6,0658
 
-1/2007
+193600
+193700
+193800
+
+13837.—
+13845.50
+13854.—
+
+7,1472
+7,1479
+7,1486
+
+11743.40
+11753.15
+11762.90
+
+6,0658
+6,0677
+6,0696
+
+1/2008
+
+153
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+154
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-193600
-193700
-193800
 193900
 194000
-
-14057.–
-14065.50
-14074.–
-14082.50
-14091.–
-
-7,2608
-7,2615
-7,2621
-7,2628
-7,2634
-
-12019.25
-12028.75
-12038.45
-12044.70
-12054.20
-
-6,2083
-6,2100
-6,2118
-6,2118
-6,2135
-
 194100
 194200
 194300
@@ -16469,51 +16534,6 @@ Gesamteinkommens
 194800
 194900
 195000
-
-14099.50
-14108.–
-14116.50
-14125.–
-14133.50
-14142.–
-14150.50
-14159.–
-14167.50
-14176.–
-
-7,2640
-7,2647
-7,2653
-7,2659
-7,2666
-7,2672
-7,2678
-7,2685
-7,2691
-7,2697
-
-12060.40
-12070.10
-12076.35
-12085.85
-12092.05
-12101.80
-12108.–
-12117.55
-12123.75
-12133.30
-
-6,2135
-6,2153
-6,2153
-6,2170
-6,2170
-6,2188
-6,2188
-6,2205
-6,2205
-6,2222
-
 195100
 195200
 195300
@@ -16525,53 +16545,119 @@ Gesamteinkommens
 195900
 196000
 
-14184.50
-14193.–
-14201.50
-14210.–
-14218.50
-14227.–
-14235.50
-14244.–
-14252.50
-14261.–
+13862.50
+13871.—
+13879.50
+13888.—
+13896.50
+13905.—
+13913.50
+13922.—
+13930.50
+13939.—
+13947.50
+13956.—
+13964.50
+13973.—
+13981.50
+13990.—
+13998.50
+14007.—
+14015.50
+14024.—
+14032.50
+14041.—
 
-7,2704
-7,2710
-7,2716
-7,2723
-7,2729
-7,2735
-7,2741
-7,2748
-7,2754
-7,2760
+7,1493
+7,1500
+7,1507
+7,1514
+7,1521
+7,1528
+7,1535
+7,1542
+7,1549
+7,1555
+7,1562
+7,1569
+7,1576
+7,1583
+7,1590
+7,1597
+7,1604
+7,1610
+7,1617
+7,1624
+7,1631
+7,1638
 
-12139.50
-12149.25
-12155.45
-12165.–
-12171.25
-12180.80
-12190.35
-12196.60
-12206.15
-12212.35
+11768.95
+11778.70
+11784.80
+11794.55
+11800.60
+11810.40
+11816.45
+11826.05
+11832.10
+11841.90
+11847.95
+11857.75
+11863.85
+11873.65
+11879.70
+11889.30
+11895.40
+11905.20
+11914.80
+11920.90
+11930.70
+11936.80
 
-6,2222
-6,2240
-6,2240
-6,2257
-6,2257
-6,2274
-6,2291
-6,2291
-6,2308
-6,2308
+6,0696
+6,0715
+6,0715
+6,0734
+6,0734
+6,0753
+6,0753
+6,0771
+6,0771
+6,0790
+6,0790
+6,0809
+6,0809
+6,0828
+6,0828
+6,0846
+6,0846
+6,0865
+6,0883
+6,0883
+6,0902
+6,0902
 
-1/2007
+196100
+196200
+196300
 
-151
+14049.50
+14058.—
+14066.50
+
+7,1645
+7,1651
+7,1658
+
+11946.60
+11952.70
+11962.35
+
+6,0921
+6,0921
+6,0939
+
+1/2008
 
 640.1
 
@@ -16579,31 +16665,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-152
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-196100
-196200
-196300
 196400
 196500
 196600
@@ -16611,51 +16695,6 @@ Gesamteinkommens
 196800
 196900
 197000
-
-14269.50
-14278.–
-14286.50
-14295.–
-14303.50
-14312.–
-14320.50
-14329.–
-14337.50
-14346.–
-
-7,2766
-7,2773
-7,2779
-7,2785
-7,2791
-7,2798
-7,2804
-7,2810
-7,2816
-7,2822
-
-12222.15
-12228.35
-12237.95
-12244.15
-12253.75
-12260.–
-12269.55
-12275.80
-12285.40
-12291.60
-
-6,2326
-6,2326
-6,2343
-6,2343
-6,2360
-6,2360
-6,2377
-6,2377
-6,2394
-6,2394
-
 197100
 197200
 197300
@@ -16666,138 +16705,161 @@ Gesamteinkommens
 197800
 197900
 198000
-
-14354.50
-14363.–
-14371.50
-14380.–
-14388.50
-14397.–
-14405.50
-14414.–
-14422.50
-14431.–
-
-7,2829
-7,2835
-7,2841
-7,2847
-7,2853
-7,2859
-7,2865
-7,2872
-7,2878
-7,2884
-
-12301.20
-12307.45
-12317.05
-12323.30
-12332.90
-12342.50
-12348.75
-12358.15
-12364.40
-12374.–
-
-6,2411
-6,2411
-6,2428
-6,2428
-6,2445
-6,2462
-6,2462
-6,2478
-6,2478
-6,2495
-
 198100
 198200
 198300
 198400
 198500
 
-14439.50
-14448.–
-14456.50
-14465.–
-14473.50
+14075.—
+14083.50
+14092.—
+14100.50
+14109.—
+14117.50
+14126.—
+14134.50
+14143.—
+14151.50
+14160.—
+14168.50
+14177.—
+14185.50
+14194.—
+14202.50
+14211.—
+14219.50
+14228.—
+14236.50
+14245.—
+14253.50
 
-7,2890
-7,2896
-7,2902
-7,2908
-7,2914
+7,1665
+7,1672
+7,1679
+7,1685
+7,1692
+7,1699
+7,1706
+7,1712
+7,1719
+7,1726
+7,1733
+7,1739
+7,1746
+7,1753
+7,1759
+7,1766
+7,1773
+7,1779
+7,1786
+7,1793
+7,1799
+7,1806
 
-12380.25
-12389.90
-12396.15
-12405.75
-12412.–
+11968.40
+11978.05
+11984.15
+11994.—
+12000.10
+12009.70
+12015.80
+12025.65
+12031.75
+12041.40
+12047.50
+12057.20
+12066.85
+12072.95
+12082.60
+12088.70
+12098.60
+12104.70
+12114.40
+12120.50
+12130.20
+12136.30
 
-6,2495
-6,2512
-6,2512
-6,2529
-6,2529
+6,0939
+6,0957
+6,0957
+6,0976
+6,0976
+6,0994
+6,0994
+6,1013
+6,1013
+6,1031
+6,1031
+6,1049
+6,1067
+6,1067
+6,1085
+6,1085
+6,1104
+6,1104
+6,1122
+6,1122
+6,1140
+6,1140
 
-1/2007
+198600
+198700
+198800
+
+14262.—
+14270.50
+14279.—
+
+7,1813
+7,1819
+7,1826
+
+12146.—
+12152.10
+12161.80
+
+6,1158
+6,1158
+6,1176
+
+1/2008
+
+155
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+156
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-198600
-198700
-198800
 198900
 199000
-
-14482.–
-14490.50
-14499.–
-14507.50
-14516.–
-
-7,2920
-7,2927
-7,2933
-7,2939
-7,2945
-
-12421.45
-12427.70
-12437.35
-12443.60
-12453.20
-
-6,2545
-6,2545
-6,2562
-6,2562
-6,2579
-
 199100
 199200
 199300
@@ -16808,51 +16870,6 @@ Gesamteinkommens
 199800
 199900
 200000
-
-14524.50
-14533.–
-14541.50
-14550.–
-14558.50
-14567.–
-14575.50
-14584.–
-14592.50
-14601.–
-
-7,2951
-7,2957
-7,2963
-7,2969
-7,2975
-7,2981
-7,2987
-7,2993
-7,2999
-7,3005
-
-12459.50
-12468.90
-12475.20
-12484.85
-12494.50
-12500.75
-12510.20
-12516.45
-12526.15
-12532.40
-
-6,2579
-6,2595
-6,2595
-6,2612
-6,2629
-6,2629
-6,2645
-6,2645
-6,2662
-6,2662
-
 200100
 200200
 200300
@@ -16864,53 +16881,119 @@ Gesamteinkommens
 200900
 201000
 
-14609.50
-14618.–
-14626.50
-14635.–
-14643.50
-14652.–
-14660.50
-14669.–
-14677.50
-14686.–
+14287.50
+14296.—
+14304.50
+14313.—
+14321.50
+14330.—
+14338.50
+14347.—
+14355.50
+14364.—
+14372.50
+14381.—
+14389.50
+14398.—
+14406.50
+14415.—
+14423.50
+14432.—
+14440.50
+14449.—
+14457.50
+14466.—
 
-7,3011
-7,3017
-7,3023
-7,3029
-7,3035
-7,3041
-7,3047
-7,3053
-7,3059
-7,3065
+7,1833
+7,1839
+7,1846
+7,1852
+7,1859
+7,1866
+7,1872
+7,1879
+7,1885
+7,1892
+7,1898
+7,1905
+7,1912
+7,1918
+7,1925
+7,1931
+7,1938
+7,1944
+7,1951
+7,1957
+7,1964
+7,1970
 
-12541.85
-12548.15
-12557.60
-12563.90
-12573.55
-12579.85
-12589.30
-12595.60
-12605.25
-12611.55
+12167.90
+12177.60
+12183.75
+12193.45
+12199.55
+12209.25
+12219.—
+12225.10
+12234.60
+12240.75
+12250.45
+12256.60
+12266.35
+12272.45
+12282.20
+12288.35
+12297.85
+12304.—
+12313.75
+12319.90
+12329.65
+12335.75
 
-6,2678
-6,2678
-6,2694
-6,2694
-6,2711
-6,2711
-6,2727
-6,2727
-6,2744
-6,2744
+6,1176
+6,1194
+6,1194
+6,1212
+6,1212
+6,1230
+6,1248
+6,1248
+6,1265
+6,1265
+6,1283
+6,1283
+6,1301
+6,1301
+6,1319
+6,1319
+6,1336
+6,1336
+6,1354
+6,1354
+6,1372
+6,1372
 
-1/2007
+201100
+201200
+201300
 
-153
+14474.50
+14483.—
+14491.50
+
+7,1977
+7,1983
+7,1990
+
+12345.35
+12351.45
+12361.25
+
+6,1389
+6,1389
+6,1407
+
+1/2008
 
 640.1
 
@@ -16918,31 +17001,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-154
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-201100
-201200
-201300
 201400
 201500
 201600
@@ -16950,51 +17031,6 @@ Gesamteinkommens
 201800
 201900
 202000
-
-14694.50
-14703.–
-14711.50
-14720.–
-14728.50
-14737.–
-14745.50
-14754.–
-14762.50
-14771.–
-
-7,3071
-7,3077
-7,3082
-7,3088
-7,3094
-7,3100
-7,3106
-7,3112
-7,3118
-7,3124
-
-12621.05
-12627.30
-12636.80
-12646.30
-12652.60
-12662.30
-12668.60
-12678.10
-12684.35
-12693.90
-
-6,2760
-6,2760
-6,2776
-6,2792
-6,2792
-6,2809
-6,2809
-6,2825
-6,2825
-6,2841
-
 202100
 202200
 202300
@@ -17005,138 +17041,161 @@ Gesamteinkommens
 202800
 202900
 203000
-
-14779.50
-14788.–
-14796.50
-14805.–
-14813.50
-14822.–
-14830.50
-14839.–
-14847.50
-14856.–
-
-7,3130
-7,3136
-7,3141
-7,3147
-7,3153
-7,3159
-7,3165
-7,3171
-7,3176
-7,3182
-
-12700.15
-12709.70
-12715.95
-12725.50
-12731.80
-12741.30
-12747.60
-12757.15
-12763.40
-12772.95
-
-6,2841
-6,2857
-6,2857
-6,2873
-6,2873
-6,2889
-6,2889
-6,2905
-6,2905
-6,2921
-
 203100
 203200
 203300
 203400
 203500
 
-14864.50
-14873.–
-14881.50
-14890.–
-14898.50
+14500.—
+14508.50
+14517.—
+14525.50
+14534.—
+14542.50
+14551.—
+14559.50
+14568.—
+14576.50
+14585.—
+14593.50
+14602.—
+14610.50
+14619.—
+14627.50
+14636.—
+14644.50
+14653.—
+14661.50
+14670.—
+14678.50
 
-7,3188
-7,3194
-7,3200
-7,3206
-7,3211
+7,1996
+7,2002
+7,2009
+7,2015
+7,2022
+7,2028
+7,2035
+7,2041
+7,2047
+7,2054
+7,2060
+7,2067
+7,2073
+7,2079
+7,2086
+7,2092
+7,2099
+7,2105
+7,2111
+7,2118
+7,2124
+7,2130
 
-12779.25
-12788.80
-12798.35
-12804.65
-12814.20
+12371.—
+12377.15
+12386.70
+12392.85
+12402.65
+12408.75
+12418.35
+12424.50
+12434.10
+12440.25
+12450.05
+12456.20
+12465.80
+12471.95
+12481.55
+12487.70
+12497.50
+12503.65
+12513.25
+12522.85
+12529.05
+12538.65
 
-6,2921
-6,2937
-6,2953
-6,2953
-6,2969
+6,1425
+6,1425
+6,1442
+6,1442
+6,1460
+6,1460
+6,1477
+6,1477
+6,1494
+6,1494
+6,1512
+6,1512
+6,1529
+6,1529
+6,1546
+6,1546
+6,1564
+6,1564
+6,1581
+6,1598
+6,1598
+6,1615
 
-1/2007
+203600
+203700
+203800
+
+14687.—
+14695.50
+14704.—
+
+7,2137
+7,2143
+7,2149
+
+12544.80
+12554.45
+12560.60
+
+6,1615
+6,1632
+6,1632
+
+1/2008
+
+157
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+158
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-203600
-203700
-203800
 203900
 204000
-
-14907.–
-14915.50
-14924.–
-14932.50
-14941.–
-
-7,3217
-7,3223
-7,3229
-7,3234
-7,3240
-
-12820.50
-12830.05
-12836.35
-12845.90
-12852.20
-
-6,2969
-6,2985
-6,2985
-6,3001
-6,3001
-
 204100
 204200
 204300
@@ -17147,51 +17206,6 @@ Gesamteinkommens
 204800
 204900
 205000
-
-14949.50
-14958.–
-14966.50
-14975.–
-14983.50
-14992.–
-15000.50
-15009.–
-15017.50
-15026.–
-
-7,3246
-7,3252
-7,3257
-7,3263
-7,3269
-7,3275
-7,3280
-7,3286
-7,3292
-7,3298
-
-12861.75
-12868.05
-12877.65
-12883.95
-12893.30
-12899.60
-12909.20
-12915.50
-12925.10
-12931.40
-
-6,3017
-6,3017
-6,3033
-6,3033
-6,3048
-6,3048
-6,3064
-6,3064
-6,3080
-6,3080
-
 205100
 205200
 205300
@@ -17203,53 +17217,119 @@ Gesamteinkommens
 205900
 206000
 
-15034.50
-15043.–
-15051.50
-15060.–
-15068.50
-15077.–
-15085.50
-15094.–
-15102.50
-15111.–
+14712.50
+14721.—
+14729.50
+14738.—
+14746.50
+14755.—
+14763.50
+14772.—
+14780.50
+14789.—
+14797.50
+14806.—
+14814.50
+14823.—
+14831.50
+14840.—
+14848.50
+14857.—
+14865.50
+14874.—
+14882.50
+14891.—
 
-7,3303
-7,3309
-7,3315
-7,3320
-7,3326
-7,3332
-7,3337
-7,3343
-7,3349
-7,3354
+7,2155
+7,2162
+7,2168
+7,2174
+7,2181
+7,2187
+7,2193
+7,2199
+7,2206
+7,2212
+7,2218
+7,2224
+7,2231
+7,2237
+7,2243
+7,2249
+7,2255
+7,2262
+7,2268
+7,2274
+7,2280
+7,2286
 
-12940.80
-12950.40
-12956.70
-12966.30
-12972.60
-12982.–
-12988.30
-12997.90
-13004.25
-13013.65
+12570.45
+12576.60
+12586.25
+12592.40
+12602.05
+12608.20
+12617.85
+12624.—
+12633.65
+12639.85
+12649.50
+12655.70
+12665.35
+12675.—
+12681.20
+12690.65
+12696.80
+12706.50
+12712.65
+12722.35
+12728.55
+12738.20
 
-6,3095
-6,3111
-6,3111
-6,3127
-6,3127
-6,3142
-6,3142
-6,3158
-6,3158
-6,3173
+6,1650
+6,1650
+6,1667
+6,1667
+6,1684
+6,1684
+6,1701
+6,1701
+6,1718
+6,1718
+6,1735
+6,1735
+6,1752
+6,1769
+6,1769
+6,1785
+6,1785
+6,1802
+6,1802
+6,1819
+6,1819
+6,1836
 
-1/2007
+206100
+206200
+206300
 
-155
+14899.50
+14908.—
+14916.50
+
+7,2293
+7,2299
+7,2305
+
+12744.40
+12754.10
+12760.25
+
+6,1836
+6,1853
+6,1853
+
+1/2008
 
 640.1
 
@@ -17257,31 +17337,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-156
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-206100
-206200
-206300
 206400
 206500
 206600
@@ -17289,51 +17367,6 @@ Gesamteinkommens
 206800
 206900
 207000
-
-15119.50
-15128.–
-15136.50
-15145.–
-15153.50
-15162.–
-15170.50
-15179.–
-15187.50
-15196.–
-
-7,3360
-7,3366
-7,3371
-7,3377
-7,3383
-7,3388
-7,3394
-7,3399
-7,3405
-7,3411
-
-13019.95
-13029.55
-13035.90
-13045.30
-13051.65
-13061.25
-13067.55
-13077.–
-13083.30
-13092.95
-
-6,3173
-6,3189
-6,3189
-6,3204
-6,3204
-6,3220
-6,3220
-6,3235
-6,3235
-6,3251
-
 207100
 207200
 207300
@@ -17344,138 +17377,161 @@ Gesamteinkommens
 207800
 207900
 208000
-
-15204.50
-15213.–
-15221.50
-15230.–
-15238.50
-15247.–
-15255.50
-15264.–
-15272.50
-15281.–
-
-7,3416
-7,3422
-7,3427
-7,3433
-7,3439
-7,3444
-7,3450
-7,3455
-7,3461
-7,3466
-
-13102.40
-13108.70
-13118.15
-13124.50
-13134.15
-13140.45
-13149.90
-13156.25
-13165.70
-13172.–
-
-6,3266
-6,3266
-6,3281
-6,3281
-6,3297
-6,3297
-6,3312
-6,3312
-6,3327
-6,3327
-
 208100
 208200
 208300
 208400
 208500
 
-15289.50
-15298.–
-15306.50
-15315.–
-15323.50
+14925.—
+14933.50
+14942.—
+14950.50
+14959.—
+14967.50
+14976.—
+14984.50
+14993.—
+15001.50
+15010.—
+15018.50
+15027.—
+15035.50
+15044.—
+15052.50
+15061.—
+15069.50
+15078.—
+15086.50
+15095.—
+15103.50
 
-7,3472
-7,3477
-7,3483
-7,3488
-7,3494
+7,2311
+7,2317
+7,2323
+7,2329
+7,2336
+7,2342
+7,2348
+7,2354
+7,2360
+7,2366
+7,2372
+7,2378
+7,2384
+7,2390
+7,2397
+7,2403
+7,2409
+7,2415
+7,2421
+7,2427
+7,2433
+7,2439
 
-13181.45
-13187.80
-13197.45
-13203.80
-13213.25
+12769.75
+12775.95
+12785.65
+12791.85
+12801.55
+12807.75
+12817.25
+12826.95
+12833.15
+12842.65
+12848.85
+12858.55
+12864.75
+12874.30
+12880.50
+12890.20
+12896.40
+12905.95
+12912.15
+12921.90
+12928.10
+12937.65
 
-6,3342
-6,3342
-6,3358
-6,3358
-6,3373
+6,1869
+6,1869
+6,1886
+6,1886
+6,1903
+6,1903
+6,1919
+6,1936
+6,1936
+6,1952
+6,1952
+6,1969
+6,1969
+6,1985
+6,1985
+6,2002
+6,2002
+6,2018
+6,2018
+6,2035
+6,2035
+6,2051
 
-1/2007
+208600
+208700
+208800
+
+15112.—
+15120.50
+15129.—
+
+7,2445
+7,2451
+7,2457
+
+12943.85
+12953.40
+12959.60
+
+6,2051
+6,2067
+6,2067
+
+1/2008
+
+159
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+160
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-208600
-208700
-208800
 208900
 209000
-
-15332.–
-15340.50
-15349.–
-15357.50
-15366.–
-
-7,3500
-7,3505
-7,3511
-7,3516
-7,3522
-
-13219.60
-13229.10
-13235.40
-13244.90
-13254.35
-
-6,3373
-6,3388
-6,3388
-6,3403
-6,3418
-
 209100
 209200
 209300
@@ -17486,51 +17542,6 @@ Gesamteinkommens
 209800
 209900
 210000
-
-15374.50
-15383.–
-15391.50
-15400.–
-15408.50
-15417.–
-15425.50
-15434.–
-15442.50
-15451.–
-
-7,3527
-7,3533
-7,3538
-7,3543
-7,3549
-7,3554
-7,3560
-7,3565
-7,3571
-7,3576
-
-13260.70
-13270.20
-13276.55
-13286.–
-13292.35
-13301.85
-13308.20
-13317.70
-13324.05
-13333.55
-
-6,3418
-6,3433
-6,3433
-6,3448
-6,3448
-6,3463
-6,3463
-6,3478
-6,3478
-6,3493
-
 210100
 210200
 210300
@@ -17542,53 +17553,119 @@ Gesamteinkommens
 210900
 211000
 
-15459.50
-15468.–
-15476.50
-15485.–
-15493.50
-15502.–
-15510.50
-15519.–
-15527.50
-15536.–
+15137.50
+15146.—
+15154.50
+15163.—
+15171.50
+15180.—
+15188.50
+15197.—
+15205.50
+15214.—
+15222.50
+15231.—
+15239.50
+15248.—
+15256.50
+15265.—
+15273.50
+15282.—
+15290.50
+15299.—
+15307.50
+15316.—
 
-7,3582
-7,3587
-7,3592
-7,3598
-7,3603
-7,3609
-7,3614
-7,3620
-7,3625
-7,3630
+7,2463
+7,2469
+7,2475
+7,2481
+7,2487
+7,2493
+7,2499
+7,2505
+7,2511
+7,2517
+7,2523
+7,2529
+7,2535
+7,2540
+7,2546
+7,2552
+7,2558
+7,2564
+7,2570
+7,2576
+7,2582
+7,2588
 
-13339.90
-13349.40
-13355.75
-13365.25
-13371.60
-13381.10
-13387.45
-13396.95
-13406.50
-13412.85
+12969.35
+12978.90
+12985.10
+12994.65
+13000.90
+13010.45
+13016.65
+13026.45
+13032.65
+13042.20
+13048.45
+13058.—
+13064.25
+13073.80
+13080.05
+13089.60
+13095.85
+13105.45
+13111.65
+13121.25
+13130.85
+13137.05
 
-6,3493
-6,3508
-6,3508
-6,3523
-6,3523
-6,3538
-6,3538
-6,3553
-6,3568
-6,3568
+6,2084
+6,2100
+6,2100
+6,2116
+6,2116
+6,2132
+6,2132
+6,2149
+6,2149
+6,2165
+6,2165
+6,2181
+6,2181
+6,2197
+6,2197
+6,2213
+6,2213
+6,2229
+6,2229
+6,2245
+6,2261
+6,2261
 
-1/2007
+211100
+211200
+211300
 
-157
+15324.50
+15333.—
+15341.50
+
+7,2594
+7,2599
+7,2605
+
+13146.65
+13152.90
+13162.50
+
+6,2277
+6,2277
+6,2293
+
+1/2008
 
 640.1
 
@@ -17596,31 +17673,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-158
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-211100
-211200
-211300
 211400
 211500
 211600
@@ -17628,51 +17703,6 @@ Gesamteinkommens
 211800
 211900
 212000
-
-15544.50
-15553.–
-15561.50
-15570.–
-15578.50
-15587.–
-15595.50
-15604.–
-15612.50
-15621.–
-
-7,3636
-7,3641
-7,3646
-7,3652
-7,3657
-7,3663
-7,3668
-7,3673
-7,3679
-7,3684
-
-13422.15
-13428.50
-13438.05
-13444.40
-13453.95
-13460.30
-13469.85
-13476.20
-13485.55
-13491.90
-
-6,3582
-6,3582
-6,3597
-6,3597
-6,3612
-6,3612
-6,3627
-6,3627
-6,3641
-6,3641
-
 212100
 212200
 212300
@@ -17683,138 +17713,161 @@ Gesamteinkommens
 212800
 212900
 213000
-
-15629.50
-15638.–
-15646.50
-15655.–
-15663.50
-15672.–
-15680.50
-15689.–
-15697.50
-15706.–
-
-7,3689
-7,3695
-7,3700
-7,3705
-7,3711
-7,3716
-7,3721
-7,3727
-7,3732
-7,3737
-
-13501.45
-13507.80
-13517.35
-13523.70
-13533.05
-13539.45
-13549.–
-13558.35
-13564.70
-13574.30
-
-6,3656
-6,3656
-6,3671
-6,3671
-6,3685
-6,3685
-6,3700
-6,3714
-6,3714
-6,3729
-
 213100
 213200
 213300
 213400
 213500
 
-15714.50
-15723.–
-15731.50
-15740.–
-15748.50
+15350.—
+15358.50
+15367.—
+15375.50
+15384.—
+15392.50
+15401.—
+15409.50
+15418.—
+15426.50
+15435.—
+15443.50
+15452.—
+15460.50
+15469.—
+15477.50
+15486.—
+15494.50
+15503.—
+15511.50
+15520.—
+15528.50
 
-7,3742
-7,3748
-7,3753
-7,3758
-7,3763
+7,2611
+7,2617
+7,2623
+7,2629
+7,2635
+7,2640
+7,2646
+7,2652
+7,2658
+7,2664
+7,2669
+7,2675
+7,2681
+7,2687
+7,2693
+7,2698
+7,2704
+7,2710
+7,2716
+7,2722
+7,2727
+7,2733
 
-13580.65
-13590.–
-13596.40
-13605.95
-13612.35
+13168.75
+13178.35
+13184.60
+13194.20
+13200.45
+13210.05
+13216.30
+13225.90
+13232.15
+13241.60
+13247.80
+13257.45
+13263.70
+13273.35
+13283.—
+13289.20
+13298.65
+13304.90
+13314.55
+13320.80
+13330.45
+13336.70
 
-6,3729
-6,3743
-6,3743
-6,3758
-6,3758
+6,2293
+6,2309
+6,2309
+6,2325
+6,2325
+6,2341
+6,2341
+6,2357
+6,2357
+6,2372
+6,2372
+6,2388
+6,2388
+6,2404
+6,2420
+6,2420
+6,2435
+6,2435
+6,2451
+6,2451
+6,2467
+6,2467
 
-1/2007
+213600
+213700
+213800
+
+15537.—
+15545.50
+15554.—
+
+7,2739
+7,2745
+7,2750
+
+13346.15
+13352.40
+13362.05
+
+6,2482
+6,2482
+6,2498
+
+1/2008
+
+161
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+162
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-213600
-213700
-213800
 213900
 214000
-
-15757.–
-15765.50
-15774.–
-15782.50
-15791.–
-
-7,3769
-7,3774
-7,3779
-7,3784
-7,3790
-
-13621.70
-13628.10
-13637.65
-13644.05
-13653.40
-
-6,3772
-6,3772
-6,3787
-6,3787
-6,3801
-
 214100
 214200
 214300
@@ -17825,51 +17878,6 @@ Gesamteinkommens
 214800
 214900
 215000
-
-15799.50
-15808.–
-15816.50
-15825.–
-15833.50
-15842.–
-15850.50
-15859.–
-15867.50
-15876.–
-
-7,3795
-7,3800
-7,3805
-7,3811
-7,3816
-7,3821
-7,3826
-7,3831
-7,3837
-7,3842
-
-13659.80
-13669.15
-13675.55
-13685.15
-13691.55
-13700.90
-13710.30
-13716.70
-13726.30
-13732.70
-
-6,3801
-6,3815
-6,3815
-6,3830
-6,3830
-6,3844
-6,3858
-6,3858
-6,3873
-6,3873
-
 215100
 215200
 215300
@@ -17881,53 +17889,119 @@ Gesamteinkommens
 215900
 216000
 
-15884.50
-15893.–
-15901.50
-15910.–
-15918.50
-15927.–
-15935.50
-15944.–
-15952.50
-15961.–
+15562.50
+15571.—
+15579.50
+15588.—
+15596.50
+15605.—
+15613.50
+15622.—
+15630.50
+15639.—
+15647.50
+15656.—
+15664.50
+15673.—
+15681.50
+15690.—
+15698.50
+15707.—
+15715.50
+15724.—
+15732.50
+15741.—
 
-7,3847
-7,3852
-7,3857
-7,3863
-7,3868
-7,3873
-7,3878
-7,3883
-7,3888
-7,3894
+7,2756
+7,2762
+7,2767
+7,2773
+7,2779
+7,2785
+7,2790
+7,2796
+7,2802
+7,2807
+7,2813
+7,2819
+7,2824
+7,2830
+7,2836
+7,2841
+7,2847
+7,2853
+7,2858
+7,2864
+7,2869
+7,2875
 
-13742.10
-13748.50
-13757.90
-13764.30
-13773.70
-13780.05
-13789.70
-13796.10
-13805.50
-13811.90
+13368.30
+13377.80
+13384.05
+13393.70
+13399.95
+13409.45
+13415.70
+13425.40
+13434.85
+13441.10
+13450.80
+13457.05
+13466.55
+13472.80
+13482.30
+13488.55
+13498.25
+13504.55
+13514.05
+13520.30
+13529.80
+13536.05
 
-6,3887
-6,3887
-6,3901
-6,3901
-6,3915
-6,3915
-6,3930
-6,3930
-6,3944
-6,3944
+6,2498
+6,2513
+6,2513
+6,2529
+6,2529
+6,2544
+6,2544
+6,2560
+6,2575
+6,2575
+6,2591
+6,2591
+6,2606
+6,2606
+6,2621
+6,2621
+6,2637
+6,2637
+6,2652
+6,2652
+6,2667
+6,2667
 
-1/2007
+216100
+216200
+216300
 
-159
+15749.50
+15758.—
+15766.50
+
+7,2881
+7,2886
+7,2892
+
+13545.60
+13551.85
+13561.60
+
+6,2682
+6,2682
+6,2698
+
+1/2008
 
 640.1
 
@@ -17935,31 +18009,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-160
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-216100
-216200
-216300
 216400
 216500
 216600
@@ -17967,51 +18039,6 @@ Gesamteinkommens
 216800
 216900
 217000
-
-15969.50
-15978.–
-15986.50
-15995.–
-16003.50
-16012.–
-16020.50
-16029.–
-16037.50
-16046.–
-
-7,3899
-7,3904
-7,3909
-7,3914
-7,3919
-7,3924
-7,3929
-7,3935
-7,3940
-7,3945
-
-13821.30
-13827.70
-13837.15
-13843.55
-13852.95
-13862.40
-13868.80
-13878.25
-13884.65
-13894.10
-
-6,3958
-6,3958
-6,3972
-6,3972
-6,3986
-6,4000
-6,4000
-6,4014
-6,4014
-6,4028
-
 217100
 217200
 217300
@@ -18022,138 +18049,161 @@ Gesamteinkommens
 217800
 217900
 218000
-
-16054.50
-16063.–
-16071.50
-16080.–
-16088.50
-16097.–
-16105.50
-16114.–
-16122.50
-16131.–
-
-7,3950
-7,3955
-7,3960
-7,3965
-7,3970
-7,3975
-7,3980
-7,3985
-7,3990
-7,3995
-
-13900.50
-13909.90
-13916.35
-13925.75
-13932.20
-13941.65
-13948.05
-13957.50
-13963.90
-13973.35
-
-6,4028
-6,4042
-6,4042
-6,4056
-6,4056
-6,4070
-6,4070
-6,4084
-6,4084
-6,4098
-
 218100
 218200
 218300
 218400
 218500
 
-16139.50
-16148.–
-16156.50
-16165.–
-16173.50
+15775.—
+15783.50
+15792.—
+15800.50
+15809.—
+15817.50
+15826.—
+15834.50
+15843.—
+15851.50
+15860.—
+15868.50
+15877.—
+15885.50
+15894.—
+15902.50
+15911.—
+15919.50
+15928.—
+15936.50
+15945.—
+15953.50
 
-7,4000
-7,4005
-7,4011
-7,4016
-7,4021
+7,2897
+7,2903
+7,2909
+7,2914
+7,2920
+7,2925
+7,2931
+7,2936
+7,2942
+7,2948
+7,2953
+7,2959
+7,2964
+7,2970
+7,2975
+7,2981
+7,2986
+7,2992
+7,2997
+7,3003
+7,3008
+7,3014
 
-13979.75
-13989.–
-13995.45
-14004.90
-14014.35
+13567.85
+13577.35
+13586.90
+13593.15
+13602.70
+13608.95
+13618.50
+13624.75
+13634.30
+13640.55
+13650.10
+13656.40
+13665.95
+13672.20
+13681.75
+13688.05
+13697.60
+13703.90
+13713.45
+13719.70
+13729.30
+13738.85
 
-6,4098
-6,4111
-6,4111
-6,4125
-6,4139
+6,2698
+6,2713
+6,2728
+6,2728
+6,2743
+6,2743
+6,2758
+6,2758
+6,2773
+6,2773
+6,2788
+6,2788
+6,2803
+6,2803
+6,2818
+6,2818
+6,2833
+6,2833
+6,2848
+6,2848
+6,2863
+6,2878
 
-1/2007
+218600
+218700
+218800
+
+15962.—
+15970.50
+15979.—
+
+7,3019
+7,3025
+7,3030
+
+13745.15
+13754.70
+13761.—
+
+6,2878
+6,2893
+6,2893
+
+1/2008
+
+163
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+164
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-218600
-218700
-218800
 218900
 219000
-
-16182.–
-16190.50
-16199.–
-16207.50
-16216.–
-
-7,4026
-7,4031
-7,4036
-7,4041
-7,4046
-
-14020.80
-14031.15
-14037.55
-14047.90
-14054.35
-
-6,4139
-6,4157
-6,4157
-6,4175
-6,4175
-
 219100
 219200
 219300
@@ -18164,51 +18214,6 @@ Gesamteinkommens
 219800
 219900
 220000
-
-16224.50
-16233.–
-16241.50
-16250.–
-16258.50
-16267.–
-16275.50
-16284.–
-16292.50
-16301.–
-
-7,4051
-7,4056
-7,4061
-7,4066
-7,4071
-7,4076
-7,4081
-7,4086
-7,4090
-7,4095
-
-14064.70
-14071.10
-14081.45
-14087.90
-14098.25
-14104.70
-14115.05
-14121.50
-14131.85
-14138.30
-
-6,4193
-6,4193
-6,4211
-6,4211
-6,4229
-6,4229
-6,4247
-6,4247
-6,4265
-6,4265
-
 220100
 220200
 220300
@@ -18220,53 +18225,119 @@ Gesamteinkommens
 220900
 221000
 
-16309.50
-16318.–
-16326.50
-16335.–
-16343.50
-16352.–
-16360.50
-16369.–
-16377.50
-16386.–
+15987.50
+15996.—
+16004.50
+16013.—
+16021.50
+16030.—
+16038.50
+16047.—
+16055.50
+16064.—
+16072.50
+16081.—
+16089.50
+16098.—
+16106.50
+16115.—
+16123.50
+16132.—
+16140.50
+16149.—
+16157.50
+16166.—
 
-7,4100
-7,4105
-7,4110
-7,4115
-7,4120
-7,4125
-7,4130
-7,4135
-7,4140
-7,4145
+7,3036
+7,3041
+7,3047
+7,3052
+7,3057
+7,3063
+7,3068
+7,3074
+7,3079
+7,3085
+7,3090
+7,3095
+7,3101
+7,3106
+7,3112
+7,3117
+7,3122
+7,3128
+7,3133
+7,3139
+7,3144
+7,3149
 
-14148.70
-14155.10
-14165.50
-14175.90
-14182.35
-14192.75
-14199.20
-14209.60
-14216.–
-14226.20
+13770.55
+13776.85
+13786.45
+13792.70
+13802.30
+13808.60
+13817.95
+13824.25
+13833.85
+13840.15
+13849.75
+13856.05
+13865.65
+13871.95
+13881.30
+13890.95
+13897.25
+13906.60
+13912.95
+13922.55
+13928.85
+13938.45
 
-6,4283
-6,4283
-6,4301
-6,4319
-6,4319
-6,4337
-6,4337
-6,4355
-6,4355
-6,4372
+6,2908
+6,2908
+6,2923
+6,2923
+6,2938
+6,2938
+6,2952
+6,2952
+6,2967
+6,2967
+6,2982
+6,2982
+6,2997
+6,2997
+6,3011
+6,3026
+6,3026
+6,3040
+6,3040
+6,3055
+6,3055
+6,3070
 
-1/2007
+221100
+221200
+221300
 
-161
+16174.50
+16183.—
+16191.50
+
+7,3155
+7,3160
+7,3165
+
+13944.80
+13954.20
+13960.50
+
+6,3070
+6,3084
+6,3084
+
+1/2008
 
 640.1
 
@@ -18274,31 +18345,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-162
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-221100
-221200
-221300
 221400
 221500
 221600
@@ -18306,51 +18375,6 @@ Gesamteinkommens
 221800
 221900
 222000
-
-16394.50
-16403.–
-16411.50
-16420.–
-16428.50
-16437.–
-16445.50
-16454.–
-16462.50
-16471.–
-
-7,4150
-7,4155
-7,4160
-7,4164
-7,4169
-7,4174
-7,4179
-7,4184
-7,4189
-7,4194
-
-14232.65
-14243.05
-14249.50
-14259.95
-14266.35
-14276.60
-14283.–
-14293.45
-14299.90
-14310.35
-
-6,4372
-6,4390
-6,4390
-6,4408
-6,4408
-6,4425
-6,4425
-6,4443
-6,4443
-6,4461
-
 222100
 222200
 222300
@@ -18361,138 +18385,161 @@ Gesamteinkommens
 222800
 222900
 223000
-
-16479.50
-16488.–
-16496.50
-16505.–
-16513.50
-16522.–
-16530.50
-16539.–
-16547.50
-16556.–
-
-7,4199
-7,4203
-7,4208
-7,4213
-7,4218
-7,4223
-7,4228
-7,4232
-7,4237
-7,4242
-
-14316.80
-14327.–
-14337.45
-14343.90
-14354.15
-14360.60
-14371.05
-14377.50
-14387.75
-14394.20
-
-6,4461
-6,4478
-6,4496
-6,4496
-6,4513
-6,4513
-6,4531
-6,4531
-6,4548
-6,4548
-
 223100
 223200
 223300
 223400
 223500
 
-16564.50
-16573.–
-16581.50
-16590.–
-16598.50
+16200.—
+16208.50
+16217.—
+16225.50
+16234.—
+16242.50
+16251.—
+16259.50
+16268.—
+16276.50
+16285.—
+16293.50
+16302.—
+16310.50
+16319.—
+16327.50
+16336.—
+16344.50
+16353.—
+16361.50
+16370.—
+16378.50
 
-7,4247
-7,4252
-7,4257
-7,4261
-7,4266
+7,3171
+7,3176
+7,3181
+7,3187
+7,3192
+7,3197
+7,3203
+7,3208
+7,3213
+7,3219
+7,3224
+7,3229
+7,3235
+7,3240
+7,3245
+7,3250
+7,3256
+7,3261
+7,3266
+7,3271
+7,3277
+7,3282
 
-14404.65
-14411.15
-14421.40
-14427.85
-14438.10
+13970.10
+13976.45
+13985.85
+13992.15
+14001.80
+14008.10
+14017.50
+14023.85
+14033.50
+14042.90
+14049.25
+14058.65
+14065.—
+14074.65
+14080.95
+14090.40
+14096.70
+14106.15
+14112.50
+14122.15
+14128.50
+14137.95
 
-6,4566
-6,4566
-6,4583
-6,4583
-6,4600
+6,3099
+6,3099
+6,3113
+6,3113
+6,3128
+6,3128
+6,3142
+6,3142
+6,3157
+6,3171
+6,3171
+6,3185
+6,3185
+6,3200
+6,3200
+6,3214
+6,3214
+6,3228
+6,3228
+6,3243
+6,3243
+6,3257
 
-1/2007
+223600
+223700
+223800
+
+16387.—
+16395.50
+16404.—
+
+7,3287
+7,3292
+7,3298
+
+14144.25
+14153.70
+14160.05
+
+6,3257
+6,3271
+6,3271
+
+1/2008
+
+165
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+166
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-223600
-223700
-223800
 223900
 224000
-
-16607.–
-16615.50
-16624.–
-16632.50
-16641.–
-
-7,4271
-7,4276
-7,4281
-7,4285
-7,4290
-
-14444.55
-14455.05
-14461.50
-14471.80
-14478.25
-
-6,4600
-6,4618
-6,4618
-6,4635
-6,4635
-
 224100
 224200
 224300
@@ -18503,51 +18550,6 @@ Gesamteinkommens
 224800
 224900
 225000
-
-16649.50
-16658.–
-16666.50
-16675.–
-16683.50
-16692.–
-16700.50
-16709.–
-16717.50
-16726.–
-
-7,4295
-7,4300
-7,4305
-7,4309
-7,4314
-7,4319
-7,4324
-7,4328
-7,4333
-7,4338
-
-14488.50
-14498.80
-14505.25
-14515.75
-14522.25
-14532.50
-14539.–
-14549.30
-14555.75
-14566.05
-
-6,4652
-6,4669
-6,4669
-6,4687
-6,4687
-6,4704
-6,4704
-6,4721
-6,4721
-6,4738
-
 225100
 225200
 225300
@@ -18559,53 +18561,119 @@ Gesamteinkommens
 225900
 226000
 
-16735.–
-16744.–
-16753.–
-16762.–
-16771.–
-16780.–
-16789.–
-16798.–
-16807.–
-16816.–
+16412.50
+16421.—
+16429.50
+16438.—
+16446.50
+16455.—
+16463.50
+16472.—
+16480.50
+16489.—
+16497.50
+16506.—
+16515.—
+16524.—
+16533.—
+16542.—
+16551.—
+16560.—
+16569.—
+16578.—
+16587.—
+16596.—
 
-7,4345
-7,4352
-7,4359
-7,4366
-7,4373
-7,4379
-7,4386
-7,4393
-7,4400
-7,4407
+7,3303
+7,3308
+7,3313
+7,3318
+7,3324
+7,3329
+7,3334
+7,3339
+7,3344
+7,3350
+7,3355
+7,3360
+7,3367
+7,3375
+7,3382
+7,3390
+7,3397
+7,3404
+7,3412
+7,3419
+7,3426
+7,3434
 
-14572.50
-14582.85
-14589.30
-14599.60
-14606.10
-14616.40
-14622.90
-14633.20
-14639.70
-14650.–
+14169.50
+14175.85
+14185.30
+14195.—
+14201.35
+14210.80
+14217.15
+14226.60
+14232.95
+14242.45
+14248.75
+14258.25
+14264.60
+14274.10
+14280.40
+14289.90
+14296.25
+14305.75
+14312.10
+14321.60
+14327.95
+14337.45
 
-6,4738
-6,4755
-6,4755
-6,4772
-6,4772
-6,4789
-6,4789
-6,4806
-6,4806
-6,4823
+6,3285
+6,3285
+6,3299
+6,3314
+6,3314
+6,3328
+6,3328
+6,3342
+6,3342
+6,3356
+6,3356
+6,3370
+6,3370
+6,3384
+6,3384
+6,3398
+6,3398
+6,3412
+6,3412
+6,3426
+6,3426
+6,3440
 
-1/2007
+226100
+226200
+226300
 
-163
+16605.—
+16614.—
+16623.—
+
+7,3441
+7,3448
+7,3456
+
+14346.95
+14353.30
+14362.80
+
+6,3454
+6,3454
+6,3468
+
+1/2008
 
 640.1
 
@@ -18613,31 +18681,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-164
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-226100
-226200
-226300
 226400
 226500
 226600
@@ -18645,51 +18711,6 @@ Gesamteinkommens
 226800
 226900
 227000
-
-16825.–
-16834.–
-16843.–
-16852.–
-16861.–
-16870.–
-16879.–
-16888.–
-16897.–
-16906.–
-
-7,4414
-7,4421
-7,4428
-7,4435
-7,4442
-7,4448
-7,4455
-7,4462
-7,4469
-7,4476
-
-14660.30
-14666.80
-14677.15
-14683.60
-14693.95
-14700.45
-14710.80
-14717.30
-14727.65
-14734.10
-
-6,4840
-6,4840
-6,4857
-6,4857
-6,4874
-6,4874
-6,4891
-6,4891
-6,4908
-6,4908
-
 227100
 227200
 227300
@@ -18700,138 +18721,161 @@ Gesamteinkommens
 227800
 227900
 228000
-
-16915.–
-16924.–
-16933.–
-16942.–
-16951.–
-16960.–
-16969.–
-16978.–
-16987.–
-16996.–
-
-7,4483
-7,4489
-7,4496
-7,4503
-7,4510
-7,4517
-7,4523
-7,4530
-7,4537
-7,4544
-
-14744.45
-14750.95
-14761.10
-14767.60
-14777.95
-14784.45
-14794.80
-14801.30
-14811.70
-14821.80
-
-6,4925
-6,4925
-6,4941
-6,4941
-6,4958
-6,4958
-6,4975
-6,4975
-6,4992
-6,5008
-
 228100
 228200
 228300
 228400
 228500
 
-17005.–
-17014.–
-17023.–
-17032.–
-17041.–
+16632.—
+16641.—
+16650.—
+16659.—
+16668.—
+16677.—
+16686.—
+16695.—
+16704.—
+16713.—
+16722.—
+16731.—
+16740.—
+16749.—
+16758.—
+16767.—
+16776.—
+16785.—
+16794.—
+16803.—
+16812.—
+16821.—
 
-7,4551
-7,4557
-7,4564
-7,4571
-7,4578
+7,3463
+7,3470
+7,3477
+7,3485
+7,3492
+7,3499
+7,3507
+7,3514
+7,3521
+7,3528
+7,3536
+7,3543
+7,3550
+7,3557
+7,3565
+7,3572
+7,3579
+7,3586
+7,3593
+7,3601
+7,3608
+7,3615
 
-14828.30
-14838.70
-14845.20
-14855.60
-14862.10
+14369.15
+14378.65
+14385.—
+14394.30
+14400.65
+14410.20
+14416.55
+14426.05
+14432.45
+14441.95
+14448.30
+14457.85
+14464.20
+14473.50
+14479.90
+14489.45
+14499.—
+14505.35
+14514.65
+14521.—
+14530.60
+14536.95
 
-6,5008
-6,5025
-6,5025
-6,5042
-6,5042
+6,3468
+6,3482
+6,3482
+6,3495
+6,3495
+6,3509
+6,3509
+6,3523
+6,3523
+6,3537
+6,3537
+6,3551
+6,3551
+6,3564
+6,3564
+6,3578
+6,3592
+6,3592
+6,3605
+6,3605
+6,3619
+6,3619
 
-1/2007
+228600
+228700
+228800
+
+16830.—
+16839.—
+16848.—
+
+7,3622
+7,3629
+7,3636
+
+14546.50
+14552.85
+14562.20
+
+6,3633
+6,3633
+6,3646
+
+1/2008
+
+167
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
+Einfache
+Steuer
+zu 100 %
+
+168
+
+Gemeinsam Besteuerte/
+Alleinerziehende
+
 Alleinstehende
+Steuersatz
+in % des
+Gesamteinkommens
+
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
-Einfache
-Steueransatz
-Steuer
-in % des
-zu 100 %
-Gesamteinkommens
-
-228600
-228700
-228800
 228900
 229000
-
-17050.–
-17059.–
-17068.–
-17077.–
-17086.–
-
-7,4584
-7,4591
-7,4598
-7,4605
-7,4611
-
-14872.25
-14878.75
-14889.15
-14895.65
-14905.85
-
-6,5058
-6,5058
-6,5075
-6,5075
-6,5091
-
 229100
 229200
 229300
@@ -18842,51 +18886,6 @@ Gesamteinkommens
 229800
 229900
 230000
-
-17095.–
-17104.–
-17113.–
-17122.–
-17131.–
-17140.–
-17149.–
-17158.–
-17167.–
-17176.–
-
-7,4618
-7,4625
-7,4631
-7,4638
-7,4645
-7,4652
-7,4658
-7,4665
-7,4672
-7,4678
-
-14912.35
-14922.75
-14929.25
-14939.45
-14945.95
-14956.35
-14962.90
-14973.10
-14983.50
-14990.–
-
-6,5091
-6,5108
-6,5108
-6,5124
-6,5124
-6,5141
-6,5141
-6,5157
-6,5174
-6,5174
-
 230100
 230200
 230300
@@ -18898,53 +18897,119 @@ Gesamteinkommens
 230900
 231000
 
-17185.–
-17194.–
-17203.–
-17212.–
-17221.–
-17230.–
-17239.–
-17248.–
-17257.–
-17266.–
+16857.—
+16866.—
+16875.—
+16884.—
+16893.—
+16902.—
+16911.—
+16920.—
+16929.—
+16938.—
+16947.—
+16956.—
+16965.—
+16974.—
+16983.—
+16992.—
+17001.—
+17010.—
+17019.—
+17028.—
+17037.—
+17046.—
 
-7,4685
-7,4692
-7,4698
-7,4705
-7,4711
-7,4718
-7,4725
-7,4731
-7,4738
-7,4745
+7,3644
+7,3651
+7,3658
+7,3665
+7,3672
+7,3679
+7,3686
+7,3693
+7,3700
+7,3708
+7,3715
+7,3722
+7,3729
+7,3736
+7,3743
+7,3750
+7,3757
+7,3764
+7,3771
+7,3778
+7,3785
+7,3792
 
-15000.20
-15006.75
-15016.95
-15023.45
-15033.90
-15040.40
-15050.65
-15057.15
-15067.40
-15073.90
+14568.55
+14578.15
+14584.50
+14593.85
+14600.20
+14609.80
+14616.15
+14625.50
+14631.90
+14641.50
+14650.85
+14657.20
+14666.80
+14673.20
+14682.55
+14688.90
+14698.50
+14704.90
+14714.30
+14720.65
+14730.05
+14736.40
 
-6,5190
-6,5190
-6,5206
-6,5206
-6,5223
-6,5223
-6,5239
-6,5239
-6,5255
-6,5255
+6,3646
+6,3660
+6,3660
+6,3673
+6,3673
+6,3687
+6,3687
+6,3700
+6,3700
+6,3714
+6,3727
+6,3727
+6,3741
+6,3741
+6,3754
+6,3754
+6,3768
+6,3768
+6,3781
+6,3781
+6,3794
+6,3794
 
-1/2007
+231100
+231200
+231300
 
-165
+17055.—
+17064.—
+17073.—
+
+7,3799
+7,3806
+7,3813
+
+14746.05
+14752.40
+14761.80
+
+6,3808
+6,3808
+6,3821
+
+1/2008
 
 640.1
 
@@ -18952,31 +19017,29 @@ Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
 
-166
-
 Steuerbares
 Einkommen
+
+Gemeinsam Besteuerte/
+Alleinerziehende
 
 Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-Steueransatz
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-231100
-231200
-231300
 231400
 231500
 231600
@@ -18984,51 +19047,6 @@ Gesamteinkommens
 231800
 231900
 232000
-
-17275.–
-17284.–
-17293.–
-17302.–
-17311.–
-17320.–
-17329.–
-17338.–
-17347.–
-17356.–
-
-7,4751
-7,4758
-7,4764
-7,4771
-7,4778
-7,4784
-7,4791
-7,4797
-7,4804
-7,4810
-
-15084.15
-15090.65
-15101.10
-15107.65
-15117.90
-15124.40
-15134.65
-15144.90
-15151.40
-15161.65
-
-6,5271
-6,5271
-6,5288
-6,5288
-6,5304
-6,5304
-6,5320
-6,5336
-6,5336
-6,5352
-
 232100
 232200
 232300
@@ -19039,186 +19057,232 @@ Gesamteinkommens
 232800
 232900
 233000
-
-17365.–
-17374.–
-17383.–
-17392.–
-17401.–
-17410.–
-17419.–
-17428.–
-17437.–
-17446.–
-
-7,4817
-7,4823
-7,4830
-7,4836
-7,4843
-7,4850
-7,4856
-7,4863
-7,4869
-7,4876
-
-15168.20
-15178.45
-15185.–
-15195.25
-15201.80
-15212.05
-15218.60
-15228.85
-15235.40
-15245.65
-
-6,5352
-6,5368
-6,5368
-6,5384
-6,5384
-6,5400
-6,5400
-6,5416
-6,5416
-6,5432
-
 233100
 233200
 233300
 233400
 233500
 
-17455.–
-17464.–
-17473.–
-17482.–
-17491.–
+17082.—
+17091.—
+17100.—
+17109.—
+17118.—
+17127.—
+17136.—
+17145.—
+17154.—
+17163.—
+17172.—
+17181.—
+17190.—
+17199.—
+17208.—
+17217.—
+17226.—
+17235.—
+17244.—
+17253.—
+17262.—
+17271.—
 
-7,4882
-7,4889
-7,4895
-7,4901
-7,4908
+7,3820
+7,3827
+7,3834
+7,3841
+7,3848
+7,3855
+7,3862
+7,3869
+7,3876
+7,3883
+7,3890
+7,3897
+7,3904
+7,3911
+7,3918
+7,3924
+7,3931
+7,3938
+7,3945
+7,3952
+7,3959
+7,3966
 
-15252.20
-15262.45
-15269.–
-15279.30
-15285.85
+14768.20
+14777.55
+14783.95
+14793.35
+14803.—
+14809.35
+14818.75
+14825.15
+14834.55
+14840.95
+14850.35
+14856.75
+14866.15
+14872.55
+14882.20
+14888.60
+14898.—
+14904.40
+14913.85
+14920.25
+14929.65
+14936.05
 
-6,5432
-6,5448
-6,5448
-6,5464
-6,5464
+6,3821
+6,3834
+6,3834
+6,3847
+6,3861
+6,3861
+6,3874
+6,3874
+6,3887
+6,3887
+6,3900
+6,3900
+6,3913
+6,3913
+6,3927
+6,3927
+6,3940
+6,3940
+6,3953
+6,3953
+6,3966
+6,3966
 
-1/2007
+233600
+233700
+233800
+
+17280.—
+17289.—
+17298.—
+
+7,3973
+7,3979
+7,3986
+
+14945.50
+14954.95
+14961.35
+
+6,3979
+6,3992
+6,3992
+
+1/2008
+
+169
 
 640.1
 
 Staats- und Gemeindesteuern - G
 
 Einfache Einkommenssteuer
+
 Steuerbares
 Einkommen
 
-Alleinstehende
 Einfache
 Steuer
 zu 100 %
 
-233600
-233700
-233800
 233900
 234000
 
-17500.–
-17509.–
-17518.–
-17527.–
-17536.–
+170
 
-Steueransatz
+Gemeinsam Besteuerte/
+Alleinerziehende
+
+Alleinstehende
+
+17307.—
+17316.—
+
+Steuersatz
 in % des
 Gesamteinkommens
 
-Verheiratete/Alleinerziehende
 Einfache
-Steueransatz
 Steuer
-in % des
 zu 100 %
+
+Steuersatz
+in % des
 Gesamteinkommens
 
-7,4914
-7,4921
-7,4927
-7,4934
-7,4940
+7,3993
+7,4000
 
-15296.15
-15306.40
-15312.95
-15323.25
-15329.80
+14970.75
+14977.15
 
-6,5480
-6,5496
-6,5496
-6,5512
-6,5512
+6,4005
+6,4005
 
-Ermittlung einfache Steuer für steuerbares Einkommen über Fr. 234 000
+1/2008
+
+640.1
+
+Staats- und Gemeindesteuern - G
+
+Ermittlung einfache Steuer für steuerbares Einkommen über
+Fr. 234 000
 Alleinstehende
 Steuerbares Einkommen
-bis
-Fr. 600 000
-für
-über
-
-Fr. 600 000
-Fr. 600 000
 
 Einfache Steuer
-Fr. 17 536 für Fr. 234 000, zuzüglich
-9 % für Mehrbetrag
-Fr. 50 476
-Fr. 50 476 für Fr. 600 000, zuzüglich
-8,5 % für Mehrbetrag
 
-Verheiratete/Alleinerziehende
-Wie die einfache Steuer für Verheiratete und Alleinerziehende mit Anspruch auf
-das Teilsplitting zu errechnen ist, wird mit dem nachfolgenden Beispiel anhand
-eines steuerbaren Einkommens von Fr. 601 400 aufgezeigt:
-1.
+bis Fr. 600 000
 
-Berechnung satzbestimmendes Einkommen mit Teilsplitting-Divisor von 1,9:
+Fr. 17 316 für Fr. 234 000, zuzüglich 9 %
+für Mehrbetrag
+
+für Fr. 600 000
+
+Fr. 50 256
+
+über Fr. 600 000
+
+Fr. 50 256 für Fr. 600 000, zuzüglich 8,5 %
+für Mehrbetrag
+
+Verheiratete / Personen in eingetragener Partnerschaft / Alleinerziehende
+Wie die einfache Steuer für Verheiratete, Personen in eingetragener
+Partnerschaft sowie Alleinerziehende mit Anspruch auf das Teilsplitting
+zu errechnen ist, wird mit dem nachfolgenden Beispiel anhand eines
+steuerbaren Einkommens von Fr. 601 400 aufgezeigt:
+1. Berechnung satzbestimmendes Einkommen mit Teilsplitting-Divisor
+von 1,9:
 Satzbestimmendes Einkommen (Fr. 601 400 : 1,9)
+
 Fr. 316 500
 
-2.
-
-Ermittlung der prozentualen Steuerbelastung bei einem steuerbaren Einkommen von Fr. 316 500:
+2. Ermittlung der prozentualen Steuerbelastung eines Alleinstehenden
+bei einem steuerbaren Einkommen von Fr. 316 500:
 Einfache Steuer für Einkommen von
-Fr. 225 000
-Fr. 16 726
-Fr. 8 235
 Für den Mehrbetrag 9 % von
+Total (7,8171 % von 316 500)
+
+Fr. 225 000
 Fr. 91 500
-Total (7,8866 % von 316 500)
 Fr. 316 500
-Fr. 24 961
 
-3.
+Fr. 16 506.–
+Fr. 8 235.–
+Fr. 24 741.–
 
-Berechnung der einfachen Steuer:
-Einfache Steuer (Fr. 601 400 x 7,8866%)
+3. Berechnung der einfachen Steuer für Verheiratete:
+Einfache Steuer (Fr. 601 400 x 7,8171%)
 
-1/2007
+1/2008
 
-Fr. 47 430
+Fr. 47 012.95
 
-167
+171
