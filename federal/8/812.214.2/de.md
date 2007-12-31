@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Verordnung vom 17. Oktober 2001 über klinische Versuche mit Heilmitteln (VKlin)"
 short: "VKlin"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.214.2
 
 (VKlin)
-vom 17. Oktober 2001 (Stand am 1. Juli 2007)
+vom 17. Oktober 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 53–57 und 82 des Heilmittelgesetzes vom
@@ -570,8 +570,8 @@ Bewilligungsverfahren
 
 1 Vor der Erteilung der Bewilligung holt das Institut die Stellungnahmen der Eidge-
 
-nössischen Fachkommission für biologische Sicherheit, des Bundesamts für
-Umwelt, Wald und Landschaft (BUWAL) und des BAG ein.
+nössischen Fachkommission für biologische Sicherheit, des Bundesamts für Umwelt
+(BAFU)30 und des BAG ein.
 2 Es erteilt die Bewilligung, wenn:
 
 a.
@@ -591,8 +591,8 @@ diesem Sinn Stellung genommen hat;
 
 d.
 
-das BAG und das BUWAL gestützt auf die Beurteilung der Umweltdaten
-dem klinischen Versuch zugestimmt haben.
+das BAG und das BAFU gestützt auf die Beurteilung der Umweltdaten dem
+klinischen Versuch zugestimmt haben.
 
 3 Es entscheidet über das Gesuch innert 90 Tagen nach Eingang des vollständigen
 
@@ -601,6 +601,12 @@ Gesuchs.
 
 betroffenen Kantone, der zuständigen Ethikkommission sowie der Eidgenössischen
 Fachkommission für biologische Sicherheit mit.
+
+30
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 9
 
@@ -622,9 +628,9 @@ Art. 19
 
 Änderungen bei der Durchführung eines klinischen Versuchs
 
-1 Der Sponsor meldet jede Änderung der Dokumentation dem Institut.30
+1 Der Sponsor meldet jede Änderung der Dokumentation dem Institut.31
 1bis Nimmt der Sponsor nach Beginn des klinischen Versuchs am Prüfplan wesentliche Änderungen vor, so unterrichtet er das Institut über die Gründe und den Inhalt
-der Änderungen und beauftragt die Prüferin oder den Prüfer, die befürwortende Stellungnahme der zuständigen Ethikkommission einzuholen.31
+der Änderungen und beauftragt die Prüferin oder den Prüfer, die befürwortende Stellungnahme der zuständigen Ethikkommission einzuholen.32
 2 Als wesentlich gelten insbesondere Änderungen, die:
 
 a.
@@ -646,7 +652,7 @@ die anderen von der Ethikkommission beurteilten Parameter beeinflussen.
 4 Befürwortet die Ethikkommission die Änderung und äussert das Institut innerhalb
 
 von 30 Tagen nach Eingang der Änderung keine Einwände, so führt der Sponsor den
-klinischen Versuch nach dem geänderten Prüfplan durch.32 Im gegenteiligen Fall
+klinischen Versuch nach dem geänderten Prüfplan durch.33 Im gegenteiligen Fall
 muss der Sponsor entweder die Einwände berücksichtigen und den Prüfplan entsprechend anpassen oder seinen Änderungsvorschlag zurückziehen.
 5 Nimmt der Sponsor am Prüfplan geringfügige Änderungen vor, die nicht unter
 Absatz 2 fallen, so müssen diese von der Prüferin oder dem Prüfer der Ethikkommission gemeldet werden.
@@ -654,11 +660,11 @@ Absatz 2 fallen, so müssen diese von der Prüferin oder dem Prüfer der Ethikko
 
 einer Bewilligung. Der Sponsor reicht dazu dem Institut ein Gesuch mit den von der
 Ethikkommission gutgeheissenen oder nicht bestrittenen Änderungen ein. Beeinflussen die Änderungen die Umweltdaten, so holt das Institut zur Beurteilung die
-Stellungnahmen des BAG und des BUWAL ein.
+Stellungnahmen des BAG und des BAFU ein.
 
-30
 31
 32
+33
 
 10
 
@@ -695,7 +701,7 @@ der Meldung sind die Gründe für den Abbruch klar anzugeben.
 3 Der
 
 Sponsor reicht dem Institut innert sechs Monaten nach Abbruch oder
-Abschluss des klinischen Versuchs einen Schlussbericht ein.33
+Abschluss des klinischen Versuchs einen Schlussbericht ein.34
 
 Art. 22
 
@@ -719,17 +725,7 @@ der Prüfer dem Sponsor und der zuständigen Ethikkommission alle zusätzlich ge
 
 von den Prüferinnen oder Prüfern gemeldet werden. Er legt diese Aufzeichnungen
 dem Institut auf Antrag vor.
-
-33
-
-Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-11
-
-812.214.2
 Art. 23
-
-Heilmittel
 
 Meldung schwerwiegender unerwünschter Arzneimittelwirkungen
 
@@ -737,6 +733,16 @@ Meldung schwerwiegender unerwünschter Arzneimittelwirkungen
 
 Gefährdung auf eine unerwünschte Arzneimittelwirkung zurückzuführen ist, so ist
 dies dem Institut und der zuständigen Ethikkommission so rasch wie möglich, auf
+34
+
+Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+11
+
+812.214.2
+
+Heilmittel
+
 jeden Fall aber innerhalb von sieben Tagen nach Kenntnisnahme zu melden. Die
 Meldepflicht gegenüber dem Institut obliegt dem Sponsor, diejenige gegenüber der
 Ethikkommission der Prüferin oder dem Prüfer.
@@ -753,6 +759,9 @@ Vorkommnisse.
 Institut und die Prüferin oder der Prüfer der zuständigen Ethikkommission einmal
 jährlich eine Liste mit allen unerwünschten Arzneimittelwirkungen und Vorkommnissen nach den Absätzen 1 und 2 vor und erstatten ihnen Bericht über die Sicherheit
 der Versuchspersonen.
+5 Schwerwiegende unerwünschte Arzneimittelwirkungen von Radiopharmazeutika
+
+hat der Sponsor innerhalb der Frist von Absatz 2 zusätzlich dem BAG zu melden.35
 Art. 24
 
 Meldung schwerwiegender Vorkommnisse mit Medizinprodukten
@@ -782,7 +791,12 @@ Aufbewahrungspflicht
 
 Verfalldatum der letzten ausgelieferten Charge des Versuchspräparats beziehungsweise des zuletzt hergestellten Medizinprodukts, mindestens aber während zehn Jahren nach der Beendigung oder dem Abbruch eines klinischen Versuchs aufbewahren.
 
+35
+
 12
+
+Eingefügt durch Ziff. II 3 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5651).
 
 Klinische Versuche
 
@@ -801,11 +815,11 @@ Richtlinien über das Bewilligungs- und Meldewesen
 
 und die Dokumentation; es berücksichtigt dabei die entsprechenden international
 harmonisierten Normen.
-2 Das Institut, das BAG und das BUWAL erlassen für klinische Versuche nach Arti-
+2 Das Institut, das BAG und das BAFU erlassen für klinische Versuche nach Arti-
 
 kel 16 gemeinsame Richtlinien zur Beurteilung des Risikos für Mensch und
 Umwelt.
-Art. 26a34
+Art. 26a36
 
 Bearbeiten von Personendaten
 
@@ -822,7 +836,7 @@ b.
 Daten über administrative und strafrechtliche Verfolgungen und Sanktionen,
 die für die Beurteilung von klinischen Versuchen wesentlich sind.
 
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199235 über
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199237 über
 
 den Datenschutz.
 
@@ -835,15 +849,15 @@ Inspektionen und Verwaltungsmassnahmen
 1 Das
 
 Institut kann jederzeit Inspektionen bei den Sponsoren und Auftragsforschungsinstituten sowie der Versuchsorte, Einrichtungen und Laboratorien vornehmen oder vornehmen lassen sowie sämtliche Dokumentationen und Daten einsehen,
-die den klinischen Versuch betreffen.36 Es informiert die kantonalen Behörden
+die den klinischen Versuch betreffen.38 Es informiert die kantonalen Behörden
 darüber. Diese können an der Inspektion teilnehmen.
 2 Das Institut kann den klinischen Versuch unterbrechen, von der Einhaltung von
 
 Auflagen und Bedingungen abhängig machen oder verbieten, wenn:
 
-34
-35
 36
+37
+38
 
 Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
 SR 235.1
@@ -855,7 +869,7 @@ Fassung gemäss Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
 
 Heilmittel
 
-a.37 es Gründe zur Annahme hat, dass die Anforderungen für die Durchführung
+a.39 es Gründe zur Annahme hat, dass die Anforderungen für die Durchführung
 klinischer Versuche nicht erfüllt sind oder die Dokumentation nach Artikel
 14 geändert wurde, ohne dass dies gemeldet wurde, oder der Versuch nicht
 gemäss der Dokumentation durchgeführt wird;
@@ -929,7 +943,7 @@ Organisation
 deren Mitglieder. Sie melden diese dem Institut. Sie können auch eine Ethikkommission eines anderen Kantons als zuständig erklären.
 2 Sie regeln die Finanzierung der Ethikkommissionen.
 
-37
+39
 
 14
 
@@ -972,7 +986,7 @@ Sie müssen über das Fachwissen und die Kenntnis der örtlichen Voraussetzungen
 die Einrichtungen und die Versuchspläne, die Auswahl der Versuchspersonen und die Massnahmen zum Schutz der Vertraulichkeit beurteilen zu
 können.
 
-abis.38 Sie müssen im Hinblick auf die Aufgaben der Ethikkommission einen Einführungskurs besuchen und sich diesbezüglich regelmässig weiterbilden.
+abis.40 Sie müssen im Hinblick auf die Aufgaben der Ethikkommission einen Einführungskurs besuchen und sich diesbezüglich regelmässig weiterbilden.
 b.
 
 Sie müssen von der Prüferin oder dem Prüfer sowie vom Sponsor unabhängig sein.
@@ -989,7 +1003,7 @@ Beschlussfähigkeit
 
 anwesend sind und die Zusammensetzung im Sinne von Artikel 30 ausgewogen ist.
 
-38
+40
 
 Eingefügt durch Ziff. I 6 der V vom 18. Aug. 2004 (AS 2004 4037).
 
@@ -1031,7 +1045,7 @@ Art. 35
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199639 über klinische Versuche mit immunbiologischen Erzeugnissen wird aufgehoben.
+Die Verordnung vom 26. Juni 199641 über klinische Versuche mit immunbiologischen Erzeugnissen wird aufgehoben.
 Art. 36
 
 Übergangsrecht
@@ -1048,7 +1062,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-39
+41
 
 16
 

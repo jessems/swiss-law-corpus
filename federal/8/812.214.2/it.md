@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Ordinanza del 17 ottobre 2001 sulle sperimentazioni cliniche con agenti terapeutici (OClin)"
 short: "OClin"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle sperimentazioni cliniche con agenti terapeutici
 (OClin)
-del 17 ottobre 2001 (Stato 1° luglio 2007)
+del 17 ottobre 2001 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 53–57 e 82 della legge del 15 dicembre 20001 sugli agenti
@@ -575,8 +575,8 @@ Procedura di autorizzazione
 
 1 Prima di concedere l’autorizzazione, l’Istituto sente il parere della Commissione
 
-federale per la sicurezza biologica, dell’Ufficio federale dell’ambiente, delle foreste
-e del paesaggio (UFAFP) e dell’UFSP.
+federale per la sicurezza biologica, dell’Ufficio federale dell’ambiente (UFAM)30 e
+dell’UFSP.
 2 Concede l’autorizzazione se:
 
 a.
@@ -594,7 +594,7 @@ all’ambiente, la qualità e la sicurezza biologica del prodotto in sperimentaz
 
 d.
 
-l’UFSP e l’UFAFP hanno approvato la sperimentazione clinica in base a una
+l’UFSP e l’UFAM hanno approvato la sperimentazione clinica in base a una
 valutazione dei dati sull’ambiente.
 
 3 L’Istituto decide in merito all’autorizzazione entro 90 giorni dall’ottenimento della
@@ -616,29 +616,25 @@ Art. 19
 
 Modifiche del protocollo
 
-1 Il promotore comunica ogni modifica della documentazione all’Istituto.30
+1 Il promotore comunica ogni modifica della documentazione all’Istituto.31
 1bis Il promotore informa l’Istituto in merito a modifiche essenziali del protocollo
 
 della sperimentazione decise dopo l’inizio della sperimentazione clinica, indicando
 segnatamente i motivi e il contenuto delle modifiche, e incarica lo sperimentatore di
-ottenere l’approvazione della competente commissione d’etica.31
+ottenere l’approvazione della competente commissione d’etica.32
 2 Sono considerate essenziali segnatamente le modifiche che:
-
-30
-31
 
 a.
 
+30
+
+31
+32
+
 possono ripercuotersi sulla sicurezza dei soggetti dello studio;
 
-b.
-
-influiscono sull’interpretazione dei documenti su cui si basa l’esecuzione
-della sperimentazione clinica;
-
-c.
-
-influiscono sugli altri parametri valutati dalla commissione d’etica.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Introdotto dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
 Originario cpv. 1
 
@@ -648,6 +644,15 @@ Originario cpv. 1
 
 Sostanze terapeutiche
 
+b.
+
+influiscono sull’interpretazione dei documenti su cui si basa l’esecuzione
+della sperimentazione clinica;
+
+c.
+
+influiscono sugli altri parametri valutati dalla commissione d’etica.
+
 3 La
 
 commissione d’etica esprime il suo parere in merito alle modifiche entro
@@ -656,7 +661,7 @@ commissione d’etica esprime il suo parere in merito alle modifiche entro
 4 Se la commissione d’etica approva le modifiche e l’Istituto non vi si oppone entro
 
 30 giorni dal loro ricevimento, il promotore esegue la sperimentazione clinica
-secondo il protocollo modificato.32 In caso contrario, il promotore modifica il protocollo tenendo conto delle obiezioni oppure rinuncia alle modifiche proposte.
+secondo il protocollo modificato.33 In caso contrario, il promotore modifica il protocollo tenendo conto delle obiezioni oppure rinuncia alle modifiche proposte.
 5 Se il promotore apporta al protocollo modifiche minori, diverse da quelle di cui al
 
 capoverso 2, lo sperimentatore le notifica alla commissione d’etica.
@@ -665,7 +670,7 @@ capoverso 2, lo sperimentatore le notifica alla commissione d’etica.
 zione è pure sottoposta all’obbligo di autorizzazione. Il promotore inoltra all’Istituto
 la domanda con le modifiche approvate o non contestate dalla commissione d’etica.
 Se le modifiche influiscono sui dati sull’ambiente, ai fini della valutazione l’Istituto
-sente il parere dell’UFSP e dell’UFAFP.
+sente il parere dell’UFSP e dell’UFAM.
 Art. 20
 
 Misure di sicurezza
@@ -690,7 +695,7 @@ notifica all’Istituto, lo sperimentatore alla commissione d’etica.
 è di 15 giorni. Nella notificazione sono indicati chiaramente i motivi dell’interruzione.
 3 Lo sperimentatore presenta un rapporto finale all’Istituto entro sei mesi dall’in-
 
-terruzione o dalla conclusione della sperimentazione clinica.33
+terruzione o dalla conclusione della sperimentazione clinica.34
 Art. 22
 
 Notificazione di eventi avversi che si verificano durante le
@@ -699,12 +704,8 @@ sperimentazioni cliniche con medicamenti
 1 Se durante una sperimentazione clinica con medicamenti si verifica un evento
 
 avverso serio che non ha necessariamente una relazione causale con il trattamento,
-lo sperimentatore lo notifica immediatamente al promotore. Sono eccettuati gli
-eventi che non devono essere notificati immediatamente in virtù del protocollo della
-sperimentazione o del dossier per lo sperimentatore. Lo sperimentatore presenta un
-
-32
 33
+34
 
 10
 
@@ -715,6 +716,9 @@ Sperimentazioni cliniche con agenti terapeutici
 
 812.214.2
 
+lo sperimentatore lo notifica immediatamente al promotore. Sono eccettuati gli
+eventi che non devono essere notificati immediatamente in virtù del protocollo della
+sperimentazione o del dossier per lo sperimentatore. Lo sperimentatore presenta un
 rapporto scritto completo al promotore. I soggetti dello studio sono designati con un
 numero in codice.
 2 Eventi avversi e risultati di laboratorio anomali, qualificati dal protocollo della
@@ -753,6 +757,9 @@ presentano all’Istituto rispettivamente alla competente commissione d’etica 
 elenco annuale di tutte le reazioni avverse da medicamenti e degli eventi avversi di
 cui ai capoversi 1 e 2 e presentano un rapporto annuale in merito alla sicurezza dei
 soggetti dello studio.
+5 Il promotore è inoltre tenuto ad annunciare all’UFSP, entro il termine di cui al
+
+capoverso 2, reazioni avverse seria da radiofarmaci.35
 Art. 24
 
 Notificazione di eventi gravi nell’impiego di dispositivi medici
@@ -763,18 +770,23 @@ all’Istituto rispettivamente alla competente commissione d’etica gli eventi 
 delle sue caratteristiche essenziali, a un’etichettatura inadeguata o a istruzioni per
 l’uso inadeguate, che hanno provocato, o avrebbero potuto provocare, la morte o
 gravi lesioni alla salute dei pazienti, degli utilizzatori o di terzi.
+
+35
+
+Introdotto dal n. II 3 dell'O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+
+11
+
+812.214.2
+
+Sostanze terapeutiche
+
 2 Per tutta la durata della sperimentazione clinica, il promotore e lo sperimentatore
 
 presentano all’Istituto rispettivamente alla competente commissione d’etica un
 elenco annuale di tutti gli eventi di cui al capoverso 1 e presentano un rapporto
 annuale in merito alla sicurezza dei soggetti dello studio.
-
-11
-
-812.214.2
 Art. 25
-
-Sostanze terapeutiche
 
 Obbligo di conservare le informazioni
 
@@ -796,10 +808,10 @@ Direttive sul regime di autorizzazione e di notificazione
 
 documentazione; a tale scopo tiene conto delle norme internazionali armonizzate in
 questo campo.
-2 Per le sperimentazioni cliniche di cui all’articolo 16, l’Istituto, l’UFSP e l’UFAFP
+2 Per le sperimentazioni cliniche di cui all’articolo 16, l’Istituto, l’UFSP e l’UFAM
 
 emanano direttive congiunte sulla valutazione del rischio per l’uomo e per l’ambiente.
-Art. 26a34
+Art. 26a36
 
 Trattamento di dati personali
 
@@ -818,7 +830,19 @@ b.
 i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 valutare sperimentazioni cliniche.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199235 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199237 sulla protezione dei dati.
+
+36
+37
+
+12
+
+Introdotto dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
+RS 235.1
+
+Sperimentazioni cliniche con agenti terapeutici
+
+812.214.2
 
 Sezione 7: Ispezioni, misure amministrative e informazione dei Cantoni
 Art. 27
@@ -828,26 +852,12 @@ Ispezioni e misure amministrative
 1 L’Istituto può in ogni momento eseguire o far eseguire ispezioni presso i promoto-
 
 ri, le organizzazioni di ricerca a contratto e i centri di sperimentazione, le strutture e
-i laboratori e accedere a tutta la documentazione e ai dati concernenti la sperimentazione clinica.36 Ne informa le autorità cantonali. Queste possono partecipare
+i laboratori e accedere a tutta la documentazione e ai dati concernenti la sperimentazione clinica.38 Ne informa le autorità cantonali. Queste possono partecipare
 all’ispezione.
-34
-35
-36
-
-12
-
-Introdotto dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
-RS 235.1
-Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-Sperimentazioni cliniche con agenti terapeutici
-
-812.214.2
-
 2 L’Istituto può sospendere la sperimentazione clinica, vincolarne l’esecuzione a
 
 oneri e condizioni o vietarla se:
-a.37 vi sono motivi per ritenere che i requisiti per l’esecuzione delle sperimentazioni cliniche non sono soddisfatti, che la documentazione di cui all’articolo
+a.39 vi sono motivi per ritenere che i requisiti per l’esecuzione delle sperimentazioni cliniche non sono soddisfatti, che la documentazione di cui all’articolo
 14 è stata modificata senza notificazione o che la sperimentazione non è
 eseguita conformemente alla documentazione;
 b.
@@ -876,6 +886,10 @@ Art 28
 Informazione dei Cantoni
 
 L’Istituto comunica ai Cantoni interessati le informazioni seguenti:
+
+38
+39
+
 a.
 
 il tipo di sperimentazione clinica;
@@ -910,6 +924,15 @@ h.
 
 la fine o l’interruzione della sperimentazione clinica.
 
+Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+13
+
+812.214.2
+
+Sostanze terapeutiche
+
 Sezione 8: Organizzazione delle commissioni d’etica
 Art. 29
 
@@ -919,17 +942,6 @@ Organizzazione
 
 membri. Notificano i membri all’Istituto. Possono dichiarare competente una commissione d’etica di un altro Cantone.
 2 Disciplinano il finanziamento delle commissioni d’etica.
-
-37
-
-Nuovo testo giusta il n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-13
-
-812.214.2
-
-Sostanze terapeutiche
-
 3 Provvedono alla formazione e al perfezionamento dei membri delle commissioni
 d’etica. L’Istituto appoggia i Cantoni in tale ambito e trasmette ai membri delle
 commissioni d’etica informazioni specifiche.
@@ -968,7 +980,16 @@ delle conoscenze necessarie per valutare l’idoneità degli sperimentatori, le
 strutture, i protocolli delle sperimentazioni, la scelta dei soggetti dello studio
 e le misure per garantire la confidenzialità;
 
-abis.38 devono frequentare un corso introduttivo in vista dei compiti della commissione d’etica e perfezionarsi continuamente in tal senso;
+abis.40 devono frequentare un corso introduttivo in vista dei compiti della commissione d’etica e perfezionarsi continuamente in tal senso;
+
+40
+
+14
+
+Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+Sperimentazioni cliniche con agenti terapeutici
+
 b.
 
 sono indipendenti dagli sperimentatori e dai promotori;
@@ -979,6 +1000,8 @@ nelle decisioni sono indipendenti dalle autorità.
 
 Art. 32
 
+812.214.2
+
 Quorum
 
 1 Una commissione d’etica delibera validamente se sono presenti almeno cinque
@@ -987,17 +1010,7 @@ membri e la composizione è equilibrata ai sensi dell’articolo 30.
 2 Un membro di una commissione d’etica si astiene se lui stesso o una persona a lui
 
 vicina è materialmente o personalmente implicato.
-38
-
-14
-
-Introdotta dal n. I 6 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-Sperimentazioni cliniche con agenti terapeutici
-
 Art. 33
-
-812.214.2
 
 Obbligo di conservare i dati e diritto di consultazione
 
@@ -1024,7 +1037,7 @@ Art. 35
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199639 concernente gli studi clinici con prodotti immunobiologici è abrogata.
+L’ordinanza del 26 giugno 199641 concernente gli studi clinici con prodotti immunobiologici è abrogata.
 Art. 36
 
 Diritto transitorio
@@ -1041,7 +1054,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-39
+41
 
 [RU 1996 2342]
 
