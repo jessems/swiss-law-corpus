@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109291/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -65,6 +65,11 @@ Bordereaux d'impôt provisoires
 
 contribuable manque à ses obligations de coopération.
 
+3 Les montants facturés aux époux et payés conjointement par eux l’année de leur divorce ou de leur
+
+séparation sont répartis entre eux conformément à l’article 233, alinéa 3 LI [RSB 661.11], à moins que les
+époux demandent conjointement une autre répartition dans les 30 jours qui suivent la notification du
+décompte final. [Introduit le 17. 10. 2007]
 Art. 6
 2. Impôt sur les gains immobiliers
 L'impôt sur les gains immobiliers est perçu provisoirement en fonction de la déclaration personnelle
@@ -80,6 +85,10 @@ contribuable avec des intérêts.
 4 Tout montant inférieur au seuil de restitution est abandonné s'il ne peut pas être compensé avec une
 
 créance.
+5 Les montants facturés aux époux et payés conjointement par eux sont restitués aux époux qui ne vivent
+
+plus en ménage commun à raison de la moitié chacun, à moins que les époux demandent conjointement
+une autre répartition dans les 30 jours qui suivent la notification du décompte final. [Introduit le 17. 10. 2007]
 Art. 8
 Compensation
 1 L’impôt restituable peut être compensé avec toute créance dont la perception relève des autorités
@@ -91,6 +100,13 @@ fiscales du canton et de ses établissements ayant été mises en recouvrement. 
 4 Les autres compensations se font en priorité avec des créances d'impôt fédéral direct avant toute autre
 
 créance transmise pour perception à l'autorité d'encaissement.
+5 Les impôts restituables aux époux peuvent être compensés avec des obligations de paiement
+
+communes. Sont réputés obligations de paiement des tranches, des bordereaux provisoires, des
+décomptes finals et toute autre créance mise en recouvrement. Les obligations de paiement d’un seul des
+époux ne peuvent être compensées qu’avec la moitié au plus des impôts restituables. [Introduit le 17. 10.
+2007]
+
 Art. 9 [Teneur du 29. 10. 2003]
 Intérêts moratoires et intérêts rémunératoires
 1. Champ d'application
@@ -106,6 +122,7 @@ sont des rendements de fortune imposables.
 Art. 11
 3. Assujettissement aux intérêts
 Les intérêts ne courent que sur les impôts facturés.
+
 Art. 12
 4. Fixation du taux d'intérêt
 1 Le taux de l'intérêt moratoire et de l'intérêt rémunératoire est fixé pour chaque année fiscale en fonction
@@ -119,7 +136,6 @@ du 29. 10. 2003]
 
 Art. 13
 5. Année fiscale considérée
-
 Le taux des intérêts moratoires et des intérêts rémunératoires fixé par le Conseil-exécutif reste inchangé
 durant toute l'année fiscale considérée.
 Art. 14
@@ -160,6 +176,7 @@ Art. 20 [Teneur du 29. 10. 2003]
 L'assujettissement aux intérêts moratoires est suspendu durant le délai de paiement fixé par le décompte
 final (décompte définitif) et la dernière décision.
 Art. 21
+
 7. Acquittement de la dette fiscale
 Une dette fiscale est acquittée dès qu'elle est créditée au compte de l'autorité de perception.
 Art. 22
@@ -205,11 +222,10 @@ Art. 27
 But
 Les facilités de paiement visent à sauvegarder l'avenir économique de la personne contribuable
 passagèrement confrontée à des difficultés de paiement.
-Art. 28
-Droit aux facilités de paiement
-Toute personne contribuable qui réunit les conditions légales peut prétendre à des facilités de paiement.
-L'autorité compétente selon l'article 30 décide dans la limite de son pouvoir d'appréciation en fonction de la
-situation économique à la date d'examen de la demande.
+Art. 28 [Teneur du 20. 2. 2008]
+Situation déterminante [Teneur du 20. 2. 2008]
+L’autorité compétente au sens de l’article 30 décide, sur la base d’une appréciation consciencieuse, en
+fonction de la situation économique à la date d’examen de la demande.
 Art. 29
 Demande
 1 Toute demande de facilités de paiement est déposée, dûment motivée (budget du ménage à fournir sur
@@ -227,7 +243,6 @@ directives nécessaires.
 
 supérieure à 20'000 francs par année fiscale est invitée à produire un préavis. La commune peut relever
 ce seuil.
-
 3 Toute décision relative à des facilités de paiement des impôts cantonal et communal est arrêtée à titre
 
 définitif.
@@ -394,8 +409,8 @@ que les créanciers et créancières de même rang abandonnent partiellement leu
 e
 
 en cas de frais de maladie et d'autres frais de santé qui ne sont pas couverts par des tiers et qui
-peuvent mettre la personne contribuable dans une situation de dénuement à condition qu'ils
-n'aient pas déjà été pris en compte en procédure de taxation;
+peuvent mettre la personne contribuable dans une situation de dénuement; [Teneur du 17. 10.
+2007]
 
 f
 
@@ -405,6 +420,44 @@ intégrante et indispensable de sa prévoyance-vieillesse. A cet égard, la fort
 prise en compte à sa valeur vénale. L'impôt sur les bénéfices de liquidation est toujours acquitté
 par prélèvement sur la fortune.
 
+Art. 42a [Introduit le 17. 10. 2007]
+Déduction spéciale selon l’article 41 LI
+1 Le revenu imposable est fixé à zéro dans les cas suivants:
+
+a
+
+pour les personnes bénéficiaires de rentes vivant selon toute vraisemblance durablement dans
+un home médicalisé, un établissement médico-social ou la division médicalisée d’une maison de
+retraite, à condition qu’après déduction des frais socio-hôteliers la somme de leurs revenus soit
+inférieure au montant servant à couvrir les dépenses personnelles fixé par le Conseil-exécutif;
+
+b
+
+pour les autres personnes, à condition que la somme de leurs revenus soit selon toute
+vraisemblance durablement inférieure ou égale au minimum vital prévu par le droit des
+poursuites et que ces personnes ne perçoivent aucune aide sociale.
+
+2 Les revenus visés à l’alinéa 1 incluent les revenus non imposables.
+3 La déduction spéciale est exclue
+
+a
+
+si la fortune déclarée l’année pour laquelle la déduction est demandée est supérieure à 25 000
+francs pour les personnes seules et 40 000 francs pour les couples mariés ou
+
+b
+
+si la personne contribuable est propriétaire ou usufruitière d’immeubles.
+
+4 La commune compétente examine la légitimité de la déduction et dépose une demande auprès de
+
+l’Intendance cantonale des impôts.
+5 La déduction selon l’article 41, alinéa 1 LI [RSB 661.11] reste acquise les années suivantes si les
+
+revenus et la fortune déclarés chaque année sont inchangés.
+6 En cas de refus de la déduction spéciale, l’examen des conditions de remise au cours d’une éventuelle
+
+procédure de remise est réservé. Toute contestation dans le cadre de la taxation est exclue.
 Art. 43
 Impôt sur les gains immobiliers, impôt sur les successions et donations
 1 La remise des impôts sur les gains immobiliers ainsi que des impôts sur les successions et donations
@@ -463,17 +516,19 @@ cadre d'une procédure de faillite. Sa durée est limitée (art. 293 ss LP [RS 2
 3 Si la personne contribuable obtient un concordat judiciaire, la part non couverte du montant d'impôt est
 
 considérée comme remise.
+
 Art. 48
-Concordat extra-judiciaire
-1 L'adhésion à un concordat extra-judiciaire n'est possible qu'en cas d'adhésion de la majorité des autres
+Concordat extrajudiciaire
+1 L'adhésion à un concordat extrajudiciaire n'est possible qu'en cas d'adhésion de la majorité des autres
 
 créanciers et créancières de même rang et uniquement si la somme de leurs créances représente au
-moins la moitié de l'ensemble des créances de troisième classe (art. 219 LP [RS 281.1]). La part non
-couverte du montant d'impôt est considérée comme remise. [Teneur du 29. 10. 2003]
+moins la moitié des créances des autres créanciers et créancières de même rang de la troisième classe
+[Teneur du 17. 10. 2007] (art. 219 LP [RS 281.1]). La part non couverte du montant d'impôt est considérée
+comme remise. [Teneur du 29. 10. 2003]
 2 Un règlement amiable (art. 333 LP [RS 281.1]) peut être approuvé dans les mêmes conditions que le
 
-concordat extra-judiciaire.
-3 Le concordat extra-judiciaire doit pouvoir assainir durablement la situation économique de la personne
+concordat extrajudiciaire.
+3 Le concordat extrajudiciaire doit pouvoir assainir durablement la situation économique de la personne
 
 contribuable. [Introduit le 29. 10. 2003]
 Art. 49
@@ -496,15 +551,10 @@ communal.
 3 Si seule la commune rejette la demande de remise d'impôt, la personne contribuable peut exiger d'elle
 
 qu'elle lui en fournisse les motifs par écrit.
-Art. 51
-Décision sur demande
-1 Il est statué à titre définitif sur la demande de remise d'impôt relative aux impôts cantonal et communal
-
-(art. 240, al. 5 LI [RSB 661.11]).
-
-2 Toute modification a posteriori de la taxation fondant la remise d'impôt engendre un nouvel examen de
-
-la demande de remise.
+Art. 51 [Teneur du 20. 2. 2008]
+Réexamen de la demande de remise [Teneur du 20. 2. 2008]
+Toute modification a posteriori de la taxation fondant la remise d’impôt engendre un nouvel examen de la
+demande de remise.
 7. Eliminations de créances irrécouvrables
 Art. 52
 1 Les offices d'encaissement identifient les impôts cantonaux qui sont irrécouvrables et les éliminent.
@@ -586,14 +636,13 @@ Art. 56
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
-
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe [Teneur du 29. 11. 2006]
-Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2007 est
-indiqué dans le tableau ci-après [Ce tableau indique pour mémoire les taux d'intérêt toujours valables des
-années fiscales antérieures de 1996 à 2006]:
+Annexe [Teneur du 12. 12. 2007]
+Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2008 est
+indiqué dans le tableau ci-dessous: [Ce tableau indique pour mémoire les taux d'intérêt toujours valables des
+années fiscales antérieures de 1997 à 2007]:
 Année fiscale
 
 Taux de l'intérêt
@@ -605,13 +654,25 @@ Taux de l'intérêt
 moratoire et de l'intérêt
 rémunératoire
 
-2007
+2008
 
-3,5
+4,0
 
-4,25
+3,75
+
+2002 [ACE du
+19.12.2001 pour l’année
+fiscale 2002]
+
+2007 [Modification du 29 3,5
 
 2001 [ACE du
+
+novembre 2006 de
+l’appendice à
+l’ordonnance sur la
+perception]
+
 20.12.2000 pour l'année
 fiscale 2001]
 
@@ -620,11 +681,12 @@ fiscale 2001]
 3,25
 
 2000 [ACE du
-
-4
-
 14.12.1999 pour l'année
 fiscale 2000]
+
+4,25
+
+4
 
 2005
 
@@ -659,22 +721,6 @@ d'impôts directs (RSB
 661.738.2) valable pour
 l'année fiscale 2003]
 
-2002 [ACE du
-
-1997 [ACE du
-
-4
-
-4,5
-
-13.11.1996 pour l'année
-fiscale 1997]
-
-3,75
-
-19.12.2001 pour l'année
-fiscale 2002]
-
 Appendice
 18.10.2000 O
 ROB 00–101; en vigueur dès le 1. 1. 2001
@@ -685,10 +731,17 @@ ROB 03–107; en vigueur dès le 1. 1. 2004
 ROB 04–99; en vigueur dès le 1. 1. 2005
 29.11.2006 O
 ROB 07–15; en vigueur dès le 1. 1. 2007
+17.10.2007 O
+ROB 07–114; en vigueur dès le 1. 1. 2008
+12.12.2007 O
+ROB 08–5; en vigueur dès le 1. 1. 2008
+20.2.2008 O
+ROB 08–30; en vigueur dès le 1. 1. 2008
 
-1996 [ACE du
-14.12.1994 inchangé
-pour l'année fiscale
-1996]
+1997 [ACE du
+13.11.1996 pour l'année
+fiscale 1997]
 
-5
+4
+
+4,5
