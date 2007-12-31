@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich)"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20070201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technischen Hochschulen
 414.110.3
 
 (Verordnung ETH-Bereich)
-vom 19. November 2003 (Stand am 13. Februar 2007)
+vom 19. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -96,7 +96,7 @@ der Altersgrenze nach Artikel 21 des Bundesgesetzes vom 20. Dezember 19463 über
 die Alters- und Hinterlassenenversicherung (AHVG). In Ausnahmefällen kann der
 Bundesrat das Arbeitsverhältnis im Einverständnis mit dem Präsidenten oder der
 Präsidentin verlängern.
-3 Der Präsident oder die Präsidentin ist vollamtlich tätig.
+3 ...4
 4 Der
 
 Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung
@@ -104,7 +104,7 @@ Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung
 
 5 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
 
-15. März 20014 sinngemäss Anwendung.
+15. März 20015 sinngemäss Anwendung.
 Art. 4
 
 Planung, Steuerung und strategisches Controlling
@@ -120,11 +120,14 @@ und die Zielvereinbarungen.
 2
 3
 4
+5
 
 2
 
 SR 172.220.111.6
 SR 831.10
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6709).
 SR 172.220.113
 
 Verordnung ETH-Bereich
@@ -159,7 +162,7 @@ Schaffung und Aufhebung von Forschungsanstalten.
 
 Art. 6
 
-Anhörung5
+Anhörung6
 
 Vor der Beschlussfassung über Geschäfte nach Artikel 5 Buchstaben a, c und e hört
 der ETH-Rat die betroffenen ETH und Forschungsanstalten und die Gruppen der
@@ -175,10 +178,10 @@ der Direktoren und Direktorinnen der Forschungsanstalten
 1 Die Wahlverfügung des Bundesrates enthält den Beginn der Amtsdauer.
 2 Für die Begründung und die Beendigung des Arbeitsverhältnisses gelten Artikel 2
 
-Absätze 1 und 3 sowie Artikel 3 der Amtsdauerverordnung 17. Oktober 20016.
+Absätze 1 und 3 sowie Artikel 3 der Amtsdauerverordnung 17. Oktober 20017.
 3 Das Arbeitsverhältnis endet beim Erreichen der Altersgrenze nach Artikel 21 des
 
-AHVG7. In Ausnahmefällen kann der Bundesrat das Arbeitsverhältnis im Einverständnis mit den betroffenen Personen verlängern.
+AHVG8. In Ausnahmefällen kann der Bundesrat das Arbeitsverhältnis im Einverständnis mit den betroffenen Personen verlängern.
 4 Der
 
 Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung
@@ -186,16 +189,16 @@ Lohn richtet sich nach Artikel 4 Absatz 1 der Amtsdauerverordnung
 
 5 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
 
-15. März 20018 sinngemäss Anwendung.
+15. März 20019 sinngemäss Anwendung.
 6 Der Bundesrat kann in begründeten Einzelfällen das Arbeitsverhältnis dem Obliga-
 
-tionenrecht9 unterstellen.
+tionenrecht10 unterstellen.
 
-5
 6
 7
 8
 9
+10
 
 Fassung gemäss Ziff. I der V vom 31. Jan. 2007 (AS 2007 355).
 SR 172.220.111.6
@@ -206,7 +209,7 @@ SR 220
 3
 
 414.110.3
-Art. 810
+Art. 811
 
 Hochschule
 
@@ -224,7 +227,7 @@ Schulleitungen beziehungsweise der Direktionen
 
 weise der Direktionen der Forschungsanstalten hält den Wegfall der gedeihlichen
 Zusammenarbeit mit dem Schulpräsidenten oder der Schulpräsidentin beziehungsweise mit dem Direktor oder der Direktorin der Forschungsanstalt als Grund für eine
-ordentliche Kündigung nach Artikel 12 Absatz 6 Buchstabe f des Bundespersonalgesetzes vom 24. März 2000 (BPG)11 fest.
+ordentliche Kündigung nach Artikel 12 Absatz 6 Buchstabe f des Bundespersonalgesetzes vom 24. März 2000 (BPG)12 fest.
 2 Vor dem Entscheid hört der ETH-Rat die betroffene Person an.
 3 Wird aus dem in Absatz 1 genannten Grund eine Kündigung ausgesprochen, so
 
@@ -255,8 +258,8 @@ stellen.
 
 sinngemäss.
 
-10
 11
+12
 
 4
 
@@ -389,14 +392,7 @@ stammen.
 2 Die Tresorerievereinbarung zwischen der Eidgenössischen Finanzverwaltung und
 
 dem ETH-Bereich regelt die Verzinsung von Drittmitteln.
-
-6
-
-Verordnung ETH-Bereich
-
 Art. 19
-
-414.110.3
 
 Tresorerie und Zahlungsverkehr
 (Art. 40 Abs. 2 Ziff. 1 ETH-Gesetz)
@@ -407,7 +403,13 @@ rerievereinbarung ab.
 2 Der Zahlungsverkehr des ETH-Bereiches erfolgt über Konten bei privat- oder
 
 öffentlichrechtlichen Finanzinstituten.
-Art. 19a12
+6
+
+Verordnung ETH-Bereich
+
+Art. 19a13
+
+414.110.3
 
 Risikomanagement
 
@@ -458,16 +460,6 @@ Zahlungsrahmens (Art. 34b ETH-Gesetz).
 
 über wesentliche Entwicklungen der Risikosituation und der Versicherungsdeckungen bei den ETH und bei den Forschungsanstalten.
 
-12
-
-Eingefügt durch Ziff. I der V vom 31. Jan. 2007 (AS 2007 355).
-
-7
-
-414.110.3
-
-Hochschule
-
 6. Abschnitt: Schlussbestimmungen
 Art. 20
 
@@ -482,9 +474,20 @@ Art. 21
 
 unentgeltlich dem ETH-Bereich zugewiesen beziehungsweise ins Eigentum der
 ETH und der Forschungsanstalten überführt.
+
+13
+
+Eingefügt durch Ziff. I der V vom 31. Jan. 2007 (AS 2007 355).
+
+7
+
+414.110.3
+
+Hochschule
+
 2 Bestimmungen, die gestützt auf die Verordnung ETH-Bereich vom 6. Dezember
 
-199913 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200314 des
+199914 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200315 des
 ETH-Gesetzes oder gestützt auf die vorliegende Verordnung erlassen werden.
 3 Bis zum Inkrafttreten der Verordnung des ETH-Rates zum Rechnungswesen gelten
 
@@ -495,8 +498,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-13
 14
+15
 
 8
 
@@ -514,43 +517,42 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung ETH-Bereich vom 6. Dezember 199915;
+Verordnung ETH-Bereich vom 6. Dezember 199916;
 
 2.
 
-ETH-Verordnung vom 13. Januar 199316;
+ETH-Verordnung vom 13. Januar 199317;
 
 3.
 
-EAWAG-Verordnung vom 13. Januar 199317;
+EAWAG-Verordnung vom 13. Januar 199318;
 
 4.
 
-PSI-Verordnung vom 13. Januar 199318;
+PSI-Verordnung vom 13. Januar 199319;
 
 5.
 
-WSL-Verordnung vom 13. Januar 199319;
+WSL-Verordnung vom 13. Januar 199320;
 
 6.
 
-EMPA-Verordnung vom 13. Januar 199320.
+EMPA-Verordnung vom 13. Januar 199321.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
 1. Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199821
+25. November 199822
 Anhang
 ...
 
-2. Verordnung vom 14. Dezember 199822 über das
+2. Verordnung vom 14. Dezember 199823 über das
 Immobilienmanagement und die Logistik des Bundes
 Art. 6 Abs. 1 Bst. b
 ...
 Art. 15 Abs. 1 Einleitungssatz
 ...
-15
 16
 17
 18
@@ -558,6 +560,7 @@ Art. 15 Abs. 1 Einleitungssatz
 20
 21
 22
+23
 
 [AS 2000 198, 2001 2197 Anhang Ziff. II 5]
 [AS 1993 832, 1995 3852]
@@ -577,7 +580,7 @@ Hochschule
 Anhang
 ...
 
-3. Organisationsverordnung vom 28. Juni 200023 für das
+3. Organisationsverordnung vom 28. Juni 200024 für das
 Eidgenössische Departement des Innern
 Art. 13 Abs. 1
 ...
@@ -586,7 +589,7 @@ Art. 14 Abs. 2 Bst. d und 3 Bst. e
 Art. 16
 ...
 
-23
+24
 
 10
 
