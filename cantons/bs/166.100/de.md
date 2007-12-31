@@ -1,314 +1,346 @@
 ---
 jurisdiction: "BS"
 number: "166.100"
-title: "Gesetz betreffend die Pensionskasse des Basler Staatspersonals"
+title: "Gesetz betreffend die Pensionskasse Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/15515/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3637"
 format: "pdf"
 ---
 
-166.100
-
-Pensionskassengesetz
-
-Gesetz betreffend die Pensionskasse Basel-Stadt
-(Pensionskassengesetz, PKG)
-Vom 20. März 1980
-Vorbemerkung
-Mit Beschluss vom 15. Februar 1995 (wirksam seit 1. Juli 1995), publiziert am 22. Februar 1995, hat der Grosse Rat eine Änderung des Pensionskassengesetzes, der Übergangsordnung zum Pensionskassengesetz (SG 166.110) sowie des Beamtengesetzes (SG 162.100) verabschiedet. Durch diese Revision ist die seit Erlass der Übergangsordnung am
-20. November 1984 geltende Sistierung des Pensionskassengesetzes
-teilweise aufgehoben.
-Der besseren Übersichtlichkeit wegen sind die nunmehr anwendbaren Bestimmungen des Pensionskassengesetzes mit einem schwarzen
-Balken gekennzeichnet.
-Basel, im September 1995
-
-Redaktion der
-Systematischen Gesetzessammlung
-
-1
-1. 5. 2007 76
-
-leere Seite
-
 Pensionskassengesetz
 
 166.100
 
 Gesetz betreffend die Pensionskasse Basel-Stadt
-(Pensionskassengesetz, PKG)1)
-Vom 20. März 1980
+(Pensionskassengesetz)
+Vom 28. Juni 2007
 
-Erster Abschnitt: Allgemeines
-Name, Rechtsnatur und Zweck2)
-§ 1.2) Unter dem Namen «Pensionskasse Basel-Stadt» (genannt
-Kasse) besteht eine selbständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in
+den Ratschlag des Regierungsrates Nr. 05.1314.01 vom 30. August 2006
+sowie in den Bericht der Spezialkommission Totalrevision Pensionskassengesetz Nr. 05.1314.02 vom 30. Mai 2007, beschliesst:
+
+Erster Abschnitt: Allgemeine Bestimmungen
+i. allgemeines
+Rechtsnatur und Zweck
+§ 1. Unter dem Namen «Pensionskasse Basel-Stadt» (genannt Pensionskasse) besteht eine öffentlich-rechtliche Anstalt mit eigener
+Rechtspersönlichkeit.
 2
-Die Kasse bezweckt die berufliche Vorsorge für die Mitarbeiterinnen
-und Mitarbeiter des Staates und der angeschlossenen Institutionen und
-schützt die Versicherten und deren Angehörige insbesondere gegen die
+Die Pensionskasse bezweckt die berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter des Staates und der angeschlossenen Institutionen und schützt die Versicherten und deren Angehörige gegen die
 wirtschaftlichen Folgen von Alter, Tod und Invalidität.
 3
-Die Kasse führt die obligatorische Vorsorge gemäss BVG durch und
-unterliegt den massgebenden Bundesgesetzen über die berufliche Vorsorge. Sie ist im Register für die berufliche Vorsorge des Kantons Basel-Stadt eingetragen.
+Die Pensionskasse führt die obligatorische Vorsorge gemäss dem
+Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) durch und unterliegt den massgebenden Bundesgesetzen über die berufliche Vorsorge. Sie ist im Register für die berufliche Vorsorge des Kantons Basel-Stadt eingetragen.
 4
-Die Kasse garantiert in jedem Fall die Mindestleistungen gemäss
-BVG.
-Anschluss anderer Institutionen
-§ 2.3) Die Kasse kann auf Antrag des Regierungsrates mit öffentlichen und privaten Institutionen, welche Aufgaben im öffentlichen Interesse des Kantons Basel-Stadt erfüllen, Verträge über die Versicherung ihrer Mitarbeiterinnen und Mitarbeiter abschliessen.
+Die Pensionskasse garantiert in jedem Fall die Mindestleistungen gemäss BVG.
+Angeschlossene Institutionen
+§ 2. Die Pensionskasse kann mit öffentlichen und privaten Institutionen, welche Aufgaben im öffentlichen Interesse des Kantons BaselStadt erfüllen, Verträge über die Versicherung ihrer Mitarbeiterinnen
+und Mitarbeiter abschliessen.
 2
+Die Pensionskasse kann den angeschlossenen Institutionen andere,
+vom Pensionskassengesetz abweichende Vorsorgepläne anbieten. Sofern der Anschlussvertrag nichts anderes bestimmt, gelten die Bestimmungen des Pensionskassengesetzes auch für versicherte Personen der
+angeschlossenen Institution. Der Verwaltungsrat erlässt hierzu die erforderlichen Ausführungsbestimmungen.
+3
 Die Institutionen tragen die Kosten während der Dauer des Anschlusses.
-Struktur der Kasse
-§ 3. Die Kasse besteht aus einer Versicherungskasse und einer Sparkasse.
 
+1
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+Reglemente
+§ 3. Die Pensionskasse erlässt Ausführungsbestimmungen zu diesem
+Gesetz in der Form von Reglementen. Soweit die Reglemente Bestimmungen mit Auswirkungen auf die Höhe der Beiträge des Staates enthalten, bedürfen sie der Genehmigung des Regierungsrates.
+Kreis der Versicherten
+§ 4. In der Pensionskasse werden Personen versichert, die gemäss
+BVG der obligatorischen Versicherung unterstehen und die:
+a) im Dienste des Kantons Basel-Stadt stehen oder
+b) Mitarbeiterinnen und Mitarbeiter der vertraglich angeschlossenen
+Institutionen gemäss § 2 sind.
+2
+Das Reglement kann vorsehen, dass Personen, die von der obligatorischen Versicherung deshalb ausgeschlossen sind, weil ihre Tätigkeit
+nebenberuflich erfolgt, zusätzlich aufgenommen werden.
+3
+Das Reglement oder die Anschlussverträge können Ausnahmen von
+der Beitrittspflicht vorsehen oder den zu versichernden Personenkreis
+einschränken.
+Freiwillige Versicherung
+§ 5. Die freiwillige Versicherung gemäss Art. 46 und 47 BVG ist ausgeschlossen. Vorbehalten bleibt die Entrichtung freiwilliger Beiträge
+gemäss § 19 Abs. 4.
+Auskunfts- und Meldepflicht
+§ 6. Die Versicherten haben der Pensionskasse über alle für ihre Versicherung massgebenden Verhältnisse, insbesondere über Änderungen
+des Zivilstandes und der Familienverhältnisse, ohne besondere Aufforderung wahrheitsgetreue Auskunft zu geben.
+2
+Die Pensionskasse kann eine Gesundheitsprüfung anordnen.
+3
+Die Arbeitgeber sind verpflichtet, alle zur Führung des Versicherungsverhältnisses nötigen Angaben und Auskünfte zu erteilen.
+Leistungskürzung; Anrechnung von Leistungen Dritter; Rückerstattung
+§ 7. Das Reglement enthält Bestimmungen über die Kürzung der
+Leistungen bei Verletzung von Auskunfts- und Meldepflichten und bei
+schwerem Verschulden sowie über die Anrechnung von Leistungen
+Dritter und über die Rückerstattung zu Unrecht bezogener Leistungen.
+
+2
+
+Pensionskassengesetz
+
+166.100
+
+Vorbezug und Verpfändung für Wohneigentum
+§ 8. Die versicherte Person kann für Wohneigentum nach Massgabe
+des Bundesrechts einen Vorbezug der Austrittsleistung verlangen oder
+ihren Anspruch auf Vorsorgeleistungen oder auf Austrittsleistung verpfänden.
+2
+Die Bedingungen werden im Reglement geregelt. Für den administrativen Aufwand im Zusammenhang mit Gesuchen für Wohneigentumsförderung kann die Pensionskasse eine Gebühr erheben.
+
+ii. versicherter lohn
+Höhe des versicherten Lohnes
+§ 9. Der versicherte Lohn entspricht dem Jahreslohn, vermindert um
+einen Koordinationsabzug von 3/8 des Lohnes, höchstens jedoch in
+Höhe des Höchstbetrages der ordentlichen AHV-Altersrente.
+2
+Der Jahreslohn entspricht dem voraussichtlichen jährlichen Grundlohn einschliesslich 13. Monatslohn.
+3
+Der gemäss Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt das Maximum
+von Lohnklasse 22 übersteigende Betrag wird nur zu 50% versichert
+und der das Maximum der Lohnklasse 28 übersteigende Betrag wird
+nicht berücksichtigt.
+4
+Bei Versicherten des BVG-Plans (§ 25) entspricht der versicherte
+Lohn dem koordinierten Lohn gemäss Art. 8 BVG.
+Versicherter Lohn bei Teilzeitbeschäftigten
+§ 10. Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die
+Ermittlung des versicherten Lohnes gemäss § 9 berücksichtigt.
+2
+Näheres bestimmt das Reglement.
+Zulagen
+§ 11. Durch das Reglement wird bestimmt, ob und wie weit anderweitige sich aus dem Arbeitsverhältnis ergebende Zulagen, Vergütungen
+und dergleichen für die Ermittlung des versicherten Lohnes berücksichtigt werden.
+2
+Der aus regelmässiger Schichtarbeit zusätzlich erzielte Lohn wird im
+Rahmen der Sparkasse (vgl. § 41) beitragspflichtig.
+
+3
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+iii. austrittsleistung
+Anspruch auf Austrittsleistung; Höhe
+§ 12. Die versicherte Person hat Anspruch auf eine Austrittsleistung,
+wenn ihr Arbeitsverhältnis vor dem Eintritt eines Vorsorgefalles beendet wird, ohne dass Leistungen gemäss diesem Gesetz fällig werden.
+Für Magistratspersonen richtet sich der Anspruch nach § 46.
+2
+Wird das Arbeitsverhältnis nach Vollendung des 58. Altersjahres, jedoch vor dem ordentlichen Rücktrittsalter beendet und wird durch die
+versicherte Person ein Arbeitsverhältnis bei einem anderen Arbeitgeber eingegangen, welches zu einem neuen Vorsorgeverhältnis führt,
+oder wird eine selbständige Erwerbstätigkeit aufgenommen, besteht
+wahlweise Anspruch auf die Austrittsleistung oder auf Altersleistungen.
+3
+Die Austrittsleistung wird fällig mit dem Austritt aus der Pensionskasse. Ab diesem Zeitpunkt wird die Austrittsleistung gemäss den Vorgaben des Bundesrechts verzinst.
+4
+Höhe und Berechnung der Austrittsleistung werden durch das Reglement festgelegt.
+Nachdeckung
+§ 13. Die versicherte Person bleibt während eines Monats nach Auflösung des Vorsorgeverhältnisses für den Invaliditäts- und Todesfall
+versichert, längstens aber bis zum Beginn eines neuen Vorsorgeverhältnisses.
+
+Zweiter Abschnitt: Finanzierung und Vermögen
+iv. allgemeine bestimmungen
+Grundsätze der Finanzierung
+§ 14. Die Finanzierung der Pensionskasse erfolgt durch Beiträge der
+Versicherten und der Arbeitgeber und durch die Erträge des Vermögens.
+2
+Die Beiträge werden in der Regel monatlich erhoben. Die Arbeitgeber ziehen den Beitragsanteil der Versicherten vom Lohn ab. Sie schulden der Pensionskasse die gesamten Beiträge.
+3
+Die Beiträge sollen zusammen mit den Vermögenserträgen sicherstellen, dass die Vorsorgeverpflichtungen langfristig voll gedeckt sind
+(Grundsatz des Kapitaldeckungsverfahrens mit Bilanzierung in geschlossener Kasse).
+4
+Die Finanzierung der Vorsorge für die Versicherten der angeschlossenen Institutionen erfolgt getrennt von derjenigen für das Staatspersonal.
+5
+Die Berechnung der Deckungsgrade richtet sich nach den bundesrechtlichen Bestimmungen.
+
+4
+
+Pensionskassengesetz
+
+166.100
+
+Vermögensanlage
+§ 15. Das Vermögen ist so zu bewirtschaften, dass Sicherheit des Vorsorgezwecks, marktkonformer Ertrag, angemessene Risikoverteilung
+sowie Liquidität gewährleistet sind.
+2
+Die Ziele und Grundsätze, die Durchführung und Überwachung der
+Vermögensanlage werden im Reglement festgehalten.
+Reserven und Rückstellungen
+§ 16. Zur Absicherung von Wert- und Renditeschwankungen des
+Vermögens und von versicherungstechnischen Risiken bildet die Pensionskasse Schwankungsreserven sowie versicherungstechnische
+Rückstellungen in angemessener Höhe.
+
+v. beiträge der versicherten
+Beginn und Ende der Beitragspflicht
+§ 17. Die Beitragspflicht beginnt mit der Aufnahme in die Pensionskasse und dauert unter Vorbehalt von Abs. 2 bis zum Austritt bzw. bis
+zum Entstehen eines Anspruchs auf Leistungen, längstens jedoch bis
+zum Erreichen des ordentlichen Rücktrittsalters.
+2
+Für eine vollinvalide versicherte Person besteht keine Beitragspflicht
+für die Dauer der Invalidität. Für eine versicherte Person, die teilinvalid oder teilpensioniert ist, vermindern sich die wiederkehrenden Beiträge nach Massgabe des Invaliditäts- bzw. Pensionierungsgrades.
+Beiträge der Versicherten
+§ 18. Die Versicherten leisten ab 1. Januar nach Vollendung des
+17. Altersjahres einen nicht Kapital bildenden wiederkehrenden Beitrag von 1,5% des versicherten Lohnes.
+2
+Ab 1. Januar nach Vollendung des 24. Altersjahres leisten die Versicherten einen wiederkehrenden Beitrag von 8,5% des versicherten
+Lohnes.
+3
+Bei jeder Erhöhung des versicherten Lohnes, die ab 1. Januar nach
+Vollendung des 24. Altersjahres erfolgt und die nicht auf eine Erhöhung des Beschäftigungsgrades zurückzuführen ist, leisten die Versicherten einen einmaligen, in der Regel auf 12 Monate verteilten Beitrag, welcher in Prozenten der Erhöhung des versicherten Lohnes definiert ist. Der Prozentsatz entspricht dem jeweiligen Lebensalter (Kalenderjahr minus Geburtsjahr) der versicherten Person. Vorbehalten
+bleibt Abs. 4.
+4
+Wird der versicherte Jahreslohn einer versicherten Person um mehr
+als 10% bzw. ab Alter 50 um mehr als 5% erhöht, so wird auf demjenigen Teil der Erhöhung, der 10% bzw. 5% übersteigt, wie bei einem
+Neueintritt verfahren. Teuerungsbedingte Lohnerhöhungen werden
+hierfür nicht berücksichtigt.
+
+5
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+5
+
+Die Versicherten des BVG-Plans (§ 25) leisten einen Beitrag an die
+Altersvorsorge von 3,5% (Alter 25–34), 5% (Alter 35–44), 7,5% (Alter
+45–54) sowie von 9% (ab Alter 55) des koordinierten Lohnes gemäss
+Art. 8 BVG.
+6
+Ab 1. Januar nach Vollendung des 24. Altersjahres entrichten
+Schichtdienstleistende einen wiederkehrenden Beitrag von 8,5% der
+Schichtzulagen in die Sparkasse gemäss § 41.
+Eintrittsleistung; Einkauf zusätzlicher Leistungen
+§ 19. Bei Eintritt in die Pensionskasse sind die Austrittsleistungen
+aus früheren Vorsorgeverhältnissen sowie allfällige Freizügigkeitsguthaben bei Freizügigkeitseinrichtungen als Eintrittsleistung an die Pensionskasse zu überweisen. Diese werden für den Einkauf in die vollen
+Leistungen, finanziert ab Alter 25, verwendet.
+2
+Reicht die Austrittsleistung früherer Vorsorgeverhältnisse nicht aus,
+um voll versichert zu sein, werden die Leistungen gekürzt. Die Höhe
+der Kürzung ist aus dem Reglement ersichtlich.
+3
+Die versicherte Person kann eine Kürzung durch eine Einmaleinlage
+oder einen beim Eintritt festzulegenden festen Zusatzbeitrag auskaufen. Später kann, die volle Arbeitsfähigkeit vorausgesetzt, eine Kürzung jederzeit durch freiwillige Einlagen ausgekauft werden. Hat die
+versicherte Person die Kürzung vollständig ausgekauft, kann sie Beiträge in das separate Sparkapital (vgl. § 41) leisten, um damit den Auskauf einer Kürzung infolge vorzeitiger Pensionierung oder eine zusätzliche Überbrückungsrente zu finanzieren.
+4
+Die versicherte Person kann auf dem AHV-pflichtigen Lohn, den sie
+zusätzlich von anderen Arbeitgebern erhält, Beiträge in der Höhe von
+25,5% in das separate Sparkapital (vgl. § 41) leisten, sofern dieser Lohn
+bei keiner anderen Vorsorgeeinrichtung versichert ist. Für die Bearbeitung wird eine Verwaltungsgebühr erhoben, die vom Verwaltungsrat
+festzulegen ist.
+5
+Näheres bestimmt das Reglement.
+
+vi. beiträge der arbeitgeber
+Beiträge des Staates
+§ 20. Der Staat leistet einen pauschalen wiederkehrenden Beitrag
+von 20% der Summe der versicherten Löhne sowie jährlich per 1. Januar eine Einlage in den Teuerungsfonds Staat (§ 27) in der Höhe von
+5% der Summe der versicherten Löhne. Vorbehalten bleibt § 23 Abs. 2.
+Beiträge der angeschlossenen Institutionen
+§ 21. Die Beiträge der angeschlossenen Institutionen werden durch
+das Reglement und durch den jeweiligen Anschlussvertrag bestimmt.
+Die Beiträge sind nach versicherungstechnischen Grundsätzen pauschal oder individuell so festzulegen, dass langfristig jede Institution
+die vollen Kosten ihrer Vorsorge (inkl. der Verwaltung) selbst trägt.
+
+6
+
+Pensionskassengesetz
+
+166.100
+
+Beiträge für Versicherte des BVG-Plans und für Schichtdienstleistende
+§ 22. Für die Versicherten des BVG-Plans (§ 25) leisten die Arbeitgeber einen Beitrag in der Höhe der Beiträge der Arbeitnehmenden (vgl.
+§ 18 Abs. 5). Zusätzlich leisten sie einen Risikobeitrag von 5% des koordinierten Lohnes.
+2
+Die Arbeitgeber leisten einen Sparbeitrag auf Schichtzulagen in
+Höhe von 17%.
+
+vii. unter- und überdeckung
+Unterdeckung, Sanierung
+§ 23. Fällt der Deckungsgrad im Bereich Staat oder bei einer angeschlossenen Institution unter 100%, so hat die Pensionskasse Massnahmen zu prüfen, um die Unterdeckung innert einer angemessenen Frist
+beheben zu können. Fällt der Deckungsgrad unter 95%, sind zwingend
+Sanierungsmassnahmen zu treffen.
+2
+Der Verwaltungsrat ist berechtigt, die Zuweisung von Beiträgen des
+Staates an den Teuerungsfonds (vgl. § 20) zu reduzieren und die entsprechenden Mittel für Sanierungsmassnahmen einzusetzen.
+3
+Die einzelnen Massnahmen und die Zuständigkeiten sind im Reglement aufzuführen, wobei die wirtschaftliche Last der Sanierung zu gleichen Teilen auf Arbeitgeber und Destinatärinnen und Destinatäre zu
+verteilen ist.
+Überdeckung; freie Mittel
+§ 24. Liegt der Deckungsgrad im Bereich Staat oder bei einer angeschlossenen Institution über 100% und sind zudem die Wertschwankungsreserven (vgl. § 16) in ihrem Zielwert durch Aktiven gedeckt, so
+sind freie Mittel vorhanden.
+2
+Die Möglichkeiten der Verwendung freier Mittel werden durch das
+Reglement bestimmt.
+
+Dritter Abschnitt: Leistungen
+viii. gemeinsame bestimmungen
+Mitarbeitende im Stundenlohn und kurzzeitig Angestellte
+§ 25. Folgende Mitarbeitende werden nach den Mindestleistungen
+gemäss BVG versichert (BVG-Plan):
+a) Personen, die im Stundenlohn angestellt sind;
+b) Personen, die auf maximal 6 Monate befristet angestellt sind;
+c) BVG-pflichtige Personen, die nach Vollendung des 63. Altersjahres angestellt werden.
+2
+Die Beiträge richten sich nach § 18 Abs. 51) und § 22.
 1)
 
-Titel sowie §§ 1 samt Titel, 2, 13, 28 samt Titel, 38a, 55, 56 samt Titel, 57 samt Titel, 58 samt Titel, 60 samt Titel, 61 samt Titel sowie 62 in der Fassung des GRB
-vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Abschn. II. dieses GRB enthält folgende Übergangsbestimmung: Die vom Regierungsrat gestützt auf das bisherige Recht erlassenen Vollzugsvorschriften gelten so lange, bis der Verwaltungsrat gestützt auf § 56 Abs. 3
-lit. b etwas anderes beschliesst.
-2)
-§ 1 samt Titel: Siehe Fussnote 1.
-3)
-§ 2: Siehe Fussnote 1.
-
-3
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Zweiter Abschnitt: Mitgliedschaft
-A. Allgemeine Bestimmungen
-
-Beitritt4)
-§ 4.4) Mitarbeiterinnen und Mitarbeiter, Mitglieder des Regierungsrates sowie Gerichtspräsidentinnen und -präsidenten gehören der
-Kasse als Mitglieder an, sofern sie nach den Bestimmungen des BVG
-der obligatorischen Versicherung unterstellt sind.
-2
-Die Kasse kann Ausnahmen von der Beitrittspflicht vorsehen bzw.
-den zu versichernden Personenkreis einschränken.
-3
-Arbeitnehmerinnen und Arbeitnehmer, die nicht unter die obligatorische Versicherungspflicht gemäss BVG fallen, können bei Vorliegen
-eines unbefristeten Dienstverhältnisses im Monatslohn bei einem Beschäftigungsgrad von mindestens 20% die Versicherung in Abteilung II
-beantragen. Die Bedingungen werden im Reglement geregelt.
-Auskunfts-, Mitwirkungs- und Meldepflicht5)
-§ 5.5) Neu in die Kasse aufzunehmende und bereits versicherte Personen sowie Anspruchsberechtigte sind zu wahrheitsgetreuer Auskunft
-über alle das Versicherungsverhältnis betreffenden Fragen verpflichtet
-und haben sich den allfällig geforderten ärztlichen Untersuchungen zu
-unterziehen. Sie haben von sich aus alle Tatsachen zu melden, welche
-das Versicherungsverhältnis beeinflussen können.
-Beitragspflicht und Beitragszeit
-§ 6.6) Die Beitragspflicht beginnt mit der Anstellung und erlischt mit
-deren Ende, sofern die Mitgliedschaft nicht nach § 11 der Übergangsordnung zum Pensionskassengesetz des Basler Staatspersonals vom
-20. November 1984 (Übergangsordnung zum Pensionskassengesetz)
-weitergeführt wird.
-2
-Als Beitragszeit gilt die Zeit, während der das Mitglied nach Vollendung seines 20. Altersjahres beitragspflichtig war.
-3
-Vor Vollendung des 20. Altersjahres hat das Mitglied eine Risikoprämie zu entrichten.
-
-4)
-
-§ 4: Titel in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 1 in der Fassung von § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 und 3 in der Fassung des GRB vom
-10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht
-Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB:
-Siehe Fussnote 1.
-5)
-§ 5 samt Titel und § 7 in der Fassung von § 44 lit. h des Personalgesetzes vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-6)
-§ 6 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995).
-
-4
-
-Pensionskassengesetz
-
-166.100
-
-Mitgliedschaft
-§ 7.7) Die Versicherung erfolgt je nach Dauer des Arbeitsverhältnisses, nach Alter und Gesundheitszustand in der Abteilung I (Vollversicherte) oder in der Abteilung II (Spareinleger mit Versicherungsschutz).
-2
-Der Übertritt in die Abteilung I ist vom Gesundheitszustand der versicherten Person abhängig. Über die Zuweisung in eine der Abteilungen entscheidet die Kasse, gestützt auf die ärztliche Untersuchung.
-3
-Mitarbeiterinnen und Mitarbeiter, die bei Eintritt in die Kasse mehr
-als 55 Jahre alt sind, werden ausschliesslich in Abteilung II versichert.
-4
-Die Kasse kann für bestimmte Personengruppen Abweichungen vorsehen, wobei die Versicherung während der Probezeit in jedem Fall in
-Abteilung II zu erfolgen hat.
-Freizügigkeit
-§ 8. Die Kasse kann mit andern Personalfürsorgeeinrichtungen Vereinbarungen über die Freizügigkeit bei Übertritt abschliessen. Diese
-umfassen besondere Bestimmungen über die anzurechnende Zeit, die
-zu überweisenden Beiträge und die gesundheitlichen Vorbehalte.
-2
-Die Verwendung von Freizügigkeitsleistungen aus früheren Arbeitsverhältnissen wird im Reglement geregelt.8)
-
-B. Besondere Bestimmungen für Versicherte
-
-Ärztliche Untersuchung
-§ 9.9) Wer sich nach dem Befund des Amtsarztes über einen guten
-Gesundheitszustand ausweisen kann, wird ohne Vorbehalt versichert.
-Alle andern werden entsprechend dem Antrag des Amtsarztes unter
-Vorbehalt versichert.
-2
-Der Vorsorgeschutz, der mit den eingebrachten Austrittsleistungen
-erworben wird, darf nicht durch einen neuen gesundheitlichen Vorbehalt geschmälert werden.
-
-7)
-
-§ 7: Abs. 1 in der Fassung von § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 und 4 in der Fassung des GRB vom
-10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht
-Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-8)
-§ 8 Abs. 2 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005,
-Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-9)
-§ 9: Abs. 2 eingefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); dadurch wurden die bisherigen Abs. 2 und 3 zu Abs. 3 und 4; Abs. 3 (bisher Abs. 2)
-in der Fassung des vorerwähnten GRB.
-
-5
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-3
-
-Die Dauer eines allfälligen Vorbehaltes beträgt höchstens fünf Jahre.
-Die bei einer früheren Vorsorgeeinrichtung abgelaufene Zeit eines
-Vorbehaltes wird dabei auf die neue Vorbehaltsdauer angerechnet. Ein
-Vorbehalt bleibt unbeachtet, wenn zwischen diesem und dem Versicherungsfall kein Zusammenhang besteht.
-4
-Der mit Vorbehalt Versicherte hat das Recht, eine neue ärztliche Untersuchung zu verlangen.
-
-Versetzung in das provisorische Dienstverhältnis
-§ 10. Wird der Versicherte in ein provisorisches Dienstverhältnis versetzt, dauert die Versicherung fort.
-Freiwillige Weiterführung der Versicherung
-§ 11. Ein Versicherter, dessen Anstellungsverhältnis ohne Pensionsanspruch erlischt, kann die Versicherung zu unveränderten Bedingungen und auf eigene Kosten weiterführen, sofern er das 40. Altersjahr
-vollendet hat und seine Beitragszeit mindestens zehn Jahre beträgt.
-2
-Ein Anspruch auf Invalidenrente entsteht nur, wenn der Versicherte
-zu mehr als zwei Dritteln invalid im Sinne des IV-Gesetzes ist. Ein Anspruch gemäss § 32 Abs. 3 besteht nicht.
-
-C. Anrechenbarer Lohn
-
-Begriff und Koordinationsbetrag
-12.10) Als anrechenbarer Lohn gilt der jährliche Lohn gemäss § 22
-Abs. 1 des Lohngesetzes, vermindert um einen im Reglement festgelegten Koordinationsbetrag.
-2
-Der das II. Maximum der Lohnklasse 8 (einschliesslich 13. Monatslohn) übersteigende Betrag wird nur zu 50% und der das II. Maximum
-der Lohnklasse 4 (einschliesslich 13. Monatslohn) übersteigende Betrag wird nicht berücksichtigt.
-3
-Durch Reglement wird bestimmt, ob und wie weit anderweitige sich
-aus dem Arbeitsverhältnis ergebende Zulagen, Vergütungen und dergleichen zum anrechenbaren Lohn gerechnet werden.
-Herabsetzung des Lohnes
-§ 13.11) Ein Mitglied, dessen Lohn aus anderen Gründen als Invalidität herabgesetzt wird, kann innert 90 Tagen verlangen, dass die Mitgliedschaft aufgrund des früheren Lohnes weitergeführt wird. Die Bedingungen werden im Reglement geregelt.
-
-10)
-
-§ 12: Abs. 1 und 3 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6.
-2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-11)
-§ 13: Siehe Fussnote 1.
-
-6
-
-Pensionskassengesetz
-
-166.100
-
-Dritter Abschnitt: Einkaufssummen und Beiträge
-Einkauf
-§ 14.12) Wer bei der Aufnahme in die Abteilung I über 28 Jahre alt ist,
-hat für den Einkauf auf das 28. Altersjahr eine Einkaufssumme zu leisten. Sofern der obligatorische Einkauf auf das 28. Altersjahr vollumfänglich geleistet ist, kann sich das Mitglied bei Eintritt in Abteilung I
-durch Bezahlung einer zusätzlichen Einkaufssumme auf freiwilliger
-Basis weiter einkaufen, jedoch höchstens auf das 25. Altersjahr. Die
-eingekauften Jahre gelten als Versicherungs-, nicht aber als Beitragszeit.
-2
-Die Einkaufssumme bemisst sich nach der durch Reglement unter
-Berücksichtigung von § 52 festgelegten Skala.
-3
-An den Einkauf auf das 28. Altersjahr leistet der Staat einen Beitrag
-von 50% der Einkaufssumme, wenn das Mitglied beim Eintritt 29 Jahre
-alt ist. Dieser Beitrag vermindert sich um 2% je Jahr über neunundzwanzig. Der vom Staat zu leistende Beitrag an die Einkaufssumme
-darf jedoch unter Einbezug der vollen mitgebrachten Freizügigkeitsleistung in keinem Fall den für den Einkauf auf das 28. Altersjahr benötigten Betrag übersteigen.
-4
-Der Versicherte hat den durch den allfälligen Beitrag des Staates
-nicht gedeckten Teil der Einkaufssumme zu leisten.
-5
-Der zusätzliche freiwillige Einkauf unter das 28. Altersjahr ist vom
-Mitglied allein zu leisten.
-6
-Bei Nichtbezahlung oder nur teilweiser Bezahlung der obligatorischen Einkaufssumme wird im Versicherungsfall oder bei Austritt der
-anrechenbare Lohn um 1/35 je fehlendes Jahr der erforderlichen 35 Versicherungsjahre des anfänglichen anrechenbaren Lohnes gekürzt.
-7
-Die obligatorische Einkaufssumme wird im Zeitpunkt der Aufnahme in die Kasse fällig. Ab diesem Zeitpunkt ist ein Verzugszins zu
-bezahlen. Das neu aufgenommene Mitglied hat der Kasse innert
-60 Tagen mitzuteilen, in welchem Umfang und auf welche Art es die geschuldete Einkaufssumme bezahlen und ob es von der Möglichkeit des
-freiwilligen Einkaufs Gebrauch machen will. Die Einkaufssumme
-kann
-a) als Einmaleinlage;
-b) als fester, bis zum Erreichen des Alters 60 zahlbarer, nach versicherungstechnischen Grundsätzen berechneter Zusatzbeitrag;
-c) oder aber ratenweise bezahlt werden, wobei die jeweilige Restschuld zu verzinsen ist.
-Hat sich das Mitglied verpflichtet, die geschuldete Einkaufssumme
-in einer der obgenannten Arten zu entrichten, so stehen ihm im Versicherungsfall die vollen reglementarischen Leistungen zu. Bei Zahlung
-der Einkaufssumme gemäss lit. a oder c wird der noch geschuldete Betrag von den Leistungen abgezogen.
-12)
-
-§ 14: Abs. 1, 3, 4 und 5 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit
-1. 7. 1995); Abs. 6–8 beigefügt durch den letztgenannten GRB; Abs. 2 und 8 in
-der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag
-Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung
-zum letztgenannten GRB: Siehe Fussnote 1.
+§ 25 Abs. 2: Redaktionell berichtigt.
 
 7
-1. 5. 2007 76
+1. 1. 2008 78
 
 166.100
 
-Staatspersonal: Pensionsversicherung
+Pensionsversicherung
 
-8
-
-Die weiteren Bedingungen betreffend den Einkauf in die Versicherung werden durch Reglement geregelt.
-
-Wiedereintritt13)
-§ 14a.13) Einem Mitglied der Abteilung I, das den Staatsdienst verlässt
-und nach einer von ihm nachzuweisenden familienbedingten Unterbruchszeit von höchstens fünf Jahren wiederum beim Staat angestellt
-wird, wird bei seinem erneuten Eintritt in die Abteilung I die bisherige
-und die Unterbruchszeit als Versicherungszeit angerechnet. Voraussetzung ist dabei, dass die seinerzeit erhaltene Austrittsentschädigung zuzüglich Zinsen wieder eingebracht und als einmalige Einkaufssumme
-für jedes volle Unterbruchsjahr ein Betrag von 6% des im Zeitpunkt
-des Austrittes geltenden anrechenbaren Lohnes geleistet wird.
+Unbezahlter Urlaub
+§ 26. Leistungen und Beiträge während eines unbezahlten Urlaubes
+werden durch das Reglement bestimmt. Im Reglement wird eine Maximaldauer festgelegt.
+Teuerungsausgleich auf Renten des ehemaligen Staatspersonals
+§ 27. Zum Ausgleich der Teuerung auf den laufenden Renten (exkl.
+Überbrückungsrenten) wird ein separat ausgewiesener «Teuerungsfonds Staat» gebildet (vgl. § 20).
 2
-Für den Unterschied zwischen den anrechenbaren Löhnen im Zeitpunkt des Austrittes und des Wiedereintrittes hat das wiedereintretende Mitglied zudem dieselben Erhöhungsbeiträge zu leisten, wie es
-als aktives Mitglied der Pensionskasse dazu verpflichtet gewesen wäre.
+Die Mittel des Teuerungsfonds werden angemessen verzinst und ausschliesslich zur Erhöhung der laufenden Renten des ehemaligen Staatspersonals verwendet.
 3
-Die Summe der durch das Mitglied gemäss Abs. 1 und 2 zu erbringenden Einkaufsleistungen entspricht höchstens der Einkaufssumme gemäss § 14 dieses Gesetzes bzw. Übergangsordnung zum Pensionskassengesetz.
+Sofern die Pensionskasse über freie Mittel (vgl. § 24) verfügt, können
+diese ebenfalls zum Ausgleich der Teuerung auf den laufenden Renten
+verwendet werden.
 4
-Die noch verbleibende Belastung zur Differenz der Einkaufssumme
-gemäss § 14 dieses Gesetzes bzw. Übergangsordnung zum Pensionskassengesetz wird vom Staat getragen.
+Über die Verwendung des Teuerungsfonds beschliesst der Verwaltungsrat der Pensionskasse jährlich, unter Berücksichtigung der Teuerung und des Fondsvermögens. Der Verwaltungsrat muss bei der Anpassung die tieferen Renten höher gewichten.
 5
-Die Bestimmungen über den Wiedereintritt können vom Mitglied
-nur einmal geltend gemacht werden.
+Renten, deren Kaufkraft seit Rentenbeginn, frühestens jedoch seit
+Wirksamwerden dieses Gesetzes, um mehr als 20% abgenommen hat,
+werden voll der Teuerung angepasst, sofern die Mittel im Teuerungsfonds dies erlauben.
 6
-Die Kasse erlässt die erforderlichen Ausführungsbestimmungen.
-Übertritt14)
-§ 15.14) Beim Übertritt aus der Abteilung II in die Abteilung I ist für
-den allfälligen Einkauf auf das 28. Altersjahr die Einkaufssumme gemäss § 14 dieses Gesetzes bzw. Übergangsordnung zum Pensionskassengesetz aufgrund des Alters bei Beitragsbeginn und des anrechenbaren Lohnes nach dem Übertritt zu leisten. Überdies wird das Sparguthaben in die Abteilung I übertragen.
+Die Erhöhung laufender Überbrückungsrenten richtet sich nach der
+jeweiligen Erhöhung der AHV-Renten.
+7
+Näheres bestimmt das Reglement.
+Teuerungsausgleich auf Renten des Personals von angeschlossenen
+Institutionen
+§ 28. Eine Erhöhung der laufenden Renten bei angeschlossenen
+Institutionen erfolgt im Rahmen der von der Institution direkt oder
+über freie Mittel erfolgten Finanzierung.
 2
-Beim Übertritt von Abteilung I in Abteilung II wird die Austrittsentschädigung gemäss § 19 auf das Sparkonto des Mitgliedes übertragen.
-
-13)
-
-§ 14a samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 6 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-14)
-§ 15 samt Titel in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995).
+Den Entscheid für einen Teuerungsausgleich und dessen Zeitpunkt
+fällt die angeschlossene Institution im Einvernehmen mit der Pensionskasse.
+3
+Die Erhöhung laufender Überbrückungsrenten richtet sich nach der
+jeweiligen Erhöhung der AHV-Renten.
+4
+Näheres regeln das Reglement und der jeweilige Anschlussvertrag.
 
 8
 
@@ -316,262 +348,274 @@ Pensionskassengesetz
 
 166.100
 
-Beiträge der Mitglieder
-§ 16.15) Das Mitglied leistet
-a) einen wiederkehrenden Beitrag von 8% des anrechenbaren Lohnes; bis zur Vollendung des 20. Altersjahres 0,5%;
-b) einen einmaligen, auf zwölf Monate verteilten Beitrag von 50%
-der Erhöhung des anrechenbaren Jahreslohnes bei Beförderungen oder Anwendung von § 15 des Lohngesetzes.
+Form der Leistungen; Kapitalabfindung
+§ 29. Die Alters-, Hinterlassenen- und Invalidenleistungen werden in
+der Regel als Rente monatlich ausgerichtet.
 2
-Der Versicherte, der die Altersgrenze erreicht hat, ist von der Leistung des wiederkehrenden, nicht aber des einmaligen Beitrags befreit.
+Die Pensionskasse kann an Stelle von geringfügigen Renten gemäss
+BVG eine Kapitalabfindung ausrichten.
 3
-Bei teuerungsbedingten Erhöhungen des anrechenbaren Lohnes beschliesst der Regierungsrat über die Leistung eines Beitrages.
+Die versicherte Person kann für denjenigen Teil der Altersrente, welcher die Höhe der minimalen AHV-Rente übersteigt, eine einmalige
+Kapitalabfindung verlangen. In jedem Fall kann ein Viertel des gemäss
+BVG-Mindestvorschriften berechneten Altersguthabens als Kapitalabfindung bezogen werden.
 4
-Schuldet das Mitglied im Versicherungsfall noch Beiträge gemäss
-§ 16 Abs. 1 lit. b oder Abs. 3 der Übergangsordnung zum Pensionskassengesetz, so sind diese mit den Ansprüchen zu verrechnen.
-Beiträge des Arbeitgebers
-§ 17.16) Der Staat leistet
-a) einen wiederkehrenden Beitrag von 11% des anrechenbaren Lohnes; bis zur Vollendung des 20. Altersjahres des Mitglieds 0,5%;
-b) das Doppelte des einmaligen Beitrags des Mitglieds;
-c)
-d) die Kosten für den Teuerungsausgleich laufender Renten.
+Näheres bestimmt das Reglement.
+
+ix. altersleistungen
+Altersrücktritt
+§ 30. Das ordentliche Rücktrittsalter beträgt 63 Jahre.
+Ein vorzeitiger Altersrücktritt ist ab Vollendung des 58. Altersjahres
+möglich.
+3
+Das Rücktrittsalter für Versicherte des BVG-Plans richtet sich nach
+dem BVG.
 2
+
+Altersrente
+§ 31. Der Anspruch auf Altersleistungen entsteht, wenn die versicherte Person vorzeitig oder ordentlich zurücktritt und für denselben
+Pensionierungsgrad keinen Anspruch auf eine Invalidenrente der Pensionskasse hat. Vorbehalten bleibt § 12 Abs. 2.
+2
+Beim ordentlichen Altersrücktritt beträgt die Altersrente 65% des
+versicherten Lohnes, abzüglich einer allfälligen Kürzung infolge ungenügenden Einkaufs.
 3
-
-Die Leistungen des Staates sind jährlich in seinem Budget einzustellen.
+Beim vorzeitigen Altersrücktritt um 1, 2 oder 3 Jahre wird die Altersrente um 3% bzw. 7% bzw. 12% gekürzt. Für die Bezugsjahre vor Alter
+60 erfolgt eine versicherungstechnische Kürzung.
 4
-Die angeschlossenen Verwaltungen und Organisationen leisten den
-Beitrag nach § 17 Abs. 1 lit. c der Übergangsordnung zum Pensionskassengesetz nur soweit, als sich dies gemäss dem Vertrag mit der Kasse
-aus der Versicherung ihrer Mitglieder ergibt.
-Verrechnung rückständiger Einkaufssummen und Beiträge
-§ 18. Schuldet das Mitglied im Zeitpunkt seines Dienstaustrittes oder
-Todes der Kasse noch Einkaufssummen oder Beiträge, sind diese mit
-den Ansprüchen zu verrechnen.
-
-15)
-
-16)
-
-§ 16: Abs. 1 lit. a ergänzt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 4 beigefügt durch denselben GRB.
-§ 17: Abs. 1 lit. a geändert durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 1 lit. c und Abs. 2 gestrichen durch denselben GRB; Abs. 4 in der Fassung
-des vorerwähnten GRB.
+Bleibt das Arbeitsverhältnis über das ordentliche Rücktrittsalter hinaus ganz oder teilweise bestehen, so wird der Anspruch auf Altersleistungen entsprechend des Umfangs der Weiterbeschäftigung bis zur
+Beendigung des Arbeitsverhältnisses, jedoch längstens bis Alter 70,
+aufgeschoben.
+5
+Näheres bestimmt das Reglement.
+Kinderrente zur Altersrente
+§ 32. Personen, welche eine Altersrente beziehen, haben für jedes
+rentenberechtigte Kind Anspruch auf eine Pensioniertenkinderrente.
+2
+Höhe und Anspruchsberechtigung richten sich nach den Bestimmungen des BVG.
 
 9
-1. 5. 2007 76
+1. 1. 2008 78
 
 166.100
 
-Staatspersonal: Pensionsversicherung
+Pensionsversicherung
 
-Vierter Abschnitt: Austrittsentschädigung
-Höhe
-§ 19.17) Ein Mitglied, dessen Anstellungsverhältnis ohne Anspruch
-auf eine Pension erlischt, erhält eine Austrittsentschädigung. Mit deren
-Übertragung oder in anderer Weise vorgenommenen Gutschrift erlöschen die Ansprüche an die Kasse.
+Überbrückungsrente zur Altersrente
+§ 33. Versicherte Personen, die eine Altersrente der Pensionskasse
+beziehen und das ordentliche AHV-Alter noch nicht erreicht haben,
+erhalten zusätzlich eine AHV-Überbrückungsrente.
 2
-Die Austrittsentschädigung für Mitglieder der Abteilung I wird wie
-folgt bemessen:
-a) Die Austrittsentschädigung entspricht grundsätzlich dem Barwert
-der erworbenen Leistungen (siehe Skala in der Verordnung) abzüglich der noch geschuldeten Beitragsleistungen gemäss Abs. 3.
-Die erworbenen Leistungen entsprechen den versicherten Leistungen, wobei der für die Berechnung der Rentenleistungen
-massgebende anrechenbare Lohn im Verhältnis der zurückgelegten, einschliesslich der eingekauften Versicherungsdauer zur erreichbaren Versicherungsdauer gekürzt wird.
-b) Die Austrittsentschädigung umfasst mindestens die vom Mitglied
-persönlich geleisteten wiederkehrenden Beiträge und einmaligen
-Nachzahlungen zuzüglich eines Zuschlages von 4% pro Altersjahr
-nach dem 20. Altersjahr sowie die vom Mitglied persönlich geleisteten Einkaufssummen samt Zinsen. Das Alter für die Ermittlung des Zuschlages ergibt sich aus der Differenz zwischen dem
-Kalender- und dem Geburtsjahr.
+Die Höhe der vollen Überbrückungsrente beträgt bei Vollzeitbeschäftigten 120% der minimalen AHV-Rente pro Jahr. Fällt die im
+Alter 63 versicherte Altersrente bei Vollpensum und ohne Anrechnung einer allfälligen Kürzung zusammen mit der AHV-Überbrükungsrente tiefer als 400% der minimalen AHV-Rente aus, wird die
+Überbrückungsrente entsprechend erhöht, höchstens aber auf 140%
+der minimalen AHV-Rente. Bei Teilzeitbeschäftigung sowie bei Teilpensionierung erfolgt eine entsprechende Kürzung der AHV-Überbrückungsrente. Weist die versicherte Person weniger als 10 Beitragsjahre in der Pensionskasse auf, erfolgt überdies eine Kürzung von 10%
+pro fehlendes Beitragsjahr.
 3
-Von der Austrittsentschädigung nach Abs. 2 lit. a werden abgezogen:
-a) Die vom Mitglied noch nicht beglichenen Einmalbeiträge bei Erhöhungen des anrechenbaren Lohnes gemäss § 16 Abs. 1 lit. b und
-Abs. 3 Übergangsordnung zum Pensionskassengesetz.
-b) Die vom Mitglied bei einmalig gewollter Zahlung bzw. bei ratenweiser Bezahlung gemäss § 14 Abs. 7 lit. a und c noch nicht geleisteten Einkaufssummen samt Zinsen.
-c) Die vom Staat übernommene Einkaufssumme. Dieser Abzug vermindert sich mit jedem Beitragsjahr um einen Zehntel des vom
-Staat übernommenen Betrages.
-d) Der nach versicherungstechnischen Grundsätzen ermittelte Barwert der festen Zusatzbeiträge gemäss § 14 Abs. 7 lit. b.
+Im Maximum besteht Anspruch auf drei Jahresrenten. Bei einer längeren Bezugsdauer als drei Jahre wird die Rente im Verhältnis der Bezugsdauer zu den drei Jahren gekürzt. Der Anspruch auf Überbrükungsrente besteht bis zum Erreichen des ordentlichen AHV-Alters,
+längstens bis zum Tod der versicherten Person oder bis zum Beginn
+einer dem Pensionierungsgrad entsprechenden Rente durch die
+Eidg. IV.
 4
-Die Austrittsentschädigung für Mitglieder der Abteilung II entspricht dem vollen Sparguthaben gemäss § 32b Abs. 1.
+Die versicherte Person kann durch freiwillige Einlagen die Überbrückungsrente bis zur Höhe der maximalen AHV-Rente erhöhen.
 5
-Die Austrittsentschädigung für Mitglieder der Abteilung I oder II
-entspricht jedoch stets mindestens dem erworbenen Altersguthaben
-nach BVG.
-6
-Ein Mitglied, dessen anrechenbarer Lohn aus anderen Gründen als
-Teilinvalidität herabgesetzt wird, hat Anspruch auf eine anteilsmässige
-Austrittsentschädigung.
+Näheres bestimmt das Reglement.
 
-17)
-
+x. invalidenleistungen
+Invalidität
+§ 34. Die Definition der Invalidität richtet sich sinngemäss nach den
+Bestimmungen der Eidg. Invalidenversicherung (IV).
+2
+Die Geschäftsstelle entscheidet über das Vorliegen einer Invalidität
+unter Bezugnahme auf den Entscheid der IV oder auf ein allfälliges
+vertrauensärztliches Gutachten.
+3
+Die Geschäftsstelle ist jederzeit befugt, über den Gesundheitszustand einer invaliden versicherten Person ein ärztliches Gutachten einzuholen.
+Invalidenrente
+§ 35. Der Anspruch auf Invalidenrente entsteht, wenn die versicherte
+Person bei Beginn der Arbeitsunfähigkeit, deren Ursache später zur
+Invalidität geführt hat, in der Pensionskasse versichert war und
+a) die Arbeitsunfähigkeit mindestens ein Jahr ohne wesentlichen Unterbruch gedauert hat oder eine dauernde Erwerbsunfähigkeit
+vorliegt und
+b) die anspruchsberechtigte Person keinen Lohn oder gleichwertigen
+Ersatz mehr erhält und
+c) die Arbeitsunfähigkeit vor Erreichen des ordentlichen Rücktrittsalters eingetreten ist.
 10
-
-§ 19 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); § 19
-Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 Pensionskassengesetz
 
 166.100
 
-Auszahlung
-§ 20.18) Erfolgt ein Übertritt in eine neue Vorsorgeeinrichtung, so
-wird die Austrittsleistung an diese überwiesen.
 2
-Erfolgt kein Übertritt in eine neue Vorsorgeeinrichtung, so hat das
-Mitglied der Kasse mitzuteilen, ob der Vorsorgeschutz durch eine Freizügigkeitspolice oder durch ein Freizügigkeitskonto erhalten werden
-soll. Bleibt diese Mitteilung aus, so wird die Austrittsleistung samt Verzugszins spätestens zwei Jahre nach Eintritt des Freizügigkeitsfalles der
-Auffangeinrichtung (Art. 60 BVG) überwiesen.
+
+Die Höhe der Invalidenrente richtet sich nach dem Grad der Invalidität und entspricht grundsätzlich der versicherten Altersrente, höchstens 65% des versicherten Lohnes. Besteht eine Invalidität von weniger als 25%, besteht kein Anspruch, bei einer Invalidität von mindestens 70% besteht Anspruch auf eine volle Invalidenrente.
 3
-Versicherte können die Barauszahlung der Austrittsleistung verlangen, wenn:
-a) sie die Schweiz endgültig verlassen;
-b) sie eine selbständige Erwerbstätigkeit aufnehmen und der obligatorischen beruflichen Vorsorge nicht mehr unterstehen; oder
-c) die Austrittsleistung weniger als ihr Jahresbeitrag beträgt.
+Die Invalidenrente wird lebenslänglich ausgerichtet. Der Anspruch
+endet beim Tod der versicherten Person bzw. bei Wiedererlangung der
+Erwerbsfähigkeit.
+Kinderrente zur Invalidenrente
+§ 36. Personen, die eine Invalidenrente beziehen, haben für jedes
+rentenberechtigte Kind Anspruch auf eine Invalidenkinderrente in der
+Höhe von 20% der laufenden Invalidenrente.
+2
+Im Reglement werden die Anspruchsvoraussetzungen geregelt.
+
+xi. hinterlassenenleistungen
+Ehegattenrente
+§ 37. Stirbt eine verheiratete versicherte Person, so hat ihre überlebende Ehegattin bzw. ihr überlebender Ehegatte Anspruch auf eine
+Ehegattenrente, sofern sie bzw. er beim Tod der versicherten Person
+a) für den Unterhalt eines oder mehrerer Kinder aufzukommen hat
+oder
+b) das 45. Altersjahr zurückgelegt und die Ehe mindestens fünf Jahre
+gedauert hat.
+2
+Das Reglement kann Bestimmungen vorsehen für den Fall, dass die
+überlebende Ehegattin bzw. der überlebende Ehegatte keine dieser
+Voraussetzungen erfüllt, wesentlich jünger als die verstorbene versicherte Person ist oder sich wiederverheiratet.
+3
+Die Ehegattenrente beträgt 2/3 der versicherten Invalidenrente bzw.
+2
+/3 der laufenden Invaliden- oder Altersrente.
 4
-An verheiratete Anspruchsberechtigte bzw. an Anspruchsberechtigte in eingetragener Partnerschaft ist die Barauszahlung nur zulässig,
-wenn die Ehegattin oder der Ehegatte bzw. die eingetragene Partnerin
-oder der eingetragene Partner schriftlich zustimmt.
+Die geschiedene Ehegattin bzw. der geschiedene Ehegatte ist der hinterlassenen Ehegattin bzw. dem hinterlassenen Ehegatten gleichgestellt, sofern
+a) die Ehe zehn Jahre gedauert hat und
+b) der geschiedenen Ehegattin bzw. dem geschiedenen Ehegatten im
+Scheidungsurteil eine Rente oder eine Kapitalabfindung für eine
+lebenslängliche Rente zugesprochen wurde.
 5
-Kann die Zustimmung nicht eingeholt werden oder wird sie ohne triftigen Grund verweigert, so kann das Gericht angerufen werden.
-Vorzeitiger teilweiser Bezug der Austrittsentschädigung
-bei Ehescheidung19)
-§ 20a.19) Bei Ehescheidung kann ein Teil der im Zeitpunkt der Ehescheidung erworbenen Austrittsentschädigung gemäss § 19 zur Sicherstellung der beruflichen Vorsorge des geschiedenen Ehegatten des Mitglieds verwendet werden. Die Höhe des auszurichtenden Anteils an
-der Austrittsentschädigung wird durch das Gericht bestimmt. Die Auszahlung des Anteils der Austrittsentschädigung zugunsten des geschiedenen Ehegatten erfolgt nach den Bestimmungen von § 20.
-2
-Bei vorzeitigem teilweisem Bezug der Austrittsentschädigung bei
-Ehescheidung werden die versicherten Leistungen des Mitglieds entsprechend dem nicht bezogenen Teil gemäss den Bestimmungen von
-§ 14 Abs. 6 neu festgesetzt. Das geschiedene Mitglied kann sich wiederum auf die vollen Leistungen einkaufen. Massgebend hiefür sind
-die Bestimmungen von § 14 dieses Gesetzes bzw. Übergangsordnung
-zum Pensionskassengesetz, wobei das Mitglied auch die obligatorische
-Einkaufssumme des Staates zu übernehmen hat.
-3
-Diese Bestimmungen sind bei gerichtlicher Auflösung einer eingetragenen Partnerschaft sinngemäss anwendbar.
-
-18)
-
-§ 20 Abs. 1, 2, 3 und 5 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit
-1. 7. 1995); Abs. 4 in der Fassung von Abschn. II., 7., des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
-19)
-§ 20a beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); Abs. 3 beigefügt durch Abschn. II., 7., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007;
-Ratschlag Nr. 05.1156.01).
+Die Höhe der Rente für die geschiedene Ehegattin bzw. für den geschiedenen Ehegatten entspricht der Minimalrente gemäss BVG. Sie
+wird jedoch um jenen Betrag gekürzt, um den sie zusammen mit den
+Leistungen der übrigen Sozialversicherungen den Anspruch aus dem
+Scheidungsurteil übersteigt.
+6
+Die eingetragene Partnerin bzw. der eingetragene Partner hat die
+gleiche Rechtsstellung wie die Ehegattin bzw. wie der Ehegatte.
 
 11
-1. 5. 2007 76
+1. 1. 2008 78
 
 166.100
 
-Staatspersonal: Pensionsversicherung
+Pensionsversicherung
 
-Vorzeitiger voller oder teilweiser Bezug der Austrittsentschädigung
-für Wohneigentum20)
-§ 20b.20) Das Mitglied kann bis drei Jahre vor dem Erreichen des
-Rücktrittsalters die volle bzw. die teilweise Austrittsentschädigung gemäss Abs. 2 für Wohneigentum zum eigenen Bedarf geltend machen.
+Lebenspartnerrente
+§ 38. Die überlebende Lebenspartnerin bzw. der überlebende Lebenspartner gleichen oder verschiedenen Geschlechts wird hinsichtlich
+Anspruchsberechtigung und Höhe der Leistungen der überlebenden
+Ehegattin bzw. dem überlebenden Ehegatten gleichgestellt, sofern zusätzlich:
+a) beide Partner unverheiratet waren und zwischen ihnen keine Verwandtschaft im Sinne von Art. 95 ZGB bestand und
+b) die eheähnliche Lebensgemeinschaft mit gemeinsamer Haushaltung und gegenseitiger Unterstützungspflicht im Zeitpunkt des
+Todes nachweislich mindestens fünf Jahre ununterbrochen gedauert hat oder ein gemeinsames rentenberechtigtes Kind vorhanden
+ist und
+c) die versicherte Person zu Lebzeiten der Pensionskasse die anspruchsberechtigte Lebenspartnerin bzw. den anspruchsberechtigten Lebenspartner schriftlich mitgeteilt hat.
 2
-Bis zum 50. Altersjahr kann das Mitglied die volle Austrittsentschädigung beziehen. Mitglieder, welche das 50. Altersjahr überschritten
-haben, können höchstens die Austrittsentschädigung, auf welche sie im
-50. Altersjahr Anspruch gehabt hätten oder aber, sofern höher, die
-Hälfte der Austrittsentschädigung im Zeitpunkt des Bezugs beanspruchen.
+Lebenspartnerinnen bzw. Lebenspartner von Beziehenden einer Alters- bzw. Invalidenrente haben nur dann Anspruch auf eine Lebenspartnerrente, wenn die Anspruchsvoraussetzungen bereits vor dem
+Rücktrittsalter der verstorbenen versicherten Person erfüllt waren.
 3
-Bei vorzeitigem vollem oder teilweisem Bezug der Austrittsentschädigung für Wohneigentum werden die versicherten Leistungen des Mitglieds entsprechend dem nicht bezogenen Teil gemäss den Bestimmungen von § 14 Abs. 6 neu festgesetzt. Bei Rückzahlung eines einmal bezogenen Kapitals erfolgt der Einkauf nach den Bestimmungen von § 14
-dieses Gesetzes bzw. Übergangsordnung zum Pensionskassengesetz,
-wobei das Mitglied auch die obligatorische Einkaufssumme des Staates
-zu übernehmen hat.
+Die Dauer einer nachgewiesenen Lebenspartnerschaft wird an die
+Ehedauer gemäss den Anspruchvoraussetzungen von § 37 Abs. 1 lit. b
+angerechnet.
 4
-Die weiteren Ausführungsbestimmungen bei vorzeitigem Bezug der
-Austrittsentschädigung für Wohneigentum werden durch Reglement
-geregelt.
-
-20)
+Die Einzelheiten, insbesondere bezüglich Nachweises der eheähnlichen Gemeinschaft, werden im Reglement festgehalten.
+Waisenrente
+§ 39. Stirbt eine versicherte Person, haben ihre rentenberechtigten
+Kinder Anspruch auf eine Waisenrente.
+2
+Die Waisenrente beträgt 20% der versicherten Invalidenrente bzw.
+20% der laufenden Invaliden- oder Altersrente.
+3
+Im Reglement werden die Anspruchsvoraussetzungen geregelt.
+Todesfallkapital
+§ 40. Stirbt eine versicherte Person, die noch keine Invalidenrente
+oder Altersrente bezieht, und wird durch ihren Tod keine Ehegatten-,
+Geschiedenen- oder Lebenspartnerrente gemäss diesem Gesetz ausgelöst, wird ein Todesfallkapital fällig.
+2
+Das Todesfallkapital entspricht dem kleineren Betrag, der sich aus
+dem Vergleich zwischen der im Zeitpunkt des Todes vorhandenen Austrittsleistung, jedoch ohne Sparkapital gemäss § 41, und dem fünffachen Betrag der versicherten jährlichen Invalidenrente ergibt. Das
+Todesfallkapital wird gekürzt um den Barwert allfälliger Abfindungen.
+3
+Näheres bestimmt das Reglement, welches die Begünstigtenordnung
+enthält.
 
 12
 
-§ 20b samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 4 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-
 Pensionskassengesetz
 
 166.100
 
-Fünfter Abschnitt: Leistungen
-A. Allgemeine Bestimmungen
-
-Sicherung der Leistungen
-§ 21.21) Der Leistungsanspruch kann vor Fälligkeit weder verpfändet
-noch abgetreten werden. Vorbehalten bleibt die Verwendung gemäss
-den Bestimmungen zur Wohneigentumsförderung (Art. 30a–f, Art. 39
-Abs. 1, Art. 83a BVG sowie Art. 331d und e OR).
+xii. leistungen der sparkasse
+Sparkasse
+§ 41. Aus überschiessenden Teilen eingebrachter Austrittsleistungen,
+aus Teilaustrittsleistungen, aus Beiträgen auf Schichtzulagen sowie aus
+zusätzlichen, freiwilligen Einlagen der versicherten Person wird ein separates Sparkapital gebildet.
 2
-Die Kasse ist befugt, Massnahmen zu treffen, damit ihre Leistungen
-zum Unterhalt des Berechtigten und der Personen, für welche er zu sorgen hat, verwendet werden.
-Kürzung der Leistung wegen Vorbehalts
-§ 22. Versicherte Ereignisse, die unter Vorbehalt stehen, bewirken
-eine Kürzung der Renten um ein Drittel. Kinderzulagen und Waisenrenten werden nicht gekürzt.
-Anrechnung von Leistungen Dritter
-§ 23.22) Werden bei Eintritt eines Versicherungsfalles Renten aufgrund der Bundesgesetzgebung über die Militärversicherung und die
-Unfallversicherung, des Gesetzes über die Fürsorge des Staates bei Unfällen und Erkrankungen seiner Bediensteten oder entsprechender
-ausländischer Bestimmungen gewährt, so werden die Leistungen der
-Kasse so weit gekürzt, dass das gesamte Ersatzeinkommen den entgangenen Bruttolohn nicht übersteigt.
-2
-Liegen besondere Verhältnisse vor, so kann die Kasse auf eine Kürzung teilweise oder ganz verzichten.
+Das Sparkapital ist zu verzinsen.
 3
-Krankentaggeldleistungen gemäss dem Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons BaselStadt bei Unfall und Krankheit werden nicht angerechnet.
-Rückgriffsrecht gegenüber Dritten
-§ 24. Ist ein Dritter für die Invalidität oder den Tod des Mitgliedes
-schadenersatzpflichtig, so tritt die Kasse bis höchstens zum Betrage
-ihrer Leistungen in die Rechte des Mitgliedes und seiner Hinterlassenen ein.
-
-21)
-22)
-
-§ 21 Abs. 1 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995).
-§ 23: Abs. 2 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005,
-Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1. Abs. 3 beigefügt
-durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000,
-SG 162.100).
+Vor Eintreten eines Vorsorge- oder Freizügigkeitsfalls oder beim Altersrücktritt kann das Sparkapital zum Auskauf einer Kürzung der versicherten Alters- und Invalidenrente verwendet werden. Ebenso kann
+das Sparkapital zum Auskauf der Kürzung der Altersrente aufgrund
+vorzeitiger Pensionierung (vgl. § 31 Abs. 3) und der Kürzungen der
+Überbrückungsrente (vgl. § 33 Abs. 2 und 3) oder zur Finanzierung
+einer höheren Überbrückungsrente (vgl. § 33 Abs. 4) verwendet werden.
+4
+Näheres bestimmt das Reglement.
+Auszahlung des Sparkassenkapitals bei Altersrücktritt
+§ 42. Ein allfällig vorhandenes Sparkapital wird gleichzeitig mit dem
+Beginn der Altersrente oder der entsprechenden Kapitalabfindung zur
+Auszahlung fällig.
+2
+Bei einem teilweisen Altersrücktritt kann die versicherte Person den
+proportionalen Anteil ihres Sparkapitals im Umfang ihrer Reduktion
+des Beschäftigungsgrades beziehen. Spätestens bei vollständigem Altersrücktritt gelangt das Sparkapital zur Auszahlung.
+3
+Vorbehalten bleibt die Verwendung des Sparkapitals zum Auskauf
+von Kürzungen der Alters- und Überbrückungsrente.
+Auszahlung des Sparkassenkapitals bei Invalidität
+§ 43. Ein allfällig vorhandenes Sparkapital wird bei Beginn der Invalidenrente in Form einer einmaligen Kapitalauszahlung zur Auszahlung fällig.
+2
+Bezieht die versicherte Person nur eine Teilinvalidenrente, kann sie
+den Anteil ihres Sparkapitals im Umfang ihres Invaliditätsgrades beziehen. Im Übrigen gelangt das Sparkapital bei vollständigem Altersrücktritt bzw. bei voller Invalidenrente zur Auszahlung.
+Auszahlung des Sparkassenkapitals bei Tod
+§ 44. Beim Tod einer versicherten Person fällt ein allfällig vorhandenes Sparkapital den Hinterlassenen zu.
+2
+Das Reglement enthält die Begünstigtenordnung.
 
 13
-1. 5. 2007 76
+1. 1. 2008 78
 
 166.100
 
-Staatspersonal: Pensionsversicherung
+Pensionsversicherung
 
-Anpassung der Renten an die Teuerung
-§ 25. Die laufenden Renten werden entsprechend der für das aktive
-Personal gemäss § 24 des Lohngesetzes geltenden Regelung an die
-Teuerung angepasst.
+Vierter Abschnitt: Spezialbestimmungen für Magistratspersonen
+Magistratspersonen
+§ 45. Magistratspersonen sind die vom Volk gewählten Mitglieder
+des Regierungsrates sowie die hauptamtlichen Gerichtspräsidentinnen
+bzw. Gerichtspräsidenten und die Beauftragten für das Beschwerdewesen (Ombudsman). Sie sind während ihrer Amtsdauer hinsichtlich
+ihrer Versicherung im Rahmen dieses Gesetzes den übrigen Versicherten gleichgestellt. Bei Ausscheiden aus dem Amt infolge Todes oder Invalidität werden die Leistungen gemäss dem dritten Abschnitt dieses
+Gesetzes erbracht.
 2
-Auf den Zuschlag gemäss § 32 Abs. 3 sowie auf den Renten der nach
-§ 11 Versicherten und ihrer Hinterbliebenen wird keine Teuerungszulage ausgerichtet.
+Bei Ausscheiden infolge Rücktritts oder Nichtwiederwahl vor Alter
+63 bleiben §§ 46 bis 48 vorbehalten.
 3
-Eine Altrente darf so lange nicht angepasst werden, als sie den Anspruch eines Neurentners der gleichen Lohnklasse und mit gleicher
-Versicherungszeit übersteigt.
-Auskauf von Renten
-§ 26. Die Kasse kann in Ausnahmefällen Renten im Einvernehmen
-mit dem Berechtigten nach ihrem Barwert auskaufen.
-Berichtigung von Leistungen
-§ 27. Wurde eine Kassenleistung irrtümlich unrichtig festgesetzt, so
-wird sie mit Wirkung für künftige Auszahlungen berichtigt. Geschuldete Kassenleistungen werden ohne Zins nachbezahlt.
+Näheres bestimmt das Reglement.
+Austrittsleistung
+§ 46. Scheidet eine Magistratsperson vor Erreichen des 63. Altersjahres durch Rücktritt oder Nichtwiederwahl aus dem Amt, so besteht Anspruch auf die Austrittsleistung.
+Erhöhung der Austrittsleistung
+§ 47. Zum Zeitpunkt des Ausscheidens aus dem Amt wird die Differenz zwischen der vorhandenen Austrittsleistung und dem Barwert der
+künftigen, ab Alter 63 fälligen Altersrente (inkl. anwartschaftliche
+Leistungen; ohne künftige Teuerungsanpassung) als Einmaleinlage
+vom Staat übernommen. Die Austrittsleistung wird entsprechend erhöht.
+Beitragsfreie Weiterführung in der Pensionskasse
+§ 48. Die ausscheidende Magistratsperson kann denjenigen Teil der
+Austrittsleistung, der nicht zum Einkauf in eine andere Vorsorgeeinrichtung benötigt wird, der Pensionskasse zukommen lassen bzw. in
+dieser belassen. Dieser Betrag wird zur Finanzierung allfälliger Invaliden- und Hinterlassenenleistungen bzw. spätestens mit Erreichen des
+63. Altersjahres zur Finanzierung der Altersrente verwendet.
 2
-Unrechtmässig bezogene Kassenleistungen sind ohne Zins zurückzuerstatten. Bei gutem Glauben und gleichzeitigem Vorliegen einer grossen Härte kann die Kasse von der Rückforderung absehen.23)
-Überversicherung
-§ 28.24) Übersteigt die Rente einschliesslich der anderen Einkünfte
-90% des entgangenen Bruttolohnes, kann die Kasse eine Kürzung anordnen. Einzelheiten bestimmt das Reglement.
-Härtefälle
-§ 28a.25) In Härtefällen kann die Kasse Zuschläge zu den gesetzlichen
-Renten bewilligen, insbesondere bei Invalidität hohen Grades.
-Verjährung der Leistungen
-§ 29. Forderungen auf periodische Leistungen der Kasse verjähren
-nach fünf, andere nach zehn Jahren.
-
-23)
-
-§ 27 Abs. 2 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005,
-Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-24)
-§ 28 samt Titel: Siehe Fussnote 1.
-25)
-§ 28a eingefügt durch GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag
-Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung
-zum letztgenannten GRB: Siehe Fussnote 1.
+Die Höhe der Altersrente ist abhängig vom Alter zum Zeitpunkt des
+Ausscheidens aus dem Amt und den geleisteten Amtsjahren und richtet sich für Mitglieder des Regierungsrates nach der Tabelle 1, für die
+übrigen Magistratspersonen nach der Tabelle 2 im Anhang, abzüglich
+allfälliger Kürzungen (ungenügender Einkauf; Vorbezüge, übertragene Austrittsleistung).
+3
+Die Höhe der versicherten Invaliden- und Hinterlassenenleistungen
+richtet sich nach der versicherten Altersrente gemäss Abs. 2, im übrigen gelten die Bestimmungen des dritten Abschnitts dieses Gesetzes
+sinngemäss.
 
 14
 
@@ -579,541 +623,33 @@ Pensionskassengesetz
 
 166.100
 
-B. Leistungen der Versicherungskasse
-1. alters- und invalidenrenten
-
-Altersrücktritt
-§ 30.26) Der Versicherte, der nach Erreichung der Altersgrenze aus
-dem Dienstverhältnis ausscheidet, hat Anspruch auf eine Altersrente.
-2
-Die Altersgrenze wird nach 35 Versicherungsjahren jeweils auf ein
-Monatsende erreicht, frühestens jedoch am letzten Tag des Monats, in
-dem die versicherte Person das 60. Altersjahr vollendet, und spätestens
-am letzten Tag des Monats, in dem sie das 63. Altersjahr vollendet. Die
-Bestimmungen des Personalgesetzes über die Versetzung in den Ruhestand bleiben vorbehalten. Als Versicherungsjahre gelten die Beitragsjahre und die eingekauften Jahre.
-3
-Das Mitglied, das während der fünf Jahre vor dem Erreichen der Altersgrenze nach Abs. 2, ohne invalid zu sein, die jeweils auf ein Monatsende zu erfolgende Auflösung des Arbeitsverhältnisses verlangt, hat
-Anspruch auf eine gekürzte Altersrente.
-Invalidität
-§ 31.27) Als Invalidität gilt die während der Dauer des Arbeitsverhältnisses eingetretene, durch einen körperlichen oder geistigen Gesundheitsschaden verursachte Dienstunfähigkeit.
-2
-Als Dienstunfähigkeit gilt die Verhinderung, im Staatsdienst eine seiner Eignung und seinen Fähigkeiten entsprechende Tätigkeit auszuüben.
-3
-Der Anspruch auf Invalidenleistungen entsteht, wenn ein weitgehend stabilisierter Gesundheitszustand vorliegt, der die Dienstfähigkeit voraussichtlich dauernd beeinträchtigen wird, oder frühestens,
-wenn die Verhinderung am Dienst ohne wesentlichen Unterbruch während eines Jahres bestand.
 4
-Erfolgt die Feststellung der Invalidität erst nach Auflösung des Arbeitsverhältnisses und nach Beendigung des Anspruchs auf Krankentaggelder gemäss dem Gesetz betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und
-Krankheit, entsteht der Anspruch auf Invalidenleistungen unter Vorbehalt von Abs. 3 rückwirkend auf den Zeitpunkt der Beendigung des
-Anspruchs auf Krankentaggelder oder auf den Zeitpunkt der Auflösung des Arbeitsverhältnisses, falls dieses später aufgelöst worden ist.
+
+Nach dem Ausscheiden aus dem Amt können die versicherten Leistungen mit Ausnahme der Teuerungsanpassung nicht mehr erhöht
+werden; es werden keine Beiträge erhoben.
 5
-Die Feststellung der Invalidität, ihres Grades und des Zeitpunkts
-ihres Eintritts obliegt unter Vorbehalt von Absatz 3 und 4 der Kassenverwaltung. Sie stützt sich dabei auf das Gutachten ihres Vertrauensarztes. Sie kann auch einen allfälligen Entscheid der Eidg. IV beiziehen.
-
-26)
-
-§ 30: Abs. 2 Sätze 1 und 2 in der Fassung von § 44 lit. h des Personalgesetzes
-vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 2 Satz 3 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995); Abs. 3 in der Fassung
-des erstgenannten GRB vom 17. 11. 1999.
-27)
-§ 31 in der Fassung von § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-15
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Höhe der Alters- und Invalidenrenten für Abteilung I28)
-§ 32.28) Die Alters- bzw. Invalidenrente beträgt 65% des für die Berechnung der Rentenleistungen massgebenden anrechenbaren Lohnes.
-2
-Beim vorzeitigen Altersrücktritt nach § 30 Abs. 3 wird die Altersrente entsprechend der Mehrbelastung im Deckungskapital gekürzt.
-3
-Zur prozentualen Rente wird Versicherten, denen kein Anspruch auf
-eine Rente der AHV/IV zusteht, eine Überbrückungsrente ausgerichtet. Sie beträgt für verheiratete Versicherte bzw. für Versicherte in eingetragener Partnerschaft 180% und für unverheiratete Versicherte
-120% des Mindestbetrages der AHV-Altersrente. Die Überbrückungsrente wird nicht ausgerichtet, wenn die gegenüber der AHV/IV anspruchsberechtigte Person die Anmeldung für den Bezug der ordentlichen Rentenleistungen bei der AHV/IV verweigert oder auf deren
-Leistungen verzichtet; eine Verpflichtung zum Vorbezug der ordentlichen AHV-Altersleistungen besteht jedoch nicht. Renten ausländischer Sozialversicherungen werden wie solche der AHV/IV behandelt.
-Die detaillierten Bestimmungen werden durch Reglement festgelegt.
-4
-Beim Vorbezug der Überbrückungsrente durch ein vorzeitig zurücktretendes Mitglied wird dessen Altersrente zusätzlich nach versicherungstechnischen Grundsätzen gekürzt.
-5
-Die Kasse kann die Anspruchsvoraussetzungen für die Gewährung
-der Überbrückungsrente neu regeln, wenn grundlegende Änderungen
-der AHV/IV-Gesetzgebung dies erforderlich machen.
-Weiterbeschäftigung über die Altersgrenze hinaus für Abteilung I29)
-§ 32a.29) Erfolgt eine Weiterbeschäftigung über die Altersgrenze hinaus, so entfällt die Beitragspflicht des Mitglieds und des Arbeitgebers
-nach Erreichen der Altersgrenze. Der Beginn der Altersrente verschiebt sich entsprechend. Sie erhöht sich dabei für jeden weiteren vollen Monat Dienstzeit um 1/3% des für die Berechnung der Rentenleistungen massgebenden anrechenbaren Lohnes, höchstens jedoch bis
-zur maximalen Rente von 65% des anrechenbaren Lohnes.
-2
-Der Anspruch auf Ehegattenrente wird im gleichen Verhältnis erhöht, derjenige auf Waisenrente bleibt unverändert, ebenso derjenige
-auf Kinderrenten. Zu Lasten der Pensionskasse werden Kinderrenten
-erst dann gewährt, wenn die Weiterbeschäftigung endet.
-3
-Ein Anspruch auf Überbrückungsrenten entsteht erst nach beendigter Weiterbeschäftigung.
-
-28)
-
-§ 32: Titel, Abs. 1 und 4 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit
-1. 7. 1995); Abs. 3 in der Fassung von Abschn. II., 7., des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01); Abs. 5 (beigefügt durch
-GRB vom 15. 2. 1995) in der Fassung des GRB vom 10. 11. 2004 (wirksam seit
-1. 6. 2005; Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der
-Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-29)
-§§ 32a–c samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995); § 32a Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-16
-
-166.100
-
-Pensionskassengesetz
-
-Höhe der Alters- und Invalidenrenten für Abteilung II30)
-§ 32b.30) Das Sparguthaben eines Mitgliedes der Abteilung II bildet
-sich durch jährliche Gutschrift von 17% (19% abzüglich 2% für Risiko
-und Verwaltungskosten) des anrechenbaren Lohnes als Sparbeitrag
-und durch die Zinsen. Eingebrachte Freizügigkeitsguthaben werden
-ebenfalls dem Sparguthaben zugeführt.
-2
-Die Altersrente bestimmt sich aus dem bei der Altersgrenze erreichten Schluss-Sparguthaben durch Umrechnung nach folgendem Umwandlungssatz:
-Alter beim Rücktritt
-
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-.........................
-
-Jährliche Altersrente in %
-des erreichten Sparguthabens
-Männer
-
-Frauen
-
-5,4
-5,55
-5,7
-5,85
-6,0
-6,2
-6,4
-6,6
-6,8
-7,0
-7,2
-
-6,1
-6,2
-6,35
-6,5
-6,65
-6,8
-7,0
-7,2
-7,4
-7,65
-7,85
-
-3
-Die Invalidenrente wird nach der gleichen Tabelle wie die entsprechende Altersrente bemessen. An die Stelle des Schluss-Sparguthabens tritt die Summe aus bisher erreichtem Sparguthaben und den
-künftigen Spargutschriften, ohne Zins, für die fehlenden Jahre bis zur
-Altersgrenze, auf der letzterreichten Lohnhöhe berechnet.
-4
-Die Rentenbezüger haben für jedes Kind, das im Falle ihres Todes
-eine Waisenrente beanspruchen könnte, Anspruch auf eine Kinderrente in der Höhe der Waisenrente gemäss § 40a.
-5
-Die sonstigen Verfahrensregeln folgen den Richtlinien der Verordnung 2 zum BVG. Der Zinsfuss beträgt 4%, entspricht jedoch mindestens dem vom Bundesrat für die Altersguthaben festgesetzten Zinsfuss.
-
-Weiterbeschäftigung über die Altersgrenze hinaus für Abteilung II31)
-§ 32c.31) Erfolgt eine Weiterbeschäftigung über die Altersgrenze hinaus, so kann auf Ersuchen des Mitglieds seine Beitragspflicht und diejenige des Arbeitgebers nach Erreichen der Altersgrenze weitergeführt
-werden. Der Beginn der Altersrente verschiebt sich entsprechend. Die
-im Zeitpunkt der Auflösung des Arbeitsverhältnisses fällige Altersrente wird nach versicherungstechnischen Grundsätzen bestimmt.
-30)
-31)
-
-§ 32b: Siehe Fussnote 29.
-§ 32c: Siehe Fussnote 29. Zudem geändert durch § 44 lit. h des Personalgesetzes
-vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-17
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Kürzung der Invalidenrente
-§ 33. Ist die Invalidität durch grobes Selbstverschulden entstanden,
-so kann die Invalidenrente bis auf die Hälfte herabgesetzt werden.
-2
-Erzielt der Bezüger einer Invalidenrente vor Erreichung der Altersgrenze ein Erwerbseinkommen, das zusammen mit der Rente den entgangenen Bruttolohn übersteigt, so wird die Rente um den Mehrbetrag, höchstens jedoch auf die Hälfte der prozentualen Rente gekürzt.
-Dabei fällt das Einkommen aus Nebenerwerb, welches der Versicherte
-schon vor der Pensionierung erzielt hat, ausser Betracht.
-Dauer der Alters- und Invalidenrenten; Reaktivierung
-§ 34.32) Die Altersrente beginnt nach Beendigung des Arbeitsverhältnisses, die Invalidenrente mit Eintritt der Invalidität gemäss § 31.
-2
-Der Anspruch erlischt, wenn der Bezüger stirbt. Die Invalidenrente
-erlischt auch insoweit, als der Bezüger wieder erwerbstätig ist oder dies
-sein könnte.
-3
-Die Überprüfung der Invalidität und die Voraussetzungen einer
-Reaktivierung werden durch Reglement geregelt.
-Teilinvalidität
-§ 35.33) Wird ein Versicherter infolge teilweiser Invalidität mit geringerem Lohn weiterbeschäftigt, so wird die Versicherung aufgrund des
-herabgesetzten Lohnes weitergeführt.
-2
-Für den Unterschied zwischen dem bisherigen und dem neuen anrechenbaren Lohn wird eine Invalidenrente gewährt.
-3
-Entsteht aus teilweiser Erwerbsunfähigkeit eine Reduktion des anrechenbaren Lohnes, die keinen Anspruch auf eine entsprechende Teilrente gemäss § 31 Abs. 2 bewirkt, so wird dafür die Austrittsentschädigung gemäss § 19 ausgerichtet.
-4
-Wird das Arbeitsverhältnis bei Teilinvalidität aufgelöst, so wird für
-den durch die Teilinvalidität nicht erfassten Teil des anrechenbaren
-Jahreslohnes eine Teilaustrittsentschädigung gemäss § 19 ausgerichtet.
-5
-Resultiert eine Teilinvalidenrente nicht aus einer Reduktion des Beschäftigungsgrades, so entfällt diese bei Auflösung des Arbeitsverhältnisses, und es entsteht ein Anspruch auf die entsprechende Austrittsentschädigung gemäss § 19.
-
-32)
-
-§ 34 Abs. 1 und 2 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995); Abs. 1 geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); Abs. 3 in der Fassung des GRB vom
-10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht
-Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB:
-Siehe Fussnote 1.
-33)
-§ 35 Abs. 3–5 beigefügt durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); Sistierung von Abs. 2 aufgehoben durch
-denselben GRB.
-
-18
-
-166.100
-
-Pensionskassengesetz
-2. abfindungen und renten bei entlassung
-
-Ausscheiden ohne eigene Veranlassung bzw. bei unverschuldeter
-Nichtwiederwahl des Mitglieds für Abteilung I34)
-§ 36.34)
-Ausscheiden aus eigener Veranlassung bzw. bei verschuldeter
-Nichtwiederwahl des Mitglieds für Abteilung I35)
-§ 37.35)
-
-36)
-
-3. hinterlassenenleistungen
-
-Ehegattenrente: Anspruch37)
-§ 38.37) Beim Tode des Mitglieds hat der überlebende Ehegatte Anspruch auf eine Ehegattenrente, wenn er
-a) für den Unterhalt eines oder mehrerer Kinder aufkommen muss;
-oder
-b) das 45. Altersjahr zurückgelegt hat und die Ehe mindestens fünf
-Jahre gedauert hat; oder
-c) eine halbe Rente nach IVG bezieht oder innert zwei Jahren seit
-dem Tod des Ehepartners Anspruch auf eine solche Rente bekommt.
-2
-Ist keine dieser Voraussetzungen erfüllt, so hat der überlebende Ehegatte Anspruch auf eine einmalige Abfindung in der Höhe von einer
-Ehegatten-Jahresrente.
-3
-Die überlebende eingetragene Partnerin bzw. der überlebende eingetragene Partner hat die gleiche Rechtsstellung wie die überlebende
-Ehegattin oder der überlebende Ehegatte.
-Waisenrente: Anspruch
-§ 38a.38) Waisen haben einen Rentenanspruch. Das Reglement umschreibt den Kreis der Berechtigten.
-
-34)
-
-§§ 36 und 37 aufgehoben durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-35)
-§ 37: Siehe Fussnote 34.
-36)
-Abschnittitel 3 in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995).
-37)
-§ 38 samt Titel in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995); Abs. 3 beigefügt durch Abschn. II., 7., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
-38)
-§ 38a (beigefügt durch GRB vom 15. 12. 1995) in der Fassung des GRB vom
-10. 11. 2004 (wirksam seit 1. 6. 2005; Ratschlag Nr. 9372, Kommissionsbericht
-Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB:
-Siehe Fussnote 1.
-
-19
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Höhe der Ehegattenrente der Abteilung I39)
-§ 39.39) Die Ehegattenrente beträgt 40% des für die Berechnung der
-Rentenleistungen massgebenden anrechenbaren Lohnes.
-2
-Ist der überlebende Ehegatte mehr als 15 Jahre jünger als das verstorbene Mitglied, so wird die Rente für jedes volle, diesen Altersunterschied übersteigende Jahr um 5% gekürzt. Diese Kürzung vermindert
-sich um 1/20 je volles Ehejahr. Die gekürzte Rente beträgt mindestens
-20% des für die Berechnung der Rentenleistungen massgebenden anrechenbaren Lohnes.
-3
-Das Mitglied kann die Rentenkürzung durch eine Einkaufssumme
-aufheben.
-Höhe der Ehegattenrente der Abteilung II40)
-§ 39a.40) Die Ehegattenrente beträgt 60% der vollen Invalidenrente,
-auf welche das Mitglied zuletzt versichert war; für Verwitwete von Rentenbezügerinnen und Rentenbezügern beträgt sie 60% der Alters- bzw.
-der vollen Invalidenrente.
-Höhe der Waisenrenten der Abteilung I41)
-§ 40.41) Die Rente der Halbwaise beträgt 10%, diejenige der Vollwaise 20% des für die Berechnung der Rentenleistungen massgebenden anrechenbaren Lohnes.
-2
-Die Waisenrenten werden gekürzt, soweit ihre Summe zuzüglich der
-Ehegattenrente 70% des für die Berechnung der Rentenleistungen
-massgebenden anrechenbaren Lohnes übersteigt.
-Höhe der Waisenrenten der Abteilung II42)
-§ 40a.42) Die Rente beträgt für jede Waise 20% der beim Mitglied zuletzt versicherten vollen Invalidenrente bzw. dessen Altersrente, bei
-Kindern von Invalidenrentnerinnen bzw. Invalidenrentnern 20% der
-ausgerichteten – vollen oder teilweisen – Invalidenrente.
-
-39)
-
-§§ 39, 40, 41 und 43 jeweils samt Titel in der Fassung des GRB vom 15. 2. 1995
-(wirksam seit 1. 7. 1995).
-§§ 39a und 40a jeweils samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995),
-41)
-§ 40 samt Titel: Siehe Fussnote 39.
-42)
-§ 40a samt Titel: Siehe Fussnote 40.
-40)
-
-20
-
-Pensionskassengesetz
-
-166.100
-
-Dauer der Ehegatten- und Waisenrenten43)
-§ 41.43) Die Ehegatten- und Waisenrenten beginnen mit dem Tag, von
-dem an der Lohn- oder der Rentenanspruch des verstorbenen Mitglieds aufhört.
-2
-Die Ehegattenrente erlischt mit dem Tod des verwitweten Ehegatten. Im Fall der Heirat ruht der Anspruch während der Dauer der
-neuen Ehe. Bei Wiederverheiratung können sich die Bezugsberechtigten ihren Anspruch durch eine Abfindung in der Höhe von drei Jahresrenten auskaufen lassen. Das Gesuch ist innert eines Jahres nach der
-Heirat einzureichen.
-3
-Die Waisenrente erlischt mit dem Tod oder der Heirat der Waise, ferner wenn die Waise das 20. Altersjahr vollendet hat. Steht die Waise
-über das 20. Altersjahr in Ausbildung, so dauert der Anspruch bis zum
-Abschluss der Ausbildung, längstens jedoch bis zur Vollendung des
-25. Altersjahres.
-4
-Waisen über 20 Jahre haben Anspruch auf die Waisenrente, wenn sie
-beim Tod des Mitglieds erwerbsunfähig und unterstützungsbedürftig
-sind, solange diese Voraussetzungen zutreffen.
-Witwer
-§ 42.44)
-
-4. andere leistungen
-
-Geschiedene45)
-§ 43.45) Geschiedene sind den Verwitweten gleichgestellt, wenn sie
-das 45. Altersjahr zurückgelegt haben, die Ehe mindestens zehn Jahre
-gedauert hat und ihnen im Scheidungsurteil eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde.
-2
-Die Rente an Geschiedene entspricht der Ehegattenrente. Sie wird
-jedoch um jenen Betrag gekürzt, um den sie zusammen mit den Leistungen der übrigen Versicherungen, insbesondere der AHV und IV,
-den Anspruch aus dem Scheidungsurteil übersteigt. Die Rente läuft
-längstens bis zur Wiederverheiratung.
-3
-Die Ansprüche des verwitweten Ehegatten werden dadurch nicht berührt.
-
-43)
-
-§ 41 samt Titel: Siehe Fussnote 39.
-§ 42 aufgehoben durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995).
-45)
-§ 43 samt Titel: Siehe Fussnote 39.
-44)
-
-21
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Nahe Angehörige46)
-§ 44.46) Hinterlässt ein Mitglied keinen rentenberechtigten Ehegatten, so erhalten die unterstützungsbedürftigen Eltern oder in Härtefällen andere nahe Angehörige eine den Unterstützungsleistungen des
-Mitgliedes entsprechende Leistung.
-2
-Sie darf insgesamt 30% des anrechenbaren Lohnes nicht übersteigen.
-
-C. Leistungen der Sparkasse
-
-Alter, Invalidität oder Entlassung
-§ 45. Dem Spareinleger wird beim Ausscheiden wegen Alter, Invalidität oder unverschuldeter Entlassung das aus den eigenen und den
-Beiträgen des Staates herrührende Guthaben samt Zins ausbezahlt.
-2
-Bei verschuldeter Entlassung richtet sich der Anspruch nach § 19.
-Tod
-§ 46. Beim Tod des Spareinlegers wird dem Ehegatten oder, wenn er
-keinen Ehegatten hinterlässt, den Kindern das Guthaben des Spareinlegers gemäss § 45 Abs. 1 ausbezahlt.
-2
-Entsteht kein Anspruch gemäss § 46 Abs. 1, wird den Eltern, Grosskindern, Geschwistern oder Personen, die sich des Verstorbenen
-besonders angenommen haben, das aus den eigenen Beiträgen herrührende Guthaben samt Zins ausbezahlt.
-Umwandlung in eine Rente
-§ 47. Auf Verlangen des Anspruchsberechtigten kann die Leistung
-gemäss §§ 45 und 46 Abs. 1 in eine Rente umgewandelt werden.
-
-46)
-
-22
-
-§ 44: Titel sowie Abs. 1 und 2 in der Fassung des GRB vom 15. 2. 1995 (wirksam
-seit 1. 7. 1995); Abs. 3 aufgehoben durch GRB vom 10. 11. 2004 (wirksam seit
-1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der
-Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-
-Pensionskassengesetz
-
-166.100
-
-Sechster Abschnitt: Regierungsräte und Gerichtspräsidenten
-Mitgliedschaft
-§ 48. Regierungsräte und hauptamtliche Gerichtspräsidenten gehören der Versicherungskasse als Versicherte ohne Vorbehalt an, ungeachtet ihres Alters und ihres Gesundheitszustandes.
-2
-Für diese Versicherten gelten zusätzlich die folgenden Bestimmungen.
-Einkaufssummen
-§ 49. Der Staat übernimmt 80% der Einkaufssumme nach § 14
-Abs. 2.
-2
-Freizügigkeitsleistungen aus früheren Arbeitsverhältnissen sind bis
-zur Höhe der gesamten Einkaufssumme einzubringen. Sie dienen zur
-Tilgung des Einkaufs zuerst beim Versicherten, dann beim Staat.
-3
-Der Wert eines Rentenanspruchs aus einem früheren Arbeitsverhältnis wird einer einzubringenden Freizügigkeitsleistung gleichgestellt.
-Rentenanspruch
-§ 50.47) Beim Ausscheiden aus dem Amt wegen Rücktritts, Nichtwiederwahl oder Verzichts auf eine Wiederwahl werden Renten ausgerichtet, deren Höhe sich nach § 32 des Pensionskassengesetzes bzw. der
-Übergangsordnung zum Pensionskassengesetz richtet. Bei einer Beitragszeit von weniger als 30 Jahren wird jedoch die prozentuale Rente
-für jedes volle oder angebrochene Jahr, das bis zu 30 Beitragsjahren
-fehlt, um 1% des anrechenbaren Lohnes gekürzt. § 33 Abs. 2 der Übergangsordnung zum Pensionskassengesetz und § 34 dieses Gesetzes bzw.
-der Übergangsordnung zum Pensionskassengesetz werden angewendet.
-2
-Mitglieder des Regierungsrates, die das 55. Altersjahr vollendet
-haben, können nach 12 Dienstjahren als Regierungsrat die einer Beitragszeit von 30 Jahren entsprechende Rente beanspruchen.
-3
-Der Staat vergütet der Kasse die Mehrbelastung im Deckungskapital.
-Pensionskürzungen wegen anderweitigen Erwerbseinkommens
-§ 51. Erzielt das aus den in § 50 genannten Gründen ausgeschiedene
-Mitglied des Regierungsrates ein Erwerbseinkommen, das zusammen
-mit der Rente den Lohn eines Regierungsrates übersteigt, so wird die
-Rente um den Mehrbetrag gekürzt.
-
-47)
-
-§ 50 Abs. 1 in der Fassung von § 44 lit. h des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-
-23
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Siebter Abschnitt: Vermögen und finanzielle Sicherung
-Deckungsrückstellung und Rechnungsgrundlagen48)
-§ 52.48) Die Kasse ist nach den Grundsätzen der Kapitaldeckung in geschlossener Kasse aufgebaut. Die versicherungstechnischen Grundlagen werden von der Kasse festgelegt, soweit sie sich nicht zwingend aus
-dem BVG ergeben.
-2
-Die Kasse erstellt jährlich eine versicherungstechnische Bilanz und
-prüft in angemessenen Zeitabständen die Gültigkeit der Rechnungsgrundlagen.
-Ausstattung der Kasse
-§ 53.49) Das Vermögen der Kasse besteht aus den Kapitalanlagen und
-der Kontokorrent-Forderung gegenüber dem Staat.
-2
-Der durch das Vermögen nicht gedeckte Teil der erforderlichen Dekkungsrückstellung wird durch die Garantieverpflichtung des Staates
-gesichert.
-3
-Für die finanzielle Sicherung seiner Garantieverpflichtung leistet der
-Staat der Kasse einen jährlichen Beitrag von maximal 9% des anrechenbaren Lohnes der Mitglieder der Abteilung I. Dieser Betrag kann
-soweit gekürzt werden, als er zusammen mit dem Ertrag des Vermögens den technischen Zins der erforderlichen Deckungsrückstellung
-übersteigt.
-4
-Ist dieser Betrag immer noch nicht ausreichend, so kann die allfällige
-Differenz durch einen einmaligen Betrag ausgeglichen oder andere
-Massnahmen ergriffen werden, welche eine Zunahme der Garantieverpflichtung verhindern. Der Regierungsrat gibt dem Grossen Rat davon
-Kenntnis.
-5
-Die Leistungen des Staates sind jährlich in seinem Budget einzustellen.
-6
-Die angeschlossenen Institutionen leisten den Betrag gemäss Abs. 3
-nur soweit, als sich dies gemäss dem Vertrag mit der Kasse aus der Versicherung ihrer Mitglieder ergibt.
-
-48)
-
-§ 52: Titel in der Fassung des GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 1 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-49)
-§ 53: Abs. 2 geändert durch GRB vom 15. 2. 1995 (wirksam seit 1. 7. 1995);
-Abs. 3–6 beigefügt durch denselben GRB.
-
-24
-
-Pensionskassengesetz
-
-166.100
-
-Vermögen
-§ 54.50) Das Vermögen der Kasse ist getrennt vom Staatsvermögen
-auszuweisen und darf deren Zwecken nicht entfremdet werden. Die
-Modalitäten der Vermögensanlage werden in einem Reglement geregelt.
-2
-Die Kasse kann die Verwaltung der Kapitalanlagen geeigneten Stellen übertragen.
-
-50)
-
-§ 54 Abs. 1 in der Fassung des GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005,
-Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-
-25
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Achter Abschnitt: Organisation und Verwaltung
+Die bei Ausscheiden aus dem Amt erworbenen anwartschaftlichen
+Rentenansprüche werden bei Rentenbeginn entsprechend der aufgelaufenen, für die laufenden Renten vorgenommenen Teuerungsanpassung (vgl. § 27) erhöht. Dementsprechend wird das Deckungskapital
+erhöht, die Differenz wird als Einmaleinlage vom Staat übernommen.
+
+Fünfter Abschnitt: Organisation und Verwaltung
 Organe
-§ 55.51) Die Organe der Kasse sind:
+§ 49. Die Organe der Pensionskasse sind:
 a) der Verwaltungsrat,
-b) die Direktion,
-c) die Kontrollstelle
+b) die Geschäftsstelle,
+c) die Kontrollstelle,
 d) die Expertin bzw. der Experte für berufliche Vorsorge.
 Aufgaben des Verwaltungsrates
-§ 56.52) Der Verwaltungsrat ist das oberste Organ der Kasse. Er trifft
-die zur Führung wesentlichen Entscheide, erlässt die erforderlichen
-Reglemente und überwacht die Tätigkeit der Direktion und der bestellten Kommissionen.
+§ 50. Der Verwaltungsrat ist das oberste Organ der Pensionskasse. Er
+trifft die zur Führung wesentlichen Entscheide, erlässt die erforderlichen Reglemente und überwacht die Tätigkeit der Geschäftsstelle und
+der bestellten Kommissionen.
 2
 Der Verwaltungsrat bildet das paritätische Organ im Sinne von
 Art. 51 BVG.
 3
 Dem Verwaltungsrat obliegen insbesondere folgende Geschäfte:
 a) Bestellung der im Rahmen der Geschäftsführung und Vermögensanlage erforderlichen Fachkommissionen.
-b) Erlass des Vorsorgereglementes, des Anlagereglementes, des Organisationsreglementes und allfällig weiterer Reglemente.
+b) Erlass des Vorsorgereglementes, des Anlagereglementes, des Organisationsreglementes und allfälliger weiterer Reglemente.
 c) Wahl der Direktorin bzw. des Direktors, der stellvertretenden Direktorin bzw. des stellvertretenden Direktors, der Kontrollstelle
 und der Expertin bzw. des Experten für berufliche Vorsorge und
 weiterer allfällig durch das Organisationsreglement bestimmter
@@ -1123,42 +659,26 @@ e) Einsichtnahme in die Prüfungsberichte der Kontrollstelle und der
 Expertin bzw. des Experten für berufliche Vorsorge.
 f) Genehmigung des Budgets und Abnahme der Jahresrechnung.
 g) Genehmigung von Anschlussverträgen mit Institutionen.
-h) Entscheid über den Verzicht auf die Kürzung gemäss § 23 Abs. 2.
-i) Entscheid über den Verzicht auf die Rückforderung gemäss § 27
-Abs. 2.
-j) Entscheid über Zuschläge zu den gesetzlichen Renten gemäss
-§ 28a.
-k) Neuregelung der Anspruchsvoraussetzungen bei Überbrückungsrenten gemäss § 32 Abs. 5.
-l) Entscheid über die Gewährung von Härtefallleistungen an nahe
-Angehörige gemäss § 44.
-m) Festlegung der versicherungstechnischen Grundlagen gemäss
-§ 52.
+h) Festlegung der versicherungstechnischen Grundlagen (Tarif; technischer Zinssatz).
 
-51)
-52)
-
-26
-
-§ 55: Siehe Fussnote 1.
-§ 56 samt Titel: Siehe Fussnote 1.
-
-Pensionskassengesetz
+15
+1. 1. 2008 78
 
 166.100
 
+Pensionsversicherung
+
 Zusammensetzung und Konstituierung des Verwaltungsrates
-§ 57.53) Der Verwaltungsrat besteht aus zwölf Mitgliedern, wobei jeweils die eine Hälfte von den Arbeitgebenden und die andere Hälfte
-von den Versicherten gewählt wird. Es ist eine angemessene Vertretung
-der verschiedenen Gruppen von Arbeitgebenden und Versicherten zu
-gewährleisten.
+§ 51. Der Verwaltungsrat besteht aus zwölf Mitgliedern, wobei jeweils die eine Hälfte von den Arbeitgebern und die andere Hälfte von
+den Versicherten gewählt wird. Es ist eine angemessene Vertretung der
+verschiedenen Gruppen von Arbeitgebern und Versicherten zu gewährleisten.
 2
-Die Vertreterinnen und Vertreter der Arbeitgebenden werden vom
-Regierungsrat (Arbeitgeber Staat) bzw. von den angeschlossenen Institutionen gewählt. Der Regierungsrat und die Institutionen nehmen gegenseitig Rücksprache über die zur Wahl vorgeschlagenen Personen.
+Die Vertreterinnen und Vertreter der Arbeitgeber werden vom Regierungsrat (Arbeitgeber Staat) bzw. von den angeschlossenen Institutionen gewählt.
 3
 Der Verwaltungsrat konstituiert sich selbst. Das Präsidium besteht
 aus zwei Mitgliedern des Verwaltungsrates. Die Vertreterinnen bzw.
-Vertreter der Arbeitgebenden und der Arbeitnehmenden bezeichnen
-je ein Mitglied des Präsidiums. Im Sinne des Paritätsgrundsatzes führen
+Vertreter der Arbeitgeber und der Arbeitnehmenden bezeichnen je
+ein Mitglied des Präsidiums. Im Sinne des Paritätsgrundsatzes führen
 diese abwechselnd den Vorsitz für jeweils eine halbe Amtsperiode.
 4
 Beschlüsse werden mit der Mehrheit der Stimmenden gefasst. Bei
@@ -1167,321 +687,2517 @@ der Verwaltungsrat an einer folgenden Sitzung dasselbe Geschäft erneut und ergi
 bzw. der jeweilige Vorsitzende.
 5
 Die Amtsdauer beträgt vier Jahre.
-Direktion
-§ 58.54) Die Direktion besorgt die laufenden Geschäfte der Kasse
-nach Massgabe der gesetzlichen Bestimmungen und den Weisungen
-des Verwaltungsrates. Sie vertritt die Kasse nach aussen und wird geleitet von der Direktorin bzw. vom Direktor. Der Verwaltungsrat regelt
-die Zeichnungsberechtigung.
+Geschäftsstelle
+§ 52. Die Geschäftsstelle besorgt die laufenden Geschäfte der Pensionskasse nach Massgabe der gesetzlichen Bestimmungen und den
+Weisungen des Verwaltungsrates. Sie vertritt die Pensionskasse nach
+aussen und wird geleitet von der Direktorin bzw. vom Direktor. Der
+Verwaltungsrat regelt die Zeichnungsberechtigung.
 2
 Die Direktorin bzw. der Direktor oder die stellvertretende Direktorin bzw. der stellvertretende Direktor nimmt mit beratender Stimme an
 den Sitzungen des Verwaltungsrates teil. Sie bzw. er hat das Recht, Anträge zu stellen.
 3
 Die Direktorin bzw. der Direktor ernennt mit Ausnahme der stellvertretenden Direktorin bzw. des stellvertretenden Direktors das Personal
-der Direktion.
+der Geschäftsstelle.
 4
-Für das Personal der Direktion sind die Bestimmungen des kantonalen Personalrechts sinngemäss anwendbar.
-
-53)
-54)
-
-§ 57 samt Titel: Siehe Fussnote 1.
-§ 58 samt Titel: Siehe Fussnote 1.
-
-27
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Anlagekommission
-§ 59.55)
+Für das Personal der Geschäftsstelle sind die Bestimmungen des kantonalen Personalrechts sinngemäss anwendbar.
 Kontrolle
-§ 60.56) Die Kontrollstelle überprüft jährlich die Geschäftsführung,
-das Rechnungswesen und die Vermögensanlage.
+§ 53. Die Aufgaben von Kontrollstelle und Expertin bzw. Experte für
+berufliche Vorsorge richten sich nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
 2
-Die Expertin bzw. der Experte für berufliche Vorsorge überprüft periodisch, ob die Kasse Sicherheit dafür bietet, jederzeit ihre Verpflichtungen erfüllen zu können, und ob die versicherungstechnischen Bestimmungen dieses Gesetzes und die Erlasse des Verwaltungsrates den
-Vorschriften der Bundesgesetzgebung entsprechen.
-3
 Die Prüfungsberichte der Kontrollstelle und der Expertin bzw. des
 Experten für berufliche Vorsorge werden der Aufsichtsbehörde eingereicht.
 
-Neunter Abschnitt: Rechtsmittel
+16
+
+Pensionskassengesetz
+
+166.100
+
+Sechster Abschnitt: Rechtspflege
 Einsprache, Klage, Aufsichtsbeschwerde
-§ 61.57) Gegen Entscheide der Direktion kann jede Person, die ein
+§ 54. Gegen Entscheide der Geschäftsstelle kann jede Person, die ein
 eigenes schützenswertes Interesse an der Aufhebung oder Änderung
 des Entscheides hat, innert 30 Tagen seit Eröffnung des Entscheides
 beim Verwaltungsrat begründet Einsprache erheben.
 2
-Für Streitigkeiten zwischen Anspruchsberechtigten, Arbeitgebenden und der Kasse steht den Betroffenen die Klage an das zuständige
-kantonale Gericht offen (Art. 73 BVG). Die Erhebung einer Einsprache oder das Vorliegen eines Verwaltungsratsentscheides ist nicht
+Für Streitigkeiten zwischen Anspruchsberechtigten, Arbeitgebern
+und der Pensionskasse steht den Betroffenen die Klage an das zuständige kantonale Gericht offen (Art. 73 BVG). Die Erhebung einer Einsprache oder das Vorliegen eines Verwaltungsratsentscheides ist nicht
 Klagevoraussetzung.
 3
 In aufsichtsrechtlichen Angelegenheiten besteht eine Beschwerdemöglichkeit bei der zuständigen Aufsichtsbehörde.
 
-55)
+Siebter Abschnitt: Übergangs- und Schlussbestimmungen
+Staatsgarantie
+§ 55. Zur Sicherung der Vorsorgeleistungen für das Staatspersonal
+besteht eine Garantie des Kantons Basel-Stadt im Umfang der gemäss
+§ 16 benötigten Schwankungsreserven, maximal jedoch im Umfang
+von 20% der Vorsorgekapitalien und der technischen Rückstellungen
+für das Staatspersonal.
+2
+Die Garantie gemäss Abs. 1 entfällt, sobald im Vorsorgebereich des
+Staates erstmals eine Überdeckung gemäss § 24 vorhanden ist.
+Erhöhung des Deckungsgrades der Pensionskasse
+§ 56. Zur Erhöhung des Deckungsgrades leistet der Kanton BaselStadt eine Einmaleinlage in der Höhe des per Wirksamkeit dieses Gesetzes im Bereich Staat bestehenden und nach anerkannten Grundsätzen berechneten Fehlbetrages, mindestens jedoch 1300 Mio. Franken.
+2
+Der in Abs. 1 genannte Mindestbetrag ist um den auf die Universität
+Basel entfallenden Fehlbetrag zu erhöhen, sofern dieser Fehlbetrag
+nicht bereits vor Wirksamwerden dieses Gesetzes ausgeglichen wurde.
+3
+Für die Dauer von längstens 30 Jahren werden die ordentlichen Beiträge des Staates an den Teuerungsfonds Staat gemäss § 20 um 2,5%
+der versicherten Löhne gesenkt.
+4
+Die Mittel zur Erhöhung des Deckungsgrades werden einem zu diesem Zweck zu bildenden Fonds gemäss § 13 Abs. 3 des Finanzhaushaltgesetzes entnommen.
+5
+Der Fonds wird durch die Aufnahme der notwendigen Mittel am Kapitalmarkt vorfinanziert. Zinsen und Amortisationen werden dem
+Fonds belastet.
 
-§ 59 aufgehoben durch GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005, Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392). Bezüglich der Übergangsbestimmung zum letztgenannten GRB: Siehe Fussnote 1.
-56)
-§ 60 samt Titel: Siehe Fussnote 1.
-57)
-§ 61 samt Titel: Siehe Fussnote 1.
+17
+1. 1. 2008 78
 
-28
+166.100
+
+Pensionsversicherung
+
+6
+
+Dem Fonds gemäss Abs. 4 werden jährlich Mittel von insgesamt 8%
+der versicherten Lohnsumme (Bereich Staat) zu Lasten der allgemeinen Staatsrechnung zugewiesen. Diese Mittel bestehen aus den gemäss
+Abs. 3 und gemäss § 27 des Lohngesetzes eingesparten Mitteln sowie
+einem Betrag von 4% der versicherten Lohnsumme (Bereich Staat).
+7
+Die Positionen in der Bestandesrechnung im Zusammenhang mit
+diesem Fonds und die Fondsrechnung werden im Anhang zur Staatsrechnung separat ausgewiesen. Sobald der Fonds ausgeglichen ist, wird
+er aufgelöst. Gleichzeitig wird Abs. 3 hinfällig.
+Überführung; Allgemeines
+§ 57. Die unter dem bisherigen Gesetz entstandenen Rentenansprüche werden in unveränderter Höhe weiter ausgerichtet. Vorbehalten
+bleibt Abs. 2.
+2
+Die Höhe und die Anspruchsvoraussetzungen von laufenden Überbrückungsrenten richten sich für die gesamte Laufzeit nach dem bisherigen Gesetz.
+3
+Die Höhe und die Anspruchsvoraussetzungen der anwartschaftlichen Leistungen der Rentenbeziehenden richten sich nach diesem Gesetz.
+4
+Für Ehegatten, die vor Eintritt der Wirksamkeit dieses Gesetzes geschieden wurden, entspricht die anwartschaftliche Rente gemäss § 37
+Ab. 4 und 5 in ihrer Höhe im Maximum der Ehegattenrente (keine Beschränkung auf die Minimalrente gemäss BVG.)
+5
+Trat vor Eintritt der Wirksamkeit dieses Gesetzes bei einer versicherten Person eine Arbeitsunfähigkeit ein, richten sich der allfällige Anspruch sowie die Höhe der Invalidenrente nach neuem Gesetz.
+6
+Für die auf Grund früherer gesetzlicher Regelung freiwillig Versicherten gelten bezüglich der Höhe der versicherten Rentenleistungen
+bzw. Höhe der Beiträge die bisherigen Bestimmungen.
+7
+Die Regelung gemäss § 19 Abs. 3 lit. c des bisherigen Gesetzes bezüglich anteilsmässigen Abzugs einer vom Arbeitgeber übernommenen
+Einkaufssumme gilt weiterhin.
+8
+Die gestützt auf §§ 58 Abs. 6, 59 Abs. 2 und 60 Abs. 1 entstehenden
+Kosten werden vom Arbeitgeber übernommen.
+9
+Näheres bestimmt das Reglement.
+
+18
 
 Pensionskassengesetz
 
 166.100
 
-Zehnter Abschnitt: Schluss- und Übergangsbestimmungen
-Vollziehungsvorschriften
-§ 62.58) Die Kasse erlässt Ausführungsbestimmungen zu diesem Gesetz in der Form von Reglementen. Soweit die Reglemente Bestimmungen mit Auswirkungen auf die Höhe der Beiträge des Staates enthalten, bedürfen sie der Genehmigung des Regierungsrates.
-Bundesgesetz über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge
-§ 63. Bei Inkrafttreten des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge trifft der Regierungsrat
-eine provisorische Regelung über die Anpassung des kantonalen Gesetzes an die Bundesbestimmungen. Ihre Geltungsdauer wird auf längstens fünf Jahre festgesetzt.
-Übergangsbestimmungen
-§ 64. Der Regierungsrat ordnet die Anpassung der anrechenbaren
-Löhne der Versicherten und der laufenden Renten an das Gesetz.
+Übergangsbestimmung für die in Abteilung I versicherten Personen
+§ 58. Die unter dem bisherigen Gesetz von den in Abteilung I versicherten Personen zuletzt erworbene Austrittsleistung wird als Einkaufssumme für den Eintritt in den Vorsorgeplan gemäss neuem Gesetz verwendet. Die Höhe der versicherten Alters- und Invalidenrente
+bestimmt sich somit nach neuem Gesetz.
 2
-Er erlässt die weitern Übergangsbestimmungen in Beachtung folgender Grundsätze:
-a) der Betrag der unmittelbar nach Inkrafttreten des Gesetzes ausgerichteten Renten darf nicht geringer sein als vorher;
-b) der anwartschaftliche Anspruch auf Altersrente nach Inkrafttreten des Gesetzes darf nicht geringer sein als vorher;
-c) wenn sich der anwartschaftliche Anspruch auf Altersrente infolge
-der Verkürzung der Rentenskala bei Inkrafttreten des Gesetzes
-verbessert, haben der Versicherte und der Staat eine Nachzahlung
-zu leisten, deren Betrag sich nach den einmaligen Beiträgen gemäss §§ 16 und 17, je Abs. 1 lit. b, für eine entsprechende Erhöhung
-des anrechenbaren Lohnes richtet;
-d) bis zum Inkrafttreten des Gesetzes erworbene Ansprüche nach
-§ 28 Abs. 2 des Pensions-, Witwen- und Waisenkassengesetzes sind
-zu gewährleisten;
-e) die beim Inkrafttreten dieses Gesetzes im Amte stehenden Inhaber gesetzlicher Lehrstühle und die ihnen gleichgestellten vollamtlichen Hochschullehrer erhalten einen Zuschlag zur Altersrente,
-sofern sie über die Altersgrenze hinaus im Amte bleiben.
+Bei der Berechnung der Austrittsleistung gemäss Abs. 1 wird kein
+Abzug für die vom Arbeitgeber übernommene Einkaufssumme gemäss § 19 Abs. 3 lit. c des bisherigen Gesetzes vorgenommen.
+3
+Ist die Austrittsleistung gemäss Abs. 1 höher als die Einkaufssumme,
+wird die Differenz dem Sparkapital gemäss § 41 zugewiesen.
+4
+Für alle versicherten Personen, die im Zeitpunkt des Wirksamwerdens dieses Gesetzes 5 Jahre oder weniger vor dem bisherigen ordentlichen Rücktrittsalter stehen, erfolgt eine Garantie der im bisherigen ordentlichen Rücktrittsalter versicherten Altersrente. Diese Garantie besteht aus einer einmaligen Erhöhung der versicherten Altersrente. Bei
+versicherten Personen, welche mehr als 5 Jahre vor dem bisherigen ordentlichen Rücktrittsalter stehen, wird diese Garantie um 20% pro fehlendes Jahr gekürzt, sodass sie ab 10 Jahren wegfällt. Für versicherte
+Personen, deren bisheriges Rücktrittsalter gemäss § 64b Abs. 22) des
+bisherigen Gesetzes über 63 Jahren liegt, wird ihre Altersrente zur Bestimmung der Garantie gemäss bisherigem Gesetz auf Alter 63 umgerechnet. Das bei Wirksamwerden dieses Gesetzes aufgrund von Abs. 3
+neu gebildete Sparkapital wird, unter Anrechnung eines Zinssatzes
+von 2,50% p.a., an die Garantie angerechnet. Ein vor Wirksamwerden
+des Gesetzes allfällig bereits vorhandenes Sparkapital wird demgegenüber nicht angerechnet.
+5
+Die versicherte Altersrente aus den Abs. 1 bis 4 ergibt die neu versicherte Rente. Liegt diese über 65% des versicherten Lohnes, wird der
+darüber liegende Teil dem Sparkonto zugewiesen. Liegt er unter 65%,
+wird der darunter liegende Teil in eine feste Frankenkürzung umgerechnet.
+6
+Lohnerhöhungen, die auf den Zeitpunkt des Wirksamwerdens
+dieses Gesetzes erfolgen, werden für die Berechnungen gemäss den
+Abs. 3 bis 4 nicht berücksichtigt.
+7
+Bei Lohnerhöhungen, die auf den Zeitpunkt des Wirksamwerdens
+dieses Gesetzes erfolgen, sind die Beiträge gemäss § 18 Abs. 2 bis 4 dieses Gesetzes zu entrichten.
+8
+Bei Erhöhungen des versicherten Lohnes, die ausschliesslich aufgrund der Erhöhung des versicherten Lohnmaximums zum Zeitpunkt
+des Wirksamwerdens dieses Gesetzes erfolgen, wird wie bei einem
+Neueintritt verfahren.
 
-58)
+2)
 
-§ 62: Siehe Fussnote 1.
+§ 58 Abs. 4: Redaktionell berichtigt.
 
-29
-1. 5. 2007 76
+19
+1. 1. 2008 78
 
 166.100
 
-Staatspersonal: Pensionsversicherung
+Pensionsversicherung
 
-Vor dem 1. Juli 1980 eingetretene Versicherte59)
-§ 64a.59) Für aktive männliche und weibliche Versicherte, die vor dem
-1. Juli 1980 in die Pensionskasse eingetreten sind und deren bisheriger
-Anspruch auf Altersrente beim Erreichen ihrer ordentlichen Altersgrenze tiefer ist als 65% des anrechenbaren Lohnes, entspricht der prozentuale Rentenanspruch neu 65% des anrechenbaren Lohnes.
+9
+
+Die unter dem bisherigen Gesetz von der versicherten Person zuletzt
+geleisteten Amortisationsbeiträge können nach Wahl der versicherten
+Person entweder gestoppt oder in Zusatzbeiträge umgewandelt werden.
+10
+Die gemäss bisherigem Gesetz von der versicherten Person zuletzt
+geleisteten Zusatzbeiträge sind in unveränderter Höhe weiter zu entrichten.
+Übergangsbestimmung für die in Abteilung II versicherten Personen
+§ 59. Die unter dem bisherigen Gesetz von der in Abteilung II versicherten Person erworbene Austrittsleistung wird als Einkaufssumme
+für den Eintritt in den Vorsorgeplan gemäss neuem Gesetz verwendet.
 2
-Zum Ausgleich des Wegfalls der bis anhin prozentualen Kürzung des
-Altersrentensatzes wird der anrechenbare Lohn um einen festen Frankenbetrag gekürzt.
+Für versicherte Personen mit drei und mehr Beitragsjahren wird die
+Austrittsleistung gemäss Abs. 1 um denjenigen Betrag erhöht, den der
+Arbeitgeber gemäss § 14 Abs. 3 des bisherigen Gesetzes zu leisten
+hätte.
 3
-Der Kürzungsbetrag entspricht dem Verhältnis
-65% – bisher massgebender Rentensatz
-65
-des unmittelbar vor dem Inkrafttreten der revidierten Bestimmungen
-des Pensionskassengesetzes massgebenden anrechenbaren Lohnes.
-Altersgrenze für aktive Versicherte60)
-§ 64b.60) In Abweichung von § 30 Abs. 2 gilt für alle bereits in der Pensionskasse versicherten aktiven Frauen mit Lebensalter 47 oder älter
-folgende ordentliche Altersgrenze:
-Lebensalter
+Bei gesundheitlichen Beeinträchtigungen kann im Rahmen der bundesrechtlichen Bestimmungen ein entsprechender Vorbehalt angebracht werden.
+Übergangsbestimmung für Magistratspersonen
+§ 60. Die zum Zeitpunkt des Wirksamwerdens dieses Gesetzes gemäss bisheriger Sonderregelung (§ 50 altPKG/UePKG) für Mitglieder
+des Regierungsrates und für Gerichtspräsidentinnen und Gerichtspräsidenten sowie Ombudspersonen versicherten Leistungen bleiben betragsmässig garantiert.
+2
+Die Garantie gemäss Abs. 1 entfällt bei Reduktion des Arbeitspensums sowie bei Vorbezug der Austrittsleistung für Wohneigentum bzw.
+bei Übertragung der Austrittsleistung infolge Scheidung.
+Aufhebung und Änderung bisherigen Rechts
+§ 61. Durch dieses Gesetz werden folgende Gesetze aufgehoben:
+1. Gesetz betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz, PKG) vom 20. März 1980.
+2. Übergangsordnung zum Gesetz betreffend die Pensionskasse BaselStadt (Übergangsordnung Pensionskassengesetz, UePKG) vom
+20. November 1984.
 
-Neue ordentliche Altersgrenze
-Alter bei Versicherungsbeginn
+20
 
-ab 50 . . . . . . . . . . . .
-49 . . . . . . . . . . . . . .
-48 . . . . . . . . . . . . . .
-47 . . . . . . . . . . . . . .
+Pensionskassengesetz
+2
 
-25
+166.100
 
-26
+Durch dieses Gesetz werden folgende Gesetze geändert:3)
+
+1. Das Personalgesetz vom 17. November 19994) wird wie folgt geändert:
+2. Das Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom
+18. Januar 19955) wird wie folgt geändert:
+Schlussbestimmung
+§ 62. Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
+Zeitpunkt der Wirksamkeit.6)
+
+3)
+
+Diese Änderungen werden hier nicht abgedruckt.
+SG 162.100.
+5)
+SG 164.100.
+6)
+Wirksam seit 1. 1. 2008
+4)
+
+21
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+Anhang zum Pensionskassengesetz: Leistungsskalen
+Magistratspersonen
+Tabelle 1. Leistungsskala für Mitglieder des Regierungsrates (Höhe
+der Altersrente vor einer allfälligen Kürzung)
+
+Amtsjahre
+Alter beim
+Austritt
+
+22
+
+12
+und
+mehr
+%
+
+11
+
+10
+
+9
+
+8
+
+%
+
+%
+
+%
+
+%
+
+37
+
+33.000
+
+31.758
+
+30.328
+
+28.723
+
+26.957
+
+38
+
+35.000
+
+33.621
+
+32.060
+
+30.331
+
+28.452
+
+39
+
+37.000
+
+35.483
+
+33.791
+
+31.941
+
+29.951
+
+40
+
+39.000
+
+37.344
+
+35.524
+
+33.556
+
+31.457
+
+41
+
+41.000
+
+39.208
+
+37.261
+
+35.175
+
+32.970
+
+42
+
+43.000
+
+41.074
+
+39.000
+
+36.800
+
+34.489
+
+43
+
+45.000
+
+42.939
+
+40.742
+
+38.426
+
+36.016
+
+44
+
+47.000
+
+44.806
+
+42.484
+
+40.059
+
+37.555
+
+45
+
+49.000
+
+46.671
+
+44.230
+
+41.701
+
+39.101
+
+46
+
+51.000
+
+48.542
+
+45.986
+
+43.350
+
+40.663
+
+47
+
+53.000
+
+50.416
+
+47.742
+
+45.007
+
+42.234
+
+48
+
+55.000
+
+52.286
+
+49.501
+
+46.668
+
+43.818
+
+49
+
+57.000
+
+54.163
+
+51.268
+
+48.346
+
+45.419
+
+50
+
+59.000
+
+56.040
+
+53.042
+
+50.030
+
+47.516
+
+51
+
+61.000
+
+57.924
+
+54.823
+
+52.277
+
+49.731
+
+52
+
+63.000
+
+59.806
+
+57.226
+
+54.646
+
+52.066
+
+53
+
+65.000
+
+62.384
+
+59.768
+
+57.152
+
+54.535
+
+54
+
+65.000
+
+62.576
+
+60.153
+
+57.729
+
+55.305
+
+55
+
+65.000
+
+62.779
+
+60.559
+
+58.338
+
+56.118
+
+56
+
+65.000
+
+62.995
+
+60.990
+
+58.985
+
+56.980
+
+57
+
+65.000
+
+63.224
+
+61.448
+
+59.673
+
+57.897
+
+58
+
+65.000
+
+63.468
+
+61.936
+
+60.405
+
+58.873
+
+59
+
+65.000
+
+63.729
+
+62.457
+
+61.186
+
+59.915
+
+60
+
+65.000
+
+64.009
+
+63.018
+
+62.027
+
+61.037
+
+61
+
+65.000
+
+64.312
+
+63.624
+
+62.936
+
+62.248
+
+62
+
+65.000
+
+64.642
+
+64.285
+
+63.927
+
+63.570
+
+63
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+166.100
+
+Pensionskassengesetz
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+25.048
+
+23.015
+
+20.876
+
+18.649
+
+16.355
+
+14.018
+
+11.659
+
+26.441
+
+24.315
+
+22.094
+
+19.799
+
+17.451
+
+15.075
+
+12.691
+
+27.839
+
+25.624
+
+23.326
+
+20.968
+
+18.573
+
+16.162
+
+13.762
+
+29.247
+
+26.946
+
+24.576
+
+22.162
+
+19.723
+
+17.286
+
+14.876
+
+30.665
+
+28.283
+
+25.847
+
+23.379
+
+20.904
+
+18.447
+
+16.036
+
+32.094
+
+29.637
+
+27.138
+
+24.624
+
+22.119
+
+19.651
+
+17.246
+
+33.537
+
+31.005
+
+28.450
+
+25.895
+
+23.369
+
+20.896
+
+18.562
+
+34.991
+
+32.393
+
+29.787
+
+27.200
+
+24.657
+
+22.301
+
+19.946
+
+36.460
+
+33.800
+
+31.150
+
+28.536
+
+26.157
+
+23.779
+
+21.400
+
+37.947
+
+35.233
+
+32.545
+
+30.142
+
+27.739
+
+25.336
+
+22.933
+
+39.453
+
+36.688
+
+34.259
+
+31.831
+
+29.402
+
+26.974
+
+24.545
+
+40.973
+
+38.518
+
+36.062
+
+33.607
+
+31.151
+
+28.696
+
+26.241
+
+42.935
+
+40.451
+
+37.967
+
+35.483
+
+32.999
+
+30.515
+
+28.031
+
+45.001
+
+42.487
+
+39.973
+
+37.459
+
+34.945
+
+32.430
+
+29.916
+
+47.184
+
+44.638
+
+42.092
+
+39.546
+
+36.999
+
+34.453
+
+31.907
+
+49.486
+
+46.906
+
+44.326
+
+41.745
+
+39.165
+
+36.585
+
+34.005
+
+51.919
+
+49.303
+
+46.687
+
+44.071
+
+41.455
+
+38.839
+
+36.223
+
+52.882
+
+50.458
+
+48.034
+
+45.610
+
+43.187
+
+40.763
+
+38.339
+
+53.897
+
+51.677
+
+49.456
+
+47.235
+
+45.015
+
+42.794
+
+40.574
+
+54.976
+
+52.971
+
+50.966
+
+48.961
+
+46.956
+
+44.951
+
+42.946
+
+56.121
+
+54.345
+
+52.569
+
+50.794
+
+49.811
+
+49.811
+
+49.811
+
+57.341
+
+55.809
+
+54.277
+
+53.061
+
+53.061
+
+53.061
+
+53.061
+
+58.643
+
+57.372
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+60.046
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+23
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+Tabelle 2. Leistungsskala für Gerichtspräsidentinnen bzw. Gerichtspräsidenten und die Ombudspersonen (Höhe der Altersrente vor einer
+allfälligen Kürzung; für 16 bis 28 und mehr Amtsjahre)
+
+Amtsjahre
+Alter beim
+Austritt
+
+28
+und
+mehr
+%
 
 27
 
-28
+26
 
-29
+25
 
-30
+24
+
+23
+
+%
+
+%
+
+%
+
+%
+
+%
+
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+43.679
+
+48
+47.387
+
+46.595
+
+51.350
+
+50.522
+
+49.692
+
+55.593
+
+54.726
+
+53.859
+
+52.990
+
+60.132
+
+59.225
+
+58.318
+
+57.410
+
+56.501
+
+49
+50
+51
+52
+
+24
+
+53
+
+65.000
+
+64.050
+
+63.099
+
+62.149
+
+61.199
+
+60.249
+
+54
+
+65.000
+
+65.000
+
+64.810
+
+63.860
+
+62.909
+
+61.959
+
+55
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+64.620
+
+63.670
+
+56
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+57
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+58
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+59
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
 
 60
-60
-60
-60
 
-60
-60
-60
-60
+65.000
 
-60
-60
-60
-60
+65.000
 
-60
-60
-60
+65.000
+
+65.000
+
+65.000
+
+65.000
+
 61
 
-60
-60
-61
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
 62
 
-60
-61
-62
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
 63
 
-2
-In Abweichung von § 30 Abs. 2 können alle bereits in der Pensionskasse versicherten aktiven Männer mit Lebensalter 50 oder älter, die
-gemäss bisheriger Regelung ihre Altersgrenze nach der Vollendung
-ihres 63. Altersjahres erreichen, zwischen der bisherigen und der neuen
-Altersgrenze wählen. Bei Wahl der neuen Altersgrenze wird der für die
-Berechnung der Rentenleistungen massgebende anrechenbare Lohn
-um 0,25% pro Monat gekürzt, um den die neue Altersgrenze tiefer ausfällt. Diese Kürzung kann durch einen nach versicherungstechnischen
-Grundsätzen berechneten Betrag ausgekauft werden.
+65.000
 
-59)
+65.000
 
-§§ 64a–64h samt Titel beigefügt durch GRB vom 15. 2. 1995 (wirksam seit 1. 7.
-1995).
-60)
-§ 64b samt Titel: Siehe Fussnote 59.
+65.000
 
-30
+65.000
 
-Pensionskassengesetz
+65.000
+
+65.000
 
 166.100
 
-3
+Pensionskassengesetz
 
-Für alle übrigen Versicherten gilt die Altersgrenze gemäss § 30
-Abs. 2, wobei für alle aktiven Männer mit Lebensalter 49 oder jünger,
-die gemäss bisheriger Regelung ihre Altersgrenze nach der Vollendung
-ihres 63. Altersjahres erreicht hätten, der für die Berechnung der Rentenleistungen massgebende anrechenbare Lohn um 0,25% pro Monat
-gekürzt wird, um den die neue Altersgrenze tiefer ausfällt. Diese Kürzung kann durch einen nach versicherungstechnischen Grundsätzen
-berechneten Betrag ausgekauft werden.
+22
+
+21
+
+20
+
+19
+
+18
+
+17
+
+16
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+23.522
+25.881
+
+31.067
+
+25.295
+
+28.392
+
+27.781
+
+27.167
+
+30.430
+
+29.790
+
+29.147
+
+33.919
+
+33.254
+
+32.587
+
+31.916
+
+31.242
+
+36.964
+
+36.270
+
+35.573
+
+34.874
+
+34.172
+
+33.466
+
+40.212
+
+39.487
+
+38.760
+
+38.031
+
+37.299
+
+36.563
+
+35.824
+
+42.921
+
+42.162
+
+41.400
+
+40.636
+
+39.870
+
+39.100
+
+38.327
+
+45.801
+
+45.006
+
+44.209
+
+43.410
+
+42.608
+
+41.803
+
+40.994
+
+48.862
+
+48.029
+
+47.195
+
+46.359
+
+45.520
+
+44.679
+
+43.835
+
+52.121
+
+51.250
+
+50.378
+
+49.504
+
+48.629
+
+47.751
+
+46.870
+
+55.591
+
+54.681
+
+53.770
+
+52.858
+
+51.945
+
+51.031
+
+50.115
+
+59.298
+
+58.348
+
+57.398
+
+56.447
+
+55.497
+
+54.547
+
+53.596
+
+61.009
+
+60.058
+
+59.108
+
+58.158
+
+57.208
+
+56.257
+
+55.307
+
+62.719
+
+61.769
+
+60.819
+
+59.868
+
+58.918
+
+57.968
+
+57.018
+
+64.430
+
+63.480
+
+62.529
+
+61.579
+
+60.629
+
+59.678
+
+58.728
+
+65.000
+
+65.000
+
+64.240
+
+63.289
+
+62.339
+
+61.389
+
+60.439
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+64.050
+
+63.099
+
+62.149
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+64.810
+
+63.860
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+25
+1. 1. 2008 78
+
+166.100
+
+Pensionsversicherung
+
+Tabelle 2. Leistungsskala für Gerichtspräsidentinnen bzw. Gerichtspräsidenten und die Ombudspersonen (Höhe der Altersrente vor einer
+allfälligen Kürzung; für 1 bis 15 Amtsjahre)
+
+Amtsjahre
+15
+
+14
+
+13
+
+12
+
+11
+
+10
+
+9
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+%
+
+12.033
+
+11.592
+
+13.673
+
+13.214
+
+12.752
+
+15.411
+
+14.934
+
+14.453
+
+13.968
+
+17.259
+
+16.762
+
+16.261
+
+15.757
+
+15.248
+
+19.220
+
+18.702
+
+18.181
+
+17.656
+
+17.127
+
+16.593
+
+Alter beim
+Austritt
+35
+36
+37
+38
+39
+
+26
+
+40
+
+21.305
+
+20.765
+
+20.223
+
+19.676
+
+19.126
+
+18.571
+
+18.010
+
+41
+
+22.959
+
+22.394
+
+21.825
+
+21.253
+
+20.675
+
+20.093
+
+19.504
+
+42
+
+24.706
+
+24.114
+
+23.517
+
+22.917
+
+22.311
+
+21.700
+
+21.082
+
+43
+
+26.550
+
+25.929
+
+25.304
+
+24.674
+
+24.039
+
+23.398
+
+22.749
+
+44
+
+28.500
+
+27.850
+
+27.195
+
+26.535
+
+25.868
+
+25.196
+
+24.515
+
+45
+
+30.565
+
+29.883
+
+29.197
+
+28.505
+
+27.807
+
+27.101
+
+26.387
+
+46
+
+32.757
+
+32.043
+
+31.324
+
+30.599
+
+29.867
+
+29.128
+
+28.378
+
+47
+
+35.082
+
+34.334
+
+33.582
+
+32.823
+
+32.057
+
+31.283
+
+30.498
+
+48
+
+37.550
+
+36.768
+
+35.981
+
+35.188
+
+34.387
+
+33.577
+
+32.756
+
+49
+
+40.182
+
+39.365
+
+38.543
+
+37.715
+
+36.879
+
+36.034
+
+35.177
+
+50
+
+42.987
+
+42.135
+
+41.278
+
+40.415
+
+39.545
+
+38.666
+
+37.775
+
+51
+
+45.987
+
+45.100
+
+44.209
+
+43.313
+
+42.411
+
+41.500
+
+40.580
+
+52
+
+49.197
+
+48.277
+
+47.354
+
+46.428
+
+45.498
+
+44.562
+
+43.620
+
+53
+
+52.646
+
+51.696
+
+50.746
+
+49.795
+
+48.845
+
+47.895
+
+46.466
+
+54
+
+54.357
+
+53.406
+
+52.456
+
+51.506
+
+50.556
+
+49.605
+
+48.236
+
+55
+
+56.067
+
+55.117
+
+54.167
+
+53.216
+
+52.266
+
+51.316
+
+50.020
+
+56
+
+57.778
+
+56.827
+
+55.877
+
+54.927
+
+53.977
+
+53.026
+
+51.818
+
+57
+
+59.488
+
+58.538
+
+57.588
+
+56.637
+
+55.687
+
+54.737
+
+53.632
+
+58
+
+61.199
+
+60.249
+
+59.298
+
+58.348
+
+57.398
+
+56.447
+
+55.464
+
+59
+
+62.909
+
+61.959
+
+61.009
+
+60.058
+
+59.108
+
+58.158
+
+57.316
+
+60
+
+64.620
+
+63.670
+
+62.719
+
+61.769
+
+60.819
+
+59.868
+
+59.868
+
+61
+
+65.000
+
+65.000
+
+64.430
+
+63.480
+
+62.529
+
+61.579
+
+61.579
+
+62
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+64.240
+
+63.289
+
+63.289
+
+63
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+166.100
+
+Pensionskassengesetz
+
+8
+
+7
+
+6
+
+5
+
 4
-Das Lebensalter entspricht der Differenz zwischen Kalenderjahr und
-Geburtsjahr.
-Vorzeitiger Altersrücktritt weiblicher Versicherter61)
-§ 64c.61) Tritt eine weibliche Versicherte, die unter die Regelung von
-§ 64b Abs. 1 fällt und das ordentliche Rücktrittsalter erst nach Vollendung ihres 60. Altersjahres erreicht, vorzeitig zurück, so wird der für
-die Berechnung der Rentenleistungen massgebende anrechenbare
-Lohn pro volles Vorbezugsjahr um 3% gekürzt. Bruchteile eines Jahres
-werden berücksichtigt.
-2
-Der Kürzungssatz von 3% gilt nur bis zum vollendeten 60. Altersjahr.
-Erfolgt der Rücktritt vor Vollendung des 60. Altersjahres, so gilt für die
-Zeit zwischen dem vorzeitigen Rücktritt und der Vollendung des
-60. Altersjahres die Kürzung gemäss § 32 Abs. 1 Übergangsordnung
-zum Pensionskassengesetz.
-Rückwirkender Wiedereintritt für weibliche Versicherte
-der Abteilung I62)
-§ 64d.62) Für aktive weibliche Versicherte der Abteilung I, die den
-Staatsdienst innerhalb der letzten zehn Jahre vor Inkrafttreten der vorliegenden Bestimmungen verlassen haben und nach einer von ihnen
-nachzuweisenden Unterbruchszeit zur Betreuung ihrer Kinder von
-höchstens fünf Jahren wiederum beim Staat angestellt werden, gelten
-die Bestimmungen von § 14a über den Wiedereintritt sinngemäss.
-2
-Für die Geltendmachung des rückwirkenden Wiedereintrittes setzt
-die Pensionskasse eine Frist von einem Jahr.
-Wohlerworbene Rechte der weiblichen Versicherten63)
-§ 64e.63) Weiblichen Versicherten, deren Anstellungsverhältnis ohne
-Anspruch auf eine Rente erlischt, wird der betragsmässige Wert des bis
-zum Inkrafttreten der vorliegenden Bestimmungen erworbenen Dekkungskapitals bzw. der gesetzlichen Freizügigkeitsleistung, sofern diese
-höher ist, garantiert.
 
-61)
-
-§ 64c samt Titel: Siehe Fussnote 59.
-§ 64d samt Titel: Siehe Fussnote 59.
-63)
-§ 64e samt Titel: Siehe Fussnote 59. Zudem geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-62)
-
-31
-1. 5. 2007 76
-
-166.100
-
-Staatspersonal: Pensionsversicherung
-
-Leistungen an Geschiedene64)
-§ 64f.64) Beim Tod eines rentenbeziehenden Mitglieds, dessen Rentenanspruch vor Inkrafttreten der vorliegenden Bestimmungen entstanden ist, richten sich die Ansprüche an Geschiedene weiterhin nach
-den bei der Entstehung des Rentenanspruches geltenden Verhältnissen.
-Freiwillig Versicherte65)
-§ 64g.65) Die Rechte und Pflichten der freiwillig Versicherten und
-ihrer Hinterbliebenen richten sich weiterhin nach den Verhältnissen
-bei Beendigung des Arbeitsverhältnisses.
-Freizügigkeits- und Wohneigentumsförderungsgesetz66)
-§ 64h.66) Der für die Bemessung der Austritts- und Versicherungsleistungen massgebende anrechenbare Lohn der vor dem Inkrafttreten
-der revidierten Bestimmungen der Abteilung I angehörenden aktiven
-Mitglieder ergibt sich aus dem am Stichtag geltenden beitragspflichtigen anrechenbaren Lohn, abzüglich der allfälligen festen Kürzung
-wegen Nichtbezahlung bzw. nur teilweiser Bezahlung der Einkaufssumme gemäss § 14 dieses Gesetzes bzw. Übergangsordnung zum Pensionskassengesetz bzw. § 64a dieses Gesetzes.
-2
-Der für die Bemessung der anrechenbaren und erreichbaren Versicherungsjahre massgebende Versicherungsbeginn der vor dem Inkrafttreten der revidierten Bestimmungen aktiven Mitglieder der
-Abteilung I wird aufgrund des Alters bei der Aufnahme und der bisherigen anwartschaftlichen Leistungen neu festgelegt.
 3
-Der Anspruch auf die Austrittsentschädigung der vor dem Inkrafttreten der revidierten Bestimmungen der Abteilung I angehörenden
-aktiven Mitglieder wird nach den Bestimmungen von § 19 berechnet.
-Die Austrittsentschädigung entspricht jedoch mindestens dem vor dem
-Inkrafttreten der revidierten Bestimmungen gemäss der zu diesem
-Zeitpunkt geltenden Regelung berechneten Betrag der Freizügigkeitsleistung.
 
-64)
+2
 
-§ 64f samt Titel: Siehe Fussnote 59.
-§ 64g samt Titel: Siehe Fussnote 59. Zudem geändert durch § 44 lit. h des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-66)
-§ 64h samt Titel: Siehe Fussnote 59.
-65)
+1
 
-32
+%
 
-Pensionskassengesetz
+%
 
-166.100
+%
 
-Befristete Sanierungsmassnahme: Änderung der Teuerungsausgleichsregelung für aktive Versicherte
-§ 64i.67) In Abweichung von § 12 Abs. 1 der Übergangsordnung zum
-Pensionskassengesetz gilt während der Wirkungsdauer von § 27a des
-Lohngesetzes als anrechenbarer Lohn der jährliche Lohn gemäss der
-vorgenannten Bestimmung, vermindert um einen in der Verordnung
-festgelegten Koordinationsbetrag.
-Befristete Sanierungsmassnahme: Änderung der Teuerungsausgleichsregelung für Rentenbezügerinnen und -bezüger
-§ 64j.68) In Abweichung von § 25 Abs. 1 der Übergangsordnung zum
-Pensionskassengesetz werden während der Wirkungsdauer von § 27a
-des Lohngesetzes die laufenden Renten entsprechend der für das aktive Personal gemäss der vorgenannten Bestimmung geltenden Regelung an die Teuerung angepasst.
-Wahl des ersten Verwaltungsrates
-§ 65.69) Der Regierungsrat legt in einer Verordnung die Modalitäten
-der Wahl des ersten Verwaltungsrates fest.
-Inkrafttreten
-§ 66.70) Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes71); gleichzeitig tritt das Gesetz betreffend Pensions-, Witwen- und Waisenkasse des Basler Staatspersonals vom 9.
-Dezember 1948 ausser Kraft.
-Dieses Gesetz ist zu publizieren und unterliegt dem Referendum.
+%
 
-67)
+%
 
-§§ 64i und 64j eingefügt durch Abschn. II. des GRB vom 10. 12. 1997 (Änderung des Lohngesetzes, wirksam seit 1. 1. 1998).
-§ 64j: Siehe Fussnote 67.
-69)
-§ 65 samt Titel eingefügt durch GRB vom 10. 11. 2004 (wirksam seit 1. 6. 2005,
-Ratschlag Nr. 9372, Kommissionsbericht Nr. 9392) dadurch wurde der bisherige § 65 zu § 66. Bezüglich der Übergangsbestimmung zum letztgenannten
-GRB: Siehe Fussnote 1.
-70)
-§ 66: Siehe Fussnote 69.
-71)
-Durch RRB vom 6. 5. 1980 auf den 1. 7. 1980 in Wirksamkeit erklärt. Die
-Anwendung des G bleibt, mit Ausnahme der durch GRB vom 15. 2. 1995 revidierten Bestimmungen (durch einen schwarzen Balken gekennzeichnet), während der Geltungsdauer der Übergangsordnung vom 20. 11. 1984 (SG 116.110)
-sistiert.
-68)
+%
 
-33
-1. 5. 2007 76
+%
+
+%
+
+11.148
+
+10.699
+
+10.246
+
+9.788
+
+9.324
+
+8.853
+
+8.374
+
+7.887
+
+12.285
+
+11.814
+
+11.338
+
+10.856
+
+10.368
+
+9.872
+
+9.367
+
+8.852
+
+13.478
+
+12.984
+
+12.484
+
+11.977
+
+11.463
+
+10.940
+
+10.407
+
+9.861
+
+14.734
+
+14.215
+
+13.689
+
+13.156
+
+12.614
+
+12.062
+
+11.499
+
+10.921
+
+16.053
+
+15.508
+
+14.955
+
+14.393
+
+13.822
+
+13.239
+
+12.643
+
+12.030
+
+17.443
+
+16.870
+
+16.288
+
+15.696
+
+15.094
+
+14.478
+
+13.846
+
+13.195
+
+18.909
+
+18.305
+
+17.693
+
+17.070
+
+16.434
+
+15.782
+
+15.112
+
+14.419
+
+20.457
+
+19.822
+
+19.178
+
+18.521
+
+17.849
+
+17.159
+
+16.447
+
+15.707
+
+22.092
+
+21.425
+
+20.746
+
+20.053
+
+19.343
+
+18.612
+
+17.854
+
+17.063
+
+23.824
+
+23.123
+
+22.408
+
+21.677
+
+20.926
+
+20.150
+
+19.343
+
+18.494
+
+25.662
+
+24.924
+
+24.172
+
+23.401
+
+22.607
+
+21.783
+
+20.920
+
+19.971
+
+27.618
+
+26.843
+
+26.051
+
+25.238
+
+24.398
+
+23.522
+
+22.525
+
+21.527
+
+29.700
+
+28.887
+
+28.055
+
+27.198
+
+26.310
+
+25.262
+
+24.213
+
+23.165
+
+31.922
+
+31.070
+
+30.197
+
+29.296
+
+28.194
+
+27.092
+
+25.990
+
+24.887
+
+34.306
+
+33.417
+
+32.505
+
+31.345
+
+30.185
+
+29.026
+
+27.866
+
+26.706
+
+36.871
+
+35.947
+
+34.726
+
+33.506
+
+32.285
+
+31.064
+
+29.843
+
+28.623
+
+39.647
+
+38.361
+
+37.075
+
+35.789
+
+34.504
+
+33.218
+
+31.932
+
+30.646
+
+42.265
+
+40.910
+
+39.555
+
+38.200
+
+36.845
+
+35.490
+
+34.135
+
+32.780
+
+45.037
+
+43.608
+
+42.179
+
+40.751
+
+39.322
+
+37.893
+
+36.464
+
+35.035
+
+46.867
+
+45.498
+
+44.129
+
+42.760
+
+41.392
+
+40.023
+
+38.654
+
+37.285
+
+48.723
+
+47.427
+
+46.131
+
+44.834
+
+43.538
+
+42.242
+
+40.946
+
+39.649
+
+50.609
+
+49.401
+
+48.192
+
+46.984
+
+45.775
+
+44.567
+
+43.358
+
+42.150
+
+52.528
+
+51.423
+
+50.318
+
+49.811
+
+49.811
+
+49.811
+
+49.811
+
+49.811
+
+54.482
+
+53.499
+
+53.061
+
+53.061
+
+53.061
+
+53.061
+
+53.061
+
+53.061
+
+56.475
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+56.413
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+59.868
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+61.579
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+63.289
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+65.000
+
+27
+1. 1. 2008 78
