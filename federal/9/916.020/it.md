@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 13 dicembre 2005)
+del 23 novembre 2005 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
-visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921 sulle derrate
-alimentari;
+visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
+sulle derrate alimentari;
 visti gli articoli 159a, 177 e 181 capoverso 3 della legge del 29 aprile 19982
 sull’agricoltura,
 ordina:
@@ -227,7 +227,8 @@ garanzie di competenza e d’indipendenza; l’attività di controllo degli orga
 coinvolti è sorvegliata per campionatura.
 7
 
-Il testo della presente norma può essere richiesto all’Associazione svizzera di normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
+Il testo della presente norma può essere richiesto all’Associazione svizzera di
+normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
 fax 052 224 54 74, e-mail: verkauf@snv.ch
 
 3
@@ -309,7 +310,7 @@ c.
 le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
 organizzazioni coinvolti.
 RS 172.021
-RS 916.351.0; RU 2005 5567. Questa O entra in vigore il 1° gen. 2007.
+RS 916.351.0
 
 Produzione primaria
 
@@ -319,21 +320,17 @@ Produzione primaria
 
 riorganizzazione delle competenti autorità o sulla base delle conoscenze acquisite fra
 l’altro nell’ambito di esercitazioni in preparazione a situazioni di crisi.
-Art. 11
-
-Disposizioni transitorie
-
-1 Le aziende che devono registrarsi ai sensi dell’articolo 3 notificano la propria
-
-attività al competente servizio cantonale entro il 1° luglio 2006.
-2 Fino al 1° gennaio 2007, i Cantoni possono coinvolgere nel controllo organismi
-
-non accreditati.
+Art. 1110
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+10
+
+Abrogato dal n. IV 63 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
 

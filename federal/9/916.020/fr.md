@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 13 décembre 2005)
+du 23 novembre 2005 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -114,7 +114,7 @@ Art. 4
 
 Obligations des exploitations
 
-1 Les exploitations actives dans la production primaire doivent tout mettre en oeuvre
+1 Les exploitations actives dans la production primaire doivent tout mettre en œuvre
 
 pour garantir la sécurité des denrées alimentaires et des aliments pour animaux.
 2 Elles sont responsables de la sécurité des produits primaires.
@@ -149,7 +149,8 @@ manière à ce que leur qualité hygiénique et leur propreté ne soient pas alt
 e.
 
 les résultats des analyses effectuées sur des échantillons de matériel végétal,
-animal ou de toute autre nature et revêtant une importance pour la santé humaine ou animale soient pris en considération;
+animal ou de toute autre nature et revêtant une importance pour la santé
+humaine ou animale soient pris en considération;
 
 f.
 
@@ -223,15 +224,6 @@ tées.
 
 présente ordonnance soient intégrés aux contrôles effectués en vertu des législations
 sur l’agriculture, les épizooties et les produits thérapeutiques.
-3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
-
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»7 ou à toute autre
-norme plus pertinente aux fins des tâches déléguées en question et présentant les
-7
-
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour; (www.snv.ch); téléphone: 052 224 54 82,
-télécopie: 052 224 54 74, courriel: verkauf@snv.ch
 
 3
 
@@ -239,6 +231,10 @@ télécopie: 052 224 54 74, courriel: verkauf@snv.ch
 
 Agriculture
 
+3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
+
+ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»7 ou à toute autre
+norme plus pertinente aux fins des tâches déléguées en question et présentant les
 garanties de compétence et d’indépendance; les activités de contrôle de l’organe
 associé sont supervisées par sondage.
 4 Les cantons organisent des audits ou des inspections de ces organes. S’il ressort
@@ -261,11 +257,13 @@ risque, et garantir des contrôles de qualité uniformes;
 
 b.
 
-ordonner des mesures adéquates lorsque les dispositions de la présente ordonnance ne sont pas respectées;
+ordonner des mesures adéquates lorsque les dispositions de la présente
+ordonnance ne sont pas respectées;
 
 c.
 
-transmettre les résultats des contrôles, de manière appropriée, à l’Office fédéral de l’agriculture.
+transmettre les résultats des contrôles, de manière appropriée, à l’Office
+fédéral de l’agriculture.
 
 2 Les organes de contrôle doivent être indépendants des exploitations qu’ils contrô-
 
@@ -286,7 +284,25 @@ l’art. 16 de l’ordonnance du 23 novembre 2005 sur la qualité du lait9 sont 
 avoir consulté les autorités cantonales compétentes, l’Office fédéral de
 l’agriculture établit avec l’Office vétérinaire fédéral et l’Office fédéral de la santé
 publique un programme de contrôle national pluriannuel.
+
+7
+
+8
+9
+
+4
+
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour; (www.snv.ch); téléphone: 052 224 54 82,
+télécopie: 052 224 54 74, courriel: verkauf@snv.ch
+RS 172.021
+RS 916.351.0
+
+Production primaire
+
 Art. 10
+
+916.020
 
 Plans d’urgence
 
@@ -295,12 +311,6 @@ Plans d’urgence
 des douanes, l’Office fédéral de l’agriculture établit avec l’Office vétérinaire fédéral
 et l’Office fédéral de la santé publique des plans d’urgence pour la gestion des
 crises. Ces plans précisent notamment:
-
-8
-9
-
-4
-
 a.
 
 les services officiels et les organisations à associer;
@@ -309,14 +319,7 @@ b.
 
 leurs tâches respectives en cas de crise;
 
-RS 172.021
-RS 916.351.0; RO 2005 5567. Cette ordonnance entre en vigueur le 1er janv. 2007.
-
-Production primaire
-
 c.
-
-916.020
 
 les procédures d’échange d’informations entre les services officiels et les
 organisations intervenant dans la gestion des crises.
@@ -325,21 +328,17 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 11
-
-Dispositions transitoires
-
-1 Les exploitations qui doivent s’annoncer en vertu de l’art. 3 notifient leur activité
-
-au service cantonal compétent d’ici au 1er juillet 2006.
-2 Les cantons peuvent associer à l’exécution des contrôles, jusqu’au 1er janvier 2007,
-des organes non accrédités.
-
+Art. 1110
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+10
+
+Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 5
 
