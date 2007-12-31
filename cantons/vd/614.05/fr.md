@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134624/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/134626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "pdf"
 ---
 
-Adopté le 21.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 21.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur la Cour des comptes
@@ -139,9 +139,13 @@ SECTION II
 STATUT DES MEMBRES DE LA COUR DES COMPTES
 
 Art. 12
-Traitement
+Traitement et prévoyance professionnelle 2
 1
 Le traitement des membres de la Cour des comptes est fixé par décret A.
+2
+
+Les membres de la Cour des comptes sont affiliés pour leur prévoyance professionnelle à la Caisse de pensions de l'Etat
+de Vaud.
 Art. 13
 Secret de fonction
 1
@@ -401,7 +405,7 @@ SECTION III
 DÉNONCIATIONS DES IRRÉGULARITÉS
 
 Art. 37
-Dénonciation des irrégularités
+Dénonciation des irrégularités 1
 1
 Si la Cour des comptes découvre des indices d'irrégularités lors de ses contrôles, elle les annonce immédiatement à
 l'autorité ou à l'organe responsable de l'entité contrôlée.
@@ -422,11 +426,10 @@ présente loi est effectuée par le Conseil d'Etat.
 
 Le rapport d'évaluation est remis au Grand Conseil. Le cas échéant, le Conseil d'Etat propose au Grand Conseil les
 mesures nécessaires.
-Art. 39
-Traitement
-1
-Jusqu'à l'entrée en vigueur de la réforme du statut des juges cantonaux, les membres de la Cour des comptes sont affiliés
-pour leur prévoyance professionnelle à la Caisse de pensions de l'Etat de Vaud.
+Art. 39 2
+
+…
+
 Art. 40
 Entrée en vigueur
 1
@@ -439,16 +442,16 @@ Tableau des modifications ( LCComptes )
 614.05
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2008
 
 Loi sur la Cour des comptes (LCComptes)
-(RA/FAO 05.12.2006)
-
 du 21.11.2006
 EMPL :
 20.09.2006 pm 3849
 
 614.05-01
+
+(RA/FAO 05.12.2006)
 
 ev le 01.01.2007
 
@@ -457,24 +460,65 @@ ev le 01.01.2007
 20.09.2006 pm 3938, 27.09.2006 pm 4378, 14.11.2006 pm 5323
 24.10.2006 pm 4575, 31.10.2006 pm 4776
 
+modif. en
+
+(RA/FAO 16.06.2009)
+
 (RA/FAO 30.01.2007)
 
 3ème débat :
 21.11.2006 am 5459
 
-(RA/FAO 16.06.2009)
+ev le 01.01.2011
 
-modif. en
+(RA/FAO 27.04.2010)
+
 bloc le 19.05.2009
-
 Actes liés
 Art.
+37
 
 Alinéa(s)
+2
+
+614.05-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 16.04.2010)
+
+historique
+
+ev le 01.01.2008
+
+(RA/FAO 11.06.2010)
+
+bloc le 23.03.2010
+Actes liés
+Art.
+12
+12
+39
+
+Alinéa(s)
+t
+2
 
 En vigueur le
 
 Etat
+Modification
+Introduction
+Abrogation
+
+historique
+historique
+historique
 
 Tableau des commentaires (LCComptes)
 
