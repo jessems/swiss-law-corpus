@@ -1,243 +1,332 @@
 ---
 jurisdiction: "LU"
 number: "892b"
-title: "Verordnung über die Unterbringung und Betreuung von Asylsuchenden"
+title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/57857/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/57863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "pdf"
 ---
 
-Verordnung
-über die Unterbringung und Betreuung von Asylsuchenden
-vom 4. September1 992*
+Nr. 892b
+Kantonale Asylverordnung
+vom 30. November 2007* (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 20 und 20a des Asylgesetzes vom 5. Oktober 197 9 1 und auf § 60 Absatz 2 des Sozialhilfegesetzes
-
-vom 24. Oktober 1989 2 ,
+gestützt auf die Artikel 27, 28 und 80 des Asylgesetzes vom 26. Juni 1998 1, die Artikel
+85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 20052 sowie auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 19893,
 beschliesst:
 
+I. Begriffe
 §1
 
-Begriffe
-
-Als Kollektivunterkünfte gelten Einrichtungen, in denen die kantonalen Behörden aufgrund ihrer
-Unterstützungspflicht mindestens zehn Asylsuchende nach gemeinschaftlichen Grundsätzen unterbringen.
-Sie werden in der Regel als Erstaufnahmezentren, Durchgangszentren und Foyers bezeichnet.
+Personengruppen
+Asylsuchende sind Personen, die sich gemäss Artikel 42 des Asylgesetzes vom 26. Juni 19984 bis zum Abschluss des Verfahrens in der Schweiz aufhalten dürfen.
 1
 
-Erstaufnahmezentren sind die vom Kanton betriebenen Unterkünfte für Asylsuchende für die erste Zeit nach
-der Zuweisung durch die Empfangsstellen des Bundes. Es können hiefür vorübergehend und zusätzlich auch
-Notunterkünfte, preisgünstige Hotels oder Pensionen benützt werden. Die Aufenthaltsdauer soll nur kurz
-sein.
 2
 
-Durchgangszentren sind die vom Kanton betriebenen Unterkünfte für Asylsuchende nach der Erstaufnahme.
-Die Aufenthaltsdauer soll vier Monate nicht übersteigen.
+Schutzbedürftige sind Personen, denen gemäss Artikel 4 des Asylgesetzes ein vorübergehender Schutz in der Schweiz zugesprochen wird. Hebt der Bundesrat den vorübergehenden Schutz nach fünf Jahren nicht auf, erhalten die Schutzbedürftigen gemäss Artikel 74 des Asylgesetzes eine Aufenthaltsbewilligung. Schutzbedürftige mit
+Aufenthaltsbewilligung sind gemäss Artikel 3 Absatz 1 der Asylverordnung 2 vom
+11. August 19995 im Bereich der Sozialhilfe Flüchtlingen gleichgestellt.
 3
 
-Foyers sind die vom Kanton als Haus- und Wohngemeinschaften betriebenen Unterkünfte für ganz oder
-teilweise fürsorgeabhängige Asylsuchende.
+Vorläufig aufgenommene Personen sind Personen, bei denen das Bundesamt für Migration gemäss Artikel 83 Absätze 1 und 5 des Bundesgesetzes über die Ausländerinnen
+und Ausländer (AuG) vom 16. Dezember 2005 6 eine vorläufige Aufnahme verfügt hat,
+
+* G 2007 425
+1
+SR 142.31
+2
+SR 142.20 (BBl 2005 7365)
+3
+SRL Nr. 892
+4
+SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5
+SR 142.312
+6
+SR 142.20 (BBl 2005 7365). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2
+
+Nr. 892b
+
+da der Vollzug der Weg- oder Ausweisung nicht möglich, nicht zulässig oder nicht zumutbar ist.
 4
 
+Flüchtlinge sind Personen, welche die Flüchtlingseigenschaft nach Artikel 3 des Asylgesetzes besitzen und denen Asyl gewährt wird (Art. 49 AsylG).
 5
 
-Als individuelle Unterkünfte gelten Zimmer, Wohnungen und Wohnpavillons.
+Vorläufig aufgenommene Flüchtlinge sind Personen, welche die Flüchtlingseigenschaft
+besitzen, bei denen aber ein Asylausschlussgrund nach den Artikeln 53, 54 oder 55 des
+Asylgesetzes vorliegt und die vom Bundesamt für Migration gemäss Artikel 83 Absatz 8
+AuG vorläufig aufgenommen worden sind. Sie sind gemäss Artikel 86 Absatz 1 AuG im
+Bereich der Sozialhilfe den Flüchtlingen gleichgestellt.
 
 §2
 
-Unterbringung im Erstaufnahmezentrum
+Unterkünfte
+Kollektivunterkünfte sind Einrichtungen, in denen die kantonalen Behörden aufgrund
+ihrer Unterstützungspflicht mindestens zehn Asylsuchende oder Schutzbedürftige ohne
+Aufenthaltsbewilligung nach gemeinschaftlichen Grundsätzen unterbringen. Es handelt
+sich in der Regel um Asylzentren und Foyers.
+1
 
-Das Kantonale Sozialamt ist für die Zuweisung der vom Bund zugeteilten Asylsuchenden an ein Erstaufnahmezentrum und für ihre sanitarische
-Untersuchung und Einkleidung besorgt.
+2
 
+Asylzentren sind vom Kanton betriebene Unterkünfte für Asylsuchende und für
+Schutzbedürftige ohne Aufenthaltsbewilligung mit intensiver Betreuung für die erste
+Zeit nach der Zuweisung durch die Empfangsstellen des Bundes. Bei der Einrichtung
+neuer Asylzentren ist die Standortgemeinde vorgängig in geeigneter Weise anzuhören.
+3
+
+Foyers sind die vom Kanton als Haus- oder Wohngemeinschaften betriebenen Unterkünfte für ganz oder teilweise fürsorgeabhängige Asylsuchende und Schutzbedürftige
+ohne Aufenthaltsbewilligung mit sporadischer Betreuung.
+4
+
+Als individuelle Unterkünfte gelten Zimmer, Wohnungen und Wohnpavillons.
+
+II. Sozialhilfe
 §3
 
-Unterbringung im Durchgangszentrum oder Foyer
+Sozialhilfe für Asylsuchende und Schutzbedürftige
+ohne Aufentaltsbewilligung
+1
+Der Kanton gewährleistet nach § 60 des Sozialhilfegesetzes vom 24. Oktober 1989 7
+den Asylsuchenden und den Schutzbedürftigen ohne Aufenthaltsbewilligung persönliche
+und wirtschaftliche Sozialhilfe, soweit nicht der Bund zuständig ist.
+2
 
-Das Kantonale Sozialamt ist dafür besorgt, dass die Asylsuchenden nach dem Aufenthalt im Erstaufnahmezentrum in der Regel einem
-Durchgangszentrum oder Foyer zugewiesen werden. Dort werden sie mit den schweizerischen Lebensverhältnissen vertraut gemacht und auf
-eine selbständige Lebensführung vorbereitet.
+Das Gesundheits- und Sozialdepartement kann diese Aufgabe Hilfswerken oder, wenn
+die Umstände es erfordern, ganz oder teilweise den Gemeinden übertragen. Die Dienststelle Soziales und Gesellschaft sorgt für deren Beratung.
+
+7
+
+SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 892b
+
+3
+
+3
+Die persönliche Sozialhilfe umfasst vor allem Massnahmen für die Sicherstellung einer
+angemessenen Unterkunft und Verpflegung, der Gesundheitsversorgung und des sozialen Schutzes. Hinzu kommen Hilfeleistungen bei der Vermittlung von Arbeit.
+4
+Für die Bemessung der wirtschaftlichen Sozialhilfe legt das Gesundheits- und Sozialdepartement Unterstützungsrichtlinien fest.
+5
+
+Der Kanton trägt gemäss § 60 Absatz 3 des Sozialhilfegesetzes die Kosten, soweit sie
+nicht vom Bund erstattet werden.
 
 §4
 
-Unterbringung in individuellen Unterkünften
-
-Die Asylsuchenden werden in individuelle Unterkünfte verteilt, wenn sie einen genügenden Grad an
-Eigenständigkeit erreicht haben, frühestens aber zwei Monate nach der Einreise in den Kanton.
+Sozialhilfe für vorläufig aufgenommene Personen, für Flüchtlinge
+und für Schutzbedürftige mit Aufenthaltsbewilligung
 1
-
+Der Kanton gewährleistet nach § 61 des Sozialhilfegesetzes den vorläufig aufgenommenen Personen, den Flüchtlingen und den Schutzbedürftigen mit Aufenthaltsbewilligung, die sich weniger als zehn Jahre in der Schweiz aufhalten, persönliche und wirtschaftliche Sozialhilfe.
 2
 
-Das Kantonale Sozialamt ist für die Zuweisung eines Aufenthaltsorts an jeden Asylsuchenden besorgt.
-Ohne Bewilligung des Sozialamtes darf dieser nicht verändert werden. Vorbehalten bleiben besondere
-Weisungen des Amtes für Migration 3 des Kantons Luzern.
-2
+Das Gesundheits- und Sozialdepartement kann diese Aufgabe Hilfswerken oder, wenn
+die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen. Die
+Dienststelle Soziales und Gesellschaft sorgt für deren Beratung.
+
+3
+
+Die persönliche und die wirtschaftliche Sozialhilfe für vorläufig aufgenommene Personen, für Flüchtlinge und für Schutzbedürftige mit Aufenthaltsbewilligung richten sich
+nach den Bestimmungen des Sozialhilfegesetzes.
+
+4
+
+Der Kanton trägt gemäss § 61 Absatz 3 des Sozialhilfegesetzes die Kosten während der
+ersten zehn Jahre ihres Aufenthalts in der Schweiz, soweit sie nicht vom Bund erstattet
+werden.
+5
+
+Halten sich vorläufig aufgenommene Personen, Flüchtlinge oder Schutzbedürftige mit
+Aufenthaltsbewilligung mehr als zehn Jahre in der Schweiz auf, ist für die Sozialhilfe
+und die Tragung von deren Kosten in jedem Fall die Gemeinde zuständig. Die Zuständigkeit der Gemeinde für alle Personen einer Unterstützungseinheit besteht, sobald sich
+eine davon mehr als zehn Jahre in der Schweiz aufhält.
 
 §5
+
+Kostenersatzpflicht des Kantons
+Ist die Gemeinde gemäss § 4 Absatz 5 für den Vollzug der Sozialhilfe für vorläufig
+aufgenommene Personen, für Flüchtlinge und für Schutzbedürftige mit Aufenthaltsbewilligung zuständig, ersetzt der Kanton ihr die Kosten der wirtschaftlichen Sozialhilfe
+für diejenigen Personen einer Unterstützungseinheit, die sich noch nicht zehn Jahre in
+der Schweiz aufhalten, anteilsmässig nach betroffenen Personen.
 1
 
-Pflichten des Kantons
-
-Der Kanton stellt die Kollektivunterkünfte zur Verfügung.
-
-Er sorgt für eine angemessene Betreuung in den Kollektivunterkünften. Vorbehalten bleibt § 60 des
-Sozialhilfegesetzes.
 2
 
+Die zuständige Gemeinde meldet der Dienststelle Soziales und Gesellschaft innert
+30 Tagen die Gewährung der wirtschaftlichen Sozialhilfe. Anerkennt die Dienststelle die
+Kostenersatzpflicht des Kantons, können ihr die entsprechenden Kosten der wirtschaftli-
+
+4
+
+Nr. 892b
+
+chen Sozialhilfe innert 30 Tagen nach Ablauf jedes Quartals in Rechnung gestellt werden.
+3
+
+Anerkennt die Dienststelle Soziales und Gesellschaft die Kostenersatzpflicht des Kantons nicht, erhebt sie innert 20 Tagen begründeten Widerspruch.
+4
+
+Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den
+§§ 162–172 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 8 geltend
+zu machen.
+
+III. Unterbringung
+1. Asylsuchende und Schutzbedürftige
+ohne Aufenthaltsbewilligung
 §6
 
-Aufnahmepflicht der Bürgergemeinden
-
-Können die dem Kanton zugeteilten Asylsuchenden in den bestehenden Unterkünften nicht mehr
-untergebracht werden, kann das Kantonale Sozialamt jeder Bürgergemeinde, gestützt auf deren
-Einwohnerzahl und einen Verteilschlüssel, eine bestimmte Anzahl Asylsuchende zuweisen. Die
-Bürgergemeinden sind verpflichtet, für diese Asylsuchenden Unterkünfte bereitzustellen. Wo keine
-Bürgergemeinde besteht, fällt die Aufgabe der Einwohnergemeinde zu. Dies gilt auch für die sonstigen
-Pflichten der Bürgergemeinde.
+Unterbringung in Kollektivunterkünften
+Die Dienststelle Soziales und Gesellschaft ist für die Zuweisung der vom Bund zugeteilten Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung an die Kollektivunterkünfte sowie für ihre sanitarische Untersuchung und ihre Einkleidung zuständig.
 1
 
 2
 
-Der Aufnahmetermin ist der Bürgergemeinde mindestens vier Wochen vor der Zuweisung mitzuteilen.
+In den Kollektivunterkünften werden die Asylsuchenden und die Schutzbedürftigen
+ohne Aufenthaltsbewilligung mit den schweizerischen Lebensverhältnissen vertraut gemacht und auf eine selbständige Lebensführung vorbereitet.
+3
+
+Die Aufenthaltsdauer in Asylzentren beträgt in der Regel zwischen zwei und sechs
+Monaten.
+4
+
+Der Kanton sorgt für Kollektivunterkünfte und für eine angemessene Betreuung. Vorbehalten bleibt Artikel 60 Absatz 2 des Sozialhilfegesetzes.
 
 §7
 
-Zeitpunkt der Verteilung auf die Bürgergemeinden
-
-Die Asylsuchenden werden in der Regel erst nach einem Aufenthalt in einem Durchgangszentrum oder
-Foyer auf die Bürgergemeinden verteilt.
+Unterbringung in individuellen Unterkünften
+Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung werden in individuellen Unterkünften untergebracht, wenn sie genügend Eigenständigkeit erreicht haben,
+frühestens aber zwei Monate nach Einreise in den Kanton.
 1
 
-Wenn es die Umstände erlauben, kann das Kantonale Sozialamt die Asylsuchenden im Einvernehmen mit
-den Bürgergemeinden diesen auch direkt zuteilen.
 2
+
+Die Dienststelle Soziales und Gesellschaft sorgt dafür, dass allen Asylsuchenden und
+allen Schutzbedürftigen ohne Aufenthaltsbewilligung ein Aufenthaltsort zugewiesen
+wird. Ohne Bewilligung der Dienststelle Soziales und Gesellschaft darf dieser nicht geändert werden. Vorbehalten bleiben generelle oder einzelfallweise Anordnungen und
+Weisungen des Amtes für Migration des Kantons Luzern.
+8
+
+SRL Nr. 40
+
+Nr. 892b
+
+5
 
 §8
 
-Anzahl der durch die Bürgergemeinden unterzubringenden Asylsuchenden
-
-Die Anzahl der Asylsuchenden, zu deren Unterbringung die Bürgergemeinden verpflichtet werden können,
-ergibt sich aus deren Einwohnerzahl, multipliziert mit einem Verteilschlüssel. Zahlen unter 0,5 werden
-abgerundet, die übrigen aufgerundet.
+Aufnahmepflicht der Gemeinden
+Können die dem Kanton zugeteilten Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung in den bestehenden Unterkünften nicht mehr untergebracht werden,
+kann die Dienststelle Soziales und Gesellschaft den Gemeinden Asylsuchende und
+Schutzbedürftige ohne Aufenthaltsbewilligung nach dem Verteilschlüssel gemäss § 9
+zuweisen.
 1
 
-Der Regierungsrat legt periodisch aufgrund der vom Bundesamt für Flüchtlinge prognostizierten Anzahl der
-neu einreisenden Asylsuchenden einen Verteilschlüssel fest. Dieser ergibt sich aus der Anzahl
-Asylsuchenden, die voraussichtlich in der kommenden Periode insgesamt im Kanton unterzubringen sind,
-dividiert durch die Einwohnerzahl des Kantons gemäss der kantonalen Bevölkerungsstatistik.
 2
 
+Der Aufnahmetermin wird der Gemeinde mindestens sechs Wochen vor der Zuweisung mitgeteilt.
 3
 
-Jede Bürgergemeinde kann verpflichtet werden, mindestens zwei Asylsuchende unterzubringen.
-
-Bei der Zuteilung ist die Zahl der bereits in der Gemeinde lebenden Ausländer und Ausländerinnen
-angemessen zu berücksichtigen.
-4
+Die Gemeinden sind verpflichtet, für die ihnen zugeteilten Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung Unterkünfte bereitzustellen.
 
 §9
 
-Abweichende Vereinbarungen
+Anzahl der durch die Gemeinden unterzubringenden Asylsuchenden
+und Schutzbedürftigen ohne Aufenthaltsbewilligung
+1
+Die Anzahl der Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung,
+zu deren Unterbringung die Gemeinden verpflichtet werden können, ergibt sich aus deren Einwohnerzahl, multipliziert mit dem vom Regierungsrat festgelegten Verteilschlüssel. Zahlen unter 0,5 werden abgerundet, die übrigen aufgerundet.
+2
+Der Regierungsrat legt den Verteilschlüssel periodisch aufgrund der vom Bundesamt
+für Migration prognostizierten Anzahl der neu einreisenden Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung fest. Dieser errechnet sich aus der Gesamtzahl
+der Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung, die in der
+kommenden Periode voraussichtlich im Kanton unterzubringen sind, dividiert durch die
+Einwohnerzahl des Kantons gemäss der kantonalen Bevölkerungsstatistik.
+3
+Jede Gemeinde kann verpflichtet werden, mindestens zwei Asylsuchende oder Schutzbedürftige ohne Aufenthaltsbewilligung unterzubringen.
+4
 
-Das Gesundheits- und Sozialdepartement 4 kann mit Gemeinden Vereinbarungen treffen, worin sich diese
+Bei der Zuteilung ist die Zahl der bereits in der Gemeinde lebenden Ausländerinnen
+und Ausländer angemessen zu berücksichtigen.
 
-verpflichten, mehr Asylsuchende aufzunehmen, als gemäss den §§ 6 und 8 vorgeschrieben ist. Kommt eine
-solche Vereinbarung zustande, sind die Einwohner und Einwohnerinnen dieser Gemeinden und die dort
-untergebrachten Asylsuchenden bei der Berechnung des Verteilschlüssels nicht zu berücksichtigen.
 § 10
 
-Anrechnung
+Zeitpunkt der Verteilung auf die Gemeinden
+Die Asylsuchenden und die Schutzbedürftigen ohne Aufenthaltsbewilligung werden in
+der Regel erst nach einem Aufenthalt in einem Asylzentrum auf die Gemeinden verteilt.
+1
 
-Die in Kollektivunterkünften des Kantons untergebrachten Asylsuchenden werden zu 75 Prozent auf die durch die Bürgergemeinde
-aufzunehmenden Asylsuchenden angerechnet. Alle übrigen auf dem Gemeindegebiet untergebrachten Asylsuchenden werden zu 100 Prozent
-angerechnet.
+2
+
+In besonderen Fällen kann die Dienststelle Soziales und Gesellschaft die Asylsuchenden und die Schutzbedürftigen ohne Aufenthaltsbewilligung den Gemeinden im Einvernehmen mit diesen auch direkt zuteilen.
 
 § 11
+Abweichende Vereinbarungen
+Das Gesundheits- und Sozialdepartement kann mit Gemeinden Vereinbarungen treffen,
+worin sich diese verpflichten, mehr Asylsuchende und Schutzbedürftige ohne Aufent-
+
+6
+
+Nr. 892b
+
+haltsbewilligung aufzunehmen, als gemäss § 9 vorgeschrieben ist. Kommt eine solche
+Vereinbarung zustande, sind die Einwohnerzahl dieser Gemeinden und die dort untergebrachten Asylsuchenden und Schutzbedürftigen nicht in die Berechnung des Verteilschlüssels gemäss § 9 einzubeziehen.
+
+§ 12
+Anrechnung
+Die in Kollektivunterkünften des Kantons untergebrachten Asylsuchenden und Schutzbedürftigen werden der Standortgemeinde zu 75 Prozent an die Anzahl der durch die
+Gemeinde aufzunehmenden Asylsuchenden und Schutzbedürftigen angerechnet. Alle
+übrigen auf dem Gemeindegebiet untergebrachten Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung werden ihr zu 100 Prozent angerechnet.
+§ 13
 1
 
 Individuelle Unterkünfte
+Die Gemeinden sorgen für geeignete individuelle Unterkünfte.
 
-Die Bürgergemeinden sorgen für geeignete individuelle Unterkünfte.
-
-Mehrere Bürgergemeinden können gemeinsam individuelle Unterkünfte bereitstellen oder die gemeinsame
-Unterbringung von Asylsuchenden vereinbaren.
 2
 
-Die Bürgergemeinden können Wohnpavillons gemäss den bundesrechtlichen Vorschriften und Weisungen
-errichten.
-3
+Mehrere Gemeinden können gemeinsam individuelle Unterkünfte bereitstellen oder die
+gemeinsame Unterbringung von Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung vereinbaren.
 
-4
-
-Das Kantonale Sozialamt sorgt für die Beratung der Bürgergemeinden.
-
-§ 12
-
-Persönliche Sozialhilfe
-
-Der Kanton gewährleistet nach § 60 des Sozialhilfegesetzes den Asylsuchenden persönliche Sozialhilfe.
-Das Gesundheits- und Sozialdepartement kann die Aufgabe ganz oder teilweise Hilfswerken oder im
-Einvernehmen mit den Bürgergemeinden auch diesen übertragen. Vorbehalten bleibt § 6 dieser Verordnung.
-1
-
-Die persönliche Sozialhilfe umfasst vor allem Massnahmen für die Sicherstellung von angemessener
-Unterkunft und Verpflegung, Gesundheit und sozialem Schutz. Hinzu kommen Hilfeleistungen bei der
-Beschaffung von Arbeit.
-2
-
-3
-
-Das Kantonale Sozialamt sorgt für die Beratung der Bürgergemeinden.
-
-Der Kanton trägt gemäss § 60 Absatz 3 des Sozialhilfegesetzes die Kosten, soweit sie nicht vom Bund
-übernommen werden.
-4
-
-§ 13
-
-Wirtschaftliche Sozialhilfe
-
-Der Kanton trägt gemäss Artikel 20a des Asylgesetzes 5 die Kosten der wirtschaftlichen Sozialhilfe, soweit
-sie nicht vom Bund übernommen werden. Das Gesundheits- und Sozialdepartement legt jährlich die pro
-Asylsuchenden anrechenbaren Kosten für Unterkunft und Verpflegung fest.
-1
-
-Das Gesundheits- und Sozialdepartement kann den Vollzug der wirtschaftlichen Sozialhilfe ganz oder
-teilweise Hilfswerken oder im Einvernehmen mit den Bürgergemeinden auch diesen übertragen.
-2
-
-3
-
-Übernimmt eine Bürgergemeinde diesen Auftrag, leistet der Kanton eine pauschale Vergütung für den
-Verwaltungsaufwand. Sie wird vom Gesundheits- und Sozialdepartement festgelegt.
-3
-
+2. Vorläufig aufgenommene Personen, Flüchtlinge
+und Schutzbedürftige mit Aufenthaltsbewilligung
 § 14
+1
 
-Weisungen
+Vorläufig aufgenommene Personen, Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung können ihren Wohnort im Sinn der Artikel 36 und 85 Absatz 5 AuG im
+Kanton frei wählen.
+2
 
-Das Gesundheits- und Sozialdepartement erlässt die für den Vollzug dieser Verordnung notwendigen Weisungen.
+Vorläufig aufgenommenen Personen, Flüchtlingen und Schutzbedürftigen mit Aufenthaltsbewilligung kann für die erste Zeit des Aufenthalts im Kanton Unterkunft in Asylzentren gewährt werden, sofern sie mit den schweizerischen Lebensverhältnissen noch
+nicht vertraut und an eine selbständige Lebensführung in der Schweiz noch nicht gewöhnt sind.
 
+Nr. 892b
+
+7
+
+IV. Schlussbestimmungen
 § 15
 
+Aufhebung eines Erlasses
+Die Verordnung über die Unterbringung und Betreuung von Asylsuchenden vom 4. September 1992 9 wird aufgehoben.
+
+§ 16
+
 Inkrafttreten
+Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
 
-Die Verordnung tritt am 1. Januar 1993 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 4. September 1992
-
+Luzern, 30. November 2007
 Im Namen des Regierungsrates
-Schultheiss: Brigitte Mürner
+Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler
 
-* G 1992 270
-1 SR 142.31
-2 SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung
-«Fremdenpolizei» durch «Amt für Migration» ersetzt.
-4 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 9 und
-12–14 die Bezeichnung «Sozialdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
-5 SR 142.31
+9
+
+G 1992 270 (SRL Nr. 892b)
