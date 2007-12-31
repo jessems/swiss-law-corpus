@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "427.11"
 title: "Reglement für die Hochschule für Wirtschaft Freiburg"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26405/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5772"
 format: "pdf"
 ---
@@ -39,7 +39,9 @@ domaines de l’économie et des services.
 2 Elle fait partie de la Haute Ecole fribourgeoise de technique et de gestion
 (ci-après : la HEF-TG).
 Art. 2
+
 Buts de l’école
+
 1 La HEG décerne le titre protégé d’économiste d’entreprise HES.
 
 1
@@ -59,10 +61,12 @@ c) la formation de l’esprit et le développement de la créativité dans
 l’optique d’une meilleure organisation du travail et d’une prise de
 décision rationnelle.
 2. Organisation générale des études
-
 Art. 3
+
 Cycles d’études
+
 1 La HEG offre deux voies de formation :
+
 a) un cycle d’études à plein temps ;
 b) un cycle de formation en cours d’emploi.
 2 Les cycles d’études sont organisés conformément aux dispositions
@@ -74,7 +78,7 @@ semestres pour le cycle d’études à plein temps et de huit semestres pour le
 cycle de formation en cours d’emploi.
 Art. 5
 Diplôme avec mention bilingue
-1 La HEG offre aux étudiants intéressés la possibilité d’acquérir une
+La HEG offre aux étudiants intéressés la possibilité d’acquérir une
 formation sanctionnée par un diplôme avec mention bilingue et dont les
 exigences sont les suivantes :
 a) un cinquième au moins de la formation est suivi dans chacune des
@@ -88,6 +92,8 @@ branches instrumentales et branches de culture générale), une partie de
 l’enseignement est suivie dans chacune des langues (allemand et
 français).
 
+1
+
 2
 
 Haute Ecole de gestion – R
@@ -97,6 +103,7 @@ Haute Ecole de gestion – R
 2 L’évaluation du travail est identique pour tous les étudiants, quelle que
 
 soit leur langue maternelle.
+
 Art. 6
 Plan de formation et programme d’enseignement
 1 Le plan de formation est établi selon les exigences du droit fédéral.
@@ -265,7 +272,8 @@ Haute Ecole de gestion – R
 
 2 La décision de la Direction peut faire l’objet d’un recours au Tribunal
 
-administratif.
+cantonal.
+
 Art. 65
 c) Indication des voies de droit
 Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant
