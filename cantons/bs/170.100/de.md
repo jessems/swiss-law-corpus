@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "170.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2006-07-13"
-source: "https://www.lexfind.ch/tolv/15727/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3683"
 format: "pdf"
 ---
@@ -29,6 +29,7 @@ Einberufung des Gemeindeparlamentes . . . . . . . . . . . . . . . . . . . . . . 
 Aufgaben und Befugnisse der Gemeindeversammlung und des Gemeindeparlamentes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Gemeindeordnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Fakultatives Referendum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Obligatorisches Referendum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Initiative . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Genehmigungspflichtige Gemeindebeschlüsse . . . . . . . . . . . . . . . . . . . . . . .
 Vorlegungspflichtige Gemeindebeschlüsse . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -45,51 +46,64 @@ Unvereinbarkeiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 4
 4
 5
-5
 6
 6
 6
 6
 7
-7
-7
-
-II. Die Einwohnergemeinden
-Einwohnergemeinde der Stadt Basel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Steuerhoheit der Landgemeinden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Strafbefugnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
 7
 7
 8
+8
+
+II. Die Einwohnergemeinden
+Einwohnergemeinde der Stadt Basel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Aufgabenkatalog . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Steuerhoheit der Gemeinden Bettingen und Riehen . . . . . . . . . . . . . . . . . . .
+Finanzausgleich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Strafbefugnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+8
+8
+9
+9
+9
+9
 
 III. Die Bürgergemeinden
 Aufgaben und Befugnisse der Bürgergemeinden . . . . . . . . . . . . . . . . . . . . . .
 Bürgerrat (Gemeinderat) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
-8
+10
+10
 
-IV. Die Aufsicht des Kantons
+IV. Verhältnis des Kantons zu den Gemeinden
+Zusammenarbeit und Mitwirkung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufsichtsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Umfang des Aufsichtsrechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufsichtsmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Behördenrekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Klage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
-8
-8
-9
+10
+10
+10
+11
+11
+11
+12
 
 V. Übergangs- und Schlussbestimmungen
 Anpassung des Gemeinderechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
-9
+12
+12
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 leer
 
@@ -99,14 +113,13 @@ Gemeindegesetz
 
 Gemeindegesetz
 Vom 17. Oktober 1984
-Der Grosse Rat des Kantons Basel-Stadt erlässt aufgrund der §§ 20,
-21 und 26 der Verfassung des Kantons Basel-Stadt vom 2. Dezember
-18891) über die Organisation der Einwohner- und der Bürgergemeinden nachstehendes Gesetz:
+Der Grosse Rat des Kantons Basel-Stadt erlässt aufgrund der §§ 56ff.
+der Verfassung des Kantons Basel-Stadt vom 23. März 20051) nachstehendes Gesetz:2)
 
 i. allgemeine bestimmungen
 Bestand und Gemeindearten
 § 1. Das Gebiet des Kantons Basel-Stadt setzt sich zusammen aus
-den Gebieten der Einwohnergemeinden der Stadt Basel und der Landgemeinden Riehen und Bettingen.
+den Gebieten der Einwohnergemeinde der Stadt Basel und der Einwohnergemeinden Bettingen und Riehen.3)
 2
 Auf dem Gebiet jeder Einwohnergemeinde besteht eine Bürgergemeinde.
 3
@@ -119,17 +132,24 @@ Aufgaben und Befugnisse
 § 3. Die Gemeinden erfüllen die Aufgaben, die ihnen durch Verfassung und Gesetz zugewiesen werden.
 2
 Sie sind befugt, weitere Aufgaben zu übernehmen, für die nicht ausschliesslich der Bund oder der Kanton zuständig ist.
+3
+Die Gemeinden können mit dem Kanton die Erfüllung von Kantonsaufgaben durch die Gemeinden (Verbundaufgaben) vereinbaren.4)
 Geltungsbereich
 § 4. Die allgemeinen Bestimmungen dieses Gesetzes gelten für alle
 Gemeindearten, soweit es das Gesetz nicht anders bestimmt.
 
 1)
 
-Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung des
-Kantons Basel-Stadt vom 23. 3. 2005 (SG 111.100).
+SG 111.100.
+Ingress in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+3)
+§ 1 Abs. 1 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+4)
+§ 3 Abs. 3 beigefügt durch GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+2)
 
 3
-1. 10. 2007 77
+1. 1. 2008 78
 
 170.100
 
@@ -140,7 +160,8 @@ Die Gesamtheit der Stimmberechtigten
 2
 Diese üben ihr Wahl- und Stimmrecht an der Gemeindeversammlung oder an der Urne aus.
 3
-Die Stimmberechtigung richtet sich nach § 26 Abs. 2 der Kantonsverfassung.2)
+Die Stimmberechtigung richtet sich nach § 40 Abs. 2 und § 42 Abs. 2
+der Kantonsverfassung.5)
 Gemeindeversammlung oder Gemeindeparlament
 § 6. Die Gemeinden entscheiden sich an der Urne für die ordentliche
 oder für die ausserordentliche Gemeindeorganisation.
@@ -173,11 +194,11 @@ b) auf Beschluss des Gemeinderates;
 c) wenn ein Viertel der Mitglieder des Gemeindeparlamentes es
 unter Angabe des Verhandlungsgegenstandes schriftlich verlangt.
 
-2)
+5)
 
 4
 
-§ 5 Abs. 3: Jetzt §§ 40 Abs. 2 und 42 Abs. 2 der Verfassung vom 23. 3. 2005.
+§ 5 Abs. 3 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
 
 Gemeindegesetz
 
@@ -185,7 +206,8 @@ Gemeindegesetz
 
 Aufgaben und Befugnisse der Gemeindeversammlung
 und des Gemeindeparlamentes
-§ 9. In die Zuständigkeit der Gemeindeversammlung bzw. des Gemeindeparlamentes fallen folgende Geschäfte:
+§ 9.6) In die Zuständigkeit der Gemeindeversammlung bzw. des
+Gemeindeparlamentes fallen folgende Geschäfte:
 1. Erlass der Gemeindeordnung.
 2. Erlass der eigenen Geschäftsordnung.
 3. Oberaufsicht über die gesamte Gemeindeverwaltung.
@@ -197,25 +219,37 @@ Dienstverhältnisse und Besoldungen der Mitarbeiter der Gemeinde.
 Verträge.
 8. Wahlen gemäss den erlassenen Ordnungen.
 9. Bewilligung wiederkehrender und einmaliger Ausgaben gemäss
-Gemeindeordnung.
-10. Beschlussfassung über die Aufnahme von Darlehen und Gemeindeanleihen.
+Gemeindeordnung oder nach Massgabe von Leistungsaufträgen
+mit Globalkrediten an den Gemeinderat.
+10. Beschlussfassung über die Aufnahme von Darlehen und Gemeindeanleihen gemäss Gemeindeordnung.
 11. Grundstückgeschäfte gemäss Gemeindeordnung.
+12. Beschlussfassung über die Einreichung eines Begehrens auf Erlass,
+Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen im Kanton gemäss § 66 Abs. 1 der Kantonsverfassung.
+13. Beschlussfassung über die Aufteilung und Neueinteilung der Gemeinde oder den Zusammenschluss mit einer anderen Einwohnergemeinde gemäss § 58 Abs. 2 der Kantonsverfassung.
+14. Beschlussfassung über die massgebliche Beteiligung der Gemeinde
+an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmen.
+15. Genehmigung der Gründungsvereinbarungen und -statuten von
+Zweckverbänden und Anstalten sowie deren wesentliche Änderungen.
 2
 Durch Verfassung, Gesetz und Gemeindeordnung können der Gemeindeversammlung oder dem Gemeindeparlament weitere Aufgaben und Befugnisse übertragen werden.
+
+6)
+
+§ 9 Abs. 1 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+
+5
+1. 1. 2008 78
+
+170.100
+
+Gemeinden
+
 Gemeindeordnung
 § 10. Unter Vorbehalt von § 15 und § 18 bezeichnet die Gemeindeordnung die Gemeindebehörden; sie regelt deren Mitgliederzahl,
 Amtsdauer und Zuständigkeit, stellt Vorschriften auf über Abstimmungen, Wahlen sowie über die Gemeindeorganisation und regelt die
 Finanzkompetenzen.
 2
 Sie legt das für den Ausschluss des Referendums erforderliche qualifizierte Mehr fest.
-
-5
-1. 10. 2007 77
-
-170.100
-
-Gemeinden
-
 Fakultatives Referendum
 § 11. Beschlüsse des Gemeindeparlamentes sind der Gesamtheit der
 Stimmberechtigten zur Entscheidung vorzulegen, wenn dies von einer
@@ -226,35 +260,25 @@ Davon ausgenommen sind Beschlüsse gemäss § 9 Ziff. 3, 4 und 8
 sowie § 10 Abs. 2.
 3
 Ebenfalls vom fakultativen Referendum ausgenommen sind Beschlüsse über die Einreichung einer Gemeindeinitiative gemäss § 66
-Abs. 1 der Verfassung des Kantons Basel-Stadt, sofern es die Gemeindeordnung nicht anders bestimmt.3)
+Abs. 1 der Verfassung des Kantons Basel-Stadt, sofern es die Gemeindeordnung nicht anders bestimmt.7)
+Obligatorisches Referendum8)
+§ 11a.8) Beschlüsse der Gemeindeversammlung und des Gemeindeparlamentes gemäss § 9 Abs. 1 Ziffer 13 sind der Gesamtheit der
+Stimmberechtigten der betroffenen Gemeinden zur Entscheidung vorzulegen und bedürfen überdies der Zustimmung der Stimmberechtigten des Kantons.
 Initiative
 § 12. Eine in der Gemeindeordnung bestimmte Anzahl von Stimmberechtigten kann beim Gemeindeparlament das Begehren um Erlass,
 Abänderung oder Aufhebung einer Ordnung oder eines referendumsfähigen Beschlusses stellen.
 2
 Soweit die Gemeinden keine eigene Regelungen treffen, finden für
-das weitere Verfahren die Bestimmungen des Gesetzes betreffend Initiative und Referendum sinngemäss Anwendung.4)
-Genehmigungspflichtige Gemeindebeschlüsse
-§ 13. Dem Regierungsrat sind vor der Veröffentlichung zur Genehmigung vorzulegen:
-a) die Gemeindeordnung;
-b) Ordnungen über die Erhebung von Steuern und Abgaben;
-c) Verträge der Gemeinden über die Verlegung von Gemeindegrenzen;
-d) Beschlüsse über die Aufnahme von Darlehen, Anleihen sowie
-über die Verpfändung von Liegenschaften.
-2
-Wo die Gemeinden ihnen zugewiesene Aufgaben erfüllen, kann der
-Regierungsrat anordnen, dass ihm weitere Gemeindebeschlüsse zur
-Genehmigung vorzulegen sind.
-Vorlegungspflichtige Gemeindebeschlüsse
-§ 14. Dem Regierungsrat sind zur Kenntnisnahme vorzulegen:
-a) das Budget;
-b) die Rechnung;
-c) der Verwaltungsbericht.
+das weitere Verfahren die Bestimmungen des Gesetzes betreffend Initiative und Referendum sinngemäss Anwendung.9)
 
-3)
+7)
 
 § 11 Abs. 3 beigefügt durch Abschn. II des GRB vom 15. 11. 2006 (wirksam seit
 13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05. 0699.02).
-4)
+8)
+§ 11a eingefügt durch GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag
+Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+9)
 § 12 Abs. 2 in der Fassung von § 40 des G betreffend Initiative und Referendum
 vom 16. 1. 1991 (wirksam seit 21. 7. 1991).
 
@@ -264,9 +288,29 @@ Gemeindegesetz
 
 170.100
 
+Genehmigungspflichtige Gemeindebeschlüsse
+§ 13.10) Dem Regierungsrat sind vor der Veröffentlichung zur Genehmigung vorzulegen:
+a) die Gemeindeordnung;
+b) Ordnungen über die Erhebung von Steuern und Abgaben;
+c) Verträge der Gemeinden über die Verlegung von Gemeindegrenzen;
+d) Verträge mit anderen Gemeinden über eine gemeinsame Behörde
+oder Anstalt;
+e) Zweckverbandsstatuten;
+f) Beitritte zu ausserkantonalen Zweckverbänden;
+g) wichtige Verträge mit Gebietskörperschaften des benachbarten
+Auslandes.
+2
+Wo die Gemeinden ihnen zugewiesene Aufgaben erfüllen, kann der
+Regierungsrat anordnen, dass ihm weitere Gemeindebeschlüsse zur
+Genehmigung vorzulegen sind.
+Vorlegungspflichtige Gemeindebeschlüsse
+§ 14. Dem Regierungsrat sind zur Kenntnisnahme vorzulegen:
+a) das Budget;
+b) die Rechnung;
+c) der Verwaltungsbericht.
 Der Gemeinderat, Aufgaben und Befugnisse
-§ 15. Der Gemeinderat ist die ausführende Behörde und besteht aus
-dem Präsidenten und mindestens vier Mitgliedern.
+§ 15.11) Der Gemeinderat ist die leitende und oberste vollziehende
+Behörde. Er besteht aus dem Präsidenten und mindestens vier Mitgliedern.
 2
 Präsident und Mitglieder werden von der Gesamtheit der Stimmberechtigten im Majorzverfahren gewählt. Vorbehalten bleibt § 22.
 3
@@ -278,10 +322,29 @@ Dem Gemeinderat kommen namentlich folgende Aufgaben und Befugnisse zu:
 a) Vertretung der Gemeinde nach aussen;
 b) Einberufung der Gemeindeversammlung oder des Gemeindeparlamentes;
 c) Vorbereitung und Vollzug der Beschlüsse der Gemeindeversammlung oder des Gemeindeparlamentes;
-d) Erstellen von Budget, Rechnung und Verwaltungsbericht;
-e) Leitung der Gemeindeverwaltung und Einstellung des erforderlichen Personals;
+d) Erstellen der Aufgaben- und Finanzplanung, des Budgets, der
+Rechnung und des Verwaltungsberichts;
+
+10)
+
+§§ 13, 15, 19 samt Titel, 20 und 24 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr.
+03.1664.04).
+11)
+§ 15: Siehe Fussnote 10.
+
+7
+1. 1. 2008 78
+
+170.100
+
+Gemeinden
+
+e) Leitung der Gemeindeverwaltung und Einstellung des erforderlichen Personals, soweit nicht in einer Ordnung oder einem Reglement eine andere Zuständigkeit vorgesehen ist;
 f) Erlass der zur Erfüllung der Gemeindeaufgaben nötigen Reglemente;
-g) Information der Bevölkerung.
+g) Information der Bevölkerung;
+h) Antrag auf ausserordentliche Einberufung des Grossen Rates gemäss § 97 Abs. 3 lit. a der Kantonsverfassung;
+i) Beurteilung von Verstössen gegen die Reglemente der Gemeinde
+und Verhängung der dort angedrohten Sanktionen und Urteilsgebühren. Vorbehalten bleibt § 20.
 Unvereinbarkeiten
 § 16. Die Mitglieder des Regierungsrates sind in die Gemeindebehörden nicht wählbar.
 2
@@ -297,19 +360,74 @@ ii. die einwohnergemeinden
 Einwohnergemeinde der Stadt Basel
 § 18. Die Geschäfte der Einwohnergemeinde der Stadt Basel werden
 durch die kantonalen Organe und Behörden besorgt.
-Steuerhoheit der Landgemeinden
-§ 19. Die Landgemeinden können besondere Gemeindesteuern erheben.
+Aufgaben
+§ 18a.12) Die Einwohnergemeinden sind unter Vorbehalt von § 3
+Abs. 1 für diejenigen Aufgaben zuständig, für die eine örtliche Regelung geeignet ist und die nicht in die Zuständigkeit des Kantons oder
+des Bundes fallen.
+2
+Die Aufgabenteilung zwischen Kanton und Einwohnergemeinden
+richtet sich nach den Grundsätzen der Transparenz, der Wirtschaftlichkeit und der Bürgernähe.
 
-7
-1. 10. 2007 77
+12)
+
+8
+
+§§ 18a, 18b, 19a, 22a, 26a und 26b beigefügt durch GRB vom 6. 6. 2007
+(wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht
+Nr. 03.1664.04).
+
+Gemeindegesetz
+
+170.100
+
+Aufgabenkatalog
+§ 18b.13) Die Kernaufgaben der Einwohnergemeinden liegen in folgenden Bereichen:
+a) Bildung (Kindergarten und Primarschule);
+b) Soziales (Beratungsdienste und direkte materielle Unterstützung);
+c) Gesundheit (Dienstleistungen im Bereich der Kranken- und Betagtenpflege, der Schulzahnpflege und der Gesundheitsförderung);
+d) Verkehr (Verkehrsnetz, Angebote im öffentlichen Verkehr und
+Massnahmen im Bereich des Individualverkehrs);
+e) Versorgung und Entsorgung (Dienstleistungen in den Bereichen
+Energieversorgung, Kommunikationsnetz, Wasser und Liegenschaftsentwässerung, Abfallbewirtschaftung);
+f) Siedlung und Landschaft (Ortsplanung, Landschaftspflege und
+Umweltschutz, Waldwirtschaft);
+g) Dienstleistungen und Einrichtungen in den Bereichen Kultur,
+Freizeit und Sport.
+2
+Sollen den Einwohnergemeinden seitens des Kantons zusätzliche
+Aufgaben übertragen werden, bedarf es einer Vereinbarung oder einer
+gesetzlichen Grundlage. Die mit der Übernahme der zusätzlichen Aufgaben verbundene Mehrbelastung des Finanzhaushalts wird im Rahmen des Finanzausgleichs berücksichtigt.
+Steuerhoheit der Gemeinden Bettingen und Riehen
+§ 19.14) Die Gemeinden Bettingen und Riehen erheben kommunale
+Steuern.
+Finanzausgleich
+§ 19a.15) Der Finanzausgleich richtet sich nach dem Gesetz betreffend
+Finanz- und Lastenausgleich des Kantons Basel-Stadt vom 6. Juni 2007.
+Strafbefugnis
+§ 20.16) Die Gemeinden Bettingen und Riehen können Übertretungen ihrer Vorschriften unter Strafe stellen, soweit nicht eidgenössische
+oder kantonale Strafvorschriften entgegenstehen.
+2
+Die Höhe der gestützt auf dieses Gesetz ausgesprochenen Ordnungsbussen beträgt höchstens CHF 500.
+3
+Dem Gemeinderat und den in der Gemeindeordnung bezeichneten
+Gemeindebehörden steht die Kompetenz gemäss § 142 der Strafprozessordnung zur direkten Bussenerhebung für geringfügige Übertretungen mit Ordnungsbussen bis zu CHF 300 zu.
+
+13)
+
+§ 18b: Siehe Fussnote 12.
+§ 19 samt Titel: Siehe Fussnote 10.
+15)
+§ 19a: Siehe Fussnote 12.
+16)
+§ 20: Siehe Fussnote 10.
+14)
+
+9
+1. 1. 2008 78
 
 170.100
 
 Gemeinden
-
-Strafbefugnis
-§ 20. Die Landgemeinden können Übertretungen ihrer Vorschriften
-unter Strafe stellen.
 
 iii. die bürgergemeinden
 Aufgaben und Befugnisse der Bürgergemeinden
@@ -323,7 +441,12 @@ Die Bürger haben kein Nutzungsrecht am Vermögen der Bürgergemeinden.
 Bürgerrat (Gemeinderat)
 § 22. Die Gemeindeordnung regelt die Wahl des Bürgerrates.
 
-iv. die aufsicht des kantons
+iv. verhältnis des kantons zu den gemeinden17)
+Zusammenarbeit und Mitwirkung
+§ 22a.18) Kanton und Gemeinden sorgen für eine enge Zusammenarbeit bei der Erfüllung ihrer Aufgaben.
+2
+Der Grosse Rat und der Regierungsrat gewährleisten das Anhörungsrecht der Gemeinden gemäss § 66 Abs. 2 der Kantonsverfassung
+bei der Vorbereitung von Erlassen und Beschlüssen, welche die Gemeinden in besonderer Weise betreffen.
 Aufsichtsbehörde
 2
 
@@ -331,8 +454,23 @@ Aufsichtsbehörde
 Diese wird durch den Regierungsrat ausgeübt.
 
 Umfang des Aufsichtsrechts
-§ 24. Die Aufsicht des Kantons beschränkt sich in Angelegenheiten
-des eigenen Wirkungskreises der Gemeinden unter Vorbehalt abweichender Bestimmungen in Spezialgesetzen auf die Rechtskontrolle.
+§ 24.19) Die Aufsicht des Kantons beschränkt sich unter Vorbehalt abweichender Bestimmungen in Spezialgesetzen auf die Rechtskontrolle.
+
+17)
+
+Titel des IV. Abschnitts in der Fassung des GRB vom 6. 6. 2007 (wirksam seit
+1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+18)
+§ 22a: Siehe Fussnote 12.
+19)
+§ 24: Siehe Fussnote 10.
+
+10
+
+Gemeindegesetz
+
+170.100
+
 Aufsichtsmittel
 § 25. Der Regierungsrat erfüllt seine Aufsichtspflicht durch die Prüfung von genehmigungspflichtigen Gemeindebeschlüssen, auf Rekurs
 hin und durch eigene Wahrnehmung.
@@ -346,20 +484,42 @@ d) Ersatzvornahme unter Kostenfolge;
 e) vorübergehende Beschränkung der Selbstverwaltung der Gemeinde.
 3
 Die Massnahmen nach lit. d und e werden erst nach Ablauf einer angemessenen Frist zur Abhilfe getroffen.
-
-8
-
-Gemeindegesetz
-
-170.100
-
 Rekurs
 § 26. Gegen letztinstanzliche Verfügungen der Gemeindebehörden
 kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt
 (Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
 2
-Unangemessenheit kann nur im übertragenen Wirkungskreis gerügt
-werden.
+Unangemessenheit kann nur gerügt werden, sofern dies gesetzlich
+vorgesehen ist.20)
+Behördenrekurs
+§ 26a.21) Der Gemeinde- oder Bürgerrat ist zum Rekurs gegen Verfügungen des Regierungsrates oder seiner nachgeordneten Behörden
+sowie gegen Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen befugt, wenn die Gemeinde durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an
+deren Aufhebung oder Änderung hat.
+
+20)
+
+§ 26 Abs. 2 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+21)
+§ 26a: Siehe Fussnote 12.
+
+11
+1. 1. 2008 78
+
+170.100
+
+Gemeinden
+
+Klage
+§ 26b.22) Über Streitigkeiten aus Verträgen zwischen dem Kanton
+und den Gemeinden oder zwischen den Gemeinden entscheidet auf
+Klage das Verwaltungsgericht.
+2
+Die Klage ist unzulässig, wenn die zuständige Behörde eine Verfügung erlassen hat, die der Verwaltungs- oder Verwaltungsgerichtsbeschwerde unterliegt, oder wenn Verantwortlichkeitsansprüche nach
+Massgabe des Bundesrechts und nach dem kantonalen Haftungsrecht
+zu beurteilen sind.
+3
+Für das Verfahren sind die Vorschriften der Zivilprozessordnung
+sinngemäss anwendbar.
 
 v. übergangs- und schlussbestimmungen
 Anpassung des Gemeinderechts
@@ -371,11 +531,12 @@ Aufhebung bisherigen Rechts
 § 28. Durch dieses Gesetz wird das Gemeindegesetz vom 6. Juli 1916
 aufgehoben.
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.5)
+wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.23)
 
-5)
+22)
+23)
 
+12
+
+§ 26b: Siehe Fussnote 12.
 Wirksam seit 1. 1. 1986.
-9
-
-1. 10. 2007 77
