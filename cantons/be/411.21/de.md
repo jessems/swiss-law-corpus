@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/118511/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/118528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -521,20 +521,13 @@ Wynigen
 Rumendingen
 Wynigen
 
-7. Amtsbezirk Courtelary
+7. Amtsbezirk Courtelary [Fassung vom 16. 10
+.2007]
+
 Corgémont-Cortébert
 
 Corgémont
 Cortébert
-
-Corgémont Unteres St. Immertal,
-deutschsprachige Kirchgemeinde
-
-Diese umfasst die deutschsprachigen
-Konfessionsangehörigen der (französischen)
-Kirchgemeinden Corgémont-Cortébert,
-Courtelary-Cormoret, Sonceboz-Sombeval und
-Péry
 
 Courtelary-Cormoret
 
@@ -561,13 +554,6 @@ Renan BE
 Saint-Imier
 
 Saint-Imier
-
-Saint-Imier, deutschsprachige Kirchgemeinde
-
-Diese umfasst die deutschsprachigen
-Konfessionsangehörigen der (französischen)
-Kirchgemeinden La Ferrière, Renan BE, Sonvilier,
-Saint-Imier und Villeret
 
 Sonceboz-Sombeval
 
@@ -627,6 +613,7 @@ Bätterkinden
 
 Grafenried-Fraubrunnen [Fassung vom 16. 4. 2003] Fraubrunnen
 Grafenried
+
 Jegenstorf-Urtenen
 
 Ballmoos
@@ -811,7 +798,6 @@ Worb
 Worb
 
 13. Amtsbezirk Laupen
-
 Bernisch und freiburgisch Ferenbalm [Fassung
 vom 16. 4. 2003]
 
@@ -853,7 +839,7 @@ Neuenegg
 
 Neuenegg
 
-14. Amtsbezirk Moutier
+14. Amtsbezirk Moutier [Fassung vom 16. 10. 2007]
 Bévilard
 
 Bévilard
@@ -879,18 +865,8 @@ Belprahon
 Moutier
 Perrefitte
 Roches BE
-
-Moutier, deutschsprachige Kirchgemeinde
-
-Diese umfasst die deutschsprachigen
-Konfessionsangehörigen der
-(französischsprachigen) Kirchgemeinden Moutier,
-Court, Bévilard und Grandval sowie der
-Einwohnergemeinden Seehof und Schelten
-(Schelten ist innerhalb der Kirchgemeinde als
-Unterabteilung konstituiert und durch
-Pastorationsvertrag mit der Kirchgemeinde
-Delémont verbunden)
+Schelten
+Seehof
 
 Reconvilier
 
@@ -913,13 +889,6 @@ Bellelay (Gemeinde Saicourt)
 Le Fuet (Gemeinde Saicourt)
 Tavannes
 
-Tavannes, deutschsprachige Kirchgemeinde
-
-Diese umfasst die deutschsprachigen
-Konfessionsangehörigen der
-(französischsprachigen) Kirchgemeinden
-Tavannes, Reconvilier, Sornetan und Tramelan.
-
 15. Amtsbezirk La Neuveville
 Diesse
 
@@ -936,6 +905,7 @@ Nods
 Nods
 
 16. Amtsbezirk Nidau
+
 Bürglen
 
 Aegerten
@@ -1055,6 +1025,7 @@ Zweisimmen
 Zweisimmen
 
 20. Amtsbezirk Saanen
+
 Gsteig bei Gstaad
 
 Gsteig bei Gstaad
@@ -1143,7 +1114,6 @@ Niedermuhlern
 Wald BE
 
 23. Amtsbezirk Signau
-
 Eggiwil [Fassung vom 16. 4. 2003]
 
 Eggiwil, ohne die unter Schangnau aufgeführten
@@ -1269,6 +1239,7 @@ Lauenen, Blümlimatt, Hofstetten und Ried, angrenzend an die Kirchgemeinden Thun
 b Kirchgemeinde Thun-Strättligen [Fassung vom 16. 4. 2003]
 Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie
 Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und
+
 Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz,
 Schoren und Gwatt, angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und ThunLerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg, Amsoldingen und Thierachern.
 c Kirchgemeinde Lerchenfeld
@@ -1341,7 +1312,7 @@ Wyssachen
 Wyssachen
 
 26. Amtsbezirk Wangen
-Herzogenbuchsee
+Herzogenbuchsee [Fassung vom 16. 10. 2007]
 
 Berken
 Bettenhausen
@@ -1352,7 +1323,6 @@ Hermiswil
 Herzogenbuchsee
 Inkwil
 Niederönz
-Oberönz
 Ochlenberg
 Röthenbach bei Herzogenbuchsee
 Thörigen
@@ -1410,7 +1380,6 @@ ohne weiteres auch für die Kirchgemeinden.
 2 Fällt eine Kirchgemeindegrenze nicht mit jener einer Einwohnergemeinde zusammen, gelten die
 
 folgenden Bestimmungen:
-
 a
 
 Durchschneidet die Grenze ein Grundstück, muss sie verlegt werden. Die neue Grenze verläuft
@@ -1431,6 +1400,7 @@ Art. 5
 Inkrafttreten
 Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
 Bern, 2. Dezember 1999
+
 Im Namen des Grossen Rates
 Die Vizepräsidentin: Keller-Beutler
 Der Staatsschreiber: Nuspliger
@@ -1444,3 +1414,7 @@ BAG 03–91, in Kraft am 1. 1. 2004
 BAG 03–116, in Kraft am 1. 1. 2004
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
+16.10.2007 GRB
+BAG 07–138, in Kraft am 1. 1. 2008
+16.10.2007 GRB
+BAG 07–139, in Kraft am 1. 1. 2008
