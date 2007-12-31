@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20416/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -45,9 +45,9 @@ les barrières et autres dépendances.
 
 1
 
-Routes – L
-
 741.1
+
+Routes – L
 
 Art. 3
 Propriété des routes et abornement
@@ -63,8 +63,11 @@ public communal.
 la législation fédérale et cantonale.
 A. Planification
 Art. 4
+
 Réseau routier cantonal
+
 1 Le réseau routier cantonal fait l’objet d’une planification dans le cadre
+
 des études de base, des plans sectoriels, des objectifs d’aménagement et du
 plan directeur cantonal, au sens des articles 16 à 19 de la loi sur
 l’aménagement du territoire et les constructions (ci-après : LATeC).
@@ -72,8 +75,11 @@ l’aménagement du territoire et les constructions (ci-après : LATeC).
 programme des travaux de construction et d’aménagement des routes
 cantonales.
 Art. 5
+
 Réseau routier communal
+
 1 La planification du réseau routier communal s’opère sur l’ensemble du
+
 territoire de la commune, dans le cadre du plan directeur des circulations
 (art. 44 LATeC).
 2 Pour la planification du réseau routier communal au niveau de la région,
@@ -140,9 +146,9 @@ catégorie. La Direction en charge des routes 1) (ci-après : la Direction)
 fixe les tronçons correspondants en accord avec ces cantons.
 1) Actuellement :
 
-constructions.
-
 Direction de l’aménagement, de l’environnement et des
+
+constructions.
 
 Art. 11
 c) Axes secondaires
@@ -174,9 +180,12 @@ générateurs particuliers pour être reliés au réseau routier cantonal ou
 national.
 Art. 12
 3. Routes communales
-1 Les routes communales assurent le trafic interne sur l’ensemble du
+Les routes communales assurent le trafic interne sur l’ensemble du
 territoire d’une commune ; elles relient des localités, des hameaux, des
 quartiers ou conduisent à une localité avoisinante, ou encore à une route
+
+1
+
 4
 
 Routes – L
@@ -191,7 +200,7 @@ communales et des autres parties du domaine public ouvertes à la
 circulation.
 Art. 13
 4. Routes privées affectées à l’usage commun
-1 Les routes privées affectées à l’usage commun sont des routes
+Les routes privées affectées à l’usage commun sont des routes
 appartenant à des particuliers ou des collectivités, construites sur des fonds
 privés et ouvertes au public.
 2 Lorsque des routes construites à l’aide de subventions des pouvoirs
@@ -200,8 +209,14 @@ affectées à l’usage commun, seuls les articles 83 (Charge de l’entretien),
 85 (Restriction ou suppression de l’usage commun), 122 et 123 (Accès
 privés), 127 à 132 (Organes d’application) de la présente loi leur sont
 applicables.
-Art. 13a 5. Chemins publics de dévestiture, autres voies et chemins
+1
+
+Art. 13a
+
+5. Chemins publics de dévestiture, autres voies et chemins
+
 1 Les chemins publics de dévestiture et les autres chemins communaux du
+
 domaine public situés dans la zone à bâtir sont soumis aux dispositions des
 chapitres IV à VII de la présente loi. Ils sont traités comme des éléments
 de l’équipement de base pour l’ensemble du territoire communal, cas
@@ -217,10 +232,13 @@ raccordement aux routes publiques, la signalisation et la publicité.
 code civil sont applicables.
 Art. 14
 Limitation d’accès
-1 Les routes cantonales et communales sont réparties en catégories qui
+Les routes cantonales et communales sont réparties en catégories qui
 définissent le degré de limitation de leur accès :
 a) routes réservées au trafic automobile rapide et accessibles en certains
 points ; elles n’ont généralement pas de croisement au même niveau ;
+
+1
+
 5
 
 741.1
@@ -249,7 +267,6 @@ I. Affectation
 1 Les routes construites par l’Etat et les communes et destinées à l’usage
 
 commun sont affectées à cet usage par leur ouverture à la circulation.
-
 2 Les routes construites par des particuliers sur leur propre fonds ou sur le
 
 fonds d’autrui sont affectées à l’usage commun par décision
@@ -310,9 +327,9 @@ autres intérêts dignes de protection, notamment des exigences de
 
 7
 
-Routes – L
-
 741.1
+
+Routes – L
 
 l’utilisation économique de la propriété foncière, de la protection des eaux,
 de la nature et des sites et de celle de l’environnement.
@@ -331,8 +348,11 @@ d’un commun accord.
 3 Les dispositions concernant les associations de communes à buts
 déterminés sont réservées.
 Art. 23
+
 Travaux ordonnés d’office
+
 1 Lorsque la construction ou l’aménagement d’une route communale, d’un
+
 raccordement routier ou d’une piste ou bande cyclable se révèle nécessaire
 et que les communes intéressées à de tels travaux ne peuvent se mettre
 d’accord, le préfet intervient d’office ou sur requête.
@@ -343,8 +363,11 @@ dernière.
 3 Ces règles sont aussi applicables lorsque les travaux nécessaires
 n’intéressent qu’une seule commune.
 Art. 24
+
 Trottoirs et autres installations de protection
+
 1 Des trottoirs, pistes ou bandes cyclables et autres installations servant à la
+
 protection du public, tels que les passages inférieurs et supérieurs et les
 places d’arrêt pour les véhicules des services publics et des autres services
 réguliers, sont construits lorsque l’intensité du trafic ou les exigences de la
@@ -354,17 +377,16 @@ réservées.
 de trottoirs peuvent être assimilés à ces derniers.
 8
 
-Routes – L
-
 741.1
+
+Routes – L
 
 3 Les caractéristiques des trottoirs et autres installations sont fixées par
 
 voie de règlement.
-
 Art. 25
 Croisements de routes
-1 Les croisements comprennent les embranchements, les croisements à
+Les croisements comprennent les embranchements, les croisements à
 niveau ou dénivelés et les jonctions entre routes.
 2 Les frais de construction de croisements nouveaux sont à charge de la
 nouvelle route, y compris les adaptations nécessaires de la ou des routes
@@ -377,6 +399,8 @@ critères d’assainissement et de répartition des frais, y compris ceux de
 l’entretien.
 4 Les intéressés peuvent convenir d’une autre répartition des frais.
 5 En cas de contestation, la Direction décide de la répartition.
+1
+
 Art. 26
 Ponts
 En cas de construction ou de reconstruction de ponts et d’aqueducs, les
@@ -391,8 +415,11 @@ sont informés préalablement de la pose de ces installations. Une indemnité
 convenable est versée pour le dommage qui en résulte. A défaut d’entente,
 l’indemnité est fixée par le juge de l’expropriation.
 Art. 28
+
 Déviation de circulation
+
 1 En cas de perturbation du trafic, les propriétaires riverains doivent tolérer
+
 que leurs terrains soient utilisés temporairement pour maintenir la
 circulation, moyennant indemnisation. A défaut d’entente, l’indemnité est
 fixée par le juge de l’expropriation.
@@ -426,8 +453,11 @@ d’entente, ces indemnités sont fixées par le juge de l’expropriation.
 3 L’enlèvement des piquets, points de repère, etc., est interdit. La violation
 de cette interdiction entraîne la sanction pénale prévue à l’article 133.
 Art. 31
+
 Interdiction temporaire de bâtir
+
 1 La Direction a le droit de s’opposer à tous travaux de construction ou de
+
 transformations de bâtiments et d’ouvrages de génie civil, ainsi qu’aux
 plantations, s’il est à présumer que ces travaux seraient de nature à
 entraver ou rendre plus onéreuse la construction ou la correction d’une
@@ -467,7 +497,7 @@ secrétariat communal où ils peuvent être consultés.
 4 La fixation des zones réservées entre en force dès sa publication.
 Art. 34
 Effets
-1 Dans les zones réservées, aucune construction nouvelle, aucune
+Dans les zones réservées, aucune construction nouvelle, aucune
 transformation augmentant la valeur des bâtiments ou des fonds ne peut
 être faite sans l’autorisation de la Direction, s’il s’agit d’une route
 cantonale ou du conseil communal, s’il s’agit d’une route communale.
@@ -477,6 +507,8 @@ pas à la fixation des limites de construction.
 3 Les zones réservées sont supprimées dès la mise à l’enquête d’un plan
 des limites de construction ou d’exécution et, au plus tard, cinq ans après
 avoir été créées.
+1
+
 Art. 35
 Plan des limites de construction
 Le contenu du plan des limites de construction est fixé par les dispositions
@@ -537,12 +569,12 @@ I. Principe
 des routes sont acquis de gré à gré ou par une procédure de remembrement.
 2 A défaut d’entente sur une acquisition de gré à gré, il est procédé par voie
 d’expropriation.
-12
 
-Routes – L
+12
 
 741.1
 
+Routes – L
 3
 
 Le remembrement est exécuté en collaboration avec les services
@@ -577,8 +609,11 @@ copie de la convention est jointe à la réquisition.
 3 La mention est radiée d’office par le conservateur au moment de
 l’inscription du transfert de propriété.
 Art. 42
+
 II. Expropriation
+
 1 L’acquisition par voie d’expropriation des terrains et droits nécessaires a
+
 lieu conformément à la loi sur l’expropriation et aux dispositions du Titre
 septième de la loi sur l’aménagement du territoire et les constructions.
 
@@ -592,7 +627,6 @@ Routes – L
 
 que la conciliation sur les prétentions a été tentée, sans avoir à prouver
 qu’à défaut il subirait un sérieux préjudice.
-
 Art. 43
 III. Procédure de remembrement
 La procédure de remembrement s’effectue notamment sous forme de
@@ -610,7 +644,6 @@ cantonales est ordonnée par le Conseil d’Etat.
 2 La mise en soumission et la direction des travaux incombent au Service
 des ponts et chaussées.
 3 L’adjudication est de la compétence du Conseil d’Etat
-
 Art. 45
 II. Routes communales
 1 L’exécution des travaux de construction et d’aménagement des routes
@@ -670,8 +703,11 @@ localités ainsi que les éléments d’embellissement, les plantations et les
 décorations ;
 g) l’éclairage servant aux secteurs définis dans le plan des zones.
 Art. 51
+
 Compétences particulières
+
 1 A toute commune ou groupement de communes disposant d’un service
+
 technique et qui en fait la demande, le Conseil d’Etat peut octroyer la
 compétence d’établir les plans de route cantonale pour des sections
 
@@ -713,10 +749,14 @@ cantonale.
 d’exécution.
 4 ...
 Art. 55
+
 Places d’arrêt – Charge des frais
+
 1 L’aménagement des places d’arrêt pour les véhicules des services publics
+
 le long des routes cantonale est exécuté par l’Etat.
 2 Les entreprises de transports publics et les tiers intéressés participent aux
+
 frais de cet aménagement par une contribution fixée par le règlement
 d’exécution.
 
@@ -748,14 +788,12 @@ Art. 65c à 68
 ...
 Art. 69
 Mise en soumission et surveillance
-mise en soumission et l’adjudication sont régies par la législation
+1 La mise en soumission et l’adjudication sont régies par la législation
 spéciale.
 2 ...
 3 La surveillance des travaux doit être confiée à une personne qualifiée
 indépendante de l’entreprise qui les exécute.
 4 ...
-1 La
-
 Art. 70
 Prestations de l’Etat
 L’Etat fournit gratuitement ses terrains publics non bâtis nécessaires à la
@@ -807,6 +845,51 @@ collaboration prévue à l’alinéa 1.
 
 18
 
+741.1
+
+Routes – L
+
+CHAPITRE IIbis
+Protection contre le bruit – Subventions
+Art. 72c
+
+Principe
+
+1 L’Etat alloue des subventions en faveur de l’assainissement et de mesures
+
+d’isolation acoustique appliquées à des bâtiments existants, jusqu’à
+l’expiration des délais d’assainissement prévus à l’article 17 de
+l’ordonnance fédérale du 15 décembre 1986 sur la protection contre le
+bruit (OPB) :
+a) pour les routes communales,
+b) pour les routes privées affectées à l’usage commun.
+2 La subvention est octroyée à condition que les travaux soient prévus dans
+une convention-programme et permettent d’atteindre les objectifs fixés
+dans celle-ci. En cas de disponibilité à la suite d'un report ou d'un abandon
+de travaux, une subvention peut être octroyée pour des travaux qui
+n’auraient pas été prévus dans une convention-programme mais qui
+poursuivent des objectifs similaires.
+3 La subvention est octroyée sous forme de contribution non remboursable.
+En cas d’inexécution ou de réalisation imparfaite dans le sens de l’article
+27 OPB, le remboursement est régi par les articles 37 et 38 de la loi du 17
+novembre 1999 sur les subventions.
+4 Le montant des subventions est limité au montant fixé par la conventionprogramme.
+Art. 72d
+
+Calcul des subventions
+
+1 Le montant des subventions pour les assainissements est fonction :
+
+a) du nombre de personnes qui seront protégées par les mesures, et
+b) de la réduction de l’exposition au bruit.
+2 Pour les mesures d’isolation acoustique des bâtiments existants, il est
+alloué un montant forfaitaire par fenêtre antibruit ou autre mesure de
+construction ayant des effets antibruit équivalents.
+3 Le Conseil d’Etat fixe les montants ainsi que les modalités de calcul et de
+paiement.
+
+19
+
 Routes – L
 
 741.1
@@ -840,26 +923,31 @@ supérieure. L’entretien des autres éléments du croisement est à la
 charge des routes dont ils font parties intégrantes.
 2 Les intéressés peuvent convenir d’une autre répartition des frais.
 3 En cas de contestation, la Direction décide de la répartition.
+Abis. Entretien courant des routes nationales
+Art. 76a Exécution des travaux
+L’Etat pourvoit à l’entretien courant des routes nationales sur la base d’un
+accord sur les prestations avec la Confédération.
+
+20
+
+741.1
+
+Routes – L
+
+Art. 76b Compétence
+Le Conseil d’Etat est compétent pour conclure les conventions nécessaires.
+Art. 76c Avance de fonds
+L’Etat fait l’avance des fonds nécessaires.
 B. Exécution des travaux d’entretien des routes cantonales
 Art. 77
 Travaux exécutés par l’Etat
 1 Les travaux d’entretien des routes cantonales, à l’exception de ceux qui
 sont assurés par la commune en vertu de l’article 78, sont exécutés par les
 services de l’Etat.
-19
-
-741.1
-
-Routes – L
-
 2 L’Etat peut toutefois confier des travaux d’entretien à l’économie privée
-
 lorsque ce mode de faire est plus rationnel et avantageux.
-Il peut également charger les communes indiquées à l’article 51 de
+3 Il peut également charger les communes indiquées à l’article 51 de
 l’exécution du service d’hiver et des autres travaux d’entretien.
-
-3
-
 Art. 78
 
 Travaux exécutés par les communes
@@ -885,6 +973,12 @@ lorsque celle-ci néglige d’y remédier dans le délai qui lui a été imparti
 la Direction, les travaux nécessaires peuvent être ordonnés par celle-ci aux
 frais de la commune.
 2 En cas d’urgence, la Direction peut entreprendre les travaux.
+21
+
+741.1
+
+Routes – L
+
 C. Frais d’entretien des routes cantonales
 Art. 81
 Principe
@@ -895,13 +989,6 @@ cantonales prévus à l’article 77 sont à la charge de l’Etat.
 exécuter en vertu de l’article 78.
 4 Les communes délégataires de compétences particulières (art. 51)
 prennent en charge toutes les mesures d’entretien.
-
-20
-
-741.1
-
-Routes – L
-
 D. Frais d’entretien des routes communales
 Art. 82
 Principe
@@ -921,32 +1008,30 @@ contractuelles.
 CHAPITRE IIIbis
 Signalisation routière
 Art. 83a Exécution de la signalisation
-Les mesures d’application de la signalisation décidées par l’autorité
+1 Les mesures d’application de la signalisation décidées par l’autorité
 compétente sont exécutées par le propriétaire de la route concernée.
 2 Aux croisements, ces mesures sont exécutées, en totalité, par le
 propriétaire de la route de statut le plus élevé.
+
+22
+
+Routes – L
+
+741.1
+
 3 A toute commune ou groupement de communes disposant d’un service
+
 technique et qui en fait la demande, le Conseil d’Etat peut octroyer la
 compétence d’exécuter les mesures de signalisation pour des sections de
 route cantonale définies par convention, le tout sur le préavis de la
 Direction.
 4 ...
 5 ...
-1
-
 Art. 83b Charge des frais
-1 Les frais d’établissement, de renouvellement, d’exploitation et
+Les frais d’établissement, de renouvellement, d’exploitation et
 d’entretien de la signalisation routière sont à la charge du propriétaire de la
 route concernée et, cas échéant des tiers intéressés.
-
-21
-
-Routes – L
-
-741.1
-
 2 Sont réservés, les cas où les frais afférents à la signalisation le long de
-
 routes cantonales sont à la charge de la commune ou de tiers intéressés, en
 application des principes fixés aux articles 49, 50a, 54, 54a et 78.
 3 Pour les croisements existants, les frais de signalisation, selon l’alinéa
@@ -959,12 +1044,21 @@ l’article 25 al. 3 sont applicables.
 5 Sur le territoire des communes compétentes en vertu de l’article 83a al. 3,
 la signalisation sur route cantonale est à la charge de la commune ou du
 groupement de communes.
+1
+
 Art. 83c Signalisation touristique
 1 Les règles fixées aux articles 83a et 83b sont applicables à la
 signalisation touristique prévue par la législation fédérale en matière de
 signalisation.
 2 Le règlement d’exécution fixe la répartition des frais de cette
 signalisation entre les intéressés.
+
+23
+
+741.1
+
+Routes – L
+
 CHAPITRE IV
 Utilisation des routes
 A. Dispositions générales
@@ -976,25 +1070,24 @@ dispositions légales.
 stationnement. Il n’y a pas d’usage commun lorsque la route est utilisée de
 façon prédominante à des fins autres que celles intéressant le trafic.
 3 L’usage commun peut être limité pour des motifs de police.
-
-22
-
-Routes – L
-
-741.1
-
 B. Dispositions particulières relatives à l’utilisation des routes publiques
 Art. 85
+
 Restrictions ou suppression de l’usage commun
+
 1 L’usage commun des routes publiques peut être restreint ou supprimé de
+
 façon durable ou temporaire, conformément à la législation spéciale sur la
 circulation routière.
 2 Nul ne peut invoquer un droit quelconque pour s’opposer à la restriction
 ou à la suppression de l’usage commun, ni pour faire valoir une prétention
 à indemnité de ce chef.
 Art. 86
+
 Accès latéral, suppression, limitation
+
 1 Dans l’intérêt de la route ou de la sécurité routière, l’accès latéral à une
+
 voie publique peut être interdit, limité ou modifié sans que personne ne
 puisse s’y opposer.
 2 Lorsqu’un bordier se voit privé de l’accès à une route publique par la
@@ -1010,6 +1103,13 @@ Constructions et installations empruntant la zone de la route
 1 Aucun ouvrage, installation ou dépôt ne peut être effectué par des tiers
 
 sur le domaine de la route au sens de l’article 2 de la présente loi sans
+
+24
+
+741.1
+
+Routes – L
+
 qu’un droit d’utilisation n’ait été accordé, au préalable, par le propriétaire
 de la route.
 2 Cette disposition vise notamment les constructions en sous-sol ou en
@@ -1022,15 +1122,12 @@ accotements de la route. Les poteaux doivent, à moins d’impossibilité, être
 placés à l’extérieur des accotements. Les lignes aériennes et les fils doivent
 se trouver 6 mètres au moins au-dessus de la chaussée.
 Art. 88
+
 Emplacements d’arrêts
+
 1 Les emplacements d’arrêt à l’usage des services de transports publics et
+
 privés soumis à un horaire régulier sont fixés par la Direction en ce qui
-23
-
-Routes – L
-
-741.1
-
 concerne les routes cantonales et par le conseil communal en ce qui
 concerne les routes communales, et après consultation de l’entreprise
 concessionnaire.
@@ -1052,31 +1149,36 @@ Il est interdit de circuler, sur les routes pourvues d’un revêtement
 bitumineux, avec des véhicules lourds non munis de bandages en
 caoutchouc.
 Art. 91
+
 Utilisation abusive de la route
+
 1 Il est interdit d’encombrer, de salir ou d’endommager les routes.
+
+25
+
+741.1
+
+Routes – L
+
 2 Celui qui souille ou encombre une route est tenu de la remettre en état
+
 sans délai. A ce défaut, la remise en état est effectuée par les services
 publics aux frais de la personne responsable.
 3 Les frais de réparation de la route endommagée sont à la charge de
 l’auteur du dommage.
 4 Les sanctions pénales prévues par la présente loi sont réservées.
 Art. 92
+
 Usure anormale
+
 1 Lorsque des transports provoquent une usure anormale des routes ou les
+
 dégradent, celui qui commande, subsidiairement celui qui entreprend ces
 transports doit contribuer aux frais de réparation ou d’entretien.
 2 Cette contribution, pouvant aller jusqu’à la couverture intégrale des
 dégâts, est fixée par la Direction ou par le conseil communal selon qu’il
 s’agit de routes cantonales ou communales. ...
-
-24
-
-741.1
-
-Routes – L
-2bis
-
-La possibilité de régler à l’avance, par convention, les dégâts
+2bis La possibilité de régler à l’avance, par convention, les dégâts
 prévisibles, demeure réservée.
 3 Les alinéas qui précèdent sont également applicables si l’utilisation en
 cause est le fait de véhicules de la Confédération ou de l’un de ses
@@ -1099,28 +1201,23 @@ la suppression d’une cause de danger existante.
 4 Des dérogations peuvent être accordées, par la Direction pour les routes
 cantonales, par le conseil communal pour les routes communales,
 lorsqu’elles sont justifiées par des circonstances spéciales, qu’elles ne sont
+26
+
+741.1
+
+Routes – L
+
 pas contraires à l’intérêt public et ne causent pas de préjudice aux voisins.
 Ceux-ci sont préalablement entendus.
 A. Murs, clôtures, plantations
-Art. 93a
-
-1. Murs et clôtures
-
+Art. 93a 1. Murs et clôtures
 1 Les murs et clôtures ne peuvent être construits, rétablis ou exhaussés à
-
 moins de 1,65 m du bord de la chaussée le long des routes publiques. Cette
 distance peut être augmentée par voie de règlement communal.
 2 Les clôtures en fil de fer barbelé sont interdites.
 3 La hauteur maximale des murs et clôtures implantés à 1,65 m de la
 chaussée est de 1 mètre dès le niveau du bord de la chaussée
 correspondant. Au-delà de cette distance de 1,65 m, une hauteur supérieure
-
-25
-
-741.1
-
-Routes – L
-
 est admise, pour autant qu’elle ne constitue pas un obstacle pour la
 visibilité des usagers.
 4 Des dérogations peuvent être accordées, en particulier pour des murs de
@@ -1130,8 +1227,11 @@ provisoires qui peuvent être implantées à 75 centimètres du bord des
 chaussées, le long des routes communales et des chemins publics de
 dévestiture situés dans la zone à bâtir.
 Art. 94
+
 2. Haies vives
+
 1 Sur les tronçons rectilignes, les branches des haies vives doivent être
+
 distantes d’au moins 1,65 m du bord de la chaussée le long des routes
 publiques. Elles doivent être taillées chaque année, avant le 1er novembre.
 2 Elles ne doivent pas s’élever à plus de 90 centimètres au-dessus du
@@ -1145,6 +1245,13 @@ Aucun arbre ne peut être planté, sur les fonds bordant une route publique, à
 une distance inférieure à 5 mètres du bord de la chaussée. Les branches qui
 s’étendent sur la route doivent être coupées jusqu’à la hauteur de 5 mètres
 au-dessus de la chaussée.
+
+27
+
+741.1
+
+Routes – L
+
 Art. 96
 4. Forêt
 1 Une zone d’une largeur de 6 mètres à partir du bord de la chaussée doit
@@ -1159,12 +1266,6 @@ Art. 97
 
 5. Cas particuliers
 
-26
-
-741.1
-
-Routes – L
-
 B. Dépôts, chantiers, ouvrages
 Art. 98
 1. Exploitation des bois
@@ -1178,17 +1279,34 @@ Art. 99
 
 2. Installations diverses
 
-Art. 100 3. Fontaines, fosses à purin, tas de fumier
+Art. 100
+
+3. Fontaines, fosses à purin, tas de fumier
+
 1 Les fontaines, citernes, fosses septiques, fosses et chèvres à purin, tas de
+
 fumier et autres installations analogues doivent être placés à 5 mètres au
 moins du bord de la chaussée et aménagés de façon à ne pas présenter
 d’inconvénients pour la route ou ses usagers.
 2 Les tas de fumier existants et placés à une distance moindre, doivent être
 entourés d’un mur de protection dont la hauteur ne peut dépasser 0,90 m.
-Art. 101 4. Dépôts divers – Chargements et déchargements de véhicules
+Art. 101
+
+4. Dépôts divers – Chargements et déchargements de véhicules
+
 1 Le long des routes publiques, les dépôts divers et amas de matériaux sont
+
 interdits à moins de 5 mètres de la chaussée.
-2 En aucun cas, ils ne doivent masquer la vue dans les courbes et
+
+28
+
+Routes – L
+
+741.1
+
+2
+
+En aucun cas, ils ne doivent masquer la vue dans les courbes et
 raccordements de routes. Ils sont étayés de manière qu’ils ne s’effondrent
 pas.
 3 Il est interdit d’utiliser la chaussée pour charger ou décharger des
@@ -1201,17 +1319,9 @@ doivent être aménagées partout où la sécurité du trafic l’exige.
 2 La distribution de l’essence de part et d’autre de la chaussée, au moyen
 d’installations appropriées et normalement desservies, peut être imposée si
 la sécurité l’exige.
-1
-
-27
-
-Routes – L
-
-741.1
-
 3 La Direction détermine les tronçons où des stations-service peuvent être
-
 édifiées le long des routes cantonales. ...
+1
 
 Art. 103 6. Modification du terrain
 Les propriétaires ne peuvent apporter aux terrains voisins de la route
@@ -1231,6 +1341,13 @@ ou par un tiers, ou s’il menace de se produire par leur fait, ceux-ci sont
 tenus d’exécuter les travaux nécessaires. En cas d’urgence ou de carence
 du responsable, l’Etat, respectivement la commune, agit d’office aux frais
 de ce dernier.
+
+29
+
+741.1
+
+Routes – L
+
 Art. 106 Fouilles, carrières, remblais
 1 Il est interdit d’ouvrir des carrières et gravières, de faire des fouilles,
 remblais, excavations et autres travaux similaires à proximité des routes
@@ -1245,17 +1362,15 @@ Les excavations souterraines ne peuvent être ouvertes et poursuivies à
 moins de 50 mètres de distance horizontale de l’axe de la route sans
 autorisation de la Direction ou du conseil communal selon qu’il s’agit
 d’une route cantonale ou communale.
-28
-
-Routes – L
-
-741.1
-
 Art. 108 Panneaux-réclames
 La publicité aux abords des routes est régie par la législation spéciale.
 C. Ecoulement des eaux
-Art. 109 I. Eaux provenant de fonds voisins
+Art. 109
+
+I. Eaux provenant de fonds voisins
+
 1 Il est interdit de diriger ou de déverser de l’eau ou tout autre liquide sur
+
 les routes.
 2 L’eau des toits ne doit pas s’écouler sur les routes, elle doit être recueillie
 dans des chéneaux et évacuée de façon à ne pas endommager la voie
@@ -1269,6 +1384,12 @@ Art. 111 Modification de l’écoulement des eaux
 Le propriétaire d’un fonds qui modifie par des travaux l’écoulement des
 eaux, est tenu de prendre à ses frais les mesures nécessaires pour que l’eau
 s’écoule sans dommage pour la route.
+30
+
+741.1
+
+Routes – L
+
 Art. 112 II. Eaux provenant de la chaussée
 1 L’eau qui s’écoule de la chaussée doit être reçue par les fonds inférieurs,
 même si l’évacuation a lieu par des caniveaux, des saignées ou des
@@ -1280,19 +1401,16 @@ frais une conduite à travers le fonds inférieur.
 passage dans son terrain de canalisations évacuant l’eau de la route. A
 défaut d’entente, l’indemnité est fixée par le juge de l’expropriation.
 4 Les droits acquis et les conventions existantes demeurent réservés.
-
-29
-
-Routes – L
-
-741.1
-
 Art. 113 Entrave à l’écoulement des eaux
 Il est interdit d’obstruer ou de dégrader les saignées, rigoles et aqueducs
 destinés à recevoir et à évacuer les eaux de la route et des fonds supérieurs
 ou de même niveau.
-Art. 114 Obligation du propriétaire d’une canalisation publique
+Art. 114
+
+Obligation du propriétaire d’une canalisation publique
+
 1 Le propriétaire d’une canalisation publique est tenu de recevoir l’eau de
+
 la route lorsque cette canalisation le permet. Une contribution d’utilisation
 peut être perçue.
 2 ...
@@ -1310,6 +1428,12 @@ chaussée ni équidistantes dudit axe. Pour les fixer, il est notamment tenu
 compte des exigences de la sécurité du trafic et de celles de l’hygiène des
 habitations ainsi que des nécessités d’un élargissement éventuel de la route
 dans l’avenir.
+31
+
+741.1
+
+Routes – L
+
 Art. 116 Distance entre limites de construction
 1 La distance entre limites de construction est fixée comme suit dans les
 zones de l’ordre non contigu :
@@ -1319,28 +1443,28 @@ zones de l’ordre non contigu :
 – 24 m pour les routes à 2 voies de 3 m et 3,50 m
 – 30 m pour les routes à 3 et 4 voies de 3 m et à 2 voies de 3,50 m
 – 40 m pour routes à 3 et 4 voies de 3,50 m et à 2 voies de 7 m.
-30
-
-Routes – L
-
-741.1
-
 2 Selon les conditions locales, les limites de construction pour une route à
-
 2 voies de 2,50 m et 2,75 m peuvent être de 16 mètres ou de 20 mètres.
 Elles peuvent de même être de 20 mètres ou de 24 mètres pour une route à
 2 voies de 3 mètres et de 24 mètres ou de 30 mètres pour une route à 2
 voies de 3,50 m.
+Art. 117
 
-Art. 117 Exceptions
+Exceptions
+
 1 La distance entre les limites de construction peut être augmentée si les
+
 conditions locales et la sécurité du trafic l’exigent, notamment dans les
 carrefours et à leurs abords, et pour tenir compte, en outre, des surlargeurs
 et des présélections.
 2 Elle peut être réduite, notamment dans les localités et leurs abords
 immédiats, pour des raisons majeures et si l’intérêt général le permet.
-Art. 118 II. Distances non déterminées par des limites de construction
+Art. 118
+
+II. Distances non déterminées par des limites de construction
+
 1 Lorsqu’elle n’est pas déterminée par une limite de construction ou que
+
 les limites de construction fixées par un plan antérieur à la présente loi sont
 reconnues insuffisantes, la distance à observer le long des routes publiques
 pour les bâtiments, installations et autres ouvrages est déterminée par
@@ -1355,23 +1479,27 @@ constructions nouvelles
 analogie aux bâtiments existants non conformes et aux dérogations pour
 les constructions nouvelles dans la zone d’interdiction de construire fixée
 par les limites de construction ou les prescriptions sur les distances.
+32
+
+741.1
+
+Routes – L
+
 2 L’autorisation et la dérogation sont accordées par la Direction s’il s’agit
+
 de routes cantonales et par le conseil communal s’il s’agit de routes
 communales, de chemins publics de dévestiture ou de routes privées
 affectées à l’usage commun.
 3 Le conseil communal est seul compétent s’il s’agit de déroger à des
 prescriptions communales qui vont au-delà des prescriptions cantonales.
+Art. 120
 
-Art. 120 Reconstruction
+Reconstruction
+
 1 Lorsque les fondations d’un bâtiment démoli ou détruit se trouvent dans
+
 la zone d’interdiction de construire et que la dérogation ne peut être
 accordée pour construire sur les mêmes fondations, le propriétaire de la
-31
-
-Routes – L
-
-741.1
-
 route doit payer les frais de construction supplémentaires résultant du
 déplacement, à condition que les travaux soient entrepris dans les deux ans
 après la démolition ou la destruction et qu’ils soient poursuivis sans
@@ -1382,41 +1510,60 @@ Art. 121 Saillies sur la zone d’interdiction de construire
 Les dispositions de la législation sur les constructions sont applicables aux
 saillies sur la zone d’interdiction de construire.
 E. Accès privés
-Art. 122 Autorisation
+Art. 122
+
+Autorisation
+
 1 l’établissement de nouveaux accès à une route publique et la modification
+
 importante d’accès existants sont soumis à l’obligation du permis de
 construire prévue par la loi sur l’aménagement du territoire et les
 constructions.
 2 L’article 14 al. 3 est applicable.
-Art. 123 Conditions d’aménagement
+Art. 123
+
+Conditions d’aménagement
+
 1 Les accès doivent être construits et aménagés selon les exigences de la
+
 technique et les instructions de l’autorité de surveillance de la route et de la
 circulation, de telle sorte que leur emplacement et leur utilisation ne
 constituent ni un danger, ni une entrave à la circulation publique. Ils
 doivent être dotés de fondations suffisantes et, au besoin, d’un revêtement.
-2 Les frais de construction d’un accès, y compris ceux qui sont occasionnés
-par l’adaptation de la route, l’abaissement ou le renforcement du trottoir ou
-de l’accotement sont à la charge du propriétaire de l’accès.
-F. Entretien et suppression des installations
-Art. 124 Entretien
-1 Les murs, clôtures, arbres, ouvrages et autres installations en bordure de
-route doivent être convenablement entretenus.
-2 S’ils constituent un danger, leur propriétaire ou le tiers responsable doit
-prendre immédiatement les mesures propres à garantir la sécurité de la
-route.
-32
+
+33
 
 741.1
 
 Routes – L
 
+2 Les frais de construction d’un accès, y compris ceux qui sont occasionnés
+
+par l’adaptation de la route, l’abaissement ou le renforcement du trottoir ou
+de l’accotement sont à la charge du propriétaire de l’accès.
+F. Entretien et suppression des installations
+Art. 124
+
+Entretien
+
+1 Les murs, clôtures, arbres, ouvrages et autres installations en bordure de
+
+route doivent être convenablement entretenus.
+2 S’ils constituent un danger, leur propriétaire ou le tiers responsable doit
+
+prendre immédiatement les mesures propres à garantir la sécurité de la
+route.
 Art. 125
 ...
 
 Carence du propriétaire
 
-Art. 126 Indemnisation
+Art. 126
+
+Indemnisation
+
 1 Les installations, plantations et autres objets existants ne peuvent être
+
 supprimés, en application de l’article 93 al. 3, que moyennant versement
 d’une indemnité équitable s’ils sont au bénéfice d’un droit acquis.
 2 A défaut d’entente, celle-ci est fixée par le juge de l’expropriation.
@@ -1424,6 +1571,7 @@ CHAPITRE Vbis
 Exécution des mesures
 Art. 126a Exécution par substitution
 1 Si, après avoir été mis en demeure, le propriétaire ou le tiers responsable
+
 ne satisfait pas aux obligations découlant des articles 93 et suivants,
 l’autorité qui a pris la décision fait exécuter les travaux nécessaires et
 enlever, à leurs frais, les objets en cause.
@@ -1431,6 +1579,13 @@ enlever, à leurs frais, les objets en cause.
 besoin, l’exécution des mesures prévues à l’article 14 al. 3.
 3 En cas d’urgence, l’autorité prend immédiatement les mesures qui
 s’imposent.
+
+34
+
+741.1
+
+Routes – L
+
 Art. 126b Fixation et recouvrement des frais
 1 La fixation des frais d’exécution des mesures prises en application des
 articles 14 al. 3, 23 al. 2, 80 al. 1, 82, 83a al. 5 et 126a fait l’objet d’une
@@ -1444,34 +1599,25 @@ Art. 127 Conseil d’Etat
 Le Conseil d’Etat exerce la haute surveillance sur les routes publiques du
 canton, sous réserve des compétences dévolues à la Confédération, en
 particulier :
-33
-
-Routes – L
-
-a)
-b)
-c)
-d)
-e)
-
-741.1
-
-il édicte le règlement cantonal d’exécution ;
-...
-...
-il exerce les compétences qui lui sont attribuées par la présente loi ;
-il veille à la coordination des travaux de construction de routes
+a) il édicte le règlement cantonal d’exécution ;
+b) ...
+c) ...
+d) il exerce les compétences qui lui sont attribuées par la présente loi ;
+e) il veille à la coordination des travaux de construction de routes
 cantonales et communales.
+Art. 128
 
-Art. 128 Direction
+Direction
+
 1 La Direction 1) est autorité de surveillance des routes publiques du canton.
 2 Elle exerce ses attributions par l’intermédiaire du Service des ponts et
+
 chaussées.
 1) Actuellement :
 
-constructions.
-
 Direction de l’aménagement, de l’environnement et des
+
+constructions.
 
 Art. 129 Préfet
 1 Le préfet exerce les attributions qui lui sont dévolues par la présente loi
@@ -1479,6 +1625,13 @@ et les tâches qui lui sont confiées par le Conseil d’Etat.
 2 En particulier, il coordonne, d’office ou sur requête, les initiatives prises
 par les communes pour améliorer le réseau des communications.
 3 ...
+
+35
+
+Routes – L
+
+741.1
+
 Art. 130 Conseil communal
 1 Sous réserve des attributions de la Direction, le conseil communal est
 autorité de surveillance des routes communales et des routes privées
@@ -1493,13 +1646,6 @@ Les organes de police de l’Etat et des communes et le personnel de l’Etat
 et des communes chargé de la surveillance et de l’entretien des routes
 dénoncent toute contravention aux dispositions de la présente loi qui
 parvient à leur connaissance.
-
-34
-
-Routes – L
-
-741.1
-
 Art. 132 Circulation et signalisation
 La circulation et la signalisation routière sont régies par la législation
 fédérale et cantonale en la matière.
@@ -1513,27 +1659,33 @@ administrative.
 CHAPITRE VII
 Dispositions pénales
 Art. 133 Contraventions
-1 Celui qui contrevient aux prescriptions de la présente loi ou à ses
+Celui qui contrevient aux prescriptions de la présente loi ou à ses
 dispositions d’exécution sera puni d’une amende de 500 à 10 000 francs.
 2 L’instigateur ou le complice est punissable comme l’auteur de
 l’infraction.
-3…
-Art. 134 Procédure
-1 L’amende est prononcée par le préfet selon la procédure de l’ordonnance
-pénale.
-2 ...
-3 ...
-4 ...
-5…
-6 L’obligation civile du contrevenant de rétablir la situation à ses frais
-subsiste, nonobstant la condamnation pénale.
 
-35
+1
+
+36
 
 741.1
 
 Routes – L
+3…
 
+Art. 134
+
+Procédure
+
+1 L’amende est prononcée par le préfet selon la procédure de l’ordonnance
+
+pénale.
+2…
+3…
+4…
+5…
+6 L’obligation civile du contrevenant de rétablir la situation à ses frais
+subsiste, nonobstant la condamnation pénale.
 Art. 135 Attribution de l’amende
 Le produit des amendes est versé dans la caisse de l’Etat, respectivement
 dans la caisse de la commune intéressée lorsque l’infraction se rapporte à
@@ -1541,15 +1693,33 @@ une route communale.
 CHAPITRE VIII
 Dispositions finales et transitoires
 Art. 136
-...
 
-Modifications de la LACCS
+Passages à niveau
+a) Principes
+1 L’Etat peut contribuer aux frais de suppression de passages à niveau
+dangereux ou d’amélioration de leur sécurité pour la période 2008 à 2014.
+2 Un passage à niveau est réputé dangereux lorsque le temps de visibilité
+est inférieur à douze secondes avant le passage du train.
+Art. 137 b) Subventions
+Des subventions peuvent être octroyées aux propriétaires de routes
+publiques ou de routes privées affectées à l’usage commun, ainsi qu’aux
+compagnies de chemin de fer.
+2 Les subventions sont octroyées sous la forme de contributions non
+remboursables (art. 15 de la loi du 17 novembre 1999 sur les subventions).
+3 Elles sont fixées à 65 % des coûts effectifs ressortant du décompte final
+des travaux d’assainissement. Toutefois, les dépenses sont prises en
+compte jusqu’à concurrence de 120 000 francs.
+1
 
-Art. 137
-...
+37
 
-Complément à la loi sur les constructions
+Routes – L
 
+741.1
+
+4 Le Conseil d’Etat édicte les prescriptions relatives aux dépenses prises en
+
+compte et à la présentation du décompte final.
 Art. 138 Abrogation
 Dès l’entrée en vigueur de la présente loi, toutes les dispositions légales
 contraires sont abrogées, en particulier la loi sur les routes du 24 février
@@ -1559,4 +1729,4 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fi
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 15 avril 1968 (ACE 2.4.1968).
 
-36
+38
