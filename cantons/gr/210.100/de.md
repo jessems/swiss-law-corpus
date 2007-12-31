@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/49298/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ Art.
 3. Besondere Verfahrensvorschriften
 
 Bei Ehe-, eingetragenen Partnerschafts-, Vaterschafts- und Unterhaltssachen sowie bei der Anfechtung der Adoption
-(Art. 3 Ziff. 5-8 und Ziff. 13-18 dieses Gesetzes) stellt der Richter von Amtes wegen den Sachverhalt fest. Nötigenfalls
+(Art. 3 Ziff. 5–8 und Ziff. 13–18 dieses Gesetzes) stellt der Richter von Amtes wegen den Sachverhalt fest. Nötigenfalls
 dehnt er die Beweisaufnahme auch auf nicht behauptete Tatsachen aus und macht von allen zur Abklärung des
 Sachverhaltes erforderlichen Beweismitteln Gebrauch.
 Art.
@@ -221,21 +221,21 @@ Art.
 g) Rechtsmittel bei Wechsel zur Klage
 
 Die prozesserledigende Verfügung im Sinne von Artikel 5c dieses Gesetzes kann mit Rekurs gemäss Artikel 12 dieses
-Gesetzes beim Kantonsgerichtspräsidenten angefochten werden.
+Gesetzes beim Einzelrichter am Kantonsgericht angefochten werden.
 Art.
 
 5g 21
 
-h) bei um-fassender Einigung
+h) bei umfassender Einigung
 
 Prozesserledigende Sach- und Prozessentscheide des Bezirksgerichtspräsidenten können mit Rekurs gemäss Artikel 12
-dieses Gesetzes beim Kantonsgerichtspräsidenten angefochten werden.
+dieses Gesetzes beim Einzelrichter am Kantonsgericht angefochten werden.
 
 Art.
 
 5h 22
 
-i) bei Teil-einigung oder Scheidung auf Klage
+i) bei Teileinigung oder Scheidung auf Klage
 
 Prozesserledigende Sachurteile der Bezirksgerichte können mit Berufung gemäss Artikel 218 ff. ZPO 23 beim
 Kantonsgericht angefochten werden.
@@ -552,20 +552,20 @@ die Zustimmung zur Eintragung der Partnerschaft gemäss Artikel 7 Ziffer 1a dies
 Artikel 64 dieses Gesetzes an das Kantonsgericht ergriffen werden.
 Art.
 
-12
+12 48
 
 c) Weiterzug von Entscheiden des Bezirksgerichtspräsidenten und des Kreispräsidenten
 
 1 Die Entscheide des Bezirksgerichtspräsidenten und des Kreispräsidenten können, wenn im vorliegenden Gesetz nichts
 
-anderes angeordnet ist, innert zwanzig Tagen durch schriftlich begründeten Rekurs beim Kantonsgerichtspräsidenten
-angefochten werden.
-2 Der Kantonsgerichtspräsident kann dem Rekurs auf Antrag oder von Amtes wegen aufschiebende Wirkung erteilen,
+anderes angeordnet ist, innert zwanzig Tagen durch schriftlich begründeten Rekurs beim Einzelrichter am
+Kantonsgericht angefochten werden.
+2 Der Einzelrichter kann dem Rekurs auf Antrag oder von Amtes wegen aufschiebende Wirkung erteilen, von Amtes
 
-von Amtes wegen Erhebungen vornehmen und eine Parteiverhandlung durchführen.
+wegen Erhebungen vornehmen und eine Parteiverhandlung durchführen.
 3 Im übrigen gelten die Vorschriften der Zivilprozessordnung über die Beschwerde wegen Gesetzesverletzung (Art. 232
 
-ff. ZPO) 48 sinngemäss. Hingegen ist der Kantonsgerichtspräsident in der Beweiswürdigung frei.
+ff. ZPO) sinngemäss. Hingegen ist der Einzelrichter in der Beweiswürdigung frei.
 B.
 Art.
 
@@ -860,72 +860,64 @@ B.
 Stiftungen
 
 Art.
+1
 
 21
 
-I. Aufsichtsbehörden
+I. Aufsichts- und Umwandlungsbehörde 77
 
-1 Alle Stiftungen, mit Ausnahme der Familienstiftungen, sind der behördlichen Aufsicht unterstellt.
-2 Als Aufsichtsbehörde amtet:
+78 Das von der Regierung bezeichnete Amt ist Aufsichts- und Umwandlungsbehörde für die Stiftungen mit Sitz im
 
-1.
+Kanton Graubünden, mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen.
+2
 
-der Gemeindevorstand über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören;
+79 Dieses Amt:
 
-2.
+a)
 
-der Vorstand der Bürgergemeinde über Stiftungen, die nach ihrer Bestimmung der Bürgergemeinde angehören;
+beaufsichtigt die Stiftungen;
 
-3.
+b)
 
-77 der Kreisrat über Stiftungen, die nach ihrer Bestimmung mehreren Gemeinden desselben Kreises oder dem Kreis
+ändert auf Antrag Organisation und Zweck einer Stiftung;
 
-angehören;
-4.
+c)
+
+hebt eine Stiftung auf, wenn deren Zweck unerreichbar geworden ist;
+
+d)
+
+klagt auf Aufhebung einer Stiftung, wenn der Zweck der Stiftung widerrechtlich oder unsittlich geworden ist.
 
 3
 
-das von der Regierung bezeichnete Departement über Stiftungen, die nach ihrer Bestimmung Gemeinden
-verschiedener Kreise, mehreren Kreisen oder dem Kanton angehören, sowie über Stiftungen des öffentlichen
-Rechts.
-78 Die Regierung erlässt eine Verordnung betreffend die Aufsicht über die Stiftungen des privaten und des öffentlichen
+80 Die Regierung erlässt eine Verordnung betreffend die Aufsicht über die Stiftungen des privaten und des öffentlichen
 
-Rechts 79 ..
-4 ... 80
-
-21a 81
+Rechts 81 .
+4 ... 82
 
 Art.
 
-II. Aufsicht über Personalfürsor-gestiftungen
+21a 83
+
+II. Aufsicht über Personalfürsorgestiftungen
 
 Für Personalfürsorgestiftungen gelten die Interkantonale Vereinbarung über die Ostschweizer BVG- und
-Stiftungsaufsicht und das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
+Stiftungsaufsicht 84 und das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 85 .
 Art.
 
 22
 
-82 III. Aufsicht über die landeskirchlichen Stiftungen
+86 III. Aufsicht über die landeskirchlichen Stiftungen
 
 1 Die Aufsicht über die kirchlichen Stiftungen der Landeskirchen wird durch die landeskirchlichen Organe ausgeübt.
 2 Der Regierung steht die Oberaufsicht zu.
 
 Art.
 
-23
-
-83 IV. Kompetenzen der Aufsichtsbehörde
-
-1. Allgemeines
-1 Die Aufsichtsbehörde hat dafür zu sorgen, dass das Vermögen der ihr unterstellten Stiftung bestimmungsgemäss
-
-verwendet wird, die Stiftung gemäss der Stiftungsurkunde und den Reglementen organisiert bleibt und die Verwaltung
-ordnungsgemäss geführt wird.
-2 ....
+23 87
 
 Art.
-
-84
 
 24
 
@@ -940,7 +932,7 @@ Verweis;
 
 2.
 
-Busse bis 5000 Franken;
+Busse bis 5 000 Franken;
 
 3.
 
@@ -953,26 +945,27 @@ Amtsentsetzung.
 2 Die zivil- und strafrechtliche Verantwortlichkeit bleibt vorbehalten.
 3
 
-85 Das von der Regierung bezeichnete Departement kann in schwerwiegenden Fällen auf Antrag der Aufsichtsbehörde
+88 Das von der Regierung bezeichnete Amt setzt in schwerwiegenden Fällen einen Regierungskommissär ein.
 
-oder von Amtes wegen einen Regierungskommissär einsetzen.
 Art.
 
-25 86
+25 89
 
-87 V. Umwandlung einer Stiftung
-
-Das von der Regierung bezeichnete Departement ist als einzige Instanz zuständig zur Abänderung der Organisation und
-des Zweckes von Stiftungen des privaten und des öffentlichen Rechts sowie zur Abänderung oder Aufhebung von
-Auflagen oder Bedingungen, die den Stiftungszweck beeinträchtigen (Art. 85 und 86).
 Art.
 
-25a 88
+25a 90
 
-89 VI. Rechtsmittel
+1
 
-Verfügungen der Aufsichtsbehörde oder des von der Regierung bezeichneten Departementes können mit Berufung
-gemäss Artikel 64 an das Kantonsgericht weitergezogen werden.
+91 VI. Rechtsmittel
+
+92 Verfügungen der Aufsichts- und Umwandlungsbehörde können gestützt auf das Gesetz über die
+
+Verwaltungsrechtspflege 93 an das vorgesetzte Departement weitergezogen werden.
+2
+
+94 Entscheide des Departements können gestützt auf Artikel 64 an das Kantonsgericht weitergezogen werden.
+
 C.
 Art.
 
@@ -982,7 +975,8 @@ Allmendgenossenschaften und ähnliche Körperschaften
 I. Juristische Persönlichkeit
 
 Juristische Persönlichkeit ohne Eintragung in das Handelsregister besitzen: Allmend-, Alp-, Flur-, Wald-, Brunnen-,
-Wässerungsgenossenschaften und dergleichen (Art. 59 Abs. 3).
+Wässerungsgenossenschaften
+und dergleichen (Art. 59 Abs. 3).
 Art.
 
 27
@@ -1039,7 +1033,6 @@ VI. Verfügung über das Genossenschaftsgut und über die Teilrechte
 1 Wenn die Mitglieder der Genossenschaft am Genossenschaftsgute Teilrechte haben, steht ihnen das Recht zu, über
 
 diese frei zu verfügen. Die Statuten haben zu bestimmen, inwieweit Teilrechte in Bruchteile zerlegt werden können.
-
 2 Die Mitglieder können keine Teilung des Genossenschaftsgutes verlangen.
 3 Der Genossenschaft als solcher steht das Recht zu, über die Verwaltung und Benutzung sowie über die Veränderung,
 
@@ -1059,7 +1052,7 @@ Sie dürfen von Gesetzes wegen nicht in kleinere Bruchteile als einen Viertel ge
 der Eintragung ins Grundbuch. Die öffentliche Beurkundung ist nicht erforderlich.
 3
 
-90 Sind Teilrechte verpfändet, darf die Genossenschaft die Liegenschaft nur mit Bewilligung des für das
+95 Sind Teilrechte verpfändet, darf die Genossenschaft die Liegenschaft nur mit Bewilligung des für das
 
 Grundbuchwesen zuständigen Departementes verpfänden. Diese kann insbesondere erteilt werden, wenn die
 Verpfändung zur Durchführung von Meliorationen, wie Bodenverbesserungen, Erstellung und Verbesserung von
@@ -1067,10 +1060,10 @@ Gebäuden sowie von Wegen, erfolgt. Das Departement kann die Bewilligung an die 
 Amortisationsplanes knüpfen.
 4 Die Anlage und Führung besonderer Teilrechtsverzeichnisse, welche Bestandteil des Grundbuches sind, wird durch
 
-Verordnung 91 der Regierung geregelt.
+Verordnung 96 der Regierung geregelt.
 5
 
-92 Ob eine Genossenschaft unter diesen Artikel fällt, entscheidet im Streitfall das Departement als Aufsichtsbehörde
+97 Ob eine Genossenschaft unter diesen Artikel fällt, entscheidet im Streitfall das Departement als Aufsichtsbehörde
 
 über das Grundbuchwesen.
 Art.
@@ -1090,7 +1083,7 @@ Art.
 
 IX. Subsidiäres Recht
 
-Die Bestimmungen des ZGB 93 und OR 94 sind auf die Genossenschaften des kantonalen Rechtes subsidiär
+Die Bestimmungen des ZGB 98 und OR 99 sind auf die Genossenschaften des kantonalen Rechtes subsidiär
 anwendbar.
 Art.
 
@@ -1116,12 +1109,12 @@ Art.
 I. Adoption
 1. Aufgabe der Sozialdienste
 
-1 Das kantonale Sozialamt übt die Aufsicht über die Adoptivkindervermittlung aus (Art. 269c).
+1 ... 100
 2 Das kantonale Sozialamt oder der regionale Sozialdienst beziehungsweise, wo ein solcher besteht, der kommunale
 
 Sozialdienst erstatten der zuständigen Vormundschaftsbehörde und dem Bezirksgerichtsausschuss als
 vormundschaftlicher Aufsichtsbehörde die für die Adoption erforderlichen Berichte.
-3 Die näheren Ausführungsvorschriften werden von der Regierung durch Verordnung erlassen.
+3 ... 101
 
 Art.
 
@@ -1138,7 +1131,6 @@ Art.
 3. Rechtsmittel
 
 Der Entscheid kann durch Berufung gemäss Artikel 64 dieses Gesetzes an das Kantonsgericht weitergezogen werden.
-
 Art.
 
 39
@@ -1158,7 +1150,7 @@ Art.
 1 Die Wohnsitzgemeinde des unterhaltsberechtigten Kindes richtet Vorschüsse für dessen Unterhalt aus, wenn die Eltern
 
 ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2).
-2 Der Grosse Rat erlässt darüber eine Verordnung. 95
+2 Der Grosse Rat erlässt darüber eine Verordnung. 102
 
 Art.
 
@@ -1176,9 +1168,10 @@ anzuzeigen.
 3 Die Vormundschaftsbehörde, die Sozialdienste, die Gemeindevorstände und die Kantonspolizei sind verpflichtet,
 
 solche Anzeigen entgegenzunehmen und sie an die zuständige Behörde weiterzuleiten.
-4 Die Regierung erlässt die näheren Vorschriften zur eidgenössischen Pflegekinderverordnung 96 (Art. 316 Abs. 2) und
+4
 
-die Verordnung über die Zusammenarbeit in der Jugendhilfe (Art. 317).
+103 Die Regierung erlässt eine Verordnung über die Zusammenarbeit in der Jugendhilfe (Art. 317).
+
 B.
 Art.
 
@@ -1200,11 +1193,11 @@ Art.
 II. Vormundschaftsbehörde
 1. Wahl
 
-1 97 Der Kreisrat wählt für jeden Kreis auf eine Amtsdauer von vier Jahren eine Vormundschaftsbehörde, bestehend aus
+1 104 Der Kreisrat wählt für jeden Kreis auf eine Amtsdauer von vier Jahren eine Vormundschaftsbehörde, bestehend aus
 
 dem Präsidenten, dem Vizepräsidenten, einem oder drei Beisitzern und zwei oder vier Stellvertretern. Als Präsident ist
 nur wählbar, wer das 70. Altersjahr noch nicht erreicht hat.
-2 98 Die Kreisräte von zwei oder mehreren Kreisen können die Einsetzung einer gemeinsamen Vormundschaftsbehörde
+2 105 Die Kreisräte von zwei oder mehreren Kreisen können die Einsetzung einer gemeinsamen Vormundschaftsbehörde
 
 beschliessen. Diese Vereinbarung bedarf der Genehmigung des Kantonsgerichtes.
 3 Die Vormundschaftsbehörde wählt einen Aktuar und einen Kassier, die nicht Mitglieder dieser Behörde zu sein
@@ -1308,10 +1301,10 @@ Gebühren gedeckt werden.
 
 Vormundschaftswesen und zusätzlich von zehn bis fünfzig Prozent ihrer Aufwendungen für die Amtsvormundschaft
 bewilligen. Damit kann die Auflage des Zusammenschlusses zu einer Amtsvormundschaft verbunden werden. Die
-Voraussetzungen und das Mass der Beitragsleistungen werden durch eine Verordnung 99 der Regierung bestimmt.
+Voraussetzungen und das Mass der Beitragsleistungen werden durch eine Verordnung 106 der Regierung bestimmt.
 3
 
-100 Über die Zusicherung von Beiträgen, auf die kein gesetzlicher Anspruch besteht, entscheidet die Regierung
+107 Über die Zusicherung von Beiträgen, auf die kein gesetzlicher Anspruch besteht, entscheidet die Regierung
 
 endgültig.
 Art.
@@ -1335,7 +1328,7 @@ Art.
 
 IV. Amtsvormundschaft
 
-1 101 Der Kreisrat ist zuständig, die Stelle eines Amtsvormundes zu schaffen und dessen Besoldung festzulegen. Er
+1 108 Der Kreisrat ist zuständig, die Stelle eines Amtsvormundes zu schaffen und dessen Besoldung festzulegen. Er
 
 wählt auf Antrag der Vormundschaftsbehörde den Amtsvormund.
 2 Zwei oder mehrere Kreise können eine Amtsvormundschaft gemeinsam führen. Näheres regeln die beteiligten Kreise.
@@ -1402,17 +1395,17 @@ Vormundschaftsbehörde unmittelbar nach der Einweisung zu informieren.
 3 Für den Vollzug kann nötigenfalls polizeiliche Hilfe beansprucht werden.
 
 Art.
-1
 
 56
 
 c) Prüfungs- und Orientierungspflicht der Anstalt
 
-102 Die Anstalts- bzw. Klinikleitung unterrichtet jeden Eintretenden sofort und schriftlich darüber, dass er bei
-
+109 Die Anstalts- bzw. Klinikleitung unterrichtet jeden Eintretenden sofort und schriftlich darüber, dass er bei
 Zurückbehaltung oder bei Abweisung eines Entlassungsgesuches den Richter anrufen kann. Ist die Orientierung des
 Betroffenen nicht möglich, erfolgt sie gegenüber dem Vormund, dem Inhaber der elterlichen Sorge oder gegenüber der
 in der Einweisungsverfügung genannten Person.
+1
+
 2 Die Klinikleitung prüft bei jeder Einweisung umgehend, ob die Voraussetzungen der fürsorgerischen
 
 Freiheitsentziehung oder einer vorläufigen Einweisung gegeben sind. Trifft dies nicht zu, entlässt sie den Betroffenen
@@ -1446,10 +1439,11 @@ b) Rechtsvertretung und Parteikosten
 1 Der Betroffene kann sich durch eine handlungsfähige Person eigener Wahl mit gutem Leumund vertreten lassen.
 2 Nötigenfalls kann ein unentgeltlicher Rechtsbeistand ernannt werden. Voraussetzung, Bestellung und Kostenfolge
 
-richten sich nach den Bestimmungen der Zivilprozessordnung. 103
+richten sich nach den Bestimmungen der Zivilprozessordnung. 110
 3 Vormundschaftsbehörden können den Betroffenen eine Parteientschädigung zusprechen für Kosten und Auslagen, die
 
 in unmittelbarem Zusammenhang mit dem Verfahren entstanden sind.
+
 4 Die Bestimmungen dieses Artikels gelten für die Verfahren vor allen Instanzen. Die Rechtsmittelinstanzen können
 
 Kosten und Parteientschädigung den Vorinstanzen überbinden.
@@ -1542,8 +1536,12 @@ schriftlich und unter Beilage des angefochtenen Entscheides innert 20 Tagen beim
 Berufungsschrift ist mit kurzer Begründung anzugeben, welche Punkte angefochten und welche Änderungen beantragt
 werden.
 2 Neue Tatsachen und Beweismittel sind zulässig.
-3 Der Kantonsgerichtspräsident kann der Berufung auf Gesuch oder von Amtes wegen aufschiebende Wirkung erteilen.
-4 Im übrigen gelten sinngemäss die Bestimmungen über die Berufung gemäss Artikel 218 ff. ZPO. 104
+
+3
+
+111 Der Vorsitzende kann der Berufung auf Gesuch oder von Amtes wegen aufschiebende Wirkung erteilen.
+
+4 Im übrigen gelten sinngemäss die Bestimmungen über die Berufung gemäss Artikel 218 ff. ZPO. 112
 
 Art.
 
@@ -1590,7 +1588,7 @@ Art.
 V. Ausführungsbestimmungen
 
 Die Regierung erlässt die für die Aufsicht über das Vormundschaftswesen notwendigen Ausführungsbestimmungen und
-setzt durch Verordnung 105 die Entschädigungen und Gebühren fest.
+setzt durch Verordnung 113 die Entschädigungen und Gebühren fest.
 
 3.
 
@@ -1747,7 +1745,6 @@ Notar aufgenommen.
 2 Das Inventar soll in einem möglichst vollständigen Verzeichnis die Vermögenswerte und die Schulden des Erblassers
 
 enthalten sowie die Bücher und Urkunden aufführen, die Aufschluss über die Erbschaft geben können.
-
 3 Die Aktiven und Passiven können geschätzt werden, wobei Sachverständige beigezogen werden können.
 4 Die im Sicherungsinventar enthaltenen Angaben sind für die Erbteilung nicht endgültig.
 
@@ -1837,7 +1834,7 @@ Art.
 
 III. Gebührentarif
 
-Die Regierung regelt durch Verordnung 106 die Gebühren für amtliche Mitwirkungen in Erbschaftssachen.
+Die Regierung regelt durch Verordnung 114 die Gebühren für amtliche Mitwirkungen in Erbschaftssachen.
 Art.
 
 83
@@ -1848,11 +1845,9 @@ IV. Erbschaftsverwalter und Willensvollstrecker
 2 Der Erbschaftsverwalter ist verpflichtet, die Beendigung seiner Tätigkeit dem Kreispräsidenten mitzuteilen.
 
 C.
-
-Teilung der Erbschaft
-
 Art.
 
+Teilung der Erbschaft
 84
 
 I. Anrechnungswert von Grundstücken
@@ -1875,7 +1870,7 @@ abzuklären.
 2 Er kann insbesondere die Parteien zu weiteren schriftlichen oder mündlichen Vernehmlassungen über bestimmte
 
 Fragen anhalten und einer Partei den Beweis für bestimmte, von ihr aufgestellte Behauptungen auferlegen, soweit das
-Zivilgesetzbuch 107 nicht abweichende Vorschriften über die Beweislastverteilung enthält.
+Zivilgesetzbuch 115 nicht abweichende Vorschriften über die Beweislastverteilung enthält.
 3 Das Gericht kann auf Antrag oder von Amtes wegen weitere Beweiserhebungen anordnen.
 4 Über die Zuteilung der Kosten entscheidet der Richter nach freiem Ermessen.
 
@@ -1963,8 +1958,7 @@ Bundesrecht keine andere Regelung vorsieht, in kleinere Parzellen als 12 Aren is
 
 Regelungen vorsieht, nicht unter dieses Zerstückelungsverbot.
 3 Im Güterzusammenlegungsverfahren zugeteilte Grundstücke dürfen nicht wieder aufgeteilt werden.
-
-4 Das Departement des Innern und der Volkswirtschaft 108 kann Ausnahmen bewilligen, wenn wichtige Gründe
+4 Das Departement des Innern und der Volkswirtschaft 116 kann Ausnahmen bewilligen, wenn wichtige Gründe
 
 vorliegen. Für die Bewilligung zur Teilung von Wald ist das Bau-, Verkehrs- und Forstdepartement zuständig.
 5 Kauf-, Tausch- und Teilungsverträge sowie Parzellierungsanträge, welche dem Zerstückelungsverbot widersprechen,
@@ -1976,31 +1970,31 @@ Nachbarrecht
 
 Art.
 
-89 109
+89 117
 
 Art.
 
-90 110
+90 118
 
 Art.
 
-91 111
+91 119
 
 Art.
 
-92 112
+92 120
 
 Art.
 
-93 113
+93 121
 
 Art.
 
-94 114
+94 122
 
 Art.
 
-95 115
+95 123
 
 Art.
 
@@ -2070,7 +2064,6 @@ kommen.
 
 Dieser beträgt in der Regel die Hälfte der Erstellungskosten, kann aber bei geringerer Beanspruchung der Mauer
 entsprechend reduziert werden. Die Mauer geht dadurch ins Miteigentum der beiden Nachbarn über.
-
 4 Schon bestehende Brandmauern kann der Nachbar für seinen Bau mitbenutzen, wenn sie an der Grenze stehen.
 
 Ausser dem Beitrag an die Erstellungskosten hat er die Hälfte des Wertes des Bodenstreifens, auf dem die Mauer steht,
@@ -2084,6 +2077,7 @@ Art.
 1 Jeder der beiden Miteigentümer hat das Recht, die Brandmauer in den Schranken des Gesetzes auf eigene Kosten zu
 
 erhöhen oder tiefer in den Boden hinunterzuführen. Baut der Nachbar an das neue erstellte Mauerwerk an, hat er den
+
 entsprechenden Kostenbeitrag gemäss Artikel 98 Absatz 3 dieses Gesetzes zu bezahlen.
 2 Wenn ein Neu- oder Umbau dies verlangt, ist der Bauende berechtigt, die bestehende Brandmauer abzutragen und
 
@@ -2098,15 +2092,15 @@ eingelassen werden, die weiter als bis auf 5 cm an die Mittellinie der Mauer her
 4 Im übrigen ist für die Unterhaltspflicht gemeinschaftlicher Brandmauern Artikel 698 massgebend.
 
 Art.
-1
 
 100
 
 X. Stützmauern
 
-116 Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem Eigentümer des Grundstücks, auf welchem sie
-
+124 Stützmauern zur Erhaltung des gewachsenen Bodens gehören dem Eigentümer des Grundstücks, auf welchem sie
 errichtet worden sind, und sind von ihm zu unterhalten.
+1
+
 2 Ist eine Stützmauer auf der Grenze errichtet worden, gilt sie als Bestandteil des Grundstückes, dessen Eigentümer sie
 
 erstellt hat, sofern nicht eine andere Regelung getroffen wurde. Kann weder nachgewiesen noch mit Sicherheit aus der
@@ -2126,8 +2120,8 @@ Art.
 
 XI. Einfriedung
 
-1 … 117
-2 … 118
+1 … 125
+2 … 126
 3 Einfriedungen sowie Bäume auf der Grenze zweier Grundstücke sind im Zweifel als Miteigentum der beiden
 
 Grundeigentümer anzusehen.
@@ -2163,7 +2157,6 @@ Art.
 XIV. Tret- und Streckrecht
 
 1 Wer Boden als Ackerland bewirtschaftet, hat das Tret- und Streckrecht.
-
 2 Das Tretrecht gestattet dem Berechtigten, beim Pflügen auf der Längsseite seines Ackers mit der Hälfte des
 
 Gespannes und des Fahrzeuges auf dem anstossenden Grundstück zu fahren.
@@ -2238,7 +2231,7 @@ Art.
 
 109
 
-II. Privatrecht-liches Ver-marchungsverfahren
+II. Privatrechtliches Vermarchungsverfahren
 
 1 Jeder Grundeigentümer ist verpflichtet, auf das Begehren seines Nachbarn zur Festsetzung einer ungewissen Grenze
 
@@ -2271,17 +2264,17 @@ IV. Natur- und Heimatschutz
 
 Heilquellen sowie zur Erhaltung von Kulturdenkmälern (Orts- und Strassenbildern, Baugruppen, Baudenkmälern sowie
 historischen Wegen und Stätten) und zur Bewahrung beweglicher Kulturgüter erlässt der Kanton die nötigen
-Vorschriften. Zuständig ist hiefür, abgesehen von den beiden folgenden Ausnahmen, der Grosse Rat. 119
+Vorschriften. Zuständig ist hiefür, abgesehen von den beiden folgenden Ausnahmen, der Grosse Rat. 127
 2 Die Regierung kann durch Verordnung die Veräusserung und die Ausfuhr von Gegenständen besonderer
 
 naturwissenschaftlicher, historischer oder kulturgeschichtlicher Bedeutung von Kunstgegenständen und historischem
 Schriftgut untersagen. Sie kann darin das Recht des Vorkaufs und der Enteignung zugunsten des Kantons, von
 Gemeinden und von Korporationen des öffentlichen Rechts vorsehen und ordnen.
-3 Die Regierung kann auf dem Verordnungswege 120 die Verwaltung öffentlicher Archive regeln. Sie ist befugt,
+3 Die Regierung kann auf dem Verordnungswege 128 die Verwaltung öffentlicher Archive regeln. Sie ist befugt,
 
 Massnahmen zu ergreifen, um die Archive von Gemeinden, Korporationen und öffentlich-rechtlichen Institutionen der
 Forschung zugänglich zu machen.
-4 Für Enteignungen und enteignungsähnliche Eigentumsbeschränkungen gilt das kantonale Enteignungsgesetz. 121
+4 Für Enteignungen und enteignungsähnliche Eigentumsbeschränkungen gilt das kantonale Enteignungsgesetz. 129
 
 E.
 Art.
@@ -2364,6 +2357,7 @@ I. Durch Korrektion gewonnener Boden
 
 Der Boden, der durch eine Gewässerkorrektion gewonnen worden ist, fällt in das Eigentum desjenigen Gemeinwesens,
 das die Korrektion durchgeführt hat (Art. 659).
+
 Art.
 
 117
@@ -2446,7 +2440,7 @@ Art.
 1 Der Belastete ist berechtigt, das Weidrecht gegen volle Entschädigung abzulösen.
 2 Vorbehalten bleiben die Bestimmungen der Forstgesetzgebung betreffend Ablösung aus forstpolizeilichen
 
-Gründen. 122
+Gründen. 130
 Art.
 
 124
@@ -2456,7 +2450,6 @@ Art.
 1 Wenn eine Gemeinde oder Genossenschaft auf Boden einer anderen Gemeinde oder Genossenschaft ein Weidrecht
 
 hat, ist die berechtigte Korporation nur dann verpflichtet, die Ablösung zu dulden, wenn ihr ein dem Weidrecht
-
 entsprechender Teil der belasteten Liegenschaft zu Eigentum abgetreten wird.
 2 Denselben Anspruch haben auch private Alpeigentümer, welche für ihr Vieh einer Schneeflucht bedürfen.
 
@@ -2480,7 +2473,7 @@ Art.
 1 Der Belastete ist berechtigt, Beholzungsrechte abzulösen, indem er nach Wahl des Berechtigten diesem den
 
 entsprechenden Wertbetrag zahlt oder ihm einen Teil des belasteten Waldes zu Eigentum abtritt.
-2 Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 123
+2 Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 131
 
 Art.
 
@@ -2488,7 +2481,7 @@ Art.
 
 III. Waldstreuerecht
 
-1 Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden. 124
+1 Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden. 132
 2 Für die Ablösung dieser Berechtigung ist Artikel 126 dieses Gesetzes sinngemäss anwendbar.
 
 Art.
@@ -2514,7 +2507,7 @@ von der Teilnahme an der Atzung mit dem Teil ihres Viehs ausgeschlossen werden, 
 erfolgten Verminderung des der Atzung unterliegenden Bodens entspricht.
 5
 
-125 In Gemeinden, in denen die Gemeinatzung dem allgemeinen Wohl dient, kann sie mit Bewilligung der Regierung
+133 In Gemeinden, in denen die Gemeinatzung dem allgemeinen Wohl dient, kann sie mit Bewilligung der Regierung
 
 eingeführt werden, wenn und soweit sie nicht durch Loskauf aufgehoben oder abgelöst worden ist. Der Entscheid der
 Regierung ist endgültig. Die Einführung kann nur mit Zustimmung von zwei Dritteln sämtlicher Grundeigentümer, welche
@@ -2527,7 +2520,7 @@ Grundpfandrecht
 
 I. Einseitige Ablösung
 
-Die Vorschriften des ZGB 126 betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind
+Die Vorschriften des ZGB 134 betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind
 anwendbar.
 Art.
 
@@ -2540,7 +2533,7 @@ II. Gesetzliches Pfandrecht
 
 wenn das kantonale Recht es vorsieht. Das Pfandrecht geht nur in den im Gesetz genannten Fällen den anderen
 Pfandrechten vor.
-2 127 Pfandrechte, die allen anderen vorgehen, haben unter sich den gleichen Rang. Die übrigen gesetzlichen
+2 135 Pfandrechte, die allen anderen vorgehen, haben unter sich den gleichen Rang. Die übrigen gesetzlichen
 
 Pfandrechte erhalten den Rang nach Massgabe ihrer Entstehung.
 Art.
@@ -2554,22 +2547,22 @@ Art.
 1.
 
 für die auf die Grundstücke entfallenden Wertzuwachs-, Handänderungs- und Liegenschaftssteuern von Kanton,
-
 Gemeinden und übrigen öffentlich-rechtlichen Körperschaften;
+
 2.
 
-128 für die Kosten der Ersatzvornahme der Gemeinde und des Kantons gemäss Artikel 73 Absatz 3, Artikel 79
+136 für die Kosten der Ersatzvornahme der Gemeinde und des Kantons gemäss Artikel 73 Absatz 3, Artikel 79
 
-Absatz 4, Artikel 84 Absatz 3 und Artikel 94 Absatz 3 des kantonalen Raumplanungsgesetzes 129 .
+Absatz 4, Artikel 84 Absatz 3 und Artikel 94 Absatz 3 des kantonalen Raumplanungsgesetzes 137 .
 2 Ein allen anderen Pfandrechten vorgehendes Pfandrecht besteht:
 
 1.
 
-130 für die vom Grundeigentümer geschuldeten Prämien der Gebäudeversicherungsanstalt;
+138 für die vom Grundeigentümer geschuldeten Prämien der Gebäudeversicherungsanstalt;
 
 2.
 
-131 für die auf Liegenschaften und Gebäulichkeiten entfallenden Beiträge an öffentliche Unternehmungen
+139 für die auf Liegenschaften und Gebäulichkeiten entfallenden Beiträge an öffentliche Unternehmungen
 
 (Flusskorrektionen, Wildbachverbauungen, Verkehrsanlagen, Wasserversorgungen, Kanalisationen, elektrische
 Anlagen, Quartierplanungen, Baulandumlegungen und dergleichen), unter Ausschluss der wiederkehrenden
@@ -2577,7 +2570,7 @@ Benutzungsgebühren;
 3.
 Art.
 
-für die vom Grundeigentümer geschuldeten Beiträge gemäss Artikel 33 des Meliorationsgesetzes. 132
+für die vom Grundeigentümer geschuldeten Beiträge gemäss Artikel 33 des Meliorationsgesetzes. 140
 132
 
 3. Entstehung und Dauer
@@ -2629,7 +2622,7 @@ sich der Berechtigte, die Löschung ganz oder teilweise zu bewilligen, so hat er
 rekursfähige Verfügung zu erlassen.
 Art.
 
-135 133
+135 141
 
 I.
 
@@ -2641,13 +2634,12 @@ Art.
 
 I. Vollziehungs- und Ausführungsverordnung
 
-1 Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehverpfändung, 134 in der die Kreise und
+1 Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehverpfändung, 142 in der die Kreise und
 
 Beamten bezeichnet werden.
 2 Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des Pfandleihe- und
 
-Trödlergewerbes. 135
-
+Trödlergewerbes. 143
 K.
 Art.
 
@@ -2659,12 +2651,13 @@ I. Grundbuchkreise
 1 Jede Gemeinde bildet einen Grundbuchkreis, doch können sich zwei oder mehrere Gemeinden mit Zustimmung der
 
 Regierung zur Bildung eines Grundbuchkreises zusammenschliessen.
+
 2 Die Regierung ist befugt, nach den Bedürfnissen der Grundbuchführung mehrere Gemeinden zu einem
 
 Grundbuchkreis zu vereinigen.
 3
 
-136 Die Entscheide der Regierung gemäss den Absätzen 1 und 2 sind endgültig.
+144 Die Entscheide der Regierung gemäss den Absätzen 1 und 2 sind endgültig.
 
 Art.
 
@@ -2675,31 +2668,32 @@ II. Grundbuchverwalter
 1 Der Grundbuchverwalter und die erforderlichen Stellvertreter werden durch den Grundbuchkreis auf eine Amtsdauer
 
 von sechs Jahren gewählt.
-137 Wählbar als Grundbuchverwalter sind nur Personen, welche im Besitze eines von der Regierung ausgestellten
-oder anerkannten Fähigkeitsausweises sind. In begründeten Fällen kann sie Ausnahmen bewilligen. Der Entscheid der
-Regierung ist endgültig.
 2
 
+145 Wählbar als Grundbuchverwalter sind nur Personen, welche im Besitze eines von der Regierung ausgestellten
+
+oder anerkannten Fähigkeitsausweises sind. In begründeten Fällen kann sie Ausnahmen bewilligen. Der Entscheid der
+Regierung ist endgültig.
 Art.
 
-139 138
+139 146
 
 III. Aufsicht
 
-1 Die Aufsicht über das Grundbuchwesen steht dem von der Regierung bezeichneten Departement zu. 139
+1 Die Aufsicht über das Grundbuchwesen steht dem von der Regierung bezeichneten Departement zu. 147
 2 Die Aufsichtsbehörde unterstellt die Geschäftsführung der Grundbuchämter einer regelmässigen Inspektion, trifft die
 
 geeigneten Massnahmen zur Verhinderung und Beseitigung von unzweckmässigen oder ordnungswidrigen Zuständen
 und ahndet Amtspflichtsverletzungen der Beamten und Angestellten des Grundbuchamtes.
 Art.
 
-139a 140
+139a 148
 
 IV. Grundbuchbeschwerde
 
 1 Gegen Verfügungen des Grundbuchverwalters und seine Amtsführung ist die Grundbuchbeschwerde gemäss Artikel
 
-956 Absatz 2 ZGB 141 an die Aufsichtsbehörde gegeben.
+956 Absatz 2 ZGB 149 an die Aufsichtsbehörde gegeben.
 2 Der Entscheid der Aufsichtsbehörde kann mit Grundbuchbeschwerde innert 30 Tagen an das Kantonsgericht
 
 weitergezogen werden. Das Verfahren richtet sich nach Artikel 64.
@@ -2710,7 +2704,7 @@ Art.
 V. Gebühren
 
 Die Regierung ist befugt, auf dem Verordnungswege die Gebühren für die Eintragungen in das Grundbuch und für die
-damit verbundenen Vermessungsarbeiten festzusetzen. 142 Die Grundbuchgebühren fallen dem Grundbuchkreis zu.
+damit verbundenen Vermessungsarbeiten festzusetzen. 150 Die Grundbuchgebühren fallen dem Grundbuchkreis zu.
 Art.
 
 141
@@ -2720,17 +2714,18 @@ VI. Grundbuchanlage
 1 Die Grundbuchanlage erfolgt nach politischen Gemeinden, auch wenn der Grundbuchkreis mehrere Gemeinden
 
 umfasst.
-143 Die Regierung ist befugt anzuordnen, in welcher Reihenfolge und innert welcher Frist die einzelnen Gemeinden die
-Vermessung durchzuführen und das Grundbuch einzurichten haben. Entscheide der Regierung sind endgültig.
 2
 
+151 Die Regierung ist befugt anzuordnen, in welcher Reihenfolge und innert welcher Frist die einzelnen Gemeinden die
+
+Vermessung durchzuführen und das Grundbuch einzurichten haben. Entscheide der Regierung sind endgültig.
 Art.
 
 142
 
 VII. Verantwortlichkeit
 
-Die zivilrechtliche Haftung richtet sich nach Artikel 955 Absätze 1 und 2. 144
+Die zivilrechtliche Haftung richtet sich nach Artikel 955 Absätze 1 und 2. 152
 Art.
 
 143
@@ -2753,7 +2748,7 @@ Art.
 
 I. Amtliche Leitung
 
-1 145 Die öffentliche Versteigerung muss vom Kreispräsidenten oder von einem von ihm bezeichneten Kreisbeamten
+1 153 Die öffentliche Versteigerung muss vom Kreispräsidenten oder von einem von ihm bezeichneten Kreisbeamten
 
 geleitet werden.
 2 Der Leiter der Versteigerung bestellt einen Kreis- oder Gemeindebeamten oder eine andere geeignete Person als
@@ -2767,6 +2762,7 @@ II. Bekanntmachung
 
 Eine öffentliche Versteigerung ist, dringliche Fälle vorbehalten, wenigstens acht Tage vor ihrer Abhaltung in geeigneter
 Weise bekanntzumachen.
+
 Art.
 
 146
@@ -2874,7 +2870,6 @@ I. Eheliches Güterrecht
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt. Es führt die Verzeichnisse betreffend die
 Beibehaltung der Güterverbindung gemäss Artikel 9e Absatz 1 SchlT und die Unterstellung unter das neue Recht
-
 gemäss Artikel 10b Absatz 1 SchlT.
 Art.
 
@@ -2885,6 +2880,7 @@ Art.
 Die neuen Gläubiger eines Ehegatten, der nach Inkrafttreten des neuen Eherechtes vom 5. Oktober 1984 unter dem
 Güterstand der Güterverbindung lebt, können beim Bezirksgerichtspräsidenten die Anordnung der Gütertrennung
 verlangen, wenn sie bei der gegen den Ehegatten durchgeführten Betreibung auf Pfändung zu Verlust gekommen sind
+
 (Art. 115 und 149 SchKG).
 Art.
 
@@ -2944,8 +2940,7 @@ Art.
 157
 
 3. Grundbuchwirkung
-a) gemäss
-Art. 46 SchlT
+a) gemäss Art. 46 SchlT
 
 In Gemeinden, deren bisherige Formvorschriften mit oder ohne Ergänzung durch den Bundesrat im Sinne von Artikel 46
 SchlT als genügend erklärt werden, kommt diesen Formen volle Grundbuchwirkung zu.
@@ -2953,8 +2948,7 @@ Art.
 
 158
 
-b) gemäss
-Art. 48 SchlT
+b) gemäss Art. 48 SchlT
 
 Solange in einer Gemeinde weder das Grundbuch gemäss Artikel 155 oder 156 dieses Gesetzes eingerichtet noch ein
 Ersatz im Sinne des Artikels 157 dieses Gesetzes geschaffen ist, kommt ihren Liegenschafts- und Servitutenregistern
@@ -2978,7 +2972,6 @@ I. Anwendbares Recht
 1 Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens
 
 rechtshängig sind.
-
 2 Dabei gelten folgende Ausnahmen und Einschränkungen:
 
 1.
@@ -2992,23 +2985,21 @@ für alle nach Inkrafttreten mitgeteilten Entscheide beurteilt sich die Zulässi
 Recht.
 
 2.
-
-SCHLUSSBESTIMMUNGEN
-
 Art.
 
+SCHLUSSBESTIMMUNGEN
 161
 
 I. Inkraftsetzung
 
-Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 146
+Nach der Annahme dieses Gesetzes durch das Volk bestimmt die Regierung das Datum der Inkraftsetzung. 154
 Art.
 
 162
 
 II. Aufhebung bisherigen Rechts
 
-1 Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, insbesondere das EGzZGB vom 5. März 1944 147 ,
+1 Auf diesen Zeitpunkt sind diesem Gesetz widersprechende Erlasse, insbesondere das EGzZGB vom 5. März 1944 155 ,
 
 aufgehoben.
 2 Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz aufgehoben werden, finden die
@@ -3024,18 +3015,18 @@ Die nachstehenden Gesetze werden dem Einführungsgesetz zum Schweizerischen Zivi
 folgt abgeändert:
 1.
 
-... 148
+... 156
 
 2.
 
-Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 1985 149 (ZPO)
+Zivilprozessordnung des Kantons Graubünden vom 1. Dezember 1985 157 (ZPO)
 Art. 139
 Titel: IV. Verfahren bei freiwilliger Gerichtsbarkeit.
 Satz 2 gestrichen.
 
 3.
 
-Steuergesetz des Kantons Graubünden vom 8. Juni 1986 150
+Steuergesetz des Kantons Graubünden vom 8. Juni 1986 158
 Art. 160 Abs. 1
 Für die Steuern auf dem Wertzuwachs von Grundstücken besteht ein gesetzliches Pfandrecht gemäss Artikel
 130 ff. EGzZGB.
@@ -3050,66 +3041,66 @@ Art. 160 Abs. 4 sowie Art. 161 und 162 aufgehoben.
 
 4.
 
-Raumplanungsgesetz des Kantons Graubünden in der Fassung vom 6. Dezember 1987 151
+Raumplanungsgesetz des Kantons Graubünden in der Fassung vom 6. Dezember 1987 159
 Art. 60 Abs. 3
 Für die Kosten der Ersatzmassnahmen steht der Gemeinde und dem Kanton ein gesetzliches Pfandrecht
 gemäss Artikel 130 ff. EGzZGB gegenüber dem Grundeigentümer zu.
 
 5.
 
-Perimetergesetz des Kantons Graubünden vom 28. September 1980 152
+Perimetergesetz des Kantons Graubünden vom 28. September 1980 160
 Art. 8 Abs. 1
-
 Für die Beiträge besteht ein gesetzliches, allen anderen Pfandrechten vorgehendes Pfandrecht gemäss Artikel
 130 ff. EGzZGB.
 Art. 9
 Verfügungen gemäss Artikel 7 Absatz 3 können innert 20 Tagen mit Rekurs beim Verwaltungsgericht
 angefochten werden.
-Gesetz über die Gebäudeversicherung im Kanton Graubünden vom 12. April 1970 153
+
+Gesetz über die Gebäudeversicherung im Kanton Graubünden vom 12. April 1970 161
 
 6.
 
 Art. 23
 Für die Prämien besteht am versicherten Gebäude ein gesetzliches, allen anderen Pfandrechten vorgehendes
 Pfandrecht gemäss Artikel 130 ff. EGzZGB.
-Gesetz über die Vergütung nicht versicherbarer Elementarschäden (GVE) vom 23. September 1984 154
+Gesetz über die Vergütung nicht versicherbarer Elementarschäden (GVE) vom 23. September 1984 162
 
 7.
 
 Art. 21
 gestrichen.
-Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die Einführung des bäuerlichen Grundbesitzes 155
+Einführungsgesetz zum Bundesgesetz vom 12. Juni 1951 über die Einführung des bäuerlichen Grundbesitzes 163
 
 8.
 
 Art. 17
 aufgehoben.
-156 In den folgenden Bestimmungen wird der Ausdruck «Gewalt» durch den Ausdruck «Sorge» ersetzt:
+164 In den folgenden Bestimmungen wird der Ausdruck «Gewalt» durch den Ausdruck «Sorge» ersetzt:
 
 9.
 
 a)
 
 Art. 13 Abs. 1 und 2, Art. 32 Abs. 1 Gesetz über Erwerb und Verlust des Kantons- und
-Gemeindebürgerrechtes 157 ;
+Gemeindebürgerrechtes 165 ;
 
 b)
 
-Art. 56 Abs. 1 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 158 ;
+Art. 56 Abs. 1 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 166 ;
 
 c)
 
-Art. 24 Ziff. 2 Zivilprozessordnung des Kantons Graubünden 159 ;
+Art. 24 Ziff. 2 Zivilprozessordnung des Kantons Graubünden 167 ;
 
 d)
 
-Art. 35 Abs. 3 Gesetz über die Strafrechtspflege 160 ;
+Art. 35 Abs. 3 Gesetz über die Strafrechtspflege 168 ;
 
 e)
 
-Art. 17 Abs. 1 Gesetz für die Volksschule des Kantons Graubünden 161
+Art. 17 Abs. 1 Gesetz für die Volksschule des Kantons Graubünden 169
 
-162 Steuergesetz des Kantons Graubünden vom 8. Juni 1986
+170 Steuergesetz des Kantons Graubünden vom 8. Juni 1986
 
 10.
 
@@ -3201,11 +3192,13 @@ Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
 
 20
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 3, AGS 2006, KA 4571; am 1. Januar 2008 in Kraft
+getreten.
 
 21
 
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 3, AGS 2006, KA 4571; am 1. Januar 2008 in Kraft
+getreten.
 
 22
 
@@ -3326,7 +3319,8 @@ gleichgeschlechtlicher Paare Art. 1, Ziff. 4, AGS 2006, KA 4884; am 1. April 200
 
 48
 
-BR 320.000
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 3, AGS 2006, KA 4571; am 1. Januar 2008 in Kraft
+getreten.
 
 49
 
@@ -3460,185 +3454,172 @@ gesetzt.
 
 77
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5. Februar
+2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 78
+
+Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5. Februar
+2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+79
+
+Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5. Februar
+
+2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+80
 
 Fassung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die Referendumsfrist ist am
 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 
-79
+81
 
 BR 219.100
 
-80
+82
 
 Aufgehoben gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die Referendumsfrist ist
 am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 
-81
+83
 
 Einfügung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die Referendumsfrist ist
 am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft gesetzt.
 
-82
-
-Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
-Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
-gesetzt.
-
-83
-
-Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
-Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
-gesetzt.
-
 84
 
-Aufhebung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
+BR 219.160
 
 85
 
-Fassung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
+SR 831.40
 
 86
 
-Fassung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
+Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
+Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
+gesetzt.
 
 87
 
-Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
-Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
-gesetzt.
-
-88
-
-Einfügung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
-
-89
-
-Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
-Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
-gesetzt.
+Aufgehoben gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5.
+Februar 2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 90
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3311, am 1. Januar 2007
-in Kraft getreten.
+Einfügung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
 
 91
 
-BR 217.550
+Neue Numerierung gemäss GRB vom 31. August 2006; B vom 24. April 2006, 5; GRP 2006/2007, 205; Die
+Referendumsfrist ist am 6. Dezember 2006 unbenutzt abgelaufen. Mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in Kraft
+gesetzt.
 
 92
+
+Fassung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5. Februar
+2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+93
+
+BR 370.100
+
+94
+
+Einfügung gemäss GRB vom 22. Oktober 2007; B vom 26. Juni 2007, 355; GRP 2007/2008, 225; mit RB vom 5. Februar
+2008 rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+95
 
 Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3311, am 1. Januar 2007
 in Kraft getreten.
 
-93
-
-SR 210
-
-94
-
-SR 220
-
-95
-
-GrV über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder, BR 215.050
-
 96
 
-BR 219.200
+BR 217.550
 
 97
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3311, am 1. Januar 2007
+in Kraft getreten.
 
 98
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+SR 210
 
 99
 
-BR 215.200
+SR 220
 
 100
+
+Aufgehoben gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in Kraft getreten
+
+101
+
+Aufgehoben gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in Kraft getreten
+
+102
+
+GrV über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder, BR 215.050
+
+103
+
+Fassung gemäss Art. 22 Pflegekindergesetz, BR 219.050; am 1. Juli 2007 in Kraft getreten
+
+104
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+
+105
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+
+106
+
+BR 215.200
+
+107
 
 Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3311, am 1. Januar
 2007 in Kraft getreten.
 
-101
+108
 
 Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
 
-102
+109
 
 Fassung gemäss Art. 163 Ziff. 9 Lit. b EG zum ZGB, BR 210.100
 
-103
-
-BR 320.000
-
-104
-
-BR 320.000
-
-105
-
-BR 215.100
-
-106
-
-BR 219.300
-
-107
-
-SR 210
-
-108
-
-Nunmehr Departement für Volkswirtschaft und Soziales
-
-109
-
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
-
 110
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+BR 320.000
 
 111
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+Fassung gemäss Anhang zum Gerichtsorganisationsgesetz Ziffer 3, AGS 2006, KA 4572; am 1. Januar 2008 in Kraft
+getreten.
 
 112
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+BR 320.000
 
 113
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+BR 215.100
 
 114
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+BR 219.300
 
 115
 
-Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
-am 1. November 2005 in Kraft getreten
+SR 210
 
 116
 
-Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100; am
-1. November 2005 in Kraft getreten
+Nunmehr Departement für Volkswirtschaft und Soziales
 
 117
 
@@ -3652,184 +3633,224 @@ am 1. November 2005 in Kraft getreten
 
 119
 
-Vgl. Erlasse über Natur- und Heimatschutz, BR 496.100
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
 
 120
 
-BR 490.150
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
 
 121
 
-BR 803.100
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
 
 122
 
-Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
 
 123
 
-Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
 
 124
 
-Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100; am
+1. November 2005 in Kraft getreten
 
 125
+
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
+
+126
+
+Aufgehoben gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100;
+am 1. November 2005 in Kraft getreten
+
+127
+
+Vgl. Erlasse über Natur- und Heimatschutz, BR 496.100
+
+128
+
+BR 490.150
+
+129
+
+BR 803.100
+
+130
+
+Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+
+131
+
+Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+
+132
+
+Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+
+133
 
 Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3311, am 1. Januar
 2007 in Kraft getreten.
 
-126
+134
 
 SR 210
 
-127
+135
 
 Fassung gemäss Art. 184 Abs. 5 Steuergesetz, BR 720.000
 
-128
+136
 
 Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100; am
 1. November 2005 in Kraft getreten
 
-129
+137
 
 BR 801.100
 
-130
+138
 
 Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember 1999, 413; GRP 1999/2000, 939
 
-131
+139
 
 Fassung gemäss Art. 106 Raumplanungsgesetz für den Kanton Graubünden vom 6. Dezember 2004; BR 801.100; am
 1. November 2005 in Kraft getreten
 
-132
+140
 
 BR 915.100
 
-133
+141
 
 Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zu Art. 131 Abs.1 Ziff. 1
 
-134
+142
 
 BR 219.400
 
-135
+143
 
 Noch nicht erlassen
 
-136
+144
 
 Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar
 2007 in Kraft getreten.
 
-137
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar
-2007 in Kraft getreten.
-
-138
-
-Fassung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
-
-139
-
-Gemäss RB vom 12. September 1995 ist das Departement für Volkswirtschaft und Soziales zuständig
-
-140
-
-Einfügung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
-
-141
-
-SR 210
-
-142
-
-Gebührenverordnung, BR 217.200
-
-143
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar
-2007 in Kraft getreten.
-
-144
-
-SR 210
-
 145
 
-Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar
+2007 in Kraft getreten.
 
 146
 
-Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt
+Fassung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
 
 147
 
-aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
+Gemäss RB vom 12. September 1995 ist das Departement für Volkswirtschaft und Soziales zuständig
 
 148
+
+Einfügung gemäss Volksbeschluss vom 25. Juni 1995; siehe FN zu Art. 16
+
+149
+
+SR 210
+
+150
+
+Gebührenverordnung, BR 217.200
+
+151
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3312, am 1. Januar
+2007 in Kraft getreten.
+
+152
+
+SR 210
+
+153
+
+Fassung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 9
+
+154
+
+Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt
+
+155
+
+aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
+
+156
 
 Aufgehoben gemäss Art. 17, Ziff. 1 des Gesetzes über die Staatshaftung, BR 170.050; am 1. Mai 2007 in Kraft
 getreten.
 
-149
-
-BR 320.000
-
-150
-
-BR 720.000
-
-151
-
-BR 801.100
-
-152
-
-BR 803.200
-
-153
-
-BR 830.100
-
-154
-
-BR 835.100
-
-155
-
-BR 910.100
-
-156
-
-Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
-
 157
 
-BR 130.100
+BR 320.000
 
 158
 
-BR 210.100
+BR 720.000
 
 159
 
-BR 320.000
+BR 801.100
 
 160
 
-BR 350.000
+BR 803.200
 
 161
 
-BR 421.000
+BR 830.100
 
 162
+
+BR 835.100
+
+163
+
+BR 910.100
+
+164
+
+Einfügung gemäss Volksbeschluss vom 12. März 2000; siehe FN zu Art. 3
+
+165
+
+BR 130.100
+
+166
+
+BR 210.100
+
+167
+
+BR 320.000
+
+168
+
+BR 350.000
+
+169
+
+BR 421.000
+
+170
 
 Einfügung gemäss GRB vom 20. Oktober 2004, B vom 29. Juni 2004, 1027; GRP 2004/2005, 606; Die Referendumsfrist
 ist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar 2005 rückwirkend auf den 1. Januar 2005 in Kraft

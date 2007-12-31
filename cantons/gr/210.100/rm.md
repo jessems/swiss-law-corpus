@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/49298/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49313/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -223,7 +223,7 @@ Art.
 g) meds legals, sch'i vegn midà al plant
 
 La disposiziun che maina a fin il process en il senn da l'artitgel 5c da questa lescha po vegnir contestada cun recurs
-tenor l'artitgel 12 da questa lescha tar il president da la dretgira chantunala.
+tenor l'artitgel 12 da questa lescha tar il derschader singul a la dretgira chantunala.
 
 Art.
 
@@ -232,7 +232,7 @@ Art.
 h) en cas d'ina reconciliaziun cumpletta
 
 Las decisiuns materialas e processualas dal president da la dretgira districtuala, las qualas mainan a fin il process, pon
-vegnir contestadas cun recurs tenor l'artitgel 12 da questa lescha tar il president da la dretgira chantunala.
+vegnir contestadas cun recurs tenor l'artitgel 12 da questa lescha tar il derschader singul a la dretgira chantunala.
 Art.
 
 5h 21
@@ -559,20 +559,19 @@ lescha sco er davart il consentiment a la registraziun dal partenadi tenor l'art
 appellà tar la dretgira chantunala tenor l'artitgel 64 da questa lescha.
 Art.
 
-12
+12 47
 
 c) recurs cunter decisiuns dal president da la dretgira districtuala e dal president cirquital
 
 1 Sch'i n'è ordinà nagut auter en questa lescha, pon las decisiuns dal president da la dretgira districtuala e dal president
 
-cirquital vegnir contestadas entaifer 20 dis cun in recurs motivà en scrit tar il president da la dretgira chantunala.
-2 Sin proposta u d'uffizi po il president da la dretgira chantunala dar in effect suspensiv al recurs, far retschertgas
+cirquital vegnir contestadas entaifer 20 dis cun in recurs motivà en scrit tar il derschader singul a la dretgira chantunala.
+2 Sin proposta u d'uffizi po il derschader singul dar in effect suspensiv al recurs, far retschertgas uffizialas e manar tras
 
-uffizialas e manar tras ina tractativa da las partidas.
-3 Dal rest valan las prescripziuns da la procedura civila davart il recurs pervia da violaziun da la lescha (art. 232 ss.
+ina tractativa da las partidas.
+3 Dal rest valan las prescripziuns da la procedura civila davart il recurs pervia da violaziun da la lescha (art. 232 ss. PC)
 
-PC 47 ) confurm al senn. Percunter è il president da la dretgira chantunala liber concernent la valitaziun da las
-cumprovas.
+confurm al senn. Percunter è il derschader singul liber concernent la valitaziun da las cumprovas.
 B.
 Art.
 
@@ -586,8 +585,8 @@ Il president communal è cumpetent per:
 1.
 
 retschaiver l'annunzia da chaussas chattadas e d'animals chattads tenor ils art. 720 e 720a; el annunzia animals
-
 chattads al post chantunal d'annunzia;
+
 2.
 
 ordinar l'ingiant tenor l'art. 721;
@@ -681,12 +680,12 @@ art. 907, permissiun per exequir la professiun d'emprestar daners cunter pegn;
 art. 43 al. 2 e 3 LDIP 59 , permissiun da maridar per persunas estras.
 
 2 La regenza è autorisada d'attribuir la liquidaziun da fatschentas dal gener menziunà a singuls departaments.
-3
 
 60 Cunter decisiuns da la regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir appellà tar la dretgira chantunala tenor
-
 l'artitgel 64 da questa lescha. Il medem vala per decisiuns dals departaments, uschenavant ch'il dretg federal na prevesa
 betg in'autra instanza.
+3
+
 Art.
 1
 
@@ -802,18 +801,18 @@ Art.
 
 20a 71
 
-II. Uffizials da stadi civil
+II. Funcziunaris da stadi civil
 
 1 Il cussegl cirquital numna – suenter l'approvaziun precedenta tras l'autoritad chantunala da surveglianza – il dumber
 
-necessari d'uffizials da stadi civil, designescha il schef da l'uffizi e regla la substituziun.
+necessari da funcziunaris da stadi civil, designescha il schef da l'uffizi e regla la substituziun.
 2 Sch'in circul da stadi civil cumpiglia il territori da plirs circuls politics, sa cunvegnan quels davart l'organ electoral e
 
 davart la procedura electorala.
-
 3 Elegiblas èn persunas ch'adempleschan las premissas da la lescha federala e che paran d'esser ablas d'exequir l'uffizi
 
 en moda independenta.
+
 20b 72
 
 Art.
@@ -849,11 +848,11 @@ intervenziuns cunter in'administraziun irregulara da l'uffizi tenor l'art 86 al.
 
 4.
 
-la relaschada u la nunreelecziun d'in uffizial da stadi civil tenor l'art. 87 OSC;
+la relaschada u la nunreelecziun d'in funcziunari da stadi civil tenor l'art. 87 OSC;
 
 5.
 
-recurs cunter disposiziuns dals uffizials da stadi civil tenor l'art. 90 al. 1 OSC;
+recurs cunter disposiziuns dals funcziunaris da stadi civil tenor l'art. 90 al. 1 OSC;
 
 6.
 
@@ -876,71 +875,64 @@ B.
 Fundaziuns
 
 Art.
+1
 
 21
 
-I. Autoritads da surveglianza
+I. Autoritad da surveglianza e da modificaziun 76
 
-1 Tut las fundaziuns, cun excepziun da las fundaziuns da famiglia, èn suttamessas a la surveglianza uffiziala.
-2 L'autoritad da surveglianza è:
+77 L'uffizi che vegn designà da la regenza è l'autoritad da surveglianza e da modificaziun per fundaziuns che han lur
 
-1.
+sedia en il chantun Grischun, cun excepziun da las fundaziuns da famiglia e da las fundaziuns ecclesiasticas.
+2
 
-la suprastanza communala per fundaziuns che appartegnan tenor lur disposiziun a la vischnanca;
+78 Quest uffizi:
 
-2.
+a)
 
-la suprastanza da la vischnanca burgaisa per fundaziuns che appartegnan tenor lur disposiziun a la vischnanca
-burgaisa;
+surveglia las fundaziuns;
 
-3.
+b)
 
-76 il cussegl cirquital per fundaziuns che appartegnan tenor lur disposiziun a pliras vischnancas dal medem circul u
+mida – sin dumonda – l'organisaziun e l'intent d'ina fundaziun;
 
-al circul;
-4.
+c)
+
+dissolva ina fundaziun, sche ses intent è daventà nuncuntanschibel;
+
+d)
+
+porta plant sin dissoluziun d'ina fundaziun, sche l'intent da la fundaziun è daventà illegal u immoral.
 
 3
 
-il departament designà da la regenza per fundaziuns che appartegnan tenor lur disposiziun a vischnancas da plirs
-circuls, a plirs circuls u al chantun, sco er per fundaziuns da dretg public.
-77 La regenza relascha in'ordinaziun davart la surveglianza da las fundaziuns dal dretg privat e public 78 .
+79 La regenza relascha in'ordinaziun davart la surveglianza da las fundaziuns dal dretg privat e public 80 .
 
-4 ... 79
+4 ... 81
 
 Art.
 
-21a 80
+21a 82
 
-81 III. Surveglianza da las fundaziuns da las baselgias chantunalas
+II. Surveglianza da las fundaziuns per il provediment dal persunal
 
 Per fundaziuns per il provediment dal persunal valan la cunvegna interchantunala davart la surveglianza da la LPP e da
-las fundaziuns da la Svizra orientala e la lescha federala davart la prevenziun professiunala per vegliadetgna, survivents
-ed invaliditad (LPP).
+las fundaziuns da la Svizra orientala 83 e la lescha federala davart la prevenziun professiunala per vegliadetgna,
+survivents ed invaliditad (LPP) 84 .
 Art.
 
 22
 
-82 III. Surveglianza da las fundaziuns da las baselgias chantunalas
+85 III. Surveglianza da las fundaziuns da las baselgias chantunalas
 
 1 La surveglianza da las fundaziuns ecclesiasticas da las baselgias chantunalas vegn exequida dals organs da las
 
 baselgias chantunalas.
-
 2 La surveglianza suprema è chaussa da la regenza.
 
 Art.
 
-23
-
-83 IV. Cumpetenzas da l'autoritad da surveglianza
-1. en general
-
-1 L'autoritad da surveglianza sto procurar che la facultad da la fundaziun suttamessa ad ella vegnia duvrada confurm a
-
-l'intent, che la fundaziun restia organisada tenor il document da fundaziun e tenor ils reglaments e che l'administraziun
-vegnia manada en urden.
-2 ... 84
+23 86
 
 Art.
 
@@ -970,26 +962,27 @@ destituziun da l'uffizi.
 2 La responsabladad civila e penala resta resalvada.
 3
 
-85 En cas gravants po il departament designà da la regenza engaschar in cumissari da la regenza, e quai sin proposta
+87 En cas gravants engascha l'uffizi ch'è vegnì designà da la regenza in cumissari da la regenza.
 
-da l'autoritad da surveglianza u d'uffizi.
 Art.
 
-25 86
+25 88
 
-87 V. Modificaziun d'ina fundaziun
-
-Il departament designà da la regenza è cumpetent sco suletta instanza per modifitgar l'organisaziun e l'intent da
-fundaziuns dal dretg privat e public sco er per midar u per abolir pretensiuns u cundiziuns che pregiuditgeschan la
-finamira da la fundaziun (art. 85 ed 86).
 Art.
 
-25a 88
+25a 89
 
-89 VI. Meds legals
+1
 
-Cunter disposiziuns da l'autoritad da surveglianza u dal departament designà da la regenza po vegnir recurrì cun
-appellaziun tenor l'artitgel 64 tar la dretgira chantunala.
+90 VI. Meds legals
+
+91 Cunter disposiziuns da l'autoritad da surveglianza e da modificaziun po vegnir recurrì tar il departament superiur sin
+
+basa da la lescha davart la giurisdicziun administrativa 92 .
+2
+
+93 Cunter decisiuns dal departament po vegnir recurrì tar la dretgira chantunala sin basa da l'artitgel 64.
+
 C.
 Art.
 
@@ -1035,7 +1028,6 @@ IV. Votaziuns
 
 tut ils commembers – uschenavant che quai è pussaivel – sajan vegnids envidads a la sesida respectiva. Ils conclus
 vegnan prendids cun la maioritad absoluta dals votants, uschenavant che la lescha u ch'ils statuts na fixeschan nagut
-
 auter.
 2 En cas d'associaziuns cun dretgs parzials dovri la maioritad dals dretgs parzials represchentads per ils conclus da la
 
@@ -1075,20 +1067,20 @@ na dastgan els betg vegnir dividids en fracziuns pli pitschnas ch'in quart.
 2 L'alienaziun da dretgs parzials e la constituziun da dretgs reals vi da quels ston vegnir inscrittas en il register funsil per
 
 esser valaivlas. La documentaziun publica n'è betg necessaria.
-90 Sche dretgs parzials èn impegnads, dastga l'associaziun impegnar l'immobiglia mo cun la permissiun dal
+3
+
+94 Sche dretgs parzials èn impegnads, dastga l'associaziun impegnar l'immobiglia mo cun la permissiun dal
+
 departament ch'è cumpetent per il register funsil. Questa permissiun po vegnir concedida cunzunt, sch'ina impegnaziun
 succeda per far meglieraziuns sco meglieraziuns dal terren, construcziuns e meglieraziuns d'edifizis sco er da vias. Il
 departament po colliar la permissiun cun l'observaziun d'in plan d'amortisaziun.
-3
-
 4 L'indriz e la gestiun da registers spezials da dretgs parzials ch'èn ina part dal register funsil vegnan reglads tras
 
-in'ordinaziun da la regenza 91 .
+in'ordinaziun da la regenza 95 .
+96 En cas da dispita decida il departament sco autoritad da surveglianza dal register funsil, sch'ina associaziun
+suttastat a quest artitgel.
 5
 
-92 En cas da dispita decida il departament sco autoritad da surveglianza dal register funsil, sch'ina associaziun
-
-suttastat a quest artitgel.
 Art.
 
 33
@@ -1106,7 +1098,7 @@ Art.
 
 IX. Dretg subsidiar
 
-Las disposiziuns dal CCS 93 e dal DO 94 èn applitgablas subsidiarmain per las associaziuns dal dretg chantunal.
+Las disposiziuns dal CCS 97 e dal DO 98 èn applitgablas subsidiarmain per las associaziuns dal dretg chantunal.
 Art.
 
 35
@@ -1135,7 +1127,6 @@ I. Adopziun
 
 nua ch'i dat in tal – dat ils rapports necessaris per l'adopziun a l'autoritad tutelara cumpetenta ed a la giunta da la
 dretgira districtuala sco autoritad da surveglianza tutelara.
-
 3 Las prescripziuns executivas detagliadas vegnan relaschadas da la regenza tras in'ordinaziun.
 
 Art.
@@ -1172,7 +1163,7 @@ Art.
 1 La vischnanca da domicil da l'uffant cun dretg da mantegniment fa pajaments anticipads per ses mantegniment, sch'ils
 
 geniturs n'adempleschan betg lur obligaziun da mantegniment (art. 293 al. 2).
-2 Il cussegl grond relascha in'ordinaziun correspundenta 95 .
+2 Il cussegl grond relascha in'ordinaziun correspundenta 99 .
 
 Art.
 
@@ -1190,9 +1181,9 @@ obligà da l'annunziar.
 3 L'autoritad tutelara, ils servetschs socials, las suprastanzas communalas e la polizia chantunala èn obligads da
 
 retschaiver talas annunzias e da las trametter a l'autoritad cumpetenta.
-4 La regenza relascha las prescripziuns detagliadas tar l'ordinaziun federala davart ils uffants confidads 96 (art. 316 al. 2)
+4 La regenza relascha las prescripziuns detagliadas tar l'ordinaziun federala davart ils uffants confidads 100 (art. 316 al.
 
-e tar l'ordinaziun davart la collavuraziun en la protecziun da la giuventetgna (art. 317).
+2) e tar l'ordinaziun davart la collavuraziun en la protecziun da la giuventetgna (art. 317).
 B.
 Art.
 
@@ -1215,13 +1206,13 @@ Art.
 II. Autoritad tutelara
 1. elecziun
 
-97 Il cussegl cirquital elegia per mintga circul in'autoritad tutelara per ina perioda d'uffizi da 4 onns. Quella consista dal
+101 Il cussegl cirquital elegia per mintga circul in'autoritad tutelara per ina perioda d'uffizi da 4 onns. Quella consista dal
 
 president, dal vicepresident, d'in u da trais assessurs e da dus u da quatter suppleants. Sco president po mo vegnir elegì
 tgi che n'ha betg anc cuntanschì il 70avel onn da vegliadetgna.
 2
 
-98 Ils cussegls cirquitals da dus u da plirs circuls pon concluder d'instituir in'autoritad tutelara communabla. Questa
+102 Ils cussegls cirquitals da dus u da plirs circuls pon concluder d'instituir in'autoritad tutelara communabla. Questa
 
 cunvegna basegna l'approvaziun da la dretgira chantunala.
 3 L'autoritad tutelara elegia in actuar ed in cassier che na ston betg esser commembers da questa autoritad.
@@ -1264,6 +1255,7 @@ Art.
 1 Sch'il sectur da cumpetenza da l'autoritad tutelara cumpiglia pliras vischnancas, vala sco sedia da l'autoritad tutelara e
 
 consequentamain sco lieu da domicil da la persuna avugadada en il senn da l'artitgel 25 alinea 2 quella vischnanca:
+
 1.
 
 en la quala la persuna avugadada ha gì ses lieu da domicil il mument che la tutela è vegnida constituida; u
@@ -1321,10 +1313,10 @@ betg cuvrids da taxas.
 
 tutelars ed ultra da quai da 10 fin 50 pertschient da lur expensas per l'avugadia uffiziala. Questas contribuziuns pon
 vegnir fatgas dependentas da la fusiun ad in'avugadia uffiziala. Las premissas e la dimensiun da las contribuziuns
-vegnan fixadas tras in'ordinaziun da la regenza 99 .
+vegnan fixadas tras in'ordinaziun da la regenza 103 .
 3
 
-100 Davart la garanzia da contribuziuns, per las qualas i n'exista nagins dretgs legals, decida la regenza definitivamain.
+104 Davart la garanzia da contribuziuns, per las qualas i n'exista nagins dretgs legals, decida la regenza definitivamain.
 
 Art.
 
@@ -1348,10 +1340,9 @@ Art.
 
 IV. Avugadia uffiziala
 
-101 Il cussegl cirquital è cumpetent per crear la plazza d'in avugà uffizial e per fixar la salarisaziun da tal. Sin proposta
+105 Il cussegl cirquital è cumpetent per crear la plazza d'in avugà uffizial e per fixar la salarisaziun da tal. Sin proposta
 
 da l'autoritad tutelara elegia el l'avugà uffizial.
-
 2 Dus u plirs circuls pon manar communablamain in'avugadia uffiziala. Ils detagls vegnan reglads dals circuls participads.
 
 C.
@@ -1418,11 +1409,12 @@ Art.
 
 c) obligaziun dal stabiliment d'examinar e d'orientar
 
-1 102 La direcziun dal stabiliment respectivamain da la clinica infurmescha immediatamain ed en scrit mintga persuna che
-
-vegn collocada ch'ella possia appellar al derschader en cas d'ina retenziun u d'ina refusaziun d'ina dumonda da
+106 La direcziun dal stabiliment respectivamain da la clinica infurmescha immediatamain ed en scrit mintga persuna
+che vegn collocada ch'ella possia appellar al derschader en cas d'ina retenziun u d'ina refusaziun d'ina dumonda da
 relaschada. Sch'i n'è betg pussaivel d'orientar la persuna pertutgada, vegn l'infurmaziun dada a l'avugà, al titular da la
 tgira genituriala u a la persuna che vegn numnada en la disposiziun da collocaziun.
+1
+
 2 Tar mintga collocaziun examinescha la direcziun da la clinica immediatamain, sche las premissas per la privaziun da la
 
 libertad per motivs da provediment u per ina collocaziun provisorica èn dadas. Sche quai n'è betg il cas, relascha ella la
@@ -1456,7 +1448,7 @@ b) represchentanza legala e custs da partida
 sezza.
 2 Sch'i fa da basegn, po vegnir nominà in assistent giuridic gratuit. La premissa, la nominaziun e l'obligaziun da surpigliar
 
-ils custs sa drizzan tenor las directivas da la procedura civila 103 .
+ils custs sa drizzan tenor las directivas da la procedura civila 107 .
 3 Autoritads tutelaras pon conceder ina indemnisaziun da partida a las persunas pertutgadas per ils custs e per las
 
 expensas ch'èn resultads dal connex direct cun la procedura.
@@ -1535,7 +1527,6 @@ dretgira districtuala è dal medem avis areguard las ponderaziuns sco l'autorita
 2 Sch'il recurs vegn refusà, ston ils custs da la procedura per regla vegnir adossads al recurrent. Sch'il recurs vegn
 
 approvà, van ils custs a quint da la cassa da la dretgira. Ils custs pon vegnir adossads dal tuttafatg u parzialmain al
-
 recurrent, sch'el ha chaschunà custs nunnecessaris tras in cumportament da greva negligientscha.
 3 A persunas basegnusas pon ils custs vegnir relaschads dal tuttafatg u parzialmain.
 
@@ -1551,8 +1542,11 @@ vegnir inoltrada en scrit ensemen cun la decisiun contestada entaifer 20 dis a l
 d'appellaziun sto vegnir inditgà cun ina curta motivaziun, tge puncts che vegnan contestads e tge midadas che vegnan
 pretendidas.
 2 Novs fatgs e novs meds da cumprova èn admess.
-3 Sin dumonda u d'uffizi po il president da la dretgira chantunala dar in effect suspensiv a l'appellaziun.
-4 Dal rest valan las disposiziuns davart l'appellaziun tenor ils artitgels 218 ss. PC 104 confurm al senn.
+3
+
+108 Sin dumonda u d'uffizi po il parsura dar in effect suspensiv a l'appellaziun.
+
+4 Dal rest valan las disposiziuns davart l'appellaziun tenor ils artitgels 218 ss. PC 109 confurm al senn.
 
 Art.
 
@@ -1597,7 +1591,7 @@ Art.
 V. Disposiziuns executivas
 
 La regenza relascha las disposiziuns executivas necessarias per survegliar ils fatgs tutelars e fixescha las
-indemnisaziuns e las taxas tras in'ordinaziun 105 .
+indemnisaziuns e las taxas tras in'ordinaziun 110 .
 
 3.
 
@@ -1643,7 +1637,6 @@ Art.
 
 Sch'ina ierta croda a la communitad, vegnan applitgadas las disposiziuns da questa lescha davart l'inventari public per il
 clom da quints (art. 592) confurm al senn.
-
 Art.
 
 69
@@ -1667,6 +1660,7 @@ Art.
 1 Ils circuls ston prender las mesiras necessarias per conservar disposiziuns testamentaras e contracts d'ierta en moda
 
 segira.
+
 2 Davart las entradas e davart las sortidas sto vegnir manà in register spezial.
 3 Las disposiziuns testamentaras ed ils contracts d'ierta ston vegnir registrads e conservads en ina cuverta bain serrada
 
@@ -1739,7 +1733,7 @@ sch'in ertavel pretenda expressivamain la sigillaziun da l'ierta.
 2 En ils cas da l'alinea 1 cifras 1 e 2 da quest artitgel èn ils ertavels, ils cussedents dal testader e la suprastanza da sia
 
 vischnanca da domicil obligads da far immediatamain annunzia al president cirquital.
-3 La sigillaziun vegn fatga dal president cirquital u d'in auter uffizial cirquital.
+3 La sigillaziun vegn fatga dal president cirquital u d'in auter funcziunari cirquital.
 
 Art.
 
@@ -1837,7 +1831,7 @@ Art.
 
 III. Tariffa da taxas
 
-Tras in'ordinaziun 106 regla la regenza las taxas per cooperaziuns uffizialas en dumondas d'ierta.
+Tras in'ordinaziun 111 regla la regenza las taxas per cooperaziuns uffizialas en dumondas d'ierta.
 Art.
 
 83
@@ -1848,11 +1842,9 @@ IV. Administratur d'ierta ed executur dal testament
 2 L'administratur d'ierta è obligà da communitgar al president cirquital, cur che sia activitad è terminada.
 
 C.
-
-Partiziun d'ierta
-
 Art.
 
+Partiziun d'ierta
 84
 
 I. Valur imputabla da bains immobigliars
@@ -1874,7 +1866,7 @@ II. Plant da partiziun d'ierta
 ils fatgs.
 2 En spezial po el ordinar a las partidas da prender ulteriuras posiziuns en scrit u a bucca davart tschertas dumondas ed
 
-incumbensar ina partida da cumprovar tschertas pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch civil svizzer 107
+incumbensar ina partida da cumprovar tschertas pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch civil svizzer 112
 na cuntegna betg prescripziuns divergentas davart la repartiziun da la cumprova.
 3 La dretgira po ordinar d'uffizi u sin proposta ulteriuras retschertgas da cumprova.
 4 Davart la repartiziun dals custs decida il derschader tenor liber appreziar.
@@ -1965,7 +1957,7 @@ curtins, ierts da plantaziun e vignas betg suttamess a quest scumond da parcella
 3 Bains immobigliars ch'èn vegnids assegnads en la procedura d'arrundaziun dal terren na dastgan betg pli vegnir
 
 parcellads.
-4 Il departament da l'intern e da l'economia publica 108 po permetter excepziuns, sch'igl èn avant maun motivs
+4 Il departament da l'intern e da l'economia publica 113 po permetter excepziuns, sch'igl èn avant maun motivs
 
 impurtants. Per permetter la partiziun da guaud è cumpetent il departament da construcziun, traffic e selvicultura.
 5 Contracts da cumpra, da barat e da partiziun sco er dumondas da parcellaziun che cuntrafan al scumond da
@@ -1973,36 +1965,34 @@ impurtants. Per permetter la partiziun da guaud è cumpetent il departament da c
 parcellaziun èn – sch'i n'è betg avant maun ina permissiun excepziunala – nunvalaivels e na dastgan betg vegnir inscrits
 en il register funsil.
 C.
+Art.
 
 Dretg da vischinanza
+89 114
 
 Art.
 
-89 109
+90 115
 
 Art.
 
-90 110
+91 116
 
 Art.
 
-91 111
+92 117
 
 Art.
 
-92 112
+93 118
 
 Art.
 
-93 113
+94 119
 
 Art.
 
-94 114
-
-Art.
-
-95 115
+95 120
 
 Art.
 
@@ -2069,7 +2059,6 @@ IX. Mirs-spartafieu
 3 Sch'il vischin construescha faschond cundiever dals mirs-spartafieu, sto el sa cumprar en cun pajar ina contribuziun.
 
 Questa importa per regla la mesadad dals custs da construcziun, po dentant vegnir reducida correspundentamain, sch'il
-
 mir vegn duvrà en moda reducida. Il mir daventa qua tras cumproprietad dals dus vischins.
 4 Da mirs-spartafieu gia existents po il vischin far cundiever per sia construcziun, sche quels mirs stattan sin il cunfin.
 
@@ -2088,6 +2077,7 @@ correspundenta als custs tenor l'artitgel 98 alinea 3 da questa lescha.
 2 Sch'ina construcziun nova u sch'ina midada da construcziun pretenda quai, ha il construider il dretg da demolir il mir-
 
 spartafieu existent e da remplazzar quel tras in nov. El sto surpigliar sez ils custs e sto eventualmain prender da ses bain
+
 immobigliar il terren ch'è necessari per augmentar la grossezza dal mir. El sto indemnisar il vischin per il donn
 chaschunà tras ses edifizi. Sch'il mir era donnegià u na correspundeva betg a las prescripziuns legalas, sto il vischin
 pajar ina contribuziun commensurada vi dals custs.
@@ -2104,7 +2094,7 @@ Art.
 
 X. Mirs da sustegn
 
-116 Mirs da sustegn per mantegnair il terren natiral appartegnan al proprietari dal bain immobigliar, sin il qual els èn
+121 Mirs da sustegn per mantegnair il terren natiral appartegnan al proprietari dal bain immobigliar, sin il qual els èn
 
 vegnids construids, e ston vegnir mantegnids da quel.
 2 Sch'igl è vegnì construì in mir da sustegn sin il cunfin, vala quest mir sco part dal bain immobigliar da quel proprietari
@@ -2126,8 +2116,8 @@ Art.
 
 XI. Clasiras
 
-1 ... 117
-2 ... 118
+1 ... 122
+2 ... 123
 3 Clasiras sco er plantas sin il cunfin da dus bains immobigliars vegnan consideradas en cas da dubi sco cumproprietad
 
 dals dus proprietaris.
@@ -2175,6 +2165,7 @@ dentant vegnir restabilidas en moda equivalenta suenter l'arar.
 
 racolta n'è betg anc fatga e sch'il possessur è en retard considerabel cun la racolta, po la suprastanza communala al
 fixar – sin dumonda – in termin per far la racolta. Sch'el n'observa betg quest termin, ha la suprastanza communala
+
 d'ordinar las mesiras necessarias per far diever dal dretg da passadi per arar e per volver l'arader. Resalvadas restan
 las disposiziuns penalas da las ordinaziuns communalas funsilas.
 6 Tgi che fa diever dal dretg da passadi per arar e per volver l'arader e violescha las disposiziuns da quest artitgel, sto
@@ -2250,7 +2241,6 @@ en spezial il resultat da la tractativa. El ed ils participants da la tractativa
 cunfins ch'è succedida en questa moda è – cun resalva ch'i vegnia cumprovà sia incorrectadad – lianta per tut ils
 participants ch'èn vegnids envidads en moda cunvegnenta, er per quels che n'han senza motivs suffizients betg obedì a
 la citaziun.
-
 3 Il recurs tenor l'artitgel 12 da questa lescha è pussaivel.
 
 Art.
@@ -2271,17 +2261,18 @@ IV. Protecziun da la natira e da la patria
 
 mineralas sco er per mantegnair monuments culturals (maletgs dal vitg e da las vias, gruppas d'edifizis, monuments
 architectonics, vias istoricas e lieus istorics) e per conservar bains culturals movibels relascha il chantun las
-prescripziuns necessarias. Cun excepziun dals dus suandants cas è il cussegl grond cumpetent da far quai. 119
+prescripziuns necessarias. Cun excepziun dals dus suandants cas è il cussegl grond cumpetent da far quai. 124
+
 2 Tras in'ordinaziun po la regenza scumandar l'alienaziun e l'export d'objects d'impurtanza scientific-natirala, istorica u
 
 istoric-culturala speziala, d'objects d'art e da documents istorics. En questa ordinaziun po ella prevair ed ordinar il dretg
 da la precumpra e da l'expropriaziun a favur dal chantun, da vischnancas e da corporaziuns da dretg public.
-3 Tras in'ordinaziun 120 po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per
+3 Tras in'ordinaziun 125 po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per
 
 render accessibels ils archivs da vischnancas, da corporaziuns e d'instituziuns da dretg public a la perscrutaziun.
 4 Per expropriaziuns e per restricziuns da la proprietad sumegliantas a l'expropriaziun vala la lescha d'expropriaziun dal
 
-chantun Grischun 121 .
+chantun Grischun 126 .
 E.
 Art.
 
@@ -2351,11 +2342,9 @@ smesirada.
 2 En cas da dispita decida la regenza.
 
 F.
-
-Chaussas senza patrun e chaussas publicas
-
 Art.
 
+Chaussas senza patrun e chaussas publicas
 116
 
 I. Terren gudagnà tras correcziun
@@ -2377,6 +2366,7 @@ Art.
 III. Terren senza patrun
 
 Terren che n'ha nagins auters proprietaris appartegna a la vischnanca politica (art. 664).
+
 Art.
 
 119
@@ -2446,7 +2436,7 @@ Art.
 1 L'engrevgià ha il dretg da cumprar liber il dretg da pasculaziun cunter ina indemnisaziun cumplaina.
 2 Resalvadas restan las disposiziuns da la legislaziun davart il guaud concernent il cumprar liber per motivs da la polizia
 
-forestala 122 .
+forestala 127 .
 Art.
 
 124
@@ -2457,7 +2447,6 @@ Art.
 
 associaziun, è la corporaziun autorisada obligada da tolerar mo alura ch'il terren vegnia cumprà liber, sch'i vegn cedì ad
 ella en proprietad ina part dal terren engrevgià che correspunda al dretg da pasculaziun.
-
 2 Il medem dretg han er proprietaris privats dad alps, ils quals basegnan ina guntgida per lur muvel en cas da naiv.
 
 Art.
@@ -2480,7 +2469,7 @@ Art.
 1 L'engrevgià ha il dretg da cumprar liber dretgs da far laina, e quai – tut tenor la tscherna da l'autorisà – ubain cun pajar
 
 a l'autorisà la valur correspundenta en daners ubain cun ceder a quel en proprietad ina part dal guaud engrevgià.
-2 Las disposiziuns da la legislaziun davart il guaud restan resalvadas 123 .
+2 Las disposiziuns da la legislaziun davart il guaud restan resalvadas 128 .
 
 Art.
 
@@ -2490,7 +2479,7 @@ III. Dretg dad ir per sternim da guaud
 
 1 Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il rom da las prescripziuns da la polizia
 
-forestala 124 .
+forestala 129 .
 2 Per cumprar liber quest dretg è applitgabel l'artitgel 126 da questa lescha confurm al senn.
 
 Art.
@@ -2516,7 +2505,7 @@ la pasculaziun cumina cun quella part da lur muvel, la quala correspunda a la re
 pasculaziun cumina, ch'è succedida tras cumprar liber.
 5
 
-125 En vischnancas, en las qualas la pasculaziun cumina serva al bainstar general, po ella vegnir introducida cun la
+130 En vischnancas, en las qualas la pasculaziun cumina serva al bainstar general, po ella vegnir introducida cun la
 
 permissiun da la regenza, sche ella ed uschenavant ch'ella n'è betg vegnida abolida u dismessa cun cumprar liber. La
 decisiun da la regenza è definitiva. L'introducziun po mo vegnir concludida cun il consentiment da dus terzs da tut ils
@@ -2529,7 +2518,7 @@ Dretg da pegn funsil
 
 I. Substituziun unilaterala
 
-Las prescripziuns dal CCS 126 concernent la substituziun unilaterala da dretgs da pegn funsil (art. 828 ed 829) èn
+Las prescripziuns dal CCS 131 concernent la substituziun unilaterala da dretgs da pegn funsil (art. 828 ed 829) èn
 applitgablas.
 Art.
 
@@ -2542,11 +2531,10 @@ II. Dretg da pegn legal
 
 chantunal prevesa quai. Vers auters dretgs da pegn ha il dretg da pegn mo la preferenza en ils cas menziunads en la
 lescha.
+132 Dretgs da pegn che han la preferenza vers tut ils auters, han il medem rang tranter els. Ils ulteriurs dretgs da pegn
+legals survegnan il rang sco quai ch'els èn vegnids constituids.
 2
 
-127 Dretgs da pegn che han la preferenza vers tut ils auters, han il medem rang tranter els. Ils ulteriurs dretgs da pegn
-
-legals survegnan il rang sco quai ch'els èn vegnids constituids.
 Art.
 
 131
@@ -2558,32 +2546,33 @@ Art.
 1.
 
 per las taglias sin l'augment da valur, sin midada da maun e sin immobiglias dal chantun, da vischnancas e d'autras
-
 corporaziuns da dretg public che crodan sin ils bains immobigliars;
+
 2.
 
-128 per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor l'artitgel 73 alinea 3, tenor l'artitgel 79
+133 per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor l'artitgel 73 alinea 3, tenor l'artitgel 79
 
 alinea 4, tenor l'artitgel 84 alinea 3 e tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il
-chantun Grischun 129 .
+chantun Grischun 134 .
 2 In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn exista:
 
 1.
 
-130 per las premias da l'institut d'assicuranza d'edifizis che vegnan debitadas dal proprietari dal bain immobigliar;
+135 per las premias da l'institut d'assicuranza d'edifizis che vegnan debitadas dal proprietari dal bain immobigliar;
 
 2.
 
-131 per las contribuziuns ad interpresas publicas (correcziuns da flums, rempars da torrents, stabiliments da traffic,
+136 per las contribuziuns ad interpresas publicas (correcziuns da flums, rempars da torrents, stabiliments da traffic,
 
 provediments d'aua, chanalisaziuns, stabiliments electrics, planisaziuns da quartier, regruppaments dal terren da
 construcziun e.u.v.) che crodan sin immobiglias e sin edifizis, exceptà las taxas periodicas da diever.
+
 3.
 
 Art.
 
 per las contribuziuns che vegnan debitadas dal proprietari dal bain immobigliar tenor l'artitgel 33 da la lescha da
-meglieraziun 132 .
+meglieraziun 137 .
 132
 
 3. constituziun e durada
@@ -2639,7 +2628,7 @@ dal tuttafatg u parzialmain da permetter l'extincziun, sto el relaschar entaifer
 chaussa.
 Art.
 
-135 133
+135 138
 
 I.
 
@@ -2651,13 +2640,12 @@ Art.
 
 I. Ordinaziun executiva
 
-1 Il cussegl grond è cumpetent per relaschar in'ordinaziun davart l'impegnaziun da muvel 134 , en la quala vegnan
+1 Il cussegl grond è cumpetent per relaschar in'ordinaziun davart l'impegnaziun da muvel 139 , en la quala vegnan
 
-designads ils circuls ed ils uffizials.
-
+designads ils circuls ed ils funcziunaris.
 2 La regenza è cumpetenta per relaschar in'ordinaziun davart l'execuziun da las professiuns d'emprestader cunter pegn
 
-e da vendider da rauba veglia. 135
+e da vendider da rauba veglia. 140
 K.
 Art.
 
@@ -2672,9 +2660,10 @@ dentant s'unir ad in circul da register funsil.
 2 La regenza ha la cumpetenza d'unir pliras vischnancas ad in circul da register funsil tenor ils basegns da
 
 l'administraziun dal register funsil.
+
 3
 
-136 Las decisiuns da la regenza tenor ils alineas 1 e 2 èn definitivas.
+141 Las decisiuns da la regenza tenor ils alineas 1 e 2 èn definitivas.
 
 Art.
 
@@ -2685,31 +2674,32 @@ II. Administratur dal register funsil
 1 L'administratur dal register funsil ed ils substituts necessaris vegnan elegids tras il circul da register funsil per ina
 
 perioda d'uffizi da 6 onns.
-137 Sco administraturs dal register funsil pon vegnir elegidas mo persunas ch'èn en possess d'in attest da qualificaziun
-emess u renconuschì da la regenza. En cas motivads po ella permetter excepziuns. La decisiun da la regenza è
-definitiva.
 2
 
+142 Sco administraturs dal register funsil pon vegnir elegidas mo persunas ch'èn en possess d'in attest da qualificaziun
+
+emess u renconuschì da la regenza. En cas motivads po ella permetter excepziuns. La decisiun da la regenza è
+definitiva.
 Art.
 
-139 138
+139 143
 
 III. Surveglianza
 
-1 La surveglianza dal register funsil è chaussa dal departament designà da la regenza 139 .
+1 La surveglianza dal register funsil è chaussa dal departament designà da la regenza 144 .
 2 L'autoritad da surveglianza suttametta la gestiun dals uffizis dal register funsil ad ina inspecziun regulara, prenda las
 
 mesiras adattadas per impedir e per eliminar stadis incunvegnents u cuntraris a l'urden e chastia violaziuns da
-l'obligaziun d'uffizi dals uffizials e dals emploiads dal register funsil.
+l'obligaziun d'uffizi dals funcziunaris e dals emploiads dal register funsil.
 Art.
 
-139a 140
+139a 145
 
 IV. Recurs da register funsil
 
 1 Cunter disposiziuns da l'administratur dal register funsil e cunter sia gestiun po vegnir fatg recurs da register funsil
 
-tenor l'artitgel 956 alinea 2 CCS 141 tar l'autoritad da surveglianza.
+tenor l'artitgel 956 alinea 2 CCS 146 tar l'autoritad da surveglianza.
 2 Cunter la decisiun da l'autoritad da surveglianza po vegnir fatg recurs da register funsil entaifer 30 dis tar la dretgira
 
 chantunala. La procedura sa drizza tenor l'artitgel 64.
@@ -2720,7 +2710,7 @@ Art.
 V. Taxas
 
 La regenza è autorisada da fixar tras in'ordinaziun las taxas per las inscripziuns en il register funsil e per las lavurs da
-mesiraziun correspundentas 142 . Las taxas dal register funsil tutgan al circul da register funsil.
+mesiraziun correspundentas 147 . Las taxas dal register funsil tutgan al circul da register funsil.
 Art.
 
 141
@@ -2730,18 +2720,17 @@ VI. Indriz dal register funsil
 1 L'indriz dal register funsil succeda tenor vischnancas politicas, er sch'il circul da register funsil cumpiglia pliras
 
 vischnancas.
+148 La regenza è autorisada d'ordinar, en tge successiun ed entaifer tge termin che las singulas vischnancas ston far la
+mesiraziun ed endrizzar il register funsil. Las decisiuns da la regenza èn definitivas.
 2
 
-143 La regenza è autorisada d'ordinar, en tge successiun ed entaifer tge termin che las singulas vischnancas ston far la
-
-mesiraziun ed endrizzar il register funsil. Las decisiuns da la regenza èn definitivas.
 Art.
 
 142
 
 VII. Responsabladad
 
-La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 144 .
+La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 149 .
 Art.
 
 143
@@ -2764,9 +2753,8 @@ Art.
 
 I. Direcziun uffiziala
 
-1 145 L'ingiant public sto vegnir manà dal president cirquital u d'in uffizial cirquital designà dad el.
-
-2 Il manader da l'ingiant nominescha in uffizial cirquital u communal u ina autra persuna sco protocollist.
+1 150 L'ingiant public sto vegnir manà dal president cirquital u d'in funcziunari cirquital designà dad el.
+2 Il manader da l'ingiant nominescha in funcziunari cirquital u communal u in'autra persuna sco protocollist.
 
 Art.
 
@@ -2785,6 +2773,7 @@ III. Ingiant da bains immobigliars
 
 la cooperaziun dal manader da l'ingiant. Quellas duain cuntegnair ina descripziun exacta da l'immobiglia ed in register
 cumplet da las grevezzas. Il manader sto preleger las cundiziuns d'ingiant, avant che cumenzar l'ingiant.
+
 2 Durant l'ingiant duai mintgin pudair prender invista da las cundiziuns d'ingiant.
 
 Art.
@@ -2845,9 +2834,9 @@ Art.
 
 149
 
-I. Fideicommiss da famiglia
+I. Fideicommis da famiglia
 
-1 Il fideicommiss da famiglia extingua:
+1 Il fideicommis da famiglia extingua:
 
 1.
 
@@ -2859,14 +2848,14 @@ tras contract respectivamain tras renunzia dals participads;
 
 3.
 
-sch'ils objects assegnads al fideicommiss extinguan senza culpa;
+sch'ils objects assegnads al fideicommis extinguan senza culpa;
 
 4.
 
 sch'i n'è betg pussaivel per il possessur da la fundaziun respectivamain per sia erta da remplazzar la valur
-consumada dal fideicommiss.
+consumada dal fideicommis.
 
-2 Sch'il fideicommiss extingua tras la mort da la lingia che ha il dretg, croda el – cun resalva da disposiziuns divergentas
+2 Sch'il fideicommis extingua tras la mort da la lingia che ha il dretg, croda el – cun resalva da disposiziuns divergentas
 
 dal document da fundaziun – als ertavels legals dal fundatur tenor ils princips da la successiun d'ierta legala.
 B.
@@ -2889,7 +2878,7 @@ Art.
 
 Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5 d'october 1984 sut il
 stadi da l'uniun dals bains pon pretender tar il president da la dretgira districtuala l'ordinaziun da la separaziun dals
-bains, sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149 LSC 146 ).
+bains, sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149 LSC 151 ).
 Art.
 
 152
@@ -3007,7 +2996,7 @@ Art.
 
 I. Entrada en vigur
 
-Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 147 .
+Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da l'entrada en vigur 152 .
 Art.
 
 162
@@ -3016,7 +3005,7 @@ II. Aboliziun dal dretg vertent
 
 1 Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en spezial la LItCCS dals 5 da mars
 
-1944 148 .
+1944 153 .
 2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa lescha, vegnan applitgadas las
 
 disposiziuns correspundentas da questa lescha u las ordinaziuns ch'èn vegnidas relaschadas en quest connex.
@@ -3029,18 +3018,18 @@ III. Midada da relaschs
 Las leschas qua sutvart vegnan adattadas a la lescha introductiva tar il cudesch civil svizzer e midadas sco suonda:
 1.
 
-... 149
+... 154
 
 2.
 
-Procedura civila dal chantun Grischun (PC) dal 1. da december 1985 150
+Procedura civila dal chantun Grischun (PC) dal 1. da december 1985 155
 Art. 139
 titel: IV. Procedura tar la giurisdicziun voluntara
 stritgà la segunda frasa
 
 3.
 
-Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986 151
+Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986 156
 Art. 160 al. 1
 Per las taglias sin l'augment da valur da bains immobigliars exista in dretg da pegn legal tenor ils artitgels 130
 ss. LItCCS.
@@ -3054,65 +3043,65 @@ abolì l'art. 160 al. 4 sco er ils art. 161 e 162
 
 4.
 
-Lescha davart la planisaziun dal territori per il chantun Grischun en la versiun dals 6 da december 1987 152
+Lescha davart la planisaziun dal territori per il chantun Grischun en la versiun dals 6 da december 1987 157
 Art. 60 al. 3
 Per ils custs da las mesiras substitutivas han la vischnanca ed il chantun in dretg da pegn legal tenor ils
 artitgels 130 ss. LItCCS vers il proprietari da bains immobigliars.
 
 5.
 
-Lescha da perimeter dal chantun Grischun dals 28 da settember 1980 153
+Lescha da perimeter dal chantun Grischun dals 28 da settember 1980 158
 Art. 8 al. 1
 Per las contribuziuns exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers
 tut ils auters dretgs da pegn.
 Art. 9
 Cunter disposiziuns tenor l'artitgel 7 alinea 3 po vegnir recurrì tar la dretgira administrativa entaifer 20 dis.
 
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12 d'avrigl 1970 154
-
 6.
 
+Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12 d'avrigl 1970 159
 Art. 23
 Per las premias exista vi da l'edifizi assicurà in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la
 preferenza vers tut ils auters dretgs da pegn.
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels (LIDE) dals 23 da settember 1984 155
 
 7.
 
+Lescha davart l'indemnisaziun da donns elementars betg assicurabels (LIDE) dals 23 da settember 1984 160
 Art. 21
 abolì
+
 8.
 
 Lescha introductiva tar la lescha federala dals 12 da zercladur 1951 davart l'introducziun da la proprietad funsila
-purila 156
+purila 161
 Art. 17
 abolì
-157 En las suandantas disposiziuns vegn l'expressiun «pussanza» remplazzada tras l'expressiun «tgira»:
+162 En las suandantas disposiziuns vegn l'expressiun «pussanza» remplazzada tras l'expressiun «tgira»:
 
 9.
 
 a)
 
 art. 13 al. 1 e 2, art. 32 al. 1 da la lescha davart l'acquist e la perdita dal dretg da burgais chantunal e
-communal 158 ;
+communal 163 ;
 
 b)
 
-art. 56 al. 1 da la lescha introductiva tar il cudesch civil svizzer 159 ;
+art. 56 al. 1 da la lescha introductiva tar il cudesch civil svizzer 164 ;
 
 c)
 
-art. 24 cifra 2 da la procedura civila dal chantun Grischun 160 ;
+art. 24 cifra 2 da la procedura civila dal chantun Grischun 165 ;
 
 d)
 
-art. 35 al. 3 da la lescha davart la procedura penala 161 ;
+art. 35 al. 3 da la lescha davart la procedura penala 166 ;
 
 e)
 
-art. 17 al. 1 da la lescha davart las scolas popularas dal chantun Grischun 162
+art. 17 al. 1 da la lescha davart las scolas popularas dal chantun Grischun 167
 
-163 Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986
+168 Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986
 
 10.
 
@@ -3201,11 +3190,13 @@ integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art
 
 19
 
-integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
+versiun tenor la cifra 3 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4571; entrà en vigur il
+1. da schaner 2008
 
 20
 
-integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
+versiun tenor la cifra 3 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4571; entrà en vigur il
+1. da schaner 2008
 
 21
 
@@ -3326,7 +3317,8 @@ da pèrs da la medema schlattaina, CUL 2006, FUC 4891; entrà en vigur il 1. d'a
 
 47
 
-DG 320.000
+versiun tenor la cifra 3 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4571; entrà en vigur il
+1. da schaner 2008
 
 48
 
@@ -3460,123 +3452,114 @@ referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; mess
 
 76
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
+versiun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
 
 77
+
+versiun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
+
+78
+
+versiun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
+
+79
 
 versiun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da referendum è
 scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
 fanadur 2007
 
-78
+80
 
 DG 219.100
 
-79
+81
 
 abolì tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da referendum è scadì
 ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007 per il 1. da fanadur
 2007
 
-80
+82
 
 integraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da referendum è
 scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
 fanadur 2007
 
-81
-
-nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
-referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
-per il 1. da fanadur 2007
-
-82
-
-nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
-referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
-per il 1. da fanadur 2007
-
 83
 
-nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
-referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
-per il 1. da fanadur 2007
+DG 219.160
 
 84
 
-aboliziun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
+CS 831.40
 
 85
 
-versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
+nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
+referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
+per il 1. da fanadur 2007
 
 86
 
-versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
-
-87
-
-nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
-referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
-per il 1. da fanadur 2007
-
-88
-
-integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
+abolì tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
 
 89
 
+integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
+
+90
+
 nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG 2006/2007, 205; il termin da
 referendum è scadì ils 6 da december 2006 senza ch'el saja vegnì duvrà; mess en vigur cun CR dals 22 da matg 2007
 per il 1. da fanadur 2007
 
-90
-
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en vigur il
-1. da schaner 2007
-
 91
 
-DG 217.550
+versiun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
 
 92
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en vigur il
-1. da schaner 2007
+DG 370.100
 
 93
 
-CS 210
+integraziun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355; PCG 2007/2008, 225; mess en vigur
+retroactivamain cun CR dals 5 da favrer 2008 per il 1. da schaner 2008
 
 94
 
-CS 220
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en vigur il
+1. da schaner 2007
 
 95
+
+DG 217.550
+
+96
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en vigur il
+1. da schaner 2007
+
+97
+
+CS 210
+
+98
+
+CS 220
+
+99
 
 ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per uffants cun dretg da mantegniment, DG
 215.050
 
-96
-
-DG 219.200
-
-97
-
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
-
-98
-
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
-
-99
-
-DG 215.200
-
 100
 
-integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en
-vigur il 1. da schaner 2007
+DG 219.200
 
 101
 
@@ -3584,56 +3567,53 @@ versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
 
 102
 
-versiun tenor l'art. 163 cifra 9 lit. b LItCCS, DG 210.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
 
 103
 
-DG 320.000
+DG 215.200
 
 104
 
-DG 320.000
+integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en
+vigur il 1. da schaner 2007
 
 105
 
-DG 215.100
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
 
 106
 
-DG 219.300
+versiun tenor l'art. 163 cifra 9 lit. b LItCCS, DG 210.100
 
 107
 
-CS 210
+DG 320.000
 
 108
 
-ussa departament d'economia publica e fatgs socials
+versiun tenor la cifra 3 da l'agiunta tar la lescha davart l'organisaziun giudiziala, CUL 2006, FUC 4572; entrà en vigur
+il 1. da schaner 2008
 
 109
 
-abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
-DG 801.100; entrà en vigur il 1. da november 2005
+DG 320.000
 
 110
 
-abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
-DG 801.100; entrà en vigur il 1. da november 2005
+DG 215.100
 
 111
 
-abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
-DG 801.100; entrà en vigur il 1. da november 2005
+DG 219.300
 
 112
 
-abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
-DG 801.100; entrà en vigur il 1. da november 2005
+CS 210
 
 113
 
-abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
-DG 801.100; entrà en vigur il 1. da november 2005
+ussa departament d'economia publica e fatgs socials
 
 114
 
@@ -3647,8 +3627,8 @@ DG 801.100; entrà en vigur il 1. da november 2005
 
 116
 
-versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
-2004, DG 801.100; entrada en vigur il 1. da november 2005
+abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
+DG 801.100; entrà en vigur il 1. da november 2005
 
 117
 
@@ -3662,188 +3642,213 @@ DG 801.100; entrà en vigur il 1. da november 2005
 
 119
 
-cf. relaschs davart la protecziun da la natira e da la patria, DG 496.100
+abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
+DG 801.100; entrà en vigur il 1. da november 2005
 
 120
 
-DG 490.150
+abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
+DG 801.100; entrà en vigur il 1. da november 2005
 
 121
 
-DG 803.100
+versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
+2004, DG 801.100; entrada en vigur il 1. da november 2005
 
 122
 
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
+DG 801.100; entrà en vigur il 1. da november 2005
 
 123
 
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004,
+DG 801.100; entrà en vigur il 1. da november 2005
 
 124
 
-vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+cf. relaschs davart la protecziun da la natira e da la patria, DG 496.100
 
 125
+
+DG 490.150
+
+126
+
+DG 803.100
+
+127
+
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+
+128
+
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+
+129
+
+vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG tar la LCG, DG 920.110
+
+130
 
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3311; entrà en vigur
 il 1. da schaner 2007
 
-126
+131
 
 CS 210
 
-127
+132
 
 versiun tenor l'art. 184 al. 5 da la lescha da taglia, DG 720.000
 
-128
-
-versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
-2004, DG 801.100; entrada en vigur il 1. da november 2005
-
-129
-
-DG 801.100
-
-130
-
-versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
-
-131
-
-versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
-2004, DG 801.100; entrada en vigur il 1. da november 2005
-
-132
-
-DG 915.100
-
 133
 
-abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 131 al. 1 cifra 1
+versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
+2004, DG 801.100; entrada en vigur il 1. da november 2005
 
 134
 
-DG 219.400
+DG 801.100
 
 135
 
-betg anc relaschada
+versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da december 1999, 413; PCG 1999/2000, 939
 
 136
+
+versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december
+2004, DG 801.100; entrada en vigur il 1. da november 2005
+
+137
+
+DG 915.100
+
+138
+
+abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 131 al. 1 cifra 1
+
+139
+
+DG 219.400
+
+140
+
+betg anc relaschada
+
+141
 
 integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en
 vigur il 1. da schaner 2007
 
-137
+142
 
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur
 il 1. da schaner 2007
-
-138
-
-versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
-
-139
-
-tenor CR dals 12 da settember 1995 è cumpetent il departament d'economia publica e fatgs socials
-
-140
-
-integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
-
-141
-
-CS 210
-
-142
-
-ordinaziun davart las taxas dals uffizis dal register funsil, DG 217.200
 
 143
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur
-il 1. da schaner 2007
+versiun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
 
 144
 
-CS 210
+tenor CR dals 12 da settember 1995 è cumpetent il departament d'economia publica e fatgs socials
 
 145
 
-versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
+integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; vesair A tar l'art. 16
 
 146
 
-CS 281.1
+CS 210
 
 147
 
-messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
+ordinaziun davart las taxas dals uffizis dal register funsil, DG 217.200
 
 148
 
-vDG 222; midadas (CUL) tenor il register da materias dal DG
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3312; entrà en vigur
+il 1. da schaner 2007
 
 149
+
+CS 210
+
+150
+
+versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 9
+
+151
+
+CS 281.1
+
+152
+
+messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
+
+153
+
+vDG 222; midadas (CUL) tenor il register da materias dal DG
+
+154
 
 abolì tenor l'art. 17 cifra 1 da la lescha davart la responsabladad dal stadi, DG 170.050; entrà en vigur il 1. da matg
 2007
 
-150
-
-DG 320.000
-
-151
-
-DG 720.000
-
-152
-
-DG 801.100
-
-153
-
-DG 803.200
-
-154
-
-DG 830.100
-
 155
 
-DG 835.100
+DG 320.000
 
 156
 
-DG 910.100
+DG 720.000
 
 157
 
-integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
+DG 801.100
 
 158
 
-DG 130.100
+DG 803.200
 
 159
 
-DG 210.100
+DG 830.100
 
 160
 
-DG 320.000
+DG 835.100
 
 161
 
-DG 350.000
+DG 910.100
 
 162
 
-DG 421.000
+integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
 
 163
+
+DG 130.100
+
+164
+
+DG 210.100
+
+165
+
+DG 320.000
+
+166
+
+DG 350.000
+
+167
+
+DG 421.000
+
+168
 
 integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027; PCG 2004/2005, 606; il termin da
 referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; mess en vigur retroactivamain cun CR dal
