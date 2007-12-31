@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Verordnung vom 7. Dezember 1998 über Massnahmen zu Gunsten des Obst- und Gemüsemarktes (Obst- und Gemüseverordnung)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Obst- und Gemüsemarktes
 916.131.11
 
 (Obst- und Gemüseverordnung)1
-vom 7. Dezember 1998 (Stand am 6. Dezember 2005)
+vom 7. Dezember 1998 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 177 Absatz 1 und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19982 (LwG)3
@@ -279,8 +279,7 @@ sekulturen, deren Vermarktung geplant wurde.
 
 a.
 
-für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens 300
-Bäume pro ha umfassen;
+für maschinelles Pflücken geeignete Kulturen von Konservenkirschen, Pfirsich- und Nektarinenkulturen sowie Pflaumenkulturen der Art Prunus salicina (amerikanisch-japanische Pflaumen) und der Unterarten Prunus domestica syriaca (Mirabellen) und Italica (Reineclauden), die mindestens 300 Bäume pro ha umfassen;
 
 b.
 
@@ -485,12 +484,6 @@ Landwirtschaft
 6. Abschnitt: Schlussbestimmungen
 Art. 1617
 Art. 16a18
-
-Übergangsbestimmungen zur Änderung vom 26. November 2003
-
-Obstkulturen nach Artikel 9b Absatz 1, die zwischen der Ernte 2003 und der
-Gesuchseinreichung gerodet werden, können in den Gesuchen um Umstellungsbeiträge berücksichtigt werden, wenn diese bis zum 30. April 2004 beim Bundesamt
-eingehen.
 Art. 17
 
 Inkrafttreten
@@ -504,5 +497,6 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4909).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4909).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4909). Aufgehoben durch
+Ziff. IV 66 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit
+Wirkung seit 1. Jan. 2008 (AS 2007 4477).
