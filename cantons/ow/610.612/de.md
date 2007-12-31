@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.612"
 title: "Anhang zu den Ausführungsbestimmungen zum Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004: Musterreglement über den Finanzhaushalt der Einwohnergemeinden"
 lang: "de"
-version: "2004-04-06"
-source: "https://www.lexfind.ch/tolv/65432/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12667"
 format: "pdf"
 ---
@@ -25,7 +25,6 @@ Geltungsbereich
 Dieses Reglement gilt für den Finanzhaushalt der Einwohnergemeinde ... .
 
 2
-
 Es stützt sich auf Art. 85, 87, 89 Abs. 3 und 93 der Kantonsverfassung vom
 19. Mai 19682 sowie Art. 6 der kantonalen Finanzausgleichsverordnung vom
 15. Oktober 19933.
@@ -42,10 +41,10 @@ Rechnungswesen der Obwaldner Gemeinden", das auf der Grundlage des
 schweizerischen Rechnungsmodells von einer speziellen Arbeitsgruppe
 erarbeitet worden ist.
 2
+
 Die Haushaltführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Wirtschaftlichkeit,
 der Verursacherfinanzierung und nach dem Verbot der Zweckbindung der
 nach Art. 1 des Steuergesetzes erhobenen Steuern.
-
 Art. 3
 1
 
@@ -61,9 +60,9 @@ Bundesrecht, Konkordatsrecht, Gesetzen oder Verordnungen des Kantons,
 Gemeindereglementen, Kreditbeschlüssen der Gemeindeversammlung und
 Gerichtsentscheiden ergibt.
 3
+
 Eine Ausgabe zur Beschaffung und Erneuerung der für die Verwaltungstätigkeit notwendigen personellen und sachlichen Mittel, vorbehaltlich der
 Neubauten, ist gesetzmässig.
-
 Art. 4
 
 Haushaltgleichgewicht
@@ -79,9 +78,12 @@ prüfen. Die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit vorzunehmen.
 
 * Die mit einem Stern (*) bezeichneten Bestimmungen sind für die Gemeinden verbindlich.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 
 Art. 6
+
+610.612
 
 Wirtschaftlichkeit
 
@@ -151,9 +153,11 @@ Die Verbuchung der Guthaben und Verpflichtungen ist zusammen mit den
 zeitlichen Abgrenzungen spätestens am Ende des Rechnungsjahres
 vorzunehmen.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
-
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 Art. 15
+
+610.612
 
 Qualitative Bindung
 
@@ -231,9 +235,11 @@ Objektkredit
 
 Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
-
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 Art. 22
+
+610.612
 
 Zusatzkredit und Kreditübertretung
 
@@ -311,7 +317,10 @@ beschliessen.
 Kreditüberschreitungen sind ferner zulässig für jene Ausgaben, denen im
 gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
+
+610.612
 
 V. Bestandesrechnung
 Art. 27
@@ -391,7 +400,10 @@ Eventualforderungen und -verpflichtungen
 Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten
 Dritter werden in einem Zusatz zur Bestandesrechnung aufgeführt.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
+
+610.612
 
 VI. Verwaltungsrechnung
 Art. 35
@@ -475,8 +487,8 @@ Abschreibungen auf dem Verwaltungsvermögen
 1
 Die Abschreibungen werden auf dem Restbuchwert des Verwaltungsvermögens (Buchwert am 1. Januar des Rechnungsjahres ohne Nettoinvestitionen des Rechnungsjahres) vorgenommen und betragen jährlich:
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
-
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 Abschreibungssatz:
 Sachgüter
 a. Grundstücke
@@ -489,6 +501,7 @@ g. Investitionsbeiträge an grössere Hoch- und Tiefbauten
 (Alters- und Pflegeheime, Wärmeverbund usw., in der
 Regel ab einer Million Franken)
 
+610.612
 in Prozent
 10
 10
@@ -561,7 +574,11 @@ b. ...;
 c. ...;
 usw.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
+
+610.612
+
 2
 
 Für diese Rechnungen gelten dieselben Grundsätze der Rechnungsführung wie für die Gemeinderechnung.
@@ -625,9 +642,11 @@ Voranschlag
 Der Voranschlag ist nach der funktionalen Gliederung und nach Sachgruppen (Arten) darzustellen. Er entspricht dem Kontenrahmen für die
 Verwaltungsrechnung.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
-
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 Art. 52*
+
+610.612
 
 Darstellung
 
@@ -686,9 +705,11 @@ Abschluss der Verwaltungsrechnung
 
 Der Ertrags- oder Aufwandüberschuss wird auf das Kapitalkonto übertragen.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
-
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
 Art. 58*
+
+610.612
 
 Bestandesrechnung
 
@@ -736,7 +757,8 @@ Art. 64
 Wählbarkeit, Ausstandsgründe
 
 Hinsichtlich Wählbarkeit und Ausstandsgründe gelten die einschlägigen
-Bestimmungen der Kantonsverfassung.
+Bestimmungen der Kantonsverfassung5 und des Gesetzes über die
+Gerichtsorganisation6. 7
 Art. 65
 
 Beschlussfähigkeit
@@ -750,7 +772,10 @@ Aufgaben
 Variante I
 Die RPK prüft den Finanzhaushalt der Gemeinde.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
+
+610.612
 
 Variante II
 Die GRPK prüft die Geschäftsführung des Gemeinderates und der
@@ -821,7 +846,10 @@ Mitglieder der RPK bzw. GRPK.
 einen besonderen Bericht mit Anträgen zuhanden des Gemeinderates
 abgeben.
 
-Musterreglement über den Finanzhaushalt der Einwohnergemeinden 610.612
+Anhang zu den Ausführungsbestimmungen zum Musterreglement
+über den Finanzhaushalt der Einwohnergemeinden
+
+610.612
 
 XII. Übergangs- und Schlussbestimmungen
 Art. 74
@@ -850,14 +878,23 @@ Ort, Datum
 3
 4
 
+5
+6
+7
+
 Einwohnergemeinderat ...
 Der/Die Präsident/-in: ...
 Der/Die Gemeindeschreiber/-in: ...
 
 Vom Regierungsrat erlassen am 6. April 2004 (Publikation durch Verweisung,
-ABl 2004, 437/538)
+ABl 2004, 437/538); geändert durch das Einführungsgesetz zum Partnerschaftsgesetz
+vom 25. Oktober 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1755)
 GDB 101
 GDB 630.11
 Diese Beträge beziehen sich auf den Landesindex der Konsumentenpreise, Stand
 Dezember 2003 = 109,1 Punkte. Sie erhöhen sich alle fünf Jahre automatisch gemäss
 der aufgelaufenen Teuerung, erstmals auf den 1. Januar 2008.
+GDB 101
+GDB 134.1
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 9.)
