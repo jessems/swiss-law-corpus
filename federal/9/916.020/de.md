@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20060101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 13. Dezember 2005)
+vom 23. November 2005 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -308,7 +308,7 @@ b.
 ihre Aufgaben im Krisenfall;
 
 SR 172.021
-SR 916.351.0; AS 2005 5567. Diese Verordnung tritt am 1. Jan. 2007 in Kraft.
+SR 916.351.0
 
 Primärproduktion
 
@@ -322,21 +322,17 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 11
-
-Übergangsbestimmungen
-
-1 Betriebe, die nach Artikel 3 meldepflichtig sind, müssen ihre Aktivität der zustän-
-
-digen Stelle des Kantons bis zum 1. Juli 2006 melden.
-2 Die Kantone können bis zum 1. Januar 2007 nicht akkreditierte Organisationen zur
-
-Kontrolle beiziehen.
+Art. 1110
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
+10
+
+Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 5
 
