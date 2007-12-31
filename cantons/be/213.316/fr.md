@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121599/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/121614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -263,7 +263,7 @@ Art. 25
 Mandat d'amener
 1 Une personne en cause dûment citée, mais ayant fait défaut sans excuse suffisante, peut être amenée
 
-par la police.
+par les organes de police du canton et des communes [Teneur du 11. 3. 2007] .
 2 Le mandat d'amener est décerné par le préfet. Les dispositions du Code de procédure pénale sont
 
 applicables par analogie.
@@ -317,9 +317,11 @@ Information de l'autorité sociale [Teneur du 11. 6. 2001]
 Il y a lieu d'informer l'autorité sociale [Teneur du 11. 6. 2001] compétente s'il est à craindre que la privation
 de liberté créera des difficultés matérielles à des personnes dont l'intéressé a la charge.
 Art. 32
-Recours à la police
-1 En cas de besoin, la personne en cause sera amenée dans l'établissement avec l'aide de la police.
-2 Le préfet ordonne le recours à la police.
+Recours aux organes de police du canton et des communes [Teneur du 11. 3. 2007]
+1 En cas de besoin, la personne en cause sera amenée dans l'établissement avec l'aide des organes de
+
+police du canton et des communes [Teneur du 11. 3. 2007] .
+2 Le préfet ordonne le recours aux organes de police du canton et des communes [Teneur du 11. 3. 2007] .
 
 3. Voies de recours en cas de mesures sans privation de liberté
 Art. 33
@@ -354,7 +356,6 @@ vice-présidentes et de 12 à 15 juges spécialisés. [Teneur du 16. 4. 2003]
 2 Les membres de la commission de recours exercent leur fonction à titre accessoire.
 
 Art. 37
-
 Présidence
 La Cour suprême désigne parmi ses membres et membres suppléants le président ou la présidente ainsi
 que les vice-présidents ou vice-présidentes.
@@ -412,6 +413,7 @@ par décret du Grand Conseil.
 Art. 43
 Traitement d'urgence, liquidation par le juge dirigeant les débats
 1 Les recours doivent être traités d'urgence.
+
 2 Le juge dirigeant les débats liquide en qualité de juge unique les recours retirés, devenus sans objet ou
 
 manifestement irrecevables.
@@ -468,10 +470,10 @@ Art. 50
 2 Si elle n'est pas en mesure de les payer, ils sont pris en charge par la collectivité publique tenue de
 
 verser l'aide sociale. [Teneur du 11. 6. 2001]
+
 3 Les frais qu'assume la collectivité publique en application de l'alinéa 2 sont assimilés à de l'aide
 
 matérielle et admis en tant que tels à la compensation des charges au sens de la législation sur l'aide
-
 sociale. [Teneur du 11. 6. 2001]
 VI. Exécution de la loi
 Art. 51
@@ -533,8 +535,8 @@ Au nom du Grand Conseil,
 le président: Krebs
 le chancelier: Nuspliger
 Approuvée par le Conseil fédéral le 25 juin 1990.
-ACE no 3269 du 12 septembre 1990: entrée en vigueur le 1er janvier 1991
 
+ACE no 3269 du 12 septembre 1990: entrée en vigueur le 1er janvier 1991
 Appendice
 22.11.1989 L
 BL 1990/84; en vigueur dès le 1. 1. 1991
@@ -553,3 +555,5 @@ ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 20
 ROB 04–8; en vigueur dès le 1. 3. 2004
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
