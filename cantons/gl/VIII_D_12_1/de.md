@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36070/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/36071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7215"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem
 
 GS II F/2
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 3
 
@@ -158,12 +158,8 @@ Beschluss über die Taggelder und Reiseentschädigungen für Behördenund Kommis
 3 Für das Verfahren vor dem Schiedsgericht gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes2).
 
 III. Beitrag des Kantons und der Gemeinden
-Art. 13 *
-1
-
-Der alljährlich wiederkehrende Beitrag des Kantons an die Invalidenversicherung nach Artikel 78 und 78bis IVG ist zu zwei Dritteln vom Kanton und zu
-einem Drittel von den Ortsgemeinden zu erbringen.
-2 Die Gemeindeanteile werden aufgrund der aktuellsten mittleren Einwohnerzahl berechnet.
+Art. 13 **
+......
 
 IV. Schlussbestimmungen
 Art. 14
@@ -183,14 +179,20 @@ LG 1. Mai 2005
 Art. 12 in Kraft ab sofort (Anpassung von Gesetzen an die Verwaltungsorganisation 2006)
 LG 1. Mai 2005
 (SBE 9. Bd. Heft 4 S. 225)
-Art. 13 Abs. 2 in Kraft ab 1. Januar 2005 (rückwirkend)
+(Art. 13 Abs. 2) in Kraft ab 1. Januar 2005 (rückwirkend)
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 4 in Kraft ab LG 7. Mai 2006
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 324)
+Art. 13 (+) in Kraft ab 1. Januar 2008; s. auch Übergangsbestimmungen (NFA)
 
-1) GS II C/1/2
-2) GS III G/1
+1) GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
+2)
+
+GS III G/1
+B des RR 15. November 1993
+** Aufgehoben LG 6. Mai 2007
+
 3)
 
 4
-
-B des RR 15. November 1993
