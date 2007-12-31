@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.111"
 title: "Reglement über die kaufmännische Berufsmaturität"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/66327/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12878"
 format: "pdf"
 ---
@@ -140,12 +140,13 @@ Gebühren
 
 Gleichzeitig mit der Anmeldung zur Aufnahmeprüfung ist die von der Bildungsdirektion festgesetzte Gebühr zu
 entrichten.
-Prüfungsfreie Aufnahme 5
+Prüfungsfreie Aufnahme 6
 
 § 8a
 
-Der prüfungsfreie Übertritt in die Berufsmaturitätsschule richtet sich nach dem Reglement betreffend die prüfungsfreie
-Aufnahme in die Berufsmaturitätsschule 6 .
+Der prüfungsfreie Übertritt in die Berufsmaturitätsschule richtet sich nach der Vollzugsverordnung über die prüfungsfreie
+Aufnahme in lehrbegleitende Berufsmittelschulen sowie in Fach-, Handels- und Wirtschaftsmittelschulen
+(Aufnahmeverordnung Berufsmittelschulen) 7 .
 IV.
 § 9
 
@@ -192,10 +193,9 @@ höchstens zwei Fachnoten ungenügend sind;
 3.
 
 die Differenz der ungenügenden Fachnoten zur Note 4.0 gesamthaft den Wert 2.0 nicht übersteigt.
-
 2 Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, kann provisorisch promoviert werden, jedoch nur
-ein Mal während der ganzen Ausbildung.
 
+ein Mal während der ganzen Ausbildung.
 V.
 § 12
 
@@ -280,7 +280,6 @@ Maturitätsprüfung.
 Wiederholung der Berufsmaturitätsprüfung
 
 1 Wer die Berufsmaturitätsprüfung nicht bestanden hat, kann sie einmal wiederholen.
-
 2 Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen befindet die
 Berufsbildungskommission.
 3 Zu wiederholen sind bei der Berufsmaturitätsprüfung alle Prüfungen jener Fächer, in denen beim ersten Mal eine
@@ -349,4 +348,8 @@ Fassung gemäss Beschluss der Berufsbildungskommission vom 9. Juni 2006, A 2006,
 
 6
 
-NG 311.111.1
+Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2007, A 2007, 2051; in Kraft seit 1. Januar 2008
+
+7
+
+NG 313.113
