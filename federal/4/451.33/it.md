@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla protezione delle paludi d’importanza nazionale
 451.33
 
 (Ordinanza sulle paludi)
-del 7 settembre 1994 (Stato 1° luglio 2007)
+del 7 settembre 1994 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -239,10 +239,9 @@ Prestazioni della Confederazione
 1 La Confederazione consiglia e appoggia i Cantoni nell’adempimento dei compiti
 
 previsti dalla presente ordinanza.
-2 Le indennità della Confederazione per i provvedimenti previsti giusta gli articoli 3,
+2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 3, 5 e 8
 
-5 e 8 della presente ordinanza sono retti dagli articoli 17 e 19 dell’ordinanza del
-16 gennaio 199110 sulla protezione della natura e del paesaggio (OPN).11
+della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 199110 sulla protezione della natura e del paesaggio.11
 Art. 1212
 Art. 13
 
@@ -257,6 +256,7 @@ zione della LPN13, proposta con messaggio del 26 giugno 199114.
 
 10
 11
+
 12
 13
 14
@@ -264,7 +264,9 @@ zione della LPN13, proposta con messaggio del 26 giugno 199114.
 4
 
 RS 451.1
-Nuovo testo giusta il n. II 4 dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996 (RU 1996 225).
+Nuovo testo giusta il n. I 7 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1799).
 In vigore dal 1° feb. 1996.
 FF 1991 III 897
@@ -4996,7 +4998,7 @@ Elenco delle paludi d’importanza nazionale
 
 78
 
-Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
+Il testo del presente all., e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Conformemente
 all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’ambiente (UFAM),
 3003 Berna e presso i Cantoni.

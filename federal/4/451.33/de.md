@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Verordnung vom 7. September 1994 über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nationaler Bedeutung
 451.33
 
 (Flachmoorverordnung)
-vom 7. September 1994 (Stand am 1. Juli 2007)
+vom 7. September 1994 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -121,11 +121,6 @@ zur Aufrechterhaltung der bisherigen landwirtschaftlichen Nutzung nur solche Bau
 Bodenveränderungen vorgenommen werden, die dem Schutzziel nicht
 widersprechen;
 
-e.
-
-unmittelbar standortgebundene Massnahmen gegen Naturereignisse naturnah
-und nur zum Schutz des Menschen erfolgen; ausgeschlossen sind Massnahmen zum Schutz von Bauten und Anlagen, die nach dem 1. Juni 1983 in
-
 Fassung gemäss Ziff. II 3 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 in Kraft seit 1. Aug. 2005 (AS 2005 2695).
@@ -136,8 +131,13 @@ Flachmoorverordnung
 
 451.33
 
+e.
+
+unmittelbar standortgebundene Massnahmen gegen Naturereignisse naturnah
+und nur zum Schutz des Menschen erfolgen; ausgeschlossen sind Massnahmen zum Schutz von Bauten und Anlagen, die nach dem 1. Juni 1983 in
 ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt
 wurden;
+
 f.
 
 die nach dem 1. Juni 1983 erstellten Bauten und Anlagen zu Lasten der
@@ -189,13 +189,7 @@ getroffen werden.
 schutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer Erhaltung
 nicht gefährdet sind, höchstens sechs Jahre. Das Eidgenössische Departement für
 Umwelt, Verkehr, Energie und Kommunikation9 bezeichnet diese Kantone.
-Art. 7
 
-Vorsorglicher Schutz
-
-Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie
-erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
 8
 9
 
@@ -206,9 +200,16 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 3
 
 451.33
-Art. 8
+Art. 7
 
 Natur- und Heimatschutz
+
+Vorsorglicher Schutz
+
+Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
+sind in den Objekten jegliche Bauten, Anlagen und Bodenveränderungen sowie
+erhebliche Nutzungsänderungen verboten. Die Kantone können Ausnahmen bewilligen, sofern sie mit Artikel 5 vereinbar sind.
+Art. 8
 
 Behebung von Schäden
 
@@ -239,10 +240,29 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 199110 über den Natur- und Heimatschutz (NHV).11
+dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
+16. Januar 199110 über den Natur- und Heimatschutz.11
 Art. 1212
+
+10
+11
+
+12
+
+4
+
+SR 451.1
+Fassung gemäss Ziff. I 7 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
+(AS 2004 1799).
+
+Flachmoorverordnung
+
 Art. 13
+
+451.33
 
 Inkrafttreten
 
@@ -255,25 +275,17 @@ Verordnung tritt mit Ausnahme von Artikel 5 Absatz 2 Buchstabe f am
 
 rung des NHG13 (gemäss Botschaft vom 26. Juni 199114) in Kraft.
 
-10
-11
-12
 13
 14
 
-4
-
-SR 451.1
-Fassung gemäss Ziff. II 4 der V vom 18. Dez. 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 225).
-Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
-(AS 2004 1799).
 In Kraft seit 1. Febr. 1996.
 BBl 1991 III 1121
 
+5
+
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Anhang 115
 (Art. 1)
@@ -322,6 +334,8 @@ Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
 15
+
+6
 
 Langnau am Albis
 Ottenbach
@@ -395,6 +409,9 @@ Stäfa
 1994
 1994
 
+Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2585).
+
 1996
 
 1996
@@ -407,12 +424,9 @@ Stäfa
 2004
 2007
 
-Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2585).
-
-5
-
 451.33
+
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -461,10 +475,6 @@ Nr. Lokalität
 868 Moos Schönenhof
 16
 
-6
-
-Natur- und Heimatschutz
-
 Gemeinde(n)
 
 Hombrechtikon
@@ -511,8 +521,6 @@ Boppelsen
 Weiningen
 Dietikon
 Wallisellen
-
-Das Objekt liegt in den Gemeinden Turbenthal ZH/Bichelsee TG.
 
 Aufnahme Revisionen
 
@@ -565,9 +573,11 @@ Aufnahme Revisionen
 1996
 1996
 
-451.33
+Das Objekt liegt in den Gemeinden Turbenthal ZH/Bichelsee TG.
 
-Flachmoorverordnung
+7
+
+451.33
 
 Nr. Lokalität
 
@@ -614,6 +624,10 @@ Nr. Lokalität
 2210 Hofhalden
 17
 18
+
+8
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -662,6 +676,9 @@ Bäretswil
 Bäretswil
 Bäretswil
 Hittnau
+
+Das Objekt liegt in den Gemeinden Hütten ZH/Wollerau SZ.
+Das Objekt liegt in den Gemeinden Waltalingen ZH/Oberneunforn TG.
 
 1994
 1994
@@ -716,14 +733,9 @@ Hittnau
 
 1996
 
-Das Objekt liegt in den Gemeinden Hütten ZH/Wollerau SZ.
-Das Objekt liegt in den Gemeinden Waltalingen ZH/Oberneunforn TG.
-
-7
-
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -833,8 +845,6 @@ Gsteig
 19
 20
 
-8
-
 1996
 
 1994
@@ -871,20 +881,21 @@ Gsteig
 1996
 1996
 1996
+1996
+1996
+
 1996
 
 Das Objekt liegt in den Gemeinden Richterswil ZH/Wollerau SZ.
 Das Objekt liegt in den Gemeinden Maschwanden ZH/Cham, Hünenberg ZG.
 
-1996
-
-1996
+9
 
 451.33
 
-Flachmoorverordnung
-
 Nr. Lokalität
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -969,6 +980,8 @@ Thierachern
 21
 22
 
+10
+
 Aufnahme Revisionen
 
 1996
@@ -1014,34 +1027,34 @@ Aufnahme Revisionen
 1998
 1994
 
-1996
-1996
-1996
-1996
-1998
-1998
-
-1996
-
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996
-1996
-1996
-
 Das Objekt liegt in den Gemeinden Gampelen, Ins BE/Marin-Epagnier NE.
 Das Objekt liegt in den Gemeinden Kallnach BE/Fräschels FR.
 
-9
+1996
+1996
+1996
+1996
+1998
+1998
+
+1996
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+1996
+1996
+1996
 
 451.33
+
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -1068,8 +1081,6 @@ Nr. Lokalität
 3115 Moor westl. Wissenbach/
 Gurnigel
 3118 Stierenberg/Alp Brändli
-
-Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -1153,8 +1164,6 @@ und Teufen
 
 23
 
-10
-
 Aufnahme Revisionen
 
 1998
@@ -1184,11 +1193,13 @@ Aufnahme Revisionen
 
 Das Objekt liegt in den Gemeinden Habkern, Oberried am Brienzersee BE/Flühli LU.
 
+11
+
 451.33
 
-Flachmoorverordnung
-
 Nr. Lokalität
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -1274,6 +1285,7 @@ Grindelwald
 Grindelwald
 3599 nordöstlich Oberläger
 Grindelwald
+12
 
 Aufnahme Revisionen
 
@@ -1314,11 +1326,6 @@ Aufnahme Revisionen
 1996
 1996
 1994
-
-1996
-
-1996
-
 1996
 1996
 1998
@@ -1326,11 +1333,14 @@ Aufnahme Revisionen
 1996
 1996
 1996
-11
+
+1996
+
+1996
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -1448,8 +1458,6 @@ Kanton Luzern
 2402 Wauwilermoos
 2403 Hagimoos
 
-12
-
 Adligenswil, Meggen
 Adligenswil, Udligenswil
 Ebikon
@@ -1482,16 +1490,17 @@ Kottwil
 1994
 1996
 1994
-1994
-1994
 
 1996
 
 1996
+
+1994
+1994
+
+13
 
 451.33
-
-Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -1541,6 +1550,10 @@ Sattelpass
 28
 29
 30
+
+14
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -1626,13 +1639,6 @@ Flühli
 1994
 1996
 
-1996
-
-1996
-
-1996
-2007
-
 Das Objekt liegt in den Gemeinden Kriens, Schwarzenberg LU/Hergiswil NW.
 Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
 Das Objekt liegt in den Gemeinden Udligenswil LU/Küssnacht am Rigi SZ.
@@ -1641,11 +1647,16 @@ Das Objekt liegt in den Gemeinden Entlebuch LU/Sarnen OW.
 Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
 Das Objekt liegt in den Gemeinden Flühli LU/Giswil OW.
 
-13
+1996
+
+1996
+
+1996
+2007
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -1787,14 +1798,14 @@ Kanton Uri
 31
 32
 
-14
-
 Das Objekt liegt in den Gemeinden Flühli LU/Habkern, Oberried am Brienzersee BE.
 Das Objekt liegt in den Gemeinden Entlebuch LU/Alpnach OW.
 
+15
+
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -1930,20 +1941,22 @@ Hinter Gwürz
 35
 36
 
-2007
-
-1996
-
-2007
+16
 
 Das Objekt liegt in den Gemeinden Andermatt UR/Tujetsch GR.
 Das Objekt liegt in den Gemeinden Wollerau SZ/Hütten ZH.
 Das Objekt liegt in den Gemeinden Schübelbach, Reichenburg SZ/Bilten GL.
 Das Objekt liegt in den Gemeinden Innerthal SZ/Oberurnen GL.
 
-15
+2007
+
+1996
+
+2007
 
 451.33
+
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -1969,8 +1982,6 @@ Nr. Lokalität
 2698 Charetalp
 2709 Glattalp
 2896 Schlänggli-Biberbrugg
-
-Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -2038,8 +2049,6 @@ Einsiedeln
 38
 39
 
-16
-
 Aufnahme Revisionen
 
 1994
@@ -2064,6 +2073,10 @@ Aufnahme Revisionen
 1994
 1998
 1996
+
+1998/
+2007
+
 1994
 1994
 1998
@@ -2088,12 +2101,11 @@ Das Objekt liegt in den Gemeinden Rothenthurm SZ/Oberägeri ZG.
 Das Objekt liegt in den Gemeinden Wollerau SZ/Hütten ZH.
 Das Objekt liegt in den Gemeinden Küssnacht am Rigi SZ/Udligenswil LU.
 
-1998/
-2007
+17
 
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -2232,16 +2244,18 @@ Kerns
 1996
 1996
 
-1996
-
 Kanton Obwalden
 281 Distelboden
 290 Melchsee
 297 Tannen
 
-17
+18
+
+1996
 
 451.33
+
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -2291,10 +2305,6 @@ Nr. Lokalität
 42
 43
 
-18
-
-Natur- und Heimatschutz
-
 Gemeinde(n)
 
 Alpnach
@@ -2338,11 +2348,6 @@ Giswil
 Giswil43
 Giswil
 Giswil
-
-Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
-Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
-Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
-Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
 
 Aufnahme Revisionen
 
@@ -2392,9 +2397,16 @@ Aufnahme Revisionen
 
 1996
 
+Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
+Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
+Das Objekt liegt in den Gemeinden Sarnen OW/Entlebuch LU.
+Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
+
+19
+
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -2497,8 +2509,6 @@ Oberurnen48
 1994
 1996
 
-1996
-
 Kanton Nidwalden
 1957 Grossriet/Gnappiriet
 2583 Eggen Rieter
@@ -2527,17 +2537,19 @@ Kanton Glarus
 47
 48
 
+20
+
 Das Objekt liegt in den Gemeinden Giswil OW/Flühli LU.
 Das Objekt liegt in den Gemeinden Alpnach OW/Entlebuch LU.
 Das Objekt liegt in den Gemeinden Hergiswil NW/Kriens, Schwarzenberg LU.
 Das Objekt liegt in den Gemeinden Bilten GL/ Schübelbach, Reichenburg SZ.
 Das Objekt liegt in den Gemeinden Oberurnen GL/Innerthal SZ.
 
-19
+1996
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -2646,6 +2658,10 @@ Unterägeri
 1994
 1994
 
+1996
+
+1996
+
 Kanton Zug
 1223 Heumoos
 1224 Chnoden
@@ -2677,18 +2693,14 @@ Kanton Zug
 49
 50
 
-20
-
 Das Objekt liegt in den Gemeinden Oberägeri ZG/Rothenthurm SZ.
 Das Objekt liegt in den Gemeinden Cham, Hünenberg ZG/Maschwanden ZH.
 
-1996
-
-1996
+21
 
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -2826,6 +2838,8 @@ Kanton Freiburg
 53
 54
 
+22
+
 2001/
 2007
 2001
@@ -2840,11 +2854,9 @@ Das Objekt liegt in den Gemeinden Gletterens, Portalban FR/Chevroux VD.
 Das Objekt liegt in den Gemeinden Forel FR/Chevroux VD.
 Das Objekt liegt in den Gemeinden Cheyres FR/Yvonand VD.
 
-21
-
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -2953,7 +2965,9 @@ Gisleren/Schönauwald
 58
 59
 
-22
+1996
+1996
+1996
 
 Das Objekt liegt in den Gemeinden Saint-Martin FR/La Rogivue VD.
 Das Objekt liegt in den Gemeinden Charmey FR/Rougemont VD.
@@ -2961,13 +2975,11 @@ Das Objekt liegt in den Gemeinden Fräschels FR/Kallnach BE.
 Das Objekt liegt in den Gemeinden Gais AR/Appenzell, Rüte AI.
 Das Objekt liegt in den Gemeinden Hundwil AR/Schwende AI.
 
-1996
-1996
-1996
+23
 
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -3104,10 +3116,7 @@ Kanton St. Gallen
 61
 62
 
-1996
-1996
-
-1996
+24
 
 1994
 1994
@@ -3117,9 +3126,14 @@ Das Objekt liegt in den Gemeinden Hundwil, Urnäsch AR/Krummenau SG.
 Das Objekt liegt in den Gemeinden Appenzell, Rüte AI/Gais AR.
 Das Objekt liegt in den Gemeinden Schwende AI/Hundwil AR.
 
-23
+1996
+1996
+
+1996
 
 451.33
+
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -3168,10 +3182,6 @@ Kaltbrunner Riet
 568 Malunriet
 570 Sabrens
 63
-
-24
-
-Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -3267,26 +3277,26 @@ Wartau
 1994
 1994
 
+1996
+
+1996
+
+1996
+1996
+
+1996
+1996
+
+1996
+1996
+1996
+1996
+
 Das Objekt liegt in den Gemeinden Bronschhofen SG/Wuppenau TG.
 
-1996
-
-1996
-
-1996
-1996
-
-1996
-1996
-
-1996
-1996
-1996
-1996
+25
 
 451.33
-
-Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -3334,6 +3344,10 @@ Ampferenbödeli
 1830 Vorder Benkner Riet
 1833 Gastermatt
 64
+
+26
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -3434,17 +3448,15 @@ Schänis
 1996
 1994
 
-1996
-
-1996
-
 Das Objekt liegt in den Gemeinden Krummenau SG/Hundwil, Urnäsch AR.
 
-25
+1996
+
+1996
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -3560,6 +3572,10 @@ Langwies
 1994
 1994
 
+1996
+
+1996
+
 Kanton Graubünden
 438 Sältenüeb
 453 Cani
@@ -3588,15 +3604,9 @@ Kanton Graubünden
 706 Val Fenga Ost
 722 Bargaboden
 
-26
-
-1996
-
-1996
+27
 
 451.33
-
-Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -3645,6 +3655,9 @@ Plustorna
 1011 Cavarschons
 1028 Lag digl Oberst
 1030 Cuolms da Breil
+28
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -3742,13 +3755,12 @@ Breil/Brigels
 1996
 1994
 1994
-27
 
 451.33
 
-Nr. Lokalität
+Flachmoorverordnung
 
-Natur- und Heimatschutz
+Nr. Lokalität
 
 Gemeinde(n)
 
@@ -3838,11 +3850,6 @@ Avers
 65
 66
 
-28
-
-Das Objekt liegt in den Gemeinden Tujetsch GR/Andermatt UR.
-Das Objekt liegt in den Gemeinden Vrin GR/Aquila TI.
-
 Aufnahme Revisionen
 
 1994
@@ -3889,9 +3896,12 @@ Aufnahme Revisionen
 1994
 1994
 
-451.33
+Das Objekt liegt in den Gemeinden Tujetsch GR/Andermatt UR.
+Das Objekt liegt in den Gemeinden Vrin GR/Aquila TI.
 
-Flachmoorverordnung
+29
+
+451.33
 
 Nr. Lokalität
 
@@ -3941,6 +3951,9 @@ Chantunatsch
 2285 God da Staz
 2286 Choma Suot-Palüd Chapè
 2360 Alp Neaza
+30
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -4039,11 +4052,10 @@ Pignia
 1998
 1998
 1994
-29
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -4176,14 +4188,14 @@ Kanton Thurgau
 67
 68
 
-30
-
 Das Objekt liegt in den Gemeinden Wuppenau TG/Bronschhofen SG.
 Das Objekt liegt in den Gemeinden Bichelsee TG/Turbenthal ZH.
 
+31
+
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -4324,16 +4336,16 @@ Kanton Tessin
 69
 70
 
-1996
+32
 
 Das Objekt liegt in den Gemeinden Oberneunforn TG/Waltalingen ZH.
 Das Objekt liegt in den Gemeinden Aquila TI/Vrin GR.
 
-31
+1996
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -4487,11 +4499,9 @@ la Côte, sud-est
 507 Le Brassus
 508 La Burtignière
 
-32
+33
 
 451.33
-
-Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -4537,6 +4547,10 @@ Nr. Lokalität
 74
 75
 76
+
+34
+
+Natur- und Heimatschutz
 
 Gemeinde(n)
 
@@ -4643,11 +4657,9 @@ Das Objekt liegt in den Gemeinden Yvonand VD/Cheyres FR.
 Das Objekt liegt in den Gemeinden La Rogivue VD/Saint-Martin FR.
 Das Objekt liegt in den Gemeinden Rougemont VD/Charmey FR.
 
-33
-
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Nr. Lokalität
 
@@ -4771,6 +4783,12 @@ Troistorrents
 1994
 1998
 
+1998
+1998
+
+1998
+1998
+
 Kanton Wallis
 1363 Poutafontana
 1364 Marais d’Ardon
@@ -4792,17 +4810,11 @@ et de Chamoson
 2022 Lac de Morgins
 2025 Les Moilles
 
-34
-
-1998
-1998
-
-1998
-1998
+35
 
 451.33
 
-Flachmoorverordnung
+Natur- und Heimatschutz
 
 Nr. Lokalität
 
@@ -4885,12 +4897,6 @@ Kanton Neuenburg
 1471 La Sagnette/Les Tourbières
 1828 Le Bied des Ponts-de-Martel
 2294 Le Fanel
-
-2007
-
-1996/
-2007
-
 Kanton Genf
 1470 Prés de Villette
 Kanton Jura
@@ -4909,13 +4915,18 @@ Kanton Jura
 
 77
 
+36
+
 Das Objekt liegt in den Gemeinden Marin-Epagnier NE/Gampelen, Ins BE.
 
-35
+2007
+
+1996/
+2007
 
 451.33
 
-Natur- und Heimatschutz
+Flachmoorverordnung
 
 Anhang 278
 (Art. 2)
@@ -4924,27 +4935,21 @@ Umschreibung der Flachmoore von nationaler Bedeutung
 
 78
 
-36
-
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
 (siehe AS 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Nach Art. 2 Abs. 2
 kann er jederzeit beim Bundesamt für Umwelt und bei den Kantonen eingesehen werden.
-
-451.33
-
-Flachmoorverordnung
-
-Anhang 379
-
-79
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 25. Febr. 2004, mit Wirkung seit
-1. Mai 2004 (AS 2004 1799).
 
 37
 
 451.33
 
+Natur- und Heimatschutz
+
+Anhang 379
+
+79
+
 38
 
-Natur- und Heimatschutz
+Aufgehoben durch Ziff. II Abs. 3 der V vom 25. Febr. 2004, mit Wirkung seit
+1. Mai 2004 (AS 2004 1799).
