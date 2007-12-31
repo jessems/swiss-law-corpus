@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.4.1"
 title: "Gesetz über die Staatsanwaltschaft"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/21395/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4884"
 format: "pdf"
 ---
@@ -26,25 +26,8 @@ Organisation
 Art. 1
 Die Staatsanwaltschaft besteht aus einem General-Prokurator und einem
 Substituten.
-Art. 2
-1 Der General-Prokurator muss Aktivbürger, über 25 Jahre alt und befähigt
-sein, den Beruf eines Fürsprechers auszuüben. Diese Befähigung wird
-durch die gewöhnliche Prüfung oder durch eine in den öffentlichen höhern
-Amtsverrichtungen erworbene Erfahrung erwiesen sein. Der Substitut
-muss zur Zeit seiner Ernennung Rechtslizenziat sein.
-2 Die zwei Mitglieder der Staatsanwaltschaft müssen die französische und
-deutsche Sprache kennen.
-Art. 3
-Die Beamten der Staatsanwaltschaft werden vom Staatsrat auf die Dauer
-von fünf Jahren ernannt und sind wieder wählbar. Sie können abberufen
-werden.
-
-1
-
-Staatsanwaltschaft – G
-
-122.4.1
-
+Art. 2 und 3
+…
 Art. 4
 1 Die Staatsanwaltschaft untersteht der Aufsicht des Justizrats; die
 Einzelheiten werden in der Spezialgesetzgebung geregelt.
@@ -54,6 +37,13 @@ dienlich sein können.
 Art. 5
 Der Substitut übt die Verrichtungen der Staatsanwaltschaft unter der
 Leitung des General-Prokurators aus.
+
+1
+
+Staatsanwaltschaft – G
+
+122.4.1
+
 Art. 6
 Der Staatsrat kann, wenn er es für geeignet findet, den General-Prokurator
 und seinen Substituten durch Personen nach seiner eigenen Wahl ersetzen.
@@ -79,23 +69,21 @@ Art. 9
 1 Der General-Prokurator darf sich nicht über vier Tage entfernen, ohne
 vorher den Präsidenten des Kantonsgerichts hievon in Kenntnis gesetzt zu
 haben.
-2
-
-Staatsanwaltschaft – G
-
-122.4.1
-
-2
-
-Für jede Abwesenheit von über acht Tagen wird die Erlaubnis des
+2 Für jede Abwesenheit von über acht Tagen wird die Erlaubnis des
 Kantonsgerichts erheischt.
-
 Art. 10
 Der Substitut darf für seine eigenen Geschäfte nicht ohne die Einwilligung
 seines Vorstandes abwesend sein.
 Art. 11
 Der General-Prokurator und der Substitut können nicht in den
 Militärdienst berufen werden.
+
+2
+
+Staatsanwaltschaft – G
+
+122.4.1
+
 Art. 12
 Bei öffentlichen Zeremonien nehmen der General-Prokurator und sein
 Substitut den Rang nach dem Kantonsgerichte ein.
@@ -119,12 +107,6 @@ Staatsrat kann indessen einen andern Verteidiger wählen, aber in diesem
 Falle hat der General-Prokurator nichtsdestoweniger die Pflicht, seine
 Meinung über die Frage abzugeben, wenn er von der Direktion, welche es
 betrifft, dazu aufgefordert wird.
-3
-
-Staatsanwaltschaft – G
-
-122.4.1
-
 Art. 17
 In allen Fällen und selbst dann, wenn die Sache nicht streitig ist, gibt die
 Staatsanwaltschaft in den ihr vorgelegten Fragen dem Staatsrat oder seinen
@@ -133,6 +115,13 @@ Art. 18
 Die Staatsanwaltschaft hat ebenfalls das Recht, in Zivilprozessen zwischen
 Partikularen in den in der Strafprozessordnung vorhergesehenen Fällen
 einzuschreiten.
+
+3
+
+Staatsanwaltschaft – G
+
+122.4.1
+
 Art. 19
 Erhält sie auf amtlichem Wege Kenntnis, dass die Interessen eines
 Minderjährigen, einer verheirateten Frau oder eines Interdizierten entweder
@@ -160,6 +149,15 @@ Art. 24
 1 In Straf- und in Fiskalsachen erhält die vor den Gerichtsbehörden
 funktionierende Staatsanwaltschaft eine Entschädigung von 10 Franken für
 jeden Sitzungstag.
+2 Muss sich dieselbe von der Hauptstadt entfernen, so hat sie auf die
+Reiseentschädigungen Anspruch, welche durch die in Kraft bestehenden
+Tarife festgesetzt sind.
+Art. 25
+Wenn die Staatsanwaltschaft in Zivilsachen die Rechte des Staates vor den
+Gerichten zu verteidigen berufen ist, so erhält sie, wenn der Staat den
+Prozess gewinnt, die gleichen Emolumente wie die Fürsprecher. In dem
+Falle, wo der Staat den Prozess verliert, darf sie nur ihre Ausgaben
+beanspruchen.
 
 4
 
@@ -167,18 +165,6 @@ Staatsanwaltschaft – G
 
 122.4.1
 
-2
-
-Muss sich dieselbe von der Hauptstadt entfernen, so hat sie auf die
-Reiseentschädigungen Anspruch, welche durch die in Kraft bestehenden
-Tarife festgesetzt sind.
-
-Art. 25
-Wenn die Staatsanwaltschaft in Zivilsachen die Rechte des Staates vor den
-Gerichten zu verteidigen berufen ist, so erhält sie, wenn der Staat den
-Prozess gewinnt, die gleichen Emolumente wie die Fürsprecher. In dem
-Falle, wo der Staat den Prozess verliert, darf sie nur ihre Ausgaben
-beanspruchen.
 Art. 26
 Die Staatsanwaltschaft hat kein Recht auf eine Vergütung für die
 Beratungen, Berichte, Skripturen, die sie für das Kantonsgericht, den
