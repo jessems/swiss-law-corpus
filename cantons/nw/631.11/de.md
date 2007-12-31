@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollziehungsverordnung zum Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65065/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Bereich 9
 
 Die Einmündungen des Steinibaches und des Buoholzbaches gehören auf eine Distanz von 50 m ab dem Uferrand des
 Aabettes gemessen zur Engelbergeraa.
-§ 10 – 14
+§ 10 –14
 
 ... 9
 
@@ -461,7 +461,7 @@ E.
 
 Schiffahrt
 
-§ 37 – 46
+§ 37 –46
 
 ... 8
 
@@ -469,7 +469,7 @@ IV.
 
 FINANZIELLE BESTIMMUNGEN
 
-§ 47 – 47h
+§ 47 –47h
 § 48
 
 ... 15
@@ -481,8 +481,9 @@ Kaufpreis bei Abtretung von Seegrund oder Strandboden zu Eigentum (Art. 3 Abs. 2
 Grundpreis
 
 Zuschlag gemäss
-Total
 Gewässerschutzgesetzgebung
+
+Total
 
 1.
 
@@ -497,11 +498,9 @@ Fr. 25.–
 
 2.
 
-ausserhalb des Kantons Fr. 30.–
-wohnende
-Schweizerbürger und in
-der Schweiz ansässige
-Ausländer
+ausserhalb des Kantons wohnende Fr. 30.–
+Schweizerbürger und in der
+Schweiz ansässige Ausländer
 
 Fr. 10.–
 
@@ -564,15 +563,18 @@ b) Steuerveranlagung
 1 Die Wasserwerksteuer wird durch den Regierungsrat festgesetzt.
 2 Die Wasserwerksteuer beträgt je Bruttopferdekraft einen Drittel des bundesrechtlich zulässigen
 Wasserzinsmaximums.
-
 3 Die Werkbesitzer sind verpflichtet, alle der Festsetzung der Wasserwerksteuer dienlichen Auskünfte zu erteilen.
 
 § 53
 
-3. Nutzungsentschädigungen
+3. Nutzungsentschädigungen 17
 
 1 In den Verleihungen hat der Regierungsrat, sofern nicht ein Wasserzins oder eine Wasserwerksteuer zu entrichten
 ist, folgende jährlich zu entrichtende Nutzungsentschädigungen festzusetzen:
+
+Fr.
+
+Fr.
 
 1.
 
@@ -581,56 +583,182 @@ für die Fortleitung von Wasser aus
 Kantonsgrenze,
 je Kubikmeter
 
-Fr. –.05
+–.05
 
 bis
 
-Fr. –.20
+–.20
 
-2. 14
+2.
 
-für den Bezug von Steinen, Kies, Sand und
-dergleichen aus öffentlichen Gewässern,
+für den Bezug von Steinen, Kies, Sand
+und dergleichen aus öffentlichen
+Gewässern,
 je Kubikmeter
 
-3.–
+4.–
+
+bis
+
+8.–
+
+3.
+
+für die verleihungsweise Benützung von
+Seegebiet über öffentlichem Grund:
+a) Seegebiet allgemein
+6.50
+(Hafenanlagen, Bootshäuser, private
+Standplätze, Stege, Treppen usw.), je m2
+
+bis
+
+9.–
+
+Zuschlag für kurzfristige
+Bootsanlegemöglichkeit, sofern nicht
+über Fläche verrechnet
+
+40.–
+
+bis
+
+60.–
+
+Zuschlag für Standplatz, sofern nicht
+über Fläche verrechnet
+
+120.–
+
+bis
+
+170.–
+
+b) Nauen- und Bootsstandplätze für
+industrielle und gewerbliche Nutzungen,
+Anlegeplätze für Gastbetriebe, je m2
+
+4.–
 
 bis
 
 6.–
 
-3.
-
-für die verleihungsweise Benützung von Seegebiet:
-bis
-
-5.–
-
-a)
-
-für auf Pfählen erstellte
-2.–
-Bootshütten, Stege, Brücken sowie
-Flosse usw.,
-je Quadratmeter
-mindestens jedoch
-
-b)
-
-für die Boje
-
-30.–
-30.–
+c) Temporäre Anlegeplätze für Nauen, 2.–
+je m2
 
 bis
 
-100.–
+3.–
 
-Für Hafenanlagen und gewerbsmässig betriebene Bootsanlegeplätze setzt der
-Regierungsrat die Nutzungsentschädigungen, in denen jene für Stege, Flosse,
-Bojen usw. inbegriffen sind, von Fall zu Fall fest.
-2 Für die übrigen verleihungsbedürftigen Wassernutzungen setzt der Regierungsrat die jährlich zu entrichtenden
-Nutzungsentschädigungen von Fall zu Fall fest.
+d)
+
+4.
+
+Boje mit Bootsstandplatz
+
+230.–
+
+bis
+
+320.–
+
+e) Boje oder Einzelpfahl ohne
+Bootsstandplatz
+
+50.–
+
+bis
+
+70.–
+
+Mindestansatz für verleihungsweise
+Benützung von Seegebiet
+
+40.–
+
+bis
+
+60.–
+
+a) Seegebiet allgemein
+5.50
+(Hafenanlagen, Bootshäuser, private
+Standplätze, Stege, Treppen usw.), je m2
+
+bis
+
+7.50
+
+Zuschlag für kurzfristige
+Bootsanlegemöglichkeit, sofern nicht
+über Fläche verrechnet
+
+40.–
+
+bis
+
+60.–
+
+Zuschlag für Standplatz, sofern nicht
+über Fläche verrechnet
+
+120.–
+
+bis
+
+170.–
+
+b) Nauen- und Bootsstandplätze für
+industrielle und gewerbliche Nutzungen,
+Anlegeplätze für Gastbetriebe, je m2
+
+2.50
+
+bis
+
+3.50
+
+c) Temporäre Anlegeplätze für Nauen, 1.50
+je m2
+
+bis
+
+2.10
+
+für die verleihungsweise Benützung von
+Seegebiet über privatem Grund:
+
+d)
+
+Boje mit Bootsstandplatz
+
+230.–
+
+bis
+
+320.–
+
+e) Boje oder Einzelpfahl ohne
+Bootsstandplatz
+
+50.–
+
+bis
+
+70.–
+
+Mindestansatz für verleihungsweise
+Benützung von Seegebiet
+
+40.–
+
+bis
+
+60.–
+
+2 Für die übrigen verleihungsbedürftigen Wassernutzungen sowie in Sonderfällen setzt der Regierungsrat die jährlich
+zu entrichtenden Nutzungsentschädigungen von Fall zu Fall fest.
 
 § 54
 
@@ -638,81 +766,85 @@ Nutzungsentschädigungen von Fall zu Fall fest.
 
 1 Es werden folgende einmalige Verleihungsgebühren festgesetzt:
 
+Fr.
+
+Fr.
+
 1.
 
-Verleihung zur Fortleitung von Wasser aus
-öffentlichen Gewässern über die
-Kantonsgrenze, je Minutenliter
+Fortleitung von Wasser aus öffentlichen
+Gewässern über die Kantonsgrenze,
+je Minutenliter
 
-Fr. 5.–
+5.–
 
 bis
 
-Fr. 10.–
+10.–
 
 2.
 
-Verleihung zum Bezug von Steinen, Kies,
-Sand und dergleichen aus öffentlichen
-Gewässern
+Bezug von Steinen, Kies, Sand und
+dergleichen aus öffentlichen Gewässern
 
-100.–
+150.–
 
 bis
 
-1000.–
+20'000.–
 
 3.
 
-Verleihung zur Benützung von Seegebiet
-für Hafenanlagen, Bootshütten,
-Bootsstege, Bojen und dergleichen
-
-30.–
+Benützung von Seegebiet für
+150.–
+Hafenanlagen, Bootshütten, Bootsstege,
+Bojen
+und dergleichen
 
 bis
 
-300.–
+20'000.–
 
 4.
 
-Verleihung zur Nutzung der Wasserkraft
-eines öffentlichen Gewässers,
-je Bruttopferdekraft
-
-10.–
+Nutzung der Wasserkraft eines
+öffentlichen Gewässers, je
+Bruttopferdekraft
 
 bis
 
 50.–
 
-5. 10
+5.
 
-Verleihung zum Wasserbezug aus
-öffentlichen Gewässern zur Wärmenutzung
-– Grundgebühr
+Wasserbezug aus öffentlichen
+Gewässern zur Wärmenutzung
+–
+
+10.–
+
+Grundgebühr
+
+200.–
+
 – zuzüglich je kW installierte
 Verdampferleistung
-
-6. 10
+6.
 
 Verleihung zum Wasserbezug aus
 öffentlichen Gewässern zu anderen
 Zwecken,
 je Minutenliter
 
-200.–
 2.–
-
-3.–
+4.–
 
 bis
 
-6.–
+8.– 17
 
 2 Für andere Verleihungen wird die Verleihungsgebühr durch den Regierungsrat nach den besonderen Verhältnissen
 festgesetzt.
-
 3 Bei der Erneuerung einer Verleihung richtet sich die Verleihungsgebühr nach dem vorstehenden Tarif.
 
 § 55
@@ -729,14 +861,14 @@ Bewilligungen
 Fr. 20.– je Bruttopferdekraft erhoben; im übrigen unterliegen diese Anlagen der Wasserwerksteuer gemäss Art. 84 des
 Wasserrechtsgesetzes 2 .
 2 Für die anderen Bewilligungen wird eine einmalige, nach den besonderen Verhältnissen festzulegende Gebühr von
-Fr. 30.– bis Fr. 1000.– erhoben.
+Fr. 150.– bis Fr. 20’000.– erhoben. 17
 3 Bei der Erneuerung einer Bewilligung richtet sich die Bewilligungsgebühr nach den vorstehenden Bestimmungen.
 
 § 57
 
 Bewilligungsgebühren und Nutzungsentschädigungen für geringfügige oder vorübergehende
-verleihungsbedürftige Nutzungen
 
+verleihungsbedürftige Nutzungen
 Bei verleihungsbedürftigen Nutzungen, für die in Anwendung von Art. 26 Abs. 2 des Wasserrechtsgesetzes 2 auf
 Zusehen hin eine Bewilligung erteilt wird, können die Bewilligungsgebühr und die Nutzungsentschädigung bis zur Höhe
 der für Verleihungen vorgesehenen Abgaben gemäss § 49 bis 54 angesetzt werden.
@@ -925,3 +1057,7 @@ Fassung gemäss Landratsbeschluss vom 17. April 2002, A 2002, 569, 1178; in Kraf
 16
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+17
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
