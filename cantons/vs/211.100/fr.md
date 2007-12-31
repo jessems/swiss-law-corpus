@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97856/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 -1-
 
 Ordonnance
-générale d'exécution de la loi d'application
-du code civil suisse
+générale d'exécution de la loi d'application du code
+civil suisse
 du 4 octobre 2000
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 57, alinéa 2 de la Constitution cantonale;
 vu les articles 10, 22, 23, 27, 65, alinéa 4 et 174, alinéa 1 de la loi d'application du code civil suisse du 24 mars 1998;
@@ -430,10 +430,8 @@ Conseil d'Etat nomme un préposé extraordinaire et fixe sa rémunération.
 La nomination du préposé et du substitut est rendue publique par la voie du
 Bulletin officiel.
 Art. 29
-1
-
 Statut de la régie
-
+1
 Les offices du registre du commerce sont soumis au statut de la régie qui
 obéit aux dispositions suivantes.
 2
@@ -489,44 +487,31 @@ arrête les mesures correctrices à apporter.
 Les décisions de l'Inspection cantonale des finances deviennent exécutoires
 si elles ne font pas l'objet, dans les 30 jours dès leur notification, d'un recours
 auprès du Conseil d'Etat.
-Art. 32
+Art. 323
 Autorité cantonale de surveillance
 1
-Le département de la sécurité et des institutions est l'autorité chargée de la
-surveillance du registre du commerce dans l'ensemble du canton.
+Le département dont relève la sécurité est l'autorité chargée de la surveillance du registre du commerce dans l'ensemble du canton.
 2
-Il exerce toutes les tâches assignées à l'autorité cantonale de surveillance, en
-particulier:
-a) statuer sur les recours dirigés contre les décisions du préposé;
-b) traiter des dénonciations pour déni de justice;
-c) autoriser une inscription en cas de réquisition incomplète;
-d) statuer en cas d'opposition à une sommation du préposé dans une procédure tendant à une inscription nouvelle, à la modification ou à la radiation
-d'une inscription;
-e) autoriser la radiation d'office de sociétés de personnes ou de personnes
-morales lorsque la procédure de sommation prescrite par l'article 60 de
-l'ordonnance fédérale sur le registre du commerce ne peut être appliquée;
-f) autoriser la réinscription d'une société de personnes ou d'une personne
-morale radiée, et désigner un liquidateur;
-g) inspecter chaque année la gestion des offices et faire rapport à l'autorité
-fédérale compétente;
-h) infliger les amendes d'ordre.
-3
-En outre, il contrôle les décomptes d'émoluments annuels des inscriptions
-publiées à la Feuille officielle suisse du commerce (FOSC), établis et remis
-
-211.100
-- 11 par les offices pour le 31 janvier au plus tard, et verse à la Confédération la
-part qui lui revient en application de l'ordonnance sur les émoluments en matière de registre du commerce.
-Art. 33
+Il exerce toutes les tâches assignées par le droit fédéral à l'autorité cantonale
+de surveillance.
+Art. 333
 Procédure
 1
 La procédure devant l'autorité cantonale de surveillance est régie par la loi
 sur la procédure et la juridiction administratives; toutefois, les dispositions de
 la procédure sommaire en droit pénal administratif ne s'appliquent pas au prononcé des amendes d'ordre.
 2
-Les décisions de l'autorité cantonale de surveillance sont susceptibles d'un
-recours de droit administratif au Tribunal cantonal.
-Art. 34
+Les décisions de l'autorité cantonale de surveillance sont susceptibles de
+recours à un juge du Tribunal cantonal.
+Art. 33a3 Recours contre les décisions de l'office du registre du commerce
+1
+Un juge du Tribunal cantonal connaît des recours contre les décisions de
+l'office du registre du commerce.
+2
+Il statue en procédure sommaire.
+
+211.100
+- 11 Art. 34
 Publication au Bulletin officiel
 1
 Après leur parution dans la Feuille officielle suisse du commerce, les inscriptions au registre du commerce sont publiées au Bulletin officiel.
@@ -562,20 +547,20 @@ les émoluments perçus en application de la LP pour les inscriptions, notificat
 b) en se conformant à la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives pour la délivrance d'autorisations.
 3
 Pour les offices des poursuites et faillites étatisés, les émoluments sont attribués à la caisse de l'Etat; pour les offices des poursuites et faillites en régie,
-
-211.100
-- 12 les émoluments sont attribués au préposé dans les limites de la législation
+les émoluments sont attribués au préposé dans les limites de la législation
 spéciale.
 Art. 38
 Taux hypothécaire maximum
 En cas de situation économique difficile, le Conseil d'Etat peut, par voie d'arrêté, fixer un taux d'intérêt hypothécaire maximum.
 
 Section 8: Dispositions transitoires et finales
-Art 39
+Art. 39
 Dispositions transitoires
 1
 Les procédures déjà introduites lors de l'entrée en vigueur de la présente
-ordonnance sont poursuivies jusqu'à décision selon l'ancien droit.
+
+211.100
+- 12 ordonnance sont poursuivies jusqu'à décision selon l'ancien droit.
 2
 La procédure de recours est, en revanche, régie par la présente ordonnance.
 Toutefois, si, en vertu des nouvelles dispositions, le recours doit être adressé à
@@ -608,9 +593,7 @@ vu la loi fédérale sur la prévoyance professionnelle vieillesse, survivants e
 invalidité du 25 juin 1982;
 vu les articles 31, alinéa 3, chiffre 1 et 42, alinéa 2 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
-
-211.100
-- 13 Nouvelle numérotation des articles précités: Article premier à Art. 11.
+Nouvelle numérotation des articles précités: Article premier à Art. 11.
 Art. 42
 Entrée en vigueur
 La présente ordonnance entre en vigueur au 1er janvier 2001 après avoir été
@@ -618,9 +601,11 @@ approuvée par la Confédération et publiée au Bulletin officiel.
 Ainsi adopté en Conseil d'Etat à Sion, le 4 octobre 2000.
 Le président du Conseil d'Etat: Jean-René Fournier
 Le chancelier d'Etat: Henri v. Roten
-Approuvé par le Département fédéral de justice et police le 27 octobre 2000.
+
+211.100
+- 13 Approuvé par le Département fédéral de justice et police le 27 octobre 2000.
 Les modifications du 13 avril 2005 ont été approuvées le 6 mai 2005.
-Intitulé et m odifications
+Intitulé et modifications
 O générale d’exécution de la loi d’application
 du code civil suisse du code civil suisse du
 4 octobre 2000
@@ -628,6 +613,9 @@ du code civil suisse du code civil suisse du
 modification du 13 avril 2005: n.t: art. 4, 15
 2
 modification du 11 octobre 2006: n.t.: art. 22
+3
+modification du 24 octobre 2007: n.: art. 33a;
+n.t.: art. 32, 33
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -637,8 +625,12 @@ vigueur
 
 RO/VS 2000, 176
 RO/VS 2005, 175
-BO No 43/2006
+RO/VS 2006, 63
 
 1.1.2001
 1.1.2006
 1.1.2007
+
+BO No 44/2007
+
+1.1.2008
