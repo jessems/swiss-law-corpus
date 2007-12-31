@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul sistema d’informazione del servizio civile
 
 824.095
 
-del 30 giugno 2004 (Stato 5 dicembre 2006)
+del 30 giugno 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 80 capoverso 4 e 80a capoverso 4 della legge del 6 ottobre 19951
@@ -94,11 +94,10 @@ i.
 
 la partecipazione alle procedure di ricorso;
 
-j.
+j.2
 
-la gestione di membri delle commissioni d’ammissione e di riconoscimento,
-la pianificazione delle audizioni e il sostegno amministrativo ai lavori delle
-commissioni;
+la gestione di membri delle commissioni d’ammissione, la pianificazione
+delle audizioni e il sostegno amministrativo ai lavori delle commissioni;
 
 k.
 
@@ -139,6 +138,8 @@ I dati trattati nell’ambito dell’esecuzione del servizio civile provengono:
 
 2
 
+2
+
 a.
 
 dalle persone richiedenti l’ammissione al servizio civile e da quelle soggette
@@ -153,19 +154,20 @@ c.
 
 dagli istituti d’istruzione;
 
-d.
+Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
 
-dai membri delle commissioni d’ammissione e di riconoscimento;
+Sistema d’informazione del servizio civile
 
+824.095
+
+d.3 dai membri delle commissioni d’ammissione;
 e.
 
 dai destinatari dei dati secondo gli articoli 7 e 8.
 
-Sistema d’informazione del servizio civile
-
 Art. 6
-
-824.095
 
 Contenuto del sistema ZIVI+
 
@@ -197,14 +199,8 @@ f.
 
 le procedure disciplinari e di ricorso;
 
-g.
-
-i membri delle commissioni d’ammissione e di riconoscimento;
-
-h.
-
-le sedute delle commissioni d’ammissione e di riconoscimento;
-
+g.4 i membri delle commissioni d’ammissione;
+h.5 le sedute delle commissioni d’ammissione;
 i.
 
 i risultati delle ispezioni e dei controlli di efficacia.
@@ -219,6 +215,13 @@ Comunicazione di dati personali
 
 L’organo d’esecuzione comunica dati personali ai seguenti organi per gli scopi
 sottoelencati:
+
+3
+
+4
+
+5
+
 a.
 
 agli istituti d’impiego, per l’occupazione di persone soggette all’obbligo di
@@ -236,6 +239,22 @@ per l’adempimento dei loro compiti;
 d.
 
 ai medici di fiducia, per l’accertamento della capacità lavorativa;
+
+Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+
+3
+
+824.095
+
+Prestazione di lavoro di pubblico interesse
 
 e.
 
@@ -258,12 +277,6 @@ h.
 alla giustizia militare, affinché ne tenga conto in procedimenti pendenti per
 rifiuto del servizio e per il controllo del compimento della prestazione di
 lavoro;
-
-3
-
-824.095
-
-Prestazione di lavoro di pubblico interesse
 
 i.
 
@@ -320,12 +333,17 @@ l’incorporazione delle persone prosciolte dall’obbligo di prestare lavoro;
 
 s.
 
-alle autorità cantonali della tassa d’esenzione dall’obbligo militare, per la determinazione e il rimborso della medesima;
+alle autorità cantonali della tassa d’esenzione dall’obbligo militare, per la
+determinazione e il rimborso della medesima;
 
 t.
 
 alle autorità cantonali e comunali competenti, per l’assistenza alle persone
 soggette all’obbligo di prestare servizio civile e astrette al lavoro;
+
+Sistema d’informazione del servizio civile
+
+824.095
 
 u.
 
@@ -343,21 +361,15 @@ agli uffici di consulenza del servizio civile, per sostenerli nella ricerca di
 possibilità d’impiego con l’ausilio del sistema d’informazione relativo agli
 impieghi;
 
-Sistema d’informazione del servizio civile
-
-824.095
-
 x.
 
 ai datori di lavoro delle persone che prestano servizio civile, per constatare
 l’impossibilità di disdire il contratto di lavoro durante i periodi di cui
-all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni2;
+all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni6;
 
 y.
 
-ai membri della commissione di riconoscimento, per l’adempimento dei loro
-compiti in conformità all’ordinanza del 5 dicembre 20033 sulle commissioni
-del servizio civile.
+...7
 
 Art. 8
 
@@ -371,7 +383,7 @@ l’assicurazione militare, per il trattamento di casi assicurativi;
 b.
 
 gli incaricati d’esecuzione, in conformità ai contratti previsti dall’ordinanza
-del 22 maggio 19964 sulla delega a terzi di compiti esecutivi del servizio
+del 22 maggio 19968 sulla delega a terzi di compiti esecutivi del servizio
 civile;
 
 c.
@@ -382,7 +394,7 @@ del suo diritto di ricorso;
 d.
 
 i membri della commissione d’ammissione, per l’adempimento dei loro
-compiti conformemente all’ordinanza 5 dicembre 20035 sulle commissioni
+compiti conformemente all’ordinanza 5 dicembre 20039 sulle commissioni
 del servizio civile.
 
 Art. 9
@@ -399,9 +411,27 @@ Sorveglianza e coordinamento
 
 a.
 
+6
+7
+
+8
+9
+
 il trattamento dei dati personali in virtù della presente ordinanza e del regolamento d’esercizio;
 
+RS 220
+Abrogata dal n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+RS 824.091
+RS 824.013
+
+5
+
+824.095
 b.
+
+Prestazione di lavoro di pubblico interesse
 
 il rispetto delle disposizioni in materia di protezione e di sicurezza dei dati
 da parte dei privati e delle istituzioni che partecipano al sistema ZIVI+.
@@ -409,22 +439,6 @@ da parte dei privati e delle istituzioni che partecipano al sistema ZIVI+.
 2 Esso coordina le sue attività con le autorità della Confederazione che partecipano
 al sistema ZIVI+ e con i privati e le istituzioni coinvolti.
 3 Esso accorda i diritti individuali di trattamento dei dati per il sistema ZIVI+.
-
-2
-3
-4
-5
-
-RS 220
-RS 824.013
-RS 824.091
-RS 824.013
-
-5
-
-824.095
-
-Prestazione di lavoro di pubblico interesse
 
 Sezione 3: Protezione e sicurezza dei dati
 Art. 11
@@ -447,8 +461,8 @@ Sicurezza dei dati
 
 1 La sicurezza dei dati si fonda sugli articoli 8–12 dell’ordinanza del 14 giugno
 
-19936 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
-20037 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
+199310 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
+200311 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
 2 Le autorità, i privati e le istituzioni autorizzati adottano i provvedimenti organizza-
 
 tivi e tecnici necessari secondo le disposizioni in materia di protezione dei dati affinché i loro dati personali siano protetti dalla perdita e da qualsiasi trattamento, consultazione o sottrazione non autorizzato.
@@ -461,30 +475,27 @@ nonché le disposizioni necessarie sul controllo del trattamento dei dati.
 del trattamento dei dati, l’organo d’esecuzione provvede affinché
 siano automaticamente aggiornati i nomi degli utenti, le operazioni da essi compiute
 e la data in cui sono state effettuate.
-Art. 13
 
-Diritto d’informazione e diritto di rettifica
-
-Le persone interessate devono far valere i propri diritti, in particolare i diritti
-d’informazione, di rettifica e di cancellazione, presso l’organo d’esecuzione in virtù
-degli articoli 5 e 8 della legge federale del 19 giugno 19928 sulla protezione dei dati
-(LPD) e della legge federale del 20 dicembre 19689 sulla procedura amministrativa.
-
-6
-7
-8
-9
+10
+11
 
 6
 
 RS 235.11
 RS 172.010.58
-RS 235.1
-RS 172.021
 
 Sistema d’informazione del servizio civile
 
+Art. 13
+
 824.095
+
+Diritto d’informazione e diritto di rettifica
+
+Le persone interessate devono far valere i propri diritti, in particolare i diritti
+d’informazione, di rettifica e di cancellazione, presso l’organo d’esecuzione in virtù
+degli articoli 5 e 8 della legge federale del 19 giugno 199212 sulla protezione dei dati
+(LPD) e della legge federale del 20 dicembre 196813 sulla procedura amministrativa.
 
 Sezione 4: Conservazione, archiviazione e statistica
 Art. 14
@@ -513,7 +524,7 @@ del loro ultimo mandato.
 
 2 Scaduto il temine di conservazione, l’organo d’esecuzione trasmette all’Archivio
 
-federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD10.
+federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD14.
 3 I dati trasmessi all’Archivio federale sono distrutti nel sistema ZIVI+.
 
 Art. 15
@@ -533,9 +544,12 @@ l’allacciamento e la gestione delle linee di dati accessibili ai membri della 
 
 acquisto e di gestione dei loro apparecchi e dei software necessari. L’organo
 d’esecuzione fissa le condizioni che tali apparecchi e i software devono adempiere.
+12
+13
+14
 
-10
-
+RS 235.1
+RS 172.021
 RS 235.1
 
 7
@@ -546,11 +560,11 @@ Prestazione di lavoro di pubblico interesse
 
 Sezione 6: Disposizioni finali
 Art. 17
-1 L’ordinanza del 14 agosto 199611 sul sistema d’informazione del servizio civile è
+1 L’ordinanza del 14 agosto 199615 sul sistema d’informazione del servizio civile è
 abrogata.
 2 La presente ordinanza entra in vigore il 1° settembre 2004.
 
-11
+15
 
 8
 
@@ -582,36 +596,16 @@ Organi interessati
 
 7
 
+9
+
+16
+
+1
+
 8
 
 9
 
-9
-
-B
-
-A
-B
-
-A
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
 A
 
 A
@@ -630,7 +624,7 @@ A
 
 A
 
-B
+A
 
 A
 
@@ -644,35 +638,22 @@ A
 
 A
 
-A
-
-A
-
 14 15
 
 16 = Assicurazione militare
 
 A
 
-A
-
 16
 
-Aggiornato dal n. II 90 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione
-giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Aggiornato dal n. II 90 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione
+giudiziaria federale (RU 2006 4705) e dal n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento di ordinanze nell’ambito del riordinamento
+delle commissioni extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
 
-Cognome
-
-2
-
-12
-
-Numero di sistema del richiedente/ della persona soggetta
+Numero di sistema del richiedente/della persona soggetta
 all’obbligo di prestare servizio civile
 
-1
-
-Allegato12
+Allegato16
 (art. 6 cpv. 2)
 
 824.095
@@ -698,50 +679,29 @@ Dati personali nel sistema ZIVI+: utenti e diritto di trattamento
 
 Sistema d’informazione del servizio civile
 
-Stato civile
-
-Cantone d’origine
-
-Numero AVS
-
-7
-
-8
-
-9
-
-B
-
-B
-
-B
-
 B
 
 B
 B
+B
+B
+B
+B
+
+13 Idoneità
+
+14 Ultimo grado militare ottenuto dalla persona soggetta
+all’obbligo di prestare servizio civile
+
+15 Iscrizione nel casellario giudiziale sì/no, data dell’iscrizione
+
+16 Membri di una comunità religiosa
 
 17 Documentazione completa alla ricezione della domanda
 
 18 Osservazioni relative alla sospensione
 
 10
-
-B
-B
-
-B
-
-14 Ultimo grado militare ottenuto dalla persona soggetta
-all’obbligo di prestare servizio civile
-
-16 Membri di una comunità religiosa
-
-B
-
-13 Idoneità
-
-15 Iscrizione nel casellario giudiziale sì/no, data dell’iscrizione
 
 B
 
@@ -753,25 +713,28 @@ civile
 
 B
 
-Titolo
-
-6
-
+B
 B
 
-B
+Numero AVS
 
-Data di nascita
-
-5
-
-B
+9
 
 11 Campo annotazioni per informazioni e contatti
 
-Indirizzo
+Cantone d’origine
 
-4
+8
+
+B
+
+B
+
+B
+
+B
+
+B
 
 B
 
@@ -801,7 +764,11 @@ B
 
 B
 
+B
+
 2
+
+B
 
 B
 
@@ -836,6 +803,8 @@ B
 B
 
 3
+
+A
 
 A
 
@@ -867,13 +836,35 @@ Organi interessati
 
 10 Attività professionali
 
+Titolo
+
+Data di nascita
+
+5
+
+Stato civile
+
+Indirizzo
+
+4
+
+7
+
 Nome
 
 3
 
+6
+
+Cognome
+
+2
+
 Dati
 
 Prestazione di lavoro di pubblico interesse
+
+B
 
 B
 
@@ -925,7 +916,11 @@ B
 
 B
 
+B
+
 6
+
+B
 
 B
 
@@ -993,7 +988,11 @@ A
 
 A
 
+A
+
 8
+
+A
 
 A
 
@@ -1085,7 +1084,9 @@ A
 
 A
 
-B
+A
+
+A
 
 B
 
@@ -1104,6 +1105,12 @@ B
 B
 
 B
+
+B
+
+B
+
+A
 
 A
 
@@ -1193,7 +1200,13 @@ A
 
 A
 
+A
+
+A
+
 14 15
+
+A
 
 A
 
@@ -1556,30 +1569,6 @@ A
 
 B
 B
-B
-B
-A
-B
-B
-
-38 Osservazioni sull’idoneità al servizio militare
-
-39 Visita effettuata dal medico di fiducia
-
-40 Convocazione d’ufficio
-
-41 Motivo del congedo
-
-42 Procedura disciplinare con decisione
-
-43 Motivo dell’esonero dall’obbligo di prestare servizio civile
-
-44 Incartamento con la documentazione completa della persona
-soggetta all’obbligo di prestare servizio civile, esclusa la
-documentazione per l’ammissione
-
-B
-B
 A
 B
 
@@ -1597,7 +1586,36 @@ B
 
 45 Nome
 
-4. Istituti richiedenti/ istituti d’impiego
+4. Istituti richiedenti/istituti d’impiego
+
+B
+
+44 Incartamento con la documentazione completa della persona
+soggetta all’obbligo di prestare servizio civile, esclusa la
+documentazione per l’ammissione
+
+B
+
+41 Motivo del congedo
+A
+
+B
+
+40 Convocazione d’ufficio
+
+B
+
+B
+
+39 Visita effettuata dal medico di fiducia
+
+43 Motivo dell’esonero dall’obbligo di prestare servizio civile
+
+B
+
+38 Osservazioni sull’idoneità al servizio militare
+
+42 Procedura disciplinare con decisione
 
 B
 B
@@ -1881,23 +1899,27 @@ A
 
 14 15
 
-A
-
-A
-
-A
-
-A
-
-A
-
 16
+
+A
+
+A
+
+A
+
+A
+
+A
 
 824.095
 
 B
+B
 
-61 Incartamento con la documentazione completa concernente
+57 Incartamento dell’istituto d’impiego con la documentazione
+completa
+
+58 Competenza del centro regionale o dell’organo centrale per
 l’istituto d’impiego
 
 B
@@ -1914,46 +1936,45 @@ B
 
 B
 
-62 Ricorrente (persona soggetta all’obbligo di prestare servizio civile oppure servizio giuridico del DFE)
+62 Ricorrente (persona soggetta all’obbligo di prestare servizio
+civile oppure servizio giuridico del DFE)
 
 5.1 Procedura di ricorso in materia d’ammissione
 
 5. Procedura di ricorso
 
 B
-B
-
-60 Contenuto del questionario sulla soddisfazione del cliente
 
 B
 
-58 Competenza del centro regionale o dell’organo centrale per
+56 Dati per la domanda di aiuto finanziario
+
+61 Incartamento con la documentazione completa concernente
 l’istituto d’impiego
-
-59 Dati concernenti le ispezioni
 
 B
 
 55 Decisione di riconoscimento
+
 B
 
 B
 
 54 Assoggettamento alla tassa
 
-57 Incartamento dell’istituto d’impiego con la documentazione
-completa
+B
 
 B
 
 53 Questionario
 
-56 Dati per la domanda di aiuto finanziario
+60 Contenuto del questionario sulla soddisfazione del cliente
 
-B
 B
 
 52 Dati necessari per il trattamento della domanda
+
+59 Dati concernenti le ispezioni
 
 B
 
@@ -2202,6 +2223,8 @@ B
 
 68 Decisione del Tribunale amministrativo federale
 
+2
+
 B
 B
 B
@@ -2218,6 +2241,9 @@ B
 B
 B
 B
+B
+
+77 Appartenenza alla commissione (ammissione)
 
 78 Seduta della commissione d’ammissione
 
@@ -2231,17 +2257,7 @@ B
 
 B
 
-77 Appartenenza alla commissione (ammissione/riconoscimento)
-
-81 Seduta della commissione di riconoscimento
-
-B
-
-B
-
 76 Indirizzi dei membri delle commissioni
-
-B
 
 B
 
@@ -2285,17 +2301,14 @@ B
 
 B
 
-2
-
-69 Ricorrente (persona soggetta all’obbligo di prestare servizio civile oppure istituto d’impiego)
+69 Ricorrente (persona soggetta all’obbligo di prestare servizio
+civile oppure istituto d’impiego)
 
 5.2 Procedura di ricorso in materia d’impiego e di riconoscimento
 
 B
 
 1
-
-A
 
 4
 
@@ -2308,8 +2321,6 @@ Dati
 Prestazione di lavoro di pubblico interesse
 
 5
-
-B
 
 B
 
@@ -2377,11 +2388,7 @@ A
 
 A
 
-A
-
 8
-
-A
 
 A
 
@@ -2445,8 +2452,6 @@ A
 
 A
 
-A
-
 B
 
 B
@@ -2468,10 +2473,6 @@ B
 B
 
 B
-
-B
-
-A
 
 A
 
