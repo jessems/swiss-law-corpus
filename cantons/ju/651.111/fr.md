@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2007"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2008"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50656/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2007
-du 12 décembre 2006
+financière pour l'année 2008
+du 11 mars 2008
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'308.07 CHF/habitant
+2'261.50 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -90,7 +90,7 @@ Q générale moyenne
 :
 
 0.07
-0.495
+0.85
 400
 100
 
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.26 (arrondi)
-2.26 (arrondi)
+1.29 (arrondi)
+2.29 (arrondi)
 1
 0.75
-2.26 (arrondi)
+2.29 (arrondi)
 1
 
 651.111
@@ -232,8 +232,8 @@ Porrentruy, montant à compenser
 b) Utilisation par
 la population
 
-CHF 663'968
-CHF 123'123
+CHF 619'187
+CHF 120'191
 Communes
 de la couronne
 
@@ -375,18 +375,18 @@ transition pour la période 2005-2009 sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 8 L'arrêté du Gouvernement du 23 mai 2006 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2006 est
+Art. 8 L'arrêté du Gouvernement du 12 décembre 2006 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2007 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 9 Le présent arrêté entre en vigueur le 1er janvier 2007.
+Art. 9 Le présent arrêté prend effet le 1er janvier 2008.
 
 Selon tableau en annexe3)
 
-Delémont, le 12 décembre 2006
+Delémont, le 11 mars 2008
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
@@ -400,6 +400,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2007, n° 2, p. 37-38
+se trouve dans le Journal officiel 2008, n° 12, p. 191
 
 4
