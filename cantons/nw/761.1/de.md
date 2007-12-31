@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.1"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/64017/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/64018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12238"
 format: "pdf"
 ---
@@ -53,19 +53,17 @@ Anspruch auf Sozialhilfe
 
 1 Ein Anspruch auf die Leistung von Sozialhilfe besteht, sofern die Voraussetzungen gemäss der
 Sozialhilfegesetzgebung erfüllt sind.
-2 Die Hilfeleistungen von privaten Trägern der Sozialhilfe sind dabei zu berücksichtigen; die gesuchstellende Person
-ist verpflichtet, Hilfeleistungen von privaten Trägern der Sozialhilfe bekanntzugeben.
+2 Die Hilfeleistungen von privaten Trägern der Sozialhilfe sind dabei zu berücksichtigen; die gesuchstellende Person ist
+verpflichtet, Hilfeleistungen von privaten Trägern der Sozialhilfe bekanntzugeben.
 
 Art. 5
-1
 
 Subsidiarität
 
-Für die Sozialhilfe sind vorrangig Leistungen anderer Träger beizuziehen.
-
-2 Erbringt die Hilfe anderer Träger keinen Erfolg, wird sie nicht rechtzeitig geleistet oder vermag sie den
-Anforderungen des Einzelfalls nicht zu genügen, setzt die direkte Hilfeleistung durch die zuständigen Organe der
-öffentlichen Sozialhilfe ein; diese kann die Hilfe anderer Träger ergänzen.
+1 Für die Sozialhilfe sind vorrangig Leistungen anderer Träger beizuziehen.
+2 Erbringt die Hilfe anderer Träger keinen Erfolg, wird sie nicht rechtzeitig geleistet oder vermag sie den Anforderungen
+des Einzelfalls nicht zu genügen, setzt die direkte Hilfeleistung durch die zuständigen Organe der öffentlichen Sozialhilfe
+ein; diese kann die Hilfe anderer Träger ergänzen.
 
 Art. 6
 
@@ -73,22 +71,15 @@ Individualisierung, Gleichbehandlung
 
 1 Bei der Gewährung der Sozialhilfe ist den Besonderheiten und Bedürfnissen der hilfeempfangenden Person
 angemessen Rechnung zu tragen.
-2
-
-Alle gesuchstellenden Personen sind rechtsgleich zu behandeln.
+2 Alle gesuchstellenden Personen sind rechtsgleich zu behandeln.
 
 Art. 7
 
 Zuständigkeit
 1. allgemein
 
-1
-
-Die Sozialhilfe ist grundsätzlich eine Aufgabe der Politischen Gemeinden.
-
-2
-
-Der Kanton hat jene Aufgaben zu erfüllen, die ihm durch die Gesetzgebung ausdrücklich übertragen werden.
+1 Die Sozialhilfe ist grundsätzlich eine Aufgabe der Politischen Gemeinden.
+2 Der Kanton hat jene Aufgaben zu erfüllen, die ihm durch die Gesetzgebung ausdrücklich übertragen werden.
 
 Art. 8
 
@@ -140,8 +131,8 @@ Sozialkommission der Gemeinde
 
 1 Jede Politische Gemeinde kann eine Sozialkommission wählen; mindestens ein Mitglied muss dem Gemeinderat
 angehören.
-2 Der Gemeinderat kann durch Verordnung die Aufgaben und Kompetenzen der Sozialbehörde ganz oder teilweise
-der Sozialkommission übertragen.
+2 Der Gemeinderat kann durch Verordnung die Aufgaben und Kompetenzen der Sozialbehörde ganz oder teilweise der
+Sozialkommission übertragen.
 
 Art. 14
 
@@ -149,19 +140,15 @@ Kantonales Sozialamt
 
 1 Der Kanton führt für die Wahrnehmung der Aufgaben im Sinne dieses Gesetzes sowie für die Unterstützung der
 Sozialbehörden der Politischen Gemeinden ein Sozialamt.
-2
-
-Das kantonale Sozialamt ist der zuständigen Direktion als Ausführungsorgan unterstellt.
+2 Das kantonale Sozialamt ist der zuständigen Direktion als Ausführungsorgan unterstellt.
 
 Art. 15
 
 Sozialkonferenz
 
-1 Die Sozialkonferenz setzt sich aus Fachpersonen der öffentlichen und der nichtstaatlichen Sozialhilfe zusammen;
-sie steht unter dem Vorsitz der Vorsteherin beziehungsweise des Vorstehers des kantonalen Sozialamtes.
-2
-
-Sie hat beratende Aufgaben und dient der gegenseitigen Information.
+1 Die Sozialkonferenz setzt sich aus Fachpersonen der öffentlichen und der nichtstaatlichen Sozialhilfe zusammen; sie
+steht unter dem Vorsitz der Vorsteherin beziehungsweise des Vorstehers des kantonalen Sozialamtes.
+2 Sie hat beratende Aufgaben und dient der gegenseitigen Information.
 
 Art. 16
 
@@ -173,9 +160,9 @@ beziehungsweise die Vorsteherin des kantonalen Sozialamtes gehört ihr mit berat
 2 Sie dient der Besprechung aller Fragen der Sozialhilfe, insbesondere der Förderung der Zusammenarbeit der
 kommunalen und kantonalen Sozialbehörden; Anträge der Sozialkommission zuhanden der zuständigen kommunalen
 oder kantonalen Sozialbehörden müssen von diesen entgegengenommen und behandelt werden.
-3 Die zuständigen kantonalen Behörden haben bei der Sozialplanung, bei Stellenschaffungen und vor der
-erstmaligen Leistung von jährlich wiederkehrenden Beiträgen an ausserkantonale Sozialdienste die kantonale
-Sozialkommission anzuhören.
+3 Die zuständigen kantonalen Behörden haben bei der Sozialplanung, bei Stellenschaffungen und vor der erstmaligen
+Leistung von jährlich wiederkehrenden Beiträgen an ausserkantonale Sozialdienste die kantonale Sozialkommission
+anzuhören.
 
 Art. 17
 
@@ -185,17 +172,13 @@ Direktion
 Sozialhilfegesetzgebung; sie ist für alle Massnahmen zum Vollzug der eidgenössischen und kantonalen Sozialhilfe
 zuständig, sofern die Anordnung von Massnahmen nicht andern kantonalen Organen übertragen ist.
 
-2
-
-Sie kann zur Koordination der Sozialhilfe den Sozialbehörden der Gemeinden Weisungen erteilen.
+2 Sie kann zur Koordination der Sozialhilfe den Sozialbehörden der Gemeinden Weisungen erteilen.
 
 Art. 18
-1
 
 Regierungsrat
 
-Dem Regierungsrat obliegt die Oberaufsicht über das Sozialhilfewesen.
-
+1 Dem Regierungsrat obliegt die Oberaufsicht über das Sozialhilfewesen.
 2 Er ist im Rahmen der gesetzlichen Vorschriften und bestehender vertraglicher Verpflichtungen insbesondere
 zuständig zur Gewährung von Beiträgen im Sinne der Art. 58-65, wobei er nicht an die verfassungsmässigen
 Finanzkompetenzen gebunden ist.
@@ -209,12 +192,10 @@ A.
 Fördernde Sozialhilfe
 
 Art. 19
-1
 
 Grundsatz
 
-Die fördernde Sozialhilfe verfolgt den Zweck, nichtstaatliche Träger der Sozialhilfe zu fördern.
-
+1 Die fördernde Sozialhilfe verfolgt den Zweck, nichtstaatliche Träger der Sozialhilfe zu fördern.
 2 Fördernde Sozialhilfe darf nur solchen Trägern der Sozialhilfe zukommen, welche die vorbeugende Sozialhilfe
 fördern oder persönliche Sozialhilfe im Sinne dieses Gesetzes leisten und für eine sachgerechte, zweckentsprechende
 und wirtschaftliche Verwendung der Mittel Gewähr bieten.
@@ -250,12 +231,10 @@ sachlicher oder personeller Unterstützung des Trägers der Sozialhilfe;
 fachlicher Unterstützung durch das kantonale Sozialamt.
 
 Art. 22
-1
 
 Rechtsanspruch, Leistungsverträge
 
-Auf die Gewährung von fördernder Sozialhilfe besteht kein Rechtsanspruch.
-
+1 Auf die Gewährung von fördernder Sozialhilfe besteht kein Rechtsanspruch.
 2 Bei einer Unterstützung von nichtstaatlichen Trägern der Sozialhilfe sind in der Regel Leistungsverträge
 abzuschliessen.
 
@@ -269,9 +248,7 @@ Sozialplanung
 
 1 Der Kanton verfolgt mit der Sozialplanung den Zweck, die mittelfristigen und langfristigen Ziele der generellen und
 der individuellen Sozialhilfe festzulegen.
-2
-
-Die Mitsprache der Politischen Gemeinden ist gewährleistet.
+2 Die Mitsprache der Politischen Gemeinden ist gewährleistet.
 
 Art. 24
 
@@ -302,12 +279,10 @@ Anspruch
 
 Wer sich in persönlichen Schwierigkeiten befindet, hat Anspruch auf persönliche Sozialhilfe.
 Art. 27
-1
 
 Zuständigkeit
 
-Für die Gewährung von persönlicher Sozialhilfe ist die Politische Gemeinde zuständig.
-
+1 Für die Gewährung von persönlicher Sozialhilfe ist die Politische Gemeinde zuständig.
 2 Die Politische Gemeinde kann Hilfesuchende zur Beratung und Betreuung dem kantonalen Sozialamt zuweisen;
 Hilfesuchende können sich auch direkt an das kantonale Sozialamt wenden.
 
@@ -361,9 +336,7 @@ Anspruch
 Familienangehörigen verfügt, hat Anspruch auf direkte wirtschaftliche Sozialhilfe; dieser Anspruch besteht auch, wenn
 die nötigen Mittel nicht rechtzeitig oder nicht hinreichend mit eigenen Mitteln, Arbeit oder Leistungen Dritter beschafft
 werden können.
-2
-
-Einkünfte und Vermögenswerte, auf die verzichtet worden ist, sind als eigene Mittel anrechenbar.
+2 Einkünfte und Vermögenswerte, auf die verzichtet worden ist, sind als eigene Mittel anrechenbar.
 
 Art. 33
 
@@ -378,9 +351,9 @@ Art. 34
 
 Auflagen
 
-1 Direkte wirtschaftliche Sozialhilfe kann mit Auflagen verbunden werden, die sich auf die zweckmässige
-Verwendung beziehen oder sonstwie geeignet sind, die Lage der hilfeempfangenden Person und seiner
-Familienangehörigen zu verbessern.
+1 Direkte wirtschaftliche Sozialhilfe kann mit Auflagen verbunden werden, die sich auf die zweckmässige Verwendung
+beziehen oder sonstwie geeignet sind, die Lage der hilfeempfangenden Person und seiner Familienangehörigen zu
+verbessern.
 2 Werden zumutbare Unterstützungsauflagen nicht eingehalten, kann die direkte wirtschaftliche Sozialhilfe gekürzt
 werden.
 
@@ -408,16 +381,14 @@ Notfälle
 1 Die Aufenthaltsgemeinde ist zur Leistung von direkter wirtschaftlicher Sozialhilfe verpflichtet, so lange der
 Unterstützungswohnsitz der hilfebedürftigen Person nicht feststeht oder wenn eine Person unaufschiebbarer Hilfe
 bedarf.
-2
-
-Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Politischen Gemeinde.
+2 Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Politischen Gemeinde.
 
 Art. 38
 
 Verbot der Abschiebung
 
-1 Die Sozialbehörden dürfen eine hilfebedürftige Person nicht veranlassen, den Unterstützungswohnsitz zu
-wechseln, auch nicht durch Umzugsunterstützung oder andere Begünstigungen, wenn dies nicht in deren Interesse liegt.
+1 Die Sozialbehörden dürfen eine hilfebedürftige Person nicht veranlassen, den Unterstützungswohnsitz zu wechseln,
+auch nicht durch Umzugsunterstützung oder andere Begünstigungen, wenn dies nicht in deren Interesse liegt.
 2 Bei Widerhandlungen gegen dieses Verbot bleibt der bisherige Unterstützungswohnsitz so lange bestehen, als sie
 ihn ohne den behördlichen Einfluss voraussichtlich nicht aufgegeben hätte, längstens aber während fünf Jahren.
 3 Für ausländische Staatsangehörige gelten Abs. 1 und 2 unter dem Vorbehalt der Bestimmungen über den Widerruf
@@ -433,7 +404,7 @@ Wohngemeinde
 
 1 Leistet eine Politische Gemeinde Sozialhilfe an eine ortsansässige Person, die das Bürgerrecht eines andern
 Kantons oder eines andern Staates hat, richtet sich ihr Anspruch auf Kostenersatz gegenüber einem andern Kanton oder
-dem Ausland nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger 3 .
+dem Ausland nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger 2 .
 2 Ansprüche der Politischen Gemeinde sind über die zuständige Direktion beim zahlungspflichtigen Gemeinwesen
 geltend zu machen.
 
@@ -468,41 +439,37 @@ Grundsatz
 
 1 Die Bewilligung für die Aufnahme von Pflegekindern gemäss Art. 316 des Schweizerischen Zivilgesetzbuches wird
 von der zuständigen Direktion erteilt.
-2
+2 Die Aufsicht über die Pflegeverhältnisse von Kindern obliegt der zuständigen Direktion.
 
 2.
 
-Die Aufsicht über die Pflegeverhältnisse von Kindern obliegt der zuständigen Direktion.
 Aufsicht über die Adoptionsvermittlung
 
 Art. 43
 
 Grundsatz
 
-Aufsichtsbehörde im Sinne der Bundesgesetzgebung über die Adop-tionsvermittlung 4 ist die zuständige Direktion; sie
+Aufsichtsbehörde im Sinne der Bundesgesetzgebung über die Adop-tionsvermittlung 3 ist die zuständige Direktion; sie
 entscheidet über Gesuche um die Bewilligung der Vermittlung von Kindern zur späteren Adoption.
 3.
 
-Aufnahme von Personen in Privathaushalte, Heime oder
+Aufnahme von Personen in Privathaushalte, Heime oder ähnliche Einrichtungen
 
-ähnliche Einrichtungen
 Art. 44
 
 Bewilligungspflicht
 
-1 Wer Behinderten, Betreuungsbedürftigen oder Personen über 65 Jahren gewerbsmässig Unterkunft, Betreuung
-und Pflege gewährt, bedarf einer Bewilligung der zuständigen Direktion und untersteht ihrer Aufsicht.
+1 Wer Behinderten, Betreuungsbedürftigen oder Personen über 65 Jahren gewerbsmässig Unterkunft, Betreuung und
+Pflege gewährt, bedarf einer Bewilligung der zuständigen Direktion und untersteht ihrer Aufsicht.
 2 Die Bewilligung ist zu erteilen, wenn das Wohlergehen der Behinderten, Betreuungsbedürftigen oder der Personen
 über 65 Jahren gewährleistet ist. Insbesondere muss eine angemessene körperliche und soziale Betreuung durch
 Fachpersonal sichergestellt werden und es müssen die notwendigen Einrichtungen vorhanden sein.
 3 Die zuständige Direktion hat die Bewilligung zu entziehen, wenn das Wohlergehen der betreuten Personen nicht
 mehr gewährleistet ist.
+4 Einrichtungen, welche gestützt auf die Bundesgesetzgebung über die Invalidenversicherung 4 eine eidgenössische
 
-Einrichtungen, welche gestützt auf die Bundesgesetzgebung über die Invalidenversicherung 5 eine eidgenössische
 Anerkennung besitzen, sind für die Gewährung von Unterkunft, Betreuung und Pflege von der Bewilligungspflicht
 ausgenommen.
-4
-
 4.
 
 Alimenteninkasso und Alimentenbevorschussung
@@ -511,8 +478,8 @@ Art. 45
 
 Hilfe für das Alimenteninkasso
 
-1 Das kantonale Sozialamt hat unterhaltsberechtigten Personen Inkassohilfe zu leisten, wenn die
-Unterhaltspflichtigen ihrer Pflicht nicht oder nicht rechtzeitig nachkommen:
+1 Das kantonale Sozialamt hat unterhaltsberechtigten Personen Inkassohilfe zu leisten, wenn die Unterhaltspflichtigen
+ihrer Pflicht nicht oder nicht rechtzeitig nachkommen:
 
 1.
 
@@ -525,40 +492,28 @@ für gerichtlich getrennte oder geschiedene Ehegatten;
 3.
 
 für unterhaltsberechtigte Ehegatten während der Dauer des Scheidungsprozesses.
-2
-
-Die Inkassohilfe für unterhaltsberechtigte Kinder ist unentgeltlich.
-
-3
-
-Die Inkassohilfe setzt einen anerkannten Rechtstitel voraus.
+2 Die Inkassohilfe für unterhaltsberechtigte Kinder ist unentgeltlich.
+3 Die Inkassohilfe setzt einen anerkannten Rechtstitel voraus.
 
 Art. 46
 
 Bevorschussung von Kinderalimenten
 
-1 Die Politische Gemeinde hat Unterhaltsbeiträge gegenüber unterhaltsberechtigten Kindern zu bevorschussen,
-wenn die Unterhaltsbeiträge des Vaters oder der Mutter nicht oder nicht rechtzeitig eingehen.
-2
-
-Die Bevorschussung setzt einen anerkannten Rechtstitel voraus.
-
+1 Die Politische Gemeinde hat Unterhaltsbeiträge gegenüber unterhaltsberechtigten Kindern zu bevorschussen, wenn
+die Unterhaltsbeiträge des Vaters oder der Mutter nicht oder nicht rechtzeitig eingehen.
+2 Die Bevorschussung setzt einen anerkannten Rechtstitel voraus.
 3 Bevorschusst werden die laufenden Unterhaltsbeiträge, die nach der Unterzeichnung der Inkassovollmacht mit
 Abtretungserklärung fällig werden.
 
 Art. 47
-1
 
 Umfang der Bevorschussung
 
-Die Bevorschussung richtet sich nach dem im anerkannten Rechtstitel genannten und nicht geleisteten Betrag.
-
+1 Die Bevorschussung richtet sich nach dem im anerkannten Rechtstitel genannten und nicht geleisteten Betrag.
 2 Die Bevorschussung erfolgt nur bis zu jenem Betrag, der zur Deckung des angemessenen Lebensunterhalts des
 unterhaltsberechtigten Kindes erforderlich ist; der Landrat regelt die Bemessung auf der Grundlage der Richtlinien für
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
-3
-
-Es besteht kein Anspruch auf Alimentenbevorschussung, wenn:
+3 Es besteht kein Anspruch auf Alimentenbevorschussung, wenn:
 
 1.
 
@@ -572,55 +527,67 @@ das unterhaltsberechtigte Kind sich dauernd im Ausland aufhält;
 
 die Eltern tatsächlich zusammen wohnen.
 
-5. Persönliche und wirtschaftliche Sozialhilfe für Asylbewerberinnen und Asylbewerber sowie für anerkannte
-Flüchtlinge
+5.
+
+Persönliche und wirtschaftliche Sozialhilfe für bestimmte ausländische Personen 12
+
 Art. 48
 
-Zuständigkeit
+Zuständigkeit 12
 
-Unter dem Vorbehalt der eidgenössischen Asylgesetzgebung 6 ist der Kanton gegenüber Asylbewerberinnen und
-Asylbewerbern sowie anerkannten Flüchtlingen während 12 Jahren seit der erstmaligen Ausstellung einer
-Aufenthaltsbewilligung für die persönliche Beratung, Integra-tion und Betreuung sowie die wirtschaftliche Sozialhilfe
-zuständig.
-1
+1 Unter dem Vorbehalt der eidgenössischen Ausländer– und Asylgesetzgebung 5 ist der Kanton während 12 Jahren
 
-2
+seit der erstmaligen Ausstellung einer Aufenthaltsbewilligung zuständig für die persönliche Beratung, Integration und
+Betreuung sowie die wirtschaftliche Sozialhilfe gegenüber:
+1.
 
-Nach dem Ablauf der Frist gemäss Abs. 1 ist die Politische Gemeinde zuständig.
+Asylbewerberinnen und Asylbewerbern;
 
-D. Verwandtenunterstützungspflicht
+2.
+
+Personen mit einem Nicht-Eintretens-Entscheid;
+
+3.
+
+vorläufig aufgenommenen Personen;
+
+4.
+
+anerkannten Flüchtlingen.
+2 Die Politische Gemeinde ist nach Ablauf der Frist gemäss Abs. 1 zuständig.
+
+D.
+
+Verwandtenunterstützungspflicht
+
 Art. 49
 
 Grundsatz
 
 1 Die Unterstützungspflicht der Verwandten gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches
-(ZGB) 7 geht der direkten wirtschaftlichen Sozialhilfe vor.
+
+(ZGB) 6 geht der direkten wirtschaftlichen Sozialhilfe vor.
 2 Die Sozialbehörde der Gemeinde kann den Anspruch auf Unterstützung bei den Verwandten geltend machen; in
 Streitfällen hat sie eine Klage beim zuständigen Gericht gemäss Art. 329 ZGB einzureichen.
 
 E.
 
-Rückerstattung
+RÜCKERSTATTUNG
 
 Art. 50
 
 Bei unrechtmässigem Bezug
 
-1
-
-Wer unter unwahren oder unvollständigen Angaben Sozialhilfe erwirkt hat, ist zur Rückerstattung verpflichtet.
-
-2
-
-Die Rückerstattungsforderung ist ab Bezug der Sozialhilfe zu verzinsen.
+1 Wer unter unwahren oder unvollständigen Angaben Sozialhilfe erwirkt hat, ist zur Rückerstattung verpflichtet.
+2 Die Rückerstattungsforderung ist ab Bezug der Sozialhilfe zu verzinsen.
 
 Art. 51
 
 Bei rechtmässigem Bezug
 
-1 Wer nach der Vollendung des 18. Altersjahres direkte wirtschaftliche Sozialhilfe bezogen hat, ist verpflichtet, sie
-ganz oder teilweise zurückzuerstatten, wenn sich die hilfeempfangende Person in Folge Erbschaft oder aus anderen
-Gründen in günstigen wirtschaftlichen Verhältnissen befindet.
+1 Wer nach der Vollendung des 18. Altersjahres direkte wirtschaftliche Sozialhilfe bezogen hat, ist verpflichtet, sie ganz
+oder teilweise zurückzuerstatten, wenn sich die hilfeempfangende Person in Folge Erbschaft oder aus anderen Gründen
+in günstigen wirtschaftlichen Verhältnissen befindet.
 2 Befand sich die hilfeempfangende Person nach der Vollendung des 18. Altersjahres noch in einer Ausbildung,
 besteht eine Rückerstattungspflicht erst ab dem Zeitpunkt, an dem diese Ausbildung abgeschlossen wurde.
 3 Aus einem Vermächtnis Bedachte und Erben von Personen, die direkte wirtschaftliche Sozialhilfe bezogen haben,
@@ -652,12 +619,11 @@ A.
 Allgemeine Bestimmungen
 
 Art. 54
-1
 
 Kostentragung durch die Politische Gemeinde
 1. Grundsatz
 
-Die Politische Gemeinde trägt die Kosten insbesondere für:
+1 Die Politische Gemeinde trägt die Kosten insbesondere für:
 
 1.
 
@@ -673,7 +639,7 @@ die persönliche Sozialhilfe;
 
 4.
 
-die wirtschaftliche Sozialhilfe unter Vorbehalt von Art. 56 Ziffer 5 und 6;
+die wirtschaftliche Sozialhilfe unter Vorbehalt von Art. 56 Ziff. 5 und 6;
 
 5.
 
@@ -689,7 +655,7 @@ den Anteil der Kosten gemäss Art. 57;
 
 8.
 
-den Anteil jener Beiträge, die sie gemäss der Heimbeitragsgesetzgebung 8 dem Kanton zurückzuerstatten hat;
+den Anteil jener Beiträge, die sie gemäss der Heimbeitragsgesetzgebung 7 dem Kanton zurückzuerstatten hat;
 
 9.
 
@@ -734,14 +700,14 @@ die fördernde Sozialhilfe des Kantons;
 
 die vorbeugende Sozialhilfe;
 
-5.
+5. 12
 
-die Kosten für stationäre Suchttherapien, sofern die zuständige Direktion vor Beginn der Therapie eine
-Kostengutsprache geleistet hat; vorbehalten bleibt Art. 57;
+die Kosten für stationäre Suchttherapien; für Personen mit Unterstützungswohnsitz im Kanton bedarf es vor
+Beginn der Therapie einer Kostengutsprache der Direktion;
 
-6.
+6. 12
 
-die Sonderhilfe gemäss Art. 48 Abs. 1; vorbehalten bleibt Art. 57;
+die Sonderhilfe gemäss Art. 48 Abs. 1;
 
 7.
 
@@ -756,36 +722,21 @@ die Hälfte der Baubeiträge an die Behindertenwohnheime;
 die Kantonsbeiträge, die gemäss den nachstehenden Bestimmungen ausgerichtet werden.
 
 Art. 57
-1
+B.
 
-Gemeindeleistungen (Pool)
+... 12
 
-Die Politischen Gemeinden haben dem Kanton die folgenden Kosten vollumfänglich zu ersetzen:
+BAUBEITRÄGE
 
-1.
-
-wirtschaftliche Sozialhilfe gemäss Art. 48 Abs. 1;
-
-2.
-
-stationäre Suchttherapien gemäss Art. 56 Ziffer 5.
-
-2 Für die Berechnung der Gemeindeleistungen gemäss Abs. 1 sind die Einwohnerzahlen gemäss der kantonalen
-Einwohnerstatistik vom 31. Dezember des vorangehenden Jahres massgebend. Der Landrat regelt die Leistung von
-Akontobeiträgen.
-
-B. Baubeiträge
 Art. 58
 
 Investitionsbeiträge an Bauten im Kanton
 1. Grundsatz
 
-1 Der Kanton leistet an die Errichtung, die Erweiterung oder die wertvermehrende Renovierung von Heimen im
-Kanton, die dem Vollzug der Sozialhilfegesetzgebung dienen, einmalige Investitionsbeiträge; ausgenommen von der
+1 Der Kanton leistet an die Errichtung, die Erweiterung oder die wertvermehrende Renovierung von Heimen im Kanton,
+die dem Vollzug der Sozialhilfegesetzgebung dienen, einmalige Investitionsbeiträge; ausgenommen von der
 Beitragsleistung sind Heime für Betagte.
-2
-
-Die Investitionsbeiträge betragen:
+2 Die Investitionsbeiträge betragen:
 
 1.
 
@@ -809,8 +760,8 @@ Investitionsbeiträge gemäss Art. 58 Abs. 2 werden ausgerichtet, wenn:
 1.
 
 dem Regierungsrat ein Vorschlagsrecht für eine angemessene Vertretung im obersten Organ der Heimträgerschaft
-eingeräumt wird;
 
+eingeräumt wird;
 2.
 
 der Regierungsrat nach einer Prüfung von Bedürfnis, Raumprogramm und Standort die Beitragsberechtigung
@@ -825,9 +776,9 @@ Investitionskosten (Errichtung oder Erweiterung sowie erstmalige Einrichtung), m
 Landerwerbs, berücksichtigt.
 2 Wird ein Heim wertvermehrend renoviert, werden für die Berechnung des Beitrages die notwendigen
 Renovierungskosten (Renovierung sowie Einrichtung) berücksichtigt.
-3 Der Landrat regelt die weiteren Voraussetzungen der Beitragsberechtigung und das Verfahren durch Verordnung;
-er legt insbesondere für Investitionsbeiträge an Pflegeheime, die errichtet oder erweitert werden, eine Kostenpauschale
-je Bett fest.
+3 Der Landrat regelt die weiteren Voraussetzungen der Beitragsberechtigung und das Verfahren durch Verordnung; er
+legt insbesondere für Investitionsbeiträge an Pflegeheime, die errichtet oder erweitert werden, eine Kostenpauschale je
+Bett fest.
 
 Art. 61
 
@@ -837,26 +788,29 @@ Investitionsbeiträge an Bauten in andern Kantonen
 Einrichtungen in andern Kantonen Investitionsbeiträge leisten, sofern jene für den Vollzug der Sozialhilfegesetzgebung
 wichtig sind und innerhalb des Kantons keine gleichwertigen Einrichtungen in hinreichendem Ausmass zur Verfügung
 stehen.
-2 Die Höhe des Kantonsbeitrages richtet sich nach dem Interesse des Kantons, insbesondere nach der Anzahl
-Plätze, die für hilfebedürftige Personen aus dem Kanton reserviert sind.
+2 Die Höhe des Kantonsbeitrages richtet sich nach dem Interesse des Kantons, insbesondere nach der Anzahl Plätze,
+die für hilfebedürftige Personen aus dem Kanton reserviert sind.
 
 Art. 62
 
-Abschreibungs- und Verzinsungsbeiträge
-1. Grundsatz
+Bedingt rückzahlbare, zinslose Darlehen
+1. Grundsatz 13
 
 1 An Heime für Betagte im Kanton, die zusätzlich zu den ordentlichen Grundleistungen Hilfeleistungen zugunsten von
-pflegebedürftigen Heimbewohnerinnen und Heimbewohner erbringen, werden vom Kanton Abschreibungs- und
-Verzinsungsbeiträge ausgerichtet.
-2
-
-Die Beiträge werden aufgrund der anrechenbaren Pflegetage ausgerichtet.
+pflegebedürftigen Heimbewohnerinnen und Heimbewohner erbringen, werden vom Kanton bedingt rückzahlbare,
+zinslose Darlehen gewährt.
+2 Die Darlehen werden aufgrund der Zahl der von den pflegebedürftigen Personen beanspruchten Betten berechnet.
+3 Die Darlehen werden entsprechend der jährlichen Amortisation vom Kanton reduziert. Die Amortisation entspricht
+dem jährlichen Aufwand des Kantons für die Zahl der beanspruchten Betten.
+4 Die Heime haben die jährliche Amortisation als Betriebsertrag zu verbuchen.
+5 Vorbehalten bleiben Änderungen in der Zahl der beanspruchten Betten sowie eine allfällige Zweckentfremdung von
+Betten.
 
 Art. 63
 
-2. Beitragsberechtigung
+2. Berechtigung 13
 
-Abschreibungs- und Verzinsungsbeiträge werden ausgerichtet, wenn das Heim für Betagte:
+Darlehen werden ausgerichtet, wenn das Heim für Betagte:
 1.
 
 gemäss der kantonalen Sozialplanung einem Bedürfnis entspricht;
@@ -871,15 +825,14 @@ im Besitz einer Betriebsbewilligung der zuständigen Direktion ist.
 
 Art. 64
 
-3. Berechnungsgrundlagen
+3. Berechnungsgrundlagen 13
 
-1 Die Beitragsleistung wird auf der Grundlage von 40 Prozent der Kostenpauschale je Pflegebett gemäss Art. 60 Abs.
-3 berechnet.
-2
+1 Die Darlehen werden auf der Grundlage von 40 Prozent der Kostenpauschale je Pflegebett gemäss Art. 60 Abs. 3
+berechnet.
+2 Der Landrat bestimmt die weitern Berechnungsgrundlagen, insbesondere den jährlichen Amortisationssatz.
 
 C.
 
-Der Landrat bestimmt die weitern Berechnungsgrundlagen, insbesondere den Abschreibungs- und Zinssatz.
 Betriebskostenbeiträge
 
 Art. 65
@@ -889,17 +842,15 @@ Beiträge an ausserkantonale Sozialdienste
 Der Kanton kann jährlich wiederkehrende Beiträge an ausserkantonale Sozialdienste leisten, die für den Vollzug der
 Sozialhilfegesetzgebung in Anspruch genommen werden müssen und innerhalb des Kantons nicht zur Verfügung
 stehen.
+
 Art. 66
 
 Beiträge an stationäre Einrichtungen
 
-Der Kanton kann gestützt auf die Heimbeitragsgesetzgebung 9 an stationäre Einrichtungen Betriebskostenbeiträge
+1 Der Kanton kann gestützt auf die Heimbeitragsgesetzgebung 7 an stationäre Einrichtungen Betriebskostenbeiträge
+
 ausrichten.
-1
-
-2
-
-Die Kostentragung richtet sich nach der Heimbeitragsgesetzgebung.
+2 Die Kostentragung richtet sich nach der Heimbeitragsgesetzgebung.
 
 VI.
 
@@ -917,9 +868,7 @@ Freiwilligkeit, Mitspracherecht
 anzustreben.
 2 Verpflichtet sich eine hilfebedürftige Person zum freiwilligen Antritt einer ambulanten oder stationären Behandlung,
 beschränkt sich die Sozialbehörde auf einen Kostengutspracheentscheid.
-3
-
-Der hilfebedürftigen Person ist ein angemessenes Mitspracherecht zu gewähren.
+3 Der hilfebedürftigen Person ist ein angemessenes Mitspracherecht zu gewähren.
 
 Art. 68
 
@@ -933,14 +882,11 @@ Geheimhaltungspflicht
 
 1 Die im Rahmen dieses Gesetzes tätigen Personen, Institutionen, Sozialämter und Behörden sind zur
 Verschwiegenheit verpflichtet.
-2
-
-Sie unterstehen dem Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches 10 .
+2 Sie unterstehen dem Amtsgeheimnis im Sinne von Art. 320 des Schweizerischen Strafgesetzbuches 8 .
 
 Art. 70
 
-Auskunftspflicht von Sozialbehörden und
-Sozialdiensten
+Auskunftspflicht von Sozialbehörden und Sozialdiensten
 
 Sozialbehörden und Sozialdienste sind gegenseitig verpflichtet, über Beginn, Ausmass, Dauer und Ursachen der
 Sozialhilfe wahrheitsgetreu Auskünfte zu erteilen.
@@ -948,8 +894,8 @@ Art. 71
 
 Strafantrag
 
-Das Antragsrecht im Sinne von Art. 217 des Schweizerischen Strafgesetzbuches steht der Sozialbehörde der Gemeinde
-zu.
+Das Antragsrecht im Sinne von Art. 217 des Schweizerischen Strafgesetzbuches 8 steht der Sozialbehörde der
+Gemeinde zu.
 B.
 
 Rechtsschutz
@@ -972,8 +918,7 @@ Beschwerde beim Verwaltungsgericht eingereicht werden.
 
 Art. 74
 
-3. gegen das kantonale Sozialamt und gegen die
-zuständige Direktion
+3. gegen das kantonale Sozialamt und gegen die zuständige Direktion
 
 Gegen Entscheide des kantonalen Sozialamtes sowie der zuständigen Direktion kann binnen 20 Tagen nach erfolgter
 Zustellung beim Regierungsrat Verwaltungsbeschwerde eingereicht werden.
@@ -984,11 +929,10 @@ Verwaltungsgerichtsbeschwerde
 Gegen Entscheide des Regierungsrates sowie gegen Verwaltungsbeschwerdeentscheide gemäss Art. 73 Abs. 1 und 74
 kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde eingereicht werden.
 Art. 76
-1
 
 Aufschiebende Wirkung
 
-Verwaltungsbeschwerden und Verwaltungsgerichtsbeschwerden haben aufschiebende Wirkung.
+1 Verwaltungsbeschwerden und Verwaltungsgerichtsbeschwerden haben aufschiebende Wirkung.
 
 2 Der Verwaltungsbeschwerde oder der Verwaltungsgerichtsbeschwerde kann aus wichtigen Gründen im Entscheid
 der zuständigen Behörde die aufschiebende Wirkung entzogen werden.
@@ -1017,7 +961,7 @@ Art. 79
 1. Heimbeitragsgesetz
 
 Das Gesetz vom 29. April 1984 über die Beitragsleistungen an Heime und Anstalten für Hilfebedürftige aus Nidwalden
-(Heimbeitragsgesetz) 11 lautet neu:
+(Heimbeitragsgesetz) 7 lautet neu:
 Titel ...
 Art. 1 ...
 Art. 1a ...
@@ -1028,14 +972,14 @@ Art. 80
 2. Einführungsgesetz zum Zivilgesetzbuch
 
 Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum
-Zivilgesetzbuch) 12 lautet neu:
+Zivilgesetzbuch) 9 lautet neu:
 Art. 42 ...
 Art. 44 Abs. 3 ...
 Art. 81
 
 3. Gesetz über Ergänzungsleistungen
 
-Das Gesetz vom 24. April 1966 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 13
+Das Gesetz vom 24. April 1966 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 10
 lautet neu:
 Art. 6 ...
 Art. 9a ...
@@ -1050,10 +994,59 @@ Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
+2 Es tritt auf den 1. Januar 1998 in Kraft.
+3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
+1978 über die Sozialhilfe (Sozialhilfegesetz) 11 .
+
+Endnoten
+1
+
+A 1997, 165, 626
+
 2
 
-Es tritt auf den 1. Januar 1998 in Kraft.
+SR 851.1
 
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
-1978 über die Sozialhilfe (Sozialhilfegesetz) 14 .
 3
+
+SR 211.222.338
+
+4
+
+SR 831.2
+
+5
+
+SR 142.20, SR 142.31
+
+6
+
+SR 210
+
+7
+
+NG 714.3, NG 714.31
+
+8
+
+SR 311.0
+
+9
+
+NG 211.1
+
+10
+
+NG 741.3
+
+11
+
+A 1978, 772; A 1981, 505; A 1990, 846; A 1993, 751
+
+12
+
+Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1130, 1580; in Kraft seit 1. Januar 2008
+
+13
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
