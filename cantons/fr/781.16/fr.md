@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28766/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
@@ -56,25 +56,23 @@ forfaitaires suivants :
 Fr.
 
 a) pour la catégorie A ou la sous-catégorie A1
+170.–
+b) pour la catégorie B, la sous-catégorie B1
 ou la catégorie spéciale F
-180.–
-b) pour la catégorie B ou la sous-catégorie B1
-220.–
-c) pour les catégories C, D
+190.–
+c) pour les catégories C, D, CE
 ou les sous-catégories C1, D1
-330.–
-d) pour les catégories BE, CE, DE
-ou les sous-catégories C1E, D1E
+210.– à 300.–
+d) pour les catégories BE, DE
+ou les sous-catégories C1E et D1E
 180.–
-e) pour la catégorie spéciale G
-70.–
-f) pour la catégorie spéciale M
-50.–
+e) pour les catégories spéciales G et M
+60.–
 2 L’émolument forfaitaire comprend la délivrance du permis d’élève, dans
 la mesure où il est exigé, le premier examen théorique et pratique, les
 prolongations du permis d’élève, les changements d’adresse et la
-délivrance du permis de conduire. Il couvre les prestations accordées dans
-les limites de la validité du permis d’élève.
+délivrance d’un permis de conduire de durée limitée ou illimitée. Il couvre
+les prestations accordées dans les limites de la validité du permis d’élève.
 3 Les examens supplémentaires en cas d’échec sont assujettis aux
 émoluments suivants :
 Fr.
@@ -84,7 +82,6 @@ a) pour la théorie
 b) pour la pratique :
 Fr.
 – catégorie A ou sous-catégorie A1
-ou catégorie spéciale F
 90.–
 – catégorie B ou sous-catégorie B1
 110.–
@@ -95,19 +92,18 @@ sont pas fournies, par exemple en raison de la renonciation d’un candidat à
 passer l’examen. La prestation est considérée comme réalisée en cas
 d’absence aux examens sans avis parvenu à l’Office de la circulation et de
 la navigation (ci-après : l’OCN) au moins quarante-huit heures à l’avance.
-
-2
-
-Circulation routière, émoluments – A
-
-781.16
-
 Art. 2
 b) Ressortissants d’autres cantons
 Les candidats au bénéfice d’une autorisation d’un autre canton
 s’acquitteront d’un émolument correspondant au tarif selon l’article
 premier al. 3, majoré d’un montant de 20 francs pour le traitement
 administratif du dossier.
+2
+
+Circulation routière, émoluments – A
+
+781.16
+
 Art. 3
 c) Examens particuliers
 1 Pour les examens particuliers suivants, un émolument fixé entre 50 et 400
@@ -134,27 +130,30 @@ a) pour l’établissement d’un nouveau permis d’élève
 conducteur à la suite de circonstances telles que
 changement d’état civil, modifications de droits ou
 restrictions, perte de permis
-b) pour l’établissement d’un nouveau permis de conduire
-ou d’un permis de moniteur de conduite à la suite de
-circonstances telles que changement d’état civil,
-modifications de droits ou restrictions, perte du permis
+b) pour l’établissement d’un nouveau permis de conduire à
+la suite de circonstances telles que changement d’état
+civil, modifications de droits ou restrictions, perte du
+permis
 c) ...
 d) pour l’établissement d’un permis d’élève conducteur
-
-25.–
-
-40.– à 50.–
-60.–
-
-3
-
-Circulation routière, émoluments – A
-
 e) pour l’échange d’un permis étranger contre un permis
 de conduire suisse, sans examen
 f) pour l’établissement d’un permis de conduire sous
 forme de carte de crédit, sur la base d’un permis de
 conduire sous forme papier
+
+25.–
+
+40.– à 50.–
+50.–
+50.– à 150.–
+
+40.– à 50.–
+
+3
+
+Circulation routière, émoluments – A
+
 g) pour l’établissement d’un permis de conduire civil, sans
 examen, sur la base d’un permis militaire
 h) pour l’établissement d’un permis de conduire
@@ -164,10 +163,6 @@ j) pour l’autorisation de passer le permis dans un autre
 canton
 
 781.16
-
-50.– à 150.–
-
-40.– à 50.–
 60.– à 80.–
 25.–
 
@@ -210,13 +205,6 @@ du travail
 f) pour l’autorisation de former les apprentis conducteurs
 de camions et le renouvellement de cette autorisation
 20.–
-
-4
-
-Circulation routière, émoluments – A
-
-781.16
-
 Art. 6
 Permis de circulation
 Les émoluments concernant le permis de circulation sont les suivants :
@@ -224,27 +212,44 @@ Fr.
 
 a) pour l’établissement d’un permis de circulation :
 – pour cyclomoteurs
-– pour les autres véhicules
-– à la suite d’un changement d’état civil, de nom, de
-canton ou d’assurance
-b) pour l’établissement d’un duplicata
-c) pour la reprise du permis après une annulation
-temporaire
-d) pour l’établissement d’un permis pour véhicule de
-remplacement valable jusqu’à trente jours
-e) pour l’établissement d’un permis général pour véhicule
-de remplacement, valable une année
-f) pour l’établissement d’un certificat international de
-circulation ou la prolongation de ce certificat
-g) pour le retrait du permis de circulation et des plaques de
-contrôle
-h) pour la prolongation d’un permis pour véhicule de
-remplacement du trente et unième au soixantième jour
-i) pour le traitement d’une immatriculation par
-correspondance
-Art. 7
 
 20.–
+4
+
+Circulation routière, émoluments – A
+
+–
+–
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+pour les autres véhicules
+à la suite d’un changement d’état civil, de nom ou
+d’assurance
+pour l’établissement d’un duplicata
+pour la reprise du permis après une annulation
+temporaire
+pour l’établissement d’un permis pour véhicule de
+remplacement valable jusqu’à trente jours
+pour l’établissement d’un permis général pour véhicule
+de remplacement, valable une année
+pour l’établissement d’un certificat international de
+circulation ou la prolongation de ce certificat
+pour le retrait du permis de circulation et des plaques de
+contrôle
+pour la prolongation d’un permis pour véhicule de
+remplacement du trente et unième au soixantième jour
+pour le traitement d’une immatriculation par
+correspondance
+
+781.16
 40.–
 25.–
 20.–
@@ -256,40 +261,38 @@ Art. 7
 20.–
 10.– à 20.–
 
+Art. 7
 Contrôle des véhicules
-
 1 Les émoluments concernant le contrôle des véhicules sont les suivants :
-
 Fr.
 
 a) pour voitures automobiles légères, machines et chariots
 de travail jusqu’à 3500 kg de poids total
-b) pour voitures automobiles lourdes, machines et chariots
-de travail de plus de 3500 kg de poids total
+50.–
+b) pour voitures automobiles lourdes, machines,
+tracteurs et chariots de travail de plus de 3500 kg
+de poids total
+100.– à 160.–
 c) pour remorques
 – jusqu’à 3500 kg de poids total
-– de plus de 3500 kg de poids total
-
-50.–
-120.–
 30.– à 50.–
-90.–
-
+– de plus de 3500 kg de poids total
+60.– à 100.–
+d) pour motocycles, tricars, monoaxes et cyclomoteurs
+ainsi que leurs remorques
+40.–
+e) pour tracteurs et chariots à moteur agricoles
+50.– à 60.–
+f) ...
+g) pour le contrôle technique supplémentaire, selon
+l’importance du travail
+20.– à 100.–
 5
 
 781.16
 
 Circulation routière, émoluments – A
 
-d) pour motocycles, tricars, monoaxes et cyclomoteurs
-ainsi que leurs remorques
-40.–
-e) pour tracteurs
-50.– à 60.–
-f) ...
-g) pour le contrôle technique supplémentaire, selon
-l’importance du travail
-20.– à 100.–
 h) pour le contrôle après accident, selon l’importance du
 travail
 30.– à 200.–
@@ -325,6 +328,9 @@ a) pour la remise ou l’échange de plaques
 b) pour les plaques temporaires
 c) pour la reprise des plaques après dépôt
 temporaire
+d) ...
+e) pour la cession d’une plaque entre détenteurs
+f) pour la réservation de plaques au-delà d’un an
 
 Jeu
 complet
@@ -343,28 +349,17 @@ Fr.
 30.–
 
 20.–
-6
-
-781.16
-
-Circulation routière, émoluments – A
-
-Jeu
-complet
-Fr.
-
-d) ...
-e) pour la cession d’une plaque entre détenteurs
-f) pour la réservation de plaques au-delà d’un an
-
-Plaque
-unique
-Fr.
 
 50.– à 300.–
 25.–
 
 25.–
+
+6
+
+781.16
+
+Circulation routière, émoluments – A
 
 Art. 9
 Permis à court terme
@@ -391,6 +386,14 @@ aux véhicules de plus de
 c) pour l’utilisation
 industrielle d’un
 véhicule agricole
+d) pour l’utilisation d’un
+véhicule dépourvu de
+plaques, mais au
+bénéfice d’une
+assurance responsabilité
+civile, affecté au trafic
+interne d’une entreprise
+sur un parcours limité
 
 1 jour
 Fr.
@@ -437,20 +440,22 @@ Fr.
 
 200.–
 
+–.–
+
+80.–
+
+100.–
+
+150.–
+
+200.–
+
 7
 
 781.16
 
 Circulation routière, émoluments – A
 
-d) pour l’utilisation d’un
-véhicule dépourvu de
-plaques, mais au
-bénéfice d’une
-assurance responsabilité
-civile, affecté au trafic
-interne d’une entreprise
-sur un parcours limité
 e) pour les transports
 spéciaux avec poids
 et/ou dimensions
@@ -483,16 +488,12 @@ maximum
 pour un poids total
 – de 40 à 55 tonnes
 – de plus de 55 tonnes
-
-–.–
-
-80.–
-
-100.–
-
-150.–
-
-200.–
+g) pour le remorquage de
+containers par un
+véhicule tracteur sur un
+parcours déterminé
+h) pour le transfert ou
+l’emploi :
 
 30.–
 40.–
@@ -521,32 +522,26 @@ pour un poids total
 1200.–
 1600.–
 
-8
-
-781.16
-
-Circulation routière, émoluments – A
-
-g) pour le remorquage de
-containers par un
-véhicule tracteur sur un
-parcours déterminé
-h) pour le transfert ou
-l’emploi :
-– de machines ou de
-remorques agricoles
-spéciales, immatriculées
-ou non, par véhicule
-
 30.–
 
 80.–
 
 100.–
 
+200.–
+
 150.–
 
-200.–
+8
+
+781.16
+
+Circulation routière, émoluments – A
+
+– de machines ou de
+remorques agricoles
+spéciales, immatriculées
+ou non, par véhicule
 
 10.–
 
@@ -583,24 +578,16 @@ Les émoluments concernant les prestations diverses sont les suivants :
 Fr.
 
 a) pour les renseignements concernant un détenteur
+5.– à 20.–
 b) pour des photocopies, par page
+1.–
 c) pour une récompense pour une plaque trouvée, mise à
 la charge du détenteur, par plaque
+10.–
 d) pour des attestations diverses, par pièce
+15.–
 e) pour un abonnement forfaitaire annuel pour la
 fourniture de renseignements aux compagnies
-
-5.– à 20.–
-1.–
-10.–
-15.–
-
-9
-
-Circulation routière, émoluments – A
-
-781.16
-
 d’assurances et professionnelles de la branche, selon
 l’importance du travail
 50.– à 4000.–
@@ -609,6 +596,12 @@ f) pour la délivrance d’une vignette
 1.– à 1.50
 – pour cyclomoteurs
 5.– à 10.–
+9
+
+Circulation routière, émoluments – A
+
+781.16
+
 g) pour les tâches administratives et techniques en vue de
 la délivrance des plaques professionnelles, selon
 l’importance du travail

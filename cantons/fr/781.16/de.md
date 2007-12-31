@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/28766/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
@@ -63,48 +63,49 @@ werden
 folgende
 Fr.
 
-a) für die Kategorie A oder die Unterkategorie A1 oder
-die Spezialkategorie F
-180.–
-b) für die Kategorie B oder die Unterkategorie B1
-220.–
-c) für die Kategorien C, D
+a) für die Kategorie A oder die Unterkategorie A1
+170.–
+b) für die Kategorie B, die Unterkategorie B1
+oder die Spezialkategorie F
+190.–
+c) für die Kategorien C, D, CE
 oder die Unterkategorien C1, D1
-330.–
-d) für die Kategorien BE, CE, DE
+210–300.–
+d) für die Kategorien BE, DE
 oder die Unterkategorien C1E, D1E
 180.–
-e) für die Spezialkategorie G
-70.–
-f) für die Spezialkategorie M
-50.–
+e) für die Spezialkategorien G und M
+60.–
 2 Die Pauschalgebühr umfasst das Ausstellen des Lernfahrausweises,
 sofern ein solcher erforderlich ist, die erste Theorie- und Führerprüfung,
 Verlängerungen des Lernfahrausweises, Adressänderungen
 und das
-Ausstellen des Führerausweises. Sie deckt diese Leistungen im Rahmen
-der Gültigkeit des Lernfahrausweises.
+Ausstellen eines befristeten oder unbefristeten Führerausweises. Sie deckt
+diese Leistungen im Rahmen der Gültigkeit des Lernfahrausweises.
 3 Für Nachprüfungen bei Prüfungsmisserfolgen der Kandidaten werden
 folgende Gebühren erhoben:
 Fr.
 
 a) für die Theorieprüfung
-30
+30.–
 b) für die praktische Prüfung:
 Fr.
 – Kategorie A oder Unterkategorie A1
-oder Spezialkategorie F
 90.–
 – Kategorie B oder Unterkategorie B1
 110.–
 – weitere Kategorien oder Unterkategorien
-90.– – 250.–
+90–250.–
 4 Werden einzelne Leistungen nicht erbracht, zum Beispiel weil ein
 Kandidat der Prüfung fernbleibt, so wird die Pauschalgebühr nicht
 zurückerstattet. Die Gebühr ist bei Nichterscheinen zur Prüfung nur dann
 nicht geschuldet, wenn dem Amt für Strassenverkehr und Schifffahrt (das
 Amt) mindestens 48 Stunden im Voraus entsprechend Meldung erstattet
 wurde.
+Art. 2
+b) Kandidaten anderer Kantone
+Kandidaten, die im Besitz einer Bewilligung eines anderen Kantons sind,
+müssen für eine Prüfung im Kanton Freiburg die in Artikel 1 Abs. 3
 
 2
 
@@ -112,10 +113,6 @@ Strassenverkehrsgebühren – B
 
 781.16
 
-Art. 2
-b) Kandidaten anderer Kantone
-Kandidaten, die im Besitz einer Bewilligung eines anderen Kantons sind,
-müssen für eine Prüfung im Kanton Freiburg die in Artikel 1 Abs. 3
 festgelegten Pauschalgebühren sowie einen Bearbeitungszuschlag von
 20 Franken entrichten.
 Art. 3
@@ -145,24 +142,30 @@ Fr.
 a) für das Ausstellen eines neuen Lernfahrausweises
 infolge Änderung des Zivilstandes, Änderung der
 Berechtigungen oder Auflagen, Verlust des Ausweises
-b) für das Ausstellen eines neuen Führerausweises oder
-eines Fahrlehrerausweises infolge Änderung des
-Zivilstandes, Änderung der Berechtigungen oder
-Auflagen, Verlust des Ausweises
+b) für das Ausstellen eines neuen Führerausweises infolge
+Änderung
+des
+Zivilstandes,
+Änderung
+der
+Berechtigungen oder Auflagen, Verlust des Ausweises
 c) ...
 d) für das Ausstellen eines Lernfahrausweises
+e) für den Umtausch eines ausländischen Führerausweises
+gegen einen schweizerischen Führerausweis ohne
+Prüfung
 
 25.–
 
-40.– – 50.–
-60
+40–50.–
+50.–
+
+50–150.–
+
 3
 
 Strassenverkehrsgebühren – B
 
-e) für den Umtausch eines ausländischen Führerausweises
-gegen einen schweizerischen Führerausweis ohne
-Prüfung
 f) für das Ausstellen eines Führerausweises im
 Kreditkartenformat auf der Grundlage des papierenen
 Führerausweises
@@ -176,13 +179,11 @@ anderen Kanton zu erlangen
 
 781.16
 
-50–150
+40–50.–
+60–80.–
+25.–
 
-40.– – 50.–
-60–80
-25
-
-20
+20.–
 
 Art. 5
 
@@ -224,25 +225,25 @@ Fahrschulbewilligung, je nach Arbeitsaufwand
 f) für das Ausstellen und die Erneuerung der Bewilligung
 zur Ausbildung von Lastwagenführer-Lehrlingen
 
-300 – 600
-200 – 300
-100 – 150
-400 – 1000
-50
+300–600.–
+200–300.–
+100–150.–
+400–1000.–
+50.–
 
-25 – 300
-20
-
-4
-
-Strassenverkehrsgebühren – B
-
-781.16
+25–300.–
+20.–
 
 Art. 6
 Fahrzeugausweis
 Für die Fahrzeugausweise werden folgende Gebühren erhoben:
 Fr.
+
+4
+
+781.16
+
+Strassenverkehrsgebühren – B
 
 a)
 
@@ -258,8 +259,8 @@ i)
 für das Ausstellen eines Fahrzeugausweises:
 – für Motorfahrräder
 – für die übrigen Fahrzeuge
-– nach einem Wechsel des Zivilstands, des Namens,
-des Kantons oder des Versicherers
+– nach einem Wechsel des Zivilstands, des Namens
+oder des Versicherers
 für das Ausstellen eines Duplikats
 für die Wiedereinlösung eines vorübergehend
 hinterlegten Ausweises
@@ -277,17 +278,17 @@ für die Immatrikulation auf dem Korrespondenzweg
 
 Art. 7
 
-20
-40
-25
-20
-25
-40
-200
-25
-30–250
-20
-10–20
+20.–
+40.–
+25.–
+20.–
+25.–
+40.–
+200.–
+25.–
+30–250.–
+20.–
+10–20.–
 
 Prüfung der Motorfahrzeuge
 
@@ -296,63 +297,73 @@ Prüfung der Motorfahrzeuge
 Fr.
 
 a)
+b)
 
-für leichte Motorwagen, Arbeitsmaschinen und
+c)
+
+d)
+e)
+
+für leichte Motorwagen, Arbeitsmaschinen
 -karren mit einem Gesamtgewicht bis 3500 kg
-b) für schwere Motorwagen, Arbeitsmaschinen und
--karren mit einem Gesamtgewicht über 3500 kg
-c) für Anhänger
+für schwere Motorwagen, Traktoren
+sowie Arbeitsmaschinen und -karren
+mit einem Gesamtgewicht über 3500 kg
+für Anhänger
 – mit einem Gesamtgewicht bis 3500 kg
 – mit einem Gesamtgewicht über 3500 kg
-d) für Motorräder, Dreiradfahrzeuge, Einachser,
+für Motorräder, Dreiradfahrzeuge, Einachser,
 Motorfahrräder und deren Anhänger
+für Traktoren und landwirtschaftliche
+Motorkarren
 
-50
-120
-30–50
-90
-40
+und
+
+50.–
+
+100–160.–
+30–50.–
+60–100.–
+40.–
+50–60.–
 5
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-e)
 f)
 g)
 
-für Traktoren
-50–60
 ...
 für die zusätzliche technische Prüfung, je nach
 Arbeitsaufwand
-20–100
+20–100.–
 h) für die Prüfung nach einem Unfall, je nach
 Arbeitsaufwand
-30–200
+30–200.–
 i) …
 j) für die Messung von Emissionen (Lärm- und
 Rauchmessungen sowie Abgastest), pro Kontrolle und
 je nach Arbeitsaufwand
-50–500
+50–500.–
 k) für die Prüfung eines Motorfahrzeuges, das ganz oder
 teilweise von der Typenprüfung befreit ist, je nach
 Arbeitsaufwand
-50–500
+50–500.–
 l) für die Kontrolle des Prüfungsberichtes eines
 bevollmächtigten Garagisten für:
 – Motorräder, Kleinmotorräder, Dreiradfahrzeuge,
 Motorfahrräder und deren Anhänger
-15
+15.–
 – leichte Motorwagen
-30
+30.–
 m) für das Wiegen eines Fahrzeuges
-5–10
+5–10.–
 n) ...
 o) für die Registrierung einer in einem anderen Kanton
 durchgeführten Prüfung
-20
+20.–
 2 Diese Gebühr wird auch bei Nichterscheinen zur Prüfung geschuldet,
 sofern dem Amt nicht mindestens 48 Stunden im Voraus entsprechend
 Meldung erstattet wurde.
@@ -364,11 +375,13 @@ a)
 b)
 c)
 d)
+e)
 
 für die Erstabgabe oder den Umtausch
 für befristete Schilder
 für die Wiedereinlösung nach Hinterlegung
 ...
+für die Abtretung unter Haltern
 
 Vollständiger Satz
 Fr.
@@ -384,6 +397,7 @@ Fr.
 25
 35
 20
+50–300
 
 6
 
@@ -391,11 +405,9 @@ Fr.
 
 Strassenverkehrsgebühren – B
 
-e) für die Abtretung unter Haltern
 f) für die Reservation während mehr als einem
 Jahr
 
-50–300
 25
 
 25
@@ -430,11 +442,6 @@ Fahrzeug ohne
 Kontrollschilder im
 werkinternen Verkehr auf
 einer beschränkten Strecke
-e) für Ausnahmetransporte,
-deren Masse und/oder
-Gewichte die gesetzlichen
-Grenzen unter Einhaltung der
-Vorschriften der
 
 1 Tag
 Fr.
@@ -491,13 +498,18 @@ Fr.
 
 200
 
+e) für Ausnahmetransporte,
+deren Masse und/oder
+Gewichte die gesetzlichen
+Grenzen unter Einhaltung der
+Vorschriften der
+Verkehrsregelnverordnung
 7
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-Verkehrsregelnverordnung
 vom 13. November 1962
 (VRV) übersteigen, je nach
 Arbeitsaufwand, aber
@@ -530,7 +542,9 @@ Spezialmaschinen oder
 Spezialanhängern,
 immatrikuliert oder nicht,
 pro Fahrzeug
-– Industriearbeitsmaschinen
+–
+
+Industriearbeitsmaschinen
 oder Industriekarren,
 immatrikuliert oder nicht,
 pro Fahrzeug
@@ -612,17 +626,16 @@ Fr.
 
 8
 
-Strassenverkehrsgebühren – B
-
 781.16
 
-2 Die Kosten für Polizeihilfe werden zusätzlich in Rechnung gestellt.
-3 Für
+Strassenverkehrsgebühren – B
 
-Sonderbewilligungen, die für internationale Transporte ausgestellt
+2 Die Kosten für Polizeihilfe werden zusätzlich in Rechnung gestellt.
+3 Für Sonderbewilligungen, die für internationale Transporte ausgestellt
 werden, gelten die Gebühren gemäss Absatz 1.
 4 Bei Hinterlegung der Kontrollschilder oder Annullierung des
 Fahrzeugausweises werden die Gebühren nicht zurückerstattet.
+
 Art. 11
 Bewilligungen für sportliche Wettkämpfe
 Für die Bewilligung eines Wettkampfes oder einer sportlichen
@@ -669,37 +682,35 @@ für Arbeiten, die durch einen Informatik-Spezialisten
 durchgeführt wurden, inklusive Benutzungsgebühren
 für die Informatik-Geräte, pro Stunde und Person
 
-5–20
-1
-10
-15
+5–20.–
+1.–
+10.–
+15.–
 
-50–4000
+50–4000.–
 1–1.50
-5–10
+5–10.–
 
-50–250
-2–10
-5–20
+50–250.–
+2–10.–
+5–20.–
 
-100–250
+100–250.–
 
 9
 
 Strassenverkehrsgebühren – B
 
 k)
-l)
-
-m)
 
 für polizeiliche Recherchen mittels elektronischer
 Datenverarbeitung, pro Fall
+l)
 für die vom Personal des Amtes ausgeführten
 Aufgaben und Arbeiten, deren Gebühr durch keine
 Bestimmung des vorliegenden Beschlusses geregelt
 wird
-für alle vom Amt gefällten Entscheide, deren Gebühr
+m) für alle vom Amt gefällten Entscheide, deren Gebühr
 durch
 keine
 Bestimmung
@@ -708,21 +719,23 @@ vorliegenden
 Beschlusses geregelt wird
 
 781.16
+200–800.–
 
-200–800
+40–100.–
 
-40–100
-
-50–500
+50–500.–
 
 Art. 13
 Aufhebung
 Der Beschluss vom 17. Dezember 1974 betreffend die Gebühren in Sachen
 Strassenverkehr und Schifffahrt wird aufgehoben.
 Art. 14
+
 Inkrafttreten
+
 1 Dieser Beschluss tritt am 1. Oktober 1991 in Kraft.
 2
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
