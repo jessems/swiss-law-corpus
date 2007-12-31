@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/126495/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
@@ -139,10 +139,10 @@ Art. 12
 
 Ordnung und Sicherheit im Amtsbezirk und trifft in Absprache mit den Gemeinden die nötigen
 Massnahmen, um störende oder gefährdende Zustände zu verhindern oder zu beseitigen.
-2 Dazu stehen ihr oder ihm die Kantons- und Gemeindepolizei [Fassung vom 8. 6. 1997] , die Feuerwehr
+2 Dazu stehen ihr oder ihm die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] ,
 
-[Fassung vom 25. 3. 2002] , der Zivilschutz sowie weitere personelle und materielle Mittel zur Verfügung.
-
+die Feuerwehr [Fassung vom 25. 3. 2002] , der Zivilschutz sowie weitere personelle und materielle Mittel zur
+Verfügung.
 Art. 13
 Vollstreckung und Rechtshilfe
 Die Regierungsstatthalterin oder der Regierungsstatthalter vollstreckt vorbehältlich anderer Regelung die
@@ -155,7 +155,7 @@ Leichenschau
 oder vom Untersuchungsrichter überwiesenen Todesfällen eine Untersuchung durchführen.
 2 Sie oder er ordnet auf Begehren der Angehörigen eine amtliche Leichenöffnung an und übergibt die
 
-Leiche den Angehörigen oder der Gemeindepolizei [Fassung vom 8. 6. 1997] zur Bestattung.
+Leiche den Angehörigen oder den Polizeiorganen der Gemeinde [Fassung vom 11. 3. 2007] zur Bestattung.
 Art. 15
 Beeidigung und Beglaubigung
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter nimmt in den von der besonderen
@@ -257,3 +257,5 @@ BAG 03–42, in Kraft am 1. 8. 2003
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
