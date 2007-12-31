@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Reglement vom 2. August 1994 über die praktisch-forstliche Ausbildung von Hochschulabsolventinnen oder Hochschulabsolventen im forstlichen Bereich"
 lang: "de"
-version: "2006-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20061212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20061212-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Reglement
 über die praktisch-forstliche Ausbildung
 von Hochschulabsolventinnen oder Hochschulabsolventen
 im forstlichen Bereich1
-vom 2. August 1994 (Stand am 12. Dezember 2006)
+vom 2. August 1994 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation, 2
@@ -421,18 +421,8 @@ Art. 16
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 23. Mai 197320 über das forstliche Praktikum wird aufgehoben.
-Art. 17
-
-Übergangsbestimmungen
-
-1 Personen, die ihr Praktikum vor Inkrafttreten dieses Reglements begonnen haben,
-
-schliessen dieses nach dem bisherigen Recht ab.
-2 Lehrkräfte, die nach dem bisherigen Recht Praktikantinnen und Praktikanten aus-
-
-gebildet haben, müssen bis zwei Jahre nach Inkrafttreten dieses Reglements einen
-Ausbildungskurs besucht haben.
-Art. 17a21
+Art. 1721
+Art. 17a22
 
 Übergangsbestimmung zur Änderung vom 30. November 2006
 
@@ -446,8 +436,11 @@ Dieses Reglement tritt am 1. Juli 1995 in Kraft.
 
 20
 21
+22
 
 [AS 1973 968]
+Aufgehoben durch Ziff. V 22 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
 
 7
