@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/381"
 title: "Ordonnance du 7 juin 2004 concernant l'administration en réseau des Suisses à l'étranger (O-VERA)"
 short: "O-VERA"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20040701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’étranger
 235.22
 
 (O-VERA)
-du 7 juin 2004 (Etat le 29 juin 2004)
+du 7 juin 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères1,
@@ -223,11 +223,17 @@ u.
 
 indications sur l’appartenance à la société coopérative «Fonds de solidarité
 des Suisses de l’étranger» (Soliswiss), en cas d’accord écrit de la personne
-immatriculée.
+immatriculée;
 
+v.6 numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
+sur l’assurance-vieillesse et survivants7 (numéro d’assuré AVS).
 2 Sont traitées, en vue de l’accomplissement des tâches relevant de l’AVS faculta-
 
 tive, les données personnelles suivantes:
+
+6
+7
+
 a.
 
 noms;
@@ -277,6 +283,26 @@ l.
 
 données relatives à l’arrivée et au départ.
 
+Introduite par le ch. 4 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+RS 831.10
+
+3
+
+235.22
+
+Protection des données
+
+Art. 3a8
+
+Saisie courante du numéro d’assuré AVS
+
+Si des personnes de nationalité suisse mais ne disposant pas encore de numéro
+d’assuré sont enregistrées dans VERA, le service responsable du registre VERA
+demande à la Centrale de compensation de l’assurance-vieillesse et survivants (CdC)
+la communication du numéro d’assuré AVS de ces personnes. La procédure est
+réglée par l’art. 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse
+et survivants9.
 Art. 4
 
 Traitement des données personnelles
@@ -294,12 +320,6 @@ suivants afin qu’ils puissent s’acquitter de leurs tâches légales:
 a.
 
 la Direction politique, Division VI, Service des Suisses de l’étranger et Protection consulaire;
-
-3
-
-235.22
-
-Protection des données
 
 b.
 
@@ -329,6 +349,17 @@ tâches légales.
 
 laires, contrôle chaque année si les conditions d’accès sont remplies.
 
+8
+9
+
+4
+
+Introduit par le ch. 4 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+RS 831.101
+
+Administration en réseau des Suisses de l'étranger
+
 Section 3
 
 Protection et sécurité des données
@@ -337,6 +368,8 @@ Art. 7
 
 Droit d’accès
 
+235.22
+
 1 Toute personne dont les données sont saisies dans le système VERA en vertu de
 
 l’art. 1 peut, par écrit et en justifiant de son identité, demander à la Direction des ressources et du réseau extérieur, Tâches consulaires, des renseignements sur les données la concernant.
@@ -344,8 +377,7 @@ l’art. 1 peut, par écrit et en justifiant de son identité, demander à la Di
 3 La communication des renseignements demandés peut être refusée, restreinte ou
 
 différée, conformément à l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection
-des données6.
-
+des données10.
 Art. 8
 
 Droit de rectification
@@ -361,19 +393,9 @@ représentations veillent à ce que les données personnelles soient traitées
 conformément aux exigences.
 
 2 Elles s’assurent que les données personnelles qu’elles saisissent dans le système
+
 VERA ou qu’elles communiquent sont exactes, complètes et mises à jour.
-
-6
-
-4
-
-RS 235.1
-
-Administration en réseau des Suisses de l'étranger
-
 Art. 10
-
-235.22
 
 Sécurité des données
 
@@ -391,6 +413,17 @@ Journalisation
 
 Les modifications apportées au système VERA sont journalisées en permanence.
 Les procès-verbaux de journalisation sont conservés pendant trois ans.
+
+10
+
+RS 235.1
+
+5
+
+235.22
+
+Protection des données
+
 Art. 12
 
 Surveillance et coordination
@@ -423,7 +456,7 @@ les données relatives aux personnes ayant pour statut d’inscription «décès
 
 2 Demeure réservé l’art. 12 des Instructions du 28 septembre 1999 concernant l’obli-
 
-gation de proposer et le versement des documents aux Archives fédérales7, en
+gation de proposer et le versement des documents aux Archives fédérales11, en
 rapport avec la tenue d’archives parallèles.
 Art. 14
 
@@ -431,21 +464,46 @@ Archivage
 
 Avant de détruire les données, la Direction des ressources et du réseau extérieur, Tâches consulaires, les propose aux Archives fédérales.
 
-7
+Section 512 Dispositions finales
+Art. 14a
+
+Dispositions transitoires relatives à la modification
+du 21 novembre 2007
+
+Le numéro d’assuré AVS des personnes déjà enregistrées dans VERA au moment de
+la première attribution globale et de la communication du numéro d’assuré AVS est
+saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants13.
+
+11
+12
+13
+
+6
 
 Non publiées au RO.
+Introduite par le ch. 4 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+RS 831.101
 
-5
+Administration en réseau des Suisses de l'étranger
+
+Section 614
 
 235.22
-
-Section 5
-
-Protection des données
 
 Entrée en vigueur
 
 Art. 15
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 
-6
+14
+
+Anciennement Section 5.
+
+7
+
+235.22
+
+8
+
+Protection des données
