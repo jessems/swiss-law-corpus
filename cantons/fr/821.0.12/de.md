@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.12"
 title: "Reglement über die Pflegeleistungserbringer und die Aufsichtskommission"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/21769/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4967"
 format: "pdf"
 ---
@@ -129,17 +129,15 @@ anderen Kanton haben, müssen eine aktuelle beglaubigte Kopie dieser
 Bewilligung vorlegen.
 2 Die Gesuchstellerin oder der Gesuchsteller muss zudem eine berufliche
 Haftpflichtversicherung nachweisen.
-Art. 6
 
+Art. 6
 c) Untersuchung
-Amt kann von der Gesuchstellerin oder dem Gesuchsteller alle
+1 Das Amt kann von der Gesuchstellerin oder dem Gesuchsteller alle
 weiteren Auskünfte oder Nachweise verlangen, die für die Erteilung der
 Bewilligung sachdienlich sind. Zu diesem Zweck kann es sich auch bei den
 Arbeitgebern der Person und bei den Gesundheitsbehörden erkundigen.
 2 Das Amt kann zudem verlangen, dass sich die Gesuchstellerin oder der
 Gesuchsteller ärztlich untersuchen lässt.
-1 Das
-
 Art. 7
 d) Erteilung der Bewilligung
 1 Sind die Voraussetzungen erfüllt, so erteilt die Direktion die Bewilligung
@@ -335,6 +333,7 @@ den von diesen hierfür bezeichneten Gesundheitsfachleuten.
 gesetzlichen Frist Dossierteile, die nicht übergeben werden können und die
 für die Gesundheit der Patientin oder des Patienten von Interesse sind,
 aufzubewahren.
+
 Art. 21
 b) Im Todesfall
 1 Stirbt die Gesundheitsfachperson, so werden die Dossiers, die weder in
@@ -375,8 +374,11 @@ Konsultation einer Ärztin oder eines Arztes zu veranlassen.
 die gleichen Vorschriften wie für die Gesundheitsfachleute. Die
 Bestimmungen über die Patientenrechte gelten sinngemäss.
 Art. 23
+
 b) Nötige Kontrollen
+
 1 Das Amt kann sämtliche Kontrollen vornehmen, die nötig sind, damit den
+
 Anforderungen im Hinblick auf die öffentliche Gesundheit und die
 Sicherheit der Patientinnen und Patienten Genüge getan wird.
 2 Es achtet namentlich darauf, dass die Räumlichkeiten, Einrichtungen und
@@ -386,8 +388,11 @@ Einzelheiten von Artikel 6 gelten sinngemäss.
 3 Wenn nötig verzeigt das Amt die Personen, die den Vorschriften des
 Gesetzes und des Reglements nicht entsprechen, bei der Direktion.
 Art. 24
+
 c) Sanktionen
+
 1 Die Direktion kann das Recht einer Person auf die Erteilung alternativer
+
 Pflegeleistungen einschränken oder ihr die Fortsetzung dieser Tätigkeit
 untersagen:
 a) wenn die erteilte Pflege die Gesundheit gefährdet;
@@ -542,11 +547,8 @@ zusammenzustellen und anzupassen.
 Diäten zusammenstellen und zum Zweck der Gesundheitserziehung und
 Prävention in Ernährungsfragen beraten.
 Art. 36
-
 b) Verkauf von Produkten
-
 1 Mit Ausnahme der Arzneimittel, deren Verkauf den Apothekerinnen und
-
 Apothekern oder Drogistinnen und Drogisten vorbehalten ist, können
 Ernährungsberaterinnen und Ernährungsberater sämtliche Produkte im
 Zusammenhang mit ihrer Tätigkeit verkaufen.
@@ -595,7 +597,6 @@ Patientinnen und Patienten ihre persönliche Selbständigkeit in den
 alltäglichen Lebensverrichtungen so weit wie möglich wahren oder
 wiedererlangen, indem ihre Fähigkeit, diese selbst wahrzunehmen,
 gefördert wird.
-
 Art. 41
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Ergotherapeutin oder Ergotherapeut zu betätigen,
@@ -603,6 +604,7 @@ wird Personen erteilt, die das Berufsdiplom einer von der Direktion
 anerkannten Ergotherapie-Schule oder einen als gleichwertig anerkannten
 Ausbildungsabschluss haben.
 8. Dentalhygienikerin, Dentalhygieniker
+
 Art. 42
 Bewilligte Tätigkeit
 Die Bewilligung, sich im Kanton als Dentalhygienikerin oder
@@ -650,13 +652,15 @@ Ausbildungsabschluss haben.
 10. Logopädin-Orthophonistin, Logopäde-Orthophonist
 Art. 46
 Bewilligte Tätigkeit
-1 Die Bewilligung, sich im Kanton als Logopädin-Orthophonistin oder
+Bewilligung, sich im Kanton als Logopädin-Orthophonistin oder
 Logopäde-Orthophonist zu betätigen, berechtigt die Fachperson, sich mit
 der Prävention, Beurteilung, Korrektur und Behandlung von Sprach- und
 Artikulationsstörungen zu befassen, die infolge organischer oder
 funktioneller Probleme bei Erwachsenen und/oder Kindern auftreten.
 2 Die Logopädie und Orthophonie werden in Zusammenarbeit mit
 Ärztinnen und Ärzten ausgeübt, wenn es sich um schwere Fälle gemäss
+1 Die
+
 14
 
 Pflegeleistungserbringer und Aufsichtskommission – R
@@ -675,7 +679,7 @@ Tätigkeit der betroffenen Fachperson weitere Bedingungen festsetzen.
 11. Medizinische Masseurin, medizinischer Masseur
 Art. 48
 Bewilligte Tätigkeit
-Die Bewilligung, sich im Kanton als medizinische Masseurin oder
+1 Die Bewilligung, sich im Kanton als medizinische Masseurin oder
 medizinischer Masseur zu betätigen, berechtigt die Fachperson, auf
 Verordnung einer Ärztin oder eines Arztes, einer Chiropraktorin oder eines
 Chiropraktors oder in Zusammenarbeit mit einer Physiotherapeutin oder
@@ -688,8 +692,6 @@ Sportmassagen sowie Massagen, die der Entspannung, dem
 Wohlbefinden oder ästhetischen Zwecken dienen und mutmasslich
 gesunden Personen erteilt werden, fallen nicht unter die Berufe des
 Gesundheitswesens im Sinne dieses Reglements.
-1
-
 Art. 49
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als medizinische Masseurin oder medizinischer
@@ -699,9 +701,11 @@ anerkannten Ausbildungsabschluss haben.
 12. Ärztin, Arzt
 Art. 50
 Bewilligte Tätigkeit
-1 Die Bewilligung, sich im Kanton als Ärztin oder Arzt zu betätigen,
+Bewilligung, sich im Kanton als Ärztin oder Arzt zu betätigen,
 berechtigt die Fachperson, Gesundheitsschäden des Menschen zu verhüten,
 nachzuweisen, zu diagnostizieren und zu behandeln, Entbindungen
+1 Die
+
 15
 
 Pflegeleistungserbringer und Aufsichtskommission – R
@@ -781,7 +785,6 @@ Kontaktlinsen müssen diplomierte Augenoptikerinnen und Augenoptiker
 Ausrüstung verfügen.
 3 Ausserdem gelten die Spezialbestimmungen über Medizinprodukte.
 16. Osteopathin, Osteopath
-
 Art. 58
 Bewilligte Tätigkeit
 1 Die Bewilligung, sich im Kanton als Osteopathin oder Osteopath zu
@@ -976,7 +979,6 @@ fünfjähriger
 Berufserfahrung;
 e) eigene therapeutische Tätigkeit unter Kontrolle einer anerkannten
 Supervisorin oder eines anerkannten Supervisors.
-
 Art. 67
 b) Einstweilige Bewilligung
 1 Eine einstweilige Berufsausübungsbewilligung für höchstens fünf Jahre
@@ -1079,7 +1081,6 @@ Zweck und Geltungsbereich
 Dieses Kapitel gilt der detaillierten Ausführung der gesetzlichen
 Bestimmungen über die Voraussetzungen für die Bewilligung des Betriebs
 einer Institution des Gesundheitswesens (die Institution).
-
 1
 
 23
@@ -1092,12 +1093,10 @@ Pflegeleistungserbringer und Aufsichtskommission – R
 
 bestehenden Normen und nach Anhören der betroffenen Kreise spezifische
 Voraussetzungen für die Erteilung der Betriebsbewilligung bestimmen.
+
 Art. 76
-
 Kategorien
-
 1 Die Institutionen unterteilen sich in die folgenden Kategorien:
-
 a) Spitäler sowie Einrichtungen für teilstationäre Spitalpflege;
 b) Pflegeheime und andere Heime für betagte Personen;
 c) Dienste für spitalexterne Krankenpflege und Familienhilfe sowie
@@ -1131,6 +1130,7 @@ Art. 77
 Regelung
 Eine Bewilligung der Direktion ist nötig für die Errichtung, die
 Erweiterung, den Umbau und den Betrieb jeder öffentlichen oder privaten
+
 1
 
 24
@@ -1149,11 +1149,8 @@ bedürfen, umfassen.
 die Direktion im Voraus so informiert werden, dass sie sich vergewissern
 kann, ob die Voraussetzungen für die Bewilligung erfüllt sind.
 Art. 78
-
 Voraussetzungen
-
 1 Die Bewilligung wird erteilt, wenn die Institution entsprechend ihrem
-
 Auftrag und gegebenenfalls ihrer Aufnahmekapazität die vom Gesetz
 festgesetzten Bedingungen einhält und die bestehenden Qualitätsnormen
 anwendet.
@@ -1200,18 +1197,17 @@ Bewilligung erteilt werden.
 3 Die besonderen Bestimmungen nach Heim- oder Institutionskategorie
 sind vorbehalten.
 Art. 81
-
 c) Geltungsdauer
-
 1 Die Bewilligung wird grundsätzlich für fünf Jahre erteilt.
 2 Sie wird auf Gesuch erneuert, sofern die Voraussetzungen für ihre
 Erteilung nach wie vor erfüllt sind.
-
 Art. 82
 d) Einschränkung oder Entzug
-1 Die Bewilligung kann nach Massgabe des Gesundheitsgesetzes
+Die Bewilligung kann nach Massgabe des Gesundheitsgesetzes
 eingeschränkt oder entzogen werden.
 2 Der Entzug der Bewilligung wird veröffentlicht.
+1
+
 Art. 83
 Aufsicht, Inspektion
 1 Die Direktion und ihre Dienststellen sind befugt, die Institutionen ohne
@@ -1244,9 +1240,9 @@ Kompetenzen wahr, die ihr von Gesetzes wegen zustehen. Die Direktion
 und das Amt können ihre Stellungnahme zu allen Fragen des Sachgebiets
 verlangen.
 2 In dieser Funktion arbeitet die Kommission mit dem Amt für Gesundheit
-und den übrigen betroffenen eidgenössischen, kantonalen und kommunalen
-Dienststellen und Organismen zusammen und stellt wenn nötig die
-Koordination ihrer Einsätze sicher.
+und den übrigen betroffenen eidgenössischen, kantonalen und
+kommunalen Dienststellen und Organismen zusammen und stellt wenn
+nötig die Koordination ihrer Einsätze sicher.
 3 Wenn sie es für nötig hält, kann die Kommission Sachverständige
 zuziehen.
 Art. 86
@@ -1380,11 +1376,8 @@ mit drei Mitgliedern tagen, unter denen sich grundsätzlich eine Juristin
 oder ein Jurist, eine Gesundheitsfachperson und eine Vertreterin oder ein
 Vertreter der Patientenvereinigungen befinden müssen.
 Art. 96
-
 Parteifähigkeit
-
 1 In Fällen von Verletzung anerkannter Patientenrechte sind die Klägerin
-
 oder der Kläger und die angeschuldigte Gesundheitsfachperson parteifähig.
 2 In den übrigen Verfahren ist nur die betroffene Gesundheitsfachperson
 parteifähig.
@@ -1392,7 +1385,6 @@ parteifähig.
 die Klägerin oder der Kläger oder – wenn die Kommission es für
 angebracht hält – die Anzeigeerstatterin oder der Anzeigeerstatter über den
 Ablauf und den Ausgang des Verfahrens kurz informiert.
-
 Art. 97
 Vorentscheid
 1 Die Kommission erarbeitet mit der Stimmenmehrheit der anwesenden
@@ -1406,8 +1398,8 @@ Patientenrechts oder um einen Fall von Werbung handelt.
 Verweigerung, Einschränkung, einen Entzug oder Widerruf des Rechts auf
 Berufsausübung zu befinden, so enthält die Stellungnahme die begründete
 Meinung der Kommission zu dieser Frage.
-4 Muss die Kommission über die Anerkennung eines Diploms oder über die
-Gleichwertigkeit eines Spezialarzttitels befinden, so gibt sie dazu ihre
+4 Muss die Kommission über die Anerkennung eines Diploms oder über
+die Gleichwertigkeit eines Spezialarzttitels befinden, so gibt sie dazu ihre
 Stellungnahme ab.
 Art. 98
 Verbot oder Aufhebung einer Zwangsmassnahme
@@ -1425,8 +1417,10 @@ innert fünf Tagen nach Einreichung des Gesuchs gefällt werden.
 Pflegeleistungserbringer und Aufsichtskommission – R
 2
 
-Der Entscheid der Kommission kann
-Verwaltungsgericht angefochten werden.
+Der Entscheid der Kommission
+Kantonsgericht angefochten werden.
+
+kann
 
 mit
 
