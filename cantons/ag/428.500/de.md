@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4417/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/4421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Die Anerkennung wird erteilt, wenn
 a) Angebot und Konzept der Einrichtung einem ausgewiesenen
 quantitativen und qualitativen Bedarf des Kantons entsprechen und
 mit seiner Gesamtplanung übereinstimmen,
-b) die §§ 7–12 und bei Sonderschulen mit privater Trägerschaft zusätzlich § 5 Abs. 2 erfüllt sind und
+b) 1) die §§ 7–12 erfüllt sind und
 c) eine Leistungsvereinbarung gemäss § 19 besteht.
 Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 2
@@ -147,9 +147,12 @@ insbesondere durch den Einsatz von angemessen ausgebildetem Personal.
 Träger der Einrichtungen sind Körperschaften oder Anstalten des öffent- Trägerschaft und
 lichen oder privaten Rechts, deren Zweck gemeinnützig ist. Der Regie- Organisation
 rungsrat kann Ausnahmen vom Erfordernis einer Trägerschaft vorsehen.
-2
-Die Unabhängigkeit der Trägerschaft von der operativen Ebene der
-Einrichtung muss gewährleistet sein. Der Regierungsrat regelt die Einzelheiten.
+
+1) Fassung gemäss Ziff. I./4. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 333).
 
 3
 
@@ -157,9 +160,12 @@ Einrichtung muss gewährleistet sein. Der Regierungsrat regelt die Einzelheiten.
 
 Betreuungsgesetz
 
+Die Unabhängigkeit der Trägerschaft von der operativen Ebene der
+Einrichtung muss gewährleistet sein. Der Regierungsrat regelt die Einzelheiten.
+3
 Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der
 Einrichtungen.
-3
+2
 
 Bau und
 Räumlichkeiten
@@ -205,27 +211,24 @@ IV. Gemeinsame Bestimmungen
 
 Gesuche
 
-Änderung der
-Verhältnisse
-
 4
 
 § 13
 Der Regierungsrat legt fest, welche Angaben die Betriebsbewilligungsund Anerkennungsgesuche enthalten müssen.
-§ 14
-1
-Die Einrichtungen teilen dem zuständigen Departement beabsichtigte
-wesentliche Änderungen der Organisation oder der Tätigkeit, insbesondere die Erweiterung, Verlegung oder Einstellung des Betriebs,
-rechtzeitig mit.
 
 Betreuungsgesetz
 
 428.500
 
+§ 14
+1
+Die Einrichtungen teilen dem zuständigen Departement beabsichtigte Änderung der
+wesentliche Änderungen der Organisation oder der Tätigkeit, insbeson- Verhältnisse
+dere die Erweiterung, Verlegung oder Einstellung des Betriebs,
+rechtzeitig mit.
 2
 Besondere Vorkommnisse, wie schwere Unfälle oder strafbare Handlungen beziehungsweise den Verdacht darauf, sind dem Departement
 unverzüglich zu melden.
-
 § 15
 1
 Das zuständige Departement führt die Aufsicht über die Einrichtungen. Aufsicht
@@ -458,10 +461,7 @@ Kantons Aargau zu den Ergänzungsleistungen zur AHV und IV,
 b) den Ergänzungsleistungen der IV oder AHV.
 3
 Bei den Tagesstätten entspricht der Beitrag pro Aufenthaltstag dem
-Höchstbetrag, der nach den Bestimmungen des Bundes zu den Ergänzungsleistungen zur AHV und IV an die Kosten für Hilfe, Pflege und
-Betreuung von Menschen mit Behinderungen in Tagesstrukturen ausgerichtet wird.
-4
-Der Regierungsrat regelt die Einzelheiten, insbesondere die Zuständigkeiten und das Verfahren bei der Bemessung der Beiträge von Absatz 2.
+Höchstbetrag, der gemäss den Bestimmungen des Kantons zu den Ergänzungsleistungen zur AHV und IV an die Kosten für Hilfe, Pflege und
 
 9
 
@@ -469,19 +469,26 @@ Der Regierungsrat regelt die Einzelheiten, insbesondere die Zuständigkeiten und
 
 Betreuungsgesetz
 
-§ 30
+Betreuung von Menschen mit Behinderungen in Tagesstrukturen ausgerichtet wird. 1)
+4
+Der Regierungsrat regelt die Einzelheiten, insbesondere die Zuständigkeiten und das Verfahren bei der Bemessung der Beiträge von Absatz 2.
+
 Beiträge der
-Die Menschen in familiären oder sozialen Notlagen leisten Beiträge für
 erwachsenen
-den Aufenthalt in stationären Einrichtungen gemäss § 2 Abs. 1 lit. e.
 Menschen in
-2
 familiären oder
-Der Beitrag pro Aufenthaltstag entspricht der Tagestaxe von § 3 Abs. 2
 sozialen Notlagen
-lit. a Ziffer 3 des kantonalen Gesetzes über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (Ergänzungsleistungsgesetz) vom 14. Juni 1966 1). Die Beiträge für die Kinder der
-Erwachsenen richten sich nach § 27 Abs. 2.
+
+Rechtsschutz
+
+§ 30
+Die Menschen in familiären oder sozialen Notlagen leisten Beiträge für
+den Aufenthalt in stationären Einrichtungen gemäss § 2 Abs. 1 lit. e.
+2
+Der Beitrag pro Aufenthaltstag entspricht der Tagestaxe gemäss § 2
+Abs. 1 lit. a Ziff. 2 des Gesetzes über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007 2). Die
+Beiträge für die Kinder der Erwachsenen richten sich nach § 27 Abs. 2. 3)
 3
 Die Gemeinden am Unterstützungswohnsitz bevorschussen den Einrichtungen die Beiträge nach Absatz 2 und beziehen diese von den
 Erwachsenen. Können die Erwachsenen die Beiträge nicht aufbringen, so
@@ -495,8 +502,6 @@ Vorbehalten ist die Kostentragung nach der Gesetzgebung über die Hilfe
 an Opfer von Straftaten.
 1
 
-Rechtsschutz
-
 § 31
 1
 Bei Streitigkeiten über den Bestand, die Höhe und die Bevorschussung
@@ -507,25 +512,16 @@ Gegen Verfügungen des Departements kann beim Regierungsrat und
 gegen Entscheide des Regierungsrats beim Verwaltungsgericht
 Beschwerde erhoben werden.
 
-F. Weitere Bestimmungen
+1) Fassung gemäss Ziff. I./4. des Gesetzes zur Umsetzung der Neugestaltung des
 
-Zuweisungen und
-Unterbringungen
-von Kindern,
-Jugendlichen und
-jungen
-Erwachsenen
-
-§ 32
-1
-Zuweisungen und Unterbringungen von Kindern, Jugendlichen und
-jungen Erwachsenen in Einrichtungen gemäss § 2 Abs. 1 lit. b und c
-erfolgen nach den Bestimmungen des Schul-, Jugendstraf- und Kindesschutzrechts sowie nach den Absätzen 2 und 3.
-2
-Zuweisungen und Unterbringungen in ausserkantonalen Einrichtungen
-bedürfen der Zustimmung des zuständigen Departements.
-
-1) SAR 831.200
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 333).
+2) SAR 831.300
+3) Fassung gemäss Ziff. I./4. des Gesetzes zur Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 333).
 
 10
 
@@ -533,11 +529,23 @@ Betreuungsgesetz
 
 428.500
 
+F. Weitere Bestimmungen
+§ 32
+1
+Zuweisungen und Unterbringungen von Kindern, Jugendlichen und Zuweisungen und
+jungen Erwachsenen in Einrichtungen gemäss § 2 Abs. 1 lit. b und c Unterbringungen
+von Kindern,
+erfolgen nach den Bestimmungen des Schul-, Jugendstraf- und Kindes- Jugendlichen und
+jungen
+schutzrechts sowie nach den Absätzen 2 und 3.
+Erwachsenen
+2
+Zuweisungen und Unterbringungen in ausserkantonalen Einrichtungen
+bedürfen der Zustimmung des zuständigen Departements.
+3
 Für Zuweisungen in Einrichtungen gemäss § 2 Abs. 1 lit. c im Einverständnis mit den Inhabern der elterlichen Sorge ist während des Kindergartens und der Volksschule die Schulpflege und in den übrigen Fällen
 der Gemeinderat der Wohnsitzgemeinde zuständig. Die Zuweisung setzt
 eine Abklärung bei einer Fachstelle voraus.
-3
-
 § 33
 1
 Soweit anerkannte Einrichtungen durch die Finanzierung gemäss den Verwendung des
@@ -569,19 +577,20 @@ führen.
 2
 Der Regierungsrat wird ermächtigt, interkantonale und internationale
 Verträge über die Unterbringung von Menschen mit besonderen Betreuungsbedürfnissen in geeigneten Einrichtungen abzuschliessen.
-§ 36
-Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für Verfahren und
-das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes Rechtsschutz
-über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 1).
-
-1) SAR 271.100
-
 11
 
 428.500
 
+Verfahren und
+Rechtsschutz
+
 Betreuungsgesetz
+
+§ 36
+Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für
+das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes
+über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 9. Juli 1968 1).
 
 G. Schluss- und Übergangsbestimmungen
 
@@ -594,39 +603,34 @@ bisherigen Rechts
 § 37
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a) das Gesetz über die Leistungen des Staates für das Volksschulwesen
-vom 10. November 1919 1),
+vom 10. November 1919 2),
 b) das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime
-(Erziehungsheimgesetz) vom 6. Oktober 1964 2),
-c) das Sozialhilfegesetz vom 2. März 1982 3).
+(Erziehungsheimgesetz) vom 6. Oktober 1964 3),
+c) das Sozialhilfegesetz vom 2. März 1982 4).
 § 38
 1
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 27. März 1911 4) wird wie folgt geändert:
+vom 27. März 1911 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 2
 
-Das Schulgesetz vom 17. März 1981 5) wird wie folgt geändert:
+Das Schulgesetz vom 17. März 1981 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
-Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention
-(Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 6) wird wie
-folgt geändert:
-3
-
-1) AGS Bd. 2 S. 200; Bd. 7 S. 254; Bd. 9 S. 569; 1995 S. 142; 2002 S. 385; 2005
+1) SAR 271.100
+2) AGS Bd. 2 S. 200; Bd. 7 S. 254; Bd. 9 S. 569; 1995 S. 142; 2002 S. 385; 2005
 
 S. 565 (SAR 175.100)
-2) AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143; 2004 S. 158 (SAR 428.300)
-3) AGS Bd. 11 S. 13; 1995 S. 146; 2002 S. 273 (SAR 851.100)
-4) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
+3) AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143; 2004 S. 158 (SAR 428.300)
+4) AGS Bd. 11 S. 13; 1995 S. 146; 2002 S. 273 (SAR 851.100)
+5) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
 
 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S.
 116, 367; 2002 S. 274, 386; 2003 S. 165; 2005 S. 563 (SAR 210.100)
-5) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142;
+6) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142;
 1997 S. 283; 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S.
 329, 390; 2003 S. 250; 2004 S. 155; 2005 S. 66, 193, 230, 254, 567
 (SAR 401.100)
-6) AGS 2002 S. 254, 392; 2003 S. 290; 2004 S. 189 (SAR 851.200)
 
 12
 
@@ -634,8 +638,14 @@ Betreuungsgesetz
 
 428.500
 
+Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention
+(Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1) wird wie
+folgt geändert:
+3
+
 Text im betreffenden Erlass eingefügt.
 § 39
+1
 Einrichtungen gemäss § 2 Abs. 1, die bereits vor Inkrafttreten dieses Übergangsrecht
 Gesetzes in Betrieb waren, haben innert 6 Monaten nach dessen Inkrafttreten ein Gesuch um Erteilung der Betriebsbewilligung oder der Anerkennung einzureichen. Beim Vorliegen wichtiger Gründe kann die
 Betriebsbewilligung oder die Anerkennung für längstens drei Jahre unter
@@ -658,17 +668,8 @@ Baubeiträge des Kantons, welche Einrichtungen nach bisherigen Recht
 erhalten haben, sind dem Kanton nach Massgabe des bisherigen Rechts
 zurückzuerstatten, wenn die Anerkennung nicht beantragt, diese nicht
 erteilt wird oder nach der Erteilung wegfällt.
-1
 
-§ 40
-Die finanziellen Auswirkungen der Neugestaltung des Finanzausgleichs Auswirkungen
-und der Aufgabenteilung zwischen Bund und Kantonen (NFA) im der NFA
-Anwendungsbereich dieses Gesetzes werden in der NFA-Gesamtbilanz
-für Kanton und Gemeinden angerechnet.
-§ 41
-Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist bezie- Publikation und
-hungsweise nach Annahme durch das Volk in der Gesetzessammlung zu Inkrafttreten
-publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+1) AGS 2002 S. 254, 392; 2003 S. 290; 2004 S. 189 (SAR 851.200)
 
 13
 
@@ -676,14 +677,28 @@ publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Betreuungsgesetz
 
+§ 40 1)
+
+Publikation und
+Inkrafttreten
+
+§ 41
+Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu
+publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 Datum der Veröffentlichung: 19. Juni 2006
 Ablauf der Referendumsfrist: 18. September 2006
-Inkrafttreten: 1. Januar 2007 1)
+Inkrafttreten: 1. Januar 2007 2)
 Beitritt zu Bereich B (Einrichtung für erwachsene Menschen mit
 Behinderungen) der Interkantonalen Vereinbarung für Soziale
-Einrichtungen IVSE vom 13. Dezember 2002 2)
+Einrichtungen IVSE vom 13. Dezember 2002 3)
 
-1) RRB vom 8. November 2006 (AGS 2006 S. 135)
-2) AGS 2006 S. 119 (SAR 428.030)
+1) Aufgehoben durch Ziff. I./4. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 333).
+2) RRB vom 8. November 2006 (AGS 2006 S. 135)
+3) AGS 2006 S. 119 (SAR 428.030)
 
 14
