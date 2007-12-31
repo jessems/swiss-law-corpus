@@ -4,8 +4,8 @@ sr: "161.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805"
 title: "Loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de l'étranger"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20030101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ sur les droits politiques des Suisses de l’étranger
 
 161.5
 
-du 19 décembre 1975 (Etat le 22 octobre 2002)
+du 19 décembre 1975 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 45bis de la constitution fédérale1;
 vu le message du Conseil fédéral du 3 mars 19752,
 arrête:
-
 Art. 13
 
 Principe
@@ -67,7 +66,7 @@ Phrase introduite par le ch. II de la LF du 21 juin 2002, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
 1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
 7
-[RS 1 3]. Actuellement "selon l’art. 143 de la Constitution du 18 avril 1999" (RS 101).
+[RS 1 3]. Actuellement «selon l’art. 143 de la Constitution du 18 avril 1999» (RS 101).
 
 1
 
@@ -93,18 +92,14 @@ Art. 59
 
 Commune de vote
 
-1 Les
+1 Les Suisses de l’étranger choisissent une de leurs communes d’origine ou de domi-
 
-Suisses de l’étranger choisissent une de leurs communes d’origine ou de
-domicile antérieur comme commune de vote.
-2 Les cantons sont autorisés à limiter le nombre de communes – une ou plusieurs –
-
-dans lesquelles les Suisses de l’étranger peuvent exercer leurs droits politiques et
-dans lesquelles sont établis les registres des électeurs.
+cile antérieur comme commune de vote.
+2 ...10
 3 Tant qu’ils sont immatriculés auprès de la même représentation, les Suisses de
-l’étranger ne peuvent pas changer de commune de vote.
 
-Art. 5 a10
+l’étranger ne peuvent pas changer de commune de vote.
+Art. 5a11
 
 Inscription
 
@@ -112,9 +107,52 @@ Inscription
 
 demande à leur commune de vote par l’entremise d’une représentation suisse.
 2 Ils sont biffés du registre des électeurs après quatre ans s’ils ne renouvellent pas
+
 leur inscription.
+Art. 5b12
+
+Registres électoraux des Suisses de l’étranger
+
+1 Chaque canton domicilie le registre électoral des Suisses de l’étranger à l’admi-
+
+nistration cantonale centrale ou à l’administration communale du chef-lieu.
+2 Le registre électoral des Suisses de l’étranger peut être tenu de manière décentra-
+
+lisée:
+
+8
+9
+10
+11
+12
+
+2
+
+a.
+
+s’il est harmonisé et est informatisé dans tout le canton;
+
+b.
+
+si les données sont régulièrement transmises par voie électronique à un
+registre électoral centralisé.
+
+RS 210
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
+1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
+Abrogé par le ch. I 2 de la LF du 23 mars 2007 sur la révision de la législation sur les
+droits politiques, avec effet au 1er janv. 2008 (RO 2007 4635 4637; FF 2006 5001).
+Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1992
+(RO 1991 2388 2390; FF 1990 III 429).
+Introduit par le ch. I 2 de la LF du 23 mars 2007 sur la révision de la législation sur les
+droits politiques, en vigueur depuis le 1er janv. 2008 (RO 2007 4635 4637;
+FF 2006 5001).
+
+Suisses de l’étranger - LF
 
 Art. 6
+
+161.5
 
 Recours
 
@@ -129,25 +167,8 @@ Droit applicable
 cantonale et communale, notamment la participation à l’élection du Conseil des
 Etats.
 2 Sauf dispositions contraires de la présente loi ou de ses prescriptions d’exécution,
-
 la législation relative aux droits politiques des Suisses de l’intérieur s’applique aux
 Suisses de l’étranger.
-
-8
-9
-10
-
-2
-
-RS 210
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
-1er juillet 1992 (RO 1991 2388 2390; FF 1990 III 429).
-Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er juillet 1992
-(RO 1991 2388 2390; FF 1990 III 429).
-
-161.5
-
-Ordonnance
 
 Art. 8
 
@@ -159,7 +180,7 @@ Exécution
 domicile à l’étranger peut être apportée d’une autre manière.
 3 Pour être valables, les dispositions cantonales d’exécution doivent être approuvées
 
-par la Confédération.11
+par la Confédération.13
 Art. 9
 
 Dispositions finales
@@ -167,11 +188,11 @@ Dispositions finales
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197712
+Date de l’entrée en vigueur: 1er janvier 197714
 
-11
+13
 
-12
+14
 
 Abrogé par le ch. I de la LF du 9 oct. 1987 (RO 1988 353; FF 1987 II 853, III 89).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le
