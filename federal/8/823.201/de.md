@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Verordnung vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV)"
 short: "EntsV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer
 (EntsV)
-vom 21. Mai 2003 (Stand am 5. Dezember 2006)
+vom 21. Mai 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat
 gestützt auf die Artikel 2, 4, 6, 7, 9, 14 und 15 des Bundesgesetzes
@@ -225,20 +225,37 @@ d.
 
 e.
 
-Reisendengewerbe gemäss Artikel 2 Absatz 1 Buchstaben a und b des Bundesgesetzes vom 23. März 20014 über das Gewerbe der Reisenden.
+Reisendengewerbe gemäss Artikel 2 Absatz 1 Buchstaben a und b des Bundesgesetzes vom 23. März 20014 über das Gewerbe der Reisenden;
+
+f.5
+
+Erotikgewerbe.
 
 3 In Notfällen wie Reparaturen, Unfällen, Naturkatastrophen oder anderen nicht vor-
 
 hersehbaren Ereignissen kann die Arbeit ausnahmsweise vor Ablauf der achttägigen
 Frist nach Artikel 6 Absatz 3 des Gesetzes beginnen, frühestens jedoch am Tag der
 Meldung.
-4 Die Meldung muss auf einem offiziellen Formular erstattet werden. Sie muss
-
-enthalten:
 
 3
 4
+5
 
+Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 943.1
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5755).
+
+3
+
+823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+4 Die Meldung muss auf einem offiziellen Formular erstattet werden. Sie muss
+
+enthalten:
 a.
 
 Namen, Vornamen, Staatsangehörigkeit, Geschlecht und Geburtsdaten der
@@ -249,16 +266,6 @@ seinen Sitz hat;
 b.
 
 das Datum des Arbeitsbeginns und die voraussichtliche Dauer der Arbeiten;
-
-Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-SR 943.1
-
-3
-
-823.201
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 c.
 
@@ -282,12 +289,12 @@ Aufenthaltsstatus im Entsenderstaat enthalten.
 6 Auf Verlangen des Arbeitgebers hat die Behörde den Eingang der Meldung zu
 
 bestätigen. Diese Meldebestätigung ist gebührenpflichtig.
-7 Artikel 19 der Verordnung vom 23. November 19945 über das Zentrale Ausländer-
+7 Artikel 19 der Verordnung vom 23. November 19946 über das Zentrale Ausländer-
 
 register ist anwendbar.
-8 Artikel 18 der Verordnung vom 12. April 20066 über das Zentrale Migrations-
+8 Artikel 18 der Verordnung vom 12. April 20067 über das Zentrale Migrations-
 
-informationssystem (ZEMIS-Verordnung) ist anwendbar.7
+informationssystem (ZEMIS-Verordnung) ist anwendbar.8
 Art. 7
 
 Ausnahmen von der Meldepflicht
@@ -301,23 +308,12 @@ Niederlassung der Ausländer in der Schweiz unterliegt.
 
 den Erhalt der Meldungen zuständig ist, eine Kopie der erteilten Bewilligungen.
 
-3. Abschnitt: Nachweis der Einzahlung der Sozialbeiträge im Ausland
-Art. 8
-Die Kontrollorgane können vom ausländischen Arbeitgeber den Nachweis mittels
-eines Dokuments verlangen, dass er die Zahlungen der Sozialbeiträge zugunsten
-seiner Arbeitnehmerinnen und Arbeitnehmer im Ausland effektiv erbracht hat,
-wenn:
-a.
-
-5
-
 6
+
 7
+8
 
 4
-
-eine Kontrolle nach Artikel 7 des Gesetzes ergibt, dass der Arbeitgeber alle
-oder einen Teil seiner Verpflichtungen nicht eingehalten hat;
 
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945
@@ -330,6 +326,17 @@ Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 823.201
 
+3. Abschnitt: Nachweis der Einzahlung der Sozialbeiträge im Ausland
+Art. 8
+Die Kontrollorgane können vom ausländischen Arbeitgeber den Nachweis mittels
+eines Dokuments verlangen, dass er die Zahlungen der Sozialbeiträge zugunsten
+seiner Arbeitnehmerinnen und Arbeitnehmer im Ausland effektiv erbracht hat,
+wenn:
+a.
+
+eine Kontrolle nach Artikel 7 des Gesetzes ergibt, dass der Arbeitgeber alle
+oder einen Teil seiner Verpflichtungen nicht eingehalten hat;
+
 b.
 
 der Arbeitgeber seiner Meldepflicht nach Artikel 6 des Gesetzes nicht
@@ -339,8 +346,8 @@ c.
 
 andere Hinweise bestehen, welche bei der Behörde Zweifel über die Einhaltung des Gesetzes durch den Arbeitgeber aufkommen lassen.
 
-2. Kapitel: Finanzierung der paritätischen Kommissionen8
-Art. 8a9
+2. Kapitel: Finanzierung der paritätischen Kommissionen9
+Art. 8a10
 
 Kontroll- und Vollzugskostenbeiträge
 
@@ -348,10 +355,11 @@ Ausländische Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz
 entsenden, schulden die Beiträge an die Kontroll- und Vollzugskosten, die ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag (GAV) Arbeitgebern und Arbeitnehmern auferlegt. Sie müssen gegenüber den durch den GAV eingesetzten paritätischen Organen für die Arbeitgeber- und die Arbeitnehmerbeiträge aufkommen.
 Art. 9
 
-Entschädigung der Sozialpartner10
+Entschädigung der Sozialpartner11
 
 1 Die Sozialpartner, die Vertragspartei eines allgemeinverbindlich erklärten GAV
-sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des Gesetzes zusätzlich zum üblichen Vollzug des GAV entstehen.11
+
+sind, haben Anspruch auf eine Entschädigung der Kosten, die ihnen aus dem Vollzug des Gesetzes zusätzlich zum üblichen Vollzug des GAV entstehen.12
 2 Im Falle einer Allgemeinverbindlicherklärung des Bundes kommt der Bund für die
 
 Entschädigung auf; im Falle einer kantonalen Allgemeinverbindlicherklärung
@@ -361,16 +369,6 @@ kommt derjenige Kanton dafür auf, der den entsprechenden Beschluss getroffen ha
 Arbeit des Staatssekretariates für Wirtschaft (seco) beziehungsweise von der durch
 den Kanton bezeichneten Behörde festgelegt.
 
-3. Kapitel: Tripartite Kommissionen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 10
-
-Wahl
-
-Bund und Kantone bestimmen die Vertreter oder Vertreterinnen der Sozialpartner in
-den tripartiten Kommissionen aus dem Kreis der Personen, die von den repräsentativen Arbeitgeber- und Arbeitnehmerorganisationen vorgeschlagen werden, soweit
-diese von ihrem Vorschlagsrecht Gebrauch gemacht haben (Art. 360b Abs. 2 OR12).
-8
 9
 10
 11
@@ -383,14 +381,23 @@ Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
 Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
-SR 220
 
 5
 
 823.201
-Art. 11
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+3. Kapitel: Tripartite Kommissionen
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 10
+
+Wahl
+
+Bund und Kantone bestimmen die Vertreter oder Vertreterinnen der Sozialpartner in
+den tripartiten Kommissionen aus dem Kreis der Personen, die von den repräsentativen Arbeitgeber- und Arbeitnehmerorganisationen vorgeschlagen werden, soweit
+diese von ihrem Vorschlagsrecht Gebrauch gemacht haben (Art. 360b Abs. 2 OR13).
+Art. 11
 
 Aufgaben der tripartiten Kommissionen
 
@@ -410,8 +417,8 @@ beim Bund und Kanton;
 c.
 
 Sie beobachten den Arbeitsmarkt und stellen Missbräuche im Sinne von
-Artikel 360a Absatz 1 und 360b Absatz 3 des OR13 sowie von Artikel 1a des
-Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen14 fest;
+Artikel 360a Absatz 1 und 360b Absatz 3 des OR14 sowie von Artikel 1a des
+Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen15 fest;
 
 d.
 
@@ -451,34 +458,30 @@ Sie verfassen einen jährlichen Tätigkeitsbericht zuhanden der Direktion für
 Arbeit des seco.
 
 2 Über die Arbeiten der tripartiten Kommission wird Protokoll geführt.
+13
+14
+15
+
+6
+
+SR 220
+SR 220
+SR 221.215.311
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 Art. 12
+
+823.201
 
 Experten
 
 Die tripartite Kommission kann Experten beiziehen. Sie kann zur Abklärung von
 besonderen Fragen Gruppen oder Ausschüsse bilden.
 Art. 13
-
 Zusammenarbeit, Koordination und Ausbildung
-
 1 Die tripartiten Kommissionen des Bundes und der Kantone sowie die paritätischen
-
-Kommissionen, die durch einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag eingesetzt worden sind, arbeiten zusammen. Insbesondere tauschen sie kosten-
-
-13
-14
-
-6
-
-SR 220
-SR 221.215.311
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
-823.201
-
-los die Informationen und Dokumente aus, die sie für ihre jeweilige Tätigkeit benötigen.
+Kommissionen, die durch einen allgemeinverbindlich erklärten Gesamtarbeitsvertrag eingesetzt worden sind, arbeiten zusammen. Insbesondere tauschen sie kostenlos die Informationen und Dokumente aus, die sie für ihre jeweilige Tätigkeit benötigen.
 2 Der Bund fördert diesen Austausch durch geeignete Mittel, namentlich durch
 Zurverfügungstellen des erforderlichen Materials und durch Schaffung adäquater
 Austauschstellen.
@@ -515,6 +518,13 @@ Organisation
 1 Der Bundesrat wählt zu Beginn jeder Legislaturperiode die Mitglieder der triparti-
 
 ten Kommission des Bundes.
+
+7
+
+823.201
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 2 Die tripartite Kommission des Bundes besteht aus 18 Mitgliedern, wovon sechs die
 
 Arbeitnehmerverbände vertreten, sechs die Arbeitgeberverbände, vier den Bund und
@@ -527,13 +537,7 @@ ein Reglement, das die Details ihrer Organisation und namentlich ihre Kompetenze
 sowie diejenigen der Subkommissionen, der Mitglieder und des Präsidiums festhält.
 Das Reglement muss vom Eidgenössischen Departement für Volkswirtschaft genehmigt werden.
 
-7
-
-823.201
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-4. Abschnitt:15 Inspektorinnen und Inspektoren
+4. Abschnitt:16 Inspektorinnen und Inspektoren
 Art. 16a
 
 Umfang der Inspektionstätigkeit
@@ -566,7 +570,7 @@ f.
 
 die mit dem Ziel eines gemeinsamen Vollzuges des Gesetzes bestehende
 Zusammenarbeit zwischen dem Kanton und den Sozialpartnern sowie
-Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR16;
+Arbeitsmarktbeobachtungstätigkeiten nach Artikel 360b Absatz 3 OR17;
 
 g.
 
@@ -581,6 +585,11 @@ Leistungsvereinbarung
 departement (EVD) und dem einzelnen Kanton nach Artikel 7a Absatz 3 des Gesetzes abgeschlossen.
 2 In der Leistungsvereinbarung müssen insbesondere festgelegt werden:
 
+16
+17
+
+8
+
 a.
 
 der Umfang der Inspektionstätigkeit;
@@ -592,6 +601,11 @@ die Finanzierung durch den Bund;
 c.
 
 die Umsetzung der Vollzugsziele des Gesetzes;
+Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 220
+
+Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 d.
 
@@ -605,24 +619,12 @@ f.
 
 die Dauer der Vereinbarung und die Kündigung.
 
+823.201
+
 3 Überdies können in der Leistungsvereinbarung Indikatoren für die Beurteilung der
 
 Leistung und der Wirkung festgelegt werden.
-
-15
-16
-
-8
-
-Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-SR 220
-
-Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-
 Art. 16c
-
-823.201
 
 Inspektionsaufgaben
 
@@ -680,24 +682,18 @@ Art. 17
 1 Die zuständige Bundesbehörde nach den Artikeln 9 Absatz 3 und 14 des Gesetzes
 
 ist die Direktion für Arbeit des seco.
-2 Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem
-
-Vollzug durch die tripartite Kommission im Sinne von Artikel 360b Absatz 5 des
-OR17 ergeben, ist das Eidgenössische Volkswirtschaftsdepartement.18
-
-17
-18
-
-SR 220
-Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
-in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 
 9
 
 823.201
-Art. 17a19
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+2 Die zuständige Bundesbehörde zur Behandlung von Streitfällen, die sich aus dem
+
+Vollzug durch die tripartite Kommission im Sinne von Artikel 360b Absatz 5 des
+OR18 ergeben, ist das Eidgenössische Volkswirtschaftsdepartement.19
+Art. 17a20
 
 Liste der sanktionierten Arbeitgeber
 
@@ -721,7 +717,7 @@ Liste gelöscht.
 1. Abschnitt: Änderung bisherigen Rechts
 Art. 18
 Die nachstehenden Verordnungen werden wir folgt geändert:
-1. Verordnung vom 23. November 199420 über das Zentrale Ausländerregister
+1. Verordnung vom 23. November 199421 über das Zentrale Ausländerregister
 (ZAR-Verordnung)
 Art. 2 Abs. 1 Bst. e
 ...
@@ -729,31 +725,40 @@ Art. 4 Abs. 1 Bst. m
 ...
 Art. 7 Abs. 2 Bst. h
 ...
-2. Verordnung vom 20. Mai 198721 über die Gebühren zum Bundesgesetz über
-Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG)
-Art. 12 Abs. 1 Bst. n
-...
 
+18
 19
+
 20
 21
 
 10
 
+SR 220
+Fassung gemäss Ziff. II 86 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege,
+in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
 (AS 2006 965).
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3,
 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
-SR 142.241. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
 823.201
 
+2. Verordnung vom 20. Mai 198722 über die Gebühren zum Bundesgesetz über
+Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG)
+Art. 12 Abs. 1 Bst. n
+...
+
 2. Abschnitt: Inkrafttreten
 Art. 19
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juni 2003 in Kraft.
 2 Die Artikel 1–9 sowie 17 und 18 treten am 1. Juni 2004 in Kraft.
+
+22
+
+SR 142.241. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 11
 
@@ -761,10 +766,10 @@ Art. 19
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang22
+Anhang23
 ...
 
-22
+23
 
 12
 
