@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.1.41"
 title: "Verordnung zur Festlegung von Anzahl und Ausdehnung der Kaminfegerkreise"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23631/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5355"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ zur Festlegung von Anzahl und Ausdehnung der
 Kaminfegerkreise
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 28 des Gesetzes vom 12. November 1964 betreffend
-die Feuerpolizei und den Schutz gegen Elementarschäden;
+gestützt auf Artikel 28 des Gesetzes vom 12. November 1964 betreffend die
+Feuerpolizei und den Schutz gegen Elementarschäden;
 nach Einsicht in die Stellungnahme der kantonalen Gebäudeversicherung;
 auf Antrag der Sicherheits- und Justizdirektion,
 
@@ -28,11 +28,13 @@ Grundsätze
 1 Der Kanton Freiburg wird in 19 Kaminfegerkreise eingeteilt.
 2 Jeder Kaminfegerkreis wird einem konzessionierten Kaminfegermeister
 zugeteilt.
-3 Die Gebäudeversicherung führt den Verteilplan der Kaminfegerkreise.
-Sie informiert die Sicherheits- und Justizdirektion über eine vorläufige
+3 Die Gebäudeversicherung führt den Verteilplan der Kaminfegerkreise. Sie
+informiert die Sicherheits- und Justizdirektion über eine vorläufige
 Anpassung von Kreisgrenzen.
 Art. 2
+
 Kaminfegerkreis 1
+
 Der
 Kaminfegerkreis
 1
@@ -41,40 +43,37 @@ folgende
 Gemeinden
 und
 Gemeindesektoren:
-– Freiburg (Sektor 2: Burg, Schönberg, Bürglen; Sektor 3:
-Murtenstrasse, Grandfey, Grimoux, St. Michael, Lausannengasse),
-Heitenried, Le Mouret (Sektoren Bonnefontaine, Montévraz, Oberried,
-Zénauva), St. Antoni, Ueberstorf und Villarsel-sur-Marly.
+– Freiburg (Sektor 2: Burg, Schönberg, Bürglen; Sektor 3: Murtenstrasse,
+Grandfey, Grimoux, St. Michael, Lausannengasse), Heitenried, Le
+Mouret (Sektoren Bonnefontaine, Montévraz, Oberried, Zénauva), St.
+Antoni, Ueberstorf und Villarsel-sur-Marly.
 Art. 3
+
 Kaminfegerkreis 2
+
 Der
 Kaminfegerkreis
 2
-Gemeindesektoren:
-
 umfasst
-
 folgende
-
 Gemeinden
-
 und
+Gemeindesektoren:
+– Arconciel, Corpataux-Magnedens, Ependes, Farvagny, Ferpicloz, Le
+Glèbe (Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod,
 
 1
 
 Kaminfegerkreise – V
 
-–
-
 731.1.41
 
-Arconciel, Corpataux-Magnedens, Ependes, Farvagny, Ferpicloz, Le
-Glèbe (Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod,
 Villarsel-le-Gibloux), Hauterive (FR) (Ecuvillens, Posieux), Le Mouret
-(Sektor Essert), Rossens, Senèdes, Treyvaux und Vuisternens-en-Ogoz.
-
+(Sektor Essert), Marly, Rossens, Senèdes, Treyvaux und Vuisternensen-Ogoz.
 Art. 4
+
 Kaminfegerkreis 3
+
 Der
 Kaminfegerkreis
 3
@@ -100,21 +99,14 @@ Lovens, Onnens), Chénens, Corserey, Cottens, Freiburg (Sektor 1:
 Pérolles, Route des Arsenaux, Fonderie, Cliniques), Matran, Neyruz
 und Prez-vers-Noréaz.
 Art. 6
+…
+
 Kaminfegerkreis 5
-Der
-Kaminfegerkreis
-5
-umfasst
-folgende
-Gemeinden
-und
-Gemeindesektoren:
-– Autafond, Belfaux, Chésopelloz, Corminbœuf, Freiburg (Sektor 4:
-Bahnhof und Umgebung, Alpenstrasse, Neustadt, Obere Matte),
-Givisiez, Granges-Paccot, Grolley, Noréaz, Ponthaux und La Sonnaz
-(La Corbaz, Cormagens, Lossy-Formangueires).
+
 Art. 7
+
 Kaminfegerkreis 6
+
 Der
 Kaminfegerkreis
 6
@@ -125,7 +117,9 @@ und
 Gemeindesektoren:
 – Marly, Le Mouret (Sektoren Le Mouret, Praroman) und Pierrafortscha.
 Art. 8
+
 Kaminfegerkreis 7
+
 Der
 Kaminfegerkreis
 7
@@ -134,16 +128,14 @@ folgende
 Gemeinden
 und
 Gemeindesektoren:
-– Freiburg (Sektor 6: St. Leonhard, Torry, Général-Guisan, Route
-Sainte-Agnès, Route du Jura, Route de la Broye), Rechthalten, St.
-Ursen, Schmitten und Tafers.
-
-2
-
-Kaminfegerkreise – V
-
+– Freiburg (Sektor 6: Saint-Léonard, Torry, Général-Guisan, route
+Sainte-Agnès, route du Jura, route de la Broye), Le Mouret (Sektor
+Praroman), Pierrafortscha, Rechthalten, St. Ursen, Schmitten und
+Tafers.
 Art. 9
+
 Kaminfegerkreis 8
+
 Der
 Kaminfegerkreis
 8
@@ -152,14 +144,20 @@ folgende
 Gemeindesektoren:
 – Bösingen, Düdingen und Wünnewil-Flamatt.
 
-731.1.41
-
 Gemeinden
 
 und
 
+2
+
+Kaminfegerkreise – V
+
 Art. 10
+
+731.1.41
+
 Kaminfegerkreis 9
+
 Der
 Kaminfegerkreis
 9
@@ -171,7 +169,9 @@ Gemeindesektoren:
 – Alterswil, Brünisried, Giffers, Oberschrot, Plaffeien, Plasselb, St.
 Silvester, Tentlingen und Zumholz.
 Art. 11
+
 Kaminfegerkreis 10
+
 Der Kaminfegerkreis 10 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Broc, Bulle (Sektoren Bulle Centre-Sud/Centre-Est), Cerniat, Charmey,
@@ -198,32 +198,34 @@ Der Kaminfegerkreis 13 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Attalens, Bossonnens, Châtel-Saint-Denis, Granges, Remaufens,
 Semsales und La Verrerie (Sektoren Grattavache, Progens).
+Art. 15
+
+Kaminfegerkreis 14
+
+Der Kaminfegerkreis 14 umfasst folgende Gemeinden und
+Gemeindesektoren:
+– Billens-Hennens, Le Châtelard, Châtonnaye, Cheiry (Chapelle/Broye,
+Cheiry), La Folliaz (Lussy, Villarimboud), Grangettes, Massonnens,
+Mézières (Berlens, Mézières), Prévondavaux, Romont (Sektor Romont
 3
 
 Kaminfegerkreise – V
 
 731.1.41
 
-Art. 15
-Kaminfegerkreis 14
-Der Kaminfegerkreis 14 umfasst folgende Gemeinden und
-Gemeindesektoren:
-– Billens-Hennens, Le Châtelard, Châtonnaye, Cheiry (Chapelle/Broye,
-Cheiry), La Folliaz (Lussy, Villarimboud), Grangettes, Massonnens,
-Mézières (Berlens, Mézières), Prévondavaux, Romont (Sektor Romont
 Nord = ⅔), Siviriez (Sektoren Chavannes-les-Forts, Villaraboud),
 Surpierre (Praratoud, Surpierre), Torny (Middes, Torny-le-Grand,
 Torny-le-Petit),
 Villaz-Saint-Pierre,
 Villeneuve,
 Villorsonnens
-(Chavannes-sous-Orsonnens,
-Orsonnens,
-Villargiroud,
-Villarsiviriaux), Vuissens und Vuisternens-devant-Romont (Sektoren
-Estévenens, La Joux, La Magne, La Neirigue, Villariaz, Vuisternensdevant-Romont).
+(Chavannes-sous-Orsonnens, Orsonnens, Villargiroud, Villarsiviriaux),
+Vuissens und Vuisternens-devant-Romont (Sektoren Estévenens, La
+Joux, La Magne, La Neirigue, Villariaz, Vuisternens-devant-Romont).
 Art. 16
+
 Kaminfegerkreis 15
+
 Der Kaminfegerkreis 15 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Auboranges, Chapelle/Glâne, Ecublens, Esmonts, Le Flon (Bouloz,
@@ -234,7 +236,9 @@ Saint-Martin), Siviriez (Sektoren Prez-vers-Siviriez, Siviriez), Ursy
 Vuarmarens und Vuisternens-devant-Romont (Sektoren Les Ecasseys,
 Lieffrens, Sommentier).
 Art. 17
+
 Kaminfegerkreis 16
+
 Der Kaminfegerkreis 16 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Bollion, Châbles, Châtillon, Cheyres, Cugy (Cugy, Vesin), Domdidier,
@@ -249,20 +253,25 @@ Gemeindesektoren:
 – Autavaux, Bas-Vully, Bussy, Delley-Portalban, Forel, Fräschels,
 Galmiz, Gletterens, Haut-Vully, Kerzers, Montbrelloz, Morens, Ried
 bei Kerzers, Rueyres-les-Prés, Sévaz, Saint-Aubin und Vallon.
-4
-
-Kaminfegerkreise – V
-
-731.1.41
-
 Art. 19
+
 Kaminfegerkreis 18
+
 Der Kaminfegerkreis 18 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Agriswil, Büchslen, Gempenach, Greng, Gurmels (Sektor Wallenbuch),
 Lurtigen, Meyriez, Muntelier, Murten und Ulmiz.
+
+4
+
+Kaminfegerkreise – V
+
 Art. 20
+
+731.1.41
+
 Kaminfegerkreis 19
+
 Der Kaminfegerkreis 19 umfasst folgende Gemeinden und
 Gemeindesektoren:
 – Barberêche, Courgevaux, Courlevon, Courtepin (Courtaman,
@@ -270,7 +279,9 @@ Courtepin), Cressier, Gurmels (Sektoren Cordast, Gurmels,
 Guschelmuth, Liebistorf), Jeuss, Kleinbösingen, Misery-Courtion,
 Salvenach, Villarepos und Wallenried.
 Art. 21
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 
 5
