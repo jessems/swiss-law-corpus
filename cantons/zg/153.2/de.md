@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/108319/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 77
 2)
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 153.2
 § 31)
@@ -98,32 +98,32 @@ Sicherheitsdirektion
 1
 Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
-2. Kantonspolizei
-3. Amt für Ausländerfragen
+2. Polizei1)
+3. Amt für Migration1)
 4. Amt für Straf- und Massnahmenvollzug
-5. Strafanstalt1)
+5. Strafanstalt2)
 6. Amt für Feuerschutz
 7. Strassenverkehrsamt
-8. Amt für Zivilschutz und Militär2)
-9. … 3)
+8. Amt für Zivilschutz und Militär3)
+9. … 4)
 2
 Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
 3
-… 3)
+… 4)
 §7
 Gesundheitsdirektion
 1
 Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Medizinalamt
-3. Ambulante Psychiatrische Dienste4)
+3. Ambulante Psychiatrische Dienste5)
 4. Gesundheitsamt
-5. … 4)
+5. … 5)
 6. Amt für Lebensmittelkontrolle
 7. Rettungsdienst
 8. Veterinäramt
 2
-… 4)
+… 5)
 §8
 Finanzdirektion
 1
@@ -131,28 +131,27 @@ Die Finanzdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Finanzverwaltung
 3. Steuerverwaltung
-4. Personalamt
-5. Amt für Informatik und Organisation (AIO)5).
+
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
 Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
-Aufgehoben durch Änderung vom 26. Sept. 2006.
 4)
-Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan.
-2004.
+Aufgehoben durch Änderung vom 26. Sept. 2006.
 5)
-Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004.
+Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am
+1. Jan. 2004.
 1)
 2)
 3)
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 8. 2008 – 5
 
 153.2
+4. Personalamt
+5. Amt für Informatik und Organisation (AIO)1).
 2
-Administrativ zugeteilt sind der Finanzdirektion die Pensionskasse und
-die Finanzkontrolle, die im Übrigen dem Regierungsrat direkt unterstellt ist.
-
+Administrativ zugeteilt ist der Finanzdirektion die Finanzkontrolle2).
 §9
 Staatskanzlei
 Die Staatskanzlei umfasst:
@@ -163,4 +162,10 @@ Inkrafttreten
 Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am
 1. Januar 1999 in Kraft.
 
+1)
+2)
+
 4
+
+Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004.
+Fassung gemäss Änderung vom 24. Juni 2008 (GS 29, 799); in Kraft am 1. Jan. 2008.
