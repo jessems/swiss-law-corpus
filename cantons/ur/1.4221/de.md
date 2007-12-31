@@ -1,207 +1,212 @@
 ---
 jurisdiction: "UR"
 number: "1.4221"
-title: "REGLEMENT zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer und zum Asylgesetz"
+title: "REGLEMENT zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/88099/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17851"
 format: "pdf"
 ---
 
 1.4221
 REGLEMENT
-zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer
+zum Bundesgesetz über die Ausländerinnen und Ausländer
 und zum Asylgesetz
-(vom 8. Juli 2003 1 ; Stand am 1. Januar 2007)
+(vom 18. September 20071; Stand am 1. Januar 2008)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf das Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG) 2 und das Asylgesetz vom 26. Juni 1998
-(AsylG) 3 ,
+gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 2005 über
+die Ausländerinnen und Ausländer (AuG)2, das Asylgesetz vom
+26. Juni 1998 (AsylG)3 und Artikel 94 der Kantonsverfassung4,
 beschliesst:
 1. Abschnitt:
 
-Zweck und Gegenstand
+Gegenstand
 
 Artikel 1
-Dieses Reglement vollzieht das Bundesgesetz über Aufenthalt und Niederlassung der Ausländer, das Asylgesetz und die gestützt darauf erlassenen
-Verordnungen des Bundesrates.
+Dieses Reglement vollzieht das Bundesgesetz über die Ausländerinnen und
+Ausländer, das Asylgesetz und die gestützt darauf erlassenen Verordnungen des Bundesrats.
 2. Abschnitt:
 
-Aufenthalt und Niederlassung der Ausländer
+Ausländerinnen und Ausländer
 
 Artikel 2
 
 Amt für Arbeit und Migration
 
-Das Amt für Arbeit und Migration:
-a) ordnet die Vorbereitungshaft an (Art. 13a ANAG);
-b) ordnet die Ausschaffungshaft an (Art. 13b ANAG);
-c) verfügt mit Zustimmung des Haftrichters die Verlängerung der Ausschaffungshaft (Art. 13b ANAG);
-d) verfügt die Ein- und Ausgrenzungsauflagen (Art. 13e ANAG).
+1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
+
+Sinne des Bundesgesetzes über die Ausländerinnen und Ausländer und der
+darauf abgestützten Verordnungen.
+2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
+überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
+ausdrücklich einer anderen Behörde zugewiesen sind.
 Artikel 3
 
-Kantonale Fremdenpolizeibehörde
+Kantonspolizei
 
-1 Das Amt für Arbeit und Migration ist die kantonale Fremdenpolizeibehörde
+1 Die
 
-im Sinne von Artikel 15 Absatz 1 ANAG.
+Kantonspolizei unterstützt das Amt für Arbeit und Migration beim
+Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer und
+des Asylgesetzes.
 ___________
-1
-2
-3
 
-AB vom 8. August 2003.
+1
+
+AB vom 5. Oktober 2007
 SR 142.20
+3
 SR 142.31
+4
+RB 1.1101
+2
 
 1
 
 1.4221
-2 Es:
+2 Insbesondere
 
-a) ordnet die Ausschaffung an (Art. 14 ANAG);
-b) ordnet die Durchsuchung zur Sicherstellung von Reise- und Identitätspapieren an (Art. 14 ANAG);
-c) vollzieht das Bundesgesetz über Aufenthalt und Niederlassung der Ausländer, soweit das Bundesrecht oder das kantonale Recht nichts anderes vorschreibt.
+trifft sie im Auftrag des Amts Abklärungen, hört sie
+Ausländerinnen und Ausländer an und wirkt sie mit beim Vollzug von
+Zwangsmassnahmen, die das Amt für Arbeit und Migration angeordnet hat.
+
 Artikel 4
 
-Kantonale Arbeitsmarktbehörde
+Einwohnergemeinden
 
-1 Das Amt für Arbeit und Migration ist die kantonale Arbeitsmarktbehörde im
+1 Die Einwohnergemeinden führen eine Kontrolle über Ausländerinnen und
 
-Sinne von Artikel 49 der Verordnung über die Begrenzung der Zahl der Ausländer (BVO) 4 sowie die zuständige Behörde im Sinne von Artikel 26 und 27
-der Verordnung über die Einführung des freien Personenverkehrs (VEP) 5 .
-2 Es:
-a) erfüllt die Aufgaben, die ihm das Bundesrecht überträgt;
-b) beurteilt Arbeitsbewilligungsgesuche und Gesuche um Zuteilung von
-Kontingenten.
+Ausländer, die sich in der Gemeinde aufhalten. Sie sind die zuständige
+Behörde für die An- und Abmeldung nach Artikel 12 und 15 des Bundesgesetzes über die Ausländerinnen und Ausländer.
+2 Sie leisten Amtshilfe nach Artikel 97 des Bundesgesetzes über die Ausländerinnen und Ausländer.
 Artikel 5
 
-Amt für Kantonspolizei
+Ansprechstelle für Integrationsfragen
 
-Das Amt für Kantonspolizei führt im Auftrag des Amtes für Arbeit und Migration Abklärungen und Anhörungen durch und wirkt beim Vollzug der von diesem Amt angeordneten Zwangsmassnahmen mit.
+Das Amt für Volksschulen ist Ansprechstelle für Integrationsfragen nach
+Artikel 57 des Bundesgesetzes über die Ausländerinnen und Ausländer.
 Artikel 6
 
-Einwohnergemeinde
+Zuständige richterliche Behörde
 
-1 Die Einwohnergemeinde führt eine Kontrolle über die Ausländer, die sich
+1 Die Haftrichterin oder der Haftrichter nach Artikel 117 der Strafprozess-
 
-in der Gemeinde aufhalten.
-2 Sie erfüllt die Meldepflicht im Sinne von Artikel 3 der Verordnung über die
+ordnung5 ist die kantonale richterliche Behörde im Sinne des Bundesgesetzes über die Ausländerinnen und Ausländer und der darauf abgestützten
+Verordnungen.
+2 Sie oder er hat insbesondere:
+a) die Durchsuchung einer Wohnung oder anderer Räume anzuordnen (Art.
+70 Abs. 2 AuG);
+b) auf Gesuch hin nachträglich die Rechtmässigkeit der Festhaltung zu
+überprüfen (Art. 73 Abs. 5 AuG);
+c) Beschwerden gegen angeordnete Ein- und Ausgrenzung zu beurteilen
+(Art. 74 Abs. 3 AuG);
+d) die Rechtmässigkeit und Angemessenheit der Vorbereitungs-,
+Ausschaffungs- und Durchsetzungshaft zu prüfen (Art. 80 Abs. 2 AuG).
+3 Entscheidungen der zuständigen richterlichen Behörde nach Absatz 1 und
+2 können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
+3. Abschnitt:
 
-Meldung wegziehender Ausländer 6 .
+Asylsuchende
 
 Artikel 7
 
-Haftrichter
+Amt für Arbeit und Migration
 
-Der nach Artikel 117 der Strafprozessordnung 7 zuständige Haftrichter:
-a) überprüft die Anordnung der Vorbereitungs- und Ausschaffungshaft (Art.
-13c ANAG);
-b) erteilt die Zustimmung zur Verlängerung der Ausschaffungshaft (Art. 13b
-ANAG);
-c) entscheidet über Haftentlassungsgesuche (Art. 13c ANAG);
+1 Das Amt für Arbeit und Migration ist die zuständige kantonale Behörde im
+
+Sinne des Asylgesetzes und der darauf abgestützten Verordnungen.
 ___________
-4
 
-SR 823.21
-SR 142.203
-6
-SR 142.212
-7
-RB 3.9222
 5
+
+RB 3.9222
 
 2
 
 1.4221
-d) ordnet die Durchsuchung einer Wohnung oder anderer Räume an (Art.
-14 ANAG).
+2 Es erfüllt die Aufgaben, die das Bundesrecht den kantonalen Behörden
+
+überträgt und die weder nach Bundesrecht noch nach kantonalem Recht
+ausdrücklich einer anderen Behörde zugewiesen sind. Dazu kann es die
+Hilfe der Kantonspolizei beanspruchen.
+
 Artikel 8
-
-Obergericht
-
-Die Entscheide des zuständigen Haftrichters nach Artikel 7 können mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
-3. Abschnitt:
-
-Asylrecht
-
-Artikel 9
 
 Gesundheits-, Sozial- und Umweltdirektion
 
-1 Die Gesundheits-, Sozial- und Umweltdirektion ist die zuständige Fürsor-
+1 Die Gesundheits-, Sozial- und Umweltdirektion ist die zuständige Sozial-
 
-gebehörde im Sinne von Artikel 80 AsylG und die kantonale Koordinationsstelle im Sinne von Artikel 4 der Asylverordnung 2 (AsylV 2) 8 .
-2 Sie:
-a) koordiniert in Zusammenarbeit mit den Einwohnergemeinden und den
-zuständigen Hilfswerken die Betreuung und Unterbringung der Flüchtlinge und Asylsuchenden;
-b) weist den Asylsuchenden einen Aufenthaltsort zu (Art. 28 AsylG);
-c) stellt dem Bund für die in seinem Auftrag ausgerichteten Fürsorgeleistungen Rechnung (Art. 5 AsylV 2).
-Artikel 10
+hilfebehörde im Sinne von Artikel 80 des Asylgesetzes.
 
-Amt für Arbeit und Migration
+2 Sie gewährleistet die Sozialhilfe für Personen, die sich gestützt auf das
 
-1 Das Amt für Arbeit und Migration:
+Asylgesetz im Kanton Uri aufhalten. Vorläufig aufgenommene Personen
+sind diesen gleichgestellt.
+3 Sie weist den Asylsuchenden, die dem Kanton Uri zugewiesen sind, einen
+Aufenthaltsort zu. Sie kann diesen eine Unterkunft zuweisen oder sie
+kollektiv unterbringen.
+Artikel 9
 
-a) vollzieht die Wegweisungsverfügung im Sinne von Artikel 46 AsylG;
-b) ist die zur Anhörung der Asylsuchenden zuständige kantonale Behörde
-im Sinne von Artikel 29 AsylG;
-c) vollzieht die Asylgesetzgebung, soweit das Bundesrecht oder das kantonale Recht nichts anderes vorschreibt.
-2 Es kann bei der Erfüllung seiner Aufgaben die Kantonspolizei beiziehen.
-Artikel 11
+Einwohnergemeinden
 
-Einwohnergemeinde
+1 Die Einwohnergemeinden sorgen für die Unterkunft jener Asylsuchenden,
 
-Die Einwohnergemeinde:
-a) gewährt Flüchtlingen mit Niederlassungsbewilligung gestützt auf Artikel
-82 AsylG Fürsorge nach Massgabe des Sozialhilfegesetzes 9 ;
-b) betreut die zugewiesenen Asylsuchenden und sorgt für deren Unterkunft.
-___________
-8
-9
-
-SR 142.312
-RB 20.3421
-
-3
-
-1.4221
+die der Kanton ihnen zuweist, sofern nicht der Kanton oder in dessen
+Auftrag ein zugelassenes Hilfswerk diese Aufgabe übernimmt.
+2 Sie gewähren Flüchtlingen mit Niederlassungsbewilligung, die sich in ihrer
+Gemeinde aufhalten, Sozialhilfe nach dem Sozialhilfegesetz6.
+3 Zudem gewähren sie jenen Personen Nothilfe, die ihrer Gemeinde
+zugewiesen sind und auf deren Asylgesuch nicht eingetreten oder deren
+Asylgesuch rechtskräftig abgewiesen worden ist.
 4. Abschnitt:
 
 Schlussbestimmungen
 
-Artikel 12
+Artikel 10
 
-Verwaltungsverfahren
+Rechtsmittel
 
-1 Sofern das Bundesrecht nicht ausdrücklich etwas anderes bestimmt, kön-
+1 Verfügungen, die die Behörden nach diesem Reglement gestützt auf das
 
-nen erstinstanzliche Verfügungen, die gestützt auf dieses Reglement ergehen, mit Einsprache angefochten werden.
+Bundesgesetz über die Ausländerinnen und Ausländer, das Asylgesetz oder
+auf die gestützt darauf erlassenen Verordnungen des Bundesrats treffen,
+können innert dreissig Tagen seit der Eröffnung mit Einsprache bei der
+verfügenden Behörde angefochten werden. Vorbehalten bleiben besondere
+Bestimmungen nach diesem Reglement.
 2 Der Einspracheentscheid ist direkt mit Verwaltungsgerichtsbeschwerde
 beim Obergericht anfechtbar.
-3 Im Übrigen gelten die Bestimmungen der Verordnung über die Verwaltungsrechtspflege 10 .
-Artikel 13
+3 Im Übrigen richtet sich das Verfahren nach der Verordnung über die
+Verwaltungsrechtspflege7.
+___________
+6
+7
+
+RB 20.3421
+RB 2.2345
+
+3
+
+1.4221
+Artikel 11
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 25. August 1992 zum Bundesgesetz über Aufenthalt
-und Niederlassung der Ausländer und zum Asylgesetz 11 wird aufgehoben.
-Artikel 14
+Das Reglement vom 8. Juli 2003 zum Bundesgesetz über Aufenthalt und
+Niederlassung der Ausländer und zum Asylgesetz8 wird aufgehoben.
+Artikel 12
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. August 2003 in Kraft.
-
-Im Namen des Regierungsrates
-Frau Landammann: Dr. Gabi Huber
+Dieses Reglement tritt am 1. Januar 2008 in Kraft.
+Im Namen des Regierungsrats
+Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-10
-11
+8
+
+RB 1.4221
 
 4
-
-RB 2.2345
-RB 1.4221
