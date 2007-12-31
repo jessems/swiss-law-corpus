@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui lavoratori distaccati in Svizzera
 823.201
 
 (ODist)
-del 21 maggio 2003 (Stato 5 dicembre 2006)
+del 21 maggio 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 4, 6, 7, 9, 14 e 15 della legge federale dell’8 ottobre 19991
@@ -225,7 +225,11 @@ servizio di sorveglianza e di sicurezza;
 e.
 
 commercio ambulante a norma dell’articolo 2 capoverso 1 lettere a e b della
-legge federale del 23 marzo 20014 sul commercio ambulante.
+legge federale del 23 marzo 20014 sul commercio ambulante;
+
+f.5
+
+industria del sesso.
 
 3 In casi urgenti come riparazioni, incidenti, catastrofi naturali o altri eventi non
 
@@ -238,6 +242,7 @@ segue:
 
 3
 4
+5
 
 a.
 
@@ -252,21 +257,22 @@ data d’inizio dei lavori e presumibile durata;
 c.
 
 genere dei lavori da eseguire, attività svolta in Svizzera e funzione del lavoratore;
+Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
+(RU 2006 965).
+RS 943.1
+Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
+
+3
+
+823.201
+
+Mercato del lavoro e occasioni di lavoro
 
 d.
 
 luogo esatto in cui i lavoratori saranno occupati;
 
-Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006
-(RU 2006 965).
-RS 943.1
-
-3
-
-823.201
 e.
-
-Mercato del lavoro e occasioni di lavoro
 
 cognome, nome e indirizzo in Svizzera o all’estero della persona di contatto
 del datore di lavoro.
@@ -274,12 +280,12 @@ del datore di lavoro.
 5 Per i lavoratori distaccati non cittadini dell’Unione europea o dell’AELS la dichiarazione comprende pure il loro statuto di soggiorno nel paese di provenienza.
 6 Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della
 notifica. La conferma della notifica è soggetta a pagamento.
-7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19945 sul Registro
+7 È applicabile l’articolo 19 dell’ordinanza del 23 novembre 19946 sul Registro
 
 centrale degli stranieri.
-8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20066 concernente il siste-
+8 È applicabile l’articolo 18 dell’ordinanza del 12 aprile 20067 concernente il siste-
 
-ma d’informazione centrale sulla migrazione (ordinanza SIMIC).7
+ma d’informazione centrale sulla migrazione (ordinanza SIMIC).8
 Art. 7
 
 Eccezioni all’obbligo di notifica
@@ -297,10 +303,10 @@ Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizio
 documento che provi i versamenti dei contributi sociali all’estero a favore dei suoi
 lavoratori se:
 
-5
-
 6
+
 7
+8
 
 4
 
@@ -320,8 +326,8 @@ altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto del
 legge da parte del datore di lavoro.
 
 [RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380 art.
-18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora l'O
-del 12 apr. 2006 concernente il sistema d'informazione centrale sulla migrazione
+18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321. RU 2006 1945 art. 23]. Vedi ora l’O
+del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione
 (RS 142.513).
 RS 142.513
 Introdotto dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
@@ -331,8 +337,8 @@ Lavoratori distaccati - O
 
 823.201
 
-Capitolo 2: Finanziamento delle commissioni paritetiche8
-Art. 8a9
+Capitolo 2: Finanziamento delle commissioni paritetiche9
+Art. 8a10
 
 Contributi alle spese di controllo e alle spese d’esecuzione
 
@@ -343,11 +349,11 @@ sono debitori nei confronti degli organi paritetici istituiti dal CCL dell’imp
 dei contributi a carico dei datori di lavoro e dei lavoratori.
 Art. 9
 
-Indennità degli interlocutori sociali10
+Indennità degli interlocutori sociali11
 
 1 1 Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà
 generale hanno diritto a un’indennità per le spese causate dall’applicazione della
-legge in aggiunta all’esecuzione abituale del CCL.11
+legge in aggiunta all’esecuzione abituale del CCL.12
 2 L’indennità è a carico della Confederazione se si tratta di una dichiarazione di
 
 carattere obbligatorio generale pronunciata dalla Confederazione; se si tratta di una
@@ -367,7 +373,7 @@ Nomina
 La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali
 in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni
 rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano
-fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO12).
+fatto uso del loro diritto di proposta (art. 360b cpv. 2 CO13).
 Art. 11
 
 Compiti delle commissioni tripartite
@@ -376,11 +382,11 @@ Compiti delle commissioni tripartite
 
 a.
 
-8
 9
 10
 11
 12
+13
 
 valutare la documentazione, le informazioni e le statistiche esistenti relative
 ai salari e alla durata del lavoro;
@@ -406,8 +412,8 @@ presso la Confederazione e i Cantoni;
 
 c.
 
-osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO13 e dell’articolo 1a della legge
-federale del 28 settembre 195614 concernente il conferimento del carattere
+osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360a capoverso 1 e 360b capoverso 3 CO14 e dell’articolo 1a della legge
+federale del 28 settembre 195615 concernente il conferimento del carattere
 obbligatorio generale al contratto collettivo;
 
 d.
@@ -469,8 +475,8 @@ mettendo a disposizione il materiale necessario e creando opportune basi di scam
 3 La formazione di base e la formazione continua dei membri delle commissioni
 
 tripartite e paritetiche interessate è a carico della Confederazione.
-13
 14
+15
 
 6
 
@@ -523,14 +529,14 @@ della sua organizzazione, in particolare delle proprie competenze, di quelle del
 sottocommissioni, dei membri e della presidenza. Il suo regolamento è sottoposto
 all’approvazione del Dipartimento federale dell’economia.
 
-Sezione 4:15 Ispettori
+Sezione 4:16 Ispettori
 Art. 16a
 
 Entità dell’attività d’ispezione
 
 L’entità dell’attività d’ispezione secondo l’articolo 7a della legge è determinata in
 base ai seguenti elementi:
-15
+16
 
 Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 
@@ -564,7 +570,7 @@ f.
 
 collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di
 un’esecuzione comune della legge e dell’osservazione della situazione sul
-mercato del lavoro secondo l’articolo 360b capoverso 3 CO16;
+mercato del lavoro secondo l’articolo 360b capoverso 3 CO17;
 
 g.
 
@@ -615,7 +621,7 @@ Compiti ispettivi
 
 L’attività d’ispezione comprende i seguenti compiti:
 
-16
+17
 
 8
 
@@ -683,8 +689,8 @@ Art. 17
 2 Il Dipartimento federale dell’economia è l’autorità federale competente per trattare
 
 i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita
-ai sensi dell’articolo 360b capoverso 5 CO17.18
-Art. 17a19
+ai sensi dell’articolo 360b capoverso 5 CO18.19
+Art. 17a20
 
 Elenco dei datori di lavoro sanzionati
 
@@ -702,13 +708,13 @@ divieto temporaneo di offrire i propri servizi in Svizzera.
 
 2 Le sanzioni sono cancellate dall’elenco cinque anni dopo essere state pronunciate.
 
-17
 18
-
 19
 
+20
+
 RS 220
-Nuovo testo giusta il n. II 86 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
@@ -723,7 +729,7 @@ Capitolo 5: Disposizioni finali
 Sezione 1: Modifica del diritto previgente
 Art. 18
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 23 novembre 199420 sul Registro centrale degli stranieri
+1. Ordinanza del 23 novembre 199421 sul Registro centrale degli stranieri
 (Ordinanza RCS)
 Art 2 cpv. 1 lett. e
 …
@@ -731,7 +737,7 @@ Art. 4 cpv. 1 lett. m
 …
 Art. 7 cpv. 2 lett. h
 …
-2. Ordinanza del 20 maggio 198721 sulle tasse da riscuotere in applicazione
+2. Ordinanza del 20 maggio 198722 sulle tasse da riscuotere in applicazione
 della legge federale concernente la dimora e il domicilio degli stranieri
 (Ordinanza sulle tasse LDDS)
 Art. 12 cpv. 1 lett. n
@@ -742,8 +748,8 @@ Art. 19
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° giugno 2003.
 2 Gli articoli 1–9 e 17–18 entrano in vigore il 1° giugno 2004.
 
-20
 21
+22
 
 10
 
@@ -754,9 +760,9 @@ RS 142.241. La modifica qui appresso è inserita nell’O menzionata.
 Lavoratori distaccati - O
 
 823.201
-Allegato22
+Allegato23
 
-22
+23
 
 Abrogato dal n. 11 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
