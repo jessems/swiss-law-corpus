@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’aménagement des cours d’eau
 
 721.100
 
-du 21 juin 1991 (Etat le 13 juin 2006)
+du 21 juin 1991 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24 et 24bis de la constitution1
@@ -59,7 +59,8 @@ d’autres domaines, globalement et dans leur interaction.
 
 RO 1993 234
 1
-[RS 1 3; RO 1976 715]
+[RS 1 3; RO 1976 715]. Aux dispositions mentionnées correspond actuellement l’art. 76
+de la Cst. du 18 avril 1999 (RS 101).
 2
 FF 1988 II 1293
 
@@ -111,35 +112,33 @@ Section 3
 
 Prestations financières de la Confédération
 
-Art. 6
+Art. 63
 
 Indemnités afférentes aux mesures de protection contre les crues
 
-1 Dans les limites des crédits alloués, la Confédération accorde aux cantons à capa-
+1 Dans les limites des crédits alloués, la Confédération encourage les mesures visant
 
-cité financière moyenne ou faible des indemnités pour les mesures de protection
-contre les crues, notamment pour:3
-a.
-
-la construction d’ouvrages et d’installations de protection;
-
-b.
-
-l’établissement de cadastres et de cartes des dangers, l’aménagement et l’exploitation de stations de mesures ainsi que la mise sur pied de services
-d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
-
-2 Les indemnités ne sont accordées que si les travaux prévus entrent dans le cadre
-
-d’une planification rationnelle et répondent aux exigences légales.
-3 Aucune indemnité n’est accordée pour les travaux d’entretien.
+à protéger la population et les valeurs matérielles considérables contre les risques
+inhérents à l’eau.
+2 Elle accorde des indemnités notamment pour:
 
 3
 
 2
 
-Nouvelle teneur selon le ch. I 32 de la LF du 9 oct. 1992 sur la réduction d’aides
-financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325;
-FF 1992 III 341).
+a.
+
+la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
+
+b.
+
+l’établissement de cadastres et de cartes des dangers, l’aménagement et
+l’exploitation de stations de mesures ainsi que la mise sur pied de services
+d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
+
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
 
 Aménagement des cours d’eau – LF
 
@@ -149,50 +148,45 @@ Art. 74
 
 Aides financières pour la revitalisation des eaux
 
-La Confédération peut accorder des aides financières aux cantons à capacité financière moyenne ou faible afin de rétablir dans un état proche de l’état naturel des eaux
-auxquelles des ouvrages ont porté atteinte.
-Art. 8
+Dans les limites des crédits alloués, la Confédération peut accorder des aides financières destinées à revitaliser des eaux auxquelles des ouvrages ont porté atteinte.
+Art. 85
 
-Indemnités pour le rétablissement d’ouvrages et d’installations
+Forme des contributions
 
-Dans les limites des crédits alloués, la Confédération accorde aux cantons à capacité
-financière moyenne ou faible des indemnités:5
-a.
+1 La Confédération alloue aux cantons les aides financières et les indemnités sous la
 
-pour le rétablissement d’ouvrages et d’installations importants pour la protection contre les crues, lorsqu’ils sont devenus inopérants malgré un entretien soigné ou qu’ils ont été détruits par des phénomènes naturels;
+forme de contributions globales, sur la base de conventions-programmes.
+2 Des indemnités et des aides financières peuvent être allouées individuellement aux
 
-b.
+cantons, pour des projets particulièrement onéreux.
+Art. 96
 
-pour le déblaiement et le rétablissement des profils d’écoulement détruits par
-des phénomènes naturels.
+Conditions d’allocation des contributions
 
-Art. 9
+1 Les contributions ne sont accordées que pour des mesures qui s’inscrivent dans une
 
-Conditions d’allocation et montant des indemnités
-et des aides financières
+planification rationnelle, qui répondent aux exigences légales et qui présentent un
+bon rapport entre les coûts et l’utilité.
+2 Le
 
-1 Les indemnités et aides financières sont modulées selon la capacité financière des
-cantons et s’élèvent au maximum à:
+Conseil fédéral règle les conditions et édicte des dispositions concernant
+notamment le montant des contributions et les dépenses imputables.
+Art. 107
 
-a.6 70 % des dépenses imputables dans les cas visés à l’art. 6, al. 1, let. b;
-b.
+Mise à disposition des fonds
 
-45 % dans les cas ordinaires.
+1 L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un
 
-2 Les indemnités et aides financières inférieures à 100 000 francs ne sont générale-
+crédit-cadre destiné aux mesures d’encouragement ordinaires.
+2 Les fonds correspondant aux contributions pour les mesures extraordinaires de
 
-ment pas allouées.7
-3 Lorsque des mesures extraordinaires de protection contre les crues, par exemple à
+protection contre les crues qui s’imposent après un phénomène naturel sont mis à
+disposition par le biais d’arrêtés de crédit spéciaux.
+3 Les crédits d’engagement destinés aux grands projets qui nécessitent des fonds
 
-la suite d’intempéries, représentent une charge considérable pour un canton par rapport à sa capacité financière, la Confédération peut exceptionnellement accorder un
-montant supplémentaire. Ce dernier s’élève au maximum à 20 % des dépenses
-imputables.
-4 Les demandes d’indemnités ou d’aides financières doivent être présentées par
+importants sur une période prolongée sont soumis à l’Assemblée fédérale dans un
+message spécial.
 
-l’intermédiaire du canton.
-5 Le Conseil fédéral peut édicter des prescriptions concernant les dépenses impu-
-
-tables et les conditions d’allocation des indemnités et des aides financières.
 4
 
 5
@@ -201,30 +195,24 @@ tables et les conditions d’allocation des indemnités et des aides financière
 
 7
 
-Nouvelle teneur selon le ch. I 32 de la LF du 9 oct. 1992 sur la réduction d’aides
-financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325;
-FF 1992 III 341).
-Nouvelle teneur selon le ch. I 32 de la LF du 9 oct. 1992 sur la réduction d’aides
-financières et d’indemnités, en vigueur depuis le 1er janv. 1993 (RO 1993 325;
-FF 1992 III 341).
-Nouvelle teneur selon le ch. I 7 de la LF du 18 mars 1994 sur les mesures
-d’assainissement 1993, en vigueur depuis le 1er août 1994 (RO 1994 1634 1639;
-FF 1993 IV 301).
-Nouvelle teneur selon le ch. I 7 de la LF du 18 mars 1994 sur les mesures
-d’assainissement 1993, en vigueur depuis le 1er août 1994 (RO 1994 1634 1639;
-FF 1993 IV 301).
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
 
 3
 
 721.100
-Art. 10
 
 Travaux publics
-
-Crédits d’engagement
-
-L’Assemblée fédérale fixe dans le budget les crédits jusqu’à concurrence desquels
-des indemnités et des aides financières peuvent être allouées.
 
 Section 4
 
@@ -282,26 +270,27 @@ Cantons
 
 Les cantons effectuent les autres relevés nécessaires à l’exécution de la présente loi
 et en communiquent les résultats aux services fédéraux compétents.
+Art. 15
+
+Répartition des frais
+
+Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
+celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des
 
 4
 
 Aménagement des cours d’eau – LF
 
-Art. 15
-
 721.100
 
-Répartition des frais
-
-Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
-celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral des transports, des
-communications et de l’énergie (département) tranche lorsque les intéressés ne parviennent pas à s’entendre.
+transports, de l’énergie et de la communication8 (département) tranche lorsque les
+intéressés ne parviennent pas à s’entendre.
 
 Section 6
 
 Procédure
 
-Art. 168
+Art. 169
 
 Voies de droit
 
@@ -316,7 +305,7 @@ l’exécution de la présente loi l’exige, les cantons peuvent exercer le dro
 d’expropriation ou le conférer à des tiers.
 2 Dans leurs prescriptions d’exécution, les cantons peuvent déclarer la loi fédérale
 
-du 20 juin 1930 sur l’expropriation9 applicable. Ils prévoient que:
+du 20 juin 1930 sur l’expropriation10 applicable. Ils prévoient que:
 a.
 
 le gouvernement cantonal statue sur les oppositions non réglées;
@@ -337,16 +326,25 @@ Art. 18
 
 Abrogation et modification du droit en vigueur
 
-1. Les art. 1 à 3, 4 à 12 et 13 de la loi fédérale du 22 juin 187710
+1. Les art. 1 à 3, 4 à 12 et 13 de la loi fédérale du 22 juin 187711
 sur la police des eaux sont abrogés.
 2. La loi fédérale du 22 juin 1877 sur la police des eaux est modifiée comme il suit:
 Art. 12bis
 ...
+Art. 19
 
+Dispositions transitoires
+
+1 Les indemnités sont allouées selon l’ancien droit si la demande a été présentée
+
+avant l’entrée en vigueur de la présente loi.
 8
 9
 10
+11
 
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. 66 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 711
@@ -355,15 +353,9 @@ RS 721.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 5
 
 721.100
-Art. 19
 
 Travaux publics
 
-Dispositions transitoires
-
-1 Les indemnités sont allouées selon l’ancien droit si la demande a été présentée
-
-avant l’entrée en vigueur de la présente loi.
 2 Les indemnités allouées sous l’empire de l’ancien droit ne seront payées que si les
 
 travaux commencent dans un délai de deux ans à compter de l’entrée en vigueur de
@@ -375,9 +367,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199311
+Date de l’entrée en vigueur: 1er janvier 199312
 
-11
+12
 
 6
 
