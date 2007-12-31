@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557-2"
 title: "Ordinanza del DATEC del 26 settembre 2002 sulla messa in vigore del regolamento per il trasporto di materie pericolose sul Reno (ADNR)"
 short: "ADNR"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20050101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento per il trasporto di
 materie pericolose sul Reno (ADNR)
-del 26 settembre 2002 (Stato 28 dicembre 2004)
+del 26 settembre 2002 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
@@ -30,16 +30,18 @@ approvato dalla Commissione centrale per la navigazione sul Reno il 29 novembre
 tratto del Reno compreso tra il confine svizzero e il ponte «Mittlere Rheinbrücke» a
 Basilea.
 Art. 23
-1 Il Cantone di Basilea Città, rappresentato dalla Direzione della navigazione renana
+1I
 
-di Basilea (Rheinschifffahrtsdirektion Basel), è incaricato dell’esecuzione del regolamento del 29 novembre 20014 per il trasporto di materie pericolose sul Reno, fatte
-salve le prescrizioni del capoverso 2.
+Porti Renani Svizzeri sono incaricati dell’esecuzione del regolamento del
+29 novembre 20014 per il trasporto di materie pericolose sul Reno, fatte salve le
+prescrizioni del capoverso 2.
+
 2 Le autorità competenti ai sensi dei seguenti numeri del regolamento per il trasporto
 
 di materie pericolose sul Reno sono:
 –
 
-L’Ufficio federale delle acque e della geologia per i numeri:
+l’Ufficio federale dei trasporti per i numeri:
 1.5.1.1.1
 
 1.5.1.1.2
@@ -49,11 +51,9 @@ L’Ufficio federale delle acque e della geologia per i numeri:
 1.9
 
 1.8.1.6
-(in collaborazione con la
-Direzione della navigazione
-renana di Basilea)
-
 1.8.4
+(in collaborazione con i Porti
+Renani Svizzeri)
 
 RU 2002 3649
 1
@@ -63,14 +63,15 @@ RS 747.224.141. Il testo di questo regolamento non è pubblicato, né nella RU, 
 Estratti possono essere chiesti presso l’UFCL, Vendita di pubblicazioni federali, 3003
 Berna.
 3
-Nuovo testo giusta il n. I dell'O del DATEC del 13 dic. 2004 (RU 2004 5395).
+Nuovo testo giusta il n. I 8 dell'O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
 4
 RS 747.224.141
 
 1
 
 747.224.141.1
-
 –
 
 Navigazione sul Reno
@@ -125,16 +126,16 @@ l’Ispettorato federale delle materie pericolose per i numeri:
 
 3 I risultati degli esami effettuati dalle autorità competenti devono essere comunicati
 
-alla Direzione della navigazione renana di Basilea.
+ai Porti Renani Svizzeri.
 Art. 3
-1 Per l’attività della Direzione della navigazione renana di Basilea si applica il
+1 Per l’attività dei Porti Renani Svizzeri si applica il regolamento relativo agli emo-
 
-regolamento relativo agli emolumenti emanato dal Cantone di Basilea Città.
+lumenti.5
 2 Per gli esami delle altre autorità competenti valgono, per analogia, le tariffe che le
 
 concernono.
 Art. 4
-Sono abrogati il regolamento del 15 febbraio 19945 per il trasporto di materie pericolose sul Reno (ADNR) nonché la prescrizione temporanea6 che lo completa.
+Sono abrogati il regolamento del 15 febbraio 19946 per il trasporto di materie pericolose sul Reno (ADNR) nonché la prescrizione temporanea7 che lo completa.
 Art. 5
 1 La presente ordinanza entra in vigore il 1° gennaio 2003.
 2 Le prescrizioni dei seguenti numeri entrano in vigore a una data ulteriore che verrà
@@ -142,10 +143,9 @@ Art. 5
 fissata dalla Commissione centrale per la navigazione sul Reno, quando i provvedimenti necessari alla loro applicazione saranno stati adottati anche sulla terraferma:
 7.2.4.11.1
 8.1.6.6
-9.3.2.25.2 g
-9.3.3.25.2 g
 
 5
+
 6
 7
 
@@ -153,27 +153,38 @@ fissata dalla Commissione centrale per la navigazione sul Reno, quando i provved
 
 7.2.4.15
 8.1.10
-9.3.2.25.10
-9.3.3.25.10
 
 8.1.2.3 a
 8.6.4
-9.3.2.26
-9.3.3.26 .7
 
 8.1.2.3. j
 9.3.2.25.2 f ultimo periodo
-9.3.3.25.2 f ultimo periodo
 
+Nuovo testo giusta il n. I 8 dell'O del DATEC del 22 nov. 2007 concernente gli
+adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
+(RU 2007 7069).
 [RU 1994 1780, 1995 3939, 1996 2440 3434, 1997 2130, 1998 2589, 1999 2747,
 2000 21501]
 [RU 1999 1190]
-Nuovo testo giusta il n. I dell’O del DATEC del 5 lug. 2004, in vigore dal 1° gen. 2005
-(RU 2004 3939).
 
 Trasporto di materie pericolose sul Reno. Messa in vigore.
 
+9.3.2.25.2 g
+9.3.3.25.2 g
+
+8
+
+9.3.2.25.10
+9.3.3.25.10
+
+9.3.2.26
+9.3.3.26 .8
+
 747.224.141.1
+9.3.3.25.2 f ultimo periodo
+
+Nuovo testo giusta il n. I dell’O del DATEC del 5 lug. 2004, in vigore dal 1° gen. 2005
+(RU 2004 3939).
 
 3
 
