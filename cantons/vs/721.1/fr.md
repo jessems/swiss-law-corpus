@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "721.1"
-title: "Gesetz über die Wasserläufe"
+title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94067/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -13,338 +13,903 @@ format: "pdf"
 -1-
 
 Loi
-sur les cours d'eau
-du 6 juillet 1932
+sur l'aménagement des cours d’eau
+du 15 mars 2007
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
-vu les articles 5 et 7 de la loi fédérale du 22 juin 1877 sur la police des eaux
-dans les régions élevées;
-vu l'article 17 de la Constitution du canton du Valais;
-vu l'intérêt qu'il y a de réunir, d'unifier et de compléter dans une loi générale,
-toutes les dispositions promulguées pour la construction, correction et entretien des cours d'eau;
+vu les articles 17 alinéa 2, 31 et 42 de la Constitution cantonale;
+vu la loi fédérale sur l'aménagement des cours d'eau du 21 juin 1991;
 sur la proposition du Conseil d'Etat,
-ordonne
+ordonne:
 
-Chapitre 1: Dispositions générales
-Article premier
-L'établissement, la correction et l'entretien des cours d'eau dépendant du domaine public et de leurs rives sont soumis à la présente loi.
-Art. 1bis2 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
-Art. 2
-Font partie du domaine public cantonal: le Rhône et le lac Léman. Les rivières, les torrents, les canaux d'assainissement, construits par les communes font
-partie du domaine public communal.
-Le canal collecteur d'assainissement est celui qui se déverse directement dans
-le lac Léman ou le Rhône.
-Art. 3
-La direction technique et administrative des mesures à prendre en exécution
-de la présente loi incombe au Département des travaux publics, sous la haute
-surveillance du Conseil d'Etat.
-Art. 4
-La situation juridique des propriétés riveraines est réglée par la législation
-civile, notamment en ce qui concerne les alluvions, atterrissements, relais et
-îlots formés par les eaux.
-
-721.1
--2-
-
-Chapitre 2: Surveillance et police
-Art. 5
-La surveillance et la police des cours d'eau sont exercées par les communes,
-sous le contrôle du Département des travaux publics.
-Art. 6
-A cet effet, l'Etat nomme un commissaire dans chacune des trois régions du
-canton pour les torrents et rivières et des surveillants pour le Rhône, le lac
-Léman et les canaux d'assainissement.
-Art. 7
-Les commissaires et les surveillants procéderont au moins une fois par an, soit
-au printemps ou en automne, à l'inspection de tous les cours d'eau de leur arrondissement; en cas d'urgence ils se transporteront immédiatement sur les
-lieux. Ils y convoqueront un représentant des communes intéressées.
-Le Département des travaux publics sera avisé de chaque inspection et pourra
-se faire représenter par l'un de ses ingénieurs.
-Art. 8
-Chaque inspection fera l'objet d'un rapport qui sera adressé dans le mois au
-Département des travaux publics, qui le transmettra aux communes intéressées.
-Art. 9
-Aucune construction sur un cours d'eau ou aux abords immédiats de celui-ci
-ne peut être établie sans une autorisation du département, les communes entendues.
-Cette autorité pourra prescrire la destruction aux frais des contrevenants de
-toutes constructions ou ouvrages exécutés sans son autorisation.
-Art. 10
-Sous réserve des droits existants, il est défendu sans une autorisation de l'autorité communale d'extraire ou d'amener des matériaux dans le lit des cours
-d'eau, de détourner l'eau pour irrigation ou autres usages ou d'amener des eaux
-au moyen de canaux ou autres ouvrages.
-Pour accorder ces autorisations, les communes se conformeront aux instructions et directions données par le Département des travaux publics.
-Art. 11
-Si un canal secondaire, cours d'eau ou fossé débouchant dans un canal collecteur, amène des matériaux, ceux-ci devront être enlevés immédiatement par la
-ou les communes du territoire de ces affluents. Les frais en découlant sont
-supportés par les communes intéressées, c'est-à-dire par les communes du
-territoire du canal collecteur et des canaux secondaires. En cas de désaccord
-entre elles pour la répartition, celle-ci sera faite par le Conseil d'Etat. Les propriétaires qui ont l'entretien des affluents peuvent être appelés au paiement des
-frais.
-
-721.1
--3Art. 12
-Les terrains boisés bordant les rives et les autres fonds dont le produit sert à
-l'entretien des travaux hydrauliques, en vertu de titres ou d'usages, ne peuvent
-être enlevés à leur destination sans une décision du Département des travaux
-publics.
-Les terrains boisés riverains de même que les terrains pris sur le lit d'un cours
-d'eau peuvent être grevés de certaines servitudes par arrêté du Conseil d'Etat,
-pour une période déterminée.
-Il sera toutefois alloué une indemnité, par voie d'expropriation, aux possesseurs de droit privé. Là où la sécurité l'exige, le Conseil d'Etat peut ordonner
-l'affection des immeubles riverains à la plantation de bois de digue et leur
-expropriation à cet effet.
-Le mode de culture et l'exploitation de ces fonds sont placés sous le contrôle
-du Département des travaux publics qui peut édicter des règlements ou instructions à ce sujet.
-Les dispositions de cet article sont aussi applicables aux fonds riverains boisés
-qui appartiennent à l'Etat.
-Art. 13
-Les propriétaires riverains sont tenus de tolérer sur leurs fonds les passages et
-charrois qui exigent la surveillance, l'établissement ou l'entretien des travaux
-hydrauliques comme aussi de permettre le dépôt des matériaux nécessaires à
-l'œuvre. Des chemins seront établis sur chacune des rives des canaux collecteurs, pour autant que cet établissement se justifie.
-Il sera accordé une indemnité équitable aux propriétaires lésés. Faute d'entente
-entre les intéressés, cette indemnité sera fixée conformément à la loi cantonale
-d'expropriation.
-Art. 14
-Le flottage des bois est interdit sur tout cours d'eau où des travaux de défense
-ont été exécutés avec subside de la Confédération, du canton ou des communes.
-Dans les autres cas, le Département des travaux publics peut autoriser ce flottage et percevoir, à cet effet, un droit qui sera affecté à l'entretien des torrents.
-
-Chapitre 3: Expropriations
-Art. 15
-L'Etat ou les communes ont le droit d'acquérir par voie d'expropriation pour
-cause d'utilité publique les terrains nécessaires à l'exécution des travaux projetés.
-Art. 16
-Les dispositions de la loi cantonale concernant l'expropriation pour cause
-d'utilité publique sont applicables.
-
-721.1
--4-
-
-Chapitre 4: Travaux de correction et construction
-Art. 171
-La correction ou l'établissement des cours d'eau sera décrétée par le Grand
-Conseil lorsque les dépenses prévues excèdent la somme totale de 500 000
-francs. Le Grand Conseil est habilité à modifier le montant pour lequel le
-Conseil d'Etat est compétent.
-Art. 18
-Le Département des travaux publics fait établir un avant-projet des travaux à
-entreprendre avec devis estimatif.
-En règle générale, les plans et devis comprendront tous les travaux à prévoir
-dans la région intéressée à l'ouvrage projeté.
-Cet avant-projet doit être accompagné des cartes, plans, profils et documents
-nécessaires à l'intelligence et à la justification des dispositions proposées ainsi
-que d'un rapport forestier sur les aménagements et le reboisement. Ce dossier
-est soumis au Conseil d'Etat qui le transmettra à l'autorité fédérale pour approbation du projet et participation aux frais d'entreprise conformément à la
-loi fédérale du 22 juin 1877 et au règlement d'exécution du 8 mars 1879.
-Art. 19
-Les travaux de correction ou de construction sont à la charge des communes
-sur le territoire desquelles ils sont exécutés, sous réserve des dispositions de
-l'article 42 de la présente loi.
-Art. 20
-Les travaux sont subventionnés par l'Etat, à raison de 25% des dépenses effectives et par la Confédération dans la proportion déterminée par les autorités
-fédérales.
-Art. 21
-Toutefois, lorsque les travaux à exécuter ont un caractère d'utilité générale
-pour le régime du Rhône, le subside de l'Etat pourra atteindre au maximum le
-30% des frais effectifs de l'oeuvre.
-Cette augmentation pourra être consentie également aux communes pour les
-travaux qu'elles ne pourraient exécuter sans compromettre leur situation financière.
-Art. 22
-Les consortages d'irrigation et propriétaires de bisses exceptés, les personnes
-morales de droit public ou privées, les industries qui retirent un avantage direct des travaux seront appelées à contribuer aux frais de la construction ou
-correction, si elles se trouvent dans le périmètre de l'action des eaux ou ont
-des droits sur les cours d'eau.
-Art. 23
-Le périmètre comprend:
-a) tous les versants dont les eaux s'écoulent dans le thalweg, soit dans le bassin hydrographique du cours d'eau;
-
-721.1
--5b) l'ensemble des terrains submersibles soit le cône formé par les alluvions
-des torrents.
-Art. 24
-Le Grand Conseil déterminera par voie de décret, les personnes morales et les
-industries qui seront appelées à participer à l'oeuvre conformément à l'article
-22.
-Cette tâche est dévolue au Conseil d'Etat dans les cas prévus à l'alinéa 2 de
-l'article 17.
-Art. 25
-Le Conseil d'Etat, après avoir entendu le préavis de la commission rhodanique, fixera la quote-part des intéressés en tenant compte de la forme contributive et du degré d'intérêt de chacun.
-Art. 26
-En cas de la construction d'un canal collecteur d'assainissement, les communes intéressées peuvent faire contribuer à cette œuvre les propriétaires fonciers
-qui retirent un avantage de ces travaux.
-Dans ce cas, elles en avisent le Conseil d'Etat avant le commencement des
-travaux.
-Art. 27
-La contribution des propriétaires fonciers est fixée par le Conseil communal,
-sous réserve de recours au Conseil d'Etat. Elle ne pourra en aucun cas excéder
-le 50% des frais incombant à la commune, abstraction faite des intérêts, et le
-60% de la plus-value des terrains.
-Art. 28
-Cette contribution des propriétaires est proportionnelle à la plus-value acquise.
-Art. 29
-La plus-value est déterminée par la différence entre la taxe cadastrale en vigueur au commencement des travaux et la taxe cadastrale révisée après leur
-achèvement.
-Art. 30
-Cette taxe sera établie par les communes, sous réserve de recours au Conseil
-d'Etat dans les vingt jours dès la notification.
-
-Chapitre 5: Travaux d'entretien
-Art. 31
-L'entretien des cours d'eau incombe aux communes, sur leur territoire.
-Sont réservées les dispositions de l'article 43 de la présente loi.
-
-721.1
--6Art. 32
-L'Etat alloue à cet effet une subvention de 50% des frais pour les cours d'eau
-qui ont fait l'objet d'une correction décrétée ou arrêtée par le Conseil d'Etat.
-Dans les autres cas, le subside est fixé au 20%.
-Art. 33
-Les personnes morales et les industries qui ont dû contribuer à l'oeuvre pourront être appelées à participer aux frais de l'entretien.
-Art. 34
-Les cours d'eau dont la correction ou la construction ont été subventionnées,
-devront être maintenus par les communes riveraines ou ayant charge dans leur
-état de largeur et de profondeur selon les profils d'exécution.
-Art. 35
-Les talus des canaux d'assainissement devront être, chaque année, pour l'époque de l'inspection, appropriés par fauchage ou arrachage des plantes herbacées ou ligneuses.
-Le plafond du canal sera désobstrué des herbes, plantes ou tous autres dépôts
-naturels ou artificiels qui auraient pu s'y produire et causer un exhaussement
-des eaux et leur reflux.
-Art. 36
-L'autorité communale est tenue d'aviser immédiatement le Département des
-travaux publics de tout événement préjudiciable au cours d'eau. Le département examine, d'entente avec les communes, les travaux à exécuter.
-Art. 37
-Sur la base des rapports des commissaires ou surveillants, le département
-communiquera à chaque commune intéressée, sous forme d'ordonnance, un
-état détaillé des travaux à exécuter sur son territoire.
-Art. 38
-En cas de non-exécution ou de retard préjudiciable dans la mise en œuvre des
-ordres donnés, le Département des travaux publics prendra telles mesures qu'il
-jugera nécessaires vis-à-vis des communes retardataires. Au besoin, il fera
-exécuter les travaux aux frais de ces dernières.
-
-Chapitre 6: Dispositions diverses
-Art. 39
-Les frais d'étude pour la construction et l'entretien des cours d'eau sont supportés par part égale entre l’Etat et les communes.
-En cas d'exécution des travaux, ces frais sont comptabilisés avec ceux de
-l'oeuvre.
-
-721.1
--7Art 40
-En cas de nécessité, le département peut suspendre, pendant la durée des travaux, l'exploitation d'installations hydrauliques, si cette mesure est nécessaire.
-Art. 41
-Les communes, bourgeoisies ou consortages intéressés fournissent gratuitement les terrains incultes, les pierres et les carrières qui leur appartiennent,
-dans la mesure où ces fournitures sont nécessaires aux travaux et à leur entretien.
-Art. 42
-Les charges d'endiguement incombent à l'Etat, aux chemins de fer ou à des
-tiers en vertu des jugements, conventions ou usages dûment constatés, sont
-réservées en ce qui concerne les frais de construction, de correction et d'entretien.
-Art. 43
-En cas de danger imminent d'inondations, toutes les communes et les particuliers du voisinage sont tenus de porter immédiatement secours en fournissant
-les ouvriers et matériaux nécessaires.
-En l'absence du représentant du Département des travaux publics, les autorités
-communales prendront la direction des travaux. Chacun devra se soumettre
-sans réserve aux ordres qui seront donnés, sauf à réclamer une indemnité plus
-tard, pour les matériaux fournis à l'autorité ou requis par celle-ci.
-Art. 44
-Lorsque les eaux sortent de leur lit et qu'elles prennent une direction qui présente un danger pour la route, les communes sont tenues de prendre immédiatement les mesures de protection nécessaires. Il leur est accordé à cet effet les
-allocations prévues dans la présente loi.
-Art. 45
-Le Département des travaux publics est autorisé à prendre l'initiative de l'exécution des travaux partiels d'endiguement lorsqu'ils deviennent indispensables
-et urgents pour la protection d'une route, d'un pont, d'une place publique,
-d'habitations ou de propriétés menacées par les eaux. Le coût est réparti
-d'après les principes admis dans la présente loi.
-Art. 46
-L'Etat et les communes intéressées pourvoiront dans un délai aussi rapproché
-que possible au reboisement ou gazonnement des coteaux qui en sont susceptibles.
-Le parcours sur ces terrains sera réglé par l'autorité compétente.
-
-Chapitre 7: Dispositions pénales
-Art. 47
-Il est interdit:
-
-721.1
--8a) de déplacer, enlever ou détruire des jalons indicateurs, piquets, pieux, hydromètres ou autres objets semblables, établis avec la permission de l'autorité compétente et destinés aux travaux hydrauliques;
-b) de causer des dommages aux ouvrages d'endiguement;
-c) de démolir ou dégrader des travaux de défense ou même des travaux provisoires
-d) de faire des dépôts quelconques sur les talus et les berges des cours d'eau,
-sans l'autorisation de l'autorité compétente;
-e) de couper les plantations destinées à la protection du cours d'eau;
-f) de faire, sans autorisation spéciale du Département des travaux publics, des
-excavations à une distance pouvant porter préjudice soit aux berges soit au
-régime du fleuve et des torrents.
-Les contrevenants seront passibles d'une amende de 1 à 200 francs, sans préjudice de la réparation du dommage causé.
-Art. 48
-Sont pareillement punis d'une amende de 1 à 200 francs, sans préjudice de la
-réparation du dommage causé:
-a) ceux qui, contrairement à l'article 9 ci-dessus, auraient entrepris des constructions ou ouvrages susceptibles de modifier le régime des eaux sans autorisation requise par la loi;
-b) ceux qui, contrairement à l'article 10 ci-dessus, auraient extrait ou déposé
-des matériaux, détourné ou amené des eaux sans autorisation;
-c) ceux qui, contrairement à l'article 12, modifient le mode de culture, et l'exploitation des fonds mentionnés sans autorisation de l'Etat;
-d) ceux qui, contrairement à l'article 14 ci-dessus, se livrent au flottage des
-bois;
-e) ceux qui, en cas de danger imminent d'inondation et contrairement à l'article 43 ne se seront pas conformés aux ordres des autorités et fonctionnaires.
-Art. 49
-Toute contravention aux ordonnances, arrêtés ou ordres de l'autorité ayant
-pour objet l'exécution de la loi présente sera punie d'une amende de 1 à 100
-francs.
-Art. 50
-Tous les agents assermentés de la police cantonale et communale, et particulièrement les surveillants, les commissaires, ont l'obligation de dresser procèsverbal pour les contraventions commises en matière de police des cours d'eau
-qui parviennent à leur connaissance.
-Art. 51
-Les procès-verbaux sont dressés sur papier timbré en deux doubles et transmis
-au préfet du district par le Département des travaux publics. Ils font foi jusqu'à
-preuve du contraire.
-Art. 52
-Le préfet avise le contrevenant et l'invite à faire valoir ses observations dans le
-délai de huit jours.
-
-721.1
--9Il procède à l'enquête, à l'audition des témoins, aux taxes et expertises.
-Les témoins et experts sont assermentés.
-Art. 53
-Il est alloué au préfet un émolument de 4 francs par séance et l'indemnité
-d’itinéraire en cas de déplacement.
-Les témoins et les experts sont rétribués conformément au tarif des frais de
-justice.
-Art. 54
-La décision du préfet est transmise au Département des finances et, sous pli
-chargé, au contrevenant.
-Art. 55
-La rentrée des amendes et des frais et, le cas échéant, des indemnités est opérée par le Département des finances par l'intermédiaire des receveurs de districts.
-Art. 56
-En cas de non-paiement, l'amende est convertie en emprisonnement à raison
-de un jour de prison pour dix francs d'amende ou fraction de dix francs.
-Art. 57
-L'amende est versée à la Caisse d'Etat, sauf le tiers revenant au dénonciateur.
-Art. 58
-Les préfets transmettent chaque année, dans la dernière semaine de décembre,
-au Département des travaux publics, un état des amendes qu'ils ont prononcées.
-Art. 59
-Sont abrogés toutes les lois, arrêtés et décrets antérieurs sur la matière.
-Ainsi adopté en seconds débats, en Grand Conseil, à Sion, le 6 juillet 1932.
-Le président du Grand Conseil: Prosper Thomas
-Les secrétaires: Ch. Haegler, J. Weissen
-Intitulé et modifications
-
-Publication
-
-L sur les cours d’eau du 6 juillet 1932
-RO/VS 1934,59
+Section 1: Dispositions générales
+Art. 1
+But
 1
-L sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980: n.t.: art. 17 RO/VS 1980,9
+La présente loi a pour but de protéger de manière durable les personnes, les
+animaux et les biens matériels importants contre les crues, de réparer les
+dommages provoqués par des événements particuliers et de maintenir, restaurer ou aménager les cours d’eau dans un état aussi naturel que possible.
 2
-L sur les subventions du 13 novembre 1995: n.: art.
-RO/VS 1996, 54
-1bis
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Elle sert également à l'application de la législation fédérale sur l'aménagement des cours d'eau.
+Art. 2
+Objet
+1
+La loi règle l'aménagement et l’entretien des cours d’eau, le financement des
+mesures y relatives, ainsi que la surveillance des cours d’eau.
+2
+L'aménagement des cours d’eau comprend la protection active et passive
+contre les crues ainsi que les mesures contre les mouvements de terrain en
+relation avec les cours d’eau.
+3
+Une ordonnance complète la présente loi.
+Art. 3
+Champ d'application
+1
+La loi est applicable à toutes les eaux superficielles y compris les sections
+enterrées.
+2
+La détermination des cours d’eau soumis à la présente loi est réglée dans
+l’ordonnance.
+Art. 4
+Eaux superficielles
+1
+Les eaux superficielles, telles que les lacs, les étangs, les fleuves, les rivières,
+les torrents et les courants d'eau dans un chenal naturel ou artificiel, comprennent le lit, les berges, les rives, les digues ainsi que les contre-canaux.
 
-Entrée en
-vigueur
-1.1.1935
-1.5.1981
-1.5.1996
+721.1
+-22
+
+Le département chargé des cours d’eau (ci-après département) définit les
+eaux publiques superficielles, en dresse un inventaire ainsi qu’un plan cartographique.
+3
+Selon l'intérêt public qu’elles présentent, ces eaux sont délimitées en tant que
+fonds indépendants. Pour les eaux superficielles non délimitées, la ligne apparente de leur action régulière est prise généralement comme limite.
+Art. 5
+Principes de base
+1
+La protection contre les crues doit en priorité être assurée par l'entretien des
+cours d’eau et par des mesures passives, telles que l’aménagement du territoire ou des systèmes de prévision et d’alerte. Lorsque de telles mesures sont
+insuffisantes, inopportunes ou impossibles, des mesures actives doivent être
+prises.
+2
+Lors d'interventions dans les cours d’eau ou dans leurs périmètres
+d’influence, l’auteur de celles-ci respectera les principes suivants:
+a) prise en compte des connaissances récentes en matière d’aménagement des
+cours d’eau lors de l'élaboration des projets et de l'exécution des mesures;
+b) prise en considération des caractéristiques des différentes eaux du bassin
+versant et du réseau hydrologique ainsi que des possibilités de rétention;
+c) prise en compte de la valeur des biens à protéger selon les objectifs de protection dans le choix du débit de dimensionnement;
+d) mise en place d’un mode de gestion des risques résiduels;
+e) réservation d’un espace permettant d’assurer la protection contre les crues
+et les différentes fonctions des cours d’eau;
+f) maintien ou rétablissement de l'équilibre et des interactions entre eaux superficielles et eaux souterraines selon les fonctionnalités à assurer;
+g) maintien ou rétablissement, dans la mesure du possible, du caractère naturel des cours d’eau par des mesures de renaturation;
+h) mise en place de mesures permettant de recevoir une faune et une flore
+diversifiées dans les cours d’eau;
+i) entretien de la végétation riveraine, au besoin remplacement par des plantes adaptées au milieu ou création nouvelle de manière à ce qu'une végétation appropriée au lieu puisse se développer;
+k) prise en considération des exigences de l'aménagement du territoire, de la
+protection de l'environnement, de la nature, du paysage, ainsi que de la pêche, de l'agriculture et de la sylviculture;
+l) prise en compte des intérêts de la navigation et de l'utilisation des forces
+hydrauliques;
+m) maintien ou construction des chemins de service servant à l'entretien dans
+la mesure nécessaire à l'aménagement des cours d’eau;
+n) respect de l'utilisation économique des moyens.
+Art. 6
+Compétence
+Les autorités compétentes selon la présente loi sont:
+a) le canton pour le Rhône et le lac Léman;
+b) les communes pour les rivières, les torrents, les lacs et les canaux déclarés
+d’intérêt public sis sur leur territoire.
+
+721.1
+-3Art. 7
+Propriété des eaux
+1
+Les eaux publiques font partie du domaine public cantonal ou communal.
+2
+Les litiges concernant la question de savoir si les eaux sont de nature publique ou privée relèvent de la compétence du juge civil.
+Art. 8
+Réserve d'autorisations spéciales
+1
+Les autorisations spéciales prévues par les lois fédérales ou d'autres lois cantonales relatives notamment aux ouvrages de forces hydrauliques, aux ouvrages hydrauliques, aux travaux d'entretien et aux autres constructions, installations et mesures sur les cours d’eau demeurent réservées.
+2
+L'article 34 relatif à la coordination est applicable.
+
+Section 2: Organisation
+Art. 9
+Obligations du propriétaire
+1
+L’aménagement et l’entretien des cours d’eau incombent:
+a) au canton pour le Rhône et le Lac Léman;
+b) aux communes ou associations de communes pour les rivières, les torrents,
+les lacs et les canaux déclarés d'intérêt public sis sur leur territoire;
+c) au propriétaire du bien-fonds riverain ou au titulaire du droit de superficie
+(riverain des lacs) pour les lacs privés;
+d) au bénéficiaire d'une concession de forces hydrauliques, dans la mesure où
+lors de l'octroi de la concession, l'obligation d'aménager ou d’entretenir les
+cours d’eau selon la législation en matière d'utilisation des forces hydrauliques a été transférée au concessionnaire;
+e) aux consortages ou aux privés.
+2
+Le canton peut déléguer certaines tâches d'entretien des cours d’eau cantonaux aux communes ou les confier à des tiers. Les détails sont réglés dans
+l'ordonnance.
+3
+La commune peut confier à des tiers l'exécution de certaines tâches d'entretien des cours d'eau communaux.
+4
+Si une voie publique cantonale passe à proximité immédiate d’un cours
+d’eau ou qu'elle le franchit, l'obligation d'aménager le cours d’eau incombe au
+canton dans la mesure de l'intérêt de cette voie.
+Art. 10
+Association de communes
+1
+Les communes peuvent s'associer pour l'accomplissement de leurs tâches
+relatives aux cours d’eau. Si nécessaire, les projets d'aménagement se font sur
+la base d'un plan d’aménagement intercommunal des cours d’eau.
+2
+Sauf dispositions contraires de la présente loi, la constitution, la modification, la dissolution et l'organisation de l'association sont régies par les dispositions de la loi sur les communes.
+3
+A défaut d'entente entre les intéressées, le Conseil d'Etat peut ordonner, sur
+la proposition d'une commune ou d'office, la création d'une association de
+communes, si cela est indispensable à l'accomplissement rationnel des tâches
+liées à l'aménagement et à l’entretien des cours d’eau. Dans ce cas, le Conseil
+
+721.1
+-4d'Etat définit les tâches et règle l'organisation, le financement et la dissolution
+de l'association.
+
+Section 3: Planification
+Art. 11
+Etudes de base et plan sectoriel des cours d’eau
+1
+Le canton élabore, d’entente avec les communes, les études de base et le plan
+sectoriel cantonal des cours d’eau.
+2
+Il tient compte des conceptions et plans sectoriels de la Confédération, des
+plans directeurs cantonaux, ainsi que des programmes de développement régional et des plans d’aménagement régionaux et communaux.
+Art. 12
+Objet du plan sectoriel des cours d’eau
+1
+Le plan sectoriel des cours d’eau décrit dans les grandes lignes la manière
+dont les objectifs visés doivent être atteints et indique comment ils doivent
+être coordonnés entre eux et avec ceux de l’aménagement du territoire.
+2
+Il désigne notamment:
+a) les cours d’eau et les rives qui doivent être maintenus dans un état naturel,
+aménagés ou rétablis dans un état proche de la nature, ainsi que leur emprise et leur espace;
+b) les périmètres de dangers dans lesquels aucune installation ou bâtiment
+nouveau ne devrait être construit, ou ne pourrait l’être qu’avec une protection adéquate contre les crues;
+c) les sections des cours d'eau et des rives pour lesquelles des mesures de
+protection active contre les crues doivent être prises;
+d) les périmètres d’inondation potentielle ou d’écrêtement des crues;
+e) le degré de sécurité à atteindre;
+f) les espaces à proximité des cours d’eau où des mesures contre les mouvements de terrain doivent être prises;
+g) les chemins de service existants ou à aménager pour l’entretien des rives;
+h) les mesures qui revêtent de l’importance pour le bilan alluvionnaire;
+i) les sections des cours d’eau pour lesquelles la réalisation d’ouvrages hydrauliques ne nécessite pas un plan d’aménagement des cours d’eau.
+Art. 13
+Elaboration du plan sectoriel des cours d’eau; force obligatoire
+1
+Avant l’adoption du p lan sectoriel des cours d’eau, le Conseil d’Etat s’assure
+que la consultation des communes et des services concernés a eu lieu et vérifie
+que la coordination avec les autres activités ayant des effets sur l’organisation
+du territoire, notamment avec les plans directeurs cantonaux, a été faite.
+2
+Le Conseil d’Etat adopte définitivement le plan sectoriel des cours d’eau
+ainsi que ses modifications.
+3
+Si le plan directeur cantonal doit être adapté pour le rendre compatible avec
+le plan sectoriel des cours d’eau, l’adaptation correspondante doit être approuvée, au plus tard, en même temps que l’adoption du plan sectoriel des
+cours d’eau.
+4
+Le plan sectoriel des cours d’eau a force obligatoire pour les autorités.
+
+721.1
+-55
+
+Les règles relatives à l’adoption du plan sectoriel des cours d’eau
+s’appliquent à ses modifications. Une procédure simplifiée en cas de modification mineure est prévue dans l’ordonnance.
+Art. 14
+Plans d’aménagement des cours d’eau
+1
+Avant l’élaboration d’un projet d’exécution, le département, les communes
+ou les associations de communes doivent élaborer un plan d’aménagement des
+cours d’eau concernés relevant de leur compétence.
+2
+Les plans d’aménagement des cours d’eau définissent dans un secteur
+délimité les mesures particulières d’aménagement et règlent le mode
+d’utilisation du sol dans l'emprise du projet. Ils servent de base aux projets
+d’exécution et contiennent principalement:
+a) l’emprise du projet;
+b) les informations appropriées sur le bassin versant et les cours d’eau;
+c) le cadastre des événements et des ouvrages de protection;
+d) l’aperçu des dangers naturels existants avant et après aménagement;
+e) les indications précises sur les secteurs ayant subi des dommages;
+f) les besoins de terrain, les possibilités et variantes étudiées;
+g) la justification de la variante retenue;
+h) la nécessité des mesures projetées;
+i) si nécessaire, les propositions de modification du plan d’affectation des
+zones et de la réglementation y relative.
+3
+Les plans d’aménagement des cours d’eau font l’objet d’une information
+publique, puis d’une adoption par le Conseil d’Etat. Dans les 30 jours qui
+suivent la publication, les observations et réserves éventuelles doivent être
+adressées, par écrit, auprès de la commune de situation, ou du département s’il
+s’agit du Rhône et du Léman.
+4
+Avant l’adoption des plans d’aménagement des cours d’eau, le Conseil
+d’Etat s’assure que la solution choisie est compatible avec les prescriptions
+fédérales, cantonales et communales relatives à l’utilisation du sol, en particulier avec les plans directeurs cantonaux et les plans d’affectation de zones.
+5
+Les effets des plans d’aménagement des cours d’eau sont limités à dix ans.
+Ce délai peut exceptionnellement être prolongé.
+Art. 15
+Zones réservées
+1
+S’il n’existe aucun plan d’aménagement des cours d’eau ou si les plans
+d’aménagement des cours d’eau existants doivent être modifiés ou si des portions du territoire sont exposées à des dangers, l’autorité compétente peut déclarer des territoires exactement délimités, zones réservées au sens de la législation sur l’aménagement du territoire. A l’intérieur de ces zones réservées,
+rien ne doit être entrepris qui puisse entraver la réalisation du projet ou mettre
+en danger les personnes, les animaux ou des biens matériels importants.
+2
+La création d’une zone réservée et la prolongation de sa durée de validité
+doivent faire l’objet d’une enquête publique. La publication désigne le périmètre concerné et le but poursuivi par la création ou le maintien de la zone
+réservée. Dans les 30 jours qui suivent la publication, les opposants éventuels
+peuvent faire valoir, par écrit, auprès de l’autorité compétente que la zone
+
+721.1
+-6réservée prévue n’est pas nécessaire, que sa durée est excessive ou que le but
+poursuivi est inopportun. Le Conseil d'Etat statue sur les oppositions non liquidées, sous réserve d'un recours au Tribunal cantonal.
+3
+Les zones réservées entrent en force dès la publication de la décision les
+instituant. Elles ont en principe effet pour la durée de cinq ans. L’autorité
+compétente peut prolonger cette durée pour de justes motifs.
+
+Section 4: Zones de danger
+Art. 16
+Elaboration des projets
+1
+Les projets de zones de danger concernant les inondations potentielles sont
+élaborés et reportés sur des plans:
+a) par le département pour le Rhône et le lac Léman;
+b) par le conseil municipal pour les autres cours d’eau.
+2
+Ils sont accompagnés de prescriptions fixant les mesures de construction et
+les restrictions du droit de propriété. Ces documents sont élaborés conformément aux dispositions légales et aux directives et normes techniques en la
+matière.
+3
+Les projets de zones de danger (plan et prescriptions) établis par les communes sont soumis au département pour examen préalablement à l’enquête publique.
+Art. 17
+Procédure
+1
+Tous les projets de zones de danger sont mis à l'enquête publique par la
+commune de situation auprès de laquelle peuvent être déposées des remarques
+et oppositions motivées, dans un délai de 30 jours dès la publication dans le
+Bulletin Officiel. La commune transmet les projets au département avec les
+remarques et oppositions non conciliées accompagnées de son préavis.
+2
+Le Conseil d’Etat statue sur les oppositions en tant qu’elles n’ont pas un
+caractère de droit privé et approuve le plan de zones de danger ainsi que les
+prescriptions l’accompagnant. La décision peut faire d’objet d’un recours au
+Tribunal cantonal.
+Art. 18
+Mesures de construction et restrictions du droit de propriété
+1
+Les zones de danger délimitées définitivement (plan et prescriptions) sont
+reportées à titre indicatif dans les plans d'affectation des zones et dans les règlements des constructions et des zones par les communes qui adaptent périodiquement ces documents en conséquence.
+2
+Les plans et prescriptions relatifs aux zones de danger ont force obligatoire
+pour les autorités et les particuliers.
+3
+En l'absence de plans et prescriptions en force, les mesures de construction et
+les restrictions du droit de propriété font, si nécessaire, l'objet de décisions
+ponctuelles par l'autorité compétente en matière d'autorisation de construire.
+La procédure est réglée par la loi sur la procédure et la juridiction administratives.
+
+721.1
+-7Art. 19
+Coordination
+Le département coordonne les projets de zones de danger touchant le territoire
+de plusieurs collectivités publiques.
+Art. 20
+Mesures provisionnelles
+1
+Dans les territoires où les plans de zones de danger et les prescriptions y
+relatives sont en cours d'élaboration, le département, respectivement la commune, se détermine sur la compatibilité de tout projet de construction et de
+transformation de bâtiments et d'installations, après consultation des organes
+cantonaux spécialisés.
+2
+L'autorité compétente en matière de construction décide de la suspension de
+la procédure d'autorisation pour tout projet pouvant être exposé à un danger
+naturel au sens de la législation sur les constructions.
+Art. 21
+Exécution par substitution
+Lorsque l'autorité communale n'exécute pas ses tâches et qu'un intérêt public
+le justifie, le département ordonne ou prend les mesures nécessaires aux frais
+de la défaillante, après sommation.
+
+Section 5: Aménagement des cours d’eau
+Art. 22
+Principes
+1
+Lorsqu'un déficit de protection est identifié et que le danger ne peut pas être
+écarté par des travaux d'entretien ou par des mesures d'aménagement du territoire, des mesures de protection active doivent être prises.
+2
+Toute mesure dépassant l'entretien ordinaire nécessite l'établissement d'un
+projet d'aménagement des cours d’eau.
+Art. 23
+Renaturation des cours d’eau
+1
+Les cours d’eau sont à renaturer lorsque:
+a) ils présentent un déficit écologique ou que l’espace nécessaire au cours
+d’eau n’est pas garanti;
+b) la valeur paysagère apportée par cette renaturation représente une plusvalue socio-économique;
+c) les mesures sont économiquement supportables.
+2
+Les mesures de renaturation doivent garantir le respect des objectifs de protection contre les crues.
+Art. 24
+Mesures d’aménagement des cours d’eau
+1
+Les mesures de protection passive comprennent notamment:
+– l'adaptation des règlements de construction dans les zones de danger dans le
+cadre de l'adaptation des plans d'affectation de zones,
+– la mise en place de systèmes de prévision et d'alertes,
+– les mesures prises en application de la législation sur l'organisation en cas
+de catastrophes et de situations extraordinaires.
+2
+Les mesures de protection active contre les crues comprennent notamment:
+
+721.1
+-8– a correction du profil d'écoulement,
+– es mesures de retenue d’eau et d’alluvions,
+– la gestion de ces derniers,
+– la dérivation et/ou le laminage des crues,
+– le détournement des eaux,
+– la réfection ou le remplacement d'ouvrages de protection existants réalisé si
+possible en même temps que la renaturation du cours d’eau,
+– les mesures prises contre les mouvements de terrains (stabilisation des pentes par des mesures naturelles et techniques, etc.).
+3
+Les mesures de protection passive et active contre les crues peuvent être
+combinées.
+Art. 25
+Projets d’exécution
+1
+L'aménagement des cours d’eau cantonaux et communaux fait l'objet de projets d'exécution ayant force exécutoire.
+2
+Les projets d'exécution sont établis:
+a) par le département pour les cours d’eau cantonaux et par substitution pour
+les cours d’eau communaux si une commune omet d'établir un projet
+d'aménagement des cours d’eau;
+b) par les communes pour les cours d’eau communaux;
+c) par les tiers concernés pour les autres cours d’eau.
+Art. 26
+Contenu du projet d’exécution
+1
+Le projet d'exécution contient notamment:
+a) un rapport technique;
+b) la description des mesures prévues;
+c) la définition des zones d'inondation potentielle et des restrictions indispensables en matière de construction;
+d) un dossier de plans contenant notamment une vue générale, des plans de
+situation des mesures prévues, des profils longitudinaux et transversaux
+avec les hauteurs d’eau caractéristiques et, le cas échéant, les alignements;
+e) un rapport ou une notice d’impact sur l’environnement;
+f) les droits à exproprier (plan d'expropriation);
+g) le devis.
+2
+Les détails sont réglés dans l'ordonnance.
+Art. 27
+Enquête publique; consultation individuelle
+1
+Le projet d'exécution et les documents y relatifs sont déposés publiquement
+pendant 30 jours par les soins du département ou de la commune au bureau
+communal où tout intéressé peut en prendre connaissance. La publication
+mentionnant le droit de faire opposition a lieu par insertion dans le Bulletin
+Officiel et dans la commune de situation selon l'usage local.
+2
+L'autorité compétente peut renoncer à cette enquête publique lorsqu'il s'agit
+d'un projet de peu d'importance ou de modifications mineures et si les propriétaires intéressés ont donné leur accord par écrit, ou si l'occasion leur a été
+donnée d'en prendre connaissance et d'y faire opposition.
+
+721.1
+-9Art. 28
+Effet du dépôt public du projet ou de l'avis personnel
+Dès la mise à l'enquête publique du projet ou dès notification de l'avis personnel prévu à l'article 27 alinéa 2, et jusqu'à l'entrée en vigueur de la décision
+d'approbation du projet, il ne peut être apporté aucune modification à l'état des
+immeubles bâtis ou non bâtis nécessaires à la réalisation du projet, sauf autorisation expresse de l'autorité compétente.
+Art. 29
+Opposition; réserve de droit
+1
+Les motifs de l'opposition contre le projet d'exécution ne peuvent porter que
+sur la violation de dispositions de droit public.
+2
+La réserve de droit formulée dans le délai d’opposition a pour but d'orienter
+le requérant et l'autorité sur l'existence de droits privés touchés par le projet
+d'exécution et sur les éventuelles demandes d'indemnité.
+Art. 30
+Délai et forme
+1
+Le délai d'opposition est de 30 jours.
+2
+Les oppositions motivées doivent être formulées par écrit auprès de la commune de situation.
+3
+Un représentant est désigné pour les oppositions collectives; à défaut, le
+premier des signataires est considéré comme représentant.
+Art. 31
+Transmission du dossier
+1
+Le conseil municipal transmet au Conseil d'Etat, en principe dans les 30
+jours suivant l’expiration du délai d’enquête publique, le dossier accompagné
+de la confirmation du dépôt public, des oppositions éventuelles et de son préavis.
+2
+S’il s’agit d’un projet communal, le conseil municipal peut tenter une conciliation avec les opposants avant la transmission du dossier.
+Art. 32
+Séance de conciliation
+1
+En cas d'opposition, l'organe d'instruction peut inviter les parties à une
+séance de conciliation. Il peut également le faire en cas d'allégation d'une réserve de droit.
+2
+Le résultat des pourparlers et l'indication des oppositions non liquidées sont
+consignés dans un procès-verbal.
+Art. 33
+Exécution anticipée
+1
+Dès l’expiration de l'enquête publique, le Conseil d'Etat peut autoriser l'exécution anticipée de mesures projetées
+a) dans la mesure où il n’y a pas d’opposition et
+b) si le projet d'exécution est susceptible d'être approuvé.
+2
+L'autorisation de procéder à l'exécution anticipée est accordée aux risques et
+périls du requérant et n'équivaut pas à une promesse de subventionnement.
+Art. 34
+Coordination
+1
+Lorsque le projet d'exécution nécessite des décisions émanant de plusieurs
+
+721.1
+- 10 autorités en relation étroite avec la décision d'approbation, celles-ci doivent
+être coordonnées par l'autorité compétente matériellement et formellement
+dans la procédure d'approbation.
+2
+A cette fin et lorsque les différentes décisions relèvent du niveau cantonal, le
+Conseil d'Etat dirige la procédure d'instruction, recueille les prises de position
+des autorités ou des organes concernés et procède à la pesée des intérêts en
+présence avant de rendre sa décision dont les éléments ne doivent pas être
+contradictoires.
+3
+Il intègre dans sa décision globale toutes les autorisations de compétence
+cantonale relatives à l'objet, de manière à n'ouvrir qu'une seule voie de droit à
+l'encontre de sa décision. Si cette concentration ne peut se faire, il veille à ce
+que les décisions séparées ne soient pas contradictoires et qu’elles soient notifiées simultanément à sa décision.
+Art. 35
+Décision sur le projet d’exécution
+1
+Le Conseil d'Etat procède à la pesée des intérêts en présence avant d’adopter
+ou de refuser le projet d’exécution en tenant compte en particulier du plan
+sectoriel et des plans d’aménagement des cours d’eau. Il statue sur les oppositions non liquidées en tant qu'elles n'ont pas un caractère de droit privé.
+2
+L'approbation du projet d’exécution comprend la déclaration d’utilité publique et confère le droit d'exproprier tous les droits réels immobiliers et les
+droits résultant des dispositions sur la propriété foncière en matière de rapport
+de voisinage, de même que les droits personnels des locataires ou des fermiers
+des immeubles à exproprier. Pour le surplus, la loi cantonale sur les expropriations est applicable.
+Art. 36
+Force exécutoire du projet d'exécution
+1
+Le département rend notoire par publication dans le Bulletin Officiel que la
+décision d'approbation du projet d'exécution a force exécutoire. Cet avis fait
+mention de la date d'entrée en force du projet d'exécution.
+2
+Le projet d'exécution en force est déposé également dans la ou les communes
+de situation où chaque intéressé peut en prendre connaissance.
+Art. 37
+Abandon, modification du projet en force
+Les dispositions de procédure précitées sont applicables par analogie à la modification importante du projet d'exécution et à l'abandon du projet
+d’exécution en force.
+Art. 38
+Conséquences de l'entrée en vigueur du projet d'exécution
+1
+Dès que le projet d’exécution a force exécutoire, rien ne peut être entrepris
+qui puisse entraver sa réalisation. Sont en particulier interdites les constructions sur les surfaces nécessaires aux travaux d'aménagement des cours d’eau
+dans les zones d'interdiction de bâtir fixées par les alignements légaux ou dans
+des plans d’affectation spéciaux.
+2
+Si la réalisation du projet d’exécution est imminente, l'autorité compétente
+peut également interdire tous travaux d'entretien ayant pour effet d'augmenter
+la valeur de l'immeuble ou de justifier une indemnité.
+
+721.1
+- 11 -
+
+Section 6: Entretien des cours d’eau
+Art. 39
+Principes
+1
+Les cours d’eau et les ouvrages de protection contre les crues doivent être
+entretenus afin d’assurer le niveau de protection requis.
+2
+Servent à l'entretien des cours d’eau, toutes les mesures propres à maintenir
+la fonction des ouvrages de protection contre les crues et à assurer un écoulement dynamique et naturel, en tenant compte des exigences de sécurité et
+d’environnement.
+3
+L'entretien des cours d’eau comprend notamment:
+a) les travaux de curage et de nettoyage;
+b) l'entretien des rives, des berges et des chemins de service;
+c) les travaux de réfection de peu d'importance sur les ouvrages hydrauliques;
+d) les mesures simples de stabilisation du lit et des berges;
+e) la gestion de la végétation naturelle riveraine.
+4
+La charge des travaux nécessaires pour assurer la navigabilité sur les eaux
+concédées pour la navigation, comme l’enlèvement de matériaux flottants, est
+fixée selon la législation spéciale ou dans la concession.
+Art. 40
+Travaux d’entretien; exécution
+1
+Les travaux d'entretien peuvent être réalisés sans projet d'exécution sous
+réserve des autorisations spéciales nécessaires et des directives en vigueur.
+2
+Si une contribution de l'Etat est attendue, les travaux d'entretien doivent être
+annoncés préalablement par écrit au département.
+3
+Dans les 30 jours à compter de l'annonce des travaux d’entretien, le département autorise leur exécution:
+a) s’ils correspondent aux travaux d’entretien ordinaire des cours d’eau et aux
+directives en vigueur;
+b) s'ils sont conformes au plan d’aménagement des cours d’eau;
+c) s'ils respectent l’ordre de priorité établi par le canton d'entente avec les
+communes.
+
+Section 7: Cas particuliers
+Art. 41
+Mesures provisoires et cas de faible importance
+1
+Lorsque des déficits de sécurité sont constatés et que les conditions pour des
+mesures urgentes ne sont pas remplies, une procédure simplifiée peut être
+appliquée pour des mesures provisoires.
+2
+La priorité sera donnée aux mesures permettant de réduire le plus rapidement
+possible les dommages potentiels ou les risques existants. Par contre, les mesures dont l’influence sur la sécurité est secondaire sont soumises à la procédure ordinaire.
+3
+Les mesures décidées en procédure simplifiée ne doivent pas porter préjudice
+aux solutions définitives.
+4
+Les détails sont réglés dans l'ordonnance.
+5
+Le délai de l’enquête publique est de dix jours.
+
+721.1
+- 12 6
+
+Après l’adoption des mesures provisoires par le Conseil d’Etat, le requérant
+engage la procédure ordinaire des articles 25ss.
+7
+La procédure simplifiée peut également être appliquée pour les cas de faible
+importance.
+Art. 42
+Mesures urgentes
+1
+Les mesures urgentes propres à écarter un risque de dommage important et
+imminent ou à rétablir la sécurité par suite d’un événement qui s’est déjà produit ne nécessitent pas l'établissement d'un projet d’aménagement des cours
+d’eau.
+2
+L’autorité compétente ordonne les mesures urgentes et consulte dans la mesure du possible les organes cantonaux concernés.
+3
+Les mesures urgentes prises dont les effets dépassent le rétablissement de
+l’état antérieur sont soumises à l’approbation du Conseil d’Etat.
+Art. 43
+Contributions fédérales et réalisation
+1
+Le canton entreprend les démarches nécessaires à l’obtention des contributions fédérales aux aménagements de cours d’eau, octroyées sous forme de
+décisions ou dans le cadre de conventions-programmes.
+2
+La réalisation des mesures convenues avec la Confédération fait l’objet d’un
+programme de mise en œuvre.
+3
+Les modalités sont fixées dans l’ordonnance.
+
+Section 8: Financement
+Art. 44
+Aménagement
+1
+Pour les cours d’eau communaux, après déduction d’éventuelles contributions de tiers:
+a) le canton participe à l’aménagement des cours d’eau par une subvention
+comprise entre 65 pour cent et 85 pour cent des coûts reconnus. La subvention cantonale comprend les contributions reçues de la Confédération;
+b) la subvention cantonale dépend de la nature des aménagements et de leur
+intérêt pour les collectivités publiques concernées. Les conditions d’octroi
+des subventions, les critères visant à établir la priorité des projets et leur
+taux de subventionnement sont précisés dans l’ordonnance;
+c) le canton peut octroyer aux communes une subvention complémentaire
+extraordinaire de 10 pour cent au maximum pour des travaux qu'elles ne
+pourraient exécuter sans compromettre leur situation financière;
+d) la subvention cantonale peut être octroyée sous forme forfaitaire.
+2
+Pour les cours d’eau cantonaux, après déduction des participations de la
+Confédération et d’éventuelles contributions de tiers:
+a) les communes participent à l’aménagement des cours d’eau par une contribution de 20 pour cent des coûts restants reconnus, mais au maximum de 5
+pour cent des coûts totaux reconnus;
+b) le canton peut prendre à sa charge tout ou partie de la participation des
+communes si celle-ci compromet leur situation financière.
+
+721.1
+- 13 3
+
+La répartition des participations communales et des contributions de tiers
+s’effectue notamment sur la base des principes de bénéfice et de causalité. Les
+modalités sont fixées dans l’ordonnance.
+4
+Les frais d’aménagement des cours d’eau privés sont à la charge des propriétaires, sous réserve d’autres dispositions.
+Art. 45
+Participation
+Lorsque des travaux d'aménagement de cours d'eau communaux sont réalisés
+à proximité d'une route cantonale ou que cette dernière franchit le cours d'eau,
+le canton participe au coût des travaux dans la mesure de l'intérêt qu'il en retire.
+Art. 46
+Entretien
+1
+Après déduction d’éventuelles participations de tiers:
+a) le canton participe à l'entretien des cours d’eau communaux par une subvention de 30 pour cent à 50 pour cent en tenant compte de l’intérêt des
+collectivités publiques concernées; les modalités concernant le calcul du
+subventionnement sont fixées dans l’ordonnance;
+b) les communes participent à l'entretien des cours d’eau cantonaux sis sur
+leur territoire par une contribution de 30 pour cent.
+2
+La subvention cantonale peut être octroyée sous forme forfaitaire.
+3
+Les frais d’entretien des cours d’eau privés sont à la charge des propriétaires,
+sous réserve d’autres dispositions.
+Art. 47
+Etudes et travaux d'intérêt général
+1
+Les études à caractère général, notamment le plan sectoriel, les systèmes de
+mesures hydrométéorologiques, les systèmes de prévision et d’alarme, les
+recherches à caractère fondamental ou appliqué, sont à la charge du canton.
+2
+Après déduction d’éventuelles participations de tiers, les communes qui en
+retirent un intérêt particulier peuvent être appelées à participer aux frais jusqu’à concurrence de 20 pour cent.
+3
+Les mesures passives au sens de l'article 24 sont financées selon la législation spécifique.
+Art. 48
+Contribution de tiers
+1
+Le canton, les communes et les corporations de droit public peuvent percevoir des contributions des propriétaires fonciers et des bénéficiaires concernés
+pour l'aménagement, l'entretien, ainsi que les études et travaux d'intérêt général.
+2
+La loi concernant la perception des contributions des propriétaires fonciers
+aux frais d’équipement et aux frais d’autres ouvrages publics est applicable
+par analogie.
+Art. 49
+Indemnité pour mesures d’aménagement des cours d’eau
+1
+Une pleine indemnité est accordée lorsque des mesures d’aménagement des
+cours d’eau apportent au droit de propriété des restrictions équivalant à une
+expropriation.
+
+721.1
+- 14 2
+
+Une indemnité est accordée pour des dégâts supplémentaires provoqués par
+des mesures d’aménagement.
+3
+L’indemnité est à la charge des collectivités auxquelles incombent
+l’aménagement et l’entretien des cours d’eau.
+
+Section 9: Surveillance et police des eaux
+Art. 50
+Compétence, haute surveillance et surveillance
+1
+Le Conseil d'Etat exerce la haute surveillance sur l'ensemble des cours d’eau
+ainsi que sur la police des eaux.
+2
+Le département exerce au nom du Conseil d'Etat la surveillance sur l'aménagement et l’entretien des cours d’eau et sur la police des eaux, ainsi que la
+police des eaux sur le Rhône et le lac Léman.
+3
+La police des eaux sur les autres cours d’eau incombe aux communes.
+4
+Le département donne des conseils sur l'aménagement et l’entretien, sert
+d'intermédiaire entre les communes et assure la coordination lors de travaux
+urgents.
+Art. 51
+Contrôle des cours d’eau
+1
+L’autorité compétente au sens de l’article 6 contrôle l'état des cours d’eau,
+les travaux d'aménagement et d'entretien ainsi que le respect des dispositions
+légales en matière de police des eaux.
+2
+Le département, d’entente avec les communes concernées, inspecte périodiquement les cours d’eau.
+3
+Les communes riveraines annoncent au département les sources de danger
+relatives aux cours d’eau.
+Art. 52
+Exécution par substitution
+1
+Si les autorités compétentes ne remplissent pas leurs obligations en matière
+de cours d’eau, le Conseil d'Etat ordonne toutes les mesures nécessaires et leur
+fixe un délai convenable pour exécuter leurs tâches après les avoir entendues.
+2
+En cas d’inexécution dans le délai imparti, le Conseil d’Etat a notamment les
+compétences suivantes:
+a) il édicte au besoin un projet d’aménagement des cours d’eau conformément aux prescriptions de la présente loi;
+b) il fixe à l’autorité défaillante un nouveau délai pour l’exécution des travaux
+et la menace d’exécution par substitution en cas d’inexécution;
+c) il fait exécuter les travaux aux frais de l'autorité défaillante en cas d'inexécution de la décision dans le délai imparti. Les dispositions relatives à la
+répartition des frais sont applicables par analogie. L'autorité défaillante
+supporte les frais supplémentaires causés par la négligence dans l'obligation d'aménager les cours d’eau et par l'intervention relevant de l'obligation
+de surveillance.
+3
+En cas d’urgence, les mesures ordonnées sont immédiatement exécutoires.
+
+721.1
+- 15 Art. 53
+Mesures particulières de la police des eaux
+Il incombe en particulier aux autorités compétentes:
+a) de faire rétablir l'état conforme au droit lorsque des travaux de construction
+ont été réalisés illicitement, ou que des dispositions en matière d'aménagement et d’entretien des cours d’eau ou des conditions et charges n'ont
+pas été respectées;
+b) de veiller à la suppression des troubles causés à l'ordre public et provenant
+des cours d’eau mal entretenus;
+c) de dresser procès-verbal des infractions aux dispositions de la présente loi.
+Art. 54
+Procédure de remise en état des lieux
+1
+L'autorité de police des eaux ordonne l'arrêt des travaux et fixe un délai
+convenable pour la remise en état des lieux sous la menace d'une exécution
+par substitution lorsqu’il est procédé à des interventions illicites. L’ordre
+d’arrêt des travaux est immédiatement exécutoire.
+2
+La décision de remise en état des lieux doit contenir les éléments suivants:
+a) la détermination exacte de la mesure à prendre par l’obligé pour rétablir
+une situation conforme au droit;
+b) l’indication du délai d’exécution de la mesure ordonnée;
+c) la menace de l’exécution par substitution en cas de non-respect du délai
+fixé;
+d) le cas échéant, l’indication de la possibilité de présenter un nouveau projet.
+3
+La procédure suivante est applicable:
+a) la décision de rétablissement de l'état antérieur est suspendue lorsqu'un
+projet d'exécution est déposé dans les 30 jours dès sa notification.
+L’autorité peut prolonger ce délai pour de justes motifs. Une telle procédure de régularisation est exclue lorsque le projet a déjà fait l'objet d'une
+décision entrée en force;
+b) si le projet d'exécution est partiellement ou totalement approuvé, l'autorité
+de police des eaux adapte, si nécessaire, la décision de rétablissement de
+l'état antérieur et fixe, le cas échéant, un nouveau délai;
+c) en cas de refus de l'approbation ou lorsque la demande de régularisation est
+retirée, l'autorité de police des eaux fixe un nouveau délai convenable pour
+le rétablissement de l'état antérieur.
+4
+L'autorité de police des eaux exécute ou fait exécuter par un tiers, aux frais
+du responsable des interventions ou travaux illicites, les mesures de rétablissement de l'état antérieur ayant force exécutoire lorsque ces mesures n’ont pas
+été exécutées dans le délai imparti.
+
+Section 10: Dispositions diverses
+Art. 55
+Constructions dans l’emprise des cours d’eau
+Toute demande d’autorisation de construire portant sur une construction ou
+une installation sise dans l’emprise des cours d’eau doit faire l’objet d’un préavis motivé du service chargé des cours d’eau.
+
+721.1
+- 16 Art. 56
+Extraction de graviers dans les cours d’eau
+1
+Pour des motifs de sécurité et d'entretien, le Conseil d'Etat, ou le conseil municipal dans les limites fixées dans la loi sur les communes, peut délivrer une
+concession ou une autorisation d'extraction de graviers, pour autant que le
+bilan alluvionnaire naturel ne s'en trouve pas durablement perturbé et que les
+dispositions sur la protection des eaux ou la protection de la nature sont respectées. Il n'existe pas de droit à l'extraction de graviers. Les concessions
+communales doivent être approuvées par le Conseil d'Etat.
+2
+Les redevances perçues pour l'extraction de graviers dans le lac Léman et le
+Rhône sont fixées par le Conseil d’Etat; les communes fixent le montant pour
+les autres cours d’eau.
+3
+Si le bilan alluvionnaire risque d’être perturbé par l’extraction de graviers ou
+si des dispositions concernant la protection des eaux ou la protection de la
+nature sont violées, l'autorisation ou la concession peut être révoquée ou restreinte par l’autorité compétente.
+4
+A l'expiration de la concession ou de l'autorisation, le rétablissement doit être
+effectué selon le plan de remise en état. Le bénéficiaire de l'autorisation doit
+notamment évacuer à ses frais les installations d'extraction. En cas d'octroi
+d'une concession ou d'une autorisation, une sûreté peut être exigée pour garantir l'exécution du rétablissement par substitution.
+5
+Les détails sont réglés dans l’ordonnance.
+Art. 57
+Restrictions à la propriété des fonds riverains
+1
+Les riverains des cours d’eau doivent tolérer que les autorités ou des tiers
+pénètrent sur leurs fonds, y circulent ou les utilisent de toute autre manière
+pour exécuter des travaux d'aménagement ou d’entretien des cours d’eau, inspecter les constructions et installations et procéder à des contrôles.
+2
+Les intérêts des riverains doivent être pris en considération. Ceux-ci doivent
+être informés préalablement, cas d’urgence exceptés.
+3
+Si des dommages sont causés, les auteurs sont solidairement responsables.
+Art. 58
+Hypothèque légale directe
+Pour garantir les créances découlant de l'aménagement et de l’entretien des
+cours d’eau ainsi que toutes les autres mesures, l'Etat et les communes disposent d'une hypothèque légale directe, valable sans inscription au Registre foncier.
+Art. 59
+Voies de droit
+Les décisions prises en application de la présente loi sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives.
+Art. 60
+Actes punissables et sanctions pénales
+1
+Est puni par l'autorité compétente d'une amende de 1’000 à 100'000 francs:
+a) celui qui en tant que responsable (notamment concessionnaire, bénéficiaire
+d’une autorisation, responsable du projet, maître d'ouvrage, ingénieur, chef
+de chantier, entrepreneur) exécute ou fait exécuter des travaux sans être au
+bénéfice d'une approbation, concession ou autorisation en force, ne res-
+
+721.1
+- 17 pecte pas les conditions et charges liées à l’approbation, à la concession ou
+à l'autorisation octroyée, requiert une approbation, une concession ou une
+autorisation sur la base d’informations inexactes, ne se soumet pas à des
+ordres de police des eaux qui lui ont été adressés;
+b) celui qui ne satisfait pas à une obligation que la loi met à sa charge;
+c) celui qui contrevient de toute autre manière à la loi ou à ses dispositions
+d’exécution.
+2
+Dans les cas graves, notamment lorsqu’un projet d’exécution est réalisé malgré un refus d’approbation, lorsque des prescriptions ont été violées par cupidité ou lorsqu’il y a récidive, l'amende peut être portée à 200’000 francs. En
+outre les gains illicites sont confisqués conformément à l’article 59 du code
+pénal suisse.
+3
+Une amende de 10'000 francs au minimum est prononcée en sus à l’encontre
+de celui qui poursuit les travaux, continue l’exploitation ou utilise
+l’installation lorsqu’un ordre d’arrêt ou une interdiction lui a été signifié.
+4
+En cas d’inexécution d’une décision ordonnant la remise en état des lieux,
+des amendes plus élevées sont prononcées à l’échéance du délai accordé par
+l’autorité compétente qui fixe un nouveau délai, ce aussi longtemps que l’état
+illicite subsiste.
+5
+Dans les cas de peu de gravité, l’amende prévue à l’alinéa 1 peut être réduite.
+6
+Demeurent réservées les dispositions pénales plus sévères prévues par d'autres lois.
+Art. 61
+Prescription
+1
+Les infractions se prescrivent par cinq ans à compter de l'instant où elles sont
+reconnaissables. Les amendes se prescrivent dans le même délai à compter du
+moment où le prononcé devient exécutoire.
+2
+La prescription relative aux infractions est interrompue par tout acte d'instruction et la prescription relative aux peines par tout acte d'exécution.
+3
+La prescription absolue intervient après dix ans.
+4
+La prescription relative à la remise en état des lieux intervient après dix ans.
+La prescription absolue est de 30 ans dès l'achèvement des travaux.
+
+Section 11: Dispositions finales
+Art. 62
+Exécution
+1
+Les autorités compétentes prennent toutes les mesures relatives à l'application de la présente loi.
+2
+Le Conseil d'Etat édicte:
+a) une ordonnance sur l'aménagement des cours d’eau portant notamment sur
+les objets suivants: les cours d’eau assujettis, la délégation des tâches, le
+contenu du projet d’exécution, la répartition financière des projets, les critères de participation des communes, le subventionnement;
+b) toutes les autres dispositions nécessaires à l'exécution de la présente loi.
+
+721.1
+- 18 Art. 63
+Abrogation
+La présente loi abroge toutes les dispositions qui lui sont contraires et notamment la loi sur les cours d'eau du 6 juillet 1932.
+Art. 64
+Dispositions transitoires
+1
+Les projets d’exécution pour lesquels l’enquête publique a eu lieu avant l'entrée en vigueur de la présente loi sont adoptés et réalisés selon l'ancien droit.
+2
+Le critère de la force financière des communes pour le calcul du taux de subvention et pour la participation financière des communes est maintenu jusqu’à
+l’entrée en vigueur de la loi sur la péréquation financière.
+3
+La procédure relative aux zones de danger définie aux articles 16ss est applicable aux zones d’avalanches, de chutes de pierres, d’instabilités de terrain et
+aux autres zones de dangers naturels jusqu’à la mise en vigueur de la législation spéciale y relative.
+4
+L'élaboration et l'adoption du plan sectoriel des cours d'eau peuvent se faire
+par étapes. Le défaut temporaire de plan sectoriel n'empêche pas l'adoption de
+plans d'aménagement des cours d'eau, respectivement de projets d'exécution.
+Art. 65
+Disposition finale
+1
+La présente loi est soumise au référendum facultatif.
+2
+Le Conseil d'Etat fixe la date de son entrée en vigueur.1
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 15
+mars 2007.
+Le président du Grand Conseil: Albert Bétrisey
+Le chef du Service parlementaire: Claude Bumann
+1
+
+Entrée en vigueur le 1er janvier 2008
