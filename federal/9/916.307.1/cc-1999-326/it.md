@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Ordinanza del DFE del 10 giugno 1999 concernente la produzione e la messa in commercio di alimenti per animali, additivi per l'alimentazione animale, coadiuvanti per l'insilamento e alimenti dietetici (Ordinanza sul libro dei prodotti destinati all'alimentazione degli animali, OLAlA)"
 short: "OLAlA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di alimenti per animali, additivi per l’alimentazione
 animale, coadiuvanti per l’insilamento e alimenti dietetici
 (Ordinanza sul libro dei prodotti destinati all’alimentazione
 degli animali, OLAlA)
-del 10 giugno 1999 (Stato 12 dicembre 2006)
+del 10 giugno 1999 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 5 capoverso 3, 7 capoverso 2, 12 capoverso 5, 13 capoversi 3 e 4,
@@ -476,13 +476,12 @@ Prescrizioni concernenti la dichiarazione di materie prime
 e di alimenti semplici
 
 1 Per le materie prime e gli alimenti semplici, oltre alle indicazioni prescritte
-dall’articolo 22 dell’ordinanza del 26 maggio 199921 sugli alimenti per animali,
+dall’articolo 22 dell’ordinanza del 26 maggio 1999 sugli alimenti per animali,
 sull’imballaggio o sull’etichetta su di esso apposta, rispettivamente sui documenti di
 accompagnamento oppure sulla fattura in caso di forniture sfuse, devono essere
 riportate le seguenti indicazioni:
 
 20
-21
 
 a.
 
@@ -492,9 +491,9 @@ eventuale trattamento come «schiacciato», «macinato», «spezzato», «pressa
 b
 
 i tenori dei componenti menzionati nell’allegato 1 colonna 5;
+
 Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4313).
-RS 916.307
 
 7
 
@@ -556,7 +555,7 @@ h.
 i tenori in altri componenti, nella misura in cui possano venir accertati con
 metodi ufficialmente riconosciuti.
 
-4 ...22
+4 ...21
 5 Se prodotti menzionati nell’allegato 1 sono utilizzati come denaturanti o leganti di
 
 alimenti semplici, devono essere fornite le seguenti indicazioni:
@@ -574,11 +573,10 @@ Prescrizioni concernenti la dichiarazione di alimenti composti
 
 1 Per gli alimenti composti, oltre alle indicazioni prescritte dall’articolo 22 dell’ordi-
 
-nanza del 26 maggio 199923 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di esso apposta, rispettivamente sui documenti di accompagnamento in
+nanza del 26 maggio 1999 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di esso apposta, rispettivamente sui documenti di accompagnamento in
 caso di forniture sfuse, devono essere riportate le seguenti indicazioni:
 
-22
-23
+21
 
 8
 
@@ -592,13 +590,12 @@ le istruzioni per l’uso che indichino la destinazione esatta dell’alimento
 composto e ne consentano un’adeguata utilizzazione;
 
 Abrogato dal n. I dell’O del DFE del 17 ott. 2002 (RU 2002 4313).
-RS 916.307
 
 Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
 
 916.307.1
 
-c.24 l’enumerazione di tutte le materie prime utilizzate con indicazione, in ordine
+c.22 l’enumerazione di tutte le materie prime utilizzate con indicazione, in ordine
 decrescente, delle percentuali rispetto al peso;
 d.
 
@@ -629,7 +626,7 @@ i.
 
 l’indicazione degli additivi secondo l’articolo 24;
 
-j.25
+j.23
 
 il numero d’omologazione o di registrazione rilasciato al produttore o
 all’intermediario giusta l’articolo 20c capoverso 4 dell’ordinanza del
@@ -661,8 +658,8 @@ il nome e l’indirizzo del cliente per il quale è stato fabbricato questo alim
 gli alimenti composti, oltre alle indicazioni prescritte, sull’imballaggio o
 sull’etichetta su di esso apposta, rispettivamente sul documento di accompagnamento in caso di forniture sfuse, possono essere aggiunte soltanto le seguenti indicazioni:
 
-24
-25
+22
+23
 
 a.
 
@@ -740,7 +737,7 @@ denominazione specifica. La denominazione specifica deve corrispondere alla natu
 della caratterizzazione vengono utilizzate delle categorie, le materie prime che
 determinano le caratteristiche di un alimento per animali possono essere evidenziate
 con l’indicazione di una denominazione specifica, a condizione che siano indicate le
-percentuali rispetto al peso.26
+percentuali rispetto al peso.24
 7 Le indicazioni diverse da quelle menzionate nei capoversi 1 e 4 devono essere
 
 chiaramente separate da queste ultime. Tali indicazioni:
@@ -757,10 +754,10 @@ c.
 
 devono riferirsi a fattori oggettivi e misurabili che possono venir comprovati.
 
-8 ...27
+8 ...25
 
-26
-27
+24
+25
 
 10
 
@@ -784,12 +781,11 @@ Prescrizioni concernenti la dichiarazione di additivi
 
 1 Per gli additivi, oltre alle indicazioni prescritte dall’articolo 22 dell’ordinanza del
 
-26 maggio 199928 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di
+26 maggio 1999 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di
 esso apposta, rispettivamente sul documento di accompagnamento in caso di forniture sfuse, devono essere riportate le seguenti indicazioni:
 
-28
-29
-30
+26
+27
 
 a.
 
@@ -808,19 +804,23 @@ nonché gli additivi per la prevenzione della coccidiosi e della istomoniasi:
 1. il nome e l’indirizzo del fabbricante qualora questi non sia responsabile
 della messa in commercio;
 2. il tenore in principi attivi; per gli enzimi e i loro preparati: le unità di
-attività29 per grammo o per millilitro; per i microorganismi: il numero
+attività26 per grammo o per millilitro; per i microorganismi: il numero
 di unità formanti colonie (CFU) per grammo o per millilitro;
 3. la data limite di garanzia del tenore o la durata di conservazione a decorrere dalla data di fabbricazione; per gli enzimi e i loro preparati nonché per i microorganismi: inoltre, la temperatura d’immagazzinamento
 e la stabilità alla granulazione;
 4. il numero di riferimento della partita e la data di fabbricazione;
-5.30 per gli additivi per la prevenzione della coccidiosi e della istomoniasi:
+5.27 per gli additivi per la prevenzione della coccidiosi e della istomoniasi:
 la menzione «riservato esclusivamente ai produttori riconosciuti di
 premiscele»; per gli enzimi e i loro preparati nonché per i microorganismi e i loro preparati: «riservato esclusivamente ai produttori riconosciuti o registrati di alimenti composti per animali»;
 6. le istruzioni per l’uso;
 7. le raccomandazioni relative alla sicurezza d’impiego qualora siano previste raccomandazioni simili nella lista degli additivi autorizzati nella
 colonna «altre disposizioni»;
 
-RS 916.307
+d.
+
+inoltre per le vitamine, le provitamine e le sostanze con effetto analogo,
+descritte chiaramente dal profilo chimico:
+
 Unità di attività espressa in µmol di sostanza liberata per minuto e per grammo di
 preparato enzimatico.
 Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
@@ -832,23 +832,22 @@ Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° 
 
 Agricoltura
 
-d.
+1.
 
-inoltre per le vitamine, le provitamine e le sostanze con effetto analogo,
-descritte chiaramente dal profilo chimico:
-1. il tenore in principi attivi (per la vitamina E: il tenore in alfa-tocoferilacetato);
-2. la data limite della garanzia del tenore o la durata di conservazione a
+il tenore in principi attivi (per la vitamina E: il tenore in alfa-tocoferilacetato);
+la data limite della garanzia del tenore o la durata di conservazione a
 decorrere dalla data di fabbricazione;
 
+2.
 e.
 
 inoltre per gli oligoelementi, le sostanze coloranti, compresi i pigmenti, le
 sostanze conservanti e gli altri additivi: il tenore in principio attivo;
 
-f.31 inoltre per le vitamine A e D nonché per gli oligoelementi rame e selenio: la
+f.28 inoltre per le vitamine A e D nonché per gli oligoelementi rame e selenio: la
 menzione «riservato esclusivamente ai produttori riconosciuti di premiscele
 per alimenti composti per animali»;
-g.32 inoltre per le vitamine – escluse la A e la D –, le provitamine e le sostanze
+g.29 inoltre per le vitamine – escluse la A e la D –, le provitamine e le sostanze
 con effetti analoghi, chimicamente definite in modo inequivocabile, gli oligoelementi – esclusi rame e selenio –, gli antiossidanti, i carotenoidi e le
 xantofille nonché altri additivi con un tenore massimo o altre restrizioni: la
 menzione «riservato esclusivamente ai produttori riconosciuti o registrati di
@@ -888,35 +887,36 @@ Prescrizioni concernenti la dichiarazione di additivi nelle premiscele
 1 Per
 
 la messa in commercio di premiscele, oltre alle indicazioni prescritte
-dall’articolo 22 dell’ordinanza del 26 maggio 199933 sugli alimenti per animali,
+dall’articolo 22 dell’ordinanza del 26 maggio 1999 sugli alimenti per animali,
 sull’imballaggio o sull’etichetta su di esso apposta, rispettivamente sui documenti di
 accompagnamento in caso di forniture sfuse, devono essere riportate le seguenti indicazioni:
-a.
-31
-32
-33
+
+28
+29
 
 12
 
+a.
+
 la denominazione «premiscela»;
-Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4313).
-Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4313).
-RS 916.307
-
-Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
-
-916.307.1
 
 b.
 
 il nome specifico degli additivi; per gli enzimi: il nome specifico del (dei)
 componente(i) attivo(i) secondo la rispettiva attività enzimatica nonché il
+
+Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4313).
+Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4313).
+
+Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
+
+916.307.1
+
 numero o i numeri di identificazione secondo l’International Union of Biochemistry; per i microorganismi: l’indicazione del ceppo o dei ceppi secondo
 i codici internazionali di nomenclatura riconosciuti e il numero di deposito
 di ciascun ceppo;
-
 c.
 
 la(e) specie animale(i) o la(e) categoria(e) di animali alla(e) quale(i) è destinata la premiscela;
@@ -938,32 +938,32 @@ il peso netto, per le premiscele liquide il peso netto o il volume netto;
 g.
 
 il tenore globale in principi attivi; per gli oligoelementi il tenore in elementi,
-per la vitamina E il tenore in alfa-tocoferilacetato, per gli enzimi e i loro preparati: le unità di attività34 per grammo o per millilitro (è pure autorizzata
+per la vitamina E il tenore in alfa-tocoferilacetato, per gli enzimi e i loro preparati: le unità di attività30 per grammo o per millilitro (è pure autorizzata
 l’indicazione supplementare di mg/kg o ml/l nonché del nome del marchio),
 per i microorganismi e i loro preparati: il numero CFU per grammo o per
 millilitro (è pure autorizzata l’indicazione supplementare di mg/kg o ml/l
 nonché del nome del marchio);
 
-h.35 la menzione «riservato esclusivamente ai produttori riconosciuti di alimenti
+h.31 la menzione «riservato esclusivamente ai produttori riconosciuti di alimenti
 composti per animali» per le premiscele contenenti additivi per la prevenzione della coccidiosi e della istomoniasi;
-hbis.36 la menzione «riservato esclusivamente ai produttori riconosciuti o registrati
+hbis.32 la menzione «riservato esclusivamente ai produttori riconosciuti o registrati
 di alimenti composti per animali» per le premiscele, carotenoidi e xantofille,
 vitamine, provitamine e sostanze con effetto analogo, oligoelementi, microorganismi, enzimi, antiossidanti e altri additivi con un tenore massimo o
 altre restrizioni;
-i.37 la menzione «destinato esclusivamente alla fabbricazione di alimenti per
+i.33 la menzione «destinato esclusivamente alla fabbricazione di alimenti per
 animali» per le premiscele contenenti esclusivamente additivi non menzionati alle lettere h o hbis;
 j.
 
-34
-35
-36
-37
+30
+31
+32
+33
 
 inoltre, per le premiscele contenenti enzimi e i loro preparati, microorganismi e i loro preparati o additivi per la prevenzione della coccidiosi e della
 istomoniasi:
 1. il nome e l’indirizzo del fabbricante qualora questi non sia responsabile
 della messa in commercio;
-Unità di attività espressa in µmol di sostanza liberata per minuto e per grammo di preparato enzimatico.
+2. la data limite di garanzia del tenore o la durata di conservazione a decorrere dalla data di fabbricazione; per gli enzimi e i loro preparati nonUnità di attività espressa in µmol di sostanza liberata per minuto e per grammo di preparato enzimatico.
 Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4313).
 Introdotto dal n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° gen. 2003
@@ -977,11 +977,8 @@ Nuovo testo giusta il n. I dell’O del DFE del 17 ott. 2002, in vigore dal 1° 
 
 Agricoltura
 
-2.
-
-la data limite di garanzia del tenore o la durata di conservazione a decorrere dalla data di fabbricazione; per gli enzimi e i loro preparati nonché per i microorganismi: inoltre la temperatura d’immagazzinamento e
+ché per i microorganismi: inoltre la temperatura d’immagazzinamento e
 la stabilità alla granulazione;
-
 k.
 
 per le vitamine, le provitamine e le sostanze con effetto analogo: la data
@@ -1016,11 +1013,10 @@ composti nonché nelle materie prime e negli alimenti semplici
 1 Per le materie prime, gli alimenti semplici e gli alimenti composti contenenti addi-
 
 tivi, oltre alle indicazioni prescritte dall’articolo 22 dell’ordinanza del 26 maggio
-199938 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di esso apposta, rispettivamente sui documenti di accompagnamento in caso di forniture sfuse,
-devono essere riportate le seguenti indicazioni:
+1999 sugli alimenti per animali, sull’imballaggio o sull’etichetta su di esso apposta,
+rispettivamente sui documenti di accompagnamento in caso di forniture sfuse, devono essere riportate le seguenti indicazioni:
 
-38
-39
+34
 
 14
 
@@ -1041,9 +1037,9 @@ secondo i codici internazionali di nomenclatura riconosciuti e il numero
 di deposito di ciascun ceppo;
 2. per gli enzimi e i microorganismi: in alternativa a quanto previsto nella
 cifra 1 è possibile indicare come designazione il nome del marchio;
-3. il tenore in principi attivi; per la vitamina E il tenore in alfa-tocoferilacetato, per gli enzimi: le unità di attività39 (o mg) per chilogrammo o
+3. il tenore in principi attivi; per la vitamina E il tenore in alfa-tocoferilacetato, per gli enzimi: le unità di attività34 (o mg) per chilogrammo o
+per litro; per i microorganismi: il numero di CFU (o mg) per chilogrammo o per litro;
 
-RS 916.307
 Unità di attività espressa in μmol di sostanza liberata per minuto e per grammo
 di preparato enzimatico.
 
@@ -1053,7 +1049,6 @@ Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
 
 916.307.1
 
-per litro; per i microorganismi: il numero di CFU (o mg) per chilogrammo o per litro;
 la data limite di garanzia del tenore o la durata di conservazione a
 decorrere dalla data di fabbricazione;
 
@@ -1099,9 +1094,11 @@ degli antiossidanti, dei conservanti o dei coloranti, pigmenti compresi, condizi
 in imballaggi di peso pari o inferiore a 10 chilogrammi, anziché il nome specifico
 dell’additivo l’imballaggio può recare l’indicazione «conservato con», «con conservante», «colorato con», «con colorante» o «con antiossidante» seguita dalle parole
 «additivi CE», a condizione che sull’imballaggio sia indicato un numero di riferimento che consenta l’identificazione dell’alimento e che, su richiesta, il fabbricante
-comunichi il nome specifico dell’additivo o degli additivi utilizzati.40
+comunichi il nome specifico dell’additivo o degli additivi utilizzati.35
+6 I tenori in additivi devono essere indicati, se non prescritto altrimenti, in mg/kg di
+alimento, riferiti alla sostanza originale. Per le vitamine, le provitamine e altre
 
-40
+35
 
 Introdotto dal n. I dell’O del DFE del 15 dic. 2003 (RU 2003 5467).
 
@@ -1111,15 +1108,13 @@ Introdotto dal n. I dell’O del DFE del 15 dic. 2003 (RU 2003 5467).
 
 Agricoltura
 
-6 I tenori in additivi devono essere indicati, se non prescritto altrimenti, in mg/kg di
-alimento, riferiti alla sostanza originale. Per le vitamine, le provitamine e altre
 sostanze con un effetto analogo è ammessa anche l’indicazione in unità internazionali (UI/kg) oppure in μg/kg.
 7 Se il tenore in additivi di un alimento complementare supera quello permesso per
 
 un alimento completo, deve venir indicata la quantità massima di alimento complementare che può essere somministrata per animale e per giorno.
 8 Le indicazioni sui tenori in additivi negli alimenti per animali si riferiscono, laddo-
 
-ve non altrimenti prescritto, soltanto alle quantità aggiunte.41 L’articolo 9 capoverso
+ve non altrimenti prescritto, soltanto alle quantità aggiunte.36 L’articolo 9 capoverso
 2 deve tuttavia essere preso in considerazione.
 Art. 25
 
@@ -1132,7 +1127,7 @@ sacchi, iscrizioni sull’imballaggio, prospetti, inserzioni, ecc.), recare le s
 indicazioni:
 a.
 
-la descrizione esatta dell’effetto giusta l’articolo 12 capoverso 2 dell’ordinanza del 26 maggio 199942 sugli alimenti per animali;
+la descrizione esatta dell’effetto giusta l’articolo 12 capoverso 2 dell’ordinanza del 26 maggio 1999 sugli alimenti per animali;
 
 b.
 
@@ -1165,8 +1160,7 @@ applicabili per gli alimenti composti (art. 20).
 tivamente sui documenti di accompagnamento in caso di forniture sfuse, vanno
 aggiunte le seguenti indicazioni:
 
-41
-42
+36
 
 16
 
@@ -1182,13 +1176,6 @@ c.
 
 le caratteristiche essenziali dell’alimento per animali dal profilo della fisiologia alimentare;
 
-Nuovo testo giusta il n. I dell’O del DFE del 15 dic. 2003 (RU 2003 5467).
-RS 916.307
-
-Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
-
-916.307.1
-
 d.
 
 le indicazioni prescritte nell’autorizzazione che si riferiscono allo scopo
@@ -1197,6 +1184,11 @@ nutrizionale speciale;
 e.
 
 la durata di utilizzazione raccomandata per questo alimento per animali.
+Nuovo testo giusta il n. I dell’O del DFE del 15 dic. 2003 (RU 2003 5467).
+
+Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
+
+916.307.1
 
 3 Ferme restando le disposizioni dell’articolo 20 capoverso 7 lettera b nella designa-
 
@@ -1215,33 +1207,39 @@ analitico(i) dev’essere dichiarato.
 compagnia la dichiarazione delle materie prime può essere fornita raggruppando più
 materie prime in categorie, anche se la dichiarazione di talune materie prime con il
 loro nome specifico è richiesta per giustificare le caratteristiche nutrizionali
-dell’alimento.43
+dell’alimento.37
 
-Capitolo 4:44 Produzione e messa in commercio di alimenti per animali
+Capitolo 4:38 Produzione e messa in commercio di alimenti per animali
 Art. 27
 
 Esigenze per le aziende che producono e mettono in commercio
-alimenti per animali45
+alimenti per animali39
 
 L’allegato 11 fissa le esigenze che devono soddisfare le aziende che producono ai
 fini della messa in commercio e mettono in commercio alimenti per animali. Tali
 esigenze si applicano altresì alla produzione di alimenti composti in un’azienda
 agricola in vista del loro utilizzo all’interno di quest’ultima qualora vengano utilizzati additivi o premiscele di additivi per la preparazione di miscele, ad eccezione
 delle operazioni d’insilamento.
-Art. 27a46
+Art. 27a40
 
 Notifica dell’uso di determinati additivi
 
 All’atto della notifica giusta l’articolo 20 capoverso 2 dell’ordinanza sugli alimenti
 per animali, deve essere indicato l’uso dei seguenti additivi:
+
+37
+38
+39
+40
+
 a.
 
-43
-44
-45
-46
-
 additivi usati in un alimento composto per i quali è fissato un tenore massimo nell’allegato 2;
+
+b.
+
+premiscele contenenti vitamine e/o oligoelementi per i quali è fissato un
+tenore massimo nell’allegato 2.
 
 Nuovo testo giusta il n. I dell’O del DFE del 26 gen. 2005, in vigore dal 1° mar. 2005
 (RU 2005 981).
@@ -1255,20 +1253,16 @@ Introdotto dal n. I dell’O del DFE del 2 nov. 2005, in vigore dal 1° gen. 200
 17
 
 916.307.1
-b.
 
 Agricoltura
 
-premiscele contenenti vitamine e/o oligoelementi per i quali è fissato un
-tenore massimo nell’allegato 2.
-
-Capitolo 4a: Trasporto di alimenti per animali da reddito47
-Art. 2848
+Capitolo 4a: Trasporto di alimenti per animali da reddito41
+Art. 2842
 Gli alimenti destinati agli animali da reddito non imballati non devono essere trasportati in mezzi di trasporto e contenitori impiegati per il trasporto di:
 a.
 
 rifiuti di origine animale ad alto rischio giusta l’articolo 3 capoverso 6
-dell’ordinanza del 3 febbraio 199349 concernente l’eliminazione dei rifiuti di
+dell’ordinanza del 3 febbraio 199343 concernente l’eliminazione dei rifiuti di
 origine animale;
 
 b.
@@ -1295,14 +1289,19 @@ Art. 31
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° marzo 199550 sul libro dei prodotti destinati all’alimentazione
+L’ordinanza del 1° marzo 199544 sul libro dei prodotti destinati all’alimentazione
 degli animali è abrogata.
+Art. 32
 
-47
-48
-49
+Entrata in vigore
 
-50
+La presente ordinanza entra in vigore il 1° luglio 1999.
+
+41
+42
+43
+
+44
 
 18
 
@@ -1317,40 +1316,11 @@ concernente l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22
 
 Libro dei prodotti destinati all’alimentazione degli animali - OLAlA
 
-Art. 32
-
 916.307.1
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 1999.
-
-Disposizioni finali della modifica del 15 dicembre 200351
-1 Gli alimenti per animali possono essere fabbricati secondo il diritto previgente fino
-
-al 30 giugno 2004.
-2 Gli alimenti per animali che sono stati fabbricati secondo il diritto previgente entro
-
-la scadenza del termine transitorio, possono essere importati o messi in commercio
-fino allo spirare della data di scadenza.
-3 Nel caso degli alimenti composti, sull’imballaggio o sull’etichetta su di esso appo-
-
-sta, rispettivamente sul documento di accompagnamento in caso di forniture sfuse,
-fino al 31 dicembre 2004 anziché le indicazioni di cui all’articolo 20 capoverso 1
-lettera c52 possono essere enumerate tutte le materie prime utilizzate con indicazione, in ordine decrescente, delle percentuali rispetto al peso. Le materie prime la cui
-quota nell’alimento composto è inferiore all’1 per cento (88 % MS) non devono
-essere enumerate.
-
-Disposizioni finali della modifica del 26 gennaio 200553
-1 Determinati prodotti giusta la parte 2 dell’allegato 254 possono essere caratterizzati
-
-in virtù del diritto previgente fino al 31 dicembre 2005.
-2 Gli alimenti per animali che sono stati fabbricati ai sensi del diritto previgente
-
-possono essere importati o messi in commercio fino allo scadere della data minima
-di conservabilità.
-
-Disposizioni transitorie della modifica del 2 novembre 200655
+Disposizioni finali della modifica del 15 dicembre 200345
+Disposizioni finali della modifica del 26 gennaio 200546
+Disposizioni transitorie della modifica del 2 novembre 200647
 1 Gli alimenti per animali che sono stati fabbricati secondo il diritto previgente
 possono essere importati o messi in commercio fino alla data di scadenza.
 2 Gli additivi «Fosfato di L-lisina e relativi prodotti derivati dalla fermentazione»,
@@ -1358,16 +1328,14 @@ possono essere importati o messi in commercio fino alla data di scadenza.
 «N-idrossimetilbiidrato di calcio di DL-metionina» e «DL-triptofano» possono
 essere messi in commercio fino al 1° aprile 2007.
 
-51
-52
-53
-54
-55
+45
+46
+47
 
-RU 2003 5467
-Questa disposizione ha attualmente un nuovo testo.
-RU 2005 981
-Questa disposizione ha attualmente un nuovo testo.
+RU 2003 5467. Abrogate dal n. V 21 dell'O del 22 ago. 2007 concernente l'aggiornamento
+formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+RU 2005 981. Abrogate dal n. V 21 dell'O del 22 ago. 2007 concernente l'aggiornamento
+formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RU 2006 5213
 
 19
@@ -1376,7 +1344,7 @@ RU 2006 5213
 
 Agricoltura
 
-Allegati1–1156
+Allegati1–1148
 Allegato 1:
 
 Lista delle materie prime e degli alimenti semplici omologati
@@ -1422,7 +1390,7 @@ alimenti per animali
 Allegato 11: Esigenze poste alle aziende che producono e mettono in commercio
 alimenti per animali
 
-56
+48
 
 20
 

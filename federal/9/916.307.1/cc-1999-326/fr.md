@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Ordonnance du DFE du 10 juin 1999 sur la production et la mise en circulation des aliments pour animaux, des additifs destinés à l'alimentation animale, des agents d'ensilage et des aliments diététiques pour animaux (Ordonnance sur le Livre des aliments pour animaux, OLAlA)"
 short: "OLAlA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ sur la production et la mise en circulation des aliments pour animaux,
 des additifs destinés à l’alimentation animale, des agents d’ensilage et
 des aliments diététiques pour animaux
 (Ordonnance sur le Livre des aliments pour animaux, OLAlA)
-du 10 juin 1999 (Etat le 12 décembre 2006)
+du 10 juin 1999 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
 vu les art. 5, al. 3, 7, al. 2, 12, al. 5, 13, al. 3 et 4, 14, al. 2 et 3, 17, al. 4, 20, al. 2,
@@ -1332,30 +1332,8 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 1999.
 
 Dispositions finales de la modification du 15 décembre 200342
-1 Les
-
-aliments pour animaux peuvent encore être fabriqués selon l’ancien droit
-jusqu’au 30 juin 2004.
-
-2 Les aliments pour animaux qui ont été fabriqués selon l’ancien droit jusqu’à la fin
-
-de la période de transition peuvent encore être importés ou mis en circulation jusqu’à la date limite de consommation.
-3 Jusqu’au 31 décembre 2004, il est possible, pour les aliments composés, d’indiquer
-
-sur l’emballage, sur une étiquette fixée à celui-ci ou, lors de livraisons en vrac, sur
-les documents d’accompagnement, toutes les matières premières dans l’ordre décroissant de leur importance pondérale au lieu des données mentionnées à l’art. 20,
-al. 1, let. c43. Il n’est pas nécessaire de mentionner les matières premières contenues
-à raison de moins de 1 % de l’aliment composé (88 % MS).
-
-Dispositions finales de la modification du 26 janvier 200544
-1 Certains produits visés à l’annexe 245, partie 2, peuvent être désignés selon le droit
-
-actuel jusqu’au 31 décembre 2005.
-2 Les aliments pour animaux qui ont été fabriqués selon le droit actuel peuvent être
-
-importés ou mis en circulation jusqu’à la date limite de consommation.
-
-Dispositions transitoires de la modification du 2 novembre 200646
+Dispositions finales de la modification du 26 janvier 200543
+Dispositions transitoires de la modification du 2 novembre 200644
 1 Les aliments pour animaux qui ont été fabriqués selon les règles du droit actuel
 
 peuvent être importés ou mis en circulation jusqu’à la date limite de consommation.
@@ -1366,13 +1344,11 @@ peuvent être importés ou mis en circulation jusqu’à la date limite de conso
 42
 43
 44
-45
-46
 
-RO 2003 5467
-Cette disposition a actuellement une nouvelle teneur.
-RO 2005 981
-Cette annexe a actuellement une nouvelle teneur.
+RO 2003 5467. Abrogées par le ch. V 21 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2005 981. Abrogées par le ch. V 21 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2006 5213
 
 19
@@ -1381,7 +1357,7 @@ RO 2006 5213
 
 Agriculture
 
-Annexes 1 à 11 47
+Annexes 1 à 11 45
 Annexe 1:
 
 Liste des matières premières et des aliments simples homologués
@@ -1432,7 +1408,7 @@ Annexe 11:
 
 Conditions requises pour l’agrément des producteurs d’aliments
 
-47
+45
 
 20
 
