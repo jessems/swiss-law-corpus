@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)
-du 19 octobre 1993 (Etat le 7 novembre 2006)
+du 19 octobre 1993 (Etat le 1er janvier 2008)
 
 Le Département fédéral des finances,
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
@@ -27,7 +27,7 @@ sur la délégation d’attributions au Département des finances en matière
 d’impôt fédéral direct,
 arrête:
 
-Section 1:
+Section 1
 Personnes physiques domiciliées ou en séjour en Suisse au regard
 du droit fiscal
 Art. 1
@@ -81,8 +81,9 @@ Impôts
 
 Réglementation des questions spéciales
 
-D’entente avec les cantons, l’Administration fédérale des contributions règle le détail du calcul et de l’application des barèmes ainsi que du prélèvement de l’impôt à
-la source dans les cas spéciaux. Elle règle en particulier:
+D’entente avec les cantons, l’Administration fédérale des contributions règle le
+détail du calcul et de l’application des barèmes ainsi que du prélèvement de l’impôt
+à la source dans les cas spéciaux. Elle règle en particulier:
 a.
 
 la structure et l’étendue des barèmes ainsi que leur intégration dans les barèmes cantonaux;
@@ -98,9 +99,10 @@ la fixation du revenu global pour les époux (art. 86, al. 2, LIFD);
 
 d.
 
-le procédé pour le 13e mois de salaire, les gratifications, le revenu d’une activité à temps partiel ou accessoire, le travail à domicile, etc., situations dans
-lesquelles des taux proportionnels peuvent être appliqués en dérogation à
-l’art. 1, al. 3;
+le procédé pour le 13e mois de salaire, les gratifications, le revenu d’une
+activité à temps partiel ou accessoire, le travail à domicile, etc., situations
+dans lesquelles des taux proportionnels peuvent être appliqués en dérogation
+à l’art. 1, al. 3;
 
 e.
 
@@ -111,10 +113,9 @@ Art. 3
 
 Revenus acquis en compensation
 
-1 Sont soumis à l’impôt à la source selon l’art. 84, al. 2, LIFD, tous les revenus ac-
+1 Sont soumis à l’impôt à la source selon l’art. 84, al. 2, LIFD, tous les revenus
 
-quis en compensation du revenu de l’activité lucrative résultant du rapport de travail,
-ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents, de
+acquis en compensation du revenu de l’activité lucrative résultant du rapport de travail, ainsi que ceux provenant de l’assurance-maladie, de l’assurance-accidents, de
 l’assurance-invalidité et de l’assurance-chômage. En font partie notamment les allocations journalières, les indemnités, les rentes partielles et les prestations en capital
 en tenant lieu.
 2 Sont ainsi imposés à la source sur la base du barème correspondant en vertu de
@@ -122,7 +123,8 @@ en tenant lieu.
 l’art. 1, al. 1:
 a.
 
-les indemnités en capital remplaçant des prestations périodiques, compte tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
+les indemnités en capital remplaçant des prestations périodiques, compte
+tenu des revenus de l’activité lucrative, au taux qui serait applicable si une
 rente annuelle était versée au lieu de la prestation unique;
 
 b.
@@ -137,20 +139,19 @@ les allocations journalières et les autres revenus acquis en compensation vers�
 
 versés par l’assureur et ne sont pas calculés sur la base du salaire assuré ou qui peuvent être attribués en supplément d’un éventuel revenu de l’activité lucrative sont
 imposés à la source au taux établi selon le ch. 1 de l’appendice.
-
-2
-
-Imposition à la source
-
 Art. 4
-
-642.118.2
 
 Taxation ordinaire ultérieure
 
 1 Si le revenu brut soumis à l’impôt à la source excède par année civile le montant
 
 figurant au ch. 2 de l’appendice, une taxation ordinaire selon l’art. 90, al. 2, LIFD est
+2
+
+Imposition à la source
+
+642.118.2
+
 faite ultérieurement pour cette année et les années suivantes jusqu’à la fin de
 l’assujettissement à l’impôt à la source, avec imputation sans intérêt des impôts perçus à la source. Cette règle reste applicable même lorsque la limite précitée n’est
 plus atteinte temporairement ou durablement.
@@ -172,9 +173,7 @@ b.
 dès le début du mois suivant son mariage avec une personne de nationalité
 suisse ou titulaire d’un permis d’établissement.
 
-2 Le travailleur de nationalité étrangère qui n’est pas titulaire d’un permis d’éta-
-
-blissement est soumis à l’impôt à la source dès le début du mois suivant sa séparation de fait ou de corps ou son divorce d’un conjoint de nationalité suisse ou titulaire
+2 Le travailleur de nationalité étrangère qui n’est pas titulaire d’un permis d’établissement est soumis à l’impôt à la source dès le début du mois suivant sa séparation de fait ou de corps ou son divorce d’un conjoint de nationalité suisse ou titulaire
 d’un permis d’établissement.
 3 Si, au cours de la même période fiscale, un revenu est d’abord imposé à la source
 
@@ -188,7 +187,7 @@ Le contribuable qui reçoit des rémunérations d’un débiteur à l’étrange
 selon la procédure ordinaire dans la mesure où ces rémunérations ne sont pas prises
 en charge par une succursale ou un établissement stable en Suisse.
 
-Section 2:
+Section 2
 Personnes physiques et morales sans domicile ni séjour en Suisse
 au regard du droit fiscal
 Art. 7
@@ -199,6 +198,9 @@ Artistes, sportifs et conférenciers
 
 déduction faite des frais d’acquisition du revenu directement liés à la manifestation
 (al. 3), divisés par le nombre de jours de représentations et de répétitions.
+2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
+le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
+
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
@@ -210,12 +212,10 @@ le 1er janv. 2001 (RO 2001 1055).
 
 Impôts
 
-2 Pour les groupes, on calcule la recette journalière moyenne par personne pour fixer
-
-le taux de l’impôt si la part de chaque membre n’est pas connue ou difficile à déterminer.
 3 Pour la déduction des frais d’acquisition du revenu, un montant forfaitaire de
 
-20 pour cent des revenus bruts est admis. La justification de frais plus élevés demeure réservée.
+20 pour cent des revenus bruts est admis. La justification de frais plus élevés
+demeure réservée.
 4 Les prestations en nature sont généralement évaluées selon les normes en vigueur
 
 pour l’assurance-vieillesse et survivants fédérale.
@@ -223,7 +223,8 @@ Art. 8
 
 Administrateurs
 
-Les revenus imposables sont les revenus bruts, y compris toutes les allocations et revenus accessoires. En font également partie les indemnités qui ne sont pas versées
+Les revenus imposables sont les revenus bruts, y compris toutes les allocations et
+revenus accessoires. En font également partie les indemnités qui ne sont pas versées
 directement au contribuable, mais qui reviennent à des tiers (art. 5, al. 2, LIFD).
 Art. 9
 
@@ -255,9 +256,6 @@ source, conformément au ch. 3 de l’appendice.
 2 L’impôt à la source prélevé sera remboursé sans intérêt lorsque le bénéficiaire de la
 
 prestation en capital:
-
-4
-
 a.
 
 en fait la demande dans les trois ans depuis l’échéance de la prestation, et
@@ -267,17 +265,24 @@ b.
 joint à sa demande une attestation de l’autorité fiscale compétente de l’autre
 Etat contractant, certifiant qu’elle a connaissance du versement de ce capital.
 
-Imposition à la source
+Section 3
 
-642.118.2
+Dispositions générales
 
-Section 3: Dispositions générales
 Art. 12
 
 Perception minimale
 
-L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt n’atteignent pas les montants fixés au ch. 4 de l’appendice.
+L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
+n’atteignent pas les montants fixés au ch. 4 de l’appendice.
+
+4
+
+Imposition à la source
+
 Art. 13
+
+642.118.2
 
 Commission de perception
 
@@ -321,16 +326,7 @@ Restitution
 
 Si le débiteur de la prestation imposable a procédé à une retenue d’impôt trop élevée
 (art. 138, al. 2, LIFD) et a déjà effectué le décompte avec l’autorité fiscale compétente, celle-ci peut restituer le surplus directement au contribuable.
-5
-
-Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
-
-5
-
-642.118.2
 Art. 17
-
-Impôts
 
 Décompte entre la Confédération et les cantons
 
@@ -340,32 +336,93 @@ nécessite des travaux disproportionnés, le décompte se fait sur une base forf
 2 L’Administration fédérale des contributions fixe cette part forfaitaire d’entente
 
 avec le canton et sur la base de critères de calcul uniformes.
+5
+
+Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621).
+
+5
+
+642.118.2
+
+Impôts
+
 3 Conformément à l’art. 196 LIFD, les cantons ont jusqu’à la fin du mois suivant
 
 pour verser à la Confédération la part qui lui revient des montants qu’ils ont encaissés dans le courant d’un mois.
 
-Section 4: Dispositions finales
+Section 3a6 Procédure simplifiée selon l’art. 37a LIFD
+Art. 17a
+
+Droit applicable
+
+Les dispositions de la LIFD sur l’imposition à la source et celles de la présente
+ordonnance s’appliquent par analogie à la procédure simplifiée pour autant que
+l’art. 37a LIFD et les dispositions de la présente section n’y dérogent pas.
+Art. 17b
+
+Base d’imposition
+
+L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur à la caisse de
+compensation AVS.
+Art. 17c
+
+Paiement de l’impôt à la source par l’employeur
+
+1 Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
+
+survivants7 relatives à la procédure simplifiée s’appliquent par analogie au décompte
+et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
+2 Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas
+l’impôt, la caisse informe l’autorité fiscale du canton dans lequel l’employeur a son
+siège ou son domicile. L’autorité fiscale procède alors au recouvrement de l’impôt
+conformément à la législation sur les impôts.
+
+Art. 17d
+
+Versement de l’impôt à la source aux autorités fiscales
+
+Après déduction de la provision à laquelle elle a droit, la caisse de compensation
+AVS verse les impôts encaissés à l’autorité fiscale du canton dans lequel le travailleur assujetti a son domicile.
+
+Section 4
+
+Dispositions finales
+
 Art. 18
 
 Dispositions d’exécution
 
 Se fondant sur l’art. 102, al. 2, LIFD, l’Administration fédérale des contributions
 arrête les prescriptions nécessaires au prélèvement à la source correct et uniforme de
-l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet et
-les délais à respecter.
+l’impôt fédéral direct et fixe la procédure de la taxation ordinaire ultérieure. Elle
+définit, en collaboration avec les cantons, les formules qui seront utilisées à cet effet
+et les délais à respecter.
+6
+7
+
+6
+
+Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
+depuis le 1er janv. 2008 (RS 822.411).
+RS 831.101
+
+Imposition à la source
+
 Art. 19
+
+642.118.2
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-6
+7
 
 642.118.2
 
-Imposition à la source
+Impôts
 
-Appendice6
+Appendice8
 1.
 
 L’impôt à la source sur les revenus acquis en compensation selon l’art. 3,
@@ -413,7 +470,9 @@ L’impôt à la source sur les prestations en capital supérieures à 775 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
-6
+8
+
+8
 
 L’impôt à la source n’est pas prélevé conformément à l’art. 12 OIS, lorsque
 les revenus bruts imposables sont inférieurs à:
@@ -442,13 +501,5 @@ par année civile;
 par année civile.
 
 Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
-le ch. I de l'O du DFF du 10 juillet 2006, en vigueur depuis le 1er janv. 2007
+le ch. I de l’O du DFF du 10 juillet 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4277).
-
-7
-
-642.118.2
-
-8
-
-Impôts
