@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d’organisation du Département de l’éducation, de la culture et des sports"
 lang: "fr"
-version: "2006-10-18"
-source: "https://www.lexfind.ch/tolv/58626/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Règlement
 d’organisation du Département de l’éducation,
 de la culture et des sports
+
+Etat au
+1er janvier 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -53,7 +56,7 @@ autres entités sont fixées par le présent règlement.
 
 L'attribution de tâches ou de mandats spéciaux est réservée.
 
-Secrétariat général Art. 4
+Secrétariat général Art. 43)
 
 1
 
@@ -70,20 +73,21 @@ de l'information.
 
 Il coordonne la gestion du personnel administratif du département, le pilotage
 de l'élaboration du budget annuel et de la présentation des comptes.
+4
+
+Abrogé
 
 FO 2006 No 80
 1)
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 
 1
 
 152.100.05
-4
-
-Il gère et administre les subsides scolaires AI, ainsi que le subventionnement
-des transports d'élèves et des constructions scolaires.
 5
 
 Sont rattachés au secrétariat général:
@@ -91,24 +95,19 @@ Sont rattachés au secrétariat général:
 a) la caisse cantonale de remplacement du personnel des établissements
 d'enseignement public, dont les tâches et le fonctionnement sont régis par
 la loi sur la caisse de remplacement du personnel des établissements
-d’enseignement public, du 2 octobre 19683), et son règlement d’exécution,
-du 8 mai 19874);
+d’enseignement public, du 2 octobre 19684), et son règlement d’exécution,
+du 8 mai 19875);
 b) le centre d'accompagnement et de prévention pour les professionnels des
 établissements scolaires, au sens de l’article 12, alinéa 2, du règlement
 général d’application de la loi sur le statut de la fonction publique dans
-l’enseignement (RSten), du 21 décembre 20055);
-c) l'office des bourses, chargé de l’attribution des bourses et des prêts, du
-suivi de l’avancement des études ou de la formation des bénéficiaires, ainsi
-que de l’organisation et de la coordination de l’information auprès des
-élèves, étudiants et apprentis sur l’aide financière qui peut leur être
-accordée.
+l’enseignement (RSten), du 21 décembre 20056).
 Service de
 l'enseignement
 obligatoire
 1. Champ
 d’activité
 
-Art. 5
+Art. 57)
 
 1
 
@@ -144,49 +143,48 @@ collaboration avec les autorités communales;
 h) informer et rendre compte aux parents et au public en général du
 fonctionnement de l’école;
 i) fournir une aide à la décision aux autorités scolaires;
-3)
-4)
-5)
-
-2
-
-RSN 410.423.1
-RSN 410.423.10
-RSN 152.513
-
-152.100.05
 j) coordonner les prestations d’orthophonie.
 4
 
 Sont rattachés au service de l’enseignement obligatoire:
 
 a) le centre de psychomotricité;
-b) le bureau de l’informatique scolaire.
+b) le bureau de l’informatique scolaire;
+c) l’office de l’enseignement spécialisé.
+4)
+5)
+6)
+7)
+
+2
+
+RSN 410.423.1
+RSN 410.423.10
+RSN 152.513
+Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+
+152.100.05
 2. Tâches des
 entités
 rattachées au
 service
 a) centre de
 psychomotricité
-
-Art. 6 1Le centre de psychomotricité offre des prestations de consultation,
-d'évaluation et de prise en charge des troubles psychomoteurs de l'enfant.
-
 b) bureau de
 l’informatique
 scolaire
 
+Art. 6 1Le centre de psychomotricité offre des prestations de consultation,
+d'évaluation et de prise en charge des troubles psychomoteurs de l'enfant.
+2
+
+Les interventions du centre sont de nature ambulatoire ou se déroulent dans
+des institutions d'éducation spécialisée reconnues par la loi.
 Art. 7 1Le bureau de l’informatique scolaire, dans le cadre des lignes
 stratégiques définies par le comité de pilotage, assure l'implantation, la gestion
 et le développement des technologies de l'information et de la communication
 dans les écoles neuchâteloises des degrés préscolaires, primaires et
 secondaires 1.
-
-2
-
-Les interventions du centre sont de nature ambulatoire ou se déroulent dans
-des institutions d'éducation spécialisée reconnues par la loi.
-
 2
 
 En collaboration avec la Haute école pédagogique BEJUNE, il est chargé de
@@ -199,6 +197,17 @@ Il coordonne la gestion administrative des écoles sur le plan informatique.
 
 Il contribue à améliorer les connaissances scientifiques en matière scolaire et
 pédagogique, en collaboration avec les services du département.
+c) office de
+l’enseignement
+spécialisé
+
+Art. 7a8) L’office de l’enseignement spécialisé assume les tâches qui lui sont
+attribuées en particulier par les articles 4 et 5 du règlement transitoire
+d’exécution de la loi fédérale concernant l’adoption et la modification d’actes
+dans le cadre de la réforme de la péréquation financière et de la répartition des
+tâches entre la Confédération et les cantons (RPT) en matière de formation
+scolaire spéciale (REFOSCOS), du 19 décembre 20079).
+
 Service de la
 formation
 professionnelle et
@@ -229,13 +238,18 @@ de la recherche
 Art. 9 Le service des hautes écoles et de la recherche a pour champ
 d’activité:
 a) l'enseignement universitaire;
-b) la recherche de niveau tertiaire;
-c) les hautes écoles spécialisées;
-d) la formation initiale et continue du corps enseignant en HEP.
+8)
+9)
+
+Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+RSN 410.131.6
 
 3
 
 152.100.05
+b) la recherche de niveau tertiaire;
+c) les hautes écoles spécialisées;
+d) la formation initiale et continue du corps enseignant en HEP.
 Service de
 l’orientation
 scolaire et
@@ -244,7 +258,7 @@ professionnelle
 Art. 10 1Le service de l’orientation scolaire et professionnelle est chargé
 d'informer et de conseiller les jeunes et les adultes, dans le respect des
 dispositions fédérales et cantonales y relatives, notamment l'arrêté sur
-l'orientation scolaire et professionnelle, du 14 décembre 19816).
+l'orientation scolaire et professionnelle, du 14 décembre 198110).
 2
 
 Le ou la chef-fe de service est compétent-e, en première instance, en matière
@@ -268,18 +282,18 @@ Sont rattachés au service des affaires culturelles:
 
 a) l’office de la protection des monuments et des sites, qui assume les tâches
 qui lui sont attribuées par la loi sur la protection des biens culturels, du 27
-mars 19957), et son règlement d’application, du 30 août 19958);
+mars 199511), et son règlement d’application, du 30 août 199512);
 b) l’office et musée d'archéologie, qui a pour champ d’activité la recherche, les
 fouilles, la conservation et la mise en valeur des sites et des objets
 archéologiques du canton, et qui comprend le secteur des fouilles, d’une
 part, et le musée et parc archéologique du Laténium dont il assume la
 gestion d’autre part;
 c) l’office des archives de l'Etat, qui assume les tâches qui lui sont attribuées
-par la loi sur les archives de l’Etat, du 9 octobre 19899), et son arrêté
-d’exécution, du 2 mai 199010);
+par la loi sur les archives de l’Etat, du 9 octobre 198913), et son arrêté
+d’exécution, du 2 mai 199014);
 d) le Conservatoire de musique neuchâtelois, qui assume les tâches qui lui
 sont attribuées par la loi sur le Conservatoire de musique neuchâtelois, du
-27 juin 200611).
+27 juin 200615).
 Service des sports
 
 Art. 12 Le service des sports a pour champ d’activité:
@@ -289,31 +303,33 @@ b) la surveillance des projets de construction et du développement des
 installations sportives, en collaboration avec les communes, les écoles et
 les organisations sportives;
 c) la responsabilité du mouvement Jeunesse et Sport;
+
+10)
+
+Anciennement RSN 410.810; nouvelle numérotation, RSN 410.810.3, suite à l'entrée en
+vigueur de la L sur l'orientation scolaire et professionnelle (LOSP), du 4 novembre 2008 (FO
+2008 N° 52)
+11)
+RSN 461.30
+12)
+RSN 461.301
+13)
+RSN 442.20
+14)
+RSN 442.21
+15)
+RSN 451.20
+
+4
+
+152.100.05
 d) l’administration des fonds provenant de la Confédération, du canton ou de
 toute autre source.
-
 Statistiques
 
 Art. 13 1Les services du département collaborent avec l’office cantonal de la
 statistique, en charge de la collecte, du traitement, de l’exploitation et de la
 diffusion des informations statistiques sur l’enseignement.
-6)
-
-RSN 410.810
-RSN 461.30
-8)
-RSN 461.301
-9)
-RSN 442.20
-10)
-RSN 442.21
-11)
-RSN 451.20
-7)
-
-4
-
-152.100.05
 2
 
 Le service de l’enseignement obligatoire bénéficie du soutien logistique et
@@ -334,7 +350,7 @@ tâches et l'organisation interne des services.
 Abrogation
 
 Art. 16 Le règlement d'organisation du Département de l'instruction publique
-et des affaires culturelles, du 17 décembre 200312), est abrogé.
+et des affaires culturelles, du 17 décembre 200316), est abrogé.
 
 Dispositions
 finales
@@ -350,7 +366,7 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+16)
 
 FO 2003 N° 98
 
